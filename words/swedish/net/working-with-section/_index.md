@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med sektion
 
 Ordbehandling med sektioner erbjuder en värdefull resurs för utvecklare som vill bemästra ordbehandling med sektioner i Word-dokument. Dessa handledningar ger steg-för-steg-instruktioner, exempelkod och steg-för-steg-förklaringar som hjälper dig att förstå och effektivt använda sektionsrelaterade funktioner i Aspose.Words.
@@ -36,14 +30,3 @@ Genom att följa dessa handledningar kommer du enkelt att kunna hantera avsnitt 
 | [Ta bort avsnittsinnehåll](./delete-section-content/) | Lär dig hur du tar bort avsnittsinnehåll i Word-dokument med Aspose.Words för .NET. Den här steg-för-steg-guiden säkerställer effektiv dokumenthantering. |
 | [Ändra Word-sidinställningar i alla avsnitt](./modify-page-setup-in-all-sections/) I den här handledningen lär du dig hur du ändrar Word-sidinställningarna i alla avsnitt i ett Word-dokument med Aspose.Words för .NET. |
 | [Avsnittsåtkomst via index](./sections-access-by-index/) | Lär dig hur du kommer åt och manipulerar avsnitt i Word-dokument med Aspose.Words för .NET. Den här steg-för-steg-guiden säkerställer effektiv dokumenthantering. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

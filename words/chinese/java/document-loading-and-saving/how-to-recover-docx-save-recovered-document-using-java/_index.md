@@ -19,10 +19,6 @@ title: 如何恢复 docx – 使用 Java 保存恢复的文档
 url: /zh/java/document-loading-and-saving/how-to-recover-docx-save-recovered-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何恢复 docx – Java 保存恢复文档指南
 
 是否曾经想过 **如何恢复 docx** 文件却打不开？也许你收到客户报告说在 Word 中崩溃，或是夜间批处理作业在磁盘上留下了半写入的文档。根据我的经验，损坏的 .docx 带来的痛苦真实存在，但好消息是你不必把它丢掉。使用 Aspose.Words for Java，你可以 **load word document java**‑style 加载文档，启用严格恢复模式，然后 **save recovered document** 为干净的文件。
@@ -214,8 +210,3 @@ Document loaded with RecoveryMode = STRICT
 接下来可以尝试将此逻辑封装为可复用服务，添加日志到统一监控系统，或实验将恢复后的文件转换为 PDF 进行归档。你也可以探索涉及宏或嵌入对象的 **recover corrupted docx** 场景——Aspose 已经内置了对许多此类情况的支持。
 
 有关于特定边缘案例的疑问，或想了解如何批量处理文件夹中的文档？欢迎在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

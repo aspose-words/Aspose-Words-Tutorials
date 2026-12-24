@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق المستندات في Aspose.Words لـ Java
-
 
 ## مقدمة لتنسيق المستندات في Aspose.Words لـ Java
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## خاتمة
 
 في هذه المقالة، استكشفنا جوانب مختلفة لتنسيق المستندات في Aspose.Words لجافا. باستخدام هذه الأفكار، يمكنك إنشاء مستندات بتنسيق رائع لتطبيقات جافا. تذكر مراجعة [توثيق Aspose.Words لـ Java](https://reference.aspose.com/words/java/) لمزيد من الإرشادات المتعمقة.
@@ -190,14 +182,3 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 ### كيف يمكنني تحسين المسافة بين الفقرات للنص الآسيوي؟
 
 بإمكانك ضبط المسافة بين الفقرات للنص الآسيوي عن طريق ضبط الإعدادات ذات الصلة في Aspose.Words لـ Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

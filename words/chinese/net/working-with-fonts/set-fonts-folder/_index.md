@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置字体文件夹
 
 ## 介绍
@@ -106,14 +100,3 @@ Aspose.Words 将尝试使用系统字体中的类似字体替换丢失的字体�
 
 ### 如果我遇到问题，我可以在哪里获得支持？
 您可以从 [Aspose.Words 支持论坛](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

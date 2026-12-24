@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy phạm vi trang Jpeg
 
 ## Giới thiệu
@@ -92,14 +86,3 @@ Bạn sẽ cần phải triển khai cơ chế xem trước riêng biệt vì As
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Words?
 Bạn có thể yêu cầu một [giấy phép tạm thời ở đây](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

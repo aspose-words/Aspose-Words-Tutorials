@@ -60,10 +60,6 @@ url: /ja/java/content-management/master-hyperlink-management-word-aspose-words-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Maven for Java を使用した Word ハイパーリンクの管理
 
 ## はじめに
@@ -256,11 +252,3 @@ class InitializeAsposeWords {
 - [Aspose Words Java ブックマーク管理](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Word のビルディングブロック - Aspose.Words Java でブロック作成](/words/java/content-management/create-custom-building-blocks-aspose-words-java/)
 - [Java で空白の Word 文書を作成する完全ガイド](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

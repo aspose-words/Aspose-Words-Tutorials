@@ -32,10 +32,6 @@ title: How to create blank Word document and group shapes in C#
 url: /zh-hant/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立空白 Word 文件並群組形狀
 
 如果您需要 **以程式方式建立空白 Word 文件**，本教學將一步步示範。您將會看到如何 **加入矩形形狀**、**插入圖片形狀**，以及 **群組多個形狀**，使它們在之後 **將圖片加入 Word** 時能作為單一物件一起操作。
@@ -225,8 +221,3 @@ class Program
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

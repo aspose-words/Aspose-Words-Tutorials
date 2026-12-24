@@ -53,10 +53,6 @@ title: Buat bentuk persegi panjang dalam dokumen Word menggunakan Java
 url: /id/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat bentuk persegi panjang dalam dokumen Word menggunakan Java
 
 Jika Anda perlu **membuat bentuk persegi panjang** di dalam file Word, panduan ini menunjukkan secara tepat cara melakukannya dengan Java. Anda akan melihat cara **menambahkan bentuk ke Word**, mengontrol **set shape dimensions**, dan akhirnya **menyimpan dokumen Word** tanpa meninggalkan IDE Anda.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Buat Bentuk Persegi Panjang dalam Dokumen Word Java – Panduan Langkah‑per‑Langkah Lengkap](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [Buat dokumen word java – sembunyikan bentuk dan atur warna isi](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: كيفية استخدام ملخص المستندات بالذكاء ال
 url: /ar/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام ملخص المستندات بالذكاء الاصطناعي في C#
 
 إذا كنت بحاجة إلى **ملخص مستندات بالذكاء الاصطناعي** لملفات .docx، يوضح لك هذا الدليل كيفية إنشاء ملخص من Word باستخدام C#. ستشاهد مثالًا كاملاً قابلاً للتنفيذ يعمل إما مع OpenAI أو Google، مما يمنحك حلًا **للتلخيص المدعوم بالذكاء الاصطناعي** خلال دقائق.
@@ -322,8 +318,3 @@ class Program
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

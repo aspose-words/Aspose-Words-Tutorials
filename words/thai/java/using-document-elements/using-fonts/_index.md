@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้แบบอักษรใน Aspose.Words สำหรับ Java
-
 
 ในโลกแห่งการประมวลผลเอกสาร Aspose.Words สำหรับ Java ถือเป็นเครื่องมืออันทรงพลังที่ช่วยให้นักพัฒนาสามารถสร้างและจัดการเอกสาร Word ได้อย่างง่ายดาย หนึ่งในแง่มุมที่สำคัญของการจัดรูปแบบเอกสารคือการทำงานกับแบบอักษร และในบทช่วยสอนทีละขั้นตอนนี้ เราจะมาสำรวจวิธีใช้แบบอักษรอย่างมีประสิทธิภาพใน Aspose.Words สำหรับ Java
 
@@ -99,14 +92,3 @@ A: คุณสามารถใช้ `Font.setColor()` วิธีการ�
 
 ### ถาม: มีข้อจำกัดใด ๆ เกี่ยวกับจำนวนแบบอักษรที่ฉันสามารถใช้ได้ในเอกสารหรือไม่
 ตอบ: Aspose.Words สำหรับ Java รองรับฟอนต์หลากหลาย และโดยทั่วไปไม่มีข้อจำกัดที่เข้มงวดเกี่ยวกับจำนวนฟอนต์ที่คุณสามารถใช้ในเอกสาร
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

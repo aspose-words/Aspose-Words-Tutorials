@@ -33,10 +33,6 @@ title: 如何在 C# 中建立帶有自訂圓餅圖的 Word 文件
 url: /zh-hant/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立自訂餅圖的 Word 文件
 
 如果您需要以程式方式 **create word document**，本教學將示範如何使用 Aspose.Words for .NET **insert pie chart** 並自訂其資料標籤。您還將學習如何 **generate word file**，其中包含完整樣式的圖表，涵蓋從專案設定到儲存最終文件的全部步驟。
@@ -168,8 +164,3 @@ class Program
 - [在 Word 文件中插入直條圖](/words/english/net/programming-with-charts/insert-column-chart/)
 - [在 Word 文件中插入面積圖](/words/english/net/programming-with-charts/insert-area-chart/)
 - [在 Word 文件中插入散點圖](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

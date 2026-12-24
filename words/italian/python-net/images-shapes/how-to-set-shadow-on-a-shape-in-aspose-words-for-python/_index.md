@@ -36,10 +36,6 @@ title: Come impostare l'ombra su una forma in Aspose.Words per Python
 url: /it/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare l'ombra su una forma in Aspose.Words per Python
 
 Se hai bisogno di **impostare l'ombra** per un oggetto di disegno, questa guida mostra l'intero processo. Vedrai come aggiungere l'ombra a una forma, configurare la sfocatura, lo spostamento e il colore dell'ombra, e salvare il documento aggiornato senza uscire dal codice.
@@ -213,8 +209,3 @@ Ora disponi di una soluzione completa e eseguibile per **impostare l'ombra** su 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Aggiungi ombra a una forma in Word – Guida completa Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-fileformat/detect-document-signatures/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detect Digital Signature on Word Document
 
 ## Introduction
@@ -113,15 +106,3 @@ You can find comprehensive documentation at the [Aspose Documentation page](http
 ### Can I get support for Aspose.Words for .NET?
 
 Yes, you can get support from the [Aspose support forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak utworzyć PDF z Worda – Kompletny przewodnik C#
 url: /pl/net/basic-conversions/how-to-create-pdf-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak utworzyć pdf z Word – Kompletny przewodnik C#  
 
 Zastanawiałeś się kiedyś **jak utworzyć pdf** z dokumentu Word bez walki z nieporządnymi narzędziami firm trzecich? Nie jesteś jedyny. W wielu projektach — pomyśl o automatycznych generatorach raportów, przepływach faktur czy archiwach wymagających zgodności — przekształcenie `.docx` w niezawodny, dostępny PDF jest codziennym obowiązkiem.  
@@ -254,8 +250,3 @@ Co dalej? Spróbuj dodać spis treści, osadzić hiperlinki lub poeksperymentowa
 Happy coding, and enjoy the peace of mind that comes with truly accessible PDFs!
 
 Miłego kodowania i ciesz się spokojem wynikającym z naprawdę dostępnych plików PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

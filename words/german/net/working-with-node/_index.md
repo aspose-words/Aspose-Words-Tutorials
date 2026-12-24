@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wortverarbeitung mit Knoten
 
 Knoten in Aspose.Words für .NET repräsentieren die verschiedenen Elemente eines Word-Dokuments, wie Absätze, Tabellen, Bilder und mehr. Durch die Bearbeitung dieser Knoten können Entwickler Inhalt und Formatierung eines Word-Dokuments programmgesteuert ändern. Knoten verleihen dem Dokument eine hierarchische Struktur und ermöglichen so eine einfache Navigation und Bearbeitung bestimmter Elemente.
@@ -28,14 +22,3 @@ Um mit Knoten in Aspose.Words für .NET zu arbeiten, können Entwickler das von 
 | [Untergeordnete Knoten aufzählen](./enumerate-child-nodes/) | Erfahren Sie in diesem Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Words für .NET untergeordnete Knoten in einem Word-Dokument aufzählen. |
 | [Typisierter Zugriff](./typed-access/) | Erfahren Sie, wie Sie Typed Access in Aspose.Words für .NET nutzen, um Dokumentelemente wie Tabellen und Zeilen einfach zu bearbeiten. Diese Schritt-für-Schritt-Anleitung vereinfacht Ihren Workflow. |
 | [Absatzknoten erstellen und hinzufügen](./create-and-add-paragraph-node/) | Erfahren Sie in diesem ausführlichen Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Words für .NET einen Absatzknoten in einem Dokument erstellen und hinzufügen. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

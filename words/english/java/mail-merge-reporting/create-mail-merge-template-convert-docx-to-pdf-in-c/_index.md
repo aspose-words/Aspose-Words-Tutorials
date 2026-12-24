@@ -38,10 +38,6 @@ title: Create Mail Merge Template & Convert DOCX to PDF in C# using LowCode API
 url: /java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Mail Merge Template & Convert DOCX to PDF in C#
 
 Ever wondered how to **create mail merge template** without spending hours fiddling with Word macros? You're not alone. In this tutorial we’ll walk through building a reusable mail‑merge template, converting a DOCX file to PDF, and even processing a whole folder of documents in one go—all with the LowCode library in C#.
@@ -255,10 +251,4 @@ class Program
 
 ## Related Tutorials
 
-- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance]({{< relref "net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](../../../net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

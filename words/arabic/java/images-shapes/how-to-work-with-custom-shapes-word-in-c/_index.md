@@ -53,10 +53,6 @@ title: كيفية العمل مع الأشكال المخصصة في Word باس
 url: /ar/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية العمل مع أشكال مخصصة في Word باستخدام C#
 
 إذا كنت بحاجة إلى العمل مع أشكال مخصصة في ملف .docx، يوضح لك هذا الدليل العملية بالكامل. ستتعلم كيفية إدراج شكل مستطيل، تجميع عدة أشكال، وإخفاء شكل Word باستخدام Aspose.Words for .NET.
@@ -273,8 +269,3 @@ namespace CustomShapesWordDemo
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create rectangle shape and group multiple shapes in C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [How to group shapes in Word using C# and Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

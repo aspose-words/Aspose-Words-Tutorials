@@ -9,12 +9,6 @@ url: /th/java/document-loading-and-saving/using-load-options/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า LoadOptions ใน Aspose.Words for Java
 
 ในบทแนะนำนี้เราจะอธิบาย **วิธีตั้งค่า LoadOptions** สำหรับสถานการณ์ต่าง ๆ ที่พบในโลกจริงเมื่อทำงานกับ Aspose.Words for Java LoadOptions ให้คุณควบคุมการเปิดเอกสารได้อย่างละเอียด—ไม่ว่าจะเป็นการอัปเดตฟิลด์ที่เปลี่ยนแปลง, ทำงานกับไฟล์ที่เข้ารหัส, แปลงรูปทรงเป็น Office Math, หรือบอกไลบรารีให้เก็บข้อมูลชั่วคราวไว้ที่ไหน เมื่ออ่านจบคุณจะสามารถปรับพฤติกรรมการโหลดให้ตรงกับความต้องการของแอปพลิเคชันของคุณได้อย่างแม่นยำ
@@ -248,11 +242,3 @@ public void loadChm() throws Exception {
 **อัปเดตล่าสุด:** 2025-12-27  
 **ทดสอบกับ:** Aspose.Words for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีบันทึก DOCX เป็นข้อความ –
 url: /th/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก DOCX – คู่มือครบถ้วนสำหรับแปลง DOCX เป็น TXT และส่งออก Math
 
 เคยสงสัยไหมว่า **how to save docx** เป็นไฟล์ข้อความที่สะอาดและค้นหาได้โดยไม่สูญเสียสมการที่ฝังอยู่? บางทีคุณอาจต้องการส่งเนื้อหาไปยังดัชนีการค้นหา, pipeline การเรียนรู้ของเครื่อง, หรือแค่ต้องการวิธีรวดเร็วในการดึงข้อความธรรมดาจากเอกสาร Word. ตามประสบการณ์ของผม, วิธีที่ง่ายที่สุดคือใช้ไลบรารีเฉพาะที่รู้วิธีจัดการกับ Office Math objects และให้คุณเลือกส่งออกเป็น LaTeX  
@@ -223,8 +219,3 @@ A: ห่อโลจิกหลักไว้ในลูป `foreach (string
 3. ศึกษา `SaveFormat` ของ Aspose.Words หากต้องการ **convert docx to txt** ในเอ็นโค้ดอื่น (UTF‑8, UTF‑16)
 
 มีคำถามหรือไฟล์ DOCX ที่แกะไม่ออก? แสดงความคิดเห็นด้านล่างและขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: How to add data labels to a Word chart in C# – step‑by‑step guide
 url: /net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add data labels to a Word chart in C# – step‑by‑step guide
 
 If you need to **how to add data labels** to a chart that lives inside a Word document, this guide shows you the exact code you must run. You’ll see how to edit chart properties, center chart data labels, show percentages in chart, and customize chart data labels for any scenario.
@@ -237,17 +233,10 @@ You now know **how to add data labels** to a Word chart using C#. The tutorial c
 
 Ready to explore more? Try adding multiple series, applying conditional formatting, or exporting the chart as an image. The Aspose.Words API offers extensive chart manipulation capabilities—experiment to find the perfect visual representation for your data.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

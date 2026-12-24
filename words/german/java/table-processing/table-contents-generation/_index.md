@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhaltsverzeichnisgenerierung
 
 ## Einführung
@@ -42,7 +36,6 @@ Befolgen Sie diese Schritte, um ein dynamisches Inhaltsverzeichnis in Ihrem Word
 
 Der erste Schritt besteht darin, ein neues Dokument zu erstellen und die `DocumentBuilder` Klasse, um es zu manipulieren.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Schritt 2: Inhaltsverzeichnis einfügen
 
 Fügen wir nun das Inhaltsverzeichnis am Anfang des Dokuments ein.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Schritt 3: Überschriften zum Ausfüllen des Inhaltsverzeichnisses hinzufügen
 
 Um das Inhaltsverzeichnis zu füllen, müssen Sie Absätze mit Überschriftenstilen hinzufügen.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 Um Inhaltsverzeichnisebenen anzuzeigen, fügen Sie verschachtelte Überschriften ein.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 Das Inhaltsverzeichnisfeld muss aktualisiert werden, um die neuesten Überschriften anzuzeigen.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Schritt 6: Speichern Sie das Dokument
 
 Speichern Sie das Dokument abschließend im gewünschten Format.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Ja, das Inhaltsverzeichnis erscheint im PDF, wenn Sie das Dokument speichern in 
 
 ### Wo finde ich weitere Dokumentation?
 Schauen Sie sich die [Aspose.Words für Java-Dokumentation](https://reference.aspose.com/words/java/) für weitere Beispiele und Details.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

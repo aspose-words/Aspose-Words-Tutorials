@@ -32,10 +32,6 @@ title: 如何在 Word 中创建饼图并将 docx 保存为 PDF
 url: /zh/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中创建饼图并将 docx 保存为 PDF
 
 如果您需要在 Word 文档中**创建饼图**并随后**将 docx 保存为 PDF**，本教程将准确演示操作步骤。您将看到一个完整、可运行的示例，它在嵌入饼图的同时将 .docx 文件转换为 PDF，从而无需搜索零散代码片段即可回答“如何添加图表”。
@@ -191,8 +187,3 @@ private static Chart createPieChart(Document doc, Map<String, Double> data, Stri
 - [如何使用 Java 在 Word 文档中插入饼图](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [如何在 Java 中将 Word 保存为 PDF 并创建可访问的 PDF](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [如何使用 Java 和 Aspose.Words 在 Word 中创建图表](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

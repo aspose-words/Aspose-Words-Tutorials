@@ -9,12 +9,6 @@ url: /zh-hant/java/document-loading-and-saving/saving-documents-as-pcl-format/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中將文件另存為 PCL 格式
 
 ## 在 Aspose.Words for Java 中將文件另存為 PCL 格式的簡介
@@ -129,11 +123,3 @@ Aspose.Words for Java 主要處理 Word 文件。若要將 PDF 或 HTML 等其�
 **最後更新：** 2025-12-22  
 **測試環境：** Aspose.Words for Java 24.12 (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

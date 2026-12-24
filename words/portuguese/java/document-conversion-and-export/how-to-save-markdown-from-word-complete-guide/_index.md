@@ -24,10 +24,6 @@ title: Como salvar Markdown do Word – Guia completo
 url: /pt/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar Markdown a partir do Word – Guia Completo
 
 Já se perguntou **como salvar markdown** diretamente de um arquivo Word sem perder suas equações ou imagens? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo ao tentar mover o conteúdo rico do Word para um fluxo de trabalho leve de Markdown. A boa notícia? Com algumas linhas de Java e a biblioteca Aspose.Words, você pode exportar um `.docx` para `.md`, transformar cada objeto Office Math em LaTeX limpo e até definir a resolução de imagem para as figuras incorporadas.
@@ -186,8 +182,3 @@ Cobremos **como salvar markdown** a partir de um documento Word usando Java e As
 Próximos passos? Experimente integrar este trecho em um job de CI/CD que converta automaticamente a documentação armazenada como arquivos Word para o Markdown do seu site. Ou experimente outros formatos de exportação — HTML, PDF ou até texto simples — trocando `MarkdownSaveOptions` pela classe apropriada. A flexibilidade do Aspose.Words permite que você mantenha uma única fonte de verdade (o arquivo Word) enquanto publica em múltiplas plataformas.
 
 Tem perguntas sobre casos extremos, ou quer compartilhar como personalizou a resolução da imagem? Deixe um comentário abaixo, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipleri Klasörlerini Varsayılan Örnek Olarak Ayarla
 
 ## giriiş
@@ -100,14 +94,3 @@ Ayarlayarak `FontSettings` Doğru şekilde ve yazı tiplerinin mevcut olduğunda
 
 ### Belirtilen klasörde bir font bulunamazsa ne olur?
 Belirtilen yazı tipi bulunamazsa Aspose.Words yedek yazı tipini kullanacaktır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

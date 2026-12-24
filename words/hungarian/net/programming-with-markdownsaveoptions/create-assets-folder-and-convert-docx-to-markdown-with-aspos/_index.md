@@ -26,10 +26,6 @@ title: Hozzon létre assets mappát, és konvertálja a DOCX-et Markdownra az As
 url: /hu/net/programming-with-markdownsaveoptions/create-assets-folder-and-convert-docx-to-markdown-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre assets mappát és konvertálja a DOCX-et Markdownra az Aspose.Words segítségével
 
 Volt már szüksége **assets mappa létrehozására**, amikor egy Word fájlt Markdownra konvertál? Ön sem egyedül van—a fejlesztők folyamatosan kérdezik, hogyan lehet a képeket rendezett módon kezelni, miközben *docx-et markdownra konvertálnak*. A jó hír, hogy az Aspose.Words tiszta, programozható módot biztosít mindkettő egyetlen lépésben történő elvégzéséhez.
@@ -244,8 +240,3 @@ Ha érdeklik a fejlettebb forgatókönyvek — például a Word lábjegyzete
 Próbálja ki, módosítsa a képformátumot, vagy csomagolja a logikát újrahasználható szolgáltatásba — bármit is választ, most már szilárd alapja van bármely *convert docx to markdown* munkafolyamatnak, amelynek szüksége van *extract images from word* és *save word as markdown* lépésekre.
 
 Boldog kódolást! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

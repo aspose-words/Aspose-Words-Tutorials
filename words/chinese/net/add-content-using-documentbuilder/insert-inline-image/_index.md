@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中插入内嵌图像
 
 ## 介绍
@@ -91,14 +85,3 @@ doc.Save(dataDir + "InsertInlineImage.docx");
 
 ### 我可以使用 Aspose.Words for .NET 将 URL 中的图像嵌入到 Word 文档中吗？
 是的，您可以使用 .NET 库从 URL 下载图像，然后使用 Aspose.Words for .NET 将它们插入 Word 文档中。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

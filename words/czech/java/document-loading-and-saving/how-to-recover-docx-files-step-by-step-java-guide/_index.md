@@ -23,10 +23,6 @@ title: Jak obnovit soubory DOCX – krok za krokem Java průvodce
 url: /cs/java/document-loading-and-saving/how-to-recover-docx-files-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit soubory DOCX – Kompletní průvodce pro Javu
 
 Už jste se někdy ptali, **jak obnovit docx** soubory, které se odmítají otevřít? Možná vám kolega poslal Word dokument, který v Průzkumníku souborů vypadá v pořádku, ale Word okamžitě spadne. Je to frustrující situace, zejména když je obsah časově kritický. Dobrá zpráva? S Aspose.Words pro Javu můžete **nastavit režim obnovy**, **opravit poškozený Word soubor** a **uložit obnovený dokument** bez potíží.
@@ -185,8 +181,3 @@ Jste připraveni nasadit do produkce? Stáhněte si nejnovější Aspose.Words J
 *Šťastné programování a ať jsou všechny vaše DOCX soubory zdravé!* 
 
 ![how to recover docx](/images/how-to-recover-docx.png "Illustration of how to recover docx using Aspose.Words")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

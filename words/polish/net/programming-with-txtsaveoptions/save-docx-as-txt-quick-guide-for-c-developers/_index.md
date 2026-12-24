@@ -23,10 +23,6 @@ title: Zapisz docx jako txt – szybki przewodnik dla programistów C#
 url: /pl/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako txt – Kompletny samouczek C#
 
 Kiedykolwiek potrzebowałeś **save docx as txt**, ale nie byłeś pewien, jak zachować równania? Nie jesteś sam. W wielu pipeline'ach automatyzacji musimy **convert Word to txt**, zachowując oznaczenia matematyczne, a zwykła metoda kopiuj‑wklej po prostu nie wystarcza.  
@@ -166,8 +162,3 @@ Co dalej?
 Śmiało eksperymentuj z ustawieniami `TxtSaveOptions`, aby dopasować kodowanie, podziały linii lub nawet własne delimitery. A jeśli napotkasz problem, fora społeczności Aspose są solidnym miejscem, aby poprosić o pomoc.
 
 Szczęśliwego kodowania, niech Twoje eksporty tekstu będą czyste, a równania pięknie renderowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

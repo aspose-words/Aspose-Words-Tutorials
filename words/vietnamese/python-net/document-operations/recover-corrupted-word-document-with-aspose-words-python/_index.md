@@ -48,10 +48,6 @@ title: Khôi phục tài liệu Word bị hỏng với Aspose.Words Python
 url: /vi/python/document-operations/recover-corrupted-word-document-with-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khôi phục tài liệu Word bị hỏng – Hướng dẫn Python toàn diện
 
 Bạn có bao giờ tự hỏi làm thế nào để khôi phục tài liệu Word bị hỏng khi khách hàng gửi cho bạn một tệp DOCX hỏng? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, một tệp bị hỏng có thể làm ngừng toàn bộ quy trình, nhưng tin tốt là Aspose.Words for Python giúp việc sửa chữa trở nên vô cùng dễ dàng.
@@ -217,8 +213,3 @@ Nếu bạn gặp bất kỳ khó khăn nào—có thể là một đoạn XML l
 - [Khôi phục DOCX bị hỏng – Mở & Tải tài liệu Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Khôi phục DOCX bị hỏng & Chuyển đổi Word sang Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Cách triển khai Bình luận và Trả lời trong tài liệu Word bằng Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

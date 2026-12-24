@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de régua horizontal em documento do Word
 
 ## Introdução
@@ -105,15 +99,3 @@ Sim, o Aspose.Words é amplamente utilizado em ambientes corporativos por seus r
 
 ### Onde posso obter suporte para o Aspose.Words para .NET?
 Para obter suporte e envolvimento da comunidade, visite o [Fórum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

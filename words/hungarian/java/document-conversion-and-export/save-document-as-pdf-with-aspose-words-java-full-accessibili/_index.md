@@ -71,10 +71,6 @@ title: Dokumentum mentése PDF‑ként az Aspose.Words Java‑val – Teljes hoz
 url: /hu/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése PDF-ként Aspose.Words Java használatával – Teljes hozzáférhetőségi útmutató
 
 Gondolkodtál már azon, hogyan **mentheted a dokumentumot PDF‑ként**, miközben a képernyőolvasók számára is hozzáférhető marad? Nem vagy egyedül. Sok fejlesztőnek szüksége van a *convert docx to pdf* feladatra, és még a PDF/UA‑2 szabványoknak is meg kell felelni, különösen, ha a forrás vízszintes vonalakat tartalmaz, amelyeket helyesen kell címkézni. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan **mentheted a dokumentumot PDF‑ként** az Aspose.Words for Java használatával, automatikusan **hozzáadva a hozzáférhetőséget a PDF‑hez**, és biztosítva, hogy minden vízszintes vonal **címkézve** legyen egy műtárgyként.
@@ -267,14 +263,8 @@ Van kérdésed a PDF/UA megfelelőségről, a licencelésről vagy más Word ele
 
 ![dokumentum mentése PDF‑ként Aspose.Words Java használatával – hozzáférhető PDF példa](placeholder-image.png "dokumentum mentése PDF‑ként Aspose.Words Java használatával – hozzáférhető PDF példa")
 
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan mentheted a dokumentumot PDF‑ként Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Hogyan konvertálj Word‑et PDF‑re Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – DOCX konvertálása PDF‑re Java‑ban](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

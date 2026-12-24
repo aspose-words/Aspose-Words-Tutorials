@@ -67,10 +67,6 @@ title: วิธีแปลง word เป็น pdf และสร้าง P
 url: /th/java/document-conversion-and-export/create-pdf-ua-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง word เป็น pdf และสร้าง PDF UA ด้วย Java
 
 การแปลงเอกสาร Word เป็น PDF พร้อมรับประกันการเข้าถึงตามมาตรฐาน PDF/UA 1.0 นั้นง่ายกว่าที่คุณคิด ในคู่มือนี้คุณจะ **convert word to pdf**, **save docx as pdf**, และ **generate accessible pdf** ด้วย Aspose.Words for Java เพียงไม่กี่บรรทัดของโค้ดเท่านั้น เมื่อเสร็จแล้วคุณจะรู้ **how to set compliance** อย่างถูกต้อง เพื่อให้ PDF ที่ได้ผ่านการตรวจสอบความสอดคล้องกับ PDF/UA อย่างเคร่งครัดที่จำเป็นสำหรับสัญญารัฐบาลหรือการเผยแพร่ดิจิทัลที่ครอบคลุม
@@ -178,11 +174,6 @@ You now have a complete, reusable snippet that lets you **convert word to pdf** 
 **ทดสอบด้วย:** Aspose.Words for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
 ```java
         // Step 2: Create PDF save options and enable PDF/UA compliance
         PdfSaveOptions pdfSaveOptions = new PdfSaveOptions();
@@ -250,11 +241,3 @@ public class PdfUaGenerator {
 - [สร้าง PDF จาก Word ขั้นตอนโดยขั้นตอน สำหรับนักพัฒนา Java](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
 - [บันทึก Word เป็น Pdf ด้วย Aspose Words ขั้นตอนโดยขั้นตอน คู่มือ Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [แปลง Docx เป็น Pdf ใน Java ขั้นตอนโดยขั้นตอน](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μορφοποίησης υπό όρους
 
 ## Εισαγωγή
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DefineConditionalFormatt
 
 ### Μπορώ να αυτοματοποιήσω τη μορφοποίηση υπό όρους για μεγάλα έγγραφα;
 Ναι, μπορείτε να αυτοματοποιήσετε τη διαδικασία χρησιμοποιώντας βρόχους και συνθήκες στον κώδικά σας, καθιστώντας την αποτελεσματική για μεγάλα έγγραφα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

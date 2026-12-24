@@ -22,10 +22,6 @@ title: Jak načíst DOCX v C# – Kompletní průvodce
 url: /cs/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst DOCX v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak načíst docx** soubory v .NET aplikaci, aniž byste si trhali vlasy kvůli chybějícím fontům? Nejste v tom sami. V mnoha reálných projektech dorazí Word dokument s několika vlastními fonty, které nejsou nainstalovány na serveru, a vše se rozbije nebo vypadá špatně.  
@@ -223,8 +219,3 @@ Nyní můžete s jistotou **načíst word dokument** v jakékoli .NET službě, 
 Neváhejte experimentovat, sdílet své poznatky nebo klást otázky v komentářích. Šťastné programování!
 
 ![Diagram ukazující, jak načíst docx s vlastními nastaveními fontů](/images/how-to-load-docx.png "příklad načtení docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

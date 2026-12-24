@@ -46,10 +46,6 @@ title: Hoe Word opslaan als markdown en formules behouden met Aspose.Words voor 
 url: /nl/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Word op te slaan als markdown en vergelijkingen te behouden met Aspose.Words voor Python
 
 Als je **Word als markdown wilt opslaan** terwijl je alle wiskunde intact houdt, laat deze gids je precies zien hoe. Of je nu technische blogs publiceert, documentatie voor een statische site bouwt, of legacy‑rapporten migreert, je leert **docx naar markdown converteren** en **Word‑vergelijkingen naar LaTeX exporteren** in enkele minuten.
@@ -190,8 +186,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe Markdown vanuit Word op te slaan – Complete Python‑gids](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Word‑documenten exporteren naar Markdown met Aspose.Words API voor .NET met MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

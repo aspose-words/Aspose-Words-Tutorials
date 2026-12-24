@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generatore di documenti Inserisci segnalibro nel documento Word
 
 ## Introduzione
@@ -121,14 +115,3 @@ Assolutamente! Puoi aggiungere testo, tabelle, immagini o qualsiasi altro elemen
 
 ### Aspose.Words per .NET è gratuito?
 Aspose.Words per .NET è un prodotto commerciale, ma puoi scaricare una versione di prova gratuita da [Qui](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

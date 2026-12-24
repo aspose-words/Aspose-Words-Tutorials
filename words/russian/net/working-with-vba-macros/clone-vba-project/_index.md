@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Клонировать проект Vba из документа Word
-
 
 ## Введение
 
@@ -122,14 +115,3 @@ VBA в документах Word часто используется для ав
 
 ### Где можно купить Aspose.Words для .NET?  
 Вы можете приобрести Aspose.Words для .NET на сайте [Aspose.Покупка](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

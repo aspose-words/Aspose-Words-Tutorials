@@ -22,10 +22,6 @@ title: How to Set Shadow on a Shape in Aspose.Words – Complete Guide
 url: /java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Shadow on a Shape in Aspose.Words – Complete Guide
 
 Ever wondered **how to set shadow** on a shape without wading through endless API docs? You’re not alone. Many developers hit a wall when they need a subtle drop‑shadow for a diagram, logo, or call‑out in a Word document. The good news? It’s a piece of cake with Aspose.Words for Java, and you can do it in just a handful of lines.
@@ -229,8 +225,3 @@ Ready for the next challenge? Try combining these shadow settings with **gradien
 If you found this guide helpful, drop a comment, share your own variations, or explore our other tutorials on **shape formatting**, **text effects**, and **document conversion**. Happy coding! 
 
 ![how to set shadow on a shape example](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

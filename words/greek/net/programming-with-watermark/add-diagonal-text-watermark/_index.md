@@ -66,23 +66,11 @@ og_description: Μάθετε πώς να ενσωματώσετε ένα κεκ�
 og_image_alt: Οδηγός που δείχνει πώς να προσθέσετε διαγώνιο υδατογράφημα κειμένου με προσαρμοσμένη γραμματοσειρά σε έγγραφο Word χρησιμοποιώντας το Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε διαγώνιο υδατογράφημα κειμένου με προσαρμοσμένη γραμματοσειρά σε έγγραφο Word χρησιμοποιώντας το Aspose.Words
 Αυτό το σεμινάριο σας καθοδηγεί στη δημιουργία ενός νέου εγγράφου Word, στη διαμόρφωση ενός διαγώνιου υδατογραφήματος κειμένου με τις επιλεγμένες ρυθμίσεις γραμματοσειράς, στην εφαρμογή του μέσω του API Document.Watermark.SetText και στην αποθήκευση του αποτελέσματος ως αρχείο .docx. Στο τέλος θα έχετε ένα επαγγελματικά υδατογραφημένο έγγραφο που προβάλλει το εμπορικό σήμα ή την ιδιοκτησία σας. Ο κώδικας βήμα‑βήμα είναι έτοιμος για αντιγραφή σε οποιοδήποτε έργο .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -122,12 +110,3 @@ A: Το Word θα επιστρέψει στην προεπιλεγμένη γρ�
 
 **Q: Είναι δυνατόν να προσθέσετε υδατογράφημα σε υπάρχον αρχείο `.docx` αντί να δημιουργήσετε νέο;**  
 A: Φορτώστε το υπάρχον αρχείο με `Document document = new Document("Existing.docx");` στη συνέχεια διαμορφώστε το `TextWatermarkOptions` και καλέστε το `document.Watermark.SetText` όπως φαίνεται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

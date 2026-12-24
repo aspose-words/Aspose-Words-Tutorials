@@ -50,10 +50,6 @@ title: Como Recuperar DOCX, Converter para Markdown e PDF com Aspose
 url: /pt/python/document-conversion/how-to-recover-docx-convert-to-markdown-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Recuperar DOCX, Converter para Markdown e PDF com Aspose
 
 Já se perguntou **como recuperar docx** arquivos que se recusam a abrir? Talvez você tenha um relatório meio salvo, ou um documento que ficou corrompido durante uma transferência. Na minha experiência, a maneira mais simples é deixar uma biblioteca robusta como Aspose.Words fazer o trabalho pesado, e então encaminhar o documento limpo para os formatos que você realmente precisa — Markdown para notas versionadas, e um PDF acessível para distribuição.  
@@ -239,8 +235,3 @@ Agora você pode alimentar o Markdown a um gerador de site estático, ou enviar 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Converter docx para markdown – Exportar Equações Matemáticas para LaTeX com Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

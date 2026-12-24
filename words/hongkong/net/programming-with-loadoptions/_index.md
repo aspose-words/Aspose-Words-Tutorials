@@ -7,12 +7,6 @@
 "weight": 1610
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Loadoptions 進行文字處理
 
 Aspose.Words for .NET 教學課程為希望掌握使用 LoadOptions 進行文字處理的開發人員提供了寶貴的資源。這些教學課程詳細介紹了將 Word 文件載入到 .NET 應用程式的各種功能和技術。無論您需要指定特定的載入選項、處理載入文件時的錯誤還是自訂字體設置，這些教學都會逐步指導您實現目標。
@@ -50,11 +44,3 @@ Aspose.Words for .NET 教學課程為希望掌握使用 LoadOptions 進行文字
 | [復原受損 DOCX – 完整 C# 指南：修復與儲存檔案](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) |了解如何使用 Aspose.Words for .NET 逐步修復受損的 DOCX 檔案並安全儲存，確保文件完整性。 |
 | [啟用復原模式 – 復原受損的 Word 文件](./enable-recovery-mode-recover-corrupted-word-document/) |了解如何在 Aspose.Words for .NET 中啟用復原模式以恢復受損的 Word 文件，提供步驟說明與範例程式碼。 |
 | [如何在 C# 中將 Markdown 轉換為 DOCX – 步驟指南](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) |逐步說明如何使用 Aspose.Words for .NET 在 C# 中將 Markdown 轉換為 DOCX 文件。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

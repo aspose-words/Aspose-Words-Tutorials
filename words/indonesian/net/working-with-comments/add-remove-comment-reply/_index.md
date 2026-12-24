@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Hapus Komentar Balas
 
 ## Perkenalan
@@ -102,14 +96,3 @@ Ya, Anda dapat menavigasi melalui bagian-bagian dokumen dan mengakses komentar d
 ### Apakah Aspose.Words untuk .NET mendukung fitur terkait komentar lainnya?
 
 Ya, Aspose.Words untuk .NET menyediakan dukungan luas untuk berbagai fitur terkait komentar, termasuk menambahkan komentar baru, mengatur properti komentar, dan banyak lagi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

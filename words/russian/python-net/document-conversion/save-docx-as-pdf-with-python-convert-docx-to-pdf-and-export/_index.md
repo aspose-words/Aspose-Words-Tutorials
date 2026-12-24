@@ -32,10 +32,6 @@ title: Сохранить docx в pdf с помощью Python — конве�
 url: /ru/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # сохранить docx как pdf – Полное руководство по Python
 
 Вы когда‑нибудь задумывались **как сохранить docx как pdf** без потери этих хитрых плавающих фигур? Возможно, вы попробовали быстро скопировать‑вставить и получили испорченный PDF, или проверка доступности начала ругаться. Вы не единственный, кто столкнулся с этой проблемой.  
@@ -190,8 +186,3 @@ if __name__ == "__main__":
 - [Как сохранить документ как pdf с помощью Aspose.Words для Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Создать доступный PDF из DOCX — Полное руководство](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Как конвертировать Word в PDF с использованием Aspose.Words для Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

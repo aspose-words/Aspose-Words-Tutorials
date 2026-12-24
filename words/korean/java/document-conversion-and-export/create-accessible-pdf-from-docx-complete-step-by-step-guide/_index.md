@@ -51,10 +51,6 @@ title: DOCX에서 접근 가능한 PDF 만들기 – 완전한 단계별 가이�
 url: /ko/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에서 접근 가능한 PDF 만들기 – 완전 단계별 가이드
 
 Word 문서에서 **create accessible PDF** 를 만들어야 했지만, 어떤 설정이 스크린리더가 읽을 수 있게 하는지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 규정 준수가 중요한 많은 프로젝트에서 *.docx* 를 PDF 로 단순 변환하는 것만으로는 충분하지 않습니다—PDF 엔진에 콘텐츠에 태그를 지정하는 방법, 목표로 하는 준수 수준, 그리고 수평 구분선과 같은 시각 요소를 어떻게 처리할지 알려줘야 합니다.
@@ -215,8 +211,3 @@ doc.save("plain.pdf", plainOpts);
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

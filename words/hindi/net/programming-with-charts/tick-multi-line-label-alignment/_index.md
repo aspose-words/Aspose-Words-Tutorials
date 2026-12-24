@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट में मल्टी लाइन लेबल संरेखण पर टिक करें
 
 ## परिचय
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## चरण 1: अपनी दस्तावेज़ निर्देशिका सेट करें
 
 सबसे पहले, हमें आपके डॉक्यूमेंट डायरेक्टरी का पथ निर्दिष्ट करना होगा। यहीं पर आपका वर्ड डॉक्यूमेंट सेव होगा।
-
 
 आइए अपने दस्तावेज़ निर्देशिका का पथ निर्धारित करें। `"YOUR DOCUMENT DIRECTORY"` उस वास्तविक पथ के साथ जहाँ आप अपना दस्तावेज़ सहेजना चाहते हैं.
 
@@ -133,14 +126,3 @@ Aspose एक प्रदान करता है [मुफ्त परी�
 ### .NET के लिए Aspose.Words हेतु सिस्टम आवश्यकताएँ क्या हैं?
 
 .NET के लिए Aspose.Words को .NET वातावरण की आवश्यकता होती है। विशिष्ट सिस्टम आवश्यकताएँ यहाँ पाई जा सकती हैं [प्रलेखन](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

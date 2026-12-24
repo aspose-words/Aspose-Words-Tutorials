@@ -22,10 +22,6 @@ title: Wie man DOCX als TXT mit LaTeX‑Mathematik‑Export speichert
 url: /de/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man DOCX als TXT mit LaTeX‑Mathematik‑Export speichert
 
 Haben Sie sich jemals gefragt, **wie man docx**‑Dateien als Nur‑Text speichert, während die mathematischen Gleichungen lesbar bleiben? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie eine leichte `.txt`‑Version eines Word‑Dokuments für Versionskontrolle oder Suchindizierung benötigen.  
@@ -189,8 +185,3 @@ Nächste Schritte?
 - Erkunden Sie weitere Aspose.Words‑Exportformate (HTML, PDF), um zu sehen, wie sie mit Bildern und Stil umgehen.  
 
 Passen Sie den Code gerne an, teilen Sie Ihre eigenen Tipps in den Kommentaren, und viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

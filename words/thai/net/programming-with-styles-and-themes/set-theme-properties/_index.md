@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าคุณสมบัติธีมในเอกสาร Word
 
 ## การแนะนำ
@@ -98,14 +92,3 @@ doc.Save("StyledDocument.docx");
 
 ### มีตัวเลือกการสนับสนุนอะไรบ้างหากฉันประสบปัญหา?  
 Aspose ให้บริการ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/words/8) โดยคุณสามารถรับความช่วยเหลือจากชุมชนและทีมงาน Aspose ได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

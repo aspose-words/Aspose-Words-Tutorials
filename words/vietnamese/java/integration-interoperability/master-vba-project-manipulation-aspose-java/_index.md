@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác dự án VBA với Aspose.Words cho Java
 
 ## Giới thiệu
@@ -224,13 +217,3 @@ Bạn đã học cách khai thác Aspose.Words Java API để tạo, sao chép, 
 
 5. **Tôi có thể tìm thêm tài nguyên về Aspose.Words cho Java ở đâu?**
    - Ghé thăm [Tài liệu Aspose](https://docs.aspose.com/words/java/) và khám phá các diễn đàn cộng đồng để được hỗ trợ thêm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

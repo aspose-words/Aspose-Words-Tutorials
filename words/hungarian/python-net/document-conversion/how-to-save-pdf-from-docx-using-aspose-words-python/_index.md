@@ -39,10 +39,6 @@ title: Hogyan menthet PDF-et DOCX-ből az Aspose.Words (Python) segítségével
 url: /hu/python/document-conversion/how-to-save-pdf-from-docx-using-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a PDF-et DOCX-ből az Aspose.Words (Python) használatával
 
 Ha **hogyan mentse el a pdf-et** egy DOCX fájlból, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Akár dokumentum‑generálási szolgáltatást épít, akár jelentésexportálást automatizál, megtanulja, hogyan **mentse el a docx-et pdf‑ként**, szabályozza az alakzatok kezelését, és tiszta PDF kimenettel zárja le.
@@ -217,8 +213,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

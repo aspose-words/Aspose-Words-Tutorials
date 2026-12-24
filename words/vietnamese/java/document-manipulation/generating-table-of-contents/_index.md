@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mục lục trong Aspose.Words cho Java
-
 
 ## Giới thiệu về Tạo Mục lục trong Aspose.Words cho Java
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 Bây giờ bạn đã có Mục lục tùy chỉnh trong tài liệu với các điểm dừng tab được điều chỉnh để căn chỉnh số trang.
 
-
 ## Phần kết luận
 
 Trong hướng dẫn này, chúng tôi đã khám phá cách tạo Mục lục (TOC) bằng Aspose.Words for Java, một thư viện mạnh mẽ để làm việc với các tài liệu Word. Một TOC có cấu trúc tốt là điều cần thiết để sắp xếp và điều hướng các tài liệu dài và Aspose.Words cung cấp các công cụ để tạo và tùy chỉnh TOC dễ dàng.
@@ -108,14 +100,3 @@ Bạn có thể sửa đổi các kiểu liên quan đến mức mục lục b�
 ### Tôi có thể thay đổi vị trí dừng tab cho các mục lục cụ thể không?
 
 Có, như được hiển thị trong ví dụ mã ở trên, bạn có thể thay đổi vị trí dừng tab cho các mục lục cụ thể bằng cách lặp qua các đoạn văn và sửa đổi vị trí dừng tab cho phù hợp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

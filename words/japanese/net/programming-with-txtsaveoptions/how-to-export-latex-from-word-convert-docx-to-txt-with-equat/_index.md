@@ -24,10 +24,6 @@ title: WordからLaTeXをエクスポートする方法 – 数式付きDOCXをT
 url: /ja/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から LaTeX をエクスポートする方法 – 方程式付き DOCX を TXT に変換
 
 Ever wondered **LaTeX をエクスポートする方法** from a Word document without manually copying each formula? You're not the only one. Most developers hit a wall when they need to pull equations out of a *.docx* and feed them into a LaTeX‑aware pipeline.  
@@ -216,8 +212,3 @@ Ready for the next challenge? Try **docx を txt として保存** for multiling
 ---
 
 ![フローを示す図: DOCX → Aspose.Words → LaTeX 方程式付き TXT](https://example.com/flow-diagram.png "LaTeX エクスポートのフローダイアグラム")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

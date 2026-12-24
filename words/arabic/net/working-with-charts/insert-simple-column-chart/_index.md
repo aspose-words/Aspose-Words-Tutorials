@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مخطط عمودي بسيط في Word باستخدام Aspose.Words
 
 يُسهّل Aspose.Words for .NET إنشاء مستندات Word احترافية غنية المحتوى. في هذا البرنامج التعليمي، ستتعلم كيفية إدراج مخطط عمودي بسيط في مستند Word برمجيًا. سنغطي كل خطوة، من تهيئة المستند إلى تخصيص سلسلة المخططات وحفظ الملف. سواء كنت تُنشئ تقارير أو تُصوّر البيانات، يُقدّم هذا الدليل جميع التفاصيل اللازمة لإتقان إدراج المخططات باستخدام Aspose.Words for .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-simple-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 لاستخدام هذا المثال، تأكد من تثبيت Aspose.Words لـ .NET. اتبع الخطوات التالية:  
 
@@ -49,12 +37,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

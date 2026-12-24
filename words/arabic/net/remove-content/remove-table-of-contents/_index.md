@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة جدول المحتويات في مستند Word
 
 ## مقدمة
@@ -110,14 +104,3 @@ Aspose.Words for .NET هي مكتبة .NET قوية للتعامل مع المس
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Words؟
 
 لمزيد من التفاصيل حول الوثائق، قم بزيارة [توثيقات واجهة برمجة تطبيقات Aspose.Words لـ .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

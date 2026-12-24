@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gardez la table ensemble
 
 ## Introduction
@@ -139,14 +133,3 @@ Oui ! Aspose.Words pour .NET prend en charge de nombreux formats tels que DOC, 
 ### Aspose.Words pour .NET est-elle une bibliothèque gratuite ?
 
 Aspose.Words pour .NET propose un essai gratuit, mais pour accéder à toutes les fonctionnalités, vous devrez acheter une licence. Vous pouvez explorer les options de licence sur le site [Page d'achat Aspose](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

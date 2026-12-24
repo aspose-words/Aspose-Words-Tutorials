@@ -61,10 +61,6 @@ title: Criar gráfico de pizza no Word com Java – guia passo a passo
 url: /pt/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar pie chart no Word com Java – guia passo a passo
 
 Se você precisa **criar pie chart no Word** programaticamente, este guia mostra exatamente como fazer isso com Java e Aspose.Words. Você aprenderá o fluxo de trabalho completo, desde inserir o gráfico até adicionar pontos de dados e girar a primeira fatia.
@@ -200,8 +196,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Como converter Word para PDF usando Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie i udoskonalanie zawartości w dokumentach programu Word
-
 
 ## Wprowadzenie do usuwania i udoskonalania zawartości w dokumentach programu Word
 
@@ -150,14 +143,3 @@ Użyj `save` metodę na obiekcie dokumentu, określającą ścieżkę do pliku w
 ### Gdzie mogę uzyskać dostęp do dokumentacji Aspose.Words dla języka Python?
 
 Szczegółową dokumentację i odniesienia do interfejsu API można znaleźć pod adresem [Aspose.Words dla dokumentacji Pythona](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

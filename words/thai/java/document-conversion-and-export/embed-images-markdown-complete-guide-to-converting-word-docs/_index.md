@@ -61,10 +61,6 @@ title: วิธีฝังรูปภาพ markdown – คู่มือ�
 url: /th/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังรูปภาพใน markdown – คู่มือฉบับสมบูรณ์สำหรับการแปลงไฟล์ Word
 
 เคยสงสัยไหมว่า **embed images markdown** คืออะไรเมื่อคุณต้องแปลงไฟล์ Word ให้เป็นเอกสาร Markdown ที่สะอาด? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจอปัญหาเมื่อรูปภาพหายไปหรือกลายเป็นลิงก์เสียหลังจากทำการแปลง‑docx‑to‑markdown อย่างง่าย ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และ Aspose.Words คุณสามารถฝังรูปภาพทุกภาพโดยตรงลงในไฟล์ Markdown เป็นสตริง Base64—ไม่ต้องใช้ทรัพยากรภายนอก ในคู่มือนี้คุณจะได้เรียนรู้ **how to embed images** เพื่อให้ Markdown ของคุณเป็นไฟล์ที่รวมทุกอย่างและพกพาได้ง่าย.
@@ -271,10 +267,3 @@ A: ใช่, ลิขสิทธิ์เชิงพาณิชย์จะ
 - [แปลง Docx เป็น Markdown คู่มือ Java เต็มรูปแบบกับ Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [ฝังรูปภาพเป็น Base64 เมื่อแปลง Docx เป็น Markdown ใน J](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [วิธีบันทึกหน้าเป็น JPEG และดึงรูปภาพจากเอกสารด้วย Aspose.Words for Java](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

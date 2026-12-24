@@ -24,10 +24,6 @@ title: Pulihkan Dokumen Word yang Rusak – Panduan Lengkap C#
 url: /id/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan Dokumen Word Rusak – Panduan Lengkap C#
 
 Pernah mencoba **memulihkan dokumen Word yang rusak** dan berakhir dengan error yang terasa seperti tembok bata? Anda tidak sendirian. Dalam banyak proyek, file .docx yang rusak muncul tepat saat Anda paling membutuhkannya, dan pesan “file tidak dapat dibaca” biasanya terasa seperti jalan buntu. Kabar baik? Aspose.Words menyediakan cara bawaan untuk **membuka docx yang rusak** tanpa mengeluarkan tantrum.
@@ -242,8 +238,3 @@ Kami baru saja membahas semua yang Anda perlukan untuk **memulihkan dokumen Word
 Ada pertanyaan lebih lanjut tentang menangani pola korupsi tertentu? Tinggalkan komentar di bawah, dan selamat coding!
 
 ![Recover corrupted Word document process](/images/recover-corrupted-word-document.png "Diagram showing the recover corrupted word document flow from loading to saving a repaired file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

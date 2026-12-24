@@ -23,10 +23,6 @@ title: Создать форму прямоугольника и как доба
 url: /ru/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание прямоугольной фигуры и добавление тени в C#
 
 Когда‑то вам нужно **создать прямоугольную фигуру** в документе Word, но вы не знаете, как добавить к ней лёгкую падающую тень? Вы не одиноки. Во многих сценариях отчётности или брендинга простой прямоугольник с мягкой полупрозрачной тенью может придать макету отполированный вид без больших усилий.
@@ -161,8 +157,3 @@ rect.Left = 72; // 1 inch from the left margin
 Не стесняйтесь менять радиус размытия, цвет или прозрачность, пока тень не будет выглядеть идеально для вашего фирменного стиля. API прощает, а изменения видны сразу после повторного запуска консольного приложения.
 
 Счастливого кодинга, и пусть ваши документы всегда обладают дополнительной глубиной!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

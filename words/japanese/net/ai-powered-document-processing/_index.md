@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words による AI を活用したドキュメント処理
 
 ## 導入
@@ -77,12 +71,3 @@
 | [C# で docx を読み込み、フランス語に翻訳する方法](./how-to-load-docx-and-translate-it-to-french-in-c/) Aspose.Words for .NET と AI を使用して、C# で docx ファイルを読み込みフランス語へ自動翻訳する手順を解説します。 |
 | [Aspose.Words を使用した AI による Word 文書の要約方法](./how-to-ai-summarize-word-document-using-aspose-words/) Aspose.Words と AI を組み合わせて、Word 文書を自動的に要約する方法をステップバイステップで解説します。 |
 | [Aspose.Words AI を使用して docx をフランス語に翻訳する方法](./how-to-translate-docx-to-french-with-aspose-words-ai/) Aspose.Words AI を活用し、docx ファイルをフランス語へ自動翻訳する手順をステップバイステップで解説します。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

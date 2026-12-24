@@ -52,10 +52,6 @@ title: C#로 열 차트와 서식이 지정된 레이블이 포함된 Word 문�
 url: /ko/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Word 문서에 열 차트와 서식이 지정된 레이블 만들기
 
 차트가 포함된 **create Word document C#**가 필요하다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 열 차트를 삽입하고, 데이터 레이블을 위치시키며, 레이블 값을 표시하는 방법을 Aspose.Words for .NET와 함께 배울 수 있습니다.
@@ -204,8 +200,3 @@ label.Font.Color = System.Drawing.Color.DarkBlue;
 - [Aspose.Words for .NET를 사용하여 Word에 열 차트 삽입](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET를 사용하여 Word에 간단한 열 차트 삽입](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Aspose.Words for .NET | Word 문서에 영역 차트 삽입](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

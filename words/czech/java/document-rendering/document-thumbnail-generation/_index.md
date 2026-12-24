@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování miniatur dokumentů
-
 
 ## Úvod do generování miniatur dokumentů
 
@@ -91,14 +84,3 @@ Ano, Aspose.Words pro Javu vyžaduje platnou licenci pro komerční použití. L
 ### Kde najdu další dokumentaci k Aspose.Words pro Javu?
 
 Komplexní dokumentaci a reference API naleznete na stránce dokumentace k Aspose.Words pro Javu. [zde](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

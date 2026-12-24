@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda dokumentintervall i Aspose.Words för Java
-
 
 ## Introduktion till användning av dokumentintervall i Aspose.Words för Java
 
@@ -82,14 +75,3 @@ Absolut! Dokumentintervall är praktiska för att extrahera text från specifika
 ### Var kan jag hitta Aspose.Words för Java-biblioteket?
 
 Du kan ladda ner Aspose.Words för Java-biblioteket från Asposes webbplats. [här](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

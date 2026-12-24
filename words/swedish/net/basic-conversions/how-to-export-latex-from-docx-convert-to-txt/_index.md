@@ -22,10 +22,6 @@ title: Hur man exporterar LaTeX från DOCX – Konvertera till TXT
 url: /sv/net/basic-conversions/how-to-export-latex-from-docx-convert-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar LaTeX från DOCX – Konvertera till TXT
 
 Har du någonsin undrat **hur man exporterar LaTeX** från en Word *.docx*-fil utan att öppna dokumentet manuellt? Du är inte ensam. I många projekt behöver vi **konvertera docx till txt**, hämta den råa texten och bevara de envisa OfficeMath‑ekvationerna som ren LaTeX eller MathML.  
@@ -190,8 +186,3 @@ Vi har precis gått igenom **hur man exporterar LaTeX** från en DOCX‑fil, gjo
 Redo för nästa utmaning? Prova att byta `OfficeMathExportMode.MathML` för att generera MathML, eller kombinera detta tillvägagångssätt med en batch‑processor som går igenom en hel mapp med Word‑filer. Du kan också skicka den resulterande `.txt`‑filen till en statisk‑sidgenerator för en sökbar kunskapsbas.
 
 Om du fann den här guiden hjälpsam, ge den en stjärna på GitHub, dela den med en kollega, eller lämna en kommentar nedan med dina egna tips. Lycka till med kodandet, och må dina LaTeX‑exporter alltid vara felfria!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

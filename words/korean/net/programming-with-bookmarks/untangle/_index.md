@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 풀기
 
 ## 소개
@@ -118,14 +112,3 @@ Aspose.Words for .NET을 사용하여 Word 문서의 북마크를 정리하는 �
 ### Aspose.Words for .NET을 사용하려면 라이선스가 필요합니까?
 
 네, Aspose.Words for .NET을 사용하려면 전체 기능을 사용하려면 라이선스가 필요합니다. 라이선스를 구매하실 수 있습니다. [여기](https://purchase.aspose.com/buy) 또는 요청 [임시 면허](https://purchase.aspose.com/temporary-license) 평가 목적으로.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

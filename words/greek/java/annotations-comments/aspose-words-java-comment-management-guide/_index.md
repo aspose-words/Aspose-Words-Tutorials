@@ -12,12 +12,6 @@ url: /el/java/annotations-comments/aspose-words-java-comment-management-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε σχόλιο Java με το Aspose.Words
 
 Η διαχείριση σχολίων προγραμματιστικά σε ένα έγγραφο Word μπορεί να μοιάζει με περιπλάνηση σε λαβύρινθο, ειδικά όταν χρειάζεται να **how to add comment java** με καθαρό, επαναλαμβανόμενο τρόπο. Σε αυτό το tutorial θα περάσουμε από τη διαδικασία προσθήκης σχολίων, απαντήσεων, εκτύπωσης, αφαίρεσης, σήμανσης ως ολοκληρωμένα και ακόμη εξαγωγής χρονικών σημείων UTC—όλα με το Aspose.Words for Java. Στο τέλος θα γνωρίζετε επίσης **how to delete comment replies** όταν χρειάζεται να καθαρίσετε ένα έγγραφο.
@@ -212,11 +206,3 @@ A: Διατρέξτε τη συλλογή σχολίων, εξάγετε τις 
 **Τελευταία ενημέρωση:** 2025-11-25  
 **Δοκιμή με:** Aspose.Words for Java 25.3  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: PDF maken vanuit Pages – Gids voor het extraheren van specifieke pagina
 url: /nl/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken van pagina's – Gids voor het extraheren van specifieke pagina's
 
 Heb je ooit moeten **create PDF from pages** maar wist je niet welke API‑calls de juiste sectie uit een groot document halen? Je bent niet de enige. In veel projecten—denk aan juridische bundels, rapportgeneratoren of e‑book splitters—moeten we **extract specific pages** uit een bronbestand en omzetten naar een gloednieuwe PDF.  
@@ -180,8 +176,3 @@ Al deze onderwerpen breiden de vaardigheden die je net hebt opgebouwd natuurlijk
 We hebben laten zien hoe je **create PDF from pages** kunt doen door een bron‑document te laden, `PageExtractOptions` te configureren, het gewenste deel te extraheren en het op te slaan als een nieuwe PDF. Hetzelfde patroon werkt voor **extract specific pages**, **extract multiple pages**, en elk **extract range of pages**‑scenario dat je tegenkomt. Pak de code, pas de opties aan jouw behoeften aan, en je hebt binnen enkele minuten een betrouwbare pagina‑splitsutility.
 
 Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je ergens tegenaan loopt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

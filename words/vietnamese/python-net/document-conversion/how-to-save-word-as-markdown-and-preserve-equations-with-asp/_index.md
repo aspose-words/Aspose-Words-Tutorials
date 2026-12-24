@@ -48,10 +48,6 @@ title: Cách lưu Word dưới dạng markdown và giữ nguyên các phương t
 url: /vi/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Word dưới dạng markdown và giữ nguyên các phương trình với Aspose.Words cho Python
 
 Nếu bạn cần **lưu Word dưới dạng markdown** trong khi giữ nguyên mọi công thức toán học, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Dù bạn đang xuất bản blog kỹ thuật, xây dựng tài liệu cho trang tĩnh, hoặc di chuyển các báo cáo cũ, bạn sẽ học cách **chuyển đổi docx sang markdown** và **xuất các công thức Word sang LaTeX** trong vài phút.
@@ -192,8 +188,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách lưu Markdown từ Word – Hướng dẫn Python đầy đủ](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Xuất tài liệu Word sang Markdown bằng Aspose.Words API cho .NET với MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

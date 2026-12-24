@@ -38,10 +38,6 @@ title: Hogyan inicializáljuk a DocumentBuilder-t új dokumentumhoz az Aspose.Wo
 url: /hu/java/using-document-elements/how-to-initialize-documentbuilder-for-new-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan inicializáljuk a DocumentBuilder-t új dokumentumhoz az Aspose.Words használatával
 
 Ha **DocumentBuilder-t szeretnél inicializálni új dokumentumhoz** egy Java projektben, ez a bemutató pontos lépéseket mutat. Megmutatjuk, hogyan hozhatsz létre egy üres Word‑fájlt, hogyan csatolj egy ActiveX parancsgombot, és hogyan mentheted el az eredményt – mindezt egyetlen, önálló kódrészlettel.
@@ -208,8 +204,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Add a watermark to a document using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

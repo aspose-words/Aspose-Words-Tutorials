@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عنوان
 
 ## مقدمة
@@ -99,14 +93,3 @@ builder.Writeln("Details");
 ### أين يمكنني العثور على مزيد من الوثائق والدعم؟
 
 للحصول على توثيق مفصل، قم بزيارة [هنا](https://reference.aspose.com/words/net/). للحصول على الدعم، تحقق من [المنتدى](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

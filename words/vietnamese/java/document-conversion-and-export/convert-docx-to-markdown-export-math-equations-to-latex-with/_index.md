@@ -51,10 +51,6 @@ title: Chuyển đổi docx sang markdown với các phương trình LaTeX bằn
 url: /vi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang markdown với các phương trình LaTeX bằng Aspose.Words
 
 Nếu bạn cần **convert docx to markdown** và giữ cho các công thức toán học trông hoàn hảo, bạn đã đến đúng nơi. Các đối tượng Office Math trong Word thường biến thành các chỗ giữ chỗ không đọc được khi thực hiện chuyển đổi một cách ngây thơ, khiến Markdown của bạn chỉ hoàn thành một phần. Trong hướng dẫn này, bạn sẽ học cách **convert docx to markdown** một cách đáng tin cậy đồng thời lựa chọn xem các phương trình sẽ trở thành LaTeX hay văn bản thuần, tất cả chỉ với một chương trình Java duy nhất.
@@ -314,8 +310,3 @@ Có thêm câu hỏi về **save document as markdown** hoặc cần trợ giúp
 - [Hướng dẫn Java đầy đủ chuyển đổi Docx sang Markdown với xuất toán học](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Hướng dẫn chi tiết từng bước lưu Docx dưới dạng Markdown trong Java](/words/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
 - [Hướng dẫn Java từng bước xuất Markdown từ Word](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة محتوى باستخدام DocumentBuilder
-
 
 إضافة محتوى باستخدام DocumentBuilder هو مورد شامل يشرح عملية إضافة محتوى إلى مستندات Word باستخدام فئة DocumentBuilder من مكتبة Aspose.Words لـ .NET. تقدم لك الدروس التعليمية خطوة بخطوة تعليمات برمجية مفصلة، وأمثلة برمجية شاملة، وشروحات تفصيلية حول إنشاء الفقرات، وإدراج النصوص، وتنسيق النصوص، وإضافة الصور والجداول، وغيرها. علاوة على ذلك، يُعد هذا المورد ضروريًا للمطورين الذين يرغبون في أتمتة إنشاء مستندات Word باستخدام Aspose.Words لـ .NET، وإضافة محتوى مخصص بسهولة لتلبية احتياجاتهم الخاصة.
 
  ## دروس تعليمية
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="إدراج شكل خط أفقي في مستند Word باستخدام Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="إدراج HTML محاذى في مستند Word باستخدام Aspose.Words for .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | العنوان | الوصف |
 | --- | --- |
@@ -52,14 +39,3 @@
 | [نقل إلى خلية جدول في مستند Word](./move-to-table-cell/) تعلّم كيفية الانتقال إلى خلية جدول في مستند وورد باستخدام Aspose.Words لـ .NET من خلال هذا الدليل الشامل خطوة بخطوة. مثالي للمطورين.
 | [نقل إلى نهاية الإشارة المرجعية في مستند Word](./move-to-bookmark-end/) | تعرّف على كيفية نقل النص إلى نهاية الإشارة المرجعية في مستند وورد باستخدام Aspose.Words لـ .NET. اتبع دليلنا المفصل خطوة بخطوة للتعامل الدقيق مع المستند. |
 | [نقل إلى حقل الدمج في مستند Word](./move-to-merge-field/) تعرّف على كيفية نقل حقل دمج في مستند وورد باستخدام Aspose.Words لـ .NET من خلال دليلنا الشامل خطوة بخطوة. مثالي لمطوري .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

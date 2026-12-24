@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export adres URL CID pro zdroje MHTML
 
 ## Zavedení
@@ -114,14 +108,3 @@ Rozhodně! Můžete si vytvořit skript pro automatizaci procesu pro více dokum
 
 ### Kde mohu získat podporu, pokud narazím na problémy?
 Pokud potřebujete podporu, navštivte fórum podpory Aspose. [zde](https://forum.aspose.com/c/words/8) za pomoc od komunity a vývojářů Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

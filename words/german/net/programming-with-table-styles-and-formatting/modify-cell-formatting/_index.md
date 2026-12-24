@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zellenformatierung ändern
 
 ## Einführung
@@ -123,14 +117,3 @@ Aspose.Words für .NET ist für .NET-Sprachen wie C# konzipiert, es gibt aber au
 
 ### Wo finde ich ausführlichere Dokumentation?
 Die vollständige Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Lưu Word thành PDF – Hướng dẫn toàn diện với khả năng tr
 url: /vi/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word thành PDF – Hướng dẫn đầy đủ với khả năng truy cập  
 
 Bạn đã bao giờ cần **save Word as PDF** nhưng cũng muốn chắc chắn rằng tệp kết quả có thể được sử dụng bởi trình đọc màn hình? Bạn không phải là người duy nhất. Trong nhiều dự án doanh nghiệp và khu vực công, chúng ta phải **convert docx to PDF** và đảm bảo rằng đầu ra đáp ứng các yêu cầu PDF/UA (PDF cho Truy cập Toàn cầu).  
@@ -178,8 +174,3 @@ Hãy thử, điều chỉnh các tùy chọn, và để PDF của bạn nói v�
 ## Các tutorial liên quan
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

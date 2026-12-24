@@ -22,10 +22,6 @@ title: บันทึกเอกสารเป็น TXT ใน C# – แป
 url: /th/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-convert-docx-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as TXT in C# – แปลง DOCX เป็น TXT
 
 เคยต้องการ **save document as txt** แต่แหล่งข้อมูลของคุณเป็นไฟล์ Word หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ pipeline ของการทำอัตโนมัติ เราได้รับรายงาน DOCX แต่ระบบต่อไปรับได้เฉพาะ plain‑text เท่านั้น ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณสามารถ **convert docx to txt** รักษาอักขระ Unicode และแม้แต่ส่งออก Office Math เป็นสัญลักษณ์ที่อ่านได้—ทั้งหมดโดยไม่ต้องออกจาก IDE ของคุณ
@@ -197,8 +193,3 @@ class TxtExportDemo
 **สรุปสั้น ๆ:** ตอนนี้คุณรู้วิธี *save document as txt* ใน C#, วิธี *convert docx to txt*, วิธีที่ถูกต้องในการ *set encoding*, และวิธีที่เร็วที่สุดในการ *export math* เป็น plain text เพียงแค่ใส่โค้ดลงในโปรเจคของคุณ ปรับตัวเลือกให้เข้ากับสภาพแวดล้อมของคุณ แล้วคุณจะจัดการการส่งออก plain‑text อย่างมืออาชีพ
 
 มีคำถามหรือ DOCX ที่ทำงานยาก? แสดงความคิดเห็นด้านล่าง แล้วเรามาช่วยกันแก้ไขกันเถอะ Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

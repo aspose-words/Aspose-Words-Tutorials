@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládací prvek Vymazat obsah
 
 ## Zavedení
@@ -117,15 +111,3 @@ Podporu můžete získat od komunity Aspose [zde](https://forum.aspose.com/c/wor
 ### Kde najdu dokumentaci k Aspose.Words?
 
 Dokumentace je k dispozici [zde](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

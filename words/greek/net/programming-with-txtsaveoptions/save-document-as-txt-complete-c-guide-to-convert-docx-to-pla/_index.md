@@ -25,10 +25,6 @@ title: Αποθήκευση εγγράφου ως TXT – Πλήρης οδηγ�
 url: /el/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως TXT – Πλήρης Οδηγός C# για Μετατροπή DOCX σε Απλό Κείμενο
 
 Ποτέ χρειάστηκε να **αποθηκεύσετε έγγραφο ως txt** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε εκείνες τις επίμονες εξισώσεις; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να **μετατρέψουν docx σε txt** επειδή η ενσωματωμένη λειτουργία “Αποθήκευση ως” του Word είτε παραμορφώνει τα μαθηματικά είτε τα αφαιρεί εντελώς.  
@@ -185,8 +181,3 @@ foreach (var file in files)
 Έχετε περισσότερες ερωτήσεις σχετικά με τη μετατροπή εγγράφων, τις άδειες ή την επεξεργασία σε παρτίδες; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική! 
 
 ![Screenshot of the C# code saving a DOCX as TXT](/images/save-document-as-txt.png "save document as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

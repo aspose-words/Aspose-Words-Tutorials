@@ -24,10 +24,6 @@ title: Hogyan lehet betűtípusokat detektálni C#-ban – Callback használata 
 url: /hu/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet betűtípusokat észlelni C#‑ban – Figyelmeztető visszahívás használata az Aspose.Words‑szal
 
 Szükséged volt már **betűtípusok észlelésére** egy Word‑dokumentumban programozott módon, és azon tűnődtél, miért néznek furcsán ki bizonyos karakterek a konvertálás után? Nem vagy egyedül. Sok valós projektnél – számlagenerálók, jelentésexportálók vagy kötegelt feldolgozó csővezetékek – a hiányzó betűtípusok csendes elrendezési hibákat okoznak, amelyeket nehéz nyomon követni.
@@ -318,8 +314,3 @@ No missing fonts detected.
 ## Összegzés
 
 Áttekintettük, **hogyan lehet betűtípusokat észlelni** egy Word‑dokumentumban egy egyedi figyelmeztető visszahívás beillesztésével az Aspose.Words‑ba. Ez a megközelítés könnyű, csak
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

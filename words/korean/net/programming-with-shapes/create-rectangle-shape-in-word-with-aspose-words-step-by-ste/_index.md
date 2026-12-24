@@ -22,10 +22,6 @@ title: Aspose.Words를 사용하여 Word에서 사각형 도형 만들기 – �
 url: /ko/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word에서 사각형 도형 만들기 – 단계별 가이드
 
 Word 파일에 **사각형 도형을 만들고** 싶었지만 어디서 시작해야 할지 몰랐던 적 있나요? 여러분만 그런 것이 아닙니다—개발자들은 종종 “도형에 그림자를 추가하면서 문서를 편집 가능하게 유지하려면 어떻게 해야 하나요?” 라고 묻습니다. 이 튜토리얼에서는 그 질문에 답하고 **그림자 추가**, **도형 크기 설정**, **Word 문서 저장**을 한 흐름으로 보여드립니다.
@@ -207,8 +203,3 @@ class Program
 다음 도전 과제는 무엇인가요? 사각형을 둥근 모서리 도형으로 바꾸어 보거나, 다양한 그림자 색상을 실험하거나, 도형을 표 셀 안에 삽입해 보세요. 각 변형은 여기서 다룬 핵심 개념을 강화해 줍니다.
 
 이 가이드가 도움이 되었다면 공유하고, 여러분만의 변형을 댓글로 남기거나, 이미지 삽입이나 표 생성 등 Aspose.Words를 활용한 다른 튜토리얼도 살펴보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

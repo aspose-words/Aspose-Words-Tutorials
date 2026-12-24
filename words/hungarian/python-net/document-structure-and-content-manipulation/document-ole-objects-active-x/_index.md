@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE objektumok és ActiveX vezérlők beágyazása Word dokumentumokba
 
-
 A mai digitális korban a gazdag és interaktív dokumentumok létrehozása kulcsfontosságú a hatékony kommunikációhoz. Az Aspose.Words for Python egy hatékony eszközkészletet biztosít, amely lehetővé teszi OLE (Object Linking and Embedding) objektumok és ActiveX vezérlők közvetlen beágyazását a Word-dokumentumokba. Ez a funkció a lehetőségek tárházát nyitja meg, lehetővé téve olyan dokumentumok létrehozását, amelyek integrált táblázatokat, diagramokat, multimédiás elemeket és egyebeket tartalmaznak. Ebben az oktatóanyagban végigvezetjük az OLE objektumok és ActiveX vezérlők beágyazásának folyamatán az Aspose.Words for Python segítségével.
-
 
 ## Első lépések az Aspose.Words Pythonhoz használatával
 
@@ -78,14 +70,3 @@ Ha az ActiveX-vezérlő nem működik, annak oka a dokumentum biztonsági beáll
 ## Következtetés
 
 Az OLE objektumok és ActiveX vezérlők beépítése az Aspose.Words for Python segítségével a dinamikus és interaktív Word dokumentumok létrehozásának új lehetőségeinek tárházát nyitja meg. Akár táblázatokat, multimédiás anyagokat vagy interaktív űrlapokat szeretne beágyazni, ez a funkció lehetővé teszi ötletei hatékony közvetítését.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

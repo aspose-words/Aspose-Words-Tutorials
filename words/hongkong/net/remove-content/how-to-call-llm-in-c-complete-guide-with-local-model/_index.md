@@ -20,10 +20,6 @@ title: 如何在 C# 中呼叫 LLM – 本機模型完整指南
 url: /zh-hant/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中呼叫 LLM – 完整本地模型指南
 
 有沒有想過 **如何在 .NET 應用程式中呼叫 LLM**，卻不把資料傳到雲端？你並不孤單。許多開發者希望將提示詞與文件保留在本機，特別是處理機密文字時。於本教學中，我們將示範一個實務情境：使用自行部署的 LLM 端點改寫 Word 文件、移除全部內容、編輯檔案，最後 **如何將 docx 儲存** 回磁碟。
@@ -180,8 +176,3 @@ catch (HttpRequestException ex)
 本指南說明了 **如何在 C# 中呼叫 llm**（使用自行部署的端點），示範 **使用本地 llm**，展示 **如何從 Word 檔案中移除所有內容**，說明 **如何編輯 word** 程式化的步驟，並以 **如何儲存 docx** 為例完整收尾。完整可執行的範例已可直接放入任何 .NET 專案，說明亦提供了每一步的「為什麼」，讓你能自信地調整、擴充或除錯。
 
 快試試看，變換不同的提示詞，讓本地 LLM 為你的文件自動化流程加速。若遇到任何問題，除錯章節會指引你找到解決方案。祝開發順利，盡情體驗本機 LLM 的威力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

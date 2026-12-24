@@ -51,10 +51,6 @@ title: Tworzenie wykresu kołowego przy użyciu Aspose.Words Java – Pełny prz
 url: /pl/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie wykresu kołowego w Aspose.Words Java – Pełny przewodnik krok po kroku
 
 Czy kiedykolwiek zastanawiałeś się, jak **utworzyć wykres kołowy** programowo w Javie, nie walcząc z niskopoziomowymi API rysowania? Nie jesteś jedyny. Wielu programistów potrzebuje szybkiej wizualizacji do raportów, pulpitów nawigacyjnych lub automatycznych dokumentów i sięga po Aspose.Words, ponieważ zajmuje się ciężką pracą.  
@@ -198,8 +194,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

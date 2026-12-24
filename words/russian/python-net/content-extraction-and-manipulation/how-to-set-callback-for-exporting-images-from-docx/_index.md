@@ -45,10 +45,6 @@ title: Как установить обратный вызов для экспо
 url: /ru/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить callback для экспорта изображений из DOCX
 
 Вы когда‑нибудь задумывались **как установить callback**, чтобы **экспортировать изображения из DOCX** при конвертации в Markdown? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда стандартная конвертация сохраняет все изображения в общую папку или, что ещё хуже, полностью теряет SVG‑графику.  
@@ -260,9 +256,3 @@ md_options.export_svg = True  # Keep original SVG markup
 ## Что стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

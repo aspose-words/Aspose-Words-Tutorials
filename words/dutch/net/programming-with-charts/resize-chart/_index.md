@@ -80,23 +80,11 @@ og_description: Houd je grafiek evenredig door deze automatisch te schalen nadat
 og_image_alt: Schermafbeelding die een kolomgrafiek toont die automatisch is geschaald om te passen in een A4‑groot Word‑document met Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiek proportioneel schalen bij het wijzigen van de paginagrootte in Word met Aspose.Words
 Deze tutorial laat zien hoe je een kolomgrafiek in een Word‑document invoegt, de paginagrootte van het document wijzigt naar A4, en de grafiek automatisch laat schalen zodat deze evenredig blijft met de nieuwe paginabreedte. Door de stappen te volgen, zie je hoe de grafiek zijn afmetingen aanpast zonder handmatige schaalverandering, waardoor een consistente lay-out ontstaat over verschillende paginavormen.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -139,12 +127,3 @@ A: De `if (chartContainer.HasChart)`‑controle voorkomt dat de code `Width` en 
 
 **Q: Kan ik de 80 %‑schaalfactor wijzigen naar een andere waarde?**  
 A: Zeker—vervang de `0.8`‑vermenigvuldiger door elke gewenste verhouding; de rest van de schaallogica behoudt nog steeds de oorspronkelijke beeldverhouding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

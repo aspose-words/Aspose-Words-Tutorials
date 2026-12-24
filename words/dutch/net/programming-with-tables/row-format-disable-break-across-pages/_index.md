@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijopmaak Uitschakelen Splitsen over pagina's
 
 ## Invoering
@@ -93,14 +87,3 @@ U kunt controleren of een rij over pagina's kan worden verdeeld door de `AllowBr
 
 ### Is er een manier om deze instelling toe te passen op alle tabellen in een document?  
 Ja, u kunt door alle tabellen in het document heen lopen en deze instelling op elke tabel toepassen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

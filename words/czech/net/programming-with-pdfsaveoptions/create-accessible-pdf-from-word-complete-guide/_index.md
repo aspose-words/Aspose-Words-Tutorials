@@ -22,10 +22,6 @@ title: Vytvořte přístupný PDF z Wordu – kompletní průvodce
 url: /cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření přístupného PDF z Wordu – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit přístupné PDF** z dokumentu Word, ale nebyli jste si jisti, jaká nastavení upravit? Nejste v tom sami. Mnoho vývojářů narazí na problém, když zjistí, že běžný export PDF často ponechává uživatele čteček obrazovky v neznalosti.  
@@ -196,8 +192,3 @@ Pokud jste připraveni jít dál, zkuste experimentovat s:
 Pamatujte, že přístupné PDF není jen hezký doplněk — je to požadavek pro inkluzivní software. Vyzkoušejte to, upravte možnosti tak, aby vyhovovaly vašemu projektu, a nechte své uživatele užívat obsah, který funguje pro všechny.
 
 Šťastné programování a ať jsou vaše PDF vždy čitelné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

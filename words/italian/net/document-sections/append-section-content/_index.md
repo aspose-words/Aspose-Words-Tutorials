@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere e anteporre contenuto nei documenti di Word
 
 Aspose.Words per .NET è una potente libreria per la creazione, la manipolazione e la trasformazione di documenti Word in applicazioni .NET. Questo esempio illustra come aggiungere e anteporre contenuti da una sezione all'altra in un documento Word. Utilizzando API semplici e intuitive, è possibile manipolare sezioni, unire contenuti ed eseguire operazioni di modifica avanzata dei documenti in modo fluido. Che si stiano creando flussi di lavoro di automazione o editor di documenti personalizzati, Aspose.Words semplifica il processo di sviluppo.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 
 Per utilizzare Aspose.Words per .NET, seguire questi passaggi:  
@@ -51,16 +39,6 @@ Per utilizzare Aspose.Words per .NET, seguire questi passaggi:
      ```  
    - Per la valutazione o il test, è possibile richiedere un [licenza temporanea gratuita](https://purchase.aspose.com/temporary-license/).  
 
-
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

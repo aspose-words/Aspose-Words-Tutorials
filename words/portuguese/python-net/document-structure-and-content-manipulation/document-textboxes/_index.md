@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aprimorando o conteúdo visual com caixas de texto em documentos do Word
-
 
 Caixas de texto são um recurso poderoso em documentos do Word que permite criar layouts de conteúdo visualmente atraentes e organizados. Com o Aspose.Words para Python, você pode levar sua geração de documentos para o próximo nível integrando caixas de texto perfeitamente aos seus documentos. Neste guia passo a passo, exploraremos como aprimorar o conteúdo visual com caixas de texto usando a API Python do Aspose.Words.
 
@@ -131,13 +124,3 @@ Com certeza! Você pode inserir hiperlinks no conteúdo da caixa de texto para f
 Sim, você pode copiar uma caixa de texto de um documento e colá-la em outro usando o `builder.insert_node` método.
 
 Com o Aspose.Words para Python, você tem as ferramentas para criar documentos visualmente atraentes e bem estruturados, que incorporam caixas de texto perfeitamente. Experimente diferentes estilos, layouts e conteúdo para aumentar o impacto dos seus documentos do Word. Boa criação de documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

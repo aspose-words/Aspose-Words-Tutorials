@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ψηφιακής υπογραφής σε PDF χρησιμοποιώντας τον κάτοχο πιστοποιητικού
 
 ## Εισαγωγή
@@ -103,14 +97,3 @@ doc.Save(dataDir + "DigitallySignedPdfUsingCertificateHolder.pdf", saveOptions);
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Words για .NET για να υπογράψω άλλους τύπους εγγράφων;
 Ναι, το Aspose.Words για .NET μπορεί να χρησιμοποιηθεί για την υπογραφή διαφόρων τύπων εγγράφων, όχι μόνο PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

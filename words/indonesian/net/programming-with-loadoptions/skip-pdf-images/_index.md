@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lewati Gambar Pdf
 
 ## Perkenalan
@@ -108,15 +102,3 @@ Anda dapat membuka dokumen keluaran dalam pengolah kata untuk mengonfirmasi seca
 ### Apa yang terjadi jika PDF tidak memiliki gambar?
 
 Dokumen dimuat seperti biasa, tanpa memengaruhi proses. `SkipPdfImages` pilihan tersebut tidak memiliki efek dalam kasus ini.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

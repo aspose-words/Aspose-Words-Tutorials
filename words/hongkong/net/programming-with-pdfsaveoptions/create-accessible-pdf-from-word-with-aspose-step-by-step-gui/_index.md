@@ -22,10 +22,6 @@ title: 使用 Aspose 從 Word 建立無障礙 PDF – 一步一步指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 從 Word 建立可存取的 PDF – 完整指南
 
 是否曾需要 **建立可存取的 PDF**，但不確定哪個函式庫能處理合規細節？你並不孤單。許多開發者都在尋找可靠的方式將 *Word 轉換成 PDF*，同時讓檔案能被螢幕閱讀器與其他輔助技術使用。
@@ -255,8 +251,3 @@ pdfOptions.Metadata = new PdfMetadata
 - 將此轉換流程與 Web API 結合，讓使用者上傳 DOCX 後即時取得可存取的 PDF。
 
 有其他問題嗎？歡迎留言，或參考 Aspose 官方文件以了解進階情境。祝開發順利，願你的 PDF 都能達到可存取的標準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

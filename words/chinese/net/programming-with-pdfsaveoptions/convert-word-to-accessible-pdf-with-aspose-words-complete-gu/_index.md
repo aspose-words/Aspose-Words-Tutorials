@@ -50,10 +50,6 @@ title: 使用 Aspose.Words 将 Word 转换为可访问的 PDF – 完整指南
 url: /zh/net/programming-with-pdfsaveoptions/convert-word-to-accessible-pdf-with-aspose-words-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 转换为可访问 PDF – 完整 Aspose.Words 教程
 
 需要 **将 Word 转换为可访问 PDF** 吗？你并不孤单。许多开发者在把 `.docx` 转换为符合严格 PDF/UA‑2 可访问性标准的 PDF 时遇到困难，尤其是当输出必须通过自动化审计时。在本指南中，我们将演示一个简洁、端到端的解决方案——使用 Aspose.Words for .NET，这个经过实战检验的库会为你处理繁重的工作。
@@ -236,15 +232,8 @@ class Program
 
 有时需要将特定段落标记为 *note*，供辅助技术使用。下面演示在保存前注入自定义标签的快速方法：
 
-
-
 ## 接下来该学习什么？
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇都包含完整可运行的代码示例和逐步说明。
 
 - [Convert Word Document To PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

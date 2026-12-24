@@ -21,10 +21,6 @@ title: PDF 保存选项：将 DOCX 转换为带形状标签的 PDF
 url: /zh/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – 将 DOCX 转换为 PDF 并将形状导出为内联标签
 
 Ever wondered how to **pdf save options** can help you **convert docx to pdf** while keeping floating shapes tidy? You're not the only one. Many developers hit a snag when their Word documents contain images, text boxes, or drawing objects that jump around after conversion.  
@@ -183,8 +179,3 @@ Give it a try, tweak the options to suit your project, and let the library do th
 ---
 
 ![展示 pdf 保存选项工作原理的示意图](image.png "pdf 保存选项示意图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

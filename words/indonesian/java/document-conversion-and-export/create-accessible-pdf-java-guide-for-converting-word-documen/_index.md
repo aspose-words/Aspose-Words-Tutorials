@@ -25,10 +25,6 @@ title: Buat PDF yang Aksesibel – Panduan Java untuk Mengonversi Dokumen Word
 url: /id/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF yang Aksesibel – Panduan Java untuk Mengonversi Dokumen Word
 
 Pernah perlu **membuat PDF yang aksesibel** dari file Word tetapi tidak yakin bagaimana menjamin kepatuhan PDF/UA? Anda tidak sendirian. Banyak pengembang berjuang dengan masalah “mengonversi Word ke PDF”, terutama ketika aksesibilitas menjadi persyaratan untuk kontrak pemerintah atau standar desain inklusif.
@@ -206,8 +202,3 @@ Silakan ubah contoh—tambahkan heading, tabel, atau bahkan tanda tangan digital
 **J: Ya. Gunakan `PdfSaveOptions.setEmbedStandardWindowsFonts(true)` dan daftarkan font dengan `FontSettings`.**
 
 Itu saja! Anda kini memiliki cara yang andal dan siap produksi untuk **membuat PDF yang aksesibel** dari dokumen Word menggunakan Java. Jika Anda menemukan kejanggalan atau memiliki ide untuk ekstensi, tinggalkan komentar di bawah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

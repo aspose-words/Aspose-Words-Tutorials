@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividir documento de Word por secciones HTML
 
 ## Introducción
@@ -107,14 +101,3 @@ Puede encontrar documentación completa en el [Página de documentación de Aspo
 ### ¿A qué otros formatos puedo convertir documentos de Word?
 
 Aspose.Words para .NET admite varios formatos, incluidos PDF, DOCX, TXT y muchos más.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beállítása mappák
 
 ## Bevezetés
@@ -111,14 +105,3 @@ Az Aspose.Words számos fájlformátumot támogat, beleértve a DOCX, DOC, PDF, 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Words-höz?
 
 Szerezhetsz egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) az Aspose weboldaláról, hogy kipróbálhassa az Aspose.Words összes funkcióját.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un documento Word con tabella utilizzando Aspose.Words
   
 Questo esempio illustra come creare un documento Word con una tabella utilizzando la libreria Aspose.Words per .NET. Il codice inizializza un nuovo documento, crea una tabella con due righe e formatta le celle con diversi stili e orientamenti. Imparerai a manipolare il contenuto e l'allineamento delle celle e a creare un documento strutturato a livello di codice.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/build-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione:  
 1. Installa Aspose.Words per .NET:
    - Utilizzo di NuGet Package Manager:
@@ -38,13 +26,3 @@ Questo esempio illustra come creare un documento Word con una tabella utilizzand
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

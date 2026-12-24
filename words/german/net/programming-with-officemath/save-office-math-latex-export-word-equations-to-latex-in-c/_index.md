@@ -23,10 +23,6 @@ title: save office math latex – Word‑Gleichungen nach LaTeX exportieren in C
 url: /de/net/programming-with-officemath/save-office-math-latex-export-word-equations-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save office math latex – Export Word equations to LaTeX with Aspose.Words
 
 Haben Sie jemals **office math latex speichern** aus einer `.docx`‑Datei benötigt, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein, und die gute Nachricht ist, dass die Lösung ziemlich einfach ist. In diesem Leitfaden gehen wir Schritt für Schritt durch, wie man Word‑Gleichungen nach LaTeX (und sogar MathML) mit Aspose.Words für .NET exportiert, und zeigen dabei, wie man **word plain text speichern** zusammen mit den Formeln ablegt.
@@ -215,8 +211,3 @@ class Program
 
 - **Leistungsprobleme bei riesigen Dokumenten?**  
   Die Bibliothek streamt die Ausgabe, sodass der Speicherverbrauch moderat bleibt. Allerdings
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

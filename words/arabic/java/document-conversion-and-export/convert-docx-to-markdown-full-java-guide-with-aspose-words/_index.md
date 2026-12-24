@@ -50,10 +50,6 @@ title: كيفية ضبط الدقة أثناء تحويل docx إلى markdown
 url: /ar/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط الدقة أثناء تحويل docx إلى markdown
 
 هل احتجت يومًا إلى **convert docx to markdown** لكنك لم تكن متأكدًا أي مكتبة يمكنها التعامل مع المعادلات والصور والتنسيق دون عناء؟ لست وحدك. في العديد من المشاريع—مولدات المواقع الثابتة، خطوط أنابيب التوثيق، أو ببساطة نقل المحتوى إلى صيغة صديقة للتحكم بالإصدارات—تحويل ملف Word إلى Markdown نظيف هو مطلب شائع.
@@ -244,11 +240,3 @@ public class DocxToMarkdownConverter {
 - [كيفية تحويل Docx إلى Markdown باستخدام Aspose Words for Java](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [تحويل Docx إلى Markdown وتصدير معادلات الرياضيات إلى LaTeX باستخدام](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [دليل Java لتحويل Docx إلى Markdown مع استخراج الصور](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

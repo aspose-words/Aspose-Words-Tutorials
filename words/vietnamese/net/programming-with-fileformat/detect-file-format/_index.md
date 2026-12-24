@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện định dạng tệp tài liệu
 
 ## Giới thiệu
@@ -180,15 +174,3 @@ Bạn có thể nhận được giấy phép tạm thời từ [Mua Aspose](http
 
 ### Tôi có thể tìm tài liệu về Aspose.Words ở đâu?
 Tài liệu về Aspose.Words có thể được tìm thấy [đây](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in bildmapp
 
 ## Introduktion
@@ -121,15 +115,3 @@ Testversionen har vissa begränsningar, såsom vattenstämplar i utdatafilerna. 
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.Words?
 
 Du hittar detaljerad dokumentation och exempel på [Aspose webbplats](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

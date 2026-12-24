@@ -55,10 +55,6 @@ title: Enregistrer le rappel d’avertissement en Java – Suivre les polices ma
 url: /fr/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un rappel d’avertissement en Java – Suivre les polices manquantes
 
 Vous êtes-vous déjà demandé comment **suivre les polices manquantes** lors du chargement d’un document Word avec Aspose.Words for Java ? Peut‑être avez‑vous remarqué ces substitutions de police silencieuses et vous êtes demandé : « Qu’est‑ce qui est arrivé à ma mise en page ? » Bonne nouvelle : vous n’avez pas à deviner. En **enregistrant un rappel d’avertissement**, vous pouvez capturer chaque événement de substitution de police dès que le document est lu, et vous pouvez également **personnaliser le chargement du document** pour l’adapter à votre pipeline.
@@ -249,14 +245,8 @@ Bon codage, et que vos documents s’affichent toujours exactement comme vous le
 
 ![Diagramme d'enregistrement du rappel d'avertissement](register-warning-callback.png "Flux d'enregistrement du rappel d'avertissement")
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

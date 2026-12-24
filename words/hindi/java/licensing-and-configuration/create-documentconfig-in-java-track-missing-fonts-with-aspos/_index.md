@@ -42,10 +42,6 @@ title: जावा में DocumentConfig बनाएं – Aspose.Words �
 url: /hi/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में DocumentConfig बनाएं – Aspose.Words के साथ लापता फ़ॉन्ट्स को ट्रैक करें
 
 **Java में DocumentConfig बनाएं** to monitor font‑substitution warnings when loading a Word document. Ever wondered why some characters look odd after you open a DOCX? Chances are the original font isn’t on the machine, and Aspose.Words silently swaps it. In this tutorial we’ll show you exactly how to **track missing fonts** so you never get surprised by a stray glyph again.
@@ -209,8 +205,3 @@ Happy coding, and may your PDFs always render with the fonts you expect!
 - [Aspose.Words for Java में फ़ॉन्ट्स का उपयोग](/words/english/java/using-document-elements/using-fonts/)
 - [Aspose.Words Java में थीम रंग और फ़ॉन्ट्स को कस्टमाइज़ करें: एक व्यापक गाइड](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Aspose.Words for Java के साथ PDF दस्तावेज़ कैसे बनाएं | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

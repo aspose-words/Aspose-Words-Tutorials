@@ -9,12 +9,6 @@ url: /nl/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de Richting in te Stellen en Tekstbestanden te Laden met Aspose.Words voor Java
 
 ## Introductie tot het Laden van Tekstbestanden met Aspose.Words voor Java
@@ -224,11 +218,3 @@ Je beschikt nu over een complete toolkit om **txt‑bestanden te laden**, **lijs
 **Laatst bijgewerkt:** 2025-12-27  
 **Getest met:** Aspose.Words voor Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

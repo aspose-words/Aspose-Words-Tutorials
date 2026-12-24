@@ -49,10 +49,6 @@ title: โหลดการขีดเส้นใต้ markdown ใน Java 
 url: /th/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลด markdown underline ใน Java – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 หากคุณต้องการ **โหลด markdown underline** ขณะแปลงไฟล์ Markdown เป็นอ็อบเจ็กต์ `Document` คู่มือนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เรียนรู้วิธี **โหลด markdown ลงในเอกสาร** โดยไม่สูญเสียสไตล์การขีดเส้นใต้ ทำให้การจัดรูปแบบ Markdown ดั้งเดิมคงอยู่ครบถ้วน
@@ -208,8 +204,3 @@ public class LoadMarkdownUnderlineDemo {
 
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

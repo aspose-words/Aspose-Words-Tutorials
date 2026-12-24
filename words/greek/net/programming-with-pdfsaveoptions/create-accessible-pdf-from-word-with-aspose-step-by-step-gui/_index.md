@@ -24,10 +24,6 @@ title: Δημιουργία Προσβάσιμου PDF από το Word με τ�
 url: /el/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF από Word με Aspose – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **δημιουργήσετε προσβάσιμο PDF** από ένα έγγραφο Word αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα χειριστεί τις λεπτομέρειες συμμόρφωσης; Δεν είστε μόνοι. Πολλοί προγραμματιστές ψάχνουν έναν αξιόπιστο τρόπο για *μετατροπή Word σε PDF* διατηρώντας το αρχείο χρήσιμο για προγράμματα ανάγνωσης οθόνης και άλλες βοηθητικές τεχνολογίες.  
@@ -257,8 +253,3 @@ pdfOptions.Metadata = new PdfMetadata
 - Συνδυάστε αυτή τη μετατροπή με ένα web API ώστε οι χρήστες να μπορούν να ανεβάζουν αρχεία DOCX και να λαμβάνουν άμεσα ένα προσβάσιμο PDF.
 
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο ή ρίξτε μια ματιά στην επίσημη τεκμηρίωση του Aspose για προχωρημένα σενάρια. Καλό coding, και να είναι όλα τα PDFs σας προσβάσιμα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

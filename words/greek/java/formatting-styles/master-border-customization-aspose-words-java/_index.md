@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την Προσαρμογή Περιγραμμάτων σε Έγγραφα Java με το Aspose.Words
 
 ## Εισαγωγή
@@ -170,13 +163,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/BorderCollection.RemoveAllBorders.docx");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/words/10)
 
 Καλή κωδικοποίηση και απολαύστε τη δημιουργία εγγράφων με όμορφα περιγράμματα με το Aspose.Words για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

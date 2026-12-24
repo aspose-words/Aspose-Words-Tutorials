@@ -25,10 +25,6 @@ title: Jak uložit Markdown z Wordu – Kompletní průvodce Pythonem
 url: /cs/python/document-conversion/how-to-save-markdown-from-word-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Markdown z Wordu – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamysleli **jak uložit markdown** z dokumentu Word, aniž byste si trhali vlasy? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují **převést Word do markdownu** pro generátory statických stránek, dokumentační pipeline nebo jen pro udržení lehkosti.  
@@ -277,8 +273,3 @@ Všimněte si, že rovnice je obalena v `$$` — ideální pro MathJax. Tabu
 
 | Úskalí | Proč se to děje | Řešení |
 |---------|----------------
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Vytvořte přístupný PDF – krok za krokem průvodce převodem Wordu d
 url: /cs/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte přístupný PDF – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit přístupný PDF** z dokumentu Word, ale nebyli jste si jisti, které nastavení API skutečně zaručují shodu s PDF/UA? Nejste v tom sami. V mnoha podnicích právní oddělení odmítne PDF, které není označeno pro přístupnost, i když vizuální rozvržení vypadá perfektně.  
@@ -202,8 +198,3 @@ Máte nějaký netradiční případ, který byste chtěli sdílet? Možná pot�
 ![Screenshot of an accessible PDF opened in Adobe Acrobat showing the PDF/UA tag in the document properties](/images/accessible-pdf-properties.png){: .center-image alt="příklad vytvořeného přístupného PDF v Acrobat"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

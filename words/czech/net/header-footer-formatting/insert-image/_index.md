@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení obrázku do záhlaví dokumentu Word
 
 Aspose.Words pro .NET zjednodušuje zpracování dokumentů Word tím, že umožňuje vývojářům automatizovat úkoly, jako je vkládání obrázků do záhlaví. Tento tutoriál ukazuje, jak pomocí tříd Document a DocumentBuilder přidat obrázek s přesným zarovnáním, rozměry a možnostmi obtékání do primárního záhlaví dokumentu Word. Proces je přímočarý, takže je ideální pro vývojáře, kteří chtějí dynamicky vylepšovat šablony dokumentů. Díky podrobným krokům a ukázkovému kódu budete moci tuto funkci bez námahy integrovat do svých aplikací .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 
 Chcete-li začít s Aspose.Words pro .NET, postupujte podle těchto jednoduchých kroků:  
@@ -51,12 +39,3 @@ Chcete-li začít s Aspose.Words pro .NET, postupujte podle těchto jednoduchýc
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

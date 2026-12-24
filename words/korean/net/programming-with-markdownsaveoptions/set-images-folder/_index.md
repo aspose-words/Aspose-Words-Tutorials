@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 폴더 설정
 
 ## 소개
@@ -121,15 +115,3 @@ Aspose.Words for .NET을 사용하여 표 콘텐츠 정렬을 적용한 Word 문
 ### Aspose.Words에 대한 더 많은 예제와 문서는 어디에서 찾을 수 있나요?
 
 자세한 문서와 예제는 다음에서 찾을 수 있습니다. [Aspose 웹사이트](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

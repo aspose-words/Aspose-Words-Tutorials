@@ -46,10 +46,6 @@ title: 使用 Aspose.Words Java 创建饼图 – 完整分步指南
 url: /zh/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words Java 创建饼图 – 完整分步指南
 
 是否曾想过在 Java 中以编程方式 **创建饼图**，而不必与底层绘图 API 纠缠？你并非唯一有此需求的开发者。许多开发者需要快速的报告、仪表盘或自动化文档可视化，于是他们选择 Aspose.Words，因为它承担了繁重的工作。  
@@ -195,8 +191,3 @@ Aspose.Words 让图表插入只需一行代码。这里我们请求一个 400 
 - [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
 - [如何使用 Aspose.Words for Java 创建 PDF 文档 | Document Processing API](/words/english/java/)
 - [如何使用 Aspose.Words for Java 为文档添加水印](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

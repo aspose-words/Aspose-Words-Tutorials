@@ -34,10 +34,6 @@ title: How to create blank Word document with grouped shapes
 url: /java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create blank Word document with grouped shapes
 
 If you need to **create blank Word document** that contains custom graphics, this guide shows you exactly how. You’ll learn to **insert rectangle shape**, **group multiple shapes**, and **add shapes to group** using Aspose.Words for .NET.
@@ -209,16 +205,9 @@ Experiment with different shape properties, group hierarchies, and export format
 
 *Remember*: grouping shapes is a powerful way to keep your Word documents tidy and your code maintainable. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Сохранить документ в формате Markdown с пом�
 url: /ru/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ как Markdown – Полный учебный курс
 
 Когда‑то вам нужно было **сохранить документ как markdown**, но вы не знали, как правильно разместить изображения, CSS‑файлы и другие внешние ресурсы? Вы не одиноки. Во многих проектах разработчики экспортируют Word или HTML‑контент в Markdown и сталкиваются с битой ссылкой, потому что ресурсы не были сохранены или их URI не были переписаны.
@@ -244,8 +240,3 @@ Callback обрабатывает ресурсы по одному, поэтом
 Счастливого кодинга, и пусть ваш Markdown всегда остаётся чистым!
 
 ![Диаграмма, показывающая поток от исходного документа к Markdown с папкой ресурсов – Сохранить документ как Markdown](https://example.com/placeholder-diagram.png "Диаграмма потока Сохранить документ как Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

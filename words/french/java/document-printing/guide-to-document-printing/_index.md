@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guide d'impression de documents
-
 
 ## Introduction
 
@@ -181,8 +174,6 @@ L'impression de documents avec Aspose.Words pour Java trouve une application dan
 
 ### Intégration de l'impression de documents dans les applications Java
 
-
-
 Les développeurs peuvent intégrer l’impression de documents dans leurs applications Java, ce qui permet aux utilisateurs de générer plus facilement des copies imprimées de documents importants.
 
 ### Impression automatisée de documents
@@ -214,13 +205,3 @@ Aspose.Words pour Java vous permet de spécifier les pages ou les plages de page
 ### Aspose.Words pour Java prend-il en charge l'impression recto verso ?
 
 Oui, Aspose.Words pour Java propose des options d'impression recto verso, vous permettant d'imprimer sur les deux faces du papier.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

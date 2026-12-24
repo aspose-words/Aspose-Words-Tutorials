@@ -64,10 +64,6 @@ title: Μετατροπή docx σε pdf σε Java και δημιουργία PD
 url: /el/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή docx σε pdf σε Java και δημιουργία PDF/UA
 
 Αν χρειάζεστε **convert docx to pdf** και θέλετε να εγγυηθείτε ότι το παραγόμενο αρχείο πληροί τα πρότυπα προσβασιμότητας PDF/UA 1.0, βρίσκεστε στο σωστό μέρος. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα ένα πλήρες, έτοιμο προς εκτέλεση παράδειγμα Java που **δημιουργεί ένα προσβάσιμο PDF**, **αποθηκεύει ένα έγγραφο Word ως PDF**, και δείχνει πώς να **export docx to pdf** με λίγες μόνο γραμμές κώδικα. Θα μάθετε επίσης γιατί κάθε ρύθμιση είναι σημαντική για χρήστες που βασίζονται σε βοηθητικές τεχνολογίες.
@@ -276,8 +272,3 @@ public class PdfUaDemo {
 - [Δημιουργία Προσβάσιμου PDF Βήμα‑Βήμα Οδηγός για τη Μετατροπή Word Σε](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
 - [Εξαγωγή Docx σε Pdf Πλήρης Οδηγός για τη Δημιουργία Προσβάσιμου Pdf](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Δημιουργία Προσβάσιμου Pdf από Word με Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

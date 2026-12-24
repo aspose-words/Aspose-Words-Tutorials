@@ -25,10 +25,6 @@ title: Hur man bäddar in bilder vid konvertering från Word till Markdown – K
 url: /sv/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in bilder vid konvertering av Word till Markdown – Komplett guide
 
 Har du någonsin funderat **hur man bäddar in bilder** i en Markdown‑fil som du genererar från ett Word‑dokument? Kanske har du provat en snabb export, bara för att sluta med en massa hängande bildfiler och trasiga länkar. Det är ett vanligt problem—särskilt när du behöver en enda, portabel `.md` som du kan släppa in i en static‑site‑generator eller ett GitHub‑README.
@@ -246,8 +242,3 @@ Aspose’s `MarkdownSaveOptions` avger redan GFM‑kompatibel syntax. Det enda e
 Absolut. Samma `ResourceSavingCallback` fungerar för `HtmlSaveOptions`. Byt bara ut options‑klassen och behåll Base64‑logiken.
 
 ##
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

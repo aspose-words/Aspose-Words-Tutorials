@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa en enskild diagramdatapunkt i ett diagram
 
 ## Introduktion
@@ -149,14 +143,3 @@ Du kan ta bort en datapunkt genom att ställa in dess synlighet till falskt med 
 ### Är det möjligt att animera datapunkter i diagrammet?
 
 Aspose.Words för .NET stöder inte animering för diagramdatapunkter. Du kan dock skapa animerade diagram med andra verktyg och bädda in dem i dina Word-dokument.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

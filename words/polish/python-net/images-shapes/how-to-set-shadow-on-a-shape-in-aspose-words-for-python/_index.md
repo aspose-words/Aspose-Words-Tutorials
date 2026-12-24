@@ -36,10 +36,6 @@ title: Jak ustawić cień na kształcie w Aspose.Words dla Pythona
 url: /pl/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić cień na kształcie w Aspose.Words for Python
 
 Jeśli potrzebujesz **jak ustawić cień** dla obiektu rysunkowego, ten przewodnik pokazuje kompletny proces. Zobaczysz, jak dodać cień do kształtu, skonfigurować rozmycie, offset i kolor cienia oraz zapisać zaktualizowany dokument bez opuszczania kodu.
@@ -212,8 +208,3 @@ Masz teraz kompletną, działającą rozwiązanie dla **jak ustawić cień** na
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Dodaj cień do kształtu w Word – Kompletny przewodnik Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

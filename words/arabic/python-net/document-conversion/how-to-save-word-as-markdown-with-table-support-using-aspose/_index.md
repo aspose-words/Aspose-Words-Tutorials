@@ -35,10 +35,6 @@ title: كيفية حفظ Word كملف markdown مع دعم الجداول با�
 url: /ar/python/document-conversion/how-to-save-word-as-markdown-with-table-support-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تحفظ مستند Word كملف markdown مع دعم الجداول باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **حفظ Word كملف markdown** مع الحفاظ على تخطيطات الجداول، يوضح لك هذا الدليل الطريقة بالضبط. من خلال ضبط خيارات حفظ Markdown يمكنك أيضًا **تصدير الجداول كـ HTML**، مما يمنحك ملف markdown نظيفًا يعرض الجداول بشكل صحيح في معظم عارضات markdown.
@@ -167,8 +163,3 @@ md_opts.markdown_export_as_html = aw.saving.MarkdownExportAsHtml.NONE
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

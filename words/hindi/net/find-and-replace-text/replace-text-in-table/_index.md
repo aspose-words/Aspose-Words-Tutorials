@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # तालिका में पाठ बदलें
 
 ## परिचय
@@ -111,14 +105,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceTextInTable.docx");
 
 ### यदि प्रतिस्थापित किये जाने वाले पाठ में विशेष वर्ण हों तो क्या होगा?
 विशेष वर्णों को .NET के लिए Aspose.Words द्वारा प्रदान की गई उपयुक्त विधियों का उपयोग करके सही ढंग से एस्केप या प्रबंधित किया जाना चाहिए।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

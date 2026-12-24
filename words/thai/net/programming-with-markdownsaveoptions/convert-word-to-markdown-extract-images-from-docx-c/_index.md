@@ -22,10 +22,6 @@ title: แปลง Word เป็น Markdown และดึงรูปภา
 url: /th/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-from-docx-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Word เป็น Markdown และแยกรูปภาพจาก DOCX (C#)
 
 เคยต้องการ **แปลง Word เป็น Markdown** แต่เจอปัญหารูปภาพที่หายไปอย่างลึกลับหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น static site generators, documentation pipelines, หรือ headless CMS—คุณต้องการข้อความ markdown **และ** รูปภาพต้นฉบับที่จัดเก็บอย่างเป็นระเบียบในโฟลเดอร์ *assets*.
@@ -209,9 +205,3 @@ Callback จะรับ **ทรัพยากรใดก็ได้** ค�
 - **ใช้ชื่อไฟล์ที่มีความหมาย** – หากต้องการชื่อรูปภาพที่มนุษย์อ่านได้ ให้ดึง `AltText` ดั้งเดิม (ถ้ามี) จาก `args.ResourceFileName` แล้วนำมาใช้  
 - **การควบคุมเวอร์ชัน** – เก็บเฉพาะ markdown ใน repository; โฟลเดอร์ assets สามารถสร้างได้ในขั้นตอน CI ทำให้ repository มีขนาดเบา  
 - **ประสิทธิภาพ** – สำหรับเอกสารขนาดใหญ่ ควรพิจารณา stream ผลลัพธ์โดยตั้งค่า `markdownOptions.SaveFormat = SaveFormat.Markdown;` แล้วเขียนไปยัง `MemoryStream` ก่อน  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

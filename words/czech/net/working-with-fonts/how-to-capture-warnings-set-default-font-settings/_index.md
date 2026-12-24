@@ -23,10 +23,6 @@ title: Jak zachytit varování – nastavit výchozí nastavení písma
 url: /cs/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zachytit varování – nastavit výchozí nastavení písma
 
 **Jak zachytit varování** je běžná potřeba při práci s Aspose.Words, zejména pokud vaše dokumenty závisí na konkrétních písmech, která nemusí být na cílovém počítači k dispozici. Už jste někdy otevřeli DOCX a přemýšleli, proč vypadá rozvržení špatně? Odpověď je často skryta ve varování o chybějícím písmu.  
@@ -203,8 +199,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **Neobjeví se žádná varování**, i když vypadá rozvržení špatně | Dokument může používat *vložená* písma, která Aspose.Words vykresluje bez substituce. | Zkontrolujte `Document.HasEmbeddedFonts` a zvažte extrakci vložených písem, pokud je potřebujete na jiném počítači. |
 | **Více varování pro |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

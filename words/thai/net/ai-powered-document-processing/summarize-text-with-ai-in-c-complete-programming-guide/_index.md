@@ -35,10 +35,6 @@ title: สรุปข้อความด้วย AI ใน C# – คู่�
 url: /th/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สรุปข้อความด้วย AI ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าคุณจะ **สรุปข้อความด้วย AI** ได้อย่างไรโดยไม่ต้องออกจาก IDE ของคุณ? บางทีคุณอาจมีกองรายงานในรูปแบบ *.docx* และต้องการสรุปย่อสำหรับผู้บริหารอย่างรวดเร็ว ข่าวดีคือคุณสามารถทำทั้งหมดนี้ใน C# — โหลดไฟล์ Word, เรียกใช้ AI summarizer, และพิมพ์สรุปสั้น ๆ จำนวนห้าประโยคที่เรียบร้อย.
@@ -282,8 +278,3 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 - [เอกสาร Word - ค้นหาและแทนที่ข้อความ](/words/english/net/find-and-replace-text/)
 - [Ranges ดึงข้อความในเอกสาร Word](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [คัดลอกข้อความที่ทำเครื่องหมายในเอกสาร Word](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

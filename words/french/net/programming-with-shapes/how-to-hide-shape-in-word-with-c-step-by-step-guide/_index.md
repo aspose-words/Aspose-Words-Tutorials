@@ -47,10 +47,6 @@ title: Comment masquer une forme dans Word avec C# – Guide étape par étape
 url: /fr/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment masquer une forme dans Word – Tutoriel complet C#
 
 Vous êtes-vous déjà demandé **comment masquer une forme** dans un fichier Word sans la supprimer manuellement ? Vous n'êtes pas le seul. Dans de nombreux scénarios de génération de rapports automatisés, vous souhaiterez conserver un graphique de remplacement pour des raisons de mise en page tout en l'empêchant d'apparaître dans le PDF ou le DOCX final que vous envoyez aux clients.  
@@ -222,8 +218,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Créer une forme groupée dans un document Word avec Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Créer une forme rectangulaire dans Word avec Aspose.Words – Guide étape par étape](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

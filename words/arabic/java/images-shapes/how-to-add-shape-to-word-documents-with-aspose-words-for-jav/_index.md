@@ -52,10 +52,6 @@ title: كيفية إضافة شكل إلى مستندات Word باستخدام 
 url: /ar/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة شكل إلى مستندات Word باستخدام Aspose.Words for Java
 
 إذا كنت بحاجة إلى **إضافة شكل إلى مستندات Word** برمجياً، فإن Aspose.Words for Java يجعل ذلك بسيطًا. في هذا الدليل ستتعلم **كيفية إدراج شكل**، والتحكم في رؤيته، و**كيفية إخفاء الشكل** بحيث يبدو الملف النهائي تمامًا كما تتوقع.
@@ -227,8 +223,3 @@ builder.write("Confidential");
 - [إنشاء مستند Word برمجيًا، إضافة وإخفاء شكل في Java باستخدام Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [كيفية إخفاء شكل في مستند Word باستخدام Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [إنشاء مستند Word .docx فارغ وإضافة شكل مستطيل مخفي باستخدام Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

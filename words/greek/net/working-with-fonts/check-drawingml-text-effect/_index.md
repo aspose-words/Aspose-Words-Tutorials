@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος εφέ κειμένου DrawingML
 
 ## Εισαγωγή
@@ -90,7 +84,6 @@ Console.WriteLine(runFont.HasDmlEffect(TextDmlEffect.Fill));
 
 Συγχαρητήρια! Μόλις μάθατε πώς να ελέγχετε για εφέ κειμένου DrawingML σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για .NET. Αυτή η ισχυρή λειτουργία σάς επιτρέπει να ανιχνεύετε και να χειρίζεστε μέσω προγραμματισμού εξελιγμένη μορφοποίηση κειμένου, παρέχοντάς σας μεγαλύτερο έλεγχο στις εργασίες επεξεργασίας εγγράφων σας.
 
-
 ## Συχνές ερωτήσεις
 
 ### Τι είναι ένα εφέ κειμένου DrawingML;
@@ -107,14 +100,3 @@ Console.WriteLine(runFont.HasDmlEffect(TextDmlEffect.Fill));
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Words για .NET;
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση στο [Σελίδα τεκμηρίωσης Aspose.Words για .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

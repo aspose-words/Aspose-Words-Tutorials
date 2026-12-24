@@ -24,10 +24,6 @@ title: Πώς να φορτώσετε DOCX σε C# – Πλήρης οδηγός
 url: /el/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε DOCX σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να φορτώσετε docx** αρχεία σε μια εφαρμογή .NET χωρίς να τρελαίνεστε με τα ελλιπή γραμματοσειρές; Δεν είστε ο μόνος. Σε πολλά πραγματικά έργα, ένα έγγραφο Word φτάνει με μια σειρά προσαρμοσμένων γραμματοσειρών που δεν είναι εγκατεστημένες στον διακομιστή, και όλο το σύστημα σπάει ή φαίνεται άσχημο.  
@@ -239,8 +235,3 @@ using (FileStream stream = File.OpenRead("input.docx"))
 ---
 
 ![Diagram showing how to load docx with custom font settings](/images/how-to-load-docx.png "how to load docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

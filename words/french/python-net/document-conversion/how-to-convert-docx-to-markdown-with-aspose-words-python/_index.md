@@ -34,10 +34,6 @@ title: Comment convertir un docx en markdown avec Aspose.Words (Python)
 url: /fr/python/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir un docx en markdown avec Aspose.Words (Python)
 
 Si vous devez **convertir un docx en markdown**, ce guide vous montre une solution complète, prête à l’emploi. En utilisant Aspose.Words pour Python, vous pouvez **enregistrer un document Word au format markdown** et même **exporter du LaTeX depuis un document Word** lorsqu’il contient Office Math. Les étapes sont courtes, le code est autonome, et vous verrez exactement le résultat attendu.
@@ -213,8 +209,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to export markdown from a Word document with Aspose.Words](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
 - [How to save docx as markdown with LaTeX using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
 - [How to convert markdown to docx with Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

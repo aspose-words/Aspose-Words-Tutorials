@@ -22,10 +22,6 @@ title: วิธีตั้งความละเอียดเมื่อ�
 url: /th/net/programming-with-imagesaveoptions/how-to-set-resolution-when-converting-word-to-png-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งความละเอียดเมื่อแปลง Word เป็น PNG – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **how to set resolution** สำหรับการส่งออก PNG แล้วได้ภาพเบลอหรือไม่? คุณไม่ได้เป็นคนเดียว ในบทแนะนำนี้เราจะอธิบายขั้นตอนที่แน่นอนเพื่อ **convert word to png** ด้วยคุณภาพคมชัด เหมือนคริสตัล โดยใช้ Aspose.Words สำหรับ .NET  
@@ -246,8 +242,3 @@ dotnet run
 ในคู่มือนี้เราได้ตอบ **how to set resolution** สำหรับการส่งออก PNG, แสดงขั้นตอนครบถ้วนของ **convert word to png**, และแสดงวิธี **export word as image** ด้วยการจัด layout แบบ **Grid** ไม่ว่าคุณจะสร้างบริการพรีวิวเอกสาร, ระบบรายงานอัตโนมัติ, หรือแค่ต้องการภาพหน้าจอของไฟล์ Word อย่างรวดเร็ว ขั้นตอนข้างต้นให้คุณควบคุม DPI, layout, และรูปแบบได้อย่างเต็มที่.
 
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลอง **convert docx to image** ด้วยเธรดขนานสำหรับงานแบชขนาดใหญ่, หรือทดลองตัวเลือก `PageLayout` ต่างๆ เช่น `SinglePage` และ `Flow`. คุณยังสามารถรวมเข้ากับ ASP.NET Core API เพื่อให้ผู้ใช้อัปโหลด DOCX และทันที
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

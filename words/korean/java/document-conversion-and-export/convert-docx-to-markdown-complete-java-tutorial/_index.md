@@ -84,10 +84,6 @@ title: DOCX를 Markdown으로 변환 – 완전한 Java 튜토리얼
 url: /ko/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 Markdown으로 변환 – 완전한 Java 튜토리얼
 
 워드 파일 안에 포함된 그림을 잃지 않고 **DOCX를 Markdown으로 변환**하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—문서 생성기, 정적 사이트 파이프라인, 혹은 단순히 보고서를 백업하는 경우—개발자들은 `.docx`를 깔끔한 Markdown으로 변환하면서 모든 삽입된 이미지를 그대로 유지할 수 있는 신뢰할 수 있는 방법이 필요합니다.
@@ -256,8 +252,3 @@ DPI, 폴더 레이아웃을 조정하거나 Base64 삽입으로 전환하는 등
 - [DOCX를 Markdown으로 변환 – Aspose.Words로 수학 방정식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [DOCX 변환 시 Markdown에 이미지 삽입하는 방법](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Word에서 LaTeX 내보내기: DOCX를 Markdown으로 변환하고 PDF로 저장하는 방법](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

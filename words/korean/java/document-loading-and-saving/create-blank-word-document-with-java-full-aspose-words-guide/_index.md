@@ -53,10 +53,6 @@ title: Java로 빈 워드 문서 만들기 – Aspose.Words 완전 가이드
 url: /ko/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 빈 Word 문서 만들기 – 전체 Aspose.Words 가이드
 
 프로그래밍으로 **빈 Word 문서를 만드는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 보고서 템플릿을 위한 깔끔한 캔버스가 필요하거나 메일 병합 엔진을 구축하고 있든, 빈 문서부터 시작하는 것이 모든 Word 자동화 프로젝트의 첫 단계입니다.
@@ -233,8 +229,3 @@ public class ShapeVisibilityDemo {
 
 - [Create Word Document Java – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Word 문서 처리 종합 가이드](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

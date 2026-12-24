@@ -36,10 +36,6 @@ title: Wstaw przycisk polecenia do dokumentu przy użyciu kontrolek ActiveX
 url: /pl/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw przycisk polecenia do dokumentu przy użyciu kontrolek ActiveX
 
 Jeśli potrzebujesz **wstawić przycisk polecenia** do dokumentu, ten tutorial pokazuje kompletny proces. Zobaczysz, jak dodać interaktywny przycisk, ustawić jego etykietę i osadzić kontrolkę ActiveX przy użyciu kilku linii kodu.
@@ -201,8 +197,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wstawić przycisk ActiveX w Word – Ustaw etykietę przycisku](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [Jak ustawić pozycję przycisku w dokumencie Word przy użyciu Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Utwórz pusty dokument Word i dodaj przycisk ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

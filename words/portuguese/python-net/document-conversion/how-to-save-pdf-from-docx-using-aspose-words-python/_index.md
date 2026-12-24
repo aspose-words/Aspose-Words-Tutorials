@@ -37,10 +37,6 @@ title: Como salvar PDF a partir de DOCX usando Aspose.Words (Python)
 url: /pt/python/document-conversion/how-to-save-pdf-from-docx-using-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar PDF a partir de DOCX usando Aspose.Words (Python)
 
 Se você precisa **how to save pdf** de um arquivo DOCX, este guia oferece uma solução completa e pronta‑para‑executar. Seja construindo um serviço de geração de documentos ou automatizando a exportação de relatórios, você aprenderá como **save docx as pdf**, controlar o tratamento de formas e concluir com um PDF limpo. Você verá todo o fluxo de trabalho — desde o carregamento do documento Word de origem até a configuração das opções de salvamento PDF que determinam **how to export shapes** — e terminará gravando o arquivo PDF no disco. Nenhuma ferramenta externa é necessária além da biblioteca Aspose.Words para Python.
@@ -213,8 +209,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como converter Word para PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Converter DOCX para PDF em Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Como carregar HTML e salvar como DOCX usando Aspose.Words para Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

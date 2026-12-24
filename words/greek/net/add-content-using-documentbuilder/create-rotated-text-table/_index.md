@@ -82,23 +82,11 @@ og_description: Βήμα‑βήμα κώδικας για τη δημιουργ�
 og_image_alt: Στιγμιότυπο που δείχνει ένα έγγραφο Word με έναν πίνακα που έχει σταθερά πλάτη στηλών, περιστρεφόμενο κείμενο στα κελιά και καθορισμένα ύψη γραμμών, δημιουργημένο με το Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Πίνακα με Περιστρεφόμενο Κείμενο σε Έγγραφο Word χρησιμοποιώντας το Aspose.Words
 Αυτό το σεμινάριο δείχνει πώς να δημιουργήσετε ένα έγγραφο Word και να προσθέσετε έναν πίνακα του οποίου οι στήλες έχουν σταθερά πλάτη, οι γραμμές ακριβές ύψη και το κείμενο των κελιών περιστρέφεται κατακόρυφα. Θα μάθετε πώς να ορίζετε κατακόρυφη στοίχιση, να εφαρμόζετε προσανατολισμό κειμένου, να γεμίζετε κάθε κελί με περιεχόμενο και, τέλος, να αποθηκεύετε το έγγραφο — όλα με το Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -136,12 +124,3 @@ A: Ναι — ορίστε `builder.RowFormat.Height` και `builder.RowFormat.
 
 **Q: Πώς μπορώ να επαναφέρω τον προσανατολισμό κειμένου στην προεπιλογή μετά τη χρήση του `TextOrientation.Upward` ή `Downward`;**  
 A: Επαναφέρετε τον προσανατολισμό αναθέτοντας `builder.CellFormat.Orientation = TextOrientation.Horizontal;` πριν γράψετε στο επόμενο κελί.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

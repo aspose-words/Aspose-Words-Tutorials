@@ -51,10 +51,6 @@ title: Cara mengedit pemisah catatan kaki di Java dengan Aspose.Words
 url: /id/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengedit pemisah catatan kaki di Java dengan Aspose.Words
 
 Jika Anda perlu **mengedit pemisah catatan kaki** dalam dokumen Word, panduan ini menunjukkan secara tepat cara melakukannya di Java. Baik Anda ingin **mengubah pemisah catatan kaki** menjadi tanda hubung, bintang, atau **kata pemisah khusus** apa pun, langkah-langkah di bawah ini mencakup semua yang Anda perlukan.
@@ -260,8 +256,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Sisipkan Pemisah Gaya Dokumen di Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Dapatkan Pemisah Gaya Paragraf dalam Dokumen Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

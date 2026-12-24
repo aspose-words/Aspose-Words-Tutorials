@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 替換頁尾中的文字
 
 ## 介紹
@@ -114,14 +108,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceTextInFooter.docx");
 
 ### 如何處理文件中的多個頁尾？
 如果您的文件有多個部分且頁腳不同，請遍歷每個部分並單獨對每個頁腳套用文字替換。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

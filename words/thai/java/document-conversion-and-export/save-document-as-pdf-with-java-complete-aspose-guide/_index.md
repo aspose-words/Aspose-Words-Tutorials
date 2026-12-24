@@ -22,10 +22,6 @@ title: บันทึกเอกสารเป็น PDF ด้วย Java �
 url: /th/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น pdf ด้วย Java – คู่มือ Aspose ฉบับสมบูรณ์
 
 เคยต้อง **บันทึกเอกสารเป็น pdf** แต่ไม่แน่ใจว่าห้องสมุดใดให้ความเร็วและความแม่นยำที่คุณต้องการหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนามักถามว่า *วิธีแปลง docx เป็น pdf* อย่างไรโดยไม่เสียรูปแบบ  
@@ -207,8 +203,3 @@ A: Apache POI สามารถอ่าน DOCX ได้ แต่ไม่�
 มีสถานการณ์การแปลงที่ซับซ้อนหรือบั๊กที่แก้ไม่ไหว? แสดงความคิดเห็นและมาช่วยกันแก้ไขกันเถอะ. Happy coding, และสนุกกับ PDF ที่คุณสร้างใหม่!  
 
 ![save document as pdf workflow diagram](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

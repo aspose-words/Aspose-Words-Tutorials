@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปรียบเทียบความละเอียดในเอกสาร Word
 
 ต่อไปนี้เป็นคู่มือทีละขั้นตอนในการอธิบายโค้ดต้นฉบับ C# ด้านล่าง ซึ่งใช้คุณลักษณะ Compare Granularity ในเอกสาร Word ของ Aspose.Words สำหรับ .NET
@@ -115,14 +109,3 @@ A: Aspose.Words สำหรับ .NET มีระดับความละ�
 #### ถาม: ฉันจะตีความผลการเปรียบเทียบด้วยรายละเอียดระดับอักขระได้อย่างไร
 
 A: ด้วยความละเอียดระดับอักขระ อักขระแต่ละตัวในเอกสารที่เปรียบเทียบจะได้รับการวิเคราะห์ความแตกต่าง ผลการเปรียบเทียบจะแสดงการเปลี่ยนแปลงในระดับอักขระแต่ละตัว รวมถึงการเพิ่ม การลบ และการแก้ไข
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

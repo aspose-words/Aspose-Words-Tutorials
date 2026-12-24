@@ -63,10 +63,6 @@ title: Skapa ett tomt Word‑dokument med en dold ellipsform
 url: /sv/java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett tomt Word-dokument med en dold ellipsform
 
 Om du behöver **skapa ett tomt Word-dokument** som innehåller en form som du inte vill ska visas i layouten, visar den här guiden exakt hur du gör. Genom att använda Aspose.Words för .NET kan du programatiskt infoga en ellips och sedan dölja formen så att dokumentet förblir visuellt tomt samtidigt som det behåller formdata.
@@ -236,8 +232,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

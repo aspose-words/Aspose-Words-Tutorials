@@ -35,10 +35,6 @@ title: Aspose.Words for Java ile boş Word belgesi nasıl oluşturulur
 url: /tr/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java ile boş Word belgesi oluşturma
 
 Programmatically **boş bir Word belgesi oluşturmanız** gerekiyorsa, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm gösterir. **Düz metin içerik denetimi** eklemeyi, ona anlamlı bir başlık vermeyi, yer tutucu metin sağlamayı ve sonunda **docx'i** diske **kaydetmeyi** Aspose.Words for Java kütüphanesiyle nasıl yapacağınızı göreceksiniz.
@@ -213,8 +209,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java ile düz metin dosyası oluşturma](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Aspose.Words for Java ile Su İşareti Ekleme – Belge Dönüştürme ve Dışa Aktarma](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

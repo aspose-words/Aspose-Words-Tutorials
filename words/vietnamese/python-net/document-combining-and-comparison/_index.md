@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết hợp và so sánh tài liệu
 
 ## Giới thiệu về việc kết hợp và so sánh tài liệu với Aspose.Words
@@ -48,13 +42,3 @@ Tạo mục lục thân thiện với người đọc bằng Aspose.Words for Py
 Bảo mật tài liệu của bạn bằng tính năng bảo vệ nâng cao bằng Aspose.Words for Python. Tìm hiểu cách thêm mật khẩu, mã hóa nội dung, áp dụng chữ ký số và nhiều tính năng khác.
 ### [Quản lý chữ ký số và xác thực](./manage-digital-signatures/)
 Tìm hiểu cách quản lý chữ ký số và đảm bảo tính xác thực của tài liệu bằng Aspose.Words cho Python. Hướng dẫn từng bước có mã nguồn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

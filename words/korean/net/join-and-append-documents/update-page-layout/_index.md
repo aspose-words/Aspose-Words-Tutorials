@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 페이지 레이아웃 업데이트
 
 ## 소개
@@ -115,7 +109,6 @@ doc.Save(dataDir + "Document.UpdatePageLayout.2.pdf");
 
 Aspose.Words for .NET을 사용하여 Word 문서의 페이지 레이아웃을 업데이트하면 문서가 원하는 대로 정확하게 표시되도록 할 수 있습니다. 다음 단계에 따라 문서를 로드하고, 수정 사항을 적용하고, 레이아웃을 업데이트하고, 변경 사항을 원활하게 저장할 수 있습니다. 글꼴을 조정하거나, 방향을 변경하거나, 여백을 조정하든 이 프로세스는 문서의 시각적 무결성을 유지하는 데 도움이 됩니다.
 
-
 ## 자주 묻는 질문
 
 ### Aspose.Words for .NET은 무엇에 사용되나요?  
@@ -132,14 +125,3 @@ Aspose는 라이브러리의 무료 평가판 버전을 제공하며 이를 얻�
 
 ### Aspose.Words for .NET에 대한 지원은 어디에서 받을 수 있나요?  
 다음을 통해 지원을 받을 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

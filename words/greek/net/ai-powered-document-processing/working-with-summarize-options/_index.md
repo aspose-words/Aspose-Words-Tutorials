@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με επιλογές σύνοψης
 
 ## Εισαγωγή
@@ -124,14 +118,3 @@ multiDocumentSummary.Save(ArtifactsDir + "AI.AiSummarize.Multi.docx");
 
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα;
 Εάν αντιμετωπίζετε οποιοδήποτε πρόβλημα ή έχετε ερωτήσεις, επισκεφθείτε την [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8/) για καθοδήγηση.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

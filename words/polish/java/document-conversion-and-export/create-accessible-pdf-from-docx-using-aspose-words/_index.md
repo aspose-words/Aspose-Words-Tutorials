@@ -57,10 +57,6 @@ title: Jak zapisać dokument Word jako PDF i uczynić go dostępnym przy użyciu
 url: /pl/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Word jako PDF i uczynić go dostępny przy użyciu Aspose
 
 Jeśli potrzebujesz **zapisać Word jako PDF** zapewniając, że powstały plik działa z czytnikami ekranu, trafiłeś we właściwe miejsce. W tym samouczku przekonwertujemy DOCX na PDF, otagujemy pływające kształty pod kątem dostępności i wygenerujemy PDF zgodny z WCAG 2.1 AA. Zobaczysz również, dlaczego flaga `setExportFloatingShapesAsInlineTag(true)` jest kluczowym ustawieniem dla uzyskania dostępnego wyniku.
@@ -219,9 +215,3 @@ Teraz wiesz, jak **zapisać Word jako PDF** zapewniając pełną dostępność P
 - [Konwertuj Word do PDF przy użyciu Aspose.Words for Java API konwersji dokumentów](/words/java/document-converting/)
 - [Konwertuj DOCX do PDF w Javie przy użyciu Aspose.Words – używanie konwersji dokumentów](/words/java/document-converting/using-document-converting/)
 - [Dodaj znak wodny do dokumentów DOCX przy użyciu Aspose.Words for Java – konwersja i eksport](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

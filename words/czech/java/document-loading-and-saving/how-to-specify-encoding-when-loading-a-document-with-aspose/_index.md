@@ -54,10 +54,6 @@ title: Jak specifikovat kódování při načítání dokumentu pomocí Aspose.W
 url: /cs/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak specifikovat kódování při načítání dokumentu pomocí Aspose.Words pro Java
 
 Pokud potřebujete **jak specifikovat kódování** pro zdrojový soubor v Javě, tento tutoriál vám ukáže přesné kroky. Ať už dokument používá Big5, UTF‑8 nebo jinou znakovou sadu, můžete řídit proces čtení pomocí `LoadOptions`. Na konci průvodce pochopíte, proč je kódování znaků důležité, jak použít metodu `setEncoding` a jak ověřit, že se dokument načte správně.
@@ -270,8 +266,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést RTF text s kódováním UTF-8 v Javě pomocí Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Jak nastavit možnosti v Aspose.Words pro Java – kompletní průvodce](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Obnovení poškozeného DOCX dokumentu Word pomocí Aspose.Words LoadOptions – průvodce pro Javu](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

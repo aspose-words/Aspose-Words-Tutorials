@@ -22,10 +22,6 @@ title: 如何从 Word 导出 Markdown – 完整指南
 url: /zh/java/document-conversion-and-export/how-to-export-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 导出 Markdown – 完整指南
 
 是否曾经想过 **如何从 Word 文档导出 markdown** 而不丢失任何嵌入的图片？你并不是唯一的。许多开发者在需要一个干净的 Markdown 文件和整洁的图片文件夹用于静态站点生成器、文档站点或 GitHub README 文件时，都会碰壁。  
@@ -231,8 +227,3 @@ public class Main {
 ---  
 
 ![展示如何从 Word 导出 markdown 的示意图——从 DOCX 到 Markdown，图片位于子文件夹的流程](https://example.com/placeholder.png "如何导出 markdown 图示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

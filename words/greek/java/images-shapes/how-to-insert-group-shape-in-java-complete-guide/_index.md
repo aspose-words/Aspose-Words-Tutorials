@@ -63,10 +63,6 @@ title: πώς να εισάγετε ομαδικό σχήμα στη Java – Π
 url: /el/java/images-shapes/how-to-insert-group-shape-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να εισάγετε σχήμα ομάδας σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εισάγετε σχήμα ομάδας** σε ένα έγγραφο Word χρησιμοποιώντας Java; Δεν είστε ο μόνος. Είτε δημιουργείτε έναν γεννήτρια αναφορών είτε έναν δυναμικό δημιουργό φυλλαδίων, η ομαδοποίηση σχημάτων διατηρεί τη διάταξη σας τακτική και τον κώδικά σας διαχειρίσιμο.
@@ -228,8 +224,3 @@ doc.save("GroupShapeDemo.pdf", SaveFormat.PDF);
 - [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Δημιουργία σχήματος ορθογωνίου στο Word με Aspose.Words – Οδηγός βήμα‑βήμα](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

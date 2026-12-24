@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menangani Opsi Spasi
 
 ## Perkenalan
@@ -120,14 +114,3 @@ Aspose.Words terutama berfokus pada spasi awal dan akhir. Untuk penanganan spasi
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words untuk .NET?  
 Anda dapat mengunjungi [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/) untuk informasi dan sumber daya yang lebih rinci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

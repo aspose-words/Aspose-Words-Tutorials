@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การผสานเซลล์แนวตั้งและแนวนอนในตารางด้วย Aspose.Words Java
 
 ## การแนะนำ
@@ -197,13 +190,3 @@ A2: Aspose.Words จัดการการจัดรูปแบบให้
 
 **คำถามที่ 3: มีข้อจำกัดในการรวมเซลล์เข้ากับรูปภาพหรือเนื้อหาที่ซับซ้อนหรือไม่**
 A3: ข้อความพื้นฐานทำงานได้อย่างราบรื่น แต่ต้องแน่ใจว่าองค์ประกอบที่ซับซ้อนจะรักษารูปแบบของมันเอาไว้ในระหว่างกระบวนการผสาน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

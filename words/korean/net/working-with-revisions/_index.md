@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 수정을 포함한 단어 처리
 
 수정 기능을 활용한 워드 프로세싱 튜토리얼은 Aspose.Words for .NET에서 수정 기능을 활용한 워드 프로세싱의 기능을 안내합니다. 이 튜토리얼에서는 Word 문서에서 수정 사항을 추가, 승인, 거부하고 확인하는 방법을 보여줍니다. 또한 수정 사항을 찾아보고, 각 수정 사항에 대한 자세한 정보를 검색하고, 수정 사항 병합과 같은 고급 작업을 수행하는 방법도 배웁니다.
@@ -33,14 +27,3 @@
 | [개정된 버전에 접근하세요](./access-revised-version/) Aspose.Words for .NET을 사용하여 수정된 문서에 액세스하고 표시하는 방법을 알아보세요. 원활한 문서 관리를 위한 단계별 가이드를 따라해 보세요. |
 | [추적된 문서에서 노드 이동](./move-node-in-tracked-document/) | Aspose.Words for .NET을 사용하여 추적 중인 Word 문서에서 노드를 이동하는 방법을 자세하고 단계별 가이드를 통해 알아보세요. 개발자에게 안성맞춤입니다. |
 | [모양 수정](./shape-revision/) | Aspose.Words for .NET을 사용하여 Word 문서에서 도형 수정을 처리하는 방법을 이 포괄적인 가이드를 통해 알아보세요. 변경 내용 추적, 도형 삽입 등의 기능을 완벽하게 익혀 보세요. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Jak vytvořit dokument Word v Javě pomocí Aspose.Words
 url: /cs/java/document-manipulation/how-to-create-a-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Word dokument v Javě s Aspose.Words
 
 Pokud potřebujete **vytvořit Word dokument v Javě**, tento tutoriál ukazuje kompletní proces od začátku až do konce. Naučíte se, jak vložit ovládací prvek prostého textu, přidat zástupný text, psát okolní text a nakonec **uložit dokument do souboru**.
@@ -238,7 +234,6 @@ Osvojením si těchto stavebních bloků můžete automatizovat prakticky jakýk
 
 ---
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -246,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Optimalizovat převod dokumentu na text s Aspose.Words Java: Ovládání efektivity a výkonu](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
 - [Vložit textové vstupní pole formuláře do Word dokumentu](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

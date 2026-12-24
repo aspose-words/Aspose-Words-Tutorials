@@ -35,10 +35,6 @@ title: Hogyan konvertáljunk docx-et txt-be Pythonban az Aspose.Words segítség
 url: /hu/python/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk docx-et txt-be Pythonban az Aspose.Words segítségével
 
 Ha gyorsan **convert docx to txt**-t szeretne végrehajtani, ez az útmutató egy teljes megoldást mutat be Pythonban. Megtanulja, hogyan **load word document python**, hogyan konfigurálja az UTF‑8 kódolást, és hogyan **export word document txt** csak néhány kódsorral.
@@ -185,8 +181,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Convert docx to txt – Teljes útmutató a Word egyszerű szövegként mentéséhez](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Word PDF-re útmutató: DOCX konvertálása PDF-be az Aspose.Words segítségével](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

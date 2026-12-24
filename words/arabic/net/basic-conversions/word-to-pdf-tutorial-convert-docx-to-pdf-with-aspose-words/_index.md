@@ -22,10 +22,6 @@ title: 'دليل تحويل Word إلى PDF: تحويل DOCX إلى PDF باست
 url: /ar/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تحويل Word إلى PDF – تحويل DOCX إلى PDF باستخدام C#
 
 هل تساءلت يوماً كيف تحول **دليل Word إلى PDF** إلى قطعة كود تعمل؟ ربما لديك مجموعة من ملفات *.docx* وتحتاجها بصيغة PDF، أو أنك تسعى لتلبية المتطلب الصعب المتمثل في إبقاء الأشكال العائمة داخل النص. باختصار، تريد طريقة موثوقة **لتحويل docx إلى pdf** دون أن تفقد أعصابك.
@@ -225,8 +221,3 @@ namespace WordToPdfDemo
 من هنا يمكنك التجربة—ربما إضافة علامة مائية، تشفير PDF، أو دمج التحويل في واجهة API ويب. الاحتمالات لا حصر لها، وبما أن الكود مكتمل ذاتيًا، يمكنك إدراجه في أي مشروع .NET الآن.
 
 هل لديك أسئلة إضافية؟ لا تتردد في التعليق أدناه أو استكشاف المواضيع ذات الصلة مثل **كيفية تحويل docx** في دالة سحابية، أو **حفظ word كـ pdf** باستخدام مكتبات أخرى مثل Open XML SDK. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

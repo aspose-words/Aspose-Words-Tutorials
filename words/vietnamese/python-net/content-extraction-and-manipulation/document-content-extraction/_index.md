@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất nội dung hiệu quả trong tài liệu Word
-
 
 ## Giới thiệu
 
@@ -122,14 +115,3 @@ Có, bạn có thể trích xuất nội dung từ cả phần đầu trang và 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho Python ở đâu?
 
 Để có tài liệu và tham khảo đầy đủ, hãy truy cập [đây](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

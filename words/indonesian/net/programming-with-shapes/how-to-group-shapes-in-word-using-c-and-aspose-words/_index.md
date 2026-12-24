@@ -36,10 +36,6 @@ title: Cara mengelompokkan bentuk di Word menggunakan C# dan Aspose.Words
 url: /id/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengelompokkan bentuk di Word menggunakan C# dan Aspose.Words
 
 Jika Anda perlu **mengelompokkan bentuk di Word** secara programatis, panduan ini menunjukkan cara melakukannya secara tepat. Anda akan melihat cara menambahkan persegi panjang, menambahkan elips, dan kemudian menggabungkannya menjadi satu bentuk grup menggunakan pustaka Aspose.Words untuk .NET.
@@ -203,16 +199,9 @@ Dari sini Anda dapat menjelajahi tipe bentuk tambahan, menerapkan styling, atau 
 
 Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

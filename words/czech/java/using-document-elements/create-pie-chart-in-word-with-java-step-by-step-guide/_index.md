@@ -59,10 +59,6 @@ title: Vytvořte koláčový graf ve Wordu pomocí Javy – krok za krokem
 url: /cs/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření koláčového grafu ve Wordu pomocí Javy – krok za krokem
 
 Pokud potřebujete **vytvořit koláčový graf ve Wordu** programově, tento návod vám přesně ukáže, jak to provést pomocí Javy a Aspose.Words. Naučíte se kompletní workflow, od vložení grafu po přidání datových bodů a otočení první výseče.
@@ -198,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

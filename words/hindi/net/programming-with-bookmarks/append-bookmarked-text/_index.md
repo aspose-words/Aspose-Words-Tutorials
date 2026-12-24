@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में बुकमार्क किया गया टेक्स्ट जोड़ें
 
 ## परिचय
@@ -130,14 +124,3 @@ dstDoc.Save("appended_document.docx");
 
 ### यदि मुझे किसी बुकमार्क से पाठ को किसी नए अनुभाग में जोड़ना हो तो क्या होगा?
 आप गंतव्य दस्तावेज़ में एक नया अनुभाग बना सकते हैं और वहां पाठ जोड़ सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

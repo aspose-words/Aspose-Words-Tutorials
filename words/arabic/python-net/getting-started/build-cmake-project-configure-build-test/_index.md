@@ -29,10 +29,6 @@ title: 'بناء مشروع CMake: التكوين، البناء والاختب�
 url: /ar/python/getting-started/build-cmake-project-configure-build-test/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # بناء مشروع CMake: التكوين، البناء والاختبار
 
 هل تساءلت يومًا كيف **build CMake project** دون قضاء ساعات في البحث على StackOverflow؟ لست وحدك. يواجه معظم المطورين نفس المشكلة عندما يحاولون الانتقال من `CMakeLists.txt` بسيط إلى خط أنابيب بناء قابل لإعادة الإنتاج. 
@@ -158,8 +154,3 @@ cmake -E chdir "$BUILD" ctest --verbose
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [كيفية عرض إصدار Aspose.Words في Python و .NET&#58; دليل خطوة بخطوة](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

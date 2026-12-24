@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kode yang Diindentasi
 
 ## Perkenalan
@@ -104,14 +98,3 @@ Ya, Anda dapat menyesuaikan gaya dengan berbagai opsi pemformatan, termasuk warn
 
 ### Bagaimana cara membuka dokumen yang disimpan setelah membuatnya?  
 Anda dapat membuka dokumen menggunakan pengolah kata apa pun seperti Microsoft Word atau perangkat lunak yang kompatibel untuk melihat konten yang diberi gaya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

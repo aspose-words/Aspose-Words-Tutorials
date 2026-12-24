@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка выровненного HTML в документ Word с помощью Aspose.Words
 В этом учебнике показано, как использовать DocumentBuilder из Aspose.Words for .NET для внедрения HTML‑разметки в документ Word и управления её выравниванием. Вы увидите, как вставлять HTML, задавать выравнивание абзаца (по левому, центру или правому краю) и затем сохранять полученный документ. Пример идеально подходит для разработчиков, которым необходимо сохранять веб‑стиль форматирования при программной генерации файлов Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Неподдерживаемые теги игнорируются, а их �
 
 **Q: Нужно ли закрывать DocumentBuilder перед сохранением документа?**  
 A: Явное закрытие не требуется; после вставки HTML вы можете сразу вызвать doc.Save с нужным именем файла и форматом, а ресурсы builder освобождаются автоматически.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

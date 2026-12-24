@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 중단점 삽입
 
 ## 소개
@@ -136,14 +130,3 @@ Aspose.Words for .NET은 Word 문서를 프로그래밍 방식으로 작업할 �
 
 ### Aspose.Words를 사용하여 복잡한 문서 작업을 자동화할 수 있나요?
 물론입니다! Aspose.Words는 복잡한 문서 자동화 작업을 처리하도록 설계되어 개발자에게 강력한 도구입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

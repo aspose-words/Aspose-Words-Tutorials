@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Yorumları Kullanma
-
 
 Belge işleme dünyasında, belgelerinize yorum eklemek önemli bir özellik olabilir. İçerik üzerinde işbirliği, geri bildirim ve açıklamalara olanak tanır. Aspose.Words for Java, belgelerle çalışmak için sağlam ve çok yönlü bir API sağlar ve bu adım adım eğitimde, Aspose.Words for Java'da yorumların nasıl kullanılacağını keşfedeceğiz.
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. Sonuç
 Bu eğitimde, Java için Aspose.Words'de yorumların nasıl kullanılacağını öğrendik. Artık açıklamalar ve ek açıklamalarla dinamik belgeler oluşturabilir, iş birliğini ve belge netliğini artırabilirsiniz.
 
@@ -96,15 +88,3 @@ Java için Aspose.Words, kapsamlı açıklamalara yer vererek farklı uzunluklar
 ### 5. Aspose.Words for Java'ya nereden erişebilirim?
 
 Artık Aspose.Words for Java'da yorumlarla çalışma konusunda kapsamlı bir anlayışa sahip olduğunuza göre, dinamik ve bilgilendirici belgeleri kolaylıkla oluşturmaya başlayabilirsiniz. İyi kodlamalar!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

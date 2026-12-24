@@ -71,10 +71,6 @@ title: जावा में वर्ड दस्तावेज़ बना
 url: /hi/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Document Java बनाएं – Aspose.Words के साथ इमेज डालें और छिपाएँ
 
 क्या आपने कभी सोचा है कि **create Word document java** प्रोजेक्ट्स में लोगो एम्बेड करना है लेकिन उसे पाठक से अदृश्य रखना है? आप अकेले नहीं हैं। चाहे आप कॉन्ट्रैक्ट, रिपोर्ट, या मेल‑मर्ज लेटर बना रहे हों, **insert image into docx** और फिर **hide image in word** करने की क्षमता वास्तव में जीवनरक्षक हो सकती है।
@@ -263,8 +259,3 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 - [Word Document Java बनाएं – शैडो इफ़ेक्ट के साथ रेक्टैंगल शैप जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे कन्वर्ट करें](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

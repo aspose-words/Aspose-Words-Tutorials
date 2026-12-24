@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توقيع مستند Word مشفر
 
 ## مقدمة
@@ -117,14 +111,3 @@ DigitalSignatureUtil.Sign(
 
 ### هل هناك طريقة للتحقق من التوقيع؟
 نعم يمكنك استخدام `DigitalSignatureUtil.Verify` طريقة التحقق من التوقيعات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Révision de la forme
 
 ## Introduction
@@ -135,14 +129,3 @@ Oui, Aspose.Words pour .NET fournit des méthodes pour accepter ou rejeter les r
 
 ### Puis-je utiliser Aspose.Words pour .NET avec d’autres langages .NET en plus de C# ?
 Absolument ! Aspose.Words pour .NET est compatible avec tous les langages .NET, y compris VB.NET et F#.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

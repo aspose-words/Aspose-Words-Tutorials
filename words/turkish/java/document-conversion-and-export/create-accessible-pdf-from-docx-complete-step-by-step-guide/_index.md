@@ -53,10 +53,6 @@ title: DOCX'ten Erişilebilir PDF Oluşturma – Tam Adım Adım Rehber
 url: /tr/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten Erişilebilir PDF Oluşturma – Tam Adım‑Adım Kılavuz
 
 Hiç **erişilebilir PDF** oluşturmanız gerektiğinde bir Word belgesinden, ancak hangi ayarların dosyanın ekran okuyucular tarafından okunabilir olmasını sağladığından emin olmadığınız oldu mu? Tek başınıza değilsiniz. Uyumluluk odaklı birçok projede, sadece bir *.docx* dosyasını PDF'ye dönüştürmek yeterli değildir—PDF motoruna içeriği nasıl etiketleyeceğini, hangi uyumluluk seviyesinin hedefleneceğini ve hatta yatay çizgiler gibi görsel öğelerin nasıl ele alınacağını belirtmeniz gerekir.
@@ -217,8 +213,3 @@ Sorularınız mı var ya da kendi erişilebilirlik başarı hikayenizi paylaşma
 - [Erişilebilir PDF Oluşturma – PDF/UA Uyumluluğu için Adım‑Adım Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Aspose.Words for Java ile PDF Belgeleri Nasıl Oluşturulur | Document Processing API](/words/english/java/)
 - [Word'den LaTeX Nasıl Dışa Aktarılır: DOCX'i Markdown'a Dönüştür ve PDF Olarak Kaydet](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

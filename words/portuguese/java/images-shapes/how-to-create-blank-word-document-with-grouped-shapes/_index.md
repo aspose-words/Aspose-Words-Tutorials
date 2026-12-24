@@ -34,10 +34,6 @@ title: Como criar um documento Word em branco com formas agrupadas
 url: /pt/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar documento Word em branco com formas agrupadas
 
 Se você precisa **criar um documento Word em branco** que contenha gráficos personalizados, este guia mostra exatamente como fazer. Você aprenderá a **inserir forma retangular**, **agrupar múltiplas formas** e **adicionar formas ao grupo** usando Aspose.Words for .NET.
@@ -213,8 +209,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 
 - [Inserir formas em documentos Word usando Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Criar Group Shape em documento Word usando Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

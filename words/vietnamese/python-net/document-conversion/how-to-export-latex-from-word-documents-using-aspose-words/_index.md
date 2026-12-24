@@ -54,10 +54,6 @@ title: Cách xuất LaTeX từ tài liệu Word bằng Aspose.Words
 url: /vi/python/document-conversion/how-to-export-latex-from-word-documents-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất LaTeX từ tài liệu Word bằng Aspose.Words
 
 Việc xuất LaTeX từ một tài liệu Word là nhu cầu phổ biến khi bạn muốn tái sử dụng nội dung toán học trong các bài báo khoa học. Nếu bạn cần chuyển đổi DOCX sang LaTeX đồng thời giữ nguyên các đối tượng Office Math, hướng dẫn này sẽ chỉ cho bạn các bước chi tiết bằng cách sử dụng Aspose.Words cho Python.
@@ -218,17 +214,10 @@ Từ đây, bạn có thể khám phá:
 
 * Tạo cấu trúc dự án LaTeX đầy đủ (preamble, `
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Lưu DOCX dưới dạng TXT – Xuất Phương trình Word sang LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
 - [Chuyển đổi docx sang txt – Xuất Phương trình Word dưới dạng LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
 - [Cách Chuyển Đổi Phương Trình trong Word sang LaTeX – Lưu dưới dạng TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: كيفية استعادة ملفات docx باستخدام Aspose.Words �
 url: /ar/python/document-options-and-settings/how-to-recover-docx-files-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملفات docx باستخدام Aspose.Words للبايثون
 
 إذا كنت بحاجة إلى **how to recover docx** ملفات التي تضررت أثناء النقل أو التحرير أو التخزين، يوضح لك هذا الدليل حلاً موثوقًا. من خلال تمكين وضع الاستعادة، تحميل المستند التالف، وعرض عدد الصفحات، ستحصل على تحقق سريع من أن الملف تم فتحه بنجاح.
@@ -230,8 +226,3 @@ print("Preview of recovered text:", page_text[:200] + "...")
 
 - [استعادة DOCX تالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [استعادة DOCX تالف وتحويل Word إلى Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

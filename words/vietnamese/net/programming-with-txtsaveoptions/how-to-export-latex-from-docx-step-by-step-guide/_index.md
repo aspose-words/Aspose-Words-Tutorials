@@ -25,10 +25,6 @@ title: Cách xuất LaTeX từ DOCX – Hướng dẫn từng bước
 url: /vi/net/programming-with-txtsaveoptions/how-to-export-latex-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất LaTeX từ DOCX – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ tự hỏi **cách xuất LaTeX** từ một tài liệu Word mà không làm rối tóc chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần trích xuất các phương trình từ các tệp *.docx* và đưa chúng vào các pipeline dạng văn bản thuần, và cách sao chép‑dán thông thường nhanh chóng trở thành một cơn ác mộng.
@@ -172,8 +168,3 @@ Chúng ta đã đề cập **cách xuất latex** từ một tệp DOCX bằng A
 - Tìm hiểu tính năng **MailMerge** của Aspose.Words để tạo nhiều tệp DOCX một cách lập trình, sau đó chuyển đổi hàng loạt chúng bằng cách tiếp cận đã trình bày ở đây.
 
 Có thêm câu hỏi? Để lại bình luận, thử nghiệm, và để LaTeX chảy! Chúc lập trình vui vẻ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

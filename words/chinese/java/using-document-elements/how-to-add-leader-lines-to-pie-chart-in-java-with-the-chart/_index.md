@@ -33,10 +33,6 @@ title: 如何在 Java 中使用 Chart API 为饼图添加引导线
 url: /zh/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Chart API 为饼图添加引线
 
 如果您需要在 Java 中**为饼图添加引线**，本指南将带您完成整个过程。您将看到如何插入饼图、为突出显示而炸裂切片、更改其颜色，最后启用将炸裂切片标记的引线。
@@ -209,8 +205,3 @@ public class AddLeaderLinesDemo {
 - [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
 - [向图表坐标轴添加日期时间值](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [使用 Aspose.Words for .NET 在 Word 中插入柱状图](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

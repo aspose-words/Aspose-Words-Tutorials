@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Negeer tekst in ingevoegde revisies
 
 ## Invoering
@@ -101,14 +95,3 @@ Bezoek de [Aspose.Words voor .NET-documentatie](https://reference.aspose.com/wor
 
 ### Bestaat er een communityforum waar Aspose.Words voor .NET-gerelateerde vragen kan worden besproken?
 Ja, u kunt de [Aspose.Words forum](https://forum.aspose.com/c/words/8) voor ondersteuning en discussies vanuit de gemeenschap.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

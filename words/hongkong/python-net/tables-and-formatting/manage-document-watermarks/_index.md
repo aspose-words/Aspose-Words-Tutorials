@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立和格式化浮水印以提昇文件美觀度
-
 
 水印是文件中微妙而又有影響力的元素，增加了一層專業和美感。使用 Aspose.Words for Python，您可以輕鬆建立和格式化浮水印以增強文件的視覺吸引力。本教學將指導您使用 Aspose.Words for Python API 逐步為文件新增浮水印。
 
@@ -154,14 +147,3 @@ doc.save(output_path)
 是的，Aspose.Words for Python 與 Windows 和 Linux 環境相容。
 
 如需更多詳細資訊和全面的 API 參考，請造訪 Aspose.Words 文件： [Aspose.Words for Python API 參考](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

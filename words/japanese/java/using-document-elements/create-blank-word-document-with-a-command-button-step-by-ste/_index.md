@@ -43,10 +43,6 @@ title: コマンドボタンで空白のWord文書を作成する – ステッ�
 url: /ja/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # コマンドボタン付きの空白のWord文書を作成する – ステップバイステップガイド
 
 インタラクティブなボタンを含む **空白のWord文書を作成** する必要がある場合、このチュートリアルでは Aspose.Words for .NET を使用して正確に行う方法を示します。**コマンドボタンを挿入** の方法や外観の調整、クリック可能にする方法を C# の数行で学べます。
@@ -227,8 +223,3 @@ namespace WordButtonDemo
 
 - [Aspose.Words for .NET を使用した Word 文書でのグループシェイプの作成](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET を使用した Word 文書の作成](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Cách khôi phục các tệp docx bị hỏng bằng Python
 url: /vi/python/document-options-and-settings/how-to-recover-corrupted-docx-files-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách khôi phục tệp docx bị hỏng bằng Python
 
 Nếu bạn cần **khôi phục tệp docx bị hỏng**, hướng dẫn này sẽ chỉ cho bạn một cách đáng tin cậy để thực hiện trong Python. Bằng cách bật chế độ khôi phục, bạn có thể mở một tệp Word bị hỏng, sau đó **kiểm tra số trang** để chắc chắn tài liệu đã được tải đúng.
@@ -234,8 +230,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Enable recovery mode to recover a corrupted Word document](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
 - [How to Recover DOCX Files in Python – Load Document with Recovery Using Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
 - [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

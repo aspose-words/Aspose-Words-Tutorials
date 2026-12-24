@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแบ่งเอกสารออกเป็นหลายไฟล์
 
 ## การแนะนำ
@@ -93,14 +87,3 @@ Aspose.Words รองรับรูปแบบต่างๆ เช่น DO
 
 ### ฉันสามารถใช้โค้ดนี้ในเว็บแอปพลิเคชั่นได้หรือไม่
 แน่นอน! เพียงตรวจสอบให้แน่ใจว่าได้กำหนดค่าสิทธิ์ที่จำเป็นสำหรับการดำเนินการ I/O ของไฟล์แล้ว
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

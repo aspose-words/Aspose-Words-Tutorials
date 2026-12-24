@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java를 사용하여 Excel 파일을 최적화하는 방법: 통합 문서를 효율적으로 압축 및 분할
 
 ## 소개
@@ -185,13 +178,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/XlsxSaveOptions.DateTimeParsingMode.xlsx", saveO
 - **지원 포럼:** [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/words/10)
 
 이러한 리소스를 활용하면 Aspose.Words for Java에 대한 이해와 활용도를 더욱 높일 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

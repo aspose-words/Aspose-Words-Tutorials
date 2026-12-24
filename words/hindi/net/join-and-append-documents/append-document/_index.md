@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ जोड़ें
-
 
 ## परिचय
 
@@ -108,14 +101,3 @@ Aspose.Words for .NET एक शक्तिशाली लाइब्रे�
 ### 5. क्या मैं विभिन्न प्रारूपों के दस्तावेज़ संलग्न कर सकता हूँ?
 
 हां, Aspose.Words विभिन्न प्रारूपों का समर्थन करता है, और आप विभिन्न प्रारूपों के दस्तावेज़ों को जोड़ सकते हैं, जैसे DOCX, DOC, RTF, आदि।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

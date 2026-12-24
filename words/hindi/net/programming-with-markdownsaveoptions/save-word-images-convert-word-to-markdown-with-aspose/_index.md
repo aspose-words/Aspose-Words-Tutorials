@@ -22,10 +22,6 @@ title: वर्ड इमेज़ सहेजें – Aspose के सा�
 url: /hi/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word इमेज़ सेव करें – Aspose के साथ Word को Markdown में बदलें
 
 क्या आपको कभी **Word इमेज़ सेव** करनी पड़ी है जब आप `.docx` को Markdown में बदल रहे हों? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि रूपांतरण के दौरान चित्र एक ही ब्लॉब में गिर जाते हैं या, बदतर, पूरी तरह से गायब हो जाते हैं।  
@@ -261,8 +257,3 @@ class Program
 इसे किसी वास्तविक प्रोजेक्ट पर आज़माएँ, नामकरण लॉजिक को अपनी पसंद के अनुसार बदलें, और ऑटोमेशन को भारी काम संभालने दें। Happy coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

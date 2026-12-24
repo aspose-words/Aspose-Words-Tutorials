@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szakasz törlése
 
 ## Bevezetés
@@ -55,7 +49,6 @@ Miután azonosítottuk a részt, itt az ideje eltávolítani.
 doc.FirstSection.Remove();
 ```
 
-
 ## Következtetés
 
 A Word-dokumentumok programozott kezelése rengeteg időt és energiát takaríthat meg. Az Aspose.Words for .NET segítségével olyan feladatok, mint a szakaszok törlése, gyerekjátékká válnak. Ne felejtse el felfedezni a kiterjedt [dokumentáció](https://reference.aspose.com/words/net/) még több hatékony funkció feloldásához. Jó kódolást!
@@ -76,14 +69,3 @@ Abszolút! Az Aspose.Words számos formátumot támogat, beleértve a DOCX-et, P
 
 ### Hol kérhetek segítséget, ha problémákba ütközöm?
 Támogatást kaphatsz az Aspose közösségtől [itt](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Cara Menyembunyikan Bentuk di Word dengan C# – Panduan Langkah demi Lan
 url: /id/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyembunyikan Bentuk di Word – Tutorial C# Lengkap
 
 Pernah bertanya-tanya **cara menyembunyikan bentuk** dalam file Word tanpa harus menghapusnya secara manual? Anda tidak sendirian. Dalam banyak skenario pelaporan otomatis, Anda ingin mempertahankan grafik placeholder untuk tujuan tata letak tetapi mencegahnya muncul di PDF atau DOCX akhir yang Anda kirim ke klien.  
@@ -223,8 +219,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

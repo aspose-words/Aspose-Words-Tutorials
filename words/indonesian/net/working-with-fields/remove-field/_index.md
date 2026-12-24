@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Bidang
 
 ## Perkenalan
@@ -96,14 +90,3 @@ Setelah Anda menghapus dan menyimpan dokumen, Anda tidak dapat membatalkan tinda
 
 ### Apakah metode ini berfungsi dengan semua format dokumen Word?
 Ya, ini berfungsi dengan DOCX, DOC, dan format Word lainnya yang didukung oleh Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

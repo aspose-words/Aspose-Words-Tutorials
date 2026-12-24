@@ -54,10 +54,6 @@ title: 如何使用 Aspose 添加内容控件并创建 Word 文档 – 完整指
 url: /zh/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何添加内容控件 – 使用 Aspose 创建 Word 文档
 
 Ever wondered **how to add content control** to a Word file without opening the UI? Maybe you need to generate contracts, invoices, or templates on the fly and you’d rather let code do the heavy lifting. The good news is that Aspose.Words makes this a piece of cake. In this guide we’ll walk through the exact steps to **create word document aspose**‑style, sprinkle in a plain‑text content control, and save the result—all in C#.
@@ -274,8 +270,3 @@ The following tutorials cover closely related topics that build on the technique
 - [使用 Document Builder 在 Aspose.Words for .NET 中添加内容](/words/english/net/add-content-using-document-builder/)
 - [使用 Aspose.Words 在 Word 文档中追加和前置内容](/words/english/net/document-sections/append-section-content/)
 - [向 Word 文档添加新节 | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

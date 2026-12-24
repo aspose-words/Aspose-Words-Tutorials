@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte revizní typy slov
 
 ## Zavedení
@@ -109,14 +103,3 @@ Podrobná dokumentace je k dispozici na [Webové stránky Aspose](https://refere
 ### Mohu použít Aspose.Words pro .NET v nekomerčním projektu?
 
 Ano, Aspose.Words pro .NET lze použít v komerčních i nekomerčních projektech, ale nezapomeňte si zkontrolovat licenční podmínky.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

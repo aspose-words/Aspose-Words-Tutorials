@@ -21,10 +21,6 @@ title: สร้างเอกสาร Word ด้วย Java พร้อม�
 url: /th/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ Word ด้วย Java พร้อมตรวจไวยากรณ์ด้วย Custom LLM
 
 เคยสงสัยไหมว่าจะ **สร้างไฟล์ word document java** อย่างไรให้สามารถตรวจสอบและแก้ไขตัวเองได้? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนต้องการ pipeline เดียวที่สร้างไฟล์ *.docx* ที่เรียบร้อยโดยไม่ต้องสลับเครื่องมือหลายอย่าง ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนทั้งหมด ตั้งแต่การ **สร้าง docx** ด้วย Aspose.Words, การเชื่อมต่อ LLM ที่โฮสต์บนเครื่องของคุณ, และสุดท้าย **การตรวจไวยากรณ์** อัตโนมัติ เมื่อเสร็จแล้วคุณจะมีโปรแกรม Java ที่ทำทุกอย่างได้เอง ทั้งเขียน, ตรวจสอบ, และบันทึกไฟล์ Word—โดยใช้ **custom LLM** ที่คุณควบคุมเอง
@@ -196,8 +192,3 @@ builder.endTable();
 | เกิด error `Connection refused` | เซิร์ฟเวอร์ LLM ไม่ทำงานหรือพอร์ตผิด | เริ่ม Ollama (`ollama serve`) และตรวจสอบ `http://localhost:11434/api/generate` ด้วย `curl` |
 | JSON ตอบกลับไม่มีฟิลด์ `completion` | ชื่อโมเดลไม่ตรง | ตรวจสอบให้แน่ใจว่าโมเดลที่ตั้ง (`llama3.1:8b`) ถูกติดตั้ง (`ollama list`) |
 | การตรวจไวยากรณ์คืนข้อความเดิมโดยไม่มีการเปลี่ยนแปลง | Prompt ไม่ได้รับการรับรู้จาก LLM | ปรับ system prompt ของโมเดล |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

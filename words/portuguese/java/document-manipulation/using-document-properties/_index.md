@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando propriedades de documento no Aspose.Words para Java
-
 
 ## Introdução às Propriedades do Documento
 
@@ -171,14 +164,3 @@ Criar links para o conteúdo de um documento permite criar referências dinâmic
 ### Como posso converter entre diferentes unidades de medida no Aspose.Words para Java?
 
 Você pode converter entre diferentes unidades de medida no Aspose.Words para Java usando o `ConvertUtil` classe. Ela fornece métodos para converter unidades como polegadas para pontos, pontos para centímetros e muito mais.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

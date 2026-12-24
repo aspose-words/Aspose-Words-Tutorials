@@ -7,13 +7,6 @@ weight: 11
 url: /java/document-revision/comparing-document-versions/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparing Document Versions
 
 ## Introduction
@@ -28,7 +21,6 @@ Before we jump into the code, let’s make sure you’ve got everything you need
 2. Aspose.Words for Java: Download the [latest version here](https://releases.aspose.com/words/java/).  
 3. Integrated Development Environment (IDE): Use any Java IDE you prefer, such as IntelliJ IDEA or Eclipse.
 4. Aspose License: You can get a [temporary license](https://purchase.aspose.com/temporary-license/) for full features, or explore with the free trial.
-
 
 ## Import Packages
 
@@ -57,7 +49,6 @@ First things first, you need to set up your Java project with Aspose.Words. Foll
 
 2. Open your project in your IDE, and ensure that the Aspose.Words library is correctly added to the classpath.
 
-
 ## Step 2: Load the Word Documents
 
 To compare two Word documents, you’ll need to load them into your application using the `Document` class.
@@ -70,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`: This variable holds the path to the folder containing your Word documents.
 - `DocumentA.doc` and `DocumentB.doc`: Replace these with the names of your actual files.
-
 
 ## Step 3: Compare the Documents
 
@@ -98,7 +88,6 @@ else
 - `getRevisions().getCount()`: Counts the number of revisions (differences) between the documents.
 - Depending on the count, the console will print whether the documents are identical or not.
 
-
 ## Step 5: Save the Compared Document (Optional)
 
 If you’d like to save the compared document with the revisions, you can do so easily.
@@ -108,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - The `save` method writes the changes into a new file, preserving the revisions.
-
 
 ## Conclusion
 
@@ -130,14 +118,3 @@ No, but you can explore it with a [free trial](https://releases.aspose.com/) or 
 
 ### What happens to formatting differences during comparison?  
 Aspose.Words can detect and mark formatting changes as revisions, depending on your settings.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

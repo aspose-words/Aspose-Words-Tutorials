@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniky dělení a extrakce dokumentů
-
 
 Ve světě manipulace s dokumenty a extrakce vyniká Aspose.Words pro Javu jako mocný nástroj. Tato komplexní příručka vás provede základními kroky rozdělení a extrakce dokumentů pomocí Aspose.Words pro Javu. Ať už jste zkušený vývojář, nebo s touto knihovnou teprve začínáte, tato podrobná příručka s příklady zdrojového kódu vám pomůže zvládnout umění manipulace s dokumenty.
 
@@ -138,14 +131,3 @@ Ano, Aspose.Words pro Javu je k dispozici pro osobní i komerční použití.
 ### Kde mohu získat další tutoriály a zdroje k Aspose.Words pro Javu?
 
 Další návody a zdroje naleznete v dokumentaci k Aspose: [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: كيفية إنشاء مستند Word باستخدام C# وزر أمر A
 url: /ar/net/working-with-oleobjects-and-activex/how-to-create-word-document-c-with-an-activex-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word C# مع زر أمر ActiveX
 
 إذا كنت بحاجة إلى **إنشاء مستند Word C#** يحتوي على زر تفاعلي، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. بحلول نهاية الجملتين الأوليين ستعرف النهج العام، وستقودك الخطوات التالية عبر كل سطر من الشيفرة التي يجب عليك كتابتها.
@@ -195,8 +191,3 @@ class Program
 
 - [كيفية إضافة زر ActiveX في مستند Word باستخدام Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [إنشاء مستند Word مع زر ActiveX – دليل C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

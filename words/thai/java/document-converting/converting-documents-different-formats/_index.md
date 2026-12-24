@@ -9,12 +9,6 @@ url: /th/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น PDF และแปลงเอกสารเป็นรูปแบบต่าง ๆ
 
 ## บทนำการแปลงเอกสารเป็นรูปแบบต่าง ๆ
@@ -121,14 +115,6 @@ A: Both use the same `save` method; the distinction is only semantic. The API au
 A: Set `HtmlSaveOptions` with `ExportCssClassNames = true` before calling `save`.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine Bidi İşaretleri Ekleme
 
 ## giriiş
@@ -98,14 +92,3 @@ Verilen örnekte, belge bir metin dosyası olarak kaydedilir. Ancak, Aspose.Word
 
 ### Aspose.Words for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 Aspose.Words for .NET hakkında daha fazla bilgi edinmek için şuraya tıklayabilirsiniz: [Aspose Belgeleri](https://reference.aspose.com/words/net/) ve erişim [Destek Forumu](https://forum.aspose.com/c/words/8) ek yardım için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

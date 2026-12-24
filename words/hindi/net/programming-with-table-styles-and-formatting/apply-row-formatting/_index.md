@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पंक्ति स्वरूपण लागू करें
 
 ## परिचय
@@ -117,14 +111,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.ApplyRowFormatting.docx"
 
 ### मैं पंक्तियों पर सशर्त स्वरूपण कैसे लागू करूँ?  
 आप विशिष्ट स्थितियों के आधार पर भिन्न स्वरूपण लागू करने के लिए अपने कोड में सशर्त तर्क का उपयोग कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

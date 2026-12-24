@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revize tvaru
 
 ## Zavedení
@@ -135,14 +129,3 @@ Ano, Aspose.Words pro .NET poskytuje metody pro programově přijímání nebo o
 
 ### Mohu používat Aspose.Words pro .NET s jinými jazyky .NET kromě C#?
 Rozhodně! Aspose.Words pro .NET lze použít s jakýmkoli jazykem .NET, včetně VB.NET a F#.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Skapa laddningsalternativ i Java – Detektera saknade teckensnitt och hu
 url: /sv/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Load Options i Java – Upptäck saknade typsnitt & hur du laddar DOCX
 
 Har du någonsin funderat på hur du **skapar load options** som inte bara läser en DOCX utan också talar om när ett typsnitt saknas? Du är inte ensam. Saknade typsnitt kan förvandla ett perfekt formaterat dokument till ett rörigt kaos, och att upptäcka dem tidigt sparar timmar av felsökning. I den här handledningen går vi igenom exakt hur du **upptäcker saknade typsnitt** samtidigt som vi visar dig **hur du laddar DOCX**‑filer med en anpassad varnings‑callback.
@@ -179,8 +175,3 @@ Känn dig fri att experimentera: byt ut `Document`‑konstruktorn mot en ström 
 Vi har visat hur du **skapar load options** i Java, ställer in en callback som **upptäcker saknade typsnitt**, och slutligen **laddar en DOCX**‑fil på ett säkert sätt. Med bara tre koncisa steg har du nu ett återanvändbart mönster som kan droppas in i vilket Aspose.Words‑projekt som helst.
 
 Har du frågor om andra filformat eller behöver hjälp med att finjustera callbacken för din specifika miljö? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

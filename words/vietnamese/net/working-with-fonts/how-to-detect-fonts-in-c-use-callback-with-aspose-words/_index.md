@@ -24,10 +24,6 @@ title: Cách phát hiện phông chữ trong C# – Sử dụng Callback với A
 url: /vi/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách phát hiện phông chữ trong C# – Sử dụng Callback với Aspose.Words
 
 Bạn đã bao giờ cần **cách phát hiện phông chữ** trong một tài liệu Word một cách lập trình và tự hỏi tại sao một số ký tự trông lạ sau khi chuyển đổi không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—công cụ tạo hoá đơn, xuất báo cáo, hoặc các pipeline xử lý hàng loạt—các phông chữ thiếu gây ra các lỗi bố cục im lặng khó debug.  
@@ -318,8 +314,3 @@ No missing fonts detected.
 ## Kết luận
 
 Chúng tôi đã hướng dẫn **cách phát hiện phông chữ** trong một tài liệu Word bằng cách gắn một warning callback tùy chỉnh vào Aspose.Words. Cách tiếp cận này nhẹ, yêu cầu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Создать пустой документ Word и вставить э�
 url: /ru/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создайте пустой документ Word и вставьте элемент управления простым текстом
 
 Если вам нужно **программно создать пустой документ Word**, это руководство покажет, как сделать это с помощью C#. Вы узнаете, как **вставить элемент управления простым текстом**, **задать текст‑подсказку**, **добавить имя‑подсказку** и, наконец, **сохранить документ в формате docx**. Шаги полностью автономны, поэтому вы можете скопировать код в любой .NET‑проект и сразу запустить его.
@@ -232,17 +228,10 @@ namespace WordSdtExample
 
 Экспериментируйте с другими типами элементов управления, комбинируйте несколько подсказок или интегрируйте этот код в веб‑API, который напрямую возвращает сгенерированный файл `.docx` вызывающим. На следующем этапе изучите **заполнение элемента управления данными программно** или **конвертацию сгенерированного Word‑файла в PDF** с помощью встроенных функций конвертации Aspose.Words. Приятного кодинга!
 
-
 ## Что следует изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы реализации в ваших проектах.
 
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat bentuk persegi panjang dengan bayangan di C# menggunakan Aspose.Word
 url: /id/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat bentuk persegi panjang dengan bayangan di C# menggunakan Aspose.Words
 
 Pernah perlu **membuat bentuk persegi panjang** dalam dokumen Word tetapi tidak yakin cara memberi bayangan drop‑shadow yang halus? Anda tidak sendirian—banyak pengembang mengalami hal ini saat pertama kali mencoba otomatisasi dokumen. Dalam panduan ini kami akan menunjukkan cara **menambahkan bayangan ke bentuk** menggunakan Aspose.Words, dan kami juga akan menjawab “**cara menambahkan bayangan**”, “**cara membuat persegi panjang**”, dan “**cara mengatur bayangan**” sepanjang jalan.
@@ -180,8 +176,3 @@ Silakan bereksperimen dengan warna, sudut, atau bahkan isian gradien yang berbed
 ---
 
 Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa forum Aspose.Words – komunitasnya cepat membantu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

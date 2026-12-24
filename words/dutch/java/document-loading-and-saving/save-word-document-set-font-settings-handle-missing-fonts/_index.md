@@ -25,10 +25,6 @@ title: Word-document opslaan – Lettertype‑instellingen instellen, ontbrekend
 url: /nl/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-document opslaan – Set Font Settings, Handle Missing Fonts
 
 Heb je ooit **save Word document** moeten **opslaan**, maar gebruikt het bronbestand lettertypen die je server niet heeft? Het is een veelvoorkomend probleem dat een soepele automatiseringspipeline in een hoofdpijndossier kan veranderen.  
@@ -209,8 +205,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Voer het programma uit, houd de console in de gaten voor eventuele **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ title: C#で文書をPDFとして保存 – インラインシェイプをエク
 url: /ja/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でドキュメントを PDF として保存 – インライン シェイプのエクスポート
 
 C# から直接 **save document as PDF**（ドキュメントを PDF として保存）し、浮動画像のレイアウトを失わない方法を考えたことはありませんか？ あなただけではありません。Word ファイルにテキストの上に浮かんでいる画像やテキスト ボックスが含まれていると、多くの開発者が問題に直面します—単に `doc.Save("output.pdf")` を呼び出すだけで、これらの要素が消えたり位置がずれたりします。  
@@ -221,8 +217,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [Aspose.Words で docx を pdf に保存 – 完全な C# ガイド](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Aspose.Words で Word を PDF に保存 – 完全な C# ガイド](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

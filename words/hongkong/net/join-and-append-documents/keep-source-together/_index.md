@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保持桌子齊整
 
 ## 介紹
@@ -139,14 +133,3 @@ Aspose.Words 的優點在於它的靈活性和易用性，讓您以程式設計�
 ### Aspose.Words for .NET 是一個免費函式庫嗎？
 
 Aspose.Words for .NET 提供免費試用，但要完全存取所有功能，您需要購買授權。您可以探索授權選項 [Aspose購買頁面](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

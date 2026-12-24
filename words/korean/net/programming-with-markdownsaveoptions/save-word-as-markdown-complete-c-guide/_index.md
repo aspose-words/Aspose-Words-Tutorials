@@ -23,10 +23,6 @@ title: Word를 Markdown으로 저장 – 완전한 C# 가이드
 url: /ko/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 저장 – 완전한 C# 가이드
 
 Word를 **markdown으로 저장**해야 할 때, 수식이 손실되지 않게 변환해줄 라이브러리를 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—문서 생성기, 정적 사이트 파이프라인, 혹은 학술 블로그—에서 개발자들은 `.docx` 파일을 바라보며 깨끗한 markdown으로 마법처럼 변하길 바랍니다.  
@@ -183,8 +179,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.docx"))
 다음은? HTML 출력이 필요하면 `MarkdownSaveOptions`를 `HtmlSaveOptions`로 바꿔보세요. 혹은 `ExportImagesAsBase64` 플래그를 사용해 이미지를 markdown에 직접 포함시킬 수도 있습니다. 두 방법 모두 단일 파일 markdown을 원할 때 유용합니다.
 
 특이한 문제—예를 들어 이상한 표 레이아웃이나 지원되지 않는 Word 기능—가 발생하면 아래에 댓글을 남겨 주세요. 변환을 즐기시고 Aspose.Words와 함께 **convert word to markdown**의 간편함을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

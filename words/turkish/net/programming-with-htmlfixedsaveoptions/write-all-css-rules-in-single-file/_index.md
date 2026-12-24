@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tüm Css Kurallarını Tek Bir Dosyaya Yaz
 
 ## giriiş
@@ -98,15 +92,3 @@ Aspose.Words for .NET, PDF, TXT ve JPEG ve PNG gibi resim formatları da dahil o
 
 ### Aspose.Words for .NET hakkında daha fazla kaynağı nerede bulabilirim?
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/words/net/) kapsamlı kılavuzlar ve API referansları için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 將 Word 另存為文字 – 使用 Aspose.Words 匯出方程式為 LaTeX
 url: /zh-hant/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 另存為文字 – 使用 Aspose.Words 匯出方程式為 LaTeX
 
 需要 **將 Word 另存為文字** 同時保留那些討厭的數學公式嗎？你並非唯一有此需求的人。在許多科學工作流程中，最終交付的往往是仍包含 LaTeX 可用方程式的純文字檔。幸好，Aspose.Words for Java 讓這變得輕而易舉——只要設定正確的選項，讓程式庫處理繁重的工作即可。
@@ -152,8 +148,3 @@ Document largeDoc = new Document("big.docx", loadOpts);
 接下來，你可能想探索 **export word equations latex** 於其他格式（如 HTML 或 Markdown），或嘗試 `OMathXml` 模式以進行自訂方程式處理。無論如何，你現在已擁有可靠的基礎，能將豐富的 Word 文件轉換為輕量、LaTeX‑ready 的文字檔。
 
 有任何問題或遇到奇怪的方程式無法正確渲染？歡迎在下方留言，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

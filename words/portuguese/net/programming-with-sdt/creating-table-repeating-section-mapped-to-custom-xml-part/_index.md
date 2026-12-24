@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criando uma seção de repetição de tabela mapeada para uma parte XML personalizada
 
 ## Introdução
@@ -128,14 +122,3 @@ Sim, você pode estruturar sua parte XML personalizada com qualquer tipo de dado
 
 ### Como adiciono mais linhas à seção de repetição?
 A seção de repetição replica automaticamente a estrutura da linha para cada item no caminho XML mapeado.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

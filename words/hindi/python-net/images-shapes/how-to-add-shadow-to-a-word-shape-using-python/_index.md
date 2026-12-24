@@ -56,10 +56,6 @@ title: Python का उपयोग करके Word आकृति में
 url: /hi/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python का उपयोग करके Word आकार में छाया कैसे जोड़ें
 
 यदि आपको Word दस्तावेज़ के भीतर किसी आकार में **छाया कैसे जोड़ें** की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। आप सीखेंगे कि छाया प्रभाव कैसे लागू करें, छाया प्रभाव कैसे बनाएं, और अपना IDE छोड़े बिना Word दस्तावेज़ कैसे सहेजें।
@@ -222,8 +218,3 @@ shape = doc.inline_shapes[0]._inline
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

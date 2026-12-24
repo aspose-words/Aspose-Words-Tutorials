@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Godkänna och avvisa dokumentändringar
-
 
 ## Introduktion till Aspose.Words för Java
 
@@ -102,14 +95,3 @@ Tyvärr kan ändringar som har accepterats eller avvisats inte enkelt ångras i 
 ### Var kan jag hitta mer information och dokumentation för Aspose.Words för Java?
 
 För detaljerad dokumentation och exempel, besök [Aspose.Words för Java API-referens](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

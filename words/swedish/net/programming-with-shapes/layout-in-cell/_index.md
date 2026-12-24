@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layout i cell
 
 ## Introduktion
@@ -153,14 +147,3 @@ Ja, du kan ställa in olika höjder för varje rad genom att ändra `RowFormat.H
 
 ### Hur tar jag bort en vattenstämpel från ett dokument?
 Du kan ta bort vattenstämpeln genom att leta upp den i dokumentets formsamling och anropa den. `Remove` metod.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

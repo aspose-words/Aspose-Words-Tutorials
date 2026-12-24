@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Word belgesine Yatay Çizgi Şekli ekleme
 Bu öğreticide, Aspose.Words for .NET ile bir Word belgesine programlı olarak yatay çizgi şekli eklemeyi öğreneceksiniz. Document ve DocumentBuilder sınıflarını kullanarak yeni bir belge oluşturur, bir metin paragrafı ekler ve ardından istediğiniz konuma bir yatay çizgi şekli yerleştiririz. Yatay çizgi, bölüm ayrımları veya görsel vurgu için faydalı olabilecek bir görsel ayırıcı sağlar.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Kesinlikle; çizgi .docx dosyasının içinde bir şekil olarak kaydedilir, b
 
 **Q: `doc.Save(...)` çağrılmadan önce `dataDir` klasörü mevcut değilse ne olur?**  
 A: `doc.Save`, bir `DirectoryNotFoundException` fırlatır; hedef dizinin var olduğundan emin olun veya kaydetmeden önce programlı olarak oluşturun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

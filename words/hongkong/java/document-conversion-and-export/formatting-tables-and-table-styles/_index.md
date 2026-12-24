@@ -65,10 +65,6 @@ url: /zh-hant/java/document-conversion-and-export/formatting-tables-and-table-st
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 更改表格儲存格的邊框
 
 ## 快速解答
@@ -286,10 +282,3 @@ A: 官方的 [Aspose.Words API 文件](https://reference.aspose.com/words/java/)
 - [Aspose.Words Java 格式與樣式教學 - 強化您的文件](/words/java/formatting-styles/)
 - [使用 Aspose.Words for Java 的進階文件邊框：完整指南](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [使用 Aspose.Words for Java 為文件添加浮水印](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

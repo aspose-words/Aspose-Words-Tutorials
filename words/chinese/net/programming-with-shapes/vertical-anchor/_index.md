@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 垂直锚
 
 ## 介绍
@@ -111,14 +105,3 @@ doc.Save(dataDir + "WorkingWithShapes.VerticalAnchor.docx");
 
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多信息？
 查看 [Aspose.Words 文档](https://reference.aspose.com/words/net/) 了解更多详细信息和指南。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

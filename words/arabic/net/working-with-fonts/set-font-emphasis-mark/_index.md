@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين علامة التأكيد على الخط
 
 ## مقدمة
@@ -112,14 +106,3 @@ document.Save(dataDir + "WorkingWithFonts.SetFontEmphasisMark.docx");
 ### هل يمكنني استخدام Aspose.Words لـ .NET مع أطر عمل .NET الأخرى؟
 
 نعم، Aspose.Words for .NET متوافق مع مختلف أطر عمل .NET، بما في ذلك .NET Core و.NET 5/6.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

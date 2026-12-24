@@ -58,10 +58,6 @@ title: Come aggiungere una firma digitale a un documento Word
 url: /it/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere una firma digitale a un documento Word
 
 Se hai bisogno di una firma digitale per un contratto, un rapporto o qualsiasi documento ufficiale, questa guida ti accompagna passo passo nel processo completo. Imparerai come firmare un file Word con un certificato, configurare le opzioni XAdES‑EPES e salvare il documento firmato senza uscire dal tuo progetto Java.
@@ -206,8 +202,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Verify Digital Signature with Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

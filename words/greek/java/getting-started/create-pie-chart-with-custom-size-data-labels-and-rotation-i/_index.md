@@ -69,10 +69,6 @@ title: Δημιουργία διαγράμματος πίτας με προσα�
 url: /el/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία διαγράμματος πίτας με προσαρμοσμένο μέγεθος, ετικέτες δεδομένων και περιστροφή σε Java
 
 Αν χρειάζεστε **create pie chart** σε Java, αυτός ο οδηγός σας καθοδηγεί σε όλη τη διαδικασία. Θα μάθετε πώς να **set chart size**, να ενεργοποιήσετε **show percentages pie chart**, να προσθέσετε **data labels pie chart**, και να **rotate pie chart slice** ώστε το πρώτο τμήμα να ξεκινάει σε γωνία 45 μοιρών.
@@ -248,8 +244,3 @@ chart.setFirstSliceAngle(45);
 - [πώς να εισάγετε διάγραμμα πίτας σε Word – προσθήκη ποσοστού ετικέτας δεδομένων](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Πώς να εκτοξεύσετε τμήμα πίτας σε Java – tutorial διαγράμματος Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Εισαγωγή διαγράμματος πίτας σε Java – Εκτόξευση, Περιστροφή & Επισήμανση Τμημάτων](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

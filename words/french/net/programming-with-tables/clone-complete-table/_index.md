@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cloner la table complète
 
 ## Introduction
@@ -133,14 +127,3 @@ Oui, après le clonage, vous pouvez modifier la mise en forme du tableau cloné 
 
 ### Est-il possible de cloner des tableaux à partir d’autres formats de documents ?
 Aspose.Words prend en charge différents formats, vous pouvez donc cloner des tableaux à partir de formats tels que DOC, DOCX et RTF, à condition qu'ils soient pris en charge par Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

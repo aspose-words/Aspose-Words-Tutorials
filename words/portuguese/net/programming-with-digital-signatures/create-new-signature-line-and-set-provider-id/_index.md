@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar nova linha de assinatura e definir ID do provedor
 
 ## Introdução
@@ -151,14 +145,3 @@ Sim, o Aspose.Words para .NET oferece suporte ao .NET Core, o que o torna versá
 
 ### Quão seguras são as assinaturas digitais?
 Assinaturas digitais criadas com o Aspose.Words são altamente seguras, desde que você use um certificado válido e confiável.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

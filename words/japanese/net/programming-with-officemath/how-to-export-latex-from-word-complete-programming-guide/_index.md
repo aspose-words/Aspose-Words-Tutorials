@@ -28,10 +28,6 @@ title: WordからLaTeXをエクスポートする方法 – 完全プログラ�
 url: /ja/net/programming-with-officemath/how-to-export-latex-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から LaTeX をエクスポートする方法 – 完全プログラミングガイド
 
 Microsoft Word ファイルから手動で各数式をコピーせずに **LaTeX をエクスポートする方法** を考えたことがありますか？ あなただけではありません。多くの科学的・学術的パイプラインでは、数式を LaTeX 形式で取得し、文書全体をプレーンテキストとして保存し、結果を後で処理できるように `.txt` ファイルに入れる必要があります。
@@ -217,8 +213,3 @@ dotnet run
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

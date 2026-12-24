@@ -46,10 +46,6 @@ title: 將 Word 另存為 PDF 並為圖形加標籤 – 完整 Python 教學
 url: /zh-hant/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 儲存為 PDF 並標記形狀 – 完整 Python 指南
 
 有沒有想過在 **save Word as PDF** 的同時，保持那些浮動形狀可被存取？你並非唯一有此需求的人。在許多重視合規的環境中，普通的 PDF 並不足夠——螢幕閱讀器需要正確的標籤，尤其是懸浮於文字之上的形狀。  
@@ -232,8 +228,3 @@ A: inline 標籤會保留原始版面；但若啟用 PDF/A 合規，可能會自
 
 - [從 Word 建立可存取的 PDF – 轉換為 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [使用 Aspose.Words 儲存 Word 為 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

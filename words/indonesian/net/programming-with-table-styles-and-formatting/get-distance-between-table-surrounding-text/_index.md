@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Jarak Antar Tabel di Sekitar Teks
 
 ## Perkenalan
@@ -104,14 +98,3 @@ Anda dapat menginstal Aspose.Words untuk .NET melalui NuGet Package Manager di V
 
 ### Apakah ada batasan pada jenis dokumen yang didukung oleh Aspose.Words?
 Aspose.Words mendukung berbagai format dokumen, termasuk DOCX, DOC, PDF, HTML, dan banyak lagi. Periksa [dokumentasi](https://reference.aspose.com/words/net/) untuk daftar lengkap format yang didukung.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

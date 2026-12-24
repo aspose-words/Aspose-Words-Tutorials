@@ -8,12 +8,6 @@ url: /zh/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java **插入图像形状**
 
 在本综合教程中，您将了解如何使用 Aspose.Words for Java 将 **插入图像形状** 对象插入 Word 文档。无论是构建报告、营销材料还是交互式表单，形状都可以让您添加标注、按钮、文本框、水印，甚至 SmartArt。我们将逐步演示每个步骤，解释为何使用特定形状，并提供可直接运行的代码片段。
@@ -206,11 +200,3 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 **最后更新：** 2025-12-14  
 **测试环境：** Aspose.Words for Java 24.12 (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

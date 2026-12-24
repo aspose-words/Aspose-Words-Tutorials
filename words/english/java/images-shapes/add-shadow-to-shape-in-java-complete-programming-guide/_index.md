@@ -50,10 +50,6 @@ title: Apply shadow to shape in Java with Aspose.Words – Complete Programming 
 url: /java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add shadow to shape in Java using Aspose.Words – Complete Programming Guide
 
 Ever needed to **add shadow to shape** in a Word document but weren’t sure where to start? In this guide we’ll walk through loading a Word document, tweaking the shadow’s blur, angle, and even swapping the shadow color—all with clean Java code.
@@ -241,13 +237,6 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 ## Related Tutorials
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect]({{< relref "create-word-document-java-add-rectangle-shape-with-shadow-ef" >}})
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java]({{< relref "adding-content-using-documentbuilder" >}})
-- [How to Add Watermark to Documents Using Aspose.Words for Java]({{< relref "using-watermarks-to-documents" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](../create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](../../document-manipulation/adding-content-using-documentbuilder/)
+- [How to Add Watermark to Documents Using Aspose.Words for Java](../../document-conversion-and-export/using-watermarks-to-documents/)

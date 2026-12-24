@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文档中的比较粒度
 
 下面是分步指南，解释下面的 C# 源代码，它使用了 Aspose.Words for .NET 的 Word 文档中的比较粒度功能。
@@ -115,14 +109,3 @@ builderA.Document.Compare(builderB.Document, "author", DateTime.Now, compareOpti
 #### 问：如何解读字符级粒度的比较结果？
 
 答：字符级粒度是指对被比较文档中的每个字符进行差异分析，比较结果会体现出单个字符级别的变化，包括增删改查。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,16 +21,6 @@ title: Tạo PDF Truy cập được trong C# – Hướng dẫn từng bước
 url: /vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-step-by-step-guide/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể truy cập trong C# – Hướng dẫn Từng Bước
 
 Bạn đã bao giờ cần **tạo file PDF có thể truy cập** từ một ứng dụng C# nhưng không biết bắt đầu từ đâu? Theo kinh nghiệm của tôi, rào cản lớn nhất là đảm bảo PDF tuân thủ tiêu chuẩn PDF/UA đồng thời vẫn giữ nguyên giao diện như tài liệu gốc.  
@@ -266,8 +256,3 @@ Chúng ta vừa **tạo PDF có thể truy cập** trong C# từ đầu, học c
 * Xây dựng nội dung bằng các đối tượng cấp cao của Aspose (headings, tables) để thư viện tự động xử lý việc gắn thẻ.  
 
 Tiếp theo, bạn có thể khám phá cách thêm hình ảnh với văn bản thay thế, nhúng phông chữ tương thích PDF/UA, hoặc tự động xử lý hàng trăm báo cáo. Tất cả các kịch bản này đều theo cùng một mẫu chúng ta đã trình bày—chỉ cần điều chỉnh tùy chọn lưu hoặc cây thẻ cho phù hợp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

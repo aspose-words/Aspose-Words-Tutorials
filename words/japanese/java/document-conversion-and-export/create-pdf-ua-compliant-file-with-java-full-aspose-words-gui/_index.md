@@ -70,10 +70,6 @@ title: JavaでPDF/UA準拠ファイルを作成 – 完全なAspose.Wordsガイ�
 url: /ja/java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPDF/UA準拠ファイルを作成 – 完全なAspose.Wordsガイド
 
 PDF/UA準拠ファイルを**create pdf/ua compliant file**したことがありますか、しかし速度と完全なアクセシビリティサポートの両方を提供するライブラリがどれか分からなかったことはありませんか？ あなたは一人ではありません。多くのJava開発者は、通常のPDFエクスポートがしばしばPDF/UA 1.0で要求されるアクセシビリティタグを省略していることに壁にぶつかります。
@@ -296,8 +292,3 @@ A: `File[] files = new File("inputFolder").listFiles((d, n) -> n.endsWith(".docx
 - [Aspose.Words for Java で文書を PDF として保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java を使用した Word から PDF への変換方法](/words/english/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java で PDF 文書を作成する方法 | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

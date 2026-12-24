@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir preenchimento de célula
 
 ## Introdução
@@ -109,14 +103,3 @@ Não há um limite específico, mas o preenchimento excessivo pode afetar o layo
 
 ### Posso definir o preenchimento de células usando o Microsoft Word?
 Sim, você pode definir o preenchimento de células no Microsoft Word, mas usar o Aspose.Words para .NET permite a manipulação automatizada e programável de documentos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

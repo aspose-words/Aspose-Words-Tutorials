@@ -56,10 +56,6 @@ title: Tutoriel LLM local – Comment appeler un LLM local et effectuer une vér
 url: /fr/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel LLM local – Appeler un LLM local et effectuer une vérification grammaticale
 
 Vous êtes‑vous déjà demandé comment **exécuter une vérification grammaticale** sur un fichier Word sans rien envoyer dans le cloud ? Dans ce **tutoriel llm local**, nous allons connecter un modèle de langage de grande taille auto‑hébergé, charger un fichier `.docx`, et laisser l'IA nettoyer le texte. Pas de clés API, pas de trafic externe—juste votre propre machine qui fait le travail lourd.
@@ -260,8 +256,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Charger avec encodage dans un document Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Charger un document Word chiffré](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Récupérer un DOCX corrompu – Ouvrir & charger un document Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

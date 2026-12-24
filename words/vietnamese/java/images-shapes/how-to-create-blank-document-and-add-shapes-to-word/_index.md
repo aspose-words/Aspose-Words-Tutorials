@@ -35,10 +35,6 @@ title: Cách tạo tài liệu trống và thêm hình dạng vào Word
 url: /vi/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu trống và thêm hình dạng vào Word
 
 Nếu bạn cần **tạo tài liệu trống** và sau đó làm phong phú nó bằng đồ họa, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Chúng tôi sẽ hướng dẫn tạo một tệp Word từ đầu và **thêm hình dạng vào Word**, bao gồm **cách chèn hình tam giác**, sử dụng Aspose.Words for Java.
@@ -181,16 +177,9 @@ Từ đây, bạn có thể khám phá các giá trị `ShapeType` khác, áp d�
 
 *Bạn đã sẵn sàng tự động hoá báo cáo tiếp theo chưa? Sao chép ví dụ, điều chỉnh kích thước và tích hợp mã vào ứng dụng của mình ngay hôm nay.*
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

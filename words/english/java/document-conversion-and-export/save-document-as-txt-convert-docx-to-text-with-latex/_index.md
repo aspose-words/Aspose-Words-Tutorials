@@ -22,10 +22,6 @@ title: Save Document as TXT – Convert DOCX to Text with LaTeX
 url: /java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as TXT – Convert DOCX to Text with LaTeX
 
 Ever needed to **save document as txt** but weren’t sure how to keep the math intact? You’re not alone. In many projects—think data‑science pipelines or static‑site generators—you’ll want a plain‑text version of a Word file, and you’ll also want the equations to survive the conversion.  
@@ -223,8 +219,3 @@ Run the program, open `output.txt`, and you’ll see your original content plus 
 ## Conclusion
 
 We’ve just demonstrated how to **save document as txt**, **convert docx to txt**, and **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

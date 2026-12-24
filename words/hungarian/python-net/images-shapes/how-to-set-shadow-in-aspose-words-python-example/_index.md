@@ -50,10 +50,6 @@ title: Hogyan állítsuk be az árnyékot az Aspose.Words-ben – Python példa
 url: /hu/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az árnyékot az Aspose.Words – Python példában
 
 Gondolkodtál már azon, **hogyan állítsd be az árnyékot** egy Word alakzaton anélkül, hogy manuálisan megnyitnád a dokumentumot? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába jelentések automatizálásakor vagy a márkakövető sablonok létrehozásakor. A jó hír? Az Aspose.Words for Python segítségével néhány kódsorral módosíthatod egy alakzat árnyékát, átlátszóságát, elmosódását és távolságát.
@@ -247,8 +243,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Hogyan valósítsunk meg megjegyzéseket és válaszokat Word dokumentumokban az Aspose.Words for Python használatával](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [Hogyan kezeljünk dokumentum változókat az Aspose.Words Pythonban: Teljes útmutató](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

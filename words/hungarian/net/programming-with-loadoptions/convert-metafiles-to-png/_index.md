@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metafájlok konvertálása png-vé
 
 ## Bevezetés
@@ -103,15 +97,3 @@ Igen, a teljes funkcionalitáshoz licenc szükséges. Szerezhet egyet. [ideiglen
 
 ### Használhatom ezt a módszert más grafikus formátumokhoz, például JPEG-hez vagy GIF-hez?
 Ez a metódus metafájlokhoz készült, de az Aspose.Words for .NET különféle képformátumokat támogat. Lásd a [dokumentáció](https://reference.aspose.com/words/net/) további információkért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

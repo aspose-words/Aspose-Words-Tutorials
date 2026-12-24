@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में बुकमार्क डेटा अपडेट करें
 
 ## परिचय
@@ -132,14 +126,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 ### क्या बुकमार्क सामग्री पर कोई सीमाएं हैं?
 
 हालाँकि आप बुकमार्क में टेक्स्ट और यहाँ तक कि फ़ॉर्मेट किया गया HTML भी डाल सकते हैं, लेकिन इमेज या टेबल जैसी जटिल वस्तुओं के मामले में सीमाएँ हो सकती हैं। विशिष्ट विवरण के लिए दस्तावेज़ देखें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 將 docx 轉換為 pdf（Java） – 完整逐步指南
 url: /zh-hant/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 docx 轉換為 pdf – 完整步驟指南
 
 有沒有想過如何 **將 docx 轉換為 pdf** 而不需要付費使用昂貴的第三方服務？你並不孤單。許多開發者需要即時 **將 Word 另存為 pdf**——例如自動化報表產生器、發票引擎或簡易文件檢視器。在本教學中，我們將一步步說明一個簡潔、無多餘功能的做法，除了完成轉換外，還能確保浮動圖形保持原有版面配置。
@@ -204,14 +200,8 @@ public class DocxToPdfConverter {
 
 ![顯示將 docx 轉換為 pdf 流程的圖示：載入 DOCX → 設定 PDF 選項（匯出圖形） → 儲存為 PDF](convert-docx-to-pdf-flow.png "將 docx 轉換為 pdf 流程圖")
 
-
 ## 相關教學
 
 - [如何從 Word 匯出 LaTeX：將 DOCX 轉為 Markdown 並儲存為 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [aspose word to pdf – 在 Java 中將 DOCX 轉為 PDF](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [如何使用 Aspose.Words for Java 將 Word 轉為 PDF](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Cómo guardar Word como markdown y preservar ecuaciones con Aspose.Words 
 url: /es/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar Word como markdown y preservar ecuaciones con Aspose.Words para Python
 
 Si necesitas **guardar Word como markdown** manteniendo todas las ecuaciones intactas, esta guía te muestra exactamente cómo hacerlo. Ya sea que estés publicando blogs técnicos, creando documentación para sitios estáticos o migrando informes heredados, aprenderás a **convertir docx a markdown** y **exportar ecuaciones de Word a LaTeX** en pocos minutos.
@@ -193,8 +189,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 
 - [Cómo guardar Markdown desde Word – Guía completa en Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Exportar documentos Word a Markdown usando Aspose.Words API para .NET con MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

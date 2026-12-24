@@ -23,10 +23,6 @@ title: Cara Mengekspor LaTeX dari Word – Mengonversi Word ke TXT
 url: /id/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor LaTeX dari Word – Mengonversi Word ke TXT
 
 Pernah bertanya‑tanya **cara mengekspor LaTeX dari Word** tanpa membuat rambut rontok? Anda tidak sendirian. Banyak pengembang perlu mengambil persamaan dari file `.docx` dan memasukkannya ke dalam alur kerja LaTeX, dan cara termudah adalah **mengonversi Word ke TXT** sambil memberi tahu perpustakaan untuk menghasilkan LaTeX untuk objek OfficeMath.
@@ -208,8 +204,3 @@ Kami telah membahas **cara mengekspor LaTeX dari Word** langkah demi langkah, me
 Siap untuk tantangan berikutnya? Coba rangkaikan utilitas ini dengan generator PDF, atau proses batch seluruh folder makalah akademik. Anda juga dapat bereksperimen dengan nilai `OfficeMathExportMode` yang berbeda (`MathML`, `Image`) untuk melihat format mana yang paling cocok dengan pipeline Anda.
 
 Jika tutorial ini membantu, beri bintang di GitHub, bagikan kepada rekan tim, atau tinggalkan komentar di bawah dengan tips Anda sendiri. Selamat coding, semoga persamaan Anda selalu dapat dikompilasi pada percobaan pertama!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

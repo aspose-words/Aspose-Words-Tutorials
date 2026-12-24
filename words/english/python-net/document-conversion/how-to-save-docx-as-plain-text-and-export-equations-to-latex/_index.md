@@ -55,10 +55,6 @@ title: How to save docx as plain text and export equations to LaTeX – step‑b
 url: /python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save docx as plain text and export equations to LaTeX
 
 If you need to **how to save docx** files as plain‑text while keeping every equation in LaTeX format, this guide shows you exactly that. By the end of the tutorial you will be able to convert a Word document to a `.txt` file, export all Office Math equations as LaTeX, and preserve the original text layout.
@@ -224,17 +220,10 @@ After execution, open `output.txt` with any text editor to verify that the equat
 
 You now know **how to save docx** files as plain‑text while **convert word equations latex** and **export equations to latex** using Aspose.Words. The complete script demonstrates the entire pipeline—from loading the DOCX, configuring `TxtSaveOptions`, enabling LaTeX export, to writing the final `.txt` file. Experiment with the optional settings to tailor the output for your specific workflow, and explore the related topics to extend the solution further. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert and Save docx as txt using Aspose.Words for Java API – Export Word Equations to LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [save docx as txt – Export Word equations to LaTeX with C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [How to save docx as txt with LaTeX equations using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 10
 url: /hu/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sajátítsa el a dokumentumintelligenciát
-
 
 ## A dokumentumintelligencia megértése
 
@@ -308,10 +303,3 @@ A felhasználók kihasználhatják a Python NLP-könyvtárakat, például a spaC
 
 ### Használhatók-e gépi tanulási algoritmusok az Aspose.Words programmal a dokumentumok osztályozására?
 Igen, a felhasználók használhatnak gépi tanulási algoritmusokat, például a scikit-learn által biztosítottakat, az Aspose.Words-szel együtt a dokumentumok tartalmuk alapján történő osztályozására, segítve a nagy dokumentumtárak rendszerezését és kategorizálását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

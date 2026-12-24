@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda strukturerade dokumenttaggar (SDT) i Aspose.Words för Java
-
 
 ## Introduktion till användning av strukturerade dokumenttaggar (SDT) i Aspose.Words för Java
 
@@ -248,14 +241,3 @@ Ja, du kan binda en SDT till anpassade XML-data, vilket möjliggör dynamisk inn
 ### Vad är upprepade avsnitt i SDT:er?
 
 Med upprepade avsnitt i SDT:er kan du skapa tabeller med dynamiska data, där rader kan upprepas baserat på mappad XML-data.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

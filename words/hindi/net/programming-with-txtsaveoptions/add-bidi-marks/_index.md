@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट में बीड़ी मार्क जोड़ें
 
 ## परिचय
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.AddBidiMarks.txt", saveOptions);
 
 ### मैं Aspose.Words for .NET के बारे में अधिक जानकारी कहां पा सकता हूं?
 आप Aspose.Words for .NET के बारे में अधिक जानकारी यहाँ से प्राप्त कर सकते हैं। [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/words/net/) और पहुँच [सहयता मंच](https://forum.aspose.com/c/words/8) अतिरिक्त सहायता के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

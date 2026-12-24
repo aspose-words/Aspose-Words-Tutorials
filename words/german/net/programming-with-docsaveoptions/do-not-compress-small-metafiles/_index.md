@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kleine Metadateien nicht komprimieren
 
 ## Einführung
@@ -111,15 +105,3 @@ Mit Aspose.Words für .NET können Sie Compliance-Optionen festlegen wie `PdfCom
 ### Wo finde ich weitere Informationen zu Aspose.Words für .NET?
 
 Eine umfassende Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/), und Sie können die neueste Version herunterladen [Hier](https://releases.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: vlastní složka obrázků – převod Wordu do Markdownu pomocí Aspose.
 url: /cs/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vlastní složka pro obrázky – Převod Wordu do Markdownu pomocí Aspose.Words
 
 Už jste se někdy zamysleli, jak **vlastní složka pro obrázky** vaši konverzi Word‑to‑Markdown tak, aby obrázky skončily přesně tam, kde je chcete? Nejste v tom sami. Mnoho vývojářů narazí na problém, když výchozí chování Aspose.Words rozptyluje obrázky do stejné složky jako soubor Markdown, což ztěžuje úklid projektu.  
@@ -263,8 +259,3 @@ Neváhejte experimentovat: vyměňte `SaveFormat.Jpeg` za `SaveFormat.Png`, při
 ---
 
 *Připraven na další výzvu?* Zkuste propojit tento převod se statickým generátorem stránek jako Hugo nebo MkDocs, abyste automatizovali workflow dokumentace. Nebo prozkoumejte **HTML** a **PDF** exportéry Aspose.Words pro publikaci ve více formátech. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

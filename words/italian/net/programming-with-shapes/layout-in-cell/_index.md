@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layout nella cella
 
 ## Introduzione
@@ -153,14 +147,3 @@ Sì, puoi impostare altezze diverse per ogni riga modificando il `RowFormat.Heig
 
 ### Come faccio a rimuovere una filigrana dal documento?
 È possibile rimuovere la filigrana individuandola nella raccolta di forme del documento e chiamando il comando `Remove` metodo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изображение
 
 ## Введение
@@ -84,14 +78,3 @@ Aspose.Words поддерживает различные форматы изоб
 
 ### Как получить бесплатную пробную версию Aspose.Words для .NET?  
 Вы можете получить бесплатную пробную версию [Сайт Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

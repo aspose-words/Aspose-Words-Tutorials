@@ -56,10 +56,6 @@ title: Αποθήκευση εγγράφου ως DOCX – Μετατροπή Ma
 url: /el/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως DOCX – Μετατροπή Markdown σε Word με Java
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε ένα έγγραφο ως DOCX** όταν η πηγή σας βρίσκεται σε αρχείο Markdown; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζεται να δημιουργήσουν αναφορές Word από ελαφρύ περιεχόμενο `.md`. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα από μια καθαρή, ολοκληρωμένη λύση που όχι μόνο **αποθηκεύει το έγγραφο ως docx**, αλλά δείχνει επίσης τον καλύτερο τρόπο **να μετατρέψετε markdown σε docx** χρησιμοποιώντας Java και τη βιβλιοθήκη Aspose.Words.
@@ -220,8 +216,3 @@ for (File mdFile : folder.listFiles((dir, name) -> name.endsWith(".md"))) {
 - [Πώς να φορτώσετε HTML και να το αποθηκεύσετε ως DOCX χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [Πώς να μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

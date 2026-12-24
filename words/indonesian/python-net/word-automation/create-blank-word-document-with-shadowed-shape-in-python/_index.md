@@ -37,10 +37,6 @@ title: Buat dokumen Word kosong dengan bentuk berbayang di Python
 url: /id/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word kosong dengan bentuk berbayang di Python
 
 Jika Anda perlu **membuat dokumen Word kosong** dan menambahkan grafik khusus, panduan ini akan membantu Anda. Kami akan menjelaskan cara **menyisipkan bentuk di Word**, menerapkan **bentuk bayangan luar**, dan akhirnya **menyimpan sebagai PDF menggunakan Python**.
@@ -193,8 +189,3 @@ Selamat coding!
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Buat PDF dari Word – Panduan Python Lengkap dengan Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

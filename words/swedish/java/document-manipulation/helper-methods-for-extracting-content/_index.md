@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hjälpmetoder för att extrahera innehåll i Aspose.Words för Java
-
 
 ## Introduktion till hjälpmetoder för att extrahera innehåll i Aspose.Words för Java
 
@@ -171,14 +164,3 @@ Ja, du kan anpassa formateringen av det extraherade innehållet genom att ändra
 ### Var kan jag hitta mer dokumentation och exempel för Aspose.Words för Java?
 
 Du hittar omfattande dokumentation och exempel för Aspose.Words för Java på Asposes webbplats. Besök [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) för detaljerad dokumentation och resurser.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

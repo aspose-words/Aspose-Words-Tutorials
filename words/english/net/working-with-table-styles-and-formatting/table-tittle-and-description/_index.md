@@ -7,24 +7,12 @@ keywords: [Aspose.Words, Word document, table title, table description, .NET exa
 url: /net/working-with-table-styles-and-formatting/table-tittle-and-description/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Title & Description to Table in Word using Aspose.Words
 
 This guide demonstrates how to enhance your Word documents by adding a title and description to tables using Aspose.Words for .NET. You’ll learn how to manipulate the table properties in an existing Word document, configure save options for the desired compatibility, and ensure optimized formatting for Word 2016. The example code walks you through loading a document, updating its table properties, and saving the file with precise configuration settings.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/table-tittle-and-description" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions:
 
 To get started with Aspose.Words for .NET and run this example, follow these simple steps:
@@ -41,12 +29,3 @@ To get started with Aspose.Words for .NET and run this example, follow these sim
 ## Also See
 [Aspose.Word for .NET Documentation](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET References](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

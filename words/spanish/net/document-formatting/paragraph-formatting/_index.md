@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de párrafo en un documento de Word
 
 ## Introducción
@@ -116,14 +110,3 @@ Sí, puedes obtener una prueba gratuita [aquí](https://releases.aspose.com/).
 
 ### ¿Dónde puedo encontrar documentación y soporte más detallado?
 Puede acceder a la documentación detallada [aquí](https://reference.aspose.com/words/net/) y buscar apoyo [aquí](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: كيفية إنشاء شكل مستطيل وتجميع الأشكال ف�
 url: /ar/java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء شكل مستطيل وتجميع الأشكال في Word باستخدام C#
 
 إذا كنت بحاجة إلى **إنشاء شكل مستطيل** في مستند Word، فإن هذا الدرس يوضح لك حلاً كاملاً وجاهزًا للتنفيذ. سترى كيفية ضبط حجم الشكل، وضبط موضع الشكل، وتجميع الأشكال في Word بحيث تتصرف ككائن واحد.
@@ -244,8 +240,3 @@ class ShapeDemo
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

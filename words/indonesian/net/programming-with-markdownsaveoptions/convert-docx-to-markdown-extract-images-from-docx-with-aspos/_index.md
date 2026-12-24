@@ -24,10 +24,6 @@ title: Ubah DOCX ke Markdown – Ekstrak Gambar dari DOCX dengan Aspose.Words
 url: /id/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-extract-images-from-docx-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi DOCX ke Markdown – Mengekstrak Gambar dari DOCX dalam C#
 
 Pernah perlu **mengonversi DOCX ke Markdown** tetapi kesulitan karena gambar menghilang di output? Anda tidak sendirian. Dalam banyak proyek versi markdown sangat cocok untuk version‑control atau static‑site generator, namun gambar‑gambar tertinggal, menjadikan dokumen kaya menjadi file teks kosong.  
@@ -308,8 +304,3 @@ Dalam satu langkah kode:
 Dari sini Anda dapat:
 
 - Plug
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

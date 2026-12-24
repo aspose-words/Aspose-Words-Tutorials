@@ -24,10 +24,6 @@ title: Shape Export के साथ docx को pdf में सहेजे�
 url: /hi/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को pdf के रूप में सहेजें – फुल‑स्टैक ट्यूटोरियल (C#)
 
 क्या आपको कभी **docx को pdf के रूप में सहेजने** की ज़रूरत पड़ी है और उन फ़्लोटिंग डायग्राम्स को बिल्कुल वैसा ही रखना है? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब Word के शैप्स कन्वर्ज़न के बाद गायब हो जाते हैं या बिगड़ जाते हैं। अच्छी ख़बर? कुछ ही C# लाइनों के साथ आप लाइब्रेरी को बता सकते हैं कि हर शैप को ब्लॉक‑लेवल एलिमेंट माना जाए, और परिणाम एक सटीक PDF प्रतिलिपि होता है।
@@ -186,8 +182,3 @@ Successfully saved DOCX as PDF: C:\MyFolder\FloatingShapes.pdf
 - एक ही `Document` ऑब्जेक्ट का उपयोग करके अन्य आउटपुट फ़ॉर्मेट (जैसे, XPS, HTML) को एक्सप्लोर करें; केवल परिवर्तन `Save` मेथड के फ़ॉर्मेट आर्गुमेंट में है।
 
 और प्रश्न हैं? टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

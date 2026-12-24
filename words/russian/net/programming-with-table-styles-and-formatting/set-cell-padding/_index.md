@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить заполнение ячеек
 
 ## Введение
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.SetCellPadding.docx");
 
 ### Можно ли настроить отступы ячеек с помощью Microsoft Word?
 Да, вы можете настроить отступы ячеек в Microsoft Word, но использование Aspose.Words для .NET позволяет выполнять автоматизированную и программируемую обработку документов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

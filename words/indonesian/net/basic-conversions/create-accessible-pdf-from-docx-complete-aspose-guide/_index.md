@@ -25,10 +25,6 @@ title: Buat PDF Aksesibel dari DOCX – Panduan Lengkap Aspose
 url: /id/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap Aspose
 
 Pernahkah Anda perlu **membuat PDF yang dapat diakses** dari dokumen Word tetapi tidak yakin pengaturan mana yang harus diubah? Anda bukan satu-satunya. Aksesibilitas bukan sekadar kata moda; itu merupakan persyaratan hukum dan etika bagi banyak industri. Kabar baiknya? Dengan Aspose.Words Anda dapat mengubah `.docx` menjadi file yang mematuhi PDF/UA‑2 hanya dengan beberapa baris C#.
@@ -226,8 +222,3 @@ Punya pertanyaan tentang kasus khusus atau butuh bantuan debugging dokumen terte
 ![Contoh PDF yang dapat diakses menampilkan pohon tag PDF/UA‑2 di Adobe Acrobat](accessible-pdf-example.png){: .align-center alt="contoh pdf yang dapat diakses"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

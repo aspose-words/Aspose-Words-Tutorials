@@ -69,23 +69,11 @@ og_description: Aspose.Words for .NET ile bir Word dosyasındaki grafiğin seri 
 og_image_alt: Aspose.Words for .NET kullanarak bir Word belgesindeki sütun grafiğin seri verileri güncellenmeden önce ve sonra gösteren rehber.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak bir Word belgesindeki Grafik Seri Verilerini Güncelleyin
 Bu öğreticide, bir sütun grafik içeren bir Word belgesi nasıl oluşturulur, dosya nasıl yeniden açılır, mevcut grafik serileri nasıl alınır, veri noktaları nasıl değiştirilir ve belge nasıl kaydedilir; böylece grafik yeni değerleri gösterir. Aspose.Words for .NET ile grafik verilerini programlı olarak ayarlamanın ne kadar basit olduğunu görmek için adım adım kodu izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: Var olmayan bir seriye erişmeye çalışmak `ArgumentOutOfRangeException` ha
 
 **Q: Grafiği değiştirdikten sonra orijinal `document` dosyasını yeniden kaydetmem gerekir mi, yoksa `openedDoc` kaydetmek yeterli mi?**  
 A: `openedDoc` kaydetmek yeterlidir çünkü değiştirilmiş grafiği içeren belge örneği budur; orijinal `document` sadece başlangıç dosyasını oluşturmak için kullanılmıştır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Jak konwertować DOCX na PDF w Javie – shape export guide
 url: /pl/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować DOCX na PDF w Javie – przewodnik po eksporcie kształtów
 
 Jeśli zastanawiasz się **jak przekonwertować DOCX na PDF w Javie** zachowując pływające obrazy lub pola tekstowe, trafiłeś we właściwe miejsce. W wielu projektach — pomyśl o automatycznych generatorach raportów lub potokach przetwarzania wsadowego — zachowanie dokładnego układu dokumentu Word jest nie do negocjacji.
@@ -242,10 +238,3 @@ pdfOptions.setRasterizeTransformedElements(false);
 - [Konwertuj Docx na Pdf w Javie – przewodnik krok po kroku](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
 - [Zapisz Docx jako Pdf w Javie – kompletny przewodnik krok po kroku](/words/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Konwertuj DOCX na PDF w Javie z Aspose.Words – używanie konwersji dokumentów](/words/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

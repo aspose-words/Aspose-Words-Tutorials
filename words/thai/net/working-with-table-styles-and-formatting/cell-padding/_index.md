@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเซลล์ตาราง Word ด้วยการเติมช่องว่างใน Aspose.Words
 
 Aspose.Words สำหรับ .NET ช่วยให้การทำงานกับเอกสาร Word เป็นเรื่องง่าย! บทช่วยสอนนี้จะแสดงวิธีการสร้างตาราง Word ที่มีเซลล์ที่จัดรูปแบบแล้วพร้อมช่องว่างที่กำหนดเอง โดยใช้เครื่องมืออันทรงพลัง `DocumentBuilder` คุณสามารถกำหนดระยะห่างระหว่างเซลล์ในตารางได้อย่างง่ายดาย และเพิ่มเนื้อหาที่จัดรูปแบบอย่างมืออาชีพ ไม่ว่าคุณจะกำลังสร้างรายงานอัตโนมัติ สร้างตารางที่ซับซ้อน หรือสร้างเทมเพลต Word Aspose.Words สำหรับ .NET จะช่วยให้แน่ใจว่างานของคุณมีประสิทธิภาพและตรงไปตรงมา  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 หากต้องการเรียกใช้ตัวอย่างและใช้ Aspose.Words สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
 
@@ -46,12 +34,3 @@ Aspose.Words สำหรับ .NET ช่วยให้การทำงา�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

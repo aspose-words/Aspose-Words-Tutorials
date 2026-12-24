@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Número de lista de reinicio
 
 ## Introducción
@@ -129,17 +123,3 @@ Sí, puedes establecer el número inicial en cualquier valor entero usando el `S
 ### ¿Qué pasa si quiero continuar numerando desde una lista anterior en lugar de reiniciar?
 
 Si desea continuar con la numeración, no necesita crear una copia de la lista. Simplemente siga añadiendo elementos a la lista original.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

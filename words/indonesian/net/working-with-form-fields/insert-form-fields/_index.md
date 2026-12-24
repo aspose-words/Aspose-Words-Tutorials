@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Kolom Formulir Kotak Kombo di Dokumen Word
 
 Aspose.Words untuk .NET memudahkan pembuatan dan manipulasi dokumen Word secara terprogram. Dalam contoh ini, Anda akan mempelajari cara memasukkan kolom formulir kotak kombo ke dalam dokumen Word. Kotak kombo menyertakan item yang telah ditetapkan sebelumnya seperti "Satu," "Dua," dan "Tiga," dengan serangkaian pilihan default. Tutorial langkah demi langkah ini menunjukkan penggunaan `DocumentBuilder` untuk membuat dokumen Word yang dinamis dan interaktif dengan mudah. Sempurna bagi pengembang yang ingin menyempurnakan aplikasi .NET mereka dengan formulir Word yang dapat disesuaikan.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 
 Untuk menggunakan contoh ini, Anda perlu menginstal Aspose.Words for .NET di lingkungan pengembangan Anda. Ikuti langkah-langkah berikut:  
@@ -49,12 +37,3 @@ Untuk menggunakan contoh ini, Anda perlu menginstal Aspose.Words for .NET di lin
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení pole bloku adresy hromadné korespondence pomocí DOM
 
 ## Zavedení
@@ -131,14 +125,3 @@ Podporu můžete získat od komunity Aspose a technického týmu. [zde](https://
 
 ### Mohu automatizovat další aspekty dokumentů Wordu pomocí Aspose.Words?
 Rozhodně! Aspose.Words pro .NET nabízí širokou škálu funkcí pro automatizaci generování, úprav, konverze a dalších činností v dokumentech. Podívejte se na [dokumentace](https://reference.aspose.com/words/net/) pro více informací.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utf8 텍스트 인식
 
 ## 소개
@@ -106,14 +100,3 @@ UTF-8은 유니코드 표준에 따라 모든 문자를 표현할 수 있는 문
 ### 더 많은 문서와 지원은 어디에서 찾을 수 있나요?
 
 더 많은 문서를 보려면 다음을 방문하세요. [.NET 설명서를 위한 Aspose.Words](https://reference.aspose.com/words/net/)지원이 필요하면 다음을 확인하세요. [Aspose.Words 지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

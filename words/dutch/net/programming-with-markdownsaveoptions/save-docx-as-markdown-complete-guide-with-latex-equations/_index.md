@@ -54,10 +54,6 @@ title: Docx opslaan als markdown – Complete gids met LaTeX‑vergelijkingen
 url: /nl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als markdown – Complete gids met LaTeX‑vergelijkingen
 
 Heb je je ooit afgevraagd hoe je **docx als markdown** kunt opslaan zonder je wiskundige formules te verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur wanneer ze een schoon Markdown‑bestand nodig hebben dat nog steeds OfficeMath‑vergelijkingen respecteert. In deze tutorial lopen we stap voor stap door een eenvoudige oplossing die **docx naar markdown converteert**, vergelijkingen als LaTeX behoudt, en werkt met elk .NET‑project.
@@ -187,16 +183,9 @@ Je beschikt nu over een solide, productie‑klare recept om **docx als markdown*
 
 Probeer het, pas de opties aan op jouw workflow, en laat de Markdown stromen. Loop je tegen eigenaardigheden aan — misschien een tabel die er vreemd uitziet of een afbeelding die niet embedt — laat dan een reactie achter. Veel plezier met converteren!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

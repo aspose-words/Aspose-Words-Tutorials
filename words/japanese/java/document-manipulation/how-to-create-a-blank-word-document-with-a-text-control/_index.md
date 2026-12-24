@@ -33,10 +33,6 @@ title: テキストコントロール付きの空白のWord文書の作成方法
 url: /ja/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テキストコントロール付きの空白のWord文書の作成方法
 
 プログラムで **空白のWord文書を作成** する必要がある場合、このガイドで手順を正確に示します。プレーンテキストコントロールの追加方法、プレースホルダー文字列の設定方法、そして最終的に **docx ファイルをディスクに保存** する方法が分かります。
@@ -199,8 +195,3 @@ class Program
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

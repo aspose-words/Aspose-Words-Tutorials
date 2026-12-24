@@ -50,10 +50,6 @@ title: Menyisipkan Diagram Lingkaran di Word dengan Aspose.Words – Panduan Len
 url: /id/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyisipkan Diagram Lingkaran di Word dengan Aspose.Words – Panduan Lengkap
 
 Pernah perlu **menyisipkan diagram lingkaran** ke dalam laporan Word tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak aplikasi bisnis, visualisasi diagram lingkaran membuat data langsung dapat dipahami, dan Aspose.Words memungkinkan hal itu dengan hanya beberapa baris kode.
@@ -231,8 +227,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [Menyisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Menyisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Membuat Diagram Scatter di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

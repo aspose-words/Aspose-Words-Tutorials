@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumtitkosítás és -visszafejtés
 
 Természetesen! Íme egy lépésről lépésre útmutató arról, hogyan titkosíthatja és dekódolhatja a dokumentumokat az Aspose.Words for Java használatával.
@@ -110,13 +104,3 @@ Fontos megjegyezni, hogy a dokumentumtitkosítás értékes biztonsági intézke
 Az ebben az oktatóanyagban ismertetett lépéseket követve fokozhatja Java-alkalmazásai biztonságát, és hatékonyan védheti a dokumentumokban található bizalmas információkat.
 
 Az Aspose.Words for Java leegyszerűsíti a dokumentumkezelés és -biztonság folyamatát, lehetővé téve a fejlesztők számára, hogy robusztus alkalmazásokat hozzanak létre, amelyek megfelelnek dokumentumfeldolgozási igényeiknek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

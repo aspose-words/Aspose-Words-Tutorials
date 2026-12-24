@@ -23,10 +23,6 @@ title: C#'ta Erişilebilir PDF Oluşturma – Adım Adım Rehber
 url: /tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Erişilebilir PDF Oluşturma – Adım Adım Kılavuz
 
 C# uygulamasından **erişilebilir PDF** dosyaları oluşturmanız gerektiğinde, nereden başlayacağınızı bilemediğiniz oldu mu? Benim deneyimime göre en büyük engel, PDF'nin PDF/UA standardına uygun olmasını sağlarken aynı zamanda orijinal belgeye birebir benzeyebilmesidir.  
@@ -262,8 +258,3 @@ C# ile **erişilebilir PDF** dosyalarını sıfırdan **export accessible PDF**,
 * İçeriğinizi Aspose’un yüksek‑seviye nesneleri (headings, tables) ile oluşturun; kütüphane etiketlemeyi otomatik yapar.  
 
 Sonraki adım olarak, alternatif metinli görseller eklemeyi, PDF/UA‑uyumlu yazı tipleri gömmeyi veya yüzlerce raporu toplu işleme otomatikleştirmeyi keşfedebilirsiniz. Tüm bu senaryolar, burada gösterdiğimiz desenin aynı kalıpla uygulanmasıyla gerçekleşir—sadece kaydetme seçeneklerini veya etiket ağacını ihtiyacınıza göre ayarlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

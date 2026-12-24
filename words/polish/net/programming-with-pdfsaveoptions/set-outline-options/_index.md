@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie opcji konspektu w dokumencie PDF
 
 ## Wstęp
@@ -109,14 +103,3 @@ Tak, możesz usuwać kontury za pomocą oprogramowania do edycji plików PDF, al
 ### Jakie inne opcje zapisywania plików PDF mogę skonfigurować w Aspose.Words?
 
 Aspose.Words oferuje różne opcje, takie jak ustawienie poziomu zgodności ze standardem PDF, osadzanie czcionek i dostosowywanie jakości obrazu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

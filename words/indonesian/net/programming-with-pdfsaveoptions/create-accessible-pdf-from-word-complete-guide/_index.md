@@ -23,10 +23,6 @@ title: Buat PDF yang Aksesibel dari Word – Panduan Lengkap
 url: /id/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Aksesibel dari Word – Panduan Lengkap
 
 Pernah perlu **membuat PDF yang aksesibel** dari dokumen Word tetapi tidak yakin pengaturan mana yang harus diubah? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika mereka menemukan bahwa ekspor PDF biasa sering membuat pengguna pembaca layar berada dalam kegelapan.  
@@ -197,8 +193,3 @@ Jika Anda siap melangkah lebih jauh, coba bereksperimen dengan:
 Ingat, PDF yang dapat diakses bukan hanya sekadar keinginan—itu adalah keharusan untuk perangkat lunak inklusif. Cobalah, sesuaikan opsi agar cocok dengan proyek Anda, dan biarkan pengguna Anda menikmati konten yang berfungsi untuk semua orang.
 
 Selamat coding, dan semoga PDF Anda selalu dapat dibaca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

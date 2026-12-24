@@ -24,10 +24,6 @@ title: Créer une forme rectangulaire et comment ajouter une ombre en C#
 url: /fr/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une forme rectangulaire et comment ajouter une ombre en C#
 
 Vous avez déjà eu besoin de **create rectangle shape** dans un document Word mais vous ne saviez pas comment lui donner une ombre portée subtile ? Vous n’êtes pas seul. Dans de nombreux scénarios de reporting ou de branding, un simple rectangle avec une ombre douce et semi‑transparente peut rendre la mise en page plus raffinée sans beaucoup d’effort.
@@ -162,8 +158,3 @@ Tout cela a été réalisé avec seulement quelques lignes, prouvant que des aju
 N’hésitez pas à ajuster le rayon du flou, la couleur ou la transparence jusqu’à ce que l’ombre corresponde parfaitement à votre langage de design. L’API est indulgente, et les changements sont visibles instantanément lorsque vous relancez l’application console.
 
 Bon codage, et que vos documents possèdent toujours cette touche supplémentaire de profondeur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

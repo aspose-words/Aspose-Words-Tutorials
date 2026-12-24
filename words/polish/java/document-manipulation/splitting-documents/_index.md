@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dzielenie dokumentów w Aspose.Words dla Java
-
 
 ## Wprowadzenie do dzielenia dokumentów w Aspose.Words dla Java
 
@@ -121,14 +114,3 @@ Oczywiście. Aspose.Words for Java pozwala na bezproblemowe łączenie podzielon
 ### Gdzie mogę uzyskać dostęp do Aspose.Words dla Java i zacząć z niego korzystać?
 
 Możesz uzyskać dostęp i pobrać Aspose.Words for Java ze strony internetowej Aspose. Zacznij już dziś, odwiedzając [Aspose.Words dla Java Pobierz](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

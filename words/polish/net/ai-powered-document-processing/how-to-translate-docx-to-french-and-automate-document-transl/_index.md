@@ -39,10 +39,6 @@ title: Jak przetłumaczyć plik DOCX na francuski i zautomatyzować tłumaczenie
 url: /pl/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przetłumaczyć DOCX na francuski i zautomatyzować tłumaczenie dokumentów
 
 Jeśli potrzebujesz **przetłumaczyć DOCX na francuski**, ten przewodnik pokazuje kompletną, end‑to‑end rozwiązanie przy użyciu Aspose.Words. Zobaczysz także, jak **zapisac podsumowanie do pliku** przy użyciu OpenAI, co daje ci jeden skrypt, który automatycznie tłumaczy i podsumowuje dokumenty.
@@ -256,8 +252,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Java Text Summarization & Translation with Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
 - [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

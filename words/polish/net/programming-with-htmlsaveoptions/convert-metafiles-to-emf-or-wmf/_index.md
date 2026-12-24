@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj metapliki do formatu EMF lub WMF
 
 ## Wstęp
@@ -115,14 +109,3 @@ Oczywiście! Możesz przejść przez wiele plików HTML, stosując ten sam proce
 
 ### Gdzie mogę znaleźć więcej materiałów i pomocy dla Aspose.Words dla .NET?
 Można znaleźć kompleksową dokumentację [Tutaj](https://reference.aspose.com/words/net/) i uzyskaj wsparcie od społeczności Aspose [Tutaj](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /ar/python-net/document-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية المستندات
 
 تُعد حماية المستندات أمرًا ضروريًا لحماية المعلومات الحساسة وضمان أمان المستندات. يوفر Aspose.Words for Python دروسًا تعليمية شاملة حول حماية المستندات، مما يتيح للمطورين تنفيذ تدابير أمنية قوية والتحكم في الوصول إلى مستنداتهم.
@@ -30,9 +26,3 @@ url: /ar/python-net/document-protection/
 ## حماية المستندات باستخدام بايثون
 ### [أمن المستندات باستخدام Python - دليل خطوة بخطوة](./document-security-python/)
 قم بتأمين مستنداتك الحساسة باستخدام Aspose.Words for Python! قم بتشفير ملفات Word وحمايتها والتحكم في الوصول إليها برمجيًا.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

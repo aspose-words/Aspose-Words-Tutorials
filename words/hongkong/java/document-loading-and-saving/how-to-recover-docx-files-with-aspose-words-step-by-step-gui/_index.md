@@ -21,10 +21,6 @@ title: 如何使用 Aspose.Words 復原 DOCX 檔案 – 逐步指南
 url: /zh-hant/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 復原 DOCX 檔案 – 完整指南
 
 是否曾打開 Word 文件時，只看到一則神祕的錯誤訊息？如果你需要 **復原無法載入的 DOCX** 檔案，學會 **如何使用 Aspose.Words 復原 DOCX** 是最快的解決方式。在本教學中，我們將示範一個實務範例，**復原 Word 文件** 並讓你全程掌控復原模式。
@@ -242,8 +238,3 @@ Recovered file saved as recovered.docx
 接下來的步驟？嘗試將輸出格式改成 PDF、HTML，甚至純文字，觀察復原在不同轉換下的表現。你也可以探索 `DocumentBuilder` 類別，於儲存前以程式方式修正常見問題（例如加入遺失的標題）。
 
 歡迎自行實驗、分享成果，或在留言區提出後續問題。祝開發順利，文件永遠健康！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

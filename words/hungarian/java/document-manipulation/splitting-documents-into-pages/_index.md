@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok oldalakra osztása az Aspose.Words for Java programban
-
 
 Ha Java nyelven dolgozol dokumentumfeldolgozással, az Aspose.Words for Java egy hatékony API, amely segíthet a dokumentumok hatékony felosztásában különálló oldalakra. Ebben a lépésről lépésre bemutató útmutatóban végigvezetünk a dokumentumok felosztásának folyamatán a mellékelt forráskód segítségével. A bemutató végére könnyedén feloszthatod a dokumentumokat, javítva ezzel a dokumentumkezelési képességeidet.
 
@@ -702,14 +695,3 @@ Az Aspose.Words for Java nem szab meg konkrét korlátozásokat a felosztható o
 ### Hogyan kezelhetem a fejléceket és lábléceket dokumentumok felosztásakor?
 
 A fejlécek és láblécek kezelése dokumentumok felosztásakor az Aspose.Words for Java könyvtár segítségével lehetséges. A fejléc és lábléc tartalmát átmásolhatja az eredeti dokumentumból a felosztott dokumentumokba, biztosítva azok megfelelő megőrzését. Előfordulhat, hogy ezt a folyamatot a fejléc és lábléc igényei alapján kell testre szabnia.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

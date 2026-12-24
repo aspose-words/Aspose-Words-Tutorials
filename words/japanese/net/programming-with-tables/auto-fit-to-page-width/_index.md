@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ウィンドウに自動フィット
 
 ## 導入
@@ -109,14 +103,3 @@ Aspose.Words は主に Word 文書 (.docx) をサポートしています。他�
 
 ### Aspose.Words の試用版を入手するにはどうすればいいですか?  
 無料試用版をダウンロードできます [ここ](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

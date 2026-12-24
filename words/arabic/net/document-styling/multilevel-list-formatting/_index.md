@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء قوائم متعددة المستويات في Word باستخدام Aspose.Words
 يوضح هذا المثال كيفية إنشاء قائمة متعددة المستويات في مستند وورد باستخدام Aspose.Words لـ .NET. يقوم هذا المثال بتهيئة مستند جديد ونسخة DocumentBuilder، وتطبيق تنسيق ترقيم، وإنشاء عناصر رئيسية وفرعية، وحفظ المستند كملف .docx. اتبع الدليل خطوة بخطوة لتنسيق مستندك بكفاءة باستخدام قوائم مرقمة.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 لاستخدام Aspose.Words لـ .NET، اتبع الخطوات التالية:
 1. تنزيل المكتبة: قم بزيارة [صفحة تنزيل Aspose.Words لـ .NET](https://www.aspose.com/downloads/words/net).
@@ -37,16 +25,6 @@
 4. تطبيق الترخيص (اختياري):  
    لاستخدام النسخة الكاملة، [التقدم بطلب للحصول على ترخيص](https://purchase.aspose.com/temporary-license/) أو استخدم [نسخة تجريبية مجانية](https://releases.aspose.com/words/net/).  
 
-
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

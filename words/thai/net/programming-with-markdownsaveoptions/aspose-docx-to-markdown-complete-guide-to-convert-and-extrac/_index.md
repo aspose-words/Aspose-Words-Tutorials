@@ -46,10 +46,6 @@ title: Aspose docx ไปเป็น markdown – คู่มือเต็�
 url: /th/net/programming-with-markdownsaveoptions/aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose docx to markdown – คู่มือฉบับสมบูรณ์สำหรับการแปลงและดึงรูปภาพ
 
 เคยสงสัยไหมว่า **aspose docx to markdown** ทำอย่างไรโดยไม่ทำให้รูปภาพที่ฝังอยู่หายไป? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องแปลงรายงาน Word ให้เป็นไฟล์ markdown ที่เบา ๆ โดยเฉพาะเมื่อรายงานนั้นมีแผนภูมิหรือภาพหน้าจอ ในบทเรียนนี้เราจะพาคุณผ่านโซลูชันแบบครบวงจรที่ **ดึงรูปภาพจาก docx** บันทึกไฟล์ markdown และอธิบายว่าการตั้งค่าแต่ละอย่างสำคัญอย่างไร
@@ -267,9 +263,3 @@ class Program
 ## What Should You Learn Next?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ตาม‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

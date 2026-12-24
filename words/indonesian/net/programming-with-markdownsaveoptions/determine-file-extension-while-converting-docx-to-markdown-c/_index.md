@@ -24,10 +24,6 @@ title: menentukan ekstensi file saat mengonversi DOCX ke Markdown – Panduan Le
 url: /id/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # menentukan ekstensi file saat mengonversi DOCX ke Markdown – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **menentukan ekstensi file** untuk setiap sumber daya yang muncul dari sebuah DOCX ketika Anda mengubahnya menjadi Markdown? Anda tidak sendirian. Dalam banyak proyek dunia nyata kami perlu **mengonversi docx ke markdown**, mengambil setiap gambar, dan menyimpan diagram sebagai file SVG yang tajam—semua tanpa berakhir dengan “resource_3.bin” yang misterius.  
@@ -248,8 +244,3 @@ Silakan bereksperimen—ganti `.png` dengan `.jpg` jika ukuran file penting, ata
 Ada pertanyaan tentang kasus tepi atau ingin berbagi penyesuaian Anda? Tinggalkan komentar di bawah, dan selamat coding!  
 
 ![diagram menentukan ekstensi file](determine_file_extension.png){: .align-center alt="contoh menentukan ekstensi file"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textverarbeitung mit Webextension
 
 Die Aspose.Words für .NET-Tutorials zur Textverarbeitung mit WebExtensions führen Sie durch die erweiterten Funktionen der Textverarbeitung mit WebExtensions in Ihren Word-Dokumenten. Die Tutorials beschreiben detailliert, wie Sie die Aspose.Words-APIs zum Erstellen, Bearbeiten und Löschen von WebExtensions sowie zur Interaktion mit in Word-Dokumenten eingebettetem JavaScript-Code verwenden.
@@ -25,14 +19,3 @@ Mit diesen Tutorials können Sie die Möglichkeiten von Web-Erweiterungen in Ihr
 | Titel | Beschreibung |
 | --- | --- |
 | [Verwenden von Web-Erweiterungsaufgabenbereichen](./using-web-extension-task-panes/) | Erfahren Sie in diesem ausführlichen Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Words für .NET Web Extension Task Panes in Word-Dokumenten hinzufügen und konfigurieren. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

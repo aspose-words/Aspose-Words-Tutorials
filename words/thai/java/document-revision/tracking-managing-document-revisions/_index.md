@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การติดตามและการจัดการการแก้ไขเอกสาร
-
 
 ## การแนะนำ
 
@@ -132,14 +125,3 @@ doc.save("MyDocument_v2.docx");
 ## บทสรุป
 
 ในคู่มือฉบับสมบูรณ์นี้ เราได้อธิบายวิธีการติดตามและจัดการการแก้ไขเอกสารโดยใช้ Aspose.Words for Java ตั้งแต่การทำความเข้าใจพื้นฐานของ Aspose.Words for Java ไปจนถึงการเปิดใช้งานการติดตามการแก้ไขและการจัดการเวอร์ชันเอกสาร ตอนนี้คุณมีความรู้ในการจัดการการแก้ไขเอกสารในโครงการของคุณอย่างมีประสิทธิภาพแล้ว Aspose.Words for Java เป็นเครื่องมือทรงพลังที่ช่วยลดความซับซ้อนของกระบวนการ ไม่ว่าคุณจะเป็นมือใหม่หรือผู้พัฒนาที่มีประสบการณ์ เริ่มใช้ตั้งแต่วันนี้และปรับกระบวนการจัดการเอกสารของคุณให้มีประสิทธิภาพ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

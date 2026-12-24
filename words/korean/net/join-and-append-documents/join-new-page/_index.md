@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 페이지에 가입하세요
 
 ## 소개
@@ -103,14 +97,3 @@ Aspose.Words는 병합된 문서에서 해당 기능을 유지하면서 매크�
 
 ### Aspose.Words를 사용하여 일괄 처리로 문서 추가 작업을 자동화할 수 있나요?
 Aspose.Words for .NET을 사용하면 일괄 처리로 문서 추가 작업을 자동화하여 문서 관리 생산성을 높일 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masayı Bir Arada Tutun
 
 ## giriiş
@@ -101,14 +95,3 @@ Evet, belgenizdeki tüm tablolarda dolaşabilir ve `KeepWithNext` her paragrafa 
 
 ### Tabloyu bir arada tutarken başka biçimlendirmeler uygulayabilir miyim?  
 Kesinlikle! Tablonuzu tek bir sayfada bir arada kalmasını sağlayarak ihtiyacınıza göre biçimlendirebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

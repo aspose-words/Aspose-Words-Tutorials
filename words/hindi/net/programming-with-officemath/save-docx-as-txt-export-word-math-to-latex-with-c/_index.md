@@ -25,10 +25,6 @@ title: docx को txt के रूप में सहेजें – Word Ma
 url: /hi/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt के रूप में सहेजें – C# के साथ Word Math को LaTeX में निर्यात करें
 
 क्या आपको कभी **save docx as txt** करने की ज़रूरत पड़ी है लेकिन इस बात की चिंता थी कि आपके समीकरण गायब हो जाएंगे या अपठनीय गड़बड़ी में बदल जाएंगे? आप अकेले नहीं हैं। कई डेवलपर्स इस समस्या का सामना करते हैं जब वे **convert word to txt** को डाउनस्ट्रीम प्रोसेसिंग के लिए करने की कोशिश करते हैं, विशेषकर वैज्ञानिक या शैक्षिक ऐप्स में जहाँ LaTeX‑तैयार फ़ॉर्मूले आवश्यक होते हैं।
@@ -203,8 +199,3 @@ Word Interop अक्सर Office Math को पूरी तरह हटा
 इसे आज़माएँ, अपने वातावरण के अनुसार कोड को ट्यून करें, और हमें बताएँ कि आपका अनुभव कैसा रहा। खुशहाल कोडिंग, और आपकी LaTeX हमेशा पहली बार में ही कंपाइल हो!
 
 ![docx को txt के रूप में सहेजकर उत्पन्न txt फ़ाइल का स्क्रीनशॉट, जिसमें LaTeX समीकरण दिखाए गए हैं](/images/save-docx-as-txt-latex.png "docx को txt के रूप में सहेजने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

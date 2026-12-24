@@ -34,10 +34,6 @@ title: Hoe markdown naar docx te converteren in C# – stapsgewijze handleiding
 url: /nl/net/programming-with-loadoptions/how-to-convert-markdown-to-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown naar docx converteren in C# – volledige programmeergids
 
 Als je snel **markdown naar docx** wilt **converteren**, laat deze gids je precies zien hoe je dat in C# doet. Door `LoadOptions` zo in te stellen dat onderstrepingsopmaak behouden blijft en vervolgens de geladen inhoud op te slaan, kun je **markdown als .docx opslaan** met slechts drie regels code.
@@ -214,8 +210,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Document opslaan als DOCX – Markdown naar Word converteren met Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Hoe docx naar markdown te converteren met Aspose.Words voor Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Hoe Word op te slaan als PDF en DOCX naar Markdown te converteren](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

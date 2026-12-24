@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất và sửa đổi nội dung trong tài liệu Word
-
 
 ## Giới thiệu về Aspose.Words cho Python
 
@@ -150,14 +143,3 @@ Hoàn toàn có thể thêm siêu liên kết vào tài liệu của bạn bằn
 ### Tôi có thể chuyển đổi tài liệu Word của mình sang những định dạng nào khác?
 
 Aspose.Words hỗ trợ chuyển đổi sang nhiều định dạng khác nhau như PDF, HTML, EPUB, v.v.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

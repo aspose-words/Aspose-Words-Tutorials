@@ -84,10 +84,6 @@ title: प्रोग्रामेटिक रूप से वर्ड द
 url: /hi/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोग्रामेटिकली वर्ड दस्तावेज़ बनाएं और C# में शैप्स को समूहित करें
 
 यदि आपको **create word document programmatically** की आवश्यकता है, तो यह ट्यूटोरियल आपको Aspose.Words के साथ एक DOCX फ़ाइल बनाने और **group multiple shapes word** को एक साथ समूहित करने का तरीका दिखाता है। हम **add rectangle to word** और **how to create group shape** को भी कवर करेंगे, जिसमें एक आयत और एक दीर्घवृत्त दोनों शामिल हैं, साथ ही उपयोगकर्ता इनपुट के लिए एक plain‑text StructuredDocumentTag भी होगा।
@@ -244,14 +240,8 @@ doc.Save("GroupAndSDT.pdf", SaveFormat.Pdf);
 | लक्षण | कारण | समाधान |
 |---------|-------|
 
-
 ## अब आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
 
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह शैप बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

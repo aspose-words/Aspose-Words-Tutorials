@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้าร่วมและการผนวกเอกสารใน Aspose.Words สำหรับ Java
-
 
 ## บทนำเกี่ยวกับการรวมและผนวกเอกสารใน Aspose.Words สำหรับ Java
 
@@ -149,14 +142,3 @@ Smart Style Behavior ช่วยรักษารูปแบบที่ส�
 ### หากฉันต้องการเชื่อมโยง/ยกเลิกการเชื่อมโยงส่วนหัวและส่วนท้ายระหว่างเอกสารจะทำอย่างไร
 
 คุณสามารถเชื่อมโยงส่วนหัวและส่วนท้ายด้วย `linkToPrevious(true)` หรือยกเลิกการเชื่อมโยงกับ `linkToPrevious(false)` ตามความจำเป็น.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

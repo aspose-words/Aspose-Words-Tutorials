@@ -40,10 +40,6 @@ title: Hogyan hozzunk létre üres dokumentumot és adjunk hozzá alakzatokat az
 url: /hu/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre üres dokumentumot és adhatunk hozzá alakzatokat az Aspose.Words segítségével C#-ban
 
 Ha **üres dokumentumot kell létrehoznod** és grafikákkal feltölteni, ez az útmutató pontosan megmutatja, hogyan. Meg fogod látni, hogyan **helyezhetsz el egy téglalap alakzatot**, hogyan adhatod hozzá a többi rajzobjektumot, és hogyan **csoportosíthatod több alakzatot** úgy, hogy egy egységként viselkedjenek.
@@ -189,8 +185,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
 - [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/insert-shape/)
 - [Üres Word dokumentum létrehozása Aspose.Words segítségével – lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

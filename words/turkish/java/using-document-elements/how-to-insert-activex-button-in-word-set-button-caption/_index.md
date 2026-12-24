@@ -33,10 +33,6 @@ title: Word'de ActiveX Düğmesi Nasıl Eklenir – Düğme Başlığını Ayarl
 url: /tr/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de ActiveX Düğmesi Nasıl Ekleilir – Düğme Başlığını Ayarlama
 
 Word dosyasına UI'yi açmadan **ActiveX** kontrollerini nasıl ekleyeceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok kurumsal uygulamada bir makroyu çalıştıran tıklanabilir bir düğmeye ihtiyacınız var ve bunu programlı olarak yapmak saatler tasarruf sağlar. Bu rehber, Aspose.Words for Java kullanarak **ActiveX** CommandButton'ı nasıl ekleyeceğinizi ve—evet—kullanıcının neye tıklaması gerektiğini bilmesi için **düğme başlığını nasıl ayarlayacağınızı** tam olarak gösterir.
@@ -216,7 +212,6 @@ public class ActiveXButtonDemo {
 
 Artık **ActiveX** CommandButton kontrollerini Aspose.Words ile programlı olarak bir Word belgesine nasıl ekleyeceğinizi ve **düğme başlığını nasıl ayarlayacağınızı**, konumunu ve boyutunu nasıl belirleyeceğinizi biliyorsunuz. Bu yaklaşım manuel UI işini ortadan kaldırır, otomatik rapor oluşturucularına sorunsuz bir şekilde entegre olur ve kontrol üzerinde tam kontrol sağlar.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
@@ -224,8 +219,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

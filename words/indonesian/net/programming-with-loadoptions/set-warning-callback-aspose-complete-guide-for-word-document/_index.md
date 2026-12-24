@@ -47,10 +47,6 @@ title: Set Warning Callback Aspose – Panduan Lengkap Memuat Dokumen Word
 url: /id/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set warning callback aspose – Panduan Lengkap Memuat Dokumen Word
 
 Pernah bertanya-tanya bagaimana cara **set warning callback aspose** sehingga Anda tidak pernah melewatkan peringatan substitusi font lagi? Anda tidak sendirian. Ketika sebuah DOCX merujuk ke font yang tidak terpasang, Aspose.Words secara diam-diam menggantinya, dan tanpa callback yang tepat Anda mungkin tidak pernah menyadari ada perubahan.
@@ -284,8 +280,3 @@ Cobalah dengan file DOCX Anda sendiri, sesuaikan `FontSettings`, dan saksikan ko
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

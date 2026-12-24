@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 구조화된 문서 태그(SDT) 사용
-
 
 ## Java용 Aspose.Words에서 구조화된 문서 태그(SDT) 사용 소개
 
@@ -248,14 +241,3 @@ Checkbox SDT의 현재 상태를 확인하려면 다음을 사용하세요. `set
 ### SDT의 반복 섹션이란 무엇입니까?
 
 SDT의 반복 섹션을 사용하면 매핑된 XML 데이터에 따라 행을 반복할 수 있는 동적 데이터가 있는 테이블을 만들 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

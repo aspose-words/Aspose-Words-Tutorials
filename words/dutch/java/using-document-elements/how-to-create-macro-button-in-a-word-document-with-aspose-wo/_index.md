@@ -59,10 +59,6 @@ title: Hoe maak je een macroknop in een Word‑document met Aspose.Words voor Ja
 url: /nl/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een macroknop te maken in een Word-document met Aspose.Words voor Java
 
 Als je een **macroknop** in een Word‑bestand moet **maken**, leidt deze gids je door de exacte benodigde stappen. Je leert hoe je een **command button** **invoegt**, **knoptekst instelt**, en **macro koppelt aan knop**, zodat het document volledig interactief wordt.
@@ -248,8 +244,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een command button in een Word-document in te voegen met Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Hoe de knoppositie in een Word-document in te stellen met Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Hoe een ActiveX‑knop in Word in te voegen – Knopbijschrift instellen](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

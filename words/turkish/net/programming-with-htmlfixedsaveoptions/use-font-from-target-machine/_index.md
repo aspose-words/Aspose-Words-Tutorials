@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hedef Makineden Yazı Tipini Kullan
 
 ## giriiş
@@ -119,15 +113,3 @@ Evet, kullanabilirsiniz `DocumentRenderer` belgeyi kaydetmeden önce önizlemek 
 
 ### HTML çıktısını daha fazla özelleştirebilir miyim?
 Kesinlikle! `HtmlFixedSaveOptions` sınıfı, HTML çıktısını özelleştirmek için çeşitli özellikler sağlar. Keşfedin [belgeleme](https://reference.aspose.com/words/net/) Tüm mevcut seçenekler için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

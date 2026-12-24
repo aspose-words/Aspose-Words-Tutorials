@@ -26,10 +26,6 @@ title: Πώς να ενσωματώσετε εικόνες κατά τη μετ�
 url: /el/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενσωματώσετε Εικόνες Κατά τη Μετατροπή Word σε Markdown – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε εικόνες** σε ένα αρχείο Markdown που δημιουργείτε από ένα έγγραφο Word; Ίσως έχετε δοκιμάσει μια γρήγορη εξαγωγή, μόνο για να καταλήξετε με μια σειρά από κρέμαστα αρχεία εικόνας και σπασμένους συνδέσμους. Αυτό είναι ένα κοινό πρόβλημα—ιδιαίτερα όταν χρειάζεστε ένα μοναδικό, φορητό `.md` που μπορείτε να τοποθετήσετε σε έναν static‑site generator ή σε ένα GitHub README.
@@ -261,8 +257,3 @@ public class WordToMarkdownWithEmbeddedImages {
 Απολύτως. Το ίδιο `ResourceSavingCallback` λειτουργεί για `HtmlSaveOptions`. Απλώς αλλάξτε την κλάση επιλογών και διατηρήστε τη λογική Base64.
 
 ## 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

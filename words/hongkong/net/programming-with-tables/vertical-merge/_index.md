@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 垂直合併
 
 ## 介紹
@@ -124,14 +118,3 @@ doc.Save(dataDir + "WorkingWithTables.VerticalMerge.docx");
 
 ### 我可以使用 Aspose.Words for .NET 來操作現有的 Word 文件嗎？
 絕對地！ Aspose.Words for .NET 讓您可以輕鬆建立、修改和管理現有的 Word 文件。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

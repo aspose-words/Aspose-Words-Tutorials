@@ -24,10 +24,6 @@ title: Convertir PNG en Base64 en C# – Guide complet
 url: /fr/net/basic-conversions/convert-png-to-base64-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert PNG to Base64 in C# – Guide complet
 
 Vous avez déjà eu besoin de **convertir PNG en Base64** sans savoir par où commencer ? Vous n'êtes pas seul ; de nombreux développeurs rencontrent ce problème lorsqu'ils essaient d'intégrer des images directement dans du HTML ou du CSS. La bonne nouvelle, c’est que la solution est assez simple une fois que vous connaissez les bonnes étapes.
@@ -205,8 +201,3 @@ Vous savez maintenant comment **convertir PNG en Base64** en C# du début à la 
 À partir d’ici, vous pouvez explorer le redimensionnement d’image à la volée, la mise en cache des data‑URIs générés, ou même la génération de placeholders SVG. Quelle que soit la direction que vous choisissez, le modèle présenté ci‑dessus constitue une base solide pour tout scénario où vous devez transformer un **image stream to base64** et l’intégrer directement dans le balisage.
 
 Vous avez une variante de ce flux de travail ? Peut‑être travaillez‑vous avec WebAssembly ou Blazor — n’hésitez pas à partager vos expériences dans les commentaires. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

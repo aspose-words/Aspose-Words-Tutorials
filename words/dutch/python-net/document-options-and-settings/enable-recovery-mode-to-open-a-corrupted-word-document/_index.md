@@ -36,10 +36,6 @@ title: Schakel herstelmodus in om een beschadigd Word‑document te openen
 url: /nl/python/document-options-and-settings/enable-recovery-mode-to-open-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herstelmodus inschakelen om een beschadigd Word‑document te openen
 
 Als je **herstelmodus moet inschakelen** bij het openen van een beschadigd Word‑document, laat deze tutorial je precies zien hoe je dat doet met Aspose.Words voor Python. Of het bestand nu beschadigd is geraakt tijdens overdracht of bewerkt is door een incompatibel programma, het inschakelen van herstelmodus laat de bibliotheek proberen het document te repareren in plaats van een uitzondering te werpen.
@@ -196,8 +192,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [hoe docx te herstellen – herstelmodus instellen & corrupte Word‑bestanden openen](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [beschadigde docx herstellen met Aspose.Words – herstelmodus en laadopties instellen](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

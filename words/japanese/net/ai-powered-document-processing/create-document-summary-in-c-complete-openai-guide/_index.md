@@ -57,10 +57,6 @@ title: C#でドキュメント要約を作成する – 完全なOpenAIガイド
 url: /ja/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でドキュメント要約を作成 – 完全な OpenAI ガイド
 
 大量の Word ファイルから **ドキュメント要約を作成** する方法を、徹夜のハッカソンをせずに考えたことはありませんか？ あなただけではありません。クライアントへの簡単なブリーフィングが必要なときや、レポートパイプライン用の自動要約が必要なとき、`.docx` を簡潔なテキストスニペットに変換することは一般的な課題です。
@@ -301,8 +297,3 @@ class Program
 - [ドキュメントを TXT として保存 – DOCX をプレーンテキストに変換する完全な C# ガイド](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [ドキュメントを Txt として保存 – Word の数式を C# で LaTeX にエクスポート](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [新しい Word ドキュメントを作成](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

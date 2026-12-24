@@ -22,10 +22,6 @@ title: حفظ ملف docx كملف txt – تصدير معادلات Wor
 url: /ar/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كملف txt – تصدير معادلات Word إلى LaTeX باستخدام C#
 
 هل احتجت يوماً إلى **save docx as txt** لكنك كنت قلقاً من أن تختفي المعادلات أو تتحول إلى رموز غير مقروءة؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عندما يحاولون **convert word to txt** للمعالجة اللاحقة، خاصةً في التطبيقات العلمية أو التعليمية حيث تكون الصيغ الجاهزة لـ LaTeX ضرورية.
@@ -198,8 +194,3 @@ namespace DocxToTxtWithLatex
 جرّبه، عدّل الكود لبيئتك الخاصة، وأخبرنا بالنتيجة. برمجة سعيدة، ولتكن LaTeX دائمًا تُجمع من أول محاولة!
 
 ![لقطة شاشة لملف txt تم إنشاؤه بحفظ docx كـ txt، يظهر معادلات LaTeX](/images/save-docx-as-txt-latex.png "مثال على حفظ docx كـ txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

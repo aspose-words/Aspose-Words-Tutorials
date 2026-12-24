@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhaltsextraktion und -manipulation
 
 ## Einführung in die Inhaltsextraktion und -bearbeitung in Aspose.Words-Tutorials
@@ -48,13 +42,3 @@ Lernen Sie erweiterte Such- und Ersetzungstechniken in Word-Dokumenten mit Aspos
 Erfahren Sie, wie Sie mit Aspose.Words für Python Inhalte in Word-Dokumenten effizient entfernen und verfeinern. Schritt-für-Schritt-Anleitung mit Quellcodebeispielen.
 ### [Wie man einen Callback für den Export von Bildern aus DOCX festlegt](./how-to-set-callback-for-exporting-images-from-docx/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python einen Callback einrichten, um Bilder beim Export aus DOCX-Dokumenten zu verarbeiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

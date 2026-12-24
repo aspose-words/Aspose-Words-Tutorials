@@ -36,10 +36,6 @@ title: C# kullanarak Word'e dikdörtgen şekli ekleme – tam rehber
 url: /tr/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# kullanarak Word'e dikdörtgen şekli ekleme – tam kılavuz
 
 C# kullanarak bir Word belgesine **dikdörtgen şekli eklemeniz** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Ayrıca **Word'de şekilleri gruplama**, **belgeyi docx olarak kaydetme** ve **temiz, sürdürülebilir kod için Builder kullanma** konularını da öğreneceksiniz.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET Kullanarak Word Belgelerine Şekil Ekleme](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words ile Word'de Dikdörtgen Şekli Oluşturma – Adım Adım Kılavuz](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

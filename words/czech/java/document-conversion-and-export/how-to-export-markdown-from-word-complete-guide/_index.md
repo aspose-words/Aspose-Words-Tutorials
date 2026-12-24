@@ -23,10 +23,6 @@ title: Jak exportovat Markdown z Wordu – kompletní průvodce
 url: /cs/java/document-conversion-and-export/how-to-export-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Markdown z Wordu – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak exportovat markdown** z dokumentu Word, aniž byste ztratili jakýkoli vložený obrázek? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují čistý soubor Markdown a uklizenou složku s obrázky pro generátory statických stránek, dokumentační weby nebo soubory README na GitHubu.  
@@ -236,8 +232,3 @@ Další kroky? Zkuste vložit vygenerovaný Markdown do generátoru statických 
 ---  
 
 ![Diagram ilustrující, jak exportovat markdown z Wordu – tok od DOCX k Markdown s obrázky v podsložce](https://example.com/placeholder.png "diagram exportu markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

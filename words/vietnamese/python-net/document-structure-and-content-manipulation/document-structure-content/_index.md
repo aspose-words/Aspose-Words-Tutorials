@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý Cấu trúc và Nội dung trong Tài liệu Word
-
 
 Trong thời đại kỹ thuật số ngày nay, việc tạo và quản lý các tài liệu phức tạp là một phần thiết yếu của nhiều ngành công nghiệp khác nhau. Cho dù đó là tạo báo cáo, soạn thảo các tài liệu pháp lý hay chuẩn bị tài liệu tiếp thị, nhu cầu về các công cụ quản lý tài liệu hiệu quả là tối quan trọng. Bài viết này đi sâu vào cách bạn có thể quản lý cấu trúc và nội dung của các tài liệu Word bằng API Python Aspose.Words. Chúng tôi sẽ cung cấp cho bạn hướng dẫn từng bước, hoàn chỉnh với các đoạn mã, để giúp bạn khai thác sức mạnh của thư viện đa năng này.
 
@@ -205,14 +198,3 @@ Bạn có thể lưu tài liệu Word của mình ở định dạng PDF bằng 
 ```python
 doc.save("output_document.pdf", SaveFormat.PDF)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

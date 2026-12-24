@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regelafstand in Word-document ophalen
 Aspose.Words voor .NET vereenvoudigt het maken en bewerken van Word-documenten. Dit voorbeeld laat zien hoe u een Word-document initialiseert, een aangepast lettertype instelt en de regelafstand van een specifiek lettertype ophaalt. Of u nu de documentgeneratie automatiseert of tekststijlen analyseert, deze handleiding biedt duidelijke instructies en praktische codefragmenten om uw doelen efficiënt te bereiken. Aspose.Words voor .NET is een krachtige bibliotheek voor ontwikkelaars die met Word-documenten in C# of VB.NET werken.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Om dit voorbeeld te gebruiken, volgt u deze stappen:  
 1. Download en installeer Aspose.Words voor .NET  
@@ -45,12 +33,3 @@ Om dit voorbeeld te gebruiken, volgt u deze stappen:
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

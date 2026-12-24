@@ -45,10 +45,6 @@ title: JavaでWord文書の段落行間を設定する
 url: /ja/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWord文書の段落行間を設定する
 
 Word文書で**段落の行間を設定**する必要がある場合、このチュートリアルではJavaとAspose.Wordsを使用してその方法を示します。また、脚注区切り線の**行間の設定方法**も学べます—プロフェッショナルな文書を整形する際の一般的な要件です。
@@ -211,8 +207,3 @@ Word でファイルを開き、設定した値に応じて区切り線が狭く
 - [Aspose.Words for Java のオプション設定方法 – 完全ガイド](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Aspose.Words for Java の LoadOptions 設定方法](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Word 文書のアジア段落の間隔とインデントを変更する](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

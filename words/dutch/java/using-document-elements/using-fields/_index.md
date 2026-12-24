@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Velden gebruiken in Aspose.Words voor Java
-
 
 In deze stapsgewijze tutorial laten we je zien hoe je velden in Aspose.Words voor Java kunt gebruiken om documenten eenvoudig te bewerken. Aspose.Words voor Java is een krachtige API waarmee je programmatisch met Word-documenten kunt werken, waarbij je volledige controle hebt over de inhoud en opmaak.
 
@@ -386,16 +379,3 @@ Ja, Aspose.Words voor Java biedt uitstekende ondersteuning voor het verwerken va
 Aspose.Words voor Java is een commercieel product, maar u kunt de functies ervan verkennen met een gratis proefversie die beschikbaar is [hier](https://releases.aspose.com/).
 
 Ga vandaag nog aan de slag met Aspose.Words voor Java en krijg meer controle over uw Word-documenten dan ooit tevoren!
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

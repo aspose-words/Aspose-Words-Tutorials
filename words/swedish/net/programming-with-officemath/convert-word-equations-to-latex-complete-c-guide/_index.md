@@ -45,10 +45,6 @@ title: Konvertera Word‑ekvationer till LaTeX – Komplett C#‑guide
 url: /sv/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Word-ekvationer till LaTeX – Komplett C#-guide
 
 Har du någonsin behövt **konvertera Word-ekvationer till LaTeX** men var osäker på vilket API-anrop som skulle göra det tunga jobbet? Du är inte ensam. Många utvecklare stöter på problem när de försöker hämta OfficeMath-objekt från en *.docx*-fil och omvandla dem till ren LaTeX‑markup.
@@ -175,8 +171,3 @@ Har du frågor om knepiga ekvationer, licensiering eller prestandaoptimering? L�
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

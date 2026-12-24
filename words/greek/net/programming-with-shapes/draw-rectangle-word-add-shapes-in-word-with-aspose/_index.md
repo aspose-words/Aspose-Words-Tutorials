@@ -36,10 +36,6 @@ title: Σχεδίαση ορθογωνίου στο Word – Προσθήκη σ
 url: /el/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Πλήρης Οδηγός για την Προσθήκη Σχημάτων στο Word
 
 Έχετε αναρωτηθεί ποτέ πώς να **draw rectangle word** έγγραφα χωρίς να ανοίγετε το UI κάθε φορά; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να δημιουργούν αρχεία Word επί τόπου, και ο πιο εύκολος τρόπος είναι να αφήσετε μια βιβλιοθήκη να κάνει το σκληρό έργο. Σε αυτό το tutorial θα σας δείξουμε ακριβώς **πώς να προσθέσετε σχήματα**—συγκεκριμένα ένα ορθογώνιο και μια γραμμή—χρησιμοποιώντας το Aspose.Words for .NET, και θα διατηρήσουμε την εστίαση στη φράση *draw rectangle word* ώστε να μην χαθείτε.
@@ -210,8 +206,3 @@ doc.Save("C:/Temp/GroupShape.docx");
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wilayah yang Dapat Diedit Tanpa Batas di Dokumen Word
 
 ## Perkenalan
@@ -140,15 +134,3 @@ Tidak, perlindungan tingkat dokumen menerapkan satu kata sandi untuk keseluruhan
 
 ### Bagaimana cara mengajukan lisensi untuk Aspose.Words?
 Anda dapat menerapkan lisensi dengan memuatnya dari file atau aliran. Periksa dokumentasi untuk langkah-langkah terperinci.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

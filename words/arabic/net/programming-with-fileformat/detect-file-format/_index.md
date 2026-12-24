@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الكشف عن تنسيق ملف المستند
 
 ## مقدمة
@@ -180,15 +174,3 @@ Aspose.Words for .NET هي مكتبة فعّالة للعمل مع مستندا�
 
 ### أين يمكنني العثور على الوثائق الخاصة بـ Aspose.Words؟
 يمكن العثور على وثائق Aspose.Words [هنا](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

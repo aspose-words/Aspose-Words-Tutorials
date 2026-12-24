@@ -61,23 +61,11 @@ og_description: Lépésről lépésre útmutató egy adat sorozat eltávolítás
 og_image_alt: Útmutató, amely bemutatja, hogyan törölhet egy adott adat sorozatot egy oszlopdiagramból egy Word dokumentumban az Aspose.Words for .NET használatával.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chart sorozat eltávolítása Word dokumentumból az Aspose.Words for .NET használatával
 Ez a bemutató megmutatja, hogyan hozhat létre egy Word dokumentumot, adjon hozzá egy oszlopdiagramot a DocumentBuilder segítségével, majd a ChartSeriesCollection.RemoveAt metódussal töröljön egy adott adat sorozatot a diagramról. A végére egy mentett dokumentumot kap, amelyből a nemkívánatos sorozat eltávolításra került, így pontosan irányíthatja a diagram tartalmát közvetlenül a .NET kódból.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: A kód bármely olyan diagramtípusnál működik, amely támogatja a `Series
 
 **Q: Ha eltávolítom a diagram egyetlen sorozatát, a diagram továbbra is helyesen lesz mentve?**  
 A: A nulla sorozatú diagram továbbra is érvényes `Shape`, és mentésre kerül, de a végső dokumentumban üresnek fog megjelenni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

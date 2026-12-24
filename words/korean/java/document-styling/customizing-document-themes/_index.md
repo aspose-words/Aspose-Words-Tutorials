@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 테마 사용자 지정
-
 
 ## 소개
 
@@ -131,14 +124,3 @@ Aspose.Words for Java는 사용자 지정의 시작점으로 사용할 수 있�
 Aspose.Words for Java를 사용하여 문서 테마를 사용자 지정하면 Java 애플리케이션에서 시각적으로 매력적이고 일관된 문서를 만들 수 있습니다. 이 가이드에서는 색상 및 글꼴 변경을 포함하여 테마 사용자 지정의 필수 사항을 다뤘습니다. 제공된 예제와 모범 사례를 따라 하면 문서 테마 사용자 지정 기술을 완벽하게 익힐 수 있습니다.
 
 이제 필요한 지식과 코드를 갖추었으니 Aspose.Words를 사용하여 Java 문서 처리 역량을 강화해 보세요. 사용자에게 깊은 인상을 남기고 눈길을 사로잡는 멋진 문서를 제작해 보세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Зашифровать Docx паролем
 
 ## Введение
@@ -100,15 +94,3 @@ Aspose.Words for .NET в первую очередь обрабатывает д
 ### Поддерживает ли Aspose.Words for .NET пакетное шифрование нескольких документов?
 
 Да, вы можете написать скрипт для циклического просмотра нескольких документов и применить шифрование к каждому из них, используя те же шаги, которые описаны в этом руководстве.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

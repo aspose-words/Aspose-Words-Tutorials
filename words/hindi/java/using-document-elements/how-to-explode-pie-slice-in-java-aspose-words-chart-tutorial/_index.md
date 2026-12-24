@@ -36,10 +36,6 @@ title: Java में पाई स्लाइस को कैसे बाह
 url: /hi/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में पाई स्लाइस को एक्सप्लोड कैसे करें – Aspose.Words चार्ट ट्यूटोरियल
 
 यदि आपको Java का उपयोग करके Word दस्तावेज़ में **पाई स्लाइस को एक्सप्लोड करने** का तरीका जानना है, तो यह ट्यूटोरियल आपकी मदद करेगा। हम आपको **पाई चार्ट में लीडर लाइन्स जोड़ने** का तरीका, **java create word chart** ऑब्जेक्ट्स, और **पाई चार्ट स्लाइस को कस्टमाइज़ करने** के बारे में भी दिखाएंगे ताकि एक परिष्कृत परिणाम मिले। इस गाइड के अंत तक आपके पास एक पूर्ण, चलाने योग्य उदाहरण होगा जिसे आप किसी भी Java प्रोजेक्ट में डाल सकते हैं।
@@ -243,8 +239,3 @@ public class PieChartDemo {
 - [Java के लिए Aspose.Words का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words Java के साथ Word दस्तावेज़ लोड करना: व्यापक गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फॉर्म फ़ील्ड बनाना और सामग्री जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

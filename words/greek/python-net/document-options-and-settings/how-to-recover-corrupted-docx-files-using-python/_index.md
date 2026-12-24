@@ -49,10 +49,6 @@ title: Πώς να ανακτήσετε κατεστραμμένα αρχεία 
 url: /el/python/document-options-and-settings/how-to-recover-corrupted-docx-files-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ανακτήσετε κατεστραμμένα αρχεία docx χρησιμοποιώντας Python
 
 Αν χρειάζεστε **ανάκτηση κατεστραμμένων docx** αρχείων, αυτός ο οδηγός σας δείχνει έναν αξιόπιστο τρόπο για να το κάνετε με Python. Ενεργοποιώντας τη λειτουργία ανάκτησης μπορείτε να ανοίξετε ένα κατεστραμμένο αρχείο Word, στη συνέχεια **να ελέγξετε τον αριθμό σελίδων** για να βεβαιωθείτε ότι το έγγραφο φορτώθηκε σωστά.
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 - [Enable recovery mode to recover a corrupted Word document](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
 - [How to Recover DOCX Files in Python – Load Document with Recovery Using Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
 - [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

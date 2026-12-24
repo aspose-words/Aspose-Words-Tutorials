@@ -31,10 +31,6 @@ title: 在 Word 中隱藏圖片 – 使用 Aspose 的 Java 逐步指南
 url: /zh-hant/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中隱藏圖片 – 使用 Aspose 的逐步 Java 指南
 
 如果您需要以程式方式 **在 Word 中隱藏圖片**，本指南將展示完整解決方案。您將看到如何定位圖片、套用隱藏旗標，並將更新後的檔案寫回磁碟。
@@ -171,8 +167,3 @@ public class HidePictureExample {
 - [在 Word 文件中隱藏圖表軸線](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [在 Word 文件中顯示/隱藏書籤內容](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [使用 Aspose.Words 在 Word 文件中插入行內圖片](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

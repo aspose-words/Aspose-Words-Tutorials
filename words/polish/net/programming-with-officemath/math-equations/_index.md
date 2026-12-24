@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Równania matematyczne
 
 ## Wstęp
@@ -107,14 +101,3 @@ Oczywiście! Aspose.Words dla .NET obsługuje konwersję dokumentów Word do ró
 
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację Aspose.Words dla .NET?
 Pełną dokumentację można znaleźć na stronie [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/) strona.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Tạo PDF có thể truy cập từ Word – hướng dẫn từng bướ
 url: /vi/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có khả năng truy cập từ Word – hướng dẫn từng bước
 
 Bạn đã bao giờ cần **tạo PDF có khả năng truy cập** từ một tài liệu Word nhưng không chắc chắn cài đặt nào cần thay đổi? Bạn không phải là người duy nhất. Trong nhiều dự án, PDF phải vượt qua các kiểm tra PDF/UA (PDF/Universal Accessibility), và một cờ bị thiếu có thể biến một báo cáo được định dạng hoàn hảo thành rào cản cho người dùng trình đọc màn hình.
@@ -252,11 +248,3 @@ Có câu hỏi nào về các trường hợp đặc biệt, giấy phép, hoặ
 - [Chuyển đổi Word sang Pdf tạo PDF có khả năng truy cập](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [Tạo Pdf Ua trong Java chuyển Docx sang Pdf](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word sang Pdf chuyển Docx sang Pdf trong Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

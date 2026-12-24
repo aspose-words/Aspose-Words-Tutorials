@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření komplexního obsahu pro dokumenty Word
-
 
 ## Úvod k obsahu
 
@@ -104,14 +97,3 @@ Ano, můžete vygenerovat obsah pro existující dokumenty. Jednoduše načtěte
 ### Jak odstraním obsah z dokumentu?
 
 Pokud se rozhodnete obsah odstranit, jednoduše smažte část s obsahem. Nezapomeňte aktualizovat zbývající čísla stránek tak, aby odrážela změny.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

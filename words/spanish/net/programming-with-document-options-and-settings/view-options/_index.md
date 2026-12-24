@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ver opciones
 
 ## Introducción
@@ -107,14 +101,3 @@ Para garantizar la coherencia, guarde el documento con las opciones de visualiza
 ### ¿Dónde puedo encontrar documentación más detallada sobre Aspose.Words para .NET?
 
 Puede encontrar documentación más detallada y ejemplos en [Página de documentación de Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

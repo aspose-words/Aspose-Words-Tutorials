@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض عنوان المستند في شريط عنوان النافذة
 
 ## مقدمة
@@ -94,15 +88,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.DisplayDocTitleInWindowTitlebar.pd
 
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 يمكنك زيارة [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8) للحصول على المساعدة بشأن أي مشكلات أو استفسارات قد تكون لديك.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

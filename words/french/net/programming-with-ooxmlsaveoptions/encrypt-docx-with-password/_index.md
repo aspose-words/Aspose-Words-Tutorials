@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crypter Docx avec un mot de passe
 
 ## Introduction
@@ -100,15 +94,3 @@ Si vous oubliez votre mot de passe, vous ne pourrez pas récupérer le document 
 ### Aspose.Words pour .NET prend-il en charge le chiffrement par lots de plusieurs documents ?
 
 Oui, vous pouvez écrire un script pour parcourir plusieurs documents et appliquer le cryptage à chacun d'eux en suivant les mêmes étapes décrites dans ce didacticiel.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

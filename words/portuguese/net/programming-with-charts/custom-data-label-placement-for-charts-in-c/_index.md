@@ -38,10 +38,6 @@ title: Posicionamento Personalizado de Rótulos de Dados para Gráficos em C#
 url: /pt/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Posicionamento Personalizado de Rótulos de Dados para Gráficos em C#
 
 **Custom Data‑Label Placement for Charts** permite que você controle exatamente onde cada rótulo aparece em um gráfico dentro de um documento Word. Neste tutorial você aprenderá como centralizar todos os rótulos de dados em cada fatia usando C# e a API de gráficos do Aspose.Words.
@@ -219,8 +215,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

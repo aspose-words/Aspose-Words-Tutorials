@@ -46,10 +46,6 @@ title: 손상된 Word 문서를 복구하기 위해 복구 모드를 활성화�
 url: /ko/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 복구 모드를 활성화하여 손상된 Word 문서 복구
 
 Word 파일을 로드할 때 **복구 모드를 활성화**해야 하는 경우, 이 가이드는 Aspose.Words for Python을 사용하여 정확히 수행하는 방법을 보여줍니다. 복구 모드를 켜면 예외가 발생할 수 있는 **손상된 Word 문서**를 **복구**할 수 있습니다.
@@ -205,17 +201,10 @@ if __name__ == "__main__":
 
 ---
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있도록 돕습니다.
 
 - [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

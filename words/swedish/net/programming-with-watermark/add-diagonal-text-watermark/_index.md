@@ -61,23 +61,11 @@ og_description: Lär dig att bädda in ett snett textvattenmärke med ditt eget 
 og_image_alt: Guide som visar hur man lägger till ett diagonalt textvattenmärke med anpassat teckensnitt i ett Word-dokument med Aspose.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett diagonalt textvattenmärke med anpassat teckensnitt i ett Word-dokument med Aspose.Words för .NET
 Denna handledning guidar dig genom att skapa ett nytt Word-dokument, konfigurera ett diagonalt textvattenmärke med dina valda teckensnittinställningar, applicera det via Document.Watermark.SetText API och spara resultatet som en .docx-fil. I slutet har du ett professionellt vattenmärkt dokument som visar ditt varumärke eller ägandeskap. Steg‑för‑steg‑koden är klar att kopieras in i vilket .NET‑projekt som helst.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Word kommer att falla tillbaka på sitt standardteckensnitt för vattenmärke
 
 **Q: Är det möjligt att lägga till ett vattenmärke i en befintlig `.docx`-fil istället för att skapa en ny?**  
 A: Läs in den befintliga filen med `Document document = new Document("Existing.docx");` och konfigurera sedan `TextWatermarkOptions` och anropa `document.Watermark.SetText` som visas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

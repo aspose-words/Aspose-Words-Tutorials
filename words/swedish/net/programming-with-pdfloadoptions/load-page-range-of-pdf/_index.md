@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda sidintervall för PDF
 
 ## Introduktion
@@ -112,17 +106,3 @@ Absolut! När de väl är laddade kan du manipulera sidorna som vilket annat Asp
 
 ### Var kan jag hitta mer detaljerad dokumentation?
 Du hittar omfattande dokumentation om Aspose.Words för .NET [här](https://reference.aspose.com/words/net/).
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

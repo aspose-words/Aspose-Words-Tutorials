@@ -38,10 +38,6 @@ title: Προσαρμοσμένη τοποθέτηση ετικετών δεδο
 url: /el/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένη Τοποθέτηση Ετικετών Δεδομένων για Διαγράμματα σε C#
 
 **Custom Data‑Label Placement for Charts** σας επιτρέπει να ελέγχετε ακριβώς πού εμφανίζεται κάθε ετικέτα σε ένα διάγραμμα μέσα σε ένα έγγραφο Word. Σε αυτό το tutorial θα μάθετε πώς να κεντράρετε όλες τις ετικέτες δεδομένων σε κάθε φέτα χρησιμοποιώντας C# και το Aspose.Words chart API.
@@ -219,8 +215,3 @@ class Program
 - [Προσαρμογή Ετικέτας Δεδομένων Διαγράμματος](/words/english/net/programming-with-charts/chart-data-label/)
 - [Μορφοποίηση Αριθμού Ετικετών Δεδομένων Σε Διάγραμμα](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Ετικέτα Δεδομένων Διαγράμματος](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

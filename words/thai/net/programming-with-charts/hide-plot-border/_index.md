@@ -52,23 +52,11 @@ og_description: ลบขอบพื้นที่พล็อตในขณ�
 og_image_alt: คู่มือที่แสดงเอกสาร Word พร้อมแผนภูมิคอลัมน์ที่ขอบพื้นที่พล็อตถูกซ่อนแต่เส้นแกนยังคงมองเห็นโดยใช้ Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนขอบพื้นที่พล็อตในแผนภูมิคอลัมน์ด้วย Aspose.Words
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีสร้างเอกสาร Word, แทรกแผนภูมิคอลัมน์, เติมข้อมูลตัวอย่าง, แล้วซ่อนขอบพื้นที่พล็อตของแผนภูมิในขณะที่ยังคงให้เส้นแกนมองเห็น. โค้ดแบบขั้นตอนแสดงแต่ละการดำเนินการและจบด้วยการบันทึกเอกสาร, เพื่อให้คุณเห็นผลลัพธ์ทันที.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -108,12 +96,3 @@ A: ใช่, คุณสมบัติ `Stroke` ไม่ขึ้นกั�
 
 **Q: หลังจากเรียก `columnChart.Series.Clear()` ฉันต้องรีเฟรชแผนภูมิก่อนบันทึกเอกสารหรือไม่?**  
 A: ไม่จำเป็นต้องรีเฟรชเพิ่มเติม; การล้างซีรีส์และเพิ่มใหม่จะอัปเดตแผนภูมิภายใน, และ `wordDoc.Save(...)` จะเขียนสถานะปัจจุบันลงในไฟล์ .docx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

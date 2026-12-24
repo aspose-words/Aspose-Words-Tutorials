@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veldupdate Cultuur
 
 ## Invoering
@@ -164,14 +158,3 @@ Je kunt de `FieldUpdateCultureProvider` klasse om een op maat gemaakte cultuuraa
 ### Waar kan ik meer informatie vinden of hulp krijgen als ik problemen ondervind?
 
 Voor gedetailleerde documentatie en ondersteuning kunt u terecht op de [Aspose-documentatie](https://reference.aspose.com/words/net/) en de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

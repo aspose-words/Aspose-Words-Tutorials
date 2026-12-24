@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texto em itálico
 
 ## Introdução
@@ -97,14 +91,3 @@ Com certeza! Use o mesmo `DocumentBuilder` técnicas para formatar texto em tabe
 
 ### se eu quiser colocar texto em itálico em um tamanho de fonte ou cor específica?
 Você pode definir propriedades adicionais como `builder.Font.Size = 14;` ou `builder.Font.Color = Color.Red;` para personalizar ainda mais a aparência do texto.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

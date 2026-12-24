@@ -56,10 +56,6 @@ title: Сохранить Word в Markdown, экспортировать ура�
 url: /ru/python/document-conversion/save-word-as-markdown-export-equations-to-latex-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Word как Markdown, экспортировать уравнения в LaTeX (Python)
 
 Если вам нужно **сохранить Word как Markdown**, при этом сохранить сложные уравнения, это руководство покажет, как это сделать. Вы научитесь **конвертировать docx в markdown** и экспортировать каждый объект Office Math в LaTeX, чтобы полученный файл `.md` мог быть отрендерен любой Markdown‑движком, поддерживающим LaTeX‑математику.
@@ -178,8 +174,3 @@ for filename in os.listdir(source_dir):
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

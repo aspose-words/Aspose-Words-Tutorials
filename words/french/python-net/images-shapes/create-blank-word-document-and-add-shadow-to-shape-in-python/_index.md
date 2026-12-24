@@ -37,10 +37,6 @@ title: Créer un document Word vierge et ajouter une ombre à une forme en Pytho
 url: /fr/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge et ajouter une ombre à une forme en Python
 
 Si vous devez **créer un document Word vierge** avec Aspose.Words for Python, ce guide vous montre les étapes exactes. Vous découvrirez également **comment ajouter une ombre** à une forme, **appliquer un effet d’ombre**, et **modifier l’opacité de l’ombre** pour un rendu professionnel.
@@ -205,8 +201,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un document Word vierge et ajouter une ombre à une forme – Guide complet Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [Comment ajouter une ombre à une forme Word avec Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Ajouter une ombre à une forme dans Word avec Python – Guide complet](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

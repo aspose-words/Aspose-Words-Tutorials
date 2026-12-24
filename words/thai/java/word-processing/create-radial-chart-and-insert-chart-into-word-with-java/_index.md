@@ -34,10 +34,6 @@ title: สร้างแผนภูมิรัศมีและแทรก�
 url: /th/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิรัศมีและแทรกแผนภูมิลงใน Word ด้วย Java
 
 หากคุณต้องการ **สร้างแผนภูมิรัศมี** ในไฟล์ Word ด้วย Java, บทแนะนำนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เห็นวิธี **แทรกแผนภูมิลงใน Word**, ตั้งค่าขนาดของแผนภูมิ, และสร้าง **เอกสาร Word เปล่า** ตั้งแต่ต้น
@@ -234,8 +230,3 @@ public class RadialChartExample {
 - [วิธีสร้างแผนภูมิคอลัมน์โดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมผืนผ้าพร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [แทรกแผนภูมิพื้นที่ลงในเอกสาร Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

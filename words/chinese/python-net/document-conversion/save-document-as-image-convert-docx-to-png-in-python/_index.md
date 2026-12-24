@@ -49,10 +49,6 @@ title: 将文档保存为图像：在 Python 中将 DOCX 转换为 PNG
 url: /zh/python/document-conversion/save-document-as-image-convert-docx-to-png-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文档保存为图像：在 Python 中将 DOCX 转换为 PNG
 
 如果你需要 **将文档保存为图像** 并为多页 Word 文件生成单个预览，本指南将展示如何使用 Aspose.Words for Python 实现。你还将学习如何在一次操作中 **将 DOCX 转换为 PNG**。
@@ -209,8 +205,3 @@ print(f"Document successfully saved as image: {output_path}")
 - [使用 Aspose.Words API 在 Python 中优化 RTF 图像处理：保存为 WMF 并确保兼容性](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
 - [使用 Aspose.Words 将 DOCX 转换为固定格式 XAML（Python）——完整指南](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية تضمين الصور في ماركداون من DOCX – دل
 url: /ar/python/document-conversion/how-to-embed-images-in-markdown-from-docx-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الصور في Markdown من DOCX – دليل كامل
 
 هل تساءلت يومًا **كيفية تضمين الصور** في Markdown أثناء تحويل ملف DOCX؟ يوضح لك هذا الدليل بالضبط **كيفية تضمين الصور** باستخدام Python و Aspose.Words، ويعمل حتى عندما يكون المستند الأصلي متضررًا جزئيًا. سنغطي أيضًا **تحويل docx إلى markdown**، ونشرح **كيفية تحويل docx**، ونظهر **تضمين الصور كـ base64**، ونوضح لك كيفية **استعادة ملفات docx التالفة** دون عناء.
@@ -182,8 +178,3 @@ print("✅ Conversion complete! Find your Markdown at YOUR_DIRECTORY/output.md")
 | **DOCX تالف لا يزال يسبب أخطاء** | اضبط `load_options.password` إذا كان الملف محميًا بكلمة مرور، أو حاول فتح الملف في Word وإعادة حفظه. |
 | **الصور الكبيرة جدًا تسبب ملفات Markdown ضخمة** | قم بتغيير حجم الصور قبل التحويل أو عدل الـ callback لتقليل الحجم باستخدام Pillow (`PIL.Image`). |
 | **You need external image files instead of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

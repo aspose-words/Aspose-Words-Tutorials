@@ -9,12 +9,6 @@ url: /ar/java/document-loading-and-saving/advance-saving-options/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستند Word مع كلمة مرور وخيارات متقدمة – Aspose.Words for Java
 
 في تطبيقات Java الحديثة، **حفظ Word مع كلمة مرور** هو مطلب شائع لحماية المحتوى الحساس. Aspose.Words for Java لا يتيح لك فقط تشفير المستندات، بل يمنحك أيضًا تحكمًا دقيقًا في ضغط ملفات الميتا، ونقاط الصور، والعديد من ميزات الحفظ الأخرى. في هذا الدليل خطوة بخطوة سنستعرض أكثر *خيارات الحفظ المتقدمة* فائدة التي يمكنك تطبيقها باستخدام Aspose.Words Java API.
@@ -163,11 +157,3 @@ public void doNotSavePictureBullet() throws Exception {
 **آخر تحديث:** 2026-02-22  
 **تم الاختبار مع:** Aspose.Words for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

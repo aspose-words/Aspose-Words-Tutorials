@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở rộng Định dạng trên Ô và Hàng từ Kiểu
 
 ## Giới thiệu
@@ -118,14 +112,3 @@ Khi các kiểu được mở rộng, chúng được áp dụng trực tiếp v
 
 ### Phương pháp này có hoạt động với mọi phiên bản Aspose.Words cho .NET không?
 Vâng, `ExpandTableStylesToDirectFormatting` phương pháp có sẵn trong các phiên bản gần đây của Aspose.Words cho .NET. Luôn kiểm tra [tài liệu](https://reference.aspose.com/words/net/) để biết thông tin cập nhật mới nhất.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

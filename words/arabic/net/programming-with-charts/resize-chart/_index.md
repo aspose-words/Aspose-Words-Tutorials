@@ -66,23 +66,11 @@ og_description: حافظ على تناسب مخططك بإعادة تحجيمه 
 og_image_alt: لقطة شاشة تُظهر مخططًا عموديًا تم إعادة تحجيمه تلقائيًا ليتناسب مع مستند Word بحجم A4 باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعادة تحجيم المخطط بشكل متناسب عند تغيير حجم الصفحة في Word باستخدام Aspose.Words
 يوضح هذا البرنامج التعليمي كيفية إدراج مخطط عمودي في مستند Word، وتغيير حجم صفحة المستند إلى A4، وجعل المخطط يعيد تحجيمه تلقائيًا بحيث يبقى متناسبًا مع عرض الصفحة الجديد. باتباع الخطوات، ستلاحظ أن المخطط يضبط أبعاده دون تعديل يدوي، مما يضمن تخطيطًا ثابتًا عبر تنسيقات الصفحات المختلفة.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: حارس `if (chartContainer.HasChart)` يمنع الكود من تعيين `
 
 **Q: هل يمكنني تغيير معامل التحجيم بنسبة 80 % إلى قيمة أخرى؟**  
 A: بالطبع—استبدل المضاعف `0.8` بأي نسبة تفضلها؛ سيستمر باقي منطق إعادة التحجيم في الحفاظ على نسبة الأبعاد الأصلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

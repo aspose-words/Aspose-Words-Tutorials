@@ -33,10 +33,6 @@ title: Πώς να εισάγετε έλεγχο περιεχομένου, να 
 url: /el/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εισαγάγετε έλεγχο περιεχομένου, ορίσετε κείμενο υπόδειξης σε Java
 
 Αν χρειάζεστε **πώς να εισαγάγετε έλεγχο περιεχομένου** σε αρχείο Word, αυτό το tutorial σας δείχνει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα μάθετε πώς να προσθέσετε ένα επεξεργάσιμο StructuredDocumentTag, να του δώσετε έναν περιγραφικό τίτλο και **να ορίσετε κείμενο υπόδειξης** που εμφανίζεται όταν η ετικέτα είναι κενή.
@@ -185,8 +181,6 @@ public class ContentControlDemo {
 
 ## Σύνοψη της πλήρους λύσης
 
-
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -194,8 +188,3 @@ public class ContentControlDemo {
 - [Προσθήκη ελέγχου περιεχομένου σε έγγραφο Word με Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Δημιουργία κενών εγγράφων Word και εισαγωγή ελέγχου απλού κειμένου](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [Πώς να αποθηκεύσετε αρχείο DOCX με Java – Οδηγός εισαγωγής ελέγχου περιεχομένου](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

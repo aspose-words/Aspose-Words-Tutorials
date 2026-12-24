@@ -50,10 +50,6 @@ title: 创建带有分组形状的空白 Word 文档 – Java 指南
 url: /zh/java/images-shapes/create-blank-word-document-with-grouped-shape-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建空白 Word 文档并包含分组形状 – Java 指南
 
 是否曾想过如何 **创建空白 Word 文档** 并且已经包含一个精美的分组形状？也许您正在构建报告模板，或者需要一个用于徽标和说明的占位符。无论哪种情况，这个问题都很常见：您从一个空文件开始，然后必须添加一个组，在内部放置一个矩形，最后嵌入一张图片——全部通过代码实现。
@@ -184,8 +180,3 @@ Aspose.Words 支持 PNG、BMP、GIF、TIFF，甚至 SVG。只需更改文件扩�
 - [创建 Word 文档 Java – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [如何使用 Aspose.Words for Java 的 DocumentBuilder 创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

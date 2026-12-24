@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Asiatisk typografisk radbrytningsgrupp i Word-dokument
 
 ## Introduktion
@@ -109,15 +103,3 @@ Ja, du kan loopa igenom alla stycken i dokumentet och tillämpa dessa inställni
 
 ### Var kan jag hitta fler resurser om Aspose.Words för .NET?
 Du kan hitta omfattande dokumentation [här](https://reference.aspose.com/words/net/), och för alla frågor är supportforumet mycket hjälpsamt [här](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

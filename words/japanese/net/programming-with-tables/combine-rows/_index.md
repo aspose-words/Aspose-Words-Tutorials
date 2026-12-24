@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 行を結合する
 
 ## 導入
@@ -121,14 +115,3 @@ doc.Save(dataDir + "WorkingWithTables.CombineRows.docx");
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 
 その [Aspose.Words サポートフォーラム](https://forum.aspose.com/c/words/8) は、一般的な問題に対するサポートや解決策を見つけるのに最適な場所です。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

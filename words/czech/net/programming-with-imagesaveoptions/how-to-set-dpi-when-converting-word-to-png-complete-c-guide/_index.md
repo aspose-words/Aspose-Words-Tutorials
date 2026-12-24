@@ -23,10 +23,6 @@ title: Jak nastavit DPI při převodu Wordu na PNG – kompletní průvodce C#
 url: /cs/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit DPI při převodu Wordu na PNG – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli **jak nastavit DPI** při převodu dokumentu Word na PNG? Možná potřebujete ostré snímky obrazovky pro prezentaci, nebo generujete tiskové materiály, které musí být ostré při 300 dpi. Každopádně jste na správném místě. V tomto tutoriálu vás provedeme převodem více‑stránkového `.docx` na vysoce‑rozlišené PNG obrázky pomocí Aspose.Words a ukážeme vám přesně, jak nastavit rozlišení obrázku, aby výstup nebyl rozmazaný.
@@ -206,8 +202,3 @@ Další kroky? Vyzkoušejte různé hodnoty DPI, přepněte na export samostatn�
 Šťastné kódování a ať jsou vaše PNG vždy břitce ostré! 
 
 ![Jak nastavit DPI při převodu Wordu na PNG – ukázkový výstup](/images/how-to-set-dpi-word-to-png.png "jak nastavit dpi")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

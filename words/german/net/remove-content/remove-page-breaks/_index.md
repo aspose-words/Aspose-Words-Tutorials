@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenumbrüche im Word-Dokument entfernen
 
 ## Einführung
@@ -125,14 +119,3 @@ Sie erhalten Unterstützung von der Aspose-Community und den Foren unter [Aspose
 
 ### Welche Dateiformate unterstützt Aspose.Words?
 Aspose.Words unterstützt zahlreiche Dateiformate, darunter DOCX, DOC, PDF, HTML und mehr. Die vollständige Liste finden Sie im [Aspose-Dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentummódosítások elfogadása és elutasítása
-
 
 ## Bevezetés az Aspose.Words Java-ba
 
@@ -102,14 +95,3 @@ Sajnos az elfogadott vagy elutasított módosítások nem vonhatók vissza könn
 ### Hol találok további információt és dokumentációt az Aspose.Words for Java-hoz?
 
 Részletes dokumentációért és példákért látogassa meg a következőt: [Aspose.Words Java API-referenciához](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

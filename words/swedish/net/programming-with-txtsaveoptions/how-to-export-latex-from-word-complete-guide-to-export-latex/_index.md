@@ -30,10 +30,6 @@ title: Hur man exporterar LaTeX från Word – Komplett guide för att exportera
 url: /sv/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar LaTeX från Word – Komplett guide för att exportera LaTeX
 
 Har du någonsin undrat **hur man exporterar LaTeX** från ett Word‑dokument utan att manuellt kopiera varje ekvation? Du är inte ensam. Många utvecklare behöver omvandla en `.docx` full av OfficeMath till en ren‑text‑fil som redan innehåller LaTeX‑markup, och de vill ha ett pålitligt, programatiskt sätt att göra det.
@@ -204,15 +200,8 @@ Har du ett knepigt dokument eller en fråga om licensiering? Lägg en kommentar 
 
 ![Screenshot of exported LaTeX text file showing equations](/images/exported-latex-sample.png "Exported LaTeX text file with equations – how to export latex")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # وصلة
 
 ## مقدمة
@@ -89,14 +83,3 @@ builder.InsertHyperlink("Aspose", "https://www.aspose.com"، خطأ)؛
 
 ### ماذا لو كنت بحاجة إلى الارتباط بمستند مخزن في خدمة سحابية؟
 بإمكانك الارتباط بأي عنوان URL، بما في ذلك تلك التي تشير إلى المستندات المخزنة في الخدمات السحابية، طالما كان عنوان URL قابلاً للوصول.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

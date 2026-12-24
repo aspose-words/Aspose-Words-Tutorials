@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين مجلدات الخطوط مجلدات متعددة
 
 ## مقدمة
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersMultipleFolders.pdf");
 
 ### كيف يمكنني التحقق من الخطوط المستخدمة في مستندي؟
 يمكنك استخدام `FontSettings.GetFontsSources` طريقة لاسترجاع وفحص مصادر الخطوط المحددة حاليًا لمستندك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

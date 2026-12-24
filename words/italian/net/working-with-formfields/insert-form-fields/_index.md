@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci campi modulo
 
 ## Introduzione
@@ -41,7 +35,6 @@ Ora approfondiamo la guida dettagliata per inserire un campo modulo casella comb
 ## Passaggio 1: creare un nuovo documento
 
 Per prima cosa, devi creare un nuovo documento Word. Questo documento servirà come base per aggiungere i campi del modulo.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Sì, Aspose.Words per .NET supporta vari tipi di campi modulo, inclusi campi di 
 ### Come posso provare Aspose.Words per .NET prima di acquistarlo?
 
 Puoi scaricare una versione di prova gratuita da [Qui](https://releases.aspose.com/) e richiedere una licenza temporanea da [Qui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

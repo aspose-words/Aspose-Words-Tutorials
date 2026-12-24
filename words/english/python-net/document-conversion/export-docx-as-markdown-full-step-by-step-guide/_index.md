@@ -50,10 +50,6 @@ title: Export docx as markdown – Full Step‑by‑Step Guide
 url: /python/document-conversion/export-docx-as-markdown-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export docx as markdown – Full Step‑by‑Step Guide
 
 Ever needed to **export docx as markdown** but kept hitting a wall? Maybe you’ve tried copy‑pasting, fiddled with online converters, and still ended up with broken formatting. The good news? With Aspose.Words for Python you can **convert Word to markdown** in a single, clean call—no manual cleanup required.
@@ -215,17 +211,10 @@ What’s next? Try adding custom CSS classes to headings, embed inline images as
 
 Feel free to drop a comment if you hit any snags, or share your own tips for polishing markdown output. Happy converting!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

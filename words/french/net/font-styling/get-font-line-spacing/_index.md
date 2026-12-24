@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir l'espacement des lignes de police dans un document Word
 Aspose.Words pour .NET simplifie la création et la manipulation de documents Word. Cet exemple montre comment initialiser un document Word, définir une police personnalisée et récupérer l'interligne d'une police spécifique. Que vous automatisiez la génération de documents ou analysiez des styles de texte, ce guide fournit des instructions claires et des extraits de code pratiques pour atteindre vos objectifs efficacement. Aspose.Words pour .NET est une bibliothèque puissante pour les développeurs travaillant avec des documents Word en C# ou VB.NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 Pour utiliser cet exemple, suivez ces étapes :  
 1. Téléchargez et installez Aspose.Words pour .NET  
@@ -45,12 +33,3 @@ Pour utiliser cet exemple, suivez ces étapes :
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

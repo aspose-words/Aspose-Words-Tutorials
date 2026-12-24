@@ -22,10 +22,6 @@ title: Převést Word do PDF – Vytvořit přístupný PDF
 url: /cs/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Wordu do PDF – Vytvoření přístupného PDF
 
 Už jste někdy potřebovali **převést Word do PDF** a přemýšleli, jestli výsledný soubor projde kontrolou přístupnosti? Nejste v tom sami. Mnoho vývojářů dodává PDF, která vypadají v pořádku, ale zlobí čtečky obrazovky, protože jim chybí správné značkování nebo nastavení souladu.  
@@ -187,8 +183,3 @@ To je celý **export word to pdf** proces v méně než 30 řádcích kódu.
 Klidně experimentujte – zaměňte zdrojový dokument, vyzkoušejte různé úrovně souladu nebo přidejte titulní stránku. Čím více si pohráváte s API, tím jistější budete při **save as accessible pdf** pro jakýkoli projekt.
 
 Šťastné kódování a ať jsou vaše PDF vždy čitelné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

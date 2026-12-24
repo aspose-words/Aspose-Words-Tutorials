@@ -37,10 +37,6 @@ title: วิธีบันทึก Word เป็น PDF และแปล�
 url: /th/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Word เป็น PDF และแปลง DOCX เป็น Markdown
 
 หากคุณต้องการ **save Word as PDF** พร้อมกับแปลงไฟล์ DOCX เดียวกันเป็น Markdown คำแนะนำนี้จะแสดงขั้นตอนการทำงานแบบเดียวที่ทำซ้ำได้ คุณจะได้เห็นว่า Aspose.Words for Python สามารถจัดการไฟล์ต้นฉบับที่เสียหาย, ส่งออกสมการเป็น LaTeX, และให้การควบคุมระดับละเอียดต่อรูปแบบลอยในผลลัพธ์ PDF อย่างไร
@@ -206,8 +202,3 @@ md_opts.office_math_export_mode = aw.saving.OfficeMathExportMode.IMAGE  # Altern
 - [วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown & บันทึกเป็น PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [บันทึก Word เป็น PDF ใน C# – คู่มือเต็มสำหรับแปลง DOCX เป็น PDF พร้อมการส่งออกรูปแบบ](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [วิธีส่งออก LaTeX จาก Word และแปลง DOCX เป็น Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

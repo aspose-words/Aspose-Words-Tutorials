@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra radformatering
 
 ## Introduktion
@@ -121,14 +115,3 @@ Ja, du kan ställa in en fast höjd med hjälp av `HeightRule` egenskapen och an
 
 ### Är det möjligt att använda olika formateringar på olika delar av dokumentet?
 Absolut! Aspose.Words för .NET erbjuder omfattande stöd för formatering av enskilda avsnitt, stycken och element i ett dokument.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

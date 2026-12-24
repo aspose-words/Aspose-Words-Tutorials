@@ -7,12 +7,7 @@ weight: 15
 url: /hi/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा विज़ुअलाइज़ेशन और फ़ॉर्मेटिंग
-
 
 ## Aspose.Words ट्यूटोरियल में डेटा विज़ुअलाइज़ेशन और फ़ॉर्मेटिंग का परिचय
 
@@ -46,9 +41,3 @@ Python के लिए Aspose.Words का उपयोग करके रि�
 पायथन के लिए Aspose.Words का उपयोग करके उन्नत गणितीय अभिव्यक्तियों के लिए Office Math का लाभ उठाना सीखें। चरण दर चरण समीकरण बनाएँ, प्रारूपित करें और डालें।
 ### [दृश्य रूप से प्रभावशाली दस्तावेज़ आकार और लेआउट तैयार करना](./document-shape-handling-formatting/)
 Python के लिए Aspose.Words का उपयोग करके शानदार दस्तावेज़ लेआउट बनाएँ। आकृतियाँ जोड़ना, शैलियाँ कस्टमाइज़ करना, छवियाँ सम्मिलित करना, टेक्स्ट प्रवाह प्रबंधित करना और अपील बढ़ाना सीखें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

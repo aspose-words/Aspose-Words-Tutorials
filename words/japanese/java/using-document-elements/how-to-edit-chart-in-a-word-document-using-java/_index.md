@@ -49,10 +49,6 @@ title: JavaでWord文書のチャートを編集する方法
 url: /ja/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して Word ドキュメントのチャートを編集する方法
 
 Word ファイルで **チャートの編集方法** が必要な場合、このガイドでは正確な手順を示します。チャート設定の更新、チャートのグリッドラインの有効化、チャートオプションの変更、そして最終的に **更新されたドキュメントを保存** して書式を失わない方法を学びます。
@@ -270,8 +266,3 @@ Aspose.Words はファイル形式を抽象化しているため、`.doc` と `.
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

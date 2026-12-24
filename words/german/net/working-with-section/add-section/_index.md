@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abschnitte in Word hinzufügen
-
 
 ## Einführung
 
@@ -138,14 +131,3 @@ Nein, Abschnitte können nicht ineinander verschachtelt werden. Sie können jedo
 ### Wo finde ich weitere Ressourcen zu Aspose.Words?
 
 Weitere Informationen finden Sie auf der [Aspose.Words-Dokumentation](https://reference.aspose.com/words/net/) oder die [Support-Forum](https://forum.aspose.com/c/words/8) für Hilfe und Diskussionen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

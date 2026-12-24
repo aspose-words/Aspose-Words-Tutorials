@@ -21,10 +21,6 @@ title: บันทึก Word เป็น PDF ด้วย Aspose.Words – �
 url: /th/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น PDF ด้วย Aspose.Words – บทเรียนเต็ม
 
 เคยสงสัยไหมว่า **บันทึก Word เป็น PDF** อย่างไรโดยไม่สูญเสียการจัดวางของภาพหรือแผนภูมิที่ลอยอยู่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อ DOCX มีรูปร่างที่กระโดดไปมาใน PDF ที่ได้  
@@ -181,8 +177,3 @@ foreach (string docxPath in Directory.GetFiles(sourceFolder, "*.docx"))
 ### โค้ดอย่างสนุก!
 
 หากคุณเจอข้อบกพร่องใด ๆ ขณะพยายาม **บันทึก Word เป็น PDF** ฝากคอมเมนต์ไว้ด้านล่างได้เลย ฉันยินดีช่วยแก้ไขปัญหา และอย่าลืม—เมื่อคุณเชี่ยวชาญสแนปช็อตนี้แล้ว การแปลงหลายสิบไฟล์ DOCX ให้เป็น PDF ที่สมบูรณ์แบบก็ง่ายเหมือนทำเค้ก 🍰 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Use GroupDocs.Translation API to load a DOCX and translate it to French i
 url: /net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to load docx and translate it to French in C#
 
 If you need to **how to load docx** files and translate them into another language, this guide shows the complete workflow. You’ll see a practical *translate word document* example that runs with a single C# program, so you can automate multilingual content without leaving your IDE.
@@ -264,10 +260,5 @@ You now know **how to load docx** files, perform a *translate docx to french* op
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to translate docx to French with AI in C#]({{< relref "../how-to-translate-docx-to-french-with-ai-in-c/_index.md" >}})
-- [How to Load DOCX in C# – Complete Guide]({{< relref "../../working-with-fonts/how-to-load-docx-in-c-complete-guide/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [How to translate docx to French with AI in C#](../how-to-translate-docx-to-french-with-ai-in-c/)
+- [How to Load DOCX in C# – Complete Guide](../../working-with-fonts/how-to-load-docx-in-c-complete-guide/)

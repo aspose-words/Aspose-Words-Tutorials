@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Belge Özellikleri Ekle
 
 ## giriiş
@@ -141,15 +135,3 @@ Evet, Aspose.Words tarafından sağlanan benzer yöntemleri kullanarak özel öz
 
 ### Belgeleri filtrelemek için özel özellikler kullanılabilir mi?
 Kesinlikle! Özel özellikler, belgeleri belirli meta verilere göre kategorilere ayırmak ve filtrelemek için mükemmeldir.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

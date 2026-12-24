@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบตัวแบ่งส่วนในเอกสาร Word
 
 ## การแนะนำ
@@ -115,14 +109,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 โดยทั่วไปแล้วจะไม่เป็นเช่นนั้น อย่างไรก็ตาม ควรตรวจสอบเอกสารของคุณเสมอหลังจากปรับเปลี่ยนเพื่อให้แน่ใจว่าการจัดรูปแบบยังคงเหมือนเดิม
 
 ### ตัวอย่างโค้ดต้นฉบับสำหรับการลบการแบ่งส่วนโดยใช้ Aspose.Words สำหรับ .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: C#에서 손상된 Word 파일 열기 – 완전 가이드
 url: /ko/net/programming-with-loadoptions/open-corrupted-word-file-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 손상된 Word 파일 열기 – 완전 가이드
 
 .NET 프로젝트에서 **손상된 워드 파일을 열어**야 할 때 파일이 복구 불가능한지 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다—문서 손상은 생각보다 자주 발생합니다, 특히 파일이 불안정한 네트워크를 통해 전송되거나 오래된 Office 버전으로 편집될 때.  
@@ -250,15 +246,8 @@ namespace OpenCorruptedWordFileDemo
 
 **예상 출력(파일을 열 수 있을 때):**
 
-
-
 ## 다음에 배울 내용은?
 
 이 가이드에서 시연한 기술을 기반으로 하는 관련 주제들을 다루는 튜토리얼을 아래에서 확인하세요. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [docx 복구 방법 – set recovery mode 및 손상된 Word 파일 열기](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

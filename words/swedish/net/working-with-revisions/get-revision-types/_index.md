@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta revisionstyper av ord
 
 ## Introduktion
@@ -109,14 +103,3 @@ Detaljerad dokumentation finns tillgänglig på [Aspose webbplats](https://refer
 ### Kan jag använda Aspose.Words för .NET i ett icke-kommersiellt projekt?
 
 Ja, Aspose.Words för .NET kan användas i både kommersiella och icke-kommersiella projekt, men se till att kontrollera licensvillkoren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

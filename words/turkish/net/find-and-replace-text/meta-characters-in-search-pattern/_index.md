@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arama Desenindeki Meta Karakterler
 
 ## giriiş
@@ -122,14 +116,3 @@ Geçici lisansı şuradan alabilirsiniz: [Burada](https://purchase.aspose.com/te
 
 ### Aspose.Words for .NET için daha detaylı dokümanları nerede bulabilirim?
 Kapsamlı belgeleri şurada bulabilirsiniz: [Aspose Belgeleme Sayfası](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

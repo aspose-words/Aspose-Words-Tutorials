@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu
-
 
 Aspose.Words pro Javu je výkonná a všestranná knihovna, která umožňuje vývojářům v Javě programově vytvářet, upravovat, manipulovat a spravovat dokumenty Microsoft Word. S Aspose.Words mohou vývojáři snadno provádět širokou škálu úloh zpracování textu, jako je generování sestav, automatizace vytváření dokumentů a extrakce dat ze souborů.
 
@@ -53,13 +46,3 @@ Naučte se, jak programově vytvořit dokument Word v Javě pomocí Aspose.Words
 ### [Vytvořit radiální graf a vložit jej do Wordu v Javě](./create-radial-chart-and-insert-chart-into-word-with-java/)
 
 Naučte se vytvořit radiální graf a vložit jej do dokumentu Word pomocí Aspose.Words pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

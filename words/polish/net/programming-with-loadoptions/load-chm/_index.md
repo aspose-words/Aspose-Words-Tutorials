@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj pliki Chm w dokumencie Word
 
 ## Wstęp
@@ -130,15 +124,3 @@ Tak, możesz utworzyć skrypt lub funkcję automatyzującą proces ładowania i 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words dla .NET?
 
 Możesz odwiedzić [dokumentacja](https://reference.aspose.com/words/net/) aby uzyskać bardziej szczegółowe informacje i przykłady.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

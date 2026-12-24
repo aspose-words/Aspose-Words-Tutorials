@@ -22,10 +22,6 @@ title: Java’da gölgeli boş kelime oluşturma – Tam rehber
 url: /tr/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da gölgeyle boş Word belgesi oluşturma – Tam kılavuz
 
 Koddan **create blank word** dosyaları oluşturup onları biraz daha şık hale getirmeye hiç ihtiyaç duydunuz mu? Tek başınıza değilsiniz. Birçok raporlama veya şablon‑oluşturma projesinde, ilk yaptığınız şey boş bir Word belgesi oluşturmak, ardından ona bir gölgeyle şekil ekleyerek cilalı bir his vermektir.
@@ -182,8 +178,3 @@ Başlangıçta `new Document()` kullanarak **create blank word** yaptık, ardın
 - **Diğer biçimlendirme seçeneklerini keşfedin**; örneğin çizgi stili, dolgu rengi veya degrade doldurmalar—Aspose.Words bu konularda zengin bir API sunar.
 
 Bulanıklık yarıçapını, ofsetleri veya renkleri, gölgenin belge tasarım diliniz için tam doğru hissettiği noktaya kadar özgürce ayarlayın. Kodlamaktan keyif alın ve oluşturduğunuz Word dosyaları her zaman biraz daha cilalı görünsün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

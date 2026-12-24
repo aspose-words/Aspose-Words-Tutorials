@@ -20,11 +20,6 @@ title: Javaでロードオプションを作成 – 欠落フォントの検出�
 url: /ja/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでロードオプションを作成 – 欠落フォントの検出とDOCXのロード方法
 
 「DOCX を読むだけでなく、フォントが欠落していることを教えてくれる **create load options** があるか、考えたことはありませんか？」 あなただけではありません。欠落フォントは完璧にスタイルされた文書を文字化けした混乱に変えてしまい、早期に発見することでデバッグにかかる時間を何時間も節約できます。このチュートリアルでは、**欠落フォントを検出**する正確な手順を説明し、カスタム警告コールバックを使って **DOCX をロードする方法** を示します。
@@ -176,8 +171,3 @@ DOCX loaded – you can now work with it.
 Java で **ロードオプションを作成**し、**欠落フォントを検出**するコールバックを設定し、最終的に **DOCX を安全にロード**する方法を示しました。たった3つの簡潔なステップで、任意の Aspose.Words プロジェクトに組み込める **再利用可能なパターン** が手に入ります。
 
 他のファイル形式に関する質問や、特定の環境向けにコールバックを調整する手助けが必要ですか？下にコメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

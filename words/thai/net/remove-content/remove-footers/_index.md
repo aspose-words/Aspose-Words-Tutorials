@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การลบส่วนท้ายของเอกสาร Word
 
 ## การแนะนำ
@@ -113,14 +107,3 @@ Aspose.Words รองรับ .NET framework หลายเวอร์ชั
 
 ### ฉันสามารถหาเอกสารและการสนับสนุนโดยละเอียดเพิ่มเติมได้ที่ไหน
 คุณสามารถเข้าถึงรายละเอียดได้ [เอกสารประกอบ](https://reference.aspose.com/words/net/) และรับการสนับสนุนบน [ฟอรั่ม Aspose.Words](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

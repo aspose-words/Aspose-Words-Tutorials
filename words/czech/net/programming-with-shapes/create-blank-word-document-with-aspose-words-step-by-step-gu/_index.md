@@ -24,10 +24,6 @@ title: Vytvořte prázdný dokument Word s Aspose.Words – krok za krokem
 url: /cs/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte prázdný Word dokument – Kompletní C# tutoriál
 
 Už jste se někdy zamýšleli, jak **vytvořit prázdný Word dokument** programově bez otevření Microsoft Wordu? Nejste v tom sami. V mnoha automatizačních projektech potřebujeme čerstvý soubor .docx, vložit na něj tvar, dát tomuto tvaru pěkný stín a pak **uložit Word s tvarem** pro pozdější použití.  
@@ -213,8 +209,3 @@ Odtud můžete experimentovat—vyzkoušet různé typy tvarů, hrát si s barva
 Máte další otázky? Zanechte komentář a šťastné programování!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

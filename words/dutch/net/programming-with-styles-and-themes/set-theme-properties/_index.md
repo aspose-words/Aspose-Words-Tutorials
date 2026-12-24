@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thema-eigenschappen instellen in Word-document
 
 ## Invoering
@@ -98,14 +92,3 @@ U kunt verwijzen naar de [Aspose.Words-documentatie](https://reference.aspose.co
 
 ### Welke ondersteuningsopties zijn beschikbaar als ik problemen ondervind?  
 Aspose biedt een [ondersteuningsforum](https://forum.aspose.com/c/words/8) waar u hulp kunt krijgen van de community en het Aspose-team.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Wordで画像を非表示にする – Asposeによるステップバイ�
 url: /ja/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wordで画像を非表示にする – Asposeを使用したステップバイステップ Java ガイド
 
 プログラムで **Word の画像を非表示** にする必要がある場合、このガイドでは完全なソリューションを示します。画像の位置を特定し、hidden フラグを適用し、更新されたファイルをディスクに書き戻す方法が分かります。
@@ -172,8 +168,3 @@ public class HidePictureExample {
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Show Hide Bookmarked Content In Word Document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

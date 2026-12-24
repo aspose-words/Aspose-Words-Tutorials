@@ -24,10 +24,6 @@ title: สร้าง PDF ที่เข้าถึงได้ – แปล
 url: /th/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้ – แปลง Word เป็น PDF ที่มีความเข้าถึงได้
 
 เคยต้องการ **สร้าง PDF ที่เข้าถึงได้** จากไฟล์ Word แต่ไม่แน่ใจว่าการตั้งค่าใดที่ทำให้เกิดความแตกต่างจริงหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนมองที่ `docx` แล้วสงสัยว่าทำไม PDF ที่ได้จึงไม่ผ่านการตรวจสอบของโปรแกรมอ่านหน้าจอ ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และตัวเลือกการบันทึกที่เหมาะสม คุณสามารถ **แปลง Word เป็น PDF**, **ส่งออก docx เป็น PDF**, และ **เพิ่มความเข้าถึงให้กับ PDF** ในกระบวนการเดียวที่ราบรื่น.
@@ -177,8 +173,3 @@ A: แน่นอน Aspose.Words รองรับ .NET Standard 2.0+ ดั�
 
 **Q: หากต้องแปลงไฟล์หลายไฟล์เป็นชุด?**  
 A: Wrap the logic in a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum felosztása
 
 Split Document egy átfogó forrás, amely elmagyarázza, hogyan lehet egy dokumentumot különálló részekre osztani az Aspose.Words for .NET könyvtár segítségével. Az oktatóanyagok részletes, lépésről lépésre bemutatják a folyamatot, teljes forráskód-példákat és gyakorlati tippeket tartalmaznak a dokumentumok különböző feltételek, például oldalak, szakaszok, bekezdések stb. száma szerinti felosztásához. Ez a forrás elengedhetetlen azoknak a fejlesztőknek, akik automatizálni szeretnék a nagy dokumentumok felosztásának folyamatát, és egyszerűsíteni szeretnék az egyes részek kezelését. Az Aspose.Words for .NET segítségével könnyedén kinyerheti, mentheti és manipulálhatja a dokumentum különböző részeit, ami jelentősen javítja a dokumentumfeldolgozási munkafolyamat hatékonyságát és rugalmasságát.
@@ -27,13 +21,3 @@ Split Document egy átfogó forrás, amely elmagyarázza, hogyan lehet egy dokum
 | [Dokumentumok egyesítése](./merge-documents/) | Lépésről lépésre útmutató az Aspose.Words for .NET dokumentumegyesítési funkciójának C# forráskódjának magyarázatához |
 | [Word-dokumentum felosztása oldaltartomány szerint](./by-page-range/) | Tanulja meg, hogyan oszthat fel egy Word-dokumentumot oldaltartomány szerint az Aspose.Words for .NET használatával részletes, lépésről lépésre szóló útmutatónkkal. Tökéletes fejlesztők számára. |
 | [PDF létrehozása oldalakról – Külön oldalak kinyerése útmutató](./create-pdf-from-pages-extract-specific-pages-guide/) | Tanulja meg, hogyan hozhat létre PDF-et egy Word-dokumentumból, és nyerje ki a kívánt oldalakat az Aspose.Words for .NET segítségével. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

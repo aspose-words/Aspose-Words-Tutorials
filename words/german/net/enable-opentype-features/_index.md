@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivieren Sie OpenType-Funktionen
 
 Erfahren Sie, wie Sie OpenType-Funktionen in Ihren Word-Dokumenten mit Aspose.Words für .NET aktivieren. Dieses ausführliche Tutorial führt Sie Schritt für Schritt durch die Verwendung von OpenType-Funktionen wie Ligaturen, stilistischen Alternativen, kontextuellen Ersetzungen und mehr. Erfahren Sie, wie Sie diese Funktionen aktivieren, um die Typografie und das Erscheinungsbild Ihrer Word-Dokumente zu verbessern.
@@ -21,14 +15,3 @@ Erfahren Sie, wie Sie OpenType-Funktionen in Ihren Word-Dokumenten mit Aspose.Wo
 | Titel | Beschreibung |
 | --- | --- |
 | [Offene Typfunktionen](./open-type-features/) | Erfahren Sie in dieser ausführlichen Schritt‑für‑Schritt‑Anleitung, wie Sie OpenType‑Funktionen in Word‑Dokumenten mit Aspose.Words für .NET aktivieren. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

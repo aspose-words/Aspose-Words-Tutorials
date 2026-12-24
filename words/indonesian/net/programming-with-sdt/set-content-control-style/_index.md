@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Gaya Kontrol Konten
 
 ## Perkenalan
@@ -112,14 +106,3 @@ Tentu saja! Metode ini berfungsi untuk berbagai elemen dokumen. Sesuaikan saja k
 
 ### Apakah Aspose.Words mendukung platform lain selain .NET?  
 Ya, Aspose.Words tersedia untuk Java, C++, dan platform lainnya. Periksa [dokumentasi](https://reference.aspose.com/words/net/) untuk lebih jelasnya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

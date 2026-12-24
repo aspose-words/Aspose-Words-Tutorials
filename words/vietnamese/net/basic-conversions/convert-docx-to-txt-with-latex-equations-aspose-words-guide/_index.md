@@ -22,10 +22,6 @@ title: Chuyển đổi docx sang txt với các phương trình LaTeX – Hướ
 url: /vi/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang txt – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **convert docx to txt** nhưng lo lắng rằng các công thức bên trong sẽ bị mất không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi các tệp Word của họ chứa các đối tượng Office Math và họ chỉ muốn một phiên bản plain‑text vẫn giữ lại các phương trình.  
@@ -217,8 +213,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử đưa tệp `.txt` đã t�
 Nếu bạn gặp khó khăn hoặc có ý tưởng cải tiến, hãy để lại bình luận bên dưới. Happy coding! 
 
 ![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

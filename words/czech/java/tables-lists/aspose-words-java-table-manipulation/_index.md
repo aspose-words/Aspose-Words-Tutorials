@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulace s hlavní tabulkou v dokumentech Word pomocí Aspose.Words pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -206,14 +199,3 @@ Chcete-li si své dovednosti dále rozšířit, prozkoumejte další funkce Aspo
 
 ## Zdroje
 - [Dokumentace Aspose](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

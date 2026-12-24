@@ -50,10 +50,6 @@ title: Word में आकृतियों को समूहित कर�
 url: /hi/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में आकृतियों को समूहित करना – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको **Word में आकृतियों को समूहित** करना है, तो यह ट्यूटोरियल आपको Java और Aspose.Words के साथ पूरी प्रक्रिया के माध्यम से ले जाएगा। आप सीखेंगे कि **खाली Word दस्तावेज़ कैसे बनाएं**, **आयताकार आकृति कैसे बनाएं**, **आकृति के आयाम कैसे सेट करें**, और अंत में **कई आकृतियों को समूहित करें** ताकि वे एकल वस्तु की तरह व्यवहार करें।
@@ -230,8 +226,3 @@ public class GroupShapesDemo {
 - [Aspose.Words for Java में दस्तावेज़ आकृतियों का उपयोग](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Word दस्तावेज़ Java – शैडो इफ़ेक्ट के साथ आयताकार आकृति जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह आकृति बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

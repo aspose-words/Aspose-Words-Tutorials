@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档水印和页面设置
 
 ## 介绍
@@ -149,14 +143,3 @@ doc.getFirstSection().getPageSetup().setPageStartingNumber(5);
 在本指南中，我们深入探讨了如何使用 Aspose.Words for Java 进行文档水印和页面设置。借助我们提供的源代码片段和深入的见解，您现在拥有了精妙操作和格式化文档的工具。Aspose.Words for Java 让您能够创建符合您具体要求的专业品牌文档。
 
 掌握文档操作对于开发人员来说是一项宝贵的技能，而 Aspose.Words for Java 是您在这一旅程中值得信赖的伙伴。立即开始创建精彩的文档！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

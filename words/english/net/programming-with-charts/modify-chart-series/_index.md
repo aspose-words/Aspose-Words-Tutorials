@@ -65,23 +65,11 @@ og_description: Step‑by‑step guide to changing a chart’s series values in 
 og_image_alt: Guide showing a Word document with a column chart before and after updating its series data using Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Chart Series Data in a Word Document Using Aspose.Words
 This tutorial shows how to create a Word document containing a column chart, then reopen the file, retrieve the existing chart series, modify their data points, and save the document so the chart displays the new values. Follow the step‑by‑step code to see how simple it is to programmatically adjust chart data with Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -124,12 +112,3 @@ A: Attempting to access a non‑existent series throws an `ArgumentOutOfRangeExc
 
 **Q: Do I need to re‑save the original `document` after modifying the chart, or is saving `openedDoc` sufficient?**  
 A: Saving `openedDoc` is enough because it is the document instance that contains the modified chart; the original `document` was only used to create the initial file.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

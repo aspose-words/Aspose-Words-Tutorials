@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XY-aseigenschappen in een grafiek definiëren
 
 ## Invoering
@@ -135,15 +129,3 @@ Ja, u kunt een gratis proefperiode krijgen [hier](https://releases.aspose.com/).
 
 ### Waar kan ik meer tutorials en documentatie vinden?
 Meer tutorials en gedetailleerde documentatie vindt u op de [Aspose.Words voor .NET-documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

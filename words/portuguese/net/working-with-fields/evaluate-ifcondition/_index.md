@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avalie a condição IF
 
 ## Introdução
@@ -108,14 +102,3 @@ Sim, você pode usar condições complexas com o campo SE especificando diferent
 
 ### Onde posso encontrar mais informações sobre o Aspose.Words para .NET?
 Para mais informações, você pode visitar o [Documentação do Aspose.Words](https://reference.aspose.com/words/net/), ou explore recursos adicionais e opções de suporte fornecidos pela Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

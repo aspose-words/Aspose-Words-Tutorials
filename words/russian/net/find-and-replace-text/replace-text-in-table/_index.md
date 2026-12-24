@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменить текст в таблице
 
 ## Введение
@@ -111,14 +105,3 @@ Aspose.Words для .NET позволяет заменять текст разл
 
 ### Что делать, если заменяемый текст содержит специальные символы?
 Специальные символы необходимо экранировать или корректно обрабатывать с помощью соответствующих методов, предоставляемых Aspose.Words для .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

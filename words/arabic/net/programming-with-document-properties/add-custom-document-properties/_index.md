@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة خصائص مستند مخصصة
 
 ## مقدمة
@@ -141,15 +135,3 @@ customDocumentProperties.Add("Authorized Amount", 123.45);
 
 ### هل يمكن استخدام الخصائص المخصصة لتصفية المستندات؟
 بالتأكيد! الخصائص المخصصة ممتازة لتصنيف وتصفية المستندات بناءً على بيانات وصفية محددة.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

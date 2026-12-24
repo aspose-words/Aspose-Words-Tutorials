@@ -46,10 +46,6 @@ title: Python'da Bozuk DOCX Dosyalarını Kurtarın – Tam Adım Adım Rehber
 url: /tr/python/document-operations/recover-corrupted-docx-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Bozuk DOCX Kurtarma – Tam Adım‑Adım Kılavuz
 
 Python'da **recover corrupted docx** dosyalarını kurtarmaya çalıştınız ve bir duvara çarptınız mı? Bunu düşündüğünüzden daha sık yaşarsınız—özellikle bir müşteri size hatalı bir rapor gönderdiğinde ya da otomatik bir iş yarı‑yazılmış bir belge bıraktığında. İyi haber? Aspose.Words ile **fix corrupted docx** anında yapabilir ve iş akışınızı sorunsuz sürdürebilirsiniz.
@@ -243,8 +239,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Bozuk DOCX Kurtarma – Word Belgesi Aç ve Yükle](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Bozuk DOCX Kurtarma & Word'ü Markdown'a Dönüştür](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [DOCX'i Sabit-Form XAML'e Python Kullanarak Aspose.Words ile Dönüştür: Kapsamlı Kılavuz](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

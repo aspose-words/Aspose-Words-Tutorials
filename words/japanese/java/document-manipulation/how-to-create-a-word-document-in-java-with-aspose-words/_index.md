@@ -33,10 +33,6 @@ title: Aspose.Words を使用して Java で Word ドキュメントを作成す
 url: /ja/java/document-manipulation/how-to-create-a-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.Wordsを使用してWord文書を作成する方法
 
 Javaで**Word文書を作成**する必要がある場合、このチュートリアルでは最初から最後までの完全な手順を示します。プレーンテキストのコントロールを挿入し、プレースホルダーを追加し、周囲のテキストを書き込み、最後に**文書をファイルに保存**する方法を学びます。
@@ -236,7 +232,6 @@ public class InsertSDTDemo {
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -244,8 +239,3 @@ public class InsertSDTDemo {
 - [Word文書をJavaで作成 – 影効果付き矩形シェイプを追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Javaで文書からテキストへの変換を最適化 – 効率とパフォーマンスのマスター](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
 - [Word文書にテキスト入力フォームフィールドを挿入](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

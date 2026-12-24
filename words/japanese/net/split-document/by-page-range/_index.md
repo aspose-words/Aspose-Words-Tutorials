@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ページ範囲でWord文書を分割する
 
 ## 導入
@@ -98,15 +92,3 @@ Aspose.Words は、ドキュメントのセクションを操作するための�
 ### Aspose.Words for .NET は DOCX 以外の形式もサポートしていますか?
 
 もちろんです! Aspose.Words for .NET は、DOC、PDF、HTML など、幅広い形式をサポートしています。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

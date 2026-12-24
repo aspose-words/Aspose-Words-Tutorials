@@ -56,10 +56,6 @@ title: C# kullanarak Word’de şekilleri gruplayın – tam programlama rehberi
 url: /tr/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de Şekilleri C# ile Gruplama – tam programlama rehberi
 
 Word'de **şekilleri programlı olarak gruplamanız** gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. İlk iki cümlenin sonunda gerekli kodu, her adımın nedenini ve **şekilleri gruba ekleme** yöntemini sürpriz olmadan öğreneceksiniz.
@@ -249,8 +245,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından 
 
 - [Word Belgelerinde Şekil Ekleme – Aspose.Words for .NET Kullanarak](/words/english/net/working-with-shapes/insert-shape/)
 - [Word Belgesinde Grup Şekli Oluşturma – Aspose.Words for .NET Kullanarak](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

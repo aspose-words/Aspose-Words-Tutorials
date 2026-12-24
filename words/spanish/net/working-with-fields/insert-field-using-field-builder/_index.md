@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar campo usando el generador de campos
 
 ## Introducción
@@ -125,14 +119,3 @@ Puede actualizar un campo utilizando el `Update` método, como se demuestra en e
 
 ### ¿Dónde puedo obtener soporte para Aspose.Words?
 Para cualquier pregunta o ayuda, visite el foro de soporte de Aspose.Words [aquí](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

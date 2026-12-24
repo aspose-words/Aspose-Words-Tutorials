@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Limiti degli assi in un grafico
 
 ## Introduzione
@@ -130,14 +124,3 @@ Sì, puoi usare un [prova gratuita](https://releases.aspose.com/) o ottenere un 
 
 ### Come posso ottenere supporto per Aspose.Words?
 Puoi visitare il [forum di supporto](https://forum.aspose.com/c/words/8) per assistenza.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

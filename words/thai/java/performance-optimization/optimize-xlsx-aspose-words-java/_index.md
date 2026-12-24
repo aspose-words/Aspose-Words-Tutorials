@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีเพิ่มประสิทธิภาพไฟล์ Excel โดยใช้ Aspose.Words สำหรับ Java: บีบอัดและแยกเวิร์กบุ๊กอย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -185,13 +178,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/XlsxSaveOptions.DateTimeParsingMode.xlsx", saveO
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/words/10)
 
 การใช้ทรัพยากรเหล่านี้จะช่วยให้คุณเข้าใจและใช้ประโยชน์จาก Aspose.Words สำหรับ Java ได้ดียิ่งขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

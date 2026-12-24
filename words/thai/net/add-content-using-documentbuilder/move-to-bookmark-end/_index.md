@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ย้ายไปที่คั่นหน้าสิ้นสุดในเอกสาร Word
 
 ## การแนะนำ
@@ -110,7 +104,6 @@ builder.MoveToBookmark("MyBookmark1", false, true);
 
 ## ขั้นตอนที่ 5: แทรกข้อความที่ส่วนท้ายของบุ๊กมาร์ก
 
-
 เมื่อคุณมาถึงจุดสิ้นสุดของบุ๊กมาร์กแล้ว คุณสามารถแทรกข้อความหรือเนื้อหาอื่น ๆ ได้ มาเพิ่มบรรทัดข้อความธรรมดา ๆ กัน:
 
 ```csharp
@@ -120,7 +113,6 @@ builder.Writeln("This is a bookmark.");
 และแล้วเสร็จ! คุณได้ย้ายไปยังส่วนท้ายของบุ๊กมาร์กและแทรกข้อความเข้าไปเรียบร้อยแล้ว
 
 ## ขั้นตอนที่ 6: บันทึกเอกสาร
-
 
 สุดท้ายอย่าลืมบันทึกการเปลี่ยนแปลงของคุณ:
 
@@ -155,15 +147,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 ### 5. Aspose.Words สำหรับ .NET ฟรีหรือไม่?
 
 Aspose.Words สำหรับ .NET เป็นผลิตภัณฑ์เชิงพาณิชย์ แต่คุณสามารถทดลองใช้งานฟรีได้จาก [เว็บไซต์อาโพส](https://releases-aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang các ô được hợp nhất theo chiều ngang
 
 ## Giới thiệu
@@ -89,14 +83,3 @@ Có, Aspose.Words cho .NET cho phép bạn áp dụng giấy phép từ cả t�
 
 ### Aspose.Words for .NET còn cung cấp những tính năng nào khác?  
 Aspose.Words cho .NET cung cấp nhiều tính năng bao gồm tạo tài liệu, thao tác, chuyển đổi và kết xuất. Hãy xem [tài liệu](https://reference.aspose.com/words/net/) để biết thêm chi tiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

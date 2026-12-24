@@ -20,10 +20,6 @@ title: 文書をTXT形式で保存 – Word数式エクスポートのクイッ�
 url: /ja/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントをTXTとして保存 – Word数式エクスポートのクイックガイド
 
 **save document as txt** が必要だったことはありますか？しかし、数式をそのまま保持する方法が分からずに困ったことはありませんか？同じ悩みを抱える開発者は多いです。特に Office Math を含むリッチな Word ファイルをプレーンテキストに変換しようとすると壁にぶつかります。  
@@ -221,8 +217,3 @@ A: コンソールの例外を確認し、元の `.docx` に可視コンテン�
 * **How to save txt** を Windows と Unix 向けにカスタム改行規則で保存。  
 
 質問や問題があればコメントで教えてください。また、難しい数式処理のコツがあればぜひ共有してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

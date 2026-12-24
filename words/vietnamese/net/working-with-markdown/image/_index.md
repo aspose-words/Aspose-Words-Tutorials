@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình ảnh
 
 ## Giới thiệu
@@ -84,14 +78,3 @@ Có, bạn có thể thêm hình ảnh từ URL bằng cách cung cấp URL tron
 
 ### Làm thế nào để tôi có thể dùng thử miễn phí Aspose.Words cho .NET?  
 Bạn có thể nhận được bản dùng thử miễn phí từ [Trang web Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

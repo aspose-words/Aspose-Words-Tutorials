@@ -24,10 +24,6 @@ title: Buat PDF yang dapat diakses dari Word dengan C# – Panduan Langkah demi 
 url: /id/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Aksesibel dari Word di C# – Panduan Lengkap
 
 Perlu **membuat pdf yang aksesibel** dari file Word? Dalam tutorial ini kami akan menunjukkan cara **mengonversi Word ke pdf** menggunakan Aspose.Words sambil memenuhi standar aksesibilitas PDF/UA‑1 yang ketat. Baik Anda membangun portal yang berfokus pada kepatuhan atau hanya ingin setiap pengguna dapat membaca dokumen Anda, langkah‑langkah di bawah ini akan membawa Anda dari .docx ke PDF yang sepenuhnya ditandai dalam beberapa baris C#.
@@ -200,8 +196,3 @@ Apa selanjutnya? Coba tambahkan **metadata** (judul, penulis, bahasa) ke PDF, at
 Jika panduan ini membantu, bagikan, tinggalkan komentar dengan tip Anda, atau jelajahi tutorial Aspose.Words lainnya tentang **menyimpan Word sebagai PDF**, **validasi PDF/UA**, dan **otomatisasi dokumen**. Selamat coding, dan nikmati membangun dokumen yang benar‑benar aksesibel!  
 
 ![Create accessible pdf example](image-placeholder.png "Create accessible pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

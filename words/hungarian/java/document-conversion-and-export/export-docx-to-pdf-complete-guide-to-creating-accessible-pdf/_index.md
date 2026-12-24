@@ -24,10 +24,6 @@ title: DOCX exportálása PDF-be – Teljes útmutató az akadálymentes PDF-ek 
 url: /hu/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX exportálása PDF-be – Teljes útmutató a hozzáférhető PDF-ek létrehozásához
 
 Volt már szükséged arra, hogy DOCX-et PDF-be exportálj, és azon tűnődj, hogy az eredmény átmegy-e a hozzáférhetőségi ellenőrzéseken? Nem vagy egyedül. Sok vállalatnál a PDF-nek PDF/UA 2.0 kompatibilisnek kell lennie, különben a dokumentum nem felel meg a jogi felülvizsgálatnak. Ez a tutorial pontosan megmutatja, **hogyan konvertálj egy Word fájlt hozzáférhető PDF-be** az Aspose.Words for .NET használatával, és miért fontos minden beállítás.
@@ -235,8 +231,3 @@ Most már beillesztheted ezt a kódrészletet bármely C# szolgáltatásba, köt
 - PDF validálás automatizálása a **PAC 3** parancssori eszközzel  
 
 Próbáld ki, finomítsd a beállításokat a környezetedhez, és hamarosan olyan PDF-eket fogsz szállítani, amelyek átmennek a jogi auditokon és a felhasználói elvárásokon is. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

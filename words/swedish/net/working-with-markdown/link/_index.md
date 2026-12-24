@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Länk
 
 ## Introduktion
@@ -89,14 +83,3 @@ Ja, du kan skapa e-postlänkar med hjälp av `mailto:` protokoll i hyperlänkens
 
 ### Vad händer om jag behöver länka till ett dokument som lagras i en molntjänst?
 Du kan länka till vilken URL som helst, inklusive de som pekar på dokument som lagras i molntjänster, så länge URL:en är tillgänglig.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

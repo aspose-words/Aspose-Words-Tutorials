@@ -5,12 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java のテーブルとリストのチュートリアル
 
 Aspose.Words for Java を使用したテーブルとリストの操作方法を、ステップバイステップで解説する包括的なガイドをご覧ください。これらのチュートリアルには、完全なコード例と詳細な説明が含まれています。
@@ -52,13 +46,3 @@ Aspose.Words for Java を使って、ドキュメントの結合時に発生す�
 - [Aspose.Words フォーラム](https://forum.aspose.com/c/words/8)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

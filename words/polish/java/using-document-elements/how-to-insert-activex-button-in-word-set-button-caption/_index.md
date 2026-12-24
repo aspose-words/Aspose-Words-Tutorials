@@ -34,10 +34,6 @@ title: Jak wstawić przycisk ActiveX w Word – Ustaw podpis przycisku
 url: /pl/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić przycisk ActiveX w Word – Ustaw podpis przycisku
 
 Zastanawiałeś się kiedyś **jak wstawić kontrolki ActiveX** do pliku Word bez otwierania interfejsu użytkownika? Nie jesteś sam. W wielu aplikacjach korporacyjnych potrzebny jest przycisk, który uruchamia makro, a zrobienie tego programowo oszczędza godziny. Ten przewodnik pokazuje dokładnie **jak wstawić ActiveX** CommandButton przy użyciu Aspose.Words for Java oraz — tak — **jak ustawić podpis przycisku**, aby użytkownik wiedział, co ma kliknąć.
@@ -219,14 +215,8 @@ Teraz wiesz **jak wstawić ActiveX** kontrolki CommandButton do dokumentu Word p
 
 ## Co warto nauczyć się dalej?
 
-
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

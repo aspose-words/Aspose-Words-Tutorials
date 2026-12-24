@@ -55,10 +55,6 @@ title: Δημιουργία Κενής Εγγράφου Word με Java – Πλ�
 url: /el/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Κενής Εγγράφου Word με Java – Πλήρης Οδηγός Aspose.Words
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε κενό έγγραφο Word** προγραμματιστικά ενώ ελέγχετε επίσης την ορατότητα των σχημάτων; Δεν είστε ο μόνος. Είτε χρειάζεστε έναν καθαρό καμβά για ένα πρότυπο αναφοράς είτε δημιουργείτε μια μηχανή συγχώνευσης αλληλογραφίας, η εκκίνηση με ένα κενό έγγραφο είναι το πρώτο βήμα σε οποιοδήποτε έργο αυτοματοποίησης Word.
@@ -255,8 +251,3 @@ public class ShapeVisibilityDemo {
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

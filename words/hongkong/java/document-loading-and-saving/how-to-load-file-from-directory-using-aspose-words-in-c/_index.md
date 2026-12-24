@@ -30,10 +30,6 @@ title: 如何在 C# 中使用 Aspose.Words 從資料夾載入檔案
 url: /zh-hant/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 在 C# 中從目錄載入檔案
 
 如果您需要將 **load file from directory** 載入 Word 處理工作流程，Aspose.Words 讓此操作變得簡單。本指南說明如何使用 **default load options**、**set document encoding** 以及 **set load options** 以符合您的特定情境。
@@ -249,8 +245,3 @@ Saved PDF version to "C:\MyDocuments\big5.pdf"
 - [使用 Aspose.Words 復原受損的 docx – 設定復原模式與載入選項](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [如何在 Aspose.Words for Java 中載入 RTF 文件並設定 RTF 載入選項](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [精通 Aspose.Words for Java 的 Markdown 載入選項](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

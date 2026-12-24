@@ -7,12 +7,6 @@ url: /tr/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java için AI & Makine Öğrenimi Entegrasyon Eğitimleri
 
 Belge iş akışlarınıza **AI** entegre etmek artık bir gelecek vizyonu değil—verimliliği artırmanın ve *akıllı belge işleme* çözümleri oluşturmanın pratik bir yolu. Bu rehberde Aspose.Words for Java ile **AI entegrasyonu** nasıl yapılacağını öğrenecek, AI‑tabanlı veri çıkarma, içerik üretimi ve modern makine‑öğrenimi modelleri kullanarak belgelerin çevirisi gibi özellikleri etkinleştireceksiniz.
@@ -108,11 +102,3 @@ C: Çoğu kullanım senaryosu için ön‑eğitimli modeller yeterlidir. Daha y�
 **Son Güncelleme:** 2025-11-25  
 **Test Edilen Versiyon:** Aspose.Words for Java 24.11  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

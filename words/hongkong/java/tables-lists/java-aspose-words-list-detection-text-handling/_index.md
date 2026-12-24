@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words 在 Java 中進行主清單偵測和文字處理：完整指南
 
 ## 介紹
@@ -218,14 +211,3 @@ try (ByteArrayInputStream stream = new ByteArrayInputStream(INPUT_TEXT.getBytes(
 ## 結論
 
 透過利用 Aspose.Words for Java，您可以有效地管理純文字文件中的文字資料。從檢測空格分隔的清單到處理文字方向和超鏈接，這些強大的工具可以實現強大的文件操作。如需進一步了解，請參閱 [Aspose.Words 文檔](https://reference.aspose.com/words/java/) 或嘗試免費試用。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

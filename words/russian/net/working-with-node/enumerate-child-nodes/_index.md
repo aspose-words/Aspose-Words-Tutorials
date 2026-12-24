@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Перечислить дочерние узлы
 
 ## Введение
@@ -111,15 +105,3 @@ foreach (Node child in children)
 
 ### Где я могу найти больше примеров и документации?
 Посетите [Документация API Aspose.Words для .NET](https://reference.aspose.com/words/net/) для получения дополнительных примеров и подробной документации.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

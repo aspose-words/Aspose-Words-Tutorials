@@ -22,10 +22,6 @@ title: 將 docx 儲存為 markdown – 使用 Aspose.Words 匯出 Word 數學公
 url: /zh-hant/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 儲存為 markdown – 使用 Aspose.Words 匯出 Word 數學為 LaTeX
 
 是否曾經需要 **save docx as markdown**，卻卡在如何讓 Office Math 方程式保持清晰？你並不孤單。大多數開發者在預設轉換把方程式降為模糊影像，必須手動改寫成 LaTeX 時，都會卡關。
@@ -208,8 +204,3 @@ namespace WordToMarkdown
 工作流程有其他變化，例如從 Azure Blob 取得 Word 檔或從 API 串流讀取？只要把檔案系統的 `Document` 建構子換成以串流為基礎的版本，即可套用相同模式。
 
 盡情實驗，並在留言區分享此方法如何解決你的轉換痛點。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -18,10 +18,6 @@ title: 警告コールバックチュートリアル – JavaでWord文書をロ
 url: /ja/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 警告コールバックチュートリアル – JavaでWord文書をロードする
 
 Javaで**.docx**ファイルをロードしようとして、フォントが見つからないという謎めいた警告が表示されたことはありませんか？ あなただけではありません。この**warning callback tutorial**では、Word文書をロードするだけでなく、フォント置換の警告をキャプチャしてプログラムから対処できる、完全に実行可能なサンプルを順に解説します。
@@ -239,8 +235,3 @@ public class WordLoader {
 ### 質問がありますか？
 
 下のコメント欄に書き込むか、GitHub で私にメッセージを送ってください。コーディングを楽しんで、文書が常に期待通りのフォントでレンダリングされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

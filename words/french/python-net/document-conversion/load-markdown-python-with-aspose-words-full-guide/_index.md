@@ -60,10 +60,6 @@ title: Charger le markdown Python avec Aspose.Words – guide complet
 url: /fr/python/document-conversion/load-markdown-python-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger le markdown python avec Aspose.Words – guide complet
 
 Si vous devez **load markdown python** des fichiers et les transformer en documents Word, ce tutoriel vous montre exactement comment le faire. Vous apprendrez à lire un fichier markdown, à configurer le chargeur, et **convert markdown to docx** en quelques lignes de code.
@@ -209,8 +205,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Maîtriser les options de chargement Markdown d'Aspose.Words en Python pour un traitement de documents amélioré](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Comment exporter LaTeX depuis Word : Convertir DOCX en Markdown & enregistrer en PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

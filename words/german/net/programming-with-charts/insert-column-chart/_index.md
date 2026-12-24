@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Säulendiagramm in ein Word-Dokument einfügen
 
 ## Einführung
@@ -94,16 +88,3 @@ Ja, mit Aspose.Words für .NET können Sie Dokumente mit Diagrammen in verschied
 
 ### Wo erhalte ich weiteren Support oder Hilfe für Aspose.Words für .NET?
 Weitere Hilfe erhalten Sie auf der [Aspose.Words für .NET-Forum](https://forum.aspose.com/c/words/8) oder wenden Sie sich an den Aspose-Support.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

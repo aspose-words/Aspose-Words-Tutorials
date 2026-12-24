@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SDT koppelen aan aangepast XML-onderdeel
 
 ## Invoering
@@ -119,14 +113,3 @@ Ja, u kunt SDT's aan XML-kenmerken koppelen door de juiste XPath-expressie op te
 
 ### Waar kan ik meer documentatie vinden over Aspose.Words voor .NET?
 Uitgebreide documentatie over Aspose.Words voor .NET vindt u op [Aspose.Words-documentatie](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

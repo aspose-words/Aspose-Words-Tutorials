@@ -57,23 +57,11 @@ og_description: 垂直に回転したテキストと正確な行高さを持つ�
 og_image_alt: Aspose.Words for .NET を使用して作成された、固定列幅、セル内の回転テキスト、定義された行高さを持つテーブルが含まれる Word 文書のスクリーンショット。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word 文書に回転テキストテーブルを作成する
 このチュートリアルでは、Word 文書を生成し、列幅が固定され、行の高さが正確で、セルのテキストが垂直に回転するテーブルを追加する方法を示します。垂直方向の配置設定、テキストの向きの適用、各セルへのコンテンツ入力、そして最終的に文書を保存する方法を Aspose.Words for .NET で学びます。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -111,12 +99,3 @@ A: はい。各 `builder.EndRow();` 呼び出しの前に `builder.RowFormat.Hei
 
 **Q: `TextOrientation.Upward` または `Downward` を使用した後、テキストの向きをデフォルトに戻すにはどうすればよいですか？**  
 A: 次のセルに書き込む前に `builder.CellFormat.Orientation = TextOrientation.Horizontal;` を割り当てて、向きをリセットします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

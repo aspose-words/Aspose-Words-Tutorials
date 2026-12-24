@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfoga och lägga till dokument
-
 
 ## Introduktion
 
@@ -104,14 +97,3 @@ Absolut! Aspose.Words är utformat för att hantera storskalig dokumenthantering
 ### Behöver jag betala för en licens för att använda Aspose.Words för Java?
 
 Ja, Aspose.Words för Java kräver en giltig licens för kommersiellt bruk. Du kan få en licens från Asposes webbplats. [Aspose.Words för Java-dokumentation](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ربط مربعات النص في Word باستخدام Aspose.Words
 
 ## مقدمة
@@ -144,14 +138,3 @@ doc.Save("LinkedTextBoxes.docx");
 
 ### أين يمكنني العثور على المزيد من الدروس التعليمية حول Aspose.Words لـ .NET؟
 يمكنك العثور على المزيد من الدروس والموارد على [صفحة توثيق Aspose.Words لـ .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Převod docx na txt – Export rovnic Wordu do LaTeXu
 url: /cs/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na txt – Export rovnic z Wordu jako LaTeX
 
 Už jste někdy potřebovali **convert docx to txt**, ale obávali jste se, že vaše složité rovnice se změní v nečitelný chaos? Nejste v tom sami. Mnoho vývojářů narazí na problém, když vestavěná funkce Wordu „Save As Plain Text“ odstraní Office Math a zanechá vás jen s zástupnými znaky.  
@@ -213,8 +209,3 @@ Právě jste se naučili **how to convert docx to txt** a zachovat každou rovni
 Nyní, když můžete **export equations from Word**, zvažte další kroky: vložte vzniklý `.txt` do generátoru statických stránek, přesuňte jej přes Pandoc pro vytvoření PDF, nebo jej dokonce importujte do Jupyter notebooku pro vědecké zprávy. Možnosti jsou neomezené a kód, který zde máte, je solidním základem.
 
 Máte další otázky ohledně **convert word equations latex** nebo potřebujete pomoc s jiným formátem souboru? Zanechte komentář a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: วิธีส่งออก LaTeX จาก Word – คู่มื�
 url: /th/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก LaTeX จาก Word – คู่มือฉบับสมบูรณ์สำหรับการส่งออก LaTeX
 
 เคยสงสัย **วิธีส่งออก LaTeX** จากเอกสาร Word โดยไม่ต้องคัดลอกสมการทีละอันด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น นักพัฒนาจำนวนมากต้องการแปลงไฟล์ `.docx` ที่เต็มไปด้วย OfficeMath ให้เป็นไฟล์ข้อความธรรมดาที่มีการทำเครื่องหมาย LaTeX อยู่แล้ว และพวกเขาต้องการวิธีที่เชื่อถือได้และทำแบบอัตโนมัติ
@@ -206,8 +202,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.docx"))
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณเอง
 
 - [บันทึก docx เป็น txt – ส่งออก Word Math เป็น LaTeX ด้วย C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

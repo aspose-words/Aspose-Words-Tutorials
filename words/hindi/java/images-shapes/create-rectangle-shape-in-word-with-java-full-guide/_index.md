@@ -24,13 +24,6 @@ title: जावा के साथ वर्ड में आयताका�
 url: /hi/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में Java के साथ आयताकार आकार बनाएं – पूर्ण गाइड
 
 क्या आपको कभी **Word दस्तावेज़ में आयताकार आकार** बनाना था लेकिन नहीं पता था कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स को पहली बार प्रोग्रामेटिक रूप से Word में ग्राफ़िक्स ड्रॉ करने पर यही समस्या आती है। अच्छी खबर? Aspose.Words for Java के साथ आप पेज पर एक आयत डाल सकते हैं, उसे सुंदर शैडो दे सकते हैं, और फ़ाइल को सेकंडों में सेव कर सकते हैं। इस ट्यूटोरियल में हम बिल्कुल **शैडो कैसे जोड़ें**, **शैडो का रंग कैसे सेट करें**, और **शुरू से Word दस्तावेज़ कैसे बनाएं** यह सब दिखाएंगे।
@@ -216,8 +209,3 @@ private static void applyStandardShadow(Shape shape) {
 * **टेक्स्ट रन के लिए शैडो रंग कैसे सेट करें** – शीर्षकों को हल्का लिफ्ट देता है।
 * **टेबल और इमेज के साथ Word दस्तावेज़ बनाएं** – शैप को अन्य कंटेंट के साथ मिलाएँ।
 * **Word के बिल्ट‑इन** का उपयोग करके **आकार एनीमेशन** बनाना
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

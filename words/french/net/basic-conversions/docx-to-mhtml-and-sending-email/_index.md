@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un fichier Docx en Mhtml et envoyer un e-mail
 
 ## Introduction
@@ -107,15 +101,3 @@ Oui, les deux bibliothèques nécessitent des licences. Vous pouvez obtenir une 
 
 ### Où puis-je trouver plus de documentation ?
 Vous pouvez trouver une documentation détaillée pour Aspose.Words [ici](https://reference.aspose.com/words/net/) et pour Aspose.Email [ici](https://reference.aspose.com/email/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

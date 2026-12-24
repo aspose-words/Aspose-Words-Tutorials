@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando as paradas de tabulação em documentos do Word usando o Aspose.Words para Java
 
 ## Introdução
@@ -203,13 +196,3 @@ Visite a documentação oficial em [Referência Java Aspose.Words](https://refer
 - **Comprar**: [Compre Aspose.Words](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Solicitação de Licença Temporária](https://releases.aspose.com/words/java/)
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu pomocí Markdownu, možnosti uložení
-
 
 Zpracování textu pomocí MarkdownSaveOptions je podrobný návod, který vás provede zpracováním textu pomocí MarkdownSaveOptions s využitím knihovny Aspose.Words pro .NET. Návody vám poskytnou podrobné vysvětlení, kompletní zdrojový kód a praktické příklady pro pochopení a použití MarkdownSaveOptions k exportu dokumentů Word do formátu Markdown. Naučíte se, jak přizpůsobit možnosti exportu, jako je správa obrázků, zarovnání obsahu tabulek, převod stylů a další. Tento zdroj je nezbytný pro vývojáře, kteří chtějí integrovat funkce exportu Markdown do svých aplikací pomocí Aspose.Words pro .NET.
 
@@ -70,13 +63,3 @@ Zpracování textu pomocí MarkdownSaveOptions je podrobný návod, který vás 
 | [Uložení markdownu jako docx v C# – krok za krokem průvodce](./save-markdown-as-docx-in-c-step-by-step-guide/) | Naučte se převést soubor Markdown na DOCX pomocí Aspose.Words v C# krok za krokem. |
 | [Uložení docx jako markdown – Kompletní průvodce s extrakcí obrázků](./save-docx-as-markdown-complete-guide-with-image-extraction/) | Naučte se převádět soubory DOCX do Markdownu a extrahovat obrázky pomocí Aspose.Words pro .NET. |
 | [Aspose docx do markdown – Kompletní průvodce konverzí a extrakci obrázků](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/) | Naučte se převádět soubory DOCX do Markdownu a extrahovat obrázky pomocí Aspose.Words pro .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

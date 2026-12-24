@@ -56,10 +56,6 @@ title: วิธีเพิ่มการควบคุมเนื้อห�
 url: /th/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม Content Control – สร้าง Word Document ด้วย Aspose
 
 เคยสงสัย **how to add content control** ในไฟล์ Word โดยไม่ต้องเปิด UI ไหม? บางทีคุณอาจต้องสร้างสัญญา, ใบแจ้งหนี้, หรือเทมเพลตแบบเรียลไทม์และอยากให้โค้ดทำงานหนักแทน ข่าวดีคือ Aspose.Words ทำให้เรื่องนี้ง่ายเหมือนเค้ก ในคู่มือนี้เราจะพาคุณผ่านขั้นตอนที่แม่นยำเพื่อ **create word document aspose**‑style, เติม Content Control แบบ plain‑text, และบันทึกผลลัพธ์—ทั้งหมดใน C#.
@@ -276,8 +272,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Add a New Section to Word Document | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

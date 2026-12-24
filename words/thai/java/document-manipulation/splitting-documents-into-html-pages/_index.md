@@ -9,12 +9,6 @@ url: /th/java/document-manipulation/splitting-documents-into-html-pages/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Word เป็น HTML และแยกเอกสารเป็นหน้า HTML ด้วย Aspose.Words for Java
 
 ## บทนำการแยกเอกสารเป็นหน้า HTML ใน Aspose.Words for Java
@@ -189,11 +183,3 @@ A: มี รุ่นทดลองฟรี 30‑วัน ที่สาม
 **Last Updated:** 2026-01-06  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

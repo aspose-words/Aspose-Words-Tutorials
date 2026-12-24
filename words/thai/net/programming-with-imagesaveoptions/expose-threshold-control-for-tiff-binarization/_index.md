@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดเผยการควบคุมเกณฑ์สำหรับการแปลงเป็นไบนารีแบบ Tiff
 
 ## การแนะนำ
@@ -107,15 +101,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีเชิ�
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมได้ที่ไหน
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมสำหรับ Aspose.Words สำหรับ .NET ได้ที่ [เว็บไซต์อาโพส](https://reference-aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

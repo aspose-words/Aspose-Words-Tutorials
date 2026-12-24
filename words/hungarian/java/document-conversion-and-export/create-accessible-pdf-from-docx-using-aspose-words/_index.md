@@ -57,10 +57,6 @@ title: Hogyan menthetünk Word-et PDF‑ként, és tehetjük elérhetővé az As
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a Word dokumentumot PDF-be, és tegye hozzáférhetővé az Aspose segítségével
 
 Ha **save word as pdf**-t szeretne, miközben garantálja, hogy a kapott fájl működik a képernyőolvasókkal, jó helyen jár. Ebben az útmutatóban egy DOCX-et konvertálunk PDF-be, címkézzük a lebegő alakzatokat a hozzáférhetőség érdekében, és egy WCAG 2.1 AA‑nak megfelelő PDF-et állítunk elő. Azt is meg fogja látni, miért kulcsfontosságú a `setExportFloatingShapesAsInlineTag(true)` kapcsoló a hozzáférhető eredményhez.
@@ -219,8 +215,3 @@ Most már tudja, hogyan **save word as pdf**, miközben biztosítja, hogy a PDF 
 - [Word konvertálása PDF-be az Aspose.Words for Java Document Conversion API-val](/words/java/document-converting/)
 - [DOCX konvertálása PDF-be Java-ban az Aspose.Words segítségével – Document Converting használata](/words/java/document-converting/using-document-converting/)
 - [Vízjel hozzáadása DOCX dokumentumokhoz az Aspose.Words for Java segítségével – Konvertálás és exportálás](/words/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

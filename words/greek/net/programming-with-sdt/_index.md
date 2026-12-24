@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία Κειμένου με Sdt
 
 Τα εκπαιδευτικά σεμινάρια Aspose.Words για .NET σάς επιτρέπουν να εξερευνήσετε σε βάθος τις δυνατότητες της βιβλιοθήκης και να μάθετε πώς να προγραμματίζετε με δομημένο περιεχόμενο στο Word χρησιμοποιώντας Δομημένα Στοιχεία Ελέγχου Περιεχομένου (SDT). Αυτά τα αναλυτικά σεμινάρια σας καθοδηγούν στα απαραίτητα βήματα για τη δημιουργία, τον χειρισμό και την εξαγωγή δεδομένων από στοιχεία ελέγχου SDT στα έγγραφά σας στο Word.
@@ -44,13 +38,3 @@
 | [Δημιουργία νέου εγγράφου Word και εισαγωγή ελέγχου περιεχομένου σε C#](./create-new-word-document-and-insert-content-control-in-c/) | Μάθετε πώς να δημιουργήσετε ένα νέο έγγραφο Word και να προσθέσετε έλεγχο περιεχομένου χρησιμοποιώντας C# και Aspose.Words. |
 | [Δημιουργία εγγράφου Word με έλεγχο απλού κειμένου σε C# χρησιμοποιώντας το Aspose.Words](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Μάθετε πώς να δημιουργήσετε ένα έγγραφο Word με έλεγχο απλού κειμένου σε C# χρησιμοποιώντας το Aspose.Words. |
 | [Πώς να δημιουργήσετε έγγραφο Word με στοιχεία ελέγχου σε C#](./how-to-create-word-document-with-content-controls-in-c/) |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

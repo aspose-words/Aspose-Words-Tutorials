@@ -65,10 +65,6 @@ title: إنشاء مخطط دائري بحجم مخصص، وعلامات بيا�
 url: /ar/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط دائري بحجم مخصص، تسميات البيانات، وتدوير في جافا
 
 إذا كنت بحاجة إلى **إنشاء مخطط دائري** في جافا، فإن هذا الدليل يشرح لك العملية بالكامل. ستتعلم كيفية **تحديد حجم المخطط**، تمكين **إظهار النسب في المخطط الدائري**، إضافة **تسميات البيانات للمخطط الدائري**، و**تدوير شريحة المخطط الدائري** بحيث تبدأ الشريحة الأولى بزاوية 45 درجة.
@@ -244,8 +240,3 @@ chart.setFirstSliceAngle(45);
 - [كيفية إدراج مخطط دائري في Word – إضافة نسبة تسمية البيانات](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [كيفية تفجير شريحة مخطط دائري في Java – دليل مخطط Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [إدراج مخطط دائري في Java – تفجير، تدوير وتحديد الشرائح](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML-gegevens gebruiken in Aspose.Words voor Java
-
 
 ## Inleiding tot het gebruik van XML-gegevens in Aspose.Words voor Java
 
@@ -84,14 +77,3 @@ Ja, u kunt bepalen of voorloop- en volgspaties worden bijgesneden tijdens het sa
 ### Wat is de Mustache-syntaxis en wanneer moet ik deze gebruiken?
 
 Met de Mustache-syntaxis kunt u samenvoegvelden flexibeler opmaken. Gebruik `doc.getMailMerge().setUseNonMergeFields(true)` om Mustache-syntaxis in te schakelen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

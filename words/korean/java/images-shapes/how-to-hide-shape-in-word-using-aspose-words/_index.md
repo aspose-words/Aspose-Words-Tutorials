@@ -70,10 +70,6 @@ title: Aspose.Words를 사용하여 Word에서 도형 숨기기
 url: /ko/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word에서 도형 숨기기
 
 프로그래밍으로 문서를 생성하는 동안 **Word에서 도형을 숨겨야** 할 경우, Aspose.Words를 사용하면 손쉽게 할 수 있습니다. 이 가이드에서는 Word 문서를 Aspose로 생성하고, 사각형 도형을 삽입한 뒤 해당 도형을 숨겨 레이아웃에 표시되지 않도록 하는 방법을 정확히 보여줍니다. 전체 실행 가능한 예제가 제공되므로 IDE에 복사‑붙여넣기만 하면 바로 결과를 확인할 수 있습니다.
@@ -287,8 +283,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

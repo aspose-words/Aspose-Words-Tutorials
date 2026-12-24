@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření dokumentu
-
 
 Vytváření dokumentů je základním aspektem textového editoru a zpracování dokumentů. Aspose.Words pro Python nabízí komplexní tutoriály o vytváření dokumentů, které vývojářům umožňují efektivně generovat profesionální dokumenty programově.
 
@@ -36,13 +29,3 @@ Vytvářejte dynamické dokumenty Wordu pomocí Pythonu s Aspose.Words. Automati
 
 ### [Vytvořte PDF/UA kompatibilní dokumenty s Aspose.Words pro Python – Kompletní průvodce](./create-pdfua-compliant-documents-with-aspose-words-python-fu/)
 Naučte se, jak pomocí Aspose.Words pro Python generovat PDF/UA kompatibilní dokumenty a splnit požadavky přístupnosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

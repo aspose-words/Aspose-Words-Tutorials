@@ -48,10 +48,6 @@ title: Cara membuat dokumen Word secara programatis dengan Aspose.Words
 url: /id/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word secara programatis dengan Aspose.Words
 
 Jika Anda perlu **membuat dokumen Word secara programatis**, tutorial ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara memulai dari file Word kosong, menyisipkan kontrol konten (juga disebut Structured Document Tag), dan akhirnya **menyimpan dokumen sebagai docx** menggunakan library Aspose.Words.
@@ -243,8 +239,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Tambahkan Form Field Combo Box ke Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Tambahkan Form Field Check Box ke Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

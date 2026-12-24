@@ -36,10 +36,6 @@ title: كيفية إنشاء مستند فارغ وإضافة أشكال باس�
 url: /ar/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند فارغ وإضافة أشكال باستخدام Aspose.Words في C#
 
 إذا كنت بحاجة إلى **إنشاء مستند فارغ** وتعبئته بالرسومات، يوضح لك هذا الدليل الخطوات بالضبط. ستتعرف على كيفية **إدراج شكل مستطيل**، إضافة كائنات رسم أخرى، ثم **تجميع عدة أشكال** بحيث تتصرف كوحدة واحدة.
@@ -187,8 +183,3 @@ class Program
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

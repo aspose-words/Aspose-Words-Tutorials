@@ -64,10 +64,6 @@ title: วิธีซ่อนรูปทรงใน Word ด้วย C# แ
 url: /th/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีซ่อนรูปร่างใน Word ด้วย C# และ Aspose.Words
 
 หากคุณต้องการซ่อนรูปร่างใน Word แต่ยังคงให้รูปร่างอยู่ในโครงสร้างของเอกสาร คำแนะนำนี้จะแสดงวิธีทำอย่างละเอียด ด้วย Aspose.Words for .NET คุณสามารถแทรกรูปร่างสี่เหลี่ยมผืนผ้า ซ่อนมัน และยังคงตำแหน่งไว้สำหรับการประมวลผลต่อไป
@@ -260,8 +256,3 @@ foreach (Shape s in doc.GetChildNodes(NodeType.Shape, true))
 
 - [แทรกรูปร่างในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχωρισμός εγγράφων στο Aspose.Words για Java
-
 
 ## Εισαγωγή στον διαχωρισμό εγγράφων στο Aspose.Words για Java
 
@@ -121,14 +114,3 @@ extractedPages.save("Your Directory Path" + "SplitDocument.ByPageRange.docx");
 ### Πού μπορώ να αποκτήσω πρόσβαση στο Aspose.Words για Java και να αρχίσω να το χρησιμοποιώ;
 
 Μπορείτε να αποκτήσετε πρόσβαση και να κατεβάσετε το Aspose.Words για Java από τον ιστότοπο Aspose. Ξεκινήστε σήμερα μεταβαίνοντας [Λήψη Aspose.Words για Java](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

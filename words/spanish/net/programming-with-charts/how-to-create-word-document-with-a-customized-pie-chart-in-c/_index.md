@@ -37,10 +37,6 @@ title: Cómo crear un documento de Word con un gráfico circular personalizado e
 url: /es/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un documento Word con un gráfico circular personalizado en C#
 
 Si necesitas **crear un documento Word** de forma programática, este tutorial te muestra cómo **insertar un gráfico circular** y personalizar sus etiquetas de datos usando Aspose.Words para .NET. También aprenderás a **generar un archivo Word** que contiene un gráfico completamente estilizado, cubriendo todo, desde la configuración del proyecto hasta el guardado del documento final.
@@ -172,8 +168,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Insertar gráfico de columnas en un documento Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insertar gráfico de áreas en un documento Word](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insertar gráfico de dispersión en un documento Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,23 +71,11 @@ og_description: Leer hoe je een aangepaste grafiektitel instelt en de weergave v
 og_image_alt: Gids die code toont die een grafiektitel bijwerkt en de legenda schakelt in een Word‑document met Aspose.Words voor .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiektitel bijwerken en legenda‑zichtbaarheid schakelen in Word met Aspose.Words voor .NET
 Deze tutorial laat zien hoe je programmatically een grafiek in een Word‑document kunt aanpassen met Aspose.Words voor .NET. Je leert een kolomgrafiek in te voegen, de titel te vervangen door door de gebruiker geleverde tekst, en de zichtbaarheid en overlay van de legenda te regelen op basis van gebruikersvoorkeuren. Deze stappen stellen je in staat de weergave van de grafiek dynamisch aan te passen zonder handmatige bewerking.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: Ja—`InsertChart` retourneert een `Shape` die een grafiek zou moeten bevatte
 
 **Q: Kan ik de legenda ergens anders dan aan de rechterkant plaatsen?**  
 A: Zeker; ken een willekeurige waarde uit de `LegendPosition`‑enum toe (bijv. `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) aan `chartLegend.Position` om de legenda naar behoefte te verplaatsen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

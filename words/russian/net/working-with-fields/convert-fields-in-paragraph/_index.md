@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразовать поля в абзаце
 
 ## Введение
@@ -99,14 +93,3 @@ Aspose.Words for .NET — мощная библиотека для програ�
 
 ### Можно ли отменить изменения после отмены связи полей?
 Нет, после того как поля будут откреплены и преобразованы в обычный текст, вы не сможете вернуть их обратно в поля.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

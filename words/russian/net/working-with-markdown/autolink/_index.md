@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоссылка
 
 ## Введение
@@ -102,14 +96,3 @@ builder.InsertHyperlink("Aspose Website", "http://www.aspose.com", ложь);
 
 ### Как обновить или изменить существующую гиперссылку?
 Вы можете обновить существующую гиперссылку, обратившись к ней через узлы документа и изменив ее свойства.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

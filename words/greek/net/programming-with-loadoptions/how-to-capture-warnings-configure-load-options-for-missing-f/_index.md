@@ -26,10 +26,6 @@ title: πώς να καταγράψετε προειδοποιήσεις – ρ�
 url: /el/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να καταγράψετε προειδοποιήσεις – ρυθμίστε επιλογές φόρτωσης για ελλιπείς γραμματοσειρές
 
 Έχετε αναρωτηθεί ποτέ **πώς να καταγράψετε προειδοποιήσεις** που εμφανίζονται όταν ένα έγγραφο προσπαθεί να χρησιμοποιήσει μια γραμματοσειρά που δεν έχετε εγκαταστήσει; Είναι ένα σενάριο που παρενοχλεί πολλούς προγραμματιστές που εργάζονται με βιβλιοθήκες επεξεργασίας κειμένου, ειδικά όταν χρειάζεται να **ανιχνεύσετε ελλιπείς γραμματοσειρές** πριν διακόψουν τη διαδικασία εξαγωγής PDF.
@@ -232,8 +228,3 @@ Document loaded – all fonts accounted for (or safely substituted).
 - **Αυτοματοποιήστε δοκιμές** – γράψτε unit tests που φορτώνουν έγγραφα με γνωστές ελλιπείς γραμματοσειρές και επαληθεύουν ότι η λίστα προειδοποιήσεων περιέχει τα αναμενόμενα μηνύματα.  
 
 Αν αντιμετωπίσετε δυσκολίες ή έχετε ιδέες για βελτιώσεις, αφήστε ένα σχόλιο. Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

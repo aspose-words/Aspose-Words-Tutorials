@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypenmappen instellen
 
 ## Invoering
@@ -111,14 +105,3 @@ Aspose.Words ondersteunt een breed scala aan bestandsformaten, waaronder DOCX, D
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Words krijgen?
 
 U kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) van de Aspose-website om alle functies van Aspose.Words uit te proberen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

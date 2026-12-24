@@ -37,10 +37,6 @@ title: Πώς να αποσπάσετε φέτα πίτας σε Java – Εκπ
 url: /el/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να «εξαπολύσετε» ένα τμήμα πίτας σε Java – Εγχειρίδιο διαγραμμάτων Aspose.Words
 
 Αν χρειάζεστε να μάθετε **πώς να εξαπολύσετε ένα τμήμα πίτας** σε ένα έγγραφο Word χρησιμοποιώντας Java, αυτό το tutorial σας καλύπτει. Θα σας δείξουμε επίσης **πώς να προσθέσετε γραμμές οδηγού σε διαγράμματα πίτας**, **java create word chart** αντικείμενα, και **προσαρμογή τμημάτων διαγράμματος πίτας** για ένα επαγγελματικό αποτέλεσμα. Στο τέλος αυτού του οδηγού θα έχετε ένα πλήρες, εκτελέσιμο παράδειγμα που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο Java.
@@ -239,7 +235,6 @@ public class PieChartDemo {
 </dependency>
 ```
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -247,8 +242,3 @@ public class PieChartDemo {
 - [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Πώς να φορτώσετε έγγραφα Word με Aspose.Words Java: Ολοκληρωμένος Οδηγός](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

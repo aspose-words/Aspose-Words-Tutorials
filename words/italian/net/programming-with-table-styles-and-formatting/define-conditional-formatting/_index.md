@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definisci la formattazione condizionale
 
 ## Introduzione
@@ -128,14 +122,3 @@ Sebbene questo tutorial si concentri sulle tabelle, Aspose.Words per .NET offre 
 
 ### Posso automatizzare la formattazione condizionale per documenti di grandi dimensioni?
 Sì, puoi automatizzare il processo utilizzando cicli e condizioni nel tuo codice, rendendolo efficiente per documenti di grandi dimensioni.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

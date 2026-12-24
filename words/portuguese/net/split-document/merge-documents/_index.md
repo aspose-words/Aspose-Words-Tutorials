@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesclar documentos do Word
 
 ## Introdução
@@ -120,14 +114,3 @@ Você pode obter suporte visitando o [Fórum de suporte Aspose](https://forum.as
 ### Posso mesclar outros formatos de arquivo com o Aspose.Words para .NET?
 
 Sim, o Aspose.Words suporta a mesclagem de vários formatos de arquivo, incluindo DOCX, PDF e HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

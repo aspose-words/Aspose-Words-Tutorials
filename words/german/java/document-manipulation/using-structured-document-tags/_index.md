@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Structured Document Tags (SDT) in Aspose.Words für Java
-
 
 ## Einführung in die Verwendung strukturierter Dokument-Tags (SDT) in Aspose.Words für Java
 
@@ -248,14 +241,3 @@ Ja, Sie können ein SDT an benutzerdefinierte XML-Daten binden, was eine dynamis
 ### Was sind sich wiederholende Abschnitte in SDTs?
 
 Durch sich wiederholende Abschnitte in SDTs können Sie Tabellen mit dynamischen Daten erstellen, in denen Zeilen basierend auf den zugeordneten XML-Daten wiederholt werden können.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

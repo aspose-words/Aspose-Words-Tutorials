@@ -23,10 +23,6 @@ title: docx को txt के रूप में सहेजें और Word
 url: /hi/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt के रूप में सहेजें और Word समीकरणों को LaTeX में निर्यात करें
 
 क्या आपको कभी **docx को txt के रूप में सहेजने** की ज़रूरत पड़ी है लेकिन साथ ही उन कष्टदायक Word समीकरणों को भी बरकरार रखना है? आप अकेले नहीं हैं। कई ऑटोमेशन पाइपलाइनों में, डाउनस्ट्रीम प्रोसेसिंग के लिए एक साधारण‑टेक्स्ट डम्प आवश्यक होता है, फिर भी समीकरणों को जीवित रहना चाहिए – आदर्श रूप से LaTeX के रूप में ताकि बाद में रेंडर किया जा सके।
@@ -184,8 +180,3 @@ File.WriteAllText(outputPath, txt);
 * फ़ोल्डर में मौजूद कई दस्तावेज़ों पर बैच कन्वर्ज़न को ऑटोमेट करना।  
 
 ऊपर दिखाए गए वैकल्पिक सेटिंग्स के साथ प्रयोग करने में संकोच न करें, और यदि कोई समस्या आती है तो टिप्पणी छोड़ें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

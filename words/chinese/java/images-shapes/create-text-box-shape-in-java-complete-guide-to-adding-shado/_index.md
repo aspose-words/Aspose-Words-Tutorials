@@ -61,10 +61,6 @@ title: 在 Java 中创建文本框形状——添加阴影的完整指南
 url: /zh/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建文本框形状 – 完整的阴影添加指南
 
 是否曾想过如何在 Java 中 **创建文本框形状** 并为其添加时尚的投影？你并不孤单。无论是生成报告、制作营销传单，还是仅仅玩转文档样式，带阴影的文本框都能让你的输出看起来更专业。
@@ -275,12 +271,6 @@ API 完全相同，唯一的区别在于形状类型。文本框是 `ShapeType.T
 
 我们已经完整演示了一个端到端的示例，教会你如何
 
-
 ## 接下来该学习什么？
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

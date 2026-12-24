@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cserélje ki reguláris kifejezéssel
 
 ## Bevezetés
@@ -111,14 +105,3 @@ Bár az Aspose.Words nem biztosít közvetlen előnézeti funkciót, a módosít
 
 ### Használhatom az Aspose.Words for .NET-et webes alkalmazásokban?  
 Igen, az Aspose.Words for .NET sokoldalú, és különféle alkalmazásokban használható, beleértve a webes, asztali és felhőalapú alkalmazásokat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

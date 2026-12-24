@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgelerinde Liste Oluşturma ve Yönetme
-
 
 Listeler birçok belgenin temel bir bileşenidir ve bilgileri sunmak için yapılandırılmış ve organize bir yol sağlar. Python için Aspose.Words ile Word belgelerinizde listeleri sorunsuz bir şekilde oluşturabilir ve yönetebilirsiniz. Bu eğitimde, Aspose.Words Python API'sini kullanarak listelerle çalışma sürecinde size rehberlik edeceğiz.
 
@@ -131,14 +124,3 @@ Evet, Aspose.Words Python, düz metni listeler halinde ayrıştırmak ve biçiml
 
 ### Listeleri oluşturduktan sonra belgemi nasıl kaydedebilirim?
 Belgenizi kullanarak kaydedebilirsiniz. `doc.save()` Yöntemi seçin ve DOCX veya PDF gibi istenen çıktı formatını belirtin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

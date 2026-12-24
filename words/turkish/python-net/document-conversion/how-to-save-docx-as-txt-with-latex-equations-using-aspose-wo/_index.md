@@ -65,10 +65,6 @@ title: Aspose.Words kullanarak docx dosyasını LaTeX denklemleriyle txt olarak 
 url: /tr/python/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words kullanarak LaTeX denklemleriyle docx'yi txt olarak kaydetme
 
 Matematiksel formülleri LaTeX olarak koruyarak **docx'yi txt olarak kaydetmeniz** gerekiyorsa, bu kılavuz Python'da bunu nasıl yapacağınızı tam olarak gösterir. Word belgesini yükleyen, dışa aktarma seçeneklerini yapılandıran ve denklemlerin LaTeX sözdiziminde render edildiği düz metin dosyasını yazan eksiksiz, çalıştırılabilir bir betik göreceksiniz.
@@ -254,8 +250,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [Convert docx to txt with LaTeX equations – Aspose.Words guide](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
 - [How to Convert Equations in Word to LaTeX – Save as TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

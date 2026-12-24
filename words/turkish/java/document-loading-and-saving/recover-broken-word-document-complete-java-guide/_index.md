@@ -24,10 +24,6 @@ title: Bozuk Word belgesini kurtarın – Tam Java Rehberi
 url: /tr/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk Word belgesini kurtarma – Tam Java Rehberi
 
 Hiç **recover broken word document** ifadesine bakıp her şeyi yeniden yazmanız gerekip gerekmediğini merak ettiniz mi? Tek başınıza değilsiniz. Yazma işlemi kesildiğinde, sabit disk takıldığında veya bir e‑posta eki bozulduğunda bozuk *.docx* dosyaları ortaya çıkar. İyi haber? Dosyayı atmak zorunda değilsiniz. Bu öğreticide Aspose.Words for Java kullanarak **open corrupted docx** dosyalarını ve **recover damaged word** belgelerini pratik bir şekilde nasıl açıp kurtaracağınızı göstereceğiz.
@@ -182,8 +178,3 @@ Belge kurtarmasıyla ilgili daha fazla sorunuz mu var, yoksa toplu işlem demo's
 ![Bozuk bir Word belgesi için kurtarma akışını gösteren diyagram](/images/recover-broken-word-document.png "bozuk word belgesi kurtarma")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

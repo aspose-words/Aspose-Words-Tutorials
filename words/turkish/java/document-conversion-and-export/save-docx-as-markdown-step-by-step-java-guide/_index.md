@@ -24,10 +24,6 @@ title: docx'i markdown olarak kaydet – Adım adım Java rehberi
 url: /tr/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx dosyasını markdown olarak kaydet – Tam Java Öğreticisi
 
 Hiç **docx dosyasını markdown olarak kaydet**meniz gerekti, ama bunu onlarca geçici çözüm olmadan yapabilecek bir kütüphane bulamadınız mı? Tek başınıza değilsiniz. Birçok geliştirici, Word belgelerinde Office Math denklemleri olduğunda ve bunları statik site jeneratörleri için temiz LaTeX çıktısı olarak istediklerinde bir duvara çarpar.  
@@ -207,8 +203,3 @@ Deneyin: Birkaç denklem içeren bir Word dosyasını `YOUR_DIRECTORY` içine b�
 **Next steps** – *“görseller Base64 olarak gömülü docx'ten markdown'a dönüştürme”*, *“bir klasördeki Word dosyalarını toplu dönüştürme”* veya *“dönüştürmeyi Spring Boot REST uç noktasına entegre etme”* gibi ilgili konuları keşfedin. Bunların her biri burada ele alınan temel kavramlar üzerine inşa edilir ve otomasyon araç kutunuzu genişletir.
 
 Happy coding, and may your Markdown always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

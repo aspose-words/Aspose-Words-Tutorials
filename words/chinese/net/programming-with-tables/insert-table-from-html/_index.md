@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 插入表格
 
 ## 介绍
@@ -107,14 +101,3 @@ Aspose.Words for .NET 自动处理大型表格，确保它们正确地拆分到 
 
 ### 我可以在 Web 应用程序中使用 Aspose.Words for .NET 吗？
 是的，Aspose.Words for .NET 可用于桌面和 Web 应用程序，使其成为一种多功能的文档操作工具。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

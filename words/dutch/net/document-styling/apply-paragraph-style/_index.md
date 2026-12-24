@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een Word-document maken en stylen in Aspose.Words
 Met Aspose.Words voor .NET kunnen ontwikkelaars moeiteloos Word-documenten programmatisch maken, wijzigen en stylen. Dit voorbeeld demonstreert een eenvoudige maar krachtige manier om een Word-document te maken, een alineastijl 'Titel' toe te passen en het op te slaan in .docx-formaat. Of u nu een oplossing voor documentautomatisering bouwt of gewoon de functies van Aspose.Words verkent, deze handleiding is een perfect startpunt. Volg de onderstaande stappen om aan de slag te gaan met documentstyling in .NET!  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-paragraph-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 1. Download Aspose.Words voor .NET:  
    Download de nieuwste versie van de [Aspose.Words voor .NET downloadpagina](https://releases.aspose.com/words/net/).  
@@ -37,12 +25,3 @@ Met Aspose.Words voor .NET kunnen ontwikkelaars moeiteloos Word-documenten progr
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

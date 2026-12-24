@@ -47,10 +47,6 @@ title: 恢复损坏的 DOCX – 使用 Aspose.Words for Python 的完整指南
 url: /zh/python/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 恢复损坏的 DOCX – 使用 Aspose.Words for Python 的完整指南
 
 是否曾尝试打开一个 **recover corrupted docx** 文件，却收到令人头疼的 “file is damaged” 警告？你并不孤单——办公文档的损坏比我们愿意承认的要常见，尤其是在突发关机或网络中断后。好消息是：借助 Aspose.Words for Python，你不仅可以拯救内容，还可以进行转换，例如 **export Word to Markdown** 或 **convert equations to LaTeX**。
@@ -227,15 +223,9 @@ A: 加载后，遍历 `doc.get_child_nodes(aw.NodeType.SHAPE, True)` 并检查 `
 
 ![Recover corrupted docx example](/images/recover-corrupted-docx.png "Screenshot showing recovered document and Markdown export")
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步深入。每篇资源都提供完整可运行的代码示例以及逐步解释，助你掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [how to recover docx – C# guide for corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
 - [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

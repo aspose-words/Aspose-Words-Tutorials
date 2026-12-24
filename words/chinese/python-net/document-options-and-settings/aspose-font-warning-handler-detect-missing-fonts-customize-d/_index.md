@@ -26,10 +26,6 @@ title: Aspose 字体警告处理程序 – 检测缺失字体并自定义文档�
 url: /zh/python/document-options-and-settings/aspose-font-warning-handler-detect-missing-fonts-customize-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Warning Handler – 检测缺失字体并自定义文档加载
 
 是否曾想过如何利用 **Aspose Font Warning Handler** 来 **检测缺失的字体**，以免它们破坏文档布局？在本教程中，我们将展示如何使用用 Python 编写的简单警告处理程序在 Aspose.Words 中 **自定义文档加载**。  
@@ -244,8 +240,3 @@ First page rendered to first_page.png
 
 - [在 Java 中捕获字体替换警告 – 完整指南](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [掌握 Aspose.Words for Python 的文档加载](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

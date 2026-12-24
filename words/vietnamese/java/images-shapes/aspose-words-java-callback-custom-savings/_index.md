@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai lưu trang và hình ảnh tùy chỉnh với Aspose.Words Callbacks trong Java
 
 ## Giới thiệu
@@ -316,13 +309,3 @@ Hãy thử triển khai giải pháp ngay hôm nay và trải nghiệm trực ti
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/words/10)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể triển khai hiệu quả các tính năng lưu tài liệu tùy chỉnh trong ứng dụng Java của mình bằng cách sử dụng lệnh gọi lại Aspose.Words. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

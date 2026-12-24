@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트에서 단일 차트 시리즈 사용자 지정
 
 ## 소개
@@ -130,14 +124,3 @@ Aspose 커뮤니티에서 지원을 받을 수 있습니다. [법정](https://fo
 
 ### 더 많은 문서는 어디에서 찾을 수 있나요?
 확인해 보세요 [선적 서류 비치](https://reference.aspose.com/words/net/) 더 자세한 가이드와 예시를 확인하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

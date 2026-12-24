@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文件中插入分頁符
 在本互動式教學中，您將學習如何使用 Aspose.Words for .NET 以程式方式在 Word 文件中加入分頁符。透過建立 Document 物件並使用 DocumentBuilder，您可以控制新頁的起始位置，這對於格式化報告、發票或任何多節文件都相當重要。請依照一步一步的範例觀察程式碼執行結果，並預覽產生的檔案。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: 若 dataDir 缺少結尾的斜線，檔名會直接被串接（例如 "C:\\Do
 
 **Q: 我可以重複使用同一個 DocumentBuilder 實例在文件中插入多個斷行嗎？**
 A: 可以，同一個 DocumentBuilder 可重複使用；每次呼叫 InsertBreak 都會在 builder 目前的游標位置插入斷行。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

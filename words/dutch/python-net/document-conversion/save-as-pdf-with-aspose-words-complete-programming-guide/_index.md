@@ -52,10 +52,6 @@ title: Opslaan als PDF met Aspose.Words – Complete programmeergids
 url: /nl/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan als PDF met Aspose.Words – Complete Programmeergids
 
 Heb je ooit een **opslaan als PDF** nodig gehad vanuit een Word‑document en was je bang voor toegankelijkheidsproblemen of het verlies van mooie vergelijkingen? Je bent niet de enige. In deze tutorial lopen we een real‑world scenario door: een mogelijk beschadigd *.docx* laden, omzetten naar een toegankelijke PDF, hetzelfde bestand omzetten naar Markdown met **export equations latex**, en zelfs een aangepaste vorm met schaduw toevoegen aan de uiteindelijke PDF.  
@@ -251,17 +247,10 @@ Het uitvoeren van het script levert drie bestanden op:
 | *Wat als mijn bron‑DOCX geen vergelijkingen bevat?* | De Markdown‑exporteur slaat de LaTeX‑stap simpelweg over; je krijgt nog steeds een schoon `.md`‑bestand. |
 | *Kan ik het compliance‑niveau wijzigen naar PDF/A?* | Ja – stel `pdf_options.compliance = aw.saving.PdfCompliance.PDF_A_1B` in voor PDF/A‑1b. |
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

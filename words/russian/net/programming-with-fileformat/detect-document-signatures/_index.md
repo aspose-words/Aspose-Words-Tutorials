@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить цифровую подпись в документе Word
 
 ## Введение
@@ -112,15 +106,3 @@ if (info.HasDigitalSignature)
 ### Могу ли я получить поддержку по Aspose.Words для .NET?
 
 Да, вы можете получить поддержку от [Форум поддержки Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

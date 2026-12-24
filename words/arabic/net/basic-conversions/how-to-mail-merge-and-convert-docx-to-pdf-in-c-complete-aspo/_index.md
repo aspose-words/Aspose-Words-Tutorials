@@ -52,10 +52,6 @@ title: كيفية دمج البريد وتحويل DOCX إلى PDF في C# – �
 url: /ar/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية دمج البريد وتحويل DOCX إلى PDF في C# – دليل Aspose الكامل
 
 هل تساءلت يومًا **كيفية دمج البريد** في قالب Word ثم تحويل النتيجة إلى PDF دون الحاجة إلى التعامل مع مكتبات متعددة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى مستند ديناميكي (بفضل دمج البريد) **و** مخرجات PDF نظيفة للأنظمة اللاحقة.  
@@ -291,8 +287,3 @@ PDF generated at: C:\Docs\final.pdf
 - [حفظ docx كـ pdf باستخدام Aspose.Words – دليل C# كامل](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [دمج البريد في Java مع بيانات مخصصة باستخدام Aspose.Words: دليل شامل](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
 - [إتقان دمج البريد مع HTML & Images باستخدام Aspose.Words for Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

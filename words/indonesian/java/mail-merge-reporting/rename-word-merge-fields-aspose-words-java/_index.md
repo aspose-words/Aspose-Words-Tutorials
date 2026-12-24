@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengganti Nama Kolom Gabungan Kata dengan Aspose.Words untuk Java: Panduan Pengembang
 
 ## Perkenalan
@@ -221,13 +214,3 @@ Mengganti nama kolom gabungan dalam dokumen Word menggunakan Aspose.Words untuk 
 - **Mendukung**: [Dapatkan Bantuan](https://forum.aspose.com/c/words/10)
 
 Dengan mengikuti tutorial ini, Anda akan diperlengkapi dengan baik untuk mengganti nama kolom gabungan dalam dokumen Word menggunakan Aspose.Words untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

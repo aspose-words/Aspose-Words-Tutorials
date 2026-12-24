@@ -23,10 +23,6 @@ title: 使用 Aspose Words 將 Word 另存為 PDF – 完整 C# 指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose Words 將 Word 另存為 PDF – 完整 C# 指南
 
 有沒有想過 **將 Word 另存為 PDF** 時，仍能保持版面完整度？也許你已試過幾個免費轉換器，卻得到圖片錯位或表格斷裂的結果。這種挫折感相當常見，尤其面對會「跳來跳去」的浮動圖形時。  
@@ -197,8 +193,3 @@ A: 可以。使用 `PdfSaveOptions.EmbeddedFiles.Add(new EmbeddedFile("input.doc
 歡迎自行調整程式碼、加入日誌，或整合至 Web API。只要有堅實的 *convert word document pdf* 基礎，未來的可能性無限。
 
 祝開發順利，願你的 PDF 總是如你所願完美呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

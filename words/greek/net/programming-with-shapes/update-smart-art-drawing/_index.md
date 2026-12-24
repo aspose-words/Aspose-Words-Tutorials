@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση Σχεδίου Smart Art
 
 ## Εισαγωγή
@@ -136,14 +130,3 @@ doc.Save(dataDir + "UpdatedSmartArt.docx");
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Words;
 Μπορείτε να αποκτήσετε πρόσβαση στην τεκμηρίωση [εδώ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

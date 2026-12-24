@@ -37,10 +37,6 @@ title: Jak wczytać plik docx i przetłumaczyć go na francuski w C#
 url: /pl/net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wczytać plik docx i przetłumaczyć go na francuski w C#
 
 Jeśli potrzebujesz **how to load docx** plików i przetłumaczyć je na inny język, ten przewodnik pokazuje kompletny przepływ pracy. Zobaczysz praktyczny *translate word document* przykład, który działa w jednym programie C#, dzięki czemu możesz automatyzować wielojęzyczną treść bez opuszczania swojego IDE.
@@ -269,8 +265,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak przetłumaczyć docx na francuski przy użyciu AI w C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [Jak wczytać DOCX w C# – Kompletny przewodnik](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Jak przepisać dokument w C# – Wczytaj, wyodrębnij i edytuj DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

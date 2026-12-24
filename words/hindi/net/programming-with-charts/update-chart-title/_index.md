@@ -70,23 +70,11 @@ og_description: Aspose.Words for .NET के साथ Word दस्ताव�
 og_image_alt: Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में चार्ट शीर्षक अपडेट करने और लेजेंड टॉगल करने वाला कोड दिखाने वाला गाइड
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word में चार्ट शीर्षक अपडेट करें और लेजेंड की दृश्यता टॉगल करें
 यह ट्यूटोरियल दिखाता है कि Aspose.Words for .NET के साथ Word दस्तावेज़ के भीतर एक चार्ट को प्रोग्रामेटिक रूप से कैसे संशोधित किया जाए। आप सीखेंगे कि कॉलम चार्ट कैसे सम्मिलित करें, उसका शीर्षक उपयोगकर्ता द्वारा प्रदान किए गए टेक्स्ट से बदलें, और उपयोगकर्ता की प्राथमिकताओं के आधार पर लेजेंड की दृश्यता और ओवरले को नियंत्रित करें। ये कदम आपको मैन्युअल संपादन के बिना डायनामिक रूप से चार्ट प्रस्तुति को अनुकूलित करने की अनुमति देते हैं।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: हाँ—`InsertChart` एक `Shape` लौटाता है जिस�
 
 **Q: क्या मैं लेजेंड को दाएँ पक्ष के अलावा किसी अन्य स्थान पर रख सकता हूँ?**  
 A: बिल्कुल; `LegendPosition` एन्‍युम से कोई भी मान (जैसे `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) `chartLegend.Position` को असाइन करके लेजेंड को आवश्यकतानुसार पुनः स्थित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

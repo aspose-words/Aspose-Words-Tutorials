@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Bentuk
 
 ## Perkenalan
@@ -127,14 +121,3 @@ Gunakan `RelativeHorizontalPosition` Dan `RelativeVerticalPosition` properti unt
 
 ### Bisakah saya mengelompokkan beberapa bentuk menjadi satu?
 Ya, Aspose.Words untuk .NET memungkinkan Anda mengelompokkan bentuk menggunakan `GroupShape` kelas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /sv/python-net/document-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentskydd
 
 Dokumentskydd är väsentligt för att skydda känslig information och säkerställa dokumentsäkerhet. Aspose.Words för Python erbjuder omfattande handledningar om dokumentskydd, vilket ger utvecklare möjlighet att implementera robusta säkerhetsåtgärder och kontrollera åtkomsten till sina dokument.
@@ -30,9 +26,3 @@ Genom att behärska dokumentskydd med Aspose.Words för Python kan utvecklare ge
 ## Dokumentskydd med Python
 ### [Dokumentsäkerhet med Python - en steg-för-steg-guide](./document-security-python/)
 Säkra dina känsliga dokument med Aspose.Words för Python! Kryptera, skydda och kontrollera åtkomst till dina Word-filer programmatiskt.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan exportáljunk LaTeX-et a Wordből – Word konvertálása TXT-be
 url: /hu/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX-et Word-ből – Word konvertálása TXT-be
 
 Gondolkodtál már azon, **hogyan exportáljunk LaTeX-et Word-ből** anélkül, hogy a hajadba ragadnál? Nem vagy egyedül. Sok fejlesztőnek kell egyenleteket kinyerni a `.docx` fájlokból, és LaTeX‑csővezetékekbe betáplálni őket, a legegyszerűbb módja ennek, ha **Word‑ot TXT‑be konvertál** és a könyvtárat arra utasítod, hogy OfficeMath objektumok esetén LaTeX‑et adjon vissza.
@@ -209,8 +205,3 @@ Lépésről‑lépésre bemutattuk, **hogyan exportáljunk LaTeX-et Word‑ből*
 Készen állsz a következő kihívásra? Próbáld meg összekapcsolni ezt a segédprogramot egy PDF‑generátorral, vagy kötegeld feldolgozni egy egész mappát tudományos cikkekkel. Kísérletezhetsz különböző `OfficeMathExportMode` értékekkel (`MathML`, `Image`) is, hogy megtaláld a legjobban illeszkedő formátumot a pipeline‑odhoz.
 
 Ha hasznosnak találtad ezt a tutorialt, csillagozd meg a GitHub‑on, oszd meg a csapattagokkal, vagy hagyj egy megjegyzést alább a saját tippeiddel. Boldog kódolást, és legyenek az egyenleteid mindig első próbálkozásra fordíthatók!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

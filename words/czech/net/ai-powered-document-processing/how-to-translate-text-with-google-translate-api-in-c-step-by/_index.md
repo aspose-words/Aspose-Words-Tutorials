@@ -66,10 +66,6 @@ title: Jak přeložit text pomocí Google Translate API v C# – průvodce krok 
 url: /cs/net/ai-powered-document-processing/how-to-translate-text-with-google-translate-api-in-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přeložit text pomocí Google Translate API v C# – krok za krokem průvodce
 
 Pokud potřebujete **jak přeložit text** v .NET aplikaci, Google Cloud Translation API nabízí spolehlivé, jazykově nezávislé řešení. V tomto tutoriálu uvidíte **příklad Google Translate**, který překládá jednoduchý řetězec, rozšiřuje se na **překlad více jazyků** a dodržuje osvědčené postupy pro API klíče a zpracování chyb.
@@ -304,8 +300,3 @@ Nyní víte **jak přeložit text** v C# pomocí oficiálního Google Translate 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak uložit přeložený Word dokument v C# s Google AI](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

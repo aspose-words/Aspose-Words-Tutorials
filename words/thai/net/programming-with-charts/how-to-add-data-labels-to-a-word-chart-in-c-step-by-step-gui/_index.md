@@ -59,10 +59,6 @@ title: วิธีเพิ่มป้ายข้อมูลในแผน�
 url: /th/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มป้ายข้อมูลลงในแผนภูมิ Word ด้วย C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **how to add data labels** ให้กับแผนภูมิที่อยู่ในเอกสาร Word คำแนะนำนี้จะแสดงโค้ดที่คุณต้องรันอย่างแม่นยำ คุณจะได้เห็นวิธีแก้ไขคุณสมบัติของแผนภูมิ, จัดตำแหน่งป้ายข้อมูลของแผนภูมิให้อยู่ตรงกลาง, แสดงเปอร์เซ็นต์ในแผนภูมิ, และปรับแต่งป้ายข้อมูลของแผนภูมิสำหรับทุกสถานการณ์  
@@ -243,8 +239,3 @@ chart.Title.Font.Size = 14;
 - [ปรับแต่งป้ายข้อมูลของแผนภูมิ](/words/english/net/programming-with-charts/chart-data-label/)
 - [ตั้งค่าตัวเลือกเริ่มต้นสำหรับป้ายข้อมูลในแผนภูมิ](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [ปรับแต่งจุดข้อมูลเดียวในแผนภูมิ](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

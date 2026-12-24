@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum szövegiránya
 
 ## Bevezetés
@@ -114,14 +108,3 @@ Vegyes szövegirányokat tartalmazó dokumentumok esetén előfordulhat, hogy be
 ### Hol találok további információt az Aspose.Words for .NET-ről?
 
 További részletekért tekintse meg a [Aspose.Words .NET dokumentációhoz](https://reference.aspose.com/words/net/)További forrásokat is felfedezhet, például [Letöltési link](https://releases.aspose.com/words/net/), [Vétel](https://purchase.aspose.com/buy), [Ingyenes próbaverzió](https://releases.aspose.com/), [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/), és [Támogatás](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

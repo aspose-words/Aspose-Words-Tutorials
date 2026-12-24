@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şekil Ekle
 
 ## giriiş
@@ -127,14 +121,3 @@ Kullanın `RelativeHorizontalPosition` Ve `RelativeVerticalPosition` Şekilleri 
 
 ### Birden fazla şekli bir arada gruplayabilir miyim?
 Evet, Aspose.Words for .NET, şekilleri gruplandırmanıza olanak tanır `GroupShape` sınıf.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

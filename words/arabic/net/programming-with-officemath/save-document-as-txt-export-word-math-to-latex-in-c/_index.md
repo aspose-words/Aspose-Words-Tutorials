@@ -21,10 +21,6 @@ title: حفظ المستند كملف TXT – تصدير معادلات Word إ�
 url: /ar/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف TXT – تصدير معادلات Word إلى LaTeX في C#
 
 هل احتجت يوماً إلى **حفظ المستند كملف txt** مع الحفاظ على معادلاتك المتقنة؟ لست وحدك. ميزة Word المدمجة “Save as plain text” تتخلص من Office Math، لتتركك مع نص غير قابل للقراءة. ماذا لو كان بإمكانك الاحتفاظ بهذه المعادلات، ولكن بصيغة LaTeX نظيفة؟
@@ -221,8 +217,3 @@ namespace WordToLatexTxt
 أنت الآن تعرف كيف **save document as txt** مع الحفاظ على كل معادلة بصيغة LaTeX نظيفة. يتيح لك هذا النهج **convert Word to LaTeX** دون أدوات طرف ثالث، ويعمل على نطاق من ملف واحد إلى مجلدات كاملة. بعد ذلك، قد تستكشف **convert word equations to LaTeX** للمعالجة الدفعة، أو تغوص في **export word math latex** للأنابيب HTML أو Markdown.
 
 لا تتردد في التجربة—بدّل `OfficeMathExportMode` إلى MathML، عدّل معالجة فواصل الأسطر، أو دمج هذا المقتطف في سير عمل توليد مستندات أكبر. Happy coding, and may your equations always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

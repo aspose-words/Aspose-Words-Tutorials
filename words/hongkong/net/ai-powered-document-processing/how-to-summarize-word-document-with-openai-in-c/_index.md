@@ -32,10 +32,6 @@ title: 如何在 C# 中使用 OpenAI 摘要 Word 文件
 url: /zh-hant/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OpenAI 摘要 Word 文件
 
 如果你需要 **快速且精準地摘要 Word 文件**，本教學將示範如何在 C# 中結合 OpenAI 完成。我們會一步步說明如何載入大型文件、使用內建摘要器 **產生 OpenAI 摘要**，以及 **寫入摘要檔案** 到磁碟，讓整個流程全自動化。
@@ -233,15 +229,8 @@ class Program
 
 執行程式（例如 `dotnet run`）後，應會看到類似以下的訊息：
 
-
-
 ## 你接下來應該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，進一步深化你對相關 API 功能的掌握，並探索在實際專案中可採用的其他實作方式。
 
 - [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

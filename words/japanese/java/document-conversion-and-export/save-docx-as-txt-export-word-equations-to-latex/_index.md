@@ -22,10 +22,6 @@ title: docx を txt に保存 – Word の数式を LaTeX にエクスポート
 url: /ja/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt として保存 – Word の数式を LaTeX にエクスポート
 
 Word に手間暇かけて入力した数式を失わずに **docx を txt として保存** できるか、考えたことはありませんか？ あなただけではありません。多くの開発者が Word ファイルをプレーンテキストにダンプしつつ、数式を可読なまま保ちたいと考えており、通常のコピー＆ペーストでは記号が乱れてしまいます。  
@@ -205,8 +201,3 @@ mvn compile exec:java -Dexec.mainClass=TxtMathExport
 問題が発生したら、下にコメントを残すか、Aspose の公式ドキュメントを確認してください。意外に詳しく、実際のシナリオが多数掲載されています。
 
 コーディングを楽しんで、リッチな Word ファイルを軽量で LaTeX 対応のテキストに変換するシンプルさを体感してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

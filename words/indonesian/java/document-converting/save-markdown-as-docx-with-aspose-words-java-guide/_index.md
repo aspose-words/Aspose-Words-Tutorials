@@ -56,10 +56,6 @@ title: Simpan Markdown sebagai DOCX dengan Aspose.Words – Panduan Java
 url: /id/java/document-converting/save-markdown-as-docx-with-aspose-words-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Markdown sebagai DOCX dengan Aspose.Words – Panduan Java
 
 Pernah bertanya-tanya bagaimana cara **save markdown as docx** tanpa kehilangan gaya asli? Anda bukan satu-satunya. Banyak pengembang menemui kendala saat mencoba memindahkan konten Markdown ke dokumen Word—terutama ketika underline atau format halus lainnya menghilang.  
@@ -236,8 +232,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 
 - [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

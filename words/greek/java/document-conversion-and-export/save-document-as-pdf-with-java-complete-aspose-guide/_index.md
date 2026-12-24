@@ -24,10 +24,6 @@ title: Αποθήκευση εγγράφου ως PDF με Java – Πλήρης
 url: /el/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εγγράφου ως pdf με Java – Πλήρης Οδηγός Aspose
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε ένα έγγραφο ως pdf** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας προσφέρει ταχύτητα και πιστότητα; Δεν είστε μόνοι—οι προγραμματιστές ρωτούν συνεχώς *πώς να μετατρέψετε docx σε pdf* χωρίς να χάνεται η διάταξη.  
@@ -209,8 +205,3 @@ public class DocxToPdfConverter {
 Έχετε κάποιο δύσκολο σενάριο μετατροπής ή σφάλμα που δεν μπορείτε να εξαλείψετε; Αφήστε ένα σχόλιο και ας το αντιμετωπίσουμε μαζί. Καλή προγραμματιστική δουλειά και απολαύστε τα καινούργια PDFs σας!  
 
 ![save document as pdf workflow diagram](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

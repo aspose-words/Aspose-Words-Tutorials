@@ -56,10 +56,6 @@ title: Как создать документ Word на C# со столбчат
 url: /ru/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать Word документ C# с столбчатой диаграммой и отформатированными метками
 
 Если вам нужно **create Word document C#**, включающий диаграмму, это руководство покажет, как это сделать. Вы узнаете, как вставить столбчатую диаграмму, разместить её подписи данных и отобразить значения подписи — всё с помощью Aspose.Words for .NET.
@@ -208,8 +204,3 @@ label.Font.Color = System.Drawing.Color.DarkBlue;
 - [Вставить столбчатую диаграмму в Word с помощью Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Вставить простую столбчатую диаграмму в Word с помощью Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Вставить диаграмму областей в документ Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

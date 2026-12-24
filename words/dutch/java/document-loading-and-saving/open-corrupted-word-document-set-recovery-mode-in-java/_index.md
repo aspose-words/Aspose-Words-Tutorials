@@ -51,10 +51,6 @@ title: Open beschadigd Word‑document – Stel herstelmodus in Java
 url: /nl/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Open Beschadigd Word-document – Stel Herstelmodus in Java
 
 Heb je ooit geprobeerd een beschadigd Word-document te openen en zag je het programma vastlopen door een uitzondering? Je bent niet de enige—die kapotte .docx‑bestanden kunnen een echte hoofdpijn zijn. Het goede nieuws is dat Aspose.Words for Java je fijnmazige controle geeft zodat je **open corrupted word document** kunt openen zonder dat de app crasht, en zelfs kunt bepalen of je waarschuwingen, stille herstel of een harde afwijzing wilt.
@@ -183,8 +179,3 @@ Wat is het volgende? Probeer de herstelmodus te wisselen naar `RECOVER_WITHOUT_W
 - [Aspose.Words Java: Uitgebreide Gids voor Word Documentverwerking](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Hoe Word naar PDF Converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
 - [Hoe Twee Word-bestanden Vergelijken met Aspose.Words voor Java](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 创建单词散点图
 
 Aspose.Words for .NET 简化了 Word 文档的编程创建和操作。本示例演示了如何在 Word 文档中插入散点图。通过初始化文档，使用 `DocumentBuilder` 用于内容创建，并通过编程方式插入图表数据，您可以高效地将专业级散点图添加到文档中。Aspose.Words 凭借其直观的 API，简化了 .NET 开发人员的文档自动化流程，节省时间和精力。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 要运行此示例，请按照以下步骤操作：  
 
@@ -49,12 +37,3 @@ Aspose.Words for .NET 简化了 Word 文档的编程创建和操作。本示例�
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit pole autora
 
 ## Zavedení
@@ -151,14 +145,3 @@ Ano, Aspose.Words podporuje různé typy polí, včetně data, času, čísla st
 ### Kde mohu najít podporu, pokud narazím na problémy?
 
 Podporu najdete na fóru Aspose.Words. [zde](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

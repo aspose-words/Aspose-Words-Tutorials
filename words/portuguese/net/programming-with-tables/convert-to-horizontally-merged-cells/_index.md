@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter em células mescladas horizontalmente
 
 ## Introdução
@@ -89,14 +83,3 @@ Sim, o Aspose.Words para .NET permite que você aplique uma licença tanto de um
 
 ### Quais outros recursos o Aspose.Words para .NET oferece?  
 O Aspose.Words para .NET oferece uma ampla gama de recursos, incluindo geração, manipulação, conversão e renderização de documentos. Confira o [documentação](https://reference.aspose.com/words/net/) para mais detalhes.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

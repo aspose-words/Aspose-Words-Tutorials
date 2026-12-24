@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir pasta de fontes True Type
 
 ## Introdução
@@ -103,14 +97,3 @@ Sim, o Aspose.Words permite que você incorpore fontes no documento para garanti
 
 ### Em quais formatos posso salvar meu documento?
 O Aspose.Words suporta uma variedade de formatos, incluindo PDF, DOCX, HTML e muito mais.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

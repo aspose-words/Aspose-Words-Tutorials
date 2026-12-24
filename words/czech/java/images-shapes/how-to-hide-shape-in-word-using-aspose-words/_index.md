@@ -71,10 +71,6 @@ title: Jak skrýt tvar ve Wordu pomocí Aspose.Words
 url: /cs/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skrýt tvar ve Wordu pomocí Aspose.Words
 
 Pokud potřebujete **skrýt tvar ve Wordu** při programovém generování dokumentů, Aspose.Words to usnadňuje. V tomto průvodci uvidíte přesně, jak vytvořit Word dokument pomocí aspose, vložit obdélníkový tvar do Wordu a poté tento tvar skrýt, aby se neobjevil v rozvržení. Kompletní, spustitelný příklad je k dispozici, takže jej můžete zkopírovat a vložit do svého IDE a okamžitě vidět výsledek.
@@ -286,8 +282,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Word dokument programově, přidat a skrýt tvar v Javě pomocí Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Jak skrýt tvar ve Word dokumentu pomocí Javy](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Vytvořit prázdný .docx Word dokument a přidat skrytý obdélníkový tvar pomocí Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

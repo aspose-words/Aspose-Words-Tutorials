@@ -23,11 +23,6 @@ title: Cara Memulihkan Docx – Panduan Lengkap Membaca File Word yang Rusak
 url: /id/java/document-loading-and-saving/how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memulihkan docx – Panduan Lengkap Membaca File Word yang Rusak
 
 Pernah bertanya-tanya **bagaimana cara memulihkan docx** yang menolak dibuka? Hal ini terjadi pada siapa saja—mungkin terjadi pemadaman listrik saat menyimpan atau gangguan jaringan yang membuat dokumen Word Anda dalam keadaan rusak. Kabar baiknya, Anda tidak perlu membuang file tersebut; Anda dapat secara programatis membaca file Word yang rusak dan mengekstrak apa yang masih dapat diselamatkan.
@@ -183,8 +178,3 @@ Anda kini memiliki jawaban lengkap, ujung‑ke‑ujung untuk **bagaimana cara me
 Apa selanjutnya? Coba ganti `RecoveryMode.RECOVER_WITH_WARNINGS` dengan `RECOVER_SILENTLY` dalam pekerjaan batch berkecepatan tinggi, atau bereksperimen dengan mengekstrak hanya teks biasa menggunakan `doc.getText()`. Anda juga dapat mengeksplorasi mengonversi dokumen yang dipulihkan ke PDF atau HTML—keduanya hanya satu baris panggilan dengan Aspose.Words.
 
 Punya pertanyaan lebih lanjut tentang pemulihan dokumen Word, atau ingin melihat cara menangani file terenkripsi? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

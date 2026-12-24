@@ -64,10 +64,6 @@ title: Hur man sparar Word som Markdown med LaTeX‑ekvationer med Aspose.Words 
 url: /sv/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du sparar Word som Markdown med LaTeX‑ekvationer med Aspose.Words för Python
 
 Om du behöver **spara Word som Markdown** samtidigt som du bevarar komplexa ekvationer, visar den här guiden exakt hur. Genom att konfigurera `MarkdownSaveOptions` kan du också **exportera Word‑ekvationer till LaTeX**, vilket ger dig en ren, portabel Markdown‑fil som renderar matematik korrekt i alla LaTeX‑medvetna visare.
@@ -248,8 +244,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 - [Spara Word som Markdown – Komplett guide för att konvertera DOCX till Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [Spara Word som Markdown – Exportera matematik till LaTeX med Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [Spara docx som Markdown – Exportera Word‑matematik till LaTeX med Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dillerin Kelimelerini Birleştirme
 
 ## giriiş
@@ -83,14 +77,3 @@ Evet, Aspose.Words for .NET hem .NET Framework'ü hem de .NET Core'u destekler.
 
 ### Tek bir belgede birden fazla dili nasıl yönetebilirim?
 Örnekte gösterildiği gibi birden fazla tireleme sözlüğü kaydedebilirsiniz ve Aspose.Words bunları buna göre ele alacaktır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

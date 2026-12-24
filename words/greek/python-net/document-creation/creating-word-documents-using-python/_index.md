@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πλήρης οδηγός - Δημιουργία εγγράφων Word χρησιμοποιώντας Python
 
 ## Εισαγωγή
@@ -172,14 +166,3 @@ def add_table_to_document():
 ### 8. Είναι το Aspose.Words για Python κατάλληλο για τη δημιουργία σύνθετων εγγράφων με πολλαπλές ενότητες και κεφαλίδες;
 
 Ναι, το Aspose.Words για Python έχει σχεδιαστεί για να χειρίζεται σύνθετα έγγραφα με πολλαπλές ενότητες, κεφαλίδες, υποσέλιδα και ρυθμίσεις σελίδας. Μπορείτε να δημιουργήσετε και να τροποποιήσετε μέσω προγραμματισμού τη δομή του εγγράφου, όπως απαιτείται.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

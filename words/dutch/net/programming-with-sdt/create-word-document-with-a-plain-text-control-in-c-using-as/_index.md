@@ -51,10 +51,6 @@ title: Maak een Word-document met een platte‑tekstbesturingselement in C# met 
 url: /nl/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een Word‑document met een platte‑tekst‑besturingselement in C# met Aspose.Words
 
 Als je een **Word‑document maken** moet dat interactieve velden bevat, laat deze gids je zien hoe je een **platte‑tekst‑besturingselement invoegen** (een Structured Document Tag, of SDT) kunt doen met behulp van de Aspose.Words‑bibliotheek. Aan het einde van de tutorial heb je een volledig functioneel `.docx`‑bestand met een getitelde platte‑tekst‑content‑control klaar voor invoer door de gebruiker.
@@ -266,8 +262,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak een leeg Word‑document en voeg een platte‑tekst‑content‑control toe met Aspose.Words voor .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [Hoe een platte‑tekst‑content‑control in een Word‑document in te voegen met de Aspose.Words API voor .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [Hoe Content Control toevoegen en Word‑document maken met Aspose – Compleet](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

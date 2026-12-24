@@ -57,10 +57,6 @@ title: Ringkasan Dokumen AI dalam C# – Panduan Lengkap
 url: /id/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ringkasan dokumen AI dalam C# – panduan lengkap
 
 Jika Anda membutuhkan **ai document summarization** untuk file Word, tutorial ini menunjukkan cara melakukannya dalam C# dari awal hingga akhir. Anda akan belajar cara **memuat file docx**, mengonfigurasi opsi ringkasan, dan memanggil OpenAI atau Google untuk **summarize text openai**‑style atau **summarize docx google**‑style.
@@ -254,8 +250,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

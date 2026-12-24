@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formát vodorovné linky v dokumentu Word
 
 ## Zavedení
@@ -105,15 +99,3 @@ Ano, Aspose.Words je široce používán v podnikových prostředích pro své r
 
 ### Kde mohu získat podporu pro Aspose.Words pro .NET?
 Pro podporu a zapojení komunity navštivte [Fórum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

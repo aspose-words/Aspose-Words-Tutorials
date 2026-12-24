@@ -73,10 +73,6 @@ url: /ko/java/content-management/aspose-words-java-manage-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java를 사용한 책갈피 추가: 삽입, 업데이트 및 제거
 
 ## 소개
@@ -324,11 +320,3 @@ A: Aspose.Words for Java는 Java 8부터 Java 17까지, 모든 LTS 릴리스
 - [Aspose Words를 사용한 Word 문서에 콘텐츠 컨트롤 추가](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Word Java 하이퍼링크 추출 – Aspose.Words와 함께하는 하이퍼링크 관리 마스터](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드 생성 및 콘텐츠 추가 방법](/words/java/document-manipulation/adding-content-using-documentbuilder/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

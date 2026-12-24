@@ -59,23 +59,11 @@ og_description: Rychle označte řadu grafu ve Wordu pomocí Aspose.Words a okam
 og_image_alt: Snímek obrazovky zobrazující Word dokument s histogramovým grafem, který obsahuje pojmenovanou datovou řadu vytvořenou pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte pojmenovanou datovou řadu do histogramového grafu ve Wordu pomocí Aspose.Words pro .NET
 Tento tutoriál demonstruje, jak vytvořit Word dokument pomocí Aspose.Words pro .NET, vložit histogramový graf a přidat pojmenovanou datovou řadu pomocí přetížení ChartSeriesCollection.Add, které přijímá název a hodnoty. Pojmenováním řady můžete jasně identifikovat každou datovou sadu v grafu, což usnadňuje čtení a interpretaci vizuálního výstupu.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -115,12 +103,3 @@ A: Přetížení očekává `double[]`; pokud máte `int[]` nebo jiné číseln�
 
 **Q: Zobrazí se název řady, který zadám, v grafu automaticky?**  
 A: Řetězec předaný jako první argument (např. "Demo Series") se použije jako název řady a ve výchozím nastavení se zobrazí v legendě grafu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

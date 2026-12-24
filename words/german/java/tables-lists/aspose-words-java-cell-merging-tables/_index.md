@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen des vertikalen und horizontalen Zusammenführens von Zellen in Tabellen mit Aspose.Words Java
 
 ## Einführung
@@ -197,13 +190,3 @@ A2: Aspose.Words verarbeitet die Formatierung konsistent über alle Formate hinw
 
 **F3: Gibt es Einschränkungen beim Zusammenführen von Zellen mit Bildern oder komplexen Inhalten?**
 A3: Einfacher Text funktioniert reibungslos, aber stellen Sie sicher, dass alle komplexen Elemente während des Zusammenführungsprozesses ihr Format beibehalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

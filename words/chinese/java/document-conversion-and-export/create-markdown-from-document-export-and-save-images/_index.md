@@ -70,10 +70,6 @@ title: 如何将 docx 转换为 markdown 并将图像导出到 subfolder
 url: /zh/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 docx 转换为 markdown 并将图像存放在子文件夹中
 
 如果您需要 **convert docx to markdown** 并且希望保持每个嵌入的图片整齐有序，您来对地方了。许多开发者以编程方式生成报告、手册或博客草稿，结果导致输出目录中散落着混乱的图像文件。本教程展示了使用 Aspose.Words for .NET 的干净、基于回调的方式，将文档导出为 markdown，将每张图片存储在专用的 *md‑resources* 文件夹中，并保存最终可发布的 markdown 文件。
@@ -301,8 +297,3 @@ class Program
 - [从文档导出创建 Markdown 并保存图像](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [掌握 Aspose.Words 的 Markdown 转换：表格与图像指南](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [逐步将 Docx 转换为 Pdf 并导出内联形状](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Créer un document Word vierge et ajouter une ombre à une forme – Guid
 url: /fr/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge et ajouter une ombre à une forme – Guide complet Python
 
 Vous avez déjà eu besoin de **créer un document word vierge** à partir de zéro puis de faire ressortir une forme avec une ombre subtile ? Vous n'êtes pas le seul. Que vous construisiez un moteur de templating ou que vous prototypiez simplement un rapport, maîtriser l'ajout d'ombre à une forme peut donner à vos fichiers Word une finition professionnelle.
@@ -267,8 +263,3 @@ Chacune de ces sections s’appuie sur les concepts de base présentés ici, alo
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

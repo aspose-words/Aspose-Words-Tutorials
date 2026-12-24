@@ -68,10 +68,6 @@ title: Criar gráfico de pizza com tamanho personalizado, rótulos de dados e ro
 url: /pt/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar gráfico de pizza com tamanho personalizado, rótulos de dados e rotação em Java
 
 Se você precisa **create pie chart** em Java, este guia o conduz por todo o processo. Você aprenderá como **set chart size**, habilitar **show percentages pie chart**, adicionar **data labels pie chart** e **rotate pie chart slice** para que a primeira fatia comece em um ângulo de 45 graus.
@@ -249,8 +245,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [como inserir gráfico de pizza no Word – adicionar rótulo de dados percentual](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Como explodir fatia de pizza em Java – tutorial de gráfico Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Inserir gráfico de pizza em Java – Explodir, Rotacionar e Destacar Fatias](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

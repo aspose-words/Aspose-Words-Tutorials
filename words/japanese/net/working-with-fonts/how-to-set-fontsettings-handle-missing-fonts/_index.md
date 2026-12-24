@@ -25,10 +25,6 @@ title: フォント設定の方法 – 欠落したフォントへの対処
 url: /ja/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォント設定の設定方法 – 欠落フォントの処理
 
 **フォント設定の設定方法** に関して、Aspose.Words を使用中にインストールされていないフォントを参照するドキュメントに突然遭遇したことはありませんか？ これは、最小限のフォントしか持たないサーバーでクライアント提供のファイルを処理する際によくある問題です。良いニュースは、これらのギャップを検出し、アプリがクラッシュしたり醜い PDF が生成されたりすることなく **欠落フォントを処理** できることです。
@@ -202,8 +198,3 @@ Document processed and saved successfully.
 ## 次に学ぶべきことは？
 
 - [Aspose.Words でフォントを検出する方法 – 警告と設定の処理](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

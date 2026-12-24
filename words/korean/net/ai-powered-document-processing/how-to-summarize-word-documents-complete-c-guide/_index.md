@@ -21,10 +21,6 @@ title: Word 문서를 요약하는 방법 – 완전한 C# 가이드
 url: /ko/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 요약 방법 – 완전 C# 가이드
 
 노트 앱에 단락을 복사·붙여넣기 하지 않고 **워드 파일을 요약하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—법률 검토, 연구 요약, 혹은 빠른 상태 보고서—에서 큰 `.docx` 파일의 간결한 개요를 얻는 것이 일상적인 고통 포인트입니다.  
@@ -207,8 +203,3 @@ class Program
 --- 
 
 *더 알아보고 싶으신가요? “**generate PDF with Aspose.Words**”와 “**integrate Azure OpenAI with C#**” 튜토리얼을 확인해 보세요. 문서 자동화에 대한 심층 탐구를 제공합니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

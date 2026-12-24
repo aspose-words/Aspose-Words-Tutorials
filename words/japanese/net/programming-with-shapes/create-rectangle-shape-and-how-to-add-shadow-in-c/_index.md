@@ -20,10 +20,6 @@ title: C#で長方形シェイプを作成し、影を追加する方法
 url: /ja/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で矩形シェイプを作成し、影を追加する方法
 
 Word 文書で **矩形シェイプを作成** したいと思ったことはありませんか？しかし、さりげないドロップシャドウの付け方が分からない…という方は多いです。多くのレポートやブランディングのシーンでは、柔らかく半透明の影が付いたシンプルな矩形だけで、レイアウトが洗練された印象になります。
@@ -158,8 +154,3 @@ rect.Left = 72; // 1 inch from the left margin
 ブラー半径、色、透明度を自由に調整し、デザインに最適な影になるまで試してみてください。API は寛容で、コンソールアプリを再実行すれば変更がすぐに反映されます。
 
 コーディングを楽しんでください。そして、あなたのドキュメントが常に奥行きを持つように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combinar filas
 
 ## Introducción
@@ -121,14 +115,3 @@ Sí, puedes combinar varias tablas repitiendo los pasos para cada tabla adiciona
 ### ¿Dónde puedo obtener ayuda si tengo problemas?
 
 El [Foro de soporte de Aspose.Words](https://forum.aspose.com/c/words/8) Es un gran lugar para obtener ayuda y encontrar soluciones a problemas comunes.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

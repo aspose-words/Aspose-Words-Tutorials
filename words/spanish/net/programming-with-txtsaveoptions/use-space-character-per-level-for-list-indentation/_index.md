@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilice el carácter de espacio por nivel para la sangría de la lista
 
 ## Introducción
@@ -113,14 +107,3 @@ Sí, puede modificar el formato de la lista y la configuración de sangría en c
 
 ### ¿Qué otros formatos de documentos admiten configuraciones de sangría de listas?
 Además de los archivos de texto, las configuraciones de sangría de listas se pueden aplicar a otros formatos como DOCX, PDF y HTML cuando se utiliza Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

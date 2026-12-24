@@ -51,10 +51,6 @@ title: DOCX'i TXT'ye Dönüştür – LaTeX Denklemleri için Tam C# Rehberi
 url: /tr/net/basic-conversions/convert-docx-to-txt-complete-c-guide-for-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'yi TXT'ye Dönüştür – LaTeX Denklemleri için Tam C# Rehberi
 
 DOCX'yi **TXT'ye dönüştürmek** gerektiğinde ama o şık denklemleri kaybetmekten endişe duyduğunuz oldu mu? Yalnız değilsiniz. Birçok iş raporu ya da akademik makalede denklemler belgenin kalbidir ve düz metin çıktısı genellikle sonraki işlemler için gereklidir.  
@@ -220,8 +216,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [DOCX'yi TXT olarak kaydet – Word Matematiğini C# ile LaTeX'e Dışa Aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Belgeyi TXT Olarak Kaydet – DOCX'yi Düz Metne Dönüştürmek için Tam C# Rehberi](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

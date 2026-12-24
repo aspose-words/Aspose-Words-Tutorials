@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中建立 Vba 項目
-
 
 ## 介紹
 
@@ -146,14 +139,3 @@ VBA 模組可以是不同類型，例如流程模組（用於函數和子程式�
 
 ### 我可以在哪裡購買 Aspose.Words for .NET？  
 您可以從 [購買頁面](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中插入散点图
 
 ## 介绍
@@ -94,14 +88,3 @@ Aspose.Words 支持各种版本的 Microsoft Word，确保跨平台兼容性。
 
 ### 我可以在哪里获得有关 Aspose.Words 的进一步帮助或支持？
 如需进一步帮助，请访问 [Aspose.Words 支持论坛](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

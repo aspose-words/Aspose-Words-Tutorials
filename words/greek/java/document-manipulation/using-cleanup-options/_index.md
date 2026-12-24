@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση επιλογών καθαρισμού στο Aspose.Words για Java
-
 
 ## Εισαγωγή στη χρήση των επιλογών καθαρισμού στο Aspose.Words για Java
 
@@ -183,14 +176,3 @@ doc.save("WorkingWithCleanupOptions.RemoveEmptyTableRows.docx");
 ### Μπορώ να προσαρμόσω τις επιλογές καθαρισμού στο Aspose.Words για Java;
 
 Ναι, μπορείτε να προσαρμόσετε τις επιλογές καθαρισμού ανάλογα με τις συγκεκριμένες ανάγκες σας. Μπορείτε να επιλέξετε ποιες επιλογές καθαρισμού θα εφαρμόσετε και να τις διαμορφώσετε σύμφωνα με τις απαιτήσεις καθαρισμού του εγγράφου σας, διασφαλίζοντας ότι το τελικό σας έγγραφο πληροί τα επιθυμητά πρότυπα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

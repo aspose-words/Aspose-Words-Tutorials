@@ -35,10 +35,6 @@ title: Cách tạo tài liệu Word trong Java bằng Aspose.Words
 url: /vi/java/document-manipulation/how-to-create-a-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word trong Java với Aspose.Words
 
 Nếu bạn cần **tạo một tài liệu Word trong Java**, hướng dẫn này sẽ trình bày quy trình đầy đủ từ đầu đến cuối. Bạn sẽ học cách chèn một control dạng plain‑text, thêm một placeholder, viết văn bản xung quanh, và cuối cùng **lưu tài liệu vào tệp**.
@@ -245,8 +241,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Tối ưu chuyển đổi tài liệu sang văn bản với Aspose.Words Java: Nắm vững hiệu suất và hiệu quả](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
 - [Chèn trường nhập liệu văn bản trong tài liệu Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

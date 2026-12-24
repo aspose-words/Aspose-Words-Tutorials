@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書の目次スタイルを変更する
 
 ## 導入
@@ -89,14 +83,3 @@ Aspose.Words for .NETは有料のライブラリですが、 [無料トライア
 
 ### Aspose.Words for .NET に関する詳細なドキュメントはどこで入手できますか?
 より詳細なドキュメントは以下をご覧ください [ここ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

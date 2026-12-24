@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování slov se sekcí
 
 Zpracování textu se sekcemi nabízí cenný zdroj pro vývojáře, kteří chtějí zvládnout zpracování textu se sekcemi v dokumentech Word. Tyto tutoriály poskytují podrobné pokyny, ukázkový kód a podrobná vysvětlení, která vám pomohou porozumět a efektivně používat funkce související se sekcemi v Aspose.Words.
@@ -36,14 +30,3 @@ Díky těmto návodům budete moci snadno spravovat sekce ve svých dokumentech 
 | [Smazat obsah sekce](./delete-section-content/) | Naučte se, jak odstranit obsah sekcí v dokumentech Word pomocí Aspose.Words pro .NET. Tento podrobný návod zajišťuje efektivní správu dokumentů. |
 | [Upravit nastavení stránky ve Wordu ve všech sekcích](./modify-page-setup-in-all-sections/) V tomto tutoriálu se naučíte, jak upravit nastavení stránky ve všech částech dokumentu Word pomocí Aspose.Words pro .NET. |
 | [Přístup k sekcím podle indexu](./sections-access-by-index/) | Naučte se, jak přistupovat k sekcím v dokumentech Word a jak s nimi manipulovat pomocí Aspose.Words pro .NET. Tento podrobný návod zajišťuje efektivní správu dokumentů. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

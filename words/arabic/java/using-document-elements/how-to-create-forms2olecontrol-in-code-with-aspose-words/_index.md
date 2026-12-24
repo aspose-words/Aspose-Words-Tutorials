@@ -62,10 +62,6 @@ title: كيفية إنشاء forms2olecontrol في الكود باستخدام A
 url: /ar/java/using-document-elements/how-to-create-forms2olecontrol-in-code-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء forms2olecontrol برمجيًا باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **إنشاء forms2olecontrol برمجيًا**، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Words .NET API. سواءً كنت تقوم بأتمتة قالب يتطلب زر أمر ActiveX أو ترغب ببساطة في إثراء مستند Word برمجيًا، تغطي الخطوات أدناه كل شيء بدءًا من إدراج التحكم وحتى تكوين مظهره.
@@ -285,8 +281,3 @@ namespace Forms2OleControlDemo
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

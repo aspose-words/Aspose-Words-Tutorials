@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit tabulku přímo
 
 ## Zavedení
@@ -155,14 +149,3 @@ Dokumentace je k dispozici [zde](https://reference.aspose.com/words/net/).
 
 ### Co když potřebuji pomoc s používáním Aspose.Words pro .NET?
 Pro podporu můžete navštívit [Fórum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

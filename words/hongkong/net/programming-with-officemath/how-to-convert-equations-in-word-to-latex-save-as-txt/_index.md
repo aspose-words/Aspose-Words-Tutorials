@@ -21,10 +21,6 @@ title: 如何將 Word 中的方程式轉換為 LaTeX – 儲存為 TXT
 url: /zh-hant/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Word 中的方程式轉換為 LaTeX – 儲存為 TXT
 
 將 Word 文件中的方程式轉換為 LaTeX 標記是處理科學論文、電子學習內容或任何連接 Microsoft Office 與 LaTeX 工作流程的開發人員常見需求。是否曾經在複製複雜的 Office Math 區塊時，結果卻出現亂碼？你並不孤單。
@@ -198,8 +194,3 @@ A: 雖非即時支援，但你可以在儲存後將 `.txt` 重新命名為 `.tex
 接下來，你可能想探索 **如何匯出數學** 為其他格式（HTML、Markdown），或自動化 **將 docx 儲存為 txt** 以處理大量科學論文。相同的模式——載入、設定、儲存——適用於所有情境，歡迎自行嘗試。
 
 還有其他想了解的情境嗎？在下方留言或於 GitHub 上私訊我。祝轉換順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

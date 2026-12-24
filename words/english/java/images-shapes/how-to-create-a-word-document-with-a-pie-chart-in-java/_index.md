@@ -50,10 +50,6 @@ title: How to create a Word document with a pie chart in Java
 url: /java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create a Word document with a pie chart in Java
 
 If you need to **create a Word document** that visualizes data, this guide shows you how to do it with Aspose.Words for Java. You’ll learn to insert a pie chart, explode a slice, rotate the chart, and finally **generate a Word file** that you can open in Microsoft Word.
@@ -213,17 +209,10 @@ You now know how to **create a Word document**, **insert pie chart**, **rotate p
 
 Next, explore related topics such as **how to create pie chart** data from a database, adding data labels, or exporting the chart as an image. Experiment with different chart types (bar, line, doughnut) to broaden your Word‑automation toolkit.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

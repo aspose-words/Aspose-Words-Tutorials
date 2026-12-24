@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokaż Ukryj zakładki w dokumencie programu Word
 
 ## Wstęp
@@ -158,9 +154,3 @@ Jeśli zakładka nie istnieje, metoda zgłosi błąd. Zanim spróbujesz ją poka
 
 ### Jak mogę uzyskać pomoc, jeśli napotkam problemy?
  Możesz uzyskać wsparcie od społeczności Aspose[Tutaj](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

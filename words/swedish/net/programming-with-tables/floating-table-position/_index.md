@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flytande tabellposition
 
 ## Introduktion
@@ -120,14 +114,3 @@ Ja, Aspose.Words stöder relativ positionering för både horisontella och verti
 ### Stöder Aspose.Words flytande tabeller i olika avsnitt i ett dokument?
 
 Ja, du kan placera flytande tabeller i olika avsnitt genom att öppna det specifika avsnittet och dess tabeller i ditt dokument.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

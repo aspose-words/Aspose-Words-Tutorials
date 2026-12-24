@@ -37,10 +37,6 @@ title: Hogyan készítsünk üres Word-dokumentumot és csoportosítsuk az alakz
 url: /hu/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre üres Word dokumentumot és csoportosítsunk alakzatokat C#‑ban
 
 Ha programozott módon **üres Word dokumentumot** kell létrehoznod, ez az útmutató pontosan megmutatja, hogyan teheted. Megtanulod, hogyan **adj hozzá téglalap alakzatot**, **illessz be képalakzatot**, és **csoportosíts több alakzatot**, hogy egyetlen objektumként viselkedjenek, amikor később **képet adsz hozzá a Wordhöz**.
@@ -230,8 +226,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek az ebbe
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

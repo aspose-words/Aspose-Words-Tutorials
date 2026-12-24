@@ -59,10 +59,6 @@ title: Jak přidat koláčový graf do dokumentu Word pomocí Javy
 url: /cs/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání koláčového grafu do dokumentu Word – kompletní průvodce v Javě
 
 Pokud potřebujete **přidat koláčový graf do dokumentu Word** programově, tento tutoriál vám ukáže přesně, jak na to s Aspose.Words pro Java. Uvidíte celý postup: načtení DOCX, vytvoření koláčového grafu, „explodování“ první výseče a převod grafu na prstencový nastavením velikosti díry.
@@ -319,8 +315,3 @@ Následující tutoriály se věnují úzce souvisejícím tématům, která sta
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

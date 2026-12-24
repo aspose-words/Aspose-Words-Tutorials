@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn trường hợp nhập bằng DOM
 
 ## Giới thiệu
@@ -129,14 +123,3 @@ Aspose.Words hỗ trợ nhiều phiên bản .NET, bao gồm .NET Framework, .NE
 
 ###  Tôi có thể tìm tài liệu API cho Aspose.Words ở đâu?
 Tài liệu API có sẵn [đây](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

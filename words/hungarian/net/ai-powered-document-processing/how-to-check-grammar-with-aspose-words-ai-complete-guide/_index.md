@@ -56,10 +56,6 @@ title: Hogyan ellenőrizheted a nyelvtant az Aspose.Words AI-val – Teljes útm
 url: /hu/net/ai-powered-document-processing/how-to-check-grammar-with-aspose-words-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetjük a nyelvtant az Aspose.Words AI‑val – Teljes útmutató
 
 A nyelvtan ellenőrzése egy Word‑dokumentumban az Aspose.Words AI segítségével egyszerűbb, mint gondolnád. Ha valaha is azon tűnődtél, hogy egy ön‑hostolt nyelvi modell képes‑e valós‑időben nyelvtani validálásra, jó helyen vagy. Ebben az útmutatóban végigvezetünk a .docx fájl betöltésén, egy helyi LLM végpont konfigurálásán, és végül a beépített `GrammarChecker` futtatásán. A végére pontosan tudni fogod, **hogyan használjuk a GrammarChecker‑t** egy produkciós szintű C# alkalmazásban – felhő‑kulcsok nélkül.
@@ -248,15 +244,9 @@ Mi a következő lépés? Próbáld ki egy nagyobb modellre cserélni a végpont
 
 Boldog kódolást, és legyenek a dokumentumaid örökké hibamentesek!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to Integrate AI with Aspose.Words for Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

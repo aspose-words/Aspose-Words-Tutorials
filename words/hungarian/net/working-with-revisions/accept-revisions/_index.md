@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Módosítások elfogadása
 
 ## Bevezetés
@@ -155,14 +149,3 @@ Igen, elutasíthat bizonyos módosításokat, ha azokhoz navigál, és a `Reject
 ### Hol tudom letölteni az Aspose.Words .NET-hez készült verzióját?
 
 Az Aspose.Words .NET-hez készült verzióját letöltheti innen: [letöltési link](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

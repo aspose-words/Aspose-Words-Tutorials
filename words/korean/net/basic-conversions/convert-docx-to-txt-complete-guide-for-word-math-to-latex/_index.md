@@ -22,10 +22,6 @@ title: docx를 txt로 변환 – Word 수식을 LaTeX로 변환하는 완전 가
 url: /ko/net/basic-conversions/convert-docx-to-txt-complete-guide-for-word-math-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 변환 – 전체 C# 튜토리얼
 
 **docx를 txt로 변환**해야 하는데 수식이 읽기 어려운 경우가 있나요? 혼자가 아닙니다. 많은 개발자들이 Office Math 객체가 포함된 Word 문서에서 순수 텍스트를 추출하려다 막히곤 합니다. 좋은 소식은 몇 줄의 C# 코드와 적절한 저장 옵션만 있으면 *Word에서 순수 텍스트*를 얻을 수 있을 뿐 아니라 수식을 LaTeX 형태로 내보낼 수 있다는 것입니다.  
@@ -191,8 +187,3 @@ class DocxToTxtConverter
 ### TL;DR
 
 이제 C#에서 **docx를 txt로 변환**하는 정확한 방법을 알게 되었으며, 핵심 단계인 **워드 수식 변환**을 LaTeX로 내보내는 방법도 익혔습니다. 솔루션은 자체 포함형이며 최신 Aspose.Words 라이브러리와 함께 동작하고, 인코딩 및 테이블 레이아웃 같은 일반적인 엣지 케이스도 처리합니다. 자유롭게 실험해 보세요—내보내기 모드를 바꾸거나 인코딩을 조정하거나 코드를 더 큰 자동화 파이프라인에 연결해도 좋습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

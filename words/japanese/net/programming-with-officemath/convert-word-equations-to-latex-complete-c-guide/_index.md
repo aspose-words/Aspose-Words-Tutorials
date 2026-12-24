@@ -44,10 +44,6 @@ title: Wordの数式をLaTeXに変換 – 完全なC#ガイド
 url: /ja/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word の数式を LaTeX に変換 – 完全 C# ガイド
 
 Word の数式を **LaTeX に変換** したいけど、どの API 呼び出しを使えばいいのか分からない、という経験はありませんか？ あなたは一人ではありません。多くの開発者が *.docx* ファイルから OfficeMath オブジェクトを取り出し、きれいな LaTeX マークアップに変換しようとして壁にぶつかります。
@@ -174,8 +170,3 @@ using (MemoryStream ms = new MemoryStream())
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するテーマを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
 - [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

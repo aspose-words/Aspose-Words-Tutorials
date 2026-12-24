@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση κρυπτογραφημένου σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -78,15 +72,3 @@ doc.Save(dataDir + "WorkingWithLoadOptions.LoadAndSaveEncryptedOdt.odt", new Odt
 
 ### Υπάρχει όριο στο μέγεθος του εγγράφου που μπορεί να κρυπτογραφηθεί;
 Όχι, το Aspose.Words μπορεί να χειριστεί έγγραφα οποιουδήποτε μεγέθους, με την επιφύλαξη των περιορισμών της μνήμης του συστήματός σας.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

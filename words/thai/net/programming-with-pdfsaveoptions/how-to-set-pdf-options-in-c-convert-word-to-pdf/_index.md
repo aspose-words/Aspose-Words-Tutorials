@@ -22,10 +22,6 @@ title: วิธีตั้งค่าตัวเลือก PDF ใน C# �
 url: /th/net/programming-with-pdfsaveoptions/how-to-set-pdf-options-in-c-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า PDF Options ใน C# – แปลง Word เป็น PDF
 
 เคยสงสัย **วิธีตั้งค่า PDF** ใน C# เพื่อให้ไฟล์ Word กลายเป็น PDF ที่เป็นไปตามมาตรฐานและเข้าถึงได้หรือไม่? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันองค์กรหลาย ๆ ตัวคุณต้อง **แปลง Word เป็น PDF** แบบเรียลไทม์ และผลลัพธ์มักต้องผ่านการตรวจสอบการเข้าถึง (PDF/UA‑2)  
@@ -271,8 +267,3 @@ A: ได้—`Document` ตรวจจับรูปแบบอัตโน
 เราได้ครอบคลุม **วิธีตั้งค่า PDF** ใน C# เพื่อ **แปลง Word เป็น PDF**, **ส่งออก docx เป็น PDF**, และ **บันทึก word as pdf** พร้อมทำให้ไฟล์เป็น **generate accessible PDF** ประเด็นสำคัญคือคุณสมบัติ `PdfSaveOptions.Compliance`—หากไม่ตั้งค่า การสอดคล้องกับมาตรฐานการเข้าถึงจะเป็นเพียงความฝัน  
 
 ตอนนี้คุณสามารถนำสคริปต์นี้ไปผสานในเว็บเซอร์วิส, งานแบ็กกราวด์, หรือเครื่องมือเดสก์ท็อป อยากทำต่อ? ลองเพิ่มเลเยอร์ OCR, ลายเซ็นดิจิทัล, หรือการรวมหลาย PDF—แต่ละหัวข้อเหล่านี้ต่อยอดจากพื้นฐานที่เราตั้งไว้วันนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

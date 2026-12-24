@@ -36,10 +36,6 @@ title: Настройка MarkdownSaveOptions для LaTeX в Python — рук
 url: /ru/python/document-options-and-settings/configure-markdownsaveoptions-for-latex-in-python-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка MarkdownSaveOptions для LaTeX в Python – руководство Aspose.Words
 
 Если вам нужно **настроить MarkdownSaveOptions для LaTeX** при конвертации документа Word, этот учебник предоставит вам полное готовое решение. Вы узнаете, как экспортировать уравнения Word в LaTeX, сохранять содержимое как файлы Markdown, так и обычного текста, и как обрабатывать наиболее распространённые граничные случаи.
@@ -216,8 +212,3 @@ print("Conversion completed: Markdown and TXT files contain LaTeX equations.")
 Теперь вы знаете, как **настроить MarkdownSaveOptions для LaTeX** и **экспортировать уравнения Word в LaTeX** с помощью Aspose.Words for Python. В учебнике рассмотрены загрузка документа, установка режима экспорта LaTeX для вывода в Markdown и обычный текст, а также типичные подводные камни. Применяйте эти приёмы для автоматизации вашего конвейера документации, генерации контента, готового к LaTeX, или интеграции с любой системой, потребляющей файлы Markdown или TXT.
 
 Счастливого кодинга, и не стесняйтесь экспериментировать с дополнительными параметрами сохранения — например, обработкой изображений или пользовательскими стилями заголовков — чтобы точно адаптировать вывод под нужды вашего проекта.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

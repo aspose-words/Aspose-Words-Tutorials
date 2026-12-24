@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применить лицензию из файла
 
 ## Введение
@@ -106,14 +100,3 @@ else
 
 ### Зависит ли файл лицензии от машины?  
 Нет, файл лицензии не привязан к конкретной машине. Вы можете использовать его на любой машине, если это соответствует условиям лицензионного соглашения.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

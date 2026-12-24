@@ -25,10 +25,6 @@ title: Aplicar Efeito de Sombra a uma Forma em C# – Guia Passo a Passo
 url: /pt/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar Efeito de Sombra a uma Forma em C# – Guia Passo a Passo
 
 Se você precisa **aplicar efeito de sombra a uma forma em C#**, está no lugar certo. Já se perguntou como *adicionar sombra a objetos de forma* sem vasculhar documentação interminável? Este tutorial oferece uma solução pronta‑para‑executar, explica por que cada linha é importante e mostra como ajustar transparência e cor para que a sombra fique exatamente como você imagina.
@@ -243,8 +239,3 @@ Ao abrir o documento salvo, a primeira forma deve exibir uma **sombra vermelha, 
 ## Conclusão
 
 Você acabou de aprender como **aplicar efeito de sombra** a uma forma em C# usando Aspose.Words, e agora sabe como **adicionar sombra a forma**, **alterar a transparência da sombra** e **como mudar a cor da sombra**. O exemplo completo demonstra um fluxo de trabalho prático, explicando o raciocínio por trás de cada
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

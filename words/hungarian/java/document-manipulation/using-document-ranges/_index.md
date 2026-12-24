@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumtartományok használata az Aspose.Words Java-ban
-
 
 ## Bevezetés a dokumentumtartományok használatába az Aspose.Words Java-ban
 
@@ -82,14 +75,3 @@ Abszolút! A dokumentumtartományok hasznosak szöveg kinyerésére a dokumentum
 ### Hol találom az Aspose.Words Java könyvtárat?
 
 Az Aspose.Words for Java könyvtárat letöltheted az Aspose weboldaláról. [itt](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

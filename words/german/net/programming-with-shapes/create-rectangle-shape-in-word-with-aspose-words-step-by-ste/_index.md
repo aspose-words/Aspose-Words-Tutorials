@@ -24,10 +24,6 @@ title: Rechteckform in Word mit Aspose.Words erstellen – Schritt‑für‑Schr
 url: /de/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform in Word mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **eine Rechteckform** in einer Word‑Datei erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – Entwickler fragen oft: „Wie füge ich einer Form einen Schatten hinzu und halte das Dokument trotzdem editierbar?“ In diesem Tutorial beantworten wir das und zeigen Ihnen außerdem **wie man einen Schatten hinzufügt**, **die Formgröße festlegt** und **das Word‑Dokument speichert**, alles in einem reibungslosen Ablauf.
@@ -189,8 +185,3 @@ Sie wissen jetzt, wie man mit Aspose.Words **eine Rechteckform** in einer Word�
 Bereit für die nächste Herausforderung? Versuchen Sie, das Rechteck durch eine Form mit abgerundeten Ecken zu ersetzen, experimentieren Sie mit verschiedenen Schattenfarben oder betten Sie die Form in eine Tabellenzelle ein. Jede Anpassung festigt die gleichen Kernkonzepte, die wir hier behandelt haben.
 
 Wenn Ihnen diese Anleitung geholfen hat, teilen Sie sie, hinterlassen Sie einen Kommentar mit Ihren eigenen Variationen oder entdecken Sie unsere anderen Tutorials zur Word‑Automatisierung, wie das Einfügen von Bildern oder das Erzeugen von Tabellen mit Aspose.Words. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

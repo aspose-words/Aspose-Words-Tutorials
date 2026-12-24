@@ -37,10 +37,6 @@ title: Hogyan készítsünk Word dokumentumot Java-ban az Aspose.Words segítsé
 url: /hu/java/document-manipulation/how-to-create-a-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Word dokumentumot Java-ban az Aspose.Words segítségével
 
 Ha **Word dokumentumot kell létrehoznod Java-ban**, ez a bemutató a teljes folyamatot mutatja be az elejétől a végéig. Megtanulod, hogyan szúrj be egy egyszerű szöveges vezérlőt, adj hozzá egy helyőrzőt, írj környező szöveget, és végül **mentsd el a dokumentumot fájlba**.
@@ -240,17 +236,10 @@ Ezeknek az építőelemeknek a elsajátításával gyakorlatilag bármilyen Word
 
 ---
 
-
 ## Mit tanulj meg legközelebb?
-
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékeffektussal](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Dokumentum szöveggé konvertálás optimalizálása Aspose.Words Java-val: Hatékonyság és teljesítmény mestersége](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
 - [Szöveges bemeneti űrlapmező beszúrása Word dokumentumba](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

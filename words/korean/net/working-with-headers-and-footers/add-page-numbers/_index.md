@@ -50,23 +50,11 @@ og_description: Aspose.Words for .NET을 사용하여 Word 푸터에 실시간 �
 og_image_alt: Aspose.Words for .NET을 사용하여 Word 문서 푸터에 자동 페이지 번호를 추가하는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서 푸터에 페이지 번호 추가
 이 튜토리얼은 Aspose.Words Document와 DocumentBuilder를 사용하여 Word 문서의 기본 푸터에 자동으로 업데이트되는 페이지 번호를 삽입하는 방법을 보여줍니다. 페이지 번호를 프로그래밍 방식으로 추가하면 수동 편집 없이 전체 파일에 일관된 페이지 매김을 보장할 수 있습니다. 예제 코드는 .NET 환경에서 바로 실행할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -105,12 +93,3 @@ A: `InsertField`는 필드 코드를 받고 선택적인 필드 결과를 받습
 
 **Q: 같은 "Page X of Y" 필드를 푸터가 아니라 헤더에 배치할 수 있나요?**  
 A: 예—필드를 삽입하기 전에 `HeaderFooterType.FooterPrimary`를 `HeaderFooterType.HeaderPrimary`(또는 다른 헤더 유형)로 교체하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

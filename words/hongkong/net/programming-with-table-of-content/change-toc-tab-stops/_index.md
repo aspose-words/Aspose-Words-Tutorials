@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更改 Word 文件中的目錄製表位
 
 ## 介紹
@@ -129,14 +123,3 @@ doc.Save(dataDir + "WorkingWithTableOfContent.ChangeTocTabStops.docx");
 
 ### 我需要許可證才能使用 Aspose.Words for .NET 嗎？
 是的，您需要有效的授權才能在試用期之後使用 Aspose.Words for .NET。您可以獲得 [臨時執照](https://purchase.aspose.com/temp或者ary-license/) or [買一個](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

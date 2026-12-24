@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าโฟลเดอร์แบบอักษรตามลำดับความสำคัญ
 
 ## การแนะนำ
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersWithPriority.pdf");
 
 ### เป็นไปได้ไหมที่จะใช้เส้นทางเครือข่ายสำหรับโฟลเดอร์แบบอักษรที่กำหนดเอง?
 ใช่ คุณสามารถระบุเส้นทางเครือข่ายเป็นโฟลเดอร์แบบอักษรที่กำหนดเองได้ ทำให้คุณสามารถรวมทรัพยากรแบบอักษรไว้ที่ตำแหน่งเครือข่ายได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

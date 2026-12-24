@@ -54,10 +54,6 @@ title: Word dokumentum létrehozása egyszerű szövegvezérlővel C#‑ban az A
 url: /hu/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása egyszerű szöveges vezérlővel C#-ban az Aspose.Words használatával
 
 Ha **create word document**-ra van szükséged, amely interaktív mezőket tartalmaz, ez az útmutató megmutatja, hogyan **insert plain text control**-t (Structured Document Tag, vagy SDT) lehet beilleszteni az Aspose.Words könyvtár segítségével. A tutorial végére egy teljesen működő `.docx` fájlod lesz, amely egy címmel ellátott egyszerű szöveges tartalomvezérlőt tartalmaz, készen áll a felhasználói bevitelre.
@@ -269,8 +265,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Üres Word dokumentum létrehozása és egyszerű szöveges tartalomvezérlő beillesztése Aspose.Words for .NET (C#) segítségével](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [Hogyan illesszünk be egyszerű szöveges tartalomvezérlőt egy Word dokumentumba az Aspose.Words API for .NET (C#) használatával](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [Hogyan adjunk hozzá tartalomvezérlőt és hozzunk létre Word dokumentumot Aspose‑szal – Teljes útmutató](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

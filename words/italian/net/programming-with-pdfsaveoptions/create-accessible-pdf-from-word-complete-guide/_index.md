@@ -22,10 +22,6 @@ title: Crea PDF accessibile da Word – Guida completa
 url: /it/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Accessibile da Word – Guida Completa
 
 Ti è mai capitato di dover **creare PDF accessibili** da un documento Word ma non sapevi quali impostazioni modificare? Non sei solo. Molti sviluppatori si trovano di fronte a un ostacolo quando scoprono che un’esportazione PDF semplice spesso lascia gli utenti di screen‑reader al buio.  
@@ -196,8 +192,3 @@ Se sei pronto a fare di più, prova a sperimentare con:
 Ricorda, un PDF accessibile non è solo un optional—è un requisito per un software inclusivo. Provalo, adatta le opzioni al tuo progetto e consenti ai tuoi utenti di fruire di contenuti che funzionano per tutti.
 
 Buon coding, e che i tuoi PDF siano sempre leggibili!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

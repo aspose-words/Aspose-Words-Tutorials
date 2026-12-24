@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العناصر إلى صور نقطية
 
 ## مقدمة
@@ -105,15 +99,3 @@ doc.Save(dataDir + "WorkingWithPclSaveOptions.RasterizeTransformedElements.pcl",
 
 ### هل هناك أي قيود على النسخة التجريبية من Aspose.Words لـ .NET؟  
 النسخة التجريبية بها بعض القيود، مثل علامة التقييم المائية. لتجربة استخدام كاملة، فكّر في الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

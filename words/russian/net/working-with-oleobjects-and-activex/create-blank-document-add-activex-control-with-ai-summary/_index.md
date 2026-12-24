@@ -36,10 +36,6 @@ title: Создать пустой документ, добавить ActiveX‑
 url: /ru/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать пустой документ, добавить ActiveX control с AI summary
 
 Если вам нужно **создать пустой документ** и встроить интерактивные элементы, это руководство покажет, как **добавить ActiveX control**, запустить **AI summarizer**, **перевести текст на испанский** и, наконец, **сохранить Word документ**. Вы увидите полностью готовую, исполняемую программу на C#, использующую Aspose.Words, Aspose.Words.AI и необходимые облачные ключи.
@@ -84,8 +80,3 @@ class Program
 
 - [Создать новый документ Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Создать документ Word с таблицей с использованием Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

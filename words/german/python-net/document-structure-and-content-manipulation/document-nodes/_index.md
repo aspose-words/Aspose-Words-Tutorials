@@ -7,12 +7,7 @@ weight: 20
 url: /de/python-net/document-structure-and-content-manipulation/document-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentknoten verstehen und darin navigieren
-
 
 Die Dokumentverarbeitung ist ein grundlegender Aspekt vieler Anwendungen, und Aspose.Words für Python bietet eine leistungsstarke API zur programmgesteuerten Bearbeitung von Word-Dokumenten. Dieses Tutorial führt Sie durch den Prozess des Verstehens und Navigierens von Dokumentknoten mit Aspose.Words für Python. Am Ende dieses Handbuchs können Sie die Funktionen dieser API nutzen, um Ihre Dokumentbearbeitungsaufgaben zu verbessern.
 
@@ -217,9 +212,3 @@ Auf jeden Fall können Sie mit der Aspose.Words-API Text aus bestimmten Abschnit
 ### Wo kann ich auf weitere Ressourcen und Dokumentation zugreifen?
 
  Umfassende Dokumentation und Beispiele finden Sie im[Aspose.Words für Python-API-Referenzen](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

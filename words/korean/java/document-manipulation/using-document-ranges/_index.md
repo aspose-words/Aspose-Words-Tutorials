@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 문서 범위 사용
-
 
 ## Java용 Aspose.Words에서 문서 범위 사용 소개
 
@@ -82,14 +75,3 @@ Aspose.Words for Java에서 문서 범위는 문서의 특정 부분을 독립�
 ### Java용 Aspose.Words 라이브러리는 어디에서 찾을 수 있나요?
 
 Aspose 웹사이트에서 Aspose.Words for Java 라이브러리를 다운로드할 수 있습니다. [여기](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

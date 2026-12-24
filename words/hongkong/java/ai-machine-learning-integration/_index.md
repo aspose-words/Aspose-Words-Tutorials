@@ -6,12 +6,6 @@ url: /zh-hant/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI 與機器學習整合教學（適用於 Aspose.Words Java）
 
 將 **AI** 整合到文件工作流程已不再是未來概念——它是一種提升生產力、打造 *智慧文件處理* 解決方案的實用方式。在本指南中，您將學習 **如何將 AI 整合至 Aspose.Words for Java**，從而啟用 AI 驅動的資料擷取、內容生成，甚至使用現代機器學習模型進行文件翻譯等功能。
@@ -108,11 +102,3 @@ A: 大多數情況下，預訓練模型已足夠。若需更高精準度，可�
 **最後更新：** 2025-11-25  
 **測試環境：** Aspose.Words for Java 24.11  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

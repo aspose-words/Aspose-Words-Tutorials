@@ -35,10 +35,6 @@ title: Cara menata grafik dalam dokumen Word menggunakan Python
 url: /id/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memberi gaya pada chart di dokumen Word menggunakan Python
 
 Jika Anda perlu **how to style chart** dalam file Word, tutorial ini menunjukkan langkah-langkah tepatnya. Pada akhir dua kalimat pertama Anda akan tahu cara memuat dokumen Word dengan Python, mengambil chart, dan menerapkan gaya chart yang telah ditentukan. Solusi ini bekerja dengan pustaka Aspose.Words untuk Python dan tidak memerlukan penyuntingan manual dokumen.
@@ -211,8 +207,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Masukkan Chart Kolom ke Dokumen Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Masukkan Chart Kolom Sederhana ke Dokumen Word](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Masukkan Chart Area ke Dokumen Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

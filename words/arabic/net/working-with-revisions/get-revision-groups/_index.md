@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على مجموعات المراجعة
 
 ## مقدمة
@@ -110,14 +104,3 @@ foreach (RevisionGroup group in doc.Revisions.Groups)
 ### كيف يمكنني شراء Aspose.Words لـ .NET؟
 
 يمكنك شراء Aspose.Words لـ .NET [هنا](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

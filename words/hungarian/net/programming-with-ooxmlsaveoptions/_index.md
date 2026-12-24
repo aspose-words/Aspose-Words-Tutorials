@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés az Ooxmlsaveoptions segítségével
 
 Az Aspose.Words for .NET OOXMLSaveOptions szövegszerkesztéssel foglalkozó oktatóanyagai lépésről lépésre bemutatják az OOXML mentési beállításainak kezelését a dokumentumokban. Ezek az oktatóanyagok végigvezetik a biztonsági mentési beállítások testreszabásának lépésein, például a visszafelé kompatibilitáson, a képtömörítésen és a beágyazott betűtípusok kezelésén. Megtanulod, hogyan használhatod ezeket a beállításokat a pontos, az igényeidre optimalizált biztonsági mentési eredmények eléréséhez.
@@ -29,13 +23,3 @@ Akár a Word régebbi verzióival kompatibilis dokumentumokat szeretne létrehoz
 | [Utolsó mentés időpontja tulajdonság frissítése](./update-last-saved-time-property/) | Ismerje meg, hogyan frissítheti az utolsó mentés időpontja tulajdonságot Word-dokumentumokban az Aspose.Words for .NET használatával. Kövesse részletes, lépésről lépésre szóló útmutatónkat. |
 | [Tartsa meg a régi vezérlőkaraktereket](./keep-legacy-control-chars/) | Tanulja meg, hogyan őrizheti meg a korábbi vezérlőkaraktereket a Word-dokumentumokban az Aspose.Words for .NET használatával ebből a lépésről lépésre szóló útmutatóból. |
 | [Tömörítési szint beállítása](./set-compression-level/) | Ismerje meg, hogyan állíthatja be a tömörítési szintet Word-dokumentumokban az Aspose.Words for .NET segítségével. Kövesse lépésről lépésre szóló útmutatónkat a dokumentumtárolás és a teljesítmény optimalizálásához. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

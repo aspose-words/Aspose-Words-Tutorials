@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 段落内のフィールドを変換
 
 ## 導入
@@ -99,14 +93,3 @@ Aspose.Words for .NET は、Word 文書をプログラムで操作するため�
 
 ### フィールドのリンクを解除した後、変更を元に戻すことはできますか?
 いいえ、フィールドのリンクが解除されプレーンテキストに変換されると、フィールドに戻すことはできません。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

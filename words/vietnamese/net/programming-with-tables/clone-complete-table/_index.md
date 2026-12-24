@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép bảng hoàn chỉnh
 
 ## Giới thiệu
@@ -133,14 +127,3 @@ Có, sau khi sao chép, bạn có thể sửa đổi định dạng của bảng
 
 ### Có thể sao chép bảng từ các định dạng tài liệu khác không?
 Aspose.Words hỗ trợ nhiều định dạng khác nhau, do đó bạn có thể sao chép bảng từ các định dạng như DOC, DOCX và RTF, miễn là chúng được Aspose.Words hỗ trợ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

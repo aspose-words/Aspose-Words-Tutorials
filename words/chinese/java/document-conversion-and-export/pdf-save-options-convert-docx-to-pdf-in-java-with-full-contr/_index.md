@@ -20,10 +20,6 @@ title: PDF 保存选项 – 在 Java 中将 DOCX 转换为 PDF，完全控制
 url: /zh/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – 在 Java 中将 DOCX 转换为 PDF
 
 是否曾在将 Word 文件转换为 PDF 时需要 **pdf save options**？也许你尝试了快速导出，却发现表单字段消失或透明度消失。这令人沮丧，尤其是在交付给客户的文档时。
@@ -193,8 +189,3 @@ public class DocxToPdfConverter {
 ---
 
 *祝编码愉快！如果本指南对您有帮助，请给仓库加星，分享给同事，或在下方留下评论。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

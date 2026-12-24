@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ενοτήτων στο Word
-
 
 ## Εισαγωγή
 
@@ -138,14 +131,3 @@ doc.Save("YourPath/YourDocument.docx");
 ### Πού μπορώ να βρω περισσότερους πόρους για το Aspose.Words;
 
 Για περισσότερες πληροφορίες, μπορείτε να επισκεφθείτε την [Τεκμηρίωση Aspose.Words](https://reference.aspose.com/words/net/) ή το [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8) για βοήθεια και συζητήσεις.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,23 +60,11 @@ og_description: Steg‑för‑steg‑kod för att lägga till dynamiska sidnumme
 og_image_alt: Guide som visar hur du lägger till automatiska sidnummer i en Word‑dokumentfot med Aspose.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till sidnummer i sidfoten på ett Word‑dokument med Aspose.Words för .NET
 Denna handledning visar hur du använder Aspose.Words Document och DocumentBuilder för att infoga automatiskt uppdaterande sidnummer i den primära sidfoten i ett Word‑dokument. Genom att lägga till sidnummer programatiskt säkerställer du enhetlig paginering i hela filen utan manuell redigering. Exempelkoden är klar att köras i en .NET‑miljö.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -115,12 +103,3 @@ A: `InsertField` tar fältkoden och ett valfritt fältresultat; att skicka `null
 
 **Q: Kan jag placera samma "Page X of Y"‑fält i sidhuvudet istället för i sidfoten?**  
 A: Ja—byt ut `HeaderFooterType.FooterPrimary` mot `HeaderFooterType.HeaderPrimary` (eller en annan sidhuvudstyp) innan du infogar fälten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

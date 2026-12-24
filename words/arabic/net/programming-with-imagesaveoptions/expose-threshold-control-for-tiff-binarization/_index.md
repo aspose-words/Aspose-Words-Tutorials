@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إظهار التحكم في العتبة لثنائية TIFF
 
 ## مقدمة
@@ -107,15 +101,3 @@ Aspose.Words for .NET هي مكتبة تجارية، ولكن يمكنك الح�
 
 ### أين يمكنني العثور على مزيد من الوثائق؟
 يمكنك العثور على وثائق شاملة لـ Aspose.Words لـ .NET على [موقع Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

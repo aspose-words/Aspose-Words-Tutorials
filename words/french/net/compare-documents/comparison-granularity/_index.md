@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Granularité de comparaison dans un document Word
 
 Voici un guide étape par étape pour expliquer le code source C# ci-dessous, qui utilise la fonctionnalité Comparer la granularité dans un document Word d'Aspose.Words pour .NET.
@@ -115,14 +109,3 @@ A : Aspose.Words pour .NET fournit trois niveaux de granularité de comparaison
 #### Q : Comment puis-je interpréter les résultats de comparaison avec une granularité au niveau des caractères ?
 
 R : Grâce à la granularité au niveau des caractères, chaque caractère des documents comparés est analysé pour détecter les différences. Les résultats de la comparaison montrent les changements au niveau de chaque caractère, y compris les ajouts, les suppressions et les modifications.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نص غامق
 
 ## مقدمة
@@ -78,14 +72,3 @@ builder.Writeln("This text will be Bold");
 
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.Words؟
 يمكنك استخدام Aspose.Words بنسخة تجريبية مجانية أو ترخيص مؤقت، ولكن للحصول على كامل الوظائف، يُنصح بشراء ترخيص. اطلع على [يشتري](https://purchase.aspose.com/buy) الصفحة لمزيد من التفاصيل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

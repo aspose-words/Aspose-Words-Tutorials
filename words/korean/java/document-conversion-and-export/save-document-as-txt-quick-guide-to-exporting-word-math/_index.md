@@ -21,10 +21,6 @@ title: 문서를 TXT로 저장 – 워드 수식 내보내기 빠른 가이드
 url: /ko/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서를 TXT로 저장 – Word 수식 내보내기 빠른 가이드
 
 **문서를 txt로 저장**해야 했지만 수학 방정식을 그대로 유지하는 방법을 확신하지 못하셨나요? 당신은 혼자가 아닙니다. 많은 개발자가 서식 있는 Word 파일을 일반 텍스트로 변환하려고 할 때 난관에 부딪히게 됩니다. 특히 해당 파일에 Office Math가 포함되어 있는 경우 더욱 그렇습니다.
@@ -224,8 +220,3 @@ A: 콘솔에서 예외를 확인하고, 원본 `.docx`에 실제 내용이 있�
 * **Windows와 Unix에서 각각 다른 줄 바꿈 규칙을 적용하여 텍스트를 저장하는 방법**
 
 혹시 어려움이 있거나 복잡한 수식을 처리하는 자신만의 팁이 있다면 댓글로 알려주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

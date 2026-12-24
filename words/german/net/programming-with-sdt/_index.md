@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wortverarbeitung mit Sdt
 
 Mit den Tutorials zu Aspose.Words für .NET können Sie die Funktionen der Bibliothek detailliert erkunden und lernen, wie Sie mithilfe von Structured Content Controls (SDTs) mit strukturierten Inhalten in Word programmieren. Diese Schritt-für-Schritt-Tutorials führen Sie durch die notwendigen Schritte zum Erstellen, Bearbeiten und Extrahieren von Daten aus SDT-Steuerelementen in Ihren Word-Dokumenten.
@@ -44,13 +38,3 @@ Die Codebeispiele in den Tutorials helfen Ihnen, die Konzepte zu verstehen und d
 | [Wie man ein Inhaltssteuerelement in ein Word-Dokument mit Aspose.Words hinzufügt](./how-to-add-content-control-word-in-a-word-document-using-asp/) | Erfahren Sie, wie Sie mit Aspose.Words ein Inhaltssteuerelement in ein Word-Dokument einfügen. |
 | [Wie man ein Word-Dokument mit Inhaltssteuerelementen in C# erstellt](./how-to-create-word-document-with-content-controls-in-c/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Word-Dokument mit Inhaltssteuerelementen in C# programmatisch erstellen. |
 | [Word-Dokument mit einem Nur-Text-Steuerelement in C# mit Aspose.Words erstellen](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Word-Dokument erstellen und ein Nur-Text-Steuerelement in C# hinzufügen. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

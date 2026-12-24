@@ -25,10 +25,6 @@ title: Jak ustawić rozdzielczość przy zapisywaniu Worda jako Markdown
 url: /pl/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić rozdzielczość przy zapisywaniu Worda jako Markdown
 
 Zastanawiałeś się kiedyś **jak ustawić rozdzielczość** dla obrazów, które pojawiają się w pliku Markdown wygenerowanym z dokumentu Word? Nie jesteś sam. Wielu programistów napotyka problem, gdy domyślne rastrowane obrazy równań wyglądają rozmycie, szczególnie na ekranach o wysokiej rozdzielczości DPI.  
@@ -179,8 +175,3 @@ Gotowy na kolejny krok? Spróbuj połączyć to podejście z Aspose.PDF, aby bez
 Jeśli ten przewodnik okazał się przydatny, daj mu gwiazdkę na GitHubie, podziel się nim z zespołem lub zostaw komentarz poniżej z własnymi wskazówkami. Szczęśliwego kodowania!  
 
 ![Przykład ustawiania rozdzielczości](resolution.png "Jak ustawić rozdzielczość przy zapisywaniu Worda jako Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

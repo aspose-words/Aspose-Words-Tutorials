@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words 掌握 Markdown 轉換：表格和圖片指南
 ## 介紹
 難以將複雜的 Word 文件轉換為乾淨、結構良好的 Markdown 文件？無論是對齊表格內容還是在轉換過程中重新命名影像，正確的工具都可以發揮重要作用。本指南將協助您使用 **Aspose.Words for Java** 實現無縫 Markdown 轉換。您將了解：
@@ -182,13 +175,3 @@ doc.save("TableAsHtml.md", saveOptions);
 - **利用多執行緒**：如果適用，對大型文件使用並發處理。
 ## 結論
 透過掌握 Aspose.Words for Java 的這些功能，您可以精確、輕鬆地將 Word 文件轉換為 Markdown。無論是對齊表格、重新命名圖像還是匯出格式，本指南都會為您提供高效文件轉換所需的技能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mise à jour sur le terrain Culture
 
 ## Introduction
@@ -164,14 +158,3 @@ Vous pouvez prolonger le `FieldUpdateCultureProvider` cours pour créer un fourn
 ### Où puis-je trouver plus d’informations ou obtenir de l’aide si je rencontre des problèmes ?
 
 Pour une documentation et une assistance détaillées, visitez le [Documentation Aspose](https://reference.aspose.com/words/net/) et le [Forum d'assistance Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

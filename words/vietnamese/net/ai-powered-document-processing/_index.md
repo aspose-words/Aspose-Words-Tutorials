@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý tài liệu bằng AI với Aspose.Words
 
 ## Giới thiệu
@@ -71,11 +65,3 @@ Cuối cùng, đừng quên kiểm tra [Làm việc với tùy chọn tóm tắt
 | [Cách tóm tắt tệp Word bằng Aspose.Words.AI trong C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words.AI trong C# để tóm tắt tài liệu Word một cách nhanh chóng và hiệu quả. |
 | [Cách tải docx và dịch sang tiếng Pháp trong C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Hướng dẫn tải tệp DOCX và dịch nội dung sang tiếng Pháp bằng C# sử dụng Aspose.Words và AI. |
 | [Cách tóm tắt tài liệu Word bằng AI sử dụng Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words và AI để tóm tắt tài liệu Word trong C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

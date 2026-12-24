@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar desenho de arte inteligente
 
 ## Introdução
@@ -136,14 +130,3 @@ Sim, você pode automatizar o processo para atualizar o Smart Art em vários doc
 
 ### Onde posso encontrar mais documentação sobre o Aspose.Words?
 Você pode acessar a documentação [aqui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

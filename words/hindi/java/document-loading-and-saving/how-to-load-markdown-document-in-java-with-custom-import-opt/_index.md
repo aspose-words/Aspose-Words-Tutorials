@@ -52,10 +52,6 @@ title: जावा में कस्टम इम्पोर्ट विक
 url: /hi/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में कस्टम इम्पोर्ट विकल्पों के साथ मार्कडाउन दस्तावेज़ कैसे लोड करें
 
 यदि आपको विशिष्ट फ़ॉर्मेटिंग को बनाए रखते हुए **मार्कडाउन दस्तावेज़ लोड** करने की आवश्यकता है, तो यह गाइड आपको एक संक्षिप्त, प्रोडक्शन‑रेडी समाधान दिखाता है। `LoadOptions` इंस्टेंस को कॉन्फ़िगर करके आप स्रोत फ़ाइल से अंडरलाइन स्टाइलिंग और अन्य फीचर्स को कैसे इम्पोर्ट किया जाए, इसे नियंत्रित कर सकते हैं।
@@ -206,8 +202,3 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 - [Java में मार्कडाउन अंडरलाइन लोड करना – पूर्ण प्रोग्रामिंग गाइड](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [Java में मार्कडाउन कैसे लोड करें – पूर्ण गाइड](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [Aspose.Words के साथ Java में मार्कडाउन फ़ाइल को पढ़ना और लोड करना](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

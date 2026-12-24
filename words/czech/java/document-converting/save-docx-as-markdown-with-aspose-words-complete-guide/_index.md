@@ -23,13 +23,6 @@ title: Uložení docx jako markdown pomocí Aspose.Words – Kompletní průvodc
 url: /cs/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako markdown – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **uložit docx jako markdown**, ale nebyli jste si jisti, která knihovna zachová vaše rovnice nedotčené? Nejste v tom sami; mnoho vývojářů narazilo na tento problém při migraci obsahu založeného na Wordu na generátory statických stránek nebo dokumentační portály.  
@@ -208,8 +201,3 @@ Neváhejte experimentovat — vyměňte `LATEX` za `Unicode`, povolte vklád
 Šťastné kódování a ať je vaše dokumentace vždy synchronizovaná!  
 
 ![Příklad uložení docx jako markdown](https://example.com/images/save-docx-as-markdown.png "Ilustrace převodu souboru Word do markdownu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

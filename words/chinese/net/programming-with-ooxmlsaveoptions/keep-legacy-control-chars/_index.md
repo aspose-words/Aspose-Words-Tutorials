@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保留旧版控制字符
 
 ## 介绍
@@ -108,15 +102,3 @@ using Aspose.Words.Saving;
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多文档？
 
 您可以找到详细的文档 [这里](https://reference。aspose.com/words/net/).
- 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

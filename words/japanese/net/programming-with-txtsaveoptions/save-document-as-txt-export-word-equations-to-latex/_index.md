@@ -21,10 +21,6 @@ title: ドキュメントをTXTとして保存 – Wordの数式をLaTeXにエ�
 url: /ja/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントをTXTとして保存 – Wordの数式をLaTeXにエクスポート
 
 Ever needed to **save document as txt** but worried that your beautiful Word equations would disappear? You're not the only one. Many developers hit this wall when they try to extract plain‑text from a .docx that contains Office Math objects. The good news? With Aspose.Words you can **save document as txt** *and* keep every equation in clean LaTeX syntax.
@@ -262,8 +258,3 @@ Give it a spin, tinker with the export mode, and let the plain‑text LaTeX file
 *Happy coding, and may your equations always render beautifully!*
 
 *コーディングを楽しんで、数式が常に美しくレンダリングされますように！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

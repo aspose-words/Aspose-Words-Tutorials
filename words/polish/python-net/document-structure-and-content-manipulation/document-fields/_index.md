@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa pól i danych w dokumentach Word
-
 
 Pola i manipulacja danymi w dokumentach Worda mogą znacznie usprawnić automatyzację dokumentów i reprezentację danych. W tym przewodniku przyjrzymy się, jak pracować z polami i danymi za pomocą interfejsu API Aspose.Words for Python. Od wstawiania dynamicznej zawartości po wyodrębnianie danych, omówimy podstawowe kroki wraz z przykładami kodu.
 
@@ -135,14 +128,3 @@ Tak, pola można zagnieżdżać jedno w drugim, tworząc w ten sposób złożon�
 ## Uzyskaj dostęp do większej ilości zasobów
 
 Aby uzyskać bardziej szczegółowe informacje i przykłady kodu, odwiedź stronę [Aspose.Words dla odniesienia do interfejsu API języka Python](https://reference.aspose.com/words/python-net/)Aby pobrać najnowszą wersję biblioteki, odwiedź stronę [Strona pobierania Aspose.Words dla Pythona](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

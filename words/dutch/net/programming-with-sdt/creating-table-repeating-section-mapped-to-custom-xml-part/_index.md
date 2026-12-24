@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een herhalende tabelsectie maken die is toegewezen aan een aangepast XML-onderdeel
 
 ## Invoering
@@ -128,14 +122,3 @@ Ja, u kunt uw aangepaste XML-onderdeel structureren met elk gegevenstype en deze
 
 ### Hoe voeg ik meer rijen toe aan de herhalende sectie?
 De herhalende sectie repliceert automatisch de rijstructuur voor elk item in het toegewezen XML-pad.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

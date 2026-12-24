@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 내장된 Arial 및 Times Roman 글꼴 건너뛰기로 PDF 크기 최적화
 
 ## 소개
@@ -93,14 +87,3 @@ Aspose.Words for .NET은 다운로드할 수 있는 무료 평가판을 제공�
 
 ### Aspose.Words for .NET에 대한 더 많은 튜토리얼은 어디에서 찾을 수 있나요?
 포괄적인 문서와 튜토리얼을 찾을 수 있습니다. [여기](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

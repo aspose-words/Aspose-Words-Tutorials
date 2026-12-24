@@ -9,12 +9,6 @@ url: /id/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Arah dan Memuat File Teks dengan Aspose.Words untuk Java
 
 ## Pendahuluan Memuat File Teks dengan Aspose.Words untuk Java
@@ -224,11 +218,3 @@ Anda kini memiliki rangkaian lengkap untuk **memuat file txt**, **mendeteksi daf
 **Terakhir Diperbarui:** 2025-12-27  
 **Diuji Dengan:** Aspose.Words untuk Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

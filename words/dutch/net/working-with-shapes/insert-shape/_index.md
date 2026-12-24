@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormen in Word-documenten invoegen met Aspose.Words
 Deze handleiding laat zien hoe u Aspose.Words voor .NET kunt gebruiken om vormen, zoals tekstvakken, in Word-documenten in te voegen en te bewerken. U leert hoe u vormen absoluut of relatief kunt positioneren, rotatiehoeken kunt instellen en het document kunt opslaan in de ISO 29500:2008 Transitional DOCX-indeling met behulp van `OoxmlSaveOptions`Dit voorbeeld vereenvoudigt het werken met vormen in Word-documenten, waardoor ontwikkelaars eenvoudig visueel aantrekkelijke inhoud kunnen maken.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 1. Download Aspose.Words voor .NET:  
    Download de nieuwste versie van Aspose.Words voor .NET van de [downloadpagina](https://releases.aspose.com/words/net/).  
@@ -46,12 +34,3 @@ Deze handleiding laat zien hoe u Aspose.Words voor .NET kunt gebruiken om vormen
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

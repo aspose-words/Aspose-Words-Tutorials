@@ -24,10 +24,6 @@ title: Cómo recuperar archivos DOCX – Guía Java paso a paso
 url: /es/java/document-loading-and-saving/how-to-recover-docx-files-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo recuperar archivos DOCX – Guía completa en Java
 
 ¿Alguna vez te has preguntado **cómo recuperar docx** que se niegan a abrir? Tal vez tu colega envió un documento de Word que se ve bien en el explorador de archivos pero hace que Word se bloquee al instante. Es un escenario frustrante, especialmente cuando el contenido es crítico en tiempo. ¿La buena noticia? Con Aspose.Words for Java puedes **establecer el modo de recuperación**, **reparar un archivo de Word dañado** y **guardar el documento recuperado** sin sudar.
@@ -186,8 +182,3 @@ Hemos cubierto todo lo que necesitas saber sobre **how to recover docx** archivo
 *¡Feliz codificación, y que todos tus archivos DOCX se mantengan sanos!* 
 
 ![how to recover docx](/images/how-to-recover-docx.png "Illustration of how to recover docx using Aspose.Words")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Getalnotatie voor assen in een grafiek
 
 ## Invoering
@@ -128,15 +122,3 @@ Ja, Aspose.Words voor .NET is compatibel met alle .NET-talen, inclusief VB.NET e
 
 ### Waar kan ik meer gedetailleerde documentatie vinden?
 Gedetailleerde documentatie is beschikbaar op de [Aspose.Words voor .NET-documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

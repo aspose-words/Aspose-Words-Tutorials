@@ -51,10 +51,6 @@ title: Aspose.Words ile bir Word belgesine dijital imza ekleme
 url: /tr/java/document-security/how-to-add-a-digital-signature-to-a-word-document-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile bir Word belgesine dijital imza ekleme
 
 Bir Word dosyasında **digital signature word** ihtiyacınız varsa, bu kılavuz RSA‑SHA256 kullanarak sertifikaya dayalı bir imzayı nasıl gömeceğinizi gösterir. Eğitim sonunda, Microsoft Word veya uyumlu herhangi bir görüntüleyicide doğrulanabilen imzalı bir *.docx* dosyanız olacak. Çözüm Aspose.Words for Java ile çalışır, böylece ek yerel bağımlılıklar olmadan sunucu‑tarafı veya masaüstü uygulamalarına entegre edebilirsiniz.
@@ -199,7 +195,6 @@ Sonraki adımda, **timestamped signatures**, **Aspose.PDF ile PDF dosyalarını 
 
 ---
 
-
 ## Sonraki Öğrenmeniz Gerekenler?
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -207,8 +202,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından
 - [Aspose.Words for Java ile Dijital İmza Doğrulama](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java Dijital İmza Yönetimi](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Aspose Words Java Dijital İmza Yönetimi](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

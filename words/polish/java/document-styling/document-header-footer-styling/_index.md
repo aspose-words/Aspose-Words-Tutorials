@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stylizacja nagłówka i stopki dokumentu
 
 Czy chcesz poprawić swoje umiejętności formatowania dokumentów za pomocą Javy? W tym kompleksowym przewodniku przeprowadzimy Cię przez proces stylizowania nagłówków i stopek dokumentów za pomocą Aspose.Words dla Javy. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz swoją przygodę, nasze instrukcje krok po kroku i przykłady kodu źródłowego pomogą Ci opanować ten kluczowy aspekt przetwarzania dokumentów.
-
 
 ## Wstęp
 
@@ -132,13 +125,3 @@ W tym obszernym przewodniku zgłębiliśmy sztukę stylizacji nagłówków i sto
 Pamiętaj, aby ćwiczyć te umiejętności i eksperymentować z różnymi stylami, aby znaleźć najlepsze dopasowanie do swoich dokumentów. Aspose.Words for Java pozwala Ci przejąć pełną kontrolę nad formatowaniem dokumentów, otwierając nieskończone możliwości tworzenia oszałamiających treści.
 
 Więc śmiało, zacznij tworzyć dokumenty, które pozostawiają trwałe wrażenie. Twoja nowo odkryta wiedza na temat stylizacji nagłówków i stopek dokumentów niewątpliwie wskaże Ci drogę do doskonałości w dokumentach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

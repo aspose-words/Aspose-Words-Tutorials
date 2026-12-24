@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koppla ihop och lägga till dokument i Aspose.Words för Java
-
 
 ## Introduktion till att sammanfoga och lägga till dokument i Aspose.Words för Java
 
@@ -149,14 +142,3 @@ Uppsättning `importFormatOptions.setIgnoreTextBoxes(false)` att inkludera textr
 ### Vad händer om jag vill länka/avlänka sidhuvuden och sidfot mellan dokument?
 
 Du kan länka sidhuvuden och sidfot med `linkToPrevious(true)` eller koppla bort dem från `linkToPrevious(false)` efter behov.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Aspose を使用して Word に長方形を挿入し、影を追加する
 url: /ja/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用して Word に長方形を挿入し影を付ける方法
 
 UI を開かずに Word ファイルに **長方形を挿入する方法** を考えたことはありませんか？ あなたは一人ではありません。多くの開発者がレポート、請求書、証明書などをその場で生成する必要があり、シンプルな長方形にきれいな影を付けるだけで、出力が洗練されたものに見えます。このチュートリアルでは、Word ドキュメントを作成し、長方形シェイプを配置し、Aspose.Words for Python を使ってリアルな影を適用する手順を詳しく解説します。
@@ -223,12 +219,6 @@ print(f"Document saved to {output_path}")
 
 **Q: Does this work on Linux?**
 
-
 ## 次に学ぶべきことは？
 
 - [Java で Word ドキュメントを作成 – 長方形シェイプに影効果を追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

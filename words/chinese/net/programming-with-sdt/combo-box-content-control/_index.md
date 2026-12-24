@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 组合框内容控件
 
 ## 介绍
@@ -122,14 +116,3 @@ Aspose.Words for .NET 是一个功能强大的库，可用于以编程方式处�
 
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更详细文档？
 如需详细文档，请访问 [Aspose.Words for .NET 文档](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

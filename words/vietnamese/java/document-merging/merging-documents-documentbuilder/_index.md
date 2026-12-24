@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hợp nhất tài liệu với DocumentBuilder
-
 
 ## Giới thiệu về việc hợp nhất tài liệu với DocumentBuilder
 
@@ -102,14 +95,3 @@ Có, Aspose.Words hỗ trợ nhiều định dạng tài liệu khác nhau, bao 
 ### Tôi có thể tìm thêm tài liệu và nguồn tài nguyên ở đâu?
 
 Bạn có thể tìm thấy tài liệu và nguồn tài nguyên toàn diện cho Aspose.Words for Java trên trang web Aspose: [Tài liệu Aspose.Words cho Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

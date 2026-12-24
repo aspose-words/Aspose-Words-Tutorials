@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Words 버전 정보를 표시하는 방법: 개발자 가이드
 
 ## 소개
@@ -164,14 +157,3 @@ A5: 다음을 확인하세요. `build.gradle` 파일에 올바른 구현 줄이 
 - **무료 체험**: [지금 시작하세요](https://releases.aspose.com/words/java/)
 - **임시 면허**: [여기로 오세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

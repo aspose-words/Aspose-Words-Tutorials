@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mezők törlése
 
 ## Bevezetés
@@ -109,15 +103,3 @@ Igen, az itt bemutatott módszer kifejezetten csak a mezőket célozza meg, a t�
 
 ### Hol találok további forrásokat és támogatást az Aspose.Words-höz?
 Látogassa meg a [Aspose.Words .NET API dokumentációhoz](https://reference.aspose.com/words/net/) és a [Aspose.Words fórum](https://forum.aspose.com/c/words/8) további segítségért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

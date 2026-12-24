@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir campos en el cuerpo
 
 ## Introducción
@@ -92,14 +86,3 @@ La documentación detallada y las referencias API están disponibles [aquí](htt
 
 ### ¿Hay una versión de prueba disponible para Aspose.Words para .NET?
 Sí, puedes descargar una versión de prueba gratuita desde [aquí](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Как выделить часть круговой диаграммы в
 url: /ru/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выделить сектор круговой диаграммы в Java – руководство по диаграммам Aspose.Words
 
 Если вам нужно знать **как выделить сектор круговой диаграммы** в документе Word с помощью Java, этот учебник вам поможет. Мы также покажем, **как добавить линии‑соединения к круговым** диаграммам, **java create word chart** объекты, и **как настроить сектора круговой диаграммы** для получения аккуратного результата. К концу этого руководства у вас будет полностью готовый, исполняемый пример, который можно добавить в любой проект Java.
@@ -242,8 +238,3 @@ public class PieChartDemo {
 - [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Как загрузить документы Word с помощью Aspose.Words Java: Полное руководство](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

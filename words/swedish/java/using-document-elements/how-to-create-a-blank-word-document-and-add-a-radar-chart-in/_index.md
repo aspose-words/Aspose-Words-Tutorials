@@ -62,10 +62,6 @@ title: Hur man skapar ett tomt Word-dokument och lägger till ett radardiagram i
 url: /sv/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett tomt Word‑dokument och lägger till ett radardiagram i C#
 
 Om du behöver **skapa ett tomt Word‑dokument** och bädda in ett radar‑ (radial‑) diagram, ger den här handledningen en färdig lösning som går att köra direkt. Du får se hur du använder Aspose.Words .NET för att generera filen, infoga diagrammet och spara resultatet – allt i några koncisa steg.
@@ -262,17 +258,10 @@ Du vet nu hur du **skapar ett tomt Word‑dokument**, **infogar ett radardiagram
 
 Känn dig fri att experimentera med koden, justera dimensioner eller ersätta exempeldata med verkliga affärsmått. Lycka till med kodningen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

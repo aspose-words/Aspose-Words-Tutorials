@@ -58,10 +58,6 @@ title: Cách Thêm Điều Khiển Nội Dung và Tạo Tài Liệu Word với A
 url: /vi/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Content Control – Tạo Tài Liệu Word với Aspose
 
 Bạn đã bao giờ tự hỏi **cách thêm content control** vào một tệp Word mà không mở giao diện người dùng chưa? Có thể bạn cần tạo hợp đồng, hoá đơn, hoặc mẫu tài liệu một cách nhanh chóng và muốn để mã thực hiện công việc nặng. Tin tốt là Aspose.Words làm cho việc này trở nên dễ dàng. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác để **tạo tài liệu word theo phong cách Aspose**, chèn một content control dạng văn bản thuần, và lưu kết quả — tất cả bằng C#.
@@ -276,8 +272,3 @@ Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Add a New Section to Word Document | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: DOCX को TXT के रूप में कैसे सहेजे�
 url: /hi/java/document-conversion-and-export/how-to-save-docx-as-txt-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को TXT के रूप में सहेजें – पूर्ण गाइड
 
 क्या आप कभी सोचते थे **how to save docx** फ़ाइलों को साधारण‑पाठ (plain‑text) के रूप में कैसे सहेजा जाए बिना उन गणितीय समीकरणों को खोए जो आपने मेहनत से टाइप किए थे? आप अकेले नहीं हैं। कई डेवलपर्स को Word दस्तावेज़ों को ऐसे डाउनस्ट्रीम पाइपलाइन में भेजना पड़ता है जो केवल `.txt` स्वीकार करती हैं, फिर भी वे चाहते हैं कि गणित बचा रहे—शायद LaTeX, MathML, या साधारण पाठ के रूप में।  
@@ -240,8 +236,3 @@ class Program
 ![DOCX को TXT के रूप में सहेजने का आरेख](https://example.com/placeholder.png "DOCX को TXT के रूप में सहेजने की प्रक्रिया को दर्शाता आरेख")
 
 *Image alt text:* **Aspose.Words का उपयोग करके DOCX को TXT के रूप में सहेजने का आरेख, जो दस्तावेज़ लोड करने से लेकर Math को MathML के रूप में निर्यात करने तक प्रत्येक चरण को उजागर करता है।**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

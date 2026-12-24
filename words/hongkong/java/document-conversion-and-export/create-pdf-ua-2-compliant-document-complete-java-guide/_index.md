@@ -52,10 +52,6 @@ title: 建立符合 PDF/UA‑2 標準的文件 – 完整 Java 指南
 url: /zh-hant/java/document-conversion-and-export/create-pdf-ua-2-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立符合 PDF/UA-2 標準的文件 – 完整 Java 指南
 
 是否曾需要從 Word 檔案 **建立符合 PDF/UA-2 標準的文件**，卻不確定該使用哪個 API 呼叫來完成繁重的工作？你並不孤單。像 PDF/UA‑2 這類的無障礙標準常讓人感到迷宮般複雜，尤其在 Java 專案中同時處理文件轉換時。
@@ -243,14 +239,8 @@ saveOptions.setUserPassword("userSecret");
 
 *準備好讓你發佈的每份 PDF 都具備無障礙性了嗎？取得程式碼、執行它，讓有視障需求的使用者也能享受相同內容。若遇到問題，歡迎留言——祝開發順利！*
 
-
 ## 接下來該學什麼？
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

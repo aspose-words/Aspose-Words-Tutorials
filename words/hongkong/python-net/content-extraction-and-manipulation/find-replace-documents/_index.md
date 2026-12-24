@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件中的進階尋找與取代技巧
-
 
 ## Word 文件中的進階尋找與取代技術介紹
 
@@ -127,14 +120,3 @@ doc.save("path/to/save/document.docx")
 ### 我可以替換文字同時追蹤所做的更改嗎？
 
 是的，您可以使用 `revision` Aspose.Words 的功能。它允許您追蹤對文件所做的所有修改。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

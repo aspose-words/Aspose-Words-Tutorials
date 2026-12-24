@@ -34,10 +34,6 @@ title: Come formattare un grafico in un documento Word usando Python
 url: /it/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come formattare un grafico in un documento Word usando Python
 
 Se hai bisogno di **come formattare un grafico** in un file Word, questo tutorial ti mostra i passaggi esatti. Alla fine delle prime due frasi saprai come caricare un documento Word con Python, recuperare un grafico e applicare uno stile di grafico predefinito. Questa soluzione funziona con la libreria Aspose.Words per Python e non richiede modifiche manuali al documento.
@@ -212,8 +208,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Inserire un grafico a colonne in un documento Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Inserire un semplice grafico a colonne in un documento Word](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Inserire un grafico ad area in un documento Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

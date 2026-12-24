@@ -24,17 +24,6 @@ title: C# में दस्तावेज़ को TXT के रूप म�
 url: /hi/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-convert-docx-to-txt/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में दस्तावेज़ को TXT के रूप में सहेजें – DOCX को TXT में बदलें
 
 क्या आपको कभी **save document as txt** करने की जरूरत पड़ी है लेकिन आपका स्रोत एक Word फ़ाइल है? आप अकेले नहीं हैं। कई ऑटोमेशन पाइपलाइन में हमें DOCX रिपोर्ट मिलती हैं, जबकि डाउनस्ट्रीम सिस्टम केवल plain‑text को समझते हैं। अच्छी खबर? कुछ ही C# लाइनों के साथ आप **convert docx to txt** कर सकते हैं, Unicode अक्षरों को संरक्षित रख सकते हैं, और यहाँ तक कि Office Math को पढ़ने योग्य प्रतीकों के रूप में निर्यात कर सकते हैं—बिना अपने IDE से निकले।
@@ -206,8 +195,3 @@ class TxtExportDemo
 **संक्षेप में:** अब आप जानते हैं कि C# में *save document as txt* कैसे करें, *convert docx to txt* कैसे करें, *set encoding* का सही तरीका क्या है, और *export math* को plain text में सबसे तेज़ी से कैसे करें। कोड को अपने प्रोजेक्ट में डालें, विकल्पों को अपने वातावरण के अनुसार समायोजित करें, और आप plain‑text निर्यात को प्रो की तरह संभालेंगे।
 
 कोई सवाल या ऐसा DOCX जो सहयोग नहीं कर रहा? नीचे टिप्पणी करें, और मिलकर ट्रबलशूट करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

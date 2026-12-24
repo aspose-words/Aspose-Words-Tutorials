@@ -22,10 +22,6 @@ title: كيفية استعادة ملف docx باستخدام Aspose.Words �
 url: /ar/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملفات DOCX باستخدام Aspose.Words – تمكين وضع الاسترداد
 
 هل تساءلت يومًا **كيف تستعيد docx** عندما يرفض الملف الفتح؟ ربما تلقيت تقريرًا من عميل يتسبب في تعطل عارض المستندات، أو ربما خللًا في الشبكة ترك مستند Word نصف مكتوب. في تلك اللحظات، آخر ما تريد هو البدء في إعادة بناء الصفحات يدويًا—هناك طريقة أفضل.
@@ -184,8 +180,3 @@ public class RecoveryModeDemo {
 الآن بعد أن عرفت **كيفية تمكين وضع الاسترداد**، يمكنك دمج هذه المنطق في أي خط أنابيب لمعالجة المستندات—سواء كان ماسحًا تلقائيًا لمرفقات البريد الإلكتروني، أداة ترحيل دفعية، أو خدمة رفع يواجهها المستخدم. الخطوات التالية قد تشمل استكشاف تفاصيل `RecoveryWarning`، أو توسيع العرض للتعامل مع ملفات PDF وصيغ Office أخرى.
 
 هل لديك المزيد من الأسئلة؟ اترك تعليقًا، جرب الكود، وتمنياتنا لك باستعادة ناجحة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

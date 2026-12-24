@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta avstånd mellan tabellens omgivande text
 
 ## Introduktion
@@ -104,14 +98,3 @@ Du kan installera Aspose.Words för .NET via NuGet Package Manager i Visual Stud
 
 ### Finns det några begränsningar för vilka dokumenttyper som stöds av Aspose.Words?
 Aspose.Words stöder en mängd olika dokumentformat, inklusive DOCX, DOC, PDF, HTML och mer. Kontrollera [dokumentation](https://reference.aspose.com/words/net/) för en fullständig lista över format som stöds.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

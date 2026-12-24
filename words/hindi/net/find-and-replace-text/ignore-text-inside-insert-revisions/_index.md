@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संशोधन सम्मिलित करें के अंदर पाठ को अनदेखा करें
 
 ## परिचय
@@ -101,14 +95,3 @@ Aspose.Words for .NET के साथ इन्सर्ट संशोधन�
 
 ### क्या .NET से संबंधित प्रश्नों के लिए Aspose.Words पर चर्चा करने के लिए कोई सामुदायिक मंच है?
 हां, आप यहां जा सकते हैं [Aspose.Words फ़ोरम](https://forum.aspose.com/c/words/8) सामुदायिक समर्थन और चर्चा के लिए।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

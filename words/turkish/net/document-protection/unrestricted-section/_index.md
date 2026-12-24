@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Sınırsız Bölüm
 
 ## giriiş
@@ -150,14 +144,3 @@ Evet, bir belgeyi şifre belirlemeden de koruyabilirsiniz.
 
 ### Bir bölümün korunduğunu nasıl kontrol edebilirim?
 Kontrol edebilirsiniz `ProtectedForForms` Bir bölümün korunup korunmadığını belirlemek için o bölümün mülkiyeti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

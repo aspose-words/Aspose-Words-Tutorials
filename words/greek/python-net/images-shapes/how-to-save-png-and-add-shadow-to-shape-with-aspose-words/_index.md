@@ -51,10 +51,6 @@ title: Πώς να αποθηκεύσετε PNG και να προσθέσετε
 url: /el/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε PNG και να προσθέσετε σκιά σε σχήμα με Aspose.Words
 
 Αν χρειάζεστε **πώς να αποθηκεύσετε PNG** από ένα αρχείο Word, αυτός ο οδηγός σας παρέχει μια πλήρη, εκτελέσιμη λύση. Θα δείτε επίσης πώς να **προσθέσετε σκιά σε σχήμα**, **αποθηκεύσετε το έγγραφο ως PDF**, και **εξάγετε Word σε PNG** χωρίς να αφήσετε το περιβάλλον Aspose.Words.
@@ -247,8 +243,3 @@ print(f"Files written to {os.path.abspath(output_dir)}")
 
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

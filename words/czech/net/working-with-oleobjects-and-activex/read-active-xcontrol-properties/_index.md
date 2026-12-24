@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst vlastnosti ovládacího prvku Active XControl ze souboru aplikace Word
 
 ## Zavedení
@@ -129,14 +123,3 @@ Ano, Aspose.Words pro .NET lze použít s jakýmkoli jazykem .NET, včetně VB.N
 
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 Podrobnou dokumentaci naleznete [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

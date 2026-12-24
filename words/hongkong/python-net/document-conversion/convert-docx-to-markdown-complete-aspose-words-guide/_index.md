@@ -50,10 +50,6 @@ title: 將 docx 轉換為 markdown – 完整 Aspose.Words 指南
 url: /zh-hant/python/document-conversion/convert-docx-to-markdown-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 轉換為 markdown – 完整 Aspose.Words 指南
 
 有沒有想過如何在不失去圖像品質的情況下 **convert docx to markdown**？你並不是唯一有此疑問的人。無論是遷移知識庫還是匯出報告，從 Word 檔案取得乾淨的 markdown 都是一大痛點。好消息是，只需幾行 Python 程式碼和 Aspose.Words，你就可以 **save Word as markdown**，甚至能控制圖像 DPI——是的，你可以 **set image resolution 300 dpi**，讓嵌入的圖片保持清晰。
@@ -225,8 +221,3 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 - [將 docx 儲存為 markdown – 完整 C# 指南與圖像抽取](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [在 C# 中將 Word 轉換為 Markdown – 完整指南與圖像抽取](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [儲存 Word 圖像 – 使用 Aspose 將 Word 轉換為 Markdown](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Aspose.Words के साथ जावा में फ़ॉन्ट �
 url: /hi/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में फ़ॉन्ट प्रतिस्थापन चेतावनियों को लॉग करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **फ़ॉन्ट प्रतिस्थापन चेतावनियों** को कैसे लॉग किया जाए जब कोई Word दस्तावेज़ सर्वर पर उपलब्ध नहीं होने वाले फ़ॉन्ट को खींचता है? आप अकेले नहीं हैं जो गायब फ़ॉन्ट्स के कारण चुपचाप बदलने की समस्या से जूझ रहे हैं। अच्छी खबर? Aspose.Words for Java आपको दस्तावेज़ लोड होते ही उन प्रतिस्थापनों को पकड़ने का साफ़ तरीका देता है।
@@ -279,8 +275,3 @@ Document has 3 sections.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

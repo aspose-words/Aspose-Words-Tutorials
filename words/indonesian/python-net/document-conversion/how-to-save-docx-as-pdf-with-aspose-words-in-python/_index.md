@@ -33,10 +33,6 @@ title: Cara menyimpan docx sebagai pdf dengan Aspose.Words di Python
 url: /id/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan docx sebagai pdf dengan Aspose.Words di Python
 
 Jika Anda perlu **menyimpan docx sebagai pdf** secara programatis, Aspose.Words untuk Python membuat pekerjaan ini menjadi mudah. Tutorial ini menunjukkan secara tepat cara **mengonversi Word ke pdf** sambil memberi Anda kontrol atas penanganan floating‑shape, kualitas gambar, dan nuansa konversi lainnya.
@@ -212,8 +208,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Save docx as pdf with Aspose.Words – Complete Java Guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

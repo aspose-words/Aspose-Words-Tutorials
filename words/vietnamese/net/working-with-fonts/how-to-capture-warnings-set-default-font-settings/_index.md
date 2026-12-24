@@ -23,10 +23,6 @@ title: Cách ghi lại cảnh báo – Đặt cài đặt phông chữ mặc đ�
 url: /vi/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thu Thập Cảnh Báo – Đặt Cài Đặt Phông Mặc Định
 
 **Cách thu thập cảnh báo** là nhu cầu phổ biến khi bạn làm việc với Aspose.Words, đặc biệt nếu tài liệu của bạn phụ thuộc vào các phông chữ cụ thể có thể không có trên máy đích. Đã bao giờ mở một tệp DOCX và tự hỏi tại sao bố cục lại bị lệch? Câu trả lời thường ẩn trong một cảnh báo về phông chữ bị thiếu.  
@@ -203,8 +199,3 @@ namespace CaptureWarningsDemo
 |-----------|-------------|------------|
 | **Không có cảnh báo nào xuất hiện** mặc dù bố cục trông sai | Tài liệu có thể đang sử dụng phông chữ *embedded*, mà Aspose.Words render mà không cần thay thế. | Kiểm tra `Document.HasEmbeddedFonts` và cân nhắc trích xuất các phông chữ nhúng nếu bạn cần chúng trên máy khác. |
 | **Multiple warnings for the |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

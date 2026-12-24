@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort avsnittsinnehåll
 
 ## Introduktion
@@ -122,14 +116,3 @@ Ja, Aspose.Words stöder olika Word-format, inklusive DOC, DOCX, RTF och fler, v
 ### Kan jag prova Aspose.Words för .NET gratis?
 
 Ja, du kan ladda ner en gratis provperiod [här](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 从Word文档创建PNG网格 – 步骤指南
 url: /zh/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 文档创建 PNG 网格 – 完整 C# 教程
 
 是否曾经需要从多页 Word 文件 **create png grid**，并想知道如何在不手动拼接图像的情况下实现？你并不是唯一有此需求的人。在许多报告或归档场景中，你会有一个很长的 .docx，并希望得到一张显示多页的单张图像——比如缩略图表或快速预览。
@@ -192,8 +188,3 @@ A: 页面会以原始方向渲染。如果需要旋转，可在保存前在 `Ima
 现在，你已经拥有了一套完整、可投入生产的 **create png grid** 方法，可用于任意多页 Word 文档。通过加载文档、为网格布局配置 `ImageSaveOptions`，并一次性保存，你已经掌握了从 **convert word to png** 到 **set image resolution** 再到 **save docx as png** 的全部要点。
 
 试一试，调整列数、改变 DPI，便能快速生成专业的预览页。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

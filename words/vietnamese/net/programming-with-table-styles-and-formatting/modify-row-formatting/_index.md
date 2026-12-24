@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi định dạng hàng
 
 ## Giới thiệu
@@ -121,14 +115,3 @@ Có, bạn có thể thiết lập chiều cao cố định bằng cách sử d�
 
 ### Có thể áp dụng định dạng khác nhau cho các phần khác nhau của tài liệu không?
 Chắc chắn rồi! Aspose.Words for .NET cung cấp hỗ trợ toàn diện cho việc định dạng từng phần, đoạn văn và thành phần riêng lẻ trong một tài liệu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

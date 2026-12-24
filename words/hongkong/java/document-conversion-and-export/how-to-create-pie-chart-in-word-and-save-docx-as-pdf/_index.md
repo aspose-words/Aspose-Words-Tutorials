@@ -33,10 +33,6 @@ title: 如何在 Word 中建立圓餅圖並將 docx 另存為 PDF
 url: /zh-hant/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中建立圓餅圖並將 docx 儲存為 PDF
 
 如果您需要在 Word 文件中 **create pie chart** 並且 **save docx as PDF**，本教學會完整說明。您將看到一個完整、可執行的範例，將 .docx 檔案轉換為 PDF 並嵌入圓餅圖，讓您能夠回答「how to add chart」而不必四處搜尋零散的程式碼片段。
@@ -192,8 +188,3 @@ private static Chart createPieChart(Document doc, Map<String, Double> data, Stri
 - [如何使用 Java 在 Word 文件中插入圓餅圖](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [如何在 Java 中將 Word 儲存為 PDF 並建立可存取的 PDF](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [如何使用 Java 與 Aspose.Words 在 Word 中建立圖表](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

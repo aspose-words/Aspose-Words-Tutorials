@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formrevision
 
 ## Introduktion
@@ -135,14 +129,3 @@ Ja, Aspose.Words för .NET tillhandahåller metoder för att acceptera eller avv
 
 ### Kan jag använda Aspose.Words för .NET med andra .NET-språk förutom C#?
 Absolut! Aspose.Words för .NET kan användas med alla .NET-språk, inklusive VB.NET och F#.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

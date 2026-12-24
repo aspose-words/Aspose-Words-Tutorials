@@ -22,10 +22,6 @@ title: สร้างโมเดล AI แบบกำหนดเอง – �
 url: /th/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างโมเดล AI แบบกำหนดเอง – แก้ไขย่อหน้าของ Word ใน Java
 
 เคยต้องการ **create custom AI model** ที่สามารถปรับแต่งย่อหน้าในไฟล์ Word หรือไม่? บางทีคุณอาจมีชุดสัญญาที่ฟังดูเป็นกันเองเกินไปและต้องการทำให้ข้อความเป็นทางการมากขึ้นด้วยบรรทัดโค้ดเดียว ข่าวดีคือคุณทำได้เช่นนั้น—ไม่ต้องใช้บริการภายนอก ไม่ต้องใช้ SDK ที่หนักหน่วง เพียง Aspose.Words for Java และ OpenAI‑compatible endpoint
@@ -216,8 +212,3 @@ public class LlmDemo {
 ## สรุป
 
 เราได้แสดงวิธี **create custom AI model** ด้วย Aspose.Words, เชื่อมต่อกับ OpenAI‑compatible endpoint, แล้ว **edit paragraph with AI** เพื่อ **make text more formal** โดยทำตามหกขั้นตอน—กำหนด endpoint, โหลดเอกสาร, เริ่มต้นโมเดล,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

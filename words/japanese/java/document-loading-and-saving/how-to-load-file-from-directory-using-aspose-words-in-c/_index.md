@@ -31,10 +31,6 @@ title: C#でAspose.Wordsを使用してディレクトリからファイルを�
 url: /ja/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用した C# でディレクトリからファイルをロードする方法
 
 If you need to **load file from directory** into a Word processing workflow, Aspose.Words makes it straightforward. This guide shows how to use the **default load options**, **set document encoding**, and **set load options** to suit your specific scenario.
@@ -262,8 +258,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Words で破損した docx を復元 – リカバリモードとロードオプションの設定](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [Aspose.Words for Java で RTF ロードオプションを設定して RTF ドキュメントをロードする方法](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Aspose.Words for Java で Markdown ロードオプションをマスターする](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

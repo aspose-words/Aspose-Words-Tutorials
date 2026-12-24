@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels sur les images et les formes pour Aspose.Words Java
 
 Découvrez des guides détaillés et détaillés pour les opérations sur les images et les formes avec Aspose.Words pour Java. Ces tutoriels incluent des exemples de code complets et des explications détaillées.
@@ -30,7 +24,6 @@ Dans le domaine du traitement de documents, l'intégration d'images et de formes
 
 ### [How to create a doughnut chart and insert a pie chart](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
 
-
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 ### [Comment masquer une forme dans Word avec Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
@@ -44,7 +37,6 @@ Apprenez à regrouper des formes et à définir leurs dimensions via le code.
 Apprenez à créer une forme rectangle et à regrouper des formes dans Word avec C#.
 
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
-
 
 ### [Enregistrement de pages et d'images personnalisées en Java avec les rappels Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Un tutoriel de code pour Aspose.Words Java
@@ -217,13 +209,3 @@ Apprenez à utiliser les formes personnalisées Word en C# pour insérer une for
 - [Forum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

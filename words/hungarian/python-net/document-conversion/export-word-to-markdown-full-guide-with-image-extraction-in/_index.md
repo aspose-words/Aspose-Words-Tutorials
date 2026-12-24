@@ -59,10 +59,6 @@ title: Word exportálása Markdownba – Teljes útmutató képek kinyerésével
 url: /hu/python/document-conversion/export-word-to-markdown-full-guide-with-image-extraction-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word exportálása Markdown-be – Teljes útmutató képek kinyerésével Pythonban
 
 Gondolkodtál már azon, hogyan **exportálhatod a Word-öt markdown-be** anélkül, hogy elveszítenéd a dokumentumban beágyazott képeket? Nem vagy egyedül – a fejlesztők folyamatosan keresik a fájdalommentes megoldást a `.docx`-ről tiszta markdown-re való átvitelre, miközben minden képet érintetlenül hagynak.  
@@ -287,17 +283,10 @@ Mi a következő lépés? Próbálj meg egy lépést hozzáadni, amely a Pillow�
 
 Van visszajelzésed vagy elakadtál? Hagyj egy megjegyzést alább – jó kódolást!
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

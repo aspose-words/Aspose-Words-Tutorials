@@ -36,10 +36,6 @@ title: Criar documento Word programaticamente – adicionar controle de conteúd
 url: /pt/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento Word programaticamente – adicionar controle de conteúdo e placeholder
 
 Se você precisa **create word document programmatically**, este tutorial mostra uma solução completa, pronta‑para‑executar. Você verá como **add content control to word**, dar-lhe um título significativo e **set placeholder text word** para que os usuários finais possam preencher os dados mais tarde.
@@ -231,8 +227,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar novo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Criar um documento Word com tabela usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

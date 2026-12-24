@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделить документ Word по диапазону страниц
 
 ## Введение
@@ -98,15 +92,3 @@ Aspose.Words предоставляет различные методы для �
 ### Поддерживает ли Aspose.Words for .NET другие форматы, помимо DOCX?
 
 Конечно! Aspose.Words для .NET поддерживает широкий спектр форматов, включая DOC, PDF, HTML и другие.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

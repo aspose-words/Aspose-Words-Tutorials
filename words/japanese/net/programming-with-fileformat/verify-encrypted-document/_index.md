@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 暗号化されたWord文書を検証する
 
 ## Aspose.Words for .NET を使用して暗号化された Word 文書を検証する
@@ -82,14 +76,3 @@ Aspose.Words for .NET は、.NET アプリケーション内で Word 文書を�
 
 ### さらに詳しい例やドキュメントはどこで見つかりますか?
 包括的なドキュメントと例については、 [Aspose.Words for .NET ドキュメント ページ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

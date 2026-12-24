@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Batas dan Bayangan ke Paragraf di Dokumen Word
 
 ## Perkenalan
@@ -131,15 +125,3 @@ Ya, Anda dapat menerapkan batas dan bayangan ke rangkaian teks tertentu mengguna
 
 ### Bisakah saya mengotomatiskan proses ini untuk beberapa paragraf?  
 Tentu saja! Anda dapat mengulang paragraf dan menerapkan pengaturan batas dan bayangan yang sama secara terprogram.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

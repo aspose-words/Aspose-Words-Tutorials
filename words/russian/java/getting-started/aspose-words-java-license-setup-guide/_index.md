@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Настройка лицензии Java Aspose.Words: файловые и потоковые методы
 
 ## Введение
@@ -167,13 +160,3 @@ try (FileInputStream myStream = new FileInputStream("YOUR_DOCUMENT_DIRECTORY/Asp
 - [Форум поддержки сообщества](https://forum.aspose.com/c/words/10)
 
 Начните свое путешествие с Aspose.Words Java сегодня и откройте для себя мощные возможности обработки документов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

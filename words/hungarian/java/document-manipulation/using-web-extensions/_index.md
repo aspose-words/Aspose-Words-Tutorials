@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Webbővítmények használata az Aspose.Words Java-ban
-
 
 ## Bevezetés a webbővítmények használatába az Aspose.Words Java-ban
 
@@ -112,14 +105,3 @@ Bár az Aspose.Words for Java robusztus támogatást nyújt a webbővítményekh
 ### Hogyan találok további információkat és forrásokat a webbővítmények használatáról az Aspose.Words for Java-ban?
 
 A webbővítmények Aspose.Words for Java-ban történő használatáról részletes dokumentációt és forrásokat az Aspose dokumentációjában talál a következő címen: [itt](https://reference.aspose.com/words/java/)Részletes információkat, példákat és útmutatást nyújt a webbővítményekkel való munkához, hogy javítsa a dokumentum funkcionalitását.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

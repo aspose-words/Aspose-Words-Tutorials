@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man optimerar Excel-filer med Aspose.Words för Java: Komprimera och dela arbetsböcker effektivt
 
 ## Introduktion
@@ -185,13 +178,3 @@ Genom att följa den här guiden har du lärt dig hur du komprimerar och delar W
 - **Supportforum:** [Aspose Community Forum](https://forum.aspose.com/c/words/10)
 
 Genom att utnyttja dessa resurser kan du ytterligare förbättra din förståelse och användning av Aspose.Words för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hur man exploderar ett pajsegment i Java – Aspose.Words-diagramhandledn
 url: /sv/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exploderar en pajskiva i Java – Aspose.Words-diagramhandledning
 
 Om du behöver veta **hur man exploderar en pajskiva** i ett Word‑dokument med Java, så har den här handledningen dig täckt. Vi visar också **hur man lägger till ledarlinjer till paj**‑diagram, **java create word chart**‑objekt, och **anpassar pajdiagram‑skivor** för ett polerat resultat. I slutet av guiden har du ett komplett, körbart exempel som du kan lägga in i vilket Java‑projekt som helst.
@@ -245,8 +241,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hur man laddar Word‑dokument med Aspose.Words Java: Omfattande guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

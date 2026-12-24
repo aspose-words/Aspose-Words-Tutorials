@@ -24,10 +24,6 @@ title: aspose words loadoptions – Восстановление поврежд�
 url: /ru/java/document-loading-and-saving/aspose-words-loadoptions-recover-corrupted-word-docs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose words loadoptions – Восстановление повреждённых Word‑документов в Java
 
 Когда‑нибудь пытались открыть Word‑файл, который вдруг отказывается загружаться? Это ощущение, когда клиент присылает вам **corrupted docx**, а вы не знаете, можно ли его спасти. Хорошая новость? С помощью **aspose words loadoptions** вы можете точно указать Aspose.Words, как вести себя при повреждённом документе: бросать исключение или попытаться выполнить тихий ремонт.  
@@ -174,8 +170,3 @@ Aspose.Words не предоставляет гранулярных перекл
 Готовы пойти дальше? Попробуйте заменить `RecoveryMode.STRICT` на `REPAIR` в пакетной задаче или расширьте пример, чтобы автоматически сохранять отремонтированный файл в безопасную папку. Возможностей бесконечно много, и с Aspose.Words вы готовы справиться даже с самыми коварными глюками Word‑файлов.
 
 Счастливого кодинга, и пусть ваши документы всегда загружаются без проблем!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

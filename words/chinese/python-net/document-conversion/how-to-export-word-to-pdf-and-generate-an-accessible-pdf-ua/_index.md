@@ -47,10 +47,6 @@ title: 如何将 Word 导出为 PDF 并生成可访问的 PDF/UA
 url: /zh/python/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Word 导出为 PDF 并生成可访问的 PDF/UA
 
 如果您需要在保持文件可访问性的前提下将 Word 导出为 PDF，本指南将展示如何使用 Aspose.Words 完成此操作。您将学习如何加载 Word 文档、将 docx 转换为 PDF，以及仅用几行代码生成可访问的 PDF/UA。
@@ -232,8 +228,3 @@ Saved plain PDF to 'YOUR_DIRECTORY\plain.pdf'.
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
 - [Export Word Document Structure to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

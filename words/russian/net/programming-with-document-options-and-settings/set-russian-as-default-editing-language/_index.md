@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить русский язык как язык редактирования по умолчанию
 
 ## Введение
@@ -122,15 +116,3 @@ Aspose.Words for .NET — мощная библиотека для програ�
 ### Как я могу получить поддержку по Aspose.Words для .NET?
 
 Вы можете получить поддержку от [Поддержка Aspose](https://forum.aspose.com/c/words/8) форум, где вы можете задать вопросы и получить помощь от сообщества и разработчиков Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

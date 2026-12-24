@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deteksi Format File Dokumen
 
 ## Perkenalan
@@ -180,15 +174,3 @@ Anda bisa mendapatkan lisensi sementara dari [Aspose Pembelian](https://purchase
 
 ### Di mana saya dapat menemukan dokumentasi untuk Aspose.Words?
 Dokumentasi untuk Aspose.Words dapat ditemukan [Di Sini](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

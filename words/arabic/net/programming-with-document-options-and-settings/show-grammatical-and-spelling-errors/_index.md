@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إظهار الأخطاء النحوية والإملائية
 
 ## مقدمة
@@ -105,15 +99,3 @@ Aspose.Words for .NET هي مكتبة قوية تمكن المطورين من إ
 
 ### أين يمكنني العثور على الوثائق الخاصة بـ Aspose.Words لـ .NET؟
 الوثائق متاحة [هنا](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

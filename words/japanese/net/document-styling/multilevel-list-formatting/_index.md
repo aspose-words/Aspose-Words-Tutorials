@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で Word に多階層リストを作成する
 この例では、Aspose.Words for .NET を使用して Word 文書に多階層リストを作成する方法を示します。新しい文書と DocumentBuilder インスタンスを初期化し、番号付け書式を適用し、メイン項目とサブ項目を作成し、文書を .docx ファイルとして保存します。ステップバイステップのガイドに従って、番号付きリストを使用して文書を効率的に書式設定してください。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 Aspose.Words for .NET を使用するには、次の手順に従います。
 1. ライブラリをダウンロードするには、 [Aspose.Words for .NET のダウンロード ページ](https://www。aspose.com/downloads/words/net).
@@ -37,16 +25,6 @@ Aspose.Words for .NET を使用するには、次の手順に従います。
 4. ライセンスの適用（オプション）:  
    フルバージョンを使用するには、 [ライセンスを適用する](https://purchase.aspose.com/temporary-license/) または [無料トライアル](https://releases。aspose.com/words/net/).  
 
-
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

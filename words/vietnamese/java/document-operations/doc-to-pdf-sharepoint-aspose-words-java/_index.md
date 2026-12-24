@@ -11,12 +11,6 @@ url: /vi/java/document-operations/doc-to-pdf-sharepoint-aspose-words-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang PDF trong SharePoint bằng Aspose.Words cho Java
 
 ## การแนะนำ
@@ -49,7 +43,6 @@ Chuyển đổi một tài liếu Word (DOC hoặc DOCX) sang PDF tếo ra một
 - **Scalable** – Khả năng mở rộng – phù hợp cho chuyển đổi tếp đơn hoặc các công viếc batt quy mô lớn.
 
 ## ข้อกำหนดเบื้องต้น
-
 
 - ระบบปฏิบัติการ Java8+ (IntelliJ IDEA, Eclipse, VSCode)
 - คุณสามารถเลือก SharePoint ได้จากทุกที่
@@ -222,11 +215,3 @@ Bạn đã có một giải pháp hoàn chỉnh, sẵn sàng cho sản xuất đ
 **Last Updated:** **Cập nhật lần cuối:** 2026-02-14  
 **Tested With:** **Kiểm tra với:** Aspose.Words 25.3 for Java  
 **Author:** **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

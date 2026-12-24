@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός Τοπικών Ρυθμίσεων σε Επίπεδο Πεδίου
 
 ## Εισαγωγή
@@ -108,14 +102,3 @@ builder.Document.Save(dataDir + "WorkingWithFields.SpecifyLocaleAtFieldLevel.doc
 ### Πώς μπορώ να ενημερώσω τη βιβλιοθήκη Aspose.Words στην πιο πρόσφατη έκδοση;
 
 Μπορείτε να κατεβάσετε την τελευταία έκδοση του Aspose.Words για .NET από το [σελίδα λήψης](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

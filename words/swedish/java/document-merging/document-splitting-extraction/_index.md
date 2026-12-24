@@ -7,12 +7,7 @@ weight: 14
 url: /sv/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentdelning och extrahering
-
 
 ## Introduktion
 
@@ -117,9 +112,3 @@ Ja, Aspose.Words för Java kan extrahera text från skannade dokument med OCR-fu
 ### Var kan jag komma åt dokumentationen för Aspose.Words för Java?
 
  Du kan hitta dokumentationen för Aspose.Words för Java[här](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

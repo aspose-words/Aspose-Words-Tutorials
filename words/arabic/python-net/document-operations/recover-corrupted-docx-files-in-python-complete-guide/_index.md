@@ -60,10 +60,6 @@ title: استعادة ملفات DOCX التالفة في بايثون – دل�
 url: /ar/python/document-operations/recover-corrupted-docx-files-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة ملفات DOCX التالفة في بايثون – دليل شامل
 
 هل تحتاج إلى **استعادة ملفات DOCX التالفة** دون حدوث استثناء؟ لست وحدك—العديد من المطورين يواجهون مشكلة عندما يتلف مستند Word أثناء النقل أو التعديل. لحسن الحظ، توفر Aspose.Words for Python وضع استعادة مدمج يتيح لك **فتح DOCX تالف** والاستمرار في العمل مع المحتوى. في هذا الدليل خطوة بخطوة سنستعرض الشيفرة الدقيقة التي تحتاجها **لتحميل docx مع الاستعادة**، نشرح لماذا كل إعداد مهم، ونظهر لك كيفية التحقق من أن المستند تم تحميله بنجاح.
@@ -290,8 +286,3 @@ if __name__ == "__main__":
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /zh-hant/java/document-conversion-and-export/using-office-math-objects/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用 Office 數學物件
 
 ## 在 Aspose.Words for Java 中使用 Office 數學物件的簡介
@@ -62,7 +56,6 @@ Office Math 物件代表 Microsoft Office 使用的豐富方程式格式。Aspos
 Document doc = new Document("Your Directory Path" + "OfficeMath.docx");
 ```
 
-
 ### 步驟 2：存取 Office Math 物件
 
 取得第一個 `OfficeMath` 節點（若有多個可稍後迴圈）：
@@ -86,7 +79,6 @@ officeMath.setDisplayType(OfficeMathDisplayType.DISPLAY);
 ```java
 officeMath.setJustification(OfficeMathJustification.LEFT);
 ```
-
 
 ### 步驟 5：儲存已修改的文件
 
@@ -139,11 +131,3 @@ A: 您可從官方網站下載最新版本： [Download Aspose.Words for Java](h
 **最後更新：** 2025-12-15  
 **測試環境：** Aspose.Words for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

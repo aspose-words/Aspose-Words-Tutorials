@@ -56,10 +56,6 @@ title: كيفية إنشاء زر أمر ActiveX في جافا
 url: /ar/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء زر أمر ActiveX في Java
 
 إذا كنت بحاجة إلى **إنشاء زر أمر ActiveX** في مستند Word باستخدام Java، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى مثالًا كاملاً قابلاً للتنفيذ **يضيف زر أمر برمجيًا**، ويضعه باستخدام `setLeft` و `setTop`، ويحفظ النتيجة كملف `.docx`.
@@ -228,8 +224,3 @@ public class ActiveXButtonDemo {
 - [إدراج كائنات OLE وعناصر التحكم ActiveX في مستندات Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [إنشاء شكل مستطيل في Word باستخدام Java – دليل كامل](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

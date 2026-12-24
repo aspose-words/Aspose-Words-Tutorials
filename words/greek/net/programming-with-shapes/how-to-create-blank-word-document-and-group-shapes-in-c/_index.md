@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε κενό έγγραφο Word κα�
 url: /el/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κενό έγγραφο Word και να ομαδοποιήσετε σχήματα σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε κενό έγγραφο Word** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε πώς να **προσθέσετε σχήμα ορθογωνίου**, **εισάγετε σχήμα εικόνας**, και **ομαδοποιήσετε πολλαπλά σχήματα** ώστε να συμπεριφέρονται ως ένα ενιαίο αντικείμενο όταν **προσθέσετε εικόνα στο Word** αργότερα.
@@ -230,8 +226,3 @@ class Program
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

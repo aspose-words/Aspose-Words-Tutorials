@@ -24,10 +24,6 @@ title: Maak een toegankelijke PDF van Word met Python – Stapsgewijze handleidi
 url: /nl/python/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Toegankelijke PDF van Word met Python – Stapsgewijze Gids
 
 Heb je ooit een **toegankelijke pdf** moeten maken van een Word‑bestand, maar wist je niet welke bibliotheek je document compliant‑klaar zou houden? Je bent niet de enige. In deze tutorial lopen we stap voor stap door het converteren van een `.docx` naar een **PDF/UA‑1**‑document met Aspose.Words voor Python, zodat je **word naar pdf kunt converteren**, **docx als pdf kunt opslaan**, en **docx naar pdf kunt exporteren** zonder de toegankelijkheid te breken.
@@ -205,8 +201,3 @@ Je zou een groen vinkje moeten zien dat bevestigt dat het bestand is geschreven.
 ## Conclusie
 
 We hebben zojuist **toegankelijke PDF**‑bestanden gemaakt van Word‑documenten met Python, en alles behandeld van installatie tot verificatie. Het script toont een nette manier om **word naar pdf te converteren**, **docx als pdf op te slaan**, en **docx naar pdf te exporteren** terwijl het voldoet aan PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

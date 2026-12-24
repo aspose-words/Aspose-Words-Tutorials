@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Küçük Resim Oluşturma
-
 
 ## Belge Küçük Resmi Oluşturmaya Giriş
 
@@ -91,14 +84,3 @@ Evet, Aspose.Words for Java ticari kullanım için geçerli bir lisans gerektiri
 ### Aspose.Words for Java için ek belgeleri nerede bulabilirim?
 
 Aspose.Words for Java dokümantasyon sayfasında kapsamlı dokümantasyon ve API referansları bulabilirsiniz [Burada](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

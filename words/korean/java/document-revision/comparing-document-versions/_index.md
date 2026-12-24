@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 버전 비교
 
 ## 소개
@@ -27,7 +21,6 @@ Word 문서를 프로그래밍 방식으로 작업할 때 두 문서 버전을 �
 2. Java용 Aspose.Words: 다운로드 [최신 버전은 여기](https://releases.aspose.com/words/java/).  
 3. 통합 개발 환경(IDE): IntelliJ IDEA나 Eclipse 등 원하는 Java IDE를 사용하세요.
 4. Aspose 라이센스: 다음을 얻을 수 있습니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 모든 기능을 사용해보거나 무료 체험판을 이용해 보세요.
-
 
 ## 패키지 가져오기
 
@@ -56,7 +49,6 @@ import java.util.Date;
 
 2. IDE에서 프로젝트를 열고 Aspose.Words 라이브러리가 클래스 경로에 올바르게 추가되었는지 확인하세요.
 
-
 ## 2단계: Word 문서 로드
 
 두 개의 Word 문서를 비교하려면 다음을 사용하여 응용 프로그램에 로드해야 합니다. `Document` 수업.
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`이 변수는 Word 문서가 들어 있는 폴더의 경로를 보관합니다.
 - `DocumentA.doc` 그리고 `DocumentB.doc`: 이것을 실제 파일 이름으로 바꾸세요.
-
 
 ## 3단계: 문서 비교
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`: 문서 간의 개정 횟수(차이점)를 센다.
 - 콘솔은 개수에 따라 문서가 동일한지 여부를 인쇄합니다.
 
-
 ## 5단계: 비교된 문서 저장(선택 사항)
 
 비교한 문서를 수정 사항과 함께 저장하고 싶다면 쉽게 저장할 수 있습니다.
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - 그만큼 `save` 이 방법은 수정 사항을 새 파일에 기록하고 수정 사항을 보존합니다.
-
 
 ## 결론
 
@@ -129,14 +118,3 @@ Aspose.Words for Java를 사용하면 Word 문서를 프로그래밍 방식으�
 
 ### 비교하는 동안 서식 차이는 어떻게 되나요?  
 Aspose.Words는 사용자의 설정에 따라 서식 변경 사항을 감지하여 수정 사항으로 표시할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Jak podepsat soubory docx pomocí certifikátu PFX – průvodce krok za 
 url: /cs/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podepsat soubory docx pomocí certifikátu PFX – krok za krokem průvodce
 
 Pokud potřebujete **how to sign docx** soubory programově, tento průvodce vám ukáže přesné kroky. Naučíte se, jak **sign document pfx** soubory, nakonfigurovat XAdES‑EPES a vytvořit ověřitelný výstup DOCX – vše v čistém Javě.
@@ -250,8 +246,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Podepsat Word dokument](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Podepsat dokument](/words/hindi/net/programming-with-digital-signatures/sign-document/)
 - [Podepsat dokument](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ अनुमतियाँ प्रबंधित करना
-
 
 ## परिचय
 
@@ -102,13 +95,3 @@ doc.save("unprotected_document.docx");
 अब जब आपको Aspose.Words for Java का उपयोग करके दस्तावेज़ अनुमतियों को प्रबंधित करने की ठोस समझ हो गई है, तो इस ज्ञान को व्यवहार में लाने का समय आ गया है। अपनी दस्तावेज़ प्रबंधन प्रक्रियाओं को बेहतर बनाएँ और अपने डेटा को आसानी से सुरक्षित रखें।
 
 याद रखें, दस्तावेज़ सुरक्षा एक सतत प्रक्रिया है, इसलिए सतर्क रहें और अपने मूल्यवान दस्तावेज़ों की सुरक्षा के लिए Aspose.Words for Java द्वारा दी गई शक्तिशाली सुविधाओं का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

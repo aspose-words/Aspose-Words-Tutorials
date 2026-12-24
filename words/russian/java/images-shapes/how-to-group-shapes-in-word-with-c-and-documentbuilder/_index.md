@@ -68,10 +68,6 @@ title: Как группировать фигуры в Word с помощью C#
 url: /ru/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как группировать фигуры в Word с помощью C# и DocumentBuilder
 
 Если вам нужно **группировать фигуры в Word** из C#‑приложения, этот учебник покажет, как это сделать. Вы увидите, как *вставить прямоугольник*, объединить несколько рисунков в одну группу и, наконец, **создать пустой файл Word**, содержащий сгруппированные объекты.
@@ -290,8 +286,3 @@ static Document CreateBlankWordFile()
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

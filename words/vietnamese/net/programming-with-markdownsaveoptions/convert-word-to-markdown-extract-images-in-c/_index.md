@@ -23,10 +23,6 @@ title: Chuyển đổi Word sang Markdown – Trích xuất hình ảnh trong C#
 url: /vi/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang Markdown – Trích xuất Hình ảnh trong C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **chuyển đổi Word sang Markdown** đồng thời lấy mọi hình ảnh ra khỏi tệp `.docx` chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một phiên bản markdown sạch sẽ của hợp đồng, bài blog, hoặc tài liệu kỹ thuật được viết ban đầu bằng Word. Tin tốt là gì? Với Aspose.Words for .NET, bạn có thể thực hiện điều này chỉ trong vài dòng code, và sẽ nhận được một tệp markdown *cộng với* một thư mục chứa các hình ảnh gốc.
@@ -210,8 +206,3 @@ Nếu bạn muốn mở rộng, hãy cân nhắc:
 Hãy thoải mái thử nghiệm—thay đổi logic callback, tinh chỉnh tùy chọn lưu, hoặc tích hợp vào một pipeline tài liệu lớn hơn. Bầu trời là giới hạn, và giờ bạn đã có nền tảng vững chắc cho bất kỳ dự án **tạo markdown từ word** nào.
 
 Chúc lập trình vui vẻ, và mong markdown của bạn luôn sạch sẽ, hình ảnh luôn được tìm thấy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

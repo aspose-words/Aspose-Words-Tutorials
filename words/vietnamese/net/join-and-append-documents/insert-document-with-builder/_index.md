@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Tài Liệu Với Builder
 
 ## Giới thiệu
@@ -130,14 +124,3 @@ Hoàn toàn có thể! Phương pháp được mô tả có thể được tích
 
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ ở đâu?  
 Để biết thêm thông tin, bạn có thể kiểm tra [tài liệu](https://reference.aspose.com/words/net/), hoặc ghé thăm [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8) để được hỗ trợ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Word を Markdown にエクスポート – Python で画像抽出を行�
 url: /ja/python/document-conversion/export-word-to-markdown-full-guide-with-image-extraction-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Word to Markdown – Full Guide with Image Extraction in Python
 
 Word 文書から画像を失わずに **export Word to markdown** したいと思ったことはありませんか？同じ悩みを抱える開発者は多く、`.docx` からクリーンな markdown へ、埋め込まれた画像をすべて保持したまま移行したいという要望が頻繁に寄せられます。  
@@ -291,8 +287,3 @@ if __name__ == "__main__":
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

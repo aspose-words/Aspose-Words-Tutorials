@@ -25,10 +25,6 @@ title: markdown‑afbeeldingsrelatief pad – Converteer Word naar Markdown
 url: /nl/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown-afbeeldingsrelatief pad – Word naar Markdown converteren
 
 Heb je ooit een **markdown image relative path** nodig gehad terwijl je **convert Word to markdown**? Je bent niet de enige. De meeste ontwikkelaars lopen tegen een probleem aan wanneer de gegenereerde Markdown naar afbeeldingen in een platte map wijst, waardoor de relatieve linkstructuur die je verwacht in een statische site of een GitHub-repo wordt verbroken.
@@ -184,8 +180,3 @@ Je hebt nu een volledig functioneel C#‑programma dat **converts Word to markdo
 Volgende stappen? Probeer de gegenereerde markdown te gebruiken in een statische site‑generator zoals Hugo of Jekyll, of experimenteer met de callback om afbeeldingen direct als Base64‑strings in te sluiten. Als je tegen randgevallen aanloopt — bijvoorbeeld SVG‑afbeeldingen of uitzonderlijk grote bestanden — raad dan terug naar de tabel “Veelvoorkomende valkuilen”; een kleine aanpassing lost het meestal op.
 
 Veel plezier met coderen, en moge je markdown altijd naar de juiste map wijzen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

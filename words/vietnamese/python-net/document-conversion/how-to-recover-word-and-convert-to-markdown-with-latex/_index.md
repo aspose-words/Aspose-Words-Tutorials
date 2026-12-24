@@ -37,10 +37,6 @@ title: Cách khôi phục Word và chuyển sang Markdown với LaTeX
 url: /vi/python/document-conversion/how-to-recover-word-and-convert-to-markdown-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách khôi phục Word và chuyển sang Markdown với LaTeX
 
 Nếu bạn cần **cách khôi phục Word** các tệp từ chối mở, hướng dẫn này cho bạn một giải pháp trong một tệp duy nhất, đồng thời chuyển đổi tài liệu sang Markdown và xuất mọi phương trình dưới dạng LaTeX. Dù nguồn `.docx` bị hỏng một phần hay chỉ cần thay đổi định dạng, các bước dưới đây sẽ giúp bạn có được một tệp `.md` sạch trong vài phút.
@@ -183,8 +179,3 @@ Tiếp theo, khám phá các chủ đề liên quan như **save document as mark
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Chuyển Word sang Markdown trong C# – Xuất phương trình dưới dạng LaTeX](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

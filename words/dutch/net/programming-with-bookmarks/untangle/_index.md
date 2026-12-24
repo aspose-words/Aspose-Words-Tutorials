@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontwarren in Word-document
 
 ## Invoering
@@ -118,14 +112,3 @@ U kunt de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/words/8) voor 
 ### Heb ik een licentie nodig om Aspose.Words voor .NET te gebruiken?
 
 Ja, Aspose.Words voor .NET vereist een licentie voor volledige functionaliteit. U kunt een licentie aanschaffen. [hier](https://purchase.aspose.com/buy) of vraag een [tijdelijke licentie](https://purchase.aspose.com/temporary-license) voor evaluatiedoeleinden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

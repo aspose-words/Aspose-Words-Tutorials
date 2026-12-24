@@ -45,10 +45,6 @@ title: docx를 markdown으로 변환 – 이미지 추출을 포함한 파이썬
 url: /ko/python/document-conversion/convert-docx-to-markdown-complete-python-guide-with-image-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 변환 – 이미지 추출이 포함된 완전한 Python 가이드
 
 Word 파일에 삽입된 그림을 잃지 않고 **docx를 markdown으로 변환**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 변환 과정에서 이미지가 사라져 markdown에 깨진 링크가 남거나, 최악의 경우 이미지가 전혀 표시되지 않는 문제에 부딪히곤 합니다.  
@@ -235,8 +231,3 @@ for doc_path in glob.glob("YOUR_DIRECTORY/*.docx"):
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

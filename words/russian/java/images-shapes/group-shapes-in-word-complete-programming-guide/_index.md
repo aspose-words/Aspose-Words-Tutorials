@@ -50,10 +50,6 @@ title: Группировка фигур в Word — полное руково�
 url: /ru/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Группировка фигур в Word – полное руководство по программированию
 
 Если вам нужно **группировать фигуры в Word**, это руководство проведёт вас через весь процесс с использованием Java и Aspose.Words. Вы узнаете, как **создать пустой документ Word**, **создать прямоугольную фигуру**, **задать размеры фигуры** и, наконец, **группировать несколько фигур**, чтобы они вели себя как один объект.
@@ -230,8 +226,3 @@ public class GroupShapesDemo {
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

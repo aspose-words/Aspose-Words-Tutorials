@@ -52,10 +52,6 @@ title: Πώς να δημιουργήσετε ένα έγγραφο Word με δ
 url: /el/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα έγγραφο Word με διάγραμμα πίτας σε Java
 
 Αν χρειάζεστε **να δημιουργήσετε ένα έγγραφο Word** που οπτικοποιεί δεδομένα, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με το Aspose.Words for Java. Θα μάθετε να εισάγετε ένα διάγραμμα πίτας, να «εκτοξεύετε» ένα τμήμα, να περιστρέφετε το διάγραμμα και τελικά **να δημιουργήσετε ένα αρχείο Word** που μπορείτε να ανοίξετε στο Microsoft Word.
@@ -222,8 +218,3 @@ chart.getSeries().get(0).getPoints().get(0).getFormat().getFill().setForeColor(C
 - [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας το Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Καταγραφή Αλλαγών σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words Java: Πλήρης Οδηγός για Αναθεωρήσεις Εγγράφου](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

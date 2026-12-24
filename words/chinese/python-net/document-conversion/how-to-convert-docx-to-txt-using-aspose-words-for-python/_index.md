@@ -55,10 +55,6 @@ title: 如何使用 Aspose.Words for Python 将 docx 转换为 txt
 url: /zh/python/document-conversion/how-to-convert-docx-to-txt-using-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Python 将 docx 转换为 txt 的方法
 
 如果您需要 **how to convert docx to txt**，本指南为您提供一个完整、可直接运行的解决方案。您将看到如何加载 Word 文件、配置纯文本选项，并将任何嵌入的公式导出为 LaTeX 标记。相同的方法还可以让您在一次调用中 **convert word document to plain text**，从而将其集成到批处理作业或 Web 服务中。
@@ -219,8 +215,3 @@ for file in pathlib.Path("batch_input").glob("*.docx"):
 - [如何使用 Aspose.Words 在 Python 中将 docx 转换为 txt](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
 - [将 docx 转换为 txt 并将 Word 公式导出为 LaTeX – 完整指南](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [docx 转 txt – 将 Word 保存为纯文本的完整指南](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

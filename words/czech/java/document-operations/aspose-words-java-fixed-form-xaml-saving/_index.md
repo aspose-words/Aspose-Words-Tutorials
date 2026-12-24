@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Words v Javě pro ukládání dokumentů XAML s pevnou formou
 
 ## Zavedení
@@ -228,13 +221,3 @@ Zabalte bloky kódu do příkazů try-catch, abyste mohli efektivně spravovat a
 
 **3. Mohu používat Aspose.Words pro Javu bez licence?**
 Ano, ale budete se setkávat s omezeními, jako jsou vodoznaky na dokumentech. Zvažte žádost o [dočasná licence](https://purchase.aspose.com/temporary-license/) v případě potřeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: วิธีส่งออกสมการ Office ไปเป็น L
 url: /th/python/document-conversion/how-to-export-office-math-to-latex-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก Office Math ไปยัง LaTeX ด้วย Python
 
 หากคุณต้องการส่งออก Office Math ไปยัง LaTeX คำแนะนำนี้จะแสดงวิธีการส่งออกสมการจาก Word ด้วย Aspose.Words for Python คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งแปลงไฟล์ `.docx` ที่มีวัตถุ Office Math เป็นโค้ด LaTeX แบบข้อความธรรมดา
@@ -185,7 +181,6 @@ if __name__ == "__main__":
     OUTPUT_PATH = "
 ```
 
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
@@ -193,8 +188,3 @@ if __name__ == "__main__":
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save docx as txt – Export Equations to LaTeX with Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

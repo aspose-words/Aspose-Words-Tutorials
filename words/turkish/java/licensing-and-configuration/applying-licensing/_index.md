@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'e Lisans Başvurusu
-
 
 Bu eğitimde, Aspose.Words for Java'ya lisanslama uygulama sürecinde size yol göstereceğiz. Lisanslama, Aspose.Words'ün tüm potansiyelini açığa çıkarmak ve uygulamanızın herhangi bir sınırlama olmadan kullanabilmesini sağlamak için olmazsa olmazdır. Size gerekli kaynak kodunu sağlayacağız ve lisanslamayı etkili bir şekilde nasıl kuracağınız konusunda size rehberlik edeceğiz.
 
@@ -111,7 +104,6 @@ Akıştan Lisans Uygula
 
 Bu eğitimde, Java için Aspose.Words'e lisanslama uygulamak için gerekli adımları ele aldık. Lisanslama, bu güçlü kütüphanenin tüm potansiyelini açığa çıkarmak için hayati önem taşır. Artık, Java uygulamalarınızda Word belgeleri oluşturabilir, düzenleyebilir ve işleyebilirsiniz.
 
-
 ## SSS
 
 ### Aspose.Words for Java için geçici lisansı nasıl alabilirim?
@@ -130,15 +122,3 @@ Aspose.Words for Java, en son Java sürümleriyle uyumluluğun sağlanması içi
 Evet, Aspose.Words for Java belgelerinde örnek projeler ve kod örnekleri bulabilirsiniz.
 
 Artık Aspose.Words for Java'ya lisanslama uygulama konusunda kapsamlı bir anlayışa sahip olduğunuza göre, Java uygulamalarınızda belge işleme için güçlü özelliklerini kullanmaya başlayabilirsiniz.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

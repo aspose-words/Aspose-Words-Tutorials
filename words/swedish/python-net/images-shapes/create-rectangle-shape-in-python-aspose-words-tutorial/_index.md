@@ -31,10 +31,6 @@ title: Skapa rektangelform i Python – Aspose.Words-handledning
 url: /sv/python/images-shapes/create-rectangle-shape-in-python-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa rektangulär form i Python – Aspose.Words‑handledning
 
 Har du någonsin undrat **hur man skapar en rektangulär form** i ett Word‑dokument medan du kodar i Python? Du är inte ensam. Många utvecklare stöter på problem när de behöver ett snabbt visuellt element—som en färgad ruta med en subtil skugga—och sedan exporterar hela saken som en PDF.  
@@ -230,8 +226,3 @@ Vi har gått igenom varje steg som behövs för att **skapa rektangulär form** 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Skapa Word‑dokument Java – Lägg till rektangulär form med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить поле формы флажка в документ Word
 
 ## Введение
@@ -119,15 +113,3 @@ Aspose.Words для .NET — это мощная библиотека, кото�
 ### Где я могу найти больше руководств по Aspose.Words для .NET?
 
 Вы можете найти подробные руководства и документацию на [Страница документации Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

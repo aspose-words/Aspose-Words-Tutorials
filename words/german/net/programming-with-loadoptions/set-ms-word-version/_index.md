@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Word-Version festlegen
 
 ## Einführung
@@ -94,15 +88,3 @@ Ja, Aspose.Words ist eine umfassende Bibliothek, mit der Sie fast alle Aspekte v
 
 ### Wo finde ich weitere Beispiele und Dokumentation?
 Schauen Sie sich die [Dokumentation](https://reference.aspose.com/words/net/) für weitere Beispiele und ausführliche Informationen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

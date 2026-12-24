@@ -51,10 +51,6 @@ title: 如何使用 Java 儲存 DOCX 檔案 – 插入內容控制指南
 url: /zh-hant/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 儲存 DOCX 檔案 – 插入內容控制指南
 
 如何儲存 docx 檔案是需要即時產生 Word 文件的 Java 開發人員常見的障礙。如果你也想了解 **如何新增內容控制**，你來對地方了——本教學將在一個可執行的範例中一步步說明這兩項工作。
@@ -262,8 +258,3 @@ public class InsertContentControlDemo {
 - [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [如何使用 Aspose.Words for Java 將文件儲存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [如何使用 Aspose.Words for Java 載入 HTML 並儲存為 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Jak načíst soubor z adresáře pomocí Aspose.Words v C#
 url: /cs/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst soubor ze složky pomocí Aspose.Words v C#
 
 Pokud potřebujete **načíst soubor ze složky** do pracovního postupu zpracování Wordu, Aspose.Words to usnadňuje. Tento průvodce ukazuje, jak použít **default load options**, **set document encoding** a **set load options** podle vašeho konkrétního scénáře.
@@ -253,8 +249,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [obnovit poškozený docx pomocí Aspose.Words – nastavit režim obnovy a load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [Jak načíst RTF dokumenty s konfigurací RTF Load Options v Aspose.Words pro Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Mistrovství v Markdown Load Options s Aspose.Words pro Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

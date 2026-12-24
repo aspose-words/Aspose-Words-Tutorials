@@ -55,10 +55,6 @@ title: Lưu Word dưới dạng Markdown với Aspose.Words cho Python – hư�
 url: /vi/python/document-conversion/save-word-as-markdown-with-aspose-words-for-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word thành Markdown với Aspose.Words cho Python – hướng dẫn đầy đủ
 
 Nếu bạn cần **lưu Word thành Markdown**, hướng dẫn này sẽ cho bạn một giải pháp sẵn sàng chạy. Bạn sẽ thấy cách chuyển đổi tệp DOCX sang tệp markdown (`.md`), xuất Word sang markdown, và xử lý các đoạn văn trống theo cách mà hầu hết các công cụ tài liệu mong đợi. Khi kết thúc hướng dẫn, bạn có thể chạy một script Python duy nhất để tạo markdown sạch sẽ từ bất kỳ tài liệu Word nào.
@@ -263,8 +259,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách Lưu Markdown từ Word – Hướng Dẫn Python Đầy Đủ](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Lưu Hình Ảnh Word – Chuyển Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

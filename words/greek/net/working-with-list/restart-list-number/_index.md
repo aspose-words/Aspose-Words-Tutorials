@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αριθμός λίστας επανεκκίνησης
 
 ## Εισαγωγή
@@ -129,17 +123,3 @@ builder.Document.Save(dataDir + "WorkingWithList.RestartListNumber.docx");
 ### Τι γίνεται αν θέλω να συνεχίσω την αρίθμηση από μια προηγούμενη λίστα αντί να ξεκινήσω από την αρχή;
 
 Αν θέλετε να συνεχίσετε την αρίθμηση, δεν χρειάζεται να δημιουργήσετε αντίγραφο της λίστας. Απλώς συνεχίστε να προσθέτετε στοιχεία στην αρχική λίστα.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

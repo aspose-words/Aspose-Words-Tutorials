@@ -10,12 +10,6 @@ url: /zh/java/annotations-comments/aspose-words-java-comment-management-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Java 中添加批注
 
 以编程方式管理 Word 文档中的批注可能像在迷宫中行走，尤其是当你需要以干净、可重复的方式 **how to add comment java** 时。在本教程中，我们将完整演示如何添加批注、回复、打印、删除、标记为完成，甚至提取 UTC 时间戳——全部使用 Aspose.Words for Java。结束时，你还会了解 **how to delete comment replies**，以便在需要时整理文档。
@@ -210,11 +204,3 @@ assert currentComment.getDateTimeUtc().toString() == dateTime.toString();
 **最后更新：** 2025-11-25  
 **测试环境：** Aspose.Words for Java 25.3  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

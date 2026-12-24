@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stylování dokumentů Wordu
-
 
 Pokud chcete vylepšit vizuální vzhled svých dokumentů a vytvořit stylové a profesionálně vypadající výstupy pomocí Aspose.Words pro Javu, jste na správném místě. V tomto podrobném návodu prozkoumáme proces stylování a zpracování dokumentů pomocí Aspose.Words pro Javu. Ať už jste zkušený vývojář v Javě, nebo teprve začínáte, tento návod vám pomůže přeměnit vaše dokumenty na dobře naformátovaná a esteticky příjemná umělecká díla.
 
@@ -179,8 +172,6 @@ builder.writeln("Item 2");
 ### 2. Návrh a formátování tabulek
 
 Aspose.Words pro Javu umožňuje programově vytvářet a formátovat tabulky.
-
-
 
 ```java
 import com.aspose.words.Table;
@@ -383,15 +374,3 @@ Aspose.Words pro Javu je výkonný nástroj, který umožňuje vývojářům v J
    Ano, Aspose nabízí bezplatnou zkušební verzi knihovny, aby si uživatelé mohli před rozhodnutím o koupi vyzkoušet její funkce.
 
 ---
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

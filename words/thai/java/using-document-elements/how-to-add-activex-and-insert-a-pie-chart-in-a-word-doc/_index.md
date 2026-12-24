@@ -35,10 +35,6 @@ title: วิธีเพิ่ม ActiveX และแทรกแผนภู�
 url: /th/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม ActiveX และแทรกแผนภูมิวงกลมในเอกสาร Word
 
 หากคุณต้องการ **how to add ActiveX** ควบคุมและฝังแผนภูมิในเอกสาร Word, บทแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และสามารถรันได้ โดยใช้ Aspose.Words คุณสามารถวาง ActiveX CommandButton, สร้างแผนภูมิวงกลม, แยกชิ้นส่วนหนึ่งเพื่อเน้น, และสุดท้าย **save as DOCX** เพียงไม่กี่บรรทัดของ C#.
@@ -209,8 +205,3 @@ class Program
 - [แทรกแผนภูมิคอลัมน์ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [แทรกแผนภูมิคอลัมน์แบบง่ายใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [แทรกแผนภูมิบับเบิลใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Buat folder C# – Konversi Word ke Markdown & Ekstrak Gambar
 url: /id/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat folder C# – Konversi Word ke Markdown & Ekstrak Gambar
 
 Pernah perlu **membuat folder C#** sekaligus mengubah dokumen Word menjadi markdown dan mengekstrak semua gambar di dalamnya? Anda bukan satu‑satunya yang kebingungan dengan hal ini. Dalam banyak pipeline otomatisasi, Anda harus menangani pekerjaan sistem file, konversi format, dan penanganan data biner—semua dalam satu langkah.  
@@ -264,8 +260,3 @@ Buka markdown di penampil apa pun (VS Code, GitHub, atau generator situs stati
 | Pertanyaan | Jawaban |
 |----------|--------|
 | **Bagaimana jika folder target sudah berisi file?** | `Directory.CreateDirectory` tidak akan menimpa. Jika Anda memerlukan run bersih, hapus |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

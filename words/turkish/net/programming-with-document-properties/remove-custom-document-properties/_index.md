@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Belge Özelliklerini Kaldır
 
 ## giriiş
@@ -116,14 +110,3 @@ Yapabilirsiniz [ücretsiz deneme sürümünü indirin](https://releases.aspose.c
 
 ### 5. Aspose.Words for .NET için lisansı nasıl satın alabilirim?
 Yapabilirsiniz [lisans satın al](https://purchase.aspose.com/buy) doğrudan Aspose web sitesinden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

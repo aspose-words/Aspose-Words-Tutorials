@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un graphique en aires dans un document Word 
 
 Aspose.Words pour .NET facilite l'ajout de graphiques dynamiques et attrayants à vos documents Word. Ce tutoriel explique comment insérer un graphique en aires dans un document Word par programmation. Le guide étape par étape inclut l'initialisation du document, l'insertion d'un graphique en aires, l'ajout de séries de données avec des points de données personnalisés et l'enregistrement du document final. Idéal pour les développeurs souhaitant améliorer leurs workflows d'automatisation documentaire grâce à des fonctionnalités de création de graphiques.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 
 Pour suivre cet exemple, assurez-vous d'avoir installé Aspose.Words pour .NET. Voici comment démarrer :  
@@ -50,12 +38,3 @@ Pour suivre cet exemple, assurez-vous d'avoir installé Aspose.Words pour .NET. 
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

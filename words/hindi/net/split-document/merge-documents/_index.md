@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ मर्ज करें
 
 ## परिचय
@@ -120,14 +114,3 @@ Aspose.Words विभिन्न मर्ज प्रारूप मोड 
 ### क्या मैं .NET के लिए Aspose.Words के साथ अन्य फ़ाइल स्वरूपों को मर्ज कर सकता हूँ?
 
 हां, Aspose.Words DOCX, PDF और HTML सहित विभिन्न फ़ाइल स्वरूपों को विलय करने का समर्थन करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

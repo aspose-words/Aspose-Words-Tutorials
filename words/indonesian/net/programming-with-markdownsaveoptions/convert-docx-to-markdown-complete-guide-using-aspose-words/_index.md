@@ -24,10 +24,6 @@ title: Mengonversi DOCX ke Markdown – Panduan Lengkap Menggunakan Aspose.Words
 url: /id/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi DOCX ke Markdown – Panduan Lengkap Menggunakan Aspose.Words
 
 Pernah membutuhkan untuk **mengonversi DOCX ke markdown** tetapi tidak yakin pustaka mana yang akan memberikan persamaan LaTeX siap pakai langsung? Anda tidak sendirian. Dalam banyak alur dokumentasi, file Word adalah sumber kebenaran, namun output akhir berada di GitHub dalam format markdown.  
@@ -223,8 +219,3 @@ Anda kini memiliki resep lengkap, end‑to‑end, untuk **convert docx to markdo
 Apa selanjutnya? Coba otomatisasikan ini dalam GitHub Action untuk menjaga dokumentasi Anda tetap sinkron, bereksperimen dengan `MarkdownSaveOptions` yang berbeda (seperti `ExportHeadersAsHtml`), atau jelajahi ekspor PDF Aspose.Words untuk membuat pipeline multi‑format. Tidak ada batasan, dan Anda kini memiliki alat baru di kotak peralatan pengembang Anda.
 
 Selamat coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

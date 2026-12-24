@@ -29,10 +29,6 @@ title: Hur man använder IWarningCallback – Upptäck saknade teckensnitt med A
 url: /sv/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du IWarningCallback – Upptäck saknade teckensnitt med Aspose.Words
 
 Att använda **IWarningCallback** är avgörande när du arbetar med Aspose.Words och behöver **upptäcka saknade teckensnitt** i en DOCX‑fil. I den här guiden går vi igenom ett komplett, kopiera‑och‑klistra‑exempel som visar exakt hur du använder IWarningCallback för att fånga varningar om teckensnittssubstitution, varför det är viktigt och vad du ska göra när du har fångat dem.
@@ -212,12 +208,6 @@ Prova i ditt eget projekt – ingen mer mystisk förvrängd text, bara tydlig, h
 
 ## Vad bör du lära dig härnäst?
 
-
 Följande handledningar täcker nära besläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

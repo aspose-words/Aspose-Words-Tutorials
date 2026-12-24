@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μειώστε το μέγεθος του εγγράφου PDF με μείωση δειγματοληψίας εικόνων
 
 ## Εισαγωγή
@@ -96,14 +90,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.DownsamplingImages.pdf", saveOptio
 
 ### Είναι το Aspose.Words για .NET δωρεάν;
 Το Aspose.Words για .NET είναι ένα εμπορικό προϊόν, αλλά μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση [εδώ](https://releases.aspose.com/) ή κάντε αίτηση για ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

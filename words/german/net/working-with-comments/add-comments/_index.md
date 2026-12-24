@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kommentare hinzufügen
 
 ## Einführung
@@ -121,14 +115,3 @@ Ja, Sie können Kommentare programmgesteuert entfernen, indem Sie die Kommentare
 ### Kann ich Antworten auf Kommentare hinzufügen?
 
 Aspose.Words ermöglicht Ihnen die Arbeit mit Thread-Kommentaren und ermöglicht Ihnen, Antworten auf vorhandene Kommentare hinzuzufügen, um ausführlichere Diskussionen zu ermöglichen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

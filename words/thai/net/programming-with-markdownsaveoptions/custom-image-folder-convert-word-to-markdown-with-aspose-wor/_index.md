@@ -22,10 +22,6 @@ title: โฟลเดอร์รูปภาพที่กำหนดเอ�
 url: /th/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โฟลเดอร์รูปภาพแบบกำหนดเอง – แปลง Word เป็น Markdown ด้วย Aspose.Words
 
 เคยสงสัยไหมว่า **โฟลเดอร์รูปภาพแบบกำหนดเอง** สำหรับการแปลง Word‑to‑Markdown จะทำให้รูปภาพไปอยู่ที่ที่คุณต้องการได้อย่างไร? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อพฤติกรรมเริ่มต้นของ Aspose.Words กระจายรูปภาพไว้ในโฟลเดอร์เดียวกับไฟล์ Markdown ทำให้การทำความสะอาดโปรเจกต์เป็นเรื่องยุ่งยาก  
@@ -263,8 +259,3 @@ Here is an image:
 ---
 
 *พร้อมรับความท้าทายต่อไปหรือยัง?* ลองต่อเชื่อมการแปลงนี้กับ static‑site generator อย่าง Hugo หรือ MkDocs เพื่ออัตโนมัติขั้นตอนเอกสารของคุณ หรือสำรวจ exporter ของ Aspose.Words สำหรับ **HTML** และ **PDF** เพื่อการเผยแพร่หลายรูปแบบ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

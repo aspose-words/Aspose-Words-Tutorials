@@ -22,10 +22,6 @@ title: वर्ड को पीडीएफ में बदलें – स�
 url: /hi/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को PDF में बदलें – एक्सेसिबल PDF बनाएं
 
 क्या आपको कभी **convert Word to PDF** करने की ज़रूरत पड़ी है और यह जानने की इच्छा हुई कि परिणामी फ़ाइल एक्सेसिबिलिटी चेक पास करेगी या नहीं? आप अकेले नहीं हैं। कई डेवलपर्स ऐसे PDF भेजते हैं जो दिखने में ठीक लगते हैं लेकिन स्क्रीन रीडर्स को परेशान कर देते हैं क्योंकि उनमें सही टैगिंग या कंप्लायंस सेटिंग्स नहीं होतीं।
@@ -187,8 +183,3 @@ namespace WordToPdfAccessible
 बिना हिचकिचाए प्रयोग करें—स्रोत डॉक्यूमेंट बदलें, अलग‑अलग कंप्लायंस लेवल आज़माएँ, या कवर पेज जोड़ें। जितना अधिक आप API के साथ खेलेंगे, उतना ही आप किसी भी प्रोजेक्ट के लिए **save as accessible pdf** करने में आत्मविश्वास महसूस करेंगे।
 
 Happy coding, and may your PDFs always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

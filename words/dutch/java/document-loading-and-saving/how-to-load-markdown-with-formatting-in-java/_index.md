@@ -34,10 +34,6 @@ title: Hoe markdown met opmaak te laden in Java
 url: /nl/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe markdown met opmaak te laden in Java
 
 Als je **markdown wilt laden** terwijl je de visuele stijlen behoudt, biedt deze tutorial een kant‑klaar oplossing. Je ziet precies hoe je **markdown met opmaak kunt lezen** zoals onderstreepte tekst, zodat het gerenderde document overeenkomt met de oorspronkelijke bron.
@@ -235,8 +231,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe markdown‑document te laden in Java met aangepaste importopties](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [Hoe een Markdown‑bestand te lezen en te laden in Java met Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [Hoe Markdown te laden in Java – Complete gids](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

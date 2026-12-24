@@ -54,10 +54,6 @@ title: Đăng ký callback cảnh báo trong Java – Theo dõi phông chữ thi
 url: /vi/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đăng ký callback cảnh báo trong Java – Theo dõi phông chữ thiếu
 
 Bạn đã bao giờ tự hỏi làm thế nào để **theo dõi phông chữ thiếu** khi tải một tài liệu Word bằng Aspose.Words for Java chưa? Có thể bạn đã thấy những sự thay thế phông chữ im lặng và tự hỏi, “Điều gì đã xảy ra với bố cục của tôi?” Tin tốt là bạn không cần phải đoán. Bằng cách **đăng ký một callback cảnh báo**, bạn có thể ghi lại mọi sự kiện thay thế phông chữ ngay khi tài liệu được đọc, và bạn cũng có thể **tùy chỉnh việc tải tài liệu** để phù hợp với quy trình của mình.
@@ -249,8 +245,3 @@ Happy coding, and may your documents always render exactly as you intended!
 - [Callback Cảnh báo trong Tài liệu Word](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Tùy chỉnh Màu Chủ đề & Phông chữ trong Aspose.Words Java: Hướng dẫn toàn diện](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Theo dõi Thay đổi trong Tài liệu Word bằng Aspose.Words Java: Hướng dẫn đầy đủ về Phiên bản Tài liệu](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

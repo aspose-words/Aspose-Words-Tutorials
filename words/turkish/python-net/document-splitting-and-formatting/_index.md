@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Bölme ve Biçimlendirme
-
 
 ## Aspose.Words Eğitimleriyle Belge Bölme ve Biçimlendirmeye Giriş
 
@@ -50,13 +43,3 @@ Aspose.Words for Python kullanarak belgeleri etkili bir şekilde birleştirmeyi 
 Python için Aspose.Words'ü kullanarak belge sürümlerini etkili bir şekilde nasıl karşılaştıracağınızı öğrenin. Sürüm denetimi için kaynak kodlu adım adım kılavuz. İş birliğini geliştirin ve hataları önleyin.
 ### [Görsel Etki İçin Belge Biçimlendirme Tekniklerine Hakim Olmak](./document-formatting-techniques/)
 Python için Aspose.Words'ü kullanarak belge biçimlendirmede ustalaşmayı öğrenin. Yazı tipleri, tablolar, resimler ve daha fazlasıyla görsel olarak çekici belgeler oluşturun. Kod örnekleriyle adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

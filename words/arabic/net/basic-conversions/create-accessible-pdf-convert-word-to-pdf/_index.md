@@ -24,10 +24,6 @@ title: إنشاء PDF ميسّر الوصول – تحويل Word إلى PDF
 url: /ar/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول – تحويل Word إلى PDF باستخدام Aspose.Words
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للوصول** من ملف Word لكنك لم تكن متأكدًا من الإعدادات التي تضمن الامتثال؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يكتشفون أن تصدير PDF العادي غالبًا ما يترك بيانات الوصمة الخاصة بإمكانية الوصول التي يعتمد عليها قارئ الشاشة.  
@@ -231,8 +227,3 @@ class Program
 ## الخلاصة
 
 لقد **أنشأنا PDF قابل للوصول** من مصدر Word، تغطينا كل شيء من تحميل `.docx` (أي **convert docx to pdf**) إلى ضبط امتثال PDF/UA‑2، وأخيرًا **حفظ المستند كـ pdf**. نفس النمط يعمل في أي مشروع .NET يحتاج إلى **convert word to pdf**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

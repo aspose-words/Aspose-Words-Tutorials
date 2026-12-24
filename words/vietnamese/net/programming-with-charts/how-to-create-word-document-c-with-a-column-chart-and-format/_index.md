@@ -52,10 +52,6 @@ title: Cách tạo tài liệu Word bằng C# với biểu đồ cột và nhãn
 url: /vi/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word bằng C# với biểu đồ cột và nhãn đã định dạng
 
 Nếu bạn cần **tạo tài liệu Word C#** có chứa biểu đồ, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách chèn biểu đồ cột, đặt vị trí nhãn dữ liệu và hiển thị giá trị của nhãn—tất cả đều với Aspose.Words cho .NET.
@@ -206,8 +202,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Chèn Biểu Đồ Cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Chèn Biểu Đồ Cột Đơn Giản trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Chèn Biểu Đồ Khu Vực trong Tài Liệu Word | Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

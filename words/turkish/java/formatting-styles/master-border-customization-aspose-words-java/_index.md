@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words ile Java Belgelerinde Kenarlık Özelleştirmede Ustalaşma
 
 ## giriiş
@@ -170,13 +163,3 @@ Ticari kullanım için deneme sınırlamalarından kaçınmak adına tam lisans 
 - [Destek Forumu](https://forum.aspose.com/c/words/10)
 
 Keyifli kodlamalar ve Aspose.Words for Java ile güzelce çerçevelenmiş belgeler oluşturmanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

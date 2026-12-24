@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับรายชื่อแบบอักษรที่มีให้เลือก
 
 ## การแนะนำ
@@ -120,14 +114,3 @@ foreach (PhysicalFontInfo fontInfo in updatedFontSources[0].GetAvailableFonts())
 
 ### Aspose.Words สำหรับ .NET รองรับการแทนที่แบบอักษรหรือไม่
 ใช่ รองรับการแทนที่แบบอักษรเพื่อให้แน่ใจว่าข้อความจะแสดงผลอย่างถูกต้อง แม้ว่าแบบอักษรต้นฉบับจะไม่สามารถใช้งานได้ก็ตาม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

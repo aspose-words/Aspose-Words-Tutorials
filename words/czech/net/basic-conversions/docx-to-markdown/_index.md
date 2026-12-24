@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod souboru DOCX do formátu Markdown
 
 ## Zavedení
@@ -74,15 +68,3 @@ Můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-l
 
 ### Kde mohu získat podporu komunity pro Aspose.Words pro .NET?
 Můžete najít podporu komunity a komunikovat s ostatními uživateli [zde](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumstílusok beszerzése Wordben
 
 ## Bevezetés
@@ -124,14 +118,3 @@ stílusokat olyan tulajdonságok alapján szűrheti, mint például `IsBuiltin` 
 
 ### Hol találok további forrásokat az Aspose.Words for .NET-hez?
 Többet is felfedezhetsz [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

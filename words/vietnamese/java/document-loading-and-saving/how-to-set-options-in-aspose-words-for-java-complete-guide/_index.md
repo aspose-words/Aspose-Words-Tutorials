@@ -56,10 +56,6 @@ title: Cách thiết lập tùy chọn trong Aspose.Words cho Java – hướng 
 url: /vi/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập tùy chọn trong Aspose.Words cho Java – hướng dẫn đầy đủ
 
 Nếu bạn cần **cách thiết lập tùy chọn** để tải một tệp Word cũ trong Java, hướng dẫn này sẽ chỉ ra các bước chính xác. Bạn sẽ học cách thay đổi mã hoá tài liệu, cấu hình source encoding java, và cuối cùng **lưu dưới dạng docx** với định dạng tệp hiện đại.
@@ -235,8 +231,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách thiết lập LoadOptions trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Sử dụng Document Options và Settings trong Aspose.Words cho Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

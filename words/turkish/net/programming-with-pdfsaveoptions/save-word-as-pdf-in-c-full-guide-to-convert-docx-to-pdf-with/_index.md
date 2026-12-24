@@ -25,10 +25,6 @@ title: C# ile Word'ü PDF Olarak Kaydet – Şekil Dışa Aktarımlı DOCX'ten P
 url: /tr/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PDF Olarak Kaydet C# – Tam Kılavuz
 
 Hiç **Word'ü PDF olarak kaydetmek** istediğiniz bir .NET uygulaması oldu mu ama yüzen resimleri doğru konumda tutmanın nasıl yapılacağından emin değildiniz? Yalnız değilsiniz. Görseller, metin kutuları veya grafikler içeren bir DOCX'i dönüştürürken birçok geliştirici sorun yaşıyor—bu öğeler ya kayboluyor ya da yeni bir sayfaya kayıyor.  
@@ -211,8 +207,3 @@ Bu kod parçacığını alın, seçenekleri ihtiyaçlarınıza göre uyarlayın 
 Sonraki adımda **convert word pdf c#** konusunu diğer çıktı formatları (HTML, XPS) için keşfedebilir veya dijital imzalar gibi gelişmiş PDF özelliklerine dalabilirsiniz. Olanaklar sınırsız, temel desen aynı kalır: yükle → yapılandır → kaydet.
 
 Bir püf noktası paylaşmak ister misiniz? Yorum bırakın ya da aşağıdaki GitHub gist'ine Pull Request gönderin. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

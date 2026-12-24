@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zmienić nazwy pól scalania słów za pomocą Aspose.Words dla Java: Podręcznik programisty
 
 ## Wstęp
@@ -221,13 +214,3 @@ Zmiana nazw pól scalania w dokumentach Word przy użyciu Aspose.Words for Java 
 - **Wsparcie**: [Uzyskaj pomoc](https://forum.aspose.com/c/words/10)
 
 Postępując zgodnie z tym samouczkiem, będziesz dobrze wyposażony do zmiany nazw pól scalania w dokumentach Worda przy użyciu Aspose.Words dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

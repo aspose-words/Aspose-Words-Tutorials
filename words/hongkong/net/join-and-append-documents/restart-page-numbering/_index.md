@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 重新開始頁碼
 
 ## 介紹
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 此程式碼片段導入 `Aspose.Words` 命名空間，它提供對核心文件操作類別的存取。此外，我們導入 `Aspose.Words.Settings` 命名空間，提供自訂文件行為的選項。
-
 
 現在，讓我們深入了解在文件中重新開始頁碼的實際步驟：
 
@@ -118,14 +111,3 @@ dstDoc.Save(dataDir + "final_document.docx");
 ### 我可以在哪裡找到更多資源或協助？
 
 Aspose 提供了全面的文件門戶 [文件連結](https://reference.aspose.com/words/net/) 深入探討頁碼功能和其他 Aspose.Words 功能。此外，他們的活躍論壇 [支援連結](https://forum.aspose.com/c/words/8) 是一個與開發者社群聯繫並尋求特定挑戰幫助的絕佳平台。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

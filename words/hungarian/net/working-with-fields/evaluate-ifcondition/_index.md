@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HA feltétel kiértékelése
 
 ## Bevezetés
@@ -108,14 +102,3 @@ Igen, összetett feltételeket is használhat a HA mezővel, szükség szerint k
 
 ### Hol találok további információt az Aspose.Words for .NET-ről?
 További információkért látogasson el a következő oldalra: [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/), vagy fedezze fel az Aspose által biztosított további forrásokat és támogatási lehetőségeket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

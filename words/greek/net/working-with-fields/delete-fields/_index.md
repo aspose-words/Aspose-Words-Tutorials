@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή πεδίων
 
 ## Εισαγωγή
@@ -109,15 +103,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Words;
 Επισκεφθείτε το [Aspose.Words για την τεκμηρίωση του .NET API](https://reference.aspose.com/words/net/) και το [Φόρουμ Aspose.Words](https://forum.aspose.com/c/words/8) για περαιτέρω βοήθεια.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

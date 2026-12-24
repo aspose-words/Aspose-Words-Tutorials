@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine Yeni Bir Bölüm Ekleme
 
 Aspose.Words for .NET, karmaşık belge yapılarını ele almak için güçlü API'ler sağlayarak Word belgeleriyle çalışmayı zahmetsiz hale getirir. Bu eğitim, Word belgesine programatik olarak yeni bir bölüm ekleme konusunda size yol gösterir. `Document` Ve `DocumentBuilder` sınıflarda, bir belgeyi başlatmayı, metin eklemeyi ve yeni bir bölüm eklemeyi öğreneceksiniz. Word belgesi oluşturma ve düzenlemeyi hassasiyetle otomatikleştirmek isteyen geliştiriciler için mükemmeldir.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/add-section" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Aspose.Words for .NET için Kurulum Talimatları  
 
 1. .NET için Aspose.Words'ü indirin:  
@@ -48,12 +36,3 @@ Aspose.Words for .NET, karmaşık belge yapılarını ele almak için güçlü A
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

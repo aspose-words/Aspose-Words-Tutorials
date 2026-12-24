@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Búsqueda y reemplazo de texto en Aspose.Words para Java
-
 
 ## Introducción a la búsqueda y reemplazo de texto en Aspose.Words para Java
 
@@ -364,14 +357,3 @@ Sí, puedes reemplazar el texto dentro de los encabezados y pies de página de t
 ### ¿Para qué sirve la opción UseLegacyOrder?
 
 El `UseLegacyOrder` opción en `FindReplaceOptions` Permite usar el orden heredado al realizar operaciones de búsqueda y reemplazo. Esto puede ser útil en ciertos escenarios donde se desea mantener el orden heredado.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

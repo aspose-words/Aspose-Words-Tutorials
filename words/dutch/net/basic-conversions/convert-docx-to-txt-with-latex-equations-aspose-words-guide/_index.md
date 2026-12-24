@@ -23,10 +23,6 @@ title: Docx naar txt converteren met LaTeX‑vergelijkingen – Aspose.Words-gid
 url: /nl/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx naar txt converteren – Complete C# Tutorial
 
 Heb je ooit **docx naar txt moeten converteren** maar was je bang dat de wiskunde erin verloren zou gaan? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer hun Word‑bestanden Office‑Math‑objecten bevatten en ze gewoon een platte‑tekstversie willen die de vergelijkingen behoudt.  
@@ -218,8 +214,3 @@ Klaar voor de volgende uitdaging? Probeer het gegenereerde `.txt`‑bestand te v
 Als je ergens vastloopt of ideeën hebt voor verdere verbeteringen, laat dan een reactie achter. Happy coding! 
 
 ![voorbeeld van docx naar txt converteren](https://example.com/images/convert-docx-to-txt.png "voorbeeld van docx naar txt converteren")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

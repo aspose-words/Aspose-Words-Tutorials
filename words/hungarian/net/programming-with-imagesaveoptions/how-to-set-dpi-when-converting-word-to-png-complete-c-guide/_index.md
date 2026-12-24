@@ -24,10 +24,6 @@ title: Hogyan állítsuk be a DPI-t Word PNG-re konvertálásakor – Teljes C# 
 url: /hu/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a DPI-t a Word PNG-re konvertálásakor – Teljes C# útmutató
 
 Valaha is elgondolkodtál **arról, hogyan állítsd be a DPI-t**, miközben egy Word dokumentumot PNG‑re konvertálsz? Lehet, hogy éles képernyőképekre van szükséged egy prezentációhoz, vagy nyomtatható anyagokat generálsz, amelyeknek 300 dpi‑n kell lenniük. Bármelyik esetben is, jó helyen vagy. Ebben az útmutatóban végigvezetünk egy többoldalas `.docx` magas felbontású PNG képekké konvertálásán az Aspose.Words segítségével, és pontosan megmutatjuk, hogyan állítsd be a kép felbontását, hogy a kimenet ne legyen homályos.
@@ -206,8 +202,3 @@ Következő lépések? Kísérletezz különböző DPI értékekkel, válts kül
 Boldog kódolást, és legyenek a PNG‑eid mindig borotvaszerszám élesek! 
 
 ![Hogyan állítsuk be a DPI-t a Word PNG-re konvertálásakor – példa kimenet](/images/how-to-set-dpi-word-to-png.png "hogyan állítsuk be a dpi")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

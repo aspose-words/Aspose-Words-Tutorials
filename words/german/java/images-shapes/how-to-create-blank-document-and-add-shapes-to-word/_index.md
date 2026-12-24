@@ -36,10 +36,6 @@ title: Wie man ein leeres Dokument erstellt und Formen zu Word hinzufügt
 url: /de/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein leeres Dokument erstellt und Formen zu Word hinzufügt
 
 Wenn Sie ein **leeres Dokument erstellen** und es anschließend mit Grafiken anreichern möchten, zeigt Ihnen dieser Leitfaden genau, wie das geht. Wir führen Sie durch das Erstellen einer Word‑Datei von Grund auf und **fügen Formen zu Word hinzu**, einschließlich **wie man eine Dreiecksform einfügt**, mit Aspose.Words für Java.
@@ -186,8 +182,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Gruppierte Form in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
 - [Rechteckform in Word mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

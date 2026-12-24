@@ -56,23 +56,11 @@ og_description: إضافة تعليق مؤلف إلى فقرة محددة وتص
 og_image_alt: دليل يوضح كيفية إضافة تعليق إلى فقرة في مستند Word باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج Comment على فقرة محددة في مستند Word باستخدام Aspose.Words
 مع Aspose.Words for .NET يمكنك إضافة تعليقات إلى ملفات Word برمجيًا. يشرح هذا البرنامج التعليمي إنشاء مستند جديد، وإدراج ثلاثة فقرات، وتحديد الفقرة الثانية، وإرفاق تعليق يتضمن معلومات المؤلف والتاريخ. أخيرًا، يتم حفظ المستند كملف DOCX مع الحفاظ على التعليق.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -112,12 +100,3 @@ A: في هذا المقتطف يتم ربط التعليق بالـ `Paragraph` 
 
 **Q: هل أحتاج إلى إدراج علامات التعليق يدويًا، أم أن `AppendChild` يتولى ذلك؟**  
 A: `AppendChild` يضيف عقدة `Comment` إلى مجموعة الأطفال للفقرة، وتقوم Aspose.Words تلقائيًا بإنشاء علامات بدء/إنهاء التعليق المطلوبة عند حفظ المستند.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

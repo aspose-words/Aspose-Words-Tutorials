@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in teckensnitt Mappar Flera mappar
 
 ## Introduktion
@@ -109,14 +103,3 @@ Det finns ingen strikt gräns för antalet teckensnittsmappar. Var dock uppmärk
 
 ### Hur kan jag kontrollera vilka teckensnitt som används i mitt dokument?
 Du kan använda `FontSettings.GetFontsSources` metod för att hämta och granska de teckensnittskällor som för närvarande är inställda för ditt dokument.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

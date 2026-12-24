@@ -38,10 +38,6 @@ title: Üres dokumentum létrehozása, AI összefoglalóval ellátott ActiveX ve
 url: /hu/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres dokumentum létrehozása, ActiveX vezérlő hozzáadása AI összefoglalóval
 
 Ha **üres dokumentumot kell létrehoznod** és interaktív elemeket szeretnél beágyazni, ez az útmutató megmutatja, hogyan **adj hozzá ActiveX vezérlőt**, futtass **AI összefoglalót**, **fordítsd le a szöveget spanyolra**, és végül **mentsd el a Word dokumentumot**. Egy teljes, futtatható C# programot fogsz látni, amely az Aspose.Words, az Aspose.Words.AI és a szükséges felhőkulcsok használatával működik.
@@ -80,15 +76,9 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 ```
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az ebben az útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat, és alternatív megvalósítási megközelítéseket felfedezni saját projektjeidben.
 
 - [Új Word dokumentum létrehozása](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Word dokumentum létrehozása táblázattal az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

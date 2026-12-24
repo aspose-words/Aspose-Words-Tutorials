@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit dokument při hromadné korespondenci
 
 ## Zavedení
@@ -160,14 +154,3 @@ Ano, Aspose.Words podporuje různé formáty souborů včetně DOCX, PDF a dalš
 
 ### Jak mám řešit chyby během procesu vkládání dokumentu?
 Implementujte ošetření chyb v obslužné rutině zpětného volání, abyste mohli spravovat případné výjimky.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

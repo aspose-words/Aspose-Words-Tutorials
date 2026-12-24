@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Растеризация преобразованных элементов
 
 ## Введение
@@ -105,15 +99,3 @@ Aspose.Words поддерживает широкий спектр формато
 
 ### Существуют ли какие-либо ограничения для пробной версии Aspose.Words для .NET?  
 Пробная версия имеет некоторые ограничения, такие как оценочный водяной знак. Для полнофункционального опыта, рассмотрите возможность получения [временная лицензия](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

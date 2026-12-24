@@ -27,10 +27,6 @@ title: Как задать FontSettings — обработка отсутств�
 url: /ru/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить FontSettings – Обработка отсутствующих шрифтов
 
 Когда‑то задумывались **как установить FontSettings** при работе с Aspose.Words и вдруг сталкиваетесь с документом, который ссылается на шрифт, которого у вас нет? Это распространённая проблема, особенно при обработке файлов, предоставленных клиентом, на сервере, где установлен лишь минимальный набор шрифтов. Хорошая новость: вы можете отлавливать такие пробелы и **обрабатывать отсутствующие шрифты**, не позволяя приложению падать или генерировать некрасивые PDF‑файлы.
@@ -204,8 +200,3 @@ Document processed and saved successfully.
 ## Что изучать дальше?
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

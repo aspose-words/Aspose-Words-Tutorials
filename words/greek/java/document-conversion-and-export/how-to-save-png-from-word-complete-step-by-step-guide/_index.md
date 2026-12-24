@@ -61,10 +61,6 @@ title: Πώς να αποθηκεύσετε PNG από το Word – Πλήρη�
 url: /el/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε PNG από το Word – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε PNG** απευθείας από ένα έγγραφο Word χωρίς να ασχοληθείτε με εξωτερικούς μετατροπείς; Δεν είστε ο μόνος. Σε πολλά έργα—σκεφτείτε την αυτόματη δημιουργία αναφορών ή την επεξεργασία παρτίδων συμβάσεων—χρειάζεστε έναν αξιόπιστο τρόπο να μετατρέψετε αρχεία `.docx` σε καθαρά PNG εικόνες. Τα καλά νέα; Με λίγες γραμμές Java και Aspose.Words μπορείτε να **convert Word to PNG**, να επιλέξετε ακριβώς ποιες σελίδες θέλετε, και ακόμη να διατάξετε το αποτέλεσμα σε **horizontal strip layout**.
@@ -226,8 +222,3 @@ public class WordToPngConverter {
 - [Πώς να Μετατρέψετε DOCX σε PNG με Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Πώς να Ορίσετε DPI Κατά τη Μετατροπή Word σε PNG – Πλήρης Οδηγός C#](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

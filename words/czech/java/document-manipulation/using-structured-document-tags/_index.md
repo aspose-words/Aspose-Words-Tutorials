@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání tagů strukturovaných dokumentů (SDT) v Aspose.Words pro Javu
-
 
 ## Úvod do používání tagů strukturovaných dokumentů (SDT) v Aspose.Words pro Javu
 
@@ -248,14 +241,3 @@ Ano, SDT můžete navázat na vlastní XML data, což umožňuje dynamické gene
 ### Co jsou opakující se sekce v SDT?
 
 Opakující se sekce v SDT umožňují vytvářet tabulky s dynamickými daty, kde se řádky mohou opakovat na základě mapovaných XML dat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

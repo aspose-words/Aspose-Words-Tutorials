@@ -7,12 +7,7 @@ weight: 14
 url: /de/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Untersuchen von Fußnoten und Endnoten in Word-Dokumenten
-
 
 Fußnoten und Endnoten sind wichtige Elemente in Word-Dokumenten, mit denen Sie zusätzliche Informationen oder Referenzen bereitstellen können, ohne den Hauptfluss Ihres Inhalts zu unterbrechen. Diese Tools werden häufig in akademischen, professionellen und sogar kreativen Texten verwendet, um die Klarheit und Glaubwürdigkeit Ihrer Arbeit zu verbessern. In diesem Handbuch erfahren Sie, wie Sie mithilfe der Aspose.Words-API für Python Fußnoten und Endnoten effektiv in Ihren Word-Dokumenten verwenden können.
 
@@ -113,9 +108,3 @@ Sie können Fußnoten oder Endnoten programmgesteuert neu anordnen, indem Sie ih
 ### Kann ich Fußnoten in Endnoten umwandeln?
 
 Ja, Sie können Fußnoten mit Aspose.Words für Python in Endnoten umwandeln, indem Sie die Fußnote entfernen und an ihrer Stelle eine entsprechende Endnote erstellen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

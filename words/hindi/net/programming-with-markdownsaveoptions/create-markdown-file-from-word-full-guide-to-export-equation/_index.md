@@ -23,10 +23,6 @@ title: वर्ड से मार्कडाउन फ़ाइल बना
 url: /hi/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create markdown file from Word – Complete Guide
 
 क्या आपको कभी **Word दस्तावेज़ से markdown फ़ाइल बनानी** पड़ी है लेकिन समीकरणों को सही रखने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई डेवलपर्स को **word markdown को कन्वर्ट** करते समय और गणितीय सामग्री को संरक्षित रखने में दिक्कत होती है, ख़ासकर जब लक्ष्य प्लेटफ़ॉर्म LaTeX या MathML की अपेक्षा करता है।  
@@ -213,8 +209,3 @@ Happy coding, and may your markdown always render beautifully!
 ![Create markdown file example](/images/create-markdown-file.png "Screenshot of the generated markdown file showing LaTeX equations")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: 손상된 워드 파일 복구 – 복구 모드 설정 완전 가이드
 url: /ko/net/programming-with-loadoptions/recover-damaged-word-file-complete-guide-to-setting-recovery/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 Word 파일 복구 – 복구 모드 설정 완전 가이드
 
 파일이 손상돼서 **Word** 파일이 열리지 않은 적이 있나요? 당신만 그런 것이 아닙니다. **Recover damaged word file** 상황은 언제든 발생합니다—크래시, 네트워크 동기화 오류, 혹은 장난스러운 매크로 때문이든 말이죠. 좋은 소식은? 올바른 복구 모드를 사용하면 수동 복구 없이도 문서를 다시 살아나게 할 수 있다는 점입니다.
@@ -257,14 +253,8 @@ A: `RecoveryMode.Fast`를 사용하고, 로드 후 `NodeType.Shape` 타입 노�
 
 ---
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 자세한 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
 
 - [docx 복구 – 복구 모드 설정 및 손상된 Word 파일 열기](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

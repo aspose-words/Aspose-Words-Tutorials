@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поля формы Получить коллекцию полей формы
 
 ## Введение
@@ -105,14 +99,3 @@ Aspose.Words for .NET предлагает бесплатную пробную �
 
 ### Как получить поддержку по Aspose.Words для .NET?
 Вы можете получить поддержку по Aspose.Words for .NET через их форум поддержки. [здесь](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

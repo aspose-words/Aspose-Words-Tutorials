@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koppla ihop och bifoga dokument
 
 Aspose.Words för .NET-handledningar guidar dig genom olika funktioner och tekniker för ordbehandling med Word-dokument i dina applikationer. En sådan handledning är "Join and Merge Documents", som visar hur du kombinerar flera Word-dokument till ett. Du kommer att lära dig hur du använder `Document` klass för att öppna och manipulera dokument, såväl som `AppendDocument` metod för att lägga till innehållet i ett dokument till ett annat. Den här handledningen ger dig steg-för-steg-instruktioner för att enkelt utföra denna åtgärd.
@@ -48,14 +42,3 @@ Dessa handledningar för Aspose.Words för .NET ger dig värdefulla resurser fö
 | [Länkhuvuden Sidfot](./link-headers-footers/) | Lär dig hur du länkar sidhuvuden och sidfot mellan dokument i Aspose.Words för .NET. Säkerställ konsekvens och formateringsintegritet utan problem. |
 | [Ta bort källhuvuden/sidfot](./remove-source-headers-footers/) | Lär dig hur du tar bort sidhuvuden och sidfot i Word-dokument med Aspose.Words för .NET. Förenkla din dokumenthantering med vår steg-för-steg-guide. |
 | [Ta bort länkar till sidhuvuden och sidfot](./unlink-headers-footers/) Lär dig hur du tar bort länkar mellan sidhuvuden och sidfot i Word-dokument med Aspose.Words för .NET. Följ vår detaljerade steg-för-steg-guide för att bemästra dokumenthantering. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

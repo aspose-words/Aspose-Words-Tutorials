@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 북마크를 활용한 단어 처리
-
 
 Aspose.Words for .NET 튜토리얼은 Word 문서에서 북마크를 사용하는 워드 프로세싱의 다양한 기능과 프로그래밍 기법을 안내합니다. 이 튜토리얼에서는 북마크를 만들고, 이름을 바꾸고, 삭제하고, 북마크 간에 이동하는 방법을 배웁니다. 또한 북마크 콘텐츠를 추출하고 바꾸는 방법, 동적 북마크를 추가하고 이를 사용하여 사용자 지정 보고서를 생성하는 방법도 배웁니다.
 
@@ -34,14 +27,3 @@ Aspose.Words for .NET 튜토리얼은 Word 문서에서 북마크를 사용하�
 | [Word 문서에서 북마크된 콘텐츠 표시/숨기기](./show-hide-bookmarked-content/) | Aspose.Words for .NET을 사용하여 Word 문서에서 북마크된 콘텐츠를 표시하고 숨기는 방법을 이 자세하고 단계별 가이드를 통해 알아보세요. |
 | [Word 문서에서 풀기](./untangle/) | Aspose.Words for .NET을 사용하여 Word 문서의 북마크를 깔끔하게 정리하는 방법을 단계별로 자세히 안내해 드립니다. .NET 개발자에게 안성맞춤입니다. |
 | [Word 문서에서 책갈피로 행 삭제](./delete-row-by-bookmark/) | Aspose.Words for .NET을 사용하여 Word 문서에서 책갈피로 행을 삭제하는 방법을 알아보세요. 효율적인 문서 관리를 위한 단계별 가이드를 따라해 보세요. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

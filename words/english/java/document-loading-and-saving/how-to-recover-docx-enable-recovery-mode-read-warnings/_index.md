@@ -22,10 +22,6 @@ title: How to recover docx – Enable Recovery Mode & Read Warnings
 url: /java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to recover docx – Complete Java Guide
 
 How to recover docx files is a common hurdle when you’re automating office workflows. In this guide we’ll walk through exactly **how to enable recovery mode**, capture every warning the API throws, and finally bring a corrupted docx back to life.
@@ -200,8 +196,3 @@ Next steps you might explore:
 Give it a try with a deliberately corrupted `.docx` and see how the warnings surface. The more you experiment, the better you’ll understand the limits of automatic recovery and when you need to fall back to manual fixes.
 
 Happy coding, and may your docs stay intact!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

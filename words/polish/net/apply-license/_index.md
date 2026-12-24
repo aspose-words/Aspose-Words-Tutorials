@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj licencję
-
 
 Ta strona zawiera szczegółowy przewodnik dotyczący stosowania licencji w projektach korzystających z Aspose.Words dla .NET. Ten samouczek wyjaśnia krok po kroku, jak używać licencji do aktywowania wszystkich funkcji Aspose.Words. Zawiera również przykładowy kod ilustrujący proces licencjonowania. Postępuj zgodnie z tym przewodnikiem, aby zastosować licencję i w pełni wykorzystać potężną bibliotekę Aspose.Words w swoich aplikacjach .NET.
 
@@ -24,14 +17,3 @@ Ta strona zawiera szczegółowy przewodnik dotyczący stosowania licencji w proj
 | [Zastosuj licencję z pliku](./apply-license-from-file/) Dowiedz się, jak zastosować licencję z pliku w Aspose.Words dla .NET dzięki naszemu szczegółowemu przewodnikowi krok po kroku. Odblokuj pełny potencjał swojej biblioteki bez wysiłku. |
 | [Zastosuj licencję ze strumienia](./apply-license-from-stream/) | Dowiedz się, jak zastosować licencję ze strumienia w Aspose.Words dla .NET dzięki temu przewodnikowi krok po kroku. Odblokuj pełny potencjał Aspose.Words. |
 | [Zastosuj licencję licznikową](./apply-metered-license/) | Dowiedz się, jak zastosować licencję mierzoną w Aspose.Words dla .NET dzięki naszemu przewodnikowi krok po kroku. Elastyczne, ekonomiczne licencjonowanie stało się proste. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

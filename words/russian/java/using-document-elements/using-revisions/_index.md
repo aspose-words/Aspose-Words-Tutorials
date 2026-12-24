@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование ревизий в Aspose.Words для Java
-
 
 Если вы разработчик Java, который хочет работать с документами и вам нужно реализовать контроль версий, Aspose.Words for Java предоставляет мощный набор инструментов, которые помогут вам эффективно управлять версиями. В этом руководстве мы шаг за шагом проведем вас через использование версии в Aspose.Words for Java. 
 
@@ -150,15 +143,3 @@ doc.save(outPath + "WorkingWithRevisions.AcceptRevisions.docx");
 По любым вопросам или проблемам вы можете посетить [Форум поддержки Aspose.Words для Java](https://forum.aspose.com/).
 
 Начните работу с Aspose.Words для Java уже сегодня и оптимизируйте процессы управления документами.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

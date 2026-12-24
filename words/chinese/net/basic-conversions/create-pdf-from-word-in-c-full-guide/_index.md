@@ -20,10 +20,6 @@ title: 在 C# 中将 Word 转换为 PDF – 完整指南
 url: /zh/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从 Word 创建 PDF – 完整指南
 
 是否曾经需要**从 Word 创建 PDF**但不确定哪个 API 调用可以实现？你并不是唯一的——开发者们一直在询问如何将 `.docx` 转换为干净的 PDF 而不丢失布局，尤其是当涉及浮动形状时。  
@@ -182,8 +178,3 @@ foreach (var file in Directory.GetFiles(@"C:\MyDocs\", "*.docx"))
 **Bottom line**: 只需三行代码——加载、配置、保存——即可可靠地在 C# 中**从 Word 创建 PDF**。无论你是构建报表引擎、文档管理系统，还是一个简单的桌面工具，这一模式都为你提供了坚实、可投入生产的基础。试一试，依据需求微调选项，让 PDF 转换变得轻而易举。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

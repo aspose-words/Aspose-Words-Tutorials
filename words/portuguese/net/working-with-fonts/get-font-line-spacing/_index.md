@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter espaçamento entre linhas de fonte
 
 ## Introdução
@@ -107,14 +101,3 @@ Sim, você pode obter um teste gratuito em [aqui](https://releases.aspose.com/).
 
 ### Onde posso encontrar a documentação do Aspose.Words para .NET?
 A documentação do Aspose.Words para .NET está disponível [aqui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

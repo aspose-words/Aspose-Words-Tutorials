@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listen-Keep-Quellformatierung
 
 ## Einführung
@@ -94,14 +88,3 @@ Aspose.Words bietet effiziente APIs zur Dokumentbearbeitung, die auch bei große
 
 ### Wo finde ich weitere Beispiele und Dokumentation?
 Weitere Beispiele und eine ausführliche Dokumentation finden Sie unter [Aspose.Words-Dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

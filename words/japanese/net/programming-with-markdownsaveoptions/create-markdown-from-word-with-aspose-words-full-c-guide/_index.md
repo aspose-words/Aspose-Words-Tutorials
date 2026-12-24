@@ -21,10 +21,6 @@ title: Aspose.WordsでWordからMarkdownを作成する – 完全C#ガイド
 url: /ja/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から Markdown を作成 – 完全 C# チュートリアル  
 
 **Word から markdown を作成** したくて、どこから始めればいいか分からないことはありませんか？ あなたは一人ではありません。多くの開発者が、.docx ファイルのクリーンな Markdown バージョンが必要で、画像が正しいフォルダーに入っているというプロジェクトで同じ壁にぶつかります。  
@@ -205,8 +201,3 @@ Aspose.Words は Markdown に保存する際、デフォルトで SVG を PNG �
 コーディングを楽しんで！  
 
 ![DOCX から Markdown への変換パイプライン（画像は img フォルダーに保存） – create markdown from word](/images/conversion-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

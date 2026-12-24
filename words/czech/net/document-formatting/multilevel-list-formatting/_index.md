@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Víceúrovňové formátování seznamu v dokumentu Word
 
 ## Zavedení
@@ -137,15 +131,3 @@ Ano, v číslování můžete pokračovat pomocí `ListFormat.List` vlastnost pr
 
 ### Mohu vytvářet víceúrovňové seznamy v jiných formátech dokumentů, jako je PDF?
 Ano, Aspose.Words podporuje ukládání dokumentů v různých formátech včetně PDF se zachováním formátování.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

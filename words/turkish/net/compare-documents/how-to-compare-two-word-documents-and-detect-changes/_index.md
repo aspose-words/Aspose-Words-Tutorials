@@ -52,10 +52,6 @@ title: İki Word belgesini nasıl karşılaştırır ve değişiklikleri tespit 
 url: /tr/net/compare-documents/how-to-compare-two-word-documents-and-detect-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İki Word belgesini karşılaştırma ve değişiklikleri tespit etme
 
 Programlı olarak **compare two Word documents** (iki Word belgesini karşılaştırmanız) gerekiyorsa, bu kılavuz C#'ta tam bir çözüm gösterir. **compare docx files**, **detect changes in Word**, ve **save comparison result**'ı farkları vurgulayan yeni bir dosya olarak nasıl kaydedeceğinizi öğreneceksiniz. Revizyonları izliyor ya da bir belge‑inceleme iş akışı oluşturuyorsanız, aşağıdaki adımlar ihtiyacınız olan her şeyi kapsar.
@@ -240,8 +236,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Word Belgesinde Karşılaştırma Seçenekleri](/words/english/net/compare-documents/compare-options/)
 - [Word Belgesinde Eşitlik İçin Karşılaştırma](/words/english/net/compare-documents/compare-for-equal/)
 - [Aspose.Words LoadOptions Kullanarak Word Belgelerini Nasıl Yüklenir](/words/english/net/programming-with-loadoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

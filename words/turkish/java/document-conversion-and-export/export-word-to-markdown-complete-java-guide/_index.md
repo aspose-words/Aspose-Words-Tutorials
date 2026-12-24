@@ -45,10 +45,6 @@ title: Word'ü Markdown'a Dışa Aktar – Tam Java Rehberi
 url: /tr/java/document-conversion-and-export/export-word-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown'a Dışa Aktarma – Tam Java Rehberi
 
 Word'ü markdown'a **export Word to markdown** ederken şık denklemlerinizi kaybetmek istemediğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, `.docx` dosyasındaki içeriği temiz, sürüm‑kontrol‑dostu bir markdown formatına taşımak zorunda, özellikle belgeleri GitHub'da veya statik site jeneratöründe barındırıyorsa.  
@@ -231,14 +227,8 @@ Kodlamaktan keyif alın ve bir sorunla karşılaşırsanız yorum bırakmaktan �
 
 ![Export Word to Markdown workflow diagram](export-word-to-markdown.png "Export Word to Markdown workflow")
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 - [Docx'i markdown'a dönüştür – Aspose.Words ile Matematik Denklemlerini LaTeX'e Dışa Aktar](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word Görüntülerini Kaydet – Aspose ile Word'ü Markdown'a Dönüştür](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Bozuk DOCX'i Kurtar ve Word'ü Markdown'a Dönüştür](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

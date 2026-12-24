@@ -22,10 +22,6 @@ title: Dölj rad i tabell med C# – En enkel guide för att ta bort tabellrader
 url: /sv/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj rad i tabell – Komplett C#‑handledning
 
 Har du någonsin behövt **dölja rad i tabell** när du genererar ett Word‑dokument programatiskt? Du är inte ensam—utvecklare frågar ständigt *hur man döljer rad* utan att förstöra layouten. Den goda nyheten? Med några rader C# och det kraftfulla Aspose.Words‑biblioteket kan du dölja en rad, effektivt ta bort den från slutresultatet, och hålla koden ren.
@@ -201,8 +197,3 @@ Vi har precis gått igenom **hur man döljer rad** i en Word‑tabell med C#. Ge
 Redo för nästa utmaning? Prova att kombinera tekniken med villkorlig logik—dölj rader baserat på användarinmatning, eller generera dynamiska rapporter där vissa sektioner försvinner automatiskt. Du kan också utforska **dölj rad i word** för rubriker, sidhuvuden eller hela sektioner.
 
 Har du frågor om *dölj rad c#* eller behöver hjälp att integrera detta i ett större arbetsflöde? Lämna en kommentar nedan eller kolla in våra relaterade handledningar om **manipulering av tabeller i Word med Aspose.Words**. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

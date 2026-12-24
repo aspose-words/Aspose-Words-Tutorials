@@ -32,10 +32,6 @@ title: Создайте пустой документ Word и добавьте �
 url: /ru/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создайте пустой документ Word и добавьте форму‑прямоугольник
 
 Если вам нужно **создать пустой документ Word**, это руководство покажет, как сделать это с помощью Aspose.Words for .NET. Вы также узнаете, **как вставить форму** — конкретно прямоугольник — и **скрыть форму в Word**, чтобы она не влияла на макет.
@@ -196,8 +192,3 @@ class Program
 - [Create Word Document – How to Add Rectangle Shape and Shadow](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

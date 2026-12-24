@@ -23,10 +23,6 @@ title: Cách sử dụng Aspose – Chuyển DOCX sang Markdown với các phư�
 url: /vi/net/programming-with-markdownsaveoptions/how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách sử dụng aspose – Chuyển DOCX sang Markdown với các Phương trình LaTeX
 
 Bạn đã bao giờ tự hỏi **cách sử dụng aspose** để chuyển một tệp Word thành Markdown sạch sẽ chưa? Có thể bạn đã nhìn chằm chằm vào một file .docx đầy các phương trình, và tùy chọn xuất duy nhất bạn thấy là một PNG chói mắt. Đó là một vấn đề phổ biến, đặc biệt khi bạn cần kết quả được kiểm soát phiên bản hoặc đưa vào một trình tạo trang tĩnh.
@@ -206,8 +202,3 @@ Nếu bạn tò mò về các chuyển đổi khác, hãy xem các hướng dẫ
 Chúc lập trình vui vẻ, và mong Markdown của bạn luôn hiển thị tuyệt đẹp!
 
 ![cách sử dụng aspose để chuyển docx sang markdown](/images/aspose-markdown-conversion.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

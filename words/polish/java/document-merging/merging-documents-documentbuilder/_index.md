@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie dokumentów za pomocą DocumentBuilder
-
 
 ## Wprowadzenie do scalania dokumentów za pomocą DocumentBuilder
 
@@ -102,14 +95,3 @@ Tak, Aspose.Words obsługuje różne formaty dokumentów, w tym DOC, RTF, HTML, 
 ### Gdzie mogę znaleźć więcej dokumentacji i materiałów?
 
 Pełną dokumentację i zasoby dotyczące Aspose.Words for Java można znaleźć na stronie internetowej Aspose: [Aspose.Words dla dokumentacji Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

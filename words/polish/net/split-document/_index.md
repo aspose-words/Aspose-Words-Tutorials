@@ -7,12 +7,6 @@
 "weight": 1450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dzielenie dokumentu Word
 
 Split Document to kompleksowe źródło, które wyjaśnia, jak podzielić dokument na oddzielne części za pomocą biblioteki Aspose.Words for .NET. Samouczki zawierają szczegółowe wyjaśnienia krok po kroku, kompletne przykłady kodu źródłowego i praktyczne wskazówki dotyczące dzielenia dokumentu według różnych warunków, takich jak liczba stron, sekcji, akapitów itp. Ten zasób jest niezbędny dla programistów, którzy chcą zautomatyzować proces dzielenia dużych dokumentów i uprościć zarządzanie poszczególnymi częściami. Dzięki Aspose.Words for .NET możesz łatwo wyodrębnić, zapisać i manipulować różnymi częściami dokumentu, znacznie zwiększając wydajność i elastyczność przepływu pracy przetwarzania dokumentów.
@@ -27,13 +21,3 @@ Split Document to kompleksowe źródło, które wyjaśnia, jak podzielić dokume
 | [Scalanie dokumentów](./merge-documents/) | Przewodnik krok po kroku objaśniający kod źródłowy C# funkcji scalania dokumentów Aspose.Words dla platformy .NET |
 | [Podziel dokument Word według zakresu stron](./by-page-range/) | Dowiedz się, jak podzielić dokument Word według zakresu stron za pomocą Aspose.Words dla .NET dzięki naszemu szczegółowemu przewodnikowi krok po kroku. Idealne dla programistów. |
 | [Utwórz PDF ze stron – Przewodnik wyodrębniania konkretnych stron](./create-pdf-from-pages-extract-specific-pages-guide/) | Dowiedz się, jak przy użyciu Aspose.PDF dla .NET utworzyć plik PDF z wybranymi stronami, korzystając z prostego przewodnika krok po kroku. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

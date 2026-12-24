@@ -21,10 +21,6 @@ title: 在 C# 中创建可访问的 PDF – PDF 可访问性教程
 url: /zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建可访问的 PDF – PDF 可访问性教程
 
 您是否曾想过如何直接从 C# 应用程序创建无障碍 PDF 文件？您并非孤例——全球各地的开发者都在努力满足 PDF/UA-2 标准，却苦于无奈。
@@ -211,8 +207,3 @@ class AccessiblePdfCreator
 ## 结论
 
 现在，您已经掌握了使用 C# 创建辅助功能 PDF 文件的完整流程。通过安装 Aspose.PDF、使用 `PdfCompliance.PdfUa2` 配置 `PdfSaveOptions` 并导出结果，您已经学会了如何为 PDF 添加辅助功能标记并导出文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

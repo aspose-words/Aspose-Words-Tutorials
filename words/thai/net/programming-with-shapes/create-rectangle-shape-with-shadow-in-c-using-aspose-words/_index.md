@@ -22,10 +22,6 @@ title: สร้างรูปสี่เหลี่ยมผืนผ้า�
 url: /th/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปสี่เหลี่ยมผืนผ้าพร้อมเงาใน C# โดยใช้ Aspose.Words
 
 เคยต้อง **สร้างรูปสี่เหลี่ยมผืนผ้า** ในเอกสาร Word แต่ไม่แน่ใจว่าจะใส่เงาแบบเบา ๆ อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อลองทำงานอัตโนมัติเอกสารเป็นครั้งแรก ในคู่มือนี้เราจะอธิบายขั้นตอน **การเพิ่มเงาให้รูป** ด้วย Aspose.Words อย่างละเอียด และจะตอบคำถาม “**วิธีเพิ่มเงา**”, “**วิธีสร้างสี่เหลี่ยมผืนผ้า**” และ “**วิธีตั้งค่าเงา**” ไปพร้อมกัน
@@ -178,8 +174,3 @@ rounded.Shadow.Enabled = true; // shadow works the same way
 ---
 
 ขอให้เขียนโค้ดอย่างสนุก! หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่างหรือเยี่ยมชมฟอรั่ม Aspose.Words – ชุมชนพร้อมช่วยเหลือเสมอ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

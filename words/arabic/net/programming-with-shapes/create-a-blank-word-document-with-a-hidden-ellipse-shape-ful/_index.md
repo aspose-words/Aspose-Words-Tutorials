@@ -54,10 +54,6 @@ title: إنشاء مستند Word فارغ مع شكل إهليلجي مخفي �
 url: /ar/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ مع شكل إهليلجي مخفي – دليل C# كامل
 
 هل احتجت يوماً إلى إنشاء **مستند Word فارغ** ثم إخفاء شكل داخله؟ ربما تقوم بإنشاء قالب حيث يجب أن تبقى بعض العلامات غير مرئية حتى خطوة لاحقة. في هذا الدرس سنستعرض بالضبط **كيفية إخفاء الشكل**، وكيفية **إنشاء كائن مخفي**، وحتى **إنشاء شكل إهليلجي** باستخدام Aspose.Words for .NET. في النهاية ستحصل على مقتطف C# جاهز للتنفيذ ينتج ملف DOCX يحتوي على إهليلج غير مرئي.
@@ -225,8 +221,3 @@ class HiddenEllipseDemo
 
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Cách thêm nhãn dữ liệu vào biểu đồ Word trong C# – hướn
 url: /vi/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm nhãn dữ liệu vào biểu đồ Word trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **how to add data labels** vào một biểu đồ nằm trong tài liệu Word, hướng dẫn này sẽ cho bạn thấy đoạn mã chính xác cần chạy. Bạn sẽ thấy cách chỉnh sửa thuộc tính biểu đồ, **center chart data labels**, **show percentages in chart**, và **customize chart data labels** cho bất kỳ trường hợp nào.
@@ -245,8 +241,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

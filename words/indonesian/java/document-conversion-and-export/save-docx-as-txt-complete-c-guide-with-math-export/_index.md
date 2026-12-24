@@ -23,10 +23,6 @@ title: Simpan docx sebagai txt – Panduan Lengkap C# dengan Ekspor Matematika
 url: /id/java/document-conversion-and-export/save-docx-as-txt-complete-c-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan docx sebagai txt – Panduan Lengkap C# dengan Ekspor Matematika
 
 Pernah perlu **simpan docx sebagai txt** tetapi tidak yakin bagaimana menjaga persamaan tetap utuh? Anda tidak sendirian. Banyak pengembang menemui kendala ketika output teks biasa menghilangkan matematika atau merusak karakter khusus.  
@@ -203,8 +199,3 @@ Sekarang Anda tahu persis cara **simpan docx sebagai txt** sambil mempertahankan
 Cobalah kode tersebut, bereksperimen dengan ketiga mode ekspor, lalu lanjutkan ke tugas terkait seperti **simpan word sebagai teks** untuk pipeline konversi massal atau memasukkan output ke dalam indeks pencarian.  
 
 Jika Anda menemui kendala—misalnya paket NuGet yang belum terpasang atau karakter Unicode yang tak terduga—tinggalkan komentar di bawah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

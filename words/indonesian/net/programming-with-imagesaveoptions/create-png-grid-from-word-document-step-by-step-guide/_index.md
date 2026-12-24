@@ -23,10 +23,6 @@ title: Buat Grid PNG dari Dokumen Word – Panduan Langkah demi Langkah
 url: /id/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Grid PNG dari Dokumen Word – Tutorial C# Lengkap
 
 Pernah perlu **membuat grid png** dari file Word multi‑halaman dan bertanya‑tanya bagaimana melakukannya tanpa harus menyatukan gambar secara manual? Anda tidak sendirian. Dalam banyak skenario pelaporan atau pengarsipan, Anda memiliki file .docx yang panjang dan ingin satu gambar yang menampilkan beberapa halaman sekaligus—bayangkan lembar thumbnail atau pratinjau cepat.  
@@ -195,8 +191,3 @@ Semua hal di atas dibangun di atas konsep inti **convert word to image**, **set 
 Anda kini memiliki metode lengkap dan siap produksi untuk **create png grid** dari dokumen Word multi‑halaman apa pun. Dengan memuat dokumen, mengonfigurasi `ImageSaveOptions` untuk tata letak grid, dan menyimpan dengan satu panggilan, Anda telah mencakup semuanya mulai dari **convert word to png** hingga **set image resolution** dan **save docx as png**.  
 
 Cobalah, sesuaikan jumlah kolom, mainkan DPI, dan saksikan betapa cepatnya Anda dapat menghasilkan lembar pratinjau yang tampak profesional. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

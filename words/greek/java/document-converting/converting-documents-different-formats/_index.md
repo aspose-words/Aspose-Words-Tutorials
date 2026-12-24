@@ -10,12 +10,6 @@ url: /el/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως PDF και Μετατροπή Εγγράφων σε Διάφορες Μορφές
 
 ## Εισαγωγή στη Μετατροπή Εγγράφων σε Διάφορες Μορφές
@@ -120,14 +114,6 @@ A: Και τα δύο χρησιμοποιούν την ίδια μέθοδο `s
 
 **Q: Υπάρχει τρόπος να μετατρέψω Word σε HTML διατηρώντας το στυλ CSS;**  
 A: Ορίστε `HtmlSaveOptions` με `ExportCssClassNames = true` πριν καλέσετε `save`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -37,10 +37,6 @@ title: Как создать круговую диаграмму в Word и со
 url: /ru/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать круговую диаграмму в Word и сохранить docx как PDF
 
 Если вам нужно **создать круговую диаграмму** внутри документа Word, а затем **сохранить docx как PDF**, этот учебник покажет, как это сделать. Вы увидите полностью готовый, исполняемый пример, который конвертирует файл .docx в PDF, внедряя при этом круговую диаграмму, так что сможете ответить на вопрос «как добавить диаграмму», не ищя фрагменты кода в разных местах.
@@ -196,8 +192,3 @@ private static Chart createPieChart(Document doc, Map<String, Double> data, Stri
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to save word as pdf and create accessible PDF in Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [How to create chart in Word with Java and Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

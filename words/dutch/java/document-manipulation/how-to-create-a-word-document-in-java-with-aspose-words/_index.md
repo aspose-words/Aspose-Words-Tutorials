@@ -36,10 +36,6 @@ title: Hoe maak je een Word‑document in Java met Aspose.Words
 url: /nl/java/document-manipulation/how-to-create-a-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een Word-document in Java met Aspose.Words
 
 Als je een **Word-document in Java** moet maken, laat deze tutorial het volledige proces zien van begin tot eind. Je leert hoe je een platte‑tekst besturingselement invoegt, een tijdelijke aanduiding toevoegt, omringende tekst schrijft, en uiteindelijk **het document opslaat naar een bestand**.
@@ -246,8 +242,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Optimize Document to Text Conversion with Aspose.Words Java: Mastering Efficiency and Performance](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

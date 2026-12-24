@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Markdown thành thạo với Aspose.Words: Hướng dẫn về bảng và hình ảnh
 ## Giới thiệu
 Bạn đang gặp khó khăn trong việc chuyển đổi các tài liệu Word phức tạp thành các tệp Markdown sạch sẽ, có cấu trúc tốt? Cho dù đó là căn chỉnh nội dung bảng hay đổi tên hình ảnh trong quá trình chuyển đổi, các công cụ phù hợp có thể tạo nên sự khác biệt. Hướng dẫn này sẽ giúp bạn sử dụng **Aspose.Words cho Java** để chuyển đổi Markdown liền mạch. Bạn sẽ học được:
@@ -182,13 +175,3 @@ Những tính năng này có thể được áp dụng trong nhiều tình huố
 - **Tận dụng đa luồng**: Nếu có thể, hãy sử dụng xử lý đồng thời cho các tài liệu lớn.
 ## Phần kết luận
 Bằng cách thành thạo các tính năng này của Aspose.Words for Java, bạn có thể chuyển đổi tài liệu Word sang Markdown một cách chính xác và dễ dàng. Cho dù là căn chỉnh bảng, đổi tên hình ảnh hay xuất định dạng, hướng dẫn này sẽ trang bị cho bạn các kỹ năng cần thiết để chuyển đổi tài liệu hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

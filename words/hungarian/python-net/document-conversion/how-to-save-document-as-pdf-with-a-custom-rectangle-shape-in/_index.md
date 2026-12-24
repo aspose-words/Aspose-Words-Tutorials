@@ -59,10 +59,6 @@ title: Hogyan menthetünk dokumentumot PDF-ként egy egyedi téglalap alakzattal
 url: /hu/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a dokumentumot PDF‑ként egy egyedi téglalap alakzattal Pythonban
 
 Ha **save document as PDF**-t kell elvégeznie egyedi grafikák hozzáadásával, ez az útmutató megmutatja, hogyan. Lépésről lépésre végigvezetünk egy üres Word fájl létrehozásán, **drawing a rectangle shape**, méretének beállításán, látható árnyék alkalmazásán, és végül **export Word to PDF** használatával az Aspose.Words for Python könyvtár segítségével.
@@ -221,8 +217,3 @@ Ezek a kiterjesztések ugyanazt a mintát követik: alakzat létrehozása, tulaj
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Dokumentum mentése PDF‑ként az Aspose.Words segítségével – Teljes C# útmutató](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

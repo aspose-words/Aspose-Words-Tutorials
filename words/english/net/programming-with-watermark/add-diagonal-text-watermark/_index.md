@@ -60,23 +60,11 @@ og_description: Learn to embed a slanted text watermark with your own font into 
 og_image_alt: Guide showing how to add a diagonal text watermark with custom font to a Word document using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create a Diagonal Text Watermark with Custom Font in a Word Document Using Aspose.Words
 This tutorial walks you through creating a fresh Word document, configuring a diagonal text watermark with your chosen font settings, applying it via the Document.Watermark.SetText API, and saving the result as a .docx file. By the end you’ll have a professionally watermarked document that showcases your branding or ownership. The step‑by‑step code is ready to copy into any .NET project.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: Word will fall back to its default font for the watermark, so the text still 
 
 **Q: Is it possible to add a watermark to an existing `.docx` file instead of creating a new one?**  
 A: Load the existing file with `Document document = new Document("Existing.docx");` then configure `TextWatermarkOptions` and call `document.Watermark.SetText` as shown.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

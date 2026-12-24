@@ -66,10 +66,6 @@ title: Menyisipkan bentuk persegi panjang di C# dengan Aspose.Words – panduan 
 url: /id/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan bentuk persegi panjang di C# dengan Aspose.Words – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **menyisipkan bentuk persegi panjang** dalam dokumen Word dari C#, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan melihat cara mengatur warna isi, menyembunyikan bentuk agar tidak muncul dalam tata letak akhir, dan menyimpan file—semua dengan hanya beberapa baris kode.
@@ -277,8 +273,3 @@ Silakan sesuaikan kode dengan proyek Anda sendiri, dan beri tahu kami di komenta
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Buat Bentuk Grup di Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

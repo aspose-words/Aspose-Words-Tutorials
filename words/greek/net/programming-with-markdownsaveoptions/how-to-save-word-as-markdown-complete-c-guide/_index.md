@@ -24,10 +24,6 @@ title: Πώς να αποθηκεύσετε το Word ως Markdown – Πλήρ
 url: /el/net/programming-with-markdownsaveoptions/how-to-save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε Word ως Markdown – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε Word ως Markdown** χωρίς να χάσετε καμία από τις ενσωματωμένες εικόνες, ηχητικά αποσπάσματα ή άλλα αρχεία; Δεν είστε μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζονται μια ελαφριά, έτοιμη για το web έκδοση ενός αρχείου Word.  
@@ -253,8 +249,3 @@ namespace WordToMarkdownDemo
 
                 // Update the Markdown
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

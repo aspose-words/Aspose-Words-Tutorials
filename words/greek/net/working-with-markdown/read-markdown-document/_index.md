@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση εγγράφου Markdown
 
 ## Εισαγωγή
@@ -99,14 +93,3 @@ doc.Save(dataDir + "WorkingWithMarkdown.ReadMarkdownDocument.md");
 ### Πώς μπορώ να λάβω υποστήριξη εάν αντιμετωπίσω προβλήματα με το Aspose.Words για .NET;
 
 Μπορείτε να λάβετε υποστήριξη από τα φόρουμ της κοινότητας Aspose [εδώ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

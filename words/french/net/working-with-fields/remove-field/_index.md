@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer le champ
 
 ## Introduction
@@ -96,14 +90,3 @@ Une fois le document supprimé et enregistré, vous ne pouvez plus l'annuler. Co
 
 ### Cette méthode fonctionne-t-elle avec tous les formats de documents Word ?
 Oui, il fonctionne avec DOCX, DOC et d'autres formats Word pris en charge par Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

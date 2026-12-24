@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πεδίου συγγραφέα
 
 ## Εισαγωγή
@@ -151,14 +145,3 @@ doc.Save(dataDir + "InsertionAuthorField.docx");
 ### Πού μπορώ να βρω υποστήριξη αν αντιμετωπίσω προβλήματα;
 
 Μπορείτε να βρείτε υποστήριξη στο φόρουμ Aspose.Words [εδώ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

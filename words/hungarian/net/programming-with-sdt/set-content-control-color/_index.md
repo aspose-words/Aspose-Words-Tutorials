@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomvezérlő színének beállítása
 
 ## Bevezetés
@@ -102,14 +96,3 @@ Az Aspose.Words nem támogatja közvetlenül az SDT-k eseménykezelését. Az SD
 ### Lehetséges egy SDT eltávolítása a dokumentumból?
 
 Igen, eltávolíthat egy SDT-t a következő felhívásával: `Remove()` metódus az SDT szülőcsomópontján.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

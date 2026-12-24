@@ -22,10 +22,6 @@ title: 如何從 Word 匯出 LaTeX – 將 Word 轉換為 TXT
 url: /zh-hant/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Word 匯出 LaTeX – 將 Word 轉換為 TXT
 
 有沒有想過 **如何從 Word 匯出 LaTeX** 而不抓狂？你並不是唯一的。許多開發人員需要從 `.docx` 檔案中提取方程式，並將它們輸入 LaTeX 工作流程，而最簡單的方法是 **將 Word 轉換為 TXT**，同時告訴函式庫把 OfficeMath 物件輸出為 LaTeX。
@@ -207,8 +203,3 @@ A: 使用 `HtmlSaveOptions` 並設定 `OfficeMathExportMode = OfficeMathExportMo
 準備好迎接下一個挑戰了嗎？試著將此工具與 PDF 產生器串接，或批次處理整個資料夾的學術論文。你也可以嘗試不同的 `OfficeMathExportMode` 值（`MathML`、`Image`），看看哪種格式最適合你的管線。
 
 如果你覺得本教學有幫助，請在 GitHub 上給予星標，與同事分享，或在下方留言分享你的技巧。祝編程愉快，願你的方程式總能一次編譯成功！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Wie man docx‑Dateien in Python wiederherstellt – Schritt‑für‑Sch
 url: /de/python/document-options-and-settings/how-to-recover-docx-files-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man DOCX-Dateien in Python wiederherstellt – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **wie man DOCX wiederherstellt** Dateien, die während des Transfers oder der Bearbeitung beschädigt wurden, benötigen, zeigt Ihnen dieser Leitfaden genau, wie Sie dies in Python tun können. Durch das Aktivieren des Wiederherstellungsmodus und das Konfigurieren der entsprechenden LoadOptions können Sie ein beschädigtes Dokument öffnen, ohne dass Ihre Anwendung abstürzt.
@@ -254,8 +250,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Beschädigtes DOCX wiederherstellen – Word-Dokument öffnen & laden](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Beschädigtes DOCX wiederherstellen & Word zu Markdown konvertieren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [beschädigtes docx mit Aspose.Words wiederherstellen – Wiederherstellungsmodus setzen und Ladeoptionen](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Convertir DOCX a TXT – Guía completa de C# para ecuaciones LaTeX
 url: /es/net/basic-conversions/convert-docx-to-txt-complete-c-guide-for-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir DOCX a TXT – Guía completa en C# para ecuaciones LaTeX
 
 ¿Alguna vez necesitaste **convertir DOCX a TXT** pero temías perder esas elegantes ecuaciones? No estás solo. En muchos informes empresariales o trabajos académicos las ecuaciones son el corazón del documento, y a menudo se requiere una salida en texto plano para el procesamiento posterior.  
@@ -219,8 +215,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Guardar docx como txt – Exportar Word Math a LaTeX con C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Guardar documento como TXT – Guía completa en C# para convertir DOCX a texto plano](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

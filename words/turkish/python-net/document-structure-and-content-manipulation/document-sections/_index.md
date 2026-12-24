@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Bölümlerini ve Düzenini Yönetme
 
 Belge düzenleme alanında, Python için Aspose.Words, belge bölümlerini ve düzenini zahmetsizce yönetmek için güçlü bir araç olarak öne çıkıyor. Bu eğitim, belge bölümlerini düzenlemek, düzenleri değiştirmek ve belge işleme iş akışınızı geliştirmek için Aspose.Words Python API'sini kullanmanın temel adımlarında size rehberlik edecektir.
@@ -108,14 +102,3 @@ Kullanabilirsiniz `Shape` Başlıklara veya altbilgilere resim eklemek için sı
 
 ### Aspose.Words for Python'ın son sürümünü nereden indirebilirim?
 Aspose.Words for Python'ın en son sürümünü şu adresten indirebilirsiniz: [Aspose.Words sürüm sayfası](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1580
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med tabellformat och formatering
 
 Aspose.Words för .NET-handledningarna om ordbehandling med tabellformat och formatering är en värdefull resurs för utvecklare som vill effektivt manipulera och formatera tabeller i sina Word-dokument. Handledningarna täcker de grundläggande koncepten för tabellformat, till exempel att skapa, ändra och ta bort tabellformat. De förklarar också hur man tillämpar fördefinierade och anpassade format på tabeller, samt hur man formaterar celler, kantlinjer och andra tabellelement.
@@ -40,14 +34,3 @@ Dessa handledningar hjälper utvecklare att bemästra de grundläggande tekniker
 | [Definiera villkorsstyrd formatering](./define-conditional-formatting/) | Lär dig hur du definierar villkorsstyrd formatering i Word-dokument med Aspose.Words för .NET. Förbättra ditt dokuments visuella attraktionskraft och läsbarhet med vår guide. |
 | [Ange formatering av tabellceller](./set-table-cell-formatting/) | Förbättra dina Word-dokument med professionell formatering av tabellceller med Aspose.Words för .NET. Den här steg-för-steg-guiden förenklar processen för dig. |
 | [Ange tabellradformatering](./set-table-row-formatting/) | Lär dig hur du ställer in formatering av tabellrad i Word-dokument med Aspose.Words för .NET med vår guide. Perfekt för att skapa välformaterade och professionella dokument. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

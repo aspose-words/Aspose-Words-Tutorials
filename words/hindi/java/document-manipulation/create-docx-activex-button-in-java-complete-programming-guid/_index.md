@@ -56,10 +56,6 @@ title: जावा में docx ActiveX बटन बनाएं – पू�
 url: /hi/java/document-manipulation/create-docx-activex-button-in-java-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में docx ActiveX बटन बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको Java में **docx ActiveX बटन बनाना** है, तो यह गाइड आपको पूरी प्रक्रिया से गुज़राएगा। आप देखेंगे कि Word में फ़ॉर्म बटन कैसे जोड़ें, उसकी प्रॉपर्टीज़ कैसे कॉन्फ़िगर करें, और तैयार‑से‑उपयोग .docx फ़ाइल कैसे बनाएं।
@@ -245,8 +241,3 @@ public class ActiveXButtonDemo {
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड्स बनाना और कंटेंट जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java का उपयोग करके HTML लोड करना और DOCX के रूप में सेव करना](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [Aspose.Words for Java के साथ PDF दस्तावेज़ बनाना | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

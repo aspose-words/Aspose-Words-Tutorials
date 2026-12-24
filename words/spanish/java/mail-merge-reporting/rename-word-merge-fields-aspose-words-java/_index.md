@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo renombrar campos de combinación de palabras con Aspose.Words para Java: Guía para desarrolladores
 
 ## Introducción
@@ -221,13 +214,3 @@ Renombrar campos de combinación en documentos de Word con Aspose.Words para Jav
 - **Apoyo**: [Obtener ayuda](https://forum.aspose.com/c/words/10)
 
 Siguiendo este tutorial, estarás bien preparado para renombrar campos de combinación en documentos de Word con Aspose.Words para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

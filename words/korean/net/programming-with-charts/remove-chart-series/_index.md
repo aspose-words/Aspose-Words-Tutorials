@@ -47,23 +47,11 @@ og_description: Aspose.Words for .NET을 사용하여 Word 차트에서 데이�
 og_image_alt: Aspose.Words for .NET을 사용하여 Word 문서의 열 차트에서 특정 데이터 시리즈를 삭제하는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서에서 차트 시리즈 제거
 이 튜토리얼은 Word 문서를 생성하고 DocumentBuilder로 열 차트를 추가한 다음 ChartSeriesCollection.RemoveAt 메서드를 사용해 해당 차트에서 특정 데이터 시리즈를 삭제하는 방법을 보여줍니다. 최종적으로 원하지 않는 시리즈가 제거된 문서를 저장하게 되어 .NET 코드에서 차트 내용을 정확히 제어할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -103,12 +91,3 @@ A: 코드는 `Series` 컬렉션을 지원하는 모든 차트 유형에서 작�
 
 **Q: 차트에서 유일한 시리즈를 제거하면 차트가 여전히 정상적으로 저장되나요?**  
 A: 시리즈가 전혀 없는 차트도 유효한 `Shape`이며 저장되지만, 결과 문서에서는 빈 차트로 표시됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

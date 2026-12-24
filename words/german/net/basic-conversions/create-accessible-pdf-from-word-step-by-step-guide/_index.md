@@ -24,15 +24,6 @@ title: Barrierefreies PDF aus Word erstellen – Schritt‑für‑Schritt‑Anle
 url: /de/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines barrierefreien PDFs aus Word – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie schon einmal versucht, **ein barrierefreies PDF** aus einem Word‑Dokument zu erstellen, waren sich aber nicht sicher, welche Einstellungen Sie anpassen müssen? Sie sind nicht allein. In vielen Unternehmensumgebungen ist Barrierefreiheit kein nettes Extra – sie ist ein Muss, besonders wenn Sie die PDF/UA‑2‑Standards einhalten müssen.  
@@ -210,8 +201,3 @@ Wenn Sie **Word als pdf speichern** in anderen Szenarien benötigen – etwa ser
 Bereit für die nächste Herausforderung? Versuchen Sie **docx zu pdf zu exportieren**, während Sie Wasserzeichen hinzufügen, oder experimentieren Sie mit **word zu pdf konvertieren** in einer Web‑API, die das PDF als Byte‑Array zurückgibt. Der Himmel ist die Grenze, und Sie haben jetzt ein solides Fundament für barrierefreie Dokumenten‑Workflows.
 
 *Viel Spaß beim Coden, und mögen Ihre PDFs immer lesbar sein!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

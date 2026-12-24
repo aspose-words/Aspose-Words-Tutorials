@@ -55,10 +55,6 @@ title: Cách tải Markdown trong Java – Hướng dẫn toàn diện
 url: /vi/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải Markdown trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách tải markdown** trong một ứng dụng Java mà không làm rối mình chưa? Bạn không phải là người duy nhất. Cho dù bạn đang xây dựng một trình tạo trang tĩnh, một cổng tài liệu, hoặc chỉ cần chuyển đổi Markdown sang PDF ngay lập tức, việc nắm vững quy trình này thực sự tăng năng suất.
@@ -294,8 +290,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Thành thạo tùy chọn tải Markdown với Aspose.Words cho Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Thành thạo tùy chọn tải Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Thành thạo tùy chọn tải Markdown Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

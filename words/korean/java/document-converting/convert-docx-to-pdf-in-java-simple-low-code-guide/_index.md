@@ -23,10 +23,6 @@ title: Java에서 DOCX를 PDF로 변환하기 – 간단한 로우코드 가이�
 url: /ko/java/document-converting/convert-docx-to-pdf-in-java-simple-low-code-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 DOCX를 PDF로 변환 – 간단한 Low‑Code 가이드
 
 무거운 라이브러리 없이 Java에서 **DOCX를 PDF로 변환**하고 싶으신가요? Aspose.Words low‑code API를 사용하면 *Word에서 PDF 생성*을 한 줄의 코드로 할 수 있습니다.  
@@ -174,8 +170,3 @@ for (String file : files) {
 다음 단계로는 전체 Aspose.Words 기능 세트를 탐색해 보세요—HTML 변환, 워터마크 추가, 여러 PDF 병합 등. 이 모든 주제는 *convert word document pdf*, *java document to pdf*, *docx to pdf java*와 같은 보조 키워드와 연결됩니다.  
 
 프로젝트에 직접 적용해 보고, 선택적 설정을 실험해 보며 low‑code 변환기가 무거운 작업을 대신하도록 하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

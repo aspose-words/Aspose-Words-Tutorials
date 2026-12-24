@@ -25,10 +25,6 @@ title: Simpan Dokumen sebagai TXT – Panduan Lengkap C# untuk Mengonversi DOCX 
 url: /id/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen sebagai TXT – Panduan Lengkap C# untuk Mengonversi DOCX ke Teks Biasa
 
 Pernahkah Anda perlu **save document as txt** tetapi tidak yakin bagaimana cara menjaga persamaan yang mengganggu tetap utuh? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mencoba **convert docx to txt** karena fitur “Save As” bawaan Word mengacaukan matematika atau menghilangkannya sepenuhnya.  
@@ -185,8 +181,3 @@ Selanjutnya, Anda dapat mengeksplorasi memasukkan file `.txt` yang dihasilkan ke
 Ada pertanyaan lebih lanjut tentang konversi dokumen, lisensi, atau pemrosesan batch? Tinggalkan komentar di bawah, dan selamat coding! 
 
 ![Tangkapan layar kode C# yang menyimpan DOCX sebagai TXT](/images/save-document-as-txt.png "contoh save document as txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

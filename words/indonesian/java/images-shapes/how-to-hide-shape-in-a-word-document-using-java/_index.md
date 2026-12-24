@@ -38,10 +38,6 @@ title: Cara menyembunyikan bentuk dalam dokumen Word menggunakan Java
 url: /id/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyembunyikan shape di dokumen Word menggunakan Java
 
 Jika Anda perlu menyembunyikan sebuah shape dalam file Word, panduan ini menunjukkan **cara menyembunyikan shape** secara programatis. Baik Anda menghasilkan laporan, membersihkan template, atau menyiapkan dokumen untuk kepatuhan, Anda dapat membuat shape menjadi tidak terlihat tanpa menghapusnya dari struktur file.
@@ -217,14 +213,8 @@ Menjelajahi ekstensi ini akan memperdalam kontrol Anda atas otomasi dokumen Word
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Buat shape persegi panjang di Word dengan Java – Panduan Lengkap](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Tambahkan bayangan ke shape di Word – Panduan Aspose.Words Lengkap](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Buat Dokumen Word dengan Java – Tambahkan Shape Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

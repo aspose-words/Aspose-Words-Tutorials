@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu pomocí Ooxmlsaveoptions
 
 Výukové programy Aspose.Words pro .NET o zpracování textu pomocí OOXMLSaveOptions poskytují podrobné pokyny pro manipulaci s možnostmi ukládání OOXML ve vašich dokumentech. Tyto výukové programy vás provedou kroky pro přizpůsobení nastavení zálohování, jako je zpětná kompatibilita, komprese obrázků a zpracování vložených písem. Naučíte se, jak tyto možnosti používat k dosažení přesných výsledků zálohování optimalizovaných pro vaše specifické potřeby.
@@ -29,13 +23,3 @@ Ať už chcete vytvářet dokumenty kompatibilní se staršími verzemi Wordu, z
 | [Aktualizovat vlastnost Čas posledního uloženého záznamu](./update-last-saved-time-property/) | Naučte se, jak aktualizovat vlastnost času posledního uložení v dokumentech Wordu pomocí Aspose.Words pro .NET. Postupujte podle našeho podrobného návodu krok za krokem. |
 | [Zachovat starší řídicí znaky](./keep-legacy-control-chars/) | Naučte se, jak zachovat starší řídicí znaky v dokumentech Wordu pomocí Aspose.Words pro .NET s tímto podrobným návodem. |
 | [Nastavení úrovně komprese](./set-compression-level/) | Naučte se, jak nastavit úroveň komprese v dokumentech Wordu pomocí Aspose.Words pro .NET. Postupujte podle našeho podrobného návodu k optimalizaci úložiště a výkonu dokumentů. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

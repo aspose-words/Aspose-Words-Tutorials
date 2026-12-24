@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta le impostazioni di fallback dei caratteri
 
 ## Introduzione
@@ -124,14 +118,3 @@ Il file XML può essere creato con qualsiasi editor di testo. Dovrebbe seguire l
 ### D5: È disponibile il supporto per Aspose.Words?
 
 Sì, puoi trovare supporto su [Forum di supporto di Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

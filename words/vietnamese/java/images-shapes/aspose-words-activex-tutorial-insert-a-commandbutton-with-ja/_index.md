@@ -50,10 +50,6 @@ title: Hướng dẫn Aspose.Words ActiveX – chèn CommandButton bằng Java
 url: /vi/java/images-shapes/aspose-words-activex-tutorial-insert-a-commandbutton-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Aspose.Words ActiveX – chèn CommandButton bằng Java
 
 Nếu bạn cần nhúng một điều khiển ActiveX vào tệp Word, **hướng dẫn Aspose.Words ActiveX** này sẽ hướng dẫn bạn qua toàn bộ quá trình. Bạn sẽ thấy cách tạo một tài liệu trống, chèn CommandButton, thiết lập các thuộc tính của nó và lưu kết quả — tất cả bằng mã Java thuần.
@@ -226,8 +222,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Sử dụng OLE Objects và ActiveX Controls trong Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Chuyển đổi Word sang RTF với Hướng dẫn Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

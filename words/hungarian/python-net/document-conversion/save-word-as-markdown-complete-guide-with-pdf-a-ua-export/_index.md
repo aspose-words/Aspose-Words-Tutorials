@@ -25,10 +25,6 @@ title: Word mentése markdownként – Teljes útmutató PDF/A‑UA exporttal
 url: /hu/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save word as markdown – Teljes útmutató PDF/A‑UA exporttal
 
 Valaha is szükséged volt **Word mentése markdownként**, de nem tudtad, hogyan tartsd meg a LaTeX egyenleteket és a nagy felbontású képeket érintetlenül? Ebben az útmutatóban megmutatjuk, hogyan **mentheted a Word dokumentumot markdownként** az Aspose.Words for Python segítségével, valamint bemutatjuk, hogyan **konvertálhatod a docx‑et markdownra**, **állíthatod be a markdown képfelbontást**, és **konvertálhatod a Word‑ot PDF/A‑UA‑ba**.
@@ -206,8 +202,3 @@ Ha bármelyik ellenőrzés nem sikerül, ellenőrizd a `LoadOptions` recovery fl
 Most már tudod, hogyan **mentheted a Word‑ot markdownként**, miközben megőrzöd az egyenleteket, a nagy felbontású képeket és az üres bekezdéseket, és megtanultad, hogyan **konvertálhatod a Word‑ot PDF/A‑UA formátumba**. Ugyanaz a szkript bemutatja, hogyan **töltsd be a docx‑et recovery‑vel**, **állítsd be a markdown képfelbontást**, és hogyan kezeld a valós projektekben felmerülő széljegyeket.
 
 Készen állsz a következő lépésre? Kapcsold be ezt a szkriptet egy CI pipeline‑ba, hogy minden `.docx` commit automatikusan friss markdown és PDF asseteket generáljon. Vagy kísérletezz a `HtmlSaveOptions`‑szal, hogy web‑kész verziót is előállíts a markdown mellett. A lehetőségek végtelenek – csak finomítsd a beállításokat, és figyeld
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

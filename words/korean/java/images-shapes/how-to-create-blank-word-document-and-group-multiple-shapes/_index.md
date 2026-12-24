@@ -34,10 +34,6 @@ title: 빈 Word 문서를 만들고 여러 도형을 그룹화하는 방법
 url: /ko/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 Word 문서 만들기 및 여러 도형 그룹화 방법
 
 프로그램matically **빈 Word 문서 만들기**가 필요하다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. 그룹 도형을 삽입하고, 그 그룹에 **사각형 추가**하는 과정을 확인할 수 있으며, 빈 문서에서 그룹화된 그림까지 전체 워크플로우를 다룹니다.
@@ -157,8 +153,3 @@ class Program
 
 - [How to create blank Word document and group shapes in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [How to group shapes in Word and add shapes to Word document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

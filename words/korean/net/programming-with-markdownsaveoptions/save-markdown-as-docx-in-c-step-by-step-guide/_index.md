@@ -50,10 +50,6 @@ title: C#에서 마크다운을 docx로 저장하기 – 단계별 가이드
 url: /ko/net/programming-with-markdownsaveoptions/save-markdown-as-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 markdown을 docx로 저장하기 – 단계별 가이드
 
 .NET 애플리케이션에서 **markdown을 docx로 저장**해야 할 경우, 이 가이드는 정확한 코드와 설정 방법을 보여줍니다. **markdown을 docx(Word)로 변환**하는 방법, 밑줄 서식 처리 방법, 그리고 후속 작업에 사용할 수 있는 깔끔한 DOCX 파일 생성 방법을 확인할 수 있습니다.
@@ -222,16 +218,9 @@ namespace MarkdownToDocxDemo
 
 ---
 
-
 ## 다음에 배울 내용은 무엇인가요?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 단계별 코드 예제를 제공합니다.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

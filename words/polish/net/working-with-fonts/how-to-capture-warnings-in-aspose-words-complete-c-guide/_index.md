@@ -24,10 +24,6 @@ title: Jak przechwytywać ostrzeżenia w Aspose.Words – Kompletny przewodnik C
 url: /pl/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przechwycić ostrzeżenia w Aspose.Words – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak przechwycić ostrzeżenia**, które pojawiają się podczas ładowania dokumentu Word przy użyciu Aspose.Words? Być może zauważasz dziwne zmiany czcionek i potrzebujesz dokładnie wiedzieć, dlaczego tak się dzieje. Krótko mówiąc, możesz podłączyć się do systemu ostrzeżeń biblioteki, **pobierać komunikaty ostrzeżeń** i nawet **obsługiwać brakujące czcionki**, zanim zepsują one układ.  
@@ -251,8 +247,3 @@ Następnie możesz zbadać:
 - Rozszerzenie callbacku, aby automatycznie zamieniać brakujące czcionki na czcionki specyficzne dla marki.
 
 Śmiało eksperymentuj — zamień czcionkę zapasową, dodaj więcej dokumentów do partii lub zintegrować zbieracz ostrzeżeń z pipeline’em CI, który wykrywa regresje związane z czcionkami. Miłego kodowania i niech twoje dokumenty zawsze renderują się dokładnie tak, jak tego oczekujesz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

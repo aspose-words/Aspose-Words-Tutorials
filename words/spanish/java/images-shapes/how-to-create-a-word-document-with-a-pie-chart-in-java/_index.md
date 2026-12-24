@@ -53,10 +53,6 @@ title: Cómo crear un documento de Word con un gráfico circular en Java
 url: /es/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un documento Word con un gráfico circular en Java
 
 Si necesitas **crear un documento Word** que visualice datos, esta guía te muestra cómo hacerlo con Aspose.Words for Java. Aprenderás a insertar un gráfico circular, explotar una porción, rotar el gráfico y, finalmente, **generar un archivo Word** que podrás abrir en Microsoft Word.
@@ -223,8 +219,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

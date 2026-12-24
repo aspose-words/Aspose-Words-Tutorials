@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # उन्नत सुरक्षा तकनीकों से दस्तावेज़ों को सुरक्षित करना
-
 
 ## परिचय
 
@@ -45,7 +38,6 @@ doc = aw.Document("document.docx")
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## दस्तावेज़ सामग्री को एन्क्रिप्ट करना
 
@@ -100,14 +92,3 @@ Aspose.Words दस्तावेज़ सामग्री को सुर�
 ### मैं किसी दस्तावेज़ से संवेदनशील जानकारी को स्थायी रूप से कैसे हटा सकता हूँ?
 
 किसी दस्तावेज़ से संवेदनशील जानकारी को स्थायी रूप से हटाने के लिए संपादन सुविधा का उपयोग करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

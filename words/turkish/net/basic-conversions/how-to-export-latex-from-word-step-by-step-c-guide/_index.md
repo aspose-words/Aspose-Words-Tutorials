@@ -25,10 +25,6 @@ title: Word’ten LaTeX Nasıl Dışa Aktarılır – Adım Adım C# Rehberi
 url: /tr/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den LaTeX Nasıl Dışa Aktarılır – Tam C# Öğreticisi
 
 Hiç **Word'den LaTeX nasıl dışa aktarılır** diye, her denklemi tek tek kopyalamadan merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir `.docx` dosyasına gömülü denklemlerin altında yatan LaTeX koduna ihtiyaç duyduklarında bir çıkmaza giriyor. İyi haber? Birkaç satır C# ve Aspose.Words kütüphanesi ile Word'ü TXT'ye dönüştürüp LaTeX'i otomatik olarak çıkarabilirsiniz.
@@ -217,8 +213,3 @@ Aspose.Words kullanarak **Word'den LaTeX nasıl dışa aktarılır** sorusunu el
 Bir sonraki meydan okumaya hazır mısınız? Araştırma makalelerinin tüm klasörünü dönüştürmeyi deneyin ya da kodu, metin ve denklemleri birleştiren tam bir LaTeX raporu üretmek için genişletin. Ufkunuz geniş, ve artık kutuphanenizde güvenilir bir araç var.
 
 Kodlamanın tadını çıkarın, LaTeX dışa aktarımlarınız hatasız olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

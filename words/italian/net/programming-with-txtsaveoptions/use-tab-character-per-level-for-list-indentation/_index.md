@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usa il carattere di tabulazione per livello per l'indentazione dell'elenco
 
 ## Introduzione
@@ -133,14 +127,3 @@ Sfortunatamente, la dimensione della scheda in `TxtSaveOptions` è stato risolto
 
 ### Posso usare queste impostazioni quando esporto in altri formati come PDF o DOCX?
 Le impostazioni specifiche per i caratteri di tabulazione si applicano ai file di testo. Per formati come PDF o DOCX, è necessario modificare le opzioni di formattazione all'interno di tali formati.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

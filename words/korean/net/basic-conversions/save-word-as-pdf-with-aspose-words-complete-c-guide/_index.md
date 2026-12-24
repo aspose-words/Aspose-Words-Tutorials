@@ -22,10 +22,6 @@ title: Aspose.Words를 사용하여 Word를 PDF로 저장하기 – 완전한 C#
 url: /ko/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용한 Word를 PDF로 저장 – 완전 C# 가이드
 
 Word를 PDF로 **저장**해야 하는데, 어떤 라이브러리가 접근성 준수를 만족시킬지 고민한 적 있나요? 혼자가 아닙니다. 문서 관리 포털을 구축하든 자동 보고 엔진을 만들든, DOCX 파일을 PDF/UA‑1 표준에 맞는 PDF로 변환하는 것은 흔한 요구사항입니다.
@@ -234,8 +230,3 @@ Aspose.Words를 활용해 **Word를 PDF로 저장**하는 전체 과정을 살�
 코딩을 즐기시고, 여러분의 PDF가 언제나 접근 가능하길 바랍니다! 🚀
 
 ![save word as pdf example](https://example.com/images/save-word-as-pdf.png "DOCX가 접근 가능한 PDF로 변환된 스크린샷")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

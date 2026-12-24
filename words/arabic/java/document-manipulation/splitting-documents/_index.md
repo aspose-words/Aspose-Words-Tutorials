@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم المستندات في Aspose.Words لـ Java
-
 
 ## مقدمة لتقسيم المستندات في Aspose.Words لـ Java
 
@@ -121,14 +114,3 @@ extractedPages.save("Your Directory Path" + "SplitDocument.ByPageRange.docx");
 ### أين يمكنني الوصول إلى Aspose.Words for Java والبدء في استخدامه؟
 
 يمكنك الوصول إلى Aspose.Words لجافا وتنزيلها من موقع Aspose الإلكتروني. ابدأ اليوم بزيارة [تنزيل Aspose.Words لجافا](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

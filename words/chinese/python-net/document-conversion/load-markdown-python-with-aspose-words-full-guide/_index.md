@@ -58,10 +58,6 @@ title: 使用 Aspose.Words 在 Python 中加载 Markdown – 完整指南
 url: /zh/python/document-conversion/load-markdown-python-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 加载 markdown python – 完整指南
 
 如果您需要 **load markdown python** 文件并将其转换为 Word 文档，本教程将一步步展示如何操作。您将学习如何读取 markdown 文件、配置加载器，以及在几行代码内 **convert markdown to docx**。
@@ -203,15 +199,9 @@ if __name__ == "__main__":
 
 *准备好自动化文档流水线了吗？尝试使用简单循环将整个文件夹的 markdown 文件批量转换为 Word，并与团队共享成果吧！*
 
-
 ## 接下来您可以学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
 - [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

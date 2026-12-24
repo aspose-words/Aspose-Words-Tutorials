@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تأمين المستندات باستخدام تقنيات الحماية المتقدمة
-
 
 ## مقدمة
 
@@ -45,7 +38,6 @@ doc = aw.Document("document.docx")
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## تشفير محتويات المستند
 
@@ -100,14 +92,3 @@ doc.first_section.headers_footers.first_header.paragraphs.add(watermark)
 ### كيف يمكنني إزالة المعلومات الحساسة من مستند بشكل دائم؟
 
 استخدم ميزة التحرير لإزالة المعلومات الحساسة بشكل دائم من المستند.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

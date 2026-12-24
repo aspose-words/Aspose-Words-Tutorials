@@ -51,10 +51,6 @@ title: Crea un nuovo documento Word e inserisci un controllo di contenuto in C#
 url: /it/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un nuovo documento Word e inserisci un controllo di contenuto in C#
 
 Se hai bisogno di **creare un nuovo documento Word** programmaticamente, questa guida ti mostra come farlo con Aspose.Words per .NET. Imparerai a **inserire un controllo di contenuto**, assegnare **testo segnaposto**, e infine **salvare il documento Word C#** codice che puoi copiare nel tuo progetto.
@@ -229,8 +225,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea nuovo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Inserisci campo modulo di input testo in documento Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Crea documento Word con Aspose.Words per .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

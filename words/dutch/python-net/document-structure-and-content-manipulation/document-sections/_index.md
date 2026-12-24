@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentsecties en lay-out beheren
 
 Op het gebied van documentmanipulatie is Aspose.Words voor Python een krachtige tool om moeiteloos documentsecties en -lay-out te beheren. Deze tutorial leidt je door de essentiële stappen voor het gebruik van de Aspose.Words Python API om documentsecties te manipuleren, lay-outs te wijzigen en je documentverwerkingsworkflow te verbeteren.
@@ -108,14 +102,3 @@ Je kunt de `Shape` klasse om afbeeldingen aan kop- of voetteksten toe te voegen.
 
 ### Waar kan ik de nieuwste versie van Aspose.Words voor Python downloaden?
 U kunt de nieuwste versie van Aspose.Words voor Python downloaden van de [Aspose.Words releases pagina](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

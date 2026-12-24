@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildaufzählungszeichen nicht speichern
 
 ## Einführung
@@ -103,15 +97,3 @@ Ja, Sie können eine kostenlose Testversion erhalten [Hier](https://releases.asp
 
 ### Wie erwerbe ich eine Lizenz für Aspose.Words für .NET?
 Sie können eine Lizenz erwerben bei der [Aspose Store](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

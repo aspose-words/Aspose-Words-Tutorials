@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie tabelami i układami w dokumentach
-
 
 ## Wstęp
 
@@ -129,14 +122,3 @@ Aby uzyskać szczegółową dokumentację i dodatkowe zasoby, odwiedź dokumenta
 ## Wniosek
 
 tym kompleksowym przewodniku zbadaliśmy tajniki zarządzania tabelami i układami w dokumentach przy użyciu Aspose.Words for Java. Od podstawowego tworzenia tabel po zaawansowaną manipulację układem, masz teraz wiedzę i przykłady kodu źródłowego, aby zwiększyć możliwości przetwarzania dokumentów. Pamiętaj, że skuteczny układ dokumentu jest niezbędny do tworzenia profesjonalnie wyglądających dokumentów, a Aspose.Words zapewnia narzędzia, aby to osiągnąć.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

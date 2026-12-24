@@ -33,10 +33,6 @@ title: Hoe maak je een donutgrafiek en voeg je een cirkeldiagram in
 url: /nl/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een doughnut chart en voeg je een pie chart in
 
 Als je een **doughnut chart maken** in Java moet, leidt deze tutorial je stap voor stap door het proces. We laten ook zien hoe je een **pie chart invoegen** met dezelfde builder‑API, zodat je moeiteloos tussen visuele stijlen kunt schakelen. Aan het einde van de gids heb je een compleet, uitvoerbaar programma dat beide diagramtypen produceert en veelvoorkomende aanpassingen demonstreert.
@@ -190,8 +186,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een doughnut chart in een Word‑document met Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Word‑document opslaan na het bewerken van een doughnut chart in Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Pie chart invoegen in Java – Exploderen, roteren & partities accentueren](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

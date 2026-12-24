@@ -57,10 +57,6 @@ title: docx를 txt로 저장 – Word 수식을 MathML로 내보내기
 url: /ko/net/programming-with-officemath/save-docx-as-txt-export-word-equations-to-mathml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장 – Word 방정식을 MathML로 내보내기
 
 Ever wondered how to **save docx as txt** while keeping those pesky equations intact? You're not the only one. Many developers hit a wall when they need to pull math out of a Word file and feed it to a downstream processor that only speaks plain text.
@@ -295,8 +291,3 @@ We've shown how to **save docx as txt** while preserving every formula, giving y
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [docx를 markdown으로 변환 – Aspose.Words로 수학 방정식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

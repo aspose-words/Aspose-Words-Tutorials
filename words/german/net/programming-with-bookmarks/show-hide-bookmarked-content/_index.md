@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mit Lesezeichen versehenen Inhalt im Word-Dokument anzeigen/ausblenden
 
 ## Einführung
@@ -140,14 +134,3 @@ Aspose.Words bietet eine kostenlose Testversion an [Hier](https://releases.aspos
 
 ### Wie erhalte ich Unterstützung, wenn Probleme auftreten?
 Sie können Unterstützung von der Aspose-Community erhalten [Hier](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

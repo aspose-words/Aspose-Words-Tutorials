@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट फ़ॉलबैक सेटिंग सेट करें
 
 ## परिचय
@@ -124,14 +118,3 @@ XML फ़ाइल किसी भी टेक्स्ट एडिटर �
 ### प्रश्न 5: क्या Aspose.Words के लिए समर्थन उपलब्ध है?
 
 हां, आप यहां सहायता पा सकते हैं [Aspose.Words समर्थन मंच](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

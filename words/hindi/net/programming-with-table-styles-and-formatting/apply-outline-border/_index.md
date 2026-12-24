@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आउटलाइन बॉर्डर लागू करें
 
 ## परिचय
@@ -138,14 +132,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.ApplyOutlineBorder.docx"
 
 ### मैं तालिका को क्षैतिज रूप से केंद्र-संरेखित कैसे करूं?  
 The `table.Alignment = TableAlignment.Center;` कोड में पंक्ति तालिका को पृष्ठ पर क्षैतिज रूप से केन्द्रित करती है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

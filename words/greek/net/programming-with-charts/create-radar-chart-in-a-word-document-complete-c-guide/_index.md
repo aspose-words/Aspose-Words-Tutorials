@@ -57,10 +57,6 @@ title: Δημιουργία διαγράμματος ραντάρ σε έγγρ�
 url: /el/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία radar chart σε έγγραφο Word – πλήρης οδηγός C#
 
 Αν χρειάζεστε **create radar chart** σε αρχείο Word, αυτό το tutorial σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να **insert chart into word document** με Aspose.Words, να ρυθμίσετε τις διαβάσεις των αξόνων και να προσθέσετε σειρές δεδομένων ώστε το διάγραμμα να είναι έτοιμο για παρουσίαση.
@@ -220,8 +216,3 @@ document.Save("RadialChartGraduations.docx");
 - [Εισαγωγή Area Chart σε Έγγραφο Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Εισαγωγή Column Chart σε Word Χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Δημιουργία Scatter Chart σε Word Χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

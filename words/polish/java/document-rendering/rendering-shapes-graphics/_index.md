@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie kształtów i grafik w dokumentach
 
 ## Wstęp
@@ -173,14 +167,3 @@ Tak, możesz dodać tekst wewnątrz kształtu. Użyj `getTextPath` właściwoś�
 ### Jak mogę ułożyć kształty w określonej kolejności?
 
 Możesz kontrolować kolejność kształtów za pomocą właściwości Z-order. Ustaw `ZOrder` właściwość kształtu, aby określić jego pozycję w stosie kształtów. Niższe wartości są wysyłane na spód, podczas gdy wyższe wartości są przenoszone na przód.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

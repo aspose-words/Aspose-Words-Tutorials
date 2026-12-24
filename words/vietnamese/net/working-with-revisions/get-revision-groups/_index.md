@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận nhóm sửa đổi
 
 ## Giới thiệu
@@ -110,14 +104,3 @@ Có, bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose 
 ### Làm thế nào tôi có thể mua Aspose.Words cho .NET?
 
 Bạn có thể mua Aspose.Words cho .NET [đây](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

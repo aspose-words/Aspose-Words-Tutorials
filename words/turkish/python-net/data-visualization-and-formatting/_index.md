@@ -7,12 +7,7 @@ weight: 15
 url: /tr/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veri Görselleştirme ve Biçimlendirme
-
 
 ## Aspose.Words'de Veri Görselleştirme ve Biçimlendirmeye Giriş Eğitimleri
 
@@ -46,9 +41,3 @@ Aspose.Words for Python kullanarak zengin medya görselleriyle belge etkisini ar
 Python için Aspose.Words'ü kullanarak gelişmiş matematiksel ifadeler için Office Math'i nasıl kullanacağınızı öğrenin. Denklemleri adım adım oluşturun, biçimlendirin ve ekleyin.
 ### [Görsel Olarak Etkileyici Belge Şekilleri ve Düzenleri Oluşturma](./document-shape-handling-formatting/)
 Aspose.Words for Python kullanarak görsel olarak çarpıcı belge düzenleri oluşturun. Şekiller eklemeyi, stilleri özelleştirmeyi, görseller eklemeyi, metin akışını yönetmeyi ve çekiciliği artırmayı öğrenin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

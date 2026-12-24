@@ -63,10 +63,6 @@ title: Hur man grupperar former i Word och lägger till former i ett Word‑doku
 url: /sv/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man grupperar former i Word och lägger till former i Word‑dokument
 
 Om du behöver **hur man grupperar former i Word**, så guidar den här artikeln dig genom hela processen med Aspose.Words för .NET. Du kommer också att lära dig **lägga till former i Word‑dokument** med några få rader C#‑kod, så att resultatet är redo för alla rapporterings‑ eller mallningsscenarier.
@@ -247,16 +243,9 @@ Från och med nu kan du experimentera med:
 
 Dessa utökningar låter dig bygga sofistikerade Word‑mallar programatiskt samtidigt som koden förblir ren och underhållbar. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

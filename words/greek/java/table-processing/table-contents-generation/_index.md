@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Πίνακα Περιεχομένων
 
 ## Εισαγωγή
@@ -42,7 +36,6 @@ import com.aspose.words.*;
 
 Το πρώτο βήμα είναι να δημιουργήσετε ένα νέο έγγραφο και να χρησιμοποιήσετε το `DocumentBuilder` τάξη για να το χειραγωγήσουν.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Βήμα 2: Εισαγωγή του Πίνακα Περιεχομένων
 
 Τώρα, ας εισαγάγουμε τον Πίνακα Περιεχομένων (TOC) στην αρχή του εγγράφου.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Βήμα 3: Προσθήκη επικεφαλίδων για συμπλήρωση του πίνακα περιεχομένων
 
 ΓΙΑ να συμπληρώσετε τον Πίνακα Περιεχομένων, πρέπει να προσθέσετε παραγράφους με στυλ επικεφαλίδας.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 Για να δείξετε τα επίπεδα TOC, συμπεριλάβετε ένθετες επικεφαλίδες.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 Το πεδίο TOC πρέπει να ενημερωθεί για να εμφανίζει τις πιο πρόσφατες επικεφαλίδες.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Βήμα 6: Αποθήκευση του εγγράφου
 
 Τέλος, αποθηκεύστε το έγγραφο στην επιθυμητή μορφή.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση;
 Δείτε το [Aspose.Words για τεκμηρίωση Java](https://reference.aspose.com/words/java/) για περισσότερα παραδείγματα και λεπτομέρειες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

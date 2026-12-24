@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen der Designeigenschaften im Word-Dokument
 
 ## Einführung
@@ -98,14 +92,3 @@ Weitere Informationen finden Sie im [Aspose.Words-Dokumentation](https://referen
 
 ### Welche Supportoptionen stehen mir zur Verfügung, wenn Probleme auftreten?  
 Aspose bietet eine [Support-Forum](https://forum.aspose.com/c/words/8) wo Sie Hilfe von der Community und dem Aspose-Team erhalten können.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

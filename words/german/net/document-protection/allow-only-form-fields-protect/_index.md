@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nur Formularfelder im Word-Dokument schützen lassen
 
 ## Einführung
@@ -107,15 +101,3 @@ Bei Verwendung eines falschen Passworts bleibt das Dokument geschützt und die a
 
 ###	 Kann ich programmgesteuert überprüfen, ob ein Dokument geschützt ist?  
 Ja, Sie können die `doc.ProtectionType` Eigenschaft, um den Schutzstatus eines Dokuments zu überprüfen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

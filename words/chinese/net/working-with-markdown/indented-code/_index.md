@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 缩进代码
 
 ## 介绍
@@ -104,14 +98,3 @@ builder.Writeln("This is an indented code block.");
 
 ### 创建保存的文档后如何打开它？  
 您可以使用任何文字处理器（如 Microsoft Word 或兼容软件）打开该文档来查看样式内容。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

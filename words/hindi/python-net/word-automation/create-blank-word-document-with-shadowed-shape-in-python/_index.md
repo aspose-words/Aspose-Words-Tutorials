@@ -37,10 +37,6 @@ title: Python में छाया वाले आकार के साथ 
 url: /hi/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ब्लैंक Word दस्तावेज़ बनाएं जिसमें शैडो वाला आकार हो Python में
 
 यदि आपको **ब्लैंक Word दस्तावेज़** बनाना है और एक कस्टम ग्राफिक जोड़ना है, तो यह गाइड आपके लिए है। हम आपको दिखाएंगे कि **Word में shape कैसे insert करें**, **outer shadow shape** लागू करें, और अंत में **Python का उपयोग करके PDF के रूप में save करें**।
@@ -193,8 +189,3 @@ PDF generated at: output/shape_with_shadow.pdf
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
 - [Word से PDF बनाएं – Aspose.Words के साथ पूर्ण Python गाइड](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

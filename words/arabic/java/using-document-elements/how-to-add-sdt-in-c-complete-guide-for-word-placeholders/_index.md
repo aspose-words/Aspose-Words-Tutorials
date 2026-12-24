@@ -36,10 +36,6 @@ title: كيفية إضافة SDT في C# – دليل كامل للمعلمات 
 url: /ar/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة SDT في C# – دليل كامل لعلامات العنصر النائب في Word
 
 إذا كنت بحاجة إلى **how to add sdt** في ملف Word، يوضح لك هذا الدليل الخطوات الدقيقة باستخدام Aspose.Words for .NET. في نهاية الدليل ستتمكن من **create word placeholder** العلامات التي تسمح للمستخدمين النهائيين بالكتابة مباشرةً في المستند، وستفهم كيفية **insert plain text control** بشكل موثوق.
@@ -223,8 +219,3 @@ The following tutorials cover closely related topics that build on the technique
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [كيفية إنشاء نطاقات قابلة للتحرير في مستندات للقراءة فقط باستخدام Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [إضافة إشارات مرجعية في Word باستخدام Aspose.Words for Java – إدراج، تحديث، حذف](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

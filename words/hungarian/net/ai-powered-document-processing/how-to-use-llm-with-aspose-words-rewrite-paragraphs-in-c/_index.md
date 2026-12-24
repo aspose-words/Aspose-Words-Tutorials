@@ -26,10 +26,6 @@ title: Hogyan használjunk LLM-et az Aspose.Words-szal – Bekezdések átírás
 url: /hu/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk LLM-et az Aspose.Words-szal – Bekezdések átírása C#-ban
 
 Gondolkodtál már azon, **hogyan használjuk az LLM-et** egy Word dokumentum feljavítására anélkül, hogy manuálisan megnyitnánk? Nem vagy egyedül. Sok fejlesztő akad el, amikor *bekezdés szövegét* kell programozottan cserélni, de nincs tiszta AI‑vezérelt munkafolyamat.
@@ -270,8 +266,3 @@ Miután elsajátítottad a **how to use llm**-et egyetlen bekezdéshez, fontold 
 Áttekintettük a **how to use llm** teljes folyamatát az Aspose.Words-szal: dokumentum betöltése, **connect to local llm**, bekezdés kinyerése, **rewrite text using ai**, **replace paragraph text**, majd a végeredmény mentése. A kód önálló, azonnal működik, és bemutat egy gyakorlati módot az AI és a hagyományos dokumentumautomatizálás összekapcsolására.
 
 Give it a spin, tweak the prompts, and let
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

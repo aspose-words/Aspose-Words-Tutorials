@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come visualizzare le pagine dei documenti come miniature utilizzando Aspose.Words per Java
 
 ## Introduzione
@@ -215,13 +208,3 @@ R3: Sì, impostando suggerimenti di rendering come l'anti-aliasing del testo e u
 
 **D4: Quali sono alcuni problemi comuni durante il rendering dei documenti?**
 R4: Problemi comuni includono percorsi di documenti errati, autorizzazioni insufficienti o limitazioni di memoria. Assicurati che il tuo ambiente sia configurato correttamente per prestazioni ottimali.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

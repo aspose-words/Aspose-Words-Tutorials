@@ -52,10 +52,6 @@ title: كيفية استعادة ملف docx في بايثون باستخدام 
 url: /ar/python/document-operations/how-to-recover-docx-in-python-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملفات docx في بايثون باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **كيفية استعادة ملفات docx** التي تفشل في الفتح في Microsoft Word، فإن هذا الدليل يوضح لك حلاً موثوقًا. من خلال تكوين Aspose.Words للبايثون، يمكنك **فتح مستند Word تالف** واستخراج الأجزاء القابلة للقراءة دون تدخل يدوي.
@@ -253,8 +249,3 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 - [استعادة DOCX التالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [استعادة DOCX التالف وتحويل Word إلى Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [إتقان خيارات تحميل Markdown في Aspose.Words بايثون لمعالجة مستندات محسنة](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

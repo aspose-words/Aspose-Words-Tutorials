@@ -59,10 +59,6 @@ title: แปลงสมการ Word เป็น LaTeX – บันทึ�
 url: /th/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงสมการ Word เป็น LaTeX – บันทึกเป็น .md
 
 เคยสงสัยไหมว่าจะแปลง **สมการ Word เป็น LaTeX** อย่างไรโดยไม่ต้องคัดลอกสูตรแต่ละสูตรด้วยตนเอง? คุณไม่ได้เป็นคนเดียว ในเอกสารเทคนิคหลายฉบับ สมการจะอยู่ในไฟล์ *.docx* แต่ผลลัพธ์สุดท้ายต้องเป็นไฟล์ Markdown ที่มีส่วนของ LaTeX ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Python และ Aspose.Words คุณสามารถ **บันทึกเอกสาร Word เป็น .md** พร้อมให้ไลบรารีทำงานหนักให้คุณ
@@ -299,8 +295,3 @@ python convert_word_to_latex_md.py
 
 - [แปลง docx เป็น markdown – ส่งออกสมการ Math เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [บันทึกเอกสารเป็น Txt – ส่งออก Word Math เป็น LaTeX ใน C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

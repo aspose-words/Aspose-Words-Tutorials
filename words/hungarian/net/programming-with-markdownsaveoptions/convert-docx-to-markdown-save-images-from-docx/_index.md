@@ -50,10 +50,6 @@ title: DOCX konvertálása markdownra és képek mentése a DOCX-ből
 url: /hu/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-save-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása markdown formátumba és képek mentése a docx‑ből
 
 Ever wondered how to **convert docx to markdown** without losing the pictures embedded in your Word file? You're not alone—developers often need a clean Markdown version of a report while still keeping every diagram, logo, or screenshot intact.
@@ -216,8 +212,3 @@ Happy coding, and may your documentation always stay both beautiful **and** mach
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Word képek mentése – Word konvertálása markdown‑ra Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

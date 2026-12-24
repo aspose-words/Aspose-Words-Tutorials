@@ -47,10 +47,6 @@ title: Zapisz docx jako markdown – Kompletny przewodnik z wyodrębnianiem obra
 url: /pl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako markdown – Kompletny przewodnik z wyodrębnianiem obrazów
 
 Zastanawiałeś się kiedyś, jak **save docx as markdown** bez utraty obrazów ukrytych w pliku Word? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy próbują przekształcić dokument sformatowany na czysty markdown i kończą z zepsutymi odnośnikami do obrazów.  
@@ -295,8 +291,3 @@ Od tego momentu możesz:
 
 - [Jak osadzić obrazy w Markdown podczas konwersji DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Zapisz obrazy Word – konwertuj Word do Markdown przy użyciu Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

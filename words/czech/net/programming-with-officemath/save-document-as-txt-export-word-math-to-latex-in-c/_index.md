@@ -21,10 +21,6 @@ title: Uložit dokument jako TXT – exportovat matematiku z Wordu do LaTeXu v C
 url: /cs/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu jako TXT – Export rovnic z Wordu do LaTeXu v C#
 
 Už jste někdy potřebovali **save document as txt** a zároveň zachovat své složité rovnice? Nejste v tom sami. Vestavěná funkce Wordu „Uložit jako prostý text“ zahodí Office Math a zanechá vás s nečitelné nesmysly. Co kdybyste mohli tyto rovnice zachovat, ale ve čistém LaTeXu?  
@@ -217,8 +213,3 @@ A: Ve výchozím nastavení `TxtSaveOptions` zapisuje UTF‑8, což je bezpečn�
 Nyní víte, jak **save document as txt** a zároveň zachovat každou rovnici jako čistý LaTeX markup. Tento přístup vám umožní **convert Word to LaTeX** bez nástrojů třetích stran a škáluje od jednoho souboru po celé složky. Dále můžete zkoumat **convert word equations to LaTeX** pro hromadné zpracování, nebo se ponořit do **export word math latex** pro HTML nebo Markdown pipeline.
 
 Neváhejte experimentovat—vyměňte `OfficeMathExportMode` za MathML, upravte zpracování zalomení řádků nebo integrujte tento úryvek do většího workflow generování dokumentů. Šťastné programování a ať se vaše rovnice vždy vykreslí perfektně!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

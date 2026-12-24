@@ -50,10 +50,6 @@ title: Cara menyimpan Word sebagai PDF dengan Aspose Words – panduan langkah
 url: /id/python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan Word sebagai PDF dengan Aspose Words – panduan langkah demi langkah
 
 Jika Anda perlu **save Word as PDF** secara programatis, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose Words untuk Python. Baik Anda membangun layanan pemrosesan batch atau tombol ekspor satu klik, solusi di bawah ini memungkinkan Anda mengonversi docx ke pdf dalam beberapa baris kode.
@@ -212,8 +208,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Simpan Word sebagai PDF dengan Aspose.Words – Panduan Lengkap C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Simpan Word sebagai PDF dengan Aspose Words – Panduan Lengkap C#](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

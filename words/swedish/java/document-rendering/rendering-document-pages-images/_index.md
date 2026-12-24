@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Återge dokumentsidor som bilder
-
 
 ## Introduktion till Aspose.Words för Java
 
@@ -101,14 +94,3 @@ Ja, Aspose.Words är väl lämpat för batchbehandling av dokument. Du kan autom
 ### Var kan jag hitta mer dokumentation och exempel?
 
 För omfattande dokumentation och exempel, besök Aspose.Words för Java API-referens på [här](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

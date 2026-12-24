@@ -52,10 +52,6 @@ title: Hur man skapar ett Word‑dokument med ett cirkeldiagram i Java
 url: /sv/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du skapar ett Word-dokument med ett cirkeldiagram i Java
 
 Om du behöver **skapa ett Word-dokument** som visualiserar data, visar den här guiden hur du gör det med Aspose.Words for Java. Du kommer att lära dig att infoga ett cirkeldiagram, explodera en del, rotera diagrammet och slutligen **generera en Word-fil** som du kan öppna i Microsoft Word.
@@ -222,8 +218,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Python का उपयोग करके Word में आकृति
 url: /hi/python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python का उपयोग करके Word में आकार पर छाया कैसे जोड़ें
 
 यदि आपको **Word में आकार पर छाया कैसे जोड़ें** की आवश्यकता है, तो यह गाइड Aspose.Words for Python के साथ सटीक चरण दिखाता है। ट्यूटोरियल के अंत तक आपके पास एक Word दस्तावेज़ होगा जिसमें पहला आकार कस्टम ऑफ़सेट और ब्लर के साथ काली छाया प्रदर्शित करेगा।
@@ -154,8 +150,3 @@ doc.save("YOUR_DIRECTORY/output.docx")
 - [Python में Aspose.Words के साथ आकार पर छाया जोड़ें – पूर्ण गाइड](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [Aspose.Words के साथ Word आकार पर छाया प्रभाव कैसे लागू करें](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [Word दस्तावेज़ Python बनाएं – आकार पर छाया जोड़ने का गाइड](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

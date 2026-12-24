@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga adressblockfält för dokumentkoppling med DOM
 
 ## Introduktion
@@ -131,14 +125,3 @@ Du kan få support från Aspose-communityn och det tekniska teamet [här](https:
 
 ### Kan jag automatisera andra aspekter av Word-dokument med Aspose.Words?
 Absolut! Aspose.Words för .NET erbjuder ett brett utbud av funktioner för att automatisera dokumentgenerering, redigering, konvertering och mer. Kolla in [dokumentation](https://reference.aspose.com/words/net/) för mer information.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

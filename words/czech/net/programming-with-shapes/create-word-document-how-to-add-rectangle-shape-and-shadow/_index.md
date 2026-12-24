@@ -23,10 +23,6 @@ title: Vytvořte dokument Word – Jak přidat obdélníkový tvar a stín
 url: /cs/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu – Jak přidat obdélníkový tvar a stín
 
 Už jste někdy potřebovali **create word document** programově a přemýšleli, kde začít? Nejste v tom sami. Mnoho vývojářů narazí na stejný problém, když poprvé zkusí vygenerovat soubor .docx, který obsahuje vlastní grafiku. V tomto tutoriálu projdeme celý proces – jak přidat tvar, konkrétně **add rectangle shape**, dát mu stylový **add shadow to shape**, a nakonec **save document as docx**.  
@@ -232,8 +228,3 @@ Pokud jste připraveni jít dál, zkuste nahradit obdélník vlastním obrázkem
 Máte otázky ohledně jiných typů tvarů nebo potřebujete pomoc s integrací do služby ASP.NET Core? Zanechte komentář níže a šťastné kódování! 
 
 ![vytvořit word dokument s obdélníkovým tvarem a stínem](placeholder-image.png "vytvořit word dokument s obdélníkovým tvarem a stínem
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

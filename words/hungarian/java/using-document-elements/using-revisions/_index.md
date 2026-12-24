@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revisions használata az Aspose.Words-ben Java-ban
-
 
 Ha Java fejlesztő vagy, aki dokumentumokkal szeretne dolgozni, és revízióvezérlést kell bevezetnie, az Aspose.Words for Java hatékony eszközkészletet kínál a revíziók hatékony kezeléséhez. Ebben az oktatóanyagban lépésről lépésre végigvezetünk az Aspose.Words for Java revíziókezelésén. 
 
@@ -150,15 +143,3 @@ Igen, licencet kell szerezned az Aspose.Words for Java használatához a projekt
 Bármilyen kérdés vagy probléma esetén látogassa meg a [Aspose.Words Java-hoz készült támogatási fórum](https://forum.aspose.com/).
 
 Kezdje el használni az Aspose.Words for Java programot még ma, és egyszerűsítse dokumentumkezelési folyamatait.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Buat Dokumen Word Java – Tambahkan Bentuk dengan Efek Bayangan
 url: /id/java/images-shapes/create-word-document-java-add-shape-with-shadow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Word Java – Tambahkan Bentuk dengan Efek Bayangan
 
 Pernah membutuhkan kode **create word document java** yang menggambar sebuah persegi panjang dan memberikan bayangan halus? Anda bukan satu-satunya. Baik Anda membuat laporan, faktur, atau selebaran sederhana, kemampuan untuk **add shape to word document** secara programatik menghemat berjam‑jam penyesuaian manual.  
@@ -232,7 +228,6 @@ Pendekatan ini sengaja sederhana sehingga Anda dapat menyesuaikannya dengan sken
 
 Ada variasi yang Anda coba? Mungkin Anda menempatkan gambar di belakang persegi panjang atau menambahkan tabel di dalam bentuk. Tinggalkan komentar di bawah; saya senang mendengar bagaimana pengembang mengembangkan contoh ini lebih jauh. Selamat coding
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -240,8 +235,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | API Pemrosesan Dokumen](/words/english/java/)
 - [Aspose.Words Java: Panduan Komprehensif untuk Pemrosesan Dokumen Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenteigenschappen gebruiken in Aspose.Words voor Java
-
 
 ## Inleiding tot documenteigenschappen
 
@@ -171,14 +164,3 @@ Door te linken naar inhoud binnen een document kunt u dynamische verwijzingen na
 ### Hoe kan ik in Aspose.Words voor Java tussen verschillende maateenheden converteren?
 
 U kunt in Aspose.Words voor Java tussen verschillende maateenheden converteren met behulp van de `ConvertUtil` klasse. Het biedt methoden om eenheden zoals inches naar punten, punten naar centimeters en meer om te zetten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

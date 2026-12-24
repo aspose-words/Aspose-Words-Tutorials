@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Pemisah Gaya Paragraf di Dokumen Word
-
 
 ## Perkenalan
 
@@ -108,14 +101,3 @@ Anda bisa mendapatkan dukungan dari [Forum Aspose.Words](https://forum.aspose.co
 
 ### Bisakah saya menggunakan Aspose.Words secara gratis?
 Aspose.Words menawarkan [uji coba gratis](https://releases.aspose.com/) dan juga menyediakan [lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk evaluasi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

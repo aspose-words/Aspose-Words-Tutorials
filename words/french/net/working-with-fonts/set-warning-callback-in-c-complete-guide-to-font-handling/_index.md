@@ -24,12 +24,6 @@ title: Définir le rappel d'avertissement en C# – Guide complet de la gestion 
 url: /fr/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le rappel d’avertissement en C# – Guide complet de la gestion des polices
 
 Vous avez déjà eu besoin de **définir le rappel d’avertissement** lors du chargement d’un document Word et vous vous êtes demandé comment *configurer la police par défaut* en même temps ? Vous n’êtes pas seul. Dans de nombreux projets réels—comme les générateurs de rapports automatisés ou les pipelines de conversion de documents—les polices manquantes peuvent casser silencieusement la mise en page, et la seule façon de détecter ces problèmes est de **surveiller les changements de police** via un rappel d’avertissement.
@@ -242,8 +236,3 @@ Prêt pour le niveau suivant ? Essayez de combiner cette approche avec :
 - **Traitement parallèle de documents** où chaque thread possède son propre `LoadOptions` afin d’éviter les interférences.
 
 N’hésitez pas à expérimenter, à adapter le code à votre architecture, et à partager vos découvertes dans les commentaires. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

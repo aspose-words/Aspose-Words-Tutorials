@@ -50,10 +50,6 @@ title: Comment mettre en forme les notes de bas de page en Java avec Aspose.Word
 url: /fr/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment styliser les notes de bas de page en Java avec Aspose.Words
 
 Si vous devez styliser les notes de bas de page dans un document Word en Java, ce guide vous montre **comment styliser les notes de bas de page** avec Aspose.Words. Vous apprendrez à modifier le séparateur de note de bas de page, à éditer le formatage du séparateur de note de bas de page, et à enregistrer le document modifié en quelques étapes claires.
@@ -244,8 +240,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment enregistrer un document au format PDF avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Comment modifier les bordures de cellules dans les tableaux – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [Comment ajouter un filigrane – Conversion et exportation de documents avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

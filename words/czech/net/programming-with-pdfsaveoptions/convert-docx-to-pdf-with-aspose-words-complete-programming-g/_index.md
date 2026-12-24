@@ -27,10 +27,6 @@ title: Převod DOCX na PDF pomocí Aspose.Words – Kompletní programovací pr�
 url: /cs/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-with-aspose-words-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod DOCX do PDF pomocí Aspose.Words – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **převést DOCX do PDF** bez boje s nepořádkem v rozložení? Nejste sami. Mnoho vývojářů narazí na problém, když se pokusí **uložit Word jako PDF** a výsledek vůbec nepřipomíná originál, zejména když jsou ve hře plovoucí obrázky.  
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
 - [Uložit docx jako pdf s Aspose.Words – Kompletní C# průvodce](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Jak exportovat LaTeX z Wordu: Převod DOCX do Markdown a uložení jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

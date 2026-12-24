@@ -34,10 +34,6 @@ title: Cách chèn hình elip và hình chữ nhật vào trong một nhóm hìn
 url: /vi/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn hình ellipse và hình chữ nhật vào trong một nhóm hình (group shape) bằng Aspose.Words
 
 Nếu bạn muốn biết **cách chèn ellipse** vào tài liệu Word một cách lập trình, hướng dẫn này sẽ trình bày quy trình đầy đủ. Bạn cũng sẽ thấy **cách thêm hình chữ nhật**, học **cách di chuyển con trỏ tới hình**, và khám phá **cách tạo group shape** chứa nhiều đối tượng vẽ.
@@ -171,8 +167,3 @@ Các tutorial dưới đây đề cập đến các chủ đề liên quan chặ
 
 - [How to create blank Word document and add a hidden ellipse shape in C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [How to create group shape docx and add interactive controls in C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

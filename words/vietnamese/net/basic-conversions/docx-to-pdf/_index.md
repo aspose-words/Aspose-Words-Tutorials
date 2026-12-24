@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tệp Word sang PDF
 
 ## Giới thiệu
@@ -112,14 +106,3 @@ Có, Aspose.Words cho .NET tương thích với cả .NET Framework và .NET Cor
 
 ### Tôi có thể áp dụng giấy phép tạm thời cho Aspose.Words cho .NET không?
 Có, bạn có thể yêu cầu giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

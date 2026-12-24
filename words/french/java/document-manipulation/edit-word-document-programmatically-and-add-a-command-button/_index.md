@@ -56,10 +56,6 @@ title: Modifier un document Word de façon programmatique et ajouter un bouton d
 url: /fr/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier un document Word programmé et ajouter un bouton de commande
 
 Si vous devez **modifier un document Word programmé**, le moyen le plus rapide est d'utiliser l'API Aspose.Words. Ce tutoriel vous montre exactement **comment ajouter des contrôles de bouton**, configurer leur légende, et **définir le nom du bouton de commande** afin que le document puisse agir comme un formulaire simple. À la fin, vous disposerez d'un *.docx* entièrement modifiable contenant un bouton de commande fonctionnel prêt pour le traitement en aval.
@@ -256,8 +252,3 @@ N'hésitez pas à expérimenter la taille, la position et la gestion des événe
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
 - [Créer un document Word programmé et ajouter un bouton ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

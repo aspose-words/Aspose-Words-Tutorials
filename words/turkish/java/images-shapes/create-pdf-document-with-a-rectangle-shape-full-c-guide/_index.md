@@ -23,10 +23,6 @@ title: Dikdörtgen Şekilli PDF Belgesi Oluşturma – Tam C# Rehberi
 url: /tr/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dikdörtgen Şekilli PDF Belgesi Oluştur – Tam C# Kılavuzu
 
 Hiç **PDF belgesi** oluştururken özel bir şekil eklemek istediğinizde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Bir rapor oluşturucu ya da pazarlama broşürü geliştiriyor olun, programatik olarak bir dikdörtgen çizmek, dolgu rengini ayarlamak, boyutunu düzenlemek ve hatta şeffaflığını kontrol etmek PDF’lerinizi çok daha profesyonel gösterir.
@@ -226,8 +222,3 @@ Bu kılavuzu faydalı bulduysanız GitHub’da yıldız verin, bir ekip arkadaş
 ---
 
 ![create pdf document with rectangle shape example](/images/rectangle-shadow.png "Screenshot showing the created PDF with a yellow rectangle and gray outer shadow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

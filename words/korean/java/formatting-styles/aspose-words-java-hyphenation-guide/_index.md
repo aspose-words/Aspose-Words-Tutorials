@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java를 활용한 하이픈 넣기 마스터하기
 
 ## 소개
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 Aspose.Words의 하이픈 기능을 사용할 때 성능을 최적화하려면:
 - **캐시 사전 파일**: 자주 사용되는 사전 파일은 메모리에 보관하세요.
 - **스트림 관리**: 불필요한 리소스 사용을 방지하기 위해 스트림을 효율적으로 관리합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

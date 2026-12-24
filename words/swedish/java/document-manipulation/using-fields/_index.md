@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda fält i Aspose.Words för Java
 
- 
 ## Introduktion till att använda fält i Aspose.Words för Java
 
 I den här steg-för-steg-guiden utforskar vi hur man använder fält i Aspose.Words för Java. Fält är kraftfulla platshållare som dynamiskt kan infoga data i dina dokument. Vi går igenom olika scenarier, inklusive grundläggande fältsammanslagning, villkorsstyrda fält, arbete med bilder och alternerande radformatering. Vi tillhandahåller Java-kodavsnitt och förklaringar för varje scenario.
@@ -128,14 +121,3 @@ Om du behöver hjälp, har frågor eller stöter på problem när du använder A
 ### Är Aspose.Words för Java kompatibelt med olika Java IDE:er?
 
 Ja, Aspose.Words för Java är kompatibelt med olika Java Integrated Development Environments (IDE) som Eclipse, IntelliJ IDEA och NetBeans. Du kan integrera det i din föredragna IDE för att effektivisera dina dokumentbehandlingsuppgifter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

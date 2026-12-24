@@ -22,10 +22,6 @@ title: Jak uložit PDF z DOCX pomocí Aspose.Words – krok za krokem průvodce
 url: /cs/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-docx-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit PDF z DOCX pomocí Aspose.Words – Kompletní tutoriál
 
 Už jste se někdy zamýšleli **jak uložit PDF** z dokumentu Word, aniž byste ztratili rozvržení plovoucích tvarů? Nejste v tom sami. V mnoha projektech—generátory faktur, exportéry reportů nebo jednoduché archivátory dokumentů—potřebují vývojáři spolehlivý způsob, jak převést DOCX na PDF a zachovat vše přesně tak, jak to vypadá ve Wordu.
@@ -190,8 +186,3 @@ Jste připraveni na další výzvu? Zkuste exportovat do jiných formátů (nap�
 Šťastné kódování a ať vaše PDF vždy vypadají přesně tak, jak jste zamýšleli! 
 
 ![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Skapa ett tomt Word‑dokument med en kommandoknapp – steg‑för‑ste
 url: /sv/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tomt Word‑dokument med en kommandoknapp – steg‑för‑steg‑guide
 
 Om du behöver **skapa ett tomt Word‑dokument** som innehåller en interaktiv knapp, visar den här handledningen exakt hur du gör det med Aspose.Words för .NET. Du kommer att lära dig att **infoga kommandoknapp**, justera dess utseende och göra den klickbar – allt i några rader C#.
@@ -225,16 +221,9 @@ Du vet nu hur du **skapar ett tomt Word‑dokument**, **infogar en kommandoknapp
 
 Lycka till med kodningen, och njut av att bygga rikare Word‑dokument med interaktiva kontroller!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

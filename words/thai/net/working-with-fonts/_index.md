@@ -7,14 +7,7 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วยแบบอักษร
-
 
 บทช่วยสอนการประมวลผลคำด้วยแบบอักษรจะแนะนำคุณเกี่ยวกับด้านต่างๆ ของการประมวลผลคำด้วยแบบอักษร ทำให้คุณสามารถดำเนินการต่างๆ เช่น การเปลี่ยนการจัดรูปแบบแบบอักษร การโหลดแบบอักษรจากไดเร็กทอรีที่ระบุ การจัดการแบบอักษรทดแทน และอื่นๆ อีกมากมาย
 
@@ -62,11 +55,3 @@
 | [วิธีใช้ IWarningCallback – ตรวจจับแบบอักษรที่หายไปด้วย Aspose.Words](./how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/) | เรียนรู้วิธีใช้ IWarningCallback เพื่อตรวจจับแบบอักษรที่หายไปในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET -
 | [รับการแจ้งเตือน](./receive-warning-notification/) เรียนรู้วิธีรับการแจ้งเตือนเมื่อใช้ Aspose.Words สำหรับ .NET และจัดการปัญหาหรือคำเตือนต่างๆ ในเอกสารของคุณ -
 | [วิธีทำการทดแทนแบบอักษรในเอกสารด้วย C#](./how-to-perform-font-substitution-in-document-with-c/) | เรียนรู้วิธีทำการทดแทนแบบอักษรในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET ด้วย C# -
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

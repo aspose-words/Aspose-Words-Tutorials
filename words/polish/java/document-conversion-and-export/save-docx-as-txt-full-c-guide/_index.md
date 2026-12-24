@@ -24,10 +24,6 @@ title: Zapisz docx jako txt – Pełny przewodnik C#
 url: /pl/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako txt – Kompletny samouczek C#
 
 Kiedykolwiek potrzebowałeś **zapisania docx jako txt**, ale nie wiedziałeś, jak zachować równania? Nie jesteś sam. Wielu programistów napotyka problem, gdy wyjście w formacie czystego tekstu usuwa matematykę, pozostawiając bałagan ze znaków.  
@@ -241,8 +237,3 @@ Jeśli jesteś ciekawy innych trybów eksportu, spróbuj zamienić `OfficeMathEx
 - Zintegruj z renderem LaTeX (np. `MathJax`), aby podglądać równania w interfejsie webowym.
 
 Masz pytania o **export latex equations** lub potrzebujesz pomocy przy dostosowywaniu procesu do swojego workflow? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

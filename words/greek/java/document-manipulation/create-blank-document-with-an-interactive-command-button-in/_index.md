@@ -53,10 +53,6 @@ title: Δημιουργία κενού εγγράφου με διαδραστι�
 url: /el/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής εγγράφου με διαδραστικό κουμπί εντολής στο Word χρησιμοποιώντας Java
 
 Αν χρειάζεστε **να δημιουργήσετε κενό έγγραφο** που περιέχει ένα κλικ-με δυνατό κουμπί, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Words for Java. Θα μάθετε πώς να δημιουργήσετε μια διαδραστική φόρμα, να προσθέσετε ένα ActiveX κουμπί και, τέλος, να αποθηκεύσετε το αρχείο Word—όλα σε λίγα σύντομα βήματα.
@@ -230,8 +226,3 @@ Document created: CommandButton.docx
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Δημιουργία έργου Vba σε έγγραφο Word](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Δημιουργία νέου εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

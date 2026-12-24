@@ -49,10 +49,6 @@ title: Buat PDF dari DOCX di C# – Panduan pemrograman lengkap
 url: /id/java/document-conversion-and-export/create-pdf-from-docx-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dari DOCX di C# – Panduan pemrograman lengkap
 
 Dalam panduan ini Anda akan belajar cara **membuat PDF dari DOCX** menggunakan Aspose.Words untuk .NET, mencakup semua hal mulai dari memuat file Word hingga mengekspor bentuk mengambang sehingga tata letak tetap sempurna. Baik Anda membangun layanan pembuatan dokumen atau menambahkan tombol ekspor satu‑klik ke alat internal, langkah‑langkah di bawah ini memberikan solusi siap produksi.
@@ -165,8 +161,6 @@ A: Lisensi komersial diperlukan untuk penyebaran produksi; lisensi sementara gra
 **Diuji dengan:** Aspose.Words 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-
-
 ```csharp
 using Aspose.Words;
 
@@ -257,11 +251,3 @@ pdfSaveOptions.Metadata.Title = "Converted Document";
 - [Konversi DOCX ke PDF di Java dengan Aspose.Words – Menggunakan Document Converting](/words/java/document-converting/using-document-converting/)
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Buat PDF dari Word dengan Generasi Barcode – Aspose.Words untuk Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

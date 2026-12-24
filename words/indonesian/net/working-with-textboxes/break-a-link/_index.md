@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tautan Putus Maju Dalam Dokumen Word
-
 
 ## Perkenalan
 
@@ -137,14 +130,3 @@ Tautan yang putus berpotensi memengaruhi tata letak, terutama jika kotak teks di
 ### Di mana saya dapat menemukan lebih banyak sumber daya tentang bekerja dengan Aspose.Words?
 
 Untuk informasi dan sumber daya lebih lanjut, Anda dapat mengunjungi [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/) Dan [forum dukungan](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

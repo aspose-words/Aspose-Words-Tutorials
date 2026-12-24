@@ -61,10 +61,6 @@ title: Markdown betöltése Pythonban az Aspose.Words segítségével – teljes
 url: /hu/python/document-conversion/load-markdown-python-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load markdown python with Aspose.Words – full guide
 
 Ha **load markdown python** fájlokat kell betöltened és Word dokumentummá alakítanod, ez a bemutató pontosan megmutatja, hogyan teheted ezt. Megtanulod, hogyan olvasd be a markdown fájlt, hogyan konfiguráld a betöltőt, és **convert markdown to docx**-et csak néhány kódsorral.
@@ -210,8 +206,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Az Aspose.Words Markdown betöltési beállításainak mesterfokon való használata Pythonban a fejlett dokumentumfeldolgozáshoz](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Hogyan exportáljunk LaTeX-et a Wordből: DOCX konvertálása Markdown-re és mentése PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

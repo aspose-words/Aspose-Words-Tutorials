@@ -59,10 +59,6 @@ title: Create pie chart in Word with Java – step-by-step guide
 url: /java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create pie chart in Word with Java – step‑by‑step guide
 
 If you need to **create pie chart in Word** programmatically, this guide shows you exactly how to do it with Java and Aspose.Words. You’ll learn the complete workflow, from inserting the chart to adding data points and rotating the first slice.
@@ -191,17 +187,10 @@ You now know how to **create pie chart in Word** using Java, how to **add series
 
 Feel free to experiment with different data sets, angles, and chart styles. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Cách nhóm các hình trong Word và thiết lập kích thước của 
 url: /vi/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhóm các hình dạng trong Word và đặt kích thước của chúng bằng chương trình
 
 Nếu bạn cần **cách nhóm các hình dạng trong Word** và kiểm soát kích thước chính xác của chúng, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, có thể chạy được. Sử dụng Aspose.Words for Java, bạn có thể tạo một hình chữ nhật, một hình ellipse, thêm chúng vào một `GroupShape`, và sau đó **cách đặt kích thước hình dạng** như chiều rộng và chiều cao trong một tệp DOCX duy nhất.
@@ -233,8 +229,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

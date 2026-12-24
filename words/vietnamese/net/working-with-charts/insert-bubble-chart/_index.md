@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Biểu đồ bong bóng vào Word bằng Aspose.Words
 
 Dễ dàng thêm biểu đồ Bubble vào tài liệu Word của bạn bằng Aspose.Words cho .NET! Hướng dẫn này hướng dẫn bạn cách tạo tài liệu mới, chèn biểu đồ Bubble, thêm chuỗi dữ liệu với các giá trị X, Y và kích thước, rồi lưu tài liệu. Với Aspose.Words, việc xử lý tài liệu Word theo chương trình chưa bao giờ dễ dàng đến thế.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 
 1. Tải xuống Aspose.Words cho .NET  
@@ -46,12 +34,3 @@ Dễ dàng thêm biểu đồ Bubble vào tài liệu Word của bạn bằng As
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

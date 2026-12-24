@@ -35,10 +35,6 @@ title: Cara mengatur nama tag dan menambahkan SDT dalam dokumen Word dengan C#
 url: /id/java/document-manipulation/how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur nama tag dan menambahkan SDT dalam dokumen Word dengan C#
 
 Jika Anda perlu **mengatur nama tag** untuk StructuredDocumentTag (SDT) saat bekerja dengan file Word, panduan ini menunjukkan secara tepat caranya. Anda akan melihat contoh lengkap yang dapat dijalankan yang **membuat kontrol konten**, menulis teks ke tag, dan **memodifikasi dokumen Word** dari awal hingga akhir.
@@ -222,8 +218,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Tambahkan Konten Menggunakan Document Builder di Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/)
 - [Dokumen Word - Cara Menghapus Konten](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

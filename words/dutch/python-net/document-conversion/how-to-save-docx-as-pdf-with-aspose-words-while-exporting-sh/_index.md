@@ -51,10 +51,6 @@ title: Hoe een docx opslaan als pdf met Aspose.Words bij het exporteren van vorm
 url: /nl/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe docx op te slaan als pdf met Aspose.Words terwijl je vormen exporteert
 
 Als je **docx als pdf wilt opslaan** en elke zwevende vorm precies op de juiste plaats wilt behouden, laat deze gids je het volledige proces zien. Aan het einde van de tutorial kun je een Word‑document naar een PDF‑bestand converteren, vormen correct exporteren en begrijpen waarom elke instelling belangrijk is.
@@ -198,8 +194,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe docx op te slaan als pdf met Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [Word opslaan als PDF in C# – Volledige gids om DOCX naar PDF te converteren met vormexport](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Docx opslaan als pdf & ontbrekende lettertypen detecteren met Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

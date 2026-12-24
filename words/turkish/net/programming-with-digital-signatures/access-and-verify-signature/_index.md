@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde İmzaya Erişim ve Doğrulama
 
 ## giriiş
@@ -98,7 +92,6 @@ Bu kod, belgedeki her dijital imzayı dolaşır ve imza hakkında çeşitli ayr�
 
 Her şey ayarlandıktan sonra, kodunuzu çalıştırıp sonuçları görmenin zamanı geldi.
 
-
 1. Programınızı çalıştırmak için Visual Studio'da F5 tuşuna basın veya Başlat düğmesine tıklayın.
 2. Belgeniz dijital olarak imzalanmışsa, imza ayrıntılarını konsolda yazdırılmış olarak göreceksiniz.
 
@@ -157,14 +150,3 @@ Aspose.Words for .NET için geçici bir lisansı şuradan alabilirsiniz: [Burada
 ### Aspose.Words for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 
 Aspose.Words for .NET için ayrıntılı belgeleri bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

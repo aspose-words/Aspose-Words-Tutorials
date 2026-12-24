@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení motivů dokumentů
-
 
 ## Zavedení
 
@@ -131,14 +124,3 @@ Aspose.Words pro Javu nabízí sadu předdefinovaných šablon, které můžete 
 Přizpůsobení motivů dokumentů pomocí Aspose.Words pro Javu vám umožňuje vytvářet vizuálně přitažlivé a konzistentní dokumenty ve vašich aplikacích Java. V této příručce jsme se zabývali základy přizpůsobení motivů, včetně změny barev a písem. Dodržováním uvedených příkladů a osvědčených postupů zvládnete umění přizpůsobení motivů dokumentů.
 
 Nyní, když máte k dispozici znalosti a kód, můžete vylepšit své schopnosti zpracování dokumentů v Javě pomocí Aspose.Words. Vytvářejte úžasné dokumenty, které vyniknou a ohromí vaše uživatele.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

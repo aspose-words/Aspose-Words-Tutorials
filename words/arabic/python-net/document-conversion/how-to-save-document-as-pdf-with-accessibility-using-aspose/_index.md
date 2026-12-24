@@ -36,10 +36,6 @@ title: كيفية حفظ المستند كملف PDF مع إمكانية الو�
 url: /ar/python/document-conversion/how-to-save-document-as-pdf-with-accessibility-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المستند كملف PDF مع إمكانية الوصول باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **حفظ المستند كملف PDF** مع الالتزام بمعايير إمكانية الوصول PDF/UA، فإن هذا الدليل يوضح لك بالضبط كيف. ستتعلم كيفية إنشاء PDF يمكن الوصول إليه من ملف Word باستخدام Python، باستخدام الميزات المدمجة في Aspose.Words.
@@ -203,8 +199,3 @@ Successfully saved accessible PDF to YOUR_DIRECTORY/accessible.pdf
 - [إنشاء PDF يمكن الوصول إليه باستخدام Python – دليل خطوة بخطوة كامل](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
 - [كيفية تصدير Word إلى PDF وإنشاء PDF/UA يمكن الوصول إليه](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 - [إنشاء PDF من مستند Word باستخدام Python – دليل خطوة بخطوة](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

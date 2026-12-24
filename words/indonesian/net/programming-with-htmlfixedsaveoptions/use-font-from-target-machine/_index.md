@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gunakan Font Dari Mesin Target
 
 ## Perkenalan
@@ -119,15 +113,3 @@ Ya, Anda bisa menggunakan `DocumentRenderer` kelas untuk melihat pratinjau dokum
 
 ### Bisakah saya menyesuaikan keluaran HTML lebih lanjut?
 Tentu saja! `HtmlFixedSaveOptions` kelas menyediakan berbagai properti untuk menyesuaikan output HTML. Jelajahi [dokumentasi](https://reference.aspose.com/words/net/) untuk semua pilihan yang tersedia.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

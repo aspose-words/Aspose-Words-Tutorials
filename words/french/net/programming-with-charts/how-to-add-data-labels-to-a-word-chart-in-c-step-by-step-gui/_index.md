@@ -65,10 +65,6 @@ title: Comment ajouter des étiquettes de données à un graphique Word en C# �
 url: /fr/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter des étiquettes de données à un graphique Word en C# – guide étape par étape
 
 Si vous avez besoin de **how to add data labels** à un graphique intégré dans un document Word, ce guide vous montre le code exact à exécuter. Vous verrez comment modifier les propriétés du graphique, centrer les étiquettes de données du graphique, afficher les pourcentages dans le graphique et personnaliser les étiquettes de données du graphique pour n'importe quel scénario.
@@ -247,8 +243,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Personnaliser les étiquettes de données du graphique](/words/english/net/programming-with-charts/chart-data-label/)
 - [Définir les options par défaut pour les étiquettes de données dans un graphique](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Personnaliser un point de données unique dans un graphique](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

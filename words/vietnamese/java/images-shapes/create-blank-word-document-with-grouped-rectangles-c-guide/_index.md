@@ -54,10 +54,6 @@ title: Tạo tài liệu Word trống với các hình chữ nhật được nh�
 url: /vi/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word trống với các hình chữ nhật được nhóm – Hướng dẫn C#
 
 Bạn đã bao giờ cần **tạo tài liệu Word trống** mà trong đó đã có sẵn một tập hợp các hình dạng, nhưng không chắc cách nhóm chúng một cách gọn gàng? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo hoặc tạo mẫu, bạn muốn có một canvas sạch sẽ với một vài hình chữ nhật làm chỗ giữ chỗ, và muốn chúng di chuyển cùng nhau như một đơn vị duy nhất.
@@ -255,8 +251,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Chèn hình dạng trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

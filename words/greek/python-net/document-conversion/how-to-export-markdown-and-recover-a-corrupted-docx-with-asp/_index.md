@@ -72,10 +72,6 @@ title: Πώς να εξάγετε markdown και να ανακτήσετε έν
 url: /el/python/document-conversion/how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε markdown και να ανακτήσετε ένα κατεστραμμένο DOCX με Aspose.Words
 
 Αν χρειάζεστε **πώς να εξάγετε markdown** από ένα αρχείο Word που μπορεί να είναι κατεστραμμένο, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Καλύπτει επίσης **πώς να ανακτήσετε το έγγραφο**, **εξαγωγή docx σε txt**, και **αποθήκευση word ως pdf** χρησιμοποιώντας το Aspose.Words for Python API.
@@ -286,8 +282,3 @@ doc.save("YOUR_DIRECTORY/shadowed.pdf", pdf_opts)
 - [How to Recover DOCX, Export to Markdown & PDF/UA – Complete Java Guide](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
 - [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

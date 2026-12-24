@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서의 가로줄 서식
 
 ## 소개
@@ -105,15 +99,3 @@ Aspose.Words for .NET을 다음에서 다운로드할 수 있습니다. [여기]
 
 ### Aspose.Words for .NET에 대한 지원은 어디에서 받을 수 있나요?
 지원 및 커뮤니티 참여를 위해 다음을 방문하세요. [Aspose.Words 포럼](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

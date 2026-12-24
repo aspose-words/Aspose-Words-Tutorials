@@ -50,10 +50,6 @@ title: Caricare la sottolineatura markdown in Java – guida completa di program
 url: /it/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica sottolineatura markdown in Java – guida completa di programmazione
 
 Se hai bisogno di **load markdown underline** durante la conversione di un file Markdown in un oggetto `Document`, questa guida ti mostra esattamente come farlo. Imparerai anche come **load markdown into document** senza perdere alcuna formattazione di sottolineatura, garantendo che la formattazione originale del Markdown sia completamente preservata.
@@ -207,8 +203,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Padroneggia le opzioni di caricamento Markdown con Aspose.Words per Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Padroneggia le opzioni di caricamento Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

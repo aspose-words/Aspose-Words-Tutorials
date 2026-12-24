@@ -24,10 +24,6 @@ title: Créer des options de chargement en Java – Détecter les polices manqua
 url: /fr/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des options de chargement en Java – Détecter les polices manquantes et comment charger un DOCX
 
 Vous vous êtes déjà demandé comment **créer des options de chargement** qui non seulement lisent un DOCX mais vous indiquent également lorsqu’une police est manquante ? Vous n’êtes pas seul. Les polices manquantes peuvent transformer un document parfaitement stylisé en un chaos illisible, et les repérer tôt permet d’économiser des heures de débogage. Dans ce tutoriel, nous parcourrons les étapes exactes pour **détecter les polices manquantes** tout en vous montrant **comment charger des fichiers DOCX** avec un rappel d’avertissement personnalisé.
@@ -179,8 +175,3 @@ N’hésitez pas à expérimenter : remplacez le constructeur `Document` par u
 Nous vous avons montré comment **créer des options de chargement** en Java, configurer un rappel qui **détecte les polices manquantes**, puis **charger un DOCX** en toute sécurité. En seulement trois étapes concises, vous disposez maintenant d’un modèle réutilisable à intégrer dans n’importe quel projet Aspose.Words.
 
 Des questions sur d’autres formats de fichiers ou besoin d’aide pour ajuster le rappel à votre environnement ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

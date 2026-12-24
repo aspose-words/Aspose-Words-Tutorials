@@ -7,12 +7,7 @@ weight: 14
 url: /ar/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استكشاف الحواشي السفلية والختامية في مستندات Word
-
 
 الحواشي السفلية والتعليقات الختامية عناصر أساسية في مستندات Word تتيح لك تقديم معلومات أو مراجع إضافية دون تعطيل التدفق الرئيسي للمحتوى الخاص بك. تُستخدم هذه الأدوات عادةً في الكتابة الأكاديمية والمهنية وحتى الإبداعية لتعزيز وضوح ومصداقية عملك. في هذا الدليل، سنستكشف كيفية استخدام الحواشي السفلية والتعليقات الختامية بشكل فعال في مستندات Word الخاصة بك باستخدام واجهة برمجة التطبيقات Aspose.Words for Python.
 
@@ -113,9 +108,3 @@ document.save("modified_document.docx")
 ### هل يمكنني تحويل الحواشي السفلية إلى حواشي ختامية؟
 
 نعم، يمكنك تحويل الحواشي السفلية إلى ملاحظات ختامية باستخدام Aspose.Words for Python عن طريق إزالة الحاشية السفلية وإنشاء ملاحظة ختامية مقابلة في مكانها.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

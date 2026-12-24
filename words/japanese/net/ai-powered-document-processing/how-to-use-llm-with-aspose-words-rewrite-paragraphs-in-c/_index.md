@@ -21,10 +21,6 @@ title: Aspose.Words と LLM の使い方 – C# で段落を書き換える
 url: /ja/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words と LLM の使い方 – C# で段落を書き換える
 
 Word 文書を手動で開かずに **LLM を使って** 仕上げたいと思ったことはありませんか？同じ悩みを抱える開発者は多いです。段落テキストをプログラムで *置換* したいが、クリーンな AI 主導のワークフローがない…そんな壁にぶつかっていませんか？
@@ -265,8 +261,3 @@ Document saved as output.docx
 本稿では **LLM の使い方** を Aspose.Words と組み合わせ、文書の読み込み、**ローカル LLM へ接続**、段落抽出、**AI でテキストを書き換える**、**段落テキストを置換**、そして結果の保存までの一連の流れを実演しました。コードは自己完結型で、すぐに動作し、AI と従来の文書自動化を実用的に融合させる方法を示しています。
 
 ぜひ試してみて、プロンプトを調整しながら自分だけのワークフローを構築してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java でのドキュメント プロパティの使用
-
 
 ## ドキュメントプロパティの概要
 
@@ -171,14 +164,3 @@ Aspose.Words for Javaの組み込みドキュメントプロパティにアク�
 ### Aspose.Words for Java で異なる測定単位を変換するにはどうすればよいですか?
 
 Aspose.Words for Javaでは、以下の方法で異なる測定単位を変換することができます。 `ConvertUtil` クラスです。インチをポイントに、ポイントをセンチメートルになど、単位を変換するメソッドを提供します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

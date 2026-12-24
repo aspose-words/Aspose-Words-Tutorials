@@ -56,10 +56,6 @@ title: كيفية التحقق من القواعد النحوية باستخدا
 url: /ar/net/ai-powered-document-processing/how-to-check-grammar-with-aspose-words-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فحص القواعد النحوية باستخدام Aspose.Words AI – الدليل الكامل
 
 فحص القواعد النحوية في مستند Word باستخدام Aspose.Words AI أسهل مما تتصور. إذا تساءلت يومًا ما إذا كان نموذج لغة مستضاف ذاتيًا يمكنه تشغيل التحقق من القواعد النحوية في الوقت الفعلي، فأنت في المكان الصحيح. في هذا الدرس سنستعرض تحميل ملف .docx، تكوين نقطة نهاية LLM محلية، وأخيرًا تشغيل `GrammarChecker` المدمج. في النهاية ستعرف بالضبط **كيفية استخدام GrammarChecker** في تطبيق C# جاهز للإنتاج—بدون الحاجة إلى مفاتيح سحابية.
@@ -254,8 +250,3 @@ Issues found: 3 (processed in 1.42s)
 
 - [How to Integrate AI with Aspose.Words for Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: docx mentése markdownként – Word-matematika exportálása LaTeX-be az
 url: /hu/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése markdownként – Export Word Math to LaTeX with Aspose.Words
 
 Valaha szükséged volt **docx mentése markdownként**, de elakadtál abban, hogyan tartsd meg az Office Math egyenletek éles megjelenését? Nem vagy egyedül. A legtöbb fejlesztő szembe ütközik a problémával, amikor az alapértelmezett konverzió elmosódott képekként helyezi el az egyenleteket, ami manuális átírást igényel LaTeX‑ben.  
@@ -200,8 +196,3 @@ Mi a következő? Próbáld meg a generált `.md`‑t betáplálni egy statikus 
 Van valami sajátosság a munkafolyamatodban, például Word fájlok letöltése Azure Blob tárolóból vagy streamingelése egy API‑ból? Ugyanaz a minta alkalmazható; csak cseréld le a fájlrendszer `Document` konstruktorát egy stream‑alapúra.
 
 Nyugodtan kísérletezz, és írd meg a hozzászólásokban, hogyan oldotta meg ez a megközelítés a konverziós problémáidat. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

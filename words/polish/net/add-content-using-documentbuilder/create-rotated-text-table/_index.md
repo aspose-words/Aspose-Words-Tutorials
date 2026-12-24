@@ -80,23 +80,11 @@ og_description: Krok po kroku kod do budowy tabeli o stałej szerokości z piono
 og_image_alt: Zrzut ekranu przedstawiający dokument Word z tabelą, która ma stałe szerokości kolumn, obrócony tekst w komórkach i określone wysokości wierszy, utworzoną przy użyciu Aspose.Words dla .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz tabelę z obróconym tekstem w dokumencie Word przy użyciu Aspose.Words dla .NET
 Ten tutorial pokazuje, jak wygenerować dokument Word i dodać tabelę, której kolumny mają stałe szerokości, wiersze dokładne wysokości, a tekst w komórkach jest obrócony pionowo. Nauczysz się ustawiać wyrównanie pionowe, stosować orientację tekstu, wypełniać każdą komórkę treścią i ostatecznie zapisywać dokument — wszystko przy użyciu Aspose.Words dla .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -134,12 +122,3 @@ A: Tak — ustaw `builder.RowFormat.Height` oraz `builder.RowFormat.HeightRule =
 
 **Q: Jak przywrócić domyślną orientację tekstu po użyciu `TextOrientation.Upward` lub `Downward`?**  
 A: Zresetuj orientację, przypisując `builder.CellFormat.Orientation = TextOrientation.Horizontal;` przed zapisaniem do kolejnej komórki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

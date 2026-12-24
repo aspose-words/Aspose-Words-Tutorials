@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dzielenie dokumentów na strony HTML
-
 
 W tym kompleksowym przewodniku przyjrzymy się, jak dzielić dokumenty na strony HTML za pomocą Aspose.Words dla Java. Aspose.Words to potężne API Java, które pozwala programistom programowo pracować z dokumentami Word. Przeprowadzimy Cię przez ten proces krok po kroku, podając przykłady kodu źródłowego.
 
@@ -24,7 +17,6 @@ Zanim zagłębimy się w kod, upewnij się, że spełnione są następujące wym
 
 - Java Development Kit (JDK) zainstalowany w Twoim systemie.
 - Biblioteka Aspose.Words dla Java. Możesz ją pobrać z [Tutaj](https://releases.aspose.com/words/java/).
-
 
 ## Wstęp
 
@@ -97,15 +89,4 @@ Tak, jeśli zajdzie taka potrzeba, możesz przekonwertować strony HTML z powrot
 
 Szczegółową dokumentację i przykłady kodu można znaleźć na stronie dokumentacji Aspose.Words for Java [Tutaj](https://reference.aspose.com/words/java/).
 
-
 Teraz, gdy masz już solidne zrozumienie, jak dzielić dokumenty Word na strony HTML za pomocą Aspose.Words dla Java, możesz zacząć implementować tę funkcję w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

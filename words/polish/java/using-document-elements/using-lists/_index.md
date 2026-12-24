@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z list w Aspose.Words dla Java
-
 
 tym kompleksowym samouczku przyjrzymy się, jak skutecznie używać list w Aspose.Words for Java, potężnym API do pracy z dokumentami Microsoft Word programowo. Listy są niezbędne do strukturyzacji i organizowania treści w dokumentach. Omówimy dwa kluczowe aspekty pracy z listami: ponowne uruchamianie list w każdej sekcji i określanie poziomów list. Zanurzmy się!
 
@@ -242,15 +235,3 @@ Oczywiście! Aspose.Words for Java obsługuje zaawansowane formatowanie dokument
 
 ### Gdzie mogę otrzymać tymczasową licencję na Aspose.Words dla Java?
 Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

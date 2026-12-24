@@ -23,10 +23,6 @@ title: Cách đặt bóng cho hình trong C# – Thêm bóng cho hình một cá
 url: /vi/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Bóng Cho Hình Dạng trong C# – Thêm Bóng Hình Dễ Dàng
 
 Bạn đã bao giờ tự hỏi **cách đặt bóng** cho một hình dạng mà không phải lục lọi qua vô số tài liệu API chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một bóng đổ nhẹ nhàng để làm cho sơ đồ nổi bật, nhưng lại không tìm được ví dụ sạch sẽ thể hiện cả “cái gì” và “tại sao”.
@@ -260,8 +256,3 @@ Chúng ta vừa mới khám phá **cách đặt bóng** cho một hình dạng b
 Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp kỹ thuật này với **xoay hình**, hoặc tạo một báo cáo toàn bộ nơi mỗi biểu đồ đều có bóng thương hiệu riêng. Khả năng là vô hạn, và đoạn mã bạn vừa học là một bệ phóng hoàn hảo.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy sao sao lưu repository, để lại bình luận, hoặc chia sẻ mẹo tinh chỉnh bóng của bạn bên dưới. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

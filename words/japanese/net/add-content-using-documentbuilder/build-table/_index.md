@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書で表を作成する
 
 ## 導入
@@ -143,14 +137,3 @@ Aspose.Words では、表の作成に加えて、テキスト、画像、スタ�
 
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 サポートが必要な場合は、 [Aspose.Words フォーラム](https://forum.aspose.com/c/words/8) ここでは、コミュニティや Aspose 開発者から質問したり、サポートを受けることができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

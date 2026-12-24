@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Tabel Secara Otomatis dengan Isi
 
 ## Perkenalan
@@ -109,14 +103,3 @@ Ya, tetapi pastikan Anda memiliki izin yang diperlukan untuk mengubah dokumen te
 
 ### Bagaimana saya mengetahui apakah penyesuaian otomatis berhasil?
 Buka dokumen yang tersimpan dan periksa tata letak tabel. Tata letak tabel harus disesuaikan dengan konten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

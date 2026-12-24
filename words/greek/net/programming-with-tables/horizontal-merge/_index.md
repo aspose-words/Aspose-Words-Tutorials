@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οριζόντια συγχώνευση
 
 ## Εισαγωγή
@@ -124,14 +118,3 @@ doc.Save(dataDir + "WorkingWithTables.HorizontalMerge.docx");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Words για .NET;
 Για τυχόν ερωτήσεις ή προβλήματα, μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης του Aspose. [εδώ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

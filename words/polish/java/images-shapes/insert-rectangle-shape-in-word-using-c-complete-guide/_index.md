@@ -36,10 +36,6 @@ title: Wstawianie prostokątnego kształtu w Wordzie przy użyciu C# – komplet
 url: /pl/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw prostokątny kształt w Wordzie przy użyciu C# – kompletny przewodnik
 
 Jeśli potrzebujesz **wstawić prostokątny kształt** w dokumencie Word przy użyciu C#, ten samouczek pokaże Ci dokładnie, jak to zrobić. Dowiesz się także **jak grupować kształty** w Wordzie, **zapisać dokument jako docx** oraz **jak używać Buildera** dla czystego, łatwego w utrzymaniu kodu.
@@ -224,8 +220,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Wstaw kształty w dokumentach Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Utwórz prostokątny kształt w Wordzie przy użyciu Aspose.Words – przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

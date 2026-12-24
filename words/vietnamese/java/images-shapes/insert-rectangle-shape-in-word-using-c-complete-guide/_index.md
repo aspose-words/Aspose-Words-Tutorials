@@ -36,10 +36,6 @@ title: Chèn hình chữ nhật vào Word bằng C# – hướng dẫn chi tiế
 url: /vi/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hình chữ nhật trong Word bằng C# – hướng dẫn đầy đủ
 
 Nếu bạn cần **chèn hình chữ nhật** vào tài liệu Word bằng C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn cũng sẽ học **cách nhóm các hình** trong Word, **lưu tài liệu dưới dạng docx**, và **cách sử dụng Builder** để có mã sạch, dễ bảo trì.
@@ -217,17 +213,10 @@ Tiếp theo, khám phá các chủ đề liên quan như **thêm textbox**, **l�
 
 Sẵn sàng tự động hoá tài liệu Word của mình? Hãy thử mở rộng ví dụ bằng cách thêm nhiều hình hơn, áp dụng gradient, hoặc lặp qua dữ liệu để tạo một báo cáo đầy đủ trong một lần chạy. Chúc bạn lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

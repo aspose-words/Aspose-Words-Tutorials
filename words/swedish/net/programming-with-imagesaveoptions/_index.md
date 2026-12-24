@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med Imagesaveoptions
 
 Aspose.Words för .NET-handledningar om ordbehandling med ImageSaveOptions hjälper dig att bemästra avancerade bildbehandlingsfunktioner i dina Word-dokument. Dessa steg-för-steg-handledningar guidar dig genom användningen av bildsparningsalternativ, inklusive komprimering, val av bildformat, inställning av bildkvalitet och mer. Du lär dig hur du anpassar bildbehandling när du genererar eller konverterar dokument, vilket ger dig exakt kontroll över utseendet och storleken på bilder i dina Word-filer.
@@ -31,13 +25,3 @@ Handledningarna täcker även de grundläggande koncepten för bildmanipulation,
 | [Skapa PNG‑rutnät från Word-dokument – Steg‑för‑steg‑guide](./create-png-grid-from-word-document-step-by-step-guide/) | Lär dig hur du skapar ett PNG‑rutnät från ett Word‑dokument med Aspose.Words för .NET i en detaljerad steg‑för‑steg‑guide. |
 | [Hur du anger upplösning när du konverterar Word till PNG – Komplett guide](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Lär dig hur du ställer in upplösning för PNG-export från Word med Aspose.Words för .NET i en komplett guide. |
 | [Konvertera docx till png – Komplett steg‑för‑steg‑guide](./convert-docx-to-png-complete-step-by-step-guide/) | Lär dig hur du konverterar ett docx-dokument till png med en komplett steg-för-steg-guide i Aspose.Words för .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

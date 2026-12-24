@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le publipostage avec HTML et images avec Aspose.Words pour Java
 
 ## Introduction
@@ -235,13 +228,3 @@ Vous avez maintenant découvert comment exploiter Aspose.Words pour Java pour ef
 - **Soutien**: [Assistance du forum Aspose](https://forum.aspose.com/c/words/10)
 
 En suivant ce guide, vous serez bien équipé pour utiliser Aspose.Words pour Java dans vos projets de publipostage, vous permettant de créer facilement des documents riches et dynamiques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

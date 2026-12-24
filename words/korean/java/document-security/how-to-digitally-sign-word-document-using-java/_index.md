@@ -32,10 +32,6 @@ title: Java를 사용하여 Word 문서에 디지털 서명하는 방법
 url: /ko/java/document-security/how-to-digitally-sign-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Word 문서에 디지털 서명하는 방법
 
 Java 애플리케이션에서 **Word 문서에 디지털 서명**이 필요하다면, 이 가이드는 정확한 단계들을 보여줍니다. GroupDocs.Signature(또는 유사한 라이브러리)를 사용하여 **Word 파일에 디지털 서명**을 추가하고 **docx에 디지털 서명**을 안전하게 추가하는 방법을 확인할 수 있습니다.  
@@ -268,8 +264,3 @@ public class WordSigner {
 - [Word 문서에서 디지털 서명 감지](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Word 문서에서 서명 액세스 및 검증](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Word 문서에서 기존 서명 라인 서명](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

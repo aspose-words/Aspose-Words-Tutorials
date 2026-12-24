@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ओपन टाइप विशेषताएँ
 
 ## परिचय
@@ -118,14 +112,3 @@ Aspose.Words विभिन्न .NET संस्करणों का स�
 
 ### मैं खरीदने से पहले Aspose.Words कैसे आज़मा सकता हूँ?
 आप यहां से निःशुल्क परीक्षण डाउनलोड कर सकते हैं [Aspose वेबसाइट](https://releases.aspose.com/) और एक अस्थायी लाइसेंस का अनुरोध करें [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

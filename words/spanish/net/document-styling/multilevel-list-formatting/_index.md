@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea listas multinivel en Word con Aspose.Words
 Este ejemplo muestra cómo crear una lista multinivel en un documento de Word con Aspose.Words para .NET. Inicializa un nuevo documento y una instancia de DocumentBuilder, aplica un formato de numeración, crea elementos principales y secundarios, y guarda el documento como un archivo .docx. Siga la guía paso a paso para formatear su documento con listas numeradas de forma eficiente.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 Para utilizar Aspose.Words para .NET, siga estos pasos:
 1. Descargar la biblioteca: Visita la [Página de descarga de Aspose.Words para .NET](https://www.aspose.com/downloads/words/net).
@@ -37,16 +25,6 @@ Para utilizar Aspose.Words para .NET, siga estos pasos:
 4. Solicitar licencia (opcional):  
    Para utilizar la versión completa, [solicitar una licencia](https://purchase.aspose.com/temporary-license/) o utilizar un [prueba gratuita](https://releases.aspose.com/words/net/).  
 
-
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

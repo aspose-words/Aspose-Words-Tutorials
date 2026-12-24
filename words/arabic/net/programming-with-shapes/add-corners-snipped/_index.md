@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة زوايا مقطوعة
 
 ## مقدمة
@@ -106,14 +100,3 @@ doc.Save(dataDir + "WorkingWithShapes.AddCornersSnipped.docx", saveOptions);
 
 ### هل Aspose.Words متوافق مع التنسيقات الأخرى؟
 نعم، يدعم Aspose.Words تنسيقات المستندات المتعددة بما في ذلك DOCX وPDF وHTML والمزيد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

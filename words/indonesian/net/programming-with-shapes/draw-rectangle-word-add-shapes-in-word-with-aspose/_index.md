@@ -36,10 +36,6 @@ title: Menggambar Persegi Panjang di Word – Tambahkan Bentuk di Word dengan As
 url: /id/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Panduan Lengkap Menambahkan Bentuk di Word
 
 Pernah bertanya-tanya bagaimana cara **draw rectangle word** dokumen tanpa harus membuka UI setiap kali? Anda tidak sendirian. Banyak pengembang perlu menghasilkan file Word secara dinamis, dan cara termudah adalah membiarkan sebuah library melakukan pekerjaan berat. Dalam tutorial ini kami akan menunjukkan secara tepat **cara menambahkan bentuk**—khususnya sebuah persegi panjang dan sebuah garis—menggunakan Aspose.Words untuk .NET, dan kami akan tetap fokus pada frasa *draw rectangle word* agar Anda tidak tersesat.
@@ -210,8 +206,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

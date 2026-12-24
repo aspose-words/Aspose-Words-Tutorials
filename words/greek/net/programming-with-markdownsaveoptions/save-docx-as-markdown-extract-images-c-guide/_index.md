@@ -26,10 +26,6 @@ title: Αποθήκευση docx ως markdown & εξαγωγή εικόνων �
 url: /el/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως markdown & εξαγωγή εικόνων – Πλήρης οδηγός C# 
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε docx ως markdown** αλλά και να διατηρήσετε κάθε εικόνα, διάγραμμα ή SVG που βρίσκεται μέσα στο αρχείο Word; Δεν είστε μόνοι που αντιμετωπίζετε αυτό το πρόβλημα. Σε πολλά έργα—γεννήτριες static‑site, pipelines τεκμηρίωσης ή απλά εργαλεία λήψης σημειώσεων—πρέπει να **μετατρέψουμε το word σε markdown** διατηρώντας τα assets, αλλιώς το παραγόμενο αρχείο μοιάζει με ερημική πόλη.
@@ -254,8 +250,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | Question | Answer |
 |----------|--------|
 | *Χρειάζομαι άδεια για το Aspose.Words;* | The library works in
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

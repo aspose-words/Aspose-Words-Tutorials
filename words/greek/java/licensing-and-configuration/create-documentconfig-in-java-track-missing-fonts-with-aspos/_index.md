@@ -44,10 +44,6 @@ title: Δημιουργία DocumentConfig σε Java – Παρακολούθη�
 url: /el/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία DocumentConfig σε Java – Παρακολούθηση Ελλειπουσών Γραμματοσειρών με Aspose.Words
 
 **Create DocumentConfig in Java** για την παρακολούθηση προειδοποιήσεων αντικατάστασης γραμματοσειρών κατά τη φόρτωση ενός εγγράφου Word. Αναρωτηθήκατε ποτέ γιατί μερικοί χαρακτήρες φαίνονται περίεργοι μετά το άνοιγμα ενός DOCX; Οι πιθανότητες είναι ότι η αρχική γραμματοσειρά δεν υπάρχει στο σύστημα, και το Aspose.Words την αντικαθιστά σιωπηρά. Σε αυτό το tutorial θα σας δείξουμε ακριβώς πώς να **παρακολουθείτε τις ελλειπούσες γραμματοσειρές** ώστε να μην εκπλαγείτε ξανά από κάποιο ανεπιθύμητο σύμβολο.
@@ -229,8 +225,3 @@ public class FontSubstitutionDiagnostics {
 - [Χρήση Γραμματοσειρών στο Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
 - [Προσαρμογή Χρωμάτων Θέματος & Γραμματοσειρών στο Aspose.Words Java: Ένας Πλήρης Οδηγός](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Πώς να Δημιουργήσετε PDF Έγγραφα με Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram létrehozása és testreszabása alakzat használatával
 
 ## Bevezetés
@@ -111,15 +105,3 @@ Licenc közvetlenül az Aspose weboldaláról vásárolható meg. [itt](https://
 ### Mi van, ha ideiglenes engedélyre van szükségem egy rövid távú projekthez?
 
 Az Aspose ideiglenes licenceket kínál, amelyeket igényelhet. [itt](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

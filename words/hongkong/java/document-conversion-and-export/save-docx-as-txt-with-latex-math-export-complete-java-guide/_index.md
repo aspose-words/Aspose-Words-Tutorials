@@ -54,10 +54,6 @@ title: 將 docx 另存為 txt 並匯出 LaTeX 數學 – 完整 Java 指南
 url: /zh-hant/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 儲存為 txt 並匯出 LaTeX 數學 – 完整 Java 指南
 
 有沒有想過 **how to save docx as txt** 同時保留那些討厭的方程式？你並不是唯一有此疑問的人。許多開發者在 Word 檔案包含 Office Math 物件時，純文字匯出會變成亂碼，卡住了。
@@ -229,8 +225,3 @@ Aspose.Words 會以串流方式輸出，因此記憶體使用量保持在合理�
 
 - [將 docx 轉換為 markdown – 使用 Aspose.Words 匯出 LaTeX 數學方程式](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [將文件儲存為 TXT – 完整 C# 指南：將 DOCX 轉換為純文字](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

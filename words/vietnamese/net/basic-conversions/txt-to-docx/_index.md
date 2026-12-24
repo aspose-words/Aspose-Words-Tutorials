@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tệp văn bản sang tài liệu Word
 
 ## Giới thiệu
@@ -74,14 +68,3 @@ Có, bạn có thể xử lý hàng loạt nhiều tệp văn bản bằng API A
 
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Words ở đâu?
 Ghé thăm [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) Và [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8) để biết thêm thông tin và hỗ trợ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

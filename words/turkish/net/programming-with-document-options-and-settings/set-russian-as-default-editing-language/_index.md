@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rusça'yı Varsayılan Düzenleme Dili Olarak Ayarla
 
 ## giriiş
@@ -122,15 +116,3 @@ Evet, Aspose.Words tarafından desteklenen herhangi bir dili, uygun dili atayara
 ### Aspose.Words for .NET desteğini nasıl alabilirim?
 
 Destek alabilirsiniz [Aspose Desteği](https://forum.aspose.com/c/words/8) Sorularınızı sorabileceğiniz ve topluluktan ve Aspose geliştiricilerinden yardım alabileceğiniz forum.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

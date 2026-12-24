@@ -7,12 +7,6 @@
 "weight": 1670
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วย Pclsaveoptions
 
 บทช่วยสอน Aspose.Words สำหรับ .NET จะแนะนำคุณเกี่ยวกับคุณลักษณะและเทคนิคที่จำเป็นสำหรับการประมวลผลคำด้วย Aspose.Words ในสภาพแวดล้อม .NET บทช่วยสอนหนึ่งในนี้เน้นที่การประมวลผลคำด้วย PclSaveOptions บทช่วยสอนนี้จะแสดงวิธีการใช้ PclSaveOptions เพื่อแปลงเอกสาร Word เป็น PCL (Printer Command Language) โดยยังคงรักษาการจัดรูปแบบและองค์ประกอบของเอกสารไว้ คุณจะได้เรียนรู้วิธีการกำหนดค่าตัวเลือกการบันทึก ระบุรูปแบบผลลัพธ์ และจัดการการตั้งค่าขั้นสูงเพื่อให้ได้ผลลัพธ์ที่ดีที่สุด
@@ -23,14 +17,3 @@
 | ชื่อเรื่อง | คำอธิบาย |
 -
 - [แรสเตอร์ไรซ์องค์ประกอบที่ถูกแปลง](./rasterize-transformed-elements/) | เรียนรู้วิธีการแรสเตอร์ไรซ์องค์ประกอบที่แปลงแล้วเมื่อแปลงเอกสาร Word เป็นรูปแบบ PCL โดยใช้ Aspose.Words สำหรับ .NET มีคู่มือทีละขั้นตอนรวมอยู่ด้วย |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Aspose.Words를 사용해 docx를 PDF로 저장하고 누락된 글꼴을
 url: /ko/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 docx를 pdf로 저장하고 누락된 글꼴 감지
 
 전혀 알림 없이 PDF에 설치되지 않은 글꼴이 교체될까 걱정하면서 **docx를 pdf로 저장**해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 기업 파이프라인에서 누락된 글꼴 경고는 전문적인 보고서와 엉망이 된 문서 사이의 차이를 만들곤 합니다.  
@@ -205,8 +201,3 @@ Happy coding, and may your PDFs always render with the fonts you intended!
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제를 제공합니다.
 
 - [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

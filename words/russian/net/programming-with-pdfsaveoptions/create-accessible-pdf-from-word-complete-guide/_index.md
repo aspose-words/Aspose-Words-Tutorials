@@ -22,10 +22,6 @@ title: Создание доступного PDF из Word – Полное р�
 url: /ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание доступного PDF из Word – Полное руководство
 
 Когда‑то вам нужно было **создать доступный PDF** из документа Word, но вы не знали, какие настройки изменить? Вы не одиноки. Многие разработчики сталкиваются с тем, что обычный экспорт в PDF часто оставляет пользователей скрин‑ридеров в неведении.  
@@ -198,8 +194,3 @@ namespace AccessiblePdfDemo
 Помните, доступный PDF — это не просто «приятно иметь», а обязательное требование инклюзивного программного обеспечения. Попробуйте, настройте параметры под ваш проект и позвольте пользователям наслаждаться контентом, который работает для всех.
 
 Счастливого кодинга, и пусть ваши PDF всегда будут читаемыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

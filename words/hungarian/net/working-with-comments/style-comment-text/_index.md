@@ -84,23 +84,11 @@ og_description: Tekintse meg, hogyan adhat hozzá programozottan megjegyzéseket
 og_image_alt: Képernyőkép, amely egy Aspose.Words for .NET használatával létrehozott, stílusos megjegyzés szöveggel rendelkező Word-dokumentumot mutat
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi stílus alkalmazása a megjegyzés szövegére Word dokumentumokban az Aspose.Words for .NET használatával
 Ez az útmutató bemutatja, hogyan használhatja az Aspose.Words for .NET-et programozottan megjegyzések hozzáadására egy Word-fájlhoz, majd egy egyedi bekezdésstílus alkalmazására minden megjegyzés bekezdésére. A megjegyzés szövegének stílusozásával biztosíthatja, hogy minden megjegyzés megfeleljen a vállalati márkázásnak manuális formázás nélkül. A példa a megjegyzések létrehozását, egy stílus definiálását és a stílus hozzárendelését minden megjegyzésblokkhoz mutatja be.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -143,12 +131,3 @@ A: Minden `Comment` csomópontot visszaad a dokumentumfában, beleértve a beág
 
 **Q: Ha többször futtatom a kódot ugyanazon a dokumentumon, létrejönnek duplikált "BrandComment" stílusok?**  
 A: Nem, a `document.Styles.Add` csak akkor hoz létre stílust, ha az adott névvel még nem létezik stílus; a későbbi futtatások újra felhasználják a meglévő "BrandComment" stílust.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

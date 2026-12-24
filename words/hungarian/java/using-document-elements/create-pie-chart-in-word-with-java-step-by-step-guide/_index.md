@@ -61,10 +61,6 @@ title: Kördiagram létrehozása Wordben Java-val – lépésről lépésre útm
 url: /hu/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kördiagram létrehozása Word-ben Java-val – lépésről‑lépésre útmutató
 
 Ha programozott módon **kördiagramot kell létrehozni Word-ben**, ez az útmutató pontosan megmutatja, hogyan teheted meg Java és Aspose.Words segítségével. Megtanulod a teljes munkafolyamatot, a diagram beszúrásától az adatpontok hozzáadásáig és az első szelet elforgatásáig.
@@ -200,8 +196,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java segítségével](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hogyan hozzunk létre űrlapmezőket és adjunk tartalmat a DocumentBuilder használatával az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Hogyan konvertáljuk a Word-et PDF-be az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

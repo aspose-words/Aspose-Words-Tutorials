@@ -32,10 +32,6 @@ title: Python'da Dilbilgisi Düzeltmeyi Otomatikleştirmek İçin Aspose Nasıl 
 url: /tr/python/word-automation/how-to-use-aspose-to-automate-grammar-correction-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose'ı Python'da Dilbilgisi Düzeltmesini Otomatikleştirmek İçin Nasıl Kullanılır
 
 Hiç **how to use aspose**'ı manuel olarak Word açmadan bir belgeyi temizlemek için merak ettiniz mi? Tek başınız değilsiniz—geliştiriciler sürekli olarak, “Programatik olarak bir dilbilgisi kontrolü çalıştırıp AI'nın hataları düzeltmesini sağlamak mümkün mü?” sorusunu soruyor. İyi haber şu ki, Aspose.Words for Python, bir OpenAI modeliyle eşleştirildiğinde tam da bunu yapabilir.  
@@ -232,8 +228,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Python'da AI Özetleme ve Çeviri&#58; Aspose.Words ve OpenAI Rehberi](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [Aspose.Words ile Python'da Belge Değişkenlerini Yönetme&#58; Tam Kılavuz](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

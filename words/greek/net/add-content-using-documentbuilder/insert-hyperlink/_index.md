@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή υπερσυνδέσμου σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -131,14 +125,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertHyperlink.docx");
 ### Είναι δυνατή η κατάργηση ενός υπερσυνδέσμου μετά την εισαγωγή του;
 
 Ναι, μπορείτε να καταργήσετε έναν υπερσύνδεσμο μεταβαίνοντας στο `FieldHyperlink` και καλώντας το `Remove` μέθοδος.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

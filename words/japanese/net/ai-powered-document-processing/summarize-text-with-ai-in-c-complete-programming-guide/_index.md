@@ -33,10 +33,6 @@ title: C#でAIを使ってテキストを要約する – 完全プログラミ�
 url: /ja/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で AI によるテキスト要約 – 完全プログラミングガイド
 
 IDE を離れずに **summarize text with AI** したいと思ったことはありませんか？たとえば *.docx* のレポートが山ほどあって、すぐにエグゼクティブ向けの要約が必要なときです。良いニュースは、C# だけで完結できることです。Word 文書を読み込み、AI 要約器を呼び出し、きれいな 5 文の概要を出力できます。
@@ -294,8 +290,3 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

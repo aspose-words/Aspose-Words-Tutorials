@@ -23,10 +23,6 @@ title: hoe docx opslaan als txt – docx converteren, LaTeX extraheren
 url: /nl/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe docx opslaan als txt – een volledige C# walkthrough
 
 Heb je je ooit afgevraagd **hoe je docx**‑bestanden kunt opslaan als platte tekst terwijl je eventuele ingesloten vergelijkingen in LaTeX‑vorm behoudt? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze snel en programmatic een Word‑document naar een `.txt`‑bestand moeten omzetten **en** de wiskundige markup moeten behouden voor verdere verwerking.  
@@ -132,8 +128,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 Plaats dit
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

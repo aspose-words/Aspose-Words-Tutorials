@@ -19,10 +19,6 @@ title: Aspose 警告回调教程 – 检测并跟踪缺失字体
 url: /zh/java/document-rendering/aspose-warning-callback-tutorial-detect-and-track-missing-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 警告回调教程 – 检测并跟踪缺失字体
 
 有没有想过在使用 Aspose.Words 转换或编辑 Word 文件时如何 **检测缺失字体**？你并不孤单。在许多实际项目中，偶然的字体缺失会导致布局错位，你需要一种可靠的方式在问题出现之前 **跟踪缺失字体**。  
@@ -199,8 +195,3 @@ public class BulkFontReporter {
 - 将 CSV 报告集成到 CI/CD 流水线中，以在出现未记录的字体时失败构建。
 
 试一试，调整回调以适配你的日志框架，你会发现文档工作流变得更加稳健。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

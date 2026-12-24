@@ -57,10 +57,6 @@ title: Как вставить фигуру и сгруппировать нес
 url: /ru/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставить форму и сгруппировать несколько форм с помощью DocumentBuilder в C#
 
 Если вам нужно знать **how to insert shape** в документ Word с помощью Aspose.Words, это руководство покажет вам точные шаги. Вы также узнаете, как **group multiple shapes**, чтобы они вели себя как один объект, и как **insert rectangle shape** вместе с другими графическими элементами.
@@ -215,8 +211,3 @@ doc.Save("GroupedShapesDemo.docx");
 - [Вставка фигур в документы Word с помощью Aspose.Words для .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Как создать и вставить эллипс и прямоугольник внутри групповой формы в документе Word с помощью Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Как группировать формы в документе Word с помощью Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

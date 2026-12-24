@@ -35,10 +35,6 @@ title: 如何使用 Aspose.Words 將 Word 儲存為支援表格的 Markdown
 url: /zh-hant/python/document-conversion/how-to-save-word-as-markdown-with-table-support-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Word 儲存為支援表格的 Markdown（使用 Aspose.Words）
 
 如果您需要 **將 Word 儲存為 Markdown** 並保留表格版面，本指南將一步步說明。透過設定 Markdown 儲存選項，您亦可 **將表格匯出為 HTML**，讓產生的 Markdown 檔案在大多數 Markdown 檢視器中正確呈現表格。
@@ -167,8 +163,3 @@ md_opts.markdown_export_as_html = aw.saving.MarkdownExportAsHtml.NONE
 以下教學與本指南緊密相關，能進一步擴展您對 API 功能的掌握，並提供其他實作方式的範例。
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

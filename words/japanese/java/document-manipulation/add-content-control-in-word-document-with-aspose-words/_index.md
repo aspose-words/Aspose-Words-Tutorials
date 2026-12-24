@@ -35,10 +35,6 @@ title: Aspose.Words を使用して Word 文書にコンテンツ コントロ�
 url: /ja/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用した Word 文書へのコンテンツ コントロールの追加
 
 プログラムで **Word 文書にコンテンツ コントロールを追加** する必要がある場合、このチュートリアルでは Aspose.Words for .NET を使用した具体的な手順を示します。ドキュメント生成サービスの構築やフォーム作成の自動化を行う場合でも、プレーンテキストの Structured Document Tag (SDT) を挿入し、意味のあるタイトルを付ける方法を学べます。
@@ -227,8 +223,3 @@ Document saved to ContentControlExample.docx
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

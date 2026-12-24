@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Css Sınıf Adı Öneki Ekle
 
 ## giriiş
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Son olarak, yapılandırdığımız seçeneklerle belgeyi bir HTML dosyası olarak kaydedelim.
 
-
 Çıktı HTML dosya yolunu belirtin ve belgeyi kaydedin.
 
 ```csharp
@@ -135,14 +128,3 @@ Kesinlikle! Belgeyi akışa, akış nesnesini akışa geçirerek kaydedebilirsin
 
 ### Sorun yaşarsam nasıl destek alabilirim?
 Destek alabilirsiniz [Aspose forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

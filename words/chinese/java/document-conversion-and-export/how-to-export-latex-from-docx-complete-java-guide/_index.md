@@ -20,14 +20,6 @@ title: 如何从 DOCX 导出 LaTeX – 完整 Java 指南
 url: /zh/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 DOCX 导出 LaTeX – 完整 Java 指南
 
 有没有想过 **how to export latex**（如何导出 LaTeX）从 Word 文档而不丢失美观的公式？你并不是唯一遇到这个问题的人——开发者在需要 LaTeX 用于论文、幻灯片或科学博客时经常会卡住。好消息是？使用 Aspose.Words for Java，你可以将 DOCX 转换为纯文本文件，所有 Office Math 对象都会渲染为 LaTeX 代码。在本教程中，我们还会展示 **convert docx to txt**（将 docx 转换为 txt），解释 **how to save txt**（如何保存 txt），并覆盖 **how to export equations**（如何导出公式），让你得到可直接粘贴的 LaTeX 代码片段。
@@ -171,8 +163,3 @@ public class BatchConvert {
 接下来可以考虑扩展工作流：将生成的 LaTeX 嵌入更大的 `.tex` 模板，后处理文件将 `$` 分隔符替换为 `\begin{equation}` 块，或将转换集成到 CI 流水线，实现报告的自动生成。如果你对其他导出格式（如 Markdown 或 HTML）感兴趣，Aspose.Words 也提供类似选项——只需切换保存格式并调整导出模式即可。
 
 祝编码愉快，愿你的公式始终在 LaTeX 中完美呈现！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

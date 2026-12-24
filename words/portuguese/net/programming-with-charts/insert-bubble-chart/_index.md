@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir gráfico de bolhas em documento do Word
 
 ## Introdução
@@ -114,14 +108,3 @@ Você pode obter um teste gratuito no [site](https://releases.aspose.com/). Isso
 ### Onde posso encontrar mais tutoriais e suporte para o Aspose.Words para .NET?
 
 Para mais tutoriais e suporte, visite o [Fórum de suporte Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

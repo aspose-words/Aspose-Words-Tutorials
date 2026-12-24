@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύρη Διαγραφή Κειμένου σε Έγγραφο Word
 
 ## Εισαγωγή
@@ -110,14 +104,3 @@ doc.Save(dataDir + "WorkingWithRangesDeleteText.ModifiedDocument.docx");
 ### Μπορώ να διαγράψω κείμενο από πολλές ενότητες ταυτόχρονα;
 
 Ναι, μπορείτε να κάνετε επανάληψη σε πολλές ενότητες και να χρησιμοποιήσετε το `Range.Delete` μέθοδος για τη διαγραφή κειμένου από κάθε ενότητα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

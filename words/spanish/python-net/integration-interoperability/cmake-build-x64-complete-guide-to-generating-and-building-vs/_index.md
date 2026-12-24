@@ -39,10 +39,6 @@ title: Compilación cmake x64 – Guía completa para generar y compilar proyect
 url: /es/python/integration-interoperability/cmake-build-x64-complete-guide-to-generating-and-building-vs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cmake build x64 – Guía completa para generar y compilar proyectos VS 2022
 
 ¿Alguna vez te has preguntado **cómo usar CMake** para producir una solución de Visual Studio de 64 bits sin volverte loco? No estás solo. En este tutorial recorreremos un flujo de trabajo **cmake build x64** que establece el directorio de origen, ejecuta el generador para Visual Studio 2022 y finalmente compila el proyecto VS, todo con unos pocos comandos Bash limpios.
@@ -200,8 +196,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Construir tabla](/words/hindi/net/add-content-using-documentbuilder/build-table/)
 - [Construir tabla con estilo](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
 - [Construir tabla con bordes](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

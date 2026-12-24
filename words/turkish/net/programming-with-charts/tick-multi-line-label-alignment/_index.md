@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Grafikte Çok Satırlı Etiket Hizalamasını İşaretle
 
 ## giriiş
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Adım 1: Belge Dizininizi Ayarlayın
 
 İlk önce, belge dizininize giden yolu belirtmemiz gerekiyor. Word belgeniz buraya kaydedilecek.
-
 
 Belge dizininize giden yolu tanımlayalım. Değiştir `"YOUR DOCUMENT DIRECTORY"` Belgenizi kaydetmek istediğiniz gerçek yol ile.
 
@@ -133,14 +126,3 @@ Destek alabilirsiniz [Aspose topluluk forumu](https://forum.aspose.com/c/words/8
 ### Aspose.Words for .NET için sistem gereksinimleri nelerdir?
 
 Aspose.Words for .NET, .NET ortamı gerektirir. Belirli sistem gereksinimleri şurada bulunabilir: [belgeleme](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

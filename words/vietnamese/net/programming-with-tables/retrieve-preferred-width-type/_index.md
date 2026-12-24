@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy lại loại chiều rộng ưa thích
 
 ## Giới thiệu
@@ -127,14 +121,3 @@ Hướng dẫn này đặc biệt đề cập đến các tài liệu Word. Đ�
 ### Tôi có cần giấy phép để sử dụng Aspose.Words cho .NET không?
 
 Có, Aspose.Words for .NET là sản phẩm được cấp phép. Bạn có thể dùng thử miễn phí [đây](https://releases.aspose.com/) hoặc giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

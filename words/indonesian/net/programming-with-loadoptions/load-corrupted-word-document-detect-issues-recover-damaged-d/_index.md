@@ -26,10 +26,6 @@ title: Muat dokumen Word yang rusak – Deteksi Masalah & Pulihkan docx yang Rus
 url: /id/net/programming-with-loadoptions/load-corrupted-word-document-detect-issues-recover-damaged-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat dokumen Word yang rusak – Deteksi Masalah & Pulihkan docx yang Rusak
 
 Pernah mencoba membuka file Word yang tiba‑tiba menolak untuk dimuat, mengeluarkan error yang samar? Anda tidak sendirian. **Load corrupted word document** adalah skenario yang banyak pengembang temui ketika menangani unggahan pengguna, pipeline otomatis, atau arsip lama. Kabar baik? Dengan Aspose.Words Anda dapat **detect corrupted word file** secara instan dan memutuskan apakah akan menghentikan atau mencoba memperbaikinya. Dalam tutorial ini kami akan membahas *how to recover damaged docx* menggunakan `LoadOptions` — tanpa alat eksternal.
@@ -256,8 +252,3 @@ Selanjutnya, Anda mungkin ingin mengeksplor:
 - **Advanced recovery** – gunakan `DocumentVisitor` untuk menelusuri dokumen yang diperbaiki dan mengumpulkan hanya elemen yang Anda butuhkan (tabel, gambar, dll.).
 
 Cobalah, sesuaikan opsi pemulihan sesuai skenario Anda, dan biarkan perpustakaan melakukan pekerjaan berat. Jika Anda menemui kendala, tinggalkan komentar atau periksa referensi API Aspose.Words untuk kustomisasi lebih dalam. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Cách tóm tắt tài liệu Word bằng các nhà cung cấp AI trong C#
 url: /vi/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tóm tắt tài liệu Word bằng các nhà cung cấp AI trong C#
 
 Nếu bạn cần **tóm tắt tài liệu Word** nhanh chóng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, cho phép bạn **chọn nhà cung cấp AI** (OpenAI hoặc Google) và xử lý kịch bản **tóm tắt tài liệu lớn** mà không rời khỏi IDE.
@@ -236,8 +232,3 @@ Chúc bạn lập trình vui vẻ, và tận hưởng sức mạnh của việc 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo tài liệu Word trống với Aspose.Words – Hướng dẫn từng bước](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

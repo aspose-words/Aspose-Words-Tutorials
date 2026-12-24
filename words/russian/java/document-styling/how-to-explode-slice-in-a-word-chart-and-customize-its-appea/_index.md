@@ -33,10 +33,6 @@ title: Как отделить сектор в диаграмме Word и нас
 url: /ru/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как «взрывать» срез в диаграмме Word и настроить её внешний вид
 
 Если вам нужно **как «взрывать» срез** в диаграмме Word, это руководство покажет точный порядок действий. Будь то подготовка презентации по продажам или финансового отчёта, «взрыв» сектора круговой диаграммы или изменение размера отверстия кольцевой диаграммы поможет выделить самые важные данные. В последующих разделах вы также узнаете, как **модифицировать диаграмму в Word**, **взрывать сектор круговой диаграммы**, **изменять размер кольцевой диаграммы** и **настраивать документы Word с круговыми диаграммами** с помощью Aspose.Words for Java.
@@ -219,8 +215,3 @@ public class ChartExploder {
 - [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Скрыть оси диаграммы в документе Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Вставить пузырьковую диаграмму в документ Word](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

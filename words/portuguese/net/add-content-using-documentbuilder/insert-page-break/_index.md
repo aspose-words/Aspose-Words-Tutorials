@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir quebra de página em um documento Word com Aspose.Words
 Neste tutorial interativo, você aprenderá como adicionar programaticamente quebras de página a um documento Word usando Aspose.Words for .NET. Ao criar um objeto Document e usar o DocumentBuilder, você pode controlar onde as novas páginas começam, o que é essencial para formatar relatórios, faturas ou qualquer documento com várias seções. Siga o exemplo passo a passo para ver o código em ação e visualizar o arquivo resultante.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Se dataDir não possuir uma barra final, o nome do arquivo será concatenado 
 
 **Q: Posso reutilizar a mesma instância de DocumentBuilder para inserir várias quebras ao longo do documento?**
 A: Sim, o mesmo DocumentBuilder pode ser usado repetidamente; cada chamada a InsertBreak insere uma quebra na posição atual do cursor do builder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

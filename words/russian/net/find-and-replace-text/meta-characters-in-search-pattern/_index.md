@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Мета-символы в шаблоне поиска
 
 ## Введение
@@ -122,14 +116,3 @@ Aspose.Words for .NET специально разработан для язык�
 
 ### Где я могу найти более подробную документацию по Aspose.Words для .NET?
 Вы можете найти подробную документацию по [Страница документации Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: วิธีตั้งชื่อแท็กและเพิ่ม 
 url: /th/java/document-manipulation/how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งชื่อแท็กและเพิ่ม SDT ในเอกสาร Word ด้วย C#
 
 หากคุณต้องการ **ตั้งชื่อแท็ก** สำหรับ StructuredDocumentTag (SDT) ขณะทำงานกับไฟล์ Word คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่ง **สร้างคอนเทนต์คอนโทรล**, เขียนข้อความลงในแท็ก, และ **แก้ไขเอกสาร Word** ตั้งแต่ต้นจนจบ
@@ -223,8 +219,3 @@ Document saved to: YOUR_DIRECTORY\output.docx
 
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

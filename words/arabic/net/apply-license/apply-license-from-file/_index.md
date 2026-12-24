@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق الترخيص من الملف
 
 ## مقدمة
@@ -106,14 +100,3 @@ else
 
 ### هل ملف الترخيص خاص بالجهاز؟  
 لا، ملف الترخيص غير مرتبط بجهاز محدد. يمكنك استخدامه على أي جهاز طالما يتوافق مع شروط اتفاقية الترخيص.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

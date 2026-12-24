@@ -19,10 +19,6 @@ title: 使用自訂 LLM 文法檢查的 Java 建立 Word 文件
 url: /zh-hant/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用自訂 LLM 文法檢查建立 Java Word 文件
 
 有沒有想過如何 **create word document java** 專案同時自動校對？你並不孤單——許多開發者希望有一條單一的流程，直接產出精緻的 *.docx* 檔案，而不必切換多種工具。在本教學中，我們將一步步示範，教你使用 Aspose.Words 產生 **how to create docx** 檔案，連接本機託管的 LLM，最後自動 **how to check grammar**。完成後，你將擁有一個自給自足的 Java 程式，能寫入、驗證並儲存 Word 文件——同時 **using custom LLM** 你自行控制的端點。
@@ -194,8 +190,3 @@ builder.endTable();
 | `Connection refused` 錯誤 | LLM 伺服器未啟動或埠號錯誤 | 啟動 Ollama (`ollama serve`) 並使用 `curl` 確認 `http://localhost:11434/api/generate` 可用。 |
 | 回應 JSON 缺少 `completion` 欄位 | 模型名稱不匹配 | 確保已安裝所設定的模型（`llama3.1:8b`），可使用 `ollama list` 檢查。 |
 | 文法檢查回傳原始文字未變更 | LLM 未辨識提示 | 調整模型的 system |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة محتوى وإضافته في مستندات Word
 
 Aspose.Words لـ .NET هي مكتبة فعّالة لإنشاء مستندات Word ومعالجتها وتحويلها في تطبيقات .NET. يوضح هذا المثال كيفية إضافة محتوى من قسم إلى آخر في مستند Word وإضافة مقدمة له. باستخدام واجهات برمجة تطبيقات بسيطة وسهلة الاستخدام، يمكنك معالجة الأقسام ودمج المحتوى وإجراء مهام تحرير مستندات متقدمة بسلاسة. سواء كنت تُنشئ سير عمل أتمتة أو محررات مستندات مخصصة، فإن Aspose.Words يُبسّط عملية التطوير لديك.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 
 لاستخدام Aspose.Words لـ .NET، اتبع الخطوات التالية:  
@@ -51,16 +39,6 @@ Aspose.Words لـ .NET هي مكتبة فعّالة لإنشاء مستندات 
      ```  
    - للتقييم أو الاختبار، يمكنك طلب [رخصة مؤقتة مجانية](https://purchase.aspose.com/temporary-license/).  
 
-
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

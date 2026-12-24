@@ -31,10 +31,6 @@ title: Word opslaan als Markdown – Complete gids met Aspose.Words
 url: /nl/python/document-conversion/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as Markdown – Volledige Aspose.Words Tutorial
 
 Heb je je ooit afgevraagd hoe je **Word als Markdown kunt opslaan** zonder die mooie vergelijkingen te verliezen? Je bent niet de enige. Ontwikkelaars lopen vaak tegen een muur aan wanneer een DOCX‑bestand wiskunde bevat, en de gebruikelijke converters de formules omzetten in afbeeldingen of platte tekst. Het goede nieuws? Met Aspose.Words kun je **Word als Markdown opslaan** en elke vergelijking behouden in nette LaTeX‑syntaxis.
@@ -206,8 +202,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

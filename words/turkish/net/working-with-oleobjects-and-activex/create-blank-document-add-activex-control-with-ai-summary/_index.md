@@ -36,10 +36,6 @@ title: Boş belge oluştur, AI özetiyle ActiveX kontrolü ekle
 url: /tr/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş belge oluştur, ActiveX denetimi ekle ve AI özeti al
 
 Eğer **boş belge oluştur** ve etkileşimli öğeler eklemeniz gerekiyorsa, bu kılavuz **ActiveX denetimi eklemeyi**, bir **AI özetleyiciyi** çalıştırmayı, **metni İspanyolcaya çevirmeyi** ve son olarak **Word belgesini kaydetmeyi** gösterir. Aspose.Words, Aspose.Words.AI ve gerekli bulut anahtarlarını kullanan tam, çalıştırılabilir bir C# programını göreceksiniz.
@@ -84,8 +80,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

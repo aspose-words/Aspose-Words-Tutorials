@@ -51,10 +51,6 @@ title: Spara som PDF med Aspose.Words – Komplett programmeringsguide
 url: /sv/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara som PDF med Aspose.Words – Komplett programmeringsguide
 
 Har du någonsin behövt **save as PDF** från ett Word‑dokument men oroat dig för tillgänglighet eller att förlora avancerade ekvationer? Du är inte ensam. I den här handledningen går vi igenom ett verkligt scenario: laddar en potentiellt korrupt *.docx*, konverterar den till en tillgänglig PDF, omvandlar samma fil till Markdown medan **export equations latex**, och till och med lägger till en anpassad skuggad form i den slutliga PDF‑filen.  
@@ -257,8 +253,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown & Spara som PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Hur man sparar dokument som pdf med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [spara docx som pdf med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

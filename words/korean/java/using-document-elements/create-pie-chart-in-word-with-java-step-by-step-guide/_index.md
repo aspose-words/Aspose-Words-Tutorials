@@ -59,10 +59,6 @@ title: Java로 Word에서 파이 차트 만들기 – 단계별 가이드
 url: /ko/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Word에서 원형 차트 만들기 – 단계별 가이드
 
 프로그래밍 방식으로 **create pie chart in Word**가 필요하다면, 이 가이드는 Java와 Aspose.Words를 사용하여 정확히 어떻게 수행하는지 보여줍니다. 차트를 삽입하고 데이터 포인트를 추가하며 첫 번째 슬라이스를 회전시키는 전체 워크플로우를 배울 수 있습니다.
@@ -198,8 +194,3 @@ public class PieChartInWord {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

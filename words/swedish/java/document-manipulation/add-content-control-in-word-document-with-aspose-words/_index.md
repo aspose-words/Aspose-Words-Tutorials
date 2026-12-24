@@ -37,10 +37,6 @@ title: Lägg till innehållskontroll i Word-dokument med Aspose.Words
 url: /sv/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till innehållskontroll i Word-dokument med Aspose.Words
 
 Om du behöver **add content control in Word document** programatiskt, visar den här handledningen exakt hur du gör det med Aspose.Words för .NET. Oavsett om du bygger en dokument‑genereringstjänst eller automatiserar formulärskapande, kommer du att lära dig att infoga en vanlig text Structured Document Tag (SDT) och ge den en meningsfull titel.
@@ -227,8 +223,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Lägg till innehåll med Document Builder i Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/)
 - [Infoga inbäddad bild i Word-dokument med Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Skapa ett Word-dokument med tabell med Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

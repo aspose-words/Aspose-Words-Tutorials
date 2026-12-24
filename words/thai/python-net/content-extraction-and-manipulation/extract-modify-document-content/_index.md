@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกและแก้ไขเนื้อหาในเอกสาร Word
-
 
 ## การแนะนำ Aspose.Words สำหรับ Python
 
@@ -150,14 +143,3 @@ Aspose.Words for Python เป็นไลบรารีที่มีคว�
 ### ฉันสามารถแปลงเอกสาร Word ของฉันเป็นรูปแบบอื่นใดได้อีกบ้าง?
 
 Aspose.Words รองรับการแปลงเป็นรูปแบบต่างๆ เช่น PDF, HTML, EPUB และอื่นๆ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

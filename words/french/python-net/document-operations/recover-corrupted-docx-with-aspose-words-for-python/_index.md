@@ -38,10 +38,6 @@ title: Récupérer un docx corrompu avec Aspose.Words pour Python
 url: /fr/python/document-operations/recover-corrupted-docx-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupérer un docx corrompu avec Aspose.Words pour Python
 
 Si vous devez **récupérer des docx corrompus**, ce guide vous montre une méthode fiable pour le faire en Python. En configurant Aspose.Words pour Python, vous pouvez *ouvrir un fichier Word corrompu* en toute sécurité, activer le mode de récupération, et **réparer automatiquement le document Word** sans intervention manuelle.
@@ -217,8 +213,6 @@ if __name__ == "__main__":
 
 **Sortie attendue** (lorsque la récupération réussit) :
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -226,8 +220,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Récupérer un DOCX corrompu – Guide complet utilisant Aspose.Words pour Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
 - [Récupérer un DOCX corrompu – Guide complet pour activer le mode de récupération & obtenir la page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Récupérer un DOCX corrompu et le convertir en PDF avec Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

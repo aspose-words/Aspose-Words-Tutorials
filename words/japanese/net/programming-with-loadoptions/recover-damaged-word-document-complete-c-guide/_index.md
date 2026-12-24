@@ -20,10 +20,6 @@ title: 破損したWord文書の復元 – 完全C#ガイド
 url: /ja/net/programming-with-loadoptions/recover-damaged-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損した Word ドキュメントの復元 – 完全 C# ガイド
 
 破損した Word ドキュメントを **破損した Word ドキュメントを復元** しようとして壁にぶつかったことはありませんか？ ファイルに失うわけにはいかない重要な情報が含まれているときは特に苛立ちます。 良いニュースは、C# の数行と適切なリカバリ設定さえあれば、破損した .docx を開き、読み取れるテキストを抽出し、さらに将来使用できるクリーンなコピーを保存できるということです。
@@ -181,8 +177,3 @@ C# で **recover damaged word document** ファイルを復元するために必
 - **UI integration:** ユーザーがファイルをドラッグ＆ドロップできるシンプルな WinForms または WPF フロントエンドを構築し、即時修復を実現。
 
 さらに質問がありますか？以下にコメントを残すか、Aspose.Words のドキュメントで高度なリカバリオプションを詳しく確認してください。コーディングを楽しんで、ドキュメントが常に無傷であることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

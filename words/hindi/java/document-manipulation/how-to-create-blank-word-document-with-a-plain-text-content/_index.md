@@ -39,10 +39,6 @@ title: C# में साधारण टेक्स्ट कंटेंट 
 url: /hi/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में साधारण टेक्स्ट कंटेंट कंट्रोल के साथ खाली Word दस्तावेज़ कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिकली **खाली Word दस्तावेज़ बनाना** है, तो यह गाइड आपको ठीक-ठीक बताता है। Aspose.Words for .NET का उपयोग करके आप एक खाली फ़ाइल से शुरू कर सकते हैं, एक plain‑text StructuredDocumentTag (SDT) डाल सकते हैं, उसे एक शीर्षक दे सकते हैं, और एक उपयोगी प्लेसहोल्डर जोड़ सकते हैं—सभी कुछ C# की कुछ लाइनों में।
@@ -193,8 +189,3 @@ myDoc.Save("OrderForm.docx");
 - [C# में नया Word दस्तावेज़ बनाएं और कंटेंट कंट्रोल डालें](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [प्रोग्रामेटिकली Word दस्तावेज़ बनाएं – कंटेंट कंट्रोल और प्लेसहोल्डर जोड़ें](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Aspose के साथ कंटेंट कंट्रोल जोड़ें और Word दस्तावेज़ बनाएं – पूर्ण](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

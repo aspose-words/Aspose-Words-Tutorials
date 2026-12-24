@@ -36,10 +36,6 @@ title: Wie man ein Bildwort in einem Word-Dokument mit Java ausblendet
 url: /de/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man image word in einem Word-Dokument mit Java ausblendet
 
 Wenn Sie **image word ausblenden** in einem Word-Dokument benötigen, zeigt Ihnen dieser Leitfaden genau, wie Sie dies mit Java tun können. Sie lernen außerdem, **wie man picture programmgesteuert ausblendet**, sehen den **hide picture code** und verstehen, wie man **image word entfernt** oder **shape unsichtbar macht**, wenn nötig.
@@ -192,8 +188,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Neues Word-Dokument mit einem versteckten Bild erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [Word-Dokument mit Java erstellen – Bilder einfügen und mit Aspose.Words ausblenden](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Wie man eine Form in einem Word-Dokument mit Java ausblendet](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

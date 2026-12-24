@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة فواصل الصفحات في مستند Word
 
 ## مقدمة
@@ -125,14 +119,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 
 ### ما هي تنسيقات الملفات التي يدعمها Aspose.Words؟
 يدعم Aspose.Words العديد من تنسيقات الملفات، بما في ذلك DOCX وDOC وPDF وHTML وغيرها. يمكنك العثور على القائمة الكاملة في [وثائق Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

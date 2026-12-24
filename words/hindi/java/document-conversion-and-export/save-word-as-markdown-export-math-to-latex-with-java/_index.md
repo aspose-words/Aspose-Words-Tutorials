@@ -51,10 +51,6 @@ title: वर्ड को मार्कडाउन के रूप मे�
 url: /hi/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को markdown के रूप में सहेजें – Java के साथ Math को LaTeX में निर्यात करें
 
 क्या आपको कभी **save word as markdown** करने की ज़रूरत पड़ी लेकिन आपके समीकरणों के गड़बड़ हो जाने की चिंता रही? आप अकेले नहीं हैं। इस गाइड में हम बताएँगे **how to export math** को `.docx` फ़ाइल से सीधे LaTeX में कैसे निर्यात करें जबकि दस्तावेज़ का बाकी हिस्सा साफ़ Markdown बन जाए।
@@ -228,8 +224,3 @@ public class MathToLatexMarkdown {
 - [Word से LaTeX निर्यात कैसे करें: DOCX को Markdown में बदलें और PDF के रूप में सहेजें](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [docx को markdown में बदलें – Aspose.Words के साथ Math समीकरणों को LaTeX में निर्यात करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'Iterate document warnings: Detect Missing Fonts in Java'
 url: /java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate document warnings – Detect Missing Fonts in Java
 
 Ever needed to **iterate document warnings** when opening a Word file and wondered which fonts are missing? You're not the only one. Missing fonts can break the look of a report, and without a way to spot them you might ship a document that looks nothing like the original.  
@@ -148,8 +144,3 @@ You’ve just learned how to **iterate document warnings** in Aspose.Words for J
 Next, you might want to explore how to **load word document** with custom font sources (e.g., adding a folder of corporate fonts) or how to embed missing fonts directly into the file to preserve layout across machines. Both topics build naturally on what we covered here.
 
 Happy coding, and may your PDFs always look exactly as you intended!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

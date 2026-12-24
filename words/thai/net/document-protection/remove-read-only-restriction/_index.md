@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบข้อจำกัดการอ่านอย่างเดียว
 
 ## การแนะนำ
@@ -122,14 +116,3 @@ doc.Save(dataDir + "DocumentProtection.RemoveReadOnlyRestriction.docx");
 ### จะเกิดอะไรขึ้นหากเอกสารมีการป้องกันด้วยรหัสผ่านและฉันไม่ทราบรหัสผ่าน?
 
 ขออภัย คุณต้องทราบรหัสผ่านเพื่อลบข้อจำกัดใดๆ หากไม่มีรหัสผ่าน คุณจะไม่สามารถแก้ไขการตั้งค่าการป้องกันได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

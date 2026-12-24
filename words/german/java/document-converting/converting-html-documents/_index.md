@@ -10,12 +10,6 @@ url: /de/java/document-converting/converting-html-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in DOCX konvertieren
 
 ## Einleitung
@@ -107,11 +101,3 @@ Sie haben nun gesehen, wie einfach es ist, **convert HTML to DOCX** mit Aspose.W
 **Last Updated:** 2025-12-16  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

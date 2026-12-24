@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styckeformatering i Word-dokument
 
 ## Introduktion
@@ -116,14 +110,3 @@ Absolut! Aspose.Words för .NET stöder en mängd olika formateringsalternativ, 
 
 ### Var kan jag hitta mer detaljerad dokumentation och support?
 Du kan få tillgång till den detaljerade dokumentationen [här](https://reference.aspose.com/words/net/) och söka stöd [här](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

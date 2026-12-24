@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw opcje przypisów końcowych
 
 ## Wstęp
@@ -100,14 +94,3 @@ Możesz dostosować opcje przypisów końcowych, takie jak numerowanie, pozycja 
 
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Words dla .NET?
 Szczegółowa dokumentacja jest dostępna na stronie [Dokumentacja Aspose.Words dla .NET](https://reference.aspose.com/words/net/) strona.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

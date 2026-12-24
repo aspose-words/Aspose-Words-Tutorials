@@ -47,10 +47,6 @@ title: Java를 사용하여 Word 문서의 단락 줄 간격 설정
 url: /ko/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Word 문서에서 단락 줄 간격 설정
 
 Word 문서에서 **단락 줄 간격을 설정**해야 하는 경우, 이 튜토리얼에서는 Java와 Aspose.Words를 사용하여 수행하는 방법을 보여줍니다. 또한 전문 문서를 포맷할 때 흔히 요구되는 각주 구분선에 대한 **줄 간격 설정 방법**도 배울 수 있습니다.
@@ -213,8 +209,3 @@ Word에서 파일을 열어 구분선이 더 촘촘해졌는지(또는 설정값
 - [Aspose.Words for Java에서 옵션 설정 방법 – 완전 가이드](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Aspose.Words for Java에서 LoadOptions 설정 방법](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Word 문서에서 아시아 단락 간격 및 들여쓰기 변경](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

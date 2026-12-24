@@ -23,10 +23,6 @@ title: Nastavte výstražný callback v C# – Kompletní průvodce správou fon
 url: /cs/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení varovného zpětného volání v C# – Kompletní průvodce manipulací s fonty
 
 Už jste někdy potřebovali **set warning callback** při načítání dokumentu Word a přemýšleli, jak zároveň *configure default font*? Nejste v tom sami. V mnoha reálných projektech—jako jsou automatizované generátory reportů nebo pipeline pro konverzi dokumentů—chybějící fonty mohou tiše narušit rozvržení a jediný způsob, jak tyto problémy zachytit, je **monitor font changes** pomocí varovného zpětného volání.
@@ -239,8 +235,3 @@ Jste připraveni na další úroveň? Zkuste kombinovat tento přístup s:
 - **Parallel document processing**, kde každý vlákno získá vlastní `LoadOptions`, aby se předešlo vzájemnému rušení.
 
 Neváhejte experimentovat, přizpůsobit kód své vlastní architektuře a sdílet jakékoli objevy v komentářích. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

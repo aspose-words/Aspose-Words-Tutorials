@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Bagian di Aspose.Words untuk Java
 
-
 Jika Anda ingin memanipulasi dan mengelola bagian-bagian dalam aplikasi Java Anda menggunakan Aspose.Words, Anda telah datang ke tempat yang tepat. Dalam panduan lengkap ini, kami akan memandu Anda melalui proses tersebut langkah demi langkah, menggunakan kode sumber yang disediakan.
-
 
 ## Perkenalan
 
@@ -127,15 +119,3 @@ Untuk dukungan dan bantuan, Anda dapat mengunjungi forum Aspose.Words untuk Java
 Anda dapat membeli lisensi untuk Aspose.Words untuk Java [Di Sini](https://purchase.aspose.com/buy).
 
 Mulailah dengan Aspose.Words untuk Java hari ini dan tingkatkan kemampuan pemrosesan dokumen Anda!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: C#에서 AI 문서 요약기를 사용하는 방법
 url: /ko/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 ai document summarizer 사용 방법
 
 .ai document summarizer가 .docx 파일용으로 필요하다면, 이 가이드는 C#을 사용해 Word에서 요약을 만드는 방법을 보여줍니다. OpenAI 또는 Google 중 하나와 함께 작동하는 완전한 실행 가능한 예제를 확인하고, 몇 분 안에 **ai powered summarization** 솔루션을 얻을 수 있습니다.
@@ -322,8 +318,3 @@ Save the file as `Program.cs`, place an `
 
 - [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words for .NET에서 Word 문서 만들기 및 스타일 적용](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

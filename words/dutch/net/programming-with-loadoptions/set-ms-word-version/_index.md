@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel Ms Word-versie in
 
 ## Invoering
@@ -94,15 +88,3 @@ Ja, Aspose.Words is een uitgebreide bibliotheek waarmee u vrijwel alle aspecten 
 
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 Bekijk de [documentatie](https://reference.aspose.com/words/net/) voor meer voorbeelden en gedetailleerde informatie.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

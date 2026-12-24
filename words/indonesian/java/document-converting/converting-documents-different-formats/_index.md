@@ -10,12 +10,6 @@ url: /id/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen sebagai PDF dan Konversi Dokumen ke Berbagai Format
 
 ## Pendahuluan tentang Mengonversi Dokumen ke Berbagai Format
@@ -125,14 +119,6 @@ A: Both use the same `save` method; the distinction is only semantic. The API au
 
 **Q: Apakah ada cara mengonversi Word ke HTML sambil mempertahankan styling CSS?**  
 A: Set `HtmlSaveOptions` with `ExportCssClassNames = true` before calling `save`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

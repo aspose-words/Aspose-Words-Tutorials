@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de encabezados y pies de página en Aspose.Words para Java
-
 
 En esta guía completa, le guiaremos a través del proceso de trabajar con encabezados y pies de página en Aspose.Words para Java. Los encabezados y pies de página son elementos esenciales en el formato de documentos, y Aspose.Words ofrece potentes herramientas para crearlos y personalizarlos según sus necesidades.
 
@@ -235,14 +228,3 @@ Sí, puedes utilizarlo `PageSetup.OddAndEvenPagesHeaderFooter` para especificar 
 
 ### 5. ¿Cómo puedo empezar a utilizar Aspose.Words para Java?
 Para comenzar, visite el [Documentación de Java de Aspose.Words](https://reference.aspose.com/words/java/) para obtener orientación completa sobre el uso de la API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Как программно создать документ Word с по�
 url: /ru/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как программно создать документ Word с помощью Aspose.Words
 
 Если вам нужно **создать документ Word программно**, этот учебник покажет вам полное, готовое к запуску решение. Вы увидите, как начать с пустого файла Word, вставить элемент управления содержимым (также называемый Structured Document Tag), и наконец **сохранить документ как docx** с помощью библиотеки Aspose.Words.
@@ -241,8 +237,3 @@ Document created and saved as SDT.docx
 - [Добавить поле формы Combo Box в документ Word с помощью Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Добавить поле формы Check Box в документ Word с помощью Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Создать документ Word с помощью Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

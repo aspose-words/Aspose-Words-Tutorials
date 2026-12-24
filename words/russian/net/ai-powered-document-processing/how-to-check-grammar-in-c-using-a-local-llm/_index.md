@@ -23,10 +23,6 @@ title: Как проверить грамматику в C# с помощью л
 url: /ru/net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверять грамматику в C# с помощью локального LLM
 
 Когда‑нибудь задумывались **как проверять грамматику** в документе Word, не выходя из проекта C#? Вы не одиноки — разработчики постоянно спрашивают: «Можно ли автоматизировать корректуру тем же кодом, который питает чат‑боты?» Краткий ответ — да. Загрузив DOCX, извлекши его текст и передав его локально‑развернутой большой языковой модели (LLM), вы получаете мгновенные исправления грамматики и записываете отшлифованный результат прямо обратно в файл.
@@ -275,8 +271,3 @@ Writing corrected text to new document...
 ## Pro Tips & Best Practices
 
 - **Кешировать клиент**: Повторное использование одного экземпляра `HttpClient` избегает
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

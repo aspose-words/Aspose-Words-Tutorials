@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estilo de encabezado y pie de página del documento
 
 ¿Quieres mejorar tus habilidades de formato de documentos con Java? En esta guía completa, te guiaremos en el proceso de aplicar estilo a encabezados y pies de página de documentos con Aspose.Words para Java. Tanto si eres un desarrollador experimentado como si estás empezando, nuestras instrucciones paso a paso y ejemplos de código fuente te ayudarán a dominar este aspecto crucial del procesamiento de documentos.
-
 
 ## Introducción
 
@@ -132,13 +125,3 @@ En esta completa guía, hemos explorado el arte de diseñar encabezados y pies d
 Recuerda practicar estas habilidades y experimentar con diferentes estilos para encontrar el que mejor se adapte a tus documentos. Aspose.Words para Java te permite controlar por completo el formato de tus documentos, abriendo un sinfín de posibilidades para crear contenido impactante.
 
 Así que, anímate a crear documentos que dejen una huella imborrable. Tu nueva experiencia en el diseño de encabezados y pies de página te encaminará sin duda hacia la perfección.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

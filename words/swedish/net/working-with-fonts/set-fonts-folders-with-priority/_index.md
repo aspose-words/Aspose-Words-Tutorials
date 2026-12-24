@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prioriteringsinställningar för teckensnittsmappar
 
 ## Introduktion
@@ -98,14 +92,3 @@ Systemteckensnitten ingår alltid som standard, men du kan ställa in deras prio
 
 ### Är det möjligt att använda nätverkssökvägar för mappar med anpassade teckensnitt?
 Ja, du kan ange nätverkssökvägar som anpassade teckensnittsmappar, vilket gör att du kan centralisera teckensnittsresurser på en nätverksplats.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

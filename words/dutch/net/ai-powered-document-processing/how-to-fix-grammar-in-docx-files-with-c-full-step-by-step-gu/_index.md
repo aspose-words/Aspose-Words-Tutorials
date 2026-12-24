@@ -25,10 +25,6 @@ title: Hoe grammatica in DOCX-bestanden te corrigeren met C# – Volledige stap�
 url: /nl/net/ai-powered-document-processing/how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe grammatica te corrigeren in DOCX‑bestanden met C# – Volledige stapsgewijze handleiding
 
 Heb je je ooit afgevraagd **hoe je grammatica kunt corrigeren** in een Word‑document zonder Word zelf te openen? Je bent niet de enige. Veel ontwikkelaars moeten proeflezen automatiseren voor rapporten, contracten of massaal gegenereerde brieven, en handmatig doen ondermijnt het doel van automatisering.  
@@ -262,8 +258,3 @@ Voer het programma uit (`dotnet run`) en zie hoe de console eventuele problemen 
 Je hebt nu een solide, end‑to‑end‑voorbeeld van **hoe grammatica te corrigeren** in een DOCX‑bestand met C#. Door het document te laden, **een grammaticacontrole uit te voeren**, **grammaticaproblemen te inspecteren**, **c# grammar correction** toe te passen en tenslotte het resultaat op te slaan, kun je proeflezen automatiseren voor elke .NET‑applicatie.  
 
 Probeer het, pas het AI‑model aan, of integreer de code in een grotere document‑generatieservice—je geautomatiseerde editor is klaar. Als je tegen problemen aanloopt, laat dan een reactie achter; happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

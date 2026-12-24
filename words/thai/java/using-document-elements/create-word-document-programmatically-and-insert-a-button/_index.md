@@ -35,10 +35,6 @@ title: สร้างเอกสาร Word ด้วยโปรแกรม�
 url: /th/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word แบบโปรแกรมและแทรกปุ่ม
 
 หากคุณต้องการ **สร้างเอกสาร Word แบบโปรแกรม** Aspose.Words มี API ที่ใช้งานง่ายที่ให้คุณเพิ่มคอนโทรลแบบโต้ตอบ เช่น CommandButton. บทเรียนนี้ยังอธิบาย **วิธีใช้ DocumentBuilder**, **วิธีบันทึกปุ่มเอกสาร Word**, และ **วิธีตั้งค่าคำบรรยายของปุ่มคำสั่ง** เพื่อให้ปุ่มปรากฏตามที่คุณคาดหวังในไฟล์ .docx
@@ -227,8 +223,3 @@ class Program
 - [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [แทรกรูปภาพ Inline ในเอกสาร Word ด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

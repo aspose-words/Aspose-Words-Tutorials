@@ -48,10 +48,6 @@ title: Πώς να μετατρέψετε DOCX σε PDF σε Java – shape expo
 url: /el/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε DOCX σε PDF σε Java – οδηγός εξαγωγής σχήματος
 
 Αν αναρωτιέστε **πώς να μετατρέψετε DOCX σε PDF σε Java** ενώ διατηρείτε τα αιωρούμενα εικόνες ή πλαίσια κειμένου, βρίσκεστε στο σωστό μέρος. Σε πολλά έργα—σκεφτείτε αυτόματους δημιουργούς αναφορών ή δίκτυα επεξεργασίας παρτίδας—η διατήρηση της ακριβούς διάταξης ενός εγγράφου Word είναι αδιαπραγμάτευτη.
@@ -242,10 +238,3 @@ pdfOptions.setRasterizeTransformedElements(false);
 - [Οδηγός βήμα προς βήμα μετατροπής Docx σε Pdf σε Java](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
 - [Οδηγός πλήρους αποθήκευσης Docx ως Pdf με Java βήμα προς βήμα](/words/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Μετατροπή DOCX σε PDF σε Java με Aspose.Words – Χρήση Μετατροπής Εγγράφου](/words/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

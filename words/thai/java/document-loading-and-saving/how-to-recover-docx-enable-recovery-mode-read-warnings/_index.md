@@ -22,10 +22,6 @@ title: วิธีกู้คืนไฟล์ docx – เปิดโหม
 url: /th/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกู้คืน docx – คู่มือ Java ฉบับเต็ม
 
 การกู้คืนไฟล์ docx เป็นอุปสรรคทั่วไปเมื่อคุณทำงานอัตโนมัติในกระบวนการสำนักงาน ในคู่มือนี้เราจะอธิบายอย่างละเอียด **วิธีเปิดโหมดการกู้คืน**, จับทุกคำเตือนที่ API ส่งออก, และสุดท้ายทำให้ไฟล์ docx ที่เสียหายกลับมามีชีวิตอีกครั้ง
@@ -200,8 +196,3 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 ลองทำกับไฟล์ `.docx` ที่ทำให้เสียโดยเจตนาและสังเกตคำเตือนที่ปรากฏขึ้น ยิ่งคุณทดลองมากเท่าไหร่ คุณก็จะเข้าใจขีดจำกัดของการกู้คืนอัตโนมัติและรู้ว่าเมื่อใดควรกลับไปแก้ไขด้วยมือ
 
 ขอให้เขียนโค้ดสนุกและเอกสารของคุณคงอยู่สมบูรณ์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

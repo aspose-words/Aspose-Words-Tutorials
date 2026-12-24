@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interrumpir el enlace de avance en un documento de Word
-
 
 ## Introducción
 
@@ -137,14 +130,3 @@ Los enlaces rotos pueden afectar potencialmente el diseño, especialmente si los
 ### ¿Dónde puedo encontrar más recursos sobre cómo trabajar con Aspose.Words?
 
 Para obtener más información y recursos, puede visitar el [Documentación de Aspose.Words](https://reference.aspose.com/words/net/) y [foro de soporte](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

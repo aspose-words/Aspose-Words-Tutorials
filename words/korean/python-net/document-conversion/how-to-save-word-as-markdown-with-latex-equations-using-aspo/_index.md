@@ -61,10 +61,6 @@ title: Aspose.Words for Python을 사용하여 LaTeX 수식이 포함된 Word를
 url: /ko/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python을 사용하여 LaTeX 방정식이 포함된 Word를 Markdown으로 저장하는 방법
 
 복잡한 방정식을 유지하면서 **Word를 Markdown으로 저장**해야 한다면, 이 가이드가 정확히 방법을 알려드립니다. `MarkdownSaveOptions`를 구성하면 **Word 방정식을 LaTeX로 내보낼** 수도 있어, 수학을 올바르게 렌더링하는 LaTeX‑지원 뷰어에서 깨끗하고 휴대 가능한 Markdown 파일을 얻을 수 있습니다.
@@ -247,8 +243,3 @@ python convert_to_md.py
 - [Word를 Markdown으로 저장 – DOCX를 Markdown으로 변환하는 완전 가이드](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [Word를 Markdown으로 저장 – Java로 수학을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [docx를 markdown으로 저장 – Aspose.Words로 Word 수학을 LaTeX로 내보내기](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

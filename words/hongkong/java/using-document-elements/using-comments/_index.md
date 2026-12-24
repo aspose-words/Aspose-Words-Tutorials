@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用註釋
-
 
 在文件處理領域，為文件新增註解是一項重要功能。它允許對內容進行協作、回饋和註釋。 Aspose.Words for Java 提供了一個強大且多功能的 API 來處理文檔，在本逐步教程中，我們將探討如何在 Aspose.Words for Java 中使用註解。
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. 結論
 在本教程中，我們學習如何在 Aspose.Words for Java 中使用註解。現在您可以建立帶有解釋和註釋的動態文檔，從而增強協作和文檔清晰度。
 
@@ -96,15 +88,3 @@ Aspose.Words for Java 可讓您新增不同長度的註釋，以容納廣泛的�
 ### 5. 在哪裡可以存取 Aspose.Words for Java？
 
 現在您已經全面了解如何在 Aspose.Words for Java 中使用註釋，您可以輕鬆開始建立動態且資訊豐富的文件。編碼愉快！
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

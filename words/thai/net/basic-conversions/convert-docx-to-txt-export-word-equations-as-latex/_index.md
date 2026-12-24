@@ -22,10 +22,6 @@ title: แปลง docx เป็น txt – ส่งออกสมการ 
 url: /th/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX
 
 เคยต้องการ **แปลง docx เป็น txt** แต่กังวลว่าสมการที่ซับซ้อนของคุณจะกลายเป็นข้อความสับสนหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อใช้ “Save As Plain Text” ของ Word ที่ลบ Office Math ไป ทำให้เหลือเพียงตัวแทนเท่านั้น  
@@ -212,8 +208,3 @@ A: ทำได้เลย ห่อโลจิกหลักไว้ใน�
 เมื่อคุณสามารถ **ส่งออกสมการจาก Word** แล้ว ลองนำไฟล์ `.txt` ที่ได้ไปใช้กับ static‑site generator, ส่งผ่าน Pandoc เพื่อสร้าง PDF, หรือแม้กระทั่งนำเข้า Jupyter notebook สำหรับการรายงานวิทยาศาสตร์ ความเป็นไปได้ไม่มีที่สิ้นสุด และโค้ดที่คุณมีอยู่เป็นพื้นฐานที่มั่นคง
 
 มีคำถามเพิ่มเติมเกี่ยวกับ **convert word equations latex** หรืออยากขอความช่วยเหลือเกี่ยวกับรูปแบบไฟล์อื่น ๆ? แสดงความคิดเห็นได้เลย, Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

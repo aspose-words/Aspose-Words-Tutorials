@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csak olvasható korlátozás eltávolítása
 
 ## Bevezetés
@@ -122,14 +116,3 @@ Igen, több dokumentumon keresztül is végigmehetsz, és mindegyikre alkalmazha
 ### Mi van, ha a dokumentum jelszóval védett, és nem ismerem a jelszót?
 
 Sajnos a korlátozások feloldásához ismernie kell a jelszót. Jelszó nélkül nem fogja tudni módosítani a védelmi beállításokat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

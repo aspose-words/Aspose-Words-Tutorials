@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с диапазонами
 
 Учебники Aspose.Words for .NET "Words Processing with Ranges" являются всеобъемлющим ресурсом для изучения того, как манипулировать и работать с диапазонами текста в документах Word. Эти учебники проведут вас через практические примеры, показывая, как выбирать, копировать, перемещать и удалять диапазоны текста, а также как применять определенное форматирование к этим диапазонам.
@@ -26,14 +20,3 @@
 | --- | --- |
 | [Диапазоны удаления текста в документе Word](./ranges-delete-text/) | Узнайте, как удалить текст из диапазона в документе Word с помощью Aspose.Words для .NET с помощью этого пошагового руководства. Идеально подходит для разработчиков C#. |
 | [Диапазоны Получить Текст В Документе Word](./ranges-get-text/) | Извлекайте текст из документов Word без усилий с помощью Aspose.Words для .NET. Следуйте нашему подробному руководству, чтобы легко начать работу. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

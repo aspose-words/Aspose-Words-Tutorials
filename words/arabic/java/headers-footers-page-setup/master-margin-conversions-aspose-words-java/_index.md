@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويلات الهامش الرئيسي في Aspose.Words لـ Java: دليل كامل لإعداد الصفحة
 
 ## مقدمة
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 يقدم هذا الدليل نظرة عامة شاملة حول تحويل هوامش الصفحات باستخدام Aspose.Words لجافا. باتباع المنهجية المنظمة والأمثلة، يمكنك إدارة تخطيطات المستندات بكفاءة في تطبيقاتك.
 
 **الخطوات التالية:** استكشف الميزات الإضافية لـ Aspose.Words لتحسين قدرات معالجة المستندات لديك بشكل أكبر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

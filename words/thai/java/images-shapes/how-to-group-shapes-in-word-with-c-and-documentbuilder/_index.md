@@ -66,10 +66,6 @@ title: วิธีจัดกลุ่มรูปร่างใน Word ด�
 url: /th/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการจัดกลุ่มรูปร่างใน Word ด้วย C# และ DocumentBuilder
 
 หากคุณต้องการ **จัดกลุ่มรูปร่างใน Word** จากแอปพลิเคชัน C# นี้ การสอนนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เห็นวิธี *แทรกรูปร่างสี่เหลี่ยม* การรวมหลายภาพวาดเป็นกลุ่มเดียว และสุดท้าย **สร้างไฟล์ Word เปล่า** ที่มีวัตถุที่จัดกลุ่มไว้
@@ -288,8 +284,3 @@ static Document CreateBlankWordFile()
 
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [แทรกรูปร่างในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

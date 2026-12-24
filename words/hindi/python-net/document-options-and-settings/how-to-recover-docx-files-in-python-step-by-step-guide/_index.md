@@ -58,10 +58,6 @@ title: Python में docx फ़ाइलें कैसे पुनर्�
 url: /hi/python/document-options-and-settings/how-to-recover-docx-files-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में docx फ़ाइलों को पुनर्प्राप्त करने के लिए – चरण‑दर‑चरण गाइड
 
 यदि आपको ट्रांसफ़र या संपादन के दौरान क्षतिग्रस्त **how to recover docx** फ़ाइलों को पुनर्प्राप्त करने की आवश्यकता है, तो यह गाइड आपको Python में इसे कैसे करना है, बिल्कुल दिखाता है। रिकवरी मोड को सक्षम करके और उपयुक्त LoadOptions को कॉन्फ़िगर करके, आप एक भ्रष्ट दस्तावेज़ को बिना आपके एप्लिकेशन को क्रैश किए खोल सकते हैं।
@@ -255,8 +251,3 @@ Repaired document saved to: YOUR_DIRECTORY/repaired.docx
 - [Corrupted DOCX को पुनर्प्राप्त करें – Word दस्तावेज़ खोलें और लोड करें](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Corrupted DOCX को पुनर्प्राप्त करें और Word को Markdown में बदलें](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Aspose.Words के साथ क्षतिग्रस्त docx को पुनर्प्राप्त करें – रिकवरी मोड सेट करें और लोड विकल्प](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

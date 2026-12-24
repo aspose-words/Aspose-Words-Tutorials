@@ -52,10 +52,6 @@ title: جافا docx إلى PDF – إنشاء PDF قابل للوصول باس�
 url: /ar/java/document-conversion-and-export/java-docx-to-pdf-generate-accessible-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java docx to PDF – إنشاء PDF قابل للوصول باستخدام Aspose.Words
 
 هل تساءلت يومًا كيف تقوم بـ **java docx to pdf** مع الحفاظ على أن تكون النتيجة قابلة للوصول بالكامل؟ لست الوحيد. يحتاج العديد من المطورين إلى تحويل ملفات Word إلى PDFs تجتاز تدقيقات الوصول—مثل قارئات الشاشة، التنقل عبر لوحة المفاتيح، والامتثال لمعيار PDF/UA.  
@@ -230,8 +226,3 @@ public class PdfUaDemo {
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

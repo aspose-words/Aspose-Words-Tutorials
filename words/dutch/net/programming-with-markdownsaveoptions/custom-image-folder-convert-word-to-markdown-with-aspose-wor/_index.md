@@ -23,10 +23,6 @@ title: aangepaste afbeeldingsmap – Converteer Word naar Markdown met Aspose.Wo
 url: /nl/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aangepaste afbeeldingsmap – Convert Word to Markdown with Aspose.Words
 
 Heb je je ooit afgevraagd hoe je **custom image folder** je Word‑naar‑Markdown-conversie kunt aanpassen zodat de afbeeldingen precies daar terechtkomen waar je ze wilt? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer het standaardgedrag van Aspose.Words afbeeldingen verspreidt in dezelfde map als het Markdown‑bestand, waardoor het opruimen van het project een nachtmerrie wordt.  
@@ -262,8 +258,3 @@ Voel je vrij om te experimenteren: vervang `SaveFormat.Jpeg` door `SaveFormat.Pn
 ---
 
 *Klaar voor de volgende uitdaging?* Probeer deze conversie te koppelen aan een static‑site‑generator zoals Hugo of MkDocs om je documentatieworkflow te automatiseren. Of verken de **HTML**‑ en **PDF**‑exporteurs van Aspose.Words voor multi‑format publicatie. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

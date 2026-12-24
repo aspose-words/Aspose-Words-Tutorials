@@ -22,10 +22,6 @@ title: Jak nastavit možnosti PDF v C# – převod Wordu do PDF
 url: /cs/net/programming-with-pdfsaveoptions/how-to-set-pdf-options-in-c-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit PDF možnosti v C# – převod Wordu do PDF
 
 Už jste se někdy zamysleli, **jak nastavit PDF** možnosti v C#, aby se Word dokument stal souhlasným, přístupným PDF? Nejste v tom sami. V mnoha firemních aplikacích potřebujete **převádět Word do PDF** za běhu a často musí výsledek projít audity přístupnosti (PDF/UA‑2).  
@@ -253,8 +249,3 @@ A: Ano – `Document` automaticky detekuje formát, takže stejný kód funguje 
 Probrali jsme **jak nastavit PDF** možnosti v C# pro **převod Word do PDF**, **export docx do PDF** a **uložení word jako pdf**, přičemž jsme zajistili, že soubor je **generované přístupné PDF**. Hlavní poznatek je vlastnost `PdfSaveOptions.Compliance` – bez ní je soulad s přístupností jen sen.  
 
 Nyní můžete tento úryvek integrovat do webových služeb, background jobů nebo desktopových nástrojů. Chcete jít dál? Zkuste přidat OCR vrstvy, digitální podpisy nebo sloučení více PDF – každé z těchto témat staví na základech, které jsme dnes položili
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

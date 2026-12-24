@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में पासवर्ड सुरक्षा
 
 ## परिचय
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 अंत में, आइए अपने संरक्षित दस्तावेज़ को निर्दिष्ट निर्देशिका में सेव करें।
 
-
 उपयोग `Save` अपने दस्तावेज़ को सहेजने की विधि। फ़ाइल नाम के साथ वह पथ प्रदान करें जहाँ आप दस्तावेज़ को सहेजना चाहते हैं।
 
 ```csharp
@@ -119,15 +112,3 @@ doc.Save(dataDir + "DocumentProtection.PasswordProtection.docx");
 ### मैं Aspose.Words पर अधिक दस्तावेज़ कहां पा सकता हूं?
 
 आप अधिक दस्तावेज़ यहां पा सकते हैं [Aspose.Words दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़्लोटिंग टेबल स्थिति
 
 ## परिचय
@@ -120,14 +114,3 @@ doc.Save(dataDir + "WorkingWithTables.FloatingTablePosition.docx");
 ### क्या Aspose.Words दस्तावेज़ के विभिन्न अनुभागों में फ़्लोटिंग तालिकाओं का समर्थन करता है?
 
 हां, आप अपने दस्तावेज़ के भीतर विशिष्ट अनुभाग और उसकी तालिकाओं तक पहुंचकर फ्लोटिंग तालिकाओं को विभिन्न अनुभागों में रख सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

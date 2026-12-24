@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với OleObjects và ActiveX
-
 
 Hướng dẫn Aspose.Words for .NET về Xử lý Words với các đối tượng OLE và ActiveX hướng dẫn bạn qua các tính năng và kỹ thuật khác nhau để thao tác hiệu quả các đối tượng OLE và ActiveX trong tài liệu Word của bạn. Trong các hướng dẫn này, bạn sẽ học cách chèn, kiểm tra, cập nhật và xóa các đối tượng OLE và ActiveX, chẳng hạn như biểu đồ, bảng tính và điều khiển ActiveX, vào tài liệu Word của bạn. Bạn cũng sẽ học cách tùy chỉnh giao diện và hành vi của các đối tượng này, cũng như cách xử lý các lỗi và ngoại lệ liên quan đến các đối tượng OLE và ActiveX.
 
@@ -38,13 +31,3 @@ Các hướng dẫn này cung cấp cho bạn cách tiếp cận thực hành, t
 | [Cách tạo tài liệu Word với nút lệnh ActiveX trong C#](./how-to-create-word-document-with-an-activex-command-button-i/) | Hướng dẫn tạo tài liệu Word có nút lệnh ActiveX bằng C# sử dụng Aspose.Words. |
 | [Cách tạo tài liệu Word bằng C# với nút lệnh ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | Hướng dẫn tạo tài liệu Word với nút lệnh ActiveX bằng C# sử dụng Aspose.Words. |
 | [Cách chèn nút ActiveX vào tài liệu Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Hướng dẫn cách chèn nút ActiveX vào tài liệu Word bằng C# với Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

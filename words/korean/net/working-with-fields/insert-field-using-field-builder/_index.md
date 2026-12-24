@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 필드 빌더를 사용하여 필드 삽입
 
 ## 소개
@@ -125,14 +119,3 @@ FieldBuilder는 IF, MERGEFIELD 등 다양한 필드를 지원합니다. 자세�
 
 ### Aspose.Words에 대한 지원은 어디에서 받을 수 있나요?
 질문이나 지원이 필요하면 Aspose.Words 지원 포럼을 방문하세요. [여기](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

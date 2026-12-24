@@ -52,10 +52,6 @@ title: เพิ่มรูปสี่เหลี่ยมและจัด�
 url: /th/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรูปสี่เหลี่ยมและจัดกลุ่มรูปร่างใน Java
 
 หากคุณต้องการ **add rectangle shape** ไปยังเอกสาร Word ด้วย Java คำแนะนำนี้จะพาคุณผ่านขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้วิธี **set shape size**, **group multiple shapes**, และ **append shape to group** โดยไม่ต้องออกจาก IDE
@@ -235,8 +231,3 @@ public class ShapeDemo {
 - [แทรกรูปสี่เหลี่ยมใน Java – จัดกลุ่มและตำแหน่งรูปร่าง](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [วิธีสร้างและแทรกรูปวงรีและสี่เหลี่ยมภายในกลุ่มรูปร่างในเอกสาร Word ด้วย Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [สร้างรูปสี่เหลี่ยมในเอกสาร Word ด้วย Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

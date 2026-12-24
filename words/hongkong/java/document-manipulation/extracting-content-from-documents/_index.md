@@ -8,12 +8,6 @@ url: /zh-hant/java/document-manipulation/extracting-content-from-documents/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 提取文字
 
 ## 如何使用 Aspose.Words for Java 提取文字
@@ -268,11 +262,3 @@ A: 能，但建議使用 `LoadOptions` 搭配 `LoadFormat` 與 `MemoryOptimizati
 **最後更新：** 2026-01-01  
 **測試環境：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

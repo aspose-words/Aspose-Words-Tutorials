@@ -59,10 +59,6 @@ title: Create pie chart in a Word document with Aspose.Words API
 url: /net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create pie chart in Word with Aspose.Words
 
 ## Overview
@@ -268,11 +264,6 @@ From here you might explore:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create pie chart in a Word document with Aspose.Words]({{< relref "how-to-create-pie-chart-in-a-word-document-with-aspose-words.md" >}})
-- [Create pie chart Word document with Aspose.Words]({{< relref "create-pie-chart-word-document-with-aspose-words.md" >}})
-- [How to add a pie chart to a Word document using Java]({{< relref "how-to-add-a-pie-chart-to-a-word-document-using-java.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [How to create pie chart in a Word document with Aspose.Words](../how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [Create pie chart Word document with Aspose.Words](../create-pie-chart-word-document-with-aspose-words/)
+- [How to add a pie chart to a Word document using Java](../../../java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

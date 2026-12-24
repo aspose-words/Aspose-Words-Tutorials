@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 변환에 스타일 및 테마 적용
-
 
 ## 스타일 및 테마 소개
 
@@ -118,14 +111,3 @@ Aspose.Words for Python을 사용하여 스타일과 테마를 적용하면 시�
 ### 문서의 서식을 지울 수 있나요?
 
 예, 다음을 사용하여 서식 및 스타일을 쉽게 제거할 수 있습니다. `clear_formatting()` Python을 위한 Aspose.Words가 제공하는 방법입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

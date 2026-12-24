@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat vlastní vlastnosti dokumentu
 
 ## Zavedení
@@ -141,15 +135,3 @@ Ano, vlastní vlastnosti můžete snadno upravovat nebo mazat pomocí podobných
 
 ### Lze použít vlastní vlastnosti pro filtrování dokumentů?
 Rozhodně! Vlastní vlastnosti jsou vynikající pro kategorizaci a filtrování dokumentů na základě konkrétních metadat.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

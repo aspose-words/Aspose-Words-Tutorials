@@ -10,12 +10,6 @@ url: /pl/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć wykres słupkowy przy użyciu Aspose.Words for Java
 
 W tym samouczku **stworzysz wykres słupkowy** wizualizacje bezpośrednio w dokumentach Word przy użyciu Aspose.Words for Java. Przejdziemy przez tworzenie różnych typów wykresów, dodawanie wielu serii, formatowanie etykiet danych wykresu, zmianę typu osi oraz ukrywanie osi wykresu, gdy potrzebny jest czystszy wygląd. Po zakończeniu będziesz mieć solidne, gotowe do produkcji podejście do osadzania bogatych wykresów w swoich dokumentach.
@@ -179,11 +173,3 @@ Omówiliśmy wszystko, co potrzebne, aby **stworzyć wykres słupkowy** wizualiz
 **Ostatnia aktualizacja:** 2025-12-13  
 **Testowano z:** Aspose.Words for Java 24.12 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

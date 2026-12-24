@@ -24,10 +24,6 @@ title: Aspose.Words में चेतावनियों को कैसे
 url: /hi/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words में चेतावनियों को कैप्चर करने का तरीका – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **कैसे चेतावनियों को कैप्चर किया जाए** जब आप Aspose.Words से Word दस्तावेज़ लोड करते हैं? शायद आपको अजीब फ़ॉन्ट परिवर्तन दिख रहे हैं और आपको ठीक‑ठीक कारण जानना है। संक्षेप में, आप लाइब्रेरी की चेतावनी प्रणाली में हुक कर सकते हैं, **चेतावनी संदेश प्राप्त कर सकते हैं**, और यहाँ तक कि **गुम फ़ॉन्ट्स** को संभाल सकते हैं इससे पहले कि वे आपके लेआउट को बिगाड़ें।  
@@ -251,8 +247,3 @@ class Program
 - कॉलबैक को विस्तारित करके गुम फ़ॉन्ट्स को स्वचालित रूप से ब्रांड‑स्पेसिफिक टाइपफ़ेस से बदलना।
 
 प्रयोग करने में संकोच न करें—फ़ॉलबैक फ़ॉन्ट बदलें, बैच में अधिक दस्तावेज़ जोड़ें, या चेतावनी कलेक्टर को CI पाइपलाइन में इंटीग्रेट करें जो फ़ॉन्ट‑संबंधी रिग्रेशन को फ़्लैग करे। कोडिंग का आनंद लें, और आपके दस्तावेज़ हमेशा वैसा ही रेंडर हों जैसा आप चाहते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

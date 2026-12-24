@@ -44,10 +44,6 @@ title: Hur man låter AI sammanfatta ett Word-dokument med Aspose.Words
 url: /sv/net/ai-powered-document-processing/how-to-ai-summarize-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man AI‑sammanfattar Word‑dokument med Aspose.Words
 
 Om du snabbt behöver **ai summarize word document**, guidar den här artikeln dig genom en komplett C#‑lösning. Oavsett om du bygger en kunskapsbas‑extraktor eller en förhandsgransknings‑funktion, lär du dig att **summarize docx file** automatiskt med minimal kod.
@@ -236,8 +232,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Sammanfatta Word‑dokument med Aspose.Words AI – Fullständig guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [Hur man sammanfattar Word‑dokument med OpenAI i C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
 - [Hur man sammanfattar Word‑dokument med AI‑leverantörer i C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

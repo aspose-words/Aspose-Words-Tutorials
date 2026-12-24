@@ -25,10 +25,6 @@ title: Enregistrer Word au format Markdown – Guide complet C#
 url: /fr/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Word au format Markdown – Guide complet C#
 
 Vous avez déjà eu besoin de **sauvegarder Word au format markdown** sans savoir quelle bibliothèque pouvait gérer la conversion sans perdre vos équations ? Vous n'êtes pas seul. Dans de nombreux projets—générateurs de documentation, pipelines de sites statiques ou blogs académiques—les développeurs se retrouvent face à un fichier `.docx` et souhaitent qu’il devienne magiquement du markdown propre.  
@@ -185,8 +181,3 @@ Vous venez d’apprendre comment **sauvegarder Word au format markdown** avec As
 Et après ? Essayez de remplacer `MarkdownSaveOptions` par `HtmlSaveOptions` si vous avez besoin d’une sortie HTML, ou explorez le drapeau `ExportImagesAsBase64` pour incorporer les images directement dans le markdown. Les deux approches sont pratiques quand vous voulez un payload markdown monofichier.
 
 Si vous rencontrez des bizarreries—une mise en page de tableau étrange ou une fonctionnalité Word non prise en charge—laissez un commentaire ci‑dessous. Bonne conversion, et profitez de la simplicité du **convert word to markdown** avec Aspose.Words !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

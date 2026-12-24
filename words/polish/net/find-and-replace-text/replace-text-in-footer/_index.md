@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamień tekst w stopce
 
 ## Wstęp
@@ -114,14 +108,3 @@ Tak, Aspose.Words obsługuje używanie wyrażeń regularnych do operacji wyszuki
 
 ### Jak radzić sobie z wieloma stopkami w dokumencie?
 Jeśli dokument składa się z wielu sekcji z różnymi stopkami, przejrzyj każdą sekcję i zastosuj zamianę tekstu dla każdej stopki osobno.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

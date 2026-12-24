@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kulp Alanları Seçenekleri
 
 ## giriiş
@@ -120,14 +114,3 @@ Aspose.Words öncelikli olarak öndeki ve arkadaki boşluklara odaklanır. Daha 
 
 ### Aspose.Words for .NET hakkında daha fazla bilgiyi nerede bulabilirim?  
 Ziyaret edebilirsiniz [Aspose.Words Belgeleri](https://reference.aspose.com/words/net/) Daha detaylı bilgi ve kaynaklar için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

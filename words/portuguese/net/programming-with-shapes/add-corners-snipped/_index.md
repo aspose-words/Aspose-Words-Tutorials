@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar cantos cortados
 
 ## Introdução
@@ -106,14 +100,3 @@ Você pode usar propriedades e métodos adicionais fornecidos pelo Aspose.Words 
 
 ### O Aspose.Words é compatível com outros formatos?
 Sim, o Aspose.Words suporta vários formatos de documento, incluindo DOCX, PDF, HTML e muito mais.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

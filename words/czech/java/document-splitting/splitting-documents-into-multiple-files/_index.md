@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení dokumentů do více souborů
 
 ## Zavedení
@@ -93,14 +87,3 @@ Stáhněte si knihovnu z [zde](https://releases.aspose.com/words/java/) a přide
 
 ### Mohu tento kód použít ve webové aplikaci?
 Rozhodně! Jen se ujistěte, že jsou nakonfigurována potřebná oprávnění pro operace se soubory I/O.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

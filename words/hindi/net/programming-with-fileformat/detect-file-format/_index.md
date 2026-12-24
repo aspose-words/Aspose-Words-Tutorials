@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ फ़ाइल स्वरूप का पता लगाएँ
 
 ## परिचय
@@ -180,15 +174,3 @@ Aspose.Words DOC, DOCX, RTF, HTML, MHTML, ODT, और कई अन्य सह
 
 ### मैं Aspose.Words के लिए दस्तावेज़ कहां पा सकता हूं?
 Aspose.Words के लिए दस्तावेज़ यहां पाया जा सकता है [यहाँ](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,23 +61,11 @@ og_description: Включите и настройте цвет основной
 og_image_alt: Руководство, показывающее документ Word со столбчатой диаграммой, где основные линии сетки основной оси X выделены пользовательским цветом с использованием Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка линий сетки оси X в столбчатой диаграмме с помощью Aspose.Words
 В этом учебнике вы узнаете, как создать документ Word, вставить столбчатую диаграмму, заменить её данные по умолчанию, а затем включить основные линии сетки на основной оси X. Вы также увидите, как изменить цвет линий сетки, чтобы он соответствовал вашему дизайну. Следуйте пошаговому коду, чтобы получить точный контроль над видимостью и оформлением линий сетки оси X.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Используйте `horizontalAxis.Format.Stroke.Weight` и задайт�
 
 **Q: Могу ли я изменить тип штриха основных линий сетки оси X?**  
 A: Да, установите `horizontalAxis.Format.Stroke.DashStyle` в значение перечисления `DashStyle`, например `DashStyle.Dash` или `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

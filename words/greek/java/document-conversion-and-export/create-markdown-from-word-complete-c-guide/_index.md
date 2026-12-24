@@ -69,10 +69,6 @@ title: Δημιουργία markdown από Word – Πλήρης οδηγός C
 url: /el/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία markdown από Word – Πλήρης οδηγός C#
 
 Κάποτε χρειάστηκε να **create markdown from word** αλλά δεν ήξερες από πού να ξεκινήσεις; Σε αυτό το tutorial θα σε καθοδηγήσουμε βήμα-βήμα για τη μετατροπή ενός αρχείου DOCX σε Markdown, διατηρώντας τις εξισώσεις και όλες τις μικρές ιδιαιτερότητες μορφοποίησης που συνήθως χάνονται.  
@@ -277,10 +273,3 @@ A: Ναι, μπορείτε να δημιουργήσετε διαφορετικ
 - [Μετατροπή Docx σε Markdown με Aspose Words – Πλήρης Οδηγός](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Μετατροπή Docx σε Markdown – Εξαγωγή μαθηματικών εξισώσεων σε LaTeX](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Πώς να εξάγετε Markdown από Word βήμα-βήμα – Οδηγός Java](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

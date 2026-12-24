@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus sorközének lekérése
 
 ## Bevezetés
@@ -107,14 +101,3 @@ Igen, ingyenes próbaverziót kaphatsz a következőtől: [itt](https://releases
 
 ### Hol találom az Aspose.Words for .NET dokumentációját?
 Az Aspose.Words for .NET dokumentációja elérhető [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

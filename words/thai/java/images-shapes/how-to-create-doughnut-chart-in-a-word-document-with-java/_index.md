@@ -34,10 +34,6 @@ title: วิธีสร้างแผนภูมิดอนัทในเ�
 url: /th/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมโดนัทในเอกสาร Word ด้วย Java
 
 หากคุณต้องการ **create doughnut chart** ภายในไฟล์ Word, บทแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมรัน คุณจะได้เห็นวิธี **insert pie chart**, แปลงเป็นโดนัท, **rotate pie chart** เพื่อความสมดุลที่ดียิ่งขึ้น, และ **format pie chart** ให้สอดคล้องกับแบรนด์ของคุณ เมื่อเสร็จคุณจะมีเอกสาร Word ระดับมืออาชีพที่สามารถใช้ในรายงาน, แดชบอร์ด หรือแนบอีเมลอัตโนมัติได้
@@ -209,8 +205,3 @@ Document saved successfully.
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

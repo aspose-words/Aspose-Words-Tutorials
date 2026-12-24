@@ -23,10 +23,6 @@ title: تفعيل تحذيرات الخطوط في Aspose.Words – دليل C# 
 url: /ar/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين تحذيرات الخطوط في Aspose.Words – دليل C# الكامل
 
 هل تساءلت يوماً لماذا يبدو مستند Word مختلفًا فجأة بعد تحميله برمجياً؟ **قم بتمكين تحذيرات الخطوط** وستعرف فورًا متى تقوم Aspose.Words باستبدال خط مفقود بخط بديل. في هذا الدرس سنستعرض مثالًا عمليًا لا يكتشف هذه الاستبدالات فحسب، بل يوضح أيضًا *سبب* حدوثها.
@@ -162,8 +158,3 @@ loadOptions.FontSettings.SubstitutionSettings.FontSubstitutes.AddSubstitutes(
 - **تجربة صيغ مستندات مختلفة** (`.doc`، `.rtf`، `.html`) لمعرفة كيفية تعامل كل منها مع الخطوط المفقودة.  
 
 هل لديك أسئلة أو سيناريو غريب؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

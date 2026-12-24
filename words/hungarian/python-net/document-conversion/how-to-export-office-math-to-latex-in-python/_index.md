@@ -36,10 +36,6 @@ title: Hogyan exportáljunk Office-matematikát LaTeX-be Pythonban
 url: /hu/python/document-conversion/how-to-export-office-math-to-latex-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljuk az office math-ot LaTeX-be Pythonban
 
 Ha exportálni szeretnél office math-ot LaTeX-be, ez az útmutató megmutatja, hogyan exportálhatod a képleteket a Wordből az Aspose.Words for Python használatával. Egy teljes, futtatható példát láthatsz, amely egy `.docx` fájlt, amely Office Math objektumokat tartalmaz, egyszerű szöveges LaTeX kóddá konvertál.
@@ -192,8 +188,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [docx konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [docx mentése txt-ként – Egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Hogyan exportáljunk LaTeX-et a Wordből – DOCX konvertálása markdownra](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

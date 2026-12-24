@@ -32,10 +32,6 @@ title: Сохранение PDF‑документа с заменой шриф�
 url: /ru/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение PDF‑документа с заменой шрифтов в C# – Полное руководство
 
 Когда‑нибудь вам нужно было **save document PDF** из файла Word, но шрифты выглядят неправильно в готовом PDF? Вы не одиноки — несоответствия шрифтов являются распространённой проблемой, особенно когда на целевой машине не установлены оригинальные гарнитуры.  
@@ -240,8 +236,3 @@ class Program
 - [Сохранить Word как PDF с Aspose.Words – Полное руководство C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Встраивание подмножества шрифтов в PDF‑документ](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Встраивание шрифтов в PDF‑документ](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

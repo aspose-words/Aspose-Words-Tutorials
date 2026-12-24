@@ -51,10 +51,6 @@ title: DocumentBuilder ile docx dosyasını nasıl kaydedilir ve bir kontrolün 
 url: /tr/java/document-manipulation/how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocumentBuilder ile docx kaydetme ve bir kontrolün sonrasına metin ekleme
 
 Eğer **DocumentBuilder ile docx kaydetmeniz** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. **Düz metin kontrolü ekleme**, başlığını ve yer tutucusunu ayarlama ve ardından **kontrolün sonrasına metin ekleme** işlemlerini göreceksiniz, böylece son belge doğal bir şekilde okunur.
@@ -274,8 +270,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Save docx as pdf with Java – Complete Step‑by‑Step Guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Save docx as markdown in Java – Complete Step‑by‑Step Guide](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

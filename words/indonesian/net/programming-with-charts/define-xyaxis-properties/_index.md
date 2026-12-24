@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Properti Sumbu XY Dalam Bagan
 
 ## Perkenalan
@@ -135,15 +129,3 @@ Ya, Anda bisa mendapatkan uji coba gratis [Di Sini](https://releases.aspose.com/
 
 ### Di mana saya dapat menemukan lebih banyak tutorial dan dokumentasi?
 Anda dapat menemukan lebih banyak tutorial dan dokumentasi terperinci di [Halaman dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

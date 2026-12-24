@@ -29,10 +29,6 @@ title: สร้าง PDF ที่เข้าถึงได้จาก Word
 url: /th/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้จาก Word – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า จะ **สร้าง PDF ที่เข้าถึงได้** โดยตรงจากเอกสาร Word โดยไม่ต้องค้นหาการตั้งค่าที่ไม่มีที่สิ้นสุด? คุณไม่ได้เป็นคนเดียว—การเข้าถึงเป็นสิ่งจำเป็น โดยเฉพาะสำหรับเนื้อหาทางกฎหมาย การศึกษา หรือองค์กรที่ต้องปฏิบัติตามมาตรฐาน PDF/UA‑1 ในคู่มือนี้เราจะอธิบายขั้นตอนการแปลงไฟล์ `.docx` ให้เป็น PDF ที่สอดคล้องเต็มรูปแบบ ทีละขั้นตอน
@@ -167,8 +163,3 @@ if __name__ == "__main__":
 
 - [สร้าง PDF ที่เข้าถึงได้จาก Word – คู่มือฉบับสมบูรณ์](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [แปลงไฟล์ Word เป็น PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

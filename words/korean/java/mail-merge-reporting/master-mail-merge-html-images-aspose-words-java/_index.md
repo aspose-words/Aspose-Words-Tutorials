@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java를 사용하여 HTML 및 이미지로 메일 병합 마스터하기
 
 ## 소개
@@ -235,13 +228,3 @@ doc.getMailMerge().execute(new String[]{"Logo"}, new Object[]{/* 스트림에서
 - **지원하다**: [Aspose 포럼 지원](https://forum.aspose.com/c/words/10)
 
 이 가이드를 따르면 Aspose.Words for Java를 메일 병합 프로젝트에서 효과적으로 활용할 수 있으며, 손쉽게 풍부하고 동적인 문서를 만들 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

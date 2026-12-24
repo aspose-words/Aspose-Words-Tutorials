@@ -7,14 +7,7 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med teckensnitt
-
 
 Handledningar för ordbehandling med teckensnitt guidar dig genom olika aspekter av ordbehandling med teckensnitt, så att du kan utföra åtgärder som att ändra teckensnittformatering, läsa in teckensnitt från specifika kataloger, hantera ersättningsteckensnitt och mer.
 
@@ -70,13 +63,3 @@ Oavsett om du vill formatera text med olika teckensnitt, ange regler för tecken
 | [Hur man fångar varningar – Ställ in standardteckensnittsinställningar](./how-to-capture-warnings-set-default-font-settings/) | Lär dig hur du fångar varningsmeddelanden och konfigurerar standardteckensnittsinställningar i Aspose.Words för .NET. |
 | [Aspose teckensnittsersättning – Så konfigurerar du teckensnittsinställningar i C#](./aspose-font-substitution-how-to-configure-font-settings-in-c/) | Lär dig hur du konfigurerar teckensnittsinställningar i C# med Aspose Font Substitution. |
 | [Hur man fångar varningar i Aspose.Words – Komplett C#-guide](./how-to-capture-warnings-in-aspose-words-complete-c-guide/) | Lär dig hur du fångar varningsmeddelanden i Aspose.Words för .NET med en komplett C#-guide. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

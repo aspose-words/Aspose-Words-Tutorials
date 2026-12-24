@@ -46,10 +46,6 @@ title: Chuyển Đổi Phương Trình Word Sang LaTeX – Hướng Dẫn C# To�
 url: /vi/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Phương Trình Word sang LaTeX – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **chuyển đổi các phương trình Word sang LaTeX** nhưng không chắc gọi API nào sẽ thực hiện công việc nặng? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cố gắng lấy các đối tượng OfficeMath từ tệp *.docx* và chuyển chúng thành mã LaTeX sạch sẽ.  
@@ -176,8 +172,3 @@ Có câu hỏi về các phương trình phức tạp, giấy phép, hoặc tố
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Chuyển docx sang markdown – Xuất Phương Trình Toán sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

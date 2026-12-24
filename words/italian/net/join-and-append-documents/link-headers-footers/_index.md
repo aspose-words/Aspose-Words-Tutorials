@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intestazioni dei link Piè di pagina
 
 ## Introduzione
@@ -101,14 +95,3 @@ Sì, puoi scollegare intestazioni e piè di pagina utilizzando i metodi API di A
 
 ### Dove posso trovare una documentazione più dettagliata su Aspose.Words per .NET?
 Visita [Documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/) per guide complete e riferimenti API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

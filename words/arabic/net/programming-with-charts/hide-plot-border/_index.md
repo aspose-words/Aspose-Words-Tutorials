@@ -56,23 +56,11 @@ og_description: أزل حد مساحة الرسم مع إبقاء خطوط ال�
 og_image_alt: دليل يوضح مستند Word يحتوي على مخطط عمودي حيث تم إخفاء حد مساحة الرسم لكن خطوط المحاور تظل مرئية باستخدام Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء حد مساحة الرسم في مخطط عمودي باستخدام Aspose.Words
 في هذا البرنامج التعليمي ستتعلم كيفية إنشاء مستند Word، وإدراج مخطط عمودي، وتعبئته ببيانات عينة، ثم إخفاء حد مساحة الرسم للمخطط مع إبقاء خطوط المحاور مرئية. يوضح الكود خطوة بخطوة كل عملية وينتهي بحفظ المستند، حتى تتمكن من رؤية النتيجة فورًا.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -112,12 +100,3 @@ A: نعم، خاصية `Stroke` مستقلة عن `ChartType`، لذا ضبط `W
 
 **Q: بعد استدعاء `columnChart.Series.Clear()`، هل أحتاج إلى تحديث المخطط قبل حفظ المستند؟**  
 A: لا يلزم أي تحديث إضافي؛ مسح السلاسل وإضافة سلسلة جديدة يحدث المخطط داخليًا، و`wordDoc.Save(...)` يكتب الحالة الحالية إلى ملف .docx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

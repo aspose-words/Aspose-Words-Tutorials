@@ -61,10 +61,6 @@ title: Cómo recuperar DOCX y convertir a Markdown y PDF
 url: /es/python/document-conversion/how-to-recover-docx-and-convert-to-markdown-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo recuperar DOCX y convertir a Markdown y PDF
 
 ¿Alguna vez te has preguntado **cómo recuperar docx** archivos que se niegan a abrir? Tal vez tienes un informe corrupto en tu servidor y necesitas extraer el contenido antes de que venza el plazo. La buena noticia es que con Aspose.Words for Python no solo puedes rescatar el DOCX dañado, sino también convertirlo en un Markdown limpio o un PDF pulido, todo con unas pocas líneas de código.
@@ -206,14 +202,8 @@ if __name__ == "__main__":
     recover_and_convert(source_docx, destination
 ```
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Recuperar DOCX corrupto y convertir Word a Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

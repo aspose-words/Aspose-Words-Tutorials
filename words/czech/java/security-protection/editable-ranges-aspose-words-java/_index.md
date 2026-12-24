@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit upravitelné rozsahy v dokumentech pouze pro čtení pomocí Aspose.Words pro Javu
 
 Vytváření upravitelných rozsahů v dokumentech pouze pro čtení je výkonná funkce, která umožňuje chránit citlivé informace a zároveň povolit konkrétním uživatelům nebo skupinám provádět změny. Tento tutoriál vás provede implementací a správou těchto upravitelných rozsahů pomocí Aspose.Words pro Javu a zahrnuje jejich vytváření, vnořování, omezení práv na úpravy a zpracování výjimek.
@@ -189,13 +182,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně spravovat upravit
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/words/10)
 
 Začněte ještě dnes implementovat upravitelné rozsahy ve svých dokumentech a zefektivnit tak proces úprav pro konkrétní uživatele nebo skupiny!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

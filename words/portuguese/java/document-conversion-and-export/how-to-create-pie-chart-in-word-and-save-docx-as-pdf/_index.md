@@ -36,10 +36,6 @@ title: Como criar gráfico de pizza no Word e salvar docx como PDF
 url: /pt/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar um gráfico de pizza no Word e salvar docx como PDF
 
 Se você precisa **create pie chart** dentro de um documento Word e então **save docx as PDF**, este tutorial mostra exatamente como. Você verá um exemplo completo e executável que converte um arquivo .docx em PDF enquanto incorpora um gráfico de pizza, para que você possa responder “how to add chart” sem procurar trechos espalhados.
@@ -193,8 +189,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to save word as pdf and create accessible PDF in Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [How to create chart in Word with Java and Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

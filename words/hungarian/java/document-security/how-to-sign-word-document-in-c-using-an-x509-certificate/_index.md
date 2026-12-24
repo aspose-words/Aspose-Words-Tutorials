@@ -37,10 +37,6 @@ title: Hogyan aláírjunk egy Word-dokumentumot C#-ban X509 tanúsítvánnyal
 url: /hu/java/document-security/how-to-sign-word-document-in-c-using-an-x509-certificate/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan írjunk alá Word dokumentumot C#-ban X509 tanúsítvánnyal
 
 Ha programozott módon **sign word document**-t kell aláírni, ez a tutorial egy teljes, azonnal futtatható megoldást mutat be. Megtanulja, hogyan **load x509 certificate**-t töltsön be egy *.pfx* fájlból, hogyan állítsa be az aláírási szintet, és hogyan generáljon szabványoknak megfelelő XML aláírást, amely csatolható egy szerződéshez.  
@@ -221,8 +217,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Word dokumentum digitális aláírásának észlelése](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Aláírás elérése és ellenőrzése Word dokumentumban](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Meglévő aláírási sor aláírása Word dokumentumban](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

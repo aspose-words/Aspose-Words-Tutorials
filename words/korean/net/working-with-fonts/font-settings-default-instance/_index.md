@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 설정 기본 인스턴스
 
 ## 소개
@@ -105,15 +99,3 @@ Aspose.Words에서는 PDF와 같은 일부 형식의 글꼴을 내장할 수 있
 ### 임시 면허를 구매할 수 있나요?
 
 네, 임시면허를 받을 수 있습니다. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

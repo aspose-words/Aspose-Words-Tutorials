@@ -50,10 +50,6 @@ title: Tóm tắt tài liệu Word bằng API OpenAI sử dụng C#
 url: /vi/net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tóm tắt tài liệu Word bằng OpenAI API sử dụng C#
 
 Nếu bạn cần **tóm tắt tài liệu word** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bằng cách tải một tệp Word trong C# và gọi dịch vụ OpenAI, bạn có thể tạo ra các bản tóm tắt ngắn gọn trong vài giây. Giải pháp hoạt động với OpenAI API chính thức và SDK GroupDocs Viewer phổ biến, vì vậy bạn sẽ nhận được kết quả đáng tin cậy mà không cần xây dựng mô hình ngôn ngữ tùy chỉnh.
@@ -262,8 +258,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Cách tóm tắt tài liệu Word với các nhà cung cấp AI trong C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
 - [Tóm tắt tài liệu Word trong C# – hướng dẫn từng bước sử dụng AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

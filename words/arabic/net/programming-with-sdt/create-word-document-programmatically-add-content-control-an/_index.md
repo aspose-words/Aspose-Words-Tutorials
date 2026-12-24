@@ -33,10 +33,6 @@ title: إنشاء مستند Word برمجيًا – إضافة عنصر تح�
 url: /ar/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word برمجيًا – إضافة عنصر تحكم محتوى وعلامة نائبة
 
 إذا كنت بحاجة إلى **create word document programmatically**، فإن هذا الدرس يوضح لك حلاً كاملاً جاهزًا للتنفيذ. سترى كيف **add content control to word**، وتمنحه عنوانًا ذا معنى، و**set placeholder text word** حتى يتمكن المستخدمون النهائيون من ملء البيانات لاحقًا.
@@ -226,8 +222,3 @@ class Program
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

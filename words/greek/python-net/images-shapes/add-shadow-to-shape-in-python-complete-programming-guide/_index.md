@@ -51,10 +51,6 @@ title: Προσθήκη Σκιάς σε Σχήμα με Python – Πλήρης 
 url: /el/python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Σκιάς σε Σχήμα σε Python – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να προσθέσετε σκιά σε σχήμα** σε ένα έγγραφο Word όταν αυτοματοποιείτε αναφορές; Δεν είστε οι μόνοι. Η προσθήκη μιας διακριτικής σκιάς μπορεί να κάνει ένα ορθογώνιο να ξεχωρίσει, μετατρέποντας ένα βαρετό τμήμα κειμένου σε οπτικό στοιχείο που τραβά το βλέμμα του αναγνώστη.  
@@ -204,8 +200,3 @@ license.set_license("Aspose.Words.lic")
 
 - [Δημιουργία ορθογώνιου σχήματος σε Word με Aspose.Words – Οδηγός βήμα‑βήμα](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Δημιουργία Εγγράφου Word Java – Προσθήκη Ορθογώνιου Σχήματος με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

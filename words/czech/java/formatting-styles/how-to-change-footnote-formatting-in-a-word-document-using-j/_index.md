@@ -36,10 +36,6 @@ title: Jak změnit formátování poznámek pod čarou v dokumentu Word pomocí 
 url: /cs/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit formátování poznámky pod čarou v dokumentu Word pomocí Javy
 
 Pokud potřebujete **změnit formátování poznámky pod čarou** v dokumentu Word, tento tutoriál vás provede přesné kroky pomocí Aspose.Words for Java. Ať už budujete publikační pipeline nebo jen potřebujete **jak upravit vzhled poznámky pod čarou** programově, níže uvedené řešení pokrývá vše od načtení souboru až po uložení aktualizované verze.
@@ -199,8 +195,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Zpracování slov s poznámkami pod čarou a koncovými poznámkami](/words/english/net/working-with-footnote-and-endnote/)
 - [Nastavení pozice poznámky pod čarou a koncové poznámky](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Jak zobrazit informace o verzi Aspose.Words v Javě: komplexní průvodce](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

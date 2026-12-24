@@ -24,10 +24,6 @@ title: Сохранение документа в PDF с Aspose.Words – по�
 url: /ru/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ как PDF с помощью Aspose.Words – Полное руководство на C#  
 
 Когда‑нибудь вам нужно было **save document as PDF**, но вы не были уверены, как сохранить каждый шрифт без изменений? Вы не одиноки. Во многих корпоративных проектах получаемые Word‑файлы ссылаются на шрифты, которые просто не установлены на сервере, и при конвертации они тихо заменяются.  
@@ -228,8 +224,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 Подытоживая в одном предложении: *Загрузить Word‑файл, подключить коллекцию предупреждений, сохранить как PDF, затем пройтись по предупреждениям, чтобы записать любые замены шрифтов.*  
 
 Если вы хотите **convert Word to PDF** в других контекстах, рассмотрите расширенные возможности Aspose.Words, такие как `PdfSaveOptions` для сжатия изображений, соответствия PDF/A или цифровых подписей.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ngắt liên kết chuyển tiếp trong tài liệu Word
-
 
 ## Giới thiệu
 
@@ -137,14 +130,3 @@ Việc ngắt liên kết có thể ảnh hưởng đến bố cục, đặc bi�
 ### Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Words ở đâu?
 
 Để biết thêm thông tin và tài nguyên, bạn có thể truy cập [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) Và [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

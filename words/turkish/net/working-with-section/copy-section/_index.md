@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopyalama Bölümü
-
 
 ## giriiş
 
@@ -122,14 +115,3 @@ Daha fazla bilgi için şu adresi ziyaret edebilirsiniz: [Aspose.Words API belge
 ### Aspose.Words for .NET'i ücretsiz deneyebilir miyim?
 
 Evet, ücretsiz denemeyi indirebilirsiniz [Burada](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

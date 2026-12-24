@@ -22,10 +22,6 @@ title: docx to pdf tutorial – Convert Word to PDF with LowCode
 url: /zh/java/document-conversion-and-export/docx-to-pdf-tutorial-convert-word-to-pdf-with-lowcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx to pdf 教程 – 使用 LowCode 将 Word 转换为 PDF
 
 想要一个真正可用的 **docx to pdf tutorial** 吗？本指南将向您展示如何使用 LowCode 简单的 JavaScript API **convert Word to PDF**。无论您是在构建批处理程序还是一次性导出工具，下面的步骤都能在几秒钟内将 `.docx` 文件转换为精美的 PDF。
@@ -157,8 +153,3 @@ fs.readdirSync(inputFolder)
 - 试验事件驱动触发器——监视文件夹并自动转换任何新到达的 DOCX。
 
 对边缘案例有疑问吗，例如处理宏或加密的 DOCX 文件？在下方留言，我会进一步深入解答。祝编码愉快，尽情享受仅用几行 JavaScript 将 Word 文档转换为精美 PDF 的体验！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

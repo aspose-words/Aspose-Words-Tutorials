@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivieren/Deaktivieren der Schriftartenersetzung
 
 ## Einführung
@@ -122,14 +116,3 @@ Ja, Aspose.Words bietet Methoden zum Protokollieren und Verfolgen von Schriftart
 ### Kann ich diese Methode für andere Dokumentformate außer DOCX verwenden?
 
 Auf jeden Fall! Aspose.Words unterstützt verschiedene Formate und Sie können diese Schrifteinstellungen auf jedes unterstützte Format anwenden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

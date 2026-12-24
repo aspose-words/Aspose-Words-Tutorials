@@ -49,10 +49,6 @@ title: Převést docx na markdown a uložit obrázky z docx
 url: /cs/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-save-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na markdown a uložení obrázků z docx
 
 Už jste se někdy zamysleli, jak **convert docx to markdown** provést, aniž byste ztratili obrázky vložené ve vašem souboru Word? Nejste sami — vývojáři často potřebují čistou verzi Markdown zprávy a zároveň zachovat každý diagram, logo nebo snímek obrazovky.
@@ -215,8 +211,3 @@ Klidně upravte strukturu složek, přidejte kompresi obrázků nebo dokonce zm�
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Uložit obrázky Word – Převod Word na Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

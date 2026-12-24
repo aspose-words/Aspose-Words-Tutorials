@@ -20,10 +20,6 @@ title: 使用 Aspose.Words 将文档保存为 PDF – 完整 C# 指南
 url: /zh/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文档保存为 PDF（使用 Aspose.Words）—— 完整 C# 指南
 
 是否曾经需要 **将文档保存为 PDF**，却不确定如何保持所有字体完整？你并不孤单。在许多企业项目中，我们收到的 Word 文件引用了服务器上根本没有安装的字体，转换过程会悄悄地将其替换掉。
@@ -226,8 +222,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 一句话概括：*加载 Word 文件、附加警告集合、保存为 PDF、遍历警告并记录任何字体替换*。  
 
 如果你在其他场景下需要 **将 Word 转换为 PDF**，可以进一步探索 Aspose.Words 的高级选项，如 `PdfSaveOptions` 用于图像压缩、PDF/A 合规或数字签名等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

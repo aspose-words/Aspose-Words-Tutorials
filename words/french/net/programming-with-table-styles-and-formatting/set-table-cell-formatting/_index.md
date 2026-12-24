@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la mise en forme des cellules du tableau
 
 ## Introduction
@@ -132,14 +126,3 @@ Oui, vous pouvez modifier l'alignement du texte à l'aide du `ParagraphFormat` p
 
 ### Existe-t-il un moyen d’ajouter des bordures aux cellules du tableau ?
 Oui, vous pouvez ajouter des bordures aux cellules du tableau en définissant le `Borders` propriété de la `CellFormat` classe.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

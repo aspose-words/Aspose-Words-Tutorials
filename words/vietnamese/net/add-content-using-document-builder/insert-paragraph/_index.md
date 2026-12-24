@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word với Aspose.Words
 Ví dụ này trình bày cách sử dụng thư viện Aspose.Words cho .NET để tạo tài liệu Word theo chương trình. Bằng cách sử dụng lớp DocumentBuilder, bạn có thể chèn các đoạn văn có kiểu dáng với các thiết lập phông chữ tùy chỉnh vào tài liệu của mình. Hướng dẫn này sẽ hướng dẫn bạn từng bước, đảm bảo bạn có thể tạo tài liệu Word hiệu quả cho các ứng dụng của mình.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-paragraph" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 1. Cài đặt thư viện Aspose.Words:
    - Bạn có thể cài đặt Aspose.Words cho .NET thông qua Trình quản lý gói NuGet trong Visual Studio:
@@ -46,13 +34,3 @@ Ví dụ này trình bày cách sử dụng thư viện Aspose.Words cho .NET đ
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

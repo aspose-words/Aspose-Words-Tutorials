@@ -62,10 +62,6 @@ title: Képek beágyazása base64 formátumban a DOCX Markdown-re konvertálása
 url: /hu/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek beágyazása base64-ként DOCX Markdown-re konvertálásakor Java-ban
 
 Valaha szükséged volt **képek base64-ként történő beágyazására** egy Word DOCX fájl Markdown-re konvertálása közben? Nem vagy egyedül. Sok fejlesztő akad el, amikor a generált Markdown külső képfájlokra hivatkozik, ami a statikus weboldal‑generátorok vagy a dokumentációs folyamatok hordozhatóságát rontja.
@@ -293,11 +289,3 @@ Boldog kódolást, és legyen a dokumentációd mindig hordozható és gyönyör
 - [How To Embed Images In Markdown When Converting Docx](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Upload Images To Cdn While Converting Docx To Markdown Full](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Convert Docx To Markdown Export Math Equations To Latex With](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

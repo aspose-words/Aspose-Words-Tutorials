@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vázlatbeállítások megadása PDF dokumentumban
 
 ## Bevezetés
@@ -109,14 +103,3 @@ Igen, eltávolíthatod a körvonalakat PDF-szerkesztő szoftverrel, de ez nem k�
 ### Milyen egyéb PDF mentési beállításokat konfigurálhatok az Aspose.Words segítségével?
 
 Az Aspose.Words számos lehetőséget kínál, például a PDF megfelelőségi szintjének beállítását, betűtípusok beágyazását és a képminőség módosítását.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

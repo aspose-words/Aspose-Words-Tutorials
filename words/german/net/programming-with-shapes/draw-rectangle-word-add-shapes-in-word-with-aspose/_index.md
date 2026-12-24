@@ -36,10 +36,6 @@ title: Rechteck in Word zeichnen – Formen in Word mit Aspose hinzufügen
 url: /de/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Kompletter Leitfaden zum Hinzufügen von Formen in Word
 
 Haben Sie sich schon einmal gefragt, wie man **draw rectangle word** Dokumente erzeugt, ohne jedes Mal die Benutzeroberfläche zu öffnen? Sie sind nicht allein. Viele Entwickler müssen Word‑Dateien on‑the‑fly generieren, und der einfachste Weg ist, einer Bibliothek die schwere Arbeit zu überlassen. In diesem Tutorial zeigen wir Ihnen genau **wie man Formen hinzufügt** – insbesondere ein Rechteck und eine Linie – mit Aspose.Words für .NET, und wir konzentrieren uns dabei auf den Ausdruck *draw rectangle word*, damit Sie nie den Überblick verlieren.
@@ -204,16 +200,9 @@ Jedes dieser Themen baut natürlich auf dem hier gelegten Fundament auf und folg
 
 Viel Spaß beim Coden! Wenn Sie auf Eigenheiten stoßen oder einen coolen Anwendungsfall teilen möchten, hinterlassen Sie unten einen Kommentar. Ihr Feedback hilft uns allen, die Kunst von **draw rectangle word** und darüber hinaus zu meistern.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

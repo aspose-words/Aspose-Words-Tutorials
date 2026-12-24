@@ -36,10 +36,6 @@ title: Comment créer un graphique en anneau dans un document Word avec Java
 url: /fr/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un diagramme en anneau dans un document Word avec Java
 
 Si vous devez **créer un diagramme en anneau** dans un fichier Word, ce tutoriel vous propose une solution complète, prête à l’emploi. Vous verrez comment **insérer un diagramme circulaire**, le transformer en anneau, **faire pivoter le diagramme circulaire** pour un meilleur équilibre, et **formater le diagramme circulaire** pour correspondre à votre identité visuelle. À la fin, vous disposerez d’un document Word professionnel pouvant être utilisé dans des rapports, des tableaux de bord ou des pièces jointes d’e‑mail automatisées.
@@ -211,8 +207,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un diagramme en colonnes avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insérer un diagramme en colonnes dans un document Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insérer un diagramme en nuage de points dans un document Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

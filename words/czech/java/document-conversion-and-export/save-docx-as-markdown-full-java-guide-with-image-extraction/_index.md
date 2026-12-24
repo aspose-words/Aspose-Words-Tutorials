@@ -53,10 +53,6 @@ title: Uložení docx jako markdown – Kompletní Java průvodce s extrakcí ob
 url: /cs/java/document-conversion-and-export/save-docx-as-markdown-full-java-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako markdown – Kompletní průvodce pro Java
 
 Už jste se někdy zamýšleli **jak uložit docx jako markdown** bez ztráty vložených obrázků? Nejste v tom sami. Mnoho vývojářů potřebuje převést bohaté Word dokumenty na lehké soubory Markdown a přitom zachovat obrázky. V tomto tutoriálu projdeme praktické řešení pomocí Aspose.Words pro Java a zároveň zodpovíme dlouholetou otázku **jak extrahovat obrázky z docx**.
@@ -238,8 +234,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

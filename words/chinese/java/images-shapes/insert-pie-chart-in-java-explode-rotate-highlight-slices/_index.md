@@ -33,10 +33,6 @@ title: 在 Java 中插入饼图——爆炸、旋转与高亮切片
 url: /zh/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中插入饼图 – 爆炸、旋转和高亮切片
 
 是否曾经需要在 Java 报告中 **insert pie chart**，但不确定如何让单个切片突出显示？你并不是唯一遇到这种情况的人。无论是构建仪表盘、生成发票，还是仅仅可视化调查结果，一个精美的饼图都能将原始数据转化为一目了然的洞察。
@@ -219,8 +215,3 @@ public class PieChartDemo {
 - [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
 - [插入散点图](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [插入面积图](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

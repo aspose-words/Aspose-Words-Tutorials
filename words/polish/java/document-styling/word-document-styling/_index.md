@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stylizacja dokumentu Word
-
 
 Jeśli chcesz poprawić wygląd wizualny swoich dokumentów i tworzyć stylowe i profesjonalnie wyglądające wyniki przy użyciu Aspose.Words for Java, trafiłeś we właściwe miejsce. W tym przewodniku krok po kroku przyjrzymy się procesowi stylizacji dokumentów i przetwarzania dokumentów przy użyciu Aspose.Words for Java. Niezależnie od tego, czy jesteś doświadczonym programistą Java, czy dopiero zaczynasz, ten przewodnik okaże się pomocny w przekształcaniu dokumentów w dobrze sformatowane i estetycznie przyjemne dzieła sztuki.
 
@@ -179,8 +172,6 @@ builder.writeln("Item 2");
 ### 2. Projektowanie i formatowanie tabel
 
 Aspose.Words for Java umożliwia programowe tworzenie i formatowanie tabel.
-
-
 
 ```java
 import com.aspose.words.Table;
@@ -383,15 +374,3 @@ Aspose.Words for Java to potężne narzędzie, które umożliwia programistom Ja
    Tak, Aspose oferuje bezpłatną wersję próbną biblioteki, aby użytkownicy mogli ocenić jej funkcje przed podjęciem decyzji o zakupie.
 
 ---
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

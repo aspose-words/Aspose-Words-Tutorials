@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 文档中的转义 URI
 
 ## 介绍
@@ -107,15 +101,3 @@ URI 转义确保 URL 中的特殊字符被正确解释，从而防止链接断�
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更详细文档？
 
 您可以找到详细的文档 [这里](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

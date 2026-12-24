@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemisahan Dokumen
-
 
 Pemecahan dokumen merupakan aspek penting dari pemrosesan kata dan pemrosesan dokumen, yang memungkinkan pengguna untuk memecah dokumen besar menjadi bagian-bagian yang lebih kecil dan mudah dikelola. Aspose.Words untuk Java menawarkan tutorial komprehensif tentang pemecahan dokumen, yang memungkinkan pengembang untuk membagi dokumen secara efisien berdasarkan kriteria tertentu.
 
@@ -43,13 +36,3 @@ Pelajari cara melakukan Pemisahan Halaman Dokumen menggunakan Aspose.Words untuk
 Pelajari cara mengekstrak konten dokumen per halaman menggunakan Aspose.Words untuk Java. Panduan langkah demi langkah dengan kode sumber ini akan menjadikan Anda ahli dalam waktu singkat.
 ### [Teknik Pemisahan dan Ekstraksi Dokumen](./document-splitting-extraction-techniques/)
 Pelajari pemisahan dan ekstraksi dokumen menggunakan Aspose.Words untuk Java. Panduan langkah demi langkah dengan kode sumber untuk manipulasi yang efisien. Manfaatkan kekuatan Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

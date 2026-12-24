@@ -23,10 +23,6 @@ title: c# φόρτωση εγγράφου Word – ανίχνευση & διαχ
 url: /el/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Εντοπισμός & Διαχείριση Ελλειπουσών Γραμματοσειρών
 
 Έχετε ποτέ χρειαστεί να **c# load word document** και αναρωτηθήκατε αν κάθε γραμματοσειρά θα αποδοθεί σωστά; Δεν είστε ο μόνος. Οι ελλείπουσες γραμματοσειρές είναι ένας σιωπηλός ένοχος που μπορεί να μετατρέψει μια τέλεια μορφοποιημένη αναφορά σε ένα ακατάστατο χάος.  
@@ -205,8 +201,3 @@ Next steps you might explore:
 - **Integration with ASP.NET Core:** Expose an API endpoint that accepts a Word file, runs the detection routine, and returns a JSON report.
 
 Give those ideas a try, and you’ll become the go‑to person for reliable document rendering in your team. Happy coding, and may your fonts always be found!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn ngắt dòng trong tài liệu Word
 
 ## Giới thiệu
@@ -136,14 +130,3 @@ Có, Aspose.Words tương thích với .NET Core cũng như .NET Framework.
 
 ### Tôi có thể tự động hóa các tác vụ tài liệu phức tạp bằng Aspose.Words không?
 Chắc chắn rồi! Aspose.Words được thiết kế để xử lý các tác vụ tự động hóa tài liệu phức tạp, khiến nó trở thành một công cụ mạnh mẽ cho các nhà phát triển.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

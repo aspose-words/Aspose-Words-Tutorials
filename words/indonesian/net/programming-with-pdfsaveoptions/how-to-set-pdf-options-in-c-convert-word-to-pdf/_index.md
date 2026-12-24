@@ -23,10 +23,6 @@ title: Cara Mengatur Opsi PDF di C# – Mengonversi Word ke PDF
 url: /id/net/programming-with-pdfsaveoptions/how-to-set-pdf-options-in-c-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Opsi PDF di C# – Mengonversi Word ke PDF
 
 Pernah bertanya‑tanya **bagaimana cara mengatur PDF** di C# sehingga dokumen Word menjadi PDF yang sesuai dan dapat diakses? Anda tidak sendirian. Dalam banyak aplikasi perusahaan Anda perlu **mengonversi Word ke PDF** secara langsung, dan seringkali hasilnya harus lolos audit aksesibilitas (PDF/UA‑2).  
@@ -270,8 +266,3 @@ J: Ya—`Document` secara otomatis mendeteksi format, jadi kode yang sama bekerj
 Kami telah membahas **cara mengatur PDF** di C# untuk **mengonversi Word ke PDF**, **mengekspor docx ke PDF**, dan **menyimpan word sebagai pdf** sambil memastikan file tersebut adalah **PDF yang dapat diakses**. Hal utama yang perlu diingat adalah properti `PdfSaveOptions.Compliance`—tanpanya, kepatuhan aksesibilitas hanyalah impian belaka.  
 
 Sekarang Anda dapat mengintegrasikan potongan kode ini ke dalam layanan web, pekerjaan latar belakang, atau alat desktop. Ingin melangkah lebih jauh? Coba tambahkan lapisan OCR, tanda tangan digital, atau menggabungkan beberapa PDF—setiap topik tersebut dibangun di atas fondasi yang kami buat hari ini
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: C#'ta Yazı Tiplerini Nasıl Algılayabilirsiniz – Aspose.Words ile Ger
 url: /tr/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Yazı Tiplerini Nasıl Algılayabilirsiniz – Aspose.Words ile Geri Çağrı Kullanımı
 
 Programlı olarak bir Word belgesinde **yazı tiplerini nasıl algılayacağınızı** hiç merak ettiniz mi ve dönüşüm sonrası bazı karakterlerin garip göründüğünü düşündünüz mü? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—fatura oluşturucular, rapor dışa aktarıcıları veya toplu işleme hatları—eksik yazı tipleri, hata ayıklaması zor sessiz düzen bozukluklarına neden olur.  
@@ -304,8 +300,3 @@ No missing fonts detected.
 ## Sonuç
 
 Word belgesinde **yazı tiplerini nasıl algılayacağınızı** özel bir uyarı geri çağrısını Aspose.Words'e bağlayarak adım adım gösterdik. Yaklaşım hafif, gerektirdiği
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

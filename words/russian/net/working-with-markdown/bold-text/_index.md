@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Жирный текст
 
 ## Введение
@@ -78,14 +72,3 @@ Aspose.Words предоставляет широкий спектр параме
 
 ### Нужна ли мне лицензия для использования Aspose.Words?
 Вы можете использовать Aspose.Words с бесплатной пробной версией или временной лицензией, но для полной функциональности рекомендуется приобрести лицензию. Ознакомьтесь с [купить](https://purchase.aspose.com/buy) страницу для более подробной информации.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: C#에서 SDT를 추가하는 방법 – Word 자리표시자를 위한 �
 url: /ko/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 SDT 추가 방법 – Word 자리표시자 완전 가이드
 
 If you need to **how to add sdt** in a Word file, this tutorial shows you the exact steps using Aspose.Words for .NET. By the end of the guide you’ll be able to **create word placeholder** tags that let end users type directly into a document, and you’ll understand how to **insert plain text control** reliably.
@@ -225,8 +221,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Words for Java에서 DocumentBuilder를 사용하여 폼 필드를 만들고 콘텐츠 추가하는 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java를 사용하여 읽기 전용 문서에서 편집 가능한 범위 만들기](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Aspose.Words for Java로 Word 북마크 추가 – 삽입, 업데이트, 삭제](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

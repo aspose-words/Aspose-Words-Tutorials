@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx'i Epub'a Dönüştür
 
 ## giriiş
@@ -71,15 +65,3 @@ Ziyaret edin [Aspose.Words for .NET belgeleri](https://reference.aspose.com/word
 
 ### Aspose.Words ile ilgili sorunlarda nasıl destek alabilirim?
 Destek için şu adresi ziyaret edin: [Aspose.Words forumu](https://forum.aspose.com/c/words/8) Sorularınızı sorabileceğiniz ve toplulukla etkileşime girebileceğiniz bir yer.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

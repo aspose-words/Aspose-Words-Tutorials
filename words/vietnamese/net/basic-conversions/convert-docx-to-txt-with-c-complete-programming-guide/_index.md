@@ -57,10 +57,6 @@ title: Chuyển đổi docx sang txt bằng C# – Hướng dẫn lập trình t
 url: /vi/net/basic-conversions/convert-docx-to-txt-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang txt bằng C# – Hướng dẫn lập trình toàn diện
 
 Bạn đã bao giờ cần **convert docx to txt** nhưng không chắc làm sao để giữ nguyên các phương trình? Bạn không phải là người duy nhất—hầu hết các nhà phát triển gặp khó khăn khi tài liệu chứa các đối tượng OfficeMath và chúng bị hiển thị thành các ký tự rối trong tệp plain‑text.
@@ -245,8 +241,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Lưu docx dưới dạng txt – Xuất Word Math sang LaTeX với C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Lưu Document dưới dạng Txt – Xuất Word Math sang LaTeX trong C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Lưu Document dưới dạng TXT – Hướng dẫn C# toàn diện để chuyển DOCX sang Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

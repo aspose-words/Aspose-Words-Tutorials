@@ -23,10 +23,6 @@ title: वर्ड को मार्कडाउन में बदलते
 url: /hi/net/programming-with-markdownsaveoptions/upload-images-to-cloud-when-converting-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को Markdown में बदलते समय इमेजेज़ को क्लाउड पर अपलोड करना
 
 क्या आपको कभी Word फ़ाइल को Markdown में बदलते समय **इमेजेज़ को क्लाउड पर अपलोड** करने की ज़रूरत पड़ी है? आप अकेले नहीं हैं—डेवलपर्स लगातार डॉक्यूमेंट कन्वर्ज़न और एसेट मैनेजमेंट को संभालते रहते हैं, और दोनों को एक ही सुगम प्रक्रिया में करना कभी‑कभी चलती हुई लक्ष्य को पकड़ने जैसा लगता है।  
@@ -241,7 +237,3 @@ class Program
   ![Image 1](https://myaccount.blob.core.windows.net/images/image001.png)
   ![Image 2
   ```
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Create rectangle shape in Word using Aspose.Words for C# – Step‑by‑
 url: /java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create rectangle shape in Word with C# – Complete Programming Tutorial
 
 Ever needed to **create rectangle shape** in a Word file but weren’t sure where to start? You’re not alone—many developers hit that wall when they first dive into programmatic document generation. The good news is that with a few lines of C# you can insert a rectangle, **add shadow to shape**, and **apply shadow effect** without ever opening Word yourself. In this guide we’ll walk through the entire process, from a fresh **create blank document** to saving the final **save word document** on disk.
@@ -195,8 +191,3 @@ When you open *shadowed_rectangle.docx* in Microsoft Word, you’ll see a blue�
 We’ve just **create rectangle shape**, **add shadow to shape**, and **apply shadow effect** in a Word file using C#. By following the five concise steps you now have a reusable pattern for any document‑automation scenario, and you know how to **save word document** reliably. Feel free to tweak dimensions, colors, or even swap the rectangle for another geometry—Aspose.Words makes it all straightforward.
 
 If you found this tutorial helpful, give it a star on GitHub, or share your own variations in the comments. Happy coding, and may your documents always look as polished as this shadowed rectangle!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

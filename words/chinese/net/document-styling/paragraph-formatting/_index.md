@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 设置段落格式
 本指南提供了一个示例，介绍如何使用 Aspose.Words for .NET 设置 Word 文档中的段落格式。您将学习如何设置各种段落格式选项，例如对齐方式、缩进和段后空格。该示例演示了 Document 和 DocumentBuilder 类的用法，从而能够以编程方式创建结构良好的文档。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明
 1. 下载 Aspose.Words for .NET：访问 [Aspose 网站](https://www.aspose.com/downloads/words/net) 下载最新版本的 Aspose.Words for .NET。
 
@@ -41,13 +29,6 @@
 5. 申请许可证（可选）：  
    要使用完整版本， [申请许可证](https://purchase.aspose.com/temporary-license/) 或者使用 [免费试用](https://releases。aspose.com/words/net/).  
 
-
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

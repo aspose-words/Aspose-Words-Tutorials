@@ -34,10 +34,6 @@ title: Python का उपयोग करके Word दस्तावेज�
 url: /hi/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python का उपयोग करके Word दस्तावेज़ में shape पर shadow कैसे जोड़ें
 
 यदि आपको Word दस्तावेज़ में **add shadow to shape** की आवश्यकता है, यह गाइड आपको एक पूर्ण, runnable समाधान दिखाता है। आप देखेंगे कि कैसे एक Word फ़ाइल बनाएं, एक rectangle shape डालें, और 30 % transparent shadow लागू करें—सभी Aspose.Words for Python लाइब्रेरी के साथ।
@@ -193,8 +189,3 @@ if __name__ == "__main__":
 - [Python का उपयोग करके Word दस्तावेज़ में rectangle shape कैसे बनाएं](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [Python में Shape पर Shadow जोड़ें – पूर्ण Aspose.Words ट्यूटोरियल](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [खाली Word दस्तावेज़ बनाएं और Shape पर Shadow जोड़ें – पूर्ण Python गाइड](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

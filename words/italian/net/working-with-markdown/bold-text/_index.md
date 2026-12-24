@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testo in grassetto
 
 ## Introduzione
@@ -78,14 +72,3 @@ Aspose.Words offre un'ampia gamma di opzioni di formattazione del testo, come di
 
 ### Ho bisogno di una licenza per utilizzare Aspose.Words?
 Puoi utilizzare Aspose.Words con una prova gratuita o una licenza temporanea, ma per la piena funzionalità, si consiglia una licenza a pagamento. Scopri [acquistare](https://purchase.aspose.com/buy) pagina per maggiori dettagli.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

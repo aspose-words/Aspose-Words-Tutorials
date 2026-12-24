@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java ライセンス設定: ファイルとストリームのメソッド
 
 ## 導入
@@ -167,13 +160,3 @@ try (FileInputStream myStream = new FileInputStream("YOUR_DOCUMENT_DIRECTORY/Asp
 - [コミュニティサポートフォーラム](https://forum.aspose.com/c/words/10)
 
 今すぐ Aspose.Words Java を使い始め、強力なドキュメント処理機能を解き放ちましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

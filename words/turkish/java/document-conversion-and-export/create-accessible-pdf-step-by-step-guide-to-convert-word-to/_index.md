@@ -24,10 +24,6 @@ title: Erişilebilir PDF Oluştur – Word'ü PDF'ye Dönüştürmek İçin Adı
 url: /tr/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erişilebilir PDF Oluşturma – Tam Kılavuz
 
 Word belgesinden **erişilebilir PDF** oluşturmanız gerektiğinde ancak hangi API ayarlarının gerçekten PDF/UA uyumluluğunu garantilediğinden emin olmadığınız oldu mu? Yalnız değilsiniz. Birçok işletmede, hukuk ekibi görsel düzen mükemmel olsa bile erişilebilirlik için etiketlenmemiş bir PDF'yi reddeder.  
@@ -201,8 +197,3 @@ Paylaşmak istediğiniz bir farklılık var mı? Belki dijital imza eklemeniz ya
 ![Screenshot of an accessible PDF opened in Adobe Acrobat showing the PDF/UA tag in the document properties](/images/accessible-pdf-properties.png){: .center-image alt="Acrobat'ta PDF/UA etiketi gösteren erişilebilir PDF örneği"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

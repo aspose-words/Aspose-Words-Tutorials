@@ -9,12 +9,6 @@ url: /ja/java/document-loading-and-saving/advance-html-documents-saving-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words JavaでHTMLをエクスポートする方法: 高度なオプション
 
 このチュートリアルでは、Aspose.Words for Java を使用して Word 文書から **HTML をエクスポートする方法** を学びます。Web 公開のために **Word を HTML として保存** したり、下流処理のために **Word を HTML に変換** したりする必要がある場合、詳細な保存オプションを使うことで出力を細かく制御できます。各オプションをステップバイステップで解説し、使用シーンと実際の効果を示します。
@@ -246,11 +240,3 @@ A: `SaveFormat.MHTML` と `exportCidUrlsForMhtmlResources` を使用して、す
 **最終更新日:** 2025-12-19  
 **テスト環境:** Aspose.Words for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

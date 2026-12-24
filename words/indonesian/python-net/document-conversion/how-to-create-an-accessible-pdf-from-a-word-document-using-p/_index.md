@@ -57,10 +57,6 @@ title: Cara membuat PDF yang dapat diakses dari dokumen Word menggunakan Python
 url: /id/python/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat PDF yang dapat diakses dari dokumen Word menggunakan Python
 
 Jika Anda perlu **create accessible PDF** file dari Microsoft Word, panduan ini menunjukkan langkah‑langkah tepatnya. Anda akan belajar cara **convert docx to pdf**, **save word as pdf**, dan **add accessibility to pdf** dengan satu panggilan pustaka.
@@ -211,8 +207,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap Aspose](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
 - [Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Buat PDF yang Dapat Diakses – Panduan Langkah‑per‑Langkah untuk Kepatuhan PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

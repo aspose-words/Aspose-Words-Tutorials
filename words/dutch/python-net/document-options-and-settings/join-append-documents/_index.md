@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerde technieken voor het samenvoegen en toevoegen van documenten
-
 
 ## Invoering
 
@@ -125,14 +118,3 @@ Jazeker, u kunt de samenvoegingslogica inkapselen in functies of klassen om het 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor Python?
 
 Voor meer gedetailleerde informatie, documentatie en voorbeelden, bezoek de [Aspose.Words voor Python API-referenties](https://reference.aspose.com/words/python-net/) pagina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

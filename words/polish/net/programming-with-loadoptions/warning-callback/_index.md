@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ostrzeżenie Callback w dokumencie Word
 
 ## Wstęp
@@ -112,14 +106,3 @@ Ostrzeżenia mogą dotyczyć problemów związanych z nieobsługiwanymi funkcjam
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words dla .NET?
 Możesz zapoznać się z [dokumentacja](https://reference.aspose.com/words/net/) aby uzyskać szczegółowe informacje i przykłady.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

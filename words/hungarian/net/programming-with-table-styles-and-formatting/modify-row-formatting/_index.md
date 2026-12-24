@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorformázás módosítása
 
 ## Bevezetés
@@ -121,14 +115,3 @@ Igen, beállíthat egy fix magasságot a segítségével. `HeightRule` tulajdons
 
 ### Lehetséges-e a dokumentum különböző részeire eltérő formázást alkalmazni?
 Abszolút! Az Aspose.Words for .NET széleskörű támogatást nyújt a dokumentumon belüli egyes szakaszok, bekezdések és elemek formázásához.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

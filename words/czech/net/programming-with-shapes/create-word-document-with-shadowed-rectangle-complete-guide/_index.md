@@ -23,10 +23,6 @@ title: Vytvořte dokument Word se stínovaným obdélníkem – kompletní prův
 url: /cs/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu s obdélníkem se stínem – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit Word dokument**, který vypadá o něco uhlazeněji než obyčejná stránka textu? Možná vytváříte šablonu zprávy nebo leták a jednoduchý obdélník s jemným stínem by stačil. V tomto tutoriálu vás provedeme přesně tím – jak vložit tvar obdélníku, zapnout stín a přizpůsobit jeho barvu, rozostření a posuny – vše pomocí C# a Aspose.Words.
@@ -163,8 +159,3 @@ Experimentujte s různými barvami, poloměry rozostření a posuny – třeba j
 - Soubor jsme uložili, připravený k distribuci.
 
 Nyní máte pevný základ pro přidání vizuálního šmrncu do jakéhokoli projektu automatizace Wordu. Máte další nápady? Zanechte komentář a pojďme konverzaci dál rozvíjet. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

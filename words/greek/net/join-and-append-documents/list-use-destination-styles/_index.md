@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λίστα Χρήση Στυλ Προορισμού
 
 ## Εισαγωγή
@@ -100,15 +94,3 @@ dstDoc.AppendDocument(srcDoc, ImportFormatMode.UseDestinationStyles, options);
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Words;
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ Aspose.Words](https://forum.aspose.com/c/words/8), όπου μπορείτε να κάνετε ερωτήσεις και να λάβετε βοήθεια από την κοινότητα και τους προγραμματιστές του Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

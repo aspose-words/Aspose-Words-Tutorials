@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχωρισμός εγγράφων σε πολλά αρχεία
 
 ## Εισαγωγή
@@ -93,14 +87,3 @@ for (int i = 0; i < doc.getSections().getCount(); i++) {
 
 ### Μπορώ να χρησιμοποιήσω αυτόν τον κώδικα σε μια διαδικτυακή εφαρμογή;
 Απολύτως! Απλώς βεβαιωθείτε ότι έχουν ρυθμιστεί τα απαραίτητα δικαιώματα για τις λειτουργίες εισόδου/εξόδου αρχείων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

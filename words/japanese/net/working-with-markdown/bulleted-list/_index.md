@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 箇条書きリスト
 
 ## 導入
@@ -105,14 +99,3 @@ builder.ListFormat.ListOutdent(); // メインリストレベルに戻る
 
 ### 複数列の箇条書きリストを作成するにはどうすればよいですか?
    表の書式設定を使用すると、各セルに個別の箇条書きリストが含まれる複数列のリストを作成できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

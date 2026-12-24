@@ -57,10 +57,6 @@ title: Cách tạo nút lệnh ActiveX trong Java
 url: /vi/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo nút lệnh ActiveX trong Java
 
 Nếu bạn cần **tạo nút lệnh ActiveX** trong một tài liệu Word bằng Java, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được mà **thêm nút lệnh một cách lập trình**, đặt vị trí bằng `setLeft` và `setTop`, và lưu kết quả dưới dạng tệp `.docx`.
@@ -229,8 +225,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Nhúng Đối Tượng OLE và Điều Khiển ActiveX trong Tài Liệu Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Tạo hình chữ nhật trong Word bằng Java – Hướng Dẫn Đầy Đủ](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

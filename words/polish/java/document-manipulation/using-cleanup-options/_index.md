@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z opcji czyszczenia w Aspose.Words dla Java
-
 
 ## Wprowadzenie do korzystania z opcji czyszczenia w Aspose.Words dla Java
 
@@ -183,14 +176,3 @@ Aby włączyć usuwanie akapitów ze znakami interpunkcyjnymi, możesz ustawić 
 ### Czy mogę dostosować opcje czyszczenia w Aspose.Words dla Java?
 
 Tak, możesz dostosować opcje czyszczenia do swoich konkretnych potrzeb. Możesz wybrać, które opcje czyszczenia zastosować i skonfigurować je zgodnie z wymaganiami czyszczenia dokumentu, zapewniając, że ostateczny dokument spełnia Twoje pożądane standardy.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

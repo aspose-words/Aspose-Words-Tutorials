@@ -38,10 +38,6 @@ title: Πώς να αποθηκεύσετε PDF από DOCX χρησιμοποι
 url: /el/python/document-conversion/how-to-save-pdf-from-docx-using-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε PDF από DOCX χρησιμοποιώντας Aspose.Words (Python)
 
 Αν χρειάζεστε **πώς να αποθηκεύσετε pdf** από ένα αρχείο DOCX, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Είτε δημιουργείτε μια υπηρεσία παραγωγής εγγράφων είτε αυτοματοποιείτε εξαγωγές αναφορών, θα μάθετε πώς να **αποθηκεύσετε docx ως pdf**, να ελέγξετε τη διαχείριση σχημάτων και να ολοκληρώσετε με ένα καθαρό αρχείο PDF.
@@ -211,17 +207,10 @@ python convert_docx_to_pdf.py
 
 Πειραματιστείτε με τη σημαία `export_floating_shapes_as_inline_tag`, δοκιμάστε μετατροπές σε batch, και
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

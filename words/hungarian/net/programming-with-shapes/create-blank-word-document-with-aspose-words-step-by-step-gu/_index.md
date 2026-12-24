@@ -25,10 +25,6 @@ title: Üres Word-dokumentum létrehozása az Aspose.Words segítségével – L
 url: /hu/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre üres Word dokumentumot** programozottan anélkül, hogy megnyitnád a Microsoft Word‑et? Nem vagy egyedül. Sok automatizálási projektben szükségünk van egy friss .docx fájlra, ráhelyezünk egy alakzatot, adunk neki egy szép árnyékot, majd **elmentjük a szót a formával** későbbi felhasználásra.  
@@ -214,8 +210,3 @@ Innen tovább kísérletezhetsz – próbálj ki más alakzat típusokat, játsz
 Van még kérdésed? Írj egy megjegyzést, és jó kódolást!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

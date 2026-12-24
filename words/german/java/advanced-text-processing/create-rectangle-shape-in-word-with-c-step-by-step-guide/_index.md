@@ -23,10 +23,6 @@ title: Rechteckform in Word mit C# erstellen – Schritt‑für‑Schritt‑Anle
 url: /de/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform in Word mit C# – Vollständiges Programmier‑Tutorial
 
 Haben Sie jemals eine **create rectangle shape** in einer Word‑Datei erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen an diese Hürde, wenn sie zum ersten Mal in die programmatische Dokumentenerstellung eintauchen. Die gute Nachricht ist, dass Sie mit wenigen Zeilen C# ein Rechteck einfügen, **add shadow to shape** und **apply shadow effect** können, ohne Word selbst zu öffnen. In diesem Leitfaden gehen wir den gesamten Prozess durch, von einem frischen **create blank document** bis zum Speichern des finalen **save word document** auf der Festplatte.
@@ -198,8 +194,3 @@ Wenn Sie *shadowed_rectangle.docx* in Microsoft Word öffnen, sehen Sie ein blau
 Wir haben gerade **create rectangle shape**, **add shadow to shape** und **apply shadow effect** in einer Word‑Datei mit C# durchgeführt. Durch das Befolgen der fünf knappen Schritte haben Sie nun ein wiederverwendbares Muster für jedes Dokument‑Automatisierungs‑Szenario und wissen, wie man **save word document** zuverlässig speichert. Passen Sie gerne Abmessungen, Farben oder sogar das Rechteck durch eine andere Geometrie an – Aspose.Words macht das alles unkompliziert.
 
 Wenn Ihnen dieses Tutorial geholfen hat, geben Sie ihm einen Stern auf GitHub oder teilen Sie Ihre eigenen Varianten in den Kommentaren. Viel Spaß beim Coden, und möge Ihre Dokumente immer so poliert aussehen wie dieses schattierte Rechteck!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

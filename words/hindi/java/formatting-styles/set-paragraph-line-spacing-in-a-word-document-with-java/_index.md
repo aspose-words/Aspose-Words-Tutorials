@@ -50,10 +50,6 @@ title: जावा के साथ वर्ड दस्तावेज़ �
 url: /hi/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Word दस्तावेज़ में पैराग्राफ लाइन स्पेसिंग सेट करें
 
 यदि आपको Word दस्तावेज़ में **पैराग्राफ लाइन स्पेसिंग सेट** करनी है, तो यह ट्यूटोरियल आपको Java और Aspose.Words के साथ यह करने का तरीका दिखाएगा। आप **फुटनोट सेपरेटर के लिए लाइन स्पेसिंग सेट** करना भी सीखेंगे—जो पेशेवर दस्तावेज़ों को फॉर्मेट करने में एक सामान्य आवश्यकता है।
@@ -216,8 +212,3 @@ public static void updateSpacing(Path inputPath, Path outputPath) throws Excepti
 - [Aspose.Words for Java में विकल्प सेट करने का तरीका – पूर्ण गाइड](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Aspose.Words for Java में LoadOptions सेट करना](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Word दस्तावेज़ में एशियाई पैराग्राफ स्पेसिंग और इंडेंट बदलें](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

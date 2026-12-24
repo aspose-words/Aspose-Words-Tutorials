@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání dokumentů ve formátu OOXML v Aspose.Words pro Javu
-
 
 ## Úvod do ukládání dokumentů ve formátu OOXML v Aspose.Words pro Javu
 
@@ -185,14 +178,3 @@ Ano, před uložením dokumentu ve formátu OOXML můžete nastavit vlastní vla
 ### Jaká je výchozí úroveň komprese při ukládání dokumentu ve formátu OOXML?
 
 Výchozí úroveň komprese při ukládání dokumentu ve formátu OOXML pomocí Aspose.Words pro Javu je `NORMAL`Úroveň komprese můžete změnit na `SUPER_FAST` nebo `MAXIMUM` podle potřeby.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatage des paragraphes et du texte dans les documents Word
-
 
 À l'ère du numérique, la mise en forme des documents joue un rôle crucial pour présenter l'information de manière structurée et visuellement attrayante. Aspose.Words pour Python offre une solution puissante pour travailler avec des documents Word par programmation, permettant aux développeurs d'automatiser le processus de mise en forme des paragraphes et du texte. Dans cet article, nous allons découvrir comment obtenir une mise en forme efficace grâce à l'API Aspose.Words pour Python. Alors, plongeons-nous dans le monde de la mise en forme des documents !
 
@@ -200,14 +193,3 @@ Absolument ! Aspose.Words offre une large gamme de fonctionnalités qui en font 
 
 ### Où puis-je accéder à la bibliothèque et à la documentation ?
 Accédez à la bibliothèque et à la documentation Aspose.Words pour Python à l'adresse [https://reference.aspose.com/words/python-net/](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

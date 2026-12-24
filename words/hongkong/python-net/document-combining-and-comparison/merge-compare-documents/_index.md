@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中合併和比較文檔
-
 
 ## Aspose.Words for Python簡介
 
@@ -116,14 +109,3 @@ pip install aspose-words
 ### 我可以在哪裡存取圖書館和資源？
 
 訪問圖書館並了解更多信息 [這裡](https://releases。aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

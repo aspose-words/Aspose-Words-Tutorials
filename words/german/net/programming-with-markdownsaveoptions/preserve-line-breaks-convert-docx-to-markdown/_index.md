@@ -23,10 +23,6 @@ title: 'Zeilenumbrüche beibehalten: DOCX in Markdown konvertieren'
 url: /de/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilenumbrüche erhalten: DOCX in Markdown konvertieren
 
 Haben Sie jemals versucht, **Zeilenumbrüche** beizubehalten, wenn Sie eine DOCX‑Datei in Markdown konvertieren? Das ist ein häufiges Problem – Ihr wunderschönes Word‑Dokument wird zu einem Textblock, und die bewusst eingefügten Leerzeilen verschwinden. Die gute Nachricht? Sie können jeden Zeilenumbruch, sogar leere Absätze, mit ein paar einfachen Einstellungen behalten.
@@ -222,8 +218,3 @@ Wenn Sie dies vor dem Speicherschritt ausführen, erhalten Sie die Sicherheit, d
 ## Häufige Fallstricke & Profi‑Tipps
 
 ### Fallstrick:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Word文档中隐藏图表轴
 
 ## 介绍
@@ -127,15 +121,3 @@ Aspose.Words for .NET 是一个强大的 API，用于在 .NET 应用程序内创
 
 ### 如何获得 Aspose.Words for .NET 的支持？
 您可以从 Aspose 社区获得支持 [这里](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

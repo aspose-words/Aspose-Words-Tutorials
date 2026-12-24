@@ -22,10 +22,6 @@ title: Uložení dokumentu jako PDF pomocí Aspose.Words – kompletní průvodc
 url: /cs/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu jako PDF pomocí Aspose.Words – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **uložit dokument jako PDF**, ale nebyli jste si jisti, jak zachovat všechny písma? Nejste v tom sami. V mnoha podnikových projektech Word soubory, které dostáváme, odkazují na písma, která nejsou nainstalována na serveru, a konverze je tiše nahrazuje.  
@@ -208,8 +204,3 @@ Právě jsme prošli workflow **uložení dokumentu jako PDF**, který nejen př
 Shrnutí v jedné větě: *Načtěte Word soubor, připojte kolekci varování, uložte jako PDF a poté projděte varování, abyste zaznamenali všechna nahrazení fontů.*  
 
 Pokud hledáte **převod Wordu do PDF** v jiných kontextech, zvažte prozkoumání pokročilých možností Aspose.Words, jako jsou `PdfSaveOptions` pro kompresi obrázků, soulad s PDF/A nebo digitální podpisy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

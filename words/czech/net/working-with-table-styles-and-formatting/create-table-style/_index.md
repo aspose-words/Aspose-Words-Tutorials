@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte stylizovanou tabulku v dokumentu Word pomocí Aspose.Words
 
 V tomto tutoriálu vás provedeme procesem vytvoření dokumentu Word s upravenou tabulkou pomocí Aspose.Words pro .NET. Naučíte se, jak inicializovat nový dokument, vkládat řádky a sloupce tabulky a používat vlastní styl tabulky se specifickým nastavením ohraničení a odsazení. Na konci budete schopni uložit plně naformátovaný dokument Word se stylizovanou tabulkou, která vyhovuje vašim potřebám.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci:
 Chcete-li začít s Aspose.Words pro .NET, postupujte takto:
 
@@ -43,12 +31,3 @@ Chcete-li začít s Aspose.Words pro .NET, postupujte takto:
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

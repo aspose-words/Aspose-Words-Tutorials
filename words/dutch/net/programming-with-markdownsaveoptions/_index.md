@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met Markdown-opties
-
 
 Tekstverwerking met MarkdownSaveOptions is een uitgebreide bron die u begeleidt bij het gebruik van tekstverwerking met MarkdownSaveOptions met behulp van de Aspose.Words-bibliotheek voor .NET. De tutorials bieden u stapsgewijze uitleg, volledige broncode en praktische voorbeelden voor het begrijpen en gebruiken van MarkdownSaveOptions om Word-documenten te exporteren naar Markdown-formaat. U leert hoe u exportopties kunt aanpassen, zoals het beheren van afbeeldingen, het uitlijnen van tabelinhoud, het converteren van stijlen en meer. Deze bron is essentieel voor ontwikkelaars die de Markdown-exportfunctionaliteit willen integreren in hun applicaties met Aspose.Words voor .NET.
 
@@ -27,9 +20,7 @@ Tekstverwerking met MarkdownSaveOptions is een uitgebreide bron die u begeleidt 
 ### [Map maken C# – Converteer Word naar Markdown & Extraheer afbeeldingen](./create-folder-c-convert-word-to-markdown-extract-images/)
 Leer hoe u een map maakt in C#, Word-documenten converteert naar Markdown en afbeeldingen extraheert met Aspose.Words voor .NET.
 
-
 Leer hoe u toegankelijke PDF's maakt en Word-documenten naar Markdown converteert met een volledige C#-handleiding.
-
 
 ### [Hoe Aspose te gebruiken: DOCX naar Markdown converteren met LaTeX‑vergelijkingen](./how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/)
 
@@ -56,7 +47,6 @@ Leer hoe u Word-documenten naar Markdown converteert en wiskundige vergelijkinge
 ### [Word naar Markdown converteren in C# – Volledige gids met afbeeldingsextractie](./convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 Leer hoe u Word-documenten naar Markdown converteert en afbeeldingen extraheert met een volledige C#‑handleiding.
 Leer hoe u docx-bestanden exporteert naar markdown met een volledige C#‑handleiding.
-
 
 ### [Docx opslaan als markdown – Gids voor afbeeldingsextractie in C#](./save-docx-as-markdown-extract-images-c-guide/)
 
@@ -105,8 +95,6 @@ Leer hoe u Word-documenten naar Markdown converteert en afbeeldingen extraheert 
 
 Leer hoe u Markdown vanuit Word opslaat met een volledige C#-handleiding.
 
-
-
 Leer hoe u DOCX-bestanden naar Markdown converteert met een duidelijke stap‑voor‑stap handleiding.
 Leer hoe u Word-documenten opslaat als Markdown met een volledige C#-handleiding en Aspose.Words.
 
@@ -118,7 +106,6 @@ Leer hoe u Word-documenten naar Markdown converteert en afbeeldingen embed als B
 Leer hoe u LaTeX exporteert door DOCX-bestanden om te zetten naar Markdown en TXT met Aspose.Words voor .NET.
 
 Leer hoe u afbeeldingen een nieuwe naam geeft tijdens het converteren van DOCX naar Markdown met Aspose.Words voor .NET.
-
 
 ### [Opslaan van Word-afbeeldingen – Converteer Word naar Markdown met Aspose](./save-word-images-convert-word-to-markdown-with-aspose/)
 
@@ -137,16 +124,13 @@ Leer hoe u Markdown-bestanden omzet naar Word met een stapsgewijze C#‑handleid
 
 Leer hoe u Markdown opslaat met een volledige C#‑gids.
 
-
 Leer hoe u een callback implementeert in C# om DOCX-bestanden naar Markdown te converteren met Aspose.Words.
-
 
 Leer hoe u een DOCX-bestand opslaat als TXT en vervolgens converteert naar Markdown met Aspose.Words voor .NET.
 
 ### [Hoe afbeeldingen in Markdown in te sluiten vanuit DOCX](./how-to-embed-images-in-markdown-from-docx/)
 
 Leer hoe u afbeeldingen uit een DOCX-document in Markdown kunt embedden met Aspose.Words voor .NET.
-
 
 Leer hoe u de resolutie configureert bij het omzetten van DOCX naar Markdown met Aspose.Words voor .NET.
 
@@ -158,26 +142,19 @@ Leer hoe u Word-documenten opslaat als Markdown met afbeeldingen, stap‑voor‑
 
 Leer hoe u regelafbrekingen behoudt bij het converteren van DOCX-bestanden naar Markdown met Aspose.Words voor .NET.
 
-
 Leer hoe u LaTeX-inhoud uit Word exporteert en DOCX-bestanden converteert naar Markdown en TXT met Aspose.Words voor .NET.
 
 ### [Bepaal bestandsextensie bij het converteren van DOCX naar Markdown – Complete gids](./determine-file-extension-while-converting-docx-to-markdown-c/)
 
 Leer hoe u de juiste bestandsextensie bepaalt bij het omzetten van DOCX naar Markdown met Aspose.Words voor .NET.
 
-
-
 Leer hoe u docx-bestanden naar markdown converteert met een duidelijke stap‑voor‑stap C#‑handleiding.
-
 
 ### [Aangepaste afbeeldingsmap – Converteer Word naar Markdown met Aspose.Words](./custom-image-folder-convert-word-to-markdown-with-aspose-wor/)
 
-
 Leer hoe u Word-documenten opslaat als Markdown, DOCX converteert en afbeeldingen extraheert met een volledige C#‑handleiding.
 
-
 Leer hoe u wiskundige vergelijkingen uit Word-documenten converteert naar Markdown met een volledige C#‑handleiding.
-
 
 Leer hoe u docx-bestanden naar markdown converteert met behoud van regeleinden in een volledige C#‑handleiding.
 
@@ -196,9 +173,7 @@ Leer hoe u een DOCX-bestand stap voor stap omzet naar Markdown met C# en Aspose.
 
 Leer hoe u een assets-map maakt en DOCX-bestanden converteert naar Markdown met Aspose.Words voor .NET.
 
-
 Leer hoe u docx-bestanden naar markdown converteert met een volledige C#-handleiding en Aspose.Words.
-
 
 Leer hoe u DOCX-bestanden opslaat als Markdown met Aspose.Words in een volledige C#‑gids.
 
@@ -230,16 +205,13 @@ Leer hoe u met C# Markdown genereert vanuit Word-documenten met een volledige st
 
 Leer hoe u een markdown‑bestand maakt vanuit Word en formules exporteert met Aspose.Words voor .NET.
 
-
 Leer hoe u lege alinea's uit Word-documenten verwijdert tijdens de conversie naar Markdown met Aspose.Words voor .NET.
 
 ### [DOCX naar Markdown converteren – Afbeeldingen extraheren uit DOCX met Aspose.Words](./convert-docx-to-markdown-extract-images-from-docx-with-aspos/)
 
 Leer hoe u afbeeldingen uit een DOCX haalt en het document naar Markdown converteert met Aspose.Words.
 
-
 Leer hoe u Word-documenten naar Markdown converteert en tegelijkertijd PDF/UA exporteert met een uitgebreide C#‑handleiding.
-
 
 Leer hoe u Word-documenten opslaat als Markdown en afbeeldingen in een aangepaste map plaatst met een volledige C#‑handleiding.
 ### [Document opslaan als Markdown met C# – Volledige gids](./save-document-as-markdown-with-c-full-guide/)
@@ -249,11 +221,3 @@ Leer hoe u documenten opslaat als Markdown met C# in een volledige stap‑voor�
 ### [Afbeeldingen uploaden naar de cloud bij het converteren van Word naar Markdown](./upload-images-to-cloud-when-converting-word-to-markdown/)
 
 Leer hoe u afbeeldingen uploadt naar een CDN tijdens de conversie van DOCX naar Markdown met een volledige C#‑handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

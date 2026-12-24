@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új Word-dokumentum létrehozása
 
 ## Bevezetés
@@ -112,15 +106,3 @@ Létrehozhat és kezelhet DOC, DOCX, PDF, HTML és sok más formátumot.
 ### Hol találok további dokumentációt és példákat?
 
 Nézd meg a [Aspose.Words .NET dokumentációhoz](https://reference.aspose.com/words/net/) további példákért és részletes útmutatókért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

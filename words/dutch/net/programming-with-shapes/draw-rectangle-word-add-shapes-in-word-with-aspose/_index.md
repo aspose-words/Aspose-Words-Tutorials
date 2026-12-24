@@ -36,10 +36,6 @@ title: rechthoek tekenen in Word – Voeg vormen toe in Word met Aspose
 url: /nl/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Complete Guide to Adding Shapes in Word
 
 Heb je je ooit afgevraagd hoe je **draw rectangle word** documenten kunt tekenen zonder elke keer de UI te openen? Je bent niet de enige. Veel ontwikkelaars moeten Word‑bestanden on‑the‑fly genereren, en de makkelijkste manier is om een bibliotheek het zware werk te laten doen. In deze tutorial laten we je precies zien **hoe je vormen toevoegt**—specifiek een rechthoek en een lijn—met Aspose.Words for .NET, en we blijven focussen op de uitdrukking *draw rectangle word* zodat je nooit de weg kwijtraakt.
@@ -204,16 +200,9 @@ Elk van deze onderwerpen bouwt logisch voort op de basis die we hier hebben gele
 
 Happy coding! Als je tegen eigenaardigheden aanloopt of een cool use‑case wilt delen, laat dan een reactie achter. Jouw feedback helpt ons allemaal de kunst van **draw rectangle word** en meer onder de knie te krijgen.
 
-
 ## What Should You Learn Next?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Обработка замены шрифтов в Aspose.Words – По�
 url: /ru/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка замены шрифтов в Aspose.Words – Полное руководство по программированию
 
 Задумывались ли вы когда‑нибудь, как **обрабатывать замену шрифтов**, когда документ Word ссылается на шрифт, который не установлен на сервере? Вы не одиноки. Во многих реальных приложениях — например, генераторах счетов или автоматических сервисах отчетов — отсутствие шрифтов приводит к тихим заменам, портящим макет.  
@@ -264,8 +260,3 @@ public class DocumentController : ControllerBase
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

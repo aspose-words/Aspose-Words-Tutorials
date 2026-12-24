@@ -50,10 +50,6 @@ title: 如何使用 C# 建立含柱狀圖與格式化標籤的 Word 文件
 url: /zh-hant/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 建立含柱狀圖與格式化標籤的 Word 文件
 
 如果您需要 **create Word document C#** 並包含圖表，本指南將完整說明如何操作。您將學習如何插入柱狀圖、定位資料標籤，以及顯示標籤的數值——全部使用 Aspose.Words for .NET。
@@ -202,8 +198,3 @@ label.Font.Color = System.Drawing.Color.DarkBlue;
 - [在 Word 中使用 Aspose.Words for .NET 插入柱狀圖](/words/english/net/working-with-charts/insert-column-chart/)
 - [在 Word 中使用 Aspose.Words for .NET 插入簡易柱狀圖](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [在 Word 文件中插入區域圖 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

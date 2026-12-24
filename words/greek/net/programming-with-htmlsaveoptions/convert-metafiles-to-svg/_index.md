@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή μετααρχείων σε SVG
 
 ## Εισαγωγή
@@ -119,15 +113,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.ConvertMetafilesToSvg.html", save
 
 ### Πού μπορώ να βρω την τεκμηρίωση για το Aspose.Words για .NET;
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση στο [Σελίδα τεκμηρίωσης Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

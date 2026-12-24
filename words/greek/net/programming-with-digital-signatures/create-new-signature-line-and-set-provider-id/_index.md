@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέας γραμμής υπογραφής και ορισμός αναγνωριστικού παρόχου
 
 ## Εισαγωγή
@@ -151,14 +145,3 @@ DigitalSignatureUtil.Sign(dataDir + "SignDocuments.SignatureLineProviderId.docx"
 
 ### Πόσο ασφαλείς είναι οι ψηφιακές υπογραφές;
 Οι ψηφιακές υπογραφές που δημιουργούνται με το Aspose.Words είναι εξαιρετικά ασφαλείς, εφόσον χρησιμοποιείτε ένα έγκυρο και αξιόπιστο πιστοποιητικό.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

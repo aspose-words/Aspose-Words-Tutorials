@@ -45,10 +45,6 @@ title: Betűtípus-helyettesítés kezelése az Aspose.Words-ben – Teljes prog
 url: /hu/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűkészlet-helyettesítés kezelése az Aspose.Words‑ben – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **kezelheted a betűkészlet-helyettesítést**, amikor egy Word‑dokumentum olyan betűtípust hivatkozik, amely nincs telepítve a szerveren? Nem vagy egyedül. Sok valós alkalmazásban – gondolj csak a számlagenerátorokra vagy az automatikus jelentéskészítő szolgáltatásokra – a hiányzó betűkészletek csendes visszalépéseket okoznak, amelyek tönkreteszik a megjelenést.  
@@ -265,8 +261,3 @@ Van egy bonyolult betűkészlet‑helyettesítési szituáció, amivel küzdesz?
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási megközelítéseket fedezhess fel.
 
 - [Hogyan észleljük a betűkészleteket az Aspose.Words‑ben – Figyelmeztetések és beállítások kezelése](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

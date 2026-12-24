@@ -73,10 +73,6 @@ title: Πώς να αποθηκεύσετε το Word ως PDF και να δη�
 url: /el/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το Word ως PDF και να δημιουργήσετε προσβάσιμο PDF σε Java
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε προσβάσιμο PDF** από ένα έγγραφο Word αλλά δεν ήσασταν σίγουροι ποιο API να επιλέξετε; Δεν είστε μόνοι—η προσβασιμότητα είναι απαραίτητη αυτές τις ημέρες, και ο σωστός κώδικας το κάνει παιχνιδάκι. Σε αυτό το tutorial θα περάσουμε από τη μετατροπή ενός DOCX σε προσβάσιμο PDF χρησιμοποιώντας Java, με έμφαση στη συμμόρφωση PDF/UA‑2.
@@ -279,10 +275,3 @@ A: Όταν ορίζεται `PdfCompliance.PDF_UA_2`, το Aspose.Words δημ�
 - [Αποθήκευση Docx ως Pdf με Aspose Words Πλήρης Οδηγός Java](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Εξαγωγή Docx σε Pdf Πλήρης Οδηγός Δημιουργίας Προσβάσιμου Pdf](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Μετατροπή Docx σε Pdf σε Java Οδηγός Βήμα προς Βήμα](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

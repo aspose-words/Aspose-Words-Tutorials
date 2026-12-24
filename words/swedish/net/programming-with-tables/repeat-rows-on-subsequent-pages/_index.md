@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upprepa rader på efterföljande sidor
 
 ## Introduktion
@@ -127,14 +121,3 @@ Ja, du kan ändra befintliga tabeller genom att komma åt dem via `Document` obj
 
 ### Vilka andra tabellformateringsalternativ finns tillgängliga i Aspose.Words för .NET?
 Aspose.Words för .NET erbjuder ett brett utbud av tabellformateringsalternativ, inklusive cellsammanslagning, kantlinjer och tabelljustering. Kolla in [dokumentation](https://reference.aspose.com/words/net/) för mer information.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

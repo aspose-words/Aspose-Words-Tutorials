@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar formas en documentos de Word con Aspose.Words
 Esta guía muestra cómo usar Aspose.Words para .NET para insertar y manipular formas, como cuadros de texto, en documentos de Word. Aprenderá a posicionar formas de forma absoluta o relativa, establecer ángulos de rotación y guardar el documento en formato DOCX transicional ISO 29500:2008. `OoxmlSaveOptions`Este ejemplo simplifica el trabajo con formas en documentos de Word, lo que permite a los desarrolladores crear contenido visualmente atractivo con facilidad.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 1. Descargar Aspose.Words para .NET:  
    Obtenga la última versión de Aspose.Words para .NET desde [página de descarga](https://releases.aspose.com/words/net/).  
@@ -46,12 +34,3 @@ Esta guía muestra cómo usar Aspose.Words para .NET para insertar y manipular f
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

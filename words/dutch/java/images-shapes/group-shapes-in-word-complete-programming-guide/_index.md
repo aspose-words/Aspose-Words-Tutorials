@@ -50,10 +50,6 @@ title: Vormen groeperen in Word – volledige programmeergids
 url: /nl/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Groepeer vormen in Word – volledige programmeergids
 
 Als je **vormen in Word wilt groeperen**, leidt deze tutorial je door het hele proces met Java en Aspose.Words. Je leert hoe je een **leeg Word‑document maakt**, een **rechthoekige vorm creëert**, **vormafmetingen instelt**, en uiteindelijk **meerdere vormen groepeert** zodat ze zich gedragen als één object.
@@ -225,14 +221,8 @@ Voel je vrij om te experimenteren, de afmetingen aan te passen of extra inhoud i
 
 ## Wat moet je hierna leren?
 
-
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

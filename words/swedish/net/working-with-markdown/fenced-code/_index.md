@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhägnad kod
 
 ## Introduktion
@@ -117,14 +111,3 @@ Du kan få support från Aspose-communityn och utvecklare [här](https://forum.a
 
 ### Vilka andra funktioner erbjuder Aspose.Words?
 Aspose.Words erbjuder ett brett utbud av funktioner, inklusive dokumentkonvertering, mallbaserad dokumentgenerering, rapportering och mycket mer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

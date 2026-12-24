@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumbeállítások és -beállítások
-
 
 ## Bevezetés a dokumentumbeállításokba és -beállításokba az Aspose.Words-ben - Oktatóanyagok
 
@@ -74,13 +67,3 @@ Ismerje meg, hogyan engedélyezheti a helyreállítási módot a sérült Word d
 
 ### [Hogyan állíthatók helyre a sérült docx fájlok Pythonban az Aspose.Words segítségével](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Tanulja meg, hogyan állíthatja helyre a sérült docx fájlokat Pythonban az Aspose.Words használatával. Ez az útmutató azt is bemutatja, hogyan állítható helyre egy sérült Word fájl, és hogyan tölthető be a Word dokumentum helyreállítási beállításokkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

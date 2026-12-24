@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mappage XML de démarrage de plage de balises de document structuré
 
 ## Introduction
@@ -128,14 +122,3 @@ Absolument ! Vous pouvez mapper des structures XML complexes à des SDT en util
 
 ### Comment puis-je supprimer une partie XML d’un document ?
 Vous pouvez supprimer une partie XML en appelant la `Remove` méthode sur le `CustomXmlParts` collection, en passant le `xmlPartId` de la partie XML que vous souhaitez supprimer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Simpan Word sebagai Markdown – Panduan Python Lengkap
 url: /id/python/document-conversion/save-word-as-markdown-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai Markdown – Panduan Python Lengkap
 
 Pernah perlu **save word as markdown** tetapi tidak yakin pustaka mana yang dapat menangani pekerjaan berat? Anda tidak sendirian; para pengembang terus bertanya, “bagaimana cara mengonversi docx ke markdown sambil mempertahankan persamaan?” Dalam tutorial ini kami akan membahas solusi praktis end‑to‑end menggunakan Aspose.Words untuk Python. Pada akhir tutorial Anda akan dapat **convert docx to markdown**, memilih mode ekspor yang tepat untuk persamaan, dan mengintegrasikan semuanya ke dalam alur kerja Python Anda.
@@ -281,8 +277,3 @@ Sekarang Anda dapat dengan percaya diri **convert docx to markdown**, memilih st
 
 - [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

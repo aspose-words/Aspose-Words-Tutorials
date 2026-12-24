@@ -41,10 +41,6 @@ title: Java'da DocumentConfig Oluşturun – Aspose.Words ile Eksik Yazı Tipler
 url: /tr/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da DocumentConfig Oluşturun – Aspose.Words ile Eksik Yazı Tiplerini İzleyin
 
 **Java'da DocumentConfig Oluşturun** ve bir Word belgesi yüklendiğinde yazı tipi değiştirme uyarılarını izleyin. DOCX dosyasını açtığınızda bazı karakterlerin garip göründüğünü hiç merak ettiniz mi? Muhtemelen orijinal yazı tipi makinede yoktur ve Aspose.Words sessizce onu değiştirir. Bu öğreticide **eksik yazı tiplerini izlemeyi** tam olarak nasıl yapacağınızı göstereceğiz, böylece bir kez daha istenmeyen bir glif sizi şaşırtmaz.
@@ -226,8 +222,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.Words for Java'da Yazı Tiplerini Kullanma](/words/english/java/using-document-elements/using-fonts/)
 - [Aspose.Words Java'da Tema Renklerini ve Yazı Tiplerini Özelleştirme: Kapsamlı Rehber](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Aspose.Words for Java ile PDF Belgeleri Oluşturma | Belge İşleme API'si](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

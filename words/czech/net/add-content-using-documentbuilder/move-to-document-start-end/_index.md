@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přesunout na začátek a konec dokumentu Word
 
 ## Zavedení
@@ -93,15 +87,3 @@ Ano, Aspose.Words pro .NET podporuje .NET Framework i .NET Core.
 
 ### Kde najdu další tutoriály o Aspose.Words pro .NET?  
 Můžete se podívat na [dokumentace](https://reference.aspose.com/words/net/) nebo navštivte jejich [fórum podpory](https://forum.aspose.com/c/words/8) pro další pomoc.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

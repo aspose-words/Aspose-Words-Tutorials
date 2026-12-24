@@ -63,10 +63,6 @@ title: Δημιουργήστε ένα κενό έγγραφο Word με κρυ�
 url: /el/java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενού εγγράφου Word με κρυφό σχήμα έλλειψης
 
 Αν χρειάζεστε **να δημιουργήσετε ένα κενό έγγραφο Word** που περιέχει ένα σχήμα που δεν θέλετε να εμφανίζεται στη διάταξη, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Χρησιμοποιώντας το Aspose.Words for .NET μπορείτε προγραμματιστικά να εισάγετε μια έλλειψη και στη συνέχεια να κρύψετε το σχήμα ώστε το έγγραφο να παραμένει οπτικά κενό ενώ διατηρεί τα δεδομένα του σχήματος.
@@ -236,8 +232,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

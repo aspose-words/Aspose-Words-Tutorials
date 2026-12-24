@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentversies vergelijken
 
 ## Invoering
@@ -27,7 +21,6 @@ Voordat we in de code duiken, controleren we of je alles hebt wat je nodig hebt:
 2. Aspose.Words voor Java: Download de [nieuwste versie hier](https://releases.aspose.com/words/java/).  
 3. Integrated Development Environment (IDE): Gebruik een Java IDE naar keuze, zoals IntelliJ IDEA of Eclipse.
 4. Aspose-licentie: U kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor alle functies, of ontdek het met de gratis proefversie.
-
 
 ## Pakketten importeren
 
@@ -56,7 +49,6 @@ Allereerst moet je je Java-project met Aspose.Words instellen. Volg deze stappen
 
 2. Open uw project in uw IDE en zorg ervoor dat de Aspose.Words-bibliotheek correct is toegevoegd aan het classpath.
 
-
 ## Stap 2: Laad de Word-documenten
 
 Om twee Word-documenten te vergelijken, moet u ze in uw toepassing laden met behulp van de `Document` klas.
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`Deze variabele bevat het pad naar de map met uw Word-documenten.
 - `DocumentA.doc` En `DocumentB.doc`: Vervang deze door de namen van uw eigen bestanden.
-
 
 ## Stap 3: Vergelijk de documenten
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`: Telt het aantal revisies (verschillen) tussen de documenten.
 - Afhankelijk van het aantal geeft de console aan of de documenten identiek zijn of niet.
 
-
 ## Stap 5: Het vergeleken document opslaan (optioneel)
 
 Als u het vergeleken document met de revisies wilt opslaan, kunt u dat eenvoudig doen.
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - De `save` De methode schrijft de wijzigingen naar een nieuw bestand, waarbij de revisies behouden blijven.
-
 
 ## Conclusie
 
@@ -129,14 +118,3 @@ Nee, maar je kunt het verkennen met een [gratis proefperiode](https://releases.a
 
 ### Wat gebeurt er met opmaakverschillen tijdens een vergelijking?  
 Afhankelijk van uw instellingen kan Aspose.Words opmaakwijzigingen detecteren en markeren als revisies.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: إنشاء مجلد الأصول لتحويل Word إلى Markdown
 url: /ar/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مجلد الأصول لتحويل Word إلى Markdown
 
 هل احتجت إلى **إنشاء مجلد الأصول** عندما **تحول Word إلى Markdown**؟ إذا كنت تستخرج الصور من ملف DOCX، فإن إعداد ذلك المجلد بشكل صحيح هو الخطوة الأولى لتحويل سلس.  
@@ -223,8 +219,3 @@ Assets folder: C:\Temp\Output\assets
 
 - [حفظ صور Word – تحويل Word إلى Markdown باستخدام Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [تحويل Word إلى Markdown في C# – دليل كامل مع استخراج الصور](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

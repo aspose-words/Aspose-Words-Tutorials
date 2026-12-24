@@ -48,10 +48,6 @@ title: How to create word document programmatically with Aspose.Words
 url: /java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create word document programmatically with Aspose.Words
 
 If you need to **create word document programmatically**, this tutorial shows you a complete, ready‑to‑run solution. You’ll see how to start from an empty Word file, insert a content control (also called a Structured Document Tag), and finally **save document as docx** using the Aspose.Words library.
@@ -242,17 +238,10 @@ Next steps you might explore:
 
 Feel free to experiment with different `SdtType` values, custom XML mappings, or conditional formatting—Aspose.Words makes every scenario possible. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: 使用 Aspose 将 Word 导出为 PDF – 完整分步指南
 url: /zh/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 将 Word 导出为 PDF – 完整分步指南
 
 是否曾经想过 **如何导出 PDF** 而不丢失布局或漂浮图片？你并不是唯一有此困扰的人。在许多项目中——比如自动化报表、发票生成或在线学习内容——从 .docx 获得可靠的 PDF 是日常的痛点。
@@ -194,15 +190,9 @@ foreach (string file in Directory.GetFiles(sourceFolder, "*.docx"))
 
 ![如何使用 Aspose.Words 导出 PDF – 形状的内联 Figure 标记](/images/how-to-export-pdf-aspose.png)
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
 - [使用 Aspose.Words 将 Word 保存为 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [导出 Word 文档的页眉页脚书签为 PDF 文档](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

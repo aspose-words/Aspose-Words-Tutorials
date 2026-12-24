@@ -25,10 +25,6 @@ title: Wie man docx wiederherstellt – Wiederherstellungsmodus aktivieren und W
 url: /de/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man docx wiederherstellt – Vollständiger Java‑Leitfaden
 
 docx-Dateien wiederherzustellen ist ein häufiges Hindernis, wenn Sie Office‑Workflows automatisieren. In diesem Leitfaden zeigen wir Ihnen genau **wie man den Wiederherstellungsmodus aktiviert**, jede Warnung der API erfasst und schließlich ein beschädigtes docx wieder zum Leben erweckt.
@@ -203,8 +199,3 @@ Mögliche nächste Schritte:
 Probieren Sie es mit einer absichtlich beschädigten `.docx`‑Datei aus und sehen Sie, wie die Warnungen erscheinen. Je mehr Sie experimentieren, desto besser verstehen Sie die Grenzen der automatischen Wiederherstellung und wann Sie zu manuellen Korrekturen zurückgreifen müssen.
 
 Viel Spaß beim Programmieren und möge Ihre Dokumente intakt bleiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

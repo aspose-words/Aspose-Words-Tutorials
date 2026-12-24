@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การพิมพ์เอกสาร
-
 
 หากคุณกำลังมองหาวิธีใช้ประโยชน์จากความสามารถของ Aspose.Words สำหรับ Java เพื่อพิมพ์เอกสารได้อย่างราบรื่น คุณมาถูกที่แล้ว ในคู่มือฉบับสมบูรณ์นี้ เราจะแนะนำคุณเกี่ยวกับบทช่วยสอนต่างๆ ที่จะช่วยให้คุณสร้าง จัดรูปแบบ และปรับแต่งโซลูชันการพิมพ์เอกสาร Java ของคุณได้ 
 
@@ -39,13 +32,3 @@
 ## บทช่วยสอนการพิมพ์เอกสาร
 ### [การพิมพ์เอกสารใน Aspose.Words สำหรับ Java](./printing-documents/)
 เรียนรู้วิธีพิมพ์เอกสารโดยใช้ Aspose.Words สำหรับ Java คำแนะนำทีละขั้นตอนสำหรับการพิมพ์ที่ราบรื่นในแอปพลิเคชัน Java ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einbetten von OLE-Objekten und ActiveX-Steuerelementen in Word-Dokumente
 
-
 Im heutigen digitalen Zeitalter ist die Erstellung ansprechender und interaktiver Dokumente entscheidend für eine effektive Kommunikation. Aspose.Words für Python bietet leistungsstarke Tools, mit denen Sie OLE-Objekte (Object Linking and Embedding) und ActiveX-Steuerelemente direkt in Ihre Word-Dokumente einbetten können. Diese Funktion eröffnet Ihnen vielfältige Möglichkeiten und ermöglicht Ihnen die Erstellung von Dokumenten mit integrierten Tabellen, Diagrammen, Multimedia-Elementen und mehr. In diesem Tutorial führen wir Sie durch den Prozess der Einbettung von OLE-Objekten und ActiveX-Steuerelementen mit Aspose.Words für Python.
-
 
 ## Erste Schritte mit Aspose.Words für Python
 
@@ -78,14 +70,3 @@ Wenn das ActiveX-Steuerelement nicht funktioniert, liegt dies möglicherweise an
 ## Abschluss
 
 Die Einbindung von OLE-Objekten und ActiveX-Steuerelementen mit Aspose.Words für Python eröffnet Ihnen vielfältige Möglichkeiten zur Erstellung dynamischer und interaktiver Word-Dokumente. Egal, ob Sie Tabellen, Multimedia-Inhalte oder interaktive Formulare einbetten möchten – mit dieser Funktion können Sie Ihre Ideen effektiv kommunizieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

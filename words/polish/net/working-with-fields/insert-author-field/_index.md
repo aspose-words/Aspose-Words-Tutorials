@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw pole autora
 
 ## Wstęp
@@ -151,14 +145,3 @@ Tak, Aspose.Words obsługuje różne typy pól, w tym datę, godzinę, numer str
 ### Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?
 
 Pomoc znajdziesz na forum Aspose.Words [Tutaj](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

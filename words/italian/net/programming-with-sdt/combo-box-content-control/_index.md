@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controllo del contenuto della casella combinata
 
 ## Introduzione
@@ -122,14 +116,3 @@ Oltre alle caselle combinate, è possibile creare controlli di immissione di tes
 
 ### Dove posso trovare una documentazione più dettagliata su Aspose.Words per .NET?
 Per la documentazione dettagliata, visitare il [Documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

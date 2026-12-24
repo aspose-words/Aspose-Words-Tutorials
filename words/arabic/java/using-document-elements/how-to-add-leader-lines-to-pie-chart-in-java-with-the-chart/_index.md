@@ -37,10 +37,6 @@ title: كيفية إضافة خطوط الربط إلى مخطط دائري في
 url: /ar/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة خطوط القائد إلى مخطط دائري في Java باستخدام Chart API
 
 إذا كنت بحاجة إلى **إضافة خطوط القائد إلى مخطط دائري** في Java، فإن هذا الدليل يشرح لك العملية بالكامل. سترى كيفية إدراج مخطط دائري، تفجير شريحة للتأكيد، تغيير لونها، وأخيرًا تمكين خطوط القائد التي تُظهر تسمية الجزء المفجر.
@@ -211,8 +207,3 @@ public class AddLeaderLinesDemo {
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [إضافة قيم التاريخ والوقت إلى محور المخطط](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

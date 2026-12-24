@@ -50,10 +50,6 @@ title: 如何在匯出形狀時使用 Aspose.Words 將 docx 另存為 PDF
 url: /zh-hant/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在匯出形狀時使用 Aspose.Words 將 docx 另存為 pdf
 
 如果您需要 **save docx as pdf** 並且保持每個浮動形狀精確位於原位，本指南將向您展示完整流程。完成本教學後，您將能夠將 Word 文件轉換為 PDF 檔案、正確匯出形狀，並了解每個設定的原因。
@@ -197,8 +193,3 @@ if __name__ == "__main__":
 - [How to save docx as pdf with Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Save docx as pdf & detect missing fonts using Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

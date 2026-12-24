@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mit Lesezeichen versehenen Text im Word-Dokument kopieren
 
 ## Einführung
@@ -130,14 +124,3 @@ Es gibt keine konkrete Begrenzung, aber die Leistung kann bei extrem großen Dok
 
 ### Kann ich Text zwischen verschiedenen Word-Dokumentformaten kopieren?
 Ja, Aspose.Words unterstützt verschiedene Word-Formate und die Methode funktioniert über diese Formate hinweg.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

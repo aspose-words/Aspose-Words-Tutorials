@@ -10,12 +10,6 @@ url: /cs/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak **vložit tvar obrázku** s Aspose.Words for Java
 
 V tomto komplexním tutoriálu se dozvíte, jak **vložit tvar obrázku** do dokumentů Word pomocí Aspose.Words for Java. Ať už vytváříte zprávy, marketingové materiály nebo interaktivní formuláře, tvary vám umožní přidat popisky, tlačítka, textová pole, vodoznaky a dokonce i SmartArt. Provedeme vás každým krokem, vysvětlíme, proč použít konkrétní tvar, a poskytneme připravené ukázky kódu.
@@ -208,11 +202,3 @@ A: Ano, Aspose.Words for Java podporuje SmartArt tvary, což vám umožní praco
 **Poslední aktualizace:** 2025-12-14  
 **Testováno s:** Aspose.Words for Java 24.12 (nejnovější)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: تصدير المعادلات إلى LaTeX من Word باستخدام Asp
 url: /ar/python/document-conversion/export-equations-to-latex-from-word-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير المعادلات إلى LaTeX من Word باستخدام Aspose.Words للـ Python
 
 إذا كنت بحاجة إلى **تصدير المعادلات إلى LaTeX** من ملف Microsoft Word، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Words للـ Python. سواءً كنت تُعد ورقة بحثية، أو تبني مولد مواقع ثابتة، أو تُؤتمت خطوط أنابيب التوثيق، يمكنك *تحويل معادلات Word إلى LaTeX* ببضع أسطر من الشيفرة.
@@ -191,8 +187,3 @@ for doc_file in source_dir.glob("*.docx"):
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [تحويل docx إلى markdown – تصدير معادلات رياضية إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

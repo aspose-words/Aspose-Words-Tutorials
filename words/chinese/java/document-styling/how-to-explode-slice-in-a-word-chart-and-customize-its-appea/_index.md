@@ -31,10 +31,6 @@ title: 如何在 Word 图表中将切片分离并自定义其外观
 url: /zh/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 图表中炸开切片并自定义外观
 
 如果您需要在 Word 图表中 **how to explode slice**，本指南将为您提供完整步骤。无论是准备销售演示还是财务报告，炸开饼图切片或调整环形图孔径都能让最重要的数据脱颖而出。在接下来的章节中，您还将学习如何 **modify chart in Word**、**explode pie chart slice**、**change doughnut chart size**，以及使用 Aspose.Words for Java **customize pie chart word** 文档。
@@ -210,7 +206,6 @@ public class ChartExploder {
 
 欢迎尝试不同的炸开值或环形孔径百分比，以符合您的设计规范。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
@@ -218,8 +213,3 @@ public class ChartExploder {
 - [使用 Aspose.Words for Java 创建柱形图](/words/english/java/document-conversion-and-export/using-charts/)
 - [在 Word 文档中隐藏图表坐标轴](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [在 Word 文档中插入气泡图](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

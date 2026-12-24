@@ -47,10 +47,6 @@ title: สร้างรูปสี่เหลี่ยมในเอกส�
 url: /th/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปสี่เหลี่ยมในเอกสาร Word ด้วย Java – คู่มือเต็มขั้นตอน
 
 เคยต้องการ **create rectangle shape** ในเอกสาร Word ด้วย Java แต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อสร้างรายงานหรือใบแจ้งหนี้โดยอัตโนมัติ ในบทเรียนนี้เราจะอธิบายขั้นตอนการ **create rectangle shape**, การเพิ่มเงาที่ดูเรียบหรู, และการปรับระยะห่างของเงาให้ผลลัพธ์ดูเป็นมืออาชีพ
@@ -256,8 +252,3 @@ Aspose.Words รองรับเงาเพียงหนึ่งเงา�
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมพร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [สร้าง PDF จาก Word พร้อมการสร้างบาร์โค้ด – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

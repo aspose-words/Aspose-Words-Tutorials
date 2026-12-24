@@ -37,10 +37,6 @@ title: Jak odłączyć fragment wykresu kołowego w Javie – samouczek wykresó
 url: /pl/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić kawałek wykresu kołowego w Javie – samouczek wykresów Aspose.Words
 
 Jeśli potrzebujesz wiedzieć **how to explode pie slice** w dokumencie Word przy użyciu Javy, ten samouczek Cię poprowadzi. Pokażemy również **how to add leader lines to pie** charts, **java create word chart** objects oraz **customize pie chart slices** dla uzyskania dopracowanego rezultatu. Po zakończeniu tego przewodnika będziesz mieć kompletny, uruchamialny przykład, który możesz wstawić do dowolnego projektu Java.
@@ -244,8 +240,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć wykres kolumnowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Jak załadować dokumenty Word przy użyciu Aspose.Words Java: Kompletny przewodnik](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Jak utworzyć pola formularza i dodać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

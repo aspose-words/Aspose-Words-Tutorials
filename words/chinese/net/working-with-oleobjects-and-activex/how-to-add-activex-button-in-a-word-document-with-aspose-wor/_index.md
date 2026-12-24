@@ -57,10 +57,6 @@ title: 如何使用 Aspose.Words 在 Word 文档中添加 ActiveX 按钮
 url: /zh/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文档中使用 Aspose.Words 添加 ActiveX 按钮
 
 如果您需要在生成的 Word 文件中 **how to add ActiveX** 控件，本指南将向您展示具体步骤。您将学习如何以编程方式 **insert ActiveX button**，从 **create empty Word document** 开始，直至保存的文件可在 Microsoft Word 中打开。
@@ -217,8 +213,3 @@ cmdBtn.Top = 200;    // points from the top margin
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # セクション付きワードプロセッシング
 
 セクションを使ったWords Processingは、Word文書のセクションを使ったWords Processingを習得したい開発者にとって貴重なリソースです。これらのチュートリアルでは、Aspose.Wordsのセクション関連機能を理解し、効果的に活用するためのステップバイステップの手順、サンプルコード、そして詳細な解説を提供しています。
@@ -36,14 +30,3 @@
 | [セクションコンテンツを削除](./delete-section-content/) Aspose.Words for .NET を使用して Word 文書内のセクションコンテンツを削除する方法を学びます。このステップバイステップガイドは、効率的なドキュメント管理を実現します。 |
 | [すべてのセクションでWordのページ設定を変更する](./modify-page-setup-in-all-sections/) このチュートリアルでは、Aspose.Words for .NET を使用して、Word 文書のすべてのセクションで Word のページ設定を変更する方法を学習します。 |
 | [セクションのインデックスによるアクセス](./sections-access-by-index/) Aspose.Words for .NET を使用して Word 文書内のセクションにアクセスし、操作する方法を学びます。このステップバイステップガイドは、効率的なドキュメント管理を実現します。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

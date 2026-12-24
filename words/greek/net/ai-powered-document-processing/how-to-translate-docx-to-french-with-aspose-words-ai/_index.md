@@ -58,10 +58,6 @@ title: Πώς να μεταφράσετε ένα docx στα γαλλικά με
 url: /el/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μεταφράσετε docx στα Γαλλικά με το Aspose.Words AI
 
 Αν χρειάζεστε **να μεταφράσετε docx στα Γαλλικά**, αυτό το tutorial σας παρουσιάζει μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να μεταφράσετε ένα έγγραφο Word, να μετατρέψετε τα Αγγλικά στα Γαλλικά και να μεταφράσετε ολόκληρο το έγγραφο με λίγες μόνο γραμμές κώδικα C#.
@@ -208,8 +204,3 @@ Document successfully translated to French.
 - [How to translate DOCX to French and automate document translation](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [Create a blank Word document and translate it to French](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [How to translate docx to French with AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

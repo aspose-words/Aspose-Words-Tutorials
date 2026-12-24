@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx를 MHTML로 변환하고 이메일 보내기
 
 ## 소개
@@ -107,15 +101,3 @@ client.Send(message);
 
 ### 더 많은 문서는 어디에서 찾을 수 있나요?
 Aspose.Words에 대한 자세한 문서를 찾을 수 있습니다. [여기](https://reference.aspose.com/words/net/) 그리고 Aspose.Email을 위해 [여기](https://reference.aspose.com/email/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

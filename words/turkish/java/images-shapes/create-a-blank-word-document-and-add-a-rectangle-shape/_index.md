@@ -32,10 +32,6 @@ title: Boş bir Word belgesi oluşturun ve bir dikdörtgen şekli ekleyin
 url: /tr/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş bir Word belgesi oluşturun ve bir dikdörtgen şekli ekleyin
 
 Eğer **boş bir Word belgesi oluşturmanız** gerekiyorsa, bu rehber Aspose.Words for .NET ile bunu nasıl yapacağınızı gösterir. Ayrıca **şekil eklemeyi**—özellikle bir dikdörtgeni—ve **şekli gizlemeyi** öğrenerek düzeni etkilememesini sağlayacaksınız.
@@ -196,8 +192,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Word Belgesi Oluştur – Dikdörtgen Şekli ve Gölge Ekleme](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
 - [Gizli Elips Şekilli Boş Word Belgesi Oluşturma – Tam C# Kılavuzu](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja między jednostkami miary
 
 ## Wstęp
@@ -108,14 +102,3 @@ Tak, możesz dostosować marginesy i inne ustawienia dla różnych sekcji, korzy
 
 ### Jakie inne funkcje oferuje Aspose.Words?
 Aspose.Words obsługuje szeroki zakres funkcji, w tym konwersję dokumentów, scalanie korespondencji i rozbudowane opcje formatowania. Sprawdź [dokumentacja](https://reference.aspose.com/words/net/) po więcej szczegółów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

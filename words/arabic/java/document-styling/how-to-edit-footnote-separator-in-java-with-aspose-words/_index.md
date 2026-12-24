@@ -50,10 +50,6 @@ title: كيفية تعديل فاصل الحاشية السفلية في جاف�
 url: /ar/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل فاصل الحاشية السفلية في Java باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **تعديل فاصل الحاشية السفلية** في مستند Word، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك في Java. سواء كنت تريد **تغيير فاصل الحاشية السفلية** إلى شرطة، نجمة، أو أي **كلمة فاصل مخصصة**، فإن الخطوات أدناه تغطي كل ما تحتاجه.
@@ -261,8 +257,3 @@ public class EditFootnoteSeparator {
 - [إدراج فاصل نمط المستند في Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [الحصول على فاصل نمط الفقرة في مستند Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [كيفية تحميل مستندات Word باستخدام Aspose.Words Java: دليل شامل](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

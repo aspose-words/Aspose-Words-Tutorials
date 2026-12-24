@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggabungkan dan Menambahkan Dokumen
-
 
 ## Perkenalan
 
@@ -104,14 +97,3 @@ Meskipun Aspose.Words menyediakan kemampuan manipulasi dokumen yang kuat, pentin
 ### Apakah saya perlu membayar lisensi untuk menggunakan Aspose.Words untuk Java?
 
 Ya, Aspose.Words untuk Java memerlukan lisensi yang valid untuk penggunaan komersial. Anda dapat memperoleh lisensi dari situs web Aspose [Dokumentasi Aspose.Words untuk Java](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

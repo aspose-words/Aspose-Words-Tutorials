@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατεύθυνση κειμένου εγγράφου
 
 ## Εισαγωγή
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithTxtLoadOptions.DocumentTextDirection.docx");
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Words για .NET;
 
 Για περισσότερες λεπτομέρειες, δείτε το [Aspose.Words για τεκμηρίωση .NET](https://reference.aspose.com/words/net/)Μπορείτε επίσης να εξερευνήσετε πρόσθετους πόρους όπως [Σύνδεσμος λήψης](https://releases.aspose.com/words/net/), [Αγορά](https://purchase.aspose.com/buy), [Δωρεάν δοκιμή](https://releases.aspose.com/), [Προσωρινή άδεια](https://purchase.aspose.com/temporary-license/), και [Υποστήριξη](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

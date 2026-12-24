@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omfattande guide - Skapa Word-dokument med Python
 
 ## Introduktion
@@ -172,14 +166,3 @@ Ja, Aspose.Words för Python stöder koppling av dokument. Den här funktionen l
 ### 8. Är Aspose.Words för Python lämpligt för att generera komplexa dokument med flera avsnitt och rubriker?
 
 Ja, Aspose.Words för Python är utformat för att hantera komplexa dokument med flera avsnitt, sidhuvuden, sidfötter och sidinställningar. Du kan programmatiskt skapa och ändra dokumentets struktur efter behov.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

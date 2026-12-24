@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Weiterleitungslink im Word-Dokument unterbrechen
-
 
 ## Einführung
 
@@ -137,14 +130,3 @@ Das Unterbrechen von Links kann sich möglicherweise auf das Layout auswirken, i
 ### Wo finde ich weitere Ressourcen zur Arbeit mit Aspose.Words?
 
 Weitere Informationen und Ressourcen finden Sie auf der [Aspose.Words-Dokumentation](https://reference.aspose.com/words/net/) Und [Support-Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 每級使用空格字元進行列表縮排
 
 ## 介紹
@@ -113,14 +107,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseSpaceCharacterPerLevelForListIn
 
 ### 還有哪些文檔格式支援清單縮排設定？
 除了文字檔案之外，使用 Aspose.Words 時，清單縮排設定還可以套用於其他格式，例如 DOCX、PDF 和 HTML。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

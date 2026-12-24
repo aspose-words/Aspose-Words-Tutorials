@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn trường biểu mẫu hộp kiểm vào tài liệu Word
 
 ## Giới thiệu
@@ -119,15 +113,3 @@ Chắc chắn rồi! Aspose.Words cho .NET cung cấp nhiều tham số khác nh
 ### Tôi có thể tìm thêm hướng dẫn về Aspose.Words cho .NET ở đâu?
 
 Bạn có thể tìm thấy hướng dẫn và tài liệu toàn diện trên [Trang tài liệu Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

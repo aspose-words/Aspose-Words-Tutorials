@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Интерполяция изображений в PDF-документе
 
 ## Введение
@@ -109,14 +103,3 @@ Aspose.Words в первую очередь поддерживает интер�
 ### Где я могу получить помощь, если у меня возникнут проблемы?
 
 Для получения помощи посетите [Форум поддержки Aspose](https://forum.aspose.com/c/words/8) где вы можете получить помощь от сообщества и экспертов Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

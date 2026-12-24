@@ -26,10 +26,6 @@ title: Hogyan mentsük a DOCX-et szövegként – Teljes útmutató a DOCX TXT-r
 url: /hu/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menteni a DOCX-et – Teljes útmutató a DOCX TXT-re konvertálásához és a matematikai képletek exportálásához
 
 Gondolkodtál már azon, **hogyan menteni a docx-et** tiszta, kereshető szövegfájlként anélkül, hogy elveszítenéd a beágyazott egyenleteket? Lehet, hogy a tartalmat egy keresőindexbe, egy gépi‑tanulási folyamatba szeretnéd betáplálni, vagy egyszerűen csak gyors módra van szükséged a Word-dokumentum egyszerű szövegének kinyeréséhez. Tapasztalatom szerint a legegyszerűbb megoldás egy dedikált könyvtár használata, amely képes kezelni az Office Math objektumokat, és lehetőséget ad azok LaTeX‑ként történő exportálására.  
@@ -227,8 +223,3 @@ Ha még mindig érdekelnek a kapcsolódó témák, próbáld ki a **convert word
 3. Nézd meg az Aspose.Words `SaveFormat` felsorolását, ha valaha **convert docx to txt**-et kell más kódolásokban (UTF‑8, UTF‑16) végezni.
 
 Van kérdésed vagy egy nehéz DOCX fájl, amit nem tudsz feltörni? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

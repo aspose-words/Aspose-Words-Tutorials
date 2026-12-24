@@ -39,10 +39,6 @@ title: Cómo establecer la propiedad oculta de la forma en Aspose.Words para C#
 url: /es/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer la propiedad oculta de una forma en Aspose.Words para C#
 
 Si necesitas **establecer la propiedad oculta de una forma** en un documento Word, este tutorial te muestra los pasos exactos usando Aspose.Words para .NET. Ya sea que estés construyendo un motor de plantillas, generando informes o incrustando un logotipo que debe permanecer invisible, aprenderás a insertar una imagen y ocultar la forma para que nunca aparezca en la UI ni en la salida de impresión.
@@ -202,8 +198,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

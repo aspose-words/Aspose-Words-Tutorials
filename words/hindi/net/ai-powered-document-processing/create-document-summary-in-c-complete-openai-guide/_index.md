@@ -60,10 +60,6 @@ title: C# में दस्तावेज़ सारांश बनाए�
 url: /hi/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में दस्तावेज़ सारांश बनाएं – पूर्ण OpenAI गाइड
 
 क्या आपने कभी सोचा है कि बड़े Word फ़ाइल से **दस्तावेज़ सारांश बनाना** कैसे किया जाए बिना पूरी रात के हैकाथॉन के? आप अकेले नहीं हैं। चाहे आपको क्लाइंट के लिए त्वरित ब्रीफ़िंग चाहिए या रिपोर्टिंग पाइपलाइन के लिए स्वचालित डाइजेस्ट चाहिए, `.docx` को एक संक्षिप्त टेक्स्ट स्निपेट में बदलना एक आम समस्या है।
@@ -304,8 +300,3 @@ class Program
 - [डॉक्यूमेंट को TXT के रूप में सहेजें – DOCX को प्लेन टेक्स्ट में बदलने के लिए पूर्ण C# गाइड](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [डॉक्यूमेंट को Txt के रूप में सहेजें – C# में Word Math को LaTeX में एक्सपोर्ट करें](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [नया Word डॉक्यूमेंट बनाएं](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

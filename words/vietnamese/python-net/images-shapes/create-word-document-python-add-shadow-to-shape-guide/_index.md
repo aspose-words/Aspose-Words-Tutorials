@@ -45,10 +45,6 @@ title: Tạo tài liệu Word bằng Python – Hướng dẫn thêm bóng cho h
 url: /vi/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu Word bằng Python – Hướng dẫn Thêm Bóng cho Hình dạng
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo tài liệu Word bằng Python** mà không chỉ chèn một hình dạng mà còn cho nó một bóng mờ tinh tế? Bạn không phải là người duy nhất. Trong nhiều báo cáo, hoá đơn hoặc tờ rơi marketing, một bóng mờ nhẹ nhàng có thể khiến một hình chữ nhật như đang nổi lên khỏi trang, tạo độ sâu mà không cần đồ họa bổ sung.
@@ -209,8 +205,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

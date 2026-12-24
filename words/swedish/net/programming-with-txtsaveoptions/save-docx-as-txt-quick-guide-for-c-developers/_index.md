@@ -22,10 +22,6 @@ title: Spara docx som txt – Snabbguide för C#‑utvecklare
 url: /sv/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara docx som txt – Komplett C#-handledning
 
 Har du någonsin behövt **save docx as txt** men varit osäker på hur du behåller dina ekvationer intakta? Du är inte ensam. I många automatiseringspipelines måste vi **convert Word to txt** samtidigt som vi bevarar matematikmarkupen, och det vanliga kopiera‑klistra‑in‑tricket räcker helt enkelt inte.  
@@ -167,8 +163,3 @@ Vad blir nästa?
 Känn dig fri att experimentera med `TxtSaveOptions`‑inställningarna för att finjustera kodning, radbrytningar eller till och med anpassade avgränsare. Och om du stöter på ett problem är Aspose‑community‑forumet en bra plats att be om hjälp.
 
 Lycka till med kodandet, och må dina textexporter vara rena och dina ekvationer vackert renderade!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

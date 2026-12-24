@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में XML डेटा का उपयोग करना
-
 
 ## जावा के लिए Aspose.Words में XML डेटा का उपयोग करने का परिचय
 
@@ -84,14 +77,3 @@ doc.save("Your Directory Path" + "MustacheSyntaxUsingDataSet.docx");
 ### मस्टैच सिंटैक्स क्या है, और मुझे इसका उपयोग कब करना चाहिए?
 
 मस्टैश सिंटैक्स आपको मेल मर्ज फ़ील्ड को अधिक लचीले तरीके से फ़ॉर्मेट करने की अनुमति देता है। `doc.getMailMerge().setUseNonMergeFields(true)` मूंछ वाक्यविन्यास को सक्षम करने के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

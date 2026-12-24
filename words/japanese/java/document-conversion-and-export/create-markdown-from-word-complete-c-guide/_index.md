@@ -66,10 +66,6 @@ title: Word から markdown を作成 – 完全 C# ガイド
 url: /ja/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から markdown を作成 – 完全な C# ガイド
 
 Word から **markdown を作成** したいと思ったことはありますか、でもどこから始めればいいか分からなかったことはありませんか？このチュートリアルでは、DOCX ファイルを Markdown に変換する正確な手順を順を追って説明し、数式や通常失われがちな細かな書式設定も保持します。
@@ -270,10 +266,3 @@ A: はい、異なる `SaveOptions`（例: `HtmlSaveOptions`）をインスタ�
 - [Aspose Words 完全ガイドで Docx を Markdown に変換](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Docx を Markdown に変換し、数式を LaTeX にエクスポート](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word から Markdown をエクスポートするステップバイステップ Java ガイド](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

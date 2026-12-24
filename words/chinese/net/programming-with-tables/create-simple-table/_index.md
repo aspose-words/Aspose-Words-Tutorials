@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建简单表
 
 ## 介绍
@@ -139,14 +133,3 @@ Aspose.Words for .NET 是一个强大的文档操作库，允许开发人员以�
 
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更详细文档？
 详细文档可以查阅 [这里](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

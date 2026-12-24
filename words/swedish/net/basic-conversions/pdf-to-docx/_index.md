@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PDF till Word-format (Docx)
 
 ## Introduktion
@@ -100,14 +94,3 @@ Ja, Aspose.Words för .NET är plattformsoberoende och kan användas på Windows
 
 ### Var kan jag hitta mer dokumentation om Aspose.Words för .NET?
 Du kan hitta omfattande dokumentation [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java ile Word Stillerini Optimize Etme: Kullanılmayan ve Yinelenen Stilleri Kaldırma
 
 ## giriiş
@@ -176,13 +169,3 @@ Bu öğreticiyi takip ederek, Word belgelerinden kullanılmayan ve yinelenen sti
 - **Ücretsiz Deneme**: [Ücretsiz Lisans Alın](https://releases.aspose.com/words/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

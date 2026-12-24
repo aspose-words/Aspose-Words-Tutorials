@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Joindre et ajouter des documents dans Aspose.Words pour Java
-
 
 ## Introduction à la jonction et à l'ajout de documents dans Aspose.Words pour Java
 
@@ -149,14 +142,3 @@ Ensemble `importFormatOptions.setIgnoreTextBoxes(false)` pour inclure des zones 
 ### Que faire si je souhaite lier/dissocier les en-têtes et les pieds de page entre les documents ?
 
 Vous pouvez lier les en-têtes et les pieds de page avec `linkToPrevious(true)` ou les dissocier avec `linkToPrevious(false)` selon les besoins.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání prahu expozice pro binarizaci TIFF
 
 ## Zavedení
@@ -107,15 +101,3 @@ Aspose.Words pro .NET je komerční knihovna, ale můžete si pořídit bezplatn
 
 ### Kde najdu další dokumentaci?
 Komplexní dokumentaci k Aspose.Words pro .NET naleznete na [Webové stránky Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

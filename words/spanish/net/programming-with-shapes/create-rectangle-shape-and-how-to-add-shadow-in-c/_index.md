@@ -23,10 +23,6 @@ title: Crear forma de rectángulo y cómo agregar sombra en C#
 url: /es/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear forma de rectángulo y cómo añadir sombra en C#
 
 ¿Alguna vez necesitaste **crear una forma de rectángulo** en un documento de Word pero no sabías cómo darle una sombra sutil? No estás solo. En muchos escenarios de informes o branding, un simple rectángulo con una sombra suave y semitransparente puede darle al diseño un aspecto pulido sin mucho esfuerzo.
@@ -161,8 +157,3 @@ Todo esto se logró con solo unas cuantas líneas, demostrando que los ajustes v
 Siéntete libre de ajustar el radio de desenfoque, el color o la transparencia hasta que la sombra se vea perfecta para tu lenguaje de diseño. La API es indulgente, y los cambios son visibles al instante cuando vuelves a ejecutar la aplicación de consola.
 
 ¡Feliz codificación, y que tus documentos siempre tengan ese toque extra de profundidad!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

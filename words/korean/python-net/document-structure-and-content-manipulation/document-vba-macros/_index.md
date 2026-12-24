@@ -7,17 +7,9 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 VBA 매크로를 사용하여 고급 자동화 잠금 해제
 
-
 급속한 기술 발전이 이루어지는 현대 사회에서 자동화는 다양한 분야의 효율성을 높이는 초석이 되었습니다. Word 문서 처리 및 조작과 관련하여 Aspose.Words for Python과 VBA 매크로의 통합은 고급 자동화를 구현하는 강력한 솔루션을 제공합니다. 이 가이드에서는 Aspose.Words Python API와 VBA 매크로를 심층적으로 살펴보고, 이들을 완벽하게 결합하여 놀라운 문서 자동화를 구현하는 방법을 살펴봅니다. 단계별 지침과 예시 소스 코드를 통해 이러한 도구의 잠재력을 활용하는 방법을 자세히 살펴보겠습니다.
-
 
 ## 소개
 
@@ -135,14 +127,3 @@ VBA 매크로는 자동화를 향상시킬 수 있지만, 신중하게 사용하
 
 ### Aspose.Words Python에 대한 더 많은 리소스와 예제는 어디에서 찾을 수 있나요?
 리소스, 튜토리얼 및 예제의 포괄적인 컬렉션을 탐색할 수 있습니다. [Aspose.Words Python API 참조](https://reference.aspose.com/words/python-net/) 페이지.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

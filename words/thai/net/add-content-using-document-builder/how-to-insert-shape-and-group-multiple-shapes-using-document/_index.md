@@ -54,10 +54,6 @@ title: วิธีแทรกรูปทรงและจัดกลุ่�
 url: /th/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกรูปทรงและจัดกลุ่มหลายรูปทรงโดยใช้ DocumentBuilder ใน C#
 
 หากคุณต้องการทราบ **วิธีแทรกรูปทรง** ลงในเอกสาร Word ด้วย Aspose.Words คำแนะนำนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เรียนรู้วิธี **จัดกลุ่มหลายรูปทรง** เพื่อให้ทำงานเป็นอ็อบเจ็กต์เดียวกัน และวิธี **แทรกรูปสี่เหลี่ยม** ควบคู่กับกราฟิกอื่น ๆ
@@ -216,8 +212,3 @@ doc.Save("GroupedShapesDemo.docx");
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [How to group shapes in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

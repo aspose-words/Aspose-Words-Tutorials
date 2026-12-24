@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档拆分和格式化
-
 
 ## 使用 Aspose.Words 教程进行文档拆分和格式化的介绍
 
@@ -50,13 +43,3 @@
 学习如何使用 Aspose.Words for Python 高效地比较文档版本。包含源代码的分步指南，用于版本控制。增强协作并避免错误。
 ### [掌握文档格式化技术以实现视觉冲击](./document-formatting-techniques/)
 学习如何使用 Aspose.Words for Python 掌握文档格式化。使用字体样式、表格、图像等创建美观的文档。循序渐进的指南，包含代码示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

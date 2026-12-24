@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将许可应用于 Aspose.Words for Java
-
 
 在本教程中，我们将引导您完成 Aspose.Words for Java 许可证的申请流程。许可证对于充分发挥 Aspose.Words 的潜力并确保您的应用程序能够不受限制地使用它至关重要。我们将为您提供必要的源代码，并指导您如何有效地设置许可证。
 
@@ -111,7 +104,6 @@ try {
 
 在本教程中，我们介绍了向 Aspose.Words for Java 申请许可的基本步骤。许可对于充分发挥这个强大库的潜力至关重要。现在，您可以在 Java 应用程序中无缝地创建、编辑和操作 Word 文档。
 
-
 ## 常见问题解答
 
 ### 如何获得 Aspose.Words for Java 的临时许可证？
@@ -130,15 +122,3 @@ Aspose.Words for Java 定期更新以确保与最新的 Java 版本兼容。
 是的，您可以在 Aspose.Words for Java 文档中找到示例项目和代码示例。
 
 现在您已经全面了解了如何将许可应用于 Aspose.Words for Java，您可以开始利用其强大的功能在 Java 应用程序中进行文档处理。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

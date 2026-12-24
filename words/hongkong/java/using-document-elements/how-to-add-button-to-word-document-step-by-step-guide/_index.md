@@ -45,10 +45,6 @@ title: 如何在 Word 文件中加入按鈕 – 逐步指南
 url: /zh-hant/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文件中添加按鈕 – 完整 Aspose.Words 教程
 
 你是否曾經想過 **如何在 Word 文件中添加按鈕** 而不必開啟介面手動點擊？你並非唯一有此需求的人。許多開發人員需要以程式方式嵌入互動控制項——例如在模板中放置一個「Submit」按鈕，之後由最終使用者填寫。好消息是？使用 Aspose.Words for Java，只需幾行程式碼即可完成。
@@ -250,8 +246,3 @@ public class AddButtonExample {
 - [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [使用 Aspose.Words 在 Word 文件中插入行內圖片](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [使用 Aspose.Words for .NET 在 Word 文件中建立群組圖形](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

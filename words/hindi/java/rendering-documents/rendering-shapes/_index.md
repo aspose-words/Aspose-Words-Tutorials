@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में आकृतियाँ प्रस्तुत करना
-
 
 दस्तावेज़ प्रसंस्करण और हेरफेर की दुनिया में, Aspose.Words for Java एक शक्तिशाली उपकरण के रूप में सामने आता है। यह डेवलपर्स को दस्तावेज़ों को आसानी से बनाने, संशोधित करने और परिवर्तित करने की शक्ति देता है। इसकी प्रमुख विशेषताओं में से एक है आकृतियों को प्रस्तुत करने की क्षमता, जो जटिल दस्तावेज़ों से निपटने के दौरान बेहद उपयोगी हो सकती है। इस ट्यूटोरियल में, हम आपको Aspose.Words for Java में आकृतियों को प्रस्तुत करने की प्रक्रिया के बारे में चरण दर चरण बताएँगे।
 
@@ -108,15 +101,3 @@ render.save(outPath + "RenderShape.RenderShapeAsEmf.emf", imageOptions);
 किसी भी प्रश्न या सहायता के लिए, यहां जाएं [Aspose.Words जावा मंच के लिए](https://forum.aspose.com/).
 
 अब जब आपने Aspose.Words for Java के साथ आकृतियों को रेंडर करने में महारत हासिल कर ली है, तो आप अपने दस्तावेज़ प्रसंस्करण प्रोजेक्ट में इस बहुमुखी API की पूरी क्षमता का उपयोग करने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

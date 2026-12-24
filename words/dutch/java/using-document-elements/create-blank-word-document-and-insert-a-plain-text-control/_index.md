@@ -59,10 +59,6 @@ title: Maak een leeg Word‑document en voeg een platte‑tekstbesturingselement
 url: /nl/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word‑document en voeg een platte‑tekst‑besturingselement in
 
 Als je **een leeg Word‑document** programmatisch moet **maken**, laat deze gids je zien hoe je dat doet met C#. Je leert hoe je een **platte‑tekst‑besturingselement** **invoegt**, **placeholder‑tekst** **instelt**, een **placeholder‑naam** **toevoegt**, en uiteindelijk **het document opslaat als docx**. De stappen zijn volledig zelfstandig, zodat je de code kunt kopiëren naar elk .NET‑project en direct kunt uitvoeren.
@@ -239,8 +235,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

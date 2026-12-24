@@ -57,10 +57,6 @@ title: Java'da ActiveX komut düğmesi nasıl oluşturulur
 url: /tr/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da ActiveX komut düğmesi oluşturma
 
 Java kullanarak bir Word belgesinde **ActiveX komut düğmesi oluşturma** ihtiyacınız varsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. `setLeft` ve `setTop` ile konumlandırılan, **komut düğmesini programlı olarak ekleyen** tam ve çalıştırılabilir bir örnek görecek ve sonucu bir `.docx` dosyası olarak kaydedeceksiniz.
@@ -231,8 +227,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Word Belgelerinde OLE Nesneleri ve ActiveX Kontrolleri Gömme](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Aspose.Words for Java'da DocumentBuilder ile form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Java ile Word'de dikdörtgen şekil oluşturma – Tam Kılavuz](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

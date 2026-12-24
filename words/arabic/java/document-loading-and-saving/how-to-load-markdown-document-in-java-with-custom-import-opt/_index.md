@@ -51,10 +51,6 @@ title: كيفية تحميل مستند ماركداون في جافا مع خي
 url: /ar/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل مستند markdown في Java مع خيارات استيراد مخصصة
 
 إذا كنت بحاجة إلى **تحميل مستند markdown** مع الحفاظ على تنسيق محدد، يوضح لك هذا الدليل حلاً مختصرًا وجاهزًا للإنتاج. من خلال تكوين كائن `LoadOptions` يمكنك التحكم في كيفية استيراد تنسيق التسطير والميزات الأخرى من ملف المصدر.
@@ -205,8 +201,3 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 - [تحميل تسطير markdown في Java – دليل برمجة كامل](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [كيفية تحميل Markdown في Java – دليل كامل](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [كيفية قراءة وتحميل ملف Markdown في Java باستخدام Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

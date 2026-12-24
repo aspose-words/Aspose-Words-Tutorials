@@ -45,10 +45,6 @@ title: إنشاء PDF قابل للوصول من DOCX – دليل برمجة ك
 url: /ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول من DOCX – دليل برمجة كامل
 
 هل احتجت يوماً إلى **إنشاء PDF يمكن الوصول إليه** من ملف Word لكنك لم تكن متأكدًا من الإعدادات التي يجب تعديلها؟ لست وحدك — يواجه العديد من المطورين صعوبة عندما تصبح إمكانية الوصول مطلبًا. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك تحويل DOCX إلى مستند PDF/UA‑2 متوافق بالكامل، وستتعلم أيضًا كيفية **حفظ Word كـ PDF** و **جعل PDF قابلًا للوصول** دون عناء الطرف الثالث.
@@ -273,8 +269,3 @@ Accessible PDF saved to: C:\MyFiles\Accessible.pdf
 - [إنشاء PDF قابل للوصول – دليل خطوة بخطوة لتوافق PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [إنشاء PDF قابل للوصول من Word – دليل كامل](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [حفظ Word كـ PDF باستخدام Aspose.Words – دليل C# كامل](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

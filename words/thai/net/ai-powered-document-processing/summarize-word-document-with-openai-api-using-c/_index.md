@@ -50,10 +50,6 @@ title: สรุปเอกสาร Word ด้วย OpenAI API โดยใ�
 url: /th/net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สรุปเอกสาร Word ด้วย OpenAI API โดยใช้ C#
 
 หากคุณต้องการ **สรุปเอกสาร Word** อย่างเป็นโปรแกรม คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด ด้วยการโหลดไฟล์ Word ด้วย C# และเรียกใช้บริการ OpenAI คุณสามารถสร้างสรุปสั้น ๆ ได้ภายในไม่กี่วินาที โซลูชันนี้ทำงานร่วมกับ OpenAI API อย่างเป็นทางการและ GroupDocs Viewer SDK ที่เป็นที่นิยม ทำให้คุณได้ผลลัพธ์ที่เชื่อถือได้โดยไม่ต้องสร้างโมเดลภาษาเอง
@@ -260,8 +256,3 @@ class Program
 
 - [วิธีสรุปเอกสาร Word ด้วยผู้ให้บริการ AI ใน C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
 - [สรุปเอกสาร Word ใน C# – คู่มือขั้นตอนโดยใช้ AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabella divisa
 
 ## Introduzione
@@ -128,14 +122,3 @@ Sì, Aspose.Words per .NET supporta anche le operazioni sulle tabelle annidate.
 
 ### Posso automatizzare questo processo per più documenti?
 Assolutamente! Puoi creare uno script o un'applicazione per automatizzare il processo di suddivisione delle tabelle per più documenti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

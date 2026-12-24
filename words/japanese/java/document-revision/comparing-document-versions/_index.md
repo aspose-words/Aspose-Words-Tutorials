@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントのバージョンの比較
 
 ## 導入
@@ -27,7 +21,6 @@ Word文書をプログラムで操作する場合、2つの文書のバージョ
 2. Aspose.Words for Java: ダウンロード [最新版はこちら](https://releases。aspose.com/words/java/).  
 3. 統合開発環境 (IDE): IntelliJ IDEA や Eclipse など、任意の Java IDE を使用します。
 4. Asposeライセンス: [一時ライセンス](https://purchase.aspose.com/temporary-license/) 完全な機能をご利用いただくか、無料トライアルでお試しください。
-
 
 ## パッケージのインポート
 
@@ -56,7 +49,6 @@ import java.util.Date;
 
 2. IDE でプロジェクトを開き、Aspose.Words ライブラリがクラスパスに正しく追加されていることを確認します。
 
-
 ## ステップ2: Word文書を読み込む
 
 2つのWord文書を比較するには、 `Document` クラス。
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`この変数は、Word 文書が格納されているフォルダーへのパスを保持します。
 - `DocumentA.doc` そして `DocumentB.doc`これらを実際のファイル名に置き換えます。
-
 
 ## ステップ3：文書を比較する
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`: ドキュメント間のリビジョン (差異) の数をカウントします。
 - カウントに応じて、コンソールはドキュメントが同一であるかどうかを出力します。
 
-
 ## ステップ5: 比較したドキュメントを保存する（オプション）
 
 比較した文書を修正版とともに保存したい場合は、簡単に保存できます。
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - その `save` このメソッドは、変更を新しいファイルに書き込み、リビジョンを保持します。
-
 
 ## 結論
 
@@ -129,14 +118,3 @@ Aspose.Words for Javaを使えば、Word文書をプログラムで簡単に比�
 
 ### 比較中に書式の違いはどうなりますか?  
 Aspose.Words は、設定に応じて書式設定の変更を検出し、変更履歴としてマークすることができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

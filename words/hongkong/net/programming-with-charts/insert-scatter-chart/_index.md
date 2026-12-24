@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中插入散佈圖
 
 ## 介紹
@@ -94,14 +88,3 @@ Aspose.Words 支援各種版本的 Microsoft Word，確保跨平台相容性。
 
 ### 我可以在哪裡獲得有關 Aspose.Words 的進一步幫助或支援？
 如需進一步協助，請訪問 [Aspose.Words 支援論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

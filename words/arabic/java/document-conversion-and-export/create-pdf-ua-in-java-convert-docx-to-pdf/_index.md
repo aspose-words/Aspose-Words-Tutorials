@@ -62,10 +62,6 @@ title: تحويل docx إلى pdf في Java وإنشاء PDF/UA
 url: /ar/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل docx إلى pdf في Java وإنشاء PDF/UA
 
 إذا كنت بحاجة إلى **convert docx to pdf** وتضمن أن الملف الناتج يلتزم بمعايير الوصول PDF/UA 1.0، فقد وجدت المكان المناسب. في هذا الدرس سنستعرض مثالًا كاملًا وجاهزًا للتنفيذ بلغة Java يقوم **بإنشاء PDF يمكن الوصول إليه**، **يحفظ مستند Word كملف PDF**، ويظهر كيفية **export docx to pdf** ببضع أسطر من الشيفرة فقط. ستتعلم أيضًا لماذا كل إعداد مهم للمستخدمين الذين يعتمدون على تقنيات المساعدة.
@@ -262,8 +258,3 @@ public class PdfUaDemo {
 - [إنشاء PDF قابل للوصول خطوة بخطوة دليل لتحويل Word إلى](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
 - [تصدير Docx إلى Pdf دليل كامل لإنشاء PDF قابل للوصول](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [إنشاء PDF قابل للوصول من Word باستخدام Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

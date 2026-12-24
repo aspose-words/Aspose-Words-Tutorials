@@ -25,10 +25,6 @@ title: 如何设置 FontSettings – 处理缺失字体
 url: /zh/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何设置 FontSettings – 处理缺失字体
 
 有没有想过在使用 Aspose.Words 时 **如何设置 FontSettings**，却突然遇到文档引用了你未安装的字体？这是一种常见的麻烦，尤其是在服务器仅配备最少字体集时处理客户端提供的文件时。好消息是？你可以捕获这些缺口，并 **处理缺失字体**，而不会导致应用崩溃或生成丑陋的 PDF。
@@ -202,8 +198,3 @@ Document processed and saved successfully.
 ## 接下来你应该学习什么？
 
 - [如何检测 Aspose.Words 中的字体 – 处理警告与设置](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

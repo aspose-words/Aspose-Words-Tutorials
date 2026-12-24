@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paramètres de police avec options de chargement
 
 ## Introduction
@@ -101,14 +95,3 @@ Oui, Aspose.Words pour .NET prend en charge une large gamme de formats de docume
 
 ### Puis-je appliquer ces paramètres de police à plusieurs documents à la fois ?
 Absolument ! Vous pouvez parcourir plusieurs documents et appliquer les mêmes paramètres de police à chacun.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

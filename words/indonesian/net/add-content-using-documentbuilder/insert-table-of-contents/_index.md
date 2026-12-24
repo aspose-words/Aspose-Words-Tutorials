@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Daftar Isi Dalam Dokumen Word
 
 ## Perkenalan
@@ -136,14 +130,3 @@ Ya, Aspose.Words memastikan kompatibilitas dengan berbagai versi format Microsof
 
 ### Di mana saya dapat menemukan bantuan dan dukungan lebih lanjut untuk Aspose.Words?
 Untuk bantuan lebih lanjut, kunjungi [Forum Aspose.Words](https://forum.aspose.com/c/words/8) atau lihat di [dokumentasi resmi](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

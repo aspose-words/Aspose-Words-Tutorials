@@ -5,12 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki dotyczące korespondencji seryjnej i raportowania dla Aspose.Words Java
 
 Poznaj kompleksowe przewodniki krok po kroku dotyczące operacji korespondencji seryjnej i raportowania przy użyciu Aspose.Words for Java. Te samouczki zawierają kompletne przykłady kodu i szczegółowe wyjaśnienia.
@@ -52,13 +46,3 @@ Dowiedz się, jak stworzyć szablon korespondencji seryjnej i przekształcić do
 - [Forum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

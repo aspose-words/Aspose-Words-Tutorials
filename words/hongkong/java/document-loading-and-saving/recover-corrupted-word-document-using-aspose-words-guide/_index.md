@@ -19,10 +19,6 @@ title: 使用 Aspose.Words 修復受損的 Word 文件 – 指南
 url: /zh-hant/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 恢復損毀的 Word 文件 – 完整 Java 教程
 
 是否曾經需要**恢復損毀的 Word 文件**，並且想知道是否有可靠的方法在不遺失全部內容的情況下開啟受損的 .docx？您並不孤單。在許多實務專案中，使用者可能上傳在傳輸過程中被破壞的檔案，或是自動化流程產生了部分寫入的文件。好消息是？Aspose.Words 為您提供內建的復原模式，能夠**開啟受損的 docx 檔案**並盡可能保留內容。
@@ -186,8 +182,3 @@ Recovered document saved to YOUR_DIRECTORY/recovered-output.docx
 - 擴充邏輯以批次處理目錄中的多個損毀檔案。
 
 嘗試不同的 `RecoveryMode` 設定，記錄詳細診斷資訊，您會發現即使是最混亂的 Word 檔案也常能被救回。祝開發愉快，願您的文件永遠不受損毀！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

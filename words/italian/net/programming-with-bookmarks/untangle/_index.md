@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Districare nel documento Word
 
 ## Introduzione
@@ -118,14 +112,3 @@ Puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/words/
 ### Ho bisogno di una licenza per utilizzare Aspose.Words per .NET?
 
 Sì, Aspose.Words per .NET richiede una licenza per la piena funzionalità. È possibile acquistare una licenza. [Qui](https://purchase.aspose.com/buy) o richiedi un [licenza temporanea](https://purchase.aspose.com/temporary-license) a fini di valutazione.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

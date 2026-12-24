@@ -53,23 +53,11 @@ og_description: Aspose.Words for .NET을 사용하여 Word 문서에서 사용�
 og_image_alt: Aspose.Words for .NET을 사용하여 Word 문서에서 차트 제목을 업데이트하고 범례를 전환하는 코드를 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word에서 차트 제목을 업데이트하고 범례 표시 여부를 전환하기
 이 튜토리얼은 Aspose.Words for .NET을 사용하여 Word 문서 내부의 차트를 프로그래밍 방식으로 수정하는 방법을 보여줍니다. 열 차트를 삽입하고, 차트 제목을 사용자가 제공한 텍스트로 교체하며, 사용자 선호도에 따라 범례의 표시 여부와 오버레이를 제어하는 방법을 배웁니다. 이러한 단계들을 통해 수동 편집 없이 차트 표시를 동적으로 맞춤 설정할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -109,12 +97,3 @@ A: 예—`InsertChart`는 차트를 포함해야 하는 `Shape`를 반환하지�
 
 **Q: 범례를 오른쪽이 아닌 다른 위치에 배치할 수 있나요?**  
 A: 물론 가능합니다; `LegendPosition` 열거형의 원하는 값을(`LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left` 등) `chartLegend.Position`에 할당하면 필요에 따라 범례 위치를 변경할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

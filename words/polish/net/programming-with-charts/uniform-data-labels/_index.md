@@ -74,23 +74,11 @@ og_description: Szybko nadaj wszystkim etykietom wykresu ten sam rozmiar czcionk
 og_image_alt: Poradnik przedstawiający dokument Word z wykresem słupkowym, w którym wszystkie etykiety danych mają ten sam rozmiar czcionki i kolor, utworzony przy użyciu Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw jednolite etykiety danych w wykresie słupkowym przy użyciu Aspose.Words
 Ten samouczek pokazuje, jak wygenerować dokument Word, wstawić wykres słupkowy i dodać własne serie danych przy użyciu Aspose.Words for .NET. Następnie demonstruje, jak zdefiniować domyślny rozmiar czcionki i kolor etykiet danych, aby każda seria w wykresie wyświetlała identyczne etykiety. Stosując jeden styl, zapewniasz spójny wygląd wizualny całego wykresu.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -130,12 +118,3 @@ A: Etykiety danych zostaną ukryte, więc zastosowane ustawienia czcionki będą
 
 **Q: Czy muszę ponownie przejść pętlą po seriach, jeśli później w kodzie dodam kolejną serię?**  
 A: Tak — każda `ChartSeries` ma własny obiekt `DataLabels`, więc każda seria dodana po początkowej pętli musi również mieć ustawione `HasDataLabels`, `ShowValue` oraz właściwości czcionki, co można zrobić ponownie iterując pętlą lub wydzielając stylizację do metody pomocniczej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

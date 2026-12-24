@@ -66,10 +66,6 @@ title: Aspose.Words ile DOCX'i Markdown olarak kaydedin – Tam Adım Adım Kıl
 url: /tr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i Markdown Olarak Kaydet – Tam Aspose.Words Öğreticisi
 
 Matematiği kaybetmeden **DOCX'i markdown olarak kaydetmenin** nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, zengin metin ile denklemleri birleştiren belgeleri dağıtmak zorunda kaldığında bir duvara çarpar ve geleneksel kopyala‑yapıştır yöntemleri işe yaramaz.  
@@ -256,8 +252,3 @@ Belirli bir denklem türü veya farklı bir çıktı formatı hakkında sorular�
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Word Görsellerini Kaydet – Word'ü Aspose ile Markdown'a Dönüştürme](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

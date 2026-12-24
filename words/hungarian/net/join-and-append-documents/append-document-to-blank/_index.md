@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum hozzáfűzése üres helyhez
 
 ## Bevezetés
@@ -143,14 +137,3 @@ Igen, az Aspose.Words különféle dokumentumformátumokat támogat, és külön
 ### Hogyan oldhatom meg a problémát, ha a csatolt dokumentum nem megfelelően néz ki?
 
 Hozzáfűzés előtt ellenőrizze, hogy a céldokumentum teljesen üres-e. A megmaradt tartalom formázási problémákat okozhat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

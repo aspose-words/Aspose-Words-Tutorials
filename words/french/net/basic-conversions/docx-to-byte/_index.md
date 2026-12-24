@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Docx en octets
 
 ## Introduction
@@ -82,15 +76,3 @@ Rejoignez le forum communautaire [ici](https://forum.aspose.com/c/words/8) pour 
 
 ### Puis-je essayer Aspose.Words pour .NET gratuitement avant de l'acheter ?
 Oui, vous pouvez télécharger un essai gratuit [ici](https://releases.aspose.com/) pour évaluer ses fonctionnalités et ses capacités.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Jak obnovit poškozené soubory docx pomocí Aspose.Words pro Python
 url: /cs/python/document-operations/how-to-recover-corrupted-docx-files-with-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit poškozené soubory docx pomocí Aspose.Words pro Python
 
 Pokud potřebujete **obnovit poškozené soubory docx**, Aspose.Words pro Python to dělá jednoduchým způsobem. Tento tutoriál ukazuje, jak **povolit režim obnovy**, načíst poškozený dokument a **zkontrolovat počet stránek**, aby bylo potvrzeno, že operace **obnovení Word dokumentu** byla úspěšná.
@@ -205,17 +201,10 @@ Každé z těchto rozšíření používá stejný objekt `Document`, který jst
 
 *Naučili jste se, jak obnovit poškozený soubor DOCX, povolit režim obnovy a ověřit úspěch kontrolou počtu stránek. Použijte tyto vzory k tomu, aby vaše služby pro zpracování dokumentů byly odolné a uživatelsky přívětivé.*
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [How to recover docx – Enable Recovery Mode & Read Warnings](/words/english/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

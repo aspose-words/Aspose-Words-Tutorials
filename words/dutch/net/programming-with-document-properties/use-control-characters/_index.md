@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik controlekarakters
 
 ## Invoering
@@ -125,15 +119,3 @@ Basiskennis van C# is nuttig, maar de bibliotheek is zo ontworpen dat deze gebru
 
 ### Waar kan ik meer informatie vinden of ondersteuning krijgen?
 Bekijk de [Aspose.Words-documentatie](https://reference.aspose.com/words/net/) of bezoek de [ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

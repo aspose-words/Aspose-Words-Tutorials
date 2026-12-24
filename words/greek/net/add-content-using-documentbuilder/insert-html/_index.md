@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή HTML σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -116,14 +110,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertHtml.docx");
 
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο και παραδείγματα;  
 Ο [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) και [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8) είναι εξαιρετικά σημεία για να ξεκινήσετε για πιο λεπτομερείς οδηγούς και υποστήριξη από την κοινότητα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

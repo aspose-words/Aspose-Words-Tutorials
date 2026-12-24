@@ -61,10 +61,6 @@ title: Criar Documento Word em Branco e Adicionar Sombra à Forma – Guia Compl
 url: /pt/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento Word em Branco e Adicionar Sombra a Forma – Guia Completo em Python
 
 Já precisou **criar um documento Word em branco** do zero e depois fazer uma forma aparecer com uma sombra sutil? Você não está sozinho. Seja construindo um mecanismo de templates ou apenas prototipando um relatório, dominar como adicionar sombra a uma forma pode dar aos seus arquivos Word aquele acabamento profissional.
@@ -261,14 +257,8 @@ Cada um desses itens se baseia nos conceitos centrais abordados aqui, então sin
 
 **Resumindo:** Agora você sabe como **criar um documento Word em branco**, **adicionar sombra à forma**, entende os detalhes de **como adicionar sombra** (desfoque, deslocamento) e aplica **cor da sombra** com confiança para um visual polido. Experimente no seu próximo projeto de relatórios — chega de retângulos sem graça.
 
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

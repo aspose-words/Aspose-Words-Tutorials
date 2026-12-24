@@ -70,10 +70,6 @@ title: Aspose.Words Java के साथ दस्तावेज़ को PDF
 url: /hi/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java के साथ दस्तावेज़ को PDF के रूप में सहेजें – पूर्ण पहुँच मार्गदर्शिका
 
 क्या आपने कभी सोचा है कि **दस्तावेज़ को PDF के रूप में सहेजें** जबकि स्क्रीन रीडर के लिए इसे सुलभ बनाए रखें? आप अकेले नहीं हैं। कई डेवलपर्स को *docx को pdf में बदलना* है और साथ ही PDF/UA‑2 मानकों को पूरा करना है, विशेष रूप से जब स्रोत में क्षैतिज रेखाएँ हों जिन्हें सही ढंग से टैग किया जाना चाहिए। इस ट्यूटोरियल में हम **Aspose.Words for Java** का उपयोग करके **दस्तावेज़ को PDF के रूप में सहेजें**, स्वचालित रूप से **PDF में पहुँच जोड़ें**, और सुनिश्चित करेंगे कि प्रत्येक क्षैतिज रेखा **आर्टिफैक्ट** के रूप में टैग हो।
@@ -268,14 +264,8 @@ PDF/UA अनुपालन, लाइसेंसिंग, या अन्�
 
 ![Aspose.Words Java का उपयोग करके दस्तावेज़ को PDF के रूप में सहेजें – सुलभ PDF उदाहरण](placeholder-image.png "Aspose.Words Java का उपयोग करके दस्तावेज़ को PDF के रूप में सहेजें – सुलभ PDF उदाहरण")
 
-
 ## संबंधित ट्यूटोरियल
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

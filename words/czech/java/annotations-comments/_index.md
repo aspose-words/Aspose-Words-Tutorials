@@ -51,10 +51,6 @@ url: /cs/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit komentáře ve Wordu a spravovat anotace v Javě
 
 V moderních aplikacích zaměřených na dokumenty je **delete word comments** častým požadavkem pro vývojáře Javy. Ať už vytváříte nástroj pro kolaborativní revizi, automatizovaný systém zpětné vazby nebo jen potřebujete programově vyčistit soubor Word, zvládnutí práce s komentáři a anotacemi šetří čas a snižuje chyby. Tento tutoriál vás provede základními technikami — přidání anotace, vložení komentáře, odstranění anotace, smazání komentářů ve Wordu a označení komentáře jako dokončeného — pomocí výkonné knihovny Aspose.Words pro Java.
@@ -216,11 +212,3 @@ Naučte se, jak spravovat komentáře a odpovědi v dokumentech Word pomocí Asp
 - [Jak přidat komentář v Javě s Aspose.Words](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [Jak načíst dokumenty Word s Aspose.Words Java: Kompletní průvodce](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Uložit Word jako PDF s Aspose Words krok za krokem – Java průvodce](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

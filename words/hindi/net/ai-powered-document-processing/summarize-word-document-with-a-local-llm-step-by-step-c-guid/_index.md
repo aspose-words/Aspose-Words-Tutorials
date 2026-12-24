@@ -25,10 +25,6 @@ title: स्थानीय LLM के साथ Word दस्तावेज�
 url: /hi/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्थानीय LLM के साथ Word दस्तावेज़ का सारांश – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **summarize word document** स्वचालित रूप से करने की आवश्यकता पड़ी है लेकिन आपका संगठन डेटा को क्लाउड पर भेजने से इनकार करता है? आप अकेले नहीं हैं। कई नियामक वातावरण में, सुरक्षित तरीका यह है कि **LLM को स्थानीय रूप से चलाएँ** और इसे ऑन‑प्रेमाइसेस भारी काम करने दें। यह ट्यूटोरियल आपको ठीक‑ठीक दिखाता है कि **स्थानीय llm से कनेक्ट कैसे करें**, Word फ़ाइल को Aspose.Words में फीड करें, और **दस्तावेज़ सारांश उत्पन्न करें** कुछ ही C# लाइनों में।
@@ -220,8 +216,3 @@ doc.Save("output_with_summary.docx");
 अगला कदम? `Summarize` कॉल को `ExtractKeyPhrases` या `TranslateDocument` से बदलकर देखें—दोनों `DocumentAI` में उपलब्ध हैं। आप विभिन्न LLM (जैसे `phi‑3`, `gemma‑2b`) के साथ प्रयोग भी कर सकते हैं गुणवत्ता और लेटेंसी की तुलना करने के लिए। पैटर्न वही रहता है: लोड करें, कनेक्ट करें, इनवोक करें, और उपयोग करें।
 
 कोडिंग का आनंद लें, और अपने अनुभव साझा करने या टिप्पणी में फॉलो‑अप प्रश्न पूछने में संकोच न करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

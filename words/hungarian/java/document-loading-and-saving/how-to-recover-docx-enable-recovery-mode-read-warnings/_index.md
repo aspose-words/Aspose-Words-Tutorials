@@ -26,10 +26,6 @@ title: Hogyan állítsuk helyre a docx fájlt – Engedélyezze a helyreállít�
 url: /hu/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk helyre a docx – Teljes Java útmutató
 
 A docx fájlok helyreállítása gyakori akadály, amikor irodai munkafolyamatokat automatizálsz. Ebben az útmutatóban pontosan végigvezetünk a **recovery mód engedélyezésének** folyamatán, rögzítjük az API által dobott minden figyelmeztetést, és végül életre keltjük a sérült docx-et.
@@ -204,8 +200,3 @@ A következő lépések, amelyeket érdemes felfedezni:
 Próbáld ki egy szándékosan sérült `.docx`-el, és nézd meg, hogyan jelennek meg a figyelmeztetések. Minél többet kísérletezel, annál jobban megérted az automatikus helyreállítás korlátait és azt, mikor kell manuális javításra visszatérni.
 
 Boldog kódolást, és legyenek a dokumentumaid érintetlenek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

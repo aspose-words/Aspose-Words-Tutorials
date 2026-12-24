@@ -62,10 +62,6 @@ title: Leeres Word‑Dokument erstellen und Schatten zu einer Form hinzufügen �
 url: /de/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leeres Word-Dokument erstellen und Schatten zu Form hinzufügen – Vollständige Python-Anleitung
 
 Haben Sie schon einmal **create blank word document** von Grund auf neu erstellen müssen und dann einer Form einen dezenten Schatten verleihen wollen? Sie sind nicht allein. Egal, ob Sie eine Templating‑Engine bauen oder einfach nur einen Bericht prototypisieren, das Beherrschen des Hinzufügens von Schatten zu einer Form verleiht Ihren Word‑Dateien den professionellen Feinschliff.
@@ -267,8 +263,3 @@ Jeder dieser Punkte baut auf den hier behandelten Kernkonzepten auf, also experi
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

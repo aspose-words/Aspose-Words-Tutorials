@@ -24,10 +24,6 @@ title: C# के साथ दस्तावेज़ को मार्कड
 url: /hi/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ को मार्कडाउन के रूप में सहेजें – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपको कभी **दस्तावेज़ को मार्कडाउन के रूप में सहेजना** पड़ा और आप नहीं जानते थे कि छवियों, CSS फ़ाइलों और अन्य बाहरी संसाधनों को सही जगह पर कैसे रखें? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में, डेवलपर्स Word या HTML सामग्री को मार्कडाउन में एक्सपोर्ट करते हैं और फिर टूटे हुए लिंक की समस्या का सामना करते हैं क्योंकि संसाधनों को कभी सहेजा नहीं गया या उनके URI को पुनः लिख नहीं पाया गया।
@@ -244,8 +240,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 हैप्पी कोडिंग, और आपका Markdown हमेशा साफ़ रहे!
 
 ![डायग्राम जो स्रोत दस्तावेज़ से मार्कडाउन तक संसाधन फ़ोल्डर के साथ प्रवाह दिखाता है – दस्तावेज़ को मार्कडाउन के रूप में सहेजें](https://example.com/placeholder-diagram.png "दस्तावेज़ को मार्कडाउन के रूप में सहेजने का प्रवाह डायग्राम")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

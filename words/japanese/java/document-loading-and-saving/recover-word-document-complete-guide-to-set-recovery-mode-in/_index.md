@@ -20,10 +20,6 @@ title: Word文書の復元 – Javaでリカバリーモードを設定する完
 url: /ja/java/document-loading-and-saving/recover-word-document-complete-guide-to-set-recovery-mode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書の復元 – Javaでリカバリーモードを設定する完全ガイド
 
 **corrupted .docx** ファイルを見つめて、内容をまだ救出できるかどうか考えたことはありませんか？ プログラムで Word 文書を扱う人にとってはよくある悪夢です。 良いニュースは、適切なリカバリーモードを設定するだけで **recover word document** ファイルを復元できることです。このチュートリアルでは、Aspose.Words for Java を使って **set recovery mode** の手順を詳しく解説し、警告を取得して使用可能な文書に仕上げる方法を紹介します。
@@ -254,8 +250,3 @@ try {
 さらに踏み込むなら、フォルダ内の DOCX を一括スキャンし、すべての警告を CSV に記録、復元できなかったファイルを隔離ディレクトリに移動するバッチプロセッサを作成してみてください。また、Aspose.Words の高度な機能—テキスト抽出、PDF 変換、欠損スタイルの自動修正など—もぜひ活用してください。
 
 質問があればコメント欄へどうぞ、また `RecoveryMode` と `WarningInfo` の詳細は Aspose.Words Java ドキュメントをご参照ください。コーディングを楽しんで、文書が常に復元可能でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

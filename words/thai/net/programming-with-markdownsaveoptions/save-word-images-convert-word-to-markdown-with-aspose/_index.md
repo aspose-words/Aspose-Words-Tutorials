@@ -22,10 +22,6 @@ title: บันทึกภาพจาก Word – แปลง Word เป็
 url: /th/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกภาพจาก Word – แปลง Word เป็น Markdown ด้วย Aspose
 
 เคยต้อง **บันทึกภาพจาก Word** ขณะแปลงไฟล์ `.docx` เป็น Markdown หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหาเมื่อตอนแปลงภาพทั้งหมดถูกบันทึกเป็นไฟล์เดียวหรือแย่กว่านั้นหายไปเลย  
@@ -261,8 +257,3 @@ class Program
 ลองใช้ในโปรเจกต์จริง ปรับตรรกะการตั้งชื่อให้สอดคล้องกับมาตรฐานของคุณ แล้วปล่อยให้อัตโนมัติทำงานหนักให้คุณเอง โค้ดดิ้งอย่างสนุกสนาน!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

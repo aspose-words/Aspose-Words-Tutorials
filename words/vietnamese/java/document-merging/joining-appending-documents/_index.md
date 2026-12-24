@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tham gia và Thêm tài liệu
-
 
 ## Giới thiệu
 
@@ -104,14 +97,3 @@ Mặc dù Aspose.Words cung cấp khả năng xử lý tài liệu mạnh mẽ, 
 ### Tôi có cần phải trả tiền để mua giấy phép sử dụng Aspose.Words cho Java không?
 
 Có, Aspose.Words for Java yêu cầu giấy phép hợp lệ để sử dụng thương mại. Bạn có thể lấy giấy phép từ trang web Aspose [Tài liệu Aspose.Words cho Java](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

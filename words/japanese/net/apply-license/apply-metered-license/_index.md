@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 従量制ライセンスを適用する
 
 ## 導入
@@ -116,13 +110,3 @@ catch (Exception e)
 
 ### 従量制ライセンスが正しく適用されているかどうかを確認するにはどうすればよいですか?
 従量制ライセンスは、Word 文書に対して任意の操作 (ページ数の印刷など) を実行し、ライセンス エラーなしで実行されることを確認することで検証できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met DocSaveOptions
 
 De Aspose.Words voor .NET-tutorials over tekstverwerking met DocSaveOptions bieden een uitgebreide handleiding voor tekstverwerking met opties voor het opslaan van documenten in Aspose.Words. Deze tutorials leiden u door verschillende functies, waaronder het opslaan van documenten in PDF, XPS, HTML en meer. U leert ook hoe u compressie-opties, documentbeveiliging, metadata, ingesloten lettertypen en meer kunt beheren.
@@ -27,13 +21,3 @@ Door deze tutorials te volgen, leert u de beste methoden voor het opslaan van uw
 | [Document versleutelen met wachtwoord](./encrypt-document-with-password/) | Leer hoe u een document met een wachtwoord kunt versleutelen met Aspose.Words voor .NET in deze gedetailleerde, stapsgewijze handleiding. Beveilig uw gevoelige informatie moeiteloos. |
 | [Comprimeer geen kleine metabestanden](./do-not-compress-small-metafiles/) | Leer hoe u Aspose.Words voor .NET kunt gebruiken om ervoor te zorgen dat kleine metabestanden in Word-documenten niet worden gecomprimeerd, waardoor hun kwaliteit en integriteit behouden blijven. Inclusief stapsgewijze handleiding. |
 | [Afbeelding Bullet niet opslaan](./do-not-save-picture-bullet/) Leer hoe je met opsommingstekens met afbeeldingen omgaat in Aspose.Words voor .NET met onze stapsgewijze handleiding. Vereenvoudig documentbeheer en maak moeiteloos professionele Word-documenten. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

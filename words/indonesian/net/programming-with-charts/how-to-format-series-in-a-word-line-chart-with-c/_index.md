@@ -38,10 +38,6 @@ title: Cara memformat seri dalam diagram garis Word dengan C#
 url: /id/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memformat seri dalam diagram garis Word dengan C#
 
 Jika Anda perlu **memformat seri** dalam diagram garis Word, panduan ini memberi Anda solusi lengkap yang siap dijalankan. Anda akan melihat cara **membuat dokumen Word**, **menyisipkan diagram garis**, dan **menerapkan format angka khusus** pada nilai Y — semuanya dengan Aspose.Words untuk .NET.
@@ -182,8 +178,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Diagram Garis di Word menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Sisipkan Diagram Kolom dalam Dokumen Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Sisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

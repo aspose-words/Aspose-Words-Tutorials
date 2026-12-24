@@ -7,12 +7,6 @@
 "weight": 1430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書の保護
 
 Aspose.Words for .NET のドキュメント保護チュートリアルでは、強力な保護機能を使用して Word 文書を保護する方法をステップバイステップで解説します。これらのチュートリアルでは、文書にパスワードを設定する方法、特定の権限でコンテンツを保護する方法、編集と変更を制限する方法、そして文書の整合性を確保するためのデジタル署名を追加する方法などを学習します。
@@ -32,14 +26,3 @@ Aspose.Words for .NET のドキュメント保護チュートリアルでは、�
 | [Word文書の保護タイプを取得する](./get-protection-type/) Aspose.Words for .NET を使用して Word 文書の保護タイプを確認する方法を学びましょう。ステップバイステップガイド、コード例、FAQ も含まれています。 |
 | [Word文書の読み取り専用保護](./read-only-protection/) Aspose.Words for .NET を使用して読み取り専用保護を適用し、Word 文書を保護する方法を学びましょう。ステップバイステップのガイドに従ってください。 |
 | [読み取り専用制限を解除](./remove-read-only-restriction/) Aspose.Words for .NET の詳細なステップバイステップガイドを使えば、Word 文書の読み取り専用制限を簡単に解除できます。開発者に最適です。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

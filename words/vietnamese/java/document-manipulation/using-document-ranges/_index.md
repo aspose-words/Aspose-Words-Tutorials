@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Document Ranges trong Aspose.Words cho Java
-
 
 ## Giới thiệu về cách sử dụng Document Ranges trong Aspose.Words cho Java
 
@@ -82,14 +75,3 @@ Hoàn toàn đúng! Phạm vi tài liệu rất tiện lợi để trích xuất
 ### Tôi có thể tìm thấy thư viện Aspose.Words cho Java ở đâu?
 
 Bạn có thể tải xuống thư viện Aspose.Words cho Java từ trang web Aspose [đây](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

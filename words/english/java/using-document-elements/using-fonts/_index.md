@@ -7,15 +7,7 @@ weight: 12
 url: /java/using-document-elements/using-fonts/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Fonts in Aspose.Words for Java
-
 
 In the world of document processing, Aspose.Words for Java stands out as a powerful tool that allows developers to create and manipulate Word documents with ease. One of the essential aspects of document formatting is working with fonts, and in this step-by-step tutorial, we'll explore how to use fonts effectively in Aspose.Words for Java.
 
@@ -100,14 +92,3 @@ A: You can use the `Font.setColor()` method to set the font color.
 
 ### Q: Are there any limitations on the number of fonts I can use in a document?
 A: Aspose.Words for Java supports a wide range of fonts, and there are generally no strict limitations on the number of fonts you can use in a document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

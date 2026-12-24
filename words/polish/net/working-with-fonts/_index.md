@@ -7,14 +7,7 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie tekstu za pomocą czfontek
-
 
 Samouczki dotyczące przetwarzania tekstu za pomocą czfontek przeprowadzą Cię przez różne aspekty przetwarzania tekstu za pomocą czfontek, umożliwiając wykonywanie takich operacji, jak zmiana formatowania czfontek, ładowanie czfontek z określonych katalogów, zarządzanie czfontkami zastępczymi i wiele więcej.
 
@@ -71,13 +64,3 @@ Niezależnie od tego, czy chcesz formatować tekst za pomocą różnych czfontek
 | [Jak używać IWarningCallback – wykrywanie brakujących czcionek w Aspose.Words](./how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/) | Dowiedz się, jak używać interfejsu IWarningCallback, aby wykrywać brakujące czcionki w dokumentach Word przy pomocy Aspose.Words dla .NET. |
 | [Jak ładować czcionki w .NET – Ustawienia czcionek i ostrzeżenia](./how-to-load-fonts-in-net-set-font-settings-warnings/) | Dowiedz się, jak ładować czcionki w .NET, ustawiać ich opcje i obsługiwać ostrzeżenia w Aspose.Words dla platformy .NET. |
 | [Zapisz docx jako pdf i wykryj brakujące czcionki przy użyciu Aspose.Words](./save-docx-as-pdf-detect-missing-fonts-using-aspose-words/) | Dowiedz się, jak zapisać plik DOCX jako PDF i wykrywać brakujące czcionki przy pomocy Aspose.Words dla .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

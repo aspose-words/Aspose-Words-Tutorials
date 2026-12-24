@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントの結合と追加
-
 
 ## 導入
 
@@ -104,14 +97,3 @@ Aspose.Words は強力なドキュメント操作機能を提供しますが、�
 ### Aspose.Words for Java を使用するにはライセンス料を支払う必要がありますか?
 
 はい、Aspose.Words for Javaを商用利用するには有効なライセンスが必要です。ライセンスはAsposeのウェブサイトから取得できます。 [Aspose.Words for Java ドキュメント](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

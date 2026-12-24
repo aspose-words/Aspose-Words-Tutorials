@@ -58,10 +58,6 @@ title: Cara menyimpan Word sebagai PDF dengan Aspose.Words di Python
 url: /id/python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan Word sebagai PDF dengan Aspose.Words di Python
 
 Jika Anda perlu **menyimpan Word sebagai PDF** menggunakan Aspose.Words untuk Python, panduan ini akan menunjukkan caranya. Anda juga akan belajar cara **mengonversi docx ke PDF**, mengontrol **cara mengekspor shape**, dan menghindari jebakan umum yang dihadapi pengembang saat mengotomatiskan alur kerja dokumen.
@@ -240,8 +236,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 
 - [Tutorial Word ke PDF: Konversi DOCX ke PDF dengan Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [Cara Mengekspor LaTeX dari Word: Konversi DOCX ke Markdown & Simpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

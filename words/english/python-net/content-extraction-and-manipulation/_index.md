@@ -7,13 +7,6 @@ weight: 11
 url: /python-net/content-extraction-and-manipulation/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Content Extraction and Manipulation
 
 ## Introduction to Content Extraction and Manipulation in Aspose.Words Tutorials
@@ -49,13 +42,3 @@ Learn advanced find and replace techniques in Word documents using Aspose.Words 
 Learn how to efficiently remove and refine content in Word documents using Aspose.Words for Python. Step-by-step guide with source code examples.
 ### [How to Set Callback for Exporting Images from DOCX](./how-to-set-callback-for-exporting-images-from-docx/)
 Learn how to set a callback for exporting images from DOCX using Aspose.Words for Python. Step-by-step guide with code examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

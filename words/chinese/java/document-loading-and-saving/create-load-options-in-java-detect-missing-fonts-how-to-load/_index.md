@@ -20,11 +20,6 @@ title: 在 Java 中创建加载选项 – 检测缺失字体及如何加载 DOCX
 url: /zh/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建加载选项 – 检测缺失字体并加载 DOCX
 
 有没有想过如何 **创建加载选项**，不仅能读取 DOCX，还能在字体缺失时提醒你？你并不是唯一有此困惑的人。缺失的字体会把原本排版完美的文档变成一团乱码，提前发现这些问题可以节省大量调试时间。在本教程中，我们将逐步演示如何 **检测缺失字体**，并展示 **如何加载 DOCX** 文件的自定义警告回调。
@@ -176,8 +171,3 @@ DOCX loaded – you can now work with it.
 我们演示了如何在 Java 中 **创建加载选项**，设置一个 **检测缺失字体** 的回调，并安全地 **加载 DOCX** 文件。只需三个简洁步骤，你就拥有了一个可在任何 Aspose.Words 项目中复用的模式。
 
 对其他文件格式有疑问或需要针对特定环境微调回调？欢迎在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

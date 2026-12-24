@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar las tabulaciones en documentos de Word con Aspose.Words para Java
 
 ## Introducción
@@ -203,13 +196,3 @@ Visita la documentación oficial en [Referencia de Java de Aspose.Words](https:/
 - **Compra**: [Comprar Aspose.Words](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Solicitud de licencia temporal](https://releases.aspose.com/words/java/)
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

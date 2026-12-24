@@ -53,10 +53,6 @@ title: Aspose.Words के साथ पाई चार्ट वाला Word
 url: /hi/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ पाई चार्ट वाला Word दस्तावेज़ बनाएं
 
 यदि आपको प्रोग्रामेटिकली **पाई चार्ट वाला Word दस्तावेज़ बनाना** है, तो यह ट्यूटोरियल आपको बिल्कुल वही दिखाएगा। हम एक चार्ट डालने, **पाई चार्ट के रंगों को कस्टमाइज़ करने**, और Aspose.Words for .NET का उपयोग करके **पाई स्लाइस का रंग बदलने** की प्रक्रिया को चरण-दर-चरण बताएँगे।
@@ -234,8 +230,3 @@ namespace PieChartWordDemo
 - [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट डालें](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET | Word दस्तावेज़ में एरिया चार्ट डालें](/words/english/net/working-with-charts/insert-area-chart/)
 - [Aspose.Words for .NET का उपयोग करके Word में स्कैटर चार्ट बनाएं](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

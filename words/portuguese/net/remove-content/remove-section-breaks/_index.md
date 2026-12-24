@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover quebras de seção em documentos do Word
 
 ## Introdução
@@ -115,14 +109,3 @@ Com certeza! Você pode criar um script para iterar em vários documentos e apli
 Geralmente, não. No entanto, sempre revise seu documento após as modificações para garantir que a formatação permaneça intacta.
 
 ### Código-fonte de exemplo para remover quebras de seção usando Aspose.Words para .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

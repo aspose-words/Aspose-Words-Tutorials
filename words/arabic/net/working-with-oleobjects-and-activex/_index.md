@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام OleObjects و ActiveX
-
 
 تُرشدك دروس Aspose.Words لـ .NET حول معالجة النصوص باستخدام كائنات OLE وActiveX إلى الميزات والتقنيات المختلفة للتعامل بفعالية مع كائنات OLE وActiveX في مستندات Word. ستتعلم في هذه الدروس كيفية إدراج كائنات OLE وActiveX، مثل المخططات وجداول البيانات وعناصر تحكم ActiveX، واستخراجها وتحديثها وحذفها، في مستندات Word. ستتعلم أيضًا كيفية تخصيص مظهر وسلوك هذه الكائنات، بالإضافة إلى كيفية معالجة الأخطاء والاستثناءات المتعلقة بها.
 
@@ -37,12 +30,3 @@
 | [إنشاء مستند فارغ، إضافة عنصر تحكم ActiveX مع ملخص AI](./create-blank-document-add-activex-control-with-ai-summary/) | تعرّف على كيفية إنشاء مستند فارغ وإضافة عنصر تحكم ActiveX مع ملخّص ذكي باستخدام Aspose.Words for .NET. |
 | [كيفية إنشاء مستند Word C# مع زر أمر ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | تعلّم كيفية إنشاء مستند Word باستخدام C# وإضافة زر أمر ActiveX باستخدام Aspose.Words. |
 | [كيفية إدراج عنصر تحكم Forms2Ole في Word باستخدام C# و Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | تعلم كيفية إدراج عنصر Forms2Ole في مستند Word باستخدام C# ومكتبة Aspose.Words خطوة بخطوة. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: إنشاء خيارات التحميل في جافا – اكتشاف ا�
 url: /ar/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خيارات التحميل في Java – اكتشاف الخطوط المفقودة وكيفية تحميل DOCX
 
 هل تساءلت يومًا كيف **تنشئ خيارات التحميل** التي لا تقرأ ملف DOCX فحسب، بل تخبرك أيضًا عندما يكون هناك خط مفقود؟ لست وحدك. يمكن أن تحول الخطوط المفقودة مستندًا مصممًا بشكل مثالي إلى فوضى غير مقروءة، واكتشافها مبكرًا يوفر ساعات من تصحيح الأخطاء. في هذا الدرس سنستعرض الخطوات الدقيقة **لاكتشاف الخطوط المفقودة** مع إظهار **كيفية تحميل ملفات DOCX** باستخدام رد نداء تحذيري مخصص.
@@ -177,8 +173,3 @@ DOCX loaded – you can now work with it.
 أظهرنا لك كيفية **إنشاء خيارات التحميل** في Java، إعداد رد نداء **يكشف الخطوط المفقودة**، وأخيرًا **تحميل ملف DOCX** بأمان. بثلاث خطوات مختصرة لديك الآن نمط قابل لإعادة الاستخدام يمكن إدراجه في أي مشروع Aspose.Words.
 
 هل لديك أسئلة حول صيغ ملفات أخرى أو تحتاج مساعدة في تعديل رد النداء لبيئتك الخاصة؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

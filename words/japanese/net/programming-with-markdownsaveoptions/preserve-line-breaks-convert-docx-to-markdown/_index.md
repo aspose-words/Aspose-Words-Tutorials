@@ -20,12 +20,6 @@ title: '改行を保持: DOCX を Markdown に変換'
 url: /ja/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 行間の保持: DOCX を Markdown に変換する
 
 DOCX ファイルを Markdown に変換するときに **行間を保持** したくなったことはありませんか？ これはよくある問題で、綺麗な Word 文書がテキストの塊になり、意図した空白行が消えてしまいます。 良いニュースは、いくつかのシンプルな設定で空の段落を含むすべての改行を保持できることです。
@@ -221,8 +215,3 @@ Console.WriteLine($"Document contains {emptyCount} empty paragraph(s).");
 ## よくある落とし穴 & プロのコツ
 
 - **落とし穴:**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

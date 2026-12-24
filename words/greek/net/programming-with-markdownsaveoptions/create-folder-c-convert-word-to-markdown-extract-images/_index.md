@@ -24,10 +24,6 @@ title: Δημιουργία φακέλου C# – Μετατροπή Word σε M
 url: /el/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία φακέλου C# – Μετατροπή Word σε Markdown & Εξαγωγή Εικόνων
 
 Έχετε ποτέ χρειαστεί να **create folder C#** ενώ ταυτόχρονα μετατρέπετε ένα έγγραφο Word σε markdown και εξάγετε κάθε εικόνα από αυτό; Δεν είστε ο μόνος που σκεπάζει το κεφάλι του με αυτό. Σε πολλές αλυσίδες αυτοματοποίησης καταλήγετε να διαχειρίζεστε εργασίες συστήματος αρχείων, μετατροπές μορφής και χειρισμό δυαδικών δεδομένων — όλα σε ένα βήμα.  
@@ -253,8 +249,3 @@ public class ImageSavingCallback : IResourceSavingCallback
 | Ερώτηση | Απάντηση |
 |----------|--------|
 | **Τι γίνεται αν ο φάκελος προορισμού περιέχει ήδη αρχεία;** | `Directory.CreateDirectory` δεν θα αντικαταστήσει. Αν χρειάζεστε καθαρή εκτέλεση, διαγράψτε
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

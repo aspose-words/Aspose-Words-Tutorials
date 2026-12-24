@@ -64,10 +64,6 @@ title: Πώς να προσθέσετε ετικέτες δεδομένων σε
 url: /el/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε ετικέτες δεδομένων σε γράφημα Word με C# – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **πώς να προσθέσετε ετικέτες δεδομένων** σε ένα γράφημα που βρίσκεται μέσα σε έγγραφο Word, αυτός ο οδηγός σας δείχνει τον ακριβή κώδικα που πρέπει να εκτελέσετε. Θα δείτε πώς να επεξεργαστείτε τις ιδιότητες του γραφήματος, να κεντράρετε τις ετικέτες δεδομένων, να εμφανίσετε ποσοστά στο γράφημα και να προσαρμόσετε τις ετικέτες δεδομένων για οποιοδήποτε σενάριο.
@@ -248,8 +244,3 @@ chart.Title.Font.Size = 14;
 - [Προσαρμογή ετικέτας δεδομένων γραφήματος](/words/english/net/programming-with-charts/chart-data-label/)
 - [Ορισμός προεπιλεγμένων επιλογών για ετικέτες δεδομένων σε γράφημα](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Προσαρμογή ενός μόνο σημείου δεδομένων σε γράφημα](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

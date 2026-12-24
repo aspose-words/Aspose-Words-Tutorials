@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hulpmethoden voor het extraheren van inhoud in Aspose.Words voor Java
-
 
 ## Inleiding tot hulpmethoden voor het extraheren van inhoud in Aspose.Words voor Java
 
@@ -171,14 +164,3 @@ Ja, u kunt de opmaak van de geëxtraheerde inhoud aanpassen door de geïmporteer
 ### Waar kan ik meer documentatie en voorbeelden vinden voor Aspose.Words voor Java?
 
 Uitgebreide documentatie en voorbeelden voor Aspose.Words voor Java vindt u op de Aspose-website. Bezoek [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) voor gedetailleerde documentatie en bronnen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

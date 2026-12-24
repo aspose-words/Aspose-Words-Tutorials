@@ -67,10 +67,6 @@ title: Python ile Erişilebilir PDF Oluşturma – Tam Adım Adım Kılavuz
 url: /tr/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Erişilebilir PDF Oluşturma – Tam Adım‑Adım Kılavuz
 
 Word belgelerinden **erişilebilir PDF** dosyaları oluşturmanız gerektiğinde ancak PDF/UA standartlarını nasıl karşılayacağınızdan emin olmadığınız oldu mu? Yalnız değilsiniz. Birçok sektörde—hükümet, eğitim, finans—gerçekten erişilebilir PDF'ler oluşturmak isteğe bağlı değil, yasal bir gerekliliktir. Neyse ki, Aspose.Words for Python, sadece birkaç satır kodla **PDF'yi erişilebilir hâle getirmeyi** kolaylaştırıyor.
@@ -276,8 +272,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Words for Python Kullanarak PDF Yer İmlerini Optimize Et](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Aspose.Words for Python ile Gelişmiş PDF Manipülasyonu: Kapsamlı Bir Kılavuz](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose Words Python PDF Manipülasyonu](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

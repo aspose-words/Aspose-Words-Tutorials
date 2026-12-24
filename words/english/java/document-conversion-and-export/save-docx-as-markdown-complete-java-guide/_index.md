@@ -62,10 +62,6 @@ title: Save DOCX as Markdown – Complete Java Guide
 url: /java/document-conversion-and-export/save-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save DOCX as Markdown – Complete Java Guide
 
 Ever wondered how to **save docx as markdown** without losing the structure of your tables? You're not the only one scratching your head over that. Whether you're building a static site generator, a documentation pipeline, or just need a quick way to turn a Word report into a Markdown file, the right approach can save you hours of manual tweaking.
@@ -238,15 +234,8 @@ From here you can:
 
 Give it a spin, tweak the options, and let your Markdown files keep the full richness of the original Word tables. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

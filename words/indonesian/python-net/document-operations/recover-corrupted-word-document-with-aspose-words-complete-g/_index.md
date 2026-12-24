@@ -65,10 +65,6 @@ title: Pulihkan Dokumen Word yang Rusak dengan Aspose.Words – Panduan Lengkap
 url: /id/python/document-operations/recover-corrupted-word-document-with-aspose-words-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan Dokumen Word yang Rusak – Tutorial Lengkap Aspose.Words
 
 Pernah mencoba **memulihkan dokumen Word yang rusak** dan menemui kebuntuan? Anda tidak sendirian. Baik pemadaman listrik yang mengacak file atau unduhan yang buruk yang meninggalkan Anda dengan .docx yang rusak, Anda memerlukan cara yang dapat diandalkan untuk membukanya tanpa kehilangan semuanya. Kabar baik? Aspose.Words menawarkan **pemulihan dokumen otomatis** yang memungkinkan Anda memuat file yang rusak dengan aman, dan tutorial ini menunjukkan secara tepat **cara membuka file docx yang rusak** di Python.
@@ -253,8 +249,3 @@ Jalankan skrip ini, sesuaikan dengan alur kerja Anda, dan beri tahu kami di kome
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [cara memulihkan docx – atur mode pemulihan & buka file Word yang rusak](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

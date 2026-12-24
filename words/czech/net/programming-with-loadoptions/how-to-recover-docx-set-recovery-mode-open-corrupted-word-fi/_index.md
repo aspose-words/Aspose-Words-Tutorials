@@ -23,10 +23,6 @@ title: Jak obnovit docx – nastavit režim obnovy a otevřít poškozené soubo
 url: /cs/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak obnovit docx – Kompletní průvodce pro .NET vývojáře
 
 Už jste se někdy zamysleli nad tím, **jak obnovit docx** soubory, které se odmítají otevřít? Možná jste obdrželi zprávu od klienta, otevřeli ji a *boom* – Word vyhodí chybu „soubor je poškozený“. Je to frustrující, zejména když dokument obsahuje hodiny práce.  
@@ -177,8 +173,3 @@ Tento úryvek ukazuje, jak **obnovit poškozené word dokumenty** v kolekcích s
 * Ponořte se do `DocumentVisitor` Aspose.Words, abyste programově odstranili případné zbytky po obnově.
 
 Máte otázky nebo obtížný soubor, který se stále nechce otevřít? Zanechte komentář níže a společně problém vyřešíme. Šťastné programování a ať jsou vaše dokumenty vždy obnovitelné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

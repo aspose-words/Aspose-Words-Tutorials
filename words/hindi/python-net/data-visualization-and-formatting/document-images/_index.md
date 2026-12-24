@@ -7,12 +7,7 @@ weight: 11
 url: /hi/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रिच मीडिया छवियों के साथ दस्तावेज़ प्रभाव को बढ़ाना
-
 
 ## परिचय
 
@@ -168,9 +163,3 @@ Aspose.Words दस्तावेजों को विभिन्न प्�
 ### मैं यह कैसे सुनिश्चित कर सकता हूं कि मेरे दस्तावेज़ का फ़ाइल आकार बहुत बड़ा न हो जाए?
 
 फ़ाइल आकार को प्रबंधित करने के लिए, वेब के लिए छवियों को अनुकूलित करने और दस्तावेज़ को सहेजते समय उपयुक्त संपीड़न सेटिंग्स का उपयोग करने पर विचार करें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

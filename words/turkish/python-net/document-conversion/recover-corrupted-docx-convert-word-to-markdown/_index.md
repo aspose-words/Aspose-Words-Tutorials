@@ -23,10 +23,6 @@ title: Bozuk DOCX Dosyalarını Kurtarın ve Word'ü Markdown'a Dönüştür
 url: /tr/python/document-conversion/recover-corrupted-docx-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk DOCX Kurtarma ve Word'ü Markdown'a Dönüştürme
 
 Bozuk docx dosyalarını **recover corrupted docx** dosyalarını kurtarmaya çalıştınız mı ve bunları temiz bir Markdown'a dönüştürebileceğinizi merak ettiniz mi? Yalnız değilsiniz. Gerçek dünyadaki birçok işlem hattında bozuk bir Word belgesi ortaya çıkar ve içeriği kurtarmanız, resimleri gömmeniz ve hatta matematiği LaTeX olarak dışa aktarmanız gerekir—bazen de bir PDF/UA sürümüne ihtiyaç duyulur.
@@ -205,8 +201,3 @@ Markdown dosyasını VS Code'da veya bir tarayıcı uzantısında açarak göm
 Sonraki adımlar? HTML'e ihtiyacınız varsa `MarkdownSaveOptions` yerine `HtmlSaveOptions` kullanın, ya da şifreleme ve dijital imzalar için `PdfSaveOptions` bayraklarını keşfedin. Aynı kurtarma modu `.dotx` ve `.rtf` dosyaları için de çalışır, böylece belge‑tamir araç kutunuzun kapsamını genişletebilirsiniz.
 
 Paylaşmak istediğiniz bir farklılık var mı—belki SVG'ler için özel bir resource‑saving callback? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

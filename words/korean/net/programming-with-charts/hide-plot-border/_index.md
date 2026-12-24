@@ -52,23 +52,11 @@ og_description: Aspose.Words for .NET을 사용하여 Word 컬럼 차트에서 �
 og_image_alt: Aspose.Words for .NET을 사용하여 플롯 영역 테두리는 숨겨지고 축 라인은 보이는 Word 문서와 컬럼 차트를 보여주는 가이드입니다.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 컬럼 차트의 플롯 영역 테두리 숨기기
 이 튜토리얼에서는 Word 문서를 생성하고, 컬럼 차트를 삽입한 뒤 샘플 데이터로 채운 다음, 차트의 플롯 영역 테두리를 숨기면서 축 라인은 보이도록 유지하는 방법을 배웁니다. 단계별 코드가 각 작업을 시연하고 마지막에 문서를 저장하므로 결과를 즉시 확인할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -108,12 +96,3 @@ A: 네, `Stroke` 속성은 `ChartType`과 무관하므로 `Weight`를 0으로 �
 
 **Q: `columnChart.Series.Clear()`를 호출한 후, 문서를 저장하기 전에 차트를 새로 고쳐야 하나요?**  
 A: 추가적인 새로 고침은 필요하지 않습니다; 시리즈를 삭제하고 새 시리즈를 추가하면 차트가 내부적으로 업데이트되며 `wordDoc.Save(...)`가 현재 상태를 .docx 파일에 기록합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

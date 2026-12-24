@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deteksi Bentuk Seni Cerdas
-
 
 ## Perkenalan
 
@@ -111,14 +104,3 @@ Anda bisa mendapatkan dukungan dengan mengunjungi [Forum dukungan Aspose](https:
 ### 5. Dapatkah saya memanipulasi bentuk SmartArt secara terprogram?
 
 Ya, Aspose.Words memungkinkan Anda memanipulasi bentuk SmartArt secara terprogram. Periksa [dokumentasi](https://reference.aspose.com/words/net/) untuk petunjuk terperinci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

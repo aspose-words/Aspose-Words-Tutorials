@@ -52,10 +52,6 @@ title: C#'ta DocumentBuilder kullanarak şekil nasıl eklenir
 url: /tr/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta DocumentBuilder Kullanarak Şekil Ekleme
 
 Eğer bir .docx dosyasına **DocumentBuilder kullanarak şekil eklemeniz** gerekiyorsa, bu öğretici Aspose.Words for .NET ile bunu tam olarak nasıl yapacağınızı gösterir. Sözleşmeler, raporlar veya özel diyagramlar oluşturuyor olun, bir grup şekil oluşturmayı, bir dikdörtgen eklemeyi ve sonucu kaydetmeyi birkaç özlü C# satırıyla öğreneceksiniz.
@@ -257,8 +253,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili 
 - [Aspose.Words DocumentBuilder ile C#'ta şekil ekleme ve birden çok şekli gruplama](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Aspose.Words for .NET ile Word Belgesine Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET ile DocumentBuilder Kullanarak İçerik Ekleme](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

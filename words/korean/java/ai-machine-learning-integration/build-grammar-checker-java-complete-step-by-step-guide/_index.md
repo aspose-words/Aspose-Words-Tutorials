@@ -30,10 +30,6 @@ title: Java 문법 검사기 만들기 – 완전 단계별 가이드
 url: /ko/java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Build Grammar Checker Java – Complete Step‑by‑Step Guide
 
 텍스트를 제3자 API로 전송하지 않고 로컬에서 실행되는 **build grammar checker java**를 만들고 싶으신가요? 여러분만 그런 것이 아닙니다. 많은 기업에서는 데이터가 사내에 머물러야 하기 때문에 자체 호스팅 언어 모델이 유일한 해결책이 됩니다. 이 튜토리얼에서는 Word 문서를 로드하고, 커스텀 LLM 제공자를 연결하며, AI 기반 문법 검사를 순수 Java만으로 수행하는 방법을 단계별로 보여드립니다.
@@ -326,8 +322,3 @@ mvn compile exec:java -Dexec.mainClass=GrammarCheckerDemo
 - [How to Set Direction and Load Text Files with Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-text-files/)
 - [How to Load RTF Documents with UTF-8 Encoding in Java Using Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

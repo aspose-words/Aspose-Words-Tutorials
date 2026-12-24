@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualizar datos de marcadores en un documento de Word
 
 ## Introducción
@@ -132,14 +126,3 @@ Sí, Aspose.Words proporciona la `Remove` método en el `Bookmarks` Colección p
 ### ¿Existen limitaciones en el contenido de los marcadores?
 
 Aunque se puede insertar texto e incluso HTML formateado en los marcadores, puede haber limitaciones con objetos complejos como imágenes o tablas. Consulta la documentación para obtener más información.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

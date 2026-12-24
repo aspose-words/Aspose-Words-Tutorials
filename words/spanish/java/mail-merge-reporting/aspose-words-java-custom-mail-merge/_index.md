@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la combinación de correspondencia con orígenes de datos personalizados en Aspose.Words para Java
 
 ## Introducción
@@ -260,13 +253,3 @@ Ha aprendido a aprovechar Aspose.Words para Java para realizar fusiones de corre
    - Es una implementación de `IMailMergeDataSource` permitiéndole utilizar objetos Java personalizados para combinar correspondencia en Aspose.Words.
 2. **¿Cómo manejo las estructuras de datos anidadas en las combinaciones de correspondencia?**
    - Utilice el `getChildDataSource` método en sus clases de fuente de datos para administrar relaciones jerárquicas de manera efectiva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

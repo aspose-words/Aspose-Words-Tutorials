@@ -70,23 +70,11 @@ og_description: Пошаговое руководство по изменени�
 og_image_alt: Руководство, показывающее документ Word с колонной диаграммой до и после обновления данных её серии с использованием Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление данных серии диаграммы в документе Word с использованием Aspose.Words
 Этот учебник показывает, как создать документ Word, содержащий колонную диаграмму, затем открыть файл повторно, получить существующие серии диаграммы, изменить их точки данных и сохранить документ, чтобы диаграмма отображала новые значения. Следуйте пошаговому коду, чтобы увидеть, насколько просто программно корректировать данные диаграммы с помощью Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -129,12 +117,3 @@ A: Попытка обратиться к несуществующей сери�
 
 **Q: Нужно ли повторно сохранять оригинальный `document` после изменения диаграммы, или достаточно сохранить `openedDoc`?**  
 A: Сохранение `openedDoc` достаточно, потому что это экземпляр документа, содержащий изменённую диаграмму; оригинальный `document` использовался только для создания исходного файла.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

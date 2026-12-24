@@ -36,10 +36,6 @@ title: วิธีใส่เอฟเฟกต์เงาให้รูป�
 url: /th/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเพิ่มเอฟเฟกต์เงาให้กับรูปร่างใน Word ด้วย Aspose.Words
 
 หากคุณต้องการ **เพิ่มเอฟเฟกต์เงา** ให้กับรูปร่างในเอกสาร Word, บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด ด้วยการใช้ Aspose.Words for Python คุณสามารถ **เพิ่มเงาให้กับรูปร่าง**, กำหนด **สีของเงา**, และ **บันทึกเอกสารที่แก้ไข** ได้โดยไม่ต้องเปิด Word ด้วยตนเอง
@@ -189,8 +185,3 @@ Happy coding!
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

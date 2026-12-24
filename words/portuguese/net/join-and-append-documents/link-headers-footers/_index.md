@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link Cabeçalhos Rodapés
 
 ## Introdução
@@ -101,14 +95,3 @@ Sim, você pode desvincular cabeçalhos e rodapés usando os métodos da API do 
 
 ### Onde posso encontrar documentação mais detalhada sobre o Aspose.Words para .NET?
 Visita [Documentação do Aspose.Words para .NET](https://reference.aspose.com/words/net/) para guias abrangentes e referências de API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

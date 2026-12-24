@@ -22,10 +22,6 @@ title: كيفية حفظ ملف docx كملف txt – تحويل docx، 
 url: /ar/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ ملف docx كملف txt – دليل كامل بلغة C#
 
 هل تساءلت يوماً **كيف تحفظ ملفات docx** كنص عادي مع الحفاظ على أي معادلات مدمجة بصيغة LaTeX؟ لست وحدك. يواجه الكثير من المطورين صعوبة عندما يحتاجون إلى طريقة سريعة برمجية لتحويل مستند Word إلى ملف `.txt` **مع** الحفاظ على ترميز الرياضيات للمعالجة اللاحقة.  
@@ -131,8 +127,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 ضع هذا
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

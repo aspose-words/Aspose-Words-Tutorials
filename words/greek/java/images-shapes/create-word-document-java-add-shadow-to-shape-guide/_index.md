@@ -32,10 +32,6 @@ title: Δημιουργία εγγράφου Word με Java – Οδηγός π�
 url: /el/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου Word Java – Οδηγός Προσθήκης Σκιάς σε Σχήμα
 
 Έχετε ποτέ χρειαστεί κώδικα **create word document java** που παράγει ένα επαγγελματικό αρχείο DOCX χωρίς να ανοίξετε το Microsoft Word; Δεν είστε μόνοι. Σε πολλές επιχειρηματικές εφαρμογές πρέπει να δημιουργούμε αναφορές, τιμολόγια ή πιστοποιητικά άμεσα, και η άμεση δημιουργία από τη Java εξοικονομεί χρόνο και άδειες.  
@@ -193,8 +189,3 @@ public class ShadowEffectDemo {
 - [Δημιουργία Εγγράφου Word Java – Προσθήκη Ορθογώνιου Σχήματος με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Πλήρης Οδηγός Επεξεργασίας Εγγράφων Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Παρακολούθηση Αλλαγών σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words Java: Πλήρης Οδηγός Αναθεώρησης Εγγράφων](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

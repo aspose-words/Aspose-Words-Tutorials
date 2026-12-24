@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assinar documento do Word
 
 ## Introdução
@@ -116,14 +110,3 @@ Aspose.Words para .NET é uma biblioteca comercial. Você pode baixar uma versã
 
 ### Onde posso encontrar mais informações sobre o Aspose.Words para .NET?
 Você pode encontrar documentação abrangente [aqui](https://reference.aspose.com/words/net/) e suporte [aqui](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

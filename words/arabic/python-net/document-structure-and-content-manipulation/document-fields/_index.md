@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع الحقول والبيانات في مستندات Word
-
 
 يُمكن لمعالجة الحقول والبيانات في مستندات Word أن تُحسّن بشكل كبير أتمتة المستندات وتمثيل البيانات. في هذا الدليل، سنستكشف كيفية التعامل مع الحقول والبيانات باستخدام واجهة برمجة تطبيقات Aspose.Words لـ Python. بدءًا من إدراج المحتوى الديناميكي ووصولًا إلى استخراج البيانات، سنغطي الخطوات الأساسية مع أمثلة برمجية.
 
@@ -135,14 +128,3 @@ doc.update_fields()
 ## الوصول إلى المزيد من الموارد
 
 لمزيد من المعلومات التفصيلية وأمثلة التعليمات البرمجية، قم بزيارة [مرجع API لـ Aspose.Words لـ Python](https://reference.aspose.com/words/python-net/). لتنزيل أحدث إصدار من المكتبة، قم بزيارة [صفحة تحميل Aspose.Words للغة بايثون](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

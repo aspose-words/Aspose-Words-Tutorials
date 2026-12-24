@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anexar documento ao espaço em branco
 
 ## Introdução
@@ -143,14 +137,3 @@ Sim, o Aspose.Words suporta vários formatos de documentos, e você pode anexar 
 ### Como posso solucionar problemas se o documento anexado não parece correto?
 
 Verifique se o documento de destino está completamente vazio antes de anexar. Qualquer conteúdo restante pode causar problemas de formatação.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

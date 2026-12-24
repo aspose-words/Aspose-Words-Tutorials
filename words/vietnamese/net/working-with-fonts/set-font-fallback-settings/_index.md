@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập cài đặt dự phòng phông chữ
 
 ## Giới thiệu
@@ -124,14 +118,3 @@ Tệp XML có thể được tạo bằng bất kỳ trình soạn thảo văn b
 ### Câu hỏi 5: Có hỗ trợ cho Aspose.Words không?
 
 Có, bạn có thể tìm thấy sự hỗ trợ trên [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Cách chỉnh sửa biểu đồ trong tài liệu Word bằng Java
 url: /vi/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh sửa biểu đồ trong tài liệu Word bằng Java
 
 Nếu bạn cần **cách chỉnh sửa biểu đồ** trong một tệp Word, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ học cách cập nhật cài đặt biểu đồ, bật lưới biểu đồ, thay đổi các tùy chọn biểu đồ và cuối cùng **lưu tài liệu đã cập nhật** mà không làm mất bất kỳ định dạng nào.
@@ -269,14 +265,8 @@ Chúc bạn lập trình vui vẻ, và đừng ngại thử nghiệm các cài �
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopf- und Fußzeile ignorieren
 
 ## Einführung
@@ -134,15 +128,3 @@ Ja, Sie können mehrere Dokumente in einer Schleife anhängen, indem Sie die `Ap
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.Words für .NET?
 
 Ausführliche Dokumentationen und Beispiele finden Sie auf der [Aspose-Website](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zwevende afbeelding invoegen in Word-document
 
 ## Invoering
@@ -151,14 +145,3 @@ Ja, Aspose.Words ondersteunt een breed scala aan afbeeldingsformaten, waaronder 
 ### Hoe krijg ik een gratis proefversie van Aspose.Words voor .NET?
 
 U kunt een gratis proefperiode krijgen van de [Aspose gratis proefpagina](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

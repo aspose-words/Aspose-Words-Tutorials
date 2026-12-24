@@ -56,10 +56,6 @@ title: AI shrnutí dokumentů v C# – kompletní průvodce
 url: /cs/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI shrnutí dokumentu v C# – kompletní průvodce
 
 Pokud potřebujete **ai document summarization** pro soubor Word, tento návod vám ukáže, jak to provést v C# od začátku až do konce. Naučíte se, jak **load a docx file**, nakonfigurovat možnosti shrnutí a zavolat buď OpenAI nebo Google k **summarize text openai**‑stylu nebo **summarize docx google**‑stylu.
@@ -253,8 +249,3 @@ Následující návody pokrývají úzce související témata, která staví na
 - [Rozsahy získání textu ve Word dokumentu](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Uložit dokument jako TXT – Kompletní C# průvodce konverzí DOCX na prostý text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Načtení s kódováním ve Word dokumentu](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

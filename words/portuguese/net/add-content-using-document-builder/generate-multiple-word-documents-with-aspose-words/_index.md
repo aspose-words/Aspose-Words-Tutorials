@@ -54,10 +54,6 @@ title: Gerar múltiplos documentos Word com Aspose.Words
 url: /pt/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar múltiplos documentos Word com Aspose.Words
 
 Se você precisa **gerar múltiplos documentos Word** em C#, Aspose.Words fornece uma API concisa que elimina o código boilerplate de manipulação de arquivos. Seja construindo um sistema de faturamento ou precisando produzir um conjunto de cartas personalizadas, este guia mostra como **criar faturas a partir de um modelo** e **gerar em lote arquivos Word** com apenas algumas linhas de código.
@@ -245,8 +241,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Anexar e Prependizar Conteúdo em Documentos Word Usando Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Combinar Múltiplos Arquivos Word com Aspose.Words para Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [Aplicar Formatação de Linha em Documentos Word com Aspose.Words para .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेबल के आस-पास के टेक्स्ट के बीच की दूरी प्राप्त करें
 
 ## परिचय
@@ -104,14 +98,3 @@ Console.WriteLine("Distance from Left: " + table.DistanceLeft);
 
 ### क्या Aspose.Words द्वारा समर्थित दस्तावेज़ प्रकारों पर कोई सीमाएँ हैं?
 Aspose.Words कई तरह के दस्तावेज़ प्रारूपों का समर्थन करता है, जिसमें DOCX, DOC, PDF, HTML, और बहुत कुछ शामिल है। [प्रलेखन](https://reference.aspose.com/words/net/) समर्थित प्रारूपों की पूरी सूची के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

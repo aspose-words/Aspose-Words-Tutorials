@@ -22,10 +22,6 @@ title: استعادة مستند Word المكسور – دليل Java الكا�
 url: /ar/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة مستند Word التالف – دليل Java الكامل
 
 هل سبق لك أن نظرت إلى **recover broken word document** وتساءلت ما إذا كنت ستحتاج إلى إعادة كتابة كل شيء؟ لست وحدك. تظهر ملفات *.docx* الفاسدة عندما تتوقف عملية الكتابة، أو يحدث خلل في القرص الصلب، أو حتى عندما يتلف مرفق البريد الإلكتروني. الخبر السار؟ لا تحتاج إلى حذف الملف. في هذا البرنامج التعليمي سنستعرض طريقة عملية لـ **open corrupted docx** واستعادة مستندات **recover damaged word** باستخدام Aspose.Words for Java.
@@ -179,8 +175,3 @@ for (Table tbl : (Iterable<Table>) corruptedDoc.getChildNodes(NodeType.TABLE, tr
 ![مخطط يوضح تدفق الاستعادة لمستند Word تالف](/images/recover-broken-word-document.png "recover broken word document")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Yazı Tipi Değiştirme Uyarılarını Yakala – Eksik Yazı Tiplerini T
 url: /tr/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipi Değiştirme Uyarılarını Yakalama – Eksik Yazı Tiplerini Tespit Etme
 
 Bir Word dosyası açarken **yazı tipi değiştirme uyarılarını yakalamak** gerektiğinde, kritik bir yazı tipinin eksik olduğunu fark ettiniz mi? Yalnız değilsiniz. Birçok kurumsal iş akışında eksik bir yazı tipi, kusursuz biçimlendirilmiş bir raporu karışık bir karmaşaya dönüştürebilir ve tek ipucu, çoğu geliştiricinin hiç görmediği sessiz bir uyarıdır.
@@ -176,8 +172,3 @@ Daha ileri gitmek ister misiniz? Şunları deneyin:
 * **Tüm bir klasörü** eksik yazı tipleri için taramak ve özet bir rapor üretmek.
 
 Şimdilik hepsi bu—iyi kodlamalar, ve belgelerinizin her zaman doğru yazı tipiyle görüntülenmesi dileğiyle!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

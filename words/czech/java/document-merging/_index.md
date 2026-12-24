@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sloučení dokumentů
-
 
 Sloučení dokumentů je klíčovým aspektem textového editoru a zpracování dokumentů, který uživatelům umožňuje kombinovat více dokumentů do jednoho sjednoceného souboru. Aspose.Words pro Javu je výkonná a všestranná knihovna, která usnadňuje bezproblémové slučování dokumentů v aplikacích Java. V tomto článku se ponoříme do základů slučování dokumentů a prozkoumáme, jak Aspose.Words zjednodušuje proces pro vývojáře v Javě.
 
@@ -42,13 +35,3 @@ Naučte se, jak spojovat a přidávat dokumenty pomocí Aspose.Words pro Javu. P
 Naučte se, jak porovnávat dokumenty a hledat mezi nimi rozdíly pomocí Aspose.Words v Javě. Náš podrobný návod vám zajistí přesnou správu dokumentů.
 ### [Sloučení dokumentů pomocí nástroje DocumentBuilder](./merging-documents-documentbuilder/)
 Naučte se, jak manipulovat s dokumenty Wordu pomocí Aspose.Words pro Javu. Vytvářejte, upravujte, slučujte a převádějte dokumenty programově v Javě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

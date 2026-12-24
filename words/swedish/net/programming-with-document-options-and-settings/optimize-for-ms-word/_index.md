@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimera för MS Word
 
 ## Introduktion
@@ -91,15 +85,3 @@ Du kan hitta detaljerad dokumentation [här](https://reference.aspose.com/words/
 
 ### Vad händer om jag behöver hjälp?
 Om du stöter på några problem kan du alltid söka hjälp på [Aspose.Words supportforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /nl/java/content-management/aspose-words-java-document-manipulation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina‑achtergrondkleur instellen met Aspose.Words voor Java
 
 In deze tutorial ontdek je **hoe je de paginabackgroundkleur instelt** met Aspose.Words voor Java en verken je gerelateerde taken zoals **het wijzigen van de paginakleur in Word‑documenten**, **documentsecties samenvoegen**, **documentachtergrondafbeeldingen maken**, en **een sectie uit een document importeren**. Aan het einde heb je een solide, productie‑klare workflow voor het programmatic aanpassen van het uiterlijk en de structuur van Word‑bestanden.
@@ -267,11 +261,3 @@ A: Laad het document met `new Document("file.doc")`, roep `setPageColor` aan, en
 **Laatst bijgewerkt:** 2025-11-26  
 **Getest met:** Aspose.Words for Java 25.3  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

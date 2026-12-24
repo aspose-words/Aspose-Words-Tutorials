@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σχολίων
 
 ## Εισαγωγή
@@ -121,14 +115,3 @@ doc.Save(dataDir + "WorkingWithComments.AddComments.docx");
 ### Μπορώ να προσθέσω απαντήσεις σε σχόλια;
 
 Το Aspose.Words σάς επιτρέπει να εργάζεστε με σχόλια σε νήματα, επιτρέποντάς σας να προσθέτετε απαντήσεις σε υπάρχοντα σχόλια για πιο λεπτομερείς συζητήσεις.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

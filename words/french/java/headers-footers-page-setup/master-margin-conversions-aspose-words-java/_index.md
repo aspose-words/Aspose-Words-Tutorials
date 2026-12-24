@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les conversions de marge dans Aspose.Words pour Java : Guide complet de mise en page
 
 ## Introduction
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Ce guide offre un aperçu complet de la conversion des marges de page avec Aspose.Words pour Java. En suivant l'approche structurée et les exemples, vous pourrez gérer efficacement la mise en page des documents dans vos applications.
 
 **Prochaines étapes :** Explorez les fonctionnalités supplémentaires d'Aspose.Words pour améliorer davantage vos capacités de traitement de documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

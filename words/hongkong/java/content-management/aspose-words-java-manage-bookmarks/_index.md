@@ -72,10 +72,6 @@ url: /zh-hant/java/content-management/aspose-words-java-manage-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 為 Word 新增書籤：插入、更新與移除
 
 ## 簡介
@@ -322,10 +318,3 @@ A: Aspose.Words for Java 支援 Java 8 至 Java 17，包含所有 LTS 版本
 - [在 Word 文件中加入內容控制項（使用 Aspose Words）](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [提取 Word 超連結（Java） – 使用 Aspose.Words 掌握超連結管理](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位與加入內容](/words/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

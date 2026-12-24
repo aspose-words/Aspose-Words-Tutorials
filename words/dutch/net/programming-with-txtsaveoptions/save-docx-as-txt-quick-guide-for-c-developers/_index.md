@@ -23,10 +23,6 @@ title: Docx opslaan als txt – Snelle gids voor C#‑ontwikkelaars
 url: /nl/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als txt – Complete C# Tutorial
 
 Heb je ooit **save docx as txt** moeten doen, maar wist je niet hoe je je vergelijkingen intact kon houden? Je bent niet de enige. In veel automatiseringspijplijnen moeten we **convert Word to txt** terwijl we de wiskundige markup behouden, en de gebruikelijke copy‑paste truc werkt gewoon niet.  
@@ -158,8 +154,3 @@ Wat is het volgende?
 Voel je vrij om te experimenteren met de `TxtSaveOptions`‑instellingen om codering, regeleinden of zelfs aangepaste delimiters fijn af te stemmen. En als je tegen een probleem aanloopt, zijn de Aspose‑communityforums een goede plek om hulp te vragen.
 
 Veel plezier met coderen, en moge je tekst‑exports schoon zijn en je vergelijkingen prachtig worden weergegeven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Skrytí obrázku ve Wordu – krok za krokem Java průvodce s Aspose
 url: /cs/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrýt obrázek ve Wordu – krok za krokem průvodce v Javě s Aspose
 
 Pokud potřebujete **skrýt obrázek ve Wordu** programově, tento průvodce ukazuje kompletní řešení. Uvidíte, jak najít obrázek, nastavit příznak skrytí a zapsat aktualizovaný soubor zpět na disk.
@@ -174,8 +170,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Show Hide Bookmarked Content In Word Document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

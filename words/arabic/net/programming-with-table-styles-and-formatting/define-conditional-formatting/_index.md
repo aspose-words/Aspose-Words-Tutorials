@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعريف التنسيق الشرطي
 
 ## مقدمة
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DefineConditionalFormatt
 
 ### هل يمكنني أتمتة التنسيق الشرطي للمستندات الكبيرة؟
 نعم، يمكنك أتمتة العملية باستخدام الحلقات والشروط في الكود الخاص بك، مما يجعلها فعالة للمستندات الكبيرة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

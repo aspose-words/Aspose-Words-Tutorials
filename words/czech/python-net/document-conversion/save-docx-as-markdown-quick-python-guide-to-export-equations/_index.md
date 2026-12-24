@@ -25,10 +25,6 @@ title: Uložte docx jako markdown – Rychlý průvodce Pythonem pro export rovn
 url: /cs/python/document-conversion/save-docx-as-markdown-quick-python-guide-to-export-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit docx jako markdown – Převod Wordu na Markdown s LaTeX rovnicemi
 
 Už jste někdy potřebovali **uložit docx jako markdown**, ale zadrhla vás část s matematikou? Nejste v tom sami — vývojáři často bojují s tím, jak zachovat rovnice při přechodu z Wordu do čistých textových formátů. Dobrá zpráva? S Aspose.Words pro Python můžete **převést word na markdown** a nechat každý objekt Office Math vykreslený jako LaTeX během jednoho plynulého běhu.
@@ -226,8 +222,3 @@ Máte otázky ohledně licencování, zpracování vložených obrázků nebo in
 ![uložit docx jako markdown příklad](image.png){: .img-fluid alt="ilustrace workflow ukládání docx jako markdown"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

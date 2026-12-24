@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 워터마킹 및 페이지 설정
 
 ## 소개
@@ -149,14 +143,3 @@ doc.getFirstSection().getPageSetup().setPageStartingNumber(5);
 이 광범위한 가이드에서는 Aspose.Words for Java를 사용하여 문서 워터마킹 및 페이지 설정 기술을 살펴보았습니다. 제공된 소스 코드 조각과 통찰력을 바탕으로 이제 문서를 정교하게 조작하고 서식을 지정할 수 있는 도구를 갖추게 되었습니다. Aspose.Words for Java를 사용하면 사용자의 정확한 사양에 맞춰 전문적이고 브랜드화된 문서를 제작할 수 있습니다.
 
 문서 조작을 완벽하게 익히는 것은 개발자에게 매우 중요한 기술이며, Aspose.Words for Java는 이러한 여정에서 든든한 동반자가 되어 드립니다. 지금 바로 멋진 문서를 만들어 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

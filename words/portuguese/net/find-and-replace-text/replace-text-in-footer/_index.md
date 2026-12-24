@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substituir texto no rodapé
 
 ## Introdução
@@ -114,14 +108,3 @@ Sim, o Aspose.Words suporta o uso de expressões regulares para operações de l
 
 ### Como lidar com vários rodapés em um documento?
 Se o seu documento tiver várias seções com rodapés diferentes, itere em cada seção e aplique a substituição de texto para cada rodapé individualmente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

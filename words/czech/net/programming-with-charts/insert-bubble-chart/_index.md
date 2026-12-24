@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení bublinového grafu do dokumentu Word
 
 ## Zavedení
@@ -114,14 +108,3 @@ Bezplatnou zkušební verzi můžete získat od [webové stránky](https://relea
 ### Kde najdu další návody a podporu pro Aspose.Words pro .NET?
 
 Další návody a podporu naleznete na [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir linha por marcador em documento do Word
 
 ## Introdução
@@ -98,14 +92,3 @@ Sim, o Aspose.Words para .NET fornece vários métodos para navegar e manipular 
 
 ### Este método funciona para todos os tipos de documentos do Word?
 Este método funciona para documentos compatíveis com o Aspose.Words para .NET. Certifique-se de que o formato do seu documento seja compatível.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

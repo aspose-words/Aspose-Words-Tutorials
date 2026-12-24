@@ -33,10 +33,6 @@ title: 使用 AI 在 C# 中摘要文字 – 完整程式設計指南
 url: /zh-hant/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 AI 在 C# 中摘要文字 – 完整程式指南
 
 有沒有想過在不離開 IDE 的情況下 **使用 AI 摘要文字**？也許你手頭有一堆 *.docx* 報告，需要快速的執行摘要。好消息是，你可以全部在 C# 中完成——載入 Word 文件、呼叫 AI 摘要服務，並列印出整潔的五句概述。
@@ -296,8 +292,3 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 - [Word 文件 - 尋找與取代文字](/words/english/net/find-and-replace-text/)
 - [範圍取得文字於 Word 文件](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [複製書籤文字於 Word 文件](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

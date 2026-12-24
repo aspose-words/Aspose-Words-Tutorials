@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เอกสารของเจ้าของ
 
 ## การแนะนำ
@@ -122,14 +116,3 @@ Console.WriteLine("Paragraph has a parent node: " + (para.ParentNode != null));
 
 ### จะเกิดอะไรขึ้นหากฉันเพิ่มโหนดลงในเอกสารอื่น?  
 โหนดสามารถอยู่ในเอกสารได้เพียงฉบับเดียวเท่านั้น หากคุณพยายามเพิ่มโหนดลงในเอกสารอื่น คุณจะต้องสร้างโหนดใหม่ในเอกสารใหม่
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

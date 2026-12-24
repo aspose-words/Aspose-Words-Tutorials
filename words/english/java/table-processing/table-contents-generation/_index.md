@@ -7,13 +7,6 @@ weight: 14
 url: /java/table-processing/table-contents-generation/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Table of Contents Generation
 
 ## Introduction
@@ -43,7 +36,6 @@ Follow these steps to generate a dynamic TOC in your Word document.
 
 The first step is to create a new document and use the `DocumentBuilder` class to manipulate it.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -56,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Step 2: Insert the Table of Contents
 
 Now, let’s insert the TOC at the beginning of the document.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -73,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Step 3: Add Headings to Populate the TOC
 
 TO populate the TOC, you need to add paragraphs with heading styles.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -94,7 +84,6 @@ builder.writeln("Heading 2");
 
 To demonstrate TOC levels, include nested headings.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -112,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 The TOC field must be updated to display the latest headings.
 
-
 ```java
 doc.updateFields();
 ```
@@ -122,7 +110,6 @@ doc.updateFields();
 ## Step 6: Save the Document
 
 Finally, save the document to your desired format.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -150,14 +137,3 @@ Yes, the TOC will appear in the PDF if you save the document in `.pdf` format.
 
 ### Where can I find more documentation?
 Check out the [Aspose.Words for Java documentation](https://reference.aspose.com/words/java/) for more examples and details.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

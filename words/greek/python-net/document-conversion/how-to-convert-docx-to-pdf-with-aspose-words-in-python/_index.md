@@ -34,10 +34,6 @@ title: Πώς να μετατρέψετε docx σε pdf με το Aspose.Words �
 url: /el/python/document-conversion/how-to-convert-docx-to-pdf-with-aspose-words-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε docx σε pdf με Aspose.Words σε Python
 
 Αν χρειάζεστε **γρήγορη μετατροπή docx σε pdf**, το Aspose.Words for Python προσφέρει μια αξιόπιστη λύση. Αυτός ο οδηγός σας καθοδηγεί στη μετατροπή ενός αρχείου DOCX σε PDF, ενώ επίσης δείχνει πώς να **δημιουργήσετε αρχείο συμβατό με pdf/a-1a** που πληροί τα πρότυπα αρχειοθέτησης.
@@ -207,8 +203,3 @@ if __name__ == "__main__":
 
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

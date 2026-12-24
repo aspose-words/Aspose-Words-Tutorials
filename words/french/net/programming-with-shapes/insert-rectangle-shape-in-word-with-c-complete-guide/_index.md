@@ -56,10 +56,6 @@ title: Insérer une forme rectangulaire dans Word avec C# – guide complet
 url: /fr/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une forme rectangulaire dans Word avec C# – guide complet
 
 Si vous devez **insérer une forme rectangulaire** dans un document Word en utilisant C#, ce guide vous montre les étapes exactes. Vous apprendrez également **comment masquer une forme** afin qu'elle n'apparaisse pas dans le fichier final, ce qui répond à la requête courante **hide shape in Word** et démontre comment **create hidden shape** programmatically.
@@ -216,8 +212,3 @@ N'hésitez pas à expérimenter avec différentes dimensions, couleurs et param�
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
 - [Créer une forme rectangulaire dans Word avec Aspose.Words – Guide étape par étape](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

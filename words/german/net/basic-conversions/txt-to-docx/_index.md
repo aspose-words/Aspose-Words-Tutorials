@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textdatei in Word-Dokument konvertieren
 
 ## Einführung
@@ -74,14 +68,3 @@ Ja, Sie können mithilfe der Aspose.Words-APIs mehrere Textdateien stapelweise v
 
 ### Wo finde ich weitere Ressourcen und Support für Aspose.Words?
 Besuchen Sie die [Aspose.Words-Dokumentation](https://reference.aspose.com/words/net/) Und [Support-Forum](https://forum.aspose.com/c/words/8) für weitere Informationen und Unterstützung.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

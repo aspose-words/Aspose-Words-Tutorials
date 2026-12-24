@@ -7,12 +7,6 @@
 "weight": 1540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání API grafů slov
 
 Výukové programy Aspose.Words pro .NET Graphics Programming nabízejí komplexní zdroj pro výuku tvorby a manipulace s grafikou v dokumentech Word. Výukové programy vás provedou kroky pro přidání grafů, přizpůsobení jejich vzhledu, úpravu dat a další. Ať už jste začátečník nebo zkušený vývojář, tyto výukové programy vám pomohou zvládnout grafické funkce v Aspose.Words.
@@ -22,35 +16,6 @@ V těchto tutoriálech se naučíte, jak vytvářet různé typy grafů, jako js
 těmito tutoriály budete moci vylepšit své dokumenty Word přidáním vizuálně atraktivní a informativní grafiky. Naučíte se, jak využít pokročilé grafické funkce v Aspose.Words pro .NET a efektivně je integrovat do svých aplikací. Prozkoumejte tyto tutoriály a rozšířte si své grafické dovednosti v Aspose.Words.
 
  ## Návody
-
-{{< tutorial-card link="./uniform-data-labels/" title="Nastavte jednotné popisky dat ve sloupcovém grafu pomocí Aspose.Words pro .NET" imgSrc="./uniform-data-labels/images/thumb.png" >}}
-
-{{< tutorial-card link="./resize-chart/" title="Proporcionální změna velikosti grafu při změně velikosti stránky ve Wordu pomocí Aspose.Words pro .NET" imgSrc="./resize-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-custom-chart/" title="Vložení vlastního sloupcového grafu do dokumentu Word pomocí Aspose.Words for .NET" imgSrc="./insert-custom-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./hide-plot-border/" title="Skrytí okraje oblasti vykreslování ve sloupcovém grafu pomocí Aspose.Words pro .NET" imgSrc="./hide-plot-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./remove-chart-series/" title="Odeberte řadu grafu z Word Documentu pomocí Aspose.Words pro .NET" imgSrc="./remove-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-sample-column-chart/" title="Vložte ukázkový sloupcový graf do dokumentu Word pomocí Aspose.Words pro .NET" imgSrc="./insert-sample-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-named-series/" title="Přidejte pojmenovanou datovou řadu do histogramového grafu ve Wordu pomocí Aspose.Words pro .NET" imgSrc="./add-named-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./validate-chart-data/" title="Ověřte řady grafu a datové body v dokumentu Word pomocí Aspose.Words pro .NET" imgSrc="./validate-chart-data/images/thumb.png" >}}
-
-{{< tutorial-card link="./customize-x-axis-gridlines/" title="Přizpůsobte mřížky osy X ve sloupcovém grafu pomocí Aspose.Words pro .NET" imgSrc="./customize-x-axis-gridlines/images/thumb.png" >}}
-
-{{< tutorial-card link="./format-secondary-axis/" title="Formátování sekundární osy X a nastavení zobrazovacích jednotek na tisíce v čárových grafech Word pomocí Aspose.Words pro .NET" imgSrc="./format-secondary-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./update-chart-title/" title="Aktualizujte název grafu a přepněte viditelnost legendy ve Wordu pomocí Aspose.Words pro .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
-
-{{< tutorial-card link="./create-pie-chart-in-word-with-aspose-words/" title="Vytvořte koláčový graf ve Wordu pomocí Aspose.Words" imgSrc="./create-pie-chart-in-word-with-aspose-words/images/thumb.png" >}}
-
-
-
-
-
 
 | Název | Popis |
 | --- | --- |
@@ -82,11 +47,3 @@ těmito tutoriály budete moci vylepšit své dokumenty Word přidáním vizuál
 | [Jak vytvořit dokument Word s přizpůsobeným koláčovým grafem v C#](./how-to-create-word-document-with-a-customized-pie-chart-in-c/) | Naučte se vytvořit dokument Word s vlastním koláčovým grafem pomocí Aspose.Words pro .NET v C#. |
 | [Vytvoření radarového grafu v dokumentu Word – kompletní průvodce C#](./create-radar-chart-in-a-word-document-complete-c-guide/) | Naučte se, jak vytvořit radarový graf v dokumentu Word pomocí Aspose.Words pro .NET v podrobném C# průvodci. |
 | [Vytvoření koláčového grafu v dokumentu Word pomocí Aspose.Words](./create-pie-chart-word-document-with-aspose-words/) | Naučte se, jak vytvořit koláčový graf v dokumentu Word pomocí Aspose.Words pro .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

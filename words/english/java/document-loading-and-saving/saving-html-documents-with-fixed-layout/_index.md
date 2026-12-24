@@ -8,12 +8,6 @@ url: /java/document-loading-and-saving/saving-html-documents-with-fixed-layout/
 date: 2025-12-27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save HTML with Fixed Layout using Aspose.Words for Java
 
 In this tutorial you’ll discover **how to save html** documents with a fixed layout while preserving the original Word formatting. Whether you need to **convert Word to HTML**, **export Word HTML** for web viewing, or simply **save document as html** for archiving, the steps below walk you through the entire process using Aspose.Words for Java.
@@ -112,11 +106,3 @@ You now know **how to save html** documents with a fixed layout using Aspose.Wor
 **Last Updated:** 2025-12-27  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

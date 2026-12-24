@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hình dạng vào tài liệu Word bằng Aspose.Words
 Hướng dẫn này trình bày cách sử dụng Aspose.Words cho .NET để chèn và thao tác các hình dạng, chẳng hạn như hộp văn bản, trong tài liệu Word. Bạn sẽ học cách định vị các hình dạng tuyệt đối hoặc tương đối, đặt góc xoay và lưu tài liệu ở định dạng ISO 29500:2008 Transitional DOCX bằng cách sử dụng `OoxmlSaveOptions`. Ví dụ này giúp đơn giản hóa việc làm việc với các hình dạng trong tài liệu Word, cho phép các nhà phát triển tạo nội dung hấp dẫn về mặt thị giác một cách dễ dàng.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 1. Tải xuống Aspose.Words cho .NET:  
    Nhận phiên bản mới nhất của Aspose.Words cho .NET từ [trang tải xuống](https://releases.aspose.com/words/net/).  
@@ -46,12 +34,3 @@ Hướng dẫn này trình bày cách sử dụng Aspose.Words cho .NET để ch
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

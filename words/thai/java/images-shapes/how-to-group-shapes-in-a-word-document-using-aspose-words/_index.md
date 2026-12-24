@@ -58,10 +58,6 @@ title: วิธีจัดกลุ่มรูปทรงในเอกส�
 url: /th/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการจัดกลุ่มรูปร่างในเอกสาร Word ด้วย Aspose.Words
 
 หากคุณต้องการ **how to group shapes** ในไฟล์ Word นี้ การสอนนี้จะแสดงวิธีแก้ไข Java แบบครบถ้วน คุณจะได้เห็นวิธี **set shape size**, **insert image into document**, **add picture to group**, และ **create rectangle shape**—ทั้งหมดพร้อมคำอธิบายที่ชัดเจนและตัวอย่างโค้ดที่สามารถรันได้
@@ -229,8 +225,3 @@ GroupShape ทำหน้าที่เหมือนคอนเทนเน
 - [สร้างเอกสาร Word ด้วย Java – เพิ่ม Rectangle Shape พร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [การใช้ Document Shapes ใน Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

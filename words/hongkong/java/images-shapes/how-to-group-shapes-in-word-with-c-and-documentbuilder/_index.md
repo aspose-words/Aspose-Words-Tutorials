@@ -65,10 +65,6 @@ title: 如何使用 C# 與 DocumentBuilder 在 Word 中將圖形分組
 url: /zh-hant/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中使用 C# 和 DocumentBuilder 群組圖形
 
 如果您需要在 C# 應用程式中 **在 Word 中群組圖形**，本教學將逐步說明如何操作。您將看到如何 *插入矩形圖形*、將多個繪圖合併為單一群組，最後 **建立包含群組物件的空白 Word 檔案**。
@@ -287,8 +283,3 @@ static Document CreateBlankWordFile()
 
 - [使用 Aspose.Words for .NET 在 Word 文件中建立群組圖形](/words/english/net/working-with-shapes/add-group-shape/)
 - [使用 Aspose.Words for .NET 在 Word 文件中插入圖形](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

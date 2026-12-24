@@ -51,10 +51,6 @@ title: Create Accessible PDF from DOCX with Aspose.Words – Complete Step‑by�
 url: /java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Accessible PDF from DOCX – Complete Step‑by‑Step Guide
 
 Ever needed to **create accessible PDF** from a Word document but weren’t sure which settings actually make the file readable by screen‑readers? You’re not alone. In many compliance‑driven projects, simply converting a *.docx* to PDF isn’t enough—you have to tell the PDF engine how to tag content, which compliance level to target, and even how to treat visual elements like horizontal rules.
@@ -212,13 +208,6 @@ Got questions or want to share your own accessibility success story? Drop a comm
 
 ## Related Tutorials
 
-- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance]({{< relref "net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/_index.md" >}})
-- [How to Create PDF Documents with Aspose.Words for Java \| Document Processing API]({{< relref "java/_index.md" >}})
-- [How to Export LaTeX from Word: Convert DOCX to Markdown \& Save as PDF]({{< relref "java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](../../../net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [How to Create PDF Documents with Aspose.Words for Java \| Document Processing API](../../)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown \& Save as PDF](../how-to-export-latex-from-word-convert-docx-to-markdown-save/)

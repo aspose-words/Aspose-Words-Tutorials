@@ -36,10 +36,6 @@ title: كيفية حفظ ملف Word كـ PDF مع وضع وسوم للأشكا�
 url: /ar/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ Word كملف PDF مع وضع العلامات على الأشكال في Python
 
 إذا كنت بحاجة إلى **حفظ Word كملف PDF** والحفاظ على كل رسم في مكانه بالضبط، يوضح لك هذا الدليل طريقة موثوقة للقيام بذلك باستخدام Aspose.Words for Python. ستتعلم أيضًا **كيفية تصدير الأشكال** و**كيفية وضع العلامات على الأشكال** بحيث تتحول الكائنات العائمة إلى عناصر مضمنة أثناء التحويل.
@@ -214,8 +210,3 @@ if __name__ == "__main__":
 - [حفظ Word كملف PDF – تحويل الأشكال إلى مضمنة باستخدام Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [كيفية حفظ Word كملف PDF باستخدام Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [كيفية تحويل DOCX إلى PDF في Python باستخدام Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

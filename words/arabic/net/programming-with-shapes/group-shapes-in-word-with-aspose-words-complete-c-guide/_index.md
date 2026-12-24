@@ -70,10 +70,6 @@ title: تجميع الأشكال في Word باستخدام Aspose.Words – د�
 url: /ar/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجميع الأشكال في Word – دليل C# كامل
 
 هل تساءلت يومًا كيف **تجميع الأشكال في Word** دون العبث بالواجهة؟ لست وحدك. سواء كنت تُنشئ العقود أو النشرات أو المخططات برمجيًا، فإن القدرة على **إضافة شكل مستطيل**، **تعريف شكل بيضاوي**، ثم **تجميع الأشكال في Word** يمكن أن توفر لك ساعات من العمل اليدوي.
@@ -311,8 +307,3 @@ class Program
 
 - [إدراج أشكال في مستندات Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

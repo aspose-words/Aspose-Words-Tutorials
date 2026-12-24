@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτοματοποίηση Word εύκολα
 
 ## Εισαγωγή
@@ -185,14 +179,3 @@ A6: Ναι, μπορείτε εύκολα να εισαγάγετε εικόνε
 
 ### Προσφέρει το Aspose.Words υποστήριξη για χειρισμό εγγράφων που βασίζεται στο cloud;
 Ναι, το Aspose.Words μπορεί να ενσωματωθεί άψογα με πλατφόρμες cloud, καθιστώντας το μια εξαιρετική επιλογή για εφαρμογές που βασίζονται στο cloud.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

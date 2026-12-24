@@ -63,10 +63,6 @@ title: كيفية تجميع الأشكال في Word وإضافة الأشكا�
 url: /ar/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تجميع الأشكال في Word وإضافة أشكال إلى مستند Word
 
 إذا كنت بحاجة إلى **how to group shapes in Word**، فإن هذا الدليل يشرح لك العملية بالكامل باستخدام Aspose.Words for .NET. ستتعلم أيضًا **add shapes to Word document** ببضع أسطر من كود C#، بحيث يكون الناتج جاهزًا لأي سيناريو تقارير أو قوالب.
@@ -251,8 +247,3 @@ namespace WordShapeGrouping
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

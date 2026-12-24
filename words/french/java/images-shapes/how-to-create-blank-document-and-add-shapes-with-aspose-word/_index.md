@@ -38,10 +38,6 @@ title: Comment créer un document vierge et ajouter des formes avec Aspose.Words
 url: /fr/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document vierge et ajouter des formes avec Aspose.Words en C#
 
 Si vous devez **créer un document vierge** et le remplir avec des graphiques, ce guide vous montre exactement comment faire. Vous verrez comment **insérer une forme rectangle**, ajouter d’autres objets de dessin, puis **regrouper plusieurs formes** afin qu’elles se comportent comme une seule unité.
@@ -184,14 +180,8 @@ Prêt à explorer davantage ? Essayez d’ajouter une forme image au groupe, e
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Créer une forme groupée dans un document Word avec Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insérer des formes dans des documents Word avec Aspose.Words pour .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Créer un document Word vierge avec Aspose.Words – Guide étape par étape](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

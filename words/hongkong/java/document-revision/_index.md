@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件修訂
-
 
 文件修訂是文字處理和文件處理的重要方面，確保文件經過徹底的審查和更新。 Aspose.Words for Java 提供有關文件修訂的全面教程，使開發人員能夠有效地管理修訂並維護版本控制。
 
@@ -45,13 +38,3 @@
 學習使用 Aspose.Words for Java 進行高效率的文件版本控制。管理變更、無縫協作並輕鬆追蹤修訂。
 ### [文件協作與審查](./document-collaboration-review/)
 使用 Aspose.Words for Java 實現高效的文件協作和審查。了解如何追蹤變更、共用文件和簡化工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

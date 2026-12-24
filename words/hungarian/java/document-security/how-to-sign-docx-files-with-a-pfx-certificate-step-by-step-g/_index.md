@@ -55,10 +55,6 @@ title: Hogyan írjunk alá docx fájlokat PFX tanúsítvánnyal – lépésről 
 url: /hu/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan írjunk alá docx fájlokat PFX tanúsítvánnyal – lépésről‑lépésre útmutató
 
 Ha programozott módon kell **how to sign docx** fájlokat aláírni, ez az útmutató megmutatja a pontos lépéseket. Megtanulod, hogyan **sign document pfx** fájlokat aláírj, konfiguráld az XAdES‑EPES-t, és állíts elő ellenőrizhető DOCX kimenetet – mindezt tiszta Java-ban.
@@ -250,8 +246,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Word dokumentum aláírása](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Dokumentum aláírása](/words/hindi/net/programming-with-digital-signatures/sign-document/)
 - [Dokumentum aláírása](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Zapisz docx jako markdown w Javie – Kompletny przewodnik krok po kroku
 url: /pl/java/document-conversion-and-export/save-docx-as-markdown-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako markdown – Kompletny tutorial Java
 
 Czy kiedykolwiek potrzebowałeś **zapisania docx jako markdown**, ale nie wiedziałeś od czego zacząć? Może masz raport w Wordzie, który musi być kontrolowany wersjami, albo wprowadzasz dokumentację do generatora stron statycznych. Tak czy inaczej, trafiłeś we właściwe miejsce. W tym przewodniku przeprowadzimy Cię krok po kroku przez konwersję pliku `.docx` do Markdown przy użyciu biblioteki Aspose.Words, a także pokażemy, jak kontrolować obsługę pustych akapitów.
@@ -201,8 +197,3 @@ Właśnie nauczyłeś się, jak **save docx as markdown** przy użyciu Javy, prz
 Od tego momentu eksperymentuj z `MarkdownSaveOptions`, aby dopasować je do potrzeb projektu, automatyzuj zadania wsadowe lub łącz wynik z generatorami stron statycznych. Możliwości są nieograniczone, a Ty masz solidne podstawy do każdego zadania **java convert docx to markdown**.
 
 Masz więcej pytań o **load word document java**, lub potrzebujesz wskazówek dotyczących obsługi obrazów w Markdown? Zostaw komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

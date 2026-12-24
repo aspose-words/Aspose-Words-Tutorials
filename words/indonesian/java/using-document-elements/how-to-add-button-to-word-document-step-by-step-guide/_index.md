@@ -46,10 +46,6 @@ title: Cara Menambahkan Tombol ke Dokumen Word – Panduan Langkah demi Langkah
 url: /id/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Tombol ke Dokumen Word – Tutorial Lengkap Aspose.Words
 
 Pernah bertanya-tanya **cara menambahkan tombol ke dokumen Word** tanpa membuka UI dan mengklik‑klik? Anda bukan satu‑satunya. Banyak pengembang perlu menyematkan kontrol interaktif secara programatik—bayangkan tombol “Submit” dalam sebuah templat yang nanti diisi oleh pengguna akhir. Kabar baik? Dengan Aspose.Words untuk Java Anda dapat melakukannya dalam beberapa baris kode.
@@ -233,8 +229,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Menyisipkan Gambar Inline dalam Dokumen Word menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Membuat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

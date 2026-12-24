@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделить документ Word по страницам
 
 ## Введение
@@ -86,14 +80,3 @@ Aspose.Words сохраняет исходное форматирование и
 
 ### Могу ли я автоматизировать этот процесс для нескольких документов?
 Да, вы можете создать скрипт для автоматизации процесса разделения нескольких документов в каталоге.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός στηλών υποσημείωσης
 
 ## Εισαγωγή
@@ -89,14 +83,3 @@ doc.Save(dataDir + "WorkingWithFootnotes.SetFootNoteColumns.docx");
 
 ### Μπορώ να κάνω προεπισκόπηση των αλλαγών πριν αποθηκεύσω το έγγραφο;  
 Ναι, μπορείτε να χρησιμοποιήσετε τις επιλογές απόδοσης του Aspose.Words για να κάνετε προεπισκόπηση του εγγράφου. Ωστόσο, αυτό απαιτεί πρόσθετα βήματα και ρύθμιση.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

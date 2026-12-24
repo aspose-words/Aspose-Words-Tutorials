@@ -42,10 +42,6 @@ title: استعادة ملف Word التالف – دليل كامل لإع�
 url: /ar/net/programming-with-loadoptions/recover-damaged-word-file-complete-guide-to-setting-recovery/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة ملف Word تالف – دليل كامل لتعيين وضع الاستعادة
 
 هل فتحت ملف **Word** لا يفتح لأنه تالف؟ لست وحدك. تظهر سيناريوهات **استعادة ملف Word تالف** طوال الوقت — سواءً كان ذلك بسبب تعطل، أو مزامنة شبكة سيئة، أو ماكرو مشاغب. الخبر السار؟ مع وضع الاستعادة المناسب يمكنك غالبًا إحياء المستند دون الحاجة إلى إصلاح يدوي.
@@ -258,14 +254,8 @@ class RecoverWordFileDemo
 
 ---
 
-
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

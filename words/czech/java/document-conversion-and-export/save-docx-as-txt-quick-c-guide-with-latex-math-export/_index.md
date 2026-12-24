@@ -25,10 +25,6 @@ title: Uložení docx jako txt – Rychlý průvodce C# s exportem LaTeXových m
 url: /cs/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt – Kompletní C# tutoriál (včetně exportu LaTeX matematiky)
 
 Už jste se někdy zamýšleli, jak **save docx as txt** provést, aniž byste ztratili matematiku, kterou jste strávili hodinami psaním? Nejste v tom sami. Mnoho vývojářů potřebuje prostý textový výpis souboru Word *a* čistou LaTeX reprezentaci rovnic uvnitř. V tomto průvodci projdeme stručné, připravené řešení vhodné do produkce, které dělá obojí.
@@ -189,8 +185,3 @@ Právě jsme ukázali, jak **save docx as txt** provést a zároveň zachovat ka
 Další kroky? Zkuste propojit tuto konverzi se statickým generátorem stránek, aby se automaticky vytvářela LaTeX‑připravená dokumentace, nebo pošlete TXT výstup do vlastního parseru, který extrahuje pouze rovnice pro databázi zaměřenou na matematiku. Můžete také prozkoumat **convert word file txt** pro vícejazyčné korpusy, nebo experimentovat s příznakem `convert word math latex` u složitých výzkumných prací.
 
 Neváhejte zanechat komentář, pokud narazíte na problém, nebo sdílet své úpravy. Šťastné programování, a ať jsou vaše textové soubory vždy čisté a váš LaTeX bezchybý!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

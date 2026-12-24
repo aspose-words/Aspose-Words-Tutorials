@@ -64,10 +64,6 @@ title: บันทึกไฟล์ docx เป็น pdf ด้วย Aspose.
 url: /th/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกไฟล์ docx เป็น pdf ด้วย Aspose.Words – คู่มือ Java ฉบับสมบูรณ์
 
 เคยลอง **บันทึกไฟล์ docx เป็น pdf** แล้วเจอปัญหาเมื่อรูปแบบลอยหายไปหรือเลย์เอาต์เสียหายหรือไม่? คุณไม่ได้เป็นคนแรกที่เจอเรื่องนี้ ในหลายแอปพลิเคชันระดับองค์กร การรักษารูปแบบที่แม่นยำของไฟล์ Word—โดยเฉพาะเมื่อมีกล่องข้อความ ภาพ หรือแผนภูมิ—เป็นสิ่งสำคัญ ข่าวดีคือ Aspose.Words for Java ทำให้การ **แปลง docx เป็น pdf** เป็นเรื่องง่าย ๆ พร้อมคงวัตถุลอยที่ซับซ้อนไว้
@@ -250,8 +246,3 @@ for (String f : files) {
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

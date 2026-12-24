@@ -20,10 +20,6 @@ title: تحذيرات استبدال الخط في السجل – دليل Aspos
 url: /ar/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحذيرات استبدال الخطوط – دليل Aspose.Words الكامل
 
 تسجيل تحذيرات استبدال الخطوط أمر أساسي عندما تحتاج إلى ضمان أن مستند Word سيظهر بنفس الشكل تمامًا بعد تحميله بواسطة Aspose.Words. إذا تساءلت يومًا عن **كيفية اكتشاف الخطوط المفقودة** أو أردت معرفة **كيفية التقاط الخطوط المفقودة**، فأنت في المكان الصحيح.  
@@ -189,8 +185,3 @@ foreach ($font in $fonts) {
 - استكشاف API `FontSettings` في Aspose.Words لتوفير خطوط بديلة مخصصة.
 
 هل لديك أسئلة أو سيناريو معقد؟ اترك تعليقًا، وسنحل المشكلة معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

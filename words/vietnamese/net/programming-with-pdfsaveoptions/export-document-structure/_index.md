@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất cấu trúc tài liệu Word sang tài liệu PDF
 
 ## Giới thiệu
@@ -93,14 +87,3 @@ Bạn có thể nhận được bản dùng thử miễn phí từ [Trang web As
 
 ### Tôi phải làm gì nếu gặp vấn đề?
 Bạn có thể tìm kiếm sự giúp đỡ từ [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

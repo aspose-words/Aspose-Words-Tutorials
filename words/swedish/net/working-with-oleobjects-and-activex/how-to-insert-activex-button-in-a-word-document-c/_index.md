@@ -57,10 +57,6 @@ title: Hur man infogar en ActiveX‑knapp i ett Word‑dokument (C#)
 url: /sv/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar en ActiveX‑knapp i ett Word‑dokument (C#)
 
 Om du behöver veta **hur man infogar ActiveX**‑kontroller i en Word‑fil, visar den här guiden de exakta stegen med Aspose.Words för .NET. Du kommer att **lägga till en kommandoknapp**, **sätta knappens rubrik** och **generera en interaktiv knapp** som fungerar när dokumentet öppnas.
@@ -244,8 +240,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Hur man lägger till en ActiveX‑knapp i ett Word‑dokument med Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Skapa Word‑dokument med ActiveX‑knapp – C#‑guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

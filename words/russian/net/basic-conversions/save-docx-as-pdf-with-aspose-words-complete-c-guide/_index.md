@@ -24,10 +24,6 @@ title: Сохранение DOCX в PDF с помощью Aspose.Words – По
 url: /ru/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # сохранить docx как pdf – Полный учебник C#
 
 Когда‑нибудь вам нужно было **save docx as pdf**, но вы не были уверены, какая библиотека даст вам чистый, доступный результат? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда хотят **convert word to pdf**, сохраняя соответствие стандартам PDF/UA.  
@@ -126,7 +122,6 @@ namespace DocxToPdfDemo
 ```
 
 Запустите программу (`dotnet run` или нажмите **F5** в Visual Studio), и вы найдете `output.pdf` рядом с исходным файлом. Откройте его в Adobe Acrobat Reader и установите флажок **Файл → Свойства → Описание → PDF/A и PDF/UA** – вы должны увидеть в списке «PDF/UA-1».
-
 
 ---
 
@@ -261,8 +256,3 @@ namespace DocxToPdfDemo
 Удачного кодирования, и пусть ваши PDF-файлы всегда будут доступны! 🚀
 
 ![save docx as pdf example](/images/save-docx-as-pdf.png){alt="save docx as pdf using Aspose.Words"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

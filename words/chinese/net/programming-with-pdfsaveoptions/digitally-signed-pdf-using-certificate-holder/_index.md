@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用证书持有者将数字签名添加到 PDF
 
 ## 介绍
@@ -103,14 +97,3 @@ Aspose.Words for .NET 是一款商业产品，但您可以从 [Aspose 网站](ht
 
 ### 我可以使用 Aspose.Words for .NET 签署其他类型的文档吗？
 是的，Aspose.Words for .NET 可用于签署各种类型的文档，而不仅仅是 PDF。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

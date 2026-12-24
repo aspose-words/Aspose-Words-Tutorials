@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 复制部分
-
 
 ## 介绍
 
@@ -122,14 +115,3 @@ dstDoc.Save(dataDir + "WorkingWithSection.CopySection.docx");
 ### 我可以免费试用 Aspose.Words for .NET 吗？
 
 是的，您可以下载免费试用版 [这里](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

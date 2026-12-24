@@ -60,10 +60,6 @@ title: Utwórz wykres kołowy w Wordzie przy użyciu Aspose.Words
 url: /pl/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie wykresu kołowego w Wordzie przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **utworzyć wykres kołowy w Wordzie**, ten przewodnik pokaże Ci dokładne kroki, aby wygenerować profesjonalnie wyglądający wykres bezpośrednio z C#. Dowiesz się także, jak **dodać linie prowadzące do wykresu**, co poprawia czytelność etykiet, oraz zobaczysz, jak osadzić wykres w dokumencie Word.
@@ -259,17 +255,10 @@ Od tego momentu możesz eksplorować:
 
 * Dodawanie tytułów i
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak utworzyć wykres kołowy w dokumencie Word przy użyciu Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Utwórz wykres kołowy w dokumencie Word przy użyciu Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [Jak dodać wykres kołowy do dokumentu Word przy użyciu Javy](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

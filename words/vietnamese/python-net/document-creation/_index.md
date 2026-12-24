@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu
-
 
 Tạo tài liệu là một khía cạnh cơ bản của xử lý văn bản và xử lý tài liệu. Aspose.Words for Python cung cấp hướng dẫn toàn diện về việc tạo tài liệu, giúp các nhà phát triển tạo tài liệu chuyên nghiệp một cách hiệu quả theo chương trình.
 
@@ -36,13 +29,3 @@ Tạo tài liệu Word động bằng Python với Aspose.Words. Tự động h�
 
 ### [Tạo tài liệu tuân thủ PDF/UA với Aspose.Words Python – Hướng dẫn đầy đủ](./create-pdfua-compliant-documents-with-aspose-words-python-fu/)
 Hướng dẫn chi tiết cách tạo tài liệu PDF/UA tuân thủ tiêu chuẩn bằng Aspose.Words cho Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

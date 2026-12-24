@@ -22,10 +22,6 @@ title: 'Preserve Line Breaks: Convert DOCX to Markdown'
 url: /net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preserve Line Breaks: Convert DOCX to Markdown
 
 Ever needed to **preserve line breaks** when you convert a DOCX file to Markdown? It’s a common snag—your beautiful Word document ends up as a wall of text, and those intentional blank lines vanish. The good news? You can keep every line break, even the empty paragraphs, with a few straightforward settings.
@@ -227,8 +223,3 @@ Running this before the save step gives you confidence that the conversion will 
   **Fix:** Ensure `EmptyParagraphExportMode` is set to `EmptyLine` (or `MarkdownHardLineBreak` if you need hard breaks).  
 
 By following these guidelines and using the code snippets above, you’ll get a clean Markdown representation of your Word documents that faithfully retains the visual spacing you intended.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

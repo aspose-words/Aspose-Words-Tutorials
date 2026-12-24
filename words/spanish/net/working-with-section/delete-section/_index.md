@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar sección
 
 ## Introducción
@@ -55,7 +49,6 @@ Con la sección identificada, es momento de eliminarla.
 doc.FirstSection.Remove();
 ```
 
-
 ## Conclusión
 
 Manipular documentos de Word mediante programación puede ahorrarle mucho tiempo y esfuerzo. Con Aspose.Words para .NET, tareas como eliminar secciones se vuelven muy sencillas. Recuerde explorar la extensa [documentación](https://reference.aspose.com/words/net/) Para desbloquear funciones aún más potentes. ¡Que disfrutes programando!
@@ -76,14 +69,3 @@ Una vez que hayas eliminado una sección y guardado el documento, no podrás des
 
 ### ¿Dónde puedo obtener ayuda si tengo problemas?
 Puede obtener soporte de la comunidad Aspose [aquí](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

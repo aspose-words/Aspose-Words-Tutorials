@@ -22,10 +22,6 @@ title: 画像付きでWordをMarkdownとして保存する – C#ステップバ
 url: /ja/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を markdown として保存 – 完全な C# 例
 
 Ever needed to **save word as markdown** but weren’t sure how to keep the embedded pictures intact? You’re not alone. In many projects the quick‑and‑dirty conversion loses the images, leaving you with a barren markdown file.  
@@ -277,8 +273,3 @@ Next, you might explore **markdown export with images** for other formats (HTML,
 Happy coding, and may your markdown always be image‑rich!
 
 コーディングを楽しんで、あなたの markdown が常に画像豊富でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

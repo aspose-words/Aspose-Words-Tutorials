@@ -33,10 +33,6 @@ title: ส่งออก docx เป็น PDF – สร้าง PDF ที�
 url: /th/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก docx เป็น pdf – สร้าง PDF ที่เข้าถึงได้
 
 หากคุณต้องการ **export docx to pdf** และต้องการให้เอกสารเข้าถึงได้อย่างสมบูรณ์ คู่มือนี้จะให้วิธีแก้ไขครบถ้วน คุณจะได้เรียนรู้วิธีสร้าง PDF ที่เข้าถึงได้ซึ่งสอดคล้องกับ PDF/A‑1a และ PDF/UA ทำให้การแปลง word to pdf มีความเข้าถึงสำหรับผู้ใช้ screen‑reader
@@ -148,8 +144,3 @@ print(f"Accessible PDF saved to {output_path}")
 
 - [สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือเต็ม](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [สร้าง PDF ที่เข้าถึงได้ใน C# – บทเรียนการเข้าถึง PDF](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

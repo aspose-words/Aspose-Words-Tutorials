@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi Cập nhật Trường Văn hóa Nguồn
 
 ## Giới thiệu
@@ -104,14 +98,3 @@ Có, bạn có thể thiết lập `FieldUpdateCultureSource` ĐẾN `FieldUpdat
 
 ### Làm thế nào để định dạng ngày tháng theo một mẫu khác?
 Bạn có thể thay đổi mẫu định dạng ngày tháng trong `InsertField` phương pháp bằng cách sửa đổi `\\@` giá trị chuyển đổi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

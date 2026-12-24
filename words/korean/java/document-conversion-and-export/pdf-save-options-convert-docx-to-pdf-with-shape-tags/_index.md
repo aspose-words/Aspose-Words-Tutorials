@@ -22,10 +22,6 @@ title: 'PDF 저장 옵션: DOCX를 Shape 태그와 함께 PDF로 변환'
 url: /ko/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – DOCX를 PDF로 변환하고 도형을 인라인 태그로 내보내기
 
 플로팅 도형을 깔끔하게 유지하면서 **pdf save options**가 **convert docx to pdf**에 어떻게 도움이 되는지 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Word 문서에 이미지, 텍스트 상자 또는 드로잉 객체가 포함되어 변환 후 위치가 뒤섞이는 문제에 부딪히곤 합니다.  
@@ -184,8 +180,3 @@ A: 있습니다. `save` 호출 전에 `pdfSaveOptions.setImageDpi(300)`(또는 �
 ---
 
 ![pdf 저장 옵션 작동을 보여주는 다이어그램](image.png "pdf 저장 옵션 다이어그램")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

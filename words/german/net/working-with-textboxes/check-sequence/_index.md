@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TextBox-Sequenzprüfung in Word
 
 ## Einführung
@@ -160,14 +154,3 @@ Ja, Sie können den Text in jedem Textfeld unabhängig gestalten, was Ihnen Flex
 
 ### Wo finde ich weitere Ressourcen zum Arbeiten mit Textfeldern in Aspose.Words?
 Weitere Informationen finden Sie im [Aspose.Words-Dokumentation](https://reference.aspose.com/words/net/) Und [Support-Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

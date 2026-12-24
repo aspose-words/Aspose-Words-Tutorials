@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word με το Aspose.Words
 Αυτό το παράδειγμα δείχνει πώς να χρησιμοποιήσετε τη βιβλιοθήκη Aspose.Words για .NET για να δημιουργήσετε ένα έγγραφο του Word μέσω προγραμματισμού. Χρησιμοποιώντας την κλάση DocumentBuilder, μπορείτε να εισαγάγετε στυλιζαρισμένες παραγράφους με προσαρμοσμένες ρυθμίσεις γραμματοσειράς στο έγγραφό σας. Αυτός ο οδηγός θα σας καθοδηγήσει σε κάθε βήμα, διασφαλίζοντας ότι μπορείτε να δημιουργήσετε αποτελεσματικά έγγραφα Word για τις εφαρμογές σας.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-paragraph" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 1. Εγκαταστήστε τη βιβλιοθήκη Aspose.Words:
    - Μπορείτε να εγκαταστήσετε το Aspose.Words για .NET μέσω του NuGet Package Manager στο Visual Studio:
@@ -46,13 +34,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

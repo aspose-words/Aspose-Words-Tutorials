@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ों में सूचियाँ बनाना और प्रबंधित करना
-
 
 सूचियाँ कई दस्तावेज़ों का एक मूलभूत घटक हैं, जो जानकारी प्रस्तुत करने के लिए एक संरचित और संगठित तरीका प्रदान करती हैं। Aspose.Words for Python के साथ, आप अपने Word दस्तावेज़ों में सूचियाँ आसानी से बना और प्रबंधित कर सकते हैं। इस ट्यूटोरियल में, हम आपको Aspose.Words Python API का उपयोग करके सूचियों के साथ काम करने की प्रक्रिया के बारे में बताएँगे।
 
@@ -131,14 +124,3 @@ for text in list_item_texts:
 
 ### सूचियाँ बनाने के बाद मैं अपना दस्तावेज़ कैसे सहेज सकता हूँ?
 आप अपने दस्तावेज़ को सहेज सकते हैं `doc.save()` विधि और वांछित आउटपुट प्रारूप, जैसे DOCX या PDF, निर्दिष्ट करना।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

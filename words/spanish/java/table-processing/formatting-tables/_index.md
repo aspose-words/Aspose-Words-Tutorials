@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de tablas en documentos
 
 ## Introducción
@@ -154,14 +148,3 @@ Sí, puedes utilizar el `DocumentBuilder` para insertar imágenes en celdas de l
 
 ### ¿Dónde puedo encontrar más recursos sobre Aspose.Words para Java?  
 Comprueba el [documentación](https://reference.aspose.com/words/java/) o el [foro de soporte](https://forum.aspose.com/c/words/8/) para guías detalladas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: บันทึก Word เป็น PDF – คู่มือฉบั�
 url: /th/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF – คู่มือฉบับสมบูรณ์พร้อมการเข้าถึง  
 
 เคยต้องการ **save Word as PDF** แต่ก็ต้องแน่ใจว่าไฟล์ที่ได้สามารถใช้กับโปรแกรมอ่านหน้าจอได้หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการขององค์กรและภาครัฐเราต้อง **convert docx to PDF** และรับประกันว่าผลลัพธ์ตรงตามข้อกำหนด PDF/UA (PDF สำหรับการเข้าถึงสากล)  
@@ -178,8 +174,3 @@ Console.WriteLine($"Success! PDF saved to {outputPath}");
 ## Related Tutorials
 
 - [Save Word as PDF with Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

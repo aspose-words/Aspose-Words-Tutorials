@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia intestazioni e piè di pagina dalla sezione precedente
 
 ## Introduzione
@@ -115,14 +109,3 @@ Puoi trovare una documentazione completa su [Pagina di documentazione dell'API A
 ### È disponibile una versione di prova gratuita di Aspose.Words per .NET?
 
 Sì, puoi scaricare una versione di prova gratuita da [pagina di download](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

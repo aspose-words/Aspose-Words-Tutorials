@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملفات التعريف إلى PNG
 
 ## مقدمة
@@ -103,15 +97,3 @@ Document doc = new Document(dataDir + "WMF with image.docx", loadOptions);
 
 ### هل يمكنني استخدام هذه الطريقة لتنسيقات رسومية أخرى مثل JPEG أو GIF؟
 هذه الطريقة مخصصة للملفات التعريفية، لكن Aspose.Words لـ .NET يدعم تنسيقات صور متنوعة. راجع [التوثيق](https://reference.aspose.com/words/net/) لمزيد من المعلومات.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Tạo tài liệu Word bằng Java – ẩn hình và đặt màu tô
 url: /vi/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word bằng Java – ẩn hình dạng và đặt màu nền
 
 Nếu bạn cần **create word document java** với việc xử lý hình dạng bằng chương trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách chèn một hình dạng, đặt màu nền cho nó, và ẩn hình dạng trong Word bằng Aspose.Words for Java.
@@ -150,8 +146,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj pole formularza typu pole wyboru do dokumentu Word przy użyciu Aspose.Words
 Ten samouczek pokazuje, jak utworzyć nowy dokument Word i użyć DocumentBuilder z Aspose.Words for .NET do wstawienia pola formularza typu pole wyboru. Postępując zgodnie z krokami, zobaczysz dokładny kod potrzebny do dodania interaktywnego elementu, a następnie zapisania dokumentu do pliku. To szybki sposób na programowe tworzenie prostych plików Word z obsługą formularzy.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Najpierw załaduj dokument (np. `Document doc = new Document(\"Existing.docx\
 
 **Q: Jak mogę odczytać stan wstawionego pola wyboru po zapisaniu dokumentu?**
 A: Pobierz pole formularza za pomocą `doc.Range.FormFields[\"CheckBox\"]` i sprawdź jego właściwość `Checked`, aby zobaczyć, czy było zaznaczone.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

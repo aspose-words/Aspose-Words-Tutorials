@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera länk till innehåll
 
 ## Introduktion
@@ -104,15 +98,3 @@ Aspose.Words för .NET är en kommersiell produkt, men du kan börja med en grat
 
 ### Var kan jag få support för Aspose.Words för .NET?
 Du kan få support för Aspose.Words för .NET på [Aspose supportforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Ostrzeżenia o podstawianiu czcionek w logu – Kompletny przewodnik Aspo
 url: /pl/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Logowanie ostrzeżeń o podstawianiu czcionek – Kompletny przewodnik Aspose.Words
 
 Log font substitution warnings jest niezbędne, gdy musisz zapewnić, że dokument Word wygląda dokładnie tak samo po załadowaniu przez Aspose.Words. Jeśli kiedykolwiek zastanawiałeś się, jak **detect missing fonts** lub chcesz wiedzieć, **how to capture missing fonts**, jesteś we właściwym miejscu.  
@@ -191,8 +187,3 @@ Weź kod, dostosuj logger do swojego stosu i nigdy nie będziesz zaskoczony cich
 - Badanie API `FontSettings` Aspose.Words w celu zapewnienia własnych czcionek zastępczych.  
 
 Masz pytania lub trudny scenariusz? Dodaj komentarz, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

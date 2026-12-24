@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट जोर चिह्न सेट करें
 
 ## परिचय
@@ -112,14 +106,3 @@ document.Save(dataDir + "WorkingWithFonts.SetFontEmphasisMark.docx");
 ### क्या मैं अन्य .NET फ्रेमवर्क के साथ .NET के लिए Aspose.Words का उपयोग कर सकता हूं?
 
 हां, .NET के लिए Aspose.Words विभिन्न .NET फ्रेमवर्क के साथ संगत है, जिसमें .NET Core और .NET 5/6 शामिल हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Jak vložit koláčový graf ve Wordu – přidat procenta do datových p
 url: /cs/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit koláčový graf do Wordu – přidat procenta do popisků dat
 
 Už jste se někdy zamýšleli **jak vložit koláčový graf** do dokumentu Word, aniž byste se museli potýkat s uživatelským rozhraním? Nejste v tom sami. V mnoha scénářích reportování potřebujete *přidat koláčový graf do Wordu* a, co je ještě důležitější, **zobrazit procenta na koláčovém grafu**, aby čtenáři okamžitě pochopili rozložení dat.
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Vložit plošný graf do Word dokumentu | Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Vložit bublinový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

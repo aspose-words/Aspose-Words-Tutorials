@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าตำแหน่งสัมพันธ์แนวนอนหรือแนวตั้ง
 
 ## การแนะนำ
@@ -109,14 +103,3 @@ Aspose.Words ได้รับการออกแบบมาโดยเฉ�
 
 ### ฉันสามารถหาเอกสารรายละเอียดเพิ่มเติมได้ที่ไหน  
 หากต้องการข้อมูลเชิงลึกเพิ่มเติม โปรดดูเอกสาร Aspose.Words [ที่นี่](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

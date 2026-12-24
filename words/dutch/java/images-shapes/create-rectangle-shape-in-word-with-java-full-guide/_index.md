@@ -24,10 +24,6 @@ title: Rechthoekvorm maken in Word met Java – Volledige gids
 url: /nl/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekvorm maken in Word met Java – Volledige gids
 
 Heb je ooit **een rechthoekvorm** moeten maken in een Word‑document, maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst proberen grafische elementen programmatisch te tekenen in Word. Het goede nieuws? Met Aspose.Words for Java kun je een rechthoek op een pagina plaatsen, er een mooie schaduw aan geven en het bestand binnen enkele seconden opslaan. In deze tutorial lopen we stap voor stap door **hoe je een schaduw toevoegt**, **hoe je de schaduwkleur instelt**, en **hoe je een Word‑document** vanaf nul maakt.  
@@ -213,8 +209,3 @@ Nu je weet **hoe je een schaduw toevoegt**, overweeg dan deze gerelateerde onder
 * **Hoe je schaduwkleur instelt** voor tekst‑runs – geeft titels een subtiele lift.
 * **Create word document** met tabellen en afbeeldingen – combineer vormen met andere inhoud.
 * **Hoe je vorm‑animaties maakt** met de ingebouwde mogelijkheden van Word
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

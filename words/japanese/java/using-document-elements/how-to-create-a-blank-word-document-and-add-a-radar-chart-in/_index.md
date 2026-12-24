@@ -60,10 +60,6 @@ title: C#で空白のWord文書を作成し、レーダーチャートを追加�
 url: /ja/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で空白のWord文書を作成し、レーダーチャートを追加する方法
 
 空白のWord文書を **作成** し、レーダー（ラジアル）チャートを埋め込む必要がある場合、このチュートリアルはすぐに実行できるソリューションを提供します。Aspose.Words .NET を使用してファイルを生成し、チャートを挿入し、結果を保存する手順を簡潔に解説します。
@@ -260,7 +256,6 @@ class RadarChartDemo
 
 コードを自由に試し、サイズを調整したり、サンプルデータを実際のビジネスメトリクスに置き換えてみてください。コーディングを楽しんでください！
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -268,8 +263,3 @@ class RadarChartDemo
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

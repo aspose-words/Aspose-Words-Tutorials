@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuster automatiquement à la fenêtre
 
 ## Introduction
@@ -109,14 +103,3 @@ Aspose.Words prend principalement en charge les documents Word (.docx). Pour les
 
 ### Comment puis-je obtenir une version d'essai d'Aspose.Words ?  
 Vous pouvez télécharger une version d'essai gratuite [ici](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

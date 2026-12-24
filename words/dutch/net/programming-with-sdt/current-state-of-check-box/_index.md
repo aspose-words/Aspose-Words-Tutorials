@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Huidige status van selectievakje
 
 ## Invoering
@@ -110,14 +104,3 @@ Absoluut. Je kunt de status van een selectievakje aflezen door naar de `Checked`
 
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.Words voor .NET?
 U kunt een tijdelijke vergunning verkrijgen bij de [Aspose-aankooppagina](https://purchase.aspose.com/temporary-license/), waarmee u de volledige functionaliteit van de bibliotheek kunt evalueren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,12 +11,6 @@ url: /zh-hant/java/advanced-text-processing/aspose-words-java-control-characters
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 中不間斷的空格：使用 Aspose.Words for Java 控製字符
 
 ## 簡介
@@ -26,7 +20,6 @@ weight: 1
 - 管理與插入各種控制字元，包括不換行空格。
 - 程式化驗證與操作文字結構的技巧。
 - 優化文件格式化效能的最佳實踐。
-
 
 ## 快速解答
 - **Java 中不間斷的空格是什麼？ ** 它是一個 Unicode 字元 (`\u00A0`)，用於防止相鄰單字之間出現換行符。
@@ -238,11 +231,3 @@ A: 請參閱 Aspose.Words 官方文件與 API 參考，裡面有更多範例程�
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

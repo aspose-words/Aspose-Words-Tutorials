@@ -22,10 +22,6 @@ title: 从 Word 创建可访问的 PDF – 步骤指南
 url: /zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建可访问的 PDF – 步骤指南
 
 是否曾经需要 **创建可访问的 PDF** 文件直接从 Word 文档，但不知从何入手？你并不孤单——当可访问性法规出现在项目清单上时，许多开发者都会遇到同样的难题。好消息是？只需几行 C# 代码和 Aspose.Words，就可以将 *.docx* 转换为符合 PDF/UA‑1 标准的 PDF，并且你还将学习 **如何让 PDF 可访问**，以便屏幕阅读器用户使用。
@@ -230,8 +226,3 @@ A: 将 `Compliance = PdfCompliance.PdfUAX2`，然后运行相同的 Acrobat 完�
 准备好迎接下一个挑战了吗？尝试添加 PDF/A‑2b 合规以用于归档，或在保持标签完整的前提下为 PDF 设置密码保护。思路相同——只需替换相应的 `PdfSaveOptions` 属性。
 
 如果本指南对你有帮助，请点星、分享给团队成员，或在评论中留下你的技巧。祝编码愉快，持续让网络更易访问——每一次 PDF 都如此！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

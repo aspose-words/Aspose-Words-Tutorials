@@ -49,10 +49,6 @@ title: 如何在 Java 中使用自定义导入选项加载 Markdown 文档
 url: /zh/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用自定义导入选项加载 Markdown 文档
 
 如果您需要 **加载 markdown 文档** 并保持特定的格式，本指南提供了一个简洁、可直接用于生产环境的解决方案。通过配置 `LoadOptions` 实例，您可以控制下划线样式以及其他功能如何从源文件中导入。
@@ -205,8 +201,3 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 - [Load markdown underline in Java – complete programming guide](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

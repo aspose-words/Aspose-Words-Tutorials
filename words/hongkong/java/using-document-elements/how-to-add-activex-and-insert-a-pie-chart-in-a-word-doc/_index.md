@@ -33,10 +33,6 @@ title: 如何在 Word 文件中加入 ActiveX 並插入圓餅圖
 url: /zh-hant/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文件中加入 ActiveX 並插入圓形圖表
 
 如果您需要 **how to add ActiveX** 控制項並在 Word 文件中嵌入圖表，本教學將展示完整且可執行的解決方案。使用 Aspose.Words 您可以放置 ActiveX CommandButton、建立圓形圖表、將切片突出顯示，最後只需幾行 C# 程式碼即可 **save as DOCX**。
@@ -209,8 +205,3 @@ class Program
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

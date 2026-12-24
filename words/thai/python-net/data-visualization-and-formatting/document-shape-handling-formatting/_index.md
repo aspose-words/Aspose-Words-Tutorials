@@ -7,12 +7,7 @@ weight: 13
 url: /th/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างรูปร่างและเค้าโครงเอกสารที่น่าประทับใจทางสายตา
-
 
 ## การแนะนำ
 
@@ -105,9 +100,3 @@ Aspose.Words สำหรับ Python นำเสนอคุณลักษ�
 
 ### มีฟีเจอร์ขั้นสูงเพิ่มเติมใน Aspose.Words สำหรับ Python หรือไม่
 ใช่ Aspose.Words สำหรับ Python นำเสนอคุณลักษณะขั้นสูงมากมาย รวมถึงตาราง แผนภูมิ ไฮเปอร์ลิงก์ และอื่นๆ เพื่อสร้างเอกสารที่เป็นแบบไดนามิกและน่าสนใจ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

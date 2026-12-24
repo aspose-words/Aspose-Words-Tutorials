@@ -25,10 +25,6 @@ title: C#'de Eksik Fontları Aspose.Words ile Yönet – Tam Rehber
 url: /tr/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Words’ta Eksik Yazı Tiplerini Yönetme – Tam Kılavuz
 
 Bir Word belgesini C#’ta yüklerken **eksik yazı tiplerini yönetmek** gerektiğinde ve çıktının garip göründüğünü merak ettiğiniz oldu mu? Tek başınıza değilsiniz. Kaynak dosya, makinede yüklü olmayan bir yazı tipine referans verdiğinde, Aspose.Words sessizce başka bir yazı tipiyle değiştirir ve bu da düzeninizi ya da markanızı bozabilir.  
@@ -225,8 +221,3 @@ Artık C#’ta Aspose.Words kullanarak **eksik yazı tiplerini nasıl yönetece�
 Bundan sonra **eksik yazı tiplerini gömme** (`FontSettings.SubstitutionSettings`) ya da **kurumsal bir yazı tipi sunucusundan otomatik indirme** gibi konuları keşfedebilirsiniz—ikisi de az önce oluşturduğumuz desenin doğal uzantılarıdır.
 
 **Aspose.Words yazı tipi uyarısı**, **C# LoadOptions** veya **eksik yazı tipleriyle belge yükleme** hakkında daha fazla sorunuz varsa yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

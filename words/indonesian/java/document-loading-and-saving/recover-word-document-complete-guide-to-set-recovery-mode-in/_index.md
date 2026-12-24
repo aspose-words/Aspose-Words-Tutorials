@@ -22,10 +22,6 @@ title: Pulihkan Dokumen Word – Panduan Lengkap untuk Mengatur Mode Pemulihan d
 url: /id/java/document-loading-and-saving/recover-word-document-complete-guide-to-set-recovery-mode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan Dokumen Word – Panduan Lengkap untuk Mengatur Mode Pemulihan di Java
 
 Pernahkah Anda menemukan diri Anda menatap file **corrupted .docx** dan bertanya-tanya apakah Anda masih dapat menyelamatkan isinya? Ini adalah mimpi buruk umum bagi siapa saja yang bekerja dengan dokumen Word secara programatik. Kabar baiknya? Anda dapat **recover word document** dengan hanya mengonfigurasi mode pemulihan yang tepat. Dalam tutorial ini kami akan menunjukkan secara tepat cara **set recovery mode** menggunakan Aspose.Words for Java, menangkap semua peringatan, dan menghasilkan dokumen yang dapat digunakan.
@@ -238,8 +234,3 @@ Kami baru saja mendemonstrasikan cara **recover word document** di Java dengan b
 Siap melangkah lebih jauh? Coba gabungkan teknik ini dengan pemroses batch yang memindai folder berisi file DOCX, mencatat semua peringatan ke CSV, dan memindahkan file yang tidak dapat dipulihkan ke direktori karantina. Atau jelajahi fitur Aspose.Words yang lebih kaya—seperti mengekstrak teks, mengonversi ke PDF, atau memperbaiki masalah umum secara programatik seperti gaya yang hilang.
 
 Jika Anda memiliki pertanyaan, tinggalkan komentar di bawah atau lihat dokumentasi Aspose.Words Java untuk penjelasan lebih mendalam tentang `RecoveryMode` dan `WarningInfo`. Selamat coding, semoga dokumen Anda selalu dapat dipulihkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

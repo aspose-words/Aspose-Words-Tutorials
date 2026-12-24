@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec options et paramètres de document
 
 Les tutoriels Aspose.Words pour .NET « Traitement de texte avec options et paramètres de document » vous présentent les différentes fonctionnalités et techniques de manipulation des options et paramètres de document dans Aspose.Words pour .NET. Ces tutoriels vous aident à comprendre comment personnaliser les paramètres de téléchargement, gérer les polices, les formats de document, les modèles, etc.
@@ -31,14 +25,3 @@ Ces tutoriels expliquent comment personnaliser les options de chargement des doc
 | [Ajouter le japonais comme langue d'édition](./add-japanese-as-editing-languages/) Apprenez à ajouter le japonais comme langue d'édition dans vos documents à l'aide d'Aspose.Words pour .NET avec ce guide détaillé étape par étape. |
 | [Définir le russe comme langue d'édition par défaut](./set-russian-as-default-editing-language/) | Apprenez à définir le russe comme langue d'édition par défaut dans vos documents Word avec Aspose.Words pour .NET. Suivez notre guide étape par étape pour des instructions détaillées. |
 | [Définir la mise en page et le formatage des sections](./set-page-setup-and-section-formatting/) | Découvrez comment configurer la mise en page et le formatage des sections dans vos documents Word avec Aspose.Words pour .NET grâce à notre guide étape par étape. Améliorez la présentation de vos documents sans effort. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

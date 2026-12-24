@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ مشروع VBA من مستند Word
-
 
 ## مقدمة
 
@@ -122,14 +115,3 @@ Aspose.Words for .NET هي مكتبة متعددة الاستخدامات لإن
 
 ### أين يمكنني شراء Aspose.Words لـ .NET؟  
 يمكنك شراء Aspose.Words لـ .NET من [شراء Aspose](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till vattenstämpel i text i Word-dokument med Aspose.Words
 Att lägga till en textvattenstämpel i ett Word-dokument är en enkel process med Aspose.Words för .NET. Den här handledningen visar hur du använder en anpassningsbar textvattenstämpel i ditt dokument. Med funktioner som teckensnittsfamilj, storlek, färg, layout och transparenskontroll kan du skräddarsy vattenstämpeln efter dina exakta behov. Oavsett om det gäller varumärkesbyggande, sekretess eller estetik gör Aspose.Words det enkelt att förbättra dina dokument med professionella vattenstämplar.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 1. Ladda ner Aspose.Words för .NET:  
    Hämta den senaste versionen från [Aspose Nedladdningssida](https://releases.aspose.com/words/net/).  
@@ -45,12 +33,3 @@ Att lägga till en textvattenstämpel i ett Word-dokument är en enkel process m
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

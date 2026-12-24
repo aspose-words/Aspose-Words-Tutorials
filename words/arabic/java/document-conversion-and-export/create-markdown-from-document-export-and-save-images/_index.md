@@ -72,10 +72,6 @@ title: كيفية تحويل docx إلى markdown مع الصور في مجلد 
 url: /ar/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل docx إلى markdown مع الصور في مجلد فرعي
 
 إذا كنت بحاجة إلى **convert docx to markdown** مع الحفاظ على كل صورة مدمجة منظمة بشكل أنيق، فأنت في المكان الصحيح. العديد من المطورين يولدون تقارير، أدلة، أو مسودات مدونات برمجياً وينتهي بهم الأمر بخلط فوضوي لملفات الصور المنتشرة عبر دليل الإخراج. يوضح هذا الدرس نهجًا نظيفًا يعتمد على رد النداء باستخدام Aspose.Words for .NET لتصدير المستند إلى markdown، وتخزين كل صورة في مجلد *md‑resources* مخصص، وحفظ ملف markdown النهائي جاهزًا للنشر.
@@ -314,9 +310,3 @@ class Program
 - [إنشاء Markdown من تصدير المستند وحفظ الصور](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [إتقان تحويل Markdown باستخدام Aspose.Words: دليل الجداول والصور](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [تحويل Docx إلى PDF مع تصدير الشكل المضمن خطوة بخطوة](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

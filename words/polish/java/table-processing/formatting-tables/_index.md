@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie tabel w dokumentach
 
 ## Wstęp
@@ -154,14 +148,3 @@ Tak, możesz użyć `DocumentBuilder` aby wstawić obrazy do komórek tabeli.
 
 ### Gdzie mogę znaleźć więcej materiałów na temat Aspose.Words dla języka Java?  
 Sprawdź [dokumentacja](https://reference.aspose.com/words/java/) lub [forum wsparcia](https://forum.aspose.com/c/words/8/) Aby uzyskać szczegółowe przewodniki.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

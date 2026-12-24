@@ -20,10 +20,6 @@ title: 如何在 Java 中获取缺失的字体 – Aspose.Words 指南
 url: /zh/java/document-loading-and-saving/how-to-get-missing-fonts-in-java-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中获取缺失字体 – Aspose.Words 指南
 
 是否曾在 Java 中打开 Word 文档，却看到奇怪的字体替换并想知道 **如何获取缺失的字体**？你并不是第一个遇到这种情况的人。在许多企业应用中，缺失字体的警告会破坏报告、合同或营销材料的视觉完整性。
@@ -253,8 +249,3 @@ public class MissingFontDetector {
 下一步？尝试直接将替代字体嵌入文档 (`doc.getFontInfos().add(...)`)，使最终文件真正自包含；或将警告报告集成到监控仪表盘中。你还可以进一步探索 **document processing Java**、**Aspose.Words font substitution warning**、**Java LoadOptions warning callback** 等相关主题，提升专业水平。
 
 祝编码愉快，愿你的文档始终以预期的字体呈现！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

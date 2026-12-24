@@ -35,10 +35,6 @@ title: C#로 Word 라인 차트의 시리즈 서식 지정하는 방법
 url: /ko/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Word 라인 차트에서 시리즈 서식 지정하는 방법
 
 Word 라인 차트에서 **시리즈 서식 지정**이 필요하다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. **Word 문서 만들기**, **라인 차트 삽입**, 그리고 Y‑값에 **사용자 정의 숫자 서식 적용**을 Aspose.Words for .NET으로 어떻게 하는지 확인할 수 있습니다.
@@ -179,8 +175,3 @@ class Program
 - [Aspose.Words for .NET을 사용하여 Word에서 라인 차트 만들기](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Word 문서에 열 차트 삽입](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Word 문서에 영역 차트 삽입 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

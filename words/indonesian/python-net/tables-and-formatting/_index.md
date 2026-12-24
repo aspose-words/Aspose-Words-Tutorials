@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel dan Pemformatan
-
-
 
 ## Pengenalan Tabel dan Pemformatan di Tutorial Aspose.Words
 
@@ -48,13 +40,3 @@ Pelajari cara membuat dan memformat tanda air dalam dokumen menggunakan Aspose.W
 Pelajari cara mengoptimalkan tabel untuk penyajian data dalam dokumen Word menggunakan Aspose.Words untuk Python. Tingkatkan keterbacaan dan daya tarik visual dengan panduan langkah demi langkah dan contoh kode sumber.
 ### [Gaya dan Pemformatan Tabel Dokumen](./document-table-styles-formatting/)
 Pelajari cara menata dan memformat tabel dokumen menggunakan Aspose.Words untuk Python. Buat, sesuaikan, dan ekspor tabel dengan panduan langkah demi langkah dan contoh kode. Sempurnakan presentasi dokumen Anda hari ini! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

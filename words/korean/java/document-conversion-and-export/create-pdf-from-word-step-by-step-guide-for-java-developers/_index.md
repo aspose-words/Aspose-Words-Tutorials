@@ -22,10 +22,6 @@ title: Word에서 PDF 만들기 – Java 개발자를 위한 단계별 가이드
 url: /ko/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 PDF 만들기 – 완전한 Java 변환 가이드
 
 Ever needed to **Word에서 PDF 만들기** but weren't sure which API call would keep your layout intact? You’re not alone. Many developers hit a wall when their Word docs contain floating images or text boxes, and the default conversion either drops them or pushes them to the side.  
@@ -184,8 +180,3 @@ If anything looks off, revisit the `PdfSaveOptions` and toggle additional flags 
 이제 어떤 Java 프로젝트에서도 **docx를 pdf로 변환**, **문서를 pdf로 저장**, 혹은 **docx를 pdf로 저장**을 자신 있게 할 수 있습니다—데스크톱 배치 도구든 웹 서비스든 관계없이. FAQ에 나열된 추가 옵션을 자유롭게 실험해 보시고, PDF 변환을 작업 흐름에서 손쉬운 일로 만들어 보세요.
 
 추가 질문이 있나요? 댓글을 남기거나 Aspose.Words Java 문서를 확인하여 고급 기능을 더 깊이 탐색하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Πώς να μετρήσετε τις σελίδες σε ένα έγγρ
 url: /el/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετρήσετε τις Σελίδες σε Ένα Έγγραφο Word – Ανάκτηση & Μέτρηση
 
 Έχετε αναρωτηθεί ποτέ **πώς να μετρήσετε τις σελίδες** σε ένα αρχείο Word που αρνείται να ανοίξει; Ίσως το έγγραφο είναι κατεστραμμένο ή απλώς χρειάζεστε το σύνολο των σελίδων χωρίς να εκκινήσετε το Microsoft Word. Δεν είστε μόνοι—προγραμματιστές συχνά αντιμετωπίζουν αυτό το πρόβλημα όταν δημιουργούν μηχανές αναφορών ή εργαλεία μετανάστευσης.  
@@ -242,8 +238,3 @@ class Program
 ---
 
 ## Συμπέρασμα
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

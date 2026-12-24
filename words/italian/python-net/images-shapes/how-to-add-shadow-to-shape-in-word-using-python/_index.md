@@ -36,10 +36,6 @@ title: Come aggiungere l'ombra a una forma in Word usando Python
 url: /it/python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un'ombra a una forma in Word usando Python
 
 Se hai bisogno di **come aggiungere un'ombra a una forma in Word**, questa guida ti mostra i passaggi esatti con Aspose.Words per Python. Alla fine del tutorial avrai un documento Word in cui la prima forma mostra un'ombra nera con offset e sfocatura personalizzati.
@@ -154,8 +150,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Aggiungi ombra a una forma in Python con Aspose.Words – Guida completa](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [Come applicare l'effetto ombra a una forma Word con Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [Crea documento Word Python – Guida per aggiungere ombra a una forma](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

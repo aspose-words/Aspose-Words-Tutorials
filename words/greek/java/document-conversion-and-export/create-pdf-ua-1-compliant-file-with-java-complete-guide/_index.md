@@ -40,10 +40,6 @@ title: Δημιουργία αρχείου συμβατού με PDF/UA‑1 με
 url: /el/java/document-conversion-and-export/create-pdf-ua-1-compliant-file-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Συμβατικού Αρχείου PDF/UA‑1 με Java – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **δημιουργήσετε αρχείο PDF/UA‑1 συμβατό** από ένα έγγραφο Word αλλά δεν ήξερες ποιες ρυθμίσεις να αλλάξεις; Δεν είσαι μόνος σου. Η προσβασιμότητα είναι νομική και ηθική απαίτηση για πολλές βιομηχανίες, και το PDF/UA‑1 είναι το πρότυπο ISO που εγγυάται ότι τα PDF σας μπορούν να διαβαστούν από προγράμματα ανάγνωσης οθόνης, βοηθητική τεχνολογία και εργαλεία συμμόρφωσης.
@@ -236,8 +232,3 @@ public class PdfUaDemo {
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

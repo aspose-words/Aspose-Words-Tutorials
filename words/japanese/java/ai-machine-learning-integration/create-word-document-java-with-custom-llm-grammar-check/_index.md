@@ -20,10 +20,6 @@ title: カスタムLLM文法チェックを使用したJavaでWord文書を作�
 url: /ja/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム LLM 文法チェックで word document java を作成する
 
 自分で校正も行う **create word document java** プロジェクトを作りたいと思ったことはありませんか？ あなた一人ではありません—多くの開発者が、複数のツールを使い分けずに洗練された *.docx* ファイルを出力する単一のパイプラインを求めています。このチュートリアルでは、Aspose.Words を使って **how to create docx** ファイルを作成し、ローカルでホストした LLM を接続し、最後に **how to check grammar** を自動で行う方法を順を追って説明します。最後までで、Word ドキュメントを書き込み、検証し、保存する自己完結型の Java プログラムが手に入り、**using custom LLM** エンドポイントを自分でコントロールできます。
@@ -195,8 +191,3 @@ builder.endTable();
 | `Connection refused` エラー | LLM サーバーが起動していない、またはポートが間違っている | `ollama serve` を実行し、`curl` で `http://localhost:11434/api/generate` が動作することを確認してください。 |
 | レスポンス JSON に `completion` フィールドがない | モデル名の不一致 | 設定したモデル（`llama3.1:8b`）がインストールされていることを確認してください（`ollama list`）。 |
 | 文法チェックが元のテキストを変更せずに返す | プロンプトが LLM に認識されない | モデルのシステムプロンプトを調整してください。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

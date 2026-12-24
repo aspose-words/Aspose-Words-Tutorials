@@ -55,23 +55,11 @@ og_description: 看看如何以程式方式加入批註，並使用 Aspose.Words
 og_image_alt: 螢幕截圖顯示使用 Aspose.Words for .NET 建立的、已套用樣式的批註文字之 Word 文件。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 為 Word 文件的批註文字套用自訂樣式
 本教學示範如何使用 Aspose.Words for .NET 以程式方式在 Word 檔案中加入批註，然後將自訂段落樣式套用至每個批註段落。透過為批註文字設定樣式，您可以確保所有註解皆符合企業品牌，而不需手動格式化。範例涵蓋建立批註、定義樣式，以及將該樣式指派給每個批註區塊。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -114,12 +102,3 @@ A: 它會回傳文件樹中所有的 `Comment` 節點，包括巢狀回覆，因
 
 **Q: 如果在同一文件上多次執行程式碼，會產生重複的「BrandComment」樣式嗎？**  
 A: 不會，`document.Styles.Add` 只會在尚未存在同名樣式時才建立；之後的執行會直接使用已存在的「BrandComment」樣式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

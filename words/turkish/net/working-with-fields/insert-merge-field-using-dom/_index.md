@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOM Kullanarak Birleştirme Alanı Ekleme
 
 ## giriiş
@@ -129,14 +123,3 @@ Aspose.Words, .NET Framework, .NET Core ve .NET Standard dahil olmak üzere .NET
 
 ###  Aspose.Words için API dokümantasyonunu nerede bulabilirim?
 API dokümantasyonu mevcuttur [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

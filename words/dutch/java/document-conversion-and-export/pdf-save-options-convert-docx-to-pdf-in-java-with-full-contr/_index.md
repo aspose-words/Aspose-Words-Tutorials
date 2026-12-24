@@ -23,10 +23,6 @@ title: pdf‑opslagopties – DOCX naar PDF converteren in Java met volledige co
 url: /nl/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – DOCX naar PDF converteren in Java
 
 Heb je ooit **pdf save options** nodig gehad wanneer je een Word‑bestand naar een PDF converteert? Misschien heb je een snelle export geprobeerd en merkte je dat formulier‑velden verdwenen of dat transparantie wegviel. Dat is frustrerend, vooral wanneer je een klant‑klaar document levert.  
@@ -194,8 +190,3 @@ Als je verder wilt gaan, overweeg dan om te verkennen:
 Voel je vrij om te experimenteren — verwissel `setPreserveGraphicsState(false)` en zie het visuele verschil, of voeg `pdfSaveOptions.setCompliance(PdfCompliance.PdfA1b)` toe voor archief‑grade PDF‑bestanden.
 
 *Veel plezier met coderen!* Als deze gids je heeft geholpen, ster de repo, deel hem met een teamgenoot, of laat een reactie achter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

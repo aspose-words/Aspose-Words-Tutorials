@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τις επιλογές φόρτωσης Markdown στο Aspose.Words για Java
 
 Μάθετε πώς να αξιοποιείτε τη δύναμη του Aspose.Words για Java για να διαχειρίζεστε αποτελεσματικά έγγραφα markdown. Αυτός ο οδηγός θα σας δείξει πώς να διατηρείτε κενές γραμμές και να αναγνωρίζετε τη μορφοποίηση υπογράμμισης στα έργα σας.
@@ -187,13 +180,3 @@ A5: Βεβαιωθείτε ότι το αρχείο άδειας χρήσης α
 - **Υποστήριξη**: [Φόρουμ Aspose για βοήθεια](https://forum.aspose.com/c/words/10)
 
 Με αυτές τις πληροφορίες και τους πόρους, είστε καλά προετοιμασμένοι να αξιοποιήσετε το Aspose.Words για Java στα έργα σας με έκπτωση στο Word. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

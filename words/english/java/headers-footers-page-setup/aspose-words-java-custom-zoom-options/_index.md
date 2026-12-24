@@ -13,14 +13,6 @@ keywords:
 
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Words Java: A Comprehensive Guide to Custom Zoom & View Options
 
 ## Introduction
@@ -251,13 +243,3 @@ Save your multi-page document with visible page boundaries.
 
 ## Conclusion
 In this guide, you've learned how to use Aspose.Words for Java to customize zoom factors, set different zoom types, and manage visual elements like background shapes and page boundaries. These features allow you to enhance the presentation of your documents programmatically.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

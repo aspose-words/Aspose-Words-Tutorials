@@ -8,12 +8,6 @@ url: /zh-hant/java/document-loading-and-saving/loading-and-saving-html-documents
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 載入 HTML 並儲存為 DOCX
 
 在本教學中，您將學會 **如何載入 HTML** 檔案至 `Document` 物件，並 **如何儲存為 DOCX** 檔案——全部使用功能強大的 **Aspose.Words for Java** 函式庫。無論是轉換簡單片段或完整的網頁，以下步驟都提供可靠、可投入生產環境的 HTML 轉 DOCX 方案。
@@ -122,11 +116,3 @@ A: 請造訪官方文件 [Aspose.Words for Java Documentation](https://reference
 **最後更新：** 2026-02-24  
 **測試環境：** Aspose.Words for Java 24.12（撰寫時最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

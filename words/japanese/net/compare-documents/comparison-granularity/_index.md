@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書の比較粒度
 
 ここでは、Aspose.Words for .NET の Word 文書の粒度比較機能を使用する以下の C# ソース コードを説明するステップ バイ ステップ ガイドを示します。
@@ -115,14 +109,3 @@ A: Aspose.Words for .NET では、次の 3 つのレベルの比較粒度が提�
 #### Q: 文字レベルの粒度で比較結果をどのように解釈すればよいですか?
 
 A: 文字レベルの粒度では、比較対象の文書内の各文字の差異が分析されます。比較結果には、追加、削除、変更など、個々の文字レベルでの変更が表示されます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

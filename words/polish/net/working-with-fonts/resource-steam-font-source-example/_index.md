@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład źródła czcionki Steam
 
 ## Wstęp
@@ -117,15 +111,3 @@ Odwiedź [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8) po po
 ### P5: Czy można uzyskać tymczasową licencję na Aspose.Words?
 
 Tak, możesz uzyskać tymczasową licencję od [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neomezená sekce v dokumentu Word
 
 ## Zavedení
@@ -150,14 +144,3 @@ Ano, dokument můžete chránit bez zadání hesla.
 
 ### Jak mohu zkontrolovat, zda je sekce chráněná?
 Můžete zkontrolovat `ProtectedForForms` vlastnost sekce k určení, zda je chráněna.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

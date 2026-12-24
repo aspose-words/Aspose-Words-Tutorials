@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ugrás a könyvjelző végére a Word-dokumentumban
 
 ## Bevezetés
@@ -110,7 +104,6 @@ builder.MoveToBookmark("MyBookmark1", false, true);
 
 ## 5. lépés: Szöveg beszúrása a könyvjelző végére
 
-
 Miután a könyvjelző végére értél, beszúrhatsz szöveget vagy bármilyen más tartalmat. Adjunk hozzá egy egyszerű szövegsort:
 
 ```csharp
@@ -120,7 +113,6 @@ builder.Writeln("This is a bookmark.");
 És ennyi! Sikeresen a könyvjelző végére ugrott, és beszúrt oda egy szöveget.
 
 ## 6. lépés: A dokumentum mentése
-
 
 Végül ne felejtsd el menteni a módosításokat:
 
@@ -155,15 +147,3 @@ Ideiglenes jogosítványt igényelhet a [Aspose weboldal](https://purchase.aspos
 ### 5. Ingyenes az Aspose.Words .NET-hez?
 
 Az Aspose.Words for .NET egy kereskedelmi termék, de ingyenes próbaverziót szerezhet a következő címen: [Aspose weboldal](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

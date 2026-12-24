@@ -36,10 +36,6 @@ title: Hogyan hozhatunk létre csoportos alakzatot docx-ben, és adhatunk intera
 url: /hu/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre csoportos alakzatú docx fájlt és adjunk interaktív vezérlőket C#-ban
 
 Ha programozott módon kell **create group shape docx** fájlokat létrehozni, ez az útmutató pontosan megmutatja, hogyan. Emellett láthatod, hogyan **insert ActiveX command button** vezérlőket és **load Markdown into a Word document**-ot szúrj be anélkül, hogy elveszítenéd az aláhúzott formázást. A tutorial végére egy teljesen funkcionális `.docx`-et kapsz, amely vektorgrafikát, interaktív UI elemeket és markdown‑alapú tartalmat kombinál.
@@ -292,16 +288,9 @@ Ezek a kiegészítések lehetővé teszik, hogy teljesen automatizált dokumentu
 
 *Boldog kódolást! Ha hasznosnak találtad ezt az útmutatót
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
 - [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
 - [Markdown létrehozása Word-ből – Teljes C# útmutató](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

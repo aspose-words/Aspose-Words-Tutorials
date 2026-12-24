@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déplacer vers les en-têtes et les pieds de page dans un document Word
 
 ## Introduction
@@ -125,15 +119,3 @@ Vous pouvez utiliser des tableaux, des images et diverses options de formatage f
 
 ### Où puis-je trouver plus d’exemples et de tutoriels ?
 Découvrez le [documentation](https://reference.aspose.com/words/net/) et le [forum d'assistance](https://forum.aspose.com/c/words/8) pour plus d'exemples et de soutien communautaire.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: docx को txt के रूप में सहेजें – C# ड�
 url: /hi/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt के रूप में सहेजें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **docx को txt के रूप में सहेजने** की ज़रूरत पड़ी, लेकिन समीकरणों को बरकरार रखने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई ऑटोमेशन पाइपलाइन में हमें **Word को txt में बदलना** पड़ता है जबकि गणितीय मार्कअप को संरक्षित रखना होता है, और साधारण कॉपी‑पेस्ट ट्रिक काम नहीं करती।
@@ -176,8 +172,3 @@ txtOptions.OfficeMathExportMode = OfficeMathExportMode.MathML;
 `TxtSaveOptions` सेटिंग्स को एन्कोडिंग, लाइन ब्रेक या कस्टम डिलिमिटर तक ट्यून करने में संकोच न करें। और अगर कोई अड़चन आती है, तो Aspose कम्युनिटी फ़ोरम मदद के लिए एक अच्छा स्थान है।
 
 हैप्पी कोडिंग, और आपकी टेक्स्ट एक्सपोर्ट्स साफ़ और समीकरण सुंदरता से रेंडर हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

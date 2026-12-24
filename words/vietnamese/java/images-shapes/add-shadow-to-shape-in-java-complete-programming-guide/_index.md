@@ -62,10 +62,6 @@ title: Thêm bóng cho hình dạng trong Java – Hướng dẫn lập trình t
 url: /vi/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm bóng cho hình dạng trong Java – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **thêm bóng cho hình dạng** trong một tài liệu Word nhưng không biết bắt đầu từ đâu? Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách tải tài liệu Word, điều chỉnh độ mờ của bóng, góc, và thậm chí thay đổi màu bóng—tất cả bằng mã Java sạch sẽ.
@@ -251,14 +247,8 @@ Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu g
 
 ![Add shadow to shape example in Java](add-shadow-to-shape-java.png)
 
-
 ## Các hướng dẫn liên quan
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

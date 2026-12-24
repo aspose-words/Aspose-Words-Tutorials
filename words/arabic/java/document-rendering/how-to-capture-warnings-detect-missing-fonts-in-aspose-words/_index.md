@@ -22,10 +22,6 @@ title: كيفية التقاط التحذيرات – اكتشاف الخطوط 
 url: /ar/java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التقاط التحذيرات – اكتشاف الخطوط المفقودة في Aspose.Words
 
 هل تساءلت يومًا **كيف يتم التقاط التحذيرات** عندما يتم تحميل مستند Word وبعض الخطوط غير متوفرة على الجهاز؟ لست وحدك. في العديد من المشاريع الواقعية، تتسبب الخطوط المفقودة في تغييرات تخطيط صامتة، والطريقة الوحيدة لمعرفة ما حدث هي الاستماع إلى تدفق التحذيرات الذي تصدره Aspose.Words.  
@@ -204,8 +200,3 @@ Requested: Comic Sans MS → Substituted: Arial
 هل أنت مستعد للخطوة التالية؟ جرّب توسيع هذا النمط إلى **اكتشاف الصور المفقودة**، **تتبع الميزات غير المدعومة**، أو حتى **تضمين الخطوط المفقودة تلقائيًا** في ملف الإخراج. نهج التقاط التحذيرات يعمل في العديد من سيناريوهات معالجة المستندات، مما يجعل شفرتك قوية ومُستعدة للمستقبل.
 
 برمجة سعيدة، ولتظهر مستنداتك دائمًا بشكل جميل!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

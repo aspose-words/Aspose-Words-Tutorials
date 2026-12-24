@@ -79,10 +79,6 @@ title: Hoe de positie van een knop in een Word‑document instellen met Java
 url: /nl/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de knoppositie in een Word‑document met Java in te stellen
 
 Als je de **knoppositie** in een Word‑bestand moet **instellen**, laat deze gids je een volledige, uitvoerbare oplossing zien. Of je nu een sjabloon bouwt dat gebruikersinteractie vereist of een formulier automatiseert, je leert precies **hoe je een knop invoegt** met Aspose.Words for Java en de plaatsing ervan beheert.
@@ -292,8 +288,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Een Combo‑box formulier‑veld toevoegen aan een Word‑document met Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Hoe Word‑documenten te laden met Aspose.Words Java: uitgebreide gids](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

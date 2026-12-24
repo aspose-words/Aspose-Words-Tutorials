@@ -45,10 +45,6 @@ title: เปิดใช้งานโหมดการกู้คืน –
 url: /th/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดโหมดการกู้คืน – กู้ไฟล์ Word ที่เสียหาย
 
 เคยลองเปิด **docx ที่เสียหาย** แล้วเจอกับกล่องโต้ตอบแสดงข้อผิดพลาดที่มองกลับมาหรือไม่? มันทำให้หงุดหงิด โดยเฉพาะเมื่อไฟล์นั้นมีงานหลายสัปดาห์อยู่ในนั้น โชคดีที่ Aspose.Words มีวิธีให้คุณ *เปิดโหมดการกู้คืน* เพื่อพยายามกู้เนื้อหาโดยไม่ต้องคัดลอก‑วางด้วยตนเอง
@@ -244,8 +240,3 @@ Recovered document saved to: C:\Temp\recovered.docx
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ
 
 - [วิธีกู้คืน docx – ตั้งค่าโหมดการกู้คืน & เปิดไฟล์ Word ที่เสีย]( /words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/ )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

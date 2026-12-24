@@ -51,10 +51,6 @@ title: Aspose.Words로 파이 차트 워드 문서 만들기
 url: /ko/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 파이 차트 Word 문서 만들기
 
 프로그램matically **파이 차트 Word 문서**를 만들어야 한다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. 우리는 차트를 삽입하고, **파이 차트 색상 맞춤** 및 **파이 슬라이스 색상 변경**을 Aspose.Words for .NET을 사용하여 단계별로 안내합니다.
@@ -232,8 +228,3 @@ namespace PieChartWordDemo
 - [Aspose.Words for .NET을 사용하여 Word에 열 차트 삽입](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET을 사용하여 Word 문서에 영역 차트 삽입](/words/english/net/working-with-charts/insert-area-chart/)
 - [Aspose.Words for .NET을 사용하여 Word 산점도 차트 만들기](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hoe maak je een Word-document met inhoudsbesturingselementen in C#
 url: /nl/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Word-document met content controls maken in C#
 
 Als je een **Word-document** moet maken dat gestructureerde content controls bevat, laat deze gids je zien hoe je een platte‑tekst tag toevoegt, **placeholder‑tekst instelt**, en **het document opslaat als docx** met Aspose.Words for .NET. Het voorbeeld is volledig uitvoerbaar en demonstreert de aanbevolen aanpak voor programmatische Word‑generatie.
@@ -242,8 +238,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Word-document maken met Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Word-document maken met tabel met Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Word-document maken met kop‑ en voettekst met Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

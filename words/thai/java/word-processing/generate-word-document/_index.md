@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word
 
 ## การแนะนำ
@@ -206,13 +200,3 @@ Aspose.Words สำหรับ Java เป็นไลบรารี Java ท�
 ### 5. Aspose.Words สำหรับ Java ได้รับการอัปเดตบ่อยแค่ไหน
 
 Aspose เผยแพร่การอัพเดตและการปรับปรุงไลบรารีของตนเป็นประจำ เพื่อให้มั่นใจถึงประสิทธิภาพที่ดีที่สุด และแก้ไขปัญหาต่างๆ ที่เกิดขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

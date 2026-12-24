@@ -24,10 +24,6 @@ title: Simpan docx sebagai txt – Ekspor Persamaan Word ke LaTeX
 url: /id/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai txt – Ekspor Persamaan Word ke LaTeX
 
 Pernah bertanya-tanya bagaimana cara **save docx as txt** tanpa kehilangan matematika yang Anda ketik dengan susah payah di Word? Anda tidak sendirian. Banyak pengembang perlu mengekspor file Word ke teks biasa sambil tetap mempertahankan persamaan yang dapat dibaca, dan trik salin‑tempel biasa hanya merusak simbol-simbol.  
@@ -207,8 +203,3 @@ Silakan bereksperimen dengan `TxtSaveOptions`—Anda dapat mengaktifkan `setEnco
 Jika Anda mengalami masalah, tinggalkan komentar di bawah atau periksa dokumentasi resmi Aspose—mereka sangat lengkap dan mencakup puluhan skenario dunia nyata.
 
 Selamat coding, dan nikmati kesederhanaan mengubah file Word yang kaya menjadi teks ringan yang siap LaTeX!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

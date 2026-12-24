@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java के लिए छवियाँ और आकृतियाँ ट्यूटोरियल
 
 Aspose.Words for Java का उपयोग करके छवियों और आकृतियों के संचालन के लिए व्यापक चरण-दर-चरण मार्गदर्शिकाएँ देखें। इन ट्यूटोरियल में पूर्ण कोड उदाहरण और विस्तृत व्याख्याएँ शामिल हैं।
@@ -33,7 +27,6 @@ Aspose.Words for Java का उपयोग करके छवियों औ
 ### [Aspose.Words का उपयोग करके Word में आकृति को छिपाएँ](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
 
 ### [Aspose.Words कॉलबैक के साथ जावा में कस्टम पेज और छवि सेविंग](./aspose-words-java-callback-custom-savings/)
 Aspose.Words Java के लिए एक कोड ट्यूटोरियल
@@ -147,13 +140,3 @@ C# में DocumentBuilder का उपयोग करके DOCX फ़ा�
 
 ### [C# में कस्टम शैप्स वर्ड के साथ कैसे काम करें](./how-to-work-with-custom-shapes-word-in-c/)
 C# में कस्टम शेप्स वर्ड का उपयोग करके आयताकार आकार डालना, कई आकारों को समूहित करना, और वर्ड दस्तावेज़ में वर्ड आकार को छिपाना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

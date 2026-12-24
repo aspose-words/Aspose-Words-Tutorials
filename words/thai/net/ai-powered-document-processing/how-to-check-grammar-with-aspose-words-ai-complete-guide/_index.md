@@ -54,10 +54,6 @@ title: วิธีตรวจสอบไวยากรณ์ด้วย Asp
 url: /th/net/ai-powered-document-processing/how-to-check-grammar-with-aspose-words-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบไวยากรณ์ด้วย Aspose.Words AI – คู่มือฉบับสมบูรณ์
 
 การตรวจสอบไวยากรณ์ในไฟล์ Word ด้วย Aspose.Words AI ง่ายกว่าที่คุณคิด หากคุณเคยสงสัยว่าโมเดลภาษาแบบโฮสต์เองสามารถทำการตรวจสอบไวยากรณ์แบบเรียลไทม์ได้หรือไม่ คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะเดินผ่านการโหลดไฟล์ .docx การกำหนดค่า endpoint ของ LLM ภายในเครื่อง และสุดท้ายการเรียกใช้ `GrammarChecker` ที่มาพร้อมในตัวเอง เมื่อเสร็จสิ้นคุณจะรู้ **วิธีใช้ GrammarChecker** ในแอป C# ระดับผลิตจริง—ไม่ต้องใช้คีย์คลาวด์ใด ๆ
@@ -252,8 +248,3 @@ Issues found: 3 (processed in 1.42s)
 
 - [วิธีบูรณาการ AI กับ Aspose.Words สำหรับ Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
 - [วิธีโหลด HTML และบันทึกเป็น DOCX ด้วย Aspose.Words สำหรับ Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export erőforrások
 
 ## Bevezetés
@@ -113,14 +107,3 @@ Igen, számos formátumot támogat, beleértve a PDF, DOCX, TXT és egyebeket. N
 
 ### Hol kaphatok további támogatást és forrásokat?
 További segítségért látogassa meg a [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8)Részletes dokumentációt és példákat is találhat a következő címen: [Aspose weboldal](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

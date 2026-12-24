@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erkennen und Ersetzen innerhalb von Ersatzmustern
 
 ## Einführung
@@ -120,15 +114,3 @@ Substitutionsmuster, wie `$1` Und `$2`beziehen sich auf erfasste Gruppen im Rege
 
 ### Wie erhalte ich Unterstützung für Aspose.Words für .NET?
 Sie erhalten Unterstützung in den Aspose-Community-Foren [Hier](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

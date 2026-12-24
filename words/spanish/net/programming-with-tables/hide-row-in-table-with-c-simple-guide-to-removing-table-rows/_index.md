@@ -24,10 +24,6 @@ title: Ocultar fila en una tabla con C# – Guía sencilla para eliminar filas d
 url: /es/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar fila en tabla – Tutorial completo de C#
 
 ¿Alguna vez necesitaste **ocultar fila en tabla** mientras generas un documento Word de forma programática? No eres el único—los desarrolladores preguntan constantemente *cómo ocultar fila* sin romper el diseño. ¿La buena noticia? Con unas pocas líneas de C# y la potente biblioteca Aspose.Words, puedes ocultar una fila, eliminándola efectivamente del resultado final, y mantener tu código limpio.
@@ -203,8 +199,3 @@ Acabamos de cubrir **cómo ocultar fila** en una tabla Word usando C#. Al cargar
 ¿Listo para el próximo desafío? Prueba combinar esta técnica con lógica condicional—oculta filas según la entrada del usuario, o genera informes dinámicos donde ciertas secciones desaparecen automáticamente. También podrías explorar **ocultar fila en Word** para encabezados, pies de página o incluso secciones completas.
 
 ¿Tienes preguntas sobre *ocultar fila c#* o necesitas ayuda para integrar esto en un flujo de trabajo más amplio? Deja un comentario abajo o consulta nuestros tutoriales relacionados sobre **manipular tablas en Word con Aspose.Words**. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

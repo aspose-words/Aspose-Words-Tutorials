@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فك تشابك الإشارات المرجعية في مستند Word
 
 ## مقدمة
@@ -142,9 +138,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.UntangleRowBookmarks.docx");
 ### هل هناك أي قيود لاستخدام هذا النهج؟
 
 يفترض هذا الأسلوب أن الإشارات المرجعية محددة جيدًا داخل خلايا الجدول. إذا تم وضع الإشارات المرجعية خارج الخلايا أو في مواقع غير متوقعة، فقد لا تعمل عملية فك التشابك على النحو المنشود.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

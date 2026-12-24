@@ -35,10 +35,6 @@ title: Πώς να δημιουργήσετε έγγραφο Word με ελέγ�
 url: /el/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έγγραφο Word με ελέγχους περιεχομένου σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε έγγραφο Word** που περιλαμβάνει δομημένους ελέγχους περιεχομένου, αυτός ο οδηγός σας δείχνει πώς να προσθέσετε μια ετικέτα plain‑text, **να ορίσετε κείμενο placeholder**, και **να αποθηκεύσετε το έγγραφο ως docx** χρησιμοποιώντας το Aspose.Words for .NET. Το παράδειγμα είναι πλήρως εκτελέσιμο και παρουσιάζει την προτεινόμενη προσέγγιση για προγραμματισμένη δημιουργία Word.
@@ -241,8 +237,3 @@ class Program
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

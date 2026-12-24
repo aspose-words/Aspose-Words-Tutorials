@@ -20,10 +20,6 @@ title: Word文書を要約する方法 – 完全C#ガイド
 url: /ja/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメントを要約する方法 – 完全 C# ガイド
 
 **Word ファイルをコピー＆ペーストせずに要約**したいと思ったことはありませんか？ あなただけではありません。 法務レビュー、研究要旨、または簡易ステータスレポートなど、さまざまなプロジェクトで大きな `.docx` の要点をすばやく把握したいという課題は日常的です。  
@@ -206,8 +202,3 @@ class Program
 --- 
 
 *もっと学びたいですか？ 「**generate PDF with Aspose.Words**」 と 「**integrate Azure OpenAI with C#**」 のチュートリアルもチェックして、ドキュメント自動化の深掘りをしましょう。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

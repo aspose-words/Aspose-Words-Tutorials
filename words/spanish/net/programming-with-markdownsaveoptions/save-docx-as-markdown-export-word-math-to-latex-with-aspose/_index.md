@@ -25,10 +25,6 @@ title: guardar docx como markdown – Exportar matemáticas de Word a LaTeX con 
 url: /es/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # guardar docx como markdown – Exportar Office Math a LaTeX con Aspose.Words
 
 ¿Alguna vez necesitaste **guardar docx como markdown** y te quedaste atascado sin saber cómo mantener esas ecuaciones de Office Math nítidas? No eres el único. La mayoría de los desarrolladores se topan con una pared cuando la conversión predeterminada deja las ecuaciones como imágenes borrosas, obligando a reescribirlas manualmente en LaTeX.  
@@ -211,8 +207,3 @@ Hemos recorrido todo el proceso de **saving docx as markdown** con Aspose.Words,
 ¿Tienes alguna variante en tu flujo de trabajo, como obtener archivos Word desde Azure Blob storage o transmitirlos desde una API? El mismo patrón se aplica; solo reemplaza el constructor `Document` basado en el sistema de archivos por uno basado en streams.  
 
 ¡Experimenta y cuéntanos en los comentarios cómo este enfoque resolvió tus dolores de conversión! ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

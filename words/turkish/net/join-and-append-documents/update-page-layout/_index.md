@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa Düzenini Güncelle
 
 ## giriiş
@@ -115,7 +109,6 @@ Bu son kaydetme işlemi yaptığınız değişiklikleri yakalayacak ve güncelle
 
 Word belgelerindeki sayfa düzenlerini Aspose.Words for .NET ile güncellemek, belgelerinizin tam olarak istediğiniz gibi görünmesini sağlamanın güçlü bir yoludur. Bu adımları izleyerek belgenizi yükleyebilir, değişiklikleri uygulayabilir, düzeni güncelleyebilir ve değişikliklerinizi sorunsuz bir şekilde kaydedebilirsiniz. İster yazı tiplerini ayarlayın, ister yönlendirmeleri değiştirin veya kenar boşluklarını ayarlayın, bu işlem belgelerinizin görsel bütünlüğünü korumanıza yardımcı olur.
 
-
 ## SSS
 
 ### Aspose.Words for .NET ne için kullanılır?  
@@ -132,14 +125,3 @@ Aspose, edinebileceğiniz kütüphanenin ücretsiz deneme sürümünü sunar [Bu
 
 ### Aspose.Words for .NET için desteği nereden alabilirim?  
 Destek almak için: [Aspose destek forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera fält i brödtexten
 
 ## Introduktion
@@ -92,14 +86,3 @@ Detaljerad dokumentation och API-referenser finns tillgängliga [här](https://r
 
 ### Finns det en testversion tillgänglig för Aspose.Words för .NET?
 Ja, du kan ladda ner en gratis testversion från [här](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

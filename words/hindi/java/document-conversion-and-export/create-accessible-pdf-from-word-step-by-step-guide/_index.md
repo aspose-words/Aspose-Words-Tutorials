@@ -49,10 +49,6 @@ title: Word से सुलभ PDF बनाएं – चरण‑दर‑च
 url: /hi/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से सुलभ PDF बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी Word दस्तावेज़ से **create accessible PDF** बनाना पड़ा है लेकिन आप नहीं जानते थे कि कौन सी सेटिंग्स बदलनी हैं? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में PDF को PDF/UA (PDF/Universal Accessibility) जांच पास करनी होती है, और एक गायब फ़्लैग एक पूरी तरह से फॉर्मेटेड रिपोर्ट को स्क्रीन‑रीडर उपयोगकर्ताओं के लिए बाधा बना सकता है।
@@ -240,10 +236,3 @@ doc.Save(outputPath, opt);
 - [Word को PDF में बदलें और सुलभ PDF बनाएं](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [Java में PDF UA बनाएं, Docx को PDF में बदलें](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word को PDF में बदलें, Docx को PDF में बदलें Java में](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

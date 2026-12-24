@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Autoriser uniquement les champs de formulaire protégés dans le document Word
 
 ## Introduction
@@ -107,15 +101,3 @@ Si un mot de passe incorrect est utilisé, le document restera protégé et les 
 
 ###	 Puis-je vérifier par programmation si un document est protégé ?  
 Oui, vous pouvez utiliser le `doc.ProtectionType` propriété permettant de vérifier l'état de protection d'un document.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

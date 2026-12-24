@@ -34,10 +34,6 @@ title: Cómo firmar digitalmente un documento Word usando Java
 url: /es/java/document-security/how-to-digitally-sign-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo firmar digitalmente un documento Word usando Java
 
 Si necesitas **digitally sign Word document** en una aplicación Java, esta guía te muestra los pasos exactos. Verás cómo agregar una **digital signature for Word file** y de forma segura **add digital signature to docx** usando GroupDocs.Signature (o una biblioteca similar).  
@@ -268,8 +264,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Detectar firma digital en documento Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Acceder y verificar firma en documento Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Firmar línea de firma existente en documento Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

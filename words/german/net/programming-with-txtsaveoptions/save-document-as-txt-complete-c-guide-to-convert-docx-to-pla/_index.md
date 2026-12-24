@@ -25,10 +25,6 @@ title: Dokument als TXT speichern – Vollständiger C#‑Leitfaden zum Konverti
 url: /de/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument als TXT speichern – Vollständiger C#‑Leitfaden zum Konvertieren von DOCX in Klartext
 
 Haben Sie jemals **save document as txt** benötigt, waren sich aber nicht sicher, wie Sie diese lästigen Gleichungen intakt halten können? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie versuchen, **convert docx to txt** weil die integrierte „Speichern unter“-Funktion von Word entweder die Mathematik verunstaltet oder sie komplett entfernt.  
@@ -185,8 +181,3 @@ Als Nächstes könnten Sie die erzeugten `.txt`‑Dateien in einen Static‑Site
 Haben Sie weitere Fragen zur Dokumentkonvertierung, Lizenzierung oder Batch‑Verarbeitung? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden! 
 
 ![Screenshot des C#‑Codes, der ein DOCX als TXT speichert](/images/save-document-as-txt.png "Beispiel für save document as txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

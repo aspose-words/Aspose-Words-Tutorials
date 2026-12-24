@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освойте оптимизацию потока XAML с помощью Aspose.Words для Java: подробное руководство
 
 В сегодняшнюю цифровую эпоху представление документов визуально привлекательным и эффективным способом имеет решающее значение. Независимо от того, являетесь ли вы разработчиком, стремящимся оптимизировать преобразование документов, или компанией, стремящейся улучшить представление отчетов, овладение искусством преобразования документов Word в формат потока XAML может стать преобразующим. Это руководство проведет вас через оптимизацию потока XAML с помощью Aspose.Words для Java, уделив особое внимание обработке изображений, обратным вызовам прогресса и многому другому.
@@ -214,14 +207,3 @@ class XamlReplaceBackslashWithYenSign {
 - «Оптимизация потока XAML с помощью Aspose.Words»
 - «Aspose.Words для обработки изображений Java»
 - «Обратные вызовы прогресса Java при сохранении документа»
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

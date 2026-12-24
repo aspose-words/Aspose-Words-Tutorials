@@ -9,18 +9,6 @@ url: /vi/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu với watermark bằng Aspose.Words cho Java
 
 Trong tutorial này bạn sẽ **tạo tài liệu với watermark** bằng API Aspose.Words cho Java. Watermark—dù là văn bản hay hình ảnh—giúp bạn gắn nhãn cho tệp là bí mật, bản nháp, hoặc đã được phê duyệt, và chúng có thể được áp dụng một cách lập trình cho bất kỳ tài liệu Word nào. Chúng tôi sẽ hướng dẫn cách cài đặt thư viện, thêm cả watermark dạng văn bản và hình ảnh, tùy chỉnh giao diện của chúng, và thậm chí xóa chúng khi không còn cần thiết.
@@ -156,14 +144,6 @@ A: Đặt `options.setSemitransparent(true)` trong `TextWatermarkOptions`. Đố
 
 **Q: Tôi có thể thêm watermark chỉ vào các section cụ thể của tài liệu không?**  
 A: Có. Duyệt qua `doc.getSections()` và thêm watermark chỉ vào các section mong muốn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

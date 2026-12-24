@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση περιορισμού μόνο για ανάγνωση
 
 ## Εισαγωγή
@@ -122,14 +116,3 @@ doc.Save(dataDir + "DocumentProtection.RemoveReadOnlyRestriction.docx");
 ### Τι γίνεται αν το έγγραφο προστατεύεται με κωδικό πρόσβασης και δεν γνωρίζω τον κωδικό πρόσβασης;
 
 Δυστυχώς, πρέπει να γνωρίζετε τον κωδικό πρόσβασης για να καταργήσετε τυχόν περιορισμούς. Χωρίς τον κωδικό πρόσβασης, δεν θα μπορείτε να τροποποιήσετε τις ρυθμίσεις προστασίας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

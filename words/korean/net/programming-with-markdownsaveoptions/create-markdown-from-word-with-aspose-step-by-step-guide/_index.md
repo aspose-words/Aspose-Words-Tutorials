@@ -22,10 +22,6 @@ title: Aspose로 Word에서 Markdown 만들기 — 단계별 가이드
 url: /ko/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 Markdown 만들기 – 완전 Aspose.Words 튜토리얼
 
 Word에서 **markdown를 만들** 필요를 느낀 적이 있지만 이미지가 사라지거나 서식이 엉망이 되는 문제에 부딪힌 적이 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—정적 사이트 생성기, 문서 파이프라인, 심지어 간단한 메모—에서 `.docx`를 깔끔한 Markdown으로 변환하는 것은 실제로 시간을 절약해 줍니다.  
@@ -254,8 +250,3 @@ class MyResourceCallback : IResourceSavingCallback
 * Hugo나 MkDocs 같은 정적 사이트 생성기에 변환기를 통합해 문서 빌드를 자동화하기.
 
 **Aspose**를 다른 포맷(PDF, HTML, EPUB)으로 사용하는 방법이 궁금하거나 이미지 명명 규칙을 바꾸고 싶다면 아래 댓글을 남기거나 GitHub에서 저에게 ping 주세요. 즐거운 변환 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

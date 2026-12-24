@@ -60,10 +60,6 @@ title: Word‑Gleichungen in LaTeX konvertieren – Als .md speichern
 url: /de/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑Gleichungen in LaTeX konvertieren – Als .md speichern
 
 Haben Sie sich schon einmal gefragt, wie man **Word‑Gleichungen in LaTeX** konvertiert, ohne jede Formel manuell zu kopieren? Sie sind nicht allein. In vielen technischen Dokumenten befinden sich die Gleichungen in einer *.docx*-Datei, das Endergebnis soll jedoch eine Markdown‑Datei mit LaTeX‑Snippets sein. Die gute Nachricht? Mit ein paar Zeilen Python und Aspose.Words können Sie **ein Word‑Dokument als .md speichern**, während die Bibliothek die schwere Arbeit für Sie übernimmt.
@@ -303,8 +299,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

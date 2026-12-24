@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anahat Sınırını Uygula
 
 ## giriiş
@@ -138,14 +132,3 @@ Kesinlikle! Mevcut olan herhangi bir rengi kullanabilirsiniz. `System.Drawing.Co
 
 ### Tabloyu yatay olarak nasıl ortaya hizalarım?  
 The `table.Alignment = TableAlignment.Center;` Koddaki satır tabloyu sayfada yatay olarak ortalar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

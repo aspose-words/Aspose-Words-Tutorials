@@ -44,10 +44,6 @@ title: Word als PDF speichern – Vollständiger Leitfaden mit Barrierefreiheit
 url: /de/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word als PDF speichern – Komplettanleitung mit Barrierefreiheit  
 
 Haben Sie jemals **Word als PDF speichern** müssen, aber gleichzeitig sichergestellt, dass die resultierende Datei von Screenreadern verwendet werden kann? Sie sind nicht allein. In vielen Unternehmens‑ und öffentlichen Projekten müssen wir **docx in PDF konvertieren** und garantieren, dass die Ausgabe den PDF/UA‑Anforderungen (PDF für universelle Barrierefreiheit) entspricht.  
@@ -178,8 +174,3 @@ Probieren Sie es aus, passen Sie die Optionen an und lassen Sie Ihre PDFs für a
 ## Verwandte Tutorials
 
 - [Word als PDF speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

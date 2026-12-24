@@ -30,10 +30,6 @@ title: docx opslaan als txt – Word naar TXT converteren met LaTeX
 url: /nl/python/document-conversion/save-docx-as-txt-convert-word-to-txt-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx opslaan als txt – Convert Word to TXT with LaTeX
 
 Heb je ooit **docx opslaan als txt** nodig gehad, maar was je bang dat je vergelijkingen verloren zouden gaan in de vertaling? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze proberen **word naar txt te converteren** en de wiskunde intact te houden.  
@@ -206,8 +202,3 @@ Heb je een variant die je wilt delen—misschien exporteren naar CSV of de outpu
 
 - [Docx opslaan als txt – Export Word Math naar LaTeX met C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Hoe LaTeX uit Word te exporteren: DOCX naar Markdown & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: WordからPDF/UA準拠ファイルを作成する – 完全エクスポ�
 url: /ja/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/UA 準拠ファイルの作成 – 完全エクスポートチュートリアル
 
 PDF/UA 準拠の **ファイルを作成** したいと思ったことはありますか？しかし、どの設定を変更すればよいか分からないことも多いでしょう。あなたは一人ではありません。Word ドキュメントを *アクセシブル* な PDF に変換する際、多くの開発者が壁にぶつかります。特に PDF/UA（Universal Accessibility）への準拠が必須の場合はなおさらです。  
@@ -268,15 +264,9 @@ dotnet run
 
 ![Diagram showing the flow from Word document to PDF/UA compliant file](/images/create-pdf-ua-compliant-file-diagram.png "create pdf/ua compliant file flow diagram")
 
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースには、完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF in C# – PDF Accessibility Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

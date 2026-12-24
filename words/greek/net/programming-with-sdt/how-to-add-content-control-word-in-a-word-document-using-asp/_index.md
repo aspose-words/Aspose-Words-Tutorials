@@ -50,10 +50,6 @@ title: Πώς να προσθέσετε έλεγχο περιεχομένου σ
 url: /el/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε content control word σε ένα έγγραφο Word χρησιμοποιώντας το Aspose.Words
 
 Αν χρειάζεστε **add content control word** σε ένα αρχείο Word, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με τη βιβλιοθήκη Aspose.Words for .NET. Είτε δημιουργείτε ένα έγγραφο τύπου φόρμας είτε αυτοματοποιείτε την εισαγωγή δεδομένων, θα μάθετε **how to create content control** που καταγράφει το ID ενός υπαλλήλου σε ένα μόνο βήμα.
@@ -151,8 +147,3 @@ doc.Save(@"C:\Temp\EmployeeForm.docx");
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

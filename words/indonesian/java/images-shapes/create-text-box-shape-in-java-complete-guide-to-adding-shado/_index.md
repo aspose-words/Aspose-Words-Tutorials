@@ -64,10 +64,6 @@ title: Membuat Bentuk Kotak Teks di Java – Panduan Lengkap Menambahkan Bayanga
 url: /id/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bentuk Kotak Teks di Java – Panduan Lengkap Menambahkan Bayangan
 
 Pernah bertanya-tanya bagaimana cara **create text box shape** di Java dan memberikan bayangan jatuh yang ramping? Anda tidak sendirian. Apakah Anda membuat laporan, menyusun flyer pemasaran, atau sekadar bermain dengan gaya dokumen, kotak teks dengan bayangan dapat membuat hasil Anda terlihat jauh lebih profesional.
@@ -281,8 +277,3 @@ Kami baru saja melewati contoh lengkap, end‑to‑end yang menunjukkan kepada A
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

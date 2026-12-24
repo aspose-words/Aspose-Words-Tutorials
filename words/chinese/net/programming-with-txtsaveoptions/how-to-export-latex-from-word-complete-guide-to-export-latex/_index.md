@@ -29,10 +29,6 @@ title: 如何从 Word 导出 LaTeX – 完整导出指南
 url: /zh/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 导出 LaTeX – 完整的 LaTeX 导出指南
 
 有没有想过 **how to export LaTeX** 从 Word 文档中导出，而不必手动复制每个公式？你并不是唯一的。许多开发者需要将包含 OfficeMath 的 `.docx` 转换为已经包含 LaTeX 标记的纯文本文件，并且希望有一种可靠的、可编程的方式来实现。
@@ -203,14 +199,8 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.docx"))
 
 ![导出 LaTeX 文本文件的截图，显示公式](/images/exported-latex-sample.png "导出 LaTeX 文本文件，包含公式 – how to export latex")
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

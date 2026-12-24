@@ -24,10 +24,6 @@ title: Chuyển đổi Word sang Markdown – Hướng dẫn đầy đủ với 
 url: /vi/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang Markdown – Hướng dẫn đầy đủ với việc trích xuất hình ảnh
 
 Bạn đã bao giờ cần **chuyển đổi Word sang markdown** nhưng lo lắng các hình ảnh sẽ bị mất không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải vấn đề này khi di chuyển tài liệu hoặc trang tĩnh, và các hình ảnh bị thiếu làm cho mọi thứ trở nên lộn xộn.  
@@ -248,8 +244,3 @@ Chúng ta đã bao phủ mọi thứ bạn cần để **chuyển đổi word sa
 - **Tùy chỉnh kiểu markdown:** Điều chỉnh `MarkdownSaveOptions` (ví dụ, `ExportHeadersAsHtml`) để phù hợp với yêu cầu của trình tạo site tĩnh của bạn.  
 
 Hãy thoải mái thử nghiệm, và nếu gặp khó khăn, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ, và tận hưởng cầu nối liền mạch từ Word sang markdown!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

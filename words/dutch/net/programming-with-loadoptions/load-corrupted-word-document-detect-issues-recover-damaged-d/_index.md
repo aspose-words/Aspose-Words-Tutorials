@@ -26,10 +26,6 @@ title: Corrupt Word-document laden – Problemen detecteren & Beschadigd docx he
 url: /nl/net/programming-with-loadoptions/load-corrupted-word-document-detect-issues-recover-damaged-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Corrupt Word-document laden – Problemen detecteren & beschadigde docx herstellen
 
 Heb je ooit geprobeerd een Word‑bestand te openen dat plotseling weigert te laden en vage foutmeldingen geeft? Je bent niet de enige. **Load corrupted word document** is een scenario dat veel ontwikkelaars tegenkomen bij het verwerken van gebruikers‑uploads, geautomatiseerde pipelines of legacy‑archieven. Het goede nieuws? Met Aspose.Words kun je zowel **detect corrupted word file** meteen detecteren en beslissen of je moet afbreken of een reparatie proberen. In deze tutorial lopen we stap voor stap door *how to recover damaged docx* met behulp van de `LoadOptions` — geen externe tools nodig.
@@ -258,8 +254,3 @@ Vervolgens kun je verkennen:
 - **Geavanceerd herstel** – gebruik `DocumentVisitor` om het gerepareerde document te doorlopen en alleen de elementen te verzamelen die je nodig hebt (tabellen, afbeeldingen, enz.).
 
 Probeer het, pas de herstelopties aan op jouw scenario, en laat de bibliotheek het zware werk doen. Als je ergens tegenaan loopt, laat een reactie achter of raadpleeg de Aspose.Words API‑referentie voor diepere aanpassingen. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

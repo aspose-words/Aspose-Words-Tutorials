@@ -10,12 +10,6 @@ url: /hu/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek mentése Word‑ből – Dokumentumok betöltése és mentése
 
 Az Aspose.Words for Java egyszerűvé teszi a **save images from Word** dokumentumokból a képek mentését, miközben erőteljes betöltési és mentési képességeket is biztosít. Ebben az útmutatóban megtudhatja, hogyan lehet képeket kinyerni, különböző dokumentumtípusokat betölteni, és a munkát PDF, HTML és egyéb formátumokban menteni – mindezt világos, lépésről‑lépésre magyarázatokkal.
@@ -219,11 +213,3 @@ Tanulja meg, hogyan mentse a dokumentumokat szövegfájlokként az Aspose.Words 
 **Utoljára frissítve:** 2025-12-19  
 **Tesztelt verzió:** Aspose.Words for Java 24.12 (legújabb)  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

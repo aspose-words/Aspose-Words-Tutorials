@@ -24,10 +24,6 @@ title: Word‑Dokument mit schattiertem Rechteck erstellen – Schritt‑für‑
 url: /de/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines Word-Dokuments mit einem schattierten Rechteck – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals ein **Word-Dokument erstellen** müssen, das ein schön schattiertes Rechteck enthält, waren sich aber nicht sicher, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen beim ersten Arbeiten mit Aspose.Words auf dieselbe Hürde.  
@@ -216,8 +212,3 @@ Fühlen Sie sich frei zu experimentieren – das Ändern der Farbe, Unschärfe o
 ---
 
 *Bereit, dies in die Produktion zu übernehmen? Holen Sie sich den Code, passen Sie die Parameter an und sehen Sie, wie Ihre Word‑Dateien in Sekunden einen professionellen Glanz erhalten.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

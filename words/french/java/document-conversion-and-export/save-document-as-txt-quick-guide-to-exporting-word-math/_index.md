@@ -26,10 +26,6 @@ title: Enregistrer le document au format TXT – Guide rapide pour exporter les 
 url: /fr/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le document au format TXT – Guide rapide pour l’exportation des formules Word
 
 Vous avez déjà eu besoin d’**enregistrer le document au format txt** sans savoir comment conserver les équations intactes ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils essaient de transformer un fichier Word riche en texte brut, surtout lorsque ces fichiers contiennent des formules Office Math.  
@@ -227,8 +223,3 @@ Si vous voulez aller plus loin, essayez de remplacer `OfficeMathExportMode.TXT` 
 * **Comment enregistrer txt** avec des conventions de fin de ligne personnalisées pour Windows vs. Unix.  
 
 N’hésitez pas à laisser un commentaire si vous rencontrez un problème, ou à partager vos propres astuces pour gérer les équations complexes. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie i klonowanie dokumentów
-
 
 ## Wstęp
 
@@ -157,14 +150,3 @@ Oczywiście! Aspose.Words pozwala na stosowanie niestandardowego stylu i formato
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji dla Aspose.Words dla Java?
 
 Pełną dokumentację i dodatkowe zasoby dla Aspose.Words for Java można znaleźć pod adresem [Tutaj](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

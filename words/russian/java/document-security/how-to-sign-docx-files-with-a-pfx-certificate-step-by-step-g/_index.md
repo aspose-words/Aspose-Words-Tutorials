@@ -54,10 +54,6 @@ title: Как подписать файлы docx с помощью сертиф�
 url: /ru/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как подписать файлы docx с помощью сертификата PFX – пошаговое руководство
 
 Если вам нужно **how to sign docx** файлы программно, это руководство покажет точные шаги. Вы узнаете, как **sign document pfx** файлы, настроить XAdES‑EPES и получить проверяемый DOCX‑вывод — всё на чистом Java.
@@ -251,8 +247,3 @@ Both signatures created successfully.
 - [Подписать Word документ](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Подписать документ](/words/hindi/net/programming-with-digital-signatures/sign-document/)
 - [Подписать документ](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

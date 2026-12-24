@@ -51,10 +51,6 @@ title: Új Word-dokumentum létrehozása és tartalomvezérlő beszúrása C#-ba
 url: /hu/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új Word dokumentum létrehozása és tartalomvezérlő beszúrása C#-ban
 
 Ha programozott módon **új Word dokumentumot** kell létrehoznod, ez az útmutató megmutatja, hogyan teheted ezt meg az Aspose.Words for .NET segítségével. Megtanulod, hogyan **szúrj be tartalomvezérlőt**, rendelj **helyőrző szöveget**, és végül **mentsd el a Word dokumentumot C#-ban** a kódot, amelyet átmásolhatsz a projektedbe.
@@ -229,8 +225,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Új Word dokumentum létrehozása](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Szöveges bemeneti űrlapmező beszúrása Word dokumentumban](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Word dokumentum létrehozása Aspose.Words for .NET használatával](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

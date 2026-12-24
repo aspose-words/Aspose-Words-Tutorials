@@ -46,10 +46,6 @@ title: Helyreállítási mód engedélyezése – Sérült Word-dokumentum helyr
 url: /hu/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Engedélyezze a helyreállítási módot – Sérült Word dokumentum helyreállítása
 
 Próbált már megnyitni egy **sérült docx** fájlt, és a hibaablak visszanézett Önre? Frusztráló, különösen, ha a fájl hetek munkáját tartalmazza. Szerencsére az Aspose.Words lehetőséget ad a *helyreállítási mód engedélyezésére*, így megpróbálhatja megmenteni a tartalmat manuális másolás‑beillesztés nélkül.
@@ -245,8 +241,3 @@ Most bemutattuk, hogyan **engedélyezhetjük a helyreállítási módot** az Asp
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
 - [hogyan állítsuk be a helyreállítási módot és nyissuk meg a sérült Word fájlokat](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

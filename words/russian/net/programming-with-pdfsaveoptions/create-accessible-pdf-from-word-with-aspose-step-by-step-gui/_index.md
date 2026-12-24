@@ -24,10 +24,6 @@ title: Создание доступного PDF из Word с помощью Asp
 url: /ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание доступного PDF из Word с помощью Aspose – Полное руководство
 
 Когда‑то вам нужно **создать доступный PDF** из документа Word, но вы не знали, какая библиотека справится с требованиями соответствия? Вы не одиноки. Многие разработчики ищут надёжный способ *конвертировать Word в PDF*, сохранив файл пригодным для скрин‑ридеров и других вспомогательных технологий.  
@@ -257,8 +253,3 @@ pdfOptions.Metadata = new PdfMetadata
 - Объедините эту конвертацию с веб‑API, чтобы пользователи могли загружать DOCX‑файлы и мгновенно получать доступный PDF.
 
 Есть вопросы? Оставьте комментарий или ознакомьтесь с официальной документацией Aspose для продвинутых сценариев. Приятного кодинга, и пусть все ваши PDF будут доступными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

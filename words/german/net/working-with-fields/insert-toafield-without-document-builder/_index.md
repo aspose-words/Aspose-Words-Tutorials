@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TOA-Feld ohne Document Builder einfügen
 
 ## Einführung
@@ -132,14 +126,3 @@ Ja, Sie können TA-Felder an bestimmten Stellen hinzufügen, indem Sie sie in di
 
 ### Wie verarbeite ich mehrere TOA-Felder in einem einzelnen Dokument?
 Sie können mehrere TOA-Felder verwalten, indem Sie unterschiedliche `EntryCategory` Werte und Sicherstellen, dass jedes TOA-Feld Einträge basierend auf seiner Kategorie filtert.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

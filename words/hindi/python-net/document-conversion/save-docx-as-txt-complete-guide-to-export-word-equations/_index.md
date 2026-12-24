@@ -41,10 +41,6 @@ title: docx को txt में सहेजें – वर्ड समी�
 url: /hi/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – वर्ड समीकरणों को निर्यात करने के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **save docx as txt** कैसे करें जबकि उन परेशान करने वाले गणितीय सूत्रों को अपरिवर्तित रखें? आप अकेले नहीं हैं। कई डेवलपर्स को जब उन्हें सादा‑टेक्स्ट आउटपुट चाहिए लेकिन फिर भी समीकरणों को उपयोगी प्रारूप में रेंडर करना चाहते हैं, तो वे अटक जाते हैं।
@@ -242,8 +238,3 @@ if __name__ == "__main__":
 निम्नलिखित ट्यूटोरियल्स निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [DOCX को सादा टेक्स्ट में बदलने के लिए पूर्ण C# गाइड – दस्तावेज़ को TXT के रूप में सहेजें](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

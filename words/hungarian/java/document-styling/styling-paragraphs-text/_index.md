@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdések és szöveg formázása dokumentumokban
 
 ## Bevezetés
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // Alsó margó pontokban
 Ebben az átfogó útmutatóban az Aspose.Words for Java hatékony funkcióit vizsgáltuk meg a bekezdések és a szöveg formázásában a dokumentumokban. Megtanultad, hogyan hozhatod létre, formázhatod és javíthatod a dokumentumaidat programozottan, az alapvető szövegszerkesztéstől a haladó funkciókig. Az Aspose.Words for Java lehetővé teszi a fejlesztők számára, hogy hatékonyan automatizálják a dokumentumformázási feladatokat. Gyakorolj és kísérletezz a különböző funkciókkal, hogy jártas legyél a dokumentumformázásban az Aspose.Words for Java segítségével.
 
 Most, hogy alaposan megértetted, hogyan formázhatod a bekezdéseket és a szöveget a dokumentumokban az Aspose.Words for Java segítségével, készen állsz arra, hogy gyönyörűen formázott, az igényeidre szabott dokumentumokat hozz létre. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # État actuel de la case à cocher
 
 ## Introduction
@@ -110,14 +104,3 @@ Absolument. Vous pouvez lire l'état d'une case à cocher en accédant à la `Ch
 
 ### Comment obtenir une licence temporaire pour Aspose.Words pour .NET ?
 Vous pouvez obtenir une licence temporaire auprès du [Page d'achat Aspose](https://purchase.aspose.com/temporary-license/), qui vous permet d'évaluer toutes les fonctionnalités de la bibliothèque.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

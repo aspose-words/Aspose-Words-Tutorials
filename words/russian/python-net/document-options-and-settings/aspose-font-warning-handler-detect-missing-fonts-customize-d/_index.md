@@ -30,10 +30,6 @@ title: Обработчик предупреждений шрифтов Aspose 
 url: /ru/python/document-options-and-settings/aspose-font-warning-handler-detect-missing-fonts-customize-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Warning Handler – Обнаружение отсутствующих шрифтов и настройка загрузки документа
 
 Задумывались ли вы когда‑нибудь, как воспользоваться **Aspose Font Warning Handler**, чтобы **обнаружить отсутствующие шрифты** до того, как они испортят макет вашего документа? В этом руководстве мы покажем, как **настроить загрузку документа** в Aspose.Words с помощью простого обработчика предупреждений, написанного на Python.  
@@ -244,13 +240,7 @@ First page rendered to first_page.png
 
 ## Что вам стоит изучить дальше?
 
-
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Master Document Loading with Aspose.Words for Python](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

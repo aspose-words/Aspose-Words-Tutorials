@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इंडेंटेड कोड
 
 ## परिचय
@@ -104,14 +98,3 @@ builder.Writeln("This is an indented code block.");
 
 ### मैं सहेजे गए दस्तावेज़ को बनाने के बाद उसे कैसे खोलूँ?  
 आप स्टाइल की गई सामग्री को देखने के लिए किसी भी वर्ड प्रोसेसर जैसे कि माइक्रोसॉफ्ट वर्ड या संगत सॉफ्टवेयर का उपयोग करके दस्तावेज़ को खोल सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

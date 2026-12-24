@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書 - テキストの検索と置換
 
 テキストの検索と置換のチュートリアルでは、テキストの検索と置換機能を使ってWord文書を素早く効率的に編集する方法を説明します。特定の単語、フレーズ、パターンを検索し、新しいコンテンツに置き換える方法を学習します。これらのテクニックを活用することで、テキスト編集作業を自動化し、時間を節約し、文書処理ワークフローの効率を向上させることができます。
@@ -38,13 +32,3 @@ Aspose.Words for .NETは、.NETアプリケーションでWord文書を処理す
 | [C# でドキュメントテンプレートを生成し、データで埋める方法](./how-to-generate-document-template-and-fill-it-with-data-in-c/) Aspose.Words for .NET を使用して、C# でテンプレートを作成しデータを埋め込む手順を学びます。 |
 | [Aspose.Words で docx ファイルのプレースホルダーを置換する方法](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) Aspose.Words for .NET を使用して、docx ファイル内のプレースホルダーを置換する方法を学びます。 |
 | [Aspose.Words でドキュメントをメールマージする方法](./how-to-mail-merge-a-document-with-aspose-words/) Aspose.Words を使用して、ドキュメントをメールマージする手順を学びます。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

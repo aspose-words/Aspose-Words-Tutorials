@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق تنسيق الصفوف في مستندات Word باستخدام Aspose.Words
 
 يوفر Aspose.Words لـ .NET أدوات فعّالة لإنشاء مستندات Word وتعديلها برمجيًا. في هذا المثال، نوضح كيفية تطبيق تنسيق الصفوف في مستند Word باستخدام Aspose.Words. ستتعلم كيفية ضبط ارتفاعات الصفوف، وتكوين الحشو، وتطبيق تنسيق دقيق لإنشاء جداول منظمة. يتضمن هذا الدليل التفصيلي مقتطفات من التعليمات البرمجية وإرشادات لمساعدتك على تطبيق هذه الميزات بسرعة في تطبيقات .NET.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 لاستخدام Aspose.Words لـ .NET في مشروعك، اتبع الخطوات التالية:  
 
@@ -53,12 +40,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

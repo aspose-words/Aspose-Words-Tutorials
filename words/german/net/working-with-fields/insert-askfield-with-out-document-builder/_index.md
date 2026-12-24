@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASKField ohne Document Builder einfügen
 
 ## Einführung
@@ -129,14 +123,3 @@ Ja, durch die Aktualisierung des ASK-Felds wird sichergestellt, dass alle Eigens
 
 ### Kann ich den Eingabeaufforderungstext und die Standardantwort anpassen?
 Absolut! Sie können benutzerdefinierte Eingabeaufforderungstexte und Standardantworten festlegen, um das ASK-Feld an Ihre spezifischen Bedürfnisse anzupassen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

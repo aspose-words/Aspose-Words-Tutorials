@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ को जेपीईजी के रूप में सहेजें
 
 ## परिचय
@@ -100,15 +94,3 @@ Install-Package Aspose.Words
 
 ### मैं Aspose.Words पर और अधिक ट्यूटोरियल कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/words/net/) ढेर सारे ट्यूटोरियल और गाइड के लिए.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

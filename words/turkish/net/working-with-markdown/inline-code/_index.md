@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Satır içi kod
 
 ## giriiş
@@ -121,14 +115,3 @@ Mevcut metne stiller uygulamak için önce metni seçmeniz ve ardından istediğ
 
 ### Aspose.Words'ü diğer belge formatlarında kullanabilir miyim?
 Aspose.Words özellikle Word belgeleri için tasarlanmıştır. Diğer biçimler için farklı kütüphaneler kullanmanız veya belgeleri uyumlu bir biçime dönüştürmeniz gerekebilir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

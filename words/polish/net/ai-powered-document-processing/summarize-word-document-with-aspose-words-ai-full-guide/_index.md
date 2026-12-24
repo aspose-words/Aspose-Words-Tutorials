@@ -59,10 +59,6 @@ title: Podsumowanie dokumentu Word przy użyciu Aspose.Words AI – pełny przew
 url: /pl/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podsumuj dokument Word przy użyciu Aspose.Words AI – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **podsumować zawartość dokumentu Word** bez ręcznego kopiowania i wklejania wierszy? Nie jesteś sam. W tym przewodniku pokażemy Ci czysty, end‑to‑end sposób na **podsumowanie plików dokumentu Word** przy użyciu Aspose.Words AI oraz pokażemy, jak **ustawić zmienne środowiskowe klucza API**, aby silnik mógł komunikować się z OpenAI lub Google. Po zakończeniu będziesz w stanie **wyodrębnić podsumowanie z raportu** w zaledwie kilku linijkach C#.
@@ -298,8 +294,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

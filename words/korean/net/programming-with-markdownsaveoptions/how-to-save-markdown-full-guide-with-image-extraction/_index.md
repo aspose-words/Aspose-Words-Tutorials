@@ -21,10 +21,6 @@ title: 마크다운 저장 방법 – 이미지 추출 포함 전체 가이드
 url: /ko/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마크다운 저장 방법 – 완전한 C# 가이드
 
 **마크다운을 저장하면서** 삽입된 모든 그림을 그대로 유지하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 라이브러리가 이미지를 무작위 폴더에 넣어두거나, 더 나빠서는 아예 저장하지 않을 때 난관에 봉착합니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose.Words만 있으면 문서를 마크다운으로 내보내고, 모든 이미지를 추출하며, 각 파일이 정확히 어디에 저장될지 제어할 수 있습니다.
@@ -242,8 +238,3 @@ class Program
 --- 
 
 ![마크다운 저장 예시](/assets/how-to-save-markdown.png "마크다운 저장 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

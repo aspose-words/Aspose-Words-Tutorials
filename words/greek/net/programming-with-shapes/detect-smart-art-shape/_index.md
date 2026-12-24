@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εντοπισμός Έξυπνου Σχήματος Τέχνης
-
 
 ## Εισαγωγή
 
@@ -111,14 +104,3 @@ The document has X shapes with SmartArt.
 ### 5. Μπορώ να χειριστώ σχήματα SmartArt μέσω προγραμματισμού;
 
 Ναι, το Aspose.Words σάς επιτρέπει να χειρίζεστε σχήματα SmartArt μέσω προγραμματισμού. Ελέγξτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για λεπτομερείς οδηγίες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Hoe voeg je een cirkeldiagram toe aan een Word‑document met Java
 url: /nl/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een taartdiagram toevoegen aan een Word‑document – volledige Java‑gids
 
 Als je **een taartdiagram aan een Word‑document** wilt toevoegen via code, laat deze tutorial je precies zien hoe je dat doet met Aspose.Words for Java. Je ziet de volledige workflow: een DOCX laden, een taartdiagram maken, de eerste partitie laten exploderen en het diagram omzetten naar een donut door een gatgrootte in te stellen.
@@ -318,8 +314,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe een taartpartitie te exploderen in Java – Aspose.Words diagram tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Taartdiagram maken met Aspose.Words Java – volledige stap‑voor‑stap gids](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

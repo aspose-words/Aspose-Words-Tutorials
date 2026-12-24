@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drempelcontrole voor Tiff-binarisatie blootstellen
 
 ## Invoering
@@ -107,15 +101,3 @@ Aspose.Words voor .NET is een commerciële bibliotheek, maar u kunt een gratis p
 
 ### Waar kan ik meer documentatie vinden?
 Uitgebreide documentatie voor Aspose.Words voor .NET vindt u op de [Aspose-website](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

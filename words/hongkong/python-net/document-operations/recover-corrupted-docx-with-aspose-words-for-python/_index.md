@@ -35,10 +35,6 @@ title: 使用 Aspose.Words for Python 修復損毀的 docx
 url: /zh-hant/python/document-operations/recover-corrupted-docx-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Python 復原損毀的 docx
 
 如果你需要 **recover corrupted docx** 檔案，本指南會向你展示在 Python 中執行此操作的可靠方法。透過設定 Aspose.Words for Python，你可以安全地 *open corrupted word file*，啟用恢復模式，並 **automatically repair word document**，無需手動干預。
@@ -216,8 +212,6 @@ if __name__ == "__main__":
 
 **預期輸出**（當恢復成功時）：
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南示範技術密切相關的主題。每個資源都包含完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
@@ -225,8 +219,3 @@ if __name__ == "__main__":
 - [Recover Corrupted DOCX – 完整指南：使用 Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
 - [Recover Corrupted DOCX – 完整指南：啟用恢復模式與取得頁面](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Recover Corrupted DOCX 並使用 Aspose.Words 轉換為 PDF（Python）](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

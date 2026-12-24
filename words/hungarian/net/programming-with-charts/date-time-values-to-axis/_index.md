@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátum/idő értékek hozzáadása egy diagram tengelyéhez
 
 ## Bevezetés
@@ -134,14 +128,3 @@ A diagram adatait dinamikusan frissítheti a sorozat- és tengelytulajdonságok 
 ### Hol találok részletesebb dokumentációt az Aspose.Words for .NET-hez?
 
 Részletesebb dokumentációt találhat [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

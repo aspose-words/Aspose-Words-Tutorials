@@ -23,10 +23,6 @@ title: حفظ مستند Word – ضبط إعدادات الخط، التعام�
 url: /ar/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستند Word – ضبط إعدادات الخط، معالجة الخطوط المفقودة
 
 هل احتجت يوماً إلى **حفظ مستند Word** لكن الملف الأصلي يستخدم خطوطاً لا يتوفر على خادمك؟ هذه مشكلة شائعة يمكن أن تحول خط أنابيب الأتمتة السلس إلى صداع.  
@@ -207,8 +203,3 @@ public class SaveWordWithFontHandling {
 ```
 
 شغّل البرنامج، راقب وحدة التحكم لأي **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

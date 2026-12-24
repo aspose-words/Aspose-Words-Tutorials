@@ -57,10 +57,6 @@ title: 如何在 C# 中為 Word 圖表新增資料標籤 – 逐步指南
 url: /zh-hant/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中為 Word 圖表新增資料標籤 – 步驟說明指南
 
 如果您需要 **how to add data labels**（在 Word 文件中的圖表新增資料標籤），本指南會示範您必須執行的完整程式碼。您將會看到如何編輯圖表屬性、將圖表資料標籤置中、在圖表中顯示百分比，以及在任何情況下自訂圖表資料標籤。
@@ -241,8 +237,3 @@ chart.Title.Font.Size = 14;
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

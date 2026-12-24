@@ -23,10 +23,6 @@ title: Document opslaan als PDF in C# – Complete gids
 url: /nl/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als PDF in C# – Complete gids
 
 Heb je je ooit afgevraagd hoe je **save document as pdf** direct vanuit een Word‑bestand kunt opslaan zonder derde‑partij converters te gebruiken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een toegankelijke PDF nodig hebben die voldoet aan PDF/UA‑1, vooral in gereguleerde sectoren. Het goede nieuws? Met een paar regels C# en de Aspose.Words‑bibliotheek kun je **convert word to pdf**, **generate accessible pdf**, en **export docx to pdf** in één herhaalbare workflow.
@@ -228,8 +224,3 @@ We hebben alles behandeld wat je nodig hebt om **save document as pdf** in C# ui
 Klaar voor de volgende stap? Probeer watermerken toe te voegen, wachtwoordbeveiliging, of zelfs meerdere PDF‑samenvoegen — Aspose.Words maakt die uitbreidingen net zo eenvoudig. Als je tegen eigenaardigheden aanloopt, raadpleeg dan de tabel “Veelvoorkomende valkuilen” of start de PDF/UA‑validator om je PDF‑s te laten voldoen.
 
 Veel plezier met coderen, en moge je PDF's altijd zowel mooi *
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -84,23 +84,11 @@ og_description: Code étape par étape pour créer un tableau à largeur fixe av
 og_image_alt: Capture d'écran montrant un document Word avec un tableau qui a des largeurs de colonne fixes, du texte pivoté dans les cellules et des hauteurs de ligne définies, créé en utilisant Aspose.Words pour .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un tableau à texte pivoté dans un document Word en utilisant Aspose.Words pour .NET
 Ce tutoriel montre comment générer un document Word et ajouter un tableau dont les colonnes ont des largeurs fixes, les lignes des hauteurs exactes, et le texte des cellules est pivoté verticalement. Vous apprendrez à définir l'alignement vertical, appliquer l'orientation du texte, remplir chaque cellule avec du contenu, puis enregistrer le document — le tout avec Aspose.Words pour .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -138,12 +126,3 @@ A: Oui — définissez `builder.RowFormat.Height` et `builder.RowFormat.Height
 
 **Q: Comment rétablir l'orientation du texte par défaut après avoir utilisé `TextOrientation.Upward` ou `Downward` ?**  
 A: Réinitialisez l'orientation en assignant `builder.CellFormat.Orientation = TextOrientation.Horizontal;` avant d'écrire dans la cellule suivante.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra tabbstopp i innehållsförteckningen i Word-dokument
 
 ## Introduktion
@@ -129,14 +123,3 @@ Ja, du kan ange olika justeringar och riktlinjer när du lägger till en ny tabb
 
 ### Behöver jag en licens för att använda Aspose.Words för .NET?
 Ja, du behöver en giltig licens för att använda Aspose.Words för .NET efter provperioden. Du kan få en [tillfällig licens](https://purchase.aspose.com/tempellerary-license/) or [köp en](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

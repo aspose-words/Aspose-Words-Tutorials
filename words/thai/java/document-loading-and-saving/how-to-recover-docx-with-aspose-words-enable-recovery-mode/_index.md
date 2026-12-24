@@ -22,10 +22,6 @@ title: วิธีกู้คืนไฟล์ docx ด้วย Aspose.Words
 url: /th/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกู้คืนไฟล์ DOCX ด้วย Aspose.Words – เปิดใช้งานโหมดการกู้คืน
 
 เคยสงสัย **วิธีกู้คืน docx** เมื่อไฟล์ไม่เปิดได้หรือไม่? บางครั้งคุณอาจได้รับรายงานจากลูกค้าที่ทำให้โปรแกรมดูไฟล์พัง, หรืออาจเกิดข้อขัดข้องของเครือข่ายทำให้เอกสาร Word ถูกบันทึกครึ่งหนึ่ง ในช่วงเวลานั้น สิ่งสุดท้ายที่คุณต้องการคือการเริ่มต้นสร้างหน้าใหม่ด้วยตนเอง—มีวิธีที่ดีกว่า
@@ -204,8 +200,3 @@ public class RecoveryModeDemo {
 ตอนนี้คุณรู้ **วิธีเปิดใช้งานโหมดการกู้คืน** แล้ว สามารถนำตรรกะนี้ไปผสานในไพป์ไลน์การประมวลผลเอกสารใด ๆ—ไม่ว่าจะเป็นสแกนเนอร์อีเมลแนบอัตโนมัติ, เครื่องมือย้ายข้อมูลเป็นชุด, หรือบริการอัปโหลดที่ผู้ใช้เห็น หากต้องการต่อยอดอาจสำรวจรายละเอียด `RecoveryWarning` หรือขยายตัวอย่างให้รองรับ PDF และรูปแบบ Office อื่น ๆ
 
 มีคำถามเพิ่มเติม? แสดงความคิดเห็น, ทดลองโค้ด, และขอให้กู้คืนสำเร็จ! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

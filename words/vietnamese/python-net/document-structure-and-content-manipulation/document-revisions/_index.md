@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Theo dõi và xem xét các bản sửa đổi tài liệu
-
 
 Việc sửa đổi và theo dõi tài liệu là những khía cạnh quan trọng của môi trường làm việc cộng tác. Aspose.Words for Python cung cấp các công cụ mạnh mẽ để tạo điều kiện theo dõi và xem xét hiệu quả các bản sửa đổi tài liệu. Trong hướng dẫn toàn diện này, chúng ta sẽ khám phá cách thực hiện điều này bằng Aspose.Words for Python từng bước một. Đến cuối hướng dẫn này, bạn sẽ hiểu rõ cách tích hợp các chức năng theo dõi bản sửa đổi vào các ứng dụng Python của mình.
 
@@ -131,14 +124,3 @@ Có, lịch sử sửa đổi sẽ được lưu lại khi bạn chuyển đổi
 ### Làm thế nào tôi có thể chấp nhận hoặc từ chối bản sửa đổi theo chương trình?
 
 Bạn có thể lặp lại bộ sưu tập bản sửa đổi và chấp nhận hoặc từ chối từng bản sửa đổi theo chương trình bằng cách sử dụng các hàm API của Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

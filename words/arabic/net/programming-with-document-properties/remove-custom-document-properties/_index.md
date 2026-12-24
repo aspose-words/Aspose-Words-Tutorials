@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة خصائص المستند المخصصة
 
 ## مقدمة
@@ -116,14 +110,3 @@ Aspose.Words for .NET هي مكتبة فعّالة للعمل مع مستندا�
 
 ### 5. كيف يمكنني شراء ترخيص لـ Aspose.Words لـ .NET؟
 أنت تستطيع [شراء ترخيص](https://purchase.aspose.com/buy) مباشرة من موقع Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

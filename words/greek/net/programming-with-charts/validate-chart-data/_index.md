@@ -87,23 +87,11 @@ og_description: Οδηγός βήμα‑βήμα για την προσθήκη 
 og_image_alt: Οδηγός που δείχνει πώς να επικυρώνετε σειρές γραφήματος και σημεία δεδομένων σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση σειρών γραφήματος και σημείων δεδομένων σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για .NET
 Σε αυτό το σεμινάριο θα μάθετε πώς να δημιουργήσετε ένα έγγραφο Word που περιέχει ένα ραβδόγραμμα, να προσθέσετε προγραμματιστικά τις επιθυμητές σειρές δεδομένων, και να επαληθεύσετε ότι το γράφημα διατηρεί τον αναμενόμενο αριθμό σειρών και σημείων δεδομένων πριν από την αποθήκευση. Αυτό εξασφαλίζει ότι τα δημιουργημένα γραφήματά σας είναι πλήρη και ακριβή.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -146,12 +134,3 @@ A: Αντικαταστήστε τη σταθερά `requiredPointsPerSeries` μ
 
 **Q: Αν φορτώσω ένα έγγραφο που περιέχει ήδη ένα γράφημα με προ‑συμπληρωμένες σειρές, χρειάζεται ακόμη να τις διαγράψω;**  
 A: Μόνο εάν οι υπάρχουσες σειρές θα προκαλέσουν το `chartObj.Series.Count` να υπερβεί το αναμενόμενο `requiredSeriesCount`; διαφορετικά μπορείτε να τις διατηρήσετε και να προσαρμόσετε το `requiredSeriesCount` ώστε να ταιριάζει με τον πραγματικό αριθμό σειρών που σκοπεύετε να επικυρώσετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Jak vložit ActiveX tlačítko do dokumentu Word (C#)
 url: /cs/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit ActiveX tlačítko do dokumentu Word (C#)
 
 Pokud potřebujete vědět **jak vložit ActiveX** ovládací prvky do souboru Word, tento průvodce vám ukáže přesné kroky s Aspose.Words pro .NET. **Přidáte tlačítko příkazu**, **nastavíte popisek tlačítka** a **vytvoříte interaktivní tlačítko**, které funguje při otevření dokumentu.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak přidat ActiveX tlačítko do dokumentu Word s Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Vytvořte dokument Word s ActiveX tlačítkem – průvodce pro C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

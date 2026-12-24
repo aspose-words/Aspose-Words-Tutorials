@@ -45,10 +45,6 @@ title: إنشاء مستند Word باستخدام Python – دليل إضاف�
 url: /ar/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word باستخدام Python – دليل إضافة ظل إلى الشكل
 
 هل تساءلت يومًا كيف يمكنك **create Word document python** كتابة كود لا يضيف شكلًا فحسب، بل يمنحه ظلًا أنيقًا أيضًا؟ لست وحدك. في العديد من التقارير والفواتير والنشرات التسويقية، يمكن للظل الخفيف أن يجعل المستطيل يبدو وكأنه يخرج من الصفحة، مضيفًا عمقًا دون الحاجة إلى رسومات إضافية.
@@ -209,8 +205,3 @@ shadow.angle = 120
 
 - [إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jaga Meja Tetap Bersama
 
 ## Perkenalan
@@ -139,14 +133,3 @@ Ya! Aspose.Words untuk .NET mendukung banyak format seperti DOC, DOCX, PDF, dan 
 ### Apakah Aspose.Words untuk .NET pustaka gratis?
 
 Aspose.Words untuk .NET menawarkan uji coba gratis, tetapi untuk akses penuh ke semua fitur, Anda perlu membeli lisensi. Anda dapat menjelajahi opsi lisensi di [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,20 +22,6 @@ title: 'Regelafbrekingen behouden: DOCX naar Markdown converteren'
 url: /nl/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regels behouden: DOCX naar Markdown converteren
 
 Heb je ooit **regelafbrekingen moeten behouden** bij het converteren van een DOCX‑bestand naar Markdown? Het is een veelvoorkomend probleem — je mooie Word‑document eindigt als een aaneengesloten tekstblok en die opzettelijke lege regels verdwijnen. Het goede nieuws? Je kunt elke regelafbreking, zelfs lege alinea’s, behouden met een paar eenvoudige instellingen.
@@ -231,8 +217,3 @@ Als je dit vóór de opslaan‑stap uitvoert, krijg je vertrouwen dat de convers
 ## Veelvoorkomende valkuilen & Pro‑tips
 
 - **Valkuil:**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

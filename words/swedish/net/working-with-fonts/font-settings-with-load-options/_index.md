@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teckensnittsinställningar med laddningsalternativ
 
 ## Introduktion
@@ -101,14 +95,3 @@ Ja, Aspose.Words för .NET stöder ett brett utbud av Word-dokumentformat, inklu
 
 ### Kan jag tillämpa dessa teckensnittsinställningar på flera dokument samtidigt?
 Absolut! Du kan loopa igenom flera dokument och använda samma teckensnittsinställningar för vart och ett.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

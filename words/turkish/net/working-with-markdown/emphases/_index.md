@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vurgular
 
 ## giriiş
@@ -132,14 +126,3 @@ Kesinlikle! Ziyaret edebilirsiniz [Aspose.Words destek forumu](https://forum.asp
 
 ### Aspose.Words for .NET için geçici lisansı nasıl alabilirim?
 Bir tane edinebilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) Kütüphanenin tüm imkânlarını değerlendirmek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

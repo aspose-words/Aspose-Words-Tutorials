@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός γραμματοσειρών Φακέλων Πολλαπλών Φακέλων
 
 ## Εισαγωγή
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersMultipleFolders.pdf");
 
 ### Πώς μπορώ να ελέγξω ποιες γραμματοσειρές χρησιμοποιούνται στο έγγραφό μου;
 Μπορείτε να χρησιμοποιήσετε το `FontSettings.GetFontsSources` μέθοδος για την ανάκτηση και τον έλεγχο των πηγών γραμματοσειρών που έχουν οριστεί αυτήν τη στιγμή για το έγγραφό σας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

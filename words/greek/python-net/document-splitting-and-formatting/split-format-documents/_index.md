@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποτελεσματικές στρατηγικές διαχωρισμού και μορφοποίησης εγγράφων
 
 Στον σημερινό ταχύτατα εξελισσόμενο ψηφιακό κόσμο, η αποτελεσματική διαχείριση και μορφοποίηση εγγράφων είναι ζωτικής σημασίας τόσο για τις επιχειρήσεις όσο και για τα άτομα. Το Aspose.Words για Python παρέχει ένα ισχυρό και ευέλικτο API που σας επιτρέπει να χειρίζεστε και να μορφοποιείτε έγγραφα με ευκολία. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε βήμα προς βήμα στον τρόπο αποτελεσματικής διαχωρισμού και μορφοποίησης εγγράφων χρησιμοποιώντας το Aspose.Words για Python. Θα σας παρέχουμε επίσης παραδείγματα πηγαίου κώδικα για κάθε βήμα, διασφαλίζοντας ότι έχετε μια πρακτική κατανόηση της διαδικασίας.
@@ -107,14 +101,3 @@ for paragraph in section.paragraphs:
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

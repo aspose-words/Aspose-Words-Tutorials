@@ -24,10 +24,6 @@ title: hogyan mentse a docx-et txt-ként – docx konvertálása, LaTeX kinyeré
 url: /hu/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan mentse a docx-et txt‑be – egy teljes C# áttekintés
 
 Gondolkodtál már azon, **hogyan mentse a docx** fájlokat egyszerű szövegként, miközben a beágyazott egyenleteket LaTeX formában tartja? Nem vagy egyedül. Sok fejlesztő akad el, amikor gyors, programozható módra van szüksége, hogy egy Word dokumentumot `.txt` fájlba **és** a matematikai jelölést is megőrizve konvertáljon további feldolgozáshoz.  
@@ -133,8 +129,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 Helyezd ezt
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

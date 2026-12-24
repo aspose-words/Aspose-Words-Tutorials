@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten samenvoegen
-
 
 Het samenvoegen van documenten is een cruciaal aspect van tekstverwerking en documentverwerking, waarmee gebruikers meerdere documenten kunnen combineren tot één uniform bestand. Aspose.Words voor Java is een krachtige en veelzijdige bibliotheek die naadloos samenvoegen van documenten in Java-applicaties mogelijk maakt. In dit artikel verdiepen we ons in de basisprincipes van het samenvoegen van documenten en onderzoeken we hoe Aspose.Words dit proces vereenvoudigt voor Java-ontwikkelaars.
 
@@ -42,13 +35,3 @@ Leer hoe u documenten kunt samenvoegen en toevoegen met Aspose.Words voor Java. 
 Leer hoe u documenten kunt vergelijken op verschillen met Aspose.Words in Java. Onze stapsgewijze handleiding zorgt voor nauwkeurig documentbeheer.
 ### [Documenten samenvoegen met DocumentBuilder](./merging-documents-documentbuilder/)
 Leer hoe u Word-documenten kunt bewerken met Aspose.Words voor Java. Maak, bewerk, voeg samen en converteer documenten programmatisch in Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

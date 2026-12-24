@@ -35,10 +35,6 @@ title: Cara Menyisipkan Tombol ActiveX di Word – Atur Keterangan Tombol
 url: /id/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyisipkan Tombol ActiveX di Word – Mengatur Caption Tombol
 
 Pernah bertanya-tanya **bagaimana cara menyisipkan ActiveX** ke dalam file Word tanpa membuka UI? Anda bukan satu-satunya. Dalam banyak aplikasi perusahaan Anda memerlukan tombol yang dapat diklik yang menjalankan macro, dan melakukannya secara programatik menghemat jam kerja. Panduan ini menunjukkan secara tepat **bagaimana cara menyisipkan ActiveX** CommandButton menggunakan Aspose.Words for Java, dan—ya—bagaimana **mengatur caption tombol** sehingga pengguna tahu apa yang harus diklik.
@@ -207,8 +203,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Menyisipkan Bentuk dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Menyisipkan Gambar Inline dalam Dokumen Word menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Menyisipkan Gambar ke Header Dokumen Word | Aspose.Words untuk .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

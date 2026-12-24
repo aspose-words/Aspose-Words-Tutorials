@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontvang werkelijke vormgrenspunten
 
 ## Invoering
@@ -99,14 +93,3 @@ Set `shape.AspectRatioLocked = true;` om de oorspronkelijke verhoudingen te beho
 
 ### Is het mogelijk om grenzen te krijgen in andere eenheden dan punten?
 Ja, u kunt punten omrekenen naar andere eenheden, zoals inches of centimeters, met behulp van de juiste conversiefactoren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

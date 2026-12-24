@@ -65,23 +65,11 @@ og_description: Aspose.Words for .NET kullanarak bir Word sütun grafiğinde eks
 og_image_alt: Aspose.Words for .NET kullanarak çizim alanı kenarlığı gizli, ancak eksen çizgileri görünür kalan bir sütun grafiği içeren bir Word belgesini gösteren rehber.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET ile bir Sütun Grafiğinde Çizim Alanı Kenarlığını Gizleme
 Bu öğreticide, bir Word belgesi oluşturmayı, bir sütun grafiği eklemeyi, örnek verilerle doldurmayı ve ardından grafiğin çizim alanı kenarlığını eksen çizgileri görünür kalacak şekilde gizlemeyi öğreneceksiniz. Adım adım kod her işlemi gösterir ve belgeyi kaydederek sonuçları hemen görmenizi sağlar.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: Evet, `Stroke` özelliği `ChartType`'tan bağımsızdır; bu yüzden `Weight
 
 **Q: `columnChart.Series.Clear()` çağrısından sonra belgeyi kaydetmeden önce grafiği yenilemem gerekir mi?**  
 A: Ek bir yenileme gerekmez; serileri temizlemek ve yeni bir seri eklemek grafiği dahili olarak günceller ve `wordDoc.Save(...)` mevcut durumu .docx dosyasına yazar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

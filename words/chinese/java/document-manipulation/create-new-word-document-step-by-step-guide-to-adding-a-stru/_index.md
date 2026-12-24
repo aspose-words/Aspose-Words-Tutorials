@@ -42,10 +42,6 @@ title: 创建新 Word 文档 – 添加结构化标签的分步指南
 url: /zh/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建新 Word 文档 – 添加结构化文档标签
 
 是否曾想过如何 **create new word document** 并且已经包含一个可直接使用的用户输入占位符？你并不是唯一有此需求的人。在许多业务应用中，你需要一个带有控件的 Word 文件——想象一下一个表单字段，在用户输入之前显示“Enter text here”。  
@@ -211,8 +207,3 @@ Successfully created new word document with a control at: C:\YourProject\output.
 - [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [使用 Aspose.Words 创建带表格的 Word 文档](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

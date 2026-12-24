@@ -50,10 +50,6 @@ title: C#에서 메일 머지 템플릿 만들기 및 DOCX를 PDF로 변환
 url: /ko/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 메일 병합 템플릿 만들기 및 DOCX를 PDF로 변환하기
 
 워드 매크로를 만지작거리며 몇 시간을 보내지 않고 **메일 병합 템플릿 만들기**가 궁금하셨나요? 당신만 그런 것이 아닙니다. 이 튜토리얼에서는 재사용 가능한 메일‑병합 템플릿을 구축하고, DOCX 파일을 PDF로 변환하며, 전체 폴더의 문서를 한 번에 처리하는 방법을 LowCode 라이브러리를 사용해 C#으로 단계별로 안내합니다.
@@ -223,13 +219,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 전체를 합쳐, 템플릿 생성부터 일괄 PDF 생성까지 전체 워크플로를 보여주는 최소한의 `Program.cs` 예시입니다:
 
-
-
 ## 관련 튜토리얼
 
 - [접근성 PDF 만들기 – PDF/UA 준수를 위한 단계별 가이드](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Cara menandatangani docx di Java – panduan langkah demi langkah
 url: /id/java/document-security/how-to-sign-docx-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menandatangani docx di Java – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **menandatangani docx** dari aplikasi Java, panduan ini akan memandu Anda melalui proses lengkap. Anda akan belajar cara menandatangani dokumen Word secara programatis menggunakan sertifikat PFX dan level tanda tangan XAdES EPES.
@@ -214,8 +210,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Manajemen Tanda Tangan Digital Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Cara Membuat Rentang yang Dapat Diedit dalam Dokumen Hanya-Baca Menggunakan Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

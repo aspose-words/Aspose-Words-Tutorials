@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Tanda Tangan Digital dan Keaslian
 
 ## Pengantar Tanda Tangan Digital
@@ -105,14 +99,3 @@ Aspose.Words mendukung sertifikat X.509, termasuk file PFX, yang umum digunakan 
 ### Apakah tanda tangan digital sah secara hukum?
 
 Ya, tanda tangan digital sah secara hukum di banyak negara dan sering dianggap setara dengan tanda tangan tulisan tangan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

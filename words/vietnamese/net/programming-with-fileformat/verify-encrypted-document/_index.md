@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác minh tài liệu Word được mã hóa
 
 ## Xác minh tài liệu Word được mã hóa bằng Aspose.Words cho .NET
@@ -82,14 +76,3 @@ Có, bạn có thể tải xuống bản dùng thử miễn phí từ [đây](ht
 
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện trên [Trang tài liệu Aspose.Words cho .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

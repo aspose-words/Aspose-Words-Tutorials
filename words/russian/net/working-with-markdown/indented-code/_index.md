@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отступ кода
 
 ## Введение
@@ -104,14 +98,3 @@ builder.Writeln("This is an indented code block.");
 
 ### Как открыть сохраненный документ после его создания?  
 Вы можете открыть документ с помощью любого текстового процессора, например Microsoft Word или совместимого программного обеспечения, чтобы просмотреть оформленное содержимое.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

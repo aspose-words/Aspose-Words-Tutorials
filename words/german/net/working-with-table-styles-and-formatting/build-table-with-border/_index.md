@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändern Sie Tabellenränder in Word mit Aspose.Words
  
 Aspose.Words für .NET ist eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Bearbeiten von Word-Dokumenten. In diesem Beispiel erfahren Sie, wie Sie ein vorhandenes Word-Dokument abrufen, die Ränder der ersten Tabelle ändern und mit Aspose.Words benutzerdefinierte Formatierungen anwenden. Diese Anleitung führt Sie durch das Löschen vorhandener Ränder, das Anwenden grüner Ränder um und innerhalb der Tabelle und das Speichern des aktualisierten Dokuments. Mit dieser Funktionalität können Sie die Darstellung von Tabellen in Word-Dokumenten effizient verbessern.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 Um mit Aspose.Words für .NET zu beginnen, führen Sie die folgenden Schritte aus:  
 
@@ -42,12 +30,3 @@ Um mit Aspose.Words für .NET zu beginnen, führen Sie die folgenden Schritte au
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

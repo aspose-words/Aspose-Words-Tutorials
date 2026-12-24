@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أمن المستندات
-
 
 يُعدّ ضمان أمان المستندات أمرًا بالغ الأهمية في معالجة النصوص والمستندات. يُقدّم Aspose.Words for Java دروسًا تعليمية شاملة حول أمان المستندات، تُغطّي مختلف جوانب حماية المستندات. سيتعلّم المطورون كيفية تطبيق تدابير أمنية فعّالة لحماية المعلومات الحساسة ومنع الوصول غير المصرّح به.
 
@@ -58,13 +51,3 @@
 تعلم كيفية إنشاء واستخدام ملفات توقيع PFX الرقمية في جافا باستخدام Aspose.Words لتأمين المستندات بسهولة.
 ### [كيفية توقيع ملف docx في Java – دليل خطوة بخطوة](./how-to-sign-docx-in-java-step-by-step-guide/)
 تعلم كيفية توقيع مستندات docx في Java باستخدام Aspose.Words خطوة بخطوة مع مثال عملي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neue Signaturzeile erstellen und Anbieter-ID festlegen
 
 ## Einführung
@@ -151,14 +145,3 @@ Ja, Aspose.Words für .NET unterstützt .NET Core und ist daher vielseitig für 
 
 ### Wie sicher sind die digitalen Signaturen?
 Mit Aspose.Words erstellte digitale Signaturen sind hochsicher, vorausgesetzt, Sie verwenden ein gültiges und vertrauenswürdiges Zertifikat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

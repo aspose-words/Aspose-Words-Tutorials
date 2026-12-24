@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code de champ
 
 ## Introduction
@@ -124,14 +118,3 @@ Aspose.Words prend en charge différents types de champs, tels que les signets, 
 ### Où puis-je obtenir plus d'informations sur Aspose.Words ?
 
 Pour une documentation détaillée, des tutoriels et une assistance, visitez le [Documentation Aspose.Words](https://reference.aspose.com/words/net/), [Page de téléchargement](https://releases.aspose.com/words/net/), ou [Forum d'assistance](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

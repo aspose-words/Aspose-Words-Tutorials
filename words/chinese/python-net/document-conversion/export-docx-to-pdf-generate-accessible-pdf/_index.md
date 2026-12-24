@@ -32,10 +32,6 @@ title: 将 docx 导出为 PDF – 生成可访问的 PDF
 url: /zh/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出 docx 为 pdf – 生成可访问的 PDF
 
 如果您需要 **导出 docx 为 pdf** 并保持文档完全可访问，本指南提供完整解决方案。您将学习如何生成符合 PDF/A‑1a 和 PDF/UA 标准的可访问 PDF，确保 Word 转 PDF 对屏幕阅读器用户的可访问性。
@@ -149,8 +145,3 @@ print(f"Accessible PDF saved to {output_path}")
 
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Create Accessible PDF in C# – PDF Accessibility Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

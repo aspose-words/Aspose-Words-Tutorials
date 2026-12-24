@@ -55,10 +55,6 @@ title: Aspose.WordsでDOCXをPDFに保存する – 完全ステップバイス�
 url: /ja/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.WordsでDOCXをPDFに保存 – 完全ステップバイステップガイド
 
 DOCXをPDFに**保存**する際に、あの厄介なフローティングシェイプが失われないか気になったことはありませんか？ あなただけではありません。多くの企業プロジェクトでは、最終的なPDFが元のWordファイルと全く同じ外観（シェイプも含む）である必要があり、Googleで手早く検索しても中途半端な回答が出てくることが多いです。
@@ -253,8 +249,3 @@ public void ConvertDocxToPdf_ShouldCreateValidPdf()
 
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

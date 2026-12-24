@@ -23,10 +23,6 @@ title: วิธีแปลงสมการใน Word เป็น LaTeX –
 url: /th/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงสมการใน Word เป็น LaTeX – บันทึกเป็น TXT
 
 การแปลงสมการจากเอกสาร Word ไปเป็นมาร์กอัป LaTeX เป็นความต้องการที่พบบ่อยสำหรับนักพัฒนาที่ทำงานกับเอกสารวิชาการ, เนื้อหา e‑learning หรือกระบวนการใด ๆ ที่เชื่อมต่อ Microsoft Office กับ LaTeX เคยเจอปัญหาในการคัดลอกบล็อก Office Math ที่ซับซ้อนแล้วได้สัญลักษณ์ที่บิดเบือนหรือไม่? คุณไม่ได้เป็นคนเดียว  
@@ -200,8 +196,3 @@ class EquationConverter
 ต่อจากนี้คุณอาจอยากสำรวจ **วิธีส่งออกสมการ** ไปยังรูปแบบอื่น (HTML, Markdown) หรืออัตโนมัติ **บันทึก docx เป็น txt** สำหรับคอร์ปัสขนาดใหญ่ของเอกสารวิชาการ รูปแบบเดียวกัน—โหลด, กำหนดค่า, บันทึก—ใช้ได้กับทุกกรณี, ดังนั้นลองทดลองได้เลย
 
 มีสถานการณ์อื่นที่คุณสนใจ? แสดงความคิดเห็นหรือทักมาที่ GitHub ได้เลย. Happy converting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

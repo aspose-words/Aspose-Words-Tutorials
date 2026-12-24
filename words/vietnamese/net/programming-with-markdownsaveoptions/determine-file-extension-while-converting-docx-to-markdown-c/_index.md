@@ -24,10 +24,6 @@ title: Xác định phần mở rộng tệp khi chuyển DOCX sang Markdown –
 url: /vi/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định phần mở rộng tệp khi chuyển DOCX sang Markdown – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **determine file extension** cho mọi tài nguyên xuất hiện từ một DOCX khi bạn chuyển nó sang Markdown chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, chúng ta cần **convert docx to markdown**, trích xuất mọi hình ảnh và giữ các biểu đồ dưới dạng tệp SVG sắc nét—tất cả mà không gặp phải tệp “resource_3.bin” bí ẩn.  
@@ -248,8 +244,3 @@ Hãy thoải mái thử nghiệm—đổi `.png` thành `.jpg` nếu kích thư�
 Có câu hỏi về các trường hợp đặc biệt hoặc muốn chia sẻ các điều chỉnh của bạn? Để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!  
 
 ![determine file extension diagram](determine_file_extension.png){: .align-center alt="determine file extension example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

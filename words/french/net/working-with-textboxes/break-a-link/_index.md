@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rompre le lien vers l'avant dans un document Word
-
 
 ## Introduction
 
@@ -137,14 +130,3 @@ La rupture des liens peut potentiellement affecter la mise en page, en particuli
 ### Où puis-je trouver plus de ressources sur l'utilisation d'Aspose.Words ?
 
 Pour plus d'informations et de ressources, vous pouvez visiter le [Documentation d'Aspose.Words](https://reference.aspose.com/words/net/) et [forum d'assistance](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

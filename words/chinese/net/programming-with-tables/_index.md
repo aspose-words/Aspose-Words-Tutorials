@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用表格进行文字处理
 
 Aspose.Words for .NET 表格文字处理教程将指导您了解在 Word 文档中操作表格的各种功能和技巧。您将学习如何创建、修改和格式化表格，以及如何动态添加单元格、行和列。这些教程将为您提供详细的分步说明、清晰的代码示例和解释，帮助您掌握 Aspose.Words for .NET 中的表格操作。
@@ -48,13 +42,3 @@ Aspose.Words for .NET 表格文字处理教程将指导您了解在 Word 文档�
 | [浮动表格位置](./floating-table-position/) 通过我们详细的分步指南了解如何使用 Aspose.Words for .NET 控制 Word 文档中表格的浮动位置。|
 | [设置相对水平或垂直位置](./set-relative-horizontal-or-vertical-position/) 通过本分步指南了解如何使用 Aspose.Words for .NET 设置 Word 文档中表格的相对水平和垂直位置。|
 | [使用 C# 隐藏表格行 – 删除表格行的简易指南](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) 本教程演示如何使用 Aspose.Words for .NET 在 Word 文档中隐藏或删除表格行，实现动态表格管理。|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

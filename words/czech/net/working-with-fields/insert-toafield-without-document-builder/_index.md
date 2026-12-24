@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit pole TOA bez nástroje pro tvorbu dokumentů
 
 ## Zavedení
@@ -132,14 +126,3 @@ Ano, pole TA můžete přidat na konkrétní místa vložením do požadovaných
 
 ### Jak mohu zpracovat více polí TOA v jednom dokumentu?
 Více polí TOA můžete spravovat přiřazením různých `EntryCategory` hodnoty a zajištění toho, aby každé pole TOA filtrovalo položky na základě své kategorie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

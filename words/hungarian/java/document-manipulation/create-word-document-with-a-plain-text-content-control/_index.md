@@ -66,10 +66,6 @@ title: Word-dokumentum létrehozása egyszerű szöveges tartalomvezérlővel
 url: /hu/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása egyszerű szöveges tartalomvezérlővel
 
 Ha **Word dokumentumot** kell létrehoznod, amely felhasználó által szerkeszthető területet tartalmaz, az egyszerű szöveges tartalomvezérlő a legmegbízhatóbb megközelítés. Ez a bemutató pontosan megmutatja, hogyan szúrj be egy Structured Document Tag (SDT)-t, állíts be egy helyőrzőt, és mentsd el az eredményt **docx helyőrzővel**. Egy teljes, futtatható Java példát láthatsz, amely az Aspose.Words for Java 23.8 verzióval működik.
@@ -229,8 +225,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre űrlapmezőket és adjunk hozzá tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word dokumentum létrehozása Java‑ban – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Hogyan hozzunk létre PDF dokumentumokat az Aspose.Words for Java segítségével | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

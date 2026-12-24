@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec signets
-
 
 Les tutoriels Aspose.Words pour .NET vous présentent différentes fonctionnalités et techniques de programmation pour le traitement de texte avec signets dans vos documents Word. Vous apprendrez à créer, renommer, supprimer et naviguer entre les signets. Vous apprendrez également à extraire et remplacer le contenu des signets, ainsi qu'à ajouter des signets dynamiques et à les utiliser pour générer des rapports personnalisés.
 
@@ -34,14 +27,3 @@ En suivant ces tutoriels, vous pourrez manipuler efficacement les signets dans v
 | [Afficher/Masquer le contenu marqué d'un signet dans un document Word](./show-hide-bookmarked-content/) | Apprenez à afficher et à masquer le contenu marqué d'un signet dans les documents Word à l'aide d'Aspose.Words pour .NET avec ce guide détaillé étape par étape. |
 | [Démêler dans un document Word](./untangle/) | Maîtrisez la gestion des signets dans vos documents Word avec Aspose.Words pour .NET grâce à notre guide détaillé étape par étape. Idéal pour les développeurs .NET. |
 | [Supprimer une ligne par signet dans un document Word](./delete-row-by-bookmark/) | Apprenez à supprimer une ligne par signet dans un document Word avec Aspose.Words pour .NET. Suivez notre guide étape par étape pour une gestion efficace de vos documents. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

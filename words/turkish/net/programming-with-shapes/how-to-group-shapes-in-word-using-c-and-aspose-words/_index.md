@@ -36,10 +36,6 @@ title: C# ve Aspose.Words kullanarak Word'de şekilleri nasıl gruplandırılır
 url: /tr/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ve Aspose.Words ile Word’de Şekilleri Nasıl Gruplandırılır
 
 Programlı olarak **Word’de şekilleri gruplandırmanız** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Bir dikdörtgen eklemeyi, bir elips eklemeyi ve ardından bunları Aspose.Words .NET kütüphanesini kullanarak tek bir grup şekil haline getirmeyi göreceksiniz.
@@ -203,16 +199,9 @@ Buradan itibaren ek şekil türlerini keşfedebilir, stil uygulayabilir veya gru
 
 İyi kodlamalar!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

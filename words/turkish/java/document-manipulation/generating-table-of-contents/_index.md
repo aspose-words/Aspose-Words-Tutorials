@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de İçindekiler Tablosu Oluşturma
-
 
 ## Java için Aspose.Words'de İçindekiler Tablosu Oluşturmaya Giriş
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 Artık belgenizde sayfa numarası hizalaması için ayarlanmış sekme duraklarına sahip özelleştirilmiş bir İçindekiler Tablonuz var.
 
-
 ## Çözüm
 
 Bu eğitimde, Word belgeleriyle çalışmak için güçlü bir kütüphane olan Java için Aspose.Words kullanarak İçindekiler Tablosu (TOC) oluşturmayı inceledik. Uzun belgeleri düzenlemek ve gezinmek için iyi yapılandırılmış bir TOC olmazsa olmazdır ve Aspose.Words, TOC'leri zahmetsizce oluşturmak ve özelleştirmek için araçlar sağlar.
@@ -108,14 +100,3 @@ Bu eğitimde, Word belgeleriyle çalışmak için güçlü bir kütüphane olan 
 ### Belirli İçindekiler girişleri için sekme durağı konumlarını değiştirebilir miyim?
 
 Evet, yukarıdaki kod örneğinde gösterildiği gibi, paragraflar arasında gezinerek ve sekme duraklarını buna göre düzenleyerek belirli İçindekiler girişleri için sekme durağı konumlarını değiştirebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

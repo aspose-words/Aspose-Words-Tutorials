@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование верхних и нижних колонтитулов в Aspose.Words для Java
-
 
 В этом подробном руководстве мы проведем вас через процесс работы с верхними и нижними колонтитулами в Aspose.Words для Java. Верхние и нижние колонтитулы являются важными элементами форматирования документов, и Aspose.Words предоставляет мощные инструменты для их создания и настройки в соответствии с вашими потребностями.
 
@@ -235,14 +228,3 @@ Aspose.Words позволяет работать с несколькими ра�
 
 ### 5. Как начать работу с Aspose.Words для Java?
 Для начала посетите [Документация Java Aspose.Words](https://reference.aspose.com/words/java/) для получения исчерпывающих рекомендаций по использованию API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

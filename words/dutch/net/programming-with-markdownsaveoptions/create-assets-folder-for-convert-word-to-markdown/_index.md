@@ -33,10 +33,6 @@ title: Assets‑map aanmaken voor Word‑naar‑Markdown conversie
 url: /nl/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assets‑map maken voor Convert Word naar Markdown
 
 Heb je ooit moeten **assets‑map maken** wanneer je **Word naar Markdown converteert**? Als je afbeeldingen uit een DOCX haalt, is het correct instellen van die map de eerste stap naar een soepele conversie.  
@@ -229,13 +225,7 @@ Klaar voor de volgende stap? Probeer de callback aan te passen zodat afbeeldinge
 
 Als je ergens tegenaan loopt of ideeën hebt voor verbetering, laat dan een reactie achter hieronder.
 
-
 ## Gerelateerde tutorials
 
 - [Word-afbeeldingen opslaan – Convert Word naar Markdown met Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Word naar Markdown in C# – Volledige gids met afbeeldingsextractie](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

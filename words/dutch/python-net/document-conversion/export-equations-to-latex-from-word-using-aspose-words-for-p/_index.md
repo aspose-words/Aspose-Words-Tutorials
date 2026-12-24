@@ -38,10 +38,6 @@ title: Exporteer vergelijkingen naar LaTeX vanuit Word met Aspose.Words voor Pyt
 url: /nl/python/document-conversion/export-equations-to-latex-from-word-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vergelijkingen exporteren naar LaTeX vanuit Word met Aspose.Words voor Python
 
 Als je **vergelijkingen wilt exporteren naar LaTeX** vanuit een Microsoft Word‑bestand, laat deze gids je precies zien hoe je dat doet met Aspose.Words voor Python. Of je nu een onderzoeksartikel voorbereidt, een static‑site generator bouwt, of documentatie‑pijplijnen automatiseert, je kunt *convert Word equations LaTeX* met slechts een paar regels code.
@@ -192,8 +188,3 @@ Voel je vrij om met de opties te experimenteren—Aspose.Words biedt veel instel
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

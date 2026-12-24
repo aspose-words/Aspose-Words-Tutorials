@@ -70,23 +70,11 @@ og_description: Apprenez à définir un titre de graphique personnalisé et à c
 og_image_alt: Guide présentant le code qui met à jour le titre d'un graphique et bascule la légende dans un document Word en utilisant Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour le titre du graphique et basculer la visibilité de la légende dans Word avec Aspose.Words
 Ce tutoriel montre comment modifier programmétiquement un graphique dans un document Word avec Aspose.Words for .NET. Vous apprendrez à insérer un graphique en colonnes, à remplacer son titre par le texte fourni par l'utilisateur et à contrôler la visibilité et le chevauchement de la légende selon les préférences de l'utilisateur. Ces étapes vous permettent d'adapter dynamiquement la présentation du graphique sans modification manuelle.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: Oui — `InsertChart` renvoie un `Shape` qui devrait contenir un graphique,
 
 **Q: Puis‑je placer la légende ailleurs que du côté droit ?**  
 A: Absolument ; assignez n'importe quelle valeur de l'énumération `LegendPosition` (par ex. `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) à `chartLegend.Position` pour repositionner la légende selon vos besoins.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

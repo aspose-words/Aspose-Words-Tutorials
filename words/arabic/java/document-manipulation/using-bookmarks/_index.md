@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام الإشارات المرجعية في Aspose.Words للغة Java
-
 
 ## مقدمة حول استخدام الإشارات المرجعية في Aspose.Words للغة Java
 
@@ -122,14 +115,3 @@ doc.save("Your Directory Path" + "WorkingWithBookmarks.UntangleRowBookmarks.docx
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Words for Java؟
 
 للحصول على وثائق مفصلة والتنزيلات، قم بزيارة [توثيق Aspose.Words لـ Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met Webextension
 
 De Aspose.Words voor .NET-tutorials over tekstverwerking met webextensies leiden u door de geavanceerde functies van tekstverwerking met webextensies in uw Word-documenten. De tutorials beschrijven hoe u de Aspose.Words API's kunt gebruiken om webextensies te maken, te bewerken en te verwijderen, en hoe u kunt werken met JavaScript-code die in Word-documenten is ingesloten.
@@ -25,14 +19,3 @@ Door deze tutorials te volgen, kunt u de mogelijkheden van webextensies in uw Wo
 | Titel | Beschrijving |
 | --- | --- |
 | [Web Extension-taakvensters gebruiken](./using-web-extension-task-panes/) | Leer hoe u Web Extension-taakvensters kunt toevoegen en configureren in Word-documenten met behulp van Aspose.Words voor .NET in deze gedetailleerde, stapsgewijze zelfstudie. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Python का उपयोग करके भ्रष्ट docx फ़
 url: /hi/python/document-options-and-settings/how-to-recover-corrupted-docx-files-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python का उपयोग करके भ्रष्ट docx फ़ाइलों को कैसे पुनर्प्राप्त करें
 
 यदि आपको **recover corrupted docx** फ़ाइलों को पुनर्प्राप्त करने की आवश्यकता है, तो यह गाइड आपको Python में इसे करने का एक विश्वसनीय तरीका दिखाता है। रिकवरी मोड को सक्षम करके आप एक भ्रष्ट Word फ़ाइल खोल सकते हैं, फिर **check page count** कर सकते हैं ताकि यह सुनिश्चित हो सके कि दस्तावेज़ सही ढंग से लोड हुआ है।
@@ -220,8 +216,3 @@ if __name__ == "__main__":
 - [भ्रष्ट Word दस्तावेज़ को पुनर्प्राप्त करने के लिए रिकवरी मोड सक्षम करें](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
 - [Python में DOCX फ़ाइलों को पुनर्प्राप्त करने का तरीका – Aspose.Words का उपयोग करके रिकवरी के साथ दस्तावेज़ लोड करें](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
 - [Aspose.Words (Python) के साथ भ्रष्ट DOCX को पुनर्प्राप्त करें और PDF में बदलें](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Jak AI podsumować dokument Word za pomocą Aspose.Words
 url: /pl/net/ai-powered-document-processing/how-to-ai-summarize-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak AI podsumować dokument Word przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **ai summarize word document** szybko, ten przewodnik przeprowadzi Cię przez kompletną rozwiązanie w C#. Niezależnie od tego, czy budujesz ekstraktor bazy wiedzy, czy funkcję podglądu treści, nauczysz się **summarize docx file** automatycznie przy minimalnym kodzie.
@@ -236,8 +232,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
 - [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

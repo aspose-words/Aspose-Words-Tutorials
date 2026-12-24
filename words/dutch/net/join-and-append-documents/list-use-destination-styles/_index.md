@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijst Gebruik Bestemmingsstijlen
 
 ## Invoering
@@ -100,15 +94,3 @@ Met ImportFormatOptions kunt u specificeren hoe de opmaak wordt verwerkt bij het
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Words?
 U kunt ondersteuning krijgen van de [Aspose.Words forum](https://forum.aspose.com/c/words/8), waar u vragen kunt stellen en hulp kunt krijgen van de community en Aspose-ontwikkelaars.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

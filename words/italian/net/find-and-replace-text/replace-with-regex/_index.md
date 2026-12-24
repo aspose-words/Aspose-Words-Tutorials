@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituisci con Regex
 
 ## Introduzione
@@ -111,14 +105,3 @@ Sebbene Aspose.Words non offra una funzione di anteprima diretta, puoi sempre sa
 
 ### Posso usare Aspose.Words per .NET nelle applicazioni web?  
 Sì, Aspose.Words per .NET è versatile e può essere utilizzato in vari tipi di applicazioni, tra cui applicazioni web, desktop e basate su cloud.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: वर्ड से एक्सेसिबल पीडीएफ बन
 url: /hi/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से एक्सेसिबल PDF बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी Word दस्तावेज़ से **एक्सेसिबल PDF** बनाने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन सी सेटिंग्स बदलनी हैं? आप अकेले नहीं हैं। कई कॉरपोरेट वातावरण में, एक्सेसिबिलिटी कोई वैकल्पिक सुविधा नहीं है—यह अनिवार्य है, विशेष रूप से जब आपको PDF/UA‑2 मानकों को पूरा करना हो।
@@ -203,8 +199,3 @@ using (FileStream outStream = new FileStream(outputPath, FileMode.Create))
 अगली चुनौती के लिए तैयार हैं? **docx को pdf में एक्सपोर्ट** करने के साथ वॉटरमार्क जोड़ने की कोशिश करें, या **word को pdf में बदलें** को एक वेब API में प्रयोग करें जो PDF को बाइट एरे के रूप में रिटर्न करता है। संभावनाएँ असीमित हैं, और आपके पास अब एक्सेसिबल दस्तावेज़ वर्कफ़्लो बनाने की एक ठोस नींव है।
 
 *कोडिंग का आनंद लें, और आपके PDF हमेशा पढ़ने योग्य रहें!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

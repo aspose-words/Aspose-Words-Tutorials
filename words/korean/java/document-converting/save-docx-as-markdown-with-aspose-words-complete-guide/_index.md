@@ -22,10 +22,6 @@ title: Aspose.Words를 사용하여 docx를 마크다운으로 저장하기 – 
 url: /ko/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 저장 – 완전 프로그래밍 가이드
 
 문서에서 **save docx as markdown**이 필요했지만 어떤 라이브러리가 수식을 그대로 유지하는지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다; 많은 개발자들이 Word 기반 콘텐츠를 정적 사이트 생성기나 문서 포털로 마이그레이션할 때 이 문제에 부딪힙니다.  
@@ -204,8 +200,3 @@ A: 네, 각 스레드마다 별도의 `Document` 인스턴스를 생성하면 �
 코딩을 즐기시고, 문서가 언제나 동기화되길 바랍니다!  
 
 ![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

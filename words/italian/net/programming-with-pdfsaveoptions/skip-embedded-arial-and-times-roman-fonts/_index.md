@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottimizza le dimensioni del PDF saltando i caratteri Arial e Times Roman incorporati
 
 ## Introduzione
@@ -93,14 +87,3 @@ Aspose.Words per .NET offre una versione di prova gratuita che puoi scaricare [Q
 
 ### Dove posso trovare altri tutorial su Aspose.Words per .NET?
 Puoi trovare documentazione e tutorial completi [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger un PDF crypté
 
 ## Introduction
@@ -117,15 +111,3 @@ Malheureusement, sans le mot de passe correct, le PDF ne peut pas être déchiff
 
 ### Comment obtenir un essai gratuit d'Aspose.Words pour .NET ?
 Vous pouvez télécharger une version d'essai gratuite à partir de [ici](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

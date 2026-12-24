@@ -59,10 +59,6 @@ title: 使用 Aspose.Words 让 PDF 可访问 – 完整的逐步指南
 url: /zh/python/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 使 PDF 可访问 – 完整分步指南
 
 是否曾想过 **让 PDF 可访问** 而不需要花费数小时去调整设置？你并不孤单。许多开发者需要一种可靠的方式来生成符合 PDF/UA（通用可访问性）标准的 PDF，尤其是面向政府或教育门户的网站。  
@@ -253,8 +249,3 @@ if __name__ == "__main__":
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

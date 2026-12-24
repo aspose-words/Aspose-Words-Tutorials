@@ -22,10 +22,6 @@ title: Cara Mengekspor LaTeX dari Word – Mengonversi DOCX ke Markdown
 url: /id/python/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor LaTeX dari Word – Mengonversi DOCX ke Markdown
 
 Pernah bertanya-tanya **bagaimana cara mengekspor LaTeX** dari file Word yang penuh dengan persamaan? Anda bukan satu-satunya. Dalam banyak alur kerja penelitian, sumbernya adalah `.docx` tetapi alat hilir mengharapkan file LaTeX, Markdown, atau teks biasa. Kabar baik? Dengan beberapa baris Python Anda dapat mengubah dokumen Word menjadi file Markdown, file TXT, dan menjaga setiap rumus matematika ditampilkan sebagai LaTeX bersih.
@@ -192,8 +188,3 @@ Anda kini tahu **cara mengekspor LaTeX** dari dokumen Word, cara **mengonversi d
 - **Otomatisasi dokumentasi:** Sambungkan skrip ini ke pipeline CI sehingga setiap kali rekan tim memperbarui spesifikasi `.docx`, Markdown siap LaTeX otomatis masuk ke repositori Anda.
 
 Ada pertanyaan lebih lanjut tentang Aspose.Words, rendering LaTeX, atau otomasi dokumen? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

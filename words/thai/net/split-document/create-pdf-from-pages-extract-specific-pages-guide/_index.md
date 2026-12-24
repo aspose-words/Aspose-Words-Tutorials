@@ -22,10 +22,6 @@ title: สร้าง PDF จาก Pages – คู่มือการแย
 url: /th/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จากหน้า – คู่มือการแยกหน้าที่ต้องการ
 
 เคยต้องการ **create PDF from pages** แต่ไม่แน่ใจว่า API ใดจะดึงส่วนที่ต้องการจากเอกสารขนาดใหญ่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น ชุดเอกสารทางกฎหมาย, ตัวสร้างรายงาน, หรือโปรแกรมแยก e‑book—เราต้อง **extract specific pages** จากไฟล์ต้นฉบับและแปลงเป็น PDF ใหม่  
@@ -178,8 +174,3 @@ customExtract.Save("custom-extract.pdf");
 เราได้แสดงวิธี **create PDF from pages** โดยการโหลดเอกสารต้นฉบับ, กำหนดค่า `PageExtractOptions`, แยกส่วนที่ต้องการ, และบันทึกเป็น PDF ใหม่ รูปแบบเดียวกันใช้ได้กับ **extract specific pages**, **extract multiple pages**, และสถานการณ์ **extract range of pages** ใด ๆ ที่คุณเจอ คัดลอกโค้ด, ปรับตัวเลือกตามต้องการ, แล้วคุณจะมีเครื่องมือแยกหน้าอย่างเชื่อถือได้ในไม่กี่นาที
 
 ขอให้สนุกกับการเขียนโค้ด, และอย่าลังเลที่จะคอมเมนต์หากเจอปัญหา!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

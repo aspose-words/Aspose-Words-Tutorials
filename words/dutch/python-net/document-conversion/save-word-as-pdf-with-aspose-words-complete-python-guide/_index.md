@@ -58,10 +58,6 @@ title: Word opslaan als PDF met Aspose.Words – Complete Python-gids
 url: /nl/python/document-conversion/save-word-as-pdf-with-aspose-words-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als PDF met Aspose.Words – Complete Python-gids
 
 Heb je je ooit afgevraagd hoe je **Word als PDF kunt opslaan** zonder te worstelen met ingewikkelde UI‑dialoogvensters? Je bent niet de enige. In veel automatiseringsprojecten moeten we Word‑bestanden on-the-fly naar PDF converteren, en de ingebouwde Office‑interop is gewoonweg niet betrouwbaar op een server.  
@@ -227,8 +223,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
 - [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Hoe LaTeX uit Word te exporteren: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

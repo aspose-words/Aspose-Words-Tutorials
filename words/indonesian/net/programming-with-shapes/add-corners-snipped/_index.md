@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Sudut yang Dipotong
 
 ## Perkenalan
@@ -106,14 +100,3 @@ Anda dapat menggunakan properti dan metode tambahan yang disediakan oleh Aspose.
 
 ### Apakah Aspose.Words kompatibel dengan format lain?
 Ya, Aspose.Words mendukung berbagai format dokumen termasuk DOCX, PDF, HTML, dan banyak lagi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

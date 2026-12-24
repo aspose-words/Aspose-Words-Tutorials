@@ -35,10 +35,6 @@ title: Απόκρυψη εικόνας στο Word – βήμα‑βήμα οδ�
 url: /el/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη εικόνας στο Word – βήμα‑βήμα οδηγός Java με Aspose
 
 Αν χρειάζεστε **απόκρυψη εικόνας στο Word** προγραμματιστικά, αυτός ο οδηγός παρουσιάζει τη πλήρη λύση. Θα δείτε πώς να εντοπίσετε μια εικόνα, να εφαρμόσετε τη σημαία hidden και να γράψετε το ενημερωμένο αρχείο πίσω στο δίσκο.
@@ -177,8 +173,3 @@ public class HidePictureExample {
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Show Hide Bookmarked Content In Word Document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

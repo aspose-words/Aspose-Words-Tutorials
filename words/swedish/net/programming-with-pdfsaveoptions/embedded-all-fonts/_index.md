@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in teckensnitt i PDF-dokument
 
 ## Introduktion
@@ -102,14 +96,3 @@ Aspose.Words för .NET erbjuder en gratis provperiod, men för att få tillgång
 
 ### Kan jag bädda in teckensnitt i andra dokumentformat med Aspose.Words för .NET?
 Ja, Aspose.Words för .NET stöder olika dokumentformat, och du kan bädda in teckensnitt i många av dem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

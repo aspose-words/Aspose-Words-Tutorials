@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení složek písem
 
 ## Zavedení
@@ -111,14 +105,3 @@ Aspose.Words podporuje širokou škálu formátů souborů, včetně DOCX, DOC, 
 ### Jak mohu získat dočasnou licenci pro Aspose.Words?
 
 Můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) z webových stránek Aspose a vyzkoušejte si všechny funkce Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

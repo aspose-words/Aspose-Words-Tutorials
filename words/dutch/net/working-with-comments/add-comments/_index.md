@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reacties toevoegen
 
 ## Invoering
@@ -121,14 +115,3 @@ Ja, u kunt opmerkingen programmatisch verwijderen door de opmerkingen in het doc
 ### Kan ik reacties op opmerkingen toevoegen?
 
 Met Aspose.Words kunt u werken met geneste opmerkingen, zodat u reacties op bestaande opmerkingen kunt toevoegen en zo meer gedetailleerde discussies kunt voeren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

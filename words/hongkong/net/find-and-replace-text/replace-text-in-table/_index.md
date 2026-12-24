@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 替換表格中的文字
 
 ## 介紹
@@ -111,14 +105,3 @@ Aspose.Words for .NET 可讓您使用進階方法以各種物件（包括圖像�
 
 ### 如果要替換的文字包含特殊字元怎麼辦？
 特殊字元需要使用 Aspose.Words for .NET 提供的適當方法進行轉義或正確處理。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

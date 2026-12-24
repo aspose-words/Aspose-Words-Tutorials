@@ -7,12 +7,7 @@ weight: 11
 url: /cs/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zlepšení dopadu dokumentu pomocí obrázků Rich Media
-
 
 ## Zavedení
 
@@ -168,9 +163,3 @@ Absolutně! Aspose.Words lze bez problémů integrovat do webových i desktopov�
 ### Jak mohu zajistit, aby velikost souboru mého dokumentu nebyla příliš velká?
 
 Chcete-li spravovat velikost souboru, zvažte optimalizaci obrázků pro web a použití vhodných nastavení komprese při ukládání dokumentu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

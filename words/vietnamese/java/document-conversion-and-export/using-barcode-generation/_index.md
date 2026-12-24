@@ -10,12 +10,6 @@ url: /vi/java/document-conversion-and-export/using-barcode-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Tạo Mã Vạch trong Aspose.Words cho Java
 
 ## Giới thiệu về việc Sử dụng Tạo Mã Vạch trong Aspose.Words cho Java
@@ -114,11 +108,3 @@ Có, Aspose.Words cho Java yêu cầu một giấy phép hợp lệ cho việc s
 **Last Updated:** 2025-12-11  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

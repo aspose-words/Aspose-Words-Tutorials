@@ -53,10 +53,6 @@ title: Como usar um resumidor de documentos de IA em C#
 url: /pt/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar um resumidor de documentos AI em C#
 
 Se você precisa de um **resumidor de documentos AI** para arquivos .docx, este guia mostra como criar um resumo a partir do Word usando C#. Você verá um exemplo completo e executável que funciona tanto com OpenAI quanto com Google, oferecendo uma solução de **resumação alimentada por IA** em minutos.
@@ -316,16 +312,9 @@ class Program
 
 Salve o arquivo como `Program.cs`, coloque um `
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código totalmente funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Criar novo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Criar e estilizar um documento Word no Aspose.Words para .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

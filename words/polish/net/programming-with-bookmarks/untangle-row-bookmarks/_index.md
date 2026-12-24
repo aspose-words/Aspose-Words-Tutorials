@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozplątaj zakładki wierszy w dokumencie programu Word
 
 ## Wstęp
@@ -142,9 +138,3 @@ Obecnie kod koncentruje się na rozplątywaniu zakładek rozciągających się n
 ### Czy istnieją jakieś ograniczenia w stosowaniu tej metody?
 
 Podejście to zakłada, że zakładki są dobrze zdefiniowane w komórkach tabeli. Jeśli zakładki zostaną umieszczone poza komórkami lub w nieoczekiwanych lokalizacjach, proces rozplątywania może nie działać zgodnie z oczekiwaniami.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

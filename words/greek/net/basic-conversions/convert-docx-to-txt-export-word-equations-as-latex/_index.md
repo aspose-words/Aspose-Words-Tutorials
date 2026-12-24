@@ -24,10 +24,6 @@ title: Μετατροπή docx σε txt – Εξαγωγή εξισώσεων Wo
 url: /el/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή docx σε txt – Εξαγωγή Εξισώσεων Word ως LaTeX
 
 Έχετε ποτέ χρειαστεί να **convert docx to txt** αλλά ανησυχείτε ότι οι εντυπωσιακές εξισώσεις σας θα μετατραπούν σε ακατάστατο χάος; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν η ενσωματωμένη λειτουργία του Word «Save As Plain Text» αφαιρεί το Office Math, αφήνοντάς σας μόνο με σύμβολα κράτησης θέσης.  
@@ -214,8 +210,3 @@ class Program
 Τώρα που μπορείτε να **export equations from Word**, σκεφτείτε τα επόμενα βήματα: τροφοδοτήστε το παραγόμενο `.txt` σε έναν static‑site generator, περάστε το από το Pandoc για δημιουργία PDF, ή ακόμη και εισάγετε το σε ένα Jupyter notebook για επιστημονική αναφορά. Οι δυνατότητες είναι απεριόριστες, και ο κώδικας που έχετε εδώ αποτελεί μια σταθερή βάση.  
 
 Έχετε περισσότερες ερωτήσεις σχετικά με **convert word equations latex** ή χρειάζεστε βοήθεια με διαφορετικό τύπο αρχείου; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

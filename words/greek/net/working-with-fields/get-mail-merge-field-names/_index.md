@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη ονομάτων πεδίων συγχώνευσης αλληλογραφίας
 
 ## Εισαγωγή
@@ -118,14 +112,3 @@ Console.WriteLine("\nDocument contains " + fieldNames.Length + " merge fields.")
 
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Words;
 Μπορείτε να υποβάλετε αίτηση για προσωρινή άδεια μέσω [Σελίδα προσωρινής άδειας χρήσης της Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

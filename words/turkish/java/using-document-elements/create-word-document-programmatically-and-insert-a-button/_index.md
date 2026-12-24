@@ -36,10 +36,6 @@ title: Word belgesini programlı olarak oluştur ve bir düğme ekle
 url: /tr/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programlı olarak Word belgesi oluşturma ve bir düğme ekleme
 
 Programlı olarak **word belgesi oluşturmanız** gerektiğinde, Aspose.Words, CommandButton gibi etkileşimli denetimler eklemenizi sağlayan akıcı bir API sunar. Bu öğreticide ayrıca **DocumentBuilder nasıl kullanılır**, **word belgesi düğmesi nasıl kaydedilir** ve **komut düğmesi başlığı nasıl ayarlanır** açıklanıyor, böylece düğme .docx dosyası içinde tam olarak beklediğiniz gibi görünür.
@@ -221,17 +217,10 @@ Artık **programlı olarak word belgesi oluşturmayı**, **command button word e
 * **DocumentBuilder.InsertImage** kullanarak düğmelerinize simgeler yerleştirin.
 * ASP.NET ile Word formları oluşturmak için bütünleştirin
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Yeni Word Belgesi Oluştur](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words ile Word Belgesine Satır İçi Görsel Ekle](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

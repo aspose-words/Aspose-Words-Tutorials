@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ulepszanie zawartości wizualnej za pomocą pól tekstowych w dokumentach Word
-
 
 Pola tekstowe to potężna funkcja w dokumentach Word, która umożliwia tworzenie wizualnie atrakcyjnych i uporządkowanych układów treści. Dzięki Aspose.Words for Python możesz przenieść generowanie dokumentów na wyższy poziom, płynnie integrując pola tekstowe z dokumentami. W tym przewodniku krok po kroku pokażemy, jak ulepszyć zawartość wizualną za pomocą pól tekstowych, korzystając z interfejsu API Aspose.Words Python.
 
@@ -131,13 +124,3 @@ Oczywiście! Możesz wstawić hiperłącza w treści pola tekstowego, aby podać
 Tak, możesz skopiować pole tekstowe z jednego dokumentu i wkleić je do innego, korzystając z `builder.insert_node` metoda.
 
 Dzięki Aspose.Words for Python masz narzędzia do tworzenia atrakcyjnych wizualnie i dobrze ustrukturyzowanych dokumentów, które płynnie włączają pola tekstowe. Eksperymentuj z różnymi stylami, układami i treścią, aby zwiększyć wpływ swoich dokumentów Word. Miłego projektowania dokumentów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

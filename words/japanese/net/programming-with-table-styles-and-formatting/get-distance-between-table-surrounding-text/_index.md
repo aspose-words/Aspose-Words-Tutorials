@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表の周囲のテキスト間の距離を取得する
 
 ## 導入
@@ -104,14 +98,3 @@ Aspose.Words for .NETは、Visual StudioのNuGetパッケージマネージャ�
 
 ### Aspose.Words でサポートされるドキュメント タイプに制限はありますか?
 Aspose.Wordsは、DOCX、DOC、PDF、HTMLなど、幅広いドキュメント形式をサポートしています。 [ドキュメント](https://reference.aspose.com/words/net/) サポートされている形式の完全なリストについては、こちらをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

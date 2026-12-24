@@ -57,10 +57,6 @@ title: C# के साथ docx को txt में बदलें – पू�
 url: /hi/net/basic-conversions/convert-docx-to-txt-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ docx को txt में बदलें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **docx को txt में बदलने** की ज़रूरत पड़ी है लेकिन समीकरणों को बरकरार रखने का तरीका नहीं पता था? आप अकेले नहीं हैं—अधिकांश डेवलपर्स को तब समस्या आती है जब दस्तावेज़ में OfficeMath ऑब्जेक्ट्स होते हैं और वे साधारण‑टेक्स्ट फ़ाइल में गड़बड़ अक्षरों के रूप में दिखते हैं।
@@ -245,8 +241,3 @@ Another line of text follows the math.
 - [docx को txt के रूप में सहेजें – C# के साथ Word Math को LaTeX में निर्यात करें](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [दस्तावेज़ को Txt के रूप में सहेजें – C# में Word Math को LaTeX में निर्यात करें](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [दस्तावेज़ को TXT के रूप में सहेजें – DOCX को साधारण टेक्स्ट में बदलने के लिए पूर्ण C# गाइड](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: जावा का उपयोग करके वर्ड दस्�
 url: /hi/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके Word दस्तावेज़ में पाई चार्ट कैसे डालें
 
 यदि आपको Word फ़ाइल में **how to insert pie chart** डालने की आवश्यकता है, तो यह गाइड आपको पूरी प्रक्रिया के माध्यम से ले जाता है। आप देखेंगे कि **create pie chart in Word** कैसे किया जाता है, प्रत्येक स्लाइस पर प्रतिशत कैसे दिखाए जाते हैं, और एक परिष्कृत लुक के लिए लीडर लाइन्स कैसे जोड़ी जाती हैं।
@@ -257,8 +253,3 @@ public class PieChartExample {
 - [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word दस्तावेज़ में चार्ट एक्सिस छिपाएँ](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Aspose.Words for .NET का उपयोग करके Word में लाइन चार्ट बनाएं](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

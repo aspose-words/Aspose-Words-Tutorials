@@ -38,10 +38,6 @@ title: Aspose.Words for Python kullanarak bir DOCX dosyasından Markdown nasıl 
 url: /tr/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python kullanarak bir DOCX dosyasından Markdown nasıl kaydedilir
 
 Bir Word belgesinden **markdown nasıl kaydedilir** ihtiyacınız varsa, bu öğretici Aspose.Words for Python ile tam adımları gösterir. Statik site oluşturucu, dokümantasyon hazırlama veya bir bilgi tabanı için içerik çıkarma gibi bir senaryoda, docx'i markdown'a dönüştürebilir, denklemleri koruyabilir ve birkaç satır kodla çıktıyı kontrol edebilirsiniz.
@@ -196,8 +192,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.Words (Python) ile docx'i markdown'a nasıl dönüştürülür](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [Aspose.Words for Python kullanarak bir DOCX'ten markdown nasıl dışa aktarılır](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Aspose.Words for Python ile Word'ü markdown olarak kaydetme ve denklemleri koruma](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

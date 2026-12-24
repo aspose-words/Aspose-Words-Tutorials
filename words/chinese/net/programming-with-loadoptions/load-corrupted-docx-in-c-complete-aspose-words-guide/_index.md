@@ -20,10 +20,6 @@ title: 在 C# 中加载损坏的 DOCX – 完整的 Aspose.Words 指南
 url: /zh/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载损坏的 DOCX – 完整 Aspose.Words 指南
 
 是否曾尝试 **加载损坏的 docx**，结果应用当场崩溃？这种情况非常令人沮丧——尤其是当文件的其余部分完好无损时。好消息是，Aspose.Words 为处理受损部分提供了细粒度的控制，让你仍然可以提取可用内容。
@@ -293,11 +289,4 @@ class LoadCorruptedDocxDemo
 
 有问题或遇到顽固的文件无法处理？在下方留言，我们一起排查。祝编码愉快！  
 
-
-
 ![Diagram showing the load corrupted docx workflow](/images/load-corrupted-docx-workflow.png "load corrupted docx workflow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

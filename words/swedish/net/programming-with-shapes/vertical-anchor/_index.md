@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vertikalt ankare
 
 ## Introduktion
@@ -111,14 +105,3 @@ Absolut! Använd bara `TextBoxAnchor.Center` för att centrera texten vertikalt 
 
 ### Var kan jag hitta mer information om Aspose.Words för .NET?
 Kolla in [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/) för mer information och guider.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

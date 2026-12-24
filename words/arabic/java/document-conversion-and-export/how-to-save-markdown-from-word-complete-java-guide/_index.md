@@ -23,10 +23,6 @@ title: كيفية حفظ ماركداون من وورد – دليل جافا ا
 url: /ar/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ Markdown من Word – دليل Java كامل
 
 هل تساءلت يومًا **كيفية حفظ markdown** من مستند Word دون فقدان أي من الصور المدمجة؟ لست وحدك. في العديد من المشاريع—مواقع الوثائق، المدونات الثابتة، أو خطوط الأنابيب الآلية—نحتاج إلى تحويل ملف `.docx` إلى Markdown نظيف مع الحفاظ على الأصول البصرية سليمة.  
@@ -170,8 +166,3 @@ Aspose.Words يبث البيانات بكفاءة، لكن إذا كنت تعا�
 هل أنت مستعد للخطوة التالية؟ جرّب تحويل مجموعة من الملفات داخل حلقة، أو دمج هذا الكود في خط أنابيب CI يُولّد الوثائق تلقائيًا. إذا كنت مهتمًا بصيغ أخرى—HTML، PDF، أو نص عادي—فإن Aspose.Words يدعمها بنمط مشابه، لذا يمكنك توسيع سير العمل دون الحاجة لتعلم API جديد.
 
 برمجة سعيدة، ولتظهر ملفات Markdown دائمًا بشكل جميل!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

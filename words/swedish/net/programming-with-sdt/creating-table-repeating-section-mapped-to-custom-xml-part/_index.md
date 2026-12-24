@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tabellupprepande sektion mappad till anpassad XML-del
 
 ## Introduktion
@@ -128,14 +122,3 @@ Ja, du kan strukturera din anpassade XML-del med valfria datatyper och mappa dem
 
 ### Hur lägger jag till fler rader i det upprepande avsnittet?
 Det upprepande avsnittet replikerar automatiskt radstrukturen för varje objekt i den mappade XML-sökvägen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Docx opslaan als txt – Word‑wiskunde exporteren naar LaTeX in C#
 url: /nl/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx opslaan als txt – Office‑wiskunde exporteren naar LaTeX in C#
 
 Heb je ooit **docx opslaan als txt** moeten doen, maar ook die mooie Office‑Math‑formules intact willen houden? Je bent niet de enige. In veel projecten—academische papers, geautomatiseerde rapport‑pijplijnen, of snelle preview‑weergaven—wil je een platte‑tekstversie van een Word‑bestand terwijl de wiskunde wordt bewaard in een formaat dat LaTeX begrijpt.
@@ -160,8 +156,3 @@ Al deze scenario's hergebruiken dezelfde kernidee: configureer de juiste `SaveOp
 ### TL;DR
 
 We hebben laten zien hoe je **docx opslaat als txt** terwijl je **Word naar LaTeX converteert** voor elk Office‑Math‑object, waardoor je effectief **hoe je wiskunde exporteert** en **vergelijkingen naar LaTeX exporteert** in C# beantwoordt. Het volledige, uitvoerbare voorbeeld staat in de code‑fragmenten hierboven, en met de optionele verificatiestap kun je er zeker van zijn dat de conversie geslaagd is. Pas de opties gerust aan voor jouw specifieke workflow, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

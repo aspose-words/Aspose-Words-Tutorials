@@ -61,10 +61,6 @@ title: Cách tạo tài liệu Word trống và chèn biểu đồ radar trong C
 url: /vi/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word trống và thêm biểu đồ radar trong C#
 
 Nếu bạn cần **tạo tài liệu Word trống** và nhúng một biểu đồ radar (radial), hướng dẫn này cung cấp một giải pháp sẵn sàng chạy. Bạn sẽ thấy cách sử dụng Aspose.Words .NET để tạo tệp, chèn biểu đồ và lưu kết quả — tất cả trong vài bước ngắn gọn.
@@ -268,8 +264,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Tạo biểu đồ phân tán Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Chèn biểu đồ bong bóng trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

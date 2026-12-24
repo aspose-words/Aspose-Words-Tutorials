@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gỡ rối các dấu trang hàng trong tài liệu Word
 
 ## Giới thiệu
@@ -142,9 +138,3 @@ Hiện tại, mã này tập trung vào việc gỡ rối các dấu trang trả
 ### Có bất kỳ hạn chế nào khi sử dụng phương pháp này không?
 
 Cách tiếp cận này giả định rằng dấu trang được xác định rõ ràng trong các ô của bảng. Nếu dấu trang được đặt bên ngoài ô hoặc ở vị trí không mong muốn thì quá trình gỡ rối có thể không hoạt động như dự định.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

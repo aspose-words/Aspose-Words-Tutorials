@@ -19,10 +19,6 @@ title: Aspose.Words에서 글꼴 경고 처리 – 누락된 글꼴 감지
 url: /ko/net/working-with-fonts/handle-font-warnings-in-aspose-words-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words에서 폰트 경고 처리 – 누락된 폰트 감지
 
 Word 문서를 로드할 때 **폰트 경고를 처리**해야 했던 적이 있나요? 텍스트가 이상하게 보이는 이유가 궁금했나요? 당신만 그런 것이 아닙니다. 누락된 폰트는 대체 경고를 발생시켜 시각 레이아웃을 조용히 손상시킬 수 있으며, **누락된 폰트를 감지**하지 않으면 무엇이 잘못됐는지 알 수 없습니다.
@@ -211,8 +207,3 @@ class Program
 ---
 
 *행복한 코딩 되세요! **누락된 폰트를 감지**하려다 이상 현상이 발생하면 아래에 댓글을 남겨 주세요. 기꺼이 문제 해결을 도와드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

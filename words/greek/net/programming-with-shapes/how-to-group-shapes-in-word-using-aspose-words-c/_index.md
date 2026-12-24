@@ -59,10 +59,6 @@ title: Πώς να ομαδοποιήσετε σχήματα στο Word χρη�
 url: /el/net/programming-with-shapes/how-to-group-shapes-in-word-using-aspose-words-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ομαδοποιήσετε σχήματα στο Word χρησιμοποιώντας Aspose.Words C#
 
 Αν χρειάζεστε **πώς να ομαδοποιήσετε σχήματα στο Word** για μια αναφορά, φυλλάδιο ή αυτοματοποιημένο έγγραφο, αυτός ο οδηγός σας παρέχει μια έτοιμη προς εκτέλεση λύση. Χρησιμοποιώντας το Aspose.Words C# API μπορείτε να δημιουργήσετε οποιονδήποτε συνδυασμό ορθογωνίων, ελλειπτικών ή προσαρμοσμένων σχεδίων και στη συνέχεια να τα συγκεντρώσετε σε ένα ενιαίο σχήμα ομάδας που λειτουργεί ως μία μονάδα.
@@ -275,8 +271,3 @@ Document saved to C:\Path\To\Your\Project\GroupShapeExample.docx
 - [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Πώς να εισάγετε σχήμα και να ομαδοποιήσετε πολλαπλά σχήματα χρησιμοποιώντας Aspose.Words DocumentBuilder σε C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Ομαδοποίηση Σχημάτων στο Word με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

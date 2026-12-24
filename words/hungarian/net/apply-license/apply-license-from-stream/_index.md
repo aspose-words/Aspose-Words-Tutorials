@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licenc alkalmazása a streamből
 
 ## Bevezetés
@@ -106,15 +100,3 @@ Tárold biztonságos helyen a projektkönyvtáradban, és győződj meg róla, h
 
 ###5. Alkalmazhatom a licencet más forrásokból, például webes streamből?
 Igen, ugyanaz az elv érvényes. Csak győződjön meg arról, hogy a stream tartalmazza a licencfájl adatait.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

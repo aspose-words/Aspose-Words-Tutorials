@@ -42,10 +42,6 @@ title: Ustaw domyślne ustawienia czcionki w Aspose.Words dla Javy – Kompletny
 url: /pl/java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw domyślne ustawienia czcionki w Aspose.Words dla Javy – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **ustawić domyślne ustawienia czcionki** podczas ładowania dokumentu Word przy użyciu Aspose.Words dla Javy? Nie jesteś sam. Brakujące glify mogą zamienić dopracowany raport w zniekształcony bałagan, a wczesne wykrywanie ostrzeżeń o zamianie czcionek oszczędza godziny debugowania.  
@@ -225,8 +221,3 @@ Masz pytania lub trudny scenariusz zamiany czcionek? zostaw komentarz poniżej i
 - [Ustawienia zastępczych czcionek](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [Ustawienia zastępczych czcionek](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [Ustawienia zastępczych czcionek](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

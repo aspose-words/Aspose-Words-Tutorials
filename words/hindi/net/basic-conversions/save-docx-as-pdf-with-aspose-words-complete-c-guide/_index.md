@@ -24,10 +24,6 @@ title: Aspose.Words के साथ docx को PDF में सहेजे�
 url: /hi/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को pdf के रूप में सहेजें – एक पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **docx को pdf के रूप में सहेजने** की ज़रूरत पड़ी है लेकिन आप सुनिश्चित नहीं थे कि कौन सी लाइब्रेरी आपको साफ़, एक्सेसिबल परिणाम देगी? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब वे **word को pdf में बदलना** चाहते हैं जबकि PDF/UA मानकों के अनुपालन को बनाए रखना चाहते हैं।  
@@ -253,8 +249,3 @@ A: आप `Paragraph.ParagraphFormat.StructureTag` का उपयोग कर
 कोडिंग का आनंद लें, और आपके PDF हमेशा एक्सेसिबल रहें! 🚀
 
 ![docx को pdf के रूप में सहेजने का उदाहरण](/images/save-docx-as-pdf.png){alt="Aspose.Words का उपयोग करके docx को pdf के रूप में सहेजें"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Как проверять грамматику с помощью Aspose.W
 url: /ru/net/ai-powered-document-processing/how-to-check-grammar-with-aspose-words-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверять грамматику с помощью Aspose.Words AI – Полное руководство
 
 Проверка грамматики в документе Word с использованием Aspose.Words AI проще, чем вы думаете. Если вам когда‑нибудь было интересно, может ли самодеплоенный языковой модель обеспечивать проверку грамматики в реальном времени, вы попали в нужное место. В этом руководстве мы пройдёмся по загрузке .docx‑файла, настройке локального LLM‑эндпоинта и, наконец, запуску встроенного `GrammarChecker`. К концу вы точно будете знать **how to use GrammarChecker** в производственном C#‑приложении — без облачных ключей.
@@ -254,8 +250,3 @@ Issues found: 3 (processed in 1.42s)
 
 - [Как интегрировать AI с Aspose.Words для Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
 - [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words для Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

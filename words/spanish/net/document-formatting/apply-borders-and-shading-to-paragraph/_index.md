@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar bordes y sombreado a un párrafo en un documento de Word
 
 ## Introducción
@@ -131,15 +125,3 @@ Sí, puedes aplicar bordes y sombreado a tramos específicos de texto usando el 
 
 ### ¿Puedo automatizar este proceso para varios párrafos?  
 ¡Claro! Puedes recorrer tus párrafos y aplicar los mismos bordes y sombreados mediante programación.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

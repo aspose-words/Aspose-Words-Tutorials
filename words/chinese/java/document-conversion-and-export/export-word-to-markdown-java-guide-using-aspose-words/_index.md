@@ -50,10 +50,6 @@ title: 如何在 Java 中使用 Aspose.Words 将 Word 导出为 markdown
 url: /zh/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Words 将 Word 导出为 Markdown
 
 是否曾需要**将 Word 导出为 markdown**，却在处理图像或损坏的文件时屡屡受阻？你并非唯一遇到此问题的人。在许多项目中，开发者必须将 `.docx` 转换为干净的 markdown，以供静态站点生成器、文档流水线，甚至聊天机器人知识库使用。  
@@ -292,11 +288,3 @@ A: 启用 `LoadOptions.setMemoryOptimization(true)` 并使用流式模式处理�
 - [如何使用 Aspose Words 步骤式 GUI 恢复 Docx 文件](/words/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/)
 - [Java 指南：将 Docx 转换为 Markdown 并提取图像](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
 - [如何从 Word 导出 LaTeX 并保存为 Markdown](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

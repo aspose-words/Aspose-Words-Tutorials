@@ -51,10 +51,6 @@ title: docx를 txt로 저장 – Python으로 Word 수식을 LaTeX로 내보내�
 url: /ko/python/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Python으로 Word Math을 LaTeX로 내보내기
 
 워드 파일에서 아름다운 서식을 잃지 않고 **수학을 내보내는 방법**을 궁금해 본 적 있나요? 직접 수식을 복사하려다 유니코드 기호가 뒤섞인 엉망이 된 경험이 있을지도 모릅니다. 좋은 소식은 그렇게 할 필요가 없다는 것입니다. Python과 Aspose.Words 몇 줄만으로 **save docx as txt**를 수행하면서 **exporting word equations latex**를 자동으로 할 수 있습니다.
@@ -272,8 +268,3 @@ if __name__ == "__main__":
 
 - [문서를 TXT로 저장 – Word Math 내보내기 빠른 가이드](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [docx를 markdown으로 변환 – Aspose.Words로 수학 방정식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

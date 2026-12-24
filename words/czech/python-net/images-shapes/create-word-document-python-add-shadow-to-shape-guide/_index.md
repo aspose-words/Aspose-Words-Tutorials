@@ -45,10 +45,6 @@ title: Vytvořte Word dokument v Pythonu – Přidání stínu k tvaru – prův
 url: /cs/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Word Document Python – Průvodce přidáním stínu k tvaru
 
 Už jste se někdy zamysleli, jak **create Word document python** kód, který nejen vloží tvar, ale také mu přidá elegantní stín? Nejste v tom sami. V mnoha zprávách, fakturách nebo marketingových letácích může jemný stín způsobit, že obdélník vypadá, jako by se zvedal ze stránky, a přidá hloubku bez dalších grafických prvků.
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvoření obdélníkového tvaru ve Wordu s Aspose.Words – krok za krokem](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Vytvoření skupinového tvaru ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markera etikettjustering med flera rader i ett diagram
 
 ## Introduktion
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Steg 1: Konfigurera din dokumentkatalog
 
 Först och främst måste vi ange sökvägen till din dokumentkatalog. Det är här ditt Word-dokument kommer att sparas.
-
 
 Nu ska vi definiera sökvägen till din dokumentkatalog. Ersätt `"YOUR DOCUMENT DIRECTORY"` med den faktiska sökvägen där du vill spara dokumentet.
 
@@ -133,14 +126,3 @@ Du kan få stöd från [Aspose community forum](https://forum.aspose.com/c/words
 ### Vilka är systemkraven för Aspose.Words för .NET?
 
 Aspose.Words för .NET kräver en .NET-miljö. Specifika systemkrav finns i [dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Comment charger un fichier depuis un répertoire avec Aspose.Words en C#
 url: /fr/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger un fichier depuis un répertoire avec Aspose.Words en C#
 
 Si vous devez **charger un fichier depuis un répertoire** dans un flux de travail de traitement de texte, Aspose.Words le rend simple. Ce guide montre comment utiliser les **options de chargement par défaut**, **définir l'encodage du document**, et **définir les options de chargement** pour répondre à votre scénario spécifique.
@@ -254,8 +250,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [récupérer un docx endommagé avec Aspose.Words – définir le mode de récupération et les options de chargement](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [Comment charger des documents RTF en configurant les options de chargement RTF dans Aspose.Words pour Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Maîtriser les options de chargement Markdown avec Aspose.Words pour Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

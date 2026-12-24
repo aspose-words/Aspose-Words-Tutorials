@@ -65,10 +65,6 @@ title: 使用 Aspose.Words 將 DOCX 另存為 Markdown – 完整逐步指南
 url: /zh-hant/net/programming-with-markdownsaveoptions/save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 DOCX 另存為 Markdown – 完整 Aspose.Words 教學
 
 有沒有想過要 **將 DOCX 另存為 markdown** 同時不遺失數學公式？你並不是唯一有此疑問的人。許多開發者在需要發布同時包含豐富文字與方程式的文件時，常會卡關，而一般的複製貼上技巧根本無法解決。  
@@ -255,8 +251,3 @@ namespace DocxToMarkdown
 以下教學與本篇內容緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Oluşturucu Olmadan ASKField Ekle
 
 ## giriiş
@@ -129,14 +123,3 @@ Evet, ASK alanının güncellenmesi tüm özelliklerin doğru şekilde uygulanma
 
 ### İstem metnini ve varsayılan yanıtı özelleştirebilir miyim?
 Kesinlikle! Özel istem metni ve varsayılan yanıtları ayarlayarak, ASK alanını özel ihtiyaçlarınıza göre uyarlayabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

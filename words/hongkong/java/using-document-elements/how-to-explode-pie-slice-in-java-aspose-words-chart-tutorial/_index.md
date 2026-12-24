@@ -32,10 +32,6 @@ title: 在 Java 中如何將餅圖切片分離 – Aspose.Words 圖表教學
 url: /zh-hant/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將餅圖切片突出顯示 – Aspose.Words 圖表教學
 
 如果您需要了解**如何在餅圖切片突出顯示**在使用 Java 的 Word 文件中，本教學將為您完整說明。我們還會示範**如何為餅圖添加引導線**、**java 建立 word 圖表**物件，以及**自訂餅圖切片**以獲得精緻的效果。完成本指南後，您將擁有一個完整、可執行的範例，可直接放入任何 Java 專案中。
@@ -239,8 +235,3 @@ public class PieChartDemo {
 - [如何使用 Aspose.Words for Java 建立柱狀圖](/words/english/java/document-conversion-and-export/using-charts/)
 - [如何使用 Aspose.Words Java 載入 Word 文件：完整指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

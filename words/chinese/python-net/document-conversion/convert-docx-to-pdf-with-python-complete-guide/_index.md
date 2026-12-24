@@ -60,10 +60,6 @@ title: 使用 Python 将 docx 转换为 PDF – 完整指南
 url: /zh/python/document-conversion/convert-docx-to-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 将 docx 转换为 pdf – 完整指南
 
 是否曾经需要**convert docx to pdf**，但不确定哪个库能够胜任？只需几行代码，就能将 Word 文件转换为精美的 PDF，随时用于分发或归档。
@@ -277,8 +273,3 @@ A: Replace `PdfSaveOptions` with `PngSaveOptions` or `HtmlSaveOptions` and call 
 - [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
 - [将 Word 文件转换为 PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [从 Word 创建可访问的 PDF – 转换为 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

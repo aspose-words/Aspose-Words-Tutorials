@@ -49,10 +49,6 @@ title: Simpan Word sebagai PDF dengan Penandaan Bentuk – Panduan Python Lengka
 url: /id/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai PDF dengan Penandaan Bentuk – Panduan Python Lengkap
 
 Pernah bertanya-tanya bagaimana cara **save Word as PDF** sambil menjaga bentuk mengambang tetap dapat diakses? Anda tidak sendirian. Di banyak lingkungan dengan kepatuhan yang ketat, PDF biasa tidak cukup—pembaca layar membutuhkan tag yang tepat, terutama untuk bentuk yang melayang di atas teks.  
@@ -232,13 +228,7 @@ A: Penandaan inline menghormati tata letak asli; namun, jika Anda mengaktifkan k
 
 Kami baru saja membahas cara **save Word as PDF** sambil memastikan bahwa bentuk mengambang ditandai dengan benar untuk aksesibilitas. Langkah‑langkahnya—muat, konfigurasikan, simpan—
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Buat PDF Aksesibel dari Word – Konversi ke PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Simpan Word sebagai PDF dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Képek beágyazása Base64 formátumban DOCX konvertálásakor Markdownba
 url: /hu/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek beágyazása Base64-ként DOCX Markdown formátumba konvertálásakor
 
 Gondoltad már, hogyan **ágyazhatók be a képek Base64-ként**, miközben **docx‑et markdown‑ra konvertálsz**? Nem vagy egyedül – a fejlesztők gyakran kérdezik, hogyan tarthatók a képek beágyazva anélkül, hogy külön fájlokkal kellene bajlódni. A jó hír, hogy az Aspose.Words for Java ezt gyerekjátékká teszi: egy Word dokumentumot konvertálhatsz Markdown‑ra, és automatikusan beágyaz minden képet Base64 karakterláncként.
@@ -205,8 +201,3 @@ Boldog kódolást, és élvezd a tiszta, önálló Markdown fájlokat!
 - [Hogyan ágyazzunk be képeket Markdownba DOCX konvertálásakor](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [DOCX konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Képek mentése Word‑ből – Aspose.Words for Java útmutató](/words/english/java/document-loading-and-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

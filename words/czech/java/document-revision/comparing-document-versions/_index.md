@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porovnání verzí dokumentů
 
 ## Zavedení
@@ -27,7 +21,6 @@ Než se pustíme do kódu, ujistěme se, že máte vše potřebné:
 2. Aspose.Words pro Javu: Stáhněte si [nejnovější verze zde](https://releases.aspose.com/words/java/).  
 3. Integrované vývojové prostředí (IDE): Použijte libovolné Java IDE, které preferujete, například IntelliJ IDEA nebo Eclipse.
 4. Licence Aspose: Můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) pro všechny funkce nebo si je prohlédněte s bezplatnou zkušební verzí.
-
 
 ## Importovat balíčky
 
@@ -56,7 +49,6 @@ Nejdříve je potřeba nastavit váš Java projekt s Aspose.Words. Postupujte ta
 
 2. Otevřete projekt v IDE a ujistěte se, že je knihovna Aspose.Words správně přidána do cesty ke třídám.
 
-
 ## Krok 2: Načtěte dokumenty aplikace Word
 
 Chcete-li porovnat dva dokumenty aplikace Word, musíte je načíst do aplikace pomocí `Document` třída.
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`Tato proměnná obsahuje cestu ke složce obsahující vaše dokumenty aplikace Word.
 - `DocumentA.doc` a `DocumentB.doc`Nahraďte je názvy skutečných souborů.
-
 
 ## Krok 3: Porovnejte dokumenty
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`: Počítá počet revizí (rozdílů) mezi dokumenty.
 - V závislosti na počtu konzole vypíše, zda jsou dokumenty identické či nikoli.
 
-
 ## Krok 5: Uložení porovnávaného dokumentu (volitelné)
 
 Pokud chcete porovnávaný dokument uložit s revizemi, můžete tak snadno učinit.
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - Ten/Ta/To `save` Metoda zapíše změny do nového souboru a zachová revize.
-
 
 ## Závěr
 
@@ -129,14 +118,3 @@ Ne, ale můžete si to prohlédnout pomocí [bezplatná zkušební verze](https:
 
 ### Co se stane s rozdíly ve formátování během porovnávání?  
 Aspose.Words dokáže detekovat a označit změny formátování jako revize v závislosti na vašem nastavení.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Włącz ostrzeżenia dotyczące czcionek w Aspose.Words – Kompletny prz
 url: /pl/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Włącz ostrzeżenia o czcionkach w Aspose.Words – Kompletny przewodnik C#  
 
 Zastanawiałeś się kiedyś, dlaczego dokument Word nagle wygląda inaczej po załadowaniu go programowo? **Włącz ostrzeżenia o czcionkach** i od razu dowiesz się, kiedy Aspose.Words zamienia brakującą czcionkę na zastępczą. W tym samouczku przeprowadzimy praktyczny przykład, który nie tylko przechwytuje te zamiany, ale także wyjaśnia *dlaczego* się odbywają.  
@@ -164,8 +160,3 @@ Właśnie dodałeś zabezpieczenie do swojego przepływu pracy **Aspose.Words**,
 - **Eksperymentuj z różnymi formatami dokumentów** (`.doc`, `.rtf`, `.html`), aby zobaczyć, jak każdy radzi sobie z brakującymi czcionkami.  
 
 Masz pytania lub nietypowy scenariusz? zostaw komentarz poniżej i powodzenia w kodowaniu!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

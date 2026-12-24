@@ -48,10 +48,6 @@ title: 如何使用 Java 在 Word 文件中插入指令按鈕
 url: /zh-hant/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文件中使用 Java 插入指令按鈕
 
 如果您需要在 Word 檔案中 **插入指令按鈕**，本教學將示範使用 Aspose.Words for Java 的完整解決方案。您將會看到如何新增表單控制項、設定其說明文字，並在不離開 IDE 的情況下設定按鈕名稱。  
@@ -218,8 +214,3 @@ public class InsertCommandButtonDemo {
 - [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並新增內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [在 Word 文件中插入下拉式方塊表單欄位](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [在 Word 文件中插入核取方塊表單欄位](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

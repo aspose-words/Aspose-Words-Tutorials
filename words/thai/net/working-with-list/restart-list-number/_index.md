@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เริ่มรายการใหม่อีกครั้ง
 
 ## การแนะนำ
@@ -129,17 +123,3 @@ builder.Document.Save(dataDir + "WorkingWithList.RestartListNumber.docx");
 ### จะเกิดอะไรขึ้นถ้าฉันต้องการที่จะดำเนินการนับหมายเลขต่อจากรายการก่อนหน้าแทนที่จะเริ่มใหม่?
 
 หากคุณต้องการดำเนินการนับหมายเลขต่อ คุณไม่จำเป็นต้องสร้างสำเนาของรายการ เพียงเพิ่มรายการลงในรายการเดิมต่อไป
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Manejar la sustitución de fuentes en Aspose.Words – Guía completa de 
 url: /es/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manejo de la sustitución de fuentes en Aspose.Words – Guía completa de programación
 
 ¿Alguna vez te has preguntado cómo **manejar la sustitución de fuentes** cuando un documento Word hace referencia a una fuente que no está instalada en el servidor? No estás solo. En muchas aplicaciones del mundo real —piense en generadores de facturas o servicios de informes automáticos— las fuentes faltantes provocan sustituciones silenciosas que arruinan el diseño.  
@@ -264,8 +260,3 @@ Hemos cubierto todo lo necesario para **manejar la sustitución de fuentes** en 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Group Shapes in Word with Java – Complete Step-by-Step Guide
 url: /java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Group Shapes in Word with Java – Complete Step-by-Step Guide
 
 If you need to **group shapes in Word** using Java, this guide has you covered. Whether you’re building a report generator or a dynamic template engine, grouping shapes makes your documents look polished and keeps related graphics together.
@@ -261,17 +257,10 @@ Hidden shapes are **not** printed by default in Word, which can be useful for wa
 * **Version guard** – If you ship a library that might run on older Aspose.Words versions, wrap the `setHidden` call in a try‑catch for `NoSuchMethodError` and fall back to the `WrapType.NONE` trick shown earlier.  
 * **Performance tip** – When generating thousands
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Rendering Shapes in Aspose.Words for Java](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

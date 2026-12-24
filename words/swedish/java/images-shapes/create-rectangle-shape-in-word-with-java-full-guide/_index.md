@@ -24,10 +24,6 @@ title: Skapa rektangelform i Word med Java – Fullständig guide
 url: /sv/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa rektangelform i Word med Java – Fullständig guide
 
 Har du någonsin behövt **skapa rektangelform** i ett Word‑dokument men inte vetat var du ska börja? Du är inte ensam—många utvecklare stöter på samma hinder när de först försöker rita grafik i Word programatiskt. Den goda nyheten? Med Aspose.Words för Java kan du enkelt lägga till en rektangel på en sida, ge den en fin skugga och spara filen på några sekunder. I den här handledningen går vi igenom exakt **hur man lägger till skugga**, **sätter skuggfärg** och **skapar Word‑dokument** från grunden.  
@@ -213,8 +209,3 @@ Nu när du vet **hur man lägger till skugga**, överväg att utforska dessa rel
 * **Hur man sätter skuggfärg** för textstycken – ger rubriker ett subtilt lyft.
 * **Skapa word dokument** med tabeller och bilder – kombinera former med annat innehåll.
 * **Hur man skapar form**‑animationer med Words inbyggda verktyg
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

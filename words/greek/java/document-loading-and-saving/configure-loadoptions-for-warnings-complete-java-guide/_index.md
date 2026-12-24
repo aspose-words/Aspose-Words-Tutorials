@@ -32,10 +32,6 @@ title: Διαμόρφωση LoadOptions για Προειδοποιήσεις �
 url: /el/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση LoadOptions για Προειδοποιήσεις – Πλήρης Οδηγός Java
 
 Έχετε χρειαστεί ποτέ να **διαμορφώσετε LoadOptions για προειδοποιήσεις** όταν ανοίγετε ένα έγγραφο Word με το Aspose.Words for Java; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το πρόβλημα όταν μια ελλιπής γραμματοσειρά αντικαθίσταται σιωπηρά, αφήνοντας το τελικό PDF να φαίνεται εκτός μάρκας. Το καλό νέο; Με την προσθήκη μιας **Java warning callback** στα `LoadOptions` σας, μπορείτε να πιάσετε κάθε ειδοποίηση αντικατάστασης γραμματοσειράς τη στιγμή που συμβαίνει.
@@ -253,7 +249,6 @@ public class FontSubstitutionDemo {
 
 ![Διάγραμμα που δείχνει τη ροή διαμόρφωσης LoadOptions για προειδοποιήσεις, φόρτωσης εγγράφου, σύλληψης συμβάντων αντικατάστασης γραμματοσειράς, και αποθήκευσης του αποτελέσματος](configure-loadoptions-for-warnings-diagram.png "Configure LoadOptions for warnings flow")
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -261,8 +256,3 @@ public class FontSubstitutionDemo {
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

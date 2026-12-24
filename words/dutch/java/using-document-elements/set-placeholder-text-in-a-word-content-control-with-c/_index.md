@@ -38,10 +38,6 @@ title: Stel placeholdertekst in een Word‑inhoudsbesturingselement in met C#
 url: /nl/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Placeholder‑tekst instellen in een Word‑inhoudsbesturingselement met C#
 
 Als je **placeholder‑tekst instellen** in een Word‑document programmeermatig wilt, laat deze gids je precies zien hoe je dat doet. Met Aspose.Words for .NET kun je een aangepast label maken, een platte‑tekst besturingselement invoegen, en een placeholder aan het label toevoegen zodat het document klaar is voor gebruikersinvoer.
@@ -234,8 +230,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

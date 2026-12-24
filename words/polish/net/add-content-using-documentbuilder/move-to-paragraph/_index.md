@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przejdź do akapitu w dokumencie Word
 
 ## Wstęp
@@ -100,15 +94,3 @@ Tak, Aspose.Words dla .NET wymaga licencji dla pełnej funkcjonalności. Możesz
 
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację?
 Szczegółową dokumentację można znaleźć [Tutaj](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

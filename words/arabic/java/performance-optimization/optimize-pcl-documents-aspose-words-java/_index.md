@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين مستندات PCL باستخدام Aspose.Words لـ Java: دليل شامل
 
 ## مقدمة
@@ -205,13 +198,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/PclSaveOptions.GetPreservedPaperTrayInformation.
 **الخطوات التالية:**
 - قم بتجربة ميزات Aspose.Words الأخرى لتحسين سير عمل معالجة المستندات لديك بشكل أكبر.
 - استكشف إمكانيات التكامل مع أنظمة أخرى مثل قواعد البيانات أو تطبيقات الويب لإنشاء مستندات ديناميكية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

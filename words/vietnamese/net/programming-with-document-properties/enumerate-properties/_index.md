@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liệt kê các thuộc tính
 
 ## Giới thiệu
@@ -121,15 +115,3 @@ Có, Aspose.Words hỗ trợ nhiều ngôn ngữ .NET bao gồm VB.NET.
 
 ### Tôi có thể tìm thêm ví dụ ở đâu?
 Kiểm tra các [Aspose.Words cho tài liệu .NET](https://reference.aspose.com/words/net/) để biết thêm ví dụ và thông tin chi tiết.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

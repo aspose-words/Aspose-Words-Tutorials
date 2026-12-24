@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İçerik Çıkarımı ve İşleme
 
 ## Aspose.Words'de İçerik Çıkarma ve İşleme Giriş Eğitimleri
@@ -48,13 +42,3 @@ Python için Aspose.Words kullanarak Word belgelerinde gelişmiş bul ve değiş
 Python için Aspose.Words'ü kullanarak Word belgelerindeki içerikleri nasıl etkili bir şekilde kaldıracağınızı ve iyileştireceğinizi öğrenin. Kaynak kod örnekleriyle adım adım kılavuz.
 ### [DOCX'ten Görüntü Dışa Aktarma İçin Geri Çağırma Ayarlama](./how-to-set-callback-for-exporting-images-from-docx/)
 Python için Aspose.Words'ü kullanarak DOCX dosyalarından görüntüleri dışa aktarırken geri çağırma (callback) nasıl ayarlanır öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

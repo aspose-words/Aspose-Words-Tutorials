@@ -24,10 +24,6 @@ title: Сохранить docx как txt – экспорт уравнени�
 url: /ru/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как txt – Экспорт уравнений Word в LaTeX
 
 Задумывались ли вы когда‑нибудь, как **save docx as txt** без потери математики, которую вы тщательно вводили в Word? Вы не одиноки. Многие разработчики нуждаются в том, чтобы выгрузить файл Word в обычный текст, сохранив при этом читаемость уравнений, а обычный способ копировать‑вставлять просто искажает символы.  
@@ -211,8 +207,3 @@ mvn compile exec:java -Dexec.mainClass=TxtMathExport
 Если возникнут проблемы, оставьте комментарий ниже или проверьте официальную документацию Aspose — она удивительно подробна и содержит десятки реальных сценариев.
 
 Счастливого кодинга и наслаждайтесь простотой преобразования насыщенных файлов Word в лёгкий текст, готовый к LaTeX!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

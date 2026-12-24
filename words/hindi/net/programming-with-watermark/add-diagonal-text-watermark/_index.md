@@ -65,23 +65,11 @@ og_description: मिनटों में अपने फ़ॉन्ट क
 og_image_alt: Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में कस्टम फ़ॉन्ट के साथ डायगोनल टेक्स्ट वॉटरमार्क जोड़ने का तरीका दर्शाने वाला गाइड।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में कस्टम फ़ॉन्ट के साथ डायगोनल टेक्स्ट वॉटरमार्क बनाएं।
 यह ट्यूटोरियल आपको एक नया Word दस्तावेज़ बनाने, अपनी चुनी हुई फ़ॉन्ट सेटिंग्स के साथ डायगोनल टेक्स्ट वॉटरमार्क कॉन्फ़िगर करने, इसे Document.Watermark.SetText API के माध्यम से लागू करने, और परिणाम को .docx फ़ाइल के रूप में सहेजने की प्रक्रिया से ले जाता है। अंत तक आपके पास एक पेशेवर वॉटरमार्क किया हुआ दस्तावेज़ होगा जो आपके ब्रांडिंग या स्वामित्व को दर्शाता है। चरण‑दर‑चरण कोड किसी भी .NET प्रोजेक्ट में कॉपी करने के लिए तैयार है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: Word वॉटरमार्क के लिए अपनी डिफ़�
 
 **Q: क्या नया फ़ाइल बनाने के बजाय मौजूदा `.docx` फ़ाइल में वॉटरमार्क जोड़ना संभव है?**  
 A: `Document document = new Document("Existing.docx");` के साथ मौजूदा फ़ाइल लोड करें, फिर `TextWatermarkOptions` को कॉन्फ़िगर करें और दिखाए अनुसार `document.Watermark.SetText` को कॉल करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

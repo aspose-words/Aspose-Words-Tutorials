@@ -22,10 +22,6 @@ title: Cách ghi lại cảnh báo – Cấu hình tùy chọn tải cho phông 
 url: /vi/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách ghi nhận cảnh báo – cấu hình tùy chọn tải cho phông chữ thiếu
 
 Bạn đã bao giờ tự hỏi **cách ghi nhận cảnh báo** xuất hiện khi một tài liệu cố gắng sử dụng phông chữ mà bạn chưa cài đặt không? Đây là một tình huống khiến nhiều nhà phát triển làm việc với các thư viện xử lý văn bản gặp khó khăn, đặc biệt khi bạn cần **phát hiện phông chữ thiếu** trước khi chúng làm hỏng quy trình xuất PDF của bạn.  
@@ -226,8 +222,3 @@ Hãy tiến tới bước tiếp theo bằng cách tích hợp logic này vào q
 - **Automate testing** – write unit tests that load documents with known missing fonts and assert that the warning list contains the expected messages.  
 
 Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng cải tiến, đừng ngần ngại để lại bình luận. Chúc bạn lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

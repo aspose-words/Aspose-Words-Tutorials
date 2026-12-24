@@ -23,10 +23,6 @@ title: Aspose.Words로 docx를 PDF로 저장하기 – 완전 C# 가이드
 url: /ko/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 pdf로 저장 – 완전한 C# 튜토리얼
 
 문서 파일을 **save docx as pdf** 해야 할 때, 어떤 라이브러리를 사용해야 깨끗하고 접근 가능한 결과를 얻을 수 있을지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 **convert word to pdf** 하면서 PDF/UA 표준을 준수하는 데 벽에 부딪히곤 합니다.  
@@ -250,8 +246,3 @@ A: `Paragraph.ParagraphFormat.StructureTag`를 사용해 저장하기 전에 의
 코딩을 즐기세요, 그리고 여러분의 PDF가 언제나 접근 가능하길 바랍니다! 🚀
 
 ![save docx as pdf example](/images/save-docx-as-pdf.png){alt="Aspose.Words를 사용하여 docx를 pdf로 저장하는 예시"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

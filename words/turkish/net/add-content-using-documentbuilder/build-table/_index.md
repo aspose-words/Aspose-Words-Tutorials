@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Tablo Oluşturma
 
 ## giriiş
@@ -143,14 +137,3 @@ Tablolar oluşturmanın yanı sıra Aspose.Words, metin, resim, stiller ve diğe
 
 ### Sorun yaşarsam nereden yardım alabilirim?
 Desteğe ihtiyacınız varsa, şuraya göz atın: [Aspose.Words forumu](https://forum.aspose.com/c/words/8) Sorularınızı sorabileceğiniz ve topluluktan ve Aspose geliştiricilerinden yardım alabileceğiniz bir yer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

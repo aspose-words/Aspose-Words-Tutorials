@@ -69,10 +69,6 @@ title: Kreisdiagramm mit benutzerdefinierter Größe, Datenbeschriftungen und Dr
 url: /de/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreisdiagramm mit benutzerdefinierter Größe, Datenbeschriftungen und Drehung in Java
 
 Wenn Sie in Java **create pie chart** benötigen, führt Sie diese Anleitung durch den gesamten Prozess. Sie lernen, wie Sie **set chart size** festlegen, **show percentages pie chart** aktivieren, **data labels pie chart** hinzufügen und **rotate pie chart slice**, sodass das erste Segment bei einem Winkel von 45 Grad beginnt.
@@ -248,8 +244,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein pie chart in Word einfügt – Datenbeschriftungsprozentsatz hinzufügen](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Wie man ein pie chart Segment in Java explodiert – Aspose.Words Diagramm‑Tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Pie Chart in Java einfügen – Explodieren, Drehen & Hervorheben von Segmenten](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

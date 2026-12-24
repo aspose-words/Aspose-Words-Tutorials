@@ -10,12 +10,6 @@ url: /nl/java/document-loading-and-saving/saving-documents-as-text-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een platte tekstbestand met Aspose.Words voor Java
 
 ## Introductie tot het opslaan van documenten als tekstbestanden in Aspose.Words voor Java
@@ -185,11 +179,3 @@ Ja, je kunt een `OutputStream` doorgeven aan `doc.save(outputStream, saveOptions
 **Laatst bijgewerkt:** 2025-12-24  
 **Getest met:** Aspose.Words for Java 24.12 (latest)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

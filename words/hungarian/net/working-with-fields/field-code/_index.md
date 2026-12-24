@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mezőkód
 
 ## Bevezetés
@@ -124,14 +118,3 @@ Az Aspose.Words különféle mezőtípusokat támogat, például könyvjelzőket
 ### Hol találok több információt az Aspose.Words-ről?
 
 Részletes dokumentációért, oktatóanyagokért és támogatásért látogassa meg a következő weboldalt: [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/), [Letöltési oldal](https://releases.aspose.com/words/net/), vagy [Támogatási fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

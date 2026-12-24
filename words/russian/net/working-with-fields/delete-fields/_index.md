@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить поля
 
 ## Введение
@@ -109,15 +103,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 
 ### Где я могу найти дополнительные ресурсы и поддержку для Aspose.Words?
 Посетите [Документация API Aspose.Words для .NET](https://reference.aspose.com/words/net/) и [Форум Aspose.Words](https://forum.aspose.com/c/words/8) для дальнейшей помощи.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

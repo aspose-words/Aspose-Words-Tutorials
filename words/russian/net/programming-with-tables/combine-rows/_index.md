@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединить ряды
 
 ## Введение
@@ -121,14 +115,3 @@ doc.Save(dataDir + "WorkingWithTables.CombineRows.docx");
 ### Где я могу получить помощь, если у меня возникнут проблемы?
 
 The [Форум поддержки Aspose.Words](https://forum.aspose.com/c/words/8) — это отличное место, где можно получить помощь и найти решения распространенных проблем.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

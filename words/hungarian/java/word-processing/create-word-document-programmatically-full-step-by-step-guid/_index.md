@@ -63,10 +63,6 @@ title: Word-dokumentum létrehozása programozottan – Teljes lépésről‑lé
 url: /hu/java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum programozott létrehozása – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **create Word document programmatically**-ra, de nem tudtad, hol kezdjed? Nem vagy egyedül – a legtöbb fejlesztő ugyanabba a falba ütközik, amikor először próbálja automatizálni az Office fájlokat. A jó hír? Néhány C# sorral és a megfelelő könyvtárral létrehozhatsz egy .docx-et, beilleszthetsz egy content control-t, és elmentheted bármelyik mappába a lemezen.
@@ -256,8 +252,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Új Word dokumentum létrehozása](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Word dokumentum létrehozása táblázattal az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/build-table/)
 - [Word dokumentum létrehozása tartalomjegyzékkel .NET‑ben](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

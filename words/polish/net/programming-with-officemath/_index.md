@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów za pomocą Officemath
 
 Samouczki Aspose.Words for .NET dotyczące przetwarzania słów za pomocą OfficeMath poprowadzą Cię przez korzystanie z funkcji OfficeMath do manipulowania i formatowania równań matematycznych w dokumentach Word. Dowiesz się, jak tworzyć, modyfikować i usuwać równania matematyczne, a także jak stosować określone style i formatowanie. Te samouczki zapewnią Ci dogłębne zrozumienie manipulowania równaniami matematycznymi w dokumentach Word.
@@ -35,13 +29,3 @@ Samouczki Aspose.Words for .NET dotyczące przetwarzania słów za pomocą Offic
 
 | [Zapisz Office Math LaTeX – Eksportuj równania Word do LaTeX w C#](./save-office-math-latex-export-word-equations-to-latex-in-c/) | Dowiedz się, jak wyeksportować równania Office Math z dokumentu Word do formatu LaTeX przy użyciu C#. |
 | [Jak wyeksportować LaTeX z Word – Kompletny przewodnik programistyczny](./how-to-export-latex-from-word-complete-programming-guide/) | Dowiedz się, jak wyeksportować równania LaTeX z dokumentu Word przy użyciu Aspose.Words dla .NET w pełnym przewodniku programistycznym. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

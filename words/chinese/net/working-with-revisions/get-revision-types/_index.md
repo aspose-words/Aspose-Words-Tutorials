@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取单词的修订类型
 
 ## 介绍
@@ -109,14 +103,3 @@ for (int i = 0; i < paragraphs.Count; i++)
 ### 我可以在非商业项目中使用 Aspose.Words for .NET 吗？
 
 是的，Aspose.Words for .NET 可用于商业和非商业项目，但请务必检查许可条款。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

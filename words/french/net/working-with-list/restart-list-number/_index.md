@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Numéro de liste de redémarrage
 
 ## Introduction
@@ -129,17 +123,3 @@ En effet ! Chaque niveau de liste peut avoir ses propres paramètres de formata
 ### Que faire si je souhaite continuer la numérotation à partir d’une liste précédente au lieu de recommencer ?
 
 Si vous souhaitez poursuivre la numérotation, inutile de créer une copie de la liste. Continuez simplement à ajouter des éléments à la liste d'origine.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

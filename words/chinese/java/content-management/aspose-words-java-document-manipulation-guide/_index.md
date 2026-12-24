@@ -11,12 +11,6 @@ url: /zh/java/content-management/aspose-words-java-document-manipulation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 设置页面背景颜色
 
 在本教程中，您将学习 **如何使用 Aspose.Words for Java 设置页面背景颜色**，并探索相关任务，如 **更改 Word 文档的页面颜色**、**合并文档章节**、**创建文档背景图片**以及**从文档中导入章节**。完成后，您将拥有一套可靠的、可用于生产环境的工作流，以编程方式自定义 Word 文件的外观和结构。
@@ -266,11 +260,3 @@ public class SetBackgroundShape {
 **最后更新：** 2025-11-26  
 **测试环境：** Aspose.Words for Java 25.3  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

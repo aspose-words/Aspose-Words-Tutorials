@@ -53,10 +53,6 @@ title: Aspose.Wordsで複数のWord文書を生成する
 url: /ja/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用した複数の Word ドキュメントの生成
 
 C# で **複数の Word ドキュメントを生成** する必要がある場合、Aspose.Words はファイル処理の定型コードを削減する簡潔な API を提供します。請求書システムを構築している場合や、個別のレターを作成する必要がある場合でも、このガイドでは **テンプレートから請求書を作成** し、**バッチで Word ファイルを生成** する方法を数行のコードで示します。
@@ -244,8 +240,3 @@ Parallel.ForEach(mergedDocument.Split(), (singleInvoice, state, index) =>
 - [Aspose.Words を使用した Word ドキュメントへのコンテンツの追加と前置](/words/english/net/document-sections/append-section-content/)
 - [Aspose.Words for Java を使用した複数の Word ファイルの結合](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [Aspose.Words for .NET を使用した Word ドキュメントの行書式設定の適用](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

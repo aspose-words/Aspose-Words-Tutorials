@@ -49,10 +49,6 @@ title: Cách lưu Word thành PDF bằng Aspose Words – hướng dẫn từn
 url: /vi/python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Word thành PDF với Aspose Words – hướng dẫn từng bước
 
 Nếu bạn cần **lưu Word thành PDF** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose Words cho Python. Dù bạn đang xây dựng dịch vụ xử lý hàng loạt hay một nút xuất khẩu một cú nhấp, giải pháp dưới đây cho phép bạn chuyển đổi docx sang pdf chỉ trong vài dòng mã.
@@ -211,8 +207,3 @@ Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt ch
 
 - [Lưu Word thành PDF với Aspose.Words – Hướng dẫn C# đầy đủ](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Lưu Word thành PDF với Aspose Words – Hướng dẫn C# đầy đủ](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

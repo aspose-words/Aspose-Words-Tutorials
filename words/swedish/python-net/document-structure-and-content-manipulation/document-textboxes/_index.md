@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbättra visuellt innehåll med textrutor i Word-dokument
-
 
 Textrutor är en kraftfull funktion i Word-dokument som låter dig skapa visuellt tilltalande och organiserade innehållslayouter. Med Aspose.Words för Python kan du ta din dokumentgenerering till nästa nivå genom att sömlöst integrera textrutor i dina dokument. I den här steg-för-steg-guiden kommer vi att utforska hur man förbättrar visuellt innehåll med textrutor med hjälp av Aspose.Words Python API.
 
@@ -131,13 +124,3 @@ Absolut! Du kan infoga hyperlänkar i textrutans innehåll för att ge ytterliga
 Ja, du kan kopiera en textruta från ett dokument och klistra in den i ett annat med hjälp av `builder.insert_node` metod.
 
 Med Aspose.Words för Python har du verktygen för att skapa visuellt tilltalande och välstrukturerade dokument som integrerar textrutor sömlöst. Experimentera med olika stilar, layouter och innehåll för att förbättra effekten av dina Word-dokument. Lycka till med dokumentdesignen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

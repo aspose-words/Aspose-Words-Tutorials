@@ -7,15 +7,7 @@ weight: 12
 url: /python-net/document-combining-and-comparison/document-ranges/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Navigating Document Ranges for Precision Editing
-
 
 ## Introduction
 
@@ -160,14 +152,3 @@ You can navigate to each section's headers and footers individually using the ap
 ### Where can I access Aspose.Words for Python documentation?
 
 For detailed documentation and references, visit [here](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

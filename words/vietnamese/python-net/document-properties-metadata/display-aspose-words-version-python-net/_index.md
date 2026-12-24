@@ -5,9 +5,7 @@
 "url": "/vi/python-net/document-properties-metadata/display-aspose-words-version-python-net/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Cách hiển thị phiên bản Aspose.Words trong Python và .NET
 
 ## Giới thiệu
@@ -146,7 +144,3 @@ A: Sử dụng `pip install --upgrade aspose-words` trong dòng lệnh của b�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/words/10)
 
 Với những công cụ này, bạn sẽ được trang bị đầy đủ để quản lý cài đặt Aspose.Words của mình một cách hiệu quả. Chúc bạn viết code vui vẻ!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

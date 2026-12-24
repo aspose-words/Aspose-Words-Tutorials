@@ -31,10 +31,6 @@ title: IWarningCallback Nasıl Kullanılır – Aspose.Words ile Eksik Yazı Tip
 url: /tr/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile IWarningCallback Nasıl Kullanılır – Eksik Yazı Tiplerini Algılayın
 
 **IWarningCallback** kullanımı, Aspose.Words ile çalışırken bir DOCX dosyasındaki **eksik yazı tiplerini algılamak** için çok önemlidir. Bu rehberde, IWarningCallback’i kullanarak yazı tipi ikame uyarılarını yakalamanın tam bir kopyala‑yapıştır örneğini, neden önemli olduğunu ve uyarıları yakaladıktan sonra ne yapmanız gerektiğini adım adım göstereceğiz.
@@ -212,15 +208,8 @@ Artık daha sonra incelenebilecek bir denetim izi oluşturmuş olursunuz; bu da 
 
 Kendi projenizde deneyin—artık gizemli bozuk metinler yok, sadece net ve eyleme dönüştürülebilir tanılar. İyi kodlamalar!
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

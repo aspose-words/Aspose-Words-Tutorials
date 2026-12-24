@@ -59,10 +59,6 @@ title: حفظ Word كملف PDF – تحويل الأشكال إلى داخل ا
 url: /ar/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Word كـ PDF – تحويل الأشكال إلى داخلية باستخدام Aspose.Words
 
 هل تساءلت يومًا كيف **تحفظ Word كـ PDF** مع الحفاظ على تلك الأشكال العائمة المزعجة في المكان الذي تريدها بالضبط؟ لست وحدك—العديد من المطورين يواجهون مشكلة عندما يحتوي ملف DOCX على صور أو صناديق نصية أو مخططات وينتهي به الأمر بمحتوى غير محاذٍ في ملف PDF الناتج.  
@@ -221,8 +217,3 @@ doc = aw.Document(source_path, load_opts)
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

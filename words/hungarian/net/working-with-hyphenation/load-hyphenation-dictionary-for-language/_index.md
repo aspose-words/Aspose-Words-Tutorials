@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kötőjel-szótár betöltése a nyelvhez
 
 ## Bevezetés
@@ -117,14 +111,3 @@ Az Aspose.Words támogatja a dokumentumok mentését különféle formátumokban
 ### Szükségem van licencre az Aspose.Words használatához?
 
 Igen, az Aspose.Words teljes funkcionalitásához licenc szükséges. Megvásárolhatja a licencet. [itt](https://purchase.aspose.com/buy) vagy szerezz ideiglenes jogosítványt [itt](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

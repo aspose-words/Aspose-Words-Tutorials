@@ -80,10 +80,6 @@ title: Come impostare la posizione del pulsante in un documento Word con Java
 url: /it/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la posizione del pulsante in un documento Word con Java
 
 Se hai bisogno di **impostare la posizione del pulsante** all'interno di un file Word, questa guida ti mostra una soluzione completa e eseguibile. Che tu stia creando un modello che richiede l'interazione dell'utente o automatizzando un modulo, imparerai esattamente **come inserire un pulsante** usando Aspose.Words per Java e controllarne il posizionamento.
@@ -293,8 +289,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare campi modulo e aggiungere contenuti usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aggiungere un campo modulo Combo Box a un documento Word con Aspose.Words per .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Come caricare documenti Word con Aspose.Words Java: Guida completa](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

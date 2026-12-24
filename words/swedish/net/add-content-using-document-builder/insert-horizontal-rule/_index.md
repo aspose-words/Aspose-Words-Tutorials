@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument med horisontell linje
 Det här exemplet visar hur man använder Aspose.Words för .NET för att skapa ett Word-dokument och lägga till en horisontell linje med hjälp av DocumentBuilder. Följ stegen nedan för att lära dig hur du formaterar dina dokument effektivt.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 1. Installera Aspose.Words: Använd NuGet-pakethanteraren i Visual Studio.
    - Öppna ditt projekt i Visual Studio.
@@ -35,17 +23,6 @@ Det här exemplet visar hur man använder Aspose.Words för .NET för att skapa 
    using Aspose.Words.Drawing;
    ```
 
-
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

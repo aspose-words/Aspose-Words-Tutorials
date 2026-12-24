@@ -59,10 +59,6 @@ title: Créer un document Word vierge et ajouter une ombre à une forme – Tuto
 url: /fr/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge et ajouter une ombre à une forme – Tutoriel complet
 
 Vous avez déjà eu besoin de **créer un document Word vierge** puis de faire ressortir une forme avec une ombre subtile ? Vous n'êtes pas le seul. Dans de nombreux rapports, flyers ou tableaux de bord internes, un peu de profondeur peut transformer un rectangle plat en un repère visuel qui attire l'œil.  
@@ -247,12 +243,6 @@ Vous avez une variante que vous avez essayée ? Laissez un commentaire ci‑de
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

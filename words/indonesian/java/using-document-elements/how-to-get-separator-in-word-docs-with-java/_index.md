@@ -55,10 +55,6 @@ title: cara mendapatkan pemisah dalam dokumen Word dengan Java
 url: /id/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mendapatkan pemisah di dokumen Word dengan Java
 
 Jika Anda perlu **how to get separator** dari file Word, panduan ini menunjukkan langkah‑langkah tepatnya dalam Java. Anda akan belajar cara **load a Word document**, menemukan footnote pertama, mengambil karakter pemisahnya, dan **display footnote separator** di konsol.
@@ -298,8 +294,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Cara menghapus footer dari dokumen Word menggunakan Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

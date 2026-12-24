@@ -22,10 +22,6 @@ title: إنشاء مستند Word باستخدام Java – إضافة شكل م
 url: /ar/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word باستخدام Java – إضافة شكل مستطيل مع تأثير الظل
 
 هل احتجت يوماً إلى **create word document java** وجعل المستند يبدو أكثر احترافية؟ ربما تقوم بإنشاء مولد تقارير ولا يكفي أن يكون الصفحات عادية. الخبر السار؟ باستخدام Aspose.Words for Java يمكنك إضافة شكل مستطيل إلى المستند، إعطائه لونًا، وحتى إضافة ظل خفيف عليه—all in a handful of lines.
@@ -203,8 +199,3 @@ public class ShadowEffectDemo {
 ما الخطوة التالية؟ جرّب تراكب عدة أشكال، أو استكشف `ShadowStyle.ETCHED` للحصول على مظهر مختلف، أو اجمع ذلك مع توليد الجداول لبناء تقارير متكاملة. الإمكانيات محدودة فقط بخيالك (ورخصة Aspose التي تمتلكها).
 
 إذا واجهت أي صعوبات أو لديك أفكار لتطوير إضافي، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بجعل مستندات Word أقل رتابة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

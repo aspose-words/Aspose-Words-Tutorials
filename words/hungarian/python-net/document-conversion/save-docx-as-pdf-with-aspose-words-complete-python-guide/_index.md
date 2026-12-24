@@ -24,10 +24,6 @@ title: DOCX mentése PDF-ként az Aspose.Words segítségével – Teljes Python
 url: /hu/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse a docx-et pdf-be az Aspose.Words segítségével – Teljes Python útmutató
 
 Valaha szüksége volt **docx mentése pdf-be**, de nem tudta, melyik könyvtár tartja meg a elrendezést? Nem egyedül van—számos fejlesztő akad el, amikor Word dokumentumaik lebegő képeket vagy szövegdobozokat tartalmaznak. A jó hír, hogy az Aspose.Words for Python teljesen gondtalanul végzi a folyamatot, még akkor is, ha **word konvertálása pdf-be** kell, és minden alakzatot meg kell őrizni.
@@ -178,8 +174,3 @@ Most már egy szilárd, vég‑a‑végéig tartó megoldással rendelkezik a **
 Készen áll a következő kihívásra? Próbálja meg a DOCX‑et PDF‑be konvertálni egyedi oldal margókkal, beágyazott hiperhivatkozásokkal, vagy akár webszolgáltatásban valós időben generálni PDF‑eket. A lehetőségek végtelenek – kísérletezzen, törje össze a dolgokat, majd javítsa őket a most szerzett tudással.
 
 Boldog kódolást! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

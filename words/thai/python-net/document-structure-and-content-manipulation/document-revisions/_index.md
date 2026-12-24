@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การติดตามและตรวจสอบการแก้ไขเอกสาร
-
 
 การแก้ไขและติดตามเอกสารเป็นส่วนสำคัญของสภาพแวดล้อมการทำงานร่วมกัน Aspose.Words for Python มอบเครื่องมืออันทรงพลังเพื่ออำนวยความสะดวกในการติดตามและตรวจสอบการแก้ไขเอกสารอย่างมีประสิทธิภาพ ในคู่มือที่ครอบคลุมนี้ เราจะสำรวจวิธีการบรรลุผลดังกล่าวโดยใช้ Aspose.Words for Python ทีละขั้นตอน เมื่ออ่านบทช่วยสอนนี้จบ คุณจะเข้าใจอย่างถ่องแท้ว่าต้องผสานรวมความสามารถในการติดตามการแก้ไขเข้ากับแอปพลิเคชัน Python ของคุณอย่างไร
 
@@ -131,14 +124,3 @@ Aspose.Words สำหรับ Python ช่วยลดความซับ�
 ### ฉันจะยอมรับหรือปฏิเสธการแก้ไขโดยใช้โปรแกรมได้อย่างไร
 
 คุณสามารถทำซ้ำผ่านคอลเลกชันการแก้ไขและยอมรับหรือปฏิเสธการแก้ไขแต่ละครั้งด้วยโปรแกรมโดยใช้ฟังก์ชัน API ของ Aspose.Words
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: docx を txt に保存 – 方程式を LaTeX にエクスポート
 url: /ja/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に保存 – 数式を LaTeX にエクスポート
 
 Word ファイル内の数式が文字化けしてしまうのが心配で、**save docx as txt** が必要になったことはありませんか？ あなたは一人ではありません。Office Math オブジェクトを含む Word ファイルからプレーンテキストを抽出しようとすると、多くの開発者が同じ壁にぶつかります。良いニュースは、数行の C# と適切なオプションさえあれば、**convert equations to LaTeX** が可能で、残りの文書は普通のテキストになります。
@@ -219,8 +215,3 @@ class Program
 次は何をしますか？生成した `.txt` を LaTeX を理解できる Markdown プロセッサに流し込んだり、科学出版パイプラインに組み込んだりしてみましょう。また、同様のオプションオブジェクトを使って HTML や PDF へのエクスポートにも挑戦できます—Aspose なら手間なく実現できます。
 
 問題があれば下のコメント欄にご相談ください。コーディングを楽しみながら、Word をクリーンで検索可能なプレーンテキストに変換するシンプルさを体感してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

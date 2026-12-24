@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 移动到 Word 文档中的合并字段
 
 ## 介绍
@@ -127,14 +121,3 @@ Aspose.Words for .NET 是一个功能强大的库，允许开发人员使用 .NE
 
 ### 在哪里可以找到更多有关 Aspose.Words for .NET 的示例和支持？
 如需更多示例和支持，请访问 [Aspose.Words for .NET 论坛](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

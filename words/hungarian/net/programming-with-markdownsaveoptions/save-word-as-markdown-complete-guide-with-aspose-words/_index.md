@@ -61,10 +61,6 @@ title: Word mentése Markdown formátumba – Teljes útmutató az Aspose.Words 
 url: /hu/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése markdown formátumba – Teljes útmutató az Aspose.Words segítségével
 
 Valaha szükséged volt **Word mentésére markdown formátumba**, de nem tudtad, melyik API hívás oldja meg a feladatot? Nem vagy egyedül – a fejlesztők folyamatosan azt kérdezik, hogyan **konvertálhatók a docx fájlok markdownba** anélkül, hogy elveszítenék a formázási sajátosságokat, például az üres bekezdéseket.
@@ -276,8 +272,3 @@ Készen állsz, hogy beépítsd a saját projektedbe? Vedd a kódot, állítsd b
 
 - [Word konvertálása markdownba C#-ban – Teljes útmutató képek kinyerésével](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [docx konvertálása markdownba – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

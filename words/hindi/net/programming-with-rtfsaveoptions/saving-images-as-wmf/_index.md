@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवियों को Wmf के रूप में सहेजना
 
 ## परिचय
@@ -90,14 +84,3 @@ doc.Save(dataDir + "WorkingWithRtfSaveOptions.SavingImagesAsWmf.rtf", saveOption
 
 ### क्या .NET के लिए Aspose.Words हेतु कोई विशिष्ट सिस्टम आवश्यकताएँ हैं?
 Aspose.Words for .NET .NET Framework, .NET Core, और .NET Standard के साथ संगत है। सुनिश्चित करें कि आपका विकास वातावरण इन आवश्यकताओं को पूरा करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

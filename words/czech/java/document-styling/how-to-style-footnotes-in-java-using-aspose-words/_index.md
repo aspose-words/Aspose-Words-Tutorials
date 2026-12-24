@@ -49,10 +49,6 @@ title: Jak stylovat poznámky pod čarou v Javě pomocí Aspose.Words
 url: /cs/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak stylovat poznámky pod čarou v Javě pomocí Aspose.Words
 
 Pokud potřebujete stylovat poznámky pod čarou ve Word dokumentu pomocí Javy, tento návod vám ukáže **jak stylovat poznámky pod čarou** s Aspose.Words. Naučíte se, jak změnit oddělovač poznámek, upravit formátování oddělovače a uložit upravený dokument v několika přehledných krocích.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Change Cell Borders in Tables – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

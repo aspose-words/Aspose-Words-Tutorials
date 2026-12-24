@@ -22,10 +22,6 @@ title: custom image folder – Convert Word to Markdown with Aspose.Words
 url: /net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # custom image folder – Convert Word to Markdown with Aspose.Words
 
 Ever wondered how to **custom image folder** your Word‑to‑Markdown conversion so the pictures end up exactly where you want them? You’re not alone. Many developers hit a wall when the default Aspose.Words behavior scatters images in the same folder as the Markdown file, making project cleanup a nightmare.  
@@ -263,8 +259,3 @@ Feel free to experiment: swap `SaveFormat.Jpeg` for `SaveFormat.Png`, add a time
 ---
 
 *Ready for the next challenge?* Try chaining this conversion with a static‑site generator like Hugo or MkDocs to automate your documentation workflow. Or explore Aspose.Words’ **HTML** and **PDF** exporters for multi‑format publishing. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

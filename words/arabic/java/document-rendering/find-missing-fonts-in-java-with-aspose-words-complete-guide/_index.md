@@ -54,10 +54,6 @@ title: العثور على الخطوط المفقودة في جافا باست�
 url: /ar/java/document-rendering/find-missing-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العثور على الخطوط المفقودة في Java باستخدام Aspose.Words – دليل شامل
 
 هل تساءلت يومًا كيف **العثور على الخطوط المفقودة** في مستند Word قبل أن يفسد تخطيطك؟ لست وحدك—المطورون يواجهون باستمرار استبدالات صامتة للخطوط تُفسد ملفات PDF أو التقارير المطبوعة. الخبر السار هو أن Aspose.Words for Java يوفّر لك واجهة برمجة تطبيقات تشخيص مدمجة تجعل اكتشاف تلك الخطوط المفقودة أمرًا سهلًا.
@@ -198,8 +194,3 @@ for (String missingFont : missingFontsSet) {
 - [استخدام الخطوط في Aspose.Words لـ Java](/words/english/java/using-document-elements/using-fonts/)
 - [التقاط تحذيرات استبدال الخطوط في Java باستخدام Aspose.Words – دليل شامل](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [كيفية اكتشاف الخطوط في Aspose.Words – التعامل مع التحذيرات والإعدادات](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

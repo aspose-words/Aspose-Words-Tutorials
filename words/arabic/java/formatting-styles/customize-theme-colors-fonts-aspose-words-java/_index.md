@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تخصيص ألوان وخطوط السمات في Aspose.Words Java: دليل شامل
 
 ## مقدمة
@@ -182,14 +175,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/Themes.CustomColorsAndFonts.docx");
 - **نسخة تجريبية مجانية:** جرب الميزات قبل الشراء [هنا](https://releases.aspose.com/words/java/)
 - **طلب ترخيص مؤقت:** اختبار الميزات دون قيود [هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** احصل على المساعدة وشارك الأفكار مع المستخدمين الآخرين على [منتدى أسبوزي](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

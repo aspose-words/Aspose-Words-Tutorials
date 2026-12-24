@@ -36,10 +36,6 @@ title: Cara menginisialisasi DocumentBuilder untuk dokumen baru menggunakan Aspo
 url: /id/java/using-document-elements/how-to-initialize-documentbuilder-for-new-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menginisialisasi DocumentBuilder untuk dokumen baru menggunakan Aspose.Words
 
 Jika Anda perlu **menginisialisasi DocumentBuilder untuk dokumen baru** dalam proyek Java, tutorial ini menunjukkan langkah‑langkah tepatnya. Anda akan melihat cara membuat file Word kosong, menambahkan tombol perintah ActiveX, dan menyimpan hasilnya—semua dengan satu contoh kode yang berdiri sendiri.
@@ -204,8 +200,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Menambahkan watermark ke dokumen menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

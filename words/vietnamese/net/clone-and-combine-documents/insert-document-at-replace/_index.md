@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Tài Liệu Vào Thay Thế
 
 ## Giới thiệu
@@ -177,14 +171,3 @@ Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn
 
 ### Tôi có thể giữ nguyên định dạng của tài liệu đã chèn không?
 Vâng, `NodeImporter` Lớp này cho phép bạn chỉ định cách xử lý định dạng khi nhập các nút từ tài liệu này sang tài liệu khác.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

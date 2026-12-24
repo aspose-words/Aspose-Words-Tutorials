@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 转换段落中的字段
 
 ## 介绍
@@ -99,14 +93,3 @@ Aspose.Words for .NET 是一个功能强大的库，可用于以编程方式处�
 
 ### 取消链接字段后我可以恢复更改吗？
 不可以，一旦字段取消链接并转换为纯文本，就无法将其恢复回字段。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

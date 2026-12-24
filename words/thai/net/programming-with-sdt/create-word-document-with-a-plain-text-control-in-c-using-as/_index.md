@@ -51,10 +51,6 @@ title: สร้างเอกสาร Word ด้วยการควบค�
 url: /th/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง word document ด้วยการควบคุมข้อความธรรมดาใน C# โดยใช้ Aspose.Words
 
 หากคุณต้องการ **create word document** ที่มีฟิลด์แบบโต้ตอบ คู่มือนี้จะแสดงวิธี **insert plain text control** (Structured Document Tag หรือ SDT) โดยใช้ไลบรารี Aspose.Words. เมื่อจบบทเรียนคุณจะได้ไฟล์ `.docx` ที่ทำงานเต็มรูปแบบพร้อมกับการควบคุมเนื้อหาข้อความธรรมดาที่มีชื่อพร้อมรับข้อมูลจากผู้ใช้.
@@ -266,8 +262,3 @@ Document doc = new Document("Template.docx");
 - [สร้างเอกสาร Word เปล่าและแทรกการควบคุมเนื้อหาข้อความธรรมดาด้วย Aspose.Words สำหรับ .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [วิธีแทรกการควบคุมเนื้อหาข้อความธรรมดาในเอกสาร Word โดยใช้ Aspose.Words API สำหรับ .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [วิธีเพิ่มการควบคุมเนื้อหาและสร้างเอกสาร Word ด้วย Aspose – ฉบับสมบูรณ์](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

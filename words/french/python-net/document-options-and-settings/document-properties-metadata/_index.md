@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propriétés du document et gestion des métadonnées
-
 
 ## Introduction aux propriétés et métadonnées des documents
 
@@ -148,14 +141,3 @@ Pour protéger les informations sensibles dans les métadonnées, vous pouvez su
 - Utilisez des propriétés personnalisées pour un contexte supplémentaire.
 - Révisez et mettez à jour régulièrement les métadonnées.
 - Protégez les informations sensibles contenues dans les métadonnées.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

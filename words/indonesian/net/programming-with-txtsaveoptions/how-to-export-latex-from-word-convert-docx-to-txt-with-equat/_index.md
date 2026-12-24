@@ -26,10 +26,6 @@ title: Cara Mengekspor LaTeX dari Word – Mengonversi DOCX ke TXT dengan Persam
 url: /id/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor LaTeX dari Word – Mengonversi DOCX ke TXT dengan Persamaan
 
 Pernah bertanya-tanya **cara mengekspor LaTeX** dari dokumen Word tanpa menyalin setiap rumus secara manual? Anda bukan satu-satunya. Kebanyakan pengembang menemui kendala ketika mereka harus mengambil persamaan dari *.docx* dan memasukkannya ke dalam pipeline yang mendukung LaTeX.  
@@ -218,8 +214,3 @@ Siap untuk tantangan berikutnya? Coba **menyimpan docx sebagai txt** untuk dokum
 ---
 
 ![Diagram yang menunjukkan alur: DOCX → Aspose.Words → TXT dengan persamaan LaTeX](https://example.com/flow-diagram.png "diagram alur cara mengekspor latex")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

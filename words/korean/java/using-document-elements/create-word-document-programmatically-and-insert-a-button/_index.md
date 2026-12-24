@@ -34,10 +34,6 @@ title: 워드 문서를 프로그래밍 방식으로 생성하고 버튼 삽입
 url: /ko/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워드 문서를 프로그래밍 방식으로 생성하고 버튼 삽입
 
 If you need to **create word document programmatically**, Aspose.Words provides a fluent API that lets you add interactive controls such as a CommandButton. This tutorial also explains **how to use DocumentBuilder**, how to **save word document button**, and how to **set command button caption** so the button appears exactly as you expect inside the .docx file.
@@ -226,8 +222,3 @@ The following tutorials cover closely related topics that build on the technique
 - [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words for .NET을 사용해 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words를 사용해 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

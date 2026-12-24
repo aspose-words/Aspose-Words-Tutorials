@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 폴더 여러 폴더 설정
 
 ## 소개
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersMultipleFolders.pdf");
 
 ### 내 문서에 어떤 글꼴이 사용되었는지 어떻게 확인할 수 있나요?
 당신은 사용할 수 있습니다 `FontSettings.GetFontsSources` 현재 문서에 설정된 글꼴 소스를 검색하고 검사하는 방법입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

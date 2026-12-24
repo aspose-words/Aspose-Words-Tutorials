@@ -12,12 +12,6 @@ url: /es/java/annotations-comments/aspose-words-java-comment-management-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar comentarios Java con Aspose.Words
 
 Administrar comentarios programáticamente en un documento Word puede sentirse como navegar en un laberinto, especialmente cuando necesitas **how to add comment java** de manera limpia y repetible. En este tutorial recorreremos el proceso completo de agregar comentarios, responder, imprimir, eliminar, marcar como completado e incluso extraer marcas de tiempo UTC, todo con Aspose.Words for Java. Al final también sabrás **how to delete comment replies** cuando necesites ordenar un documento.
@@ -212,11 +206,3 @@ A: Itera a través de la colección de comentarios, extrae propiedades (autor, t
 **Última actualización:** 2025-11-25  
 **Probado con:** Aspose.Words for Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: สร้าง PDF ที่เข้าถึงได้ใน Java �
 url: /th/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้ใน Java – คู่มือการทำแท็กเต็มรูปแบบ
 
 เคยสงสัยไหมว่าจะแบบ **create accessible PDF** อย่างไรโดยตรงจากโค้ด Java? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากต้องรองรับผู้ใช้ที่พึ่งพาโปรแกรมอ่านหน้าจอ และความแตกต่างระหว่าง PDF ธรรมดากับ PDF ที่เข้าถึงได้อาจใหญ่โตมาก ในบทแนะนำนี้เราจะอธิบาย **how to tag PDF for accessibility**, แสดงให้คุณเห็น **how to create tagged PDF** ด้วย Aspose PDF for Java, และเปิดเผยขั้นตอนที่แน่นอนเพื่อ **add accessibility tags to PDF** เพื่อให้ผู้อ่านทุกคนได้รับข้อมูลเดียวกัน.
@@ -207,15 +203,8 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## ตัวอย่างทำงานเต็มรูปแบบ (พร้อมคัดลอก‑วาง)
 
-
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้าง PDF ที่เข้าถึงได้จาก Word – แปลงเป็น PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือฉบับสมบูรณ์](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

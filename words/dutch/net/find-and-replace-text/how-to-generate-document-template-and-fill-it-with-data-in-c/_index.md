@@ -34,10 +34,6 @@ title: Hoe een documenttemplate te genereren en te vullen met gegevens in C#
 url: /nl/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een documenttemplate te genereren en te vullen met gegevens in C#
 
 Als je **documenttemplates** moet genereren die hergebruikt kunnen worden voor facturen, contracten of rapporten, laat deze gids je precies zien hoe. Je leert **word‑templates** placeholders te **populeren**, ze te vervangen door echte waarden, en uiteindelijk **docx‑templates** programmatisch te **vullen**.
@@ -217,7 +213,6 @@ Experimenteer met deze variaties om een volledig uitgeruste documentgeneratie‑
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -225,8 +220,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Word‑document - Tekst zoeken en vervangen](/words/english/net/find-and-replace-text/)
 - [Word‑document genereren](/words/english/java/word-processing/generate-word-document/)
 - [Beschadigde DOCX herstellen – Word‑document openen en laden](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

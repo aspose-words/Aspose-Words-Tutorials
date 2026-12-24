@@ -21,10 +21,6 @@ title: Schaduw toevoegen aan vorm in Word – Complete Aspose.Words‑gids
 url: /nl/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schaduw toevoegen aan vorm in Word – Complete Aspose.Words-gids
 
 Heb je ooit **schaduw aan een vorm** moeten toevoegen in een Word‑document, maar wist je niet waar te beginnen? Je bent niet de enige—ontwikkelaars vragen vaak *hoe je de schaduwkleur in Word kunt wijzigen* wanneer ze dat extra visuele effect willen.  
@@ -247,8 +243,3 @@ Klaar voor de volgende uitdaging? Probeer verschillende kleuren toe te passen op
 Als je deze gids nuttig vond, deel hem dan met teamgenoten, geef een ster aan de Aspose.Words‑repo, of laat een reactie achter met je eigen experimenten. Veel programmeerplezier!  
 
 ![Word‑vorm met blauwe schaduw – voorbeeld van schaduw toevoegen aan vorm](https://example.com/images/shape-shadow.png "voorbeeld van schaduw toevoegen aan vorm")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

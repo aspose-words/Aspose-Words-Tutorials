@@ -22,10 +22,6 @@ title: 如何設定 LLM – 使用 AI 替換 DOCX 文字
 url: /zh-hant/java/ai-machine-learning-integration/how-to-configure-llm-replace-text-in-docx-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何設定 LLM – 使用 AI 替換 DOCX 文字
 
 有沒有想過 **如何設定 LLM** 讓它能為你編輯 Word 檔案？你並不是唯一有此疑問的人。許多開發者在需要以程式方式取代 `.docx` 內的字句卻不想開啟 Microsoft Word 時，常常卡關。好消息是，只要有本地 LLM 加上一個小型 Document AI 包裝器，你就能用幾行 Java 代碼在 DOCX 檔案中替換文字。
@@ -223,8 +219,3 @@ mvn exec:java -Dexec.mainClass="com.example.ReplaceInDocx"
 - **批次處理**：遍歷資料夾中的多個 DOCX 檔案，套用相同的取代作業。  
 
 以上皆建立在相同的 `AiModelConfig` 與 `DocumentAi` 基礎上，無需從頭開始。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

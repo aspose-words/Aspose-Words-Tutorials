@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Többszintű listaformázás Word dokumentumban
 
 ## Bevezetés
@@ -137,15 +131,3 @@ A behúzás szintjét dinamikusan módosíthatja a következő használatával: 
 
 ### Létrehozhatok többszintű listákat más dokumentumformátumokban, például PDF-ben?
 Igen, az Aspose.Words támogatja a dokumentumok mentését különféle formátumokban, beleértve a PDF-et is, a formázás megőrzésével.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

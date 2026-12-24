@@ -35,10 +35,6 @@ title: วิธีกู้ไฟล์ docx ที่เสียหายด�
 url: /th/python/document-operations/how-to-recover-corrupted-docx-files-with-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกู้คืนไฟล์ docx ที่เสียหายด้วย Aspose.Words for Python
 
 หากคุณต้องการ **กู้คืนไฟล์ docx ที่เสียหาย** Aspose.Words for Python ทำให้ขั้นตอนนี้ง่ายดาย ตำรานี้จะแสดงวิธี **เปิดใช้งานโหมดการกู้คืน** โหลดเอกสารที่เสียและ **ตรวจสอบจำนวนหน้า** เพื่อยืนยันว่าการ **กู้คืนเอกสาร Word** สำเร็จแล้ว
@@ -210,8 +206,3 @@ Failed to recover 'YOUR_DIRECTORY/corrupted.docx': The file is corrupted and can
 - [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [How to recover docx – Enable Recovery Mode & Read Warnings](/words/english/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

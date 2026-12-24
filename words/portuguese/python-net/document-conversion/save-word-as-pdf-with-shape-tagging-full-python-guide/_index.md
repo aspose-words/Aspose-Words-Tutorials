@@ -48,10 +48,6 @@ title: Salvar Word como PDF com marcação de formas – Guia completo de Python
 url: /pt/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Word como PDF com Marcação de Formas – Guia Completo em Python
 
 Já se perguntou como **salvar Word como PDF** mantendo aquelas formas flutuantes acessíveis? Você não está sozinho. Em muitos ambientes com forte conformidade, um PDF simples não basta—os leitores de tela precisam de tags adequadas, especialmente para formas que pairam sobre o texto.  
@@ -231,13 +227,7 @@ A: A marcação inline respeita o layout original; porém, se você habilitar a 
 
 Acabamos de abordar como **salvar Word como PDF** garantindo que as formas flutuantes sejam marcadas corretamente para acessibilidade. As etapas—carregar, configurar, salvar—
 
-
 ## O que você deve aprender a seguir?
 
 - [Criar PDF Acessível a partir do Word – Converter para PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Salvar Word como PDF com Aspose.Words – Guia Completo em C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

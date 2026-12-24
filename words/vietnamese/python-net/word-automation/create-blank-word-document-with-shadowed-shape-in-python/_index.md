@@ -37,10 +37,6 @@ title: Tạo tài liệu Word trống với hình dạng có bóng trong Python
 url: /vi/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word trống với hình dạng có bóng trong Python
 
 Nếu bạn cần **tạo tài liệu Word trống** và thêm một đồ họa tùy chỉnh, hướng dẫn này sẽ giúp bạn. Chúng tôi sẽ hướng dẫn cách **chèn hình dạng trong Word**, áp dụng **hình dạng bóng ngoài**, và cuối cùng **lưu dưới dạng PDF bằng Python**.
@@ -193,8 +189,3 @@ Chúc lập trình vui vẻ!
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo PDF từ Word – Hướng dẫn Python đầy đủ với Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

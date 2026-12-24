@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Words में स्टाइल्स और थीम्स का उपयोग करना
-
 
 ## जावा के लिए Aspose.Words में स्टाइल्स और थीम्स का उपयोग करने का परिचय
 
@@ -121,7 +114,6 @@ public void insertStyleSeparator() throws Exception
 
 इस गाइड में Aspose.Words for Java में स्टाइल और थीम के साथ काम करने की मूल बातें शामिल की गई हैं। आपने स्टाइल को पुनः प्राप्त करना और कॉपी करना, थीम को प्रबंधित करना और स्टाइल सेपरेटर को सम्मिलित करना सीखा है ताकि दिखने में आकर्षक और अच्छी तरह से प्रारूपित दस्तावेज़ बनाए जा सकें। अपनी आवश्यकताओं के अनुसार अपने दस्तावेज़ों को अनुकूलित करने के लिए इन तकनीकों के साथ प्रयोग करें।
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### मैं Java के लिए Aspose.Words में थीम गुण कैसे प्राप्त कर सकता हूं?
@@ -135,14 +127,3 @@ public void insertStyleSeparator() throws Exception
 ### मैं एक ही पैराग्राफ में शैलियों को बदलने के लिए शैली विभाजकों का उपयोग कैसे कर सकता हूँ?
 
 आप इसका उपयोग करके शैली विभाजक सम्मिलित कर सकते हैं `insertStyleSeparator` की विधि `DocumentBuilder` कक्षा।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

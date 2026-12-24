@@ -52,10 +52,6 @@ title: การทำแท็กการเข้าถึง PDF ด้ว�
 url: /th/java/document-manipulation/pdf-accessibility-tagging-in-java-generate-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำแท็กการเข้าถึง PDF ใน Java – สร้าง PDF ที่เข้าถึงได้
 
 เคยต้องการ **pdf accessibility tagging** ใน Java แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างแพลตฟอร์ม e‑learning หรือพอร์ทัลของรัฐบาล การจัดทำ PDF ที่ตรงตามมาตรฐาน PDF/UA‑1 เป็นสิ่งจำเป็นสำหรับการออกแบบที่รวมทุกคนไว้ในนี้ คู่มือนี้เราจะพาคุณผ่านตัวอย่างที่สมบูรณ์และพร้อมรัน ที่แสดงวิธี **generate accessible pdf** ไฟล์, **export accessible pdf** เอกสาร, และ **add accessibility tags** โดยใช้ไลบรารี Aspose.PDF for Java.
@@ -266,8 +262,3 @@ public class AccessiblePdfDemo {
 - [สร้าง PDF ที่เข้าถึงได้จาก Word – แปลงเป็น PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือเต็ม](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

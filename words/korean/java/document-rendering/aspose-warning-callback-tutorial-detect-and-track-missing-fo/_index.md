@@ -19,10 +19,6 @@ title: Aspose 경고 콜백 튜토리얼 – 누락된 글꼴 감지 및 추적
 url: /ko/java/document-rendering/aspose-warning-callback-tutorial-detect-and-track-missing-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose warning callback tutorial – 누락된 글꼴 감지 및 추적
 
 Aspose.Words 로 Word 파일을 변환하거나 편집할 때 **누락된 글꼴을 감지**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 하나의 잘못된 글꼴 때문에 레이아웃이 깨지는 경우가 많으며, **누락된 글꼴을 추적**할 수 있는 신뢰할 만한 방법이 필요합니다.  
@@ -199,8 +195,3 @@ public class BulkFontReporter {
 - CSV 보고서를 CI/CD 파이프라인에 통합해 문서에 미등록 글꼴이 나타날 경우 빌드를 실패시키기
 
 한 번 실행해 보고, 로깅 프레임워크에 맞게 콜백을 조정해 보세요. 그러면 문서 워크플로가 훨씬 견고해질 것입니다. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 15
 url: /el/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οπτικοποίηση και μορφοποίηση δεδομένων
-
 
 ## Εισαγωγή στην Οπτικοποίηση και Μορφοποίηση Δεδομένων στο Aspose.Words Tutorials
 
@@ -46,9 +41,3 @@ url: /el/python-net/data-visualization-and-formatting/
 Μάθετε πώς να αξιοποιείτε το Office Math για προηγμένες μαθηματικές εκφράσεις χρησιμοποιώντας το Aspose.Words για Python. Δημιουργήστε, μορφοποιήστε και εισαγάγετε εξισώσεις βήμα προς βήμα.
 ### [Δημιουργία οπτικά εντυπωσιακών σχημάτων και διατάξεων εγγράφων](./document-shape-handling-formatting/)
 Δημιουργήστε οπτικά εντυπωσιακές διατάξεις εγγράφων χρησιμοποιώντας το Aspose.Words για Python. Μάθετε πώς να προσθέτετε σχήματα, να προσαρμόζετε στυλ, να εισάγετε εικόνες, να διαχειρίζεστε τη ροή του κειμένου και να βελτιώνετε την ελκυστικότητα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

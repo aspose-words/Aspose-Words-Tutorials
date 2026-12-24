@@ -77,10 +77,6 @@ title: 'วิธีส่งออก LaTeX จาก Word: แปลง DOCX �
 url: /th/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น markdown และบันทึกเป็น PDF
 
 เคยสงสัย **วิธีส่งออก LaTeX** จากไฟล์ Word โดยไม่สูญเสียสมการที่ซับซ้อนบ้างไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น งานวิจัย, บล็อกเทคนิค, หรือเอกสารภายใน—ผู้คนต้องการดึง LaTeX จากไฟล์ `.docx`, แปลงทั้งหมดเป็น markdown, และยังคงเก็บไฟล์ PDF ที่เรียบร้อยสำหรับการแจกจ่าย  
@@ -317,9 +313,3 @@ A: Not natively; PDFs don’t understand LaTeX. You’d have to render the equat
 - [How To Export Latex From Docx Complete Java Guide](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [Convert Docx To Markdown Complete Guide With Math Export](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [Save Docx As Txt With Latex Math Export Complete Java Guide](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten opsplitsen in pagina's in Aspose.Words voor Java
-
 
 Als je met documentverwerking in Java werkt, is Aspose.Words voor Java een krachtige API waarmee je documenten efficiënt in afzonderlijke pagina's kunt splitsen. In deze stapsgewijze tutorial begeleiden we je door het proces van het splitsen van documenten met behulp van de meegeleverde broncode. Aan het einde van deze tutorial kun je documenten eenvoudig splitsen en zo je documentbeheer verbeteren.
 
@@ -702,14 +695,3 @@ Aspose.Words voor Java stelt geen specifieke beperkingen aan het aantal pagina's
 ### Hoe kan ik kop- en voetteksten verwerken bij het splitsen van documenten?
 
 Kop- en voetteksten kunnen worden verwerkt bij het splitsen van documenten met behulp van de Aspose.Words for Java-bibliotheek. U kunt de inhoud van kop- en voetteksten van het originele document naar de gesplitste documenten kopiëren, zodat deze correct behouden blijven. Mogelijk moet u dit proces aanpassen op basis van uw specifieke vereisten voor kop- en voetteksten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

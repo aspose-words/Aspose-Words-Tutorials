@@ -50,10 +50,6 @@ title: Word'de şekilleri gruplama – tam programlama rehberi
 url: /tr/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de şekilleri gruplama – tam programlama rehberi
 
 Eğer **Word'de şekilleri gruplamanız** gerekiyorsa, bu öğretici Java ve Aspose.Words ile tüm süreci adım adım gösterir. **Boş bir Word belgesi oluşturmayı**, **dikdörtgen şekil eklemeyi**, **şekil boyutlarını ayarlamayı** ve sonunda **birden fazla şekli tek bir nesne gibi davranacak şekilde gruplamayı** öğreneceksiniz.
@@ -223,17 +219,10 @@ Artık **Java kullanarak Word'de şekilleri gruplama** konusunda, **boş bir Wor
 
 Deney yapmaktan, boyutları uyarlamaktan veya ek içerik eklemekten çekinmeyin. Gruplamayı ustalaştığınızda Word otomasyon betikleriniz çok daha esnek ve sürdürülebilir olur. Kodlamanın tadını çıkarın!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

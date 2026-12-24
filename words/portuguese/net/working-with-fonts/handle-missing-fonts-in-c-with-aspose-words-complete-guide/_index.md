@@ -25,10 +25,6 @@ title: Tratar fontes ausentes em C# com Aspose.Words – Guia completo
 url: /pt/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lidar com Fontes Ausentes em C# com Aspose.Words – Guia Completo
 
 Já precisou **lidar com fontes ausentes** ao carregar um documento Word em C# e se perguntou por que a saída ficou estranha? Você não está sozinho. Quando um arquivo de origem referencia uma fonte que não está instalada na máquina, o Aspose.Words substitui silenciosamente outra, o que pode quebrar seu layout ou identidade visual.  
@@ -225,8 +221,3 @@ Agora você sabe **como lidar com fontes ausentes** em C# usando Aspose.Words. A
 A partir daqui, você pode explorar **incorporar fontes ausentes** (`FontSettings.SubstitutionSettings`) ou **baixá‑las automaticamente de um servidor corporativo de fontes** — ambas extensões naturais do padrão que acabamos de construir.
 
 Tem mais perguntas sobre **aviso de fonte do Aspose.Words**, **C# LoadOptions** ou **carregamento de documento com fontes ausentes**? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

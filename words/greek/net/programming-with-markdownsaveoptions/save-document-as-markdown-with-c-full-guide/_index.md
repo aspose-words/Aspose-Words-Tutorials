@@ -24,10 +24,6 @@ title: Αποθήκευση Εγγράφου ως Markdown με C# – Πλήρ�
 url: /el/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως Markdown – Πλήρες Πρόγραμμα Εκμάθησης
 
 Έχετε ποτέ χρειαστεί να **save document as markdown** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε τις εικόνες, τα αρχεία CSS και άλλα εξωτερικά στοιχεία στη σωστή θέση; Δεν είστε οι μόνοι. Σε πολλά έργα, οι προγραμματιστές εξάγουν περιεχόμενο Word ή HTML σε Markdown και στη συνέχεια αντιμετωπίζουν σπασμένους συνδέσμους επειδή οι πόροι δεν αποθηκεύτηκαν ποτέ ή τα URI τους δεν επαναγράφηκαν.
@@ -240,8 +236,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 Καλό κώδικα, και εύχομαι το Markdown σας να παραμένει πάντα τακτοποιημένο! 
 
 ![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

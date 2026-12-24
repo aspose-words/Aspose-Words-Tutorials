@@ -52,10 +52,6 @@ title: Java docx 轉 PDF – 使用 Aspose.Words 產生無障礙 PDF
 url: /zh-hant/java/document-conversion-and-export/java-docx-to-pdf-generate-accessible-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java docx 轉 PDF – 使用 Aspose.Words 產生可存取的 PDF
 
 有沒有想過在 **java docx to pdf** 的同時，讓產出的 PDF 完全符合可存取性？你並不是唯一有此需求的人。許多開發者需要將 Word 檔案轉成能通過可存取性稽核的 PDF——例如螢幕閱讀器、鍵盤導覽，以及 PDF/UA 相容性。
@@ -223,7 +219,6 @@ public class PdfUaDemo {
 
 *祝程式開發順利，讓所有 PDF 都能被每個人閱讀！*
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索在實際專案中的其他實作方式。
@@ -231,8 +226,3 @@ public class PdfUaDemo {
 - [如何使用 Aspose.Words for Java 將 Word 轉成 PDF](/words/english/java/document-converting/using-document-converting/)
 - [如何使用 Aspose.Words for Java 將文件儲存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [從 DOCX 建立可存取 PDF – 完整指南](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

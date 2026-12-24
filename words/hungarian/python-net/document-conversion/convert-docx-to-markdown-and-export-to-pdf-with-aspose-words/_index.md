@@ -35,10 +35,6 @@ title: DOCX konvertálása markdownra és PDF-be exportálása az Aspose.Words s
 url: /hu/python/document-conversion/convert-docx-to-markdown-and-export-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása Markdown formátumba és PDF exportálása Aspose.Words segítségével
 
 Ha **convert docx to markdown**-ra van szükséged, az Aspose.Words for Python a teljes folyamatot egyetlen sorba sűríti. Ez az útmutató bemutatja, hogyan tölts be egy DOCX fájlt, hogyan állítsd helyre, ha sérült, hogyan exportáld az összes Office Math egyenletet LaTeX formátumban, és végül hogyan generálj PDF-et a megfelelő alakzatkezeléssel.
@@ -208,8 +204,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 
 - [DOCX konvertálása Markdown formátumba – Teljes útmutató Aspose.Words használatával](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
 - [DOCX konvertálása Markdown formátumba és képek kinyerése Aspose.Words segítségével – Teljes C# útmutató](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

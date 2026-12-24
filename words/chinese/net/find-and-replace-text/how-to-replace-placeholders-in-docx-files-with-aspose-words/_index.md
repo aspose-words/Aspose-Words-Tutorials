@@ -29,10 +29,6 @@ title: 如何使用 Aspose.Words 替换 docx 文件中的占位符
 url: /zh/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 替换 docx 文件中的占位符
 
 如果您需要**替换 docx**文件中的占位符，本指南将向您展示如何使用 Aspose.Words for .NET 实现。您还将学习**使用数据填充 Word 模板**，从而自动生成个性化文档。
@@ -271,8 +267,3 @@ Aspose.Words 在保存时以流式方式处理文档。对于超大文件，考�
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -81,10 +81,6 @@ title: 以 C# 程式方式建立 Word 文件並將圖形群組
 url: /zh-hant/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式方式建立 Word 文件並在 C# 中群組圖形
 
 如果您需要**以程式方式建立 Word 文件**，本教學將示範如何使用 Aspose.Words 建立 DOCX 檔案，並**將多個圖形在 Word 中群組**。我們亦會說明**在 Word 中加入矩形**以及**如何建立群組圖形**，該群組包含矩形與橢圓，外加一個供使用者輸入的純文字 StructuredDocumentTag。
@@ -243,8 +239,3 @@ doc.Save("GroupAndSDT.pdf", SaveFormat.Pdf);
 以下教學涵蓋與本指南密切相關的主題，建立在本篇示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
 - [使用 Aspose.Words for .NET 在 Word 文件中建立群組圖形](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

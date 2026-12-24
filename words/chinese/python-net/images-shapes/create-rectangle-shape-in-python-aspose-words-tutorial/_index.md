@@ -27,10 +27,6 @@ title: 在 Python 中创建矩形形状 – Aspose.Words 教程
 url: /zh/python/images-shapes/create-rectangle-shape-in-python-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中创建矩形形状 – Aspose.Words 教程
 
 有没有想过 **如何在 Word 文档中创建矩形形状**，而且是在用 Python 编码时？你并不是唯一的遇到这个问题的人。许多开发者在需要快速的视觉元素——比如带有细微阴影的彩色框——并将整个文档导出为 PDF 时，常常卡住。
@@ -228,8 +224,3 @@ print(f"Document saved to {output_path}")
 以下教程与本指南紧密相关，进一步深化您在本章节中使用的技术。每篇资源都提供完整可运行的代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

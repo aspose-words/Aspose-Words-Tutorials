@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيفاء الصور في مستند PDF
 
 ## مقدمة
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.InterpolateImages.pdf", saveOption
 ### أين يمكنني الحصول على المساعدة إذا واجهت مشاكل؟
 
 للحصول على المساعدة، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/words/8) حيث يمكنك الحصول على المساعدة من المجتمع وخبراء Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

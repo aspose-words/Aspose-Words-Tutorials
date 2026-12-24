@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un diagramme de dispersion de mots avec Aspose.Words
 
 Aspose.Words pour .NET simplifie la création et la manipulation de documents Word par programmation. Cet exemple montre comment insérer un graphique en nuage de points dans un document Word. En initialisant un document, utilisez l' `DocumentBuilder` Pour la création de contenu et l'insertion programmatique de données graphiques, vous pouvez intégrer efficacement des graphiques en nuage de points de qualité professionnelle à vos documents. Grâce à son API intuitive, Aspose.Words simplifie l'automatisation des documents pour les développeurs .NET, leur permettant ainsi de gagner du temps et de l'énergie.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 Pour exécuter cet exemple, suivez ces étapes :  
 
@@ -49,12 +37,3 @@ Pour exécuter cet exemple, suivez ces étapes :
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Crea modello di stampa unione e converti DOCX in PDF in C#
 url: /it/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un modello di stampa unione e converti DOCX in PDF con C#
 
 Ti sei mai chiesto come **creare un modello di stampa unione** senza passare ore a armeggiare con le macro di Word? Non sei solo. In questo tutorial vedremo come costruire un modello di stampa unione riutilizzabile, convertire un file DOCX in PDF e persino elaborare un’intera cartella di documenti in un colpo solo—tutto con la libreria LowCode in C#.
@@ -225,13 +221,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 Mettendo tutto insieme, ecco un `Program.cs` minimale che dimostra l’intero flusso, dalla creazione del modello alla generazione batch di PDF:
 
-
-
 ## Tutorial correlati
 
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

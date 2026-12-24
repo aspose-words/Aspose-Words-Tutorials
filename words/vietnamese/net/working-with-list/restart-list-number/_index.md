@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Số danh sách khởi động lại
 
 ## Giới thiệu
@@ -129,17 +123,3 @@ Thật vậy! Mỗi cấp danh sách có thể có các thiết lập định d�
 ### Tôi phải làm sao nếu muốn tiếp tục đánh số từ danh sách trước đó thay vì bắt đầu lại?
 
 Nếu bạn muốn tiếp tục đánh số, bạn không cần phải tạo bản sao của danh sách. Chỉ cần tiếp tục thêm các mục vào danh sách gốc.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

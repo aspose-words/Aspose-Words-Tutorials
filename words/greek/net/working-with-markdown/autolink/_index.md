@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματος σύνδεσμος
 
 ## Εισαγωγή
@@ -102,14 +96,3 @@ builder.InsertHyperlink("Aspose Website", "http://www.aspose.com", ψευδές)
 
 ### Πώς μπορώ να ενημερώσω ή να αλλάξω έναν υπάρχοντα υπερσύνδεσμο;
 Μπορείτε να ενημερώσετε έναν υπάρχοντα υπερσύνδεσμο αποκτώντας πρόσβαση σε αυτόν μέσω των κόμβων του εγγράφου και τροποποιώντας τις ιδιότητές του.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

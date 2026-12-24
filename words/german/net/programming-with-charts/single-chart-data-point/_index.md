@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassen eines einzelnen Diagrammdatenpunkts in einem Diagramm
 
 ## Einführung
@@ -149,14 +143,3 @@ Obwohl Aspose.Words die direkte Verwendung von Bildern als Markierungen nicht un
 ### Ist es möglich, Datenpunkte im Diagramm zu animieren?
 
 Aspose.Words für .NET unterstützt keine Animation von Diagrammdatenpunkten. Sie können jedoch mit anderen Tools animierte Diagramme erstellen und in Ihre Word-Dokumente einbetten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

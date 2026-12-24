@@ -22,10 +22,6 @@ title: Warnungs‑Callback‑Tutorial – Word‑Dokument in Java laden
 url: /de/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Warnungs‑Callback‑Tutorial – Word‑Dokument in Java laden
 
 Haben Sie schon einmal versucht, eine **.docx**‑Datei in Java zu laden, nur um eine kryptische Warnung über fehlende Schriftarten zu sehen? Sie sind nicht allein. In diesem **warning callback tutorial** führen wir Sie durch ein komplettes, sofort ausführbares Beispiel, das nicht nur ein Word‑Dokument lädt, sondern auch Schriftart‑Ersetzungs‑Warnungen erfasst, sodass Sie programmgesteuert darauf reagieren können.
@@ -244,8 +240,3 @@ Probieren Sie diese Ideen aus, und Sie werden schnell sehen, wie leistungsfähig
 ### Fragen?
 
 Hinterlassen Sie gerne einen Kommentar unten oder schreiben Sie mir auf GitHub. Viel Spaß beim Programmieren, und möge Ihr Dokument immer mit den erwarteten Schriftarten dargestellt werden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

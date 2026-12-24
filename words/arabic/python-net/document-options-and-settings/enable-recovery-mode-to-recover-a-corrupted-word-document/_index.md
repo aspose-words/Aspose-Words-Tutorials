@@ -47,10 +47,6 @@ title: تمكين وضع الاسترداد لاستعادة مستند Word ت�
 url: /ar/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين وضع الاسترداد لاستعادة مستند Word تالف
 
 إذا كنت بحاجة إلى **تمكين وضع الاسترداد** عند تحميل ملف Word، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Words for Python. من خلال تشغيل وضع الاسترداد يمكنك **استعادة مستند Word تالف** كان سيتسبب بخطأ استثناءً.
@@ -213,8 +209,3 @@ if __name__ == "__main__":
 - [استعادة DOCX تالف – دليل كامل لتمكين وضع الاسترداد والحصول على الصفحة](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [استعادة DOCX تالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [استعادة docx تالف باستخدام Aspose.Words – ضبط وضع الاسترداد وخيارات التحميل](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mantener la mesa unida
 
 ## Introducción
@@ -139,14 +133,3 @@ Para tablas muy grandes, Word podría dividirlas en varias páginas si no hay su
 ### ¿Es Aspose.Words para .NET una biblioteca gratuita?
 
 Aspose.Words para .NET ofrece una prueba gratuita, pero para acceder a todas las funciones, deberá adquirir una licencia. Puede explorar las opciones de licencia en [Página de compra de Aspose](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

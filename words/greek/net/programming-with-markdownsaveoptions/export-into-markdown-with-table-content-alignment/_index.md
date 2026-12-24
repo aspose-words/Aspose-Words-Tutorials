@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή σε Markdown με στοίχιση περιεχομένου πίνακα
 
 ## Εισαγωγή
@@ -123,15 +117,3 @@ doc.Save(dataDir + "AutoTableContentAlignment.md", saveOptions);
 
 ### Πού μπορώ να βρω υποστήριξη σε περίπτωση που αντιμετωπίσω κάποιο πρόβλημα;
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

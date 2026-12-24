@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Model AI Terbuka
 
 ## Perkenalan
@@ -152,14 +146,3 @@ Anda dapat menginstalnya melalui NuGet Package Manager di Visual Studio dengan m
 
 ### Apakah ada uji coba gratis untuk Aspose.Words?  
 Ya, Anda dapat mengakses uji coba gratis Aspose.Words melalui [situs web](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

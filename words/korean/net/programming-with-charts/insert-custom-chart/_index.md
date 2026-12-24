@@ -57,23 +57,11 @@ og_description: 차트의 기본 데이터를 자신의 배열로 교체하고 �
 og_image_alt: Aspose.Words for .NET을 사용해 만든 사용자 정의 열 차트가 포함된 Word 문서를 보여주는 스크린샷
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서에 사용자 정의 열 차트 삽입
 이 튜토리얼에서는 Word 문서를 만들고, 열 차트를 삽입한 뒤 기본 데이터를 지우고, 2차원 배열의 사용자 정의 값으로 차트를 채워 각 행을 시리즈, 각 열을 카테고리로 매핑하는 과정을 단계별로 안내합니다. 또한 파일을 저장하기 전에 차트 제목을 추가하는 방법도 보여줍니다. 이 단계를 따라 하면 Word 파일에 완전히 맞춤화된 차트를 직접 만들 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -113,12 +101,3 @@ A: `InsertChart`가 반환하는 `Shape`의 `Width`와 `Height` 속성을 조정
 
 **Q: 차트의 각 열에 데이터 레이블을 표시하는 빠른 방법이 있나요?**  
 A: 시리즈를 추가한 후 각 시리즈에 대해 `chartObj.Series[i].HasDataLabel = true;`를 설정하거나, `chartObj.Series`를 순회하면서 `HasDataLabel`을 활성화하면 차트에 값이 표시됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

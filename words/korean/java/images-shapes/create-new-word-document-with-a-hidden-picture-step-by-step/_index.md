@@ -35,10 +35,6 @@ title: 숨겨진 그림이 포함된 새 Word 문서 만들기 – 단계별 가
 url: /ko/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 숨겨진 그림이 포함된 새 Word 문서 만들기 – 단계별 가이드
 
 If you need to **create new Word document** that contains a logo but you don't want the logo to affect the page layout, this guide shows you exactly how to do it. You will learn how to **insert image shape**, understand **how to hide shape**, and finally **add hidden picture** to the file without any visual impact.
@@ -193,8 +189,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java로 Word에서 사각형 쉐이프 만들기 – 전체 가이드](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Word에서 쉐이프에 그림자 추가 – 완전한 Aspose.Words 가이드](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드 생성 및 콘텐츠 추가 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozszerzanie funkcjonalności dokumentu za pomocą rozszerzeń internetowych
-
 
 ## Wstęp
 
@@ -122,14 +115,3 @@ Aspose.Words obsługuje różne formaty zapisywania dokumentów, w tym DOCX, PDF
 ### Czy istnieje sposób na optymalizację działania rozszerzeń internetowych?
 
 Aby zoptymalizować działanie rozszerzeń internetowych, należy zminimalizować liczbę żądań zewnętrznych, korzystać z asynchronicznego ładowania i przeprowadzać dokładne testy w różnych przeglądarkach i na różnych urządzeniach.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

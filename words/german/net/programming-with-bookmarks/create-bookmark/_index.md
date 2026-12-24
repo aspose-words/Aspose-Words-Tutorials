@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesezeichen im Word-Dokument erstellen
 
 ## Einführung
@@ -142,14 +136,3 @@ Ja, Aspose.Words unterstützt Lesezeichen in verschiedenen Formaten, einschließ
 ### Wie kann ich sicherstellen, dass die Lesezeichen im PDF korrekt angezeigt werden?
 
 Definieren Sie unbedingt die `BookmarksOutlineLevels` richtig in der `PdfSaveOptions`Dadurch wird sichergestellt, dass die Lesezeichen in die Gliederung der PDF-Datei aufgenommen werden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Skapa ett tomt Word‑dokument och lägg till en rektangel
 url: /sv/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett tomt Word-dokument och lägg till en rektangelform
 
 Om du behöver skapa ett **tomt Word-dokument** som också innehåller en form som du inte vill ska visas i layouten, visar den här guiden exakt hur du gör det med Aspose.Words för .NET. Du får se ett komplett, körbart exempel som skapar ett nytt dokument, lägger till en rektangelform, döljer den formen och sparar filen—utan extra verktyg.
@@ -228,9 +224,3 @@ En dold form lägger till samma XML‑payload som en synlig, så filstorleksökn
 ## Vad bör du lära dig härnäst?
 
 De följande tutorialerna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

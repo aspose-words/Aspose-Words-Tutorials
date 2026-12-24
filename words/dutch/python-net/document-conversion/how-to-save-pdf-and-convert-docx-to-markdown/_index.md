@@ -35,10 +35,6 @@ title: Hoe PDF op te slaan en DOCX naar Markdown te converteren
 url: /nl/python/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF op te slaan en DOCX naar Markdown te converteren
 
 Als je **hoe PDF op te slaan** van een Word‑document nodig hebt terwijl je hetzelfde bestand naar Markdown converteert, laat deze gids je een volledige, end‑to‑end oplossing zien. Je leert hoe je een beschadigde DOCX kunt herstellen, ingebedde Office Math kunt exporteren als LaTeX, en zwevende vormen kunt taggen als inline‑elementen — allemaal met een paar regels Python‑code.
@@ -185,8 +181,3 @@ Vervolgens kun je gerelateerde onderwerpen verkennen zoals **batch‑verwerking 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

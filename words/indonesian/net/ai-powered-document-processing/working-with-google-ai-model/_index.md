@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Model AI Google
 
 ## Perkenalan
@@ -134,15 +128,3 @@ Anda dapat memilih ringkasan pendek, sedang, dan panjang berdasarkan kebutuhan A
 
 ### Di mana saya dapat menemukan lebih banyak sumber daya Aspose.Words?
 Lihat di sini [dokumentasi](https://reference.aspose.com/words/net/) untuk contoh dan panduan lebih lanjut.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

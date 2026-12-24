@@ -7,18 +7,11 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oddělení stránek dokumentu
 
 ## Zavedení
 
 Přemýšleli jste někdy, jak rozdělit velký dokument Wordu na jednotlivé stránky, aniž byste se museli namáhat? Představte si, že máte objemnou zprávu nebo rukopis a potřebujete každou stránku jako samostatný soubor. Zní to jako otrava, že? No, už ne! S Aspose.Words pro Javu můžete tento úkol automatizovat v několika krocích. Tento článek vás provede celým procesem krok za krokem. Takže si dejte šálek kávy a pojďme se do toho pustit!
-
 
 ## Předpoklady  
 
@@ -29,7 +22,6 @@ Než začneme, ujistěte se, že máte vše připravené:
 3. Dokument k rozdělení: Mějte svůj dokument Word (např. `Big document.docx`) připraveno ke zpracování.  
 4. Licence Aspose (volitelné): Pro odemknutí všech funkcí budete možná potřebovat licenci. Pořiďte si [dočasná licence](https://purchase.aspose.com/temporary-license/) v případě potřeby.  
 
-
 ## Importovat balíčky  
 
 Nejprve je potřeba importovat potřebné balíčky do vašeho projektu v Javě. Zde je základní kód:  
@@ -39,7 +31,6 @@ import com.aspose.words.Document;
 import java.text.MessageFormat;
 import java.io.IOException;
 ```  
-
 
 ## Krok 1: Vložení dokumentu  
 
@@ -53,7 +44,6 @@ Document doc = new Document(dataDir + "Big document.docx");
 - Nahradit `"Your/Document/Directory/"` s cestou k adresáři s dokumenty.  
 - `"Big document.docx"` je soubor, který rozdělíte na jednotlivé stránky.  
 
-
 ## Krok 2: Získejte celkový počet stránek  
 
 Nyní, když je dokument načten, je třeba určit, kolik stránek obsahuje. To se provádí pomocí `getPageCount` metoda.  
@@ -64,7 +54,6 @@ int pageCount = doc.getPageCount();
 
 - `getPageCount` načte celkový počet stránek ve vašem dokumentu Word.  
 - Výsledek je uložen v `pageCount` proměnnou pro další zpracování.  
-
 
 ## Krok 3: Procházení jednotlivých stránek  
 
@@ -89,11 +78,9 @@ for (int page = 0; page < pageCount; page++) {
    - Ten/Ta/To `save` Metoda zapíše extrahovanou stránku do nového souboru.  
    - `MessageFormat.format` dynamicky pojmenuje každý soubor jako `SplitDocument.PageByPage_1.docx`, `SplitDocument.PageByPage_2.docx`, a tak dále.  
 
-
 ## Závěr  
 
 Oddělování stránek z velkého dokumentu Word nebylo nikdy snazší. S Aspose.Words pro Javu zvládnete tento úkol během několika minut. Ať už spravujete zprávy, smlouvy nebo elektronické knihy, toto řešení je vaším nástrojem. Tak proč čekat? Začněte tyto dokumenty rozdělovat jako profesionál!  
-
 
 ## Často kladené otázky  
 
@@ -111,14 +98,3 @@ Ten/Ta/To `extractPages` Metoda zachovává veškerý obsah, včetně obrázků,
 
 ### Mohu rozdělit i jiné typy souborů, například PDF?  
 Ne, tento tutoriál se zaměřuje na dokumenty Word. Pro rozdělení PDF použijte Aspose.PDF.  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

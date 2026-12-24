@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich Absatzformattrennzeichen in Word-Dokument
-
 
 ## Einführung
 
@@ -108,14 +101,3 @@ Unterstützung erhalten Sie von der [Aspose.Words-Forum](https://forum.aspose.co
 
 ### Kann ich Aspose.Words kostenlos nutzen?
 Aspose.Words bietet eine [kostenlose Testversion](https://releases.aspose.com/) und bietet auch [temporäre Lizenzen](https://purchase.aspose.com/temporary-license/) zur Auswertung.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Hogyan állítsuk helyre a sérült Word-dokumentumot, és mentsük el a 
 url: /hu/python/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsunk helyre sérült Word-dokumentumot és mentsük el a helyreállított Word-fájlt
 
 Ha **sérült Word-dokumentumot** kell helyreállítania, ez a bemutató pontosan megmutatja, hogyan teheti ezt meg az Aspose.Words for Python segítségével. Emellett megtanulja a javasolt módot a **helyreállított Word-fájl mentésére**, hogy manuális javítások nélkül folytathassa a feldolgozást.
@@ -250,8 +246,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Sérült DOCX helyreállítása – Word-dokumentum megnyitása és betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Word-dokumentumok mentése PostScript formátumban Pythonban az Aspose.Words segítségével: Átfogó útmutató](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

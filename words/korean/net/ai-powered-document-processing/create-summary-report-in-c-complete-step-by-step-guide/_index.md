@@ -42,10 +42,6 @@ title: C#에서 요약 보고서 만들기 – 단계별 완전 가이드
 url: /ko/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 요약 보고서 만들기 – 완전 단계별 가이드
 
 워드 문서를 **손으로 복사‑붙여넣기**하지 않고 자동으로 요약하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 긴 보고서에 대한 빠른 브리핑이 필요하거나 대시보드에 간결한 인사이트를 제공하고 싶을 때, 프로그램matically **요약 보고서 생성**은 수시간의 수작업을 절약해 줍니다.
@@ -322,8 +318,3 @@ namespace SummaryReportDemo
 
 - [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

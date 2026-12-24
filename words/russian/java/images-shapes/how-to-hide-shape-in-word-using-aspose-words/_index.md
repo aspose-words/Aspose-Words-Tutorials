@@ -71,10 +71,6 @@ title: Как скрыть фигуру в Word с помощью Aspose.Words
 url: /ru/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скрыть фигуру в Word с помощью Aspose.Words
 
 Если вам нужно **скрыть фигуру в Word** при программной генерации документов, Aspose.Words делает это без усилий. В этом руководстве вы увидите, как создать документ Word aspose, вставить прямоугольную фигуру word и затем скрыть её, чтобы она не отображалась в макете. Полный, готовый к запуску пример предоставлен, чтобы вы могли скопировать‑вставить его в свою IDE и сразу увидеть результат.
@@ -288,8 +284,3 @@ java -cp ".:aspose-words-24.10.jar" HideShapeExample
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

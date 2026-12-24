@@ -46,10 +46,6 @@ title: Comment définir un rappel pour l'exportation d'images depuis un DOCX
 url: /fr/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir un rappel pour l'exportation d'images depuis DOCX
 
 Vous vous êtes déjà demandé **comment définir un rappel** afin de **exporter des images depuis DOCX** lors de la conversion en Markdown ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsque la conversion par défaut place toutes les images dans un dossier générique ou, pire, perd complètement les graphiques SVG.
@@ -251,9 +247,3 @@ Vous avez d’autres questions sur **comment extraire des images** d’autres fo
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metabestanden converteren naar EMF of WMF
 
 ## Invoering
@@ -115,14 +109,3 @@ Absoluut! Je kunt meerdere HTML-bestanden doorlopen en hetzelfde proces toepasse
 
 ### Waar kan ik meer bronnen en ondersteuning vinden voor Aspose.Words voor .NET?
 U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/words/net/) en krijg ondersteuning van de Aspose-community [hier](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

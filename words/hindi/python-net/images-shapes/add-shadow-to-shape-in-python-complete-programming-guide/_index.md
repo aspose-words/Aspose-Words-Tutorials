@@ -49,10 +49,6 @@ title: Python में Shape में Shadow जोड़ें – पूर�
 url: /hi/python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Shape में Shadow जोड़ें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है **shape shadow कैसे जोड़ें** Word दस्तावेज़ में जब आप रिपोर्ट्स को ऑटोमेट कर रहे हों? आप अकेले नहीं हैं। एक सूक्ष्म ड्रॉप शैडो जोड़ने से एक आयत (rectangle) उभर कर दिखेगा, एक साधारण टेक्स्ट ब्लॉक को एक दृश्य संकेत में बदल देगा जो पाठक की नजर को आकर्षित करता है।  
@@ -204,8 +200,3 @@ license.set_license("Aspose.Words.lic")
 
 - [Aspose.Words के साथ Word में आयताकार Shape बनाएं – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Java में Word दस्तावेज़ बनाएं – आयताकार Shape में Shadow इफ़ेक्ट जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

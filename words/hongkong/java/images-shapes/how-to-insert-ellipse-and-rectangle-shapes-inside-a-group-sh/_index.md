@@ -32,10 +32,6 @@ title: 如何在 Aspose.Words 中於群組形狀內插入橢圓形與矩形形�
 url: /zh-hant/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Words 中於群組形狀內插入橢圓形與矩形形狀
 
 如果您需要了解 **how to insert ellipse** 在 Word 文件中以程式方式插入的方式，本指南將展示完整流程。您還會看到 **how to add rectangle** 形狀，學習 **move cursor to shape**，以及發現 **how to create group shape** 能夠容納多個繪圖物件的方式。
@@ -167,8 +163,3 @@ class GroupShapeDemo
 
 - [如何建立空白 Word 文件並在 C# 中加入隱藏的橢圓形](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [如何建立群組形狀 docx 並在 C# 中加入互動控制項](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

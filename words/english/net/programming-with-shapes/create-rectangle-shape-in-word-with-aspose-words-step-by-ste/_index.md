@@ -22,10 +22,6 @@ title: Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Gui
 url: /net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide
 
 Ever needed to **create rectangle shape** in a Word file but weren’t sure where to start? You’re not the only one—developers often ask, “how do I add a shadow to a shape and still keep the document editable?” In this tutorial we’ll answer that and also show you **how to add shadow**, **set shape size**, and **save Word document** all in one smooth flow.
@@ -206,8 +202,3 @@ You now know how to **create rectangle shape** in a Word file using Aspose.Words
 Ready for the next challenge? Try swapping the rectangle for a rounded‑corner shape, experiment with different shadow colors, or embed the shape inside a table cell. Each tweak reinforces the same core concepts we covered here.
 
 If you found this guide helpful, give it a share, drop a comment with your own variations, or explore our other tutorials on Word automation, such as inserting images or generating tables with Aspose.Words. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

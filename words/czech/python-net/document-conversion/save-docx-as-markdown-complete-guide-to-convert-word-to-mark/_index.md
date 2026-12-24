@@ -47,10 +47,6 @@ title: Uložte docx jako markdown – Kompletní průvodce převodem Wordu na Ma
 url: /cs/python/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako markdown – Kompletní průvodce převodem Wordu do Markdownu
 
 Už jste se někdy zamýšleli **jak převést docx** soubory na čistý, čitelný Markdown? Možná máte technickou zprávu plnou rovnic Office Math a potřebujete tyto vzorce v LaTeXu pro generátor statických stránek. **Save docx as markdown** je odpověď a s Aspose.Words pro Python to můžete udělat během několika řádků kódu.
@@ -204,8 +200,3 @@ Máte obtížný soubor Word, se kterým bojujete? Zanechte komentář níže a 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Uložení obrázků z Wordu – Převod Wordu do Markdownu s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

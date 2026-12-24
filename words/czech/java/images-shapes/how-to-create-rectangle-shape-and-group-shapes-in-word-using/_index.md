@@ -58,10 +58,6 @@ title: Jak vytvořit obdélníkový tvar a seskupit tvary ve Wordu pomocí C#
 url: /cs/java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obdélníkový tvar a seskupit tvary ve Wordu pomocí C#
 
 Pokud potřebujete **vytvořit obdélníkový tvar** v dokumentu Word, tento tutoriál vám ukáže kompletní, připravené řešení. Uvidíte, jak nastavit velikost tvaru, jeho pozici a jak seskupit tvary ve Wordu tak, aby se chovaly jako jeden objekt.
@@ -245,8 +241,3 @@ Neváhejte experimentovat s různými velikostmi, pozicemi a dalšími typy tvar
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

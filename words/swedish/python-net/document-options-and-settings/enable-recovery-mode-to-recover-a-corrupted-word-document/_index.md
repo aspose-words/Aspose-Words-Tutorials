@@ -49,10 +49,6 @@ title: Aktivera återställningsläge för att återställa ett korrupt Word-dok
 url: /sv/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivera återställningsläge för att återställa ett skadat Word-dokument
 
 Om du behöver **aktivera återställningsläge** när du laddar en Word‑fil, visar den här guiden exakt hur du gör det med Aspose.Words för Python. Genom att slå på återställningsläge kan du **återställa ett skadat Word‑dokument** som annars skulle kasta ett undantag.
@@ -208,7 +204,6 @@ Härifrån kan du utforska vidare ämnen såsom **extrahera text från ett åter
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -216,8 +211,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Återställ skadat DOCX – Komplett guide för att aktivera återställningsläge & få sida](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Återställ skadat DOCX – Öppna & ladda Word‑dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [återställ skadat docx med Aspose.Words – sätt återställningsläge och laddningsalternativ](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

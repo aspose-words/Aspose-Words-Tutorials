@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in ryska som standardredigeringsspråk
 
 ## Introduktion
@@ -122,15 +116,3 @@ Ja, du kan ställa in vilket språk som helst som stöds av Aspose.Words genom a
 ### Hur kan jag få support för Aspose.Words för .NET?
 
 Du kan få stöd från [Aspose-stöd](https://forum.aspose.com/c/words/8) forum, där du kan ställa frågor och få hjälp från communityn och Aspose-utvecklare.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

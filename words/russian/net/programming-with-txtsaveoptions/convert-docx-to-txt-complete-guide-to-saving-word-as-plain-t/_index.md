@@ -24,10 +24,6 @@ title: Конвертировать docx в txt – Полное руковод
 url: /ru/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация docx в txt – Полное руководство по сохранению Word как обычный текст
 
 Когда‑то вам нужно было **конвертировать docx в txt**, но вы не знали, как сохранить математические уравнения? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда простой экспорт в текст удаляет Office Math, делая их научные документы бесполезными.  
@@ -251,8 +247,3 @@ namespace DocxToTxtConverter
 ![Диаграмма, показывающая поток конвертации от DOCX → Aspose.Words → TXT‑файл с LaTeX‑расширением](convert-docx-to-txt-flow.png "диаграмма потока конвертации docx в txt")
 
 *Если возникнут вопросы или захотите поделиться, как вы расширили скрипт под свои проекты, оставляйте комментарии. Приятного кодинга!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

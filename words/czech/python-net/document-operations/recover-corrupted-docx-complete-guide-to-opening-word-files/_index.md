@@ -52,10 +52,6 @@ title: Obnovení poškozených DOCX – Kompletní průvodce otevíráním soubo
 url: /cs/python/document-operations/recover-corrupted-docx-complete-guide-to-opening-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovit poškozený DOCX – Kompletní průvodce otevíráním souborů Word pomocí Aspose
 
 Už jste někdy zkoušeli **recover corrupted DOCX** soubory a narazili na spoustu chybových zpráv? Nejste první. Ať už byl soubor poškozen během síťového přenosu nebo náhlého výpadku proudu, můžete stále získat většinu jeho obsahu—pokud znáte správný trik. V tomto tutoriálu vám přesně ukážeme, jak **set recovery mode**, **open Word with recovery**, a dokonce **get page count aspose**, jakmile je dokument načten.
@@ -246,8 +242,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Obnovit poškozený DOCX a převést Word na Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Obnovit poškozený Word soubor – Kompletní průvodce otevřením poškozeného DOCX a získáním stránky](/words/english/net/programming-with-loadoptions/recover-damaged-word-file-complete-guide-to-open-corrupted-docx-com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

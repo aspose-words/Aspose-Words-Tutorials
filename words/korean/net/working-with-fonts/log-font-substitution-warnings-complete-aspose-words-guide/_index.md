@@ -20,10 +20,6 @@ title: 글꼴 대체 경고 로그 – 완전한 Aspose.Words 가이드
 url: /ko/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 대체 경고 기록 – 완전한 Aspose.Words 가이드
 
 Aspose.Words 로 Word 문서를 로드한 후에도 문서가 정확히 동일하게 보이도록 보장하려면 글꼴 대체 경고를 기록하는 것이 필수적입니다. **누락된 글꼴을 감지하는 방법**이나 **누락된 글꼴을 캡처하는 방법**에 대해 궁금했다면, 여기가 바로 그곳입니다.  
@@ -189,8 +185,3 @@ Aspose.Words 로 Word 문서를 로드할 때 **글꼴 대체 경고를 기록**
 - 맞춤 대체 글꼴을 제공하기 위해 Aspose.Words의 `FontSettings` API 탐색하기.
 
 질문이나 복잡한 상황이 있나요? 댓글을 남겨 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

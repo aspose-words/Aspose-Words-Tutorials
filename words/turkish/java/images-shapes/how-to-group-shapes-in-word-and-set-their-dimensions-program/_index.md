@@ -53,10 +53,6 @@ title: Word'de şekilleri gruplama ve boyutlarını programlı olarak ayarlama
 url: /tr/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de şekilleri nasıl gruplayıp boyutlarını programlı olarak ayarlarsınız
 
 Eğer **Word'de şekilleri nasıl gruplayacağınızı** ve tam boyutlarını kontrol etmeniz gerekiyorsa, bu kılavuz size eksiksiz, çalıştırılabilir bir çözüm gösterir. Aspose.Words for Java kullanarak bir dikdörtgen, bir elips oluşturabilir, bunları bir `GroupShape` içine ekleyebilir ve ardından **şekil boyutlarını nasıl ayarlayacağınızı** genişlik ve yükseklik gibi tek bir DOCX dosyasında gösterebilirsiniz.
@@ -252,8 +248,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından il
 
 - [Java'da boş bir Word belgesi oluşturma ve şekilleri gruplama](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [Java ile Word'de şekilleri gruplama – tam kılavuz](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

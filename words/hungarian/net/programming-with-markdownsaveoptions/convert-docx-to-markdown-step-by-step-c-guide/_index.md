@@ -24,10 +24,6 @@ title: DOCX konvertálása markdownra – Lépésről‑lépésre C# útmutató
 url: /hu/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx konvertálása markdownre – Teljes C# útmutató
 
 Valaha szükséged volt **docx konvertálásra markdownre**, de nem tudtad, melyik API-t válaszd? Nem vagy egyedül; sok fejlesztő ütközik ugyanabba a problémába, amikor a Word tartalmát egy könnyű, verzió‑kezelés‑barát formátumba szeretné áthelyezni. A jó hír? Néhány C# sorral **a Word mentése markdownként** másodpercek alatt megvalósítható, és a képek érintetlenek maradnak.
@@ -202,8 +198,3 @@ Nyugodtan kísérletezz: próbáld ki a HTML, PDF vagy akár egyszerű szöveg e
 ---
 
 *Készen állsz a dokumentációs folyamatod fejlesztésére? Szerezz be egy `.docx`-et, futtasd a kódot, és nézd, ahogy megjelenik a markdown. Ha bármilyen furcsaságba ütközöl, hagyj egy megjegyzést alább, vagy nézd meg az Aspose.Words API dokumentációját a mélyebb testreszabáshoz.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les informations personnelles
 
 ## Introduction
@@ -97,14 +91,3 @@ Vous pouvez visiter Aspose.Words [forum d'assistance](https://forum.aspose.com/c
 ### Quelles autres fonctionnalités propose Aspose.Words ?
 
 Aspose.Words regorge de fonctionnalités. Vous pouvez créer, modifier, convertir et manipuler des documents de multiples façons. Pour une liste complète, consultez le [documentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

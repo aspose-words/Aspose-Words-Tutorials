@@ -74,23 +74,11 @@ og_description: Jaga chart Anda tetap proporsional dengan otomatis mengubah ukur
 og_image_alt: Tangkapan layar yang menunjukkan diagram kolom secara otomatis diubah ukurannya untuk menyesuaikan dokumen Word berukuran A4 menggunakan Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Ukuran Chart Secara Proporsional Saat Mengubah Ukuran Halaman di Word Menggunakan Aspose.Words
 Tutorial ini menunjukkan cara menyisipkan diagram kolom ke dalam dokumen Word, mengubah ukuran halaman dokumen menjadi A4, dan membuat diagram secara otomatis mengubah ukuran sehingga tetap proporsional dengan lebar halaman baru. Dengan mengikuti langkah-langkah, Anda akan melihat diagram menyesuaikan dimensinya tanpa skala manual, memastikan tata letak yang konsisten di berbagai format halaman.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: Guard `if (chartContainer.HasChart)` mencegah kode menetapkan `Width` dan `He
 
 **Q: Apakah saya dapat mengubah faktor skala 80 % ke nilai lain?**  
 A: Tentu—ganti pengali `0.8` dengan proporsi apa pun yang Anda inginkan; sisa logika pengubahan ukuran tetap akan mempertahankan rasio aspek asli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: กู้ไฟล์ DOCX ที่เสียหายใน Python �
 url: /th/python/document-operations/recover-corrupted-docx-files-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กู้ไฟล์ DOCX ที่เสียหายใน Python – คู่มือฉบับเต็ม
 
 ต้องการ **กู้ไฟล์ DOCX ที่เสียหาย** โดยไม่ให้เกิดข้อยกเว้นหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจอปัญหาเมื่อเอกสาร Word เสียหายระหว่างการโอนย้ายหรือแก้ไข โชคดีที่ Aspose.Words for Python มีโหมดการกู้คืนในตัวที่ช่วยให้คุณ **เปิดไฟล์ DOCX ที่เสียหาย** และทำงานกับเนื้อหาได้ต่อ ในคู่มือแบบขั้นตอนนี้ เราจะพาคุณผ่านโค้ดที่จำเป็นเพื่อ **load docx with recovery** อธิบายว่าการตั้งค่าแต่ละอย่างสำคัญอย่างไร และแสดงวิธีตรวจสอบว่าเอกสารถูกโหลดสำเร็จหรือไม่
@@ -290,8 +286,3 @@ if __name__ == "__main__":
 - [กู้ไฟล์ DOCX ที่เสียหาย – เปิดและโหลดเอกสาร Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [กู้ไฟล์ DOCX ที่เสียหาย & แปลง Word เป็น Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [วิธีกู้ docx – ตั้งค่า recovery mode & เปิดไฟล์ Word ที่เสียหาย](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

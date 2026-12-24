@@ -11,12 +11,6 @@ url: /nl/java/document-operations/aspose-words-java-html-features-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uitgebreide HTML-functies met Aspose.Words voor Java: Een ontwikkelaarsgids
 
 ## Introductie
@@ -309,11 +303,3 @@ A: De callback‑implementatie moet thread‑veilig zijn als u van plan bent doc
 **Laatst bijgewerkt:** 2026-02-06  
 **Getest met:** Aspose.Words for Java 25.3  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

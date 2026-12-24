@@ -24,10 +24,6 @@ title: Export DOCX to PDF – Complete Guide to Creating Accessible PDFs
 url: /id/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor DOCX ke PDF – Panduan Lengkap Membuat PDF yang Aksesibel
 
 Pernah perlu mengekspor DOCX ke PDF dan bertanya-tanya apakah hasilnya akan lolos pemeriksaan aksesibilitas? Anda tidak sendirian. Di banyak perusahaan PDF harus mematuhi PDF/UA 2.0, jika tidak dokumen akan gagal tinjauan hukum. Tutorial ini menunjukkan **tepat cara mengonversi file Word menjadi PDF yang aksesibel** menggunakan Aspose.Words untuk .NET, dan mengapa setiap pengaturan penting.
@@ -235,8 +231,3 @@ Sekarang Anda dapat menyisipkan potongan kode ini ke layanan C# mana pun, mempro
 - Mengotomatiskan validasi PDF dengan alat baris perintah **PAC 3**  
 
 Cobalah, sesuaikan opsi dengan lingkungan Anda, dan Anda akan segera mengirim PDF yang lolos audit hukum serta memenuhi harapan pengguna. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir gráfico de área em documento do Word 
 
 O Aspose.Words para .NET facilita a adição de gráficos dinâmicos e visualmente atraentes a documentos do Word. Este tutorial demonstra como inserir um gráfico de área em um documento do Word programaticamente. O guia passo a passo fornecido inclui a inicialização do documento, a inserção de um gráfico de área, a adição de séries de dados com pontos de dados personalizados e o salvamento do documento final. Perfeito para desenvolvedores que buscam aprimorar seus fluxos de trabalho de automação de documentos com recursos de gráficos.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação  
 
 Para seguir este exemplo, certifique-se de ter o Aspose.Words para .NET instalado. Veja como começar:  
@@ -50,12 +38,3 @@ Para seguir este exemplo, certifique-se de ter o Aspose.Words para .NET instalad
 ## Veja também
 [Documentação do Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word para referências .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

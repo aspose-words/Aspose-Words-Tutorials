@@ -52,10 +52,6 @@ title: 以程式方式編輯 Word 文件並新增指令按鈕
 url: /zh-hant/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 程式化編輯 Word 文件並新增指令按鈕
 
 如果您需要 **程式化編輯 Word 文件**，最快的方法是使用 Aspose.Words API。本教學會精確說明 **如何新增按鈕** 控制項、設定其說明文字，並 **設定指令按鈕名稱**，讓文件能充當簡易表單。完成後，您將擁有一個可完整編輯的 *.docx*，其中包含可供後續處理的功能性指令按鈕。
@@ -252,8 +248,3 @@ public class WordButtonDemo {
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
 - [程式化建立 Word 文件並新增 ActiveX 按鈕](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

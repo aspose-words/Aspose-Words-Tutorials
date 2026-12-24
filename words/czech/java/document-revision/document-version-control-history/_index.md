@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa verzí a historie dokumentů
-
 
 ## Zavedení
 
@@ -103,14 +96,3 @@ Aspose.Words pro Javu lze samozřejmě snadno integrovat s dalšími knihovnami 
 ### Kde najdu další zdroje a dokumentaci?
 
 Komplexní dokumentaci a další zdroje pro Aspose.Words pro Javu naleznete na adrese [zde](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

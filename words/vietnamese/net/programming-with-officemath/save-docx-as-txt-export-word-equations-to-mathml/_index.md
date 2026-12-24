@@ -58,10 +58,6 @@ title: Lưu docx thành txt – Xuất các phương trình Word sang MathML
 url: /vi/net/programming-with-officemath/save-docx-as-txt-export-word-equations-to-mathml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Xuất công thức Word sang MathML
 
 Bạn có bao giờ tự hỏi làm thế nào để **save docx as txt** trong khi vẫn giữ nguyên các công thức phiền phức không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần lấy toán học ra từ tệp Word và đưa nó cho một bộ xử lý hạ nguồn chỉ hiểu văn bản thuần.
@@ -296,8 +292,3 @@ Có thêm các kịch bản khác trong đầu—như chỉ trích xuất các c
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

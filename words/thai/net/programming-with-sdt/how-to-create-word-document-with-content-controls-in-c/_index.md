@@ -34,10 +34,6 @@ title: วิธีสร้างเอกสาร Word ด้วย Content C
 url: /th/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร word ด้วย content controls ใน C#
 
 หากคุณต้องการ **สร้างเอกสาร word** ที่รวม structured content controls คู่มือนี้จะแสดงวิธีเพิ่มแท็ก plain‑text, **ตั้งค่าข้อความ placeholder**, และ **บันทึกเอกสารเป็น docx** ด้วย Aspose.Words for .NET ตัวอย่างสามารถทำงานได้เต็มรูปแบบและแสดงวิธีที่แนะนำสำหรับการสร้าง Word ด้วยโปรแกรม
@@ -240,8 +236,3 @@ class Program
 - [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [สร้างเอกสาร Word ด้วยตารางโดยใช้ Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [สร้างเอกสาร Word พร้อม Header และ Footer โดยใช้ Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

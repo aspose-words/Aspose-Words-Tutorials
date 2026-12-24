@@ -63,23 +63,11 @@ og_description: Código passo a passo para adicionar números de página dinâmi
 og_image_alt: Guia que mostra como adicionar números de página automáticos ao rodapé de um documento Word usando Aspose.Words para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar números de página ao rodapé de um documento Word usando Aspose.Words para .NET
 Este tutorial mostra como usar Aspose.Words Document e DocumentBuilder para inserir números de página que são atualizados automaticamente no rodapé primário de um documento Word. Ao adicionar números de página programaticamente, você garante paginação consistente em todo o arquivo sem edição manual. O código de exemplo está pronto para ser executado em um ambiente .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: `InsertField` recebe o código do campo e um resultado de campo opcional; pas
 
 **Q: Posso colocar os mesmos campos "Page X of Y" no cabeçalho em vez do rodapé?**  
 A: Sim—substitua `HeaderFooterType.FooterPrimary` por `HeaderFooterType.HeaderPrimary` (ou outro tipo de cabeçalho) antes de inserir os campos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

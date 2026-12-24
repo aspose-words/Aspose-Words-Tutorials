@@ -59,10 +59,6 @@ title: Cara menambahkan diagram lingkaran ke dokumen Word menggunakan Java
 url: /id/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan diagram lingkaran ke dokumen Word – panduan lengkap Java
 
 Jika Anda perlu **menambahkan diagram lingkaran ke dokumen Word** secara programatis, tutorial ini menunjukkan secara tepat cara melakukannya dengan Aspose.Words untuk Java. Anda akan melihat alur kerja lengkap: memuat DOCX, membuat diagram lingkaran, meledakkan irisan pertama, dan mengubah diagram menjadi donat dengan mengatur ukuran lubang.
@@ -319,8 +315,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

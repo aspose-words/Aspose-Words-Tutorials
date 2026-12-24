@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd licens från ström
 
 ## Introduktion
@@ -106,15 +100,3 @@ Förvara den på en säker plats i din projektkatalog och se till att den är ti
 
 ###5. Kan jag använda licensen från andra källor, som en webbström?
 Ja, samma princip gäller. Se bara till att strömmen innehåller licensfilens data.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

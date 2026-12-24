@@ -22,10 +22,6 @@ title: Create Markdown from Word with Aspose — Step‑by‑Step Guide
 url: /net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Markdown from Word – Complete Aspose.Words Tutorial
 
 Ever needed to **create markdown from word** but kept hitting roadblocks with images disappearing or formatting getting mangled? You're not the only one. In many projects—static‑site generators, documentation pipelines, even quick notes—turning a `.docx` into clean Markdown is a real time‑saver.  
@@ -263,8 +259,3 @@ Next steps? Try:
 * Integrating the converter into a static‑site generator like Hugo or MkDocs to automate documentation builds.
 
 Got questions about **how to use aspose** for other formats (PDF, HTML, EPUB) or want to tweak the image‑naming scheme? Drop a comment below or ping me on GitHub. Happy converting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

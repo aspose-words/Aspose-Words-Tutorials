@@ -45,10 +45,6 @@ title: Aktivera återställningsläge – Återställ korrupt Word-dokument
 url: /sv/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivera återställningsläge – Återställ korrupt Word-dokument
 
 Har du någonsin försökt öppna en **korrupt docx** och sett felmeddelandet stirra tillbaka på dig? Det är frustrerande, särskilt när filen innehåller veckors arbete. Lyckligtvis ger Aspose.Words dig ett sätt att *aktivera återställningsläge* så att du kan försöka rädda innehållet utan manuell kopiering‑och‑klistring.
@@ -244,8 +240,3 @@ Vi har just visat hur man **aktiverar återställningsläge** i Aspose.Words, l�
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [hur man återställer docx – sätt återställningsläge & öppna korrupta Word‑filer](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PDF как JPEG
 
 ## Введение
@@ -100,15 +94,3 @@ Install-Package Aspose.Words
 
 ### Где я могу найти больше руководств по Aspose.Words?
 Проверьте [документация](https://reference.aspose.com/words/net/) для множества учебных пособий и руководств.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

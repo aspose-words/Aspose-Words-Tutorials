@@ -57,10 +57,6 @@ title: Tóm tắt tài liệu AI bằng C# – hướng dẫn chi tiết
 url: /vi/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tóm tắt tài liệu AI bằng C# – hướng dẫn đầy đủ
 
 Nếu bạn cần **ai document summarization** cho một tệp Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong C# từ đầu đến cuối. Bạn sẽ học cách **load a docx file**, cấu hình các tùy chọn tóm tắt, và gọi OpenAI hoặc Google để **summarize text openai**‑style hoặc **summarize docx google**‑style.
@@ -254,8 +250,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Lấy Văn bản trong Tài liệu Word bằng Ranges](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Lưu Tài liệu dưới dạng TXT – Hướng dẫn C# đầy đủ để Chuyển DOCX sang Văn bản Thuần](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Tải với Mã hóa trong Tài liệu Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

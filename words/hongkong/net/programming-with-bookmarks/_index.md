@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用書籤進行文字處理
-
 
 Aspose.Words for .NET 教學課程將引導您了解 Word 文件中使用書籤進行文字處理的各種功能和程式設計技術。在這些教程中，您將學習如何建立、重新命名、刪除和在書籤之間導航。您還將學習如何提取和替換書籤內容，以及如何添加動態書籤並使用它們生成自訂報告。
 
@@ -34,14 +27,3 @@ Aspose.Words for .NET 教學課程將引導您了解 Word 文件中使用書籤�
 | [在 Word 文件中顯示隱藏書籤內容](./show-hide-bookmarked-content/) |透過本詳細的逐步指南了解如何使用 Aspose.Words for .NET 顯示和隱藏 Word 文件中的書籤內容。 |
 | [在 Word 文件中解開](./untangle/) |透過我們詳細的逐步指南，掌握使用 Aspose.Words for .NET 解開 Word 文件中的書籤的方法。非常適合 .NET 開發人員。 |
 | [在 Word 文件中按書籤刪除行](./delete-row-by-bookmark/) |了解如何使用 Aspose.Words for .NET 透過書籤刪除 Word 文件中的一行。按照我們的逐步指南實現高效的文件管理。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

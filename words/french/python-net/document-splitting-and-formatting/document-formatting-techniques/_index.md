@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser les techniques de mise en forme des documents pour un impact visuel
 
 La mise en forme des documents joue un rôle essentiel pour présenter un contenu avec un impact visuel. En programmation, Aspose.Words pour Python s'impose comme un outil puissant pour maîtriser les techniques de mise en forme des documents. Que vous créiez des rapports, des factures ou des brochures, Aspose.Words vous permet de manipuler vos documents par programmation. Cet article vous guidera à travers différentes techniques de mise en forme de documents avec Aspose.Words pour Python, garantissant ainsi un contenu remarquable en termes de style et de présentation.
@@ -165,14 +159,3 @@ Oui, vous pouvez protéger votre document en définissant la protection du docum
 Aspose.Words vous permet d'exporter vos documents vers différents formats, notamment PDF, DOCX, etc.
 
 Pour plus de détails et pour accéder à la documentation et aux téléchargements d'Aspose.Words pour Python, visitez [ici](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Simpan Word sebagai Markdown – Panduan Lengkap dengan Aspose.Words
 url: /id/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai Markdown – Panduan Lengkap dengan Aspose.Words
 
 Pernah membutuhkan untuk **save Word as markdown** tetapi tidak yakin panggilan API mana yang dapat melakukannya? Anda bukan satu-satunya—para pengembang terus bertanya bagaimana cara **convert docx to markdown** tanpa kehilangan keanehan format seperti paragraf kosong.  
@@ -295,8 +291,3 @@ Siap memasukkan ini ke dalam proyek Anda sendiri? Ambil kode, sesuaikan path fil
 
 - [Konversi Word ke Markdown dalam C# – Panduan Lengkap dengan Ekstraksi Gambar](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Comment insérer un bouton de commande dans un document Word avec Java
 url: /fr/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment insérer un bouton de commande dans un document Word avec Java
 
 Si vous devez **insérer un bouton de commande** dans un fichier Word, ce tutoriel vous présente une solution complète avec Aspose.Words for Java. Vous verrez comment ajouter un contrôle de formulaire, configurer sa légende et définir le nom du bouton sans quitter votre IDE.
@@ -221,8 +217,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Insérer un champ de formulaire Combo Box dans un document Word](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Insérer un champ de formulaire Check Box dans un document Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

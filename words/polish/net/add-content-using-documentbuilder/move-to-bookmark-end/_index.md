@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przenieś do końca zakładki w dokumencie Word
 
 ## Wstęp
@@ -110,7 +104,6 @@ builder.MoveToBookmark("MyBookmark1", false, true);
 
 ## Krok 5: Wstaw tekst na końcu zakładki
 
-
 Gdy jesteś na końcu zakładki, możesz wstawić tekst lub inną treść. Dodajmy prostą linię tekstu:
 
 ```csharp
@@ -120,7 +113,6 @@ builder.Writeln("This is a bookmark.");
 I to wszystko! Udało Ci się przejść na koniec zakładki i wstawić tam tekst.
 
 ## Krok 6: Zapisz dokument
-
 
 Na koniec nie zapomnij zapisać zmian:
 
@@ -155,15 +147,3 @@ Możesz uzyskać tymczasową licencję od [Strona internetowa Aspose](https://pu
 ### 5. Czy Aspose.Words dla .NET jest darmowy?
 
 Aspose.Words dla platformy .NET to produkt komercyjny, ale możesz uzyskać bezpłatną wersję próbną na stronie [Strona internetowa Aspose](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью Markdownsaveoptions
-
 
 Обработка слов с помощью MarkdownSaveOptions — это подробный ресурс, который проведет вас через обработку слов с помощью MarkdownSaveOptions с использованием библиотеки Aspose.Words для .NET. Учебники предоставляют вам пошаговые объяснения, полный исходный код и практические примеры для понимания и использования MarkdownSaveOptions для экспорта документов Word в формат Markdown. Вы узнаете, как настраивать параметры экспорта, такие как управление изображениями, выравнивание содержимого таблиц, преобразование стилей и многое другое. Этот ресурс необходим разработчикам, которые хотят интегрировать функциональность экспорта Markdown в свои приложения с помощью Aspose.Words для .NET.
 
@@ -73,13 +66,3 @@
 | [Сохранить Word как Markdown – Экспортировать таблицы в HTML с Aspose.Words](./save-word-as-markdown-export-tables-to-html-with-aspose-word/) | Экспортируйте таблицы из Word в HTML при сохранении в формате Markdown с помощью Aspose.Words для .NET. |
 | [Сохранить markdown как docx в C# – пошаговое руководство](./save-markdown-as-docx-in-c-step-by-step-guide/) | Подробное руководство по сохранению markdown в формате docx с использованием C# и Aspose.Words. |
 | [Aspose docx в markdown – Полное руководство по конвертации и извлечению изображений](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/) | Подробное руководство по конвертации DOCX в Markdown с извлечением изображений с помощью Aspose.Words для .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

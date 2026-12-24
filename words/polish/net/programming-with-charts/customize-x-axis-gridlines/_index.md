@@ -59,23 +59,11 @@ og_description: Włącz i kolorowo dostosuj pierwotne linie siatki osi X wykresu
 og_image_alt: Poradnik pokazujący dokument Word z wykresem słupkowym, w którym główne linie siatki pierwotnej osi X są podświetlone własnym kolorem przy użyciu Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj linie siatki osi X w wykresie słupkowym przy użyciu Aspose.Words
 W tym samouczku dowiesz się, jak utworzyć dokument Word, wstawić wykres słupkowy, zastąpić jego domyślne dane, a następnie włączyć główne linie siatki na pierwotnej osi X. Zobaczysz także, jak zmienić kolor linii siatki, aby pasował do Twojego projektu. Postępuj zgodnie z kodem krok po kroku, aby uzyskać precyzyjną kontrolę nad widocznością i stylizacją linii siatki osi X.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -115,12 +103,3 @@ A: Użyj `horizontalAxis.Format.Stroke.Weight` i przypisz wartość typu double 
 
 **Q: Czy mogę zmienić wzór kreski głównych linii siatki osi X?**  
 A: Tak, ustaw `horizontalAxis.Format.Stroke.DashStyle` na wartość wyliczenia `DashStyle`, taką jak `DashStyle.Dash` lub `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Használja a célgép betűtípusát
 
 ## Bevezetés
@@ -119,15 +113,3 @@ Igen, használhatod a `DocumentRenderer` osztályt a dokumentum mentés előtti 
 
 ### Testreszabhatom tovább a HTML kimenetet?
 Abszolút! A `HtmlFixedSaveOptions` osztály különféle tulajdonságokat biztosít a HTML-kimenet testreszabásához. Fedezze fel a [dokumentáció](https://reference.aspose.com/words/net/) az összes elérhető opcióhoz.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

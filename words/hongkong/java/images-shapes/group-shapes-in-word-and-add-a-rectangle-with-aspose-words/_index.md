@@ -48,10 +48,6 @@ title: 在 Word 中將形狀群組，並使用 Aspose.Words 新增矩形
 url: /zh-hant/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中分組形狀並使用 Aspose.Words 添加矩形
 
 如果您需要在程式中添加矩形時 **在 Word 中分組形狀**，本指南提供完整、可直接執行的解決方案。您將會看到如何插入群組形狀、添加矩形形狀、設定形狀大小，最後儲存文件以即時檢視結果。
@@ -198,8 +194,3 @@ public class GroupShapesExample {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

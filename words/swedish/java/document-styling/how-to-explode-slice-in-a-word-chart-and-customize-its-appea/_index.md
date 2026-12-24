@@ -35,10 +35,6 @@ title: Hur du drar ut en del i ett Word-diagram och anpassar dess utseende
 url: /sv/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exploderar en del i ett Word‑diagram och anpassar dess utseende
 
 Om du behöver **how to explode slice** i ett Word‑diagram, visar den här guiden exakt hur. Oavsett om du förbereder en försäljningspresentation eller en finansiell rapport, kan det att explodera en paj‑diagramdel eller justera ett doughnut‑hål få den viktigaste datan att sticka ut. I följande avsnitt kommer du också att lära dig hur du **modify chart in Word**, **explode pie chart slice**, **change doughnut chart size**, och **customize pie chart word** dokument med Aspose.Words for Java.
@@ -221,8 +217,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Dölj diagramaxel i ett Word‑dokument](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Infoga bubbeldiagram i Word‑dokument](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

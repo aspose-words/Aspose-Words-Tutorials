@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funkce otevřeného typu
 
 ## Zavedení
@@ -118,14 +112,3 @@ Aspose.Words podporuje různé verze .NET, včetně .NET Framework, .NET Core a 
 
 ### Jak si mohu vyzkoušet Aspose.Words před zakoupením?
 Zkušební verzi zdarma si můžete stáhnout z [Webové stránky Aspose](https://releases.aspose.com/) a požádat o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

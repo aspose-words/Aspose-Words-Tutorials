@@ -24,10 +24,6 @@ title: Aspose betöltési beállítások – DOCX betöltése egyéni betűtípu
 url: /hu/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Load Options – DOCX betöltése egyedi betűtípus‑beállításokkal
 
 Gondolkodtál már azon, hogyan lehet egy DOCX fált betölteni C#‑ban anélkül, hogy hiányzó betűtípusokba ütköznél? Nem vagy egyedül. **Aspose Load Options** lehetővé teszi, hogy pontosan szabályozd, hogyan nyílik meg egy Word‑dokumentum, egyedi betűtípus‑beállításokat állíts be, és még a hiányzó betűtípusokat is észleld, mielőtt problémává válnának.
@@ -264,8 +260,3 @@ Végigvezettünk egy komplett megoldáson a **aspose load options** használatá
 Innen tovább felfedezheted a kapcsolódó témákat, például a **load word document** konvertálását PDF‑re, vízjelek hozzáadását, vagy több tucat fájl kötegelt feldolgozását egy mappában. Ugyanaz a minta – `LoadOptions` létrehozása, visszahívások csatolása, majd `new Document(...)` hívása – az egész Aspose.Words API‑ban működik.
 
 Van kérdésed egy konkrét szélsőséges esettel kapcsolatban, például jobbra‑balra nyelvek vagy titkosított DOCX fájlok kezelése? Hagyd meg a kommentet, vagy nézd meg az Aspose.Words dokumentációt a mélyebb részletekért. Boldog kódolást, és legyenek a dokumentumaid mindig úgy megjelenítve, ahogy elvárod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

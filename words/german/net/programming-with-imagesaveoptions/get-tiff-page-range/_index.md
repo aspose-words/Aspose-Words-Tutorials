@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiff-Seitenbereich abrufen
 
 ## Einführung
@@ -114,14 +108,3 @@ Ja, Sie können Aspose.Words verwenden, um Ihrem Word-Dokument Anmerkungen oder 
 ### Welche anderen Bildformate werden von Aspose.Words für .NET unterstützt?
 
 Aspose.Words für .NET unterstützt eine Vielzahl von Bildformaten, darunter PNG, JPEG, BMP und GIF. Sie können das gewünschte Format im `ImageSaveOptions`.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 10
 url: /de/net/programming-with-ooxmlsaveoptions/ooxml-compliance-iso-29500_2008_strict/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ooxml-Konformität Iso 29500_2008_Strict
-
 
 In diesem Tutorial untersuchen wir den bereitgestellten C#-Quellcode, um die Einhaltung von Ooxml ISO 29500_2008_Strict beim Speichern eines Dokuments mit Aspose.Words für .NET sicherzustellen. Diese Funktion stellt sicher, dass das generierte Dokument den ISO 29500_2008_Strict-Spezifikationen entspricht.
 
@@ -77,9 +72,3 @@ Ooxml Iso 29500_2008_Strenge Konformität gewährleistet eine bessere Kompatibil
 Aspose.Words für .NET erleichtert die Sicherstellung der Ooxml ISO 29500_2008_Strict-Konformität durch die Bereitstellung flexibler und leistungsstarker Sicherungsoptionen. Sie können diese Funktionalität in Ihre Projekte integrieren, um sicherzustellen, dass die generierten Dokumente den neuesten Standards entsprechen.
 
 Entdecken Sie gerne weitere Funktionen von Aspose.Words für .NET, um Ihre Dokumentenverarbeitung zu verbessern und Ihren Arbeitsablauf zu optimieren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

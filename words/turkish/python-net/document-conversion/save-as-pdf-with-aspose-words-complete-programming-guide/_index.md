@@ -52,10 +52,6 @@ title: Aspose.Words ile PDF Olarak Kaydet – Tam Programlama Rehberi
 url: /tr/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Olarak Kaydetme Aspose.Words – Tam Programlama Kılavuzu
 
 Hiç **PDF olarak kaydetme** ihtiyacı duyup erişilebilirlik veya karmaşık denklemlerin kaybolmasından endişe ettiniz mi? Tek başınıza değilsiniz. Bu öğreticide gerçek bir senaryoyu adım adım inceleyeceğiz: olası bir bozuk *.docx* dosyasını yüklemek, erişilebilir bir PDF’e dönüştürmek, aynı dosyayı **denklemleri latex olarak dışa aktar** seçeneğiyle Markdown’a çevirmek ve son PDF’e özel gölgeli bir şekil eklemek.  
@@ -253,14 +249,8 @@ Betik çalıştırıldığında üç dosya üretilir:
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan örnekler sunar. Her kaynak, adım adım açıklamalar ve çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif yaklaşımları keşfedebilirsiniz.
 
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

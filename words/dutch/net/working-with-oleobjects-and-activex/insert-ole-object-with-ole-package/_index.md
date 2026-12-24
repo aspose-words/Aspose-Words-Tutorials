@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ole-object in Word invoegen met Ole-pakket
 
 ## Invoering
@@ -110,14 +104,3 @@ Ja, Aspose.Words ondersteunt zowel .NET Framework als .NET Core.
 
 ### Kan ik het ingesloten OLE-object in het Word-document bewerken?
 Nee, je kunt het OLE-object niet rechtstreeks in Word bewerken. Je moet het openen in de oorspronkelijke applicatie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

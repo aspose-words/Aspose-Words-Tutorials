@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Finjustera dokumentalternativ och inställningar för effektivitet
-
 
 ## Introduktion till Aspose.Words för Python:
 
@@ -150,14 +143,3 @@ doc.save("output.pdf", aw.SaveFormat.PDF)
 ### Var kan jag hitta mer information om Aspose.Words för Python?
 
 Du kan hänvisa till dokumentationen på [här](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

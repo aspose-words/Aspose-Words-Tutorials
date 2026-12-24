@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการฟิลด์และข้อมูลในเอกสาร Word
-
 
 การจัดการฟิลด์และข้อมูลในเอกสาร Word จะช่วยเพิ่มประสิทธิภาพการทำงานอัตโนมัติของเอกสารและการแสดงข้อมูลได้อย่างมาก ในคู่มือนี้ เราจะสำรวจวิธีการทำงานกับฟิลด์และข้อมูลโดยใช้ Aspose.Words for Python API ตั้งแต่การแทรกเนื้อหาแบบไดนามิกไปจนถึงการแยกข้อมูล เราจะครอบคลุมขั้นตอนสำคัญพร้อมตัวอย่างโค้ด
 
@@ -135,14 +128,3 @@ doc.update_fields()
 ## เข้าถึงแหล่งข้อมูลเพิ่มเติม
 
 สำหรับข้อมูลโดยละเอียดเพิ่มเติมและตัวอย่างโค้ด โปรดไปที่ [เอกสารอ้างอิง API Aspose.Words สำหรับ Python](https://reference.aspose.com/words/python-net/)หากต้องการดาวน์โหลดเวอร์ชันล่าสุดของไลบรารี โปรดไปที่ [หน้าดาวน์โหลด Aspose.Words สำหรับ Python](https://releases-aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

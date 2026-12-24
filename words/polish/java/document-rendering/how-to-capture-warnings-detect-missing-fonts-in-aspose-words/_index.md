@@ -23,10 +23,6 @@ title: Jak przechwytywać ostrzeżenia – wykrywać brakujące czcionki w Aspos
 url: /pl/java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przechwycić ostrzeżenia – wykrywać brakujące czcionki w Aspose.Words
 
 Zastanawiałeś się kiedyś **jak przechwycić ostrzeżenia**, gdy dokument Word jest ładowany i niektóre czcionki nie są dostępne na komputerze? Nie jesteś sam. W wielu rzeczywistych projektach brakujące czcionki powodują ciche przesunięcia układu, a jedynym sposobem, aby dowiedzieć się, co się stało, jest nasłuchiwanie strumienia ostrzeżeń emitowanego przez Aspose.Words.  
@@ -205,8 +201,3 @@ Teraz wiesz **jak przechwycić ostrzeżenia** w Aspose.Words dla Javy, **wykrywa
 Gotowy na kolejny krok? Spróbuj rozszerzyć ten wzorzec, aby **wykrywać brakujące obrazy**, **śledzić nieobsługiwane funkcje**, a nawet **automatycznie osadzać brakujące czcionki** w pliku wyjściowym. To samo podejście do przechwytywania ostrzeżeń działa w wielu innych scenariuszach przetwarzania dokumentów, czyniąc Twój kod odpornym i przyszłościowym.
 
 Szczęśliwego kodowania i niech Twoje dokumenty zawsze renderują się pięknie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

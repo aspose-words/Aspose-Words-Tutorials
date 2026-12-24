@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將許可套用至 Aspose.Words for Java
-
 
 在本教程中，我們將引導您完成向 Aspose.Words for Java 申請許可的過程。許可對於釋放 Aspose.Words 的全部潛力並確保您的應用程式可以不受限制地使用它至關重要。我們將為您提供必要的原始程式碼並指導您如何有效地設定許可。
 
@@ -111,7 +104,6 @@ try {
 
 在本教程中，我們介紹了向 Aspose.Words for Java 應用程式授權的基本步驟。許可對於釋放這個強大庫的全部潛力至關重要。現在，您可以在 Java 應用程式中無縫建立、編輯和操作 Word 文件。
 
-
 ## 常見問題解答
 
 ### 如何取得 Aspose.Words for Java 的臨時授權？
@@ -130,15 +122,3 @@ Aspose.Words for Java 定期更新以確保與最新的 Java 版本相容。
 是的，您可以在 Aspose.Words for Java 文件中找到範例專案和程式碼範例。
 
 現在您已經全面了解如何將許可套用到 Aspose.Words for Java，您可以開始利用其強大的功能在 Java 應用程式中進行文件處理。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

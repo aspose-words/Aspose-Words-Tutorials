@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προτιμώμενες ρυθμίσεις πλάτους
 
 ## Εισαγωγή
@@ -137,14 +131,3 @@ doc.Save(dataDir + "WorkingWithTables.PreferredWidthSettings.docx");
 
 ### Τι συμβαίνει εάν το συνολικό πλάτος του πίνακα είναι μικρότερο από το άθροισμα όλων των πλάτους των κελιών;
 Ο πίνακας θα προσαρμόσει αυτόματα το πλάτος των κελιών ώστε να χωράει στον διαθέσιμο χώρο, κάτι που μπορεί να προκαλέσει συρρίκνωση ορισμένων κελιών.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

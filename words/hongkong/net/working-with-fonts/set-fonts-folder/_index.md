@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定字體資料夾
 
 ## 介紹
@@ -106,14 +100,3 @@ Aspose.Words 將嘗試使用系統字體中的類似字體來取代遺失的字�
 
 ### 如果我遇到問題，我可以在哪裡獲得支援？
 您可以從 [Aspose.Words 支援論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

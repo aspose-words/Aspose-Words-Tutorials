@@ -24,10 +24,6 @@ title: Aspose.Words ile Boş Word Belgesi Oluşturma – Adım Adım Kılavuz
 url: /tr/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş Word belgesi oluşturma – Tam C# Öğreticisi
 
 Microsoft Word'ü açmadan programlı bir şekilde **create blank word document** oluşturmanın nasıl olduğunu hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok otomasyon projesinde yeni bir .docx dosyasına ihtiyacımız var, üzerine bir şekil yerleştiriyoruz, o şekle güzel bir gölge veriyoruz ve ardından **save word with shape**'i daha sonra kullanmak üzere kaydediyoruz.  
@@ -218,8 +214,3 @@ Buradan deneyler yapabilirsiniz—farklı şekil tiplerini deneyin, renklerle oy
 Daha fazla sorunuz mu var? Bir yorum bırakın, iyi kodlamalar!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

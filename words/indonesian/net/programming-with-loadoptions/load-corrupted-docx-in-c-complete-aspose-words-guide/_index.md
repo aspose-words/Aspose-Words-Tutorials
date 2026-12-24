@@ -24,10 +24,6 @@ title: Muat DOCX Rusak di C# – Panduan Lengkap Aspose.Words
 url: /id/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat DOCX Rusak – Panduan Lengkap Aspose.Words
 
 Pernah mencoba **memuat docx yang rusak** dan melihat aplikasi Anda langsung crash? Itu memang menyebalkan—terutama ketika bagian lain dari file tersebut sempurna. Kabar baiknya? Aspose.Words memberi Anda kontrol yang sangat detail tentang cara menangani bagian yang rusak, sehingga Anda masih dapat mengekstrak apa yang masih dapat digunakan.
@@ -297,11 +293,4 @@ Dengan pengetahuan ini Anda dapat mengubah error yang berpotensi fatal menjadi f
 
 Punya pertanyaan atau file rumit yang tidak mau bekerja? Tinggalkan komentar di bawah, dan kami akan membantu memecahkan masalah bersama. Selamat coding!  
 
-
-
 ![Diagram yang menunjukkan alur kerja memuat docx rusak](/images/load-corrupted-docx-workflow.png "diagram alur kerja memuat docx rusak")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

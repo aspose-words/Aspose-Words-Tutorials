@@ -37,10 +37,6 @@ title: كيفية إخفاء الشكل في مستند Word باستخدام Ja
 url: /ar/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إخفاء الشكل في مستند Word باستخدام Java
 
 إذا كنت بحاجة إلى إخفاء شكل في ملف Word، فإن هذا الدليل يوضح لك بالضبط **كيفية إخفاء الشكل** برمجيًا. سواءً كنت تولد تقارير، أو تنظف القوالب، أو تُعدّ مستندات للامتثال، يمكنك جعل الشكل غير مرئي دون إزالته من بنية الملف.
@@ -219,8 +215,3 @@ System.out.println("Shape hidden flag: " + hiddenShape.isHidden()); // prints tr
 - [إنشاء شكل مستطيل في Word باستخدام Java – دليل كامل](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [إضافة ظل إلى الشكل في Word – دليل Aspose.Words الكامل](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [إنشاء مستند Word بـ Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

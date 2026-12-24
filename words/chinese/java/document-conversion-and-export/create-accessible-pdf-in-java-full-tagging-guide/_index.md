@@ -42,10 +42,6 @@ title: 在 Java 中创建可访问的 PDF – 完整标记指南
 url: /zh/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建可访问的 PDF – 完整标签指南
 
 有没有想过如何直接从 Java 代码创建 **可访问的 PDF** 文件？你并不孤单。许多开发者需要为依赖屏幕阅读器的用户提供服务，而普通 PDF 与可访问 PDF 之间的差距可能非常大。在本教程中，我们将演示 **如何为可访问性标记 PDF**，展示使用 Aspose PDF for Java **如何创建带标签的 PDF**，并揭示 **向 PDF 添加可访问性标签** 的具体步骤，以便每位阅读器都能获取相同的信息。
@@ -224,15 +220,8 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## 完整可运行示例（复制粘贴即用）
 
-
-
 ## 相关教程
 
 - [从 Word 创建可访问的 PDF – 转换为 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [从 DOCX 创建可访问的 PDF – 完整指南](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

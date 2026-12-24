@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Зачеркивание
 
 ## Введение
@@ -85,14 +79,3 @@ Aspose.Words для .NET — это мощная библиотека обраб
 
 ### Можно ли применять другие параметры форматирования текста с помощью Aspose.Words для .NET?
 Конечно! Aspose.Words для .NET поддерживает широкий спектр параметров форматирования текста, включая полужирный шрифт, курсив, подчеркивание и многое другое.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

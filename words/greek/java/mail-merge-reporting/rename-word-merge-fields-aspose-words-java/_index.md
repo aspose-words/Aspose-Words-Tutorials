@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να μετονομάσετε πεδία συγχώνευσης Word με Aspose.Words για Java: Οδηγός προγραμματιστή
 
 ## Εισαγωγή
@@ -221,13 +214,3 @@ doc.save("YOUR_DOCUMENT_DIRECTORY/RenameMergeFields.Rename.docx");
 - **Υποστήριξη**: [Λάβετε βοήθεια](https://forum.aspose.com/c/words/10)
 
 Ακολουθώντας αυτό το σεμινάριο, θα είστε πλήρως εξοπλισμένοι για να μετονομάσετε πεδία συγχώνευσης σε έγγραφα του Word χρησιμοποιώντας το Aspose.Words για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

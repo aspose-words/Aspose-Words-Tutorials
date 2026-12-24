@@ -22,10 +22,6 @@ title: Jak zkontrolovat gramatiku pomocí lokálního LLM v C#
 url: /cs/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kontrolovat gramatiku pomocí lokálního LLM v C#
 
 Už vás někdy napadlo **jak kontrolovat gramatiku** v dokumentu Word, aniž byste posílali text do cloudu? Nejste v tom sami. Mnoho vývojářů chce soukromí samostatně hostovaného modelu a zároveň AI‑poháněná doporučení. V tomto průvodci si ukážeme, jak zaregistrovat vlastní LLM, nakonfigurovat Aspose.Words, aby jej používal, a nakonec **jak uložit opravené** soubory – vše v čistém C#.
@@ -191,8 +187,3 @@ Tyto rozšíření vám umožní postavit plnohodnotnou platformu „gramatika�
 ---
 
 *Šťastné programování! Pokud narazíte na problémy, zanechte komentář níže – rád vám pomohu nastavení doladit.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

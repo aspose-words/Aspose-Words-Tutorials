@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licentie aanvragen vanuit bestand
 
 ## Invoering
@@ -106,14 +100,3 @@ U kunt een tijdelijke vergunning verkrijgen bij de [Aspose-website](https://purc
 
 ### Is het licentiebestand machinespecifiek?  
 Nee, het licentiebestand is niet gekoppeld aan een specifieke machine. U kunt het op elke machine gebruiken, zolang het binnen de voorwaarden van de licentieovereenkomst valt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

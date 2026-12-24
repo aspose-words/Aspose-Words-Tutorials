@@ -9,12 +9,6 @@ url: /zh-hant/java/document-loading-and-saving/advance-html-documents-saving-opt
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words Java 匯出 HTML：進階選項
 
 在本教學中，您將學會 **如何匯出 HTML**，將 Word 文件透過 Aspose.Words for Java 轉換成 HTML。無論是要 **將 Word 另存為 HTML** 以進行網站發佈，或是 **將 Word 轉換為 HTML** 以供後續處理，進階儲存選項都能讓您對輸出結果進行細緻的控制。我們將逐一說明每個選項的使用時機，並展示這些設定在實務情境中如何發揮作用。
@@ -248,11 +242,3 @@ A: 使用 `SaveFormat.MHTML` 搭配 `exportCidUrlsForMhtmlResources`，即可將
 **最後更新：** 2025-12-19  
 **測試環境：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Buat laporan ringkasan di C# – Panduan Langkah-demi-Langkah Lengkap
 url: /id/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat laporan ringkasan dalam C# – Panduan Langkah‑demi‑Langkah Lengkap
 
 Pernah bertanya-tanya **bagaimana cara merangkum dokumen Word** secara otomatis tanpa menyalin‑tempel paragraf secara manual? Anda bukan satu-satunya. Baik Anda membutuhkan briefing cepat untuk laporan yang panjang atau ingin mengisi dasbor dengan wawasan singkat, kemampuan untuk **membuat laporan ringkasan** secara programatik dapat menghemat jam kerja manual.
@@ -322,8 +318,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 
 - [Buat markdown dari word – Panduan C# Lengkap](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Buat Dokumen Word dengan Tabel Menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

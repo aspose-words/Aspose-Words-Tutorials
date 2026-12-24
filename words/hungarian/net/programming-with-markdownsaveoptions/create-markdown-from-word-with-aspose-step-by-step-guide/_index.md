@@ -24,10 +24,6 @@ title: Markdown létrehozása Wordből az Aspose – Lépésről‑lépésre
 url: /hu/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown létrehozása Wordből – Teljes Aspose.Words útmutató
 
 Volt már szükséged **markdown létrehozására Wordből**, de mindig akadályokba ütköztél, például a képek eltűntek vagy a formázás eltorzult? Nem vagy egyedül. Sok projektben—statikus weboldalkészítők, dokumentációs folyamatok, sőt gyors jegyzetek—egy `.docx` átalakítása tiszta Markdownba igazi időmegtakarítás.  
@@ -256,8 +252,3 @@ Következő lépések? Próbáld ki:
 * Integráld a konvertálót egy statikus weboldalkészítőbe, például Hugo vagy MkDocs, hogy automatizáld a dokumentáció építését.
 
 Van kérdésed arról, **hogyan használj aspose**-t más formátumokhoz (PDF, HTML, EPUB), vagy szeretnéd módosítani a kép‑elnevezési sémát? Írj kommentet alább, vagy keress meg a GitHub‑on. Boldog konvertálást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

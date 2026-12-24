@@ -24,10 +24,6 @@ title: Aspose.Words'ta Bir Şekle Gölge Nasıl Ayarlanır – Tam Rehber
 url: /tr/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words'ta Bir Şekle Gölge Ayarlama – Tam Kılavuz
 
 Sonsuz API belgeleri arasında kaybolmadan bir şekle **gölge nasıl eklenir** diye hiç merak ettiniz mi? Yalnız değilsiniz. Bir diyagram, logo veya Word belgesindeki bir açıklama için ince bir düşen gölgeye ihtiyaç duyduklarında birçok geliştirici bir engelle karşılaşıyor. İyi haber? Aspose.Words for Java ile bu iş çok kolay ve sadece birkaç satırla yapabilirsiniz.
@@ -229,8 +225,3 @@ Bir sonraki meydan okumaya hazır mısınız? Bu gölge ayarlarını **gradient 
 Bu kılavuzu faydalı bulduysanız, bir yorum bırakın, kendi varyasyonlarınızı paylaşın veya **şekil biçimlendirme**, **metin efektleri** ve **belge dönüştürme** konularındaki diğer öğreticilerimize göz atın. Kodlamanın tadını çıkarın! 
 
 ![şekle gölge ayarlama örneği](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

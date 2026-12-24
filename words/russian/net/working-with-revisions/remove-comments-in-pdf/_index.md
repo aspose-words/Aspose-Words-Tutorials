@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить комментарии в PDF-файле
 
 ## Введение
@@ -45,7 +39,6 @@ using Aspose.Words.Layout;
 
 Давайте начнем с загрузки документа, содержащего комментарии. Этот документ должен храниться в каталоге, к которому у вас есть доступ.
 
-
 ```csharp
 // Путь к каталогу документов.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ doc.LayoutOptions.CommentDisplayMode = CommentDisplayMode.Hide;
 ## Шаг 3: Сохраните документ как PDF
 
 Наконец, мы сохраняем измененный документ как PDF. Этот шаг гарантирует, что наши комментарии будут удалены в выходном файле.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
 
 ### Как я могу приобрести лицензию на Aspose.Words?
 Вы можете купить лицензию у [здесь](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

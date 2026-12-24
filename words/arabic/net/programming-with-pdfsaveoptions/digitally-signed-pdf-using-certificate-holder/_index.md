@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة التوقيع الرقمي إلى ملف PDF باستخدام حامل الشهادة
 
 ## مقدمة
@@ -103,14 +97,3 @@ Aspose.Words for .NET هو منتج تجاري، ولكن يمكنك تنزيل 
 
 ### هل يمكنني استخدام Aspose.Words لـ .NET لتوقيع أنواع أخرى من المستندات؟
 نعم، يمكن استخدام Aspose.Words for .NET لتوقيع أنواع مختلفة من المستندات، وليس فقط ملفات PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

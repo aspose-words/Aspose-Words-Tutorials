@@ -49,10 +49,6 @@ title: Create PDF/UA Compliant File from Word – Full Export Guide
 url: /net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF/UA Compliant File – Complete Export Tutorial
 
 Ever needed to **create PDF/UA compliant file** but weren’t sure which settings to flip? You’re not alone. Many developers hit a wall when turning a Word document into an *accessible* PDF, especially when compliance with PDF/UA (Universal Accessibility) is a must.  
@@ -265,16 +261,9 @@ Got more questions about accessible PDF generation? Drop a comment, and happy co
 
 ![Diagram showing the flow from Word document to PDF/UA compliant file](/images/create-pdf-ua-compliant-file-diagram.png "create pdf/ua compliant file flow diagram")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF in C# – PDF Accessibility Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

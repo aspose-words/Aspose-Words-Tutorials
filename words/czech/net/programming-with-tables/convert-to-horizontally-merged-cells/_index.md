@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převést na vodorovně sloučené buňky
 
 ## Zavedení
@@ -89,14 +83,3 @@ Ano, Aspose.Words pro .NET umožňuje použít licenci ze souboru i ze streamu. 
 
 ### Jaké další funkce nabízí Aspose.Words pro .NET?  
 Aspose.Words pro .NET nabízí širokou škálu funkcí včetně generování dokumentů, manipulace s nimi, konverze a vykreslování. Podívejte se na [dokumentace](https://reference.aspose.com/words/net/) pro více informací.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

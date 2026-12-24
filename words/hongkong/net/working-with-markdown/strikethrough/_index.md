@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除線
 
 ## 介紹
@@ -85,14 +79,3 @@ Aspose.Words for .NET 是一個強大的文件處理庫，允許開發人員以�
 
 ### 我可以使用 Aspose.Words for .NET 套用其他文字格式選項嗎？
 絕對地！ Aspose.Words for .NET 支援多種文字格式選項，包括粗體、斜體、底線等。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

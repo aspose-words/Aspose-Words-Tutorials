@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení sloupců poznámky pod čarou
 
 ## Zavedení
@@ -89,14 +83,3 @@ Ne, nastavení sloupců poznámky pod čarou ovlivní pouze oblast poznámky pod
 
 ### Mohu si před uložením dokumentu zobrazit náhled změn?  
 Ano, k náhledu dokumentu můžete použít možnosti vykreslování v Aspose.Words. To však vyžaduje další kroky a nastavení.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

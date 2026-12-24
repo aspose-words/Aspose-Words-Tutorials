@@ -58,10 +58,6 @@ title: How to Add Content Control and Create Word Document with Aspose – Compl
 url: /net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Content Control – Create Word Document with Aspose
 
 Ever wondered **how to add content control** to a Word file without opening the UI? Maybe you need to generate contracts, invoices, or templates on the fly and you’d rather let code do the heavy lifting. The good news is that Aspose.Words makes this a piece of cake. In this guide we’ll walk through the exact steps to **create word document aspose**‑style, sprinkle in a plain‑text content control, and save the result—all in C#.
@@ -291,14 +287,8 @@ These patterns show that **how to add content control** is just the beginning; A
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Add a New Section to Word Document | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

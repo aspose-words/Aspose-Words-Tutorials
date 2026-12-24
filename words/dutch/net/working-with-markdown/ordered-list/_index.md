@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geordende lijst
 
 ## Invoering
@@ -103,14 +97,3 @@ Ja, u kunt doorgaan met nummeren met dezelfde lijstopmaak. Met Aspose.Words kunt
 
 ### Hoe kan ik de lijstopmaak verwijderen?  
 U kunt de lijstopmaak verwijderen door `ListFormat.RemoveNumbers()`Hiermee worden de lijstitems weer omgezet in gewone alinea's.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

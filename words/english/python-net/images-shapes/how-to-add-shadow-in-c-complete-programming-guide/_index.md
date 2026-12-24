@@ -20,10 +20,6 @@ title: How to Add Shadow in C# – Complete Programming Guide
 url: /python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Shadow in C# – Complete Programming Guide
 
 How to add shadow in C# is a common need when you want your graphics to pop off the page. In this tutorial we’ll walk through the exact steps to set up a shape’s shadow, including how to set shadow distance, adjust blur, and pick the right color.  
@@ -248,8 +244,3 @@ Now that you’ve mastered the basics, try experimenting:
 Each variation reinforces the same core concepts, so you’ll become comfortable customizing shadows for any scenario.  
 
 Got more questions? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

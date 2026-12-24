@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reduza o tamanho do documento PDF com imagens de redução de resolução
 
 ## Introdução
@@ -96,14 +90,3 @@ A resolução ideal depende das suas necessidades específicas. Normalmente, 72 
 
 ### Aspose.Words para .NET é gratuito?
 Aspose.Words para .NET é um produto comercial, mas você pode baixar uma versão de avaliação gratuita [aqui](https://releases.aspose.com/) ou solicitar um [licença temporária](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

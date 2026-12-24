@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定字體資料夾系統和自訂資料夾
 
 ## 介紹
@@ -119,14 +113,3 @@ Aspose.Words 支援各種格式，包括 DOCX、PDF、HTML 等。
 ### 如何處理字型替換通知？
 
 您可以使用以下方式處理字型替換通知 `FontSettings` 班級的 `FontSubstitutionWarning` 事件。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

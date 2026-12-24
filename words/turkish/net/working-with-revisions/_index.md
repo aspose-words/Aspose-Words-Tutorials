@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revizyonlarla Kelime İşleme
 
 Words Processing with Revisions eğitimleri, Aspose.Words for .NET'te Words Processing with revisions'ın özelliklerini size gösterir. Bu eğitimler, bir Word belgesinde revizyonları nasıl ekleyeceğinizi, kabul edeceğinizi, reddedeceğinizi ve görüntüleyeceğinizi gösterir. Ayrıca revizyonlara nasıl göz atacağınızı, her revizyon hakkında ayrıntılı bilgi alacağınızı ve revizyonları birleştirme gibi gelişmiş işlemleri nasıl gerçekleştireceğinizi öğreneceksiniz.
@@ -33,14 +27,3 @@ Bu eğitimleri takip ederek, Aspose.Words for .NET kullanarak Word belgelerinizd
 | [Gözden Geçirilmiş Sürüme Erişim](./access-revised-version/) Aspose.Words for .NET kullanarak bir belgenin revize edilmiş sürümüne nasıl erişeceğinizi ve görüntüleyeceğinizi öğrenin. Sorunsuz belge yönetimi için adım adım kılavuzumuzu izleyin. |
 | [İzlenen Belgede Düğümü Taşı](./move-node-in-tracked-document/) | Ayrıntılı, adım adım kılavuzumuzla Aspose.Words for .NET kullanarak izlenen bir Word belgesindeki düğümleri nasıl taşıyacağınızı öğrenin. Geliştiriciler için mükemmel. |
 | [Şekil Revizyonu](./shape-revision/) | Bu kapsamlı kılavuzla .NET için Aspose.Words'ü kullanarak Word belgelerindeki şekil revizyonlarını nasıl ele alacağınızı öğrenin. Değişiklikleri izleme, şekil ekleme ve daha fazlasında ustalaşın. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

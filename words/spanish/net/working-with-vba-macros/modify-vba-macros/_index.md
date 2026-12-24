@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar macros de VBA de un documento de Word
 
 ## Introducción
@@ -138,14 +132,3 @@ Si guarda un documento de Word con macros de VBA sin habilitarlas, estas no se e
 
 ### ¿Dónde puedo comprar Aspose.Words para .NET?  
 Puede adquirir Aspose.Words para .NET en [página de compra](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

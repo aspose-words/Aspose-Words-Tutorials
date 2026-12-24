@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 대체 설정 지정
 
 ## 소개
@@ -124,14 +118,3 @@ XML 파일은 모든 텍스트 편집기를 사용하여 만들 수 있습니다
 ### 질문 5: Aspose.Words에 대한 지원이 있나요?
 
 네, 다음에서 지원을 찾을 수 있습니다. [Aspose.Words 지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

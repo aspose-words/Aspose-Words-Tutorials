@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tableaux et mise en forme
-
-
 
 ## Tutoriels : Introduction aux tableaux et à la mise en forme dans Aspose.Words
 
@@ -48,13 +40,3 @@ Apprenez à créer et à mettre en forme des filigranes dans vos documents avec 
 Apprenez à optimiser les tableaux pour la présentation des données dans des documents Word avec Aspose.Words pour Python. Améliorez la lisibilité et l'attrait visuel grâce à des instructions étape par étape et des exemples de code source.
 ### [Styles et formatage des tableaux de documents](./document-table-styles-formatting/)
 Apprenez à styliser et formater des tableaux de documents avec Aspose.Words pour Python. Créez, personnalisez et exportez des tableaux grâce à des guides pas à pas et des exemples de code. Améliorez vos présentations dès aujourd'hui ! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

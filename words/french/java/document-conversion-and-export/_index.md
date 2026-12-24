@@ -11,12 +11,6 @@ url: /fr/java/document-conversion-and-export/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un filigrane – Conversion et export de documents
 
 Si vous cherchez à **comment ajouter un filigrane** tout en exploitant tout le potentiel d'Aspose.Words for Java pour la conversion et l'exportation de documents, vous êtes au bon endroit. Dans cet article, nous vous fournirons une liste détaillée de tutoriels pour vous aider à maîtriser cette API puissante, ainsi que des conseils sur la conversion de DOCX en PDF, la génération d'étiquettes de code-barres et le formatage des tableaux.
@@ -429,11 +423,3 @@ R : Oui, une licence commerciale est nécessaire pour les déploiements en pro
 **Dernière mise à jour :** 2025-12-10  
 **Testé avec :** Aspose.Words for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

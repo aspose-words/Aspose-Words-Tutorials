@@ -12,12 +12,6 @@ url: /hu/java/document-operations/aspose-words-java-postscript-book-fold-setting
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word konvertálása PostScript-re könyvösszehajtási beállításokkal Java-ban
 
 Fedezze fel, hogyan lehet egyszerűen **Word‑t PostScript‑re konvertálni**, és professzionális kinézetű füzeteket létrehozni az Aspose.Words for Java segítségével. Ez a lépésről‑lépésre útmutató végigvezet a Java környezet beállításán, a szükséges mentési beállítások konfigurálásán, valamint a könyvösszehajtási nyomtatási beállítások alkalmazásán a magas minőségű kimenet érdekében.
@@ -225,11 +219,3 @@ A: A beállítás szakaszonként kerül alkalmazásra; győződjön meg róla, h
 **Utoljára frissítve:** 2026-02-06  
 **Tesztelt verzió:** Aspose.Words 25.3 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

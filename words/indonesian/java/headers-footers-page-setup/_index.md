@@ -5,12 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Header, Footer & Pengaturan Halaman untuk Aspose.Words Java
 
 Jelajahi panduan langkah demi langkah yang komprehensif untuk operasi header, footer & pengaturan halaman menggunakan Aspose.Words untuk Java. Tutorial ini mencakup contoh kode lengkap dan penjelasan terperinci.
@@ -46,13 +40,3 @@ Pelajari cara mengonversi margin halaman antara titik, inci, milimeter, dan piks
 - [Forum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

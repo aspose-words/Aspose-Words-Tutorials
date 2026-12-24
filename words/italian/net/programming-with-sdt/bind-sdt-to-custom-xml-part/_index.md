@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Associa SDT alla parte XML personalizzata
 
 ## Introduzione
@@ -119,14 +113,3 @@ Sì, è possibile associare gli SDT agli attributi XML specificando l'espression
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Words per .NET?
 È possibile trovare una documentazione completa su Aspose.Words per .NET all'indirizzo [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: 空白のWord文書を作成し、図形に影を追加する – 完全�
 url: /ja/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空白の Word ドキュメントを作成し、図形に影を追加する – 完全チュートリアル
 
 **空白の Word ドキュメントを作成**し、そして図形にさりげない影を付けて際立たせる必要がありましたか？ あなただけではありません。多くのレポート、チラシ、社内ダッシュボードでは、少しの奥行きを加えるだけで平坦な長方形が目を引くビジュアルキューに変わります。  
@@ -245,8 +241,3 @@ print(f"💾 Document saved as '{output_path}'. Open it in Word to see the effec
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説とともに完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
 - [Aspose.Words を使用して Word に長方形シェイプを作成 – ステップバイステップガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

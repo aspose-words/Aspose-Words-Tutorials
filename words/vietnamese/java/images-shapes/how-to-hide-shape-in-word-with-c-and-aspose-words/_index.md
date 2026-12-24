@@ -64,10 +64,6 @@ title: Cách ẩn hình trong Word bằng C# và Aspose.Words
 url: /vi/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách ẩn hình dạng trong Word bằng C# và Aspose.Words
 
 Nếu bạn cần ẩn hình dạng trong Word mà vẫn giữ hình dạng trong cấu trúc tài liệu, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sử dụng Aspose.Words cho .NET, bạn có thể chèn một hình chữ nhật, ẩn nó và vẫn giữ vị trí để xử lý sau này.
@@ -256,13 +252,7 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **cập nhật thu
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

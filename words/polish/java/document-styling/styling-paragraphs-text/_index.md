@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stylizowanie akapitów i tekstu w dokumentach
 
 ## Wstęp
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // Dolny margines w punktach
 tym kompleksowym przewodniku zbadaliśmy potężne możliwości Aspose.Words for Java do stylizowania akapitów i tekstu w dokumentach. Nauczyłeś się, jak programowo tworzyć, formatować i ulepszać dokumenty, od podstawowej manipulacji tekstem po zaawansowane funkcje. Aspose.Words for Java umożliwia programistom wydajną automatyzację zadań formatowania dokumentów. Ćwicz i eksperymentuj z różnymi funkcjami, aby stać się biegłym w stylizowaniu dokumentów za pomocą Aspose.Words for Java.
 
 Teraz, gdy masz solidne zrozumienie tego, jak stylizować akapity i tekst w dokumentach za pomocą Aspose.Words for Java, jesteś gotowy, aby tworzyć pięknie sformatowane dokumenty dostosowane do Twoich konkretnych potrzeb. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

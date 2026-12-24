@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Citaat
 
 ## Invoering
@@ -105,14 +99,3 @@ Voor ondersteuning kunt u terecht op het Aspose.Words forum [hier](https://forum
 ### Waar kan ik Aspose.Words voor .NET downloaden?
 
 U kunt Aspose.Words voor .NET downloaden van [hier](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

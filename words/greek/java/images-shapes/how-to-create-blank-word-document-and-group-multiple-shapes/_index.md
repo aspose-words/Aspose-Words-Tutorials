@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε κενό έγγραφο Word κα�
 url: /el/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κενό έγγραφο Word και να ομαδοποιήσετε πολλαπλά σχήματα
 
 Αν χρειάζεστε να **δημιουργήσετε κενό έγγραφο Word** προγραμματιστικά, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε πώς να εισάγετε ένα σχήμα ομάδας, στη συνέχεια **προσθέτετε ορθογώνιο** σε αυτήν την ομάδα, καλύπτοντας τη πλήρη ροή εργασίας από ένα κενό έγγραφο μέχρι ένα ομαδοποιημένο σχέδιο.
@@ -160,8 +156,3 @@ class Program
 
 - [Πώς να δημιουργήσετε κενό έγγραφο Word και να ομαδοποιήσετε σχήματα σε C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [Πώς να ομαδοποιήσετε σχήματα στο Word και να προσθέσετε σχήματα σε έγγραφο Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

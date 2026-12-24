@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Bidang Sertakan Teks Tanpa Pembuat Dokumen
 
 ## Perkenalan
@@ -119,14 +113,3 @@ Ya, Aspose.Words untuk .NET mendukung .NET Framework, .NET Core, dan .NET 5/6.
 
 ### Bagaimana saya bisa mendapatkan uji coba gratis Aspose.Words untuk .NET?  
 Anda bisa mendapatkan uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

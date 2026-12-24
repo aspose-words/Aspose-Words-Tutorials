@@ -37,10 +37,6 @@ title: Hogyan állíthatók helyre a sérült docx fájlok Pythonban az Aspose.W
 url: /hu/python/document-options-and-settings/how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk helyre a sérült docx fájlokat Pythonban az Aspose.Words segítségével
 
 Ha **sérült docx** fájlokat kell helyreállítania, ez az útmutató megbízható módszert mutat be az Aspose.Words for Python használatával. Akár a fájl mentése közben szakadt meg, egy instabil hálózaton keresztül került átvitelre, vagy egyszerűen lemezhiba miatt sérült, a dokumentumot helyreállítási móddal betöltheti, és a tartalom nagy részét megmentheti.
@@ -164,17 +160,10 @@ Ezután fedezze fel a kapcsolódó témákat, például a **szöveg kinyerése s
 
 ---
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [How to recover corrupted Word document and save recovered Word file with Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
 - [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
 - [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

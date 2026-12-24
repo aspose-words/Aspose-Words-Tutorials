@@ -11,12 +11,6 @@ url: /pl/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak **wstawić kształt obrazu** przy użyciu Aspose.Words for Java
 
 W tym kompleksowym samouczku odkryjesz, jak **wstawiać kształty obrazu** do dokumentów Word przy użyciu Aspose.Words for Java. Niezależnie od tego, czy tworzysz raporty, materiały marketingowe, czy interaktywne formularze, kształty pozwalają dodawać dymki, przyciski, pola tekstowe, znaki wodne i nawet SmartArt. Przeprowadzimy Cię przez każdy krok, wyjaśnimy, dlaczego warto użyć konkretnego kształtu, i udostępnimy gotowe do uruchomienia fragmenty kodu.
@@ -209,11 +203,3 @@ A: Tak, Aspose.Words for Java obsługuje kształty SmartArt, umożliwiając prac
 **Ostatnia aktualizacja:** 2025-12-14  
 **Testowano z:** Aspose.Words for Java 24.12 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

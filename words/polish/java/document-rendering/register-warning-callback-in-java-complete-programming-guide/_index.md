@@ -32,10 +32,6 @@ title: Rejestrowanie wywołania zwrotnego ostrzeżenia w Javie – Kompletny prz
 url: /pl/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarejestruj wywołanie zwrotne ostrzeżeń w Javie – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **zarejestrować wywołanie zwrotne ostrzeżeń** w Javie, ale nie wiedziałeś, jak przechwycić problemy z brakującymi czcionkami? Nie jesteś sam. Gdy dokumenty opierają się na niestandardowych krojach pisma, ciche podstawienia czcionek mogą zepsuć układ, a jedynym niezawodnym sposobem ich wykrycia jest nasłuchiwanie ostrzeżeń. W tym przewodniku przejdziemy przez praktyczne rozwiązanie, które nie tylko **rejestruje wywołanie zwrotne ostrzeżeń**, ale także **wykrywa brakujące czcionki**, zanim cicho zepsują Twój wynik.
@@ -239,8 +235,3 @@ Miłego kodowania i niech Twoje PDF‑y zawsze renderują się dokładnie tak, j
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

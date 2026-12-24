@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントサムネイル生成
-
 
 ## ドキュメントサムネイル生成の概要
 
@@ -91,14 +84,3 @@ Aspose.Words for Javaをインストールするには、ダウンロードペ�
 ### Aspose.Words for Java の追加ドキュメントはどこで入手できますか?
 
 Aspose.Words for Javaのドキュメントページで包括的なドキュメントとAPIリファレンスを見つけることができます。 [ここ](https://reference。aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

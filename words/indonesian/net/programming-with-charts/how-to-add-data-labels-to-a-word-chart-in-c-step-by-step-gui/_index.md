@@ -61,10 +61,6 @@ title: Cara menambahkan label data ke diagram Word di C# – panduan langkah dem
 url: /id/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan label data ke diagram Word di C# – panduan langkah demi langkah
 
 Jika Anda perlu **how to add data labels** ke diagram yang berada di dalam dokumen Word, panduan ini menunjukkan kode tepat yang harus Anda jalankan. Anda akan melihat cara mengedit properti diagram, menempatkan label data diagram di tengah, menampilkan persentase dalam diagram, dan menyesuaikan label data diagram untuk skenario apa pun.
@@ -243,8 +239,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Sesuaikan Label Data Diagram](/words/english/net/programming-with-charts/chart-data-label/)
 - [Atur Opsi Default untuk Label Data dalam Diagram](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Sesuaikan Satu Titik Data Diagram dalam Diagram](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

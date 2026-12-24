@@ -22,10 +22,6 @@ title: สร้าง Markdown จาก Word ด้วย Aspose — คู่
 url: /th/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Markdown จาก Word – คู่มือ Aspose.Words ฉบับสมบูรณ์
 
 เคยต้อง **สร้าง markdown จาก word** แต่เจออุปสรรคกับรูปภาพหายหรือการจัดรูปแบบเสียหายบ้างไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—ตัวสร้างเว็บไซต์แบบสถิตย์, ระบบ pipeline เอกสาร, แม้กระทั่งบันทึกย่อเร็ว—การแปลง `.docx` ให้เป็น Markdown ที่สะอาดนั้นเป็นการประหยัดเวลาจริง  
@@ -254,8 +250,3 @@ class MyResourceCallback : IResourceSavingCallback
 * ผสานตัวแปลงเข้ากับตัวสร้างเว็บไซต์แบบสถิตย์เช่น Hugo หรือ MkDocs เพื่ออัตโนมัติการสร้างเอกสาร.
 
 มีคำถามเกี่ยวกับ **วิธีใช้ aspose** สำหรับรูปแบบอื่น (PDF, HTML, EPUB) หรืออยากปรับเปลี่ยนรูปแบบการตั้งชื่อรูปภาพ? แสดงความคิดเห็นด้านล่างหรือทักมาที่ GitHub. Happy converting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

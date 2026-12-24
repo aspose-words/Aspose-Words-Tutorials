@@ -27,10 +27,6 @@ title: Πώς να χρησιμοποιήσετε το LLM με το Aspose.Word
 url: /el/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε LLM με το Aspose.Words – Επανάληψη Παραγράφων σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε LLM** για να βελτιώσετε ένα έγγραφο Word χωρίς να το ανοίξετε χειροκίνητα; Δεν είστε ο μόνος. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζεται να *αντικαταστήσουν το κείμενο μιας παραγράφου* προγραμματιστικά αλλά δεν έχουν μια καθαρή ροή εργασίας βασισμένη σε AI.
@@ -271,8 +267,3 @@ Document saved as output.docx
 Διασχίσαμε όλη τη ροή του **how to use llm** με το Aspose.Words: φόρτωση εγγράφου, **connect to local llm**, εξαγωγή παραγράφου, **rewrite text using ai**, **replace paragraph text**, και τελικά αποθήκευση του αποτελέσματος. Ο κώδικας είναι αυτόνομος, λειτουργεί αμέσως, και παρουσιάζει έναν πρακτικό τρόπο ενσωμάτωσης AI σε παραδοσιακή αυτοματοποίηση εγγράφων.
 
 Δοκιμάστε το, προσαρμόστε τα prompts, και αφήστε
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

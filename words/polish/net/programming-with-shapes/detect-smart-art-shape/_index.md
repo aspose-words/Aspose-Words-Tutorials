@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykryj kształt Smart Art
-
 
 ## Wstęp
 
@@ -111,14 +104,3 @@ Możesz uzyskać pomoc odwiedzając stronę [Forum wsparcia Aspose](https://foru
 ### 5. Czy mogę programowo manipulować kształtami SmartArt?
 
 Tak, Aspose.Words pozwala programowo manipulować kształtami SmartArt. Sprawdź [dokumentacja](https://reference.aspose.com/words/net/) Aby uzyskać szczegółowe instrukcje.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

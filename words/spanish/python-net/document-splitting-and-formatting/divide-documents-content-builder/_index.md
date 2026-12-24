@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # División de documentos con Content Builder para mayor precisión
-
 
 Aspose.Words para Python ofrece una API robusta para trabajar con documentos de Word, lo que permite realizar diversas tareas de forma eficiente. Una función esencial es la división de documentos con Content Builder, que ayuda a lograr precisión y organización en los documentos. En este tutorial, exploraremos cómo usar Aspose.Words para Python para dividir documentos mediante el módulo Content Builder.
 
@@ -110,15 +103,3 @@ Sí, puedes aplicar diferentes formatos, estilos y fuentes a cada sección utili
 
 ### ¿Dónde puedo acceder a la documentación y descargas?
 Visita el [Documentación de Aspose.Words para Python](https://reference.aspose.com/words/python-net/) y descargar la biblioteca desde [Versiones de Python de Aspose.Words](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

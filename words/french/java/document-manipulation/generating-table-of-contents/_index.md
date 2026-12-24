@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Génération d'une table des matières dans Aspose.Words pour Java
-
 
 ## Introduction à la génération de tables des matières dans Aspose.Words pour Java
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 Vous disposez désormais d'une table des matières personnalisée dans votre document avec des tabulations ajustées pour l'alignement des numéros de page.
 
-
 ## Conclusion
 
 Dans ce tutoriel, nous avons découvert comment générer une table des matières (TOC) avec Aspose.Words pour Java, une puissante bibliothèque permettant de travailler avec des documents Word. Une table des matières bien structurée est essentielle pour organiser et parcourir de longs documents, et Aspose.Words fournit les outils nécessaires pour créer et personnaliser facilement des tables des matières.
@@ -108,14 +100,3 @@ Pour inclure plus de niveaux dans votre table des matières, vous pouvez modifie
 ### Puis-je modifier les positions des taquets de tabulation pour des entrées de table des matières spécifiques ?
 
 Oui, comme indiqué dans l'exemple de code ci-dessus, vous pouvez modifier les positions des taquets de tabulation pour des entrées de table des matières spécifiques en parcourant les paragraphes et en modifiant les taquets de tabulation en conséquence.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

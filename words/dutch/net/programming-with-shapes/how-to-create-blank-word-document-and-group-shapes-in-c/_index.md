@@ -36,10 +36,6 @@ title: Hoe maak je een leeg Word‑document en groepeer je vormen in C#
 url: /nl/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een leeg Word‑document te maken en vormen te groeperen in C#
 
 Als je **een leeg Word‑document** programmatically wilt **maken**, laat deze gids je precies zien hoe. Je ziet hoe je een **rechthoekvorm toevoegt**, een **afbeeldingsvorm invoegt**, en **meerdere vormen groepeert** zodat ze zich als één object gedragen wanneer je later een **afbeelding toevoegt aan Word**.
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

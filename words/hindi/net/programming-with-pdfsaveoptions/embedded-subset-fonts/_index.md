@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में सबसेट फ़ॉन्ट एम्बेड करें
 
 ## परिचय
@@ -91,15 +85,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.EmbedSubsetFonts.pdf", saveOptions
 
 ### मैं कैसे सत्यापित कर सकता हूं कि मेरे पीडीएफ में कौन से फ़ॉन्ट एम्बेडेड हैं?
 आप पीडीएफ को एडोब एक्रोबेट रीडर में खोल सकते हैं और एम्बेडेड फ़ॉन्ट्स को देखने के लिए फ़ॉन्ट्स टैब के अंतर्गत गुणों की जांच कर सकते हैं।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

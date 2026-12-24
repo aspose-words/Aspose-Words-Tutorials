@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw pole scalania za pomocą DOM
 
 ## Wstęp
@@ -129,14 +123,3 @@ Aspose.Words obsługuje wiele wersji platformy .NET, w tym .NET Framework, .NET 
 
 ###  Gdzie mogę znaleźć dokumentację API dla Aspose.Words?
 Dokumentacja API jest dostępna [Tutaj](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

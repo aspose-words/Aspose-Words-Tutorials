@@ -51,23 +51,11 @@ og_description: 使用 Aspose.Words for .NET 快速为每个图表标签设置�
 og_image_alt: 指南展示使用 Aspose.Words for .NET 创建的 Word 文档，其中的柱形图所有数据标签共享相同的字体大小和颜色。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在柱形图中设置统一的数据标签
 本教程展示如何使用 Aspose.Words for .NET 生成 Word 文档、插入柱形图并添加自定义数据系列。随后演示如何定义默认的数据标签字体大小和颜色，使图表中的每个系列显示相同的标签。通过应用统一的样式，可确保整个图表的视觉外观保持一致。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -107,12 +95,3 @@ A: 数据标签将被隐藏，您设置的字体样式也随之不可见；必�
 
 **Q: 如果稍后在代码中再添加一个系列，是否需要再次遍历所有系列？**  
 A: 是的——每个 `ChartSeries` 都有自己的 `DataLabels` 对象，因此在初始循环后添加的任何系列也必须设置 `HasDataLabels`、`ShowValue` 以及字体属性，可以通过再次遍历或将样式提取到辅助方法中实现。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

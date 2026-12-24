@@ -56,10 +56,6 @@ title: Wie man ein Kreisdiagramm in einem Word‑Dokument mit Aspose.Words erste
 url: /de/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Kreisdiagramm in einem Word-Dokument mit Aspose.Words erstellt
 
 Wenn Sie programmgesteuert **ein Kreisdiagramm erstellen** müssen, macht Aspose.Words das einfach. In diesem Tutorial sehen Sie, wie Sie **ein Diagramm in Word einfügen**, die Serie konfigurieren, **Datenbeschriftungen zum Kreisdiagramm hinzufügen** und schließlich **Prozentsätze im Kreisdiagramm anzeigen**, sodass die Visualisierung genaue Werte vermittelt. Am Ende haben Sie ein vollständiges, ausführbares Beispiel, das Sie in jedes .NET‑Projekt einbinden können.
@@ -286,8 +282,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Spaltendiagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-column-chart/)
 - [Word‑Scatter‑Diagramm mit Aspose.Words für .NET erstellen](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Flächendiagramm in ein Word‑Dokument einfügen | Aspose.Words für .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

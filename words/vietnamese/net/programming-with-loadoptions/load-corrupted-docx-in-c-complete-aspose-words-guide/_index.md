@@ -22,10 +22,6 @@ title: Tải DOCX bị hỏng trong C# – Hướng dẫn toàn diện Aspose.Wo
 url: /vi/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải DOCX Hỏng – Hướng Dẫn Đầy Đủ Aspose.Words
 
 Bạn đã bao giờ **tải docx hỏng** và thấy ứng dụng của mình bị sập ngay lập tức chưa? Đó là một cảnh tượng gây bực bội—đặc biệt khi phần còn lại của tệp lại hoàn toàn ổn. Tin tốt là gì? Aspose.Words cung cấp cho bạn khả năng kiểm soát chi tiết cách xử lý các phần bị hỏng, vì vậy bạn vẫn có thể trích xuất những gì có thể dùng được.
@@ -295,11 +291,4 @@ Với kiến thức này, bạn có thể biến một lỗi có thể gây ch�
 
 Có câu hỏi hoặc tệp khó chịu không hợp? Để lại bình luận bên dưới, chúng tôi sẽ cùng bạn khắc phục. Chúc lập trình vui vẻ!  
 
-
-
 ![Diagram showing the load corrupted docx workflow](/images/load-corrupted-docx-workflow.png "load corrupted docx workflow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

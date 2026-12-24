@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Words में दस्तावेज़ों की सुरक्षा करना
-
 
 ## दस्तावेज़ संरक्षण का परिचय
 
@@ -53,7 +46,6 @@ int protectionType = doc.getProtectionType();
 
 The `getProtectionType` विधि दस्तावेज़ पर लागू सुरक्षा प्रकार का प्रतिनिधित्व करने वाला एक पूर्णांक लौटाती है।
 
-
 ## निष्कर्ष
 
 इस लेख में, हमने Aspose.Words for Java का उपयोग करके Word दस्तावेज़ों की सुरक्षा करने का तरीका खोजा। हमने सीखा कि एक्सेस को प्रतिबंधित करने, सुरक्षा हटाने और सुरक्षा प्रकार की जाँच करने के लिए पासवर्ड कैसे सेट करें। दस्तावेज़ सुरक्षा आवश्यक है, और Aspose.Words for Java के साथ, आप अपनी जानकारी की गोपनीयता सुनिश्चित कर सकते हैं।
@@ -79,14 +71,3 @@ The `getProtectionType` विधि दस्तावेज़ पर ला�
 ### क्या पीडीएफ या एचटीएमएल जैसे अन्य प्रारूपों में दस्तावेजों को सुरक्षित करना संभव है?
 
 Aspose.Words for Java मुख्य रूप से Word दस्तावेज़ों से संबंधित है, लेकिन आप अपने दस्तावेज़ों को PDF या HTML जैसे अन्य प्रारूपों में परिवर्तित कर सकते हैं और फिर आवश्यकता पड़ने पर सुरक्षा लागू कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

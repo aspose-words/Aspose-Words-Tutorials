@@ -7,12 +7,7 @@ weight: 20
 url: /vi/python-net/document-structure-and-content-manipulation/document-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiểu và điều hướng các nút tài liệu
-
 
 Xử lý tài liệu là một khía cạnh cơ bản của nhiều ứng dụng và Aspose.Words for Python cung cấp một API mạnh mẽ để thao tác các tài liệu Word theo chương trình. Hướng dẫn này sẽ hướng dẫn bạn qua quy trình hiểu và điều hướng các nút tài liệu bằng Aspose.Words for Python. Đến cuối hướng dẫn này, bạn sẽ có thể khai thác các khả năng của API này để nâng cao các tác vụ thao tác tài liệu của mình.
 
@@ -217,9 +212,3 @@ Hoàn toàn có thể trích xuất văn bản từ các phần, đoạn văn c�
 ### Tôi có thể truy cập thêm tài nguyên và tài liệu ở đâu?
 
  Để có tài liệu và ví dụ toàn diện, hãy truy cập[Tài liệu tham khảo API Aspose.Words cho Python](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

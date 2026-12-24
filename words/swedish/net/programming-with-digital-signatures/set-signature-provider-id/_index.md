@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange signaturleverantörs-ID i Word-dokument
 
 ## Introduktion
@@ -124,15 +118,3 @@ Ja, du kan gå igenom flera dokument och tillämpa samma signeringsprocess på v
 ### Vad händer om jag inte har en signaturrad i mitt dokument?
 
 Du måste först infoga en signaturrad. Aspose.Words tillhandahåller metoder för att lägga till signaturrader programmatiskt.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

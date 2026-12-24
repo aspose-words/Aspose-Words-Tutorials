@@ -7,13 +7,6 @@ weight: 10
 url: /net/join-and-append-documents/simple-append-document/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simple Append Document
 
 ## Introduction
@@ -139,14 +132,3 @@ catch (Exception ex)
     Console.WriteLine("An error occurred: " + ex.Message);
 }
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

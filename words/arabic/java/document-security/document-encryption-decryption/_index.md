@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشفير وفك تشفير المستندات
 
 بالتأكيد! إليك دليل خطوة بخطوة لكيفية تشفير وفك تشفير المستندات باستخدام Aspose.Words لجافا.
@@ -110,13 +104,3 @@ public class DocumentDecryptionExample {
 من خلال اتباع الخطوات الموضحة في هذا البرنامج التعليمي، يمكنك تعزيز أمان تطبيقات Java لديك وحماية المعلومات الحساسة داخل مستنداتك بشكل فعال.
 
 يعمل Aspose.Words for Java على تبسيط عملية معالجة المستندات والأمان، مما يمكّن المطورين من إنشاء تطبيقات قوية تلبي احتياجات معالجة المستندات الخاصة بهم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

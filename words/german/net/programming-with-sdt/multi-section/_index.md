@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mehrfachabschnitt
 
 ## Einführung
@@ -109,8 +103,6 @@ Sie können verschiedene Arten von SDTs filtern und abrufen, indem Sie die `Node
 ### Wo erhalte ich weitere Hilfe zu Aspose.Words für .NET?
 Für zusätzliche Unterstützung besuchen Sie bitte die [Aspose.Words Support Forum](https://forum.aspose.com/c/words/8).
 
-
-
 ### Beispielquellcode für Multi Section mit Aspose.Words für .NET 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 Das war's! Sie haben mit Aspose.Words für .NET erfolgreich mehrteilige strukturierte Dokument-Tags in Ihrem Word-Dokument abgerufen und verarbeitet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

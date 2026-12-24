@@ -24,10 +24,6 @@ title: DOCX Nasıl Kurtarılır – Bozuk Dosyalar İçin Adım Adım Rehber
 url: /tr/net/programming-with-loadoptions/how-to-recover-docx-step-by-step-guide-for-corrupt-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX Nasıl Kurtarılır – Bozuk Dosyalar İçin Adım‑Adım Kılavuz
 
 Hiç bir DOCX dosyasını açmaya çalışıp hata iletişim kutusuyla karşılaştınız mı? Özellikle dosya haftalarca çalışmanızı içeriyorsa bu can sıkıcıdır. İyi haber şu ki sıfırdan başlamanıza gerek yok—**how to recover docx** dosyalarını Aspose.Words'un kurtarma modunu kullandığınızda düşündüğünüzden daha kolaydır. Bu kılavuzda ayrıca **recover corrupted word document** örneklerini, **how to enable recovery** ve hatta **fix corrupted docx** dosyalarını içeriğinizin büyük bir kısmını kaybetmeden nasıl yapacağınızı göstereceğiz.
@@ -241,8 +237,3 @@ Dosya onarılamazsa, catch bloğu hatayı yazdırır ve sorunsuz bir şekilde ç
 Sonraki adımlar? Bu yaklaşımı Aspose.Words'un dönüşüm özellikleriyle birleştirin—onarılan DOCX'i PDF, HTML ya da düz metin olarak dışa aktarın. Toplu işleme yapıyorsanız, mantığı bir döngüye sarın ve her dosyanın kurtarma durumunu kaydedin.
 
 Belge kurtarmasıyla ilgili daha fazla sorunuz mu var ya da özel XML bölümü işleme gibi ileri senaryoları keşfetmek mi istiyorsunuz? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

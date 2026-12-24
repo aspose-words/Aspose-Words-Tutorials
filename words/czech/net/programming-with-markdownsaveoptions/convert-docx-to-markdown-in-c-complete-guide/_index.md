@@ -19,10 +19,6 @@ title: Převod DOCX na Markdown v C# – Kompletní průvodce
 url: /cs/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod DOCX na Markdown pomocí Aspose.Words
 
 Už jste někdy potřebovali **převést DOCX na markdown**, ale nevíte, jak zachovat vložené obrázky? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když se snaží převést obsah Wordu do generátoru statických stránek nebo repozitáře dokumentace.  
@@ -268,8 +264,3 @@ Callback dostane původní stream obrázku. Pokud chcete převést PNG na JPEG, 
 
 **Je `ResourceSavingCallback` thread‑safe?**  
 Aspose.Words volá callback sekvenčně pro každý zdroj, takže
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 빈 워드 문서를 만들고 사각형 도형을 추가하기
 url: /ko/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 Word 문서를 만들고 사각형 도형 추가하기
 
 If you need to **create a blank Word document**, this guide shows you how to do it with Aspose.Words for .NET. You’ll also learn **how to insert shape**—specifically a rectangle—and **hide shape word** so it doesn’t affect the layout.
@@ -196,8 +192,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Word 문서 만들기 – 사각형 도형 및 그림자 추가 방법](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Aspose.Words for .NET을 사용한 Word 문서에서 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
 - [숨겨진 타원 도형이 있는 빈 Word 문서 만들기 – 전체 C# 가이드](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

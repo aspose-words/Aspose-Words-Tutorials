@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok egyesítése és összehasonlítása Wordben
-
 
 ## Bevezetés az Aspose.Words Pythonhoz használatába
 
@@ -116,14 +109,3 @@ Igen, tetszőleges számú dokumentumot egyesíthet a használatával. `append_d
 ### Hol férhetek hozzá a könyvtárhoz és a forrásokhoz?
 
 Látogasson el a könyvtárba, és tudjon meg többet a következő címen: [itt](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

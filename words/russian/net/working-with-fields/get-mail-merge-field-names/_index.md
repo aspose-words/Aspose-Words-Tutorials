@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить имена полей для слияния почты
 
 ## Введение
@@ -118,14 +112,3 @@ Aspose.Words для .NET — это мощная библиотека, кото�
 
 ### Как получить временную лицензию для Aspose.Words?
 Вы можете подать заявление на получение временной лицензии через [Страница временной лицензии Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

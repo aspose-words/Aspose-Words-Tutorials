@@ -65,10 +65,6 @@ title: Szövegdoboz alak létrehozása Java-ban – Teljes útmutató az árnyé
 url: /hu/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegdoboz alakzat létrehozása Java-ban – Teljes útmutató az árnyékok hozzáadásához
 
 Gondolkodtál már azon, hogyan **create text box shape** Java-ban, és hogyan adhatunk neki egy elegáns vetett árnyékot? Nem vagy egyedül. Legyen szó jelentések generálásáról, marketing szórólapok készítéséről, vagy egyszerűen csak a dokumentumstílusokkal való kísérletezésről, egy árnyékolt szövegdoboz sokkal professzionálisabbá teheti a kimenetet.
@@ -278,8 +274,3 @@ Most egy teljes, vég‑től‑végig példán keresztül mutattuk be, hogyan
 ## Mit érdemes legközelebb megtanulni?
 
 - [Word dokumentum létrehozása Java‑ban – Téglalap alakzat hozzáadása árnyékkal](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

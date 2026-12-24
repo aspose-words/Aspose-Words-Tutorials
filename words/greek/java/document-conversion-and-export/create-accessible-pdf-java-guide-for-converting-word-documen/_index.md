@@ -25,10 +25,6 @@ title: Δημιουργία Προσβάσιμου PDF – Οδηγός Java γ�
 url: /el/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF – Οδηγός Java για Μετατροπή Εγγράφων Word
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε προσβάσιμο PDF** από ένα αρχείο Word αλλά δεν ήσασταν σίγουροι πώς να εξασφαλίσετε τη συμμόρφωση με PDF/UA; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το πρόβλημα «μετατροπή Word σε PDF», ειδικά όταν η προσβασιμότητα είναι απαίτηση για κρατικά συμβόλαια ή πρότυπα ενσωματωμένου σχεδιασμού.
@@ -208,8 +204,3 @@ if (compliance == com.aspose.words.PdfCompliance.PDF_UA_1) {
 ---
 
 Αυτό ήταν! Τώρα έχετε έναν αξιόπιστο, έτοιμο για παραγωγή τρόπο να **create accessible PDF** από έγγραφα Word σε Java. Αν αντιμετωπίσετε δυσκολίες ή έχετε ιδέες για επεκτάσεις, αφήστε ένα σχόλιο παρακάτω. Καλό coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

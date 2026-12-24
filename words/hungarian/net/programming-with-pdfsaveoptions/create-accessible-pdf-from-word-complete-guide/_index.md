@@ -24,10 +24,6 @@ title: Akadálymentes PDF létrehozása Wordből – Teljes útmutató
 url: /hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et Wordből – Teljes útmutató
 
 Valaha szükséged volt már **akadálymentes PDF** létrehozására egy Word dokumentumból, de nem tudtad, mely beállításokat kell módosítani? Nem vagy egyedül. Sok fejlesztő akad el, amikor rájön, hogy egy egyszerű PDF export gyakran sötétben hagyja a képernyőolvasó felhasználókat.
@@ -198,8 +194,3 @@ Ha készen állsz a továbblépésre, kísérletezz a következőkkel:
 Ne feledd, egy akadálymentes PDF nem csak egy plusz funkció — kötelező a befogadó szoftvereknél. Próbáld ki, finomhangold a beállításokat a projektedhez, és hagyd, hogy a felhasználóid olyan tartalmat élvezzenek, amely mindenki számára működik.
 
 Boldog kódolást, és legyenek a PDF‑jeid mindig olvashatóak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

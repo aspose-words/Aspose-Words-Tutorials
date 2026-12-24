@@ -22,10 +22,6 @@ title: C#에서 DOCX 로드하는 방법 – 완전 가이드
 url: /ko/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 DOCX 로드하기 – 완전 가이드
 
 .NET 애플리케이션에서 **how to load docx** 파일을 로드하면서 누락된 글꼴 때문에 머리를 쥐어뜯는 상황을 겪어본 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 Word 문서에 서버에 설치되지 않은 사용자 정의 글꼴이 몇 개 포함된 경우가 많으며, 이로 인해 전체가 깨지거나 보기 안 좋게 됩니다.  
@@ -237,8 +233,3 @@ Aspose.Words는 필요한 글리프를 포함하는 첫 번째 글꼴로 폴백�
 ---
 
 ![Diagram showing how to load docx with custom font settings](/images/how-to-load-docx.png "how to load docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

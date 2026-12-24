@@ -29,10 +29,6 @@ title: Cách xuất LaTeX từ Word – Hướng dẫn đầy đủ để xuất
 url: /vi/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất LaTeX từ Word – Hướng dẫn đầy đủ về xuất LaTeX
 
 Bạn đã bao giờ tự hỏi **cách xuất LaTeX** từ một tài liệu Word mà không cần sao chép từng công thức một không? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần chuyển một tệp `.docx` chứa đầy OfficeMath thành một tệp văn bản thuần túy đã có sẵn các đánh dấu LaTeX, và họ muốn một cách đáng tin cậy, có thể lập trình được để thực hiện điều đó.
@@ -209,14 +205,8 @@ Got a tricky document or a question about licensing? Drop a comment below, and h
 
 ![Screenshot of exported LaTeX text file showing equations](/images/exported-latex-sample.png "Exported LaTeX text file with equations – how to export latex")
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

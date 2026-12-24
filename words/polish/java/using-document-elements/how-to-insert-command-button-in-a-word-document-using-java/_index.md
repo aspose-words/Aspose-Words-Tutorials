@@ -51,10 +51,6 @@ title: Jak wstawić przycisk polecenia w dokumencie Word przy użyciu Javy
 url: /pl/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić przycisk polecenia w dokumencie Word przy użyciu Javy
 
 Jeśli potrzebujesz **wstawić przycisk polecenia** do pliku Word, ten samouczek pokaże Ci kompletną rozwiązanie z Aspose.Words for Java. Zobaczysz, jak dodać kontrolkę formularza, skonfigurować jej etykietę i ustawić nazwę przycisku bez opuszczania IDE.
@@ -220,8 +216,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak tworzyć pola formularza i dodawać zawartość przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Wstaw pole formularza Combo Box w dokumencie Word](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Wstaw pole formularza Check Box w dokumencie Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

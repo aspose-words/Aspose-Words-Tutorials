@@ -25,10 +25,6 @@ title: Wie man Warnungen erfasst – Standard‑Schrifteinstellungen festlegen
 url: /de/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Warnungen erfasst – Standard‑Schrifteinstellungen festlegen
 
 **Warnungen erfassen** ist ein häufiges Bedürfnis, wenn Sie mit Aspose.Words arbeiten, besonders wenn Ihre Dokumente auf bestimmte Schriftarten angewiesen sind, die auf dem Zielrechner möglicherweise nicht vorhanden sind. Haben Sie jemals ein DOCX geöffnet und sich gefragt, warum das Layout falsch aussah? Die Antwort steckt oft in einer Warnung über eine fehlende Schriftart.  
@@ -205,8 +201,3 @@ namespace CaptureWarningsDemo
 |-----------|-------------------|-------------------|
 | **No warnings appear** even though the layout looks wrong | The document may be using *embedded* fonts, which Aspose.Words renders without substitution. | Check `Document.HasEmbeddedFonts` and consider extracting the embedded fonts if you need them on another machine. |
 | **Multiple warnings for the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

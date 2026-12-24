@@ -21,10 +21,6 @@ title: Récupérer un fichier Word corrompu – Guide C# pour l'ouvrir en toute 
 url: /fr/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupérer un fichier Word corrompu – Tutoriel complet C#
 
 Vous avez déjà essayé de **récupérer un fichier Word corrompu** et vous êtes retrouvé face à un message d’erreur cryptique ? Vous n’êtes pas le seul. Dans de nombreux bureaux, un seul *.docx* endommagé peut bloquer une échéance, et la technique habituelle « ouvrir simplement le fichier » échoue souvent.  
@@ -286,8 +282,3 @@ Vous disposez maintenant d’une base solide pour gérer les documents Word endo
 <img src="recover-word.png" alt="Illustration de la récupération d’un fichier Word corrompu">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

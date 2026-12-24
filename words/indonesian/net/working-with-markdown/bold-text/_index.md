@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teks Tebal
 
 ## Perkenalan
@@ -78,14 +72,3 @@ Aspose.Words menyediakan berbagai pilihan pemformatan teks seperti ukuran font, 
 
 ### Apakah saya memerlukan lisensi untuk menggunakan Aspose.Words?
 Anda dapat menggunakan Aspose.Words dengan uji coba gratis atau lisensi sementara, tetapi untuk fungsionalitas penuh, sebaiknya gunakan lisensi yang dibeli. Lihat [membeli](https://purchase.aspose.com/buy) halaman untuk rincian lebih lanjut.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

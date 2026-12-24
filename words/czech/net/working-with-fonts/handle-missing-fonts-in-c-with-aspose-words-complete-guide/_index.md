@@ -25,10 +25,6 @@ title: Řešení chybějících fontů v C# s Aspose.Words – Kompletní průvo
 url: /cs/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Řešení chybějících fontů v C# s Aspose.Words – Kompletní průvodce
 
 Už jste někdy potřebovali **zachytit chybějící fonty** při načítání Word dokumentu v C# a divili se, proč výstup vypadá podivně? Nejste v tom sami. Když zdrojový soubor odkazuje na font, který není nainstalován na počítači, Aspose.Words tiše nahradí jiný, což může narušit rozvržení nebo značku.
@@ -225,8 +221,3 @@ Nyní víte, **jak řešit chybějící fonty** v C# pomocí Aspose.Words. Přip
 Odtud můžete zkoumat **vkládání chybějících fontů** (`FontSettings.SubstitutionSettings`) nebo **automatické stahování z firemního font serveru** – oba jsou přirozeným rozšířením vzoru, který jsme právě vytvořili.
 
 Máte další otázky ohledně **varování fontů v Aspose.Words**, **C# LoadOptions** nebo **načítání dokumentu s chybějícími fonty**? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

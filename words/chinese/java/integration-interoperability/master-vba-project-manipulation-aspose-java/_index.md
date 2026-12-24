@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words for Java 掌握 VBA 项目操作
 
 ## 介绍
@@ -224,13 +217,3 @@ System.out.println("Is VBA Project Protected? " + isProtected);
 
 5. **在哪里可以找到有关 Aspose.Words for Java 的更多资源？**
    - 访问 [Aspose 文档](https://docs.aspose.com/words/java/) 并探索社区论坛以获得更多支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

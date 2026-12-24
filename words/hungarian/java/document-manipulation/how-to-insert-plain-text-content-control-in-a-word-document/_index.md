@@ -62,10 +62,6 @@ title: Hogyan szúrjunk be egyszerű szöveges tartalomvezérlőt egy Word-dokum
 url: /hu/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveges tartalomvezérlő beszúrása Word dokumentumba C#-ban
 
 Ha **szöveges tartalomvezérlőt** kell beszúrni egy Word fájlba, ez a bemutató pontosan megmutatja, hogyan teheted meg az Aspose.Words for .NET használatával. Akár dokumentum‑generáló szolgáltatást építesz, akár űrlapkészítést automatizálsz, az alábbi lépések lehetővé teszik újrahasználható, szerkeszthető terület hozzáadását, amelyet a végfelhasználók kitölthetnek.
@@ -260,8 +256,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre tartalomvezérlőt C#-ban az Aspose.Words segítségével](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Új Word dokumentum létrehozása és tartalomvezérlő beszúrása C#-ban](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Tartalom hozzáadása Document Builderrel az Aspose.Words for .NET-ben](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

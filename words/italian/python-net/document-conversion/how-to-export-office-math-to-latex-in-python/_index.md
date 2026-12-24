@@ -36,10 +36,6 @@ title: Come esportare la matematica di Office in LaTeX con Python
 url: /it/python/document-conversion/how-to-export-office-math-to-latex-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare Office Math in LaTeX con Python
 
 Se hai bisogno di esportare Office Math in LaTeX, questa guida ti mostra come esportare le equazioni da Word usando Aspose.Words per Python. Vedrai un esempio completo e eseguibile che converte un file `.docx` contenente oggetti Office Math in codice LaTeX plain‑text.
@@ -150,8 +146,6 @@ Affrontare questi casi limite garantisce che **come esportare Office Math in LaT
 
 Di seguito è riportato lo script Python completo e autonomo che puoi copiare, incollare ed eseguire. Include la gestione degli errori e commenti per chiarezza.
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -159,8 +153,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Converti docx in markdown – Esporta le equazioni matematiche in LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Salva docx come txt – Esporta le equazioni in LaTeX con Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Come esportare LaTeX da Word – Converti DOCX in Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

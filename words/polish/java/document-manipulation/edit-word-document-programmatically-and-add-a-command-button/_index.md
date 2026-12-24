@@ -56,10 +56,6 @@ title: Edytuj dokument Word programowo i dodaj przycisk polecenia
 url: /pl/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edytuj dokument Word programowo i dodaj przycisk poleceń
 
 Jeśli potrzebujesz **edytować dokument Word programowo**, najszybszym rozwiązaniem jest użycie API Aspose.Words. Ten samouczek pokazuje dokładnie, **jak dodać przycisk** kontrolny, skonfigurować jego etykietę oraz **ustawić nazwę przycisku poleceń**, aby dokument mógł działać jako prosty formularz. Po zakończeniu będziesz mieć w pełni edytowalny plik *.docx* zawierający funkcjonalny przycisk poleceń gotowy do dalszego przetwarzania.
@@ -256,8 +252,3 @@ Następnie możesz zbadać:
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

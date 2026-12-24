@@ -24,10 +24,6 @@ title: Penggantian Font Aspose – Cara Mengonfigurasi Pengaturan Font di C#
 url: /id/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Panduan Lengkap untuk Mengonfigurasi Pengaturan Font
 
 Pernah menemukan dokumen yang tiba‑tiba mengganti jenis huruf khusus Anda dengan sesuatu yang generik? Itu **aspose font substitution** yang melakukan tugasnya—mengganti font yang hilang dengan kecocokan terdekat yang dapat ditemukan. Ini berguna, tetapi jika Anda perlu mengetahui *tepat* font mana yang diganti, Anda harus memanfaatkan sistem peringatan library dan mengonfigurasi pengaturan font sendiri.
@@ -230,8 +226,3 @@ Selamat coding, dan semoga dokumen Anda selalu ditampilkan dengan jenis huruf ya
 ---  
 
 ![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulando campos e dados em documentos do Word
-
 
 A manipulação de campos e dados em documentos do Word pode aprimorar significativamente a automação de documentos e a representação de dados. Neste guia, exploraremos como trabalhar com campos e dados usando a API Aspose.Words para Python. Da inserção de conteúdo dinâmico à extração de dados, abordaremos etapas essenciais, juntamente com exemplos de código.
 
@@ -135,14 +128,3 @@ Sim, os campos podem ser aninhados uns nos outros para criar conteúdo dinâmico
 ## Acesse mais recursos
 
 Para obter informações mais detalhadas e exemplos de código, visite o [Referência da API Aspose.Words para Python](https://reference.aspose.com/words/python-net/). Para baixar a versão mais recente da biblioteca, visite o [Página de download do Aspose.Words para Python](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

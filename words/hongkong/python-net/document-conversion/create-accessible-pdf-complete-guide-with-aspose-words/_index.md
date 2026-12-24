@@ -28,10 +28,6 @@ title: 建立可存取的 PDF – Aspose.Words 完整指南
 url: /zh-hant/python/document-conversion/create-accessible-pdf-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可存取的 PDF – 完整指南（使用 Aspose.Words）
 
 是否曾需要 **建立可存取的 PDF** 檔案，但不知從何入手？你並非唯一遇到此問題的人——許多開發人員在 PDF 必須通過無障礙審核時都會卡關。幸好，使用 Aspose.Words for Python，你只需幾行程式碼就能 **使 PDF 可存取**，同時也會學會 **如何正確設定 pdf/ua** 相容性。
@@ -184,8 +180,3 @@ doc.save("YOUR_DIRECTORY/accessible.pdf", pdf_opts)
 - [使用 Aspose.Words for Python 優化 PDF 書籤](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [建立可存取的 PDF – PDF/UA 相容性逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [從 Word 建立可存取的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

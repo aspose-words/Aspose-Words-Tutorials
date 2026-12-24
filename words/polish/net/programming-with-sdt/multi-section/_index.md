@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wiele sekcji
 
 ## Wstęp
@@ -109,8 +103,6 @@ Możesz filtrować i pobierać różne typy SDT, dostosowując `NodeType` parame
 ### Gdzie mogę uzyskać więcej pomocy na temat Aspose.Words dla .NET?
 Aby uzyskać dodatkową pomoc, odwiedź stronę [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8).
 
-
-
 ### Przykładowy kod źródłowy dla Multi Section przy użyciu Aspose.Words dla .NET 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 To wszystko! Udało Ci się pobrać i przetworzyć wielosekcyjne strukturalne znaczniki dokumentu w dokumencie Word przy użyciu Aspose.Words dla .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

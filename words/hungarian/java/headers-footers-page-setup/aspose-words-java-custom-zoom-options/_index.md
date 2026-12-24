@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java elsajátítása: Átfogó útmutató az egyéni nagyításhoz és nézetbeállításokhoz
 
 ## Bevezetés
@@ -243,13 +236,3 @@ Mentse el a többoldalas dokumentumot látható oldalhatárokkal.
 
 ## Következtetés
 Ebben az útmutatóban megtanultad, hogyan használhatod az Aspose.Words for Java programot a nagyítási tényezők testreszabásához, különböző nagyítási típusok beállításához, valamint a vizuális elemek, például a háttérformák és az oldalhatárok kezeléséhez. Ezek a funkciók lehetővé teszik a dokumentumok programozott megjelenítésének javítását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

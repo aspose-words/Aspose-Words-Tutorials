@@ -24,10 +24,6 @@ title: Chuyển đổi Word sang Markdown với Aspose.Words – Hướng dẫn 
 url: /vi/net/programming-with-markdownsaveoptions/convert-word-to-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chuyển đổi word sang markdown – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **convert word to markdown** nhưng không chắc làm sao để giữ nguyên hình ảnh? Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn qua một giải pháp C# hoàn chỉnh, đồng thời cho phép bạn **extract images from word** khi bạn **export word as markdown**.  
@@ -266,8 +262,3 @@ Chạy chương trình (`dotnet run`) và bạn sẽ thấy các thông báo tr�
 
 1. **Missing Images** – Nếu một tài liệu tham chiếu tới một hình ảnh đã bị xóa, callback sẽ không được gọi. Markdown được tạo sẽ chứa một liên kết hỏng. Bạn có thể phòng ngừa bằng cách kiểm tra `args.Stream.Length` trước khi ghi.  
 2. **File Name Length**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

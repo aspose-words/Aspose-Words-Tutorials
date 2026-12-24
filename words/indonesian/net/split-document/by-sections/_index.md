@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membagi Dokumen Word Berdasarkan Bagian
 
 ## Perkenalan
@@ -116,14 +110,3 @@ Tentu saja! Aspose.Words untuk .NET dirancang untuk menangani pemrosesan dokumen
 
 ### Di mana saya dapat menemukan dokumentasi dan dukungan lebih lanjut untuk Aspose.Words untuk .NET?
 Anda dapat menemukan dokumentasi yang lengkap [Di Sini](https://reference.aspose.com/words/net/)Untuk dukungan, Anda dapat mengunjungi [Forum Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

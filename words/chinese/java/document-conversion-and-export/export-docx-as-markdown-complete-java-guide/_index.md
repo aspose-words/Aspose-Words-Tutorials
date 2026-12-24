@@ -60,10 +60,6 @@ title: 将 DOCX 导出为 Markdown – 完整的 Java 指南
 url: /zh/java/document-conversion-and-export/export-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export DOCX as Markdown – Complete Java Guide
 
 有没有想过在 **export DOCX as markdown** 时不丢失任何嵌入的图片？你并不是唯一有此困惑的人。无论是构建静态站点生成器，还是仅仅需要报告的可读纯文本版本，将 Word 文档转换为 markdown 都能为你省去大量手动复制粘贴的工作。
@@ -231,8 +227,3 @@ Happy coding, and may your markdown always stay clean and image‑rich!
 ## What Should You Learn Next?
 
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

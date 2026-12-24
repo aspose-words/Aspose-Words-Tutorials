@@ -55,10 +55,6 @@ title: Πώς να υπογράψετε αρχεία docx με πιστοπο�
 url: /el/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να υπογράψετε αρχεία docx με πιστοποιητικό PFX – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε να **how to sign docx** αρχεία προγραμματιστικά, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε πώς να **sign document pfx** αρχεία, να διαμορφώσετε το XAdES‑EPES και να παράγετε ένα επαληθεύσιμο αποτέλεσμα DOCX—όλα σε απλή Java.
@@ -250,8 +246,3 @@ Both signatures created successfully.
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Sign Document](/words/hindi/net/programming-with-digital-signatures/sign-document/)
 - [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estilo de cabeçalho e rodapé de documento
 
 Deseja aprimorar suas habilidades de formatação de documentos com Java? Neste guia completo, mostraremos o processo de estilização de cabeçalhos e rodapés de documentos usando o Aspose.Words para Java. Seja você um desenvolvedor experiente ou iniciante, nossas instruções passo a passo e exemplos de código-fonte ajudarão você a dominar esse aspecto crucial do processamento de documentos.
-
 
 ## Introdução
 
@@ -132,13 +125,3 @@ Neste guia abrangente, exploramos a arte de estilizar cabeçalhos e rodapés de 
 Lembre-se de praticar essas habilidades e experimentar diferentes estilos para encontrar o mais adequado aos seus documentos. O Aspose.Words para Java permite que você assuma o controle total da formatação dos seus documentos, abrindo infinitas possibilidades para a criação de conteúdos impressionantes.
 
 Então, vá em frente e comece a criar documentos que deixem uma impressão duradoura. Sua nova experiência em estilização de cabeçalhos e rodapés de documentos, sem dúvida, o colocará no caminho para a perfeição.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Word mentése PDF‑ként az Aspose.Words segítségével – Teljes Java
 url: /hu/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése PDF‑ként – Teljes Java útmutató
 
 Volt már olyan helyzet, amikor **Word mentése PDF‑ként** egy Java alkalmazásból szükséges volt, de nem tudtad, melyik könyvtárra bízhatod a feladatot? Nem vagy egyedül. Sok fejlesztő küzd a DOCX fájlok átalakításával úgy, hogy a megjelenés megmaradjon, különösen ha lebegő alakzatok is szerepelnek a dokumentumban.  
@@ -246,17 +242,10 @@ public class PdfFloatingShapeTagDemo {
 
 Futtasd
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépés‑ről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit, illetve alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

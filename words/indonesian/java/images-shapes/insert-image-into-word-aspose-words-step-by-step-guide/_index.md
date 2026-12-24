@@ -53,10 +53,6 @@ title: Masukkan Gambar ke Word – Panduan Langkah demi Langkah Aspose.Words
 url: /id/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyisipkan Gambar ke Word – Panduan Langkah demi Langkah Aspose.Words
 
 Pernah bertanya-tanya **cara menyisipkan gambar ke Word** sambil menjaga file tetap rapi? Mungkin Anda membutuhkan logo yang harus tetap tersembunyi kecuali seseorang secara eksplisit menampilkannya. Dalam tutorial ini kami akan menunjukkan hal tersebut—cara menyisipkan gambar ke dokumen Word dan kemudian menyembunyikan shape‑nya sehingga tidak mengacaukan tata letak.  
@@ -207,8 +203,6 @@ Cukup set `picture.setHidden(false)` dan simpan kembali. Jika Anda mengubah visi
 
 Berikut adalah kelas Java lengkap, mandiri, yang dapat Anda salin‑tempel ke IDE mana pun. Ia mencakup semua import, penanganan error, dan langkah verifikasi.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -216,8 +210,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

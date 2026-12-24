@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Docx sang Epub
 
 ## Giới thiệu
@@ -71,15 +65,3 @@ Ghé thăm [Aspose.Words cho tài liệu .NET](https://reference.aspose.com/word
 
 ### Tôi có thể nhận được hỗ trợ cho các vấn đề liên quan đến Aspose.Words như thế nào?
 Để được hỗ trợ, hãy truy cập [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words/8) nơi bạn có thể đặt câu hỏi và tương tác với cộng đồng.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

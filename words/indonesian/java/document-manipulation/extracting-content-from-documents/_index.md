@@ -10,12 +10,6 @@ url: /id/java/document-manipulation/extracting-content-from-documents/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekstrak Teks Menggunakan Aspose.Words untuk Java
 
 ## Cara Mengekstrak Teks Menggunakan Aspose.Words untuk Java
@@ -270,11 +264,3 @@ J: Ya, tetapi pertimbangkan menggunakan `LoadOptions` dengan `LoadFormat` dan `M
 **Terakhir Diperbarui:** 2026-01-01  
 **Diuji Dengan:** Aspose.Words untuk Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

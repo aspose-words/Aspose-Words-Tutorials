@@ -25,10 +25,6 @@ title: Word omzetten naar LaTeX – Complete C#‑gids voor het exporteren van O
 url: /nl/net/programming-with-officemath/convert-word-to-latex-complete-c-guide-to-export-office-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word naar LaTeX converteren – volledige C# walkthrough
 
 Heb je ooit **Word naar LaTeX converteren** moeten, maar zat je vast bij het “Office Math” gedeelte? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze proberen formules te behouden bij het overzetten van een .docx‑bestand naar LaTeX‑bron. Het goede nieuws? Met een paar regels C# en Aspose.Words kun je het hele proces automatiseren—geen handmatig copy‑pasten meer nodig.
@@ -209,8 +205,3 @@ Je weet nu **hoe je Word naar LaTeX kunt converteren** met Aspose.Words, en je h
 Klaar voor de volgende stap? Probeer het gegenereerde `.txt` in een LaTeX‑template te voeren, automatiseer PDF‑compilatie met `pdflatex`, of verken andere Aspose‑formaten zoals `SaveFormat.Pdf` voor een één‑klik PDF‑export. De mogelijkheden zijn eindeloos wanneer je een solide bibliotheek combineert met een duidelijke conversiestrategie.
 
 Veel plezier met coderen, en moge je formules altijd perfect renderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

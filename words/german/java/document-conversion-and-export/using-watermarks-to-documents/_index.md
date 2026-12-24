@@ -10,12 +10,6 @@ url: /de/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument mit Wasserzeichen erstellen mit Aspose.Words für Java
 
 In diesem Tutorial **erstellen Sie ein Dokument mit Wasserzeichen** mithilfe der Aspose.Words für Java API. Wasserzeichen – ob Text oder Bilder – helfen Ihnen, eine Datei als vertraulich, Entwurf oder genehmigt zu kennzeichnen, und sie können programmatisch auf jedes Word‑Dokument angewendet werden. Wir führen Sie durch die Einrichtung der Bibliothek, das Hinzufügen von Text‑ und Bildwasserzeichen, die Anpassung ihres Aussehens und sogar das Entfernen, wenn sie nicht mehr benötigt werden.
@@ -151,14 +145,6 @@ A: Setzen Sie `options.setSemitransparent(true)` in `TextWatermarkOptions`. Für
 
 **F: Kann ich Wasserzeichen zu bestimmten Abschnitten eines Dokuments hinzufügen?**  
 A: Ja. Durchlaufen Sie `doc.getSections()` und fügen Sie das Wasserzeichen nur zu den gewünschten Abschnitten hinzu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

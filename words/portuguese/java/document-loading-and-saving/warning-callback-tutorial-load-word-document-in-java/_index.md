@@ -21,10 +21,6 @@ title: Tutorial de callback de aviso – Carregar documento Word em Java
 url: /pt/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial de callback de aviso – Carregar documento Word em Java
 
 Já tentou carregar um arquivo **.docx** em Java apenas para ver um aviso enigmático sobre fontes ausentes? Você não está sozinho. Neste **tutorial de callback de aviso**, vamos percorrer um exemplo completo, pronto‑para‑executar, que não só carrega um documento Word, mas também captura avisos de substituição de fontes para que você possa reagir a eles programaticamente.
@@ -240,8 +236,3 @@ Experimente essas ideias, e que seus documentos sempre sejam renderizados com as
 ### Tem perguntas?
 
 Sinta-se à vontade para deixar um comentário abaixo ou me chamar no GitHub. Boa codificação, e que seus documentos sempre sejam renderizados com as fontes que você espera!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Indragen kod
 
 ## Introduktion
@@ -104,14 +98,3 @@ Ja, du kan anpassa stilen med olika formateringsalternativ, inklusive teckenfär
 
 ### Hur öppnar jag det sparade dokumentet efter att jag har skapat det?  
 Du kan öppna dokumentet med valfritt ordbehandlingsprogram, som Microsoft Word eller kompatibelt program, för att visa det formaterade innehållet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: जावा में Aspose.Words के साथ फ़ॉन्ट �
 url: /hi/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट प्रतिस्थापन चेतावनियों को कैप्चर करें – पूर्ण जावा ट्यूटोरियल
 
 क्या आपको कभी **capture font substitution warnings** की आवश्यकता पड़ी है जब आप किसी ऐसे Word दस्तावेज़ को खोलते हैं जिसमें फ़ॉन्ट अनुपलब्ध होते हैं? यह अक्सर समस्या बन जाता है, ख़ासकर जब आप PDFs जनरेट कर रहे हों या ऐसे सर्वर पर प्रिंट कर रहे हों जहाँ सभी टाइपफ़ेस इंस्टॉल नहीं होते। अच्छी खबर यह है कि Aspose.Words for Java इसे बहुत आसान बना देता है—बस एक `LoadOptions` ऑब्जेक्ट कॉन्फ़िगर करें और एक चेतावनी कॉलबैक जोड़ें। इस गाइड में आप देखेंगे कि इसे कैसे किया जाता है, क्यों महत्वपूर्ण है, और चेतावनी ट्रिगर होने पर क्या अपेक्षा करनी चाहिए।
@@ -220,8 +216,3 @@ public class FontSubstitutionInfo {
 कॉलबैक को अपनी जरूरतों के अनुसार ट्यून करें, चेतावनियों को लॉगिंग फ्रेमवर्क पर रूट करें, या यदि कोई महत्वपूर्ण फ़ॉन्ट मिसिंग हो तो कस्टम एक्सेप्शन थ्रो करें। संभावनाएँ असीमित हैं, और अब आपके पास एक ठोस आधार है जिसपर आप निर्माण कर सकते हैं।
 
 Happy coding, and may your documents always render just the way you expect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

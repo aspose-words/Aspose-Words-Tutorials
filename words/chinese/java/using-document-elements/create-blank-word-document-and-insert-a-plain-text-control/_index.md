@@ -55,10 +55,6 @@ title: 创建空白 Word 文档并插入纯文本控件
 url: /zh/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建空白 Word 文档并插入纯文本内容控件
 
 如果您需要 **以编程方式创建空白 Word 文档**，本指南将展示如何使用 C# 完成此操作。您将学习 **插入纯文本内容控件**、**设置占位符文本**、**添加占位符名称**，以及最终 **将文档保存为 docx**。整个过程都是自包含的，您可以将代码复制到任意 .NET 项目中并立即运行。
@@ -228,7 +224,6 @@ namespace WordSdtExample
 
 欢迎尝试其他控件类型、组合多个占位符，或将此代码集成到返回生成 `.docx` 文件的 Web API 中。下一步，您可以探索 **通过编程方式为内容控件填充数据** 或 **使用 Aspose.Words 的内置转换功能将生成的 Word 文件转换为 PDF**。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。
@@ -236,8 +231,3 @@ namespace WordSdtExample
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Navigation dans les plages de documents pour une édition précise
-
 
 ## Introduction
 
@@ -159,14 +152,3 @@ Vous pouvez accéder aux en-têtes et pieds de page de chaque section individuel
 ### Où puis-je accéder à la documentation Aspose.Words pour Python ?
 
 Pour une documentation détaillée et des références, visitez [ici](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

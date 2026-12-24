@@ -48,10 +48,6 @@ title: Chuyển đổi docx sang markdown & lưu ảnh từ docx
 url: /vi/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-save-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang markdown & lưu ảnh từ docx
 
 Bạn đã bao giờ tự hỏi làm thế nào **chuyển đổi docx sang markdown** mà không mất các hình ảnh nhúng trong tệp Word của mình chưa? Bạn không đơn độc—các nhà phát triển thường cần một phiên bản Markdown sạch của báo cáo đồng thời vẫn giữ nguyên mọi sơ đồ, logo hoặc ảnh chụp màn hình.
@@ -214,8 +210,3 @@ Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn đẹp **và
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

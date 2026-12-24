@@ -24,10 +24,6 @@ title: Aspose-Schriftarten-Substitutionstutorial – Umgang mit fehlenden Schrif
 url: /de/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution Tutorial – Umgang mit fehlenden Schriften
 
 Haben Sie schon einmal ein **aspose font substitution tutorial** benötigt, weil ein geladenes DOCX plötzlich falsch aussieht? Sie sind nicht allein – fehlende Schriften sind eine heimtückische Fehlerquelle, die einen perfekt formatierten Bericht in ein wirres Durcheinander verwandeln kann. Die gute Nachricht: Aspose.Words bietet Ihnen eine saubere Möglichkeit, **fehlende Schriften** zu **handhaben**, bevor sie Ihr Layout zerstören.
@@ -165,8 +161,3 @@ Von hier aus können Sie weitergehen zu:
 - Erweiterung des Callbacks, um Statistiken über einen Stapel von Dokumenten zu sammeln.
 
 Probieren Sie es aus, passen Sie die Ersatzschriften an und lassen Sie Ihre Dokumente schön bleiben, selbst wenn die ursprünglichen Schriftarten verschwinden. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

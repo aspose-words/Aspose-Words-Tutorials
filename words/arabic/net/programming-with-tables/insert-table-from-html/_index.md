@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج جدول من HTML
 
 ## مقدمة
@@ -107,14 +101,3 @@ doc.Save(dataDir + "WorkingWithTables.InsertTableFromHtml.docx");
 
 ### هل يمكنني استخدام Aspose.Words لـ .NET في تطبيق ويب؟
 نعم، يمكن استخدام Aspose.Words for .NET في كل من تطبيقات سطح المكتب والويب، مما يجعله أداة متعددة الاستخدامات لمعالجة المستندات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

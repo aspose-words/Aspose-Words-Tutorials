@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott kód
 
 ## Bevezetés
@@ -121,14 +115,3 @@ Stílusok meglévő szövegre való alkalmazásához először ki kell jelölni 
 
 ### Használhatom az Aspose.Words-öt más dokumentumformátumokhoz?
 Az Aspose.Words kifejezetten Word dokumentumokhoz készült. Más formátumokhoz előfordulhat, hogy más könyvtárakat kell használnia, vagy a dokumentumokat kompatibilis formátumra kell konvertálnia.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

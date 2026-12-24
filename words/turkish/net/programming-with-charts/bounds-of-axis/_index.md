@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Grafikteki Eksen Sınırları
 
 ## giriiş
@@ -130,14 +124,3 @@ Ayrıntılı dokümantasyon mevcuttur [Burada](https://reference.aspose.com/word
 
 ### Aspose.Words için nasıl destek alabilirim?
 Ziyaret edebilirsiniz [destek forumu](https://forum.aspose.com/c/words/8) yardım için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

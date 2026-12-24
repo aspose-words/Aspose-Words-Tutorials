@@ -21,10 +21,6 @@ title: วิธีตรวจจับแบบอักษรใน Aspose.Wo
 url: /th/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจจับฟอนต์ใน Aspose.Words – จัดการคำเตือนและการตั้งค่า
 
 เคยสงสัย **วิธีตรวจจับฟอนต์** ในเอกสาร Word ก่อนที่จะนำไปใช้งานจริงหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ฟอนต์ที่หายไปอาจทำให้รูปแบบหน้าเอกสารเสียหาย และหากไม่มีการเตือนที่เหมาะสม คุณอาจส่งออก PDF หรือ DOCX ที่มีข้อบกพร่องโดยไม่รู้ตัว  
@@ -184,8 +180,3 @@ else
 - ทำอัตโนมัติกระบวนการตรวจสอบคำเตือนใน pipeline CI/CD เพื่อบล็อกการปล่อยเวอร์ชันที่มีปัญหาฟอนต์—เหมาะสำหรับทีมที่ **จัดการคำเตือน** เป็นส่วนหนึ่งของเกตคุณภาพ  
 
 มีคำถามเพิ่มเติมเกี่ยวกับ **การตั้งค่าฟอนต์ของ Aspose** หรืออยากขอคำแนะนำในการผสานเข้ากับบริการขนาดใหญ่? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

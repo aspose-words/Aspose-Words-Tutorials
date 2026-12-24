@@ -37,10 +37,6 @@ title: Πώς να υπογράψετε έγγραφο Word σε C# χρησιμ
 url: /el/java/document-security/how-to-sign-word-document-in-c-using-an-x509-certificate/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να υπογράψετε έγγραφο word σε C# χρησιμοποιώντας πιστοποιητικό X509
 
 Αν χρειάζεστε να **υπογράψετε έγγραφο word** προγραμματιστικά, αυτό το tutorial σας δείχνει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα μάθετε πώς να **φορτώσετε πιστοποιητικό x509** από ένα αρχείο *.pfx*, να διαμορφώσετε το επίπεδο υπογραφής και να δημιουργήσετε μια XML υπογραφή σύμφωνη με τα πρότυπα που μπορεί να προσαρτηθεί σε μια σύμβαση.  
@@ -221,8 +217,3 @@ class Program
 - [Ανίχνευση Ψηφιακής Υπογραφής σε Έγγραφο Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Πρόσβαση Και Επαλήθευση Υπογραφής Σε Έγγραφο Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Υπογραφή Υπάρχουσας Γραμμής Υπογραφής Σε Έγγραφο Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

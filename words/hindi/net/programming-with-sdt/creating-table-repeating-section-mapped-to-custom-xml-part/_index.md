@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम XML भाग पर मैप किए गए तालिका दोहराए जाने वाले अनुभाग का निर्माण करना
 
 ## परिचय
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithSdt.CreatingTableRepeatingSectionMappedToCustomXm
 
 ### मैं दोहराए जाने वाले अनुभाग में और अधिक पंक्तियाँ कैसे जोड़ूँ?
 दोहराए जाने वाला अनुभाग स्वचालित रूप से मैप किए गए XML पथ में प्रत्येक आइटम के लिए पंक्ति संरचना की प्रतिकृति बनाता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

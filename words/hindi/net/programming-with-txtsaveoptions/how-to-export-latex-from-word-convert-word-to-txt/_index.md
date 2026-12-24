@@ -23,10 +23,6 @@ title: वर्ड से LaTeX निर्यात कैसे करें
 url: /hi/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से LaTeX निर्यात कैसे करें – Word को TXT में बदलें
 
 क्या आपने कभी **Word से LaTeX निर्यात करने** के बारे में सोचा है बिना सिर दर्द हुए? आप अकेले नहीं हैं। कई डेवलपर्स को `.docx` फ़ाइलों से समीकरण निकालने और उन्हें LaTeX पाइपलाइन में फीड करने की जरूरत होती है, और सबसे आसान तरीका है **Word को TXT में बदलना** जबकि लाइब्रेरी को OfficeMath ऑब्जेक्ट्स के लिए LaTeX आउटपुट करने को कहें।
@@ -208,8 +204,3 @@ A: `HtmlSaveOptions` का उपयोग करें और `OfficeMathExpor
 अगली चुनौती के लिए तैयार हैं? इस यूटिलिटी को एक PDF जेनरेटर के साथ चेन करने की कोशिश करें, या शैक्षणिक पेपरों के पूरे फ़ोल्डर को बैच‑प्रोसेस करें। आप विभिन्न `OfficeMathExportMode` मानों (`MathML`, `Image`) के साथ भी प्रयोग कर सकते हैं यह देखने के लिए कि कौन सा फ़ॉर्मेट आपके पाइपलाइन में सबसे अच्छा फिट बैठता है।
 
 यदि आपको यह ट्यूटोरियल उपयोगी लगा, तो GitHub पर इसे स्टार दें, टीम के साथ शेयर करें, या नीचे अपनी टिप्स के साथ एक टिप्पणी छोड़ें। Happy coding, और आपकी समीकरणें हमेशा पहली कोशिश में ही कंपाइल हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

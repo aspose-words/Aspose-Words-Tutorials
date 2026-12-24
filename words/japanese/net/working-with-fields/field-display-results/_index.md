@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フィールド表示結果
 
 ## 導入
@@ -106,14 +100,3 @@ Aspose.Words for .NET を使えば、Word 文書のフィールド結果を更�
 
 ### フィールドの結果を別の形式で表示することは可能ですか?  
 その `DisplayResult` プロパティはフォーマットされた出力を提供します。異なる形式が必要な場合は、要件に応じて追加の処理を検討してください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

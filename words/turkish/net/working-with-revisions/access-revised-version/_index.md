@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gözden Geçirilmiş Sürüme Erişim
 
 ## giriiş
@@ -144,14 +138,3 @@ Aspose.Words for .NET, çok çeşitli .NET sürümleriyle uyumludur. Daha fazla 
 
 ### Aspose.Words for .NET için desteği nereden alabilirim?
 Aspose topluluğundan destek alabilirsiniz [forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

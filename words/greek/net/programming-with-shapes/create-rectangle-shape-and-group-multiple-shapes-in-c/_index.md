@@ -35,10 +35,6 @@ title: Δημιουργία σχήματος ορθογωνίου και ομα�
 url: /el/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σχήματος ορθογωνίου και ομαδοποίηση πολλαπλών σχημάτων σε C#
 
 Αν χρειάζεστε **δημιουργία σχήματος ορθογωνίου** σε ένα έγγραφο Word, αυτό το tutorial παρουσιάζει μια πλήρη λύση. Θα δείτε πώς να **προσθέσετε πολλαπλά σχήματα**, **προσθέσετε σχήματα σε ομάδα** και **εισάγετε σχήμα ομάδας** χρησιμοποιώντας το Aspose.Words API για .NET.
@@ -230,8 +226,3 @@ namespace GroupShapeDemo
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

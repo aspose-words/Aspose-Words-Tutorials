@@ -21,10 +21,6 @@ title: cách xuất markdown từ Word – Hướng dẫn C# đầy đủ
 url: /vi/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách xuất markdown từ Word bằng Aspose.Words
 
 Bạn đã bao giờ tự hỏi **cách xuất markdown** từ một tài liệu Word mà không mất các hình ảnh quý giá của mình chưa? Bạn không phải là người duy nhất—các nhà phát triển liên tục hỏi *“Liệu tôi có thể chuyển đổi Word sang markdown và vẫn giữ các hình ảnh được lưu trữ ở nơi an toàn?”* Câu trả lời ngắn là **có**, và câu trả lời dài là một đoạn mã C# gọn gàng thực hiện phần công việc nặng cho bạn.
@@ -192,8 +188,3 @@ Chúng tôi đã trình bày **cách xuất markdown** từ tệp Word, chỉ ch
 Sẵn sàng cho bước tiếp theo? Hãy thử thay thế `UploadToCloud` placeholder bằng một cuộc gọi Azure Blob thực tế, hoặc thử nghiệm tải lên bất đồng bộ cho các lô lớn. Mẫu vẫn giữ nguyên; chỉ các chi tiết lưu trữ thay đổi.
 
 Nếu bạn gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới—chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

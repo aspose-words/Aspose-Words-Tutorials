@@ -46,10 +46,6 @@ title: Αποθήκευση docx ως markdown με εξισώσεις LaTeX –
 url: /el/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως markdown με εξισώσεις LaTeX – Πλήρης Εγχειρίδιο Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **save docx as markdown** χωρίς να χάσετε εκείνες τις επίμονες εξισώσεις; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν τα μαθηματικά αντικείμενα του Word δεν μετατρέπονται καθαρά σε μορφές απλού κειμένου.  
@@ -241,8 +237,3 @@ python convert.py MathDocument.docx MathExport.md
 Τα παρακάτω εγχειρίδια καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Πώς να αποθηκεύσετε Markdown από Word – Πλήρης Οδηγός Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

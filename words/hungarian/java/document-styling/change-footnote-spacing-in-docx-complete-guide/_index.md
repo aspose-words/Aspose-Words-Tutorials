@@ -37,10 +37,6 @@ title: Lábjegyzetek távolságának módosítása DOCX-ben – Teljes útmutat�
 url: /hu/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lábjegyzetek távolságának módosítása DOCX-ben – Teljes útmutató
 
 Valaha szükséged volt már **lábjegyzetek távolságának módosítására** egy Word dokumentumban, de nem tudtad, hol kezdjed? Nem vagy egyedül. Legyen szó egy szakdolgozat csiszolásáról vagy egy szerződés finomhangolásáról, a lábjegyzet elválasztó megfelelő beállítása nagy különbséget jelenthet.
@@ -221,8 +217,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Ázsiai bekezdéstávolság és behúzások módosítása Word dokumentumban](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Ázsiai bekezdéstávolság és behúzások módosítása](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Ázsiai bekezdéstávolság és behúzások módosítása](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

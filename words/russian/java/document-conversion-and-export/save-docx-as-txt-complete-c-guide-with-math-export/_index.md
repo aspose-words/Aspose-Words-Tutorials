@@ -24,10 +24,6 @@ title: Сохранить docx в txt – Полное руководство �
 url: /ru/java/document-conversion-and-export/save-docx-as-txt-complete-c-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Complete C# Guide with Math Export
 
 Когда‑то вам нужно было **save docx as txt**, но вы не знали, как сохранить формулы? Вы не одиноки. Многие разработчики сталкиваются с тем, что при выводе в обычный текст формулы либо удаляются, либо искажаются специальные символы.  
@@ -204,8 +200,3 @@ Another line of plain text.
 Запустите код, поэкспериментируйте с тремя режимами экспорта, а затем переходите к связанным задачам, например **save word as text** для пакетных конвертаций или подачи результата в поисковый индекс.  
 
 Если возникнут проблемы — возможно, отсутствует NuGet‑пакет или появился неожиданный Unicode‑символ — оставляйте комментарий ниже. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

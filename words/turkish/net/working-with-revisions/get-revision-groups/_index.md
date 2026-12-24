@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revizyon Gruplarını Alın
 
 ## giriiş
@@ -110,14 +104,3 @@ Evet, Aspose topluluğundan destek alabilirsiniz [Burada](https://forum.aspose.c
 ### Aspose.Words for .NET'i nasıl satın alabilirim?
 
 Aspose.Words for .NET'i satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

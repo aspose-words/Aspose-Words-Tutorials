@@ -20,10 +20,6 @@ title: C#で警告コールバックを設定する – フォント処理の完
 url: /ja/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で警告コールバックを設定する – フォント処理の完全ガイド
 
 Word ドキュメントを読み込む際に **警告コールバックを設定** したり、同時に *デフォルトフォントを構成* したりする必要があったことはありませんか？ あなたは一人ではありません。自動レポートジェネレータやドキュメント変換パイプラインなど、実際のプロジェクトではフォントが欠如するとレイアウトが静かに崩れ、これらの問題を検出する唯一の方法は警告コールバックを通じて **フォント変更を監視** することです。
@@ -236,8 +232,3 @@ PDF saved to C:\MyProject\output.pdf
 - **並列ドキュメント処理**（各スレッドが独自の `LoadOptions` を持ち、相互干渉を防止）  
 
 自由に実験し、コードを自分のアーキテクチャに合わせて調整し、コメントで発見を共有してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

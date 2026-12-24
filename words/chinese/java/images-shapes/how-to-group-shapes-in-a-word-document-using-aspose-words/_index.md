@@ -55,10 +55,6 @@ title: 如何使用 Aspose.Words 在 Word 文档中对形状进行分组
 url: /zh/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文档中使用 Aspose.Words 对形状进行分组
 
 如果您需要在 Word 文件中 **how to group shapes**，本教程展示了完整的 Java 解决方案。您将看到如何 **set shape size**、**insert image into document**、**add picture to group** 和 **create rectangle shape**——全部配有清晰的解释和可运行的代码示例。
@@ -232,8 +228,3 @@ public class GroupShapesDemo {
 - [创建 Word 文档 Java – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [在 Aspose.Words for Java 中使用文档形状](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 如何创建环形图并插入饼图
 url: /zh/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建环形图并插入饼图
 
 如果您需要在 Java 中 **创建环形图**，本教程将逐步指导您完成整个过程。我们还将展示如何使用相同的 builder API **插入饼图**，以便您能够轻松在两种视觉样式之间切换。完成本指南后，您将拥有一个完整的可运行程序，能够生成这两种图表并演示常见的自定义设置。
@@ -189,8 +185,3 @@ public class DoughnutAndPieDemo {
 - [如何在 Word 文档中使用 Java 创建环形图](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [在 Java 中编辑环形图后保存 Word 文档](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [在 Java 中插入饼图 – 爆炸、旋转与突出切片](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

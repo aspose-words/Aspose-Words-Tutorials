@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accedi ai segnalibri nel documento Word
 
 ## Introduzione
@@ -139,15 +133,3 @@ Sì, puoi rimuovere un segnalibro chiamando il `Remove` metodo sull'oggetto segn
 
 ### Aspose.Words per .NET è compatibile con .NET Core?
 Sì, Aspose.Words per .NET è compatibile con .NET Core.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

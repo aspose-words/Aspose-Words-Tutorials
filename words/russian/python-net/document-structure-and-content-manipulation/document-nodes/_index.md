@@ -7,12 +7,7 @@ weight: 20
 url: /ru/python-net/document-structure-and-content-manipulation/document-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Понимание и навигация по узлам документа
-
 
 Обработка документов является фундаментальным аспектом многих приложений, и Aspose.Words для Python предоставляет мощный API для программного управления документами Word. Это руководство проведет вас через процесс понимания и навигации по узлам документа с помощью Aspose.Words для Python. К концу этого руководства вы сможете использовать возможности этого API для улучшения задач по управлению документами.
 
@@ -217,9 +212,3 @@ pip install aspose-words
 ### Где я могу получить доступ к дополнительным ресурсам и документации?
 
  Для получения полной документации и примеров посетите[Ссылки на API Aspose.Words для Python](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word với thước ngang
 Ví dụ này minh họa cách sử dụng Aspose.Words cho .NET để tạo tài liệu Word và thêm quy tắc ngang bằng DocumentBuilder. Thực hiện theo các bước dưới đây để tìm hiểu cách định dạng tài liệu của bạn hiệu quả.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 1. Cài đặt Aspose.Words: Sử dụng Trình quản lý gói NuGet trong Visual Studio.
    - Mở dự án của bạn trong Visual Studio.
@@ -35,17 +23,6 @@ Ví dụ này minh họa cách sử dụng Aspose.Words cho .NET để tạo tà
    using Aspose.Words.Drawing;
    ```
 
-
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel en cel opmaken met verschillende randen
 
 ## Invoering
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Pas schaduw toe op de cellen om ze visueel te onderscheiden. In dit voorbeeld stellen we de achtergrondkleur van de eerste cel in op rood.
 
-
 ```csharp
 // Stel de celarcering voor deze cel in.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Stap 6: Celopmaak wissen
 
 Wis de celopmaak van eerdere bewerkingen om te voorkomen dat de volgende cellen dezelfde stijlen overnemen.
-
 
 ```csharp
 // Wis de celopmaak van eerdere bewerkingen.
@@ -153,14 +145,3 @@ Hoewel Aspose.Words geen directe ondersteuning biedt voor afbeeldingen als celac
 
 ### Hoe voeg ik cellen in een tabel samen?
 U kunt cellen samenvoegen met behulp van de `CellFormat.HorizontalMerge` En `CellFormat.VerticalMerge` eigenschappen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

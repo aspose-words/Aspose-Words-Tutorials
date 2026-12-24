@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразовать поля в документе
 
 ## Введение
@@ -98,14 +92,3 @@ Aspose.Words для .NET поддерживает широкий спектр ф
 
 ### Где я могу найти больше руководств и примеров по Aspose.Words для .NET?
 Больше руководств и примеров вы найдете в [Документация Aspose.Words для .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

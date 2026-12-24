@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как переименовать поля слияния слов с помощью Aspose.Words для Java: руководство разработчика
 
 ## Введение
@@ -221,13 +214,3 @@ doc.save("YOUR_DOCUMENT_DIRECTORY/RenameMergeFields.Rename.docx");
 - **Поддерживать**: [Получить помощь](https://forum.aspose.com/c/words/10)
 
 Следуя этому руководству, вы будете хорошо подготовлены к переименованию полей слияния в документах Word с помощью Aspose.Words для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

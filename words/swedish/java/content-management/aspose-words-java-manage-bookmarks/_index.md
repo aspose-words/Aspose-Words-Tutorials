@@ -75,10 +75,6 @@ url: /sv/java/content-management/aspose-words-java-manage-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bokmärken i Word med Aspose.Words för Java: infoga, uppdatera och ta bort
 
 ## Introduktion
@@ -324,11 +320,3 @@ A: Aspose.Words för Java stödjer Java 8 till Java 17, inklusive alla LTS�
 - [Lägg till innehållskontroll i Word‑dokument med Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [extrahera hyperlänkar i Word java – Mästra hyperlänkhantering med Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

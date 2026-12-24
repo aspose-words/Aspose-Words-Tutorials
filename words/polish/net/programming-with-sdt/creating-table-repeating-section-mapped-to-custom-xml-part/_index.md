@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie powtarzającej się sekcji tabeli zamapowanej na niestandardową część XML
 
 ## Wstęp
@@ -128,14 +122,3 @@ Tak, możesz utworzyć strukturę własnego pliku XML przy użyciu dowolnych typ
 
 ### Jak dodać więcej wierszy do sekcji powtarzalnej?
 Sekcja powtarzalna automatycznie replikuje strukturę wiersza dla każdego elementu w mapowanej ścieżce XML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Aspose를 사용하여 Word를 PDF로 저장하고 접근성을 확보하
 url: /ko/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 Word를 PDF로 저장하고 접근성을 확보하는 방법
 
 If you need to **save word as pdf** while guaranteeing that the resulting file works with screen readers, you’ve come to the right place. In this tutorial we’ll convert a DOCX to PDF, tag floating shapes for accessibility, and output a PDF that complies with WCAG 2.1 AA. You’ll also see why the `setExportFloatingShapesAsInlineTag(true)` flag is the key setting for an accessible result.
@@ -219,8 +215,3 @@ public class PdfShapeTagging {
 - [Aspose.Words for Java 문서 변환 API를 사용하여 Word를 PDF로 변환](/words/java/document-converting/)
 - [Aspose.Words를 사용하여 Java에서 DOCX를 PDF로 변환 – 문서 변환 사용](/words/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java를 사용하여 DOCX 문서에 워터마크 추가 – 변환 및 내보내기](/words/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

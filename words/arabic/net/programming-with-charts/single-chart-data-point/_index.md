@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص نقطة بيانات مخطط واحدة في مخطط
 
 ## مقدمة
@@ -149,14 +143,3 @@ doc.Save(dataDir + "WorkingWithCharts.SingleChartDataPoint.docx");
 ### هل من الممكن تحريك نقاط البيانات في الرسم البياني؟
 
 لا يدعم Aspose.Words for .NET تحريك نقاط بيانات المخططات. مع ذلك، يمكنك إنشاء مخططات متحركة باستخدام أدوات أخرى وتضمينها في مستندات Word.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

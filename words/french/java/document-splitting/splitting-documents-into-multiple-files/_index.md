@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diviser des documents en plusieurs fichiers
 
 ## Introduction
@@ -93,14 +87,3 @@ Téléchargez la bibliothèque à partir de [ici](https://releases.aspose.com/wo
 
 ### Puis-je utiliser ce code dans une application Web ?
 Absolument ! Assurez-vous simplement que les autorisations nécessaires aux opérations d'E/S sur les fichiers sont configurées.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

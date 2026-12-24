@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la police et la marque d'emphase
 
 ## Introduction
@@ -112,14 +106,3 @@ Vous pouvez obtenir de l'aide de la communauté et de l'équipe d'assistance Asp
 ### Puis-je utiliser Aspose.Words pour .NET avec d'autres frameworks .NET ?
 
 Oui, Aspose.Words pour .NET est compatible avec divers frameworks .NET, notamment .NET Core et .NET 5/6.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPEG-Seitenbereich abrufen
 
 ## Einführung
@@ -92,14 +86,3 @@ Sie müssten einen Vorschaumechanismus separat implementieren, da Aspose.Words k
 
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Words?
 Sie können eine [vorläufige Lizenz hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

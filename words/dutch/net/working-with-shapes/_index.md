@@ -5,29 +5,8 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Invoering
  
 Vormen zijn een essentiële functie bij het ontwerpen van visueel aantrekkelijke Word-documenten. Met Aspose.Words voor .NET kunt u naadloos vormen toevoegen, aanpassen en bewerken, zoals lijnen, rechthoeken, ovalen en meer. Of u nu eenvoudige diagrammen wilt maken, specifieke inhoud wilt markeren of professionele lay-outs wilt creëren, deze krachtige bibliotheek biedt u alle tools die u nodig hebt om programmatisch met vormen te werken.  
 
 Op deze pagina vindt u gedetailleerde handleidingen voor diverse taken met betrekking tot vormen. Van het invoegen van basisvormen en het toepassen van stijlen tot het beheren van vormeigenschappen zoals grootte, kleur en rotatie, alles wordt stap voor stap behandeld. Met Aspose.Words voor .NET kunnen ontwikkelaars dynamische en visueel aantrekkelijke documenten maken zonder dat ze complexe ontwerptools nodig hebben. Bekijk de onderstaande tutorials om vormmanipulatie onder de knie te krijgen en uw documentcreatieproces te verbeteren!  
-
-
-{{< tutorial-card link="./add-group-shape/" title="Groepsvorm maken in een Word-document met Aspose.Words voor .NET" imgSrc="./add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-shape/" title="Vormen invoegen in Word-documenten met Aspose.Words voor .NET" imgSrc="./insert-shape/images/thumb.png" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

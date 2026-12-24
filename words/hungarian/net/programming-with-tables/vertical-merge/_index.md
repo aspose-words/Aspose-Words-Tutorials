@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Függőleges egyesítés
 
 ## Bevezetés
@@ -124,14 +118,3 @@ Nem, az Aspose.Words for .NET a Microsoft Wordtől függetlenül működik. Word
 
 ### Használhatom az Aspose.Words for .NET-et meglévő Word dokumentumok kezeléséhez?
 Abszolút! Az Aspose.Words for .NET lehetővé teszi a meglévő Word-dokumentumok egyszerű létrehozását, módosítását és kezelését.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

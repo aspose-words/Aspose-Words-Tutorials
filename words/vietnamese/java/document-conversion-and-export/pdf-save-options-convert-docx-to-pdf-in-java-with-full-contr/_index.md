@@ -24,10 +24,6 @@ title: Tùy chọn lưu PDF – Chuyển DOCX sang PDF trong Java với Kiểm s
 url: /vi/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tùy chọn lưu pdf – Chuyển DOCX sang PDF trong Java
 
 Bạn đã bao giờ cần **tùy chọn lưu pdf** khi chuyển một tệp Word sang PDF chưa? Có thể bạn đã thử xuất nhanh và nhận thấy các trường biểu mẫu biến mất hoặc độ trong suốt không còn. Điều đó thật gây bực bội, đặc biệt khi bạn đang chuẩn bị tài liệu cho khách hàng.  
@@ -197,8 +193,3 @@ Hãy thoải mái thử nghiệm—đổi `setPreserveGraphicsState(false)` và 
 ---
 
 *Chúc lập trình vui vẻ! Nếu hướng dẫn này hữu ích, hãy star repo, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

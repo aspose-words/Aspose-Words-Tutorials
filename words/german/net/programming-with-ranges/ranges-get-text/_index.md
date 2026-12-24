@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereiche erhalten Text im Word-Dokument
 
 ## Einführung
@@ -115,14 +109,3 @@ Die ausführliche Dokumentation finden Sie [Hier](https://reference.aspose.com/w
 ### Wie erhalte ich Unterstützung für Aspose.Words für .NET?
 
 Für Unterstützung können Sie das Aspose.Words-Forum besuchen [Hier](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

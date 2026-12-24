@@ -18,10 +18,6 @@ title: 字型置換警告日誌 – 完整 Aspose.Words 指南
 url: /zh-hant/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 記錄字型替換警告 – 完整 Aspose.Words 指南
 
 記錄字型替換警告在您需要保證 Word 文件在 Aspose.Words 載入後外觀完全相同時相當重要。如果您曾想過要 **偵測缺少的字型**，或想了解 **如何擷取缺少的字型**，這裡就是您的答案。  
@@ -187,8 +183,3 @@ foreach ($font in $fonts) {
 - 探索 Aspose.Words 的 `FontSettings` API，提供自訂的備援字型。
 
 有任何問題或特殊情境想討論？歡迎留言，我們一起排除故障。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

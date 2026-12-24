@@ -34,10 +34,6 @@ title: Java에서 파이 조각을 분리하는 방법 – Aspose.Words 차트 �
 url: /ko/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 파이 슬라이스를 폭발시키는 방법 – Aspose.Words 차트 튜토리얼
 
 Java를 사용하여 Word 문서에서 **파이 슬라이스를 폭발시키는 방법**을 알아야 한다면, 이 튜토리얼이 여러분을 도와드립니다. 또한 **파이 차트에 리더 라인을 추가하는 방법**, **java create word chart** 객체, 그리고 **파이 차트 슬라이스 맞춤 설정**을 보여드려 깔끔한 결과를 얻을 수 있습니다. 이 가이드를 끝까지 읽으면 모든 Java 프로젝트에 삽입할 수 있는 완전한 실행 예제를 얻게 됩니다.
@@ -239,8 +235,3 @@ public class PieChartDemo {
 - [Aspose.Words for Java를 사용하여 열 차트 만드는 방법](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words Java로 Word 문서 로드하기: 종합 가이드](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose.Words for Java에서 DocumentBuilder를 사용하여 양식 필드 만들기 및 내용 추가](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

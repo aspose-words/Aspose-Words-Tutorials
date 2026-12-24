@@ -37,10 +37,6 @@ title: Jak stworzyć wykres kołowy w Wordzie i zapisać plik docx jako PDF
 url: /pl/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wykres kołowy w Wordzie i zapisać docx jako PDF
 
 Jeśli potrzebujesz **utworzyć wykres kołowy** w dokumencie Word i następnie **zapisać docx jako PDF**, ten tutorial pokaże Ci dokładnie, jak to zrobić. Zobaczysz kompletny, działający przykład, który konwertuje plik .docx na PDF, jednocześnie osadzając wykres kołowy, dzięki czemu możesz odpowiedzieć na pytanie „jak dodać wykres” bez poszukiwania rozproszonych fragmentów kodu.
@@ -196,8 +192,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wstawić wykres kołowy do dokumentu Word przy użyciu Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Jak zapisać Word jako PDF i utworzyć dostępny PDF w Javie](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [Jak utworzyć wykres w Wordzie przy użyciu Java i Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

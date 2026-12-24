@@ -24,10 +24,6 @@ title: Word opslaan als PDF met Aspose.Words – Stapsgewijze Java‑gids
 url: /nl/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als PDF met Aspose.Words – Complete Java-tutorial
 
 Heb je ooit **word opslaan als pdf** moeten doen, maar wist je niet welke API‑aanroep je lay‑out intact houdt? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer hun DOCX zwevende afbeeldingen of tekstvakken bevat, en de standaardconversie laat die vormen ofwel weg of plaatst ze verkeerd.  
@@ -202,8 +198,3 @@ We hebben zojuist een volledige, productie‑klare manier getoond om **word op t
 Voel je vrij om te experimenteren: vervang `BLOCK` door `INLINE`, schakel PDF/A‑conformiteit in, of verwerk een map met Word‑bestanden in batch. Hetzelfde patroon schaalt moeiteloos.
 
 Heb je vragen over andere Aspose.Words‑functies—zoals het behouden van hyperlinks of het insluiten van lettertypen? Laat een reactie achter, en we duiken samen dieper in. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

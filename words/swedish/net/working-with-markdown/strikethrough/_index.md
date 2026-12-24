@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genomstruken
 
 ## Introduktion
@@ -85,14 +79,3 @@ Du kan få stöd från Aspose-communityn och experter på [supportforum](https:/
 
 ### Kan jag använda andra textformateringsalternativ med Aspose.Words för .NET?
 Absolut! Aspose.Words för .NET stöder en mängd olika textformateringsalternativ, inklusive fetstil, kursiv stil, understrykning och mer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

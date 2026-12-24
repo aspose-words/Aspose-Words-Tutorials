@@ -25,10 +25,6 @@ title: Crear una función de devolución de llamada de advertencia para cargar d
 url: /es/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear callback de advertencia – Cargar documento Word y detectar fuentes faltantes
 
 ¿Alguna vez necesitaste **crear un callback de advertencia** al cargar un documento Word y te preguntaste por qué algunas fuentes simplemente desaparecen? No eres el único. En muchas aplicaciones empresariales, las fuentes faltantes provocan desastres de maquetación, y sin un callback adecuado es posible que nunca notes el problema.  
@@ -264,8 +260,3 @@ Acabamos de **crear un callback de advertencia** que detecta de forma fiable **f
 ---
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

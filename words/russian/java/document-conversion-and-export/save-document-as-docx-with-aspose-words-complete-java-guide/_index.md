@@ -55,10 +55,6 @@ title: Сохранение документа в формате DOCX с пом�
 url: /ru/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ как DOCX с Aspose.Words – Полное руководство на Java
 
 Вы когда‑нибудь задумывались, как **save document as docx** добавить немного визуального шарма к вашим фигурам? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужен быстрый способ сгенерировать Word‑файл с прямоугольником, имеющим пользовательский цвет заливки и лёгкую тень. В этом руководстве мы подробно разберём, как вставить прямоугольную форму, задать её цвет заливки, отрегулировать прозрачность и, наконец, **save document as docx** одной строкой кода.
@@ -265,8 +261,3 @@ public class ShadowEffectDemo {
 - [Создать Word документ на Java — добавить прямоугольную форму с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words для Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [Как сохранить документ как PDF с Aspose.Words для Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teknik Lanjutan untuk Menggabungkan dan Menambahkan Dokumen
-
 
 ## Perkenalan
 
@@ -125,14 +118,3 @@ Tentu saja, Anda dapat merangkum logika penggabungan ke dalam fungsi atau kelas 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words untuk Python?
 
 Untuk informasi lebih rinci, dokumentasi, dan contoh, kunjungi [Aspose.Words untuk Referensi API Python](https://reference.aspose.com/words/python-net/) halaman.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

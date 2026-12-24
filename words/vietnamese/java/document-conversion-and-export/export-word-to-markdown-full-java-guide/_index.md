@@ -23,10 +23,6 @@ title: Xuất Word sang Markdown – Hướng dẫn Java đầy đủ
 url: /vi/java/document-conversion-and-export/export-word-to-markdown-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Word sang Markdown – Hướng Dẫn Java Đầy Đủ
 
 Bạn có bao giờ tự hỏi làm thế nào để **export Word to Markdown** mà không mất bất kỳ hình ảnh nhúng nào không? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi, “Làm sao tôi chuyển DOCX sang Markdown mà vẫn giữ hình ảnh gọn gàng?” Tin tốt là Aspose.Words for Java làm cho việc này trở nên dễ dàng. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ sẵn sàng chạy mà không chỉ chuyển đổi tệp `.docx` sang Markdown mà còn **lưu trữ hình ảnh vào một thư mục riêng** bằng một callback tùy chỉnh.
@@ -226,8 +222,3 @@ Các bước tiếp theo bạn có thể khám phá:
 Có câu hỏi thêm? Để lại bình luận, chúc bạn lập trình vui vẻ!
 
 ![export word to markdown example](export_word_to_markdown.png "export word to markdown illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

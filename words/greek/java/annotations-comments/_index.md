@@ -51,10 +51,6 @@ url: /el/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαγράψετε σχόλια Word και να διαχειριστείτε τις σημειώσεις σε Java
 
 Σε σύγχρονες εφαρμογές που εστιάζουν στα έγγραφα, η **διαγραφή σχολίων Word** είναι μια συχνή απαίτηση για προγραμματιστές Java. Είτε δημιουργείτε ένα συνεργατικό εργαλείο αξιολόγησης, μια αυτοματοποιημένη μηχανή ανατροφοδότησης, είτε απλώς χρειάζεστε να καθαρίσετε ένα αρχείο Word προγραμματιστικά, η εξοικείωση με τη διαχείριση σχολίων και σημειώσεων εξοικονομεί χρόνο και μειώνει τα σφάλματα. Αυτό το tutorial σας καθοδηγεί μέσα από τις βασικές τεχνικές — προσθήκη σημείωσης, εισαγωγή σχολίου, αφαίρεση σημείωσης, διαγραφή σχολίων Word και σήμανση σχολίου ως ολοκληρωμένο — χρησιμοποιώντας τη δυνατή βιβλιοθήκη Aspose.Words for Java.
@@ -216,10 +212,3 @@ doc.save("resolved.docx");
 - [Πώς να Προσθέσετε Σχόλιο Java με Aspose.Words](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [Πώς να Φορτώσετε Έγγραφα Word με Aspose.Words Java: Ολοκληρωμένος Οδηγός](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Αποθήκευση Word ως PDF με Aspose Words Βήμα προς Βήμα Οδηγός Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

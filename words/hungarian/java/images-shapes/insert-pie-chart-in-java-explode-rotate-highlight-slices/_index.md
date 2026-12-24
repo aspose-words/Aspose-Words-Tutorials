@@ -37,10 +37,6 @@ title: Kördiagram beszúrása Java-ban – szeletek szétrobbanása, forgatása
 url: /hu/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kördiagram beszúrása Java-ban – szelet kiemelése, forgatása és kiemelése
 
 Valaha is szükséged volt **kördiagram beszúrására** egy Java jelentésbe, de nem tudtad, hogyan lehet egyetlen szeletet kiemelni? Nem vagy egyedül. Legyen szó irányítópult építéséről, számla generálásáról vagy egyszerűen csak felmérési eredmények megjelenítéséről, egy jól megformázott kördiagram a nyers számokat azonnal érthető betekintéssé alakíthatja.
@@ -223,8 +219,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan készíts oszlopdiagramot az Aspose.Words for Java segítségével](/words/english/java/document-conversion-and-export/using-charts/)
 - [Szórt diagram beszúrása](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Területdiagram beszúrása](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

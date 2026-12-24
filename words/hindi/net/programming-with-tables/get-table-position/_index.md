@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # तालिका स्थिति प्राप्त करें
 
 ## परिचय
@@ -110,14 +104,3 @@ Aspose.Words for .NET एक शक्तिशाली दस्तावे�
 ### क्या इसका कोई परीक्षण संस्करण उपलब्ध है?
 
 हाँ, आप प्राप्त कर सकते हैं [मुफ्त परीक्षण](https://releases.aspose.com/) या एक [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) .NET के लिए Aspose.Words आज़माने के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

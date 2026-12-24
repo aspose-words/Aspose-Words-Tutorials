@@ -31,10 +31,6 @@ title: Jak wstawić kontrolkę zawartości i ustawić tekst zastępczy w Javie
 url: /pl/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić content control, ustawić placeholder text word w Javie
 
 If you need to **how to insert content control** in a Word file, this tutorial shows you a complete, ready‑to‑run solution. You’ll learn how to add an editable StructuredDocumentTag, give it a meaningful title, and **set placeholder text word** that appears when the tag is empty.
@@ -183,8 +179,6 @@ The placeholder “Enter text here” appears in light gray. Clicking inside the
 
 ## Recap of the complete solution
 
-
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -192,8 +186,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Create blank Word document and insert a plain‑text control](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [How to Save DOCX File with Java – Insert Content Control Guide](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

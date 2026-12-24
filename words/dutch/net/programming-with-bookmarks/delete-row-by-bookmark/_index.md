@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rij verwijderen via bladwijzer in Word-document
 
 ## Invoering
@@ -98,14 +92,3 @@ Ja, Aspose.Words voor .NET biedt verschillende methoden om door documentelemente
 
 ### Werkt deze methode voor alle soorten Word-documenten?
 Deze methode werkt voor documenten die compatibel zijn met Aspose.Words voor .NET. Controleer of uw documentindeling wordt ondersteund.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

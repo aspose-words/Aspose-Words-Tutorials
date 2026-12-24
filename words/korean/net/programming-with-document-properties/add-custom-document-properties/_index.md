@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 문서 속성 추가
 
 ## 소개
@@ -141,15 +135,3 @@ Aspose.Words for .NET을 완벽하게 익히는 비결은 바로 연습입니다
 
 ### 사용자 정의 속성을 문서 필터링에 사용할 수 있나요?
 물론입니다! 사용자 지정 속성은 특정 메타데이터를 기준으로 문서를 분류하고 필터링하는 데 매우 유용합니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

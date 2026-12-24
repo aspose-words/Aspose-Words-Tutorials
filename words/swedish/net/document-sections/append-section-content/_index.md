@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till och lägga till innehåll före i Word-dokument
 
 Aspose.Words för .NET är ett kraftfullt bibliotek för att skapa, manipulera och omvandla Word-dokument i .NET-applikationer. Det här exemplet visar hur man lägger till och lägger till innehåll från ett avsnitt till ett annat i ett Word-dokument. Genom att använda enkla och intuitiva API:er kan du manipulera avsnitt, sammanfoga innehåll och utföra avancerade dokumentredigeringsuppgifter sömlöst. Oavsett om du bygger automatiserade arbetsflöden eller anpassade dokumentredigerare förenklar Aspose.Words din utvecklingsprocess.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 
 För att använda Aspose.Words för .NET, följ dessa steg:  
@@ -51,16 +39,6 @@ För att använda Aspose.Words för .NET, följ dessa steg:
      ```  
    - För utvärdering eller testning kan du begära en [gratis tillfällig licens](https://purchase.aspose.com/temporary-license/).  
 
-
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Wie man docx als Klartext speichert und Gleichungen nach LaTeX exportiert
 url: /de/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man docx als Klartext speichert und Gleichungen nach LaTeX exportiert
 
 Wenn Sie **docx speichern** als Klartext benötigen, während jede Gleichung im LaTeX‑Format erhalten bleibt, zeigt Ihnen dieser Leitfaden genau das. Am Ende des Tutorials können Sie ein Word‑Dokument in eine `.txt`‑Datei konvertieren, alle Office‑Math‑Gleichungen als LaTeX exportieren und das ursprüngliche Textlayout beibehalten.
@@ -232,8 +228,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Docx als txt konvertieren und speichern mit Aspose.Words für Java API – Word‑Gleichungen nach LaTeX exportieren](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [docx als txt speichern – Word‑Gleichungen nach LaTeX exportieren mit C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [Wie man docx als txt mit LaTeX‑Gleichungen speichert mit Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

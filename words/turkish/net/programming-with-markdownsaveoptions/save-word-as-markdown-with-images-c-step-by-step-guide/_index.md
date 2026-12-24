@@ -23,10 +23,6 @@ title: Word'ü görsellerle markdown olarak kaydet – C# adım adım rehberi
 url: /tr/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü markdown olarak kaydet – Tam C# Örneği
 
 Word'ü markdown olarak kaydetmeniz gerektiğinde ama gömülü resimleri nasıl koruyacağınızdan emin olmadığınız oldu mu? Tek başınıza değilsiniz. Birçok projede hızlı ve dağınık dönüşüm resimleri kaybeder, size boş bir markdown dosyası bırakır.  
@@ -226,8 +222,3 @@ Her resmi eksiksiz tutarak **save word as markdown**, **convert docx to markdown
 Sonraki adımda, diğer formatlar (HTML, PDF) için **markdown export with images** keşfedebilir veya dönüştürücüyü talep üzerine markdown sunan bir ASP.NET Core API'sine entegre edebilirsiniz. Aynı callback deseni, font, stil sayfası veya özel XML bölümlerini çıkarmak için de işe yarar—sadece `args.ResourceType` kontrol edin ve uygun şekilde işleyin.
 
 İyi kodlamalar, markdown'unuz her zaman resim‑zengin olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách phát hiện phông chữ trong tài liệu Word Java – Hướng 
 url: /vi/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Phát Hiện Phông Chữ trong Tài Liệu Word Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách phát hiện phông chữ** trong một tệp Word khi đang viết mã Java chưa? Bạn không phải là người duy nhất—các phông chữ thiếu có thể biến một báo cáo được định dạng hoàn hảo thành một mớ hỗn độn, và hầu hết các nhà phát triển chỉ phát hiện vấn đề sau khi tài liệu đã được phát hành.  
@@ -210,8 +206,3 @@ Bạn đã biết **cách phát hiện phông chữ** trong tài liệu Word Jav
 Tiếp theo, hãy thử mở rộng phương thức trợ giúp để tự động nhúng phông chữ dự phòng hoặc tạo báo cáo cho nhóm QA của bạn. Bạn cũng có thể khám phá **bảng thay thế phông chữ** của Aspose.Words để có kiểm soát chi tiết hơn.  
 
 Chúc lập trình vui vẻ, và hy vọng mọi tài liệu của bạn luôn hiển thị chính xác như mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

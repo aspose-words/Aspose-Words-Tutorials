@@ -24,10 +24,6 @@ title: 'Sustitución de fuentes Aspose: Detectar fuentes faltantes en documentos
 url: /es/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Detectar fuentes faltantes en documentos Word
 
 ¿Alguna vez te has preguntado por qué un documento Word se ve mal en otra máquina? A menudo el culpable es una fuente faltante, y **Aspose font substitution** es la herramienta que te permite detectar esas ausencias antes de que se conviertan en un desastre visual. En este tutorial recorreremos cómo **detect missing fonts** en el momento en que **load a Word document**, y luego **retrieve missing font** details para que puedas corregirlas o reemplazarlas.
@@ -276,8 +272,3 @@ Recuerda, la integridad visual de tus documentos depende de las fuentes que util
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

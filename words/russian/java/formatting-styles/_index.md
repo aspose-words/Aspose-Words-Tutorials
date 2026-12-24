@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по форматированию и стилям для Aspose.Words Java
 
 Изучите комплексные пошаговые руководства по форматированию и стилям операций с использованием Aspose.Words для Java. Эти руководства включают полные примеры кода и подробные объяснения.
@@ -30,7 +24,6 @@
 ## Доступные обучающие материалы
 
 ### [How to change footnote formatting in a Word document using Java](./how-to-change-footnote-formatting-in-a-word-document-using-j/)
-
 
 ### [Настройка цветов и шрифтов темы в Aspose.Words Java: подробное руководство](./customize-theme-colors-fonts-aspose-words-java/)
 Узнайте, как настроить цвета темы и шрифты с помощью Aspose.Words для Java с помощью этого всеобъемлющего руководства. Улучшайте эстетику документа программно.
@@ -63,13 +56,3 @@
 - [Форум Aspose.Words](https://forum.aspose.com/c/words)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

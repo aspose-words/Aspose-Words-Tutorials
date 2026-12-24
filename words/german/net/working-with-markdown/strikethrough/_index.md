@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchgestrichen
 
 ## Einführung
@@ -85,14 +79,3 @@ Sie erhalten Unterstützung von der Aspose-Community und Experten auf dem [Suppo
 
 ### Kann ich mit Aspose.Words für .NET andere Textformatierungsoptionen anwenden?
 Absolut! Aspose.Words für .NET unterstützt eine Vielzahl von Textformatierungsoptionen, darunter Fettdruck, Kursivschrift, Unterstrichenheit und mehr.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

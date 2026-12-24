@@ -22,10 +22,6 @@ title: Lưu file docx thành pdf bằng Java – Hướng dẫn chi tiết từn
 url: /vi/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành pdf bằng Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **save docx as pdf** nhưng không chắc nên dùng API nào? Bạn không đơn độc—hầu hết các nhà phát triển gặp khó khăn này khi lần đầu tiên cố gắng tự động hoá quy trình Word‑to‑PDF.  
@@ -189,8 +185,3 @@ Chúc lập trình vui vẻ, và đừng ngần ngại để lại bình luận 
 ![preview kết quả lưu docx thành pdf](https://example.com/images/save-docx-as-pdf.png "save docx as pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

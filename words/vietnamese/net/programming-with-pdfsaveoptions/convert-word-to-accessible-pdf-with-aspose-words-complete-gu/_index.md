@@ -53,10 +53,6 @@ title: Chuyển đổi Word sang PDF có thể truy cập với Aspose.Words –
 url: /vi/net/programming-with-pdfsaveoptions/convert-word-to-accessible-pdf-with-aspose-words-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang PDF có khả năng truy cập – Hướng dẫn đầy đủ Aspose.Words
 
 Cần **chuyển đổi Word sang PDF có khả năng truy cập**? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi biến một tệp `.docx` thành PDF đáp ứng tiêu chuẩn PDF/UA‑2 nghiêm ngặt, đặc biệt khi kết quả phải vượt qua các cuộc kiểm tra tự động. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp sạch sẽ, từ đầu đến cuối, thực hiện đúng yêu cầu—sử dụng Aspose.Words cho .NET, một thư viện đã được kiểm chứng và chịu tải công việc nặng cho bạn.
@@ -239,15 +235,8 @@ Những mẹo này giúp **pipeline khả năng truy cập tài liệu** của b
 
 Đôi khi bạn cần đánh dấu một đoạn văn cụ thể là *note* cho công nghệ hỗ trợ. Dưới đây là cách nhanh chóng chèn thẻ tùy chỉnh trước khi lưu:
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với hướng dẫn chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert Word Document To PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

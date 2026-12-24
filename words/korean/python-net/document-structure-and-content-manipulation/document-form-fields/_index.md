@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 양식 필드 및 데이터 캡처 마스터하기
 
 오늘날의 디지털 시대에는 효율적인 데이터 수집과 문서 정리가 무엇보다 중요합니다. 설문조사, 피드백 양식 또는 기타 데이터 수집 프로세스를 처리하든, 데이터를 효과적으로 관리하면 시간을 절약하고 생산성을 향상시킬 수 있습니다. 널리 사용되는 워드 프로세싱 소프트웨어인 Microsoft Word는 문서 내에서 양식 필드를 생성하고 관리하는 강력한 기능을 제공합니다. 이 포괄적인 가이드에서는 Aspose.Words for Python API를 사용하여 양식 필드와 데이터 수집을 완벽하게 수행하는 방법을 살펴봅니다. 양식 필드 생성부터 수집된 데이터 추출 및 조작까지, 문서 기반 데이터 수집 프로세스를 간소화하는 기술을 갖추게 될 것입니다.
@@ -259,14 +253,3 @@ pip install aspose-words
 ### 캡처한 데이터를 외부 데이터베이스로 내보낼 수 있나요?
 
 네, 양식 필드에서 프로그래밍 방식으로 데이터를 추출하여 외부 데이터베이스나 다른 시스템과 통합할 수 있습니다. 이를 통해 원활한 데이터 전송 및 처리가 가능합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

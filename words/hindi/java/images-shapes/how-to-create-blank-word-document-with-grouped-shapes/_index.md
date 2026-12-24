@@ -34,10 +34,6 @@ title: ग्रुप किए गए आकारों के साथ ख�
 url: /hi/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # समूहित आकारों के साथ खाली Word दस्तावेज़ कैसे बनाएं
 
 यदि आपको कस्टम ग्राफिक्स वाला **खाली Word दस्तावेज़** बनाना है, तो यह गाइड आपको ठीक-ठीक दिखाएगा। आप **आयत आकार डालना**, **एकाधिक आकारों को समूहित करना**, और **समूह में आकार जोड़ना** सीखेंगे Aspose.Words for .NET का उपयोग करके।
@@ -213,8 +209,3 @@ namespace GroupShapeDemo
 
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ों में आकार डालें](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह आकार बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

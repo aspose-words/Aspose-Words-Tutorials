@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kỹ thuật tách và trích xuất tài liệu
-
 
 Trong thế giới thao tác và trích xuất tài liệu, Aspose.Words for Java nổi bật như một công cụ mạnh mẽ. Hướng dẫn toàn diện này sẽ hướng dẫn bạn các bước thiết yếu để tách và trích xuất tài liệu bằng Aspose.Words for Java. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay chỉ mới bắt đầu sử dụng thư viện này, hướng dẫn từng bước này với các ví dụ về mã nguồn sẽ giúp bạn thành thạo nghệ thuật thao tác tài liệu.
 
@@ -138,14 +131,3 @@ Có, Aspose.Words for Java có thể sử dụng cho cả mục đích cá nhân
 ### Tôi có thể truy cập thêm các hướng dẫn và tài nguyên về Aspose.Words cho Java ở đâu?
 
 Để biết thêm hướng dẫn và tài nguyên, hãy truy cập tài liệu Aspose: [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

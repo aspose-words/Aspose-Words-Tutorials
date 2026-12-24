@@ -69,10 +69,6 @@ title: A docx mentése markdownként és a képletek exportálása LaTeX‑be
 url: /hu/python/document-conversion/save-docx-as-markdown-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse a docx-et markdown formátumba, és exportálja a képleteket LaTeX-be
 
 Ha **docx-et markdown formátumba** kell mentened, miközben megőrzöd a komplex Office Math képleteket, ez az útmutató pontosan megmutatja, hogyan. A megfelelő export mód beállításával **word képleteket LaTeX-be konvertálhatsz**, és egy tiszta Markdown fájlt hozhatsz létre, amely bármely statikus weboldalkészítő vagy dokumentációs csővezetékben működik.
@@ -242,9 +238,3 @@ Boldog kódolást, és élvezd a Word és a Markdown közötti zökkenőmentes h
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket felfedezni a saját projektjeidben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

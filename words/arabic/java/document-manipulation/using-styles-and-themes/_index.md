@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام الأنماط والموضوعات في Aspose.Words لـ Java
-
 
 ## مقدمة حول استخدام الأنماط والموضوعات في Aspose.Words لـ Java
 
@@ -121,7 +114,6 @@ public void insertStyleSeparator() throws Exception
 
 غطّى هذا الدليل أساسيات التعامل مع الأنماط والسمات في Aspose.Words لجافا. تعلّمت كيفية استرداد الأنماط ونسخها، وإدارة السمات، وإدراج فواصل الأنماط لإنشاء مستندات جذابة بصريًا ومنسقة بشكل جيد. جرّب هذه التقنيات لتخصيص مستنداتك وفقًا لاحتياجاتك.
 
-
 ## الأسئلة الشائعة
 
 ### كيف يمكنني استرجاع خصائص السمة في Aspose.Words لـ Java؟
@@ -135,14 +127,3 @@ public void insertStyleSeparator() throws Exception
 ### كيف يمكنني استخدام فواصل الأنماط لتبديل الأنماط داخل نفس الفقرة؟
 
 يمكنك إدراج فواصل الأنماط باستخدام `insertStyleSeparator` طريقة `DocumentBuilder` فصل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

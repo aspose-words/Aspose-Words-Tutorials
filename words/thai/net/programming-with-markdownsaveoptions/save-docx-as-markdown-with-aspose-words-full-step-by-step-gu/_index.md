@@ -66,10 +66,6 @@ title: บันทึก DOCX เป็น Markdown ด้วย Aspose.Words �
 url: /th/net/programming-with-markdownsaveoptions/save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save DOCX as Markdown – Complete Aspose.Words Tutorial
 
 เคยสงสัยไหมว่า **save DOCX as markdown** อย่างไรโดยไม่สูญเสียสมการ? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องจัดทำเอกสารที่ผสมผสานข้อความแบบ rich text กับสมการ และเทคนิคคัดลอก‑วางทั่วไปก็ไม่เพียงพอ  
@@ -256,8 +252,3 @@ Got questions about a particular equation type or a different output format? Dro
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [บันทึกรูปภาพจาก Word – แปลง Word เป็น Markdown ด้วย Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

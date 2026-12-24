@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用表單字段
-
 
 在當今數位時代，文件自動化和操作是軟體開發的關鍵方面。 Aspose.Words for Java 為以程式設計方式處理 Word 文件提供了強大的解決方案。在本教程中，我們將引導您完成在 Aspose.Words for Java 中使用表單欄位的過程。表單欄位對於建立使用者可以輸入資料或進行選擇的互動式文件至關重要。
 
@@ -106,15 +99,3 @@ Aspose.Words for Java 簡化了 Word 文件中表單欄位的工作，讓您更�
    如需支援和協助，請訪問 [Aspose.Words論壇](https://forum。aspose.com/).
 
 開始使用 Aspose.Words for Java 並釋放建立動態和互動式 Word 文件的潛力。編碼愉快！
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

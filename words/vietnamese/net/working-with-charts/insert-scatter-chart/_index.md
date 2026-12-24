@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ phân tán từ bằng Aspose.Words
 
 Aspose.Words cho .NET đơn giản hóa việc tạo và thao tác các tài liệu Word theo chương trình. Ví dụ này minh họa cách chèn biểu đồ phân tán vào tài liệu Word. Bằng cách khởi tạo tài liệu, sử dụng `DocumentBuilder` để tạo nội dung và chèn dữ liệu biểu đồ theo chương trình, bạn có thể thêm hiệu quả các biểu đồ phân tán chuyên nghiệp vào tài liệu của mình. Với API trực quan, Aspose.Words hợp lý hóa việc tự động hóa tài liệu cho các nhà phát triển .NET, tiết kiệm thời gian và công sức.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 Để chạy ví dụ này, hãy làm theo các bước sau:  
 
@@ -49,12 +37,3 @@ Aspose.Words cho .NET đơn giản hóa việc tạo và thao tác các tài li�
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

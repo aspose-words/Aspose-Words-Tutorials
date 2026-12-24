@@ -24,10 +24,6 @@ title: Java ile Word'de Dikdörtgen Şekli Oluşturma – Tam Rehber
 url: /tr/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de Dikdörtgen Şekli Oluşturma – Java – Tam Kılavuz
 
 Bir Word belgesinde **dikdörtgen şekli oluşturma** ihtiyacı duydunuz ama nereden başlayacağınızı bilmiyor musunuz? Tek başınıza değilsiniz—birçok geliştirici, Word'de grafik çizmeye programatik olarak ilk kez başladığında bu engelle karşılaşır. İyi haber? Aspose.Words for Java ile bir sayfaya dikdörtgen ekleyebilir, güzel bir gölge verebilir ve dosyayı saniyeler içinde kaydedebilirsiniz. Bu öğreticide **gölge ekleme**, **gölge rengini ayarlama** ve **kelime belgesi oluşturma** adımlarını adım adım göstereceğiz.  
@@ -213,8 +209,3 @@ Artık **gölge ekleme** konusunu bildiğinize göre, aşağıdaki ilgili konula
 * **Metin çalıştırmaları için gölge rengi ayarlama** – başlıklara hafif bir yükseliş verir.
 * **Tablolar ve görsellerle kelime belgesi oluşturma** – şekilleri diğer içeriklerle birleştirin.
 * **Word'ün yerleşik**… (devamı resmi dokümantasyonda)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

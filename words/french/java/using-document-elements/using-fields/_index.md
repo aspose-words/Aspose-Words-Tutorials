@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des champs dans Aspose.Words pour Java
-
 
 Dans ce tutoriel étape par étape, nous vous expliquerons comment utiliser les champs d'Aspose.Words pour Java afin de manipuler facilement vos documents. Aspose.Words pour Java est une API puissante qui vous permet de travailler avec des documents Word par programmation, vous offrant ainsi un contrôle total sur leur contenu et leur mise en forme.
 
@@ -386,16 +379,3 @@ Oui, Aspose.Words pour Java fournit un excellent support pour la gestion du cont
 Aspose.Words for Java est un produit commercial, mais vous pouvez explorer ses fonctionnalités avec un essai gratuit disponible [ici](https://releases.aspose.com/).
 
 Commencez dès aujourd'hui avec Aspose.Words pour Java et prenez le contrôle de vos documents Word comme jamais auparavant !
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

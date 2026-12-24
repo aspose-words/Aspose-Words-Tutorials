@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga horisontell linjeform i Word-dokument med Aspose.Words
 I den här handledningen kommer du att lära dig hur du programatiskt infogar en horisontell linjeform i ett Word-dokument med Aspose.Words for .NET. Med hjälp av klasserna Document och DocumentBuilder skapar vi ett nytt dokument, lägger till ett textstycke och placerar sedan en horisontell linjeform på önskad plats. Den horisontella linjen fungerar som en visuell avgränsare som kan vara användbar för avsnittsbrytningar eller visuell betoning.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Absolut; linjen sparas som en form i .docx-filen, så Word visar den exakt so
 
 **Q: Vad händer om `dataDir`-mappen inte finns innan `doc.Save(...)` anropas?**  
 A: `doc.Save` kommer att kasta ett `DirectoryNotFoundException`; se till att mål katalogen finns eller skapa den programatiskt innan du sparar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: วิธีบันทึกไฟล์ docx เป็น pdf ด้�
 url: /th/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก docx เป็น pdf ด้วย Aspose.Words พร้อมการส่งออกรูปร่าง
 
 หากคุณต้องการ **บันทึก docx เป็น pdf** และรักษารูปร่างลอยทั้งหมดให้อยู่ในตำแหน่งที่ถูกต้อง คู่มือนี้จะแสดงกระบวนการทั้งหมดให้คุณเห็น เมื่อจบบทเรียนแล้วคุณจะสามารถแปลงไฟล์ Word เป็น PDF, ส่งออกรูปร่างได้อย่างถูกต้อง, และเข้าใจว่าการตั้งค่าแต่ละอย่างมีความสำคัญอย่างไร
@@ -200,8 +196,3 @@ if __name__ == "__main__":
 - [How to save docx as pdf with Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Save docx as pdf & detect missing fonts using Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

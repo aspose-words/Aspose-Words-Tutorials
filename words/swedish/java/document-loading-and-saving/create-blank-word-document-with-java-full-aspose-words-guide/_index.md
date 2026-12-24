@@ -55,10 +55,6 @@ title: Skapa ett tomt Word-dokument med Java – Fullständig Aspose.Words-guide
 url: /sv/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tomt Word‑dokument med Java – Fullständig Aspose.Words‑guide
 
 Har du någonsin undrat **hur man skapar ett tomt Word‑dokument** programatiskt samtidigt som du kontrollerar synligheten för former? Du är inte ensam. Oavsett om du behöver en ren canvas för en rapportmall eller bygger en kopplingsmotor för utskick, så är starten med ett tomt dokument det första steget i alla Word‑automatiseringsprojekt.
@@ -255,8 +251,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

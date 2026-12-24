@@ -22,10 +22,6 @@ title: حفظ ملف docx كملف txt – دليل C# الكامل
 url: /ar/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف docx كملف txt – دورة C# كاملة
 
 هل احتجت يوماً إلى **حفظ docx كـ txt** لكن لم تكن متأكدًا من كيفية الحفاظ على المعادلات؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يزيل الإخراج النصي البسيط الرياضيات، تاركًا رموزًا غير مفهومة.  
@@ -239,8 +235,3 @@ class DocxToTxtConverter
 - دمج مع عارض LaTeX (مثل `MathJax`) لعرض المعادلات في واجهة ويب.
 
 هل لديك أسئلة حول **export latex equations** أو تحتاج مساعدة في تعديل العملية لتناسب سير عملك؟ اترك تعليقًا أدناه، وتمنياتنا بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

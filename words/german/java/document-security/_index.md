@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentensicherheit
-
 
 Die Gewährleistung der Dokumentensicherheit ist in der Textverarbeitung und Dokumentenverarbeitung von größter Bedeutung. Aspose.Words für Java bietet umfassende Tutorials zur Dokumentensicherheit, die verschiedene Aspekte des Dokumentenschutzes abdecken. Entwickler lernen, wie sie robuste Sicherheitsmaßnahmen implementieren, um vertrauliche Informationen zu schützen und unbefugten Zugriff zu verhindern.
 
@@ -59,13 +52,3 @@ Erfahren Sie, wie Sie mit Aspose.Words für Java digitale Signaturen in Word-Dok
 Erfahren Sie, wie Sie mit Aspose.Words für Java digitale PFX‑Signaturdateien erstellen und einsetzen. Schritt‑für‑Schritt‑Anleitung mit Codebeispielen.
 ### [Digitale Signatur zu einem Word-Dokument hinzufügen](./how-to-add-a-digital-signature-to-a-word-document/)
 Erfahren Sie, wie Sie mit Aspose.Words für Java digitale Signaturen in Word-Dokumente einfügen, um die Integrität zu gewährleisten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

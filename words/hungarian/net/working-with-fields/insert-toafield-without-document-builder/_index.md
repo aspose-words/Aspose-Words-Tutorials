@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TOA mező beszúrása dokumentumszerkesztő nélkül
 
 ## Bevezetés
@@ -132,14 +126,3 @@ Igen, hozzáadhat TA mezőket adott helyeken a kívánt bekezdésekbe vagy szaka
 
 ### Hogyan kezelhetek több TOA mezőt egyetlen dokumentumban?
 Több TOA mezőt is kezelhet különböző hozzárendelésekkel. `EntryCategory` értékeket, és biztosítsa, hogy minden TOA mező a kategóriája alapján szűrje a bejegyzéseket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

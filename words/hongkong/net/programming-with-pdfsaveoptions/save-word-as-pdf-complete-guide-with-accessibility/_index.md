@@ -43,10 +43,6 @@ title: 將 Word 另存為 PDF – 完整指南（含無障礙功能）
 url: /zh-hant/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 儲存為 PDF – 完整指南與無障礙支援  
 
 是否曾需要 **save Word as PDF**，同時確保產生的檔案能被螢幕閱讀器使用？你並不孤單。在許多企業及公共部門的專案中，我們必須 **convert docx to PDF**，並保證輸出符合 PDF/UA（Universal Accessibility）規範。  
@@ -177,8 +173,3 @@ Console.WriteLine($"Success! PDF saved to {outputPath}");
 ## 相關教學
 
 - [使用 Aspose.Words 將 Word 儲存為 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

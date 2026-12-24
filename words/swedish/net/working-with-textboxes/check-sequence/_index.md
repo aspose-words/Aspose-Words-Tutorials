@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontroll av textboxsekvens i Word
 
 ## Introduktion
@@ -160,14 +154,3 @@ Ja, du kan formatera texten i varje textruta separat, vilket ger dig flexibilite
 
 ### Var kan jag hitta fler resurser om hur man arbetar med textrutor i Aspose.Words?
 För mer information, kolla in [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/) och [supportforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

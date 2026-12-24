@@ -7,15 +7,7 @@ weight: 20
 url: /java/document-manipulation/using-styles-and-themes/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Styles and Themes in Aspose.Words for Java
-
 
 ## Introduction to Using Styles and Themes in Aspose.Words for Java
 
@@ -122,7 +114,6 @@ In this code, we create a custom paragraph style and insert a style separator to
 
 This guide has covered the basics of working with styles and themes in Aspose.Words for Java. You've learned how to retrieve and copy styles, manage themes, and insert style separators to create visually appealing and well-formatted documents. Experiment with these techniques to customize your documents according to your requirements.
 
-
 ## FAQ's
 
 ### How can I retrieve theme properties in Aspose.Words for Java?
@@ -136,14 +127,3 @@ You can set theme properties by modifying the theme object's properties.
 ### How can I use style separators to switch styles within the same paragraph?
 
 You can insert style separators using the `insertStyleSeparator` method of the `DocumentBuilder` class.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

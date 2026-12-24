@@ -61,10 +61,6 @@ title: Spara Word som Markdown – komplett guide med Aspose.Words
 url: /sv/java/document-conversion-and-export/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Word som Markdown – komplett guide med Aspose.Words
 
 Om du behöver **spara Word som Markdown**, visar den här guiden en färdig‑att‑köra lösning. Du får se hur du **konverterar docx till markdown**, konfigurerar export av tabeller som HTML och skapar en ren Markdown‑fil med ett enda API‑anrop.
@@ -302,8 +298,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Spara Word‑bilder – konvertera Word till Markdown med Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Konvertera docx till markdown – exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

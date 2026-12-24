@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yatay Birleştirme
 
 ## giriiş
@@ -124,14 +118,3 @@ Ayrıntılı belgeleri inceleyebilirsiniz [Burada](https://reference.aspose.com/
 
 ### Aspose.Words for .NET için desteği nereden alabilirim?
 Herhangi bir sorunuz veya sorununuz varsa Aspose destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

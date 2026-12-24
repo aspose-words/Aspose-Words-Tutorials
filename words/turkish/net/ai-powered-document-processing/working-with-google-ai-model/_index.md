@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Google AI Modeli ile Çalışma
 
 ## giriiş
@@ -134,15 +128,3 @@ Evet! Gösterildiği gibi, özetleme metoduna bir dizi belge geçirebilirsiniz.
 
 ### Daha fazla Aspose.Words kaynağını nerede bulabilirim?
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/words/net/) Daha fazla örnek ve rehberlik için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Uložit dokument Word po úpravě prstencového grafu v Javě
 url: /cs/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu Word po úpravě prstencového grafu v Javě
 
 Pokud potřebujete **uložit dokument Word**, který obsahuje přizpůsobený prstencový graf, tento návod vám přesně ukáže, jak na to. Pouhých několik řádků Javy vám umožní změnit velikost díry v prstenci, otočit prstencový graf a poté výsledek zapsat zpět na disk.
@@ -184,8 +180,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Jak uložit dokument jako PDF pomocí Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Uložit Word s heslem pomocí Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

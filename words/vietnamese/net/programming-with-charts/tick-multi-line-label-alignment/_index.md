@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đánh dấu căn chỉnh nhãn nhiều dòng trong biểu đồ
 
 ## Giới thiệu
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Bước 1: Thiết lập thư mục tài liệu của bạn
 
 Trước tiên, chúng ta cần chỉ định đường dẫn đến thư mục tài liệu của bạn. Đây là nơi tài liệu Word của bạn sẽ được lưu.
-
 
 Hãy xác định đường dẫn đến thư mục tài liệu của bạn. Thay thế `"YOUR DOCUMENT DIRECTORY"` với đường dẫn thực tế mà bạn muốn lưu tài liệu của mình.
 
@@ -133,14 +126,3 @@ Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn cộng đồn
 ### Yêu cầu hệ thống cho Aspose.Words dành cho .NET là gì?
 
 Aspose.Words cho .NET yêu cầu môi trường .NET. Các yêu cầu hệ thống cụ thể có thể được tìm thấy trong [tài liệu](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

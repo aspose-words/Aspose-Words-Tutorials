@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijlen en thema's gebruiken in Aspose.Words voor Java
-
 
 ## Inleiding tot het gebruik van stijlen en thema's in Aspose.Words voor Java
 
@@ -121,7 +114,6 @@ In deze code maken we een aangepaste alineastijl en voegen we een stijlscheiding
 
 Deze handleiding behandelt de basisprincipes van het werken met stijlen en thema's in Aspose.Words voor Java. U hebt geleerd hoe u stijlen kunt ophalen en kopiëren, thema's kunt beheren en stijlscheidingstekens kunt invoegen om visueel aantrekkelijke en goed opgemaakte documenten te maken. Experimenteer met deze technieken om uw documenten aan te passen aan uw wensen.
 
-
 ## Veelgestelde vragen
 
 ### Hoe kan ik thema-eigenschappen ophalen in Aspose.Words voor Java?
@@ -135,14 +127,3 @@ U kunt thema-eigenschappen instellen door de eigenschappen van het thema-object 
 ### Hoe kan ik stijlscheidingstekens gebruiken om van stijl te wisselen binnen dezelfde alinea?
 
 U kunt stijlscheidingstekens invoegen met behulp van de `insertStyleSeparator` methode van de `DocumentBuilder` klas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

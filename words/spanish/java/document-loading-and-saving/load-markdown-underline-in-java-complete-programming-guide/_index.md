@@ -49,10 +49,6 @@ title: Cargar subrayado de Markdown en Java – guía completa de programación
 url: /es/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar subrayado de markdown en Java – guía completa de programación
 
 Si necesitas **cargar subrayado de markdown** al convertir un archivo Markdown a un objeto `Document`, esta guía te muestra exactamente cómo hacerlo. También aprenderás cómo **cargar markdown en documento** sin perder ningún estilo de subrayado, garantizando que el formato original de Markdown se preserve completamente.
@@ -208,8 +204,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Domina las opciones de carga de Markdown con Aspose.Words para Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Domina las opciones de carga de Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

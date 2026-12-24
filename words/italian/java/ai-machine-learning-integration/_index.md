@@ -8,12 +8,6 @@ url: /it/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial di integrazione AI & Machine Learning per Aspose.Words Java
 
 Integrare **AI** nei tuoi flussi di lavoro documentali non è più un concetto futuristico—è un modo pratico per aumentare la produttività e creare soluzioni di *smart document processing*. In questa guida imparerai **come integrare AI** con Aspose.Words per Java, abilitando funzionalità come estrazione dati guidata da AI, generazione di contenuti e persino traduzione di documenti usando modelli di machine‑learning moderni.
@@ -112,11 +106,3 @@ R: Per la maggior parte dei casi d'uso, i modelli pre‑addestrati funzionano be
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

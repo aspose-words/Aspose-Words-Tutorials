@@ -22,10 +22,6 @@ title: 在 C# 中將文件另存為 PDF – 完整指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將文件另存為 PDF – 完整指南
 
 有沒有想過直接從 Word 檔案 **save document as pdf**，而不必使用第三方轉換工具？你並不孤單。許多開發者在需要符合 PDF/UA‑1 的可存取 PDF 時會卡關，尤其是在受規範限制的產業。好消息是，只要幾行 C# 程式碼加上 Aspose.Words 函式庫，就能 **convert word to pdf**、**generate accessible pdf**，以及 **export docx to pdf**，一次完成且可重複使用。
@@ -227,8 +223,3 @@ A: 不是。PDF/UA 著重於可存取性，而 PDF/A 針對長期保存。若需
 準備好下一步了嗎？可以嘗試加入浮水印、密碼保護，甚至合併多個 PDF——Aspose.Words 同樣提供這些延伸功能。如果遇到問題，請回顧「常見問題」表格或使用 PDF/UA 驗證工具，確保你的 PDF 持續合規。
 
 祝開發順利，願你的 PDF 永遠既美觀又可存取 *  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

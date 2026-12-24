@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать закладку в документе Word
 
 ## Введение
@@ -142,14 +136,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.CreateBookmark.pdf", options);
 ### Как обеспечить корректное отображение закладок в PDF-файле?
 
 Обязательно определите `BookmarksOutlineLevels` правильно в `PdfSaveOptions`. Это гарантирует включение закладок в структуру PDF-файла.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -18,10 +18,6 @@ title: 如何在 C# 中添加阴影 – 完整编程指南
 url: /zh/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中添加阴影 – 完整编程指南
 
 在 C# 中添加阴影是当你希望图形从页面中凸显出来时的常见需求。在本教程中，我们将逐步演示如何为形状设置阴影，包括如何设置阴影距离、调整模糊程度以及选择合适的颜色。
@@ -246,8 +242,3 @@ dotnet run
 每一次变化都在巩固相同的核心概念，让你能够在任何场景下自如定制阴影。
 
 还有其他问题吗？欢迎留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تلقي إشعار تحذير
 
 ## مقدمة
@@ -119,14 +113,3 @@ doc.Save(dataDir + "WorkingWithFonts.ReceiveWarningNotification.pdf");
 ### س5: هل من الممكن الحصول على ترخيص مؤقت لـ Aspose.Words؟
 
 نعم يمكنك الحصول على ترخيص مؤقت من [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

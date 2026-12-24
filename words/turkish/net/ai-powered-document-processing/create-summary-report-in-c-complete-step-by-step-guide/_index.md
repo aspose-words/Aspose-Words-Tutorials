@@ -43,10 +43,6 @@ title: C#'ta Özet Rapor Oluşturma – Tam Adım Adım Kılavuz
 url: /tr/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Özet Rapor Oluşturma – Tam Adım‑Adım Kılavuz
 
 Hiç **Word** belgelerini elle paragraf kopyalayıp yapıştırmadan otomatik olarak nasıl özetleyeceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Uzun bir rapor için hızlı bir özet hazırlamanız gerekse ya da bir gösterge panosunu özlü bilgilerle beslemek isteseniz, **özet rapor oluşturma** yeteneği programlı olarak saatlerce manuel işi tasarruf ettirebilir.
@@ -323,8 +319,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [Word'den markdown oluşturma – Tam C# Kılavuzu](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Aspose.Words Kullanarak Tablo İçeren Word Belgesi Oluşturma](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

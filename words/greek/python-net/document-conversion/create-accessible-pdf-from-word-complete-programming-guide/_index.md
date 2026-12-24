@@ -31,10 +31,6 @@ title: Δημιουργία Προσβάσιμου PDF από το Word – Πλ
 url: /el/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF από Word – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε προσβάσιμα PDF** αρχεία απευθείας από ένα έγγραφο Word χωρίς να ψάχνετε μέσα σε ατέλειωτες ρυθμίσεις; Δεν είστε μόνοι—η προσβασιμότητα είναι απαραίτητη, ειδικά για νομικό, εκπαιδευτικό ή εταιρικό περιεχόμενο που πρέπει να πληροί τα πρότυπα PDF/UA‑1. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα τη μετατροπή ενός `.docx` σε πλήρως συμβατό PDF.
@@ -169,8 +165,3 @@ if __name__ == "__main__":
 
 - [Δημιουργία Προσβάσιμου PDF από Word – Πλήρης Οδηγός](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Μετατροπή Αρχείου Word σε PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

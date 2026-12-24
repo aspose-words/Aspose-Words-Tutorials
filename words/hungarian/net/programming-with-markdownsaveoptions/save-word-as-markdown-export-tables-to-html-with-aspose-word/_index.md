@@ -77,10 +77,6 @@ title: Word mentése Markdown formátumba – Táblázatok exportálása HTML-be
 url: /hu/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése markdownként – Táblázatok exportálása HTML-be az Aspose.Words segítségével
 
 Valaha is elgondolkodtál, hogyan **mentheted a Word dokumentumot markdownként**, miközben a táblázatok pontosan úgy néznek ki, ahogy az eredeti `.docx`‑ben? Nem vagy egyedül. Sok jelentéskészítő folyamatban a markdown formátum ideális a verziókezeléshez, de a beépített markdown konvertálók vagy eltávolítják a táblázatokat, vagy egyszerű szöveggé alakítják őket.  
@@ -276,8 +272,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Hogyan exportáljunk markdownot Word‑ből – Teljes C# útmutató](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Word képek mentése – Word konvertálása markdownba az Aspose‑szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

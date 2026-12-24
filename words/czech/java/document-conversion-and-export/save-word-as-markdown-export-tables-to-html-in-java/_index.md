@@ -34,10 +34,6 @@ title: Uložte Word jako Markdown – Exportujte tabulky do HTML v Javě
 url: /cs/java/document-conversion-and-export/save-word-as-markdown-export-tables-to-html-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako Markdown – Exportujte tabulky do HTML v Javě
 
 Už jste se někdy zamýšleli, jak **uložit Word jako Markdown** a přitom zachovat ty otravné tabulky? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují **převést Word do Markdown** a přemýšlejí **jak exportovat tabulky** bez ztráty formátování. V tomto tutoriálu projdeme kompletní, připravený příklad, který přesně ukazuje – export tabulek Wordu jako HTML fragmentů uvnitř souboru Markdown.
@@ -230,14 +226,8 @@ Spusťte jej, otevřete `TableExport.md` a uvidíte, že vaše tabulky jsou v Ma
 
 ![Uložte Word jako Markdown s HTML tabulkami](placeholder-image.png "Uložte Word jako Markdown
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

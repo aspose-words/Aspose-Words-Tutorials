@@ -23,10 +23,6 @@ title: docx를 markdown으로 저장 – Aspose.Words와 함께하는 완전한 
 url: /ko/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 저장 – Aspose.Words와 함께하는 완전한 C# 가이드
 
 Word 보고서를 가벼운 Markdown 파일로 변환하면서 이미지도 유지하고 원본 레이아웃까지 보존해야 할 때가 있나요? 많은 프로젝트에서 이런 상황을 겪습니다. 좋은 소식은 Aspose.Words를 사용하면 **word를 markdown으로 변환**하고, 문서에 포함된 모든 그림을 추출한 뒤 **docx를 markdown으로 내보내기**를 한 번에 깔끔하게 수행할 수 있다는 것입니다.
@@ -246,8 +242,3 @@ class Program
 이제 Aspose.Words를 사용해 **docx를 markdown으로 저장**하는 검증된 패턴을 갖게 되었습니다. 콜백을 통해 **word에서 이미지 추출**하고 깔끔한 `assets` 디렉터리에 저장하는 방법까지 포함되어 있습니다. 문서 생성기, 정적 사이트 파이프라인, 혹은 가벼운 Markdown 형태로 보고서를 보관해야 할 때 이 접근 방식은 손쉽게 확장할 수 있습니다.
 
 전체 폴더에 대해 **word를 markdown으로 변환**하거나, 콜백을 커스터마이징해 파일명을 자유롭게 바꾸거나, 심지어
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ช่วงเอกสารใน Aspose.Words สำหรับ Java
-
 
 ## บทนำเกี่ยวกับการใช้ช่วงเอกสารใน Aspose.Words สำหรับ Java
 
@@ -82,14 +75,3 @@ Aspose.Words สำหรับ Java นำเสนอวิธีการแ�
 ### ฉันสามารถค้นหาไลบรารี Aspose.Words สำหรับ Java ได้ที่ไหน
 
 คุณสามารถดาวน์โหลดไลบรารี Aspose.Words สำหรับ Java ได้จากเว็บไซต์ Aspose [ที่นี่](https://releases-aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

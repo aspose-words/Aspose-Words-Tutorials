@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圖表中的軸邊界
 
 ## 介紹
@@ -130,14 +124,3 @@ Aspose.Words for .NET 是一個函式庫，可讓您使用 .NET 框架以程式�
 
 ### 如何獲得 Aspose.Words 的支援？
 您可以訪問 [支援論壇](https://forum.aspose.com/c/words/8) 尋求幫助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

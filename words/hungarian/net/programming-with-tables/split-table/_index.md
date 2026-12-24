@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat felosztása
 
 ## Bevezetés
@@ -128,14 +122,3 @@ Igen, az Aspose.Words for .NET támogatja a beágyazott táblákon végzett műv
 
 ### Automatizálhatom ezt a folyamatot több dokumentum esetében?
 Természetesen! Létrehozhatsz egy szkriptet vagy alkalmazást, amely automatizálja a táblázatok felosztását több dokumentum esetén.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Crear cuadrícula PNG a partir de un documento de Word – Guía completa
 url: /es/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear cuadrícula PNG a partir de un documento Word – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado cómo **crear una cuadrícula PNG** a partir de un archivo Word de varias páginas sin tener que tomar capturas de pantalla manualmente? No eres el único. En muchos proyectos de informes o archivado necesitamos convertir un DOCX en una sola imagen que muestre varias páginas una al lado de la otra—piensa en una vista previa rápida que puedas enviar por correo a un cliente. La buena noticia es que Aspose.Words for Python hace esto muy fácil.
@@ -245,8 +241,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

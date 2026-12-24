@@ -22,10 +22,6 @@ title: حفظ مستند Word كملف PDF باستخدام Aspose.Words – د�
 url: /ar/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستند Word كملف PDF باستخدام Aspose.Words – دليل C# كامل
 
 هل احتجت يوماً إلى **حفظ Word كملف PDF** لكنك لم تكن متأكدًا أي مكتبة ستوفر لك التوافق مع معايير الوصول؟ لست وحدك. سواء كنت تبني بوابة لإدارة المستندات أو محرك تقارير آلي، فإن تحويل ملف DOCX إلى PDF يلتزم بمعايير PDF/UA‑1 هو طلب شائع.
@@ -234,8 +230,3 @@ Document largeDoc = new Document(inputPath, loadOptions);
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا قابلة للوصول! 🚀
 
 ![مثال حفظ Word كملف PDF](https://example.com/images/save-word-as-pdf.png "لقطة شاشة تُظهر تحويل DOCX إلى PDF قابل للوصول")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

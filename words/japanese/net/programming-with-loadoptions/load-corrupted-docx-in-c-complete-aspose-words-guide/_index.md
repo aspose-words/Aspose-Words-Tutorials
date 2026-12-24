@@ -21,10 +21,6 @@ title: C#で破損したDOCXをロードする – 完全なAspose.Wordsガイ�
 url: /ja/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Corrupted DOCX – Complete Aspose.Words Guide
 
 破損した **docx をロード** しようとして、アプリがその場でクラッシュしたことはありませんか？ファイルの残りの部分は問題なくても、非常に苛立たしい状況です。朗報です！Aspose.Words では、破損した部分の扱い方を細かく制御できるため、利用可能なデータをまだ抽出できます。
@@ -295,8 +291,3 @@ C# と Aspose.Words を使って **破損した docx** ファイルをロード�
 質問や、うまくいかないファイルがあれば下のコメント欄に投稿してください。一緒にトラブルシューティングします。ハッピーコーディング！
 
 ![Diagram showing the load corrupted docx workflow](/images/load-corrupted-docx-workflow.png "破損した docx のロード ワークフロー図")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中解開
 
 ## 介紹
@@ -118,14 +112,3 @@ row1.LastCell.LastParagraph.AppendChild(bookmark.BookmarkEnd);
 ### 我需要許可證才能使用 Aspose.Words for .NET 嗎？
 
 是的，Aspose.Words for .NET 需要授權才能使用全部功能。您可以購買許可證 [這裡](https://purchase.aspose.com/buy) 或請求 [臨時執照](https://purchase.aspose.com/temporary-license) 用於評估目的。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

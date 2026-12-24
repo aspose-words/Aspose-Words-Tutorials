@@ -66,10 +66,6 @@ title: Vytvořte dokument Word s tlačítkem ActiveX – průvodce C#
 url: /cs/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu s ActiveX tlačítkem – Kompletní průvodce v C#
 
 Už jste se někdy zamysleli, jak **vytvořit Word dokument**, který obsahuje funkční ActiveX tlačítko? Možná automatizujete zprávu a potřebujete klikatelné ovládání „Schválit“ přímo v souboru. V tomto tutoriálu vás provedeme přesně tímto – pomocí Aspose.Words pro .NET přidáme ActiveX tlačítko příkazu, nastavíme jeho velikost a vložíme jej tam, kde jej potřebujete.
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

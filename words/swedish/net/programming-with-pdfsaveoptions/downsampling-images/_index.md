@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Minska PDF-dokumentstorleken med nedsampling av bilder
 
 ## Introduktion
@@ -96,14 +90,3 @@ Den ideala upplösningen beror på dina specifika behov. Vanligtvis används 72 
 
 ### Är Aspose.Words för .NET gratis?
 Aspose.Words för .NET är en kommersiell produkt, men du kan ladda ner en gratis provversion [här](https://releases.aspose.com/) eller ansöka om en [tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 10
 url: /cs/python-net/data-visualization-and-formatting/visualize-data-document-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vizualizace dat pomocí dynamických grafů dokumentů
-
 
 ## Zavedení
 
@@ -125,9 +120,3 @@ Svůj dokument můžete uložit v různých formátech, mimo jiné včetně DOCX
 
 ### Kde mohu získat přístup ke zdrojům Aspose.Words?
  Získejte přístup ke zdrojům a dokumentaci Aspose.Words na:[zde](https://reference.aspose.com/words/python-net/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

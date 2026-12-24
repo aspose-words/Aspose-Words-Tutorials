@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة التذييلات في مستند Word
 
 ## مقدمة
@@ -113,14 +107,3 @@ Aspose.Words for .NET هو منتج تجاري، ولكن يمكنك الحصو�
 
 ### أين يمكنني العثور على مزيد من الوثائق والدعم التفصيلي؟
 يمكنك الوصول إلى التفاصيل [التوثيق](https://reference.aspose.com/words/net/) والحصول على الدعم على [منتدى Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

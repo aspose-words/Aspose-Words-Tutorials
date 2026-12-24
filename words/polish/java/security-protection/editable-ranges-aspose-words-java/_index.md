@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć edytowalne zakresy w dokumentach tylko do odczytu za pomocą Aspose.Words dla Java
 
 Tworzenie edytowalnych zakresów w dokumentach tylko do odczytu to potężna funkcja, która pozwala chronić poufne informacje, jednocześnie zezwalając określonym użytkownikom lub grupom na wprowadzanie zmian. Ten samouczek przeprowadzi Cię przez implementację i zarządzanie tymi edytowalnymi zakresami przy użyciu Aspose.Words for Java, obejmując tworzenie, zagnieżdżanie, ograniczanie praw do edycji i obsługę wyjątków.
@@ -189,13 +182,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie zarządzać edytowal
 - Wsparcie: [Forum Aspose](https://forum.aspose.com/c/words/10)
 
 Zacznij już dziś wprowadzać edytowalne zakresy w swoich dokumentach, aby usprawnić proces edycji dla określonych użytkowników lub grup!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Hur man infogar en rektangel och lägger till skugga i Word med Aspose
 url: /sv/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här infogar du en rektangel och lägger till skugga i Word med Aspose
 
 Har du någonsin funderat **hur man infogar en rektangel** i en Word‑fil utan att öppna användargränssnittet? Du är inte ensam. Många utvecklare behöver generera rapporter, fakturor eller certifikat i farten, och att rita en enkel rektangel med en fin skugga kan få resultatet att se professionellt ut. I den här handledningen går vi igenom exakt hur du skapar ett Word‑dokument, lägger till en rektangel‑form och applicerar en realistisk skugga med Aspose.Words för Python.
@@ -225,12 +221,6 @@ När du kör detta skript får du exakt samma dokument som vi diskuterade tidiga
 
 **Q: Fungerar detta på Linux?**
 
-
 ## Vad bör du lära dig härnäst?
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

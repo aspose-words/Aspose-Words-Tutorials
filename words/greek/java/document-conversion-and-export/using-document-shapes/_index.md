@@ -11,12 +11,6 @@ url: /el/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να **εισάγετε σχήμα εικόνας** με Aspose.Words for Java
 
 Σε αυτό το ολοκληρωμένο tutorial θα ανακαλύψετε πώς να **εισάγετε σχήμα εικόνας** αντικείμενα σε έγγραφα Word χρησιμοποιώντας το Aspose.Words for Java. Είτε δημιουργείτε αναφορές, υλικό μάρκετινγκ ή διαδραστικές φόρμες, τα σχήματα σας επιτρέπουν να προσθέτετε σημειώσεις, κουμπιά, πλαίσια κειμένου, υδατογραφήματα και ακόμη SmartArt. Θα περάσουμε βήμα προς βήμα, θα εξηγήσουμε γιατί θα χρησιμοποιούσατε ένα συγκεκριμένο σχήμα και θα παρέχουμε έτοιμα παραδείγματα κώδικα.
@@ -209,11 +203,3 @@ A: Ναι, το Aspose.Words for Java υποστηρίζει σχήματα Smar
 **Τελευταία ενημέρωση:** 2025-12-14  
 **Δοκιμή με:** Aspose.Words for Java 24.12 (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

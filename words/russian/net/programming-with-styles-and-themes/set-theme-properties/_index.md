@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить свойства темы в документе Word
 
 ## Введение
@@ -98,14 +92,3 @@ doc.Save("StyledDocument.docx");
 
 ### Какие варианты поддержки доступны в случае возникновения проблем?  
 Aspose предоставляет [форум поддержки](https://forum.aspose.com/c/words/8) где вы можете получить помощь от сообщества и команды Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

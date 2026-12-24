@@ -31,10 +31,6 @@ title: 以编程方式创建 Word 文档 – 添加内容控件和占位符
 url: /zh/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以编程方式创建 Word 文档 – 添加内容控件和占位符
 
 如果您需要**以编程方式创建 Word 文档**，本教程为您提供一个完整、可直接运行的解决方案。您将看到如何**向 Word 添加内容控件**，为其设置有意义的标题，以及**设置占位符文本**，以便最终用户稍后填写数据。
@@ -226,8 +222,3 @@ class Program
 - [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [使用 Aspose.Words 创建带页眉页脚的 Word 文档](/words/english/net/header-footer-formatting/create-header-footer/)
 - [使用 Aspose.Words 创建带表格的 Word 文档](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

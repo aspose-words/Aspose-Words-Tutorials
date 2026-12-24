@@ -25,10 +25,6 @@ title: Simpan docx sebagai markdown – Panduan Lengkap C# dengan Aspose.Words
 url: /id/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan docx sebagai markdown – Panduan Lengkap C# dengan Aspose.Words
 
 Pernah membutuhkan untuk **simpan docx sebagai markdown** tetapi tidak yakin pustaka mana yang dapat melakukannya tanpa banyak penyesuaian manual? Anda tidak sendirian. Dalam banyak proyek kami harus mengubah laporan Word menjadi file Markdown yang ringan, mempertahankan gambar, dan tetap menjaga tata letak asli. Kabar baiknya? Dengan Aspose.Words Anda dapat **convert word to markdown**, mengekstrak setiap gambar dari dokumen, dan **export docx as markdown** dalam satu operasi yang rapi.
@@ -248,8 +244,3 @@ Menjalankan program akan membuat `output.md` dan folder `assets` yang berisi fil
 Anda kini memiliki pola yang teruji untuk **simpan docx sebagai markdown** menggunakan Aspose.Words, lengkap dengan callback yang **extract images from word** dan menyimpannya di direktori `assets` yang bersih. Baik Anda membangun generator dokumentasi, pipeline situs statis, atau sekadar mengarsipkan laporan dalam Markdown ringan, pendekatan ini skalabel dengan baik.
 
 Ingat, Anda dapat **convert word to markdown** untuk seluruh folder, menyesuaikan callback untuk mengganti nama file sesuka hati, atau bahkan menukar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

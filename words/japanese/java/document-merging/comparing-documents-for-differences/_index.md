@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文書の相違点を比較する
 
 ## 導入
@@ -39,9 +33,7 @@ import java.util.Date;
 
 これらのパッケージがプロジェクトの依存関係に正しく追加されていることを確認してください。
 
-
 このセクションでは、プロセスを簡単な手順に分解します。
-
 
 ## ステップ1：ドキュメントを設定する
 
@@ -59,7 +51,6 @@ builder.writeln("This is the edited document.");
 
 これにより、基本的な内容を持つ2つの文書がメモリ上に作成されます。また、既存のWord文書を読み込むこともできます。 `new Document("path/to/document。docx")`.
 
-
 ## ステップ2: 既存のリビジョンを確認する
 
 Word文書の履歴は変更履歴を表します。比較する前に、どちらの文書にも既存の履歴が含まれていないことを確認してください。
@@ -72,7 +63,6 @@ if (doc1.getRevisions().getCount() == 0 && doc2.getRevisions().getCount() == 0) 
 
 修正が存在する場合は、続行する前に修正を承認または拒否することをお勧めします。
 
-
 ## ステップ3：文書を比較する
 
 使用 `compare` 相違点を見つける方法。この方法は、対象文書（`doc2`）をソースドキュメント（`doc1`):
@@ -84,7 +74,6 @@ doc1.compare(doc2, "AuthorName", new Date());
 ここ：
 - AuthorName は変更を行った人の名前です。
 - 日付は比較のタイムスタンプです。
-
 
 ## ステップ4：プロセスの修正
 
@@ -100,7 +89,6 @@ for (Revision r : doc1.getRevisions()) {
 
 このループは、変更の種類や影響を受けるテキストなど、各リビジョンに関する詳細な情報を提供します。
 
-
 ## ステップ5: すべての変更を承認する
 
 ソースドキュメント（`doc1`）をターゲット文書に一致させる（`doc2`）、すべての修正を承認します。
@@ -110,7 +98,6 @@ doc1.getRevisions().acceptAll();
 ```
 
 このアップデート `doc1` すべての変更を反映するために `doc2`。
-
 
 ## ステップ6: 更新したドキュメントを保存する
 
@@ -129,7 +116,6 @@ if (doc1.getRevisions().getCount() == 0) {
 }
 ```
 
-
 ## ステップ7: ドキュメントの同一性を確認する
 
 文書が同一であることを確認するには、テキストを比較します。
@@ -141,7 +127,6 @@ if (doc1.getText().trim().equals(doc2.getText().trim())) {
 ```
 
 テキストが一致する場合、おめでとうございます。ドキュメントの比較と同期が正常に完了しました。
-
 
 ## 結論
 
@@ -163,14 +148,3 @@ Aspose.Words for Javaのおかげで、ドキュメントの比較はもはや�
 
 ### この機能は他のプログラミング言語でも利用できますか?  
 はい、Aspose.Words は .NET や Python を含む複数の言語をサポートしています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

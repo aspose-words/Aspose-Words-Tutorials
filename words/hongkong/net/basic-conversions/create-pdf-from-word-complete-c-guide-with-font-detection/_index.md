@@ -20,10 +20,6 @@ title: 從 Word 建立 PDF – 完整 C# 指南（字型偵測）
 url: /zh-hant/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-font-detection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 建立 PDF – 完整 C# 指南
 
 有沒有想過如何在不抓狂的情況下 **create PDF from Word**？也許你已嘗試過幾個函式庫，結果卻因為原始文件引用了你電腦未安裝的字型而出現亂碼。好消息是 Aspose.Words 讓整個流程變得毫不費力，甚至還能在 **convert Word to PDF** 時 **detect missing fonts**。
@@ -213,8 +209,3 @@ namespace WordToPdfWithFontDetection
 準備好迎接下一個挑戰了嗎？試著將缺少的字型直接嵌入 PDF，或使用 Aspose.Words 的 `PdfSaveOptions` 調整影像品質、壓縮方式或 PDF/A 相容性。這個函式庫功能豐富，足以應付你能想像的任何文件自動化情境。
 
 如果本指南對你有幫助，歡迎與同事分享、為倉庫加星，或留下你的使用心得。祝開發順利，願你的 PDF 都能完美呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

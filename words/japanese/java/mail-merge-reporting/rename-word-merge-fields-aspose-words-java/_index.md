@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java で Word の結合フィールドの名前を変更する方法: 開発者ガイド
 
 ## 導入
@@ -221,13 +214,3 @@ Aspose.Words for Java を使用してWord文書内の差し込みフィールド
 - **サポート**： [ヘルプを受ける](https://forum.aspose.com/c/words/10)
 
 このチュートリアルに従うことで、Aspose.Words for Java を使用して Word 文書内の結合フィールドの名前を変更できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

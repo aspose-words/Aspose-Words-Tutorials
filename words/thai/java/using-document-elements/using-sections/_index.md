@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ Sections ใน Aspose.Words สำหรับ Java
 
-
 หากคุณต้องการจัดการและจัดการส่วนต่างๆ ในแอปพลิเคชัน Java ของคุณโดยใช้ Aspose.Words คุณมาถูกที่แล้ว ในคู่มือฉบับสมบูรณ์นี้ เราจะพาคุณผ่านขั้นตอนต่างๆ โดยใช้โค้ดต้นฉบับที่ให้มา
-
 
 ## การแนะนำ
 
@@ -127,15 +119,3 @@ public void cloneSection() throws Exception {
 คุณสามารถซื้อใบอนุญาตสำหรับ Aspose.Words สำหรับ Java ได้ [ที่นี่](https://purchase-aspose.com/buy).
 
 เริ่มต้นใช้งาน Aspose.Words สำหรับ Java วันนี้ และปรับปรุงความสามารถในการประมวลผลเอกสารของคุณ!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

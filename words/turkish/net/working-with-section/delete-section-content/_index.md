@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bölüm İçeriğini Sil
 
 ## giriiş
@@ -122,14 +116,3 @@ Evet, Aspose.Words DOC, DOCX, RTF ve daha fazlası dahil olmak üzere çeşitli 
 ### Aspose.Words for .NET'i ücretsiz deneyebilir miyim?
 
 Evet, ücretsiz denemeyi indirebilirsiniz [Burada](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Aspose.Words का उपयोग करके Word से सुलभ
 url: /hi/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके Word से सुलभ PDF कैसे बनाएं
 
 Word दस्तावेज़ से सुलभ PDF बनाना सरकारी फ़ॉर्म, ई‑लर्निंग सामग्री, और कॉरपोरेट रिपोर्टों के लिए एक सामान्य आवश्यकता है। इस गाइड में आप Aspose.Words for Java के साथ **सुलभ PDF कैसे बनाएं** सीखेंगे, जिसमें **word को pdf में बदलना**, **docx को pdf के रूप में सहेजना**, आवश्यक फ़ॉन्ट एम्बेड करना, और पूर्ण PDF/UA अनुपालन प्राप्त करना शामिल है।
@@ -258,11 +254,3 @@ public class AccessiblePdfDemo {
 - [Aspose.Words for Java Document Conversion API के साथ Word को PDF में बदलें](/words/java/document-converting/)
 - [Aspose Words पूर्ण Java गाइड के साथ Docx को Pdf के रूप में सहेजें](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Aspose.Words for Java API का उपयोग करके Word दस्तावेज़ों को PDF, XPS, HTML में रेंडर करें](/words/java/document-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

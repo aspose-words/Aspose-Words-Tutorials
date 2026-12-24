@@ -47,10 +47,6 @@ title: Lưu file docx thành markdown – Hướng dẫn đầy đủ kèm tríc
 url: /vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành markdown – Hướng dẫn đầy đủ với việc trích xuất hình ảnh
 
 Bạn có bao giờ tự hỏi cách **save docx as markdown** mà không mất các hình ảnh ẩn trong tệp Word của mình không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cố gắng chuyển một tài liệu rich‑text thành markdown sạch sẽ và kết quả là các liên kết hình ảnh bị hỏng.  
@@ -283,8 +279,3 @@ Từ đây bạn có thể:
 
 - [Cách nhúng hình ảnh vào Markdown khi chuyển đổi DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Lưu hình ảnh Word – Chuyển đổi Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

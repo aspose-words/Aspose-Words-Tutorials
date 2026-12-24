@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les colonnes de notes de bas de page
 
 ## Introduction
@@ -89,14 +83,3 @@ Non, la définition des colonnes de notes de bas de page n'affecte que la zone d
 
 ### Puis-je prévisualiser les modifications avant d’enregistrer le document ?  
 Oui, vous pouvez utiliser les options de rendu d'Aspose.Words pour prévisualiser le document. Cependant, cela nécessite des étapes et une configuration supplémentaires.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

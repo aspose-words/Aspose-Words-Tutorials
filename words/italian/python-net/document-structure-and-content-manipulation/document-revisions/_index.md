@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Monitoraggio e revisione delle revisioni dei documenti
-
 
 La revisione e il monitoraggio dei documenti sono aspetti cruciali negli ambienti di lavoro collaborativi. Aspose.Words per Python offre potenti strumenti per facilitare il monitoraggio e la revisione efficienti delle revisioni dei documenti. In questa guida completa, esploreremo passo dopo passo come raggiungere questo obiettivo utilizzando Aspose.Words per Python. Al termine di questo tutorial, avrai una solida comprensione di come integrare le funzionalità di monitoraggio delle revisioni nelle tue applicazioni Python.
 
@@ -131,14 +124,3 @@ Sì, la cronologia delle revisioni viene conservata quando si converte un docume
 ### Come posso accettare o rifiutare le revisioni a livello di programmazione?
 
 È possibile scorrere la raccolta delle revisioni e accettare o rifiutare a livello di programmazione ciascuna revisione utilizzando le funzioni API di Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień odstępy i wcięcia akapitów azjatyckich w dokumencie Word
 
 ## Wstęp
@@ -115,15 +109,3 @@ Oczywiście! Możesz przejść przez zbiór dokumentów i programowo zastosować
 
 ### Co zrobić, jeśli napotkam problemy lub będę miał pytania?
 Jeśli napotkasz jakiekolwiek problemy lub będziesz mieć dalsze pytania, [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8) jest doskonałym miejscem, w którym można szukać pomocy.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

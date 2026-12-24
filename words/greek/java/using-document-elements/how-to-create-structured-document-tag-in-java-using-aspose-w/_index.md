@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε ετικέτα δομημένου 
 url: /el/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ετικέτα δομημένου εγγράφου (structured document tag) στη Java χρησιμοποιώντας το Aspose.Words
 
 Αν χρειάζεστε **δημιουργία ετικέτας δομημένου εγγράφου** σε ένα αρχείο Word, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με τη Java. Θα μάθετε να **προσθέτετε έλεγχο περιεχομένου plain‑text**, να του δίνετε έναν φιλικό τίτλο και να **αποθηκεύετε το έγγραφο Word σε συγκεκριμένο φάκελο**—όλα σε λίγα σύντομα βήματα.
@@ -211,7 +207,6 @@ public class StructuredTagExample {
 
 ---
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -219,8 +214,3 @@ public class StructuredTagExample {
 - [Δημιουργία νέου εγγράφου Word – Οδηγός βήμα‑βήμα για προσθήκη Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [Δημιουργία εγγράφου Word με plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [Προσθήκη content control σε έγγραφο Word με Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /hi/java/document-conversion-and-export/using-office-math-objects/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java में Office Math ऑब्जेक्ट्स का उपयोग
 
 ## Aspose.Words for Java में Office Math ऑब्जेक्ट्स के उपयोग का परिचय
@@ -93,7 +87,6 @@ officeMath.setJustification(OfficeMathJustification.LEFT);
 doc.save("Your Directory Path" + "ModifiedOfficeMath.docx");
 ```
 
-
 ### Office Math ऑब्जेक्ट्स के उपयोग के लिए पूर्ण स्रोत कोड
 
 सब कुछ एक साथ रखने पर, निम्न स्निपेट एक न्यूनतम, अंत‑से‑अंत उदाहरण दर्शाता है। **ब्लॉक के अंदर कोड को संशोधित न करें** – यह मूल ट्यूटोरियल जैसा ही बना रहता है।
@@ -137,11 +130,3 @@ A: आप आधिकारिक साइट से नवीनतम रि
 **अंतिम अपडेट:** 2025-12-15  
 **परीक्षित संस्करण:** Aspose.Words for Java 24.12 (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

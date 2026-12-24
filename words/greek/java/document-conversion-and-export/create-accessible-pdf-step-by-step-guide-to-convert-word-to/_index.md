@@ -25,10 +25,6 @@ title: Δημιουργία Προσβάσιμου PDF – Οδηγός βήμα
 url: /el/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε προσβάσιμο PDF** από ένα έγγραφο Word αλλά δεν ήσασταν σίγουροι ποιες ρυθμίσεις API εγγυώνται πραγματικά τη συμμόρφωση με PDF/UA; Δεν είστε μόνοι. Σε πολλές επιχειρήσεις, η νομική ομάδα θα απορρίψει ένα PDF που δεν είναι επισημασμένο για προσβασιμότητα, ακόμη και αν η οπτική διάταξη φαίνεται τέλεια.
@@ -204,8 +200,3 @@ for (File file : folder.listFiles((d, n) -> n.endsWith(".docx"))) {
 ![Στιγμιότυπο οθόνης ενός προσβάσιμου PDF ανοιγμένου στο Adobe Acrobat που δείχνει την ετικέτα PDF/UA στις ιδιότητες του εγγράφου](/images/accessible-pdf-properties.png){: .center-image alt="παράδειγμα δημιουργίας προσβάσιμου pdf στο Acrobat"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

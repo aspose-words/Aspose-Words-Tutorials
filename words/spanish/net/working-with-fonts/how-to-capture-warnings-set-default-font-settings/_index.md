@@ -25,10 +25,6 @@ title: Cómo capturar advertencias – Configurar la fuente predeterminada
 url: /es/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo capturar advertencias – Configurar la fuente predeterminada
 
 **Cómo capturar advertencias** es una necesidad común cuando trabajas con Aspose.Words, especialmente si tus documentos dependen de fuentes específicas que podrían no estar presentes en la máquina de destino. ¿Alguna vez abriste un DOCX y te preguntaste por qué el diseño se veía extraño? La respuesta a menudo está oculta en una advertencia sobre una fuente faltante.  
@@ -205,8 +201,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **No aparecen advertencias** even though the layout looks wrong | El documento puede estar usando *embedded* fonts, which Aspose.Words renders without substitution. | Check `Document.HasEmbeddedFonts` and consider extracting the embedded fonts if you need them on another machine. |
 | **Múltiples advertencias para el
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

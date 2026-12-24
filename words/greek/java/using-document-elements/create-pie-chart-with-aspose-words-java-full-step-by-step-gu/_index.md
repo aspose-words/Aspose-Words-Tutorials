@@ -51,10 +51,6 @@ title: Δημιουργία διαγράμματος πίτας με το Aspose
 url: /el/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Πίτας Γραφήματος με Aspose.Words Java – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε γράφημα πίτας** προγραμματιστικά σε Java χωρίς να παλεύετε με API χαμηλού επιπέδου; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές χρειάζονται ένα γρήγορο οπτικό στοιχείο για αναφορές, πίνακες ελέγχου ή αυτοματοποιημένα έγγραφα, και στρέφονται στο Aspose.Words επειδή αναλαμβάνει το δύσκολο κομμάτι.  
@@ -200,8 +196,3 @@ public class PieChartFormattingDemo {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java'da OLE Nesneleri ve ActiveX Denetimlerini Kullanma
 
 Bu eğitimde, Java için Aspose.Words'de OLE (Nesne Bağlama ve Gömme) nesneleri ve ActiveX denetimleriyle nasıl çalışılacağını keşfedeceğiz. OLE nesneleri ve ActiveX denetimleri, elektronik tablolar, multimedya dosyaları veya etkileşimli denetimler gibi harici içerikleri gömerek veya bağlayarak belgelerinizi geliştirmenize olanak tanıyan güçlü araçlardır. Kod örneklerini incelerken bizi takip edin ve bu özellikleri etkili bir şekilde nasıl kullanacağınızı öğrenin.
@@ -140,15 +134,3 @@ Tebrikler! Aspose.Words for Java'da OLE nesneleri ve ActiveX denetimleriyle nas�
    - Java için Aspose.Words'ü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/words/java/).
 
 Bugün Aspose.Words for Java'yı kullanmaya başlayın ve belge otomasyonunun ve özelleştirmesinin tüm potansiyelini ortaya çıkarın!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

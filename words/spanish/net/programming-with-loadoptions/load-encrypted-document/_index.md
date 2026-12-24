@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar cifrado en documento de Word
 
 ## Introducción
@@ -78,15 +72,3 @@ Sí, Aspose.Words ofrece varias opciones para cifrar documentos, incluida la esp
 
 ### ¿Existe un límite en el tamaño del documento que se puede cifrar?
 No, Aspose.Words puede manejar documentos de cualquier tamaño, sujeto a las limitaciones de la memoria de su sistema.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

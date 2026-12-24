@@ -7,12 +7,7 @@ weight: 11
 url: /el/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αξιοποίηση της δύναμης των σελιδοδεικτών εγγράφων
-
 
 ## Εισαγωγή
 
@@ -158,9 +153,3 @@ else:
 ### Πού μπορώ να έχω πρόσβαση στην τεκμηρίωση του Aspose.Words for Python API;
 
  Μπορείτε να βρείτε την τεκμηρίωση για το Aspose.Words for Python API στο[εδώ](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

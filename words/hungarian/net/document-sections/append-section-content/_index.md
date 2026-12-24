@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalom hozzáfűzése és elejére fűzése Word-dokumentumokban
 
 Az Aspose.Words for .NET egy hatékony függvénytár Word-dokumentumok létrehozásához, kezeléséhez és átalakításához .NET-alkalmazásokban. Ez a példa bemutatja, hogyan lehet tartalmat hozzáfűzni és elejére illeszteni egy Word-dokumentum egyik szakaszából a másikba. Egyszerű és intuitív API-k használatával zökkenőmentesen kezelheti a szakaszokat, egyesítheti a tartalmat, és speciális dokumentumszerkesztési feladatokat végezhet. Akár automatizálási munkafolyamatokat, akár egyéni dokumentumszerkesztőket épít, az Aspose.Words leegyszerűsíti a fejlesztési folyamatot.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 Az Aspose.Words .NET-hez való használatához kövesse az alábbi lépéseket:  
@@ -51,16 +39,6 @@ Az Aspose.Words .NET-hez való használatához kövesse az alábbi lépéseket:
      ```  
    - Értékelésre vagy tesztelésre kérhet egy [ingyenes ideiglenes engedély](https://purchase.aspose.com/temporary-license/).  
 
-
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

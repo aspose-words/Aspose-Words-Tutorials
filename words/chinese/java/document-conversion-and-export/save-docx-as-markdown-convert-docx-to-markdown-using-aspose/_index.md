@@ -28,10 +28,6 @@ title: 将 docx 保存为 markdown：使用 Aspose.Words 将 docx 转换为 mark
 url: /zh/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 markdown – 完整 Java 指南
 
 是否曾经需要 **将 docx 保存为 markdown**，却不确定哪个库能够在不去除空段落的情况下完成？你并不孤单。在许多文档流水线中，将 Word 文件转换为 Markdown 并保持视觉间距完整是日常痛点。幸运的是，只需几行 Java 代码，你就可以 **将 docx 转换为 markdown**，保留空行，并在一次干净的操作中导出 Word 为 Markdown。
@@ -210,8 +206,3 @@ java -cp "path/to/aspose-words.jar;." com.example.docx2md.DocxToMarkdown input.d
 
 - [如何从 Word 导出 LaTeX：将 DOCX 转换为 Markdown 并保存为 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

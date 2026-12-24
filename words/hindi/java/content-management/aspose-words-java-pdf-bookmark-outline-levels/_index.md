@@ -66,10 +66,6 @@ url: /hi/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF में बुकमार्क कैसे बनाएं Aspose.Words for Java के साथ
 
 ## परिचय
@@ -260,10 +256,3 @@ doc.save(getArtifactsDir() + "BookmarksOutlineLevelCollection.BookmarkLevels.pdf
 - [Aspose.Words for Java के साथ बुकमार्क जोड़ें – इन्सर्ट, अपडेट, डिलीट](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Aspose Words के साथ Word को PDF में सहेजें – स्टेप बाय स्टेप Java गाइड](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Aspose.Words for Java के साथ Word को PDF में कन्वर्ट करें](/words/java/document-converting/convert-word-to-pdf-with-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

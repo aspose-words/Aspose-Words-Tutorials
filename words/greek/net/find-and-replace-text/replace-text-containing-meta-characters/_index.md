@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κείμενο αντικατάστασης λέξεων που περιέχει μετα-χαρακτήρες
 
 ## Εισαγωγή
@@ -131,14 +125,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceTextContainingMetaCharacters.docx");
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Words για .NET;
 Μπορείτε να επισκεφθείτε το [Τεκμηρίωση Aspose.Words](https://reference.aspose.com/words/net/) για περισσότερες λεπτομέρειες και παραδείγματα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

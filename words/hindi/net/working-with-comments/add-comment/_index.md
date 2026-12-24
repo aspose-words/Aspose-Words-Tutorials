@@ -69,23 +69,11 @@ og_description: Aspose.Words के साथ एक विशिष्ट प�
 og_image_alt: Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में पैराग्राफ में टिप्पणी कैसे जोड़ें, यह दर्शाने वाला मार्गदर्शिका।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में एक विशिष्ट पैराग्राफ पर Comment डालें।
 Aspose.Words for .NET के साथ आप प्रोग्रामेटिक रूप से Word फ़ाइलों में टिप्पणियाँ जोड़ सकते हैं। यह ट्यूटोरियल नया दस्तावेज़ बनाने, तीन पैराग्राफ डालने, दूसरे पैराग्राफ को खोजने, और लेखक व तिथि जानकारी वाली टिप्पणी संलग्न करने की प्रक्रिया दिखाता है। अंत में, दस्तावेज़ को टिप्पणी को संरक्षित रखते हुए DOCX फ़ाइल के रूप में सहेजा जाता है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: इस स्निपेट में टिप्पणी `AppendChild` �
 
 **Q: क्या मुझे मैन्युअल रूप से टिप्पणी मार्कर डालने की जरूरत है, या `AppendChild` यह काम संभालता है?**  
 A: `AppendChild` `Comment` नोड को पैराग्राफ की चाइल्ड कलेक्शन में जोड़ता है, और Aspose.Words दस्तावेज़ सहेजते समय आवश्यक टिप्पणी प्रारम्भ/समाप्ति मार्कर स्वचालित रूप से उत्पन्न करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

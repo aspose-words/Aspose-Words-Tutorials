@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ρύθμιση Άδειας Χρήσης Java Aspose.Words: Μέθοδοι Αρχείου και Ροής
 
 ## Εισαγωγή
@@ -167,13 +160,3 @@ try (FileInputStream myStream = new FileInputStream("YOUR_DOCUMENT_DIRECTORY/Asp
 - [Φόρουμ Υποστήριξης Κοινότητας](https://forum.aspose.com/c/words/10)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Words Java σήμερα και ξεκλειδώστε ισχυρές δυνατότητες επεξεργασίας εγγράφων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

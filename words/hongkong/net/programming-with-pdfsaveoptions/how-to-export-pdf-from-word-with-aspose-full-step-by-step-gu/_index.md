@@ -30,10 +30,6 @@ title: 如何使用 Aspose 從 Word 匯出 PDF – 完整逐步指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 從 Word 匯出 PDF – 完整步驟指南
 
 有沒有想過 **如何從 Word 檔案匯出 PDF** 而不失去版面配置或浮動圖像？你並不是唯一有這個疑問的人。在許多專案中——例如自動化報告、發票產生或 e‑learning 內容——從 .docx 取得可靠的 PDF 是每日的痛點。  
@@ -194,15 +190,9 @@ foreach (string file in Directory.GetFiles(sourceFolder, "*.docx"))
 
 ![how to export pdf using Aspose.Words – inline figure tags for shapes](/images/how-to-export-pdf-aspose.png)
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南密切相關的主題，建立在本教學示範的技巧之上。每個資源都提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
 - [使用 Aspose.Words 將 Word 儲存為 PDF – 完整 C# 教學](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [將 Word 文件的頁首頁尾書籤匯出為 PDF 文件](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

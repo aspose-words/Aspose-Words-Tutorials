@@ -25,10 +25,6 @@ title: Cách kiểm tra ngữ pháp trong tài liệu Word – Hướng dẫn C#
 url: /vi/net/ai-powered-document-processing/how-to-check-grammar-in-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Kiểm Tra Ngữ Pháp trong Tài Liệu Word – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách kiểm tra ngữ pháp trong tài liệu Word** mà không cần mở file thủ công chưa? Bạn không phải là người duy nhất—các nhà phát triển xây dựng công cụ báo cáo, nền tảng e‑learning, hoặc bất kỳ ứng dụng nào có nội dung nặng đều gặp khó khăn này khá thường xuyên. Tin tốt? Với Aspose.Words AI, bạn có thể để mô hình đám mây thực hiện công việc nặng và tự động chèn các revision được theo dõi, để người dùng cuối thấy mọi đề xuất giống như tính năng “Track Changes” gốc của Word.
@@ -165,8 +161,3 @@ namespace GrammarCheckDemo
 
 - **Còn về giấy phép thì sao?**  
   Bạn cần một file giấy phép Aspose.Words hợp lệ (`Aspose.Words.lic
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

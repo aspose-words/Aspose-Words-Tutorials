@@ -39,10 +39,6 @@ title: cmake build x64 – VS 2022 Projelerini Oluşturma ve Derleme Tam Rehbe
 url: /tr/python/integration-interoperability/cmake-build-x64-complete-guide-to-generating-and-building-vs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cmake build x64 – VS 2022 Projeleri Oluşturma ve Derleme Tam Kılavuzu
 
 Hiç **CMake'i nasıl kullanacağınızı** 64‑bit bir Visual Studio çözümü üretirken saçlarınızı çekmek zorunda kalmadan merak ettiniz mi? Yalnız değilsiniz. Bu öğreticide **cmake build x64** iş akışını adım adım inceleyeceğiz; kaynak dizinini ayarlayacak, Visual Studio 2022 için jeneratörü çalıştıracak ve sonunda VS projesini derleyecek—hepsi birkaç temiz Bash komutuyla.
@@ -200,8 +196,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Tablo Oluştur](/words/hindi/net/add-content-using-documentbuilder/build-table/)
 - [Stil ile Tablo Oluştur](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
 - [Kenarlıklı Tablo Oluştur](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

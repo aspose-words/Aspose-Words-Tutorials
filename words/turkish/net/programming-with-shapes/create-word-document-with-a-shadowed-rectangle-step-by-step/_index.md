@@ -22,10 +22,6 @@ title: Gölgeli Dikdörtgenle Word Belgesi Oluşturma – Adım Adım Rehber
 url: /tr/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gölgelendirilmiş Dikdörtgenli Word Belgesi Oluşturma – Adım Adım Kılavuz
 
 Hiç **create word document** içeren güzel gölgeli bir dikdörtgen oluşturmanız gerektiğinde, nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici Aspose.Words ile ilk kez çalıştıklarında aynı duvara çarpar.  
@@ -214,8 +210,3 @@ Deney yapmaktan çekinmeyin—gölgenin rengini, bulanıklığını veya boyutun
 ---
 
 *Bunu üretime koymaya hazır mısınız? Kodu alın, parametreleri ayarlayın ve Word dosyalarınızın saniyeler içinde profesyonel bir parlaklık kazanmasını izleyin.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

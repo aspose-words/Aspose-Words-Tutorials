@@ -54,10 +54,6 @@ title: Java kullanarak bir Word belgesindeki grafiği nasıl düzenlersiniz
 url: /tr/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word belgesinde Java kullanarak grafik nasıl düzenlenir
 
 Bir Word dosyasında **grafik nasıl düzenlenir** ihtiyacınız varsa, bu rehber size tam adımları gösterir. Grafik ayarlarını nasıl güncelleyeceğinizi, grafik ızgaralarını etkinleştireceğinizi, grafik seçeneklerini değiştireceğinizi ve sonunda **güncellenmiş belgeyi kaydetmeyi** format kaybı olmadan öğreneceksiniz.
@@ -268,17 +264,10 @@ Buradan itibaren veri serisi renklerini değiştirme, grafik stilleri uygulama v
 
 İyi kodlamalar, raporlama ihtiyaçlarınıza uygun diğer grafik ayarlarını denemekten çekinmeyin!
 
-
 ## Bir sonraki öğrenmeniz gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Cara menambahkan kontrol konten Word dalam dokumen Word menggunakan Aspos
 url: /id/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan content control word dalam dokumen Word menggunakan Aspose.Words
 
 Jika Anda perlu **menambahkan content control word** ke file Word, tutorial ini menunjukkan secara tepat cara melakukannya dengan pustaka Aspose.Words untuk .NET. Baik Anda membangun dokumen bergaya formulir maupun mengotomatisasi entri data, Anda akan belajar **cara membuat content control** yang menangkap ID karyawan dalam satu langkah.
@@ -151,8 +147,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Menambahkan Konten Menggunakan Document Builder di Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/)
 - [Menambahkan Form Field Combo Box ke Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Menambahkan Form Field Check Box ke Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

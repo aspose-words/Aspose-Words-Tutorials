@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить параметры по умолчанию для меток данных на диаграмме
 
 ## Введение
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## Шаг 1: Создайте новый документ
-
 
 Путешествие начинается с создания нового документа и инициализации `DocumentBuilder`. `DocumentBuilder` Класс предоставляет набор методов для простого манипулирования содержимым документа.
 
@@ -150,16 +143,3 @@ doc.Save(dataDir + "WorkingWithCharts.DefaultOptionsForDataLabels.docx");
 
 ### Как я могу приобрести лицензию на Aspose.Words?
 Вы можете приобрести лицензию у [Магазин Aspose](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

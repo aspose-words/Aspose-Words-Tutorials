@@ -25,10 +25,6 @@ title: Cara Mengonversi Persamaan di Word ke LaTeX – Simpan sebagai TXT
 url: /id/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengonversi Persamaan di Word ke LaTeX – Simpan sebagai TXT
 
 Mengonversi persamaan dari dokumen Word ke markup LaTeX adalah kebutuhan umum bagi pengembang yang menangani makalah ilmiah, konten e‑learning, atau alur kerja apa pun yang menjembatani Microsoft Office dan LaTeX. Pernah mengalami kesulitan menyalin blok Office Math yang kompleks dan berakhir dengan simbol yang kacau? Anda tidak sendirian.  
@@ -202,8 +198,3 @@ Anda kini memiliki resep menyeluruh yang solid untuk **cara mengonversi persamaa
 Dari sini Anda mungkin ingin menjelajahi **cara mengekspor matematika** ke format lain (HTML, Markdown) atau mengotomatisasi **menyimpan docx sebagai txt** untuk korpus besar makalah ilmiah. Pola yang sama—muat, konfigurasikan, simpan—berlaku di semua kasus, jadi silakan bereksperimen.
 
 Memiliki skenario lain yang ingin Anda ketahui? Tinggalkan komentar atau hubungi saya di GitHub. Selamat mengonversi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

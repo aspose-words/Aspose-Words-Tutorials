@@ -49,10 +49,6 @@ title: Add Shadow to Shape in Python – Complete Programming Guide
 url: /python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Shadow to Shape in Python – Complete Programming Guide
 
 Ever wondered **how to add shape shadow** to a Word document when you’re automating reports? You’re not the only one. Adding a subtle drop shadow can make a rectangle pop, turning a bland block of text into a visual cue that draws the reader’s eye.  
@@ -198,16 +194,9 @@ Remember, the power of a shadow lies not just in aesthetics but in guiding the r
 
 Got questions about tweaking the shadow or integrating it with other Aspose features? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

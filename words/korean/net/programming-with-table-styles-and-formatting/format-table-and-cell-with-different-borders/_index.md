@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다른 테두리로 표와 셀 서식 지정
 
 ## 소개
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 셀에 음영을 적용하여 시각적으로 구분되도록 합니다. 이 예시에서는 첫 번째 셀의 배경색을 빨간색으로 설정합니다.
 
-
 ```csharp
 // 이 셀에 대한 셀 음영을 설정합니다.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## 6단계: 셀 서식 지우기
 
 이전 작업에서 적용된 셀 서식을 지워서 다음 셀에 동일한 스타일이 적용되지 않도록 합니다.
-
 
 ```csharp
 // 이전 작업의 셀 서식을 지웁니다.
@@ -153,14 +145,3 @@ Aspose.Words는 셀 배경으로 이미지를 직접 지원하지 않지만, 셀
 
 ### 표의 셀을 병합하려면 어떻게 해야 하나요?
 다음을 사용하여 셀을 병합할 수 있습니다. `CellFormat.HorizontalMerge` 그리고 `CellFormat.VerticalMerge` 속성.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

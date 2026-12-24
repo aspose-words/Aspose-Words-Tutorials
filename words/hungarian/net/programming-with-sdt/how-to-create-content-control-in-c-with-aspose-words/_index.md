@@ -57,10 +57,6 @@ title: Hogyan hozhatunk létre tartalomvezérlőt C#‑ban az Aspose.Words segí
 url: /hu/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre tartalomvezérlőt C#-ban az Aspose.Words segítségével
 
 Ha programozott módon **hogyan hozzunk létre tartalomvezérlőt** egy Word dokumentumban, ez az útmutató pontosan ezt mutatja be. Megtanulja, hogyan adjon hozzá egy SDT-t, állítson be helyőrzőt, írjon alapértelmezett szöveget, és szúrjon be egy egyszerű szöveges vezérlőt – mindezt az Aspose.Words for .NET segítségével.
@@ -225,8 +221,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

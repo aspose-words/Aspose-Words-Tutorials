@@ -10,12 +10,6 @@ url: /cs/java/document-loading-and-saving/advance-saving-options/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Wordu s heslem a pokročilé možnosti – Aspose.Words pro Java
 
 V moderních Java aplikacích je **uložení Wordu s heslem** běžnou požadavkou na ochranu citlivého obsahu. Aspose.Words pro Java nejen umožňuje šifrovat dokumenty, ale také poskytuje jemno‑granulární kontrolu nad kompresí metafile, obrázkovými odrážkami a mnoha dalšími možnostmi ukládání. V tomto podrobném tutoriálu projdeme nejužitečnější *pokročilé možnosti ukládání*, které můžete použít pomocí Aspose.Words Java API.
@@ -166,11 +160,3 @@ A: Ano, `DocSaveOptions` funguje se všemi formáty podporovanými Aspose.Words,
 **Poslední aktualizace:** 2026-02-22  
 **Testováno s:** Aspose.Words pro Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

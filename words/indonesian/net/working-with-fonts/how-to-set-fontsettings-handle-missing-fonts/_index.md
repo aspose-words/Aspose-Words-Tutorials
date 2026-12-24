@@ -28,10 +28,6 @@ title: Cara Mengatur FontSettings – Menangani Font yang Hilang
 url: /id/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur FontSettings – Menangani Font yang Hilang
 
 Pernah bertanya‑tanya **cara mengatur FontSettings** saat bekerja dengan Aspose.Words dan tiba‑tiba menemukan dokumen yang merujuk pada font yang tidak terpasang? Ini adalah masalah umum, terutama saat memproses file yang diberikan klien di server yang hanya memiliki kumpulan font minimal. Kabar baiknya? Anda dapat menangkap kekosongan tersebut dan **menangani font yang hilang** tanpa aplikasi Anda crash atau menghasilkan PDF yang jelek.
@@ -205,8 +201,3 @@ Punya pertanyaan tentang kasus tepi, seperti menangani skrip kanan‑ke‑kiri a
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

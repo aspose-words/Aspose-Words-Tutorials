@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt thư mục phông chữ có mức độ ưu tiên
 
 ## Giới thiệu
@@ -98,14 +92,3 @@ Phông chữ hệ thống luôn được bao gồm theo mặc định, nhưng b�
 
 ### Có thể sử dụng đường dẫn mạng cho thư mục phông chữ tùy chỉnh không?
 Có, bạn có thể chỉ định đường dẫn mạng dưới dạng thư mục phông chữ tùy chỉnh, cho phép bạn tập trung tài nguyên phông chữ vào một vị trí mạng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

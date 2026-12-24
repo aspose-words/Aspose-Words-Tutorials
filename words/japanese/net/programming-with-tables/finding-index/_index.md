@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 所見インデックス
 
 ## 導入
@@ -105,14 +99,3 @@ Aspose.Words は多数のテーブルを処理できますが、ドキュメン�
 
 ### インデックスを使用して特定のセルのプロパティを変更できますか?
 はい、セル インデックスを取得したら、テキスト、書式設定などのプロパティを簡単に変更できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

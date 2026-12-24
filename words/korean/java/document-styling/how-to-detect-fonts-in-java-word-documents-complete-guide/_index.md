@@ -22,10 +22,6 @@ title: Java 워드 문서에서 글꼴을 감지하는 방법 – 완전 가이�
 url: /ko/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Word 문서에서 폰트 감지하는 방법 – 완전 가이드
 
 Java 코드를 작성하면서 Word 파일에서 **폰트를 감지하는 방법**이 궁금했나요? 당신만 그런 것이 아닙니다—누락된 폰트는 완벽하게 포맷된 보고서를 엉망으로 만들 수 있으며, 대부분의 개발자는 문서가 이미 배포된 뒤에 문제를 발견합니다.  
@@ -224,8 +220,3 @@ A: 문서를 로드하기 전에 `FontSettings.getSubstitutionSettings().getTabl
 다음 단계로 헬퍼 메서드를 확장해 자동으로 대체 폰트를 임베드하거나 QA 팀을 위한 보고서를 생성해 보세요. 또한 Aspose.Words의 **폰트 대체 테이블**을 살펴보면 보다 세밀한 제어가 가능합니다.  
 
 행복한 코딩 되시고, 모든 문서가 의도한 대로 정확히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

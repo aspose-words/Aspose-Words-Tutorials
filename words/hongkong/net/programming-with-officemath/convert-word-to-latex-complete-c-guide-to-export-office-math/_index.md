@@ -22,10 +22,6 @@ title: Word 轉 LaTeX – 完整 C# 指南：將 Office 數學公式匯出為 La
 url: /zh-hant/net/programming-with-officemath/convert-word-to-latex-complete-c-guide-to-export-office-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 轉換為 LaTeX – 完整 C# 教學
 
 是否曾經需要**將 Word 轉換為 LaTeX**，卻在「Office Math」部分卡住？你並非唯一遇到這個問題的人。許多開發者在嘗試將 .docx 檔案中的方程式保留下來轉成 LaTeX 原始碼時，常會碰壁。好消息是，只要幾行 C# 程式碼搭配 Aspose.Words，就能自動化整個流程——不需要手動複製貼上。
@@ -202,8 +198,3 @@ Aspose.Words 支援傳統的 `.doc` 格式，但 `OfficeMathExportMode` 屬性�
 準備好進一步了嗎？試著把產生的 `.txt` 套入 LaTeX 範本，使用 `pdflatex` 自動編譯 PDF，或探索其他 Aspose 格式如 `SaveFormat.Pdf` 以一鍵產生 PDF。結合強大的函式庫與清晰的轉換策略，未來的可能性無限。
 
 祝程式開發順利，願你的方程式永遠正確呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

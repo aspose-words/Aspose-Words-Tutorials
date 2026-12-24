@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取和修改Word文档中的内容
-
 
 ## Aspose.Words for Python简介
 
@@ -150,14 +143,3 @@ Aspose.Words for Python 是一个多功能库，可让您轻松操作和修改 W
 ### 我可以将 Word 文档转换为哪些其他格式？
 
 Aspose.Words 支持转换为各种格式，如 PDF、HTML、EPUB 等。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

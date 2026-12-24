@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التنقل بين نطاقات المستندات للتحرير الدقيق
-
 
 ## مقدمة
 
@@ -159,14 +152,3 @@ pip install aspose-words
 ### أين يمكنني الوصول إلى وثائق Aspose.Words لـ Python؟
 
 للحصول على وثائق ومراجع مفصلة، قم بزيارة [هنا](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

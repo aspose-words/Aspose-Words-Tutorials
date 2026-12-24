@@ -35,10 +35,6 @@ title: How to create word document with a customized pie chart in C#
 url: /net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create word document with a customized pie chart in C#
 
 If you need to **create word document** programmatically, this tutorial shows you how to **insert pie chart** and customize its data labels using Aspose.Words for .NET. You will also learn how to **generate word file** that contains a fully styled chart, covering everything from project setup to saving the final document.
@@ -163,17 +159,10 @@ Try extending this tutorial by experimenting with different chart types (`ChartT
 
 Happy coding, and feel free to share your results or ask follow‑up questions in the comments!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Enregistrer le docx en PDF et détecter les polices manquantes avec Aspos
 url: /fr/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer docx en pdf & détecter les polices manquantes avec Aspose.Words
 
 Vous avez déjà eu besoin de **save docx as pdf** mais vous vous êtes inquiété que le PDF résultant puisse silencieusement remplacer des polices que vous n’avez pas ? Vous n'êtes pas seul. Dans de nombreuses pipelines d’entreprise, un avertissement de police manquante fait la différence entre un rapport à l’aspect professionnel et un fouillis illisible.  
@@ -193,8 +189,3 @@ Bon codage, et que vos PDFs s’affichent toujours avec les polices que vous ave
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Enregistrer PDF au format Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

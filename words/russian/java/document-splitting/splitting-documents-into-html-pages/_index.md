@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделение документов на HTML-страницы
-
 
 В этом подробном руководстве мы рассмотрим, как разбить документы на HTML-страницы с помощью Aspose.Words для Java. Aspose.Words — это мощный API Java, позволяющий разработчикам работать с документами Word программно. Мы проведем вас через весь процесс шаг за шагом, попутно предоставляя примеры исходного кода.
 
@@ -24,7 +17,6 @@
 
 - В вашей системе установлен Java Development Kit (JDK).
 - Библиотека Aspose.Words for Java. Вы можете скачать ее здесь [здесь](https://releases.aspose.com/words/java/).
-
 
 ## Введение
 
@@ -97,15 +89,4 @@ for (int i = 0; i < pages.size(); i++) {
 
 Подробную документацию и примеры кода можно найти на странице документации Aspose.Words for Java. [здесь](https://reference.aspose.com/words/java/).
 
-
 Теперь, когда у вас есть четкое понимание того, как разбить документы Word на HTML-страницы с помощью Aspose.Words для Java, вы можете начать внедрять эту функцию в свои проекты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

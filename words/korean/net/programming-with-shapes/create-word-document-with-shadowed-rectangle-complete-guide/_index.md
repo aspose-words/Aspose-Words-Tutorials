@@ -22,10 +22,6 @@ title: 그림자 사각형이 포함된 워드 문서 만들기 – 완전 가�
 url: /ko/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그림자 사각형이 있는 Word 문서 만들기 – 완전 가이드
 
 평범한 텍스트 페이지보다 조금 더 깔끔하게 보이는 **Word 문서 만들기**가 필요하셨나요? 보고서 템플릿이나 전단지를 만들 때, 은은한 그림자가 있는 간단한 사각형만 있으면 충분할 때가 있습니다. 이 튜토리얼에서는 사각형 도형을 삽입하고, 그림자를 켜고, 색상·흐림·오프셋을 커스터마이징하는 과정을 C#과 Aspose.Words를 사용해 단계별로 안내합니다.
@@ -162,8 +158,3 @@ A: 삽입 후 `rectangle.FillColor = Color.Transparent;`로 설정하면 됩니�
 - 파일을 저장해 배포 준비를 마쳤습니다.
 
 이제 Word 자동화 프로젝트에 시각적 멋을 더할 탄탄한 기반을 갖추었습니다. 더 좋은 아이디어가 있나요? 댓글로 남겨 주세요. 계속 이야기를 나눠요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

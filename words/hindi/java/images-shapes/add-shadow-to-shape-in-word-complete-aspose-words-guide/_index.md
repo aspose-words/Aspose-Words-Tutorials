@@ -20,10 +20,6 @@ title: Word में आकार में छाया जोड़ें –
 url: /hi/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में shape में शेडो जोड़ें – पूर्ण Aspose.Words गाइड
 
 क्या आपको कभी Word दस्तावेज़ में **shape में शेडो जोड़ने** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—डेवलपर्स अक्सर *Word में शेडो का रंग कैसे बदलें* पूछते हैं जब वे अतिरिक्त दृश्य प्रभाव चाहते हैं।  
@@ -246,8 +242,3 @@ System.Console.WriteLine($"Blur: {s.BlurRadius}, OffsetX: {s.OffsetX}, OffsetY: 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे टीम के साथ शेयर करें, Aspose.Words रेपो को स्टार दें, या अपने प्रयोगों के साथ टिप्पणी छोड़ें। खुश कोडिंग!  
 
 ![Word shape में नीला शेडो – shape में शेडो जोड़ने का उदाहरण](https://example.com/images/shape-shadow.png "shape में शेडो जोड़ने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

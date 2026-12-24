@@ -32,10 +32,6 @@ title: สร้างเอกสาร Word ว่างและเพิ่�
 url: /th/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word เปล่าและเพิ่มปุ่ม ActiveX (Java)
 
 หากคุณต้องการ **สร้างเอกสาร Word เปล่า** อย่างอัตโนมัติ คู่มือนี้จะแสดงวิธีทำด้วย Java และ Aspose.Words คุณยังจะได้เรียนรู้วิธี **เพิ่มปุ่ม ActiveX**, **ตั้งค่าคำบรรยายของปุ่ม**, และ **กำหนดขนาดของปุ่ม** เพื่อให้ควบคุมแสดงผลตามที่คุณคาดหวัง
@@ -193,8 +189,3 @@ public class ActiveXButtonDemo {
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมผืนผ้าพร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [เพิ่มลายน้ำในเอกสารโดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

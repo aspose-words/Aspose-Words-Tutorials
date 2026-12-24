@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書にシンプルな縦棒グラフを挿入する
 
 ## 導入
@@ -103,14 +97,3 @@ doc.Save(dataDir + "InsertSimpleColumnChart.docx");
 
 ### Aspose.Words for .NET に関するその他のリソースやサポートはどこで入手できますか?
 訪問 [Aspose.Words for .NET ドキュメント](https://reference.aspose.com/words/net/) 詳細なAPIリファレンスとサンプルについては、こちらをご覧ください。サポートについては、 [Aspose.Words フォーラム](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

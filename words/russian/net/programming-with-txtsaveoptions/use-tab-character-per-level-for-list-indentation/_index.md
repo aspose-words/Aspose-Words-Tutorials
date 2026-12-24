@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использовать символ табуляции на уровне для отступа списка
 
 ## Введение
@@ -133,14 +127,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseTabCharacterPerLevelForListInde
 
 ### Могу ли я использовать эти настройки при экспорте в другие форматы, такие как PDF или DOCX?
 Конкретные настройки символов табуляции применяются к текстовым файлам. Для форматов вроде PDF или DOCX вам нужно будет настроить параметры форматирования в этих форматах.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

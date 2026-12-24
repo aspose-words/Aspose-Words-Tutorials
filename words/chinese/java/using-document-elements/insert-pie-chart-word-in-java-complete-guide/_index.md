@@ -65,10 +65,6 @@ title: 在 Java 中插入饼图文字——完整指南
 url: /zh/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中插入饼图文字 – 完整指南
 
 如果您需要在 DOCX 文件中 **插入饼图文字**，本教程将向您展示如何使用 Aspose.Words for Java 完成此操作。您将看到从创建文档到自定义图表的完整工作流程，包括将切片炸开、将孔大小设置为零以及突出显示切片。
@@ -217,8 +213,3 @@ public class PieChartFormattingDemo {
 - [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
 - [使用 Word Chart API](/words/english/net/programming-with-charts/)
 - [在 Word 中使用 Aspose.Words for .NET 插入气泡图](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

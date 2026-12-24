@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie akapitu w dokumencie Word
 
 ## Wstęp
@@ -116,14 +110,3 @@ Oczywiście! Aspose.Words dla .NET obsługuje szeroki zakres opcji formatowania,
 
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację i pomoc?
 Możesz uzyskać dostęp do szczegółowej dokumentacji [Tutaj](https://reference.aspose.com/words/net/) i poszukaj wsparcia [Tutaj](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

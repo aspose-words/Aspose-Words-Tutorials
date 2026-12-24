@@ -34,10 +34,6 @@ title: كيفية تجميع الأشكال في Word باستخدام C# و Asp
 url: /ar/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تجميع الأشكال في Word باستخدام C# و Aspose.Words
 
 إذا كنت بحاجة إلى **group shapes in Word** برمجياً، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى كيفية إضافة مستطيل، إضافة إهليلج، ثم دمجهما في شكل مجموعة واحد باستخدام مكتبة Aspose.Words لـ .NET.
@@ -205,8 +201,3 @@ class Program
 
 - [إنشاء مجموعة شكل في مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إدراج أشكال في مستندات Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

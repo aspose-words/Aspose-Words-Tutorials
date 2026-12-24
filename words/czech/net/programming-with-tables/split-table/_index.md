@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělit tabulku
 
 ## Zavedení
@@ -128,14 +122,3 @@ Ano, Aspose.Words pro .NET podporuje operace i na vnořených tabulkách.
 
 ### Mohu tento proces automatizovat pro více dokumentů?
 Rozhodně! Můžete si vytvořit skript nebo aplikaci pro automatizaci procesu rozdělení tabulek pro více dokumentů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

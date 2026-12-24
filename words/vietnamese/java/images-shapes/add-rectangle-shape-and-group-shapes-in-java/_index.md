@@ -53,10 +53,6 @@ title: Thêm hình chữ nhật và nhóm các hình trong Java
 url: /vi/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình chữ nhật và nhóm các hình trong Java
 
 Nếu bạn cần **thêm hình chữ nhật** vào tài liệu Word bằng Java, hướng dẫn này sẽ đưa bạn qua các bước chi tiết. Bạn cũng sẽ học cách **đặt kích thước hình**, **nhóm nhiều hình**, và **đính kèm hình vào nhóm** mà không rời khỏi IDE.
@@ -240,8 +236,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Chèn hình chữ nhật trong Java – Nhóm và Định vị Hình](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [Cách tạo và chèn hình ellipse và hình chữ nhật bên trong một nhóm hình trong tài liệu Word bằng Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Tạo hình chữ nhật trong tài liệu Word bằng Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

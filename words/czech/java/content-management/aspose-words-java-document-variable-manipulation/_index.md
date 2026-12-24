@@ -71,10 +71,6 @@ url: /cs/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit šablonu faktury pomocí Aspose.Words pro Java
 
 V tomto tutoriálu **vytvoříte šablonu faktury** a naučíte se, jak **manipulovat proměnnými dokumentu** pomocí Aspose.Words pro Java. Ať už budujete fakturační systém, generujete dynamické zprávy nebo automatizujete tvorbu smluv, ovládnutí kolekcí proměnných vám umožní rychle a spolehlivě vkládat personalizovaná data do dokumentů Word.
@@ -249,12 +245,3 @@ A: Ano – kombinujte manipulaci s proměnnými s dávkovým zpracováním a spr
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Mistrovská manipulace s tabulkami v dokumentech Word pomocí Aspose.Words pro Java: Kompletní průvodce](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Automatizace podepisování dokumentů v Javě s Aspose.Words: Kompletní průvodce](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

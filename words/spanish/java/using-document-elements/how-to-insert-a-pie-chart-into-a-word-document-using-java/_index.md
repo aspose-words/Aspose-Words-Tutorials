@@ -53,10 +53,6 @@ title: Cómo insertar un gráfico de pastel en un documento de Word usando Java
 url: /es/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo insertar un gráfico circular en un documento Word usando Java
 
 Si necesitas **cómo insertar un gráfico circular** en un archivo Word, esta guía te lleva a través del proceso completo. Verás cómo **crear un gráfico circular en Word**, mostrar porcentajes en cada porción y agregar líneas guía para un aspecto pulido.
@@ -260,8 +256,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear un gráfico de columnas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Ocultar eje del gráfico en un documento Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Crear un gráfico de líneas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar fonte padrão ao renderizar
 
 ## Introdução
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 Seguindo essas etapas, você garante que seus documentos do Word sejam renderizados com uma fonte padrão específica, mantendo a consistência em diferentes plataformas. Isso pode ser particularmente útil para documentos amplamente compartilhados ou visualizados em sistemas com disponibilidade de fontes variada.
 
-
 ## Perguntas frequentes
 
 ### Por que especificar uma fonte padrão no Aspose.Words?
@@ -101,14 +94,3 @@ Sim, o Aspose.Words para .NET suporta uma ampla variedade de formatos de documen
 
 ### Onde posso obter suporte se tiver problemas?
 Você pode obter suporte da comunidade e dos desenvolvedores do Aspose no [Fórum de Suporte Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

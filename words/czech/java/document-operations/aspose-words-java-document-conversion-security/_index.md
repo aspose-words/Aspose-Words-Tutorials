@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí konverze a zabezpečení dokumentů s Aspose.Words v Javě
 
 ## Zavedení
@@ -206,13 +199,3 @@ A: Ujistěte se, že jste si nastavili heslo pomocí `saveOptions.setPassword()`
 
 **Otázka: Jak řeším problémy s načítáním šifrovaných dokumentů?**
 A: Při načítání dokumentu se ujistěte, že je použito správné heslo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Thay thế phông chữ Aspose – Cách cấu hình cài đặt phông c
 url: /vi/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay Thế Phông Chữ Aspose – Hướng Dẫn Toàn Diện Để Cấu Hình Cài Đặt Phông
 
 Bạn đã bao giờ gặp phải một tài liệu đột nhiên thay đổi phông chữ tùy chỉnh của mình thành một phông chữ chung chung chưa? Đó là **aspose font substitution** đang thực hiện công việc của nó — thay thế các phông chữ bị thiếu bằng phông chữ gần nhất mà nó có thể tìm thấy. Điều này tiện lợi, nhưng nếu bạn cần biết *chính xác* phông chữ nào đã được thay thế, bạn phải truy cập vào hệ thống cảnh báo của thư viện và tự cấu hình cài đặt phông chữ.
@@ -230,8 +226,3 @@ Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn hiển thị
 ---  
 
 ![Sơ đồ cho thấy Aspose.Words tải một tài liệu, gọi FontSettings, kích hoạt một callback cảnh báo, và xuất thông tin thay thế](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: How to insert shape and group multiple shapes using Aspose.Words Document
 url: /net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#
 
 If you need to know **how to insert shape** into a Word document with Aspose.Words, this guide shows you the exact steps. You’ll also learn how to **group multiple shapes** so they behave as a single object, and how to **insert rectangle shape** alongside other graphics.
@@ -209,17 +205,10 @@ This tutorial demonstrated **how to insert shape** into a Word document with Asp
 
 Feel free to experiment with different shape types, colors, and group transformations. When you’re ready, integrate the pattern into larger reporting or templating solutions to automate complex document layouts. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [How to group shapes in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ title: Как задать позицию кнопки в документе W
 url: /ru/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить позицию кнопки в документе Word с помощью Java
 
 Если вам нужно **установить позицию кнопки** внутри файла Word, это руководство покажет вам полное, исполняемое решение. Независимо от того, создаёте ли вы шаблон, требующий взаимодействия с пользователем, или автоматизируете форму, вы узнаете точно **как вставить кнопку** с помощью Aspose.Words for Java и управлять её размещением.
@@ -292,8 +288,3 @@ public class CommandButtonDemo {
 - [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Добавить поле формы выпадающего списка в документ Word с помощью Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Как загрузить документы Word с Aspose.Words Java: Полное руководство](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

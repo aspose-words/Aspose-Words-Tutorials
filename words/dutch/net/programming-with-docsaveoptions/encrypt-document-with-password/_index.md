@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document versleutelen met wachtwoord
 
 ## Invoering
@@ -112,14 +106,3 @@ Ja, door het document op te slaan zonder een wachtwoord op te geven, kunt u de b
 
 ### Hoe veilig is de encryptie die Aspose.Words biedt voor .NET?
 Aspose.Words voor .NET maakt gebruik van sterke encryptiestandaarden, waardoor uw documenten goed beschermd zijn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

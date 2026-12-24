@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klon Tabel Lengkap
 
 ## Perkenalan
@@ -133,14 +127,3 @@ Ya, setelah kloning, Anda dapat mengubah format tabel kloning menggunakan proper
 
 ### Apakah mungkin untuk mengkloning tabel dari format dokumen lain?
 Aspose.Words mendukung berbagai format, sehingga Anda dapat mengkloning tabel dari format seperti DOC, DOCX, dan RTF, asalkan didukung oleh Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

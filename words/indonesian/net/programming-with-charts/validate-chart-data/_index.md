@@ -83,23 +83,11 @@ og_description: Panduan langkah demi langkah untuk menambahkan diagram kolom, me
 og_image_alt: Panduan yang menunjukkan cara memvalidasi seri diagram dan titik data dalam dokumen Word menggunakan Aspose.Words untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi Seri Diagram dan Titik Data dalam Dokumen Word Menggunakan Aspose.Words untuk .NET
 Dalam tutorial ini Anda akan belajar cara menghasilkan dokumen Word yang berisi diagram kolom, menambahkan rangkaian data yang diinginkan secara programatis, dan memverifikasi bahwa diagram tersebut memiliki jumlah seri dan titik data yang diharapkan sebelum disimpan. Hal ini memastikan diagram yang Anda hasilkan lengkap dan akurat.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -142,12 +130,3 @@ A: Ganti konstanta `requiredPointsPerSeries` dengan pemeriksaan per‑seri (misa
 
 **Q: Jika saya memuat dokumen yang sudah berisi diagram dengan seri yang sudah terisi sebelumnya, apakah saya masih perlu menghapusnya?**  
 A: Hanya jika seri yang ada akan menyebabkan `chartObj.Series.Count` melebihi `requiredSeriesCount` yang diharapkan; jika tidak, Anda dapat mempertahankannya dan menyesuaikan `requiredSeriesCount` agar sesuai dengan jumlah seri aktual yang ingin Anda validasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

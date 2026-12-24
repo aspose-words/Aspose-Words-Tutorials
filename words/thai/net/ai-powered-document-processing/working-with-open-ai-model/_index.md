@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับโมเดล AI แบบเปิด
 
 ## การแนะนำ
@@ -152,14 +146,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีอัน�
 
 ### มีการทดลองใช้ Aspose.Words ฟรีหรือไม่  
 ใช่ คุณสามารถเข้าถึงรุ่นทดลองใช้งานฟรีของ Aspose.Words ได้ผ่านทาง [เว็บไซต์](https://releases-aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

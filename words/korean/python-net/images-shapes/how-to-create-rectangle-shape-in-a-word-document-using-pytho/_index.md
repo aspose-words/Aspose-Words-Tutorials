@@ -35,10 +35,6 @@ title: Python을 사용하여 Word 문서에 사각형 도형 만들기
 url: /ko/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용하여 Word 문서에 사각형 도형 만들기
 
 Word 파일에 **사각형 도형**을 만들어야 한다면, 이 가이드는 완전하고 실행 가능한 솔루션을 제공합니다. 도형을 추가하고, 그림자 효과를 적용하고, 블러를 조정한 뒤 **도형이 포함된 Word 저장** 방법을 보여줍니다. 결과 파일은 Microsoft Word 또는 호환 뷰어에서 열 수 있습니다.
@@ -195,12 +191,6 @@ print(f"Document saved to {output_path}")
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

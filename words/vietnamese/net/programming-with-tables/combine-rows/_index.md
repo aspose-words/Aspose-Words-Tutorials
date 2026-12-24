@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết hợp các hàng
 
 ## Giới thiệu
@@ -121,14 +115,3 @@ Hoàn toàn có thể! Bạn có thể tạo một tập lệnh để tự độ
 ### Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?
 
 Các [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8) là nơi tuyệt vời để nhận trợ giúp và tìm giải pháp cho những vấn đề phổ biến.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

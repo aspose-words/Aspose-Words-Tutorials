@@ -35,10 +35,6 @@ title: Cách tạo tài liệu Word có biểu đồ tròn tùy chỉnh trong C#
 url: /vi/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word với biểu đồ tròn tùy chỉnh trong C#
 
 Nếu bạn cần **tạo tài liệu word** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách **chèn biểu đồ tròn** và tùy chỉnh nhãn dữ liệu của nó bằng Aspose.Words for .NET. Bạn cũng sẽ học cách **tạo file word** chứa một biểu đồ được định dạng đầy đủ, bao gồm mọi thứ từ thiết lập dự án đến lưu tài liệu cuối cùng.
@@ -165,14 +161,8 @@ Chúc bạn lập trình vui vẻ, và đừng ngại chia sẻ kết quả ho�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

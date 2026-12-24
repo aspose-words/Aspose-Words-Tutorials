@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ผนวกเอกสาร
-
 
 ## การแนะนำ
 
@@ -108,14 +101,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีอัน�
 ### 5. ฉันสามารถผนวกเอกสารที่มีรูปแบบที่แตกต่างกันได้หรือไม่
 
 ใช่ Aspose.Words รองรับรูปแบบต่างๆ และคุณสามารถผนวกเอกสารที่มีรูปแบบต่างๆ เช่น DOCX, DOC, RTF เป็นต้น
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

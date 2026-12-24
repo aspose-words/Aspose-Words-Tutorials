@@ -21,10 +21,6 @@ title: Save DOCX as Markdown with Aspose.Words for Java – Complete Guide
 url: /java/document-conversion-and-export/how-to-save-markdown-from-word-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save DOCX as Markdown with Aspose.Words for Java – Complete Guide
 
 Ever wondered **how to save markdown** from a Word document without losing any of those embedded pictures? You're not the only one. In many projects—documentation sites, static blogs, or automated pipelines—we need to turn a `.docx` into clean Markdown while keeping the visual assets intact.  
@@ -168,9 +164,3 @@ You now have a complete, copy‑and‑paste‑ready solution that shows **how to
 Ready for the next step? Try converting a batch of files in a loop, or integrate this code into a CI pipeline that generates documentation automatically. If you’re curious about other formats—HTML, PDF, or plain text—Aspose.Words supports them with a similar pattern, so you can expand this workflow without learning a new API.
 
 Happy coding, and may your Markdown always render beautifully!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

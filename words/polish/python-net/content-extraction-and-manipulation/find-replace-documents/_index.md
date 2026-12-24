@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaawansowane techniki znajdowania i zamieniania w dokumentach Word
-
 
 ## Wprowadzenie do zaawansowanych technik znajdowania i zamieniania w dokumentach Word
 
@@ -127,14 +120,3 @@ Tak, możesz używać symboli wieloznacznych i wyrażeń regularnych do wykonywa
 ### Czy mogę zamieniać tekst i jednocześnie śledzić wprowadzane zmiany?
 
 Tak, możesz śledzić zmiany za pomocą `revision` funkcja Aspose.Words. Pozwala śledzić wszystkie modyfikacje wprowadzone do dokumentu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesindeki Satır Yer İmlerini Çözme
 
 ## giriiş
@@ -142,9 +138,3 @@ Kod, karışıklığı çözme işleminin yanlışlıkla başka bir yer iminin s
 ### Bu yaklaşımı kullanmanın herhangi bir sınırlaması var mı?
 
 Bu yaklaşım, yer imlerinin tablo hücreleri içinde iyi tanımlandığını varsayar. Yer imleri hücrelerin dışına veya beklenmeyen konumlara yerleştirilirse, karışıklığı çözme işlemi istendiği gibi çalışmayabilir.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

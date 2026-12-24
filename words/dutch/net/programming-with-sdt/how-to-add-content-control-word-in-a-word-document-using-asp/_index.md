@@ -50,10 +50,6 @@ title: Hoe een inhoudsbesturingselement toevoegen aan een Word‑document met As
 url: /nl/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een content control word toe te voegen aan een Word‑document met Aspose.Words
 
 Als je een **content control word** aan een Word‑bestand moet toevoegen, laat deze tutorial je precies zien hoe je dat doet met de Aspose.Words for .NET‑bibliotheek. Of je nu een formulier‑achtig document maakt of gegevensinvoer automatiseert, je leert **hoe je een content control** maakt die de ID van een werknemer in één stap vastlegt.
@@ -152,8 +148,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

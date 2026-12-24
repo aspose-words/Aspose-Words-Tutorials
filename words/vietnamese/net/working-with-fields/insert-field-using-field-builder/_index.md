@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Trường Sử Dụng Trình Tạo Trường
 
 ## Giới thiệu
@@ -125,14 +119,3 @@ Bạn có thể cập nhật một trường bằng cách sử dụng `Update` p
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Words ở đâu?
 Nếu có bất kỳ câu hỏi hoặc hỗ trợ nào, hãy truy cập diễn đàn hỗ trợ Aspose.Words [đây](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

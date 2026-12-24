@@ -41,10 +41,6 @@ title: Utwórz DocumentConfig w Javie – Śledź brakujące czcionki za pomocą
 url: /pl/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz DocumentConfig w Javie – Śledź brakujące czcionki w Aspose.Words
 
 **Utwórz DocumentConfig w Javie**, aby monitorować ostrzeżenia o podstawianiu czcionek podczas ładowania dokumentu Word. Zastanawiałeś się kiedyś, dlaczego niektóre znaki wyglądają dziwnie po otwarciu pliku DOCX? Najprawdopodobniej oryginalna czcionka nie jest zainstalowana na komputerze i Aspose.Words cicho ją zamienia. W tym samouczku pokażemy dokładnie, jak **śledzić brakujące czcionki**, aby nigdy nie zostać zaskoczonym nieoczekiwanym glifem.
@@ -226,8 +222,3 @@ Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają 
 - [Używanie czcionek w Aspose.Words dla Java](/words/english/java/using-document-elements/using-fonts/)
 - [Dostosowywanie kolorów motywu i czcionek w Aspose.Words Java: Kompletny przewodnik](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Jak tworzyć dokumenty PDF za pomocą Aspose.Words dla Java | API przetwarzania dokumentów](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

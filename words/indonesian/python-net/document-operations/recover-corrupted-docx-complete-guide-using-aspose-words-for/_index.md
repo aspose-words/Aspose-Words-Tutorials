@@ -50,10 +50,6 @@ title: Pulihkan DOCX yang Rusak – Panduan Lengkap Menggunakan Aspose.Words unt
 url: /id/python/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan DOCX Rusak – Panduan Lengkap Menggunakan Aspose.Words untuk Python
 
 Pernah mencoba membuka file **recover corrupted docx** dan mendapat peringatan “file is damaged” yang menakutkan? Anda tidak sendirian—dokumen office sering rusak lebih sering daripada yang kami akui, terutama setelah shutdown mendadak atau gangguan jaringan. Kabar baik? Dengan Aspose.Words untuk Python Anda tidak hanya dapat menyelamatkan konten tetapi juga mengubahnya, misalnya **export Word to Markdown** atau **convert equations to LaTeX**.
@@ -230,15 +226,9 @@ Ada skenario lain yang ingin Anda jelajahi? Tinggalkan komentar, dan mari terusk
 
 ![Contoh pemulihan docx rusak](/images/recover-corrupted-docx.png "Tangkapan layar yang menampilkan dokumen yang dipulihkan dan ekspor Markdown")
 
-
 ## What Should You Learn Next?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [cara memulihkan docx – panduan C# untuk file Word yang rusak](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
 - [Convert docx to markdown – Panduan Langkah‑per‑Langkah C#](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

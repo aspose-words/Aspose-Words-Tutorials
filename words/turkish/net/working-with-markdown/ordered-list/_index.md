@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sıralı Liste
 
 ## giriiş
@@ -103,14 +97,3 @@ Evet, aynı liste biçimini kullanarak numaralandırmaya devam edebilirsiniz. As
 
 ### Liste formatını nasıl kaldırabilirim?  
 Liste biçimini şu şekilde çağırarak kaldırabilirsiniz: `ListFormat.RemoveNumbers()`Bu, liste öğelerini tekrar normal paragraflara dönüştürecektir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

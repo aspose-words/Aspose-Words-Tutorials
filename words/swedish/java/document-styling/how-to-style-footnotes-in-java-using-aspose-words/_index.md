@@ -49,10 +49,6 @@ title: Hur man formaterar fotnoter i Java med Aspose.Words
 url: /sv/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man formaterar fotnoter i Java med Aspose.Words
 
 Om du behöver formatera fotnoter i ett Word‑dokument med Java visar den här guiden **hur man formaterar fotnoter** med Aspose.Words. Du kommer att lära dig hur du ändrar fotnotseparatorn, redigerar formateringen av fotnotseparatorn och sparar det modifierade dokumentet i några tydliga steg.
@@ -241,8 +237,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man sparar dokument som pdf med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Hur man ändrar cellramar i tabeller – Aspose.Words för Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [Hur man lägger till vattenstämpel – Dokumentkonvertering och export med Aspose.Words för Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

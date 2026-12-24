@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Celopmaak wijzigen
 
 ## Invoering
@@ -123,14 +117,3 @@ Aspose.Words voor .NET is ontworpen voor .NET-talen zoals C#, maar er zijn ook v
 
 ### Waar kan ik meer gedetailleerde documentatie vinden?
 De volledige documentatie vindt u hier [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

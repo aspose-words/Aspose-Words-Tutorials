@@ -22,10 +22,6 @@ title: ตัวเลือกการโหลดของ Aspose – โห�
 url: /th/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวเลือกการโหลดของ Aspose – โหลด DOCX ด้วยการตั้งค่าแบบอักษรแบบกำหนดเอง
 
 เคยสงสัยไหมว่าจะโหลดไฟล์ DOCX ใน C# อย่างไรโดยไม่เจอปัญหาแบบอักษรหาย? คุณไม่ได้เป็นคนเดียว **Aspose Load Options** ให้คุณควบคุมวิธีการเปิดเอกสาร Word อย่างละเอียด ตั้งค่าการใช้แบบอักษรแบบกำหนดเองและแม้กระทั่งตรวจจับแบบอักษรที่หายไปก่อนที่มันจะกลายเป็นปัญหา
@@ -262,8 +258,3 @@ First paragraph text: This is the first line of my DOCX file.
 ต่อจากนี้คุณสามารถสำรวจหัวข้อที่เกี่ยวข้องเช่นการแปลง **load word document** ไปเป็น PDF การเพิ่มลายน้ำ หรือการประมวลผลหลายไฟล์ในโฟลเดอร์เดียว รูปแบบเดียวกัน—สร้าง `LoadOptions` แนบ callback แล้วเรียก `new Document(...)`—ทำงานได้ทั่วทั้ง API ของ Aspose.Words
 
 มีคำถามเกี่ยวกับกรณีขอบเฉพาะ เช่นการจัดการภาษาขวา‑ซ้ายหรือไฟล์ DOCX ที่เข้ารหัส? แสดงความคิดเห็นหรือดูเอกสาร Aspose.Words เพื่อศึกษาเชิงลึกเพิ่มเติม ขอให้สนุกกับการเขียนโค้ดและขอให้เอกสารของคุณแสดงผลตามที่ต้องการเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

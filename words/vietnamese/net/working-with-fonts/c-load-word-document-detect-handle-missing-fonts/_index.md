@@ -22,10 +22,6 @@ title: c# tải tài liệu Word – phát hiện và xử lý phông chữ thi�
 url: /vi/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Phát hiện & Xử lý Phông chữ thiếu
 
 Bạn đã bao giờ cần **c# load word document** và tự hỏi liệu mọi phông chữ có hiển thị đúng không? Bạn không phải là người duy nhất. Các phông chữ thiếu là thủ phạm âm thầm có thể biến một báo cáo được định dạng hoàn hảo thành một mớ hỗn độn.  
@@ -204,8 +200,3 @@ Các bước tiếp theo bạn có thể khám phá:
 - **Tích hợp với ASP.NET Core:** Cung cấp một endpoint API nhận tệp Word, chạy quy trình phát hiện, và trả về báo cáo JSON.
 
 Hãy thử những ý tưởng này, và bạn sẽ trở thành người được tin cậy nhất về việc hiển thị tài liệu ổn định trong đội ngũ. Chúc lập trình vui vẻ, và mong rằng các phông chữ của bạn luôn được tìm thấy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

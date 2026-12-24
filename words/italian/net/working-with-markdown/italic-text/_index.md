@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testo in corsivo
 
 ## Introduzione
@@ -97,14 +91,3 @@ Assolutamente! Usa lo stesso `DocumentBuilder` tecniche per formattare il testo 
 
 ### Cosa succede se voglio rendere il testo in corsivo utilizzando un colore o una dimensione di carattere specifici?
 È possibile impostare proprietà aggiuntive come `builder.Font.Size = 14;` O `builder.Font.Color = Color.Red;` per personalizzare ulteriormente l'aspetto del testo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

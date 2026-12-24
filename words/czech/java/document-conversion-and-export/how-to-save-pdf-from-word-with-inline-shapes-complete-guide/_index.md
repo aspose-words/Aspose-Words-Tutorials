@@ -48,10 +48,6 @@ title: Jak uložit PDF z Wordu s vloženými tvary – kompletní průvodce
 url: /cs/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit PDF z Wordu s vloženými tvary – Kompletní průvodce
 
 Už jste se někdy zamysleli nad tím, **jak uložit PDF** ze souboru Word, aniž byste ztratili rozvržení plovoucích obrázků? Nejste v tom sami. V mnoha aplikacích pro reportování nebo fakturaci se tyto plovoucí tvary – například textová pole, popisky nebo dekorativní ikony – často po kliknutí na „Uložit jako PDF“ posunou.  
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

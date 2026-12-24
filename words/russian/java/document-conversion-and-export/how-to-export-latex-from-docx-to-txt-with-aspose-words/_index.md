@@ -49,10 +49,6 @@ title: Как экспортировать LaTeX из DOCX в TXT с помощ�
 url: /ru/java/document-conversion-and-export/how-to-export-latex-from-docx-to-txt-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать LaTeX из DOCX в TXT с помощью Aspise.Words
 
 Когда‑то задумывались **как экспортировать LaTeX** из документа Word, не теряя красивых уравнений? Вы не одиноки — разработчики постоянно спрашивают *как экспортировать LaTeX*, когда им нужна чистая, индексируемая версия отчёта в виде простого текста.  
@@ -222,17 +218,10 @@ Aspose.Words потоково записывает вывод, но вы мож�
 
 Есть вопросы? Оставляйте комментарий или открывайте issue в репозитории Aspose.Words на GitHub. Приятного кодинга — и пусть ваши уравнения всегда безупречно рендерятся в LaTeX!
 
-
 ## Что стоит изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Как создать обычный текстовый файл с помощью Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Конвертация docx в markdown – экспорт уравнений в LaTeX с Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Как экспортировать LaTeX из Word: конвертировать DOCX в Markdown и сохранить как PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

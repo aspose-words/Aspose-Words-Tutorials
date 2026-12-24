@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Word Belgesinden Vba Makrolarını Oku
 
 ## giriiş
@@ -145,14 +139,3 @@ Aspose.Words for .NET, Word sürümlerinin geniş bir yelpazesiyle uyumludur ve 
 
 ### Aspose.Words for .NET'i nereden satın alabilirim?  
 Aspose.Words for .NET'i şu adresten satın alabilirsiniz: [resmi satın alma sayfası](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

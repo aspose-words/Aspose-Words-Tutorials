@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ασφάλεια Εγγράφων με Προηγμένες Τεχνικές Προστασίας
-
 
 ## Εισαγωγή
 
@@ -45,7 +38,6 @@ doc = aw.Document("document.docx")
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Κρυπτογράφηση περιεχομένων εγγράφων
 
@@ -100,14 +92,3 @@ doc.first_section.headers_footers.first_header.paragraphs.add(watermark)
 ### Πώς μπορώ να αφαιρέσω μόνιμα ευαίσθητες πληροφορίες από ένα έγγραφο;
 
 Χρησιμοποιήστε τη λειτουργία επεξεργασίας για να αφαιρέσετε οριστικά ευαίσθητες πληροφορίες από ένα έγγραφο.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

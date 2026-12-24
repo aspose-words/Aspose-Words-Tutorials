@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come ottimizzare il caricamento di PDF in Java con Aspose.Words: tutorial sull'omissione delle immagini
 
 ## Introduzione
@@ -162,14 +155,3 @@ Valuta la possibilità di esplorare altre funzionalità di Aspose.Words per funz
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/words/10)
 
 Sfruttando Aspose.Words per Java, puoi ottimizzare l'elaborazione dei PDF e migliorare le prestazioni delle applicazioni. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

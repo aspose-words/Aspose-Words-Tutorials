@@ -30,10 +30,6 @@ title: วิธีบันทึกเอกสารพร้อมสี่�
 url: /th/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเอกสารพร้อมสี่เหลี่ยมเงา – คู่มือเต็มสำหรับ Python
 
 เคยสงสัย **วิธีบันทึกเอกสาร** ที่มีสี่เหลี่ยมเงาสวยงามหรือไม่? บางทีคุณอาจกำลังสร้างตัวสร้างรายงานและต้องการความโดดเด่นทางภาพ—​คุณไม่ได้อยู่คนเดียว ในบทแนะนำนี้เราจะเดินผ่าน **วิธีเพิ่มเงา** ให้กับรูปทรง, **วิธีสร้างสี่เหลี่ยม**, **วิธีใช้เงา**, และสุดท้าย **วิธีตั้งค่าความทึบ** ก่อนที่เราจะ **บันทึกเอกสาร** จริง ๆ
@@ -207,8 +203,3 @@ print(f"Document saved successfully at: {output_file}")
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

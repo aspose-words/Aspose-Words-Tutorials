@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document du propriétaire
 
 ## Introduction
@@ -122,14 +116,3 @@ Oui, tant que le nœud appartient à un document, vous pouvez modifier ses propr
 
 ### Que se passe-t-il si j’ajoute un nœud à un autre document ?  
 Un nœud ne peut appartenir qu'à un seul document. Si vous essayez de l'ajouter à un autre document, vous devrez créer un nouveau nœud dans ce nouveau document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

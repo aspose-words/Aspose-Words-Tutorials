@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Titkosított Word-dokumentum ellenőrzése
 
 ## Titkosított Word-dokumentum ellenőrzése az Aspose.Words for .NET használatával
@@ -82,14 +76,3 @@ Igen, letölthetsz egy ingyenes próbaverziót innen [itt](https://releases.aspo
 
 ### Hol találok további példákat és dokumentációt?
 Átfogó dokumentációt és példákat talál a következő címen: [Aspose.Words .NET dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

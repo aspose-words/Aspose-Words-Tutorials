@@ -23,10 +23,6 @@ title: Как загрузить DOCX в C# – Полное руководст�
 url: /ru/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить DOCX в C# – Полное руководство
 
 Когда‑то задумывались **как загрузить docx**‑файлы в .NET‑приложении, не теряя волосы из‑за отсутствующих шрифтов? Вы не одиноки. Во многих реальных проектах Word‑документ приходит с набором пользовательских шрифтов, которые не установлены на сервере, и всё ломается или выглядит ужасно.  
@@ -238,8 +234,3 @@ Aspose.Words переключится на первый шрифт, содерж
 ---
 
 ![Диаграмма, показывающая, как загрузить docx с пользовательскими настройками шрифтов](/images/how-to-load-docx.png "пример загрузки docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

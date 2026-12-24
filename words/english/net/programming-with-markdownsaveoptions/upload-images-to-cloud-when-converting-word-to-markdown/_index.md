@@ -22,10 +22,6 @@ title: Upload Images to Cloud When Converting Word to Markdown
 url: /net/programming-with-markdownsaveoptions/upload-images-to-cloud-when-converting-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upload Images to Cloud When Converting Word to Markdown
 
 Ever needed to **upload images to cloud** while turning a Word file into markdown? You're not the only one—developers constantly juggle document conversion and asset management, and doing both in one smooth flow can feel like chasing a moving target.  
@@ -240,8 +236,3 @@ Running the program with `sample.docx` that contains two pictures will produce:
   ![Image 1](https://myaccount.blob.core.windows.net/images/image001.png)
   ![Image 2
   ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

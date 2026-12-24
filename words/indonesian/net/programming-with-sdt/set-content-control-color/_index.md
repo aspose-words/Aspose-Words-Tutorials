@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Warna Kontrol Konten
 
 ## Perkenalan
@@ -102,14 +96,3 @@ Aspose.Words tidak secara langsung mendukung penanganan peristiwa untuk SDT. Nam
 ### Apakah mungkin untuk menghapus SDT dari dokumen?
 
 Ya, Anda dapat menghapus SDT dengan menelepon `Remove()` metode pada node induk SDT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

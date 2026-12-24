@@ -37,10 +37,6 @@ title: DOCX में फुटनोट स्पेसिंग बदले�
 url: /hi/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX में फुटनोट स्पेसिंग बदलें – पूर्ण गाइड
 
 क्या आपको कभी Word दस्तावेज़ में **फुटनोट स्पेसिंग बदलने** की ज़रूरत पड़ी है लेकिन शुरू करने के बारे में अनिश्चित रहे हैं? आप अकेले नहीं हैं। चाहे आप थीसिस को परिपूर्ण कर रहे हों या अनुबंध में थोड़ा बदलाव कर रहे हों, फुटनोट सेपरेटर को सही ढंग से सेट करना बड़ा अंतर ला सकता है।  
@@ -221,8 +217,3 @@ implementation 'com.aspose:aspose-words:24.9'
 - [Word दस्तावेज़ में एशियन पैराग्राफ स्पेसिंग और इंडेंट बदलें](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [एशियन पैराग्राफ स्पेसिंग और इंडेंट बदलें](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [एशियन पैराग्राफ स्पेसिंग और इंडेंट बदलें](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Pulihkan File Word yang Rusak – Panduan Lengkap Mengatur Mode Pemulihan
 url: /id/net/programming-with-loadoptions/recover-damaged-word-file-complete-guide-to-setting-recovery/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memulihkan File Word Rusak – Panduan Lengkap Menetapkan Recovery Mode
 
 Pernah membuka file **Word** yang tidak dapat dimuat karena rusak? Anda tidak sendirian. Skenario **recover damaged word file** muncul terus-menerus—baik karena crash, sinkronisasi jaringan yang buruk, atau macro yang nakal. Kabar baiknya? Dengan recovery mode yang tepat, Anda sering dapat mengembalikan dokumen tersebut tanpa perbaikan manual.
@@ -259,15 +255,8 @@ Silakan modifikasi contoh, tambahkan logging, atau bungkus logika ke dalam layan
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

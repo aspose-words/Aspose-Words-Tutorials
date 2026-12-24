@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση ετικετών δομημένων εγγράφων (SDT) στο Aspose.Words για Java
-
 
 ## Εισαγωγή στη χρήση ετικετών δομημένων εγγράφων (SDT) στο Aspose.Words για Java
 
@@ -248,14 +241,3 @@ doc.save("ModifiedMultiSectionDocument.docx");
 ### Τι είναι οι Επαναλαμβανόμενες Ενότητες στα SDT;
 
 Οι Επαναλαμβανόμενες Ενότητες σε SDT σάς επιτρέπουν να δημιουργείτε πίνακες με δυναμικά δεδομένα, όπου οι γραμμές μπορούν να επαναληφθούν με βάση τα αντιστοιχισμένα δεδομένα XML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

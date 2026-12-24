@@ -35,10 +35,6 @@ title: Hogyan szétválasszuk a szeletet egy Word-diagramon, és testre szabjuk 
 url: /hu/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan robbantsuk szét a szeletet egy Word diagramon és testre szabjuk megjelenését
 
 Ha **how to explode slice**-t kell végrehajtania egy Word diagramon, ez az útmutató pontosan megmutatja, hogyan. Akár értékesítési prezentációt, akár pénzügyi jelentést készít, a kördiagram szeletének szétrobbanása vagy a fánk lyukának módosítása kiemelheti a legfontosabb adatokat. Az alábbi szakaszokban megtanulja, hogyan **modify chart in Word**, **explode pie chart slice**, **change doughnut chart size**, és **customize pie chart word** dokumentumokat használja az Aspose.Words for Java segítségével.
@@ -221,8 +217,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
 - [Diagram tengely elrejtése Word dokumentumban](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Buborékdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invoegen van een keuzelijst met invoervak in een Word-document
 
 ## Invoering
@@ -127,14 +121,3 @@ Ja, Aspose.Words ondersteunt verschillende formuliervelden, zoals tekstvakken, s
 
 ### Waar kan ik meer documentatie vinden?  
 Gedetailleerde documentatie vindt u op de [Aspose.Words documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

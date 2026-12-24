@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ पृष्ठों को छवियों के रूप में प्रस्तुत करना
-
 
 ## जावा के लिए Aspose.Words का परिचय
 
@@ -101,14 +94,3 @@ for (int pageIndex = 0; pageIndex < doc.getPageCount(); pageIndex++) {
 ### मैं अधिक दस्तावेज और उदाहरण कहां पा सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण और उदाहरणों के लिए, Aspose.Words for Java API संदर्भ पर जाएँ [यहाँ](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

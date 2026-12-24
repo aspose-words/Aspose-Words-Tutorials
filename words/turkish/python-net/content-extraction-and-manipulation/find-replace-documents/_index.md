@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgelerinde Gelişmiş Bul ve Değiştir Teknikleri
-
 
 ## Word Belgelerinde Gelişmiş Bul ve Değiştir Tekniklerine Giriş
 
@@ -127,14 +120,3 @@ Evet, gelişmiş bul ve değiştir işlemlerini gerçekleştirmek için joker ka
 ### Yapılan değişiklikleri takip ederken metni değiştirebilir miyim?
 
 Evet, değişiklikleri kullanarak takip edebilirsiniz. `revision` Aspose.Words'ün özelliği. Belgede yapılan tüm değişiklikleri takip etmenizi sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

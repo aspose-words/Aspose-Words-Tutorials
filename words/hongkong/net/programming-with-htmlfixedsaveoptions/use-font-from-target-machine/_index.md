@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用目標機器的字體
 
 ## 介紹
@@ -119,15 +113,3 @@ System.Diagnostics.Process.Start(dataDir + "WorkingWithHtmlFixedSaveOptions.UseF
 
 ### 我可以進一步自訂 HTML 輸出嗎？
 絕對地！這 `HtmlFixedSaveOptions` 此類別提供了各種屬性來客製化 HTML 輸出。探索 [文件](https://reference.aspose.com/words/net/) 所有可用選項。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

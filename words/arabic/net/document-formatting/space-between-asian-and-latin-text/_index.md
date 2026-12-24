@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # المسافة بين النص الآسيوي واللاتيني في مستند Word
 
 ## مقدمة
@@ -111,14 +105,3 @@ Aspose.Words لـ .NET مكتبة فعّالة تُمكّن المطورين م�
 ### أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 
 يمكنك الحصول على الدعم من مجتمع Aspose على [المنتديات](https://forum.aspose.com/c/words/8). لديهم مجتمع مفيد وفريق دعم مخصص لمساعدتك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

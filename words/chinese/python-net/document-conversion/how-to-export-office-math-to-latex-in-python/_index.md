@@ -34,10 +34,6 @@ title: 如何在 Python 中将 Office 数学公式导出为 LaTeX
 url: /zh/python/document-conversion/how-to-export-office-math-to-latex-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中将 Office Math 导出为 LaTeX
 
 如果您需要将 Office Math 导出为 LaTeX，本指南将展示如何使用 Aspose.Words for Python 从 Word 导出公式。您将看到一个完整、可运行的示例，将包含 Office Math 对象的 `.docx` 文件转换为纯文本 LaTeX 代码。
@@ -185,7 +181,6 @@ if __name__ == "__main__":
     OUTPUT_PATH = "
 ```
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术进行扩展。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
@@ -193,8 +188,3 @@ if __name__ == "__main__":
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save docx as txt – Export Equations to LaTeX with Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

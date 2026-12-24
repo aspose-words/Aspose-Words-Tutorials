@@ -24,10 +24,6 @@ title: Αποθήκευση εγγράφου ως TXT – Μετατροπή DOC
 url: /el/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως TXT – Μετατροπή DOCX σε Κείμενο με LaTeX
 
 Έχετε ποτέ χρειαστεί να **save document as txt** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε τα μαθηματικά ανέπαφα; Δεν είστε μόνοι. Σε πολλά έργα—σκεφτείτε pipelines data‑science ή static‑site generators—θα θέλετε μια έκδοση plain‑text ενός αρχείου Word, και επίσης θέλετε οι εξισώσεις να επιβιώσουν από τη μετατροπή.  
@@ -223,8 +219,3 @@ namespace DocxToTxtConverter
 ## Συμπέρασμα
 
 Μόλις δείξαμε πώς να **save document as txt**, **convert docx to txt**, και **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

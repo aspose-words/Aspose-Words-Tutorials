@@ -36,10 +36,6 @@ title: C# का उपयोग करके Word में आयताका�
 url: /hi/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में C# का उपयोग करके आयताकार आकार डालें – पूर्ण गाइड
 
 यदि आपको C# का उपयोग करके Word दस्तावेज़ में **आयताकार आकार डालना** है, तो यह ट्यूटोरियल आपको बिल्कुल वही दिखाता है। आप सीखेंगे **Word में आकारों को समूहित करने** का तरीका, **दस्तावेज़ को docx के रूप में सहेजना**, और **Builder का उपयोग** कैसे करें ताकि कोड साफ़ और रखरखाव योग्य हो।
@@ -222,8 +218,3 @@ class Program
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह आकार बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में आकार डालें](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words के साथ Word में आयताकार आकार बनाएं – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

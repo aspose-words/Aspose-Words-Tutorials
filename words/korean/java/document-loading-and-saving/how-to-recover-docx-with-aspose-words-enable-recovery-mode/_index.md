@@ -22,10 +22,6 @@ title: Aspose.Words로 docx 복구하기 – 복구 모드 활성화
 url: /ko/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words로 DOCX 파일 복구하기 – 복구 모드 활성화
 
 파일이 열리지 않을 때 **docx 복구 방법**을 고민해 본 적 있나요? 클라이언트가 만든 보고서가 뷰어를 충돌시키거나, 네트워크 오류로 워드 문서가 절반만 저장된 경우일 수도 있습니다. 이런 순간에 페이지를 일일이 다시 만들고 싶지는 않겠죠—더 좋은 방법이 있습니다.
@@ -204,8 +200,3 @@ public class RecoveryModeDemo {
 이제 **복구 모드 활성화 방법**을 알았으니, 자동 이메일 첨부 파일 스캐너, 배치 마이그레이션 도구, 사용자 업로드 서비스 등 어떤 문서 처리 파이프라인에도 이 로직을 통합할 수 있습니다. 다음 단계로 `RecoveryWarning` 상세 정보를 탐색하거나 PDF·다른 Office 형식까지 확장해 보세요.
 
 추가 질문이 있나요? 댓글을 남기고 코드를 실험해 보세요. 즐거운 복구 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

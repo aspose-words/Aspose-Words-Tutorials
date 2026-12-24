@@ -52,10 +52,6 @@ title: Come eseguire il mail merge di un documento con Aspose.Words
 url: /it/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire il mail merge di un documento con Aspose.Words
 
 Se hai bisogno di **eseguire il mail merge** dei dati in un modello Word, questa guida ti mostra una soluzione completa end‑to‑end. Imparerai a creare file di documenti uniti, a sostituire placeholder in blocco e a dividere un grande DOCX per intestazione, tutto con l'API LowCode di Aspose.Words.
@@ -258,8 +254,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to replace placeholders in docx files with Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [How to Merge Multiple DOCX Files Using Aspose.Words for Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

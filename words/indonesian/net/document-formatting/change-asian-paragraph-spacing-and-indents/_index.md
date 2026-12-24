@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Spasi Paragraf Asia dan Indentasi dalam Dokumen Word
 
 ## Perkenalan
@@ -115,15 +109,3 @@ Tentu saja! Anda dapat mengulang koleksi dokumen dan menerapkan pengaturan ini s
 
 ### Bagaimana jika saya mengalami masalah atau memiliki pertanyaan?
 Jika Anda mengalami masalah atau memiliki pertanyaan lebih lanjut, [Forum dukungan Aspose.Words](https://forum.aspose.com/c/words/8) adalah tempat yang tepat untuk mencari bantuan.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

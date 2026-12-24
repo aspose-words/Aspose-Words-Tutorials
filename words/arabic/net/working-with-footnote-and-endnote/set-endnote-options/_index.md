@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين خيارات التعليقات الختامية
 
 ## مقدمة
@@ -100,14 +94,3 @@ Aspose.Words for .NET هي مكتبة فعّالة لمعالجة مستندات
 
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Words لـ .NET؟
 تتوفر وثائق مفصلة على [توثيق Aspose.Words لـ .NET](https://reference.aspose.com/words/net/) صفحة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

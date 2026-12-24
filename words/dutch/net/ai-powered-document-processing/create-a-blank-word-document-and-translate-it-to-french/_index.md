@@ -34,10 +34,6 @@ title: Maak een leeg Word‑document en vertaal het naar het Frans
 url: /nl/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word-document en vertaal het naar het Frans
 
 Als je een **leeg Word-document** moet maken en vervolgens **tekst naar het Frans** moet vertalen, laat deze gids je zien hoe je beide kunt doen met Aspose.Words AI in slechts een paar regels C#. Je krijgt een Word‑bestand dat een Rich‑Text StructuredDocumentTag bevat en een Franse vertaling van elke invoertekst.
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak Word-document met Aspose.Words voor .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Maak een meerpagina‑Word‑document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
 - [Maak en style een Word‑document in Aspose.Words voor .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

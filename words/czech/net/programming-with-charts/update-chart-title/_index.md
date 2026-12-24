@@ -64,23 +64,11 @@ og_description: Naučte se nastavit vlastní název grafu a řídit zobrazení l
 og_image_alt: Průvodce ukazující kód, který aktualizuje název grafu a přepíná legendu v dokumentu Word pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizujte název grafu a přepněte viditelnost legendy ve Wordu pomocí Aspose.Words pro .NET
 Tento tutoriál ukazuje, jak programově upravit graf v dokumentu Word pomocí Aspose.Words pro .NET. Naučíte se vložit sloupcový graf, nahradit jeho název textem poskytnutým uživatelem a řídit viditelnost a překrytí legendy podle uživatelských preferencí. Tyto kroky vám umožní dynamicky přizpůsobit prezentaci grafu bez ruční úpravy.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -120,12 +108,3 @@ A: Ano — `InsertChart` vrací `Shape`, který by měl obsahovat graf, ale 
 
 **Q: Mohu legendu umístit jinam než na pravou stranu?**  
 A: Rozhodně; přiřaďte libovolnou hodnotu z výčtu `LegendPosition` (např. `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) do `chartLegend.Position`, abyste legendu podle potřeby přemístili.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

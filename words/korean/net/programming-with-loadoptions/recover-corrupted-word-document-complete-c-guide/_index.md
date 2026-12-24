@@ -22,10 +22,6 @@ title: 손상된 워드 문서 복구 – 완전한 C# 가이드
 url: /ko/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 Word 문서 복구 – 완전한 C# 가이드
 
 손상된 Word 문서를 **복구**하려고 시도했지만 벽처럼 보이는 오류가 나타난 적이 있나요? 혼자가 아닙니다. 많은 프로젝트에서 .docx 파일이 가장 필요할 때 손상되어 나타나고, 일반적인 “파일을 읽을 수 없습니다” 메시지는 막다른 길처럼 느껴집니다. 좋은 소식은? Aspose.Words는 **손상된 docx** 파일을 예외를 발생시키지 않고 열 수 있는 내장 방식을 제공합니다.
@@ -240,8 +236,3 @@ First paragraph: This is the first line of the recovered document.
 특정 손상 패턴 처리에 대한 추가 질문이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
 ![Recover corrupted Word document process](/images/recover-corrupted-word-document.png "Diagram showing the recover corrupted word document flow from loading to saving a repaired file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

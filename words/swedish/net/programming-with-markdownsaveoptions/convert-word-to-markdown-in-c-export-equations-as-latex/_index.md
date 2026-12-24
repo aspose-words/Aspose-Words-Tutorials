@@ -23,10 +23,6 @@ title: Konvertera Word till Markdown i C# – Exportera ekvationer som LaTeX
 url: /sv/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word to Markdown – Full Step‑by‑Step Guide
 
 Har du någonsin undrat hur du **konverterar Word till Markdown** utan att förlora den avancerade matematiken du har lagt timmar på att skriva? Du är inte ensam. Många utvecklare stöter på problem när de behöver en ren Markdown‑fil **och** en ren‑text‑version som fortfarande bevarar ekvationer som LaTeX.  
@@ -123,8 +119,3 @@ E = mc^2
 ```
 
 Alla ekvationer är nu i LaTeX, redo att inkluderas i en Jupyter‑notebook eller någon LaTeX‑medveten pipeline.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

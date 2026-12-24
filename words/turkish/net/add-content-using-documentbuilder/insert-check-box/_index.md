@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET ile bir Word belgesine Check Box Form Field ekleyin
 Bu öğretici, yeni bir Word belgesi oluşturmayı ve Aspose.Words for .NET'in DocumentBuilder'ını kullanarak bir onay kutusu form alanı eklemeyi gösterir. Adımları izleyerek, etkileşimli öğeyi eklemek ve ardından belgeyi bir dosyaya kaydetmek için gereken kesin kodu göreceksiniz. Programlı olarak basit form‑etkin Word dosyaları oluşturmanın hızlı bir yoludur.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Önce belgeyi yükleyin (ör. `Document doc = new Document(\"Existing.docx\")
 
 **Q: Belge kaydedildikten sonra eklenen onay kutusunun durumunu nasıl okuyabilirim?**
 A: Form alanını `doc.Range.FormFields[\"CheckBox\"]` ile alın ve `Checked` özelliğini inceleyerek işaretli olup olmadığını kontrol edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

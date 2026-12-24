@@ -22,10 +22,6 @@ title: حفظ المستند بصيغة PDF باستخدام Java – دليل A
 url: /ar/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف PDF باستخدام Java – دليل Aspose الكامل
 
 هل احتجت يومًا إلى **save document as pdf** لكنك لم تكن متأكدًا أي مكتبة ستوفر لك السرعة والدقة معًا؟ لست وحدك—المطورون يطرحون باستمرار سؤال *how to convert docx to pdf* دون فقدان تفاصيل التخطيط.
@@ -207,8 +203,3 @@ public class DocxToPdfConverter {
 هل تواجه سيناريو تحويل معقد أو خطأ لا تستطيع إصلاحه؟ اترك تعليقًا، وسنقوم بحل المشكلة معًا. برمجة سعيدة، واستمتع بملفات PDF التي أنشأتها حديثًا!  
 
 ![مخطط سير عمل حفظ المستند كملف PDF](https://example.com/images/save-document-as-pdf.png "مخطط سير عمل حفظ المستند كملف PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

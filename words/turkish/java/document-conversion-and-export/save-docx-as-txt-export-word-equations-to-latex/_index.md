@@ -24,10 +24,6 @@ title: docx'i txt olarak kaydet – Word denklemlerini LaTeX'e dışa aktar
 url: /tr/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx dosyasını txt olarak kaydet – Word denklemlerini LaTeX'e dışa aktar
 
 Word'de zahmetle yazdığınız matematiği kaybetmeden **docx dosyasını txt olarak kaydetmeyi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, denklemleri okunabilir tutarak bir Word dosyasını düz metne dökmek istiyor ve geleneksel kopyala‑yapıştır yöntemi sadece sembolleri bozuyor.  
@@ -211,8 +207,3 @@ Daha fazlasını mı arıyorsunuz?
 Bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da Aspose'un resmi dokümantasyonuna bakın—beklenmedik derecede kapsamlı ve onlarca gerçek senaryo içeriyor.
 
 Kodlamaktan keyif alın ve zengin Word dosyalarını hafif, LaTeX‑hazır metinlere dönüştürmenin sadeliğinin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

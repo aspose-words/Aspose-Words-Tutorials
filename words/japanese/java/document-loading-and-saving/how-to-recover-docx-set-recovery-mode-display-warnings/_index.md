@@ -22,10 +22,6 @@ title: DOCX の回復方法 – 回復モードの設定と警告の表示
 url: /ja/java/document-loading-and-saving/how-to-recover-docx-set-recovery-mode-display-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX の回復方法 – 復元モードの設定と警告の表示
 
 **DOCX** ファイルを開いたときに文字化けや段落が欠落しているのを見たことがありますか？ それは、作業時間を失わずに *DOCX を復元する方法* を考え始める瞬間です。 良いニュースは、Aspose.Words for Java が組み込みの復元モードを提供しており、問題を検出し、正常な部分を保持し、何が問題だったかまで教えてくれることです。
@@ -201,8 +197,3 @@ Word は自動修復を試みますが、詳細を隠すことが多いです。
 次のステップは、`RECOVER_WITH_WARNINGS` を `RECOVER_SILENTLY` に置き換えて大量ジョブで試すか、警告リストを監視システムに統合することです。 また、**ドキュメント保護** や **フォーマット変換** といった他の Aspose.Words 機能も同じ復元設定を尊重しますので、ぜひ探求してみてください。
 
 ドキュメントの回復や他の Office フォーマットの取り扱い、Aspose.Words の設定調整についてさらに質問があればコメントを残してください。 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

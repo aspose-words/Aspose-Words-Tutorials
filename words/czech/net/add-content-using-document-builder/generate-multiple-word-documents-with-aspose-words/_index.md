@@ -54,10 +54,6 @@ title: Vytvořte více dokumentů Word pomocí Aspose.Words
 url: /cs/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování více dokumentů Word pomocí Aspose.Words
 
 Pokud potřebujete **generovat více dokumentů Word** v C#, Aspose.Words poskytuje stručné API, které odstraňuje boilerplate při práci se soubory. Ať už budujete fakturační systém nebo potřebujete vytvořit sadu personalizovaných dopisů, tento průvodce vám ukáže, jak **vytvořit faktury ze šablony** a **hromadně generovat soubory Word** pomocí několika řádků kódu.
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidání a vložení obsahu do dokumentů Word pomocí Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Kombinace více souborů Word pomocí Aspose.Words pro Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [Použití formátování řádků v dokumentech Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

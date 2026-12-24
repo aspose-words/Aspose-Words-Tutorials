@@ -22,10 +22,6 @@ title: خيارات التحميل في Aspose – تحميل DOCX مع إعدا
 url: /ar/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات التحميل في Aspose – تحميل DOCX بإعدادات خطوط مخصصة
 
 هل تساءلت يوماً كيف يمكنك تحميل ملف DOCX في C# دون الوقوع في مشكلة الخطوط المفقودة؟ لست وحدك. **خيارات التحميل في Aspose** تمنحك القدرة على التحكم تماماً في طريقة فتح مستند Word، مما يتيح لك ضبط إعدادات خطوط مخصصة وحتى اكتشاف الخطوط المفقودة قبل أن تصبح مشكلة.
@@ -262,8 +258,3 @@ First paragraph text: This is the first line of my DOCX file.
 من هنا يمكنك استكشاف مواضيع ذات صلة مثل **تحويل مستند Word إلى PDF**، إضافة علامات مائية، أو معالجة دفعات من الملفات في مجلد. النمط نفسه—إنشاء `LoadOptions`، إرفاق ردود نداء، ثم استدعاء `new Document(...)`—يعمل عبر كامل API الخاص بـ Aspose.Words.
 
 هل لديك أسئلة حول حالة خاصة، مثل التعامل مع اللغات من اليمين إلى اليسار أو ملفات DOCX المشفرة؟ اترك تعليقًا أو راجع وثائق Aspose.Words للمزيد من التفاصيل. برمجة سعيدة، ولتظهر مستنداتك دائمًا كما هو مقصود!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

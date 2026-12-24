@@ -22,10 +22,6 @@ title: Uložit docx jako txt – Exportovat matematiku do LaTeXu pomocí Aspose.
 url: /cs/net/programming-with-txtsaveoptions/save-docx-as-txt-export-math-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako txt – Export matematiky do LaTeXu pomocí Aspose.Words
 
 Už jste někdy potřebovali **uložit docx jako txt**, ale obávali se, že vaše složité rovnice zmizí? Nejste v tom sami — vývojáři se neustále ptají: „Jak převést docx na txt, aniž by se ztratila matematika?“ Dobrou zprávou je, že Aspose.Words to dělá hračkou. Pouhých několik řádků C# vám umožní **převést docx na txt** a mít každý objekt Office Math vykreslený jako LaTeX.
@@ -182,8 +178,3 @@ Nyní víte, jak **uložit docx jako txt** a přitom zachovat každou rovnici ja
 Co dál? Vyzkoušejte výměnu `OfficeMathExportMode` za `Unicode`, pokud potřebujete matematiku v prostém textu, nebo přesměrujte vygenerovaný `.txt` do generátoru statických stránek pro tvorbu dokumentace. Můžete také dávkově zpracovat celý adresář Word souborů pomocí jednoduché smyčky `foreach` — ideální pro automatizované reportingové pipeline.
 
 Máte otázky ohledně **jak exportovat matematiku** v jiných formátech, nebo potřebujete pomoc s integrací do služby ASP.NET Core? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

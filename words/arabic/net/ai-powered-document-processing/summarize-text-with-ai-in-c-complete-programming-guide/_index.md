@@ -35,10 +35,6 @@ title: تلخيص النص باستخدام الذكاء الاصطناعي في
 url: /ar/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تلخيص النص باستخدام الذكاء الاصطناعي في C# – دليل برمجة كامل
 
 هل تساءلت يومًا كيف **تلخيص النص باستخدام الذكاء الاصطناعي** دون مغادرة بيئة التطوير المتكاملة الخاصة بك؟ ربما لديك مجموعة من التقارير بصيغة *.docx* وتحتاج إلى ملخص تنفيذي سريع. الخبر السار هو أنه يمكنك القيام بكل ذلك في C# — تحميل مستند Word، استدعاء ملخص AI، وطباعة نظرة عامة من خمس جمل مرتبة.
@@ -282,8 +278,3 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 - [مستند Word - البحث واستبدال النص](/words/english/net/find-and-replace-text/)
 - [النطاقات الحصول على نص في مستند Word](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [نسخ النص المعلَّم في مستند Word](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

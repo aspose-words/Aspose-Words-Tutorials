@@ -20,10 +20,6 @@ title: Hur man lägger till skugga i C# – Komplett programmeringsguide
 url: /sv/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till skugga i C# – Komplett programmeringsguide
 
 Hur man lägger till skugga i C# är ett vanligt behov när du vill att dina grafik ska poppa ut från sidan. I den här handledningen går vi igenom exakt hur du ställer in en formes skugga, inklusive hur du sätter skuggavstånd, justerar suddighet och väljer rätt färg.  
@@ -248,8 +244,3 @@ Nu när du behärskar grunderna, prova att experimentera:
 Varje variation förstärker samma kärnkoncept, så du blir bekväm med att anpassa skuggor för alla scenarier.  
 
 Har du fler frågor? Lämna en kommentar, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

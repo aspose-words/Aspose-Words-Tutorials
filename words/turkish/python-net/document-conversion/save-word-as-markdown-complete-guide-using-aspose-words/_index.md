@@ -32,10 +32,6 @@ title: Word'ü Markdown Olarak Kaydet – Aspose.Words Kullanarak Tam Rehber
 url: /tr/python/document-conversion/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydet – Tam Aspose.Words Öğreticisi
 
 Hiç **Word'ü Markdown olarak kaydetmenin** o şık denklemleri kaybetmeden nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Geliştiriciler, bir DOCX dosyasında matematik olduğunda sık sık bir duvara çarpar; geleneksel dönüştürücüler formülleri resimlere ya da düz metne indirger. İyi haber? Aspose.Words ile **Word'ü Markdown olarak kaydedebilir** ve her denklemi temiz LaTeX sözdiziminde tutabilirsiniz.
@@ -205,8 +201,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [docx'i markdown'a dönüştür – Aspose.Words ile Matematik Denklemlerini LaTeX'e Aktar](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word Görsellerini Kaydet – Aspose ile Word'ü Markdown'a Dönüştür](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

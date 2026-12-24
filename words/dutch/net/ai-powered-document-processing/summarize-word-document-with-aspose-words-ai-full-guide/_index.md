@@ -57,10 +57,6 @@ title: Samenvatten van Word-document met Aspose.Words AI – Volledige gids
 url: /nl/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samenvatten Word-document met Aspose.Words AI – Volledige gids
 
 Heb je ooit **samenvatten Word-document** inhoud moeten doen zonder zelf regels te kopiëren en plakken? Je bent niet de enige. In deze gids lopen we je stap voor stap door een schone, end‑to‑end manier om **samenvatten Word-document** bestanden te gebruiken met Aspose.Words AI, en we laten je ook zien hoe je **set API key environment** variabelen kunt **instellen** zodat de engine kan communiceren met OpenAI of Google. Aan het einde kun je **extract summary from report** bestanden in slechts een paar regels C#.
@@ -297,8 +293,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

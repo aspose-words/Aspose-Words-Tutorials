@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimiser la gestion des documents HTML avec Aspose.Words Java : un guide complet
 
 Exploitez la puissance d'Aspose.Words pour Java pour rationaliser vos tâches de traitement de documents, de la gestion efficace des ressources à l'optimisation des performances. Ce guide vous montrera comment gérer efficacement les ressources externes et améliorer les temps de chargement.
@@ -220,14 +213,3 @@ Voici quelques scénarios réels dans lesquels ces fonctionnalités peuvent êtr
 Pour garantir des performances optimales :
 - **Optimiser la gestion des ressources :** Chargez uniquement les ressources essentielles et stockez-les localement lorsque cela est nécessaire.
 - **Surveiller les temps de chargement :** Utilisez des rappels de progression pour alerter les utilisateurs des longs délais de traitement, vous permettant ainsi d'optimiser davantage.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

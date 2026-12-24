@@ -28,10 +28,6 @@ title: 在 Java 中註冊警告回呼 – 完整程式設計指南
 url: /zh-hant/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中註冊警告回呼 – 完整程式指南
 
 是否曾經需要 **註冊警告回呼** 卻不確定如何捕捉缺少字型的問題？你並不孤單。當文件依賴自訂字型時，靜默的字型替換會破壞版面，而唯一可靠的偵測方式就是監聽警告。本指南將示範一個實用解決方案，不僅 **註冊警告回呼**，還能在字型靜默失效前 **偵測缺少的字型**。
@@ -235,8 +231,3 @@ Document loaded and saved successfully.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

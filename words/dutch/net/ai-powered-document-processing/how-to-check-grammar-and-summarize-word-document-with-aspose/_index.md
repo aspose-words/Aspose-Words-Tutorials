@@ -26,10 +26,6 @@ title: Hoe grammatica te controleren en een Word‑document samen te vatten met 
 url: /nl/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe grammatica te controleren en een Word‑document samen te vatten met Aspose.Words AI
 
 Heb je je ooit afgevraagd **hoe grammatica te controleren** in een Word‑document zonder je bestand naar een externe dienst te sturen? Misschien moet je ook snel een samenvatting voor een rapport halen – klinkt als een klassiek ontwikkelaarsdilemma, toch? In deze tutorial lossen we beide problemen in één keer op: we gebruiken Aspose.Words AI om **grammatica te controleren**, daarna **het Word‑document samen te vatten**, alles vanuit een eenvoudige C# console‑app.
@@ -254,8 +250,3 @@ Je hebt nu een solide, end‑to‑end voorbeeld van **how to check grammar** in 
 Klaar voor de volgende stap? Probeer het lokale endpoint te vervangen door een cloud‑gebaseerd model, experimenteer met aangepaste prompts voor meer gedetailleerde samenvattingen, of koppel de grammaticacontrole aan een automatische correctieroutine. De mogelijkheden zijn eindeloos wanneer je Aspose.Words combineert met moderne AI.
 
 Veel plezier met coderen, en vergeet niet je resultaten te delen in de reacties! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

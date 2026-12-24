@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Odtsaveoptions
 
 تُعد دروس Aspose.Words لـ .NET موردًا قيّمًا لتعلم كيفية التعامل مع ميزات البرنامج والاستفادة منها بالكامل في مشاريع التطوير الخاصة بك. يشرح لك هذا الدرس خطوة بخطوة استخدام فئة OdtSaveOptions لحفظ مستندات Word وتحويلها إلى صيغة ODT (نص مفتوح المصدر). ستتعلم كيفية تحديد خيارات النسخ الاحتياطي المختلفة، مثل ضغط الصور، وإدارة الخطوط، وخيارات تنسيق النص، وغيرها.
@@ -25,14 +19,3 @@
 | العنوان | الوصف |
 | --- | --- |
 | [وحدة القياس](./measure-unit/) |تعرف على كيفية تكوين ميزة وحدة القياس في Aspose.Words لـ .NET للحفاظ على تنسيق المستند أثناء تحويل ODT. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

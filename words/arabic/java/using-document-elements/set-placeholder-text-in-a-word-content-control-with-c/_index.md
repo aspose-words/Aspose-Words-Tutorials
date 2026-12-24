@@ -38,10 +38,6 @@ title: تعيين نص العنصر النائب في عنصر تحكم محتو
 url: /ar/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين نص العنصر النائب في عنصر تحكم محتوى Word باستخدام C#
 
 إذا كنت بحاجة إلى **تعيين نص العنصر النائب** في مستند Word برمجيًا، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. باستخدام Aspose.Words for .NET يمكنك إنشاء علامة مخصصة، وإدراج عنصر تحكم نص عادي، وإضافة عنصر نائب إلى العلامة بحيث يكون المستند جاهزًا لإدخال المستخدم.
@@ -234,8 +230,3 @@ namespace WordPlaceholderDemo
 - [إنشاء مستند Word برمجيًا – إضافة عنصر تحكم محتوى وعنصر نائب](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [تعيين نص العنصر النائب في Aspose.Words – دليل C# كامل](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [إنشاء مستند Word جديد وإدراج عنصر تحكم محتوى في C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

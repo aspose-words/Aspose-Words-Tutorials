@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw obiekt OLE jako ikonę za pomocą strumienia
 
 ## Wstęp
@@ -105,14 +99,3 @@ Metoda wyrzuci wyjątek. Upewnij się, że ścieżki do plików są poprawne, ab
 
 ### Czy możliwe jest powiązanie osadzonego obiektu zamiast jego osadzania?
 Tak, Aspose.Words pozwala na wstawianie połączonych obiektów OLE, które odwołują się do pliku bez osadzania jego zawartości.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

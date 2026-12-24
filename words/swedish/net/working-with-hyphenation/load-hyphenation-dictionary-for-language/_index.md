@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda bindestrecksordlista för språk
 
 ## Introduktion
@@ -117,14 +111,3 @@ Aspose.Words stöder att spara dokument i olika format, inklusive PDF, DOCX, DOC
 ### Behöver jag en licens för att använda Aspose.Words?
 
 Ja, Aspose.Words kräver en licens för full funktionalitet. Du kan köpa en licens. [här](https://purchase.aspose.com/buy) eller skaffa ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

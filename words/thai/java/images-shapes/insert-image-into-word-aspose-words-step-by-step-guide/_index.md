@@ -52,10 +52,6 @@ title: แทรกรูปภาพลงใน Word – คู่มือข
 url: /th/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกรูปภาพลงใน Word – คู่มือ Aspose.Words ขั้นตอนโดยขั้นตอน
 
 เคยสงสัย **วิธีแทรกรูปภาพลงใน Word** ขณะยังคงไฟล์เป็นระเบียบหรือไม่? บางทีคุณอาจต้องการโลโก้ที่ควรซ่อนไว้จนกว่าจะมีคนเปิดเผยอย่างชัดเจน ในบทแนะนำนี้เราจะสาธิตให้คุณเห็นขั้นตอน—วิธีแทรกรูปภาพลงในเอกสาร Word แล้วซ่อนรูปร่างเพื่อไม่ให้รกเลย์เอาต์  
@@ -204,8 +200,6 @@ shape.setHidden(true);
 
 ด้านล่างเป็นคลาส Java ที่สมบูรณ์และเป็นอิสระซึ่งคุณสามารถคัดลอก‑วางไปยัง IDE ใดก็ได้ รวมถึงการนำเข้า, การจัดการข้อผิดพลาด, และขั้นตอนการตรวจสอบ
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -213,8 +207,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

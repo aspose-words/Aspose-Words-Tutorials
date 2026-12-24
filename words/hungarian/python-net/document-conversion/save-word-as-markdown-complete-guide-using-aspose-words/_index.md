@@ -32,10 +32,6 @@ title: Word mentése Markdown formátumba – Teljes útmutató az Aspose.Words 
 url: /hu/python/document-conversion/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése Markdown formátumba – Teljes Aspose.Words útmutató
 
 Valaha is elgondolkodtál, hogyan **save Word as Markdown** anélkül, hogy elveszítenéd a csinos egyenleteket? Nem vagy egyedül. A fejlesztők gyakran akadnak el, amikor egy DOCX fájl matematikát tartalmaz, és a szokásos konvertálók a képleteket képekké vagy egyszerű szöveggé lapítják. A jó hír? Az Aspose.Words segítségével **save Word as Markdown** és minden egyenletet tiszta LaTeX szintaxisban tarthatsz.
@@ -207,8 +203,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,23 +67,11 @@ og_description: Aprenda a definir um título de gráfico personalizado e control
 og_image_alt: Guia que mostra código que atualiza o título de um gráfico e alterna a legenda em um documento Word usando Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar o Título do Gráfico e Alternar a Visibilidade da Legenda no Word usando Aspose.Words
 Este tutorial mostra como modificar programaticamente um gráfico dentro de um documento Word com Aspose.Words for .NET. Você aprenderá a inserir um gráfico de colunas, substituir seu título por texto fornecido pelo usuário e controlar a visibilidade e a sobreposição da legenda com base nas preferências do usuário. Essas etapas permitem personalizar a apresentação do gráfico dinamicamente, sem edição manual.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -123,12 +111,3 @@ A: Sim—`InsertChart` retorna um `Shape` que deve conter um gráfico, mas verif
 
 **Q: Posso posicionar a legenda em outro lugar que não o lado direito?**  
 A: Com certeza; atribua qualquer valor do enum `LegendPosition` (por exemplo, `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) a `chartLegend.Position` para reposicionar a legenda conforme necessário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

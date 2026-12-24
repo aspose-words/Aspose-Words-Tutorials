@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ुटनोट कॉलम सेट करें
 
 ## परिचय
@@ -89,14 +83,3 @@ doc.Save(dataDir + "WorkingWithFootnotes.SetFootNoteColumns.docx");
 
 ### क्या मैं दस्तावेज़ को सहेजने से पहले परिवर्तनों का पूर्वावलोकन कर सकता हूँ?  
 हां, आप दस्तावेज़ का पूर्वावलोकन करने के लिए Aspose.Words के रेंडरिंग विकल्पों का उपयोग कर सकते हैं। हालाँकि, इसके लिए अतिरिक्त चरणों और सेटअप की आवश्यकता होती है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

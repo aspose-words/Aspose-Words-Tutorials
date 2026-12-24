@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή ενός μεμονωμένου σημείου δεδομένων γραφήματος σε ένα γράφημα
 
 ## Εισαγωγή
@@ -149,14 +143,3 @@ doc.Save(dataDir + "WorkingWithCharts.SingleChartDataPoint.docx");
 ### Είναι δυνατή η δημιουργία κίνησης σε σημεία δεδομένων στο γράφημα;
 
 Το Aspose.Words για .NET δεν υποστηρίζει κινούμενα σχέδια για σημεία δεδομένων γραφήματος. Ωστόσο, μπορείτε να δημιουργήσετε κινούμενα γραφήματα χρησιμοποιώντας άλλα εργαλεία και να τα ενσωματώσετε στα έγγραφά σας στο Word.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

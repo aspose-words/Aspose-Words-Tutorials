@@ -47,10 +47,6 @@ title: Word-document maken met Python – Gids voor het toevoegen van schaduw aa
 url: /nl/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-document maken met Python – Gids voor schaduw aan vorm toevoegen
 
 Heb je je ooit afgevraagd hoe je **Word document python** code kunt maken die niet alleen een vorm invoegt, maar er ook een strakke schaduw aan geeft? Je bent niet de enige. In veel rapporten, facturen of marketingflyers kan een subtiele schaduw een rechthoek laten lijken alsof hij van de pagina afkomt, waardoor er diepte ontstaat zonder extra grafische elementen.
@@ -211,8 +207,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

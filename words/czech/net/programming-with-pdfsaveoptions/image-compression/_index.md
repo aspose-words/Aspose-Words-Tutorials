@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komprese obrázků v dokumentu PDF
 
 ## Zavedení
@@ -119,7 +113,6 @@ Zde je výstupní PDF pojmenován `"WorkingWithPdfSaveOptions.PdfImageCompressio
 
 Zmenšení velikosti PDF dokumentů kompresí obrázků je zásadním krokem k optimalizaci výkonu a úložiště dokumentů. S Aspose.Words pro .NET máte k dispozici výkonné nástroje pro efektivní řízení komprese obrázků. Dodržováním kroků popsaných v tomto tutoriálu si můžete zajistit, aby vaše PDF dokumenty byly vysoce kvalitní a kompaktní. Ať už potřebujete základní nebo pokročilou kompresi, Aspose.Words poskytuje flexibilitu, která splní vaše potřeby.
 
-
 ## Často kladené otázky
 
 ### Co je komprese obrázků v PDF souborech?
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

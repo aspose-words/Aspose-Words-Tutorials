@@ -38,10 +38,6 @@ title: Hoe leidende lijnen toevoegen aan een taartdiagram in Java met de Chart A
 url: /nl/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe leiderlijnen toe te voegen aan een taartdiagram in Java met de Chart API
 
 Als je **leiderlijnen wilt toevoegen aan een taartdiagram** in Java, leidt deze gids je door het volledige proces. Je ziet hoe je een taartdiagram invoegt, een partitie explodeert voor nadruk, de kleur wijzigt, en uiteindelijk leiderlijnen inschakelt die het geëxplodeerde segment labelen.
@@ -212,8 +208,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een kolomdiagram te maken met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Datum‑tijdwaarden toevoegen aan as van een diagram](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Kolomdiagram invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Créer DocumentConfig en Java – Suivre les polices manquantes avec Aspo
 url: /fr/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer DocumentConfig en Java – Suivre les polices manquantes avec Aspose.Words
 
 **Créer DocumentConfig en Java** pour surveiller les avertissements de substitution de police lors du chargement d’un document Word. Vous vous êtes déjà demandé pourquoi certains caractères semblent étranges après l’ouverture d’un DOCX ? Il est fort probable que la police d’origine ne soit pas installée sur la machine, et Aspose.Words la remplace silencieusement. Dans ce tutoriel, nous vous montrons exactement comment **suivre les polices manquantes** afin de ne jamais être surpris par un glyphe errant.
@@ -227,8 +223,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Utiliser les polices dans Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
 - [Personnaliser les couleurs de thème et les polices dans Aspose.Words Java : Guide complet](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Comment créer des documents PDF avec Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Java'da içerik kontrolü ekleme ve yer tutucu metin ayarlama
 url: /tr/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da içerik denetimi ekleme, yer tutucu metin kelimesi ayarlama
 
 Bir Word dosyasında **how to insert content control** eklemeniz gerekiyorsa, bu öğretici size eksiksiz, çalıştırmaya hazır bir çözüm gösterir. Düzenlenebilir bir StructuredDocumentTag eklemeyi, ona anlamlı bir başlık vermeyi ve etiket boş olduğunda görünen **set placeholder text word** öğesini öğreneceksiniz.
@@ -183,8 +179,6 @@ Yer tutucu “Enter text here” açık gri renkte görünür. Kutunun içine t�
 
 ## Tam çözümün özeti
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
@@ -192,8 +186,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.Words ile Word belgesine içerik denetimi ekleme](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Boş Word belgesi oluşturma ve düz metin denetimi ekleme](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [Java ile DOCX Dosyasını Kaydetme – İçerik Denetimi Ekleme Kılavuzu](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

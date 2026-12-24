@@ -32,10 +32,6 @@ title: PDF-Dokument mit Schriftart‑Ersetzung in C# speichern – Vollständige
 url: /de/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Dokument mit Schriftart-Substitution in C# speichern – Komplettanleitung
 
 Haben Sie schon einmal versucht, ein **PDF-Dokument** aus einer Word‑Datei zu speichern, nur um festzustellen, dass die Schriften im fertigen PDF falsch aussehen? Sie sind nicht allein – Schriftart‑Mismatches sind ein häufiges Ärgernis, besonders wenn die Zielmaschine die Original‑Schriftarten nicht installiert hat.  
@@ -233,17 +229,10 @@ class Program
 
 Programm starten, `vf.pdf` öffnen – und Sie sehen die neue Schrift überall dort, wo das ursprüngliche *MyFont* vorkam.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Embed Subset Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Embed Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图表中勾选多线标签对齐
 
 ## 介绍
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## 步骤 1：设置文档目录
 
 首先，我们需要指定文档目录的路径。这是Word文档的保存位置。
-
 
 让我们定义文档目录的路径。替换 `"YOUR DOCUMENT DIRECTORY"` 使用您想要保存文档的实际路径。
 
@@ -133,14 +126,3 @@ Aspose 提供 [免费试用](https://releases.aspose.com/) 您可以用它来评
 ### Aspose.Words for .NET 的系统要求是什么？
 
 Aspose.Words for .NET 需要 .NET 环境。具体的系统要求请参见 [文档](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

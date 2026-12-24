@@ -48,10 +48,6 @@ title: Aspose.Words에서 그림자 설정 방법 – Python 예제
 url: /ko/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words – Python 예제에서 그림자 설정 방법
 
 Word 도형에 **그림자를 설정하는 방법**을 문서를 직접 열지 않고도 궁금해 본 적 있나요? 여러분만 그런 것이 아닙니다—보고서를 자동화하거나 브랜드 일관성을 유지하는 템플릿을 만들 때 많은 개발자가 이 문제에 부딪힙니다. 좋은 소식은? Aspose.Words for Python을 사용하면 몇 줄의 코드만으로 도형의 그림자, 불투명도, 흐림 정도 및 거리 등을 조정할 수 있습니다.
@@ -261,8 +257,3 @@ if __name__ == "__main__":
 
 - [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

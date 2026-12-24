@@ -25,10 +25,6 @@ title: Включение предупреждений о шрифтах в Aspo
 url: /ru/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включение предупреждений о шрифтах в Aspose.Words – Полное руководство по C#  
 
 Задумывались когда‑нибудь, почему документ Word внезапно выглядит иначе после программной загрузки? **Enable Font Warnings** и вы сразу узнаете, когда Aspose.Words заменяет отсутствующий шрифт на запасной. В этом руководстве мы пройдем практический пример, который не только ловит эти замены, но и объясняет *почему* они происходят.
@@ -165,8 +161,3 @@ loadOptions.FontSettings.SubstitutionSettings.FontSubstitutes.AddSubstitutes(
 - **Экспериментируйте с различными форматами документов** (`.doc`, `.rtf`, `.html`), чтобы увидеть, как каждый обрабатывает отсутствующие шрифты.  
 
 Есть вопросы или необычный сценарий? Оставьте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

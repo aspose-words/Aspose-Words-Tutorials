@@ -22,10 +22,6 @@ title: Aspose ロードオプション – カスタムフォント設定で DOC
 url: /ja/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Load Options – カスタムフォント設定で DOCX をロードする
 
 C# で DOCX ファイルをロードする際に、フォントが見つからない問題に悩んだことはありませんか？ あなただけではありません。**Aspose Load Options** は、Word ドキュメントの開き方を正確に制御できる機能を提供し、カスタムフォント設定を行ったり、問題になる前に欠落フォントを検出したりできます。
@@ -262,8 +258,3 @@ First paragraph text: This is the first line of my DOCX file.
 ここからは、**load word document** の PDF 変換や透かしの追加、フォルダー内の多数のファイルをバッチ処理するなど、関連トピックを探求できます。同じパターン（`LoadOptions` を作成し、コールバックを添付し、`new Document(...)` を呼び出す）は Aspose.Words API 全体で機能します。
 
 右から左への言語や暗号化された DOCX ファイルの処理など、特定のエッジケースに関する質問がありますか？ コメントを残すか、Aspose.Words のドキュメントで詳しく調べてみてください。コーディングを楽しんで、ドキュメントが常に意図通りにレンダリングされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

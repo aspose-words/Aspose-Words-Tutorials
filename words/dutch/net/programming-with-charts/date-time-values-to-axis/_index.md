@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datum- en tijdwaarden toevoegen aan de as van een grafiek
 
 ## Invoering
@@ -134,14 +128,3 @@ U kunt de grafiekgegevens dynamisch bijwerken door de reeks- en aseigenschappen 
 ### Waar kan ik meer gedetailleerde documentatie vinden voor Aspose.Words voor .NET?
 
 Meer gedetailleerde documentatie vindt u hier [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

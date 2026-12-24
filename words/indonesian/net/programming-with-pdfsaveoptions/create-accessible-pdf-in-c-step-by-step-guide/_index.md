@@ -23,11 +23,6 @@ title: Buat PDF yang Aksesibel di C# – Panduan Langkah demi Langkah
 url: /id/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Aksesibel di C# – Panduan Langkah‑per‑Langkah
 
 Pernah perlu **membuat PDF yang aksesibel** dari aplikasi C# tetapi tidak yakin harus mulai dari mana? Menurut pengalaman saya, tantangan terbesar adalah memastikan PDF mematuhi standar PDF/UA sambil tetap terlihat persis seperti dokumen asli.  
@@ -267,8 +262,3 @@ Kami baru saja **membuat PDF yang aksesibel** dalam C# dari awal, mempelajari ca
 * Bangun konten Anda dengan objek tingkat tinggi Aspose (headings, tables) agar perpustakaan menangani tagging secara otomatis.  
 
 Selanjutnya, Anda mungkin ingin mengeksplorasi menambahkan gambar dengan teks alternatif, menyematkan font yang kompatibel dengan PDF/UA, atau mengotomatisasi pemrosesan batch ratusan laporan. Semua skenario tersebut mengikuti pola yang sama seperti yang kami jelaskan—cukup sesuaikan opsi penyimpanan atau pohon tag sesuai kebutuhan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

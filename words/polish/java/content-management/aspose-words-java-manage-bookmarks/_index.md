@@ -75,10 +75,6 @@ url: /pl/java/content-management/aspose-words-java-manage-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj zakładki w Wordzie przy użyciu Aspose.Words dla Java: wstawianie, aktualizacja i usuwanie
 
 ## Wprowadzenie
@@ -326,11 +322,3 @@ Here are some real‑world scenarios where **add bookmarks word** shines:
 - [Dodaj kontrolkę treści w dokumencie Word przy użyciu Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [wyodrębnij hiperłącza word java – Mistrz zarządzania hiperłączami z Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

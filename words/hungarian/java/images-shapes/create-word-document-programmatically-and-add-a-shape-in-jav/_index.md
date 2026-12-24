@@ -36,10 +36,6 @@ title: Word dokumentum programozott létrehozása és alakzat hozzáadása Java-
 url: /hu/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum programozott létrehozása és alakzat hozzáadása Java-ban
 
 Ha **programozott módon szeretnél Word dokumentumot létrehozni**, ez a tutorial pontosan megmutatja, hogyan kell ezt megtenni, alakzatot hozzáadni, majd elrejteni az objektumot a Wordben. Akár jelentésgenerátort, akár automatizált szerződéskezelő rendszert építesz, néhány perc alatt egy teljes, azonnal futtatható megoldást kapsz.
@@ -210,8 +206,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan hozzunk létre üres Word dokumentumot Aspose.Words for Java használatával](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [Hogyan rejtsünk el alakzatot egy Word dokumentumban Java használatával](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

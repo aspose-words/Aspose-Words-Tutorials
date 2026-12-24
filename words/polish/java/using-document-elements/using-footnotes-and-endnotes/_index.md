@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z przypisów dolnych i końcowych w Aspose.Words dla Java
-
 
 tym samouczku przeprowadzimy Cię przez proces korzystania z przypisów dolnych i końcowych w Aspose.Words for Java. Przypisy dolne i końcowe są niezbędnymi elementami formatowania dokumentów, często używanymi do cytowania, odniesień i dodatkowych informacji. Aspose.Words for Java zapewnia solidną funkcjonalność do bezproblemowej pracy z przypisami dolnymi i końcowymi.
 
@@ -134,14 +127,3 @@ Tak, możesz dostosować formatowanie przypisów dolnych i końcowych za pomocą
 Tak, przypisy dolne i końcowe są niezbędne do podawania odniesień i dodatkowych informacji w dokumentach.
 
 Możesz swobodnie odkrywać więcej funkcji Aspose.Words dla Java i udoskonalać swoje możliwości tworzenia dokumentów. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

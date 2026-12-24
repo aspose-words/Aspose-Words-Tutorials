@@ -47,10 +47,6 @@ title: Hoe maak je een grafiek in Word met Java en Aspose.Words
 url: /nl/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een grafiek in Word met Java en Aspose.Words
 
 Als je **grafiek in Word maken** moet vanuit een Java‑applicatie, leidt deze gids je door het volledige proces. Je ziet hoe je een radiale grafiek toevoegt, optioneel de series vult, en uiteindelijk **document opslaan als docx** met de Aspose.Words for Java‑bibliotheek.
@@ -205,8 +201,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een kolomgrafiek met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Leeg Word‑document maken met Aspose.Words – Stapsgewijze gids](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Word‑document Java maken – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

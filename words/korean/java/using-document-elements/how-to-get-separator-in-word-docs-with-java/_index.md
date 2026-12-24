@@ -53,10 +53,6 @@ title: Java로 Word 문서에서 구분자를 가져오는 방법
 url: /ko/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Word 문서에서 구분자 가져오기
 
 Word 파일에서 **구분자 가져오는 방법**이 필요하다면, 이 가이드는 Java에서 정확한 단계들을 보여줍니다. **Word 문서 로드**, 첫 번째 각주 찾기, 구분자 문자 가져오기, 그리고 **콘솔에 각주 구분자 표시**하는 방법을 배울 수 있습니다.
@@ -291,14 +287,8 @@ Footnote ID 3 separator: -
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움을 줍니다.
 
 - [Aspose.Words Java로 Word 문서 로드하기: 종합 가이드](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose.Words for Java를 사용해 Word 문서에서 머리글/바닥글 제거하기](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words for Java로 Word를 PDF로 변환하기](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

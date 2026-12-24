@@ -54,10 +54,6 @@ title: Uložit Word jako Markdown, exportovat rovnice do LaTeXu (Python)
 url: /cs/python/document-conversion/save-word-as-markdown-export-equations-to-latex-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako Markdown, exportujte rovnice do LaTeXu (Python)
 
 Pokud potřebujete **uložit Word jako Markdown** a zároveň zachovat složité rovnice, tento návod vám přesně ukáže, jak na to. Naučíte se **převést docx na markdown** a exportovat každý objekt Office Math do LaTeXu, takže výsledný soubor `.md` může být vykreslen libovolným Markdown enginem, který podporuje LaTeX matematiku.
@@ -176,8 +172,3 @@ Klidně experimentujte s různými LaTeX balíčky nebo Markdown renderery a nec
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

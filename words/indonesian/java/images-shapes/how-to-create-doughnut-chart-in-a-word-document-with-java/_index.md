@@ -36,10 +36,6 @@ title: Cara membuat grafik donat dalam dokumen Word dengan Java
 url: /id/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat diagram donat di dokumen Word dengan Java
 
 Jika Anda perlu **create doughnut chart** di dalam file Word, tutorial ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara **insert pie chart**, mengubahnya menjadi donat, **rotate pie chart** untuk keseimbangan yang lebih baik, dan **format pie chart** agar sesuai dengan merek Anda. Pada akhir tutorial Anda akan memiliki dokumen Word profesional yang dapat digunakan dalam laporan, dasbor, atau lampiran email otomatis.
@@ -211,8 +207,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Sisipkan Diagram Kolom dalam Dokumen Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Sisipkan Diagram Sebar dalam Dokumen Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

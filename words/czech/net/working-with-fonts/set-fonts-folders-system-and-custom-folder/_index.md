@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení systémových a vlastních složek písem
 
 ## Zavedení
@@ -119,14 +113,3 @@ Aspose.Words podporuje různé formáty, včetně DOCX, PDF, HTML a dalších.
 ### Jak mám zpracovat oznámení o nahrazování písem?
 
 Oznámení o nahrazování písem můžete zpracovat pomocí `FontSettings` třídy `FontSubstitutionWarning` událost.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

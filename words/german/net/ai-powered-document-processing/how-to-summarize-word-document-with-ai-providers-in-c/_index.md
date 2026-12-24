@@ -59,10 +59,6 @@ title: Wie man ein Word-Dokument mit KI-Anbietern in C# zusammenfasst
 url: /de/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Word-Dokumente mit KI-Anbietern in C# zusammenfasst
 
 Wenn Sie ein **Word-Dokument** schnell **zusammenfassen** müssen, zeigt Ihnen dieser Leitfaden genau, wie das geht. Sie sehen ein vollständiges, ausführbares Beispiel, das Ihnen ermöglicht, **AI provider auswählen** (OpenAI oder Google) und ein **großes Dokument zusammenfassen** Szenario zu bewältigen, ohne Ihre IDE zu verlassen.
@@ -236,8 +232,3 @@ Viel Spaß beim Coden und genießen Sie die Leistungsfähigkeit KI‑gestützter
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Leeres Word-Dokument mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

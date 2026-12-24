@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Tabel Bergaya di Dokumen Word menggunakan Aspose.Words
 
 Dalam tutorial ini, kami akan memandu Anda melalui proses pembuatan dokumen Word dengan tabel yang disesuaikan menggunakan Aspose.Words untuk .NET. Anda akan mempelajari cara menginisialisasi dokumen baru, menyisipkan baris dan kolom tabel, serta menerapkan gaya tabel khusus dengan pengaturan batas dan padding tertentu. Pada akhirnya, Anda akan dapat menyimpan dokumen Word yang diformat sepenuhnya dengan tabel bergaya yang sesuai dengan kebutuhan Anda.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi:
 Untuk memulai Aspose.Words untuk .NET, ikuti langkah-langkah berikut:
 
@@ -43,12 +31,3 @@ Untuk memulai Aspose.Words untuk .NET, ikuti langkah-langkah berikut:
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

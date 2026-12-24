@@ -47,10 +47,6 @@ title: DOCX'ten Görselleri Dışa Aktarmak İçin Geri Çağrıyı Nasıl Ayarl
 url: /tr/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten Görüntüleri Dışa Aktarmak İçin Geri Çağrıyı (Callback) Nasıl Ayarlarsınız
 
 Markdown'e dönüştürürken **callback'i nasıl ayarlayacağınızı** ve **DOCX'ten görüntüleri dışa aktarabileceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, varsayılan dönüşüm tüm görüntüleri genel bir klasöre döktüğünde ya da daha da kötüsü SVG grafiklerini tamamen kaybettiğinde bir duvara çarpar.  
@@ -262,9 +258,3 @@ Diğer Office formatlarından **görüntü çıkarma** konusunda daha fazla soru
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece API özelliklerini daha da derinlemesine öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

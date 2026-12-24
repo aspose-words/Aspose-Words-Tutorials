@@ -24,10 +24,6 @@ title: jak odzyskać docx – ustaw tryb odzyskiwania i otwórz uszkodzone pliki
 url: /pl/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak odzyskać docx – Kompletny przewodnik dla programistów .NET
 
 Zastanawiałeś się kiedyś, **jak odzyskać docx**, które odmawiają otwarcia? Może otrzymałeś raport od klienta, otworzyłeś go i *boom* – Word wyświetla błąd „plik jest uszkodzony”. To frustrujące, szczególnie gdy dokument zawiera godziny pracy.  
@@ -182,8 +178,3 @@ Masz teraz samodzielny, gotowy do produkcji przepis na ratowanie zepsutych plik�
 * Zagłęb się w `DocumentVisitor` Aspose.Words, aby programowo usuwać pozostałe artefakty po odzyskaniu.
 
 Masz pytania lub trudny plik, który wciąż się nie otwiera? zostaw komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania i niech Twoje dokumenty zawsze będą możliwe do odzyskania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

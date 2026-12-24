@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw dokument podczas zastępowania
 
 ## Wstęp
@@ -177,14 +171,3 @@ Możesz uzyskać pomoc odwiedzając stronę [Forum Aspose.Words](https://forum.a
 
 ### Czy mogę zachować formatowanie wstawionego dokumentu?
 Tak, `NodeImporter` Klasa ta umożliwia określenie sposobu obsługi formatowania podczas importowania węzłów z jednego dokumentu do drugiego.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

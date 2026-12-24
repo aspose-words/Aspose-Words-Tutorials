@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formrevision
 
 ## Einführung
@@ -135,14 +129,3 @@ Ja, Aspose.Words für .NET bietet Methoden zum programmgesteuerten Akzeptieren o
 
 ### Kann ich Aspose.Words für .NET mit anderen .NET-Sprachen außer C# verwenden?
 Absolut! Aspose.Words für .NET kann mit jeder .NET-Sprache verwendet werden, einschließlich VB.NET und F#.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: C# का उपयोग करके Word में आकृतिय�
 url: /hi/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके Word में शैप्स को ग्रुप करना – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको **प्रोग्रामेटिक रूप से Word में शैप्स को ग्रुप** करना है, तो यह गाइड आपको बिल्कुल वही दिखाएगा जिसकी आपको जरूरत है। पहले दो वाक्यों के अंत तक आप आवश्यक कोड, प्रत्येक चरण के पीछे का तर्क, और **शैप्स को ग्रुप में जोड़ने** का तरीका बिना किसी आश्चर्य के जान जाएंगे।
@@ -243,16 +239,9 @@ class Program
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

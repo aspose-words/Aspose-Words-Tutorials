@@ -21,10 +21,6 @@ title: docx を markdown に変換 – ステップバイステップ C# ガイ�
 url: /ja/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown に変換 – 完全 C# チュートリアル
 
 Ever needed to **convert docx to markdown** but weren’t sure which API to pick? You’re not alone; many developers hit the same wall when they want to move content from Word into a lightweight, version‑control‑friendly format. The good news? With a few lines of C# you can **save word as markdown** in seconds and keep your images intact.
@@ -219,8 +215,3 @@ Feel free to experiment: try exporting to HTML, PDF, or even plain text by swapp
 *Ready to level up your documentation pipeline? Grab a `.docx`, run the code, and watch the markdown appear. If you run into any quirks, drop a comment below or explore the Aspose.Words API docs for deeper customisation.*
 
 *ドキュメントパイプラインをレベルアップする準備はできましたか？`.docx` を用意し、コードを実行すれば markdown が生成されます。何か問題があれば下にコメントを残すか、Aspose.Words API ドキュメントで詳しいカスタマイズ方法を調べてみてください。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

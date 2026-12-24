@@ -36,10 +36,6 @@ title: Hogyan mentse el a PDF-et, és konvertálja a DOCX-et Markdownra
 url: /hu/python/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a PDF-et és konvertálja a DOCX-et Markdownra
 
 Ha **hogyan mentse el a PDF-et** szeretne egy Word dokumentumból, miközben ugyanazt a fájlt Markdownra is konvertálja, ez az útmutató egy teljes, vég‑től‑végig megoldást mutat be. Megtanulja, hogyan állítsa helyre a sérült DOCX-et, exportálja a beágyazott Office Math-ot LaTeX-be, és címkézze a lebegő alakzatokat inline elemekként – mindezt néhány Python sorral.
@@ -186,8 +182,3 @@ Ezután fedezze fel a kapcsolódó témákat, például a **tömeges DOCX fájlo
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Hogyan konvertáljunk Word-et PDF-re Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

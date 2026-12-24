@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 표 직접 삽입
 
 ## 소개
@@ -155,14 +149,3 @@ Aspose.Words for .NET을 다음에서 구매할 수 있습니다. [구매 페이
 
 ### Aspose.Words for .NET을 사용하는 동안 지원이 필요하면 어떻게 해야 하나요?
 지원을 받으려면 다음을 방문하세요. [Aspose.Words 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

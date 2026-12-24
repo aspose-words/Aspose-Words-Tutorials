@@ -56,10 +56,6 @@ title: كيفية تحويل ملف docx إلى markdown مع دعم الجدا�
 url: /ar/java/document-conversion-and-export/how-to-convert-docx-to-markdown-with-table-support-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل docx إلى markdown مع دعم الجداول في Java
 
 إذا كنت بحاجة إلى **convert docx to markdown** في تطبيق Java، فإن هذا الدليل يقدم لك حلاً جاهزًا للتنفيذ. سترى بالضبط كيفية تصدير الجداول كـ HTML، وتكوين خيارات markdown، وأخيرًا **save Word as markdown** دون مغادرة IDE.  
@@ -220,8 +216,3 @@ This paragraph is regular markdown text.
 
 - [تحويل docx إلى markdown – تصدير المعادلات الرياضية إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [كيفية تصدير Markdown من Word باستخدام Java – دليل كامل](/words/english/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

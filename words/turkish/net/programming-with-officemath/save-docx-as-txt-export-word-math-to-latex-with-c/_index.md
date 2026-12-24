@@ -24,10 +24,6 @@ title: docx'i txt olarak kaydet – Word Matematiklerini C# ile LaTeX'e aktar
 url: /tr/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i txt olarak kaydet – Word Matematiğini LaTeX'e C# ile Dışa Aktar
 
 Hiç **docx'i txt olarak kaydetmek** gerektiğinde, denklemlerinizin kaybolacağından ya da okunamaz bir karmaşaya dönüşeceğinden endişe ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle LaTeX‑hazır formüllerin zorunlu olduğu bilimsel veya eğitim uygulamalarında, **word'ü txt'ye dönüştürmek** istediklerinde bu sorunla karşılaşıyor.
@@ -204,8 +200,3 @@ Deneyin, kodu kendi ortamınıza göre uyarlayın ve nasıl gittiğini bize bild
 ---
 
 ![docx'i txt olarak kaydederek oluşturulan bir txt dosyasının ekran görüntüsü, LaTeX denklemlerini gösteriyor](/images/save-docx-as-txt-latex.png "docx'i txt olarak kaydetme örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

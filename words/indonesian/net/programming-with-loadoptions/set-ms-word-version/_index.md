@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Versi Ms Word
 
 ## Perkenalan
@@ -94,15 +88,3 @@ Ya, Aspose.Words adalah pustaka lengkap yang memungkinkan Anda memanipulasi hamp
 
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 Lihat di sini [dokumentasi](https://reference.aspose.com/words/net/) untuk contoh lebih lanjut dan informasi lebih rinci.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

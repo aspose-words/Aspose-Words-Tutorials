@@ -54,10 +54,6 @@ title: Maak een aangepast AI‑model – Volledige gids voor grammatica‑contro
 url: /nl/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepast AI‑model maken – Volledige gids voor grammaticacontrole in C#
 
 Heb je je ooit afgevraagd hoe je een **aangepast AI‑model** kunt **maken** dat grammaticafouten in je Word‑documenten kan opsporen? Je bent niet de enige. In veel projecten komt de behoefte om **grammatica te controleren met AI** naar voren, maar de gebruikelijke clouddiensten voelen zwaar of kosten‑intensief.  
@@ -298,8 +294,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Aspose Load Options – Load DOCX with Custom Font Settings](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

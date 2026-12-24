@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση λειτουργιών OpenType
 
 Μάθετε πώς να ενεργοποιήσετε τις λειτουργίες OpenType στα έγγραφά σας στο Word με το Aspose.Words για .NET. Αυτό το λεπτομερές σεμινάριο σας καθοδηγεί βήμα προς βήμα στη χρήση των λειτουργιών OpenType, όπως οι δίγλωσσοι χαρακτήρες, οι εναλλακτικές στυλ, οι αντικαταστάσεις με βάση τα συμφραζόμενα και πολλά άλλα. Μάθετε πώς να ενεργοποιήσετε αυτές τις λειτουργίες για να βελτιώσετε την τυπογραφία και την εμφάνιση των εγγράφων σας στο Word.
@@ -21,14 +15,3 @@
 | Τίτλος | Περιγραφή |
 | --- | --- |
 | [Χαρακτηριστικά ανοιχτού τύπου](./open-type-features/) | Μάθετε πώς να ενεργοποιείτε τις λειτουργίες OpenType σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για .NET με αυτόν τον λεπτομερή οδηγό βήμα προς βήμα. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hoe DOCX opslaan als tekst – Complete gids voor het converteren van DOC
 url: /nl/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DOCX op te slaan – Een volledige gids om DOCX naar TXT te converteren en wiskunde te exporteren
 
 Heb je je ooit afgevraagd **how to save docx** als een schoon, doorzoekbaar tekstbestand zonder de ingebedde vergelijkingen te verliezen? Misschien moet je de inhoud voeden in een zoekindex, een machine‑learning‑pipeline, of wil je gewoon snel de platte tekst uit een Word‑document halen. Naar mijn ervaring is de gemakkelijkste manier om een speciale bibliotheek te gebruiken die Office Math‑objecten kan verwerken en je de mogelijkheid biedt ze als LaTeX te exporteren.
@@ -226,8 +222,3 @@ Als je nog steeds nieuwsgierig bent naar gerelateerde onderwerpen, probeer dan *
 3. Bekijk de `SaveFormat`‑enumeratie van Aspose.Words als je ooit **convert docx to txt** in andere encoderingen (UTF‑8, UTF‑16) moet uitvoeren.
 
 Heb je vragen of een lastig DOCX‑bestand dat je niet kunt kraken? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

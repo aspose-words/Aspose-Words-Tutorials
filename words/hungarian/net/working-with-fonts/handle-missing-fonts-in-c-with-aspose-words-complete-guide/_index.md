@@ -25,10 +25,6 @@ title: Hiányzó betűtípusok kezelése C#-ban az Aspose.Words segítségével 
 url: /hu/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiányzó betűtípusok kezelése C#-ban az Aspose.Words segítségével – Teljes útmutató
 
 Valaha is szükséged volt **hiányzó betűtípusok** kezelésére egy Word-dokumentum betöltésekor C#-ban, és azon tűnődtél, miért néz ki furcsán a kimenet? Nem vagy egyedül. Ha egy forrásfájl olyan betűtípust hivatkozik, amely nincs telepítve a gépen, az Aspose.Words csendben helyettesít egy másikat, ami felboríthatja az elrendezést vagy a márkázást.  
@@ -225,8 +221,3 @@ Most már tudod, **hogyan kezelj hiányzó betűtípusokat** C#-ban az Aspose.Wo
 Innen tovább felfedezheted a **hiányzó betűtípusok beágyazását** (`FontSettings.SubstitutionSettings`) vagy a **automatikus letöltést egy vállalati betűtípus szerverről** – mindkettő a most felépített minta természetes kiterjesztése.
 
 Van még kérdésed az **Aspose.Words betűtípus figyelmeztetéssel**, a **C# LoadOptions**-ról vagy a **hiányzó betűtípusokkal történő dokumentum betöltésről**? Hagyj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

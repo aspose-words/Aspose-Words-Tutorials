@@ -24,10 +24,6 @@ title: Lưu docx thành markdown – Hướng dẫn đầy đủ C# với việc
 url: /vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành markdown – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **save docx as markdown** nhưng không chắc làm sao để giữ nguyên các hình ảnh nhúng? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi quá trình chuyển đổi bỏ qua hình ảnh, khiến tệp Markdown trông trống rỗng. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế không chỉ **convert word to markdown** mà còn chỉ ra **how to extract images**, tự động **create resources folder**, và cấu hình **how to configure markdown** một cách chính xác để có đầu ra sạch sẽ.
@@ -235,8 +231,3 @@ Bây giờ bạn có thể tự động hoá quy trình tài liệu, chuyển đ
 - Tìm hiểu sâu hơn các định dạng xuất khẩu khác của Aspose (HTML, PDF) và xem mẫu callback tương tự hoạt động như thế nào.
 
 Có thêm các kịch bản bạn muốn khám phá? Để lại bình luận hoặc tạo một issue mới trên diễn đàn Aspose. Chúc bạn chuyển đổi vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 將 docx 另存為 txt – 使用 LaTeX 將 Word 轉換為 TXT
 url: /zh-hant/python/document-conversion/save-docx-as-txt-convert-word-to-txt-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 txt – 使用 LaTeX 轉換 Word 為 TXT
 
 有沒有曾經需要 **save docx as txt**，卻擔心方程式會在轉換過程中遺失？你並非唯一遇到這個問題的人。許多開發者在嘗試 **convert word to txt** 並保持數學公式完整時，常會卡住。
@@ -204,8 +200,3 @@ if __name__ == "__main__":
 
 - [將 docx 另存為 txt – 使用 C# 匯出 Word 數學為 LaTeX](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [如何從 Word 匯出 LaTeX：將 DOCX 轉為 Markdown 並儲存為 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

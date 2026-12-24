@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить диаграмму областей в документ Word 
 
 Aspose.Words for .NET позволяет легко добавлять динамические и визуально привлекательные диаграммы в документы Word. В этом руководстве показано, как программно вставить диаграмму с областями в документ Word. Предоставленное пошаговое руководство включает инициализацию документа, вставку диаграммы с областями, добавление рядов данных с пользовательскими точками данных и сохранение окончательного документа. Идеально подходит для разработчиков, желающих улучшить свои рабочие процессы автоматизации документов с помощью возможностей построения диаграмм.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 
 Чтобы следовать этому примеру, убедитесь, что у вас установлен Aspose.Words for .NET. Вот как начать:  
@@ -50,12 +38,3 @@ Aspose.Words for .NET позволяет легко добавлять дина�
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: docx を markdown に変換 – 完全な Aspose.Words ガイド
 url: /ja/python/document-conversion/convert-docx-to-markdown-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown に変換 – 完全 Aspose.Words ガイド
 
 画像品質を失わずに **convert docx to markdown** できる方法を考えたことはありますか？ あなただけではありません。ナレッジベースの移行やレポートのエクスポートなど、Word ファイルからクリーンな markdown を取得することは一般的な課題です。良いニュースは、数行の Python と Aspose.Words さえあれば **save Word as markdown** が可能で、画像 DPI も制御できることです—つまり、埋め込み画像を **set image resolution 300 dpi** に設定して鮮明にできます。
@@ -225,8 +221,3 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 - [docx を markdown に保存 – 画像抽出付き完全 C# ガイド](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [C# で Word を Markdown に変換 – 画像抽出付き完全ガイド](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Word 画像を保存 – Aspose を使用した Word から Markdown への変換](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine Satır İçi Resim Ekle
 
 ## giriiş
@@ -91,14 +85,3 @@ Evet, belge oluşturucunun imleç konumunu kullanarak satır içi bir görüntü
 
 ### Aspose.Words for .NET kullanarak URL'lerden gelen resimleri bir Word belgesine gömebilir miyim?
 Evet, .NET kütüphanelerini kullanarak URL'lerden resim indirebilir ve daha sonra bunları Aspose.Words for .NET kullanarak bir Word belgesine ekleyebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

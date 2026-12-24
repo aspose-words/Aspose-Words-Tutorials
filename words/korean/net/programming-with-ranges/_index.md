@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 범위를 사용한 단어 처리
 
 Aspose.Words for .NET "범위를 사용한 단어 처리" 튜토리얼은 Word 문서에서 텍스트 범위를 조작하고 작업하는 방법을 배우는 데 유용한 종합적인 자료입니다. 이 튜토리얼에서는 실제 예제를 통해 텍스트 범위를 선택, 복사, 이동, 삭제하는 방법과 해당 범위에 특정 서식을 적용하는 방법을 보여줍니다.
@@ -26,14 +20,3 @@ Aspose.Words for .NET "범위를 사용한 단어 처리" 튜토리얼은 Word �
 | --- | --- |
 | [Word 문서에서 범위로 텍스트 삭제](./ranges-delete-text/) | Aspose.Words for .NET을 사용하여 Word 문서의 범위에서 텍스트를 삭제하는 방법을 단계별 튜토리얼을 통해 알아보세요. C# 개발자에게 적합합니다. |
 | [범위 Word 문서에서 텍스트 가져오기](./ranges-get-text/) | Aspose.Words for .NET을 사용하여 Word 문서에서 텍스트를 손쉽게 추출하세요. 자세한 가이드를 따라 쉽게 시작하세요. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

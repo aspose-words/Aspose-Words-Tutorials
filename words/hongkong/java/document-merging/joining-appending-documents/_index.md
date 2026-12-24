@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 合併和附加文檔
-
 
 ## 介紹
 
@@ -104,14 +97,3 @@ doc1.save("joined_document.docx");
 ### 我需要支付授權費用才能使用 Aspose.Words for Java 嗎？
 
 是的，Aspose.Words for Java 需要有效的授權才能用於商業用途。您可以從 Aspose 網站取得許可證 [Aspose.Words for Java 文檔](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

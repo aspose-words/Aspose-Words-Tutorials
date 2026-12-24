@@ -21,10 +21,6 @@ title: Как добавить тень в C# – Полное руководс�
 url: /ru/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить тень в C# – Полное руководство по программированию
 
 Как добавить тень в C# — это распространённая задача, когда хочется, чтобы графика выглядела объёмной. В этом руководстве мы пройдём по точным шагам настройки тени фигуры, включая установку расстояния тени, регулировку размытия и выбор правильного цвета.  
@@ -249,8 +245,3 @@ dotnet run
 Каждая вариация укрепляет те же базовые концепции, так что вы быстро научитесь настраивать тени под любые сценарии.  
 
 Есть вопросы? Оставляйте комментарий, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

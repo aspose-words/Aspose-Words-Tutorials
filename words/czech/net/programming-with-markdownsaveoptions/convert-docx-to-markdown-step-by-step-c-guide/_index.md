@@ -23,10 +23,6 @@ title: Převod docx na markdown – krok za krokem průvodce C#
 url: /cs/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na markdown – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **convert docx to markdown**, ale nebyli jste si jisti, kterou API zvolit? Nejste sami; mnoho vývojářů narazí na stejný problém, když chtějí přesunout obsah z Wordu do lehkého formátu přátelského k verzovacím systémům. Dobrá zpráva? Několika řádky C# můžete **save word as markdown** během několika sekund a zachovat své obrázky beze změny.
@@ -201,8 +197,3 @@ Neváhejte experimentovat: zkuste exportovat do HTML, PDF nebo dokonce prostého
 ---
 
 *Připraveni posunout vaši dokumentační pipeline na vyšší úroveň? Vezměte `.docx`, spusťte kód a sledujte, jak se markdown objeví. Pokud narazíte na nějaké problémy, zanechte komentář níže nebo prozkoumejte dokumentaci Aspose.Words API pro podrobnější přizpůsobení.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

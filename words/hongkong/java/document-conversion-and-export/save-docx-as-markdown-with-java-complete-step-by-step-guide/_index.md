@@ -22,10 +22,6 @@ title: 使用 Java 將 docx 另存為 markdown — 完整逐步指南
 url: /zh-hant/java/document-conversion-and-export/save-docx-as-markdown-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 儲存為 markdown – 完整 Java 教學
 
 有沒有曾經需要 **save docx as markdown**，卻不知從何入手？也許你有一份必須納入版本控制的 Word 報告，或是要將文件餵入靜態網站產生器。無論哪種情況，你都來對地方了。本指南將帶你一步步將 `.docx` 檔案轉換為 Markdown（使用 Java），採用 Aspose.Words 函式庫，並示範如何控制空段落的處理方式。
@@ -199,8 +195,3 @@ public class DocxToMarkdown {
 接下來，你可以嘗試調整 `MarkdownSaveOptions` 以符合專案需求、自動化批次作業，或將輸出結合靜態網站產生器。可能性無窮，而你已具備任何 **java convert docx to markdown** 任務的堅實基礎。
 
 對 **load word document java** 有更多疑問，或想取得 Markdown 圖片處理的技巧嗎？歡迎留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

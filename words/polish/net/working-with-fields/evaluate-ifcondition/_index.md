@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oceń warunek IF
 
 ## Wstęp
@@ -108,14 +102,3 @@ Tak, możesz używać złożonych warunków z polem JEŻELI, określając różn
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words dla .NET?
 Więcej informacji można znaleźć na stronie [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/)lub zapoznaj się z dodatkowymi zasobami i opcjami pomocy udostępnianymi przez Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

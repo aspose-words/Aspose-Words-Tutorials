@@ -63,10 +63,6 @@ title: Cara membuat PDF yang dapat diakses dari Word menggunakan Aspose.Words
 url: /id/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat PDF yang dapat diakses dari Word menggunakan Aspose.Words
 
 Membuat PDF yang dapat diakses dari dokumen Word adalah kebutuhan umum untuk formulir pemerintah, konten e‑learning, dan laporan korporat. Dalam panduan ini Anda akan belajar **cara membuat PDF yang dapat diakses** dengan Aspose.Words untuk Java, mencakup cara **mengonversi word ke pdf**, **menyimpan docx sebagai pdf**, menyematkan font yang diperlukan, dan mencapai kepatuhan penuh PDF/UA.
@@ -234,11 +230,6 @@ Selamat coding, dan nikmati membangun PDF yang benar‑benar inklusif!
 **Tested with:** Aspose.Words for Java 24.11  
 **Author:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.words.*;
 
@@ -266,11 +257,3 @@ public class AccessiblePdfDemo {
 - [Konversi Word ke PDF dengan Aspose.Words untuk Java API Konversi Dokumen](/words/java/document-converting/)
 - [Simpan Docx sebagai Pdf dengan Panduan Lengkap Java Aspose Words](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Render Dokumen Word ke PDF, XPS, HTML menggunakan Aspose.Words untuk Java API](/words/java/document-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

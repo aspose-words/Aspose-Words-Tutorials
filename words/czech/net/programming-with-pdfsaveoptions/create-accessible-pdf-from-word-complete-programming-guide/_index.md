@@ -59,10 +59,6 @@ title: Vytvořte přístupný PDF z Wordu – kompletní programovací průvodce
 url: /cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte přístupný PDF z Wordu – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **vytvořit přístupný PDF** soubor přímo z dokumentu Word, ale nebyli jste si jisti, jaké nastavení změnit? Nejste v tom sami — mnoho vývojářů narazí na problém, když zjistí, že jednoduché volání `doc.Save()` automaticky nevloží informace o přístupnosti potřebné pro shodu s PDF/UA‑2.  
@@ -286,13 +282,7 @@ Máte otázky nebo narazíte na problém? Zanechte komentář níže a pojďme t
 
 ![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
 
-
 ## Co byste se měli naučit dál?
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

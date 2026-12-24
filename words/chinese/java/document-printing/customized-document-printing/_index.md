@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 定制文档打印
-
 
 ## 介绍
 
@@ -93,14 +86,3 @@ Aspose.Words for Java 提供高级自定义选项，包括页眉、页脚和页�
 ### 是否有适用于 Java 的 Aspose.Words 试用版？
 
 是的，您可以从他们的网站访问 Aspose.Words for Java 的试用版。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

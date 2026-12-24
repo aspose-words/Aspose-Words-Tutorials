@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # セクションの単語コンテンツを追加
 
 ## 導入
@@ -133,13 +127,3 @@ Aspose.Words for .NETは、ドキュメントの作成、書式設定、変換�
 ## 5. Aspose.Words for .NET で他の種類のドキュメントを操作できますか?
 
 はい、Aspose.Words for .NET は、DOCX、DOC、RTF、HTML、PDF など、さまざまなドキュメント形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

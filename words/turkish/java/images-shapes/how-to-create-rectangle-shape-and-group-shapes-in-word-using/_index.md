@@ -59,10 +59,6 @@ title: C# kullanarak Word'de dikdörtgen şekli oluşturma ve şekilleri gruplam
 url: /tr/java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de C# kullanarak dikdörtgen şekli oluşturma ve şekilleri gruplama
 
 Bir Word belgesinde **dikdörtgen şekli oluşturmanız** gerekiyorsa, bu öğretici size tam, çalıştırmaya hazır bir çözüm gösterir. Şekil boyutunu nasıl ayarlayacağınızı, şekil konumunu nasıl belirleyeceğinizi ve şekilleri Word'de tek bir nesne gibi davranacak şekilde nasıl gruplayacağınızı göreceksiniz.
@@ -246,8 +242,3 @@ Farklı boyutlar, konumlar ve ek şekil tipleriyle denemeler yapmaktan çekinmey
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Aspose.Words for .NET ile Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

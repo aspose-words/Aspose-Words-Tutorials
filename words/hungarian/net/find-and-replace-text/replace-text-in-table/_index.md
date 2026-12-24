@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg cseréje a táblázatban
 
 ## Bevezetés
@@ -111,14 +105,3 @@ Az Aspose.Words for .NET lehetővé teszi a szövegek különféle objektumokkal
 
 ### Mi van, ha a lecserélendő szöveg speciális karaktereket tartalmaz?
 A speciális karaktereket el kell távolítani, vagy helyesen kell kezelni az Aspose.Words for .NET által biztosított megfelelő metódusok használatával.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

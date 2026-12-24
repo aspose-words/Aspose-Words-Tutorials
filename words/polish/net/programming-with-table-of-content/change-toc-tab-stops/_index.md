@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana tabulatorów spisu treści w dokumencie Word
 
 ## Wstęp
@@ -129,14 +123,3 @@ Tak, możesz określić różne wyrównania i style linii odniesienia podczas do
 
 ### Czy potrzebuję licencji, aby używać Aspose.Words dla .NET?
 Tak, potrzebujesz ważnej licencji, aby używać Aspose.Words dla .NET po okresie próbnym. Możesz uzyskać [licencja tymczasowa](https://purchase.aspose.com/tempLubary-license/) or [kup jeden](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: ドキュメント警告を反復処理：Javaで欠落フォントを検
 url: /ja/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメント警告の反復 – Javaで欠落フォントを検出
 
 Word ファイルを開くときに **iterate document warnings** が必要で、どのフォントが欠落しているのか気になったことはありませんか？ あなただけではありません。欠落フォントはレポートの外観を壊す可能性があり、見つける手段がなければ、元の見た目とは全く違うドキュメントを配布してしまうかもしれません。  
@@ -146,8 +142,3 @@ Substituted with: Liberation Sans
 次のステップとして、カスタムフォントソース（例: 企業フォントフォルダー）を追加して **load word document** する方法や、欠落フォントを直接ファイルに埋め込んでマシン間でレイアウトを保持する方法を調べてみてください。どちらも本稿で扱った内容を自然に発展させたテーマです。
 
 Happy coding, and may your PDFs always look exactly as you intended!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

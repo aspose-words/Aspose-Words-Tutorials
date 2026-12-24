@@ -56,10 +56,6 @@ title: Uložení docx jako txt s exportem LaTeX Math – Kompletní Java průvod
 url: /cs/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako txt s exportem LaTeX matematiky – Kompletní průvodce pro Java
 
 Už jste se někdy zamýšleli **jak uložit docx jako txt** a přitom zachovat ty otravné rovnice? Nejste v tom sami. Mnoho vývojářů narazí na problém, když Word soubor obsahuje objekty Office Math a export do prostého textu jen vypíše nesmysly.  
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Převést docx na markdown – Export rovnic do LaTeX pomocí Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Uložit dokument jako TXT – Kompletní C# průvodce převodem DOCX na prostý text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

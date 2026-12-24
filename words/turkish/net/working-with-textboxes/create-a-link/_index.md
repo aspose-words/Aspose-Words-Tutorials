@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile Word'deki Metin Kutularını Bağlama
 
 ## giriiş
@@ -144,14 +138,3 @@ Evet, metin kutularının bağlantısını şu şekilde ayarlayarak kaldırabili
 
 ### Aspose.Words for .NET hakkında daha fazla öğreticiyi nerede bulabilirim?
 Daha fazla öğretici ve kaynak bulabilirsiniz [Aspose.Words for .NET dokümantasyon sayfası](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Word をテキストとして保存 – Aspose.Words で数式を LaTeX �
 url: /ja/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word をテキストとして保存 – Aspose.Words で数式を LaTeX にエクスポート
 
 **Word をテキストとして保存**しながら、厄介な数式をそのまま残したいですか？ あなただけではありません。多くの科学的ワークフローでは、最終的な成果物は LaTeX 対応の数式を含むプレーンテキストファイルです。幸い、Aspose.Words for Java を使えば、適切なオプションを設定するだけで簡単に実現できます。
@@ -152,8 +148,3 @@ Document largeDoc = new Document("big.docx", loadOpts);
 次のステップとして、HTML や Markdown への **export word equations latex** を試したり、カスタム数式処理のために `OMathXml` モードを実験したりしてみてください。いずれにせよ、リッチな Word 文書を軽量で LaTeX 対応のテキストファイルに変換するための信頼できる基盤が手に入りました。
 
 質問や、レンダリングできない奇妙な数式があれば下のコメント欄へどうぞ。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

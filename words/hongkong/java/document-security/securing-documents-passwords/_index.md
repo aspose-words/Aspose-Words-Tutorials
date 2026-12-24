@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用密碼保護文檔
 
-
 釋放 Aspose.Words for Java 的強大功能，使用密碼保護您的文件。在本綜合指南中，我們將引導您完成每個步驟，為您提供原始程式碼和專家見解。使用 Aspose.Words for Java 輕鬆保護您的敏感資料。
-
 
 ## 介紹
 
@@ -94,14 +86,3 @@ Aspose.Words for Java 可讓您為文件的不同部分設定不同的密碼。�
 使用密碼保護您的文件是資料保護的基本步驟。 Aspose.Words for Java 簡化了這個過程，使開發人員可以存取它。透過遵循本逐步指南並使用提供的原始程式碼，您可以放心地保護您的寶貴文件。
 
 使用 Aspose.Words for Java 保護您的資料安全，並立即增強您的文件安全。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

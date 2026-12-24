@@ -38,10 +38,6 @@ title: Crear documento en blanco, agregar control ActiveX con resumen de IA
 url: /es/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento en blanco, agregar control ActiveX con resumen de IA
 
 Si necesitas **crear documento en blanco** e incrustar elementos interactivos, esta guía te muestra cómo **agregar control ActiveX**, ejecutar un **resumen de IA**, **traducir texto al español**, y finalmente **guardar el documento de Word**. Verás un programa completo y ejecutable en C# que utiliza Aspose.Words, Aspose.Words.AI y las claves de nube requeridas.
@@ -80,16 +76,9 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 ```
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

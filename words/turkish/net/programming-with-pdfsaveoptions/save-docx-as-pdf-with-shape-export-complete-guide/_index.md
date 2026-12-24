@@ -24,10 +24,6 @@ title: Şekil Dışa Aktarma ile docx'i pdf olarak kaydet – Tam Kılavuz
 url: /tr/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i pdf olarak kaydet – Full‑stack Öğretici (C#)
 
 Hiç **docx'i pdf olarak kaydetmek** ve o yüzen diyagramların tam olarak aynı görünmesini sağlamak istediniz mi? Yalnız değilsiniz. Birçok geliştirici, Word’teki şekillerin dönüşüm sonrası kaybolması veya bozulmasıyla karşılaşıyor. İyi haber? Birkaç C# satırıyla kütüphaneye her şekli blok‑seviyesinde bir öğe olarak ele almasını söyleyebilir ve sonuç olarak PDF'nin sadık bir kopyasını elde edebilirsiniz.
@@ -188,8 +184,3 @@ Below is a schematic screenshot (placeholder) showing the before/after of a docu
 - Aynı `Document` nesnesini kullanarak diğer çıktı formatlarını (ör. XPS, HTML) keşfedin; tek değişiklik `Save` metodunun format argümanı olacaktır.
 
 Daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

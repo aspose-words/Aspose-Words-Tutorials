@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделение документов на несколько файлов
 
 ## Введение
@@ -93,14 +87,3 @@ Aspose.Words поддерживает различные форматы, так�
 
 ### Могу ли я использовать этот код в веб-приложении?
 Конечно! Просто убедитесь, что настроены необходимые разрешения для операций ввода-вывода файлов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So sánh chi tiết trong tài liệu Word
 
 Sau đây là hướng dẫn từng bước để giải thích mã nguồn C# bên dưới, sử dụng tính năng So sánh chi tiết trong tài liệu Word của Aspose.Words dành cho .NET.
@@ -115,14 +109,3 @@ A: Aspose.Words dành cho .NET cung cấp ba cấp độ so sánh chi tiết:
 #### H: Tôi có thể diễn giải kết quả so sánh theo mức độ chi tiết của từng ký tự như thế nào?
 
 A: Với mức độ chi tiết ở cấp độ ký tự, mỗi ký tự trong các tài liệu được so sánh sẽ được phân tích để tìm ra sự khác biệt. Kết quả so sánh sẽ hiển thị các thay đổi ở cấp độ ký tự riêng lẻ, bao gồm các phần bổ sung, xóa và sửa đổi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

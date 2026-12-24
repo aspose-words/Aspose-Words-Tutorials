@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documento do Proprietário
 
 ## Introdução
@@ -122,14 +116,3 @@ Sim, desde que o nó pertença a um documento, você pode modificar suas proprie
 
 ### O que acontece se eu adicionar um nó a um documento diferente?  
 Um nó só pode pertencer a um documento. Se você tentar adicioná-lo a outro documento, precisará criar um novo nó no novo documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

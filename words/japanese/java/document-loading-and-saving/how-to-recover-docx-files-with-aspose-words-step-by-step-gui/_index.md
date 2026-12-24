@@ -21,10 +21,6 @@ title: Aspose.WordsでDOCXファイルを復元する方法 – ステップバ�
 url: /ja/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.WordsでDOCXファイルを復元する方法 – 完全ガイド
 
 Word文書を開いたときに、意味不明なエラーメッセージが表示されたことはありませんか？読み込めない **DOCX** ファイルを **復元** する必要があるなら、Aspose.Words を使って **DOCX を復元する方法** を学ぶのが最速です。このチュートリアルでは、**Word文書を復元** しながら、復元モードを完全に制御できる実践的な例を紹介します。
@@ -242,8 +238,3 @@ Recovered file saved as recovered.docx
 次のステップは？ 出力形式を PDF、HTML、あるいはプレーンテキストに切り替えて、変換時の復元挙動を確認してみてください。また、`DocumentBuilder` クラスを使って共通の問題（例：欠落ヘッダーの追加）をプログラムで修正し、保存することも検討できます。
 
 自由に実験し、結果を共有したり、コメントで追加質問を投稿したりしてください。コーディングを楽しんで、ドキュメントが健康であり続けますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

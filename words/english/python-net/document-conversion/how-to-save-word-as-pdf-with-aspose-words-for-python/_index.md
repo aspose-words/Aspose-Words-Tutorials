@@ -68,10 +68,6 @@ title: How to save Word as PDF with Aspose.Words for Python
 url: /python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save Word as PDF with Aspose.Words for Python
 
 If you need to **save Word as PDF** quickly, Aspose.Words for Python provides a reliable way to do it. This tutorial shows you how to **convert docx to pdf** with just a few lines of code and explains why each step matters.
@@ -215,17 +211,10 @@ A: Set `pdf_opts.export_floating_shapes_as_inline_tag = False`. The shapes will 
 
 You now have a complete, production‑ready script that **save word as pdf** using Aspose.Words for Python. By loading the document, configuring `PdfSaveOptions`, and calling `doc.save`, you can reliably **convert docx to pdf** while handling floating shapes, custom fonts, and large files. Apply the tips above to tailor the conversion to your specific scenario, and you’ll be ready to automate Word‑to‑PDF workflows across any Python project.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Word to PDF Tutorial: Convert DOCX to PDF with Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [Save Word as PDF with Aspose.Words – Step‑by‑Step Java Guide](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

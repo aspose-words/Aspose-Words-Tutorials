@@ -57,10 +57,6 @@ title: Aspose.Words C# का उपयोग करके Word में आक
 url: /hi/net/programming-with-shapes/how-to-group-shapes-in-word-using-aspose-words-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में आकृतियों को समूहित करने का तरीका Aspose.Words C# का उपयोग करके
 
 यदि आपको रिपोर्ट, फ़्लायर या स्वचालित दस्तावेज़ के लिए **Word में आकृतियों को समूहित करने का तरीका** चाहिए, तो यह गाइड तैयार‑चलाने योग्य समाधान प्रदान करता है। Aspose.Words C# API का उपयोग करके आप आयत, दीर्घवृत्त या कस्टम ड्रॉइंग का कोई भी संयोजन बना सकते हैं और फिर उन्हें एकल समूह आकृति में बंडल कर सकते हैं जो एक इकाई की तरह व्यवहार करती है।
@@ -273,8 +269,3 @@ Document saved to C:\Path\To\Your\Project\GroupShapeExample.docx
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Group Shapes in Word with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

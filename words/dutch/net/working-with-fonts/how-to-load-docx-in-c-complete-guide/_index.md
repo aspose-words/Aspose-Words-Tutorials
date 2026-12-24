@@ -23,10 +23,6 @@ title: Hoe DOCX te laden in C# – Complete gids
 url: /nl/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DOCX te laden in C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe docx te laden** bestanden kunt laden in een .NET‑applicatie zonder je haar uit te trekken door ontbrekende lettertypen? Je bent niet de enige. In veel real‑world projecten arriveert een Word‑document met een handvol aangepaste lettertypen die niet op de server zijn geïnstalleerd, en dan breekt alles of ziet er vreselijk uit.  
@@ -236,8 +232,3 @@ Nu kun je met vertrouwen **Word‑documenten** laden in elke .NET‑service, web
 Voel je vrij om te experimenteren, je bevindingen te delen, of vragen te stellen in de reacties. Veel plezier met coderen!
 
 ![Diagram dat laat zien hoe docx te laden met aangepaste lettertype‑instellingen](/images/how-to-load-docx.png "voorbeeld hoe docx te laden")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

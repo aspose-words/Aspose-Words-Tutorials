@@ -48,10 +48,6 @@ title: Hur man återställer korrupta docx-filer med Python
 url: /sv/python/document-options-and-settings/how-to-recover-corrupted-docx-files-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så återställer du korrupta docx-filer med Python
 
 Om du behöver **återställa korrupta docx**-filer visar den här guiden ett pålitligt sätt att göra det i Python. Genom att aktivera återställningsläge kan du öppna en korrupt Word-fil och sedan **kontrollera sidantalet** för att säkerställa att dokumentet laddades korrekt.
@@ -233,8 +229,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Aktivera återställningsläge för att återställa ett korrupt Word-dokument](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
 - [Hur man återställer DOCX-filer i Python – Ladda dokument med återställning med Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
 - [Återställ korrupt DOCX och konvertera till PDF med Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oda-vissza információk exportálása
 
 ## Bevezetés
@@ -91,14 +85,3 @@ Támogatást kaphatsz az Aspose közösségtől [itt](https://forum.aspose.com/c
 
 ### Lehetséges megőrizni a formázást, amikor Word dokumentumokat HTML-be konvertálok?
 Igen, a HtmlSaveOptions ExportRoundtripInformation tulajdonságának használatával megőrizheti az összes formázást a konvertálás során.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

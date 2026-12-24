@@ -54,10 +54,6 @@ title: Πώς να εισάγετε ένα διάγραμμα πίτας σε έ
 url: /el/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εισαγάγετε ένα διάγραμμα πίτας σε ένα έγγραφο Word χρησιμοποιώντας Java
 
 Αν χρειάζεστε **how to insert pie chart** σε ένα αρχείο Word, αυτός ο οδηγός σας καθοδηγεί μέσα από τη διαδικασία από την αρχή μέχρι το τέλος. Θα δείτε πώς να **create pie chart in Word**, να εμφανίσετε τα ποσοστά σε κάθε φέτα και να προσθέσετε γραμμές οδηγούς για ένα επαγγελματικό αποτέλεσμα.
@@ -261,8 +257,3 @@ public class PieChartExample {
 - [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας το Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Απόκρυψη άξονα διαγράμματος σε έγγραφο Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Δημιουργία γραμμικού διαγράμματος σε Word χρησιμοποιώντας το Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

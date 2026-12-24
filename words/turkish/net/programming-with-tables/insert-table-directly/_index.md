@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabloyu Doğrudan Ekle
 
 ## giriiş
@@ -155,14 +149,3 @@ Belgeler mevcuttur [Burada](https://reference.aspose.com/words/net/).
 
 ### Aspose.Words for .NET kullanırken desteğe ihtiyacım olursa ne olur?
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose.Words forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

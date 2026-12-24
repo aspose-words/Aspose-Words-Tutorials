@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer relleno de celda
 
 ## Introducción
@@ -109,14 +103,3 @@ No hay un límite específico, pero un relleno excesivo podría afectar el dise�
 
 ### ¿Puedo configurar el relleno de celdas usando Microsoft Word?
 Sí, puede configurar el relleno de celdas en Microsoft Word, pero el uso de Aspose.Words para .NET permite la manipulación automatizada y programable de documentos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak nastavit rozlišení při převodu Wordu na PNG – kompletní průvo
 url: /cs/net/programming-with-imagesaveoptions/how-to-set-resolution-when-converting-word-to-png-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak nastavit rozlišení při konverzi Wordu do PNG – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak nastavit rozlišení** pro export PNG a skončili s rozmazaným obrázkem? Nejste v tom sami. V tomto tutoriálu vás provedeme přesné kroky k **convert word to png** s krystalicky čistou kvalitou pomocí Aspose.Words pro .NET.  
@@ -251,8 +247,3 @@ Měli byste vidět výstup v konzoli potvrzující počet stránek a umístění
 V tomto průvodci jsme zodpověděli **how to set resolution** pro export PNG, předvedli kompletní workflow **convert word to png** a ukázali **export word as image** pomocí rozložení **Grid**. Ať už budujete službu pro náhled dokumentů, automatizovanou pipeline reportování, nebo jen potřebujete rychlý screenshot Word souboru, výše uvedené kroky vám dávají plnou kontrolu nad DPI, rozložením a formátem.
 
 Jste připraveni na další výzvu? Vyzkoušejte **convert docx to image** v paralelních vláknech pro masivní dávkové úlohy, nebo experimentujte s různými možnostmi `PageLayout` jako `SinglePage` a `Flow`. Můžete také integrovat toto do ASP.NET Core API, aby uživatelé mohli nahrát DOCX a okamžitě
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

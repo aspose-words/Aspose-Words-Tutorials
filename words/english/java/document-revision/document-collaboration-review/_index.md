@@ -7,15 +7,7 @@ weight: 14
 url: /java/document-revision/document-collaboration-review/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Collaboration and Review
-
 
 ## Introduction to Aspose.Words for Java
 
@@ -92,14 +84,3 @@ Yes, Aspose.Words for Java is an excellent choice for collaborative document man
 ### Where can I find more information and documentation for Aspose.Words for Java?
 
 You can find comprehensive documentation for Aspose.Words for Java at [here](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

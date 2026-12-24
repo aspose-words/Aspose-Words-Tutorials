@@ -47,10 +47,6 @@ title: Wordで図形をグループ化 – 完全プログラミングガイド
 url: /ja/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word でシェイプをグループ化する – 完全プログラミングガイド
 
 Wordでシェイプをグループ化する必要がある場合、このチュートリアルではJavaとAspose.Wordsを使用した全プロセスを解説します。**空のWord文書を作成する**、**長方形シェイプを作成する**、**シェイプのサイズを設定する**、そして最終的に**複数のシェイプをグループ化して**単一オブジェクトとして動作させる方法を学びます。
@@ -227,8 +223,3 @@ public class GroupShapesDemo {
 - [Java 用 Aspose.Words でドキュメントシェイプを使用する](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Word 文書を Java で作成 – 影効果付き長方形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [.NET 用 Aspose.Words で Word 文書にグループシェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

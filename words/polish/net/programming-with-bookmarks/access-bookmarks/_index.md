@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do zakładek w dokumencie Word
 
 ## Wstęp
@@ -139,15 +133,3 @@ Tak, możesz usunąć zakładkę dzwoniąc pod numer `Remove` metodę na obiekci
 
 ### Czy Aspose.Words dla .NET jest kompatybilny z .NET Core?
 Tak, Aspose.Words dla .NET jest kompatybilny z .NET Core.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

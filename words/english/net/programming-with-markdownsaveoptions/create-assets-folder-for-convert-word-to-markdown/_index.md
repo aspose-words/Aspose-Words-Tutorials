@@ -31,10 +31,6 @@ title: Create Assets Folder for Convert Word to Markdown
 url: /net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Assets Folder for Convert Word to Markdown
 
 Ever needed to **create assets folder** when you **convert Word to Markdown**? If you’re pulling images out of a DOCX, setting up that folder correctly is the first step to a smooth conversion.  
@@ -227,13 +223,7 @@ Ready for the next step? Try customizing the callback to rename images based on 
 
 If you hit any snags or have ideas for improvement, drop a comment below
 
-
 ## Related Tutorials
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

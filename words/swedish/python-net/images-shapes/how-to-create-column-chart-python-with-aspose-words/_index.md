@@ -46,10 +46,6 @@ title: Hur man skapar stapeldiagram i Python med Aspose.Words
 url: /sv/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du ett stapeldiagram i Python med Aspose.Words
 
 Om du behöver skapa ett stapeldiagram i Python visar den här guiden exakt kod och resonemang du behöver. Med Aspose.Words diagram‑API kan du definiera exakta dimensioner, tillämpa en inbyggd stil och exportera resultatet utan att lämna Python.
@@ -180,8 +176,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Infoga ett enkelt stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

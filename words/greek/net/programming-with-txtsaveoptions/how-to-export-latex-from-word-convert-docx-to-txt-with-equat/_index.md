@@ -26,10 +26,6 @@ title: Πώς να εξάγετε LaTeX από το Word – Μετατροπή 
 url: /el/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε LaTeX από το Word – Μετατροπή DOCX σε TXT με Εξισώσεις
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε LaTeX** από ένα έγγραφο Word χωρίς να αντιγράφετε χειροκίνητα κάθε τύπο; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές συναντούν πρόβλημα όταν πρέπει να εξάγουν εξισώσεις από ένα *.docx* και να τις τροφοδοτήσουν σε μια αλυσίδα που υποστηρίζει LaTeX.  
@@ -218,8 +214,3 @@ namespace WordToLatexExport
 ---
 
 ![Διάγραμμα που δείχνει τη ροή: DOCX → Aspose.Words → TXT με εξισώσεις LaTeX](https://example.com/flow-diagram.png "διάγραμμα ροής εξαγωγής latex")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

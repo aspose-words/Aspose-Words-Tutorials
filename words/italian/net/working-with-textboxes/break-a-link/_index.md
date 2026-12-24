@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interrompi collegamento in avanti nel documento Word
-
 
 ## Introduzione
 
@@ -137,14 +130,3 @@ L'interruzione dei collegamenti può potenzialmente influire sul layout, sopratt
 ### Dove posso trovare altre risorse su come lavorare con Aspose.Words?
 
 Per ulteriori informazioni e risorse, puoi visitare il sito [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/) E [forum di supporto](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

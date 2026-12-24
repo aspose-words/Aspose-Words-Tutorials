@@ -54,10 +54,6 @@ title: Buat beberapa dokumen Word dengan Aspose.Words
 url: /id/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan beberapa dokumen Word dengan Aspose.Words
 
 Jika Anda perlu **menghasilkan beberapa dokumen Word** dalam C#, Aspose.Words menyediakan API yang ringkas yang menghilangkan boilerplate penanganan file. Baik Anda sedang membangun sistem penagihan atau perlu menghasilkan sekumpulan surat yang dipersonalisasi, panduan ini menunjukkan cara **membuat faktur dari templat** dan **menghasilkan dokumen Word secara batch** dengan hanya beberapa baris kode.
@@ -245,8 +241,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Combine Multiple Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [Apply Row Formatting in Word Documents with Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

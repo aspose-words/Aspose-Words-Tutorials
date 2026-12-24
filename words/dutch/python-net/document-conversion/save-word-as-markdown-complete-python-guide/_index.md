@@ -32,10 +32,6 @@ title: Word opslaan als Markdown – Complete Pythongids
 url: /nl/python/document-conversion/save-word-as-markdown-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als Markdown – Complete Python Gids
 
 Heb je ooit **Word opslaan als markdown** moeten doen maar wist je niet welke bibliotheek het zware werk aankon? Je bent niet de enige; ontwikkelaars vragen voortdurend: “hoe kan ik docx naar markdown converteren terwijl ik vergelijkingen behoud?” In deze tutorial lopen we een praktische, end‑to‑end oplossing door met Aspose.Words voor Python. Aan het einde kun je **docx naar markdown converteren**, de juiste exportmodus voor vergelijkingen kiezen, en het geheel integreren in je Python‑workflow.
@@ -267,8 +263,3 @@ Nu kun je vol vertrouwen **docx naar markdown converteren**, de juiste `export w
 
 - [Hoe Markdown opslaan vanuit Word – Complete Python Gids](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Convert docx naar markdown – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

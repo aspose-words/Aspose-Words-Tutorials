@@ -22,10 +22,6 @@ title: Salvar docx como markdown com Aspose.Words – Guia Completo
 url: /pt/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar docx como markdown – Guia de Programação Completo
 
 Já precisou **salvar docx como markdown** mas não tinha certeza de qual biblioteca manteria suas equações intactas? Você não está sozinho; muitos desenvolvedores se deparam com esse obstáculo ao migrar conteúdo baseado em Word para geradores de sites estáticos ou portais de documentação.  
@@ -204,8 +200,3 @@ Sinta-se à vontade para experimentar — troque `LATEX` por `Unicode`, habilite
 Feliz codificação, e que sua documentação esteja sempre sincronizada!  
 
 ![Salvar docx como markdown exemplo](https://example.com/images/save-docx-as-markdown.png "Ilustração de um arquivo Word sendo transformado em markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

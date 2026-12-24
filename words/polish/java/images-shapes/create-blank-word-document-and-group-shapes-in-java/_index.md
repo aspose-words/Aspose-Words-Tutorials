@@ -37,10 +37,6 @@ title: Utwórz pusty dokument Word i grupuj kształty w Javie
 url: /pl/java/images-shapes/create-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument Word i grupuj kształty w Javie
 
 Jeśli potrzebujesz **create blank Word document** programowo, Aspose.Words for Java ułatwia to. Ten tutorial pokazuje dokładnie, jak **create blank Word document**, wstawić **group shapes in Word**, zastosować **color rectangle shape**, i w końcu **save document as docx**. Po zakończeniu będziesz mieć ponownie używalny fragment kodu, który możesz wkleić do dowolnego projektu Java.
@@ -240,8 +236,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

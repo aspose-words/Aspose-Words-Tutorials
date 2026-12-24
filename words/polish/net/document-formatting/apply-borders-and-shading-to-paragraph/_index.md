@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj obramowanie i cieniowanie do akapitu w dokumencie Word
 
 ## Wstęp
@@ -131,15 +125,3 @@ Tak, możesz zastosować obramowanie i cieniowanie do określonych fragmentów t
 
 ### Czy mogę zautomatyzować ten proces dla wielu akapitów?  
 Zdecydowanie! Możesz przejść przez swoje akapity i zastosować te same ustawienia obramowania i cieniowania programowo.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

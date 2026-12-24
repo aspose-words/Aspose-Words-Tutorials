@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文檔頁首和頁尾樣式
 
 您是否希望透過 Java 來增強您的文件格式化技能？在本綜合指南中，我們將引導您完成使用 Aspose.Words for Java 設定文件頁首和頁尾樣式的過程。無論您是經驗豐富的開發人員還是剛開始您的旅程，我們的逐步說明和原始程式碼範例都將幫助您掌握文件處理的這一關鍵方面。
-
 
 ## 介紹
 
@@ -132,13 +125,3 @@ Aspose.Words for Java 支援多種文件格式，包括 DOC、DOCX、PDF 等。�
 記住要練習這些技能並嘗試不同的風格，以找到最適合您的文件的風格。 Aspose.Words for Java 讓您能夠完全控製文件格式，為創建令人驚嘆的內容開闢無限的可能性。
 
 因此，繼續吧，開始製作能給人留下深刻印象的文件。您在文件頁首和頁尾樣式方面新獲得的專業知識無疑將使您走上完美文件的道路。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

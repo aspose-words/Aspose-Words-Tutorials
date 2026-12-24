@@ -24,10 +24,6 @@ title: Docx mentése txt formátumban – Word egyenletek exportálása LaTeX‑
 url: /hu/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése txt‑ként – Word egyenletek exportálása LaTeX‑be
 
 Gondolkodtál már azon, hogyan **save docx as txt**-t végezz anélkül, hogy elveszítenéd a Word‑be gondosan beírt matematikát? Nem vagy egyedül. Sok fejlesztőnek kell egy Word‑fájlt egyszerű szövegként kiírni, miközben az egyenletek olvashatóak maradnak, és a szokásos másol‑beillesztés trükk csak összetörli a szimbólumokat.
@@ -207,8 +203,3 @@ Nyugodtan kísérletezz a `TxtSaveOptions`-szel – átkapcsolhatod a `setEncodi
 Ha elakadsz, hagyj egy megjegyzést alább, vagy nézd meg az Aspose hivatalos dokumentációját – meglepően alapos, és tucatnyi valós példát tartalmaz.
 
 Boldog kódolást, és élvezd a gazdag Word fájlok könnyű, LaTeX‑kész szöveggé alakításának egyszerűségét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

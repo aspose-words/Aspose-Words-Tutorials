@@ -22,10 +22,6 @@ title: Jak zapisać DOCX jako TXT z eksportem matematyki LaTeX
 url: /pl/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać DOCX jako TXT z eksportem równań LaTeX
 
 Zastanawiałeś się kiedyś **jak zapisać docx** jako zwykły tekst, zachowując czytelność równań matematycznych? Nie jesteś jedyny — wielu programistów napotyka ten problem, gdy potrzebują lekkiej wersji `.txt` dokumentu Word do kontroli wersji lub indeksowania wyszukiwania.  
@@ -189,8 +185,3 @@ Kolejne kroki?
 - Zbadaj inne formaty eksportu Aspose.Words (HTML, PDF), aby zobaczyć, jak radzą sobie z obrazami i stylami.  
 
 Śmiało modyfikuj kod, podziel się własnymi wskazówkami w komentarzach i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

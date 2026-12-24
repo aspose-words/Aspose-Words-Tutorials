@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير مصدر تحديث ثقافة الحقل
 
 ## مقدمة
@@ -104,14 +98,3 @@ doc.Save(dataDir + "WorkingWithFields.ChangeFieldUpdateCultureSource.docx");
 
 ### كيف أقوم بتنسيق التواريخ بنمط مختلف؟
 يمكنك تغيير نمط تنسيق التاريخ في `InsertField` الطريقة عن طريق تعديل `\\@` قيمة التبديل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ title: Set Default Font Settings in Aspose.Words for Java – Complete Guide
 url: /java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Default Font Settings in Aspose.Words for Java – Complete Guide
 
 Ever wondered how to **set default font settings** when loading a Word document with Aspose.Words for Java? You're not alone. Missing glyphs can turn a polished report into a garbled mess, and catching those font‑substitution warnings early saves hours of debugging.  
@@ -222,14 +218,8 @@ Next steps? Try swapping the fallback font, experiment with different document f
 
 Got questions or a tricky font‑substitution scenario? Drop a comment below, and happy coding!
 
-
 ## Related Tutorials
 
 - [Set Font Fallback Settings](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [Set Font Fallback Settings](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [Set Font Fallback Settings](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

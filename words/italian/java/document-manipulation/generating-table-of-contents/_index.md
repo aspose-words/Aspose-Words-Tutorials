@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generazione di un indice in Aspose.Words per Java
-
 
 ## Introduzione alla generazione di indici in Aspose.Words per Java
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 Ora hai un indice personalizzato nel tuo documento con tabulazioni regolate per l'allineamento dei numeri di pagina.
 
-
 ## Conclusione
 
 In questo tutorial abbiamo spiegato come generare un indice (TOC) utilizzando Aspose.Words per Java, una potente libreria per lavorare con i documenti Word. Un indice ben strutturato è essenziale per organizzare e navigare in documenti lunghi, e Aspose.Words fornisce gli strumenti per creare e personalizzare gli indici senza sforzo.
@@ -108,14 +100,3 @@ Per includere più livelli nel sommario, puoi modificare il campo Sommario e spe
 ### Posso modificare la posizione delle tabulazioni per voci specifiche dell'indice?
 
 Sì, come mostrato nell'esempio di codice sopra, è possibile modificare le posizioni delle tabulazioni per voci specifiche dell'indice scorrendo i paragrafi e modificando di conseguenza le tabulazioni.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

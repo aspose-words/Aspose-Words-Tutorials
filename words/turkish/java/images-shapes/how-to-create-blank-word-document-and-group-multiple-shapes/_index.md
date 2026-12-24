@@ -36,10 +36,6 @@ title: Boş bir Word belgesi oluşturma ve birden fazla şekli gruplama
 url: /tr/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş Word belgesi oluşturma ve birden fazla şekli gruplama
 
 Programlı olarak **boş Word belgesi oluşturmanız** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Bir grup şekli nasıl ekleyeceğinizi ve ardından o gruba **dikdörtgen eklemeyi** göreceksiniz; boş bir belgeden gruplanmış bir çizime kadar tam iş akışını kapsar.
@@ -159,8 +155,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [C#'ta boş Word belgesi oluşturma ve şekilleri gruplama](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [Word'de şekilleri gruplama ve Word belgesine şekil ekleme](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

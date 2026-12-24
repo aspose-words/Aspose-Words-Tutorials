@@ -10,12 +10,6 @@ url: /hi/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं
 
 इस ट्यूटोरियल में आप **कॉलम चार्ट** विज़ुअलाइज़ेशन सीधे Word दस्तावेज़ों में Aspose.Words for Java का उपयोग करके बनाएँगे। हम विभिन्न चार्ट प्रकार बनाना, कई सीरीज़ जोड़ना, चार्ट डेटा लेबल फ़ॉर्मेट करना, एक्सिस टाइप बदलना, और जब आप साफ़ लुक चाहते हैं तो चार्ट एक्सिस को छिपाना आदि दिखाएंगे। अंत तक आपके पास दस्तावेज़ों में रिच चार्ट एम्बेड करने के लिए एक ठोस, प्रोडक्शन‑रेडी तरीका होगा।
@@ -179,11 +173,3 @@ doc.save("Your Directory Path" + "WorkingWithCharts.NumberFormatForAxis.docx");
 **अंतिम अपडेट:** 2025-12-13  
 **टेस्टेड विद:** Aspose.Words for Java 24.12 (latest)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

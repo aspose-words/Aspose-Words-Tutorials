@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum - Szöveg keresése és cseréje
 
 A Szöveg keresése és cseréje oktatóanyag bemutatja, hogyan használhatja a Szöveg keresése és cseréje funkciókat a Word-dokumentumok gyors és hatékony szerkesztéséhez. Megtanulja, hogyan kereshet meg adott szavakat, kifejezéseket vagy mintákat, és hogyan cserélheti le azokat új tartalommal. Ezekkel a technikákkal automatizálhatja a szövegszerkesztési feladatokat, időt takaríthat meg, és javíthatja a dokumentumfeldolgozási munkafolyamat hatékonyságát.
@@ -38,13 +32,3 @@ Akár konkrét szavakat kell lecserélnie, akár szövegsablonokat kell frissít
 | [Hogyan generáljon dokumentumsablont és töltse fel adatokkal C#-ban](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Tanulja meg, hogyan hozhat létre dokumentumsablont és töltheti fel adatokal C#-ban az Aspose.Words for .NET segítségével. |
 | [Hogyan cserélje ki a helyőrzőket docx fájlokban az Aspose.Words segítségével](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Tanulja meg, hogyan helyettesítheti a helyőrzőket docx fájlokban az Aspose.Words for .NET használatával. |
 | [Hogyan végezzen levélösszevonást egy dokumentumban az Aspose.Words segítségével](./how-to-mail-merge-a-document-with-aspose-words/) | Tanulja meg, hogyan használja a levélösszevonást az Aspose.Words for .NET-ben. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

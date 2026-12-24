@@ -23,10 +23,6 @@ title: วิธีตรวจสอบไวยากรณ์ในเอก�
 url: /th/net/ai-powered-document-processing/how-to-check-grammar-in-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบไวยากรณ์ในเอกสาร Word – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีตรวจสอบไวยากรณ์ในเอกสาร Word** โดยไม่ต้องเปิดไฟล์ด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาที่สร้างเครื่องมือรายงาน, แพลตฟอร์ม e‑learning, หรือแอปที่มีเนื้อหามากมักเจออุปสรรคนี้บ่อยครั้ง ข่าวดีคืออะไร? ด้วย Aspose.Words AI คุณสามารถให้โมเดลระดับคลาวด์ทำงานหนักและแทรกการแก้ไขที่ติดตามโดยอัตโนมัติ ทำให้ผู้ใช้เห็นข้อเสนอแนะทุกอย่างเหมือนกับ “Track Changes” ของ Word
@@ -178,8 +174,3 @@ namespace GrammarCheckDemo
 
 - **เรื่องลิขสิทธิ์ล่ะ?**  
   คุณต้องมีไฟล์ลิขสิทธิ์ Aspose.Words ที่ถูกต้อง (`Aspose.Words.lic
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

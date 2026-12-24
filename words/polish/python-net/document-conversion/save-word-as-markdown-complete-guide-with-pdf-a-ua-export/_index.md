@@ -24,10 +24,6 @@ title: Zapisz Word jako markdown – Kompletny przewodnik z eksportem PDF/A‑UA
 url: /pl/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # zapisz Word jako markdown – Kompletny przewodnik z eksportem PDF/A‑UA
 
 Kiedykolwiek potrzebowałeś **zapisz Word jako markdown**, ale nie wiedziałeś, jak zachować równania LaTeX i obrazy wysokiej rozdzielczości? W tym samouczku pokażemy, jak **zapisz Word jako markdown** przy użyciu Aspose.Words for Python, a także jak **konwertować docx na markdown**, **ustawić rozdzielczość obrazów w markdown** oraz **konwertować Word na PDF/A‑UA**.
@@ -205,8 +201,3 @@ Jeśli którykolwiek z tych testów nie przejdzie, sprawdź flagę odzyskiwania 
 Teraz wiesz, jak **zapisz Word jako markdown** zachowując równania, obrazy wysokiej rozdzielczości i puste akapity, a także jak **konwertować word do pdf** w formacie PDF/A‑UA. Ten sam skrypt pokazuje, jak **ładować docx z odzyskiwaniem**, **ustawiać rozdzielczość obrazów w markdown** oraz radzić sobie z przypadkami brzegowymi w rzeczywistych projektach.
 
 Gotowy na kolejny krok? Spróbuj włączyć ten skrypt do pipeline CI, aby przy każdym commicie pliku `.docx` automatycznie powstawały świeże zasoby markdown i PDF. Albo eksperymentuj z `HtmlSaveOptions`, aby wygenerować wersję gotową do sieci obok markdown. Możliwości są nieograniczone – wystarczy dostosować opcje i obserwować efekty
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

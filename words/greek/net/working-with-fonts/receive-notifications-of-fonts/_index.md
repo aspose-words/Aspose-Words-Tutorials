@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη ειδοποιήσεων για γραμματοσειρές
 
 ## Εισαγωγή
@@ -130,14 +124,3 @@ doc.Save(dataDir + "WorkingWithFonts.ReceiveNotificationsOfFonts.pdf");
 ### Ε5: Είναι δυνατή η λήψη προσωρινής άδειας χρήσης για το Aspose.Words;
 
 Ναι, μπορείτε να λάβετε προσωρινή άδεια από το [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

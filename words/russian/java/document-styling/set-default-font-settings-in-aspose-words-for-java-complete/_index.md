@@ -42,10 +42,6 @@ title: Установите настройки шрифта по умолчан�
 url: /ru/java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить настройки шрифта по умолчанию в Aspose.Words for Java – Полное руководство
 
 Когда‑нибудь задумывались, как **установить настройки шрифта по умолчанию** при загрузке Word‑документа с помощью Aspose.Words for Java? Вы не одиноки. Отсутствующие глифы могут превратить аккуратный отчёт в набор нечитаемых символов, а раннее обнаружение предупреждений о замене шрифтов экономит часы отладки.  
@@ -229,8 +225,3 @@ public class FontConfig {
 - [Set Font Fallback Settings](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [Set Font Fallback Settings](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [Set Font Fallback Settings](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

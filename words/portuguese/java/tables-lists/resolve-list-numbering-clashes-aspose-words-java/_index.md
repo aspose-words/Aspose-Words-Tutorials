@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Resolver conflitos de numeração de listas com Aspose.Words para Java
 
 ## Introdução
@@ -149,13 +142,3 @@ Ao dominar os recursos do Aspose.Words Java, como `ImportFormatOptions` e `NodeI
 - **Comprar**: [Compre uma licença](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária**: [Página de compra da Aspose](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

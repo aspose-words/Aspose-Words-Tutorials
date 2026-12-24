@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu s možnostmi a nastavením dokumentu
 
 Výukové programy „Zpracování textu s možnostmi a nastavením dokumentu“ v Aspose.Words pro .NET vás provedou různými funkcemi a technikami pro manipulaci s možnostmi a nastavením dokumentu v Aspose.Words pro .NET. Tyto výukové programy vám pomohou pochopit, jak přizpůsobit nastavení nahrávání, spravovat písma, formáty dokumentů, šablony a další.
@@ -31,14 +25,3 @@ Výukové programy vysvětlují, jak přizpůsobit možnosti načítání dokume
 | [Přidat japonštinu jako jazyk pro úpravy](./add-japanese-as-editing-languages/) Naučte se, jak přidat japonštinu jako jazyk pro úpravy do dokumentů pomocí Aspose.Words pro .NET s tímto podrobným návodem krok za krokem. |
 | [Nastavit ruštinu jako výchozí jazyk pro úpravy](./set-russian-as-default-editing-language/) | Naučte se, jak nastavit ruštinu jako výchozí jazyk pro úpravy v dokumentech Word pomocí Aspose.Words pro .NET. Podrobné pokyny naleznete v našem podrobném návodu. |
 | [Nastavení nastavení stránky a formátování oddílů](./set-page-setup-and-section-formatting/) | Naučte se, jak nastavit nastavení stránky a formátování sekcí v dokumentech Word pomocí Aspose.Words pro .NET s naším podrobným návodem. Vylepšete prezentaci svého dokumentu bez námahy. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở rộng chức năng tài liệu bằng tiện ích mở rộng web
-
 
 ## Giới thiệu
 
@@ -122,14 +115,3 @@ Aspose.Words hỗ trợ nhiều định dạng để lưu tài liệu, bao gồm
 ### Có cách nào để tối ưu hóa hiệu suất của tiện ích mở rộng web không?
 
 Để tối ưu hóa hiệu suất của tiện ích mở rộng web, hãy giảm thiểu các yêu cầu bên ngoài, sử dụng tải không đồng bộ và thực hiện thử nghiệm kỹ lưỡng trên các trình duyệt và thiết bị khác nhau.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

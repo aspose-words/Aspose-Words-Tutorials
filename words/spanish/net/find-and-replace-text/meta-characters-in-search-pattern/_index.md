@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metacaracteres en el patrón de búsqueda
 
 ## Introducción
@@ -122,14 +116,3 @@ Puede obtener una licencia temporal en [aquí](https://purchase.aspose.com/tempo
 
 ### ¿Dónde puedo encontrar documentación más detallada de Aspose.Words para .NET?
 Puede encontrar documentación completa en el [Página de documentación de Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

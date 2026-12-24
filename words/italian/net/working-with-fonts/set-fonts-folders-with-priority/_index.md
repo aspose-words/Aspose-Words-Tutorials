@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta le cartelle dei font con priorità
 
 ## Introduzione
@@ -98,14 +92,3 @@ I font di sistema sono sempre inclusi per impostazione predefinita, ma è possib
 
 ### È possibile utilizzare percorsi di rete per cartelle di font personalizzati?
 Sì, è possibile specificare percorsi di rete come cartelle di font personalizzate, consentendo di centralizzare le risorse dei font in una posizione di rete.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Java로 Word에서 도형을 그룹화하는 방법 – 완전 가이드
 url: /ko/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 Java로 도형 그룹화하기 – 완전 가이드
 
 프로그래밍 방식으로 **Word에서 도형을 그룹화**해야 한다면, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 제공합니다. **사각형 도형 추가** 방법, 크기 조정, 도형 크기 설정, 그리고 마지막으로 그룹화된 사각형과 타원이 포함된 DOCX 파일을 저장하는 과정을 확인할 수 있습니다.
@@ -233,7 +229,6 @@ shape.setWidth(points);
 
 자유롭게 실험하고, **사각형 도형 코드**를 적용해 보며, 결과를 공유하세요
 
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
@@ -241,8 +236,3 @@ shape.setWidth(points);
 - [Word 문서 만들기 Java – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Java로 Word에서 사각형 도형 만들기 – 전체 가이드](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [.NET용 Aspose.Words를 사용한 Word 문서에서 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

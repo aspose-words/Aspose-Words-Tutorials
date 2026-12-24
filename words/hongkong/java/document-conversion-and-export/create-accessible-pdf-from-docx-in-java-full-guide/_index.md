@@ -70,10 +70,6 @@ title: 如何在 Java 中將 Word 另存為 PDF 並建立可存取的 PDF
 url: /zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 Word 另存為 PDF 並建立可存取的 PDF
 
 是否曾需要 **建立可存取的 PDF** 從 Word 文件，但不確定該選擇哪個 API？你並不孤單——如今可存取性是必備條件，正確的程式碼讓它變得輕而易舉。在本教學中，我們將示範如何使用 Java 將 DOCX 轉換為可存取的 PDF，並著重於 PDF/UA‑2 相容性。
@@ -286,11 +282,3 @@ A: 當設定 `PdfCompliance.PDF_UA_2` 後，Aspose.Words 會建立相容的結�
 - [Save Docx As Pdf With Aspose Words Complete Java Guide](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Export Docx To Pdf Complete Guide To Creating Accessible Pdf](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Convert Docx To Pdf In Java Step By Step Guide](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

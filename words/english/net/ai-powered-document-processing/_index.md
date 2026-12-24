@@ -7,12 +7,6 @@ weight: 1461
 url: /net/ai-powered-document-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI Powered Document Processing with Aspose.Words
 
 ## Introduction
@@ -21,7 +15,7 @@ When it comes to document processing, Aspose.Words for .NET is a powerhouse that
 
 ## Getting started with AI models
 
-Imagine being able to summarize documents with just a few clicks – sounds great, right? Let’s kick things off with the [Working with AI Model]({{< relref "working-with-ai-model/_index.md" >}}) tutorial, where you’ll learn to integrate AI for effective document summarization using Aspose.Words. It’s like having a personal assistant sifting through mountains of text, pinpointing what really matters, and condensing it for you. This tutorial lays a straightforward roadmap to implement AI models effectively. 
+Imagine being able to summarize documents with just a few clicks – sounds great, right? Let’s kick things off with the [Working with AI Model](working-with-ai-model/) tutorial, where you’ll learn to integrate AI for effective document summarization using Aspose.Words. It’s like having a personal assistant sifting through mountains of text, pinpointing what really matters, and condensing it for you. This tutorial lays a straightforward roadmap to implement AI models effectively.
 
 Here’s a quick C# example that shows how to load a Word document and call the built‑in Aspose LLM summarizer:
 
@@ -54,30 +48,22 @@ outputDoc.Save("summary.docx");
 
 ## Elevate your game with Google AI
 
-Next up, we have the [Working with Google AI Model]({{< relref "working-with-google-ai-model/_index.md" >}}) tutorial. Here’s the kicker – Google’s AI can work wonders when paired with Aspose.Words. In this tutorial, you’ll explore how to leverage Google’s powerful AI to create concise summaries effortlessly. Picture this: you have a long report to read, but with a summary generated in seconds, you can focus on decisions rather than diving deep into countless pages. It's efficiency at its best and a game‑changer for busy professionals!
+Next up, we have the [Working with Google AI Model](working-with-google-ai-model/) tutorial. Here’s the kicker – Google’s AI can work wonders when paired with Aspose.Words. In this tutorial, you’ll explore how to leverage Google’s powerful AI to create concise summaries effortlessly. Picture this: you have a long report to read, but with a summary generated in seconds, you can focus on decisions rather than diving deep into countless pages. It's efficiency at its best and a game‑changer for busy professionals!
 
 ## OpenAI for Document Summarization
 
-Ever dreamt of turning your lengthy documents into short, digestible summaries? The [Working with Open AI Model]({{< relref "working-with-open-ai-model/_index.md" >}}) tutorial is your answer! It opens doors to using OpenAI’s models in a practical way for summarization tasks. You can consider it your secret weapon in the document‑processing world – one that not only saves time but also ensures you never miss critical information.
+Ever dreamt of turning your lengthy documents into short, digestible summaries? The [Working with Open AI Model](working-with-open-ai-model/) tutorial is your answer! It opens doors to using OpenAI’s models in a practical way for summarization tasks. You can consider it your secret weapon in the document‑processing world – one that not only saves time but also ensures you never miss critical information.
 
 ## Mastering summarization techniques
 
-Finally, don’t forget to check out our [Working with Summarize Options]({{< relref "working-with-summarize-options/_index.md" >}}) tutorial, where we dive deeper into various summarization techniques within Aspose.Words. Each method is meticulously designed to help you optimize your workflow, turning complex documents into actionable insights faster than you can say "document management." 
+Finally, don’t forget to check out our [Working with Summarize Options](working-with-summarize-options/) tutorial, where we dive deeper into various summarization techniques within Aspose.Words. Each method is meticulously designed to help you optimize your workflow, turning complex documents into actionable insights faster than you can say "document management."
 
 ## AI powered document processing tutorials
 | Title | Description |
 | --- | --- |
-| [Working with AI Model]({{< relref "working-with-ai-model/_index.md" >}}) | Learn how to use Aspose.Words for .NET to summarize documents with AI. Easy steps for enhancing document management. |
-| [Working with Google AI Model]({{< relref "working-with-google-ai-model/_index.md" >}}) | Elevate your document processing with Aspose.Words for .NET and Google AI to create concise summaries effortlessly. |
-| [Working with Open AI Model]({{< relref "working-with-open-ai-model/_index.md" >}}) | Unlock efficient document summarization using Aspose.Words for .NET with OpenAI's powerful models. Dive into this comprehensive guide now. |
-| [Working with Summarize Options]({{< relref "working-with-summarize-options/_index.md" >}}) | Learn to effectively summarize Word documents using Aspose.Words for .NET with our step‑by‑step guide on integrating AI models for quick insights. |
-| [How to Check Grammar in Word Documents – Complete C# Guide]({{< relref "how-to-check-grammar-in-word-documents-complete-c-guide/_index.md" >}}) | Learn how to use Aspose.Words for .NET to check grammar in Word documents with a complete C# guide. |
-| [How to check grammar with a local LLM in C#]({{< relref "how-to-check-grammar-with-a-local-llm-in-c/_index.md" >}}) | Learn to integrate a local LLM in C# for grammar checking with Aspose.Words for .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+| [Working with AI Model](working-with-ai-model/) | Learn how to use Aspose.Words for .NET to summarize documents with AI. Easy steps for enhancing document management. |
+| [Working with Google AI Model](working-with-google-ai-model/) | Elevate your document processing with Aspose.Words for .NET and Google AI to create concise summaries effortlessly. |
+| [Working with Open AI Model](working-with-open-ai-model/) | Unlock efficient document summarization using Aspose.Words for .NET with OpenAI's powerful models. Dive into this comprehensive guide now. |
+| [Working with Summarize Options](working-with-summarize-options/) | Learn to effectively summarize Word documents using Aspose.Words for .NET with our step‑by‑step guide on integrating AI models for quick insights. |
+| [How to Check Grammar in Word Documents – Complete C# Guide](how-to-check-grammar-in-word-documents-complete-c-guide/) | Learn how to use Aspose.Words for .NET to check grammar in Word documents with a complete C# guide. |
+| [How to check grammar with a local LLM in C#](how-to-check-grammar-with-a-local-llm-in-c/) | Learn to integrate a local LLM in C# for grammar checking with Aspose.Words for .NET. |

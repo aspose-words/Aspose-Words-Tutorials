@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام الأقسام في Aspose.Words للغة Java
 
-
 إذا كنت ترغب في إدارة أقسام تطبيقات جافا باستخدام Aspose.Words، فأنت في المكان المناسب. في هذا الدليل الشامل، سنشرح لك العملية خطوة بخطوة، باستخدام الكود المصدري المُرفق.
-
 
 ## مقدمة
 
@@ -127,15 +119,3 @@ public void cloneSection() throws Exception {
 يمكنك شراء ترخيص لـ Aspose.Words لـ Java [هنا](https://purchase.aspose.com/buy).
 
 ابدأ باستخدام Aspose.Words for Java اليوم وقم بتحسين قدرات معالجة المستندات لديك!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

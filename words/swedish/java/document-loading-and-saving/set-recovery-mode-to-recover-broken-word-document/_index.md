@@ -22,10 +22,6 @@ title: Ställ in återställningsläge för att återställa ett trasigt Word‑
 url: /sv/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – Hur man återställer ett trasigt Word-dokument med Aspose.Words
 
 Har du någonsin försökt öppna en Word-fil som plötsligt vägrar att laddas? Du kanske stirrar på en korrupt *.docx* och undrar om du måste börja om från början. De goda nyheterna? **set recovery mode** i Aspose.Words ger dig ett smidigt sätt att *load document with recovery* och behålla det mesta av innehållet intakt.  
@@ -192,8 +188,3 @@ Vi har gått igenom allt du behöver för att **set recovery mode** i Aspose.Wor
 Redo för nästa utmaning? Prova att kombinera **set recovery mode** med Aspose.Words **document cleaning**‑API:er—ta bort dolda stycken, reparera trasiga hyperlänkar, eller till och med konvertera den återställda filen till PDF i ett svep. Möjligheterna är oändliga, och nu har du en solid grund för att tackla korrupta Word-filer direkt.
 
 Lycka till med kodandet, och må dina dokument förbli friska!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

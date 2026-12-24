@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividindo documentos em vários arquivos
 
 ## Introdução
@@ -93,14 +87,3 @@ Baixe a biblioteca de [aqui](https://releases.aspose.com/words/java/) e adicione
 
 ### Posso usar esse código em um aplicativo web?
 Com certeza! Basta garantir que as permissões necessárias para operações de E/S de arquivos estejam configuradas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

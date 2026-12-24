@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать таблицу в документе Word
 
 ## Введение
@@ -143,14 +137,3 @@ Aspose.Words предлагает [бесплатная пробная верс�
 
 ### Где я могу получить помощь, если у меня возникнут проблемы?
 Если вам нужна поддержка, ознакомьтесь с [Форум Aspose.Words](https://forum.aspose.com/c/words/8) где вы можете задать вопросы и получить помощь от сообщества и разработчиков Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

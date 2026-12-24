@@ -38,10 +38,6 @@ title: Cách lưu Word thành markdown với bảng HTML trong Java
 url: /vi/java/document-conversion-and-export/how-to-save-word-as-markdown-with-html-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Word dưới dạng markdown với bảng HTML trong Java
 
 Nếu bạn cần **save Word as markdown** trong khi giữ nguyên các bảng phức tạp, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sử dụng Aspose.Words for Java, bạn có thể **convert docx to markdown** và **export word tables html** để các bảng được hiển thị đúng trong tệp markdown được tạo.
@@ -193,8 +189,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Chuyển Word sang HTML và Tách tài liệu thành các trang HTML với Aspose.Words for Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
 - [Cách tải HTML và Lưu dưới dạng DOCX bằng Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

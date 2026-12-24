@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σχήματος ομάδας
 
 ## Εισαγωγή
@@ -143,14 +137,3 @@ doc.Save(dataDir + "WorkingWithShapes.AddGroupShape.docx");
 
 ### Είναι δυνατή η δυναμική ομαδοποίηση σχημάτων με βάση την εισαγωγή δεδομένων από τον χρήστη;
 Ναι, μπορείτε να δημιουργήσετε και να ομαδοποιήσετε δυναμικά σχήματα με βάση την εισαγωγή δεδομένων από τον χρήστη, προσαρμόζοντας ανάλογα τις ιδιότητες και τις μεθόδους.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

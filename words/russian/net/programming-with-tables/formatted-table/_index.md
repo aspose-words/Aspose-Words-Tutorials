@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматированная таблица
 
 ## Введение
@@ -183,14 +177,3 @@ Aspose.Words для .NET — платная библиотека, но вы мо
 
 ### Могу ли я создавать другие типы документов с помощью Aspose.Words для .NET?
 Да, Aspose.Words для .NET поддерживает различные форматы документов, включая PDF, HTML и TXT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

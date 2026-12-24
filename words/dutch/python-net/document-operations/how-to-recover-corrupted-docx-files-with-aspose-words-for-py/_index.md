@@ -37,10 +37,6 @@ title: Hoe corrupte docx‑bestanden te herstellen met Aspose.Words voor Python
 url: /nl/python/document-operations/how-to-recover-corrupted-docx-files-with-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe corrupte docx‑bestanden te herstellen met Aspose.Words voor Python
 
 Als je **corrupte docx**‑bestanden moet **herstellen**, maakt Aspose.Words voor Python het eenvoudig. Deze tutorial laat zien hoe je **herstelmodus inschakelt**, het beschadigde document laadt, en **het paginatelling controleert** om te bevestigen dat de **herstel van Word‑document**‑operatie geslaagd is.
@@ -210,8 +206,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Corrupt DOCX herstellen – Complete gids om herstelmodus in te schakelen & paginatelling te krijgen](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [hoe docx te herstellen – herstelmodus instellen & corrupte Word‑bestanden openen](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [Hoe docx te herstellen – herstelmodus inschakelen & waarschuwingen lezen](/words/english/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

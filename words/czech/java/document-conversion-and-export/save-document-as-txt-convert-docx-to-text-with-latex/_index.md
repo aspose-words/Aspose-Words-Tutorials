@@ -22,10 +22,6 @@ title: Uložit dokument jako TXT – převést DOCX na text pomocí LaTeXu
 url: /cs/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit dokument jako TXT – Převod DOCX na text s LaTeX
 
 Už jste někdy potřebovali **save document as txt**, ale nebyli jste si jisti, jak zachovat matematiku v pořádku? Nejste v tom sami. V mnoha projektech – například v datových pipelinech nebo generátorech statických stránek – budete chtít mít čistě textovou verzi souboru Word a zároveň chcete, aby rovnice přežily převod.  
@@ -223,8 +219,3 @@ Spusťte program, otevřete `output.txt` a uvidíte původní obsah plus LaTeX�
 ## Závěr
 
 Právě jsme ukázali, jak **save document as txt**, **convert docx to txt**, a **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

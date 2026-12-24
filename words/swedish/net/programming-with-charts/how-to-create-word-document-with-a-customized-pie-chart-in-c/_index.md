@@ -36,10 +36,6 @@ title: Hur man skapar ett Word‑dokument med ett anpassat cirkeldiagram i C#
 url: /sv/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar Word-dokument med ett anpassat cirkeldiagram i C#
 
 Om du behöver **skapa Word-dokument** programatiskt, visar den här handledningen hur du **infogar ett cirkeldiagram** och anpassar dess datalabels med hjälp av Aspose.Words för .NET. Du kommer också att lära dig hur du **genererar Word-fil** som innehåller ett fullt stylat diagram, och täcker allt från projektuppsättning till att spara det slutliga dokumentet.
@@ -169,8 +165,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Infoga kolumndiagram i ett Word-dokument](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Infoga områdesdiagram i ett Word-dokument](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Infoga spridningsdiagram i Word-dokument](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

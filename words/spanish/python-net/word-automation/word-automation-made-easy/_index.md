@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatización de palabras simplificada
 
 ## Introducción
@@ -185,14 +179,3 @@ Sí, Aspose.Words proporciona funciones de cifrado y protección con contraseña
 
 ### ¿Aspose.Words ofrece soporte para la manipulación de documentos basada en la nube?
 Sí, Aspose.Words se puede integrar perfectamente con plataformas en la nube, lo que lo convierte en una excelente opción para aplicaciones basadas en la nube.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

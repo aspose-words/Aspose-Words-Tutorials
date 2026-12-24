@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumnyomtatás
-
 
 ## Bevezetés
 
@@ -144,14 +137,3 @@ A nyomtatási beállításokat a következőképpen mentheti el: `PrintRequestAt
 ### 5. Hol találok további információt az Aspose.Words for Java-ról?
 
 Részletes információkért és további példákért látogasson el a [Aspose.Words dokumentáció](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

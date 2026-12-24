@@ -24,10 +24,6 @@ title: aspose words loadoptions – Récupérer des documents Word corrompus en 
 url: /fr/java/document-loading-and-saving/aspose-words-loadoptions-recover-corrupted-word-docs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose words loadoptions – Récupérer des documents Word corrompus en Java
 
 Vous avez déjà essayé d’ouvrir un fichier Word qui refuse soudainement de se charger ? C’est ce sentiment de coup de poing dans le ventre lorsqu’un client vous envoie un **docx corrompu** et que vous ne savez pas si vous pouvez le sauver. La bonne nouvelle ? Avec **aspose words loadoptions** vous pouvez indiquer à Aspose.Words exactement comment se comporter lorsqu’un document est endommagé, que ce soit en lançant une exception ou en tentant une réparation silencieuse.  
@@ -174,8 +170,3 @@ Vous disposez maintenant d’une recette solide, de bout en bout, pour utiliser 
 Prêt à aller plus loin ? Essayez de remplacer `RecoveryMode.STRICT` par `REPAIR` dans un job batch, ou étendez l’exemple pour enregistrer automatiquement le fichier réparé dans un dossier sécurisé. Les possibilités sont infinies, et avec Aspose.Words vous êtes équipé pour gérer même les pires dysfonctionnements de fichiers Word.
 
 Bon codage, et que vos documents se chargent toujours proprement !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

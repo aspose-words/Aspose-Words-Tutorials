@@ -24,10 +24,6 @@ title: Spara Word som PDF i C# – Fullständig guide för att konvertera DOCX t
 url: /sv/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Word som PDF i C# – Komplett guide
 
 Har du någonsin behövt **spara Word som PDF** från en .NET‑app men varit osäker på hur du behåller de flytande bilderna på rätt plats? Du är inte ensam. Många utvecklare fastnar när de konverterar ett DOCX‑dokument som innehåller bilder, textrutor eller diagram – de elementen försvinner antingen eller flyttas till en ny sida.  
@@ -210,8 +206,3 @@ Ta detta kodsnutt, anpassa alternativen efter dina behov, och du kan **spara dok
 Nästa steg kan vara att utforska **konvertera word pdf c#** för andra utdataformat (HTML, XPS) eller dyka djupare in i avancerade PDF‑funktioner som digitala signaturer. Möjligheterna är oändliga, och det grundläggande mönstret förblir detsamma: ladda → konfigurera → spara.
 
 Har du ett eget knep du vill dela? Lämna en kommentar, eller skicka in en Pull Request på GitHub‑gist‑länken nedan. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

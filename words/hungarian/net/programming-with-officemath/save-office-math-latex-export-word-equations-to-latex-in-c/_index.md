@@ -24,10 +24,6 @@ title: save office math latex – Word egyenletek exportálása LaTeX-be C#-ban
 url: /hu/net/programming-with-officemath/save-office-math-latex-export-word-equations-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save office math latex – Word egyenletek exportálása LaTeX-be az Aspose.Words segítségével
 
 Valaha szükséged volt **save office math latex** fájlra egy `.docx` fájlból, de nem tudtad, hol kezdj? Nem vagy egyedül, és a jó hír, hogy a megoldás meglehetősen egyszerű. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan exportálhatod a Word egyenleteket LaTeX-be (és még MathML-be) az Aspose.Words for .NET használatával, miközben megmutatjuk, hogyan **save word plain text** a matematikával együtt.
@@ -216,8 +212,3 @@ class Program
 
 - **Teljesítménybeli aggályok hatalmas dokumentumok esetén?**  
   A könyvtár streameli a kimenetet, így a memóriahasználat mérsékelt marad. Azonban
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

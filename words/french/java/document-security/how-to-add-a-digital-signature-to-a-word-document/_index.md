@@ -60,10 +60,6 @@ title: Comment ajouter une signature numérique à un document Word
 url: /fr/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter une signature numérique à un document Word
 
 Si vous avez besoin d’une signature numérique pour un contrat, un rapport ou tout document officiel, ce guide vous accompagne tout au long du processus complet. Vous apprendrez comment signer un fichier Word avec un certificat, configurer les options XAdES‑EPES et enregistrer le document signé sans quitter votre projet Java.
@@ -208,8 +204,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Détecter la signature numérique sur un document Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Vérifier la signature numérique avec Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Gestion des signatures numériques Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çitli Kod
 
 ## giriiş
@@ -117,14 +111,3 @@ Aspose topluluğundan ve geliştiricilerden destek alabilirsiniz [Burada](https:
 
 ### Aspose.Words başka hangi özellikleri sunuyor?
 Aspose.Words, belge dönüştürme, şablon tabanlı belge oluşturma, raporlama ve daha birçok özelliği içeren geniş bir yelpazede özellikler sunar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

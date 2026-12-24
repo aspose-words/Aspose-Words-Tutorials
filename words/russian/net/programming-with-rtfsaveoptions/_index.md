@@ -7,12 +7,6 @@
 "weight": 1690
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью Rtfsaveoptions
 
 Учебники Aspose.Words for .NET предназначены для того, чтобы провести вас через использование библиотеки Aspose.Words for .NET, которая позволяет вам легко и эффективно манипулировать и управлять документами Word. Учебник «Обработка Word с RTFSaveOptions» научит вас сохранять документы Word в формате RTF, используя различные параметры и настройки. Вы узнаете, как настраивать преобразование, управлять изображениями, шрифтами и многим другим. Следуйте пошаговым инструкциям и получайте результаты профессионального качества.
@@ -25,14 +19,3 @@
 | Название | Описание |
 | --- | --- |
 | [Сохранение изображений в формате WMF](./saving-images-as-wmf/) | Узнайте, как сохранять изображения в формате WMF в документах Word с помощью Aspose.Words для .NET с помощью нашего подробного пошагового руководства. Повысьте совместимость документов и качество изображений. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

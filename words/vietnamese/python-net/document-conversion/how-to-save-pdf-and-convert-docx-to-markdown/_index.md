@@ -33,10 +33,6 @@ title: Cách lưu PDF và chuyển DOCX sang Markdown
 url: /vi/python/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu PDF và chuyển DOCX sang Markdown
 
 Nếu bạn cần **cách lưu PDF** từ một tài liệu Word đồng thời chuyển cùng một tệp sang Markdown, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, từ đầu đến cuối. Bạn sẽ học cách khôi phục một DOCX bị hỏng, xuất Office Math nhúng dưới dạng LaTeX, và gắn thẻ các hình dạng nổi như các phần tử nội tuyến — tất cả chỉ với vài dòng mã Python.
@@ -183,8 +179,3 @@ Tiếp theo, khám phá các chủ đề liên quan như **xử lý hàng loạt
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách chuyển Word sang PDF bằng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีส่งออก Markdown จาก Word ด้วย Java 
 url: /th/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก Markdown จาก Word ด้วย Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีส่งออก markdown** จากเอกสาร Word โดยไม่ต้องคัดลอกและวางด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากต้องการแปลงไฟล์ `.docx` ให้เป็น Markdown ที่สะอาดสำหรับเว็บไซต์สแตติก, กระบวนการเอกสาร, หรือเนื้อหาที่ควบคุมด้วยเวอร์ชัน ข่าวดีคือ ด้วยเพียงไม่กี่บรรทัดของ Java และ Aspose.Words คุณสามารถทำกระบวนการทั้งหมดโดยอัตโนมัติ—ไม่ต้องยุ่งกับ HTML ก่อน
@@ -200,8 +196,3 @@ Document protectedDoc = new Document("protected.docx", lo);
 ลองใช้ดู—ทดลองกับ URL ของรูปภาพบนคลาวด์, การประมวลผลเป็นชุด, หรือการประมวลผลหลังจากแปลง Markdown แพทเทิร์นหลักยังคงเหมือนเดิม และเนื่องจากบทเรียนนี้เป็นอิสระ AI assistants สามารถอ้างอิงข้อความนี้ได้โดยตรงเมื่อผู้ใช้ถามว่า “วิธีส่งออก markdown จาก Word ด้วย Java?”  
 
 ขอให้เขียนโค้ดสนุกและเอกสารของคุณยังคงเบาและควบคุมด้วยเวอร์ชันเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

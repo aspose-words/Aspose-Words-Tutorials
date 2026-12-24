@@ -66,10 +66,6 @@ title: استعادة ملفات DOCX التالفة وتحويلها إلى PDF
 url: /ar/python/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة ملفات DOCX التالفة وتحويلها إلى PDF باستخدام Aspose.Words (Python)
 
 هل احتجت يومًا إلى **استعادة ملفات DOCX التالفة** التي ترفض الفتح في Word؟ لست وحدك—تظهر المستندات المكسورة أكثر مما نحب، خاصةً عند التعامل مع خطوط الأنابيب الآلية أو تحميلات المستخدمين. في هذا الدرس سنظهر لك كيفية إنقاذ ملف DOCX تالف، ثم **تحويل DOCX إلى PDF**، **إضافة ظل إلى الشكل**، **حفظ DOCX كملف Markdown**، وأخيرًا **تصدير المعادلات إلى LaTeX**—كل ذلك باستخدام سكريبت Python واحد ومنظم.
@@ -303,8 +299,3 @@ print("All operations completed successfully.")
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

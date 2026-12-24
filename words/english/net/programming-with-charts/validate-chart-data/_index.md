@@ -78,23 +78,11 @@ og_description: Step‑by‑step guide to add a column chart, check its series a
 og_image_alt: Guide showing how to validate chart series and data points in a Word document using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validate Chart Series and Data Points in a Word Document Using Aspose.Words
 In this tutorial you’ll learn how to generate a Word document that contains a column chart, programmatically add the desired data series, and verify that the chart holds the expected number of series and data points before saving. This ensures your generated charts are complete and accurate.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -137,12 +125,3 @@ A: Replace the constant `requiredPointsPerSeries` with a per‑series check (e.g
 
 **Q: If I load a document that already contains a chart with pre‑populated series, do I still need to clear them?**  
 A: Only if the existing series would cause `chartObj.Series.Count` to exceed the expected `requiredSeriesCount`; otherwise you can keep them and adjust `requiredSeriesCount` to match the actual number of series you intend to validate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

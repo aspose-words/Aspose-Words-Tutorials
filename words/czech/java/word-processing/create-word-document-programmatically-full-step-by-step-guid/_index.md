@@ -62,10 +62,6 @@ title: Vytvoření Word dokumentu programově – Kompletní průvodce krok za k
 url: /cs/java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu programově – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **vytvořit Word dokument programově**, ale nevedeli jste, kde začít? Nejste v tom sami — většina vývojářů narazí na stejnou překážku, když poprvé zkusí automatizovat soubory Office. Dobrá zpráva? Několik řádků C# a správná knihovna vám umožní vygenerovat .docx, vložit do něj ovládací prvek a uložit jej do libovolné složky na disku.
@@ -271,8 +267,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

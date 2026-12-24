@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití možností a nastavení dokumentu v Aspose.Words pro Javu
-
 
 ## Úvod do používání možností a nastavení dokumentu v Aspose.Words pro Javu
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 Editační jazyky hrají zásadní roli při zpracování dokumentů. S Aspose.Words pro Javu můžete nastavit a přizpůsobit editační jazyky tak, aby vyhovovaly jazykovým potřebám vašeho dokumentu.
 
-
 ## Závěr
 
 této příručce jsme se ponořili do různých možností a nastavení dokumentů dostupných v Aspose.Words pro Javu. Od optimalizace a zobrazení chyb až po možnosti čištění a zobrazení stylů nabízí tato výkonná knihovna rozsáhlé možnosti pro správu a přizpůsobení vašich dokumentů.
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

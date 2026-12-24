@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar tablas y diseños en documentos
-
 
 ## Introducción
 
@@ -129,14 +122,3 @@ Para obtener documentación detallada y recursos adicionales, visite la document
 ## Conclusión
 
 En esta guía completa, hemos explorado los pormenores de la gestión de tablas y diseños en documentos con Aspose.Words para Java. Desde la creación básica de tablas hasta la manipulación avanzada de diseños, ahora cuenta con los conocimientos y ejemplos de código fuente necesarios para mejorar sus capacidades de procesamiento de documentos. Recuerde que un diseño eficaz es esencial para crear documentos con un aspecto profesional, y Aspose.Words le proporciona las herramientas necesarias para lograrlo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

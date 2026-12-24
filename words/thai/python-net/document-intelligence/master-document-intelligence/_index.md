@@ -7,12 +7,7 @@ weight: 10
 url: /th/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญด้านความชาญฉลาดของเอกสาร
-
 
 ## ทำความเข้าใจเกี่ยวกับ Document Intelligence
 
@@ -308,10 +303,3 @@ Aspose.Words ช่วยให้ผู้ใช้ทำงานกับต�
 
 ### สามารถใช้อัลกอริทึมการเรียนรู้ของเครื่องกับ Aspose.Words สำหรับการจำแนกเอกสารได้หรือไม่
 ใช่ ผู้ใช้สามารถใช้อัลกอริธึมการเรียนรู้ของเครื่อง เช่น อัลกอริธึมที่จัดทำโดย scikit-learn ร่วมกับ Aspose.Words เพื่อจำแนกเอกสารตามเนื้อหา ซึ่งจะช่วยจัดระเบียบและจัดหมวดหมู่ที่เก็บเอกสารขนาดใหญ่ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

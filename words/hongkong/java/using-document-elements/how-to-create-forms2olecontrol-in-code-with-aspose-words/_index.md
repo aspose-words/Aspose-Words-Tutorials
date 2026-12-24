@@ -60,10 +60,6 @@ title: 如何在程式碼中使用 Aspose.Words 建立 forms2olecontrol
 url: /zh-hant/java/using-document-elements/how-to-create-forms2olecontrol-in-code-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在程式碼中使用 Aspose.Words 建立 forms2olecontrol
 
 如果您需要 **在程式碼中建立 forms2olecontrol**，本指南將向您展示如何使用 Aspose.Words .NET API 完成此操作。無論您是要自動化需要 ActiveX 命令按鈕的範本，或只是想以程式方式豐富 Word 文件，以下步驟皆涵蓋從插入控制項到設定外觀的全部內容。
@@ -275,8 +271,3 @@ namespace Forms2OleControlDemo
 - [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [在 Word 文件中使用 Aspose.Words for .NET 建立群組圖形](/words/english/net/working-with-shapes/add-group-shape/)
 - [使用 Aspose.Words 在 Word 中建立矩形圖形 – 步驟說明指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

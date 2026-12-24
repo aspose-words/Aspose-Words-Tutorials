@@ -39,10 +39,6 @@ title: Πώς να δημιουργήσετε κουμπί εντολής Active
 url: /el/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κουμπί εντολής ActiveX στο Word χρησιμοποιώντας C#
 
 Αν χρειάζεται να **δημιουργήσετε κουμπί εντολής ActiveX** μέσα σε ένα αρχείο Word, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Χρησιμοποιώντας το Aspose.Words for .NET μπορείτε να προσθέσετε, τοποθετήσετε και να διαμορφώσετε το κουμπί εξ ολοκλήρου από κώδικα C#.
@@ -209,8 +205,3 @@ static Forms2OleControl AddCommandButton(DocumentBuilder builder,
 - [Δημιουργία εγγράφου Word με Aspose.Words για .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Δημιουργία σχήματος ορθογωνίου στο Word με Aspose.Words – Οδηγός βήμα‑βήμα](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Δημιουργία εγγράφου Word με πίνακα χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

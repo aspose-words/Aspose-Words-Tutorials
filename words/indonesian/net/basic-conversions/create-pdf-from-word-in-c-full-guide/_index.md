@@ -22,10 +22,6 @@ title: Buat PDF dari Word di C# – Panduan Lengkap
 url: /id/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF dari Word di C# – Panduan Lengkap
 
 Pernah perlu **membuat PDF dari Word** tetapi tidak yakin panggilan API mana yang tepat? Anda bukan satu-satunya—para pengembang terus menanyakan cara mengubah `.docx` menjadi PDF bersih tanpa kehilangan tata letak, terutama ketika bentuk mengambang terlibat.  
@@ -184,8 +180,3 @@ Setiap hal ini dibangun di atas konsep inti yang kami bahas, sehingga Anda berad
 **Intinya**: Dengan hanya tiga baris kode—load, configure, save—Anda dapat dengan andal **membuat PDF dari Word** di C#. Baik Anda membangun mesin pelaporan, sistem manajemen dokumen, atau utilitas desktop sederhana, pola ini memberi Anda fondasi yang kuat dan siap produksi. Cobalah, sesuaikan opsi sesuai kebutuhan, dan biarkan konversi PDF menjadi sangat mudah.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

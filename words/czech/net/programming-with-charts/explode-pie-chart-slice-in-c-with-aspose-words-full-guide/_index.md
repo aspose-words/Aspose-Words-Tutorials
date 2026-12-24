@@ -66,10 +66,6 @@ title: Rozbalení výseče koláčového grafu v C# s Aspose.Words – Kompletn�
 url: /cs/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení výseče koláčového grafu v C# pomocí Aspose.Words – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **rozdělit výseč koláčového grafu** v dokumentu Word pomocí C#? Nejste jediní. Ať už připravujete obchodní prezentaci nebo vizualizujete výsledky průzkumu, rozdělená výseč přitáhne pozornost přesně tam, kde ji chcete. V tomto tutoriálu projdeme celý proces – načtení dokumentu, získání grafu, rozdělení první výseče, úpravu velikosti díry u prstencového grafu a dokonce změnu datových bodů grafu.
@@ -254,8 +250,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

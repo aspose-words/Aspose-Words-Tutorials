@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用文件範圍
-
 
 ## Aspose.Words for Java 文件範圍使用簡介
 
@@ -82,14 +75,3 @@ Aspose.Words for Java 中的文件範圍是文件的特定部分，可以獨立�
 ### 在哪裡可以找到 Java 函式庫的 Aspose.Words？
 
 您可以從 Aspose 網站下載 Aspose.Words for Java 程式庫 [這裡](https://releases。aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

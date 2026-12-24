@@ -35,10 +35,6 @@ title: ActiveX 명령 버튼을 이용한 C# Word 문서 생성 방법
 url: /ko/net/working-with-oleobjects-and-activex/how-to-create-word-document-c-with-an-activex-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ActiveX 명령 버튼이 포함된 Word document C# 만드는 방법
 
 **Word document C#**에 인터랙티브 버튼을 포함해야 할 때, 이 가이드는 정확한 방법을 보여줍니다. 처음 두 문장을 읽고 전체적인 접근 방식을 파악한 뒤, 다음 단계들을 따라가며 작성해야 할 모든 코드를 확인하세요.
@@ -197,8 +193,3 @@ class Program
 
 - [How to add ActiveX button in a Word document with Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

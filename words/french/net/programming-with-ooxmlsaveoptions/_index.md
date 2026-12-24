@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec Ooxmlsaveoptions
 
 Les tutoriels Aspose.Words pour .NET sur le traitement de texte avec OOXMLSaveOptions fournissent des instructions étape par étape pour manipuler les options d'enregistrement OOXML dans vos documents. Ces tutoriels vous guident pas à pas pour personnaliser les paramètres de sauvegarde, tels que la rétrocompatibilité, la compression d'image et la gestion des polices intégrées. Vous apprendrez à utiliser ces options pour obtenir des résultats de sauvegarde précis et optimisés pour vos besoins spécifiques.
@@ -29,13 +23,3 @@ Que vous souhaitiez créer des documents compatibles avec les anciennes versions
 | [Mettre à jour la propriété de l'heure de la dernière sauvegarde](./update-last-saved-time-property/) | Apprenez à mettre à jour la propriété « Dernier enregistrement » dans vos documents Word avec Aspose.Words pour .NET. Suivez notre guide détaillé, étape par étape. |
 | [Conserver les caractères de contrôle hérités](./keep-legacy-control-chars/) | Apprenez à conserver les caractères de contrôle hérités dans les documents Word à l'aide d'Aspose.Words pour .NET avec ce guide étape par étape. |
 | [Définir le niveau de compression](./set-compression-level/) | Apprenez à définir le niveau de compression de vos documents Word avec Aspose.Words pour .NET. Suivez notre guide étape par étape pour optimiser le stockage et les performances de vos documents. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

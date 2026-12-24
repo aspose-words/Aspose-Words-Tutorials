@@ -34,10 +34,6 @@ title: Ẩn hình ảnh trong Word – hướng dẫn Java từng bước với 
 url: /vi/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn hình ảnh trong Word – hướng dẫn Java từng bước với Aspose
 
 Nếu bạn cần **ẩn hình ảnh trong Word** một cách lập trình, hướng dẫn này sẽ trình bày giải pháp đầy đủ. Bạn sẽ thấy cách xác định một hình ảnh, áp dụng cờ ẩn, và ghi lại tệp đã cập nhật trở lại đĩa.
@@ -174,8 +170,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Ẩn trục biểu đồ trong tài liệu Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Hiển thị/Ẩn nội dung được đánh dấu trong tài liệu Word](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Chèn hình ảnh nội tuyến trong tài liệu Word bằng Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Crea un documento Word vuoto e inserisci un controllo di testo semplice
 url: /it/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un documento Word vuoto e inserisci un controllo di testo semplice
 
 Se hai bisogno di **creare un documento Word vuoto** programmaticamente, questa guida ti mostra come farlo con C#. Imparerai a **inserire un controllo di testo semplice**, **impostare il testo segnaposto**, **aggiungere un nome segnaposto** e infine **salvare il documento come docx**. I passaggi sono completamente autonomi, quindi puoi copiare il codice in qualsiasi progetto .NET e eseguirlo subito.
@@ -234,14 +230,8 @@ Sentiti libero di sperimentare con altri tipi di controllo, combinare più segna
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

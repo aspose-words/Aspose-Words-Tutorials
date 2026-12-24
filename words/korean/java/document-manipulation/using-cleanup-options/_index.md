@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 정리 옵션 사용
-
 
 ## Aspose.Words for Java에서 정리 옵션 사용 소개
 
@@ -183,14 +176,3 @@ Aspose.Words for Java를 사용하여 문서에서 빈 문단을 제거하려면
 ### Aspose.Words for Java에서 정리 옵션을 사용자 정의할 수 있나요?
 
 네, 특정 요구 사항에 맞게 정리 옵션을 사용자 지정할 수 있습니다. 적용할 정리 옵션을 선택하고 문서 정리 요구 사항에 맞게 구성하여 최종 문서가 원하는 기준을 충족하도록 할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

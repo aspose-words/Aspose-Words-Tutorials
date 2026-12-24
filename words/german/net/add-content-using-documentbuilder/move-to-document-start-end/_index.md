@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschieben zum Dokumentanfang und Ende im Word-Dokument
 
 ## Einführung
@@ -93,15 +87,3 @@ Ja, Aspose.Words für .NET unterstützt sowohl .NET Framework als auch .NET Core
 
 ### Wo finde ich weitere Tutorials zu Aspose.Words für .NET?  
 Sie können sich die [Dokumentation](https://reference.aspose.com/words/net/) oder besuchen Sie ihre [Support-Forum](https://forum.aspose.com/c/words/8) für weitere Hilfe.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

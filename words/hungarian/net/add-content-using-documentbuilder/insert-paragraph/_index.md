@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdés beszúrása Word dokumentumba
 
 ## Bevezetés
@@ -96,15 +90,3 @@ Igen, programozottan titkosíthatja és biztosíthatja dokumentumait az Aspose.W
 
 ### Hol találok további segítséget és támogatást az Aspose.Words for .NET-hez?
 Látogassa meg a [Aspose.Words fórum](https://forum.aspose.com/c/words/8) a közösségi támogatásért és a beszélgetésekért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

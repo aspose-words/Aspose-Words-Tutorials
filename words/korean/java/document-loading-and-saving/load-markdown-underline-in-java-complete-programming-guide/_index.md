@@ -48,10 +48,6 @@ title: Java에서 마크다운 밑줄 불러오기 – 완전 프로그래밍 �
 url: /ko/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 마크다운 밑줄 로드 – 완전 프로그래밍 가이드
 
 Markdown 파일을 `Document` 객체로 변환하면서 **markdown 밑줄 로드**가 필요하다면, 이 가이드는 정확한 방법을 보여줍니다. 또한 **markdown을 문서에 로드**하면서 밑줄 스타일을 잃지 않는 방법을 배워 원본 Markdown 서식이 완전히 보존되도록 할 수 있습니다.
@@ -203,13 +199,7 @@ public class LoadMarkdownUnderlineDemo {
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

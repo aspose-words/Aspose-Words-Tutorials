@@ -24,10 +24,6 @@ title: Word belgelerini yüklerken uyarı geri çağrısı oluşturma – Tam K�
 url: /tr/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uyarı geri araması oluştur – Word belgesi yükle & eksik yazı tiplerini tespit et
 
 Hiç **uyarı geri araması oluşturma** ihtiyacı hissettiniz mi ve bazı yazı tiplerinin neden aniden kaybolduğunu merak ettiniz mi? Tek başınıza değilsiniz. Birçok kurumsal uygulamada eksik yazı tipleri düzen felaketlerine yol açar ve uygun bir geri arama olmadan sorunu fark etmeyebilirsiniz.  
@@ -263,8 +259,3 @@ Belirli bir uç durum hakkında sorularınız var mı—ör. OpenType özellikle
 ---
 
 ![Uyarı geri araması diyagramı](https://example.com/images/create-warning-callback.png "Uyarı geri araması diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

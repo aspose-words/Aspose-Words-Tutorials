@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้แบบอักษรจากเครื่องเป้าหมาย
 
 ## การแนะนำ
@@ -119,15 +113,3 @@ System.Diagnostics.Process.Start(dataDir + "WorkingWithHtmlFixedSaveOptions.UseF
 
 ### ฉันสามารถปรับแต่งเอาต์พุต HTML เพิ่มเติมได้หรือไม่
 แน่นอน! `HtmlFixedSaveOptions` คลาสมีคุณสมบัติต่างๆ เพื่อปรับแต่งผลลัพธ์ HTML สำรวจ [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับตัวเลือกที่มีทั้งหมด
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

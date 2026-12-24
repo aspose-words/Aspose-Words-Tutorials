@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les dossiers de polices
 
 ## Introduction
@@ -111,14 +105,3 @@ Aspose.Words prend en charge une large gamme de formats de fichiers, notamment D
 ### Comment puis-je obtenir une licence temporaire pour Aspose.Words ?
 
 Vous pouvez obtenir un [permis temporaire](https://purchase.aspose.com/temporary-license/) depuis le site Web Aspose pour tester toutes les fonctionnalités d'Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

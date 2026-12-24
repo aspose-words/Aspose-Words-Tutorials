@@ -23,10 +23,6 @@ title: Criar PDF acessível a partir do Word – Guia passo a passo
 url: /pt/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF Acessível a partir do Word – Guia Passo a Passo
 
 Já precisou **criar PDF acessível** a partir de um documento Word, mas não sabia quais configurações ajustar? Você não está sozinho. Em muitos ambientes corporativos, acessibilidade não é um recurso opcional — é obrigatório, especialmente quando você precisa atender aos padrões PDF/UA‑2.  
@@ -204,8 +200,3 @@ Se você deseja **salvar word como pdf** em outros cenários — como geração 
 Pronto para o próximo desafio? Tente **exportar docx para pdf** enquanto adiciona marcas d'água, ou experimente **converter word para pdf** em uma API web que devolve o PDF como um array de bytes. O céu é o limite, e agora você tem uma base sólida para criar fluxos de trabalho de documentos acessíveis.
 
 *Feliz codificação, e que seus PDFs estejam sempre legíveis!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

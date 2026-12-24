@@ -57,10 +57,6 @@ title: DOCX को Markdown में बदलते समय इमेज क
 url: /hi/python/document-conversion/how-to-rename-images-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को Markdown में बदलते समय इमेज का नाम कैसे बदलें
 
 क्या आपने कभी सोचा है कि DOCX फ़ाइल को Markdown में बदलते समय **इमेजों के नाम** को स्वचालित रूप से कैसे बदलें? आप अकेले नहीं हैं। कई दस्तावेज़ीकरण पाइपलाइन में डिफ़ॉल्ट इमेज नाम (जैसे `image1.png`) को ट्रैक करना एक दुःस्वप्न बन जाता है, विशेष रूप से जब वही markdown टीमों के बीच संस्करण‑नियंत्रित होता है।  
@@ -227,15 +223,8 @@ new_name = f"{hash}{ext}"
 
 ## पूर्ण कार्यशील स्क्रिप्ट – कॉपी, पेस्ट, रन  
 
-
-
 ## अब आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
 - [save docx as markdown – इमेज एक्सट्रैक्शन के साथ पूर्ण C# गाइड](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

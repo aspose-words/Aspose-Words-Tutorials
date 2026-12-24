@@ -74,10 +74,6 @@ title: Как конвертировать docx в markdown с изображе�
 url: /ru/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать docx в markdown с изображениями в подпапке
 
 Если вам нужно **конвертировать docx в markdown**, при этом аккуратно упорядочить каждое встроенное изображение, вы попали в нужное место. Многие разработчики программно генерируют отчёты, руководства или черновики блогов и в итоге получают хаотичную смесь файлов изображений, разбросанных по каталогу вывода. В этом руководстве показан чистый, основанный на обратных вызовах подход с использованием Aspose.Words для .NET, который экспортирует документ в markdown, сохраняет каждое изображение в отдельную папку *md‑resources* и сохраняет готовый markdown‑файл, готовый к публикации.
@@ -313,8 +309,3 @@ class Program
 - [Создать markdown из экспорта документа и сохранить изображения](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [Мастерство конвертации markdown с Aspose.Words: руководство по таблицам и изображениям](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [Конвертировать docx в pdf с экспортом встроенных фигур пошагово](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 11
 url: /cs/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Využití možností záložek dokumentu
-
 
 ## Zavedení
 
@@ -158,9 +153,3 @@ Absolutně! Ze záložek můžete extrahovat text a další obsah, což je užit
 ### Kde mohu získat přístup k dokumentaci Aspose.Words pro Python API?
 
  Dokumentaci k Aspose.Words pro Python API můžete najít na adrese[zde](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

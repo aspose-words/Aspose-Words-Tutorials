@@ -29,10 +29,6 @@ title: Java에서 경고 콜백 등록 – 완전 프로그래밍 가이드
 url: /ko/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 경고 콜백 등록 – 완전 프로그래밍 가이드
 
 문서가 사용자 정의 글꼴에 의존할 때, 조용히 글꼴이 대체되어 레이아웃이 깨지는 경우가 있습니다. 이러한 문제를 감지하려면 경고를 수신해야 합니다. 이 가이드에서는 **경고 콜백을 등록**하고 **누락된 글꼴을 감지**하는 실용적인 솔루션을 단계별로 살펴봅니다.
@@ -236,8 +232,3 @@ Document loaded and saved successfully.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

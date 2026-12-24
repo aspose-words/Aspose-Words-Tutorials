@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένη εκτύπωση εγγράφων
-
 
 ## Εισαγωγή
 
@@ -93,14 +86,3 @@ doc.print("printerName");
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση του Aspose.Words για Java;
 
 Ναι, μπορείτε να αποκτήσετε πρόσβαση σε μια δοκιμαστική έκδοση του Aspose.Words για Java από τον ιστότοπό τους.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

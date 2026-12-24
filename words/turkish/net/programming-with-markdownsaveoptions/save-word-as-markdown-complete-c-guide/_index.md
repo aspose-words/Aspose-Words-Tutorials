@@ -25,10 +25,6 @@ title: Word'ü Markdown Olarak Kaydet – Tam C# Rehberi
 url: /tr/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydet – Tam C# Rehberi
 
 Hiç **Word'ü markdown olarak kaydetmek** istediğinizde, denklemlerinizi kaybetmeden dönüşümü yapabilecek bir kütüphanenin olup olmadığından emin olmadınız mı? Tek başınıza değilsiniz. Birçok projede—belgelendirme oluşturucular, statik‑site boru hatları veya akademik bloglar—geliştiriciler bir `.docx` dosyasına bakar ve onun sihirli bir şekilde temiz markdown'a dönüşmesini ister.  
@@ -185,8 +181,3 @@ Aspose.Words kullanarak **Word'ü markdown olarak kaydetmeyi**, **docx'i markdow
 Sırada ne var? HTML çıktısına ihtiyacınız varsa `MarkdownSaveOptions` yerine `HtmlSaveOptions` kullanmayı deneyin veya görüntüleri doğrudan markdown'a gömmek için `ExportImagesAsBase64` bayrağını keşfedin. Tek dosyalı bir markdown yükü istediğinizde her iki yaklaşım da kullanışlıdır.
 
 Herhangi bir tuhaflıkla karşılaşırsanız—belki garip bir tablo düzeni ya da desteklenmeyen bir Word özelliği—aşağıya bir yorum bırakın. İyi dönüşümler, ve Aspose.Words ile **Word'ü markdown'a dönüştürmenin** basitliğinin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

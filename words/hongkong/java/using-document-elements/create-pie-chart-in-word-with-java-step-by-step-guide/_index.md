@@ -57,10 +57,6 @@ title: 使用 Java 在 Word 中建立圓餅圖 – 逐步指南
 url: /zh-hant/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 Java 建立圓餅圖 – 步驟指南
 
 如果您需要以程式方式 **在 Word 中建立圓餅圖**，本指南將向您展示如何使用 Java 和 Aspose.Words 完成。您將學習完整的工作流程，從插入圖表、加入資料點到旋轉第一個切片。
@@ -196,8 +192,3 @@ public class PieChartInWord {
 - [如何使用 Aspose.Words for Java 建立柱狀圖](/words/english/java/document-conversion-and-export/using-charts/)
 - [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

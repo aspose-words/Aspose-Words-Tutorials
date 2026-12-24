@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ों में उन्नत खोज और प्रतिस्थापन तकनीकें
-
 
 ## वर्ड दस्तावेज़ों में उन्नत खोज और प्रतिस्थापन तकनीकों का परिचय
 
@@ -127,14 +120,3 @@ Word दस्तावेज़ों को कुशलतापूर्व�
 ### क्या मैं किए गए परिवर्तनों पर नज़र रखते हुए पाठ को बदल सकता हूँ?
 
 हां, आप इसका उपयोग करके परिवर्तनों को ट्रैक कर सकते हैं `revision` Aspose.Words की यह सुविधा आपको दस्तावेज़ में किए गए सभी संशोधनों पर नज़र रखने की अनुमति देती है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C#でPNGをBase64に変換する – 完全ガイド
 url: /ja/net/basic-conversions/convert-png-to-base64-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPNGをBase64に変換する – 完全ガイド
 
 **PNGをBase64に変換**したいけど、どこから始めればいいかわからないことはありませんか？同じ壁にぶつかる開発者は多いです。画像をHTMLやCSSに直接埋め込む際にこの作業が必要になります。正しい手順さえ分かれば、解決はとてもシンプルです。
@@ -201,8 +197,3 @@ await args.Stream.CopyToAsync(memory);
 ここからは、オンザフライでの画像リサイズや、生成したデータURI のキャッシュ、SVG プレースホルダーの生成などに挑戦できます。どのシナリオでも、**画像ストリームをBase64に変換してマークアップに直接埋め込む** パターンは堅実な基盤となります。
 
 ワークフローに独自の工夫があればぜひコメントで共有してください。WebAssembly や Blazor での実装例も歓迎です。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

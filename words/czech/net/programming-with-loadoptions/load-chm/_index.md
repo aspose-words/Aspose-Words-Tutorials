@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení souborů CHM do dokumentu Word
 
 ## Zavedení
@@ -130,15 +124,3 @@ Ano, můžete vytvořit skript nebo funkci pro automatizaci procesu načítání
 ### Kde najdu více informací o Aspose.Words pro .NET?
 
 Můžete navštívit [dokumentace](https://reference.aspose.com/words/net/) pro podrobnější informace a příklady.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Aspose.Words for Python を使用して DOCX ファイルから Markdown 
 url: /ja/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python を使用して DOCX ファイルから Markdown を保存する方法
 
 Word 文書から **Markdown を保存する方法** が必要な場合、このチュートリアルでは Aspose.Words for Python を使った正確な手順を示します。静的サイトジェネレータの構築、ドキュメントの作成、あるいはナレッジベース用のコンテンツ抽出など、docx を markdown に変換し、数式を保持し、数行のコードで出力を制御できます。
@@ -196,8 +192,3 @@ Markdown のスタイリングは限定的です。Aspose.Words は見出し、�
 - [How to convert docx to markdown with Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [How to save Word as markdown and preserve equations with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

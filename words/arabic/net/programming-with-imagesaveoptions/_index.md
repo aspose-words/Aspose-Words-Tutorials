@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام خيارات حفظ الصور
 
 ستساعدك دروس Aspose.Words for .NET حول معالجة النصوص باستخدام ImageSaveOptions على إتقان ميزات معالجة الصور المتقدمة في مستندات Word. سترشدك هذه الدروس خطوة بخطوة إلى كيفية استخدام خيارات حفظ الصور، بما في ذلك الضغط، واختيار تنسيق الصورة، وضبط جودتها، والمزيد. ستتعلم كيفية تخصيص معالجة الصور عند إنشاء المستندات أو تحويلها، مما يمنحك تحكمًا دقيقًا في مظهر وحجم الصور في ملفات Word.
@@ -31,13 +25,3 @@
 | [إنشاء شبكة PNG من مستند Word – دليل خطوة بخطوة](./create-png-grid-from-word-document-step-by-step-guide/) |تعلم كيفية إنشاء شبكة من صور PNG من مستند Word باستخدام Aspose.Words for .NET في دليل شامل خطوة بخطوة. |
 | [كيفية ضبط الدقة عند تحويل Word إلى PNG – دليل كامل](./how-to-set-resolution-when-converting-word-to-png-complete-g/) |تعلم كيفية تعيين الدقة عند تحويل مستندات Word إلى PNG باستخدام Aspose.Words for .NET مع دليل كامل. |
 | [تحويل docx إلى png – دليل خطوة بخطوة كامل](./convert-docx-to-png-complete-step-by-step-guide/) |تعلم كيفية تحويل ملفات docx إلى صور PNG باستخدام Aspose.Words for .NET مع شرح شامل خطوة بخطوة. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

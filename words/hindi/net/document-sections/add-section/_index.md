@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में नया अनुभाग जोड़ें
 
 Aspose.Words for .NET जटिल दस्तावेज़ संरचनाओं को संभालने के लिए शक्तिशाली API प्रदान करके Word दस्तावेज़ों के साथ काम करना आसान बनाता है। यह ट्यूटोरियल आपको प्रोग्रामेटिक रूप से Word दस्तावेज़ में एक नया अनुभाग जोड़ने के बारे में बताता है। `Document` और `DocumentBuilder` कक्षाओं में, आप दस्तावेज़ को आरंभ करना, पाठ जोड़ना और एक नया अनुभाग जोड़ना सीखेंगे। यह उन डेवलपर्स के लिए बिल्कुल सही है जो सटीकता के साथ वर्ड दस्तावेज़ निर्माण और हेरफेर को स्वचालित करना चाहते हैं।  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/add-section" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## .NET के लिए Aspose.Words हेतु स्थापना निर्देश  
 
 1. .NET के लिए Aspose.Words डाउनलोड करें:  
@@ -48,12 +36,3 @@ Aspose.Words for .NET जटिल दस्तावेज़ संरचन�
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

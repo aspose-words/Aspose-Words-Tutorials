@@ -60,10 +60,6 @@ title: Convertir DOCX en PDF C# – Guide complet étape par étape
 url: /fr/net/basic-conversions/convert-docx-to-pdf-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir DOCX en PDF C# – Guide complet étape par étape
 
 Vous vous êtes déjà demandé comment **convertir docx en pdf c#** sans lancer Microsoft Word ? Vous n'êtes pas seul. De nombreux développeurs doivent transformer un fichier Word en PDF sur un serveur, dans un job en arrière‑plan, ou dans un pipeline CI, et ils ne veulent pas la surcharge d’une installation Office basée sur une interface utilisateur.
@@ -302,8 +298,3 @@ Essayez-le dans votre propre projet, ajustez les `PdfSaveOptions` pour correspon
 
 - [Convertir un fichier Word en PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Exporter les en-têtes, pieds de page et signets du document Word vers un document PDF](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

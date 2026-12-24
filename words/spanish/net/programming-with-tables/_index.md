@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con tablas
 
 Los tutoriales de Aspose.Words para .NET sobre procesamiento de textos con tablas le guiarán a través de las diversas funciones y técnicas para manipular tablas en sus documentos de Word. Aprenderá a crear, modificar y formatear tablas, así como a agregar celdas, filas y columnas dinámicamente. Estos tutoriales le proporcionarán instrucciones detalladas paso a paso, ejemplos de código claros y explicaciones para ayudarle a dominar la manipulación de tablas en Aspose.Words para .NET.
@@ -48,14 +42,3 @@ Siguiendo estos tutoriales, podrá aprovechar al máximo las funciones de manipu
 | [Obtener una posición de mesa flotante](./get-floating-table-position/) Aprenda a obtener posiciones de tablas flotantes en documentos de Word con Aspose.Words para .NET. Esta guía detallada paso a paso le explicará todo lo que necesita saber.
 | [Posición de mesa flotante](./floating-table-position/) | Aprenda a controlar la posición flotante de las tablas en documentos de Word usando Aspose.Words para .NET con nuestra guía detallada paso a paso. |
 | [Establecer posición horizontal o vertical relativa](./set-relative-horizontal-or-vertical-position/) Aprenda a establecer posiciones horizontales y verticales relativas para tablas en documentos de Word usando Aspose.Words para .NET con esta guía paso a paso. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

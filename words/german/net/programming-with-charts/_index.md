@@ -7,12 +7,6 @@
 "weight": 1540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden der Word Chart-API
 
 Die Tutorials zur Grafikprogrammierung von Aspose.Words für .NET bieten umfassende Informationen zum Erstellen und Bearbeiten von Grafiken in Ihren Word-Dokumenten. Die Tutorials führen Sie Schritt für Schritt durch das Hinzufügen von Diagrammen, das Anpassen ihres Erscheinungsbilds, das Bearbeiten von Daten und vieles mehr. Egal, ob Sie Anfänger oder erfahrener Entwickler sind, diese Tutorials helfen Ihnen, die Grafikfunktionen von Aspose.Words zu meistern.
@@ -22,30 +16,6 @@ In diesen Tutorials lernen Sie, wie Sie verschiedene Diagrammtypen wie Balken-, 
 Mit diesen Tutorials können Sie Ihre Word-Dokumente mit ansprechenden und informativen Grafiken aufwerten. Sie lernen, wie Sie die erweiterten Grafikfunktionen von Aspose.Words für .NET nutzen und effektiv in Ihre Anwendungen integrieren. Entdecken Sie diese Tutorials, um Ihre Grafikkenntnisse in Aspose.Words zu erweitern.
 
  ## Anleitungen
-
-{{< tutorial-card link="./uniform-data-labels/" title="Einheitliche Datenbeschriftungen in einem Säulendiagramm mit Aspose.Words für .NET festlegen" imgSrc="./uniform-data-labels/images/thumb.png" >}}
-
-{{< tutorial-card link="./resize-chart/" title="Diagramm proportional skalieren beim Ändern der Seitengröße in Word mit Aspose.Words für .NET" imgSrc="./resize-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-custom-chart/" title="Benutzerdefiniertes Säulendiagramm in Word‑Dokument einfügen mit Aspose.Words für .NET" imgSrc="./insert-custom-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./hide-plot-border/" title="Plot‑Bereichsrand in einem Säulendiagramm mit Aspose.Words für .NET ausblenden" imgSrc="./hide-plot-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./remove-chart-series/" title="Entfernen einer Diagrammserie aus einem Word Document mit Aspose.Words für .NET" imgSrc="./remove-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-sample-column-chart/" title="Beispiel‑Säulendiagramm in ein Word‑Dokument einfügen mit Aspose.Words für .NET" imgSrc="./insert-sample-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-named-series/" title="Eine benannte Datenreihe zu einem Histogramm‑Diagramm in Word hinzufügen mit Aspose.Words für .NET" imgSrc="./add-named-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./validate-chart-data/" title="Diagramm‑Reihen und Datenpunkte in einem Word‑Dokument mit Aspose.Words für .NET validieren" imgSrc="./validate-chart-data/images/thumb.png" >}}
-
-{{< tutorial-card link="./customize-x-axis-gridlines/" title="Anpassen der X‑Achsen‑Gitternetzlinien in einem Säulendiagramm mit Aspose.Words für .NET" imgSrc="./customize-x-axis-gridlines/images/thumb.png" >}}
-
-{{< tutorial-card link="./format-secondary-axis/" title="Sekundäre X‑Achse formatieren und Anzeigeeinheiten auf Tausend setzen in Word‑Liniendiagrammen mit Aspose.Words für .NET" imgSrc="./format-secondary-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./update-chart-title/" title="Diagrammtitel aktualisieren und Legenden‑Sichtbarkeit in Word mit Aspose.Words für .NET umschalten" imgSrc="./update-chart-title/images/thumb.png" >}}
-
-
 
 | Titel | Beschreibung |
 | --- | --- |
@@ -79,13 +49,3 @@ Mit diesen Tutorials können Sie Ihre Word-Dokumente mit ansprechenden und infor
 
 | [Erstellen eines Kreisdiagramms in einem Word-Dokument mit Aspose.Words](./create-pie-chart-word-document-with-aspose-words/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Kreisdiagramm in ein Word-Dokument einfügen. |
 | [Radar-Diagramm erstellen und in Word einfügen mit C#](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Radar-Diagramm erstellen und in ein Word-Dokument einfügen. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

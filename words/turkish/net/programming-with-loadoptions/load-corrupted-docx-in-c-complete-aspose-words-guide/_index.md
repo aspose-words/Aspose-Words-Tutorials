@@ -23,10 +23,6 @@ title: C#'de Bozuk DOCX Yükleme – Tam Aspose.Words Rehberi
 url: /tr/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk DOCX Yükleme – Tam Aspose.Words Rehberi
 
 Hiç **bozuk docx yüklemeyi** denediniz ve uygulamanızın anında çökmesini izlediniz mi? Bu, özellikle dosyanın geri kalan kısmı tamamen sağlamsa hayal kırıklığı yaratır. İyi haber? Aspose.Words, hasarlı bölümlerle nasıl başa çıkılacağı konusunda ince ayarlı kontrol sağlar, böylece kullanılabilir olanı hâlâ çıkarabilirsiniz.
@@ -297,8 +293,3 @@ Bu bilgiyle, potansiyel olarak ölümcül bir hatayı zarif bir geri dönüşe d
 Sorularınız veya işbirliği yapmayan zor bir dosyanız mı var? Aşağıya yorum bırakın, birlikte sorun giderelim. Kodlamanın tadını çıkarın!
 
 ![Diagram showing the load corrupted docx workflow](/images/load-corrupted-docx-workflow.png "load corrupted docx workflow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

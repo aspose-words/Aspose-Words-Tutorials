@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsomming van onderliggende knooppunten
 
 ## Invoering
@@ -111,15 +105,3 @@ U kunt beginnen met een gratis proefperiode of een tijdelijke licentie verkrijge
 
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 Bezoek de [Aspose.Words voor .NET API-documentatie](https://reference.aspose.com/words/net/) voor meer voorbeelden en gedetailleerde documentatie.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

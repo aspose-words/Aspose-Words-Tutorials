@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přijímání a zamítání změn dokumentů
-
 
 ## Úvod do Aspose.Words pro Javu
 
@@ -102,14 +95,3 @@ Změny, které byly přijaty nebo odmítnuty, bohužel nelze v knihovně Aspose.
 ### Kde najdu více informací a dokumentaci k Aspose.Words pro Javu?
 
 Podrobnou dokumentaci a příklady naleznete na [Referenční příručka k Aspose.Words pro Java API](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

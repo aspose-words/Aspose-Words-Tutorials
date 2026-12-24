@@ -42,10 +42,6 @@ title: Enregistrer le document Word après avoir modifié le graphique en anneau
 url: /fr/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un document Word après avoir modifié un graphique en anneau avec Java
 
 Si vous devez **enregistrer un document Word** contenant un graphique en anneau personnalisé, ce guide vous montre exactement comment faire. En quelques lignes de Java, vous pouvez modifier le trou de l’anneau, faire pivoter le graphique en anneau, puis écrire le résultat sur le disque.
@@ -184,17 +180,10 @@ Les deux changements visuels sont reflétés immédiatement dans Word.
 | **Besoin de modifier la taille du trou dynamiquement** | Calculez le pourcentage souhaité en fonction des valeurs de données, puis appelez `setHoleSize(computedValue)`. |
 | **Enregistrement vers un flux** | Utilisez
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Save Word with Password using Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

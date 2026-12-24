@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συγχώνευση εγγράφων με το DocumentBuilder
-
 
 ## Εισαγωγή στη συγχώνευση εγγράφων με το DocumentBuilder
 
@@ -102,14 +95,3 @@ doc.save("merged_document.docx");
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και πόρους;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και πόρους για το Aspose.Words για Java στον ιστότοπο του Aspose: [Aspose.Words για τεκμηρίωση Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

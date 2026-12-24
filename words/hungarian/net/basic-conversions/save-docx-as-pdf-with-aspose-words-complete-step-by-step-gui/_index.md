@@ -58,10 +58,6 @@ title: DOCX mentése PDF-be az Aspose.Words segítségével – Teljes lépésr�
 url: /hu/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése PDF‑ként Aspose.Words‑szal – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **mentheted a DOCX‑et PDF‑ként** anélkül, hogy elveszítenéd a nehézkes lebegő alakzatokat? Nem vagy egyedül. Sok vállalati projektben a végső PDF‑nek pontosan úgy kell kinéznie, mint az eredeti Word‑fájl, beleértve a formákat is, és egy gyors Google‑keresés gyakran félkész válaszokra vezet.  
@@ -250,15 +246,9 @@ Nyugodtan írj kommentet, ha elakadsz, vagy oszd meg, hogyan testre szabtad a **
 
 ![Diagram showing the flow from DOCX to PDF using Aspose.Words – save docx as pdf](/images/save-docx-as-pdf-flow.png "save docx as pdf flow diagram")
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd, illetve alternatív megvalósítási módokat felfedezhess.
 
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

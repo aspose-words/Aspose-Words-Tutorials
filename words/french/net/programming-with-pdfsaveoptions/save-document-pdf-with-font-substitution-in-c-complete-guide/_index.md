@@ -32,10 +32,6 @@ title: Enregistrer un document PDF avec substitution de police en C# – Guide c
 url: /fr/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un document PDF avec substitution de police en C# – Guide complet
 
 Vous avez déjà eu besoin d'**save document PDF** à partir d'un fichier Word mais les polices apparaissent incorrectes dans le PDF final ? Vous n'êtes pas le seul—les incompatibilités de polices sont un casse‑tête fréquent, surtout lorsque la machine cible n'a pas les polices d'origine installées.  
@@ -240,8 +236,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Incorporer des sous‑ensembles de polices dans un document PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Incorporer des polices dans un document PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

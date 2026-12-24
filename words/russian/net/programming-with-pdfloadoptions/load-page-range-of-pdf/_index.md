@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузить диапазон страниц PDF
 
 ## Введение
@@ -112,17 +106,3 @@ Aspose.Words позволяет вам указать один диапазон 
 
 ### Где я могу найти более подробную документацию?
 Вы можете найти подробную документацию по Aspose.Words для .NET [здесь](https://reference.aspose.com/words/net/).
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

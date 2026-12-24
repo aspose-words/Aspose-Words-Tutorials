@@ -38,10 +38,6 @@ title: Сборка cmake x64 – Полное руководство по г�
 url: /ru/python/integration-interoperability/cmake-build-x64-complete-guide-to-generating-and-building-vs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cmake build x64 – Полное руководство по генерации и сборке проектов VS 2022
 
 Вы когда‑нибудь задавались вопросом, **как использовать CMake**, чтобы создать 64‑разрядное решение Visual Studio, не теряя волосы? Вы не одиноки. В этом руководстве мы пройдем через рабочий процесс **cmake build x64**, который задаёт каталог исходников, запускает генератор для Visual Studio 2022 и, наконец, собирает проект VS — всё с помощью нескольких чистых команд Bash.
@@ -217,8 +213,3 @@ cmake -G "Visual Studio 17 2022" -Thost=x64 -Ax64 \
 - [Создать таблицу](/words/hindi/net/add-content-using-documentbuilder/build-table/)
 - [Создать таблицу со стилем](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
 - [Создать таблицу с границами](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

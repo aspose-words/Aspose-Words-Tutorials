@@ -54,10 +54,6 @@ title: Cách sử dụng Aspose để chèn hình ảnh và ẩn nó trong tài 
 url: /vi/java/images-shapes/how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose để chèn hình ảnh và ẩn nó trong tài liệu Word
 
 Nếu bạn cần **aspose insert image** vào một tệp Word mà vẫn giữ cho hình ảnh không hiển thị, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ Java đầy đủ chèn hình ảnh, đánh dấu nó là ẩn và lưu tài liệu mà không ảnh hưởng tới bố cục.  
@@ -206,17 +202,10 @@ Khám phá các biến thể này sẽ giúp bạn xây dựng quy trình tài l
 
 *Bây giờ bạn đã biết cách **aspose insert image**, ẩn nó, và giữ cho các tệp Word của mình gọn gàng. Hãy thử nghiệm với các định dạng hình ảnh khác nhau, tùy chọn vị trí và cách chuyển đổi hiển thị để phù hợp với nhu cầu dự án của bạn.*
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to insert image into docx and hide image in Word with Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 - [Create word document with a hidden image in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
 - [Hide picture in Word – step‑by‑step Java guide with Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

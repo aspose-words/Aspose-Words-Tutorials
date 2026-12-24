@@ -53,10 +53,6 @@ title: Πώς να προσθέσετε σχήμα σε έγγραφα Word με
 url: /el/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε σχήμα σε έγγραφα Word με το Aspose.Words for Java
 
 Αν χρειάζεστε **προσθήκη σχήματος σε Word** έγγραφα προγραμματιστικά, το Aspose.Words for Java το καθιστά απλό. Σε αυτόν τον οδηγό θα μάθετε **πώς να εισάγετε σχήμα**, να ελέγξετε την ορατότητά του, και **πώς να κρύψετε σχήμα** ώστε το τελικό αρχείο να φαίνεται ακριβώς όπως το περιμένετε.
@@ -226,8 +222,3 @@ builder.write("Confidential");
 - [Δημιουργήστε ένα έγγραφο Word προγραμματιστικά, προσθέστε και κρύψτε ένα σχήμα σε Java χρησιμοποιώντας το Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Πώς να κρύψετε σχήμα σε έγγραφο Word χρησιμοποιώντας Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Δημιουργήστε ένα κενό έγγραφο .docx Word και προσθέστε ένα κρυφό ορθογώνιο σχήμα με το Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea elenchi multilivello in Word con Aspose.Words
 Questo esempio illustra come creare un elenco multilivello in un documento Word utilizzando Aspose.Words per .NET. Inizializza un nuovo documento e un'istanza di DocumentBuilder, applica un formato di numerazione, crea elementi principali e secondari e salva il documento come file .docx. Segui la guida passo passo per formattare in modo efficiente il tuo documento con elenchi numerati.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 Per utilizzare Aspose.Words per .NET, seguire questi passaggi:
 1. Scarica la libreria: Visita il [Pagina di download di Aspose.Words per .NET](https://www.aspose.com/downloads/words/net).
@@ -37,16 +25,6 @@ Per utilizzare Aspose.Words per .NET, seguire questi passaggi:
 4. Applica licenza (facoltativo):  
    Per utilizzare la versione completa, [applicare una licenza](https://purchase.aspose.com/temporary-license/) o utilizzare un [prova gratuita](https://releases.aspose.com/words/net/).  
 
-
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

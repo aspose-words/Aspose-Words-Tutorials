@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentwijzigingen accepteren en afwijzen
-
 
 ## Inleiding tot Aspose.Words voor Java
 
@@ -102,14 +95,3 @@ Helaas kunnen geaccepteerde of afgewezen wijzigingen niet eenvoudig ongedaan wor
 ### Waar kan ik meer informatie en documentatie vinden over Aspose.Words voor Java?
 
 Voor gedetailleerde documentatie en voorbeelden, bezoek de [Aspose.Words voor Java API-referentie](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

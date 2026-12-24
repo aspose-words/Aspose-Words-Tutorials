@@ -67,10 +67,6 @@ title: Δημιουργία εγγράφου Word με κουμπί ActiveX – 
 url: /el/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου Word με Κουμπί ActiveX – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε έγγραφο Word** που περιέχει ένα λειτουργικό κουμπί ActiveX; Ίσως αυτοματοποιείτε μια αναφορά και χρειάζεστε έναν κλικ‑μεγέθυνση “Έγκριση” απευθείας μέσα στο αρχείο. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από το ξεκίνημα—χρησιμοποιώντας το Aspose.Words for .NET για να προσθέσουμε ένα κουμπί εντολής ActiveX, να ορίσουμε το μέγεθός του και να το ενσωματώσουμε εκεί που το χρειάζεστε.  
@@ -259,8 +255,3 @@ class Program
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

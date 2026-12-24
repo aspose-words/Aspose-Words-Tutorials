@@ -59,10 +59,6 @@ title: C#에서 Word 차트에 데이터 레이블 추가하는 방법 – 단�
 url: /ko/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Word 차트에 데이터 레이블 추가하는 방법 – 단계별 가이드
 
 Word 문서에 포함된 차트에 **how to add data labels**를 추가해야 하는 경우, 이 가이드는 실행해야 할 정확한 코드를 보여줍니다. 차트 속성을 편집하고, 차트 데이터 레이블을 중앙에 배치하고, 차트에 백분율을 표시하며, 모든 시나리오에 맞게 차트 데이터 레이블을 사용자 정의하는 방법을 확인할 수 있습니다.
@@ -238,8 +234,3 @@ chart.Title.Font.Size = 14;
 - [차트 데이터 레이블 사용자 정의](/words/english/net/programming-with-charts/chart-data-label/)
 - [차트에서 데이터 레이블 기본 옵션 설정](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [차트의 단일 데이터 포인트 사용자 정의](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

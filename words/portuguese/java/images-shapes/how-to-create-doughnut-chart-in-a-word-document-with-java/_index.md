@@ -36,10 +36,6 @@ title: Como criar um gráfico de rosca em um documento Word com Java
 url: /pt/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar um gráfico de rosca em um documento Word com Java
 
 Se você precisa **criar um gráfico de rosca** dentro de um arquivo Word, este tutorial mostra uma solução completa, pronta‑para‑executar. Você verá como **inserir um gráfico de pizza**, transformá‑lo em uma rosca, **girar o gráfico de pizza** para melhor equilíbrio e **formatar o gráfico de pizza** para combinar com a identidade visual da sua marca. Ao final, você terá um documento Word profissional que pode ser usado em relatórios, painéis ou anexos de e‑mail automatizados.
@@ -211,8 +207,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Inserir gráfico de colunas em um documento Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Inserir gráfico de dispersão em documento Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

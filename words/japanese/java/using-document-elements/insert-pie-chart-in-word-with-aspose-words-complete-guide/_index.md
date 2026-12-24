@@ -45,10 +45,6 @@ title: Aspose.WordsでWordに円グラフを挿入する完全ガイド
 url: /ja/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用した Word への円グラフ挿入 – 完全ガイド
 
 Word レポートに **円グラフを挿入** したいと思ったことはありませんか？ 方法が分からずに戸惑うことも多いでしょう。多くのビジネスアプリでは、円グラフの視覚的インパクトがデータを瞬時に分かりやすくし、Aspose.Words を使えば数行のコードでそれが実現できます。
@@ -224,8 +220,3 @@ namespace PieChartDemo
 - [Aspose.Words for .NET を使用した Word への列グラフ挿入](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET を使用した Word 文書へのエリアチャート挿入 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Aspose.Words for .NET を使用した Word の散布図作成](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

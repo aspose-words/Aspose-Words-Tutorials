@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用 XML 数据
-
 
 ## Aspose.Words for Java 中使用 XML 数据的简介
 
@@ -84,14 +77,3 @@ doc.save("Your Directory Path" + "MustacheSyntaxUsingDataSet.docx");
 ### Mustache 语法是什么？什么时候应该使用它？
 
 Mustache 语法允许您以更灵活的方式格式化邮件合并字段。使用 `doc.getMailMerge().setUseNonMergeFields(true)` 启用 Mustache 语法。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

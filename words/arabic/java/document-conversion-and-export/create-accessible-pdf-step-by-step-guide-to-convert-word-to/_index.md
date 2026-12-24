@@ -22,10 +22,6 @@ title: إنشاء PDF ميسّر – دليل خطوة بخطوة لتحويل W
 url: /ar/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للوصول** من مستند Word لكنك لم تكن متأكدًا من إعدادات API التي تضمن التوافق مع PDF/UA؟ لست وحدك. في العديد من المؤسسات، يرفض الفريق القانوني ملف PDF غير مُوسوم لسهولة الوصول، حتى وإن كان التصميم البصري مثاليًا.  
@@ -201,8 +197,3 @@ for (File file : folder.listFiles((d, n) -> n.endsWith(".docx"))) {
 ![Screenshot of an accessible PDF opened in Adobe Acrobat showing the PDF/UA tag in the document properties](/images/accessible-pdf-properties.png){: .center-image alt="create accessible pdf example in Acrobat"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

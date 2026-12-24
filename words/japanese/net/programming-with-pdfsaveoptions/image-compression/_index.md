@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文書内の画像圧縮
 
 ## 導入
@@ -119,7 +113,6 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", save
 
 画像を圧縮してPDFドキュメントのサイズを縮小することは、ドキュメントのパフォーマンスとストレージを最適化する上で不可欠なステップです。Aspose.Words for .NETには、画像圧縮を効果的に制御するための強力なツールが備わっています。このチュートリアルで説明する手順に従うことで、高品質かつコンパクトなPDFドキュメントを実現できます。基本的な圧縮から高度な圧縮まで、Aspose.Wordsはお客様のニーズに柔軟に対応します。
 
-
 ## よくある質問
 
 ### PDF での画像圧縮とは何ですか?
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

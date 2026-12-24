@@ -24,10 +24,6 @@ title: चेतावनियों को कैसे कैप्चर क
 url: /hi/java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चेतावनियों को कैप्चर कैसे करें – Aspose.Words में लापता फ़ॉन्ट्स का पता लगाएँ
 
 क्या आपने कभी सोचा है **चेतावनियों को कैसे कैप्चर किया जाए** जब कोई Word दस्तावेज़ लोड होता है और कुछ फ़ॉन्ट्स मशीन पर उपलब्ध नहीं होते? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में, लापता फ़ॉन्ट्स चुपचाप लेआउट में बदलाव कर देते हैं, और यह जानने का एकमात्र तरीका है Aspose.Words द्वारा उत्पन्न चेतावनी स्ट्रीम को सुनना।  
@@ -206,8 +202,3 @@ Requested: Comic Sans MS → Substituted: Arial
 अगला कदम उठाने के लिए तैयार हैं? इस पैटर्न को **लापता इमेजेज़ का पता लगाने**, **असमर्थित फीचर्स को ट्रैक करने**, या यहाँ तक कि **लापता फ़ॉन्ट्स को आउटपुट फ़ाइल में ऑटो‑एम्बेड करने** के लिए विस्तारित करें। वही चेतावनी‑कैप्चर दृष्टिकोण कई अन्य दस्तावेज़‑प्रोसेसिंग परिदृश्यों में काम करता है, जिससे आपका कोड मजबूत और भविष्य‑सुरक्षित बनता है।  
 
 हैप्पी कोडिंग, और आपके दस्तावेज़ हमेशा सुंदर रूप से रेंडर हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

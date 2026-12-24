@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書にテキスト入力フォームフィールドを挿入する
 
 ## 導入
@@ -105,15 +99,3 @@ Aspose.Wordsは、一部機能制限付きの無料試用版を提供してい�
 
 ### Aspose.Words for .NET に関するその他のチュートリアルはどこで見つかりますか?
 さらに詳しいチュートリアルやドキュメントについては、 [Aspose.Words for .NET ドキュメント ページ](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Jak kontrolovat gramatiku ve Word dokumentech – Kompletní průvodce C#
 url: /cs/net/ai-powered-document-processing/how-to-check-grammar-in-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kontrolovat gramatiku v dokumentech Word – Kompletní průvodce v C#
 
 Už jste se někdy zamysleli **jak kontrolovat gramatiku v dokumentech Word** bez ručního otevírání souboru? Nejste jediní — vývojáři, kteří vytvářejí nástroje pro reportování, e‑learningové platformy nebo jakoukoli aplikaci s velkým množstvím obsahu, tuto překážku potkávají poměrně často. Dobrá zpráva? S Aspose.Words AI můžete nechat cloudový model udělat těžkou práci a automaticky vložit sledované revize, takže koncový uživatel vidí každé návrhy stejně jako nativní funkce Wordu „Track Changes“.
@@ -179,8 +175,3 @@ namespace GrammarCheckDemo
 
 - **Co licencování?**  
   Potřebujete platný soubor licence Aspose.Words (`Aspose.Words.lic
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

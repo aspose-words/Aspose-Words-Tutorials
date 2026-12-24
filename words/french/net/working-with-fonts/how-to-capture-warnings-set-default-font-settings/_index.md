@@ -27,10 +27,6 @@ title: Comment capturer les avertissements – Définir les paramètres de polic
 url: /fr/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment capturer les avertissements – Définir les paramètres de police par défaut
 
 **Comment capturer les avertissements** est un besoin courant lorsque vous travaillez avec Aspose.Words, surtout si vos documents dépendent de polices spécifiques qui pourraient ne pas être présentes sur la machine cible. Vous êtes déjà ouvert un DOCX et vous vous êtes demandé pourquoi la mise en page était décalée ? La réponse se cache souvent dans un avertissement concernant une police manquante.  
@@ -207,8 +203,3 @@ namespace CaptureWarningsDemo
 |-----------|--------------------------|------------------|
 | **Aucun avertissement n’apparaît** même si la mise en page semble incorrecte | Le document peut utiliser des polices *intégrées*, que Aspose.Words rend sans substitution. | Vérifiez `Document.HasEmbeddedFonts` et envisagez d’extraire les polices intégrées si vous en avez besoin sur une autre machine. |
 | **Multiple avertissements pour le |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

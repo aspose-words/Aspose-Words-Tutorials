@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sematkan Font dalam Dokumen PDF
 
 ## Perkenalan
@@ -102,14 +96,3 @@ Aspose.Words untuk .NET menawarkan uji coba gratis, tetapi untuk fitur lengkap, 
 
 ### Bisakah saya menyematkan font dalam format dokumen lain menggunakan Aspose.Words untuk .NET?
 Ya, Aspose.Words untuk .NET mendukung berbagai format dokumen, dan Anda dapat menyematkan font di banyak format dokumen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

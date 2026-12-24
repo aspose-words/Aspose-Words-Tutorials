@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés Imagesaveoptions segítségével
 
 Az Aspose.Words for .NET oktatóanyagai az ImageSaveOptions segítségével végzett szövegszerkesztésről segítenek elsajátítani a Word-dokumentumok speciális képszerkesztési funkcióit. Ezek a lépésről lépésre bemutatott oktatóanyagok végigvezetik a képmentési lehetőségek használatán, beleértve a tömörítést, a képformátum kiválasztását, a képminőség beállítását és egyebeket. Megtanulod, hogyan szabhatod testre a képfeldolgozást dokumentumok létrehozásakor vagy konvertálásakor, így pontosan szabályozhatod a képek megjelenését és méretét a Word-fájlokban.
@@ -32,13 +26,3 @@ Az oktatóanyagok a képmanipuláció alapvető fogalmait is lefedik, beleértve
 | [Hogyan állítsuk be a felbontást a Word PNG-re konvertálásakor – Teljes útmutató](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Ismerje meg, hogyan állíthatja be a felbontást a Word dokumentum PNG formátumba konvertálásakor C#-ban, részletes lépésekkel. |
 
 | [DOCX konvertálása PNG-re – Teljes lépésről‑lépésre útmutató](./convert-docx-to-png-complete-step-by-step-guide/) | Tanulja meg, hogyan konvertáljon DOCX fájlokat PNG képekké az Aspose.Words for .NET használatával részletes, lépésről‑lépésre útmutatóval. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

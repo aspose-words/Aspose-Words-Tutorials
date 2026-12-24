@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自动适应窗口
 
 ## 介绍
@@ -109,14 +103,3 @@ Aspose.Words 主要支持 Word 文档 (.docx)。对于其他格式，您可能�
 
 ### 如何获得 Aspose.Words 的试用版？  
 您可以下载免费试用版 [这里](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

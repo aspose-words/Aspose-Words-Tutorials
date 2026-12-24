@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الجداول في المستندات
 
 ## مقدمة
@@ -154,14 +148,3 @@ builder.insertHyperlink("Google website", "https://www.google.com"، خطأ)؛
 
 ### أين يمكنني العثور على المزيد من الموارد حول Aspose.Words for Java؟  
 التحقق من [التوثيق](https://reference.aspose.com/words/java/) أو ال [منتدى الدعم](https://forum.aspose.com/c/words/8/) للحصول على إرشادات مفصلة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

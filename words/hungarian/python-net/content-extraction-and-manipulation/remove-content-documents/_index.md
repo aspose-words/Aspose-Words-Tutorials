@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalom eltávolítása és finomítása Word-dokumentumokban
-
 
 ## Bevezetés a Word-dokumentumok tartalmának eltávolításába és finomításába
 
@@ -150,14 +143,3 @@ Használd a `save` metódust a dokumentumobjektumon, megadva a kimeneti fájl el
 ### Hol férhetek hozzá az Aspose.Words Pythonhoz készült dokumentációjához?
 
 Részletes dokumentációt és API-referenciákat talál a következő címen: [Aspose.Words Pythonhoz készült dokumentáció](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

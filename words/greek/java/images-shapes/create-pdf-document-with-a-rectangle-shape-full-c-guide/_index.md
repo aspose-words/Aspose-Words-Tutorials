@@ -24,10 +24,6 @@ title: Δημιουργία εγγράφου PDF με σχήμα ορθογων�
 url: /el/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου PDF με Σχήμα Ορθογωνίου – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε έγγραφο PDF** που περιέχει ένα σχήμα με προσαρμοσμένο στυλ, αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Είτε δημιουργείτε έναν γεννήτρια αναφορών είτε ένα διαφημιστικό φυλλάδιο, η δυνατότητα να σχεδιάζετε προγραμματιστικά ένα ορθογώνιο, να ορίζετε το χρώμα γεμίσματος, να ρυθμίζετε το μέγεθός του και ακόμη να προσαρμόζετε τη διαφάνειά του μπορεί να κάνει τα PDF σας να φαίνονται πολύ πιο επαγγελματικά.
@@ -225,8 +221,3 @@ A: Απλώς επαναλάβετε τα βήματα 2‑4 για κάθε σ�
 ---
 
 ![παράδειγμα δημιουργίας εγγράφου pdf με σχήμα ορθογωνίου](/images/rectangle-shadow.png "Στιγμιότυπο που δείχνει το δημιουργημένο PDF με κίτρινο ορθογώνιο και γκρι εξωτερική σκιά")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

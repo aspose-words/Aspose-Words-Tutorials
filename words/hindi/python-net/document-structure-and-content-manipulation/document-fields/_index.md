@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ों में फ़ील्ड और डेटा को संभालना
-
 
 Word दस्तावेज़ों में फ़ील्ड और डेटा हेरफेर दस्तावेज़ स्वचालन और डेटा प्रतिनिधित्व को बहुत बढ़ा सकते हैं। इस गाइड में, हम Aspose.Words for Python API का उपयोग करके फ़ील्ड और डेटा के साथ काम करने का तरीका जानेंगे। गतिशील सामग्री डालने से लेकर डेटा निकालने तक, हम कोड उदाहरणों के साथ आवश्यक चरणों को कवर करेंगे।
 
@@ -135,14 +128,3 @@ Word दस्तावेज़ों में फ़ील्ड और ड�
 ## अधिक संसाधनों तक पहुंच
 
 अधिक विस्तृत जानकारी और कोड उदाहरणों के लिए, यहां जाएं [पायथन API संदर्भ के लिए Aspose.Words](https://reference.aspose.com/words/python-net/)लाइब्रेरी का नवीनतम संस्करण डाउनलोड करने के लिए, यहां जाएं [पायथन के लिए Aspose.Words डाउनलोड पृष्ठ](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

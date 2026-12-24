@@ -10,12 +10,6 @@ url: /id/java/document-loading-and-saving/saving-documents-as-pcl-format/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan Dokumen dalam Format PCL di Aspose.Words untuk Java
 
 ## Pendahuluan tentang Menyimpan Dokumen dalam Format PCL di Aspose.Words untuk Java
@@ -130,11 +124,3 @@ Dalam tutorial ini, kami telah mengeksplorasi cara **save word as pcl** mengguna
 **Last Updated:** 2025-12-22  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

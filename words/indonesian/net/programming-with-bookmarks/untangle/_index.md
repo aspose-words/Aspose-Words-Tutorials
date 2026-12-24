@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguraikan Dalam Dokumen Word
 
 ## Perkenalan
@@ -118,14 +112,3 @@ Anda dapat mengunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/words/
 ### Apakah saya memerlukan lisensi untuk menggunakan Aspose.Words untuk .NET?
 
 Ya, Aspose.Words untuk .NET memerlukan lisensi untuk fungsionalitas penuh. Anda dapat membeli lisensi [Di Sini](https://purchase.aspose.com/buy) atau meminta [lisensi sementara](https://purchase.aspose.com/temporary-license) untuk tujuan evaluasi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

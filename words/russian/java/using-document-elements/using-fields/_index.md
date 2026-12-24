@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование полей в Aspose.Words для Java
-
 
 В этом пошаговом руководстве мы расскажем вам, как использовать поля в Aspose.Words для Java для легкой обработки документов. Aspose.Words для Java — это мощный API, который позволяет вам работать с документами Word программно, предоставляя вам полный контроль над их содержимым и форматированием.
 
@@ -386,16 +379,3 @@ doc.save(outPath + "WorkingWithFields.MailMergeFormFields.docx");
 Aspose.Words для Java — коммерческий продукт, но вы можете изучить его возможности с помощью бесплатной пробной версии. [здесь](https://releases.aspose.com/).
 
 Начните работу с Aspose.Words для Java уже сегодня и получите невиданный ранее контроль над своими документами Word!
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

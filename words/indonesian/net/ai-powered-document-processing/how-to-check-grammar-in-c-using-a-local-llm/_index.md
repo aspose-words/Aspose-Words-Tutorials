@@ -23,10 +23,6 @@ title: Cara Memeriksa Tata Bahasa di C# dengan LLM Lokal
 url: /id/net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memeriksa Tata Bahasa di C# Menggunakan LLM Lokal
 
 Pernah bertanya-tanya **cara memeriksa tata bahasa** dalam dokumen Word tanpa meninggalkan proyek C# Anda? Anda bukan satu-satunya—para pengembang terus bertanya, “Bisakah saya mengotomatiskan proofreading dengan kode yang sama yang menggerakkan chatbot?” Jawaban singkatnya adalah ya. Dengan memuat DOCX, mengekstrak teksnya, dan mengirimkannya ke model bahasa besar (LLM) yang dihosting secara lokal, Anda dapat mendapatkan perbaikan tata bahasa secara instan dan menulis hasil yang sudah dipoles kembali ke dalam file.
@@ -275,8 +271,3 @@ Tentu saja. Cukup ganti URL endpoint dan format payload di `LocalLargeLanguageMo
 ## Pro Tips & Praktik Terbaik
 
 - **Cache the client**: Re‑using the same `HttpClient` instance avoids
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

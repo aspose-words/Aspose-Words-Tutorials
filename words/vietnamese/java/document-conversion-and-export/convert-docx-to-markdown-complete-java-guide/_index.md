@@ -46,10 +46,6 @@ title: Chuyển đổi docx sang markdown – Hướng dẫn Java đầy đủ
 url: /vi/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang markdown – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **chuyển đổi docx sang markdown** nhưng không biết bắt đầu từ đâu? Bạn không đơn độc—nhiều nhà phát triển gặp cùng một rào cản khi cố gắng đưa nội dung Word phong phú vào quy trình làm việc markdown nhẹ nhàng. Tin tốt? Chỉ với vài dòng Java và Aspose.Words, bạn có thể **xuất Word sang markdown** và thậm chí chỉ định chính xác cách các tài nguyên nhúng như hình ảnh được lưu trữ.
@@ -209,8 +205,3 @@ Có câu hỏi về xử lý bảng, chú thích, hoặc phông chữ tùy chỉ
 - [How to Export Markdown with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

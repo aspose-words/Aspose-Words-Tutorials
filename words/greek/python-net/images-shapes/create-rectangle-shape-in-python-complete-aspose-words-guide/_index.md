@@ -54,10 +54,6 @@ title: Δημιουργία σχήματος ορθογωνίου σε Python �
 url: /el/python/images-shapes/create-rectangle-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Σχήματος Ορθογωνίου σε Python – Πλήρης Οδηγός Aspose.Words
 
 Σας έχει ποτέ περάσει στο μυαλό πώς να **create rectangle shape** σε ένα έγγραφο Word χρησιμοποιώντας Python; Ίσως χρειάζεστε ένα έντονο πλαίσιο επισήμανσης, μια οπτική ένδειξη για ένα διάγραμμα, ή απλώς ένα κομψό ορθογώνιο για μια αναφορά. Ό,τι και αν είναι, βρίσκεστε στο σωστό σημείο. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία — από την εισαγωγή του ορθογωνίου, στην προσθήκη μιας διακριτικής σκιάς, στη ρύθμιση της γωνίας της σκιάς, και τέλος στο **save document as PDF** ώστε να μπορείτε να το μοιραστείτε με όποιον.
@@ -258,14 +254,8 @@ print(f"✅ PDF created at: {pdf_path}")
 
 ![Rectangle shape with shadow – example of create rectangle shape in Python](/images/rectangle-shadow.png)
 
-
 ## What Should You Learn Next?
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

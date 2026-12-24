@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documento Word - Come rimuovere il contenuto
 
 La sezione "Rimuovi contenuto da un documento" ti guiderà passo dopo passo per comprendere come utilizzare la libreria Aspose.Words per rimuovere contenuti specifici, come testo, immagini o tabelle, da un documento Word. Imparerai a utilizzare le funzionalità di ricerca ed eliminazione di Aspose.Words per semplificare il processo di manipolazione dei documenti e migliorare l'automazione delle tue attività.
@@ -29,13 +23,3 @@ Che tu debba manipolare, creare, convertire o generare documenti Word, i tutoria
 | [Rimuovere i piè di pagina nel documento Word](./remove-footers/) Scopri come rimuovere i piè di pagina dai documenti Word utilizzando Aspose.Words per .NET con questa guida completa passo dopo passo. |
 | [Rimuovi il sommario nel documento Word](./remove-table-of-contents/) | Scopri come rimuovere il sommario da un documento Word utilizzando Aspose.Words per .NET. |
 | [Come chiamare LLM in C# – Guida completa con modello locale](./how-to-call-llm-in-c-complete-guide-with-local-model/) | Scopri come integrare un modello LLM locale in C# con esempi passo passo e consigli pratici. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok összekapcsolása és hozzáfűzése az Aspose.Words for Java programban
-
 
 ## Bevezetés a dokumentumok összekapcsolásába és hozzáfűzésébe az Aspose.Words for Java programban
 
@@ -149,14 +142,3 @@ Készlet `importFormatOptions.setIgnoreTextBoxes(false)` szövegdobozok hozzáad
 ### Mi van, ha fejléceket és lábléceket szeretnék összekapcsolni/leválasztani a dokumentumok között?
 
 Fejléceket és lábléceket összekapcsolhatsz a következőkkel: `linkToPrevious(true)` vagy válassza le őket a `linkToPrevious(false)` szükség szerint.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Esplodere la fetta del grafico a torta in C# con Aspose.Words – Guida c
 url: /it/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esplodere una fetta di grafico a torta in C# con Aspose.Words – Guida completa
 
 Ti sei mai chiesto come **esplodere una fetta di grafico a torta** in un documento Word usando C#? Non sei l’unico. Che tu stia preparando una presentazione di vendita o visualizzando i risultati di un sondaggio, una fetta esplosa attira l’attenzione esattamente dove desideri. In questo tutorial percorreremo l’intero processo—caricare un documento, estrarre il grafico, esplodere la prima fetta, regolare il foro del donut e persino modificare i punti dati del grafico.
@@ -254,8 +250,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Inserire un semplice grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Inserire un grafico ad area in un documento Word | Aspose.Words per .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

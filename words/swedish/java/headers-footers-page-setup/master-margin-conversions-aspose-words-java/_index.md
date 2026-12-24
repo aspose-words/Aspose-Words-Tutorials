@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mästarmarginalkonverteringar i Aspose.Words för Java: En komplett guide till sidinställningar
 
 ## Introduktion
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Den här guiden gav en omfattande översikt över hur man konverterar sidmarginaler med Aspose.Words för Java. Genom att följa den strukturerade metoden och exemplen kan du effektivt hantera dokumentlayouter i dina applikationer.
 
 **Nästa steg:** Utforska ytterligare funktioner i Aspose.Words för att ytterligare förbättra dina dokumentbehandlingsmöjligheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Jak exportovat LaTeX z DOCX do TXT pomocí Aspose.Words
 url: /cs/java/document-conversion-and-export/how-to-export-latex-from-docx-to-txt-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat LaTeX z DOCX do TXT pomocí Aspose.Words
 
 Už jste se někdy zamýšleli **jak exportovat LaTeX** z dokumentu Word, aniž byste přišli o ty krásné rovnice? Nejste v tom sami — vývojáři se neustále ptají, *jak exportovat LaTeX*, když potřebují čistou, prohledávatelnou verzi zprávy v prostém textu.  
@@ -228,8 +224,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

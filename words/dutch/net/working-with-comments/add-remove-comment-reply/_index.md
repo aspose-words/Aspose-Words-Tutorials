@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toevoegen Verwijderen Reactie Reageren
 
 ## Invoering
@@ -102,14 +96,3 @@ Ja, u kunt door de secties van het document navigeren en toegang krijgen tot opm
 ### Ondersteunt Aspose.Words voor .NET andere functies voor opmerkingen?
 
 Ja, Aspose.Words voor .NET biedt uitgebreide ondersteuning voor verschillende functies met betrekking tot opmerkingen, waaronder het toevoegen van nieuwe opmerkingen, het instellen van opmerkingseigenschappen en meer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

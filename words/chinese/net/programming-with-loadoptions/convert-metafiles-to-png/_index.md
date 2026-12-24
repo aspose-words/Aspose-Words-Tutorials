@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图元文件转换为 Png
 
 ## 介绍
@@ -103,15 +97,3 @@ Aspose.Words for .NET 为各种文件格式提供广泛的支持。查看 [文�
 
 ### 我可以将此方法用于其他图形格式（例如 JPEG 或 GIF）吗？
 此特定方法适用于元文件，但 Aspose.Words for .NET 支持多种图像格式。请参阅 [文档](https://reference.aspose.com/words/net/) 了解更多信息。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

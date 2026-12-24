@@ -7,18 +7,11 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentseitentrennung
 
 ## Einführung
 
 Haben Sie sich schon einmal gefragt, wie Sie ein großes Word-Dokument mühelos in einzelne Seiten aufteilen können? Stellen Sie sich vor, Sie haben einen umfangreichen Bericht oder ein Manuskript und benötigen jede Seite als separate Datei. Klingt mühsam, oder? Nun, nicht mehr! Mit Aspose.Words für Java können Sie diese Aufgabe in nur wenigen Schritten automatisieren. Dieser Artikel führt Sie Schritt für Schritt durch den gesamten Prozess. Also, schnappen Sie sich eine Tasse Kaffee und los geht‘s!
-
 
 ## Voraussetzungen  
 
@@ -29,7 +22,6 @@ Bevor wir beginnen, stellen wir sicher, dass Sie alles vorbereitet haben:
 3. Zu teilendes Dokument: Lassen Sie Ihr Word-Dokument (z. B. `Big document.docx`) zur Verarbeitung bereit.  
 4. Aspose-Lizenz (optional): Um alle Funktionen freizuschalten, benötigen Sie möglicherweise eine Lizenz. Holen Sie sich eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) falls erforderlich.  
 
-
 ## Pakete importieren  
 
 Zunächst müssen Sie die erforderlichen Pakete in Ihr Java-Projekt importieren. Hier ist der Standardcode:  
@@ -39,7 +31,6 @@ import com.aspose.words.Document;
 import java.text.MessageFormat;
 import java.io.IOException;
 ```  
-
 
 ## Schritt 1: Laden Sie das Dokument  
 
@@ -53,7 +44,6 @@ Document doc = new Document(dataDir + "Big document.docx");
 - Ersetzen `"Your/Document/Directory/"` mit dem Pfad zu Ihrem Dokumentverzeichnis.  
 - `"Big document.docx"` ist die Datei, die Sie in einzelne Seiten aufteilen.  
 
-
 ## Schritt 2: Ermitteln der Gesamtseitenzahl  
 
 Nachdem das Dokument geladen wurde, müssen Sie die Anzahl der Seiten ermitteln. Dies geschieht mit dem `getPageCount` Verfahren.  
@@ -64,7 +54,6 @@ int pageCount = doc.getPageCount();
 
 - `getPageCount` Ruft die Gesamtzahl der Seiten in Ihrem Word-Dokument ab.  
 - Das Ergebnis wird gespeichert im `pageCount` Variable zur weiteren Verarbeitung.  
-
 
 ## Schritt 3: Jede Seite durchlaufen  
 
@@ -89,11 +78,9 @@ for (int page = 0; page < pageCount; page++) {
    - Der `save` Die Methode schreibt die extrahierte Seite in eine neue Datei.  
    - `MessageFormat.format` benennt jede Datei dynamisch als `SplitDocument.PageByPage_1.docx`, `SplitDocument.PageByPage_2.docx`, und so weiter.  
 
-
 ## Abschluss  
 
 Das Trennen von Seiten aus einem großen Word-Dokument war noch nie so einfach. Mit Aspose.Words für Java erledigen Sie diese Aufgabe in wenigen Minuten. Ob Berichte, Verträge oder E-Books – diese Lösung ist Ihr Werkzeug der Wahl. Worauf warten Sie also noch? Teilen Sie Ihre Dokumente wie ein Profi!  
-
 
 ## Häufig gestellte Fragen  
 
@@ -111,14 +98,3 @@ Der `extractPages` Die Methode behält den gesamten Inhalt bei, einschließlich 
 
 ### Kann ich andere Dateitypen wie PDF aufteilen?  
 Nein, dieses Tutorial konzentriert sich auf Word-Dokumente. Verwenden Sie zum Aufteilen von PDFs Aspose.PDF.  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

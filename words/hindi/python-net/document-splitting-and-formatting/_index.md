@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ विभाजन और स्वरूपण
-
 
 ## Aspose.Words ट्यूटोरियल के साथ दस्तावेज़ विभाजन और स्वरूपण का परिचय
 
@@ -50,13 +43,3 @@ Python के लिए Aspose.Words का उपयोग करके अप�
 Python के लिए Aspose.Words का उपयोग करके दस्तावेज़ संस्करणों की प्रभावी रूप से तुलना करना सीखें। संशोधन नियंत्रण के लिए स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका। सहयोग बढ़ाएँ और त्रुटियाँ रोकें।
 ### [दृश्य प्रभाव के लिए दस्तावेज़ स्वरूपण तकनीकों में निपुणता प्राप्त करना](./document-formatting-techniques/)
 Python के लिए Aspose.Words का उपयोग करके दस्तावेज़ स्वरूपण में महारत हासिल करना सीखें। फ़ॉन्ट शैलियों, तालिकाओं, छवियों और बहुत कुछ के साथ आकर्षक दस्तावेज़ बनाएँ। कोड उदाहरणों के साथ चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

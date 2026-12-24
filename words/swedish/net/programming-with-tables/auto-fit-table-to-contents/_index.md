@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa tabell till innehåll automatiskt
 
 ## Introduktion
@@ -109,14 +103,3 @@ Ja, men se till att du har nödvändiga behörigheter för att ändra dokumentet
 
 ### Hur vet jag om den automatiska anpassningen lyckades?
 Öppna det sparade dokumentet och kontrollera tabellens layout. Den bör justeras efter innehållet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

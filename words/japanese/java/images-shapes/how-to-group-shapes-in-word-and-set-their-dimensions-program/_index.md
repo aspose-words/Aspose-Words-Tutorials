@@ -51,10 +51,6 @@ title: Wordで図形をグループ化し、プログラムでサイズを設定
 url: /ja/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wordで図形をグループ化し、プログラムでサイズを設定する方法
 
 Wordで図形を**グループ化する方法**と正確なサイズを制御する必要がある場合、このガイドでは完全な実行可能なソリューションを示します。Aspose.Words for Java を使用すると、長方形と楕円を作成し、それらを `GroupShape` に追加し、幅や高さなどの**図形のサイズを設定する方法**を単一の DOCX ファイルで行うことができます。
@@ -218,8 +214,3 @@ ellipse.getStroke().setWeight(2.0);
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

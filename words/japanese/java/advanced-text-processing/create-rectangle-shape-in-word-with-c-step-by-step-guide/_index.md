@@ -22,10 +22,6 @@ title: C#でWordに長方形の図形を作成する – ステップバイス�
 url: /ja/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Word に矩形シェイプを作成 – 完全プログラミングチュートリアル
 
 Word ファイルに **create rectangle shape** を作成したいけれど、どこから始めればいいか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。嬉しいことに、数行の C# で矩形を挿入し、**add shadow to shape** と **apply shadow effect** を Word を開かずに実行できます。このガイドでは、**create blank document** から最終的な **save word document** をディスクに保存するまでの全工程を順を追って解説します。
@@ -197,8 +193,3 @@ namespace ShapeShadowDemo
 We’ve just **create rectangle shape**, **add shadow to shape**, and **apply shadow effect** in a Word file using C#. By following the five concise steps you now have a reusable pattern for any document‑automation scenario, and you know how to **save word document** reliably. Feel free to tweak dimensions, colors, or even swap the rectangle for another geometry—Aspose.Words makes it all straightforward.
 
 If you found this tutorial helpful, give it a star on GitHub, or share your own variations in the comments. Happy coding, and may your documents always look as polished as this shadowed rectangle!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

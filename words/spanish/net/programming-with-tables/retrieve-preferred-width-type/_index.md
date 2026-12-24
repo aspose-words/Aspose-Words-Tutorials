@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar el tipo de ancho preferido
 
 ## Introducción
@@ -127,14 +121,3 @@ Este tutorial se centra específicamente en documentos de Word. Para otros tipos
 ### ¿Necesito una licencia para usar Aspose.Words para .NET?
 
 Sí, Aspose.Words para .NET es un producto con licencia. Puedes obtener una prueba gratuita. [aquí](https://releases.aspose.com/) o una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

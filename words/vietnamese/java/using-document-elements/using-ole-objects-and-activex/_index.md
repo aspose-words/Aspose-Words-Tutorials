@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng OLE Objects và ActiveX Controls trong Aspose.Words cho Java
 
 Trong hướng dẫn này, chúng ta sẽ khám phá cách làm việc với các đối tượng OLE (Liên kết và Nhúng đối tượng) và các điều khiển ActiveX trong Aspose.Words for Java. Các đối tượng OLE và các điều khiển ActiveX là những công cụ mạnh mẽ cho phép bạn cải thiện tài liệu của mình bằng cách nhúng hoặc liên kết nội dung bên ngoài, chẳng hạn như bảng tính, tệp đa phương tiện hoặc các điều khiển tương tác. Hãy theo dõi khi chúng tôi đi sâu vào các ví dụ về mã và tìm hiểu cách sử dụng các tính năng này một cách hiệu quả.
@@ -140,15 +134,3 @@ Xin chúc mừng! Bạn đã học cách làm việc với các đối tượng 
    - Bạn có thể tải xuống Aspose.Words cho Java từ [đây](https://releases.aspose.com/words/java/).
 
 Hãy bắt đầu sử dụng Aspose.Words for Java ngay hôm nay và khai thác toàn bộ tiềm năng của việc tự động hóa và tùy chỉnh tài liệu!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

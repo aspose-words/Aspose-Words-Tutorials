@@ -32,10 +32,6 @@ title: Как заменить плейсхолдеры в файлах docx с 
 url: /ru/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заменить заполнители в файлах docx с помощью Aspose.Words
 
 Если вам нужно **заменить заполнители в docx** файлах, это руководство покажет, как сделать это с помощью Aspose.Words для .NET. Вы также узнаете, как **заполнять шаблон Word данными**, чтобы автоматически генерировать персонализированные документы.
@@ -274,8 +270,3 @@ Aspose.Words обрабатывает документы в потоковом �
 - [Вставка встроенного изображения в документ Word с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Вставка динамической даты в заголовок документа Word с помощью Aspose.Words для .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Создание пустого документа Word с Aspose.Words – пошаговое руководство](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

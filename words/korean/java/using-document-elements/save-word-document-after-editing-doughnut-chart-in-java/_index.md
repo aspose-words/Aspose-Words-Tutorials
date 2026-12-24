@@ -36,10 +36,6 @@ title: Java에서 도넛 차트를 편집한 후 Word 문서 저장
 url: /ko/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 도넛 차트 편집 후 Word 문서 저장
 
 맞춤형 도넛 차트가 포함된 **Word 문서**를 저장해야 한다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 몇 줄의 Java 코드만으로 도넛 구멍을 변경하고, 도넛 차트를 회전한 뒤 결과를 디스크에 다시 쓸 수 있습니다.
@@ -183,8 +179,3 @@ public class DoughnutChartEditor {
 - [Aspose.Words for Java를 사용하여 열 차트 만들기](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words for Java로 문서를 PDF로 저장하는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java를 사용하여 비밀번호로 Word 저장](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

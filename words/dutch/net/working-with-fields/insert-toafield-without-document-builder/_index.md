@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TOA-veld invoegen zonder documentbouwer
 
 ## Invoering
@@ -132,14 +126,3 @@ Ja, u kunt TA-velden op specifieke locaties toevoegen door ze in de gewenste ali
 
 ### Hoe verwerk ik meerdere TOA-velden in één document?
 U kunt meerdere TOA-velden beheren door verschillende `EntryCategory` waarden en ervoor zorgen dat elk TOA-veld items filtert op basis van de categorie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

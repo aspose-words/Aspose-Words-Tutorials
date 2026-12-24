@@ -43,10 +43,6 @@ title: Java’da Word’ü Markdown’a Dışa Aktar – Belgeyi Markdown Olarak
 url: /tr/java/document-conversion-and-export/export-word-to-markdown-in-java-save-document-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Word’u Markdown’a Dışa Aktarma – Belgeyi Markdown Olarak Kaydet
 
 Hiç **Word’u markdown’a dışa aktarmak** gerekti, ama görüntüleri düzenli tutmanın nasıl yapılacağından emin değildin mi? Tek başına değilsin. Birçok projede—statik site jeneratörleri, dokümantasyon boru hatları veya hızlı‑okuma prototipleri—*.docx* dosyasından temiz bir *.md* dosyası elde etmek gerçek bir zaman tasarrufu sağlar.  
@@ -271,8 +267,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Words for Java ile Markdown Dışa Aktarma Nasıl Yapılır](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [docx'i markdown'a Dönüştür – Aspose.Words ile Matematik Denklemlerini LaTeX'e Dışa Aktarma](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [markdown'da görüntü ekleme – Word Belgelerini Dönüştürme Tam Kılavuzu](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

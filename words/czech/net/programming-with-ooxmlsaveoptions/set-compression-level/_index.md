@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení úrovně komprese
 
 ## Zavedení
@@ -132,15 +126,3 @@ Ano, Aspose.Words pro .NET podporuje kompresi pro různé formáty dokumentů v�
 ### Kde mohu získat podporu, pokud narazím na problémy?
 
 Podporu od komunity Aspose můžete získat na jejich webových stránkách. [Fórum podpory](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

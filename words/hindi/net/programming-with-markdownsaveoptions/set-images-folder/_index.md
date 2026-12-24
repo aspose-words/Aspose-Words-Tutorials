@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवियाँ फ़ोल्डर सेट करें
 
 ## परिचय
@@ -121,15 +115,3 @@ Aspose.Words for .NET का उपयोग करके टेबल कंट
 ### मैं Aspose.Words के लिए और अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 
 आप विस्तृत दस्तावेज और उदाहरण यहां पा सकते हैं [Aspose वेबसाइट](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

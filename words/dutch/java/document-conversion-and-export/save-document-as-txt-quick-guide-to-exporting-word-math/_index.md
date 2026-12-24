@@ -23,10 +23,6 @@ title: Document opslaan als TXT – Snelle gids voor het exporteren van Word-wis
 url: /nl/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als TXT – Snelle gids voor het exporteren van Word-wiskunde
 
 Heb je ooit **document opslaan als txt** moeten doen, maar wist je niet hoe je de wiskundige vergelijkingen intact kon houden? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een rijk Word‑bestand naar platte tekst proberen om te zetten, vooral als die bestanden Office Math bevatten.  
@@ -222,8 +218,3 @@ Als je klaar bent om dieper te gaan, probeer dan `OfficeMathExportMode.TXT` te v
 * **Hoe je txt opslaat** met aangepaste regeleinde‑conventies voor Windows versus Unix.  
 
 Voel je vrij om een reactie achter te laten als je een probleem tegenkomt, of deel je eigen tips voor het omgaan met lastige vergelijkingen. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

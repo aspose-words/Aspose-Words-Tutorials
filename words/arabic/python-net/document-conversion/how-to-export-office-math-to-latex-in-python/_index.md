@@ -34,10 +34,6 @@ title: كيفية تصدير الرياضيات من Office إلى LaTeX في ب
 url: /ar/python/document-conversion/how-to-export-office-math-to-latex-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير الرياضيات المكتبية إلى LaTeX في Python
 
 إذا كنت بحاجة إلى تصدير الرياضيات المكتبية إلى LaTeX، يوضح لك هذا الدليل كيفية تصدير المعادلات من Word باستخدام Aspose.Words for Python. ستشاهد مثالًا كاملاً قابلاً للتنفيذ يحول ملف `.docx` يحتوي على كائنات Office Math إلى شفرة LaTeX نصية عادية.
@@ -150,8 +146,6 @@ with open(out_path, "r", encoding="utf-8") as f:
 
 فيما يلي السكريبت الكامل المستقل للـ Python الذي يمكنك نسخه، لصقه، وتشغيله. يتضمن معالجة الأخطاء وتعليقات لتوضيح الفكرة.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -159,8 +153,3 @@ with open(out_path, "r", encoding="utf-8") as f:
 - [تحويل docx إلى markdown – تصدير معادلات الرياضيات إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [حفظ docx كملف txt – تصدير المعادلات إلى LaTeX باستخدام Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [كيفية تصدير LaTeX من Word – تحويل DOCX إلى Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

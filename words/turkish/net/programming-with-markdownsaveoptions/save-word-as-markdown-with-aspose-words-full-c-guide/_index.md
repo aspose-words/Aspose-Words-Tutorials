@@ -24,10 +24,6 @@ title: Aspose.Words ile Word'ü Markdown olarak kaydedin – Tam C# Rehberi
 url: /tr/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydet – Tam C# Kılavuzu
 
 Word'ü markdown olarak **kaydetmek** istediğinizde nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok geliştirici, zengin bir .docx dosyasını temiz bir .md'ye dönüştürürken görselleri canlı tutmaya çalışırken bir duvara çarpar. İyi haber? Aspose.Words ile kelimeyi markdown'a birkaç satırda dönüştürebilir, kelimeden görselleri çıkarabilir ve hatta bu resimleri hızlı teslimat için bir CDN'ye gönderebilirsiniz.
@@ -189,8 +185,3 @@ Bundan sonra şunları yapabilirsiniz:
 - Geri çağırmayı küçük resimler üretmek veya görsel meta verileri eklemek için genişletin.
 
 Deneyin, altyapınıza uygun şekilde geri çağırmayı ayarlayın ve markdown çıktısının statik siteleriniz veya dokümantasyon boru hatlarınız için ağır işi yapmasına izin verin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

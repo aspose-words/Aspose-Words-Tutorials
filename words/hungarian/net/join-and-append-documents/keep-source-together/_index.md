@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartsa együtt az asztalt
 
 ## Bevezetés
@@ -139,14 +133,3 @@ Igen! Az Aspose.Words for .NET számos formátumot támogat, például a DOC, DO
 ### Az Aspose.Words for .NET egy ingyenes könyvtár?
 
 Az Aspose.Words for .NET ingyenes próbaverziót kínál, de az összes funkció teljes eléréséhez licencet kell vásárolnia. A licencelési lehetőségeket a következő helyen tekintheti meg: [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj słownik dzielenia wyrazów dla języka
 
 ## Wstęp
@@ -117,14 +111,3 @@ Aspose.Words obsługuje zapisywanie dokumentów w różnych formatach, w tym PDF
 ### Czy potrzebuję licencji, aby używać Aspose.Words?
 
 Tak, Aspose.Words wymaga licencji dla pełnej funkcjonalności. Możesz kupić licencję [Tutaj](https://purchase.aspose.com/buy) lub uzyskaj tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

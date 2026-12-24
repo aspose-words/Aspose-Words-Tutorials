@@ -25,10 +25,6 @@ title: σχετικό μονοπάτι εικόνας markdown – Μετατρ�
 url: /el/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown image relative path – Μετατροπή Word σε Markdown
 
 Έχετε ποτέ χρειαστεί ένα **markdown image relative path** ενώ **μετατρέπετε Word σε markdown**; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το παραγόμενο Markdown δείχνει σε εικόνες σε έναν επίπεδο φάκελο, σπάζοντας τη δομή των σχετικών συνδέσμων που περιμένετε σε έναν static site ή σε αποθετήριο GitHub.
@@ -199,8 +195,3 @@ And a picture inside a table:
 Τι επόμενα; Δοκιμάστε να τροφοδοτήσετε το παραγόμενο markdown σε έναν static site generator όπως Hugo ή Jekyll, ή πειραματιστείτε με την callback για ενσωμάτωση εικόνων απευθείας ως Base64. Αν συναντήσετε ειδικές περιπτώσεις—π.χ., SVG εικόνες ή εξαιρετικά μεγάλα αρχεία—ανατρέξτε πίσω στον πίνακα “Common pitfalls”; μια μικρή προσαρμογή συνήθως λύνει το πρόβλημα.
 
 Καλή προγραμματιστική, και ας δείχνουν πάντα οι markdown συνδέσεις σας στον σωστό φάκελο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

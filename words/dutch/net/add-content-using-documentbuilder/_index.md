@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoud toevoegen met DocumentBuilder
-
 
 Adding Content Using DocumentBuilder is een uitgebreide bron die u begeleidt bij het toevoegen van inhoud aan uw Word-documenten met behulp van de DocumentBuilder-klasse uit de Aspose.Words-bibliotheek voor .NET. Stapsgewijze tutorials geven u stapsgewijze instructies, uitgebreide codevoorbeelden en stapsgewijze uitleg over het maken van alinea's, het invoegen van tekst, het opmaken van tekst, het toevoegen van afbeeldingen, tabellen en meer. Bovendien is deze bron essentieel voor ontwikkelaars die de generatie van Word-documenten willen automatiseren met Aspose.Words voor .NET en eenvoudig aangepaste inhoud willen toevoegen om aan hun specifieke behoeften te voldoen.
 
  ## Zelfstudies
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Invoegen van een horizontale regelvorm in een Word-document met Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Uitgelijnde HTML invoegen in Word-document met Aspose.Words voor .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | Titel | Beschrijving |
 | --- | --- |
@@ -52,14 +39,3 @@ Adding Content Using DocumentBuilder is een uitgebreide bron die u begeleidt bij
 | [Verplaatsen naar tabelcel in Word-document](./move-to-table-cell/) | Leer hoe je naar een tabelcel in een Word-document gaat met Aspose.Words voor .NET met deze uitgebreide stapsgewijze handleiding. Perfect voor ontwikkelaars. |
 | [Verplaatsen naar bladwijzer Einde in Word-document](./move-to-bookmark-end/) | Leer hoe u naar een bladwijzereinde in een Word-document kunt gaan met Aspose.Words voor .NET. Volg onze gedetailleerde, stapsgewijze handleiding voor nauwkeurige documentmanipulatie. |
 | [Verplaatsen naar samenvoegveld in Word-document](./move-to-merge-field/) Leer hoe u naar een samenvoegveld in een Word-document kunt gaan met Aspose.Words voor .NET met onze uitgebreide stapsgewijze handleiding. Perfect voor .NET-ontwikkelaars. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

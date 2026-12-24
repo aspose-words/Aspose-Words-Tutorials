@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將文件渲染為 HTML
-
 
 ## 將文件渲染為 HTML 的簡介
 
@@ -103,14 +96,3 @@ public class DocumentRenderer {
 ### 我可以將文件渲染為 HTML 以外的其他格式嗎？
 
 是的，Aspose.Words for Java 支援各種輸出格式，包括 PDF、DOCX 等。您可以選擇最適合您需求的格式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

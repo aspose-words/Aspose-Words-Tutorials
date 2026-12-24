@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Giấy phép đo lường
 
 ## Giới thiệu
@@ -116,13 +110,3 @@ Nếu khóa không đúng, giấy phép sẽ không được áp dụng và ứn
 
 ### Làm sao để xác minh giấy phép tính phí được áp dụng đúng cách?
 Bạn có thể xác minh giấy phép tính phí bằng cách thực hiện bất kỳ thao tác nào trên tài liệu Word (như in số trang) và đảm bảo nó thực hiện mà không có lỗi cấp phép.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

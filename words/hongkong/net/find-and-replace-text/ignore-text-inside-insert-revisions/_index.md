@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 忽略插入修訂中的文本
 
 ## 介紹
@@ -101,14 +95,3 @@ doc.Range.Replace(regex, "*", options);
 
 ### 是否有社群論壇可以討論與 Aspose.Words for .NET 相關的查詢？
 是的，您可以訪問 [Aspose.Words論壇](https://forum.aspose.com/c/words/8) 以獲得社區支持和討論。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

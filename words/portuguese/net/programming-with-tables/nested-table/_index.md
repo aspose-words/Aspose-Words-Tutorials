@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabela aninhada
 
 ## Introdução
@@ -147,14 +141,3 @@ O Aspose.Words para .NET é compatível com uma ampla variedade de formatos de d
 ### Como posso obter suporte para o Aspose.Words para .NET?
 
 Você pode obter suporte do [Fórum de Suporte Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

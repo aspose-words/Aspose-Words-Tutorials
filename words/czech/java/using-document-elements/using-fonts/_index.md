@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání písem v Aspose.Words pro Javu
-
 
 Ve světě zpracování dokumentů vyniká Aspose.Words pro Javu jako výkonný nástroj, který vývojářům umožňuje snadno vytvářet a manipulovat s dokumenty Wordu. Jedním ze základních aspektů formátování dokumentů je práce s fonty a v tomto podrobném návodu se podíváme na to, jak fonty v Aspose.Words pro Javu efektivně používat.
 
@@ -99,14 +92,3 @@ A: Můžete použít `Font.setColor()` metoda pro nastavení barvy písma.
 
 ### Otázka: Existují nějaká omezení ohledně počtu písem, které mohu v dokumentu použít?
 A: Aspose.Words pro Javu podporuje širokou škálu písem a obecně neexistují žádná striktní omezení počtu písem, které můžete v dokumentu použít.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

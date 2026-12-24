@@ -24,10 +24,6 @@ title: Spara dokument som TXT – Komplett C#-guide för att konvertera DOCX til
 url: /sv/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara dokument som TXT – Komplett C#-guide för att konvertera DOCX till ren text
 
 Har du någonsin behövt **save document as txt** men varit osäker på hur du behåller de envisa ekvationerna intakta? Du är inte ensam. Många utvecklare stöter på problem när de försöker **convert docx to txt** eftersom Words inbyggda “Save As” antingen förvränger matematik eller tar bort den helt.  
@@ -184,8 +180,3 @@ Nästa steg kan vara att mata de genererade `.txt`‑filerna i en statisk‑webb
 Har du fler frågor om dokumentkonvertering, licensiering eller batch‑bearbetning? Lämna en kommentar nedan, och lycka till med kodandet! 
 
 ![Skärmbild av C#-koden som sparar en DOCX som TXT](/images/save-document-as-txt.png "exempel på spara dokument som txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

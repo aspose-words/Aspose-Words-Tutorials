@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cid URL-ek exportálása Mhtml erőforrásokhoz
 
 ## Bevezetés
@@ -114,14 +108,3 @@ Természetesen! Létrehozhatsz egy szkriptet több dokumentum folyamatának auto
 
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 Ha segítségre van szükséged, látogasd meg az Aspose támogatási fórumot [itt](https://forum.aspose.com/c/words/8) a közösség és az Aspose fejlesztők segítségéért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

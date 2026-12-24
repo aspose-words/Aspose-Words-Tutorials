@@ -24,10 +24,6 @@ title: Hoe lettertypen detecteren in C# – Gebruik een callback met Aspose.Word
 url: /nl/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen detecteren in C# – Gebruik een callback met Aspose.Words
 
 Heb je ooit **hoe lettertypen te detecteren** in een Word‑document programmatically nodig gehad en je afgevraagd waarom sommige tekens er vreemd uitzien na conversie? Je bent niet de enige. In veel real‑world projecten—factuurgeneratoren, rapport‑exporteurs of batch‑verwerkings‑pipelines—veroorzaken ontbrekende lettertypen stille lay‑out‑glitches die moeilijk te debuggen zijn.  
@@ -318,8 +314,3 @@ No missing fonts detected.
 ## Afronding
 
 We hebben stap voor stap **hoe lettertypen te detecteren** in een Word‑document laten zien door een aangepaste waarschuwing‑callback te koppelen aan Aspose.Words. Deze aanpak is lichtgewicht, vereist
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: كيفية إضافة عنصر تحكم المحتوى وإنشاء مس�
 url: /ar/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تضيف content control – إنشاء مستند Word باستخدام Aspose
 
 هل تساءلت يومًا **كيف تضيف content control** إلى ملف Word دون فتح الواجهة الرسومية؟ ربما تحتاج إلى إنشاء عقود، فواتير، أو قوالب بشكل تلقائي وتفضل أن يتولى الكود كل العمل الشاق. الخبر السار هو أن Aspose.Words يجعل ذلك سهلًا للغاية. في هذا الدليل سنستعرض الخطوات الدقيقة لإنشاء مستند Word بأسلوب Aspose، وإضافة content control نصي بسيط، ثم حفظ النتيجة — كل ذلك باستخدام C#.
@@ -295,8 +291,3 @@ if (existing.Title == "CustomerName")
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Add a New Section to Word Document | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

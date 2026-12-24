@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visuele inhoud verbeteren met tekstvakken in Word-documenten
-
 
 Tekstvakken zijn een krachtige functie in Word-documenten waarmee u visueel aantrekkelijke en overzichtelijke lay-outs kunt creëren. Met Aspose.Words voor Python tilt u uw documentgeneratie naar een hoger niveau door tekstvakken naadloos in uw documenten te integreren. In deze stapsgewijze handleiding onderzoeken we hoe u visuele content kunt verbeteren met tekstvakken met behulp van de Aspose.Words Python API.
 
@@ -131,13 +124,3 @@ Absoluut! U kunt hyperlinks in de tekstvakinhoud invoegen om aanvullende bronnen
 Ja, u kunt een tekstvak uit het ene document kopiëren en in een ander document plakken met behulp van de `builder.insert_node` methode.
 
 Met Aspose.Words voor Python beschikt u over de tools om visueel aantrekkelijke en goed gestructureerde documenten te maken waarin tekstvakken naadloos zijn geïntegreerd. Experimenteer met verschillende stijlen, lay-outs en content om de impact van uw Word-documenten te vergroten. Veel plezier met het ontwerpen van uw documenten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

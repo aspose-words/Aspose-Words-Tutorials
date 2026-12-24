@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طباعة المستندات
-
 
 ## مقدمة
 
@@ -144,14 +137,3 @@ if (previewDlg.display()) {
 ### 5. أين يمكنني العثور على مزيد من المعلومات حول Aspose.Words لـ Java؟
 
 للحصول على تفاصيل شاملة وأمثلة إضافية، قم بزيارة [توثيق Aspose.Words](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

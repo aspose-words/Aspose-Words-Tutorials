@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toon/verberg gemarkeerde inhoud in Word-document
 
 ## Invoering
@@ -140,14 +134,3 @@ Aspose.Words biedt een gratis proefperiode aan [hier](https://releases.aspose.co
 
 ### Hoe kan ik ondersteuning krijgen als ik problemen ondervind?
 Je kunt ondersteuning krijgen van de Aspose-community [hier](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

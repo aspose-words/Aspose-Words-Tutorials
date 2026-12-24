@@ -22,10 +22,6 @@ title: Načtení poškozeného DOCX v C# – Kompletní průvodce Aspose.Words
 url: /cs/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení poškozeného DOCX – Kompletní průvodce Aspose.Words
 
 Už jste někdy **načetli poškozený docx** a viděli, jak se vaše aplikace okamžitě zhroutí? Je to frustrující pohled – zejména když zbytek souboru je naprosto v pořádku. Dobrá zpráva? Aspose.Words vám poskytuje detailní kontrolu nad tím, jak zacházet s poškozenými částmi, takže můžete stále získat to, co je použitelné.
@@ -295,11 +291,4 @@ S těmito znalostmi můžete proměnit potenciálně fatální chybu v elegantn�
 
 Máte otázky nebo obtížný soubor, který nechce spolupracovat? Zanechte komentář níže a společně to vyřešíme. Šťastné kódování!  
 
-
-
 ![Diagram ukazující workflow načtení poškozeného docx](/images/load-corrupted-docx-workflow.png "diagram workflow načtení poškozeného docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

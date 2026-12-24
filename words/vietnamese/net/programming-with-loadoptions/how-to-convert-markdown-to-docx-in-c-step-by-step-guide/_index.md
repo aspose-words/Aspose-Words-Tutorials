@@ -34,10 +34,6 @@ title: Cách chuyển đổi markdown sang docx trong C# – hướng dẫn từ
 url: /vi/net/programming-with-loadoptions/how-to-convert-markdown-to-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi markdown sang docx trong C# – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **chuyển đổi markdown sang docx** nhanh chóng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong C#. Bằng cách cấu hình `LoadOptions` để giữ định dạng gạch chân và sau đó lưu nội dung đã tải, bạn có thể **lưu markdown dưới dạng .docx** chỉ với ba dòng mã.
@@ -214,8 +210,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Lưu Tài liệu dưới dạng DOCX – Chuyển đổi Markdown sang Word với Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Cách chuyển đổi docx sang markdown bằng Aspose.Words cho Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Cách lưu Word dưới dạng PDF và chuyển đổi DOCX sang Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

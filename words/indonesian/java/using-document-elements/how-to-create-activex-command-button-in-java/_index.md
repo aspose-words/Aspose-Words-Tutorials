@@ -57,10 +57,6 @@ title: Cara membuat tombol perintah ActiveX di Java
 url: /id/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat ActiveX command button di Java
 
 Jika Anda perlu **membuat ActiveX command button** dalam dokumen Word menggunakan Java, panduan ini menunjukkan cara melakukannya secara tepat. Anda akan melihat contoh lengkap yang dapat dijalankan yang **menambahkan tombol perintah secara programatik**, menempatkannya dengan `setLeft` dan `setTop`, serta menyimpan hasilnya sebagai file `.docx`.
@@ -224,17 +220,10 @@ Anda kini tahu cara **membuat ActiveX command button** di Java, **menambahkan co
 
 Silakan bereksperimen dengan ukuran, caption, dan posisi agar sesuai dengan desain UI Anda. Jika Anda mengalami masalah, periksa kembali bahwa versi Aspose.Words yang Anda gunakan mendukung kontrol OLE, dan pastikan pengaturan keamanan Word mengizinkan eksekusi ActiveX. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Embedding OLE Objects and ActiveX Controls in Word Documents](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

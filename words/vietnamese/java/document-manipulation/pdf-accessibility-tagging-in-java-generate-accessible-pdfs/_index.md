@@ -54,10 +54,6 @@ title: Gắn thẻ khả năng truy cập PDF trong Java – Tạo PDF có thể
 url: /vi/java/document-manipulation/pdf-accessibility-tagging-in-java-generate-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gắn thẻ khả năng truy cập pdf trong Java – Tạo PDF có thể truy cập
 
 Bạn đã bao giờ cần **pdf accessibility tagging** trong Java nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một nền tảng e‑learning hay một cổng thông tin chính phủ, việc cung cấp các tệp PDF đáp ứng tiêu chuẩn PDF/UA‑1 là điều bắt buộc cho thiết kế bao trùm. Trong hướng dẫn này, chúng tôi sẽ trình bày một ví dụ hoàn chỉnh, sẵn sàng chạy, cho bạn thấy cách **generate accessible pdf** file, **export accessible pdf** document, và **add accessibility tags** bằng thư viện Aspose.PDF cho Java.
@@ -270,8 +266,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo PDF có khả năng truy cập từ Word – Chuyển đổi sang PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Tạo PDF có khả năng truy cập từ DOCX – Hướng dẫn đầy đủ](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كسر الرابط الأمامي في مستند Word
-
 
 ## مقدمة
 
@@ -137,14 +130,3 @@ textBox.Previous?.BreakForwardLink();
 ### أين يمكنني العثور على المزيد من الموارد حول العمل مع Aspose.Words؟
 
 لمزيد من المعلومات والموارد، يمكنك زيارة [توثيق Aspose.Words](https://reference.aspose.com/words/net/) و [منتدى الدعم](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

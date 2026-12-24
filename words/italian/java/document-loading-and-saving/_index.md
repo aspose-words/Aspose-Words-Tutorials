@@ -10,12 +10,6 @@ url: /it/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Immagini da Word – Caricamento e Salvataggio dei Documenti
 
 Aspose.Words for Java rende semplice **salvare immagini da Word** nei documenti offrendo al contempo potenti funzionalità di caricamento e salvataggio. In questa guida scoprirai come estrarre immagini, caricare vari tipi di documento e salvare il tuo lavoro in formati come PDF, HTML e altri, con spiegazioni chiare passo‑per‑step.
@@ -263,11 +257,3 @@ Impara a caricare file Markdown in Java usando Aspose.Words con opzioni di impor
 **Ultimo aggiornamento:** 2025-12-19  
 **Testato con:** Aspose.Words for Java 24.12 (ultima versione)  
 **Autore:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

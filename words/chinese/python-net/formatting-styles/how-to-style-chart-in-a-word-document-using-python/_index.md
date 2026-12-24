@@ -31,10 +31,6 @@ title: 如何使用 Python 为 Word 文档中的图表设置样式
 url: /zh/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 为 Word 文档中的图表设置样式
 
 如果您需要 **为图表设置样式** 在 Word 文件中，本教程将展示完整步骤。阅读前两句话后，您将了解如何使用 Python 加载 Word 文档、获取图表并应用预定义的图表样式。此方案基于 Aspose.Words for Python 库，无需手动编辑文档。
@@ -202,7 +198,6 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 
 欢迎尝试不同的 `ChartStyle` 值，并将此脚本集成到从数据库或 API 生成 Word 报告的更大流水线中。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步应用这些技巧。每个资源均提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方式。
@@ -210,8 +205,3 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

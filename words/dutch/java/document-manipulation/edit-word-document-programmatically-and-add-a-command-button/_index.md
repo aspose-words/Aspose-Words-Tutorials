@@ -56,10 +56,6 @@ title: Bewerk Word-document programmatisch en voeg een opdrachtknop toe
 url: /nl/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-document programmatically bewerken en een opdrachtknop toevoegen
 
 Als je **Word-document programmatically wilt bewerken**, is de snelste manier om de Aspose.Words API te gebruiken. Deze tutorial laat je precies zien **hoe je knop**‑besturingselementen toevoegt, hun bijschrift configureert, en **de naam van de opdrachtknop instelt** zodat het document kan fungeren als een eenvoudig formulier. Aan het einde heb je een volledig bewerkbaar *.docx* dat een functionele opdrachtknop bevat, klaar voor verdere verwerking.
@@ -254,8 +250,3 @@ Voel je vrij om te experimenteren met de grootte, positie en gebeurtenisafhandel
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Word‑document programmatically maken en ActiveX‑knop toevoegen](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

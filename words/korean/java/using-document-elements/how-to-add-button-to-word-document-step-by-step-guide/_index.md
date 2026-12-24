@@ -45,10 +45,6 @@ title: 워드 문서에 버튼 추가하는 방법 – 단계별 가이드
 url: /ko/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 버튼 추가 방법 – 완전한 Aspose.Words 튜토리얼
 
 UI를 열고 클릭하지 않고 **Word 문서에 버튼을 추가하는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 프로그래밍 방식으로 인터랙티브 컨트롤을 삽입해야 합니다—예를 들어 최종 사용자가 나중에 채우게 될 템플릿에 “Submit” 버튼을 넣는 경우 말이죠. 좋은 소식은? Aspose.Words for Java를 사용하면 몇 줄의 코드만으로 가능합니다.
@@ -250,8 +246,3 @@ Aspose.Words for Java를 사용해 **Word 문서에 버튼을 추가하는 방�
 - [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드와 콘텐츠 추가하기](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words를 이용해 Word 문서에 인라인 이미지 삽입하기](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Aspose.Words for .NET에서 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

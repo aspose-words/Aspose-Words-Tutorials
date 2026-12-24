@@ -48,10 +48,6 @@ title: 如何在 Java 中创建带有饼图的 Word 文档
 url: /zh/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中创建包含饼图的 Word 文档
 
 如果您需要 **创建一个 Word 文档** 来可视化数据，本指南将向您展示如何使用 Aspose.Words for Java 实现。您将学习插入饼图、突出显示切片、旋转图表，最后 **生成一个 Word 文件**，可以在 Microsoft Word 中打开。
@@ -218,8 +214,3 @@ chart.getSeries().get(0).getPoints().get(0).getFormat().getFill().setForeColor(C
 - [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [使用 Aspose.Words Java 跟踪 Word 文档更改：文档修订完整指南](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Permitir solo campos de formulario protegidos en documentos de Word
 
 ## Introducción
@@ -107,15 +101,3 @@ Si se utiliza una contraseña incorrecta, el documento permanecerá protegido y 
 
 ###	 ¿Puedo comprobar mediante programación si un documento está protegido?  
 Sí, puedes utilizar el `doc.ProtectionType` Propiedad para comprobar el estado de protección de un documento.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

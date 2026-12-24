@@ -52,10 +52,6 @@ title: Comment créer un diagramme circulaire dans Word et l’enregistrer au fo
 url: /fr/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un diagramme circulaire dans Word et l’enregistrer en PNG
 
 Si vous devez **créer des diagrammes circulaires** dans un fichier Microsoft Word, ce guide vous montre exactement comment le faire avec Java. Vous apprendrez également comment **ajouter des séries de données** au diagramme et **enregistrer le diagramme en PNG** afin que le visuel puisse être réutilisé en dehors de Word.
@@ -170,8 +166,6 @@ Copiez la classe suivante dans votre projet, ajustez les chemins de fichiers, pu
 3. **Enregistrer le diagramme en PNG** (`radial.png`).
 4. Enregistrer le fichier Word modifié sous `output.docx`.
 
-
-
 ## Que devez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -179,8 +173,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un diagramme en colonnes avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Créer un diagramme de dispersion Word avec Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insérer un diagramme en colonnes dans Word avec Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

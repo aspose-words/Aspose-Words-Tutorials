@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportovat fonty jako Base 64
 
 ## Zavedení
@@ -86,7 +80,6 @@ Ujistěte se, že soubor „Rendering.docx“ se nachází ve vámi zadaném adr
 
 Pro export fontů jako Base64 je potřeba nakonfigurovat `HtmlSaveOptions`.
 
-
 Vytvořte instanci `HtmlSaveOptions` a nastavte `ExportFontsAsBase64` majetek `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Krok 4: Uložte dokument jako HTML
 
 Nakonec uložte dokument s nakonfigurovanými možnostmi.
-
 
 Použijte `Save` metoda `Document` třída pro uložení dokumentu:
 
@@ -126,15 +118,3 @@ Rozhodně! Aspose.Words pro .NET umožňuje vkládat různé zdroje, včetně ob
 
 ### Je Aspose.Words pro .NET zdarma k použití?
 Aspose.Words pro .NET je komerční knihovna. Můžete si však stáhnout bezplatnou zkušební verzi z [Aspose Releases](https://releases.aspose.com/) strana.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

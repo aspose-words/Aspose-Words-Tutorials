@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words で Java ドキュメントの境界線のカスタマイズをマスターする
 
 ## 導入
@@ -170,13 +163,3 @@ Aspose.Words を Java アプリケーションに統合すると、Web または
 - [サポートフォーラム](https://forum.aspose.com/c/words/10)
 
 コーディングを楽しんで、Aspose.Words for Java で美しい境界線のあるドキュメントを作成しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

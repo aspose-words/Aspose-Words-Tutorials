@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link
 
 ## Einführung
@@ -89,14 +83,3 @@ Ja, Sie können E-Mail-Hyperlinks erstellen, indem Sie das `mailto:` Protokoll i
 
 ### Was ist, wenn ich eine Verknüpfung zu einem in einem Cloud-Dienst gespeicherten Dokument herstellen muss?
 Sie können auf jede beliebige URL verlinken, einschließlich der URLs, die auf in Cloud-Diensten gespeicherte Dokumente verweisen, solange die URL zugänglich ist.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standaardlettertype opgeven bij rendering
 
 ## Invoering
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 Door deze stappen te volgen, zorgt u ervoor dat uw Word-documenten worden weergegeven met een opgegeven standaardlettertype, zodat de tekst consistent wordt weergegeven op verschillende platforms. Dit kan met name handig zijn voor documenten die veel worden gedeeld of worden bekeken op systemen met verschillende lettertypen.
 
-
 ## Veelgestelde vragen
 
 ### Waarom moet ik een standaardlettertype opgeven in Aspose.Words?
@@ -101,14 +94,3 @@ Ja, Aspose.Words voor .NET ondersteunt een breed scala aan Word-documentindeling
 
 ### Waar kan ik ondersteuning krijgen als ik problemen ondervind?
 U kunt ondersteuning krijgen van de Aspose-community en ontwikkelaars op de [Aspose.Words Ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีส่งออก LaTeX จาก Word – คู่มื�
 url: /th/net/basic-conversions/how-to-export-latex-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก LaTeX จาก Word – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีส่งออก LaTeX** จากไฟล์ Microsoft Word โดยไม่ต้องคัดลอกสมการทีละอันหรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น นักพัฒนาจำนวนมากต้องการย้ายเอกสารที่มีสมการจำนวนมากเข้าสู่เวิร์กโฟลว์ที่รองรับ LaTeX — เช่น งานวิจัย, วิธีทำการบ้าน, หรือระบบอัตโนมัติการสร้างรายงาน  
@@ -202,8 +198,3 @@ foreach (string filePath in Directory.GetFiles(sourceFolder, "*.docx"))
 * รวมวิธีนี้กับตัวสร้าง Markdown เพื่อผลิตเว็บไซต์เอกสารที่สมบูรณ์แบบ
 
 ลองใช้กับโปรเจกต์ของคุณเอง — อาจจะเป็นวิทยานิพนธ์ที่อยู่ใน Word ตอนนี้สามารถย้ายไปยัง LaTeX ได้โดยไม่ต้องพิมพ์สมการใหม่ทั้งหมด หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่างได้เลย; Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

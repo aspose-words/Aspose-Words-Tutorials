@@ -73,10 +73,6 @@ title: Δημιουργία αρχείου συμβατού με PDF/UA με Jav
 url: /el/java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αρχείου Συμβατού με PDF/UA με Java – Πλήρης Οδηγός Aspose.Words
 
 Έχετε ποτέ χρειαστεί να **create pdf/ua compliant file** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας προσφέρει ταχύτητα και πλήρη υποστήριξη προσβασιμότητας; Δεν είστε μόνοι. Πολλοί προγραμματιστές Java αντιμετωπίζουν πρόβλημα όταν ανακαλύπτουν ότι μια κανονική εξαγωγή PDF συχνά παραλείπει τις ετικέτες προσβασιμότητας που απαιτούνται από το PDF/UA 1.0.  
@@ -307,8 +303,3 @@ A: Τυλίξτε τη λογική μέσα σε έναν βρόχο που ε�
 - [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Πώς να μετατρέψετε Word σε PDF χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Πώς να δημιουργήσετε έγγραφα PDF με Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

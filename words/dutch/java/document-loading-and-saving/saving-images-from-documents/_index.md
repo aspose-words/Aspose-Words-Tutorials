@@ -11,12 +11,6 @@ url: /nl/java/document-loading-and-saving/saving-images-from-documents/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina opslaan als JPEG en afbeeldingen extraheren uit documenten in Aspose.Words voor Java
 
 In deze tutorial ontdek je hoe je **pagina opslaat als jpeg** vanuit een Word‑document en hoe je **afbeeldingen uit Word**‑bestanden haalt met Aspose.Words voor Java. We lopen door real‑world scenario's zoals het instellen van de helderheid van een afbeelding, het aanpassen van de afbeeldingsresolutie in Java, en het maken van een multipage TIFF. Elke stap bevat kant‑klaar code‑fragmenten die je kunt kopiëren, plakken en direct resultaten zien.
@@ -242,11 +236,3 @@ Je hebt nu een volledige toolbox voor **pagina opslaan als jpeg**, afbeeldingen 
 **Laatst bijgewerkt:** 2025-12-27  
 **Getest met:** Aspose.Words for Java 24.12 (latest op het moment van schrijven)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

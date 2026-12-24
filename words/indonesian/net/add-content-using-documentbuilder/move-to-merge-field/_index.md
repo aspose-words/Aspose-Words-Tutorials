@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pindahkan Untuk Menggabungkan Bidang Dalam Dokumen Word
 
 ## Perkenalan
@@ -127,14 +121,3 @@ Anda dapat memperoleh lisensi sementara dari [tautan ini](https://purchase.aspos
 
 ### Di mana saya dapat menemukan lebih banyak contoh dan dukungan untuk Aspose.Words untuk .NET?
 Untuk contoh dan dukungan lebih lanjut, kunjungi [Aspose.Words untuk forum .NET](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liste der verfügbaren Schriftarten abrufen
 
 ## Einführung
@@ -120,14 +114,3 @@ Ja, Sie können Schriftartdetails aus jeder Schriftartquelle abrufen, indem Sie 
 
 ### Unterstützt Aspose.Words für .NET die Schriftartenersetzung?
 Ja, es unterstützt die Schriftartersetzung, um sicherzustellen, dass Text auch dann korrekt wiedergegeben wird, wenn die Originalschriftart nicht verfügbar ist.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

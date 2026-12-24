@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protección de documentos con técnicas de protección avanzadas
-
 
 ## Introducción
 
@@ -45,7 +38,6 @@ Puede agregar una contraseña a su documento para restringir el acceso:
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Cifrado del contenido de los documentos
 
@@ -100,14 +92,3 @@ Las firmas digitales garantizan la autenticidad e integridad de los documentos, 
 ### ¿Cómo puedo eliminar de forma permanente la información confidencial de un documento?
 
 Utilice la función de redacción para eliminar de forma permanente la información confidencial de un documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

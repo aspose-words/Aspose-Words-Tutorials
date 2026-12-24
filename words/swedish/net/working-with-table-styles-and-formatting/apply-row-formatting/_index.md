@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd radformatering i Word-dokument med Aspose.Words
 
 Aspose.Words för .NET erbjuder kraftfulla verktyg för att skapa och modifiera Word-dokument programmatiskt. I det här exemplet visar vi hur man använder radformatering i ett Word-dokument med hjälp av Aspose.Words. Du lär dig att ställa in radhöjder, konfigurera utfyllnad och tillämpa exakt formatering för att skapa välstrukturerade tabeller. Den här steg-för-steg-guiden innehåller kodavsnitt och instruktioner som hjälper dig att snabbt implementera dessa funktioner i dina .NET-applikationer.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 För att använda Aspose.Words för .NET i ditt projekt, följ dessa steg:  
 
@@ -53,12 +40,3 @@ För att använda Aspose.Words för .NET i ditt projekt, följ dessa steg:
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

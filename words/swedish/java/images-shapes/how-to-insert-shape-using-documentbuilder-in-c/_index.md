@@ -52,10 +52,6 @@ title: Hur man infogar en form med DocumentBuilder i C#
 url: /sv/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar form med DocumentBuilder i C#
 
 Om du behöver **insert shape using DocumentBuilder** i en .docx‑fil, visar den här handledningen exakt hur du gör det med Aspose.Words för .NET. Oavsett om du genererar kontrakt, rapporter eller anpassade diagram, kommer du att lära dig att skapa en gruppform, lägga till en rektangel och spara resultatet—allt på några korta rader C#.
@@ -257,8 +253,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man infogar form och grupperar flera former med Aspose.Words DocumentBuilder i C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Infoga innehåll med DocumentBuilder i Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

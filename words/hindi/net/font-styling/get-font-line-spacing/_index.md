@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में फ़ॉन्ट लाइन स्पेसिंग प्राप्त करें
 .NET के लिए Aspose.Words Word दस्तावेज़ निर्माण और हेरफेर को सरल बनाता है। यह उदाहरण दर्शाता है कि Word दस्तावेज़ को कैसे आरंभ किया जाए, कस्टम फ़ॉन्ट सेट किया जाए और किसी विशिष्ट फ़ॉन्ट की लाइन स्पेसिंग को कैसे प्राप्त किया जाए। चाहे आप दस्तावेज़ निर्माण को स्वचालित कर रहे हों या टेक्स्ट शैलियों का विश्लेषण कर रहे हों, यह मार्गदर्शिका आपके लक्ष्यों को कुशलतापूर्वक प्राप्त करने के लिए स्पष्ट निर्देश और व्यावहारिक कोड स्निपेट प्रदान करती है। .NET के लिए Aspose.Words C# या VB.NET में Word दस्तावेज़ों के साथ काम करने वाले डेवलपर्स के लिए एक शक्तिशाली लाइब्रेरी है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 इस उदाहरण का उपयोग करने के लिए, इन चरणों का पालन करें:  
 1. .NET के लिए Aspose.Words डाउनलोड और इंस्टॉल करें  
@@ -45,12 +33,3 @@
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

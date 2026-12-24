@@ -21,10 +21,6 @@ title: Uložte Word jako PDF pomocí Aspose.Words – krok za krokem
 url: /cs/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Wordu jako PDF pomocí Aspose.Words – Kompletní tutoriál
 
 Už jste se někdy zamýšleli, jak **uložit Word jako PDF** bez ztráty rozložení plovoucích obrázků nebo grafů? Nejste v tom sami. Mnoho vývojářů narazí na problém, když DOCX obsahuje tvary, které se vygenerovaném PDF najednou posunou.
@@ -181,8 +177,3 @@ Nebojte se experimentovat: zaměňte `ExportFloatingShapesAsInlineTag` za `Expor
 ### Šťastné kódování!
 
 Pokud narazíte na jakékoli nesrovnalosti při **save Word as PDF**, zanechte komentář níže. Rád vám pomohu s řešením. A pamatujte – jakmile zvládnete tento úryvek, konverze desítek DOCX souborů do dokonalých PDF se stane hračkou. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

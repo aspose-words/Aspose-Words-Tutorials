@@ -23,10 +23,6 @@ title: Lưu docx thành txt – Xuất công thức sang LaTeX với Aspose.Word
 url: /vi/net/programming-with-txtsaveoptions/save-docx-as-txt-export-math-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành txt – Xuất công thức sang LaTeX với Aspose.Words
 
 Bạn đã bao giờ cần **save docx as txt** nhưng lo lắng rằng các công thức tinh vi của mình sẽ biến mất? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi, “Làm sao tôi có thể **convert docx to txt** mà không mất công thức?” Tin tốt là Aspose.Words làm cho việc này trở nên dễ dàng. Chỉ trong vài dòng C# bạn có thể **convert docx to txt** và mọi đối tượng Office Math sẽ được hiển thị dưới dạng LaTeX.
@@ -183,8 +179,3 @@ Bây giờ bạn đã biết cách **save docx as txt** trong khi giữ lại m�
 Tiếp theo? Hãy thử đổi `OfficeMathExportMode` sang `Unicode` nếu bạn cần công thức dạng văn bản thuần, hoặc đưa `.txt` đã tạo vào một trình tạo site tĩnh cho việc xây dựng tài liệu. Bạn cũng có thể xử lý hàng loạt một thư mục chứa các tệp Word bằng một vòng lặp `foreach` đơn giản—hoàn hảo cho các pipeline báo cáo tự động.
 
 Có câu hỏi về **how to export math** ở các định dạng khác, hoặc cần trợ giúp tích hợp điều này vào dịch vụ ASP.NET Core? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

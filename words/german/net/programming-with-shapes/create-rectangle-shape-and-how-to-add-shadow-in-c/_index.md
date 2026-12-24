@@ -24,10 +24,6 @@ title: Rechteckform erstellen und wie man Schatten in C# hinzufügt
 url: /de/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform erstellen und Schatten in C# hinzufügen
 
 Haben Sie schon einmal **eine Rechteckform** in einem Word‑Dokument erstellen wollen, waren sich aber nicht sicher, wie Sie ihr einen dezenten Drop‑Shadow geben? Sie sind nicht allein. In vielen Reporting‑ oder Branding‑Szenarien kann ein einfaches Rechteck mit einem weichen, halbtransparenten Schatten das Layout aufwerten, ohne viel Aufwand.
@@ -162,8 +158,3 @@ All das wurde mit nur wenigen Zeilen Code erreicht, was beweist, dass anspruchsv
 Passen Sie den Blur‑Radius, die Farbe oder die Transparenz an, bis der Schatten genau zu Ihrer Designsprache passt. Die API ist nachsichtig, und Änderungen sind sofort sichtbar, wenn Sie die Konsolen‑App erneut ausführen.
 
 Viel Spaß beim Coden und mögen Ihre Dokumente stets diese zusätzliche Tiefenwirkung besitzen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

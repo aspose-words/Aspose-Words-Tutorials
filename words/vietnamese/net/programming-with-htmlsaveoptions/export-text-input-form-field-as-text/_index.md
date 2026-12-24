@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất trường biểu mẫu nhập văn bản dưới dạng văn bản
 
 ## Giới thiệu
@@ -137,15 +131,3 @@ Chắc chắn rồi! Aspose.Words cung cấp nhiều tùy chọn khác nhau đ�
 ### Aspose.Words có tương thích với .NET Core không?
 
 Có, Aspose.Words tương thích với .NET Core, .NET Framework và các nền tảng .NET khác.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

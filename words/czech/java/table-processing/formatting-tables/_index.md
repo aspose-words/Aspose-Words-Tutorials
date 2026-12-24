@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování tabulek v dokumentech
 
 ## Zavedení
@@ -154,14 +148,3 @@ Ano, můžete použít `DocumentBuilder` vložit obrázky do buněk tabulky.
 
 ### Kde najdu další zdroje o Aspose.Words pro Javu?  
 Zkontrolujte [dokumentace](https://reference.aspose.com/words/java/) nebo [fórum podpory](https://forum.aspose.com/c/words/8/) pro podrobné návody.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

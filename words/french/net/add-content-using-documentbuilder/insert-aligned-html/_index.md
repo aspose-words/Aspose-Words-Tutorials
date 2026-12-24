@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer du HTML aligné dans un document Word avec Aspose.Words
 Ce tutoriel montre comment utiliser DocumentBuilder d'Aspose.Words for .NET pour intégrer du balisage HTML dans un document Word et contrôler son alignement. Vous verrez comment insérer le HTML, définir l'alignement du paragraphe (gauche, centre ou droite), puis enregistrer le document résultant. L'exemple est idéal pour les développeurs qui doivent conserver le formatage de type web tout en générant des fichiers Word de manière programmatique.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Les balises non prises en charge sont ignorées et leur texte interne est ins
 
 **Q: Do I need to close the DocumentBuilder before saving the document?**  
 A: Non, aucune fermeture explicite n’est requise ; après l’insertion du HTML, vous pouvez appeler directement doc.Save avec le nom de fichier et le format souhaités, et les ressources du builder sont libérées automatiquement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: كيفية تهيئة DocumentBuilder لمستند جديد باستخد�
 url: /ar/java/using-document-elements/how-to-initialize-documentbuilder-for-new-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تهيئة DocumentBuilder لإنشاء مستند جديد باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **initialize DocumentBuilder for new document** في مشروع Java، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعرف على كيفية إنشاء ملف Word فارغ، وإرفاق زر أمر ActiveX، وحفظ النتيجة — كل ذلك بعينة كود واحدة متكاملة.
@@ -205,8 +201,3 @@ Document saved to output/ActiveXButton.docx
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Add a watermark to a document using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

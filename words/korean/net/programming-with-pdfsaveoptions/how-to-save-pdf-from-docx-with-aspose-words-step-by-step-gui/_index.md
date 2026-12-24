@@ -22,10 +22,6 @@ title: Aspose.Words로 DOCX를 PDF로 저장하는 방법 – 단계별 가이�
 url: /ko/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-docx-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 DOCX에서 PDF 저장하기 – 완전 가이드
 
 워드 문서에서 **PDF 저장 방법**을 떠다니는 도형의 레이아웃을 잃지 않고 변환하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 인보이스 생성기, 보고서 내보내기, 간단한 문서 보관 등 많은 프로젝트에서 개발자는 DOCX를 PDF로 변환하면서 Word에서 보는 그대로 유지하는 신뢰할 수 있는 방법이 필요합니다.
@@ -190,8 +186,3 @@ class Program
 코딩을 즐기세요, 그리고 여러분의 PDF가 언제나 의도한 대로 정확히 표시되길 바랍니다! 
 
 ![DOCX 파일이 로드되고 옵션이 적용되어 PDF가 생성되는 과정을 보여주는 다이어그램 – PDF 저장 방법](https://example.com/images/how-to-save-pdf-diagram.png "PDF 저장 방법 다이어그램")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak obsługiwać czcionki w Javie z Aspose.Words – Kompletny przewodnik
 url: /pl/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obsługiwać czcionki w Javie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak obsługiwać czcionki**, gdy dokument Word odwołuje się do kroju pisma, który nie jest zainstalowany na twoim serwerze? To sytuacja, która sprawia trudności wielu programistom, szczególnie gdy automatyzujesz generowanie lub konwersję dokumentów przy użyciu Aspose.Words. Dobra wiadomość? Możesz przechwycić każde zdarzenie podstawienia czcionki i zareagować na nie — bez domysłów.
@@ -213,8 +209,3 @@ Stosując te kroki, zyskujesz pełną przejrzystość brakujących czcionek, mo�
 Gotowy na kolejne wyzwanie? Spróbuj zamienić callback, aby logował *wszystkie* ostrzeżenia, poeksperymentuj z `FontSettings` w celu stworzenia własnych reguł podstawień lub zintegrować tę logikę z mikrousługą Spring‑Boot, która przetwarza dokumenty w locie.
 
 Miłego kodowania i niech twoje dokumenty zawsze renderują się z odpowiednią czcionką!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

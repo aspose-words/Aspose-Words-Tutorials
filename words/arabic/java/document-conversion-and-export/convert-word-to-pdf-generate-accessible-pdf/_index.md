@@ -22,10 +22,6 @@ title: تحويل Word إلى PDF – إنشاء PDF قابل للوصول
 url: /ar/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Word إلى PDF – إنشاء PDF قابل للوصول
 
 هل احتجت يوماً إلى **تحويل Word إلى PDF** وتساءلت ما إذا كان الملف الناتج سيتجاوز فحوصات إمكانية الوصول؟ لست وحدك. العديد من المطورين يطلقون ملفات PDF تبدو جيدة لكن تعيق قارئات الشاشة لأنها تفتقر إلى العلامات أو إعدادات الامتثال الصحيحة.  
@@ -187,8 +183,3 @@ namespace WordToPdfAccessible
 لا تتردد في التجربة—غيّر المستند المصدر، جرّب مستويات امتثال مختلفة، أو أضف صفحة غلاف. كلما لعبت أكثر مع الـ API، زادت ثقتك في **حفظ كـ PDF قابل للوصول** لأي مشروع.
 
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا قابلة للقراءة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

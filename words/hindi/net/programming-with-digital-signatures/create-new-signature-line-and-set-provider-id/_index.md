@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नई हस्ताक्षर लाइन बनाएं और प्रदाता आईडी सेट करें
 
 ## परिचय
@@ -151,14 +145,3 @@ DigitalSignatureUtil.Sign(dataDir + "SignDocuments.SignatureLineProviderId.docx"
 
 ### डिजिटल हस्ताक्षर कितने सुरक्षित हैं?
 Aspose.Words के साथ बनाए गए डिजिटल हस्ताक्षर अत्यधिक सुरक्षित हैं, बशर्ते आप एक वैध और विश्वसनीय प्रमाणपत्र का उपयोग करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

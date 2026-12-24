@@ -43,10 +43,6 @@ title: pdf/ua-kompatibilis dokumentum létrehozása – Teljes Java útmutató
 url: /hu/java/document-conversion-and-export/create-pdf-ua-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf/ua kompatibilis dokumentum létrehozása – Teljes Java útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre pdf/ua kompatibilis dokumentumot** anélkül, hogy végtelen API dokumentációkban kellene kutakodni? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy olyan PDF-re van szüksége, amely nem csak jól néz ki, hanem megfelel a szigorú PDF/UA‑1 hozzáférhetőségi szabványoknak.  
@@ -207,8 +203,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre PDF dokumentumokat az Aspose.Words for Java‑val | Document Processing API](/words/english/java/)
 - [Hogyan mentsünk dokumentumot PDF‑ként az Aspose.Words for Java‑val](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java‑val](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

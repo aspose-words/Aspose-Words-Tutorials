@@ -22,10 +22,6 @@ title: Herstel beschadigd Word‑document met Aspose.Words – Gids
 url: /nl/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herstel van beschadigd Word‑document – Complete Java‑tutorial
 
 Heb je ooit een **corrupt Word‑document** moeten **herstellen** en je afgevraagd of er een betrouwbare manier is om een beschadigd .docx te openen zonder alles te verliezen? Je bent niet de enige. In veel real‑world projecten kan een gebruiker een bestand uploaden dat tijdens de overdracht beschadigd is geraakt, of een geautomatiseerd proces kan een gedeeltelijk geschreven document produceren. Het goede nieuws? Aspose.Words biedt een ingebouwde herstelmodus die een **beschadigd docx‑bestand kan openen** en zoveel mogelijk inhoud behoudt.
@@ -189,8 +185,3 @@ Vanuit hier kun je:
 - Breid de logica uit om meerdere corrupte bestanden in een map batch‑gewijs te verwerken.
 
 Experimenteer met de verschillende `RecoveryMode`‑waarden, log gedetailleerde diagnostiek, en je zult merken dat zelfs de meest rommelige Word‑bestanden vaak gered kunnen worden. Veel programmeerplezier, en moge je documenten onbeschadigd blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

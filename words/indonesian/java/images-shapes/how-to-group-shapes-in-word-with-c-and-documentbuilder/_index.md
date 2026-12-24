@@ -68,10 +68,6 @@ title: Cara mengelompokkan bentuk di Word dengan C# dan DocumentBuilder
 url: /id/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengelompokkan bentuk di Word dengan C# dan DocumentBuilder
 
 Jika Anda perlu **mengelompokkan bentuk di Word** dari aplikasi C#, tutorial ini menunjukkan secara tepat cara melakukannya. Anda akan melihat cara *menyisipkan bentuk persegi panjang*, menggabungkan beberapa gambar menjadi satu grup, dan akhirnya **membuat file Word kosong** yang berisi objek-objek yang dikelompokkan.
@@ -290,8 +286,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Sisipkan Bentuk dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

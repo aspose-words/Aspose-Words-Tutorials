@@ -36,10 +36,6 @@ title: Jak vytvořit dokument Word s obsahovými ovládacími prvky v C#
 url: /cs/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Word dokument s ovládacími prvky obsahu v C#
 
 Pokud potřebujete **vytvořit Word dokument**, který obsahuje strukturované ovládací prvky obsahu, tento průvodce vám ukáže, jak přidat značku prostého textu, **nastavit zástupný text** a **uložit dokument jako docx** pomocí Aspose.Words pro .NET. Příklad je plně spustitelný a demonstruje doporučený přístup k programové tvorbě Word dokumentů.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Word dokument pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Vytvořit Word dokument s tabulkou pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Vytvořit Word dokument s hlavičkou a patičkou pomocí Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

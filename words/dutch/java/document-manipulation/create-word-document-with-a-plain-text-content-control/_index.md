@@ -66,10 +66,6 @@ title: Maak een Word‑document met een platte‑tekstinhoudsbesturingselement
 url: /nl/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een Word-document met een platte‑tekst content control
 
 Als je een **Word-document** moet maken dat een door de gebruiker bewerkbaar gebied bevat, is een platte‑tekst content control de meest betrouwbare aanpak. Deze tutorial laat precies zien hoe je een Structured Document Tag (SDT) invoegt, een placeholder instelt, en het resultaat opslaat als een **docx met placeholder**. Je ziet een volledig, uitvoerbaar Java‑voorbeeld dat werkt met Aspose.Words for Java 23.8.
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word‑document maken Java – Rechthoek‑vorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Hoe PDF‑documenten te maken met Aspose.Words voor Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /ar/java/content-management/
 weight: 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل Aspose Words: إدارة المحتوى لجافا
 
 في هذا **دليل Aspose.Words** ستتعلم كيفية **إنشاء قالب Word مخصص** في جافا والتعامل مع كل جانب من جوانب إدارة المحتوى باستخدام Aspose.Words لجافا. سواء كنت بحاجة إلى **تعديل مستندات Word**، أو بناء **قوالب Word مخصصة**، أو **أتمتة تنسيق المستندات**، فإن هذا الدليل يرافقك عبر سيناريوهات واقعية خطوة بخطوة. في النهاية، ستكون قادرًا على إنشاء إشارات مرجعية PDF، وتحديث إشارات مرجعية Word، وتبسيط سير عمل المستندات بثقة.
@@ -173,10 +169,3 @@ template.save("FinalDocument.pdf", options);
 - [Aspose Words Java مستويات مخطط الإشارات المرجعية PDF](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
 - [إنشاء مستند Word فارغ في جافا باستخدام Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
 - [استخراج روابط تشعبية Word جافا – إتقان إدارة الروابط التشعبية مع Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

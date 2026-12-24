@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in teckensnitt, mappar, system och anpassad mapp
 
 ## Introduktion
@@ -119,14 +113,3 @@ Aspose.Words stöder olika format, inklusive DOCX, PDF, HTML och mer.
 ### Hur hanterar jag aviseringar om teckensnittsersättning?
 
 Du kan hantera meddelanden om teckensnittsersättning genom att använda `FontSettings` klassens `FontSubstitutionWarning` händelse.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

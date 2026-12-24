@@ -22,10 +22,6 @@ title: مجلد صور مخصص – تحويل Word إلى Markdown باستخد
 url: /ar/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مجلد صور مخصص – تحويل Word إلى Markdown باستخدام Aspose.Words
 
 هل تساءلت يومًا كيف **custom image folder** عملية تحويل Word‑to‑Markdown بحيث تنتهي الصور تمامًا في المكان الذي تريدها؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يقوم السلوك الافتراضي لـ Aspose.Words بنشر الصور في نفس المجلد مع ملف Markdown، مما يجعل تنظيف المشروع كابوسًا.  
@@ -263,8 +259,3 @@ Here is an image:
 ---
 
 *هل أنت مستعد للتحدي التالي؟* جرّب ربط هذا التحويل مع مولد موقع ثابت مثل Hugo أو MkDocs لأتمتة سير عمل الوثائق. أو استكشف مُصدِّري **HTML** و **PDF** في Aspose.Words للنشر متعدد الصيغ. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

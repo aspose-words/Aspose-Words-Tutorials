@@ -22,10 +22,6 @@ title: 從 Word 建立 PDF/UA – 步驟指南
 url: /zh-hant/python/document-conversion/create-pdf-ua-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 建立 PDF UA – 步驟指南
 
 是否曾經需要從 Word 檔案 **create PDF UA**，卻不確定哪個 API 呼叫才能真正保證可存取性？你並不孤單。許多開發者盯著 DOCX 看，點選「另存為 PDF」，卻不明白為什麼產生的檔案仍然未通過 WCAG 檢查。  
@@ -226,8 +222,3 @@ else:
 ### TL;DR
 
 我們示範了如何使用 Aspose.Words for Python 從 Word 文件 **create PDF UA**。腳本載入 `input.docx`，將 `PdfSaveOptions` 設為 `PDF_UA_1`，並寫出 `output.pdf`。透過少量可選的驗證步驟，你可以確信產生的檔案真正具備可存取性。現在你可以 **convert word to pdf**、**export docx as pdf**、**generate accessible pdf**，以及 **save document as pdf**——全部只需一段簡潔的程式碼。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

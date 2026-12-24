@@ -24,14 +24,6 @@ title: Hogyan mentsük a Word dokumentumot Markdown formátumba – Teljes C# ú
 url: /hu/net/programming-with-markdownsaveoptions/how-to-save-word-as-markdown-complete-c-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a Word dokumentumot Markdown formátumba – Teljes C# útmutató
 
 Valaha is elgondolkodtál már azon, **hogyan mentse a Word-et Markdown formátumba** anélkül, hogy elveszítenéd a beágyazott képeket, hangklippeket vagy egyéb erőforrásokat? Nem vagy egyedül – a fejlesztők gyakran ütköznek ebbe a problémába, amikor egy könnyű, web‑kész verzióra van szükségük egy Word fájlból.  
@@ -257,8 +249,3 @@ namespace WordToMarkdownDemo
 
                 // Update the Markdown
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

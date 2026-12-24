@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z rozszerzeń internetowych w Aspose.Words dla Java
-
 
 ## Wprowadzenie do korzystania z rozszerzeń internetowych w Aspose.Words dla Java
 
@@ -112,14 +105,3 @@ Podczas gdy Aspose.Words for Java zapewnia solidne wsparcie dla rozszerzeń inte
 ### Gdzie mogę znaleźć więcej informacji i zasobów na temat korzystania z rozszerzeń internetowych w Aspose.Words dla Java?
 
 Aby uzyskać szczegółową dokumentację i zasoby dotyczące korzystania z rozszerzeń internetowych w Aspose.Words dla języka Java, zapoznaj się z dokumentacją Aspose pod adresem [Tutaj](https://reference.aspose.com/words/java/)Zawiera szczegółowe informacje, przykłady i wytyczne dotyczące pracy z rozszerzeniami internetowymi w celu zwiększenia funkcjonalności dokumentu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

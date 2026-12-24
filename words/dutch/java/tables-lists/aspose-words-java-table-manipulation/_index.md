@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastertabelmanipulatie in Word-documenten met Aspose.Words voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -206,14 +199,3 @@ Om je vaardigheden verder te ontwikkelen, kun je meer functies van Aspose.Words 
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

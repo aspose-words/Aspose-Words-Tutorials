@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج ارتباط تشعبي في مستند Word
 
 ## مقدمة
@@ -131,14 +125,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertHyperlink.docx");
 ### هل من الممكن إزالة الرابط التشعبي بعد إدراجه؟
 
 نعم، يمكنك إزالة ارتباط تشعبي عن طريق الوصول إلى `FieldHyperlink` و استدعاء `Remove` طريقة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

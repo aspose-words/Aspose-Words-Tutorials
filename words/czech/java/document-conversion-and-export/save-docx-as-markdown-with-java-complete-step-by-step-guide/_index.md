@@ -24,10 +24,6 @@ title: Uložení docx jako markdown v Javě – Kompletní krok‑za‑krokem pr
 url: /cs/java/document-conversion-and-export/save-docx-as-markdown-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako markdown – Kompletní Java tutoriál
 
 Už jste někdy potřebovali **uložit docx jako markdown**, ale nevedeli ste, kde začít? Možná máte Wordovou zprávu, kterou musíte verzovat, nebo chcete dokumentaci nasadit do generátoru statických stránek. Ať už je to jakkoli, jste na správném místě. V tomto průvodci projdeme převodem souboru `.docx` do Markdownu pomocí knihovny Aspose.Words pro Java a ukážeme si, jak řídit zacházení s prázdnými odstavci.
@@ -201,8 +197,3 @@ Právě jste se naučili, jak **save docx as markdown** pomocí Javy, projeli js
 Odtud můžete experimentovat s `MarkdownSaveOptions` podle potřeb projektu, automatizovat hromadné úlohy nebo kombinovat výstup se statickými generátory stránek. Možnosti jsou neomezené a nyní máte pevný základ pro jakýkoli úkol **java convert docx to markdown**.
 
 Máte další otázky ohledně **load word document java**, nebo chcete tipy na práci s obrázky v Markdownu? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

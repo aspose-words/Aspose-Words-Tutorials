@@ -20,10 +20,6 @@ title: docx の復元方法 – 復旧モードを有効にし、警告を確認
 url: /ja/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx の復元方法 – 完全な Java ガイド
 
 docx ファイルの復元は、オフィスワークフローを自動化する際によく直面する課題です。このガイドでは、**復元モードの有効化方法**、API が出すすべての警告の取得方法、そして破損した docx を復活させる手順を詳しく解説します。
@@ -198,8 +194,3 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 意図的に破損させた `.docx` で試し、警告がどのように出るか確認してみてください。実験すればするほど、 自動復元の限界と手動修正が必要になるタイミングが見えてきます。
 
 Happy coding, and may your docs stay intact!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Uložte Word jako PDF – Vytvořte přístupný PDF/A‑2U pomocí Aspos
 url: /cs/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako PDF – Vytvořte přístupný PDF/A‑2U pomocí Aspose.Words
 
 Už jste někdy potřebovali **save Word as PDF**, ale také zajistit, aby výsledný soubor splňoval standardy přístupnosti? Nejste sami – mnoho vývojářů narazilo na tento problém, když zjistili, že obyčejný PDF není dostačující pro čtečky obrazovky nebo právní archivaci.  
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

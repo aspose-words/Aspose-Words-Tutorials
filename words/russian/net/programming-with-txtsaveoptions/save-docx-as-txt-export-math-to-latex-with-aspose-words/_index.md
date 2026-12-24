@@ -22,10 +22,6 @@ title: Сохранить docx как txt – экспортировать фо
 url: /ru/net/programming-with-txtsaveoptions/save-docx-as-txt-export-math-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как txt – экспортировать формулы в LaTeX с помощью Aspose.Words
 
 Когда‑то вам нужно **сохранить docx как txt**, но вы боитесь, что ваши сложные уравнения исчезнут? Вы не одиноки — разработчики постоянно спрашивают: «Как конвертировать docx в txt без потери формул?» Хорошая новость в том, что Aspose.Words делает это проще простого. Всего в несколько строк C# вы можете **конвертировать docx в txt** и получить каждый объект Office Math в виде LaTeX.
@@ -182,8 +178,3 @@ class Program
 Что дальше? Попробуйте переключить `OfficeMathExportMode` на `Unicode`, если вам нужен обычный текстовый вариант формул, или передайте полученный `.txt` в генератор статических сайтов для сборки документации. Вы также можете обработать целую папку Word‑файлов в цикле `foreach` — идеальный вариант для автоматических отчётных конвейеров.
 
 Есть вопросы о **том, как экспортировать формулы** в другие форматы или нужна помощь с интеграцией в сервис ASP.NET Core? Оставляйте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

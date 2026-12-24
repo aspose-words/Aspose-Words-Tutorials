@@ -50,10 +50,6 @@ title: تجميع الأشكال في Word وإضافة مستطيل باستخ�
 url: /ar/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجميع الأشكال في Word وإضافة مستطيل باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **تجميع الأشكال في Word** أثناء إضافة مستطيل برمجياً، فإن هذا الدليل يقدم لك حلاً كاملاً وجاهزاً للتنفيذ. ستتعرف بالضبط على كيفية إدراج شكل مجموعة، إضافة شكل مستطيل، ضبط حجم الشكل، وأخيراً حفظ المستند لتتمكن من عرض النتيجة فوراً.
@@ -200,8 +196,3 @@ public class GroupShapesExample {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

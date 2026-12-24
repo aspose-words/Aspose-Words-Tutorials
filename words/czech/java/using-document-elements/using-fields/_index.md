@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání polí v Aspose.Words pro Javu
-
 
 V tomto podrobném tutoriálu vás provedeme tím, jak snadno používat pole v Aspose.Words pro Javu k manipulaci s dokumenty. Aspose.Words pro Javu je výkonné API, které vám umožňuje programově pracovat s dokumenty Wordu a dává vám plnou kontrolu nad jejich obsahem a formátováním.
 
@@ -386,16 +379,3 @@ Ano, Aspose.Words pro Javu poskytuje vynikající podporu pro práci s HTML obsa
 Aspose.Words pro Javu je komerční produkt, ale jeho funkce si můžete prozkoumat s bezplatnou zkušební verzí. [zde](https://releases.aspose.com/).
 
 Začněte s Aspose.Words pro Javu ještě dnes a ovládněte své dokumenty Word jako nikdy předtím!
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorovat záhlaví a zápatí
 
 ## Zavedení
@@ -134,15 +128,3 @@ Ano, můžete připojit více dokumentů ve smyčce opakováním `AppendDocument
 ### Kde najdu další příklady a dokumentaci k Aspose.Words pro .NET?
 
 Komplexní dokumentaci a příklady naleznete na [Webové stránky Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cách Đặt DPI Khi Chuyển Đổi Word Sang PNG – Hướng Dẫn To�
 url: /vi/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt DPI Khi Chuyển Đổi Word sang PNG – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách đặt DPI** khi chuyển đổi tài liệu Word sang PNG chưa? Có thể bạn cần những ảnh chụp màn hình sắc nét cho bài thuyết trình, hoặc bạn đang tạo các tài sản có thể in mà phải rõ ràng ở 300 dpi. Dù sao, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách chuyển đổi một tệp `.docx` đa trang thành các hình ảnh PNG độ phân giải cao bằng Aspose.Words, và sẽ chỉ cho bạn cách thiết lập độ phân giải ảnh để kết quả không bị mờ.
@@ -232,8 +228,3 @@ Bước tiếp theo? Hãy thử nghiệm với các giá trị DPI khác nhau, c
 Chúc lập trình vui vẻ, và mong các PNG của bạn luôn sắc nét như lưỡi dao!
 
 ![Cách đặt DPI khi chuyển đổi Word sang PNG – ví dụ kết quả](/images/how-to-set-dpi-word-to-png.png "cách đặt dpi")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

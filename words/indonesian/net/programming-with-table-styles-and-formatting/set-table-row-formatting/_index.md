@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Pemformatan Baris Tabel
 
 ## Perkenalan
@@ -118,15 +112,3 @@ Ya, Anda dapat menggabungkan sel menggunakan `CellFormat.HorizontalMerge` Dan `C
 
 ### Apakah ada cara untuk menata tabel dengan gaya yang telah ditentukan sebelumnya?
 Ya, Aspose.Words untuk .NET memungkinkan Anda menerapkan gaya tabel yang telah ditentukan sebelumnya menggunakan `Table.Style` milik.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

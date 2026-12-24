@@ -44,10 +44,6 @@ title: Word를 PDF로 저장하기 – 접근성을 포함한 완전 가이드
 url: /ko/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 PDF로 저장 – 접근성을 포함한 완전 가이드  
 
 Word를 **save Word as PDF** 해야 하는데, 결과 파일이 스크린 리더에서도 사용 가능하도록 해야 했던 적이 있나요? 혼자가 아닙니다. 많은 기업 및 공공 부문 프로젝트에서 우리는 **convert docx to PDF** 를 수행하고, 출력이 PDF/UA(PDF for Universal Accessibility) 요구 사항을 충족하는지 보장해야 합니다.  
@@ -178,8 +174,3 @@ Console.WriteLine($"Success! PDF saved to {outputPath}");
 ## Related Tutorials
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta i caratteri come Base 64
 
 ## Introduzione
@@ -86,7 +80,6 @@ Assicurati che "Rendering.docx" si trovi nella directory specificata.
 
 Per esportare i font come Base64, dobbiamo configurare `HtmlSaveOptions`.
 
-
 Crea un'istanza di `HtmlSaveOptions` e impostare il `ExportFontsAsBase64` proprietà a `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Passaggio 4: salvare il documento come HTML
 
 Infine, salviamo il documento con le opzioni configurate.
-
 
 Utilizzare il `Save` metodo del `Document` classe per salvare il tuo documento:
 
@@ -126,15 +118,3 @@ Nessun problema! Aspose.Words per .NET incorporerà tutti i font utilizzati nel 
 
 ### Aspose.Words per .NET è gratuito?
 Aspose.Words per .NET è una libreria commerciale. Tuttavia, è possibile scaricare una versione di prova gratuita da [Rilasci di Aspose](https://releases.aspose.com/) pagina.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

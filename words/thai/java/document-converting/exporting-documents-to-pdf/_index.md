@@ -9,12 +9,6 @@ url: /th/java/document-converting/exporting-documents-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Word เป็น PDF ด้วย Aspose.Words for Java
 
 ในคู่มือขั้นตอนนี้ คุณจะได้เรียนรู้ **วิธีแปลง Word เป็น PDF** ด้วย Aspose.Words for Java ไม่ว่าคุณจะกำลังสร้างบริการอัตโนมัติเอกสาร โซลูชันการจัดเก็บเอกสาร หรือเครื่องมือรายงาน คู่มือนี้จะพาคุณผ่านทุกอย่างที่ต้องรู้เพื่อทำการส่งออก PDF ด้วย java export pdf ด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -108,11 +102,3 @@ doc.save("output.pdf", saveOptions);
 **อัปเดตล่าสุด:** 2025-12-18  
 **ทดสอบด้วย:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

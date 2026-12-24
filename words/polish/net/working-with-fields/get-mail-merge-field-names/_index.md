@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz nazwy pól korespondencji seryjnej
 
 ## Wstęp
@@ -118,14 +112,3 @@ Aby uzyskać pomoc, możesz odwiedzić stronę [Forum Aspose](https://forum.aspo
 
 ### Jak mogę uzyskać tymczasową licencję na Aspose.Words?
 O tymczasową licencję możesz się ubiegać za pośrednictwem [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

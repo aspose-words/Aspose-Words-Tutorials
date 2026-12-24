@@ -23,10 +23,6 @@ title: Lưu Word thành PDF với Aspose.Words – Hướng dẫn toàn diện
 url: /vi/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word thành PDF với Aspose.Words – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ cần **lưu Word thành PDF** ngay lập tức và tự hỏi liệu có bỏ lỡ phông chữ nào không? Bạn không phải là người duy nhất—các nhà phát triển luôn phải đối mặt với các vấn đề phông chữ thiếu khi chuyển đổi tài liệu. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp thực tế không chỉ **chuyển đổi docx sang pdf** mà còn **phát hiện phông chữ thiếu** bằng cách sử dụng cảnh báo thay thế phông chữ của Aspose.Words.
@@ -252,8 +248,3 @@ Nếu không có cảnh báo nào xuất hiện, thao tác **lưu word thành pd
 Bạn đã có một mẫu mẫu sẵn sàng cho môi trường sản xuất để **lưu Word thành PDF** đồng thời **phát hiện phông chữ thiếu** và xử lý các trường hợp **thay thế phông chữ Aspose.Words**. Bằng cách gắn callback cảnh báo, tùy chỉnh thư mục phông, và tùy chọn `PdfSaveOptions`, bạn có thể chuyển đổi **docx sang pdf** một cách đáng tin cậy và thông báo cho người dùng về bất kỳ vấn đề phông chữ nào có thể ảnh hưởng đến độ chính xác bố cục.
 
 Sẵn sàng cho bước tiếp theo? Hãy thử tạo PDF từ nhiều tài liệu đồng thời, hoặc khám phá cách thêm watermark và chữ ký số—cả hai đều là những mở rộng đơn giản của đoạn mã bạn vừa học. Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn hiển thị đúng như mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

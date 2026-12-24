@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera stycken och text i dokument
 
 ## Introduktion
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // Nedersta marginalen i poäng
 den här omfattande guiden har vi utforskat de kraftfulla funktionerna i Aspose.Words för Java för att formatera stycken och text i dokument. Du har lärt dig hur du skapar, formaterar och förbättrar dina dokument programmatiskt, från grundläggande textmanipulation till avancerade funktioner. Aspose.Words för Java ger utvecklare möjlighet att automatisera dokumentformateringsuppgifter effektivt. Fortsätt öva och experimentera med olika funktioner för att bli skicklig på dokumentformatering med Aspose.Words för Java.
 
 Nu när du har en gedigen förståelse för hur man formaterar stycken och text i dokument med Aspose.Words för Java, är du redo att skapa vackert formaterade dokument skräddarsydda efter dina specifika behov. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

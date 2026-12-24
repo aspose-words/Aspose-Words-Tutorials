@@ -53,10 +53,6 @@ title: Java kullanarak bir Word belgesine pasta grafiği nasıl eklenir
 url: /tr/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak bir Word belgesine pasta grafiği ekleme
 
 Bir Word dosyasına **pasta grafiği ekleme** ihtiyacınız varsa, bu kılavuz size sürecin tamamını adım adım gösterir. **Word’de pasta grafiği oluşturma**, dilimlerin üzerine yüzde değerlerini gösterme ve daha şık bir görünüm için lider çizgileri ekleme konularını öğreneceksiniz.
@@ -260,8 +256,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili 
 - [Aspose.Words for Java ile sütun grafiği oluşturma](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word Belgesinde Grafik Eksenini Gizleme](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [.NET için Aspose.Words kullanarak Word’te Çizgi Grafiği Oluşturma](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

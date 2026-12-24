@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ सुरक्षा
-
 
 वर्ड प्रोसेसिंग और डॉक्यूमेंट प्रोसेसिंग में डॉक्यूमेंट सुरक्षा सुनिश्चित करना सर्वोपरि है। Aspose.Words for Java डॉक्यूमेंट सुरक्षा के विभिन्न पहलुओं को कवर करते हुए व्यापक डॉक्यूमेंट सुरक्षा ट्यूटोरियल प्रदान करता है। डेवलपर्स सीखेंगे कि संवेदनशील जानकारी की सुरक्षा और अनधिकृत पहुँच को रोकने के लिए मज़बूत सुरक्षा उपायों को कैसे लागू किया जाए।
 
@@ -63,13 +56,3 @@ Java के लिए Aspose.Words के साथ docx फ़ाइलों �
 
 ### [Word दस्तावेज़ में डिजिटल हस्ताक्षर कैसे जोड़ें](./how-to-add-a-digital-signature-to-a-word-document/)
 Aspose.Words for Java का उपयोग करके Word दस्तावेज़ में डिजिटल हस्ताक्षर जोड़ें। चरण-दर-चरण मार्गदर्शन और कोड उदाहरण।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

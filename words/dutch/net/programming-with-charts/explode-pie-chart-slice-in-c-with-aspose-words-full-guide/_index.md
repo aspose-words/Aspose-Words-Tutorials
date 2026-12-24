@@ -66,10 +66,6 @@ title: Taartdiagramsegment laten exploderen in C# met Aspose.Words – Volledige
 url: /nl/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Explode-piechartsegment in C# met Aspose.Words – Volledige gids
 
 Heb je je ooit afgevraagd hoe je **een piechartsegment kunt exploderen** in een Word‑document met C#? Je bent niet de enige. Of je nu een sales‑presentatie voorbereidt of enquête‑resultaten visualiseert, een geëxplodeerd segment trekt de aandacht precies daar waar je wilt. In deze tutorial lopen we het volledige proces door – een document laden, de grafiek ophalen, het eerste segment exploderen, een donut‑gat aanpassen en zelfs de gegevenspunten van de grafiek wijzigen.
@@ -254,8 +250,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

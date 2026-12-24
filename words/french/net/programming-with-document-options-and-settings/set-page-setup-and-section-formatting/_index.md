@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la mise en page et le formatage des sections
 
 ## Introduction
@@ -107,15 +101,3 @@ Vous pouvez obtenir un essai gratuit auprès du [Page de publication d'Aspose](h
 ### Où puis-je trouver de l'assistance pour Aspose.Words pour .NET ?
 
 Pour obtenir de l'aide, vous pouvez visiter le [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8) où vous pouvez poser des questions et obtenir de l'aide de la communauté et des développeurs Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

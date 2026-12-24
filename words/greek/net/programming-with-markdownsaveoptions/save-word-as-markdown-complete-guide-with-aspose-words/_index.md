@@ -60,10 +60,6 @@ title: Αποθήκευση Word ως Markdown – Πλήρης Οδηγός μ�
 url: /el/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως Markdown – Πλήρης Οδηγός με Aspose.Words
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε Word ως markdown** αλλά δεν ήσασταν σίγουροι ποια κλήση API θα το έκανε; Δεν είστε οι μόνοι—οι προγραμματιστές ρωτούν συνεχώς πώς να **μετατρέψετε docx σε markdown** χωρίς να χάσετε ιδιαιτερότητες μορφοποίησης όπως κενές παραγράφους.  
@@ -291,13 +287,7 @@ EmptyParagraphExportMode = MarkdownEmptyParagraphExportMode.BlankLine
 
 ![Εικονογράφηση ενός εγγράφου Word που μετατρέπεται σε αρχείο Markdown – διαδικασία αποθήκευσης Word ως markdown](/images/save-word-as-markdown.png "εικονογράφηση αποθήκευσης Word ως markdown")
 
-
 ## Σχετικά Μαθήματα
 
 - [Μετατροπή Word σε Markdown σε C# – Πλήρης Οδηγός με Εξαγωγή Εικόνων](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

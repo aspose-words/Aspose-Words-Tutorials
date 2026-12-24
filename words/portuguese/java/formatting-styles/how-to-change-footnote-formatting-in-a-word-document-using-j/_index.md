@@ -36,10 +36,6 @@ title: Como alterar a formatação de notas de rodapé em um documento Word usan
 url: /pt/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como alterar a formatação de notas de rodapé em um documento Word usando Java
 
 Se você precisa **alterar a formatação de notas de rodapé** em um documento Word, este tutorial orienta você passo a passo usando Aspose.Words for Java. Seja construindo um pipeline de publicação ou apenas precisando **como editar a aparência da nota de rodapé** programaticamente, a solução abaixo cobre tudo, desde o carregamento do arquivo até a gravação da versão atualizada.
@@ -199,8 +195,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Processamento de Texto com Nota de Rodapé e Nota de Fim](/words/english/net/working-with-footnote-and-endnote/)
 - [Definir Posição da Nota de Rodapé e da Nota de Fim](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Como Exibir Informações da Versão do Aspose.Words em Java: Um Guia Abrangente](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

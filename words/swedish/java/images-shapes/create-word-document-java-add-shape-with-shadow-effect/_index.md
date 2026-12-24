@@ -43,10 +43,6 @@ title: Skapa Word-dokument i Java – Lägg till form med skuggeffekt
 url: /sv/java/images-shapes/create-word-document-java-add-shape-with-shadow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word‑dokument Java – Lägg till form med skuggeffekt
 
 Har du någonsin behövt **create word document java**‑kod som ritar en rektangel och ger den en subtil skugga? Du är inte ensam. Oavsett om du genererar rapporter, fakturor eller ett enkelt flygblad, sparar det mycket tid att **add shape to word document** programatiskt.  
@@ -232,17 +228,10 @@ Tillvägagångssättet är avsiktligt enkelt så att du kan anpassa det till mer
 
 Har du gjort någon egen variant? Kanske har du lagt en bild bakom rektangeln eller lagt till en tabell i formen. Lämna en kommentar nedan; jag älskar att höra hur utvecklare tar dessa exempel längre. Lycka till med kodandet
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande tutorials täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i egna projekt.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

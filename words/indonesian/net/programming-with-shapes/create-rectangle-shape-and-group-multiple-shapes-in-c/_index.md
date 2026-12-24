@@ -35,10 +35,6 @@ title: Buat bentuk persegi panjang dan grupkan beberapa bentuk dalam C#
 url: /id/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat bentuk persegi panjang dan mengelompokkan beberapa bentuk di C#
 
 Jika Anda perlu **membuat bentuk persegi panjang** dalam dokumen Word, tutorial ini menunjukkan solusi lengkap. Anda akan melihat cara **menambahkan beberapa bentuk**, **menambahkan bentuk ke dalam grup**, dan **menyisipkan grup bentuk** menggunakan Aspose.Words API untuk .NET.
@@ -227,12 +223,6 @@ Selanjutnya, jelajahi topik terkait seperti **menempatkan bentuk relatif terhada
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

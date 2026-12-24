@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Form Alanları Adına Göre Alın
 
 ## giriiş
@@ -136,14 +130,3 @@ Ziyaret edebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/words/8)
 ### Aspose.Words for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 
 Ayrıntılı dokümantasyon mevcuttur [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

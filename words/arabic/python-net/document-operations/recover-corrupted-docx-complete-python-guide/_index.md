@@ -60,10 +60,6 @@ title: استعادة ملفات DOCX التالفة – دليل بايثون �
 url: /ar/python/document-operations/recover-corrupted-docx-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة DOCX التالف – دليل Python كامل
 
 هل حاولت يومًا **استعادة ملفات DOCX التالفة** وشعرت أنك عالق في طريق مسدود؟ لست وحدك. في العديد من المشاريع الواقعية قد يصبح ملف DOCX مشوّهًا بسبب تعطل، أو رفع مقطوع، أو ماكرو غير مرغوب فيه، وعندئذٍ يُلقي مُنشئ `Document` المعتاد استثناءً. لحسن الحظ، توفر Aspose.Words for Python وضع استعادة يتيح لنا **فتح DOCX التالف** دون أن يتعطل العملية بأكملها.
@@ -230,7 +226,6 @@ try:
     print("✅ Document loaded
 ```
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -238,8 +233,3 @@ try:
 - [استعادة DOCX التالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [استعادة DOCX التالف وتحويل Word إلى Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [كيفية استعادة docx – ضبط وضع الاستعادة وفتح ملفات Word التالفة](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

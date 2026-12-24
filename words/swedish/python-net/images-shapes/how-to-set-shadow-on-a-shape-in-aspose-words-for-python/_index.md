@@ -36,10 +36,6 @@ title: Hur man sätter skugga på en form i Aspose.Words för Python
 url: /sv/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sätter skugga på en form i Aspose.Words för Python
 
 Om du behöver **how to set shadow** för ett ritobjekt, visar den här guiden hela processen. Du kommer att se hur du lägger till skugga på en form, konfigurerar skuggans oskärpa, förskjutning och färg, och sparar det uppdaterade dokumentet utan att lämna koden.
@@ -213,8 +209,3 @@ Du har nu en komplett, körbar lösning för **how to set shadow** på en form m
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Lägg till skugga på form i Word – Komplett Aspose.Words‑guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

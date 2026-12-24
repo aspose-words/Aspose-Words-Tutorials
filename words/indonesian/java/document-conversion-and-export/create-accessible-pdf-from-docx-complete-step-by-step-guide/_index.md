@@ -53,10 +53,6 @@ title: Buat PDF Aksesibel dari DOCX – Panduan Langkah demi Langkah Lengkap
 url: /id/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF yang Aksesibel dari DOCX – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah perlu **membuat PDF yang aksesibel** dari dokumen Word tetapi tidak yakin pengaturan mana yang membuat file dapat dibaca oleh pembaca layar? Anda tidak sendirian. Dalam banyak proyek yang berorientasi pada kepatuhan, sekadar mengonversi *.docx* ke PDF tidak cukup—Anda harus memberi tahu mesin PDF cara menandai konten, level kepatuhan yang ditargetkan, dan bahkan cara memperlakukan elemen visual seperti garis horizontal.
@@ -217,8 +213,3 @@ Punya pertanyaan atau ingin berbagi kisah sukses aksesibilitas Anda? Tinggalkan 
 - [Buat PDF yang Aksesibel – Panduan Langkah‑per‑Langkah untuk Kepatuhan PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | Document Processing API](/words/english/java/)
 - [Cara Mengekspor LaTeX dari Word: Konversi DOCX ke Markdown & Simpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

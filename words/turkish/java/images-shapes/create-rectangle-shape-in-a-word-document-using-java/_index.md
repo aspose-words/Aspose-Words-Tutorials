@@ -53,10 +53,6 @@ title: Java kullanarak bir Word belgesinde dikdörtgen şekli oluştur
 url: /tr/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak bir Word belgesinde dikdörtgen şekli oluşturma
 
 Bir Word dosyası içinde **dikdörtgen şekli oluşturmanız** gerekiyorsa, bu rehber Java ile bunu tam olarak nasıl yapacağınızı gösterir. **Word'e şekil ekleme**, **şekil boyutlarını ayarlama** ve sonunda **Word belgesini kaydetme** işlemlerini IDE'nizden çıkmadan göreceksiniz.
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Word Belgesi Oluşturma Java – Gölge Efektiyle Dikdörtgen Şekli Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Java Word Belgesinde Dikdörtgen Şekli Oluşturma – Tam Adım‑Adım Kılavuz](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [Word Belgesi Oluşturma Java – Şekli Gizle ve Dolgu Rengini Ayarla](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

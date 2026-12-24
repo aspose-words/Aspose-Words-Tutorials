@@ -37,10 +37,6 @@ title: Cara menyimpan dokumen Word yang diterjemahkan di C# dengan Google AI
 url: /id/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan dokumen Word yang diterjemahkan dalam C# dengan Google AI
 
 Jika Anda perlu **menyimpan dokumen Word yang diterjemahkan** secara programatis, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan memuat file .docx yang ada, mengirim teks paragrafnya ke layanan terjemahan AI Google, mengganti konten asli, dan akhirnya **menyimpan dokumen Word yang diterjemahkan** ke disk.
@@ -280,8 +276,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun pada teknik y
 - [Cara menyimpan dokumen Word dengan SDT menggunakan Aspose.Words di C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Menyisipkan Tanggal Header Dinamis dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Menambahkan Watermark Teks dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

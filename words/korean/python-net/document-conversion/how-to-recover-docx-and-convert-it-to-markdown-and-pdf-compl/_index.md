@@ -30,10 +30,6 @@ title: DOCX 복구 및 마크다운·PDF 변환 방법 – 파이썬 완전 가�
 url: /ko/python/document-conversion/how-to-recover-docx-and-convert-it-to-markdown-and-pdf-compl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX 복구 및 Markdown과 PDF로 변환하는 방법 – 완전한 Python 가이드
 
 Word에서 열리지 않는 **docx 복구 방법**을 궁금해 본 적 있나요? 클라이언트로부터 손상된 보고서를 받았거나, 야간 배치 작업이 반쯤 만든 문서를 생성했을 수도 있습니다. 이런 순간에 단순히 “다시 시도” 버튼만으로는 부족합니다—좋은 부분을 추출하고, 외관을 조정한 뒤, 이해관계자가 실제로 사용하는 형식으로 결과물을 전달할 수 있는 신뢰할 수 있는 방법이 필요합니다.
@@ -211,8 +207,3 @@ PDF가 오류 없이 열리고 Markdown이 올바르게 렌더링된다면, **DO
 ## 다음에 배울 내용은?
 
 - [Aspose.Words로 docx를 pdf로 저장 – 완전한 C# 가이드](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

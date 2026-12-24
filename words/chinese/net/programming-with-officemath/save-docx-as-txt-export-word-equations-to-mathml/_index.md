@@ -55,10 +55,6 @@ title: 将 docx 保存为 txt – 导出 Word 方程为 MathML
 url: /zh/net/programming-with-officemath/save-docx-as-txt-export-word-equations-to-mathml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – 导出 Word 方程为 MathML
 
 有没有想过在 **save docx as txt** 的同时保持那些恼人的公式完整？你并不是唯一有这种需求的人。很多开发者在需要从 Word 文件中提取数学公式并将其提供给只能处理纯文本的下游处理器时，都会卡住。
@@ -293,8 +289,3 @@ Post‑processed file created.
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现思路：
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

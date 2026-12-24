@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Yazı Tipi Satır Aralığını Alın
 Aspose.Words for .NET, Word belgesi oluşturma ve düzenlemeyi basitleştirir. Bu örnek, bir Word belgesinin nasıl başlatılacağını, özel bir yazı tipinin nasıl ayarlanacağını ve belirli bir yazı tipinin satır aralığının nasıl alınacağını gösterir. İster belge oluşturmayı otomatikleştirin ister metin stillerini analiz edin, bu kılavuz hedeflerinize verimli bir şekilde ulaşmanız için net talimatlar ve pratik kod parçacıkları sağlar. Aspose.Words for .NET, C# veya VB.NET'te Word belgeleriyle çalışan geliştiriciler için güçlü bir kütüphanedir.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 Bu örneği kullanmak için şu adımları izleyin:  
 1. Aspose.Words for .NET'i indirin ve yükleyin  
@@ -45,12 +33,3 @@ Bu örneği kullanmak için şu adımları izleyin:
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

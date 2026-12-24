@@ -24,10 +24,6 @@ title: Jak detekovat písma v Java Word dokumentech – kompletní průvodce
 url: /cs/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak detekovat písma v Java Word dokumentech – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak detekovat písma** v souboru Word při psaní Java kódu? Nejste v tom jediní—chybějící písma mohou proměnit perfektně naformátovanou zprávu v nečitelný chaos a většina vývojářů problém objeví až poté, co je dokument již nasazen.  
@@ -226,8 +222,3 @@ Nyní víte **jak detekovat písma** v Java Word dokumentech, jak **zkontrolovat
 Dále zkuste rozšířit pomocnou metodu tak, aby automaticky vkládala náhradní písma nebo generovala zprávu pro váš QA tým. Můžete také prozkoumat **font substitution tables** v Aspose.Words pro podrobnější kontrolu.
 
 Šťastné programování a ať se všechny vaše dokumenty vykreslují přesně tak, jak jste zamýšleli!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

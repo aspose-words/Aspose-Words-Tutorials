@@ -33,10 +33,6 @@ title: C#で矩形シェイプを作成し、複数のシェイプをグルー�
 url: /ja/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で長方形シェイプを作成し、複数のシェイプをグループ化する方法
 
 Word 文書に **長方形シェイプを作成** したい場合、このチュートリアルで完全なソリューションを示します。**複数のシェイプを追加**、**シェイプをグループに追加**、そして **グループシェイプを挿入** する方法を Aspose.Words for .NET API を使って学びます。
@@ -228,8 +224,3 @@ C# を使って Word 文書に **長方形シェイプを作成**、**複数の�
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

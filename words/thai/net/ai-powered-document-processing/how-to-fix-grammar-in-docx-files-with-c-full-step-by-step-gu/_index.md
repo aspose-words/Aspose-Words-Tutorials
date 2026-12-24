@@ -22,10 +22,6 @@ title: วิธีแก้ไขไวยากรณ์ในไฟล์ DOC
 url: /th/net/ai-powered-document-processing/how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขไวยากรณ์ในไฟล์ DOCX ด้วย C# – คู่มือเต็มขั้นตอน
 
 เคยสงสัย **วิธีแก้ไขไวยากรณ์** ในเอกสาร Word โดยไม่ต้องเปิด Word ด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น นักพัฒนาจำนวนมากต้องการทำการตรวจสอบอัตโนมัติสำหรับรายงาน, สัญญา, หรือจดหมายที่สร้างเป็นจำนวนมาก, และการทำด้วยตนเองทำให้เสียเป้าหมายของการอัตโนมัติ  
@@ -259,8 +255,3 @@ class Program
 ตอนนี้คุณมีตัวอย่างครบวงจรที่มั่นคงของ **วิธีแก้ไขไวยากรณ์** ในไฟล์ DOCX ด้วย C#. ด้วยการโหลดเอกสาร, **run grammar checker**, **inspect grammar issues**, การนำ **c# grammar correction** ไปใช้, และสุดท้ายบันทึกผลลัพธ์, คุณสามารถทำการตรวจสอบอัตโนมัติสำหรับแอปพลิเคชัน .NET ใดก็ได้.  
 
 ลองใช้งาน, ปรับโมเดล AI, หรือเชื่อมโค้ดเข้ากับบริการสร้างเอกสารขนาดใหญ่—เครื่องมือแก้ไขอัตโนมัติของคุณพร้อมใช้งาน. หากพบปัญหาใด ๆ, แสดงความคิดเห็นด้านล่าง; โค้ดดิ้งสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الحقول في الفقرة
 
 ## مقدمة
@@ -99,14 +93,3 @@ Aspose.Words for .NET هي مكتبة فعّالة للتعامل مع مستن�
 
 ### هل يمكنني التراجع عن التغييرات بعد إلغاء ربط الحقول؟
 لا، بمجرد إلغاء ربط الحقول وتحويلها إلى نص عادي، لن تتمكن من إرجاعها إلى حقول مرة أخرى.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

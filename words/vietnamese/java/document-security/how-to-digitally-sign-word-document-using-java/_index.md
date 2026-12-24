@@ -34,10 +34,6 @@ title: Cách ký số tài liệu Word bằng Java
 url: /vi/java/document-security/how-to-digitally-sign-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách ký số tài liệu Word bằng Java
 
 Nếu bạn cần **đánh dấu ký số tài liệu Word** trong một ứng dụng Java, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn sẽ thấy cách thêm **chữ ký số cho tệp Word** và an toàn **thêm chữ ký số vào docx** bằng cách sử dụng GroupDocs.Signature (hoặc một thư viện tương tự).  
@@ -270,8 +266,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Phát hiện chữ ký số trên tài liệu Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Truy cập và xác minh chữ ký trong tài liệu Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Ký dòng chữ ký hiện có trong tài liệu Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

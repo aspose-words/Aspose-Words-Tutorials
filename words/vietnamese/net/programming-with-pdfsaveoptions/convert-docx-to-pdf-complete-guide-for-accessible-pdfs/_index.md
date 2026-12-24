@@ -22,10 +22,6 @@ title: Chuyển đổi docx sang pdf – Hướng dẫn đầy đủ về PDF c�
 url: /vi/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang pdf – Hướng dẫn toàn diện cho PDF có khả năng truy cập
 
 Bạn đã bao giờ cần **chuyển đổi docx sang pdf** nhưng không chắc API nào sẽ cho ra kết quả thực sự có khả năng truy cập? Bạn không phải là người duy nhất. Trong nhiều dự án doanh nghiệp, PDF phải vượt qua kiểm tra PDF/UA, nếu không sẽ không đạt chuẩn khả năng truy cập.  
@@ -185,8 +181,3 @@ Bây giờ bạn đã có một phương pháp sẵn sàng cho môi trường s�
 Sẵn sàng cho bước tiếp theo? Hãy thử **xuất docx sang pdf** đồng thời thêm watermark, hoặc khám phá API Aspose.Words để hợp nhất nhiều tệp Word thành một PDF có khả năng truy cập. Các khả năng là vô hạn, và với nền tảng đã được xây dựng ở đây, bạn sẽ tự tin giải quyết bất kỳ thách thức tạo PDF nào gặp phải.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

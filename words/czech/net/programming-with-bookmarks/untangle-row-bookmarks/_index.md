@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozmotat záložky řádků v dokumentu aplikace Word
 
 ## Zavedení
@@ -142,9 +138,3 @@ současné době se kód zaměřuje na rozmotávání záložek, které se rozpr
 ### Existují nějaká omezení pro použití tohoto přístupu?
 
 Tento přístup předpokládá, že záložky jsou dobře definované v buňkách tabulky. Pokud jsou záložky umístěny mimo buňky nebo na neočekávaná místa, proces rozmotávání nemusí fungovat podle očekávání.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

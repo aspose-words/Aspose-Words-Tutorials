@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fractionnement de documents dans Aspose.Words pour Java
-
 
 ## Introduction au fractionnement de documents dans Aspose.Words pour Java
 
@@ -121,14 +114,3 @@ Absolument. Aspose.Words pour Java vous permet de fusionner des documents fracti
 ### Où puis-je accéder à Aspose.Words pour Java et commencer à l'utiliser ?
 
 Vous pouvez accéder à Aspose.Words pour Java et le télécharger depuis le site web d'Aspose. Commencez dès aujourd'hui en visitant [Téléchargement d'Aspose.Words pour Java](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,11 +24,6 @@ title: Tạo PDF có thể truy cập từ Word bằng Aspose – Java
 url: /vi/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tạo pdf có thể truy cập từ Word bằng Aspose – Java
 
 Bạn có bao giờ tự hỏi làm thế nào để **generate accessible pdf** trực tiếp từ tài liệu Word mà không phải đau đầu không? Bạn không phải là người duy nhất—khả năng truy cập là điều bắt buộc ngày nay, và việc tuân thủ PDF/UA có thể giống như một mê cung. Tin tốt? Với Aspose.Words cho Java, bạn có thể thực hiện chỉ trong vài dòng code, và bạn còn sẽ khám phá cách **convert word accessible pdf** và thậm chí làm chủ quy trình **aspose convert docx pdf**.
@@ -176,8 +171,3 @@ Bây giờ bạn đã biết chính xác cách **generate accessible pdf** từ 
 Tiếp theo là gì? Hãy thử thêm các trường biểu mẫu, nhúng JavaScript cho PDF tương tác, hoặc tích hợp quy trình này vào dịch vụ Spring Boot chuyển đổi tài liệu tải lên bởi người dùng ngay lập tức. Các nguyên tắc vẫn áp dụng, và cùng một thư viện sẽ giữ cho PDF của bạn luôn có thể truy cập.
 
 Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới hoặc kiểm tra diễn đàn Aspose—có một cộng đồng sôi động sẵn sàng hỗ trợ. Chúc lập trình vui vẻ, và tận hưởng việc tạo PDF mà mọi người đều có thể đọc!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

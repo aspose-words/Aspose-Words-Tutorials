@@ -7,12 +7,6 @@
 "weight": 1520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文書プロパティを使用したワードプロセッシング
 
 Aspose.Words for .NET のドキュメントプロパティを使用した文書処理チュートリアルでは、プロジェクトにおけるドキュメントプロパティの管理について詳しく解説します。これらのチュートリアルでは、タイトル、作成者、キーワードなどのプロパティにアクセス、変更、削除し、Word 文書をパーソナライズする方法を学習します。また、特定のニーズに合わせてカスタムプロパティを追加する方法も学習します。
@@ -33,13 +27,3 @@ Aspose.Words for .NET のドキュメントプロパティを使用した文書�
 | [測定単位の変換](./convert-between-measurement-units/) Aspose.Words for .NET で測定単位を変換する方法を学びましょう。ドキュメントの余白、ヘッダー、フッターをインチとポイントで設定するには、ステップバイステップガイドに従ってください。 |
 | [制御文字を使用する](./use-control-characters/) Aspose.Words for .NET を使用して Word 文書のタスクを自動化する方法をご紹介します。このガイドでは、セットアップ、テキストの置換など、ワークフローを効率化するためのさまざまな方法を解説します。 |
 | [Word 文書のページ数をカウントする方法 – Recover & Count](./how-to-count-pages-in-a-word-document-recover-count/) Aspose.Words for .NET を使用して、Word 文書の総ページ数を取得し、ページ数の回復とカウント方法を学びます。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

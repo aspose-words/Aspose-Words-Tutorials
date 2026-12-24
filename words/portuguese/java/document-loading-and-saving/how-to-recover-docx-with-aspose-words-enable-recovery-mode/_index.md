@@ -24,10 +24,6 @@ title: Como recuperar docx com Aspose.Words – Ativar o modo de recuperação
 url: /pt/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Recuperar Arquivos DOCX com Aspose.Words – Ativar o Modo de Recuperação
 
 Já se perguntou **como recuperar docx** quando o arquivo se recusa a abrir? Talvez você tenha recebido um relatório gerado por um cliente que trava seu visualizador, ou talvez uma falha de rede tenha deixado um documento Word meio escrito. Nesses momentos, a última coisa que você quer é começar a reconstruir manualmente as páginas — há uma maneira melhor.
@@ -204,8 +200,3 @@ Cobremos **como recuperar docx** arquivos ativando o modo de recuperação do As
 Agora que você sabe **como ativar o modo de recuperação**, pode integrar essa lógica em qualquer pipeline de processamento de documentos — seja um scanner automático de anexos de e‑mail, uma ferramenta de migração em lote ou um serviço de upload voltado ao usuário. Os próximos passos podem incluir explorar os detalhes de `RecoveryWarning` ou estender a demonstração para lidar com PDFs e outros formatos Office.
 
 Tem mais perguntas? Deixe um comentário, experimente o código e boa recuperação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

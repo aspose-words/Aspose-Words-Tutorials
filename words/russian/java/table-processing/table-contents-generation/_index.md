@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация содержания
 
 ## Введение
@@ -42,7 +36,6 @@ import com.aspose.words.*;
 
 Первый шаг — создать новый документ и использовать `DocumentBuilder` класс для манипулирования им.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Шаг 2: Вставьте оглавление
 
 Теперь давайте вставим оглавление в начало документа.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Шаг 3: Добавьте заголовки для заполнения оглавления
 
 ЧТОБЫ заполнить оглавление, вам необходимо добавить абзацы со стилями заголовков.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 Чтобы продемонстрировать уровни оглавления, включите вложенные заголовки.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 Поле TOC необходимо обновить для отображения последних заголовков.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Шаг 6: Сохраните документ.
 
 Наконец, сохраните документ в желаемом формате.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
 
 ### Где я могу найти дополнительную документацию?
 Проверьте [Документация Aspose.Words для Java](https://reference.aspose.com/words/java/) для получения дополнительных примеров и подробностей.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

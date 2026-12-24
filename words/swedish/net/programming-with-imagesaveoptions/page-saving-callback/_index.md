@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Återuppringning av sida
 
 ## Introduktion
@@ -113,14 +107,3 @@ För stora dokument, överväg att bearbeta sidor i omgångar för att hantera m
 
 ### Var kan jag hitta mer information om Aspose.Words för .NET?  
 Kolla in [dokumentation](https://reference.aspose.com/words/net/) för omfattande guider och exempel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

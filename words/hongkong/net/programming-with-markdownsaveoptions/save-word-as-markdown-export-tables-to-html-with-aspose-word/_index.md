@@ -73,10 +73,6 @@ title: 將 Word 另存為 Markdown – 使用 Aspose.Words 匯出表格為 HTML
 url: /zh-hant/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 儲存為 Markdown – 使用 Aspose.Words 匯出表格為 HTML
 
 有沒有想過在 **將 Word 儲存為 markdown** 時，同時保留表格在原始 `.docx` 中的樣子？你並不是唯一有此需求的人。在許多報告流程中，markdown 是版本控制的理想格式，但內建的 markdown 轉換器要麼會去除表格，要麼只會產生純文字。  
@@ -272,8 +268,3 @@ A: 將 `ExportAsHtml = MarkdownExportAsHtml.None`。Aspose.Words 會使用管道
 
 - [How to Export Markdown from Word – Complete C# Guide](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Skapa rektangelform i Python – Fullständig guide för att lägga till 
 url: /sv/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa rektangelform – Komplett handledning för Python‑utvecklare
 
 Har du någonsin behövt **create rectangle shape** i ett Word‑dokument och undrat hur du ger det en polerad skugga? Kanske bygger du en rapportgenerator och den visuella poleringen är viktig—särskilt när slutresultatet är en PDF. Den goda nyheten? Med Aspose.Words för Python kan du inte bara **how to add shape** utan också justera varje skuggegenskap, från färg till avstånd, och sedan **save document as pdf** i ett smidigt flöde.
@@ -205,8 +201,3 @@ Kör skriptet, öppna den resulterande `ShadowedShape.pdf`, och du kommer att se
 Känn dig fri att experimentera—ändra `blur_radius`, lek med `direction`, eller byt ut `gray` mot en varumärkes‑specifik nyans. API‑et är tillräckligt flexibelt så att några få justeringar kan förändra den visuella effekten dramatiskt.
 
 Har du frågor eller ett knepigt scenario? Lämna en kommentar nedanför eller kontakta Aspose‑community‑forumet. Lycka till med kodningen, och njut av de vackert skuggade rektanglarna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

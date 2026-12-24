@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # シンプルなテーブルを作成する
 
 ## 導入
@@ -139,14 +133,3 @@ Aspose.Wordsにアクセスしてサポートを受けることができます�
 
 ### Aspose.Words for .NET の詳細なドキュメントはどこで入手できますか?
 詳細なドキュメントは以下をご覧ください。 [ここ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

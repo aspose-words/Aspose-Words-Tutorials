@@ -71,10 +71,6 @@ title: Dokumenten‑Ladeoptionen in C# konfigurieren – Vollständiger Leitfade
 url: /de/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurieren von Dokument‑Ladeoptionen in C# – Vollständiger Leitfaden
 
 Haben Sie jemals **configure document load options** in C# konfigurieren müssen, weil das Standard‑Ladeverhalten einfach nicht ausreichte? Vielleicht sehen Sie unerwartete Schriftart‑Ersetzungen oder möchten jede Warnung protokollieren, die beim Import einer Datei auftaucht. In diesem Tutorial führen wir Sie durch eine praktische, End‑to‑End‑Lösung, die nicht nur diese Optionen einrichtet, sondern auch einen **warning callback** für Schriftart‑Ersetzungswarnungen demonstriert.
@@ -268,8 +264,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Meistern Sie Aspose.Words Markdown Load Options in Python für verbesserte Dokumentenverarbeitung](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Optimierung des Dokumentenladens mit HTML-, RTF- und TXT-Optionen](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Verwendung von Document Options und Settings in Aspose.Words für Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

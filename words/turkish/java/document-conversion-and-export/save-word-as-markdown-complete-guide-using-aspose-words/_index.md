@@ -62,10 +62,6 @@ title: Word'ü Markdown olarak kaydet – Aspose.Words kullanarak tam rehber
 url: /tr/java/document-conversion-and-export/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydet – Aspose.Words Kullanarak Tam Kılavuz
 
 Eğer **Word'ü Markdown olarak kaydetmeniz** gerekiyorsa, bu kılavuz size çalıştırmaya hazır bir çözüm gösterir. **docx'i markdown'a dönüştürmeyi**, tabloların HTML olarak dışa aktarılmasını yapılandırmayı ve tek bir API çağrısıyla temiz bir Markdown dosyası üretmeyi öğreneceksiniz.
@@ -303,8 +299,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Как создать документ с прямоугольной фи
 url: /ru/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать документ с прямоугольной фигурой и тенью в Python
 
 Если вам нужно **создать документ**, содержащий стилизованный прямоугольник, это руководство предоставляет полное решение. Вы увидите, как **добавить тень к фигуре**, задать цвет тени и управлять её смещением и размытием — все с помощью Aspose.Words for Python. К концу урока вы сможете сгенерировать файл `.docx`, который выглядит отшлифованным и готовым к распространению.
@@ -258,8 +254,3 @@ def apply_shadow(shape, color=aw.drawing.Color.black, offset=5, blur=3):
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Herstel kapot Word‑document – Complete Java‑gids
 url: /nl/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beschadigd Word-document herstellen – Complete Java-gids
 
 Heb je ooit naar een **herstel kapot Word-document** gekeken en je afgevraagd of je alles opnieuw moest typen? Je bent niet de enige. Beschadigde *.docx*-bestanden verschijnen wanneer een schrijf‑operatie wordt onderbroken, een harde schijf haperen, of zelfs wanneer een e‑mailbijlage beschadigd raakt. Het goede nieuws? Je hoeft het bestand niet weg te gooien. In deze tutorial laten we een praktische manier zien om **open beschadigde docx**‑bestanden en **herstel beschadigd Word**‑documenten te herstellen met Aspose.Words for Java.
@@ -181,8 +177,3 @@ Heb je meer vragen over documentherstel, of wil je een demo zien met batchverwer
 ![Diagram dat de herstelstroom voor een kapot Word-document toont](/images/recover-broken-word-document.png "herstel kapot Word-document")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

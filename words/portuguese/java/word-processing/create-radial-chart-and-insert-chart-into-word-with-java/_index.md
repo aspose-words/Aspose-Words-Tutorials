@@ -36,10 +36,6 @@ title: Criar gráfico radial e inserir o gráfico no Word com Java
 url: /pt/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar gráfico radial e inserir gráfico no Word com Java
 
 Se você precisa **criar gráfico radial** em um arquivo Word usando Java, este tutorial mostra exatamente como fazer. Você verá como **inserir gráfico no Word**, definir as dimensões do gráfico e criar um **documento Word em branco** do zero.
@@ -236,8 +232,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Criar documento Word Java – Adicionar forma retangular com efeito de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Inserir gráfico de área em um documento Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

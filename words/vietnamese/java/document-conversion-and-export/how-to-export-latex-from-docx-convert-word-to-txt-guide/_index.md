@@ -23,14 +23,6 @@ title: Cách xuất LaTeX từ DOCX – Hướng dẫn chuyển Word sang TXT
 url: /vi/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-txt-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách xuất latex từ DOCX – Hướng dẫn chuyển Word sang TXT
 
 Bạn đã bao giờ tự hỏi **cách xuất latex** từ một tệp Word mà không mất bất kỳ công thức tinh vi nào chưa? Bạn không phải là người duy nhất. Trong nhiều dự án khoa học, tài liệu nguồn ở định dạng *.docx* trong khi quy trình downstream yêu cầu các đoạn LaTeX được nhúng trong một tệp văn bản thuần. Tin tốt? Chỉ với vài dòng C# bạn có thể **chuyển docx sang txt**, giữ mọi công thức Word dưới dạng LaTeX sạch sẽ, và có được một tệp *.txt* sẵn sàng sử dụng.
@@ -169,8 +161,3 @@ Chỉ trong vài dòng mã, bạn đã học **cách xuất latex** từ tài li
 - **Khám phá các định dạng khác:** Aspose.Words cũng hỗ trợ `HtmlSaveOptions`, `MarkdownSaveOptions`, và hơn thế nữa—hoàn hảo nếu bạn cần phục vụ nội dung trên web.
 
 Hãy thoải mái thử nghiệm, điều chỉnh `TxtSaveOptions`, và chia sẻ những phát hiện của bạn. Nếu gặp bất kỳ vấn đề nào hoặc có ý tưởng cải tiến, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ, và tận hưởng cầu nối liền mạch giữa Word và LaTeX!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

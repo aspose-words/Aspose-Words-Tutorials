@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Palabras con guiones en idiomas
 
 ## Introducción
@@ -83,14 +77,3 @@ Sí, Aspose.Words para .NET es compatible con .NET Framework y .NET Core.
 
 ### ¿Cómo puedo manejar varios idiomas en un solo documento?
 Puede registrar varios diccionarios de separación de palabras como se muestra en el ejemplo y Aspose.Words los manejará en consecuencia.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

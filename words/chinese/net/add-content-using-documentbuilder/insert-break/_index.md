@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中插入分隔符
 
 ## 介绍
@@ -136,14 +130,3 @@ Aspose.Words for .NET 是一个功能强大的库，用于以编程方式处理 
 
 ### 我可以使用 Aspose.Words 自动执行复杂的文档任务吗？
 当然！Aspose.Words 旨在处理复杂的文档自动化任务，使其成为开发人员的强大工具。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

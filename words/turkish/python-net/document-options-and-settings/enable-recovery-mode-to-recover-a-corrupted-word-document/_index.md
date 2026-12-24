@@ -49,10 +49,6 @@ title: Bozuk bir Word belgesini kurtarmak için kurtarma modunu etkinleştirin
 url: /tr/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk bir Word belgesini kurtarmak için kurtarma modunu etkinleştir
 
 Bir Word dosyasını yüklerken **kurtarma modunu etkinleştirmeniz** gerekiyorsa, bu kılavuz Aspose.Words for Python ile bunu tam olarak nasıl yapacağınızı gösterir. Kurtarma modunu açarak, aksi takdirde bir istisna fırlatacak **bozuk bir Word belgesini kurtarabilirsiniz**.
@@ -215,8 +211,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Bozuk DOCX Kurtarma – Kurtarma Modunu Etkinleştirme ve Sayfa Alma Tam Kılavuzu](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Bozuk DOCX Kurtarma – Word Belgesini Açma ve Yükleme](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [hasarlı docx'i Aspose.Words ile kurtarma – kurtarma modunu ayarlama ve yükleme seçenekleri](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

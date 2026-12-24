@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word 문서에 강조 표시 설정
 
 Word 문서에 강조 표시를 설정하면 특정 텍스트를 강조하여 콘텐츠에서 돋보이게 하는 훌륭한 방법입니다. Aspose.Words for .NET을 사용하면 몇 줄의 코드만으로 밑줄 친 원과 같은 강조 표시를 손쉽게 적용할 수 있습니다. 이 예제는 `DocumentBuilder` Word 문서를 조작하고, 텍스트에 강조 표시를 적용하고, 결과를 DOCX 형식으로 저장하는 방법을 배우는 과정입니다. 이 가이드를 따라 전문가 수준의 정밀함으로 문서 서식 작업을 간소화하세요.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 제공된 코드 예제를 실행하고 Aspose.Words for .NET을 사용하려면 다음 단계를 따르세요.  
 
@@ -51,12 +39,3 @@ Word 문서에 강조 표시를 설정하면 특정 텍스트를 강조하여 �
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã nội tuyến
 
 ## Giới thiệu
@@ -121,14 +115,3 @@ Trong Aspose.Words, bạn chỉ có thể áp dụng một kiểu tại một th
 
 ### Tôi có thể sử dụng Aspose.Words cho các định dạng tài liệu khác không?
 Aspose.Words được thiết kế dành riêng cho các tài liệu Word. Đối với các định dạng khác, bạn có thể cần sử dụng các thư viện khác nhau hoặc chuyển đổi tài liệu sang định dạng tương thích.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

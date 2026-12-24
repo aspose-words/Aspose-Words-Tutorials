@@ -62,10 +62,6 @@ title: Как вставить элемент управления просты�
 url: /ru/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка plain text content control в документ Word с C#
 
 Если вам нужно **insert plain text content control** в файл Word, этот учебник покажет, как сделать это с помощью Aspose.Words for .NET. Независимо от того, создаёте ли вы сервис генерации документов или автоматизируете создание форм, нижеописанные шаги позволяют добавить переиспользуемый редактируемый регион, который конечные пользователи могут заполнять.
@@ -253,8 +249,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Как создать content control в C# с Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Создать новый документ Word и вставить content control в C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Добавить контент с помощью Document Builder в Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sonraki Sayfalarda Satırları Tekrarla
 
 ## giriiş
@@ -127,14 +121,3 @@ Evet, mevcut tablolara erişerek bunları değiştirebilirsiniz. `Document` nesn
 
 ### Aspose.Words for .NET'te başka hangi tablo biçimlendirme seçenekleri mevcuttur?
 Aspose.Words for .NET, hücre birleştirme, kenarlık ayarları ve tablo hizalaması dahil olmak üzere çok çeşitli tablo biçimlendirme seçenekleri sunar. Şuraya göz atın: [belgeleme](https://reference.aspose.com/words/net/) Daha detaylı bilgi için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

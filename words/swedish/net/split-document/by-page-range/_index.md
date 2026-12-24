@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela Word-dokument efter sidintervall
 
 ## Introduktion
@@ -98,15 +92,3 @@ Ja, men du måste utföra flera extraheringsåtgärder för varje sida eller omr
 ### Stöder Aspose.Words för .NET andra format förutom DOCX?
 
 Absolut! Aspose.Words för .NET stöder en mängd olika format, inklusive DOC, PDF, HTML och mer.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

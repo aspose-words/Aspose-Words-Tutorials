@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использовать тип узла
 
 ## Введение
@@ -88,14 +82,3 @@ The `NodeType` Свойство определяет тип узла в доку
 ### Где я могу найти более подробную информацию об Aspose.Words для .NET?
 
 Более подробную информацию вы можете найти в [документация](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Πώς να καταγράψετε προειδοποιήσεις – Ο�
 url: /el/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Καταγράψετε Προειδοποιήσεις – Ορισμός Προεπιλεγμένων Ρυθμίσεων Γραμματοσειράς
 
 **Πώς να καταγράψετε προειδοποιήσεις** είναι μια συχνή ανάγκη όταν εργάζεστε με Aspose.Words, ειδικά αν τα έγγραφά σας εξαρτώνται από συγκεκριμένες γραμματοσειρές που μπορεί να μην είναι διαθέσιμες στο μηχάνημα-στόχο. Έχετε ανοίξει ποτέ ένα DOCX και αναρωτηθεί γιατί η διάταξη φαίνεται λανθασμένη; Η απάντηση συχνά κρύβεται σε μια προειδοποίηση για ελλιπή γραμματοσειρά.  
@@ -206,8 +202,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|--------------------------|
 | **Δεν εμφανίζονται προειδοποιήσεις** παρόλο που η διάταξη φαίνεται λανθασμένη | Το έγγραφο μπορεί να χρησιμοποιεί *ενσωματωμένες* γραμματοσειρές, τις οποίες το Aspose.Words αποδίδει χωρίς αντικατάσταση. | Ελέγξτε το `Document.HasEmbeddedFonts` και σκεφτείτε την εξαγωγή των ενσωματωμένων γραμματοσειρών εάν τις χρειάζεστε σε άλλο μηχάνημα. |
 | **Multiple warnings for the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

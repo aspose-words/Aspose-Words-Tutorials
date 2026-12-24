@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestanden optimaliseren met Aspose.Words voor Java: werkmappen efficiënt comprimeren en splitsen
 
 ## Invoering
@@ -185,13 +178,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Word-documenten kunt compr
 - **Ondersteuningsforum:** [Aspose Community Forum](https://forum.aspose.com/c/words/10)
 
 Door gebruik te maken van deze bronnen kunt u uw begrip en gebruik van Aspose.Words voor Java verder verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

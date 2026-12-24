@@ -55,10 +55,6 @@ title: Aspose.Words for Java ile Word grafiğinde gölge nasıl ayarlanır
 url: /tr/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java ile bir Word grafiğine gölge nasıl eklenir
 
 Eğer **Word grafiğine gölge nasıl eklenir** sorusuna hızlı bir çözüm arıyorsanız, bu rehber Aspose.Words for Java kullanarak tam adımları gösterir. **Word belgesi nasıl yüklenir**, ilk grafiğin nasıl alınır ve ardından gölge efekti ile özel bir kenarlık nasıl uygulanır öğrenebileceksiniz.
@@ -230,8 +226,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Words for Java kullanarak sütun grafiği nasıl oluşturulur](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word Belgesi Java – Dikdörtgen Şekil Ekleyip Gölge Efekti Uygulama](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java'da LoadOptions Nasıl Ayarlanır](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

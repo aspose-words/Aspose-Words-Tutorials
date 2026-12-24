@@ -23,10 +23,6 @@ title: Tworzenie dokumentu Word z prostokątem z cieniem – kompletny przewodni
 url: /pl/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word z prostokątem z cieniem – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **utworzyć dokument Word**, który wygląda nieco bardziej dopracowanie niż zwykła strona tekstu? Może tworzysz szablon raportu lub ulotkę i prosty prostokąt z subtelnym cieniem będzie idealnym rozwiązaniem. W tym samouczku przeprowadzimy Cię krok po kroku przez to, jak wstawić kształt prostokąta, włączyć cień i dostosować jego kolor, rozmycie oraz przesunięcia — wszystko przy użyciu C# i Aspose.Words.
@@ -163,8 +159,3 @@ Eksperymentuj z różnymi kolorami, promieniami rozmycia i przesunięciami — m
 - **Zapisaliśmy plik**, gotowy do dystrybucji.
 
 Teraz masz solidną bazę do dodawania wizualnych akcentów w każdym projekcie automatyzacji Worda. Masz więcej pomysłów? Dodaj komentarz i kontynuujmy dyskusję. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

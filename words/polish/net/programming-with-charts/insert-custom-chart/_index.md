@@ -70,23 +70,11 @@ og_description: Zamień domyślne dane wykresu na własną tablicę i ustaw tytu
 og_image_alt: Zrzut ekranu przedstawiający dokument Word z własnym wykresem słupkowym utworzonym przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw własny wykres słupkowy do dokumentu Word przy użyciu Aspose.Words
 Ten samouczek przeprowadzi Cię przez proces tworzenia dokumentu Word, wstawiania wykresu słupkowego, czyszczenia jego domyślnych danych oraz wypełniania wykresu własnymi wartościami z dwuwymiarowej tablicy — mapując każdy wiersz na serię i każdą kolumnę na kategorię. Zobaczysz także, jak dodać tytuł wykresu przed zapisaniem pliku. Postępuj zgodnie z krokami, aby uzyskać w pełni spersonalizowany wykres bezpośrednio w swoim pliku Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: Dostosuj właściwości `Width` i `Height` obiektu `Shape` zwróconego przez 
 
 **Q: Czy istnieje szybki sposób, aby wyświetlić etykiety danych na każdym słupku wykresu?**  
 A: Ustaw `chartObj.Series[i].HasDataLabel = true;` dla każdej serii po jej dodaniu, albo przeiteruj `chartObj.Series` i włącz `HasDataLabel`, aby wyświetlić wartości na wykresie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एन्क्रिप्टेड वर्ड दस्तावेज़ पर हस्ताक्षर करना
 
 ## परिचय
@@ -117,14 +111,3 @@ DigitalSignatureUtil.Sign(
 
 ### क्या हस्ताक्षर को सत्यापित करने का कोई तरीका है?
 हां, आप इसका उपयोग कर सकते हैं `DigitalSignatureUtil.Verify` हस्ताक्षर सत्यापित करने की विधि.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

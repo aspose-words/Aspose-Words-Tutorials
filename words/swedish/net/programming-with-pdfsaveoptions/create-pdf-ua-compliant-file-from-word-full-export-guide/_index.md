@@ -53,10 +53,6 @@ title: Skapa PDF/UA‑kompatibel fil från Word – Fullständig exportguide
 url: /sv/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF/UA‑kompatibel fil – Komplett exporthandledning
 
 Har du någonsin behövt **skapa en PDF/UA‑kompatibel fil** men varit osäker på vilka inställningar som ska ändras? Du är inte ensam. Många utvecklare stöter på problem när de omvandlar ett Word‑dokument till en *tillgänglig* PDF, särskilt när efterlevnad av PDF/UA (Universal Accessibility) är ett krav.
@@ -271,8 +267,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Skapa tillgänglig PDF från Word – Komplett guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Skapa tillgänglig PDF i C# – PDF‑tillgänglighetstutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

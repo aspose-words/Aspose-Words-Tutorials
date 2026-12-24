@@ -34,10 +34,6 @@ title: Εξαγωγή εξισώσεων Word σε LaTeX χρησιμοποιώ�
 url: /el/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή εξισώσεων Word σε LaTeX με Python
 
 Αν χρειάζεστε **εξαγωγή εξισώσεων Word σε LaTeX**, αυτό το σεμινάριο Python σας δείχνει πώς να το κάνετε σε τρία απλά βήματα. Θα μάθετε επίσης πώς να **αποθηκεύσετε το Word ως txt** και **να μετατρέψετε το Word math σε LaTeX** χωρίς να αφήσετε το περιβάλλον ανάπτυξής σας.
@@ -180,8 +176,3 @@ if __name__ == "__main__":
 - [αποθήκευση docx ως txt – Εξαγωγή Word Math σε LaTeX με Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [Μετατροπή docx σε txt και εξαγωγή εξισώσεων Word σε LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [Αποθήκευση Εγγράφου ως TXT – Εξαγωγή Word Math σε LaTeX με Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

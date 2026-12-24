@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में पैराग्राफ़ डालें
 
 ## परिचय
@@ -96,15 +90,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertParagraph.docx");
 
 ### मैं Aspose.Words for .NET के लिए अधिक सहायता और समर्थन कहां पा सकता हूं?
 दौरा करना [Aspose.Words फ़ोरम](https://forum.aspose.com/c/words/8) सामुदायिक समर्थन और चर्चा के लिए।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

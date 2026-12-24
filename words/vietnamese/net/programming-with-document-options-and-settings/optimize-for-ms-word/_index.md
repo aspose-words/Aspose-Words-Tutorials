@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tối ưu hóa cho Ms Word
 
 ## Giới thiệu
@@ -91,15 +85,3 @@ Bạn có thể tìm thấy tài liệu chi tiết [đây](https://reference.asp
 
 ### Nếu tôi cần giúp đỡ thì sao?
 Nếu bạn gặp bất kỳ vấn đề nào, bạn luôn có thể tìm kiếm sự trợ giúp trên [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

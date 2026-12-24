@@ -53,10 +53,6 @@ title: Crea un documento Word vuoto e aggiungi una forma rettangolare
 url: /it/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un documento Word vuoto e aggiungi una forma rettangolare
 
 Se hai bisogno di creare un **documento Word vuoto** che contenga anche una forma che non vuoi che appaia nel layout, questa guida ti mostra esattamente come farlo con Aspose.Words per .NET. Vedrai un esempio completo e eseguibile che crea un nuovo documento, aggiunge una forma rettangolare, nasconde quella forma e salva il file—senza strumenti aggiuntivi.
@@ -228,9 +224,3 @@ Una forma nascosta aggiunge lo stesso payload XML di una forma visibile, quindi 
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

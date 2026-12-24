@@ -62,10 +62,6 @@ title: DOCX'i Markdown olarak dışa aktar – Tam Java Rehberi
 url: /tr/java/document-conversion-and-export/export-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i Markdown Olarak Dışa Aktarma – Tam Java Rehberi
 
 Hiç **DOCX'i markdown olarak dışa aktarmanın** gömülü resimlerin hiçbirini kaybetmeden nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. İster bir static‑site jeneratörü oluşturuyor olun, ister bir raporun okunabilir düz metin sürümüne ihtiyacınız olsun, bir Word belgesini markdown'a dönüştürmek manuel kopyala‑yapıştır işini büyük ölçüde azaltabilir.
@@ -233,8 +229,3 @@ Denemeler yapın—callback mantığını değiştirin, farklı görsel formatla
 ## Sonra Ne Öğrenmelisiniz?
 
 - [DOCX Dönüştürürken Markdown'a Görsel Gömme](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

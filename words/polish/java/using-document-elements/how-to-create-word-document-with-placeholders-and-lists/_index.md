@@ -61,10 +61,6 @@ title: Jak stworzyć dokument Word z polami zastępczymi i listami
 url: /pl/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć dokument Word z polami zastępczymi i listami
 
 Jeśli potrzebujesz **utworzyć dokument Word** programowo, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Przejdziemy przez **ustawić tekst zastępczy**, **dodać elementy listy**, oraz **jak używać SDT** (Structured Document Tag) controls z Aspose.Words for .NET.
@@ -229,8 +225,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Utwórz dokument Word z Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Utwórz stylowaną tabelę w dokumencie Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

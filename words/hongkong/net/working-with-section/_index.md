@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Section 進行文字處理
 
 《帶節的文字處理》為想要掌握 Word 文件中帶節的文字處理的開發人員提供了寶貴的資源。這些教學提供了逐步說明、範例程式碼和逐步解釋，以幫助您理解並有效使用 Aspose.Words 中與部分相關的功能。
@@ -36,14 +30,3 @@
 | [刪除部分內容](./delete-section-content/) |了解如何使用 Aspose.Words for .NET 刪除 Word 文件中的節內容。本逐步指南可確保高效率的文件管理。 |
 | [修改所有部分的 Word 頁面設置](./modify-page-setup-in-all-sections/) |在本教學中，學習如何使用 Aspose.Words for .NET 修改 Word 文件所有部分的 Word 頁面設定。 |
 | [透過索引存取部分](./sections-access-by-index/) |了解如何使用 Aspose.Words for .NET 存取和操作 Word 文件中的各個部分。本逐步指南可確保高效率的文件管理。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

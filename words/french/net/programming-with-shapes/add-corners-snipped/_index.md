@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des coins coupés
 
 ## Introduction
@@ -106,14 +100,3 @@ Vous pouvez utiliser des propriétés et des méthodes supplémentaires fournies
 
 ### Aspose.Words est-il compatible avec d'autres formats ?
 Oui, Aspose.Words prend en charge plusieurs formats de documents, notamment DOCX, PDF, HTML, etc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

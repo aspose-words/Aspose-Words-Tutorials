@@ -71,10 +71,6 @@ title: تكوين خيارات تحميل المستند في C# – دليل ك
 url: /ar/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين خيارات تحميل المستند في C# – دليل شامل
 
 هل احتجت يوماً إلى **تكوين خيارات تحميل المستند** في C# لأن سلوك التحميل الافتراضي لم يكن كافياً؟ ربما ترى استبدالات خطوط غير متوقعة أو تريد تسجيل كل تحذير يظهر أثناء استيراد ملف. في هذا الدرس سنستعرض حلاً عملياً من البداية إلى النهاية لا يقتصر فقط على إعداد تلك الخيارات بل يُظهر أيضاً **دالة رد نداء التحذير** لتحذيرات استبدال الخطوط.
@@ -268,8 +264,3 @@ Document loaded and saved to C:\Your\Path\output.pdf
 - [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Optimizing Document Loading with HTML, RTF, and TXT Options](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

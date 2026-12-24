@@ -21,10 +21,6 @@ title: Maak Word‑document Java met aangepaste LLM‑grammatica‑controle
 url: /nl/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Word-document Java met Aangepaste LLM-grammatica Controle
 
 Heb je je ooit afgevraagd hoe je **maak Word-document Java** projecten kunt maken die zichzelf ook proeflezen? Je bent niet alleen—veel ontwikkelaars willen een enkele pijplijn die een gepolijste *.docx*‑file oplevert zonder meerdere tools te jongleren. In deze tutorial lopen we precies dat stap voor stap door, en laten we je zien **hoe je docx maakt** met Aspose.Words, een lokaal gehoste LLM koppelt, en uiteindelijk **hoe je grammatica controleert** automatisch. Aan het einde heb je een zelfstandige Java‑programma dat een Word‑document schrijft, valideert en opslaat—terwijl je **aangepaste LLM**‑eindpunten gebruikt die je zelf beheert.
@@ -194,8 +190,3 @@ Wanneer **aangepaste LLM gebruiken** eindpunten, komen een paar veelvoorkomende 
 | `Connection refused` fout | LLM‑server draait niet of verkeerde poort | Start Ollama (`ollama serve`) en controleer dat `http://localhost:11434/api/generate` werkt met `curl`. |
 | Response‑JSON mist `completion`‑veld | Modelnaam komt niet overeen | Zorg ervoor dat het model dat je instelt (`llama3.1:8b`) geïnstalleerd is (`ollama list`). |
 | Grammatica‑controle retourneert de originele tekst ongewijzigd | Prompt niet herkend door LLM | Pas het systeem van het model aan |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

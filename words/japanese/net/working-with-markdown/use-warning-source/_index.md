@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 警告ソースを使用する
 
 ## 導入
@@ -114,14 +108,3 @@ Aspose.Words for .NET は、Word 文書をプログラムで操作するため�
 
 ### Aspose.Words を使用してドキュメントをさまざまな形式で保存するにはどうすればよいですか?
 ドキュメントをさまざまな形式（DOCX、PDF、Markdownなど）で保存するには、 `Save` の方法 `Document` クラスでは、希望する形式をパラメータとして指定します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

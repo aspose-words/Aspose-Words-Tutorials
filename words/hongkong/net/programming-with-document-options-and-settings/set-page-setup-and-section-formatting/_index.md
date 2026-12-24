@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定頁面設定和章節格式
 
 ## 介紹
@@ -107,15 +101,3 @@ Aspose.Words for .NET 是一個功能強大的函式庫，可以透過程式處�
 ### 在哪裡可以找到對 Aspose.Words for .NET 的支援？
 
 如需支持，您可以訪問 [Aspose.Words 支援論壇](https://forum.aspose.com/c/words/8) 您可以在這裡提出問題並獲得社區和 Aspose 開發人員的幫助。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

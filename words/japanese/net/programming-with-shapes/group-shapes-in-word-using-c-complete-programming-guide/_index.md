@@ -54,10 +54,6 @@ title: C#でWordの図形をグループ化する – 完全プログラミン�
 url: /ja/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でWordのシェイプをグループ化する – 完全プログラミングガイド
 
 Wordでシェイプをプログラムで**グループ化**する必要がある場合、このガイドで正確な方法を示します。最初の2文が終わる頃には、必要なコード、各ステップの理由、そして**シェイプをグループに追加**する方法がサプライズなしで分かります。
@@ -247,8 +243,3 @@ class Program
 
 - [Aspose.Words for .NET を使用した Word ドキュメントへのシェイプ挿入](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words for .NET を使用した Word ドキュメントでのグループシェイプ作成](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

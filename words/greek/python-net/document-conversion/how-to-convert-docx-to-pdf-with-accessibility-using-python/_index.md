@@ -36,10 +36,6 @@ title: Πώς να μετατρέψετε το docx σε pdf με προσβασ
 url: /el/python/document-conversion/how-to-convert-docx-to-pdf-with-accessibility-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε docx σε pdf με προσβασιμότητα χρησιμοποιώντας Python
 
 Αν χρειάζεστε να **convert docx to pdf** και να διατηρήσετε το παραγόμενο αρχείο προσβάσιμο, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε πώς να **export word document as pdf** με συμμόρφωση PDF/UA‑1 χρησιμοποιώντας το Aspose.Words for Python.
@@ -176,8 +172,3 @@ Converted 'YOUR_DIRECTORY/sample.docx' to accessible PDF at 'YOUR_DIRECTORY/ua_c
 - [αποθήκευση docx ως pdf με Python – μετατροπή docx σε pdf και εξαγωγή σχημάτων](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
 - [Μετατροπή docx σε pdf – Πλήρης Οδηγός για Προσβάσιμα PDFs](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
 - [Μετατροπή DOCX σε PDF – Δημιουργία Προσβάσιμου PDF (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

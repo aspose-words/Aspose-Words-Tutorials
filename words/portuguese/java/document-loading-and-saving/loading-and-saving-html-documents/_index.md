@@ -9,12 +9,6 @@ url: /pt/java/document-loading-and-saving/loading-and-saving-html-documents/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Carregar HTML e Salvar como DOCX com Aspose.Words para Java
 
 Neste tutorial você descobrirá **como carregar html** em um objeto `Document` e, em seguida, **como salvar docx** — tudo com a poderosa biblioteca **Aspose.Words para Java**. Seja convertendo trechos simples ou páginas web completas, as etapas abaixo fornecem uma abordagem confiável e pronta para produção para a conversão de HTML‑para‑DOCX.
@@ -123,11 +117,3 @@ Agora você tem um guia claro, de ponta a ponta, sobre **como carregar html** em
 **Última atualização:** 2026-02-24  
 **Testado com:** Aspose.Words para Java 24.12 (mais recente na data de escrita)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

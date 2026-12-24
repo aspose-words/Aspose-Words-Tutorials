@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการการแบ่งคำและการไหลของข้อความในเอกสาร Word
 
 การใช้เครื่องหมายยัติภังค์และการไหลของข้อความเป็นปัจจัยสำคัญในการสร้างเอกสาร Word ที่ดูเป็นมืออาชีพและมีโครงสร้างที่ดี ไม่ว่าคุณจะเตรียมรายงาน งานนำเสนอ หรือเอกสารประเภทอื่น การทำให้ข้อความไหลลื่นและการใช้เครื่องหมายยัติภังค์ได้รับการจัดการอย่างเหมาะสมจะช่วยเพิ่มความสามารถในการอ่านและความสวยงามของเนื้อหาของคุณได้อย่างมาก ในบทความนี้ เราจะสำรวจวิธีจัดการการใช้เครื่องหมายยัติภังค์และการไหลของข้อความอย่างมีประสิทธิภาพโดยใช้ Aspose.Words for Python API เราจะครอบคลุมทุกอย่างตั้งแต่การทำความเข้าใจการใช้เครื่องหมายยัติภังค์ไปจนถึงการนำไปใช้ในเอกสารของคุณ
@@ -135,15 +129,3 @@ Aspose.Words ช่วยให้คุณสามารถจัดข้อ�
 ### ฉันสามารถเข้าถึงเอกสาร Aspose.Words สำหรับ Python ได้ที่ไหน
 
 คุณสามารถเข้าถึงเอกสาร API ได้ที่ [https://reference.aspose.com/words/python-net/](https://reference-aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

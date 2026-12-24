@@ -37,10 +37,6 @@ title: Crea un nuovo documento Word con un'immagine nascosta – guida passo pas
 url: /it/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un nuovo documento Word con un'immagine nascosta – guida passo‑passo
 
 Se hai bisogno di **create new Word document** che contenga un logo ma non vuoi che il logo influisca sul layout della pagina, questa guida ti mostra esattamente come farlo. Imparerai come **insert image shape**, capire **how to hide shape**, e infine **add hidden picture** al file senza alcun impatto visivo.
@@ -181,8 +177,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

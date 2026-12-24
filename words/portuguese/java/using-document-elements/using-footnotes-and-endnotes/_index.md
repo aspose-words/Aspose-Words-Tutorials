@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando notas de rodapé e notas finais no Aspose.Words para Java
-
 
 Neste tutorial, mostraremos o processo de utilização de notas de rodapé e notas de fim de página no Aspose.Words para Java. Notas de rodapé e notas de fim de página são elementos essenciais na formatação de documentos, frequentemente usadas para citações, referências e informações adicionais. O Aspose.Words para Java oferece funcionalidades robustas para trabalhar com notas de rodapé e notas de fim de página sem problemas.
 
@@ -134,14 +127,3 @@ Sim, você pode personalizar a formatação de notas de rodapé e notas finais u
 Sim, notas de rodapé e notas finais são essenciais para fornecer referências e informações adicionais em documentos.
 
 Sinta-se à vontade para explorar mais recursos do Aspose.Words para Java e aprimorar suas capacidades de criação de documentos. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Tóm tắt tài liệu Word bằng C# – hướng dẫn chi tiết từn
 url: /vi/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tóm tắt tài liệu Word trong C# – hướng dẫn từng bước sử dụng AI
 
 Nếu bạn cần **tóm tắt tài liệu word** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách **tải tệp docx**, gọi **tính năng tóm tắt AI**, và tạo ra một **bản tóm tắt nhanh của word** mà bạn có thể hiển thị hoặc lưu trữ.
@@ -288,8 +284,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tải với mã hoá trong tài liệu Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Tải tài liệu Word được mã hoá](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Sử dụng thư mục tạm trong tài liệu Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Как перехватывать предупреждения в Aspose.
 url: /ru/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как захватывать предупреждения в Aspose.Words – Полное руководство
 
 Когда‑нибудь задумывались **как захватывать предупреждения**, которые появляются при загрузке документа Aspose.Words? В реальных проектах вы часто сталкиваетесь с уведомлениями о замене шрифтов, заметками об устаревших функциях или даже сообщениями, связанными с безопасностью. Игнорировать их — всё равно что ехать с треснувшим лобовым стеклом: до места вы доберётесь, но никогда не узнаете, когда что‑то сломается.
@@ -268,8 +264,3 @@ public class HtmlWarningHandler : IWarningCallback
 Что дальше? Попробуйте заменить вызовы `Console.WriteLine` на структурированный логгер, например Serilog, или отправляйте предупреждения в Application Insights для мониторинга в реальном времени. Вы также можете изучить паттерн `DocumentVisitor`, если нужно проанализировать содержимое документа после загрузки.
 
 Есть вопросы о других типах предупреждений или стратегиях встраивания шрифтов? Оставляйте комментарий ниже — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

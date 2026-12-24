@@ -62,10 +62,6 @@ title: Aspose.Words를 사용하여 LaTeX 방정식이 포함된 docx를 txt로 
 url: /ko/python/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 LaTeX 방정식이 포함된 docx를 txt로 저장하는 방법
 
 수학 수식을 LaTeX 형태로 보존하면서 **docx를 txt로 저장**해야 한다면, 이 가이드는 Python에서 정확히 어떻게 수행하는지 보여줍니다. Word 문서를 로드하고, 내보내기 옵션을 구성하며, 방정식이 LaTeX 구문으로 렌더링된 일반 텍스트 파일을 작성하는 완전하고 실행 가능한 스크립트를 확인할 수 있습니다.
@@ -249,8 +245,3 @@ A: 일반 텍스트 형식은 스타일을 유지하지 않습니다. 기본 스
 
 - [LaTeX 방정식이 포함된 docx를 txt로 변환 – Aspose.Words 가이드](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
 - [Word의 방정식을 LaTeX로 변환하는 방법 – TXT로 저장](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,9 +5,7 @@
 "url": "/ru/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Освоение Aspose.Words на Python: эффективная вставка, удаление и управление закладками и столбцами таблиц
 ## Введение
 Эффективное управление закладками и работа со столбцами таблиц может значительно улучшить ваши задачи обработки документов с помощью библиотеки Python Aspose.Words. Это руководство проведет вас через эффективную вставку и удаление закладок, понимание закладок столбцов таблиц, изучение практических вариантов использования и рассмотрение аспектов производительности.
@@ -142,7 +140,3 @@ The `is_column` флаг позволяет целенаправленно ма�
    - Да, Aspose.Words поддерживает множество форматов, включая DOCX и PDF.
 3. **Каковы ограничения закладок столбцов таблицы?**
    - Их можно использовать только в таблицах, имеющих четко определенные строки и столбцы.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

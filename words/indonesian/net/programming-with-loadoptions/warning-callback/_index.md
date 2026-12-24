@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Peringatan Panggilan Balik Dalam Dokumen Word
 
 ## Perkenalan
@@ -112,14 +106,3 @@ Peringatan dapat mencakup masalah yang terkait dengan fitur yang tidak didukung,
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words untuk .NET?
 Anda dapat merujuk ke [dokumentasi](https://reference.aspose.com/words/net/) untuk informasi dan contoh terperinci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

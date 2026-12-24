@@ -24,10 +24,6 @@ title: Αποθήκευση εγγράφου ως TXT σε C# – Μετατρο
 url: /el/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-convert-docx-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως TXT σε C# – Μετατροπή DOCX σε TXT
 
 Έχετε χρειαστεί ποτέ να **save document as txt** αλλά η πηγή σας είναι ένα αρχείο Word; Δεν είστε μόνοι. Σε πολλές γραμμές αυτοματοποίησης λαμβάνουμε αναφορές DOCX, ενώ τα συστήματα downstream καταλαβαίνουν μόνο plain‑text. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε να **convert docx to txt**, να διατηρήσετε χαρακτήρες Unicode και ακόμη να εξάγετε Office Math ως αναγνώσιμα σύμβολα—όλα χωρίς να φύγετε από το IDE σας.
@@ -201,8 +197,3 @@ class TxtExportDemo
 **Συνοπτικά:** Τώρα ξέρετε πώς να *save document as txt* σε C#, πώς να *convert docx to txt*, τον σωστό τρόπο για *set encoding*, και τη γρήγορη μέθοδο για *export math* ως plain text. Ενσωματώστε τον κώδικα στο project σας, προσαρμόστε τις επιλογές στο περιβάλλον σας, και θα διαχειρίζεστε εξαγωγές plain‑text σαν επαγγελματίας.
 
 Έχετε ερωτήσεις ή ένα δύσκολο DOCX που δεν συνεργάζεται; Αφήστε ένα σχόλιο παρακάτω και ας το αντιμετωπίσουμε μαζί. Καλό προγραμματισμό!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

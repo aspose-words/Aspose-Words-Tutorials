@@ -22,10 +22,6 @@ title: كيفية حفظ PDF من DOCX باستخدام Aspose.Words – دلي�
 url: /ar/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-docx-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ PDF من DOCX باستخدام Aspose.Words – دليل كامل
 
 هل تساءلت يومًا **كيفية حفظ PDF** من مستند Word دون فقدان تخطيط الأشكال العائمة؟ لست وحدك. في العديد من المشاريع—مولدات الفواتير، مُصدِّري التقارير، أو مؤرّخات المستندات البسيطة—يحتاج المطورون إلى طريقة موثوقة لتحويل DOCX إلى PDF مع الحفاظ على كل شيء يبدو تمامًا كما هو في Word.
@@ -190,8 +186,3 @@ class Program
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا كما تريد!
 
 ![مخطط يوضح كيفية تحميل ملف DOCX، تطبيق الخيارات، وإنتاج PDF – كيفية حفظ pdf](https://example.com/images/how-to-save-pdf-diagram.png "مخطط كيفية حفظ pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

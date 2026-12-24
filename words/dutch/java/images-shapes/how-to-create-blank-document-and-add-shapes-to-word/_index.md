@@ -36,10 +36,6 @@ title: Hoe een leeg document aanmaken en vormen toevoegen in Word
 url: /nl/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een leeg document te maken en vormen toe te voegen aan Word
 
 Als je een **blank document** moet maken en het vervolgens wilt verrijken met grafische elementen, laat deze gids je precies zien hoe. We lopen stap voor stap door het maken van een Word‑bestand vanaf nul en **vormen toevoegen aan Word**, inclusief **how to insert triangle**‑vorm, met behulp van Aspose.Words for Java.
@@ -186,8 +182,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

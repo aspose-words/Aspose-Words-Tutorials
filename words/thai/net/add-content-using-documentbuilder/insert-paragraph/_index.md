@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกย่อหน้าในเอกสาร Word
 
 ## การแนะนำ
@@ -96,15 +90,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertParagraph.docx");
 
 ### ฉันสามารถหาความช่วยเหลือและการสนับสนุนเพิ่มเติมได้ที่ Aspose.Words สำหรับ .NET ได้จากที่ใด
 เยี่ยมชม [ฟอรั่ม Aspose.Words](https://forum.aspose.com/c/words/8) สำหรับการสนับสนุนและการหารือของชุมชน
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

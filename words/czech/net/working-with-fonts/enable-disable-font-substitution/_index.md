@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolit Zakázat nahrazování písem
 
 ## Zavedení
@@ -122,14 +116,3 @@ Ano, Aspose.Words poskytuje metody pro zaznamenávání a sledování nahrazová
 ### Mohu tuto metodu použít i pro jiné formáty dokumentů než DOCX?
 
 Rozhodně! Aspose.Words podporuje různé formáty a tato nastavení písma můžete použít na jakýkoli podporovaný formát.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

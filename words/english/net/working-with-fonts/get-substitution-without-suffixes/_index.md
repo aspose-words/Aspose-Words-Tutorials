@@ -7,13 +7,6 @@ weight: 10
 url: /net/working-with-fonts/get-substitution-without-suffixes/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Substitution Without Suffixes
 
 ## Introduction
@@ -130,14 +123,3 @@ For support, visit the [Aspose.Words support forum](https://forum.aspose.com/c/w
 ### Is it possible to purchase a temporary license?
 
 Yes, you can get a temporary license from the [temporary license page](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

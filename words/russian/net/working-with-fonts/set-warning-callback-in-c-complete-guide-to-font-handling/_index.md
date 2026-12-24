@@ -24,13 +24,6 @@ title: Установить обратный вызов предупрежден
 url: /ru/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить обратный вызов предупреждения в C# – Полное руководство по работе со шрифтами
 
 Когда‑ли вам когда‑нибудь нужно было **set warning callback** при загрузке Word‑документа и вы задавались вопросом, как одновременно *configure default font*? Вы не одиноки. Во многих реальных проектах — например, в автоматических генераторах отчетов или конвейерах конвертации документов — отсутствие шрифтов может тихо нарушить макет, и единственный способ обнаружить эти проблемы — **monitor font changes** через обратный вызов предупреждения.
@@ -243,8 +236,3 @@ PDF saved to C:\MyProject\output.pdf
 - **Parallel document processing**, где каждый поток получает собственный `LoadOptions`, чтобы избежать взаимных конфликтов.
 
 Экспериментируйте, адаптируйте код под свою архитектуру и делитесь находками в комментариях. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

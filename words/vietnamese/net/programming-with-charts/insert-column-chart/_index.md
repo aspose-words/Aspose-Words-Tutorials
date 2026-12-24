@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Biểu Đồ Cột Vào Tài Liệu Word
 
 ## Giới thiệu
@@ -94,16 +88,3 @@ Có, Aspose.Words for .NET cho phép bạn lưu tài liệu có biểu đồ ở
 
 ### Tôi có thể nhận thêm hỗ trợ hoặc trợ giúp cho Aspose.Words dành cho .NET ở đâu?
 Để được hỗ trợ thêm, hãy truy cập [Diễn đàn Aspose.Words cho .NET](https://forum.aspose.com/c/words/8) hoặc liên hệ với bộ phận hỗ trợ của Aspose.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

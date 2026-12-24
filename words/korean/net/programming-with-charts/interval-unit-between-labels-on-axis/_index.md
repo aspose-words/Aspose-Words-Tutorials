@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 축의 레이블 간 간격 단위
 
 ## 소개
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 축하합니다! Aspose.Words for .NET을 사용하여 차트를 통합하고 조작하는 방법을 배웠습니다. 이 강력한 라이브러리를 통해 개발자는 역동적이고 시각적으로 매력적인 문서를 손쉽게 만들 수 있습니다.
 
-
 ## 자주 묻는 질문
 
 ### Aspose.Words for .NET이란 무엇인가요?
@@ -101,15 +94,3 @@ Aspose.Words for .NET은 개발자가 .NET 애플리케이션 내에서 Word 문
 
 ### Aspose.Words for .NET 라이선스는 어디에서 구매할 수 있나요?
 라이센스를 구매할 수 있습니다 [여기](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

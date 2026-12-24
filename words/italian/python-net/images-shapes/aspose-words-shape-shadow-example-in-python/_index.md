@@ -61,10 +61,6 @@ title: Esempio di ombra di forma Aspose.Words in Python
 url: /it/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esempio di ombra per forma Aspose.Words in Python
 
 L'esempio di ombra per forma Aspose.Words dimostra come aggiungere un effetto ombra a una forma in un documento Word usando Python. In questo tutorial otterrai uno script completo e eseguibile che carica un documento, configura l'ombra e salva il risultato.
@@ -234,8 +230,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [How to set shadow on a shape in Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [How to save PNG and add shadow to shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

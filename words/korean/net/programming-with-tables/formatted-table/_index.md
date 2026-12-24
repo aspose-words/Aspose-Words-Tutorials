@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 서식이 지정된 표
 
 ## 소개
@@ -183,14 +177,3 @@ Aspose.Words for .NET은 유료 라이브러리이지만 다음을 얻을 수 �
 
 ### Aspose.Words for .NET으로 다른 유형의 문서를 만들 수 있나요?
 네, Aspose.Words for .NET은 PDF, HTML, TXT를 포함한 다양한 문서 형식을 지원합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

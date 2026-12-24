@@ -66,10 +66,6 @@ url: /nl/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe bladwijzers maken in PDF met Aspise.Words voor Java
 
 ## Inleiding
@@ -260,11 +256,3 @@ A: Ja, je kunt Aspose.PDF voor Java gebruiken om bladwijzers in een bestaande PD
 - [Bladwijzers toevoegen aan Word met Aspose.Words voor Java – Invoegen, bijwerken, verwijderen](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Word opslaan als PDF met Aspose Words stap‑voor‑stap Java‑gids](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Word naar PDF converteren met Aspose.Words voor Java](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

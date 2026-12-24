@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pixelliser les éléments transformés
 
 ## Introduction
@@ -105,15 +99,3 @@ Assurez-vous de disposer de la dernière version d'Aspose.Words et consultez la 
 
 ### Existe-t-il des limitations à la version d’essai d’Aspose.Words pour .NET ?  
 La version d'essai présente certaines limitations, comme le filigrane d'évaluation. Pour une expérience pleinement fonctionnelle, envisagez d'en acquérir une. [permis temporaire](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

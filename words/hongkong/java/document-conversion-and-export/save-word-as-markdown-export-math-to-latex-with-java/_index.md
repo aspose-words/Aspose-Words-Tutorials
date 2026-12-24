@@ -47,10 +47,6 @@ title: 將 Word 另存為 Markdown – 使用 Java 匯出數學至 LaTeX
 url: /zh-hant/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 儲存為 Markdown – 使用 Java 匯出數學為 LaTeX
 
 曾經需要 **將 Word 儲存為 Markdown**，但擔心你的公式會變成一團亂碼嗎？你並不孤單。在本指南中，我們將一步步說明 **如何匯出數學**，從 `.docx` 檔案直接匯出數學為 LaTeX，同時讓文件的其餘部分保持乾淨的 Markdown。
@@ -224,8 +220,3 @@ public class MathToLatexMarkdown {
 - [如何從 Word 匯出 LaTeX：將 DOCX 轉為 Markdown 並儲存為 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [將 docx 轉為 markdown – 使用 Aspose.Words 匯出數學公式為 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

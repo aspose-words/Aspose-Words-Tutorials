@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aviso de retorno de chamada em documento do Word
 
 ## Introdução
@@ -112,14 +106,3 @@ Os avisos podem incluir problemas relacionados a recursos não suportados, incon
 
 ### Onde posso encontrar mais informações sobre o Aspose.Words para .NET?
 Você pode consultar o [documentação](https://reference.aspose.com/words/net/) para obter informações detalhadas e exemplos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

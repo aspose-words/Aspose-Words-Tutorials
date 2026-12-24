@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In Tabellenzelle im Word-Dokument verschieben
 
 ## Einführung
@@ -103,16 +97,3 @@ Ja, `DocumentBuilder` ermöglicht Ihnen, Bilder, Tabellen und andere Elemente an
 
 ### Wie speichere ich das geänderte Dokument?
 Verwenden Sie die `Save` Methode der `Document` Klasse, um Ihre Änderungen zu speichern. Beispiel: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#에서 경고 콜백 설정 – 폰트 처리 완전 가이드
 url: /ko/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 경고 콜백 설정 – 폰트 처리 완전 가이드
 
 Word 문서를 로드할 때 **경고 콜백을 설정**하고 동시에 *기본 폰트를 구성*해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 자동 보고서 생성기나 문서 변환 파이프라인과 같은 실제 프로젝트에서는 누락된 폰트가 레이아웃을 조용히 깨뜨릴 수 있으며, 이러한 문제를 포착하는 유일한 방법은 경고 콜백을 통해 **폰트 변경을 모니터링**하는 것입니다.
@@ -237,8 +233,3 @@ PDF saved to C:\MyProject\output.pdf
 - **병렬 문서 처리** 시 각 스레드가 자체 `LoadOptions`를 사용하도록 하여 교차 간섭 방지.  
 
 코드를 자유롭게 실험하고, 자신의 아키텍처에 맞게 조정한 뒤, 발견한 내용은 댓글에 공유해 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum felosztása és formázása
-
 
 ## Bevezetés a dokumentumok felosztásába és formázásába az Aspose.Words segítségével - Oktatóanyagok
 
@@ -50,13 +43,3 @@ Tanuld meg, hogyan kombinálhatsz és klónozhatsz hatékonyan dokumentumokat az
 Tanuld meg, hogyan hasonlíthatod össze hatékonyan a dokumentumverziókat az Aspose.Words for Python segítségével. Lépésről lépésre útmutató forráskóddal a verziókövetéshez. Javítsd az együttműködést és előzd meg a hibákat.
 ### [Dokumentumformázási technikák elsajátítása a vizuális hatás érdekében](./document-formatting-techniques/)
 Tanuld meg, hogyan sajátíthatod el a dokumentumformázást az Aspose.Words for Python segítségével. Hozz létre vizuálisan vonzó dokumentumokat betűtípusokkal, táblázatokkal, képekkel és egyebekkel. Lépésről lépésre útmutató kódpéldákkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

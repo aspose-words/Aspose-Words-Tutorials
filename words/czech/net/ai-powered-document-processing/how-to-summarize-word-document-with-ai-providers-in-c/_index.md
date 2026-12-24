@@ -58,10 +58,6 @@ title: Jak shrnout Word dokument pomocí AI poskytovatelů v C#
 url: /cs/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak shrnout Word dokument pomocí AI poskytovatelů v C#
 
 Pokud potřebujete **shrnout Word dokument** rychle, tento návod vám ukáže přesně jak. Uvidíte kompletní, spustitelný příklad, který vám umožní **vybrat AI poskytovatele** (OpenAI nebo Google) a zvládnout scénář **shrnutí velkého dokumentu** bez opuštění IDE.
@@ -235,8 +231,3 @@ Nyní víte, jak **shrnout Word dokument** v C# pomocí flexibilní vrstvy AI. K
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

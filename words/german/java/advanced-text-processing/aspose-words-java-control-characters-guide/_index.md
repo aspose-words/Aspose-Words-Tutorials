@@ -12,12 +12,6 @@ url: /de/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nicht trennendes Leerzeichen java: Steuerzeichen meistern mit Aspose.Words für Java
 
 ## Einführung
@@ -235,11 +229,3 @@ A: Besuchen Sie die Aspose.Words‑Dokumentation und die offizielle API‑Refere
 **Zuletzt aktualisiert:** 2026-01-14  
 **Getestet mit:** Aspose.Words 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

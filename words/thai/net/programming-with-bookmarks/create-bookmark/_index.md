@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบุ๊กมาร์กในเอกสาร Word
 
 ## การแนะนำ
@@ -142,14 +136,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.CreateBookmark.pdf", options);
 ### ฉันจะมั่นใจได้อย่างไรว่าบุ๊กมาร์กปรากฏอย่างถูกต้องใน PDF?
 
 ให้แน่ใจว่าได้กำหนด `BookmarksOutlineLevels` อย่างถูกต้องใน `PdfSaveOptions`. วิธีนี้จะช่วยให้แน่ใจว่าบุ๊กมาร์กจะรวมอยู่ในโครงร่างของ PDF
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

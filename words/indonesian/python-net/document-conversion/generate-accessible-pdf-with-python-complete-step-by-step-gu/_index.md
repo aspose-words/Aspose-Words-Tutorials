@@ -68,10 +68,6 @@ title: Buat PDF yang Aksesibel dengan Python – Panduan Lengkap Langkah demi La
 url: /id/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan PDF yang Aksesibel dengan Python – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah membutuhkan untuk **menghasilkan PDF yang aksesibel** dari dokumen Word tetapi tidak yakin bagaimana memenuhi standar PDF/UA? Anda tidak sendirian. Di banyak industri—pemerintahan, pendidikan, keuangan—membuat PDF yang benar‑benar aksesibel bukan pilihan, melainkan keharusan hukum. Untungnya, Aspose.Words for Python memudahkan **membuat PDF aksesibel** dengan hanya beberapa baris kode.
@@ -277,8 +273,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Optimalkan Bookmark PDF Menggunakan Aspose.Words untuk Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Manipulasi PDF Lanjutan dengan Aspose.Words untuk Python: Panduan Komprehensif](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Manipulasi PDF Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

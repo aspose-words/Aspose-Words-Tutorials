@@ -84,10 +84,6 @@ title: Převod DOCX na Markdown – Kompletní Java tutoriál
 url: /cs/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert DOCX to Markdown – Complete Java Tutorial
 
 Už jste se někdy zamýšleli, jak **převést DOCX na Markdown** bez ztráty obrázků, které jsou uvnitř vašich souborů Word? Nejste v tom sami. V mnoha projektech — generátory dokumentace, pipeline pro statické stránky nebo jen zálohování zpráv — vývojáři potřebují spolehlivý způsob, jak převést `.docx` na čistý Markdown a zachovat každou vloženou grafiku.
@@ -256,8 +252,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

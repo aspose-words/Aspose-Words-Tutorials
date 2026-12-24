@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή ενότητας
 
 ## Εισαγωγή
@@ -55,7 +49,6 @@ Document doc = new Document("input.docx");
 doc.FirstSection.Remove();
 ```
 
-
 ## Σύναψη
 
 Η διαχείριση εγγράφων Word μέσω προγραμματισμού μπορεί να σας εξοικονομήσει πολύ χρόνο και προσπάθεια. Με το Aspose.Words για .NET, εργασίες όπως η διαγραφή ενοτήτων γίνονται πανεύκολες. Θυμηθείτε να εξερευνήσετε την εκτεταμένη [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για να ξεκλειδώσετε ακόμη πιο ισχυρές λειτουργίες. Καλή κωδικοποίηση!
@@ -76,14 +69,3 @@ doc.FirstSection.Remove();
 
 ### Πού μπορώ να βρω βοήθεια αν αντιμετωπίσω προβλήματα;
 Μπορείτε να λάβετε υποστήριξη από την κοινότητα Aspose [εδώ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

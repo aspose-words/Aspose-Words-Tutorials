@@ -51,10 +51,6 @@ title: Cómo crear un gráfico circular en Word y guardarlo como PNG
 url: /es/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un gráfico de pastel en Word y guardarlo como PNG
 
 Si necesitas **crear gráficos de pastel** dentro de un archivo Microsoft Word, esta guía te muestra exactamente cómo hacerlo con Java. También aprenderás cómo **agregar series de datos** al gráfico y **guardar el gráfico como PNG** para que la visualización pueda reutilizarse fuera de Word.
@@ -167,8 +163,6 @@ Copia la siguiente clase en tu proyecto, ajusta las rutas de archivo y ejecútal
 3. **Guardar el gráfico como PNG** (`radial.png`).
 4. Persistir el archivo Word modificado como `output.docx`.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -176,8 +170,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear un gráfico de columnas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Crear gráfico de dispersión en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

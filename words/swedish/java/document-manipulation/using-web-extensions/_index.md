@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda webbtillägg i Aspose.Words för Java
-
 
 ## Introduktion till användning av webbtillägg i Aspose.Words för Java
 
@@ -112,14 +105,3 @@ Testning och förhandsgranskning av webbtillägg i ditt dokument kan göras geno
 ### Hur kan jag hitta mer information och resurser om hur man använder webbtillägg i Aspose.Words för Java?
 
 För detaljerad dokumentation och resurser om hur man använder webbtillägg i Aspose.Words för Java kan du se Aspose-dokumentationen på [här](https://reference.aspose.com/words/java/)Den ger djupgående information, exempel och riktlinjer för att arbeta med webbtillägg för att förbättra dokumentets funktionalitet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

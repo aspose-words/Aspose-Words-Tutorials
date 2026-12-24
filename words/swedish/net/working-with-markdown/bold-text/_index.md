@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fet text
 
 ## Introduktion
@@ -78,14 +72,3 @@ Aspose.Words erbjuder ett brett utbud av textformateringsalternativ som teckenst
 
 ### Behöver jag en licens för att använda Aspose.Words?
 Du kan använda Aspose.Words med en gratis provperiod eller en tillfällig licens, men för full funktionalitet rekommenderas en köpt licens. Kolla in [köpa](https://purchase.aspose.com/buy) sidan för mer information.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -88,23 +88,11 @@ og_description: Sehen Sie, wie man programmgesteuert Kommentare hinzufügt und i
 og_image_alt: Screenshot, der ein Word‑Dokument mit formatiertem Kommentartext zeigt, erstellt mit Aspose.Words für .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierten Stil auf Kommentartext in Word‑Dokumenten mit Aspose.Words für .NET anwenden
 Dieses Tutorial zeigt, wie man Aspose.Words für .NET verwendet, um programmgesteuert Kommentare zu einer Word‑Datei hinzuzufügen und anschließend einen benutzerdefinierten Absatzstil auf jeden Kommentarabsatz anzuwenden. Durch das Stylen des Kommentartexts können Sie sicherstellen, dass alle Anmerkungen Ihrer Unternehmensmarke entsprechen, ohne manuelle Formatierung. Das Beispiel behandelt das Erstellen von Kommentaren, das Definieren eines Stils und das Zuweisen dieses Stils zu jedem Kommentarblock.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -147,12 +135,3 @@ A: Es gibt jeden `Comment`‑Knoten im Dokumentbaum zurück, einschließlich ver
 
 **Q: Wenn ich den Code mehrmals auf demselben Dokument ausführe, werden dann doppelte "BrandComment"‑Stile erstellt?**  
 A: Nein, `document.Styles.Add` erstellt einen Stil nur, wenn ein Stil mit diesem Namen noch nicht existiert; spätere Durchläufe verwenden den bereits vorhandenen "BrandComment"‑Stil wieder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

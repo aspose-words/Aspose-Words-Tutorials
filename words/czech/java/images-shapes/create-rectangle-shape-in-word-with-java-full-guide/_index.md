@@ -24,10 +24,6 @@ title: Vytvořte obdélníkový tvar ve Wordu pomocí Javy – kompletní průvo
 url: /cs/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obdélníkového tvaru ve Wordu pomocí Javy – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit obdélníkový tvar** v dokumentu Word, ale nevedeli ste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku, když poprvé zkusí programově kreslit grafiku ve Wordu. Dobrá zpráva? S Aspose.Words pro Java můžete během několika sekund vložit obdélník na stránku, přidat mu pěkný stín a soubor uložit. V tomto tutoriálu vás provedeme přesně **jak přidat stín**, **nastavit barvu stínu** a **vytvořit Word dokument** od nuly.
@@ -213,8 +209,3 @@ Nyní, když víte **jak přidat stín**, můžete prozkoumat související tém
 * **Jak nastavit barvu stínu** pro textové běhy — dává nadpisům jemný nádech.
 * **Vytvořit Word dokument** s tabulkami a obrázky — kombinujte tvary s dalším obsahem.
 * **Jak vytvořit animaci tvaru** pomocí vestavěných funkcí Wordu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

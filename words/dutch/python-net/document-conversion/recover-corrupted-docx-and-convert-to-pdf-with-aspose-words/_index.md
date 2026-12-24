@@ -67,10 +67,6 @@ title: Herstel corrupte DOCX en converteer naar PDF met Aspose.Words (Python)
 url: /nl/python/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herstel Beschadigde DOCX en Converteer naar PDF met Aspose.Words (Python)
 
 Heb je ooit **corrupt DOCX** bestanden moeten **herstellen** die weigeren te openen in Word? Je bent niet alleen—kapotte documenten komen vaker voor dan we zouden willen, vooral bij geautomatiseerde pipelines of gebruikersuploads. In deze tutorial laten we je zien hoe je een beschadigde DOCX kunt redden, vervolgens **DOCX naar PDF converteren**, **schaduw op een vorm toepassen**, **DOCX opslaan als Markdown**, en tenslotte **vergelijkingen exporteren naar LaTeX**—alles met één net Python‑script.
@@ -304,8 +300,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Corrupt DOCX herstellen & Word naar Markdown converteren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Corrupt DOCX herstellen – Openen & laden Word‑document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Hoe LaTeX exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

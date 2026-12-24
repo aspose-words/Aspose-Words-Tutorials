@@ -22,10 +22,6 @@ title: Enregistrer le docx en txt – Exporter les équations en LaTeX avec Aspo
 url: /fr/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer docx en txt – Exporter les équations Word vers LaTeX avec Aspose.Words
 
 Vous avez déjà eu besoin de **enregistrer docx en txt** mais vous êtes tombé sur un mur lorsque votre document contient Office Math ? Vous n'êtes pas seul. La plupart des développeurs supposent qu'une exportation en texte brut supprimera simplement tout, mais les équations disparaissent, vous laissant avec un désordre illisible.  
@@ -168,8 +164,3 @@ Nous vous avons montré comment **save docx as txt** tout en préservant chaque 
 Si vous cherchez à **convert docx to txt** pour un traitement en aval, ou si vous avez simplement besoin de **how to export equations** pour un article scientifique, cette méthode est à la fois fiable et facile à étendre. Ensuite, vous pourriez explorer **how to export math** vers d'autres langages de balisage (MathML, ASCIIMath) ou combiner la sortie TXT avec un générateur de site statique pour des sites de documentation.
 
 Bon codage, et que vos conversions soient sans erreur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

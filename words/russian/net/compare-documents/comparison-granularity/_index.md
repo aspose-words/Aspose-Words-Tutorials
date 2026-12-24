@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сравнение детализации в документе Word
 
 Ниже приведено пошаговое руководство по объяснению исходного кода C#, в котором используется функция сравнения детализации в текстовом документе Aspose.Words для .NET.
@@ -115,14 +109,3 @@ A: Aspose.Words для .NET предоставляет три уровня де�
 #### В: Как можно интерпретировать результаты сравнения с детализацией на уровне символов?
 
 A: При детализации на уровне символов каждый символ в сравниваемых документах анализируется на предмет различий. Результаты сравнения покажут изменения на уровне отдельных символов, включая добавления, удаления и модификации.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

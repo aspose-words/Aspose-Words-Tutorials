@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة مستند Markdown
 
 ## مقدمة
@@ -99,14 +93,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح للمطورين بإن�
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل مع Aspose.Words لـ .NET؟
 
 يمكنك الحصول على الدعم من منتديات مجتمع Aspose [هنا](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

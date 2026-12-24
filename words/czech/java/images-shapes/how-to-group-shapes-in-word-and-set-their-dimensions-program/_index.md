@@ -53,10 +53,6 @@ title: Jak seskupit tvary ve Wordu a nastavit jejich rozměry programově
 url: /cs/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak seskupit tvary ve Wordu a programově nastavit jejich rozměry
 
 Pokud potřebujete **jak seskupit tvary ve Wordu** a ovládat jejich přesnou velikost, tento návod vám ukáže kompletní, spustitelné řešení. Pomocí Aspose.Words pro Java můžete vytvořit obdélník, elipsu, přidat je do `GroupShape` a poté **jak nastavit rozměry tvaru**, například šířku a výšku, v jediném souboru DOCX.
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

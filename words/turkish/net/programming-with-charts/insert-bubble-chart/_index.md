@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine Baloncuk Grafiği Ekle
 
 ## giriiş
@@ -114,14 +108,3 @@ Kesinlikle. Bu kılavuz C# kullanırken, Aspose.Words for .NET, VB.NET gibi diğ
 ### Aspose.Words for .NET için daha fazla öğretici ve desteği nerede bulabilirim?
 
 Daha fazla eğitim ve destek için şurayı ziyaret edin: [Aspose.Words destek forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Cách dịch DOCX sang tiếng Pháp và tự động hoá việc dịch 
 url: /vi/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách dịch DOCX sang tiếng Pháp và tự động hoá việc dịch tài liệu
 
 Nếu bạn cần **translate DOCX to French**, hướng dẫn này cho bạn một giải pháp hoàn chỉnh, end‑to‑end sử dụng Aspose.Words. Bạn cũng sẽ thấy cách **write summary to file** với OpenAI, cung cấp cho bạn một script duy nhất có thể tự động dịch và tóm tắt tài liệu.
@@ -256,8 +252,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Tóm tắt văn bản & Dịch Java với Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
 - [Tóm tắt & Dịch AI trong Python: Hướng dẫn Aspose.Words và OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [Cách tạo tệp văn bản thuần với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

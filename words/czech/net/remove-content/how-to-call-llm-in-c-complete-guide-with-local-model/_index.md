@@ -22,10 +22,6 @@ title: Jak volat LLM v C# – Kompletní průvodce s lokálním modelem
 url: /cs/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak volat LLM v C# – Kompletní průvodce s lokálním modelem
 
 Už jste se někdy zamýšleli **jak volat LLM** z .NET aplikace, aniž byste odesílali data do cloudu? Nejste v tom sami. Mnoho vývojářů chce mít své promptové texty a dokumenty on‑premise, zejména když pracují s citlivým obsahem. V tomto tutoriálu projdeme reálný scénář: použití samohostovaného LLM endpointu k přepsání Word dokumentu, odstranění veškerého obsahu, úpravě souboru a nakonec **jak uložit docx** zpět na disk.
@@ -182,8 +178,3 @@ Každé z těchto rozšíření staví na základním vzoru, který jsme probral
 V tomto průvodci jsme pokryli **jak volat llm** z C# pomocí samohostovaného endpointu, ukázali **použití lokálního llm**, představili správný způsob **odstranění veškerého obsahu** z Word souboru, vysvětlili **jak upravit word** programově a uzavřeli vše jasným příkladem **jak uložit docx**. Kompletní, spustitelný vzor je připraven k vložení do libovolného .NET projektu a vysvětlení poskytují „proč“ za každým krokem – abyste mohli ladit, rozšiřovat nebo upravovat s jistotou.
 
 Vyzkoušejte to, experimentujte s různými promptami a nechte lokální LLM udělat těžkou práci ve vašich pipelinech pro automatizaci dokumentů. Pokud narazíte na problémy, sekce s řešením by vám měla nasměrovat správným směrem. Šťastné kódování a užívejte si sílu on‑prem LLM!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

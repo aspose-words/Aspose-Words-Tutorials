@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum létrehozása
-
 
 A dokumentumkészítés a szövegszerkesztés és a dokumentumfeldolgozás alapvető aspektusa. Az Aspose.Words for Python átfogó oktatóanyagokat kínál a dokumentumkészítéshez, lehetővé téve a fejlesztők számára, hogy hatékonyan és programozottan készítsenek professzionális dokumentumokat.
 
@@ -36,13 +29,3 @@ Dinamikus Word-dokumentumok létrehozása Python használatával az Aspose.Words
 
 ### [PDF/UA kompatibilis dokumentumok létrehozása az Aspose.Words Python segítségével – Teljes útmutató](./create-pdfua-compliant-documents-with-aspose-words-python-fu/)
 PDF/UA szabványnak megfelelő dokumentumok létrehozása Pythonban az Aspose.Words használatával, részletes lépésekkel és példákkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

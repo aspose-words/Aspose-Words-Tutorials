@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit ruštinu jako výchozí jazyk pro úpravy
 
 ## Zavedení
@@ -122,15 +116,3 @@ Ano, můžete nastavit jakýkoli jazyk podporovaný službou Aspose.Words přiř
 ### Jak mohu získat podporu pro Aspose.Words pro .NET?
 
 Podporu můžete získat od [Podpora Aspose](https://forum.aspose.com/c/words/8) fórum, kde můžete klást otázky a získat pomoc od komunity a vývojářů Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

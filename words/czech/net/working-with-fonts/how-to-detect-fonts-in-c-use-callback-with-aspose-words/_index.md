@@ -23,10 +23,6 @@ title: Jak detekovat fonty v C# – Použijte zpětné volání s Aspose.Words
 url: /cs/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak detekovat písma v C# – Použití callbacku s Aspose.Words
 
 Už jste někdy potřebovali **jak detekovat písma** v dokumentu Word programově a přemýšleli, proč některé znaky po konverzi vypadají divně? Nejste v tom sami. V mnoha reálných projektech—generátorech faktur, exportérech reportů nebo dávkových zpracovacích pipelinech—chybějící písma způsobují tiché problémy s rozvržením, které je těžké ladit.  
@@ -305,8 +301,3 @@ No missing fonts detected.
 ## Závěr
 
 Prošli jsme **jak detekovat písma** v dokumentu Word pomocí připojení vlastního warning callbacku do Aspose.Words. Přístup je nenáročný, vyžaduje
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

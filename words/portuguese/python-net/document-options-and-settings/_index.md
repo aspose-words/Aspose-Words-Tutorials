@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opções e configurações do documento
-
 
 ## Introdução às opções e configurações de documentos nos tutoriais do Aspose.Words
 
@@ -74,13 +67,3 @@ Aprenda a habilitar o modo de recuperação para restaurar documentos Word corro
 
 ### [Como recuperar arquivos docx corrompidos em Python com Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Aprenda como recuperar arquivos docx corrompidos em Python usando Aspose.Words. Este guia também mostra como recuperar um arquivo Word corrompido e carregar o documento Word com opções de recuperação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

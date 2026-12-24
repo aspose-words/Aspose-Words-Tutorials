@@ -22,10 +22,6 @@ title: تحويل docx إلى pdf – دليل شامل للـ PDF القابل�
 url: /ar/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل docx إلى pdf – دليل كامل لإنشاء ملفات PDF قابلة للوصول
 
 هل احتجت يومًا إلى **convert docx to pdf** لكن لم تكن متأكدًا أي واجهة برمجة تطبيقات ستوفر لك ناتجًا قابلًا للوصول حقًا؟ لست وحدك. في العديد من مشاريع الشركات يجب أن يجتاز ملف PDF تحقق PDF/UA، وإلا سيفشل في تدقيقات الوصول.  
@@ -186,8 +182,3 @@ PDF is UA‑compliant ✅
 هل أنت مستعد للخطوة التالية؟ جرّب **export docx to pdf** مع إضافة علامات مائية، أو استكشف Aspose.Words API لدمج ملفات Word متعددة في ملف PDF واحد قابل للوصول. الاحتمالات لا حصر لها، ومع الأساس الذي وضعناه هنا ستتمكن من مواجهة أي تحدٍ في توليد PDF.
 
 برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتب جميع قواعد CSS في ملف واحد
 
 ## مقدمة
@@ -98,15 +92,3 @@ doc.Save(dataDir + "WorkingWithHtmlFixedSaveOptions.WriteAllCssRulesInSingleFile
 
 ### أين يمكنني العثور على المزيد من الموارد حول Aspose.Words لـ .NET؟
 تحقق من [التوثيق](https://reference.aspose.com/words/net/) للحصول على أدلة شاملة ومراجع API.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

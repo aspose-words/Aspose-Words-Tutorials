@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování obsahu v Aspose.Words pro Javu
-
 
 ## Úvod do generování obsahu v Aspose.Words pro Javu
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 Nyní máte v dokumentu přizpůsobený obsah s upravenými zarážkami tabulátoru pro zarovnání čísel stránek.
 
-
 ## Závěr
 
 V tomto tutoriálu jsme prozkoumali, jak generovat obsah (TOC) pomocí Aspose.Words pro Javu, výkonné knihovny pro práci s dokumenty Wordu. Dobře strukturovaný obsah je nezbytný pro organizaci a navigaci v dlouhých dokumentech a Aspose.Words poskytuje nástroje pro snadné vytváření a úpravu obsahu.
@@ -108,14 +100,3 @@ Chcete-li do obsahu zahrnout více úrovní, můžete upravit pole Obsah a zadat
 ### Mohu změnit pozice zarážek tabulátoru u konkrétních položek obsahu?
 
 Ano, jak je znázorněno ve výše uvedeném příkladu kódu, můžete změnit pozice zarážek tabulátoru pro konkrétní položky obsahu iterací odstavců a odpovídající úpravou zarážek tabulátoru.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 比较文档的差异
 
 ## 介绍
@@ -39,9 +33,7 @@ import java.util.Date;
 
 确保这些包正确添加到您的项目依赖项中。
 
-
 在本节中，我们将把该过程分解为简单的步骤。
-
 
 ## 步骤 1：设置您的文档
 
@@ -59,7 +51,6 @@ builder.writeln("This is the edited document.");
 
 这将在内存中创建两个包含基本内容的文档。您也可以使用以下方式加载现有的 Word 文档： `new Document("path/to/document。docx")`.
 
-
 ## 步骤 2：检查现有修订
 
 Word 文档中的修订表示已跟踪的修订。在比较之前，请确保两个文档均不包含预先存在的修订：
@@ -72,7 +63,6 @@ if (doc1.getRevisions().getCount() == 0 && doc2.getRevisions().getCount() == 0) 
 
 如果存在修订，您可能需要在继续之前接受或拒绝它们。
 
-
 ## 步骤3：比较文档
 
 使用 `compare` 方法查找差异。此方法比较目标文档（`doc2`) 与源文档 (`doc1`):
@@ -84,7 +74,6 @@ doc1.compare(doc2, "AuthorName", new Date());
 这里：
 - AuthorName 是进行更改的人员的姓名。
 - 日期是比较时间戳。
-
 
 ## 步骤4：流程修订
 
@@ -100,7 +89,6 @@ for (Revision r : doc1.getRevisions()) {
 
 此循环提供有关每次修订的详细信息，例如更改的类型和受影响的文本。
 
-
 ## 步骤 5：接受所有修订
 
 如果您想要源文档（`doc1`) 匹配目标文档 (`doc2`），接受所有修订：
@@ -110,7 +98,6 @@ doc1.getRevisions().acceptAll();
 ```
 
 此更新 `doc1` 以反映所做的所有更改 `doc2`。
-
 
 ## 步骤6：保存更新后的文档
 
@@ -129,7 +116,6 @@ if (doc1.getRevisions().getCount() == 0) {
 }
 ```
 
-
 ## 步骤 7：验证文档相等性
 
 为了确保文档相同，请比较其文本：
@@ -141,7 +127,6 @@ if (doc1.getText().trim().equals(doc2.getText().trim())) {
 ```
 
 如果文本匹配，恭喜您 - 您已成功比较和同步文档！
-
 
 ## 结论
 
@@ -163,14 +148,3 @@ if (doc1.getText().trim().equals(doc2.getText().trim())) {
 
 ### 其他编程语言是否也提供此功能？  
 是的，Aspose.Words 支持多种语言，包括 .NET 和 Python。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

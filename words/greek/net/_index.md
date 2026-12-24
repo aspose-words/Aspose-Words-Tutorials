@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words για οπτικά σεμινάρια .NET
  
 Το Aspose.Words για .NET προσφέρει μια εκτενή βιβλιοθήκη οπτικών εκπαιδευτικών βοηθημάτων που έχουν σχεδιαστεί για να βοηθήσουν τους προγραμματιστές να αξιοποιήσουν στο έπακρο τον χειρισμό εγγράφων στις εφαρμογές .NET που χρησιμοποιούν. Είτε είστε νέοι στο Aspose είτε θέλετε να βελτιώσετε τις δεξιότητές σας, αυτά τα αναλυτικά εκπαιδευτικά βοηθήματα καλύπτουν διάφορα θέματα, από τη δημιουργία και την επεξεργασία εγγράφων Word έως τη μετατροπή τους σε άλλες μορφές. Οι οπτικοί οδηγοί διευκολύνουν την κατανόηση πολύπλοκων διαδικασιών, αναλύοντάς τες σε απλά, εύκολα στην παρακολούθηση βήματα. Με κάθε εκπαιδευτικό βοηθήμα, θα αποκτήσετε τις απαραίτητες γνώσεις για την αποτελεσματική εφαρμογή της διαχείρισης εγγράφων στα έργα σας.
  
 Τα οπτικά σεμινάρια Aspose.Words για .NET καλύπτουν ένα ευρύ φάσμα περιπτώσεων χρήσης, όπως εισαγωγή εικόνων, πινάκων, πεδίων φόρμας και εφαρμογή αδειών χρήσης από διαφορετικές πηγές. Ακολουθώντας αυτά τα σεμινάρια, θα μάθετε γρήγορα πώς να αυτοματοποιείτε εργασίες εγγράφων Word και να τις ενσωματώνετε απρόσκοπτα στις εφαρμογές σας. Κάθε σεμινάριο έχει σχεδιαστεί για να παρέχει πρακτική μάθηση, διασφαλίζοντας ότι όχι μόνο κατανοείτε τη θεωρία αλλά και αποκτάτε πρακτική εμπειρία. Με σαφείς οδηγίες και οπτικές επιδείξεις, αυτά τα σεμινάρια αποτελούν έναν ανεκτίμητο πόρο για προγραμματιστές που επιθυμούν να βελτιώσουν τις δυνατότητές τους στην επεξεργασία εγγράφων.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Προσθήκη περιεχομένου χρησιμοποιώντας το Document Builder στο Aspose.Words για .NET ](./add-content-using-document-builder/)
 Μάθετε πώς να εισάγετε κείμενο, πίνακες, εικόνες και άλλα στοιχεία σε έγγραφα του Word μέσω προγραμματισμού χρησιμοποιώντας την κλάση Document Builder.
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="Δημιουργήστε ένα έγγραφο του Word με πίνακα χρησιμοποιώντας το Aspose.Words" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="Δημιουργήστε ένα έγγραφο Word πολλαπλών σελίδων με το Aspose.Words" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title="Δημιουργία εγγράφου Word με κινούμενη εικόνα σε .NET" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title="Δημιουργία εγγράφου Word με οριζόντιο κανόνα σε .NET" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο του Word" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title="Δημιουργήστε ένα έγγραφο του Word με το Aspose.Words για .NET" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title="Δημιουργήστε ένα έγγραφο του Word με πίνακα περιεχομένων σε .NET" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Εργασία με στυλ πίνακα και μορφοποίηση στο Aspose.Words για .NET](./working-with-table-styles-and-formatting/)
 Ανακαλύψτε πώς να δημιουργείτε, να μορφοποιείτε και να προσαρμόζετε πίνακες σε έγγραφα του Word, συμπεριλαμβανομένου του ορισμού περιγραμμάτων, στυλ και συμπλήρωσης κελιών.
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="Εφαρμογή περιγράμματος περιγράμματος σε έναν πίνακα στο Word" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="Εφαρμογή μορφοποίησης γραμμών σε έγγραφα του Word" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title="Τροποποίηση περιγραμμάτων πίνακα στο Word για .NET" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="Δημιουργήστε στυλιζαρισμένους πίνακες στο Word με το Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="Δημιουργία κελιού πίνακα Word με συμπλήρωση στο Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title="Δημιουργία στυλιζαρισμένου πίνακα σε έγγραφο Word για .NET" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="Δημιουργία εγγράφου Word με περιγράμματα πίνακα και σκίαση" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="Δημιουργία και μορφοποίηση πίνακα σε έγγραφο του Word" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="Δημιουργήστε έναν μορφοποιημένο πίνακα στο Word με το Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="Προσθήκη τίτλου και περιγραφής σε πίνακα στο Word" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Μορφοποίηση εγγράφων με Aspose.Words για .NET](./document-styling/)
 Κατανοήστε πώς να εφαρμόζετε διάφορες επιλογές μορφοποίησης σε παραγράφους, λίστες και στοιχεία εγγράφων για να βελτιώσετε την οπτική ελκυστικότητα των αρχείων Word σας.
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="Εφαρμογή περιγραμμάτων και σκίασης σε παράγραφο στο Aspose.Words" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="Δημιουργία και διαμόρφωση μορφοποίησης ενός εγγράφου Word στο Aspose.Words" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="Δημιουργήστε λίστες πολλαπλών επιπέδων στο Word με το Aspose.Words" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="Μορφοποίηση παραγράφων" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Εργασία με γραφήματα στο Aspose.Words για .NET](./working-with-charts/)
 Μάθετε να εισάγετε και να προσαρμόζετε διαφορετικούς τύπους γραφημάτων, όπως γραφήματα ράβδων, γραμμών και διασποράς, μέσα σε έγγραφα του Word.
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="Δημιουργήστε ένα έγγραφο με γραφήματα" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="Δημιουργήστε ένα γράφημα γραμμών στο Word" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="Εισαγωγή γραφήματος περιοχής σε έγγραφο του Word" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="Εισαγωγή γραφήματος φυσαλίδων στο Word" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="Εισαγωγή γραφήματος στηλών στο Word" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="Δημιουργία γραφήματος διασποράς λέξεων" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="Εισαγωγή ενός απλού γραφήματος στηλών στο Word" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Εργασία με γραμματοσειρές στο Aspose.Words για .NET](./font-styling/)
 Εξερευνήστε λειτουργίες που σχετίζονται με τις γραμματοσειρές, όπως στυλ γραμματοσειράς, διάστιχο, σημάδια έμφασης και άλλες ρυθμίσεις τυπογραφίας σε έγγραφα του Word.
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="Δημιουργία μορφοποίησης γραμματοσειράς στο Word" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="Λήψη απόστασης γραμματοσειράς σε έγγραφο Word" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="Ορισμός σημαδιού έμφασης σε έγγραφο του Word" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Εργασία με πεδία φόρμας στο Aspose.Words για .NET](./working-with-form-fields/)
 Μάθετε πώς να εισάγετε και να διαχειρίζεστε πεδία φόρμας, όπως εισαγωγή κειμένου, αναπτυσσόμενες λίστες και πλαίσια ελέγχου μέσα σε έγγραφα του Word.
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="Εισαγωγή πεδίου φόρμας συνδυαστικού πλαισίου σε έγγραφο του Word" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Εργασία με κεφαλίδες και υποσέλιδα στο Aspose.Words για .NET](./header-footer-formatting/)
 Μάθετε πώς να δημιουργείτε και να χειρίζεστε κεφαλίδες και υποσέλιδα, συμπεριλαμβανομένης της προσθήκης εικόνων, αριθμών σελίδων και κειμένου.
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="Δημιουργία εγγράφου Word με κεφαλίδα και υποσέλιδο" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="Εισαγωγή εικόνας στην κεφαλίδα εγγράφου του Word" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Εργασία με Ενότητες στο Aspose.Words για .NET](./document-sections/)
 Κατανοήστε τον τρόπο δομής εγγράφων σε ενότητες, επιτρέποντας διαφορετικές κεφαλίδες, υποσέλιδα και στυλ μορφοποίησης.
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="Προσθήκη νέας ενότητας σε έγγραφο του Word" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="Προσθήκη και προσθήκη περιεχομένου σε προκαταρκτικά έγγραφα του Word" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Εργασία με σχήματα στο Aspose.Words για .NET](./working-with-shapes/)
 Ανακαλύψτε πώς να εισάγετε και να χειρίζεστε διάφορα σχήματα, συμπεριλαμβανομένων ομαδοποιημένων σχημάτων και προκαθορισμένων σχεδίων, σε έγγραφα του Word.
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="Δημιουργία σχήματος ομάδας σε έγγραφο του Word" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="Εισαγωγή σχημάτων σε έγγραφα του Word" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Εργασία με υδατογράφημα στο Aspose.Words για .NET](./working-with-watermark)
 Μάθετε να προσθέτετε υδατογραφήματα κειμένου και εικόνας σε έγγραφα του Word για λόγους εμπορικής προβολής ή ασφάλειας.
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="Προσθήκη υδατογραφήματος κειμένου σε έγγραφο του Word" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Εκπαιδευτικά σεμινάρια
 | Τίτλος | Περιγραφή |
@@ -233,13 +104,3 @@
 | [Επεξεργασία κειμένου με Txtsaveoptions](./programming-with-txtsaveoptions/) | Μάθετε πώς να προγραμματίζετε με επιλογές αποθήκευσης αρχείων κειμένου στο Aspose.Words για .NET. Μάθετε πώς να καθορίζετε κωδικοποίηση, να μορφοποιείτε κείμενο, να διαχειρίζεστε αλλαγές γραμμής και πολλά άλλα με αναλυτικά σεμινάρια και δείγματα κώδικα σε C#. |  
 | [Βασικές μετατροπές](./basic-conversions/) | Μάθετε βασικές μετατροπές με το Aspose.Words για .NET. Μετατρέψτε εύκολα έγγραφα Word σε άλλες μορφές όπως PDF, HTML, RTF και άλλα. |  
 | [Επεξεργασία κειμένου με Fileformat](./programming-with-fileformat/) | Μάθετε πώς να εργάζεστε με μορφές αρχείων στο Aspose.Words για .NET. Τα εκπαιδευτικά σεμινάρια σας καθοδηγούν στις διάφορες λειτουργίες, όπως η ανίχνευση μορφής αρχείου και η μετατροπή μεταξύ μορφών. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

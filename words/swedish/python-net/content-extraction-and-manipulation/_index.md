@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Innehållsutvinning och manipulation
 
 ## Introduktion till innehållsutvinning och manipulation i Aspose.Words handledningar
@@ -48,13 +42,3 @@ Lär dig avancerade sök- och ersättningstekniker i Word-dokument med Aspose.Wo
 Lär dig hur du effektivt tar bort och förfinar innehåll i Word-dokument med Aspose.Words för Python. Steg-för-steg-guide med exempel på källkod.
 ### [Hur du anger en återuppringningsfunktion för export av bilder från DOCX](./how-to-set-callback-for-exporting-images-from-docx/)
 Lär dig hur du konfigurerar en återuppringningsfunktion för att exportera bilder från DOCX-filer med Aspose.Words för Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

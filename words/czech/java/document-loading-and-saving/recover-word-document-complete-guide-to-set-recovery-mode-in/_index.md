@@ -22,10 +22,6 @@ title: Obnovení Word dokumentu – Kompletní průvodce nastavením režimu obn
 url: /cs/java/document-loading-and-saving/recover-word-document-complete-guide-to-set-recovery-mode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovit Word dokument – Kompletní průvodce nastavením režimu obnovy v Javě
 
 Už jste někdy zírali na **poškozený .docx** soubor a přemýšleli, jestli je ještě možné zachránit jeho obsah? To je častý noční můra pro každého, kdo pracuje s Word dokumenty programově. Dobrá zpráva? **Obnovit Word dokument** můžete jednoduše nastavením správného režimu obnovy. V tomto tutoriálu vás provedeme přesně tím, jak **nastavit režim obnovy** pomocí Aspose.Words pro Java, zachytit případná varování a získat použitelný dokument.
@@ -256,8 +252,3 @@ Ukázali jsme, jak **recover word document** soubory v Javě správným **set re
 Chcete jít dál? Zkuste kombinovat tuto techniku s dávkovým procesorem, který prohledá složku s DOCX soubory, zaznamená všechna varování do CSV a přesune neobnovitelné soubory do karantény. Nebo prozkoumejte bohatší funkce Aspose.Words — jako je extrakce textu, konverze do PDF nebo programové opravy běžných problémů, jako jsou chybějící styly.
 
 Máte-li otázky, napište do komentářů níže nebo se podívejte do dokumentace Aspose.Words pro Javu, kde najdete podrobnější informace o `RecoveryMode` a `WarningInfo`. Šťastné programování a ať jsou vaše dokumenty vždy obnovitelné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

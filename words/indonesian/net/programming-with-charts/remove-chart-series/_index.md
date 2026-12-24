@@ -60,23 +60,11 @@ og_description: Panduan langkah demi langkah untuk menghapus satu seri data dari
 og_image_alt: Panduan yang menunjukkan cara menghapus satu seri data tertentu dari diagram kolom dalam Word document menggunakan Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Seri Diagram dari Word Document Menggunakan Aspose.Words
 Tutorial ini menunjukkan cara membuat Word document, menambahkan diagram kolom dengan DocumentBuilder, dan kemudian menghapus satu seri data tertentu dari diagram tersebut menggunakan metode ChartSeriesCollection.RemoveAt. Pada akhir tutorial, Anda akan memiliki dokumen yang tersimpan dengan seri yang tidak diinginkan dihapus, memberi Anda kontrol yang tepat atas konten diagram langsung dari kode .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: Kode ini bekerja untuk tipe diagram apa pun yang mendukung koleksi `Series`; 
 
 **Q: Jika saya menghapus satu-satunya seri dalam diagram, apakah diagram tetap akan disimpan dengan benar?**  
 A: Diagram dengan nol seri masih merupakan `Shape` yang valid dan akan disimpan, tetapi akan muncul kosong dalam dokumen hasil.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

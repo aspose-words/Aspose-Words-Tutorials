@@ -23,10 +23,6 @@ title: Jak zapisać PDF z DOCX przy użyciu Aspose.Words – Przewodnik krok po 
 url: /pl/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-docx-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać PDF z DOCX przy użyciu Aspose.Words – Kompletny poradnik
 
 Zastanawiałeś się kiedyś **jak zapisać PDF** z dokumentu Word bez utraty układu pływających kształtów? Nie jesteś jedyny. W wielu projektach — generatorach faktur, eksporterach raportów czy prostych archiwizatorach dokumentów — programiści potrzebują niezawodnego sposobu konwersji DOCX do PDF, zachowując dokładnie taki sam wygląd jak w Wordzie.
@@ -191,8 +187,3 @@ Gotowy na kolejne wyzwanie? Spróbuj eksportować do innych formatów (np. HTML,
 Miłego kodowania i niech Twoje PDF‑y zawsze wyglądają dokładnie tak, jak tego oczekujesz! 
 
 ![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

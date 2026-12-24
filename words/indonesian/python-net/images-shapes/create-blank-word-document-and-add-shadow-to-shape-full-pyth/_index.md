@@ -61,10 +61,6 @@ title: Buat Dokumen Word Kosong dan Tambahkan Bayangan pada Bentuk – Panduan P
 url: /id/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Word Kosong dan Tambahkan Bayangan ke Bentuk – Panduan Python Lengkap
 
 Pernahkah Anda perlu **create blank word document** dari awal dan kemudian membuat sebuah bentuk menonjol dengan bayangan halus? Anda tidak sendirian. Baik Anda sedang membangun mesin templating atau hanya membuat prototipe laporan, menguasai cara menambahkan bayangan ke bentuk dapat memberikan file Word Anda sentuhan profesional.
@@ -264,8 +260,3 @@ Masing‑masing topik ini dibangun di atas konsep inti yang dibahas di sini, jad
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

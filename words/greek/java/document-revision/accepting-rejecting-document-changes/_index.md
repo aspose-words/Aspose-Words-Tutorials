@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποδοχή και Απόρριψη Αλλαγών σε Έγγραφα
-
 
 ## Εισαγωγή στο Aspose.Words για Java
 
@@ -102,14 +95,3 @@ doc.save("document_with_accepted_changes.docx");
 ### Πού μπορώ να βρω περισσότερες πληροφορίες και τεκμηρίωση για το Aspose.Words για Java;
 
 Για λεπτομερή τεκμηρίωση και παραδείγματα, επισκεφθείτε τη διεύθυνση [Aspose.Words για αναφορά API Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

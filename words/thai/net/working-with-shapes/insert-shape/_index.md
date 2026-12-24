@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกรูปร่างในเอกสาร Word โดยใช้ Aspose.Words
 คู่มือนี้สาธิตวิธีใช้ Aspose.Words สำหรับ .NET เพื่อแทรกและจัดการรูปร่าง เช่น กล่องข้อความ ในเอกสาร Word คุณจะได้เรียนรู้วิธีการวางตำแหน่งรูปร่างแบบสัมบูรณ์หรือแบบสัมพันธ์กัน ตั้งค่ามุมการหมุน และบันทึกเอกสารในรูปแบบ DOCX Transitional ISO 29500:2008 โดยใช้ `OoxmlSaveOptions`ตัวอย่างนี้ทำให้การทำงานกับรูปร่างในเอกสาร Word ง่ายขึ้น ช่วยให้นักพัฒนาสามารถสร้างเนื้อหาที่น่าสนใจได้อย่างง่ายดาย  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 1. ดาวน์โหลด Aspose.Words สำหรับ .NET:  
    รับเวอร์ชันล่าสุดของ Aspose.Words สำหรับ .NET จาก [หน้าดาวน์โหลด](https://releases-aspose.com/words/net/).  
@@ -46,12 +34,3 @@
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Create Load Options in Java – Detect Missing Fonts & How to Load DOCX
 url: /java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Load Options in Java – Detect Missing Fonts & How to Load DOCX
 
 Ever wondered how to **create load options** that not only read a DOCX but also tell you when a font is missing? You’re not the only one. Missing fonts can turn a perfectly‑styled document into a garbled mess, and spotting them early saves hours of debugging. In this tutorial we’ll walk through the exact steps to **detect missing fonts** while showing you **how to load DOCX** files with a custom warning callback.
@@ -177,8 +173,3 @@ Feel free to experiment: swap the `Document` constructor with a stream (`new Doc
 We showed you how to **create load options** in Java, set up a callback that **detects missing fonts**, and finally **load a DOCX** file safely. With just three concise steps you now have a reusable pattern that can be dropped into any Aspose.Words project.
 
 Got questions about other file formats or need help tweaking the callback for your specific environment? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamień tekst w tabeli
 
 ## Wstęp
@@ -111,14 +105,3 @@ Aspose.Words for .NET umożliwia zastępowanie tekstu różnymi obiektami, w tym
 
 ### A co jeśli tekst, który ma zostać zastąpiony, zawiera znaki specjalne?
 Znaki specjalne należy odpowiednio modyfikować lub obsługiwać za pomocą odpowiednich metod udostępnianych przez Aspose.Words dla .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

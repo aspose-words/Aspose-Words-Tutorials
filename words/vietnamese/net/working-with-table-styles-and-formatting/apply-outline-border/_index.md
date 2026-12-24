@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Đường viền phác thảo cho Bảng trong Word bằng Aspose.Words
 
 Aspose.Words for .NET là một thư viện mạnh mẽ để xử lý tài liệu Word. Ví dụ này minh họa cách định dạng bảng bằng cách áp dụng đường viền phác thảo, căn giữa bảng và thêm nền màu xanh lá cây nhạt vào các ô của bảng. Cho dù bạn đang làm việc với các tài liệu Word phức tạp hay cần kiểm soát chính xác định dạng, Aspose.Words đều đơn giản hóa quy trình. Nâng cao tài liệu Word của bạn theo chương trình với các tính năng mạnh mẽ và có thể tùy chỉnh được cung cấp bởi thư viện này.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 
 ### Điều kiện tiên quyết  
@@ -48,12 +35,3 @@ Aspose.Words for .NET là một thư viện mạnh mẽ để xử lý tài li�
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

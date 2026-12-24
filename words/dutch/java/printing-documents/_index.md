@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten afdrukken
-
 
 Als u de kracht van Aspose.Words voor Java wilt benutten om documenten naadloos af te drukken, bent u hier aan het juiste adres. In deze uitgebreide handleiding leiden we u door diverse tutorials waarmee u uw Java-documentafdrukoplossingen kunt maken, opmaken en aanpassen. 
 
@@ -39,13 +32,3 @@ Onthoud dat als u vragen hebt of verdere hulp nodig hebt, u gerust onze website 
 ## Zelfstudies voor het afdrukken van documenten
 ### [Documenten afdrukken in Aspose.Words voor Java](./printing-documents/)
 Leer hoe u documenten afdrukt met Aspose.Words voor Java. Stapsgewijze handleiding voor naadloos afdrukken in uw Java-applicaties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

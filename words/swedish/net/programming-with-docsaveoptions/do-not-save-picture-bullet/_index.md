@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara inte bildpunkten
 
 ## Introduktion
@@ -103,15 +97,3 @@ Ja, du kan få en gratis provperiod [här](https://releases.aspose.com/).
 
 ### Hur köper jag en licens för Aspose.Words för .NET?
 Du kan köpa en licens från [Aspose-butik](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

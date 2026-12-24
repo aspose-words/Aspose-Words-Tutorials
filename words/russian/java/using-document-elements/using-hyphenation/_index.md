@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование переносов в Aspose.Words для Java
-
 
 В мире обработки документов точность и эстетика играют важную роль. Когда дело доходит до создания документов на разных языках, переносы становятся решающим аспектом. Переносы гарантируют, что слова будут правильно разделены в конце строк, сохраняя читабельность и внешний вид документа. В этом уроке мы рассмотрим, как использовать переносы в Aspose.Words для Java для повышения качества ваших документов.
 
@@ -85,14 +78,3 @@ doc.save(outPath + "WorkingWithHyphenation.LoadHyphenationDictionaryForLanguage.
 ### 5. Как получить доступ к Aspose.Words для Java?
 
 Чтобы получить доступ к Aspose.Words для Java, [кликните сюда](https://purchase.aspose.com/buy). Испытайте мощь обработки документов в ваших приложениях Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

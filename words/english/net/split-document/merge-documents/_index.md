@@ -7,13 +7,6 @@ weight: 10
 url: /net/split-document/merge-documents/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Merge Word Documents
 
 ## Introduction
@@ -121,14 +114,3 @@ You can get support by visiting the [Aspose support forum](https://forum.aspose.
 ### Can I merge other file formats with Aspose.Words for .NET?
 
 Yes, Aspose.Words supports merging various file formats, including DOCX, PDF, and HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

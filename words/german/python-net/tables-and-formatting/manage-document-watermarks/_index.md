@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen und Formatieren von Wasserzeichen für eine ansprechendere Dokumentästhetik
-
 
 Wasserzeichen sind ein subtiles, aber wirkungsvolles Element in Dokumenten und verleihen ihnen Professionalität und Ästhetik. Mit Aspose.Words für Python können Sie ganz einfach Wasserzeichen erstellen und formatieren, um die visuelle Attraktivität Ihrer Dokumente zu steigern. Dieses Tutorial führt Sie Schritt für Schritt durch das Hinzufügen von Wasserzeichen zu Ihren Dokumenten mithilfe der Aspose.Words für Python-API.
 
@@ -154,14 +147,3 @@ Obwohl Wasserzeichen nicht vollständig geschützt werden können, können Sie s
 Ja, Aspose.Words für Python ist sowohl mit Windows- als auch mit Linux-Umgebungen kompatibel.
 
 Weitere Einzelheiten und umfassende API-Referenzen finden Sie in der Aspose.Words-Dokumentation: [Aspose.Words für Python-API-Referenzen](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με το μοντέλο τεχνητής νοημοσύνης της Google
 
 ## Εισαγωγή
@@ -134,15 +128,3 @@ multiDocumentSummary.Save(ArtifactsDir + "AI.AiSummarize.Multi.docx");
 
 ### Πού μπορώ να βρω περισσότερους πόρους για το Aspose.Words;
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για περισσότερα παραδείγματα και οδηγίες.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 접근성 있는 PDF 만들기 – 개발자를 위한 단계별 가이�
 url: /ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 접근성 PDF 만들기 – 완전 C# 튜토리얼
 
 사양서를 몇 시간씩 읽지 않고도 **접근성 PDF** 파일을 **만드는 방법**이 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 화면 읽기 프로그램 사용자를 위해 **PDF를 접근성 있게 만들** 필요가 있지만, API가 마치 미로처럼 느껴지곤 합니다.  
@@ -221,8 +217,3 @@ namespace AccessiblePdfDemo
 한 번 시도해보고 몇 개의 PDF를 깨뜨려 보세요. PDF/UA 검사를 빠르게 통과시키는 방법을 금방 알 수 있을 겁니다. 문제가 발생하면 `PdfValidator`의 오류 메시지는 대부분 명확하니 안내에 따라 수정하면 됩니다.
 
 **문서 파이프라인을 한 단계 끌어올릴 준비가 되셨나요?** 사용 사례를 댓글로 남기거나 접근성을 적용하려는 까다로운 PDF 스니펫을 공유해 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

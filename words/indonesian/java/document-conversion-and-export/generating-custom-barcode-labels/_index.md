@@ -76,10 +76,6 @@ url: /id/java/document-conversion-and-export/generating-custom-barcode-labels/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat label QR code Java menggunakan Aspose.Words
 
 Barcode sangat penting dalam aplikasi modern—baik Anda mengelola inventaris, mencetak tiket, atau membuat kartu identitas. Dalam tutorial ini Anda akan **membuat label QR code Java** dan menyematkannya langsung ke dalam dokumen Word menggunakan antarmuka `IBarcodeGenerator`. Kami akan membimbing Anda melalui setiap langkah, mulai dari menyiapkan lingkungan hingga menyisipkan gambar barcode, sehingga Anda dapat langsung menggunakan barcode dalam proyek Java Anda.
@@ -280,11 +276,3 @@ Dengan mengikuti langkah‑langkah di atas, Anda kini tahu cara **membuat gambar
 - [Buat PDF dari Word dengan Generasi Barcode – Aspose.Words untuk Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Simpan Word Sebagai PDF dengan Panduan Langkah demi Langkah Aspose Words Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Buat Dokumen Word Kosong di Java dengan Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

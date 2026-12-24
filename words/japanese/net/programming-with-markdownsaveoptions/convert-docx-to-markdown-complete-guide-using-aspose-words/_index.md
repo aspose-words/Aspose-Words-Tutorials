@@ -22,10 +22,6 @@ title: DOCX を Markdown に変換する – Aspose.Words を使用した完全�
 url: /ja/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を Markdown に変換 – Aspose.Words を使用した完全ガイド
 
 **DOCX を markdown に変換**したいと思ったことはありますか？しかし、すぐに LaTeX 対応の数式を出力できるライブラリがどれか分からない…という方は多いです。多くのドキュメントパイプラインでは、Word ファイルが真実の情報源となっており、最終的な出力は GitHub 上の markdown 形式で提供されます。  
@@ -221,8 +217,3 @@ class ConvertDemo
 次は何をしますか？GitHub Actions で自動化してドキュメントを同期させたり、`MarkdownSaveOptions`（例：`ExportHeadersAsHtml`）を試したり、Aspose.Words の PDF エクスポートを活用してマルチフォーマットのパイプラインを構築したりしてみてください。可能性は無限大です。これで開発者ツールキットに新たな武器が加わりました。
 
 コーディングを楽しんでください！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

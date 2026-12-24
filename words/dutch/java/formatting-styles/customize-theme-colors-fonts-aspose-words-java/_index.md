@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thema-kleuren en lettertypen aanpassen in Aspose.Words Java: een uitgebreide handleiding
 
 ## Invoering
@@ -182,14 +175,3 @@ Door themakleuren en lettertypen in Aspose.Words Java aan te passen, kunnen ontw
 - **Gratis proefperiode:** Probeer functies uit voordat u koopt [hier](https://releases.aspose.com/words/java/)
 - **Aanvraag tijdelijke licentie:** Test functies zonder beperkingen [hier](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** Krijg hulp en deel inzichten met andere gebruikers op [Aspose Forum](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Cara mengatur bayangan pada diagram Word dengan Aspose.Words untuk Java
 url: /id/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan bayangan pada diagram Word dengan Aspose.Words untuk Java
 
 Jika Anda membutuhkan **cara menambahkan bayangan pada diagram Word** dengan cepat, panduan ini menunjukkan langkah-langkah tepat menggunakan Aspose.Words untuk Java. Anda akan belajar cara **memuat dokumen Word**, mengambil diagram pertama, dan kemudian menerapkan efek bayangan serta border khusus.
@@ -229,8 +225,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

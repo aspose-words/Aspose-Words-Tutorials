@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία με κωδικό πρόσβασης σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 Τέλος, ας αποθηκεύσουμε το προστατευμένο έγγραφό μας σε έναν καθορισμένο κατάλογο.
 
-
 Χρησιμοποιήστε το `Save` μέθοδος για την αποθήκευση του εγγράφου σας. Δώστε τη διαδρομή όπου θέλετε να αποθηκεύσετε το έγγραφο μαζί με το όνομα αρχείου.
 
 ```csharp
@@ -119,15 +112,3 @@ doc.Save(dataDir + "DocumentProtection.PasswordProtection.docx");
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Words;
 
 Μπορείτε να βρείτε περισσότερη τεκμηρίωση στο [Σελίδα τεκμηρίωσης Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'خيارات حفظ PDF: تحويل DOCX إلى PDF مع وسوم الش
 url: /ar/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – تحويل DOCX إلى PDF وتصدير الأشكال كعلامات مضمنة
 
 هل تساءلت يومًا كيف يمكن لـ **pdf save options** أن تساعدك على **convert docx to pdf** مع الحفاظ على ترتيب الأشكال العائمة؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما تحتوي مستندات Word الخاصة بهم على صور أو صناديق نصية أو كائنات رسم تتقلب بعد التحويل.  
@@ -182,8 +178,3 @@ A: نعم. استخدم `pdfSaveOptions.setImageDpi(300)` (أو أي قيمة ت
 ---
 
 ![Diagram illustrating pdf save options in action](image.png "pdf save options diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

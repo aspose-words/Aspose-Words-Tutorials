@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabloyu İçeriğe Otomatik Olarak Uydur
 
 ## giriiş
@@ -109,14 +103,3 @@ Evet, ancak belgeyi değiştirmek için gerekli izinlere sahip olduğunuzdan emi
 
 ### Otomatik uyumun başarılı olup olmadığını nasıl anlarım?
 Kaydedilen belgeyi açın ve tablo düzenini kontrol edin. İçeriğe göre ayarlanmalıdır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

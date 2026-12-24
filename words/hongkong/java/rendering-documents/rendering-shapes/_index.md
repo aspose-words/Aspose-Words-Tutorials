@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中渲染形狀
-
 
 在文件處理和操作領域，Aspose.Words for Java 是一款出色的強大工具。它使開發人員能夠輕鬆地建立、修改和轉換文件。它的一個主要功能是能夠渲染形狀，這在處理複雜文件時非常有用。在本教學中，我們將逐步引導您完成在 Aspose.Words for Java 中渲染形狀的過程。
 
@@ -108,15 +101,3 @@ render.save(outPath + "RenderShape.RenderShapeAsEmf.emf", imageOptions);
 如有任何疑問或需要支持，請訪問 [Aspose.Words for Java 論壇](https://forum。aspose.com/).
 
 現在您已經掌握了使用 Aspose.Words for Java 渲染形狀，您就可以在文件處理專案中充分發揮這個多功能 API 的潛力了。編碼愉快！
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

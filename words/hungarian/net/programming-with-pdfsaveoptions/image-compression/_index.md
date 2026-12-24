@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képtömörítés PDF dokumentumban
 
 ## Bevezetés
@@ -119,7 +113,6 @@ Itt a kimeneti PDF neve `"WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf"
 
 PDF dokumentumok méretének csökkentése képek tömörítésével létfontosságú lépés a dokumentumok teljesítményének és tárolásának optimalizálásában. Az Aspose.Words for .NET segítségével hatékony eszközök állnak rendelkezésére a képtömörítés hatékony szabályozásához. Az ebben az oktatóanyagban ismertetett lépéseket követve biztosíthatja, hogy PDF dokumentumai kiváló minőségűek és tömörek legyenek. Akár alapvető, akár haladó tömörítésre van szüksége, az Aspose.Words rugalmasságot biztosít az Ön igényeinek kielégítésére.
 
-
 ## GYIK
 
 ### Mi a képtömörítés a PDF fájlokban?
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

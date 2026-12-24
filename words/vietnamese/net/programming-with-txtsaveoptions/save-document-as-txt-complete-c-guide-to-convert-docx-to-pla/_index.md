@@ -24,10 +24,6 @@ title: Lưu tài liệu dưới dạng TXT – Hướng dẫn C# toàn diện đ
 url: /vi/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng TXT – Hướng dẫn C# đầy đủ để chuyển DOCX sang văn bản thuần
 
 Bạn đã bao giờ cần **save document as txt** nhưng không chắc làm sao để giữ lại những công thức phiền phức không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cố **convert docx to txt** vì tính năng “Save As” tích hợp sẵn của Word hoặc làm hỏng công thức hoặc loại bỏ chúng hoàn toàn.  
@@ -184,8 +180,3 @@ Tiếp theo, bạn có thể khám phá việc đưa các tệp `.txt` đã tạ
 Có thêm câu hỏi về chuyển đổi tài liệu, giấy phép, hoặc xử lý batch? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ! 
 
 ![Screenshot of the C# code saving a DOCX as TXT](/images/save-document-as-txt.png "save document as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Word mentése Markdownként, egyenletek exportálása LaTeX‑be (Python)
 url: /hu/python/document-conversion/save-word-as-markdown-export-equations-to-latex-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése Markdownként, egyenletek exportálása LaTeX‑be (Python)
 
 Ha **Word mentése Markdownként**‑re van szükséged, miközben a komplex egyenletek érintetlenek maradnak, ez az útmutató pontosan megmutatja, hogyan. Megtanulod, hogyan **convert docx to markdown** és exportálni minden Office Math objektumot LaTeX‑ként, így a keletkező `.md` fájl bármely LaTeX‑matematikát támogató Markdown motorral megjeleníthető.
@@ -176,8 +172,3 @@ Nyugodtan kísérletezz különböző LaTeX csomagokkal vagy Markdown renderelő
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

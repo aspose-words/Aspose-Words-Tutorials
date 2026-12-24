@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保留來源格式
 
 ## 介紹
@@ -103,14 +97,3 @@ Aspose.Words 提供了用於處理大型文件的高效 API，包括分頁和記
 
 ### 在哪裡可以找到有關 Aspose.Words 的更多資源和支援？
 訪問 [Aspose.Words for .NET 文檔](https://reference.aspose.com/words/net/) 以取得詳細的 API 參考、範例和指南。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

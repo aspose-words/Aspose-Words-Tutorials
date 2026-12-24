@@ -59,10 +59,6 @@ title: Criar documento Word em branco e inserir um controle de texto simples
 url: /pt/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento Word em branco e inserir um controle de texto simples
 
 Se você precisar **criar documento Word em branco** programaticamente, este guia mostra como fazer isso com C#. Você aprenderá a **inserir controle de texto simples**, **definir texto de espaço reservado**, **adicionar nome do espaço reservado** e, finalmente, **salvar o documento como docx**. As etapas são totalmente autônomas, de modo que você pode copiar o código para qualquer projeto .NET e executá‑lo imediatamente.
@@ -239,8 +235,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Inserir campo de formulário de entrada de texto em documento Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Criar um documento Word com tabela usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

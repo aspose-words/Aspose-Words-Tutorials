@@ -64,10 +64,6 @@ title: Hogyan ágyazzunk be képeket markdownban – teljes útmutató a Word do
 url: /hu/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be képeket markdownba – teljes útmutató a Word dokumentumok konvertálásához
 
 Gondolkodtál már azon, hogyan **ágyazz be képeket markdownba**, amikor egy Word fájlt tiszta Markdown dokumentummá kell alakítani? Nem vagy egyedül. Sok fejlesztő akad el, amikor a képek eltűnnek vagy törött hivatkozásként jelennek meg egy egyszerű convert‑docx‑to‑markdown művelet után. A jó hír? Néhány C# és Aspose.Words sorral minden képet közvetlenül a Markdown fájlba ágyazhatsz be Base64 karakterláncként – külső eszközök nélkül. Ebben az útmutatóban megtanulod, **hogyan ágyazz be képeket**, hogy a Markdown önálló és hordozható maradjon.
@@ -274,10 +270,3 @@ A: Igen, egy kereskedelmi licenc eltávolítja a kiértékelési korlátokat; in
 - [Docx konvertálása Markdownba – Teljes Java útmutató az Aspose Words segítségével](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [Képek beágyazása Base64‑ként Docx Markdown konvertálásakor J‑ben](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [Hogyan mentsünk oldalt JPEG‑ként és nyerjünk ki képeket dokumentumokból az Aspose.Words for Java segítségével](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

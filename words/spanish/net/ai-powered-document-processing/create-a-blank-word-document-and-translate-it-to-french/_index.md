@@ -34,10 +34,6 @@ title: Crear un documento de Word en blanco y traducirlo al francés
 url: /es/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un documento Word en blanco y traducirlo al francés
 
 Si necesitas **crear un documento Word en blanco** y luego **traducir texto al francés**, esta guía te muestra cómo hacer ambas cosas con Aspose.Words AI en solo unas pocas líneas de C#. Obtendrás un archivo Word que contiene un Rich‑Text StructuredDocumentTag y una traducción al francés de cualquier cadena de entrada.
@@ -222,7 +218,6 @@ Ejecutar el programa produce el archivo Word `BlankDocument_WithFrenchText.docx`
 | **¿Qué pasa si la traducción devuelve una cadena vacía?** | Verifica que el texto fuente no sea nulo o solo espacios y que el modelo de idioma se haya descargado correctamente. |
 |  |
 
-
 ## What Should You Learn Next?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -230,8 +225,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear documento Word con Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Crear un documento Word de varias páginas con Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
 - [Crear y dar estilo a un documento Word en Aspose.Words para .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conformità Ooxml Iso 29500_2008_Strict
 
 ## Introduzione
@@ -110,15 +104,3 @@ Sebbene non sia obbligatorio, l'ottimizzazione per una versione specifica di Wor
 
 ### Dove posso trovare altre risorse su Aspose.Words per .NET?
 Puoi trovare ulteriori risorse e documentazione [Qui](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

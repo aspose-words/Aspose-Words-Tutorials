@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη προθέματος ονόματος κλάσης Css
 
 ## Εισαγωγή
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Τέλος, ας αποθηκεύσουμε το έγγραφο ως αρχείο HTML με τις διαμορφωμένες επιλογές μας.
 
-
 Καθορίστε τη διαδρομή του αρχείου HTML εξόδου και αποθηκεύστε το έγγραφο.
 
 ```csharp
@@ -135,14 +128,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.AddCssClassNamePrefix.html", save
 
 ### Πώς μπορώ να λάβω υποστήριξη σε περίπτωση που αντιμετωπίσω προβλήματα;
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

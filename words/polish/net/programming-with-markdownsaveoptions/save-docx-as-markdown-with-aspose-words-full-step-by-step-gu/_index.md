@@ -68,10 +68,6 @@ title: Zapisz DOCX jako Markdown przy użyciu Aspose.Words – Kompletny przewod
 url: /pl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz DOCX jako Markdown – Kompletny poradnik Aspose.Words
 
 Zastanawiałeś się kiedyś, jak **zapisz DOCX jako markdown** bez utraty równań? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy muszą dostarczyć dokumentację łączącą tekst sformatowany z równaniami, a typowe triki kopiuj‑wklej po prostu nie działają.  
@@ -253,15 +249,8 @@ Następnie możesz zgłębiać tematy pokrewne, takie jak **eksport tabel do mar
 
 Masz pytania dotyczące konkretnego typu równania lub innego formatu wyjściowego? zostaw komentarz poniżej i kontynuujmy dyskusję. Szczęśliwego kodowania!
 
-
 ## Co warto nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod wraz z wyczerpującymi wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Zapisz obrazy Word – Konwertuj Word do Markdown przy użyciu Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

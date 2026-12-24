@@ -5,12 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java のヘッダー、フッター、ページ設定チュートリアル
 
 Aspose.Words for Java を使用したヘッダー、フッター、ページ設定の操作方法をステップバイステップで解説する包括的なガイドをご覧ください。これらのチュートリアルには、完全なコード例と詳細な説明が含まれています。
@@ -46,13 +40,3 @@ Aspose.Words for Java を使用して、ページ余白をポイント、イン�
 - [Aspose.Words フォーラム](https://forum.aspose.com/c/words/8)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

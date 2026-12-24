@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理數位簽章和真實性
 
 ## 數位簽名簡介
@@ -105,14 +99,3 @@ Aspose.Words 支援 X.509 證書，包括 PFX 文件，這些文件通常用於�
 ### 數位簽章具有法律效力嗎？
 
 是的，數位簽名在許多國家都具有法律效力，並且通常被認為等同於手寫簽名。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

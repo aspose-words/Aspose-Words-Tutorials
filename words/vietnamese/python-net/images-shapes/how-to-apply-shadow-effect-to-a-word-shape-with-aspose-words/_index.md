@@ -38,10 +38,6 @@ title: Cách áp dụng hiệu ứng đổ bóng cho hình dạng Word bằng As
 url: /vi/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách áp dụng hiệu ứng bóng cho hình dạng Word bằng Aspose.Words
 
 Nếu bạn cần **áp dụng hiệu ứng bóng** cho một hình dạng trong tài liệu Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sử dụng Aspose.Words cho Python, bạn có thể **thêm bóng vào hình dạng**, điều chỉnh **cài đặt màu bóng**, và **lưu tài liệu đã chỉnh sửa** mà không cần mở Word thủ công.
@@ -185,16 +181,9 @@ Bây giờ bạn đã biết cách **áp dụng hiệu ứng bóng** cho một h
 
 Chúc bạn lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ, kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

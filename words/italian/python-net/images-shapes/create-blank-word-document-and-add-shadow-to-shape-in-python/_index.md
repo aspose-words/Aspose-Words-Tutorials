@@ -36,10 +36,6 @@ title: Crea un documento Word vuoto e aggiungi l'ombra alla forma in Python
 url: /it/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un documento Word vuoto e aggiungi un'ombra a una forma in Python
 
 Se hai bisogno di **creare un documento Word vuoto** con Aspose.Words per Python, questa guida ti mostra i passaggi esatti. Scoprirai anche **come aggiungere un'ombra** a una forma, **applicare l'effetto ombra** e **modificare l'opacità dell'ombra** per un aspetto professionale.
@@ -204,8 +200,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea un documento Word vuoto e aggiungi un'ombra a una forma – Guida completa Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [Come aggiungere un'ombra a una forma Word usando Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Aggiungi ombra a una forma in Word con Python – Guida completa](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

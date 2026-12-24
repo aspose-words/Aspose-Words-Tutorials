@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή γραμματοσειρών ως βάση 64
 
 ## Εισαγωγή
@@ -86,7 +80,6 @@ Document doc = new Document(dataDir + "Rendering.docx");
 
 Για να εξαγάγουμε γραμματοσειρές ως Base64, πρέπει να ρυθμίσουμε το `HtmlSaveOptions`.
 
-
 Δημιουργήστε μια παρουσία του `HtmlSaveOptions` και ορίστε το `ExportFontsAsBase64` ιδιοκτησία σε `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Βήμα 4: Αποθήκευση του εγγράφου ως HTML
 
 Τέλος, ας αποθηκεύσουμε το έγγραφο με τις διαμορφωμένες επιλογές.
-
 
 Χρησιμοποιήστε το `Save` μέθοδος του `Document` κλάση για να αποθηκεύσετε το έγγραφό σας:
 
@@ -126,15 +118,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.ExportFontsAsBase64.html", saveOp
 
 ### Είναι το Aspose.Words για .NET δωρεάν στη χρήση;
 Το Aspose.Words για .NET είναι μια εμπορική βιβλιοθήκη. Ωστόσο, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από το [Aspose Κυκλοφορίες](https://releases.aspose.com/) σελίδα.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

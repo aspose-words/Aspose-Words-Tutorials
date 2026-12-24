@@ -47,10 +47,6 @@ title: Word を Markdown として保存 – Java で数式を LaTeX にエク�
 url: /ja/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown に保存 – Java で数式を LaTeX にエクスポート
 
 Ever needed to **save word as markdown** but worried your equations would turn into a garbled mess? You're not alone. In this guide we’ll walk through **how to export math** from a `.docx` file straight into LaTeX while the rest of the document becomes clean Markdown.
@@ -246,8 +242,3 @@ Got questions or a tricky equation that didn’t render as expected? Drop a comm
 - [Word から LaTeX をエクスポートする方法: DOCX を Markdown に変換して PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

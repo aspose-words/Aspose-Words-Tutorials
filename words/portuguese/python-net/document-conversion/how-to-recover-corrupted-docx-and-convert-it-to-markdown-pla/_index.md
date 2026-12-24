@@ -39,10 +39,6 @@ title: Como recuperar um docx corrompido e convertê-lo para markdown, texto sim
 url: /pt/python/document-conversion/how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como recuperar docx corrompido e convertê-lo para markdown, texto simples e PDF com Aspose.Words
 
 Se você precisa **recuperar arquivos docx corrompidos**, este guia mostra uma maneira confiável e programática de fazê‑lo. Usando Aspose.Words para Python você pode carregar um documento Word danificado, extrair seu conteúdo e então **converter docx para markdown**, **converter docx para texto simples**, ou até salvar o resultado como PDF.
@@ -245,8 +241,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 
 - [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

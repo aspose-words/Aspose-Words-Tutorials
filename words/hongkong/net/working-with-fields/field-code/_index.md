@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 字段代碼
 
 ## 介紹
@@ -124,14 +118,3 @@ Aspose.Words 支援各種欄位類型，例如書籤、郵件合併等。您可�
 ### 在哪裡可以獲得有關 Aspose.Words 的更多資訊？
 
 如需詳細文件、教學和支持，請訪問 [Aspose.Words 文檔](https://reference.aspose.com/words/net/)， [下載頁面](https://releases.aspose.com/words/net/)， 或者 [支援論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

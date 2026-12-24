@@ -7,12 +7,6 @@
 "weight": 1540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование API Word Chart
 
 Учебники по программированию графики Aspose.Words for .NET предлагают комплексный ресурс для изучения того, как создавать и обрабатывать графику в документах Word. Учебники проведут вас через шаги по добавлению диаграмм, настройке их внешнего вида, редактированию данных и многому другому. Независимо от того, новичок вы или опытный разработчик, эти учебники помогут вам освоить графические функции в Aspose.Words.
@@ -22,33 +16,6 @@
 С помощью этих руководств вы сможете улучшить свои документы Word, добавив визуально привлекательную и информативную графику. Вы узнаете, как использовать преимущества расширенных графических функций в Aspose.Words для .NET и эффективно интегрировать их в свои приложения. Изучите эти руководства, чтобы расширить свои графические навыки в Aspose.Words.
 
  ## Учебники
-
-{{< tutorial-card link="./uniform-data-labels/" title="Установите одинаковые подписи данных в столбчатой диаграмме с помощью Aspose.Words for .NET" imgSrc="./uniform-data-labels/images/thumb.png" >}}
-
-{{< tutorial-card link="./resize-chart/" title="Пропорциональное изменение размера диаграммы при изменении размера страницы в Word с использованием Aspose.Words for .NET" imgSrc="./resize-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-custom-chart/" title="Вставка пользовательской столбчатой диаграммы в документ Word с помощью Aspose.Words for .NET" imgSrc="./insert-custom-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./hide-plot-border/" title="Скрыть границу области построения в столбчатой диаграмме с помощью Aspose.Words for .NET" imgSrc="./hide-plot-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./remove-chart-series/" title="Удаление серии диаграммы из Word Document с помощью Aspose.Words for .NET" imgSrc="./remove-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-sample-column-chart/" title="Вставьте пример диаграммы столбцов в документ Word с помощью Aspose.Words for .NET" imgSrc="./insert-sample-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-named-series/" title="Добавьте именованную серию данных в гистограмму в Word с помощью Aspose.Words for .NET" imgSrc="./add-named-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./validate-chart-data/" title="Проверка серий диаграммы и точек данных в документе Word с использованием Aspose.Words для .NET" imgSrc="./validate-chart-data/images/thumb.png" >}}
-
-{{< tutorial-card link="./customize-x-axis-gridlines/" title="Настройка линий сетки оси X в столбчатой диаграмме с помощью Aspose.Words for .NET" imgSrc="./customize-x-axis-gridlines/images/thumb.png" >}}
-
-{{< tutorial-card link="./format-secondary-axis/" title="Форматирование вторичной оси X и установка единиц отображения в тысячи в линейных диаграммах Word с использованием Aspose.Words for .NET" imgSrc="./format-secondary-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./update-chart-title/" title="Обновление заголовка диаграммы и переключение видимости легенды в Word с помощью Aspose.Words for .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
-
-
-
-
-
 
 | Название | Описание |
 | --- | --- |
@@ -81,13 +48,3 @@
 | [Как создать документ Word на C# с колонной диаграммой и отформатированными метками](./how-to-create-word-document-c-with-a-column-chart-and-format/) | Узнайте, как создать документ Word с колонной диаграммой и отформатировать метки данных, используя Aspose.Words для .NET. |
 | [Как создать документ Word с настраиваемой круговой диаграммой на C#](./how-to-create-word-document-with-a-customized-pie-chart-in-c/) | Узнайте, как создать документ Word с кастомизированной круговой диаграммой в C# с помощью Aspose.Words. |
 | [Как создать радиальную диаграмму и добавить её в документ Word с C#](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Узнайте, как создать радиальную диаграмму и добавить её в документ Word с помощью Aspose.Words для .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Przykład cienia kształtu Aspose.Words w Pythonie
 url: /pl/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład cienia kształtu Aspose.Words w Pythonie
 
 Przykład cienia kształtu Aspose.Words demonstruje, jak dodać efekt cienia do kształtu w dokumencie Word przy użyciu Pythona. W tym samouczku otrzymasz kompletny, gotowy do uruchomienia skrypt, który ładuje dokument, konfiguruje cień i zapisuje wynik.
@@ -234,8 +230,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Dodaj cień do kształtu w Pythonie – Kompletny samouczek Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Jak ustawić cień na kształcie w Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [Jak zapisać PNG i dodać cień do kształtu przy użyciu Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

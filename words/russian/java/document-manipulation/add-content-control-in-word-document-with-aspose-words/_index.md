@@ -38,10 +38,6 @@ title: Добавить элемент управления содержимым
 url: /ru/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить элемент управления содержимым в документ Word с помощью Aspose.Words
 
 Если вам нужно **добавить элемент управления содержимым в документ Word** программно, этот учебник покажет вам точно, как это сделать с помощью Aspose.Words для .NET. Независимо от того, создаёте ли вы сервис генерации документов или автоматизируете создание форм, вы научитесь вставлять простотекстовый Structured Document Tag (SDT) и задавать ему осмысленное название.
@@ -228,8 +224,3 @@ Ready to go further? Explore these related topics:
 - [Добавить контент с помощью Document Builder в Aspose.Words для .NET](/words/english/net/add-content-using-document-builder/)
 - [Вставить встроенное изображение в документ Word с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Создать документ Word с таблицей с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

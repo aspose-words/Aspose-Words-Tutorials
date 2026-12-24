@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sıkıştırma Seviyesini Ayarla
 
 ## giriiş
@@ -132,15 +126,3 @@ Evet, Aspose.Words for .NET DOCX, PDF ve daha fazlası dahil olmak üzere çeşi
 ### Sorun yaşarsam nereden destek alabilirim?
 
 Aspose topluluğundan destek almak için şu adresi ziyaret edebilirsiniz: [Destek Forumu](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,13 +7,6 @@ weight: 10
 url: /net/add-content-using-documentbuilder/move-to-section/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Move To Section In Word Document
 
 ## Introduction
@@ -104,15 +97,3 @@ You can get support from the [Aspose.Words forum](https://forum.aspose.com/c/wor
 
 ### Can I use Aspose.Words for .NET in a commercial project?
 Yes, but you need to purchase a license from the [buy link](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

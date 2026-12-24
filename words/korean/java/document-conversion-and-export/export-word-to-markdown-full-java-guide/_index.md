@@ -23,10 +23,6 @@ title: Word를 Markdown으로 내보내기 – 전체 Java 가이드
 url: /ko/java/document-conversion-and-export/export-word-to-markdown-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 내보내기 – 완전 Java 튜토리얼
 
 Word 문서를 **Markdown으로 내보내면서** 삽입된 그림을 놓치지 않을 수 있을까 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 계속해서 “DOCX를 Markdown으로 변환하면서 이미지도 깔끔하게 유지하려면 어떻게 해야 하나요?”라고 묻습니다. 좋은 소식은 Aspose.Words for Java를 사용하면 이 작업이 아주 쉬워진다는 것입니다. 이번 튜토리얼에서는 `.docx` 파일을 Markdown으로 변환하고 **이미지를 별도 폴더에 저장**하는 맞춤 콜백을 활용한 실행 가능한 예제를 단계별로 살펴보겠습니다.
@@ -226,8 +222,3 @@ A: Absolutely. `save` 메서드의 첫 번째 인자는 파일명일 뿐이므�
 추가 질문이 있나요? 댓글로 알려 주세요. Happy coding!
 
 ![export word to markdown example](export_word_to_markdown.png "export word to markdown illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

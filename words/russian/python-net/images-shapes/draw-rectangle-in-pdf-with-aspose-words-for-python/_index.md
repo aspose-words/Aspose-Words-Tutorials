@@ -36,10 +36,6 @@ title: Рисуем прямоугольник в PDF с помощью Aspose.W
 url: /ru/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рисуем прямоугольник в PDF с помощью Aspose.Words для Python
 
 Если вам нужно **draw rectangle in PDF** при работе с Python, это руководство предоставляет полное, готовое к запуску решение. Вы увидите, как именно **add shadow to shape**, настроить эту тень и, наконец, **save document as PDF** для распространения или архивирования.
@@ -203,8 +199,3 @@ print(f"PDF successfully created at: {output_path}")
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Μετατροπή Word σε Markdown – Πλήρης Οδηγός με 
 url: /el/net/programming-with-markdownsaveoptions/convert-word-to-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Word σε Markdown – Πλήρες C# Tutorial
 
 Έχετε ποτέ χρειαστεί να **convert Word to Markdown** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε τις ενσωματωμένες εικόνες; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το πρόβλημα όπου το κείμενο μετατρέπεται, αλλά οι εικόνες εξαφανίζονται. Τα καλά νέα; Με λίγες γραμμές C# και τη δυνατή βιβλιοθήκη Aspose.Words, μπορείτε να **convert Word to Markdown** *και* **extract images from docx** σε μια ομαλή λειτουργία.
@@ -268,8 +264,3 @@ More paragraphs…
 Έτοιμοι για το επόμενο βήμα; Σκεφτείτε την αυτοματοποίηση μαζικών μετατροπών, την ενσωμάτωση αυτής της λογικής σε ένα ASP.NET API, ή την επέκταση του callback για δημιουργία μικρογραφιών για κάθε εξαγόμενη εικόνα. Ο ουρανός είναι το όριο μόλις έχετε την κύρια μετατροπή υπό έλεγχο.
 
 ![παράδειγμα μετατροπής word σε markdown](convert-word-to-markdown.png "παράδειγμα μετατροπής word σε markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

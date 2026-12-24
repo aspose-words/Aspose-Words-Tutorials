@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งออกฟอร์มอินพุตข้อความเป็นข้อความ
 
 ## การแนะนำ
@@ -137,15 +131,3 @@ doc.Save(dataDir + "ExportedDocument.html", saveOptions);
 ### Aspose.Words เข้ากันได้กับ .NET Core ได้หรือไม่
 
 ใช่ Aspose.Words เข้ากันได้กับ .NET Core, .NET Framework และแพลตฟอร์ม .NET อื่นๆ
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

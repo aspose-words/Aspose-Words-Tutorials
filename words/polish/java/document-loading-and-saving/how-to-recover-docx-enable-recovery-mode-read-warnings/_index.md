@@ -22,10 +22,6 @@ title: Jak odzyskać plik docx – Włącz tryb odzyskiwania i odczytaj ostrzeż
 url: /pl/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odzyskać docx – Kompletny przewodnik Java
 
 Odzyskiwanie plików docx jest powszechną przeszkodą przy automatyzacji przepływów pracy w biurze. W tym przewodniku przeprowadzimy Cię krok po kroku, jak **włączyć tryb odzyskiwania**, przechwycić każde ostrzeżenie generowane przez API i ostatecznie przywrócić uszkodzony docx do życia.
@@ -200,8 +196,3 @@ Kolejne kroki, które możesz rozważyć:
 Spróbuj z celowo uszkodzonym `.docx` i zobacz, jak pojawiają się ostrzeżenia. Im więcej eksperymentujesz, tym lepiej zrozumiesz granice automatycznego odzyskiwania i kiedy trzeba sięgnąć po ręczne poprawki.
 
 Szczęśliwego kodowania i niech Twoje dokumenty pozostaną nienaruszone!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

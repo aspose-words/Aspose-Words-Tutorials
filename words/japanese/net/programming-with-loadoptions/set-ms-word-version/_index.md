@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ms Wordのバージョンを設定する
 
 ## 導入
@@ -94,15 +88,3 @@ Aspose.Words for .NET で MS Word のバージョンを設定するのは、管�
 
 ### さらに詳しい例やドキュメントはどこで見つかりますか?
 チェックしてください [ドキュメント](https://reference.aspose.com/words/net/) さらに多くの例と詳細な情報については、こちらをご覧ください。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

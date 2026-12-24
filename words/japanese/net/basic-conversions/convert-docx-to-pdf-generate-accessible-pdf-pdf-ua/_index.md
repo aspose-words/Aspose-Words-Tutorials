@@ -21,10 +21,6 @@ title: DOCXをPDFに変換 – アクセシブルPDF（PDF/UA）を生成
 url: /ja/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を PDF に変換 – アクセシブル PDF（PDF/UA）を生成
 
 **DOCX を PDF に変換**したいけれど、アクセシビリティ基準も満たさなければならないことはありませんか？ あなたは一人ではありません。多くの開発者が、単なる PDF ではスクリーンリーダーを使用するユーザーに十分でないことに壁を感じています。  
@@ -214,8 +210,3 @@ namespace DocxToPdfDemo
 - `PdfSignatureOptions` を使ったデジタル署名の追加。  
 - 複数の DOCX を 1 つの PDF/UA ドキュメントに結合。  
 - `verap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

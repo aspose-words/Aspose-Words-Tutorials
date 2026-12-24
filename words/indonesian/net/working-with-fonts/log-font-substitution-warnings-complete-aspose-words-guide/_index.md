@@ -21,10 +21,6 @@ title: Catatan Peringatan Penggantian Font – Panduan Lengkap Aspose.Words
 url: /id/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mencatat Peringatan Substitusi Font – Panduan Lengkap Aspose.Words
 
 Mencatat peringatan substitusi font sangat penting ketika Anda perlu memastikan bahwa dokumen Word terlihat persis sama setelah dimuat oleh Aspose.Words. Jika Anda pernah bertanya-tanya bagaimana cara **detect missing fonts** atau ingin mengetahui **how to capture missing fonts**, Anda berada di tempat yang tepat.  
@@ -190,8 +186,3 @@ Ambil kode tersebut, sesuaikan logger agar cocok dengan stack Anda, dan Anda tid
 - Mengeksplorasi API `FontSettings` Aspose.Words untuk menyediakan font fallback khusus.
 
 Ada pertanyaan atau skenario rumit? Tinggalkan komentar, dan mari kita selesaikan bersama. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Wie man ein Dokument mit einer Rechteckform und einem Schatten in Python 
 url: /de/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Dokument mit einer Rechteckform und Schatten in Python erstellt
 
 Wenn Sie **ein Dokument erstellen** möchten, das ein gestaltetes Rechteck enthält, bietet diese Anleitung eine vollständige Lösung. Sie sehen, wie Sie **einem Shape Schatten hinzufügen**, die Farbe des Schattens festlegen und dessen Versatz sowie Weichzeichnung steuern – alles mit Aspose.Words für Python. Am Ende des Tutorials können Sie eine `.docx`‑Datei erzeugen, die professionell aussieht und bereit zur Verteilung ist.
@@ -254,15 +250,8 @@ Ab hier können Sie verwandte Themen erkunden, etwa **Schatten zu Shapes hinzuf�
 
 Bereit, weitere Word‑Dokumente zu automatisieren? Versuchen Sie als Nächstes das Hinzufügen von Tabellen, Kopfzeilen oder dynamischen Inhalten – jeder Schritt baut auf den hier gezeigten Prinzipien auf. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

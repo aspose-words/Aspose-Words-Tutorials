@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj odległość między tabelą otaczającą tekst
 
 ## Wstęp
@@ -104,14 +98,3 @@ Możesz zainstalować Aspose.Words dla .NET za pomocą NuGet Package Manager w V
 
 ### Czy istnieją jakieś ograniczenia co do typów dokumentów obsługiwanych przez Aspose.Words?
 Aspose.Words obsługuje szeroki zakres formatów dokumentów, w tym DOCX, DOC, PDF, HTML i inne. Sprawdź [dokumentacja](https://reference.aspose.com/words/net/) Aby zobaczyć pełną listę obsługiwanych formatów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

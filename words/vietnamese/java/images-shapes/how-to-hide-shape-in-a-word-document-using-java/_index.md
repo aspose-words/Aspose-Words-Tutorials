@@ -37,10 +37,6 @@ title: Cách ẩn hình dạng trong tài liệu Word bằng Java
 url: /vi/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách ẩn hình dạng trong tài liệu Word bằng Java
 
 Nếu bạn cần ẩn một hình dạng trong tệp Word, hướng dẫn này sẽ chỉ cho bạn **cách ẩn hình dạng** một cách lập trình. Dù bạn đang tạo báo cáo, dọn dẹp mẫu, hay chuẩn bị tài liệu cho việc tuân thủ, bạn có thể làm cho hình dạng trở nên vô hình mà không cần xóa nó khỏi cấu trúc tệp.
@@ -216,14 +212,8 @@ Khám phá các mở rộng này sẽ giúp bạn kiểm soát tốt hơn việc
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo hình chữ nhật trong Word bằng Java – Hướng dẫn đầy đủ](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Thêm bóng cho hình dạng trong Word – Hướng dẫn Aspose.Words toàn diện](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

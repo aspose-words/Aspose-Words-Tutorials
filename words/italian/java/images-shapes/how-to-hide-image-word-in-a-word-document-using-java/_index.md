@@ -36,10 +36,6 @@ title: Come nascondere la parola immagine in un documento Word usando Java
 url: /it/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come nascondere la parola immagine in un documento Word usando Java
 
 Se hai bisogno di **nascondere la parola immagine** in un documento Word, questa guida ti mostra esattamente come farlo con Java. Imparerai anche **come nascondere un'immagine** programmaticamente, vedrai il **codice per nascondere l'immagine** e capirai come **rimuovere la parola immagine** o **rendere la forma invisibile** quando necessario.
@@ -185,17 +181,10 @@ Ora sai come **nascondere la parola immagine** in un documento Word usando Java,
 
 Buon coding!
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Create new Word document with a hidden picture – step‑by‑step guide](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [Create Word Document Java – Insert and Hide Images with Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

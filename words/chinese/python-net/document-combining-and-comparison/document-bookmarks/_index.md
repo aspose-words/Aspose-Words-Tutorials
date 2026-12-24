@@ -7,12 +7,7 @@ weight: 11
 url: /zh/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 利用文档书签的强大功能
-
 
 ## 介绍
 
@@ -158,9 +153,3 @@ else:
 ### 在哪里可以访问 Aspose.Words for Python API 文档？
 
 您可以在以下位置找到 Aspose.Words for Python API 的文档[这里](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

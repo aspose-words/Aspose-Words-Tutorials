@@ -7,12 +7,7 @@ weight: 13
 url: /ar/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام علامات المستندات المنظمة (SDTs) للبيانات المنظمة
-
 
 ## مقدمة إلى علامات المستندات المنظمة (SDTs)
 
@@ -160,9 +155,3 @@ url: /ar/python-net/document-combining-and-comparison/document-sdts/
 ### كيف يمكنني إزالة SDT من مستند؟
 
 يمكنك إزالة SDT من مستند عن طريق تحديد SDT والضغط على مفتاح "Delete" أو استخدام الطريقة المناسبة في واجهة برمجة التطبيقات Aspose.Words.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

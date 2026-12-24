@@ -23,10 +23,6 @@ title: Hogyan számoljuk meg a Word-dokumentum oldalait – Helyreállítás és
 url: /hu/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számoljuk meg a Word dokumentum oldalait – helyreállítás és számlálás
 
 Gondolkodtál már azon, **hogyan számoljuk meg az oldalakat** egy olyan Word fájlban, amely nem nyílik meg? Lehet, hogy a dokumentum sérült, vagy egyszerűen csak az oldalszámra van szükséged a Microsoft Word elindítása nélkül. Nem vagy egyedül – a fejlesztők gyakran ütköznek ebbe a problémába jelentéskészítő motorok vagy migrációs eszközök építésekor.  
@@ -234,8 +230,3 @@ Ez a tiszta visszajelzés pontosan az oka annak, hogy hangsúlyoztuk a szigorú 
   Természetesen. Használd a `new Document(Stream, LoadOptions)` túlterhelést.
 
 ## Összegzés
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

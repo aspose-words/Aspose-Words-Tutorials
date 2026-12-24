@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera tabell och cell med olika kantlinjer
 
 ## Introduktion
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Använd skuggning på cellerna för att göra dem visuellt distinkta. I det här exemplet ställer vi in den första cellens bakgrundsfärg till röd.
 
-
 ```csharp
 // Ställ in cellskuggning för den här cellen.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Steg 6: Rensa cellformatering
 
 Rensa cellformateringen från tidigare operationer för att säkerställa att nästa celler inte ärver samma format.
-
 
 ```csharp
 // Rensa cellformateringen från tidigare operationer.
@@ -153,14 +145,3 @@ Absolut! Du kan anpassa kantfärgen för varje cell med hjälp av `CellFormat.Bo
 
 ### Hur sammanfogar jag celler i en tabell?
 Du kan sammanfoga celler med hjälp av `CellFormat.HorizontalMerge` och `CellFormat.VerticalMerge` egenskaper.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

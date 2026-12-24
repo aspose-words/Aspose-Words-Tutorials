@@ -66,10 +66,6 @@ url: /tr/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java ile PDF'de Yer İmleri Nasıl Oluşturulur
 
 ## Giriş
@@ -260,10 +256,3 @@ Cevap: Evet, mevcut bir PDF'de yer imlerini düzenlemek, eklemek veya kaldırmak
 - [Aspose.Words for Java ile Word'e Yer İmleri Ekle – Ekle, Güncelle, Sil](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Aspose Words ile Word'ü PDF Olarak Kaydet – Adım Adım Java Rehberi](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Aspose.Words for Java ile Word'ü PDF'ye Dönüştür](/words/java/document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

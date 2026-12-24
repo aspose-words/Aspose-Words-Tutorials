@@ -28,10 +28,6 @@ title: Comment définir les paramètres de police – Gérer les polices manquan
 url: /fr/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir FontSettings – Gérer les polices manquantes
 
 Vous vous êtes déjà demandé **comment définir FontSettings** lorsque vous travaillez avec Aspose.Words et que vous tombez soudainement sur un document qui référence une police que vous n’avez pas installée ? C’est un problème fréquent, surtout lors du traitement de fichiers fournis par des clients sur un serveur qui ne possède qu’un jeu de polices minimal. Bonne nouvelle : vous pouvez combler ces lacunes et **gérer les polices manquantes** sans que votre application ne plante ou ne génère des PDF moches.
@@ -202,12 +198,6 @@ Et après ? Essayez d’ajouter une collection de polices personnalisées pour
 
 Des questions sur des cas limites, comme la gestion des scripts de droite à gauche ou des polices emoji ? Laissez un commentaire ci‑dessous, et bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 - [Comment détecter les polices dans Aspose.Words – Gérer les avertissements et les paramètres](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: 在 C# 中使用 Aspose.Words 插入矩形形状 – 步骤指南
 url: /zh/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.Words 插入矩形形状 – 步骤指南
 
 如果您需要在 C# 中 **向 Word 文档插入矩形形状**，本指南将手把手教您如何实现。您将看到如何设置填充颜色、隐藏形状使其在最终布局中不显示，以及如何保存文件——全部只需几行代码。
@@ -274,8 +270,3 @@ class InsertRectangleShapeDemo
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索替代实现方案：
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

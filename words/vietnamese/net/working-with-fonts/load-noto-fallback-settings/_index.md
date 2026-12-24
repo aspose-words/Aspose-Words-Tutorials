@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Cài đặt Noto Fallback
 
 ## Giới thiệu
@@ -111,14 +105,3 @@ Bạn có thể cài đặt Aspose.Words cho .NET thông qua Trình quản lý g
 
 ### Có bản dùng thử miễn phí Aspose.Words cho .NET không?
 Có, bạn có thể tải xuống bản dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文書に OLE オブジェクトと ActiveX コントロールを埋め込む
 
-
 今日のデジタル時代において、リッチでインタラクティブなドキュメントを作成することは、効果的なコミュニケーションに不可欠です。Aspose.Words for Pythonは、OLE（オブジェクトのリンクと埋め込み）オブジェクトとActiveXコントロールをWord文書に直接埋め込むことができる強力なツールセットを提供します。この機能により、スプレッドシート、グラフ、マルチメディアなどを統合したドキュメントを作成できるようになり、可能性は無限に広がります。このチュートリアルでは、Aspose.Words for Pythonを使用してOLEオブジェクトとActiveXコントロールを埋め込む手順を詳しく説明します。
-
 
 ## Aspose.Words for Python を使い始める
 
@@ -78,14 +70,3 @@ ActiveXコントロールが動作しない場合は、ドキュメントのセ�
 ## 結論
 
 Aspose.Words for Python を使用して OLE オブジェクトと ActiveX コントロールを組み込むことで、ダイナミックでインタラクティブな Word 文書を作成するための可能性が広がります。スプレッドシート、マルチメディア、インタラクティブなフォームなどを埋め込む場合でも、この機能によりアイデアを効果的に伝えることができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

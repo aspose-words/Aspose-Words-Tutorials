@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumtartalom kezelése tisztítással, mezőkkel és XML-adatokkal
 
 ## Bevezetés
@@ -147,14 +141,3 @@ doc.save("cleaned_document.docx");
 ### Alkalmas az Aspose.Words for Java dinamikus dokumentumok XML adatokkal történő létrehozására?
 
 Igen, az Aspose.Words for Java kiválóan alkalmas dinamikus dokumentumok XML-adatokkal történő létrehozására. Robusztus funkciókat biztosít XML-adatok sablonokhoz kötéséhez és személyre szabott dokumentumok létrehozásához.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

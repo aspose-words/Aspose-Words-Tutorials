@@ -37,10 +37,6 @@ title: Como criar um documento Word com um gráfico de pizza personalizado em C#
 url: /pt/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar um documento Word com um gráfico de pizza personalizado em C#
 
 Se você precisa **criar documento Word** programaticamente, este tutorial mostra como **inserir gráfico de pizza** e personalizar seus rótulos de dados usando Aspose.Words for .NET. Você também aprenderá como **gerar arquivo Word** que contém um gráfico totalmente estilizado, cobrindo tudo, desde a configuração do projeto até a gravação do documento final.
@@ -170,8 +166,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Inserir Gráfico de Colunas em um Documento Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Inserir Gráfico de Área em um Documento Word](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Inserir Gráfico de Dispersão em Documento Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

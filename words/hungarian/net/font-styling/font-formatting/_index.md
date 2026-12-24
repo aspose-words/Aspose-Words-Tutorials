@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus-formázás létrehozása Wordben az Aspose.Words használatával
 
 Ez az útmutató egy egyszerű példát mutat be egy Word-dokumentum létrehozására és formázására az Aspose.Words for .NET segítségével. Megtanulod testreszabni a betűtípus tulajdonságait, például a méretet, a stílust és a színt, majd szöveget írni a dokumentumba. A lépésről lépésre bemutatott utasítások megkönnyítik mind a kezdő, mind a tapasztalt fejlesztők számára az Aspose.Words beépítését alkalmazásaikba.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/font-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások 
 1. Előfeltételek: Győződjön meg róla, hogy a .NET telepítve van a gépén.
 2. Telepítsd az Aspose.Words-t: 
@@ -37,13 +25,3 @@ Ez az útmutató egy egyszerű példát mutat be egy Word-dokumentum létrehozá
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

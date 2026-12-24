@@ -22,10 +22,6 @@ title: 如何从 Word 导出 LaTeX – 将 Word 转换为 TXT
 url: /zh/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 导出 LaTeX – 将 Word 转换为 TXT
 
 有没有想过 **如何从 Word 导出 LaTeX** 而不抓狂？你并不是唯一的。许多开发者需要把 `.docx` 文件中的公式提取出来，放入 LaTeX 流程中，而最简单的方式就是 **将 Word 转换为 TXT**，并让库把 OfficeMath 对象输出为 LaTeX。
@@ -207,8 +203,3 @@ class Program
 准备好迎接下一个挑战了吗？试着将此工具与 PDF 生成器链式调用，或批量处理整个学术论文文件夹。你也可以尝试不同的 `OfficeMathExportMode`（`MathML`、`Image`）来寻找最适合你管道的格式。
 
 如果本教程对你有帮助，请在 GitHub 上给它加星，分享给同事，或在下方留言分享你的技巧。祝编码愉快，愿你的公式一次编译成功！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gliederungsoptionen in einem PDF-Dokument festlegen
 
 ## Einführung
@@ -109,14 +103,3 @@ Ja, Sie können Konturen mithilfe einer PDF-Bearbeitungssoftware entfernen, dies
 ### Welche anderen PDF-Speicheroptionen kann ich mit Aspose.Words konfigurieren?
 
 Aspose.Words bietet verschiedene Optionen, z. B. das Festlegen der PDF-Konformitätsstufe, das Einbetten von Schriftarten und das Anpassen der Bildqualität.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

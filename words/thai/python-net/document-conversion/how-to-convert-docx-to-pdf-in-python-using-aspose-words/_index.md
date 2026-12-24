@@ -35,10 +35,6 @@ title: วิธีแปลง DOCX เป็น PDF ด้วย Python โด
 url: /th/python/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง DOCX เป็น PDF ด้วย Python โดยใช้ Aspose.Words
 
 เมื่อคุณสงสัย **how to convert docx to pdf python**, คำตอบคือใช้ Aspose.Words for Python via .NET บทแนะนำนี้ให้โซลูชันพร้อมใช้งาน อธิบายว่าทำไมแต่ละขั้นตอนจึงสำคัญ และแสดงวิธีหลีกเลี่ยงข้อผิดพลาดทั่วไป เมื่อเสร็จสิ้นคุณจะได้ไฟล์ PDF ที่ตรงกับรูปแบบของ Word ดั้งเดิม พร้อมสำหรับการแจกจ่ายหรือการเก็บรักษา
@@ -244,8 +240,3 @@ if __name__ == "__main__":
 - [แปลง DOCX เป็น Fixed-Form XAML ด้วย Python โดยใช้ Aspose.Words: คู่มือฉบับสมบูรณ์](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [สร้าง PDF จาก Word – คู่มือ Python ฉบับสมบูรณ์ด้วย Aspose.Words](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [บทแนะนำ Word to PDF: แปลง DOCX เป็น PDF ด้วย Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

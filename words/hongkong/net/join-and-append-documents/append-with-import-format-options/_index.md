@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 附加導入格式選項
 
 ## 介紹
@@ -112,14 +106,3 @@ Aspose.Words 專門用於 Word 文件。對於 PDF，您可能需要 Aspose.PDF�
 
 ###ment 後再儲存？
 您可以將文件呈現為串流或使用應用程式中的檢視器進行預覽。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

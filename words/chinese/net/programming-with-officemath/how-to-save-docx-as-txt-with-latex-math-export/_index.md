@@ -20,10 +20,6 @@ title: 如何将 DOCX 保存为 TXT 并导出 LaTeX 数学
 url: /zh/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 DOCX 保存为 TXT 并导出 LaTeX 数学公式
 
 有没有想过 **如何将 docx** 文件保存为纯文本，同时保持数学公式可读？你并不是唯一遇到这个问题的人——许多开发者在需要一个轻量级的 `.txt` 版 Word 文档用于版本控制或搜索索引时都会卡在这一步。
@@ -187,8 +183,3 @@ class DocxToTxtConverter
 - 探索 Aspose.Words 的其他导出格式（HTML、PDF），了解它们如何处理图片和样式。  
 
 欢迎自行修改代码，在评论区分享你的技巧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

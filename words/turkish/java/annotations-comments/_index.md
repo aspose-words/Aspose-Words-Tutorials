@@ -51,10 +51,6 @@ url: /tr/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word yorumlarını silme ve Java'da ek açıklamaları yönetme
 
 Modern belge‑odaklı uygulamalarda, **delete word comments** Java geliştiricileri için sık bir gereksinimdir. İster işbirlikçi bir inceleme aracı, ister otomatik bir geri bildirim motoru geliştirin, ya da sadece bir Word dosyasını programlı olarak temizlemeniz gerekse, yorum ve ek açıklama yönetimini ustalaşmak zaman kazandırır ve hataları azaltır. Bu öğretici, ek açıklama ekleme, yorum ekleme, ek açıklama kaldırma, Word yorumlarını silme ve bir yorumu tamamlandı olarak işaretleme gibi temel teknikleri, güçlü Aspose.Words for Java kütüphanesini kullanarak adım adım gösterir.
@@ -216,11 +212,3 @@ A: Yorumları toplu olarak işleyin, belgeyi tekrar tekrar tamamen yüklemekten 
 - [Java'da Aspose.Words ile Yorum Ekleme](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [Aspose.Words Java ile Word Belgelerini Yükleme: Kapsamlı Rehber](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Word'ü PDF Olarak Kaydetme Aspose Words Adım Adım Java Rehberi](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

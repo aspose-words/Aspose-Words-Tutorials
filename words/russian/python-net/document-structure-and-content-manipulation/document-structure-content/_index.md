@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление структурой и содержимым в документах Word
-
 
 В сегодняшнюю цифровую эпоху создание и управление сложными документами является неотъемлемой частью различных отраслей. Будь то создание отчетов, создание юридических документов или подготовка маркетинговых материалов, потребность в эффективных инструментах управления документами имеет первостепенное значение. В этой статье подробно рассматривается, как можно управлять структурой и содержимым документов Word с помощью API Python Aspose.Words. Мы предоставим вам пошаговое руководство с фрагментами кода, чтобы помочь вам использовать возможности этой универсальной библиотеки.
 
@@ -205,14 +198,3 @@ pip install aspose-words
 ```python
 doc.save("output_document.pdf", SaveFormat.PDF)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

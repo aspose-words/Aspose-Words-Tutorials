@@ -37,10 +37,6 @@ title: Hogyan bontsuk ki a kördiagram szeletét Java-ban – Aspose.Words diagr
 url: /hu/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan robbantsuk szét a kördiagram szeletet Java‑ban – Aspose.Words diagram útmutató
 
 Ha szeretnéd megtudni, **hogyan robbantsuk szét a kördiagram szeletet** egy Word dokumentumban Java‑val, ez a tutorial mindent lefed. Megmutatjuk, **hogyan adhatunk vezetővonalakat a kördiagramokhoz**, **java create word chart** objektumok létrehozását, és **hogyan testreszabhatók a kördiagram szeletek** egy kifinomult eredményért. A útmutató végére egy teljes, futtatható példát kapsz, amelyet bármely Java projektbe beilleszthetsz.
@@ -246,8 +242,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java segítségével](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hogyan töltsünk be Word dokumentumokat az Aspose.Words Java-val: Átfogó útmutató](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Hogyan hozzunk létre űrlapmezőket és adjunk tartalmat a DocumentBuilderrel az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

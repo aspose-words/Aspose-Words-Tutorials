@@ -26,10 +26,6 @@ title: как перехватывать предупреждения – нас
 url: /ru/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как захватывать предупреждения – настройка параметров загрузки для отсутствующих шрифтов
 
 Когда‑нибудь задумывались **как захватывать предупреждения**, которые появляются, когда документ пытается использовать шрифт, которого у вас нет установленного? Это ситуация, которая ставит в тупик многих разработчиков, работающих с библиотеками обработки текста, особенно когда нужно **обнаружить отсутствующие шрифты**, прежде чем они нарушат ваш конвейер экспорта PDF.
@@ -232,8 +228,3 @@ Document loaded – all fonts accounted for (or safely substituted).
 - **Автоматизируйте тестирование** — напишите модульные тесты, которые загружают документы с известными отсутствующими шрифтами и проверяют, что список предупреждений содержит ожидаемые сообщения.  
 
 Если у вас возникнут сложности или есть идеи по улучшению, оставляйте комментарий. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 공백이 있는 번호 매기기 감지
 
 ## 소개
@@ -116,16 +110,3 @@ doc.Save(dataDir + "WorkingWithTxtLoadOptions.DetectNumberingWithWhitespaces.doc
 
 ### Aspose.Words for .NET에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
 임시면허를 취득할 수 있습니다. [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/) 페이지.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

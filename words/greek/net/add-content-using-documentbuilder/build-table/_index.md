@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πίνακα σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -143,14 +137,3 @@ doc.Save("YourDirectoryPath/AddContentUsingDocumentBuilder.BuildTable.docx");
 
 ### Πού μπορώ να βρω βοήθεια αν αντιμετωπίσω προβλήματα;
 Αν χρειάζεστε υποστήριξη, δείτε το [Φόρουμ Aspose.Words](https://forum.aspose.com/c/words/8) όπου μπορείτε να κάνετε ερωτήσεις και να λάβετε βοήθεια από την κοινότητα και τους προγραμματιστές του Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

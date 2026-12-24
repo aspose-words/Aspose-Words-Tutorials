@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit název a popis tabulky
 
 ## Zavedení
@@ -102,14 +96,3 @@ Rozhodně! Můžete si přizpůsobit téměř každý aspekt tabulek a dokument�
 
 ### Co když chci dokument uložit v jiném formátu?
 Aspose.Words podporuje ukládání v různých formátech, jako je PDF, HTML a další.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

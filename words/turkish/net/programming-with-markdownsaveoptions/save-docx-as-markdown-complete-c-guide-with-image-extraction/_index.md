@@ -25,10 +25,6 @@ title: Docx'i markdown olarak kaydet – Görüntü Çıkarma ile Tam C# Rehberi
 url: /tr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx dosyasını markdown olarak kaydet – Görsel Çıkarma ile Tam C# Kılavuzu
 
 Gömülü resimleri kaybetmeden **docx dosyasını markdown olarak kaydet**meyi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici Word içeriğini statik sitelere, dokümantasyon akışlarına veya başsız CMS'lere aktarmak zorunda, ve geleneksel kopyala‑yapıştır hileleri işe yaramıyor.  
@@ -238,8 +234,3 @@ Bir sonraki adıma hazır mısınız? Bir döngü içinde bir grup DOCX dosyası
 Bu kılavuzu faydalı bulduysanız, paylaşmaktan, kod parçacıklarınızı tuttuğunuz depoya yıldız vermekten veya kendi değişikliklerinizi yorum olarak bırakmaktan çekinmeyin. Mutlu kodlamalar!
 
 ![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

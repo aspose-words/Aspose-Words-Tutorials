@@ -52,10 +52,6 @@ title: Converteer Word naar Toegankelijke PDF met Aspose.Words – Complete Gids
 url: /nl/net/programming-with-pdfsaveoptions/convert-word-to-accessible-pdf-with-aspose-words-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer Word naar Toegankelijke PDF – Volledige Aspose.Words Tutorial
 
 Moet je **Word naar toegankelijke PDF converteren**? Je bent niet de enige. Veel ontwikkelaars worstelen met het omzetten van een `.docx` naar een PDF die voldoet aan de strenge PDF/UA‑2 toegankelijkheidsnormen, vooral wanneer de output geautomatiseerde audits moet doorstaan. In deze gids lopen we een schone, end‑to‑end oplossing door die precies dat doet—met Aspose.Words for .NET, een beproefde bibliotheek die het zware werk voor je afhandelt.
@@ -238,15 +234,8 @@ Deze tips houden je **documenttoegankelijkheid**‑pipeline robuust, zelfs wanne
 
 Soms moet je een specifieke alinea markeren als een *note* voor assistieve technologieën. Hier is een snelle manier om een aangepaste tag toe te voegen vóór het opslaan:
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Word‑document naar PDF converteren 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

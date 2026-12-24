@@ -24,10 +24,6 @@ title: Сохранить DOCX как TXT – экспортировать у�
 url: /ru/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить DOCX как TXT – Экспорт уравнений Word в LaTeX
 
 Когда‑то вам нужно **save docx as txt**, но вы боитесь, что ваши сложные уравнения исчезнут? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой, пытаясь извлечь обычный текст из файла Word и при этом сохранить математику в формате, понятном последующим инструментам.  
@@ -218,8 +214,3 @@ foreach (OfficeMath math in doc.GetChildNodes(NodeType.OfficeMath, true))
 ## Полный сквозной пример (без пропусков)
 
 Ниже представлен **entire
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinera rader
 
 ## Introduktion
@@ -121,14 +115,3 @@ Absolut! Du kan skapa ett skript för att automatisera den här processen för f
 ### Var kan jag få hjälp om jag stöter på problem?
 
 De [Aspose.Words supportforum](https://forum.aspose.com/c/words/8) är ett bra ställe att få hjälp och hitta lösningar på vanliga problem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

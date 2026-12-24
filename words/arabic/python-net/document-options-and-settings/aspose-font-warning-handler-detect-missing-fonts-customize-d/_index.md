@@ -28,10 +28,6 @@ title: معالج تحذير الخطوط في Aspose – اكتشاف الخط�
 url: /ar/python/document-options-and-settings/aspose-font-warning-handler-detect-missing-fonts-customize-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالج تحذير خطوط Aspose – اكتشاف الخطوط المفقودة وتخصيص تحميل المستند
 
 هل تساءلت يومًا كيف يمكنك الاستفادة من **معالج تحذير خطوط Aspose** لتتمكن من **اكتشاف الخطوط المفقودة** قبل أن تتسبب في تشويه تخطيط المستند؟ في هذا الدرس سنوضح لك كيفية **تخصيص تحميل المستند** في Aspose.Words باستخدام معالج تحذير بسيط مكتوب بلغة Python.  
@@ -246,8 +242,3 @@ First page rendered to first_page.png
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Master Document Loading with Aspose.Words for Python](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

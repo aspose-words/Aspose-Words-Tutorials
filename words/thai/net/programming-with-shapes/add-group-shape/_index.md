@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรูปร่างกลุ่ม
 
 ## การแนะนำ
@@ -143,14 +137,3 @@ doc.Save(dataDir + "WorkingWithShapes.AddGroupShape.docx");
 
 ### เป็นไปได้ไหมที่จะจัดกลุ่มรูปร่างแบบไดนามิกตามอินพุตของผู้ใช้?
 ใช่ คุณสามารถสร้างและจัดกลุ่มรูปร่างแบบไดนามิกตามอินพุตของผู้ใช้ได้โดยปรับคุณสมบัติและวิธีการให้เหมาะสม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

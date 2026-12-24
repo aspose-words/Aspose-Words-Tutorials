@@ -52,10 +52,6 @@ title: Cách thêm hình dạng vào tài liệu Word bằng Aspose.Words cho Ja
 url: /vi/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm hình dạng vào tài liệu Word bằng Aspose.Words cho Java
 
 Nếu bạn cần **thêm hình dạng vào tài liệu Word** một cách lập trình, Aspose.Words cho Java giúp thực hiện việc này một cách đơn giản. Trong hướng dẫn này, bạn sẽ học **cách chèn hình dạng**, kiểm soát khả năng hiển thị của nó, và **cách ẩn hình dạng** sao cho tệp cuối cùng trông đúng như mong muốn.
@@ -227,8 +223,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Spara markdown som docx i C# – steg‑för‑steg guide
 url: /sv/net/programming-with-markdownsaveoptions/save-markdown-as-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara markdown som docx i C# – steg‑för‑steg‑guide
 
 Om du behöver **spara markdown som docx** i en .NET‑applikation visar den här guiden exakt kod och konfiguration som krävs. Du får se hur du **konverterar markdown till docx** (Word) med GroupDocs.Viewer, hanterar understrykning och producerar en ren DOCX‑fil klar för vidare bearbetning.
@@ -223,16 +219,9 @@ Redo att automatisera ditt dokumentationsflöde? Prova att konvertera en batch a
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande tutorials täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [spara docx som markdown – Fullständig C#‑guide med bildextraktion](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Konvertera Docx‑fil till Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

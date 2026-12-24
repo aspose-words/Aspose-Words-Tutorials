@@ -60,10 +60,6 @@ title: Pythonで壊れたDOCXファイルを復元する – 完全ガイド
 url: /ja/python/document-operations/recover-corrupted-docx-files-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで破損したDOCXファイルを復元する – 完全ガイド
 
 例外を投げずに**破損したDOCX**ファイルを**復元**したいですか？ あなたは一人ではありません—多くの開発者が、Word文書が転送や編集中に壊れるという問題に直面します。幸い、Aspose.Words for Python は組み込みのリカバリモードを提供しており、**破損したDOCXを開く**ことができ、コンテンツを引き続き操作できます。このステップバイステップガイドでは、**リカバリ付きでdocxをロード**するために必要な正確なコードを解説し、各設定がなぜ重要かを説明し、文書が正常にロードされたことを確認する方法を示します。
@@ -270,8 +266,3 @@ A: もちろんです。復元後に `doc.save("output.pdf")` を呼び出して
 - [破損したDOCXを復元 – Word文書のオープンとロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [破損したDOCXを復元 & WordをMarkdownに変換](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [docxを復元する方法 – リカバリモード設定と破損したWordファイルのオープン](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

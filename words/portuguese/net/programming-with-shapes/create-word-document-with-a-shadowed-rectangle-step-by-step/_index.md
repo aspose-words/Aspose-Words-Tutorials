@@ -23,10 +23,6 @@ title: Criar documento Word com um retângulo sombreado – Guia passo a passo
 url: /pt/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento Word com um Retângulo com Sombra – Guia Passo a Passo
 
 Já precisou **criar documento word** que contenha um retângulo bem sombreado, mas não sabia por onde começar? Você não está sozinho — muitos desenvolvedores encontram o mesmo obstáculo ao começar a usar o Aspose.Words.  
@@ -215,8 +211,3 @@ Sinta‑se à vontade para experimentar — mudar a cor, o desfoque ou o tamanho
 ---
 
 *Pronto para colocar isso em produção? Pegue o código, ajuste os parâmetros e veja seus arquivos Word ganharem um acabamento profissional em segundos.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

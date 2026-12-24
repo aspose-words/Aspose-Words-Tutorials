@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szülőcsomópont lekérése
 
 ## Bevezetés
@@ -87,14 +81,3 @@ Igen, a teljes funkcionalitáshoz licenc szükséges. Kezdheti egy ingyenes pró
 
 ### Hol találok részletesebb dokumentációt?
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

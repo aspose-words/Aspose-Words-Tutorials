@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pindah Ke Dokumen Mulai Akhiri Di Dokumen Word
 
 ## Perkenalan
@@ -93,15 +87,3 @@ Ya, Aspose.Words untuk .NET mendukung .NET Framework dan .NET Core.
 
 ### Di mana saya dapat menemukan lebih banyak tutorial tentang Aspose.Words untuk .NET?  
 Anda dapat memeriksa [dokumentasi](https://reference.aspose.com/words/net/) atau kunjungi mereka [forum dukungan](https://forum.aspose.com/c/words/8) untuk bantuan lebih lanjut.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

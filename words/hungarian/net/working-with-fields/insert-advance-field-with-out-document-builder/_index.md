@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Előrehaladási mező beszúrása dokumentumszerkesztő nélkül
 
 ## Bevezetés
@@ -157,14 +151,3 @@ Az Aspose.Words for .NET ingyenes próbaverziót kínál, amelyet letölthet [it
 ### Hogyan kaphatok támogatást az Aspose.Words for .NET-hez?
 
 Támogatásért látogassa meg a következőt: [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

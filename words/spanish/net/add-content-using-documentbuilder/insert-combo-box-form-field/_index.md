@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar campo de formulario de cuadro combinado en un documento de Word
 
 ## Introducción
@@ -127,14 +121,3 @@ Sí, Aspose.Words admite varios campos de formulario, como cuadros de texto, cas
 
 ### ¿Dónde puedo encontrar más documentación?  
 Puede encontrar documentación detallada en el [Página de documentación de Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

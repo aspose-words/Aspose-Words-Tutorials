@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ooxml コンプライアンス ISO 29500_2008_Strict
 
 ## 導入
@@ -110,15 +104,3 @@ OOXML 準拠により、ドキュメントはさまざまなバージョンの M
 
 ### Aspose.Words for .NET に関するその他のリソースはどこで入手できますか?
 さらに多くのリソースとドキュメントが見つかります [ここ](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: docx를 txt로 저장 – 전체 C# 가이드
 url: /ko/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장 – 완전한 C# 튜토리얼
 
 docx를 txt로 **저장**해야 할 때, 수식을 그대로 유지하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 일반 텍스트 출력 시 수식이 사라져 기호가 뒤섞이는 문제에 부딪힙니다.  
@@ -239,8 +235,3 @@ class DocxToTxtConverter
 - LaTeX 렌더러(e.g., `MathJax`)와 통합해 웹 UI에서 수식을 미리 보기합니다.
 
 **export latex equations**에 대한 질문이 있거나 특정 워크플로에 맞게 프로세스를 조정하는 데 도움이 필요하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

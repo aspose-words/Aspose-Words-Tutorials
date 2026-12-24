@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd mellanslagstecken per nivå för listindrag
 
 ## Introduktion
@@ -113,14 +107,3 @@ Ja, du kan ändra listformatering och indenteringsinställningar när som helst 
 
 ### Vilka andra dokumentformat stöder listindragningsinställningar?
 Förutom textfiler kan listindragningsinställningar tillämpas på andra format som DOCX, PDF och HTML när Aspose.Words används.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

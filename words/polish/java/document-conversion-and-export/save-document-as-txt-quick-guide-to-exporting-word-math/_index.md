@@ -23,10 +23,6 @@ title: Zapisz dokument jako TXT – szybki przewodnik po eksportowaniu matematyk
 url: /pl/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument jako TXT – Szybki przewodnik po eksportowaniu równań Word
 
 Czy kiedykolwiek potrzebowałeś **zapisz dokument jako txt**, ale nie byłeś pewien, jak zachować równania matematyczne? Nie jesteś sam. Wielu programistów napotyka problem, gdy próbują przekształcić bogaty plik Word w zwykły tekst, szczególnie gdy te pliki zawierają Office Math.  
@@ -224,8 +220,3 @@ Jeśli chcesz pójść głębiej, spróbuj zamienić `OfficeMathExportMode.TXT` 
 * **How to save txt** z własnymi konwencjami zakończeń linii dla Windows vs. Unix.  
 
 Śmiało zostaw komentarz, jeśli napotkasz problem, lub podziel się własnymi wskazówkami dotyczącymi obsługi trudnych równań. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

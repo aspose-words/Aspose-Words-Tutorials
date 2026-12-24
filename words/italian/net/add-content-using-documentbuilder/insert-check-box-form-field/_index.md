@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci campo modulo casella di controllo nel documento Word
 
 ## Introduzione
@@ -119,15 +113,3 @@ Assolutamente! Aspose.Words per .NET fornisce diversi parametri per personalizza
 ### Dove posso trovare altri tutorial su Aspose.Words per .NET?
 
 Puoi trovare tutorial e documentazione completi su [Pagina di documentazione di Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

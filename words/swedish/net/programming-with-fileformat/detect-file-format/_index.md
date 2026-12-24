@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera dokumentfilformat
 
 ## Introduktion
@@ -180,15 +174,3 @@ Du kan få ett tillfälligt körkort från [Aspose-köp](https://purchase.aspose
 
 ### Var kan jag hitta dokumentationen för Aspose.Words?
 Dokumentationen för Aspose.Words finns här [här](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

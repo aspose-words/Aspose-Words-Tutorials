@@ -23,10 +23,6 @@ title: แปลง DOCX เป็น Markdown – ดึงรูปภาพ�
 url: /th/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-extract-images-from-docx-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง DOCX เป็น Markdown – ดึงรูปภาพจาก DOCX ด้วย C#
 
 เคยต้องการ **แปลง DOCX เป็น Markdown** แต่พบปัญหารูปภาพหายไปในผลลัพธ์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการเวอร์ชัน markdown เหมาะอย่างยิ่งสำหรับการควบคุมเวอร์ชันหรือ static‑site generators แต่รูปภาพกลับถูกละทิ้ง ทำให้เอกสารที่เต็มไปด้วยเนื้อหากลายเป็นไฟล์ข้อความเปล่าเปลี่ยว  
@@ -307,8 +303,3 @@ class Program
 จากนี้คุณสามารถ:
 
 - Plug
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

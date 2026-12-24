@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μην αποθηκεύετε την κουκκίδα εικόνας
 
 ## Εισαγωγή
@@ -103,15 +97,3 @@ doc.Save(dataDir + "WorkingWithDocSaveOptions.DoNotSavePictureBullet.docx", save
 
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Words για .NET;
 Μπορείτε να αγοράσετε μια άδεια χρήσης από το [Κατάστημα Aspose](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

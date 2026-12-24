@@ -23,10 +23,6 @@ title: 'PDF‑sparalternativ: Konvertera DOCX till PDF med formtaggar'
 url: /sv/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Konvertera DOCX till PDF och exportera former som inline‑taggar
 
 Har du någonsin undrat hur **pdf save options** kan hjälpa dig att **convert docx to pdf** samtidigt som flytande former hålls prydliga? Du är inte ensam. Många utvecklare stöter på problem när deras Word‑dokument innehåller bilder, textrutor eller ritobjekt som hoppar runt efter konvertering.  
@@ -185,8 +181,3 @@ Prova det, justera alternativen så de passar ditt projekt, och låt biblioteket
 ---
 
 ![Diagram illustrating pdf save options in action](image.png "pdf save options diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

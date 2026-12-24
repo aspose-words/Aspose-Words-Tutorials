@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar imágenes como Wmf
 
 ## Introducción
@@ -90,14 +84,3 @@ Sí, Aspose.Words para .NET requiere una licencia. Puedes adquirirla. [aquí](ht
 
 ### ¿Existen requisitos de sistema específicos para Aspose.Words para .NET?
 Aspose.Words para .NET es compatible con .NET Framework, .NET Core y .NET Standard. Asegúrese de que su entorno de desarrollo cumpla estos requisitos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

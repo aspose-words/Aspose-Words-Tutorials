@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáadás Eltávolítás Hozzászólás Válasz
 
 ## Bevezetés
@@ -102,14 +96,3 @@ Igen, a dokumentum szakaszai között navigálhat, és az egyes szakaszokon bel�
 ### Az Aspose.Words for .NET támogat más megjegyzésekkel kapcsolatos funkciókat is?
 
 Igen, az Aspose.Words for .NET széleskörű támogatást nyújt a megjegyzésekkel kapcsolatos különféle funkciókhoz, beleértve az új megjegyzések hozzáadását, a megjegyzéstulajdonságok beállítását és egyebeket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

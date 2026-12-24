@@ -51,10 +51,6 @@ title: Samouczek Aspose.Words ActiveX – wstaw przycisk CommandButton przy uży
 url: /pl/java/images-shapes/aspose-words-activex-tutorial-insert-a-commandbutton-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek Aspose.Words ActiveX – wstawienie CommandButton w Javie
 
 Jeśli potrzebujesz osadzić kontrolkę ActiveX w pliku Word, ten **samouczek Aspose.Words ActiveX** przeprowadzi Cię przez cały proces. Zobaczysz, jak utworzyć pusty dokument, wstawić CommandButton, ustawić jego właściwości i zapisać wynik — wszystko przy użyciu czystego kodu Java.
@@ -227,8 +223,3 @@ Następne tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Używanie obiektów OLE i kontrolek ActiveX w Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Konwersja Word do RTF z samouczkiem Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

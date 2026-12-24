@@ -22,10 +22,6 @@ title: Word에서 마크다운 파일 만들기 – 수식 내보내기 완전 �
 url: /ko/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 마크다운 파일 만들기 – 완전 가이드
 
 Word 문서에서 **마크다운 파일 만들기**가 필요했지만 수식을 그대로 유지하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 **워드 마크다운 변환**을 시도하면서 수학 콘텐츠를 보존하는 데 어려움을 겪고 있습니다, 특히 대상 플랫폼이 LaTeX 또는 MathML을 기대할 때 더욱 그렇습니다.  
@@ -212,8 +208,3 @@ dotnet run mathml     # Produces MathML markdown
 ![마크다운 파일 생성 예시](/images/create-markdown-file.png "LaTeX 수식이 표시된 생성된 마크다운 파일의 스크린샷")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,23 +59,11 @@ og_description: Aspose.Words for .NET ile bir Word altbilgisine canlı sayfa num
 og_image_alt: Aspose.Words for .NET kullanarak bir Word belgesinin altbilgisine otomatik sayfa numaraları eklemeyi gösteren kılavuz
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak bir Word belgesinin altbilgisine sayfa numaraları ekleyin
 Bu öğreticide Aspose.Words Document ve DocumentBuilder kullanarak bir Word belgesinin birincil altbilgisine otomatik olarak güncellenen sayfa numaraları nasıl eklenir gösterilmektedir. Sayfa numaralarını programlı olarak ekleyerek, dosyanın tamamında manuel düzenleme yapmadan tutarlı sayfalama sağlarsınız. Örnek kod .NET ortamında çalıştırılmaya hazırdır.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -114,12 +102,3 @@ A: `InsertField` alan kodunu ve isteğe bağlı bir alan sonucunu alır; `null` 
 
 **Q: Aynı "Page X of Y" alanlarını altbilgi yerine üstbilgiye yerleştirebilir miyim?**  
 A: Evet—alanları eklemeden önce `HeaderFooterType.FooterPrimary` yerine `HeaderFooterType.HeaderPrimary` (veya başka bir üstbilgi türü) ile değiştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

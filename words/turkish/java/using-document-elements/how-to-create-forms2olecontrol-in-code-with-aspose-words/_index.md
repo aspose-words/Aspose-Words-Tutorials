@@ -62,10 +62,6 @@ title: Aspose.Words ile kodda forms2olecontrol nasıl oluşturulur
 url: /tr/java/using-document-elements/how-to-create-forms2olecontrol-in-code-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile kod içinde forms2olecontrol oluşturma
 
 Kod içinde **forms2olecontrol oluşturmanız** gerekiyorsa, bu kılavuz Aspose.Words .NET API'sini kullanarak bunu tam olarak nasıl yapacağınızı gösterir. AktifX komut düğmesi gerektiren bir şablonu otomatikleştiriyor olun ya da bir Word belgesini programlı olarak zenginleştirmek istiyor olun, aşağıdaki adımlar kontrolün eklenmesinden görünümünün yapılandırılmasına kadar her şeyi kapsar.
@@ -283,8 +279,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [.NET için Aspose.Words kullanarak Word belgesinde Grup Şekli oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words ile Word'de dikdörtgen şekil oluşturma – Adım adım rehber](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

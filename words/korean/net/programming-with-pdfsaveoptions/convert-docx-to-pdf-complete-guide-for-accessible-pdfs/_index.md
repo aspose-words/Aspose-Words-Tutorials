@@ -22,10 +22,6 @@ title: docx를 pdf로 변환 – 접근 가능한 PDF를 위한 완전 가이드
 url: /ko/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 pdf로 변환 – 접근 가능한 PDF를 위한 완전 가이드
 
 진짜 접근 가능한 결과물을 제공하는 API가 어떤 것인지 확신이 서지 않아 **convert docx to pdf**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 기업 프로젝트에서 PDF는 PDF/UA 검증을 통과해야 하며, 그렇지 않으면 접근성 감사에서 실패합니다.  
@@ -185,8 +181,3 @@ PDF is UA‑compliant ✅
 다음 단계가 준비되셨나요? 워터마크를 추가하면서 **export docx to pdf**를 시도하거나, 여러 Word 파일을 하나의 접근 가능한 PDF로 병합하는 Aspose.Words API를 탐색해 보세요. 가능성은 무한하며, 여기서 다진 기반을 바탕으로 어떤 PDF‑생성 과제도 해결할 수 있을 것입니다.
 
 코딩 즐겁게!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

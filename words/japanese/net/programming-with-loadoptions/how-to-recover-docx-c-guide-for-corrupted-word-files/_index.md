@@ -22,10 +22,6 @@ title: docx の復元方法 – 破損した Word ファイルのための C# �
 url: /ja/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx の復元方法 – 完全 C# チュートリアル
 
 開けない **docx の復元方法** を考えたことはありませんか？同僚が Visual Studio をクラッシュさせる Word 文書を送ってきたり、夜間バッチジョブが途中で書きかけのレポートでつまずいたりすることがあるかもしれません。そんな時、プログラムで破損した Word ファイルを救出できる能力は命綱のように感じられます。
@@ -177,8 +173,3 @@ Aspose.Words を用いた **docx の復元方法** を網羅し、**load docx wi
 次のステップは？ 復元したドキュメントを PDF に変換したり、アップロードを受け付けてクリーンコピーを返す ASP .NET Core API に統合したりしてみてください。パターンはスケーラブルです—重要なのは `LoadOptions` の設定、`PageCount` の確認、そして必ず新しいファイルに保存することです。
 
 質問やまだ開かない厄介なファイルがあれば、下のコメント欄に投稿してください。一緒にトラブルシュートしましょう。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Simpan docx sebagai txt – Ekspor Matematika ke LaTeX dengan Aspose.Word
 url: /id/net/programming-with-txtsaveoptions/save-docx-as-txt-export-math-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai txt – Ekspor Math ke LaTeX dengan Aspose.Words
 
 Pernahkah Anda perlu **save docx as txt** tetapi khawatir persamaan mewah Anda akan hilang? Anda bukan satu-satunya—para pengembang terus bertanya, “Bagaimana cara **convert docx to txt** tanpa kehilangan math?” Kabar baiknya, Aspose.Words membuatnya sangat mudah. Dalam beberapa baris C# saja Anda dapat **convert docx to txt** dan setiap objek Office Math akan dirender sebagai LaTeX.
@@ -183,8 +179,3 @@ Anda sekarang tahu cara **save docx as txt** sambil mempertahankan setiap persam
 Apa selanjutnya? Coba ganti `OfficeMathExportMode` dengan `Unicode` jika Anda membutuhkan math teks biasa, atau alirkan `.txt` yang dihasilkan ke generator situs statis untuk pembuatan dokumentasi. Anda juga dapat memproses batch seluruh folder file Word dengan loop `foreach` sederhana—sempurna untuk pipeline pelaporan otomatis.
 
 Ada pertanyaan tentang **how to export math** dalam format lain, atau butuh bantuan mengintegrasikan ini ke layanan ASP.NET Core? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

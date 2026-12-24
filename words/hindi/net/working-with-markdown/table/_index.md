@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मेज़
 
 ## परिचय
@@ -100,13 +94,3 @@ Aspose.Words for .NET में टेबल बनाना और कस्ट
 
 ### मैं तालिका से बॉर्डर कैसे हटाऊं?
 आप बॉर्डर शैली को इस प्रकार सेट करके बॉर्डर हटा सकते हैं `LineStyle.None` प्रत्येक सीमा प्रकार के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

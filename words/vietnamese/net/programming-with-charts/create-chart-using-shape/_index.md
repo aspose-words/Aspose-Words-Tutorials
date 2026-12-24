@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo & Tùy chỉnh Biểu đồ Sử dụng Shape
 
 ## Giới thiệu
@@ -111,15 +105,3 @@ Bạn có thể mua giấy phép trực tiếp từ trang web Aspose [đây](htt
 ### Tôi phải làm sao nếu cần giấy phép tạm thời cho một dự án ngắn hạn?
 
 Aspose cung cấp giấy phép tạm thời mà bạn có thể yêu cầu [đây](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

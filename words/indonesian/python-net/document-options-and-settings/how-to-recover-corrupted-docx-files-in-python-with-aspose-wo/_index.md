@@ -36,10 +36,6 @@ title: Cara memulihkan file docx yang rusak di Python dengan Aspose.Words
 url: /id/python/document-options-and-settings/how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memulihkan file docx yang rusak di Python dengan Aspose.Words
 
 Jika Anda perlu **memulihkan file docx yang rusak**, panduan ini menunjukkan cara yang andal untuk melakukannya menggunakan Aspose.Words untuk Python. Baik file terputus saat disimpan, ditransfer melalui jaringan tidak stabil, atau sekadar rusak karena kesalahan disk, Anda dapat memuat dokumen dengan mode pemulihan dan menyelamatkan sebagian besar kontennya.
@@ -163,17 +159,10 @@ Selanjutnya, jelajahi topik terkait seperti **mengekstrak teks dari dokumen yang
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to recover corrupted Word document and save recovered Word file with Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
 - [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
 - [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

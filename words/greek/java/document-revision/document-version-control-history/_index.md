@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος έκδοσης εγγράφου και ιστορικό
-
 
 ## Εισαγωγή
 
@@ -103,14 +96,3 @@ doc.save("sample_v2.docx");
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε ολοκληρωμένη τεκμηρίωση και πρόσθετους πόρους για το Aspose.Words για Java στη διεύθυνση [εδώ](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

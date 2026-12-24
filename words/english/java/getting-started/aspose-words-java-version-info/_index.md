@@ -11,14 +11,6 @@ keywords:
 
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Display Aspose.Words Version Info in Java: A Developer's Guide
 
 ## Introduction
@@ -170,14 +162,3 @@ A5: Ensure your `build.gradle` file includes the correct implementation line, an
 - **Free Trial**: [Start Now](https://releases.aspose.com/words/java/)
 - **Temporary License**: [Get Here](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Community Support](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

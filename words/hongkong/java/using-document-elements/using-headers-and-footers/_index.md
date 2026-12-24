@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用頁首和頁尾
-
 
 在本綜合指南中，我們將引導您完成在 Aspose.Words for Java 中使用頁首和頁尾的過程。頁首和頁尾是文件格式化中的重要元素，Aspose.Words 提供了強大的工具來根據您的需求建立和自訂它們。
 
@@ -235,14 +228,3 @@ copyHeadersFootersFromPreviousSection方法原始碼
 
 ### 5. 如何開始使用 Aspose.Words for Java？
 首先，請訪問 [Aspose.Words Java文檔](https://reference.aspose.com/words/java/) 有關使用 API 的全面指導。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

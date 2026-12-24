@@ -7,13 +7,6 @@ weight: 10
 url: /net/compare-documents/compare-for-equal/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compare For Equal In Word Document
 
 ## Introduction
@@ -100,15 +93,3 @@ You can save the document using the `Save` method, and the revisions will be hig
 
 ### Does Aspose.Words for .NET support comparison in languages other than English?
 Yes, Aspose.Words for .NET supports document comparison in multiple languages.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

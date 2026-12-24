@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok összekapcsolása és hozzáfűzése
 
 Az Aspose.Words for .NET oktatóanyagok bemutatják a Word-dokumentumok szövegszerkesztésének különböző funkcióit és technikáit az alkalmazásaidban. Az egyik ilyen oktatóanyag a „Dokumentumok egyesítése és egyesítése”, amely bemutatja, hogyan egyesíthetsz több Word-dokumentumot egyetlen dokumentummá. Megtanulod, hogyan használd a `Document` osztály dokumentumok megnyitásához és kezeléséhez, valamint a `AppendDocument` módszer egy dokumentum tartalmának egy másikhoz való hozzáfűzésére. Ez az oktatóanyag lépésről lépésre bemutatja a művelet egyszerű végrehajtását.
@@ -48,14 +42,3 @@ Ezek az Aspose.Words for .NET oktatóanyagok értékes forrásokat biztosítanak
 | [Link fejlécek és láblécek](./link-headers-footers/) | Tanulja meg, hogyan csatolhat fejléceket és lábléceket dokumentumok között az Aspose.Words for .NET programban. Gondoskodjon a konzisztenciáról és a formázás integritásáról könnyedén. |
 | [Forrás fejlécek és láblécek eltávolítása](./remove-source-headers-footers/) | Ismerje meg, hogyan távolíthat el fejléceket és lábléceket a Word-dokumentumokból az Aspose.Words for .NET segítségével. Egyszerűsítse dokumentumkezelését lépésről lépésre bemutató útmutatónkkal. |
 | [Fejlécek és láblécek leválasztása](./unlink-headers-footers/) Ismerje meg, hogyan szüntetheti meg a fejlécek és láblécek összekapcsolását Word-dokumentumokban az Aspose.Words for .NET segítségével. Kövesse részletes, lépésről lépésre szóló útmutatónkat a dokumentumkezelés elsajátításához. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

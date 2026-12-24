@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstraksi dan Manipulasi Konten
 
 ## Pengantar Ekstraksi dan Manipulasi Konten di Aspose.Words Tutorial
@@ -48,13 +42,3 @@ Pelajari teknik pencarian dan penggantian tingkat lanjut dalam dokumen Word meng
 Pelajari cara menghapus dan menyempurnakan konten dalam dokumen Word secara efisien menggunakan Aspose.Words untuk Python. Panduan langkah demi langkah dengan contoh kode sumber.
 ### [Cara Mengatur Callback untuk Mengekspor Gambar dari DOCX](./how-to-set-callback-for-exporting-images-from-docx/)
 Pelajari cara mengatur callback untuk mengekspor gambar dari file DOCX menggunakan Aspose.Words untuk Python. Panduan langkah demi langkah dengan contoh kode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

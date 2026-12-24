@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การพิมพ์หน้าเอกสารเฉพาะ
-
 
 ## การแนะนำ
 
@@ -107,14 +100,3 @@ doc.print(printOptions);
 ### มี Aspose.Words เวอร์ชันทดลองใช้งานสำหรับ Java หรือไม่
 
 ใช่ คุณสามารถดาวน์โหลด Aspose.Words for Java เวอร์ชันทดลองใช้ได้จากเว็บไซต์ ซึ่งจะช่วยให้คุณสำรวจฟีเจอร์ต่างๆ ของไลบรารีและดูว่าตรงตามความต้องการของคุณหรือไม่ก่อนซื้อใบอนุญาต
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

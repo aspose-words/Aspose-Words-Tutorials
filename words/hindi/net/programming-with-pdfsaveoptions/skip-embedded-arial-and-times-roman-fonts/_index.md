@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एरियल और टाइम्स रोमन फ़ॉन्ट्स को छोड़कर पीडीएफ आकार को अनुकूलित करें
 
 ## परिचय
@@ -93,14 +87,3 @@ Aspose.Words for .NET एक निःशुल्क परीक्षण प�
 
 ### मैं .NET के लिए Aspose.Words पर अधिक ट्यूटोरियल कहां पा सकता हूं?
 आप व्यापक दस्तावेज और ट्यूटोरियल पा सकते हैं [यहाँ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

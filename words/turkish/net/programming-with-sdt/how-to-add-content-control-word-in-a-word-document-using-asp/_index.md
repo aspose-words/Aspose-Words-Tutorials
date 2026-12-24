@@ -49,10 +49,6 @@ title: Aspose.Words kullanarak bir Word belgesine içerik denetimi ekleme
 url: /tr/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words kullanarak bir Word belgesine content control word ekleme
 
 Bir Word dosyasına **content control word** eklemeniz gerekiyorsa, bu öğretici Aspose.Words for .NET kütüphanesiyle bunu tam olarak nasıl yapacağınızı gösterir. Form‑benzeri bir belge oluşturuyor ya da veri girişini otomatikleştiriyor olun, **how to create content control** tek bir adımda bir çalışanın kimliğini yakalayan bir içerik denetimi oluşturmayı öğreneceksiniz.
@@ -151,8 +147,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

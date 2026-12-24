@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Metin Bulma ve Değiştirme
-
 
 ## Java için Aspose.Words'de Metin Bulma ve Değiştirmeye Giriş
 
@@ -364,14 +357,3 @@ Evet, Word belgenizin üstbilgileri ve altbilgilerindeki metni değiştirebilirs
 ### UseLegacyOrder seçeneği ne işe yarar?
 
 The `UseLegacyOrder` seçenek `FindReplaceOptions` bul ve değiştir işlemlerini gerçekleştirirken eski sırayı kullanmanıza olanak tanır. Bu, eski sıra davranışının istendiği belirli senaryolarda yararlı olabilir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

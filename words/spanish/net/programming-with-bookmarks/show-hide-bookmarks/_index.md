@@ -7,10 +7,6 @@ weight: 10
 url: /es/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mostrar Ocultar marcadores en un documento de Word
 
 ## Introducción
@@ -158,9 +154,3 @@ Si el marcador no existe, el método arrojará un error. Asegúrese de que el ma
 
 ### ¿Cómo puedo obtener soporte si tengo problemas?
  Puede obtener apoyo de la comunidad Aspose[aquí](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

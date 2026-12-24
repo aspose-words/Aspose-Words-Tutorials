@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentsammanslagning
-
 
 Dokumentsammanslagning är en viktig aspekt av ordbehandling och dokumentbehandling som gör det möjligt för användare att kombinera flera dokument till en enda, enhetlig fil. Aspose.Words för Java är ett kraftfullt och mångsidigt bibliotek som underlättar sömlös dokumentsammanslagning i Java-applikationer. I den här artikeln kommer vi att fördjupa oss i grunderna för dokumentsammanslagning och utforska hur Aspose.Words förenklar processen för Java-utvecklare.
 
@@ -42,13 +35,3 @@ Lär dig hur du kopplar ihop och lägger till dokument med Aspose.Words för Jav
 Lär dig hur du jämför dokument för att hitta skillnader med Aspose.Words i Java. Vår steg-för-steg-guide säkerställer korrekt dokumenthantering.
 ### [Sammanfoga dokument med DocumentBuilder](./merging-documents-documentbuilder/)
 Lär dig hur du manipulerar Word-dokument med Aspose.Words för Java. Skapa, redigera, sammanfoga och konvertera dokument programmatiskt i Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

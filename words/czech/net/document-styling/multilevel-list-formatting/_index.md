@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte víceúrovňové seznamy ve Wordu pomocí Aspose.Words
 Tento příklad ukazuje, jak vytvořit víceúrovňový seznam v dokumentu Word pomocí Aspose.Words pro .NET. Inicializuje nový dokument a instanci DocumentBuilder, použije formát číslování, vytvoří hlavní a podpoložky a uloží dokument jako soubor .docx. Postupujte podle podrobného návodu, abyste efektivně naformátovali dokument s číslovanými seznamy.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 Chcete-li použít Aspose.Words pro .NET, postupujte takto:
 1. Stáhněte si knihovnu: Navštivte [Stránka pro stažení Aspose.Words pro .NET](https://www.aspose.com/downloads/words/net).
@@ -37,16 +25,6 @@ Chcete-li použít Aspose.Words pro .NET, postupujte takto:
 4. Použít licenci (volitelné):  
    Chcete-li používat plnou verzi, [požádat o licenci](https://purchase.aspose.com/temporary-license/) nebo použijte [bezplatná zkušební verze](https://releases.aspose.com/words/net/).  
 
-
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

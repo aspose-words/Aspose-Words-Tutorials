@@ -25,10 +25,6 @@ title: Wie man DOCX wiederherstellt – Wiederherstellungsmodus einstellen & War
 url: /de/java/document-loading-and-saving/how-to-recover-docx-set-recovery-mode-display-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man DOCX wiederherstellt – Wiederherstellungsmodus festlegen & Warnungen anzeigen
 
 Haben Sie schon einmal eine **DOCX**‑Datei geöffnet und nur wirren Text oder einen fehlenden Absatz gesehen? Genau dann fragen Sie sich, *wie man docx*‑Dateien wiederherstellen kann, ohne Stunden an Arbeit zu verlieren. Die gute Nachricht ist, dass Aspose.Words for Java einen integrierten Wiederherstellungsmodus bietet, der Probleme aufspürt, die guten Teile behält und sogar sagt, was schiefgelaufen ist.
@@ -204,8 +200,3 @@ Wir haben gerade **how to recover docx**‑Dateien behandelt, indem wir **load o
 Nächste Schritte? Tauschen Sie `RECOVER_WITH_WARNINGS` gegen `RECOVER_SILENTLY` in einem Hoch‑Volumen‑Job aus oder integrieren Sie die Warnungsliste in Ihr Monitoring‑System. Sie können auch weitere Aspose.Words‑Funktionen wie **document protection** oder **format conversion** erkunden – all diese respektieren dieselben Wiederherstellungseinstellungen.
 
 Haben Sie weitere Fragen zum Wiederherstellen von Dokumenten, zum Umgang mit anderen Office‑Formaten oder zum Anpassen von Aspose.Words‑Einstellungen? Hinterlassen Sie einen Kommentar, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

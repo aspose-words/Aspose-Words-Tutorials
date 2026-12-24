@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn biểu đồ phân tán vào tài liệu Word
 
 ## Giới thiệu
@@ -94,14 +88,3 @@ Hoàn toàn có thể cập nhật dữ liệu biểu đồ một cách linh ho�
 
 ### Tôi có thể nhận thêm sự hỗ trợ hoặc trợ giúp cho Aspose.Words ở đâu?
 Để được hỗ trợ thêm, hãy truy cập [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

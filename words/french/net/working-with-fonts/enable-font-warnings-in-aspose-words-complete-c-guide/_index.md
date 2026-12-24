@@ -26,10 +26,6 @@ title: Activer les avertissements de polices dans Aspose.Words – Guide complet
 url: /fr/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Activer les avertissements de police dans Aspose.Words – Guide complet C# 
 
 Vous vous êtes déjà demandé pourquoi un document Word apparaît soudainement différent après l'avoir chargé de façon programmatique ? **Activer les avertissements de police** et vous saurez immédiatement quand Aspose.Words remplace une police manquante par une police de secours. Dans ce tutoriel, nous parcourrons un exemple pratique qui non seulement capture ces substitutions mais explique également *pourquoi* elles se produisent.
@@ -164,8 +160,3 @@ Vous venez d'ajouter un filet de sécurité à votre flux de travail **Aspose.Wo
 - **Expérimenter différents formats de document** (`.doc`, `.rtf`, `.html`) pour voir comment chacun gère les polices manquantes.  
 
 Des questions ou un scénario particulier ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

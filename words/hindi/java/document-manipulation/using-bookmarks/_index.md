@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Words में बुकमार्क का उपयोग करना
-
 
 ## जावा के लिए Aspose.Words में बुकमार्क का उपयोग करने का परिचय
 
@@ -122,14 +115,3 @@ Aspose.Words for Java में बुकमार्क का उपयोग 
 ### मैं Aspose.Words for Java के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण और डाउनलोड के लिए, यहां जाएं [जावा दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: WordからLaTeXをエクスポートする方法 – 完全なC#ガイド
 url: /ja/net/basic-conversions/how-to-export-latex-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から LaTeX をエクスポートする方法 – 完全 C# ガイド
 
 Microsoft Word ファイルから手動で各数式をコピーせずに **LaTeX をエクスポートする方法** を考えたことはありませんか？ あなただけではありません。多くの開発者が数式が多いドキュメントを LaTeX フレンドリーなワークフローに移行する必要があります—例えば研究論文、宿題の解答、または自動レポートパイプラインなどです。  
@@ -200,8 +196,3 @@ A: 直接はできません。LaTeX と Word は異なるスタイリングモ�
 * この手法と Markdown ジェネレータを組み合わせて、完全なドキュメントサイトを作成する。
 
 ぜひご自身のプロジェクトで試してみてください。たとえば、現在 Word で管理している卒業論文を、手動で数式を入力せずに LaTeX に移行できるかもしれません。問題があればコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

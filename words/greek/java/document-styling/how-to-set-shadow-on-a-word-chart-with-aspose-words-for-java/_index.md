@@ -55,10 +55,6 @@ title: Πώς να ορίσετε σκιά σε γράφημα Word με το As
 url: /el/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε σκιά σε ένα γράφημα Word με Aspose.Words για Java
 
 Αν χρειάζεστε **πώς να ορίσετε σκιά σε ένα γράφημα Word** γρήγορα, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα χρησιμοποιώντας το Aspose.Words για Java. Θα μάθετε πώς να **φορτώνετε ένα έγγραφο Word**, να ανακτήσετε το πρώτο γράφημα και στη συνέχεια να εφαρμόσετε τόσο το εφέ σκιάς όσο και ένα προσαρμοσμένο περίγραμμα.
@@ -228,8 +224,3 @@ for (Shape shape : charts) {
 - [Πώς να δημιουργήσετε γράφημα στήλης χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Πώς να ορίσετε LoadOptions στο Aspose.Words για Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusionar documentos con DocumentBuilder
-
 
 ## Introducción a la fusión de documentos con DocumentBuilder
 
@@ -102,14 +95,3 @@ Sí, Aspose.Words admite varios formatos de documentos, como DOC, RTF, HTML, PDF
 ### ¿Dónde puedo encontrar más documentación y recursos?
 
 Puede encontrar documentación y recursos completos para Aspose.Words para Java en el sitio web de Aspose: [Documentación de Aspose.Words para Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

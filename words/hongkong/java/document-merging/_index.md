@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件合併
-
 
 文件合併是文字處理和文件處理的一個重要方面，它允許使用者將多個文件合併為一個統一的文件。 Aspose.Words for Java 是一個功能強大且用途廣泛的程式庫，可促進 Java 應用程式中的無縫文件合併。在本文中，我們將深入研究文件合併的基礎知識，並探討 Aspose.Words 如何簡化 Java 開發人員的流程。
 
@@ -42,13 +35,3 @@
 了解如何使用 Java 中的 Aspose.Words 比較文件的差異。我們的逐步指南可確保準確的文件管理。
 ### [使用 DocumentBuilder 合併文檔](./merging-documents-documentbuilder/)
 了解如何使用 Aspose.Words for Java 操作 Word 文件。使用 Java 以程式設計方式建立、編輯、合併和轉換文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

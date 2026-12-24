@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suddivisione dei documenti in pagine in Aspose.Words per Java
-
 
 Se lavori con l'elaborazione di documenti in Java, Aspose.Words per Java è una potente API che può aiutarti a dividere i documenti in pagine separate in modo efficiente. In questo tutorial passo passo, ti guideremo attraverso il processo di divisione dei documenti utilizzando il codice sorgente fornito. Al termine di questo tutorial, sarai in grado di dividere i documenti con facilità, migliorando le tue capacità di gestione dei documenti.
 
@@ -702,14 +695,3 @@ Aspose.Words per Java non impone limitazioni specifiche al numero di pagine che 
 ### Come posso gestire intestazioni e piè di pagina quando divido i documenti?
 
 Intestazioni e piè di pagina possono essere gestiti durante la suddivisione dei documenti utilizzando la libreria Aspose.Words per Java. È possibile copiare il contenuto di intestazioni e piè di pagina dal documento originale ai documenti suddivisi, garantendone la corretta conservazione. Potrebbe essere necessario personalizzare questo processo in base ai requisiti specifici per intestazioni e piè di pagina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Buat diagram radial dan sisipkan diagram ke Word dengan Java
 url: /id/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat diagram radial dan sisipkan diagram ke Word dengan Java
 
 Jika Anda perlu **membuat diagram radial** dalam file Word menggunakan Java, tutorial ini akan menunjukkan secara tepat caranya. Anda akan melihat cara **menyisipkan diagram ke Word**, mengatur dimensi diagram, dan membuat **dokumen Word kosong** dari awal.
@@ -236,8 +232,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Sisipkan Diagram Area ke Dokumen Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

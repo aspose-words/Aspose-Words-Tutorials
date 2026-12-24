@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تتبع وإدارة مراجعات المستندات
-
 
 ## مقدمة
 
@@ -132,14 +125,3 @@ doc.save("MyDocument_v2.docx");
 ## خاتمة
 
 في هذا الدليل الشامل، استكشفنا كيفية تتبع وإدارة مراجعات المستندات باستخدام Aspose.Words لجافا. بدءًا من فهم أساسيات Aspose.Words لجافا ووصولًا إلى تمكين تتبع المراجعات وإدارة إصدارات المستندات، أصبحت لديك الآن المعرفة اللازمة لإدارة مراجعات المستندات بفعالية في مشاريعك. يُعد Aspose.Words لجافا أداة فعّالة تُبسّط العملية، سواءً كنت مبتدئًا أو مطورًا خبيرًا. ابدأ باستخدامه اليوم وسهّل مهام إدارة مستنداتك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

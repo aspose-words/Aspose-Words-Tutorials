@@ -23,18 +23,6 @@ title: DOCX'ten LaTeX Nasıl Dışa Aktarılır – Word'ü TXT'ye Dönüştürm
 url: /tr/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-txt-guide/
 ---
 
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten LaTeX Nasıl Dışa Aktarılır – Word'ü TXT'ye Dönüştürme Rehberi
 
 Hiç **LaTeX'i dışa aktarmanın** bir Word dosyasından, şık denklemleri kaybetmeden nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Birçok bilimsel projede kaynak belge *.docx* formatında iken, sonraki iş akışı LaTeX parçacıklarını düz‑metin dosyasında bekler. İyi haber? Birkaç satır C# kodu ile **docx'i txt'ye dönüştürebilir**, her Word denklemini temiz LaTeX olarak tutabilir ve kullanıma hazır bir *.txt* dosyası elde edebilirsiniz.
@@ -173,8 +161,3 @@ Sadece birkaç satır kodla **LaTeX'i dışa aktarmayı**, **docx'i txt'ye dön�
 - **Diğer Formatları Keşfedin:** Aspose.Words ayrıca `HtmlSaveOptions`, `MarkdownSaveOptions` vb. destekler – web içeriği sunmanız gerektiğinde ideal.
 
 Deney yapmaktan, `TxtSaveOptions` ayarlarını ince ayarlamaktan ve bulgularınızı paylaşmaktan çekinmeyin. Sorunlarla karşılaşırsanız ya da geliştirme fikirleriniz varsa aşağıya yorum bırakın. İyi kodlamalar ve Word ile LaTeX arasındaki sorunsuz köprünün tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

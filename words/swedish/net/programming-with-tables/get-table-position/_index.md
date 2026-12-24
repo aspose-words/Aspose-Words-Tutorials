@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta tabellposition
 
 ## Introduktion
@@ -110,14 +104,3 @@ Du måste navigera genom dokumentets nodträd för att komma åt kapslade tabell
 ### Finns det en testversion tillgänglig?
 
 Ja, du kan få en [gratis provperiod](https://releases.aspose.com/) eller en [tillfällig licens](https://purchase.aspose.com/temporary-license/) att prova Aspose.Words för .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

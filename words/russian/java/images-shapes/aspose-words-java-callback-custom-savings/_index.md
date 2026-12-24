@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать пользовательское сохранение страниц и изображений с помощью обратных вызовов Aspose.Words в Java
 
 ## Введение
@@ -316,13 +309,3 @@ public static class CustomCssSavingCallback implements ICssSavingCallback {
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/words/10)
 
 Следуя этому руководству, вы сможете эффективно реализовать пользовательские функции сохранения документов в своих приложениях Java с помощью обратных вызовов Aspose.Words. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

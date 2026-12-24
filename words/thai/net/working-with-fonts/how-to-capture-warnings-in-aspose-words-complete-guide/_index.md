@@ -19,10 +19,6 @@ title: วิธีดักจับคำเตือนใน Aspose.Words �
 url: /th/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจับคำเตือนใน Aspose.Words – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีจับคำเตือน** ที่ปรากฏขึ้นเมื่อ Aspose.Words โหลดเอกสารหรือไม่? ในหลายโครงการจริงคุณอาจเจอการแจ้งเตือนการแทนที่ฟอนต์, โน้ตเกี่ยวกับฟีเจอร์ที่เลิกใช้, หรือแม้แต่ข้อความที่เกี่ยวกับความปลอดภัย การละเลยมันก็เหมือนขับรถโดยที่กระจกหน้าต่างแตก—you might get to your destination, but you’ll never know when something’s about to break.
@@ -265,8 +261,3 @@ public class HtmlWarningHandler : IWarningCallback
 ขั้นตอนต่อไป? ลองเปลี่ยนการเรียก `Console.WriteLine` ให้ใช้ logger โครงสร้างอย่าง Serilog, หรือส่งคำเตือนไปยัง Application Insights เพื่อมอนิเตอร์แบบเรียลไทม์ คุณอาจสนใจรูปแบบ `DocumentVisitor` หากต้องการตรวจสอบเนื้อหาเอกสารหลังจากโหลด
 
 มีคำถามเกี่ยวกับประเภทคำเตือนอื่นหรือกลยุทธ์การฝังฟอนต์? แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

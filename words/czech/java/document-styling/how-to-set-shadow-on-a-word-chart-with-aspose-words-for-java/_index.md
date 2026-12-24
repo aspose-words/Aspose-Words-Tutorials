@@ -54,10 +54,6 @@ title: Jak nastavit stín na grafu ve Wordu pomocí Aspose.Words pro Javu
 url: /cs/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit stín na grafu ve Wordu pomocí Aspose.Words pro Java
 
 Pokud rychle potřebujete **how to set shadow on a Word chart**, tento průvodce vám ukáže přesné kroky pomocí Aspose.Words pro Java. Naučíte se, jak **load a Word document**, získat první graf a poté aplikovat jak efekt stínu, tak vlastní ohraničení.
@@ -229,8 +225,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak nastavit LoadOptions v Aspose.Words pro Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: C# में दस्तावेज़ से txt बनाएं – �
 url: /hi/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में दस्तावेज़ से txt बनाना – समीकरणों को LaTeX में निर्यात करना
 
 क्या आपने कभी सोचा है कि **create txt from document** कैसे करें बिना उन गणित को खोए जो आप घंटों टाइप करते रहे? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में आपको Word फ़ाइल का plain‑text संस्करण चाहिए, फिर भी आप चाहते हैं कि समीकरण LaTeX में रेंडर हों ताकि डाउनस्ट्रीम टूल्स उन्हें प्रोसेस कर सकें।  
@@ -264,8 +260,3 @@ Found 3 equation(s).
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

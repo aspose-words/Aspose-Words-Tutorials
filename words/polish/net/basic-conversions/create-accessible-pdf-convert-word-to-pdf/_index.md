@@ -25,10 +25,6 @@ title: Utwórz dostępny PDF – konwertuj Word na PDF
 url: /pl/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dostępny PDF – Konwertuj Word do PDF przy użyciu Aspose.Words
 
 Czy kiedykolwiek potrzebowałeś **utworzyć dostępny PDF** z pliku Word, ale nie byłeś pewien, które ustawienia gwarantują zgodność? Nie jesteś sam. Wielu programistów napotyka problem, gdy odkrywają, że zwykły eksport do PDF często pomija metadane dostępności, na których polegają czytniki ekranu.  
@@ -232,8 +228,3 @@ Run it, open the generated PDF, and you’ll see a fully tagged, accessible docu
 ## Conclusion
 
 We’ve just **created accessible PDF** from a Word source, covering everything from loading the `.docx` (i.e., **convert docx to pdf**) to configuring PDF/UA‑2 compliance, and finally **saving document as pdf**. The same pattern works for any .NET project that needs to **convert word to pdf
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

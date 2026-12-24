@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort källhuvuden/sidfot
 
 ## Introduktion
@@ -107,15 +101,3 @@ Ja, Aspose.Words för .NET låter dig ta bort sidhuvuden och sidfot samtidigt so
 
 ### Var kan jag hitta fler resurser och support för Aspose.Words för .NET?
 Besök [Aspose.Words för .NET-dokumentation](https://reference.aspose.com/words/net/) för detaljerade API-referenser och exempel.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Converteer docx naar markdown en exporteer naar PDF met Aspose.Words
 url: /nl/python/document-conversion/convert-docx-to-markdown-and-export-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX naar markdown converteren en exporteren naar PDF met Aspose.Words
 
 Als je **docx naar markdown wilt converteren**, maakt Aspose.Words voor Python de hele pijplijn tot één regel code. Deze gids laat zien hoe je een DOCX‑bestand laadt, het herstelt als het beschadigd is, alle Office‑Math‑vergelijkingen exporteert als LaTeX, en uiteindelijk een PDF genereert met correcte vormafhandeling.
@@ -203,16 +199,9 @@ Je beschikt nu over een robuuste, end‑to‑end‑oplossing om **docx naar mark
 - Verken andere `SaveOptions` zoals `HtmlSaveOptions` of `EpubSaveOptions`.  
 - Combineer deze pijplijn met een batch‑processor om volledige documentbibliotheken te converteren
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Convert DOCX to Markdown – Complete Guide Using Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
 - [Convert docx to markdown and extract images with Aspose.Words – Complete C# guide](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

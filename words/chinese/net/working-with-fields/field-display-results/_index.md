@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 现场显示结果
 
 ## 介绍
@@ -106,14 +100,3 @@ foreach (Field field in document.Range.Fields)
 
 ### 是否可以以不同的格式显示字段结果？  
 这 `DisplayResult` 属性提供格式化的输出。如果您需要其他格式，请根据您的需求考虑进行其他处理。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

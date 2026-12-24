@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью Txtsaveoptions
 
 Учебники Aspose.Words для .NET проведут вас по различным функциям и использованию библиотеки в контексте работы с документами Word. Один из учебников посвящен обработке Words с параметрами сохранения TXT, показывая, как создавать текстовые файлы из документов Word, сохраняя форматирование и структуру содержимого. Вы узнаете, как использовать различные доступные параметры для настройки преобразования документов в текстовые файлы, такие как указание разделителя столбцов и управление пробелами.
@@ -42,13 +36,3 @@
 | [Создать txt из документа на C# – Экспорт уравнений в LaTeX](./create-txt-from-document-in-c-export-equations-to-latex/) | Узнайте, как экспортировать уравнения из документов Word в формат LaTeX при сохранении в TXT с помощью Aspose.Words для .NET. |
 | [Как экспортировать LaTeX из Word – Полное руководство по экспорту LaTeX](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | Узнайте, как экспортировать документы Word в формат LaTeX с помощью Aspose.Words для .NET, следуя пошаговым инструкциям и примерам кода. |
 | [Сохранить docx как txt – Полное руководство по экспорту уравнений Word в LaTeX](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | Узнайте, как экспортировать уравнения из документов Word в формат LaTeX при сохранении как TXT с помощью Aspose.Words для .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

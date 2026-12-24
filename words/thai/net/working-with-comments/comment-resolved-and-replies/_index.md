@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ความคิดเห็นได้รับการแก้ไขและตอบกลับ
 
 ## การแนะนำ
@@ -115,14 +109,3 @@ doc.Save(dataDir + "WorkingWithComments.CommentResolvedAndReplies.docx");
 
 ### ฉันสามารถหาเอกสารโดยละเอียดเกี่ยวกับ Aspose.Words สำหรับ .NET ได้จากที่ไหน  
 คุณสามารถเข้าถึงเอกสารได้ [ที่นี่](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

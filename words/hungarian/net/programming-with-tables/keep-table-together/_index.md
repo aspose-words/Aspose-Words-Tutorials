@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartsa együtt az asztalt
 
 ## Bevezetés
@@ -101,14 +95,3 @@ Ingyenes próbaverzióval kezdheted innen: [itt](https://releases.aspose.com/), 
 
 ### Alkalmazhatok más formázást a táblázatra úgy, hogy egyben maradjon?  
 Természetesen! A táblázatot igény szerint formázhatod, miközben biztosítod, hogy egyben maradjon egy oldalon.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

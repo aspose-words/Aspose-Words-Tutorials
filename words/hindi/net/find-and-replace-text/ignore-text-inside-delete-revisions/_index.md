@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संशोधन हटाएँ के अंदर पाठ को अनदेखा करें
 
 ## परिचय
@@ -93,15 +87,3 @@ Aspose.Words for .NET का उपयोग करके Word दस्ता�
 
 ### मैं .NET के लिए Aspose.Words हेतु अधिक संसाधन और समर्थन कहां पा सकता हूं?
 आप व्यापक दस्तावेज़ीकरण का पता लगा सकते हैं और Aspose.Words for .NET समुदाय से समर्थन प्राप्त कर सकते हैं [Aspose.Words फ़ोरम](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

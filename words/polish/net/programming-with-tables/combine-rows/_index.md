@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Połącz rzędy
 
 ## Wstęp
@@ -121,14 +115,3 @@ Oczywiście! Możesz utworzyć skrypt, aby zautomatyzować ten proces dla wielu 
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 
 Ten [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8) to świetne miejsce, w którym można uzyskać pomoc i znaleźć rozwiązania typowych problemów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

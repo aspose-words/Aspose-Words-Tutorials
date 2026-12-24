@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit pole ASKField bez nástroje pro tvorbu dokumentů
 
 ## Zavedení
@@ -129,14 +123,3 @@ Ano, aktualizace pole ASK zajišťuje, že všechny vlastnosti budou správně p
 
 ### Mohu si přizpůsobit text výzvy a výchozí odpověď?
 Rozhodně! Můžete si nastavit vlastní text výzvy a výchozí odpovědi, abyste pole ASK přizpůsobili svým specifickým potřebám.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

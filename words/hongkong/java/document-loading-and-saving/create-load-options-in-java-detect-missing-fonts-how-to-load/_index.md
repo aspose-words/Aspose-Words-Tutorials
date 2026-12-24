@@ -20,14 +20,6 @@ title: 在 Java 中建立載入選項 – 偵測缺失字型及如何載入 DOCX
 url: /zh-hant/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立載入選項 – 偵測缺少字型與如何載入 DOCX
 
 有沒有想過如何 **create load options**，不僅能讀取 DOCX，還能在字型缺失時提醒你？你並非唯一有此需求的人。缺少字型會把原本排版完美的文件變成亂碼，提前發現可節省大量除錯時間。在本教學中，我們將逐步說明 **detect missing fonts** 的具體做法，並示範如何使用自訂的警告回呼 **load DOCX** 檔案。
@@ -179,8 +171,3 @@ DOCX loaded – you can now work with it.
 我們示範了如何在 Java 中 **create load options**、設定能 **detect missing fonts** 的回呼，並安全 **load a DOCX** 檔案。只需三個簡潔步驟，即可得到可套用於任何 Aspose.Words 專案的可重用模式。
 
 對其他檔案格式有疑問，或需要調整回呼以符合特定環境？歡迎在下方留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

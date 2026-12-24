@@ -57,10 +57,6 @@ title: Cách lưu Word thành PDF và làm cho nó có thể truy cập được
 url: /vi/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu word thành pdf và làm cho nó có thể truy cập được với Aspose
 
 Nếu bạn cần **save word as pdf** trong khi đảm bảo rằng tệp kết quả hoạt động với trình đọc màn hình, bạn đã đến đúng nơi. Trong hướng dẫn này chúng tôi sẽ chuyển đổi DOCX sang PDF, gắn thẻ các hình dạng nổi để hỗ trợ truy cập, và xuất PDF tuân thủ WCAG 2.1 AA. Bạn cũng sẽ thấy tại sao cờ `setExportFloatingShapesAsInlineTag(true)` là cài đặt quan trọng để có kết quả có thể truy cập.
@@ -221,8 +217,3 @@ Bây giờ bạn đã biết cách **save word as pdf** đồng thời đảm b�
 - [Chuyển đổi Word sang PDF với Aspose.Words for Java Document Conversion API](/words/java/document-converting/)
 - [Chuyển đổi DOCX sang PDF trong Java với Aspose.Words – Sử dụng Document Converting](/words/java/document-converting/using-document-converting/)
 - [Thêm Watermark vào tài liệu DOCX với Aspose.Words for Java – Chuyển đổi và Xuất](/words/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

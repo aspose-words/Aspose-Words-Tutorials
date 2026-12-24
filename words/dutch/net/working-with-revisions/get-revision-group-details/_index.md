@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Details van revisiegroep ophalen
 
 ## Invoering
@@ -115,14 +109,3 @@ Ja, Aspose.Words voor .NET vereist een licentie voor volledige functionaliteit. 
 
 ### Waar kan ik meer documentatie vinden over Aspose.Words voor .NET?
 Gedetailleerde documentatie is beschikbaar [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

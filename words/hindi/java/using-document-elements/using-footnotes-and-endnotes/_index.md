@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में फ़ुटनोट्स और एंडनोट्स का उपयोग करना
-
 
 इस ट्यूटोरियल में, हम आपको Aspose.Words for Java में फ़ुटनोट्स और एंडनोट्स का उपयोग करने की प्रक्रिया से परिचित कराएँगे। फ़ुटनोट्स और एंडनोट्स दस्तावेज़ स्वरूपण में आवश्यक तत्व हैं, जिनका उपयोग अक्सर उद्धरण, संदर्भ और अतिरिक्त जानकारी के लिए किया जाता है। Aspose.Words for Java फ़ुटनोट्स और एंडनोट्स के साथ सहजता से काम करने के लिए मज़बूत कार्यक्षमता प्रदान करता है।
 
@@ -134,14 +127,3 @@ public void setEndnoteOptions() throws Exception {
 हां, दस्तावेजों में संदर्भ और अतिरिक्त जानकारी प्रदान करने के लिए फुटनोट और एंडनोट आवश्यक हैं।
 
 Aspose.Words for Java की अधिक सुविधाओं का पता लगाने और अपने दस्तावेज़ निर्माण क्षमताओं को बढ़ाने के लिए स्वतंत्र महसूस करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

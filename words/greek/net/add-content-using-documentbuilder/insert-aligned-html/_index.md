@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή ευθυγραμμισμένου HTML σε έγγραφο Word χρησιμοποιώντας το Aspose.Words
 Αυτό το σεμινάριο δείχνει πώς να χρησιμοποιήσετε το DocumentBuilder του Aspose.Words for .NET για να ενσωματώσετε σήμανση HTML σε ένα έγγραφο Word και να ελέγξετε τη στοίχισή του. Θα δείτε πώς να εισάγετε το HTML, να ορίσετε τη στοίχιση της παραγράφου (αριστερά, κέντρο ή δεξιά) και στη συνέχεια να αποθηκεύσετε το προκύπτον έγγραφο. Το παράδειγμα είναι ιδανικό για προγραμματιστές που χρειάζονται να διατηρήσουν τη μορφοποίηση τύπου web ενώ δημιουργούν αρχεία Word προγραμματιστικά.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Οι μη υποστηριζόμενες ετικέτες αγνοούντα�
 
 **Q: Πρέπει να κλείσω το DocumentBuilder πριν αποθηκεύσω το έγγραφο;**  
 A: Δεν απαιτείται ρητό κλείσιμο· μετά την εισαγωγή του HTML μπορείτε να καλέσετε απευθείας το doc.Save με το επιθυμητό όνομα αρχείου και μορφή, και οι πόροι του builder απελευθερώνονται αυτόματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

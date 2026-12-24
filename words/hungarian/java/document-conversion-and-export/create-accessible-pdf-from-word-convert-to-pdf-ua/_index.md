@@ -65,10 +65,6 @@ title: Hozzon létre akadálymentes PDF-et Wordből – PDF/UA konvertálás
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et Wordből – PDF/UA konvertálás
 
 Ha **akadálymentes PDF** fájlokat kell létrehoznia Microsoft Word dokumentumokból, és meg kell felelnie a PDF/UA 1 szabványnak, jó helyen jár. Sok szervezetnek jogi vagy megfelelőségi követelményei vannak, amelyek megkövetelik, hogy a PDF-ek képernyőolvasók számára olvashatóak legyenek, és a fejlesztőcsapat gyakran megbízható, kódfelületi megoldást keres. Az Aspose.Words for Java segítségével Word‑ot PDF‑re konvertálhat, engedélyezheti a PDF/UA megfelelőséget, és olyan dokumentumot hozhat létre, amely a hozzáférhetőségi auditokon átesik manuális utófeldolgozás nélkül.
@@ -289,10 +285,3 @@ Boldog kódolást, és nyugodtan hagyjon megjegyzést, ha bármilyen széljegyet
 - [Aspose Word PDF konvertálás Docx PDF‑re Java‑ban](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Word mentése PDF‑ként Aspose Words segítségével lépésről lépésre Java útmutató](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [PDF mentési beállítások Docx PDF‑re konvertálása Java‑ban teljes vezérléssel](/words/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

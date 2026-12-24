@@ -7,12 +7,7 @@ weight: 10
 url: /hu/python-net/data-visualization-and-formatting/visualize-data-document-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok megjelenítése dinamikus dokumentumdiagramokkal
-
 
 ## Bevezetés
 
@@ -125,9 +120,3 @@ dokumentumot különféle formátumokban mentheti, többek között DOCX és PDF
 
 ### Hol férhetek hozzá az Aspose.Words erőforrásokhoz?
  Az Aspose.Words erőforrásokhoz és dokumentációhoz férhet hozzá:[itt](https://reference.aspose.com/words/python-net/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

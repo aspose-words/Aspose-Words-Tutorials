@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用憑證持有者將數位簽章新增至 PDF
 
 ## 介紹
@@ -103,14 +97,3 @@ Aspose.Words for .NET 是一款商業產品，但您可以從 [Aspose 網站](ht
 
 ### 我可以使用 Aspose.Words for .NET 簽署其他類型的文件嗎？
 是的，Aspose.Words for .NET 可用於簽署各種類型的文檔，而不僅僅是 PDF。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: C# के साथ Word में आयताकार आकार ड
 url: /hi/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Word में आयताकार आकार डालें – पूर्ण गाइड
 
 यदि आपको C# का उपयोग करके Word दस्तावेज़ में **आयताकार आकार डालना** है, तो यह गाइड आपको सटीक चरण दिखाता है। आप यह भी सीखेंगे **आकार को कैसे छुपाएँ** ताकि वह अंतिम फ़ाइल में न दिखे, जो सामान्य प्रश्न **hide shape in Word** का उत्तर देता है और प्रोग्रामेटिक रूप से **create hidden shape** कैसे बनाएं, यह दर्शाता है।
@@ -216,8 +212,3 @@ foreach (Shape shp in document.GetChildNodes(NodeType.Shape, true))
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
 - [Aspose.Words के साथ Word में आयताकार आकार बनाएं – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

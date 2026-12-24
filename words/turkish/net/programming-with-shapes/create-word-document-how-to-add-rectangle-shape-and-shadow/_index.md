@@ -23,10 +23,6 @@ title: Word Belgesi Oluştur – Dikdörtgen Şekil ve Gölge Nasıl Eklenir
 url: /tr/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesi Oluşturma – Dikdörtgen Şekil ve Gölge Ekleme
 
 Programatik olarak **create word document** ihtiyacı hiç duydunuz mu ve nereden başlayacağınızı merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, özel grafikler içeren bir .docx dosyası oluşturmaya ilk kez çalıştıklarında aynı duvara çarpar. Bu öğreticide, sürecin tamamını adım adım göstereceğiz—şekil ekleme, özellikle bir **add rectangle shape**, ona şık bir **add shadow to shape**, ve sonunda **save document as docx**.
@@ -214,8 +210,3 @@ Daha ileri gitmeye hazırsanız, dikdörtgeni özel bir görüntüyle değiştir
 Diğer şekil tipleri hakkında sorularınız mı var ya da bunu bir ASP.NET Core servisine entegre etme konusunda yardıma mı ihtiyacınız var? Aşağıya yorum bırakın, iyi kodlamalar!
 
 ![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

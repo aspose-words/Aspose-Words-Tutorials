@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรักษาความปลอดภัยเอกสาร
-
 
 การรับประกันความปลอดภัยของเอกสารถือเป็นสิ่งสำคัญที่สุดในการประมวลผลคำและการประมวลผลเอกสาร Aspose.Words for Java นำเสนอบทช่วยสอนด้านความปลอดภัยของเอกสารอย่างครอบคลุม ซึ่งครอบคลุมถึงแง่มุมต่างๆ ของการปกป้องเอกสาร นักพัฒนาจะได้เรียนรู้วิธีใช้มาตรการรักษาความปลอดภัยที่แข็งแกร่งเพื่อปกป้องข้อมูลที่ละเอียดอ่อนและป้องกันการเข้าถึงโดยไม่ได้รับอนุญาต
 
@@ -59,13 +52,3 @@
 เรียนรู้วิธีลงลายเซ็นไฟล์ docx ด้วย Java อย่างละเอียดด้วยขั้นตอนและตัวอย่างโค้ด
 ### [วิธีเพิ่มลายเซ็นดิจิทัลในเอกสาร Word](./how-to-add-a-digital-signature-to-a-word-document/)
 เรียนรู้วิธีเพิ่มลายเซ็นดิจิทัลในไฟล์ Word ด้วย Aspose.Words for Java อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

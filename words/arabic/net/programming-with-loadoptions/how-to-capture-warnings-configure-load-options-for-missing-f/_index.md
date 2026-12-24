@@ -22,10 +22,6 @@ title: كيفية التقاط التحذيرات – ضبط خيارات الت
 url: /ar/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التقاط التحذيرات – تكوين خيارات التحميل للخطوط المفقودة
 
 هل تساءلت يومًا **عن كيفية التقاط التحذيرات** التي تظهر عندما يحاول مستند استخدام خط غير مثبت لديك؟ هذا السيناريو يسبب مشاكل للعديد من المطورين الذين يعملون مع مكتبات معالجة النصوص، خاصةً عندما تحتاج إلى **اكتشاف الخطوط المفقودة** قبل أن تتعطل عملية تصدير PDF.  
@@ -228,8 +224,3 @@ Document loaded – all fonts accounted for (or safely substituted).
 - **أتمتة الاختبارات** – اكتب اختبارات وحدة تقوم بتحميل مستندات معروفة الخطوط المفقودة وتتحقق من أن قائمة التحذيرات تحتوي على الرسائل المتوقعة.  
 
 إذا واجهت أي صعوبات أو كان لديك أفكار لتحسين الحل، لا تتردد في ترك تعليق. happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

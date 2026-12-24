@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng dữ liệu XML trong Aspose.Words cho Java
-
 
 ## Giới thiệu về Sử dụng Dữ liệu XML trong Aspose.Words cho Java
 
@@ -84,14 +77,3 @@ Có, bạn có thể kiểm soát việc khoảng trắng đầu và cuối có 
 ### Cú pháp Mustache là gì và khi nào tôi nên sử dụng nó?
 
 Cú pháp Mustache cho phép bạn định dạng các trường trộn thư theo cách linh hoạt hơn. Sử dụng `doc.getMailMerge().setUseNonMergeFields(true)` để kích hoạt cú pháp Mustache.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

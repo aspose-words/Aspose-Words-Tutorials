@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高度な保護技術による文書の保護
-
 
 ## 導入
 
@@ -45,7 +38,6 @@ doc = aw.Document("document.docx")
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## 文書の内容の暗号化
 
@@ -100,14 +92,3 @@ Aspose.Words は、ドキュメントのコンテンツを保護するために 
 ### 文書から機密情報を完全に削除するにはどうすればよいですか?
 
 編集機能を使用して、ドキュメントから機密情報を完全に削除します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

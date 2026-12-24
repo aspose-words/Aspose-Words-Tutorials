@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meghatározott dokumentumoldalak nyomtatása
-
 
 ## Bevezetés
 
@@ -107,14 +100,3 @@ További nyomtatási beállításokat, például az oldal tájolását és a pap
 ### Van elérhető próbaverzió az Aspose.Words-nek Java-hoz?
 
 Igen, letöltheti az Aspose.Words for Java próbaverzióját a weboldalról. Ez lehetővé teszi, hogy felfedezze a könyvtár funkcióit, és ellenőrizze, hogy megfelel-e az Ön igényeinek, mielőtt licencet vásárolna.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

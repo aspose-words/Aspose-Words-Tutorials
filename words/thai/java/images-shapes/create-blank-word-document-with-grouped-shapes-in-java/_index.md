@@ -35,10 +35,6 @@ title: สร้างเอกสาร Word ว่างพร้อมรู�
 url: /th/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word เปล่าที่มีรูปทรงกลุ่มใน Java
 
 หากคุณต้องการ **create blank Word document** ที่มีรูปทรงหลายรูปจัดเรียงเป็นหน่วยเดียวกัน บทเรียนนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เห็นตัวอย่างที่สมบูรณ์และสามารถรันได้ซึ่งสาธิต **how to group shape** objects, ปรับขนาดของพวกมัน, และ **add shapes to Word** ด้วย Aspose.Words for Java
@@ -197,8 +193,3 @@ public class GroupShapeDemo {
 - [สร้าง Group Shape ในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มสี่เหลี่ยมรูปทรงพร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [แทรกรูปทรงในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

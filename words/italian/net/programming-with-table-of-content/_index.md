@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione testi con indice
 
 tutorial di Aspose.Words per .NET sull'elaborazione testi con indice ti guideranno passo dopo passo nella gestione e personalizzazione degli indici nei tuoi documenti Word. Imparerai a creare, aggiornare e personalizzare gli indici per organizzare efficacemente il contenuto dei tuoi documenti.
@@ -26,14 +20,3 @@ Che tu sia un principiante o uno sviluppatore esperto, questi tutorial ti aiuter
 | --- | --- |
 | [Cambia lo stile del sommario nel documento Word](./change-style-of-toc-level/) | Scopri come modificare lo stile dell'indice nei documenti Word utilizzando Aspose.Words per .NET con questa guida passo passo. Personalizza il tuo indice senza sforzo. |
 | [Modificare le tabulazioni del sommario nel documento Word](./change-toc-tab-stops/) | Scopri come modificare le tabulazioni del sommario nei documenti Word utilizzando Aspose.Words per .NET. Questa guida passo passo ti aiuterà a creare un indice dall'aspetto professionale. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

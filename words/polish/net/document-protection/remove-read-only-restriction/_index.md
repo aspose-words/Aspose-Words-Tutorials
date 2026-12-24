@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń ograniczenie „tylko do odczytu”
 
 ## Wstęp
@@ -122,14 +116,3 @@ Tak, możesz przeglądać wiele dokumentów i stosować tę samą metodę do ka�
 ### Co zrobić, jeśli dokument jest chroniony hasłem, a ja go nie znam?
 
 Niestety, musisz znać hasło, aby usunąć jakiekolwiek ograniczenia. Bez hasła nie będziesz w stanie zmienić ustawień ochrony.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

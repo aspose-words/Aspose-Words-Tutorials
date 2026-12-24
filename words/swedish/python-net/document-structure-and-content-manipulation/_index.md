@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentstruktur och innehållsmanipulation
-
 
 ## Introduktion till dokumentstruktur och innehållsmanipulation i Aspose.Words-handledningar
 
@@ -70,13 +63,3 @@ Lär dig hur du hanterar dokumentavsnitt och layouter med Aspose.Words för Pyth
 Förbättra dokumentgrafiken med Aspose.Words Python! Lär dig steg för steg hur du skapar och anpassar textrutor i Word-dokument. Förbättra innehållslayout, formatering och styling för engagerande dokument.
 ### [Låsa upp avancerad automatisering med VBA-makron i Word-dokument](./document-vba-macros/)
 Lås upp avancerad automatisering i Word-dokument med Aspose.Words Python API och VBA-makron. Lär dig steg för steg med källkod och vanliga frågor. Öka produktiviteten nu. Åtkomst på [Länk].
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Cách thêm SDT trong C# – hướng dẫn chi tiết cho các placehold
 url: /vi/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm SDT trong C# – hướng dẫn đầy đủ cho các placeholder trong Word
 
 Nếu bạn cần **cách thêm sdt** vào một tệp Word, hướng dẫn này sẽ chỉ cho bạn các bước chính xác bằng cách sử dụng Aspose.Words for .NET. Khi kết thúc hướng dẫn, bạn sẽ có thể **tạo thẻ placeholder trong Word** cho phép người dùng cuối nhập trực tiếp vào tài liệu, và bạn sẽ hiểu cách **chèn plain text control** một cách đáng tin cậy.
@@ -228,8 +224,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

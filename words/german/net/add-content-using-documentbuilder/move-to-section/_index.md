@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In Abschnitt im Word-Dokument verschieben
 
 ## Einführung
@@ -103,15 +97,3 @@ Unterstützung erhalten Sie von der [Aspose.Words-Forum](https://forum.aspose.co
 
 ### Kann ich Aspose.Words für .NET in einem kommerziellen Projekt verwenden?
 Ja, aber Sie müssen eine Lizenz von der [Kauflink](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

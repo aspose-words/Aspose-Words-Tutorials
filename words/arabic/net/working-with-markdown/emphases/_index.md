@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التأكيدات
 
 ## مقدمة
@@ -132,14 +126,3 @@ builder.Document.Save(dataDir + "WorkingWithMarkdown.Emphases.md");
 
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Words لـ .NET؟
 يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لتقييم كامل قدرات المكتبة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

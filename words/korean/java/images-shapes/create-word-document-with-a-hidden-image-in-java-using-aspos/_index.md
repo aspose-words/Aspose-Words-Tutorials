@@ -33,10 +33,6 @@ title: Aspose.Words를 사용하여 Java에서 숨겨진 이미지가 포함된 
 url: /ko/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Words를 사용하여 숨겨진 이미지가 포함된 워드 문서 만들기
 
 프로그래밍 방식으로 **워드 문서 만들기**가 필요하다면, Aspose.Words for Java를 사용하면 간단합니다. 이 튜토리얼에서는 **이미지 숨기기**, **워드에 이미지 추가**, 그리고 **숨겨진 그림 삽입**을 하나의 문서에서 레이아웃을 깔끔하게 유지하면서 수행하는 방법을 보여줍니다.
@@ -179,8 +175,3 @@ Word 용어에서는 그림과 도형 모두 **shape**로 취급됩니다. `setH
 - [Insert Inline Image In Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

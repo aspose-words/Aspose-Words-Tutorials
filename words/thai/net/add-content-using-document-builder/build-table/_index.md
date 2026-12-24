@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ที่มีตารางโดยใช้ Aspose.Words
   
 ตัวอย่างนี้สาธิตวิธีการสร้างเอกสาร Word ที่มีตารางโดยใช้ไลบรารี Aspose.Words สำหรับ .NET โค้ดจะเริ่มต้นเอกสารใหม่ สร้างตารางที่มี 2 แถว และจัดรูปแบบเซลล์ด้วยรูปแบบและการวางแนวต่างๆ คุณจะได้เรียนรู้การจัดการเนื้อหาเซลล์ การจัดตำแหน่ง และสร้างเอกสารที่มีโครงสร้างด้วยโปรแกรม
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/build-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง:  
 1. ติดตั้ง Aspose.Words สำหรับ .NET:
    - การใช้ตัวจัดการแพ็คเกจ NuGet:
@@ -38,13 +26,3 @@
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

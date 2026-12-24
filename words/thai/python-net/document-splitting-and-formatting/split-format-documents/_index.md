@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กลยุทธ์การแยกและจัดรูปแบบเอกสารอย่างมีประสิทธิภาพ
 
 ในโลกดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดการและจัดรูปแบบเอกสารอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและบุคคล Aspose.Words for Python มอบ API ที่ทรงพลังและหลากหลายที่ช่วยให้คุณจัดการและจัดรูปแบบเอกสารได้อย่างง่ายดาย ในบทช่วยสอนนี้ เราจะแนะนำคุณทีละขั้นตอนเกี่ยวกับวิธีการแยกและจัดรูปแบบเอกสารอย่างมีประสิทธิภาพโดยใช้ Aspose.Words for Python นอกจากนี้ เราจะให้ตัวอย่างโค้ดต้นฉบับสำหรับแต่ละขั้นตอนแก่คุณ เพื่อให้แน่ใจว่าคุณมีความเข้าใจในทางปฏิบัติเกี่ยวกับกระบวนการนี้
@@ -107,14 +101,3 @@ for paragraph in section.paragraphs:
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

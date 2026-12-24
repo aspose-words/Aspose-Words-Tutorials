@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijopmaak toepassen
 
 ## Invoering
@@ -117,14 +111,3 @@ Absoluut! Je kunt randen aan rijen toevoegen door de `Borders` eigendom van de `
 
 ### Hoe pas ik voorwaardelijke opmaak toe op rijen?  
 U kunt voorwaardelijke logica in uw code gebruiken om verschillende opmaak toe te passen op basis van specifieke voorwaarden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

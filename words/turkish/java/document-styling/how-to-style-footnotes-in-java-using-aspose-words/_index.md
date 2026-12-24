@@ -49,10 +49,6 @@ title: Java'da Aspose.Words kullanarak dipnotları nasıl biçimlendirilir
 url: /tr/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak Aspose.Words ile dipnotları nasıl biçimlendirilir
 
 Eğer Java kullanarak bir Word belgesindeki dipnotları biçimlendirmeniz gerekiyorsa, bu kılavuz **dipnotları nasıl biçimlendireceğinizi** Aspose.Words ile gösterir. Dipnot ayırıcıyı nasıl değiştireceğinizi, dipnot ayırıcı biçimlendirmesini nasıl düzenleyeceğinizi ve değiştirilmiş belgeyi birkaç net adımda nasıl kaydedeceğinizi öğreneceksiniz.
@@ -243,8 +239,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Change Cell Borders in Tables – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

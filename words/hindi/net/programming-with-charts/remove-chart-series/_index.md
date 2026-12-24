@@ -59,23 +59,11 @@ og_description: Aspose.Words for .NET का उपयोग करके Word �
 og_image_alt: Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में कॉलम चार्ट से विशिष्ट डेटा सीरीज़ को हटाने का तरीका दर्शाने वाला गाइड।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word Document से एक Chart Series हटाएँ
 यह ट्यूटोरियल दिखाता है कि कैसे एक Word दस्तावेज़ बनाएं, DocumentBuilder से एक कॉलम चार्ट जोड़ें, और फिर ChartSeriesCollection.RemoveAt मेथड का उपयोग करके उस चार्ट से एक विशिष्ट डेटा सीरीज़ हटाएँ। अंत में आपके पास एक सहेजा हुआ दस्तावेज़ होगा जिसमें अनचाही सीरीज़ हटाई गई होगी, जिससे आपको .NET कोड से सीधे चार्ट सामग्री पर सटीक नियंत्रण मिलेगा।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -115,12 +103,3 @@ A: कोड किसी भी चार्ट प्रकार के ल�
 
 **Q: यदि मैं चार्ट में केवल एक ही सीरीज़ हटाता हूँ, तो क्या चार्ट अभी भी सही ढंग से सहेजा जाएगा?**  
 A: शून्य सीरीज़ वाला चार्ट अभी भी एक वैध `Shape` है और सहेजा जाएगा, लेकिन परिणामी दस्तावेज़ में यह खाली दिखाई देगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

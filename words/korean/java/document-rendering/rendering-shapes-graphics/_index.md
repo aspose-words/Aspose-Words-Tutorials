@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서에서 모양 및 그래픽 렌더링
 
 ## 소개
@@ -173,14 +167,3 @@ shape.setFillColor(Color.GREEN);
 ### 모양을 특정 순서로 배열하려면 어떻게 해야 하나요?
 
 Z-order 속성을 사용하여 도형의 순서를 제어할 수 있습니다. `ZOrder` 도형의 속성을 사용하여 도형 스택에서 해당 도형의 위치를 결정합니다. 값이 작을수록 뒤로 이동하고, 값이 클수록 앞으로 이동합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

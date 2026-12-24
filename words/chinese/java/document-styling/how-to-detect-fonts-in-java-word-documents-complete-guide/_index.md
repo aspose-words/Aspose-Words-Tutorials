@@ -20,10 +20,6 @@ title: 如何在 Java Word 文档中检测字体——完整指南
 url: /zh/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Word 文档中检测字体 – 完整指南
 
 有没有想过 **如何在 Java 代码中检测 Word 文件的字体**？你并不是唯一遇到这个问题的人——缺失的字体会把原本排版完好的报告变成一团乱码，而大多数开发者往往在文档已经发布后才发现这个问题。
@@ -222,8 +218,3 @@ public class FontUtils {
 接下来，尝试扩展辅助方法，实现自动嵌入回退字体或为 QA 团队生成报告。你也可以进一步探索 Aspose.Words 的 **font substitution tables**，实现更细粒度的控制。
 
 祝编码愉快，愿你的文档始终如你所愿完美呈现！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

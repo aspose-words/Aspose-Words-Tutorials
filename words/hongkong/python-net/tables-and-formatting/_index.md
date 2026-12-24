@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表格和格式
-
-
 
 ## Aspose.Words 教學中的表格和格式簡介
 
@@ -48,13 +40,3 @@
 了解如何使用 Aspose.Words for Python 優化 Word 文件中的表格以呈現資料。透過逐步指導和原始程式碼範例增強可讀性和視覺吸引力。
 ### [文件表格樣式和格式](./document-table-styles-formatting/)
 了解如何使用 Aspose.Words for Python 設定文件表的樣式和格式。使用逐步指南和程式碼範例建立、自訂和匯出表格。立即增強您的文件示範！ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

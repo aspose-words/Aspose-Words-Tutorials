@@ -52,10 +52,6 @@ title: Mentés PDF-ként az Aspose.Words segítségével – Teljes programozás
 url: /hu/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentés PDF‑ként az Aspose.Words segítségével – Teljes programozási útmutató
 
 Valaha is szükséged volt **PDF‑ként menteni** egy Word dokumentumból, de aggódtál a hozzáférhetőség vagy a bonyolult egyenletek elvesztése miatt? Nem vagy egyedül. Ebben az útmutatóban egy valós példán keresztül vezetünk végig: egy esetlegesen sérült *.docx* betöltése, átalakítása hozzáférhető PDF‑vé, ugyanannak a fájlnak a Markdown‑ba konvertálása **export equations latex** közben, és még egy egyedi árnyékolt alakzat hozzáadása a végső PDF‑hez.
@@ -256,8 +252,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan exportáljunk LaTeX‑et Word‑ből: DOCX konvertálása Markdown‑ra és mentés PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Hogyan menthetünk dokumentumot PDF‑ként az Aspose.Words for Java‑val](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [docx mentése PDF‑ként az Aspose.Words‑szal – Teljes C# útmutató](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

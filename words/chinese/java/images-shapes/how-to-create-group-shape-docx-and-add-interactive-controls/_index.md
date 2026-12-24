@@ -30,10 +30,6 @@ title: 如何在 C# 中创建组形状 docx 并添加交互式控件
 url: /zh/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建组形状 docx 并添加交互式控件
 
 如果您需要以编程方式 **创建 group shape docx** 文件，本指南将一步步展示具体做法。您还将看到如何 **插入 ActiveX 命令按钮** 控件以及 **将 Markdown 加载到 Word 文档** 中而不丢失下划线格式。教程结束时，您将拥有一个完整功能的 `.docx`，它结合了矢量图形、交互式 UI 元素和基于 Markdown 的内容。
@@ -294,8 +290,3 @@ class Program
 
 - [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
 - [从 Word 创建 Markdown – 完整 C# 指南](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

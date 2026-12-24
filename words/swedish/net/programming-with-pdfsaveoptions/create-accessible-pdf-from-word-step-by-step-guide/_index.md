@@ -23,10 +23,6 @@ title: Skapa tillgänglig PDF från Word – Steg‑för‑steg‑guide
 url: /sv/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Tillgänglig PDF från Word – Steg‑för‑Steg Guide
 
 Har du någonsin behövt **skapa tillgängliga PDF**‑filer direkt från ett Word‑dokument men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på samma problem när tillgänglighetsregler dyker upp på ett projekts checklista. Den goda nyheten? Med några rader C# och Aspose.Words kan du konvertera *.docx* till en PDF som uppfyller PDF/UA‑1‑standarder, och du kommer också att lära dig **hur man gör PDF tillgänglig** för skärmläsaranvändare.
@@ -231,8 +227,3 @@ Du vet nu hur du **create accessible PDF**‑filer från Word med Aspose.Words, 
 Redo för nästa utmaning? Prova att lägga till PDF/A‑2b‑efterlevnad för arkiveringsändamål, eller experimentera med att lösenordsskydda PDF‑filen samtidigt som taggarna behålls. Samma mönster gäller—byt bara in lämpliga `PdfSaveOptions`‑egenskaper.
 
 Om du fann den här guiden hjälpsam, ge den ett stjärnmärke, dela den med kollegor, eller lämna en kommentar med dina egna tips. Lycka till med kodandet, och fortsätt göra webben mer tillgänglig—en PDF i taget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

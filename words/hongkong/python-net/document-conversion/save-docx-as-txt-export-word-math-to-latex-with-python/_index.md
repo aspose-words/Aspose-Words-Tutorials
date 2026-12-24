@@ -51,10 +51,6 @@ title: 將 docx 儲存為 txt – 使用 Python 匯出 Word 數學公式為 LaTe
 url: /zh-hant/python/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 txt – 使用 Python 匯出 Word 數學為 LaTeX
 
 有沒有想過 **如何匯出數學** 從 Word 檔案而不失去精美的格式？也許你曾手動複製方程式，結果得到一堆 Unicode 符號的亂碼。好消息是，你不需要這樣做。只要幾行 Python 程式碼加上 Aspose.Words，就可以 **save docx as txt** 同時自動 **exporting word equations latex**。
@@ -266,15 +262,9 @@ if __name__ == "__main__":
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技巧緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
 - [將文件另存為 TXT – 匯出 Word 數學快速指南](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Convert docx to markdown – 匯出數學方程式為 LaTeX（使用 Aspose.Words）](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

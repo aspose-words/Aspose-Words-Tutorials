@@ -53,10 +53,6 @@ title: Skapa rektangel i ett Word‑dokument med Java
 url: /sv/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa rektangel‑form i ett Word‑dokument med Java
 
 Om du behöver **skapa rektangel‑form** i ett Word‑dokument visar den här guiden exakt hur du gör det med Java. Du får se hur du **lägger till former i Word**, styr **set shape dimensions**, och slutligen **sparar Word‑dokument** utan att lämna din IDE.
@@ -227,17 +223,10 @@ Du vet nu hur du **create rectangle shape** i ett Word‑dokument med Java, hur 
 
 Känn dig fri att experimentera med dimensioner, färger och placering för att passa ditt specifika scenario. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Rectangle Shape in Java Word Document – Full Step‑by‑Step Guide](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [Create word document java – hide shape and set fill color](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

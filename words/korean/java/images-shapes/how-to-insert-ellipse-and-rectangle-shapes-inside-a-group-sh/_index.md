@@ -34,10 +34,6 @@ title: Aspose.Words를 사용하여 그룹 도형 안에 타원 및 사각형 �
 url: /ko/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 그룹 도형 안에 타원 및 사각형 도형 삽입하는 방법
 
 프로그램matically Word 문서에 **how to insert ellipse**를 삽입하는 방법을 알아야 한다면, 이 가이드는 전체 과정을 보여줍니다. 또한 **how to add rectangle** 도형을 보는 방법, **move cursor to shape**를 배우고, 여러 그리기 개체를 포함하는 **how to create group shape**를 발견하게 됩니다.
@@ -169,8 +165,3 @@ Microsoft Word에서 저장된 파일을 열면, 사각형과 타원이 포함�
 
 - [C#에서 빈 Word 문서를 만들고 숨겨진 타원 도형 추가하기](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [C#에서 그룹 도형 docx를 만들고 인터랙티브 컨트롤 추가하기](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

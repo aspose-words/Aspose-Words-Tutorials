@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med AI-modell
 
 ## Introduktion
@@ -140,14 +134,3 @@ Aspose erbjuder en gratis provperiod, så att du kan testa dess funktioner. Du k
 
 ### Var kan jag hitta fler resurser för Aspose.Words?
 Du kan kontrollera dokumentationen [här](https://reference.aspose.com/words/net/) för omfattande guider och insikter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

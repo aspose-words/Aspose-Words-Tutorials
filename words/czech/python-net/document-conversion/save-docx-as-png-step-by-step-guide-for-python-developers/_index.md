@@ -35,10 +35,6 @@ title: Uložte docx jako png – krok za krokem průvodce pro vývojáře Python
 url: /cs/python/document-conversion/save-docx-as-png-step-by-step-guide-for-python-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako png – kompletní Python tutoriál
 
 Pokud potřebujete **save docx as png**, tento průvodce vás provede celým procesem pomocí Aspose.Words for Python. Ať už vytváříte funkci náhledu dokumentu nebo generujete miniatury pro systém správy obsahu, uvidíte, jak **convert word to png**, ovládat velikost výstupu a **export all pages png** jedním voláním.
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit DPI při konverzi Word na PNG – Kompletní C# průvodce](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

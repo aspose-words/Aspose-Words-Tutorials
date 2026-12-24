@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับระยะห่างบรรทัดแบบอักษรในเอกสาร Word
 Aspose.Words for .NET ช่วยให้การสร้างและจัดการเอกสาร Word ง่ายขึ้น ตัวอย่างนี้แสดงวิธีการเริ่มต้นเอกสาร Word ตั้งค่าแบบอักษรที่กำหนดเอง และดึงระยะห่างระหว่างบรรทัดของแบบอักษรเฉพาะ ไม่ว่าคุณจะกำลังสร้างเอกสารอัตโนมัติหรือวิเคราะห์รูปแบบข้อความ คู่มือนี้ให้คำแนะนำที่ชัดเจนและตัวอย่างโค้ดที่เป็นประโยชน์เพื่อบรรลุเป้าหมายของคุณอย่างมีประสิทธิภาพ Aspose.Words for .NET เป็นไลบรารีที่มีประสิทธิภาพสำหรับนักพัฒนาที่ทำงานกับเอกสาร Word ใน C# หรือ VB.NET
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 หากต้องการใช้ตัวอย่างนี้ ให้ทำตามขั้นตอนเหล่านี้:  
 1. ดาวน์โหลดและติดตั้ง Aspose.Words สำหรับ .NET  
@@ -45,12 +33,3 @@ Aspose.Words for .NET ช่วยให้การสร้างและจ�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

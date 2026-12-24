@@ -23,10 +23,6 @@ title: Aspose.Words에서 글꼴 경고 활성화 – 완전 C# 가이드
 url: /ko/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words에서 글꼴 경고 활성화 – 완전한 C# 가이드
 
 프로그래밍으로 Word 문서를 로드했을 때 문서가 갑자기 다르게 보이는 이유가 궁금하셨나요? **글꼴 경고를 활성화**하면 Aspose.Words가 누락된 글꼴을 대체할 때 즉시 알 수 있습니다. 이번 튜토리얼에서는 이러한 대체를 포착할 뿐만 아니라 *왜* 발생하는지 설명하는 실습 예제를 단계별로 살펴보겠습니다.
@@ -162,8 +158,3 @@ loadOptions.FontSettings.SubstitutionSettings.FontSubstitutes.AddSubstitutes(
 - **다양한 문서 형식 실험** (`.doc`, `.rtf`, `.html`)하여 각각이 누락된 글꼴을 어떻게 처리하는지 확인.  
 
 질문이나 특이한 상황이 있나요? 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

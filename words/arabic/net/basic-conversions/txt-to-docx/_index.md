@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملف نصي إلى مستند Word
 
 ## مقدمة
@@ -74,14 +68,3 @@ doc.Save(dataDir + "ConvertedDocument.docx", SaveFormat.Docx);
 
 ### أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Words؟
 قم بزيارة [توثيق Aspose.Words](https://reference.aspose.com/words/net/) و [منتدى الدعم](https://forum.aspose.com/c/words/8) لمزيد من المعلومات والمساعدة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

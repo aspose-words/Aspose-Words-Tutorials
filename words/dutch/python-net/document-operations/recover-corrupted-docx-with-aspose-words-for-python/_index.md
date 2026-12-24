@@ -38,10 +38,6 @@ title: Herstel beschadigd docx met Aspose.Words voor Python
 url: /nl/python/document-operations/recover-corrupted-docx-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herstel corrupte docx met Aspose.Words voor Python
 
 Als je **corrupte docx** bestanden moet **herstellen**, laat deze gids je een betrouwbare manier zien om dit in Python te doen. Door Aspose.Words for Python te configureren kun je *corrupte Word‑bestand* veilig *openen*, herstelmodus inschakelen, en **automatisch Word‑document repareren** zonder handmatige tussenkomst.
@@ -217,8 +213,6 @@ if __name__ == "__main__":
 
 **Verwachte output** (wanneer herstel slaagt):
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -226,8 +220,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Corrupte DOCX herstellen – Complete gids met gebruik van Aspose.Words voor Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
 - [Corrupte DOCX herstellen – Complete gids om herstelmodus in te schakelen & pagina te krijgen](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Corrupte DOCX herstellen en converteren naar PDF met Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

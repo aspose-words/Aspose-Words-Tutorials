@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में बुकमार्क तक पहुँचें
 
 ## परिचय
@@ -139,15 +133,3 @@ Aspose.Words for .NET का उपयोग करके Word दस्ता�
 
 ### क्या Aspose.Words for .NET .NET कोर के साथ संगत है?
 हां, Aspose.Words for .NET .NET कोर के साथ संगत है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

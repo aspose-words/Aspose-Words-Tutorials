@@ -50,10 +50,6 @@ title: Δημιουργία προσβάσιμου PDF από το Word – οδ
 url: /el/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία προσβάσιμου PDF από Word – οδηγός βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε προσβάσιμο PDF** από ένα έγγραφο Word αλλά δεν ήσασταν σίγουροι ποιες ρυθμίσεις να ενεργοποιήσετε; Δεν είστε μόνοι. Σε πολλά έργα το PDF πρέπει να περνάει ελέγχους PDF/UA (PDF/Universal Accessibility), και μια ελλιπής σημαία μπορεί να μετατρέψει μια τέλεια μορφοποιημένη αναφορά σε εμπόδιο για χρήστες αναγνώστης οθόνης.
@@ -251,11 +247,3 @@ doc.Save(outputPath, opt);
 - [Μετατροπή Word σε Pdf Δημιουργία Προσβάσιμου Pdf](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [Δημιουργία Pdf Ua σε Java Μετατροπή Docx σε Pdf](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word σε Pdf Μετατροπή Docx σε Pdf σε Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

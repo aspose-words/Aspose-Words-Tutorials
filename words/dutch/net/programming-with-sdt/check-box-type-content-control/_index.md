@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoudsbesturingselement van het selectievakje
 
 ## Invoering
@@ -108,15 +102,3 @@ Ja, u kunt een gratis proefversie downloaden van de [Aspose-website](https://rel
 
 ### Waar kan ik ondersteuning krijgen als ik problemen ondervind?
 U kunt de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/words/8) voor hulp.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ title: Spara Word som Markdown – Exportera tabeller till HTML med Aspose.Words
 url: /sv/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Word som Markdown – Exportera tabeller till HTML med Aspose.Words
 
 Har du någonsin undrat hur man **spara Word som markdown** medan man behåller tabellerna exakt som de ser ut i den ursprungliga `.docx`? Du är inte ensam. I många rapporteringspipeline är markdown‑formatet en idealisk lösning för versionskontroll, men de inbyggda markdown‑konverterarna tar antingen bort tabeller eller omvandlar dem till vanlig text.  
@@ -260,8 +256,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Hur man exporterar Markdown från Word – Komplett C#‑guide](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

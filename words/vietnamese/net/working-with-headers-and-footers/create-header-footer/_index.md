@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Header Footer
 
 ## Giới thiệu
@@ -196,15 +190,3 @@ Bạn có thể tìm thấy tài liệu toàn diện về [Trang tài liệu API
 ### Có hỗ trợ cho Aspose.Words không?
 
 Có, Aspose cung cấp hỗ trợ thông qua [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

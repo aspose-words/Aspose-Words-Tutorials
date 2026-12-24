@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में हस्ताक्षर तक पहुँचें और सत्यापित करें
 
 ## परिचय
@@ -98,7 +92,6 @@ foreach (DigitalSignature signature in doc.DigitalSignatures)
 
 सब कुछ सेट हो जाने के बाद, अब कोड चलाने और परिणाम देखने का समय है।
 
-
 1. अपना प्रोग्राम चलाने के लिए विजुअल स्टूडियो में F5 दबाएँ या स्टार्ट बटन पर क्लिक करें।
 2. यदि आपका दस्तावेज़ डिजिटल रूप से हस्ताक्षरित है, तो आपको कंसोल में हस्ताक्षर विवरण मुद्रित दिखाई देगा।
 
@@ -157,14 +150,3 @@ Aspose.Words for .NET, X.509 प्रमाणपत्रों का उप�
 ### मैं .NET के लिए Aspose.Words पर अधिक दस्तावेज़ कहां पा सकता हूं?
 
 आप .NET के लिए Aspose.Words के लिए विस्तृत दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

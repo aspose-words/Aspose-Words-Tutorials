@@ -21,10 +21,6 @@ title: ドキュメントをTXTとして保存 – DOCXをプレーンテキス�
 url: /ja/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントをTXTとして保存 – DOCXをプレーンテキストに変換する完全C#ガイド
 
 ドキュメントを**save document as txt**したいと思ったことはありますか？しかし、厄介な数式をそのまま保持する方法が分からないことも。あなたは一人ではありません。多くの開発者が**convert docx to txt**しようとすると、Word の組み込み「名前を付けて保存」が数式を崩すか、完全に削除してしまう壁にぶつかります。  
@@ -181,8 +177,3 @@ LaTeX エクスポートは Aspose.Words 20.10 で導入されました。古い
 ドキュメント変換、ライセンス、バッチ処理に関する質問があれば、下のコメント欄にどうぞ。Happy coding!  
 
 ![C#コードがDOCXをTXTとして保存するスクリーンショット](/images/save-document-as-txt.png "ドキュメントをtxtとして保存する例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

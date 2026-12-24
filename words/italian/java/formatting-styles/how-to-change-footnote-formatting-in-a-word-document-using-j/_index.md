@@ -40,10 +40,6 @@ title: Come modificare la formattazione delle note a piè di pagina in un docume
 url: /it/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare la formattazione delle note a piè di pagina in un documento Word usando Java
 
 Se hai bisogno di **modificare la formattazione delle note a piè di pagina** in un documento Word, questo tutorial ti guida passo passo attraverso le operazioni esatte usando Aspose.Words per Java. Che tu stia costruendo una pipeline di pubblicazione o abbia semplicemente bisogno di **come modificare l’aspetto delle note a piè di pagina** in modo programmatico, la soluzione qui sotto copre tutto, dal caricamento del file al salvataggio della versione aggiornata.
@@ -205,8 +201,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Words Processing with Footnote and Endnote](/words/english/net/working-with-footnote-and-endnote/)
 - [Set Footnote And End Note Position](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

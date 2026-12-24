@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terugbelfunctie voor opslaan van pagina's
 
 ## Invoering
@@ -113,14 +107,3 @@ Bij grote documenten kunt u overwegen om pagina's in batches te verwerken, zodat
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?  
 Bekijk de [documentatie](https://reference.aspose.com/words/net/) voor uitgebreide handleidingen en voorbeelden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

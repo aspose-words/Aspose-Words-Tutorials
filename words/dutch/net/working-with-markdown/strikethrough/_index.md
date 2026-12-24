@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doorhalen
 
 ## Invoering
@@ -85,14 +79,3 @@ U kunt ondersteuning krijgen van de Aspose-community en experts op het gebied va
 
 ### Kan ik andere tekstopmaakopties toepassen met Aspose.Words voor .NET?
 Absoluut! Aspose.Words voor .NET ondersteunt een breed scala aan tekstopmaakopties, waaronder vet, cursief, onderstrepen en meer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

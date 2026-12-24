@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impresión de páginas específicas del documento
-
 
 ## Introducción
 
@@ -107,14 +100,3 @@ Puede configurar opciones de impresión adicionales, como la orientación de la 
 ### ¿Hay una versión de prueba de Aspose.Words para Java disponible?
 
 Sí, puede descargar una versión de prueba de Aspose.Words para Java desde el sitio web. Esto le permite explorar las características de la biblioteca y comprobar si cumple con sus requisitos antes de adquirir una licencia.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

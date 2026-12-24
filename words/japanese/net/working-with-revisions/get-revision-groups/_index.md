@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リビジョングループを取得
 
 ## 導入
@@ -110,14 +104,3 @@ Aspose.Words for .NETは、変更の承認や拒否、ドキュメントの比�
 ### Aspose.Words for .NET を購入するにはどうすればよいですか?
 
 Aspose.Words for .NETを購入できます [ここ](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

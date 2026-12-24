@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 폴더 설정
 
 ## 소개
@@ -111,14 +105,3 @@ Aspose.Words는 DOCX, DOC, PDF, TXT, HTML 등 다양한 파일 형식을 지원�
 ### Aspose.Words에 대한 임시 라이선스를 어떻게 받을 수 있나요?
 
 당신은 얻을 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) Aspose 웹사이트에서 Aspose.Words의 모든 기능을 사용해 보세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

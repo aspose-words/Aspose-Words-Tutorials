@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salt Okunur Kısıtlamasını Kaldır
 
 ## giriiş
@@ -122,14 +116,3 @@ Evet, birden fazla belge arasında geçiş yapabilir ve her birine aynı yöntem
 ### Belge şifreyle korunuyorsa ve ben şifreyi bilmiyorsam ne olur?
 
 Ne yazık ki, herhangi bir kısıtlamayı kaldırmak için şifreyi bilmeniz gerekiyor. Şifre olmadan, koruma ayarlarını değiştiremezsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

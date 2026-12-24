@@ -23,10 +23,6 @@ title: Hogyan ellenőrizhetjük a nyelvtant C#-ban egy helyi LLM használatával
 url: /hu/net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetünk nyelvtant C#-ban egy helyi LLM segítségével
 
 Valaha is elgondolkodtál már azon, **hogyan ellenőrizheted a nyelvtant** egy Word dokumentumban anélkül, hogy elhagynád a C# projektedet? Nem vagy egyedül – a fejlesztők állandóan azt kérdezik: „Automatizálhatom a helyesírás‑ellenőrzést ugyanazzal a kóddal, amely a chatbotokat hajtja?” A rövid válasz igen. Egy DOCX betöltésével, a szöveg kinyerésével és egy helyben futtatott nagy nyelvi modell (LLM) felhasználásával azonnali nyelvtani javításokat kaphatsz, és a kifinomult eredményt közvetlenül visszaírhatod a fájlba.
@@ -275,8 +271,3 @@ Természetesen. Csak cseréld ki az endpoint URL-t és a payload formátumot a `
 ## Pro tippek és legjobb gyakorlatok
 
 - **Cache the client**: Az ugyanazon `HttpClient` példány újrahasználata elkerüli
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

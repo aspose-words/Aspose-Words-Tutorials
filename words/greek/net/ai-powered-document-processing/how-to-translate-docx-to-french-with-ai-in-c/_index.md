@@ -61,10 +61,6 @@ title: Πώς να μεταφράσετε ένα docx στα Γαλλικά με
 url: /el/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μεταφράσετε docx στα Γαλλικά με AI σε C#
 
 Αν χρειάζεστε να **μεταφράσετε docx στα Γαλλικά** γρήγορα και αξιόπιστα, αυτό το tutorial σας παρουσιάζει μια πλήρη λύση βασισμένη σε μια υπηρεσία μετάφρασης με AI. Στο τέλος του οδηγού θα μπορείτε να **μεταφράσετε ολόκληρο το έγγραφο**, να αντιμετωπίσετε κοινές περιπτώσεις άκρων και να αποθηκεύσετε το αποτέλεσμα χωρίς να βγείτε από το έργο C# σας.
@@ -300,8 +296,3 @@ dotnet run
 
 - [Αποθήκευση Εγγράφου ως TXT – Πλήρης Οδηγός C# για Μετατροπή DOCX σε Απλό Κείμενο](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Μετατροπή DOCX σε Markdown – Πλήρης Οδηγός Χρήσης Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

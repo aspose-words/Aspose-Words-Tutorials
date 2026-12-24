@@ -25,10 +25,6 @@ title: docx opslaan als markdown – Complete C#‑gids met Aspose.Words
 url: /nl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx opslaan als markdown – Complete C#-gids met Aspose.Words
 
 Heb je ooit **docx opslaan als markdown** moeten, maar wist je niet welke bibliotheek dat kon doen zonder een hoop handmatig gedoe? Je bent niet de enige. In veel projecten moeten we een Word‑rapport omzetten naar een lichtgewicht Markdown‑bestand, de afbeeldingen behouden en toch de oorspronkelijke lay‑out bewaren. Het goede nieuws? Met Aspose.Words kun je **word converteren naar markdown**, elke afbeelding uit het document halen, en **docx exporteren als markdown** in één nette bewerking.
@@ -246,8 +242,3 @@ Het uitvoeren van het programma maakt `output.md` en een `assets`‑map aan die 
 Je hebt nu een beproefd patroon om **docx opslaan als markdown** te gebruiken met Aspose.Words, compleet met een callback die **afbeeldingen uit Word extraheren** en opslaat in een nette `assets`‑directory. Of je nu een documentatie‑generator, een statische‑site‑pipeline bouwt, of gewoon rapporten wilt archiveren in lichtgewicht Markdown, deze aanpak schaalt goed.
 
 Onthoud dat je **word converteren naar markdown** voor volledige mappen kunt doen, de callback kunt aanpassen om bestanden naar wens te hernoemen, of zelfs kunt verwisselen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

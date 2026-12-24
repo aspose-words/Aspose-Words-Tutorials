@@ -23,10 +23,6 @@ title: Создание доступного PDF — пошаговое рук�
 url: /ru/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание доступного PDF – Полное руководство
 
 Когда‑нибудь вам нужно было **создать доступный PDF** из документа Word, но вы не были уверены, какие настройки API действительно гарантируют соответствие PDF/UA? Вы не одиноки. Во многих компаниях юридический отдел отклонит PDF, который не помечен для доступности, даже если визуальное оформление выглядит идеально.  
@@ -202,8 +198,3 @@ for (File file : folder.listFiles((d, n) -> n.endsWith(".docx"))) {
 ![Скриншот доступного PDF, открытого в Adobe Acrobat, показывающий тег PDF/UA в свойствах документа](/images/accessible-pdf-properties.png){: .center-image alt="пример создания доступного pdf в Acrobat"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

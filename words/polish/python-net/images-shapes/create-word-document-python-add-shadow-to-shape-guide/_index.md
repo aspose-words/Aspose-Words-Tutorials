@@ -46,10 +46,6 @@ title: 'Tworzenie dokumentu Word w Pythonie – Przewodnik: Dodawanie cienia do 
 url: /pl/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word w Pythonie – Przewodnik dodawania cienia do kształtu
 
 Zastanawiałeś się kiedyś, jak napisać kod **create Word document python**, który nie tylko wstawia kształt, ale także nadaje mu elegancki cień? Nie jesteś jedyny. W wielu raportach, fakturach czy ulotkach marketingowych subtelny cień może sprawić, że prostokąt wydaje się unosić nad stroną, dodając głębię bez dodatkowych grafik.
@@ -210,8 +206,3 @@ Poniższe samouczki dotyczą blisko powiązanych tematów, które rozwijają tec
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

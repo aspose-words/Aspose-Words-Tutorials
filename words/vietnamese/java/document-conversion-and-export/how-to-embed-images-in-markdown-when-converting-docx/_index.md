@@ -54,10 +54,6 @@ title: Cách chèn hình ảnh vào markdown khi chuyển đổi docx
 url: /vi/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng hình ảnh trong markdown khi chuyển đổi docx
 
 Bạn đã bao giờ tự hỏi **cách nhúng hình ảnh** trong một tệp Markdown xuất phát từ tài liệu Word chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi quá trình chuyển đổi bỏ mất hình ảnh hoặc lưu chúng theo cách làm hỏng bố cục cuối cùng.  
@@ -282,11 +278,3 @@ A: Có. Aspose.Words for Java không phụ thuộc vào nền tảng và chạy 
 - [Lưu hình ảnh Word Chuyển đổi Docx sang Markdown với Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Tải hình ảnh lên CDN khi chuyển đổi Docx sang Markdown - Full](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Hướng dẫn Java đầy đủ chuyển đổi Docx sang Markdown](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

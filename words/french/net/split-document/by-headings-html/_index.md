@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diviser un document Word par titres HTML
 
 ## Introduction
@@ -104,14 +98,3 @@ Une documentation complète est disponible [ici](https://reference.aspose.com/wo
 
 ### Comment puis-je obtenir de l'aide ?
 Pour obtenir de l'aide, visitez Aspose.Words [forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

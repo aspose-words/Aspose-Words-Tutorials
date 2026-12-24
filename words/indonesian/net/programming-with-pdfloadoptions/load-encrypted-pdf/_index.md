@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat PDF Terenkripsi
 
 ## Perkenalan
@@ -117,15 +111,3 @@ Sayangnya, PDF tidak dapat didekripsi tanpa kata sandi yang benar. Selalu simpan
 
 ### Bagaimana cara mendapatkan uji coba gratis Aspose.Words untuk .NET?
 Anda dapat mengunduh uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

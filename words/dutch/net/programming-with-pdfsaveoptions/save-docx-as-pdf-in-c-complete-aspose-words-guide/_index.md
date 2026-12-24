@@ -23,10 +23,6 @@ title: DOCX opslaan als PDF in C# – Complete Aspose.Words-gids
 url: /nl/net/programming-with-pdfsaveoptions/save-docx-as-pdf-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX opslaan als PDF in C# – Complete Aspose.Words-gids  
 
 Heb je je ooit afgevraagd hoe je **docx als pdf** kunt opslaan zonder layout‑problemen te verliezen? Misschien heb je een paar bibliotheken geprobeerd, ben je verstrikt geraakt in zwevende afbeeldingen, en dacht je “er moet een makkelijkere manier zijn.” Het goede nieuws is dat Aspose.Words het hele proces een eitje maakt. In deze tutorial lopen we stap voor stap door het converteren van een Word‑document naar PDF, passen we **Aspose PDF save options** aan, en exporteren we zelfs zwevende vormen als inline‑tags.  
@@ -226,8 +222,3 @@ We’ve just covered everything you need to **save docx as pdf** using Aspose.Wo
 Ready for the next step? Try exporting to other formats (e.g., XPS, HTML) with similar options, or explore Aspose’s **PDF conversion** capabilities for merging multiple DOCX files into a single PDF. The possibilities are endless, and the foundation you’ve built here will serve you well across all document‑processing projects.  
 
 Happy coding, and feel free to drop a comment if you hit a snag—there’s always a workaround!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

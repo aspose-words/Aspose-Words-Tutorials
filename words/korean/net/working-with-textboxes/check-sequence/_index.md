@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 텍스트 상자 시퀀스 확인
 
 ## 소개
@@ -160,14 +154,3 @@ doc.Save("TextBoxSequenceCheck.docx");
 
 ### Aspose.Words에서 텍스트 상자를 사용하는 데 필요한 추가 리소스는 어디에서 찾을 수 있나요?
 자세한 내용은 다음을 확인하세요. [Aspose.Words 문서](https://reference.aspose.com/words/net/) 그리고 [지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

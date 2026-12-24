@@ -25,10 +25,6 @@ title: Vytvořte obdélníkový tvar v Pythonu – Kompletní průvodce přidáv
 url: /cs/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obdélníkového tvaru – Kompletní tutoriál pro vývojáře Pythonu
 
 Už jste někdy potřebovali **create rectangle shape** v dokumentu Word a přemýšleli, jak mu dát vylepšený stín? Možná vytváříte generátor zpráv a vizuální dokonalost je důležitá—obzvláště když je konečný výstup PDF. Dobrá zpráva? S Aspose.Words pro Python můžete nejen **how to add shape**, ale také doladit každou vlastnost stínu, od barvy po vzdálenost, a poté **save document as pdf** v jednom plynulém toku.
@@ -203,8 +199,3 @@ Spusťte skript, otevřete vzniklý `ShadowedShape.pdf` a uvidíte ostrý obdél
 Nebojte se experimentovat—změňte `blur_radius`, pohrávejte si s `direction`, nebo vyměňte `gray` za barvu specifickou pro vaši značku. API je dostatečně flexibilní, takže několik úprav může dramaticky změnit vizuální dopad.
 
 Máte otázky nebo složitý scénář? Zanechte komentář níže nebo napište na fóra komunity Aspose. Šťastné kódování a užívejte si ty krásně stínované obdélníky!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

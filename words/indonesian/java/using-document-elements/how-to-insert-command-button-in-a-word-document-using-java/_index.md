@@ -50,10 +50,6 @@ title: Cara menyisipkan tombol perintah dalam dokumen Word menggunakan Java
 url: /id/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan tombol perintah dalam dokumen Word menggunakan Java
 
 Jika Anda perlu **menyisipkan tombol perintah** ke dalam file Word, tutorial ini menunjukkan solusi lengkap dengan Aspose.Words untuk Java. Anda akan melihat cara menambahkan kontrol formulir, mengonfigurasi caption‑nya, dan menetapkan nama tombol tanpa meninggalkan IDE Anda.
@@ -221,8 +217,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Insert Combo Box Form Field in Word Document](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Insert Check Box Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

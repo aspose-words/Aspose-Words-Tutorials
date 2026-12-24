@@ -22,10 +22,6 @@ title: Aspose.Words로 Word를 PDF로 저장하기 – 단계별 Java 가이드
 url: /ko/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용한 Word를 PDF로 저장 – 완전한 Java 튜토리얼
 
 Ever needed to **Word를 PDF로 저장** but weren't sure which API call would keep your layout intact? You're not alone. Many developers hit a snag when their DOCX contains floating images or text boxes, and the default conversion either drops those shapes or misplaces them.  
@@ -198,8 +194,3 @@ public static void verifyPdf(String pdfPath) {
 `BLOCK`을 `INLINE`으로 교체하거나 PDF/A 준수를 활성화하거나 Word 파일 폴더를 배치 처리해 보세요. 동일한 패턴은 손쉽게 확장됩니다.
 
 하이퍼링크 보존이나 폰트 임베딩 같은 다른 Aspose.Words 기능에 대한 질문이 있나요? 댓글을 남겨 주세요. 함께 더 깊이 파고들겠습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

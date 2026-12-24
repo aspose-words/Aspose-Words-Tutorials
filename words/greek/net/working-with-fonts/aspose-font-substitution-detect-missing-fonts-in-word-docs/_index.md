@@ -25,10 +25,6 @@ title: 'Αντικατάσταση γραμματοσειρών Aspose: Εντο
 url: /el/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Εντοπισμός Ελλειπουσών Γραμματοσειρών σε Έγγραφα Word
 
 Έχετε αναρωτηθεί ποτέ γιατί ένα έγγραφο Word φαίνεται λανθασμένο σε διαφορετικό υπολογιστή; Συχνά ο ένοχος είναι μια ελλιπής γραμματοσειρά, και η **Aspose font substitution** είναι το εργαλείο που σας επιτρέπει να εντοπίζετε αυτά τα κενά πριν γίνουν οπτική καταστροφή. Σε αυτό το tutorial θα δούμε πώς να **εντοπίσετε ελλιπείς γραμματοσειρές** τη στιγμή που **φορτώνετε ένα έγγραφο Word**, και στη συνέχεια να **ανακτήσετε λεπτομέρειες ελλιπούσας γραμματοσειράς** ώστε να μπορείτε να τις διορθώσετε ή να τις αντικαταστήσετε.
@@ -277,8 +273,3 @@ Console.WriteLine("Missing fonts exported to missing-fonts.json");
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

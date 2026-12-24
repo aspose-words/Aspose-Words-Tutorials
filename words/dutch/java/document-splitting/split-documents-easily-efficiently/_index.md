@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Splits documenten eenvoudig en efficiënt
-
 
 In deze stapsgewijze handleiding laten we zien hoe je documenten eenvoudig en efficiënt kunt splitsen met Aspose.Words voor Java. Aspose.Words voor Java is een krachtige tekstverwerkings- en documentverwerkingsbibliotheek waarmee ontwikkelaars programmatisch met Word-documenten kunnen werken en die een breed scala aan functies biedt om documenten naadloos te bewerken en beheren.
 
@@ -140,15 +133,3 @@ U kunt beginnen met het verkennen van de [Aspose.Words voor Java API-referentie]
 ### Is Aspose.Words voor Java geschikt voor documentverwerking op ondernemingsniveau?
 
 Absoluut! Aspose.Words voor Java wordt veel gebruikt in applicaties op bedrijfsniveau voor diverse documentverwerkingstaken vanwege de robuustheid en uitgebreide functionaliteit.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

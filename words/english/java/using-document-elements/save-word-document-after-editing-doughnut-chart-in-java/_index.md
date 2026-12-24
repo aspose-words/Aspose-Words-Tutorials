@@ -38,10 +38,6 @@ title: Save Word document after editing doughnut chart in Java
 url: /java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word document after editing doughnut chart in Java
 
 If you need to **save Word document** that contains a customized doughnut chart, this guide shows you exactly how. In just a few lines of Java you can change the doughnut hole, rotate the doughnut chart, and then write the result back to disk.
@@ -180,17 +176,10 @@ Both visual changes are reflected instantly in Word.
 | **Need to change hole size dynamically** | Compute the desired percentage based on data values, then call `setHoleSize(computedValue)`. |
 | **Saving to a stream** | Use
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Save Word with Password using Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

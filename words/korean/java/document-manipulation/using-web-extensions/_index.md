@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 웹 확장 기능 사용
-
 
 ## Aspose.Words for Java에서 웹 확장 기능 사용 소개
 
@@ -112,14 +105,3 @@ Aspose.Words for Java는 웹 확장 기능을 강력하게 지원하지만, 문�
 ### Aspose.Words for Java에서 웹 확장 기능을 사용하는 방법에 대한 자세한 정보와 리소스를 어디에서 찾을 수 있나요?
 
 Aspose.Words for Java에서 웹 확장 기능을 사용하는 방법에 대한 자세한 설명서와 리소스는 Aspose 설명서를 참조하세요. [여기](https://reference.aspose.com/words/java/)웹 확장 프로그램을 사용하여 문서의 기능을 향상시키는 방법에 대한 자세한 정보, 예제 및 지침을 제공합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Zachowaj podziały linii: konwertuj DOCX na Markdown'
 url: /pl/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachowaj podziały wierszy: konwersja DOCX do Markdown
 
 Czy kiedykolwiek potrzebowałeś **zachować podziały wierszy** przy konwersji pliku DOCX do Markdown? To częsty problem — piękny dokument Word zamienia się w jedną wielką ścianę tekstu, a zamierzone puste linie znikają. Dobra wiadomość? Możesz zachować każdy podział wiersza, nawet puste akapity, przy użyciu kilku prostych ustawień.
@@ -223,8 +219,3 @@ Uruchomienie tego przed zapisem daje pewność, że konwersja obsłuży dokładn
 ## Częste pułapki i wskazówki pro
 
 - **Pułapka:**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

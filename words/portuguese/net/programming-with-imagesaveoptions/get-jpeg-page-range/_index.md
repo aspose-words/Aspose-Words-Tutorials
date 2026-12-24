@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter intervalo de páginas JPEG
 
 ## Introdução
@@ -92,14 +86,3 @@ Você precisaria implementar um mecanismo de visualização separadamente, pois 
 
 ### Como obtenho uma licença temporária para o Aspose.Words?
 Você pode solicitar um [licença temporária aqui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

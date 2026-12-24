@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 속성 및 메타데이터 관리
-
 
 ## 문서 속성 및 메타데이터 소개
 
@@ -148,14 +141,3 @@ pip install aspose-words
 - 추가적인 맥락을 위해 사용자 정의 속성을 활용하세요.
 - 정기적으로 메타데이터를 검토하고 업데이트하세요.
 - 메타데이터에 포함된 민감한 정보를 보호합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

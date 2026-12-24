@@ -7,12 +7,6 @@
 "weight": 1450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم مستندات Word
 
 يُعدّ "تقسيم المستند" موردًا شاملًا يشرح كيفية تقسيم مستند إلى أجزاء منفصلة باستخدام مكتبة Aspose.Words لـ .NET. تُقدّم الدروس التعليمية شرحًا مفصلًا خطوة بخطوة، وأمثلة شاملة على الكود المصدري، ونصائح عملية لتقسيم المستند وفقًا لشروط مختلفة، مثل عدد الصفحات والأقسام والفقرات، وغيرها. يُعدّ هذا المورد ضروريًا للمطورين الذين يرغبون في أتمتة عملية تقسيم المستندات الكبيرة وتبسيط إدارة الأجزاء الفردية. مع Aspose.Words لـ .NET، يمكنك بسهولة استخراج أجزاء مختلفة من المستند وحفظها ومعالجتها، مما يُحسّن بشكل كبير من كفاءة ومرونة سير عمل معالجة المستندات.
@@ -27,14 +21,3 @@
 | [دمج المستندات](./merge-documents/) | دليل خطوة بخطوة لشرح الكود المصدر C# لميزة دمج المستندات في Aspose.Words لـ .NET |
 | [تقسيم مستند Word حسب نطاق الصفحات](./by-page-range/) | تعلّم كيفية تقسيم مستند Word حسب نطاق الصفحات باستخدام Aspose.Words لـ .NET من خلال دليلنا المفصل خطوة بخطوة. مثالي للمطورين. |
 | [إنشاء PDF من الصفحات – دليل استخراج صفحات محددة](./create-pdf-from-pages-extract-specific-pages-guide/) | تعرّف على كيفية إنشاء ملف PDF من صفحات محددة باستخدام Aspose.Words لـ .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

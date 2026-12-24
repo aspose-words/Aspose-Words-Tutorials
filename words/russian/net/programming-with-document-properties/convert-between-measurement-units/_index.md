@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать единицы измерения
 
 ## Введение
@@ -108,14 +102,3 @@ doc.Save("ConvertedDocument.docx");
 
 ### Какие еще функции предлагает Aspose.Words?
 Aspose.Words поддерживает широкий спектр функций, включая преобразование документов, слияние почты и обширные возможности форматирования. Проверьте [документация](https://reference.aspose.com/words/net/) для более подробной информации.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

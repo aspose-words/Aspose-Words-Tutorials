@@ -32,10 +32,6 @@ title: Menyimpan Dokumen PDF dengan Substitusi Font di C# – Panduan Lengkap
 url: /id/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen PDF dengan Substitusi Font di C# – Panduan Lengkap
 
 Pernah perlu **save document PDF** dari file Word tetapi fontnya terlihat salah pada PDF akhir? Anda bukan satu-satunya—ketidaksesuaian font adalah masalah umum, terutama ketika mesin target tidak memiliki tipe huruf asli yang terpasang.  
@@ -240,8 +236,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Simpan Word sebagai PDF dengan Aspose.Words – Panduan Lengkap C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Sematkan Subset Font dalam Dokumen PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Sematkan Font dalam Dokumen PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

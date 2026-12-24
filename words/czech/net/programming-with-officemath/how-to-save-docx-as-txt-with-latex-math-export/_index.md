@@ -22,10 +22,6 @@ title: Jak uložit DOCX jako TXT s exportem LaTeXových matematických výrazů
 url: /cs/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit DOCX jako TXT s exportem LaTeX matematiky
 
 Už jste se někdy zamýšleli **jak uložit docx** soubory jako prostý text a přitom zachovat čitelnost matematických rovnic? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když potřebují lehkou verzi Word dokumentu ve formátu `.txt` pro správu verzí nebo indexování vyhledávačem.  
@@ -189,8 +185,3 @@ Další kroky?
 - Prozkoumejte další exportní formáty Aspose.Words (HTML, PDF) a podívejte se, jak zacházejí s obrázky a stylováním.  
 
 Neváhejte kód upravit, podělte se o své tipy v komentářích a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

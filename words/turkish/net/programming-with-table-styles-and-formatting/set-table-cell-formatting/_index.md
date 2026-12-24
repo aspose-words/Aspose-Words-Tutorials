@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablo Hücre Biçimlendirmesini Ayarla
 
 ## giriiş
@@ -132,14 +126,3 @@ Evet, metin hizalamasını kullanarak değiştirebilirsiniz. `ParagraphFormat` m
 
 ### Tablo hücrelerine kenarlık eklemenin bir yolu var mı?
 Evet, tablo hücrelerine kenarlık ekleyebilirsiniz. `Borders` mülkiyeti `CellFormat` sınıf.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

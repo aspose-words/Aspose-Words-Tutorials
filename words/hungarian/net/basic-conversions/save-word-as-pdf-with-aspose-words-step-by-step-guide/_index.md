@@ -23,10 +23,6 @@ title: Word mentése PDF‑be az Aspose.Words segítségével – Lépésről‑
 url: /hu/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése PDF-be az Aspose.Words segítségével – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **save Word as PDF** anélkül, hogy elveszítenéd a lebegő képek vagy diagramok elrendezését? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor egy DOCX olyan alakzatokat tartalmaz, amelyek a kész PDF-ben hirtelen elmozdulnak.
@@ -163,8 +159,3 @@ Nyugodtan kísérletezz: cseréld le az `ExportFloatingShapesAsInlineTag`-t `Exp
 ### Boldog kódolást!
 
 Ha bármilyen furcsasággal találkoztál a **save Word as PDF** kipróbálása közben, hagyj egy megjegyzést alább. Szívesen segítek a hibaelhárításban. És ne feledd – miután elsajátítottad ezt a kódrészletet, a tucatnyi DOCX fájl hibátlan PDF‑évé alakítása gyerekjáték lesz. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

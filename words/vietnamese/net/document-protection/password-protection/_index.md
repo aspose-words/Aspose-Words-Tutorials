@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ bằng mật khẩu trong tài liệu Word
 
 ## Giới thiệu
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 Cuối cùng, hãy lưu tài liệu được bảo vệ vào một thư mục được chỉ định.
 
-
 Sử dụng `Save` phương pháp lưu tài liệu của bạn. Cung cấp đường dẫn đến nơi bạn muốn lưu tài liệu cùng với tên tệp.
 
 ```csharp
@@ -119,15 +112,3 @@ Chắc chắn rồi! Bạn có thể tải một tài liệu hiện có bằng c
 ### Tôi có thể tìm thêm tài liệu về Aspose.Words ở đâu?
 
 Bạn có thể tìm thêm tài liệu trên [Trang tài liệu Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

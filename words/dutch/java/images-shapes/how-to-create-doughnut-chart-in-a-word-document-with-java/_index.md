@@ -36,10 +36,6 @@ title: Hoe maak je een donutgrafiek in een Word‑document met Java
 url: /nl/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een donutgrafiek in een Word‑document met Java
 
 Als je een **donutgrafiek maken** in een Word‑bestand moet **maken**, laat deze tutorial je een complete, kant‑klaar oplossing zien. Je ziet hoe je een **cirkeldiagram invoegen**, het omzet in een donut, de **cirkeldiagram roteren** voor betere balans, en de **cirkeldiagram formatteren** zodat het bij je branding past. Aan het einde heb je een professioneel Word‑document dat kan worden gebruikt in rapporten, dashboards of geautomatiseerde e‑mailbijlagen.
@@ -211,8 +207,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een kolomgrafiek met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Kolomgrafiek invoegen in een Word‑document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Spreidingsgrafiek invoegen in Word‑document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pembuat Dokumen Sisipkan Penanda Buku Dalam Dokumen Word
 
 ## Perkenalan
@@ -121,14 +115,3 @@ Tentu saja! Anda dapat menambahkan teks, tabel, gambar, atau elemen lainnya di d
 
 ### Apakah Aspose.Words untuk .NET gratis untuk digunakan?
 Aspose.Words untuk .NET adalah produk komersial, tetapi Anda dapat mengunduh uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chm Dosyalarını Word Belgesine Yükle
 
 ## giriiş
@@ -130,15 +124,3 @@ Evet, birden fazla CHM dosyası için yükleme ve kaydetme sürecini otomatikle�
 ### Aspose.Words for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Ziyaret edebilirsiniz [belgeleme](https://reference.aspose.com/words/net/) Daha detaylı bilgi ve örnekler için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

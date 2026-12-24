@@ -45,10 +45,6 @@ title: Word Denklemlerini LaTeX'e Dönüştür – Tam C# Rehberi
 url: /tr/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Denklemlerini LaTeX'e Dönüştür – Tam C# Kılavuzu
 
 Word denklemlerini **LaTeX'e dönüştürmek** gerektiğinde ama hangi API çağrısının işi halledeceğinden emin olmadığınız oldu mu? Tek başınıza değilsiniz. Birçok geliştirici, bir *.docx* dosyasından OfficeMath nesnelerini çekip temiz LaTeX işaretlemesine dönüştürmeye çalışırken bir duvara çarptı.  
@@ -175,8 +171,3 @@ Zor denklemler, lisanslama veya performans ayarlamaları hakkında sorularınız
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [docx'i markdown'a dönüştür – Math Denklemlerini LaTeX'e Aspose.Words ile Dışa Aktarma](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

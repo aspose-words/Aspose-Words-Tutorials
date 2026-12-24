@@ -50,10 +50,6 @@ title: Java를 이용해 Word에서 인터랙티브 명령 버튼이 포함된 �
 url: /ko/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Word에서 대화형 명령 버튼이 있는 빈 문서 만들기
 
 클릭 가능한 버튼이 포함된 **create blank document**가 필요하다면, 이 가이드는 Aspose.Words for Java를 사용하여 정확히 수행하는 방법을 보여줍니다. 대화형 양식을 구축하고, ActiveX 버튼을 추가한 뒤, Word 파일을 저장하는 과정을 몇 단계에 걸쳐 간결하게 배울 수 있습니다.
@@ -227,8 +223,3 @@ Document created: CommandButton.docx
 - [Aspose.Words for Java에서 DocumentBuilder를 사용해 양식 필드를 만들고 콘텐츠를 추가하는 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word 문서에서 VBA 프로젝트 만들기](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

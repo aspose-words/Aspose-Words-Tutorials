@@ -5,12 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopteksten, voetteksten en pagina-instellingshandleidingen voor Aspose.Words Java
 
 Ontdek uitgebreide stapsgewijze handleidingen voor kopteksten, voetteksten en pagina-instellingen met Aspose.Words voor Java. Deze tutorials bevatten complete codevoorbeelden en gedetailleerde uitleg.
@@ -46,13 +40,3 @@ Leer hoe je paginamarges naadloos kunt omzetten tussen punten, inches, millimete
 - [Aspose.Words Forum](https://forum.aspose.com/c/words/8)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

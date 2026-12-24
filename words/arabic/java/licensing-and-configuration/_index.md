@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الترخيص والتكوين
 
 في مجال معالجة مستندات جافا، يُعدّ Aspose.Words أداةً فعّالة. سواءً كنتَ مطورًا محترفًا أو بدأتَ رحلتكَ للتو في عالم برمجة جافا، فإنّ فهمَ تفاصيل ترخيص Aspose.Words وتكوينه أمرٌ بالغ الأهمية. ستُقدّم لك هذه المقالة دليلًا شاملًا لترخيص Aspose.Words وتكوينه لجافا، مما يضمن لكَ الاستفادة الكاملة من إمكاناته بسلاسة.
@@ -51,13 +45,3 @@
 
 ### [إنشاء DocumentConfig في Java – تتبع الخطوط المفقودة باستخدام Aspose.Words](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 تعلم كيفية إنشاء DocumentConfig في Java لتتبع الخطوط المفقودة باستخدام Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

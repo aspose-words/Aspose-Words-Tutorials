@@ -63,10 +63,6 @@ title: Vytvořte prázdný dokument Word se skrytým eliptickým tvarem
 url: /cs/java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte prázdný dokument Word s skrytým eliptickým tvarem
 
 Pokud potřebujete **vytvořit prázdný dokument Word**, který obsahuje tvar, jenž nechcete zobrazit v rozvržení, tento návod vám ukáže, jak to provést přesně. Pomocí Aspose.Words pro .NET můžete programově vložit elipsu a poté ji skrýt, takže dokument zůstane vizuálně prázdný, ale stále bude obsahovat data tvaru.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

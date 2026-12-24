@@ -24,10 +24,6 @@ title: How to Export LaTeX from DOCX – Step‑by‑Step Guide
 url: /net/programming-with-txtsaveoptions/how-to-export-latex-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export LaTeX from DOCX – Complete C# Guide
 
 Ever wondered **how to export LaTeX** from a Word document without pulling your hair out? You're not the only one. Many developers need to pull equations out of *.docx* files and drop them into plain‑text pipelines, and the usual copy‑paste route quickly becomes a nightmare.
@@ -171,8 +167,3 @@ We’ve covered **how to export latex** from a DOCX file using Aspose.Words, dem
 - Look into Aspose.Words’ **MailMerge** feature to generate many DOCX files programmatically, then batch‑convert them with the approach shown here.
 
 Got more questions? Drop a comment, experiment, and let the LaTeX flow! Happy coding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

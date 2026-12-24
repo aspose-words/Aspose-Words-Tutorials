@@ -67,10 +67,6 @@ title: Aspose.Words Java를 사용하여 문서를 PDF로 저장하기 – 완�
 url: /ko/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java로 문서를 PDF로 저장 – 전체 접근성 가이드
 
 스크린 리더에서도 접근 가능하도록 **문서를 PDF로 저장**하는 방법이 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 *docx를 pdf로 변환*하면서도 PDF/UA‑2 표준을 충족해야 합니다, 특히 소스에 수평 구분선이 포함되어 올바르게 태그되어야 할 때. 이 튜토리얼에서는 Aspose.Words for Java를 사용해 **문서를 PDF로 저장**하고 자동으로 **PDF에 접근성 추가**, 그리고 모든 수평 구분선을 **artifact**로 **태그**하는 정확한 단계를 안내합니다.
@@ -268,8 +264,3 @@ PDF/UA 준수, 라이선스, 기타 Word 요소 처리에 대한 질문이 있�
 - [Aspose.Words for Java로 문서를 PDF로 저장하는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java를 사용해 Word를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Java에서 DOCX를 PDF로 변환](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

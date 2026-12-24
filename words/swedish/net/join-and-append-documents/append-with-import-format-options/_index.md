@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till med importformatalternativ
 
 ## Introduktion
@@ -112,14 +106,3 @@ Bilder hanteras vanligtvis smidigt, men se till att dina käll- och destinations
 
 ###ment innan du sparar?
 Du kan rendera dokumentet till en ström eller använda ett visningsprogram i ditt program för att förhandsgranska det.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

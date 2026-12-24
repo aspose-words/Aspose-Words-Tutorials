@@ -30,10 +30,6 @@ title: Skapa tillgänglig PDF från Word – Komplett programmeringsguide
 url: /sv/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Tillgänglig PDF från Word – Komplett Programmeringsguide
 
 Har du någonsin undrat hur man **skapar tillgängliga PDF**‑filer direkt från ett Word‑dokument utan att leta igenom oändliga inställningar? Du är inte ensam—tillgänglighet är ett måste, särskilt för juridiskt, utbildnings‑ eller företagsinnehåll som måste uppfylla PDF/UA‑1‑standarder. I den här guiden går vi igenom hur du konverterar en `.docx` till en fullt kompatibel PDF, steg för steg.
@@ -169,8 +165,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Skapa Tillgänglig PDF från Word – Komplett Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Konvertera Word‑fil till PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # क्षैतिज रूप से मर्ज किए गए कक्षों में कनवर्ट करें
 
 ## परिचय
@@ -89,14 +83,3 @@ Aspose.Words for .NET मुख्य रूप से C# जैसी .NET भ�
 
 ### Aspose.Words for .NET में अन्य कौन सी सुविधाएं उपलब्ध हैं?  
 Aspose.Words for .NET में दस्तावेज़ निर्माण, हेरफेर, रूपांतरण और रेंडरिंग सहित कई सुविधाएँ उपलब्ध हैं। [प्रलेखन](https://reference.aspose.com/words/net/) अधिक जानकारी के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

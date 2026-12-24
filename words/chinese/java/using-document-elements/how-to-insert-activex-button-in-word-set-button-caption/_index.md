@@ -31,10 +31,6 @@ title: 如何在 Word 中插入 ActiveX 按钮 – 设置按钮标题
 url: /zh/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中插入 ActiveX 按钮 – 设置按钮标题
 
 有没有想过 **如何在不打开 UI 的情况下向 Word 文件插入 ActiveX** 控件？你并不是唯一有此需求的人。在许多企业应用中，你需要一个可点击的按钮来运行宏，而以编程方式实现可以节省数小时的工作。本文指南将准确展示如何使用 Aspose.Words for Java **插入 ActiveX** CommandButton，并且——是的——如何 **设置按钮标题** 让用户知道该点击什么。
@@ -221,8 +217,3 @@ public class ActiveXButtonDemo {
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

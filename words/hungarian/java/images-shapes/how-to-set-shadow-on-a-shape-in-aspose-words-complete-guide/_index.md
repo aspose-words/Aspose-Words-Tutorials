@@ -24,10 +24,6 @@ title: Hogyan állítsunk be árnyékot egy alakzatra az Aspose.Words-ben – Te
 url: /hu/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Árnyék beállítása alakzatra az Aspose.Words‑ben – Teljes útmutató
 
 Gondolkodtál már **hogyan állíts be árnyékot** egy alakzatra anélkül, hogy végtelen API dokumentációt kellene átfutnod? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy finom drop‑shadow‑ra van szüksége egy diagramhoz, logóhoz vagy kiemeléshez egy Word dokumentumban. A jó hír? Ez egy könnyű feladat az Aspose.Words for Java‑val, és csak néhány sor kóddal megoldható.
@@ -231,8 +227,3 @@ Készen állsz a következő kihívásra? Próbáld ki ezeket az árnyékbeáll�
 Ha hasznosnak találtad ezt az útmutatót, hagyj egy megjegyzést, oszd meg saját variációidat, vagy nézd meg a többi tutorialunkat a **shape formatting**, **text effects**, és **document conversion** témakörökben. Boldog kódolást! 
 
 ![árnyék beállítása alakzatra példa](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

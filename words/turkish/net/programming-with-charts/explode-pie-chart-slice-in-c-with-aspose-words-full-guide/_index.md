@@ -66,10 +66,6 @@ title: C# ve Aspose.Words ile Pasta Grafik Dilimini Patlatma – Tam Kılavuz
 url: /tr/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Words Kullanarak Pasta Grafik Dilimini Patlatma – Tam Kılavuz
 
 C# kullanarak bir Word belgesinde **pasta dilimini patlatma** nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz. Satış sunumu hazırlıyor ya da anket sonuçlarını görselleştiriyor olun, patlatılmış bir dilim gözleri tam istediğiniz yere çeker. Bu öğreticide tüm süreci adım adım göstereceğiz—belgeyi yükleme, grafiği çekme, ilk dilimi patlatma, bir doughnut deliğini ayarlama ve hatta grafik veri noktalarını değiştirme.
@@ -254,8 +250,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

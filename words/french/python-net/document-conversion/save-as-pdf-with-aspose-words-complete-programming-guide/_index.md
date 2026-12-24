@@ -52,10 +52,6 @@ title: Enregistrer en PDF avec Aspose.Words – Guide complet de programmation
 url: /fr/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer en PDF avec Aspose.Words – Guide complet de programmation
 
 Vous avez déjà eu besoin de **save as PDF** à partir d'un document Word mais vous vous inquiétiez de l'accessibilité ou de perdre des équations complexes ? Vous n'êtes pas le seul. Dans ce tutoriel, nous allons parcourir un scénario réel : charger un *.docx* potentiellement corrompu, le convertir en PDF accessible, transformer le même fichier en Markdown tout en **export equations latex**, et même ajouter une forme personnalisée avec ombre au PDF final.  
@@ -256,8 +252,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment exporter LaTeX depuis Word : convertir DOCX en Markdown & enregistrer en PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Comment enregistrer un document en pdf avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Enregistrer docx en pdf avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

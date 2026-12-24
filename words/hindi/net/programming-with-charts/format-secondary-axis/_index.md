@@ -82,23 +82,11 @@ og_description: Word लाइन चार्ट में सेकेंड�
 og_image_alt: Aspose.Words for .NET का उपयोग करके Word लाइन चार्ट में सेकेंडरी X‑अक्ष जोड़ने और उसके लेबल्स को हजारों में डिस्प्ले यूनिट के साथ फ़ॉर्मेट करने का गाइड।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word लाइन चार्ट्स में सेकेंडरी X‑अक्ष को फ़ॉर्मेट करें और डिस्प्ले यूनिट को हजारों पर सेट करें।
 यह ट्यूटोरियल आपको एक लाइन चार्ट वाला Word दस्तावेज़ बनाने, सेकेंडरी X‑अक्ष जोड़ने, और उस अक्ष को हजारों में मान दिखाने के लिए कॉन्फ़िगर करने की प्रक्रिया से गुज़राता है। आप सीखेंगे कि सेकेंडरी अक्ष लेबल्स पर कस्टम न्यूमेरिक फ़ॉर्मेट कैसे लागू किया जाए, जिससे डेटा प्रस्तुति पर सटीक नियंत्रण मिल सके। अपने Word रिपोर्ट्स में मल्टी‑अक्सिस चार्ट्स की पठनीयता बढ़ाने के लिए चरणों का पालन करें।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -138,12 +126,3 @@ A: नहीं – फ़ॉर्मेट कोड केवल उस अ�
 
 **Q: यदि मैं `lineChart.Series.Clear();` के साथ डेमो सीरीज़ को साफ़ करना भूल जाऊँ तो क्या होगा?**  
 A: चार्ट में आपके द्वारा जोड़ी गई सीरीज़ के साथ डिफ़ॉल्ट डेमो सीरीज़ भी शामिल हो जाएगी, जिससे अतिरिक्त लाइन्स और असंगत कैटेगरी हो सकते हैं; कलेक्शन को साफ़ करने से केवल आपका इच्छित डेटा ही दिखेगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

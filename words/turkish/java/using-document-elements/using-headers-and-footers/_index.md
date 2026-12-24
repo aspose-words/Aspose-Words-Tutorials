@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Başlıklar ve Altbilgiler Kullanımı
-
 
 Bu kapsamlı kılavuzda, Aspose.Words for Java'da başlıklar ve altbilgilerle çalışma sürecinde size yol göstereceğiz. Başlıklar ve altbilgiler belge biçimlendirmede temel öğelerdir ve Aspose.Words bunları ihtiyaçlarınıza göre oluşturmanız ve özelleştirmeniz için güçlü araçlar sunar.
 
@@ -235,14 +228,3 @@ Evet, kullanabilirsiniz `PageSetup.OddAndEvenPagesHeaderFooter` tek ve çift say
 
 ### 5. Aspose.Words for Java'yı kullanmaya nasıl başlarım?
 Başlamak için, şu adresi ziyaret edin: [Aspose.Words Java Belgeleri](https://reference.aspose.com/words/java/) API'yi kullanma konusunda kapsamlı rehberlik için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

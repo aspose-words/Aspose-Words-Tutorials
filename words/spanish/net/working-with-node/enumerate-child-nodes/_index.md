@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enumerar nodos secundarios
 
 ## Introducción
@@ -111,15 +105,3 @@ Puede comenzar con una prueba gratuita u obtener una licencia temporal de [aquí
 
 ### ¿Dónde puedo encontrar más ejemplos y documentación?
 Visita el [Documentación de la API de Aspose.Words para .NET](https://reference.aspose.com/words/net/) para más ejemplos y documentación detallada.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

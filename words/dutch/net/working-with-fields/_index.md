@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met velden
 
 Dit is een uitgebreide bron om te leren werken met velden in Word-documenten met behulp van de Aspose.Words voor .NET-bibliotheek. De tutorials bieden stapsgewijze uitleg, gedetailleerde broncode en praktische voorbeelden voor het effectief bewerken en beheren van velden, zoals veldcodes, updates, resultaatweergaven, IF-voorwaarden, samenvoegingen en nog veel meer. Deze bron is essentieel voor ontwikkelaars die het genereren en bewerken van Word-documenten willen automatiseren met Aspose.Words voor .NET.
@@ -46,14 +40,3 @@ Dit is een uitgebreide bron om te leren werken met velden in Word-documenten met
 | [Velden in document converteren](./convert-fields-in-document/) | Leer hoe u velden in Word-documenten kunt converteren met Aspose.Words voor .NET met deze handleiding. Volg onze tutorial om velden in uw documenten efficiënt te beheren en te transformeren. |
 | [Velden in het hoofdgedeelte converteren](./convert-fields-in-body/) | Leer hoe u Aspose.Words voor .NET gebruikt om paginavelden om te zetten naar tekst in de hoofdtekst van een Word-document. |
 | [Landinstellingen wijzigen](./change-locale/) Leer hoe u de landinstellingen in Word-documenten kunt wijzigen met Aspose.Words voor .NET met deze handleiding. Perfect voor internationale klanten en projecten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

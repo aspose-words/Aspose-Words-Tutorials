@@ -9,12 +9,6 @@ url: /cs/java/document-loading-and-saving/loading-and-saving-html-documents/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words for Java
 
 ## Rychlé odpovědi
@@ -121,11 +115,3 @@ Nyní máte jasný, kompletní návod na **jak načíst html** do objektu `Docum
 **Poslední aktualizace:** 2026-02-24  
 **Testováno s:** Aspose.Words for Java 24.12 (nejnovější v době psaní)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

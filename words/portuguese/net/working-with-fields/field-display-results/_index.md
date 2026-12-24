@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resultados da exibição de campo
 
 ## Introdução
@@ -106,14 +100,3 @@ Campos que exigem entrada do usuário (como campos de formulário) precisarão s
 
 ### É possível exibir resultados de campo em um formato diferente?  
 O `DisplayResult` A propriedade fornece a saída formatada. Se precisar de um formato diferente, considere processamento adicional com base nas suas necessidades.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

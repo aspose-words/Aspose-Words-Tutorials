@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentopties en instellingen
-
 
 ## Inleiding tot documentopties en -instellingen in Aspose.Words-zelfstudies
 
@@ -79,13 +72,3 @@ Leer hoe u corrupte docx-bestanden kunt herstellen met Aspose.Words voor Python.
 
 ### [Hoe corrupte docx‑bestanden te herstellen in Python met Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Leer hoe je corrupte docx‑bestanden kunt herstellen in Python met Aspose.Words. Deze gids laat ook zien hoe je een corrupt Word‑bestand kunt herstellen en een Word‑document kunt laden met herstelopties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

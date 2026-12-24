@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Words Java 中的智能标签创建：完整指南
 
 在文档自动化领域，创建和管理智能标签可以带来翻天覆地的变化。本指南将指导您使用 Aspose.Words for Java 创建、删除和操作智能标签，并使用日期或股票行情等动态元素增强您的文档。
@@ -219,13 +212,3 @@ public class SmartTagProperties {
 
 **问：Aspose.Words Java 有哪些高级功能？**
 答：探索文档定制、与其他软件的集成等，以增强功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

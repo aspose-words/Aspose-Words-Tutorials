@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji projektami VBA z Aspose.Words dla Java
 
 ## Wstęp
@@ -224,13 +217,3 @@ Nauczyłeś się, jak wykorzystać Aspose.Words Java API do tworzenia, klonowani
 
 5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Words dla języka Java?**
    - Odwiedź [Dokumentacja Aspose](https://docs.aspose.com/words/java/) i odwiedź fora społeczności, aby uzyskać dodatkową pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

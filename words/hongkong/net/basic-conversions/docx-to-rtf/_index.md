@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx 轉 Rtf
 
 ## 介紹
@@ -112,15 +106,3 @@ using (MemoryStream dstStream = new MemoryStream())
 
 ### 如果我遇到問題，我可以在哪裡獲得更多幫助？
 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/words/8) 獲得與 Aspose.Words 相關的社區協助和支持。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

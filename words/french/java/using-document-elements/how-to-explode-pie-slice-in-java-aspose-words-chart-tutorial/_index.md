@@ -37,10 +37,6 @@ title: Comment exploser une part de camembert en Java – Tutoriel de graphique 
 url: /fr/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exploser une tranche de camembert en Java – Tutoriel de graphique Aspose.Words
 
 Si vous devez savoir **comment exploser une tranche de camembert** dans un document Word en utilisant Java, ce tutoriel vous couvre. Nous vous montrerons également **comment ajouter des lignes de repère aux graphiques en camembert**, **java create word chart** objects, et **customize pie chart slices** pour un résultat soigné. À la fin de ce guide, vous disposerez d’un exemple complet et exécutable que vous pourrez intégrer à n’importe quel projet Java.
@@ -244,8 +240,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer un graphique en colonnes avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Comment charger des documents Word avec Aspose.Words Java : guide complet](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

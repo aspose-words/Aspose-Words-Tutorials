@@ -7,12 +7,7 @@ weight: 13
 url: /th/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้แท็กเอกสารที่มีโครงสร้าง (SDT) สำหรับข้อมูลที่มีโครงสร้าง
-
 
 ## บทนำเกี่ยวกับแท็กเอกสารที่มีโครงสร้าง (SDT)
 
@@ -160,9 +155,3 @@ SDT เข้ากันได้กับ Microsoft Word 2010 และเว�
 ### ฉันจะลบ SDT ออกจากเอกสารได้อย่างไร
 
 คุณสามารถลบ SDT ออกจากเอกสารได้โดยเลือก SDT และกดปุ่ม "Delete" หรือใช้วิธีการที่เหมาะสมใน Aspose.Words API
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Mendeteksi Font di C# – Gunakan Callback dengan Aspose.Words
 url: /id/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendeteksi Font di C# – Gunakan Callback dengan Aspose.Words
 
 Pernah membutuhkan **cara mendeteksi font** dalam dokumen Word secara programatis dan bertanya-tanya mengapa beberapa karakter terlihat aneh setelah konversi? Anda tidak sendirian. Dalam banyak proyek dunia nyata—generator faktur, pengekspor laporan, atau pipeline pemrosesan batch—font yang hilang menyebabkan gangguan tata letak yang diam dan sulit di‑debug.  
@@ -306,8 +302,3 @@ No missing fonts detected.
 ## Penutup
 
 Kami telah membahas **cara mendeteksi font** dalam dokumen Word dengan menyambungkan callback peringatan khusus ke Aspose.Words. Pendekatan ini ringan, memerlukan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

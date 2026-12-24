@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فك التشابك في مستند Word
 
 ## مقدمة
@@ -118,14 +112,3 @@ row1.LastCell.LastParagraph.AppendChild(bookmark.BookmarkEnd);
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.Words لـ .NET؟
 
 نعم، يتطلب Aspose.Words for .NET ترخيصًا للاستفادة من جميع وظائفه. يمكنك شراء ترخيص. [هنا](https://purchase.aspose.com/buy) أو اطلب [رخصة مؤقتة](https://purchase.aspose.com/temporary-license) لأغراض التقييم.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

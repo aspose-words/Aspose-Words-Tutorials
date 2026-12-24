@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abaikan Teks Di Dalam Sisipkan Revisi
 
 ## Perkenalan
@@ -101,14 +95,3 @@ Kunjungi [Dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/word
 
 ### Apakah ada forum komunitas untuk mendiskusikan Aspose.Words untuk pertanyaan terkait .NET?
 Ya, Anda dapat mengunjungi [Forum Aspose.Words](https://forum.aspose.com/c/words/8) untuk dukungan dan diskusi komunitas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Celopvulling instellen
 
 ## Invoering
@@ -109,14 +103,3 @@ Er is geen specifieke limiet, maar overmatige opvulling kan de lay-out van uw ta
 
 ### Kan ik celopvulling instellen met Microsoft Word?
 Ja, u kunt celopvulling instellen in Microsoft Word, maar met Aspose.Words voor .NET kunt u documenten automatisch en programmeerbaar bewerken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stream Kullanarak Ole Nesnesini Simge Olarak Ekle
 
 ## giriiş
@@ -105,14 +99,3 @@ Yöntem bir istisna fırlatacaktır. Hatalardan kaçınmak için dosyalarınıza
 
 ### Gömülü nesneyi gömmek yerine bağlamak mümkün müdür?
 Evet, Aspose.Words, dosyanın içeriğini gömmeden dosyaya başvuran bağlantılı OLE nesneleri eklemenize olanak tanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

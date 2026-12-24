@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci una forma di regola orizzontale in un documento Word usando Aspose.Words per .NET
 In questo tutorial imparerai come inserire programmaticamente una forma di regola orizzontale in un documento Word con Aspose.Words per .NET. Utilizzando le classi Document e DocumentBuilder creiamo un nuovo documento, aggiungiamo un paragrafo di testo e poi posizioniamo una forma di linea orizzontale nella posizione desiderata. La regola orizzontale fornisce un separatore visivo che può essere utile per interruzioni di sezione o per enfatizzare visivamente.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Assolutamente; la regola viene salvata come forma all'interno del file .docx,
 
 **Q: Cosa succede se la cartella `dataDir` non esiste prima di chiamare `doc.Save(...)`?**  
 A: `doc.Save` genererà una `DirectoryNotFoundException`; assicurati che la directory di destinazione esista o creala programmaticamente prima di salvare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

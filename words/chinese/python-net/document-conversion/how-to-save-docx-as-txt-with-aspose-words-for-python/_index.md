@@ -35,10 +35,6 @@ title: 如何使用 Aspose.Words for Python 将 docx 保存为 txt
 url: /zh/python/document-conversion/how-to-save-docx-as-txt-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Python 将 docx 保存为 txt
 
 如果您需要 **将 docx 保存为 txt**，本指南将向您展示如何使用 Aspose.Words for Python 完成此操作。按照以下步骤，将 Word 转换为纯文本并保留公式是非常简单的。
@@ -166,15 +162,9 @@ if __name__ == "__main__":
 
 祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在本教程的基础上进一步深入。每个资源都提供了完整的可运行代码示例以及逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
 - [保存 docx 为 txt – 使用 Aspose.Words 将公式导出为 LaTeX](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [将 docx 转换为 txt – 将 Word 公式导出为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

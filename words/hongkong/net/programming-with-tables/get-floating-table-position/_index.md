@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得浮動表格位置
 
 ## 介紹
@@ -118,14 +112,3 @@ if (table.TextWrapping == TextWrapping.Around)
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更多資訊和資源？
 您可以在 [Aspose.Words for .NET 文件頁面](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ヘッダーフッターを作成
 
 ## 導入
@@ -196,15 +190,3 @@ Aspose.Words for .NET は、開発者が .NET アプリケーション内でプ�
 ### Aspose.Words のサポートはありますか?
 
 はい、Asposeはサポートを提供しています [サポートフォーラム](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

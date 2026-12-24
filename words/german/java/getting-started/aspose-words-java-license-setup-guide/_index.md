@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java-Lizenz-Setup: Datei- und Stream-Methoden
 
 ## Einführung
@@ -167,13 +160,3 @@ Bereit für mehr? Entdecken Sie weitere Anwendungen, indem Sie Aspose.Words in a
 - [Community-Support-Forum](https://forum.aspose.com/c/words/10)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Words Java und schalten Sie leistungsstarke Funktionen zur Dokumentverarbeitung frei!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Simpan docx sebagai txt – Ekspor Persamaan Word ke MathML
 url: /id/net/programming-with-officemath/save-docx-as-txt-export-word-equations-to-mathml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan docx sebagai txt – Ekspor Persamaan Word ke MathML
 
 Pernah bertanya-tanya bagaimana cara **save docx as txt** sambil menjaga persamaan yang mengganggu tetap utuh? Anda bukan satu-satunya. Banyak pengembang menemui kesulitan ketika mereka perlu mengambil matematika dari file Word dan memberikannya ke proses hilir yang hanya menerima teks biasa.
@@ -291,15 +287,8 @@ Langkah selanjutnya? Coba masukkan MathML yang dihasilkan ke halaman HTML dengan
 
 Punya skenario lain—misalnya mengekstrak hanya persamaan dan mengabaikan teks di sekitarnya? Silakan bereksperimen dengan `Document.GetChildNodes(NodeType.Office
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文件中的圖片壓縮
 
 ## 介紹
@@ -119,7 +113,6 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", save
 
 透過壓縮影像來減少 PDF 文件的大小是優化文件效能和儲存的重要步驟。使用 Aspose.Words for .NET，您可以使用強大的工具來有效控制影像壓縮。透過遵循本教學中概述的步驟，您可以確保您的 PDF 文件既高品質又緊湊。無論您需要基本壓縮還是進階壓縮，Aspose.Words 都能靈活地滿足您的需求。
 
-
 ## 常見問題解答
 
 ### PDF 中的影像壓縮是什麼？
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

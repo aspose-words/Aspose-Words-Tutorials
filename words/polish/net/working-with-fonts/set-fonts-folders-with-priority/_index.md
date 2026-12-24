@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw foldery czcionek z priorytetem
 
 ## Wstęp
@@ -98,14 +92,3 @@ Czcionki systemowe są zawsze domyślnie dołączone, ale możesz ustawić ich p
 
 ### Czy można używać ścieżek sieciowych do przechowywania niestandardowych folderów czcionek?
 Tak, możesz określić ścieżki sieciowe jako niestandardowe foldery czcionek, co pozwoli Ci scentralizować zasoby czcionek w jednej lokalizacji sieciowej.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

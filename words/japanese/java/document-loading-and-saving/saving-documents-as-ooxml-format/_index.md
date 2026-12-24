@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java でドキュメントを OOXML 形式で保存する
-
 
 ## Aspose.Words for Java でドキュメントを OOXML 形式で保存する方法の紹介
 
@@ -185,14 +178,3 @@ public void setCompressionLevel() throws Exception
 ### ドキュメントを OOXML 形式で保存する場合のデフォルトの圧縮レベルは何ですか?
 
 Aspose.Words for Javaを使用してOOXML形式でドキュメントを保存する場合のデフォルトの圧縮レベルは `NORMAL`圧縮レベルは次のように変更できます。 `SUPER_FAST` または `MAXIMUM` 必要に応じて。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

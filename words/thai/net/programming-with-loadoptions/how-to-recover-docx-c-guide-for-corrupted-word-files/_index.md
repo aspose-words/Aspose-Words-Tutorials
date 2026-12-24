@@ -22,10 +22,6 @@ title: วิธีกู้คืนไฟล์ docx – คู่มือ C#
 url: /th/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกู้คืน docx – คำแนะนำเต็มสำหรับ C#
 
 เคยสงสัย **วิธีกู้คืน docx** ไฟล์ที่เปิดไม่ได้หรือไม่? บางครั้งเพื่อนร่วมงานอาจส่งเอกสาร Word ที่ทำให้ Visual Studio ค้าง, หรือกระบวนการ batch งานกลางคืนอาจหยุดทำงานเพราะรายงานที่ยังเขียนไม่เสร็จ ในช่วงเวลานั้น ความสามารถในการกู้ไฟล์ Word ที่เสียหายโดยใช้โค้ดสามารถช่วยชีวิตได้อย่างแท้จริง
@@ -177,8 +173,3 @@ Console.WriteLine($"Recovered document saved to {cleanPath}");
 พร้อมก้าวต่อไปหรือยัง? ลองแปลงเอกสารที่กู้คืนเป็น PDF, หรือผสานตรรกะนี้เข้าใน ASP .NET Core API ที่รับอัปโหลดและคืนสำเนาที่สะอาด การออกแบบนี้สเกลได้อย่างสวยงาม—แค่จำไว้ว่า: ตั้งค่า `LoadOptions`, ตรวจสอบ `PageCount`, และบันทึกเป็นไฟล์ใหม่เสมอ
 
 มีคำถามหรือไฟล์ที่ยังเปิดไม่ได้? แสดงความคิดเห็นด้านล่าง แล้วเรามาช่วยกันแก้ไขกันเถอะ Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

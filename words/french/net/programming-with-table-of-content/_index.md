@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec table des matières
 
 Les tutoriels Aspose.Words pour .NET sur le traitement de texte avec table des matières vous guident pas à pas pour manipuler et personnaliser les tables des matières de vos documents Word. Vous apprendrez à créer, mettre à jour et personnaliser des tables des matières pour organiser efficacement le contenu de vos documents.
@@ -26,14 +20,3 @@ Que vous soyez débutant ou développeur expérimenté, ces tutoriels vous aider
 | --- | --- |
 | [Modifier le style de la table des matières dans un document Word](./change-style-of-toc-level/) | Apprenez à modifier le style de la table des matières dans vos documents Word avec Aspose.Words pour .NET grâce à ce guide étape par étape. Personnalisez votre table des matières sans effort. |
 | [Modifier les tabulations de la table des matières dans un document Word](./change-toc-tab-stops/) | Apprenez à modifier les taquets de tabulation de la table des matières dans vos documents Word avec Aspose.Words pour .NET. Ce guide étape par étape vous aidera à créer une table des matières professionnelle. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

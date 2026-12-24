@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档合并
-
 
 文档合并是文字处理和文档处理中至关重要的环节，它允许用户将多个文档合并为一个统一的文件。Aspose.Words for Java 是一个功能强大且用途广泛的库，可帮助 Java 应用程序中实现无缝的文档合并。在本文中，我们将深入探讨文档合并的基础知识，并探索 Aspose.Words 如何简化 Java 开发人员的流程。
 
@@ -42,13 +35,3 @@
 学习如何使用 Java 中的 Aspose.Words 比较文档差异。我们的分步指南可确保准确的文档管理。
 ### [使用 DocumentBuilder 合并文档](./merging-documents-documentbuilder/)
 学习如何使用 Aspose.Words for Java 操作 Word 文档。使用 Java 以编程方式创建、编辑、合并和转换文档。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # جدول منسق
 
 ## مقدمة
@@ -183,14 +177,3 @@ Aspose.Words for .NET هي مكتبة مدفوعة، ولكن يمكنك الح�
 
 ### هل يمكنني إنشاء أنواع أخرى من المستندات باستخدام Aspose.Words لـ .NET؟
 نعم، يدعم Aspose.Words for .NET تنسيقات المستندات المختلفة، بما في ذلك PDF، وHTML، وTXT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

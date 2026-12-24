@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트에서 다중 줄 레이블 정렬 체크
 
 ## 소개
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## 1단계: 문서 디렉터리 설정
 
 먼저, 문서 디렉터리 경로를 지정해야 합니다. Word 문서가 저장될 디렉터리입니다.
-
 
 문서 디렉터리 경로를 정의해 보겠습니다. `"YOUR DOCUMENT DIRECTORY"` 문서를 저장하려는 실제 경로를 입력합니다.
 
@@ -133,14 +126,3 @@ Aspose는 다음을 제공합니다. [무료 체험](https://releases.aspose.com
 ### Aspose.Words for .NET의 시스템 요구 사항은 무엇입니까?
 
 Aspose.Words for .NET은 .NET 환경을 필요로 합니다. 특정 시스템 요구 사항은 다음에서 확인할 수 있습니다. [선적 서류 비치](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

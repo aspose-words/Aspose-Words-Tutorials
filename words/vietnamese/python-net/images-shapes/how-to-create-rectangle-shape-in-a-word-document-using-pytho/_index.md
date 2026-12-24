@@ -36,10 +36,6 @@ title: Cách tạo hình chữ nhật trong tài liệu Word bằng Python
 url: /vi/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình chữ nhật trong tài liệu Word bằng Python
 
 Nếu bạn cần **tạo hình chữ nhật** trong một tệp Word, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, có thể chạy được. Bạn sẽ thấy cách thêm hình, áp dụng hiệu ứng bóng, điều chỉnh độ mờ, và cuối cùng **lưu Word với hình** để kết quả có thể được mở trong Microsoft Word hoặc bất kỳ trình xem tương thích nào.
@@ -199,8 +195,3 @@ Bạn có thể tự do điều chỉnh mã cho nhu cầu báo cáo hoặc tạo
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

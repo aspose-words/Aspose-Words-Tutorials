@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成Word文档
 
 ## 介绍
@@ -206,13 +200,3 @@ Aspose.Words for Java 是一个 Java 库，允许开发人员以编程方式创�
 ### 5. Aspose.Words for Java 多久更新一次？
 
 Aspose 定期发布其库的更新和改进，以确保最佳性能并解决出现的任何问题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

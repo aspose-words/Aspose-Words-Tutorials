@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm soát ngưỡng phơi bày cho Tiff nhị phân hóa
 
 ## Giới thiệu
@@ -107,15 +101,3 @@ Aspose.Words for .NET là một thư viện thương mại, nhưng bạn có th�
 
 ### Tôi có thể tìm thêm tài liệu ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện về Aspose.Words cho .NET trên [Trang web Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

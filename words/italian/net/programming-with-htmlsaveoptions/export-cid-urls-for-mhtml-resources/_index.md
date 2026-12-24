@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta URL Cid per risorse Mhtml
 
 ## Introduzione
@@ -114,14 +108,3 @@ Assolutamente! Puoi creare uno script per automatizzare il processo per più doc
 
 ### Dove posso ottenere supporto se riscontro problemi?
 Se hai bisogno di supporto, visita il forum di supporto di Aspose [Qui](https://forum.aspose.com/c/words/8) per ricevere assistenza dalla comunità e dagli sviluppatori di Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

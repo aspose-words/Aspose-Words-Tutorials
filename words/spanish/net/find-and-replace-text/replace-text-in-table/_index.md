@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reemplazar texto en la tabla
 
 ## Introducción
@@ -111,14 +105,3 @@ Aspose.Words para .NET le permite reemplazar texto con varios objetos, incluidas
 
 ### ¿Qué pasa si el texto a reemplazar contiene caracteres especiales?
 Los caracteres especiales deben escaparse o manejarse correctamente utilizando los métodos apropiados proporcionados por Aspose.Words para .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

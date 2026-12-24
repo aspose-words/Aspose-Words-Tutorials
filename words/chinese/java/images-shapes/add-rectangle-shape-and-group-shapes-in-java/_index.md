@@ -50,10 +50,6 @@ title: 在 Java 中添加矩形形状并对形状进行分组
 url: /zh/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中添加矩形形状并对形状进行分组
 
 如果您需要 **在 Word 文档中添加矩形形状**，本指南将一步步带您完成整个过程。您还将学习如何 **设置形状大小**、**对多个形状进行分组**，以及 **将形状追加到组中**，全部在 IDE 中完成。
@@ -237,8 +233,3 @@ public class ShapeDemo {
 - [Insert Rectangle Shape in Java – Group and Position Shapes](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Create rectangle shape in a Word document using Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

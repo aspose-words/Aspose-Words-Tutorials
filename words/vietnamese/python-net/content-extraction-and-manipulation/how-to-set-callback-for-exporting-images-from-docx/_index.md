@@ -46,10 +46,6 @@ title: Cách thiết lập callback để xuất ảnh từ DOCX
 url: /vi/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Callback Để Xuất Hình Ảnh Từ DOCX
 
 Bạn đã bao giờ tự hỏi **cách đặt callback** để có thể **xuất hình ảnh từ DOCX** khi chuyển đổi sang Markdown chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi quá trình chuyển đổi mặc định đưa tất cả hình ảnh vào một thư mục chung hoặc, tệ hơn, mất hoàn toàn đồ họa SVG.  
@@ -260,11 +256,4 @@ Có câu hỏi thêm về **cách trích xuất hình ảnh** từ các định 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

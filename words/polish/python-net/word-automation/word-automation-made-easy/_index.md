@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łatwa automatyzacja słów
 
 ## Wstęp
@@ -185,14 +179,3 @@ Oczywiście! Aspose.Words pozwala wyodrębnić tekst z dokumentów Word, co czyn
 
 ### Czy Aspose.Words oferuje obsługę manipulowania dokumentami w chmurze?
 Tak, Aspose.Words można bezproblemowo zintegrować z platformami chmurowymi, co czyni je doskonałym wyborem w przypadku aplikacji opartych na chmurze.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

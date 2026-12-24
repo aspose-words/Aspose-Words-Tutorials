@@ -25,10 +25,6 @@ title: Comment convertir les équations de Word en LaTeX – Enregistrer en TXT
 url: /fr/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir des équations dans Word en LaTeX – Enregistrer en TXT
 
 Convertir des équations d'un document Word en balisage LaTeX est un besoin courant pour les développeurs qui traitent des articles scientifiques, du contenu e‑learning, ou tout flux de travail qui fait le pont entre Microsoft Office et LaTeX. Vous avez déjà eu du mal à copier un bloc Office Math complexe et à vous retrouver avec des symboles illisibles ? Vous n'êtes pas seul.  
@@ -202,8 +198,3 @@ Vous disposez maintenant d'une méthode solide, de bout en bout, pour **converti
 À partir d'ici, vous pourriez explorer **comment exporter les mathématiques** vers d'autres formats (HTML, Markdown) ou automatiser **l'enregistrement d'un docx en txt** pour de grands corpus d'articles scientifiques. Le même schéma—charger, configurer, enregistrer—s'applique partout, alors n'hésitez pas à expérimenter.
 
 Vous avez d'autres scénarios qui vous intriguent ? Laissez un commentaire ou contactez‑moi sur GitHub. Bonne conversion !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

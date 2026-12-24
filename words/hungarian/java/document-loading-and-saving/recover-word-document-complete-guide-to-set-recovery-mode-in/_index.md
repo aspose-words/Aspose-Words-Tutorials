@@ -26,10 +26,6 @@ title: Word dokumentum helyreállítása – Teljes útmutató a helyreállítá
 url: /hu/java/document-loading-and-saving/recover-word-document-complete-guide-to-set-recovery-mode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum helyreállítása – Teljes útmutató a helyreállítási mód beállításához Java-ban
 
 Valaha is előfordult, hogy egy **sérült .docx** fájlt bámult, és azon tűnődött, hogy még megmenthető-e a tartalom? Ez egy gyakori rémálom mindazok számára, akik programozott módon dolgoznak Word dokumentumokkal. A jó hír? **Word dokumentumot** helyreállíthat egyszerűen a megfelelő helyreállítási mód beállításával. Ebben az útmutatóban pontosan bemutatjuk, hogyan **állíthatja be a helyreállítási módot** az Aspose.Words for Java használatával, hogyan rögzíthet figyelmeztetéseket, és hogyan kap egy használható dokumentumot.
@@ -258,8 +254,3 @@ Most bemutattuk, hogyan **helyreállíthatók a Word dokumentumok** Java-ban a m
 Készen áll a továbblépésre? Próbálja meg kombinálni ezt a technikát egy kötegelt feldolgozóval, amely átvizsgál egy DOCX fájlokat tartalmazó mappát, minden figyelmeztetést CSV‑be naplóz, és a helyreállíthatatlan fájlokat egy karantén könyvtárba helyezi. Vagy fedezze fel az Aspose.Words gazdagabb funkcióit – például a szöveg kinyerését, PDF‑re konvertálást, vagy a gyakori problémák (például hiányzó stílusok) programozott javítását.
 
 Ha kérdése van, írjon a lenti megjegyzésekbe, vagy tekintse meg az Aspose.Words Java dokumentációt a `RecoveryMode` és `WarningInfo` részletesebb bemutatásához. Boldog kódolást, és legyenek a dokumentumai mindig helyreállíthatók!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

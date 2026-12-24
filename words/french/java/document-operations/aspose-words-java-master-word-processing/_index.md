@@ -12,12 +12,6 @@ url: /fr/java/document-operations/aspose-words-java-master-word-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger des documents Word avec Aspose.Words Java
 
 **Introduction**  
@@ -191,11 +185,3 @@ Vous disposez maintenant d’une base solide pour **how to load word** documents
 **Dernière mise à jour :** 2026-02-06  
 **Testé avec :** Aspose.Words for Java 25.3  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

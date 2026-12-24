@@ -23,10 +23,6 @@ title: DOCX Nasıl Kurtarılır – Kurtarma Modunu Ayarla ve Uyarıları Görü
 url: /tr/java/document-loading-and-saving/how-to-recover-docx-set-recovery-mode-display-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX Kurtarma – Kurtarma Modunu Ayarlama ve Uyarıları Görüntüleme
 
 Hiç **DOCX** dosyasını açıp bozuk metin ya da eksik bir paragraf gördünüz mü? İşte saatlerce çalışmanızı kaybetmeden *docx dosyalarını nasıl kurtarır* diye merak etmeye başladığınız an. İyi haber şu ki Aspose.Words for Java, sorunları tespit edebilen, iyi kısımları koruyan ve neyin yanlış gittiğini bile söyleyen yerleşik bir kurtarma moduna sahip.
@@ -202,8 +198,3 @@ Biraz—uyarıları toplamak ek yük getirir, ama çoğu dosya (<5 MB) için i
 Sonraki adım? Yüksek hacimli bir işte `RECOVER_WITH_WARNINGS` yerine `RECOVER_SILENTLY` deneyin ya da uyarı listesini izleme sisteminize entegre edin. Ayrıca **document protection** veya **format conversion** gibi diğer Aspose.Words özelliklerini keşfedebilir, aynı kurtarma ayarlarını kullanarak faydalanabilirsiniz.
 
 Belge kurtarma, diğer Office formatlarıyla çalışma ya da Aspose.Words ayarlarını ince ayarlama hakkında daha fazla sorunuz varsa yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

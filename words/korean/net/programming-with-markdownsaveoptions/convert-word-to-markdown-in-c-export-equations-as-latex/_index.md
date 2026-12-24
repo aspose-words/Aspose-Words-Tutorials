@@ -23,10 +23,6 @@ title: C#에서 Word를 Markdown으로 변환 – 수식을 LaTeX로 내보내�
 url: /ko/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 변환 – 전체 단계별 가이드
 
 시간을 들여 입력한 복잡한 수식을 잃지 않고 **Word를 Markdown으로 변환**하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 깔끔한 Markdown 파일 **과** 수식을 LaTeX 형태로 보존한 순수 텍스트 버전이 필요할 때 벽에 부딪히곤 합니다.  
@@ -123,8 +119,3 @@ E = mc^2
 ```
 
 모든 수식이 이제 LaTeX 형태이며, Jupyter 노트북이나 LaTeX를 지원하는 파이프라인에 바로 포함할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

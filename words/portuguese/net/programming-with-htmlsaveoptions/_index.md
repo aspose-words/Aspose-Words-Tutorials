@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de texto com Htmlsaveoptions
 
 Aspose.Words para .NET é uma biblioteca poderosa para manipular e gerar documentos do Word em aplicativos .NET. Os tutoriais no site de referência do Aspose.Words para .NET fornecem um recurso valioso para desenvolvedores que buscam dominar esta biblioteca e explorar ao máximo sua funcionalidade.
@@ -33,14 +27,3 @@ Quer você queira converter documentos do Word para HTML para exibição na web,
 | [Exportar URLs CID para recursos Mhtml](./export-cid-urls-for-mhtml-resources/) | Aprenda a exportar URLs Cid para recursos MHTML usando o Aspose.Words para .NET neste tutorial passo a passo. Perfeito para desenvolvedores de todos os níveis. |
 | [Resolver nomes de fontes](./resolve-font-names/) Aprenda a resolver nomes de fontes em documentos do Word ao convertê-los para HTML usando o Aspose.Words para .NET. Guia passo a passo com explicações detalhadas. |
 | [Exportar campo de formulário de entrada de texto como texto](./export-text-input-form-field-as-text/) | Aprenda como exportar campos de formulário de entrada de texto como texto simples usando o Aspose.Words para .NET com este guia passo a passo abrangente. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

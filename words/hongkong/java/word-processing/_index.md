@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文書處理
-
 
 Aspose.Words for Java 是一個功能強大且用途廣泛的程式庫，使 Java 開發人員能夠以程式設計方式建立、編輯、操作和管理 Microsoft Word 文件。使用 Aspose.Words，開發人員可以輕鬆執行各種文字處理任務，例如產生報告、自動建立文件以及從文件中提取資料。
 
@@ -53,13 +46,3 @@ Aspose.Words for Java 是一個功能強大且用途廣泛的程式庫，使 Jav
 ### [在 Java 中建立徑向圖表並插入至 Word](./create-radial-chart-and-insert-chart-into-word-with-java/)
 
 學習如何使用 Aspose.Words for Java 產生徑向圖表，並將其嵌入 Word 文件，實現動態報表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

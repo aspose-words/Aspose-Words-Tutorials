@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图元文件转换为 Svg
 
 ## 介绍
@@ -119,15 +113,3 @@ Aspose.Words for .NET 是一个功能强大的库，允许您使用 C# 以编程
 
 ### 在哪里可以找到 Aspose.Words for .NET 的文档？
 您可以找到有关 [Aspose 文档页面](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

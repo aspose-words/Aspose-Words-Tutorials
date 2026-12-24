@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera senast utskrivna egenskap i PDF-dokument
 
 ## Introduktion
@@ -92,14 +86,3 @@ Aspose.Words för .NET erbjuder en gratis provversion som du kan ladda ner [här
 
 ### Var kan jag hitta mer dokumentation om Aspose.Words för .NET?
 Du hittar detaljerad dokumentation om Aspose.Words för .NET [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

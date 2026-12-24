@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesterséges intelligencia által vezérelt dokumentumfeldolgozás az Aspose.Words segítségével
 
 ## Bevezetés
@@ -66,10 +60,3 @@ Végül ne felejtsd el megnézni a miénket [Összefoglaló beállítások haszn
 | [Hogyan fordítsunk szöveget a Google Translate API-val C#‑ban – lépésről‑lépésre útmutató](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Ismerje meg, hogyan használhatja a Google Translate API-t C#‑ban szövegek fordításához lépésről‑lépésre útmutatóval. |
 | [Hogyan töltsünk be docx fájlt és fordítsuk le franciára C#-ban](./how-to-load-docx-and-translate-it-to-french-in-c/) | Ismerje meg, hogyan tölthet be DOCX dokumentumot és fordíthatja le franciára C#-ban az Aspose.Words segítségével. |
 | [Hogyan AI-val összefoglaljunk Word dokumentumot az Aspose.Words használatával](./how-to-ai-summarize-word-document-using-aspose-words/) | Tanulja meg, hogyan használhatja az Aspose.Words-et AI-alapú Word dokumentum összefoglaláshoz C#-ban. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

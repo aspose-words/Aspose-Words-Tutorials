@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgelerinde Yorum Özelliklerinin Kullanılması
-
 
 Yorumlar, birden fazla kişinin Word belgesi içinde düşüncelerini ve önerilerini paylaşmasına olanak tanıyarak, belgeleri işbirliği içinde incelemede ve gözden geçirmede önemli bir rol oynar. Python için Aspose.Words, geliştiricilerin Word belgelerindeki yorumlarla zahmetsizce çalışmasını sağlayan güçlü bir API sunar. Bu makalede, Python için Aspose.Words kullanarak Word belgelerindeki yorum özelliklerinin nasıl kullanılacağını inceleyeceğiz.
 
@@ -155,13 +148,3 @@ Evet, yorumların görünürlüğünü şu şekilde kontrol edebilirsiniz: `comm
 ### Aspose.Words for Python belirli metin aralıklarına yorum eklemeyi destekliyor mu?
 
 Elbette, Aspose.Words for Python'ın zengin API'sini kullanarak bir belgedeki belirli metin aralıklarına yorumlar ekleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

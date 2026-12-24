@@ -25,10 +25,6 @@ title: Buat PDF yang Aksesibel – Panduan Langkah-demi-Langkah untuk Kepatuhan 
 url: /id/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Diakses – Tutorial Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create accessible PDF** langsung dari dokumen Word tanpa berurusan dengan alat pihak ketiga? Anda tidak sendirian. Banyak pengembang perlu menghasilkan PDF yang memenuhi standar PDF/UA (Universal Accessibility), terutama untuk kontrak pemerintah atau portal web inklusif. Dalam panduan ini kami akan menjelaskan langkah‑langkah tepat untuk **generate accessible PDF**, menunjukkan **how to set compliance**, dan bahkan membahas **how to create PDF/UA** menggunakan Aspose.Words untuk .NET.
@@ -176,8 +172,3 @@ Anda sekarang tahu persis **how to create accessible PDF** dari Word menggunakan
 Apa selanjutnya? Coba tambahkan metadata khusus, sematkan font yang kompatibel dengan PDF/UA, atau proses batch seluruh folder dokumen. Prinsip yang sama berlaku, dan pengguna Anda akan berterima kasih karena menyediakan konten yang benar‑benar inklusif.
 
 Silakan tinggalkan komentar jika Anda mengalami kendala, atau bagikan bagaimana Anda memperluas alur kerja ini dalam proyek Anda. Selamat coding, dan tetap jaga PDF Anda tetap dapat diakses!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

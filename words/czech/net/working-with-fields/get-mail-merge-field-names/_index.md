@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání názvů polí hromadné korespondence
 
 ## Zavedení
@@ -118,14 +112,3 @@ Pro podporu můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/word
 
 ### Jak mohu získat dočasnou licenci pro Aspose.Words?
 O dočasnou licenci můžete požádat prostřednictvím [Stránka s dočasnou licencí společnosti Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

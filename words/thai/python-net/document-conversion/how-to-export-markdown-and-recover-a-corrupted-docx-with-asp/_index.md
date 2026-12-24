@@ -69,10 +69,6 @@ title: วิธีส่งออก markdown และกู้คืนไฟ
 url: /th/python/document-conversion/how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก markdown และกู้คืน DOCX ที่เสียหายด้วย Aspose.Words
 
 หากคุณต้องการ **วิธีส่งออก markdown** จากไฟล์ Word ที่อาจเสียหาย คู่มือนี้จะแสดงขั้นตอนที่แน่นอน รวมถึง **วิธีกู้คืนเอกสาร** , **ส่งออก docx เป็น txt** และ **บันทึก Word เป็น pdf** ด้วย Aspose.Words for Python API
@@ -283,8 +279,3 @@ doc.save("YOUR_DIRECTORY/shadowed.pdf", pdf_opts)
 - [How to Recover DOCX, Export to Markdown & PDF/UA – Complete Java Guide](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
 - [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中套用段落樣式
 
 ## 介紹
@@ -109,15 +103,3 @@ doc.Save(dataDir + "DocumentFormatting.ApplyParagraphStyle.docx");
 ### Aspose.Words for .NET 有免費試用版嗎？
 
 是的，您可以免費試用 [這裡](https://releases。aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

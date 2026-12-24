@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम टेबल बॉर्डर और शेडिंग के साथ वर्ड डॉक्यूमेंट बनाएं
 
 यह उदाहरण दर्शाता है कि .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ कैसे बनाया जाता है जिसमें इसकी कोशिकाओं के लिए अनुकूलित बॉर्डर और शेडिंग शैलियों वाली तालिका शामिल होती है। आप दस्तावेज़ को आरंभ करना, तालिका की सीमाएँ निर्धारित करना, अलग-अलग कोशिकाओं पर पृष्ठभूमि रंग लागू करना और दस्तावेज़ को DOCX प्रारूप में सहेजना सीखेंगे।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 1. .NET के लिए Aspose.Words डाउनलोड करें: यहाँ जाएँ [Aspose वेबसाइट](https://www.aspose.com) और .NET के लिए Aspose.Words का नवीनतम संस्करण डाउनलोड करें।
 2. संदर्भ जोड़ें: अपने .NET प्रोजेक्ट में, Aspose.Words DLL फ़ाइल में संदर्भ जोड़ें।
@@ -43,12 +31,3 @@
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz listę dostępnych czcionek
 
 ## Wstęp
@@ -120,14 +114,3 @@ Tak, możesz pobrać szczegóły dotyczące czcionki z dowolnego źródła czcio
 
 ### Czy Aspose.Words dla .NET obsługuje podstawianie czcionek?
 Tak, obsługuje podstawianie czcionek, co zapewnia prawidłowe wyświetlanie tekstu, nawet jeśli oryginalna czcionka nie jest dostępna.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

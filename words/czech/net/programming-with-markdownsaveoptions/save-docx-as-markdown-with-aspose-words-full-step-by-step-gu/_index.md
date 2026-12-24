@@ -67,10 +67,6 @@ title: Uložte DOCX jako Markdown pomocí Aspose.Words – Kompletní průvodce 
 url: /cs/net/programming-with-markdownsaveoptions/save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte DOCX jako Markdown – Kompletní tutoriál Aspose.Words
 
 Už jste se někdy zamysleli, jak **uložit DOCX jako markdown** bez ztráty matematiky? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují distribuovat dokumentaci, která kombinuje bohatý text s rovnicemi, a běžné triky kopírování‑vkládání prostě nefungují.  
@@ -257,8 +253,3 @@ Máte otázky ohledně konkrétního typu rovnice nebo jiného výstupního form
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

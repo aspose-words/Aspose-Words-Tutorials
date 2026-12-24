@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء الجداول والصفوف في المستندات
-
 
 ## مقدمة
 يُعد إنشاء الجداول والصفوف في المستندات جانبًا أساسيًا من معالجة المستندات، ويُسهّل Aspose.Words for Java هذه المهمة أكثر من أي وقت مضى. في هذا الدليل المُفصّل، سنستكشف كيفية استخدام Aspose.Words for Java لإنشاء الجداول والصفوف في مستنداتك. سواءً كنت تُنشئ تقارير، أو تُنشئ فواتير، أو تُنشئ أي مستند يتطلب عرض بيانات مُهيكلة، فهذا الدليل يُغطي جميع احتياجاتك.
@@ -127,14 +120,3 @@ builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
 
 ## خاتمة
 يُعد إنشاء الجداول والصفوف في المستندات باستخدام Aspose.Words for Java ميزة فعّالة لأتمتة المستندات. بفضل الكود المصدري والإرشادات المُقدمة في هذا الدليل الشامل، ستكون مُجهزًا تمامًا لتسخير إمكانات Aspose.Words for Java في تطبيقات Java الخاصة بك. سواء كنت تُنشئ تقارير أو مستندات أو عروضًا تقديمية، فإن عرض البيانات المُهيكلة على بُعد مُقتطف برمجي واحد فقط.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書にBidiマークを追加する
 
 ## 導入
@@ -98,14 +92,3 @@ Bidiマークは、文書内のテキストの方向を制御するために使�
 
 ### Aspose.Words for .NET の詳細情報はどこで入手できますか?
 Aspose.Words for .NETの詳細については、 [Aspose ドキュメント](https://reference.aspose.com/words/net/) アクセスして [サポートフォーラム](https://forum.aspose.com/c/words/8) 追加のヘルプが必要な場合は、
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ugrás a Word-dokumentum egy szakaszára
 
 ## Bevezetés
@@ -103,15 +97,3 @@ Támogatást kaphatsz a [Aspose.Words fórum](https://forum.aspose.com/c/words/8
 
 ### Használhatom az Aspose.Words for .NET-et egy kereskedelmi projektben?
 Igen, de licencet kell vásárolnia a [vásárlási link](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

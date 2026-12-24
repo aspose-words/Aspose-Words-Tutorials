@@ -7,13 +7,6 @@ weight: 1350
 url: /net/working-with-vba-macros/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Words Processing with Word VBA Macros
 
 Words Processing with VBA macros are a valuable resource for developers. These tutorials will walk you through the steps to manipulate and manage VBA macros in your Word documents. You will learn how to add, remove, clone and modify VBA modules, as well as how to load and save documents containing macros. The clear code examples and detailed explanations will allow you to effectively master VBA macro manipulation techniques in Aspose.Words for .NET.
@@ -30,14 +23,3 @@ By following these tutorials, you will learn how to effectively use Aspose.Words
 | [Modify Vba Macros](./modify-vba-macros/) | Learn how to modify VBA macros in Word documents using Aspose.Words for .NET. Follow our detailed, step-by-step guide for seamless document automation! |
 | [Clone Vba Project](./clone-vba-project/) | Learn how to clone VBA projects in Word documents using Aspose.Words for .NET. Follow our step-by-step guide for seamless document manipulation!|
 | [Clone Vba Module](./clone-vba-module/) | Clone VBA modules in Word documents effortlessly with Aspose.Words for .NET. Follow our step-by-step guide for seamless document manipulation! |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

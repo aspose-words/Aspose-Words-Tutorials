@@ -26,10 +26,6 @@ title: docx'i markdown olarak kaydet – Aspose.Words ile Word Matematiğini LaT
 url: /tr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i markdown olarak kaydet – Word Math'i LaTeX'e Aktar Aspose.Words ile
 
 Hiç **docx'i markdown olarak kaydet**mek istediniz ama Office Math denklemlerinin net kalmasını sağlayamadınız mı? Tek başınıza değilsiniz. Çoğu geliştirici, varsayılan dönüşüm denklemleri bulanık görüntüler olarak kaydettiğinde, LaTeX içinde manuel olarak yeniden yazmak zorunda kalıyor.  
@@ -212,8 +208,3 @@ Sırada ne var? Oluşturduğunuz `.md` dosyasını Hugo ya da Jekyll gibi bir st
 Word dosyalarını Azure Blob depolamadan çekmek ya da bir API üzerinden stream etmek gibi bir akışınız varsa, aynı desen geçerli; sadece dosya‑sistemi `Document` yapıcısını stream‑tabanlı bir versiyonla değiştirin.  
 
 Deneyimlerinizi paylaşın, bu yaklaşımın dönüşüm sorunlarınızı nasıl çözdüğünü yorumlarda bize bildirin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

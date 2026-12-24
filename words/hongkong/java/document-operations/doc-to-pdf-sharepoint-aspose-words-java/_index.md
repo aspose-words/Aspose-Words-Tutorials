@@ -11,12 +11,6 @@ url: /zh-hant/java/document-operations/doc-to-pdf-sharepoint-aspose-words-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 SharePoint 中使用 Aspose.Words for Java 轉換 Word 為 PDF
 
 ## 簡介
@@ -218,11 +212,3 @@ A: 使用 `PdfSaveOptions.setCustomProperties()` 新增鍵值對，會顯示於 
 
 ## 資源
 - [Aspose.Words 文件](https://reference.aspose.com/words/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

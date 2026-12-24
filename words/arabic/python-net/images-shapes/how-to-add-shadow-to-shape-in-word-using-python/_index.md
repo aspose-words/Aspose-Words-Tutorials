@@ -35,10 +35,6 @@ title: كيفية إضافة ظل إلى الشكل في Word باستخدام P
 url: /ar/python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ظل إلى الشكل في Word باستخدام Python
 
 إذا كنت بحاجة إلى **كيفية إضافة ظل إلى الشكل في Word**، فإن هذا الدليل يوضح لك الخطوات الدقيقة باستخدام Aspose.Words for Python. في نهاية البرنامج التعليمي ستحصل على مستند Word حيث يعرض الشكل الأول ظلًا أسود مع إزاحة وتعتيم مخصصين.
@@ -153,8 +149,3 @@ doc.save("YOUR_DIRECTORY/output.docx")
 - [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [How to apply shadow effect to a Word shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [Create Word Document Python – Add Shadow to Shape Guide](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

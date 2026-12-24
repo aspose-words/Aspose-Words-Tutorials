@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhaltssteuerelement vom Typ „Kontrollkästchen“
 
 ## Einführung
@@ -108,15 +102,3 @@ Ja, Sie können eine kostenlose Testversion herunterladen von der [Aspose-Websit
 
 ### Wo erhalte ich Unterstützung, wenn Probleme auftreten?
 Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/words/8) um Hilfe.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

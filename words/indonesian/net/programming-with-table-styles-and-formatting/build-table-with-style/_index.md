@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bangun Meja Dengan Gaya
 
 ## Perkenalan
@@ -154,14 +148,3 @@ Tentu saja! Aspose.Words untuk .NET mendukung berbagai jenis dokumen, termasuk D
 
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 Anda dapat menemukan dokumentasi dan contoh yang lengkap di [Halaman dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

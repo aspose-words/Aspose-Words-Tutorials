@@ -37,10 +37,6 @@ title: Hogyan hozzunk létre egy üres Word-dokumentumot szövegvezérlővel
 url: /hu/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre egy üres Word dokumentumot szövegvezérlővel
 
 Ha programozott módon **üres Word dokumentumot** kell létrehoznod, ez az útmutató pontosan bemutatja, hogyan teheted ezt. Megmutatjuk, hogyan adhatunk hozzá egy egyszerű szövegvezérlőt, hogyan állíthatunk be helyőrző szöveget, és végül hogyan **menthetjük el a docx fájlt** a lemezen.
@@ -203,8 +199,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Word dokumentum létrehozása Aspose.Words for .NET‑el](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Word dokumentum táblázattal Aspose.Words használatával](/words/english/net/add-content-using-document-builder/build-table/)
 - [Word dokumentum fejléccel és lábléccel Aspose.Words‑el](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

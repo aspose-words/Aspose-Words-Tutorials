@@ -49,10 +49,6 @@ title: Jak stylizować przypisy w Javie przy użyciu Aspose.Words
 url: /pl/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak stylować przypisy w Javie przy użyciu Aspose.Words
 
 Jeśli potrzebujesz stylować przypisy w dokumencie Word przy użyciu Javy, ten przewodnik pokazuje **jak stylować przypisy** z Aspose.Words. Nauczysz się, jak zmienić separator przypisu, edytować formatowanie separatora przypisu i zapisać zmodyfikowany dokument w kilku prostych krokach.
@@ -241,8 +237,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisać dokument jako PDF przy użyciu Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Jak zmienić obramowanie komórek w tabelach – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [Jak dodać znak wodny – Konwersja i eksport dokumentów z Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

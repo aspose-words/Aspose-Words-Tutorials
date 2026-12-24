@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc hợp nhất ô theo chiều dọc và chiều ngang trong bảng với Aspose.Words Java
 
 ## Giới thiệu
@@ -197,13 +190,3 @@ A2: Aspose.Words xử lý định dạng nhất quán trên các định dạng.
 
 **Câu hỏi 3: Có giới hạn nào khi kết hợp các ô có hình ảnh hoặc nội dung phức tạp không?**
 A3: Văn bản cơ bản hoạt động liền mạch, nhưng hãy đảm bảo rằng bất kỳ thành phần phức tạp nào cũng giữ nguyên định dạng trong quá trình hợp nhất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Cách thực hiện thay thế phông chữ trong tài liệu bằng C#
 url: /vi/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế phông chữ trong tài liệu – hướng dẫn C# đầy đủ
 
 Nếu bạn cần **font substitution in document** để hiển thị đúng các tệp Chinese cũ, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bằng cách cấu hình mã hoá văn bản thích hợp và thay thế phông chữ lỗi thời bằng một phông chữ hiện đại, bạn đảm bảo rằng DOCX cuối cùng hiển thị như mong muốn.
@@ -234,8 +230,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Ghi lại Cảnh báo Thay thế Phông chữ – Hướng dẫn Aspose.Words đầy đủ](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Tải với Mã hoá trong Tài liệu Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: markdown‑bild relativ sökväg – Konvertera Word till Markdown
 url: /sv/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown image relative path – Konvertera Word till Markdown
 
 Har du någonsin behövt en **markdown image relative path** när du **convert Word to markdown**? Du är inte ensam. De flesta utvecklare stöter på ett problem när den genererade Markdown pekar på bilder i en platt mapp, vilket bryter den relativa länkstrukturen du förväntar dig i en statisk webbplats eller ett GitHub‑repo.
@@ -199,8 +195,3 @@ Du har nu ett fullt funktionellt C#‑program som **converts Word to markdown**,
 Nästa steg? Prova att mata in den genererade markdown‑filen i en statisk webbplatsgenerator som Hugo eller Jekyll, eller experimentera med callbacken för att bädda in bilder direkt som Base64‑strängar. Om du stöter på kantfall—t.ex. SVG‑bilder eller ovanligt stora filer—titta tillbaka på tabellen “Vanliga fallgropar”; en liten justering löser oftast problemet.
 
 Lycka till med kodandet, och må din markdown alltid peka på rätt mapp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

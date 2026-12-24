@@ -71,10 +71,6 @@ url: /hu/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a táblázatcellák szegélyeit az Aspose.Words for Java használatával
 
 ## Bevezetés
@@ -284,10 +280,3 @@ Most már rendelkezik egy teljes eszköztárral a **cellaszegélyek módosítás
 - [Aspose.Words Java formázási és stílus útmutatók – Fejlessze dokumentumait](/words/java/formatting-styles/)
 - [Haladó dokumentumszegélyek az Aspose.Words for Java használatával: Átfogó útmutató](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Vízjel hozzáadása dokumentumhoz az Aspose.Words for Java használatával](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 如何使用 Aspose.Words 在 Word 文档中创建饼图
 url: /zh/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文档中使用 Aspose.Words 创建饼图
 
 如果您需要**以编程方式创建饼图**，Aspose.Words 让这件事变得简单直观。在本教程中，您将看到如何**将图表插入 Word**、配置系列、**向饼图添加数据标签**，以及最终**在饼图上显示百分比**，使可视化能够传达精确的数值。完成后，您将拥有一个完整的、可直接运行的示例，能够放入任何 .NET 项目中。
@@ -277,7 +273,6 @@ class Program
 
 祝您绘图愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在实际项目中进一步运用这些技巧。每篇资源都提供完整的可运行代码示例和逐步解释，助您掌握更多 API 功能并探索替代实现方案。
@@ -285,8 +280,3 @@ class Program
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

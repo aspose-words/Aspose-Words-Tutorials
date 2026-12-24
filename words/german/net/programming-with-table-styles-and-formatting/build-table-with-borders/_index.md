@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle mit Rahmen erstellen
 
 ## Einführung
@@ -117,14 +111,3 @@ Ja, Sie können jede beliebige Farbe für die Ränder verwenden, indem Sie die `
 
 ### Ist es notwendig, bestehende Grenzen zu überwinden, bevor neue gesetzt werden?
 Das Löschen vorhandener Rahmen vor dem Festlegen neuer Rahmen ist zwar nicht zwingend erforderlich, stellt jedoch sicher, dass Ihre neuen Rahmeneinstellungen ohne Störungen durch vorherige Stile angewendet werden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

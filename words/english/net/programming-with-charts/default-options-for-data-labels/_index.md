@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-charts/default-options-for-data-labels/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Default Options For Data Labels In A Chart
 
 ## Introduction
@@ -43,7 +36,6 @@ using Aspose.Words.Drawing;
 ```
 
 ## Step 1: Create a New Document
-
 
 The journey begins by creating a new document and initializing a `DocumentBuilder`. The `DocumentBuilder` class provides a set of methods to manipulate the document content easily.
 
@@ -150,16 +142,3 @@ Yes, Aspose.Words is compatible with .NET Core. You can find more information in
 
 ### How can I purchase a license for Aspose.Words?
 You can purchase a license from the [Aspose store](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

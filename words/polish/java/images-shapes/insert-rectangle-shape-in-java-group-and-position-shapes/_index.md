@@ -37,10 +37,6 @@ title: Wstaw kształt prostokąta w Javie – grupuj i pozycjonuj kształty
 url: /pl/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie prostokątnego kształtu w Javie – grupowanie i pozycjonowanie kształtów
 
 Czy kiedykolwiek potrzebowałeś **wstawić prostokątny kształt** do dokumentu Word podczas pisania kodu w Javie? Nie jesteś jedyny — programiści tworzący raporty, faktury lub własne szablony często napotykają ten problem. Dobrą wiadomością jest to, że za pomocą kilku linii Aspose.Words for Java możesz **wstawić prostokątny kształt**, **ustawić rozmiar kształtu**, **pozycjonować kształt**, a nawet **jak grupować kształty**, aby poruszały się jako jedna jednostka.
@@ -203,8 +199,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

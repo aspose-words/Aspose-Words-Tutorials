@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Keamanan dan Optimalisasi Dokumen dengan Aspose.Words Java
 
 ## Perkenalan
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## Aplikasi Praktis
 1. **Pembagian Laporan Rahasia Secara Aman:** Gunakan perlindungan kata sandi untuk memastikan laporan bisnis sensitif hanya dapat diakses oleh personel yang berwenang.
 2. **Alur Kerja Pengeditan Kolaboratif:** Simpan data slip perutean untuk peninjauan dan persetujuan dokumen yang lancar dalam pengaturan tim.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

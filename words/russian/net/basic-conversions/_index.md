@@ -7,14 +7,7 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Базовые преобразования
-
 
 Basic Conversions проведет вас через базовые преобразования документов с использованием библиотеки Aspose.Words for .NET. Учебники содержат пошаговые объяснения, подробный исходный код и практические примеры для преобразования документов Word в различные форматы, такие как PDF, HTML, EPUB, изображения и другие. Вы также узнаете, как указать параметры преобразования, управлять шрифтами, изображениями и макетами. Этот ресурс необходим разработчикам, желающим автоматизировать преобразования документов с использованием Aspose.Words for .NET, обеспечивая полную гибкость и контроль над процессом преобразования.
 
@@ -73,13 +66,3 @@ Basic Conversions проведет вас через базовые преобр
 | [Конвертировать DOCX в PDF C# – Полное пошаговое руководство](./convert-docx-to-pdf-c-complete-step-by-step-guide/) | Подробное руководство по конвертации DOCX в PDF на C# с Aspose.Words, включающее полный набор примеров кода и объяснений. |
 | [Конвертировать docx в pdf в C# – Полное пошаговое руководство](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Узнайте, как конвертировать DOCX в PDF в C# с помощью Aspose.Words для .NET, следуя полному пошаговому руководству. |
 | [Конвертировать docx в txt с C# – Полное руководство по программированию](./convert-docx-to-txt-with-c-complete-programming-guide/) | Подробное руководство по конвертации DOCX в TXT с использованием C# и Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

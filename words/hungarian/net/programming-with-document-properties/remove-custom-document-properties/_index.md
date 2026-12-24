@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni dokumentumtulajdonságok eltávolítása
 
 ## Bevezetés
@@ -116,14 +110,3 @@ Nézd meg a [dokumentáció](https://reference.aspose.com/words/net/) további o
 
 ### 5. Hogyan vásárolhatok licencet az Aspose.Words for .NET-hez?
 Megteheted [vásároljon egy licencet](https://purchase.aspose.com/buy) közvetlenül az Aspose weboldaláról.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

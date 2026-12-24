@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Körlevélkészítés elsajátítása egyéni adatforrásokkal Aspose.Words for Java-ban
 
 ## Bevezetés
@@ -260,13 +253,3 @@ Készen állsz kifinomult dokumentumok létrehozására? Kezdd el az Aspose.Word
    - Ez egy megvalósítása `IMailMergeDataSource` lehetővé teszi egyéni Java objektumok használatát körlevelekhez az Aspose.Words-ben.
 2. **Hogyan kezelhetem a beágyazott adatszerkezeteket a körlevelekben?**
    - Használd a `getChildDataSource` metódus az adatforrás-osztályokban a hierarchikus kapcsolatok hatékony kezeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

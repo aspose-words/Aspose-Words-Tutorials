@@ -59,10 +59,6 @@ title: docx'i txt olarak kaydet – Word denklemlerini MathML olarak dışa akta
 url: /tr/net/programming-with-officemath/save-docx-as-txt-export-word-equations-to-mathml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i txt olarak kaydet – Word Denklemlerini MathML Olarak Dışa Aktar
 
 Hiç **docx'i txt olarak kaydet** yaparken o sinir bozucu denklemleri bozulmadan tutmanın nasıl olduğunu merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir Word dosyasından matematiği çıkarmaları ve sadece düz metin anlayan bir sonraki işlemciye beslemeleri gerektiğinde bir engelle karşılaşıyor.
@@ -297,8 +293,3 @@ Daha fazla senaryo mı aklınızda—örneğin sadece denklemleri çıkarıp çe
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [docx'i markdown'a dönüştür – Aspose.Words ile Matematik Denklemlerini LaTeX'e Dışa Aktar](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

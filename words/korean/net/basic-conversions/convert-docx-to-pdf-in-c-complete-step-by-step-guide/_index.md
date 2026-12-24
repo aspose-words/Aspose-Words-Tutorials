@@ -57,10 +57,6 @@ title: C#에서 docx를 PDF로 변환하기 – 완전한 단계별 가이드
 url: /ko/net/basic-conversions/convert-docx-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 docx를 pdf로 변환 – 완전 단계별 가이드
 
 Word를 수동으로 열지 않고 **docx를 pdf로 변환**하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 인보이스 생성기, 보고서 내보내기 도구를 만들든, 문서 아카이브용 배치 변환기가 필요하든, 코드에서 **Word 문서를 pdf로 저장**하는 기능은 클릭 시간을 크게 절약해 줍니다.
@@ -272,8 +268,3 @@ public IActionResult Convert(IFormFile file)
 ## 다음에 배울 내용
 
 - [Word 파일을 PDF로 변환](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

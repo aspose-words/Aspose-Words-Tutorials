@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sectie klonen in Word-document
-
 
 ## Invoering
 
@@ -169,14 +162,3 @@ Ja, Aspose.Words ondersteunt verschillende Word-formaten, waaronder DOC, DOCX, R
 ### Waar kan ik meer informatie over Aspose.Words vinden?
 
 Voor meer informatie kunt u terecht op de [Aspose.Words-documentatie](https://reference.aspose.com/words/net/) of de [ondersteuningsforum](https://forum.aspose.com/c/words/8) voor hulp en discussies.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

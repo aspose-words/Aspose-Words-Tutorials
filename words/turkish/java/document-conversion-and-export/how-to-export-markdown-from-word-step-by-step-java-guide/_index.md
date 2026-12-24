@@ -25,10 +25,6 @@ title: Word'den Markdown Nasıl Dışa Aktarılır – Adım Adım Java Rehberi
 url: /tr/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten Markdown Nasıl Dışa Aktarılır – Tam Java Rehberi
 
 Hiç **Word dosyasından markdown** dışa aktarırken gömülü resimleri kaybetmeden nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—statik site jeneratörleri ya da dokümantasyon hatları gibi—geliştiriciler `.docx` dosyasını temiz markdowna dönüştürürken resimleri de koruyan güvenilir bir yola ihtiyaç duyar.  
@@ -214,8 +210,3 @@ Sonraki adımlar? Markdown seçeneklerini HTML'e değiştirin, resim sıkıştı
 **convert word to markdown** hakkında daha fazla sorunuz varsa ya da resim işleme konusunda yardıma ihtiyacınız olursa yorum bırakın, mutlu kodlamalar!  
 
 ![Diagram illustrating how to export markdown from Word](/assets/how-to-export-markdown-diagram.png "markdown dışa aktarma örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 使用 Aspose 将 Word 转换为 Markdown — 步骤指南
 url: /zh/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建 Markdown – 完整 Aspose.Words 教程
 
 是否曾经需要**从 Word 创建 markdown**，但却不断遇到图片消失或格式混乱的障碍？你并不是唯一的遇到这种情况的人。在许多项目中——静态站点生成器、文档流水线，甚至快速笔记——将 `.docx` 转换为干净的 Markdown 真的是省时利器。  
@@ -254,8 +250,3 @@ class MyResourceCallback : IResourceSavingCallback
 * 将转换器集成到 Hugo 或 MkDocs 等静态站点生成器中，实现文档构建自动化。
 
 如果对 **如何使用 aspose** 处理其他格式（PDF、HTML、EPUB）有疑问，或想调整图片命名方案，欢迎在下方留言或在 GitHub 上联系我。祝转换愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

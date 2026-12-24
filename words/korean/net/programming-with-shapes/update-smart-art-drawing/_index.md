@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스마트 아트 드로잉 업데이트
 
 ## 소개
@@ -136,14 +130,3 @@ Aspose.Words for .NET을 사용하여 Word 문서의 Smart Art 그림을 업데�
 
 ### Aspose.Words에 대한 더 많은 문서는 어디에서 찾을 수 있나요?
 문서에 접근할 수 있습니다 [여기](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

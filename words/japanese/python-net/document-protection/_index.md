@@ -7,10 +7,6 @@ weight: 14
 url: /ja/python-net/document-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文書保護
 
 ドキュメントの保護は、機密情報を保護し、ドキュメントのセキュリティを確保するために不可欠です。Aspose.Words for Python は、ドキュメントの保護に関する包括的なチュートリアルを提供し、開発者が堅牢なセキュリティ対策を実装し、ドキュメントへのアクセスを制御できるようにします。
@@ -30,9 +26,3 @@ Aspose.Words for Python によるドキュメント保護を習得すること�
 ## Python によるドキュメント保護
 ### [Python によるドキュメント セキュリティ - ステップバイステップ ガイド](./document-security-python/)
 Aspose.Words for Python で機密文書を保護しましょう。Word ファイルをプログラムで暗号化、保護し、アクセスを制御します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

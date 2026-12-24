@@ -56,10 +56,6 @@ title: تلخيص مستند Word باستخدام C# – دليل خطوة بخ
 url: /ar/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تلخيص مستند Word في C# – دليل خطوة بخطوة باستخدام الذكاء الاصطناعي
 
 إذا كنت بحاجة إلى **تلخيص محتوى مستند Word** برمجيًا، يوضح لك هذا الدرس بالضبط كيفية القيام بذلك. ستتعلم **تحميل ملف docx**، استدعاء **ميزة AI للتلخيص**، وإنتاج **ملخص Word سريع** يمكنك عرضه أو تخزينه.
@@ -288,8 +284,3 @@ dotnet run
 - [تحميل مع الترميز في مستند Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [تحميل مشفر في مستند Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [استخدام مجلد مؤقت في مستند Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

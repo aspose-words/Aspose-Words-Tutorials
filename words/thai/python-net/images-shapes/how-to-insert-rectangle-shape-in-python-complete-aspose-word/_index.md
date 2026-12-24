@@ -44,10 +44,6 @@ title: วิธีแทรกรูปสี่เหลี่ยมใน Pyt
 url: /th/python/images-shapes/how-to-insert-rectangle-shape-in-python-complete-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกรูปสี่เหลี่ยมผืนผ้าใน Python – คู่มือ Aspose.Words ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีแทรกรูปสี่เหลี่ยมผืนผ้า** ลงในเอกสาร Word ด้วย Python หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจอปัญหานี้เมื่อต้องทำอัตโนมัติรายงานหรือสร้างเทมเพลต ข่าวดีคือ Aspose.Words ทำให้เรื่องนี้ง่ายดาย และในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนทั้งหมด ตั้งแต่การวาดสี่เหลี่ยมจนถึงการใส่เงานอกที่สวยงาม
@@ -203,14 +199,8 @@ print(f"✅ Document generated: {output_path}")
 
 ![Diagram showing how to insert rectangle shape with an outer shadow applied in a Word document](/images/rectangle-shadow.png)
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมผืนผ้าพร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

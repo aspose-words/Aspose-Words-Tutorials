@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में बुकमार्क बनाएँ
 
 ## परिचय
@@ -142,14 +136,3 @@ Aspose.Words for .NET का उपयोग करके Word दस्ता�
 ### मैं यह कैसे सुनिश्चित कर सकता हूं कि बुकमार्क पीडीएफ में सही ढंग से दिखाई दें?
 
 यह सुनिश्चित करें कि आप परिभाषित करें `BookmarksOutlineLevels` ठीक से `PdfSaveOptions`यह सुनिश्चित करता है कि बुकमार्क पीडीएफ की रूपरेखा में शामिल हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Конвертировать docx в pdf – Полное руковод�
 url: /ru/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование docx в pdf – Полное руководство по доступным PDF
 
 Когда‑нибудь вам нужно было **convert docx to pdf**, но вы не были уверены, какой API даст действительно доступный результат? Вы не одиноки. Во многих корпоративных проектах PDF должен проходить проверку PDF/UA, иначе он не проходит аудиты доступности.  
@@ -186,8 +182,3 @@ PDF is UA‑compliant ✅
 Готовы к следующему шагу? Попробуйте **export docx to pdf**, добавляя водяные знаки, или изучите API Aspose.Words для объединения нескольких файлов Word в один доступный PDF. Возможностей бесконечно много, и с этой базой вы сможете решить любую задачу по генерации PDF.
 
 Удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

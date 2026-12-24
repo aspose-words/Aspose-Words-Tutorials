@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmaak van meervoudige lijsten in een Word-document
 
 ## Invoering
@@ -137,15 +131,3 @@ U kunt het inspringniveau dynamisch wijzigen met behulp van `ListIndent` En `Lis
 
 ### Kan ik meerlagige lijsten maken in andere documentformaten, zoals PDF?
 Ja, Aspose.Words ondersteunt het opslaan van documenten in verschillende formaten, waaronder PDF, waarbij de opmaak behouden blijft.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

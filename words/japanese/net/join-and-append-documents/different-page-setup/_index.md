@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 異なるページ設定
 
 ## 導入
@@ -145,15 +139,3 @@ dstDoc.Save(dataDir + "JoinAndAppendDocuments.DifferentPageSetup.docx");
 
 ### Aspose.Words に関する詳細なサポートはどこで受けられますか?
 チェックしてください [Aspose.Words ドキュメント](https://reference.aspose.com/words/net/) または訪問する [サポートフォーラム](https://forum.aspose.com/c/words/8) さらにサポートが必要な場合は、お問い合わせください。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelző létrehozása Word dokumentumban
 
 ## Bevezetés
@@ -142,14 +136,3 @@ Igen, az Aspose.Words különféle formátumú könyvjelzőket támogat, beleér
 ### Hogyan biztosíthatom, hogy a könyvjelzők helyesen jelenjenek meg a PDF-ben?
 
 Ügyeljen arra, hogy meghatározza a `BookmarksOutlineLevels` megfelelően a `PdfSaveOptions`Ez biztosítja, hogy a könyvjelzők szerepeljenek a PDF vázlatában.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

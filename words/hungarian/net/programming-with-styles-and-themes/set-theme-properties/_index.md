@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téma tulajdonságainak beállítása Word-dokumentumban
 
 ## Bevezetés
@@ -98,14 +92,3 @@ Hivatkozhat a [Aspose.Words dokumentáció](https://reference.aspose.com/words/n
 
 ### Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?  
 Az Aspose egy [támogatási fórum](https://forum.aspose.com/c/words/8) ahol segítséget kaphatsz a közösségtől és az Aspose csapatától.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

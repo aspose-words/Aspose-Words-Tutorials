@@ -52,10 +52,6 @@ title: Kelompokkan bentuk di Word dan tambahkan persegi panjang dengan Aspose.Wo
 url: /id/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelompokkan bentuk di Word dan menambahkan persegi panjang dengan Aspose.Words
 
 Jika Anda perlu **mengelompokkan bentuk di Word** sambil menambahkan persegi panjang secara programatik, panduan ini memberikan solusi lengkap yang siap dijalankan. Anda akan melihat secara tepat cara menyisipkan grup bentuk, menambahkan bentuk persegi panjang, mengatur ukuran bentuk, dan akhirnya menyimpan dokumen sehingga Anda dapat melihat hasilnya secara langsung.
@@ -202,8 +198,3 @@ Tutorial berikut membahas topik terkait yang membangun teknik yang ditunjukkan d
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumbeállítások és -opciók használata az Aspose.Words for Java programban
-
 
 ## Bevezetés a dokumentumbeállítások és -opciók használatába az Aspose.Words for Java programban
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 A szerkesztőnyelvek létfontosságú szerepet játszanak a dokumentumfeldolgozásban. Az Aspose.Words for Java segítségével beállíthatja és testreszabhatja a szerkesztőnyelveket a dokumentum nyelvi igényeinek megfelelően.
 
-
 ## Következtetés
 
 Ebben az útmutatóban részletesen áttekintettük az Aspose.Words for Java programban elérhető különféle dokumentumbeállításokat és opciókat. Az optimalizálástól és a hibamegjelenítéstől kezdve a stílustisztításon és a megtekintési lehetőségeken át ez a hatékony könyvtár széleskörű lehetőségeket kínál a dokumentumok kezeléséhez és testreszabásához.
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

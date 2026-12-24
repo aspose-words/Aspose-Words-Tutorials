@@ -49,10 +49,6 @@ title: Word mentése PDF-be alakzatcímkékkel – Teljes Python útmutató
 url: /hu/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése PDF-ként alakzatcímkékkel – Teljes Python útmutató
 
 Gondolkodtál már azon, hogyan **mentheted a Word dokumentumot PDF‑ként**, miközben a lebegő alakzatok hozzáférhetőek maradnak? Nem vagy egyedül. Sok megfelelőségi szempontból szigorú környezetben egy egyszerű PDF nem elég – a képernyőolvasóknak megfelelő címkékre van szükségük, különösen a szöveg felett lebegő alakzatok esetén.  
@@ -234,8 +230,3 @@ Most bemutattuk, hogyan **mentheted a Word dokumentumot PDF‑ként**, miközben
 
 - [Hozzáférhető PDF létrehozása Word‑ből – PDF/UA konvertálás](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Word mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

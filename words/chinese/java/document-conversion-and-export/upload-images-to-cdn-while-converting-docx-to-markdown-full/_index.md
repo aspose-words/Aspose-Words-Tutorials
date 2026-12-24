@@ -24,10 +24,6 @@ title: 在将 DOCX 转换为 Markdown 时将图片上传至 CDN – 完整 Java 
 url: /zh/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图像上传到 CDN 同时将 DOCX 转换为 Markdown
 
 是否曾经在 DOCX‑to‑Markdown 转换过程中**将图像上传到 CDN**？你并不是唯一遇到这种情况的人。许多开发者在生成的 markdown 指向本地图像文件，而这些文件从未进入生产环境时卡住了。好消息是？使用 Aspose.Words for Java，你可以精确控制每张图像的去向——无论是保留在本地的 “imgs” 文件夹，还是推送到你选择的 CDN。
@@ -224,8 +220,3 @@ A: 当然可以。将逻辑放入循环中，每次传入不同的 `input.docx` 
 ---
 
 ![Diagram illustrating the upload images to cdn workflow during DOCX to Markdown conversion](upload-images-to-cdn-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

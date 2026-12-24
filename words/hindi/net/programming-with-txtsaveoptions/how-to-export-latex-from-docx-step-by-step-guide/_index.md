@@ -25,10 +25,6 @@ title: DOCX से LaTeX निर्यात कैसे करें – च
 url: /hi/net/programming-with-txtsaveoptions/how-to-export-latex-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export LaTeX from DOCX – Complete C# Guide
 
 क्या आपने कभी **LaTeX निर्यात** को Word दस्तावेज़ से बिना सिरदर्द के करने के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को *.docx* फ़ाइलों से समीकरण निकालकर plain‑text पाइपलाइन में डालना पड़ता है, और सामान्य copy‑paste तरीका जल्दी ही एक दुःस्वप्न बन जाता है।
@@ -172,8 +168,3 @@ txtSaveOptions.OfficeMathExportMode = OfficeMathExportMode.Text;
 - Aspose.Words की **MailMerge** सुविधा का उपयोग करके कई DOCX फ़ाइलें प्रोग्रामेटिकली जनरेट करें, फिर यहाँ दिखाए गए बैच‑कन्वर्ज़न तरीके से उन्हें बदलें।
 
 और सवाल हैं? टिप्पणी करें, प्रयोग करें, और LaTeX को बहते रहने दें! Happy coding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

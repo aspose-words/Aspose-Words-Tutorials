@@ -24,10 +24,6 @@ title: Membuat bentuk persegi panjang di Word dengan Aspose.Words – Panduan La
 url: /id/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat bentuk persegi panjang di Word dengan Aspose.Words – Panduan Langkah‑per‑Langkah
 
 Pernah perlu **membuat bentuk persegi panjang** dalam file Word tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—para pengembang sering bertanya, “bagaimana cara menambahkan bayangan ke sebuah bentuk dan tetap menjaga dokumen dapat diedit?” Dalam tutorial ini kami akan menjawab pertanyaan itu serta menunjukkan **cara menambahkan bayangan**, **mengatur ukuran bentuk**, dan **menyimpan dokumen Word** semuanya dalam satu alur yang mulus.
@@ -209,8 +205,3 @@ Anda kini tahu cara **membuat bentuk persegi panjang** dalam file Word menggunak
 Siap untuk tantangan berikutnya? Coba ganti persegi panjang dengan bentuk sudut melengkung, bereksperimen dengan warna bayangan yang berbeda, atau sematkan bentuk di dalam sel tabel. Setiap penyesuaian memperkuat konsep inti yang telah kami bahas di sini.
 
 Jika Anda merasa panduan ini membantu, bagikan, tinggalkan komentar dengan variasi Anda, atau jelajahi tutorial lain kami tentang otomatisasi Word, seperti menyisipkan gambar atau menghasilkan tabel dengan Aspose.Words. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

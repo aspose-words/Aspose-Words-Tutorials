@@ -45,10 +45,6 @@ title: DOCXからアクセシブルPDFを作成する – 完全プログラミ�
 url: /ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX からアクセシブル PDF を作成 – 完全プログラミングガイド
 
 Word ファイルから **アクセシブル PDF を作成** したいけど、どの設定を調整すればいいか分からないことはありませんか？ あなただけではありません—アクセシビリティが要件になると、多くの開発者が壁にぶつかります。良いニュースは、数行のコードで DOCX を完全に準拠した PDF/UA‑2 ドキュメントに変換でき、**Word を PDF として保存** したり **PDF をアクセシブルにする** 方法も学べます（サードパーティのツールは不要です）。
@@ -273,8 +269,3 @@ Word 文書から **アクセシブル PDF を作成** できるようになっ�
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

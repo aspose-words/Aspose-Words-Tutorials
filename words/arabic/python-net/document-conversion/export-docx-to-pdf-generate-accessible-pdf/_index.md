@@ -32,10 +32,6 @@ title: تصدير ملف docx إلى pdf – إنشاء PDF قابل�
 url: /ar/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير docx إلى pdf – إنشاء PDF يمكن الوصول إليه
 
 إذا كنت بحاجة إلى **export docx to pdf** والحفاظ على إمكانية الوصول الكاملة للمستند، فإن هذا الدليل يقدم حلاً كاملاً. ستتعلم كيفية إنشاء PDF يمكن الوصول إليه ويتوافق مع PDF/A‑1a و PDF/UA، مما يضمن إمكانية الوصول من Word إلى PDF لمستخدمي قارئات الشاشة.
@@ -149,8 +145,3 @@ print(f"Accessible PDF saved to {output_path}")
 
 - [إنشاء PDF يمكن الوصول إليه من DOCX – دليل كامل](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [إنشاء PDF يمكن الوصول إليه في C# – درس إمكانية وصول PDF](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

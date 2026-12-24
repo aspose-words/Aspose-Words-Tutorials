@@ -9,12 +9,6 @@ url: /id/java/document-loading-and-saving/advance-html-documents-saving-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor HTML dengan Aspose.Words Java: Opsi Lanjutan
 
 Dalam tutorial ini Anda akan menemukan **cara mengekspor HTML** dari dokumen Word menggunakan Aspose.Words for Java. Baik Anda perlu **menyimpan Word sebagai HTML** untuk publikasi web atau **mengonversi Word ke HTML** untuk pemrosesan lanjutan, opsi penyimpanan lanjutan memberi Anda kontrol detail atas output. Kami akan membahas setiap opsi langkah demi langkah, menjelaskan kapan menggunakannya, dan menunjukkan skenario dunia nyata di mana pengaturan ini membuat perbedaan.
@@ -248,11 +242,3 @@ Ketika Anda membutuhkan representasi hanya‑baca dari formulir untuk tujuan ars
 **Terakhir Diperbarui:** 2025-12-19  
 **Diuji Dengan:** Aspose.Words for Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

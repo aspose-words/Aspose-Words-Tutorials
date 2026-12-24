@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Bagan Kolom di Word Menggunakan Aspose.Words
 
 Aspose.Words untuk .NET memudahkan pembuatan dan manipulasi dokumen Word secara terprogram. Contoh ini menunjukkan cara menyisipkan bagan kolom ke dalam dokumen Word hanya dengan beberapa baris kode. Dengan menggunakan API yang canggih, Anda dapat menambahkan bagan, menentukan kategori dan nilai, serta menyimpan dokumen dalam format yang diinginkan. Ikuti panduan ini untuk melihat betapa mudahnya membuat bagan profesional langsung dari aplikasi .NET Anda.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 
 1. Unduh Aspose.Words untuk .NET  
@@ -47,12 +35,3 @@ Aspose.Words untuk .NET memudahkan pembuatan dan manipulasi dokumen Word secara 
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

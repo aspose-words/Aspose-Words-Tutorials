@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تنسيق صف الجدول
 
 ## مقدمة
@@ -118,15 +112,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DocumentBuilderSetTableR
 
 ### هل هناك طريقة لتصميم الجدول باستخدام أنماط محددة مسبقًا؟
 نعم، يسمح لك Aspose.Words for .NET بتطبيق أنماط الجدول المحددة مسبقًا باستخدام `Table.Style` ملكية.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

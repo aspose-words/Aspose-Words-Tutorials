@@ -21,10 +21,6 @@ title: DOCXをTXTとして保存 – Wordの数式をLaTeXにエクスポート
 url: /ja/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を TXT として保存 – Word の数式を LaTeX にエクスポート
 
 Ever needed to **save docx as txt** but worried that your fancy equations would disappear? You're not alone. Many developers hit this snag when they try to pull plain‑text out of a Word file and still need the math in a format that downstream tools understand.
@@ -215,8 +211,3 @@ foreach (OfficeMath math in doc.GetChildNodes(NodeType.OfficeMath, true))
 ## 完全なエンドツーエンドサンプル（欠落なし）
 
 以下は **entire
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

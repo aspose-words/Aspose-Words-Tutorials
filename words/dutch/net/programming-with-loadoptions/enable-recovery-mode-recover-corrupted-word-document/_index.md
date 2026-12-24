@@ -45,10 +45,6 @@ title: Herstelmodus inschakelen – Beschadigd Word‑document herstellen
 url: /nl/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herstelmodus inschakelen – Corrupte Word‑document herstellen
 
 Heb je ooit geprobeerd een **corrupt .docx**‑bestand te openen en kreeg je alleen dat foutvenster? Het is frustrerend, vooral als het bestand weken aan werk bevat. Gelukkig biedt Aspose.Words een manier om *herstelmodus in te schakelen* zodat je kunt proberen de inhoud te redden zonder handmatig te kopiëren‑plakken.
@@ -244,8 +240,3 @@ We hebben zojuist laten zien hoe je **herstelmodus inschakelt** in Aspose.Words,
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

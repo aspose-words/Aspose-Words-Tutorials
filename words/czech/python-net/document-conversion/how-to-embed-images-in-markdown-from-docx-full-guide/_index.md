@@ -24,10 +24,6 @@ title: Jak vložit obrázky do Markdownu z DOCX – kompletní průvodce
 url: /cs/python/document-conversion/how-to-embed-images-in-markdown-from-docx-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vkládat obrázky do Markdownu z DOCX – Kompletní průvodce
 
 Už jste se někdy ptali, **jak vkládat obrázky** do Markdownu při převodu souboru DOCX? Tento průvodce vám přesně ukáže, **jak vkládat obrázky** pomocí Pythonu a Aspose.Words, a to tak, aby to fungovalo i když je zdrojový dokument částečně poškozený. Také se podíváme na **convert docx to markdown**, vysvětlíme **how to convert docx**, předvedeme **embed images as base64** a ukážeme, jak **recover corrupted docx** soubory bez potíží.
@@ -169,8 +165,3 @@ Pokud obrázky chybí, zkontrolujte:
 | **Poškozený DOCX stále vyhazuje chyby** | Nastavte `load_options.password`, pokud je soubor chráněn heslem, nebo zkuste otevřít soubor ve Wordu a znovu jej uložit. |
 | **Velmi velké obrázky způsobují obrovské soubory Markdown** | Změňte velikost obrázků před převodem nebo upravte callback tak, aby zmenšil rozměry pomocí Pillow (`PIL.Image`). |
 | **Potřebujete externí soubory obrázků místo** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

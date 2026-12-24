@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst och verifiering av signatur i Word-dokument
 
 ## Introduktion
@@ -98,7 +92,6 @@ Den här koden loopar igenom varje digital signatur i dokumentet och skriver ut 
 
 När allt är klart är det dags att köra din kod och se resultaten.
 
-
 1. Tryck på F5 eller klicka på Start-knappen i Visual Studio för att köra programmet.
 2. Om ditt dokument är digitalt signerat ser du signaturinformationen utskriven i konsolen.
 
@@ -157,14 +150,3 @@ Du kan få en tillfällig licens för Aspose.Words för .NET från [här](https:
 ### Var kan jag hitta mer dokumentation om Aspose.Words för .NET?
 
 Du hittar detaljerad dokumentation för Aspose.Words för .NET [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words for Java 掌握 Word 文件中的製表位
 
 ## 介紹
@@ -203,13 +196,3 @@ public void useDocumentBuilder() throws Exception {
 - **購買**： [購買 Aspose.Words](https://purchase.aspose.com/buy)
 - **免費試用**： [臨時許可證申請](https://releases.aspose.com/words/java/)
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

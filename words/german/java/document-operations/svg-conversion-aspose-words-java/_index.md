@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Umfassender Leitfaden zur SVG-Konvertierung mit Aspose.Words für Java: Ressourcenverwaltung und erweiterte Optionen
 
 ## Einführung
@@ -212,13 +205,3 @@ Durch Festlegen einer maximalen Bildauflösung können Sie bei SVGs mit eingebet
 
 ## Abschluss
 Diese Anleitung bietet einen umfassenden Überblick über die Konvertierung von Word-Dokumenten in SVG mit Aspose.Words für Java. Durch das Verständnis und die Anwendung dieser erweiterten Optionen können Sie hochwertige SVG-Ausgaben sicherstellen, die auf Ihre Bedürfnisse zugeschnitten sind.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

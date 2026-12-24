@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # गुण गिनाएँ
 
 ## परिचय
@@ -121,15 +115,3 @@ Aspose.Words प्रदान करता है एक [मुफ्त प�
 
 ### मैं और अधिक उदाहरण कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [.NET दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/net/) अधिक उदाहरण और विस्तृत जानकारी के लिए.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

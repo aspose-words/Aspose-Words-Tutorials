@@ -34,10 +34,6 @@ title: كيفية إنشاء مستند Word فارغ مع أشكال مجمعة
 url: /ar/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word فارغ مع أشكال مجمعة
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** يحتوي على رسومات مخصصة، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم **إدراج شكل مستطيل**، **تجميع أشكال متعددة**، و**إضافة أشكال إلى المجموعة** باستخدام Aspose.Words for .NET.
@@ -211,8 +207,3 @@ namespace GroupShapeDemo
 
 - [إدراج أشكال في مستندات Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

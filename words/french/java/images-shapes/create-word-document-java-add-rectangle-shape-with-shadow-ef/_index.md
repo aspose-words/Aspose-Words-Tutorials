@@ -25,10 +25,6 @@ title: Créer un document Word en Java – Ajouter une forme rectangulaire avec 
 url: /fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word Java – Ajouter une forme rectangulaire avec effet d’ombre
 
 Vous avez déjà eu besoin de **create word document java** et de le rendre un peu plus élégant ? Peut‑être que vous construisez un générateur de rapports et qu’une page blanche ne suffit pas. Bonne nouvelle : avec Aspose.Words for Java, vous pouvez déposer une forme rectangulaire dans un document, lui appliquer une couleur vive, et même ajouter une ombre subtile—le tout en quelques lignes de code.
@@ -206,8 +202,3 @@ Vous disposez maintenant d’une recette complète, de bout en bout, pour **crea
 Et après ? Essayez de superposer plusieurs formes, expérimentez `ShadowStyle.ETCHED` pour un rendu différent, ou combinez cela avec la génération de tableaux pour créer des rapports entièrement structurés. Les possibilités ne sont limitées que par votre imagination (et éventuellement le niveau de licence Aspose).
 
 Si vous avez rencontré des difficultés ou avez des idées d’améliorations, laissez un commentaire ci‑dessous. Bon codage, et amusez‑vous à rendre vos documents Word un peu moins fades !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

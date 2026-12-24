@@ -29,10 +29,6 @@ title: 'CMake प्रोजेक्ट बनाएं: कॉन्फ़ि
 url: /hi/python/getting-started/build-cmake-project-configure-build-test/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CMake प्रोजेक्ट बनाएं: कॉन्फ़िगर, बिल्ड और टेस्ट
 
 क्या आपने कभी सोचा है कि **build CMake project** को बिना घंटों StackOverflow खोजे कैसे बनाया जाए? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को वही समस्या आती है जब वे एक साधारण `CMakeLists.txt` से एक पुनरुत्पादनीय बिल्ड पाइपलाइन पर जाने की कोशिश करते हैं। 
@@ -158,8 +154,3 @@ cmake -E chdir "$BUILD" ctest --verbose
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
 
 - [Python और .NET में Aspose.Words संस्करण कैसे दिखाएँ – एक चरण‑दर‑चरण गाइड](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

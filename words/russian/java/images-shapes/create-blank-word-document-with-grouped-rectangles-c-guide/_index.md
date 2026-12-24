@@ -56,10 +56,6 @@ title: Создание пустого документа Word с группир
 url: /ru/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пустого документа Word с группированными прямоугольниками – руководство C#
 
 Когда‑нибудь вам нужно было **создать пустой документ Word**, который уже содержит набор фигур, но вы не знали, как их красиво сгруппировать? Вы не одиноки. Во многих сценариях отчётности или генерации шаблонов вам нужен чистый холст с парой прямоугольников, выступающих в качестве заполнителей, и вы хотите, чтобы они перемещались вместе как единое целое.
@@ -257,8 +253,3 @@ Aspose.Words абстрагирует формат файла, поэтому т
 
 - [Вставка форм в документы Word с помощью Aspose.Words для .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Создание групповой формы в документе Word с помощью Aspose.Words для .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: إنشاء مستند Word باستخدام Java – دليل إضافة 
 url: /ar/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word باستخدام Java – دليل إضافة ظل إلى الشكل
 
 هل احتجت يومًا إلى **create word document java** كود ينتج ملف DOCX مصقول دون فتح Microsoft Word؟ لست وحدك. في العديد من تطبيقات المؤسسات نحتاج إلى إنشاء تقارير، فواتير، أو شهادات بشكل فوري، وإنجاز ذلك مباشرةً من Java يوفر الوقت والتراخيص.  
@@ -193,7 +189,6 @@ public class ShadowEffectDemo {
 
 ![Create word document java with shadow shape](/images/create-word-document-java-shadow.png "create word document java example")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -201,8 +196,3 @@ public class ShadowEffectDemo {
 - [إنشاء مستند Word باستخدام Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: دليل شامل لمعالجة مستندات Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [تتبع التغييرات في مستندات Word باستخدام Aspose.Words Java: دليل كامل لتعديلات المستند](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

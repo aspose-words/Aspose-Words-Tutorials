@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porovnat pro srovnání v dokumentu Word
 
 ## Zavedení
@@ -99,15 +93,3 @@ Dokument můžete uložit pomocí `Save` metodu a revize budou ve výstupním so
 
 ### Podporuje Aspose.Words pro .NET porovnávání v jiných jazycích než v angličtině?
 Ano, Aspose.Words pro .NET podporuje porovnávání dokumentů ve více jazycích.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何将 Word 中的公式转换为 LaTeX – 保存为 TXT
 url: /zh/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Word 中的公式转换为 LaTeX – 保存为 TXT
 
 将 Word 文档中的公式转换为 LaTeX 标记是开发者在处理科学论文、电子学习内容或任何需要在 Microsoft Office 与 LaTeX 之间衔接的工作流时的常见需求。是否曾经在复制复杂的 Office Math 块后得到乱码？你并不孤单。  
@@ -198,8 +194,3 @@ class EquationConverter
 接下来，你可以进一步探索 **如何将数学公式导出为其他格式**（HTML、Markdown），或为大规模科学论文库自动化 **将 docx 保存为 txt**。加载、配置、保存的模式在各类场景中通用，尽情实验吧。
 
 还有其他想了解的场景吗？在评论区留言或在 GitHub 上找我。祝转换愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

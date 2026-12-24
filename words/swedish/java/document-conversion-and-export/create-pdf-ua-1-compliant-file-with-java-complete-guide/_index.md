@@ -40,10 +40,6 @@ title: Skapa PDF/UA‑1‑kompatibel fil med Java – Komplett guide
 url: /sv/java/document-conversion-and-export/create-pdf-ua-1-compliant-file-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF/UA‑1‑kompatibel fil med Java – Komplett guide
 
 Har du någonsin behövt **skapa PDF/UA‑1‑kompatibel fil** från ett Word‑dokument men varit osäker på vilka inställningar som måste justeras? Du är inte ensam. Tillgänglighet är ett juridiskt och etiskt krav för många branscher, och PDF/UA‑1 är ISO‑standarden som garanterar att dina PDF‑filer kan läsas av skärmläsare, hjälpmedel och efterlevnadsverktyg.
@@ -229,17 +225,10 @@ Var och en av dessa utökningar bygger på den grundteknik vi gått igenom, och 
 
 Vi har visat hur du **skapar PDF/UA‑1‑kompatibel fil** i Java med Aspose.Words, steg för steg, från projektuppsättning till slutlig verifiering. Genom att berika källdokumentet, konfigurera `PdfSaveOptions` och validera resultatet säkerställer du att dina PDF‑filer uppfyller de högsta tillgänglighetsstandarderna. Känn dig fri att justera koden, experimentera med olika Word‑källor och låt oss veta hur det fungerar för dig i kommentarerna nedan. Lycka till med kodningen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

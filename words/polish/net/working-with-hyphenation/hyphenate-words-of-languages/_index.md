@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie wyrazów w językach
 
 ## Wstęp
@@ -83,14 +77,3 @@ Tak, Aspose.Words dla .NET obsługuje zarówno .NET Framework, jak i .NET Core.
 
 ### Jak poradzić sobie z wieloma językami w jednym dokumencie?
 Możesz zarejestrować wiele słowników dzielenia wyrazów, jak pokazano w przykładzie, a Aspose.Words obsłuży je odpowiednio.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

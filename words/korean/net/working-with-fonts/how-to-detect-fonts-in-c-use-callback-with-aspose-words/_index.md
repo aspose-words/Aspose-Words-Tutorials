@@ -22,10 +22,6 @@ title: C#에서 글꼴 감지 방법 – Aspose.Words와 콜백 사용
 url: /ko/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 폰트를 감지하는 방법 – Aspose.Words와 콜백 사용
 
 프로그래밍으로 Word 문서에서 **폰트 감지 방법**이 필요했으며, 변환 후 일부 문자가 이상하게 보이는 이유가 궁금했나요? 당신만 그런 것이 아닙니다. 인보이스 생성기, 보고서 내보내기 도구, 배치 처리 파이프라인 등 많은 실제 프로젝트에서 누락된 폰트가 조용히 레이아웃 오류를 일으켜 디버깅이 어렵습니다.  
@@ -316,8 +312,3 @@ No missing fonts detected.
 ## 마무리
 
 우리는 Aspose.Words에 사용자 정의 경고 콜백을 연결하여 Word 문서에서 **폰트 감지**를 수행하는 방법을 살펴보았습니다. 이 접근 방식은 가볍고, 다음과 같은 것이 필요합니다
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

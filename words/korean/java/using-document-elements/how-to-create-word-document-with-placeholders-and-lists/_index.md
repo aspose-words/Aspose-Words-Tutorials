@@ -60,10 +60,6 @@ title: 플레이스홀더와 목록이 포함된 워드 문서 만드는 방법
 url: /ko/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자리 표시자와 목록이 포함된 Word 문서 만들기
 
 프로그램matically **Word 문서 만들기**가 필요하다면, 이 가이드가 정확히 어떻게 하는지 보여줍니다. **자리 표시자 텍스트 설정**, **목록 항목 추가**, 그리고 **SDT 사용 방법**(Structured Document Tag) 컨트롤을 Aspose.Words for .NET으로 사용하는 방법을 단계별로 안내합니다.
@@ -228,8 +224,3 @@ namespace WordSdtDemo
 - [Aspose.Words for .NET을 사용한 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words를 사용한 머리글 및 바닥글이 포함된 Word 문서 만들기](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Aspose.Words for .NET을 사용한 Word 문서에 스타일이 적용된 표 만들기](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

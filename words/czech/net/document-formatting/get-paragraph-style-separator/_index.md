@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte oddělovač stylů odstavců v dokumentu Word
-
 
 ## Zavedení
 
@@ -108,14 +101,3 @@ Podporu můžete získat od [Fórum Aspose.Words](https://forum.aspose.com/c/wor
 
 ### Mohu používat Aspose.Words zdarma?
 Aspose.Words nabízí [bezplatná zkušební verze](https://releases.aspose.com/) a také poskytuje [dočasné licence](https://purchase.aspose.com/temporary-license/) pro hodnocení.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

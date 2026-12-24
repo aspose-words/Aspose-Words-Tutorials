@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # क्षैतिज नियम के साथ वर्ड दस्तावेज़ बनाएँ
 यह उदाहरण Word दस्तावेज़ बनाने और DocumentBuilder का उपयोग करके क्षैतिज नियम जोड़ने के लिए .NET के लिए Aspose.Words के उपयोग को दर्शाता है। अपने दस्तावेज़ों को प्रभावी ढंग से फ़ॉर्मेट करने का तरीका जानने के लिए नीचे दिए गए चरणों का पालन करें।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 1. Aspose.Words स्थापित करें: Visual Studio में NuGet पैकेज मैनेजर का उपयोग करें।
    - अपना प्रोजेक्ट Visual Studio में खोलें.
@@ -35,17 +23,6 @@
    using Aspose.Words.Drawing;
    ```
 
-
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

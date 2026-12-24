@@ -64,23 +64,11 @@ og_description: Przewodnik krok po kroku, jak osadzić aktualną datę w nagłó
 og_image_alt: Zrzut ekranu pokazujący, jak wstawić dynamiczne pole DATE do nagłówka dokumentu Word przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw dynamiczną datę w nagłówku dokumentu Word przy użyciu Aspose.Words
 Ten samouczek pokazuje, jak używać klas Document i DocumentBuilder w Aspose.Words for .NET, aby wstawić dynamiczne pole DATE do głównego nagłówka dokumentu Word. Dodane pole automatycznie aktualizuje się do bieżącej daty przy każdym otwarciu dokumentu, zapewniając, że nagłówek zawsze odzwierciedla najnowszą datę. Postępuj zgodnie z kodem krok po kroku, aby dodać pole i zapisać zaktualizowany plik.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: Zastąp `HeaderFooterType.HeaderPrimary` na `HeaderFooterType.HeaderFirst` pr
 
 **Q: Czy pole DATE automatycznie aktualizuje się, gdy dokument zostanie otwarty później?**  
 A: Pole jest wstawiane tylko z przełącznikiem `\\@`, który instruuje Word, aby wyświetlał bieżącą datę przy każdym odświeżeniu pola (np. przy otwieraniu pliku lub po naciśnięciu Ctrl+Alt+F9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Simpan Word sebagai PDF di C# – Panduan Lengkap Mengonversi DOCX ke PDF
 url: /id/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai PDF di C# – Panduan Lengkap
 
 Pernah perlu **menyimpan Word sebagai PDF** dari aplikasi .NET tetapi tidak yakin bagaimana menjaga gambar mengambang berada di tempat yang tepat? Anda tidak sendirian. Banyak pengembang mengalami masalah saat mengonversi DOCX yang berisi gambar, kotak teks, atau diagram—elemen‑elemen tersebut either menghilang atau berpindah ke halaman baru.  
@@ -211,8 +207,3 @@ Ambil potongan kode ini, sesuaikan opsi sesuai kebutuhan, dan Anda akan dapat **
 Selanjutnya, Anda dapat menjelajahi **convert word pdf c#** untuk format output lain (HTML, XPS) atau menyelami fitur PDF lanjutan seperti tanda tangan digital. Kemungkinannya tak terbatas, dan pola intinya tetap sama: muat → konfigurasikan → simpan.
 
 Ada trik yang ingin Anda bagikan? Tinggalkan komentar, atau buat Pull Request di gist GitHub yang terhubung di bawah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

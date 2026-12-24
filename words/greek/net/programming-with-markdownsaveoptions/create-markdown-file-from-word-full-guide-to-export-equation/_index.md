@@ -24,10 +24,6 @@ title: Δημιουργία αρχείου markdown από το Word – Πλή�
 url: /el/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείου markdown από Word – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **create markdown file** από ένα έγγραφο Word αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε τις εξισώσεις ανέπαφες; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να **convert word markdown** και να διατηρήσουν το μαθηματικό περιεχόμενο, ειδικά όταν η πλατφόρμα-στόχος αναμένει LaTeX ή MathML.  
@@ -214,8 +210,3 @@ dotnet run mathml     # Produces MathML markdown
 ![Create markdown file example](/images/create-markdown-file.png "Screenshot of the generated markdown file showing LaTeX equations")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

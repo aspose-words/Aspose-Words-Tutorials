@@ -68,10 +68,6 @@ title: Cara mengedit catatan kaki di Java dengan Aspose.Words
 url: /id/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengedit catatan kaki di Java dengan Aspose.Words
 
 Jika Anda perlu **cara mengedit catatan kaki** dalam dokumen Word menggunakan Java, panduan ini menunjukkan alur kerja lengkap. Anda akan belajar menambahkan dash khusus, mengubah garis catatan kaki, dan mengatur perataan paragraf sehingga pemisah catatan kaki terlihat profesional.
@@ -219,8 +215,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Atur Posisi Catatan Kaki Dan Catatan Akhir](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

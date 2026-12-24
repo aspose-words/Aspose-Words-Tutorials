@@ -22,10 +22,6 @@ title: Nahrazení fontů v Aspose – Jak konfigurovat nastavení fontů v C#
 url: /cs/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Kompletní průvodce nastavením fontů
 
 Už jste někdy narazili na dokument, který najednou nahradí vaše vlastní písmo něčím generickým? To je **aspose font substitution**, který dělá svou práci – nahrazuje chybějící písma nejbližšími, které najde. Je to užitečné, ale pokud potřebujete vědět *přesně*, které písmo bylo nahrazeno, musíte využít varovný systém knihovny a nastavit fonty sami.
@@ -242,8 +238,3 @@ S tímto vzorem můžete logovat chybějící písma pro shodu, upozorňovat už
 ---  
 
 ![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

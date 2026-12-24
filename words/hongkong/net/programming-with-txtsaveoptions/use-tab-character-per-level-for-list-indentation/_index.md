@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 每級使用製表符進行列表縮排
 
 ## 介紹
@@ -133,14 +127,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseTabCharacterPerLevelForListInde
 
 ### 匯出為 PDF 或 DOCX 等其他格式時可以使用這些設定嗎？
 特定的製表符設定適用於文字檔案。對於 PDF 或 DOCX 等格式，您需要調整這些格式中的格式選項。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

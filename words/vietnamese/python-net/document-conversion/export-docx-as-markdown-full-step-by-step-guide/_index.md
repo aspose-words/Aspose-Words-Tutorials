@@ -52,10 +52,6 @@ title: Xuất docx sang markdown – Hướng dẫn chi tiết từng bước
 url: /vi/python/document-conversion/export-docx-as-markdown-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất docx thành markdown – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **export docx as markdown** nhưng luôn gặp khó khăn? Có thể bạn đã thử sao chép‑dán, chơi với các công cụ chuyển đổi trực tuyến, và vẫn gặp định dạng bị hỏng. Tin tốt là gì? Với Aspose.Words for Python bạn có thể **convert Word to markdown** trong một lời gọi duy nhất, sạch sẽ—không cần dọn dẹp thủ công.
@@ -222,8 +218,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách lưu Markdown từ Word – Hướng dẫn Python đầy đủ](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Lưu hình ảnh Word – Chuyển Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Chuyển docx sang markdown – Xuất công thức toán học sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

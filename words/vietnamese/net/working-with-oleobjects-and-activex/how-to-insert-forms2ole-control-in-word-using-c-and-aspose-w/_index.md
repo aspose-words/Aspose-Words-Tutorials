@@ -34,10 +34,6 @@ title: Cách chèn điều khiển Forms2Ole vào Word bằng C# và Aspose.Word
 url: /vi/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn điều khiển Forms2Ole vào Word bằng C# và Aspose.Words
 
 Nếu bạn cần **chèn điều khiển Forms2Ole vào Word**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng C#. Dù bạn đang xây dựng mẫu có thể điền dữ liệu hay tự động tạo biểu mẫu, giải pháp dưới đây cho phép bạn thêm một nút lệnh một cách lập trình.
@@ -208,8 +204,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to insert OLE command button in a Word document using C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [how to add activex control in Word with Aspose.Words – step‑by‑step guide](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Add Command Button to Word Document with Aspose.Words – Complete Guide](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

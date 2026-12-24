@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm và thay thế văn bản đơn giản trong Word
 
 ## Giới thiệu
@@ -123,14 +117,3 @@ Bạn có thể lặp qua nhiều tài liệu và áp dụng chức năng tìm k
 
 ### Aspose.Words có hỗ trợ các tính năng chỉnh sửa văn bản khác không?
 Có, Aspose.Words là một thư viện mạnh mẽ hỗ trợ nhiều tính năng xử lý văn bản và tài liệu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /ja/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java を使用したテーブルセルの罫線の変更方法
 
 ## はじめに
@@ -273,7 +269,6 @@ A: 公式の [Aspose.Words API ドキュメント](https://reference.aspose.com/
 
 ---
 
-
 **最終更新日:** 2026-10-17  
 **テスト環境:** Aspose.Words for Java 24.12 (執筆時点での最新)  
 **作者:** Aspose
@@ -283,11 +278,3 @@ A: 公式の [Aspose.Words API ドキュメント](https://reference.aspose.com/
 - [Aspose.Words Java フォーマットとスタイルのチュートリアル - ドキュメントを強化する](/words/java/formatting-styles/)
 - [Aspose.Words for Java による高度なドキュメント罫線: 包括的ガイド](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Aspose.Words for Java を使用してドキュメントに透かしを追加する](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

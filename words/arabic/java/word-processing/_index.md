@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة نصوص
-
 
 Aspose.Words لجافا هي مكتبة قوية ومتعددة الاستخدامات تُمكّن مطوري جافا من إنشاء مستندات مايكروسوفت وورد وتحريرها ومعالجتها وإدارتها برمجيًا. باستخدام Aspose.Words، يُمكن للمطورين تنفيذ مجموعة واسعة من مهام معالجة النصوص بسهولة، مثل إنشاء التقارير، وأتمتة إنشاء المستندات، واستخراج البيانات من الملفات.
 
@@ -53,13 +46,3 @@ Aspose.Words لجافا هي مكتبة قوية ومتعددة الاستخدا
 ### [إنشاء مخطط شعاعي وإدراجه في مستند Word باستخدام Java](./create-radial-chart-and-insert-chart-into-word-with-java/)
 
 تعلم كيفية إنشاء مخطط شعاعي وإدراجه في مستند Word باستخدام Aspose.Words لجافا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

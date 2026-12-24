@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tachado
 
 ## Introducción
@@ -85,14 +79,3 @@ Puede obtener soporte de la comunidad y expertos de Aspose en [foro de soporte](
 
 ### ¿Puedo aplicar otras opciones de formato de texto usando Aspose.Words para .NET?
 ¡Por supuesto! Aspose.Words para .NET admite una amplia gama de opciones de formato de texto, como negrita, cursiva, subrayado y más.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

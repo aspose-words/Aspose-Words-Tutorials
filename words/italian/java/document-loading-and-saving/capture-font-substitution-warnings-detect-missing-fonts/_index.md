@@ -21,10 +21,6 @@ title: Cattura avvisi di sostituzione dei font – Rileva i font mancanti
 url: /it/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cattura avvisi di sostituzione dei font – Rileva i font mancanti
 
 Ti è mai capitato di **catturare gli avvisi di sostituzione dei font** quando apri un file Word, solo per scoprire che un carattere cruciale è mancante? Non sei solo. In molti flussi di lavoro aziendali un font mancante può trasformare un report perfettamente formattato in un caos incomprensibile, e l'unico indizio che ottieni è un avviso silenzioso che la maggior parte degli sviluppatori non vede mai.
@@ -177,8 +173,3 @@ Vuoi andare oltre? Prova:
 * **Scansionare un'intera cartella** di documenti per font mancanti e produrre un report riepilogativo.
 
 Questo è tutto per ora—buon coding, e che i tuoi documenti vengano sempre visualizzati con il font corretto!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

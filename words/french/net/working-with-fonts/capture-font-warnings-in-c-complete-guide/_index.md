@@ -24,10 +24,6 @@ title: Capturer les avertissements de police dans C# – Guide complet
 url: /fr/net/working-with-fonts/capture-font-warnings-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Capturer les avertissements de police en C# – Guide complet
 
 Vous avez déjà eu besoin de **capturer les avertissements de police** lors du traitement d’un document Word ? Capturer ces avertissements est essentiel pour **détecter les polices manquantes** et s’assurer que le rendu final correspond exactement à ce que vous attendiez.  
@@ -253,8 +249,3 @@ Grâce à ce modèle, vous pouvez intégrer la validation des polices dans n’i
 - Utilisez la même approche pour capturer d’autres types d’avertissements, comme la résolution d’image ou les fonctionnalités non prises en charge.
 
 Vous avez d’autres questions sur la gestion des polices ou sur Aspose.Words en général ? Laissez un commentaire ou rejoignez les forums communautaires d’Aspose. Bon codage, et que vos documents s’affichent toujours avec les polices attendues !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

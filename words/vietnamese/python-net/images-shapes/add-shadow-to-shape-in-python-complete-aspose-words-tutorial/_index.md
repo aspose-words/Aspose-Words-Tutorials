@@ -52,10 +52,6 @@ title: Thêm Bóng Đổ cho Hình Dạng trong Python – Hướng Dẫn Toàn 
 url: /vi/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Bóng cho Hình dạng trong Python – Hướng dẫn đầy đủ Aspose.Words
 
 Bạn đã bao giờ tự hỏi làm thế nào để **thêm bóng cho hình dạng** khi tạo tài liệu với Aspose.Words cho Python chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng mẫu báo cáo, tờ rơi marketing, hay sơ đồ kỹ thuật, một bóng nhẹ nhàng có thể làm cho hình chữ nhật nổi bật và trông chuyên nghiệp hơn.  
@@ -230,8 +226,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Set Up Aspose.Words License in Python](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

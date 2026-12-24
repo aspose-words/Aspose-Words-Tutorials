@@ -46,10 +46,6 @@ title: DOCX를 Markdown으로 변환 – 수학 내보내기 포함 완전 가�
 url: /ko/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 Markdown으로 변환 – 수학 내보내기 포함 완전 가이드
 
 DOCX를 **Markdown**으로 **변환**해야 했지만 성가신 수식을 처리하는 데 어려움을 겪은 적이 있나요? 당신만 그런 것이 아닙니다. 많은 문서 파이프라인에서 Word 파일이 진실의 원천이지만 최종 결과물은 종종 LaTeX 스타일 수식을 포함한 Markdown 형태로 제공됩니다. 이 튜토리얼에서는 **수식을 내보내는 방법**을 정확히 보여드리며 **Word를 Markdown으로 저장**하는 방법을 안내합니다. 이를 통해 수동 복사‑붙여넣기 없이 깨끗하고 휴대 가능한 파일을 얻을 수 있습니다.
@@ -253,8 +249,3 @@ public class DocxToMarkdown {
 ## 관련 튜토리얼
 
 - [DOCX를 Markdown으로 변환 – Aspose.Words로 수학 방정식 LaTeX 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

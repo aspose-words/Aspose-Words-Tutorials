@@ -56,10 +56,6 @@ title: Több Word-dokumentum generálása az Aspose.Words segítségével
 url: /hu/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több Word dokumentum generálása az Aspose.Words segítségével
 
 Ha C#-ban **több Word dokumentumot** kell generálnod, az Aspose.Words egy tömör API-t biztosít, amely eltávolítja a fájlkezelés sablonkódját. Akár számlázási rendszert építesz, akár személyre szabott levelek sorozatát kell előállítanod, ez az útmutató megmutatja, hogyan **hozz létre számlákat sablonból** és **kötegelt Word fájlokat generálj** néhány kódsorral.
@@ -247,8 +243,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Combine Multiple Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [Apply Row Formatting in Word Documents with Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Skapa Word-dokument programatiskt, gruppera former i Java
 url: /sv/java/images-shapes/create-word-document-programmatically-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument programatiskt, gruppera former i Java
 
 Om du behöver **skapa Word-dokument programatiskt**, guidar den här handledningen dig genom en komplett lösning. Du kommer att se hur du **grupperar former i Word**, infogar en rektangel, ställer in dess storlek och lägger till andra former – allt med Java och Aspose.Words for Java-biblioteket.
@@ -188,8 +184,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Skapa Word-dokument Java – Lägg till rektangel med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Skapa rektangel i Word med Java – Fullständig guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Skapa gruppform i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

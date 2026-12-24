@@ -50,10 +50,6 @@ title: 從 DOCX 建立無障礙 PDF – 完整逐步指南
 url: /zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 DOCX 建立可存取的 PDF – 完整步驟指南
 
 是否曾需要 **建立可存取的 PDF**，卻不確定哪些設定才能讓螢幕閱讀器讀取？你並不孤單。在許多以合規為導向的專案中，僅將 *.docx* 轉成 PDF 並不足夠——必須告訴 PDF 引擎如何標記內容、目標的合規等級，以及如何處理水平線等視覺元素。
@@ -214,8 +210,3 @@ doc.save("plain.pdf", plainOpts);
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

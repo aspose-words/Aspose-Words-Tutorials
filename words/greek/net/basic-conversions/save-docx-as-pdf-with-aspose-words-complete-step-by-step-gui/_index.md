@@ -57,10 +57,6 @@ title: Αποθήκευση DOCX ως PDF με το Aspose.Words – Πλήρη�
 url: /el/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση DOCX ως PDF με Aspose.Words – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε DOCX ως PDF** χωρίς να χάσετε εκείνα τα δύσκολα αιωρούμενα σχήματα; Δεν είστε μόνοι. Σε πολλά εταιρικά έργα το τελικό PDF πρέπει να φαίνεται ακριβώς όπως το αρχικό αρχείο Word, συμπεριλαμβανομένων των σχημάτων, και μια γρήγορη αναζήτηση στο Google συχνά οδηγεί σε ημιτελείς απαντήσεις.  
@@ -259,8 +255,3 @@ public void ConvertDocxToPdf_ShouldCreateValidPdf()
 
 - [αποθήκευση docx ως pdf με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ील्ड कोड
 
 ## परिचय
@@ -124,14 +118,3 @@ Aspose.Words विभिन्न फ़ील्ड प्रकारों �
 ### मैं Aspose.Words के बारे में अधिक जानकारी कहां से प्राप्त कर सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण, ट्यूटोरियल और सहायता के लिए, यहां जाएं [Aspose.Words दस्तावेज़ीकरण](https://reference.aspose.com/words/net/), [पृष्ठ डाउनलोड करें](https://releases.aspose.com/words/net/), या [सहयता मंच](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 建立空白 Word 文件，內含已群組的矩形 – C# 指南
 url: /zh-hant/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立空白 Word 文件並分組矩形 – C# 指南
 
 是否曾需要 **create blank word document**（建立空白 Word 文件），但又想要裡面已經包含一組圖形，卻不確定該如何將它們好好分組？你並非唯一有此需求的人。在許多報表或範本產生的情境中，你會希望有一個乾淨的畫布，裡面放置幾個矩形作為佔位符，並且希望它們能一起移動，視為同一個單位。
@@ -235,8 +231,3 @@ Aspose.Words 抽象化了檔案格式，因此相同程式碼同時適用於 `.d
 
 - [在 Word 文件中使用 Aspose.Words for .NET 插入圖形](/words/english/net/working-with-shapes/insert-shape/)
 - [在 Word 文件中使用 Aspose.Words for .NET 建立群組圖形](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

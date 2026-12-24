@@ -51,10 +51,6 @@ url: /hi/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word टिप्पणियों को हटाना और Java में एनोटेशन प्रबंधित करना
 
 आधुनिक दस्तावेज़‑केंद्रित अनुप्रयोगों में, **Word टिप्पणियों को हटाना** जावा डेवलपर्स के लिए एक सामान्य आवश्यकता है। चाहे आप सहयोगी समीक्षा उपकरण बना रहे हों, स्वचालित फीडबैक इंजन, या केवल प्रोग्रामेटिक रूप से Word फ़ाइल को साफ़ करना चाहते हों, टिप्पणी और एनोटेशन को संभालना समय बचाता है और त्रुटियों को कम करता है। यह ट्यूटोरियल आपको आवश्यक तकनीकों—एनोटेशन जोड़ना, टिप्पणी डालना, एनोटेशन हटाना, Word टिप्पणियों को हटाना, और टिप्पणी को पूर्ण चिह्नित करना—का उपयोग करके Aspose.Words for Java लाइब्रेरी के साथ मार्गदर्शन करता है।
@@ -214,10 +210,3 @@ A: टिप्पणियों को बैच में प्रोसे�
 - [Aspose.Words के साथ Java में टिप्पणी कैसे जोड़ें](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [Aspose.Words Java के साथ Word दस्तावेज़ लोड करना: व्यापक गाइड](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose Words के साथ Word को PDF में सहेजें: चरण-दर-चरण Java गाइड](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

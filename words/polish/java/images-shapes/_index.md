@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki dotyczące obrazów i kształtów dla Aspose.Words Java
 
 Poznaj kompleksowe przewodniki krok po kroku dotyczące operacji na obrazach i kształtach przy użyciu Aspose.Words for Java. Te samouczki zawierają kompletne przykłady kodu i szczegółowe wyjaśnienia.
@@ -30,9 +24,7 @@ dziedzinie przetwarzania dokumentów integrowanie obrazów i kształtów jest kl
 
 ### [How to create a doughnut chart and insert a pie chart](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
 
-
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
-
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
@@ -41,7 +33,6 @@ dziedzinie przetwarzania dokumentów integrowanie obrazów i kształtów jest kl
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
 ### [Jak utworzyć prostokątny kształt i grupować kształty w Wordzie przy użyciu C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
-
 
 ### [Niestandardowe zapisywanie stron i obrazów w Javie z wywołaniami zwrotnymi Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Samouczek dotyczący kodu dla Aspose.Words Java
@@ -215,13 +206,3 @@ Dowiedz się, jak w C# używać niestandardowych kształtów w Wordzie, aby wsta
 - [Forum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

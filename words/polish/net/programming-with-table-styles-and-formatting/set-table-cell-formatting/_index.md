@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw formatowanie komórek tabeli
 
 ## Wstęp
@@ -132,14 +126,3 @@ Tak, możesz zmienić wyrównanie tekstu za pomocą `ParagraphFormat` własnoś�
 
 ### Czy istnieje sposób na dodanie obramowań do komórek tabeli?
 Tak, możesz dodać obramowania do komórek tabeli, ustawiając `Borders` własność `CellFormat` klasa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi contenuto utilizzando DocumentBuilder
-
 
 "Adding Content Using DocumentBuilder" è una risorsa completa che guida l'utente attraverso il processo di aggiunta di contenuti ai documenti Word utilizzando la classe DocumentBuilder della libreria Aspose.Words per .NET. I tutorial passo passo offrono istruzioni dettagliate, esempi di codice completi e spiegazioni dettagliate su come creare paragrafi, inserire testo, formattare il testo, aggiungere immagini, tabelle e altro ancora. Inoltre, questa risorsa è essenziale per gli sviluppatori che desiderano automatizzare la generazione di documenti Word utilizzando Aspose.Words per .NET e aggiungere facilmente contenuti personalizzati per soddisfare le proprie esigenze specifiche.
 
  ## Tutorial
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Inserisci una forma di regola orizzontale in un documento Word usando Aspose.Words per .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Inserisci HTML allineato in un documento Word usando Aspose.Words per .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | Titolo | Descrizione |
 | --- | --- |
@@ -52,14 +39,3 @@
 | [Sposta alla cella della tabella nel documento Word](./move-to-table-cell/) | Scopri come spostarti in una cella di tabella in un documento Word utilizzando Aspose.Words per .NET con questa guida completa passo passo. Perfetta per gli sviluppatori. |
 | [Sposta alla fine del segnalibro nel documento Word](./move-to-bookmark-end/) | Scopri come spostarti a un segnalibro in un documento Word utilizzando Aspose.Words per .NET. Segui la nostra guida dettagliata e passo passo per una manipolazione precisa dei documenti. |
 | [Sposta nel campo unione nel documento Word](./move-to-merge-field/) Scopri come passare a un campo unione in un documento Word utilizzando Aspose.Words per .NET con la nostra guida completa passo passo. Perfetta per gli sviluppatori .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

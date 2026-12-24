@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit zvýraznění písma
 
 ## Zavedení
@@ -112,14 +106,3 @@ Podporu od komunity a týmu podpory Aspose můžete získat na jejich webových 
 ### Mohu používat Aspose.Words pro .NET s jinými .NET frameworky?
 
 Ano, Aspose.Words pro .NET je kompatibilní s různými frameworky .NET, včetně .NET Core a .NET 5/6.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

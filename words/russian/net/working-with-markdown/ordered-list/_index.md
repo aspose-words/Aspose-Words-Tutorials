@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Упорядоченный список
 
 ## Введение
@@ -103,14 +97,3 @@ The `ListIndent` Метод отступает список, создавая п
 
 ### Как удалить формат списка?  
 Вы можете удалить формат списка, вызвав `ListFormat.RemoveNumbers()`. Это превратит пункты списка обратно в обычные абзацы.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

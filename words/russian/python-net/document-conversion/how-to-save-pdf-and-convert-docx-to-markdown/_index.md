@@ -34,10 +34,6 @@ title: Как сохранить PDF и конвертировать DOCX в Mar
 url: /ru/python/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить PDF и конвертировать DOCX в Markdown
 
 Если вам нужно **как сохранить PDF** из документа Word, одновременно конвертируя тот же файл в Markdown, это руководство покажет полное решение от начала до конца. Вы узнаете, как восстановить повреждённый DOCX, экспортировать встроенный Office Math в LaTeX и пометить плавающие фигуры как встроенные элементы — всё с помощью нескольких строк кода на Python.
@@ -184,8 +180,3 @@ print(f"PDF size: {os.path.getsize(pdf_path)} bytes")
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

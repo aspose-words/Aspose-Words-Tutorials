@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用節點類型
 
 ## 介紹
@@ -88,14 +82,3 @@ Console.WriteLine("The NodeType of the document is: " + type);
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更多資訊？
 
 您可以在 [文件](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

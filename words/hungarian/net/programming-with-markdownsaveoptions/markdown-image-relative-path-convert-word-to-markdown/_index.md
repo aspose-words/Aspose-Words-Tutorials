@@ -25,10 +25,6 @@ title: Markdown kép relatív útvonal – Word konvertálása Markdownra
 url: /hu/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown kép relatív útvonal – Word konvertálása markdownra
 
 Valaha szükséged volt **markdown kép relatív útvonalra**, miközben **Word-ot konvertálsz markdownra**? Nem vagy egyedül. A legtöbb fejlesztő problémába ütközik, amikor a generált Markdown egy lapos mappára mutató képeket tartalmaz, ami megtöri a relatív hivatkozási struktúrát, amit egy statikus weboldalon vagy egy GitHub repóban elvársz.
@@ -200,8 +196,3 @@ Most már van egy teljesen működő C# programod, amely **Word‑ot konvertál 
 Mi a következő lépés? Próbáld meg a generált markdown‑t egy statikus weboldalgenerátorral, például Hugo‑val vagy Jekyll‑lel feldolgozni, vagy kísérletezz a callbacktel, hogy a képeket közvetlenül Base64‑ként ágyazd be. Ha edge‑case‑ekkel találkozol – például SVG képekkel vagy szokatlanul nagy fájlokkal – nézd meg újra a „Common pitfalls” táblázatot; egy apró módosítás általában megoldja a problémát.
 
 Boldog kódolást, és legyen a markdownod mindig a megfelelő mappára mutató!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

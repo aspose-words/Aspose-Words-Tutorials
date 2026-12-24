@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフの軸の数値形式
 
 ## 導入
@@ -128,15 +122,3 @@ Aspose.Words for .NET は、開発者がプログラムによって Word 文書�
 
 ### より詳細なドキュメントはどこで見つかりますか?
 詳細な資料は、 [Aspose.Words for .NET ドキュメント ページ](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

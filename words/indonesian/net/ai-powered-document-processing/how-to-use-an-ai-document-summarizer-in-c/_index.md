@@ -54,10 +54,6 @@ title: Cara menggunakan penyaring rangkuman dokumen AI di C#
 url: /id/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan ai document summarizer di C#
 
 Jika Anda membutuhkan **ai document summarizer** untuk file .docx, panduan ini menunjukkan cara membuat ringkasan dari Word menggunakan C#. Anda akan melihat contoh lengkap yang dapat dijalankan yang bekerja dengan OpenAI atau Google, memberikan solusi **ai powered summarization** dalam hitungan menit.
@@ -323,8 +319,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

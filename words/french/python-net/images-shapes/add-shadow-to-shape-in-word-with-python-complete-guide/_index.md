@@ -55,10 +55,6 @@ title: Ajouter une ombre à une forme dans Word avec Python – Guide complet
 url: /fr/python/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une ombre à une forme dans Word avec Python – Guide complet
 
 Vous avez déjà eu besoin d'**ajouter une ombre à une forme** dans un document Word mais vous ne saviez pas par où commencer ? Dans ce tutoriel, nous vous guiderons à travers une méthode pratique pour **appliquer un effet d'ombre Word** aux fichiers en utilisant la bibliothèque Aspose.Words for Python.  
@@ -253,8 +249,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Créer une forme rectangle dans Word avec Aspose.Words – Guide étape par étape](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Créer un document Word Java – Ajouter une forme rectangle avec effet d'ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

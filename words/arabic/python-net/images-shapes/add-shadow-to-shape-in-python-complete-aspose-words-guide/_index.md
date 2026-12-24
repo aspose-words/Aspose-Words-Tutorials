@@ -55,10 +55,6 @@ title: إضافة ظل إلى الشكل في بايثون – الدليل ال
 url: /ar/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ظل إلى الشكل في Python – دليل Aspose.Words الكامل
 
 إذا كنت بحاجة إلى **إضافة ظل إلى الشكل** في مستند Word، يوضح لك هذا الدرس بالضبط كيفية القيام بذلك باستخدام Aspose.Words for Python. سواء كنت تبني مولد تقارير أو خدمة قوالب مستندات، ستتعلم كيفية إضافة ظل للشكل، تطبيق تمويه (blur) على الشكل، وضبط مظهر الظل بدقة في بضع أسطر من الشيفرة فقط.
@@ -271,8 +267,3 @@ if shape.is_group:
 
 - [إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumenteigenschaften und Metadatenverwaltung
-
 
 ## Einführung in Dokumenteigenschaften und Metadaten
 
@@ -148,14 +141,3 @@ Um vertrauliche Informationen in Metadaten zu schützen, können Sie bestimmte E
 - Nutzen Sie benutzerdefinierte Eigenschaften für zusätzlichen Kontext.
 - Überprüfen und aktualisieren Sie regelmäßig die Metadaten.
 - Schützen Sie vertrauliche Informationen in Metadaten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

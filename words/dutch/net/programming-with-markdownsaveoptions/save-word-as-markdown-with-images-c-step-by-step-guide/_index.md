@@ -22,10 +22,6 @@ title: Word opslaan als markdown met afbeeldingen – C# stap‑voor‑stap gids
 url: /nl/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # sla Word op als markdown – Volledig C#‑voorbeeld
 
 Heb je ooit **Word opslaan als markdown** nodig gehad maar wist je niet hoe je de ingesloten afbeeldingen intact kon houden? Je bent niet de enige. In veel projecten verliest de snelle‑en‑vuile conversie de afbeeldingen, waardoor je achterblijft met een kale markdown‑bestand.  
@@ -223,8 +219,3 @@ We hebben alles behandeld wat je nodig hebt om **save word as markdown** uit te 
 Vervolgens kun je **markdown export with images** verkennen voor andere formaten (HTML, PDF) of de converter integreren in een ASP.NET Core‑API die markdown on‑demand levert. Hetzelfde callback‑patroon werkt voor het extraheren van lettertypen, stylesheets, of zelfs aangepaste XML‑onderdelen—controleer gewoon `args.ResourceType` en handel dienovereenkomstig.
 
 Veel plezier met coderen, en moge je markdown altijd rijk aan afbeeldingen zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Ontbrekende lettertypen behandelen in C# met Aspose.Words – Complete gi
 url: /nl/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontbrekende lettertypen verwerken in C# met Aspose.Words – Complete gids
 
 Heb je ooit **ontbrekende lettertypen** moeten verwerken bij het laden van een Word‑document in C# en je afgevraagd waarom de output er vreemd uitziet? Je bent niet de enige. Wanneer een bronbestand een lettertype verwijst dat niet op de machine is geïnstalleerd, vervangt Aspose.Words stilletjes een ander, wat je lay‑out of branding kan breken.  
@@ -225,8 +221,3 @@ Je weet nu **hoe je ontbrekende lettertypen** in C# kunt afhandelen met Aspose.W
 Vanaf hier kun je **ontbrekende lettertypen insluiten** (`FontSettings.SubstitutionSettings`) of **automatisch downloaden van een bedrijfs‑font‑server**—beide natuurlijke uitbreidingen van het patroon dat we net hebben gebouwd.
 
 Heb je meer vragen over **Aspose.Words font warning**, **C# LoadOptions**, of **document laden met ontbrekende lettertypen**? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

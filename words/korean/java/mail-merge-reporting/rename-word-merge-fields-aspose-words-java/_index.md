@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java를 사용하여 Word 병합 필드의 이름을 바꾸는 방법: 개발자 가이드
 
 ## 소개
@@ -221,13 +214,3 @@ Aspose.Words for Java를 사용하여 Word 문서의 병합 필드 이름을 바
 - **지원하다**: [도움 받기](https://forum.aspose.com/c/words/10)
 
 이 튜토리얼을 따라 하면 Aspose.Words for Java를 사용하여 Word 문서의 병합 필드 이름을 바꾸는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

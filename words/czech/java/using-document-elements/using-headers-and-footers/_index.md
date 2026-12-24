@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání záhlaví a zápatí v Aspose.Words pro Javu
-
 
 V této komplexní příručce vás provedeme procesem práce se záhlavími a zápatími v Aspose.Words pro Javu. Záhlaví a zápatí jsou základními prvky formátování dokumentů a Aspose.Words poskytuje výkonné nástroje pro jejich vytváření a přizpůsobení vašim potřebám.
 
@@ -235,14 +228,3 @@ Ano, můžete použít `PageSetup.OddAndEvenPagesHeaderFooter` zadat různé zá
 
 ### 5. Jak začít s Aspose.Words pro Javu?
 Pro začátek navštivte [Dokumentace k Aspose.Words v Javě](https://reference.aspose.com/words/java/) pro komplexní pokyny k používání API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

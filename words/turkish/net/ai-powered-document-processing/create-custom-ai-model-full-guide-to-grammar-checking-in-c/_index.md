@@ -54,10 +54,6 @@ title: Özel AI Modeli Oluştur – C#'ta Dilbilgisi Kontrolü İçin Tam Kılav
 url: /tr/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel AI Modeli Oluştur – C#'ta Dilbilgisi Kontrolü İçin Tam Kılavuz
 
 Word belgelerinizde dilbilgisi hatalarını tespit edebilen **create custom AI model** nasıl oluşturulur hiç merak ettiniz mi? Yalnız değilsiniz. Birçok projede **check grammar with AI** ihtiyacı ortaya çıkıyor, ancak yaygın bulut hizmetleri ağır ve maliyet açısından zorlayıcı geliyor.  
@@ -282,8 +278,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [Aspose Yükleme Seçenekleri – Özel Yazı Tipi Ayarlarıyla DOCX Yükleme](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [Docx Dosyasını Markdown’a Dönüştür](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

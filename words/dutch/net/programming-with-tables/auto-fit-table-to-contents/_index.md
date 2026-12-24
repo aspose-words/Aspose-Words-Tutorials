@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisch aanpassen van de inhoudsopgave
 
 ## Invoering
@@ -109,14 +103,3 @@ Ja, maar zorg ervoor dat u over de vereiste rechten beschikt om het document te 
 
 ### Hoe weet ik of de automatische aanpassing succesvol is geweest?
 Open het opgeslagen document en controleer de tabelindeling. Deze zou zich moeten aanpassen aan de inhoud.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

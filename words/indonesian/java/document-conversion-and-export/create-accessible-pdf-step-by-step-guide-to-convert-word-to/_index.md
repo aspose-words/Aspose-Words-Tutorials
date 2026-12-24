@@ -25,10 +25,6 @@ title: Buat PDF yang Aksesibel – Panduan Langkah-demi-Langkah untuk Mengonvers
 url: /id/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Diakses – Panduan Lengkap
 
 Pernahkah Anda perlu **membuat PDF yang dapat diakses** dari dokumen Word tetapi tidak yakin pengaturan API mana yang benar‑benar menjamin kepatuhan PDF/UA? Anda tidak sendirian. Di banyak perusahaan, tim hukum akan menolak PDF yang tidak ditandai untuk aksesibilitas, meskipun tata letaknya tampak sempurna.  
@@ -204,8 +200,3 @@ Ada variasi yang ingin Anda bagikan? Mungkin Anda perlu menyematkan tanda tangan
 ![Tangkapan layar PDF yang dapat diakses dibuka di Adobe Acrobat menampilkan tag PDF/UA di properti dokumen](/images/accessible-pdf-properties.png){: .center-image alt="contoh pdf yang dapat diakses di Acrobat"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

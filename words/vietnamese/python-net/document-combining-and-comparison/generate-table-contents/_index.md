@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mục lục toàn diện cho tài liệu Word
-
 
 ## Giới thiệu về Mục lục
 
@@ -104,14 +97,3 @@ Có, bạn có thể tạo mục lục cho các tài liệu hiện có. Chỉ c�
 ### Làm thế nào để xóa mục lục khỏi tài liệu của tôi?
 
 Nếu bạn quyết định xóa mục lục, chỉ cần xóa phần có chứa mục lục. Đừng quên cập nhật số trang còn lại để phản ánh những thay đổi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

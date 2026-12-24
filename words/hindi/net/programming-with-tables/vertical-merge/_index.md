@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्टिकल मर्ज
 
 ## परिचय
@@ -124,14 +118,3 @@ doc.Save(dataDir + "WorkingWithTables.VerticalMerge.docx");
 
 ### क्या मैं मौजूदा Word दस्तावेज़ों में बदलाव करने के लिए Aspose.Words for .NET का उपयोग कर सकता हूँ?
 बिल्कुल! Aspose.Words for .NET आपको आसानी से मौजूदा Word दस्तावेज़ बनाने, संशोधित करने और प्रबंधित करने की अनुमति देता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

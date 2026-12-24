@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj pola w akapicie
 
 ## Wstęp
@@ -99,14 +93,3 @@ Ta metoda po prostu nie wprowadzi żadnych zmian, ponieważ nie ma pól do odł�
 
 ### Czy mogę cofnąć zmiany po rozłączeniu pól?
 Nie, po rozłączeniu pól i przekonwertowaniu ich na zwykły tekst nie można ich już przywrócić do postaci pól.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

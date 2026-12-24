@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abgeschnittene Ecken hinzufügen
 
 ## Einführung
@@ -106,14 +100,3 @@ Sie können zusätzliche Eigenschaften und Methoden von Aspose.Words verwenden, 
 
 ### Ist Aspose.Words mit anderen Formaten kompatibel?
 Ja, Aspose.Words unterstützt mehrere Dokumentformate, darunter DOCX, PDF, HTML und mehr.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

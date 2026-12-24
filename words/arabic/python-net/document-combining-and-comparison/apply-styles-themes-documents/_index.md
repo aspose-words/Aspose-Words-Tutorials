@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق الأنماط والموضوعات لتحويل المستندات
-
 
 ## مقدمة عن الأنماط والموضوعات
 
@@ -118,14 +111,3 @@ header.paragraph_format.style = style
 ### هل من الممكن مسح التنسيق من مستندي؟
 
 نعم، يمكنك بسهولة إزالة التنسيقات والأنماط باستخدام `clear_formatting()` الطريقة التي توفرها Aspose.Words لـ Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

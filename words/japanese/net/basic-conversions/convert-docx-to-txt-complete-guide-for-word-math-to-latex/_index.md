@@ -21,10 +21,6 @@ title: docx を txt に変換 – Word の数式から LaTeX への完全ガイ�
 url: /ja/net/basic-conversions/convert-docx-to-txt-complete-guide-for-word-math-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to txt – Full C# Tutorial
 
 Word 文書から **docx を txt に変換** したいけど、数式を可読なまま残す方法が分からない…という経験はありませんか？同じ壁にぶつかる開発者は多いです。朗報です！数行の C# と適切な保存オプションさえあれば、*Word からのプレーンテキスト* を取得できるだけでなく、数式を LaTeX としてエクスポートできます。
@@ -190,8 +186,3 @@ class DocxToTxtConverter
 ### TL;DR
 
 C# で **docx を txt に変換** する方法、特に **convert word math** を LaTeX に変換する重要な手順が分かりました。解決策は単体で完結し、最新の Aspose.Words ライブラリで動作し、エンコーディングやテーブルレイアウトといった一般的な課題にも対応しています。エクスポートモードやエンコーディングを変えて実験したり、より大規模な自動化パイプラインに組み込んだりしてみてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

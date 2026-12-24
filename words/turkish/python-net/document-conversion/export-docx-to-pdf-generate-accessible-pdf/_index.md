@@ -34,10 +34,6 @@ title: docx'i pdf'ye aktar – erişilebilir PDF oluştur
 url: /tr/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i pdf'e dışa aktar – erişilebilir PDF oluştur
 
 Eğer **docx'i pdf'e dışa aktarmak** ve belgeyi tamamen erişilebilir tutmak istiyorsanız, bu kılavuz eksiksiz bir çözüm sunar. PDF/A‑1a ve PDF/UA standartlarına uygun erişilebilir bir PDF nasıl oluşturulacağını öğrenecek ve ekran okuyucu kullanıcıları için word to pdf erişilebilirliğini sağlayacaksınız.
@@ -149,8 +145,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [DOCX'ten Erişilebilir PDF Oluştur – Tam Kılavuz](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [C#'ta Erişilebilir PDF Oluştur – PDF Erişilebilirlik Öğreticisi](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

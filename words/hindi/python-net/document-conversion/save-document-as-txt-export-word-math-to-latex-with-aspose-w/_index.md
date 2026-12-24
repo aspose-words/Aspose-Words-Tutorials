@@ -24,10 +24,6 @@ title: दस्तावेज़ को TXT के रूप में सह�
 url: /hi/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ को TXT के रूप में सहेजें – Aspose.Words के साथ Word Math को LaTeX में निर्यात करें
 
 क्या आपको कभी **दस्तावेज़ को txt के रूप में सहेजने** की ज़रूरत पड़ी, लेकिन आप चिंतित थे कि आपके Office Math समीकरण गड़बड़ हो जाएंगे? आप अकेले नहीं हैं। कई डेवलपर्स को *Word को txt में बदलने* की कोशिश करते समय यह समस्या आती है कि समीकरण पढ़ने योग्य न रहें। अच्छी खबर? Aspose.Words for Python की मदद से आप इन समीकरणों को साफ़ LaTeX के रूप में निर्यात कर सकते हैं, जिससे प्राप्त टेक्स्ट फ़ाइल मानव‑मित्र और आगे की प्रोसेसिंग के लिए तैयार हो जाती है।
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 ![Saving a Word document as a TXT file with LaTeX math export](https://example.com/images/save-doc-txt-latex.png "Image showing the output.txt file with LaTeX equations after conversion – save document as txt")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

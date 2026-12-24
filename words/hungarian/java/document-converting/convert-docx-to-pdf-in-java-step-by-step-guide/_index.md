@@ -23,10 +23,6 @@ title: DOCX konvertálása PDF-re Java-ban – Lépésről lépésre útmutató
 url: /hu/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása PDF‑re Java‑ban – Teljes útmutató
 
 Valaha is szükséged volt **DOCX PDF‑re konvertálásra** egy Java alkalmazáson belül, és azon tűnődtél, miért hagyják ki a példák mindig a lebegő alakzatok nehéz részét? Nem vagy egyedül. Sok valós projektben a `doc.save("out.pdf")` egyszerű hívása eldobja a képeket, szövegdobozokat vagy diagramokat a folyamatból, így a PDF hibásnak tűnik.  
@@ -158,8 +154,3 @@ Most bemutattuk egy **teljes, vég‑től‑végig tartó módot a DOCX PDF‑re
 Innen tovább felfedezheted a **programozott PDF‑generálás** lehetőségeit – vízjelek hozzáadása, PDF titkosítása, vagy több dokumentum egyetlen fájlba egyesítése. Ugyanez a minta minden Java‑alapú dokumentumkonverziós csővezetékben működik.
 
 További kérdésed van a **Word PDF‑re mentésével** kapcsolatban, vagy segítségre van szükséged a konverzió egyedi esethez való finomhangolásához? Hagyj egy megjegyzést alább, vagy nézd meg az Aspose.Words Java API dokumentációját a mélyebb részletekért. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

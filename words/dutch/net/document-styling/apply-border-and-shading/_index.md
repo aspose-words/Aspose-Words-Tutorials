@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Randen en arcering toepassen op een alinea in Aspose.Words
 Met Aspose.Words voor .NET kunnen ontwikkelaars programmatisch Word-documenten met een rijke opmaak maken. Dit voorbeeld laat zien hoe u met Aspose.Words randen en arcering aan een alinea in een Word-document kunt toevoegen. U leert hoe u dubbele randen en diagonale kruisarcering met aangepaste kleuren kunt instellen voor een elegante en professionele uitstraling. Het meegeleverde C#-codefragment vereenvoudigt het implementatieproces, waardoor het een ideale oplossing is voor ontwikkelaars die de esthetiek van documenten programmatisch willen verbeteren.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 
 1. Download Aspose.Words voor .NET  
@@ -39,16 +27,6 @@ Met Aspose.Words voor .NET kunnen ontwikkelaars programmatisch Word-documenten m
    using Aspose.Words.Drawing;
    ```  
 
-
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

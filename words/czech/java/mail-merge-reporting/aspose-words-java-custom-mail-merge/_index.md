@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí hromadné korespondence s vlastními zdroji dat v Aspose.Words pro Javu
 
 ## Zavedení
@@ -260,13 +253,3 @@ Jste připraveni vytvářet sofistikované dokumenty? Začněte integrací Aspos
    - Je to implementace `IMailMergeDataSource` což vám umožňuje používat vlastní objekty Java pro hromadnou korespondenci v Aspose.Words.
 2. **Jak mám zpracovat vnořené datové struktury v hromadné poště?**
    - Použijte `getChildDataSource` metodu ve vašich třídách zdrojů dat pro efektivní správu hierarchických vztahů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

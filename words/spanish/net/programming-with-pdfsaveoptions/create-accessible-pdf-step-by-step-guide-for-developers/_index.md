@@ -22,10 +22,6 @@ title: Crear PDF accesible – Guía paso a paso para desarrolladores
 url: /es/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF accesible – Tutorial completo en C#
 
 ¿Alguna vez te has preguntado cómo **crear PDF accesibles** sin pasar horas revisando especificaciones? No estás solo. Muchos desarrolladores necesitan **hacer PDF accesibles** para usuarios de lectores de pantalla, pero las API a menudo parecen un laberinto.  
@@ -221,8 +217,3 @@ A partir de aquí podrías explorar:
 Pruébalo, rompe algunos PDFs y observa lo rápido que puedes lograr que pasen las comprobaciones PDF/UA. Si encuentras algún obstáculo, los mensajes de error de `PdfValidator` suelen ser muy claros—solo sigue la guía y volverás a estar en marcha.
 
 **¿Listo para elevar tu pipeline de documentos?** Deja un comentario con tu caso de uso, o comparte un fragmento de un PDF complicado que estés intentando hacer accesible. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

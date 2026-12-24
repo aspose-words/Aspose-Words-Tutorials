@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mục lục Thế hệ
 
 ## Giới thiệu
@@ -42,7 +36,6 @@ Thực hiện theo các bước sau để tạo mục lục động trong tài l
 
 Bước đầu tiên là tạo một tài liệu mới và sử dụng `DocumentBuilder` lớp để thao tác nó.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Bước 2: Chèn Mục lục
 
 Bây giờ, chúng ta hãy chèn Mục lục vào đầu tài liệu.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Bước 3: Thêm Tiêu đề để Điền vào Mục lục
 
 Để điền mục lục, bạn cần thêm các đoạn văn có kiểu tiêu đề.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 Để thể hiện mức độ mục lục, hãy bao gồm các tiêu đề lồng nhau.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 Trường TOC phải được cập nhật để hiển thị các tiêu đề mới nhất.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Bước 6: Lưu tài liệu
 
 Cuối cùng, lưu tài liệu theo định dạng mong muốn.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Có, TOC sẽ xuất hiện trong PDF nếu bạn lưu tài liệu ở định d
 
 ### Tôi có thể tìm thêm tài liệu ở đâu?
 Kiểm tra các [Tài liệu Aspose.Words cho Java](https://reference.aspose.com/words/java/) để biết thêm ví dụ và thông tin chi tiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

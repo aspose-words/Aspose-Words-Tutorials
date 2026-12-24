@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία ολοκληρωμένου πίνακα περιεχομένων για έγγραφα Word
-
 
 ## Εισαγωγή στον Πίνακα Περιεχομένων
 
@@ -104,14 +97,3 @@ def generate_table_of_contents(document_path):
 ### Πώς μπορώ να αφαιρέσω τον πίνακα περιεχομένων από το έγγραφό μου;
 
 Αν αποφασίσετε να καταργήσετε τον πίνακα περιεχομένων, απλώς διαγράψτε την ενότητα που περιέχει τον πίνακα περιεχομένων. Μην ξεχάσετε να ενημερώσετε τους υπόλοιπους αριθμούς σελίδων ώστε να αντικατοπτρίζουν τις αλλαγές.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

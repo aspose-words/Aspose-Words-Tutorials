@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera fält i stycke
 
 ## Introduktion
@@ -99,14 +93,3 @@ Metoden kommer helt enkelt inte att göra några ändringar, eftersom det inte f
 
 ### Kan jag återställa ändringarna efter att jag har kopplat bort fälten?
 Nej, när fält har tagits bort från länken och konverterats till vanlig text kan du inte återställa dem till fält.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

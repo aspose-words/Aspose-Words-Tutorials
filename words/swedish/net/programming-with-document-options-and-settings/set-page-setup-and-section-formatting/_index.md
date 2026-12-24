@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in sidinställningar och sektionsformatering
 
 ## Introduktion
@@ -107,15 +101,3 @@ Du kan få en gratis provperiod från [Aspose-utgåvorsida](https://releases.asp
 ### Var kan jag hitta support för Aspose.Words för .NET?
 
 För stöd kan du besöka [Aspose.Words supportforum](https://forum.aspose.com/c/words/8) där du kan ställa frågor och få hjälp från communityn och Aspose-utvecklare.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

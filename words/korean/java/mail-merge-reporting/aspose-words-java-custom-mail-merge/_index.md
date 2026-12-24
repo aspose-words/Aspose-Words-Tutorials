@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java에서 사용자 정의 데이터 소스를 사용한 메일 병합 마스터링
 
 ## 소개
@@ -260,13 +253,3 @@ Aspose.Words for Java를 활용하여 사용자 지정 데이터 소스를 사�
    - 이것은 구현입니다 `IMailMergeDataSource` Aspose.Words에서 메일 병합을 위해 사용자 정의 Java 객체를 사용할 수 있습니다.
 2. **메일 병합에서 중첩된 데이터 구조를 어떻게 처리합니까?**
    - 사용하세요 `getChildDataSource` 데이터 소스 클래스에서 계층적 관계를 효과적으로 관리하는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

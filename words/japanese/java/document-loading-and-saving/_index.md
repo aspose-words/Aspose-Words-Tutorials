@@ -9,12 +9,6 @@ url: /ja/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から画像を保存 – ドキュメントの読み込みと保存
 
 Aspose.Words for Java は、Word ドキュメントから **画像を保存** することを簡単にし、強力な読み込みおよび保存機能も提供します。このガイドでは、画像の抽出方法、さまざまなドキュメントタイプの読み込み方法、PDF、HTML などの形式で作業を保存する方法を、明確なステップバイステップの説明とともに紹介します。
@@ -210,11 +204,3 @@ Aspose.Words for Java の多様性を探り、さまざまな形式でドキュ�
 **最終更新日:** 2025-12-19  
 **テスト環境:** Aspose.Words for Java 24.12 (latest)  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

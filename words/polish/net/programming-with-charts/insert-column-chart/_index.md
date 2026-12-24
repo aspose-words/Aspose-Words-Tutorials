@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw wykres kolumnowy do dokumentu Word
 
 ## Wstęp
@@ -94,16 +88,3 @@ Tak, Aspose.Words for .NET umożliwia zapisywanie dokumentów z wykresami w ró�
 
 ### Gdzie mogę uzyskać dalszą pomoc lub wsparcie dotyczące Aspose.Words dla .NET?
 Aby uzyskać dalszą pomoc, odwiedź stronę [Aspose.Words dla forum .NET](https://forum.aspose.com/c/words/8) lub skontaktuj się z pomocą techniczną Aspose.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

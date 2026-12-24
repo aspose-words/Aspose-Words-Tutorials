@@ -44,10 +44,6 @@ title: .NETでフォントをロードする方法 – フォント設定と警�
 url: /ja/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でフォントをロードする方法 – フォント設定と警告
 
 髪の毛が抜けるほど苦労せずに .NET ドキュメントで **フォントをロードする方法** を知りたくありませんか？ あなただけではありません。欠損したグリフ、黙って行われるフォント代替、そして暗号のような警告が、シンプルなレポートジェネレータを悪夢に変えることがあります。  
@@ -245,8 +241,3 @@ Loaded font sources:
 
 - [Set Fonts Folders System And Custom Folder](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

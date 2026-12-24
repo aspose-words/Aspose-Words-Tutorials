@@ -51,10 +51,6 @@ title: How to load markdown document in Java with custom import options
 url: /java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to load markdown document in Java with custom import options
 
 If you need to **load markdown document** while keeping specific formatting, this guide shows you a concise, production‑ready solution. By configuring a `LoadOptions` instance you can control how underline styling and other features are imported from the source file.
@@ -200,17 +196,10 @@ From here you can explore additional flags such as `setImportTables`, combine th
 * Explore the full list of `LoadOptions` properties to fine‑tune markdown parsing.  
 * Integrate error handling and logging for production‑grade applications.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load markdown underline in Java – complete programming guide](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

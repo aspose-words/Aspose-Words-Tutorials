@@ -7,24 +7,12 @@ keywords: [Aspose.Words for .NET, append content, prepend content, Word document
 url: /net/document-sections/append-section-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Append and Prepend Content in Word Documents
 
 Aspose.Words for .NET is a powerful library for creating, manipulating, and transforming Word documents in .NET applications. This example demonstrates how to append and prepend content from one section to another in a Word document. By using simple and intuitive APIs, you can manipulate sections, merge content, and perform advanced document editing tasks seamlessly. Whether you're building automation workflows or custom document editors, Aspose.Words simplifies your development process.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions  
 
 To use Aspose.Words for .NET, follow these steps:  
@@ -53,16 +41,6 @@ To use Aspose.Words for .NET, follow these steps:
      ```  
    - For evaluation or testing, you can request a [free temporary license](https://purchase.aspose.com/temporary-license/).  
 
-
 ## Also See
 [Aspose.Word for .NET Documentation](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET References](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

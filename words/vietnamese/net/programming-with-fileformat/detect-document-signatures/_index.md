@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện chữ ký số trên tài liệu Word
 
 ## Giới thiệu
@@ -112,15 +106,3 @@ Bạn có thể tìm thấy tài liệu toàn diện tại [Trang tài liệu As
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Words dành cho .NET không?
 
 Có, bạn có thể nhận được sự hỗ trợ từ [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

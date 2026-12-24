@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenteigenschappen en metagegevensbeheer
-
 
 ## Inleiding tot documenteigenschappen en metagegevens
 
@@ -148,14 +141,3 @@ Om gevoelige informatie in metagegevens te beschermen, kunt u specifieke eigensc
 - Gebruik aangepaste eigenschappen voor extra context.
 - Controleer en actualiseer metagegevens regelmatig.
 - Bescherm gevoelige informatie in metadata.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

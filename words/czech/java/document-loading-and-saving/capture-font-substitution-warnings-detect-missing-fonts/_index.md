@@ -21,10 +21,6 @@ title: Zachytit varování o nahrazení písma – Detekovat chybějící písma
 url: /cs/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachycení varování o nahrazení písma – Detekce chybějících písem
 
 Už jste někdy potřebovali **zachytit varování o nahrazení písma** při otevírání souboru Word a zjistili, že chybí klíčové písmo? Nejste v tom sami. V mnoha podnikových pracovních postupech může chybějící písmo proměnit perfektně naformátovanou zprávu v nečitelný chaos a jedinou stopu, kterou dostanete, je tiché varování, které většina vývojářů nikdy nevidí.
@@ -177,8 +173,3 @@ Chcete jít dál? Vyzkoušejte:
 * **Prohledání celé složky** dokumentů pro chybějící písma a vytvoření souhrnné zprávy.
 
 To je prozatím vše – šťastné programování a ať se vaše dokumenty vždy zobrazují se správným písmem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Εξαγωγή DOCX σε PDF – Πλήρης Οδηγός για τη Δ
 url: /el/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή DOCX σε PDF – Πλήρης Οδηγός για Δημιουργία Προσβάσιμων PDF
 
 Έχετε ποτέ χρειαστεί να εξάγετε DOCX σε PDF και αναρωτηθήκατε αν το αποτέλεσμα θα περάσει τους ελέγχους προσβασιμότητας; Δεν είστε οι μόνοι. Σε πολλές επιχειρήσεις το PDF πρέπει να είναι συμβατό με PDF/UA 2.0, αλλιώς το έγγραφο αποτυγχάνει στην νομική αξιολόγηση. Αυτό το tutorial σας δείχνει **ακριβώς πώς να μετατρέψετε ένα αρχείο Word σε προσβάσιμο PDF** χρησιμοποιώντας το Aspose.Words for .NET, και γιατί κάθε ρύθμιση έχει σημασία.
@@ -235,8 +231,3 @@ options.Compliance = PdfCompliance.PdfA1b; // or omit entirely
 - Αυτοματοποίηση επαλήθευσης PDF με το εργαλείο γραμμής εντολών **PAC 3**  
 
 Δοκιμάστε το, προσαρμόστε τις επιλογές ώστε να ταιριάζουν στο περιβάλλον σας, και σύντομα θα παράγετε PDF που περνούν και τις νομικές επιθεωρήσεις και τις προσδοκίες των χρηστών. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: كيفية استعادة ملفات DOCX وتحويلها إلى Markdow
 url: /ar/python/document-conversion/how-to-recover-docx-and-convert-to-markdown-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة DOCX وتحويله إلى Markdown و PDF
 
 هل تساءلت يومًا **how to recover docx** عن الملفات التي ترفض الفتح؟ ربما لديك تقرير تالف على الخادم وتحتاج إلى استخراج المحتوى قبل انتهاء المهلة. الخبر السار هو أنه باستخدام Aspose.Words for Python يمكنك ليس فقط إنقاذ DOCX المكسور بل أيضًا تحويله إلى Markdown نظيف أو PDF مصقول – كل ذلك في بضع أسطر من الشيفرة.
@@ -171,15 +167,8 @@ print(f"PDF saved to {pdf_output}")
 
 فيما يلي السكربت الكامل الجاهز للتنفيذ والذي يدمج جميع الخطوات التي تم مناقشتها. استبدل `YOUR_DIRECTORY` بالمسار الذي توجد فيه ملفاتك.
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [استعادة DOCX تالف وتحويل Word إلى Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

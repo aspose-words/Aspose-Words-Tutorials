@@ -47,10 +47,6 @@ title: C#로 Word에서 도형 숨기기 – 단계별 가이드
 url: /ko/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 도형 숨기기 – 완전 C# 튜토리얼
 
 Word 파일에서 **도형을 숨기는 방법**을 수동으로 삭제하지 않고 궁금해 본 적 있나요? 여러분만 그런 것이 아닙니다. 많은 자동화 보고 시나리오에서 레이아웃을 맞추기 위해 자리표시 그래픽을 유지하되 최종 PDF 또는 DOCX에 표시되지 않도록 하고 싶을 때가 있습니다.  
@@ -216,16 +212,9 @@ Aspose.Words for .NET을 사용해 Word 문서에서 **도형을 숨기는 방�
 
 코딩을 즐기시고, Word 파일을 깔끔하고 전문적으로 유지하시길 바랍니다!
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 확장하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

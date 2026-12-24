@@ -25,10 +25,6 @@ title: Árnyékhatás alkalmazása egy alakzatra C#‑ban – Lépésről lépé
 url: /hu/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Árnyékhatás alkalmazása alakzatra C#‑ban – Lépésről‑lépésre útmutató
 
 Ha **árnyékhatást szeretnél alkalmazni egy alakzatra C#‑ban**, jó helyen vagy. Kíváncsi vagy már arra, hogyan *adj árnyékot egy alakzathoz* anélkül, hogy végtelen dokumentációt kellene átböngészni? Ez az útmutató egy azonnal futtatható megoldást nyújt, elmagyarázza, miért fontos minden sor, és megmutatja, hogyan állíthatod be az átlátszóságot és a színt, hogy az árnyék pontosan úgy nézzen ki, ahogy elképzeled.
@@ -241,8 +237,3 @@ Amikor megnyitod a mentett dokumentumot, az első alakzat **piros, félig átlá
 ## Összegzés
 
 Most már tudod, hogyan **alkalmazz árnyékhatást** egy alakzatra C#‑ban az Aspose.Words segítségével, és már ismered a **add shadow to shape**, **change shadow transparency**, valamint a **how to change shadow color** módszereket is. A teljes példa egy gyakorlati munkafolyamatot mutat be, és elmagyarázza minden lépés mögötti logikát.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

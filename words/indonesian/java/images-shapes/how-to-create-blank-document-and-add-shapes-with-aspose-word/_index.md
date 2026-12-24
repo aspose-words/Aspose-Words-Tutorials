@@ -38,10 +38,6 @@ title: Cara membuat dokumen kosong dan menambahkan bentuk dengan Aspose.Words di
 url: /id/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen kosong dan menambahkan bentuk dengan Aspose.Words di C#
 
 Jika Anda perlu **membuat dokumen kosong** dan mengisinya dengan grafik, panduan ini menunjukkan cara melakukannya secara tepat. Anda akan melihat cara **menyisipkan bentuk persegi panjang**, menambahkan objek gambar lainnya, dan kemudian **mengelompokkan beberapa bentuk** sehingga berperilaku sebagai satu unit.
@@ -189,8 +185,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Sisipkan Bentuk dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Buat dokumen Word kosong dengan Aspose.Words – Panduan Langkah demi Langkah](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

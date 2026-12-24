@@ -66,10 +66,6 @@ title: Wie man eine Form in Word mit C# und Aspose.Words ausblendet
 url: /de/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Formen in Word mit C# und Aspose.Words ausblendet
 
 Wenn Sie eine Form in Word ausblenden müssen, dabei aber die Form in der Dokumentstruktur erhalten wollen, zeigt Ihnen dieses Tutorial genau, wie das geht. Mit Aspose.Words für .NET können Sie eine Rechteck‑Form einfügen, ausblenden und dennoch ihre Position für die spätere Verarbeitung beibehalten.
@@ -262,8 +258,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Formen in Word‑Dokumenten mit Aspose.Words für .NET einfügen](/words/english/net/working-with-shapes/insert-shape/)
 - [Gruppenform in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

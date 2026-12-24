@@ -24,10 +24,6 @@ title: Конвертировать docx в txt – экспортироват
 url: /ru/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать docx в txt – экспорт уравнений Word в LaTeX
 
 Когда‑то вам нужно было **конвертировать docx в txt**, но вы боялись, что ваши изящные уравнения превратятся в нечитаемый мусор? Вы не одиноки. Многие разработчики сталкиваются с тем, что встроенная функция Word «Сохранить как текстовый файл» удаляет Office Math, оставляя лишь заполнители.
@@ -214,8 +210,3 @@ class Program
 Теперь, когда вы умеете **экспортировать уравнения из Word**, можно двигаться дальше: передать полученный `.txt` в генератор статических сайтов, обработать через Pandoc для создания PDF или импортировать в Jupyter‑ноутбук для научных отчётов. Возможности безграничны, а представленный код — надёжный фундамент.
 
 Есть вопросы о **конвертации уравнений Word в LaTeX** или нужна помощь с другим форматом файлов? Оставляйте комментарий, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

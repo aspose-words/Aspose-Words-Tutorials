@@ -30,10 +30,6 @@ title: Register Warning Callback using Aspose.Words for Java API – Complete Pr
 url: /java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Register Warning Callback in Aspose.Words for Java – Complete Programming Guide
 
 Ever needed to **register warning callback** in Java but weren’t sure how to catch missing font issues? You’re not alone. When documents rely on custom typefaces, silent font substitutions can ruin layout, and the only reliable way to spot them is by listening for warnings. In this guide we’ll walk through a practical solution that not only **registers a warning callback** but also **detects missing fonts** before they silently break your output.
@@ -235,12 +231,5 @@ Happy coding, and may your PDFs always render exactly as intended!
 
 ## Related Tutorials
 
-- [Capture Font Substitution Warnings in Aspose.Words for Java – Complete Guide]({{< relref "java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/_index.md" >}})
-- [Warning Callback In Word Document]({{< relref "net/programming-with-loadoptions/warning-callback/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Capture Font Substitution Warnings in Aspose.Words for Java – Complete Guide](../../document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Warning Callback In Word Document](../../../net/programming-with-loadoptions/warning-callback/)

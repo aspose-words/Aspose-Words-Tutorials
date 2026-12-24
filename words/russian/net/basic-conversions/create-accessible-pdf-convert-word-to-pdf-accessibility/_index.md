@@ -24,19 +24,6 @@ title: Создать доступный PDF – Конвертироват�
 url: /ru/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/
 ---
 
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание доступного PDF – Конвертация Word в PDF с доступностью
 
 Когда‑нибудь вам нужно было **create accessible PDF** из Word‑файла, но вы не были уверены, какие настройки действительно имеют значение? Вы не одиноки. Многие разработчики смотрят на `docx` и задаются вопросом, почему полученный PDF не проходит проверки скрин‑ридеров. Хорошая новость? С несколькими строками C# и правильными параметрами сохранения вы можете **convert Word to PDF**, **export docx as PDF**, и **add accessibility to PDF** в одном плавном процессе.
@@ -186,8 +173,3 @@ A: Абсолютно. Aspose.Words поддерживает .NET Standard 2.0+,
 
 **Q: Что делать, если нужно конвертировать много файлов пакетно?**  
 A: Оберните логику в a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

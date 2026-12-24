@@ -54,10 +54,6 @@ title: Tạo tài liệu Word trống bằng Java – Hướng dẫn đầy đ�
 url: /vi/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu Word Trống bằng Java – Hướng dẫn đầy đủ Aspose.Words
 
 Bạn đã bao giờ tự hỏi **cách tạo tài liệu Word trống** một cách lập trình đồng thời kiểm soát khả năng hiển thị của các hình dạng chưa? Bạn không phải là người duy nhất. Cho dù bạn cần một canvas sạch cho mẫu báo cáo hoặc đang xây dựng một công cụ mail‑merge, việc bắt đầu với một tài liệu trống là bước đầu tiên cho bất kỳ dự án tự động hoá Word nào.
@@ -234,8 +230,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Tạo Tài liệu Word Java – Thêm Hình Chữ Nhật với Hiệu Ứng Bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Hướng dẫn toàn diện về Xử lý Tài liệu Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

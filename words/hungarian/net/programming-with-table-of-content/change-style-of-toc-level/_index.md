@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomjegyzék stílusának módosítása Word dokumentumban
 
 ## Bevezetés
@@ -89,14 +83,3 @@ Nem, az Aspose.Words for .NET használatához nem szükséges telepíteni a Micr
 
 ### Hol találok további dokumentációt az Aspose.Words for .NET-ről?
 Részletesebb dokumentációt találhat [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

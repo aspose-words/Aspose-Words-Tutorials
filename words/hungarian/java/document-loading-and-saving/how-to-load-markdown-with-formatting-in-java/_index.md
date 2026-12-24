@@ -35,10 +35,6 @@ title: Hogyan töltsük be a markdown-t formázással Java-ban
 url: /hu/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be markdown-t formázással Java-ban
 
 Ha **hogyan töltsünk be markdown-t** a vizuális stílusok megőrzése mellett, ez a bemutató egy azonnal futtatható megoldást nyújt. Megmutatja pontosan, hogyan **olvassuk be a markdown-t formázással**, például aláhúzott szöveggel, hogy a megjelenített dokumentum megegyezzen az eredeti forrással.
@@ -238,8 +234,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan töltsünk be markdown dokumentumot Java-ban egyedi importálási beállításokkal](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [Hogyan olvassunk és töltsünk be egy Markdown fájlt Java-ban az Aspose.Words segítségével](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [Hogyan töltsünk be Markdown-t Java-ban – Teljes útmutató](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

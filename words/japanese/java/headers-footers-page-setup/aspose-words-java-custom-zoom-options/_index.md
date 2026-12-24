@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java をマスターする: カスタムズームと表示オプションの包括的なガイド
 
 ## 導入
@@ -243,13 +236,3 @@ public class FeatureDisplayPageBoundaries {
 
 ## 結論
 このガイドでは、Aspose.Words for Java を使用して、ズーム率のカスタマイズ、ズームタイプの設定、背景図形やページ境界などの視覚要素の管理を行う方法を学習しました。これらの機能により、プログラムによってドキュメントの見栄えを向上させることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Jak nastavit rozlišení při převodu docx na markdown
 url: /cs/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit rozlišení při převodu docx na markdown
 
 Už jste někdy potřebovali **convert docx to markdown**, ale nebyli jste si jisti, která knihovna dokáže zvládnout rovnice, obrázky a formátování bez bolesti hlavy? Nejste v tom sami. V mnoha projektech—statických generátorů stránek, dokumentačních pipeline nebo prostého přesunu obsahu do formátu přátelského k verzovacímu systému—je převod souboru Word na čistý Markdown častým požadavkem.
@@ -250,11 +246,3 @@ A: Export LaTeX pro Office Math je podporován od verze 22.9; nejnovější verz
 - [Jak převést Docx na Markdown pomocí Aspose Words pro Java](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Převod Docx na Markdown export rovnic do LaTeXu s](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Převod Docx na Markdown Java průvodce s extrakcí obrázků](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الفقرات في مستند Word
 
 ## مقدمة
@@ -116,14 +110,3 @@ Aspose.Words for .NET عبارة عن واجهة برمجة تطبيقات قو�
 
 ### أين يمكنني العثور على مزيد من الوثائق والدعم التفصيلي؟
 يمكنك الوصول إلى الوثائق التفصيلية [هنا](https://reference.aspose.com/words/net/) وطلب الدعم [هنا](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

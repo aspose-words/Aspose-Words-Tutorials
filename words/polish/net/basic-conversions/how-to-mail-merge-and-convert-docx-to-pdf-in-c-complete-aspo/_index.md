@@ -56,10 +56,6 @@ title: Jak przeprowadzić scalanie korespondencji i konwertować DOCX do PDF w C
 url: /pl/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać scalanie korespondencji i konwertować DOCX do PDF w C# – Kompletny przewodnik Aspose
 
 Zastanawiałeś się kiedyś **jak wykonać scalanie korespondencji** szablonu Word i następnie przekształcić wynik w PDF bez żonglowania wieloma bibliotekami? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebują zarówno dynamicznego dokumentu (dzięki scalaniu korespondencji) **i** czystego wyjścia PDF dla systemów downstream.  
@@ -295,8 +291,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [zapisz docx jako pdf przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Mail Merge w Javie z danymi niestandardowymi przy użyciu Aspose.Words: Kompletny przewodnik](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
 - [Mistrzowskie scalanie korespondencji z HTML i obrazami przy użyciu Aspose.Words dla Javy](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

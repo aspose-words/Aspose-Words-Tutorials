@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wörter verschiedener Sprachen mit Bindestrich verbinden
 
 ## Einführung
@@ -83,14 +77,3 @@ Ja, Aspose.Words für .NET unterstützt sowohl .NET Framework als auch .NET Core
 
 ### Wie gehe ich mit mehreren Sprachen in einem einzigen Dokument um?
 Sie können mehrere Silbentrennungswörterbücher registrieren, wie im Beispiel gezeigt, und Aspose.Words wird sie entsprechend verarbeiten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

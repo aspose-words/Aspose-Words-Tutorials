@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πεδίου φόρμας συνδυαστικού πλαισίου σε έγγραφο του Word
 
 Το Aspose.Words για .NET διευκολύνει τη δημιουργία και τον χειρισμό εγγράφων Word μέσω προγραμματισμού. Σε αυτό το παράδειγμα, θα μάθετε πώς να εισάγετε ένα πεδίο φόρμας σύνθετου πλαισίου σε ένα έγγραφο του Word. Το σύνθετο πλαίσιο περιλαμβάνει προκαθορισμένα στοιχεία όπως "Ένα", "Δύο" και "Τρία", με μια προεπιλεγμένη επιλογή. Αυτό το βήμα προς βήμα σεμινάριο δείχνει τη χρήση του `DocumentBuilder` για να δημιουργείτε δυναμικά, διαδραστικά έγγραφα Word χωρίς κόπο. Ιδανικό για προγραμματιστές που επιθυμούν να βελτιώσουν τις εφαρμογές .NET τους με προσαρμόσιμες φόρμες Word.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 
 Για να χρησιμοποιήσετε το παράδειγμα, πρέπει να εγκαταστήσετε το Aspose.Words for .NET στο περιβάλλον ανάπτυξής σας. Ακολουθήστε τα παρακάτω βήματα:  
@@ -49,12 +37,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

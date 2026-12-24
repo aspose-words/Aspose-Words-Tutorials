@@ -25,10 +25,6 @@ title: Crear cuadrícula PNG desde un documento Word – Guía paso a paso
 url: /es/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear cuadrícula PNG a partir de documento Word – Tutorial completo en C#
 
 ¿Alguna vez necesitaste **create png grid** a partir de un archivo Word de varias páginas y te preguntaste cómo hacerlo sin unir imágenes manualmente? No eres el único. En muchos escenarios de informes o archivado tienes un .docx largo y deseas una sola imagen que muestre varias páginas a la vez — piensa en una hoja de miniaturas o una vista previa rápida.  
@@ -195,8 +191,3 @@ Todas estas se basan en los mismos conceptos centrales de **convert word to imag
 Ahora tienes un método completo y listo para producción para **create png grid** a partir de cualquier documento Word de varias páginas. Al cargar el documento, configurar `ImageSaveOptions` para un diseño de cuadrícula y guardar con una sola llamada, has cubierto todo, desde **convert word to png** hasta **set image resolution** y **save docx as png**.  
 
 ¡Pruébalo, ajusta el número de columnas, juega con la DPI y observa lo rápido que puedes generar hojas de vista previa con aspecto profesional! ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書の結合
 
 ## 導入
@@ -120,14 +114,3 @@ Aspose.Wordsは、次のようなさまざまなマージフォーマットモ�
 ### Aspose.Words for .NET で他のファイル形式を結合できますか?
 
 はい、Aspose.Words は、DOCX、PDF、HTML など、さまざまなファイル形式のマージをサポートしています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Sumber Daya
 
 ## Perkenalan
@@ -113,14 +107,3 @@ Ya, ini mendukung berbagai format termasuk PDF, DOCX, TXT, dan banyak lagi. Liha
 
 ### Di mana saya bisa mendapatkan lebih banyak dukungan dan sumber daya?
 Untuk bantuan lebih lanjut, kunjungi [Forum Dukungan Aspose.Words](https://forum.aspose.com/c/words/8)Anda juga dapat menemukan dokumentasi dan contoh terperinci di [Situs web Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

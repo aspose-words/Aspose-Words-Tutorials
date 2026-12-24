@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenbereich einer PDF laden
 
 ## Einführung
@@ -112,17 +106,3 @@ Absolut! Nach dem Laden können Sie die Seiten wie jedes andere Aspose.Words-Dok
 
 ### Wo finde ich ausführlichere Dokumentation?
 Eine umfassende Dokumentation finden Sie auf Aspose.Words für .NET [Hier](https://reference.aspose.com/words/net/).
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Mail Merge với các nguồn dữ liệu tùy chỉnh trong Aspose.Words cho Java
 
 ## Giới thiệu
@@ -260,13 +253,3 @@ Sẵn sàng tạo các tài liệu phức tạp? Hãy bắt đầu bằng cách 
    - Đó là một sự thực hiện của `IMailMergeDataSource` cho phép bạn sử dụng các đối tượng Java tùy chỉnh để trộn thư trong Aspose.Words.
 2. **Tôi phải xử lý các cấu trúc dữ liệu lồng nhau trong thư trộn như thế nào?**
    - Sử dụng `getChildDataSource` phương pháp trong các lớp nguồn dữ liệu của bạn để quản lý các mối quan hệ phân cấp một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

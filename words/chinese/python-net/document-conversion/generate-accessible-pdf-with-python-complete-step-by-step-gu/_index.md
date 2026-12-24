@@ -64,10 +64,6 @@ title: 使用 Python 生成可访问的 PDF – 完整的逐步指南
 url: /zh/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 生成可访问 PDF – 完整分步指南
 
 是否曾需要 **生成可访问的 PDF** 文件（从 Word 文档转换），但不确定如何满足 PDF/UA 标准？您并不孤单。在许多行业——政府、教育、金融——创建真正可访问的 PDF 并非可选，而是法律要求。幸运的是，Aspose.Words for Python 只需几行代码，就能轻松 **使 PDF 可访问**。
@@ -275,8 +271,3 @@ if __name__ == "__main__":
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Advanced PDF Manipulation with Aspose.Words for Python&#58; A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

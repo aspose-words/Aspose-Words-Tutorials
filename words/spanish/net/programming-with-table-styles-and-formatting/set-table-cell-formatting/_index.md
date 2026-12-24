@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el formato de celda de la tabla
 
 ## Introducción
@@ -132,14 +126,3 @@ Sí, puedes cambiar la alineación del texto usando el `ParagraphFormat` propied
 
 ### ¿Hay alguna forma de agregar bordes a las celdas de la tabla?
 Sí, puedes agregar bordes a las celdas de la tabla configurando el `Borders` propiedad de la `CellFormat` clase.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

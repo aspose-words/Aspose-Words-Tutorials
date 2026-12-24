@@ -7,12 +7,6 @@
 "weight": 1520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med dokumentegenskaper
 
 Aspose.Words för .NET-handledningarna om ordbehandling med dokumentegenskaper ger en djupgående titt på hur du hanterar dokumentegenskaper i dina projekt. I dessa handledningar lär du dig hur du kommer åt, ändrar och tar bort egenskaper som titel, författare, nyckelord etc. för att anpassa dina Word-dokument. Du lär dig också hur du lägger till anpassade egenskaper för att möta dina specifika behov.
@@ -33,14 +27,3 @@ Oavsett om du är nybörjare eller en erfaren utvecklare, kommer Aspose.Words f�
 | [Konvertera mellan måttenheter](./convert-between-measurement-units/) | Lär dig hur du konverterar måttenheter i Aspose.Words för .NET. Följ vår steg-för-steg-guide för att ställa in dokumentmarginaler, sidhuvuden och sidfot i tum och punkter. |
 | [Använd kontrolltecken](./use-control-characters/) | Upptäck hur du automatiserar Word-dokumentuppgifter med Aspose.Words för .NET. Den här guiden täcker installation, textersättning och mer, vilket gör ditt arbetsflöde effektivt. |
 | [Hur du räknar sidor i ett Word-dokument – Återställ & räkna](./how-to-count-pages-in-a-word-document-recover-count/) | Lär dig hur du räknar antalet sidor i ett Word-dokument med Aspose.Words för .NET och återställer sidantalet. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Absatz in Word-Dokument einfügen
 
 ## Einführung
@@ -96,15 +90,3 @@ Ja, Sie können Ihre Dokumente programmgesteuert mit Aspose.Words für .NET vers
 
 ### Wo finde ich weitere Hilfe und Unterstützung für Aspose.Words für .NET?
 Besuchen Sie die [Aspose.Words-Forum](https://forum.aspose.com/c/words/8) für Community-Support und Diskussionen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

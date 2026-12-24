@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word z nagłówkiem i stopką za pomocą Aspose.Words
 
 Ten przykład pokazuje, jak używać Aspose.Words dla .NET do tworzenia dokumentu Word z podstawowym nagłówkiem i stopką. Przewodnik przeprowadzi Cię przez inicjowanie nowego dokumentu, przechodzenie do sekcji nagłówka i stopki, dodawanie niestandardowego tekstu i zapisywanie dokumentu w formacie DOCX. Dzięki swojej potężnej klasie DocumentBuilder Aspose.Words sprawia, że manipulacja dokumentami Word jest płynna i wydajna. Niezależnie od tego, czy dodajesz elementy brandingu, czy numery stron, ten przykład stanowi podstawę do programowego dostosowywania dokumentów Word.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/create-header-footer" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 1. Pobierz Aspose.Words dla .NET: Pobierz najnowszą wersję ze strony [Strona wydań Aspose](https://releases.aspose.com/words/net/).  
 2. Zainstaluj Aspose.Words:  
@@ -40,12 +28,3 @@ Ten przykład pokazuje, jak używać Aspose.Words dla .NET do tworzenia dokument
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

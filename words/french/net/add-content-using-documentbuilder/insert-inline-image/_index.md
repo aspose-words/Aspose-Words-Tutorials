@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une image en ligne dans un document Word
 
 ## Introduction
@@ -91,14 +85,3 @@ Oui, vous pouvez spécifier la position d'une image en ligne à l'aide de la pos
 
 ### Puis-je intégrer des images à partir d'URL dans un document Word à l'aide d'Aspose.Words pour .NET ?
 Oui, vous pouvez télécharger des images à partir d’URL à l’aide de bibliothèques .NET, puis les insérer dans un document Word à l’aide d’Aspose.Words pour .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java でテーマの色とフォントをカスタマイズする: 包括的なガイド
 
 ## 導入
@@ -182,14 +175,3 @@ Aspose.Words Javaでテーマの色とフォントをカスタマイズするこ
 - **無料トライアル:** 購入前に機能を試してみる [ここ](https://releases.aspose.com/words/java/)
 - **一時ライセンスのリクエスト:** 制限なしで機能をテスト [ここ](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** ヘルプを得たり、他のユーザーと情報を共有したりするには [Asposeフォーラム](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

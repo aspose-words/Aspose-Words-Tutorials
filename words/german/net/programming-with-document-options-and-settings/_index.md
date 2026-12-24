@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textverarbeitung mit Dokumentoptionen und -einstellungen
 
 Die Tutorials „Textverarbeitung mit Dokumentoptionen und -einstellungen“ von Aspose.Words für .NET führen Sie durch die verschiedenen Funktionen und Techniken zur Bearbeitung von Dokumentoptionen und -einstellungen in Aspose.Words für .NET. Diese Tutorials helfen Ihnen zu verstehen, wie Sie Upload-Einstellungen anpassen, Schriftarten, Dokumentformate, Vorlagen und mehr verwalten.
@@ -31,14 +25,3 @@ In den Tutorials erfahren Sie, wie Sie die Ladeoptionen für Dokumente anpassen.
 | [Japanisch als Bearbeitungssprache hinzufügen](./add-japanese-as-editing-languages/) Erfahren Sie in dieser ausführlichen Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Words für .NET Japanisch als Bearbeitungssprache in Ihre Dokumente einfügen. |
 | [Russisch als Standardbearbeitungssprache festlegen](./set-russian-as-default-editing-language/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET Russisch als Standardbearbeitungssprache in Word-Dokumenten festlegen. Folgen Sie unserer Schritt-für-Schritt-Anleitung für detaillierte Anweisungen. |
 | [Seiteneinrichtung und Abschnittsformatierung festlegen](./set-page-setup-and-section-formatting/) | Erfahren Sie in unserer Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Words für .NET die Seiteneinrichtung und Abschnittsformatierung in Word-Dokumenten festlegen. Optimieren Sie mühelos die Präsentation Ihres Dokuments. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

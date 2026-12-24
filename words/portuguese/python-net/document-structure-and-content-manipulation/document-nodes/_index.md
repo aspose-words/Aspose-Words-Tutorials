@@ -7,12 +7,7 @@ weight: 20
 url: /pt/python-net/document-structure-and-content-manipulation/document-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compreendendo e navegando pelos nós do documento
-
 
 processamento de documentos é um aspecto fundamental de muitos aplicativos, e o Aspose.Words para Python fornece uma API poderosa para manipular documentos do Word programaticamente. Este tutorial guiará você pelo processo de compreensão e navegação em nós de documentos usando o Aspose.Words para Python. Ao final deste guia, você poderá aproveitar os recursos desta API para aprimorar suas tarefas de manipulação de documentos.
 
@@ -217,9 +212,3 @@ Claro, você pode extrair texto de seções específicas, parágrafos ou até me
 ### Onde posso acessar mais recursos e documentação?
 
  Para documentação e exemplos abrangentes, visite o[Aspose.Words para referências de API do Python](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

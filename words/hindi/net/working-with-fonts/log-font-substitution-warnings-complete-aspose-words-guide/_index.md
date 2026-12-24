@@ -22,10 +22,6 @@ title: फ़ॉन्ट प्रतिस्थापन चेतावन�
 url: /hi/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट प्रतिस्थापन चेतावनियों को लॉग करें – पूर्ण Aspose.Words गाइड
 
 फ़ॉन्ट प्रतिस्थापन चेतावनियों को लॉग करना आवश्यक है जब आपको यह सुनिश्चित करना हो कि Aspose.Words द्वारा लोड किए जाने के बाद Word दस्तावेज़ बिल्कुल वही दिखे जैसा था। यदि आप कभी यह जानना चाहते थे कि **missing fonts का पता कैसे लगाएँ** या यह जानना चाहते हैं **missing fonts को कैसे कैप्चर करें**, तो आप सही जगह पर हैं।  
@@ -191,8 +187,3 @@ foreach ($font in $fonts) {
 - कस्टम फ़ॉलबैक फ़ॉन्ट्स प्रदान करने के लिए Aspose.Words के `FontSettings` API का अन्वेषण करना।
 
 कोई प्रश्न या जटिल परिदृश्य है? टिप्पणी छोड़ें, और चलिए साथ में ट्रबलशूट करते हैं। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

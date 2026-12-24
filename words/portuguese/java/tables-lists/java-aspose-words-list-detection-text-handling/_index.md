@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Detecção de lista mestre e tratamento de texto em Java com Aspose.Words: um guia completo
 
 ## Introdução
@@ -218,14 +211,3 @@ Para otimizar o desempenho:
 ## Conclusão
 
 Ao utilizar o Aspose.Words para Java, você pode gerenciar dados textuais em documentos de texto simples com eficiência. Da detecção de listas separadas por espaços em branco ao tratamento da direção do texto e hiperlinks, essas ferramentas poderosas permitem uma manipulação robusta de documentos. Para mais informações, consulte o [Documentação do Aspose.Words](https://reference.aspose.com/words/java/) ou experimente uma avaliação gratuita.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

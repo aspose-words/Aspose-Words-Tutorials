@@ -24,10 +24,6 @@ title: Sor elrejtése táblázatban C#-val – Egyszerű útmutató a táblázat
 url: /hu/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sor elrejtése a táblázatban – Teljes C# útmutató
 
 Valaha is szükséged volt **sor elrejtése a táblázatban** egy Word dokumentum programozott generálásához? Nem vagy egyedül – a fejlesztők állandóan azt kérdezik, *hogyan rejtsünk el egy sort* anélkül, hogy a layoutot tönkretennék. A jó hír? Néhány C# sorral és az erőteljes Aspose.Words könyvtárral elrejthetsz egy sort, hatékonyan eltávolítva azt a végső kimenetből, és tisztán tarthatod a kódod.
@@ -203,8 +199,3 @@ Most már tudod, **how to hide row** egy Word táblázatban C#‑ben. A dokument
 Készen állsz a következő kihívásra? Próbáld meg kombinálni ezt a technikát feltételes logikával – rejts el sorokat a felhasználói bemenet alapján, vagy generálj dinamikus jelentéseket, ahol bizonyos szakaszok automatikusan eltűnnek. Felfedezheted a **hide row in word** lehetőségeket fejlécekben, láblécekben vagy akár teljes szakaszokban is.
 
 Van kérdésed a *hide row c#* témában, vagy segítségre van szükséged a nagyobb munkafolyamatba való integráláshoz? Hagyj kommentet lent, vagy nézd meg kapcsolódó oktatóanyagainkat a **manipulating tables in Word with Aspose.Words** témában. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

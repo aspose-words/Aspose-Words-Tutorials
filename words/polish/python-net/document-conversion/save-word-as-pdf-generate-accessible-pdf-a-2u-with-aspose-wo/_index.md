@@ -59,10 +59,6 @@ title: Zapisz Word jako PDF – generuj dostępny PDF/A‑2U z Aspose.Words
 url: /pl/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Word jako PDF – Generuj dostępny PDF/A‑2U przy użyciu Aspose.Words
 
 Kiedykolwiek potrzebowałeś **zapisz Word jako PDF**, ale także zapewnić, że powstały plik spełnia standardy dostępności? Nie jesteś sam — wielu programistów napotyka ten problem, gdy odkrywa, że zwykły PDF nie wystarcza dla czytników ekranu ani archiwizacji prawnej.  
@@ -234,8 +230,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Zapisz Word jako PDF z Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Utwórz dostępny PDF z Worda – Kompletny przewodnik](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

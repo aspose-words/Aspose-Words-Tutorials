@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń podziały stron w dokumencie Word
 
 ## Wstęp
@@ -125,14 +119,3 @@ Możesz uzyskać wsparcie od społeczności i forów Aspose pod adresem [Wsparci
 
 ### Jakie formaty plików obsługuje Aspose.Words?
 Aspose.Words obsługuje wiele formatów plików, w tym DOCX, DOC, PDF, HTML i inne. Pełną listę znajdziesz w [Dokumentacja Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

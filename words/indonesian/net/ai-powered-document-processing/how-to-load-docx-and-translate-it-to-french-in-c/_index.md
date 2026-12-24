@@ -35,10 +35,6 @@ title: Cara memuat docx dan menerjemahkannya ke bahasa Prancis dalam C#
 url: /id/net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memuat docx dan menerjemahkannya ke Bahasa Prancis dalam C#
 
 Jika Anda perlu **how to load docx** file dan menerjemahkannya ke bahasa lain, panduan ini menunjukkan alur kerja lengkap. Anda akan melihat contoh *translate word document* praktis yang dijalankan dengan satu program C#, sehingga Anda dapat mengotomatisasi konten multibahasa tanpa meninggalkan IDE Anda.
@@ -269,8 +265,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara menerjemahkan docx ke French dengan AI di C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [Cara Memuat DOCX di C# – Panduan Lengkap](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Cara Menulis Ulang Dokumen di C# – Muat, Ekstrak, dan Edit DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

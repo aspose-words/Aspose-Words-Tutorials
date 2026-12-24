@@ -52,10 +52,6 @@ title: 在 Java 中使用 Aspose.Words 查找缺失字體 – 完整指南
 url: /zh-hant/java/document-rendering/find-missing-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Words 尋找缺失字型 – 完整指南
 
 有沒有想過在 Word 文件因字型缺失而破壞版面之前，如何**找出缺失的字型**？你並不是唯一遇到這個問題的人——開發人員經常會遭遇悄無聲息的字型替換，導致 PDF 或列印報告變形。好消息是，Aspose.Words for Java 為你提供內建的診斷 API，讓你輕鬆找出這些缺失的字型。
@@ -196,8 +192,3 @@ for (String missingFont : missingFontsSet) {
 - [在 Aspose.Words for Java 中使用字型](/words/english/java/using-document-elements/using-fonts/)
 - [在 Java 中使用 Aspose.Words 捕捉字型替換警告 – 完整指南](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [如何在 Aspose.Words 中偵測字型 – 處理警告與設定](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinování a klonování dokumentů
-
 
 ## Zavedení
 
@@ -157,14 +150,3 @@ Rozhodně! Aspose.Words vám umožňuje aplikovat vlastní styly a formátován�
 ### Kde najdu další zdroje a dokumentaci k Aspose.Words pro Javu?
 
 Komplexní dokumentaci a další zdroje pro Aspose.Words pro Javu naleznete na adrese [zde](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

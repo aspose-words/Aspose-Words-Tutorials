@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna zarážek tabulace v obsahu v dokumentu Word
 
 ## Zavedení
@@ -129,14 +123,3 @@ Ano, při přidávání nové zarážky tabulátoru můžete zadat různá zarov
 
 ### Potřebuji licenci k používání Aspose.Words pro .NET?
 Ano, k používání Aspose.Words pro .NET po uplynutí zkušební doby potřebujete platnou licenci. Můžete získat [dočasná licence](https://purchase.aspose.com/tempneboary-license/) or [koupit jeden](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

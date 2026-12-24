@@ -57,10 +57,6 @@ title: Jak wstawić kształt i grupować wiele kształtów przy użyciu Document
 url: /pl/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawiać kształt i grupować wiele kształtów przy użyciu DocumentBuilder w C#
 
 Jeśli potrzebujesz wiedzieć **jak wstawiać kształt** do dokumentu Word przy użyciu Aspose.Words, ten przewodnik pokaże Ci dokładne kroki. Dowiesz się także, jak **grupować wiele kształtów**, aby zachowywały się jak pojedynczy obiekt, oraz jak **wstawiać kształt prostokąta** obok innych grafik.
@@ -217,8 +213,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wstawianie kształtów w dokumentach Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Jak tworzyć i wstawiać elipsy oraz prostokąty wewnątrz grupy kształtów w dokumencie Word przy użyciu Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Jak grupować kształty w dokumencie Word przy użyciu Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

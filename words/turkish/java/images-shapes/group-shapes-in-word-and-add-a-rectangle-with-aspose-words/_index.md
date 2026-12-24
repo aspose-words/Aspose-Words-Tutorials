@@ -52,10 +52,6 @@ title: Word'de şekilleri gruplayın ve Aspose.Words ile bir dikdörtgen ekleyin
 url: /tr/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de şekilleri gruplayın ve Aspose.Words ile bir dikdörtgen ekleyin
 
 Word'de **şekilleri gruplayarak** programlı bir şekilde bir dikdörtgen eklemeniz gerekiyorsa, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm sunar. Bir grup şekil eklemenin, bir dikdörtgen şekli eklemenin, şekil boyutunu ayarlamanın ve sonunda belgeyi kaydedip sonucu anında görüntülemenin tam olarak nasıl yapılacağını göreceksiniz.
@@ -202,8 +198,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: वर्ड को मार्कडाउन में बदलते
 url: /hi/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को Markdown में बदलते समय छवियों को एम्बेड कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **छवियों को एम्बेड कैसे करें** एक Markdown फ़ाइल में जो आप Word दस्तावेज़ से जनरेट करते हैं? शायद आपने तेज़ एक्सपोर्ट आज़माया हो, लेकिन अंत में बिखरी हुई इमेज फ़ाइलें और टूटे हुए लिंक मिल गए हों। यह एक आम समस्या है—विशेषकर जब आपको एक ही पोर्टेबल `.md` फ़ाइल चाहिए जिसे आप static‑site generator या GitHub README में डाल सकें।
@@ -246,7 +242,3 @@ Aspose की `MarkdownSaveOptions` पहले से ही GFM‑अनु�
 ---
 
 ##
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

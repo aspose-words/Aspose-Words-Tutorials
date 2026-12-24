@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Biểu đồ Cột Đơn giản Vào Tài liệu Word
 
 ## Giới thiệu
@@ -103,14 +97,3 @@ Có, Aspose.Words for .NET cho phép bạn tự động điền dữ liệu từ
 
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Words dành cho .NET ở đâu?
 Ghé thăm [Aspose.Words cho Tài liệu .NET](https://reference.aspose.com/words/net/) để biết thêm chi tiết về API và các ví dụ. Để được hỗ trợ, bạn cũng có thể truy cập [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

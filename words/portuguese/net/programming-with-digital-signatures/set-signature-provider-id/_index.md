@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir ID do provedor de assinatura em documento do Word
 
 ## Introdução
@@ -124,15 +118,3 @@ Sim, você pode percorrer vários documentos e aplicar o mesmo processo de assin
 ### E se eu não tiver uma linha de assinatura no meu documento?
 
 Você precisará inserir uma linha de assinatura primeiro. O Aspose.Words fornece métodos para adicionar linhas de assinatura programaticamente.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

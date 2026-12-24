@@ -33,10 +33,6 @@ title: C#에서 docx 파일을 로드하고 프랑스어로 번역하는 방법
 url: /ko/net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 docx를 로드하고 프랑스어로 번역하는 방법
 
 다른 언어로 번역해야 하는 **how to load docx** 파일이 있다면, 이 가이드는 전체 워크플로우를 보여줍니다. 단일 C# 프로그램으로 실행되는 실용적인 *translate word document* 예제를 확인할 수 있어 IDE를 떠나지 않고도 다국어 콘텐츠를 자동화할 수 있습니다.
@@ -267,8 +263,3 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 - [C#에서 AI를 사용해 docx를 프랑스어로 번역하는 방법](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [C#에서 DOCX 로드하기 – 완전 가이드](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [C#에서 문서 재작성 – 로드, 추출 및 DOCX 편집](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

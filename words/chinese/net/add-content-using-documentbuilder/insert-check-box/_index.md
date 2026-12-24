@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 向 Word 文档添加复选框表单字段
 本教程展示了如何创建一个全新的 Word 文档，并使用 Aspose.Words for .NET 的 DocumentBuilder 插入复选框表单字段。按照步骤操作，你将看到添加交互元素所需的完整代码，然后将文档保存为文件。这是以编程方式快速构建带表单功能的简易 Word 文件的方法。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: 首先加载文档（例如 `Document doc = new Document("Existing.docx");`�
 
 **Q: 文档保存后，如何读取已插入复选框的状态？**
 A: 通过 `doc.Range.FormFields[\"CheckBox\"]` 获取表单字段，并检查其 `Checked` 属性以判断是否被选中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

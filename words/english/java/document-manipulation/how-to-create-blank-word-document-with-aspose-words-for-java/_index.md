@@ -33,10 +33,6 @@ title: How to create blank word document with Aspose.Words for Java
 url: /java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create blank word document with Aspose.Words for Java
 
 If you need to **create blank word document** programmatically, this guide shows you a complete, ready‑to‑run solution. You’ll see how to add a **plain text content control**, give it a meaningful title, supply placeholder text, and finally **save docx** to disk—all with the Aspose.Words for Java library.
@@ -206,17 +202,10 @@ You now know how to **create blank word document** with Aspose.Words for Java, i
 
 Feel free to experiment with the code, adjust the placeholder, or chain additional formatting calls. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

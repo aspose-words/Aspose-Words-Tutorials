@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Footnotes và Endnotes trong Aspose.Words cho Java
-
 
 Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình sử dụng chú thích cuối trang và chú thích cuối văn bản trong Aspose.Words for Java. Chú thích cuối trang và chú thích cuối văn bản là những thành phần thiết yếu trong định dạng tài liệu, thường được sử dụng để trích dẫn, tham khảo và thông tin bổ sung. Aspose.Words for Java cung cấp chức năng mạnh mẽ để làm việc với chú thích cuối trang và chú thích cuối văn bản một cách liền mạch.
 
@@ -134,14 +127,3 @@ Có, bạn có thể tùy chỉnh định dạng chú thích cuối trang và ch
 Có, chú thích cuối trang và chú thích cuối trang rất cần thiết để cung cấp tài liệu tham khảo và thông tin bổ sung trong tài liệu.
 
 Hãy thoải mái khám phá thêm nhiều tính năng của Aspose.Words for Java và nâng cao khả năng tạo tài liệu của bạn. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

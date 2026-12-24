@@ -54,23 +54,11 @@ og_description: Lägg till ett färdigt kolumndiagram i ett Word-dokument med As
 og_image_alt: Skärmbild som visar ett Word-dokument med ett exempel på kolumndiagram infogat med Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga exempel på kolumndiagram i Word-dokument med Aspose.Words
 Den här handledningen guidar dig genom att skapa ett nytt Word-dokument och infoga ett standardkolumndiagram med DocumentBuilder.InsertChart. Du får också se hur du hämtar det inbäddade Chart-objektet för vidare manipulation. Slutligen visar guiden hur du sparar dokumentet som en .docx-fil.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -110,12 +98,3 @@ A: Byt helt enkelt ut `ChartType.Column` mot ett annat enum‑värde, till exemp
 
 **Q: Behöver jag anropa någon extra metod för att bädda in diagrammet innan dokumentet sparas?**  
 A: Nej—`docBuilder.InsertChart` bäddar automatiskt in diagrammet i en `Shape`; när du anropar `wordDoc.Save` skrivs diagrammet med dokumentet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

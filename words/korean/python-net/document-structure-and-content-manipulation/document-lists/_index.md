@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 목록 만들기 및 관리
-
 
 목록은 많은 문서의 기본 구성 요소로, 정보를 체계적이고 체계적으로 표현하는 방식을 제공합니다. Aspose.Words for Python을 사용하면 Word 문서에서 목록을 원활하게 만들고 관리할 수 있습니다. 이 튜토리얼에서는 Aspose.Words Python API를 사용하여 목록을 처리하는 과정을 안내합니다.
 
@@ -131,14 +124,3 @@ for text in list_item_texts:
 
 ### 목록을 만든 후 문서를 저장하려면 어떻게 해야 하나요?
 다음을 사용하여 문서를 저장할 수 있습니다. `doc.save()` 방법을 선택하고 DOCX나 PDF 등 원하는 출력 형식을 지정합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

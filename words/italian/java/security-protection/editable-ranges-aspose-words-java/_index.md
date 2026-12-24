@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare intervalli modificabili in documenti di sola lettura con Aspose.Words per Java
 
 La creazione di intervalli modificabili all'interno di documenti di sola lettura è una potente funzionalità che consente di proteggere le informazioni sensibili, consentendo al contempo a utenti o gruppi specifici di apportare modifiche. Questo tutorial vi guiderà nell'implementazione e nella gestione di questi intervalli modificabili utilizzando Aspose.Words per Java, illustrando la creazione, l'annidamento, la limitazione dei diritti di modifica e la gestione delle eccezioni.
@@ -189,13 +182,3 @@ Seguendo questa guida, hai imparato a gestire efficacemente gli intervalli modif
 - Supporto: [Forum Aspose](https://forum.aspose.com/c/words/10)
 
 Inizia subito a implementare intervalli modificabili nei tuoi documenti per semplificare il processo di modifica per utenti o gruppi specifici!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

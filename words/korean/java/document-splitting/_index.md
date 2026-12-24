@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 분할
-
 
 문서 분할은 워드 프로세싱 및 문서 처리에 있어 중요한 부분으로, 사용자가 큰 문서를 작고 관리하기 쉬운 부분으로 나눌 수 있도록 해줍니다. Aspose.Words for Java는 문서 분할에 대한 포괄적인 튜토리얼을 제공하여 개발자가 특정 기준에 따라 문서를 효율적으로 분할할 수 있도록 지원합니다.
 
@@ -43,13 +36,3 @@ Aspose.Words for Java를 사용하여 문서 페이지 분리를 수행하는 �
 Aspose.Words for Java를 사용하여 페이지별로 문서 콘텐츠를 추출하는 방법을 알아보세요. 소스 코드가 포함된 이 단계별 가이드를 통해 금방 전문가가 될 수 있습니다.
 ### [문서 분할 및 추출 기술](./document-splitting-extraction-techniques/)
 Aspose.Words for Java를 사용하여 문서 분할 및 추출하는 방법을 알아보세요. 효율적인 조작을 위한 소스 코드와 함께 제공되는 단계별 가이드를 통해 Aspose의 강력한 기능을 경험해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

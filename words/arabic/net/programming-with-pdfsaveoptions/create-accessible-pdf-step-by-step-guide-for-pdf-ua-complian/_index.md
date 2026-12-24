@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للوصول – دليل خطوة بخط�
 url: /ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول – دليل كامل
 
 هل تساءلت يومًا كيف **إنشاء PDF قابل للوصول** مباشرةً من مستند Word دون الحاجة إلى أدوات طرف ثالث؟ لست وحدك. يحتاج العديد من المطورين إلى إنتاج ملفات PDF تتوافق مع معايير PDF/UA (إمكانية الوصول الشاملة)، خاصةً للعقود الحكومية أو البوابات الإلكترونية الشاملة. في هذا الدليل سنستعرض الخطوات الدقيقة **لإنشاء PDF قابل للوصول**، ونوضح **كيفية ضبط الامتثال**، وحتى نغطي **كيفية إنشاء PDF/UA** باستخدام Aspose.Words for .NET.
@@ -176,8 +172,3 @@ namespace AccessiblePdfDemo
 ما الخطوة التالية؟ جرّب إضافة بيانات تعريف مخصصة، أو تضمين خط متوافق مع PDF/UA، أو معالجة مجموعة من المستندات دفعة واحدة. المبادئ نفسها تنطبق، وسيشكرك المستخدمون على تقديم محتوى شامل حقًا.
 
 لا تتردد في ترك تعليق إذا واجهت أي صعوبات، أو مشاركة كيف قمت بتوسيع هذا سير العمل في مشاريعك. برمجة سعيدة، وحافظ على PDFs قابلة للوصول!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

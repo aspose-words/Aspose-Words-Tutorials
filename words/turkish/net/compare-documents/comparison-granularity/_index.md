@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Karşılaştırma Granülaritesi
 
 Aşağıda, Aspose.Words for .NET'in Word belgesinde Karşılaştırma Granülaritesi özelliğini kullanan C# kaynak kodunu açıklayan adım adım bir kılavuz bulunmaktadır.
@@ -115,14 +109,3 @@ A: Aspose.Words for .NET üç düzeyde Karşılaştırma Ayrıntılılığı sa�
 #### S: Karakter düzeyinde ayrıntılandırma ile karşılaştırma sonuçlarını nasıl yorumlayabilirim?
 
 A: Karakter düzeyinde ayrıntılandırma ile karşılaştırılan belgelerdeki her karakter farklılıklar açısından analiz edilir. Karşılaştırma sonuçları, eklemeler, silmeler ve değişiklikler dahil olmak üzere bireysel karakter düzeyindeki değişiklikleri gösterecektir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

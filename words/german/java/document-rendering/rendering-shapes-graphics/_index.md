@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendern von Formen und Grafiken in Dokumenten
 
 ## Einführung
@@ -173,14 +167,3 @@ Ja, Sie können Text in eine Form einfügen. Verwenden Sie die `getTextPath` Eig
 ### Wie kann ich Formen in einer bestimmten Reihenfolge anordnen?
 
 Sie können die Reihenfolge der Formen mit der Z-Reihenfolge-Eigenschaft steuern. Legen Sie die `ZOrder` Eigenschaft einer Form, um ihre Position im Stapel der Formen zu bestimmen. Niedrigere Werte werden nach hinten verschoben, während höhere Werte nach vorne gebracht werden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

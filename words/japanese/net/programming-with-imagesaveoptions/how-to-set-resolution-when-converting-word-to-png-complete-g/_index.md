@@ -21,10 +21,6 @@ title: Word を PNG に変換する際の解像度設定方法 – 完全ガイ�
 url: /ja/net/programming-with-imagesaveoptions/how-to-set-resolution-when-converting-word-to-png-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を PNG に変換するときの解像度設定 – 完全ガイド
 
 PNG エクスポート時に **解像度を設定する方法** が分からず、ぼやけた画像になってしまったことはありませんか？ あなただけではありません。このチュートリアルでは、Aspose.Words for .NET を使用して、**Word を PNG に変換** し、結晶のようにクリアな品質を得る手順を詳しく解説します。  
@@ -243,8 +239,3 @@ dotnet run
 本ガイドでは PNG エクスポート時の **解像度を設定する方法** を解説し、完全な **Word を PNG に変換** ワークフローを実演しました。また、**Word を画像としてエクスポート** する際に **Grid** レイアウトを使用する手順も示しました。ドキュメントプレビューサービスの構築、レポート自動化パイプライン、あるいは Word ファイルの簡易スクリーンショット取得など、さまざまなシナリオで DPI、レイアウト、フォーマットをフルコントロールできます。
 
 次のステップに挑戦してみませんか？ 大量バッチジョブ向けに **docx を画像に変換** を並列スレッドで実行したり、`SinglePage` や `Flow` といった別の `PageLayout` オプションを試したりしてください。また、ASP.NET Core API に組み込んで、ユーザーが DOCX をアップロードすると即座に  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

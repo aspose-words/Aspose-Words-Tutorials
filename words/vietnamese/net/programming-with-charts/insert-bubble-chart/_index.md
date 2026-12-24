@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn biểu đồ bong bóng vào tài liệu Word
 
 ## Giới thiệu
@@ -114,14 +108,3 @@ Bạn có thể nhận được bản dùng thử miễn phí từ [trang web](h
 ### Tôi có thể tìm thêm hướng dẫn và hỗ trợ cho Aspose.Words dành cho .NET ở đâu?
 
 Để biết thêm hướng dẫn và hỗ trợ, hãy truy cập [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

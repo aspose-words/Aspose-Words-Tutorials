@@ -25,10 +25,6 @@ title: Recuperar docx corrompido – Guia completo para corrigir e processar doc
 url: /pt/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar docx corrompido – Guia Completo para Corrigir e Processar Documentos
 
 Já tentou abrir um DOCX que de repente se recusa a carregar? Você pode estar se perguntando como **recuperar docx corrompido** sem perder horas de trabalho. Em muitos projetos reais um documento quebrado pode travar todo o fluxo de trabalho, mas a boa notícia é que o Aspose.Words oferece um modo embutido de **ativar o modo de recuperação** e colocar seu arquivo de volta nos trilhos.
@@ -228,8 +224,3 @@ Sinta‑se à vontade para experimentar as diferentes opções de `RecoveryMode`
 Tem perguntas? Deixe um comentário, ou consulte os fóruns oficiais da Aspose para exemplos impulsionados pela comunidade. Boa codificação, e que seus arquivos DOCX permaneçam saudáveis!  
 
 ![recover corrupted docx](/images/recover-corrupted-docx.png "recover corrupted docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: LaTeX 方程式付きの docx を txt に変換 – Aspose.Words ガイ�
 url: /ja/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に変換 – 完全 C# チュートリアル
 
 **docx を txt に変換**したいけれど、内部の数式が失われるのが心配…ということはありませんか？ あなただけではありません。Word ファイルに Office Math オブジェクトが含まれていると、多くの開発者が壁にぶつかります。数式を保持したままプレーンテキスト版が欲しいというわけです。
@@ -217,8 +213,3 @@ Aspose.Words はストリーミング方式でファイルを処理するため�
 問題が発生したり、さらなる改善アイデアがあればコメントで教えてください。Happy coding! 
 
 ![docx を txt に変換する例](https://example.com/images/convert-docx-to-txt.png "docx を txt に変換する例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

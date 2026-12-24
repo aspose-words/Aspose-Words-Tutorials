@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kod ogrodzony
 
 ## Wstęp
@@ -117,14 +111,3 @@ Możesz uzyskać wsparcie od społeczności i deweloperów Aspose [Tutaj](https:
 
 ### Jakie inne funkcje oferuje Aspose.Words?
 Aspose.Words oferuje szeroką gamę funkcji, w tym konwersję dokumentów, generowanie dokumentów na podstawie szablonów, raportowanie i wiele innych.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

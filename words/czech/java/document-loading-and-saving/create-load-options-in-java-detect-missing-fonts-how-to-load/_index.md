@@ -24,10 +24,6 @@ title: Vytvořte možnosti načítání v Javě – Detekce chybějících font�
 url: /cs/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Load Options v Javě – Detekce chybějících fontů a jak načíst DOCX
 
 Už jste se někdy zamýšleli, jak **vytvořit load options**, které nejen načtou DOCX, ale také vás upozorní, když chybí font? Nejste v tom sami. Chybějící fonty mohou proměnit perfektně naformátovaný dokument v nečitelný chaos a jejich včasné odhalení ušetří hodiny ladění. V tomto tutoriálu vás provede přesné kroky k **detekci chybějících fontů**, přičemž vám ukážeme **jak načíst DOCX** soubory s vlastním warning callbackem.
@@ -177,8 +173,3 @@ Neváhejte experimentovat: vyměňte konstruktor `Document` za stream (`new Docu
 Ukázali jsme vám, jak **vytvořit load options** v Javě, nastavit callback, který **detekuje chybějící fonty**, a nakonec **bezpečně načíst DOCX** soubor. Pouze ve třech stručných krocích máte nyní znovupoužitelný vzor, který můžete vložit do libovolného Aspose.Words projektu.
 
 Máte otázky ohledně jiných formátů souborů nebo potřebujete pomoc s úpravou callbacku pro vaše konkrétní prostředí? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

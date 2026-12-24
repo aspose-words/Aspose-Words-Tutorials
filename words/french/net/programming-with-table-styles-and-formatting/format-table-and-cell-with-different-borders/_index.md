@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formater un tableau et une cellule avec des bordures différentes
 
 ## Introduction
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Appliquez un ombrage aux cellules pour les rendre visuellement distinctes. Dans cet exemple, nous allons définir la couleur d'arrière-plan de la première cellule sur rouge.
 
-
 ```csharp
 // Définissez l'ombrage de cellule pour cette cellule.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Étape 6 : Effacer la mise en forme des cellules
 
 Effacez la mise en forme des cellules des opérations précédentes pour garantir que les cellules suivantes n'héritent pas des mêmes styles.
-
 
 ```csharp
 // Effacer la mise en forme des cellules des opérations précédentes.
@@ -153,14 +145,3 @@ Bien qu'Aspose.Words ne prenne pas directement en charge les images comme arriè
 
 ### Comment fusionner des cellules dans un tableau ?
 Vous pouvez fusionner des cellules à l’aide de la `CellFormat.HorizontalMerge` et `CellFormat.VerticalMerge` propriétés.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách khôi phục DOCX – Thiết lập chế độ khôi phục và hi
 url: /vi/java/document-loading-and-saving/how-to-recover-docx-set-recovery-mode-display-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Khôi Phục DOCX – Đặt Chế Độ Phục Hồi & Hiển Thị Cảnh Báo
 
 Bạn đã bao giờ mở một tệp **DOCX** mà chỉ thấy các ký tự lộn xộn hoặc đoạn văn bị mất chưa? Đó là lúc bạn bắt đầu tự hỏi *cách khôi phục docx* mà không mất hàng giờ làm việc. Tin tốt là Aspose.Words for Java cung cấp một chế độ phục hồi tích hợp có thể phát hiện vấn đề, giữ lại các phần tốt và thậm chí cho bạn biết điều gì đã sai.
@@ -201,8 +197,3 @@ Chúng ta vừa đi qua **cách khôi phục docx** bằng cách cấu hình **l
 Bước tiếp theo? Hãy thử hoán đổi `RECOVER_WITH_WARNINGS` sang `RECOVER_SILENTLY` trong một công việc xử lý khối lượng lớn, hoặc tích hợp danh sách cảnh báo vào hệ thống giám sát của bạn. Bạn cũng có thể khám phá các tính năng khác của Aspose.Words như **bảo vệ tài liệu** hoặc **chuyển đổi định dạng**—tất cả đều tôn trọng cùng một cài đặt phục hồi.
 
 Có thêm câu hỏi về việc khôi phục tài liệu, xử lý các định dạng Office khác, hoặc tinh chỉnh cài đặt Aspose.Words? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

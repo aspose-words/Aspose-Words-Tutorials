@@ -7,13 +7,6 @@ weight: 10
 url: /net/working-with-fonts/check-drawingml-text-effect/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Check DrawingML Text Effect
 
 ## Introduction
@@ -91,7 +84,6 @@ These lines of code will print out `true` or `false` depending on whether each s
 
 Congratulations! You’ve just learned how to check for DrawingML text effects in Word documents using Aspose.Words for .NET. This powerful feature allows you to programmatically detect and manipulate sophisticated text formatting, giving you greater control over your document processing tasks.
 
-
 ## FAQ's
 
 ### What is a DrawingML text effect?
@@ -108,14 +100,3 @@ Yes, you can download a [free trial](https://releases.aspose.com/) to try out As
 
 ### Where can I find more documentation on Aspose.Words for .NET?
 You can find detailed documentation on the [Aspose.Words for .NET Documentation page](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

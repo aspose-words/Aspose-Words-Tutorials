@@ -49,10 +49,6 @@ title: Tạo tài liệu Word trống và thêm nút ActiveX trong C#
 url: /vi/java/document-manipulation/create-a-blank-word-document-and-add-an-activex-button-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo một tài liệu Word trống và thêm nút ActiveX trong C#
 
 Nếu bạn cần **tạo tài liệu Word trống** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, tạo một tài liệu mới, chèn một ActiveX CommandButton và lưu tệp — tất cả bằng Aspose.Words cho .NET.
@@ -220,8 +216,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Cách thêm nút ActiveX vào tài liệu Word với Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Tạo tài liệu Word với nút ActiveX – Hướng dẫn C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

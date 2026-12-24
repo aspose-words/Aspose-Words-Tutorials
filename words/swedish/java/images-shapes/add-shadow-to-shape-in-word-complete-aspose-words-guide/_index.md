@@ -20,10 +20,6 @@ title: Lägg till skugga på form i Word – Komplett Aspose.Words-guide
 url: /sv/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till skugga på form i Word – Komplett Aspose.Words‑guide
 
 Har du någonsin behövt **lägga till skugga på form** i ett Word‑dokument men inte vetat var du ska börja? Du är inte ensam—utvecklare frågar ofta *hur man ändrar skuggfärg i Word* när de vill ha den där extra visuella effekten.  
@@ -246,8 +242,3 @@ Redo för nästa utmaning? Prova att applicera olika färger på enskilda former
 Om du fann den här guiden hjälpsam, dela den med kollegor, ge ett stjärnmärke till Aspose.Words‑repoet, eller lämna en kommentar med dina egna experiment. Lycka till med kodandet!  
 
 ![Word‑form med blå skugga – exempel på att lägga till skugga på form](https://example.com/images/shape-shadow.png "exempel på att lägga till skugga på form")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

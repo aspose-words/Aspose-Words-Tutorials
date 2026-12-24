@@ -32,10 +32,6 @@ title: 如何使用 C# 在 Word 中加入 ActiveX 控制項
 url: /zh-hant/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中使用 C# 添加 ActiveX 控制項字元
 
 如果您需要在 Microsoft Word 檔案中嵌入 **ActiveX 控制項字元**，本教學將一步一步示範完整作法。您將看到一個可直接執行的範例，會插入可點擊的按鈕、儲存文件，且相容最新的 Aspose.Words for .NET。
@@ -204,8 +200,3 @@ namespace ActiveXControlWordDemo
 - [Embedding OLE Objects and ActiveX Controls in Word Documents](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

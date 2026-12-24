@@ -20,10 +20,6 @@ title: 문서를 TXT로 저장 – C#에서 Word 수식을 LaTeX로 내보내기
 url: /ko/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서를 TXT로 저장 – C#에서 Word 수학을 LaTeX로 내보내기
 
 멋진 수식들을 그대로 유지하면서 **save document as txt**가 필요했던 적 있나요? 당신만 그런 것이 아닙니다. Word의 기본 “Save as plain text” 기능은 Office Math을 모두 버려서 읽을 수 없는 난잡한 텍스트만 남깁니다. 그 수식들을 그대로 유지하면서도 깔끔한 LaTeX 형태로 저장할 수 있다면 어떨까요?  
@@ -224,8 +220,3 @@ A: 기본적으로 `TxtSaveOptions` 는 UTF‑8 로 저장하므로 대부분의
 이제 **save document as txt** 하면서 모든 수식을 깔끔한 LaTeX 마크업으로 보존하는 방법을 알게 되었습니다. 이 방법을 사용하면 **convert Word to LaTeX** 작업을 서드파티 도구 없이 수행할 수 있으며, 단일 파일에서 전체 폴더까지 확장할 수 있습니다. 다음 단계로 **convert word equations to LaTeX** 배치를 시도하거나, **export word math latex** 를 활용해 HTML이나 Markdown 파이프라인에 적용해 보세요.
 
 코드를 자유롭게 실험해 보세요—`OfficeMathExportMode` 를 MathML 로 바꾸거나, 줄바꿈 처리를 조정하거나, 더 큰 문서 생성 워크플로에 통합해도 좋습니다. 즐거운 코딩 되시고, 수식이 언제나 완벽히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

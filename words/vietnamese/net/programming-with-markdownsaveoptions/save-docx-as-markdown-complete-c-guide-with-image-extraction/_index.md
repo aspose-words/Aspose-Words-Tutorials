@@ -24,10 +24,6 @@ title: Lưu docx thành markdown – Hướng dẫn C# đầy đủ với trích
 url: /vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành markdown – Hướng dẫn C# đầy đủ với việc trích xuất hình ảnh
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save docx as markdown** mà không mất các hình ảnh được nhúng không? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần lấy nội dung Word vào các trang tĩnh, quy trình tài liệu, hoặc các CMS không có giao diện, và các thủ thuật sao chép‑dán thông thường không đủ.
@@ -239,8 +235,3 @@ Bạn đã sẵn sàng cho bước tiếp theo? Hãy thử chuyển đổi một
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, đánh dấu sao repository nơi bạn lưu các đoạn mã, hoặc để lại bình luận với những chỉnh sửa của bạn. Chúc lập trình vui vẻ!
 
 ![Sơ đồ quy trình cho việc lưu docx thành markdown process](https://example.com/placeholder.png "luồng công việc lưu docx thành markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

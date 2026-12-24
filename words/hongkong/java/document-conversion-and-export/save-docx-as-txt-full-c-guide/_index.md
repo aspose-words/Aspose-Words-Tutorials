@@ -22,10 +22,6 @@ title: 將 docx 另存為 txt – 完整 C# 指南
 url: /zh-hant/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 txt – 完整 C# 教程
 
 有沒有曾經需要 **save docx as txt**，卻不確定如何保留公式？你並不孤單。許多開發者在純文字輸出時，會因為數學式被剝除而只剩下一堆符號。  
@@ -239,8 +235,3 @@ class DocxToTxtConverter
 - 結合 LaTeX 渲染器（例如 `MathJax`），在 Web UI 中預覽公式。  
 
 對 **export latex equations** 有任何疑問，或需要協助調整流程以符合你的工作流程？在下方留言吧，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

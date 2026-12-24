@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントビルダー Word 文書にブックマークを挿入
 
 ## 導入
@@ -121,14 +115,3 @@ Word 文書内のブックマークは、文書内の特定の場所にすばや
 
 ### Aspose.Words for .NET は無料で使用できますか?
 Aspose.Words for .NETは商用製品ですが、無料トライアル版をこちらからダウンロードできます。 [ここ](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

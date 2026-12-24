@@ -69,10 +69,6 @@ title: C# में DOCX फ़ाइलों को साइन कैसे 
 url: /hi/java/document-security/how-to-sign-docx-files-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में DOCX फ़ाइलों पर साइन कैसे करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **how to sign docx** फ़ाइलों को प्रोग्रामेटिकली साइन करने के बारे में सोचा है? शायद आप एक कॉन्ट्रैक्ट‑ऑटोमेशन सर्विस बना रहे हैं या रिपोर्ट्स पर बिना मैन्युअल क्लिक के कानूनी सील एम्बेड करना चाहते हैं। आप अकेले नहीं हैं—कई डेवलपर्स को पहली बार **digitally sign word document** फ़ाइलों की ज़रूरत पड़ने पर यही समस्या आती है।
@@ -233,14 +229,8 @@ doc.LoadOptions.Password = "docPassword";
 
 ## What Should You Learn Next?
 
-
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फ़ीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
 - [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

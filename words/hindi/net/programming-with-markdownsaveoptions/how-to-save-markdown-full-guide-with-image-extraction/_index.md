@@ -22,10 +22,6 @@ title: मार्कडाउन को कैसे सहेजें – �
 url: /hi/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown को कैसे सहेजें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **markdown को कैसे सहेजें** जबकि सभी एम्बेडेड चित्रों को बरकरार रखें? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उनकी लाइब्रेरी चित्रों को यादृच्छिक फ़ोल्डर में रख देती है या, और भी बुरा, उन्हें पूरी तरह से छोड़ देती है। अच्छी खबर? कुछ ही C# लाइनों और Aspose.Words के साथ आप दस्तावेज़ को markdown में एक्सपोर्ट कर सकते हैं, हर चित्र को निकाल सकते हैं, और बिल्कुल तय कर सकते हैं कि प्रत्येक फ़ाइल कहाँ सहेजी जाए।
@@ -243,8 +239,3 @@ class Program
 --- 
 
 ![how to save markdown example](/assets/how-to-save-markdown.png "how to save markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Aspose.Words for PythonでPDFに矩形を描画する
 url: /ja/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python を使用して PDF に矩形を描画する
 
 Pythonで作業中に **PDF に矩形を描画** する必要がある場合、このガイドは完全な、すぐに実行できるソリューションを提供します。**図形に影を追加** する方法、影の設定方法、そして最終的に **PDF として文書を保存** する方法を正確に確認できます。
@@ -204,8 +200,3 @@ print(f"PDF successfully created at: {output_path}")
 - [Aspose.Words for Python を使用した PDF ブックマークの最適化](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Aspose.Words for Python で PDF 読み込み時に画像をスキップして最適化](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose.Words Python PDF 操作](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

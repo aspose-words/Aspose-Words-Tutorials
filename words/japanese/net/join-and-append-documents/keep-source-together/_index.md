@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テーブルを一緒に保つ
 
 ## 導入
@@ -139,14 +133,3 @@ Aspose.Words の優れた点は、その柔軟性と使いやすさです。Micr
 ### Aspose.Words for .NET は無料のライブラリですか?
 
 Aspose.Words for .NETは無料トライアルを提供していますが、すべての機能にアクセスするにはライセンスを購入する必要があります。ライセンスオプションについては、 [Aspose 購入ページ](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

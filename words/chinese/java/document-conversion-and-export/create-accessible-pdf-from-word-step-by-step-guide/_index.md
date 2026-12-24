@@ -49,10 +49,6 @@ title: 从 Word 创建可访问的 PDF – 步骤指南
 url: /zh/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建可访问 PDF – 步骤指南
 
 是否曾经需要从 Word 文档 **创建可访问的 PDF**，但不确定该切换哪些设置？你并不孤单。在许多项目中，PDF 必须通过 PDF/UA（PDF/Universal Accessibility）检查，而缺少的标志会把本来格式完好的报告变成屏幕阅读器用户的障碍。
@@ -252,11 +248,3 @@ doc.Save(outputPath, opt);
 - [将 Word 转换为 PDF 生成可访问的 PDF](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [在 Java 中创建 PDF UA 将 Docx 转换为 PDF](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word 转 PDF 将 Docx 转换为 PDF（Java）](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

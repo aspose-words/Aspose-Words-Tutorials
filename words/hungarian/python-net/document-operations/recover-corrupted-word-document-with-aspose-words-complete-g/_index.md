@@ -66,10 +66,6 @@ title: Hibás Word-dokumentum helyreállítása az Aspose.Words segítségével 
 url: /hu/python/document-operations/recover-corrupted-word-document-with-aspose-words-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sérült Word dokumentum helyreállítása – Teljes Aspose.Words útmutató
 
 Próbált már **sérült Word dokumentumot helyreállítani**, és elakadt? Nem egyedül van. Legyen szó áramkimaradásról, ami összezavarta a fájlt, vagy egy rossz letöltésről, ami törött .docx‑et eredményezett, szüksége van egy megbízható módszerre, amellyel megnyithatja anélkül, hogy mindent elveszítene. A jó hír? Az Aspose.Words **automatikus dokumentumhelyreállítást** kínál, amely lehetővé teszi a sérült fájl biztonságos betöltését, és ez az útmutató pontosan megmutatja, **hogyan nyissuk meg a sérült docx** fájlokat Pythonban.
@@ -256,8 +252,3 @@ Próbálja ki a szkriptet, igazítsa saját munkafolyamatához, és ossza meg a 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
 
 - [hogyan állítsuk be a helyreállítási módot és nyissuk meg a sérült Word fájlokat](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

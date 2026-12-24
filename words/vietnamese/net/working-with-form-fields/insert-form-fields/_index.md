@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn trường biểu mẫu hộp kết hợp vào tài liệu Word
 
 Aspose.Words for .NET giúp bạn dễ dàng tạo và thao tác các tài liệu Word theo chương trình. Trong ví dụ này, bạn sẽ học cách chèn trường biểu mẫu hộp kết hợp vào tài liệu Word. Hộp kết hợp bao gồm các mục được xác định trước như "Một", "Hai" và "Ba" với bộ lựa chọn mặc định. Hướng dẫn từng bước này trình bày cách sử dụng `DocumentBuilder` để tạo các tài liệu Word động, tương tác một cách dễ dàng. Hoàn hảo cho các nhà phát triển muốn nâng cao ứng dụng .NET của họ bằng các biểu mẫu Word có thể tùy chỉnh.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 
 Để sử dụng ví dụ, bạn cần cài đặt Aspose.Words for .NET trong môi trường phát triển của mình. Thực hiện theo các bước sau:  
@@ -49,12 +37,3 @@ Aspose.Words for .NET giúp bạn dễ dàng tạo và thao tác các tài liệ
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

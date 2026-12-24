@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládací prvek obsahu pole s formátovaným textem
 
 ## Zavedení
@@ -129,15 +123,3 @@ Můžete vytvořit více `StructuredDocumentTag` instance a postupně je přidá
 
 ### Mohu použít Aspose.Words k úpravě existujících dokumentů?
 Ano, Aspose.Words umožňuje otevírat, upravovat a ukládat existující dokumenty Wordu, včetně přidávání nebo aktualizace SDT.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

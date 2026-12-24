@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd destinationsstilar
 
 ## Introduktion
@@ -97,14 +91,3 @@ Aspose.Words låter dig lägga till dokument i olika format, men det slutliga do
 
 ### Hur kan jag få en gratis provversion av Aspose.Words för .NET?
 Du kan få en gratis provperiod [här](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

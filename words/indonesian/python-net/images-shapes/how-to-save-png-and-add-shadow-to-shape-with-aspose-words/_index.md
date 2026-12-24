@@ -51,10 +51,6 @@ title: Cara menyimpan PNG dan menambahkan bayangan pada bentuk dengan Aspose.Wor
 url: /id/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan PNG dan menambahkan bayangan ke shape dengan Aspose.Words
 
 Jika Anda membutuhkan **cara menyimpan PNG** dari file Word, panduan ini memberikan solusi lengkap yang dapat dijalankan. Anda juga akan melihat cara **menambahkan bayangan ke shape**, **menyimpan dokumen sebagai PDF**, dan **mengekspor Word ke PNG** tanpa meninggalkan lingkungan Aspose.Words.
@@ -245,13 +241,7 @@ Langkah selanjutnya dapat meliputi:
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

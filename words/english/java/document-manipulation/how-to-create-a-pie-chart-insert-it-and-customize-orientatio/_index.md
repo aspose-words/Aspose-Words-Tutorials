@@ -34,10 +34,6 @@ title: How to create a pie chart, insert it, and customize orientation in Java
 url: /java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create a pie chart, insert it, and customize orientation in Java
 
 If you need to **create a pie chart** inside a Word document, this guide shows you exactly how to do it. You’ll see how to **insert pie chart**, explode a slice for emphasis, and **change chart orientation** with a simple rotation.
@@ -184,16 +180,9 @@ Next, you might explore **changing chart orientation** further by applying 3‑D
 
 Feel free to modify the data, slice index, or rotation angle to match your own reporting needs, and share your results with the community!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

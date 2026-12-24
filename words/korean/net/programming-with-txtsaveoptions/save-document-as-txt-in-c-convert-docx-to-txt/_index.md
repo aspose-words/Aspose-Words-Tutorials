@@ -22,17 +22,6 @@ title: C#에서 문서를 TXT로 저장 – DOCX를 TXT로 변환
 url: /ko/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-convert-docx-to-txt/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 문서를 TXT로 저장 – DOCX를 TXT로 변환
 
 Word 파일이 원본인데 **save document as txt**가 필요했던 적 있나요? 혼자가 아닙니다. 많은 자동화 파이프라인에서 DOCX 보고서를 받지만, 하위 시스템은 순수 텍스트만 이해합니다. 좋은 소식은? 몇 줄의 C# 코드만으로 **convert docx to txt**를 수행하고, 유니코드 문자를 보존하며, Office Math를 읽을 수 있는 기호로 내보낼 수 있습니다—IDE를 떠날 필요도 없습니다.
@@ -206,8 +195,3 @@ class TxtExportDemo
 **In a nutshell:** 이제 C#에서 *save document as txt*하는 방법, *convert docx to txt*하는 방법, 올바른 *set encoding* 방법, 그리고 평문으로 *export math*하는 가장 빠른 방법을 알게 되었습니다. 코드를 프로젝트에 삽입하고 옵션을 환경에 맞게 조정하면 전문가 수준으로 평문 내보내기를 처리할 수 있습니다.
 
 궁금한 점이나 변환이 어려운 DOCX가 있나요? 아래 댓글로 알려 주세요. 함께 문제를 해결해 봅시다. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

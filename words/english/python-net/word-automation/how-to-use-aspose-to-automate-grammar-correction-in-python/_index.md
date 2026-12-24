@@ -32,10 +32,6 @@ title: How to Use Aspose to Automate Grammar Correction in Python
 url: /python/word-automation/how-to-use-aspose-to-automate-grammar-correction-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose to Automate Grammar Correction in Python
 
 Ever wondered **how to use aspose** to clean up a document without opening Word manually? You're not the only one—developers constantly ask, “Is there a way to run a grammar check programmatically and let the AI fix the mistakes?” The good news is that Aspose.Words for Python, paired with an OpenAI model, can do exactly that.  
@@ -226,16 +222,9 @@ Open the saved file; the three highlighted errors will be corrected, and the res
 
 We’ve covered **how to use aspose** to perform a full grammar
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

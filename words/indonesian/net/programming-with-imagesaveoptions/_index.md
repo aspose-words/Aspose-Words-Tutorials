@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Imagesaveoptions
 
 Tutorial Aspose.Words untuk .NET tentang Pemrosesan Kata dengan ImageSaveOptions akan membantu Anda menguasai fitur manipulasi gambar tingkat lanjut dalam dokumen Word Anda. Tutorial langkah demi langkah ini akan memandu Anda menggunakan opsi penyimpanan gambar, termasuk mengompresi, memilih format gambar, mengatur kualitas gambar, dan banyak lagi. Anda akan mempelajari cara menyesuaikan pemrosesan gambar saat membuat atau mengonversi dokumen, yang memberi Anda kendali yang tepat atas tampilan dan ukuran gambar dalam file Word Anda.
@@ -31,13 +25,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Buat Grid PNG dari Dokumen Word – Panduan Langkah demi Langkah](./create-png-grid-from-word-document-step-by-step-guide/) | Pelajari cara membuat grid gambar PNG dari dokumen Word menggunakan Aspose.Words untuk .NET dengan contoh kode langkah demi langkah. |
 | [Cara Mengatur Resolusi Saat Mengonversi Word ke PNG – Panduan Lengkap](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Pelajari cara mengatur resolusi saat mengonversi dokumen Word ke PNG menggunakan Aspose.Words untuk .NET dengan panduan lengkap. |
 | [Mengonversi docx ke png – Panduan Lengkap Langkah‑per‑Langkah](./convert-docx-to-png-complete-step-by-step-guide/) | Pelajari cara mengonversi file DOCX menjadi gambar PNG dengan panduan langkah demi langkah lengkap menggunakan Aspose.Words untuk .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

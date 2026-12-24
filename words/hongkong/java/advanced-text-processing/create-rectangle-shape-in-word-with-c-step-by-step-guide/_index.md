@@ -22,10 +22,6 @@ title: 使用 C# 在 Word 中建立矩形形狀 – 步驟指南
 url: /zh-hant/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 C# 建立矩形形狀 – 完整程式教學
 
 有沒有曾經需要在 Word 檔案中 **create rectangle shape**，卻不知道從哪裡開始？你並不孤單——許多開發者在第一次接觸程式化文件產生時都會卡在這裡。好消息是，只要幾行 C# 程式碼，就能插入矩形、**add shadow to shape**，以及 **apply shadow effect**，而不必自行開啟 Word。本指南將一步步說明完整流程，從全新 **create blank document** 到將最終的 **save word document** 儲存至磁碟。
@@ -197,8 +193,3 @@ namespace ShapeShadowDemo
 我們已在 Word 檔案中使用 C# **create rectangle shape**、**add shadow to shape**，並 **apply shadow effect**。透過這五個簡潔步驟，你現在擁有一套可重複使用的文件自動化模式，且知道如何可靠地 **save word document**。隨意調整尺寸、顏色，或將矩形換成其他幾何形狀——Aspose.Words 讓一切變得簡單。
 
 如果本教學對你有幫助，請在 GitHub 上給予星標，或在留言區分享你的變化版本。祝程式開發愉快，願你的文件永遠如同這個帶陰影的矩形般精緻！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

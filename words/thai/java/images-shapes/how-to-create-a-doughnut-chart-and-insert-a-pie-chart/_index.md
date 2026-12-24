@@ -31,10 +31,6 @@ title: วิธีสร้างแผนภูมิดอนัทและ�
 url: /th/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิดอนัทและแทรกแผนภูมิพาย
 
 หากคุณต้องการ **create doughnut chart** ใน Java, บทแนะนำนี้จะพาคุณผ่านขั้นตอนอย่างละเอียด เราจะสาธิตวิธี **insert pie chart** ด้วย Builder API เดียวกัน เพื่อให้คุณสลับสไตล์การแสดงผลได้อย่างง่ายดาย เมื่อจบคู่มือคุณจะได้โปรแกรมที่ทำงานได้สมบูรณ์ สามารถสร้างแผนภูมิทั้งสองประเภทและแสดงการปรับแต่งทั่วไป
@@ -188,8 +184,3 @@ Builder จะผูกแผนภูมิกับ worksheet เฉพาะ 
 - [วิธีสร้างแผนภูมิดอนัทในเอกสาร Word ด้วย Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [บันทึกเอกสาร Word หลังแก้ไขแผนภูมิดอนัทใน Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [แทรกแผนภูมีพายใน Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

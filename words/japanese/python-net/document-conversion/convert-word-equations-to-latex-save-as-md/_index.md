@@ -58,10 +58,6 @@ title: Wordの数式をLaTeXに変換 – .mdとして保存
 url: /ja/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word equations to LaTeX – Save as .md
 
 Word の数式を **手動でコピーせずに LaTeX に変換** したいと思ったことはありませんか？ あなただけではありません。多くの技術文書では、数式が *.docx* ファイル内に埋め込まれていますが、最終的な出力は LaTeX スニペットを含む Markdown ファイルである必要があります。朗報です！ Python と Aspose.Words を数行書くだけで、**Word 文書を .md として保存** でき、ライブラリが重い処理を代行してくれます。
@@ -295,16 +291,9 @@ What’s next? Try adding a table of contents, experiment with custom CSS for yo
 
 Got a twist you’d like to share? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

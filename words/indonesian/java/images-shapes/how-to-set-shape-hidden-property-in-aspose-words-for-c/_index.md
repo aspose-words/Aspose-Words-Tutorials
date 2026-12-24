@@ -37,10 +37,6 @@ title: Cara mengatur properti tersembunyi shape di Aspose.Words untuk C#
 url: /id/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur properti tersembunyi shape di Aspose.Words untuk C#
 
 Jika Anda perlu **mengatur properti tersembunyi shape** dalam dokumen Word, tutorial ini menunjukkan langkah‑langkah tepat menggunakan Aspose.Words untuk .NET. Baik Anda sedang membangun mesin templat, menghasilkan laporan, atau menyisipkan logo yang harus tetap tidak terlihat, Anda akan belajar cara menyisipkan gambar dan menyembunyikan shape sehingga tidak pernah muncul di UI atau output cetak.
@@ -200,8 +196,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat shape persegi panjang di Word dengan Aspose.Words – Panduan langkah demi langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Sisipkan Gambar Inline dalam Dokumen Word menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

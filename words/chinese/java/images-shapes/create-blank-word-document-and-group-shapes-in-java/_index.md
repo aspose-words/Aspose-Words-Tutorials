@@ -34,10 +34,6 @@ title: 在 Java 中创建空白 Word 文档并对形状进行分组
 url: /zh/java/images-shapes/create-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建空白 Word 文档并对形状进行分组
 
 如果您需要以编程方式 **create blank Word document**，Aspose.Words for Java 让这变得简单。本教程将准确演示如何 **create blank Word document**、插入 **group shapes in Word**、应用 **color rectangle shape**，以及最终 **save document as docx**。完成后，您将拥有一个可在任何 Java 项目中直接使用的可复用代码片段。
@@ -237,8 +233,3 @@ public class GroupShapeDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

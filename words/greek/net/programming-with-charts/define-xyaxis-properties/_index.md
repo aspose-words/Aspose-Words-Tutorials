@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ιδιοτήτων άξονα XY σε ένα διάγραμμα
 
 ## Εισαγωγή
@@ -135,15 +129,3 @@ doc.Save(dataDir + "WorkingWithCharts.DefineXYAxisProperties.docx");
 
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βοηθήματα και τεκμηρίωση;
 Μπορείτε να βρείτε περισσότερα εκπαιδευτικά βίντεο και λεπτομερή τεκμηρίωση στο [Aspose.Words για τη σελίδα τεκμηρίωσης .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Lưu docx dưới dạng markdown – Xuất công thức Word sang LaTeX
 url: /vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu docx dưới dạng markdown – Xuất công thức Word sang LaTeX với Aspose.Words
 
 Bạn đã bao giờ cần **save docx as markdown** nhưng gặp khó khăn trong việc giữ các công thức Office Math sắc nét? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp phải vấn đề khi quá trình chuyển đổi mặc định chuyển các công thức thành hình ảnh mờ, buộc phải viết lại thủ công bằng LaTeX.  
@@ -211,8 +207,3 @@ What’s next? Try feeding the generated `.md` into a static‑site generator li
 Got a twist in your workflow, like pulling Word files from Azure Blob storage or streaming them from an API? The same pattern applies; just replace the file‑system `Document` constructor with a stream‑based one.  
 
 Feel free to experiment, and let us know in the comments how this approach solved your conversion headaches. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

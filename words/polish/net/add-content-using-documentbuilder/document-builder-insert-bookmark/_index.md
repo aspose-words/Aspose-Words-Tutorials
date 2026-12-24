@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreator dokumentów Wstaw zakładkę do dokumentu Word
 
 ## Wstęp
@@ -121,14 +115,3 @@ Oczywiście! Możesz dodać tekst, tabele, obrazy lub dowolne inne elementy w za
 
 ### Czy korzystanie z Aspose.Words dla .NET jest bezpłatne?
 Aspose.Words dla platformy .NET jest produktem komercyjnym, ale możesz pobrać bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,23 +60,11 @@ og_description: دليل خطوة بخطوة لتضمين حقل تاريخ حي
 og_image_alt: لقطة شاشة توضح كيفية إدراج حقل DATE ديناميكي في ترويسة مستند Word باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج تاريخ ديناميكي في ترويسة مستند Word باستخدام Aspose.Words
 يوضح هذا الدرس كيفية استخدام فئتي Document و DocumentBuilder في Aspose.Words for .NET لإدراج حقل DATE ديناميكي في الترويسة الأساسية لمستند Word. يتم تحديث الحقل المضاف تلقائيًا إلى التاريخ الحالي في كل مرة يُفتح فيها المستند، مما يضمن أن الترويسة دائمًا تعكس أحدث تاريخ. اتبع الشيفرة خطوة بخطوة لإضافة الحقل وحفظ الملف المحدث.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -115,12 +103,3 @@ A: استبدل `HeaderFooterType.HeaderPrimary` بـ `HeaderFooterType.HeaderFi
 
 **Q: هل يتم تحديث حقل DATE تلقائيًا عندما يُفتح المستند لاحقًا؟**  
 A: يُدرج الحقل باستخدام المفتاح `\\@` فقط، مما يُخبر Word بعرض التاريخ الحالي في كل مرة يتم فيها تحديث الحقل (مثلاً عند فتح الملف أو عند الضغط على Ctrl+Alt+F9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

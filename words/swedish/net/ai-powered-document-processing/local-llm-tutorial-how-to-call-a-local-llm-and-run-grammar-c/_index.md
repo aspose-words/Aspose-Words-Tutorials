@@ -53,10 +53,6 @@ title: Lokal LLM-handledning – Hur man anropar en lokal LLM och kör grammatik
 url: /sv/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lokal LLM-handledning – Anropa en lokal LLM och kör grammatikkontroll
 
 Har du någonsin undrat hur man **köra grammatikkontroll** på en Word‑fil utan att skicka något till molnet? I den här **lokal LLM-handledning** kommer vi att koppla ihop en själv‑hostad stor språkmodell, ladda en `.docx`‑fil och låta AI:n städa upp prosa. Inga API‑nycklar, ingen extern trafik—bara din egen maskin som gör det tunga arbetet.
@@ -259,8 +255,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Ladda med kodning i Word‑dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Ladda krypterat i Word‑dokument](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Återställ korrupt DOCX – Öppna & ladda Word‑dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

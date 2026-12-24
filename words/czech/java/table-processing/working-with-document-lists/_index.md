@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce se seznamy dokumentů
-
 
 Jste připraveni ponořit se do světa manipulace s dokumenty v Javě s Aspose.Words? V této komplexní příručce prozkoumáme složitosti práce se seznamy dokumentů pomocí Aspose.Words pro Javu. Poskytneme vám podrobné pokyny a příklady zdrojového kódu, které vám pomohou plně využít sílu tohoto všestranného Java API. Pojďme na to!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 V této komplexní příručce jsme prozkoumali svět práce se seznamy dokumentů pomocí Aspose.Words pro Javu. Naučili jste se, jak vytvářet, upravovat a extrahovat informace ze seznamů dokumentů, to vše s využitím síly a flexibility Aspose.Words pro Javu. Začněte tyto techniky implementovat ve svých projektech v Javě ještě dnes a zefektivnite své úlohy automatizace dokumentů.
 
-
 ## Často kladené otázky
 
 ### Jak přidám odrážky do seznamu dokumentů?
@@ -120,14 +112,3 @@ Chcete-li převést seznam dokumentů do PDF, jednoduše načtěte dokument pomo
 
 ### Podporuje Aspose.Words pro Javu práci s tabulkami v dokumentech?
 Ano, Aspose.Words pro Javu poskytuje rozsáhlou podporu pro práci s tabulkami, což vám umožňuje bez námahy vytvářet, upravovat a extrahovat tabulková data.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

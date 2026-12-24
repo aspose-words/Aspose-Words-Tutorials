@@ -47,10 +47,6 @@ title: Wordで円グラフを作成し、PNGとして保存する方法
 url: /ja/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wordで円グラフを作成し、PNGとして保存する方法
 
 Microsoft Word ファイル内に **円グラフ** オブジェクトを作成する必要がある場合、このガイドでは Java を使用して正確に行う方法を示します。また、**データ系列を追加** する方法と **円グラフを PNG として保存** する方法も学び、ビジュアルを Word の外部で再利用できるようにします。
@@ -163,8 +159,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 3. **円グラフを PNG として保存**（`radial.png`）。
 4. 変更された Word ファイルを `output.docx` として永続化する。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -172,8 +166,3 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 - [Java 用 Aspose.Words で縦棒グラフを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [.NET 用 Aspose.Words で Word 散布図チャートを作成する](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [.NET 用 Aspose.Words で Word 縦棒グラフを挿入する](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

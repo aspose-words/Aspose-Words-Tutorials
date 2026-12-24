@@ -28,10 +28,6 @@ title: 在 Java 中注册警告回调 – 完整编程指南
 url: /zh/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中注册警告回调 – 完整编程指南
 
 是否曾需要 **注册警告回调** 却不确定如何捕获缺失字体问题？你并不孤单。当文档依赖自定义字体时，静默的字体替换会破坏布局，而唯一可靠的发现方式就是监听警告。在本指南中，我们将演示一个实用方案，既 **注册警告回调**，又 **在字体缺失时进行检测**，防止它们在输出时悄然出错。
@@ -235,8 +231,3 @@ Document loaded and saved successfully.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

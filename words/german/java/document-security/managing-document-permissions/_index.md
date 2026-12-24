@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten von Dokumentberechtigungen
-
 
 ## Einführung
 
@@ -102,13 +95,3 @@ Die Verwaltung von Dokumentberechtigungen ist entscheidend für die Wahrung der 
 Nachdem Sie nun ein solides Verständnis für die Verwaltung von Dokumentberechtigungen mit Aspose.Words für Java haben, ist es an der Zeit, dieses Wissen in die Praxis umzusetzen. Optimieren Sie Ihre Dokumentenverwaltungsprozesse und schützen Sie Ihre Daten mühelos.
 
 Denken Sie daran, dass die Dokumentensicherheit ein fortlaufender Prozess ist. Bleiben Sie also wachsam und nutzen Sie die leistungsstarken Funktionen von Aspose.Words für Java, um Ihre wertvollen Dokumente zu schützen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

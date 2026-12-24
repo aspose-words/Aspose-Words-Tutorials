@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toon bladwijzers verbergen in Word-document
 
 ## Invoering
@@ -158,9 +154,3 @@ Als de bladwijzer niet bestaat, genereert de methode een fout. Zorg ervoor dat d
 
 ### Hoe kan ik ondersteuning krijgen als ik problemen tegenkom?
  U kunt ondersteuning krijgen van de Aspose-gemeenschap[hier](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

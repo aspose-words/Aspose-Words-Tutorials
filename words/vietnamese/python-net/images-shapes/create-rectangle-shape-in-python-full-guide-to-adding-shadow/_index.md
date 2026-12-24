@@ -24,10 +24,6 @@ title: Tạo hình chữ nhật trong Python – Hướng dẫn đầy đủ v�
 url: /vi/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình chữ nhật – Hướng dẫn đầy đủ cho nhà phát triển Python
 
 Bạn đã bao giờ cần **create rectangle shape** trong một tài liệu Word và tự hỏi làm sao để thêm một bóng mờ tinh tế? Có thể bạn đang xây dựng một trình tạo báo cáo và việc trình bày trực quan rất quan trọng—đặc biệt khi kết quả cuối cùng là PDF. Tin tốt là gì? Với Aspose.Words for Python bạn không chỉ **how to add shape** mà còn có thể tinh chỉnh mọi thuộc tính của bóng, từ màu sắc đến khoảng cách, và sau đó **save document as pdf** trong một quy trình liền mạch.
@@ -204,8 +200,3 @@ Chạy script, mở file `ShadowedShape.pdf` tạo ra, và bạn sẽ thấy m�
 Hãy thoải mái thử nghiệm—thay đổi `blur_radius`, chơi với `direction`, hoặc thay `gray` bằng màu đặc trưng của thương hiệu. API đủ linh hoạt để một vài điều chỉnh có thể thay đổi đáng kể ảnh hưởng trực quan.
 
 Có câu hỏi hoặc tình huống khó khăn? Để lại bình luận bên dưới hoặc nhắn tin trên diễn đàn cộng đồng Aspose. Chúc lập trình vui vẻ, và tận hưởng những hình chữ nhật có bóng đẹp mắt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

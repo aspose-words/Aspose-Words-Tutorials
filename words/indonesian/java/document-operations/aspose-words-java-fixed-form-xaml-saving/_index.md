@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Java Aspose.Words untuk Menyimpan Dokumen XAML Berformat Tetap
 
 ## Perkenalan
@@ -228,13 +221,3 @@ Bungkus blok kode Anda dengan pernyataan try-catch untuk mengelola dan mencatat 
 
 **3. Dapatkah saya menggunakan Aspose.Words untuk Java tanpa lisensi?**
 Ya, tetapi Anda akan menghadapi batasan seperti tanda air pada dokumen. Pertimbangkan untuk mengajukan permohonan [lisensi sementara](https://purchase.aspose.com/temporary-license/) jika diperlukan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

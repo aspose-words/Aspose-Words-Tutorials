@@ -56,10 +56,6 @@ title: How to convert docx to markdown with table support in Java
 url: /zh-hant/java/document-conversion-and-export/how-to-convert-docx-to-markdown-with-table-support-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 docx 轉換為支援表格的 markdown
 
 如果您需要在 Java 應用程式中 **convert docx to markdown**，本指南提供即時可執行的解決方案。您將會看到如何將表格匯出為 HTML、設定 markdown 選項，最後 **save Word as markdown** 而不必離開 IDE。  
@@ -222,8 +218,3 @@ HTML 表格被包在 `<p>` 標籤中，因為 Aspose.Words 將表格視為區塊
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Export Markdown from Word using Java – Complete Guide](/words/english/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

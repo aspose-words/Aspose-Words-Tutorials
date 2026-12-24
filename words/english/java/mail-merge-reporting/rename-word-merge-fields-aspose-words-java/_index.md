@@ -13,14 +13,6 @@ keywords:
 
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Rename Word Merge Fields with Aspose.Words for Java: A Developer's Guide
 
 ## Introduction
@@ -229,13 +221,3 @@ Renaming merge fields in Word documents using Aspose.Words for Java is a powerfu
 - **Support**: [Get Help](https://forum.aspose.com/c/words/10)
 
 By following this tutorial, you’ll be well-equipped to rename merge fields in Word documents using Aspose.Words for Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

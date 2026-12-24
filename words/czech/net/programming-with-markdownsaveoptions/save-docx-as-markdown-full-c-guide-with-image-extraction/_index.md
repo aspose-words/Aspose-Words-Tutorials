@@ -24,10 +24,6 @@ title: Uložte docx jako markdown – Kompletní průvodce C# s extrakcí obráz
 url: /cs/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit docx jako markdown – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **save docx as markdown**, ale nebyli jste si jisti, jak zachovat vložené obrázky? Nejste v tom sami. Mnoho vývojářů narazí na problém, když konverze zahodí obrázky a soubor Markdown vypadá prázdně. V tomto průvodci vás provedeme praktickým řešením, které nejen **convert word to markdown**, ale také ukazuje **how to extract images**, automaticky **create resources folder** a správně **how to configure markdown** možnosti pro čistý výstup.
@@ -235,8 +231,3 @@ Nyní můžete automatizovat pipeline dokumentace, migrovat staré Word příru�
 - Prozkoumejte hlouběji další exportní formáty Aspose (HTML, PDF) a zjistěte, jak funguje stejný vzor callbacku.
 
 Máte další scénáře, o které máte zájem? Zanechte komentář nebo otevřete nové téma na fóru Aspose. Šťastné konverze!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

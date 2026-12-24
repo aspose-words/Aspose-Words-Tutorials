@@ -22,10 +22,6 @@ title: โหลดไฟล์ DOCX ที่เสียหายใน C# –
 url: /th/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดไฟล์ DOCX ที่เสีย – คู่มือ Aspose.Words ฉบับสมบูรณ์
 
 เคยลอง **load corrupted docx** แล้วแอปของคุณพังทันทีหรือไม่? มันเป็นภาพที่ทำให้หงุดหงิด—โดยเฉพาะเมื่อส่วนที่เหลือของไฟล์ยังสมบูรณ์ดี ข่าวดีคือ Aspose.Words ให้คุณควบคุมอย่างละเอียดว่าต้องทำอย่างไรกับส่วนที่เสีย เพื่อให้คุณยังคงดึงข้อมูลที่ใช้ได้ออกมาได้
@@ -296,8 +292,3 @@ class LoadCorruptedDocxDemo
 มีคำถามหรือไฟล์ที่ยุ่งยากไม่ทำงาน? แสดงความคิดเห็นด้านล่าง เราจะช่วยกันแก้ไข ปรึกษาและสนุกกับการเขียนโค้ด!
 
 ![แผนภาพแสดงขั้นตอนการโหลดไฟล์ DOCX ที่เสีย](/images/load-corrupted-docx-workflow.png "แผนภาพขั้นตอนการโหลดไฟล์ DOCX ที่เสีย")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

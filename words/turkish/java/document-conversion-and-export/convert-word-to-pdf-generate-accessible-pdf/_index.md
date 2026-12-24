@@ -23,10 +23,6 @@ title: Word'ü PDF'ye Dönüştür – Erişilebilir PDF Oluştur
 url: /tr/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PDF'ye Dönüştür – Erişilebilir PDF Oluştur
 
 Word'ü **PDF'ye dönüştürmek** ihtiyacınız oldu mu ve ortaya çıkan dosyanın erişilebilirlik kontrollerini geçip geçmeyeceğini merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, görünüşte güzel PDF'ler gönderiyor ancak doğru etiketleme veya uyumluluk ayarları eksik olduğu için ekran okuyucularında sorun yaratıyor.  
@@ -188,8 +184,3 @@ Bu, **Word'ü PDF'ye dışa aktarma** sürecinin 30 satırdan az kodla tamamı.
 Denemekten çekinmeyin—kaynak belgeyi değiştirin, farklı uyumluluk seviyelerini deneyin veya bir kapak sayfası ekleyin. API ile ne kadar çok oynarsanız, herhangi bir proje için **erişilebilir pdf olarak kaydetme** konusunda o kadar özgüvenli olursunuz.
 
 Kodlamaktan keyif alın, ve PDF'leriniz her zaman okunabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

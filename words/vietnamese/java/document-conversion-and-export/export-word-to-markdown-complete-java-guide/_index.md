@@ -45,10 +45,6 @@ title: Xuất Word sang Markdown – Hướng dẫn Java hoàn chỉnh
 url: /vi/java/document-conversion-and-export/export-word-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Word sang Markdown – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **export Word to markdown** mà không mất các công thức đẹp mắt? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần chuyển nội dung từ tệp `.docx` sang định dạng markdown sạch sẽ, thân thiện với hệ thống kiểm soát phiên bản, đặc biệt khi tài liệu của họ được lưu trên GitHub hoặc một trình tạo site tĩnh.  
@@ -234,8 +230,3 @@ Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu g
 - [Chuyển đổi docx sang markdown – Xuất Công Thức Toán sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Lưu Hình Ảnh Word – Chuyển Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Khôi Phục DOCX Hỏng & Chuyển Word sang Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

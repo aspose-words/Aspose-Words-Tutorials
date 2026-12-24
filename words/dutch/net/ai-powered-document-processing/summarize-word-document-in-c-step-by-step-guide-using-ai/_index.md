@@ -58,10 +58,6 @@ title: Samenvat Word‑document in C# – stapsgewijze gids met AI
 url: /nl/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samenvatten van Word-document in C# – stapsgewijze handleiding met AI
 
 Als je programmatisch **word document**-inhoud moet **samenvatten**, laat deze tutorial je precies zien hoe. Je leert hoe je een **docx‑bestand laadt**, de **ai‑functie summarize** aanroept, en een **snelle Word‑samenvatting** maakt die je kunt weergeven of opslaan.
@@ -290,8 +286,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Laad met codering in Word-document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Laad versleuteld in Word-document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Gebruik tijdelijke map in Word-document](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

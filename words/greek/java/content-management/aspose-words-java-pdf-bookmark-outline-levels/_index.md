@@ -67,10 +67,6 @@ url: /el/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε σελιδοδείκτες σε PDF με Aspose.Words για Java
 
 ## Εισαγωγή
@@ -261,10 +257,3 @@ doc.save(getArtifactsDir() + "BookmarksOutlineLevelCollection.BookmarkLevels.pdf
 - [Προσθήκη σελιδοδεικτών Word με Aspose.Words για Java – Εισαγωγή, Ενημέρωση, Διαγραφή](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Αποθήκευση Word ως PDF με Aspose Words Βήμα‑βήμα Οδηγός Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Μετατροπή Word σε PDF με Aspose.Words για Java](/words/java/document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

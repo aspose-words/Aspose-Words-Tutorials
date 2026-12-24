@@ -22,10 +22,6 @@ title: Uložení docx jako txt – Kompletní průvodce C#
 url: /cs/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako txt – Kompletní tutoriál v C#
 
 Už jste někdy potřebovali **uložit docx jako txt**, ale nebyli jste si jisti, jak zachovat rovnice? Nejste v tom sami. Mnoho vývojářů narazí na problém, kdy výstup v prostém textu odstraní matematiku a zanechá jen chaotické symboly.  
@@ -239,8 +235,3 @@ Pokud vás zajímají ostatní režimy exportu, vyzkoušejte výměnu `OfficeMat
 - Integrujte s LaTeX renderérem (např. `MathJax`) pro náhled rovnic ve webovém UI.
 
 Máte otázky ohledně **export latex equations** nebo potřebujete pomoc s úpravou procesu pro váš konkrétní workflow? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: C#'de belge yükleme seçeneklerini yapılandırma – Tam Kılavuz
 url: /tr/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta belge yükleme seçeneklerini yapılandırma – Tam Kılavuz
 
 C#'ta **belge yükleme seçeneklerini yapılandırmanız** gerektiğinde, varsayılan yükleme davranışı yeterli gelmedi mi? Belki beklenmedik yazı tipi ikameleri görüyorsunuz ya da bir dosya içe aktarımı sırasında ortaya çıkan her uyarıyı kaydetmek istiyorsunuz. Bu öğreticide, yalnızca bu seçenekleri ayarlamakla kalmayıp aynı zamanda yazı tipi ikamesi uyarıları için bir **uyarı geri çağrısı** gösteren pratik, uçtan uca bir çözümü adım adım inceleyeceğiz.
@@ -268,8 +264,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Gelişmiş Belge İşleme için Python'da Aspose.Words Markdown Yükleme Seçeneklerini Öğrenin](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [HTML, RTF ve TXT Seçenekleriyle Belge Yüklemeyi Optimize Etme](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Aspose.Words for Java'da Belge Seçenekleri ve Ayarlarını Kullanma](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

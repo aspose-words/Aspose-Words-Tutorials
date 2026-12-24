@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tisk konkrétních stránek dokumentu
-
 
 ## Zavedení
 
@@ -107,14 +100,3 @@ Další možnosti tisku, jako je orientace stránky a velikost papíru, můžete
 ### Je k dispozici zkušební verze Aspose.Words pro Javu?
 
 Ano, zkušební verzi Aspose.Words pro Javu si můžete stáhnout z webových stránek. To vám umožní prozkoumat funkce knihovny a zjistit, zda splňuje vaše požadavky, než si zakoupíte licenci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Ekspor Word ke Markdown – Panduan Java Lengkap
 url: /id/java/document-conversion-and-export/export-word-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Word ke Markdown – Panduan Java Lengkap
 
 Pernah bertanya-tanya bagaimana cara **mengekspor Word ke markdown** tanpa kehilangan persamaan rumit Anda? Anda tidak sendirian. Banyak pengembang perlu memindahkan konten dari file `.docx` ke format markdown yang bersih dan ramah version‑control, terutama ketika dokumentasi mereka berada di GitHub atau generator situs statis.  
@@ -231,14 +227,8 @@ Selamat coding, dan jangan ragu meninggalkan komentar jika Anda menemui kendala!
 
 ![Diagram alur Ekspor Word ke Markdown](export-word-to-markdown.png "Diagram alur Ekspor Word ke Markdown")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

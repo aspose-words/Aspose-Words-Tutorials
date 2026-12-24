@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar PDF cifrado
 
 ## Introducción
@@ -117,15 +111,3 @@ Lamentablemente, sin la contraseña correcta, el PDF no se puede descifrar. Mant
 
 ### ¿Cómo puedo obtener una prueba gratuita de Aspose.Words para .NET?
 Puede descargar una prueba gratuita desde [aquí](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

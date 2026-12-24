@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controllo sequenza caselle di testo in Word
 
 ## Introduzione
@@ -160,14 +154,3 @@ Sì, puoi formattare il testo in modo indipendente in ogni casella di testo, ott
 
 ### Dove posso trovare altre risorse su come lavorare con le caselle di testo in Aspose.Words?
 Per maggiori informazioni, consulta il [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/) E [forum di supporto](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

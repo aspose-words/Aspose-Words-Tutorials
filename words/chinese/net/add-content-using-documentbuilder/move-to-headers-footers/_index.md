@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 移至 Word 文档中的页眉页脚
 
 ## 介绍
@@ -125,15 +119,3 @@ Aspose.Words for .NET 是一个库，使开发人员能够使用 C# 以编程方
 
 ### 在哪里可以找到更多示例和教程？
 查看 [文档](https://reference.aspose.com/words/net/) 和 [支持论坛](https://forum.aspose.com/c/words/8) 获取更多示例和社区支持。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

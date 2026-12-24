@@ -54,10 +54,6 @@ title: Aspose.Words के साथ कई वर्ड दस्तावे�
 url: /hi/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ कई Word दस्तावेज़ जनरेट करें
 
 यदि आपको C# में **कई Word दस्तावेज़ जनरेट करने** की आवश्यकता है, तो Aspose.Words एक संक्षिप्त API प्रदान करता है जो फ़ाइल हैंडलिंग की बोइलरप्लेट को हटाता है। चाहे आप एक इनवॉइसिंग सिस्टम बना रहे हों या व्यक्तिगत पत्रों का सेट उत्पन्न करना चाहते हों, यह गाइड आपको **टेम्पलेट से इनवॉइस बनाएं** और **बैच में Word फ़ाइलें जनरेट करें** केवल कुछ लाइनों के कोड से दिखाता है।
@@ -245,8 +241,3 @@ Parallel.ForEach(mergedDocument.Split(), (singleInvoice, state, index) =>
 - [Aspose.Words का उपयोग करके Word दस्तावेज़ में सामग्री जोड़ें और पूर्व जोड़ें](/words/english/net/document-sections/append-section-content/)
 - [Aspose.Words for Java के साथ कई Word फ़ाइलें मिलाएँ](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [Aspose.Words for .NET के साथ Word दस्तावेज़ में पंक्ति स्वरूपण लागू करें](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

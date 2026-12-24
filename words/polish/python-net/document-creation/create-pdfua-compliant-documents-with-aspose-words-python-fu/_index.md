@@ -65,10 +65,6 @@ title: Tworzenie dokumentów zgodnych z PDF/UA przy użyciu Aspose.Words Python 
 url: /pl/python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tworzenie dokumentów zgodnych z pdfua przy użyciu Aspose.Words Python – pełny przewodnik
 
 Zastanawiałeś się kiedyś, jak **tworzyć pliki zgodne z pdfua** bez spędzania godzin nad tagami dostępności? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebny jest dokument PDF/UA‑1 gotowy do złożenia w sprawach prawnych lub rządowych, a standardowe biblioteki PDF albo nie obsługują tego prawidłowo, albo wymagają skomplikowanego ręcznego zarządzania tagami.
@@ -259,8 +255,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

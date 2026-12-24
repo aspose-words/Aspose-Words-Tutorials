@@ -22,10 +22,6 @@ title: 如何从 Word 创建 PDF – 完整 C# 指南
 url: /zh/net/basic-conversions/how-to-create-pdf-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 创建 PDF – 完整 C# 指南
 
 有没有想过 **如何创建 pdf** 而不必与杂乱的第三方工具搏斗？你并不是唯一的遇到这种情况的人。在许多项目中——比如自动化报告生成器、发票流水线或合规性驱动的档案库——将 `.docx` 转换为可靠、可访问的 PDF 是日常必做的任务。  
@@ -189,8 +185,3 @@ pdfSaveOptions.CustomProperties["GeneratedBy"] = Environment.MachineName;
 接下来可以尝试添加目录、嵌入超链接，或实验 PDF/A‑1a 以满足归档需求。如果遇到任何奇怪的问题——比如缺少字体或复杂的公式——欢迎留言，我们一起排查。
 
 祝编码愉快，享受真正可访问 PDF 带来的安心！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

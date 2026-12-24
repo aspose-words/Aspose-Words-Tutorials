@@ -44,10 +44,6 @@ title: Assine documento Word em Java com Aspose.Words – Guia completo
 url: /pt/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assinar Documento Word em Java com Aspose.Words – Guia Completo
 
 Já precisou **assinar documento word** mas não sabia como fazer isso em Java? Você não está sozinho. Em muitas aplicações corporativas é necessário comprovar a integridade de um documento, e fazê‑lo programaticamente economiza horas de trabalho manual. 
@@ -235,8 +231,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Aspose.Words Java: Guia Abrangente para Processamento de Documentos Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose Word 轉 PDF – 在 Java 中將 DOCX 轉換為 PDF](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

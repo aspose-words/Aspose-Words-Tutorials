@@ -25,10 +25,6 @@ title: Word से LaTeX निर्यात कैसे करें – च
 url: /hi/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से LaTeX निर्यात कैसे करें – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी **Word से LaTeX निर्यात कैसे करें** इस बारे में सोचा है बिना प्रत्येक समीकरण को मैन्युअल रूप से कॉपी किए? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें `.docx` फ़ाइल में एम्बेड किए गए समीकरणों के मूल LaTeX कोड की आवश्यकता होती है। अच्छी खबर? कुछ ही पंक्तियों के C# कोड और Aspose.Words लाइब्रेरी के साथ, आप Word को TXT में बदल सकते हैं और LaTeX को स्वचालित रूप से निकाल सकते हैं।
@@ -217,8 +213,3 @@ A: `TxtSaveOptions` जानबूझकर प्लेन‑टेक्स�
 अगली चुनौती के लिए तैयार हैं? पूरे रिसर्च पेपर फ़ोल्डर को कन्वर्ट करने की कोशिश करें, या कोड को इस तरह विस्तारित करें कि वह टेक्स्ट और समीकरण दोनों को शामिल करते हुए पूर्ण LaTeX रिपोर्ट जेनरेट करे। संभावनाएँ असीमित हैं, और अब आपके टूलबॉक्स में एक भरोसेमंद टूल है।
 
 Happy coding, and may your LaTeX exports be error‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

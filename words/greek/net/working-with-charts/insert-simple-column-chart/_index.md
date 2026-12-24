@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή ενός απλού γραφήματος στηλών στο Word χρησιμοποιώντας το Aspose.Words
 
 Το Aspose.Words για .NET διευκολύνει τη δημιουργία επαγγελματικών εγγράφων Word με πλούσιο περιεχόμενο. Σε αυτό το σεμινάριο, θα μάθετε πώς να εισάγετε ένα απλό γράφημα στηλών σε ένα έγγραφο του Word μέσω προγραμματισμού. Θα καλύψουμε κάθε βήμα, από την αρχικοποίηση του εγγράφου έως την προσαρμογή της σειράς γραφημάτων και την αποθήκευση του αρχείου. Είτε δημιουργείτε αναφορές είτε οπτικοποιείτε δεδομένα, αυτός ο οδηγός παρέχει όλες τις λεπτομέρειες που χρειάζεστε για να εξοικειωθείτε με την εισαγωγή γραφημάτων χρησιμοποιώντας το Aspose.Words για .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-simple-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 Για να χρησιμοποιήσετε αυτό το παράδειγμα, βεβαιωθείτε ότι έχετε εγκαταστήσει το Aspose.Words για .NET. Ακολουθήστε τα παρακάτω βήματα:  
 
@@ -49,12 +37,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

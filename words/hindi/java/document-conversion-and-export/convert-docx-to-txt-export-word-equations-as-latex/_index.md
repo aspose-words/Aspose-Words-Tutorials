@@ -58,10 +58,6 @@ title: Aspose का उपयोग करके docx को txt में LaTe
 url: /hi/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose का उपयोग करके LaTeX समीकरणों के साथ docx को txt में कैसे परिवर्तित करें
 
 यदि आप **Aspose का उपयोग कैसे करें** खोज रहे हैं ताकि Word .docx फ़ाइल को साधारण टेक्स्ट में बदल सकें और हर समीकरण को साफ़ LaTeX के रूप में संरक्षित रख सकें, तो आप सही जगह पर आए हैं। यह ट्यूटोरियल आपको सटीक C# चरणों के माध्यम से ले जाता है, बताता है कि प्रत्येक सेटिंग क्यों महत्वपूर्ण है, और वास्तविक‑दुनिया के प्रोजेक्ट्स जैसे डेटा‑विश्लेषण पाइपलाइन या स्थिर‑साइट जेनरेटर के लिए व्यावहारिक टिप्स देता है।
@@ -245,10 +241,3 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 - [Aspose Words के साथ Docx को Markdown में बदलने की पूरी गाइड](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Document को Docx के रूप में सहेजें, Java के साथ Markdown को Word में बदलें](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Aspose Words का उपयोग करके Word को Markdown में निर्यात करने की Java गाइड](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

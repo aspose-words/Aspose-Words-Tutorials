@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按頁面擷取文檔內容
-
 
 您準備好踏上旅程，掌握使用 Aspose.Words for Java 按頁面擷取文件內容的藝術了嗎？您來對地方了！在本綜合指南中，我們將深入探討 Aspose.Words for Java 的複雜性，提供逐步說明和原始程式碼範例，幫助您充分發揮這個強大的 Java API 的潛力。
 
@@ -165,14 +158,3 @@ Aspose.Words for Java 需要有效的授權才能商業使用。確保獲得必�
 ## 結論
 
 恭喜！您已完成使用 Aspose.Words for Java 按頁面擷取文件內容的逐步指南。現在，您擁有了以程式設計方式處理 Word 文件的寶貴技能。隨意探索 Aspose.Words 的更多功能並釋放您在文件處理方面的創造力。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

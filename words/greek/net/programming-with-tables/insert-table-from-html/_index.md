@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πίνακα από Html
 
 ## Εισαγωγή
@@ -107,14 +101,3 @@ doc.Save(dataDir + "WorkingWithTables.InsertTableFromHtml.docx");
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Words για .NET σε μια διαδικτυακή εφαρμογή;
 Ναι, το Aspose.Words για .NET μπορεί να χρησιμοποιηθεί τόσο σε εφαρμογές γραφείου όσο και σε εφαρμογές web, καθιστώντας το ένα ευέλικτο εργαλείο για τον χειρισμό εγγράφων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

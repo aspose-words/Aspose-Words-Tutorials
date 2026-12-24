@@ -52,10 +52,6 @@ title: Java에서 사각형 도형을 추가하고 도형을 그룹화하기
 url: /ko/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 사각형 모양 추가 및 모양 그룹화
 
 Word 문서에 **사각형 모양을 추가**해야 할 때, 이 가이드는 정확한 단계별 절차를 안내합니다. 또한 **모양 크기 설정**, **여러 모양을 그룹화**, **그룹에 모양 추가**하는 방법을 IDE를 떠나지 않고 배울 수 있습니다.
@@ -239,8 +235,3 @@ public class ShapeDemo {
 - [Insert Rectangle Shape in Java – Group and Position Shapes](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Create rectangle shape in a Word document using Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

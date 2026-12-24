@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить диаграмму области в документ Word
 
 ## Введение
@@ -124,14 +118,3 @@ doc.Save(dataDir + "WorkingWithCharts.InsertAreaChart.docx");
 
 ### Где я могу получить временную лицензию для Aspose.Words для .NET?
 Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

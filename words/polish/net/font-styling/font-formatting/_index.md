@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz formatowanie czcionki w programie Word za pomocą Aspose.Words
 
 Ten przewodnik zawiera prosty przykład tworzenia i formatowania dokumentu Word przy użyciu Aspose.Words dla .NET. Nauczysz się dostosowywać właściwości czcionki, takie jak rozmiar, styl i kolor, a następnie wpisywać tekst do dokumentu. Instrukcje krok po kroku ułatwiają zarówno początkującym, jak i doświadczonym programistom włączanie Aspose.Words do swoich aplikacji.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/font-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji 
 1. Wymagania wstępne: Upewnij się, że na Twoim komputerze jest zainstalowany .NET.
 2. Zainstaluj Aspose.Words: 
@@ -37,13 +25,3 @@ Ten przewodnik zawiera prosty przykład tworzenia i formatowania dokumentu Word 
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

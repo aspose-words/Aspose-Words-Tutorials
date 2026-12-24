@@ -21,10 +21,6 @@ title: إنشاء رد نداء تحذيري لتحميل مستندات Word �
 url: /ar/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رد تحذير – تحميل مستند Word واكتشاف الخطوط المفقودة
 
 هل احتجت يوماً إلى **إنشاء رد تحذير** عند تحميل مستند Word وتساءلت لماذا تختفي بعض الخطوط؟ لست وحدك. في العديد من التطبيقات المؤسسية، تتسبب الخطوط المفقودة في فوضى تخطيطية، وبدون رد تحذير مناسب قد لا تلاحظ المشكلة أبداً.  
@@ -260,8 +256,3 @@ namespace FontWarningDemo
 ---
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الارتباط التلقائي
 
 ## مقدمة
@@ -102,14 +96,3 @@ builder.InsertHyperlink("Aspose Website", "http://www.aspose.com"، خطأ)؛
 
 ### كيف يمكنني تحديث أو تغيير ارتباط تشعبي موجود؟
 بإمكانك تحديث ارتباط تشعبي موجود عن طريق الوصول إليه عبر عقد المستند وتعديل خصائصه.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

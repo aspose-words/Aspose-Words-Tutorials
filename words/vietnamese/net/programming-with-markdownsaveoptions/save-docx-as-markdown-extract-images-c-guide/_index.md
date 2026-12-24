@@ -24,10 +24,6 @@ title: Lưu docx thành markdown & trích xuất hình ảnh – Hướng dẫn 
 url: /vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành markdown & trích xuất hình ảnh – Hướng dẫn đầy đủ C# 
 
 Bạn đã bao giờ cần **save docx as markdown** nhưng cũng muốn giữ lại mọi hình ảnh, sơ đồ, hoặc SVG có trong tệp Word không? Bạn không phải là người duy nhất gặp khó khăn này. Trong nhiều dự án—trình tạo trang tĩnh, quy trình tài liệu, hoặc công cụ ghi chú đơn giản—chúng ta phải **convert word to markdown** đồng thời bảo tồn các tài nguyên, nếu không tệp kết quả sẽ trông như một thị trấn hoang.
@@ -244,8 +240,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | Câu hỏi | Trả lời |
 |----------|--------|
 | *Do I need a license for Aspose.Words?* | The library works in
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění zalomení stránek v dokumentu Word
 
 ## Zavedení
@@ -125,14 +119,3 @@ Podporu můžete získat od komunity a fór Aspose na adrese [Podpora Aspose](ht
 
 ### Jaké formáty souborů podporuje Aspose.Words?
 Aspose.Words podporuje řadu formátů souborů, včetně DOCX, DOC, PDF, HTML a dalších. Úplný seznam naleznete v [Dokumentace Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

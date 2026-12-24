@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liste Kaynak Biçimlendirmesini Koru
 
 ## giriiş
@@ -94,14 +88,3 @@ Aspose.Words, büyük belgelerde bile performans için optimize edilmiş, belge 
 
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Daha fazla örnek ve ayrıntılı belgeleri şu adreste inceleyebilirsiniz: [Aspose.Words Belgeleri](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /hu/java/document-loading-and-saving/using-load-options/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a LoadOptions-t az Aspose.Words for Java-ban
 
 Ebben az útmutatóban végigvezetjük, **hogyan állítsuk be a LoadOptions-t** különféle valós életbeli helyzetekben az Aspose.Words for Java használata során. A LoadOptions finomhangolt vezérlést biztosít a dokumentum megnyitásának módja felett – akár frissíteni kell a piszkos mezőket, titkosított fájlokkal dolgozni, alakzatokat Office Math-ra konvertálni, vagy megadni a könyvtárnak, hogy hol tárolja az ideiglenes adatokat. A végére képes lesz testre szabni a betöltési viselkedést, hogy pontosan megfeleljen az alkalmazás követelményeinek.
@@ -249,11 +243,3 @@ V: Teljesen – engedélyezd a `loadOptions.setConvertMetafilesToPng(true)`-val.
 **Last Updated:** 2025-12-27  
 **Tested With:** Aspose.Words for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

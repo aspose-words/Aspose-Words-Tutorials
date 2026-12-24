@@ -83,23 +83,11 @@ og_description: Zobacz, jak programowo dodawać komentarze i nadawać im niestan
 og_image_alt: Zrzut ekranu przedstawiający dokument Word z wystylizowanym tekstem komentarza utworzonym przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj niestandardowy styl do tekstu komentarza w dokumentach Word przy użyciu Aspose.Words
 Ten samouczek pokazuje, jak używać Aspose.Words for .NET do programowego dodawania komentarzy do pliku Word oraz stosowania niestandardowego stylu akapitu do każdego akapitu komentarza. Stylizując tekst komentarza, możesz zapewnić, że wszystkie uwagi są zgodne z identyfikacją wizualną firmy, bez ręcznego formatowania. Przykład obejmuje tworzenie komentarzy, definiowanie stylu oraz przypisywanie tego stylu do każdego bloku komentarza.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -142,12 +130,3 @@ A: Zwraca każdy węzeł `Comment` w drzewie dokumentu, w tym zagnieżdżone odp
 
 **Q: Jeśli uruchomię kod wielokrotnie na tym samym dokumencie, czy zostaną utworzone duplikaty stylu "BrandComment"?**  
 A: Nie, `document.Styles.Add` tworzy styl tylko wtedy, gdy styl o tej nazwie jeszcze nie istnieje; kolejne uruchomienia będą używać istniejącego stylu "BrandComment".
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: 將 DOCX 轉換為 Markdown – 完整指南（含數學匯出）
 url: /zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 DOCX 轉換為 Markdown – 完整指南與數學匯出
 
 有沒有曾經需要 **convert DOCX to Markdown**，卻被那些討厭的公式卡住？你並不孤單。在許多文件流程中，Word 檔案是唯一真實來源，但最終產出卻是 Markdown，通常會包含 LaTeX 風格的數學。這篇教學會精確說明 **how to export math**，同時 **save Word as Markdown**，讓你得到乾淨、可攜的檔案，無需手動複製貼上。
@@ -251,8 +247,3 @@ public class DocxToMarkdown {
 ## 相關教學
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

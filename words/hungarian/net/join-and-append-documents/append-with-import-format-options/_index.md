@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáfűzés importálási formátumbeállításokkal
 
 ## Bevezetés
@@ -112,14 +106,3 @@ A képek kezelése általában zökkenőmentes, de ügyeljen arra, hogy a forrá
 
 ###mentés mentés előtt?
 A dokumentumot egy adatfolyamként renderelheti, vagy az alkalmazásban található megjelenítővel megtekintheti az előnézetét.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

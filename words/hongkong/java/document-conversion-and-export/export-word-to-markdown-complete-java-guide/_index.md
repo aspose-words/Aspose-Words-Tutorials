@@ -43,10 +43,6 @@ title: 將 Word 匯出為 Markdown – 完整 Java 指南
 url: /zh-hant/java/document-conversion-and-export/export-word-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 Word 為 Markdown – 完整 Java 指南
 
 有沒有想過如何在不失去精美公式的情況下 **export Word to markdown**？你並不孤單。許多開發者需要將 `.docx` 檔案的內容搬移到乾淨、適合版本控制的 markdown 格式，特別是當文件放在 GitHub 或靜態網站生成器上時。  
@@ -227,14 +223,8 @@ public class BatchMarkdownExport {
 
 ![匯出 Word 為 Markdown 工作流程圖](export-word-to-markdown.png "匯出 Word 為 Markdown 工作流程圖")
 
-
 ## 接下來你可以學什麼？
 
 - [Convert docx to markdown – 使用 Aspose.Words 匯出數學公式為 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [儲存 Word 圖片 – 使用 Aspose 將 Word 轉換為 Markdown](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [修復損毀的 DOCX 並將 Word 轉換為 Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

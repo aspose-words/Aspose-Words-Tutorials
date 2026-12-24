@@ -39,10 +39,6 @@ title: Erstelle ein leeres Word‑Dokument und füge einer Form in Python einen 
 url: /de/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leeres Word‑Dokument erstellen und Schatten zu einer Form in Python hinzufügen
 
 Wenn Sie ein **leeres Word‑Dokument** mit Aspose.Words für Python erstellen möchten, zeigt Ihnen diese Anleitung die genauen Schritte. Sie erfahren außerdem, **wie man einer Form einen Schatten hinzufügt**, **Schatteneinstellungen anwendet** und **die Schatten‑Deckkraft ändert**, um ein professionelles Aussehen zu erzielen.
@@ -202,17 +198,10 @@ Sie wissen jetzt, wie man in Python **ein leeres Word‑Dokument erstellt**, **e
 
 Experimentieren Sie gern mit den Parametern und integrieren Sie diese Technik in Ihre eigenen Dokument‑Generierung‑Pipelines. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [How to add shadow to a Word shape using Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Add Shadow to Shape in Word with Python – Complete Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

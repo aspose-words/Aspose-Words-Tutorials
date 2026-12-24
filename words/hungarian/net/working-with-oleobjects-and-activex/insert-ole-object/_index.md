@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ole objektum beszúrása Word dokumentumba
 
 ## Bevezetés
@@ -83,14 +77,3 @@ Egyéni ikont adhatsz meg egy `Image` tárgy, mint a `image` paraméter a `Inser
 
 ### Hol találok további dokumentációt az Aspose.Words for .NET-ről?
 Részletes dokumentációt találhat a [Aspose.Words .NET dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

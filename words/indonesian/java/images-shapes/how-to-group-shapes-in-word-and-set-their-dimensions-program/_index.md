@@ -54,10 +54,6 @@ title: Cara mengelompokkan bentuk di Word dan mengatur dimensinya secara program
 url: /id/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengelompokkan bentuk di Word dan mengatur dimensinya secara programatis
 
 Jika Anda perlu **cara mengelompokkan bentuk di Word** dan mengontrol ukuran tepatnya, panduan ini menunjukkan solusi lengkap yang dapat dijalankan. Dengan menggunakan Aspose.Words for Java Anda dapat membuat sebuah persegi panjang, sebuah elips, menambahkannya ke dalam `GroupShape`, dan kemudian **cara mengatur dimensi bentuk** seperti lebar dan tinggi dalam satu file DOCX.
@@ -221,8 +217,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

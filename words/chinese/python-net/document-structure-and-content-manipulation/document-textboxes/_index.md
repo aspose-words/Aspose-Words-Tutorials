@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Word 文档中的文本框增强视觉内容
-
 
 文本框是 Word 文档中一项强大的功能，它允许您创建美观且井然有序的内容布局。使用 Aspose.Words for Python，您可以将文本框无缝集成到文档中，从而将文档生成提升到一个新的水平。在本分步指南中，我们将探索如何使用 Aspose.Words Python API 通过文本框增强视觉内容。
 
@@ -131,13 +124,3 @@ doc.save("output.docx")
 是的，您可以从一个文档复制文本框，然后使用 `builder.insert_node` 方法。
 
 使用 Aspose.Words for Python，您可以创建美观且结构清晰的文档，并无缝集成文本框。尝试不同的样式、布局和内容，提升 Word 文档的视觉冲击力。祝您文档设计愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

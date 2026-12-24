@@ -23,10 +23,6 @@ title: كيفية إنشاء PDF من DOCX في C# – دليل خطوة بخط�
 url: /ar/net/basic-conversions/how-to-create-pdf-from-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PDF من DOCX في C# – دليل كامل
 
 هل تساءلت يومًا **كيفية إنشاء PDF** من مستند Word دون التعامل مع أدوات سطر الأوامر المعقدة؟ لست وحدك. في العديد من تطبيقات المؤسسات نحتاج إلى تحويل ملفات `.docx` إلى PDFs في الوقت الفعلي—فكر في الفواتير، التقارير، أو العقود القانونية. الخبر السار؟ ببضع أسطر من C# ومكتبة Aspose.Words، تصبح العملية سهلة للغاية.
@@ -196,8 +192,3 @@ cover.Save(pdfPath, pdfSaveOptions);
 جرّبه، عدّل الخيارات، ودع المكتبة تقوم بالعمل الشاق. برمجة سعيدة!
 
 ![كيفية إنشاء PDF باستخدام Aspose.Words في C#](path/to/image.png "كيفية إنشاء PDF باستخدام Aspose.Words في C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

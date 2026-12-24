@@ -25,10 +25,6 @@ title: Zapisz docx jako markdown – eksportuj równania Word do LaTeX przy uży
 url: /pl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako markdown – eksportuj równania Word do LaTeX przy użyciu Aspose.Words
 
 Czy kiedykolwiek potrzebowałeś **zapisz docx jako markdown**, ale utknąłeś, jak zachować równania Office Math w ostrej formie? Nie jesteś jedyny. Większość programistów napotyka problem, gdy domyślna konwersja zamienia równania w rozmyte obrazy, zmuszając do ręcznego przepisania ich w LaTeX.  
@@ -211,8 +207,3 @@ Co dalej? Spróbuj wprowadzić wygenerowany plik `.md` do generatora stron staty
 Masz niestandardowy przepływ pracy, np. pobieranie plików Word z Azure Blob storage lub strumieniowanie ich z API? Ten sam wzorzec ma zastosowanie; po prostu zamień konstruktor `Document` oparty na systemie plików na wersję opartą na strumieniu.  
 
 Śmiało eksperymentuj i daj nam znać w komentarzach, jak to podejście rozwiązało Twoje problemy z konwersją. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

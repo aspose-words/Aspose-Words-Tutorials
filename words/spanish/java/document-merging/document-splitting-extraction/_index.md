@@ -7,12 +7,7 @@ weight: 14
 url: /es/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # División y extracción de documentos
-
 
 ## Introducción
 
@@ -117,9 +112,3 @@ Sí, Aspose.Words para Java puede extraer texto de documentos escaneados con cap
 ### ¿Dónde puedo acceder a la documentación de Aspose.Words para Java?
 
  Puede encontrar la documentación de Aspose.Words para Java[aquí](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

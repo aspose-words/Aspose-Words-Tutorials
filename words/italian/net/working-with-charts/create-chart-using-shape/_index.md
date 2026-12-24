@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un grafico a linee in Word usando Aspose.Words  
 
 Aspose.Words per .NET consente agli sviluppatori di creare facilmente documenti visivamente accattivanti e professionali. Questo tutorial ti guiderà passo dopo passo nella creazione di un grafico a linee in un documento Word utilizzando Aspose.Words per .NET. Che tu stia creando report, dashboard o presentazioni, la possibilità di incorporare grafici dinamici migliora l'impatto dei tuoi documenti. Segui il semplice esempio di codice fornito per iniziare, completo di spiegazioni dettagliate, immagini e suggerimenti per garantire una perfetta integrazione nel tuo progetto.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/create-chart-using-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 
 1. Scarica Aspose.Words per .NET:  
@@ -38,16 +26,6 @@ Aspose.Words per .NET consente agli sviluppatori di creare facilmente documenti 
    - Per la valutazione, richiedi una [licenza temporanea](https://purchase.aspose.com/temporary-license/).  
    - Acquista una licenza completa da [Negozio Aspose](https://purchase.aspose.com/buy).  
 
-
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: How to add shadow to shape in Word using Python
 url: /python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add shadow to shape in Word using Python
 
 If you need to **how to add shadow to shape in Word**, this guide shows you the exact steps with Aspose.Words for Python. By the end of the tutorial you’ll have a Word document where the first shape displays a black shadow with custom offset and blur.
@@ -146,17 +142,10 @@ Next, try combining this technique with other formatting options such as **set s
 
 *Ready to automate more Word features? Check out our tutorials on “how to change shape fill color in Word” and “how to insert watermarks with Aspose.Words”.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [How to apply shadow effect to a Word shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [Create Word Document Python – Add Shadow to Shape Guide](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्राथमिकता के साथ फ़ॉन्ट फ़ोल्डर सेट करें
 
 ## परिचय
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersWithPriority.pdf");
 
 ### क्या कस्टम फ़ॉन्ट फ़ोल्डरों के लिए नेटवर्क पथ का उपयोग करना संभव है?
 हां, आप नेटवर्क पथ को कस्टम फ़ॉन्ट फ़ोल्डर के रूप में निर्दिष्ट कर सकते हैं, जिससे आप नेटवर्क स्थान पर फ़ॉन्ट संसाधनों को केंद्रीकृत कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

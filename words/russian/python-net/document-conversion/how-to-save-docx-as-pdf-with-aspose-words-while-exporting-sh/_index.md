@@ -52,10 +52,6 @@ title: Как сохранить docx в pdf с помощью Aspose.Words пр
 url: /ru/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить docx как pdf с помощью Aspose.Words при экспорте фигур
 
 Если вам нужно **save docx as pdf** и сохранить каждую плавающую фигуру точно на своём месте, это руководство покажет полный процесс. К концу урока вы сможете конвертировать документ Word в PDF, правильно экспортировать фигуры и понять, почему каждый параметр важен.
@@ -201,8 +197,3 @@ if __name__ == "__main__":
 - [How to save docx as pdf with Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Save docx as pdf & detect missing fonts using Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

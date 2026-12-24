@@ -23,10 +23,6 @@ title: วิธีส่งออก LaTeX จาก Word – คู่มื�
 url: /th/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก LaTeX จาก Word – คำแนะนำ C# ฉบับเต็ม
 
 เคยสงสัย **วิธีการส่งออก LaTeX จาก Word** โดยไม่ต้องคัดลอกสมการทีละอันหรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องได้โค้ด LaTeX ดิบของสมการที่ฝังอยู่ในไฟล์ `.docx` ข่าวดีคืออะไร? ด้วยไม่กี่บรรทัดของ C# และไลบรารี Aspose.Words คุณสามารถแปลง Word เป็น TXT และดึง LaTeX ออกมาโดยอัตโนมัติได้
@@ -215,8 +211,3 @@ A: `TxtSaveOptions` ถูกออกแบบให้เป็นข้อค
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองแปลงโฟลเดอร์เต็มของงานวิจัย, หรือขยายโค้ดให้สร้างรายงาน LaTeX ฉบับเต็มที่รวมทั้งข้อความและสมการ ไม่ว่าคุณจะทำอะไร เครื่องมือที่เชื่อถือได้นี้พร้อมให้คุณใช้แล้ว
 
 ขอให้เขียนโค้ดสนุกและ LaTeX ของคุณปราศจากข้อผิดพลาด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

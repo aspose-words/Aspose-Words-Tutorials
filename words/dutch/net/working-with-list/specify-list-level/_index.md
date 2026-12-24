@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijstniveau opgeven
 
 ## Invoering
@@ -132,14 +126,3 @@ Ja, u kunt verschillende typen lijsten in één document gebruiken door indien n
 
 ### Waar kan ik meer documentatie vinden over Aspose.Words voor .NET?
 Gedetailleerde documentatie vindt u hier [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

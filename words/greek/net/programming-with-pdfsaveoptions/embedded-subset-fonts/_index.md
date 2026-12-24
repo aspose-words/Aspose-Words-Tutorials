@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση γραμματοσειρών υποσυνόλου σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -91,15 +85,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.EmbedSubsetFonts.pdf", saveOptions
 
 ### Πώς μπορώ να επαληθεύσω ποιες γραμματοσειρές είναι ενσωματωμένες στο PDF μου;
 Μπορείτε να ανοίξετε το PDF στο Adobe Acrobat Reader και να ελέγξετε τις ιδιότητες στην καρτέλα Γραμματοσειρές για να δείτε τις ενσωματωμένες γραμματοσειρές.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

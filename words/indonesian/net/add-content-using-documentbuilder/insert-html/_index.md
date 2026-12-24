@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan HTML ke dalam dokumen Word
 
 ## Perkenalan
@@ -116,14 +110,3 @@ Anda bisa memulai dengan [uji coba gratis](https://releases.aspose.com/) atau me
 
 ### Di mana saya dapat menemukan lebih banyak tutorial dan contoh?  
 Itu [dokumentasi](https://reference.aspose.com/words/net/) Dan [forum dukungan](https://forum.aspose.com/c/words/8) adalah tempat yang bagus untuk memulai untuk panduan yang lebih rinci dan dukungan komunitas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

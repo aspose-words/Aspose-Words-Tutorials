@@ -22,10 +22,6 @@ title: Hogyan ágyazzunk be képeket a Markdownba DOCX‑ből
 url: /hu/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be képeket a Markdownba DOCX-ből
 
 Gondolkodtál már azon, **hogyan ágyazzunk be képeket**, miközben egy Word fájlt tiszta Markdown dokumentummá alakítod? Nem vagy egyedül – a fejlesztők gyakran akadnak el, amikor a képek elvesznek vagy elmosódottak lesznek a konverzió után. A jó hír? Néhány C# sorral minden képet élesen tarthatsz, a matematikát LaTeX‑ként exportálhatod, és egy közzétételre kész `.md` fájlt kapsz.
@@ -220,8 +216,3 @@ Ha készen állsz a továbblépésre, fontold meg:
 Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a Markdown dokumentumaid olyan kifinomultak legyenek, mint az eredeti Word fájlok. Van kérdésed vagy egy szokatlan szélhelyzet? Írj egy megjegyzést — jó kódolást!  
 
 ![hogyan ágyazzunk be képeket példa](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

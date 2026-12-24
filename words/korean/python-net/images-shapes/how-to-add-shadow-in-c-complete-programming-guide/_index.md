@@ -19,10 +19,6 @@ title: C#에서 그림자 추가 방법 – 완전한 프로그래밍 가이드
 url: /ko/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 그림자 추가하기 – 완전 프로그래밍 가이드
 
 C#에서 그림자를 추가하는 것은 그래픽에 입체감을 주고 싶을 때 흔히 필요한 작업입니다. 이 튜토리얼에서는 그림자 거리 설정, 흐림 정도 조정, 적절한 색상 선택까지 도형의 그림자를 설정하는 정확한 단계를 살펴보겠습니다.  
@@ -247,8 +243,3 @@ dotnet run
 각 변형은 동일한 핵심 개념을 강화하므로, 어떤 상황에서도 그림자를 자유롭게 커스터마이징할 수 있게 됩니다.  
 
 추가 질문이 있나요? 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

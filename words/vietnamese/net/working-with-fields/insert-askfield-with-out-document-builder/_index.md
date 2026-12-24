@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn ASKField mà không cần Document Builder
 
 ## Giới thiệu
@@ -129,14 +123,3 @@ Có, việc cập nhật trường ASK sẽ đảm bảo rằng tất cả các 
 
 ### Tôi có thể tùy chỉnh văn bản nhắc nhở và phản hồi mặc định không?
 Chắc chắn rồi! Bạn có thể thiết lập văn bản nhắc nhở tùy chỉnh và phản hồi mặc định để điều chỉnh trường ASK theo nhu cầu cụ thể của bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

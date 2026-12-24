@@ -65,10 +65,6 @@ title: C# और Aspose.Words के साथ Word में आकार क�
 url: /hi/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# और Aspose.Words के साथ Word में शैप को छिपाने का तरीका
 
 यदि आपको Word में शैप को छिपाना है जबकि शैप दस्तावेज़ संरचना में बना रहे, यह ट्यूटोरियल आपको ठीक-ठीक दिखाता है। Aspose.Words for .NET का उपयोग करके आप एक rectangle शैप डाल सकते हैं, उसे छिपा सकते हैं, और बाद में प्रोसेसिंग के लिए उसकी स्थिति को बरकरार रख सकते हैं।
@@ -261,8 +257,3 @@ A: PDF में कन्वर्ट करते समय, छिपे ह�
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

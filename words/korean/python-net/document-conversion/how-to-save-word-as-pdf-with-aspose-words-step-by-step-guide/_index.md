@@ -48,10 +48,6 @@ title: Aspose Words로 Word를 PDF로 저장하는 방법 – 단계별 가이
 url: /ko/python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Words를 사용하여 Word를 PDF로 저장하는 방법 – 단계별 가이드
 
 프로그램matically **save Word as PDF** 해야 한다면, 이 가이드는 Aspose Words for Python을 사용하여 정확히 어떻게 하는지 보여줍니다. 배치 처리 서비스나 한 번 클릭으로 내보내기 버튼을 구축하든, 아래 솔루션을 통해 몇 줄의 코드만으로 docx를 pdf로 변환할 수 있습니다.
@@ -210,8 +206,3 @@ A: Aspose PDF(`aspose-pdf`)를 사용해 생성된 PDF들을 연결하거나, 
 
 - [Aspose.Words를 사용하여 Word를 PDF로 저장 – 완전한 C# 가이드](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Aspose Words를 사용하여 Word를 PDF로 저장 – 완전한 C# 가이드](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

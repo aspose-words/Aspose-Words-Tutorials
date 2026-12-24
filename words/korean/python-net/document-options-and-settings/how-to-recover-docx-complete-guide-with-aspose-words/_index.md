@@ -49,10 +49,6 @@ title: DOCX 복구 방법 – Aspose.Words와 함께하는 완전 가이드
 url: /ko/python/document-options-and-settings/how-to-recover-docx-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX 복구 방법 – Aspose.Words 완전 가이드
 
 갑자기 전원이 끊기거나 버그가 있는 서드파티 편집기 때문에 열리지 않는 **docx 복구 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서 손상된 DOCX 파일 하나가 전체 워크플로를 멈추게 할 수 있지만, Aspose.Words는 프로그래밍 방식으로 제어할 수 있는 안전망을 제공합니다.
@@ -245,12 +241,6 @@ if __name__ == "__main__":
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

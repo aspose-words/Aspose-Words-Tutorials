@@ -29,10 +29,6 @@ title: حفظ ملف docx كـ pdf واكتشاف الخطوط المف�
 url: /ar/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ pdf واكتشاف الخطوط المفقودة باستخدام Aspose.Words
 
 هل احتجت يومًا إلى **save docx as pdf** لكنك كنت قلقًا من أن ملف PDF الناتج قد يبدل الخطوط التي لا تملكها بصمت؟ لست وحدك. في العديد من خطوط أنابيب المؤسسات، إن تحذير الخط المفقود هو الفارق بين تقرير بمظهر احترافي وفوضى مشوشة.  
@@ -205,8 +201,3 @@ namespace WordToPdfWithFontTracking
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [حفظ PDF إلى صيغة Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

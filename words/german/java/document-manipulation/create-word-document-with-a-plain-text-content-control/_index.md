@@ -66,10 +66,6 @@ title: Word-Dokument mit einem einfachen Text‑Inhaltssteuerelement erstellen
 url: /de/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument mit einem einfachen Text‑Inhaltssteuerelement erstellen
 
 Wenn Sie ein **Word-Dokument** erstellen müssen, das einen vom Benutzer editierbaren Bereich enthält, ist ein einfaches Text‑Inhaltssteuerelement der zuverlässigste Ansatz. Dieses Tutorial zeigt genau, wie man ein Structured Document Tag (SDT) einfügt, einen Platzhalter festlegt und das Ergebnis als **docx with placeholder** speichert. Sie sehen ein vollständiges, ausführbares Java‑Beispiel, das mit Aspose.Words for Java 23.8 funktioniert.
@@ -229,8 +225,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word-Dokument in Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Wie man PDF-Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Hoe een ActiveX‑knop in Word invoegen – Knopbijschrift instellen
 url: /nl/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een ActiveX‑knop in Word in te voegen – Knopbijschrift instellen
 
 Heb je je ooit afgevraagd **hoe je ActiveX**‑besturingselementen in een Word‑bestand kunt invoegen zonder de UI te openen? Je bent niet de enige. In veel bedrijfsapplicaties heb je een klikbare knop nodig die een macro uitvoert, en dit programmatically doen bespaart uren. Deze gids laat je precies zien **hoe je ActiveX** CommandButton kunt invoegen met Aspose.Words for Java, en—ja—hoe je **knopbijschrift instelt** zodat de gebruiker weet wat hij moet klikken.
@@ -223,8 +219,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

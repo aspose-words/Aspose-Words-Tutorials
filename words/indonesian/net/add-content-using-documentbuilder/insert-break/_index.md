@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Break Dalam Dokumen Word
 
 ## Perkenalan
@@ -136,14 +130,3 @@ Ya, Aspose.Words kompatibel dengan .NET Core dan .NET Framework.
 
 ### Bisakah saya mengotomatiskan tugas dokumen yang rumit dengan Aspose.Words?
 Tentu saja! Aspose.Words dirancang untuk menangani tugas-tugas otomatisasi dokumen yang rumit, menjadikannya alat yang hebat bagi para pengembang.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

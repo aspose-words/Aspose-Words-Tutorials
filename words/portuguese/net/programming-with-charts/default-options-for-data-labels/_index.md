@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir opções padrão para rótulos de dados em um gráfico
 
 ## Introdução
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## Etapa 1: Criar um novo documento
-
 
 A jornada começa com a criação de um novo documento e a inicialização de um `DocumentBuilder`. O `DocumentBuilder` A classe fornece um conjunto de métodos para manipular o conteúdo do documento facilmente.
 
@@ -150,16 +143,3 @@ Sim, o Aspose.Words é compatível com o .NET Core. Você pode encontrar mais in
 
 ### Como posso comprar uma licença para o Aspose.Words?
 Você pode comprar uma licença do [Loja Aspose](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

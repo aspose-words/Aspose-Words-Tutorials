@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enumerare i nodi figlio
 
 ## Introduzione
@@ -111,15 +105,3 @@ Puoi iniziare con una prova gratuita o ottenere una licenza temporanea da [Qui](
 
 ### Dove posso trovare altri esempi e documentazione?
 Visita il [Documentazione di Aspose.Words per l'API .NET](https://reference.aspose.com/words/net/) per ulteriori esempi e documentazione dettagliata.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

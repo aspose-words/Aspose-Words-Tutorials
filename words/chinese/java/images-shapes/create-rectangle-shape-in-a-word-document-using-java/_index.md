@@ -50,10 +50,6 @@ title: 使用 Java 在 Word 文档中创建矩形形状
 url: /zh/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 Word 文档中创建矩形形状
 
 如果您需要在 Word 文件中**创建矩形形状**，本指南将向您展示如何使用 Java 完成此操作。您将看到如何**向 Word 添加形状**、控制**设置形状尺寸**，以及最终**保存 Word 文档**，而无需离开 IDE。
@@ -231,8 +227,3 @@ public class RectangleShapeDemo {
 - [创建 Word 文档 Java – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [在 Java Word 文档中创建矩形形状 – 完整分步指南](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [创建 Word 文档 Java – 隐藏形状并设置填充颜色](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

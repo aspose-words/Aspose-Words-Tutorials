@@ -21,10 +21,6 @@ title: Cách bắt các cảnh báo trong Aspose.Words – Hướng dẫn chi ti
 url: /vi/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Ghi Nhận Cảnh Báo trong Aspose.Words – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách ghi nhận cảnh báo** xuất hiện khi Aspose.Words tải một tài liệu chưa? Trong nhiều dự án thực tế, bạn sẽ thấy các cảnh báo thay thế phông chữ, ghi chú tính năng đã lỗi thời, hoặc thậm chí các thông báo liên quan đến bảo mật. Bỏ qua chúng giống như lái xe với kính chắn gió bị nứt—bạn có thể đến đích, nhưng sẽ không biết khi nào có thứ gì đó sắp hỏng.
@@ -267,8 +263,3 @@ Chúng tôi đã trình bày **cách ghi nhận cảnh báo** trong Aspose.Words
 Bước tiếp theo? Hãy thử thay thế các lời gọi `Console.WriteLine` bằng một logger có cấu trúc như Serilog, hoặc đẩy các cảnh báo vào Application Insights để giám sát thời gian thực. Bạn cũng có thể khám phá mẫu `DocumentVisitor` nếu cần kiểm tra nội dung tài liệu sau khi tải.
 
 Có câu hỏi về các loại cảnh báo khác hoặc chiến lược nhúng phông chữ? Để lại bình luận bên dưới—chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

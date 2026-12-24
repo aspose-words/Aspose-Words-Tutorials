@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中获取段落样式分隔符
-
 
 ## 介绍
 
@@ -108,14 +101,3 @@ using System;
 
 ### 我可以免费使用 Aspose.Words 吗？
 Aspose.Words 提供 [免费试用](https://releases.aspose.com/) 并且还提供 [临时执照](https://purchase.aspose.com/temporary-license/) 以供评估。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

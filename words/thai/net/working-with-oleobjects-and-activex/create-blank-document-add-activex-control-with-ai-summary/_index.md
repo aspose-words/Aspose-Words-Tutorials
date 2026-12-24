@@ -35,10 +35,6 @@ title: สร้างเอกสารเปล่า, เพิ่มคอ�
 url: /th/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสารเปล่า, เพิ่มควบคุม ActiveX พร้อมสรุป AI
 
 หากคุณต้องการ **สร้างเอกสารเปล่า** และฝังองค์ประกอบเชิงโต้ตอบ คู่มือนี้จะแสดงวิธี **เพิ่มควบคุม ActiveX**, รัน **AI summarizer**, **แปลข้อความเป็นภาษาสเปน**, และสุดท้าย **บันทึกเอกสาร Word** คุณจะได้เห็นโปรแกรม C# ที่ทำงานได้เต็มรูปแบบซึ่งใช้ Aspose.Words, Aspose.Words.AI, และคีย์คลาวด์ที่จำเป็น
@@ -77,15 +73,9 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 ```
 
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญคุณสมบัติเพิ่มเติมของ API และสำรวจวิธีการนำไปใช้แบบทางเลือกในโครงการของคุณ
 
 - [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [สร้างเอกสาร Word พร้อมตารางโดยใช้ Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

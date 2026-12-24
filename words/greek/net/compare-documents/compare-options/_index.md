@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύγκριση επιλογών σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -138,14 +132,3 @@ Console.WriteLine(docA.Revisions.Count == 0 ? "Documents are equal" : "Documents
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;  
 Μπορείτε να βρείτε περισσότερα παραδείγματα και λεπτομερή τεκμηρίωση στο [Aspose.Words για τεκμηρίωση .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

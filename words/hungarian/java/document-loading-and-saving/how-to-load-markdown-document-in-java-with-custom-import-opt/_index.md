@@ -54,10 +54,6 @@ title: Hogyan töltsünk be markdown dokumentumot Java-ban egyedi importálási 
 url: /hu/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be markdown dokumentumot Java-ban egyedi importálási beállításokkal
 
 Ha **markdown dokumentumot** kell betöltenie, miközben megőrzi a specifikus formázást, ez az útmutató egy tömör, termelés‑kész megoldást mutat be. A `LoadOptions` példány konfigurálásával szabályozhatja, hogyan importálódik az aláhúzott stílus és egyéb funkciók a forrásfájlból.
@@ -206,8 +202,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Markdown aláhúzás betöltése Java‑ban – teljes programozási útmutató](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [Hogyan töltsön be Markdown‑t Java‑ban – Teljes útmutató](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [Hogyan olvasson és töltsön be egy Markdown fájlt Java‑ban az Aspose.Words segítségével](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

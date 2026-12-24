@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sestavte si stůl stylově
 
 ## Zavedení
@@ -154,14 +148,3 @@ Rozhodně! Aspose.Words pro .NET podporuje různé typy dokumentů, včetně DOC
 
 ### Kde najdu další příklady a dokumentaci?
 Komplexní dokumentaci a příklady naleznete na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

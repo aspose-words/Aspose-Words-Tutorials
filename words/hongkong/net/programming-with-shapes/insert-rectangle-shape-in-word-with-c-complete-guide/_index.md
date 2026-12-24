@@ -53,10 +53,6 @@ title: 使用 C# 在 Word 中插入矩形形狀 – 完整指南
 url: /zh-hant/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 C# 插入矩形形狀 – 完整指南
 
 如果您需要在 Word 文件中使用 C# **insert rectangle shape**，本指南會向您展示完整步驟。您還將學習 **how to hide shape** 使其不會出現在最終檔案中，這回應了常見問題 **hide shape in Word**，並示範如何以程式方式 **create hidden shape**。
@@ -213,8 +209,3 @@ foreach (Shape shp in document.GetChildNodes(NodeType.Shape, true))
 以下教學涵蓋與本指南緊密相關的主題，建立在已示範的技巧之上。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

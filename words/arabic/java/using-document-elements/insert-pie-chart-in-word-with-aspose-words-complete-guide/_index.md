@@ -47,10 +47,6 @@ title: إدراج مخطط دائري في Word باستخدام Aspose.Words �
 url: /ar/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مخطط دائري في Word باستخدام Aspose.Words – دليل كامل
 
 هل احتجت يوماً إلى **إدراج مخطط دائري** في تقرير Word لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من تطبيقات الأعمال، يضيف المخطط الدائري تأثيرًا بصريًا يجعل البيانات سهلة الفهم فورًا، وتتيح لك Aspose.Words ذلك ببضع أسطر من الشيفرة.
@@ -226,8 +222,3 @@ namespace PieChartDemo
 - [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [إدراج مخطط مساحة في مستند Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bölüm ile Kelime İşleme
 
 Words Processing with sections, Word belgelerinde Words Processing with sections'ı öğrenmek isteyen geliştiriciler için değerli bir kaynak sunar. Bu eğitimler, Aspose.Words'deki bölümle ilgili özellikleri anlamanıza ve etkili bir şekilde kullanmanıza yardımcı olmak için adım adım talimatlar, örnek kod ve adım adım açıklamalar sunar.
@@ -36,14 +30,3 @@ Bu eğitimleri takip ederek, Aspose.Words for .NET kullanarak Word belgelerinizd
 | [Bölüm İçeriğini Sil](./delete-section-content/) | Aspose.Words for .NET kullanarak Word belgelerindeki bölüm içeriğinin nasıl silineceğini öğrenin. Bu adım adım kılavuz, verimli belge yönetimini garanti eder. |
 | [Word Sayfa Kurulumunu Tüm Bölümlerde Değiştir](./modify-page-setup-in-all-sections/) Bu eğitimde, Aspose.Words for .NET ile bir Word belgesinin tüm bölümlerindeki sayfa düzeninin nasıl değiştirileceğini öğrenin. |
 | [Bölümlere Dizinle Erişim](./sections-access-by-index/) | Aspose.Words for .NET kullanarak Word belgelerindeki bölümlere nasıl erişeceğinizi ve bunları nasıl yöneteceğinizi öğrenin. Bu adım adım kılavuz, verimli belge yönetimini garanti eder. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

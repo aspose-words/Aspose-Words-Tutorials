@@ -23,10 +23,6 @@ title: Jak nastavit stín na tvar v Aspose.Words – kompletní průvodce
 url: /cs/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit stín na tvar v Aspose.Words – kompletní průvodce
 
 Už jste se někdy zamýšleli **jak nastavit stín** na tvar, aniž byste se topili v nekonečné dokumentaci API? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují jemný drop‑shadow pro diagram, logo nebo call‑out ve Word dokumentu. Dobrá zpráva? S Aspose.Words pro Java je to hračka a zvládnete to během několika řádků kódu.
@@ -230,8 +226,3 @@ Jste připraveni na další výzvu? Zkuste kombinovat tato nastavení stínu s *
 Pokud se vám tento průvodce hodil, zanechte komentář, podělte se o své variace nebo prozkoumejte naše další tutoriály o **formátování tvarů**, **textových efektech** a **konverzi dokumentů**. Šťastné programování! 
 
 ![příklad nastavení stínu na tvar](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

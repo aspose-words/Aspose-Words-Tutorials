@@ -40,10 +40,6 @@ title: Créer un fichier conforme PDF/UA‑1 avec Java – Guide complet
 url: /fr/java/document-conversion-and-export/create-pdf-ua-1-compliant-file-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un fichier conforme PDF/UA‑1 avec Java – Guide complet
 
 Vous avez déjà eu besoin de **créer un fichier conforme PDF/UA‑1** à partir d’un document Word mais vous ne saviez pas quels paramètres ajuster ? Vous n’êtes pas le seul. L’accessibilité est une exigence légale et éthique pour de nombreuses industries, et PDF/UA‑1 est la norme ISO qui garantit que vos PDFs peuvent être lus par les lecteurs d’écran, les technologies d’assistance et les outils de conformité.
@@ -234,8 +230,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un PDF accessible à partir de Word – Convertir en PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Créer un PDF accessible à partir de DOCX – Guide complet](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Comment convertir Word en PDF avec Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

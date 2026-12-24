@@ -48,10 +48,6 @@ title: Cách xuất Word sang PDF và tạo PDF/UA có khả năng truy cập
 url: /vi/python/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Word sang PDF và tạo PDF/UA có khả năng truy cập
 
 Nếu bạn cần xuất Word sang PDF đồng thời giữ cho tệp tin có khả năng truy cập, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Words. Bạn sẽ học cách tải tài liệu Word, chuyển đổi docx sang PDF và tạo PDF/UA có khả năng truy cập chỉ trong vài dòng mã.
@@ -230,12 +226,6 @@ Bạn đã biết cách **export Word to PDF** và tạo tệp PDF/UA‑tuân th
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Export Word Document Structure to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

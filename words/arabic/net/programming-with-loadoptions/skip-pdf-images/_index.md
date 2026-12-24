@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخطي صور PDF
 
 ## مقدمة
@@ -108,15 +102,3 @@ Document doc = new Document(dataDir + "Pdf Document.pdf", loadOptions);
 ### ماذا يحدث إذا لم يحتوي ملف PDF على صور؟
 
 يتم تحميل المستند كالمعتاد، دون أي تأثير على العملية. `SkipPdfImages` الخيار ببساطة ليس له أي تأثير في هذه الحالة.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ title: Java ile bir Word belgesinde düğme konumunu nasıl ayarlarsınız
 url: /tr/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile bir Word belgesinde düğme konumunu ayarlama
 
 Bir Word dosyası içinde **düğme konumunu ayarlamanız** gerektiğinde, bu rehber size tam, çalıştırılabilir bir çözüm sunar. Kullanıcı etkileşimi gerektiren bir şablon oluşturuyor ya da bir formu otomatikleştiriyor olun, **Aspose.Words for Java** kullanarak **düğme ekleme** ve konumunu kontrol etme konusunda tam olarak ne yapmanız gerektiğini öğreneceksiniz.
@@ -287,17 +283,10 @@ Artık Java kullanarak bir Word belgesinde **düğme konumunu ayarlama**, **dü�
 
 İyi kodlamalar ve Java ile Word belgelerini otomatikleştirmenin keyfini çıkarın!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Aspose.Words for Java’da DocumentBuilder ile form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for .NET ile Word Belgesine Combo Box Form Alanı Ekleme](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Aspose.Words Java ile Word Belgelerini Yükleme: Kapsamlı Rehber](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

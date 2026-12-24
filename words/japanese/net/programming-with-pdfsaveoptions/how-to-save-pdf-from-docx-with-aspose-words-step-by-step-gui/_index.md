@@ -22,10 +22,6 @@ title: Aspose.WordsでDOCXからPDFを保存する方法 – ステップバイ�
 url: /ja/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-docx-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX から PDF を保存する方法 – 完全チュートリアル
 
 Word 文書から **PDF を保存** する際に、浮動形状のレイアウトが崩れないか気になったことはありませんか？ あなただけではありません。請求書ジェネレータ、レポートエクスポーター、シンプルな文書アーカイバなど、多くのプロジェクトで開発者は DOCX を PDF に変換し、Word と同じ見た目を保つ信頼できる方法を必要としています。
@@ -190,8 +186,3 @@ Aspose.Words を使って DOCX から PDF を **保存する方法** を学び�
 コーディングを楽しみながら、作成した PDF が常に意図した通りの見た目になることを願っています！
 
 ![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

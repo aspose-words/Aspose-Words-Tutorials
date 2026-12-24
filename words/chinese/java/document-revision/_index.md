@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档修订
-
 
 文档修订是文字处理和文档处理中至关重要的环节，它确保文档经过彻底的审查和更新。Aspose.Words for Java 提供了全面的文档修订教程，帮助开发人员高效地管理修订并维护版本控制。
 
@@ -45,13 +38,3 @@
 学习使用 Aspose.Words for Java 进行高效的文档版本控制。轻松管理变更、无缝协作并跟踪修订。
 ### [文档协作与审查](./document-collaboration-review/)
 使用 Aspose.Words for Java 实现高效的文档协作和审阅。了解如何跟踪更改、共享文档并简化工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

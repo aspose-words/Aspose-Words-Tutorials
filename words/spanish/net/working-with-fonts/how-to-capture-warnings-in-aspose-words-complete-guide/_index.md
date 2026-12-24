@@ -22,10 +22,6 @@ title: Cómo capturar advertencias en Aspose.Words – Guía completa
 url: /es/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo capturar advertencias en Aspose.Words – Guía completa
 
 ¿Alguna vez te has preguntado **cómo capturar advertencias** que aparecen cuando Aspose.Words carga un documento? En muchos proyectos del mundo real verás alertas de sustitución de fuentes, notas sobre funciones obsoletas o incluso mensajes relacionados con la seguridad. Ignorarlas es como conducir con el parabrisas agrietado: puedes llegar a tu destino, pero nunca sabrás cuándo algo está a punto de romperse.
@@ -270,8 +266,3 @@ Hemos cubierto **cómo capturar advertencias** en Aspose.Words, demostrado una f
 ¿Próximos pasos? Prueba a reemplazar las llamadas a `Console.WriteLine` por un registrador estructurado como Serilog, o envía las advertencias a Application Insights para monitoreo en tiempo real. También podrías explorar el patrón `DocumentVisitor` si necesitas inspeccionar el contenido del documento después de cargarlo.
 
 ¿Tienes preguntas sobre otros tipos de advertencias o estrategias de incrustación de fuentes? Deja un comentario abajo—¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

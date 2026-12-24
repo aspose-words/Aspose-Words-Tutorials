@@ -25,10 +25,6 @@ title: Hogyan menthetünk Markdownot a Wordből – Teljes Python útmutató
 url: /hu/python/document-conversion/how-to-save-markdown-from-word-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentsünk Markdown‑t Word‑ből – Teljes Python útmutató
 
 Gondolkodtál már azon, **hogyan mentsünk markdown‑t** egy Word dokumentumból anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor **Word‑t kell markdown‑ra konvertálni** statikus weboldalkészítőkhöz, dokumentációs folyamatokhoz, vagy egyszerűen csak a könnyedség kedvéért.  
@@ -277,8 +273,3 @@ Vedd észre, hogy a képlet `$$`‑be van ágyazva – tökéletes a MathJax‑h
 
 | Buktató | Miért fordul elő | Megoldás |
 |---------|------------------|----------|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

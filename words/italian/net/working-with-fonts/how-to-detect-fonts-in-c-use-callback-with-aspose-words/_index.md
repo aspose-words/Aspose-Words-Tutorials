@@ -24,10 +24,6 @@ title: Come rilevare i font in C# – Usa il callback con Aspose.Words
 url: /it/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come rilevare i font in C# – Utilizzare il callback con Aspose.Words
 
 Hai mai avuto bisogno di **come rilevare i font** in un documento Word in modo programmatico e ti sei chiesto perché alcuni caratteri appaiono strani dopo la conversione? Non sei solo. In molti progetti reali—generatori di fatture, esportatori di report o pipeline di elaborazione batch—i font mancanti causano anomalie di layout silenziose difficili da debugare.  
@@ -318,8 +314,3 @@ No missing fonts detected.
 ## Conclusioni
 
 Abbiamo esaminato **come rilevare i font** in un documento Word collegando un callback di avviso personalizzato a Aspose.Words. L'approccio è leggero, richiede
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

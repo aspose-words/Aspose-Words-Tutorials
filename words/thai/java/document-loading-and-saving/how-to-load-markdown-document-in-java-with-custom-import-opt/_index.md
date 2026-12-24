@@ -49,10 +49,6 @@ title: วิธีโหลดเอกสาร markdown ใน Java ด้ว
 url: /th/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดเอกสาร markdown ใน Java ด้วยตัวเลือกการนำเข้าแบบกำหนดเอง
 
 หากคุณต้องการ **โหลดเอกสาร markdown** พร้อมคงรูปแบบเฉพาะไว้ คำแนะนำนี้จะแสดงวิธีแก้ไขที่กระชับและพร้อมใช้งานในสภาพแวดล้อมการผลิต โดยการกำหนดค่าอินสแตนซ์ `LoadOptions` คุณสามารถควบคุมการนำเข้าการจัดรูปแบบขีดเส้นใต้และคุณลักษณะอื่น ๆ จากไฟล์ต้นฉบับได้
@@ -205,8 +201,3 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 - [Load markdown underline in Java – complete programming guide](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

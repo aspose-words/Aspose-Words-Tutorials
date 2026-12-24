@@ -69,10 +69,6 @@ title: Wie man DOCX‑Dateien in C# signiert – Vollständige Schritt‑für‑
 url: /de/java/document-security/how-to-sign-docx-files-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man DOCX‑Dateien in C# signiert – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man docx**‑Dateien programmgesteuert signiert? Vielleicht bauen Sie einen Vertrags‑Automatisierungs‑Service oder müssen einen rechtlichen Stempel in Berichte einbetten, ohne manuell zu klicken. Sie sind nicht allein – vielen Entwicklern begegnet dieses Problem, wenn sie erstmals **digitale Signaturen für Word‑Dokumente** benötigen.
@@ -231,17 +227,10 @@ Jetzt, wo Sie **wie man docx** signiert, möchten Sie vielleicht Folgendes erkun
 * **Integration mit Azure Key Vault** – PFX sicher speichern und zur Laufzeit abrufen.
 * **Erstellung einer REST‑API**, die ein DOCX empfängt, signiert und zurückgibt.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
 - [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

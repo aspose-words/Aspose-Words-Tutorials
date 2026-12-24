@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中產生目錄
-
 
 ## Aspose.Words for Java 中目錄產生簡介
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 現在，您的文件中已經有了自訂的目錄，其中的製表位已調整以便頁碼對齊。
 
-
 ## 結論
 
 在本教學中，我們探討如何使用 Aspose.Words for Java（一個用於處理 Word 文件的強大函式庫）來產生目錄 (TOC)。結構良好的目錄對於組織和瀏覽長篇文件至關重要，而 Aspose.Words 提供了輕鬆建立和自訂目錄的工具。
@@ -108,14 +100,3 @@ doc.save("output.docx");
 ### 我可以更改特定目錄條目的製表位位置嗎？
 
 是的，如上面的程式碼範例所示，您可以透過遍歷段落並相應地修改製表位來更改特定目錄條目的製表位位置。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

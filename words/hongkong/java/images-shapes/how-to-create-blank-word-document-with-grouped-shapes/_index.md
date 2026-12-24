@@ -32,10 +32,6 @@ title: 如何建立帶有群組形狀的空白 Word 文件
 url: /zh-hant/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立包含群組圖形的空白 Word 文件
 
 如果您需要 **建立空白 Word 文件** 並包含自訂圖形，本指南將一步步說明。您將學習如何使用 Aspose.Words for .NET **插入矩形圖形**、**群組多個圖形**，以及 **將圖形加入群組**。
@@ -213,8 +209,3 @@ namespace GroupShapeDemo
 
 - [在 Word 文件中插入圖形（使用 Aspose.Words for .NET）](/words/english/net/working-with-shapes/insert-shape/)
 - [在 Word 文件中建立群組圖形（使用 Aspose.Words for .NET）](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

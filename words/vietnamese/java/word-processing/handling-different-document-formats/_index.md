@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý các định dạng tài liệu khác nhau
-
 
 Trong lĩnh vực xử lý và thao tác tài liệu, Aspose.Words for Java tỏa sáng như một API đa năng và mạnh mẽ. Hướng dẫn từng bước này sẽ hướng dẫn bạn qua quy trình xử lý nhiều định dạng tài liệu khác nhau bằng Aspose.Words for Java. Từ việc hiểu những điều cơ bản đến thực hiện các thao tác nâng cao, chúng tôi đã hỗ trợ bạn.
 
@@ -138,14 +131,3 @@ Chắc chắn rồi! Aspose.Words for Java đáp ứng nhiều nhu cầu xử l�
 ### Tôi có thể tìm tài liệu đầy đủ về Aspose.Words cho Java ở đâu?
 
 Bạn có thể khám phá tài liệu chi tiết và tham chiếu API cho Aspose.Words cho Java tại [Tài liệu tham khảo API Aspose.Words cho Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange standardinstans för teckensnittsmappar
 
 ## Introduktion
@@ -100,14 +94,3 @@ Genom att ställa in `FontSettings` korrekt och säkerställer att teckensnitten
 
 ### Vad händer om ett teckensnitt inte hittas i den angivna mappen?
 Aspose.Words kommer att använda ett reservteckensnitt om det angivna teckensnittet inte hittas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

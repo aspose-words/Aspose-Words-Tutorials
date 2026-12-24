@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci immagine mobile nel documento Word
 
 ## Introduzione
@@ -151,14 +145,3 @@ Sì, Aspose.Words supporta un'ampia gamma di formati immagine, tra cui JPEG, PNG
 ### Come posso ottenere una prova gratuita di Aspose.Words per .NET?
 
 Puoi ottenere una prova gratuita da [Pagina di prova gratuita di Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

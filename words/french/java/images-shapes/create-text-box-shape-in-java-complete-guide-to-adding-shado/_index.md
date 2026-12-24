@@ -65,10 +65,6 @@ title: Créer une forme de zone de texte en Java – Guide complet pour ajouter 
 url: /fr/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une forme de zone de texte en Java – Guide complet pour ajouter des ombres
 
 Vous vous êtes déjà demandé comment **create text box shape** en Java et lui donner une ombre portée élégante ? Vous n'êtes pas le seul. Que vous génériez des rapports, créiez des flyers marketing, ou simplement jouiez avec le style des documents, une zone de texte ombrée peut rendre votre résultat beaucoup plus professionnel.
@@ -278,8 +274,3 @@ Nous venons de parcourir un exemple complet, de bout en bout, qui vous montre co
 ## Que devriez‑vous apprendre ensuite ?
 
 - [Créer un document Word Java – Ajouter une forme rectangle avec effet d’ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

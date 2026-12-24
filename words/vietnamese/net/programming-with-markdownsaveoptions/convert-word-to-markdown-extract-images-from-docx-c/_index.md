@@ -25,10 +25,6 @@ title: Chuyển Word sang Markdown & Trích xuất hình ảnh từ DOCX (C#)
 url: /vi/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-from-docx-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang Markdown & Trích xuất Hình ảnh từ DOCX (C#)
 
 Bạn đã bao giờ **chuyển đổi Word sang Markdown** nhưng lại gặp rắc rối với những hình ảnh biến mất một cách bí ảo? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế — như các trình tạo site tĩnh, quy trình tài liệu, hay các CMS headless — bạn cần cả văn bản markdown **và** các hình ảnh gốc, được lưu gọn trong một thư mục *assets*.  
@@ -217,8 +213,3 @@ Có. Mã trên nhắm tới .NET 6, nhưng bạn có thể hạ cấp xuống 
 - **Sử dụng tên file có ý nghĩa** – nếu bạn muốn tên hình ảnh dễ đọc, hãy trích xuất `AltText` gốc (nếu có) từ `args.ResourceFileName` và đưa vào tên file.  
 - **Kiểm soát phiên bản** – chỉ lưu markdown trong repo; thư mục assets có thể được tạo tự động trong pipeline CI, giúp repository nhẹ hơn.  
 - **Hiệu năng** – với tài liệu lớn, cân nhắc stream đầu ra bằng cách đặt `markdownOptions.SaveFormat = SaveFormat.Markdown;` và ghi vào một `MemoryStream` trước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

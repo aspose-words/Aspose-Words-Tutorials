@@ -54,10 +54,6 @@ title: วิธีโหลด Markdown ใน Java – คู่มือฉ�
 url: /th/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลด Markdown ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีโหลด markdown** ในแอปพลิเคชัน Java โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้าง static‑site generator, พอร์ทัลเอกสาร, หรือแค่ต้องการแปลง Markdown เป็น PDF อย่างรวดเร็ว การเชี่ยวชาญกระบวนการนี้จะเพิ่มประสิทธิภาพการทำงานอย่างแท้จริง  
@@ -279,8 +275,3 @@ Text : Item 2
 - [เชี่ยวชาญตัวเลือกการโหลด Markdown ด้วย Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)  
 - [เชี่ยวชาญตัวเลือกการโหลด Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)  
 - [เชี่ยวชาญตัวเลือกการโหลด Markdown Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

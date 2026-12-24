@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yüzen Tablo Pozisyonu
 
 ## giriiş
@@ -120,14 +114,3 @@ Evet, Aspose.Words, aşağıdaki gibi özellikleri kullanarak hem yatay hem de d
 ### Aspose.Words bir belgenin farklı bölümlerinde kayan tabloları destekliyor mu?
 
 Evet, belgenizdeki belirli bir bölüme ve o bölüme ait tablolara erişerek yüzen tabloları farklı bölümlere yerleştirebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

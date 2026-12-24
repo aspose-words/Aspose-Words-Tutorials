@@ -38,10 +38,6 @@ title: Hogyan menthetünk Markdown-et egy DOCX fájlból az Aspose.Words for Pyt
 url: /hu/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentsünk Markdown-t egy DOCX fájlból az Aspose.Words for Python segítségével
 
 Ha **hogyan mentsünk markdown-t** egy Word dokumentumból, ez a bemutató pontos lépéseket mutat be az Aspose.Words for Python használatával. Akár statikus site generátort építesz, dokumentációt készítesz, vagy tartalmat nyersz ki egy tudásbázishoz, átalakíthatod a docx-et markdown-ná, megőrizheted a képleteket, és néhány sor kóddal szabályozhatod a kimenetet. Az útmutató végigvezet a DOCX betöltésén, a Markdown mentési beállítások konfigurálásán, a matematikai képletek LaTeX‑ként való exportálásán, és az eredmény lemezre írásán. A cikk végére képes leszel **word mentésére markdown‑ként** bármilyen Python környezetben manuális utófeldolgozás nélkül.
@@ -194,8 +190,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljunk docx-et markdown-ná az Aspose.Words (Python) segítségével](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [Hogyan exportáljunk markdown-t egy DOCX‑ből az Aspose.Words for Python segítségével](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Hogyan mentsünk Word‑ot markdown‑ként és őrizzük meg a képleteket az Aspose.Words for Python segítségével](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

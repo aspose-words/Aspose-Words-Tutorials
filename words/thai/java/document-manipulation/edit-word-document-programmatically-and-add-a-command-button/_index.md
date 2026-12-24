@@ -54,10 +54,6 @@ title: แก้ไขเอกสาร Word ด้วยโปรแกรม�
 url: /th/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไขเอกสาร Word ด้วยโปรแกรมและเพิ่มปุ่มคำสั่ง
 
 หากคุณต้องการ **แก้ไขเอกสาร Word ด้วยโปรแกรม** วิธีที่เร็วที่สุดคือใช้ Aspose.Words API บทเรียนนี้จะแสดงให้คุณเห็น **วิธีเพิ่มปุ่ม** ควบคุม, ตั้งค่าคำบรรยายของมัน, และ **ตั้งชื่อปุ่มคำสั่ง** เพื่อให้เอกสารทำหน้าที่เป็นฟอร์มง่าย ๆ เมื่อเสร็จแล้วคุณจะได้ไฟล์ *.docx* ที่สามารถแก้ไขได้เต็มรูปแบบซึ่งมีปุ่มคำสั่งทำงานพร้อมสำหรับการประมวลผลต่อไป
@@ -254,8 +250,3 @@ public class WordButtonDemo {
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้ในโครงการของคุณเอง
 
 - [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

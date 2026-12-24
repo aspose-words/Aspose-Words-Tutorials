@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich die tatsächlichen Formbegrenzungspunkte
 
 ## Einführung
@@ -99,14 +93,3 @@ Satz `shape.AspectRatioLocked = true;` um beim Ändern der Größe die ursprüng
 
 ### Ist es möglich, Grenzen in anderen Einheiten als Punkten zu erhalten?
 Ja, Sie können Punkte mithilfe entsprechender Umrechnungsfaktoren in andere Einheiten wie Zoll oder Zentimeter umrechnen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

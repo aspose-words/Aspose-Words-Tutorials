@@ -38,10 +38,6 @@ title: Wie man ein leeres Word‑Dokument mit einem Nur‑Text‑Inhaltssteuerel
 url: /de/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein leeres Word‑Dokument mit einem Plain‑Text‑Inhaltssteuerelement in C# erstellt
 
 Wenn Sie **ein leeres Word‑Dokument** programmgesteuert erstellen müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Mit Aspose.Words für .NET können Sie mit einer leeren Datei beginnen, ein Plain‑Text StructuredDocumentTag (SDT) einfügen, ihm einen Titel geben und einen hilfreichen Platzhalter hinzufügen – alles in wenigen Zeilen C#.
@@ -194,8 +190,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

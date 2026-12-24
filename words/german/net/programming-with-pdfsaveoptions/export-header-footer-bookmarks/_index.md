@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopf- und Fußzeilenlesezeichen eines Word-Dokuments in ein PDF-Dokument exportieren
 
 ## Einführung
@@ -97,14 +91,3 @@ Wenn Ihr Dokument keine Lesezeichen enthält, wird die PDF-Datei ohne Lesezeiche
 ### Kann ich diese Methode für andere Dokumenttypen wie DOCX oder RTF verwenden?
 
 Ja, Aspose.Words für .NET unterstützt verschiedene Dokumenttypen, darunter DOCX, RTF und andere.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: 如何在 Python 中將 docx 轉換為具無障礙功能的 PDF
 url: /zh-hant/python/document-conversion/how-to-convert-docx-to-pdf-with-accessibility-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中將 docx 轉換為具可存取性的 pdf
 
 如果你需要 **convert docx to pdf** 並確保產生的檔案符合可存取性標準，本指南將會精確說明如何操作。使用 Aspose.Words for Python，你可以產生符合 PDF/UA 規範的 PDF，且不需額外設定。
@@ -202,8 +198,3 @@ Aspose.Words 允許在 `PdfSaveOptions` 上同時設定 PDF/UA 與 PDF/A。於�
 
 - [Convert docx to pdf – Complete Guide for Accessible PDFs](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
 - [Create Accessible PDF – Convert Word to PDF Accessibility](/words/english/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

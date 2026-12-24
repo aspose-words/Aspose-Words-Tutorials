@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s vlastnostmi polí formuláře
 
 ## Zavedení
@@ -130,14 +124,3 @@ Pro podporu můžete navštívit fórum Aspose.Words [zde](https://forum.aspose.
 
 ### Kde najdu dokumentaci k Aspose.Words pro .NET?
 Kompletní dokumentaci naleznete [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

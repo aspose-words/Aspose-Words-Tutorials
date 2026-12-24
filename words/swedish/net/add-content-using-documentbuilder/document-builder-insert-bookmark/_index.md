@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentbyggare Infoga bokmärke i Word-dokument
 
 ## Introduktion
@@ -121,14 +115,3 @@ Absolut! Du kan lägga till text, tabeller, bilder eller andra element i ett bok
 
 ### Är Aspose.Words för .NET gratis att använda?
 Aspose.Words för .NET är en kommersiell produkt, men du kan ladda ner en gratis provversion från [här](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

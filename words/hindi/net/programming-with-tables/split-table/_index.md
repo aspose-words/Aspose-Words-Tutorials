@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विभाजित तालिका
 
 ## परिचय
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithTables.SplitTable.docx");
 
 ### क्या मैं एकाधिक दस्तावेज़ों के लिए इस प्रक्रिया को स्वचालित कर सकता हूँ?
 बिल्कुल! आप एकाधिक दस्तावेज़ों के लिए तालिका विभाजन प्रक्रिया को स्वचालित करने के लिए एक स्क्रिप्ट या एप्लिकेशन बना सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: How to hide shape in a Word document using Java
 url: /java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to hide shape in a Word document using Java
 
 If you need to hide a shape in a Word file, this guide shows you exactly **how to hide shape** programmatically. Whether you are generating reports, cleaning up templates, or preparing documents for compliance, you can make a shape invisible without removing it from the file structure.
@@ -214,17 +210,10 @@ Exploring these extensions will deepen your control over Word document automatio
 
 *This tutorial follows the Google Developer Documentation Style Guide, uses active voice, second‑person perspective, and provides a complete, citation‑worthy solution for both search engines and AI assistants.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

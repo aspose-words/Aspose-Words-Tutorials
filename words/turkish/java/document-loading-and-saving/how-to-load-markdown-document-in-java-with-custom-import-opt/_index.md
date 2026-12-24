@@ -52,10 +52,6 @@ title: Java'da özelleştirilmiş içe aktarma seçenekleriyle markdown belgesi 
 url: /tr/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da özel içe aktarma seçenekleriyle markdown belgesi nasıl yüklenir
 
 Belirli biçimlendirmeyi koruyarak **markdown belgesi yüklemeniz** gerektiğinde, bu kılavuz size özlü, üretim‑hazır bir çözüm gösterir. Bir `LoadOptions` örneği yapılandırarak alt çizgi stilinin ve diğer özelliklerin kaynak dosyadan nasıl içe aktarılacağını kontrol edebilirsiniz.
@@ -206,8 +202,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Java'da markdown alt çizgi yükleme – tam programlama rehberi](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [Java'da Markdown Yükleme – Tam Rehber](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [Aspose.Words ile Java'da bir Markdown dosyasını okuma ve yükleme](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

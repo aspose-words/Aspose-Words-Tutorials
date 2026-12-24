@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera Word-dokumentformat
 
 ## Introduktion
@@ -94,14 +88,3 @@ De `CopyStylesFromTemplate` Metoden kommer att skriva över de befintliga stilar
 
 ### Är Aspose.Words för .NET gratis att använda?  
 Aspose.Words för .NET är en kommersiell produkt, men du kan få en gratis provversion från [Aspose.Words för .NET Gratis provperiod](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

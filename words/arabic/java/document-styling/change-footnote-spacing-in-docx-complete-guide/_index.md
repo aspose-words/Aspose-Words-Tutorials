@@ -35,10 +35,6 @@ title: تغيير تباعد الحواشي السفلية في DOCX – دلي�
 url: /ar/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير تباعد الحواشي في DOCX – دليل كامل
 
 هل احتجت يومًا إلى **تغيير تباعد الحواشي** في مستند Word لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. سواء كنت تُنقّح رسالة ماجستير أو تُعدّل عقدًا، فإن ضبط فاصل الحواشي بشكل صحيح يمكن أن يُحدث فرقًا كبيرًا.  
@@ -219,8 +215,3 @@ implementation 'com.aspose:aspose-words:24.9'
 - [تغيير تباعد الفقرة الآسيوية والمسافات البادئة في مستند Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [تغيير تباعد الفقرة الآسيوية والمسافات البادئة](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [تغيير تباعد الفقرة الآسيوية والمسافات البادئة](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

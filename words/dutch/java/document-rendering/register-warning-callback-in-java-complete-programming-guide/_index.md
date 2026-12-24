@@ -32,10 +32,6 @@ title: Waarschuwingscallback registreren in Java – Complete programmeergids
 url: /nl/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Waarschuwingscallback registreren in Java – Complete programmeergids
 
 Heb je ooit een **warning callback** moeten **registreren** in Java, maar wist je niet hoe je ontbrekende lettertypeproblemen kon opvangen? Je bent niet de enige. Wanneer documenten afhankelijk zijn van aangepaste lettertypen, kunnen stille lettertype‑substituties de lay-out verpesten, en de enige betrouwbare manier om ze te ontdekken is door naar waarschuwingen te luisteren. In deze gids lopen we een praktische oplossing door die niet alleen **warning callback registreert**, maar ook **ontbrekende lettertypen detecteert** voordat ze stilletjes je output breken.
@@ -237,8 +233,3 @@ Happy coding, en moge je PDF’s altijd exact renderen zoals bedoeld!
 
 - [Lettertype‑substitutie‑waarschuwingen vastleggen in Java met Aspose.Words – Complete gids](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback in Word‑document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

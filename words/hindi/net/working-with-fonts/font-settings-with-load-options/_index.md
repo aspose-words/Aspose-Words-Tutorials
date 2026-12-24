@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लोड विकल्पों के साथ फ़ॉन्ट सेटिंग
 
 ## परिचय
@@ -101,14 +95,3 @@ Aspose.Words लुप्त फ़ॉन्ट को आपके सिस्
 
 ### क्या मैं इन फ़ॉन्ट सेटिंग्स को एक साथ कई दस्तावेज़ों पर लागू कर सकता हूँ?
 बिल्कुल! आप कई दस्तावेज़ों में लूप कर सकते हैं और प्रत्येक पर समान फ़ॉन्ट सेटिंग लागू कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

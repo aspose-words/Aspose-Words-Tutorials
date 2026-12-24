@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga form
 
 ## Introduktion
@@ -127,14 +121,3 @@ Använd `RelativeHorizontalPosition` och `RelativeVerticalPosition` egenskaper f
 
 ### Kan jag gruppera flera former tillsammans?
 Ja, Aspose.Words för .NET låter dig gruppera former med hjälp av `GroupShape` klass.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

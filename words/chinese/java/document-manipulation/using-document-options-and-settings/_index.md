@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用文档选项和设置
-
 
 ## Aspose.Words for Java 文档选项和设置的使用简介
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 编辑语言在文档处理中起着至关重要的作用。使用 Aspose.Words for Java，您可以设置和自定义编辑语言，以满足文档的语言需求。
 
-
 ## 结论
 
 在本指南中，我们深入探讨了 Aspose.Words for Java 中提供的各种文档选项和设置。从优化和错误显示到样式清理和查看选项，这个强大的库提供了丰富的功能来管理和自定义您的文档。
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

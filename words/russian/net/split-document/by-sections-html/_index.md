@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделить документ Word по разделам HTML
 
 ## Введение
@@ -107,14 +101,3 @@ Aspose.Words for .NET — это коммерческий продукт, но �
 ### В какие еще форматы можно конвертировать документы Word?
 
 Aspose.Words для .NET поддерживает различные форматы, включая PDF, DOCX, TXT и многие другие.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

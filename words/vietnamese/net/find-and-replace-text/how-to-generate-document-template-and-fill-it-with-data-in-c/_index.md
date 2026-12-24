@@ -34,10 +34,6 @@ title: Cách tạo mẫu tài liệu và điền dữ liệu vào bằng C#
 url: /vi/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mẫu tài liệu và điền dữ liệu trong C#
 
 Nếu bạn cần **generate document template** các tệp có thể tái sử dụng cho hoá đơn, hợp đồng hoặc báo cáo, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách **populate word template** các placeholder, thay thế chúng bằng giá trị thực và cuối cùng **fill docx template** các tệp một cách lập trình.
@@ -217,7 +213,6 @@ Thử nghiệm các biến thể này để xây dựng một engine tạo tài 
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -225,8 +220,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tài liệu Word - Tìm và Thay thế Văn bản](/words/english/net/find-and-replace-text/)
 - [Tạo Tài liệu Word](/words/english/java/word-processing/generate-word-document/)
 - [Khôi phục DOCX bị hỏng – Mở & Tải Tài liệu Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

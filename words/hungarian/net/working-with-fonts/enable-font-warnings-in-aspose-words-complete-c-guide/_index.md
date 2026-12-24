@@ -26,10 +26,6 @@ title: Betűtípus‑figyelmeztetések engedélyezése az Aspose.Words‑ben –
 url: /hu/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus Figyelmeztetések Engedélyezése az Aspose.Words‑ben – Teljes C# Útmutató
 
 Gondolkodtál már azon, miért néz ki hirtelen másképp egy Word-dokumentum, miután programozottan betöltöd? **Enable Font Warnings** engedélyezésével azonnal megtudhatod, mikor cseréli az Aspose.Words a hiányzó betűtípust egy helyettesítőre. Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, amely nemcsak elkapja ezeket a helyettesítéseket, hanem elmagyarázza, *miért* fordulnak elő.
@@ -166,8 +162,3 @@ A konzol továbbra is figyelmeztetni fog, de a vizuális eredmény minden hiány
 - **Kísérletezz különböző dokumentumformátumokkal** (`.doc`, `.rtf`, `.html`), hogy lásd, hogyan kezelik a hiányzó betűtípusokat.  
 
 Van kérdésed vagy egy különös eset? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

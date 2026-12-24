@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مقارنة الحبيبات في مستند Word
 
 فيما يلي دليل خطوة بخطوة لشرح كود المصدر C# أدناه، والذي يستخدم ميزة Compare Granularity في مستند Word الخاص بـ Aspose.Words لـ .NET.
@@ -115,14 +109,3 @@ builderA.Document.Compare(builderB.Document, "author", DateTime.Now, compareOpti
 #### س: كيف يمكنني تفسير نتائج المقارنة مع التفاصيل على مستوى الأحرف؟
 
 ج: باستخدام تقنية التفصيل على مستوى الأحرف، يُحلَّل كل حرف في المستندات المُقارَنة بحثًا عن الاختلافات. تُظهر نتائج المقارنة التغييرات على مستوى كل حرف، بما في ذلك الإضافات والحذف والتعديلات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Kreisdiagramm‑Wort in Java einfügen – vollständige Anleitung
 url: /de/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kuchendiagramm‑Wort in Java einfügen – vollständige Anleitung
 
 Wenn Sie **pie chart word einfügen** in einer DOCX‑Datei benötigen, zeigt Ihnen dieses Tutorial genau, wie Sie das mit Aspose.Words für Java erledigen. Sie sehen den kompletten Workflow vom Erstellen des Dokuments bis zur Anpassung des Diagramms, sodass das Segment explodiert, die Lochgröße auf Null gesetzt und das Segment hervorgehoben wird.
@@ -212,17 +208,10 @@ Wenn Sie auf Probleme stoßen, prüfen Sie, ob Sie eine kompatible Version von A
 
 Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Using Word Chart API](/words/english/net/programming-with-charts/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

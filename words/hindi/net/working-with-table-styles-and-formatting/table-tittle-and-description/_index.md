@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके Word में तालिका में शीर्षक और विवरण जोड़ें
 
 यह मार्गदर्शिका दर्शाती है कि Aspose.Words for .NET का उपयोग करके तालिकाओं में शीर्षक और विवरण जोड़कर अपने Word दस्तावेज़ों को कैसे बेहतर बनाया जाए। आप सीखेंगे कि मौजूदा Word दस्तावेज़ में तालिका गुणों में हेरफेर कैसे करें, वांछित संगतता के लिए सहेजने के विकल्पों को कॉन्फ़िगर करें और Word 2016 के लिए अनुकूलित स्वरूपण सुनिश्चित करें। उदाहरण कोड आपको दस्तावेज़ लोड करने, उसकी तालिका गुणों को अपडेट करने और सटीक कॉन्फ़िगरेशन सेटिंग्स के साथ फ़ाइल को सहेजने के बारे में बताता है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/table-tittle-and-description" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश:
 
 .NET के लिए Aspose.Words के साथ आरंभ करने और इस उदाहरण को चलाने के लिए, इन सरल चरणों का पालन करें:
@@ -39,12 +27,3 @@
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

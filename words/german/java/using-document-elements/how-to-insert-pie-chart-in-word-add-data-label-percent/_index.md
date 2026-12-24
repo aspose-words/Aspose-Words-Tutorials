@@ -37,10 +37,6 @@ title: Wie man ein Kreisdiagramm in Word einfügt – Prozentwert als Datenbesch
 url: /de/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to insert pie chart in Word – add data label percent
 
 Haben Sie sich jemals gefragt, **wie man ein Kreisdiagramm** in ein Word‑Dokument einfügt, ohne sich mit der Benutzeroberfläche herumzuschlagen? Sie sind nicht allein. In vielen Reporting‑Szenarien muss man *ein Kreisdiagramm zu Word hinzufügen* und, noch wichtiger, **Prozentwerte im Kreisdiagramm anzeigen**, damit die Leser die Datenverteilung sofort erfassen.
@@ -209,8 +205,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

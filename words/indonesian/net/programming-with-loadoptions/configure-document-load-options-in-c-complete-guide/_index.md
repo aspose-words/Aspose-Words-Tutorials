@@ -71,10 +71,6 @@ title: Konfigurasikan opsi pemuatan dokumen di C# – Panduan Lengkap
 url: /id/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan opsi pemuatan dokumen di C# – Panduan Lengkap
 
 Pernah perlu **mengonfigurasi opsi pemuatan dokumen** di C# karena perilaku pemuatan default tidak memadai? Mungkin Anda melihat substitusi font yang tidak terduga atau ingin mencatat setiap peringatan yang muncul saat mengimpor file. Pada tutorial ini kami akan membahas solusi praktis end‑to‑end yang tidak hanya menyiapkan opsi‑opsi tersebut tetapi juga memperlihatkan **warning callback** untuk peringatan substitusi font.
@@ -268,8 +264,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Menguasai Opsi Muat Markdown Aspose.Words di Python untuk Pemrosesan Dokumen yang Ditingkatkan](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Mengoptimalkan Pemuatan Dokumen dengan Opsi HTML, RTF, dan TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Menggunakan Opsi Dokumen dan Pengaturan di Aspose.Words untuk Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

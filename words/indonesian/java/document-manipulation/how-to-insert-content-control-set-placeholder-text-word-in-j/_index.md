@@ -32,10 +32,6 @@ title: Cara menyisipkan kontrol konten, mengatur teks placeholder di Word dengan
 url: /id/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan content control, mengatur placeholder text word di Java
 
 Jika Anda perlu **how to insert content control** dalam file Word, tutorial ini menunjukkan solusi lengkap yang siap‑di‑jalankan. Anda akan belajar cara menambahkan StructuredDocumentTag yang dapat diedit, memberikannya judul yang bermakna, dan **set placeholder text word** yang muncul ketika tag kosong.
@@ -184,8 +180,6 @@ Placeholder “Enter text here” muncul dalam warna abu‑abu muda. Mengklik di
 
 ## Ringkasan Solusi Lengkap
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -193,8 +187,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Menambahkan content control dalam dokumen Word dengan Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Membuat dokumen Word kosong dan menyisipkan kontrol teks biasa](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [Cara Menyimpan File DOCX dengan Java – Panduan Menyisipkan Content Control](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

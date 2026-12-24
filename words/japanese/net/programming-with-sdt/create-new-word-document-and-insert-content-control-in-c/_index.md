@@ -49,10 +49,6 @@ title: C#で新しいWord文書を作成し、コンテンツコントロール�
 url: /ja/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で新しい Word ドキュメントを作成し、コンテンツ コントロールを挿入する
 
 プログラムで **create new Word document** を作成する必要がある場合、このガイドでは Aspose.Words for .NET を使用してその方法を示します。**insert content control** の方法、**placeholder text** の割り当て、そして最終的に **save Word document C#** のコードを学び、プロジェクトにコピーできるようになります。
@@ -229,8 +225,3 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 - [新しい Word ドキュメントの作成](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Word ドキュメントにテキスト入力フォームフィールドを挿入](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

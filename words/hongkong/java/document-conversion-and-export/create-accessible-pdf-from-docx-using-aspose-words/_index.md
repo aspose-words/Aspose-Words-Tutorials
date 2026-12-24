@@ -53,10 +53,6 @@ title: 如何將 Word 另存為 PDF 並使用 Aspose 使其具可存取性
 url: /zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Word 儲存為 PDF 並使用 Aspose 使其可存取
 
 如果您需要 **save word as pdf** 並保證產生的檔案能夠被螢幕閱讀器讀取，您來對地方了。在本教學中，我們會將 DOCX 轉換為 PDF、為浮動圖形加上可存取的標記，並輸出符合 WCAG 2.1 AA 標準的 PDF。您也會看到 `setExportFloatingShapesAsInlineTag(true)` 旗標為可存取結果的關鍵設定。
@@ -217,9 +213,3 @@ public class PdfShapeTagging {
 - [Convert Word to PDF with Aspose.Words for Java Document Conversion API](/words/java/document-converting/)
 - [Convert DOCX to PDF in Java with Aspose.Words – Using Document Converting](/words/java/document-converting/using-document-converting/)
 - [Add Watermark to DOCX Documents with Aspose.Words for Java – Convert and Export](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

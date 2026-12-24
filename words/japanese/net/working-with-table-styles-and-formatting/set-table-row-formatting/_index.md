@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word で書式設定された表を作成する
 
 この例では、Aspose.Words for .NET を使用して、書式設定された表を含むWord文書を作成する方法を説明します。新しい文書を初期化し、特定の行の書式とパディングを使用して表を設定し、指定したパスに文書を保存する方法を学習します。このガイドは、Aspose.Words による文書生成機能を強化したい開発者に最適です。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 1. Aspose.Words for .NET のインストール：NuGet パッケージ マネージャーを使用して Aspose.Words をインストールします。パッケージ マネージャー コンソールで次のコマンドを実行できます。
    ```
@@ -39,12 +27,3 @@
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

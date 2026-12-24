@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文書セキュリティ
-
 
 ワードプロセッサや文書処理において、ドキュメントのセキュリティ確保は最優先事項です。Aspose.Words for Java は、ドキュメント保護の様々な側面を網羅した包括的なドキュメントセキュリティチュートリアルを提供しています。開発者は、機密情報を保護し、不正アクセスを防止するための堅牢なセキュリティ対策を実装する方法を習得できます。
 
@@ -59,13 +52,3 @@ Aspose.Words for Javaを使用して、PFXファイルを用いたデジタル�
 Aspose.Words for Javaを使用して、docxファイルに安全にデジタル署名を追加する手順を解説します。
 ### [Word文書にデジタル署名を追加する方法](./how-to-add-a-digital-signature-to-a-word-document/)
 Aspose.Words for Javaを使用して、Word文書に安全なデジタル署名を付与する手順を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

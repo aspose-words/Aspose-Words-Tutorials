@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применить лицензию из потока
 
 ## Введение
@@ -106,15 +100,3 @@ catch (Exception e)
 
 ###5. Могу ли я применить лицензию из других источников, например, веб-потока?
 Да, тот же принцип применим. Просто убедитесь, что поток содержит данные файла лицензии.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

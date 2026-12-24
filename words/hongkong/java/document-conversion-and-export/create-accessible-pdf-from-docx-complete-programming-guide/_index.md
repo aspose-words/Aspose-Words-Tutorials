@@ -50,10 +50,6 @@ title: 從 DOCX 建立符合無障礙標準的 PDF – 完整程式開發指南
 url: /zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 DOCX 建立可存取的 PDF – 完整程式指南
 
 如果您需要從 Microsoft Word 文件 **建立可存取的 PDF** 檔案，您已來對地方。無論您是建構合規性要求高的入口網站，或只是想讓每位讀者（包括使用螢幕閱讀器的使用者）都能存取您的內容，本教學將帶您一步步將 DOCX 轉換為符合 PDF/UA‑1 標記標準的 PDF。
@@ -220,11 +216,6 @@ class Program
 **測試環境：** Aspose.Words 23.12 for .NET  
 **作者：** Aspose  
 
-
-
-
-
-
 ## 常見問題
 
 **Q: Can I use this approach in a web application?**  
@@ -280,11 +271,3 @@ Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-comp
 - [將 Docx 轉換為 Pdf（Java 完整步驟指南）](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 - [使用 Java 儲存文件為 Pdf 完整步驟指南](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
 - [為 Java 開發者提供的從 Word 建立 Pdf 步驟指南](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

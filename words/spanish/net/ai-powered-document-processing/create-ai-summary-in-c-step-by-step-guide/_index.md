@@ -37,10 +37,6 @@ title: Crear resumen de IA en C# – guía paso a paso
 url: /es/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear resumen de IA en C# – guía paso a paso
 
 Si necesitas **crear resumen de IA** de un archivo Word grande, este tutorial te muestra exactamente cómo hacerlo con C# y el SDK GroupDocs AI. Aprenderás cómo **resumir contenido de documento Word**, **establecer la clave API de OpenAI**, y **automatizar la resumición de documentos** para flujos de trabajo repetibles.
@@ -253,8 +249,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

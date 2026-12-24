@@ -37,10 +37,6 @@ title: Crea un riepilogo AI in C# – guida passo‑passo
 url: /it/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un riepilogo AI in C# – guida passo‑passo
 
 Se devi **creare un riepilogo AI** di un grande file Word, questo tutorial ti mostra esattamente come farlo con C# e il GroupDocs AI SDK. Imparerai a **riassumere il contenuto di un documento Word**, a **impostare la chiave API di OpenAI** e ad **automatizzare il riepilogo dei documenti** per flussi di lavoro ripetibili.
@@ -250,14 +246,8 @@ Buon coding e goditi il salto di produttività che il riepilogo guidato dall'AI 
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

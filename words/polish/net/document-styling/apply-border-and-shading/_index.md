@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj obramowanie i cieniowanie do akapitu w Aspose.Words
 Aspose.Words for .NET umożliwia programistom tworzenie bogato sformatowanych dokumentów Word programowo. Ten przykład pokazuje, jak stosować obramowania i cieniowanie do akapitu w dokumencie Word za pomocą Aspose.Words. Nauczysz się ustawiać obramowania z podwójną linią i cieniowanie krzyżowe ukośne za pomocą niestandardowych kolorów, aby uzyskać elegancki i profesjonalny wygląd. Dostarczony fragment kodu C# upraszcza proces implementacji, co czyni go idealnym rozwiązaniem dla programistów, którzy chcą programowo poprawić estetykę dokumentu.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 
 1. Pobierz Aspose.Words dla .NET  
@@ -39,16 +27,6 @@ Aspose.Words for .NET umożliwia programistom tworzenie bogato sformatowanych do
    using Aspose.Words.Drawing;
    ```  
 
-
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

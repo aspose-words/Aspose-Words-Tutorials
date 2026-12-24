@@ -45,10 +45,6 @@ title: Yeni Word Belgesi Oluştur – Yapılandırılmış Etiket Ekleme Adım A
 url: /tr/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Word Belgesi Oluştur – Yapılandırılmış Belge Etiketi Ekleme
 
 Hiç **create new word document**'ın zaten kullanıma hazır bir yer tutucu içerdiğini merak ettiniz mi? Tek başınıza değilsiniz. Birçok iş uygulamasında, bir kontrol içeren bir Word dosyasına ihtiyacınız olur—kullanıcı bir şeyler yazana kadar “Enter text here” diyen bir form alanı gibi.  
@@ -214,8 +210,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Yeni Word Belgesi Oluştur](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words Kullanarak Tabloyla Word Belgesi Oluştur](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

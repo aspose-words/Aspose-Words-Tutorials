@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak omezit úrovně nadpisů v souborech XPS pomocí Aspose.Words pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -203,13 +196,3 @@ Nyní jste se naučili, jak ovládat úrovně nadpisů při exportu dokumentů W
 - [Bezplatná zkušební verze](https://releases.aspose.com/words/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

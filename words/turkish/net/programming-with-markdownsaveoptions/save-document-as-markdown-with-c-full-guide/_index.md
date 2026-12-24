@@ -23,10 +23,6 @@ title: C# ile Belgeyi Markdown Olarak Kaydet – Tam Rehber
 url: /tr/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi Markdown Olarak Kaydet – Tam Programlama Öğreticisi
 
 Hiç **belgeyi markdown olarak kaydet**mek zorunda kaldınız mı ama görüntüleri, CSS dosyalarını ve diğer dış varlıkları doğru konumda tutmanın nasıl yapılacağından emin değildiniz mi? Tek başınıza değilsiniz. Birçok projede, geliştiriciler Word veya HTML içeriğini Markdown’a dönüştürür ve ardından kaynaklar hiç kaydedilmediği veya URI’leri yeniden yazılmadığı için kırık bağlantılarla karşılaşırlar.
@@ -243,8 +239,3 @@ Eğer bir sonraki adıma hazırsanız, şunları denemeyi düşünün:
 Kodlamaktan keyif alın ve Markdown'ınız her zaman düzenli kalsın!
 
 ![Kaynak belgeden Markdown'a ve kaynaklar klasörüne akışı gösteren diyagram – Belgeyi Markdown Olarak Kaydet](https://example.com/placeholder-diagram.png "Belgeyi Markdown Olarak Kaydet akış diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

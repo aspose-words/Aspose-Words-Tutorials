@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bentuk Grup di Dokumen Word Menggunakan Aspose.Words
 
 Tutorial ini menunjukkan cara membuat dan mengelola bentuk grup dalam dokumen Word menggunakan Aspose.Words untuk .NET. Dengan pustaka yang canggih ini, Anda dapat dengan mudah menggabungkan beberapa bentuk, seperti teks batas aksen dan tombol tindakan, menjadi satu bentuk grup. Panduan ini mencakup setiap langkah, mulai dari menginisialisasi dokumen hingga menambahkan bentuk, menyesuaikan dimensi, dan memasukkan bentuk grup ke dalam berkas Word Anda. Terakhir, contoh tersebut menyimpan dokumen, memperlihatkan cara mengintegrasikan bentuk dinamis dengan lancar ke dalam dokumen Word untuk hasil yang menarik secara visual.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/add-group-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 
 1. Unduh Aspose.Words untuk .NET:  
@@ -41,12 +29,3 @@ Tutorial ini menunjukkan cara membuat dan mengelola bentuk grup dalam dokumen Wo
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

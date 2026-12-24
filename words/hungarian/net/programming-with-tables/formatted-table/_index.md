@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázott táblázat
 
 ## Bevezetés
@@ -183,14 +177,3 @@ Támogatást kaphatsz a [Aspose közösségi fórumok](https://forum.aspose.com/
 
 ### Létrehozhatok más típusú dokumentumokat az Aspose.Words for .NET segítségével?
 Igen, az Aspose.Words for .NET számos dokumentumformátumot támogat, beleértve a PDF, HTML és TXT fájlokat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

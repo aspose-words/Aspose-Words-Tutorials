@@ -59,10 +59,6 @@ title: حفظ Word كـ Markdown – دليل شامل مع Aspose.Words
 url: /ar/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Word كـ Markdown – دليل كامل مع Aspose.Words
 
 هل احتجت يومًا إلى **save Word as markdown** لكنك لم تكن متأكدًا أي استدعاء API سيؤدي الغرض؟ لست وحدك — المطورون يسألون باستمرار كيف **convert docx to markdown** دون فقدان تفاصيل التنسيق مثل الفقرات الفارغة.  
@@ -294,8 +290,3 @@ EmptyParagraphExportMode = MarkdownEmptyParagraphExportMode.BlankLine
 
 - [تحويل Word إلى Markdown في C# – دليل كامل مع استخراج الصور](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [تحويل docx إلى markdown – تصدير المعادلات الرياضية إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

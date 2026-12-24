@@ -55,23 +55,11 @@ og_description: 在將文件改為 A4 後自動調整圖表大小，以保持比
 og_image_alt: 螢幕截圖顯示使用 Aspose.Words for .NET 自動調整直條圖大小以符合 A4 大小的 Word 文件
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 中變更頁面尺寸時比例調整圖表大小
 本教學說明如何在 Word 文件中插入直條圖，將文件的頁面尺寸切換為 A4，並讓圖表自動調整大小，使其與新頁面寬度保持比例。依照步驟操作後，您會看到圖表在不需手動縮放的情況下自動調整尺寸，確保在不同頁面格式下版面保持一致。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -114,12 +102,3 @@ A: `if (chartContainer.HasChart)` 判斷會在沒有圖表時阻止程式碼指�
 
 **Q: 我可以將 80% 的縮放比例改成其他數值嗎？**  
 A: 當然可以——將 `0.8` 乘數換成您想要的任何比例即可；其餘的調整邏輯仍會保留原始長寬比。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

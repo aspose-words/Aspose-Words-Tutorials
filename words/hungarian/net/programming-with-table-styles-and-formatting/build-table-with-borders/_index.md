@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Építs táblázatot szegélyekkel
 
 ## Bevezetés
@@ -117,14 +111,3 @@ Igen, bármilyen színt használhatsz a szegélyekhez a megfelelő szín megadá
 
 ### Szükséges-e a meglévő határok lebontása az újak kijelölése előtt?
 Bár nem kötelező, a meglévő szegélyek törlése az újak beállítása előtt biztosítja, hogy az új szegélybeállítások a korábbi stílusok zavarása nélkül érvényesüljenek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

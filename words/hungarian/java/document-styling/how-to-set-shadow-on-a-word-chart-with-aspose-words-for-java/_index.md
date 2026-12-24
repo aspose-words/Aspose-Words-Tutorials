@@ -55,10 +55,6 @@ title: Hogyan állítsunk be árnyékot egy Word-diagramra az Aspose.Words for J
 url: /hu/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsunk be árnyékot egy Word diagramra az Aspose.Words for Java segítségével
 
 Ha gyorsan szeretnél **how to set shadow on a Word chart** megoldást, ez az útmutató bemutatja a pontos lépéseket az Aspose.Words for Java használatával. Megtanulod, hogyan **load a Word document**, hogyan szerezd meg az első diagramot, majd hogyan alkalmazz árnyékhatást és egy egyedi keretet.
@@ -230,8 +226,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

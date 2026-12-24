@@ -33,10 +33,6 @@ title: 空白の文書を作成し、AI要約付きのActiveXコントロール�
 url: /ja/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空白のドキュメントを作成し、AI要約付きActiveXコントロールを追加
 
 If you need to **create blank document** and embed interactive elements, this guide shows you how to **add ActiveX control**, run an **AI summarizer**, **translate text to Spanish**, and finally **save Word document**. You will see a complete, runnable C# program that uses Aspose.Words, Aspose.Words.AI, and the required cloud keys.
@@ -81,8 +77,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [新しい Word ドキュメントを作成](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words を使用してテーブル付き Word ドキュメントを作成](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

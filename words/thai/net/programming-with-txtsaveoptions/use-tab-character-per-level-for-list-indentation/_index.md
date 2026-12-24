@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้อักขระแท็บต่อระดับสำหรับการเยื้องรายการ
 
 ## การแนะนำ
@@ -133,14 +127,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseTabCharacterPerLevelForListInde
 
 ### ฉันสามารถใช้การตั้งค่าเหล่านี้เมื่อส่งออกเป็นรูปแบบอื่นเช่น PDF หรือ DOCX ได้หรือไม่
 การตั้งค่าอักขระแท็บเฉพาะจะมีผลใช้กับไฟล์ข้อความ สำหรับรูปแบบเช่น PDF หรือ DOCX คุณจะต้องปรับตัวเลือกการจัดรูปแบบภายในรูปแบบเหล่านั้น
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

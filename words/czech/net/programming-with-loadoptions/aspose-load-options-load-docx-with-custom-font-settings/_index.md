@@ -24,10 +24,6 @@ title: Možnosti načítání Aspose – Načíst DOCX s vlastními nastaveními
 url: /cs/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Load Options – Načtení DOCX s vlastními nastaveními fontů
 
 Už jste se někdy zamýšleli, jak načíst soubor DOCX v C# bez problémů s chybějícími fonty? Nejste sami. **Aspose Load Options** vám dávají možnost přesně řídit, jak se Word dokument otevře, a umožňují nastavit vlastní fonty a dokonce detekovat chybějící fonty ještě předtím, než se stanou problémem.
@@ -264,8 +260,3 @@ Prošli jsme kompletním řešením pro **aspose load options**, ukázali vám p
 Od sem můžete zkoumat související témata, jako je **load word document** konverze do PDF, přidávání vodoznaků nebo dávkové zpracování desítek souborů ve složce. Stejný vzor – vytvořit `LoadOptions`, připojit zpětná volání a zavolat `new Document(...)` – funguje v celé Aspose.Words API.
 
 Máte otázky ohledně konkrétního okrajového případu, například zpracování jazyků zprava doleva nebo šifrovaných DOCX souborů? Zanechte komentář nebo se podívejte do dokumentace Aspose.Words pro podrobnější informace. Šťastné programování a ať se vaše dokumenty vždy vykreslí přesně tak, jak mají!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

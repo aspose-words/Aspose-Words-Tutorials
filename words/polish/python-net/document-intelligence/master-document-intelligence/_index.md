@@ -7,12 +7,7 @@ weight: 10
 url: /pl/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Poznaj inteligencję dokumentów
-
 
 ## Zrozumienie inteligencji dokumentów
 
@@ -308,10 +303,3 @@ Użytkownicy mogą wykorzystywać biblioteki języka naturalnego Python, takie j
 
 ### Czy algorytmy uczenia maszynowego można stosować z Aspose.Words do klasyfikacji dokumentów?
 Tak, użytkownicy mogą wykorzystywać algorytmy uczenia maszynowego, takie jak te udostępniane przez scikit-learn, w połączeniu z Aspose.Words, aby klasyfikować dokumenty na podstawie ich zawartości, co pomaga w organizacji i kategoryzowaniu dużych repozytoriów dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

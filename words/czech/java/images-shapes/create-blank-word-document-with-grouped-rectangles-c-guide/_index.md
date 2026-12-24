@@ -54,10 +54,6 @@ title: Vytvořte prázdný dokument Word se seskupenými obdélníky – C# prů
 url: /cs/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prázdného dokumentu Word se seskupenými obdélníky – průvodce C#
 
 Už jste někdy potřebovali **vytvořit prázdný dokument Word**, který již obsahuje sadu tvarů, ale nebyli jste si jisti, jak je hezky seskupit? Nejste v tom sami. V mnoha scénářích reportování nebo generování šablon chcete čisté plátno s několika obdélníky fungujícími jako zástupné objekty a chcete, aby se pohybovaly společně jako jedna jednotka.
@@ -255,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

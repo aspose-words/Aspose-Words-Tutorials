@@ -34,10 +34,6 @@ title: كيفية إنشاء مستند Word فارغ وتجميع الأشكا�
 url: /ar/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word فارغ وتجميع الأشكال في Java
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** ثم تنظيم عدة كائنات رسم، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. باستخدام Aspose.Words for Java يمكنك إدراج شكل مجموعة، إضافة شكل مستطيل، رسم خط، والتحكم في حجم كل شكل وموقعه—كل ذلك في برنامج واحد قابل للتنفيذ.
@@ -199,8 +195,3 @@ public class GroupShapeDemo {
 - [إنشاء شكل مستطيل في Word باستخدام Java – دليل كامل](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

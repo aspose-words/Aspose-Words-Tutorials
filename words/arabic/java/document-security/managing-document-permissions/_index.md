@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة أذونات المستندات
-
 
 ## مقدمة
 
@@ -102,13 +95,3 @@ doc.save("unprotected_document.docx");
 الآن وقد أصبحتَ مُلِمًّا بإدارة أذونات المستندات باستخدام Aspose.Words لجافا، حان الوقت لتطبيق هذه المعرفة عمليًا. حسّن عمليات إدارة مستنداتك واحمِ بياناتك بسهولة.
 
 تذكر أن أمان المستندات عملية مستمرة، لذا كن يقظًا واستفد من الميزات القوية التي يوفرها Aspose.Words for Java لحماية مستنداتك القيمة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

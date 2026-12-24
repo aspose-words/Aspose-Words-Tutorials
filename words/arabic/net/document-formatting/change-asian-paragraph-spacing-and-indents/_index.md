@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير تباعد الفقرات والمسافات البادئة الآسيوية في مستند Word
 
 ## مقدمة
@@ -115,15 +109,3 @@ doc.Save(dataDir + "DocumentFormatting.ChangeAsianParagraphSpacingAndIndents.doc
 
 ### ماذا لو واجهت مشاكل أو كان لدي أسئلة؟
 إذا واجهت أي مشاكل أو كان لديك أسئلة أخرى، [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8) يعد مكانًا رائعًا لطلب المساعدة.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

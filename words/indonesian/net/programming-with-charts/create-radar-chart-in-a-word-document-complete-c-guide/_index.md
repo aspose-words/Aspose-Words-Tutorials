@@ -57,10 +57,6 @@ title: Buat Diagram Radar di Dokumen Word – Panduan Lengkap C#
 url: /id/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # buat diagram radar dalam dokumen Word – panduan lengkap C# 
 
 Jika Anda perlu **create radar chart** dalam file Word, tutorial ini menunjukkan langkah‑langkah tepatnya. Anda akan melihat cara **insert chart into word document** dengan Aspose.Words, mengonfigurasi graduasi sumbu, dan menambahkan seri data sehingga diagram siap untuk presentasi.
@@ -220,8 +216,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Sisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Sisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Buat Diagram Scatter Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

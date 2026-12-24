@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Расширенные границы документов с Aspose.Words для Java
 
 ## Введение
@@ -254,13 +247,3 @@ public class SetupAsposeWords {
    ```java
    doc.save(YOUR_DOCUMENT_DIRECTORY + "VerticalBorders.docx");
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

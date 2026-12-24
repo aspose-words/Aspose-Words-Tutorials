@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con revisiones
 
 Los tutoriales de Procesamiento de texto con revisiones le guiarán por las funciones de Procesamiento de texto con revisiones en Aspose.Words para .NET. Estos tutoriales le mostrarán cómo agregar, aceptar, rechazar y ver revisiones en un documento de Word. También aprenderá a explorar revisiones, obtener información detallada sobre cada una y realizar operaciones avanzadas como fusionar revisiones.
@@ -33,14 +27,3 @@ Tanto si eres principiante como si eres un desarrollador experimentado, estos tu
 | [Acceso a la versión revisada](./access-revised-version/) Aprenda a acceder y visualizar la versión revisada de un documento con Aspose.Words para .NET. Siga nuestra guía paso a paso para una gestión documental fluida.
 | [Mover nodo en documento rastreado](./move-node-in-tracked-document/) Aprenda a mover nodos en un documento de Word con seguimiento usando Aspose.Words para .NET con nuestra guía detallada paso a paso. Ideal para desarrolladores.
 | [Revisión de la forma](./shape-revision/) Aprenda a gestionar las revisiones de formas en documentos de Word con Aspose.Words para .NET con esta guía completa. Domine el seguimiento de cambios, la inserción de formas y mucho más.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

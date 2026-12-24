@@ -23,10 +23,6 @@ title: 문서를 TXT로 저장 – Word 방정식을 LaTeX로 내보내기
 url: /ko/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서를 TXT로 저장 – Word 수식을 LaTeX로 내보내기
 
 아무리 **save document as txt** 하려고 해도 아름다운 Word 수식이 사라질까 걱정한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Office Math 객체가 포함된 .docx에서 일반 텍스트를 추출하려 할 때 이 문제에 부딪힙니다. 좋은 소식은? Aspose.Words를 사용하면 **save document as txt** *와 함께* 모든 수식을 깔끔한 LaTeX 구문으로 유지할 수 있습니다.
@@ -195,8 +191,3 @@ A: Yes. `doc.GetChildNodes(NodeType.OfficeMath, true)`를 순회하면서 각 �
 ---
 
 *행복한 코딩 되세요, 그리고 수식이 언제나 아름답게 렌더링되길 바랍니다!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

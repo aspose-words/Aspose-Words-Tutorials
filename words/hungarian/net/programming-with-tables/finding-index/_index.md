@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keresési index
 
 ## Bevezetés
@@ -105,14 +99,3 @@ Az Aspose.Words nagyszámú táblát képes kezelni, de a teljesítménye a doku
 
 ### Módosíthatom egy adott cella tulajdonságait az indexével?
 Igen, miután megvan a cellaindex, könnyen módosíthatja a tulajdonságait, például a szöveget, a formázást és egyebeket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

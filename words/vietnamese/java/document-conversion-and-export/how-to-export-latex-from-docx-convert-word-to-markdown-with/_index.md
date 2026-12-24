@@ -23,10 +23,6 @@ title: Cách xuất LaTeX từ DOCX – Chuyển Word sang Markdown bằng C#
 url: /vi/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-markdown-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất LaTeX từ DOCX – Chuyển Word sang Markdown bằng C#
 
 Bạn đã bao giờ tự hỏi **cách xuất LaTeX** từ một tài liệu Word khi cần một tệp Markdown sạch sẽ chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi các công thức của họ biến mất hoặc chuyển thành hình ảnh rối mắt trong quá trình chuyển đổi. Tin tốt là gì? Chỉ với vài dòng C# và các tùy chọn lưu phù hợp, bạn có thể giữ mọi công thức toán học dưới dạng LaTeX chuẩn và vẫn nhận được một tệp Markdown được định dạng đẹp mắt.
@@ -217,8 +213,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp pipeline này v
 Nếu bạn gặp bất kỳ vấn đề nào—như công thức bị thiếu hoặc kích thước hình ảnh không như mong đợi—hãy quay lại phần mẹo hoặc để lại bình luận bên dưới. Chúc bạn chuyển đổi vui vẻ!
 
 ![Sơ đồ mô tả luồng chuyển đổi từ DOCX sang Markdown với xuất LaTeX – cách xuất latex](https://example.com/convert-flow.png "Sơ đồ minh họa cách xuất latex khi chuyển DOCX sang Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

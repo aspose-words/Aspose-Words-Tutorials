@@ -23,10 +23,6 @@ title: Aspose.Words के साथ वर्ड को मार्कडा�
 url: /hi/net/programming-with-markdownsaveoptions/convert-word-to-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड को मार्कडाउन में बदलें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **वर्ड को मार्कडाउन में बदलने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि छवियों को कैसे बरकरार रखें? इस ट्यूटोरियल में हम आपको एक पूर्ण C# समाधान के माध्यम से ले चलेंगे जो आपको **वर्ड से छवियों को निकालने** की सुविधा भी देता है जबकि आप **वर्ड को मार्कडाउन के रूप में निर्यात** करते हैं।  
@@ -265,8 +261,3 @@ class Program
 
 1. **Missing Images** – यदि दस्तावेज़ किसी ऐसी इमेज को रेफ़र करता है जो हटा दी गई है, तो कॉलबैक नहीं चलेगा। जेनरेट किया गया मार्कडाउन टूटे हुए लिंक को शामिल करेगा। आप लिखने से पहले `args.Stream.Length` जाँच कर इसे रोक सकते हैं।  
 2. **File Name Length** – 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

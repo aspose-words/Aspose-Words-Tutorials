@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट में ब्रेक डालें
 
 ## परिचय
@@ -136,14 +130,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों के साथ �
 
 ### क्या मैं Aspose.Words के साथ जटिल दस्तावेज़ कार्यों को स्वचालित कर सकता हूँ?
 बिल्कुल! Aspose.Words को जटिल दस्तावेज़ स्वचालन कार्यों को संभालने के लिए डिज़ाइन किया गया है, जो इसे डेवलपर्स के लिए एक शक्तिशाली उपकरण बनाता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

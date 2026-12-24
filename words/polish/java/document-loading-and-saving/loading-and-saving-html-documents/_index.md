@@ -9,12 +9,6 @@ url: /pl/java/document-loading-and-saving/loading-and-saving-html-documents/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak załadować HTML i zapisać jako DOCX przy użyciu Aspose.Words for Java
 
 W tym samouczku odkryjesz **jak załadować html** pliki do obiektu `Document`, a następnie **jak zapisać docx** — wszystko przy użyciu potężnej biblioteki **Aspose.Words for Java**. Niezależnie od tego, czy konwertujesz proste fragmenty, czy w pełni funkcjonalne strony internetowe, poniższe kroki zapewniają niezawodne, gotowe do produkcji podejście do konwersji HTML‑do‑DOCX.
@@ -123,11 +117,3 @@ Masz teraz jasny, kompleksowy przewodnik dotyczący **jak załadować html** do 
 **Ostatnia aktualizacja:** 2026-02-24  
 **Testowano z:** Aspose.Words for Java 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

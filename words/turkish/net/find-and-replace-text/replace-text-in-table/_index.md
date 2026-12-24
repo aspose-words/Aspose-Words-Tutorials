@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablodaki Metni Değiştir
 
 ## giriiş
@@ -111,14 +105,3 @@ Aspose.Words for .NET, gelişmiş yöntemler kullanarak metni, resimler de dahil
 
 ### Değiştirilecek metin özel karakterler içeriyorsa ne olur?
 Özel karakterlerin, Aspose.Words for .NET tarafından sağlanan uygun yöntemler kullanılarak kaçırılması veya doğru şekilde işlenmesi gerekir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jpeg Sayfa Aralığını Al
 
 ## giriiş
@@ -92,14 +86,3 @@ Aspose.Words yerleşik bir önizleme özelliği sağlamadığından, ayrıca bir
 
 ### Aspose.Words için geçici lisansı nasıl alabilirim?
 Bir talepte bulunabilirsiniz [burada geçici lisans](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

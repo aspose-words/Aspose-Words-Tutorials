@@ -49,10 +49,6 @@ title: Boş bir Word belgesi oluşturun ve C#'ta bir ActiveX düğmesi ekleyin
 url: /tr/java/document-manipulation/create-a-blank-word-document-and-add-an-activex-button-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş bir Word belgesi oluşturun ve C#'ta bir ActiveX düğmesi ekleyin
 
 Programlı olarak **create blank Word document** oluşturmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Yeni bir belge oluşturan, bir ActiveX CommandButton ekleyen ve dosyayı kaydeden eksiksiz, çalıştırılabilir bir örnek göreceksiniz—tümü Aspose.Words for .NET ile.
@@ -218,8 +214,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 
 - [Word belgesine Aspose.Words ile ActiveX düğmesi ekleme](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [ActiveX Düğmesiyle Word Belgesi Oluşturma – C# Kılavuzu](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

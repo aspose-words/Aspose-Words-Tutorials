@@ -46,10 +46,6 @@ title: 在 Java 中检测缺失的字体替换 – 完整的 Aspose.Words 指南
 url: /zh/java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中检测缺失字体替换 – 完整 Aspose.Words 指南
 
 有没有想过在 Java 中加载 Word 文档时如何 **detect missing font substitution**？你并不是唯一的遇到此问题的人。缺失的字体会悄悄地破坏你的 PDF 或渲染页面，提前发现它们可以节省大量调试时间。在本教程中，我们将一步步演示一个实用的解决方案，它不仅能够加载文档，还会在发生字体替换时明确告知你。
@@ -260,15 +256,9 @@ Document loaded successfully.
 
 动手尝试一下，调整日志实现，让你的应用在字体缺失时主动发声。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

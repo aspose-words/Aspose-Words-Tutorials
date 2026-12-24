@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มฟิลด์ฟอร์มแบบคอมโบบ็อกซ์ในเอกสาร Word ด้วย Aspose.Words
 บทแนะนำนี้แสดงวิธีใช้ DocumentBuilder ของ Aspose.Words for .NET เพื่อสร้างเอกสาร Word ใหม่และแทรกฟิลด์ฟอร์มแบบคอมโบบ็อกซ์ที่มีรายการที่กำหนดไว้ล่วงหน้า โดยการทำตามโค้ดทีละขั้นตอน คุณจะเห็นวิธีกำหนดค่าตัวเลือกของคอมโบบ็อกซ์และจากนั้นบันทึกเอกสารเพื่อใช้ในฟอร์มแบบโต้ตอบ
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: ได้—ย้ายเคอร์เซอร์ของ `DocumentBuil
 
 **Q: รูปแบบไฟล์ที่โค้ดนี้สร้างคืออะไรและสามารถเปิดในเวอร์ชัน Word เก่ากว่าได้หรือไม่?**
 A: โค้ดนี้บันทึกไฟล์ `.docx` ซึ่งสามารถเปิดได้โดย Word 2007 ขึ้นไป รวมถึงแอปพลิเคชันใด ๆ ที่รองรับรูปแบบ OpenXML
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

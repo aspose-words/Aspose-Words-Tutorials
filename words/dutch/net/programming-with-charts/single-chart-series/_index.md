@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas enkele grafiekreeksen in een grafiek aan
 
 ## Invoering
@@ -130,14 +124,3 @@ Absoluut! Aspose.Words ondersteunt verschillende grafiektypen, zoals staaf-, cir
 
 ### Waar kan ik meer documentatie vinden?
 Bekijk de [documentatie](https://reference.aspose.com/words/net/) voor meer gedetailleerde handleidingen en voorbeelden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

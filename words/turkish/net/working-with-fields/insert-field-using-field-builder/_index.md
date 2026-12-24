@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alan Oluşturucuyu Kullanarak Alan Ekleme
 
 ## giriiş
@@ -125,14 +119,3 @@ Bir alanı kullanarak güncelleyebilirsiniz `Update` Yöntem, eğitimde gösteri
 
 ### Aspose.Words için desteği nereden alabilirim?
 Herhangi bir soru veya destek için Aspose.Words destek forumunu ziyaret edin [Burada](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

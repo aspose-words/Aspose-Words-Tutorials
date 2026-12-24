@@ -24,10 +24,6 @@ title: Uložte Word jako markdown – Kompletní průvodce s exportem PDF/A‑UA
 url: /cs/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit Word jako markdown – Kompletní průvodce s exportem PDF/A‑UA
 
 Už jste někdy potřebovali **uložit Word jako markdown**, ale nebyli jste si jisti, jak zachovat LaTeX rovnice a vysoce‑rozlišené obrázky? V tomto tutoriálu vám ukážeme, jak **uložit Word jako markdown** pomocí Aspose.Words pro Python, a také se podíváme na **převod docx na markdown**, **nastavení rozlišení obrázků v markdownu** a **převod Wordu na PDF/A‑UA**.
@@ -205,8 +201,3 @@ Pokud některá z těchto kontrol selže, zkontrolujte znovu příznak obnovy `L
 Nyní víte, jak **uložit Word jako markdown** při zachování rovnic, vysoce‑rozlišených obrázků a prázdných odstavců, a také jste se naučili **převést word na pdf** ve formátu PDF/A‑UA. Stejný skript ukazuje, jak **načíst docx s obnovou**, **nastavit rozlišení obrázků v markdownu** a řešit okrajové případy, na které můžete narazit v reálných projektech.
 
 Jste připraveni na další krok? Zkuste propojit tento skript do CI pipeline, aby každý commit `.docx` automaticky vytvořil čerstvé markdown a PDF assety. Nebo experimentujte s `HtmlSaveOptions` pro generování webové verze vedle markdownu. Možnosti jsou neomezené — jen upravte možnosti a sledujte
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 创建带有分组矩形的空白 Word 文档 – C# 指南
 url: /zh/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 创建带分组矩形的空 Word 文档 – 指南
 
 是否曾需要 **创建空的 Word 文档**，并且已经包含一组形状，却不确定如何将它们整齐地分组？你并不是唯一遇到这种情况的人。在许多报表或模板生成场景中，你希望拥有一个干净的画布，上面有几个矩形充当占位符，并且希望它们能够作为一个整体一起移动。
@@ -253,8 +249,3 @@ Aspose.Words 对文件格式进行了抽象，同一段代码既适用于 `.doc`
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

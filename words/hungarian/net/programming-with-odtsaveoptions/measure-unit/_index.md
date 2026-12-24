@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mértékegység
 
 ## Bevezetés
@@ -101,15 +95,3 @@ Az Aspose.Words for .NET átfogó dokumentációját a következő címen érhet
 
 ### Hogyan kaphatok támogatást az Aspose.Words for .NET-hez?
 Támogatásért látogassa meg az Aspose.Words fórumot a következő címen: [ezt a linket](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

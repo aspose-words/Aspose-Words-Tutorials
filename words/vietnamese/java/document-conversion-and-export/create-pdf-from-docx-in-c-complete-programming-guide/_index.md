@@ -48,10 +48,6 @@ title: Tạo PDF từ DOCX trong C# – Hướng dẫn lập trình toàn diện
 url: /vi/java/document-conversion-and-export/create-pdf-from-docx-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ DOCX trong C# – Hướng dẫn lập trình đầy đủ
 
 Trong hướng dẫn này, bạn sẽ học cách **tạo PDF từ DOCX** bằng Aspose.Words cho .NET, bao gồm mọi thứ từ việc tải tệp Word đến xuất các hình dạng nổi để bố cục luôn hoàn hảo. Dù bạn đang xây dựng dịch vụ tạo tài liệu hay thêm nút xuất một cú nhấp chuột vào công cụ nội bộ, các bước dưới đây cung cấp giải pháp sẵn sàng cho môi trường sản xuất.
@@ -164,8 +160,6 @@ A: Cần giấy phép thương mại cho việc triển khai sản xuất; một
 **Kiểm tra với:** Aspose.Words 24.11 for .NET  
 **Tác giả:** Aspose  
 
-
-
 ```csharp
 using Aspose.Words;
 
@@ -256,11 +250,3 @@ pdfSaveOptions.Metadata.Title = "Converted Document";
 - [Chuyển đổi DOCX sang PDF trong Java với Aspose.Words – Sử dụng Document Converting](/words/java/document-converting/using-document-converting/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Tạo PDF từ Word với tạo mã vạch – Aspose.Words cho Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

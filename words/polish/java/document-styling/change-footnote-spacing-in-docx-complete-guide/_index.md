@@ -36,10 +36,6 @@ title: Zmiana odstępu przypisów w DOCX – Kompletny przewodnik
 url: /pl/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana odstępu przypisu w DOCX – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **zmienić odstęp przypisu** w dokumencie Word, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. Niezależnie od tego, czy dopracowujesz pracę dyplomową, czy poprawiasz umowę, odpowiednie ustawienie separatora przypisu może zrobić dużą różnicę.  
@@ -222,8 +218,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Change Asian Paragraph Spacing And Indents](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Change Asian Paragraph Spacing And Indents](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

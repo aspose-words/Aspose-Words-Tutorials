@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Piszkos mezők frissítése Word dokumentumban
-
 
 ## Bevezetés
 
@@ -101,15 +94,3 @@ Igen, az Aspose.Words egy hatékony függvénykönyvtár, amely leegyszerűsíti
 
 ### Hol találok további információt az Aspose.Words-ről?
 Nézd meg a [dokumentáció](https://reference.aspose.com/words/net/) részletes útmutatókért és példákért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

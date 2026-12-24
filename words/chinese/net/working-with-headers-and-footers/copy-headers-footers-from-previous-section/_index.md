@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从上一节复制页眉页脚
 
 ## 介绍
@@ -115,14 +109,3 @@ Aspose.Words for .NET 是一个功能强大的库，允许开发人员在 .NET �
 ### Aspose.Words for .NET 有免费试用版吗？
 
 是的，您可以从 [下载页面](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

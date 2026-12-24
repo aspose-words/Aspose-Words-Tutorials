@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل ملفات Chm في مستند Word
 
 ## مقدمة
@@ -130,15 +124,3 @@ doc.Save(outputPath);
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Words لـ .NET؟
 
 يمكنك زيارة [التوثيق](https://reference.aspose.com/words/net/) لمزيد من المعلومات والأمثلة التفصيلية.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

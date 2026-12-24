@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить оглавление в документе Word
 
 ## Введение
@@ -110,14 +104,3 @@ Aspose.Words для .NET — это надежная библиотека .NET �
 ### Где я могу найти более подробную информацию об Aspose.Words?
 
 Для получения более подробной документации посетите [Документация API Aspose.Words для .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

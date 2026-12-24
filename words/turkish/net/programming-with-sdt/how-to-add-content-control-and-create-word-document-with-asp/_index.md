@@ -56,10 +56,6 @@ title: Aspose ile İçerik Kontrolü Ekleme ve Word Belgesi Oluşturma – Tam K
 url: /tr/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İçerik Denetimi Nasıl Eklenir – Aspose ile Word Belgesi Oluşturma
 
 Ever wondered **how to add content control** to a Word file without opening the UI? Maybe you need to generate contracts, invoices, or templates on the fly and you’d rather let code do the heavy lifting. The good news is that Aspose.Words makes this a piece of cake. In this guide we’ll walk through the exact steps to **create word document aspose**‑style, sprinkle in a plain‑text content control, and save the result—all in C#.
@@ -278,8 +274,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Add a New Section to Word Document | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

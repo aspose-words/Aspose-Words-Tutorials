@@ -23,10 +23,6 @@ title: docx'i txt'ye dönüştür – Word'ü Düz Metin Olarak Kaydetme Tam Kı
 url: /tr/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i TXT'ye Dönüştür – Word'ü Düz Metin Olarak Kaydetme Rehberi
 
 Hiç **docx'i txt'ye dönüştürmek** gerektiğinde matematik denklemlerinin bozulmadığından emin olamıyor muydunuz? Tek başınıza değilsiniz. Birçok geliştirici, basit bir metin dışa aktarımının Office Math'i kaldırdığını fark ettiğinde bilimsel belgelerinin işe yaramaz hale geldiğini görüyor.
@@ -250,8 +246,3 @@ Bir sonraki adıma hazır mısınız? Bu dönüştürücüyü bir statik site ü
 ![DOCX → Aspose.Words → LaTeX‑geliştirilmiş TXT dosyası dönüşüm akışını gösteren diyagram](convert-docx-to-txt-flow.png "docx'i txt akış diyagramı")
 
 *Herhangi bir sorunla karşılaşırsanız yorum bırakmaktan ya da script'i kendi projeleriniz için nasıl genişlettiğinizi paylaşmaktan çekinmeyin. Mutlu kodlamalar!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

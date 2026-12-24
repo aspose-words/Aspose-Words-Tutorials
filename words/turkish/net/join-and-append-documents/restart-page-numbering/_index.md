@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa Numaralandırmasını Yeniden Başlat
 
 ## giriiş
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 Bu kod parçacığı şunları içe aktarır: `Aspose.Words` çekirdek belge işleme sınıflarına erişim sağlayan namespace. Ek olarak, `Aspose.Words.Settings` Belge davranışını özelleştirmek için seçenekler sunan ad alanı.
-
 
 Şimdi, belgelerinizde sayfa numaralandırmayı yeniden başlatmanın pratik adımlarına bir göz atalım:
 
@@ -118,14 +111,3 @@ Kesinlikle! Aspose.Words sayfa numaralandırma biçimleri üzerinde kapsamlı ko
 ### Daha fazla kaynak veya yardımı nereden bulabilirim?
 
 Aspose kapsamlı bir dokümantasyon portalı sağlar [Belgeleme bağlantısı](https://reference.aspose.com/words/net/) sayfa numaralandırma işlevlerini ve diğer Aspose.Words özelliklerini daha derinlemesine inceleyen. Ayrıca, aktif forumları [Destek bağlantısı](https://forum.aspose.com/c/words/8) Geliştirici topluluğuyla bağlantı kurmak ve belirli zorluklarla ilgili yardım almak için harika bir platformdur.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

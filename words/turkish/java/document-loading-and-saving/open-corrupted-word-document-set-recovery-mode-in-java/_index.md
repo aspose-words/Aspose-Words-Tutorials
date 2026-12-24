@@ -53,10 +53,6 @@ title: Bozuk Word Belgesini Aç – Java’da Kurtarma Modunu Ayarla
 url: /tr/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk Word Belgesini Aç – Java’da Kurtarma Modunu Ayarlama
 
 Hiç bozuk bir Word belgesini açmaya çalışıp programın bir istisna ile takıldığını gördünüz mü? Yalnız değilsiniz—bu kırık .docx dosyaları gerçekten can sıkıcı olabilir. İyi haber şu ki Aspose.Words for Java, **bozuk word belgesini aç**manız için ince ayar kontrolü sunar; uygulama çökmeden, uyarı ister, sessiz kurtarma ister ya da kesin reddetme tercih edebilirsiniz.
@@ -180,14 +176,8 @@ Artık Aspose.Words for Java kullanarak **bozuk word dosyasını nasıl kurtarı
 
 Sırada ne? Kurtarma modunu `RECOVER_WITHOUT_WARNINGS` olarak değiştirip konsol çıktısını karşılaştırın ya da şifreli belgeleri yüklemeyi deneyin (parola sağlamak için ek bir adım gerekir).
 
-
 ## İlgili Öğreticiler
 
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to Compare Two Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

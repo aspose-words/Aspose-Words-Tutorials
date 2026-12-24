@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter la sauvegarde personnalisée des pages et des images avec les rappels Aspose.Words en Java
 
 ## Introduction
@@ -316,13 +309,3 @@ Essayez de mettre en œuvre la solution dès aujourd’hui et découvrez les ava
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/words/10)
 
 En suivant ce guide, vous pourrez implémenter efficacement des fonctionnalités personnalisées d'enregistrement de documents dans vos applications Java grâce aux rappels Aspose.Words. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 접근성 PDF 만들기 – 워드를 PDF 접근성으로 변환
 url: /ko/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 접근성 PDF 만들기 – Word를 PDF 접근성으로 변환
 
 Word 파일에서 **접근성 PDF 만들기**가 필요했지만 어떤 설정이 실제로 차이를 만드는지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 `docx`를 바라보며 결과 PDF가 스크린리더 검사를 통과하지 못하는 이유를 궁금해합니다. 좋은 소식은? 몇 줄의 C# 코드와 올바른 저장 옵션만 있으면 **Word를 PDF로 변환**, **docx를 PDF로 내보내기**, 그리고 **PDF에 접근성 추가**를 한 번에 부드럽게 수행할 수 있습니다.
@@ -176,8 +172,3 @@ A: 물론입니다. Aspose.Words는 .NET Standard 2.0+를 지원하므로 동일
 
 **Q: 여러 파일을 배치로 변환해야 하면 어떻게 하나요?**  
 A: 로직을 a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

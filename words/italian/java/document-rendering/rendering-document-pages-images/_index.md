@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering delle pagine del documento come immagini
-
 
 ## Introduzione ad Aspose.Words per Java
 
@@ -101,14 +94,3 @@ Sì, Aspose.Words è ideale per l'elaborazione batch di documenti. È possibile 
 ### Dove posso trovare ulteriore documentazione ed esempi?
 
 Per una documentazione completa ed esempi, visita il riferimento all'API Aspose.Words for Java all'indirizzo [Qui](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

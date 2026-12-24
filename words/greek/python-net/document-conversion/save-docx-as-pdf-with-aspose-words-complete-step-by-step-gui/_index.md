@@ -62,10 +62,6 @@ title: Αποθήκευση DOCX ως PDF με το Aspose.Words – Πλήρη�
 url: /el/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση DOCX ως PDF με Aspose.Words – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ αναρωτηθεί πώς να **αποθηκεύσετε DOCX ως PDF** χωρίς να χάσετε τη διάταξη των πλωτών σχημάτων σας; Δεν είστε ο μόνος—οι προγραμματιστές αντιμετωπίζουν συνεχώς προβλήματα με λανθασμένα γραφικά όταν απλώς καλούν έναν γενικό μετατροπέα. Τα καλά νέα είναι ότι το Aspose.Words σας παρέχει λεπτομερή έλεγχο ώστε το PDF σας να φαίνεται ακριβώς όπως το αρχικό αρχείο Word.
@@ -237,8 +233,3 @@ print(f"PDF page count: {pdf_doc.pages.count}")
 - [Πώς να Εξάγετε LaTeX από το Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
 - [Πώς να Φορτώσετε HTML και να Αποθηκεύσετε ως DOCX χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

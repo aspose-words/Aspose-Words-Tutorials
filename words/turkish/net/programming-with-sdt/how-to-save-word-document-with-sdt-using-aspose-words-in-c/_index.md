@@ -50,10 +50,6 @@ title: C#'ta Aspose.Words kullanarak SDT ile Word belgesini nasıl kaydederim
 url: /tr/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile C#'ta SDT kullanarak Word belgesini nasıl kaydedilir
 
 Eğer **how to save word document with sdt**'ye ihtiyacınız varsa, bu öğretici size hazır‑çalıştır çözümünü sunar. Structured Document Tag (SDT) nasıl oluşturulur, varsayılan içerik nasıl eklenir ve değişiklikler diske nasıl kalıcı hâle getirilir—hepsi Aspose.Words for .NET ile göreceksiniz.
@@ -239,8 +235,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Word'ü PDF olarak kaydetme – Aspose.Words – Tam C# Kılavuzu](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Aspose.Words ile Word Belgesine Satır İçi Görsel Ekle](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

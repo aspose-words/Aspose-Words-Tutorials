@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat proměnné
 
 ## Zavedení
@@ -101,7 +95,6 @@ Nyní si z našeho dokumentu extrahujeme proměnné.
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 Představte si tento krok jako prolistování knihy a zaznamenání všech důležitých poznámek. Procházíme dokument, extrahujeme páry klíč-hodnota a ukládáme je do řetězce pro pozdější zobrazení.
 
 ## Závěr
@@ -124,15 +117,3 @@ Ano, Aspose.Words můžete integrovat do webových aplikací, desktopových apli
 
 ### Kde najdu další příklady a dokumentaci?
 Podívejte se na [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/) pro další příklady a podrobné návody.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

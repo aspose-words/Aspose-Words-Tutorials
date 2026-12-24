@@ -29,10 +29,6 @@ title: Python에서 사각형 도형 만들기 – Aspose.Words 튜토리얼
 url: /ko/python/images-shapes/create-rectangle-shape-in-python-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 사각형 도형 만들기 – Aspose.Words 튜토리얼
 
 Python으로 코딩하면서 Word 문서에 **사각형 도형을 만드는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 색상이 있는 박스에 은은한 그림자를 넣고 이를 PDF로 내보내야 할 때 난관에 부딪히곤 합니다.  
@@ -225,12 +221,6 @@ print(f"Document saved to {output_path}")
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 도와줍니다.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

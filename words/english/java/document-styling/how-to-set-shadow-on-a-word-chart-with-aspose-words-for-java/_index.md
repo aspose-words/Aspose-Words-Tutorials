@@ -54,10 +54,6 @@ title: How to set shadow on a Word chart with Aspose.Words for Java
 url: /java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set shadow on a Word chart with Aspose.Words for Java
 
 If you need **how to set shadow on a Word chart** quickly, this guide shows you the exact steps using Aspose.Words for Java. You’ll learn how to **load a Word document**, retrieve the first chart, and then apply both a shadow effect and a custom border.
@@ -222,17 +218,10 @@ You now know **how to set shadow on a Word chart** using Aspose.Words for Java, 
 
 Ready for the next challenge? Explore **how to add data labels**, **customize chart colors**, or **export charts to images** – all achievable with the same Aspose.Words API. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

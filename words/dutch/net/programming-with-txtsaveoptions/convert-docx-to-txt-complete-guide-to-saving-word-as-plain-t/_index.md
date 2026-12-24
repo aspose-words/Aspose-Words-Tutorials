@@ -24,10 +24,6 @@ title: Docx naar txt converteren – Complete gids voor het opslaan van Word als
 url: /nl/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx naar txt converteren – Complete gids voor het opslaan van Word als platte tekst
 
 Heb je ooit **docx naar txt moeten converteren** maar wist je niet hoe je de wiskundige vergelijkingen intact kon houden? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur wanneer ze ontdekken dat een eenvoudige tekst‑export Office Math verwijdert, waardoor hun wetenschappelijke documenten onbruikbaar worden.  
@@ -251,8 +247,3 @@ Klaar voor de volgende stap? Probeer deze converter te combineren met een static
 ![Diagram showing the conversion flow from DOCX → Aspose.Words → LaTeX‑enhanced TXT file](convert-docx-to-txt-flow.png "convert docx to txt flow diagram")
 
 *Laat gerust een reactie achter als je ergens tegenaan loopt, of deel hoe je het script hebt aangepast voor je eigen projecten. Veel programmeerplezier!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

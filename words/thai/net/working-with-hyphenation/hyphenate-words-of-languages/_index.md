@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำศัพท์ที่มีเครื่องหมายยัติภังค์ในภาษาต่างๆ
 
 ## การแนะนำ
@@ -83,14 +77,3 @@ doc.Save(dataDir + "TreatmentByCesure.pdf");
 
 ### ฉันจะจัดการหลายภาษาในเอกสารเดียวได้อย่างไร
 คุณสามารถลงทะเบียนพจนานุกรมการแบ่งคำได้หลายรายการดังที่แสดงในตัวอย่าง และ Aspose.Words จะจัดการรายการเหล่านั้นตามความเหมาะสม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

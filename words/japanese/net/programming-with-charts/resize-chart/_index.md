@@ -57,23 +57,11 @@ og_description: 文書を A4 に変更した後、チャートを自動リサイ
 og_image_alt: Aspose.Words for .NET を使用して、A4 サイズの Word 文書に合わせて自動的にリサイズされた縦棒グラフを示すスクリーンショット
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word のページサイズを変更する際に、チャートを比例的にリサイズする
 このチュートリアルでは、Word 文書に縦棒グラフを挿入し、文書のページサイズを A4 に切り替え、チャートが新しいページ幅に対して比例したまま自動的にリサイズされる方法を示します。手順に従うことで、手動でスケーリングせずにチャートのサイズが調整され、さまざまなページ形式でも一貫したレイアウトが保たれることが確認できます。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: `if (chartContainer.HasChart)` のガードにより、チャートが存在�
 
 **Q: 80 % のスケーリング係数を別の値に変更できますか？**  
 A: もちろんです。`0.8` の乗数を任意の比率に置き換えれば、残りのリサイズロジックは元のアスペクト比を引き続き保持します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

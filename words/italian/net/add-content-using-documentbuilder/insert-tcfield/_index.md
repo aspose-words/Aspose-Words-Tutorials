@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci TCField nel documento Word
 
 ## Introduzione
@@ -110,15 +104,3 @@ Puoi trovare altri esempi e documentazione dettagliata su [Pagina di documentazi
 ### 5. Come posso ottenere supporto se riscontro dei problemi?
 
 Se riscontri problemi, puoi ottenere supporto da [Forum di supporto di Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

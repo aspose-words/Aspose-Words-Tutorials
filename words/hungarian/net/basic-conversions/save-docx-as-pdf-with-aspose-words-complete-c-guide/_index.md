@@ -25,10 +25,6 @@ title: docx mentése pdf-be az Aspose.Words segítségével – Teljes C# útmut
 url: /hu/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése pdf‑ként – Teljes C# útmutató
 
 Valaha is szükséged volt **docx mentése pdf‑ként**, de nem tudtad, melyik könyvtár ad tiszta, akadálymentes eredményt? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor **word konvertálása pdf‑re** szeretné, miközben megőrzi a PDF/UA szabványoknak való megfelelést.  
@@ -256,8 +252,3 @@ Mi a következő lépés? Próbálj meg képeket, táblázatokat vagy akár víz
 Boldog kódolást, és legyenek a PDF‑eid mindig akadálymentesek! 🚀
 
 ![save docx as pdf example](/images/save-docx-as-pdf.png){alt="save docx as pdf using Aspose.Words"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

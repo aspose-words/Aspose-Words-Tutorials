@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός έκδοσης Ms Word
 
 ## Εισαγωγή
@@ -94,15 +88,3 @@ doc.Save(dataDir + "WorkingWithLoadOptions.SetMsWordVersion.docx");
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για περισσότερα παραδείγματα και λεπτομερείς πληροφορίες.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Hur man skapar ett tomt Word‑dokument med grupperade former
 url: /sv/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett tomt Word-dokument med grupperade former
 
 Om du behöver **skapa ett tomt Word-dokument** som innehåller anpassade grafik, visar den här guiden exakt hur du gör. Du kommer att lära dig att **infoga rektangelform**, **gruppa flera former** och **lägga till former i gruppen** med Aspose.Words för .NET.
@@ -213,8 +209,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Infoga former i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Skapa gruppform i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Вставка кнопки команды в документ с исп�
 url: /ru/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка command button в документ с использованием ActiveX‑контролов
 
 Если вам нужно **вставить command button** в документ, этот учебник покажет полный процесс. Вы увидите, как добавить интерактивную кнопку, задать её подпись и встроить ActiveX‑контрол всего несколькими строками кода.
@@ -198,8 +194,3 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 - [Как вставить ActiveX‑кнопку в Word – установить подпись кнопки](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [Как установить позицию кнопки в документе Word с помощью Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Создать пустой документ Word и добавить ActiveX‑кнопку (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

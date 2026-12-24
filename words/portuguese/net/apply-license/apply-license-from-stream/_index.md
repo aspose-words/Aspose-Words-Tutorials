@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar licença do fluxo
 
 ## Introdução
@@ -106,15 +100,3 @@ Armazene-o em um local seguro dentro do diretório do seu projeto e certifique-s
 
 ###5. Posso aplicar a licença de outras fontes, como um fluxo da web?
 Sim, o mesmo princípio se aplica. Basta garantir que o fluxo contenha os dados do arquivo de licença.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: บันทึก Word เป็น PDF ด้วย Aspose.Words – �
 url: /th/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น PDF ด้วย Aspose.Words – การสอน Java ฉบับสมบูรณ์
 
 เคยต้องการ **save word as pdf** แต่ไม่แน่ใจว่าการเรียก API ใดจะรักษาเลย์เอาต์ของคุณไว้ได้หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อไฟล์ DOCX ของพวกเขามีรูปภาพหรือกล่องข้อความที่ลอยอยู่, และการแปลงค่าเริ่มต้นจะทำให้รูปเหล่านั้นหายหรือวางตำแหน่งผิดพลาด.  
@@ -200,8 +196,3 @@ public static void verifyPdf(String pdfPath) {
 อย่าลังเลที่จะทดลอง: เปลี่ยน `BLOCK` เป็น `INLINE`, เปิดใช้งานความสอดคล้องกับ PDF/A, หรือประมวลผลเป็นชุดโฟลเดอร์ของไฟล์ Word. รูปแบบเดียวกันนี้สามารถขยายได้อย่างง่ายดาย.
 
 มีคำถามเกี่ยวกับฟีเจอร์อื่นของ Aspose.Words — เช่น การรักษาลิงก์หรือการฝังฟอนต์? ฝากคอมเมนต์ไว้, แล้วเราจะสำรวจต่อไปด้วยกัน. โค้ดดิ้งให้สนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

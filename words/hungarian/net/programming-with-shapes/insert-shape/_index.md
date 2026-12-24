@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzat beszúrása
 
 ## Bevezetés
@@ -127,14 +121,3 @@ Használd a `RelativeHorizontalPosition` és `RelativeVerticalPosition` tulajdon
 
 ### Csoportosíthatok több alakzatot?
 Igen, az Aspose.Words for .NET lehetővé teszi az alakzatok csoportosítását a `GroupShape` osztály.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Word を Markdown に保存 – Aspose.Words でテーブルを HTML に�
 url: /ja/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown として保存 – Aspose.Words でテーブルを HTML にエクスポート
 
 Word のテーブルを元の `.docx` と全く同じ見た目で **Word を markdown として保存** したいと思ったことはありませんか？ あなただけではありません。多くのレポートパイプラインでは、バージョン管理に最適なフォーマットとして markdown が選ばれますが、標準の markdown コンバータはテーブルを削除したり、プレーンテキストに変換したりしてしまいます。  
@@ -272,8 +268,3 @@ A: `ExportAsHtml = MarkdownExportAsHtml.None` に設定します。これによ�
 
 - [Word から Markdown をエクスポートする方法 – 完全 C# ガイド](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Word 画像を保存 – Aspose で Word を Markdown に変換](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

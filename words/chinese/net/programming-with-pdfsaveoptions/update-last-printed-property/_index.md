@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新 PDF 文档中的最后打印属性
 
 ## 介绍
@@ -92,14 +86,3 @@ Aspose.Words for .NET 提供免费试用版，您可以下载 [这里](https://r
 
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多文档？
 您可以在 Aspose.Words for .NET 上找到详细文档 [这里](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

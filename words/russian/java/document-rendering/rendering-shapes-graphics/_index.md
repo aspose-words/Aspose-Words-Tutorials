@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение фигур и графики в документах
 
 ## Введение
@@ -173,14 +167,3 @@ shape.setFillColor(Color.GREEN);
 ### Как расположить фигуры в определенном порядке?
 
 Вы можете управлять порядком фигур с помощью свойства Z-порядка. Установите `ZOrder` свойство фигуры для определения ее положения в стопке фигур. Более низкие значения отправляются назад, а более высокие значения выносятся вперед.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

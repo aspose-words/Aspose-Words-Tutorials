@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าโฟลเดอร์แบบอักษรหลายโฟลเดอร์
 
 ## การแนะนำ
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersMultipleFolders.pdf");
 
 ### ฉันจะตรวจสอบได้อย่างไรว่ามีการใช้แบบอักษรใดในเอกสารของฉัน?
 คุณสามารถใช้ `FontSettings.GetFontsSources` วิธีการดึงข้อมูลและตรวจสอบแหล่งที่มาของแบบอักษรที่กำหนดไว้ในปัจจุบันสำหรับเอกสารของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

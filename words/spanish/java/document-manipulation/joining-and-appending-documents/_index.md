@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unir y anexar documentos en Aspose.Words para Java
-
 
 ## Introducción a la unión y anexión de documentos en Aspose.Words para Java
 
@@ -149,14 +142,3 @@ Colocar `importFormatOptions.setIgnoreTextBoxes(false)` para incluir cuadros de 
 ### ¿Qué pasa si quiero vincular o desvincular encabezados y pies de página entre documentos?
 
 Puede vincular encabezados y pies de página con `linkToPrevious(true)` o desvincularlos con `linkToPrevious(false)` según sea necesario.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

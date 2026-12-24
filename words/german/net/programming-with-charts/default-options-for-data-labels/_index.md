@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen von Standardoptionen für Datenbeschriftungen in einem Diagramm
 
 ## Einführung
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## Schritt 1: Erstellen Sie ein neues Dokument
-
 
 Die Reise beginnt mit der Erstellung eines neuen Dokuments und der Initialisierung eines `DocumentBuilder`. Der `DocumentBuilder` Die Klasse bietet eine Reihe von Methoden zur einfachen Bearbeitung des Dokumentinhalts.
 
@@ -150,16 +143,3 @@ Ja, Aspose.Words ist mit .NET Core kompatibel. Weitere Informationen finden Sie 
 
 ### Wie kann ich eine Lizenz für Aspose.Words erwerben?
 Sie können eine Lizenz erwerben bei der [Aspose-Laden](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

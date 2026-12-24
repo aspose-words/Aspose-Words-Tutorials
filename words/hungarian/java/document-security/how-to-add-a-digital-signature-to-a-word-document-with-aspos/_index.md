@@ -51,10 +51,6 @@ title: Hogyan adhatunk digitális aláírást egy Word dokumentumhoz az Aspose.W
 url: /hu/java/document-security/how-to-add-a-digital-signature-to-a-word-document-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitális aláírás hozzáadása Word dokumentumhoz az Aspose.Words segítségével
 
 Ha **digital signature word**‑ra van szüksége egy Word fájlban, ez az útmutató megmutatja, hogyan ágyazhat be egy tanúsítvány‑alapú aláírást RSA‑SHA256 használatával. A bemutató végére egy aláírt *.docx* fájlt kap, amely ellenőrizhető a Microsoft Wordben vagy bármely kompatibilis megjelenítőben. A megoldás az Aspose.Words for Java‑val működik, így beépítheti szerver‑oldali vagy asztali alkalmazásokba további natív függőségek nélkül.
@@ -199,17 +195,10 @@ Ezután fedezze fel a kapcsolódó témákat, mint a **timestamped signatures**,
 
 ---
 
-
 ## Mit érdemes következőként megtanulni?
-
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
 - [Digitális aláírás ellenőrzése az Aspose.Words for Java segítségével](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java digitális aláírás kezelése](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Aspose Words Java digitális aláírás kezelése](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: كيفية تجميع الأشكال في Word باستخدام C# و Doc
 url: /ar/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تجميع الأشكال في Word باستخدام C# و DocumentBuilder
 
 إذا كنت بحاجة إلى **تجميع الأشكال في Word** من تطبيق C#، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى كيفية *إدراج شكل مستطيل*، دمج عدة رسومات في مجموعة واحدة، وأخيرًا **إنشاء ملف Word فارغ** يحتوي على الكائنات المجمعة.
@@ -288,8 +284,3 @@ static Document CreateBlankWordFile()
 
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إدراج أشكال في مستندات Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

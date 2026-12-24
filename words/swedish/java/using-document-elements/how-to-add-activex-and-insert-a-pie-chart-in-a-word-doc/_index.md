@@ -36,10 +36,6 @@ title: Hur man lägger till ActiveX och infogar ett cirkeldiagram i ett Word-dok
 url: /sv/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till ActiveX och infogar ett cirkeldiagram i ett Word-dokument
 
 Om du behöver **how to add ActiveX**-kontroller och bädda in ett diagram i ett Word-dokument, visar den här handledningen en komplett, körbar lösning. Med Aspose.Words kan du placera en ActiveX CommandButton, skapa ett cirkeldiagram, explodera en skiva för betoning, och slutligen **save as DOCX** på bara några rader C#.
@@ -210,8 +206,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Infoga ett enkelt stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Infoga ett bubbeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

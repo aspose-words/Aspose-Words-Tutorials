@@ -33,10 +33,6 @@ title: إنشاء مستند Word برمجيًا وإضافة شكل في Java
 url: /ar/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word برمجيًا وإضافة شكل في Java
 
 إذا كنت بحاجة إلى **إنشاء مستند Word برمجيًا**، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك، إضافة شكل، ثم إخفاء الكائن في Word. سواءً كنت تبني مولد تقارير أو نظام عقود آلي، ستحصل على حل كامل وجاهز للتنفيذ في بضع دقائق فقط.
@@ -207,8 +203,3 @@ Document created successfully.
 - [كيفية إنشاء مستند Word فارغ باستخدام Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [كيفية إخفاء شكل في مستند Word باستخدام Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

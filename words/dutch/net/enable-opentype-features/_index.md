@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenType-functies inschakelen
 
 Leer hoe u OpenType-functies in uw Word-documenten kunt inschakelen met Aspose.Words voor .NET. Deze gedetailleerde tutorial leidt u stap voor stap door het gebruik van OpenType-functies zoals ligaturen, stijlalternatieven, contextuele substituties en meer. Leer hoe u deze functies kunt inschakelen om de typografie en het uiterlijk van uw Word-documenten te verbeteren.
@@ -21,14 +15,3 @@ Leer hoe u OpenType-functies in uw Word-documenten kunt inschakelen met Aspose.W
 | Titel | Beschrijving |
 | --- | --- |
 | [Open Type-functies](./open-type-features/) | Leer hoe u OpenType-functies in Word-documenten kunt inschakelen met Aspose.Words voor .NET met deze gedetailleerde, stapsgewijze handleiding. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

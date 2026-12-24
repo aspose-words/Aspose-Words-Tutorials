@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sezione non limitata nel documento Word
 
 ## Introduzione
@@ -150,14 +144,3 @@ Sì, è possibile proteggere un documento senza specificare una password.
 
 ### Come posso verificare se una sezione è protetta?
 Puoi controllare il `ProtectedForForms` proprietà di una sezione per determinare se è protetta.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

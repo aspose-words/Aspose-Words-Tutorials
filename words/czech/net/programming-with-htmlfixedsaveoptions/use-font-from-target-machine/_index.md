@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít písmo z cílového počítače
 
 ## Zavedení
@@ -119,15 +113,3 @@ Ano, můžete použít `DocumentRenderer` třída pro náhled dokumentu před ul
 
 ### Mohu si HTML výstup dále přizpůsobit?
 Rozhodně! `HtmlFixedSaveOptions` třída poskytuje různé vlastnosti pro přizpůsobení HTML výstupu. Prozkoumejte [dokumentace](https://reference.aspose.com/words/net/) pro všechny dostupné možnosti.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

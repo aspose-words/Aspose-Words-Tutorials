@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen der Fallback-Einstellungen für Schriftarten
 
 ## Einführung
@@ -124,14 +118,3 @@ Die XML-Datei kann mit einem beliebigen Texteditor erstellt werden. Sie sollte d
 ### F5: Gibt es Support für Aspose.Words?
 
 Ja, Sie finden Unterstützung auf der [Aspose.Words Support-Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

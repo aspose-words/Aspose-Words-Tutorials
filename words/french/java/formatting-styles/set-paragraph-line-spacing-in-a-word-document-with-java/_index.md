@@ -50,10 +50,6 @@ title: Définir l’interligne du paragraphe dans un document Word avec Java
 url: /fr/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l’interligne d’un paragraphe dans un document Word avec Java
 
 Si vous devez **définir l’interligne d’un paragraphe** dans un document Word, ce tutoriel vous montre comment le faire avec Java et Aspose.Words. Vous apprendrez également **comment définir l’interligne** pour les séparateurs de notes de bas de page — une exigence courante lors du formatage de documents professionnels.
@@ -209,17 +205,10 @@ Vous savez maintenant comment **définir l’interligne d’un paragraphe** dans
 
 Expérimentez avec les valeurs, combinez‑les avec d’autres options de formatage, et vous disposerez d’un contrôle total sur la mise en page des documents dans n’importe quelle application Java. Bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

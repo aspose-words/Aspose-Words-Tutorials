@@ -51,10 +51,6 @@ title: JavaでDOCXファイルを保存する方法 – コンテンツコント
 url: /ja/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で DOCX ファイルを保存する方法 – コンテンツ コントロール挿入ガイド
 
 docx ファイルを保存することは、Word 文書をその場で生成する必要がある Java 開発者にとって共通のハードルです。**コンテンツ コントロールの追加方法** も知りたい方は、ここが正解です。本チュートリアルでは、両方のタスクを単一の実行可能サンプルで解説します。
@@ -261,8 +257,3 @@ public class InsertContentControlDemo {
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

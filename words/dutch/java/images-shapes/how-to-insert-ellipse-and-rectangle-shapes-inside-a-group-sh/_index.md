@@ -36,10 +36,6 @@ title: Hoe ellips- en rechthoekvormen binnen een groepsvorm in te voegen met Asp
 url: /nl/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe ellips- en rechthoekvormen in een groepsvorm in te voegen met Aspose.Words
 
 Als je wilt weten **hoe je een ellips kunt invoegen** in een Word‑document via code, laat deze gids het volledige proces zien. Je ziet ook **hoe je een rechthoekvorm kunt toevoegen**, leert **de cursor naar een vorm te verplaatsen**, en ontdekt **hoe je een groepsvorm kunt maken** die meerdere tekenobjecten bevat.
@@ -171,8 +167,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [How to create blank Word document and add a hidden ellipse shape in C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [How to create group shape docx and add interactive controls in C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

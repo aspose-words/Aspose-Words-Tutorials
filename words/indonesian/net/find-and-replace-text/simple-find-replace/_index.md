@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Temukan dan Ganti Teks Sederhana di Word
 
 ## Perkenalan
@@ -123,14 +117,3 @@ Anda dapat melakukan pengulangan pada beberapa dokumen dan menerapkan fungsi tem
 
 ### Apakah Aspose.Words mendukung fitur manipulasi teks lainnya?
 Ya, Aspose.Words adalah pustaka hebat yang mendukung berbagai fitur manipulasi teks dan pemrosesan dokumen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

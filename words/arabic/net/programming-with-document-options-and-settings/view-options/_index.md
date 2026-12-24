@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات العرض
 
 ## مقدمة
@@ -107,14 +101,3 @@ doc.Save(dataDir + "WorkingWithDocumentOptionsAndSettings.ViewOptions.docx");
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية حول Aspose.Words لـ .NET؟
 
 يمكنك العثور على مزيد من الوثائق والأمثلة التفصيلية على [صفحة توثيق Aspose.Words لـ .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

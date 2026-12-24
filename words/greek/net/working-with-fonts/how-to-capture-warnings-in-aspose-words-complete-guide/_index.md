@@ -22,10 +22,6 @@ title: Πώς να καταγράψετε προειδοποιήσεις στο 
 url: /el/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Καταγράψετε Προειδοποιήσεις στο Aspose.Words – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να καταγράψετε προειδοποιήσεις** που εμφανίζονται όταν το Aspose.Words φορτώνει ένα έγγραφο; Σε πολλά πραγματικά έργα θα δείτε ειδοποιήσεις αντικατάστασης γραμματοσειράς, σημειώσεις για παρωχημένες λειτουργίες ή ακόμη και μηνύματα σχετικά με την ασφάλεια. Η αγνόησή τους είναι σαν να οδηγείτε με σπασμένο παρμπρίζ—μπορεί να φτάσετε στον προορισμό σας, αλλά δεν θα ξέρετε ποτέ πότε κάτι πρόκειται να σπάσει.
@@ -268,8 +264,3 @@ public class HtmlWarningHandler : IWarningCallback
 Επόμενα βήματα; Δοκιμάστε να αντικαταστήσετε τις κλήσεις `Console.WriteLine` με έναν δομημένο logger όπως το Serilog, ή στείλτε τις προειδοποιήσεις στο Application Insights για παρακολούθηση σε πραγματικό χρόνο. Μπορείτε επίσης να εξερευνήσετε το πρότυπο `DocumentVisitor` αν χρειάζεται να ελέγξετε το περιεχόμενο του εγγράφου μετά τη φόρτωση.
 
 Έχετε ερωτήσεις σχετικά με άλλους τύπους προειδοποιήσεων ή στρατηγικές ενσωμάτωσης γραμματοσειρών; Αφήστε ένα σχόλιο παρακάτω—καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

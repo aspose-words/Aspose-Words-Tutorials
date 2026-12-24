@@ -60,10 +60,6 @@ title: Uložte Word jako Markdown – kompletní průvodce s Aspose.Words
 url: /cs/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako Markdown – Kompletní průvodce s Aspose.Words
 
 Už jste někdy potřebovali **uložit Word jako markdown**, ale nebyli jste si jisti, který API‑volání to zvládne? Nejste v tom sami — vývojáři se neustále ptají, jak **convert docx to markdown** bez ztráty drobných formátovacích detailů, jako jsou prázdné odstavce.  
@@ -295,8 +291,3 @@ Jste připraveni nasadit to ve svém projektu? Vezměte kód, upravte cesty k so
 
 - [Převod Wordu do Markdown v C# – Kompletní průvodce s extrakcí obrázků](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Převod docx do markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Java’da pasta grafikli bir Word belgesi nasıl oluşturulur
 url: /tr/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da pasta grafikli bir Word belgesi nasıl oluşturulur
 
 Verileri görselleştiren bir **Word belgesi** oluşturmanız gerekiyorsa, bu kılavuz Aspose.Words for Java ile bunu nasıl yapacağınızı gösterir. Bir pasta grafik eklemeyi, bir dilimi patlatmayı, grafiği döndürmeyi ve sonunda **Word dosyası** oluşturmayı öğreneceksiniz; bu dosyayı Microsoft Word’de açabilirsiniz.
@@ -215,17 +211,10 @@ Artık Aspose.Words for Java kullanarak **Word belgesi oluşturma**, **pasta gra
 
 Sonraki adımda, **veritabanından pasta grafik verisi oluşturma**, veri etiketleri ekleme veya grafiği resim olarak dışa aktarma gibi ilgili konuları keşfedin. Farklı grafik tipleri (çubuk, çizgi, halka) ile deney yaparak Word‑otomasyon araç setinizi genişletin.
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

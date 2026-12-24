@@ -45,10 +45,6 @@ title: Java と Aspose.Words を使用して Word でチャートを作成する
 url: /ja/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Words を使用して Word にチャートを作成する方法
 
 Java アプリケーションから **Word にチャートを作成** したい場合、このガイドはプロセス全体を順を追って説明します。ラジアルチャートの追加方法、オプションでシリーズにデータを設定する方法、そして Aspose.Words for Java ライブラリを使用して **docx として文書を保存** する手順を確認できます。
@@ -205,8 +201,3 @@ Word で `RadialChartDemo.docx` を開きます:
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью Htmlsaveoptions
 
 Aspose.Words for .NET — мощная библиотека для управления и создания документов Word в приложениях .NET. Учебники на сайте справки Aspose.Words for .NET предоставляют ценный ресурс для разработчиков, желающих освоить эту библиотеку и полностью использовать ее функциональность.
@@ -33,14 +27,3 @@ Aspose.Words for .NET — мощная библиотека для управл�
 | [Экспортировать Cid URL для ресурсов Mhtml](./export-cid-urls-for-mhtml-resources/) | Узнайте, как экспортировать URL-адреса Cid для ресурсов MHTML с помощью Aspose.Words для .NET в этом пошаговом руководстве. Идеально подходит для разработчиков всех уровней. |
 | [Разрешить названия шрифтов](./resolve-font-names/) Узнайте, как разрешить имена шрифтов в документах Word при конвертации в HTML с помощью Aspose.Words для .NET. Пошаговое руководство с подробными объяснениями. |
 | [Экспортировать поле формы ввода текста как текст](./export-text-input-form-field-as-text/) | Узнайте, как экспортировать поля формы ввода текста в виде обычного текста с помощью Aspose.Words для .NET с помощью этого подробного пошагового руководства. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

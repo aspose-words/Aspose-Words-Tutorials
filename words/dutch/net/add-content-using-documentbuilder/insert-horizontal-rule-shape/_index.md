@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invoegen van een horizontale regelvorm in een Word-document met Aspose.Words
 In deze tutorial leer je hoe je programmatically een horizontale regelvorm in een Word-document kunt invoegen met Aspose.Words for .NET. Met behulp van de Document- en DocumentBuilder-klassen maken we een nieuw document, voegen we een alinea tekst toe, en plaatsen we vervolgens een horizontale lijnvorm op de gewenste locatie. De horizontale regel dient als visuele scheiding die nuttig kan zijn voor sectie‑breuken of visuele nadruk.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Absoluut; de regel wordt opgeslagen als een vorm binnen het .docx‑bestand, 
 
 **Q: Wat gebeurt er als de `dataDir`‑map niet bestaat voordat `doc.Save(...)` wordt aangeroepen?**  
 A: `doc.Save` zal een `DirectoryNotFoundException` werpen; zorg ervoor dat de doelmap bestaat of maak deze programmatically aan vóór het opslaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

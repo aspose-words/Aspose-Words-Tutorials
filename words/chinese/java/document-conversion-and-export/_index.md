@@ -8,12 +8,6 @@ url: /zh/java/document-conversion-and-export/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何添加水印 – 文档转换与导出
 
 如果您希望在充分利用 Aspose.Words for Java 进行文档转换和导出的强大功能的同时 **how to add watermark**，那么您来对地方了。在本文中，我们将提供详细的教程列表，帮助您掌握此强大 API，并提供将 DOCX 转换为 PDF、生成条形码标签以及格式化表格的技巧。
@@ -230,11 +224,3 @@ A: 是的，生产部署需要商业许可证；提供免费试用供评估使�
 **最后更新:** 2025-12-10  
 **测试环境:** Aspose.Words for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

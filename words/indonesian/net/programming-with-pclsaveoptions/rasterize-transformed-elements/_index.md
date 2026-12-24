@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rasterisasi Elemen yang Ditransformasikan
 
 ## Perkenalan
@@ -105,15 +99,3 @@ Pastikan Anda memiliki versi terbaru Aspose.Words dan periksa dokumentasi untuk 
 
 ### Apakah ada batasan pada versi uji coba Aspose.Words untuk .NET?  
 Versi uji coba memiliki beberapa keterbatasan, seperti tanda air evaluasi. Untuk pengalaman yang berfungsi penuh, pertimbangkan untuk mendapatkan [lisensi sementara](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

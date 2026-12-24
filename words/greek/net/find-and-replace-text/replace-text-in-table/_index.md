@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση κειμένου σε πίνακα
 
 ## Εισαγωγή
@@ -111,14 +105,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceTextInTable.docx");
 
 ### Τι γίνεται αν το κείμενο που πρόκειται να αντικατασταθεί περιέχει ειδικούς χαρακτήρες;
 Οι ειδικοί χαρακτήρες πρέπει να διαφεύγουν ή να αντιμετωπίζονται σωστά χρησιμοποιώντας τις κατάλληλες μεθόδους που παρέχονται από το Aspose.Words για .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

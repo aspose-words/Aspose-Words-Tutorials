@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में दस्तावेज़ श्रेणियों का उपयोग करना
-
 
 ## जावा के लिए Aspose.Words में दस्तावेज़ श्रेणियों का उपयोग करने का परिचय
 
@@ -82,14 +75,3 @@ Aspose.Words for Java में एक दस्तावेज़ श्रे�
 ### मैं Aspose.Words for Java लाइब्रेरी कहां पा सकता हूं?
 
 आप Aspose.Words for Java लाइब्रेरी को Aspose वेबसाइट से डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

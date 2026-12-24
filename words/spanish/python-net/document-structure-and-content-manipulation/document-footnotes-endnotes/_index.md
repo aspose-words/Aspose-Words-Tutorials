@@ -7,12 +7,7 @@ weight: 14
 url: /es/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exploración de notas al pie y notas finales en documentos de Word
-
 
 Las notas al pie y las notas finales son elementos esenciales en los documentos de Word que permiten proporcionar información adicional o referencias sin interrumpir el flujo principal del contenido. Estas herramientas se utilizan habitualmente en la redacción académica, profesional e incluso creativa para mejorar la claridad y la credibilidad de su trabajo. En esta guía, exploraremos cómo utilizar de forma eficaz las notas al pie y las notas finales en sus documentos de Word mediante la API de Aspose.Words para Python.
 
@@ -113,9 +108,3 @@ Puede reordenar notas al pie o notas finales mediante programación manipulando 
 ### ¿Puedo convertir notas a pie de página en notas finales?
 
 Sí, puedes convertir notas al pie en notas finales usando Aspose.Words para Python eliminando la nota al pie y creando una nota final correspondiente en su lugar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

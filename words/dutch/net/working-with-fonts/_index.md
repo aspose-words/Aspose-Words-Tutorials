@@ -7,14 +7,7 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met lettertypen
-
 
 De tutorials over Tekstverwerking met lettertypen begeleiden u door diverse aspecten van Tekstverwerking met lettertypen. Zo kunt u handelingen uitvoeren zoals het wijzigen van de opmaak van lettertypen, lettertypen laden uit specifieke mappen, vervangende lettertypen beheren en nog veel meer.
 
@@ -70,11 +63,3 @@ Of u nu tekst wilt opmaken met verschillende lettertypen, regels voor lettertype
 | [DOCX opslaan als PDF & ontbrekende lettertypen detecteren met Aspose.Words](./save-docx-as-pdf-detect-missing-fonts-using-aspose-words/) | Leer hoe u een DOCX-bestand opslaat als PDF en tegelijkertijd ontbrekende lettertypen detecteert met Aspose.Words voor .NET. |
 | [Hoe lettervervanging uit te voeren in een document met C#](./how-to-perform-font-substitution-in-document-with-c/) | Leer hoe u lettervervanging in Word-documenten uitvoert met Aspose.Words voor .NET en C#. |
 | [Hoe waarschuwingen vastleggen – Standaardlettertype-instellingen instellen](./how-to-capture-warnings-set-default-font-settings/) | Leer hoe u waarschuwingen kunt vastleggen en standaardlettertype-instellingen configureert in Aspose.Words voor .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

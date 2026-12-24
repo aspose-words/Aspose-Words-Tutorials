@@ -23,10 +23,6 @@ title: Jak obnovit docx pomocí Aspose.Words – Povolit režim obnovy
 url: /cs/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit soubory DOCX pomocí Aspose.Words – povolení režimu obnovy
 
 Už jste se někdy zamýšleli **jak obnovit docx**, když se soubor odmítá otevřít? Možná jste obdrželi zprávu vytvořenou klientem, která zhavaruje váš prohlížeč, nebo síťová chyba zanechala Word dokument napůl zapsaný. V takových chvílích poslední věc, kterou chcete, je ručně přepisovat stránky – existuje lepší způsob.
@@ -205,8 +201,3 @@ Probrali jsme **jak obnovit docx** soubory povolením režimu obnovy v Aspose.Wo
 Nyní, když víte **jak povolit režim obnovy**, můžete tuto logiku začlenit do jakéhokoli zpracovatelského řetězce dokumentů – ať už jde o automatizovaný skener e‑mailových příloh, dávkový migrační nástroj nebo službu pro nahrávání souborů uživateli. Další kroky mohou zahrnovat zkoumání detailů `RecoveryWarning` nebo rozšíření ukázky o podporu PDF a dalších formátů Office.
 
 Máte další otázky? Zanechte komentář, pohrávejte si s kódem a hodně štěstí při obnově!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

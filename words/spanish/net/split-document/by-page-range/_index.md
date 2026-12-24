@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividir documento de Word por rango de páginas
 
 ## Introducción
@@ -98,15 +92,3 @@ Sí, pero necesitarás realizar múltiples operaciones de extracción para cada 
 ### ¿Aspose.Words para .NET admite otros formatos además de DOCX?
 
 ¡Por supuesto! Aspose.Words para .NET admite una amplia gama de formatos, como DOC, PDF, HTML y más.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

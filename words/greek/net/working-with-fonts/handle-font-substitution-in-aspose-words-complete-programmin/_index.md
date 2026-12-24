@@ -46,10 +46,6 @@ title: Διαχείριση αντικατάστασης γραμματοσει�
 url: /el/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Αντικατάστασης Γραμματοσειρών στο Aspose.Words – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **διαχειριστείτε την αντικατάσταση γραμματοσειρών** όταν ένα έγγραφο Word αναφέρει μια γραμματοσειρά που δεν είναι εγκατεστημένη στον διακομιστή; Δεν είστε μόνοι. Σε πολλές πραγματικές εφαρμογές—σκεφτείτε γεννήτριες τιμολογίων ή αυτοματοποιημένες υπηρεσίες αναφορών—οι ελλείπουσες γραμματοσειρές προκαλούν σιωπηλές εναλλακτικές που χαλούν τη διάταξη.  
@@ -266,8 +262,3 @@ public class DocumentController : ControllerBase
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Πώς να Εντοπίσετε Γραμματοσειρές στο Aspose.Words – Διαχείριση Προειδοποιήσεων & Ρυθμίσεων](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Wie man LLM in C# aufruft – Vollständiger Leitfaden mit lokalem Modell
 url: /de/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man LLM in C# aufruft – Vollständiger Leitfaden mit lokalem Modell
 
 Haben Sie sich jemals gefragt, **how to call LLM** aus einer .NET‑Anwendung aufzurufen, ohne Daten in die Cloud zu senden? Sie sind nicht allein. Viele Entwickler möchten ihre Prompts und Dokumente vor Ort behalten, insbesondere wenn es um sensible Texte geht. In diesem Tutorial gehen wir ein reales Szenario durch: Wir verwenden einen selbstgehosteten LLM‑Endpoint, um ein Word‑Dokument neu zu schreiben, den gesamten Inhalt zu entfernen, die Datei zu bearbeiten und schließlich **how to save docx** wieder auf die Festplatte zu speichern.  
@@ -179,8 +175,3 @@ Jede dieser Erweiterungen baut auf dem Kernmuster auf, das wir behandelt haben, 
 In diesem Leitfaden haben wir **how to call llm** aus C# mit einem selbstgehosteten Endpoint behandelt, **use local llm** demonstriert, den korrekten Weg gezeigt, **remove all content** aus einer Word‑Datei zu entfernen, **how to edit word** programmgesteuert erklärt und alles mit einem klaren Beispiel für **how to save docx** abgeschlossen. Das vollständige, ausführbare Beispiel kann in jedes .NET‑Projekt übernommen werden, und die Erklärungen geben Ihnen das „Warum“ hinter jedem Schritt – sodass Sie mit Zuversicht anpassen, erweitern oder debuggen können.
 
 Probieren Sie es aus, experimentieren Sie mit verschiedenen Prompts und lassen Sie das lokale LLM die schwere Arbeit für Ihre Dokument‑Automatisierungspipelines übernehmen. Wenn Sie auf Probleme stoßen, sollte Ihnen der Abschnitt zur Fehlersuche die richtige Richtung weisen. Viel Spaß beim Coden und genießen Sie die Leistungsfähigkeit von On‑Prem‑LLMs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

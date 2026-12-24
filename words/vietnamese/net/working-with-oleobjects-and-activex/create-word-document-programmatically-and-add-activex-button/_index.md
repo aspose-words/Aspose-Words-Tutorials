@@ -49,10 +49,6 @@ title: Tạo tài liệu Word bằng lập trình và thêm nút ActiveX
 url: /vi/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word bằng chương trình và thêm nút ActiveX
 
 Nếu bạn cần **tạo tài liệu Word bằng chương trình**, hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình với Aspose.Words for .NET. Bạn cũng sẽ học cách **thêm các phần tử điều khiển ActiveX** và **chèn đối tượng nút lệnh ActiveX** trong một ví dụ duy nhất, tự chứa.
@@ -222,8 +218,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

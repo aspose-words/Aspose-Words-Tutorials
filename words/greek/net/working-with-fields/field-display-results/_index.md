@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποτελέσματα εμφάνισης πεδίου
 
 ## Εισαγωγή
@@ -106,14 +100,3 @@ foreach (Field field in document.Range.Fields)
 
 ### Είναι δυνατή η εμφάνιση των αποτελεσμάτων των πεδίων σε διαφορετική μορφή;  
 Ο `DisplayResult` Η ιδιότητα παρέχει το μορφοποιημένο αποτέλεσμα. Εάν χρειάζεστε διαφορετική μορφή, εξετάστε το ενδεχόμενο πρόσθετης επεξεργασίας με βάση τις απαιτήσεις σας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

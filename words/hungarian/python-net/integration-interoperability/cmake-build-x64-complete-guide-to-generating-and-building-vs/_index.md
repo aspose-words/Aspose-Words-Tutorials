@@ -38,10 +38,6 @@ title: cmake build x64 – Teljes útmutató a VS 2022 projektek generálásá
 url: /hu/python/integration-interoperability/cmake-build-x64-complete-guide-to-generating-and-building-vs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cmake build x64 – Teljes útmutató a VS 2022 projektek generálásához és felépítéséhez
 
 Kíváncsi voltál már **hogyan használjuk a CMake‑et** egy 64‑bit Visual Studio megoldás előállításához anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Ebben az útmutatóban végigvezetünk egy **cmake build x64** munkafolyamaton, amely beállítja a forráskönyvtárat, elindítja a Visual Studio 2022 generátort, és végül felépíti a VS projektet – mindezt néhány egyszerű Bash parancs segítségével.
@@ -217,8 +213,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Táblázat építése](/words/hindi/net/add-content-using-documentbuilder/build-table/)
 - [Stílussal ellátott táblázat építése](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
 - [Szegélyekkel ellátott táblázat építése](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

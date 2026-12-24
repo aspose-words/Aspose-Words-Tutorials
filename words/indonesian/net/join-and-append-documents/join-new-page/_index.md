@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bergabung dengan Halaman Baru
 
 ## Perkenalan
@@ -103,14 +97,3 @@ Aspose.Words mendukung penambahan dokumen dengan makro dan bidang formulir, memp
 
 ### Bisakah saya mengotomatiskan tugas penambahan dokumen dalam proses batch menggunakan Aspose.Words?
 Aspose.Words untuk .NET memungkinkan Anda mengotomatiskan tugas penambahan dokumen dalam proses batch, meningkatkan produktivitas dalam manajemen dokumen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

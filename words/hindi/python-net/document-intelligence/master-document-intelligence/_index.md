@@ -7,12 +7,7 @@ weight: 10
 url: /hi/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ इंटेलिजेंस में निपुणता प्राप्त करें
-
 
 ## दस्तावेज़ इंटेलिजेंस को समझना
 
@@ -308,10 +303,3 @@ Aspose.Words उपयोगकर्ताओं को Word दस्ताव
 
 ### क्या दस्तावेज़ वर्गीकरण के लिए Aspose.Words के साथ मशीन लर्निंग एल्गोरिदम का उपयोग किया जा सकता है?
 हां, उपयोगकर्ता मशीन लर्निंग एल्गोरिदम का उपयोग कर सकते हैं, जैसे कि scikit-learn द्वारा प्रदान किए गए, Aspose.Words के साथ मिलकर दस्तावेजों को उनकी सामग्री के आधार पर वर्गीकृत करने के लिए, बड़े दस्तावेज़ भंडारों को व्यवस्थित और वर्गीकृत करने में मदद करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

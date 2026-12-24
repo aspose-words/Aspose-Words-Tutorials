@@ -54,10 +54,6 @@ title: Utwórz pusty dokument Word z grupowanymi prostokątami – przewodnik C#
 url: /pl/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument Word z grupowanymi prostokątami – przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **utworzyć pusty dokument Word**, który już zawiera zestaw kształtów, ale nie wiedziałeś, jak je ładnie pogrupować? Nie jesteś sam. W wielu scenariuszach raportowania lub generowania szablonów chcesz czyste płótno z kilkoma prostokątami pełniącymi rolę placeholderów i chciałbyś, aby poruszały się razem jako jedna jednostka.
@@ -255,8 +251,3 @@ Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techni
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

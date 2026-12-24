@@ -68,10 +68,6 @@ title: Come modificare la nota a piè di pagina in Java con Aspose.Words
 url: /it/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare le note a piè di pagina in Java con Aspose.Words
 
 Se hai bisogno di **come modificare le note a piè di pagina** in un documento Word usando Java, questa guida mostra l'intero flusso di lavoro. Imparerai ad aggiungere un trattino personalizzato, modificare la linea della nota a piè di pagina e impostare l'allineamento del paragrafo affinché il separatore della nota a piè di pagina abbia un aspetto professionale.
@@ -219,8 +215,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Imposta la posizione di Note a piè di pagina e Note di chiusura](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Come creare campi modulo e aggiungere contenuti usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Come impostare LoadOptions in Aspose.Words per Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení bodového grafu do dokumentu Word
 
 ## Zavedení
@@ -94,14 +88,3 @@ Data grafu můžete samozřejmě dynamicky aktualizovat pomocí volání API Asp
 
 ### Kde mohu získat další pomoc nebo podporu pro Aspose.Words?
 Pro další pomoc navštivte [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

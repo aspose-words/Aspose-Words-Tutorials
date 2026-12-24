@@ -22,10 +22,6 @@ title: चेतावनियों को कैसे पकड़ें –
 url: /hi/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चेतावनियों को कैप्चर कैसे करें – गायब फ़ॉन्ट्स के लिए लोड विकल्प कॉन्फ़िगर करें
 
 क्या आप कभी सोचते थे **चेतावनियों को कैसे कैप्चर करें** जब कोई दस्तावेज़ ऐसा फ़ॉन्ट उपयोग करने की कोशिश करता है जो आपके सिस्टम में इंस्टॉल नहीं है? यह वह स्थिति है जो कई डेवलपर्स को वर्ड‑प्रोसेसिंग लाइब्रेरीज़ के साथ काम करते समय उलझन में डाल देती है, विशेषकर जब आपको **गायब फ़ॉन्ट्स का पता लगाना** आवश्यक हो ताकि वे आपके PDF एक्सपोर्ट पाइपलाइन को तोड़ न दें।
@@ -228,8 +224,3 @@ Document loaded – all fonts accounted for (or safely substituted).
 - **Automate testing** – यूनिट टेस्ट लिखें जो ज्ञात गायब फ़ॉन्ट्स वाले दस्तावेज़ लोड करें और यह सुनिश्चित करें कि चेतावनी लिस्ट में अपेक्षित संदेश मौजूद हैं।  
 
 यदि आपको कोई समस्या आती है या सुधार के लिए आपके पास विचार हैं, तो बेझिझक टिप्पणी छोड़ें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

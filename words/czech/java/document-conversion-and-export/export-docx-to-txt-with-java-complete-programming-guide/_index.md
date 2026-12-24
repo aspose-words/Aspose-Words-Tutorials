@@ -48,10 +48,6 @@ title: Export docx do txt v Javě – Kompletní programovací průvodce
 url: /cs/java/document-conversion-and-export/export-docx-to-txt-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export docx do txt pomocí Javy – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **export docx to txt**, ale obávali se ztráty speciálních znaků? Nejste v tom sami. Když převádíte dokumenty Wordu na soubory plain‑text, mohou Unicode symboly, tabulky a dokonce i jednoduché formátování zmizet jako kouzlo.  
@@ -211,8 +207,3 @@ Jste připraveni na další výzvu? Zkuste export do jiných plain‑text formá
 - [Převést Docx na Txt](/words/english/net/basic-conversions/docx-to-txt/)
 - [aspose word to pdf – Převést DOCX na PDF v Javě](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Převést docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

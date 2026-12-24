@@ -56,10 +56,6 @@ title: Aspose.Words AI로 워드 문서 요약 – 전체 가이드
 url: /ko/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words AI를 사용한 Word 문서 요약 – 전체 가이드
 
 Ever needed to **summarize Word document** content without copying and pasting lines yourself? You’re not the only one. In this guide we’ll walk you through a clean, end‑to‑end way to **summarize Word document** files using Aspose.Words AI, and we’ll also show you how to **set API key environment** variables so the engine can talk to OpenAI or Google. By the end you’ll be able to **extract summary from report** files in just a few lines of C#.
@@ -295,8 +291,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

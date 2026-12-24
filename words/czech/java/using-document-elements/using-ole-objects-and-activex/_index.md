@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání objektů OLE a ovládacích prvků ActiveX v Aspose.Words pro Javu
 
 tomto tutoriálu se podíváme na to, jak pracovat s objekty OLE (Object Linking and Embedding) a ovládacími prvky ActiveX v Aspose.Words pro Javu. Objekty OLE a ovládací prvky ActiveX jsou výkonné nástroje, které vám umožňují vylepšit vaše dokumenty vkládáním nebo propojováním externího obsahu, jako jsou tabulky, multimediální soubory nebo interaktivní ovládací prvky. Sledujte nás, jak se ponoříme do příkladů kódu a naučíme se tyto funkce efektivně používat.
@@ -140,15 +134,3 @@ Gratulujeme! Naučili jste se pracovat s objekty OLE a ovládacími prvky Active
    - Aspose.Words pro Javu si můžete stáhnout z [zde](https://releases.aspose.com/words/java/).
 
 Začněte s Aspose.Words pro Javu ještě dnes a odemkněte plný potenciál automatizace a přizpůsobení dokumentů!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

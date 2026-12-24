@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على المسافة بين الجدول والنص المحيط به
 
 ## مقدمة
@@ -104,14 +98,3 @@ Console.WriteLine("Distance from Left: " + table.DistanceLeft);
 
 ### هل هناك أي قيود على أنواع المستندات التي يدعمها Aspose.Words؟
 يدعم Aspose.Words مجموعة واسعة من تنسيقات المستندات، بما في ذلك DOCX وDOC وPDF وHTML وغيرها. تحقق من [التوثيق](https://reference.aspose.com/words/net/) للحصول على قائمة كاملة بالتنسيقات المدعومة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

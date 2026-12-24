@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้สไตล์และธีมในการแปลงเอกสาร
-
 
 ## บทนำเกี่ยวกับสไตล์และธีม
 
@@ -118,14 +111,3 @@ header.paragraph_format.style = style
 ### ฉันสามารถล้างการจัดรูปแบบจากเอกสารของฉันได้หรือไม่
 
 ใช่ คุณสามารถลบการจัดรูปแบบและสไตล์ได้อย่างง่ายดายโดยใช้ `clear_formatting()` วิธีการที่ให้มาโดย Aspose.Words สำหรับ Python
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

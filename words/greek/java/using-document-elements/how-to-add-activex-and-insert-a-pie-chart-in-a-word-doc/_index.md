@@ -39,10 +39,6 @@ title: Πώς να προσθέσετε ActiveX και να εισάγετε έ�
 url: /el/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε ActiveX και να εισάγετε ένα γράφημα πίτας σε έγγραφο Word
 
 Αν χρειάζεστε **how to add ActiveX** ελέγχους και να ενσωματώσετε ένα γράφημα σε έγγραφο Word, αυτό το tutorial σας δείχνει μια πλήρη, εκτελέσιμη λύση. Χρησιμοποιώντας το Aspose.Words μπορείτε να τοποθετήσετε ένα ActiveX CommandButton, να δημιουργήσετε ένα γράφημα πίτας, να «ξεσπάσετε» ένα τμήμα για έμφαση, και τελικά **save as DOCX** με λίγες γραμμές C#.
@@ -213,8 +209,3 @@ class Program
 - [Εισαγωγή γραφήματος στήλης σε Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Εισαγωγή απλού γραφήματος στήλης σε Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Εισαγωγή γραφήματος φυσαλίδων σε Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

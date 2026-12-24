@@ -59,10 +59,6 @@ title: Δημιουργήστε κενό έγγραφο Word και εισάγε
 url: /el/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής εγγράφου Word και εισαγωγή ελέγχου απλού κειμένου
 
 Αν χρειάζεστε να **δημιουργήσετε κενό έγγραφο Word** προγραμματιστικά, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με C#. Θα μάθετε να **εισάγετε έλεγχο απλού κειμένου**, **ορίσετε κείμενο placeholder**, **προσθέσετε όνομα placeholder**, και τελικά **αποθηκεύσετε το έγγραφο ως docx**. Τα βήματα είναι πλήρως αυτόνομα, ώστε να μπορείτε να αντιγράψετε τον κώδικα σε οποιοδήποτε έργο .NET και να το εκτελέσετε αμέσως.
@@ -239,8 +235,3 @@ namespace WordSdtExample
 - [Εισαγωγή πεδίου κειμένου φόρμας σε έγγραφο Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Δημιουργία εγγράφου Word με πίνακα χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Δημιουργία εγγράφου Word με κεφαλίδα και υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

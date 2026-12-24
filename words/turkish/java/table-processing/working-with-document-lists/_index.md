@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Listeleriyle Çalışma
-
 
 Java'da Aspose.Words ile belge düzenleme dünyasına dalmaya hazır mısınız? Bu kapsamlı kılavuzda, Java için Aspose.Words kullanarak belge listeleriyle çalışmanın inceliklerini keşfedeceğiz. Bu çok yönlü Java API'sinin tüm gücünden yararlanmanıza yardımcı olmak için adım adım talimatlar ve kaynak kodu örnekleri sağlayacağız. Başlayalım!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 Bu kapsamlı kılavuzda, Aspose.Words for Java kullanarak belge listeleriyle çalışma dünyasını keşfettik. Aspose.Words for Java'nın gücü ve esnekliğiyle belge listelerinden bilgi oluşturmayı, değiştirmeyi ve çıkarmayı öğrendiniz. Bu teknikleri bugün Java projelerinizde uygulamaya başlayın ve belge otomasyon görevlerinizi kolaylaştırın.
 
-
 ## SSS
 
 ### Bir belge listesine madde işaretleri nasıl eklerim?
@@ -120,14 +112,3 @@ Bir belge listesini PDF'ye dönüştürmek için, belgeyi Aspose.Words for Java 
 
 ### Aspose.Words for Java belgelerdeki tablolarla çalışmayı destekliyor mu?
 Evet, Aspose.Words for Java tablolarla çalışmak için kapsamlı destek sağlar ve tablo verilerini zahmetsizce oluşturmanıza, değiştirmenize ve çıkarmanıza olanak tanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

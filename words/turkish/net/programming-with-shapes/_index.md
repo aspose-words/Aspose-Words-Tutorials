@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şekillerle Kelime İşleme
 
 Şekillerle Word İşleme konusunda Aspose.Words for .NET eğitimleri, Word belgelerinde şekilleri düzenleme ve yönetme konusunda kapsamlı bir kılavuz sunar. Bu eğitimler, şekillerin nasıl oluşturulacağını, değiştirileceğini ve silineceğini ve ayrıca renk, boyut, konum ve diğer nitelikler açısından nasıl özelleştirileceğini adım adım açıklar. Eğitimler, kolay anlama ve uygulama için net kod örnekleri ve adım adım açıklamalar içerir.
@@ -58,13 +52,3 @@ Aspose.Words for .NET'i kullanarak ve bu eğitimleri takip ederek, Word belgeler
 | [C# ile Word'de Grup Şekilleri – Tam Programlama Kılavuzu](./group-shapes-in-word-using-c-complete-programming-guide/) | C# ile Aspose.Words kullanarak Word belgelerinde grup şekillerini ekleme ve yönetme adımlarını öğrenin. |
 | [Boş bir Word belgesi oluşturun ve dikdörtgen şekil ekleyin](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Boş bir Word belgesi oluşturup içine dikdörtgen şekil eklemeyi adım adım öğrenin. |
 | [C# ile programlı olarak şekilli Word belgesi oluşturma](./programmatically-create-word-document-with-shapes-in-c/) | Aspose.Words for .NET kullanarak C# ile programlı bir şekilde şekilli Word belgesi oluşturmayı adım adım öğrenin. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

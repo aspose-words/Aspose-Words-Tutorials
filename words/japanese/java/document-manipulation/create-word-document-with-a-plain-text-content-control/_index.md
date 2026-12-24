@@ -64,10 +64,6 @@ title: プレーンテキスト コンテンツコントロール付きのWord�
 url: /ja/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレーンテキスト コンテンツ コントロールを使用した Word 文書の作成
 
 If you need to **create word document** that contains a user‑editable region, a plain text content control is the most reliable approach. This tutorial shows exactly how to insert a Structured Document Tag (SDT), set a placeholder, and save the result as a **docx with placeholder**. You’ll see a complete, runnable Java example that works with Aspose.Words for Java 23.8.
@@ -245,8 +241,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Words for Java で DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Java で Word 文書を作成 – 影効果付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java を使用した PDF 文書の作成方法 | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

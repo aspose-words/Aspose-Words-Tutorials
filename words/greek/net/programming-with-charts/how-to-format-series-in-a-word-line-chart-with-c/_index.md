@@ -38,10 +38,6 @@ title: Πώς να μορφοποιήσετε τις σειρές σε ένα δ
 url: /el/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μορφοποιήσετε σειρές σε γράφημα γραμμής Word με C#
 
 Αν χρειάζεστε **πώς να μορφοποιήσετε σειρές** σε γράφημα γραμμής Word, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να **δημιουργήσετε ένα έγγραφο Word**, **εισάγετε γράφημα γραμμής**, και **εφαρμόσετε προσαρμοσμένη μορφή αριθμού** στις τιμές Y—όλα με το Aspose.Words for .NET.
@@ -182,8 +178,3 @@ class Program
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

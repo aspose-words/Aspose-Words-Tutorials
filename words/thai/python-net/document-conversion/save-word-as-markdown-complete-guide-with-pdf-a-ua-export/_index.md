@@ -23,10 +23,6 @@ title: บันทึก Word เป็น Markdown – คู่มือฉ�
 url: /th/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น markdown – คู่มือฉบับเต็มกับการส่งออก PDF/A‑UA
 
 เคยต้องการ **save Word as markdown** แต่ไม่แน่ใจว่าจะรักษาสมการ LaTeX และรูปภาพความละเอียดสูงให้คงเดิมได้อย่างไร? ในบทแนะนำนี้เราจะสาธิตวิธี **save Word as markdown** ด้วย Aspose.Words for Python, และยังครอบคลุมวิธี **convert docx to markdown**, **set markdown image resolution**, และ **convert Word to PDF/A‑UA**.
@@ -204,8 +200,3 @@ Aspose.Words ทำงานในโหมดประเมินผลฟร�
 ตอนนี้คุณรู้วิธี **save Word as markdown** พร้อมรักษาสมการ, รูปภาพความละเอียดสูง, และย่อหน้าว่าง, และคุณยังได้เรียนรู้วิธี **convert word to pdf** ในรูปแบบ PDF/A‑UA สคริปต์เดียวกันแสดงวิธี **load docx with recovery**, **set markdown image resolution**, และจัดการกับกรณีขอบที่อาจเจอในโครงการจริง.
 
 พร้อมก้าวต่อไปหรือยัง? ลองเชื่อมสคริปต์นี้เข้ากับ pipeline CI เพื่อให้ทุกการคอมมิตของไฟล์ `.docx` สร้าง markdown และ PDF ใหม่โดยอัตโนมัติ หรือทดลองใช้ `HtmlSaveOptions` เพื่อสร้างเวอร์ชันพร้อมเว็บพร้อมกับ markdown ความเป็นไปได้ไม่มีที่สิ้นสุด—เพียงปรับแต่งตัวเลือกและดู
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

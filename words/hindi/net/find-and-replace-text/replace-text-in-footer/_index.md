@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ुटर में टेक्स्ट बदलें
 
 ## परिचय
@@ -114,14 +108,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceTextInFooter.docx");
 
 ### मैं किसी दस्तावेज़ में एकाधिक फ़ुटरों को कैसे प्रबंधित करूँ?
 यदि आपके दस्तावेज़ में अलग-अलग फ़ुटर वाले कई अनुभाग हैं, तो प्रत्येक अनुभाग को दोहराएँ और प्रत्येक फ़ुटर के लिए अलग-अलग पाठ प्रतिस्थापन लागू करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على قائمة الخطوط المتوفرة
 
 ## مقدمة
@@ -120,14 +114,3 @@ foreach (PhysicalFontInfo fontInfo in updatedFontSources[0].GetAvailableFonts())
 
 ### هل يدعم Aspose.Words لـ .NET استبدال الخطوط؟
 نعم، فهو يدعم استبدال الخط للتأكد من عرض النص بشكل صحيح حتى لو لم يكن الخط الأصلي متاحًا.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

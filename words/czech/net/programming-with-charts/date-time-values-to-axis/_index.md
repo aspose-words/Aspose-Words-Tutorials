@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání hodnot data a času na osu grafu
 
 ## Zavedení
@@ -134,14 +128,3 @@ Data grafu můžete dynamicky aktualizovat programově manipulací s vlastnostmi
 ### Kde najdu podrobnější dokumentaci k Aspose.Words pro .NET?
 
 Podrobnější dokumentaci naleznete [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

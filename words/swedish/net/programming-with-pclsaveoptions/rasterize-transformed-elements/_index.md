@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rasterisera transformerade element
 
 ## Introduktion
@@ -105,15 +99,3 @@ Se till att du har den senaste versionen av Aspose.Words och kontrollera dokumen
 
 ### Finns det några begränsningar för testversionen av Aspose.Words för .NET?  
 Testversionen har vissa begränsningar, såsom utvärderingsvattenmärket. För en fullt fungerande upplevelse, överväg att skaffa en [tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

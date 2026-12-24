@@ -36,10 +36,6 @@ title: Как вставить круговую диаграмму в Word – �
 url: /ru/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как вставить круговую диаграмму в Word – добавить процент в подписи данных
 
 Когда‑то задумывались **как вставить круговую диаграмму** в документ Word без мучений с интерфейсом? Вы не одиноки. Во многих сценариях отчётности необходимо *добавить круговую диаграмму в Word* и, что ещё важнее, **показать процент на круговой диаграмме**, чтобы читатели сразу понимали распределение данных.
@@ -208,8 +204,3 @@ public class PieChartExample {
 - [Вставить столбчатую диаграмму в Word с помощью Aspose.Words для .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Вставить областную диаграмму в документ Word | Aspose.Words для .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Вставить пузырьковую диаграмму в Word с помощью Aspose.Words для .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

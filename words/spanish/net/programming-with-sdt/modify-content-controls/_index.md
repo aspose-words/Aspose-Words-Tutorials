@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar controles de contenido
 
 ## Introducción
@@ -148,7 +142,6 @@ Utilice el `GetChildNodes` Método con parámetros apropiados para acceder a SDT
 
 Asegúrese de que el SDT no esté oculto ni protegido. Revise la configuración del documento y asegúrese de que su código esté dirigido correctamente al tipo de SDT.
 
-
 ### Código fuente de ejemplo para modificar controles de contenido usando Aspose.Words para .NET 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 ¡Listo! Has modificado correctamente diferentes tipos de controles de contenido en tu documento de Word con Aspose.Words para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

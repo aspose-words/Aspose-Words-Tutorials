@@ -65,23 +65,11 @@ og_description: Etiqueta rápidamente una serie de gráfico en Word con Aspose.W
 og_image_alt: Captura de pantalla que muestra un documento Word con un gráfico de histograma que incluye una serie de datos etiquetada creada usando Aspose.Words para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar una Serie de Datos Nombrada a un Gráfico de Histograma en Word usando Aspose.Words para .NET
 Este tutorial demuestra cómo crear un documento Word con Aspose.Words para .NET, insertar un gráfico de histograma y agregar una serie de datos etiquetada usando la sobrecarga ChartSeriesCollection.Add que acepta un nombre y valores. Al nombrar la serie puedes identificar claramente cada conjunto de datos dentro del gráfico, lo que facilita la lectura e interpretación del resultado visual.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: La sobrecarga espera un `double[]`; si tienes `int[]` u otras matrices numér
 
 **Q: ¿Aparecerá el nombre de la serie que suministro en el gráfico automáticamente?**  
 A: La cadena pasada como primer argumento (p. ej., \"Demo Series\") se usa como título de la serie y se muestra en la leyenda del gráfico de forma predeterminada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

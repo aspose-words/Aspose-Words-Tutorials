@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpieczanie dokumentów za pomocą zaawansowanych technik ochrony
-
 
 ## Wstęp
 
@@ -45,7 +38,6 @@ Możesz dodać hasło do dokumentu, aby ograniczyć dostęp:
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Szyfrowanie zawartości dokumentu
 
@@ -100,14 +92,3 @@ Podpisy cyfrowe gwarantują autentyczność i integralność dokumentów, dzięk
 ### Jak mogę trwale usunąć poufne informacje z dokumentu?
 
 Skorzystaj z funkcji redagowania, aby trwale usunąć poufne informacje z dokumentu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

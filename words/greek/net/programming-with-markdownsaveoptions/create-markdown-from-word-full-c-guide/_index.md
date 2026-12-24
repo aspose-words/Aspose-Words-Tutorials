@@ -25,10 +25,6 @@ title: Δημιουργία markdown από το Word – Πλήρης οδηγ�
 url: /el/net/programming-with-markdownsaveoptions/create-markdown-from-word-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία markdown από Word – Πλήρης C# Tutorial
 
 Κάποτε χρειάστηκε να **δημιουργήσετε markdown από Word** αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν προσπαθούν να μεταφέρουν περιεχόμενο από ένα αρχείο .docx σε έναν static‑site generator ή σε ένα αποθετήριο τεκμηρίωσης. Τα καλά νέα; Με το Aspose.Words μπορείτε να **μετατρέψετε docx σε markdown**, να εξάγετε κάθε εικόνα από το αρχικό αρχείο και να ελέγξετε ακριβώς πού θα τοποθετηθούν οι πόροι—όλα με ένα απλό callback.
@@ -246,8 +242,3 @@ namespace WordToMarkdown
 ---
 
 ![Διάγραμμα που δείχνει τη διαδικασία μετατροπής Word σε Markdown](image.png "Διάγραμμα δημιουργίας markdown από Word")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

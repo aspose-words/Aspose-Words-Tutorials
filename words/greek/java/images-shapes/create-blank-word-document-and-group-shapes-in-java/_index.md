@@ -37,10 +37,6 @@ title: Δημιουργία κενού εγγράφου Word και ομαδοπ
 url: /el/java/images-shapes/create-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής εγγράφου Word και ομαδοποίηση σχημάτων σε Java
 
 Αν χρειάζεστε να **create blank Word document** προγραμματιστικά, το Aspose.Words for Java το καθιστά απλό. Αυτό το tutorial σας δείχνει ακριβώς πώς να **create blank Word document**, να εισάγετε ένα **group shapes in Word**, να εφαρμόσετε **color rectangle shape**, και τέλος να **save document as docx**. Στο τέλος θα έχετε ένα επαναχρησιμοποιήσιμο κομμάτι κώδικα που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο Java.
@@ -240,8 +236,3 @@ public class GroupShapeDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

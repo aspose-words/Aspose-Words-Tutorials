@@ -34,10 +34,6 @@ title: Jak wczytać markdown z formatowaniem w Javie
 url: /pl/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wczytać markdown z formatowaniem w Javie
 
 Jeśli potrzebujesz **jak wczytać markdown** zachowując jego style wizualne, ten tutorial dostarcza gotowe rozwiązanie do uruchomienia. Zobaczysz dokładnie, jak **czytać markdown z formatowaniem** takim jak podkreślony tekst, aby wyrenderowany dokument odpowiadał oryginalnemu źródłu.
@@ -235,8 +231,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wczytać dokument markdown w Javie z niestandardowymi opcjami importu](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [Jak odczytać i wczytać plik Markdown w Javie z Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [Jak wczytać Markdown w Javie – Kompletny przewodnik](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

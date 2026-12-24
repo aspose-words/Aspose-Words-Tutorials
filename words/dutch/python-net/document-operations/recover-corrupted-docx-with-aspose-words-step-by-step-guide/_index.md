@@ -36,10 +36,6 @@ title: Herstel beschadigd docx met Aspose.Words – stapsgewijze handleiding
 url: /nl/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herstel corrupte docx met Aspose.Words – stapsgewijze handleiding
 
 Als je **corrupte docx**-bestanden moet **herstellen**, laat deze tutorial je precies zien hoe je dat doet met Aspose.Words voor .NET. Of het document nu beschadigd is geraakt tijdens een overdracht, opgeslagen vanuit een onstabiele editor, of afgekapt door een crash, je kunt het bestand veilig openen en de bibliotheek automatische reparaties laten proberen.
@@ -269,8 +265,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [hoe docx te herstellen – herstelmodus instellen & corrupte Word‑bestanden openen](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [herstel beschadigde docx met Aspose.Words – herstelmodus en load‑options instellen](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

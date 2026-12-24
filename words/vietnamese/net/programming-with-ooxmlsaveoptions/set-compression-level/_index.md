@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt mức độ nén
 
 ## Giới thiệu
@@ -132,15 +126,3 @@ Có, Aspose.Words for .NET hỗ trợ nén nhiều định dạng tài liệu kh
 ### Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?
 
 Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose bằng cách truy cập trang web của họ [Diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

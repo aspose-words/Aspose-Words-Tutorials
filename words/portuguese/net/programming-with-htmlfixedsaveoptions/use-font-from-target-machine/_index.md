@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usar fonte da máquina de destino
 
 ## Introdução
@@ -119,15 +113,3 @@ Sim, você pode usar o `DocumentRenderer` classe para visualizar o documento ant
 
 ### Posso personalizar ainda mais a saída HTML?
 Com certeza! O `HtmlFixedSaveOptions` A classe fornece várias propriedades para personalizar a saída HTML. Explore o [documentação](https://reference.aspose.com/words/net/) para todas as opções disponíveis.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

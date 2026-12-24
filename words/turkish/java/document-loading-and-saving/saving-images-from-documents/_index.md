@@ -11,12 +11,6 @@ url: /tr/java/document-loading-and-saving/saving-images-from-documents/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfayı JPEG Olarak Kaydet ve Aspose.Words for Java ile Belgelerden Görselleri Çıkar
 
 Bu öğreticide, bir Word belgesinden **sayfayı jpeg olarak kaydet** ve Aspose.Words for Java kullanarak **Word dosyalarından görselleri çıkar** nasıl yapılacağını keşfedeceksiniz. Görsel parlaklığını ayarlama, Java'da görüntü çözünürlüğünü düzenleme ve çok sayfalı TIFF oluşturma gibi gerçek dünya senaryolarını adım adım inceleyeceğiz. Her adım, kopyalayıp yapıştırarak anında sonuç alabileceğiniz çalıştırmaya hazır kod parçacıkları içerir.
@@ -242,11 +236,3 @@ Artık **sayfayı jpeg olarak kaydet**, görselleri çıkart, görsel parlaklı�
 **Last Updated:** 2025-12-27  
 **Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

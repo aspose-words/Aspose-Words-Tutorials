@@ -35,10 +35,6 @@ title: Word'ü Markdown Olarak Kaydet – Java'da Tabloları HTML'ye Dışa Akta
 url: /tr/java/document-conversion-and-export/save-word-as-markdown-export-tables-to-html-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydet – Java'da Tabloları HTML Olarak Dışa Aktar
 
 Word'ü **Markdown olarak kaydet**mek ve o sinir bozucu tabloları bozulmadan korumak istediğiniz oldu mu? Yalnız değilsiniz. Birçok geliştirici **Word'ü Markdown'a dönüştür**ürken bir duvara çarpar ve **tabloları nasıl dışa aktarır**ız sorusunu sorar. Bu öğreticide, tam olarak bunu gösteren, çalıştırmaya hazır bir örnek üzerinden adım adım ilerleyeceğiz – Word tablolarını bir Markdown dosyası içinde HTML parçacıkları olarak dışa aktarmak.
@@ -231,15 +227,8 @@ public class WordToMarkdownDemo {
 
 ![Save Word as Markdown with HTML tables](placeholder-image.png "Save Word as Markdown
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ek API özelliklerini keşfetmenize yardımcı olacak tam çalışan kod örnekleri içerir.
 
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

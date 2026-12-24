@@ -24,10 +24,6 @@ title: 'Pertahankan Baris Baru: Konversi DOCX ke Markdown'
 url: /id/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pertahankan Baris Baru: Konversi DOCX ke Markdown
 
 Pernahkah Anda perlu **mempertahankan baris baru** saat mengonversi file DOCX ke Markdown? Ini adalah masalah umum—dokumen Word Anda yang indah berubah menjadi satu blok teks, dan baris kosong yang disengaja menghilang. Kabar baiknya? Anda dapat menyimpan setiap baris baru, bahkan paragraf kosong, dengan beberapa pengaturan sederhana.
@@ -223,8 +219,3 @@ Menjalankan kode ini sebelum langkah penyimpanan memberi Anda keyakinan bahwa ko
 ## Kesalahan Umum & Pro Tips
 
 - **Pitfall:** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

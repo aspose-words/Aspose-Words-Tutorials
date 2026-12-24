@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegfeldolgozás tartalomjegyzékkel
 
 Az Aspose.Words for .NET szövegszerkesztési oktatóanyagai tartalomjegyzékkel végigvezetnek a Word-dokumentumok tartalomjegyzékeinek kezelésén és testreszabásán. Megtanulod, hogyan hozhatsz létre, frissíthetsz és testreszabhatsz tartalomjegyzékeket a dokumentumok tartalmának hatékony rendszerezéséhez.
@@ -26,14 +20,3 @@ Akár kezdő, akár tapasztalt fejlesztő vagy, ezek az oktatóanyagok segítene
 | --- | --- |
 | [Tartalomjegyzék stílusának módosítása Word dokumentumban](./change-style-of-toc-level/) | Tanulja meg, hogyan módosíthatja a tartalomjegyzék stílusát Word-dokumentumokban az Aspose.Words for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Szabja testre tartalomjegyzékét könnyedén. |
 | [Tartalomjegyzék tabulátormegállításainak módosítása Word dokumentumban](./change-toc-tab-stops/) | Ismerje meg, hogyan módosíthatja a tartalomjegyzék tabulátorpontjait Word-dokumentumokban az Aspose.Words for .NET segítségével. Ez a lépésről lépésre szóló útmutató segít professzionális megjelenésű tartalomjegyzéket létrehozni. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

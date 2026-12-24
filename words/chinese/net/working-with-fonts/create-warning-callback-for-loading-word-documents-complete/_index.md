@@ -19,10 +19,6 @@ title: 为加载 Word 文档创建警告回调 – 完整指南
 url: /zh/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建警告回调 – 加载 Word 文档并检测缺失字体
 
 是否曾在加载 Word 文档时需要 **创建警告回调**，却不明白为什么有些字体会消失？你并非唯一遇到此问题的人。在许多企业应用中，缺失的字体会导致布局灾难，而没有合适的回调，你甚至可能根本注意不到这个问题。
@@ -258,8 +254,3 @@ namespace FontWarningDemo
 ---
 
 ![创建警告回调示意图](https://example.com/images/create-warning-callback.png "创建警告回调示意图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

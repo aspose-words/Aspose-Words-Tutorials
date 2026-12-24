@@ -24,10 +24,6 @@ title: Aspose.Words के साथ दस्तावेज़ को PDF क�
 url: /hi/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ दस्तावेज़ को PDF के रूप में सहेजें – पूर्ण C# गाइड
 
 क्या आपको कभी **डॉक्यूमेंट को PDF के रूप में सहेजना** पड़ा है लेकिन यह नहीं पता था कि सभी फ़ॉन्ट कैसे बनाए रखें? आप अकेले नहीं हैं। कई एंटरप्राइज़ प्रोजेक्ट्स में हमें मिलने वाली Word फ़ाइलें ऐसे फ़ॉन्ट्स को रेफ़र करती हैं जो सर्वर पर इंस्टॉल नहीं होते, और रूपांतरण चुपचाप उन्हें बदल देता है।  
@@ -228,8 +224,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 एक वाक्य में सारांश: *Word फ़ाइल लोड करें, वार्निंग कलेक्शन संलग्न करें, PDF के रूप में सहेजें, फिर वार्निंग्स को इटरेट करके किसी भी फ़ॉन्ट सब्स्टिट्यूशन को लॉग करें।*  
 
 यदि आप अन्य संदर्भों में **Word को PDF में बदलना** चाहते हैं, तो Aspose.Words के उन्नत विकल्पों जैसे `PdfSaveOptions` को इमेज कॉम्प्रेशन, PDF/A अनुपालन, या डिजिटल सिग्नेचर के लिए एक्सप्लोर करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

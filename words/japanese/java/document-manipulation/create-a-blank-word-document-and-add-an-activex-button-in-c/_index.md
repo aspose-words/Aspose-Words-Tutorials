@@ -47,10 +47,6 @@ title: C#で空白のWord文書を作成し、ActiveXボタンを追加する
 url: /ja/java/document-manipulation/create-a-blank-word-document-and-add-an-activex-button-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空の Word ドキュメントを作成し、C# で ActiveX ボタンを追加する
 
 プログラムで **create blank Word document** を作成する必要がある場合、このガイドでは正確な手順を示します。新しいドキュメントを作成し、ActiveX CommandButton を挿入し、ファイルを保存する完全な実行可能サンプルが Aspose.Words for .NET を使用して確認できます。
@@ -216,8 +212,3 @@ ActiveX ボタンの外観はホスト アプリケーション（Word）と基�
 
 - [Aspose.Words を使用して Word ドキュメントに ActiveX ボタンを追加する方法](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [ActiveX ボタン付き Word ドキュメントの作成 – C# ガイド](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

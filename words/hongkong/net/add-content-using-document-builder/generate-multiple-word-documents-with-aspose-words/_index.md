@@ -52,10 +52,6 @@ title: 使用 Aspose.Words 產生多個 Word 文件
 url: /zh-hant/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 產生多個 Word 文件
 
 如果您需要在 C# 中 **產生多個 Word 文件**，Aspose.Words 提供簡潔的 API，省去繁雜的檔案處理程式碼。無論是建置發票系統，或是需要產出一批客製化信件，本指南將示範如何 **從範本建立發票** 以及 **批次產生 Word 檔案**，只需幾行程式碼即可完成。
@@ -243,8 +239,3 @@ Parallel.ForEach(mergedDocument.Split(), (singleInvoice, state, index) =>
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Combine Multiple Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [Apply Row Formatting in Word Documents with Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

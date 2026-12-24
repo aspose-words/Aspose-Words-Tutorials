@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg afgeknipte hoeken toe
 
 ## Invoering
@@ -106,14 +100,3 @@ U kunt aanvullende eigenschappen en methoden van Aspose.Words gebruiken om het u
 
 ### Is Aspose.Words compatibel met andere formaten?
 Ja, Aspose.Words ondersteunt meerdere documentformaten, waaronder DOCX, PDF, HTML en meer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

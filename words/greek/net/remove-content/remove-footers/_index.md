@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση υποσέλιδων σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -113,14 +107,3 @@ doc.Save(dataDir + "RemoveContent.RemoveFooters.docx");
 
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση και υποστήριξη;
 Μπορείτε να έχετε πρόσβαση σε λεπτομερείς [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) και λάβετε υποστήριξη σχετικά με [Φόρουμ Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till digital signatur till PDF med hjälp av certifikatinnehavaren
 
 ## Introduktion
@@ -103,14 +97,3 @@ Aspose.Words för .NET är en kommersiell produkt, men du kan ladda ner en grati
 
 ### Kan jag använda Aspose.Words för .NET för att signera andra typer av dokument?
 Ja, Aspose.Words för .NET kan användas för att signera olika typer av dokument, inte bara PDF-filer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

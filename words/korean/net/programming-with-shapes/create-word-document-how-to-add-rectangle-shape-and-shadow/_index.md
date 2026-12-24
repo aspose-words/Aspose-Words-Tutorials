@@ -22,10 +22,6 @@ title: 워드 문서 만들기 – 사각형 도형 및 그림자 추가 방법
 url: /ko/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 만들기 – 사각형 모양 및 그림자 추가 방법
 
 프로그래밍으로 **create word document**를 만들어야 할 때, 어디서 시작해야 할지 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 처음으로 사용자 정의 그래픽이 포함된 .docx 파일을 생성하려 할 때 같은 장벽에 부딪힙니다. 이 튜토리얼에서는 전체 과정을 단계별로 살펴보겠습니다—모양을 추가하는 방법, 특히 **add rectangle shape**를 추가하고, 스타일리시한 **add shadow to shape**를 적용한 뒤, 마지막으로 **save document as docx**를 수행합니다.
@@ -234,8 +230,3 @@ class Program
 다른 모양 유형에 대한 질문이 있거나 이를 ASP.NET Core 서비스에 통합하는 데 도움이 필요하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
 
 ![사각형 모양 및 그림자가 있는 단어 문서 만들기](placeholder-image.png "사각형 모양 및 그림자가 있는 단어 문서 만들기
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

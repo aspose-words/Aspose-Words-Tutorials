@@ -22,10 +22,6 @@ title: ローカルLLMでWord文書を要約する – ステップバイステ�
 url: /ja/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ローカル LLM で Word ドキュメントを要約 – 完全 C# チュートリアル
 
 Word ドキュメントを自動で **要約したい** が、組織がデータをクラウドに送信することを許可しない、という経験はありませんか？ 多くの規制が厳しい環境では、唯一安全な方法は **LLM をローカルで実行** し、オンプレミスで重い処理をさせることです。本チュートリアルでは、**ローカル LLM に接続**し、Word ファイルを Aspose.Words に渡し、数行の C# で **ドキュメント要約を生成**する手順を詳しく解説します。
@@ -219,8 +215,3 @@ doc.Save("output_with_summary.docx");
 次のステップは？ `Summarize` を `ExtractKeyPhrases` や `TranslateDocument` に置き換えてみましょう。どちらも `DocumentAI` に用意されています。また、`phi‑3`、`gemma‑2b` など別の LLM を試して品質とレイテンシを比較してみても面白いです。パターンは変わりません：ロード → 接続 → 呼び出し → 結果活用。
 
 コーディングを楽しんでください！ 体験や質問があればコメントでぜひシェアしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

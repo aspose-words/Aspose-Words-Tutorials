@@ -32,10 +32,6 @@ title: Cómo exportar PDF desde Word con Aspose – Guía completa paso a paso
 url: /es/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar PDF desde Word con Aspose – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado **cómo exportar PDF** desde un archivo Word sin perder el diseño o las imágenes flotantes? No eres el único. En muchos proyectos —piensa en generación automática de informes, facturación o contenido de e‑learning— obtener un PDF fiable a partir de un .docx es un dolor de cabeza diario.  
@@ -196,16 +192,9 @@ A continuación, podrías explorar características más avanzadas como **cumpli
 
 ![cómo exportar pdf usando Aspose.Words – etiquetas de figura en línea para formas](/images/how-to-export-pdf-aspose.png)
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Guardar Word como PDF con Aspose.Words – Guía completa en C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Exportar marcadores de encabezado y pie de página del documento Word a PDF](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

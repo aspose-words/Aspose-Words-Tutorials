@@ -34,10 +34,6 @@ title: Aspose.Words का उपयोग करके C# में डाय�
 url: /hi/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डायरेक्टरी से फ़ाइल लोड करना Aspose.Words के साथ C# में
 
 यदि आपको वर्ड प्रोसेसिंग वर्कफ़्लो में **डायरेक्टरी से फ़ाइल लोड** करनी है, तो Aspose.Words इसे आसान बनाता है। यह गाइड दिखाता है कि कैसे **डिफ़ॉल्ट लोड विकल्प**, **डॉक्यूमेंट एन्कोडिंग सेट** करें, और **लोड विकल्प सेट** करें ताकि आपकी विशिष्ट स्थिति के अनुरूप हो।
@@ -251,8 +247,3 @@ Saved PDF version to "C:\MyDocuments\big5.pdf"
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

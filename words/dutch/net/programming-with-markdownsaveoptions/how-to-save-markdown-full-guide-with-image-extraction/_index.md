@@ -22,10 +22,6 @@ title: Hoe Markdown op te slaan – Volledige gids met afbeeldingsextractie
 url: /nl/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Markdown op te slaan – Complete C# Gids
 
 Heb je je ooit afgevraagd **hoe je markdown kunt opslaan** terwijl alle ingesloten afbeeldingen intact blijven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer hun bibliotheek afbeeldingen in een willekeurige map plaatst of, nog erger, ze helemaal weglaat. Het goede nieuws? Met een paar regels C# en Aspose.Words kun je een document exporteren naar markdown, elke afbeelding extraheren en precies bepalen waar elk bestand terechtkomt.
@@ -243,8 +239,3 @@ Probeer het, pas de maplogica aan op jouw project, en laat de markdown‑output 
 --- 
 
 ![how to save markdown example](/assets/how-to-save-markdown.png "how to save markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

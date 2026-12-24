@@ -62,10 +62,6 @@ title: 將 Word 另存為 Markdown – 完整指南：將 DOCX 轉換為 Markdow
 url: /zh-hant/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 儲存為 Markdown – 完整指南：將 DOCX 轉換為 Markdown
 
 有沒有想過要 **save Word as markdown** 卻又不想抓狂？你並不是唯一有此困擾的人。許多開發者需要把 .docx 檔案（可能是技術規格或行銷簡報）轉成乾淨的 markdown，以供靜態網站、文件流程或受版本控制的部落格使用。好消息是，只要幾行 Java 程式碼加上 Aspose.Words，就能 **convert docx to markdown**、控制圖片品質，且讓公式保持清晰。
@@ -276,8 +272,3 @@ A: 可以。函式庫與平台無關，只要安裝正確的 Java 執行環境�
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

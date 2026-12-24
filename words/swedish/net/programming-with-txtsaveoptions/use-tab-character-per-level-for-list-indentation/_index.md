@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd tabbtecken per nivå för listindrag
 
 ## Introduktion
@@ -133,14 +127,3 @@ Tyvärr är flikstorleken i `TxtSaveOptions` är åtgärdat. För att justera in
 
 ### Kan jag använda dessa inställningar när jag exporterar till andra format som PDF eller DOCX?
 De specifika inställningarna för tabbtecken gäller för textfiler. För format som PDF eller DOCX behöver du justera formateringsalternativen inom dessa format.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

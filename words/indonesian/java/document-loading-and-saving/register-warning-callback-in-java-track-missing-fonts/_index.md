@@ -54,10 +54,6 @@ title: Daftarkan callback peringatan di Java – Lacak font yang hilang
 url: /id/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daftarkan callback peringatan di Java – Lacak font yang hilang
 
 Pernah bertanya-tanya bagaimana cara **melacak font yang hilang** saat memuat dokumen Word dengan Aspose.Words for Java? Mungkin Anda pernah melihat substitusi font yang diam-diam dan berpikir, “Apa yang terjadi pada tata letak saya?” Kabar baiknya, Anda tidak perlu menebak. Dengan **mendaftarkan callback peringatan**, Anda dapat menangkap setiap peristiwa substitusi font pada saat dokumen dibaca, dan Anda juga dapat **menyesuaikan pemuatan dokumen** agar sesuai dengan alur kerja Anda.
@@ -253,8 +249,3 @@ Selamat coding, dan semoga dokumen Anda selalu ditampilkan persis seperti yang A
 - [Callback Peringatan di Dokumen Word](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Sesuaikan Warna Tema & Font di Aspose.Words Java: Panduan Komprehensif](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Lacak Perubahan dalam Dokumen Word Menggunakan Aspose.Words Java: Panduan Lengkap Revisi Dokumen](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

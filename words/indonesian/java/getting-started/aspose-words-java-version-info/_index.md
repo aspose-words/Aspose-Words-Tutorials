@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menampilkan Info Versi Aspose.Words di Java: Panduan Pengembang
 
 ## Perkenalan
@@ -164,14 +157,3 @@ A5: Pastikan Anda `build.gradle` berkas menyertakan baris implementasi yang bena
 - **Uji Coba Gratis**: [Mulai Sekarang](https://releases.aspose.com/words/java/)
 - **Lisensi Sementara**: [Sampai Disini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

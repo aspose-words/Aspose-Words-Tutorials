@@ -53,10 +53,6 @@ title: Comment créer un document avec une forme rectangulaire et une ombre en P
 url: /fr/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document avec une forme rectangulaire et une ombre en Python
 
 Si vous avez besoin de **how to create document** contenant un rectangle stylisé, ce guide fournit une solution complète. Vous verrez comment **add shadow to shape**, définir la couleur de l’ombre et contrôler son décalage ainsi que son flou — le tout avec Aspose.Words for Python. À la fin du tutoriel, vous pourrez générer un fichier `.docx` au rendu soigné et prêt à être distribué.
@@ -258,8 +254,3 @@ Prêt à automatiser davantage de documents Word ? Essayez d’ajouter des tab
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Comment gérer les variables de document avec Aspose.Words en Python : guide complet](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: cómo insertar un gráfico de pastel en Word – agregar porcentaje a la 
 url: /es/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo insertar un gráfico circular en Word – agregar etiqueta de datos de porcentaje
 
 ¿Alguna vez te has preguntado **cómo insertar un gráfico circular** en un documento de Word sin luchar con la interfaz? No estás solo. En muchos escenarios de informes necesitas *agregar un gráfico circular a Word* y, lo que es más importante, **mostrar el porcentaje en el gráfico circular** para que los lectores comprendan instantáneamente la distribución de los datos.
@@ -208,8 +204,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insertar gráfico de áreas en documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Insertar un gráfico de burbujas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

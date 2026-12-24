@@ -20,10 +20,6 @@ title: 如何在 C# 中使用本地 LLM 檢查語法
 url: /zh-hant/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用本地 LLM 檢查文法
 
 有沒有想過 **如何在 Word 文件中檢查文法**，卻不必將文字傳到雲端？你並不孤單。許多開發者希望在保有自託管模型的私隱的同時，仍能取得 AI 驅動的建議。在本指南中，我們將逐步說明如何註冊自訂 LLM、設定 Aspose.Words 使用它，最後 **如何儲存已校正** 的檔案——全部使用純 C#。
@@ -187,8 +183,3 @@ Corrected file saved to: YOUR_DIRECTORY/checked.docx
 ---
 
 *祝開發順利！若遇到任何問題，歡迎在下方留言，我很樂意協助你微調設定。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

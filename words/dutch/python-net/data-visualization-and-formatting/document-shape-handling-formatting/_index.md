@@ -7,12 +7,7 @@ weight: 13
 url: /nl/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visueel indrukwekkende documentvormen en -lay-outs maken
-
 
 ## Invoering
 
@@ -105,9 +100,3 @@ Absoluut! Aspose.Words voor Python biedt opties om de kleuren, groottes en stijl
 
 ### Zijn er meer geavanceerde functies beschikbaar in Aspose.Words voor Python?
 Ja, Aspose.Words voor Python biedt een breed scala aan geavanceerde functies, waaronder tabellen, grafieken, hyperlinks en meer, waarmee u dynamische en aantrekkelijke documenten kunt maken.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

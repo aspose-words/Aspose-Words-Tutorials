@@ -58,10 +58,6 @@ title: जावा का उपयोग करके वर्ड दस्�
 url: /hi/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में पाई चार्ट जोड़ें – पूर्ण Java गाइड
 
 यदि आपको प्रोग्रामेटिक रूप से **Word दस्तावेज़ में पाई चार्ट जोड़ना** है, तो यह ट्यूटोरियल Aspose.Words for Java के साथ इसे कैसे करना है, दिखाता है। आप पूरी प्रक्रिया देखेंगे: DOCX लोड करना, पाई चार्ट बनाना, पहले स्लाइस को एक्सप्लोड करना, और होल साइज सेट करके चार्ट को डोनट में बदलना।
@@ -318,8 +314,3 @@ public class AddPieChart {
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

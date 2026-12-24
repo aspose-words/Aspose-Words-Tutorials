@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट फ़ाइल को वर्ड डॉक्यूमेंट में बदलें
 
 ## परिचय
@@ -74,14 +68,3 @@ Aspose.Words प्रदर्शन के लिए अनुकूलित 
 
 ### मैं Aspose.Words के लिए अधिक संसाधन और समर्थन कहां पा सकता हूं?
 दौरा करना [Aspose.Words दस्तावेज़ीकरण](https://reference.aspose.com/words/net/) और [सहयता मंच](https://forum.aspose.com/c/words/8) अधिक जानकारी और सहायता के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

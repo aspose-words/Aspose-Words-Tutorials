@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Единица интервала между метками на оси диаграммы
 
 ## Введение
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Поздравляем! Вы узнали, как интегрировать и управлять диаграммами с помощью Aspose.Words для .NET. Эта мощная библиотека позволяет разработчикам создавать динамичные и визуально привлекательные документы без усилий.
 
-
 ## Часто задаваемые вопросы
 
 ### Что такое Aspose.Words для .NET?
@@ -101,15 +94,3 @@ Aspose.Words для .NET — это библиотека обработки до
 
 ### Где я могу приобрести лицензию на Aspose.Words для .NET?
 Вы можете приобрести лицензию [здесь](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 列出使用目標樣式
 
 ## 介紹
@@ -100,15 +94,3 @@ ImportFormatOptions 可讓您指定在將內容從一個文件匯入另一個文
 
 ### 我可以在哪裡獲得 Aspose.Words 的支援？
 您可以從 [Aspose.Words論壇](https://forum.aspose.com/c/words/8)，您可以在這裡提問並獲得社區和 Aspose 開發人員的幫助。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

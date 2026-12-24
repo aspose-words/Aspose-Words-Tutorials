@@ -47,10 +47,6 @@ title: Javaでdocxをtxtにエクスポート – 完全プログラミングガ
 url: /ja/java/document-conversion-and-export/export-docx-to-txt-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでdocxをtxtにエクスポート – 完全プログラミングガイド
 
 特別な文字が失われることを心配しながら **export docx to txt** が必要になったことはありませんか？ あなただけではありません。Word ドキュメントをプレーンテキストファイルに変換すると、Unicode 記号やテーブル、さらには簡単な書式さえも魔法のように消えてしまうことがあります。  
@@ -228,8 +224,3 @@ Happy coding, and may your text files always stay Unicode‑rich!
 - [Convert Docx To Txt](/words/english/net/basic-conversions/docx-to-txt/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

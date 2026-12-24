@@ -22,10 +22,6 @@ title: चेतावनी कॉलबैक ट्यूटोरियल �
 url: /hi/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चेतावनी कॉलबैक ट्यूटोरियल – जावा में वर्ड डॉक्यूमेंट लोड करें
 
 क्या आपने कभी जावा में **.docx** फ़ाइल लोड करने की कोशिश की है और फिर फ़ॉन्ट की कमी के बारे में एक रहस्यमय चेतावनी देखी है? आप अकेले नहीं हैं। इस **warning callback tutorial** में, हम एक पूर्ण, तैयार‑चलाने योग्य उदाहरण के माध्यम से चलेंगे जो न केवल वर्ड डॉक्यूमेंट लोड करता है बल्कि फ़ॉन्ट‑सब्स्टिट्यूशन चेतावनियों को भी पकड़ता है ताकि आप प्रोग्रामेटिकली उनका उत्तर दे सकें।
@@ -243,8 +239,3 @@ public class WordLoader {
 ### प्रश्न हैं?
 
 नीचे टिप्पणी छोड़ने या GitHub पर मुझे पिंग करने में संकोच न करें। कोडिंग का आनंद लें, और आपके डॉक्यूमेंट हमेशा उन फ़ॉन्ट्स के साथ रेंडर हों जो आप अपेक्षा करते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

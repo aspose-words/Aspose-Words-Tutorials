@@ -34,10 +34,6 @@ title: Aspose.Words を使用して Word の図形に影効果を適用する方
 url: /ja/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word シェイプに影効果を適用する方法
 
 Word 文書内のシェイプに **影効果を適用** する必要がある場合、このチュートリアルでその手順を正確に示します。Aspose.Words for Python を使用すれば、**シェイプに影を追加** し、**影の色を設定** を制御し、**編集した文書を保存** することが、Word を手動で開くことなく行えます。
@@ -185,8 +181,3 @@ print("Shadow effect applied and document saved as output.docx")
 
 - [Word のシェイプに影を追加 – 完全 Aspose.Words ガイド](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Aspose.Words で Word に矩形シェイプを作成 – ステップバイステップガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

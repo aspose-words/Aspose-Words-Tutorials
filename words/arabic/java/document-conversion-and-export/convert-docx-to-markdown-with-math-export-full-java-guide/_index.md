@@ -64,10 +64,6 @@ title: تحويل docx إلى markdown – دليل Java الكامل
 url: /ar/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل docx إلى markdown – دليل Java كامل
 
 إذا كنت بحاجة إلى **تحويل docx إلى markdown** والحفاظ على كل معادلة مُعروضة بدقة، فأنت في المكان الصحيح. سواء كنت تنقل الوثائق التقنية إلى مولد موقع ثابت، أو تبني قاعدة معرفة، أو تُؤتمت خطوط تقارير، فإن فقدان تنسيق الرياضيات يُعد نقطة ألم شائعة. يوضح هذا الدرس، خطوة بخطوة، كيفية تحميل ملف DOCX، وتصدير Office Math كـ LaTeX، وحفظ PDF/UA قابل للوصول اختياريًا—كل ذلك باستخدام Java عادي وAspose.Words.
@@ -264,8 +260,3 @@ public class DocxToMarkdown {
 - [كيفية حفظ المستند كـ Docx من ملف Markdown في Java](/words/java/document-conversion-and-export/how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 - [حفظ Docx كـ Pdf باستخدام Aspose Words دليل Java كامل](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [كيفية تصدير Latex من Word تحويل Docx إلى Markdown وحفظه](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

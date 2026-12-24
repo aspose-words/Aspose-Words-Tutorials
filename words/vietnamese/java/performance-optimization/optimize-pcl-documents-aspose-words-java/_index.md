@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa tài liệu PCL bằng Aspose.Words cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -205,13 +198,3 @@ Hướng dẫn này khám phá cách Aspose.Words for Java có thể được s�
 **Các bước tiếp theo:**
 - Thử nghiệm với các tính năng khác của Aspose.Words để nâng cao hơn nữa quy trình xử lý tài liệu của bạn.
 - Khám phá khả năng tích hợp với các hệ thống khác như cơ sở dữ liệu hoặc ứng dụng web để tạo tài liệu động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Cách khôi phục tài liệu Word bị hỏng và lưu tệp Word đã 
 url: /vi/python/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách khôi phục tài liệu Word bị hỏng và lưu tệp Word đã khôi phục
 
 Nếu bạn cần **khôi phục tài liệu Word bị hỏng**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Aspose.Words for Python. Bạn cũng sẽ học cách **lưu tệp Word đã khôi phục** một cách được đề xuất để có thể tiếp tục xử lý mà không cần sửa chữa thủ công.
@@ -250,8 +246,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

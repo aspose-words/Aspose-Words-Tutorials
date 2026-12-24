@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een tabel maken en opmaken in een Word-document met Aspose.Words
 
 Aspose.Words voor .NET vereenvoudigt het bewerken van Word-documenten, waardoor taken zoals het maken en opmaken van tabellen eenvoudig worden. Met de krachtige `DocumentBuilder` Met de klasse kunnen ontwikkelaars eenvoudig tabellen bouwen, celopmaak aanpassen en programmatisch inhoud invoegen. Deze tutorial laat stap voor stap zien hoe je een tabel maakt, celeigenschappen zoals opvulling en breedte instelt en tekst aan cellen toevoegt. Of je nu rapporten automatiseert of documenten genereert, deze handleiding helpt je de volledige mogelijkheden van Aspose.Words voor tabelopmaak in Word te benutten. Duik er vandaag nog in en verbeter je Word-automatiseringsprojecten!
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Volg deze stappen om Aspose.Words voor .NET in uw project te installeren en gebruiken:  
 
@@ -57,12 +45,3 @@ Volg deze stappen om Aspose.Words voor .NET in uw project te installeren en gebr
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

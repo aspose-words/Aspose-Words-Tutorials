@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uitgelijnde HTML invoegen in Word-document met Aspose.Words voor .NET
 Deze tutorial laat zien hoe je Aspose.Words voor .NET's DocumentBuilder gebruikt om HTML-markup in een Word-document in te sluiten en de uitlijning ervan te regelen. Je ziet hoe je de HTML invoegt, de alinea‑uitlijning instelt (links, gecentreerd of rechts) en vervolgens het resulterende document opslaat. Het voorbeeld is ideaal voor ontwikkelaars die web‑achtige opmaak willen behouden bij het programmatisch genereren van Word‑bestanden.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Niet‑ondersteunde tags worden genegeerd en hun binnenste tekst wordt als pl
 
 **Q: Moet ik de DocumentBuilder sluiten voordat ik het document opsla?**  
 A: Er is geen expliciete sluiting nodig; na het invoegen van de HTML kun je direct doc.Save aanroepen met de gewenste bestandsnaam en -formaat, en worden de resources van de builder automatisch vrijgegeven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

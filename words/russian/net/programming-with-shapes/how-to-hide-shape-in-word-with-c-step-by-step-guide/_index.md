@@ -47,10 +47,6 @@ title: Как скрыть форму в Word с помощью C# – поша
 url: /ru/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скрыть форму в Word – полное руководство на C#
 
 Задумывались ли вы **как скрыть форму** в файле Word, не удаляя её вручную? Вы не одиноки. Во многих сценариях автоматической генерации отчётов вам может понадобиться оставить графический заполнитель для раскладки, но не показывать его в окончательном PDF или DOCX, который вы отправляете клиентам.  
@@ -222,8 +218,3 @@ shape.Hidden = userWantsShape ? false : true;
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

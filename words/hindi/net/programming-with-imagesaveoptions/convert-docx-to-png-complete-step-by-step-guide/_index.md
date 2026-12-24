@@ -52,10 +52,6 @@ title: DOCX को PNG में बदलें – संपूर्ण च�
 url: /hi/net/programming-with-imagesaveoptions/convert-docx-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to png – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **convert docx to png** करने की ज़रूरत पड़ी लेकिन नहीं पता था कि कौन-सा API कॉल इस्तेमाल करना है? आप अकेले नहीं हैं—बहुत से डेवलपर्स को यह समस्या आती है जब उन्हें Word रिपोर्ट के थंबनेल बनाना पड़ता है या वेब गैलरी में पेज‑दर‑पेज इमेज एम्बेड करनी होती है।
@@ -229,8 +225,3 @@ YOUR_DIRECTORY/Images/
 - [How to Set DPI When Converting Word to PNG – Complete C# Guide](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

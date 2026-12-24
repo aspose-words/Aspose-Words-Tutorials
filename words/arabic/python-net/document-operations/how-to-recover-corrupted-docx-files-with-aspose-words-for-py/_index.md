@@ -36,10 +36,6 @@ title: كيفية استعادة ملفات docx التالفة باستخدام
 url: /ar/python/document-operations/how-to-recover-corrupted-docx-files-with-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملفات docx التالفة باستخدام Aspose.Words للغة بايثون
 
 إذا كنت بحاجة إلى **استعادة ملفات docx التالفة**، فإن Aspose.Words للغة بايثون يجعل ذلك بسيطًا. يوضح هذا الدرس كيفية **تمكين وضع الاستعادة**، تحميل المستند المتضرر، و **التحقق من عدد الصفحات** لتأكيد نجاح عملية **استعادة مستند Word**.
@@ -211,8 +207,3 @@ Failed to recover 'YOUR_DIRECTORY/corrupted.docx': The file is corrupted and can
 - [استعادة DOCX التالف – دليل كامل لتمكين وضع الاستعادة والحصول على عدد الصفحات](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [كيفية استعادة docx – تعيين وضع الاستعادة وفتح ملفات Word التالفة](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [كيفية استعادة docx – تمكين وضع الاستعادة وقراءة التحذيرات](/words/english/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

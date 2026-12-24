@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de secciones en Aspose.Words para Java
 
-
 Si busca manipular y gestionar secciones en sus aplicaciones Java con Aspose.Words, está en el lugar indicado. En esta guía completa, le guiaremos paso a paso por el proceso, utilizando el código fuente proporcionado.
-
 
 ## Introducción
 
@@ -127,15 +119,3 @@ Para obtener soporte y asistencia, puede visitar el foro de Aspose.Words para Ja
 Puedes comprar una licencia para Aspose.Words para Java [aquí](https://purchase.aspose.com/buy).
 
 ¡Empiece hoy mismo a utilizar Aspose.Words para Java y mejore sus capacidades de procesamiento de documentos!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में फ़ॉर्म फ़ील्ड का उपयोग करना
-
 
 आज के डिजिटल युग में, दस्तावेज़ स्वचालन और हेरफेर सॉफ़्टवेयर विकास के महत्वपूर्ण पहलू हैं। Aspose.Words for Java, Word दस्तावेज़ों के साथ प्रोग्रामेटिक रूप से काम करने के लिए एक मज़बूत समाधान प्रदान करता है। इस ट्यूटोरियल में, हम आपको Aspose.Words for Java में फ़ॉर्म फ़ील्ड का उपयोग करने की प्रक्रिया के बारे में बताएँगे। फ़ॉर्म फ़ील्ड इंटरैक्टिव दस्तावेज़ बनाने के लिए ज़रूरी हैं जहाँ उपयोगकर्ता डेटा इनपुट कर सकते हैं या चयन कर सकते हैं।
 
@@ -106,15 +99,3 @@ Aspose.Words for Java, Word दस्तावेज़ों में फ़�
    समर्थन और सहायता के लिए, यहां जाएं [Aspose.Words फ़ोरम](https://forum.aspose.com/).
 
 Aspose.Words for Java के साथ आरंभ करें और गतिशील और इंटरैक्टिव Word दस्तावेज़ बनाने की क्षमता को अनलॉक करें। हैप्पी कोडिंग!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

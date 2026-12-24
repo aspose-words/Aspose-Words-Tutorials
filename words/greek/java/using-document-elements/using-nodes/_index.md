@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση κόμβων στο Aspose.Words για Java
 
 Σε αυτό το ολοκληρωμένο σεμινάριο, θα εμβαθύνουμε στον κόσμο της εργασίας με κόμβους στο Aspose.Words για Java. Οι κόμβοι είναι θεμελιώδη στοιχεία της δομής ενός εγγράφου και η κατανόηση του τρόπου χειρισμού τους είναι ζωτικής σημασίας για τις εργασίες επεξεργασίας εγγράφων. Θα εξερευνήσουμε διάφορες πτυχές, όπως η απόκτηση γονικών κόμβων, η απαρίθμηση θυγατρικών κόμβων και η δημιουργία και προσθήκη κόμβων παραγράφων.
@@ -129,15 +123,3 @@ public void createAndAddParagraphNode() throws Exception
 Για υποστήριξη και συζητήσεις, επισκεφθείτε την [Aspose.Words για φόρουμ Java](https://forum.aspose.com/).
 
 Ξεκινήστε τώρα με το Aspose.Words για Java και ξεκλειδώστε όλες τις δυνατότητες της επεξεργασίας εγγράφων!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

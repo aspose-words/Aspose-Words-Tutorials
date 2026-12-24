@@ -7,15 +7,7 @@ weight: 10
 url: /java/licensing-and-configuration/applying-licensing/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applying Licensing to Aspose.Words for Java
-
 
 In this tutorial, we will walk you through the process of applying licensing to Aspose.Words for Java. Licensing is essential to unlock the full potential of Aspose.Words and ensure that your application can use it without any limitations. We'll provide you with the necessary source code and guide you on how to set up licensing effectively.
 
@@ -112,7 +104,6 @@ Apply Metered license
 
 In this tutorial, we've covered the essential steps for applying licensing to Aspose.Words for Java. Licensing is vital to unlock the full potential of this powerful library. Now, you can create, edit, and manipulate Word documents in your Java applications seamlessly.
 
-
 ## FAQs
 
 ### How do I obtain a temporary license for Aspose.Words for Java?
@@ -131,15 +122,3 @@ Aspose.Words for Java is regularly updated to ensure compatibility with the late
 Yes, you can find sample projects and code examples in the Aspose.Words for Java documentation.
 
 Now that you have a comprehensive understanding of applying licensing to Aspose.Words for Java, you can start leveraging its powerful features for document processing in your Java applications.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

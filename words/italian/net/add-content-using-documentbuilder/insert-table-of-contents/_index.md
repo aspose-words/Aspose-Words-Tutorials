@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci indice nel documento Word
 
 ## Introduzione
@@ -136,14 +130,3 @@ Sì, Aspose.Words garantisce la compatibilità con varie versioni dei formati Mi
 
 ### Dove posso trovare ulteriore assistenza e supporto per Aspose.Words?
 Per ulteriore assistenza, visitare il [Forum di Aspose.Words](https://forum.aspose.com/c/words/8) o controlla il [documentazione ufficiale](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

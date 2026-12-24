@@ -25,10 +25,6 @@ title: Πώς να ελέγξετε τη γραμματική σε έγγραφ�
 url: /el/net/ai-powered-document-processing/how-to-check-grammar-in-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ελέγξετε τη Γραμματική σε Έγγραφα Word – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να ελέγξετε τη γραμματική σε έγγραφα Word** χωρίς να ανοίξετε το αρχείο χειροκίνητα; Δεν είστε οι μόνοι – προγραμματιστές που δημιουργούν εργαλεία αναφορών, πλατφόρμες e‑learning ή οποιαδήποτε εφαρμογή με μεγάλο όγκο περιεχομένου αντιμετωπίζουν αυτό το εμπόδιο συχνά. Το καλό νέο; Με το Aspose.Words AI μπορείτε να αφήσετε το μοντέλο στο cloud να κάνει το σκληρό έργο και να εισάγει αυτόματα παρακολουθούμενες αλλαγές, ώστε ο τελικός χρήστης να βλέπει κάθε πρόταση όπως η ενσωματωμένη λειτουργία “Track Changes” του Word.
@@ -179,8 +175,3 @@ namespace GrammarCheckDemo
 
 - **Τι γίνεται με την αδειοδότηση;**  
   Χρειάζεστε ένα έγκυρο αρχείο άδειας Aspose.Words (`Aspose.Words.lic
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

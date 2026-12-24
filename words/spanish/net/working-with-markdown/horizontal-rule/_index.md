@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regla horizontal
 
 ## Introducción
@@ -79,14 +73,3 @@ Aspose.Words para .NET es un producto pago, pero puedes obtener un [prueba gratu
 
 ### ¿Dónde puedo obtener soporte para Aspose.Words para .NET?
 Puede obtener ayuda de la [Foro de soporte de Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

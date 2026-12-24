@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hình ảnh trực tuyến vào tài liệu Word
 
 ## Giới thiệu
@@ -91,14 +85,3 @@ Có, bạn có thể chỉ định vị trí của hình ảnh nội tuyến b�
 
 ### Tôi có thể nhúng hình ảnh từ URL vào tài liệu Word bằng Aspose.Words cho .NET không?
 Có, bạn có thể tải xuống hình ảnh từ URL bằng thư viện .NET, sau đó chèn chúng vào tài liệu Word bằng Aspose.Words cho .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

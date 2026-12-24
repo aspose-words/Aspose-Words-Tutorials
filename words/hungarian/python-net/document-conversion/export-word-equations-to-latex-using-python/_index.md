@@ -34,10 +34,6 @@ title: Word egyenletek exportálása LaTeX‑be Python használatával
 url: /hu/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word egyenletek exportálása LaTeX-be Python használatával
 
 Ha **Word egyenleteket szeretnél exportálni LaTeX-be**, ez a Python oktatóanyag megmutatja, hogyan teheted ezt három egyszerű lépésben. Emellett megtanulod, hogyan **mentsd a Word-öt txt‑ként** és **konvertáld a Word matematikát LaTeX‑be**, anélkül, hogy elhagynád a fejlesztői környezetet.
@@ -180,8 +176,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [save docx as txt – Word Math exportálása LaTeX‑be Python‑nal](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [Convert docx to txt és Word egyenletek exportálása LaTeX‑be](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [Document mentése TXT‑ként – Word Math exportálása LaTeX‑be Aspose.Words‑szal](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

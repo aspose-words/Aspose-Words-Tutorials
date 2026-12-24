@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jednoduché hledání a nahrazování textu ve Wordu
 
 ## Zavedení
@@ -123,14 +117,3 @@ Můžete procházet více dokumentů a programově na každý z nich aplikovat f
 
 ### Podporuje Aspose.Words i další funkce pro manipulaci s textem?
 Ano, Aspose.Words je výkonná knihovna, která podporuje různé funkce pro manipulaci s textem a zpracování dokumentů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

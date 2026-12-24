@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πεδίου φόρμας Combo Box σε έγγραφο Word με το Aspose.Words
 Αυτό το σεμινάριο δείχνει πώς να χρησιμοποιήσετε το DocumentBuilder του Aspose.Words for .NET για να δημιουργήσετε ένα νέο έγγραφο Word και να εισάγετε ένα πεδίο φόρμας combo box που γεμίζει με προκαθορισμένα στοιχεία. Ακολουθώντας τον κώδικα βήμα‑βήμα, θα δείτε πώς να διαμορφώσετε τις επιλογές του combo box και στη συνέχεια να αποθηκεύσετε το έγγραφο για χρήση σε διαδραστικές φόρμες.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Ναι—μετακινήστε τον δρομέα του `DocumentBuilder` 
 
 **Q: Τι μορφή αρχείου δημιουργείται από αυτόν τον κώδικα και μπορεί να ανοιχθεί σε παλαιότερες εκδόσεις του Word;**
 A: Ο κώδικας αποθηκεύει ένα αρχείο `.docx`, το οποίο μπορεί να ανοιχθεί από το Word 2007 και μεταγενέστερες εκδόσεις, καθώς και από οποιαδήποτε εφαρμογή που υποστηρίζει τη μορφή OpenXML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

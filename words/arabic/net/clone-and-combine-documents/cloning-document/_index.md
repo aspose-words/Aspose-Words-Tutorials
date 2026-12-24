@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ مستند Word
 
 ## مقدمة
@@ -124,14 +118,3 @@ using Aspose.Words;
 ### أين يمكنني العثور على المزيد من الدروس التعليمية حول Aspose.Words لـ .NET؟
 
 تحقق من [التوثيق](https://reference.aspose.com/words/net/) و ال [منتديات مجتمع Aspose](https://forum.aspose.com/c/words/8) لمزيد من الموارد والدعم.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

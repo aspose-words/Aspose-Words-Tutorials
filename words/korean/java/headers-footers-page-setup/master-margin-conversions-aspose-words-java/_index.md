@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Words에서 여백 변환 마스터하기: 페이지 설정에 대한 완벽한 가이드
 
 ## 소개
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 이 가이드는 Aspose.Words for Java를 사용하여 페이지 여백을 변환하는 방법에 대한 포괄적인 개요를 제공합니다. 체계적인 접근 방식과 예제를 따라 하면 애플리케이션에서 문서 레이아웃을 효율적으로 관리할 수 있습니다.
 
 **다음 단계:** Aspose.Words의 추가 기능을 살펴보고 문서 처리 역량을 더욱 강화해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

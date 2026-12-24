@@ -57,10 +57,6 @@ title: Hur man skapar en ActiveX‑kommandoknapp i Java
 url: /sv/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en ActiveX‑kommandoknapp i Java
 
 Om du behöver **skapa en ActiveX‑kommandoknapp** i ett Word‑dokument med Java, visar den här guiden exakt hur du gör. Du får se ett komplett, körbart exempel som **programmerat lägger till en kommandoknapp**, placerar den med `setLeft` och `setTop`, och sparar resultatet som en `.docx`‑fil.
@@ -229,8 +225,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Bädda in OLE‑objekt och ActiveX‑kontroller i Word‑dokument](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Skapa rektangel‑form i Word med Java – Fullständig guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

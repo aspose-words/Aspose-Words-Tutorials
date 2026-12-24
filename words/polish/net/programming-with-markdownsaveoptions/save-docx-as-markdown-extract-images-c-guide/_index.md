@@ -26,10 +26,6 @@ title: Zapisz docx jako markdown i wyodrębnij obrazy – przewodnik C#
 url: /pl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako markdown i wyodrębnij obrazy – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **save docx as markdown**, ale także zachować każdy obraz, diagram lub SVG znajdujący się w pliku Word? Nie jesteś jedynym, który napotyka ten problem. W wielu projektach — generatorach stron statycznych, pipeline'ach dokumentacji lub prostych narzędziach do notatek — musimy **convert word to markdown**, zachowując zasoby, w przeciwnym razie wynikowy plik wygląda jak pustynia.
@@ -248,8 +244,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | Pytanie | Odpowiedź |
 |----------|--------|
 | *Czy potrzebuję licencji na Aspose.Words?* | Biblioteka działa w
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

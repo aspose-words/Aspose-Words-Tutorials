@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení objektu Ole do Wordu pomocí balíčku Ole
 
 ## Zavedení
@@ -110,14 +104,3 @@ Ano, Aspose.Words podporuje .NET Framework i .NET Core.
 
 ### Mohu upravovat vložený objekt OLE v dokumentu Wordu?
 Ne, objekt OLE nelze upravovat přímo ve Wordu. Musíte ho otevřít v jeho nativní aplikaci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

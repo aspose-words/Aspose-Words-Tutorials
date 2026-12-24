@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม ลบ ความคิดเห็น ตอบกลับ
 
 ## การแนะนำ
@@ -102,14 +96,3 @@ doc.Save(dataDir + "WorkingWithComments.AddRemoveCommentReply.docx");
 ### Aspose.Words สำหรับ .NET รองรับคุณลักษณะที่เกี่ยวข้องกับความคิดเห็นอื่นๆ หรือไม่
 
 ใช่ Aspose.Words สำหรับ .NET รองรับฟีเจอร์ต่างๆ ที่เกี่ยวข้องกับความคิดเห็นอย่างครอบคลุม รวมถึงการเพิ่มความคิดเห็นใหม่ การตั้งค่าคุณสมบัติความคิดเห็น และอื่นๆ อีกมากมาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

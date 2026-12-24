@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir fontes Pastas Múltiplas pastas
 
 ## Introdução
@@ -109,14 +103,3 @@ Não há um limite rígido para o número de pastas de fontes. No entanto, fique
 
 ### Como posso verificar quais fontes estão sendo usadas no meu documento?
 Você pode usar o `FontSettings.GetFontsSources` método para recuperar e inspecionar as fontes atualmente definidas para seu documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

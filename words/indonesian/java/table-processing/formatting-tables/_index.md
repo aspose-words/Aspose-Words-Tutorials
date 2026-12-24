@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memformat Tabel dalam Dokumen
 
 ## Perkenalan
@@ -154,14 +148,3 @@ Ya, Anda bisa menggunakan `DocumentBuilder` untuk menyisipkan gambar ke dalam se
 
 ### Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words untuk Java?  
 Periksa [dokumentasi](https://reference.aspose.com/words/java/) atau [forum dukungan](https://forum.aspose.com/c/words/8/) untuk panduan terperinci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: บันทึก docx เป็น txt – ส่งออกสมก�
 url: /th/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt – Export equations to LaTeX
 
 เคยต้องการ **save docx as txt** แต่กังวลว่าคณิตศาสตร์ภายในจะกลายเป็นอักขระไร้ความหมาย? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อพยายามดึงข้อความธรรมดาจากไฟล์ Word ที่มี Office Math objects ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และตัวเลือกที่เหมาะสม คุณสามารถ **convert equations to LaTeX** ขณะที่ส่วนอื่นของเอกสารจะกลายเป็นข้อความธรรมดา
@@ -202,8 +198,3 @@ class Program
 ต่อไปทำอะไรดี? ลองส่งไฟล์ `.txt` ที่สร้างขึ้นไปยังโปรเซสเซอร์ Markdown ที่รองรับ LaTeX หรือป้อนส่วน LaTeX ไปยังสายงานการตีพิมพ์วิชาการ คุณอาจทดลองใช้รูปแบบส่งออกอื่น (HTML, PDF) ด้วยอ็อบเจกต์ตัวเลือกที่คล้ายกัน—Aspose ทำให้ทุกอย่างง่ายดาย
 
 หากคุณเจอปัญหาใด ๆ คอมเมนต์ด้านล่างได้เลย Happy coding, and enjoy the simplicity of turning Word into clean, searchable plain text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

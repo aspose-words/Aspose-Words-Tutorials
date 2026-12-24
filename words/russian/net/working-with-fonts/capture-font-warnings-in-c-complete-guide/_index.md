@@ -24,10 +24,6 @@ title: Перехват предупреждений о шрифтах в C# �
 url: /ru/net/working-with-fonts/capture-font-warnings-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Захват предупреждений о шрифтах в C# – Полное руководство
 
 Когда‑нибудь нужно было **захватывать предупреждения о шрифтах** при обработке документа Word? Захват таких предупреждений важен для **обнаружения отсутствующих шрифтов** и гарантии того, что итоговый результат выглядит точно так, как вы задумали.  
@@ -253,8 +249,3 @@ Document loaded successfully.
 - Примените тот же подход для захвата других типов предупреждений, например, разрешения изображений или неподдерживаемых функций.
 
 Есть вопросы по работе со шрифтами или Aspose.Words в целом? Оставьте комментарий или зайдите на форумы сообщества Aspose. Приятного кодинга, и пусть ваши документы всегда отображаются с ожидаемыми шрифтами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

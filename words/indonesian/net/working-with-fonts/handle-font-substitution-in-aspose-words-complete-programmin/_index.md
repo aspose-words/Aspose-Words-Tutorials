@@ -44,10 +44,6 @@ title: Menangani Substitusi Font di Aspose.Words – Panduan Pemrograman Lengkap
 url: /id/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menangani Substitusi Font di Aspose.Words – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **menangani substitusi font** ketika dokumen Word merujuk ke font yang tidak terpasang di server? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—seperti generator faktur atau layanan laporan otomatis—font yang hilang menyebabkan fallback diam‑diam yang merusak tata letak.  
@@ -264,8 +260,3 @@ Punya skenario substitusi font yang rumit dan sedang Anda hadapi? Tinggalkan kom
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

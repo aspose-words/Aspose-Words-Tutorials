@@ -7,13 +7,6 @@ weight: 13
 url: /python-net/document-structure-and-content-manipulation/document-fonts/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Understanding Fonts and Text Styling in Word Documents
 
 In the realm of word processing, fonts and text styling play a crucial role in conveying information effectively. Whether you're creating a formal document, a creative piece, or a presentation, understanding how to manipulate fonts and text styles can significantly enhance the visual appeal and readability of your content. In this article, we will delve into the world of fonts, explore various text styling options, and provide practical examples using the Aspose.Words for Python API.
@@ -175,15 +168,3 @@ Yes, Aspose.Words supports embedding fonts from external sources to ensure consi
 ### Where can I access Aspose.Words for Python documentation and downloads?
 
 For Aspose.Words for Python documentation, visit [here](https://reference.aspose.com/words/python-net/). To download the library, visit [here](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

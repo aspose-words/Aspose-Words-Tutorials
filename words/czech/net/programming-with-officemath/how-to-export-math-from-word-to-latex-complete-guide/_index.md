@@ -32,10 +32,6 @@ title: Jak exportovat matematiku z Wordu do LaTeXu – kompletní průvodce
 url: /cs/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat matematiku z Wordu do LaTeXu – Kompletní průvodce
 
 Už jste se někdy zamysleli nad tím, **jak exportovat matematiku** z Microsoft Word souboru, aniž byste museli ručně přepisovat každou rovnici? Nejste v tom sami. V mnoha vědeckých nebo akademických projektech se potřeba převést rovnice z Wordu do LaTeX kódu objevuje častěji, než byste čekali. Dobrá zpráva? S několika řádky C# a správnou knihovnou můžete celý proces automatizovat – žádné kopírování‑vkládání už není potřeba.
@@ -238,8 +234,3 @@ Vyzkoušejte to, upravte možnosti a nechte kód udělat těžkou práci. Šťas
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy v vašich projektech.
 
 - [Uložit dokument jako Txt – Exportovat matematiku z Wordu do LaTeXu v C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

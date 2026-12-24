@@ -23,10 +23,6 @@ title: Skapa PDF från Pages – Guide för att extrahera specifika sidor
 url: /sv/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från sidor – Guide för att extrahera specifika sidor
 
 Har du någonsin behövt **create PDF from pages** men varit osäker på vilka API-anrop som faktiskt hämtar rätt del av ett stort dokument? Du är inte ensam. I många projekt—tänk juridiska paket, rapportgeneratorer eller e‑book‑splitters—måste vi **extract specific pages** från en källfil och omvandla dem till en helt ny PDF.  
@@ -179,8 +175,3 @@ Alla dessa ämnen bygger naturligt vidare på den kompetens du just har utveckla
 Vi visade hur man **create PDF from pages** genom att ladda ett källdokument, konfigurera `PageExtractOptions`, extrahera önskad del och spara den som en ny PDF. Samma mönster fungerar för **extract specific pages**, **extract multiple pages**, och alla **extract range of pages**‑scenarier du kan stöta på. Hämta koden, anpassa alternativen efter dina behov, så har du ett pålitligt verktyg för siduppdelning på några minuter.
 
 Lycka till med kodandet, och tveka inte att lämna en kommentar om du stöter på några problem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

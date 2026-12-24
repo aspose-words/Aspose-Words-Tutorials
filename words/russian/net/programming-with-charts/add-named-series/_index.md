@@ -63,23 +63,11 @@ og_description: Быстро подпишите серию диаграммы в
 og_image_alt: Скриншот, показывающий Word‑документ с гистограммой, включающей помеченную серию данных, созданную с помощью Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте именованную серию данных в гистограмму в Word с помощью Aspose.Words
 В этом учебнике показано, как создать Word‑документ с помощью Aspose.Words for .NET, вставить гистограмму и добавить помеченную серию данных, используя перегрузку ChartSeriesCollection.Add, принимающую имя и значения. Присваивая серии имя, вы можете чётко идентифицировать каждый набор данных на диаграмме, делая визуальный вывод более понятным и удобным для интерпретации.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: Перегрузка ожидает `double[]`; если у вас есть `
 
 **Q: Появится ли указанное мной имя серии автоматически на диаграмме?**  
 A: Строка, переданная в качестве первого аргумента (например, "Demo Series"), используется как заголовок серии и по умолчанию отображается в легенде диаграммы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

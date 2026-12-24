@@ -35,10 +35,6 @@ title: สร้างเอกสาร Word ว่างและเพิ่�
 url: /th/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ว่างและเพิ่มรูปทรงสีด้วย Aspose.Words
 
 หากคุณต้องการ **สร้างเอกสาร Word ว่าง** อย่างอัตโนมัติ คู่มือนี้จะแสดงวิธีทำด้วย Aspose.Words คุณจะได้เรียนรู้วิธี **ตั้งค่าขนาดรูปทรง**, **ตั้งค่าตำแหน่งรูปทรง**, **ตั้งค่าสีรูปทรง**, และสุดท้าย **บันทึกไฟล์ docx** โดยไม่ต้องออกจาก IDE ของคุณ
@@ -250,8 +246,3 @@ class Program
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบทางเลือกในโครงการของคุณ
 
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

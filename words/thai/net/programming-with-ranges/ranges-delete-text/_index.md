@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ช่วงการลบข้อความในเอกสาร Word
 
 ## การแนะนำ
@@ -110,14 +104,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีคลา�
 ### ฉันสามารถลบข้อความจากหลายส่วนพร้อมกันได้ไหม
 
 ใช่ คุณสามารถวนซ้ำผ่านหลายส่วนและใช้ `Range.Delete` วิธีการลบข้อความจากแต่ละส่วน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

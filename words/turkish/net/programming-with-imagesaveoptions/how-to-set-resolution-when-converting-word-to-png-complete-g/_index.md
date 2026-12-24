@@ -24,10 +24,6 @@ title: Word'ten PNG'ye dönüştürürken çözünürlüğü nasıl ayarlarsın�
 url: /tr/net/programming-with-imagesaveoptions/how-to-set-resolution-when-converting-word-to-png-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PNG'ye Dönüştürürken Çözünürlüğü Nasıl Ayarlarsınız – Tam Kılavuz
 
 Ever wondered **how to set resolution** for a PNG export and end up with a blurry image? You’re not alone. In this tutorial we’ll walk through the exact steps to **convert word to png** with crystal‑clear quality, using Aspose.Words for .NET.  
@@ -252,8 +248,3 @@ Konsol çıktısında sayfa sayısını ve oluşturulan PNG'nin konumunu görece
 Bu rehberde PNG dışa aktarımı için **how to set resolution** sorusunu yanıtladık, tam bir **convert word to png** iş akışını gösterdik ve **Grid** düzenini kullanarak **export word as image** işlemini sunduk. İster bir belge ön izleme servisi, otomatik raporlama hattı oluşturuyor olun, ister sadece bir Word dosyasının hızlı ekran görüntüsüne ihtiyacınız olsun, yukarıdaki adımlar DPI, düzen ve format üzerinde tam kontrol sağlar.
 
 Bir sonraki zorluğa hazır mısınız? Büyük toplu işler için paralel iş parçacıklarında **convert docx to image** deneyin veya `SinglePage` ve `Flow` gibi farklı `PageLayout` seçenekleriyle deney yapın. Bunu ayrıca bir ASP.NET Core API'ye entegre edebilir, böylece kullanıcılar bir DOCX yükleyip anında
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

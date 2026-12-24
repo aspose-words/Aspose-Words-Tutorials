@@ -57,10 +57,6 @@ title: Word 문서에 디지털 서명을 추가하는 방법
 url: /ko/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 디지털 서명 추가하는 방법
 
 계약서, 보고서 또는 기타 공식 문서에 디지털 서명이 필요하다면, 이 가이드는 전체 과정을 단계별로 안내합니다. 인증서를 사용하여 Word 파일에 서명하는 방법, XAdES‑EPES 옵션을 구성하는 방법, 그리고 Java 프로젝트를 떠나지 않고 서명된 문서를 저장하는 방법을 배울 수 있습니다.
@@ -207,8 +203,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Verify Digital Signature with Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

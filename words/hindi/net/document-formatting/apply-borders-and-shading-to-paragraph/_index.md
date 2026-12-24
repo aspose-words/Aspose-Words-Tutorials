@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट में पैराग्राफ़ पर बॉर्डर और शेडिंग लागू करें
 
 ## परिचय
@@ -131,15 +125,3 @@ doc.Save(dataDir + "DocumentFormatting.ApplyBordersAndShadingToParagraph.doc");
 
 ### क्या मैं एकाधिक पैराग्राफों के लिए इस प्रक्रिया को स्वचालित कर सकता हूँ?  
 निश्चित रूप से! आप अपने पैराग्राफ़ में लूप कर सकते हैं और प्रोग्रामेटिक रूप से समान बॉर्डर और शेडिंग सेटिंग लागू कर सकते हैं।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

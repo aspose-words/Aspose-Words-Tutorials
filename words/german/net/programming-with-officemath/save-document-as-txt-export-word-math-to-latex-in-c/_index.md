@@ -21,10 +21,6 @@ title: Dokument als TXT speichern – Word‑Mathematik nach LaTeX in C# exporti
 url: /de/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument als TXT speichern – Word‑Mathematik nach LaTeX exportieren in C#
 
 Hatten Sie jemals das Bedürfnis, **save document as txt** zu verwenden, während Sie Ihre ausgefallenen Gleichungen intakt behalten? Sie sind nicht der Einzige. Die integrierte Word‑Funktion „Als Nur‑Text speichern“ wirft Office Math weg und hinterlässt unleserlichen Kauderwelsch. Was wäre, wenn Sie diese Gleichungen behalten könnten, jedoch als sauberes LaTeX?
@@ -219,8 +215,3 @@ A: Standardmäßig schreibt `TxtSaveOptions` UTF‑8, was für die meisten Sprac
 Sie wissen jetzt, wie Sie **save document as txt** durchführen können, während Sie jede Gleichung als sauberes LaTeX‑Markup erhalten. Dieser Ansatz ermöglicht es Ihnen, **convert Word to LaTeX** ohne Drittanbieter‑Tools durchzuführen, und er skaliert von einer einzelnen Datei bis zu ganzen Ordnern. Als Nächstes könnten Sie **convert word equations to LaTeX** für die Stapelverarbeitung erkunden oder in **export word math latex** für HTML‑ oder Markdown‑Pipelines eintauchen.
 
 Fühlen Sie sich frei zu experimentieren – tauschen Sie `OfficeMathExportMode` gegen MathML aus, passen Sie die Zeilenumbruch‑Verarbeitung an oder integrieren Sie dieses Snippet in einen größeren Dokument‑Generierungs‑Workflow. Viel Spaß beim Coden und möge Ihre Gleichungen stets perfekt gerendert werden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

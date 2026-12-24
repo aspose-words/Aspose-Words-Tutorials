@@ -40,10 +40,6 @@ title: Export docx to markdown using Aspose.Words for Java – Complete Guide
 url: /java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export docx to markdown with Aspose.Words – Complete Java Guide
 
 Ever needed to **convert docx to markdown** but weren’t sure where to start? You’re not alone—many developers hit the same wall when trying to move rich Word content into a lightweight markdown workflow. The good news? With a few lines of Java and Aspose.Words, you can **export Word to markdown** and even dictate exactly how embedded resources like images are stored.
@@ -200,13 +196,6 @@ Got questions about handling tables, footnotes, or custom fonts? Drop a comment 
 
 ## Related Tutorials
 
-- [How to Export Markdown with Aspose.Words for Java]({{< relref "java/document-loading-and-saving/saving-documents-as-markdown/" >}})
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF]({{< relref "java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/" >}})
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words]({{< relref "java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [How to Export Markdown with Aspose.Words for Java](../../document-loading-and-saving/saving-documents-as-markdown/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](../how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](../convert-docx-to-markdown-export-math-equations-to-latex-with/)

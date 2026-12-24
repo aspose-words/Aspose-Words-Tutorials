@@ -23,10 +23,6 @@ title: Criar pasta C# – Converter Word para Markdown e Extrair Imagens
 url: /pt/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar pasta C# – Converter Word para Markdown e Extrair Imagens
 
 Já precisou **criar pasta C#** enquanto também converte um documento Word para markdown e extrai todas as imagens dele? Você não é o único a ficar coçando a cabeça com isso. Em muitos pipelines de automação você acaba lidando com tarefas de sistema de arquivos, conversão de formato e manipulação de dados binários — tudo de uma vez.  
@@ -254,8 +250,3 @@ Abra o markdown em qualquer visualizador (VS Code, GitHub ou um gerador de sit
 | Pergunta | Resposta |
 |----------|----------|
 | **E se a pasta de destino já contiver arquivos?** | `Directory.CreateDirectory` não sobrescreve. Se precisar de uma execução limpa, delete
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

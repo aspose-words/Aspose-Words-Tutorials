@@ -21,10 +21,6 @@ title: 將 docx 另存為 txt – 完整 C# 指南（含數學匯出）
 url: /zh-hant/java/document-conversion-and-export/save-docx-as-txt-complete-c-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – 完整 C# 教學與數學匯出
 
 是否曾經需要 **save docx as txt**，卻不確定如何保留公式？你並不孤單。許多開發者在純文字輸出時，會發現數學被剝除或特殊字元被破壞。
@@ -201,8 +197,3 @@ Another line of plain text.
 試著執行程式、切換三種匯出模式，之後即可將其應用於批次轉換管線或將輸出送入搜尋索引。
 
 若遇到任何問題——例如缺少 NuGet 套件或出現意外的 Unicode 字元——歡迎在下方留言。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

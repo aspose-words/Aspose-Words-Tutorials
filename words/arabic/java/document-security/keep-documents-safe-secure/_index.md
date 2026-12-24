@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحفاظ على مستنداتك آمنة ومأمونة
-
 
 في هذا العصر الرقمي، حيث تُعدّ المعلومات أساسية، يُعدّ الحفاظ على سلامة مستنداتك وتأمينها أمرًا بالغ الأهمية. سواءً كانت ملفات شخصية أو مستندات عمل أو بيانات سرية، فإن حمايتها من الوصول غير المصرح به والتهديدات المحتملة أمر بالغ الأهمية. في هذا الدليل الشامل، سنشرح لك عملية تأمين مستنداتك باستخدام Aspose.Words for Java، وهي مكتبة فعّالة لمعالجة النصوص والتعامل مع المستندات.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. تحويل المستندات الآمنة إلى تنسيقات أخرى
 
 يتيح لك Aspose.Words for Java أيضًا تحويل المستندات المؤمنة إلى تنسيقات مختلفة، مثل PDF أو HTML:
@@ -200,13 +192,3 @@ doc.save("path/to/converted/document.html");
 
 ### هل يمكنني تخصيص مظهر العلامات المائية؟
 نعم، يمكنك تخصيص مظهر العلامات المائية بالكامل، بما في ذلك النص والخط واللون والحجم والدوران.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

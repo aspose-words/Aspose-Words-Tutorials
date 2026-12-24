@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Halaman Dokumen sebagai Thumbnail Menggunakan Aspose.Words untuk Java
 
 ## Perkenalan
@@ -215,13 +208,3 @@ A3: Ya, dengan mengatur petunjuk rendering seperti anti-aliasing teks dan menggu
 
 **Q4: Apa saja masalah umum saat menerjemahkan dokumen?**
 A4: Masalah umum meliputi jalur dokumen yang salah, izin yang tidak memadai, atau keterbatasan memori. Pastikan lingkungan Anda dikonfigurasi dengan benar untuk kinerja yang optimal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

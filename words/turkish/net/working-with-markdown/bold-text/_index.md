@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kalın Metin
 
 ## giriiş
@@ -78,14 +72,3 @@ Aspose.Words, yazı tipi boyutu, altı çizili, üstü çizili gibi çok çeşit
 
 ### Aspose.Words'ü kullanmak için lisansa ihtiyacım var mı?
 Aspose.Words'ü ücretsiz deneme veya geçici lisansla kullanabilirsiniz, ancak tam işlevsellik için satın alınmış bir lisans önerilir. Şuraya göz atın: [satın almak](https://purchase.aspose.com/buy) Daha fazla bilgi için sayfamızı ziyaret edin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

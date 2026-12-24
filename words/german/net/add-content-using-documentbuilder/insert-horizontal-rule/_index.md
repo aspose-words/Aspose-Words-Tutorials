@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Horizontale Linie in Word-Dokument einfügen
 
 ## Einführung
@@ -134,14 +128,3 @@ Der [Aspose.Words-Dokumentation](https://reference.aspose.com/words/net/) ist ei
 ### Wie erhalte ich Unterstützung, wenn Probleme auftreten?
 
 Sie erhalten Unterstützung durch den Besuch der [Aspose.Words Support-Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

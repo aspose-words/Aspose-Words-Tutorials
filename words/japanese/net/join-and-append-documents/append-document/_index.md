@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントを追加
-
 
 ## 導入
 
@@ -108,14 +101,3 @@ Aspose.Words for .NETを試すには、 [無料トライアル](https://releases
 ### 5. 異なる形式の文書を追加できますか?
 
 はい、Aspose.Words はさまざまな形式をサポートしており、DOCX、DOC、RTF などのさまざまな形式のドキュメントを追加できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

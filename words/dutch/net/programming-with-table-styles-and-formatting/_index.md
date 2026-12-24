@@ -7,12 +7,6 @@
 "weight": 1580
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met tabelstijlen en opmaak
 
 De Aspose.Words voor .NET-tutorials over tekstverwerking met tabelstijlen en -opmaak vormen een waardevolle bron voor ontwikkelaars die tabellen in hun Word-documenten effectief willen bewerken en opmaken. De tutorials behandelen de basisconcepten van tabelstijlen, zoals het maken, wijzigen en verwijderen ervan. Ze leggen ook uit hoe u vooraf gedefinieerde en aangepaste stijlen op tabellen kunt toepassen en hoe u cellen, randen en andere tabelelementen kunt opmaken.
@@ -40,14 +34,3 @@ Deze tutorials helpen ontwikkelaars de essentiële technieken voor tekstverwerki
 | [Voorwaardelijke opmaak definiëren](./define-conditional-formatting/) | Leer hoe u voorwaardelijke opmaak in Word-documenten definieert met Aspose.Words voor .NET. Verbeter de visuele aantrekkingskracht en leesbaarheid van uw document met onze gids. |
 | [Opmaak van tabelcellen instellen](./set-table-cell-formatting/) | Verbeter uw Word-documenten met professionele tabelcelopmaak met Aspose.Words voor .NET. Deze stapsgewijze handleiding maakt het proces eenvoudiger voor u. |
 | [Opmaak van tabelrijen instellen](./set-table-row-formatting/) | Leer hoe u de opmaak van tabelrijen in Word-documenten instelt met Aspose.Words voor .NET met onze gids. Perfect voor het maken van goed opgemaakte en professionele documenten. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

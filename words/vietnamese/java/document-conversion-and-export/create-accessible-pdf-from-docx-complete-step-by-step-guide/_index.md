@@ -53,10 +53,6 @@ title: Tạo PDF Truy cập được từ DOCX – Hướng dẫn chi tiết t�
 url: /vi/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Truy cập được từ DOCX – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ cần **tạo PDF truy cập được** từ một tài liệu Word nhưng không chắc các cài đặt nào thực sự giúp tệp có thể đọc được bởi trình đọc màn hình? Bạn không phải là người duy nhất. Trong nhiều dự án dựa trên tuân thủ, chỉ chuyển đổi một *.docx* sang PDF là không đủ — bạn phải chỉ định cho engine PDF cách gắn thẻ nội dung, mức độ tuân thủ mục tiêu, và thậm chí cách xử lý các yếu tố trực quan như đường kẻ ngang.
@@ -217,8 +213,3 @@ Có câu hỏi hoặc muốn chia sẻ câu chuyện thành công về truy cậ
 - [Tạo PDF Truy cập được – Hướng Dẫn Từng Bước cho Tuân Thủ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Cách Tạo Tài Liệu PDF với Aspose.Words cho Java | API Xử Lý Tài Liệu](/words/english/java/)
 - [Cách Xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

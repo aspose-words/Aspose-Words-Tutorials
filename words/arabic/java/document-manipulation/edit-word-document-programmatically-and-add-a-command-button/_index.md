@@ -54,10 +54,6 @@ title: تحرير مستند Word برمجيًا وإضافة زر أمر
 url: /ar/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحرير مستند Word برمجيًا وإضافة زر أمر
 
 إذا كنت بحاجة إلى **تحرير مستند Word برمجيًا**، فإن أسرع طريقة هي استخدام Aspose.Words API. يوضح لك هذا الدرس بالضبط **كيفية إضافة زر** التحكم، وتكوين التسمية التوضيحية له، و**تعيين اسم زر الأمر** بحيث يمكن للمستند أن يعمل كنموذج بسيط. في النهاية ستحصل على ملف *.docx* قابل للتحرير بالكامل يحتوي على زر أمر فعال جاهز للمعالجة اللاحقة.
@@ -254,8 +250,3 @@ public class WordButtonDemo {
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [إنشاء مستند Word برمجيًا وإضافة زر ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

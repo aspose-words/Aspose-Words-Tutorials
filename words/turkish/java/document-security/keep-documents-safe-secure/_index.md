@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgelerinizi Nasıl Güvende ve Emniyette Tutabilirsiniz?
-
 
 Bilginin anahtar olduğu bu dijital çağda, belgelerinizi güvende ve emniyette tutmak son derece önemlidir. Kişisel dosyalar, iş belgeleri veya gizli veriler olsun, bunları yetkisiz erişimden ve olası tehditlerden korumak hayati önem taşır. Bu kapsamlı kılavuzda, güçlü bir kelime işleme ve belge düzenleme kütüphanesi olan Aspose.Words for Java'yı kullanarak belgelerinizi güvence altına alma sürecinde size yol göstereceğiz.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. Güvenli Belgeleri Diğer Biçimlere Dönüştürme
 
 Aspose.Words for Java ayrıca güvenli belgelerinizi PDF veya HTML gibi çeşitli biçimlere dönüştürmenize olanak tanır:
@@ -200,13 +192,3 @@ Hayır, Aspose.Words şifre kurtarma özellikleri sağlamaz. Şifrelerinizi güv
 
 ### Filigranların görünümünü özelleştirebilir miyim?
 Evet, filigranların görünümünü metin, yazı tipi, renk, boyut ve dönüş dahil olmak üzere tamamen özelleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

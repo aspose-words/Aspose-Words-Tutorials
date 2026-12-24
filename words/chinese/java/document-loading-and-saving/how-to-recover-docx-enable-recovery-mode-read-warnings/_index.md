@@ -20,10 +20,6 @@ title: 如何恢复 docx – 启用恢复模式并阅读警告
 url: /zh/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何恢复 docx – 完整 Java 指南
 
 在自动化办公工作流时，恢复 docx 文件是一个常见的难题。在本指南中，我们将逐步演示 **如何启用恢复模式**，捕获 API 抛出的每个警告，最终将损坏的 docx 恢复。
@@ -198,8 +194,3 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 尝试使用刻意损坏的 `.docx` 文件，观察警告如何出现。实验得越多，你就越能了解自动恢复的极限以及何时需要回退到手动修复。
 
 祝编码愉快，愿你的文档保持完整！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

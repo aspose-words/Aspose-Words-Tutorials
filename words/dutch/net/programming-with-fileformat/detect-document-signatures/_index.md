@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitale handtekening detecteren in Word-document
 
 ## Invoering
@@ -112,15 +106,3 @@ Uitgebreide documentatie vindt u op de [Aspose-documentatiepagina](https://refer
 ### Kan ik ondersteuning krijgen voor Aspose.Words voor .NET?
 
 Ja, u kunt ondersteuning krijgen van de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

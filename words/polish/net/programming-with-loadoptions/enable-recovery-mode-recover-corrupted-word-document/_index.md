@@ -45,10 +45,6 @@ title: Włącz tryb odzyskiwania – Odzyskaj uszkodzony dokument Word
 url: /pl/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Włącz tryb odzyskiwania – Odzyskaj uszkodzony dokument Word
 
 Czy kiedykolwiek próbowałeś otworzyć **uszkodzony docx** i zobaczyłeś, jak okno dialogowe błędu patrzy na ciebie? To frustrujące, zwłaszcza gdy plik zawiera tygodnie pracy. Na szczęście Aspose.Words daje możliwość *włączenia trybu odzyskiwania*, abyś mógł spróbować uratować zawartość bez ręcznego kopi‑wklejania.
@@ -244,8 +240,3 @@ Pokazaliśmy, jak **włączyć tryb odzyskiwania** w Aspose.Words, załadować u
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

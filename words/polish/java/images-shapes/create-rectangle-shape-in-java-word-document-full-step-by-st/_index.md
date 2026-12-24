@@ -49,10 +49,6 @@ title: Tworzenie prostokątnego kształtu w dokumencie Word w Javie – pełny p
 url: /pl/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie prostokątnego kształtu w dokumencie Word w Javie – Pełny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **create rectangle shape** w dokumencie Word w Javie, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten problem przy generowaniu raportów lub faktur w sposób programowy. W tym samouczku pokażemy dokładnie, jak **create rectangle shape**, dodać elegancki cień oraz precyzyjnie ustawić odległość cienia, aby rezultat wyglądał profesjonalnie.
@@ -251,14 +247,8 @@ Wypróbuj kod, zmień rozmycie, kąt i odległość, i zobacz, jak Twoje dokumen
 
 Miłego kodowania!
 
-
 ## Powiązane samouczki
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create PDF from Word with Barcode Generation – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

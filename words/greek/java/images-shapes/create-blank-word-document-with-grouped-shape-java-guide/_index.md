@@ -53,10 +53,6 @@ title: Δημιουργία κενού εγγράφου Word με ομαδοπο
 url: /el/java/images-shapes/create-blank-word-document-with-grouped-shape-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής εγγράφου Word με ομαδοποιημένο σχήμα – Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε κενό έγγραφο Word** που περιέχει ήδη ένα ωραία ομαδοποιημένο σχήμα; Ίσως δημιουργείτε ένα πρότυπο αναφοράς ή χρειάζεστε ένα placeholder για λογότυπο και λεζάντα. Σε κάθε περίπτωση, το πρόβλημα είναι κοινό: ξεκινάτε με ένα κενό αρχείο, προσθέτετε μια ομάδα, τοποθετείτε ένα ορθογώνιο μέσα και, τέλος, ενσωματώνετε μια εικόνα—όλα προγραμματιστικά.
@@ -201,8 +197,3 @@ public class GroupShapeExample {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

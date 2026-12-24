@@ -33,10 +33,6 @@ title: Hogyan készítsünk gyűrűdiagramot és illesszünk be kördiagramot
 url: /hu/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre fánkdiagramot és szúrjunk be kördiagramot
 
 Ha Java-ban **create doughnut chart**-et kell létrehoznod, ez a tutorial pontos lépéseken keresztül vezet. Megmutatjuk, hogyan **insert pie chart**-et használva ugyanazt a builder API-t, így könnyedén válthatsz a vizuális stílusok között. A útmutató végére egy teljes, futtatható programod lesz, amely mindkét diagramtípust előállítja, és bemutatja a gyakori testreszabásokat.
@@ -188,8 +184,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre fánkdiagramot egy Word dokumentumban Java-val](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Word dokumentum mentése a fánkdiagram Java-ban történő szerkesztése után](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Kördiagram beszúrása Java-ban – Kiugrás, Forgatás és Szeletek kiemelése](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

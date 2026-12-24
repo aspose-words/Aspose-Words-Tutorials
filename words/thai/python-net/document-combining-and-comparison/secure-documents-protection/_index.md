@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรักษาความปลอดภัยเอกสารด้วยเทคนิคการป้องกันขั้นสูง
-
 
 ## การแนะนำ
 
@@ -45,7 +38,6 @@ doc = aw.Document("document.docx")
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## การเข้ารหัสเนื้อหาเอกสาร
 
@@ -100,14 +92,3 @@ Aspose.Words มีตัวเลือกการเข้ารหัส เ
 ### ฉันจะลบข้อมูลละเอียดอ่อนออกจากเอกสารอย่างถาวรได้อย่างไร
 
 ใช้ฟีเจอร์การแก้ไขเพื่อลบข้อมูลละเอียดอ่อนออกจากเอกสารอย่างถาวร
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

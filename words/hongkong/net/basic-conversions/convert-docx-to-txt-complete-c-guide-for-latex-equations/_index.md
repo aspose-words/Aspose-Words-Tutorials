@@ -49,10 +49,6 @@ title: 將 DOCX 轉換為 TXT – 完整 C# LaTeX 方程式指南
 url: /zh-hant/net/basic-conversions/convert-docx-to-txt-complete-c-guide-for-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 DOCX 轉換為 TXT – 完整 C# LaTeX 方程式指南
 
 曾經需要 **將 DOCX 轉換為 TXT**，但又擔心會失去那些精美的方程式嗎？你並不孤單。在許多商業報告或學術論文中，方程式是文件的核心，而純文字輸出常常是後續處理所必需的。
@@ -218,8 +214,3 @@ public class DocxToTxtConverter
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

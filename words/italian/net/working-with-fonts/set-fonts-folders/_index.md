@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta cartelle dei caratteri
 
 ## Introduzione
@@ -111,14 +105,3 @@ Aspose.Words supporta un'ampia gamma di formati di file, tra cui DOCX, DOC, PDF,
 ### Come posso ottenere una licenza temporanea per Aspose.Words?
 
 Puoi ottenere un [licenza temporanea](https://purchase.aspose.com/temporary-license/) dal sito web di Aspose per provare tutte le funzionalità di Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

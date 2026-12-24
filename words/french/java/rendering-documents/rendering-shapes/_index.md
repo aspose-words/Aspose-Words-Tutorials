@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu de formes dans Aspose.Words pour Java
-
 
 Dans le monde du traitement et de la manipulation de documents, Aspose.Words pour Java se distingue par sa puissance. Il permet aux développeurs de créer, modifier et convertir facilement des documents. L'une de ses fonctionnalités clés est la possibilité de restituer des formes, un atout précieux pour la gestion de documents complexes. Dans ce tutoriel, nous vous expliquerons étape par étape le processus de rendu de formes dans Aspose.Words pour Java.
 
@@ -108,15 +101,3 @@ Bien sûr ! Vous pouvez accéder à un essai gratuit d'Aspose.Words pour Java su
 Pour toute question ou assistance, visitez le [Forum Aspose.Words pour Java](https://forum.aspose.com/).
 
 Maintenant que vous maîtrisez le rendu de formes avec Aspose.Words pour Java, vous êtes prêt à exploiter tout le potentiel de cette API polyvalente dans vos projets de traitement de documents. Bon codage !
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

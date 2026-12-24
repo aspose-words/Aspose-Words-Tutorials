@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp i weryfikacja podpisu w dokumencie Word
 
 ## Wstęp
@@ -98,7 +92,6 @@ Ten kod przechodzi przez każdy podpis cyfrowy w dokumencie i drukuje różne sz
 
 Gdy wszystko jest już skonfigurowane, czas uruchomić kod i sprawdzić wyniki.
 
-
 1. Naciśnij klawisz F5 lub kliknij przycisk Start w programie Visual Studio, aby uruchomić program.
 2. Jeśli Twój dokument jest podpisany cyfrowo, szczegóły podpisu zostaną wyświetlone na konsoli.
 
@@ -157,14 +150,3 @@ Tymczasową licencję na Aspose.Words dla .NET można uzyskać na stronie [Tutaj
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Words dla .NET?
 
 Szczegółową dokumentację Aspose.Words dla .NET można znaleźć [Tutaj](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

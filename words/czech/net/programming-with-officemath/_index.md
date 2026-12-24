@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu v Officemath
 
 Výukové programy Aspose.Words pro .NET o zpracování textu v OfficeMath vás provedou používáním funkcí OfficeMath pro manipulaci s matematickými rovnicemi a jejich formátování v dokumentech Word. Naučíte se, jak vytvářet, upravovat a mazat matematické rovnice a také jak používat specifické styly a formátování. Tyto výukové programy vám poskytnou hluboké znalosti o manipulaci s matematickými rovnicemi v dokumentech Word.
@@ -35,13 +29,3 @@ Výukové programy Aspose.Words pro .NET o zpracování textu v OfficeMath vás 
 | [Jak převést rovnice ve Wordu do LaTeXu – uložit jako TXT](./how-to-convert-equations-in-word-to-latex-save-as-txt/) | Naučte se, jak převést rovnice z dokumentu Word do formátu LaTeX a uložit je jako textový soubor. |
 | [Uložení docx jako txt – Kompletní průvodce C# pro export matematických rovnic Wordu do LaTeXu](./save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/) | Naučte se, jak převést soubor DOCX na TXT a exportovat rovnice do LaTeXu pomocí C# a Aspose.Words. |
 | [Převod Wordu na LaTeX – Kompletní průvodce C# pro export Office Math jako LaTeX](./convert-word-to-latex-complete-c-guide-to-export-office-math/) | Naučte se, jak pomocí Aspose.Words pro .NET převést rovnice Office Math z dokumentu Word do LaTeXu v C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

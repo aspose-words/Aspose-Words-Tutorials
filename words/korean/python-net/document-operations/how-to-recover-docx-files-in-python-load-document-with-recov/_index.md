@@ -28,10 +28,6 @@ title: Python에서 DOCX 파일 복구하기 – Aspose.Words를 이용한 복�
 url: /ko/python/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 DOCX 파일 복구하기 – Aspose.Words를 사용한 복구 모드 로드
 
 문서를 열 수 없을 때 **docx 복구 방법**을 고민해 본 적 있나요? 여러분만 그런 것이 아닙니다. 손상된 Word 문서는 자동화 파이프라인이나 불안정한 네트워크 공유를 사용할 때 자주 발생합니다. 좋은 소식은? Aspose.Words for Python을 사용하면 복구 모드로 문서를 로드하고 손상된 `.docx` 파일을 손쉽게 복구할 수 있다는 점입니다.
@@ -213,8 +209,3 @@ if __name__ == "__main__":
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [how to recover docx – C# guide for corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

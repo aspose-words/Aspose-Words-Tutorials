@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum verziókövetése és előzményei
-
 
 ## Bevezetés
 
@@ -103,14 +96,3 @@ Természetesen az Aspose.Words for Java könnyen integrálható más Java könyv
 ### Hol találok további forrásokat és dokumentációt?
 
 Az Aspose.Words for Java átfogó dokumentációját és további forrásait a következő címen érheti el: [itt](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

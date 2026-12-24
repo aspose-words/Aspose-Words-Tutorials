@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรก ASKField โดยไม่ต้องใช้ตัวสร้างเอกสาร
 
 ## การแนะนำ
@@ -129,14 +123,3 @@ doc.Save(dataDir + "InsertionChampASKSansDocumentBuilder.docx");
 
 ### ฉันสามารถปรับแต่งข้อความแจ้งเตือนและการตอบกลับเริ่มต้นได้หรือไม่
 แน่นอน! คุณสามารถตั้งค่าข้อความแจ้งเตือนแบบกำหนดเองและคำตอบเริ่มต้นเพื่อปรับแต่งช่อง ASK ให้เหมาะกับความต้องการเฉพาะของคุณได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何使用 Aspose.Words 将 DOCX 保存为 PDF – 步骤指南
 url: /zh/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-docx-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 将 DOCX 保存为 PDF – 完整教程
 
 是否曾想过 **如何在不丢失浮动形状布局的情况下** 将 Word 文档保存为 PDF？你并不是唯一有此需求的人。在许多项目中——发票生成器、报告导出器或简单的文档归档工具——开发者都需要一种可靠的方式将 DOCX 转换为 PDF，并保持在 Word 中的显示效果完全一致。
@@ -188,8 +184,3 @@ class Program
 祝编码愉快，愿你的 PDF 始终如你所愿！ 
 
 ![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

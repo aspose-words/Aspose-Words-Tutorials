@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaynak Biçimlendirmesini Koru
 
 ## giriiş
@@ -103,14 +97,3 @@ Aspose.Words, sayfalama ve bellek yönetimi özellikleri de dahil olmak üzere b
 
 ### Aspose.Words için daha fazla kaynak ve desteği nerede bulabilirim?
 Ziyaret edin [Aspose.Words for .NET belgeleri](https://reference.aspose.com/words/net/) Ayrıntılı API referansları, örnekler ve kılavuzlar için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

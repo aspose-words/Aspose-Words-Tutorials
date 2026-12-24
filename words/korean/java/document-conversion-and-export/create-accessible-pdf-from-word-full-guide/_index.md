@@ -61,10 +61,6 @@ title: Aspose.Words를 사용해 Word에서 접근성 PDF 만들기
 url: /ko/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 Aspose.Words를 사용하여 접근 가능한 PDF 만들기
 
 Creating an accessible PDF from a Word document is a common requirement for government forms, e‑learning content, and corporate reports. In this guide you’ll learn **how to make accessible PDF** with Aspose.Words for Java, covering how to **convert word to pdf**, **save docx as pdf**, embed the necessary fonts, and achieve full PDF/UA compliance.
@@ -232,11 +228,6 @@ Happy coding, and enjoy building truly inclusive PDFs!
 **테스트 환경:** Aspose.Words for Java 24.11  
 **작성자:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.words.*;
 
@@ -264,11 +255,3 @@ public class AccessiblePdfDemo {
 - [Aspose.Words for Java 문서 변환 API를 사용하여 Word를 PDF로 변환](/words/java/document-converting/)
 - [Aspose Words 완전 Java 가이드로 Docx를 PDF로 저장](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Aspose.Words for Java API를 사용하여 Word 문서를 PDF, XPS, HTML로 렌더링](/words/java/document-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

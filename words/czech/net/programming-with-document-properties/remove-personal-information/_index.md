@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění osobních údajů
 
 ## Zavedení
@@ -97,14 +91,3 @@ Můžete navštívit Aspose.Words [fórum podpory](https://forum.aspose.com/c/wo
 ### Jaké další funkce nabízí Aspose.Words?
 
 Aspose.Words je nabitý funkcemi. Můžete vytvářet, upravovat, převádět a manipulovat s dokumenty mnoha způsoby. Úplný seznam naleznete v [dokumentace](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

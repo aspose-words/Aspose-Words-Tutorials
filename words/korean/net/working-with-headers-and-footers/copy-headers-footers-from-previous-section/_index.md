@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이전 섹션의 머리글과 바닥글 복사
 
 ## 소개
@@ -115,14 +109,3 @@ Aspose.Words for .NET은 개발자가 .NET 애플리케이션 내에서 Word 문
 ### Aspose.Words for .NET에 대한 무료 평가판이 있나요?
 
 네, 무료 평가판을 다운로드할 수 있습니다. [다운로드 페이지](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

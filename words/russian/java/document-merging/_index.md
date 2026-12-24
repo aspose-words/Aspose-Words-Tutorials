@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединение документов
-
 
 Объединение документов — это важный аспект обработки текстов и документов, который позволяет пользователям объединять несколько документов в один унифицированный файл. Aspose.Words для Java — это мощная и универсальная библиотека, которая обеспечивает бесшовное объединение документов в приложениях Java. В этой статье мы углубимся в основы объединения документов и рассмотрим, как Aspose.Words упрощает этот процесс для разработчиков Java.
 
@@ -42,13 +35,3 @@
 Узнайте, как сравнивать документы на предмет различий с помощью Aspose.Words в Java. Наше пошаговое руководство обеспечивает точное управление документами.
 ### [Объединение документов с помощью DocumentBuilder](./merging-documents-documentbuilder/)
 Узнайте, как манипулировать документами Word с помощью Aspose.Words для Java. Создавайте, редактируйте, объединяйте и конвертируйте документы программно на Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: docx를 markdown으로 변환 – 완전한 Aspose.Words 가이드
 url: /ko/python/document-conversion/convert-docx-to-markdown-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 변환 – 완전한 Aspose.Words 가이드
 
 이미지 품질을 잃지 않고 **docx를 markdown으로 변환**하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 지식 베이스를 마이그레이션하거나 보고서를 내보낼 때, Word 파일에서 깔끔한 markdown을 얻는 것은 흔한 어려움입니다. 좋은 소식은? 몇 줄의 Python 코드와 Aspose.Words만 있으면 **Word를 markdown으로 저장**할 수 있고 이미지 DPI도 제어할 수 있습니다—예, **이미지 해상도 300 dpi**를 설정하여 선명한 삽입 이미지를 만들 수 있습니다.
@@ -223,8 +219,3 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 - [docx를 markdown으로 저장 – 이미지 추출 포함 전체 C# 가이드](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [C#에서 Word를 Markdown으로 변환 – 이미지 추출 포함 전체 가이드](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Word 이미지 저장 – Aspose를 사용한 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

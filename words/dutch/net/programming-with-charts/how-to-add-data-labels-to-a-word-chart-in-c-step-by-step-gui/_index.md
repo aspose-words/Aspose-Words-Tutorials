@@ -61,10 +61,6 @@ title: Hoe je gegevenslabels toevoegt aan een Word-diagram in C# – stapsgewijz
 url: /nl/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe data‑labels toe te voegen aan een Word‑grafiek in C# – stapsgewijze handleiding
 
 Als je **how to add data labels** moet toevoegen aan een grafiek die zich in een Word‑document bevindt, laat deze gids je de exacte code zien die je moet uitvoeren. Je ziet hoe je grafiekeigenschappen bewerkt, chart data labels centreert, percentages in de grafiek toont, en grafiek‑data‑labels aanpast voor elk scenario.
@@ -241,8 +237,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

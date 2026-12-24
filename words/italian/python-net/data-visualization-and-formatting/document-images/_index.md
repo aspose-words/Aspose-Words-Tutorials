@@ -7,12 +7,7 @@ weight: 11
 url: /it/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Migliorare l'impatto del documento con immagini multimediali avanzate
-
 
 ## Introduzione
 
@@ -168,9 +163,3 @@ Assolutamente! Aspose.Words può essere integrato senza problemi in applicazioni
 ### Come posso assicurarmi che la dimensione del file del mio documento non diventi troppo grande?
 
 Per gestire le dimensioni dei file, si consiglia di ottimizzare le immagini per il Web e di utilizzare impostazioni di compressione appropriate quando si salva il documento.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

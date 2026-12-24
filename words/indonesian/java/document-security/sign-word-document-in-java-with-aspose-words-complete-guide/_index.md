@@ -46,10 +46,6 @@ title: Menandatangani Dokumen Word di Java dengan Aspose.Words – Panduan Lengk
 url: /id/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menandatangani Dokumen Word di Java dengan Aspose.Words – Panduan Lengkap
 
 Pernah perlu **menandatangani dokumen word** tetapi tidak yakin cara melakukannya di Java? Anda tidak sendirian. Dalam banyak aplikasi perusahaan Anda harus membuktikan integritas dokumen, dan melakukannya secara programatik menghemat jam kerja manual.
@@ -233,8 +229,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Menandatangani Dokumen Word](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Aspose.Words Java: Panduan Komprehensif untuk Pemrosesan Dokumen Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose Word ke PDF – Mengonversi DOCX ke PDF di Java](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

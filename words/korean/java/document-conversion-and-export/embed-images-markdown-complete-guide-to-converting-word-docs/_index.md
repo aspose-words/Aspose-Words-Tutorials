@@ -61,10 +61,6 @@ title: 이미지 markdown 삽입 방법 – Word 문서 변환 완전 가이드
 url: /ko/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서를 변환하기 위한 이미지 마크다운 삽입 완전 가이드
 
 Word 파일을 깔끔한 Markdown 문서로 변환할 때 **embed images markdown** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 이미지가 사라지거나 단순한 convert‑docx‑to‑markdown 작업 후 깨진 링크가 되는 문제에 부딪힙니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose.Words만 있으면 모든 그림을 Base64 문자열로 Markdown 파일에 직접 삽입할 수 있어 외부 자산이 필요 없습니다. 이 가이드에서는 **how to embed images** 를 배워 Markdown이 자체 포함되고 휴대 가능하도록 만드는 방법을 알려드립니다.
@@ -271,11 +267,3 @@ A: 예, 상용 라이선스를 구매하면 평가 제한이 해제됩니다; �
 - [Convert Docx To Markdown Full Java Guide With Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [Embed Images As Base64 When Converting Docx To Markdown In J](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [How to Save Page as JPEG and Extract Images from Documents with Aspose.Words for Java](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

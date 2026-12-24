@@ -25,10 +25,6 @@ title: Сохранить docx как txt – Полное руководст�
 url: /ru/net/programming-with-txtsaveoptions/save-docx-as-txt-complete-guide-to-exporting-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как txt – Экспорт уравнений Word в LaTeX
 
 Когда‑нибудь вам нужно было **save docx as txt**, но вы боялись потерять сложную математику, находящуюся внутри вашего файла Word? Вы не одиноки. Во многих научных рабочих процессах текстовая версия документа обязательна, однако вы всё равно хотите, чтобы уравнения сохранялись в виде чистой разметки LaTeX.  
@@ -240,8 +236,3 @@ A: Установите `txtSaveOptions.PreserveTableLayout = true;` и `txtSave
 Если возникнут проблемы, оставьте комментарий ниже. Счастливого кодинга и наслаждайтесь простотой преобразования уравнений Word в чистый LaTeX! 
 
 ![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

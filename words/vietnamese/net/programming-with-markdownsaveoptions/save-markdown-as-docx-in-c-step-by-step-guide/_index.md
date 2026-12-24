@@ -51,10 +51,6 @@ title: Lưu markdown thành docx trong C# – hướng dẫn từng bước
 url: /vi/net/programming-with-markdownsaveoptions/save-markdown-as-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu markdown dưới dạng docx trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **save markdown as docx** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn thấy mã và cấu hình chính xác cần thiết. Bạn sẽ thấy cách **convert markdown to docx** (Word) bằng cách sử dụng GroupDocs.Viewer, xử lý định dạng gạch chân, và tạo ra một tệp DOCX sạch sẵn sàng cho các xử lý tiếp theo.
@@ -229,8 +225,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [lưu docx dưới dạng markdown – Hướng dẫn C# đầy đủ với trích xuất hình ảnh](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Chuyển đổi tệp Docx sang Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

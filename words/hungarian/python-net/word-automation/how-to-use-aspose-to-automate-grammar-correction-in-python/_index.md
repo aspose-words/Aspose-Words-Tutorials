@@ -32,10 +32,6 @@ title: Hogyan használjuk az Aspose-t a nyelvtani javítás automatizálásához
 url: /hu/python/word-automation/how-to-use-aspose-to-automate-grammar-correction-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose-t a nyelvtani javítás automatizálásához Pythonban
 
 Valaha is elgondolkodtál már azon, **hogyan használjuk az aspose-t**, hogy egy dokumentumot tisztítsunk meg anélkül, hogy manuálisan megnyitnád a Word‑et? Nem vagy egyedül – a fejlesztők állandóan kérdezik: „Van-e mód arra, hogy programozottan futtassunk nyelvtani ellenőrzést, és hagyjuk, hogy az AI javítsa a hibákat?” A jó hír, hogy az Aspose.Words for Python, egy OpenAI modelllel párosítva, pontosan ezt meg tudja tenni.  
@@ -230,8 +226,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [AI összefoglalás és fordítás Pythonban&#58; Aspose.Words és OpenAI útmutató](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [Hogyan kezeljük a dokumentumváltozókat az Aspose.Words‑szal Pythonban&#58; Teljes útmutató](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: 将 docx 转换为 markdown – 包含 LaTeX 方程的完整指南
 url: /zh/python/document-conversion/convert-docx-to-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 markdown – 完整分步教程
 
 有没有想过如何 **convert docx to markdown** 而不丢失那些恼人的公式？你并不是唯一有此困扰的人。在许多项目——技术博客、学术笔记或静态站点生成器——中，拥有一个干净的 Markdown 文件且仍能渲染 LaTeX 数学是巨大的优势。
@@ -256,8 +252,3 @@ for filename in os.listdir(source_dir):
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

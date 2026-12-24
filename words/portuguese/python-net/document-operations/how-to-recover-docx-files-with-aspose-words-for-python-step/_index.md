@@ -50,10 +50,6 @@ title: Como recuperar arquivos docx com Aspose.Words para Python – guia passo 
 url: /pt/python/document-operations/how-to-recover-docx-files-with-aspose-words-for-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como recuperar arquivos docx com Aspose.Words para Python – guia passo a passo
 
 Se você precisa **recuperar arquivos docx** que foram danificados durante a transferência ou edição, este tutorial mostra exatamente os passos. Usando Aspose.Words para Python você pode **abrir documentos docx corrompidos**, ativar o modo de recuperação e continuar o processamento sem perder o restante do conteúdo.
@@ -218,17 +214,10 @@ Próximos passos que você pode explorar:
 
 Sinta‑se à vontade para experimentar as opções avançadas, combiná‑las com o tratamento de senhas e compartilhar suas descobertas com a comunidade. Feliz codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [How to Recover DOCX – Load Corrupted Files with Recovery Options](/words/english/java/document-loading-and-saving/how-to-recover-docx-load-corrupted-files-with-recovery-optio/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

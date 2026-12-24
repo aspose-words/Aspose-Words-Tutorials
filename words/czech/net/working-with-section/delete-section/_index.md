@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazat sekci
 
 ## Zavedení
@@ -55,7 +49,6 @@ Jakmile je sekce identifikována, je čas ji odstranit.
 doc.FirstSection.Remove();
 ```
 
-
 ## Závěr
 
 Manipulace s dokumenty Wordu programově vám může ušetřit spoustu času a úsilí. S Aspose.Words pro .NET se úkoly, jako je mazání sekcí, stanou hračkou. Nezapomeňte prozkoumat rozsáhlé [dokumentace](https://reference.aspose.com/words/net/) odemknout ještě výkonnější funkce. Šťastné programování!
@@ -76,14 +69,3 @@ Rozhodně! Aspose.Words podporuje řadu formátů včetně DOCX, PDF, HTML a dal
 
 ### Kde mohu získat pomoc, pokud narazím na problémy?
 Podporu můžete získat od komunity Aspose [zde](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

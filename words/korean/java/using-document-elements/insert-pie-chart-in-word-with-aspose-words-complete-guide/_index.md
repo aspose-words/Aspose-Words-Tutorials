@@ -47,10 +47,6 @@ title: Aspose.Words를 사용하여 Word에 파이 차트 삽입 – 완전 가�
 url: /ko/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word에 파이 차트 삽입 – 완전 가이드
 
 Word 보고서에 **파이 차트**를 삽입해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 비즈니스 앱에서 파이 차트의 시각적 효과는 데이터를 즉시 이해하기 쉽게 만들며, Aspose.Words는 몇 줄의 코드만으로 이를 가능하게 합니다.
@@ -226,8 +222,3 @@ namespace PieChartDemo
 - [Aspose.Words for .NET을 사용하여 Word에 열 차트 삽입](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET | Word 문서에 영역 차트 삽입](/words/english/net/working-with-charts/insert-area-chart/)
 - [Aspose.Words for .NET을 사용하여 Word 산점도 차트 만들기](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

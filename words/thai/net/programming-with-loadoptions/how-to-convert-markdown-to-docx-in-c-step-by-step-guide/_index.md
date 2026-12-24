@@ -33,10 +33,6 @@ title: วิธีแปลง markdown เป็น docx ใน C# – คู�
 url: /th/net/programming-with-loadoptions/how-to-convert-markdown-to-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง markdown เป็น docx ด้วย C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 หากคุณต้องการ **แปลง markdown เป็น docx** อย่างรวดเร็ว คู่มือนี้จะแสดงวิธีทำใน C# อย่างละเอียด โดยการกำหนด `LoadOptions` เพื่อคงการขีดเส้นใต้และจากนั้นบันทึกเนื้อหาที่โหลดไว้ คุณสามารถ **บันทึก markdown เป็น .docx** ได้ด้วยเพียงสามบรรทัดของโค้ด
@@ -215,8 +211,3 @@ foreach (var mdFile in Directory.GetFiles(@"C:\Docs\MarkdownBatch", "*.md"))
 - [Save Document as DOCX – Convert Markdown to Word with Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [How to convert docx to markdown using Aspose.Words for Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

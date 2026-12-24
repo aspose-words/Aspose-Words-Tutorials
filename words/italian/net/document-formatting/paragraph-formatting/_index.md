@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattazione dei paragrafi nel documento Word
 
 ## Introduzione
@@ -116,14 +110,3 @@ Assolutamente sì! Aspose.Words per .NET supporta un'ampia gamma di opzioni di f
 
 ### Dove posso trovare documentazione e supporto più dettagliati?
 Puoi accedere alla documentazione dettagliata [Qui](https://reference.aspose.com/words/net/) e cercare supporto [Qui](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

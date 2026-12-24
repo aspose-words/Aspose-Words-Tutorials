@@ -56,10 +56,6 @@ title: Cara menyimpan docx sebagai teks biasa dan mengekspor persamaan ke LaTeX 
 url: /id/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan docx sebagai teks biasa dan mengekspor persamaan ke LaTeX
 
 Jika Anda perlu **how to save docx** file sebagai teks biasa sambil mempertahankan setiap persamaan dalam format LaTeX, panduan ini menunjukkan cara melakukannya. Pada akhir tutorial Anda akan dapat mengonversi dokumen Word ke file `.txt`, mengekspor semua persamaan Office Math ke LaTeX, dan mempertahankan tata letak teks asli.
@@ -232,8 +228,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Convert and Save docx as txt using Aspose.Words for Java API – Export Word Equations to LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [save docx as txt – Export Word equations to LaTeX with C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [How to save docx as txt with LaTeX equations using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

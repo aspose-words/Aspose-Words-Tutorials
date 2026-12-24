@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fäst mot rutnät i Word-dokument
 
 ## Introduktion
@@ -146,14 +140,3 @@ Nej, att aktivera Fäst mot rutnät påverkar inte dokumentets prestanda nämnv�
 
 ### Var kan jag hitta mer information om Aspose.Words för .NET?
 Besök [dokumentation](https://reference.aspose.com/words/net/) för detaljerad information och exempel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

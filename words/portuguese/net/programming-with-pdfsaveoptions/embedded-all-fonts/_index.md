@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporar fontes em documentos PDF
 
 ## Introdução
@@ -102,14 +96,3 @@ Aspose.Words para .NET oferece um teste gratuito, mas para obter todos os recurs
 
 ### Posso incorporar fontes em outros formatos de documento usando o Aspose.Words para .NET?
 Sim, o Aspose.Words para .NET suporta vários formatos de documento, e você pode incorporar fontes em muitos deles.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

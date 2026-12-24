@@ -64,10 +64,6 @@ title: Salvar Word como Markdown – Guia Completo para Converter DOCX em Markdo
 url: /pt/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Word como Markdown – Guia Completo para Converter DOCX para Markdown
 
 Já se perguntou como **salvar Word como markdown** sem perder a cabeça? Você não é o único. Muitos desenvolvedores precisam pegar um arquivo .docx — talvez uma especificação técnica ou um briefing de marketing — e transformá‑lo em markdown limpo para sites estáticos, pipelines de documentação ou blogs versionados. A boa notícia? Com algumas linhas de Java e Aspose.Words você pode **converter docx para markdown**, controlar a qualidade das imagens e manter suas equações nítidas.
@@ -280,8 +276,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Salvar Imagens do Word – Converter Word para Markdown com Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Converter Word para Markdown em C# – Guia Completo com Extração de Imagens](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [salvar docx como markdown – Guia Completo em C# com Extração de Imagens](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

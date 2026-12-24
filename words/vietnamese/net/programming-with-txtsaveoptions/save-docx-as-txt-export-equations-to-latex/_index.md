@@ -22,10 +22,6 @@ title: Lưu docx thành txt – Xuất các phương trình sang LaTeX
 url: /vi/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành txt – Xuất công thức sang LaTeX
 
 Bạn đã bao giờ **lưu docx thành txt** nhưng lo lắng rằng các công thức toán học bên trong sẽ biến thành mớ hỗn độn? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải rào cản này khi cố gắng trích xuất văn bản thuần từ các tệp Word chứa đối tượng Office Math. Tin tốt là gì? Chỉ với vài dòng C# và một số tùy chọn đúng, bạn có thể **chuyển công thức sang LaTeX** trong khi phần còn lại của tài liệu trở thành văn bản thông thường.
@@ -220,8 +216,3 @@ Chúng ta đã bao quát mọi thứ cần thiết để **lưu docx thành txt*
 Tiếp theo bạn muốn làm gì? Hãy thử đưa file `.txt` đã tạo vào một bộ xử lý Markdown hỗ trợ LaTeX, hoặc đưa các đoạn LaTeX vào quy trình xuất bản khoa học. Bạn cũng có thể thử các định dạng xuất khác (HTML, PDF) bằng các đối tượng tùy chọn tương tự—Aspose làm cho việc này trở nên nhẹ nhàng.
 
 Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ, và tận hưởng sự đơn giản khi biến Word thành văn bản thuần sạch sẽ, có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

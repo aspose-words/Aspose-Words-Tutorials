@@ -55,10 +55,6 @@ title: Jak provést hromadnou korespondenci a převést DOCX do PDF v C# – Kom
 url: /cs/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést hromadnou korespondenci a převést DOCX na PDF v C# – Kompletní průvodce Aspose
 
 Už jste se někdy zamýšleli **jak provést hromadnou korespondenci** šablony Word a poté výsledek převést na PDF bez používání několika knihoven? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují jak dynamický dokument (díky hromadné korespondenci) **a** čistý PDF výstup pro následné systémy.  
@@ -294,8 +290,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [uložit docx jako pdf s Aspose.Words – Kompletní C# průvodce](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Hromadná korespondence v Javě s vlastními daty pomocí Aspose.Words: Kompletní průvodce](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
 - [Mistrovství hromadné korespondence s HTML a obrázky pomocí Aspose.Words pro Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

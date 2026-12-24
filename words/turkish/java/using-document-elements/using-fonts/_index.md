@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Yazı Tiplerini Kullanma
-
 
 Belge işleme dünyasında, Aspose.Words for Java, geliştiricilerin Word belgelerini kolaylıkla oluşturmasına ve düzenlemesine olanak tanıyan güçlü bir araç olarak öne çıkıyor. Belge biçimlendirmenin temel yönlerinden biri yazı tipleriyle çalışmaktır ve bu adım adım eğitimde, Aspose.Words for Java'da yazı tiplerini etkili bir şekilde nasıl kullanacağınızı keşfedeceğiz.
 
@@ -99,14 +92,3 @@ A: Kullanabilirsiniz `Font.setColor()` yazı tipi rengini ayarlama yöntemi.
 
 ### S: Bir belgede kullanabileceğim yazı tipi sayısında herhangi bir sınırlama var mı?
 A: Aspose.Words for Java çok çeşitli yazı tiplerini destekler ve genellikle bir belgede kullanabileceğiniz yazı tipi sayısı konusunda katı bir sınırlama yoktur.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criptografar Docx com Senha
 
 ## Introdução
@@ -100,15 +94,3 @@ Se você esquecer a senha, não há como recuperar o documento criptografado usa
 ### O Aspose.Words para .NET suporta criptografia em lote de vários documentos?
 
 Sim, você pode escrever um script para percorrer vários documentos e aplicar criptografia a cada um usando as mesmas etapas descritas neste tutorial.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z węzłów w Aspose.Words dla Java
 
 tym kompleksowym samouczku zagłębimy się w świat pracy z węzłami w Aspose.Words for Java. Węzły są podstawowymi elementami struktury dokumentu, a zrozumienie, jak nimi manipulować, jest kluczowe dla zadań przetwarzania dokumentów. Przyjrzymy się różnym aspektom, w tym uzyskiwaniu węzłów nadrzędnych, wyliczaniu węzłów podrzędnych oraz tworzeniu i dodawaniu węzłów akapitów.
@@ -129,15 +123,3 @@ Możesz uzyskać tymczasową licencję na Aspose.Words dla Java [Tutaj](https://
 Aby uzyskać wsparcie i wziąć udział w dyskusjach, odwiedź stronę [Aspose.Words dla forum Java](https://forum.aspose.com/).
 
 Zacznij korzystać z Aspose.Words for Java już teraz i odkryj pełen potencjał przetwarzania dokumentów!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

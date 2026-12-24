@@ -44,10 +44,6 @@ title: वर्ड को पीडीएफ के रूप में सह�
 url: /hi/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को PDF के रूप में सहेजें – एक्सेसिबिलिटी के साथ पूर्ण गाइड  
 
 क्या आपको कभी **save Word as PDF** करने की ज़रूरत पड़ी है लेकिन साथ ही यह सुनिश्चित करना है कि परिणामी फ़ाइल स्क्रीन रीडर्स द्वारा उपयोग योग्य हो? आप अकेले नहीं हैं। कई कॉरपोरेट और सार्वजनिक‑सेक्टर प्रोजेक्ट्स में हमें **convert docx to PDF** करना पड़ता है और यह गारंटी देनी होती है कि आउटपुट PDF/UA (PDF फॉर यूनिवर्सल एक्सेसिबिलिटी) आवश्यकताओं को पूरा करता है।  
@@ -178,8 +174,3 @@ Console.WriteLine($"Success! PDF saved to {outputPath}");
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Words के साथ Word को PDF के रूप में सहेजें – पूर्ण C# गाइड](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

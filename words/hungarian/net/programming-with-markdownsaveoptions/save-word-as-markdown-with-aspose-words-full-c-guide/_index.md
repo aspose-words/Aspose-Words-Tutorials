@@ -26,10 +26,6 @@ title: Word mentése Markdown formátumban az Aspose.Words segítségével – T
 url: /hu/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése markdownként – Teljes C# útmutató
 
 Valaha szükséged volt **Word mentése markdownként**, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbál egy gazdag .docx‑et egy tiszta .md‑re átalakítani, miközben a képeket élve tartja. A jó hír? Az Aspose.Words segítségével néhány sorban konvertálhatod a word‑et markdownra, kinyerheted a képeket a word‑ből, és még a képeket egy CDN‑re is feltöltheted a gyors kiszolgálásért.
@@ -177,8 +173,3 @@ Innen tovább:
 - Bővítsd a callback‑et, hogy előállítson bélyegképeket vagy hozzáadjon képadatokat.
 
 Próbáld ki, finomhangold a callback‑et a saját infrastruktúrádhoz, és hagyd, hogy a markdown kimenet végezze a nehéz munkát a statikus weboldalaid vagy dokumentációs folyamatok számára. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 필드 사용
 
- 
 ## Java용 Aspose.Words에서 필드 사용 소개
 
 이 단계별 가이드에서는 Aspose.Words for Java에서 필드를 사용하는 방법을 살펴보겠습니다. 필드는 문서에 동적으로 데이터를 삽입할 수 있는 강력한 자리 표시자입니다. 기본 필드 병합, 조건부 필드, 이미지 작업, 행 서식 변경 등 다양한 시나리오를 다룹니다. 각 시나리오에 대한 Java 코드 조각과 설명을 제공합니다.
@@ -128,14 +121,3 @@ Aspose.Words for Java를 사용하는 동안 도움이 필요하거나, 질문�
 ### Aspose.Words for Java는 다른 Java IDE와 호환됩니까?
 
 네, Aspose.Words for Java는 Eclipse, IntelliJ IDEA, NetBeans 등 다양한 Java 통합 개발 환경(IDE)과 호환됩니다. 선호하는 IDE에 통합하여 문서 처리 작업을 간소화할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

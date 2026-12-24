@@ -23,10 +23,6 @@ title: Zapisz Word jako PDF z Aspose.Words – Przewodnik krok po kroku
 url: /pl/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Word jako PDF przy użyciu Aspose.Words – Kompletny poradnik
 
 Zastanawiałeś się kiedyś, jak **save Word as PDF** bez utraty układu pływających obrazów lub wykresów? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy DOCX zawiera kształty, które nagle przeskakują w wygenerowanym PDF.  
@@ -161,8 +157,3 @@ Zaczęliśmy od pytania **how to convert docx to pdf** przy zachowaniu integraln
 ### Szczęśliwego kodowania!
 
 Jeśli napotkasz jakiekolwiek problemy podczas próby **save Word as PDF**, zostaw komentarz poniżej. Chętnie pomogę w rozwiązaniu problemu. I pamiętaj — po opanowaniu tego fragmentu kodu konwersja dziesiątek plików DOCX do nienagannych PDFów stanie się bułką z masłem. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

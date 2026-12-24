@@ -34,10 +34,6 @@ title: 如何使用 Aspose.Words 为 Word 形状应用阴影效果
 url: /zh/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 为 Word 形状应用阴影效果
 
 如果您需要在 Word 文档中的形状上 **apply shadow effect**，本教程将准确展示操作方法。使用 Aspose.Words for Python，您可以 **add shadow to shape**，控制 **set shadow color**，并 **save edited document**，无需手动打开 Word。
@@ -185,8 +181,3 @@ print("Shadow effect applied and document saved as output.docx")
 
 - [在 Word 中为形状添加阴影 – 完整 Aspose.Words 指南](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [使用 Aspose.Words 在 Word 中创建矩形形状 – 步骤指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

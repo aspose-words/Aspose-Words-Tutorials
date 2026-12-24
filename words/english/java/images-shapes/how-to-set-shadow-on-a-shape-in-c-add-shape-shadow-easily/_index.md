@@ -22,10 +22,6 @@ title: How to Set Shadow on a Shape in C# – Add Shape Shadow Easily
 url: /java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Shadow on a Shape in C# – Add Shape Shadow Easily
 
 Ever wondered **how to set shadow** on a shape without digging through endless API docs? You're not alone. Many developers hit a wall when they need a subtle drop‑shadow to make a diagram pop, yet they can't find a clean example that shows *both* the “what” and the “why”.  
@@ -259,8 +255,3 @@ We’ve just covered **how to set shadow** on a shape using C#. By following the
 Ready for the next challenge? Try combining this technique with **shape rotation**, or generate a whole report where each chart gets its own branded shadow. The possibilities are endless, and the code you’ve just learned is a perfect springboard.
 
 If you found this guide helpful, feel free to star the repository, drop a comment, or share your own shadow‑tweaking tricks below. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

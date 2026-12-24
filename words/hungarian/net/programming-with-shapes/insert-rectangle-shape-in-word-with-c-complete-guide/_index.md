@@ -57,10 +57,6 @@ title: Téglalap alakzat beszúrása Word-be C#-val – teljes útmutató
 url: /hu/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakzat beszúrása Word-ben C#-al – teljes útmutató
 
 Ha **téglalap alakzatot** kell beszúrni egy Word dokumentumba C#-al, ez az útmutató megmutatja a pontos lépéseket. Megtanulja továbbá, **how to hide shape**, hogy ne jelenjen meg a végső fájlban, ami választ ad a gyakori kérdésre **hide shape in Word**, és bemutatja, hogyan **create hidden shape** programozottan.
@@ -217,8 +213,3 @@ Nyugodtan kísérletezzen különböző méretekkel, színekkel és láthatósá
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és felfedezni alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Téglalap alakzat létrehozása Word-ben Aspose.Words‑szal – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

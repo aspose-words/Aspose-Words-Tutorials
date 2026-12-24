@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文檔文字方向
 
 ## 介紹
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithTxtLoadOptions.DocumentTextDirection.docx");
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更多資訊？
 
 欲了解更多詳情，請查看 [Aspose.Words for .NET 文檔](https://reference.aspose.com/words/net/)。您也可以探索其他資源，例如 [下載連結](https://releases.aspose.com/words/net/)， [買](https://purchase.aspose.com/buy)， [免費試用](https://releases.aspose.com/)， [臨時駕照](https://purchase.aspose.com/temporary-license/)， 和 [支援](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: วิธีสร้างเอกสาร Word ว่างและ�
 url: /th/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร Word ว่างและจัดกลุ่มหลายรูปทรง
 
 หากคุณต้องการ **สร้างเอกสาร Word ว่าง** อย่างโปรแกรมเมติก คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เห็นวิธีแทรกรูปแบบกลุ่ม แล้ว **เพิ่มสี่เหลี่ยมผืนผ้า** ลงในกลุ่มนั้น ครอบคลุมกระบวนการทำงานทั้งหมดตั้งแต่เอกสารเปล่าไปจนถึงการวาดที่จัดกลุ่ม
@@ -157,8 +153,3 @@ class Program
 
 - [วิธีสร้างเอกสาร Word ว่างและจัดกลุ่มรูปทรงใน C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [วิธีจัดกลุ่มรูปทรงใน Word และเพิ่มรูปทรงลงในเอกสาร Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

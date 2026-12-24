@@ -51,10 +51,6 @@ title: Uložení jako PDF pomocí Aspose.Words – Kompletní programovací prů
 url: /cs/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení jako PDF pomocí Aspose.Words – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **uložit jako PDF** z dokumentu Word, ale obávali se přístupnosti nebo ztráty složitých rovnic? Nejste v tom sami. V tomto tutoriálu projdeme reálný scénář: načtení potenciálně poškozeného *.docx*, převod na přístupné PDF, převod stejného souboru do Markdownu při **export equations latex**, a dokonce přidání vlastní stínované tvary do finálního PDF.  
@@ -255,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat LaTeX z Wordu: převod DOCX na Markdown a uložení jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Jak uložit dokument jako PDF pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Uložení docx jako PDF pomocí Aspose.Words – Kompletní průvodce pro C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

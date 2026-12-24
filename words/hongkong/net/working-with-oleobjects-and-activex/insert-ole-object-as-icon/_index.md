@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中將 Ole 物件插入
 
 ## 介紹
@@ -98,14 +92,3 @@ OLE（物件連結和嵌入）是 Microsoft 開發的一種允許嵌入和連結
 ### 在哪裡可以找到更多關於 Aspose.Words for .NET 的教學？
 
 您可以在 [Aspose 文件頁面](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Simpan Dokumen sebagai TXT – Ekspor Matematika Word ke LaTeX dalam C#
 url: /id/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen sebagai TXT – Ekspor Word Math ke LaTeX di C#
 
 Pernahkah Anda perlu **save document as txt** sambil mempertahankan persamaan rumit Anda? Anda bukan satu‑satunya. Fitur bawaan Word “Save as plain text” membuang Office Math, meninggalkan teks yang tidak dapat dibaca. Bagaimana kalau Anda bisa menyimpan persamaan‑persamaan itu, tetapi dalam LaTeX yang bersih?
@@ -225,8 +221,3 @@ J: Secara default, `TxtSaveOptions` menulis UTF‑8, yang aman untuk kebanyakan 
 Sekarang Anda tahu cara **save document as txt** sambil mempertahankan setiap persamaan sebagai markup LaTeX yang bersih. Pendekatan ini memungkinkan Anda **convert Word to LaTeX** tanpa alat pihak ketiga, dan dapat diskalakan dari satu file ke seluruh folder. Selanjutnya, Anda dapat menjelajahi **convert word equations to LaTeX** untuk pemrosesan batch, atau menyelam ke **export word math latex** untuk pipeline HTML atau Markdown.
 
 Silakan bereksperimen—ganti `OfficeMathExportMode` ke MathML, sesuaikan penanganan line‑break, atau integrasikan potongan kode ini ke dalam alur kerja generasi dokumen yang lebih besar. Selamat coding, semoga persamaan Anda selalu ter‑render dengan sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa bỏ giới hạn chỉ đọc
 
 ## Giới thiệu
@@ -122,14 +116,3 @@ Có, bạn có thể lặp qua nhiều tài liệu và áp dụng cùng một ph
 ### Nếu tài liệu được bảo vệ bằng mật khẩu và tôi không biết mật khẩu thì sao?
 
 Thật không may, bạn cần biết mật khẩu để xóa bất kỳ hạn chế nào. Nếu không có mật khẩu, bạn sẽ không thể sửa đổi cài đặt bảo vệ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

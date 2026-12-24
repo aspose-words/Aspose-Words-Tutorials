@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozložení v buňce
 
 ## Zavedení
@@ -153,14 +147,3 @@ Ano, pro každý řádek můžete nastavit různé výšky změnou `RowFormat.He
 
 ### Jak odstraním vodoznak z dokumentu?
 Vodoznak můžete odstranit tak, že jej vyhledáte v kolekci tvarů dokumentu a zavoláte funkci `Remove` metoda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

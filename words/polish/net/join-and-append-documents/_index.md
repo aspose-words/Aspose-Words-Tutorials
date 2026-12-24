@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dołącz i dołącz dokumenty
 
 Samouczki Aspose.Words for .NET przeprowadzą Cię przez różne funkcje i techniki przetwarzania tekstu z dokumentami Word w Twoich aplikacjach. Jednym z takich samouczków jest „Join and Merge Documents”, który pokazuje, jak połączyć wiele dokumentów Word w jeden. Dowiesz się, jak używać `Document` klasa do otwierania i manipulowania dokumentami, a także `AppendDocument` metoda dodawania zawartości jednego dokumentu do drugiego. Ten samouczek zawiera instrukcje krok po kroku, jak wykonać tę operację z łatwością.
@@ -48,14 +42,3 @@ Te samouczki Aspose.Words for .NET dostarczają cennych zasobów do opanowania p
 | [Nagłówki łączy Stopki](./link-headers-footers/) | Dowiedz się, jak łączyć nagłówki i stopki między dokumentami w Aspose.Words dla .NET. Zapewnij spójność i integralność formatowania bez wysiłku. |
 | [Usuń nagłówki i stopki źródłowe](./remove-source-headers-footers/) | Dowiedz się, jak usuwać nagłówki i stopki w dokumentach Word za pomocą Aspose.Words dla .NET. Uprość zarządzanie dokumentami dzięki naszemu przewodnikowi krok po kroku. |
 | [Odłącz nagłówki i stopki](./unlink-headers-footers/) Dowiedz się, jak odłączyć nagłówki i stopki w dokumentach Word za pomocą Aspose.Words dla .NET. Postępuj zgodnie z naszym szczegółowym przewodnikiem krok po kroku, aby opanować manipulację dokumentem. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

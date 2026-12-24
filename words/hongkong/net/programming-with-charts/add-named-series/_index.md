@@ -44,23 +44,11 @@ og_description: 使用 Aspose.Words 快速為 Word 圖表系列加上標籤，�
 og_image_alt: 螢幕截圖顯示使用 Aspose.Words for .NET 建立、包含帶標籤資料系列的直方圖圖表的 Word 文件。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 直方圖圖表中加入具名稱的資料系列
 本教學示範如何使用 Aspose.Words for .NET 建立 Word 文件、插入直方圖圖表，並使用接受名稱與數值的 ChartSeriesCollection.Add 重載來新增帶標籤的資料系列。為系列命名可清楚辨識圖表中的每個資料集，讓視覺輸出更易於閱讀與解釋。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -100,12 +88,3 @@ A: 此重載僅接受 `double[]`；若您有 `int[]` 或其他數值陣列，請
 
 **Q: 我提供的系列名稱會自動顯示在圖表上嗎？**  
 A: 作為第一個參數傳入的字串（例如「Demo Series」）會作為系列標題，預設會顯示在圖表圖例中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

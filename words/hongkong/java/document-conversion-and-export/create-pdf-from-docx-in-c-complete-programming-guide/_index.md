@@ -46,10 +46,6 @@ title: 在 C# 中從 DOCX 產生 PDF – 完整程式設計指南
 url: /zh-hant/java/document-conversion-and-export/create-pdf-from-docx-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從 DOCX 建立 PDF – 完整程式指南
 
 在本指南中，您將學習如何使用 Aspose.Words for .NET **從 DOCX 建立 PDF**，涵蓋從載入 Word 檔案到匯出浮動圖形以確保版面完美的全部步驟。無論您是建立文件產生服務，或是在內部工具中加入一鍵匯出按鈕，以下步驟都提供可直接投入生產環境的解決方案。
@@ -162,8 +158,6 @@ A: 生產部署必須使用商業授權；亦提供免費的臨時授權供評�
 **測試環境：** Aspose.Words 24.11 for .NET  
 **作者：** Aspose  
 
-
-
 ```csharp
 using Aspose.Words;
 
@@ -254,11 +248,3 @@ pdfSaveOptions.Metadata.Title = "Converted Document";
 - [使用 Aspose.Words 於 Java 將 DOCX 轉換為 PDF – 使用文件轉換](/words/java/document-converting/using-document-converting/)
 - [如何使用 Aspose.Words for Java 將文件儲存為 PDF](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [使用條碼產生從 Word 建立 PDF – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

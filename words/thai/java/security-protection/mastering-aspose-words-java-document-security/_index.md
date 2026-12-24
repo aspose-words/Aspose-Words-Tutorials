@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การรักษาความปลอดภัยเอกสารและการเพิ่มประสิทธิภาพด้วย Aspose.Words Java
 
 ## การแนะนำ
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## การประยุกต์ใช้งานจริง
 1. **การแบ่งปันรายงานที่เป็นความลับอย่างปลอดภัย:** ใช้การป้องกันด้วยรหัสผ่านเพื่อให้แน่ใจว่ารายงานธุรกิจที่ละเอียดอ่อนสามารถเข้าถึงได้โดยบุคลากรที่ได้รับอนุญาตเท่านั้น
 2. **เวิร์กโฟลว์การแก้ไขแบบร่วมมือกัน:** เก็บรักษาข้อมูลใบนำส่งเอกสารเพื่อให้การตรวจสอบและอนุมัติเอกสารเป็นไปอย่างราบรื่นในการตั้งค่าทีม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

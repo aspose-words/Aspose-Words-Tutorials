@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # コメントの解決と返信
 
 ## 導入
@@ -115,14 +109,3 @@ Word文書内のコメント処理は、もはや面倒な手作業ではあり�
 
 ### Aspose.Words for .NET の詳細なドキュメントはどこで入手できますか?  
 ドキュメントにアクセスできます [ここ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

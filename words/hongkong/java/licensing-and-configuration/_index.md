@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 授權和配置
 
 在 Java 文件處理領域，Aspose.Words 是一個強大的工具包。無論您是經驗豐富的開發人員還是剛開始 Java 程式設計之旅，了解 Aspose.Words 的授權和配置的細微差別都至關重要。本文將為您提供有關許可和配置 Aspose.Words for Java 的全面指南，確保您無縫地發揮其全部潛力。
@@ -50,13 +44,3 @@
 了解如何逐步向 Aspose.Words for Java 申請許可。立即取得存取權限並釋放其全部潛力。
 ### [在 Java 中建立 DocumentConfig – 追蹤缺少字型 (Aspose.Words)](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 學習如何在 Java 中使用 DocumentConfig 追蹤缺失的字型，確保文件正確渲染。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

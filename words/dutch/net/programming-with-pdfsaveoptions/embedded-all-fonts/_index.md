@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen insluiten in PDF-document
 
 ## Invoering
@@ -102,14 +96,3 @@ Aspose.Words voor .NET biedt een gratis proefversie aan, maar voor alle functies
 
 ### Kan ik lettertypen in andere documentformaten insluiten met Aspose.Words voor .NET?
 Ja, Aspose.Words voor .NET ondersteunt verschillende documentformaten en u kunt in veel hiervan lettertypen insluiten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

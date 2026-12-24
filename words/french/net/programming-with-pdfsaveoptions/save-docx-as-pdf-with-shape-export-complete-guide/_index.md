@@ -24,13 +24,6 @@ title: Enregistrer le docx en PDF avec l'exportation de formes – Guide complet
 url: /fr/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un docx en pdf – Tutoriel Full‑stack (C#)
 
 Vous avez déjà eu besoin de **save docx as pdf** et de garder ces diagrammes flottants exactement identiques ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un problème lorsque les formes de Word disparaissent ou sont déformées après la conversion. Bonne nouvelle ? En quelques lignes de C#, vous pouvez indiquer à la bibliothèque de traiter chaque forme comme un élément de niveau bloc, et le résultat est une réplique PDF fidèle.
@@ -190,8 +183,3 @@ Nous avons couvert **how to save docx as pdf** tout en conservant chaque forme f
 - Explorez d'autres formats de sortie (par ex., XPS, HTML) en utilisant le même objet `Document` ; le seul changement est l'argument de format de la méthode `Save`.
 
 Vous avez d'autres questions ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

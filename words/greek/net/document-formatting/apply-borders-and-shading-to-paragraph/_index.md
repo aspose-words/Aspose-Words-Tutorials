@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή περιγραμμάτων και σκίασης σε παράγραφο σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -131,15 +125,3 @@ doc.Save(dataDir + "DocumentFormatting.ApplyBordersAndShadingToParagraph.doc");
 
 ### Μπορώ να αυτοματοποιήσω αυτήν τη διαδικασία για πολλές παραγράφους;  
 Σίγουρα! Μπορείτε να κάνετε επανάληψη στις παραγράφους σας και να εφαρμόσετε τις ίδιες ρυθμίσεις περιγραμμάτων και σκίασης μέσω προγραμματισμού.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

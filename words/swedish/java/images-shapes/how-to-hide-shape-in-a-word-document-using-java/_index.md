@@ -37,10 +37,6 @@ title: Hur man döljer en form i ett Word‑dokument med Java
 url: /sv/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du döljer en form i ett Word‑dokument med Java
 
 Om du behöver dölja en form i en Word‑fil visar den här guiden exakt **hur du döljer en form** programatiskt. Oavsett om du genererar rapporter, rensar upp mallar eller förbereder dokument för efterlevnad, kan du göra en form osynlig utan att ta bort den från filstrukturen.
@@ -216,14 +212,8 @@ Att utforska dessa tillägg fördjupar din kontroll över Word‑dokumentautomat
 
 ## Vad bör du lära dig härnäst?
 
-
 Följande tutorials täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

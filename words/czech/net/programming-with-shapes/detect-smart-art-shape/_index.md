@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detekce tvaru inteligentního umění
-
 
 ## Zavedení
 
@@ -111,14 +104,3 @@ Podporu můžete získat návštěvou [Fórum podpory Aspose](https://forum.aspo
 ### 5. Mohu programově manipulovat s tvary SmartArt?
 
 Ano, Aspose.Words umožňuje programově manipulovat s tvary SmartArt. Zaškrtněte [dokumentace](https://reference.aspose.com/words/net/) pro podrobné pokyny.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

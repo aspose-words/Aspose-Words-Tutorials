@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 OleObjects 和 ActiveX 進行文字處理
-
 
 Aspose.Words for .NET 教學中關於使用 OLE 和 ActiveX 物件進行文字處理的內容將引導您了解在 Word 文件中有效操作 OLE 和 ActiveX 物件的各種功能和技術。在這些教學中，您將學習如何在 Word 文件中插入、簽出、更新和刪除 OLE 和 ActiveX 物件（例如圖表、電子表格和 ActiveX 控制項）。您還將學習如何自訂這些物件的外觀和行為，以及如何處理與 OLE 和 ActiveX 物件相關的錯誤和異常。
 
@@ -37,13 +30,3 @@ Aspose.Words for .NET 教學中關於使用 OLE 和 ActiveX 物件進行文字�
 | [建立空白文件，新增帶 AI 摘要的 ActiveX 控制項](./create-blank-document-add-activex-control-with-ai-summary/) |使用 Aspose.Words for .NET 建立空白文件，並插入可透過 AI 產生摘要的 ActiveX 控制項。 |
 | [如何在 C# 中建立含 ActiveX 命令按鈕的 Word 文件](./how-to-create-word-document-c-with-an-activex-command-button/) |透過本教學了解如何使用 Aspose.Words for .NET 在 C# 中建立包含 ActiveX 命令按鈕的 Word 文件。 |
 | [如何在 Word 文件中插入 ActiveX 按鈕 (C#)](./how-to-insert-activex-button-in-a-word-document-c/) |透過本教學了解如何使用 Aspose.Words for .NET 在 C# 中於 Word 文件插入 ActiveX 按鈕。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

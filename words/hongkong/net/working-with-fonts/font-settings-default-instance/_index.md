@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 字體設定預設實例
 
 ## 介紹
@@ -105,15 +99,3 @@ Aspose.Words 允許在某些格式中嵌入字體，例如 PDF。查看文件以
 ### 我可以購買臨時許可證嗎？
 
 是的，你可以從 [臨時執照頁面](https://purchase。aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

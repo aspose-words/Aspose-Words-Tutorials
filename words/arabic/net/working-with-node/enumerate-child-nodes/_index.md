@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعداد العقد الفرعية
 
 ## مقدمة
@@ -111,15 +105,3 @@ foreach (Node child in children)
 
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 قم بزيارة [توثيقات واجهة برمجة تطبيقات Aspose.Words لـ .NET](https://reference.aspose.com/words/net/) لمزيد من الأمثلة والوثائق التفصيلية.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

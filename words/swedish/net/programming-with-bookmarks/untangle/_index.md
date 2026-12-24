@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Red ut i Word-dokument
 
 ## Introduktion
@@ -118,14 +112,3 @@ Du kan besöka [Aspose supportforum](https://forum.aspose.com/c/words/8) för hj
 ### Behöver jag en licens för att använda Aspose.Words för .NET?
 
 Ja, Aspose.Words för .NET kräver en licens för full funktionalitet. Du kan köpa en licens. [här](https://purchase.aspose.com/buy) eller begära en [tillfällig licens](https://purchase.aspose.com/temporary-license) för utvärderingsändamål.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

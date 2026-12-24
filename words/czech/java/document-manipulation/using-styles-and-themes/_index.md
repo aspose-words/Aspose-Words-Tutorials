@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání stylů a motivů v Aspose.Words pro Javu
-
 
 ## Úvod do používání stylů a motivů v Aspose.Words pro Javu
 
@@ -121,7 +114,6 @@ tomto kódu vytvoříme vlastní styl odstavce a vložíme oddělovač stylů pr
 
 Tato příručka se zabývá základy práce se styly a motivy v Aspose.Words pro Javu. Naučili jste se, jak načítat a kopírovat styly, spravovat motivy a vkládat oddělovače stylů pro vytváření vizuálně přitažlivých a dobře formátovaných dokumentů. Experimentujte s těmito technikami a přizpůsobte si dokumenty podle svých požadavků.
 
-
 ## Často kladené otázky
 
 ### Jak mohu načíst vlastnosti motivu v Aspose.Words pro Javu?
@@ -135,14 +127,3 @@ Vlastnosti motivu můžete nastavit úpravou vlastností objektu motivu.
 ### Jak mohu použít oddělovače stylů k přepínání stylů v rámci stejného odstavce?
 
 Oddělovače stylů můžete vkládat pomocí `insertStyleSeparator` metoda `DocumentBuilder` třída.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

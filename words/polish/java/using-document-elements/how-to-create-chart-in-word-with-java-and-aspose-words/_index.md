@@ -46,10 +46,6 @@ title: Jak utworzyć wykres w Wordzie przy użyciu Javy i Aspose.Words
 url: /pl/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wykres w Wordzie przy użyciu Javy i Aspose.Words
 
 Jeśli potrzebujesz **create chart in Word** z aplikacji Java, ten przewodnik przeprowadzi Cię przez cały proces. Zobaczysz, jak dodać wykres radialny, opcjonalnie wypełnić jego serie i ostatecznie **save document as docx** przy użyciu biblioteki Aspose.Words for Java.
@@ -204,8 +200,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć wykres kolumnowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Utwórz pusty dokument Word przy użyciu Aspose.Words – przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Utwórz dokument Word w Javie – dodaj kształt prostokąta z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

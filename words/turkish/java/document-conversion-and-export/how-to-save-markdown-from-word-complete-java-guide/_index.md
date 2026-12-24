@@ -23,10 +23,6 @@ title: Word'den Markdown Nasıl Kaydedilir – Tam Java Rehberi
 url: /tr/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten Markdown Kaydetme – Tam Java Rehberi
 
 Hiç **markdown nasıl kaydedilir** bir Word belgesinden gömülü resimleri kaybetmeden merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—belgelendirme siteleri, statik bloglar veya otomatik pipeline'larda—`.docx` dosyasını temiz bir Markdown'a dönüştürmemiz ve görsel varlıkları aynı şekilde tutmamız gerekir.  
@@ -170,8 +166,3 @@ Artık Word belgesinden **markdown nasıl kaydedilir** gösteren, her resmi eksi
 Bir sonraki adıma hazır mısınız? Dosyaları bir döngüde toplu olarak dönüştürmeyi deneyin veya bu kodu belgeleri otomatik olarak üreten bir CI pipeline'ına entegre edin. Diğer formatlar—HTML, PDF veya düz metin—ilgini çekiyorsa, Aspose.Words benzer bir desenle bunları da destekler, böylece yeni bir API öğrenmeden bu iş akışını genişletebilirsiniz.
 
 Kodlamaktan keyif alın, ve Markdown'ınız her zaman güzel render olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

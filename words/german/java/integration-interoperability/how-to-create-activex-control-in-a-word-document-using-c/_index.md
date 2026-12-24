@@ -61,10 +61,6 @@ title: Wie man ein ActiveX‑Steuerelement in einem Word‑Dokument mit C# erste
 url: /de/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein ActiveX‑Steuerelement in einem Word‑Dokument mit C# erstellt
 
 Wenn Sie ein **ActiveX‑Steuerelement** in einer Microsoft‑Word‑Datei erstellen müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie sehen, wie Sie **einen Button zu Word hinzufügen**, die Abmessungen des Buttons festlegen und das Steuerelement anklickbar machen – alles mit einem kurzen, eigenständigen C#‑Programm.
@@ -252,17 +248,10 @@ Von hier aus können Sie:
 
 Viel Spaß beim Experimentieren mit verschiedenen Größen
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Word Document with Floating Image in .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte dokument s grafy pomocí Aspose.Words
 
 Tento tutoriál ukazuje, jak vytvořit dokument Word s grafem pomocí Aspose.Words pro .NET. Naučíte se vkládat sloupcový graf, mazat existující řady, přidávat nová data a upravovat hranice osy Y. Díky podrobným pokynům, včetně inicializace, manipulace s daty a uložení dokumentu jako souboru DOCX, tato příručka zjednodušuje práci s grafy v Aspose.Words pro .NET. Ať už vyvíjíte profesionální zprávy nebo dynamické vizualizace dat, tento příklad vám pomůže snadno začít.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 
 1. Stáhněte si Aspose.Words pro .NET  
@@ -48,12 +36,3 @@ Tento tutoriál ukazuje, jak vytvořit dokument Word s grafem pomocí Aspose.Wor
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

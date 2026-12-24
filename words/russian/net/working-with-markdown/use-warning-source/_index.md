@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использовать источник предупреждения
 
 ## Введение
@@ -114,14 +108,3 @@ Aspose.Words for .NET — библиотека для программной р�
 
 ### Как сохранить документ в разных форматах с помощью Aspose.Words?
 Вы можете сохранить документ в различных форматах (например, DOCX, PDF, Markdown), используя `Save` Метод `Document` класс, указав желаемый формат в качестве параметра.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

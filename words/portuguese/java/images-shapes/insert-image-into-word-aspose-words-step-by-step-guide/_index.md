@@ -52,10 +52,6 @@ title: Inserir Imagem no Word – Guia Passo a Passo do Aspose.Words
 url: /pt/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir Imagem no Word – Guia Passo a Passo do Aspose.Words
 
 Já se perguntou **como inserir imagem no Word** mantendo o arquivo organizado? Talvez você precise de um logotipo que permaneça oculto a menos que alguém o revele explicitamente. Neste tutorial vamos mostrar exatamente isso — como inserir uma imagem em um documento Word e, em seguida, ocultar a forma para que não atrapalhe o layout.  
@@ -206,8 +202,6 @@ Basta definir `picture.setHidden(false)` e salvar novamente. Se você estiver al
 
 Abaixo está a classe Java completa, autocontida, que você pode copiar‑colar em qualquer IDE. Ela inclui todos os imports, tratamento de erros e a etapa de verificação.
 
-
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -215,8 +209,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

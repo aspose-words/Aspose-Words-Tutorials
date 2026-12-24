@@ -47,10 +47,6 @@ title: كيفية حفظ PDF من Word مع الأشكال المضمنة – د
 url: /ar/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ PDF من Word مع الأشكال المضمنة – دليل كامل
 
 هل تساءلت يومًا **كيفية حفظ PDF** من ملف Word دون فقدان تخطيط الصور العائمة؟ لست وحدك. في العديد من تطبيقات التقارير أو الفوترة، غالبًا ما تُوضع تلك الأشكال العائمة — مثل صناديق النص، أو التعليقات التوضيحية، أو الأيقونات الزخرفية — في غير موضعها عندما تنقر ببساطة على “Save As PDF”.  
@@ -255,8 +251,3 @@ public class InlineShapePdfExporter {
 - [aspose word to pdf – تحويل DOCX إلى PDF في Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [حفظ docx كـ pdf باستخدام Aspose.Words – دليل C# كامل](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

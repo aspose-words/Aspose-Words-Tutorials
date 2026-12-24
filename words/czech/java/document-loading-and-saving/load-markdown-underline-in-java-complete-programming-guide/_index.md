@@ -49,10 +49,6 @@ title: Načtení podtržení v Markdownu v Javě – kompletní programovací pr
 url: /cs/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení podtržení v Markdownu v Javě – kompletní programovací průvodce
 
 Pokud potřebujete **load markdown underline** při převodu souboru Markdown na objekt `Document`, tento průvodce vám přesně ukáže, jak na to. Také se naučíte, jak **load markdown into document** bez ztráty podtržení, což zajistí, že původní formátování Markdownu bude zcela zachováno.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Ovládněte možnosti načítání Markdownu s Aspose.Words pro Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Ovládněte možnosti načítání Markdownu Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

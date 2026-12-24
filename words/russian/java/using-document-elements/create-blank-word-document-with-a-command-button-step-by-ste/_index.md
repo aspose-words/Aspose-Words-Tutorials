@@ -48,10 +48,6 @@ title: Создайте пустой документ Word с кнопкой к�
 url: /ru/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пустого документа Word с кнопкой команды – пошаговое руководство
 
 Если вам нужно **create blank word document**, содержащий интерактивную кнопку, это руководство покажет, как сделать это с помощью Aspose.Words for .NET. Вы узнаете, как **insert command button**, настроить её внешний вид и сделать её кликабельной — всё это в нескольких строках C#.
@@ -230,8 +226,3 @@ namespace WordButtonDemo
 
 - [Создание групповой фигуры в документе Word с использованием Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Создание документа Word с Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

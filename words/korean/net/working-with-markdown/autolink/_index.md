@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자동 링크
 
 ## 소개
@@ -102,14 +96,3 @@ Aspose.Words for .NET을 사용하여 Word 문서에 하이퍼링크를 삽입�
 
 ### 기존 하이퍼링크를 업데이트하거나 변경하려면 어떻게 해야 하나요?
 문서 노드를 통해 기존 하이퍼링크에 접근하고 속성을 수정하여 하이퍼링크를 업데이트할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

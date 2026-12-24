@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignora intestazione piè di pagina
 
 ## Introduzione
@@ -134,15 +128,3 @@ Sì, puoi aggiungere più documenti in un ciclo ripetendo l'operazione `AppendDo
 ### Dove posso trovare altri esempi e documentazione per Aspose.Words per .NET?
 
 Puoi trovare documentazione completa ed esempi su [Sito web di Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

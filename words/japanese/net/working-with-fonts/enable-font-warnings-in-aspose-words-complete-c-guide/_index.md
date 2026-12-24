@@ -22,10 +22,6 @@ title: Aspose.Wordsでフォント警告を有効にする – 完全なC#ガイ
 url: /ja/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words でフォント警告を有効にする – 完全 C# ガイド
 
 プログラムで Word ドキュメントを読み込んだときに、なぜ突然見た目が変わるのか疑問に思ったことはありませんか？ **Enable Font Warnings** を有効にすると、Aspose.Words が欠損フォントを代替フォントに置き換えた瞬間がすぐに分かります。このチュートリアルでは、置き換えを検出するだけでなく、なぜそれが起こるのかも説明する実践的な例を順に解説します。
@@ -162,8 +158,3 @@ loadOptions.FontSettings.SubstitutionSettings.FontSubstitutes.AddSubstitutes(
 - **さまざまなドキュメント形式で実験する**（`.doc`、`.rtf`、`.html`）と、各形式が欠損フォントをどのように処理するかを見る。  
 
 質問や変わったシナリオがありますか？下にコメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

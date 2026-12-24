@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la personnalisation des bordures dans les documents Java avec Aspose.Words
 
 ## Introduction
@@ -170,13 +163,3 @@ Pour une utilisation commerciale, l'acquisition d'une licence complète est néc
 - [Forum d'assistance](https://forum.aspose.com/c/words/10)
 
 Bon codage et profitez de la création de documents magnifiquement bordés avec Aspose.Words pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

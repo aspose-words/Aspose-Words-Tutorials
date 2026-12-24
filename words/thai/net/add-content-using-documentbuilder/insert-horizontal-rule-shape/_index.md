@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกรูปร่างเส้นกั้นแนวนอนในเอกสาร Word ด้วย Aspose.Words
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีแทรกรูปร่างเส้นกั้นแนวนอนลงในเอกสาร Word อย่างโปรแกรมด้วย Aspose.Words for .NET โดยใช้คลาส Document และ DocumentBuilder เราจะสร้างเอกสารใหม่, เพิ่มย่อหน้าข้อความ, แล้ววางรูปร่างเส้นแนวนอนในตำแหน่งที่ต้องการ เส้นกั้นแนวนอนทำหน้าที่เป็นตัวแบ่งเชิงภาพที่อาจเป็นประโยชน์สำหรับการแบ่งส่วนหรือการเน้นเชิงภาพ.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: แน่นอน; เส้นกั้นถูกบันทึกเป
 
 **Q: จะเกิดอะไรขึ้นหากโฟลเดอร์ `dataDir` ไม่มีอยู่ก่อนเรียก `doc.Save(...)`?**  
 A: `doc.Save` จะโยน `DirectoryNotFoundException`; ตรวจสอบให้แน่ใจว่าไดเรกทอรีเป้าหมายมีอยู่หรือสร้างมันโดยโปรแกรมก่อนทำการบันทึก.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Δημιουργία εγγράφου Word με έλεγχο απλού �
 url: /el/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word με έλεγχο απλού κειμένου σε C# χρησιμοποιώντας το Aspose.Words
 
 Αν χρειάζεστε **create word document** που περιέχει διαδραστικά πεδία, αυτός ο οδηγός σας δείχνει πώς να **insert plain text control** (ένα Structured Document Tag, ή SDT) χρησιμοποιώντας τη βιβλιοθήκη Aspose.Words. Στο τέλος του tutorial θα έχετε ένα πλήρως‑λειτουργικό αρχείο `.docx` με έναν τίτλο‑φορετικό έλεγχο απλού κειμένου έτοιμο για είσοδο χρήστη.
@@ -253,8 +249,3 @@ Document doc = new Document("Template.docx");
 - [Δημιουργία κενού εγγράφου Word και εισαγωγή ελέγχου περιεχομένου απλού κειμένου με Aspose.Words για .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [Πώς να εισαγάγετε έναν έλεγχο περιεχομένου απλού κειμένου σε έγγραφο Word χρησιμοποιώντας το Aspose.Words API για .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [Πώς να προσθέσετε έλεγχο περιεχομένου και να δημιουργήσετε έγγραφο Word με το Aspose – Πλήρης οδηγός](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Mengonversi docx ke txt dengan C# – Panduan Pemrograman Lengkap
 url: /id/net/basic-conversions/convert-docx-to-txt-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi docx ke txt dengan C# – Panduan Pemrograman Lengkap
 
 Pernah membutuhkan untuk **convert docx to txt** tetapi tidak yakin bagaimana menjaga persamaan tetap utuh? Anda tidak sendirian—banyak pengembang menemui kendala ketika dokumen berisi objek OfficeMath dan mereka berakhir sebagai karakter kacau dalam file teks biasa.
@@ -244,8 +240,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Simpan docx sebagai txt – Ekspor Word Math ke LaTeX dengan C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Simpan Dokumen sebagai Txt – Ekspor Word Math ke LaTeX dalam C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Simpan Dokumen sebagai TXT – Panduan C# Lengkap untuk Mengonversi DOCX ke Teks Biasa](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ Custom Page และการบันทึกภาพด้วย Aspose.Words Callbacks ใน Java
 
 ## การแนะนำ
@@ -316,13 +309,3 @@ public static class CustomCssSavingCallback implements ICssSavingCallback {
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/words/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถนำคุณลักษณะการบันทึกเอกสารแบบกำหนดเองไปใช้ในแอปพลิเคชัน Java ได้อย่างมีประสิทธิภาพโดยใช้คอลแบ็ก Aspose.Words ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

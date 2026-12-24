@@ -71,10 +71,6 @@ url: /java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to change borders in table cells using Aspose.Words for Java
 
 ## Introduction
@@ -273,14 +269,6 @@ A: The official [Aspose.Words API documentation](https://reference.aspose.com/wo
 
 You now have a complete toolbox for **how to change borders** in table cells, apply the *first column style*, and **auto‑fit table contents** using Aspose.Words for Java. By mastering these techniques you can produce documents that are both data‑rich and visually polished—ideal for reports, invoices, and any business‑critical output.
 
-
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-10-17  
@@ -292,11 +280,3 @@ You now have a complete toolbox for **how to change borders** in table cells, ap
 - [Aspose.Words Java Formatting & Styles Tutorials - Enhance Your Documents](/words/java/formatting-styles/)
 - [Advanced Document Borders with Aspose.Words for Java: A Comprehensive Guide](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Add a watermark to a document using Aspose.Words for Java](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Wie man ein Inhaltssteuerelement in C# mit Aspose.Words erstellt
 url: /de/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Inhaltssteuerelemente in C# mit Aspose.Words erstellt
 
 Wenn Sie **wie man ein Inhaltssteuerelement erstellt** in einem Word-Dokument programmgesteuert benötigen, zeigt Ihnen dieser Leitfaden genau das. Sie sehen, wie man ein SDT hinzufügt, einen Platzhalter setzt, Standardtext schreibt und ein Nur‑Text‑Steuerelement einfügt – alles mit Aspose.Words für .NET.
@@ -223,8 +219,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Rich Text Box Inhaltssteuerelement](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Inhaltssteuerelement](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Inhaltssteuerelement](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

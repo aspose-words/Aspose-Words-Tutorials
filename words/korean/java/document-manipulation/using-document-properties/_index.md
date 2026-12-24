@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 문서 속성 사용
-
 
 ## 문서 속성 소개
 
@@ -171,14 +164,3 @@ Java용 Aspose.Words의 내장 문서 속성에 액세스하려면 다음을 사
 ### Java용 Aspose.Words에서 서로 다른 측정 단위를 어떻게 변환할 수 있나요?
 
 Aspose.Words for Java에서는 다음을 사용하여 다양한 측정 단위 간을 변환할 수 있습니다. `ConvertUtil` 클래스입니다. 인치를 포인트로, 포인트를 센티미터로 변환하는 등의 단위 변환 메서드를 제공합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

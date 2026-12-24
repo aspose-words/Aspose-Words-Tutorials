@@ -55,10 +55,6 @@ title: Tạo nút ActiveX cho docx trong Java – hướng dẫn lập trình đ
 url: /vi/java/document-manipulation/create-docx-activex-button-in-java-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo nút ActiveX trong file docx bằng Java – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **tạo nút ActiveX trong file docx** bằng Java, hướng dẫn này sẽ đưa bạn qua toàn bộ quy trình. Bạn sẽ thấy cách thêm nút biểu mẫu trong Word, cấu hình các thuộc tính của nó, và tạo ra một file .docx sẵn sàng sử dụng.
@@ -246,8 +242,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cách tải HTML và lưu dưới dạng DOCX bằng Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [Cách tạo tài liệu PDF với Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

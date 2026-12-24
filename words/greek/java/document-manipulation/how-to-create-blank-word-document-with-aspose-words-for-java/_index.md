@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε κενό έγγραφο Word με 
 url: /el/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κενό έγγραφο Word με το Aspose.Words for Java
 
 Αν χρειάζεστε να **δημιουργήσετε κενό έγγραφο Word** προγραμματιστικά, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να προσθέσετε έναν **έλεγχο περιεχομένου απλού κειμένου**, να του δώσετε έναν περιγραφικό τίτλο, να παρέχετε κείμενο υπόδειξης και τελικά να **αποθηκεύσετε το docx** στο δίσκο — όλα με τη βιβλιοθήκη Aspose.Words for Java.
@@ -214,8 +210,3 @@ public class SDTDemo {
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Πώς να δημιουργήσετε αρχείο απλού κειμένου με το Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Πώς να προσθέσετε υδατογράφημα – Μετατροπή και εξαγωγή εγγράφων με το Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,23 +71,11 @@ og_description: Μάθετε να ορίζετε έναν προσαρμοσμέ
 og_image_alt: Οδηγός που δείχνει κώδικα που ενημερώνει τον τίτλο ενός διαγράμματος και εναλλάσσει το υπόμνημα σε ένα έγγραφο Word χρησιμοποιώντας το Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση του τίτλου του διαγράμματος και εναλλαγή της ορατότητας του υπομνήματος στο Word χρησιμοποιώντας το Aspose.Words
 Αυτό το σεμινάριο δείχνει πώς να τροποποιήσετε προγραμματιστικά ένα διάγραμμα μέσα σε ένα έγγραφο Word με το Aspose.Words for .NET. Θα μάθετε να εισάγετε ένα διάγραμμα στήλης, να αντικαταστήσετε τον τίτλο του με κείμενο που παρέχεται από τον χρήστη και να ελέγξετε την ορατότητα και την επικάλυψη του υπομνήματος βάσει των προτιμήσεων του χρήστη. Αυτά τα βήματα σας επιτρέπουν να προσαρμόζετε την παρουσίαση του διαγράμματος δυναμικά χωρίς χειροκίνητη επεξεργασία.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: Ναι—το `InsertChart` επιστρέφει ένα `Shape` που θα �
 
 **Q: Μπορώ να τοποθετήσω το υπόμνημα κάπου εκτός της δεξιάς πλευράς;**  
 A: Απολύτως· ορίστε οποιαδήποτε τιμή από το enum `LegendPosition` (π.χ., `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) στο `chartLegend.Position` για να μετατοπίσετε το υπόμνημα όπως απαιτείται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

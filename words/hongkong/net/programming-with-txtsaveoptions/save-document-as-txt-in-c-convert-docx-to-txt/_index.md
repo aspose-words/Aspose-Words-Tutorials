@@ -20,10 +20,6 @@ title: 在 C# 中將文件儲存為 TXT – 將 DOCX 轉換為 TXT
 url: /zh-hant/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-convert-docx-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將文件另存為 TXT – 將 DOCX 轉換為 TXT
 
 是否曾需要 **save document as txt** 但來源是 Word 檔案？你並不孤單。在許多自動化流程中，我們會收到 DOCX 報告，但下游系統只能理解純文字。好消息是？只要幾行 C# 程式碼，你就能 **convert docx to txt**，保留 Unicode 字元，甚至將 Office Math 匯出為可讀的符號——全部在 IDE 內完成。
@@ -197,8 +193,3 @@ class TxtExportDemo
 **總結來說：** 你現在已掌握在 C# 中 *save document as txt*、*convert docx to txt*、正確的 *set encoding* 方法，以及最快的 *export math* 為純文字的技巧。將程式碼放入專案，依需求調整選項，即可如專業人士般處理純文字匯出。
 
 有任何問題或遇到難搞的 DOCX 無法處理嗎？在下方留言，我們一起排除故障。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

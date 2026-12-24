@@ -24,10 +24,6 @@ title: Как обнаружить шрифты в C# – использова�
 url: /ru/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обнаружить шрифты в C# – Использовать обратный вызов с Aspose.Words
 
 Когда‑нибудь вам нужно было **как обнаружить шрифты** в документе Word программно и вы задавались вопросом, почему некоторые символы выглядят странно после конвертации? Вы не одиноки. Во многих реальных проектах — генераторах счетов, экспортёрах отчетов или конвейерах пакетной обработки — отсутствие шрифтов вызывает тихие сбои в разметке, которые трудно отладить.  
@@ -318,8 +314,3 @@ No missing fonts detected.
 ## Итоги
 
 Мы прошли процесс **как обнаружить шрифты** в документе Word, подключив пользовательский обратный вызов предупреждения к Aspose.Words. Этот подход лёгок, требует
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте подписание документов на Java с помощью Aspose.Words: подробное руководство
 
 ## Введение
@@ -244,13 +237,3 @@ class DocumentSigner {
 - Изучите дополнительные функции Aspose.Words, такие как слияние писем или создание отчетов.
 - Подробные руководства и справочные материалы по API можно найти в документации Aspose.
 - Поэкспериментируйте с различными форматами документов, поддерживаемыми Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

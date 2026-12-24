@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение стилей и тем для преобразования документов
-
 
 ## Введение в стили и темы
 
@@ -118,14 +111,3 @@ header.paragraph_format.style = style
 ### Можно ли очистить форматирование моего документа?
 
 Да, вы можете легко удалить форматирование и стили с помощью `clear_formatting()` метод, предоставленный Aspose.Words для Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

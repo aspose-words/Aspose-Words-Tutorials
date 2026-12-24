@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir le nœud parent
 
 ## Introduction
@@ -87,14 +81,3 @@ Oui, pour profiter de toutes les fonctionnalités, vous avez besoin d'une licenc
 
 ### Où puis-je trouver une documentation plus détaillée ?
 Vous trouverez une documentation complète [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

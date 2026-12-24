@@ -7,13 +7,6 @@ weight: 12
 url: /java/document-merging/comparing-documents-for-differences/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparing Documents for Differences
 
 ## Introduction
@@ -40,9 +33,7 @@ import java.util.Date;
 
 Make sure these packages are correctly added to your project dependencies.
 
-
 In this section, we’ll break down the process into simple steps.
-
 
 ## Step 1: Set Up Your Documents
 
@@ -60,7 +51,6 @@ builder.writeln("This is the edited document.");
 
 This creates two documents in memory with basic content. You can also load existing Word documents using `new Document("path/to/document.docx")`.
 
-
 ## Step 2: Check for Existing Revisions
 
 Revisions in Word documents represent tracked changes. Before comparing, ensure neither document contains pre-existing revisions:
@@ -73,7 +63,6 @@ if (doc1.getRevisions().getCount() == 0 && doc2.getRevisions().getCount() == 0) 
 
 If revisions exist, you might want to accept or reject them before proceeding.
 
-
 ## Step 3: Compare the Documents
 
 Use the `compare` method to find differences. This method compares the target document (`doc2`) with the source document (`doc1`):
@@ -85,7 +74,6 @@ doc1.compare(doc2, "AuthorName", new Date());
 Here:
 - AuthorName is the name of the person making the changes.
 - Date is the comparison timestamp.
-
 
 ## Step 4: Process Revisions
 
@@ -101,7 +89,6 @@ for (Revision r : doc1.getRevisions()) {
 
 This loop provides detailed information about each revision, such as the type of change and the affected text.
 
-
 ## Step 5: Accept All Revisions
 
 If you want the source document (`doc1`) to match the target document (`doc2`), accept all revisions:
@@ -111,7 +98,6 @@ doc1.getRevisions().acceptAll();
 ```
 
 This updates `doc1` to reflect all the changes made in `doc2`.
-
 
 ## Step 6: Save the Updated Document
 
@@ -130,7 +116,6 @@ if (doc1.getRevisions().getCount() == 0) {
 }
 ```
 
-
 ## Step 7: Verify Document Equality
 
 To ensure the documents are identical, compare their text:
@@ -142,7 +127,6 @@ if (doc1.getText().trim().equals(doc2.getText().trim())) {
 ```
 
 If the texts match, congratulations—you’ve successfully compared and synchronized the documents!
-
 
 ## Conclusion
 
@@ -164,14 +148,3 @@ Yes, Aspose.Words allows you to customize how revisions are displayed, such as h
 
 ### Is this feature available in other programming languages?  
 Yes, Aspose.Words supports multiple languages, including .NET and Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

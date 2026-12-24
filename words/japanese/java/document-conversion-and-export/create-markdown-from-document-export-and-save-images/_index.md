@@ -70,10 +70,6 @@ title: サブフォルダーに画像を保存しながら docx を markdown に
 url: /ja/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を画像付きでサブフォルダーに変換する方法
 
 もし **docx を markdown に変換** しながら、埋め込み画像をきれいに整理したいのであれば、ここが最適です。多くの開発者がレポートやマニュアル、ブログ草稿をプログラムで生成し、出力ディレクトリに画像ファイルが散在する混沌とした状態に陥ります。このチュートリアルでは、Aspose.Words for .NET を使用したクリーンなコールバック駆動アプローチを示し、ドキュメントを markdown にエクスポートし、各画像を専用の *md‑resources* フォルダーに保存し、公開準備が整った markdown ファイルを生成します。
@@ -312,9 +308,3 @@ A: Aspose.Words は .NET Framework 4.7+、.NET Core 3.1+、.NET 5、.N
 - [Create Markdown From Document Export And Save Images](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [Master Markdown Conversion with Aspose.Words: Tables & Images Guide](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [Convert Docx To Pdf With Inline Shape Export Step By Step Gu](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

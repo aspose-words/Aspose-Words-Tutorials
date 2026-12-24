@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belge Stillerini Kopyala
 
 ## giriiş
@@ -94,14 +88,3 @@ The `CopyStylesFromTemplate` yöntem, hedef belgedeki mevcut stilleri kaynak bel
 
 ### Aspose.Words for .NET'i kullanmak ücretsiz mi?  
 Aspose.Words for .NET ticari bir üründür, ancak ücretsiz deneme sürümünü şu adresten edinebilirsiniz: [Aspose.Words for .NET Ücretsiz Deneme](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

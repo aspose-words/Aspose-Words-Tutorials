@@ -68,10 +68,6 @@ title: Cách chỉnh sửa chú thích trong Java với Aspose.Words
 url: /vi/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh sửa footnote trong Java với Aspose.Words
 
 Nếu bạn cần **cách chỉnh sửa footnote** trong một tài liệu Word bằng Java, hướng dẫn này sẽ trình bày quy trình hoàn chỉnh. Bạn sẽ học cách thêm dấu gạch tùy chỉnh, thay đổi dòng footnote, và đặt căn chỉnh đoạn văn để dấu phân cách footnote trông chuyên nghiệp.
@@ -217,8 +213,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Đặt Vị Trí Chú Thích và Ghi Chú Cuối](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cách Đặt LoadOptions trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

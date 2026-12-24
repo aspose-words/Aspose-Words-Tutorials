@@ -68,10 +68,6 @@ title: วิธีบันทึกไฟล์ Word เป็น PDF ด้�
 url: /th/python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Word เป็น PDF ด้วย Aspose.Words สำหรับ Python
 
 หากคุณต้องการ **save Word as PDF** อย่างรวดเร็ว Aspose.Words for Python จะให้วิธีที่เชื่อถือได้ในการทำเช่นนั้น บทแนะนำนี้จะแสดงวิธี **convert docx to pdf** ด้วยเพียงไม่กี่บรรทัดของโค้ดและอธิบายว่าทำไมแต่ละขั้นตอนจึงสำคัญ
@@ -218,8 +214,3 @@ A: ตั้งค่า `pdf_opts.export_floating_shapes_as_inline_tag = False`
 - [สร้าง PDF จาก Word – คู่มือ Python ฉบับสมบูรณ์ด้วย Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [บทแนะนำ Word to PDF: แปลง DOCX เป็น PDF ด้วย Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [บันทึก Word เป็น PDF ด้วย Aspose.Words – คู่มือ Java ทีละขั้นตอน](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

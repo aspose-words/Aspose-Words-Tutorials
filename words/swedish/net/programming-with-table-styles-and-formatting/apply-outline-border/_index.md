@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd konturkant
 
 ## Introduktion
@@ -138,14 +132,3 @@ Absolut! Du kan använda vilken färg som helst som finns i `System.Drawing.Colo
 
 ### Hur centrerar jag bordet horisontellt?  
 De `table.Alignment = TableAlignment.Center;` raden i koden centrerar tabellen horisontellt på sidan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

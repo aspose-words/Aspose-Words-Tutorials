@@ -24,10 +24,6 @@ title: C# में फ़ॉन्ट कैसे पहचानें – As
 url: /hi/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में फ़ॉन्ट्स का पता कैसे लगाएँ – Aspose.Words के साथ कॉलबैक का उपयोग करें
 
 क्या आपको कभी प्रोग्रामेटिकली Word दस्तावेज़ में **how to detect fonts** की आवश्यकता पड़ी है और आश्चर्य हुआ कि कुछ अक्षर रूपांतरण के बाद अजीब क्यों दिखते हैं? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—इनवॉइस जेनरेटर, रिपोर्ट एक्सपोर्टर, या बैच‑प्रोसेसिंग पाइपलाइन—में गायब फ़ॉन्ट्स चुपचाप लेआउट गड़बड़ियां पैदा करते हैं जो डिबग करना कठिन होता है।  
@@ -318,8 +314,3 @@ No missing fonts detected.
 ## Wrapping Up
 
 हमने Aspose.Words में एक कस्टम चेतावनी कॉलबैक को जोड़कर Word दस्तावेज़ में **detect fonts** करने की प्रक्रिया को समझा। यह तरीका हल्का है, और आवश्यक है:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

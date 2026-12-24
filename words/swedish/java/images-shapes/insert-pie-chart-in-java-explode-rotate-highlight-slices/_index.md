@@ -37,10 +37,6 @@ title: Infoga cirkeldiagram i Java – explodera, rotera & markera segment
 url: /sv/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga pajdiagram i Java – Explodera, rotera & markera segment
 
 Har du någonsin behövt **insert pie chart** i en Java-rapport men varit osäker på hur du får ett enskilt segment att poppa ut? Du är inte ensam. Oavsett om du bygger en instrumentpanel, genererar en faktura eller bara visualiserar enkätresultat, kan ett välstylat pajdiagram förvandla råa siffror till omedelbart begripliga insikter.
@@ -223,8 +219,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Infoga spridningsdiagram](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Infoga ytdiagram](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

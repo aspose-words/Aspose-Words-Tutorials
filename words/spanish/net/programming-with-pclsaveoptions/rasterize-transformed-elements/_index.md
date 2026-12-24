@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rasterizar elementos transformados
 
 ## Introducción
@@ -105,15 +99,3 @@ Asegúrese de tener la última versión de Aspose.Words y consulte la documentac
 
 ### ¿Existe alguna limitación en la versión de prueba de Aspose.Words para .NET?  
 La versión de prueba tiene algunas limitaciones, como la marca de agua de evaluación. Para una experiencia completamente funcional, considere obtener una [licencia temporal](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

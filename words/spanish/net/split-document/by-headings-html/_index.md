@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividir documento de Word por encabezados HTML
 
 ## Introducción
@@ -104,14 +98,3 @@ Hay documentación completa disponible [aquí](https://reference.aspose.com/word
 
 ### ¿Cómo puedo obtener ayuda?
 Para obtener ayuda, visite Aspose.Words [foro](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

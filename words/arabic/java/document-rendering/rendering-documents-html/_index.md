@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل المستندات إلى HTML
-
 
 ## مقدمة إلى تحويل المستندات إلى HTML
 
@@ -103,14 +96,3 @@ public class DocumentRenderer {
 ### هل يمكنني تقديم المستندات بتنسيقات أخرى غير HTML؟
 
 نعم، يدعم Aspose.Words for Java تنسيقات إخراج متنوعة، بما في ذلك PDF وDOCX وغيرها. يمكنك اختيار التنسيق الأنسب لاحتياجاتك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

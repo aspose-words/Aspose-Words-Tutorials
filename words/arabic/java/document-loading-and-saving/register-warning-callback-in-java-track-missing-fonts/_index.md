@@ -53,10 +53,6 @@ title: تسجيل رد النداء للتحذير في جافا – تتبع ا
 url: /ar/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسجيل رد النداء التحذيري في Java – تتبع الخطوط المفقودة
 
 هل تساءلت يومًا كيف **تتبع الخطوط المفقودة** عند تحميل مستند Word باستخدام Aspose.Words for Java؟ ربما رأيت تلك الاستبدالات الصامتة للخطوط وفكرت، “ماذا حدث لتنسيقي؟” الخبر السار هو أنك لست بحاجة للتخمين. من خلال **تسجيل رد النداء التحذيري**، يمكنك التقاط كل حدث استبدال خط في اللحظة التي يُقرأ فيها المستند، ويمكنك أيضًا **تخصيص تحميل المستند** ليناسب خط أنابيبك.
@@ -248,8 +244,3 @@ Document saved successfully.
 - [رد النداء التحذيري في مستند Word](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [تخصيص ألوان السمات والخطوط في Aspose.Words Java: دليل شامل](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [تتبع التغييرات في مستندات Word باستخدام Aspose.Words Java: دليل كامل لتعديلات المستند](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

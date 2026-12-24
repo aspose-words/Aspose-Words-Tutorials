@@ -24,10 +24,6 @@ title: Αποθήκευση docx ως markdown με το Aspose.Words – Πλή
 url: /el/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως markdown – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε docx ως markdown** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα διατηρήσει τις εξισώσεις σας ανέπαφες; Δεν είστε οι μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν μεταφέρουν περιεχόμενο βασισμένο σε Word σε γεννήτριες στατικών ιστοσελίδων ή πύλες τεκμηρίωσης.  
@@ -204,8 +200,3 @@ A: Ναι, εφόσον δημιουργείτε ξεχωριστό αντικε
 Καλό κώδικα, και εύχομαι η τεκμηρίωσή σας να παραμένει πάντα συγχρονισμένη!  
 
 ![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

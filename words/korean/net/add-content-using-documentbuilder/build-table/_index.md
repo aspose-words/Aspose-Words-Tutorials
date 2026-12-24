@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 표 만들기
 
 ## 소개
@@ -143,14 +137,3 @@ Aspose.Words를 사용하면 표 생성 외에도 텍스트, 이미지, 스타�
 
 ### 문제가 생기면 어디에서 도움을 받을 수 있나요?
 지원이 필요하면 다음을 확인하세요. [Aspose.Words 포럼](https://forum.aspose.com/c/words/8) 커뮤니티와 Aspose 개발자에게 질문을 하고 도움을 받을 수 있는 곳입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 帶有目錄的文字處理
 
 Aspose.Words for .NET 教學中有關使用目錄進行文字處理的教學將引導您完成操作和自訂 Word 文件中的目錄的步驟。您將學習如何建立、更新和自訂目錄以有效地組織文件內容。
@@ -26,14 +20,3 @@ Aspose.Words for .NET 教學中有關使用目錄進行文字處理的教學將�
 | --- | --- |
 | [在 Word 文件中變更目錄樣式](./change-style-of-toc-level/) |透過本逐步指南了解如何使用 Aspose.Words for .NET 變更 Word 文件中的目錄樣式。輕鬆自訂您的目錄。 |
 | [更改 Word 文件中的目錄製表位](./change-toc-tab-stops/) |了解如何使用 Aspose.Words for .NET 變更 Word 文件中的目錄製表位。本逐步指南將協助您建立具有專業外觀的目錄。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

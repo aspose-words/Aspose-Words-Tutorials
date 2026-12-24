@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка документов на основе искусственного интеллекта с помощью Aspose.Words
 
 ## Введение
@@ -76,11 +70,3 @@
 | [Как загрузить docx и перевести его на французский в C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Узнайте, как загрузить файл docx и автоматически перевести его на французский язык с помощью C# и Aspose.Words. |
 | [Как использовать ИИ для резюмирования Word‑документа с помощью Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) |  |
 | [Как перевести docx на французский с помощью Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Узнайте, как использовать Aspose.Words AI для автоматического перевода DOCX‑файлов на французский язык в C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

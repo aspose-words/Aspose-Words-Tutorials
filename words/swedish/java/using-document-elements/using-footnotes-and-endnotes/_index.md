@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda fotnoter och slutnoter i Aspose.Words för Java
-
 
 den här handledningen går vi igenom processen för att använda fotnoter och slutnoter i Aspose.Words för Java. Fotnoter och slutnoter är viktiga element i dokumentformatering och används ofta för citat, referenser och ytterligare information. Aspose.Words för Java erbjuder robust funktionalitet för att arbeta med fotnoter och slutnoter sömlöst.
 
@@ -134,14 +127,3 @@ Ja, du kan anpassa formateringen av fotnoter och slutnoter med Aspose.Words för
 Ja, fotnoter och slutnoter är viktiga för att tillhandahålla referenser och ytterligare information i dokument.
 
 Utforska gärna fler funktioner i Aspose.Words för Java och förbättra dina dokumentskapande möjligheter. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

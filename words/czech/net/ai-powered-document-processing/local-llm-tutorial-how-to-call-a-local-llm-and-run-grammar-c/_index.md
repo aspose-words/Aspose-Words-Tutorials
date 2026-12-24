@@ -53,10 +53,6 @@ title: Lokální LLM tutoriál – Jak zavolat lokální LLM a spustit kontrolu 
 url: /cs/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lokální LLM tutoriál – Zavolejte lokální LLM a spusťte kontrolu gramatiky
 
 Už jste se někdy zamysleli, jak **spustit kontrolu gramatiky** na souboru Word, aniž byste něco posílali do cloudu? V tomto **lokálním LLM tutoriálu** připojíme samostatně hostovaný velký jazykový model, načteme soubor `.docx` a necháme AI upravit text. Žádné API klíče, žádný externí provoz – jen váš vlastní počítač, který udělá těžkou práci.
@@ -259,8 +255,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načíst s kódováním ve Word dokumentu](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Načíst šifrovaný Word dokument](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

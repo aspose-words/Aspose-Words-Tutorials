@@ -63,10 +63,6 @@ title: 使用 Aspose.Words 将 docx 保存为 PDF – 完整 Java 指南
 url: /zh/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 pdf 与 Aspose.Words – 完整 Java 指南
 
 有没有尝试过 **save docx as pdf**，却因为浮动形状消失或布局错乱而卡住？你绝不是第一个遇到这种情况的人。在许多企业应用中，保持 Word 文件的精确外观——尤其是其中包含文本框、图像或图表时——至关重要。好消息是？Aspose.Words for Java 让 **convert docx to pdf** 变得轻而易举，同时保留那些棘手的浮动对象。
@@ -249,8 +245,3 @@ for (String f : files) {
 - [aspose word to pdf – 在 Java 中将 DOCX 转换为 PDF](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/)
 - [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

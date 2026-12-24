@@ -65,23 +65,11 @@ og_description: أضف محور X ثانوي إلى مخطط خطي في Word و
 og_image_alt: دليل يوضح كيفية إضافة محور X ثانوي إلى مخطط خطي في Word وتنسيق تساميه لعرض الوحدات بالآلاف باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق محور X الثانوي وتعيين وحدة العرض إلى الآلاف في مخططات Word الخطية باستخدام Aspose.Words
 يُرشدك هذا البرنامج التعليمي إلى إنشاء مستند Word يحتوي على مخطط خطي، وإضافة محور X ثانوي، وتكوين ذلك المحور لعرض القيم بالآلاف. ستتعلم أيضًا كيفية تطبيق تنسيق رقمي مخصص على تسميات المحور الثانوي، مما يمنحك تحكمًا دقيقًا في طريقة عرض البيانات. اتبع الخطوات لتحسين قابلية قراءة المخططات متعددة المحاور في تقارير Word الخاصة بك.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: لا – يتم تطبيق رمز التنسيق فقط على المحور �
 
 **Q: ماذا يحدث إذا نسيت مسح سلسلة العرض التجريبية باستخدام `lineChart.Series.Clear();`؟**  
 A: سيحتوي المخطط على سلسلة العرض التجريبية الافتراضية بالإضافة إلى السلاسل التي تضيفها، مما قد يؤدي إلى خطوط إضافية وفئات غير متطابقة؛ مسح المجموعة يضمن ظهور البيانات التي تريدها فقط.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

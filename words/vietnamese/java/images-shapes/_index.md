@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn về Hình ảnh & Hình dạng cho Aspose.Words Java
 
 Khám phá hướng dẫn từng bước toàn diện về hoạt động hình ảnh & hình dạng bằng Aspose.Words cho Java. Các hướng dẫn này bao gồm các ví dụ mã hoàn chỉnh và giải thích chi tiết.
@@ -30,12 +24,9 @@ Trong lĩnh vực xử lý tài liệu, việc tích hợp hình ảnh và hình
 
 ### [Create rectangle shape in a Word document using Java](./create-rectangle-shape-in-a-word-document-using-java/)
 
-
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
-
 ### [Cách ẩn hình dạng trong Word bằng Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
-
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
@@ -241,13 +232,3 @@ Chèn hình dạng bằng DocumentBuilder trong C# để tạo các hình dạng
 
 ### [Cách làm việc với các hình dạng tùy chỉnh trong Word bằng C#](./how-to-work-with-custom-shapes-word-in-c/)
 Học cách sử dụng custom shapes trong Word bằng C# để chèn hình chữ nhật, nhóm nhiều hình lại và ẩn hình trong tài liệu Word.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

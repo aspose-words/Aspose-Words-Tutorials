@@ -49,10 +49,6 @@ title: Skapa tillgänglig PDF från Word – steg‑för‑steg‑guide
 url: /sv/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tillgänglig PDF från Word – steg‑för‑steg‑guide
 
 Har du någonsin behövt **skapa tillgänglig PDF** från ett Word‑dokument men varit osäker på vilka inställningar som måste ändras? Du är inte ensam. I många projekt måste PDF‑filen klara PDF/UA‑kontroller (PDF/Universal Accessibility), och en saknad flagga kan göra en perfekt formaterad rapport till ett hinder för skärmläsaranvändare.
@@ -250,11 +246,3 @@ Har du frågor om edge‑cases, licenser eller hur du integrerar detta i en ASP.
 - [Konvertera Word till PDF generera tillgänglig PDF](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [Skapa PDF UA i Java konvertera DOCX till PDF](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word till PDF konvertera DOCX till PDF i Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

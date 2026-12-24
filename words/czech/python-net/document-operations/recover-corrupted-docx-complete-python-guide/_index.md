@@ -61,10 +61,6 @@ title: Obnova poškozených DOCX – Kompletní průvodce Pythonem
 url: /cs/python/document-operations/recover-corrupted-docx-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnova poškozených DOCX – Kompletní průvodce v Pythonu
 
 Už jste někdy zkoušeli **obnovit poškozené DOCX** soubory a cítili se na konci slepé uličky? Nejste v tom sami. V mnoha reálných projektech se může DOCX poškodit při pádu aplikace, přerušeném nahrávání nebo kvůli nechtěnému makru a běžný konstruktor `Document` jen vyhodí výjimku. Naštěstí Aspose.Words pro Python poskytuje režim obnovy, který nám umožňuje **otevřít poškozený DOCX** bez toho, aby celý proces selhal.
@@ -237,7 +233,6 @@ try:
     print("✅ Document loaded
 ```
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -245,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Obnovit poškozený DOCX a převést Word do Markdownu](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [jak obnovit docx – nastavit režim obnovy a otevřít poškozené Word soubory](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

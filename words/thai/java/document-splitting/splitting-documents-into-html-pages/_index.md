@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกเอกสารออกเป็นหน้า HTML
-
 
 ในคู่มือฉบับสมบูรณ์นี้ เราจะมาสำรวจวิธีการแบ่งเอกสารออกเป็นหน้า HTML โดยใช้ Aspose.Words สำหรับ Java Aspose.Words เป็น Java API ที่ทรงพลังซึ่งช่วยให้ผู้พัฒนาสามารถทำงานกับเอกสาร Word ได้ด้วยการเขียนโปรแกรม เราจะพาคุณผ่านขั้นตอนต่างๆ ทีละขั้นตอน พร้อมทั้งให้ตัวอย่างโค้ดต้นฉบับตลอดขั้นตอน
 
@@ -24,7 +17,6 @@
 
 - Java Development Kit (JDK) ติดตั้งอยู่บนระบบของคุณ
 - ไลบรารี Aspose.Words สำหรับ Java คุณสามารถดาวน์โหลดได้จาก [ที่นี่](https://releases-aspose.com/words/java/).
-
 
 ## การแนะนำ
 
@@ -97,15 +89,4 @@ for (int i = 0; i < pages.size(); i++) {
 
 คุณสามารถดูเอกสารโดยละเอียดและตัวอย่างโค้ดได้ที่หน้าเอกสาร Aspose.Words สำหรับ Java [ที่นี่](https://reference-aspose.com/words/java/).
 
-
 ตอนนี้คุณเข้าใจดีแล้วว่าจะใช้ Aspose.Words สำหรับ Java เพื่อแยกเอกสาร Word ออกเป็นหน้า HTML ได้อย่างไร คุณจึงสามารถเริ่มนำฟีเจอร์นี้ไปใช้ในโครงการของคุณได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

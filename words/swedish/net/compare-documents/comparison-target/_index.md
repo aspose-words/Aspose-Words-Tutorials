@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jämförelsemål i Word-dokument
 
 ## Introduktion
@@ -128,15 +122,3 @@ Absolut! Aspose.Words erbjuder en mängd olika alternativ för att skräddarsy j
 ### Var kan jag hitta mer detaljerad dokumentation?
 
 Du kan läsa den omfattande dokumentationen [här](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

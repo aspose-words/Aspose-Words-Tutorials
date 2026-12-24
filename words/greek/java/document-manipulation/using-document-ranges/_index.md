@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση εύρους εγγράφων στο Aspose.Words για Java
-
 
 ## Εισαγωγή στη χρήση εύρους εγγράφων στο Aspose.Words για Java
 
@@ -82,14 +75,3 @@ public void rangesGetText() throws Exception
 ### Πού μπορώ να βρω τη βιβλιοθήκη Aspose.Words για Java;
 
 Μπορείτε να κατεβάσετε τη βιβλιοθήκη Aspose.Words για Java από τον ιστότοπο Aspose. [εδώ](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

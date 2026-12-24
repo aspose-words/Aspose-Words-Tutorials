@@ -23,10 +23,6 @@ title: Учебник по замене шрифтов Aspose – Обработ
 url: /ru/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution Tutorial – Обработка отсутствующих шрифтов
 
 Когда‑нибудь вам нужен был **aspose font substitution tutorial**, потому что загруженный DOCX вдруг выглядит неправильно? Вы не одиноки — отсутствующие шрифты являются коварным источником багов, которые могут превратить идеально отформатированный отчёт в беспорядочный набор символов. Хорошая новость в том, что Aspose.Words предоставляет простой способ **обрабатывать отсутствующие шрифты** до того, как они нарушат ваш макет.
@@ -164,8 +160,3 @@ A: Реализация по умолчанию не синхронизиров�
 - Расширение callback для сбора статистики по пакетной обработке документов.
 
 Попробуйте, настройте запасные шрифты и позвольте вашим документам оставаться красивыми, даже когда оригинальные типографские семейства исчезают. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

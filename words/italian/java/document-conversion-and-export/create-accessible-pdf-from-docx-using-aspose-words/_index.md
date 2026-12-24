@@ -57,10 +57,6 @@ title: Come salvare Word come PDF e renderlo accessibile con Aspose
 url: /it/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare Word come PDF e renderlo accessibile con Aspose
 
 Se hai bisogno di **salvare Word come PDF** garantendo che il file risultante funzioni con i lettori di schermo, sei nel posto giusto. In questo tutorial convertiremo un DOCX in PDF, etichetteremo le forme fluttuanti per l'accessibilità e produrremo un PDF conforme a WCAG 2.1 AA. Vedrai anche perché il flag `setExportFloatingShapesAsInlineTag(true)` è l'impostazione chiave per un risultato accessibile.
@@ -221,8 +217,3 @@ Ora sai come **salvare Word come PDF** garantendo che il PDF sia completamente a
 - [Converti Word in PDF con Aspose.Words per Java API di conversione documenti](/words/java/document-converting/)
 - [Converti DOCX in PDF in Java con Aspose.Words – Utilizzando la conversione documenti](/words/java/document-converting/using-document-converting/)
 - [Aggiungi watermark ai documenti DOCX con Aspose.Words per Java – Converti ed esporta](/words/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

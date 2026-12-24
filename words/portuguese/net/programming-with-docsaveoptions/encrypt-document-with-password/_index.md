@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criptografar documento com senha
 
 ## Introdução
@@ -112,14 +106,3 @@ Sim, ao salvar o documento sem especificar uma senha, você pode remover a prote
 
 ### Quão segura é a criptografia fornecida pelo Aspose.Words para .NET?
 O Aspose.Words para .NET usa padrões de criptografia fortes, garantindo que seus documentos estejam bem protegidos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

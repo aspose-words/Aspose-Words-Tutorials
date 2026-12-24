@@ -55,10 +55,6 @@ title: 使用 Aspose.Words 將 DOCX 另存為 PDF – 完整逐步指南
 url: /zh-hant/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 將 DOCX 另存為 PDF – 完整步驟指南
 
 有沒有想過如何 **save DOCX as PDF** 而不失去那些棘手的浮動形狀？你並不是唯一有這個疑問的人。在許多企業專案中，最終的 PDF 必須與原始 Word 檔案完全相同，包含所有形狀，而快速的 Google 搜尋往往只能找到半成品的答案。  
@@ -253,8 +249,3 @@ public void ConvertDocxToPdf_ShouldCreateValidPdf()
 
 - [使用 Aspose.Words 將 docx 另存為 pdf – 完整 C# 指南](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [使用 Aspose.Words 將 Word 另存為 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

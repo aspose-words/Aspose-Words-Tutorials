@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Web Extension-taakvensters gebruiken
 
 ## Invoering
@@ -173,14 +167,3 @@ U kunt een webextensie aan een deel van het document koppelen met behulp van de 
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 Gedetailleerde documentatie vindt u hier [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

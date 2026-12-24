@@ -22,10 +22,6 @@ title: Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stíno
 url: /cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte Word dokument v Javě – Přidejte obdélníkový tvar se stínovým efektem
 
 Už jste někdy potřebovali **create word document java** a udělat jej trochu profesionálnějším? Možná budujete generátor reportů a obyčejná stránka vám nestačí. Dobrá zpráva? S Aspose.Words pro Java můžete do dokumentu vložit obdélníkový tvar, dát mu barvu a dokonce přidat jemný stín – a to vše během několika řádků kódu.
@@ -203,8 +199,3 @@ Nyní máte kompletní recept na **create word document java**, který *adds rec
 Co dál? Zkuste vrstvit několik tvarů, experimentujte s `ShadowStyle.ETCHED` pro odlišný vizuální efekt, nebo kombinujte s generováním tabulek pro tvorbu plnohodnotných reportů. Možnosti jsou omezené jen vaší představivostí (a možná úrovní licence Aspose).
 
 Pokud narazíte na problémy nebo máte nápady na další vylepšení, zanechte komentář níže. Šťastné kódování a užívejte si, jak vaše Word dokumenty získávají na atraktivitě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

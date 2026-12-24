@@ -79,10 +79,6 @@ title: Πώς να ορίσετε τη θέση του κουμπιού σε έ�
 url: /el/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε τη θέση του κουμπιού σε ένα έγγραφο Word με Java
 
 Αν χρειάζεστε να **ορίσετε τη θέση του κουμπιού** μέσα σε ένα αρχείο Word, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, εκτελέσιμη λύση. Είτε δημιουργείτε ένα πρότυπο που απαιτεί αλληλεπίδραση χρήστη είτε αυτοματοποιείτε μια φόρμα, θα μάθετε ακριβώς **πώς να εισάγετε ένα κουμπί** χρησιμοποιώντας το Aspose.Words for Java και να ελέγχετε την τοποθέτησή του.
@@ -292,8 +288,3 @@ public class CommandButtonDemo {
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Προσθήκη πεδίου φόρμας Combo Box σε έγγραφο Word με Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Πώς να φορτώσετε έγγραφα Word με Aspose.Words Java: Ολοκληρωμένος οδηγός](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

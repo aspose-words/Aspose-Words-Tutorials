@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa tài liệu bằng mật khẩu
 
 ## Giới thiệu
@@ -112,14 +106,3 @@ Có, bằng cách lưu tài liệu mà không chỉ định mật khẩu, bạn 
 
 ### Mã hóa mà Aspose.Words cung cấp cho .NET an toàn đến mức nào?
 Aspose.Words cho .NET sử dụng các tiêu chuẩn mã hóa mạnh mẽ, đảm bảo tài liệu của bạn được bảo vệ tốt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

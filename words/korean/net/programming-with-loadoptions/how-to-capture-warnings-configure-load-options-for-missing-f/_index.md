@@ -21,10 +21,6 @@ title: 경고를 포착하는 방법 – 누락된 폰트에 대한 로드 옵�
 url: /ko/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 경고 캡처 방법 – 누락된 글꼴에 대한 로드 옵션 구성
 
 문서가 설치되지 않은 글꼴을 사용하려고 할 때 나타나는 **경고 캡처 방법**에 대해 궁금해 본 적 있나요? 이는 워드‑프로세싱 라이브러리를 사용하는 많은 개발자들을 곤란하게 하는 상황이며, 특히 PDF 내보내기 파이프라인이 중단되기 전에 **누락된 글꼴을 감지**해야 할 때 그렇습니다.  
@@ -227,8 +223,3 @@ Document loaded – all fonts accounted for (or safely substituted).
 - **테스트 자동화** – 누락된 글꼴이 알려진 문서를 로드하는 단위 테스트를 작성하고, 경고 리스트에 예상 메시지가 포함되는지 검증합니다.  
 
 문제가 발생하거나 개선 아이디어가 있으면 언제든 댓글을 남겨 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

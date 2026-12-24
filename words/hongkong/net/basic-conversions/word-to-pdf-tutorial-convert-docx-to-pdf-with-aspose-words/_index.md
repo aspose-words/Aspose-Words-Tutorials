@@ -20,10 +20,6 @@ title: Word 轉 PDF 教學：使用 Aspose.Words 將 DOCX 轉換為 PDF
 url: /zh-hant/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word to PDF 教學 – 在 C# 中將 DOCX 轉換為 PDF
 
 有沒有想過要把 **Word to PDF 教學** 變成可執行的程式碼？也許你手頭有一堆 *.docx* 檔案需要轉成 PDF，或是你正追求那個讓浮動圖形保持行內的需求。簡而言之，你想要一個可靠的 **convert docx to pdf** 方法，而不至於抓狂。
@@ -223,8 +219,3 @@ namespace WordToPdfDemo
 接下來，你可以自行嘗試加入浮水印、加密 PDF，或將轉換功能整合到 Web API 中。只要把這段自包含程式碼放入任何 .NET 專案，即可立即使用，可能性無限。
 
 有其他問題嗎？歡迎在下方留言，或探索相關主題，例如在雲端函式中 **how to convert docx**，或使用 Open XML SDK **save word as pdf**。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

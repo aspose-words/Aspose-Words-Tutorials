@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書の複製
 
 ## 導入
@@ -124,14 +118,3 @@ Aspose.Words for .NETは無料トライアルでご利用いただけますが�
 ### Aspose.Words for .NET に関するその他のチュートリアルはどこで見つかりますか?
 
 チェックしてください [ドキュメント](https://reference.aspose.com/words/net/) そして [Aspose コミュニティフォーラム](https://forum.aspose.com/c/words/8) さらなるリソースとサポートについては、こちらをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

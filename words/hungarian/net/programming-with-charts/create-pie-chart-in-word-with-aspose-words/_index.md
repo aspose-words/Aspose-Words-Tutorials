@@ -61,10 +61,6 @@ title: Kördiagram létrehozása Wordben az Aspose.Words segítségével
 url: /hu/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kördiagram létrehozása Word-ben az Aspose.Words segítségével
 
 Ha **kördiagramot kell létrehozni Word-ben**, ez az útmutató pontos lépéseket mutat be egy professzionális megjelenésű diagram C#-ból történő közvetlen generálásához. Megtanulja, hogyan **adhat hozzá vezetővonalakat a diagramhoz**, ami javítja a címkék olvashatóságát, és megtekintheti, hogyan ágyazhatja be a diagramot egy Word-dokumentumba.
@@ -265,8 +261,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan hozzunk létre kördiagramot egy Word-dokumentumban az Aspose.Words segítségével](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Kördiagram létrehozása Word-dokumentumban az Aspose.Words segítségével](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [Hogyan adjunk hozzá kördiagramot egy Word-dokumentumhoz Java használatával](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

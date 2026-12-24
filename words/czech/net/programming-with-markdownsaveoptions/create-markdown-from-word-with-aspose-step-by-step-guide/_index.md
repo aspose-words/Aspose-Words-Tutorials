@@ -22,10 +22,6 @@ title: Vytvořte Markdown z Wordu pomocí Aspose — průvodce krok za kroke
 url: /cs/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Markdownu z Wordu – Kompletní tutoriál Aspose.Words
 
 Už jste někdy potřebovali **vytvořit markdown z wordu**, ale narazili na problémy s mizícími obrázky nebo poškozeným formátováním? Nejste v tom sami. V mnoha projektech – generátorech statických stránek, dokumentačních pipelinech, dokonce i rychlých poznámkách – převod `.docx` na čistý Markdown šetří spoustu času.  
@@ -254,8 +250,3 @@ Další kroky? Vyzkoušejte:
 * Integraci konvertoru do generátoru statických stránek jako Hugo nebo MkDocs pro automatizaci tvorby dokumentace.
 
 Máte otázky, jak **použít aspose** pro jiné formáty (PDF, HTML, EPUB), nebo chcete vyladit schéma pojmenování obrázků? Zanechte komentář níže nebo mě kontaktujte na GitHubu. Šťastný převod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

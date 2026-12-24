@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie dokumentów
-
 
 Łączenie dokumentów jest kluczowym aspektem przetwarzania tekstu i dokumentów, który pozwala użytkownikom łączyć wiele dokumentów w jeden, ujednolicony plik. Aspose.Words for Java to potężna i wszechstronna biblioteka, która ułatwia bezproblemowe łączenie dokumentów w aplikacjach Java. W tym artykule zagłębimy się w podstawy łączenia dokumentów i zbadamy, w jaki sposób Aspose.Words upraszcza ten proces dla programistów Java.
 
@@ -42,13 +35,3 @@ Dowiedz się, jak łączyć i dołączać dokumenty za pomocą Aspose.Words dla 
 Dowiedz się, jak porównywać dokumenty pod kątem różnic, używając Aspose.Words w Javie. Nasz przewodnik krok po kroku zapewnia dokładne zarządzanie dokumentami.
 ### [Łączenie dokumentów za pomocą DocumentBuilder](./merging-documents-documentbuilder/)
 Dowiedz się, jak manipulować dokumentami Word za pomocą Aspose.Words dla Java. Twórz, edytuj, scalaj i konwertuj dokumenty programowo w Javie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

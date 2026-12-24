@@ -11,12 +11,6 @@ url: /hu/java/document-loading-and-saving/saving-documents-as-text-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre egyszerű szövegfájlt az Aspose.Words for Java segítségével
 
 ## Bevezetés a dokumentumok szövegfájlokként való mentésébe az Aspose.Words for Java-ban
@@ -188,11 +182,3 @@ Igen, átadhat egy `OutputStream`‑et a `doc.save(outputStream, saveOptions)` m
 **Utoljára frissítve:** 2025-12-24  
 **Tesztelve ezzel:** Aspose.Words for Java 24.12 (latest)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

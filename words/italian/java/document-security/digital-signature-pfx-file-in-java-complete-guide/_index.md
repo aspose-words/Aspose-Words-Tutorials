@@ -35,10 +35,6 @@ title: File PFX per firma digitale in Java – Guida completa
 url: /it/java/document-security/digital-signature-pfx-file-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # File PFX di Firma Digitale in Java – Guida Completa
 
 Ti sei mai chiesto come utilizzare un **digital signature pfx file** per firmare un documento in Java? Non sei l’unico: molti sviluppatori incontrano lo stesso ostacolo quando devono applicare una firma legalmente vincolante senza ricorrere a un servizio di terze parti. La buona notizia? È in realtà piuttosto semplice una volta che si hanno i passaggi giusti e qualche riga di codice.
@@ -263,8 +259,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Aggiungi Firma Digitale a PDF usando Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
 - [Rileva Firma Digitale su Documento Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Gestione della Firma Digitale in Aspose Words Java](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

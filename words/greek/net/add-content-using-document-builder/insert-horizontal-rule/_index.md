@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word με οριζόντιο κανόνα
 Αυτό το παράδειγμα δείχνει τη χρήση του Aspose.Words για .NET για τη δημιουργία ενός εγγράφου Word και την προσθήκη ενός οριζόντιου κανόνα χρησιμοποιώντας το DocumentBuilder. Ακολουθήστε τα παρακάτω βήματα για να μάθετε πώς να μορφοποιείτε τα έγγραφά σας αποτελεσματικά.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 1. Εγκατάσταση του Aspose.Words: Χρήση του NuGet Package Manager στο Visual Studio.
    - Ανοίξτε το έργο σας στο Visual Studio.
@@ -35,17 +23,6 @@
    using Aspose.Words.Drawing;
    ```
 
-
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: docx를 markdown으로 변환할 때 해상도 설정 방법
 url: /ko/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 Markdown으로 변환하면서 해상도를 설정하는 방법
 
 **DOCX를 Markdown으로 변환**해야 하는데 수식, 이미지, 서식을 문제 없이 처리할 수 있는 라이브러리를 찾지 못해 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 정적 사이트 생성기, 문서 파이프라인, 혹은 단순히 콘텐츠를 버전‑컨트롤에 친화적인 형식으로 옮기는 많은 프로젝트에서 Word 파일을 깔끔한 Markdown으로 바꾸는 요구가 자주 발생합니다.
@@ -249,11 +245,3 @@ A: Office Math에 대한 LaTeX 내보내기는 22.9 버전부터 지원되며, �
 - [Aspose Words for Java를 사용해 Docx를 Markdown으로 변환하는 방법](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Docx를 Markdown으로 변환하고 수식은 LaTeX로 내보내기](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [이미지 추출과 함께하는 Docx to Markdown Java 가이드](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

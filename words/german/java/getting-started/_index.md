@@ -5,12 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erste Schritte mit Aspose.Words Java
 
 Entdecken Sie umfassende Schritt-für-Schritt-Anleitungen für den Einstieg in Aspose.Words für Java. Diese Tutorials enthalten vollständige Codebeispiele und detaillierte Erklärungen.
@@ -45,13 +39,3 @@ Erfahren Sie, wie Sie ein Kreisdiagramm mit benutzerdefinierter Größe, Datenbe
 - [Aspose.Words Forum](https://forum.aspose.com/c/words/8)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

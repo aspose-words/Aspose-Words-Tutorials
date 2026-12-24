@@ -7,15 +7,7 @@ weight: 10
 url: /java/rendering-documents/rendering-shapes/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering Shapes in Aspose.Words for Java
-
 
 In the world of document processing and manipulation, Aspose.Words for Java stands out as a powerful tool. It empowers developers to create, modify, and convert documents with ease. One of its key features is the ability to render shapes, which can be extremely useful when dealing with complex documents. In this tutorial, we will walk you through the process of rendering shapes in Aspose.Words for Java, step by step.
 
@@ -109,15 +101,3 @@ Certainly! You can access a free trial of Aspose.Words for Java on the [Aspose.R
 For any questions or support, visit the [Aspose.Words for Java forum](https://forum.aspose.com/).
 
 Now that you've mastered rendering shapes with Aspose.Words for Java, you're ready to unleash the full potential of this versatile API in your document processing projects. Happy coding!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

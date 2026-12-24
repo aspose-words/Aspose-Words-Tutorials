@@ -31,10 +31,6 @@ title: Jak exportovat PDF z Wordu pomocí Aspose – Kompletní krok za krokem p
 url: /cs/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat PDF z Wordu pomocí Aspose – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli **jak exportovat PDF** ze souboru Word, aniž byste ztratili rozvržení nebo plovoucí obrázky? Nejste v tom sami. V mnoha projektech—například automatizované reportování, generování faktur nebo e‑learningový obsah—je získání spolehlivého PDF z .docx každodenní bolestivý bod.  
@@ -195,15 +191,9 @@ Máte otázky ohledně okrajových případů—například zpracování maker, 
 
 ![jak exportovat pdf pomocí Aspose.Words – inline figure tagy pro tvary](/images/how-to-export-pdf-aspose.png)
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Uložit Word jako PDF s Aspose.Words – Kompletní C# průvodce](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Exportovat záhlaví, zápatí a záložky Word dokumentu do PDF dokumentu](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

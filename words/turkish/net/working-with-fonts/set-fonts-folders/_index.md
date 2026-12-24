@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipleri Klasörlerini Ayarla
 
 ## giriiş
@@ -111,14 +105,3 @@ Aspose.Words DOCX, DOC, PDF, TXT, HTML ve daha birçok dosya biçimini destekler
 ### Aspose.Words için geçici lisansı nasıl alabilirim?
 
 Bir tane edinebilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) Aspose.Words'ün tüm özelliklerini denemek için Aspose web sitesine gidin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

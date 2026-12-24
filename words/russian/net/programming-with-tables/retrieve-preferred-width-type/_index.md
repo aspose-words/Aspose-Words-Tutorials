@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить предпочтительный тип ширины
 
 ## Введение
@@ -127,14 +121,3 @@ Console.WriteLine("Preferred Width Value: " + value);
 ### Нужна ли мне лицензия для использования Aspose.Words для .NET?
 
 Да, Aspose.Words for .NET — это лицензионный продукт. Вы можете получить бесплатную пробную версию [здесь](https://releases.aspose.com/) или временная лицензия [здесь](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

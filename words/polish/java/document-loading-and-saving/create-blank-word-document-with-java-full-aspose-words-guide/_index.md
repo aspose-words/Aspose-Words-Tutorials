@@ -55,10 +55,6 @@ title: Utwórz pusty dokument Word w Javie – Pełny przewodnik Aspose.Words
 url: /pl/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument Word w Javie – Pełny przewodnik Aspose.Words
 
 Zastanawiałeś się kiedyś **jak programowo utworzyć pusty dokument Word**, jednocześnie kontrolując widoczność kształtów? Nie jesteś jedyny. Niezależnie od tego, czy potrzebujesz czystego płótna dla szablonu raportu, czy budujesz silnik korespondencji seryjnej, rozpoczęcie od pustego dokumentu jest pierwszym krokiem w każdym projekcie automatyzacji Word.
@@ -235,8 +231,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Kompleksowy przewodnik po przetwarzaniu dokumentów Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Bidang Formulir Kotak Centang Dalam Dokumen Word
 
 ## Perkenalan
@@ -119,15 +113,3 @@ Tentu saja! Aspose.Words untuk .NET menyediakan berbagai parameter untuk menyesu
 ### Di mana saya dapat menemukan lebih banyak tutorial tentang Aspose.Words untuk .NET?
 
 Anda dapat menemukan tutorial dan dokumentasi lengkap di [Halaman dokumentasi Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

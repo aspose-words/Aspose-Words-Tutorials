@@ -43,10 +43,6 @@ title: Tạo báo cáo tóm tắt trong C# – Hướng dẫn chi tiết từng 
 url: /vi/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo báo cáo tóm tắt trong C# – Hướng dẫn đầy đủ từng bước
 
 Bạn đã bao giờ tự hỏi **cách tóm tắt tài liệu Word** một cách tự động mà không cần sao chép‑dán các đoạn văn bằng tay? Bạn không phải là người duy nhất. Dù bạn cần một bản tóm tắt nhanh cho một báo cáo dài hoặc muốn cung cấp cho bảng điều khiển những thông tin ngắn gọn, khả năng **tạo báo cáo tóm tắt** bằng chương trình có thể tiết kiệm hàng giờ công việc thủ công.
@@ -311,8 +307,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Tạo markdown từ word – Hướng dẫn C# đầy đủ](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Tạo tài liệu Word với Bảng bằng Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

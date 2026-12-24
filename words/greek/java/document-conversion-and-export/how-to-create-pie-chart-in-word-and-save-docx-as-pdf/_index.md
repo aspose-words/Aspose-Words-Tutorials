@@ -38,10 +38,6 @@ title: Πώς να δημιουργήσετε διάγραμμα πίτας στ
 url: /el/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε διάγραμμα πίτας στο Word και να αποθηκεύσετε το docx ως PDF
 
 Αν χρειάζεστε να **δημιουργήσετε διάγραμμα πίτας** μέσα σε ένα έγγραφο Word και στη συνέχεια **αποθηκεύσετε το docx ως PDF**, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που μετατρέπει ένα αρχείο .docx σε PDF ενώ ενσωματώνει ένα διάγραμμα πίτας, ώστε να μπορείτε να απαντήσετε στο “πώς να προσθέσετε διάγραμμα” χωρίς να ψάχνετε για διάσπαρτα αποσπάσματα.
@@ -197,8 +193,3 @@ private static Chart createPieChart(Document doc, Map<String, Double> data, Stri
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to save word as pdf and create accessible PDF in Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [How to create chart in Word with Java and Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

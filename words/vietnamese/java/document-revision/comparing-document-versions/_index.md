@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So sánh các phiên bản tài liệu
 
 ## Giới thiệu
@@ -27,7 +21,6 @@ Trước khi tìm hiểu mã, hãy đảm bảo rằng bạn đã có mọi th�
 2. Aspose.Words cho Java: Tải xuống [phiên bản mới nhất ở đây](https://releases.aspose.com/words/java/).  
 3. Môi trường phát triển tích hợp (IDE): Sử dụng bất kỳ IDE Java nào bạn thích, chẳng hạn như IntelliJ IDEA hoặc Eclipse.
 4. Giấy phép Aspose: Bạn có thể nhận được [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để có đầy đủ tính năng hoặc khám phá bằng bản dùng thử miễn phí.
-
 
 ## Nhập gói
 
@@ -56,7 +49,6 @@ Trước tiên, bạn cần thiết lập dự án Java của mình với Aspose
 
 2. Mở dự án của bạn trong IDE và đảm bảo rằng thư viện Aspose.Words đã được thêm chính xác vào classpath.
 
-
 ## Bước 2: Tải tài liệu Word
 
 Để so sánh hai tài liệu Word, bạn sẽ cần tải chúng vào ứng dụng của mình bằng cách sử dụng `Document` lớp học.
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`Biến này giữ đường dẫn đến thư mục chứa tài liệu Word của bạn.
 - `DocumentA.doc` Và `DocumentB.doc`: Thay thế những tên này bằng tên tệp thực tế của bạn.
-
 
 ## Bước 3: So sánh các tài liệu
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`: Đếm số lần sửa đổi (khác biệt) giữa các tài liệu.
 - Tùy thuộc vào số lượng, bảng điều khiển sẽ in ra liệu các tài liệu có giống hệt nhau hay không.
 
-
 ## Bước 5: Lưu Tài liệu đã so sánh (Tùy chọn)
 
 Nếu bạn muốn lưu tài liệu đã so sánh cùng với bản sửa đổi, bạn có thể thực hiện dễ dàng.
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - Các `save` phương pháp này ghi những thay đổi vào một tệp mới, giữ nguyên bản sửa đổi.
-
 
 ## Phần kết luận
 
@@ -129,14 +118,3 @@ Không, nhưng bạn có thể khám phá nó bằng một [dùng thử miễn p
 
 ### Điều gì xảy ra với sự khác biệt về định dạng trong quá trình so sánh?  
 Aspose.Words có thể phát hiện và đánh dấu những thay đổi về định dạng là bản sửa đổi, tùy thuộc vào cài đặt của bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

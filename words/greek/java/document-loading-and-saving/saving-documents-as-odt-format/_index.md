@@ -10,12 +10,6 @@ url: /el/java/document-loading-and-saving/saving-documents-as-odt-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save as odt java – Αποθήκευση εγγράφων ως ODT με Aspose.Words
 
 ## Εισαγωγή στην αποθήκευση εγγράφων σε μορφή ODT με Aspose.Words για Java
@@ -123,11 +117,3 @@ doc.save("Your Directory Path" + "WorkingWithOdtSaveOptions.MeasureUnit.odt", sa
 **Τελευταία ενημέρωση:** 2025-12-22  
 **Δοκιμασμένο με:** Aspose.Words για Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

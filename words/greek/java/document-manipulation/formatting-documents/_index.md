@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση εγγράφων στο Aspose.Words για Java
-
 
 ## Εισαγωγή στη μορφοποίηση εγγράφων στο Aspose.Words για Java
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## Σύναψη
 
 Σε αυτό το άρθρο, εξερευνήσαμε διάφορες πτυχές της μορφοποίησης εγγράφων στο Aspose.Words για Java. Οπλισμένοι με αυτές τις γνώσεις, μπορείτε να δημιουργήσετε όμορφα μορφοποιημένα έγγραφα για τις εφαρμογές Java σας. Θυμηθείτε να ανατρέξετε στο [Aspose.Words για τεκμηρίωση Java](https://reference.aspose.com/words/java/) για πιο εμπεριστατωμένη καθοδήγηση.
@@ -190,14 +182,3 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 ### Πώς μπορώ να βελτιστοποιήσω την απόσταση μεταξύ των παραγράφων για ασιατικό κείμενο;
 
 Μπορείτε να βελτιώσετε την απόσταση μεταξύ των παραγράφων για ασιατικό κείμενο προσαρμόζοντας τις σχετικές ρυθμίσεις στο Aspose.Words για Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java onder de knie krijgen: een uitgebreide handleiding voor aangepaste zoom- en weergaveopties
 
 ## Invoering
@@ -243,13 +236,3 @@ Sla uw document met meerdere pagina's op met zichtbare paginagrenzen.
 
 ## Conclusie
 In deze handleiding hebt u geleerd hoe u Aspose.Words voor Java kunt gebruiken om zoomfactoren aan te passen, verschillende zoomtypen in te stellen en visuele elementen zoals achtergrondvormen en paginagrenzen te beheren. Met deze functies kunt u de presentatie van uw documenten programmatisch verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Kördiagram létrehozása az Aspose.Words Java segítségével – Teljes
 url: /hu/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kördiagram létrehozása Aspose.Words Java‑val – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre kördiagramot** programozottan Java‑ban anélkül, hogy alacsony szintű rajzoló API‑kkal kellene küzdened? Nem vagy egyedül. Sok fejlesztőnek gyors vizuális megjelenítésre van szüksége jelentésekhez, műszerfalakhoz vagy automatizált dokumentumokhoz, és az Aspose.Words‑ra támaszkodik, mert elvégzi a nehéz munkát.
@@ -201,8 +197,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hogyan hozzunk létre PDF dokumentumokat az Aspose.Words for Java‑val | Document Processing API](/words/english/java/)
 - [Hogyan adjunk hozzá vízjelet a dokumentumokhoz az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύνδεσμος
 
 ## Εισαγωγή
@@ -89,14 +83,3 @@ builder.InsertHyperlink("Aspose", "https://www.aspose.com", ψευδές);
 
 ### Τι γίνεται αν χρειαστεί να συνδέσω ένα έγγραφο που είναι αποθηκευμένο σε μια υπηρεσία cloud;
 Μπορείτε να δημιουργήσετε σύνδεσμο προς οποιαδήποτε διεύθυνση URL, συμπεριλαμβανομένων εκείνων που παραπέμπουν σε έγγραφα που είναι αποθηκευμένα σε υπηρεσίες cloud, εφόσον η διεύθυνση URL είναι προσβάσιμη.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विशिष्ट दस्तावेज़ पृष्ठों का मुद्रण
-
 
 ## परिचय
 
@@ -107,14 +100,3 @@ doc.print(printOptions);
 ### क्या Java के लिए Aspose.Words का कोई परीक्षण संस्करण उपलब्ध है?
 
 हां, आप वेबसाइट से Aspose.Words for Java का ट्रायल वर्शन डाउनलोड कर सकते हैं। इससे आप लाइब्रेरी की विशेषताओं का पता लगा सकते हैं और लाइसेंस खरीदने से पहले देख सकते हैं कि यह आपकी आवश्यकताओं को पूरा करता है या नहीं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

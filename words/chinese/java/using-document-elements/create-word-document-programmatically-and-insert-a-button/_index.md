@@ -33,10 +33,6 @@ title: 以编程方式创建Word文档并插入按钮
 url: /zh/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 编程创建 Word 文档并插入按钮
 
 如果您需要**编程创建 Word 文档**，Aspose.Words 提供了流畅的 API，允许您添加诸如 CommandButton 的交互式控件。本教程还说明了**如何使用 DocumentBuilder**、**如何保存 Word 文档按钮**以及**如何设置命令按钮标题**，以便按钮在 .docx 文件中呈现出您期望的效果。
@@ -225,8 +221,3 @@ class Program
 - [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

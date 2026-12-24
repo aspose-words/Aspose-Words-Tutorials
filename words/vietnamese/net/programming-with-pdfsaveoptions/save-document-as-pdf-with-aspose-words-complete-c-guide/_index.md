@@ -22,10 +22,6 @@ title: Lưu tài liệu dưới dạng PDF với Aspose.Words – Hướng dẫn
 url: /vi/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng PDF với Aspose.Words – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **lưu tài liệu dưới dạng PDF** nhưng không chắc làm sao để giữ nguyên mọi phông chữ? Bạn không phải là người duy nhất. Trong nhiều dự án doanh nghiệp, các tệp Word chúng ta nhận được tham chiếu tới các phông chữ mà thực tế không được cài đặt trên máy chủ, và quá trình chuyển đổi sẽ âm thầm thay thế chúng.
@@ -228,8 +224,3 @@ Chúng ta vừa đi qua một quy trình **save document as PDF** không chỉ c
 Tóm tắt ngắn gọn: *Tải tệp Word, gắn collection cảnh báo, lưu dưới dạng PDF, sau đó lặp qua các cảnh báo để ghi lại bất kỳ sự thay thế phông chữ nào.*  
 
 Nếu bạn muốn **convert Word to PDF** trong các ngữ cảnh khác, hãy khám phá các tùy chọn nâng cao của Aspose.Words như `PdfSaveOptions` để nén hình ảnh, tuân thủ PDF/A, hoặc ký số kỹ thuật số.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

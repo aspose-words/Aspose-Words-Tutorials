@@ -38,10 +38,6 @@ title: Πώς να αποθηκεύσετε μεταφρασμένο έγγρα�
 url: /el/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε μεταφρασμένο έγγραφο Word σε C# με το Google AI
 
 Αν χρειάζεται να **αποθηκεύσετε μεταφρασμένο έγγραφο Word** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα φορτώσετε ένα υπάρχον .docx, θα στείλετε το κείμενο των παραγράφων του στην υπηρεσία μετάφρασης AI της Google, θα αντικαταστήσετε το αρχικό περιεχόμενο και, τέλος, θα **αποθηκεύσετε το μεταφρασμένο έγγραφο Word** στο δίσκο.
@@ -281,8 +277,3 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 - [How to save Word document with SDT using Aspose.Words in C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

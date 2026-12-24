@@ -22,10 +22,6 @@ title: 문서를 TXT로 저장 – LaTeX로 DOCX를 텍스트로 변환
 url: /ko/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서를 TXT로 저장 – DOCX를 LaTeX로 변환
 
 수식이 포함된 **문서를 txt로 저장**해야 하는 경우가 있나요? 많은 프로젝트—예를 들어 데이터 사이언스 파이프라인이나 정적 사이트 생성기—에서 Word 파일의 순수 텍스트 버전이 필요하고, 동시에 수식이 변환 과정에서 유지되길 원합니다.  
@@ -223,8 +219,3 @@ namespace DocxToTxtConverter
 ## 결론
 
 우리는 **문서를 txt로 저장**, **docx를 txt로 변환**하는 방법을 시연했으며,  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

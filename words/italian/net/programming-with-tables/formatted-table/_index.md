@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabella formattata
 
 ## Introduzione
@@ -183,14 +177,3 @@ Puoi ottenere supporto da [Forum della comunità Aspose](https://forum.aspose.co
 
 ### Posso creare altri tipi di documenti con Aspose.Words per .NET?
 Sì, Aspose.Words per .NET supporta vari formati di documento, tra cui PDF, HTML e TXT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

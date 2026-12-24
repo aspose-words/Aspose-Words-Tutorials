@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Words Java для сохранения XAML-документов фиксированной формы
 
 ## Введение
@@ -228,13 +221,3 @@ try {
 
 **3. Могу ли я использовать Aspose.Words для Java без лицензии?**
 Да, но вы столкнетесь с ограничениями, такими как водяные знаки на документах. Рассмотрите возможность подачи заявления на [временная лицензия](https://purchase.aspose.com/temporary-license/) при необходимости.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

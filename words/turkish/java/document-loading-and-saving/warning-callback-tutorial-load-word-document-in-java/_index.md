@@ -21,10 +21,6 @@ title: Uyarı Geri Çağırma Öğreticisi – Java'da Word Belgesi Yükleme
 url: /tr/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uyarı geri çağırma öğreticisi – Java’da Word Belgesi Yükleme
 
 Ever tried to load a **.docx** file in Java only to see a cryptic warning about missing fonts? You’re not alone. In this **warning callback tutorial**, we’ll walk through a complete, ready‑to‑run example that not only loads a Word document but also captures font‑substitution warnings so you can react to them programmatically.
@@ -222,8 +218,3 @@ Bu fikirleri deneyin, ve gerçek dünyadaki belge iş akışlarında iyi yerleş
 ### Sorularınız mı var?
 
 Aşağıya bir yorum bırakmaktan veya GitHub'ta bana mesaj atmaktan çekinmeyin. Kodlamanız keyifli olsun, ve belgeleriniz her zaman beklediğiniz fontlarla render olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

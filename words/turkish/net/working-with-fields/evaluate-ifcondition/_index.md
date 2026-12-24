@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # IF Koşulunu Değerlendir
 
 ## giriiş
@@ -108,14 +102,3 @@ Evet, ihtiyacınıza göre farklı ifadeler ve karşılaştırmalar belirleyerek
 
 ### Aspose.Words for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 Daha fazla bilgi için şu adresi ziyaret edebilirsiniz: [Aspose.Words Belgeleri](https://reference.aspose.com/words/net/)veya Aspose tarafından sağlanan ek kaynakları ve destek seçeneklerini keşfedin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

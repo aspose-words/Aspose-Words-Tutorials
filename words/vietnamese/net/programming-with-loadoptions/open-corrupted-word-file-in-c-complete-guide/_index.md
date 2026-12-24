@@ -46,10 +46,6 @@ title: Mở tệp Word bị hỏng trong C# – Hướng dẫn đầy đủ
 url: /vi/net/programming-with-loadoptions/open-corrupted-word-file-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở tệp Word bị hỏng trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **mở tệp word bị hỏng** trong một dự án .NET và tự hỏi liệu tệp có thể phục hồi được không? Bạn không phải là người duy nhất—sự hỏng hóc tài liệu xuất hiện thường xuyên hơn bạn nghĩ, đặc biệt khi các tệp di chuyển qua mạng không ổn định hoặc được chỉnh sửa bằng các phiên bản Office cũ.  
@@ -250,15 +246,8 @@ namespace OpenCorruptedWordFileDemo
 
 **Kết quả mong đợi (khi tệp có thể mở được):**
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [cách phục hồi docx – đặt chế độ phục hồi & mở tệp Word bị hỏng](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

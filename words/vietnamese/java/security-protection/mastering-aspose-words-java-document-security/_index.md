@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ bảo mật và tối ưu hóa tài liệu với Aspose.Words Java
 
 ## Giới thiệu
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## Ứng dụng thực tế
 1. **Chia sẻ an toàn các báo cáo bí mật:** Sử dụng bảo vệ bằng mật khẩu để đảm bảo chỉ những nhân viên được ủy quyền mới có thể truy cập vào các báo cáo kinh doanh nhạy cảm.
 2. **Quy trình biên tập cộng tác:** Lưu trữ dữ liệu biên lai định tuyến để có thể xem xét và phê duyệt tài liệu dễ dàng trong cài đặt nhóm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

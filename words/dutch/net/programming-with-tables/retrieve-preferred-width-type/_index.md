@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voorkeursbreedtetype ophalen
 
 ## Invoering
@@ -127,14 +121,3 @@ Deze tutorial behandelt specifiek Word-documenten. Voor andere documenttypen heb
 ### Heb ik een licentie nodig om Aspose.Words voor .NET te gebruiken?
 
 Ja, Aspose.Words voor .NET is een gelicentieerd product. U kunt een gratis proefversie krijgen. [hier](https://releases.aspose.com/) of een tijdelijke licentie [hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Konvertera docx till png – Komplett steg‑för‑steg‑guide
 url: /sv/net/programming-with-imagesaveoptions/convert-docx-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera docx till png – Komplett steg‑för‑steg guide
 
 Har du någonsin behövt **convert docx to png** men varit osäker på vilken API‑anrop du ska använda? Du är inte ensam—många utvecklare stöter på detta problem när de måste generera miniatyrbilder för Word‑rapporter eller bädda in sid‑för‑sid‑bilder i ett webb‑galleri.  
@@ -229,8 +225,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man ställer in DPI vid konvertering av Word till PNG – Komplett C#‑guide](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Hur man konverterar DOCX till PNG i Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

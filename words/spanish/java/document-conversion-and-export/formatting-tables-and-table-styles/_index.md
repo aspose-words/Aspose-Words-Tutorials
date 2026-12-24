@@ -69,10 +69,6 @@ url: /es/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cambiar los bordes en celdas de tabla usando Aspose.Words para Java
 
 ## Introducción
@@ -284,10 +280,3 @@ Ahora dispones de una caja de herramientas completa para **cambiar los bordes** 
 - [Tutoriales de formato y estilos de Aspose.Words Java - Mejora tus documentos](/words/java/formatting-styles/)
 - [Bordes avanzados de documentos con Aspose.Words para Java: Guía completa](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Agregar una marca de agua a un documento usando Aspose.Words para Java](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

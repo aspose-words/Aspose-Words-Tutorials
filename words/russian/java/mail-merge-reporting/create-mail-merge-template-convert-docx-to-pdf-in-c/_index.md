@@ -51,10 +51,6 @@ title: Создать шаблон слияния почты и конверти
 url: /ru/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать шаблон слияния почты и конвертировать DOCX в PDF на C#
 
 Когда‑нибудь задумывались, как **create mail merge template** без того, чтобы тратить часы на макросы Word? Вы не одиноки. В этом руководстве мы пройдёмся по созданию переиспользуемого шаблона слияния, конвертации файла DOCX в PDF и даже обработке целой папки документов за один проход — всё с помощью библиотеки LowCode на C#.
@@ -224,13 +220,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 Объединив всё, получаем минимальный `Program.cs`, демонстрирующий весь процесс от создания шаблона до пакетной генерации PDF:
 
-
-
 ## Связанные руководства
 
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

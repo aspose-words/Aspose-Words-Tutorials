@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İçindeki Metni Yoksay Revizyonları Sil
 
 ## giriiş
@@ -93,15 +87,3 @@ Aspose.Words for .NET, kapsamlı revizyon takibi içerenler de dahil olmak üzer
 
 ### Aspose.Words for .NET için daha fazla kaynak ve desteği nerede bulabilirim?
 Aspose.Words for .NET topluluğundan kapsamlı belgeleri inceleyebilir ve destek alabilirsiniz. [Aspose.Words Forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

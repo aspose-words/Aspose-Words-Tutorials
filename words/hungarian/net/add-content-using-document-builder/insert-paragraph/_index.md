@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása az Aspose.Words segítségével
 Ez a példa bemutatja, hogyan használható az Aspose.Words for .NET könyvtár Word-dokumentumok programozott létrehozásához. A DocumentBuilder osztály használatával testreszabott betűtípus-beállításokkal ellátott stílusos bekezdéseket szúrhat be a dokumentumba. Ez az útmutató végigvezeti Önt minden lépésen, biztosítva, hogy hatékonyan tudjon Word-dokumentumokat létrehozni az alkalmazásaihoz.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-paragraph" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 1. Telepítsd az Aspose.Words könyvtárat:
    - Az Aspose.Words for .NET programot a Visual Studio NuGet csomagkezelőjén keresztül telepítheti:
@@ -46,13 +34,3 @@ Ez a példa bemutatja, hogyan használható az Aspose.Words for .NET könyvtár 
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ संशोधनों पर नज़र रखना और उनका प्रबंधन करना
-
 
 ## परिचय
 
@@ -132,14 +125,3 @@ doc.save("MyDocument_v2.docx");
 ## निष्कर्ष
 
 इस विस्तृत गाइड में, हमने Aspose.Words for Java का उपयोग करके दस्तावेज़ संशोधनों को ट्रैक और प्रबंधित करने का तरीका खोजा है। Aspose.Words for Java की मूल बातें समझने से लेकर संशोधन ट्रैकिंग सक्षम करने और दस्तावेज़ संस्करणों को प्रबंधित करने तक, अब आपके पास अपने प्रोजेक्ट में दस्तावेज़ संशोधन प्रबंधन को प्रभावी ढंग से संभालने का ज्ञान है। Aspose.Words for Java एक शक्तिशाली उपकरण है जो प्रक्रिया को सरल बनाता है, चाहे आप शुरुआती हों या अनुभवी डेवलपर। आज ही इसका उपयोग करना शुरू करें और अपने दस्तावेज़ प्रबंधन कार्यों को सुव्यवस्थित करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

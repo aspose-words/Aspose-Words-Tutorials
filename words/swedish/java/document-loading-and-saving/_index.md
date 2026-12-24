@@ -10,12 +10,6 @@ url: /sv/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara bilder från Word – Dokumentladdning och sparande
 
 Aspose.Words for Java gör det enkelt att **save images from Word**‑dokument samtidigt som det erbjuder kraftfulla laddnings- och sparfunktioner. I den här guiden får du reda på hur du extraherar bilder, laddar olika dokumenttyper och sparar ditt arbete i format som PDF, HTML och mer – allt med tydliga, steg‑för‑steg‑förklaringar.
@@ -236,11 +230,3 @@ Lär dig hur du importerar markdown-filer i Java med skräddarsydda importaltern
 
 ### [Hur du laddar markdown med formatering i Java](./how-to-load-markdown-with-formatting-in-java/)
 Lär dig hur du laddar markdown-filer med formatering i Java med Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Houd de tafel bij elkaar
 
 ## Invoering
@@ -101,14 +95,3 @@ U kunt beginnen met een gratis proefperiode vanaf [hier](https://releases.aspose
 
 ### Kan ik een andere opmaak op de tabel toepassen zonder de tabel te wijzigen?  
 Absoluut! Je kunt je tabel naar wens opmaken en er tegelijkertijd voor zorgen dat deze op één pagina blijft staan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

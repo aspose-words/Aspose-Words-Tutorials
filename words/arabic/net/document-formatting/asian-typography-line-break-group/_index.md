@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مجموعة فواصل الأسطر في الخط الآسيوي في مستند Word
 
 ## مقدمة
@@ -109,15 +103,3 @@ doc.Save(dataDir + "DocumentFormatting.AsianTypographyLineBreakGroup.docx");
 
 ### أين يمكنني العثور على المزيد من الموارد حول Aspose.Words لـ .NET؟
 يمكنك العثور على وثائق شاملة [هنا](https://reference.aspose.com/words/net/)ولأي استفسارات، منتدى الدعم مفيد جدًا [هنا](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

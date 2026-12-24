@@ -71,10 +71,6 @@ title: C#에서 Aspose.Words.AI를 사용하여 Word 파일 요약하는 방법
 url: /ko/net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words.AI를 사용하여 C#에서 Word 파일 요약하는 방법
 
 Word 파일을 **빠르고 신뢰성 있게 요약**해야 한다면, 이 가이드가 정확한 방법을 보여줍니다. Aspose.Words.AI와 OpenAI 요약 엔진을 함께 사용하면, 맞춤형 NLP 코드를 작성하지 않고도 **대용량 문서 AI 요약** 작업을 수행할 수 있습니다.
@@ -324,8 +320,3 @@ A: `options.PreserveNumberedLists = true`를 활성화하면 요약기가 의미
 - [Aspose.Words AI로 Word 문서 요약 – 전체 가이드](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [Aspose.Words AI로 문법 검사 및 Word 문서 요약하기](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
 - [OpenAI를 사용해 C#에서 Word 문서 요약하기](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hogyan töltsünk be docx fájlt és fordítsuk le franciára C#-ban
 url: /hu/net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be docx fájlt és fordítsuk le franciára C#‑ban
 
 Ha **how to load docx** fájlokat kell betölteni és egy másik nyelvre lefordítani, ez az útmutató bemutatja a teljes munkafolyamatot. Látni fogsz egy gyakorlati *translate word document* példát, amely egyetlen C# programmal fut, így a többnyelvű tartalmat az IDE‑d elhagyása nélkül automatizálhatod.
@@ -270,8 +266,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan fordítsuk le a docx-et franciára AI‑val C#‑ban](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [Hogyan töltsük be a DOCX-et C#‑ban – Teljes útmutató](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Hogyan írjuk át a dokumentumot C#‑ban – Betöltés, kinyerés és DOCX szerkesztése](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Bagian di Word
-
 
 ## Perkenalan
 
@@ -138,14 +131,3 @@ Tidak, bagian-bagian tidak dapat ditumpuk satu sama lain. Namun, Anda dapat memi
 ### Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words?
 
 Untuk informasi lebih lanjut, Anda dapat mengunjungi [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/) atau [forum dukungan](https://forum.aspose.com/c/words/8) untuk bantuan dan diskusi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,23 +62,11 @@ og_description: Guía paso a paso para eliminar una serie de datos de un gráfic
 og_image_alt: Guía que muestra cómo eliminar una serie de datos específica de un gráfico de columnas en un Word document usando Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar una serie de gráfico de un Word Document usando Aspose.Words
 Este tutorial muestra cómo crear un Word document, agregar un gráfico de columnas con DocumentBuilder y luego eliminar una serie de datos específica de ese gráfico usando el método ChartSeriesCollection.RemoveAt. Al final, tendrás un documento guardado con la serie no deseada eliminada, lo que te brinda un control preciso sobre el contenido del gráfico directamente desde código .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: El código funciona para cualquier tipo de gráfico que admita una colección
 
 **Q: Si elimino la única serie de un gráfico, ¿el gráfico seguirá guardándose correctamente?**  
 A: Un gráfico sin series sigue siendo un `Shape` válido y se guardará, pero aparecerá vacío en el documento resultante.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

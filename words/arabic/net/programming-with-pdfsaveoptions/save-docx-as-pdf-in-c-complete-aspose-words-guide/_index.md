@@ -22,10 +22,6 @@ title: حفظ DOCX كـ PDF في C# – دليل Aspose.Words الكامل
 url: /ar/net/programming-with-pdfsaveoptions/save-docx-as-pdf-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ DOCX كـ PDF في C# – دليل Aspose.Words الكامل  
 
 هل تساءلت يومًا كيف **save docx as pdf** دون فقدان تفاصيل التخطيط؟ ربما جربت بعض المكتبات، وتعقّبت مع الصور العائمة، وفكرت “يجب أن يكون هناك طريقة أسهل”. الخبر السار هو أن Aspose.Words يجعل العملية كلها سهلة. في هذا الدرس سنستعرض تحويل مستند Word إلى PDF، ونضبط **Aspose PDF save options**، وحتى تصدير الأشكال العائمة كعلامات مضمنة.  
@@ -225,8 +221,3 @@ doc.FirstSection.PageSetup.Orientation = Orientation.Landscape;
 هل أنت مستعد للخطوة التالية؟ جرّب التصدير إلى صيغ أخرى (مثل XPS، HTML) باستخدام خيارات مماثلة، أو استكشف قدرات **PDF conversion** من Aspose لدمج عدة ملفات DOCX في PDF واحد. الاحتمالات لا حصر لها، والأساس الذي بنيناه هنا سيفيدك في جميع مشاريع معالجة المستندات.  
 
 برمجة سعيدة، ولا تتردد في ترك تعليق إذا واجهت مشكلة—فدائمًا هناك حل بديل!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

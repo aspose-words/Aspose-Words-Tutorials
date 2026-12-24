@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till Bidi-markeringar i Word-dokument
 
 ## Introduktion
@@ -98,14 +92,3 @@ I det visade exemplet sparas dokumentet som en textfil. Aspose.Words har dock ä
 
 ### Var kan jag hitta mer information om Aspose.Words för .NET?
 Du kan utforska mer om Aspose.Words för .NET via [Aspose-dokumentation](https://reference.aspose.com/words/net/) och få tillgång till [Supportforum](https://forum.aspose.com/c/words/8) för ytterligare hjälp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

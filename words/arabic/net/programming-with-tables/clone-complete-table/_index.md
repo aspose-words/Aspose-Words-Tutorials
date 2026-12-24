@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ الجدول الكامل
 
 ## مقدمة
@@ -133,14 +127,3 @@ doc.Save(dataDir + "WorkingWithTables.CloneCompleteTable.docx");
 
 ### هل من الممكن استنساخ الجداول من تنسيقات المستندات الأخرى؟
 يدعم Aspose.Words تنسيقات مختلفة، لذا يمكنك استنساخ الجداول من تنسيقات مثل DOC، وDOCX، وRTF، بشرط أن يدعمها Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

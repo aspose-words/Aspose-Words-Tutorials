@@ -48,10 +48,6 @@ title: كيفية تعيين الظل في Aspose.Words – مثال بايثو�
 url: /ar/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين الظل في Aspose.Words – مثال Python
 
 هل تساءلت يومًا **كيف يتم تعيين الظل** على شكل Word دون فتح المستند يدويًا؟ لست وحدك—الكثير من المطورين يواجهون هذه المشكلة عند أتمتة التقارير أو إنشاء قوالب متسقة مع العلامة التجارية. الخبر السار؟ مع Aspose.Words for Python يمكنك تعديل ظل الشكل، الشفافية، الضبابية، والمسافة ببضع أسطر من الشيفرة فقط.
@@ -261,8 +257,3 @@ if __name__ == "__main__":
 
 - [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

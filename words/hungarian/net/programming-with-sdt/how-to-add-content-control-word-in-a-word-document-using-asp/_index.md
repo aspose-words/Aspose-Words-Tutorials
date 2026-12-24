@@ -51,10 +51,6 @@ title: Hogyan adjon hozzá tartalomvezérlőt egy Word dokumentumhoz az Aspose.W
 url: /hu/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá content control word-ot egy Word dokumentumba az Aspose.Words segítségével
 
 Ha **content control word**-ot kell hozzáadnia egy Word fájlhoz, ez a bemutató pontosan megmutatja, hogyan teheti ezt meg az Aspose.Words for .NET könyvtárral. Akár űrlapszerű dokumentumot épít, akár adatbevitel automatizálásán dolgozik, megtanulja, **hogyan hozhat létre content control-t**, amely egy alkalmazott azonosítóját rögzíti egyetlen lépésben.
@@ -153,8 +149,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Tartalom hozzáadása a Document Builder segítségével az Aspose.Words for .NET-ben](/words/english/net/add-content-using-document-builder/)
 - [Combo Box űrlapmező hozzáadása egy Word dokumentumhoz az Aspose.Words for .NET segítségével](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Check Box űrlapmező hozzáadása egy Word dokumentumhoz az Aspose.Words for .NET segítségével](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

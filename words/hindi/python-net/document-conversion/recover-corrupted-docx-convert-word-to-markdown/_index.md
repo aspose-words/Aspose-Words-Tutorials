@@ -24,10 +24,6 @@ title: खराब DOCX को पुनर्प्राप्त करे�
 url: /hi/python/document-conversion/recover-corrupted-docx-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # क्षतिग्रस्त DOCX को पुनर्प्राप्त करें और वर्ड को मार्कडाउन में बदलें
 
 क्या आप कभी **क्षतिग्रस्त docx** फ़ाइलों को पुनर्प्राप्त करने में संघर्ष करते हैं और सोचते हैं कि क्या आप उन्हें साफ़ मार्कडाउन में भी बदल सकते हैं? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया पाइपलाइन में एक बिगड़ा हुआ वर्ड दस्तावेज़ दिखाई देता है, और आपको सामग्री बचानी होती है, चित्र एम्बेड करने होते हैं, और यहाँ तक कि गणित को LaTeX के रूप में निर्यात करना पड़ता है—कभी‑कभी साथ ही PDF/UA संस्करण की भी आवश्यकता होती है।
@@ -206,8 +202,3 @@ VS Code या किसी ब्राउज़र एक्सटेंश�
 अगले कदम? यदि आपको मार्कडाउन के बजाय HTML चाहिए तो `MarkdownSaveOptions` को `HtmlSaveOptions` से बदलें, या एन्क्रिप्शन और डिजिटल सिग्नेचर के लिए `PdfSaveOptions` फ़्लैग्स का अन्वेषण करें। वही पुनर्प्राप्ति मोड `.dotx` और `.rtf` फ़ाइलों के लिए भी काम करता है, इसलिए आप अपने दस्तावेज़‑मरम्मत टूलबॉक्स का दायरा बढ़ा सकते हैं।
 
 क्या आपके पास कोई नया तरीका है—शायद SVG के लिए कस्टम रिसोर्स‑सेविंग कॉलबैक? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

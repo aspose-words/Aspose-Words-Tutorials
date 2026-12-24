@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添加评论
 
 ## 介绍
@@ -121,14 +115,3 @@ Aspose.Words for .NET 是一个强大的 API，使开发人员能够使用 .NET 
 ### 我可以添加对评论的回复吗？
 
 Aspose.Words 允许您使用线程评论，使您能够对现有评论添加回复以进行更详细的讨论。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

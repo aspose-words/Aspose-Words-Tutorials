@@ -54,10 +54,6 @@ title: Java docx vers PDF – Générer un PDF accessible avec Aspose.Words
 url: /fr/java/document-conversion-and-export/java-docx-to-pdf-generate-accessible-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java docx en PDF – Générer un PDF accessible avec Aspose.Words
 
 Vous vous êtes déjà demandé comment **java docx to pdf** tout en conservant un résultat entièrement accessible ? Vous n'êtes pas le seul. De nombreux développeurs doivent convertir des fichiers Word en PDF qui passent les audits d'accessibilité — pensez aux lecteurs d'écran, à la navigation au clavier et à la conformité PDF/UA.  
@@ -232,8 +228,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/english/java/document-converting/using-document-converting/)
 - [Comment enregistrer un document en pdf avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Créer un PDF accessible à partir de DOCX – Guide complet](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

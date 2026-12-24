@@ -34,10 +34,6 @@ title: Wie man ein Diagramm in einem Word‑Dokument mit Python formatiert
 url: /de/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramm in einem Word-Dokument mit Python formatieren
 
 Wenn Sie ein **Diagramm formatieren** in einer Word-Datei benötigen, zeigt Ihnen dieses Tutorial die genauen Schritte. Am Ende der ersten beiden Sätze wissen Sie, wie Sie ein Word-Dokument mit Python laden, ein Diagramm abrufen und einen vordefinierten Diagrammstil anwenden. Diese Lösung funktioniert mit der Aspose.Words for Python-Bibliothek und erfordert keine manuelle Bearbeitung des Dokuments.
@@ -212,8 +208,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Spalten‑Diagramm in ein Word‑Dokument einfügen](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Einfaches Spalten‑Diagramm in ein Word‑Dokument einfügen](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Flächen‑Diagramm in ein Word‑Dokument einfügen](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

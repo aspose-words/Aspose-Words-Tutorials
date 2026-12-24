@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisch aanpassen aan venster
 
 ## Invoering
@@ -109,14 +103,3 @@ Aspose.Words ondersteunt voornamelijk Word-documenten (.docx). Voor andere forma
 
 ### Hoe kan ik een proefversie van Aspose.Words krijgen?  
 U kunt een gratis proefversie downloaden [hier](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

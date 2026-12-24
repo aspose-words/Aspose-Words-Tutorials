@@ -27,10 +27,6 @@ title: 將 docx 另存為 PDF 並使用 Aspose.Words 偵測缺少的字型
 url: /zh-hant/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 pdf 並偵測缺少字型 – 使用 Aspose.Words
 
 是否曾需要 **save docx as pdf**，但擔心最終的 PDF 會悄悄替換掉你沒有的字型？你並不孤單。在許多企業工作流程中，缺字型警告往往決定了報告是專業外觀還是亂碼混亂。
@@ -187,8 +183,3 @@ namespace WordToPdfWithFontTracking
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
 - [將 PDF 另存為 Word 格式（Docx）](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

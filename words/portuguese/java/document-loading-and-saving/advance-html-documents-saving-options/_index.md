@@ -9,12 +9,6 @@ url: /pt/java/document-loading-and-saving/advance-html-documents-saving-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar HTML com Aspose.Words Java: Opções Avançadas
 
 Neste tutorial você descobrirá **como exportar HTML** de documentos Word usando Aspose.Words para Java. Seja para **salvar Word como HTML** para publicação na web ou **converter Word para HTML** para processamento posterior, as opções avançadas de salvamento oferecem controle detalhado sobre a saída. Percorreremos cada opção passo a passo, explicaremos quando usá‑la e mostraremos cenários reais onde essas configurações fazem a diferença.
@@ -248,11 +242,3 @@ R: Use `SaveFormat.MHTML` com `exportCidUrlsForMhtmlResources` para incorporar t
 **Última atualização:** 2025-12-19  
 **Testado com:** Aspose.Words para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

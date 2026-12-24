@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ क्लोन करें
 
 ## परिचय
@@ -124,14 +118,3 @@ Aspose.Words के साथ दस्तावेज़ को क्लोन
 ### मैं .NET के लिए Aspose.Words पर अधिक ट्यूटोरियल कहां पा सकता हूं?
 
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/words/net/) और यह [Aspose सामुदायिक मंच](https://forum.aspose.com/c/words/8) अधिक संसाधनों और सहायता के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herstart lijstnummer
 
 ## Invoering
@@ -129,17 +123,3 @@ Inderdaad! Elk lijstniveau kan zijn eigen opmaakinstellingen hebben, zoals lette
 ### Wat als ik wil doorgaan met de nummering van een eerdere lijst in plaats van opnieuw te beginnen?
 
 Als u wilt doorgaan met nummeren, hoeft u geen kopie van de lijst te maken. U kunt gewoon items aan de oorspronkelijke lijst blijven toevoegen.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

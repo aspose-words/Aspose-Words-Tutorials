@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extension des fonctionnalités des documents avec les extensions Web
-
 
 ## Introduction
 
@@ -122,14 +115,3 @@ Aspose.Words prend en charge différents formats d'enregistrement de documents, 
 ### Existe-t-il un moyen d’optimiser les performances des extensions Web ?
 
 Pour optimiser les performances des extensions Web, minimisez les requêtes externes, utilisez le chargement asynchrone et effectuez des tests approfondis sur différents navigateurs et appareils.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Manipulador de Avisos de Fonte Aspose – Detectar Fontes Ausentes e Pers
 url: /pt/python/document-options-and-settings/aspose-font-warning-handler-detect-missing-fonts-customize-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulador de Avisos de Fonte Aspose – Detectar Fontes Ausentes e Personalizar o Carregamento de Documentos
 
 Já se perguntou como acessar o **Aspose Font Warning Handler** para **detectar fontes ausentes** antes que elas estraguem o layout do seu documento? Neste tutorial, mostraremos como **personalizar o carregamento de documentos** no Aspose.Words usando um manipulador de avisos simples escrito em Python.  
@@ -238,8 +234,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 
 - [Capturar Avisos de Substituição de Fonte em Java com Aspose.Words – Guia Completo](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Dominar o Carregamento de Documentos com Aspose.Words para Python](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

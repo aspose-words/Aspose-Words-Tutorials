@@ -64,23 +64,11 @@ og_description: Lépésről‑lépésre útmutató egy élő dátummező beágya
 og_image_alt: Képernyőkép, amely bemutatja, hogyan szúrjon be egy dinamikus DATE mezőt egy Word dokumentum fejlécébe az Aspose.Words for .NET használatával.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus fejléc dátum beszúrása Word dokumentumba az Aspose.Words for .NET használatával
 Ez az útmutató bemutatja, hogyan használhatók a Document és a DocumentBuilder osztályok az Aspose.Words for .NET-ben egy dinamikus DATE mező beszúrásához a Word dokumentum elsődleges fejlécebe. A hozzáadott mező automatikusan frissül a jelenlegi dátumra minden alkalommal, amikor a dokumentumot megnyitják, biztosítva, hogy a fejléc mindig a legújabb dátumot mutassa. Kövesse a lépésről‑lépésre kódot a mező hozzáadásához és a frissített fájl mentéséhez.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: Cserélje a `HeaderFooterType.HeaderPrimary`-t `HeaderFooterType.HeaderFirst`
 
 **Q: A DATE mező automatikusan frissül, amikor a dokumentumot később megnyitják?**  
 A: A mező csak a `\\@` kapcsolóval van beszúrva, ami azt mondja a Wordnek, hogy minden frissítéskor (például a fájl megnyitásakor vagy a Ctrl+Alt+F9 megnyomásakor) a jelenlegi dátumot jelenítse meg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

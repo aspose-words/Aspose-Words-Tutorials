@@ -25,10 +25,6 @@ title: Come impostare la risoluzione quando si salva Word in Markdown
 url: /it/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la risoluzione quando si salva Word come Markdown
 
 Ti sei mai chiesto **come impostare la risoluzione** per le immagini che compaiono in un file Markdown generato da un documento Word? Non sei il solo. Molti sviluppatori incontrano un problema quando le immagini matematiche rasterizzate di default appaiono sfocate, soprattutto su schermi ad alta DPI.  
@@ -179,8 +175,3 @@ Pronto per il passo successivo? Prova a combinare questo approccio con Aspose.PD
 Se hai trovato utile questa guida, metti una stella su GitHub, condividila con i colleghi o lascia un commento qui sotto con i tuoi consigli. Buon coding!  
 
 ![Esempio di impostazione della risoluzione](resolution.png "Come impostare la risoluzione quando si salva Word come Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

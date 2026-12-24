@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الخط الأفقي في مستند Word
 
 ## مقدمة
@@ -105,15 +99,3 @@ Aspose.Words for .NET هي مكتبة قوية للعمل مع مستندات Wo
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Words لـ .NET؟
 للحصول على الدعم والمشاركة المجتمعية، قم بزيارة [منتدى Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

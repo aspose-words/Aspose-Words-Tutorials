@@ -22,10 +22,6 @@ title: Word를 PNG로 변환할 때 DPI 설정 방법 – 완전한 C# 가이드
 url: /ko/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set DPI When Converting Word to PNG – Complete C# Guide
 
 Ever wondered **how to set DPI** while you’re converting a Word document to PNG? Maybe you need crisp screenshots for a presentation, or you’re generating printable assets that must look sharp at 300 dpi. Either way, you’re in the right spot. In this tutorial we’ll walk through converting a multi‑page `.docx` to high‑resolution PNG images using Aspose.Words, and we’ll show you exactly how to set image resolution so the output isn’t blurry.
@@ -223,8 +219,3 @@ Next steps? Try experimenting with different DPI values, switch to separate‑fi
 Happy coding, and may your PNGs always be razor‑sharp! 
 
 ![Word를 PNG로 변환할 때 DPI 설정 방법 – 예시 출력](/images/how-to-set-dpi-word-to-png.png "DPI 설정 방법")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

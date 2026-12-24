@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 고정 형식 XAML 문서 저장을 위한 Aspose.Words Java 마스터링
 
 ## 소개
@@ -228,13 +221,3 @@ try {
 
 **3. 라이선스 없이 Aspose.Words for Java를 사용할 수 있나요?**
 네, 하지만 문서에 워터마크가 표시되는 등의 제한이 있을 수 있습니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 필요하다면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

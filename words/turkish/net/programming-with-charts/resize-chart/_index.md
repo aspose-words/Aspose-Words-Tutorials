@@ -78,23 +78,11 @@ og_description: Belgeyi A4'e değiştirdikten sonra grafiği otomatik yeniden bo
 og_image_alt: Aspose.Words for .NET kullanarak A4 boyutunda bir Word belgesine sığacak şekilde otomatik yeniden boyutlandırılmış bir sütun grafiğini gösteren ekran görüntüsü
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Word'de Sayfa Boyutunu Değiştirirken Grafiği Orantılı Olarak Yeniden Boyutlandırma
 Bu öğreticide, bir Word belgesine sütun grafiği ekleme, belgenin sayfa boyutunu A4'e değiştirme ve grafiğin yeni sayfa genişliğine orantılı kalacak şekilde otomatik olarak yeniden boyutlandırılmasını gösterir. Adımları izleyerek, grafiğin boyutlarını manuel ölçeklendirme yapmadan ayarladığını ve farklı sayfa formatlarında tutarlı bir yerleşim sağladığını göreceksiniz.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -137,12 +125,3 @@ A: `if (chartContainer.HasChart)` kontrolü, grafik bulunmadığında kodun `Wid
 
 **Q: 80 % ölçekleme faktörünü farklı bir değere değiştirebilir miyim?**  
 A: Kesinlikle—`0.8` çarpanını istediğiniz herhangi bir oranla değiştirin; geri kalan yeniden boyutlandırma mantığı hâlâ orijinal en‑boy oranını koruyacaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

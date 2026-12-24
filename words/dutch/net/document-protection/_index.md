@@ -7,12 +7,6 @@
 "weight": 1430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-documentbeveiliging
 
 De handleidingen voor documentbeveiliging van Aspose.Words voor .NET bieden een stapsgewijze handleiding voor het beveiligen van uw Word-documenten met robuuste beveiligingsfuncties. Deze handleidingen leren u hoe u wachtwoorden op documenten toepast, inhoud beveiligt met specifieke machtigingen, bewerking en wijziging beperkt en digitale handtekeningen toevoegt om de integriteit van documenten te waarborgen.
@@ -32,14 +26,3 @@ De Aspose.Words-tutorials voor .NET-documentbeveiliging begeleiden u door prakti
 | [Bescherming verkrijgen Type in Word-document](./get-protection-type/) | Leer hoe u het beveiligingstype van Word-documenten kunt controleren met Aspose.Words voor .NET. Inclusief stapsgewijze handleiding, codevoorbeelden en veelgestelde vragen. |
 | [Alleen-lezenbeveiliging in Word-document](./read-only-protection/) | Leer hoe u uw Word-documenten kunt beveiligen met alleen-lezenbeveiliging met Aspose.Words voor .NET. Volg onze stapsgewijze handleiding. |
 | [Verwijder de beperking Alleen-lezen](./remove-read-only-restriction/) Verwijder eenvoudig leesbeperkingen uit Word-documenten met Aspose.Words voor .NET met onze gedetailleerde, stapsgewijze handleiding. Perfect voor ontwikkelaars. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

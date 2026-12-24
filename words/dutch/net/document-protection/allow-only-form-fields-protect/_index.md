@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alleen formuliervelden beveiligen in Word-document
 
 ## Invoering
@@ -107,15 +101,3 @@ Als u een onjuist wachtwoord gebruikt, blijft het document beveiligd en worden d
 
 ###	 Kan ik programmatisch controleren of een document beveiligd is?  
 Ja, u kunt de `doc.ProtectionType` eigenschap om de beveiligingsstatus van een document te controleren.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

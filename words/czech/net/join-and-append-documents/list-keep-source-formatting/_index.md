@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seznam Zachovat formátování zdroje
 
 ## Zavedení
@@ -94,14 +88,3 @@ Aspose.Words poskytuje efektivní API pro manipulaci s dokumenty, optimalizovan�
 
 ### Kde najdu další příklady a dokumentaci?
 Další příklady a podrobnou dokumentaci si můžete prohlédnout na [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

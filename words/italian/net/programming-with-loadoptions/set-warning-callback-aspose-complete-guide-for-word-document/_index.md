@@ -49,10 +49,6 @@ title: Imposta callback di avviso Aspose – Guida completa al caricamento di do
 url: /it/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set warning callback aspose – Guida completa per il caricamento di documenti Word
 
 Ti sei mai chiesto come **set warning callback aspose** per non perdere mai più un avviso di sostituzione dei font? Non sei solo. Quando un DOCX fa riferimento a un font che non è installato, Aspose.Words lo sostituisce silenziosamente, e senza un callback adeguato potresti non accorgerti che qualcosa è cambiato.
@@ -286,8 +282,3 @@ Provalo con i tuoi file DOCX, modifica i `FontSettings` e osserva la console che
 
 - [Catturare gli avvisi di sostituzione dei font in Java con Aspose.Words – Guida completa](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Come impostare LoadOptions in Aspose.Words per Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

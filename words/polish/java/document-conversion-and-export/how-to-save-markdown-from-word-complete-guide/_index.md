@@ -24,10 +24,6 @@ title: Jak zapisać Markdown z Worda – kompletny przewodnik
 url: /pl/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Markdown z Worda – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak zapisać markdown** bezpośrednio z pliku Word, nie tracąc przy tym równań ani obrazów? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy próbują przenieść bogatą zawartość Worda do lekkiego przepływu pracy w Markdown. Dobra wiadomość? Dzięki kilku liniom Java i bibliotece Aspose.Words możesz wyeksportować `.docx` do `.md`, przekształcić każdy obiekt Office Math w czysty LaTeX i nawet określić rozdzielczość obrazów osadzonych w dokumencie.
@@ -186,8 +182,3 @@ Omówiliśmy **jak zapisać markdown** z dokumentu Word przy użyciu Java i Aspo
 Kolejne kroki? Spróbuj zintegrować ten fragment kodu z zadaniem CI/CD, które automatycznie konwertuje dokumentację przechowywaną jako pliki Word do źródła Markdown Twojej witryny. Albo poeksperymentuj z innymi formatami eksportu — HTML, PDF lub nawet zwykły tekst — zamieniając `MarkdownSaveOptions` na odpowiednią klasę. Elastyczność Aspose.Words pozwala utrzymać jedyne źródło prawdy (plik Word) i publikować na wielu platformach.
 
 Masz pytania dotyczące przypadków brzegowych lub chcesz podzielić się, jak dostosowałeś rozdzielczość obrazów? Dodaj komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

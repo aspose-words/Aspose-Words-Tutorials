@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meta znaky ve vyhledávacím vzoru
 
 ## Zavedení
@@ -122,14 +116,3 @@ Dočasné povolení můžete získat od [zde](https://purchase.aspose.com/tempor
 
 ### Kde najdu podrobnější dokumentaci k Aspose.Words pro .NET?
 Komplexní dokumentaci naleznete na [Stránka s dokumentací k Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

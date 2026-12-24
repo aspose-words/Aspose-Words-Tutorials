@@ -22,10 +22,6 @@ title: สร้างตัวเลือกการโหลดใน Java �
 url: /th/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Load Options ใน Java – ตรวจจับฟอนต์ที่หายไปและวิธีโหลด DOCX
 
 เคยสงสัยไหมว่า **การสร้าง load options** ที่ไม่เพียงแค่อ่านไฟล์ DOCX แต่ยังบอกคุณเมื่อฟอนต์หายไป? คุณไม่ได้เป็นคนเดียว ฟอนต์ที่หายไปสามารถทำให้เอกสารที่จัดรูปแบบอย่างสมบูรณ์กลายเป็นข้อความที่อ่านไม่ออก และการจับได้ตั้งแต่แรกจะช่วยประหยัดเวลาการดีบักหลายชั่วโมง ในบทแนะนำนี้เราจะเดินผ่านขั้นตอนที่แน่นอนเพื่อ **ตรวจจับฟอนต์ที่หายไป** พร้อมแสดงให้คุณเห็น **วิธีโหลดไฟล์ DOCX** ด้วย callback คำเตือนที่กำหนดเอง
@@ -177,8 +173,3 @@ DOCX loaded – you can now work with it.
 เราได้แสดงวิธี **สร้าง load options** ใน Java ตั้งค่า callback ที่ **ตรวจจับฟอนต์ที่หายไป** และสุดท้าย **โหลดไฟล์ DOCX** อย่างปลอดภัย ด้วยเพียงสามขั้นตอนสั้น ๆ คุณจะได้แพทเทิร์นที่นำกลับมาใช้ได้ในโปรเจกต์ Aspose.Words ใด ๆ
 
 มีคำถามเกี่ยวกับรูปแบบไฟล์อื่นหรืออยากให้ช่วยปรับ callback ให้เหมาะกับสภาพแวดล้อมของคุณ? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

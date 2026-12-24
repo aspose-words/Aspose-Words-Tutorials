@@ -53,10 +53,6 @@ title: Rechthoekvorm toevoegen en vormen groeperen in Java
 url: /nl/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekvorm toevoegen en vormen groeperen in Java
 
 Als je een **rechthoekvorm** aan een Word‑document wilt toevoegen met Java, leidt deze gids je stap voor stap door het proces. Je leert ook hoe je **de vormgrootte instelt**, **meerdere vormen groepeert**, en **een vorm aan een groep toevoegt** zonder de IDE te verlaten.
@@ -240,8 +236,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Rechthoekvorm invoegen in Java – Groeperen en positioneren van vormen](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [Hoe ellips‑ en rechthoekvormen te maken en in te voegen binnen een groepsvorm in een Word‑document met Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Rechthoekvorm maken in een Word‑document met Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

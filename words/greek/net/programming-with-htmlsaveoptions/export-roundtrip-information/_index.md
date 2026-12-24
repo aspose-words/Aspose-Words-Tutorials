@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή πληροφοριών μετ' επιστροφής
 
 ## Εισαγωγή
@@ -91,14 +85,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.ExportRoundtripInformation.html",
 
 ### Είναι δυνατόν να διατηρηθεί η μορφοποίηση κατά τη μετατροπή εγγράφων Word σε HTML;
 Ναι, χρησιμοποιώντας την ιδιότητα ExportRoundtripInformation στο HtmlSaveOptions, μπορείτε να διατηρήσετε όλη τη μορφοποίηση κατά τη μετατροπή.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

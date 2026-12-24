@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra fältuppdateringskulturkälla
 
 ## Introduktion
@@ -104,14 +98,3 @@ Ja, du kan ställa in `FieldUpdateCultureSource` till `FieldUpdateCultureSource.
 
 ### Hur formaterar jag datum i ett annat mönster?
 Du kan ändra datumformatmönstret i `InsertField` metoden genom att modifiera `\\@` växlingsvärde.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Word opslaan als PDF met Aspose.Words – Stapsgewijze handleiding
 url: /nl/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als PDF met Aspose.Words – Complete Tutorial
 
 Heb je je ooit afgevraagd hoe je **Word als PDF kunt opslaan** zonder de lay-out van zwevende afbeeldingen of grafieken te verliezen? Je bent niet de enige. Veel ontwikkelaars lopen vast wanneer een DOCX vormen bevat die plotseling verplaatsen in de resulterende PDF.  
@@ -181,8 +177,3 @@ Voel je vrij om te experimenteren: vervang `ExportFloatingShapesAsInlineTag` doo
 ### Veel plezier met coderen!
 
 Als je tijdens het **save Word as PDF**-proces tegen vreemde problemen aanloopt, laat dan een reactie achter. Ik help je graag verder. En onthoud—zodra je dit snippet onder de knie hebt, wordt het converteren van tientallen DOCX‑bestanden naar perfecte PDF’s een fluitje van een cent. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

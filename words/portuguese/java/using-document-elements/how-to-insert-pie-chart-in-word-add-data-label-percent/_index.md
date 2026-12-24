@@ -36,10 +36,6 @@ title: como inserir gráfico de pizza no Word – adicionar percentual ao rótul
 url: /pt/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como inserir gráfico de pizza no Word – adicionar rótulo de dados percentual
 
 Já se perguntou **como inserir gráfico de pizza** em um documento Word sem lutar com a interface? Você não está sozinho. Em muitos cenários de relatórios você precisa *adicionar gráfico de pizza ao Word* e, mais importante, **exibir porcentagem no gráfico de pizza** para que os leitores compreendam instantaneamente a distribuição dos dados.
@@ -208,8 +204,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Inserir gráfico de colunas no Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Inserir gráfico de área no documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Inserir um gráfico de bolhas no Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

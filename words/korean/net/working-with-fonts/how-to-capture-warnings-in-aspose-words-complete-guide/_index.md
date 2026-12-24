@@ -20,10 +20,6 @@ title: Aspose.Words에서 경고를 캡처하는 방법 – 완전 가이드
 url: /ko/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words에서 경고 캡처하는 방법 – 완전 가이드
 
 Aspose.Words가 문서를 로드할 때 나타나는 **경고를 캡처하는 방법**이 궁금하셨나요? 실제 프로젝트에서는 글꼴 대체 알림, 사용 중단된 기능 메모, 심지어 보안 관련 메시지도 자주 보게 됩니다. 이를 무시하는 것은 앞유리가 깨진 채로 운전하는 것과 같습니다—목적지는 도달할 수 있어도 언제 문제가 발생할지 전혀 알 수 없습니다.
@@ -266,8 +262,3 @@ public class HtmlWarningHandler : IWarningCallback
 다음 단계는 `Console.WriteLine` 호출을 Serilog 같은 구조화 로거로 교체하거나, Application Insights에 경고를 푸시해 실시간 모니터링을 구현해 보는 것입니다. 또한 로드 후 문서 내용을 검사해야 한다면 `DocumentVisitor` 패턴을 탐색해 보세요.
 
 다른 경고 유형이나 글꼴 임베딩 전략에 대한 질문이 있으면 아래 댓글에 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

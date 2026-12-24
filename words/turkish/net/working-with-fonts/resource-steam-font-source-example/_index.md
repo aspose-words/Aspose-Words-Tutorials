@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaynak Steam Yazı Tipi Kaynak Örneği
 
 ## giriiş
@@ -117,15 +111,3 @@ Ziyaret edin [Aspose.Words destek forumu](https://forum.aspose.com/c/words/8) ya
 ### S5: Aspose.Words için geçici lisans almak mümkün mü?
 
 Evet, geçici bir lisans alabilirsiniz. [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

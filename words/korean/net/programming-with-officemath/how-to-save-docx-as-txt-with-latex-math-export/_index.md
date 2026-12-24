@@ -22,10 +22,6 @@ title: LaTeX 수식 내보내기를 사용하여 DOCX를 TXT로 저장하는 방
 url: /ko/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX 수식 내보내기로 DOCX를 TXT로 저장하는 방법
 
 DOCX 파일을 수학 수식은 읽을 수 있는 상태로 **plain‑text** 로 저장하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—버전 관리나 검색 인덱싱을 위해 Word 문서의 가벼운 `.txt` 버전이 필요할 때 많은 개발자들이 이 문제에 부딪힙니다.  
@@ -189,8 +185,3 @@ class DocxToTxtConverter
 - 다른 Aspose.Words 내보내기 형식(HTML, PDF)을 살펴보고 이미지와 스타일을 어떻게 처리하는지 확인하세요.  
 
 코드를 자유롭게 수정하고, 댓글에 팁을 공유하며, 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

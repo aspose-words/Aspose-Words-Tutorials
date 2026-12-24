@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 웹 확장을 사용하여 문서 기능 확장
-
 
 ## 소개
 
@@ -122,14 +115,3 @@ Aspose.Words는 DOCX, PDF, HTML 등 다양한 문서 저장 형식을 지원합�
 ### 웹 확장 프로그램의 성능을 최적화할 방법이 있나요?
 
 웹 확장 프로그램의 성능을 최적화하려면 외부 요청을 최소화하고 비동기 로딩을 사용하고 다양한 브라우저와 장치에서 철저한 테스트를 수행하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

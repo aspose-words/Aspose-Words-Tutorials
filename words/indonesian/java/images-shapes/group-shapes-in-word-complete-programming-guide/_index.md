@@ -50,10 +50,6 @@ title: Mengelompokkan bentuk di Word – panduan pemrograman lengkap
 url: /id/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelompokkan bentuk di Word – panduan pemrograman lengkap
 
 Jika Anda perlu **mengelompokkan bentuk di Word**, tutorial ini akan memandu Anda melalui seluruh proses dengan Java dan Aspose.Words. Anda akan belajar cara **membuat dokumen Word kosong**, **membuat rectangle shape**, **mengatur dimensi bentuk**, dan akhirnya **mengelompokkan beberapa bentuk** sehingga mereka berperilaku sebagai satu objek.
@@ -230,8 +226,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Menggunakan Bentuk Dokumen di Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Membuat Dokumen Word Java – Menambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Membuat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

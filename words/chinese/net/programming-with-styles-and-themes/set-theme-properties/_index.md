@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中设置主题属性
 
 ## 介绍
@@ -98,14 +92,3 @@ doc.Save("StyledDocument.docx");
 
 ### 如果我遇到问题，有哪些支持选项？  
 Aspose 提供 [支持论坛](https://forum.aspose.com/c/words/8) 您可以在这里获得社区和 Aspose 团队的帮助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

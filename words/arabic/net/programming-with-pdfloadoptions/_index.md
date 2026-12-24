@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Pdfloadoptions
 
 تُعد دروس Aspose.Words لـ .NET حول معالجة الكلمات باستخدام PDFLoadOptions موردًا قيّمًا للمطورين الذين يستخدمون ملفات PDF في تطبيقاتهم. توفر هذه الدروس نظرة عامة مفصلة حول استخدام فئة PDFLoadOptions لتخصيص تحميل ملفات PDF.
@@ -26,14 +20,3 @@
 | --- | --- |
 | [تحميل ملف PDF مشفر](./load-encrypted-pdf/) تعلم كيفية تحميل ملفات PDF المشفرة باستخدام Aspose.Words for .NET من خلال دليلنا التعليمي خطوة بخطوة. أتقن تشفير وفك تشفير ملفات PDF في وقت قصير.
 | [تحميل نطاق الصفحات لملف PDF](./load-page-range-of-pdf/) تعلّم كيفية تحميل نطاقات صفحات محددة من ملف PDF باستخدام Aspose.Words لـ .NET في هذا البرنامج التعليمي الشامل خطوة بخطوة. مثالي لمطوري .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

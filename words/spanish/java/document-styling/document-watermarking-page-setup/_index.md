@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marca de agua del documento y configuración de página
 
 ## Introducción
@@ -149,14 +143,3 @@ Puede centrar el texto en el encabezado o pie de página utilizando el método s
 En esta completa guía, hemos explorado el arte de las marcas de agua y la configuración de páginas en documentos con Aspose.Words para Java. Con los fragmentos de código fuente y la información proporcionada, ahora cuenta con las herramientas para manipular y dar formato a sus documentos con precisión. Aspose.Words para Java le permite crear documentos profesionales con su marca, adaptados a sus especificaciones exactas.
 
 Dominar la manipulación de documentos es una habilidad valiosa para los desarrolladores, y Aspose.Words para Java es tu compañero de confianza en este proceso. ¡Empieza a crear documentos impresionantes hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

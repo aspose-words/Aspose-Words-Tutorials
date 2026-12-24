@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập định dạng ô bảng
 
 ## Giới thiệu
@@ -132,14 +126,3 @@ Có, bạn có thể thay đổi căn chỉnh văn bản bằng cách sử dụn
 
 ### Có cách nào để thêm đường viền vào các ô của bảng không?
 Có, bạn có thể thêm đường viền vào các ô của bảng bằng cách thiết lập `Borders` tài sản của `CellFormat` lớp học.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

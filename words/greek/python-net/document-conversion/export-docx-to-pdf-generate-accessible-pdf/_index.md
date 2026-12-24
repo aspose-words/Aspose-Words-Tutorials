@@ -34,10 +34,6 @@ title: Εξαγωγή docx σε pdf – δημιουργία προσβάσιμ�
 url: /el/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # εξαγωγή docx σε pdf – δημιουργία προσβάσιμου PDF
 
 Αν χρειάζεστε **export docx to pdf** και θέλετε να διατηρήσετε το έγγραφο πλήρως προσβάσιμο, αυτός ο οδηγός παρέχει μια ολοκληρωμένη λύση. Θα μάθετε πώς να δημιουργήσετε ένα προσβάσιμο PDF που συμμορφώνεται με PDF/A‑1a και PDF/UA, εξασφαλίζοντας την προσβασιμότητα από Word σε PDF για χρήστες αναγνώστης οθόνης.
@@ -149,8 +145,3 @@ print(f"Accessible PDF saved to {output_path}")
 
 - [Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρης Οδηγός](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Δημιουργία Προσβάσιμου PDF σε C# – Tutorial Προσβασιμότητας PDF](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

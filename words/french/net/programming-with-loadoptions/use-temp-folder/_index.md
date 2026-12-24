@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliser le dossier temporaire dans un document Word
 
 ## Introduction
@@ -86,14 +80,3 @@ Oui, cela peut améliorer considérablement les performances en déchargeant une
 
 ### Où puis-je trouver plus d'informations sur Aspose.Words pour .NET ?
 Vous pouvez vous référer à la [documentation](https://reference.aspose.com/words/net/) pour plus de détails et d'exemples.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: إدراج صورة في Word – دليل Aspose.Words خطوة بخطو
 url: /ar/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج صورة في Word – دليل Aspose.Words خطوة بخطوة
 
 هل تساءلت يومًا **كيفية إدراج صورة في Word** مع الحفاظ على نظافة الملف؟ ربما تحتاج إلى شعار يجب أن يبقى مخفيًا ما لم يكشف عنه شخص ما صراحة. في هذا الدرس سنُظهر لك بالضبط ذلك — كيفية إدراج صورة في مستند Word ثم إخفاء الشكل بحيث لا يملأ التخطيط.  
@@ -211,7 +207,6 @@ public class InsertAndHideImage {
     public static void main(String
 ```
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -219,8 +214,3 @@ public class InsertAndHideImage {
 - [إدراج صورة داخلية في مستند Word](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [إدراج صورة عائمة في مستند Word](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [إدراج أشكال في مستندات Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

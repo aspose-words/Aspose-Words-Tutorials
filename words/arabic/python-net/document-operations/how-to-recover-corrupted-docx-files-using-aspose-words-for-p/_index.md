@@ -54,10 +54,6 @@ title: كيفية استعادة ملفات docx التالفة باستخدام
 url: /ar/python/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملفات docx التالفة باستخدام Aspose.Words للـ Python
 
 إذا كنت بحاجة إلى **كيفية استعادة ملفات docx التالفة**، فإن هذا الدليل يوضح حلاً كاملاً وجاهزًا للإنتاج. باستخدام Aspose.Words للـ Python يمكنك فتح ملف .docx تالف، وإصلاح المشكلات الهيكلية تلقائيًا، ثم تصدير المستند النظيف إلى كل من Markdown و PDF مع الحفاظ على المعادلات والفقرات الفارغة وعلامات إمكانية الوصول دون تغيير.
@@ -208,8 +204,3 @@ Recovery complete. Files saved to YOUR_DIRECTORY.
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 - [كيفية استعادة docx – ضبط وضع الاستعادة وفتح ملفات Word التالفة](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng định dạng Markdown trong tài liệu Word
-
 
 Trong thế giới kỹ thuật số ngày nay, khả năng tích hợp liền mạch các công nghệ khác nhau là rất quan trọng. Khi nói đến xử lý văn bản, Microsoft Word là lựa chọn phổ biến, trong khi Markdown đã thu hút được sự chú ý vì tính đơn giản và linh hoạt của nó. Nhưng nếu bạn có thể kết hợp cả hai thì sao? Đó là lúc Aspose.Words for Python phát huy tác dụng. API mạnh mẽ này cho phép bạn tận dụng định dạng Markdown trong các tài liệu Word, mở ra một thế giới khả năng để tạo nội dung động và hấp dẫn về mặt hình ảnh. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách đạt được sự tích hợp này bằng cách sử dụng Aspose.Words for Python. Vì vậy, hãy thắt dây an toàn khi chúng ta bắt đầu hành trình kỳ diệu của Markdown trong Word!
 
@@ -125,14 +118,3 @@ Có, Aspose.Words hỗ trợ lưu tài liệu ở nhiều định dạng khác n
 ### Tôi có thể truy cập tài liệu về Aspose.Words for Python ở đâu?
 
 Bạn có thể tìm thấy tài liệu và tham khảo toàn diện tại [Tài liệu tham khảo API Aspose.Words cho Python](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

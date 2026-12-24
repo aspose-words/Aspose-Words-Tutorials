@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vertikální kotva
 
 ## Zavedení
@@ -111,14 +105,3 @@ Rozhodně! Stačí použít `TextBoxAnchor.Center` pro svislou centrování text
 
 ### Kde najdu více informací o Aspose.Words pro .NET?
 Podívejte se na [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/) pro více informací a návodů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

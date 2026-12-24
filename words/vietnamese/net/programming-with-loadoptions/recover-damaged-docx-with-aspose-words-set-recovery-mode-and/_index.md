@@ -26,10 +26,6 @@ title: Khôi phục tệp docx bị hỏng với Aspose.Words – đặt chế �
 url: /vi/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recover damaged docx – Hướng dẫn đầy đủ về Chế độ Khôi phục của Aspose.Words
 
 Bạn đã bao giờ gặp phải một tệp **recover damaged docx** không mở được không? Bạn không phải là người duy nhất—các tài liệu Word bị hỏng xuất hiện thường xuyên hơn chúng ta mong muốn, đặc biệt sau các lần tắt máy đột ngột hoặc lỗi mạng. Tin tốt là gì? Với Aspose.Words, bạn có thể **recover damaged docx** chỉ trong vài dòng mã C#, và bạn sẽ nhanh chóng quay lại chỉnh sửa.
@@ -196,8 +192,3 @@ Bước tiếp theo? Hãy thử đổi định dạng đầu ra sang PDF, khám 
 Chúc lập trình vui vẻ, và mong các tài liệu của bạn luôn sẵn sàng!
 
 ![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

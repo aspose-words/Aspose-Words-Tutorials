@@ -37,10 +37,6 @@ title: Tworzenie podsumowania AI w C# – przewodnik krok po kroku
 url: /pl/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie podsumowania AI w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć podsumowanie AI** dużego pliku Word, ten tutorial pokaże Ci dokładnie, jak to zrobić w C# i przy użyciu GroupDocs AI SDK. Nauczysz się, jak **podsumować zawartość dokumentu Word**, **ustawić klucz API OpenAI** oraz **zautomatyzować podsumowywanie dokumentów** w powtarzalnych przepływach pracy.
@@ -255,8 +251,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Utwórz dokument Word przy użyciu Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Utwórz dokument Word z tabelą treści w .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

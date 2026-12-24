@@ -25,10 +25,6 @@ title: πώς να χρησιμοποιήσετε το aspose – Μετατρο
 url: /el/net/programming-with-markdownsaveoptions/how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να χρησιμοποιήσετε το aspose – Μετατροπή DOCX σε Markdown με εξισώσεις LaTeX
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το aspose** για να μετατρέψετε ένα αρχείο Word σε καθαρό Markdown; Ίσως έχετε κολλήσει σε ένα .docx γεμάτο εξισώσεις, και η μόνη επιλογή εξαγωγής που βλέπετε είναι ένα άσχημο PNG. Αυτό είναι ένα συχνό πρόβλημα, ειδικά όταν χρειάζεστε το αποτέλεσμα να είναι ελεγχόμενο από έκδοση ή να τροφοδοτείται σε static‑site generator.
@@ -230,8 +226,3 @@ class Program
 Καλή κωδικοποίηση, και ας αποδίδει πάντα όμορφα το Markdown σας!  
 
 ![πώς να χρησιμοποιήσετε το aspose για μετατροπή docx σε markdown](/images/aspose-markdown-conversion.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

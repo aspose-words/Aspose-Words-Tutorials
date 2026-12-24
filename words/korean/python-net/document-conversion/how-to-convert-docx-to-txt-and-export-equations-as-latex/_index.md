@@ -34,10 +34,6 @@ title: docx를 txt로 변환하고 수식을 LaTeX로 내보내는 방법
 url: /ko/python/document-conversion/how-to-convert-docx-to-txt-and-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 변환하고 수식을 LaTeX로 내보내는 방법
 
 docx를 **변환**하고 모든 수식을 LaTeX 형식으로 유지해야 한다면, 이 가이드는 전체 과정을 단계별로 안내합니다. **Word에서 텍스트 추출** 방법, 저장 옵션 구성, 그리고 최종적으로 **Word를 txt로 저장**하면서 깨끗한 LaTeX 마크업을 적용하는 방법을 배울 수 있습니다.
@@ -203,8 +199,3 @@ Feel free to adapt the script to your workflow, experiment with different encodi
 - [docx를 txt로 변환하고 Word 수식을 LaTeX로 내보내기 – 완전 가이드](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [docx를 txt로 저장 – Python으로 Word Math을 LaTeX로 내보내기](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [docx를 txt로 저장 – Word 수식 내보내기 완전 가이드](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

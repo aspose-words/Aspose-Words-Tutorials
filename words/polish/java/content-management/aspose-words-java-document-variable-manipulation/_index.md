@@ -71,10 +71,6 @@ url: /pl/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć szablon faktury przy użyciu Aspose.Words dla Javy
 
 W tym samouczku **utworzysz szablon faktury** i nauczysz się **manipulować zmiennymi dokumentu** przy użyciu Aspose.Words dla Javy. Niezależnie od tego, czy budujesz system rozliczeniowy, generujesz dynamiczne raporty, czy automatyzujesz tworzenie umów, opanowanie kolekcji zmiennych pozwala szybko i niezawodnie wstawiać spersonalizowane dane do dokumentów Word.
@@ -249,12 +245,3 @@ O: Tak – połącz manipulację zmiennymi z przetwarzaniem wsadowym i odpowiedn
 - [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Javy](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Mistrzowska manipulacja tabelami w dokumentach Word przy użyciu Aspose.Words dla Javy: Kompletny przewodnik](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Automatyzacja podpisywania dokumentów w Javie z Aspose.Words: Kompletny przewodnik](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

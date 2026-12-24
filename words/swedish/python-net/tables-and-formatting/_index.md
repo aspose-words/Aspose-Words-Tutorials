@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabeller och formatering
-
-
 
 ## Introduktion till tabeller och formatering i Aspose.Words Handledningar
 
@@ -48,13 +40,3 @@ Lär dig hur du skapar och formaterar vattenstämplar i dokument med Aspose.Word
 Lär dig hur du optimerar tabeller för datapresentation i Word-dokument med Aspose.Words för Python. Förbättra läsbarhet och visuell attraktionskraft med steg-för-steg-vägledning och exempel på källkod.
 ### [Dokumenttabellformat och formatering](./document-table-styles-formatting/)
 Lär dig hur du utformar och formaterar dokumenttabeller med Aspose.Words för Python. Skapa, anpassa och exportera tabeller med steg-för-steg-guider och kodexempel. Förbättra dina dokumentpresentationer idag! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

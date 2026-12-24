@@ -66,10 +66,6 @@ title: Créer un document Word avec un contrôle de contenu texte brut
 url: /fr/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word avec un contrôle de contenu texte brut
 
 Si vous devez **créer un document Word** contenant une zone modifiable par l'utilisateur, un contrôle de contenu texte brut est l'approche la plus fiable. Ce tutoriel montre exactement comment insérer une balise de document structuré (SDT), définir un texte de substitution, et enregistrer le résultat sous forme de **docx avec texte de substitution**. Vous verrez un exemple complet et exécutable en Java qui fonctionne avec Aspose.Words for Java 23.8.
@@ -231,8 +227,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d'ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Comment créer des documents PDF avec Aspose.Words for Java | API de traitement de documents](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

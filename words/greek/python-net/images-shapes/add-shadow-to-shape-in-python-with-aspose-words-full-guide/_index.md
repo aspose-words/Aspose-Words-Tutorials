@@ -45,10 +45,6 @@ title: Προσθήκη Σκιάς σε Σχήμα σε Python με το Aspose.
 url: /el/python/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Σκιάς σε Σχήμα σε Python με Aspose.Words – Πλήρης Οδηγός
 
 Η προσθήκη σκιάς σε σχήμα σε ένα έγγραφο Word χρησιμοποιώντας το Aspose.Words για Python είναι πιο εύκολη απ' ό,τι νομίζετε. Αν ποτέ αναρωτηθήκατε **πώς να ορίσετε την απόσταση σκιάς** ή **πώς να προσθέσετε σκιά σε σχήμα** για ένα επαγγελματικό αποτέλεσμα, αυτός ο οδηγός σας καλύπτει.
@@ -234,8 +230,3 @@ print(f"PDF with shape shadow saved at: {output_path}")
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

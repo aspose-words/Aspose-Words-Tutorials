@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok mappáinak alapértelmezett példányának beállítása
 
 ## Bevezetés
@@ -100,14 +94,3 @@ A beállítással `FontSettings` helyesen, és biztosítva a betűtípusok elér
 
 ### Mi történik, ha a betűtípus nem található a megadott mappában?
 Az Aspose.Words egy tartalék betűtípust fog használni, ha a megadott betűtípus nem található.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

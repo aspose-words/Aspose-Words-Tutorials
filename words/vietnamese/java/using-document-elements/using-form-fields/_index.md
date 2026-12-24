@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng trường biểu mẫu trong Aspose.Words cho Java
-
 
 Trong thời đại kỹ thuật số ngày nay, tự động hóa và thao tác tài liệu là những khía cạnh quan trọng của phát triển phần mềm. Aspose.Words for Java cung cấp giải pháp mạnh mẽ để làm việc với các tài liệu Word theo chương trình. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình sử dụng trường biểu mẫu trong Aspose.Words for Java. Trường biểu mẫu rất cần thiết để tạo tài liệu tương tác, nơi người dùng có thể nhập dữ liệu hoặc thực hiện lựa chọn.
 
@@ -106,15 +99,3 @@ Aspose.Words for Java đơn giản hóa việc làm việc với các trường 
    Để được hỗ trợ và trợ giúp, hãy truy cập [Diễn đàn Aspose.Words](https://forum.aspose.com/).
 
 Bắt đầu với Aspose.Words for Java và khám phá tiềm năng tạo ra các tài liệu Word động và tương tác. Chúc bạn viết mã vui vẻ!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

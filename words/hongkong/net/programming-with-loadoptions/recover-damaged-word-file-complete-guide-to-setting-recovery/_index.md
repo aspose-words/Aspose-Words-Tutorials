@@ -40,10 +40,6 @@ title: 恢復損毀的 Word 檔案 – 完整設定復原模式指南
 url: /zh-hant/net/programming-with-loadoptions/recover-damaged-word-file-complete-guide-to-setting-recovery/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 復原損壞的 Word 檔案 – 設定復原模式完整指南
 
 有沒有打開過 **Word** 檔案卻因為檔案損毀而無法載入？這種情況並不罕見——不論是程式當機、網路同步失敗，或是惡作劇的巨集，都可能導致 **recover damaged word file**。好消息是，只要使用正確的復原模式，通常可以在不需要手動修復的情況下把文件重新喚回。
@@ -256,14 +252,8 @@ A: 結合 `RecoveryMode.Fast`，再於載入後使用過濾器移除 `NodeType.S
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技巧緊密相關，能幫助你進一步掌握 API 功能，並探索在專案中實作的其他方式。
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

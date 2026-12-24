@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer une bordure de contour
 
 ## Introduction
@@ -138,14 +132,3 @@ Absolument ! Vous pouvez utiliser n'importe quelle couleur disponible dans le `S
 
 ### Comment centrer la table horizontalement ?  
 Le `table.Alignment = TableAlignment.Center;` la ligne dans le code centre le tableau horizontalement sur la page.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

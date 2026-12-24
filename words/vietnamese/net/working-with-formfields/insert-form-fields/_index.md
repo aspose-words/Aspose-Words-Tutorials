@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn trường biểu mẫu
 
 ## Giới thiệu
@@ -41,7 +35,6 @@ Bây giờ, chúng ta hãy cùng tìm hiểu từng bước để chèn trườn
 ## Bước 1: Tạo một tài liệu mới
 
 Trước tiên, bạn cần tạo một tài liệu Word mới. Tài liệu này sẽ đóng vai trò là canvas để thêm các trường biểu mẫu của bạn.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Có, Aspose.Words for .NET hỗ trợ nhiều loại trường biểu mẫu, bao
 ### Tôi có thể dùng thử Aspose.Words cho .NET như thế nào trước khi mua?
 
 Bạn có thể tải xuống bản dùng thử miễn phí từ [đây](https://releases.aspose.com/) và yêu cầu giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

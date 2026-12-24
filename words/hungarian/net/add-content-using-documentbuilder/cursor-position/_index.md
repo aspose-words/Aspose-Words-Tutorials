@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kurzor pozíciója a Word dokumentumban
 
 ## Bevezetés
@@ -145,15 +139,3 @@ Igen, az Aspose.Words teljes mértékben kompatibilis a .NET Core-ral, lehetőv�
 ### Hol találom az Aspose.Words dokumentációját?
 
 Az Aspose.Words for .NET átfogó dokumentációját itt találja: [itt](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

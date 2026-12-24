@@ -21,10 +21,6 @@ title: DOCXをテキストとして保存する方法 – 数式エクスポー�
 url: /ja/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCXの保存方法 – DOCXをTXTに変換し、数式をエクスポートする完全ガイド
 
 埋め込まれた数式を失うことなく、クリーンで検索可能なテキストファイルとして **how to save docx** を保存したいと思ったことはありませんか？コンテンツを検索インデックスや機械学習パイプラインに投入したり、単にWord文書からプレーンテキストをすばやく取得したい場合に役立ちます。私の経験では、Office Math オブジェクトを扱い、LaTeX としてエクスポートするオプションを提供する専用ライブラリを使用するのが最も簡単です。
@@ -222,8 +218,3 @@ A: コアロジックを `foreach (string file in Directory.GetFiles(folder, "*.
 3. 他のエンコーディング（UTF‑8、UTF‑16）で **convert docx to txt** が必要な場合は、Aspose.Words の `SaveFormat` 列挙型を調べてみてください。
 
 質問や解決できない難しい DOCX ファイルがありますか？下にコメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

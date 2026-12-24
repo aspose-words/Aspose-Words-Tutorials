@@ -57,10 +57,6 @@ title: Ein leeres Word‑Dokument mit einer versteckten Ellipsenform erstellen �
 url: /de/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines leeren Word-Dokuments mit einer versteckten Ellipsenform – Vollständige C#‑Anleitung
 
 Haben Sie jemals ein **leeres Word‑Dokument** erstellen und darin eine Form verstecken müssen? Vielleicht generieren Sie eine Vorlage, bei der bestimmte Marker erst später sichtbar werden sollen. In diesem Tutorial zeigen wir Ihnen genau **wie man eine Form versteckt**, wie man ein **verstecktes Objekt erstellt** und sogar wie man eine **Ellipsenform erstellt** mit Aspose.Words für .NET. Am Ende haben Sie ein sofort ausführbares C#‑Snippet, das eine DOCX‑Datei mit einer unsichtbaren Ellipse erzeugt.
@@ -224,13 +220,7 @@ Wenn Sie auf ein Problem stoßen oder Ideen haben, dieses Muster zu erweitern, h
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

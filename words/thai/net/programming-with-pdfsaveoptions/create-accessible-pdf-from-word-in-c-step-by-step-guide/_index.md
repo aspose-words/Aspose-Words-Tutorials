@@ -22,10 +22,6 @@ title: สร้าง PDF ที่เข้าถึงได้จาก Word
 url: /th/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้จาก Word ด้วย C# – คู่มือฉบับสมบูรณ์
 
 ต้องการ **สร้าง PDF ที่เข้าถึงได้** จากไฟล์ Word หรือไม่? ในบทแนะนำนี้เราจะแสดงวิธี **แปลง Word เป็น pdf** ด้วย Aspose.Words พร้อมปฏิบัติตามมาตรฐานการเข้าถึง PDF/UA‑1 อย่างเคร่งครัด ไม่ว่าคุณจะสร้างพอร์ทัลที่เน้นการปฏิบัติตามกฎระเบียบหรือเพียงต้องการให้ผู้ใช้ทุกคนอ่านเอกสารของคุณ ขั้นตอนต่อไปนี้จะพาคุณจาก .docx ไปสู่ PDF ที่มีแท็กครบถ้วนในไม่กี่บรรทัดของ C#.
@@ -198,8 +194,3 @@ pdfSaveOptions.FontEmbeddingMode = FontEmbeddingMode.EmbedAll;
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ โปรดแชร์ แสดงความคิดเห็นพร้อมเคล็ดลับของคุณ หรือสำรวจบทแนะนำ Aspose.Words อื่น ๆ เกี่ยวกับ **saving Word as PDF**, **PDF/UA validation**, และ **document automation** ขอให้สนุกกับการเขียนโค้ดและสร้างเอกสารที่เข้าถึงได้จริง!
 
 ![ตัวอย่างการสร้าง PDF ที่เข้าถึงได้](image-placeholder.png "ตัวอย่างการสร้าง PDF ที่เข้าถึงได้")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

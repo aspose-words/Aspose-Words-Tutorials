@@ -44,10 +44,6 @@ title: معالجة استبدال الخطوط في Aspose.Words – دليل �
 url: /ar/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة استبدال الخطوط في Aspose.Words – دليل برمجة كامل
 
 هل تساءلت يوماً كيف **تتعامل مع استبدال الخطوط** عندما يشير مستند Word إلى خط غير مثبت على الخادم؟ لست وحدك. في العديد من التطبيقات الواقعية—مثل مولّدات الفواتير أو خدمات التقارير الآلية—تسبب الخطوط المفقودة استبدالات صامتة تُفسد التخطيط.  
@@ -264,8 +260,3 @@ public class DocumentController : ControllerBase
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

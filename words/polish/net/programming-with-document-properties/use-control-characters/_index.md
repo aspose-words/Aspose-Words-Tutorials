@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj znaków kontrolnych
 
 ## Wstęp
@@ -125,15 +119,3 @@ Podstawowa znajomość języka C# będzie pomocna, jednak biblioteka została za
 
 ### Gdzie mogę znaleźć więcej informacji lub uzyskać pomoc?
 Sprawdź [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/) lub odwiedź [forum wsparcia](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Documentpagina's als miniaturen weergeven met Aspose.Words voor Java
 
 ## Invoering
@@ -215,13 +208,3 @@ A3: Ja, door renderinghints in te stellen, zoals anti-aliasing voor tekst, en do
 
 **Vraag 4: Wat zijn enkele veelvoorkomende problemen bij het weergeven van documenten?**
 A4: Veelvoorkomende problemen zijn onder andere onjuiste documentpaden, onvoldoende rechten of geheugenbeperkingen. Zorg ervoor dat uw omgeving correct is geconfigureerd voor optimale prestaties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

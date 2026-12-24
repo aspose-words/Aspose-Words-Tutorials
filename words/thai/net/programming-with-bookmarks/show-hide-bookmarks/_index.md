@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แสดงซ่อนบุ๊กมาร์กในเอกสาร Word
 
 ## การแนะนำ
@@ -158,9 +154,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีการ�
 
 ### ฉันจะรับการสนับสนุนได้อย่างไรหากฉันประสบปัญหา
  คุณสามารถรับการสนับสนุนจากชุมชน Aspose[ที่นี่](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

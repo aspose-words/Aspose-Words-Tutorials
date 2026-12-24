@@ -51,10 +51,6 @@ title: Группировать фигуры в Word и добавить пря�
 url: /ru/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Группировка фигур в Word и добавление прямоугольника с Aspose.Words
 
 Если вам нужно **группировать фигуры в Word** при программном добавлении прямоугольника, это руководство предоставляет готовое решение, готовое к запуску. Вы увидите, как вставить группу фигур, добавить прямоугольник, задать размер фигуры и, наконец, сохранить документ, чтобы сразу увидеть результат.
@@ -201,8 +197,3 @@ public class GroupShapesExample {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

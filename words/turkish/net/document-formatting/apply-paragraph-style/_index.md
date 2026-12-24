@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Paragraf Stili Uygula
 
 ## giriiş
@@ -109,15 +103,3 @@ Evet, Aspose.Words for .NET, VB.NET, F# vb. gibi tüm .NET dilleriyle uyumludur.
 ### Aspose.Words for .NET için ücretsiz deneme sürümü mevcut mu?
 
 Evet, ücretsiz deneme alabilirsiniz [Burada](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

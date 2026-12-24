@@ -38,10 +38,6 @@ title: Jak utworzyć pusty dokument Word z kontrolą zawartości tekstu zwykłeg
 url: /pl/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć pusty dokument Word z kontrolą treści tekstu zwykłego w C#
 
 Jeśli potrzebujesz **utworzyć pusty dokument Word** programowo, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Korzystając z Aspose.Words dla .NET możesz rozpocząć od pustego pliku, wstawić kontrolę StructuredDocumentTag (SDT) typu plain‑text, nadać jej tytuł i dodać przydatny placeholder — wszystko w kilku linijkach C#.
@@ -174,11 +170,6 @@ Teraz, gdy wiesz **jak wstawiać kontrolki** i **dodawać placeholder do tagu**,
 * Utwórz nowy dokument Word i wstaw kontrolkę treści w C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 * Utwórz dokument Word programowo – dodaj kontrolkę treści i placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 * Jak dodać kontrolkę treści i utworzyć dokument Word z Aspose – kompletny](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

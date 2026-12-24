@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Structured Document Tags (SDT) di Aspose.Words untuk Java
-
 
 ## Pengantar Penggunaan Structured Document Tags (SDT) di Aspose.Words untuk Java
 
@@ -248,14 +241,3 @@ Ya, Anda dapat mengikat SDT ke data XML khusus, yang memungkinkan pembuatan kont
 ### Apa itu Bagian Berulang dalam SDT?
 
 Bagian Berulang dalam SDT memungkinkan Anda membuat tabel dengan data dinamis, di mana baris dapat diulang berdasarkan data XML yang dipetakan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

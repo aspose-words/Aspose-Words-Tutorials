@@ -7,12 +7,6 @@
 "weight": 1410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام السمات والأنماط في مستند Word
 
 تُعدّ دروس Aspose.Words لـ .NET حول استخدام السمات والأنماط في مستندات Word موردًا ممتازًا لتعلم كيفية التعامل مع الأنماط والأنماط في مستندات Word. تُرشدك هذه الدروس المُفصّلة خطوة بخطوة خلال جوانب مُختلفة، مثل إنشاء الأنماط وتطبيقها وتعديلها، بالإضافة إلى استخدام السمات المُحددة مسبقًا. ستتعلم أيضًا كيفية تخصيص الأنماط والأنماط من خلال تعديل خصائص مثل الخط والحجم واللون والحدود وغيرها.
@@ -29,14 +23,3 @@
 | [الحصول على خصائص سمة المستند في Word](./get-theme-properties/) اكتشف كيفية الوصول إلى خصائص سمات المستندات وإدارتها في Word باستخدام Aspose.Words لـ .NET. تعلم كيفية استرجاع الخطوط والألوان من خلال دليلنا. |
 | [تعيين خصائص السمة في مستند Word](./set-theme-properties/) | تعرّف على كيفية ضبط خصائص السمات في مستندات Word باستخدام Aspose.Words لـ .NET. اتبع دليلنا خطوة بخطوة لتخصيص الخطوط والألوان بسهولة. |
 | [إدراج فاصل نمط المستند في Word](./insert-style-separator/) | تعرّف على كيفية إدراج فاصل أنماط المستندات في Word باستخدام Aspose.Words لـ .NET. يقدم هذا الدليل إرشادات ونصائح لإدارة أنماط المستندات. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

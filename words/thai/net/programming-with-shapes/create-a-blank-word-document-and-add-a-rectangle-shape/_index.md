@@ -53,10 +53,6 @@ title: สร้างเอกสาร Word ว่างและเพิ่�
 url: /th/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ว่างและเพิ่มรูปสี่เหลี่ยมผืนผ้า
 
 หากคุณต้องการสร้าง **เอกสาร Word ว่าง** ที่ยังมีรูปทรงที่คุณไม่ต้องการให้แสดงในเลย์เอาต์ คู่มือนี้จะแสดงวิธีทำอย่างละเอียดด้วย Aspose.Words สำหรับ .NET คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งสร้างเอกสารใหม่ เพิ่มรูปสี่เหลี่ยมผืนผ้า ซ่อนรูปนั้น และบันทึกไฟล์—โดยไม่ต้องใช้เครื่องมือเพิ่มเติม
@@ -228,9 +224,3 @@ rectangle.GetShapeRenderer().GetShapeXml()
 ## สิ่งต่อไปที่คุณควรเรียนรู้
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณเอง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

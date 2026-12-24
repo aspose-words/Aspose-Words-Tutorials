@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liệt kê các nút con
 
 ## Giới thiệu
@@ -111,15 +105,3 @@ Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc xin gi�
 
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Ghé thăm [Aspose.Words cho tài liệu API .NET](https://reference.aspose.com/words/net/) để biết thêm ví dụ và tài liệu chi tiết.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

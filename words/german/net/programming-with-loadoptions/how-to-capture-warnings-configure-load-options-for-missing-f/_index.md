@@ -24,10 +24,6 @@ title: Warnungen erfassen – Ladeoptionen für fehlende Schriftarten konfigurie
 url: /de/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Warnungen erfasst – Load‑Optionen für fehlende Schriften konfigurieren
 
 Haben Sie sich schon einmal gefragt, **wie man Warnungen** erfasst, die auftauchen, wenn ein Dokument versucht, eine Schrift zu verwenden, die nicht installiert ist? Das ist ein Szenario, das vielen Entwicklern, die mit Word‑Processing‑Bibliotheken arbeiten, Schwierigkeiten bereitet, besonders wenn Sie **fehlende Schriften** erkennen müssen, bevor sie Ihre PDF‑Export‑Pipeline zum Absturz bringen.  
@@ -230,8 +226,3 @@ Integrieren Sie diese Logik in Ihre PDF‑Konvertierungspipeline, fügen Sie ben
 - **Automatisieren Sie Tests** – Schreiben Sie Unit‑Tests, die Dokumente mit bekannten fehlenden Schriften laden und prüfen, dass die Warnungsliste die erwarteten Meldungen enthält.  
 
 Wenn Sie auf Probleme stoßen oder Verbesserungsvorschläge haben, hinterlassen Sie gern einen Kommentar. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Jak přidat ActiveX a vložit koláčový graf do dokumentu Word
 url: /cs/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat ActiveX a vložit koláčový graf do dokumentu Word
 
 Pokud potřebujete **jak přidat ActiveX** ovládací prvky a vložit graf do dokumentu Word, tento tutoriál vám ukáže kompletní, spustitelné řešení. Pomocí Aspose.Words můžete umístit ActiveX **CommandButton**, vytvořit koláčový graf, „explodovat“ výsek pro zdůraznění a nakonec **uložit jako DOCX** během několika řádků C#.
@@ -211,8 +207,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

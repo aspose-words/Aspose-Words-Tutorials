@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cifrado y descifrado de documentos
 
 ¡Por supuesto! Aquí tienes una guía paso a paso sobre cómo cifrar y descifrar documentos con Aspose.Words para Java.
@@ -110,13 +104,3 @@ Es importante recordar que el cifrado de documentos es una medida de seguridad v
 Si sigue los pasos descritos en este tutorial, podrá mejorar la seguridad de sus aplicaciones Java y proteger la información confidencial de sus documentos de manera eficaz.
 
 Aspose.Words para Java simplifica el proceso de manipulación y seguridad de documentos, permitiendo a los desarrolladores crear aplicaciones sólidas que satisfagan sus necesidades de procesamiento de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

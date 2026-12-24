@@ -22,10 +22,6 @@ title: Atur callback peringatan di C# – Panduan Lengkap Penanganan Font
 url: /id/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set warning callback in C# – Panduan Lengkap Penanganan Font
 
 Pernahkah Anda perlu **set warning callback** saat memuat dokumen Word dan bertanya‑tanya bagaimana cara *configure default font* pada saat yang sama? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti generator laporan otomatis atau pipeline konversi dokumen—font yang hilang dapat secara diam‑diam merusak tata letak, dan satu‑satunya cara untuk menangkap masalah tersebut adalah dengan **monitor font changes** melalui sebuah warning callback.
@@ -238,8 +234,3 @@ Siap ke level berikutnya? Coba gabungkan pendekatan ini dengan:
 - **Parallel document processing** dimana setiap thread memiliki `LoadOptions`‑nya sendiri untuk menghindari konflik.
 
 Silakan bereksperimen, sesuaikan kode dengan arsitektur Anda, dan bagikan temuan di kolom komentar. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 로컬 LLM을 사용하여 C#에서 문법 검사하는 방법
 url: /ko/net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 로컬 LLM을 사용한 C# 문법 검사 방법
 
 Word 문서를 C# 프로젝트를 떠나지 않고 **문법을 검사하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 끊임없이 “채팅봇을 구동하는 동일한 코드로 교정 작업을 자동화할 수 있을까?”라고 묻습니다. 짧은 대답은 예입니다. DOCX를 로드하고 텍스트를 추출한 뒤 로컬에 호스팅된 대형 언어 모델(LLM)에 전달하면 즉시 문법 교정을 받고, 다듬어진 결과를 바로 파일에 다시 쓸 수 있습니다.
@@ -259,8 +255,3 @@ Word에서 `output.docx` 를 열면 동일한 내용이지만, 구두점, 주어
 ## 전문가 팁 및 모범 사례
 
 - **Cache the client**: 동일한 `HttpClient` 인스턴스를 재사용하면
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

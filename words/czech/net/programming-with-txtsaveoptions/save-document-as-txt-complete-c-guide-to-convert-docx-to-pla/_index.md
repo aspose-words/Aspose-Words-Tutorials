@@ -23,10 +23,6 @@ title: Uložte dokument jako TXT – Kompletní průvodce C# pro převod DOCX na
 url: /cs/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu jako TXT – Kompletní průvodce C# pro převod DOCX na prostý text
 
 Už jste někdy potřebovali **save document as txt**, ale nebyli jste si jisti, jak zachovat ty otravné rovnice? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží **convert docx to txt**, protože vestavěná funkce Wordu „Uložit jako“ buď zkazí matematiku, nebo ji úplně vynechá.  
@@ -183,8 +179,3 @@ Dále můžete zkusit nasadit vygenerované soubory `.txt` do generátoru static
 Máte další otázky ohledně konverze dokumentů, licencování nebo dávkového zpracování? Zanechte komentář níže a šťastné programování! 
 
 ![Screenshot of the C# code saving a DOCX as TXT](/images/save-document-as-txt.png "save document as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

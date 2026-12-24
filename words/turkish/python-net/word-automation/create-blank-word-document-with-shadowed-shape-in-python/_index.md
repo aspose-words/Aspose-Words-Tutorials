@@ -37,10 +37,6 @@ title: Python ile gölgeli şekilli boş Word belgesi oluştur
 url: /tr/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da gölgeli şekilli boş Word belgesi oluşturma
 
 Eğer **boş Word belgesi oluşturmak** ve özel bir grafik eklemek istiyorsanız, bu rehber tam size göre. **Word'e şekil eklemeyi**, bir **dış gölge şekli** uygulamayı ve sonunda **Python kullanarak PDF olarak kaydetmeyi** adım adım göstereceğiz.
@@ -193,8 +189,3 @@ Kodlamanın tadını çıkarın!
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Word'den PDF oluştur – Aspose.Words ile Tam Python Rehberi](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

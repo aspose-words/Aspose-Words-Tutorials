@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment renommer les champs de fusion de mots avec Aspose.Words pour Java : Guide du développeur
 
 ## Introduction
@@ -221,13 +214,3 @@ Renommer les champs de fusion dans les documents Word avec Aspose.Words pour Jav
 - **Soutien**: [Obtenir de l'aide](https://forum.aspose.com/c/words/10)
 
 En suivant ce tutoriel, vous serez parfaitement équipé pour renommer les champs de fusion dans vos documents Word avec Aspose.Words pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des sections et de la mise en page des documents
 
 Dans le domaine de la manipulation de documents, Aspose.Words pour Python est un outil puissant pour gérer facilement les sections et la mise en page de vos documents. Ce tutoriel vous guidera à travers les étapes essentielles de l'utilisation de l'API Python Aspose.Words pour manipuler les sections de documents, modifier la mise en page et optimiser votre flux de travail.
@@ -108,14 +102,3 @@ Vous pouvez utiliser le `Shape` Classe permettant d'ajouter des images aux en-t�
 
 ### Où puis-je télécharger la dernière version d'Aspose.Words pour Python ?
 Vous pouvez télécharger la dernière version d'Aspose.Words pour Python à partir du [Page de publication d'Aspose.Words](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-charts/insert-bubble-chart/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Bubble Chart In Word Document
 
 ## Introduction
@@ -115,14 +108,3 @@ You can get a free trial from the [website](https://releases.aspose.com/). This 
 ### Where can I find more tutorials and support for Aspose.Words for .NET?
 
 For more tutorials and support, visit the [Aspose.Words support forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

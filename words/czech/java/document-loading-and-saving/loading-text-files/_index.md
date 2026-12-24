@@ -9,12 +9,6 @@ url: /cs/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit směr a načíst textové soubory pomocí Aspose.Words pro Java
 
 ## Úvod do načítání textových souborů pomocí Aspose.Words pro Java
@@ -240,11 +234,3 @@ Nyní máte kompletní sadu nástrojů pro **načtení txt souborů**, **detekci
 **Poslední aktualizace:** 2025-12-27  
 **Testováno s:** Aspose.Words for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

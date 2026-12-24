@@ -21,10 +21,6 @@ title: c# 워드 문서 로드 – 누락된 글꼴 감지 및 처리
 url: /ko/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Detect & Handle Missing Fonts
 
 완벽하게 포맷된 보고서가 글꼴이 없어서 엉망이 된 경험이 있나요? 당신만 그런 것이 아닙니다. 누락된 글꼴은 조용히 문제를 일으켜 보고서가 깨진 듯 보이게 만들 수 있습니다.  
@@ -203,8 +199,3 @@ class Program
 - **Integration with ASP.NET Core:** Word 파일을 받아 감지 루틴을 실행하고 JSON 보고서를 반환하는 API 엔드포인트를 제공합니다.
 
 이 아이디어들을 직접 구현해 보세요. 여러분은 팀 내에서 신뢰할 수 있는 문서 렌더링 전문가가 될 것입니다. 즐거운 코딩 되시고, 글꼴이 항상 찾아지길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kloning Dokumen Word
 
 ## Perkenalan
@@ -124,14 +118,3 @@ Meskipun Anda dapat menggunakan Aspose.Words untuk .NET dengan uji coba gratis, 
 ### Di mana saya dapat menemukan lebih banyak tutorial tentang Aspose.Words untuk .NET?
 
 Lihat di sini [dokumentasi](https://reference.aspose.com/words/net/) dan [Forum komunitas Aspose](https://forum.aspose.com/c/words/8) untuk mendapatkan lebih banyak sumber daya dan dukungan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /nl/java/document-operations/aspose-words-java-handling-exceptions-formats/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifieer digitale handtekening en behandel uitzonderingen & formaten met Aspose.Words for Java
 
 ## Introductie
@@ -255,11 +249,3 @@ Elke afbeelding wordt opgeslagen met een opeenvolgende bestandsnaam en de juiste
 **Laatst bijgewerkt:** 2026-02-06  
 **Getest met:** Aspose.Words 25.3 for Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

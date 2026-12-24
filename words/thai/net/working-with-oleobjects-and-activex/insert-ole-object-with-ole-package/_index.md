@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกวัตถุ Ole ใน Word ด้วยแพ็คเกจ Ole
 
 ## การแนะนำ
@@ -110,14 +104,3 @@ doc.Save(dataDir + "WorkingWithOleObjectsAndActiveX.InsertOleObjectWithOlePackag
 
 ### ฉันสามารถแก้ไขวัตถุ OLE ที่ฝังไว้ในเอกสาร Word ได้หรือไม่
 ไม่ คุณไม่สามารถแก้ไขวัตถุ OLE โดยตรงภายใน Word ได้ คุณต้องเปิดวัตถุนั้นในแอปพลิเคชันดั้งเดิม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

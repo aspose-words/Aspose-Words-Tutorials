@@ -53,10 +53,6 @@ title: Hur man redigerar diagram i ett Word‑dokument med Java
 url: /sv/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man redigerar diagram i ett Word‑dokument med Java
 
 Om du behöver **redigera diagram** i en Word‑fil, visar den här guiden de exakta stegen. Du kommer att lära dig hur du uppdaterar diagraminställningar, aktiverar diagramrutnät, ändrar diagramalternativ och slutligen **sparar det uppdaterade dokumentet** utan att förlora någon formatering.
@@ -274,8 +270,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hur man sparar dokument som PDF med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Ställ in standardalternativ för datamärkningar i ett diagram](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

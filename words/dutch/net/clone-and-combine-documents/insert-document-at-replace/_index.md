@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document invoegen bij vervangen
 
 ## Invoering
@@ -177,14 +171,3 @@ U kunt ondersteuning krijgen door de [Aspose.Words forum](https://forum.aspose.c
 
 ### Kan ik de opmaak van het ingevoegde document behouden?
 Ja, de `NodeImporter` Met de klasse kunt u opgeven hoe opmaak wordt verwerkt bij het importeren van knooppunten van het ene document naar het andere.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort alla avsnitt
 
 ## Introduktion
@@ -81,14 +75,3 @@ Ja, du kan få support från Aspose-communityn [här](https://forum.aspose.com/c
 
 ### Vad händer om jag behöver ett tillfälligt körkort?
 Du kan få en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

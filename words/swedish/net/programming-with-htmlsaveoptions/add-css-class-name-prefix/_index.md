@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till prefix för CSS-klassnamn
 
 ## Introduktion
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Slutligen, låt oss spara dokumentet som en HTML-fil med våra konfigurerade alternativ.
 
-
 Ange sökvägen för HTML-filen och spara dokumentet.
 
 ```csharp
@@ -135,14 +128,3 @@ Absolut! Du kan spara dokumentet till en ström genom att skicka stream-objektet
 
 ### Hur får jag support om jag stöter på problem?
 Du kan få stöd från [Aspose-forumet](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

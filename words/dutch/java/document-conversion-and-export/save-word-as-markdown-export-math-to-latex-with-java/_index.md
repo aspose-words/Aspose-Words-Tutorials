@@ -50,10 +50,6 @@ title: Word opslaan als markdown – Exporteer wiskunde naar LaTeX met Java
 url: /nl/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan van Word als markdown – Export Math to LaTeX with Java
 
 Heb je ooit **word als markdown opslaan** moeten, maar was je bang dat je vergelijkingen een warboel zouden worden? Je bent niet de enige. In deze gids lopen we stap voor stap door **hoe je wiskunde exporteert** vanuit een `.docx`‑bestand direct naar LaTeX, terwijl de rest van het document schone Markdown wordt.
@@ -227,8 +223,3 @@ Heb je vragen of een lastige vergelijking die niet naar verwachting renderde? La
 - [Hoe LaTeX exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Docx naar markdown converteren – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hoe Word naar PDF converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

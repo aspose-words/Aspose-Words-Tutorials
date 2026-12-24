@@ -7,12 +7,7 @@ weight: 14
 url: /pt/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Divisão e extração de documentos
-
 
 ## Introdução
 
@@ -117,9 +112,3 @@ Sim, o Aspose.Words para Java pode extrair texto de documentos digitalizados com
 ### Onde posso acessar a documentação do Aspose.Words para Java?
 
  Você pode encontrar a documentação do Aspose.Words para Java[aqui](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

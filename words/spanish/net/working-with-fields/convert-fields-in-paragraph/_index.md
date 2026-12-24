@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir campos en párrafo
 
 ## Introducción
@@ -99,14 +93,3 @@ El método simplemente no realizará ningún cambio, ya que no hay campos para d
 
 ### ¿Puedo revertir los cambios después de desvincular los campos?
 No, una vez que los campos se desvinculan y se convierten en texto sin formato, no es posible revertirlos a campos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

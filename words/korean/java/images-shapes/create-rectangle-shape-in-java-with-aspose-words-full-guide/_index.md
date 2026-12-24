@@ -51,10 +51,6 @@ title: Aspose.Words를 사용한 Java에서 사각형 도형 만들기 – 전�
 url: /ko/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Words로 사각형 도형 만들기 – 전체 가이드
 
 낮은 수준의 그리기 API와 씨름하지 않고 **사각형 도형**을 Java에서 만들고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Word 문서에 사각형을 빠르게 삽입하고, 은은한 그림자를 주며, 투명도를 조정한 뒤 PDF로 내보내는 간편하고 신뢰할 수 있는 방법을 찾고 있습니다.  
@@ -235,14 +231,8 @@ PDF 저장 시 Aspose는 벡터 그래픽(도형 등)에 대해 자동으로 300
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-Objekt als Symbol mithilfe von Stream einfügen
 
 ## Einführung
@@ -105,14 +99,3 @@ Die Methode löst eine Ausnahme aus. Stellen Sie sicher, dass die Pfade zu Ihren
 
 ### Ist es möglich, das eingebettete Objekt zu verknüpfen, anstatt es einzubetten?
 Ja, Aspose.Words ermöglicht Ihnen das Einfügen verknüpfter OLE-Objekte, die auf die Datei verweisen, ohne deren Inhalt einzubetten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Převod docx na txt v Javě – Kompletní programovací průvodce
 url: /cs/java/document-converting/convert-docx-to-txt-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to txt in Java – Complete Programming Guide
 
 Už jste někdy potřebovali **převést docx na txt**, ale nebyli jste si jisti, která API volání to udělá? Nejste v tom sami; mnoho vývojářů narazí na tento problém, když potřebují lehký, řádek‑přesný výpis textu ze souboru Word. Dobrá zpráva? Několika řádky Java kódu můžete **uložit Word dokument jako prostý textový soubor** a zachovat všechny zalomení řádků.
@@ -254,15 +250,9 @@ Připravení na další výzvu? Zkuste přidat rozhraní příkazové řádky, a
 
 Happy coding!
 
-
 ## What Should You Learn Next?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

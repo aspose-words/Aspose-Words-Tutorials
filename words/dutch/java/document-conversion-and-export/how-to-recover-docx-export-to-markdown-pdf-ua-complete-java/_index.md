@@ -23,11 +23,6 @@ title: Hoe DOCX te herstellen, exporteren naar Markdown & PDF/UA – Complete Ja
 url: /nl/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DOCX te herstellen, exporteren naar Markdown & PDF/UA – Complete Java-gids
 
 Heb je je ooit afgevraagd **hoe je docx**‑bestanden kunt herstellen die mogelijk beschadigd zijn? Misschien heb je geprobeerd een Word‑document te openen en kreeg je die gevreesde “bestand is beschadigd”‑melding. Naar mijn ervaring kun je de pijn van een kapotte DOCX vermijden met een paar regels Java‑code—vooral wanneer je een bibliotheek gebruikt die herstelmodus ondersteunt.  
@@ -209,7 +204,3 @@ Voer deze klasse uit vanuit je IDE of de commandoregel—zorg ervoor dat de `YOU
 | **Kan ik exporteren naar andere markdown‑varianten?** | Ja—`MarkdownSaveOptions` ondersteunt ook GitHub‑flavored markdown via `setSaveFormat(SaveFormat.MARKDOWN)`. De LaTeX‑export blijft gelijk. |
 | **Moet ik alt‑tekst instellen voor afbeeldingen om PDF/UA te voldoen?** | Absoluut. Na het laden, iterate over `Shape`‑nodes van type `IMAGE` en roep `setAlternativeText("Description")` aan. Dit zorgt ervoor dat de PDF slaagt voor de *alternative text*‑check. |
 | **Hoe ga ik om met grote documenten zonder het geheugen te overbelasten?** |  |
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

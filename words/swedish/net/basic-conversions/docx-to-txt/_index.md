@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera docx till text
 
 ## Introduktion
@@ -105,16 +99,3 @@ Ja, Aspose.Words för .NET stöder konvertering av DOCX-filer till olika format 
 ### Var kan jag hitta fler handledningar och support för Aspose.Words för .NET?
 
 Du kan hitta fler handledningar på [Aspose-dokumentation](https://reference.aspose.com/words/net/)och för support, besök [Aspose-forumet](https://forum.aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

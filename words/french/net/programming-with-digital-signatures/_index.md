@@ -7,12 +7,6 @@
 "weight": 1440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec signatures numériques
 
 Aspose.Words pour .NET propose des tutoriels complets pour vous guider facilement dans vos tâches de traitement de texte. Ces tutoriels abordent divers aspects du traitement de texte avec des documents Word, notamment la création, la modification et la mise en forme de documents, la manipulation d'éléments de document, le publipostage, et bien plus encore. Que vous soyez débutant ou développeur expérimenté, ces tutoriels vous aideront à améliorer vos compétences en traitement de texte grâce aux puissantes fonctionnalités d'Aspose.Words pour .NET.
@@ -29,14 +23,3 @@ Grâce à ces tutoriels, vous maîtriserez les fonctionnalités de signature num
 | [Définir l'ID du fournisseur de signature dans un document Word](./set-signature-provider-id/) Définissez en toute sécurité un identifiant de fournisseur de signature dans vos documents Word grâce à Aspose.Words pour .NET. Suivez notre guide détaillé de 2 000 mots pour signer numériquement vos documents. |
 | [Créer une nouvelle ligne de signature et définir l'ID du fournisseur](./create-new-signature-line-and-set-provider-id/) | Apprenez à créer une ligne de signature et à définir l'ID du fournisseur dans des documents Word avec Aspose.Words pour .NET. Guide étape par étape. |
 | [Accéder et vérifier la signature dans un document Word](./access-and-verify-signature/) Accédez et vérifiez les signatures numériques de vos documents Word avec Aspose.Words pour .NET grâce à ce guide complet étape par étape. Assurez l'authenticité de vos documents en toute simplicité. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

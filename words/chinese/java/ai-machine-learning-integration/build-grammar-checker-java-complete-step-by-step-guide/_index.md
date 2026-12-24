@@ -29,10 +29,6 @@ title: 构建 Java 语法检查器——完整的逐步指南
 url: /zh/java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 构建语法检查器 Java – 完整分步指南
 
 Ever wondered how to **build grammar checker java** that runs locally without sending your text to a third‑party API? You're not the only one. In many enterprises the data can’t leave the premises, so a self‑hosted language model is the only viable route. This tutorial shows you exactly how to load a Word document, plug in a custom LLM provider, and run an AI‑powered grammar check—all in pure Java.
@@ -325,8 +321,3 @@ You should see the console output similar to the sample shown earlier.
 - [如何设置方向并使用 Aspose.Words for Java 加载文本文件](/words/english/java/document-loading-and-saving/loading-text-files/)
 - [如何在 Java 中使用 Aspose.Words 加载 UTF-8 编码的 RTF 文档](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words Java：Word 文档处理综合指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

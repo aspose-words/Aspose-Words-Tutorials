@@ -57,23 +57,11 @@ og_description: 逐步代码示例，构建具有固定宽度、垂直旋转文�
 og_image_alt: 截图显示使用 Aspose.Words for .NET 创建的 Word 文档，其中表格具有固定列宽、单元格内旋转文本以及已定义的行高。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文档中创建旋转文本表格
 本教程展示了如何生成 Word 文档并添加一个表格，该表格的列宽固定、行高精确、单元格文本垂直旋转。您将学习设置垂直对齐、应用文本方向、为每个单元格填充内容，最后保存文档——全部使用 Aspose.Words for .NET。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -111,12 +99,3 @@ A: 可以——在每次调用 `builder.EndRow();` 之前设置 `builder.RowForm
 
 **Q: 在使用 `TextOrientation.Upward` 或 `Downward` 后，如何将文本方向恢复为默认？**  
 A: 在写入下一个单元格之前，将 `builder.CellFormat.Orientation = TextOrientation.Horizontal;` 赋值，以重置为水平方向。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # VBA projektmanipuláció elsajátítása Aspose.Words for Java segítségével
 
 ## Bevezetés
@@ -224,13 +217,3 @@ Megtanultad, hogyan használhatod az Aspose.Words Java API-t VBA-projektek létr
 
 5. **Hol találok további forrásokat az Aspose.Words for Java-hoz?**
    - Látogassa meg a [Aspose dokumentáció](https://docs.aspose.com/words/java/) és további támogatásért keressen közösségi fórumokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

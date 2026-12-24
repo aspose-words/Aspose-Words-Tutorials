@@ -22,10 +22,6 @@ title: إنشاء PDF من DOCX في C# – دليل كامل مع تصدير ا
 url: /ar/net/basic-conversions/create-pdf-from-docx-in-c-full-guide-with-shape-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من DOCX في C# – دليل كامل مع تصدير الأشكال
 
 هل احتجت يومًا إلى **create PDF from DOCX** في مشروع .NET لكن لم تكن متأكدًا من أين تبدأ؟ يمكنك القيام بذلك في بضع أسطر فقط باستخدام مكتبة Aspose.Words القوية. في هذا الدرس سنستعرض تحويل مستند Word إلى PDF، ومعالجة الأشكال العائمة، والتأكد من أن الناتج يبدو تمامًا مثل المصدر.
@@ -246,8 +242,3 @@ namespace DocxToPdfDemo
 - **Integrating this logic into an ASP.NET Core API** حتى يتمكن المستخدمون من رفع ملفات DOCX والحصول على PDFs فورًا.
 
 جرّب ذلك، وستحصل على خط أنابيب معالجة مستندات قوي جاهز للإنتاج. Happy coding، ولا تتردد في ترك تعليق إذا واجهت أي صعوبات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

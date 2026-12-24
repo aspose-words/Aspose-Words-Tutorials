@@ -7,12 +7,7 @@ weight: 10
 url: /ar/python-net/data-visualization-and-formatting/visualize-data-document-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصور البيانات باستخدام مخططات المستندات الديناميكية
-
 
 ## مقدمة
 
@@ -125,9 +120,3 @@ doc.save("dynamic_chart_document.pdf", aw.SaveFormat.PDF)
 
 ### أين يمكنني الوصول إلى موارد Aspose.Words؟
  يمكنك الوصول إلى موارد Aspose.Words والوثائق على:[هنا](https://reference.aspose.com/words/python-net/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

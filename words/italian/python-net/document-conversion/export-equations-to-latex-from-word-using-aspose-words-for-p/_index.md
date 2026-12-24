@@ -38,10 +38,6 @@ title: Esporta le equazioni da Word a LaTeX usando Aspose.Words per Python
 url: /it/python/document-conversion/export-equations-to-latex-from-word-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta equazioni in LaTeX da Word usando Aspose.Words per Python
 
 Se hai bisogno di **esportare equazioni in LaTeX** da un file Microsoft Word, questa guida ti mostra esattamente come farlo con Aspose.Words per Python. Che tu stia preparando un articolo di ricerca, costruendo un generatore di siti statici o automatizzando pipeline di documentazione, puoi *convert Word equations LaTeX* con poche righe di codice.
@@ -192,8 +188,3 @@ Sentiti libero di sperimentare con le opzioni—Aspose.Words offre numerosi para
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Converti docx in markdown – Esporta equazioni matematiche in LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

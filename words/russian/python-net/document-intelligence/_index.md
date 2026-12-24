@@ -7,12 +7,7 @@ weight: 12
 url: /ru/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Документальная разведка
-
 
 Document Intelligence — это передовая область, которая использует ИИ и машинное обучение для извлечения информации из документов. Aspose.Words для Python предлагает комплексные руководства по Document Intelligence, позволяя разработчикам раскрыть скрытую ценность своих документов.
 
@@ -31,9 +26,3 @@ Document Intelligence — это передовая область, котора
 ## Учебники по Python Document Intelligence
 ### [Мастер Документ Интеллект](./master-document-intelligence/)
 Освойте интеллектуальный анализ документов с помощью Aspose.Words для Python. Автоматизируйте рабочие процессы, анализируйте данные и эффективно обрабатывайте документы. Начните прямо сейчас!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

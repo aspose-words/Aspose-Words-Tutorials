@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összegzési beállítások használata
 
 ## Bevezetés
@@ -124,14 +118,3 @@ Természetesen! Letölthet egy ingyenes próbaverziót innen [itt](https://relea
 
 ### Mit tegyek, ha problémákba ütközöm?
 Ha bármilyen problémába ütközik, vagy kérdése van, látogassa meg a [támogatási fórum](https://forum.aspose.com/c/words/8/) útmutatásért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

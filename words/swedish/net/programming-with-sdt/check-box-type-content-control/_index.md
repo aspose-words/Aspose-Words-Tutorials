@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kryssrutetyp Innehållskontroll
 
 ## Introduktion
@@ -108,15 +102,3 @@ Ja, du kan ladda ner en gratis provversion från [Aspose webbplats](https://rele
 
 ### Var kan jag få stöd om jag stöter på problem?
 Du kan besöka [Aspose Supportforum](https://forum.aspose.com/c/words/8) för hjälp.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

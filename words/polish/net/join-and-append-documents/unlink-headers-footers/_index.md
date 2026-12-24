@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odłącz nagłówki i stopki
 
 ## Wstęp
@@ -109,15 +103,3 @@ Oczywiście! Aspose.Words dla .NET można używać z dowolnym językiem .NET, w 
 
 ### Gdzie mogę znaleźć więcej dokumentacji i pomocy dla Aspose.Words dla .NET?  
 Pełną dokumentację można znaleźć na stronie [Strona dokumentacji Aspose.Words dla .NET](https://reference.aspose.com/words/net/)i pomoc jest dostępna na [Forum Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Tab Stop trong Tài liệu Word bằng Aspose.Words cho Java
 
 ## Giới thiệu
@@ -203,13 +196,3 @@ Truy cập tài liệu chính thức tại [Tài liệu tham khảo Java Aspose.
 - **Mua**: [Mua Aspose.Words](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Yêu cầu cấp giấy phép tạm thời](https://releases.aspose.com/words/java/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 栅格化变换元素
 
 ## 介绍
@@ -105,15 +99,3 @@ Aspose.Words 支持多种格式，包括 PDF、HTML、EPUB 等。查看 [文档]
 
 ### Aspose.Words for .NET 试用版有什么限制吗？  
 试用版有一些限制，例如评估水印。为了获得完整的功能体验，请考虑购买 [临时执照](https://purchase。aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

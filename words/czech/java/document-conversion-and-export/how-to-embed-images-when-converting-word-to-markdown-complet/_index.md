@@ -23,10 +23,6 @@ title: Jak vložit obrázky při převodu Wordu do Markdownu – kompletní prů
 url: /cs/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit obrázky při převodu Wordu do Markdownu – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak vložit obrázky** do souboru Markdown, který generujete z dokumentu Word? Možná jste zkusili rychlý export a skončili s hromadou visících souborů obrázků a nefunkčních odkazů. To je častý problém – zejména když potřebujete jediný, přenosný `.md`, který můžete vložit do generátoru statických stránek nebo do GitHub README.
@@ -260,8 +256,3 @@ Určitě. Stejný `ResourceSavingCallback` funguje i pro `HtmlSaveOptions`. Sta�
 ---
 
 ## 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

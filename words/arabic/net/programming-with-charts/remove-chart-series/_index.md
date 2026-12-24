@@ -52,23 +52,11 @@ og_description: دليل خطوة بخطوة لإزالة سلسلة بيانا�
 og_image_alt: دليل يوضح كيفية حذف سلسلة بيانات محددة من مخطط عمودي في مستند Word باستخدام Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة سلسلة مخطط من مستند Word باستخدام Aspose.Words
 يُظهر هذا البرنامج التعليمي كيفية إنشاء مستند Word، إضافة مخطط عمودي باستخدام DocumentBuilder، ثم حذف سلسلة بيانات محددة من ذلك المخطط باستخدام طريقة ChartSeriesCollection.RemoveAt. في النهاية، ستحصل على مستند محفوظ مع إزالة السلسلة غير المرغوب فيها، مما يمنحك تحكمًا دقيقًا في محتوى المخطط مباشرةً من شفرة .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -108,12 +96,3 @@ A: تعمل الشيفرة مع أي نوع مخطط يدعم مجموعة `Seri
 
 **Q: إذا أزلت السلسلة الوحيدة في المخطط، هل سيظل المخطط يُحفظ بشكل صحيح؟**  
 A: المخطط الذي لا يحتوي على أي سلسلة يظل `Shape` صالحًا وسيُحفظ، لكنه سيظهر فارغًا في المستند الناتج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

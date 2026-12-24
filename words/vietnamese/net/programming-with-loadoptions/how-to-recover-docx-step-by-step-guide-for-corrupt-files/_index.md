@@ -23,10 +23,6 @@ title: Cách Khôi Phục DOCX – Hướng Dẫn Từng Bước cho Các Tập 
 url: /vi/net/programming-with-loadoptions/how-to-recover-docx-step-by-step-guide-for-corrupt-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Khôi Phục DOCX – Bước‑đến‑Bước cho Các Tập Tin Hỏng
 
 Bạn đã bao giờ cố mở một tệp DOCX mà chỉ nhận được hộp thoại lỗi chưa? Thật gây bực bội, nhất là khi tệp chứa hàng tuần làm việc. Tin tốt là bạn không cần phải bắt đầu lại từ đầu—**cách khôi phục docx** dễ hơn bạn nghĩ khi sử dụng chế độ khôi phục của Aspose.Words. Trong hướng dẫn này, chúng tôi cũng sẽ chỉ cho bạn cách **khôi phục tài liệu word bị hỏng**, **cách bật chế độ khôi phục**, và thậm chí **sửa các tệp docx hỏng** mà không mất phần lớn nội dung.
@@ -242,8 +238,3 @@ Chúng ta đã tìm hiểu **cách khôi phục docx** bằng cách cấu hình 
 Bước tiếp theo? Hãy kết hợp cách này với các tính năng chuyển đổi của Aspose.Words—xuất DOCX đã sửa sang PDF, HTML, hoặc thậm chí văn bản thuần. Nếu bạn làm việc với xử lý hàng loạt, hãy bọc logic này trong một vòng lặp và ghi lại trạng thái khôi phục của mỗi tệp.
 
 Có thêm câu hỏi về khôi phục tài liệu hoặc muốn khám phá các kịch bản nâng cao như xử lý phần XML tùy chỉnh? Hãy để lại bình luận, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

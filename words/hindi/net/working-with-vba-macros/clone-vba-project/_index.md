@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट से Vba प्रोजेक्ट क्लोन करें
-
 
 ## परिचय
 
@@ -122,14 +115,3 @@ Aspose.Words for .NET एक बहुमुखी लाइब्रेरी �
 
 ### मैं .NET के लिए Aspose.Words कहां से खरीद सकता हूं?  
 आप .NET के लिए Aspose.Words को यहाँ से खरीद सकते हैं। [Aspose.खरीदें](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

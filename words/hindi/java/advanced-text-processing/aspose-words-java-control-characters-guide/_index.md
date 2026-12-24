@@ -12,12 +12,6 @@ url: /hi/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # non breaking space java: Aspose.Words for Java के साथ कंट्रोल न्यूनल्स में कॉपी
 
 ## परिचय
@@ -241,11 +235,3 @@ builder.write("Text at end of column 1." + ControlChar.COLUMN_BREAK + "Text at b
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

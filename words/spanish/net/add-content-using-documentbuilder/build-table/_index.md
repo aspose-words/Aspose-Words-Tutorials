@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear tabla en un documento de Word
 
 ## Introducción
@@ -143,14 +137,3 @@ Además de crear tablas, Aspose.Words permite trabajar con texto, imágenes, est
 
 ### ¿Dónde puedo obtener ayuda si tengo problemas?
 Si necesita ayuda, consulte la [Foro de Aspose.Words](https://forum.aspose.com/c/words/8) donde puedes hacer preguntas y obtener ayuda de la comunidad y los desarrolladores de Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

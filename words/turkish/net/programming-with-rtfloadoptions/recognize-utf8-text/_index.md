@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utf8 Metnini Tanı
 
 ## giriiş
@@ -106,14 +100,3 @@ Evet, Aspose.Words for .NET, .NET Core ile uyumludur ve bu da onu farklı geliş
 ### Daha fazla doküman ve desteği nerede bulabilirim?
 
 Daha fazla belge için şurayı ziyaret edin: [Aspose.Words for .NET belgeleri](https://reference.aspose.com/words/net/)Desteğe ihtiyacınız varsa, şuraya göz atın: [Aspose.Words destek forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

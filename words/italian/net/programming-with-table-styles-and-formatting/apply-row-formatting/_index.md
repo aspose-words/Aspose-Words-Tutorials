@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica formattazione riga
 
 ## Introduzione
@@ -117,14 +111,3 @@ Assolutamente! Puoi aggiungere bordi alle righe impostando `Borders` proprietà 
 
 ### Come applico la formattazione condizionale alle righe?  
 È possibile utilizzare la logica condizionale nel codice per applicare formattazioni diverse in base a condizioni specifiche.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

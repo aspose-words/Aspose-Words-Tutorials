@@ -48,10 +48,6 @@ title: تصدير ملف docx إلى txt باستخدام Java – د
 url: /ar/java/document-conversion-and-export/export-docx-to-txt-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير ملف docx إلى txt باستخدام Java – دليل برمجة شامل
 
 هل احتجت يوماً إلى **تصدير docx إلى txt** لكنك كنت قلقاً من فقدان الأحرف الخاصة؟ لست وحدك. عندما تقوم بتحويل مستندات Word إلى ملفات نصية عادية، قد تختفي رموز Unicode، الجداول، وحتى بعض التنسيقات البسيطة كالسحر.  
@@ -229,8 +225,3 @@ public class BatchExport {
 - [Convert Docx To Txt](/words/english/net/basic-conversions/docx-to-txt/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

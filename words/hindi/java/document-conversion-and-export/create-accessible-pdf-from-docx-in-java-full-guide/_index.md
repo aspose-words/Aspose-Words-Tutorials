@@ -72,10 +72,6 @@ title: Java में Word को PDF के रूप में सहेजे
 url: /hi/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Word को PDF के रूप में सहेजें और सुलभ PDF बनाएं
 
 क्या आपको कभी Word दस्तावेज़ से **सुलभ PDF** बनाने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा API चुनें? आप अकेले नहीं हैं—आजकल एक्सेसिबिलिटी अनिवार्य है, और सही कोड इसे आसान बना देता है। इस ट्यूटोरियल में हम Java का उपयोग करके DOCX को सुलभ PDF में बदलने की प्रक्रिया देखेंगे, जिसमें PDF/UA‑2 अनुपालन पर ध्यान दिया गया है।
@@ -268,10 +264,3 @@ A: जब `PdfCompliance.PDF_UA_2` सेट किया जाता है, �
 - [Aspose Words के साथ Docx को Pdf के रूप में सहेजें - पूर्ण Java गाइड](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Docx को Pdf में निर्यात करें - सुलभ Pdf बनाने की पूर्ण गाइड](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Java में Docx को Pdf में बदलें - चरण-दर-चरण गाइड](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

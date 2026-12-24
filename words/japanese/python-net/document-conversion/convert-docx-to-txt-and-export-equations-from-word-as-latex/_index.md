@@ -53,10 +53,6 @@ title: docx を txt に変換し、Word の数式を LaTeX でエクスポート
 url: /ja/python/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に変換 – Word の数式を LaTeX にエクスポート
 
 **convert docx to txt** が必要だったのに、きれいな数式が消えてしまうのが心配ですか？ あなただけではありません。多くの開発者が、Office Math を含む Word ファイルからプレーンテキストを抽出しようとしたときに同じ問題に直面します。朗報です！ Python と Aspose.Words を数行書くだけで、**export equations from word** をクリーンな LaTeX として取得し、**save word as txt** してもシンボルが一つも失われません。
@@ -224,8 +220,3 @@ Happy coding, and may your LaTeX always compile on the first try!
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するテーマを扱っています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

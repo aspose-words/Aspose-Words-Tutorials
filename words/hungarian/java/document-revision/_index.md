@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum felülvizsgálata
-
 
 A dokumentumlektorálás a szövegszerkesztés és a dokumentumfeldolgozás kulcsfontosságú aspektusa, amely biztosítja a dokumentumok alapos felülvizsgálatát és frissítését. Az Aspose.Words for Java átfogó oktatóanyagokat kínál a dokumentumlektorálásról, lehetővé téve a fejlesztők számára a módosítások hatékony kezelését és a verziókövetés fenntartását.
 
@@ -45,13 +38,3 @@ Tanuld meg, hogyan kezelheted könnyedén a dokumentumváltozásokat az Aspose.W
 Tanuljon meg hatékony dokumentumverzió-kezelést az Aspose.Words for Java használatával. Kezelje a változtatásokat, működjön együtt zökkenőmentesen, és kövesse nyomon a verziókat könnyedén.
 ### [Dokumentum-együttműködés és -felülvizsgálat](./document-collaboration-review/)
 Hatékony dokumentumegyüttműködés és -ellenőrzés az Aspose.Words for Java segítségével. Ismerje meg, hogyan követheti nyomon a változásokat, oszthat meg dokumentumokat és egyszerűsítheti a munkafolyamatokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

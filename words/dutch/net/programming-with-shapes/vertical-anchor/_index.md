@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verticale anker
 
 ## Invoering
@@ -111,14 +105,3 @@ Absoluut! Gebruik gewoon `TextBoxAnchor.Center` om de tekst verticaal in het tek
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 Bekijk de [Aspose.Words-documentatie](https://reference.aspose.com/words/net/) voor meer informatie en handleidingen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

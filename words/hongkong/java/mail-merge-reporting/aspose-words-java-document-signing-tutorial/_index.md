@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words 在 Java 中自動進行文件簽章：綜合指南
 
 ## 介紹
@@ -244,13 +237,3 @@ class DocumentSigner {
 - 探索其他 Aspose.Words 功能，如郵件合併或報告產生。
 - 查看 Aspose 文件以取得詳細指南和 API 參考。
 - 嘗試 Aspose.Words 支援的不同文件格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cara Mengatur DPI Saat Mengonversi Word ke PNG – Panduan Lengkap C#
 url: /id/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur DPI Saat Mengonversi Word ke PNG – Panduan Lengkap C#
 
 Pernah bertanya‑tanya **cara mengatur DPI** saat Anda mengonversi dokumen Word ke PNG? Mungkin Anda membutuhkan screenshot yang tajam untuk presentasi, atau Anda menghasilkan aset cetak yang harus terlihat jelas pada 300 dpi. Bagaimanapun, Anda berada di tempat yang tepat. Pada tutorial ini kami akan menunjukkan cara mengonversi file `.docx` multi‑halaman menjadi gambar PNG beresolusi tinggi menggunakan Aspose.Words, dan kami akan memperlihatkan cara mengatur resolusi gambar sehingga hasilnya tidak buram.
@@ -224,8 +220,3 @@ Langkah selanjutnya? Cobalah bereksperimen dengan nilai DPI yang berbeda, berali
 Selamat coding, semoga PNG Anda selalu tajam! 
 
 ![How to set DPI when converting Word to PNG – example output](/images/how-to-set-dpi-word-to-png.png "how to set dpi")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

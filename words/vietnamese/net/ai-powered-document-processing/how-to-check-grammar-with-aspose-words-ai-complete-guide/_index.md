@@ -56,10 +56,6 @@ title: Cách Kiểm Tra Ngữ Pháp với Aspose.Words AI – Hướng Dẫn To�
 url: /vi/net/ai-powered-document-processing/how-to-check-grammar-with-aspose-words-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Kiểm Tra Ngữ Pháp với Aspose.Words AI – Hướng Dẫn Toàn Diện
 
 Cách kiểm tra ngữ pháp trong tài liệu Word bằng Aspose.Words AI dễ hơn bạn nghĩ. Nếu bạn từng tự hỏi liệu một mô hình ngôn ngữ tự‑host có thể cung cấp khả năng kiểm tra ngữ pháp theo thời gian thực hay không, bạn đang ở đúng nơi. Trong hướng dẫn này, chúng ta sẽ đi qua việc tải tệp .docx, cấu hình endpoint LLM cục bộ, và cuối cùng chạy `GrammarChecker` tích hợp sẵn. Khi hoàn thành, bạn sẽ biết **cách sử dụng GrammarChecker** trong một ứng dụng C# cấp sản xuất—không cần khóa đám mây.
@@ -250,13 +246,7 @@ Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn không lỗi
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Tích Hợp AI với Aspose.Words cho Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
 - [Cách Tải HTML và Lưu dưới dạng DOCX bằng Aspose.Words cho Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

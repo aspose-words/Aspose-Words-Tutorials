@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Helyettesítés kérése utótagok nélkül
 
 ## Bevezetés
@@ -129,14 +123,3 @@ Támogatásért látogassa meg a [Aspose.Words támogatói fórum](https://forum
 ### Lehetséges ideiglenes jogosítványt vásárolni?
 
 Igen, ideiglenes jogosítványt kaphat az intézménytől. [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

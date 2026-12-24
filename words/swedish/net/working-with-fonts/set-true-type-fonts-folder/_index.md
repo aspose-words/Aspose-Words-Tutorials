@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in mappen True Type-teckensnitt
 
 ## Introduktion
@@ -103,14 +97,3 @@ Ja, Aspose.Words låter dig bädda in teckensnitt i dokumentet för att säkerst
 
 ### I vilka format kan jag spara mitt dokument?
 Aspose.Words stöder en mängd olika format, inklusive PDF, DOCX, HTML och mer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

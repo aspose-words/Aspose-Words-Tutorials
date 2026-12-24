@@ -24,10 +24,6 @@ title: Αποθήκευση docx ως txt – Εξαγωγή μαθηματικ�
 url: /el/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως txt – Εξαγωγή μαθηματικών Word σε LaTeX με C#
 
 Έχετε ποτέ χρειαστεί να **save docx as txt** αλλά ανησυχείτε ότι οι εξισώσεις σας θα εξαφανιστούν ή θα μετατραπούν σε ακατανόητο χαοτικό κείμενο; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν αυτό το πρόβλημα όταν προσπαθούν να **convert word to txt** για επεξεργασία σε επόμενα στάδια, ιδιαίτερα σε επιστημονικές ή εκπαιδευτικές εφαρμογές όπου απαιτούνται φόρμουλες έτοιμες για LaTeX.
@@ -199,8 +195,3 @@ namespace DocxToTxtWithLatex
 Δοκιμάστε το, προσαρμόστε τον κώδικα στο περιβάλλον σας και ενημερώστε μας για τα αποτελέσματα. Καλή προγραμματιστική δουλειά, και εύχομαι το LaTeX σας να μεταγλωττίζεται πάντα με την πρώτη εκτέλεση!
 
 ![Στιγμιότυπο οθόνης ενός αρχείου txt που δημιουργήθηκε αποθηκεύοντας docx ως txt, εμφανίζοντας εξισώσεις LaTeX](/images/save-docx-as-txt-latex.png "παράδειγμα αποθήκευσης docx ως txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

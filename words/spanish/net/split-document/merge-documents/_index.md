@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusionar documentos de Word
 
 ## Introducción
@@ -120,14 +114,3 @@ Puede obtener ayuda visitando el [Foro de soporte de Aspose](https://forum.aspos
 ### ¿Puedo fusionar otros formatos de archivos con Aspose.Words para .NET?
 
 Sí, Aspose.Words admite la fusión de varios formatos de archivos, incluidos DOCX, PDF y HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

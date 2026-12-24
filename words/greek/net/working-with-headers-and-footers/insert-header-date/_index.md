@@ -65,23 +65,11 @@ og_description: Οδηγός βήμα‑βήμα για την ενσωμάτω�
 og_image_alt: Στιγμιότυπο οθόνης που δείχνει πώς να εισάγετε ένα δυναμικό πεδίο DATE στην κεφαλίδα εγγράφου Word χρησιμοποιώντας το Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή Δυναμικής Ημερομηνίας στην Κεφαλίδα σε Έγγραφο Word με χρήση Aspose.Words
 Αυτό το σεμινάριο δείχνει πώς να χρησιμοποιήσετε τις κλάσεις Document και DocumentBuilder στο Aspose.Words for .NET για να εισάγετε ένα δυναμικό πεδίο DATE στην κύρια κεφαλίδα ενός εγγράφου Word. Το προστιθέμενο πεδίο ενημερώνεται αυτόματα στην τρέχουσα ημερομηνία κάθε φορά που ανοίγει το έγγραφο, εξασφαλίζοντας ότι η κεφαλίδα σας αντικατοπτρίζει πάντα την πιο πρόσφατη ημερομηνία. Ακολουθήστε τον κώδικα βήμα‑βήμα για να προσθέσετε το πεδίο και να αποθηκεύσετε το ενημερωμένο αρχείο.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -120,12 +108,3 @@ A: Αντικαταστήστε το `HeaderFooterType.HeaderPrimary` με `Head
 
 **Q: Ενημερώνεται αυτόματα το πεδίο DATE όταν ανοίγει το έγγραφο αργότερα;**  
 A: Το πεδίο εισάγεται μόνο με το διακόπτη `\@`, ο οποίος λέει στο Word να εμφανίζει την τρέχουσα ημερομηνία κάθε φορά που το πεδίο ανανεώνεται (π.χ. κατά το άνοιγμα του αρχείου ή όταν πατήσετε Ctrl+Alt+F9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /cs/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte dokument s vodoznakem pomocí Aspose.Words pro Java
 
 V tomto tutoriálu **vytvoříte dokument s vodoznakem** pomocí API Aspose.Words pro Java. Vodoznaky – ať už textové nebo obrázkové – vám pomohou označit soubor jako důvěrný, koncept nebo schválený a lze je programově aplikovat na jakýkoli dokument Word. Provedeme vás nastavením knihovny, přidáním textových i obrázkových vodoznaků, úpravou jejich vzhledu a dokonce i jejich odebráním, když již nejsou potřeba.
@@ -150,14 +144,6 @@ A: Nastavte `options.setSemitransparent(true)` v `TextWatermarkOptions`. U obrá
 
 **Q: Mohu přidat vodoznaky jen do konkrétních sekcí dokumentu?**  
 A: Ano. Projděte `doc.getSections()` a přidejte vodoznak pouze do požadovaných sekcí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

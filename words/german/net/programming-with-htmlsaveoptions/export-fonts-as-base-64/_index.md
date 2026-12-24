@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarten als Base 64 exportieren
 
 ## Einführung
@@ -86,7 +80,6 @@ Stellen Sie sicher, dass sich „Rendering.docx“ in Ihrem angegebenen Verzeich
 
 Um Schriftarten als Base64 zu exportieren, müssen wir die `HtmlSaveOptions`.
 
-
 Erstellen Sie eine Instanz von `HtmlSaveOptions` und legen Sie die `ExportFontsAsBase64` Eigentum zu `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Schritt 4: Speichern Sie das Dokument als HTML
 
 Abschließend speichern wir das Dokument mit den konfigurierten Optionen.
-
 
 Verwenden Sie die `Save` Methode der `Document` Klasse zum Speichern Ihres Dokuments:
 
@@ -126,15 +118,3 @@ Kein Problem! Aspose.Words für .NET bettet alle in Ihrem Dokument verwendeten S
 
 ### Ist die Nutzung von Aspose.Words für .NET kostenlos?
 Aspose.Words für .NET ist eine kommerzielle Bibliothek. Sie können jedoch eine kostenlose Testversion von der [Aspose-Veröffentlichungen](https://releases.aspose.com/) Seite.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

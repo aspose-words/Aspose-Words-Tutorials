@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός επιλογών διάρθρωσης σε ένα έγγραφο PDF
 
 ## Εισαγωγή
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.SetOutlineOptions.pdf", saveOption
 ### Ποιες άλλες επιλογές αποθήκευσης PDF μπορώ να διαμορφώσω με το Aspose.Words;
 
 Το Aspose.Words παρέχει διάφορες επιλογές, όπως ρύθμιση του επιπέδου συμμόρφωσης με το PDF, ενσωμάτωση γραμματοσειρών και προσαρμογή της ποιότητας εικόνας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

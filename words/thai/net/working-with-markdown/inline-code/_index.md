@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โค้ดอินไลน์
 
 ## การแนะนำ
@@ -121,14 +115,3 @@ builder.Writeln("Text with InlineCode style with 3 backticks");
 
 ### ฉันสามารถใช้ Aspose.Words สำหรับรูปแบบเอกสารอื่นได้หรือไม่
 Aspose.Words ได้รับการออกแบบมาโดยเฉพาะสำหรับเอกสาร Word สำหรับรูปแบบอื่น คุณอาจต้องใช้ไลบรารีอื่นหรือแปลงเอกสารเป็นรูปแบบที่เข้ากันได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

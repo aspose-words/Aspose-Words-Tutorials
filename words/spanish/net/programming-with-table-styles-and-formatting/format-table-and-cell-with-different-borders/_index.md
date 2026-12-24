@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatear tabla y celda con bordes diferentes
 
 ## Introducción
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Aplica sombreado a las celdas para que se distingan visualmente. En este ejemplo, estableceremos el color de fondo de la primera celda en rojo.
 
-
 ```csharp
 // Establezca el sombreado de celda para esta celda.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Paso 6: Borrar el formato de celda
 
 Borre el formato de celda de operaciones anteriores para garantizar que las próximas celdas no hereden los mismos estilos.
-
 
 ```csharp
 // Borrar el formato de celda de operaciones anteriores.
@@ -153,14 +145,3 @@ Si bien Aspose.Words no admite directamente imágenes como fondos de celda, pued
 
 ### ¿Cómo fusiono celdas en una tabla?
 Puedes fusionar celdas usando el `CellFormat.HorizontalMerge` y `CellFormat.VerticalMerge` propiedades.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

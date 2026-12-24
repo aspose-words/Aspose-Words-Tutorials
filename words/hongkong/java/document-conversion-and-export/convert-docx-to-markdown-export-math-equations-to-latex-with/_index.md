@@ -48,10 +48,6 @@ title: 使用 Aspose.Words 將 docx 轉換為 markdown 並保留 LaTeX 方程式
 url: /zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 將 docx 轉換為含 LaTeX 方程式的 Markdown
 
 如果您需要 **convert docx to markdown** 並且讓數學公式保持完美顯示，您來對地方了。Word 中的 Office Math 物件在簡單的轉換下常會變成無法閱讀的佔位符，導致您的 Markdown 只完成了一半。在本教學中，您將學會一種可靠的 **convert docx to markdown** 方法，您可以自行選擇將方程式匯出為 LaTeX 或純文字，全部只需一個 Java 程式。
@@ -312,9 +308,3 @@ A: 將 `MarkdownSaveOptions` 換成 `HtmlSaveOptions`；其餘流程保持不變
 - [完整 Java 教學：將 Docx 轉換為含數學匯出的 Markdown](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [完整步驟教學：在 Java 中將 Docx 儲存為 Markdown](/words/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
 - [步驟教學：從 Word 匯出 Markdown（Java）](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

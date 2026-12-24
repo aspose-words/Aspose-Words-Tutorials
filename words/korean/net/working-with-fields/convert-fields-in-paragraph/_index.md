@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 단락의 필드 변환
 
 ## 소개
@@ -99,14 +93,3 @@ Aspose.Words for .NET은 Word 문서를 프로그래밍 방식으로 작업할 �
 
 ### 필드 연결을 해제한 후 변경 사항을 되돌릴 수 있나요?
 아니요. 필드의 연결이 해제되고 일반 텍스트로 변환되면 다시 필드로 되돌릴 수 없습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

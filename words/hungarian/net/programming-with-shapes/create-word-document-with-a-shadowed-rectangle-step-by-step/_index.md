@@ -24,10 +24,6 @@ title: Word-dokumentum létrehozása árnyékolt téglalappal – Lépésről l�
 url: /hu/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása árnyékolt téglalappal – Lépésről‑lépésre útmutató
 
 Valaha szükséged volt már **create word document**-ra, amely egy szép árnyékolt téglalapot tartalmaz, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ugyanabba a helyzetbe ütközik, amikor először dolgozik az Aspose.Words-szal.  
@@ -214,8 +210,3 @@ Most, hogy ismered a **how to insert shape**, **add shape shadow**, és **create
 Nyugodtan kísérletezz – az árnyék színének, elmosódásának vagy méretének módosítása drámaian megváltoztathatja a dokumentum kinézetét.
 
 *Készen állsz a termelésbe helyezni? Vedd a kódot, állítsd be a paramétereket, és nézd, ahogy a Word fájljaid néhány másodperc alatt professzionális csillogást kapnak.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

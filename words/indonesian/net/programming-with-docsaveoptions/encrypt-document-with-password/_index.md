@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkripsi Dokumen Dengan Kata Sandi
 
 ## Perkenalan
@@ -112,14 +106,3 @@ Ya, dengan menyimpan dokumen tanpa menentukan kata sandi, Anda dapat menghapus p
 
 ### Seberapa aman enkripsi yang disediakan oleh Aspose.Words untuk .NET?
 Aspose.Words untuk .NET menggunakan standar enkripsi yang kuat, memastikan bahwa dokumen Anda terlindungi dengan baik.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

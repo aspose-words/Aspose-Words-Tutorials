@@ -23,10 +23,6 @@ title: 'ตัวเลือกการบันทึก PDF: แปลง DO
 url: /th/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – แปลง DOCX เป็น PDF และส่งออกรูปร่างเป็นแท็ก Inline
 
 เคยสงสัยไหมว่า **pdf save options** สามารถช่วยคุณ **convert docx to pdf** อย่างไรในขณะที่ทำให้รูปร่างลอยอยู่เรียบร้อย? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อเอกสาร Word ของพวกเขามีรูปภาพ, กล่องข้อความ, หรือวัตถุวาดที่กระเด้งไปมาหลังการแปลง  
@@ -183,8 +179,3 @@ A: มี ใช้ `pdfSaveOptions.setImageDpi(300)` (หรือค่าท�
 ---
 
 ![แผนภาพแสดงการทำงานของ pdf save options in action](image.png "แผนภาพ pdf save options")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

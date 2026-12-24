@@ -63,10 +63,6 @@ title: Comment créer un PDF accessible à partir de Word avec Aspose.Words
 url: /fr/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un PDF accessible à partir de Word avec Aspose.Words
 
 Créer un PDF accessible à partir d’un document Word est une exigence courante pour les formulaires gouvernementaux, le contenu e‑learning et les rapports d’entreprise. Dans ce guide, vous apprendrez **comment créer un PDF accessible** avec Aspose.Words pour Java, couvrant comment **convertir Word en PDF**, **enregistrer un docx en PDF**, incorporer les polices nécessaires et atteindre la conformité complète PDF/UA.
@@ -234,11 +230,6 @@ Bon codage, et profitez de la création de PDFs réellement inclusifs !
 **Tested with:** Aspose.Words for Java 24.11  
 **Author:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.words.*;
 
@@ -266,11 +257,3 @@ public class AccessiblePdfDemo {
 - [Convertir Word en PDF avec l’API de conversion de documents Aspose.Words pour Java](/words/java/document-converting/)
 - [Enregistrer Docx en PDF avec le guide complet Java d’Aspose Words](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Rendre des documents Word en PDF, XPS, HTML avec l’API Aspose.Words pour Java](/words/java/document-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

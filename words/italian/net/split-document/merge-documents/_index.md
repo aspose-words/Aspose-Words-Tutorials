@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unisci documenti Word
 
 ## Introduzione
@@ -120,14 +114,3 @@ Puoi ottenere supporto visitando il [Forum di supporto di Aspose](https://forum.
 ### Posso unire altri formati di file con Aspose.Words per .NET?
 
 Sì, Aspose.Words supporta l'unione di vari formati di file, tra cui DOCX, PDF e HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

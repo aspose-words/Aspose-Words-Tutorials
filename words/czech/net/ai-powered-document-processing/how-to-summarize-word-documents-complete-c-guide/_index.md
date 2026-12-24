@@ -22,10 +22,6 @@ title: Jak shrnout dokumenty Word – Kompletní průvodce C#
 url: /cs/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak shrnout Word dokumenty – Kompletní průvodce v C#  
 
 Už jste se někdy zamysleli **jak shrnout word** soubory bez kopírování a vkládání odstavců do poznámkové aplikace? Nejste v tom sami. V mnoha projektech—právní revize, výzkumné souhrny nebo rychlé stavové zprávy—je získání stručného přehledu o velkém `.docx` každodenní bolestí.  
@@ -208,8 +204,3 @@ Vyzkoušejte to, upravte teplotu a sledujte, jak se vaše Word soubory okamžit�
 --- 
 
 *Chcete-li prozkoumat více? Podívejte se na naše tutoriály “**generate PDF with Aspose.Words**” a “**integrate Azure OpenAI with C#**” pro podrobnější ponoření do automatizace dokumentů.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

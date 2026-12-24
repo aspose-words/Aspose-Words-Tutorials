@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Печать документов
-
 
 Если вы хотите использовать возможности Aspose.Words для Java для бесшовной печати документов, вы попали по адресу. В этом всеобъемлющем руководстве мы проведем вас через множество учебных пособий, которые позволят вам создавать, форматировать и настраивать решения для печати документов Java. 
 
@@ -39,13 +32,3 @@
 ## Учебные пособия по печати документов
 ### [Печать документов в Aspose.Words для Java](./printing-documents/)
 Узнайте, как печатать документы с помощью Aspose.Words для Java. Пошаговое руководство для бесперебойной печати в ваших приложениях Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

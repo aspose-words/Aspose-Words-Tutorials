@@ -32,10 +32,6 @@ title: Cách tạo nhóm hình dạng docx và thêm các điều khiển tươn
 url: /vi/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo group shape docx và thêm các điều khiển tương tác trong C#
 
 Nếu bạn cần **create group shape docx** file một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn cũng sẽ thấy cách **insert ActiveX command button** và **load Markdown into a Word document** mà không mất định dạng gạch chân. Khi kết thúc tutorial, bạn sẽ có một file `.docx` hoạt động đầy đủ, kết hợp đồ họa vector, các yếu tố UI tương tác và nội dung dựa trên markdown.
@@ -296,8 +292,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 
 - [Tạo Group Shape trong Tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Tạo markdown từ Word – Hướng dẫn C# đầy đủ](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

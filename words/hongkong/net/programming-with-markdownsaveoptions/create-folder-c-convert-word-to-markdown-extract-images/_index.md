@@ -20,10 +20,6 @@ title: 建立資料夾 C# – 將 Word 轉換為 Markdown 並擷取圖片
 url: /zh-hant/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立資料夾 C# – 將 Word 轉換為 Markdown 並擷取圖片
 
 曾經需要 **create folder C#** 同時將 Word 文件轉換為 markdown 並把所有圖片抽取出來嗎？你並不是唯一對此感到困惑的人。在許多自動化流程中，你往往需要同時處理檔案系統操作、格式轉換以及二進位資料處理——一次搞定。  
@@ -251,8 +247,3 @@ public class ImageSavingCallback : IResourceSavingCallback
 | 問題 | 答案 |
 |----------|--------|
 | **如果目標資料夾已經有檔案怎麼辦？** | `Directory.CreateDirectory` 不會覆寫。如果需要全新執行，請刪除
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文件列表
-
 
 您準備好使用 Aspose.Words 深入 Java 文件操作的世界了嗎？在本綜合指南中，我們將探討使用 Aspose.Words for Java 處理文件清單的複雜性。我們將為您提供逐步說明和原始程式碼範例，以幫助您充分利用這個多功能 Java API 的全部功能。讓我們開始吧！
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 在本綜合指南中，我們探討了使用 Aspose.Words for Java 處理文件清單的世界。您已經學習如何利用 Aspose.Words for Java 的強大功能和靈活性來建立、修改和提取文件清單中的資訊。立即開始在您的 Java 專案中實施這些技術並簡化您的文件自動化任務。
 
-
 ## 常見問題解答
 
 ### 如何為文件清單新增項目符號？
@@ -120,14 +112,3 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 ### Aspose.Words for Java 是否支援處理文件中的表格？
 是的，Aspose.Words for Java 為處理表格提供了廣泛的支持，讓您可以輕鬆建立、修改和提取表格資料。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

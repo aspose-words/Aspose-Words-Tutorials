@@ -22,10 +22,6 @@ title: Tạo thư mục assets và chuyển DOCX sang Markdown bằng Aspose.Wor
 url: /vi/net/programming-with-markdownsaveoptions/create-assets-folder-and-convert-docx-to-markdown-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo thư mục assets và chuyển DOCX sang Markdown với Aspose.Words
 
 Bạn đã bao giờ **tạo thư mục assets** khi chuyển một tệp Word sang Markdown chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi làm thế nào để giữ cho hình ảnh gọn gàng khi họ *chuyển docx sang markdown*. Tin tốt là Aspose.Words cung cấp cho bạn một cách sạch sẽ, lập trình để thực hiện cả hai trong một lần xử lý.
@@ -240,8 +236,3 @@ Chúng ta vừa đi qua một giải pháp toàn diện, từ đầu tới cuố
 Hãy thử nghiệm, điều chỉnh định dạng hình ảnh, hoặc đóng gói logic này thành một service tái sử dụng—bất kể bạn chọn gì, giờ bạn đã có nền tảng vững chắc cho bất kỳ quy trình *chuyển docx sang markdown* nào cần *trích xuất hình ảnh từ word* và *lưu word dưới dạng markdown*.
 
 Chúc lập trình vui! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

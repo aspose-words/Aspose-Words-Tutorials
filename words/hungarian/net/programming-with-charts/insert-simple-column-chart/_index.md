@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyszerű oszlopdiagram beszúrása egy Word dokumentumba
 
 ## Bevezetés
@@ -103,14 +97,3 @@ Igen, az Aspose.Words for .NET lehetővé teszi a diagramok dinamikus feltölté
 
 ### Hol találok további forrásokat és támogatást az Aspose.Words for .NET-hez?
 Látogassa meg a [Aspose.Words .NET dokumentációhoz](https://reference.aspose.com/words/net/) részletes API-referenciákért és példákért. Támogatásért látogassa meg a következőt is: [Aspose.Words Fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

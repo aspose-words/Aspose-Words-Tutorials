@@ -35,10 +35,6 @@ title: แทรกแผนภูมิวงกลมใน Java – แยก
 url: /th/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกแผนภูมิวงกลมใน Java – แยกส่วน, หมุน และไฮไลท์สไลซ์
 
 เคยต้องการ **insert pie chart** ในรายงาน Java แต่ไม่แน่ใจว่าจะทำให้สไลซ์เดียวเด้งออกมาอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างแดชบอร์ด, สร้างใบแจ้งหนี้, หรือเพียงแค่แสดงผลการสำรวจ, แผนภูมิวงกลมที่ออกแบบดีสามารถเปลี่ยนตัวเลขดิบให้เป็นข้อมูลเชิงลึกที่เข้าใจได้ทันที.
@@ -221,8 +217,3 @@ public class PieChartDemo {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Scatter Chart](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Insert Area Chart](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

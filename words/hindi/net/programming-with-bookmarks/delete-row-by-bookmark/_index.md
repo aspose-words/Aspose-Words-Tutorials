@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में बुकमार्क द्वारा पंक्ति हटाएं
 
 ## परिचय
@@ -98,14 +92,3 @@ doc.Save("output-document.docx");
 
 ### क्या यह विधि सभी प्रकार के वर्ड दस्तावेज़ों के लिए काम करती है?
 यह विधि Aspose.Words for .NET के साथ संगत दस्तावेज़ों के लिए काम करती है। सुनिश्चित करें कि आपका दस्तावेज़ प्रारूप समर्थित है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

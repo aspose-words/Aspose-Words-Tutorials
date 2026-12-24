@@ -47,10 +47,6 @@ title: Hoe Markdown opslaan als DOCX met Java – volledige gids
 url: /nl/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Markdown opslaan als DOCX met Java – volledige gids
 
 Als je **Markdown als DOCX wilt opslaan** in een Java‑applicatie, biedt Aspose.Words for Java een eenvoudige API die Markdown parseert en in één stap een Word‑document schrijft. In deze tutorial zie je ook hoe je **markdown naar docx converteert** en **markdown‑bestand naar Word converteert** terwijl onderstrepingsopmaak behouden blijft.
@@ -198,8 +194,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Docx naar markdown converteren – Wiskundige vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [DOCX naar Markdown converteren met wiskunde‑export – Volledige Java‑gids](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Docx opslaan als markdown met Aspose.Words – Complete gids](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

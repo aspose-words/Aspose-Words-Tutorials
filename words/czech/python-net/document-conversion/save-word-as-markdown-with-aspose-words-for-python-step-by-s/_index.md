@@ -55,10 +55,6 @@ title: Uložte Word jako Markdown pomocí Aspose.Words pro Python – krok za kr
 url: /cs/python/document-conversion/save-word-as-markdown-with-aspose-words-for-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako Markdown pomocí Aspose.Words pro Python – kompletní průvodce
 
 Pokud potřebujete **uložit Word jako Markdown**, tento tutoriál vám ukáže připravené řešení, které můžete rovnou spustit. Uvidíte, jak převést soubor DOCX na markdown (`.md`) soubor, exportovat Word do markdownu a zacházet s prázdnými odstavci tak, jak to očekává většina nástrojů pro dokumentaci. Na konci průvodce budete schopni spustit jediný Python skript, který vytvoří čistý markdown z libovolného Word dokumentu.
@@ -265,8 +261,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak uložit Markdown z Wordu – kompletní průvodce v Pythonu](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Uložení obrázků z Wordu – převod Wordu do Markdownu s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

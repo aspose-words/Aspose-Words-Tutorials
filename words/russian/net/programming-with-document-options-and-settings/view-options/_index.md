@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Посмотреть параметры
 
 ## Введение
@@ -107,14 +101,3 @@ Aspose.Words для .NET поддерживает несколько типов 
 ### Где я могу найти более подробную документацию по Aspose.Words для .NET?
 
 Более подробную документацию и примеры вы можете найти на сайте [Страница документации Aspose.Words для .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng danh sách trong Aspose.Words cho Java
-
 
 Trong hướng dẫn toàn diện này, chúng ta sẽ khám phá cách sử dụng danh sách hiệu quả trong Aspose.Words for Java, một API mạnh mẽ để làm việc với các tài liệu Microsoft Word theo chương trình. Danh sách rất cần thiết để cấu trúc và sắp xếp nội dung trong tài liệu của bạn. Chúng ta sẽ đề cập đến hai khía cạnh chính của việc làm việc với danh sách: khởi động lại danh sách ở mỗi phần và chỉ định các cấp danh sách. Hãy cùng tìm hiểu!
 
@@ -242,15 +235,3 @@ Chắc chắn rồi! Aspose.Words for Java hỗ trợ định dạng tài liệu
 
 ### Tôi có thể lấy giấy phép tạm thời cho Aspose.Words cho Java ở đâu?
 Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

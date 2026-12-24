@@ -54,10 +54,6 @@ title: 如何使用 Python 从 Word 文档创建可访问的 PDF
 url: /zh/python/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 从 Word 文档创建可访问的 PDF
 
 如果您需要从 Microsoft Word **create accessible PDF** 文件，本指南向您展示具体步骤。您将学习如何 **convert docx to pdf**、**save word as pdf**，以及 **add accessibility to pdf**，只需一次库调用。
@@ -203,7 +199,6 @@ if __name__ == "__main__":
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
@@ -211,8 +206,3 @@ if __name__ == "__main__":
 - [Create Accessible PDF from DOCX – Complete Aspose Guide](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

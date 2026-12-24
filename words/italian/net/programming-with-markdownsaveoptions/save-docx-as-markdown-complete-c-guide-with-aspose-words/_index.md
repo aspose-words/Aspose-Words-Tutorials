@@ -25,10 +25,6 @@ title: Salva docx come markdown – Guida completa C# con Aspose.Words
 url: /it/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as markdown – Guida completa C# con Aspose.Words
 
 Ti è mai capitato di dover **save docx as markdown** senza sapere quale libreria potesse farlo senza un sacco di lavoro manuale? Non sei solo. In molti progetti dobbiamo trasformare un report Word in un file Markdown leggero, mantenere le immagini e conservare il layout originale. La buona notizia? Con Aspose.Words puoi **convert word to markdown**, estrarre ogni immagine dal documento e **export docx as markdown** in un’unica operazione ordinata.
@@ -248,8 +244,3 @@ L’esecuzione del programma crea `output.md` e una cartella `assets` popolata c
 Ora disponi di un pattern collaudato per **save docx as markdown** usando Aspose.Words, completo di un callback che **extract images from word** e li salva in una cartella `assets` ordinata. Che tu stia costruendo un generatore di documentazione, una pipeline per siti statici, o semplicemente abbia bisogno di archiviare report in Markdown leggero, questo approccio scala agevolmente.
 
 Ricorda, puoi **convert word to markdown** per intere cartelle, personalizzare il callback per rinominare i file come preferisci, o anche sostituire
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

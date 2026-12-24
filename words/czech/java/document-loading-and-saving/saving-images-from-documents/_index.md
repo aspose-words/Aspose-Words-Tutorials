@@ -11,12 +11,6 @@ url: /cs/java/document-loading-and-saving/saving-images-from-documents/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení stránky jako JPEG a extrakce obrázků z dokumentů v Aspose.Words pro Java
 
 V tomto tutoriálu se dozvíte, jak **uložit stránku jako jpeg** z dokumentu Word a jak **extrahovat obrázky z Word** souborů pomocí Aspose.Words pro Java. Provedeme vás reálnými scénáři, jako je nastavení jasu obrázku, úprava rozlišení obrázku v Javě a vytvoření více stránkového TIFFu. Každý krok obsahuje připravené ukázky kódu, které můžete zkopírovat, vložit a okamžitě vidět výsledky.
@@ -242,11 +236,3 @@ Nyní máte kompletní sadu nástrojů pro **ukládání stránky jako jpeg**, e
 **Last Updated:** 2025-12-27  
 **Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

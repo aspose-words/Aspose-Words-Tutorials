@@ -60,23 +60,11 @@ og_description: Naucz się w kilka minut osadzić pochyły znak wodny tekstowy z
 og_image_alt: Poradnik pokazujący, jak dodać ukośny znak wodny tekstowy z niestandardową czcionką do dokumentu Word przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz ukośny znak wodny tekstowy z niestandardową czcionką w dokumencie Word przy użyciu Aspose.Words
 Ten tutorial przeprowadza Cię przez proces tworzenia nowego dokumentu Word, konfigurowania ukośnego znaku wodnego tekstowego z wybranymi ustawieniami czcionki, zastosowania go za pomocą API Document.Watermark.SetText oraz zapisania wyniku jako plik .docx. Po zakończeniu będziesz mieć profesjonalnie oznaczony znakami wodnymi dokument, który prezentuje Twoją markę lub własność. Krok po kroku przygotowany kod jest gotowy do skopiowania do dowolnego projektu .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: Word przełączy się na domyślną czcionkę dla znaku wodnego, więc tekst 
 
 **Q: Czy można dodać znak wodny do istniejącego pliku `.docx` zamiast tworzyć nowy?**  
 A: Wczytaj istniejący plik za pomocą `Document document = new Document(\"Existing.docx\");`, następnie skonfiguruj `TextWatermarkOptions` i wywołaj `document.Watermark.SetText`, jak pokazano.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

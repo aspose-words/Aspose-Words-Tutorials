@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met bereiken
 
 De Aspose.Words voor .NET-tutorials "Tekstverwerking met bereiken" vormen een uitgebreide bron om te leren hoe u tekstreeksen in Word-documenten kunt bewerken en gebruiken. Deze tutorials leiden u door praktische voorbeelden en laten u zien hoe u tekstreeksen kunt selecteren, kopiëren, verplaatsen en verwijderen, en hoe u specifieke opmaak op die reeksen kunt toepassen.
@@ -26,14 +20,3 @@ Of u nu een beginner of een ervaren ontwikkelaar bent, deze tutorials helpen u d
 | --- | --- |
 | [Bereiken Tekst verwijderen in Word-document](./ranges-delete-text/) | Leer hoe je tekst uit een bereik in een Word-document verwijdert met Aspose.Words voor .NET met deze stapsgewijze tutorial. Perfect voor C#-ontwikkelaars. |
 | [Bereiken Tekst ophalen in Word-document](./ranges-get-text/) | Extraheer moeiteloos tekst uit Word-documenten met Aspose.Words voor .NET. Volg onze gedetailleerde handleiding om eenvoudig aan de slag te gaan. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

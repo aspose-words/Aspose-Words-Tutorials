@@ -52,10 +52,6 @@ title: Резюмировать документ Word с помощью API Open
 url: /ru/net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сводка Word‑документа с помощью OpenAI API на C#
 
 Если вам нужно **сводить содержание Word‑документа** программно, это руководство покажет, как это сделать. Загрузив Word‑файл в C# и вызвав сервис OpenAI, вы сможете генерировать лаконичные резюме за секунды. Решение работает с официальным OpenAI API и популярным GroupDocs Viewer SDK, поэтому вы получаете надёжные результаты без создания собственной языковой модели.
@@ -264,8 +260,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Как суммировать Word‑документ с помощью AI‑провайдеров в C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
 - [Сводка Word‑документа в C# – пошаговое руководство с использованием AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

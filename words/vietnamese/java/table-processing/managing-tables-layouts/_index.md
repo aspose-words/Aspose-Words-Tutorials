@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý Bảng và Bố cục trong Tài liệu
-
 
 ## Giới thiệu
 
@@ -129,14 +122,3 @@ Chắc chắn rồi! Aspose.Words for Java hỗ trợ nhiều định dạng tà
 ## Phần kết luận
 
 Trong hướng dẫn toàn diện này, chúng tôi đã khám phá những điều cơ bản và phức tạp của việc quản lý bảng và bố cục trong tài liệu bằng Aspose.Words for Java. Từ việc tạo bảng cơ bản đến thao tác bố cục nâng cao, giờ đây bạn đã có kiến thức và ví dụ về mã nguồn để nâng cao khả năng xử lý tài liệu của mình. Hãy nhớ rằng bố cục tài liệu hiệu quả là điều cần thiết để tạo ra các tài liệu trông chuyên nghiệp và Aspose.Words cung cấp cho bạn các công cụ để đạt được điều đó.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

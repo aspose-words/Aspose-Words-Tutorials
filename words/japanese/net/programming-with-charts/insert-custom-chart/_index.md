@@ -56,23 +56,11 @@ og_description: チャートの既定データを自分の配列に置き換え�
 og_image_alt: Aspose.Words for .NET を使用して作成されたカスタム column chart を含む Word ドキュメントのスクリーンショット
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word ドキュメントにカスタム column chart を挿入する
 このチュートリアルでは、Word ドキュメントを作成し、column chart を挿入し、既定のデータをクリアして、2 次元配列からカスタム値を設定する手順を説明します（各行をシリーズ、各列をカテゴリにマッピング）。また、ファイルを保存する前にチャートタイトルを追加する方法も示します。手順に従って、Word ファイル内に完全にカスタマイズされたチャートを作成しましょう。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -112,12 +100,3 @@ A: `InsertChart` が返す `Shape` の `Width` と `Height` プロパティを�
 
 **Q: チャートの各列にデータラベルをすばやく表示する方法はありますか？**  
 A: 各シリーズを追加した後に `chartObj.Series[i].HasDataLabel = true;` を設定するか、`chartObj.Series` をループして `HasDataLabel` を有効にすれば、チャートに値が表示されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

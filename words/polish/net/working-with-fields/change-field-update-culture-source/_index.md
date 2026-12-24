@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień pole Aktualizacja źródła kultury
 
 ## Wstęp
@@ -104,14 +98,3 @@ Tak, możesz ustawić `FieldUpdateCultureSource` Do `FieldUpdateCultureSource.Do
 
 ### Jak sformatować daty według innego wzoru?
 Możesz zmienić wzorzec formatu daty w `InsertField` metoda poprzez modyfikację `\\@` wartość przełącznika.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

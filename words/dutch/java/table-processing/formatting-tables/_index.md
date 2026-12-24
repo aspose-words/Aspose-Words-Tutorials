@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen opmaken in documenten
 
 ## Invoering
@@ -154,14 +148,3 @@ Ja, u kunt de `DocumentBuilder` om afbeeldingen in tabelcellen in te voegen.
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor Java?  
 Controleer de [documentatie](https://reference.aspose.com/words/java/) of de [ondersteuningsforum](https://forum.aspose.com/c/words/8/) voor gedetailleerde gidsen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

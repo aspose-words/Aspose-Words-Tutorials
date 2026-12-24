@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลิงก์แยกไปข้างหน้าในเอกสาร Word
-
 
 ## การแนะนำ
 
@@ -137,14 +130,3 @@ textBox.Previous?.BreakForwardLink();
 ### ฉันสามารถหาทรัพยากรเพิ่มเติมเกี่ยวกับการทำงานกับ Aspose.Words ได้จากที่ใด
 
 สำหรับข้อมูลเพิ่มเติมและทรัพยากร คุณสามารถเยี่ยมชมได้ที่ [เอกสารประกอบ Aspose.Words](https://reference.aspose.com/words/net/) และ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

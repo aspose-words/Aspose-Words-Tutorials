@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İçindekiler Tablosu Olan Bir Word Belgesi Oluşturun
 Bu örnek, DocumentBuilder sınıfı kullanılarak oluşturulan etkileşimli İçindekiler Tablosu (TOC) içeren bir Word belgesi oluşturmak için Aspose.Words for .NET'in nasıl kullanılacağını gösterir. Kod, çeşitli düzeylerde başlıkların nasıl ekleneceğini, bunların nasıl biçimlendirileceğini ve ortaya çıkan belgenin .docx dosyası olarak nasıl kaydedileceğini gösterir. Kolay bir uygulama için aşağıdaki adımları izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-table-contents" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 1. Önkoşullar: Bilgisayarınızda .NET'in yüklü olduğundan emin olun.
 2. Aspose.Words'ü yükleyin: 
@@ -34,13 +22,3 @@ Bu örnek, DocumentBuilder sınıfı kullanılarak oluşturulan etkileşimli İ�
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

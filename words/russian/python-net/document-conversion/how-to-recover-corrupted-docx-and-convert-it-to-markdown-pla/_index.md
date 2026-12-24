@@ -39,10 +39,6 @@ title: Как восстановить повреждённый docx и конв
 url: /ru/python/document-conversion/how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как восстановить повреждённый docx и конвертировать его в markdown, plain text и PDF с помощью Aspose.Words
 
 Если вам нужно **восстановить повреждённые docx** файлы, это руководство покажет надёжный программный способ сделать это. С помощью Aspose.Words for Python вы можете загрузить повреждённый документ Word, извлечь его содержимое, а затем **конвертировать docx в markdown**, **конвертировать docx в plain text**, или даже сохранить результат в PDF.
@@ -239,15 +235,9 @@ Aspose.Words сохраняет объединённые ячейки при к�
 
 ---
 
-
 ## Что следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

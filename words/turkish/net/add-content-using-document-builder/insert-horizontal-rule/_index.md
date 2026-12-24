@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yatay Çizgili Word Belgesi Oluşturun
 Bu örnek, Word belgesi oluşturmak ve DocumentBuilder kullanarak yatay bir kural eklemek için Aspose.Words for .NET'in kullanımını gösterir. Belgelerinizi etkili bir şekilde nasıl biçimlendireceğinizi öğrenmek için aşağıdaki adımları izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 1. Aspose.Words'ü yükleyin: Visual Studio'da NuGet Paket Yöneticisini kullanın.
    - Projenizi Visual Studio’da açın.
@@ -35,17 +23,6 @@ Bu örnek, Word belgesi oluşturmak ve DocumentBuilder kullanarak yatay bir kura
    using Aspose.Words.Drawing;
    ```
 
-
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

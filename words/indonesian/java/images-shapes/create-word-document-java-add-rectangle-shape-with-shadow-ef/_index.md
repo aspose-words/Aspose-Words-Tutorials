@@ -23,10 +23,6 @@ title: Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek B
 url: /id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Word Document Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan
 
 Pernahkah Anda perlu **create word document java** dan membuatnya terlihat lebih halus? Mungkin Anda sedang membangun generator laporan dan halaman polos tidak cukup. Kabar baiknya? Dengan Aspose.Words untuk Java Anda dapat menambahkan bentuk persegi panjang ke dokumen, memberi warna, bahkan menambahkan bayangan halus—semua dalam beberapa baris kode.
@@ -204,8 +200,3 @@ Anda kini memiliki resep lengkap end‑to‑end untuk **create word document j
 Apa selanjutnya? Coba susun beberapa bentuk, bereksperimen dengan `ShadowStyle.ETCHED` untuk tampilan berbeda, atau gabungkan dengan pembuatan tabel untuk membangun laporan lengkap. Kemungkinannya hanya dibatasi oleh imajinasi Anda (dan mungkin tingkat lisensi Aspose).
 
 Jika Anda menemui kendala atau memiliki ide untuk peningkatan lebih lanjut, tinggalkan komentar di bawah. Selamat coding, dan nikmati membuat dokumen Word Anda menjadi lebih menarik!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

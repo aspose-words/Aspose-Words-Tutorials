@@ -36,10 +36,6 @@ title: Jak ustawić nazwę tagu i dodać SDT w dokumencie Word przy użyciu C#
 url: /pl/java/document-manipulation/how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić nazwę tagu i dodać SDT w dokumencie Word przy użyciu C#
 
 Jeśli potrzebujesz **ustawić nazwę tagu** dla StructuredDocumentTag (SDT) podczas pracy z plikami Word, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz kompletny, gotowy do uruchomienia przykład, który **tworzy kontrolkę zawartości**, zapisuje tekst do tagu i **modyfikuje dokument Word** od początku do końca.
@@ -223,8 +219,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/)
 - [Dokument Word – Jak usunąć zawartość](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

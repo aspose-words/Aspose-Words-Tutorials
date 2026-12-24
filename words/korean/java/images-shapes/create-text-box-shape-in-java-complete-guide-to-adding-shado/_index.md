@@ -63,10 +63,6 @@ title: Java에서 텍스트 박스 모양 만들기 – 그림자 추가 완전 
 url: /ko/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 텍스트 상자 모양 만들기 – 그림자 추가에 대한 완전 가이드
 
 Java에서 **create text box shape**을(를) 만들고 세련된 드롭 그림자를 적용하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 보고서를 생성하거나 마케팅 전단지를 만들거나 문서 스타일링을 즐기고 있든, 그림자가 있는 텍스트 상자는 출력물을 훨씬 더 전문적으로 보이게 할 수 있습니다.
@@ -276,8 +272,3 @@ API는 동일합니다; 차이점은 모양 타입뿐입니다. 텍스트 상자
 ## 다음에 배워야 할 내용은?
 
 - [Java로 Word 문서 만들기 – 사각형 모양에 그림자 효과 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

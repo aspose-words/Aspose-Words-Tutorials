@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حدد محاذاة تسمية متعددة الأسطر في الرسم البياني
 
 ## مقدمة
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## الخطوة 1: إعداد دليل المستندات الخاص بك
 
 أولاً، علينا تحديد مسار مجلد مستندك. هذا هو المكان الذي سيتم حفظ مستند Word فيه.
-
 
 دعنا نحدد المسار إلى دليل المستند الخاص بك. استبدل `"YOUR DOCUMENT DIRECTORY"` مع المسار الفعلي الذي تريد حفظ مستندك فيه.
 
@@ -133,14 +126,3 @@ Aspose.Words for .NET هي مكتبة فعّالة تُمكّن المطورين
 ### ما هي متطلبات النظام لـ Aspose.Words for .NET؟
 
 يتطلب Aspose.Words لـ .NET بيئة .NET. يمكنك الاطلاع على متطلبات النظام المحددة في [التوثيق](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

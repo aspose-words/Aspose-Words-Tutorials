@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة قسم جديد إلى مستند Word
 
 يُسهّل Aspose.Words for .NET العمل مع مستندات Word من خلال توفير واجهات برمجة تطبيقات قوية للتعامل مع هياكل المستندات المعقدة. يرشدك هذا البرنامج التعليمي إلى كيفية إضافة قسم جديد إلى مستند Word برمجيًا. باستخدام `Document` و `DocumentBuilder` ستتعلم من خلال هذه الدروس كيفية تهيئة مستند، وإضافة نص، وإضافة قسم جديد. مثالي للمطورين الذين يتطلعون إلى أتمتة إنشاء مستندات Word ومعالجتها بدقة.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/add-section" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت لـ Aspose.Words لـ .NET  
 
 1. تنزيل Aspose.Words لـ .NET:  
@@ -48,12 +36,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

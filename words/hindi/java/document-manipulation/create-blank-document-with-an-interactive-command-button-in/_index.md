@@ -52,10 +52,6 @@ title: जावा का उपयोग करके वर्ड में �
 url: /hi/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके Word में एक इंटरैक्टिव कमांड बटन के साथ खाली दस्तावेज़ बनाएं
 
 यदि आपको **create blank document** बनाना है जो एक क्लिक करने योग्य बटन रखता हो, तो यह गाइड आपको Aspose.Words for Java के साथ इसे कैसे करना है, बिल्कुल दिखाएगा। आप एक इंटरैक्टिव फ़ॉर्म बनाना, एक ActiveX बटन जोड़ना, और अंत में Word फ़ाइल को सहेजना सीखेंगे—सभी कुछ संक्षिप्त चरणों में।
@@ -226,8 +222,3 @@ Document created: CommandButton.docx
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create Vba Project in Word Document](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

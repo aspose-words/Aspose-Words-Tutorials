@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين مجلدات الخطوط حسب الأولوية
 
 ## مقدمة
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersWithPriority.pdf");
 
 ### هل من الممكن استخدام مسارات الشبكة لمجلدات الخطوط المخصصة؟
 نعم، يمكنك تحديد مسارات الشبكة كمجلدات خطوط مخصصة، مما يسمح لك بمركزية موارد الخطوط على موقع الشبكة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

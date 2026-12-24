@@ -22,10 +22,6 @@ title: Aspose फ़ॉन्ट प्रतिस्थापन – C# मे
 url: /hi/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose फ़ॉन्ट प्रतिस्थापन – फ़ॉन्ट सेटिंग्स को कॉन्फ़िगर करने के लिए पूर्ण गाइड
 
 क्या आप कभी ऐसे दस्तावेज़ से मिले हैं जो अचानक आपके कस्टम टाइपफ़ेस को किसी सामान्य फ़ॉन्ट से बदल देता है? यही **aspose font substitution** अपना काम कर रहा है—ग़ायब फ़ॉन्ट को सबसे नज़दीकी मिलते‑जुलते फ़ॉन्ट से बदलना। यह सुविधाजनक है, लेकिन यदि आपको *सटीक* रूप से पता करना है कि कौन सा फ़ॉन्ट बदला गया, तो आपको लाइब्रेरी की warning सिस्टम को उपयोग करना होगा और फ़ॉन्ट सेटिंग्स को स्वयं कॉन्फ़िगर करना होगा।
@@ -242,8 +238,3 @@ loadOptions.FontSettings.SubstitutionSettings.DefaultFontSubstitution = false;
 ---  
 
 ![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

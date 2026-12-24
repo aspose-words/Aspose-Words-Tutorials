@@ -46,23 +46,11 @@ og_description: Aspose.Words for .NET を使用して、Word の列グラフで�
 og_image_alt: Aspose.Words for .NET を使用し、プロット領域の枠線が非表示で軸線が表示されたままの列グラフを含む Word ドキュメントを示すガイドです。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用した列グラフのプロット領域枠線を非表示にする
 このチュートリアルでは、Word ドキュメントの生成、列グラフの挿入、サンプルデータの入力、そして軸線は表示したままグラフのプロット領域枠線を非表示にする方法を学びます。ステップバイステップのコードで各操作を示し、最後にドキュメントを保存するので、すぐに結果を確認できます。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -102,12 +90,3 @@ A: はい、`Stroke` プロパティは `ChartType` に依存しないため、`
 
 **Q: `columnChart.Series.Clear()` を呼び出した後、ドキュメントを保存する前にチャートをリフレッシュする必要がありますか？**  
 A: 追加のリフレッシュは不要です。系列をクリアして新しい系列を追加すると内部的にチャートが更新され、`wordDoc.Save(...)` が現在の状態を .docx ファイルに書き込みます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

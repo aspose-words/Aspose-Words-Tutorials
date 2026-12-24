@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kryptera Docx med lösenord
 
 ## Introduktion
@@ -100,15 +94,3 @@ Om du glömmer lösenordet finns det inget sätt att återställa det krypterade
 ### Stöder Aspose.Words för .NET batchkryptering av flera dokument?
 
 Ja, du kan skriva ett skript för att loopa igenom flera dokument och tillämpa kryptering på vart och ett med samma steg som beskrivs i den här handledningen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

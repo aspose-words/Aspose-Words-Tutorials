@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte spojnicový graf ve Wordu pomocí Aspose.Words  
 
 Aspose.Words pro .NET umožňuje vývojářům snadno vytvářet vizuálně přitažlivé a profesionální dokumenty. Tento tutoriál vás krok za krokem provede vytvořením spojnicového grafu v dokumentu Word pomocí Aspose.Words pro .NET. Ať už vytváříte sestavy, dashboardy nebo prezentace, možnost vkládat dynamické grafy zvyšuje dopad vašich dokumentů. Pro začátek postupujte podle jednoduchého příkladu kódu, doplněného podrobným vysvětlením, obrázky a tipy pro zajištění bezproblémové integrace do vašeho projektu.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/create-chart-using-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 
 1. Stáhněte si Aspose.Words pro .NET:  
@@ -38,16 +26,6 @@ Aspose.Words pro .NET umožňuje vývojářům snadno vytvářet vizuálně při
    - Pro vyhodnocení si vyžádejte [dočasná licence](https://purchase.aspose.com/temporary-license/).  
    - Zakupte si plnou licenci od [Obchod Aspose](https://purchase.aspose.com/buy).  
 
-
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

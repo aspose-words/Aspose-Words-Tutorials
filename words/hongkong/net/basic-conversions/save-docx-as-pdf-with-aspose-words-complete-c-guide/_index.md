@@ -23,10 +23,6 @@ title: 使用 Aspose.Words 將 docx 另存為 PDF – 完整 C# 指南
 url: /zh-hant/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 pdf – 完整 C# 教程
 
 是否曾經需要 **save docx as pdf**，卻不確定哪個函式庫能提供乾淨且可存取的結果？你並不孤單。許多開發者在想要 **convert word to pdf** 同時遵守 PDF/UA 標準時，常會卡關。
@@ -242,8 +238,3 @@ A: 可以在儲存前使用 `Paragraph.ParagraphTag` 為段落指定語意標籤
 祝開發順利，願你的 PDF 永遠具備可存取性！ 🚀
 
 ![save docx as pdf 範例](/images/save-docx-as-pdf.png){alt="使用 Aspose.Words 將 docx 另存為 pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

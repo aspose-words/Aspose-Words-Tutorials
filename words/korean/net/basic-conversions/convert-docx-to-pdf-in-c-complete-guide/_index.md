@@ -22,10 +22,6 @@ title: C#에서 DOCX를 PDF로 변환하는 완전 가이드
 url: /ko/net/basic-conversions/convert-docx-to-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 DOCX를 PDF로 변환 – 완전 가이드
 
 실시간으로 **DOCX를 PDF로 변환**해야 할 때, 기본 옵션이 원하는 정확한 레이아웃을 제공하지 않는 이유가 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 엔터프라이즈 애플리케이션에서 워드 문서를 정확한 PDF로 변환하는 일은 일상적인 작업이며, 특히 떠다니는 도형을 인라인 태그로 변환해야 할 때 더욱 그렇습니다.  
@@ -234,8 +230,3 @@ namespace DocxToPdfDemo
 다른 변환에 관심이 있다면—예를 들어 비밀번호가 걸린 파일에 대한 **convert word to pdf c#** 혹은 사용자 정의 폰트 삽입—Aspose.Words 문서를 확인하거나 이 시리즈의 다음 튜토리얼을 살펴보세요. 다양한 `PdfSaveOptions` 값을 실험해 보면 라이브러리의 유연성을 금방 체감할 수 있을 것입니다.
 
 궁금한 점이 있거나 발견한 멋진 트릭을 공유하고 싶다면 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη θέσης στο τραπέζι
 
 ## Εισαγωγή
@@ -110,14 +104,3 @@ else
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση;
 
 Ναι, μπορείτε να αποκτήσετε ένα [δωρεάν δοκιμή](https://releases.aspose.com/) ή ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για να δοκιμάσετε το Aspose.Words για .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

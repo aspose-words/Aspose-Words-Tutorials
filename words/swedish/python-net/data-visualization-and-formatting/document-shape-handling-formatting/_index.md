@@ -7,12 +7,7 @@ weight: 13
 url: /sv/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa visuellt imponerande dokumentformer och layouter
-
 
 ## Introduktion
 
@@ -105,9 +100,3 @@ Du kan lägga till bilder till ditt dokument med hjälp av`append_image` metod s
 
 ### Finns det mer avancerade funktioner tillgängliga i Aspose.Words för Python?
 Ja, Aspose.Words för Python erbjuder ett brett utbud av avancerade funktioner, inklusive tabeller, diagram, hyperlänkar och mer, för att skapa dynamiska och engagerande dokument.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

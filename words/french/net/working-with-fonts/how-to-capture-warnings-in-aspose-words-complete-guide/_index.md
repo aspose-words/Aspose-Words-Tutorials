@@ -22,10 +22,6 @@ title: Comment capturer les avertissements dans Aspose.Words – Guide complet
 url: /fr/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment capturer les avertissements dans Aspose.Words – Guide complet
 
 Vous vous êtes déjà demandé **comment capturer les avertissements** qui apparaissent lorsque Aspose.Words charge un document ? Dans de nombreux projets réels, vous verrez des alertes de substitution de police, des notes de fonctionnalité obsolète, ou même des messages liés à la sécurité. Les ignorer, c’est comme conduire avec le pare-brise fissuré—vous pouvez arriver à destination, mais vous ne saurez jamais quand quelque chose va se casser.
@@ -268,8 +264,3 @@ Nous avons couvert **comment capturer les avertissements** dans Aspose.Words, d�
 Prochaines étapes ? Essayez de remplacer les appels `Console.WriteLine` par un logger structuré comme Serilog, ou envoyez les avertissements vers Application Insights pour une surveillance en temps réel. Vous pouvez également explorer le pattern `DocumentVisitor` si vous devez inspecter le contenu du document après le chargement.
 
 Des questions sur d’autres types d’avertissements ou sur les stratégies d’incorporation de polices ? Laissez un commentaire ci‑dessous—bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

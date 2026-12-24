@@ -62,23 +62,11 @@ og_description: Tanulja meg, hogyan ágyazhat be ferde szöveges vízjelet sajá
 og_image_alt: Útmutató, amely bemutatja, hogyan adhat hozzá átlós szöveges vízjelet egyedi betűtípussal egy Word dokumentumhoz az Aspose.Words for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átlós szöveges vízjel létrehozása egyedi betűtípussal Word dokumentumban az Aspose.Words for .NET használatával
 Ez a bemutató végigvezeti Önt egy új Word dokumentum létrehozásán, egy átlós szöveges vízjel beállításán a kívánt betűtípus-beállításokkal, annak alkalmazásán a Document.Watermark.SetText API-n keresztül, és az eredmény .docx fájlként történő mentésén. A végére egy professzionálisan vízjelezett dokumentumot kap, amely bemutatja márkáját vagy tulajdonjogát. A lépésről‑lépésre kód készen áll a másolásra bármely .NET projektbe.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: A Word a vízjelhez az alapértelmezett betűtípust fogja használni, így a
 
 **Q: Lehetséges-e egy meglévő `.docx` fájlhoz hozzáadni a vízjelet egy új létrehozása helyett?**  
 A: Töltse be a meglévő fájlt a `Document document = new Document(\"Existing.docx\");` kóddal, majd állítsa be a `TextWatermarkOptions`-t és hívja meg a `document.Watermark.SetText`-et a példában látható módon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

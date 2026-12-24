@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uitgebreide handleiding - Word-documenten maken met Python
 
 ## Invoering
@@ -172,14 +166,3 @@ Ja, Aspose.Words voor Python ondersteunt samenvoegfunctionaliteit. Met deze func
 ### 8. Is Aspose.Words voor Python geschikt voor het genereren van complexe documenten met meerdere secties en headers?
 
 Ja, Aspose.Words voor Python is ontworpen om complexe documenten met meerdere secties, kopteksten, voetteksten en pagina-instellingen te verwerken. U kunt de structuur van het document programmatisch creëren en naar behoefte aanpassen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

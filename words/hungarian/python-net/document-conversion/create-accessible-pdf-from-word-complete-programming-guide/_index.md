@@ -31,10 +31,6 @@ title: Hozzon létre akadálymentes PDF-et Wordből – Teljes programozási út
 url: /hu/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et Wordből – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre akadálymentes PDF** fájlokat közvetlenül egy Word dokumentumból anélkül, hogy végtelen beállítások között keresgélnél? Nem vagy egyedül – az akadálymentesség elengedhetetlen, különösen jogi, oktatási vagy vállalati tartalmak esetén, amelyeknek meg kell felelniük a PDF/UA‑1 szabványoknak. Ebben az útmutatóban lépésről lépésre végigvezetünk a `.docx` teljesen kompatibilis PDF‑é konvertálásán.
@@ -169,8 +165,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Hozzon létre akadálymentes PDF-et Wordből – Teljes útmutató](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Word fájl konvertálása PDF‑be](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

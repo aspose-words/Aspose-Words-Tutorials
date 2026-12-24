@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PDF 保存为 Jpeg
 
 ## 介绍
@@ -100,15 +94,3 @@ PDF 加载完成后，就可以进行转换了。这一步非常简单。
 
 ### 在哪里可以找到有关 Aspose.Words 的更多教程？
 查看 [文档](https://reference.aspose.com/words/net/) 获得大量教程和指南。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

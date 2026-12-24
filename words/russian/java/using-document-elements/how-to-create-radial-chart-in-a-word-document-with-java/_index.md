@@ -35,10 +35,6 @@ title: Как создать радиальную диаграмму в доку
 url: /ru/java/using-document-elements/how-to-create-radial-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать радиальную диаграмму в документе Word с помощью Java
 
 Если вам нужно создать радиальную диаграмму в документе Word, это руководство покажет точные шаги. Вы также узнаете, как добавить подписи данных диаграммы и вставить данные серии, чтобы диаграмма была готова к презентации.
@@ -191,8 +187,3 @@ public class RadialChartExample {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

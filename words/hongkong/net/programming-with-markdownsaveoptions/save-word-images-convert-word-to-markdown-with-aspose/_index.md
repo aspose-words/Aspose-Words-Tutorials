@@ -20,10 +20,6 @@ title: 儲存 Word 圖像 – 使用 Aspose 將 Word 轉換為 Markdown
 url: /zh-hant/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 儲存 Word 圖片 – 使用 Aspose 將 Word 轉換為 Markdown
 
 有沒有曾經在將 `.docx` 轉換成 Markdown 時，需要 **儲存 Word 圖片**？你並不孤單。許多開發者在轉換時會遇到圖片被全部合併成一個檔案，甚至完全遺失的問題。  
@@ -259,8 +255,3 @@ class Program
 在實際專案中試試看，依照你的命名慣例調整命名邏輯，讓自動化負責繁重的工作。祝開發愉快！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

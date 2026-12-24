@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントビルダーなしでテキストを含むフィールドを挿入
 
 ## 導入
@@ -119,14 +113,3 @@ FieldIncludeTextはWord文書に特化しています。他の形式では、Asp
 
 ### Aspose.Words for .NET の無料試用版を入手するにはどうすればいいですか?  
 無料トライアルは [ここ](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

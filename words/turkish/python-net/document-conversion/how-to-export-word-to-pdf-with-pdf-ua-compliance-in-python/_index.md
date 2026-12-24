@@ -36,10 +36,6 @@ title: Python'da PDF/UA uyumluluğu ile Word'ü PDF'ye nasıl dışa aktarılır
 url: /tr/python/document-conversion/how-to-export-word-to-pdf-with-pdf-ua-compliance-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Word to PDF with PDF/UA compliance in Python
 
 Eğer **Word'ü PDF'ye dışa aktarmak** ve dosyanın PDF/UA standartlarına uygun olmasını sağlamak istiyorsanız, bu kılavuz tam olarak nasıl yapılacağını gösterir. **Uyumluluğu nasıl ayarlayacağınızı**, **PDF/UA uyumlu bir dosya nasıl oluşturacağınızı** ve Aspose.Words for Python ile **PDF/UA belgeleri nasıl yaratacağınızı** adım adım anlatacağız.
@@ -158,8 +154,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 
 - [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Create Accessible PDF from Word with Python – Step‑by‑Step Guide](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

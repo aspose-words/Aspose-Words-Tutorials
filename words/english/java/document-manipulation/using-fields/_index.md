@@ -7,16 +7,8 @@ weight: 11
 url: /java/document-manipulation/using-fields/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Fields in Aspose.Words for Java
 
- 
 ## Introduction to Using Fields in Aspose.Words for Java
 
 In this step-by-step guide, we'll explore how to use fields in Aspose.Words for Java. Fields are powerful placeholders that can dynamically insert data into your documents. We'll cover various scenarios, including basic field merging, conditional fields, working with images, and alternating row formatting. We'll provide Java code snippets and explanations for each scenario.
@@ -129,14 +121,3 @@ If you need assistance, have questions, or encounter issues while using Aspose.W
 ### Is Aspose.Words for Java compatible with different Java IDEs?
 
 Yes, Aspose.Words for Java is compatible with various Java Integrated Development Environments (IDEs) such as Eclipse, IntelliJ IDEA, and NetBeans. You can integrate it into your preferred IDE to streamline your document processing tasks.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何恢复 docx – 读取损坏 Word 文件的完整指南
 url: /zh/java/document-loading-and-saving/how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何恢复 docx – 读取损坏的 Word 文件完整指南
 
 是否曾经想过 **how to recover docx** 文件在拒绝打开时该怎么办？这种情况即使是最有经验的用户也会遇到——可能是保存过程中突然断电，或是网络故障导致 Word 文档损坏。好消息是，你不必丢弃该文件；你可以通过编程方式读取损坏的 Word 文件并提取仍然可恢复的内容。
@@ -180,8 +176,3 @@ Recovered document saved to: YOUR_DIRECTORY/Recovered.docx
 接下来做什么？可以在高吞吐量的批处理作业中将 `RecoveryMode.RECOVER_WITH_WARNINGS` 替换为 `RECOVER_SILENTLY`，或尝试仅使用 `doc.getText()` 提取纯文本。你也可以探索将恢复的文档转换为 PDF 或 HTML——使用 Aspose.Words 只需一行代码即可实现。
 
 对 Word 文档恢复还有其他疑问，或想了解如何处理加密文件？欢迎留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

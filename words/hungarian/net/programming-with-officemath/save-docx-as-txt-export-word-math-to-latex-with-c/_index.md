@@ -24,10 +24,6 @@ title: DOCX mentése TXT-ként – Word-matematika exportálása LaTeX-be C#-val
 url: /hu/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése txt‑ként – Word matematikai képletek exportálása LaTeX‑be C#‑val
 
 Valaha szükséged volt **docx mentése txt‑ként**, de aggódtál, hogy a képletek eltűnnek vagy olvashatatlan szöveggé válnak? Nem vagy egyedül. Sok fejlesztő szembesül ezzel, amikor **word konvertálása txt‑re** próbálja a további feldolgozáshoz, különösen tudományos vagy oktatási alkalmazásokban, ahol a LaTeX‑kész képletek elengedhetetlenek.
@@ -217,8 +213,3 @@ Próbáld ki, finomítsd a kódot a saját környezetedhez, és szólj, hogyan s
 ---
 
 ![Képernyőkép egy docx txt‑ként mentésével létrehozott txt fájlról, LaTeX egyenletekkel](/images/save-docx-as-txt-latex.png "docx mentése txt példaként")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

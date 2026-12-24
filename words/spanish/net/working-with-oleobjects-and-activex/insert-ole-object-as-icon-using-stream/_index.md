@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar objeto Ole como icono usando Stream
 
 ## Introducción
@@ -105,14 +99,3 @@ El método generará una excepción. Asegúrese de que las rutas de sus archivos
 
 ### ¿Es posible vincular el objeto incrustado en lugar de incrustarlo?
 Sí, Aspose.Words le permite insertar objetos OLE vinculados, que hacen referencia al archivo sin incrustar su contenido.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

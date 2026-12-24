@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koşullu Biçimlendirmeyi Tanımla
 
 ## giriiş
@@ -128,14 +122,3 @@ Bu eğitim tablolara odaklansa da, .NET için Aspose.Words çeşitli belge öğe
 
 ### Büyük belgeler için koşullu biçimlendirmeyi otomatikleştirebilir miyim?
 Evet, kodunuzda döngüler ve koşullar kullanarak süreci otomatikleştirebilir, büyük belgeler için verimli hale getirebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

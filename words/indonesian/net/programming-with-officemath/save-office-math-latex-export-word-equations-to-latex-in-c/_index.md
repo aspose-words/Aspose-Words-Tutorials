@@ -24,10 +24,6 @@ title: Simpan Office Math LaTeX – Ekspor Persamaan Word ke LaTeX dalam C#
 url: /id/net/programming-with-officemath/save-office-math-latex-export-word-equations-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save office math latex – Export Word equations to LaTeX with Aspose.Words
 
 Pernah membutuhkan untuk **save office math latex** dari file `.docx` tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian, dan kabar baiknya solusinya cukup sederhana. Dalam panduan ini kami akan menjelaskan langkah‑langkah tepat untuk mengekspor persamaan Word latex (bahkan MathML) menggunakan Aspose.Words untuk .NET, sambil menunjukkan cara **save word plain text** bersama dengan matematika.
@@ -216,8 +212,3 @@ class Program
 
 - **Kekhawatiran performa untuk dokumen besar?**  
   Pustaka ini men‑stream output, sehingga penggunaan memori tetap wajar. Namun
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

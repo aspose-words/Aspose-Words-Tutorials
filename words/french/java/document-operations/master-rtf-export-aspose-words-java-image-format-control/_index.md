@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'exportation RTF en Java avec Aspose.Words : un guide complet
 
 **Catégorie:** Opérations sur les documents
@@ -208,14 +201,3 @@ A : Rejoignez le [Forums Aspose](https://forum.aspose.com/c/words/10) pour le su
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/words/java/)
 - **Télécharger**: Obtenez la dernière version à partir de [Page des communiqués](https://releases.aspose.com/words/java/)
 - **Achat**
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

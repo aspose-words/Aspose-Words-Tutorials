@@ -7,12 +7,6 @@
 "weight": 1430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-dokumentskydd
 
 Aspose.Words för .NET dokumentskyddshandledning erbjuder en steg-för-steg-guide om hur du skyddar dina Word-dokument med robusta skyddsfunktioner. Dessa handledningar lär dig hur du använder lösenord på dokument, skyddar innehåll med specifika behörigheter, begränsar redigering och modifiering och lägger till digitala signaturer för att säkerställa dokumentintegritet.
@@ -32,14 +26,3 @@ Aspose.Words handledningar för dokumentskydd för .NET guidar dig genom praktis
 | [Hämta skyddstyp i Word-dokument](./get-protection-type/) | Lär dig hur du kontrollerar skyddstypen för Word-dokument med Aspose.Words för .NET. Steg-för-steg-guide, kodexempel och vanliga frågor ingår. |
 | [Skrivskydd i Word-dokument](./read-only-protection/) | Lär dig hur du skyddar dina Word-dokument genom att tillämpa skrivskydd med Aspose.Words för .NET. Följ vår steg-för-steg-guide. |
 | [Ta bort skrivskyddad begränsning](./remove-read-only-restriction/) Ta enkelt bort skrivskyddade begränsningar från Word-dokument med Aspose.Words för .NET med vår detaljerade steg-för-steg-guide. Perfekt för utvecklare. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

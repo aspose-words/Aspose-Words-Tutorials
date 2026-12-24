@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 围栏代码
 
 ## 介绍
@@ -117,14 +111,3 @@ Aspose.Words 是一款商业产品，但您可以下载免费试用版 [这里](
 
 ### Aspose.Words 还提供哪些其他功能？
 Aspose.Words 提供广泛的功能，包括文档转换、基于模板的文档生成、报告等。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

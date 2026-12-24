@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 행 결합
 
 ## 소개
@@ -121,14 +115,3 @@ doc.Save(dataDir + "WorkingWithTables.CombineRows.docx");
 ### 문제가 발생하면 어디에서 도움을 받을 수 있나요?
 
 그만큼 [Aspose.Words 지원 포럼](https://forum.aspose.com/c/words/8) 는 일반적인 문제에 대한 도움을 받고 해결책을 찾을 수 있는 좋은 곳입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

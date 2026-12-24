@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektivní extrakce obsahu v dokumentech Wordu
-
 
 ## Zavedení
 
@@ -122,14 +115,3 @@ Ano, obsah můžete extrahovat ze záhlaví i zápatí pomocí příslušného k
 ### Kde najdu více informací o Aspose.Words pro Python?
 
 Pro úplnou dokumentaci a reference navštivte [zde](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

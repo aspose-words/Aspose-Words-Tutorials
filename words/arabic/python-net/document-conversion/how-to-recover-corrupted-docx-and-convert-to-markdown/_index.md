@@ -33,10 +33,6 @@ title: كيفية استعادة ملف docx التالف وتحويله إ�
 url: /ar/python/document-conversion/how-to-recover-corrupted-docx-and-convert-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملف docx تالف وتحويله إلى markdown
 
 إذا كنت بحاجة إلى **استعادة ملفات docx التالفة**، يوضح لك هذا الدليل طريقة موثوقة للقيام بذلك باستخدام Aspose.Words for Python. بالإضافة إلى ذلك، ستتعلم كيفية **تحويل docx إلى markdown**، وإنشاء PDF بأشكال مضمنة، وضبط مظهر الشكل الأول بدقة.
@@ -177,8 +173,3 @@ doc.save("YOUR_DIRECTORY/sample_modified.docx")
 - [كيفية استعادة ملفات docx التالفة باستخدام Aspose.Words for Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
 - [كيفية تحويل DOCX إلى PDF في Python باستخدام Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 - [كيفية حفظ Word كـ PDF وتحويل DOCX إلى Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

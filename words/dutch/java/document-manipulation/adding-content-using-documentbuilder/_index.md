@@ -11,12 +11,6 @@ url: /nl/java/document-manipulation/adding-content-using-documentbuilder/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoud toevoegen met DocumentBuilder in Aspose.Words voor Java
 
 ## Introductie tot het toevoegen van inhoud met DocumentBuilder in Aspose.Words voor Java
@@ -351,11 +345,3 @@ Deze antwoorden behandelen de meest voorkomende scenario's bij het werken met As
 **Last Updated:** 2026-01-01  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

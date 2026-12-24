@@ -32,10 +32,6 @@ title: 如何使用 Java 在 Word 文档中隐藏图片文字
 url: /zh/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 在 Word 文档中隐藏图片文字
 
 如果您需要在 Word 文档中**隐藏图片文字**，本指南将向您展示如何使用 Java 完成此操作。您还将学习**如何以编程方式隐藏图片**，查看**隐藏图片代码**，以及了解在需要时如何**删除图片文字**或**使形状不可见**。
@@ -188,8 +184,3 @@ picture.setVisible(false);
 - [创建带隐藏图片的新 Word 文档 – 步骤指南](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [Word 文档 Java – 使用 Aspose.Words 插入并隐藏图片](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [如何使用 Java 在 Word 文档中隐藏形状](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

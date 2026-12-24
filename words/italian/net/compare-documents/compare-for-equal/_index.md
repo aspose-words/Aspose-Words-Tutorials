@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Confronta per uguale nel documento Word
 
 ## Introduzione
@@ -99,15 +93,3 @@ Sì, puoi personalizzare le opzioni di confronto per ignorare determinati tipi d
 
 ### Aspose.Words per .NET supporta il confronto in lingue diverse dall'inglese?
 Sì, Aspose.Words per .NET supporta il confronto di documenti in più lingue.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

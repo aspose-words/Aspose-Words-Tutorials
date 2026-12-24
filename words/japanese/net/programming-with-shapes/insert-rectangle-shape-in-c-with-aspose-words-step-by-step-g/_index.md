@@ -62,10 +62,6 @@ title: C# と Aspose.Words で長方形シェイプを挿入する – ステッ
 url: /ja/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Words で矩形シェイプを挿入する – ステップバイステップガイド
 
 C# から Word ドキュメントに **矩形シェイプを挿入** する必要がある場合、このガイドで具体的な手順を示します。塗りつぶしの色の設定方法、シェイプを非表示にして最終レイアウトに表示させない方法、そしてファイルの保存方法を、数行のコードだけで実現できます。
@@ -273,8 +269,3 @@ class InsertRectangleShapeDemo
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

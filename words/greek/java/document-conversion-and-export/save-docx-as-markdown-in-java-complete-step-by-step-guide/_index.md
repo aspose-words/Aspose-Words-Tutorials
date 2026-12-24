@@ -24,10 +24,6 @@ title: Αποθήκευση docx ως markdown σε Java – Πλήρης Οδη
 url: /el/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως markdown σε Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Θέλετε να **αποθηκεύσετε docx ως markdown** γρήγορα; Σε αυτό το tutorial θα σας καθοδηγήσουμε στη μετατροπή ενός αρχείου Word σε markdown σε Java, διατηρώντας εξισώσεις και εικόνες. Είτε δημιουργείτε έναν static‑site generator είτε χρειάζεστε απλώς μια φορητή κειμενική έκδοση μιας αναφοράς, θα βρείτε όλη τη διαδικασία—*από τη φόρτωση του DOCX μέχρι τη ρύθμιση της ανάλυσης της εικόνας*—εδώ.
@@ -187,8 +183,3 @@ public class DocxToMarkdown {
 - Εμβαθύνετε στις άλλες δυνατότητες markdown του Aspose.Words, όπως προσαρμοσμένα επίπεδα επικεφαλίδων (`mdOptions.setHeadingStyle(HeadingStyle.TITLE)`).  
 
 Έχετε ερωτήσεις σχετικά με **docx to markdown java** ή για την απόδοση **markdown με latex equations**; Αφήστε ένα σχόλιο ή ανοίξτε ένα issue στο αποθετήριο. Καλό coding, και απολαύστε τη μετατροπή των Word εγγράφων σας σε ελαφριά markdown διαμάντια!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

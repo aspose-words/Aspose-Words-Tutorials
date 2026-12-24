@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo dei commenti in Aspose.Words per Java
-
 
 Nel mondo dell'elaborazione dei documenti, l'aggiunta di commenti ai documenti può essere una funzionalità essenziale. Permette la collaborazione, il feedback e l'inserimento di annotazioni sul contenuto. Aspose.Words per Java offre un'API robusta e versatile per lavorare con i documenti e, in questo tutorial passo passo, esploreremo come utilizzare i commenti in Aspose.Words per Java.
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. Conclusion
 In questo tutorial abbiamo imparato a utilizzare i commenti in Aspose.Words per Java. Ora puoi creare documenti dinamici con spiegazioni e annotazioni, migliorando la collaborazione e la chiarezza dei documenti.
 
@@ -96,15 +88,3 @@ Aspose.Words per Java consente di aggiungere commenti di lunghezza variabile, ad
 ### 5. Dove posso accedere ad Aspose.Words per Java?
 
 Ora che hai una conoscenza approfondita dell'utilizzo dei commenti in Aspose.Words per Java, puoi iniziare a creare documenti dinamici e informativi con facilità. Buon lavoro!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Zapisz docx jako txt – Eksportuj równania do LaTeX przy użyciu Aspose
 url: /pl/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako txt – Eksportuj równania Word do LaTeX przy użyciu Aspose.Words
 
 Kiedykolwiek potrzebowałeś **zapisz docx jako txt**, ale napotykałeś problem, gdy Twój dokument zawiera Office Math? Nie jesteś sam. Większość programistów zakłada, że eksport do zwykłego tekstu po prostu usunie wszystko, jednak równania znikają, pozostawiając nieczytelny bałagan.  
@@ -168,8 +164,3 @@ Pokazaliśmy, jak **zapisz docx jako txt** zachowując każde równanie w formac
 Jeśli chcesz **konwertować docx na txt** do dalszego przetwarzania, lub po prostu potrzebujesz **jak eksportować równania** do pracy naukowej, ta metoda jest zarówno niezawodna, jak i łatwa do rozszerzenia. Następnie możesz zbadać **jak eksportować matematykę** do innych języków znaczników (MathML, ASCIIMath) lub połączyć wyjście TXT z generatorami stron statycznych dla dokumentacji.
 
 Miłego kodowania i niech Twoje konwersje będą wolne od błędów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

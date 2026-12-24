@@ -23,10 +23,6 @@ title: Skapa en rektangel och hur man lägger till skugga i C#
 url: /sv/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa rektangelform och hur man lägger till skugga i C#
 
 Har du någonsin behövt **create rectangle shape** i ett Word‑dokument men varit osäker på hur du ger det en subtil drop‑shadow? Du är inte ensam. I många rapporterings‑ eller varumärkes‑scenarier kan en enkel rektangel med en mjuk, halvtransparent skugga få layouten att kännas polerad utan mycket ansträngning.
@@ -161,8 +157,3 @@ Allt detta uppnåddes med bara ett fåtal rader, vilket visar att sofistikerade 
 Känn dig fri att justera suddradie‑radien, färgen eller transparensen tills skuggan ser precis rätt ut för ditt designspråk. API:et är förlåtande, och förändringarna syns omedelbart när du kör konsolappen igen.
 
 Lycka till med kodandet, och må dina dokument alltid ha den extra djupkänslan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

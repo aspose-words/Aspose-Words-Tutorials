@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีเพิ่มประสิทธิภาพการโหลด PDF ใน Java ด้วย Aspose.Words: บทช่วยสอนการข้ามรูปภาพ
 
 ## การแนะนำ
@@ -162,14 +155,3 @@ public void skipPdfImages(boolean isSkipPdfImages) throws Exception {
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/words/10)
 
 การใช้ประโยชน์จาก Aspose.Words สำหรับ Java ช่วยให้คุณสามารถเพิ่มประสิทธิภาพงานประมวลผล PDF และปรับปรุงประสิทธิภาพการทำงานของแอปพลิเคชันได้ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

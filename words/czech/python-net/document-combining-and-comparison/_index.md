@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinování a porovnávání dokumentů
 
 ## Úvod do kombinování dokumentů a srovnání s Aspose.Words
@@ -48,13 +42,3 @@ Vytvořte si čtenářsky přívětivý obsah s Aspose.Words pro Python. Naučte
 Zabezpečte své dokumenty pokročilou ochranou pomocí Aspose.Words pro Python. Naučte se, jak přidávat hesla, šifrovat obsah, používat digitální podpisy a další.
 ### [Správa digitálních podpisů a autenticity](./manage-digital-signatures/)
 Naučte se, jak spravovat digitální podpisy a zajistit pravost dokumentů pomocí Aspose.Words pro Python. Podrobný návod se zdrojovým kódem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

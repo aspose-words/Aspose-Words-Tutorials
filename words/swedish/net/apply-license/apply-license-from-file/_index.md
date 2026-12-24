@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd licens från fil
 
 ## Introduktion
@@ -106,14 +100,3 @@ Du kan få en tillfällig licens från [Aspose webbplats](https://purchase.aspos
 
 ### Är licensfilen maskinspecifik?  
 Nej, licensfilen är inte knuten till en specifik maskin. Du kan använda den på vilken maskin som helst så länge det sker inom ramen för licensavtalet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

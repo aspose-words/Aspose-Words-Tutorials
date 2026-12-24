@@ -43,10 +43,6 @@ title: Αποθήκευση εγγράφου ως PDF σε C# – Εξαγωγή
 url: /el/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως PDF σε C# – Εξαγωγή Σχημάτων Inline
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε ένα έγγραφο ως PDF** απευθείας από C# χωρίς να χάσετε τη διάταξη των πλωτών εικόνων; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν ένα αρχείο Word περιέχει εικόνες ή πλαίσια κειμένου που «πλέουν» πάνω από το κείμενο — αυτά τα στοιχεία συχνά εξαφανίζονται ή μετατοπίζονται όταν απλώς καλέσετε `doc.Save("output.pdf")`.  
@@ -248,8 +244,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

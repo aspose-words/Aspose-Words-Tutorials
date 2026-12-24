@@ -46,10 +46,6 @@ title: How to save Word as markdown and preserve equations with Aspose.Words for
 url: /python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save Word as markdown and preserve equations with Aspose.Words for Python
 
 If you need to **save Word as markdown** while keeping all math intact, this guide shows you exactly how. Whether you are publishing technical blogs, building static‑site documentation, or migrating legacy reports, you’ll learn to **convert docx to markdown** and **export Word equations to LaTeX** in a few minutes.
@@ -186,16 +182,9 @@ You now have a complete, production‑ready method to **save Word as markdown**,
 
 Feel free to experiment with the `MarkdownSaveOptions` properties to tailor the output to your workflow—whether that means embedding images, customizing heading levels, or tweaking line breaks. Happy publishing!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Export Word Documents to Markdown using Aspose.Words API for .NET with MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

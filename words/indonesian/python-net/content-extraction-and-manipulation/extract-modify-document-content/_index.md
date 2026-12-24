@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekstrak dan Memodifikasi Konten dalam Dokumen Word
-
 
 ## Pengantar Aspose.Words untuk Python
 
@@ -150,14 +143,3 @@ Tentu saja, Anda dapat menambahkan hyperlink ke dokumen Anda menggunakan `insert
 ### Format apa lagi yang dapat saya ubah ke dokumen Word saya?
 
 Aspose.Words mendukung konversi ke berbagai format seperti PDF, HTML, EPUB, dan banyak lagi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

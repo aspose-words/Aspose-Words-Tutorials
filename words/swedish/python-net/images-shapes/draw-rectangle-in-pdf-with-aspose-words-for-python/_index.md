@@ -37,10 +37,6 @@ title: Rita rektangel i PDF med Aspose.Words för Python
 url: /sv/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rita rektangel i PDF med Aspose.Words för Python
 
 Om du behöver **draw rectangle in PDF** medan du arbetar i Python, ger den här guiden en komplett, färdig‑att‑köra lösning. Du kommer att se exakt hur du **add shadow to shape**, konfigurerar den skuggan och slutligen **save document as PDF** för distribution eller arkivering.
@@ -204,8 +200,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Optimera PDF-bokmärken med Aspose.Words för Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimera PDF‑laddning i Python med Aspose Words – Hoppa över bilder](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python PDF‑manipulering](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anwenden von Stilen und Designs zum Transformieren von Dokumenten
-
 
 ## Einführung in Stile und Themen
 
@@ -118,14 +111,3 @@ Designs sorgen durch die Gruppierung von Stilen für ein einheitliches Erscheinu
 ### Ist es möglich, die Formatierung aus meinem Dokument zu löschen?
 
 Ja, Sie können Formatierungen und Stile ganz einfach entfernen, indem Sie `clear_formatting()` Methode bereitgestellt von Aspose.Words für Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

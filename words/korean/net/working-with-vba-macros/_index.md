@@ -7,12 +7,6 @@
 "weight": 1350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word VBA 매크로를 사용한 단어 처리
 
 VBA 매크로를 활용한 워드 프로세싱은 개발자에게 매우 유용한 리소스입니다. 이 튜토리얼에서는 Word 문서에서 VBA 매크로를 조작하고 관리하는 방법을 단계별로 안내합니다. VBA 모듈을 추가, 제거, 복제 및 수정하는 방법은 물론, 매크로가 포함된 문서를 로드하고 저장하는 방법도 배우게 됩니다. 명확한 코드 예제와 자세한 설명을 통해 Aspose.Words for .NET에서 VBA 매크로 조작 기술을 효과적으로 익힐 수 있습니다.
@@ -29,14 +23,3 @@ VBA 매크로를 활용한 워드 프로세싱은 개발자에게 매우 유용�
 | [Vba 매크로 수정](./modify-vba-macros/) Aspose.Words for .NET을 사용하여 Word 문서에서 VBA 매크로를 수정하는 방법을 알아보세요. 원활한 문서 자동화를 위한 자세한 단계별 가이드를 따라해 보세요! |
 | [Vba 프로젝트 복제](./clone-vba-project/) | Aspose.Words for .NET을 사용하여 Word 문서에서 VBA 프로젝트를 복제하는 방법을 알아보세요. 원활한 문서 조작을 위한 단계별 가이드를 따라해 보세요!|
 | [Vba 모듈 복제](./clone-vba-module/) | Aspose.Words for .NET을 사용하여 Word 문서의 VBA 모듈을 손쉽게 복제하세요. 원활한 문서 조작을 위한 단계별 가이드를 따라해 보세요! |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

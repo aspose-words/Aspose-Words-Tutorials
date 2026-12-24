@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Daftar Isi
 
 Tutorial Aspose.Words untuk .NET tentang Pemrosesan Kata dengan daftar isi memandu Anda melalui langkah-langkah untuk memanipulasi dan menyesuaikan daftar isi dalam dokumen Word Anda. Anda akan mempelajari cara membuat, memperbarui, dan menyesuaikan daftar isi untuk mengatur konten dokumen Anda secara efektif.
@@ -26,14 +20,3 @@ Baik Anda seorang pemula atau pengembang berpengalaman, tutorial ini akan memban
 Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Ubah Gaya Daftar Isi Dalam Dokumen Word](./change-style-of-toc-level/) | Pelajari cara mengubah gaya TOC dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah ini. Sesuaikan TOC Anda dengan mudah. Bahasa Indonesia:
 | [Mengubah Pemberhentian Tab Daftar Isi di Dokumen Word](./change-toc-tab-stops/) | Pelajari cara mengubah tab stop TOC dalam dokumen Word menggunakan Aspose.Words untuk .NET. Panduan langkah demi langkah ini akan membantu Anda membuat Daftar Isi yang tampak profesional. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

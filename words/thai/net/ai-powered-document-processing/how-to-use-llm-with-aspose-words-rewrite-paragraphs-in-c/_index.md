@@ -23,10 +23,6 @@ title: วิธีใช้ LLM กับ Aspose.Words – เขียนย�
 url: /th/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ LLM กับ Aspose.Words – เขียนใหม่ย่อหน้าด้วย C#
 
 เคยสงสัย **how to use LLM** ว่าจะทำให้เอกสาร Word ดูดีขึ้นโดยไม่ต้องเปิดด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่มีความคิดเช่นนั้น นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้อง *replace paragraph text* อย่างโปรแกรมเมชันแต่ขาดเวิร์กโฟลว์ที่ขับเคลื่อนด้วย AI ที่สะอาด  
@@ -267,8 +263,3 @@ Document saved as output.docx
 เราได้อธิบายขั้นตอนทั้งหมดของ **how to use llm** กับ Aspose.Words: การโหลดเอกสาร, **connect to local llm**, การดึงย่อหน้า, **rewrite text using ai**, **replace paragraph text**, และสุดท้ายการบันทึกผลลัพธ์. โค้ดเป็นอิสระ, ทำงานได้ทันที, และแสดงวิธีการผสาน AI กับการอัตโนมัติของเอกสารแบบดั้งเดิมอย่างเป็นประโยชน์
 
 Give it a spin, tweak the prompts, and let
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 일반 텍스트로 저장 – Word 수식 내보내기 완전 가이드
 url: /ko/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # plain text로 저장 – 수식이 포함된 DOCX 변환을 위한 풀스택 튜토리얼
 
 Ever needed to **save as plain text** but your Word file contains math formulas that get mangled? You're not the only one. Whether you're archiving research papers, feeding a search index, or just need a lightweight version of a contract, the challenge is keeping those OfficeMath objects readable after the conversion.
@@ -218,8 +214,3 @@ Happy coding, and may your plain‑text conversions be forever lossless!
 - [문서를 TXT로 저장 – Word 수식 내보내기 빠른 가이드](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [DOCX를 Markdown으로 변환 – Aspose.Words로 수식 LaTeX 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word에서 LaTeX 내보내기: DOCX를 Markdown으로 변환하고 PDF로 저장](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

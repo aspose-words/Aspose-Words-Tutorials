@@ -78,23 +78,11 @@ og_description: Δείτε πώς να εφαρμόζετε αυτόματα έ�
 og_image_alt: Οδηγός που δείχνει πώς να προσθέσετε ένα κόκκινο διαγώνιο υδατογράφημα κειμένου σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Κόκκινου Διαγώνιου Υδατογραφήματος Κειμένου σε Έγγραφα Word με χρήση του Aspose.Words για .NET
 Αυτό το σεμινάριο δείχνει πώς να ενσωματώσετε αυτόματα ένα κόκκινο διαγώνιο υδατογράφημα κειμένου σε κάθε έγγραφο Word που δημιουργείται κατά τη διάρκεια μιας παρτίδας δημιουργίας αναφορών. Χρησιμοποιώντας τις κλάσεις Document και DocumentBuilder του Aspose.Words για .NET, το υδατογράφημα εφαρμόζεται προγραμματιστικά καθώς παράγονται τα αρχεία, εξασφαλίζοντας ότι κάθε έγγραφο φέρει το ίδιο branding ή την ειδοποίηση εμπιστευτικότητας χωρίς χειροκίνητη παρέμβαση.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -134,12 +122,3 @@ A: Το απόσπασμα δημιουργεί ένα νέο αντικείμε
 
 **Q: Πώς μπορώ να χρησιμοποιήσω προσαρμοσμένο χρώμα RGB για το υδατογράφημα αντί του προκαθορισμένου **Color.Red**;**  
 A: Αναθέστε ένα προσαρμοσμένο χρώμα με **Color.FromArgb(red, green, blue)** στην ιδιότητα **Color** του **TextWatermarkOptions**, π.χ., `Color = Color.FromArgb(128, 0, 128)` για μοβ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

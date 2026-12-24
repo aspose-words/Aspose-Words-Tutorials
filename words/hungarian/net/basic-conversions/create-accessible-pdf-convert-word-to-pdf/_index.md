@@ -26,10 +26,6 @@ title: Create Accessible PDF – Convert Word to PDF
 url: /hu/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et – Word konvertálása PDF-be az Aspose.Words segítségével
 
 Valaha szüksége volt már **akadálymentes PDF** létrehozására egy Word fájlból, de nem volt biztos benne, mely beállítások garantálják a megfelelőséget? Nem egyedül van ezzel. Sok fejlesztő akadályba ütközik, amikor rájön, hogy egy egyszerű PDF export gyakran kihagyja azokat az akadálymentességi metaadatokat, amelyekre a képernyőolvasók támaszkodnak.  
@@ -233,8 +229,3 @@ Futtassa, nyissa meg a generált PDF‑et, és egy teljesen taggelő, akadályme
 ## Conclusion
 
 Most már **created accessible PDF**-et hozott létre egy Word forrásból, lefedve mindent a `.docx` betöltésétől (azaz **convert docx to pdf**) a PDF/UA‑2 megfelelőség beállításáig, és végül a **saving document as pdf**-ig. Ugyanez a minta minden .NET projektben működik, amelynek **convert word to pdf** feladata van.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

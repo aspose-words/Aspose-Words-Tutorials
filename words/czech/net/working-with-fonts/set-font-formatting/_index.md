@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení formátování písma
 
 ## Zavedení
@@ -110,14 +104,3 @@ Podporu můžete získat od komunity a týmu podpory Aspose [zde](https://forum.
 
 ### Mohu formátovat určité části textu jinak?
 Ano, na konkrétní části textu můžete použít různé formátování úpravou `Font` vlastnosti `DocumentBuilder` podle potřeby.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

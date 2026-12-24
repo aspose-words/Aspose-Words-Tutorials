@@ -57,10 +57,6 @@ title: Cara menyisipkan shape dan mengelompokkan beberapa shape menggunakan Docu
 url: /id/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan shape dan mengelompokkan beberapa shape menggunakan DocumentBuilder di C#
 
 Jika Anda perlu mengetahui **cara menyisipkan shape** ke dalam dokumen Word dengan Aspose.Words, panduan ini menunjukkan langkah‑langkah tepatnya. Anda juga akan belajar cara **mengelompokkan beberapa shape** sehingga mereka berperilaku sebagai satu objek, dan cara **menyisipkan shape persegi panjang** bersama grafik lainnya.
@@ -217,8 +213,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Menyisipkan Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Cara membuat dan menyisipkan shape elips dan persegi panjang di dalam shape grup dalam dokumen Word menggunakan Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Cara mengelompokkan shape dalam dokumen Word menggunakan Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

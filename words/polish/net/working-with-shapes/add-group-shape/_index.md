@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kształt grupy w dokumencie Word za pomocą Aspose.Words
 
 Ten samouczek pokazuje, jak tworzyć i zarządzać kształtami grupowymi w dokumentach Worda przy użyciu Aspose.Words dla .NET. Dzięki tej potężnej bibliotece możesz bez wysiłku łączyć wiele kształtów, takich jak akcent obramowania i przycisk akcji, w jeden kształt grupy. Przewodnik obejmuje każdy krok, od inicjalizacji dokumentu po dodawanie kształtów, dostosowywanie wymiarów i wstawianie kształtu grupy do pliku Worda. Na koniec przykład zapisuje dokument, pokazując, jak płynnie integrować dynamiczne kształty z dokumentami Worda, aby uzyskać wizualnie atrakcyjne rezultaty.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/add-group-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 
 1. Pobierz Aspose.Words dla .NET:  
@@ -41,12 +29,3 @@ Ten samouczek pokazuje, jak tworzyć i zarządzać kształtami grupowymi w dokum
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Πώς να ομαδοποιήσετε σχήματα σε ένα έγγ�
 url: /el/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ομαδοποιήσετε σχήματα σε ένα έγγραφο Word χρησιμοποιώντας το Aspose.Words
 
 Αν χρειάζεστε **how to group shapes** σε ένα αρχείο Word, αυτό το tutorial παρουσιάζει τη πλήρη λύση σε Java. Θα δείτε πώς να **set shape size**, **insert image into document**, **add picture to group**, και **create rectangle shape**—όλα με σαφείς εξηγήσεις και ένα εκτελέσιμο παράδειγμα κώδικα.
@@ -232,8 +228,3 @@ public class GroupShapesDemo {
 - [Δημιουργία Εγγράφου Word Java – Προσθήκη Ορθογώνιου Σχήματος με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Χρήση Σχημάτων Εγγράφου στο Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Δημιουργία Group Shape σε Έγγραφο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

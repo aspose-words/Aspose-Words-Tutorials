@@ -69,10 +69,6 @@ title: إنشاء مستند Word باستخدام Java – إدراج وإخف�
 url: /ar/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word باستخدام Java – إدراج وإخفاء الصور باستخدام Aspose.Words
 
 هل تساءلت يومًا كيف تنشئ مشاريع **create Word document java** تحتاج إلى تضمين شعار ولكن تبقيه غير مرئي للقارئ؟ لست وحدك. سواء كنت تُولّد عقودًا أو تقارير أو رسائل دمج بريدية، فإن القدرة على **insert image into docx** ثم **hide image in word** يمكن أن تكون منقذة حقيقية.
@@ -274,7 +270,6 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 
 ![مخطط يوضح تدفق إنشاء مستند Word، إدراج صورة، إخفائها، وحفظ الملف](image.png)
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -282,8 +277,3 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 - [إنشاء مستند Word باستخدام Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: دليل شامل لمعالجة مستندات Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,23 +69,11 @@ og_description: Xem cách tự động áp dụng watermark màu đỏ chéo và
 og_image_alt: Hướng dẫn cách thêm watermark văn bản màu đỏ chéo vào tài liệu Word bằng Aspose.Words cho .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Watermark Văn bản Đỏ Chéo vào Tài liệu Word bằng Aspose.Words cho .NET
 Hướng dẫn này trình bày cách tự động nhúng một watermark văn bản màu đỏ chéo vào mỗi tài liệu Word được tạo trong quá trình tạo báo cáo hàng loạt. Sử dụng các lớp Document và DocumentBuilder của Aspose.Words cho .NET, watermark được áp dụng bằng chương trình khi các tệp được tạo, đảm bảo mỗi tài liệu đều mang cùng một thương hiệu hoặc thông báo bảo mật mà không cần thao tác thủ công.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: Đoạn mã tạo một thể hiện **Document** mới, nhưng bạn có th�
 
 **Q: Làm sao tôi có thể sử dụng màu RGB tùy chỉnh cho watermark thay vì **Color.Red** đã định sẵn?**  
 A: Gán một màu tùy chỉnh bằng **Color.FromArgb(red, green, blue)** cho thuộc tính **Color** của **TextWatermarkOptions**, ví dụ, `Color = Color.FromArgb(128, 0, 128)` cho màu tím.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

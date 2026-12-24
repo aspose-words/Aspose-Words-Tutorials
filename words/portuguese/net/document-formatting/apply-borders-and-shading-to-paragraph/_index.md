@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar bordas e sombreamento ao parágrafo em um documento do Word
 
 ## Introdução
@@ -131,15 +125,3 @@ Sim, você pode aplicar bordas e sombreamentos a trechos específicos de texto u
 
 ### Posso automatizar esse processo para vários parágrafos?  
 Com certeza! Você pode percorrer seus parágrafos e aplicar as mesmas bordas e configurações de sombreamento programaticamente.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

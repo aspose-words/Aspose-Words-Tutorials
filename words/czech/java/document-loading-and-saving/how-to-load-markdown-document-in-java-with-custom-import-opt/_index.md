@@ -51,10 +51,6 @@ title: Jak načíst markdown dokument v Javě s vlastními možnostmi importu
 url: /cs/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst markdown dokument v Javě s vlastními možnostmi importu
 
 Pokud potřebujete **načíst markdown dokument** a zachovat konkrétní formátování, tento průvodce vám představí stručné, připravené řešení pro produkční nasazení. Konfigurací instance `LoadOptions` můžete řídit, jak se importuje podtržení a další funkce ze zdrojového souboru.
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načíst podtržení markdown v Javě – kompletní programovací průvodce](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [Jak načíst markdown v Javě – kompletní průvodce](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [Jak číst a načíst soubor Markdown v Javě s Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

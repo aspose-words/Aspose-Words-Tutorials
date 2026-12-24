@@ -56,10 +56,6 @@ title: วิธีจัดกลุ่มรูปร่างใน Word ด�
 url: /th/net/programming-with-shapes/how-to-group-shapes-in-word-using-aspose-words-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการจัดกลุ่มรูปร่างใน Word ด้วย Aspose.Words C#
 
 หากคุณต้องการ **วิธีการจัดกลุ่มรูปร่างใน Word** สำหรับรายงาน ใบปลิว หรือเอกสารอัตโนมัติ คู่มือนี้จะให้วิธีแก้ที่พร้อมใช้งานโดยตรง ด้วย Aspose.Words C# API คุณสามารถสร้างการผสมผสานของสี่เหลี่ยมผืนผ้า วงรี หรือการวาดแบบกำหนดเอง แล้วรวมพวกมันเป็นรูปกลุ่มเดียวที่ทำงานเหมือนหน่วยเดียว
@@ -270,8 +266,3 @@ Document saved to C:\Path\To\Your\Project\GroupShapeExample.docx
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Group Shapes in Word with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

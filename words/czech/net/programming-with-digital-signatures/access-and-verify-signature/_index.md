@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup a ověření podpisu v dokumentu Word
 
 ## Zavedení
@@ -98,7 +92,6 @@ Tento kód prochází každý digitální podpis v dokumentu a vypisuje různé 
 
 Jakmile je vše nastaveno, je čas spustit kód a podívat se na výsledky.
 
-
 1. Stiskněte klávesu F5 nebo klikněte na tlačítko Start v aplikaci Visual Studio pro spuštění programu.
 2. Pokud je váš dokument digitálně podepsán, uvidíte v konzoli vytištěné podrobnosti o podpisu.
 
@@ -157,14 +150,3 @@ Dočasnou licenci pro Aspose.Words pro .NET můžete získat od [zde](https://pu
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 
 Podrobnou dokumentaci k Aspose.Words pro .NET naleznete zde. [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

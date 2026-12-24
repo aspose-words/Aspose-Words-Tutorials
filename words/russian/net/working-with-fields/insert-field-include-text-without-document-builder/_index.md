@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить поле Включить текст без конструктора документов
 
 ## Введение
@@ -119,14 +113,3 @@ FieldIncludeText работает специально с документами
 
 ### Как получить бесплатную пробную версию Aspose.Words для .NET?  
 Вы можете получить бесплатную пробную версию [здесь](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

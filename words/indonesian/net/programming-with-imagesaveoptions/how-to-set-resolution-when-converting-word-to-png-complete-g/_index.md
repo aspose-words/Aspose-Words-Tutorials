@@ -24,10 +24,6 @@ title: cara mengatur resolusi saat mengonversi Word ke PNG – Panduan Lengkap
 url: /id/net/programming-with-imagesaveoptions/how-to-set-resolution-when-converting-word-to-png-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengatur resolusi saat mengonversi Word ke PNG – Panduan Lengkap
 
 Pernah bertanya-tanya **how to set resolution** untuk ekspor PNG dan berakhir dengan gambar yang buram? Anda tidak sendirian. Dalam tutorial ini kami akan menjelaskan langkah‑langkah tepat untuk **convert word to png** dengan kualitas yang sangat jelas, menggunakan Aspose.Words untuk .NET.  
@@ -238,8 +234,3 @@ Anda akan melihat output console yang mengonfirmasi jumlah halaman dan lokasi PN
 Dalam panduan ini kami menjawab **how to set resolution** untuk ekspor PNG, mendemonstrasikan alur kerja lengkap **convert word to png**, dan menunjukkan **export word as image** menggunakan tata letak **Grid**. Baik Anda membangun layanan pratinjau dokumen, pipeline pelaporan otomatis, atau hanya membutuhkan screenshot cepat dari file Word, langkah‑langkah di atas memberi Anda kontrol penuh atas DPI, tata letak, dan format.
 
 Siap untuk tantangan berikutnya? Coba **convert docx to image** dalam thread paralel untuk pekerjaan batch besar, atau bereksperimen dengan opsi `PageLayout` yang berbeda seperti `SinglePage` dan `Flow`. Anda juga dapat mengintegrasikannya ke dalam API ASP.NET Core sehingga pengguna dapat mengunggah DOCX dan langsung
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

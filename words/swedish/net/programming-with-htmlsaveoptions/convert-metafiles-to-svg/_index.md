@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera metafiler till Svg
 
 ## Introduktion
@@ -119,15 +113,3 @@ Ja, Aspose.Words stöder konvertering av olika bildformat, inklusive metafiler, 
 
 ### Var kan jag hitta dokumentationen för Aspose.Words för .NET?
 Du kan hitta detaljerad dokumentation på [Aspose-dokumentationssida](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

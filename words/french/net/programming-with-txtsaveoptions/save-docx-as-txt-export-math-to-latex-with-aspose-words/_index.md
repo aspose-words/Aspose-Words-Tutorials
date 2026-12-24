@@ -24,10 +24,6 @@ title: Enregistrer le docx en txt – Exporter les formules en LaTeX avec Aspose
 url: /fr/net/programming-with-txtsaveoptions/save-docx-as-txt-export-math-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer docx en txt – Exporter les formules en LaTeX avec Aspose.Words
 
 Vous avez déjà eu besoin de **enregistrer docx en txt** mais vous craigniez que vos belles équations disparaissent ? Vous n'êtes pas le seul—les développeurs demandent constamment « Comment convertir docx en txt sans perdre les formules ? ». La bonne nouvelle, c’est qu’Aspose.Words rend cela très simple. En quelques lignes de C#, vous pouvez **convertir docx en txt** et chaque objet Office Math sera rendu en LaTeX.
@@ -184,8 +180,3 @@ Vous savez maintenant comment **enregistrer docx en txt** tout en conservant cha
 Et ensuite ? Essayez de remplacer `OfficeMathExportMode` par `Unicode` si vous avez besoin de formules en texte brut, ou canalisez le `.txt` généré dans un générateur de site statique pour la construction de documentation. Vous pouvez également traiter en lot tout un dossier de fichiers Word avec une simple boucle `foreach`—parfait pour les pipelines de génération de rapports automatisés.
 
 Des questions sur **comment exporter les formules** dans d’autres formats, ou besoin d’aide pour intégrer cela dans un service ASP.NET Core ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

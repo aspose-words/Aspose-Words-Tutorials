@@ -49,10 +49,6 @@ title: Сохранить Word в PDF с тегированием фигур —
 url: /ru/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Word как PDF с маркировкой фигур – Полное руководство на Python
 
 Когда‑нибудь задавались вопросом, как **сохранить Word как PDF** и при этом оставить плавающие фигуры доступными? Вы не одиноки. Во многих средах с жёсткими требованиями соответствия обычного PDF недостаточно — скрин‑ридеры нуждаются в правильных тегах, особенно для фигур, находящихся над текстом.  
@@ -234,8 +230,3 @@ A: The inline tagging respects the original layout; however, if you enable PDF/A
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαφορετική Ρύθμιση Σελίδας
 
 ## Εισαγωγή
@@ -145,15 +139,3 @@ dstDoc.Save(dataDir + "JoinAndAppendDocuments.DifferentPageSetup.docx");
 
 ### Πού μπορώ να βρω περισσότερη βοήθεια με το Aspose.Words;
 Δείτε το [Τεκμηρίωση Aspose.Words](https://reference.aspose.com/words/net/) ή επισκεφθείτε τους [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8) για περισσότερη βοήθεια.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

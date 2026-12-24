@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crypter le document avec un mot de passe
 
 ## Introduction
@@ -112,14 +106,3 @@ Oui, en enregistrant le document sans spécifier de mot de passe, vous pouvez su
 
 ### Dans quelle mesure le cryptage fourni par Aspose.Words pour .NET est-il sécurisé ?
 Aspose.Words pour .NET utilise des normes de cryptage strictes, garantissant que vos documents sont bien protégés.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างช่วงที่แก้ไขได้ในเอกสารแบบอ่านอย่างเดียวด้วย Aspose.Words สำหรับ Java
 
 การสร้างช่วงที่แก้ไขได้ภายในเอกสารแบบอ่านอย่างเดียวเป็นฟีเจอร์อันทรงพลังที่ช่วยให้คุณปกป้องข้อมูลที่ละเอียดอ่อนได้ในขณะที่อนุญาตให้ผู้ใช้หรือกลุ่มเฉพาะทำการเปลี่ยนแปลง บทช่วยสอนนี้จะแนะนำคุณตลอดการใช้งานและการจัดการช่วงที่แก้ไขได้เหล่านี้โดยใช้ Aspose.Words สำหรับ Java ครอบคลุมถึงการสร้าง การซ้อน การจำกัดสิทธิ์ในการแก้ไข และการจัดการข้อยกเว้น
@@ -189,13 +182,3 @@ builder.startEditableRange();
 - สนับสนุน: [ฟอรั่ม Aspose](https://forum.aspose.com/c/words/10)
 
 เริ่มใช้ช่วงที่แก้ไขได้ในเอกสารของคุณวันนี้เพื่อปรับปรุงกระบวนการแก้ไขสำหรับผู้ใช้หรือกลุ่มเฉพาะ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

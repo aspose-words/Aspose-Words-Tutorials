@@ -18,10 +18,6 @@ title: How to Capture Warnings in Aspose.Words for .NET – Complete Guide
 url: /net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Capture Warnings in Aspose.Words for .NET – Complete Guide
 
 Ever wondered **how to capture warnings** that pop up when Aspose.Words loads a document? In many real‑world projects you’ll see font‑substitution alerts, deprecated‑feature notes, or even security‑related messages. Ignoring them is like driving with the windshield cracked—you might get to your destination, but you’ll never know when something’s about to break.
@@ -264,8 +260,3 @@ We’ve covered **how to capture warnings** in Aspose.Words, demonstrated a reli
 Next steps? Try swapping the `Console.WriteLine` calls with a structured logger like Serilog, or push the warnings into Application Insights for real‑time monitoring. You might also explore the `DocumentVisitor` pattern if you need to inspect the document’s content after loading.
 
 Got questions about other warning types or font‑embedding strategies? Drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

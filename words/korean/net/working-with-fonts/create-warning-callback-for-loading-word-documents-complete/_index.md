@@ -21,10 +21,6 @@ title: Word 문서 로드 시 경고 콜백 만들기 – 완전 가이드
 url: /ko/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 경고 콜백 만들기 – Word 문서 로드 및 누락된 글꼴 감지
 
 Word 문서를 로드할 때 **경고 콜백을 만들** 필요성을 느껴본 적이 있나요? 그리고 왜 일부 글꼴이 사라지는지 궁금했나요? 당신만 그런 것이 아닙니다. 많은 엔터프라이즈 앱에서 누락된 글꼴은 레이아웃 재앙을 일으키며, 적절한 콜백이 없으면 문제를 전혀 인지하지 못할 수도 있습니다.  
@@ -260,8 +256,3 @@ namespace FontWarningDemo
 ---
 
 ![경고 콜백 생성 다이어그램](https://example.com/images/create-warning-callback.png "경고 콜백 생성 다이어그램")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

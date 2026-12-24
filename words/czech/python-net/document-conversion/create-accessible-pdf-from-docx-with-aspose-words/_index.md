@@ -55,10 +55,6 @@ title: Vytvořte přístupný PDF z DOCX pomocí Aspose.Words
 url: /cs/python/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření přístupného PDF z DOCX pomocí Aspose.Words
 
 Pokud potřebujete **vytvořit přístupné PDF** z dokumentu Word, tento návod vám ukáže přesně jak. Dodržením kroků budete schopni **převést docx na pdf** s dodržením PDF/UA, což zajistí, že uživatelé čteček obrazovky budou moci soubor bez problémů procházet.
@@ -218,8 +214,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

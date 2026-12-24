@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés az Odtsaveoptions segítségével
 
 Az Aspose.Words for .NET oktatóanyagok értékes forrást jelentenek a szoftver funkcióinak kezelésének és teljes kihasználásának elsajátításához fejlesztési projektekben. A „Szövegszerkesztés OdtSaveOptions segítségével” című oktatóanyag lépésről lépésre bemutatja, hogyan használhatja az OdtSaveOptions osztályt Word dokumentumok ODT (Open Document Text) formátumba mentéséhez és konvertálásához. Megtanulja, hogyan adhat meg különböző biztonsági mentési beállításokat, például képtömörítést, betűtípus-kezelést, szövegformázási beállításokat és egyebeket.
@@ -25,14 +19,3 @@ Akár dokumentumok konvertálására, tartalomkezelésre, formázás kezelésér
 | Cím | Leírás |
 | --- | --- |
 | [Mértékegység](./measure-unit/) | Ismerje meg, hogyan konfigurálhatja a mértékegység funkciót az Aspose.Words for .NET programban a dokumentum formázásának megőrzése érdekében az ODT konvertálás során. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

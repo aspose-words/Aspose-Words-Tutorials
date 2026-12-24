@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 清單保留來源格式
 
 ## 介紹
@@ -94,14 +88,3 @@ Aspose.Words 為文件操作提供了高效率的 API，即使對於大型文件
 
 ### 在哪裡可以找到更多範例和文件？
 您可以在以下位置探索更多範例和詳細文檔 [Aspose.Words 文檔](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

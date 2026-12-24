@@ -24,10 +24,6 @@ title: Hogyan hívjuk meg az LLM-et C#-ban – Teljes útmutató helyi modellel
 url: /hu/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hívjuk meg az LLM-et C#‑ban – Teljes útmutató helyi modellel
 
 Gondolkodtál már **hogyan hívjuk meg az LLM‑et** egy .NET alkalmazásból anélkül, hogy adatot küldenénk a felhőbe? Nem vagy egyedül. Sok fejlesztő szeretné a promptokat és a dokumentumokat helyben tartani, különösen érzékeny szövegek esetén. Ebben a tutorialban egy valós példán keresztül mutatjuk be: hogyan használjunk egy önállóan üzemeltetett LLM végpontot egy Word dokumentum átfogalmazásához, az összes tartalom eltávolításához, a fájl szerkesztéséhez, és végül **hogyan mentsük el a docx‑et** vissza a lemezre.
@@ -184,8 +180,3 @@ Ezek a kiterjesztések mind a már bemutatott alapmintára épülnek, így minim
 Ebben az útmutatóban bemutattuk, **hogyan hívjuk meg az LLM‑et** C#‑ból egy önálló végponton keresztül, demonstráltuk a **helyi LLM használatát**, megmutattuk a helyes **az összes tartalom eltávolítását** egy Word fájlból, elmagyaráztuk a **hogyan szerkesszünk Word‑öt** programozottan, és egyértelmű példával illusztráltuk a **hogyan mentsük el a docx‑et**. A teljes, futtatható mintakód készen áll bármely .NET projektbe, a magyarázatok pedig megadják a “miért” hátterét minden lépéshez – így könnyen módosíthatod, bővítheted vagy hibakeresheted a megoldást.
 
 Próbáld ki, kísérletezz különböző promptokkal, és hagyd, hogy a helyi LLM végezze a nehéz munkát a dokumentum‑automatizálási folyamataidban. Ha elakadsz, a hibaelhárítási szekció a megfelelő irányba mutat. Jó kódolást, és élvezd az on‑prem LLM‑ek erejét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

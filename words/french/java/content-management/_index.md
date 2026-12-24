@@ -51,10 +51,6 @@ url: /fr/java/content-management/
 weight: 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel Aspose Words : gestion de contenu pour Java
 
 Dans ce **tutoriel Aspose.Words**, vous apprendrez comment **créer un modèle Word personnalisé** en Java et gérer chaque aspect de la gestion de contenu avec Aspose.Words pour Java. Que vous ayez besoin de **modifier des documents Word**, de créer des **modèles Word personnalisés**, ou d'**automatiser le formatage des documents**, ce guide vous accompagne à travers des scénarios réels, étape par étape. À la fin, vous serez capable de générer des signets PDF, de mettre à jour les signets Word et d'optimiser vos flux de travail documentaires en toute confiance.
@@ -178,10 +174,3 @@ R : Une licence temporaire suffit pour l’évaluation, mais une licence comme
 - [Niveaux de contour de signets PDF Aspose Words Java](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
 - [Créer un document Word vierge en Java avec Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
 - [extraire les hyperliens Word Java – Maîtriser la gestion des hyperliens avec Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

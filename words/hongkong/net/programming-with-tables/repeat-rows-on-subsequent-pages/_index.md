@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在後續頁面重複行
 
 ## 介紹
@@ -127,14 +121,3 @@ doc.Save(dataDir + "WorkingWithTables.RepeatRowsOnSubsequentPages.docx");
 
 ### Aspose.Words for .NET 中還有哪些表格格式選項？
 Aspose.Words for .NET 提供了廣泛的表格格式選項，包括儲存格合併、邊框設定和表格對齊。查看 [文件](https://reference.aspose.com/words/net/) 了解更多詳情。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

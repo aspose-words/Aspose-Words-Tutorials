@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแก้ไขพื้นที่ในเอกสาร Word ได้อย่างไม่จำกัด
 
 ## การแนะนำ
@@ -140,15 +134,3 @@ Aspose.Words รองรับประเภทการป้องกัน�
 
 ### ฉันจะสมัครใบอนุญาตสำหรับ Aspose.Words ได้อย่างไร?
 คุณสามารถสมัครใบอนุญาตได้โดยโหลดจากไฟล์หรือสตรีม โปรดดูขั้นตอนโดยละเอียดในเอกสารประกอบ
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comprobación de secuencia de cuadro de texto en Word
 
 ## Introducción
@@ -160,14 +154,3 @@ Sí, puedes diseñar el texto dentro de cada cuadro de texto de forma independie
 
 ### ¿Dónde puedo encontrar más recursos sobre cómo trabajar con cuadros de texto en Aspose.Words?
 Para obtener más información, consulte la [Documentación de Aspose.Words](https://reference.aspose.com/words/net/) y [foro de soporte](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

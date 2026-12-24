@@ -22,10 +22,6 @@ title: สร้างข้อความว่างพร้อมเงา�
 url: /th/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ Word ว่างพร้อมเงาใน Java – คู่มือเต็ม
 
 เคยต้อง **สร้างไฟล์ Word ว่าง** จากโค้ดแล้วทำให้ดูสวยงามขึ้นบ้างไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการที่ต้องทำรายงานหรือสร้างเทมเพลต สิ่งแรกที่ทำคือสร้างเอกสาร Word เปล่า แล้วใส่รูปทรงพร้อมเงาเพื่อให้ดูเป็นมืออาชีพ  
@@ -182,8 +178,3 @@ API `ShadowFormat` มีความเสถียรตั้งแต่เ�
 - **สำรวจตัวเลือกการจัดรูปแบบอื่น** เช่น line style, fill color หรือ gradient fills—Aspose.Words มี API ที่หลากหลายสำหรับทั้งหมดนี้
 
 ปรับรัศมี blur, offset หรือสีจนกว่าเงาจะรู้สึกพอดีกับภาษาการออกแบบของเอกสารคุณ ขอให้สนุกกับการเขียนโค้ดและขอให้ไฟล์ Word ที่คุณสร้างมีความเรียบหรูมากยิ่งขึ้น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

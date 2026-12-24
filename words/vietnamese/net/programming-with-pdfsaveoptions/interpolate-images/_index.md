@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hình ảnh vào tài liệu PDF
 
 ## Giới thiệu
@@ -109,14 +103,3 @@ Bạn có thể [tải xuống bản dùng thử miễn phí](https://releases.a
 ### Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?
 
 Để được hỗ trợ, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/words/8) nơi bạn có thể nhận được sự trợ giúp từ cộng đồng và các chuyên gia của Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

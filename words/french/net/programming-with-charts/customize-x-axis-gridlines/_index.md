@@ -67,23 +67,11 @@ og_description: Activez et personnalisez la couleur des lignes de grille de l'ax
 og_image_alt: Guide montrant un document Word avec un graphique en colonnes où les lignes de grille majeures de l'axe X principal sont mises en évidence avec une couleur personnalisée à l'aide d'Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisez les lignes de grille de l'axe X dans un graphique en colonnes avec Aspose.Words
 Dans ce tutoriel, vous apprendrez comment créer un document Word, insérer un graphique en colonnes, remplacer ses données par défaut, puis activer les lignes de grille majeures sur l'axe X principal. Vous verrez également comment modifier la couleur des lignes de grille pour qu’elle corresponde à votre conception. Suivez le code étape par étape pour obtenir un contrôle précis sur la visibilité et le style des lignes de grille de l'axe X.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -123,12 +111,3 @@ A: Utilisez `horizontalAxis.Format.Stroke.Weight` et attribuez une valeur double
 
 **Q: Puis-je modifier le motif de tirets des lignes de grille majeures de l'axe X ?**  
 A: Oui, définissez `horizontalAxis.Format.Stroke.DashStyle` sur une valeur d'énumération `DashStyle` telle que `DashStyle.Dash` ou `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

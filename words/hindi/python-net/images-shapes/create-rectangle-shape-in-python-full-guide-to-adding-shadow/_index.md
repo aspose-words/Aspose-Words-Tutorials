@@ -24,10 +24,6 @@ title: Python में आयताकार आकार बनाएं – �
 url: /hi/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आयताकार आकार बनाएं – Python डेवलपर्स के लिए पूर्ण ट्यूटोरियल
 
 क्या आपको कभी Word दस्तावेज़ में **create rectangle shape** बनाने की ज़रूरत पड़ी है और आप सोचते हैं कि इसे एक परिष्कृत शैडो कैसे दिया जाए? शायद आप एक रिपोर्ट जेनरेटर बना रहे हैं और विज़ुअल पॉलिश महत्वपूर्ण है—विशेषकर जब अंतिम आउटपुट PDF हो। अच्छी खबर? Aspose.Words for Python के साथ आप न केवल **how to add shape** कर सकते हैं बल्कि रंग से लेकर दूरी तक हर शैडो प्रॉपर्टी को ट्यून कर सकते हैं, और फिर **save document as pdf** एक ही सहज प्रवाह में कर सकते हैं।
@@ -204,8 +200,3 @@ print(f"PDF saved to {output_path}")
 बिना झिझक प्रयोग करें—`blur_radius` बदलें, `direction` के साथ खेलें, या `gray` को अपने ब्रांड के रंग से बदलें। API इतना लचीला है कि कुछ छोटे बदलाव से विज़ुअल इम्पैक्ट में बड़ा अंतर आ सकता है।
 
 कोई सवाल या जटिल केस है? नीचे कमेंट करें या Aspose कम्युनिटी फ़ोरम में पूछें। हैप्पी कोडिंग, और उन खूबसूरत शैडो वाले आयतों का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

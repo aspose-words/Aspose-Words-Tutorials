@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So sánh các tùy chọn trong tài liệu Word
 
 ## Giới thiệu
@@ -138,14 +132,3 @@ Có, nhưng trước tiên bạn cần mở khóa tài liệu bằng mật khẩ
 
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?  
 Bạn có thể tìm thấy nhiều ví dụ và tài liệu chi tiết hơn trên [Aspose.Words cho Tài liệu .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

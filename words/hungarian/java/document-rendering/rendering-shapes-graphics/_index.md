@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok és grafikák megjelenítése dokumentumokban
 
 ## Bevezetés
@@ -173,14 +167,3 @@ Igen, beszúrhat szöveget egy alakzatba. Használja a `getTextPath` az alakzat 
 ### Hogyan rendezhetem el az alakzatokat egy adott sorrendben?
 
 Az alakzatok sorrendjét a Z-order tulajdonsággal szabályozhatja. `ZOrder` Egy alakzat tulajdonsága, amely meghatározza a pozícióját az alakzatok halmazában. Az alacsonyabb értékek hátulra kerülnek, míg a magasabb értékek előre.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

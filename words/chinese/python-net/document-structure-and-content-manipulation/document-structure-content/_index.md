@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理Word文档的结构和内容
-
 
 在当今的数字时代，创建和管理复杂的文档是各行各业不可或缺的一部分。无论是生成报告、撰写法律文件还是准备营销材料，高效的文档管理工具都至关重要。本文将深入探讨如何使用 Aspose.Words Python API 管理 Word 文档的结构和内容。我们将提供包含代码片段的分步指南，帮助您充分利用这个多功能库的强大功能。
 
@@ -205,14 +198,3 @@ pip install aspose-words
 ```python
 doc.save("output_document.pdf", SaveFormat.PDF)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

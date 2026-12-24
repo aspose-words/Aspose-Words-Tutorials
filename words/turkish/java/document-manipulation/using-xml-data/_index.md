@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java'da XML Verilerinin Kullanımı
-
 
 ## Aspose.Words for Java'da XML Verilerinin Kullanımına Giriş
 
@@ -84,14 +77,3 @@ Evet, posta birleştirme sırasında öndeki ve arkadaki boşlukların kırpıl�
 ### Mustache söz dizimi nedir ve ne zaman kullanmalıyım?
 
 Mustache sözdizimi, posta birleştirme alanlarını daha esnek bir şekilde biçimlendirmenize olanak tanır. `doc.getMailMerge().setUseNonMergeFields(true)` Mustache sözdizimini etkinleştirmek için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

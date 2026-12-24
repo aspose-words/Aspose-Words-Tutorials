@@ -67,10 +67,6 @@ title: Hur man redigerar fotnot i Java med Aspose.Words
 url: /sv/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man redigerar fotnot i Java med Aspose.Words
 
 Om du behöver **how to edit footnote** i ett Word-dokument med Java, visar den här guiden hela arbetsflödet. Du kommer att lära dig att lägga till ett anpassat streck, ändra fotnotlinjen och ställa in styckejustering så att fotnotseparatorn ser professionell ut.
@@ -216,8 +212,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Set Footnote And End Note Position](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

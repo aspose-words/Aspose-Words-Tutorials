@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除自定义文档属性
 
 ## 介绍
@@ -116,14 +110,3 @@ Aspose.Words for .NET 专为 .NET 应用程序设计。不过，Aspose 也为 Ja
 
 ### 5. 如何购买 Aspose.Words for .NET 的许可证？
 你可以 [购买许可证](https://purchase.aspose.com/buy) 直接从 Aspose 网站获取。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

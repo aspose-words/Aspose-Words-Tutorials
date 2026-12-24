@@ -49,10 +49,6 @@ title: Hur man ställer in skugga i Aspose.Words – Python‑exempel
 url: /sv/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sätter du skugga i Aspose.Words – Python‑exempel
 
 Har du någonsin undrat **hur man sätter skugga** på en Word‑form utan att öppna dokumentet manuellt? Du är inte ensam—många utvecklare stöter på detta problem när de automatiserar rapporter eller skapar mallar med konsekvent varumärkesprofil. Den goda nyheten? Med Aspose.Words för Python kan du justera en forms skugga, opacitet, blur och avstånd med bara några rader kod.
@@ -262,8 +258,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 
 - [Hur man implementerar kommentarer och svar i Word‑dokument med Aspose.Words för Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [Hur man hanterar dokumentvariabler med Aspose.Words i Python: En komplett guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

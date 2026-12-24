@@ -60,10 +60,6 @@ title: Converteer Word‑vergelijkingen naar LaTeX – Opslaan als .md
 url: /nl/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑vergelijkingen converteren naar LaTeX – Opslaan als .md
 
 Heb je je ooit afgevraagd hoe je **Word‑vergelijkingen naar LaTeX kunt converteren** zonder elke formule handmatig te kopiëren? Je bent niet de enige. In veel technische documenten staan de vergelijkingen in een *.docx*-bestand, maar de uiteindelijke output moet een Markdown‑bestand met LaTeX‑fragmenten zijn. Het goede nieuws? Met een paar regels Python en Aspose.Words kun je **een Word‑document opslaan als .md** terwijl de bibliotheek het zware werk voor je doet.
@@ -305,8 +301,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Docx naar markdown converteren – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Document opslaan als Txt – Word‑Math exporteren naar LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

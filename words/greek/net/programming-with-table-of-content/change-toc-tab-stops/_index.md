@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή των στηλοθετών περιεχομένων σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -129,14 +123,3 @@ doc.Save(dataDir + "WorkingWithTableOfContent.ChangeTocTabStops.docx");
 
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Words για .NET;
 Ναι, χρειάζεστε μια έγκυρη άδεια χρήσης για να χρησιμοποιήσετε το Aspose.Words για .NET πέραν της δοκιμαστικής περιόδου. Μπορείτε να αποκτήσετε μια [προσωρινή άδεια](https://purchase.aspose.com/tempήary-license/) or [αγοράστε ένα](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#'de LLM Nasıl Çağrılır – Yerel Model ile Tam Rehber
 url: /tr/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta LLM Nasıl Çağrılır – Yerel Model ile Tam Kılavuz
 
 Hiç **LLM'yi nasıl arayacağım**'i bir .NET gösterdiğin, veri buluta göndermeden çağırmayı düşünmedin mi? Yalnız değildin. Birçok geliştirici, özellikle hassas metinlerle çalışıyor, bilgilerini ve kayıtlarını yerinde tutmak istiyor. Bu öğreticide gerçek bir senaryoyu adım adım ince parçalar: kendi içinde barındırdığınız bir LLM uç alanlarını kullanarak bir Word belgesini yeniden yazın, tüm içeriği kaydeder, saklanır ve sonunda **docx nasıl kaydedilir**'i diske okur.
@@ -185,8 +181,3 @@ Bu yaygınların her biri, burada ele alınan temel desen üzerine kurulur; bu k
 Bu rehberde **how to call llm**'i bir .NET projesinden kendi barındırdığınız uç nokta üzerinden nasıl yapılacağını, **use local llm**'i nasıl saklandığını, bir Word dosyasından **remove all content**'i nasıl sileceğinizi, **how to edit word**'i programatik olarak nasıl gerçekleştireceğinizi ve **nasıl docx kaydedeceğinizi**'i nasıl tamamlayacağınızı gösterdi. Tam, çalıştırılabilir örnek herhangi bir .NET projesine eklenmeye hazır ve her adımın “neden”ini işlemlerini notlar sayesinde kodu yapılandırma özelleştirebilir, genişletebilir veya hata ayıklayabilirsiniz.
 
 Deneylerin, farklı istemlerle oynama ve yerel LLM'nizin belge otomasyon hatlarını nasıl güçlendirebileceği. Sorun yaşarsanız, sorun giderici bölümü sizi doğru yöne yönlendirecektir. İyileşmeler ve yerel LLM'lerin gücünün tadını çıkarmak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

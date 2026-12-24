@@ -33,10 +33,6 @@ title: วิธีเพิ่มเงาให้กับรูปทรง�
 url: /th/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มเงาให้รูปทรงในเอกสาร Word ด้วย Python
 
 หากคุณต้องการ **เพิ่มเงาให้รูปทรง** ในเอกสาร Word คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และสามารถรันได้ คุณจะได้เห็นวิธีสร้างไฟล์ Word, แทรกรูปสี่เหลี่ยม, และใช้เงาโปร่งแสง 30 % — ทั้งหมดด้วยไลบรารี Aspose.Words for Python.
@@ -194,8 +190,3 @@ if __name__ == "__main__":
 - [วิธีสร้างรูปสี่เหลี่ยมในเอกสาร Word ด้วย Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [เพิ่มเงาให้รูปทรงใน Python – บทแนะนำ Aspose.Words อย่างครบถ้วน](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [สร้างเอกสาร Word เปล่าและเพิ่มเงาให้รูปทรง – คู่มือ Python ฉบับเต็ม](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

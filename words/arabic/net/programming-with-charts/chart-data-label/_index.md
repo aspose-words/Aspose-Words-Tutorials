@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص تسمية بيانات الرسم البياني
 
 ## مقدمة
@@ -141,15 +135,3 @@ Aspose.Words for .NET هي مكتبة معالجة مستندات قوية تس�
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Words لـ .NET؟
 يمكنك زيارة [منتدى الدعم](https://forum.aspose.com/c/words/8) للحصول على المساعدة والمساعدة من مجتمع Aspose والخبراء.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

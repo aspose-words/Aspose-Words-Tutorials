@@ -36,10 +36,6 @@ title: Включите режим восстановления, чтобы от
 url: /ru/python/document-options-and-settings/enable-recovery-mode-to-open-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включение режима восстановления для открытия повреждённого документа Word
 
 Если вам нужно **включить режим восстановления** при открытии повреждённого документа Word, этот учебник покажет вам точно, как сделать это с помощью Aspose.Words for Python. Независимо от того, был ли файл повреждён при передаче или отредактирован несовместимой программой, включение режима восстановления позволяет библиотеке попытаться исправить документ вместо того, чтобы выбрасывать исключение.
@@ -194,8 +190,3 @@ if __name__ == "__main__":
 
 - [как восстановить docx – установить режим восстановления и открыть повреждённые файлы Word](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [восстановить повреждённый docx с Aspose.Words – установить режим восстановления и параметры загрузки](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

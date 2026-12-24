@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorer le texte à l'intérieur des champs
 
 ## Introduction
@@ -102,14 +96,3 @@ Visite [Documentation Aspose.Words](https://reference.aspose.com/words/net/) pou
 
 ### Comment puis-je obtenir une assistance technique pour Aspose.Words ?
 Pour une assistance technique, visitez le [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8) où vous pouvez poster vos questions et interagir avec la communauté.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

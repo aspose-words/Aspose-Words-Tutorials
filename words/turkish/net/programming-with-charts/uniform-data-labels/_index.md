@@ -70,23 +70,11 @@ og_description: Aspose.Words for .NET ile her grafik etiketine aynı yazı tipi 
 og_image_alt: Aspose.Words for .NET kullanılarak oluşturulan, tüm veri etiketlerinin aynı yazı tipi boyutu ve rengi paylaştığı bir sütun grafik içeren Word belgesini gösteren rehber.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak bir sütun grafikte Tekdüze Veri Etiketleri ayarlayın
 Bu öğreticide, Aspose.Words for .NET ile bir Word belgesi oluşturma, bir sütun grafik ekleme ve özel veri serileri ekleme gösterilmektedir. Ardından, grafikteki her serinin aynı etiketleri göstermesi için varsayılan veri etiketi yazı tipi boyutu ve rengini tanımlama gösterilir. Tek bir stil uygulayarak tüm grafik boyunca tutarlı bir görsel görünüm sağlarsınız.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: Veri etiketleri gizlenecek, bu yüzden uyguladığınız yazı tipi ayarları
 
 **Q: Kodda daha sonra başka bir seri eklersem seriler üzerinden tekrar döngü yapmam gerekir mi?**  
 A: Evet—her `ChartSeries` kendi `DataLabels` nesnesine sahiptir, bu yüzden ilk döngüden sonra eklenen herhangi bir seriye de `HasDataLabels`, `ShowValue` ve yazı tipi özellikleri ayarlanmalıdır; bunu ya tekrar döngü yaparak ya da stil ayarlarını bir yardımcı metoda çıkararak yapabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

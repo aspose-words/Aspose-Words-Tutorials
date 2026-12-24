@@ -54,10 +54,6 @@ title: 如何使用 Aspose 將 docx 轉換為 txt 並提取 LaTeX 方程式
 url: /zh-hant/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 將 docx 轉換為含 LaTeX 方程式的 txt
 
 如果你在尋找 **如何使用 Aspose** 將 Word .docx 檔案轉成純文字，同時保留每個方程式為乾淨的 LaTeX，這裡就是正確的地方。本教學會一步步說明 C# 程式碼，解釋每個設定的意義，並提供實務上如資料分析管線或靜態網站產生器的應用技巧。
@@ -255,11 +251,3 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 - [使用 Aspose Words 完整指南將 Docx 轉換為 Markdown](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [將文件儲存為 Docx 並使用 Java 將 Markdown 轉換為 Word](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [使用 Aspose Words 的 Java 教學：將 Word 匯出為 Markdown](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

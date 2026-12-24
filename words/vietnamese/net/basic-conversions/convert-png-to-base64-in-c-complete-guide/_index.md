@@ -24,10 +24,6 @@ title: Chuyển đổi PNG sang Base64 trong C# – Hướng dẫn đầy đủ
 url: /vi/net/basic-conversions/convert-png-to-base64-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PNG sang Base64 trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **convert PNG to Base64** nhưng không biết bắt đầu từ đâu? Bạn không đơn độc; nhiều nhà phát triển gặp phải rào cản này khi cố gắng nhúng hình ảnh trực tiếp vào HTML hoặc CSS. Tin tốt là giải pháp khá đơn giản một khi bạn biết các bước đúng.
@@ -205,8 +201,3 @@ Bây giờ bạn đã biết cách **convert PNG to Base64** trong C# từ đầ
 Từ đây bạn có thể khám phá việc thay đổi kích thước hình ảnh ngay khi xử lý, lưu cache các data‑URI đã tạo, hoặc thậm chí tạo các placeholder SVG. Bất kể bạn chọn gì, mẫu được trình bày ở trên sẽ là nền tảng vững chắc cho bất kỳ trường hợp nào mà bạn cần chuyển **image stream to base64** và nhúng trực tiếp vào markup.
 
 Có cách tiếp cận khác cho quy trình này không? Có thể bạn đang làm việc với WebAssembly hoặc Blazor—hãy thoải mái chia sẻ các thí nghiệm của bạn trong phần bình luận. Chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

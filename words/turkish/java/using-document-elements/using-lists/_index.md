@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Listelerin Kullanımı
-
 
 Bu kapsamlı eğitimde, Microsoft Word belgeleriyle programatik olarak çalışmak için güçlü bir API olan Aspose.Words for Java'da listeleri etkili bir şekilde nasıl kullanacağınızı keşfedeceğiz. Listeler, belgelerinizdeki içeriği yapılandırmak ve düzenlemek için olmazsa olmazdır. Listelerle çalışmanın iki temel yönünü ele alacağız: her bölümde listeleri yeniden başlatmak ve liste düzeylerini belirtmek. Hadi başlayalım!
 
@@ -242,15 +235,3 @@ Kesinlikle! Aspose.Words for Java, tablolar, resimler ve daha fazlası dahil olm
 
 ### Aspose.Words for Java için geçici lisansı nereden alabilirim?
 Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

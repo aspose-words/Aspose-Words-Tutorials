@@ -61,23 +61,11 @@ og_description: Szybko oznacz serię wykresu w Wordzie przy użyciu Aspose.Words
 og_image_alt: Zrzut ekranu przedstawiający dokument Word z wykresem histogramu, który zawiera oznaczoną serię danych utworzoną przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj nazwaną serię danych do wykresu histogramu w Wordzie przy użyciu Aspose.Words
 Ten samouczek demonstruje, jak stworzyć dokument Word przy użyciu Aspose.Words for .NET, wstawić wykres histogramu oraz dodać oznaczoną serię danych przy użyciu przeciążenia ChartSeriesCollection.Add, które przyjmuje nazwę i wartości. Nadanie serii nazwy pozwala wyraźnie zidentyfikować każdy zestaw danych na wykresie, co ułatwia odczyt i interpretację wyników wizualnych.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Przeciążenie oczekuje `double[]`; jeśli masz `int[]` lub inne tablice licz
 
 **Q: Czy podana przeze mnie nazwa serii pojawi się automatycznie na wykresie?**  
 A: Ciąg przekazany jako pierwszy argument (np. "Demo Series") jest używany jako tytuł serii i domyślnie wyświetlany w legendzie wykresu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

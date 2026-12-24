@@ -20,10 +20,6 @@ title: 在 Java 中使用 Aspose.Words 捕捉字型替換警告 – 完整指南
 url: /zh-hant/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 捕捉字型替代警告 – 完整 Java 教程
 
 有沒有曾經在開啟缺少字型的 Word 文件時需要**捕捉字型替代警告**？這是常見的麻煩，尤其是當你在伺服器上產生 PDF 或列印，而該伺服器未安裝所有字型。好消息是？Aspose.Words for Java 讓這變得輕鬆——只需設定 `LoadOptions` 物件並掛接警告回呼。在本指南中，你將看到如何操作、為何重要，以及警告觸發時會發生什麼。
@@ -213,8 +209,3 @@ public class FontSubstitutionInfo {
 隨意調整回呼、將警告導向日誌框架，或在關鍵字型缺失時拋出自訂例外。沒有任何限制，現在你已擁有堅實的基礎可供構建。
 
 祝開發愉快，願你的文件永遠如預期般正確呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení možností poznámky na konci
 
 ## Zavedení
@@ -100,14 +94,3 @@ Možnosti poznámky na konci textu, jako je číslování, pozice a pravidla pro
 
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 Podrobná dokumentace je k dispozici na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/) strana.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

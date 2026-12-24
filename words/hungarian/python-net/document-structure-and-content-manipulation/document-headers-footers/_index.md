@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejlécek és láblécek kezelése Word-dokumentumokban
 
 Word-dokumentumokban a fejlécek és láblécek kulcsszerepet játszanak a kontextus, a márkaarculat és a tartalomhoz kapcsolódó további információk biztosításában. Ezen elemek Aspose.Words for Python API-val történő manipulálása jelentősen javíthatja a dokumentumok megjelenését és funkcionalitását. Ebben a lépésről lépésre bemutatott útmutatóban bemutatjuk, hogyan használhatók a fejlécek és láblécek az Aspose.Words for Python használatával.
-
 
 ## Első lépések az Aspose.Words Pythonhoz használatával
 
@@ -137,15 +130,3 @@ Igen, a fejlécek és láblécek tartalmának törlésével hatékonyan eltávol
 ### Hol tudhatok meg többet az Aspose.Words Pythonhoz való használatáról?
 
 Részletesebb dokumentációért és példákért látogassa meg a következőt: [Aspose.Words Python API-referenciához](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

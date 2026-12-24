@@ -23,10 +23,6 @@ title: كيفية التحقق من القواعد النحوية في C# باس
 url: /ar/net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فحص القواعد النحوية في C# باستخدام نموذج لغة كبير محلي
 
 هل تساءلت يومًا **كيف تفحص القواعد النحوية** في مستند Word دون مغادرة مشروع C# الخاص بك؟ لست وحدك—المطورون يتساءلون باستمرار، “هل يمكنني أتمتة التدقيق اللغوي باستخدام نفس الكود الذي يشغّل الدردشات الآلية؟” الجواب المختصر هو نعم. عن طريق تحميل ملف DOCX، استخراج نصه، وإرساله إلى نموذج لغة كبير مستضاف محليًا (LLM)، يمكنك الحصول على تصحيحات نحوية فورية وكتابة النتيجة المصقولة مباشرةً في الملف.
@@ -275,8 +271,3 @@ Writing corrected text to new document...
 ## نصائح احترافية وأفضل الممارسات
 
 - **احتفظ بالعميل في الذاكرة**: إعادة استخدام نفس كائن `HttpClient` يمنع
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

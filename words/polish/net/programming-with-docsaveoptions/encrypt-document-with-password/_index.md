@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaszyfruj dokument hasłem
 
 ## Wstęp
@@ -112,14 +106,3 @@ Tak, zapisując dokument bez określania hasła, możesz usunąć istniejące za
 
 ### Jak bezpieczne jest szyfrowanie oferowane przez Aspose.Words dla .NET?
 Aspose.Words for .NET korzysta ze sprawdzonych standardów szyfrowania, co gwarantuje dobrą ochronę dokumentów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

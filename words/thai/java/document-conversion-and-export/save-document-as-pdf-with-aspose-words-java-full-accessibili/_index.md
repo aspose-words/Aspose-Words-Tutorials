@@ -69,10 +69,6 @@ title: บันทึกเอกสารเป็น PDF ด้วย Aspose.
 url: /th/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น PDF ด้วย Aspose.Words Java – คู่มือการเข้าถึงเต็มรูปแบบ
 
 เคยสงสัยไหมว่าจะแปลง **save document as PDF** อย่างไรให้ยังคงเข้าถึงได้สำหรับโปรแกรมอ่านหน้าจอ? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาหลายคนต้องการ *convert docx to pdf* และยังคงมาตรฐาน PDF/UA‑2 โดยเฉพาะเมื่อแหล่งที่มามีเส้นแนวนอนที่ต้องทำแท็กอย่างถูกต้อง ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนที่แน่นอนเพื่อ **save document as PDF** ด้วย Aspose.Words for Java, โดยอัตโนมัติ **add accessibility to PDF**, และทำให้ทุกเส้นแนวนอน **tagged** เป็น artifact
@@ -270,8 +266,3 @@ public class PdfUaHorizontalRule {
 - [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – แปลง DOCX เป็น PDF ใน Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

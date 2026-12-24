@@ -35,10 +35,6 @@ title: Creare un documento Word programmaticamente e aggiungere una forma in Jav
 url: /it/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un documento Word programmaticamente e aggiungere una forma in Java
 
 Se hai bisogno di **creare un documento Word programmaticamente**, questo tutorial ti mostra esattamente come farlo, aggiungere una forma e poi nascondere l'oggetto in Word. Che tu stia costruendo un generatore di report o un sistema di contratti automatizzato, otterrai una soluzione completa, pronta‑all'uso in pochi minuti.
@@ -209,8 +205,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un documento Word vuoto con Aspose.Words per Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [Come nascondere una forma in un documento Word usando Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Creare documento Word Java – Aggiungere forma rettangolo con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

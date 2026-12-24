@@ -33,10 +33,6 @@ title: Comment enregistrer un document avec un rectangle ombré – Guide comple
 url: /fr/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un document avec un rectangle ombré – Guide complet Python
 
 Vous vous êtes déjà demandé **comment enregistrer un document** contenant un rectangle joliment ombré ? Peut‑être que vous construisez un générateur de rapports et avez besoin de ce petit plus visuel—​vous n'êtes pas seul. Dans ce tutoriel, nous verrons **comment ajouter une ombre** à une forme, **comment créer un rectangle**, **comment appliquer l'ombre**, et enfin **comment définir l'opacité** avant d'**enregistrer réellement le document**.
@@ -210,8 +206,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Comment enregistrer du Markdown depuis Word – Guide complet Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Comment ajouter une ombre en C# – Guide complet de programmation](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Lưu Word dưới dạng Markdown – Hướng dẫn Java toàn diện (2
 url: /vi/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng Markdown – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **lưu Word dưới dạng markdown** nhưng không chắc thư viện nào đáng tin cậy? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi phải chuyển tài liệu từ .docx sang định dạng nhẹ cho các trang tĩnh hoặc wiki.  
@@ -231,8 +227,3 @@ Hãy thử ngay, điều chỉnh chế độ xử lý đoạn văn trống cho p
 ![Screenshot of output.md after saving word as markdown](/images/save-word-as-markdown-example.png "ví dụ lưu word dưới dạng markdown")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

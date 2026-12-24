@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 정규식으로 바꾸기
 
 ## 소개
@@ -111,14 +105,3 @@ Aspose.Words는 직접 미리 보기 기능을 제공하지 않지만, 변경하
 
 ### Aspose.Words for .NET을 웹 애플리케이션에서 사용할 수 있나요?  
 네, Aspose.Words for .NET은 다재다능하며 웹, 데스크톱, 클라우드 기반 애플리케이션을 포함한 다양한 유형의 애플리케이션에서 사용할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

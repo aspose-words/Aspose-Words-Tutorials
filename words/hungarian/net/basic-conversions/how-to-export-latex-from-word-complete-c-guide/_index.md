@@ -25,10 +25,6 @@ title: Hogyan exportáljunk LaTeX-et a Wordből – Teljes C# útmutató
 url: /hu/net/basic-conversions/how-to-export-latex-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX-et Word-ből – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk LaTeX-et** egy Microsoft Word fájlból anélkül, hogy kézzel másolnád minden egyenletet? Nem vagy egyedül. Sok fejlesztőnek kell áthelyeznie a matematikával teli dokumentumokat LaTeX‑barát munkafolyamatokba – gondolj kutatási cikkekre, házi feladatok megoldásaira vagy automatizált jelentéscsővezetékekre.  
@@ -206,8 +202,3 @@ Innen tovább:
 * Kombináld ezt a megközelítést egy Markdown generátorral, hogy teljes dokumentációs oldalakat hozz létre.
 
 Próbáld ki a saját projektedben – talán egy most Word‑ben lévő szakdolgozat már LaTeX‑ben élhet anélkül, hogy minden egyenletet újra be kellene gépelned. Ha bármilyen akadályba ütközöl, hagyj egy megjegyzést alább; jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

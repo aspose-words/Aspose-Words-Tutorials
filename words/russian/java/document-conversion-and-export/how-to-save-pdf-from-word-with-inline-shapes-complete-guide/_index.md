@@ -49,10 +49,6 @@ title: Как сохранить PDF из Word с встроенными объ�
 url: /ru/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить PDF из Word с встроенными объектами – Полное руководство
 
 Вы когда‑нибудь задавались вопросом, **как сохранить PDF** из файла Word, не теряя расположения плавающих изображений? Вы не одиноки. Во многих приложениях для отчетности или выставления счетов эти плавающие объекты — такие как текстовые поля, выноски или декоративные значки — часто оказываются смещенными, если просто нажать «Сохранить как PDF».  
@@ -257,8 +253,3 @@ public class InlineShapePdfExporter {
 - [aspose word to pdf – Конвертация DOCX в PDF на Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Как конвертировать Word в PDF с помощью Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf с Aspose.Words – Полное руководство C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

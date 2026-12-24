@@ -51,10 +51,6 @@ title: Come creare un grafico a torta in Word e salvarlo come PNG
 url: /it/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un grafico a torta in Word e salvarlo come PNG
 
 Se hai bisogno di **creare grafici a torta** all'interno di un file Microsoft Word, questa guida ti mostra esattamente come farlo con Java. Imparerai anche come **aggiungere serie di dati** al grafico e **salvare il grafico come PNG** così che l'immagine possa essere riutilizzata al di fuori di Word.
@@ -165,8 +161,6 @@ Copia la classe seguente nel tuo progetto, regola i percorsi dei file e eseguila
 3. **Salvare il grafico come PNG** (`radial.png`).
 4. Persistere il file Word modificato come `output.docx`.
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -174,8 +168,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Creare un grafico a dispersione Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: C# में कस्टमाइज़्ड पाई चार्ट 
 url: /hi/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टमाइज़्ड पाई चार्ट के साथ वर्ड डॉक्यूमेंट कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिक रूप से **वर्ड डॉक्यूमेंट बनाना** है, तो यह ट्यूटोरियल दिखाता है कि **पाई चार्ट कैसे इन्सर्ट करें** और Aspose.Words for .NET का उपयोग करके उसके डेटा लेबल को कैसे कस्टमाइज़ करें। आप यह भी सीखेंगे कि **वर्ड फ़ाइल कैसे जेनरेट करें** जिसमें पूरी तरह स्टाइल किया गया चार्ट हो, प्रोजेक्ट सेटअप से लेकर अंतिम डॉक्यूमेंट को सेव करने तक की पूरी प्रक्रिया को कवर करते हुए।
@@ -171,8 +167,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

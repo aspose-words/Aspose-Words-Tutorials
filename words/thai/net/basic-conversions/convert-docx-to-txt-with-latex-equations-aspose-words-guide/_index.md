@@ -21,10 +21,6 @@ title: แปลง docx เป็น txt พร้อมสมการ LaTeX �
 url: /th/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น txt – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้องการ **convert docx to txt** แต่กังวลว่าคณิตศาสตร์ภายในจะหายไปหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อไฟล์ Word ของพวกเขามี Office Math objects และพวกเขาต้องการเวอร์ชัน plain‑text ที่ยังคงรักษาสมการไว้  
@@ -216,8 +212,3 @@ Aspose.Words สตรีมไฟล์ ทำให้การใช้หน
 หากคุณเจอปัญหาหรือมีไอเดียสำหรับการปรับปรุงเพิ่มเติม ฝากคอมเมนต์ด้านล่างได้เลย ขอให้เขียนโค้ดสนุก! 
 
 ![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

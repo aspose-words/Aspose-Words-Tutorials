@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellenspalten im Word-Dokument mit Lesezeichen versehen
 
 ## Einführung
@@ -133,15 +127,3 @@ Sie können Unterstützung von der Aspose-Community und Experten erhalten, indem
 
 ### Gibt es eine Testversion von Aspose.Words für .NET?
 Ja, Sie können eine kostenlose Testversion erhalten von [Hier](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

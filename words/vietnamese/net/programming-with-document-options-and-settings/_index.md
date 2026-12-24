@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý văn bản với các tùy chọn và cài đặt tài liệu
 
 Hướng dẫn "Xử lý Words với Tùy chọn và Cài đặt Tài liệu" của Aspose.Words for .NET hướng dẫn bạn qua các tính năng và kỹ thuật khác nhau để thao tác các tùy chọn và cài đặt tài liệu trong Aspose.Words for .NET. Các hướng dẫn này giúp bạn hiểu cách tùy chỉnh cài đặt tải lên, quản lý phông chữ, định dạng tài liệu, mẫu và nhiều hơn nữa.
@@ -31,14 +25,3 @@ Các hướng dẫn giải thích cách tùy chỉnh các tùy chọn tải tài
 | [Thêm tiếng Nhật làm ngôn ngữ chỉnh sửa](./add-japanese-as-editing-languages/) Tìm hiểu cách thêm tiếng Nhật làm ngôn ngữ chỉnh sửa trong tài liệu của bạn bằng Aspose.Words cho .NET với hướng dẫn chi tiết từng bước này. |
 | [Đặt tiếng Nga làm ngôn ngữ chỉnh sửa mặc định](./set-russian-as-default-editing-language/) | Tìm hiểu cách đặt tiếng Nga làm ngôn ngữ chỉnh sửa mặc định trong tài liệu Word bằng Aspose.Words cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để biết hướng dẫn chi tiết. |
 | [Thiết lập trang và định dạng phần](./set-page-setup-and-section-formatting/) | Tìm hiểu cách thiết lập trang và định dạng phần trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước của chúng tôi. Nâng cao khả năng trình bày tài liệu của bạn một cách dễ dàng. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

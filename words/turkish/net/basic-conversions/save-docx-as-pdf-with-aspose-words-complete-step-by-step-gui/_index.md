@@ -57,10 +57,6 @@ title: Aspose.Words ile DOCX'i PDF Olarak Kaydedin – Tam Adım Adım Rehber
 url: /tr/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'yi PDF olarak kaydetme – Aspose.Words ile Tam Adım‑Adım Kılavuz
 
 Ever wondered how to **DOCX'yi PDF olarak kaydet** without losing those tricky floating shapes? You're not the only one. In many corporate projects the final PDF must look exactly like the original Word file, shapes included, and a quick Google search often lands you on half‑baked answers.  
@@ -262,15 +258,9 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin veya **
 
 ![Aspose.Words kullanarak DOCX'ten PDF'e akışı gösteren diyagram – docx'i pdf olarak kaydet](/images/save-docx-as-pdf-flow.png "docx'i pdf olarak kaydet akış diyagramı")
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Aspose.Words ile docx'i pdf olarak kaydet – Tam C# Kılavuzu](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Aspose.Words ile Word'ü PDF olarak kaydet – Tam C# Kılavuzu](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: สร้างเอกสาร Word – วิธีเพิ่มร
 url: /th/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word – วิธีเพิ่มรูปสี่เหลี่ยมและเงา
 
 เคยต้องการ **create word document** ด้วยโปรแกรมและสงสัยว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องสร้างไฟล์ .docx ที่มีกราฟิกแบบกำหนดเอง ในบทเรียนนี้เราจะพาคุณผ่านกระบวนการทั้งหมด—วิธีเพิ่ม shape, โดยเฉพาะ **add rectangle shape**, ให้มี **add shadow to shape** ที่สวยงาม, และสุดท้าย **save document as docx**.  
@@ -216,8 +212,3 @@ class Program
 มีคำถามเกี่ยวกับประเภท shape อื่นหรืออยากได้ความช่วยเหลือในการผสานเข้ากับบริการ ASP.NET Core? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!  
 
 ![สร้างเอกสาร word พร้อมรูปสี่เหลี่ยมและเงา](placeholder-image.png "สร้างเอกสาร word พร้อมรูปสี่เหลี่ยมและเงา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

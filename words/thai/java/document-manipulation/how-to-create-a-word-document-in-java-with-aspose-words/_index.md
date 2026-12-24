@@ -35,10 +35,6 @@ title: วิธีสร้างเอกสาร Word ใน Java ด้ว�
 url: /th/java/document-manipulation/how-to-create-a-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร Word ใน Java ด้วย Aspose.Words
 
 หากคุณต้องการ **สร้างเอกสาร Word ใน Java** บทแนะนำนี้จะแสดงกระบวนการทั้งหมดตั้งแต่ต้นจนจบ คุณจะได้เรียนรู้วิธีแทรกคอนโทรลข้อความธรรมดา, เพิ่มตัวแสดงตำแหน่ง, เขียนข้อความรอบ ๆ, และสุดท้าย **บันทึกเอกสารลงไฟล์**.
@@ -245,8 +241,3 @@ public class InsertSDTDemo {
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมผืนผ้าพร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [เพิ่มประสิทธิภาพการแปลงเอกสารเป็นข้อความด้วย Aspose.Words Java: เชี่ยวชาญประสิทธิภาพและประสิทธิผล](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
 - [แทรกฟิลด์แบบฟอร์มการป้อนข้อความในเอกสาร Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

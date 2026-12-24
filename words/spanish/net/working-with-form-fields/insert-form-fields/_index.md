@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar campo de formulario de cuadro combinado en un documento de Word
 
 Aspose.Words para .NET facilita la creación y manipulación de documentos de Word mediante programación. En este ejemplo, aprenderá a insertar un campo de formulario de cuadro combinado en un documento de Word. El cuadro combinado incluye elementos predefinidos como "Uno", "Dos" y "Tres", con una selección predeterminada. Este tutorial paso a paso muestra el uso de `DocumentBuilder` Para crear documentos de Word dinámicos e interactivos sin esfuerzo. Perfecto para desarrolladores que buscan mejorar sus aplicaciones .NET con formularios de Word personalizables.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 
 Para usar el ejemplo, necesita tener Aspose.Words para .NET instalado en su entorno de desarrollo. Siga estos pasos:  
@@ -49,12 +37,3 @@ Para usar el ejemplo, necesita tener Aspose.Words para .NET instalado en su ento
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

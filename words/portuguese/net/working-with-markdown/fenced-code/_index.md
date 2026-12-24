@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Código Cercado
 
 ## Introdução
@@ -117,14 +111,3 @@ Você pode obter suporte da comunidade e dos desenvolvedores do Aspose [aqui](ht
 
 ### Quais outros recursos o Aspose.Words oferece?
 O Aspose.Words oferece uma ampla gama de recursos, incluindo conversão de documentos, geração de documentos baseada em modelos, relatórios e muito mais.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Mengelompokkan Bentuk di Word dengan Java – Panduan Lengkap Langkah dem
 url: /id/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelompokkan Bentuk di Word dengan Java – Panduan Lengkap Langkah demi Langkah
 
 Jika Anda perlu **mengelompokkan bentuk di Word** menggunakan Java, panduan ini siap membantu. Baik Anda sedang membangun generator laporan atau mesin templat dinamis, mengelompokkan bentuk membuat dokumen Anda tampak rapi dan menjaga grafik yang terkait tetap bersama.
@@ -270,8 +266,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Rendering Shapes in Aspose.Words for Java](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

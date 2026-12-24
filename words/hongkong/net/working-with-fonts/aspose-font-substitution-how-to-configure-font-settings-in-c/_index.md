@@ -20,10 +20,6 @@ title: Aspose 字型取代 – 如何在 C# 中設定字型
 url: /zh-hant/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – 完整指南：設定字體設定
 
 有沒有遇過文件突然把自訂字體換成通用字體？那就是 **aspose font substitution** 在發揮作用——將缺少的字體替換為最接近的匹配字體。這很方便，但如果你需要*精確*知道被換掉的是哪一個字體，就必須使用函式庫的警告機制，並自行設定字體設定。
@@ -240,8 +236,3 @@ loadOptions.FontSettings.SubstitutionSettings.DefaultFontSubstitution = false;
 ---  
 
 ![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Ställ in varningscallback i C# – Komplett guide till hantering av teck
 url: /sv/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in varningsåteranrop i C# – Komplett guide till teckenhantering
 
 Har du någonsin behövt **set warning callback** när du laddar ett Word‑dokument och undrat hur du *configure default font* samtidigt? Du är inte ensam. I många verkliga projekt—som automatiserade rapportgeneratorer eller dokumentkonverteringspipeline—kan saknade teckensnitt tyst förstöra layouten, och det enda sättet att fånga dessa problem är att **monitor font changes** via ett varningsåteranrop.
@@ -239,8 +235,3 @@ Redo för nästa nivå? Prova att kombinera detta tillvägagångssätt med:
 - **Parallell dokumentbearbetning** där varje tråd får sina egna `LoadOptions` för att undvika korsprat.
 
 Känn dig fri att experimentera, anpassa koden till din egen arkitektur och dela eventuella upptäckter i kommentarerna. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

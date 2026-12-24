@@ -36,10 +36,6 @@ title: Python'da Office matematiğini LaTeX'e nasıl dışa aktarılır
 url: /tr/python/document-conversion/how-to-export-office-math-to-latex-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Office Math'i LaTeX'e Nasıl Dışa Aktarılır
 
 Office Math'i LaTeX'e dışa aktarmanız gerekiyorsa, bu kılavuz Word'den Aspose.Words for Python kullanarak denklemleri nasıl dışa aktaracağınızı gösterir. Office Math nesneleri içeren bir `.docx` dosyasını düz metin LaTeX koduna dönüştüren tam, çalıştırılabilir bir örnek göreceksiniz.
@@ -150,8 +146,6 @@ Bu kenar durumlarını ele almak, **office math'i LaTeX'e nasıl dışa aktarıl
 
 Aşağıda, kopyalayıp yapıştırıp çalıştırabileceğiniz tam, bağımsız bir Python scripti bulunmaktadır. Hata yönetimi ve açıklayıcı yorumlar içerir.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -159,8 +153,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [docx'i markdown'a dönüştür – Aspose.Words ile Matematik Denklemlerini LaTeX'e Dışa Aktar](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [docx'i txt olarak kaydet – Aspose.Words ile Denklemleri LaTeX'e Dışa Aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Word'den LaTeX Nasıl Dışa Aktarılır – DOCX'i Markdown'a Dönüştür](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

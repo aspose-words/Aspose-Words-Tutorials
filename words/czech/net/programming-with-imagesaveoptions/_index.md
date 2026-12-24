@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu s obrázky a možnostmi ukládání
 
 Výukové programy Aspose.Words pro .NET o zpracování textu pomocí ImageSaveOptions vám pomohou zvládnout pokročilé funkce pro manipulaci s obrázky v dokumentech Word. Tyto podrobné návody vás provedou používáním možností ukládání obrázků, včetně komprese, výběru formátu obrázku, nastavení kvality obrázku a dalších. Naučíte se, jak přizpůsobit zpracování obrázků při generování nebo převodu dokumentů, což vám poskytne přesnou kontrolu nad vzhledem a velikostí obrázků v souborech Word.
@@ -31,13 +25,3 @@ Výukové programy se také zabývají základními koncepty manipulace s obráz
 | [Vytvoření PNG mřížky z dokumentu Word – krok za krokem průvodce](./create-png-grid-from-word-document-step-by-step-guide/) | Naučte se, jak pomocí Aspose.Words pro .NET vytvořit mřížku PNG obrázků z dokumentu Word v několika krocích. |
 | [Jak nastavit rozlišení při převodu Wordu na PNG – Kompletní průvodce](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Naučte se nastavit rozlišení při konverzi dokumentu Word do PNG pomocí Aspose.Words pro .NET v C#. |
 | [Převod docx na png – Kompletní průvodce krok za krokem](./convert-docx-to-png-complete-step-by-step-guide/) | Naučte se převést soubory DOCX na PNG pomocí Aspose.Words pro .NET s podrobným krok za krokem návodem. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

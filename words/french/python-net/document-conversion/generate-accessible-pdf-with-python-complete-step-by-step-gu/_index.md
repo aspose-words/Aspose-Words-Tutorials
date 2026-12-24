@@ -66,10 +66,6 @@ title: Générer un PDF accessible avec Python – Guide complet étape par éta
 url: /fr/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un PDF accessible avec Python – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **générer des PDF accessibles** à partir de documents Word mais vous ne saviez pas comment respecter les normes PDF/UA ? Vous n'êtes pas seul. Dans de nombreux secteurs — gouvernement, éducation, finance — créer des PDF réellement accessibles n'est pas optionnel, c'est une exigence légale. Heureusement, Aspose.Words for Python rend cela simple pour **rendre un PDF accessible** avec seulement quelques lignes de code.
@@ -277,8 +273,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Optimiser les signets PDF avec Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Manipulation avancée de PDF avec Aspose.Words for Python : Guide complet](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Manipulation PDF Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 將 docx 另存為 txt – 完整指南：將 Word 方程式匯出為 LaT
 url: /zh-hant/net/programming-with-txtsaveoptions/save-docx-as-txt-complete-guide-to-exporting-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 txt – 匯出 Word 方程式至 LaTeX
 
 有沒有曾經需要 **save docx as txt**，但又擔心會失去 Word 檔案中那華麗的數學公式？你並不孤單。在許多科學工作流程中，文件的純文字版本是必須的，但你仍希望方程式能以乾淨的 LaTeX 標記保留下來。  
@@ -237,8 +233,3 @@ A: 設定 `txtSaveOptions.PreserveTableLayout = true;` 以及 `txtSaveOptions.Pr
 如果遇到任何問題，請在下方留言。祝開發愉快，盡情體驗將 Word 方程式轉換為乾淨 LaTeX 的簡便！
 
 ![示意圖：將 DOCX 儲存為 TXT 並包含 LaTeX 方程式](placeholder-image.png "save docx as txt 範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

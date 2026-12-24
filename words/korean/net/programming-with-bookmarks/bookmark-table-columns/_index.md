@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 테이블 열 북마크하기
 
 ## 소개
@@ -133,15 +127,3 @@ Aspose 커뮤니티와 전문가의 지원을 받으려면 다음을 방문하�
 
 ### Aspose.Words for .NET의 평가판이 있나요?
 네, 무료 체험판을 받으실 수 있습니다. [여기](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

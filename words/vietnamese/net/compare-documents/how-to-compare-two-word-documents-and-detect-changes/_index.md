@@ -50,10 +50,6 @@ title: Cách so sánh hai tài liệu Word và phát hiện các thay đổi
 url: /vi/net/compare-documents/how-to-compare-two-word-documents-and-detect-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách so sánh hai tài liệu Word và phát hiện thay đổi
 
 Nếu bạn cần **so sánh hai tài liệu Word** một cách lập trình, hướng dẫn này sẽ cho bạn giải pháp hoàn chỉnh bằng C#. Bạn sẽ học cách **so sánh các tệp docx**, **phát hiện thay đổi trong Word**, và **lưu kết quả so sánh** dưới dạng tệp mới đánh dấu các khác biệt. Dù bạn đang theo dõi các phiên bản sửa đổi hay xây dựng quy trình duyệt tài liệu, các bước dưới đây sẽ bao phủ mọi thứ bạn cần.
@@ -240,8 +236,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Compare Options In Word Document](/words/english/net/compare-documents/compare-options/)
 - [Compare For Equal In Word Document](/words/english/net/compare-documents/compare-for-equal/)
 - [How to Load Word Documents Using Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

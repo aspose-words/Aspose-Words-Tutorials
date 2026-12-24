@@ -30,10 +30,6 @@ title: Jak wyeksportować LaTeX z Worda – Kompletny przewodnik po eksporcie La
 url: /pl/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować LaTeX z Worda – Kompletny przewodnik po eksporcie LaTeX
 
 Zastanawiałeś się kiedyś **jak wyeksportować LaTeX** z dokumentu Word bez ręcznego kopiowania każdego równania? Nie jesteś jedyny. Wielu programistów musi przekształcić plik `.docx` pełen OfficeMath w zwykły plik tekstowy, który już zawiera znacznik LaTeX, i chcą mieć niezawodny, programowy sposób na to.
@@ -204,14 +200,8 @@ Masz trudny dokument lub pytanie o licencjonowanie? Zostaw komentarz poniżej i 
 
 ![Zrzut ekranu wyeksportowanego pliku tekstowego LaTeX pokazujący równania](/images/exported-latex-sample.png "Wyeksportowany plik tekstowy LaTeX z równaniami – jak wyeksportować latex")
 
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia w własnych projektach.
 
 - [Zapisz docx jako txt – Eksportuj Word Math do LaTeX w C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

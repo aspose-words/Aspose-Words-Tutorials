@@ -11,12 +11,6 @@ url: /zh-hant/java/document-operations/load-rtf-with-utf8-java-asposewords/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Words 轉換 UTF-8 編碼的 RTF 文字
 
 ## 介紹
@@ -187,11 +181,3 @@ A: Aspose.Words 25.x 正式支援 Java 8 至 Java 21。
 **Last Updated:** 2026-02-11  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

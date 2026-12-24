@@ -32,10 +32,6 @@ title: Konfigurasikan LoadOptions untuk Peringatan – Panduan Java Lengkap
 url: /id/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan LoadOptions untuk Peringatan – Panduan Lengkap Java
 
 Pernah perlu **mengonfigurasi LoadOptions untuk peringatan** saat membuka dokumen Word dengan Aspose.Words for Java? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika font yang hilang secara diam-diam diganti, membuat PDF akhir terlihat tidak sesuai merek. Kabar baik? Dengan menambahkan **callback peringatan Java** ke dalam `LoadOptions` Anda, Anda dapat menangkap setiap peringatan substitusi font pada saat terjadi.
@@ -258,8 +254,3 @@ Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang d
 - [Menangkap Peringatan Substitusi Font di Java dengan Aspose.Words – Panduan Lengkap](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Cara Memuat Dokumen RTF dengan Mengonfigurasi Opsi Muat RTF di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

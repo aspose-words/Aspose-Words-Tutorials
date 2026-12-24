@@ -26,10 +26,6 @@ title: Comment capturer les avertissements – configurer les options de chargem
 url: /fr/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment capturer les avertissements – configurer les options de chargement pour les polices manquantes
 
 Vous êtes‑vous déjà demandé **comment capturer les avertissements** qui apparaissent lorsqu’un document tente d’utiliser une police que vous n’avez pas installée ? C’est un scénario qui pose problème à de nombreux développeurs travaillant avec des bibliothèques de traitement de texte, surtout lorsque vous devez **détecter les polices manquantes** avant qu’elles ne perturbent votre pipeline d’exportation PDF.  
@@ -230,8 +226,3 @@ Passez à l’étape suivante en intégrant cette logique dans votre pipeline de
 - **Automatisez les tests** – écrivez des tests unitaires qui chargent des documents avec des polices manquantes connues et vérifient que la liste d’avertissements contient les messages attendus.  
 
 Si vous rencontrez des problèmes ou avez des idées d’amélioration, n’hésitez pas à laisser un commentaire. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Aspose.Words for Python ile PDF'de dikdörtgen çizin
 url: /tr/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'de Dikdörtgen Çizme – Aspose.Words for Python
 
 Python'da **PDF'de dikdörtgen çizmek** istiyorsanız, bu kılavuz size tamamen çalıştırılabilir bir çözüm sunar. **Şekle gölge ekleme**, gölgenin yapılandırılması ve son olarak **belgeyi PDF olarak kaydetme** adımlarını adım adım göreceksiniz.
@@ -198,17 +194,10 @@ Sonraki adım olarak şunları keşfedebilirsiniz:
 
 Parametrelerle deney yapmaktan çekinmeyin; böylece marka ya da tasarım yönergelerinize tam uyum sağlayabilirsiniz. PDF betikleme keyfini çıkarın!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

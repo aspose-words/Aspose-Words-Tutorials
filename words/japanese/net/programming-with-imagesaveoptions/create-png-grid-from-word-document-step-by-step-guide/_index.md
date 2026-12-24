@@ -21,10 +21,6 @@ title: Word文書からPNGグリッドを作成する – ステップバイス�
 url: /ja/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメントから PNG グリッドを作成 – 完全 C# チュートリアル
 
 マルチページの Word ファイルから **create png grid** を作成したことがありますか？画像を手動でつなげずにやる方法が知りたくありませんか？同じように考えている人は他にもいます。多くのレポートやアーカイブのシナリオでは、長い .docx があり、複数ページを一度に表示する単一の画像が欲しい—サムネイルシートやクイックプレビューをイメージしてください。  
@@ -189,8 +185,3 @@ A: ページは元の向きでレンダリングされます。回転が必要�
 ### まとめ
 
 これで、任意のマルチページ Word ドキュメントから **create png grid** を作成する完全な本番対応の方法が手に入りました。ドキュメントをロードし、`ImageSaveOptions` をグリッドレイアウト用に設定し、単一の呼び出しで保存することで、**convert word to png** から **set image resolution**、**save docx as png** までを網羅しました。ぜひ試してみて、列数を調整し、DPI を変更し、どれだけ迅速にプロフェッショナルなプレビューシートを生成できるか体感してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

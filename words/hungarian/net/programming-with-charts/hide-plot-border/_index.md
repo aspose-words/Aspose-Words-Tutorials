@@ -71,23 +71,11 @@ og_description: Távolítsa el a plot terület keretét miközben a tengelyvonal
 og_image_alt: Útmutató, amely egy Word dokumentumot mutat be oszlopdiagrammal, ahol a plot terület kerete rejtett, de a tengelyvonalak láthatóak maradnak az Aspose.Words for .NET használatával.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Plot terület keretének elrejtése oszlopdiagramon az Aspose.Words for .NET segítségével
 Ebben a bemutatóban megtanulja, hogyan generáljon Word dokumentumot, szúrjon be egy oszlopdiagramot, töltse fel mintafeladatokkal, majd rejtse el a diagram plot területének keretét miközben a tengelyvonalak láthatóak maradnak. A lépésről‑lépésre kód bemutatja az egyes műveleteket, és a dokumentum mentésével zárul, így az eredményt azonnal láthatja.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: Igen, a `Stroke` tulajdonság független a `ChartType`‑tól, így a `Weight
 
 **Q: A `columnChart.Series.Clear()` hívása után szükséges frissíteni a diagramot a dokumentum mentése előtt?**  
 A: Nem szükséges további frissítés; a sorozatok törlése és egy új hozzáadása belsőleg frissíti a diagramot, és a `wordDoc.Save(...)` a jelenlegi állapotot írja a .docx fájlba.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi con opzioni di formato di importazione
 
 ## Introduzione
@@ -112,14 +106,3 @@ Le immagini vengono solitamente gestite senza problemi, ma è importante assicur
 
 ###mento prima di salvare?
 È possibile eseguire il rendering del documento in un flusso o utilizzare un visualizzatore nella propria applicazione per visualizzarne l'anteprima.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

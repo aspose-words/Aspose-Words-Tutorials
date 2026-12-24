@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como otimizar o carregamento de PDF em Java com Aspose.Words: tutorial sobre como pular imagens
 
 ## Introdução
@@ -162,14 +155,3 @@ Considere explorar outros recursos do Aspose.Words para recursos avançados de p
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/words/10)
 
 Ao utilizar o Aspose.Words para Java, você pode otimizar suas tarefas de processamento de PDF e melhorar o desempenho do aplicativo. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

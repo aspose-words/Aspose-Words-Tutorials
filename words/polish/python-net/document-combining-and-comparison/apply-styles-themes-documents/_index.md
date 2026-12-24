@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stosowanie stylów i motywów do przekształcania dokumentów
-
 
 ## Wprowadzenie do stylów i motywów
 
@@ -118,14 +111,3 @@ Motywy zapewniają spójny wygląd i styl poprzez grupowanie stylów, co skutkuj
 ### Czy można usunąć formatowanie z dokumentu?
 
 Tak, możesz łatwo usunąć formatowanie i style za pomocą `clear_formatting()` metoda udostępniona przez Aspose.Words dla Pythona.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

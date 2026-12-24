@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Words का उपयोग करके XPS फ़ाइलों में हेडिंग स्तरों को कैसे सीमित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -203,13 +196,3 @@ doc.save("output/DocumentWithLimitedOutlines.xps", saveOptions);
 - [मुफ्त परीक्षण](https://releases.aspose.com/words/java/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

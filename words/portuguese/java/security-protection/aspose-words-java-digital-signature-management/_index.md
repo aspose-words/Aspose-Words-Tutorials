@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words para Java: Gerenciando Assinaturas Digitais
 
 ## Introdução
@@ -212,13 +205,3 @@ Otimizar o desempenho ao lidar com assinaturas digitais é crucial:
 
 ## Conclusão
 Agora, você já deve ter uma sólida compreensão de como gerenciar assinaturas digitais usando o Aspose.Words para Java. Esse recurso é essencial para garantir a segurança e a integridade dos processos de manuseio de documentos dos seus aplicativos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

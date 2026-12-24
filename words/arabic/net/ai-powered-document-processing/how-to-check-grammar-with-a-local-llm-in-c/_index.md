@@ -22,10 +22,6 @@ title: كيفية التحقق من القواعد النحوية باستخدا
 url: /ar/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فحص القواعد النحوية باستخدام نموذج LLM محلي في C#
 
 هل تساءلت يومًا **كيف تتحقق من القواعد النحوية** في مستند Word دون إرسال نصك إلى السحابة؟ لست وحدك. يرغب العديد من المطورين في خصوصية نموذج مستضاف ذاتيًا مع الاستمرار في الحصول على اقتراحات مدعومة بالذكاء الاصطناعي. في هذا الدليل سنستعرض كيفية تسجيل نموذج LLM مخصص، وتكوين Aspose.Words لاستخدامه، وأخيرًا **كيفية حفظ الملفات المصححة** — كل ذلك بلغة C# بسيطة.
@@ -189,8 +185,3 @@ Corrected file saved to: YOUR_DIRECTORY/checked.docx
 ---
 
 *برمجة سعيدة! إذا واجهت أي مشاكل, اترك تعليقًا أدناه—أنا سعيد بمساعدتك على ضبط الإعداد.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

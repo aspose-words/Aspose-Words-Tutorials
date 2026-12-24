@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แบ่งเอกสาร Word ตามช่วงหน้า
 
 ## การแนะนำ
@@ -98,15 +92,3 @@ Aspose.Words มีวิธีการต่างๆ มากมายใน
 ### Aspose.Words สำหรับ .NET รองรับรูปแบบอื่นนอกเหนือจาก DOCX หรือไม่
 
 แน่นอน! Aspose.Words สำหรับ .NET รองรับรูปแบบต่างๆ มากมาย รวมถึง DOC, PDF, HTML และอื่นๆ อีกมากมาย
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

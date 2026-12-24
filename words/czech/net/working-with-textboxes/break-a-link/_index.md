@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přerušit odkaz vpřed v dokumentu Word
-
 
 ## Zavedení
 
@@ -137,14 +130,3 @@ Přerušení odkazů může potenciálně ovlivnit rozvržení, zejména pokud b
 ### Kde najdu další zdroje o práci s Aspose.Words?
 
 Pro více informací a zdrojů můžete navštívit [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/) a [fórum podpory](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

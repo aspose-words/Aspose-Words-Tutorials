@@ -23,10 +23,6 @@ title: Δημιουργία εγγράφου Word – Πώς να προσθέσ
 url: /el/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου Word – Πώς να Προσθέσετε Σχήμα Ορθογωνίου και Σκιά
 
 Έχετε ποτέ χρειαστεί να **create word document** προγραμματιστικά και αναρωτηθήκατε από πού να ξεκινήσετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν για πρώτη φορά να δημιουργήσουν ένα αρχείο .docx που περιέχει προσαρμοσμένα γραφικά. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία — πώς να προσθέσετε σχήμα, συγκεκριμένα ένα **add rectangle shape**, να του δώσετε μια κομψή **add shadow to shape**, και τέλος **save document as docx**.  
@@ -235,8 +231,3 @@ class Program
 Έχετε ερωτήσεις για άλλους τύπους σχημάτων ή χρειάζεστε βοήθεια για την ενσωμάτωση αυτού σε μια υπηρεσία ASP.NET Core; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική! 
 
 ![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

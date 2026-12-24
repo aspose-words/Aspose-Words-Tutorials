@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument-Miniaturansichten erstellen
-
 
 ## Einführung in die Erstellung von Dokument-Miniaturansichten
 
@@ -91,14 +84,3 @@ Ja, Aspose.Words für Java erfordert eine gültige Lizenz für die kommerzielle 
 ### Wo finde ich zusätzliche Dokumentation für Aspose.Words für Java?
 
 Ausführliche Dokumentation und API-Referenzen finden Sie auf der Dokumentationsseite von Aspose.Words für Java. [Hier](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

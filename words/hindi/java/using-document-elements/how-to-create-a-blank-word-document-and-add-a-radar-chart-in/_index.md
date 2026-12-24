@@ -62,10 +62,6 @@ title: C# में एक खाली Word दस्तावेज़ कै�
 url: /hi/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में खाली Word दस्तावेज़ बनाना और रडार चार्ट जोड़ना कैसे करें
 
 यदि आपको **खाली Word दस्तावेज़ बनाना** है और एक रडार (रेडियल) चार्ट एम्बेड करना है, तो यह ट्यूटोरियल तैयार‑से‑चलाने योग्य समाधान प्रदान करता है। आप देखेंगे कि Aspose.Words .NET का उपयोग करके फ़ाइल कैसे जेनरेट करें, चार्ट कैसे डालें, और परिणाम कैसे सहेजें—सभी कुछ संक्षिप्त चरणों में।
@@ -269,8 +265,3 @@ class RadarChartDemo
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

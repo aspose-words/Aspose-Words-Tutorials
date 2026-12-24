@@ -48,10 +48,6 @@ title: Java에서 DOCX를 PDF로 변환하는 방법 – shape export guide
 url: /ko/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 DOCX를 PDF로 변환하는 방법 – 도형 내보내기 가이드
 
 If you’re wondering **Java에서 DOCX를 PDF로 변환하는 방법** while preserving floating images or text boxes, you’ve come to the right place. In many projects—think automated report generators or batch‑processing pipelines—preserving the exact layout of a Word document is non‑negotiable.
@@ -227,11 +223,6 @@ A: `pdfOptions.setMemoryOptimization(true)` 를 활성화하고, 전체 PDF를 �
 **테스트 환경:** Aspose.Words for Java 23.12  
 **작성자:** Aspose  
 
-
-
-
-
-
 ```java
 LoadOptions loadOptions = new LoadOptions();
 loadOptions.setPassword("mySecret");
@@ -247,11 +238,3 @@ pdfOptions.setRasterizeTransformedElements(false);
 - [Java에서 Docx를 PDF로 변환 단계별 가이드](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
 - [Java로 Docx를 PDF로 저장 완전 단계별 가이드](/words/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Aspose.Words를 사용한 Java에서 DOCX를 PDF로 변환 – 문서 변환 사용](/words/java/document-converting/using-document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

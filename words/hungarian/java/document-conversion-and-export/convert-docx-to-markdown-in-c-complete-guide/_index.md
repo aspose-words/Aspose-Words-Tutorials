@@ -53,10 +53,6 @@ title: Docx to markdown c# – Teljes útmutató fejlesztőknek
 url: /hu/java/document-conversion-and-export/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx to markdown c# – Teljes útmutató fejlesztőknek
 
 Ha **convert docx to markdown c#**-t szeretnél végrehajtani, miközben minden képet a megfelelő helyen tartasz, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Words segítségével. Megtanulod, hogyan exportálj képeket egy DOCX fájlból, hogyan szabályozd a képmappa struktúráját, és hogyan változtasd meg a kép útvonalát a generált markdownban. A lépésről‑lépésre példák .NET 6+ konzolalkalmazásokkal működnek, és csak az Aspose.Words NuGet csomagra van szükség.
@@ -246,8 +242,3 @@ A: A példát Aspose.Words 22.12 és újabb verzióval tesztelték. Az API sta
 - [Word képek mentése Docx konvertálása Markdownra Java-val](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Docx konvertálása Markdownra, matematikai egyenletek exportálása LaTeX-be](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Képek feltöltése CDN-re Docx Markdownra konvertálása közben – teljes útmutató](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

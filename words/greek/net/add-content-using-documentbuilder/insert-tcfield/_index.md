@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή TCField σε έγγραφο Word
 
 ## Εισαγωγή
@@ -110,15 +104,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertTCField.docx");
 ### 5. Πώς μπορώ να λάβω υποστήριξη σε περίπτωση που αντιμετωπίσω προβλήματα;
 
 Αν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μπορείτε να λάβετε υποστήριξη από το [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

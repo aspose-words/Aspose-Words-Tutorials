@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή γραφήματος περιοχής σε ένα έγγραφο του Word
 
 ## Εισαγωγή
@@ -124,14 +118,3 @@ doc.Save(dataDir + "WorkingWithCharts.InsertAreaChart.docx");
 
 ### Πού μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Words για .NET;
 Μπορείτε να λάβετε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

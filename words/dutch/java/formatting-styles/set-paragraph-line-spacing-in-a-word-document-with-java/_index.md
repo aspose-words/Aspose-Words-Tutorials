@@ -50,10 +50,6 @@ title: Stel de regelafstand van alinea's in een Word‑document in met Java
 url: /nl/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paragraafregelafstand instellen in een Word‑document met Java
 
 Als je **paragraafregelafstand** in een Word‑document moet instellen, laat deze tutorial zien hoe je dat doet met Java en Aspose.Words. Je leert ook **hoe je regelafstand** voor voetnoot‑scheidingstekens instelt — een veelvoorkomende eis bij het opmaken van professionele documenten.
@@ -216,8 +212,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

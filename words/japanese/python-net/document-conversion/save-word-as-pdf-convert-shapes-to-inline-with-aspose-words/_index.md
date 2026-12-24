@@ -58,10 +58,6 @@ title: Word を PDF に保存 – Aspose.Words で図形をインラインに変
 url: /ja/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF – Convert Shapes to Inline with Aspose.Words
 
 Word を PDF に **保存** しながら、浮動するシェイプを希望通りの位置に保つ方法を考えたことはありませんか？ あなただけではありません。画像、テキストボックス、チャートを含む DOCX を PDF に変換した際、シェイプがずれてしまうという壁にぶつかる開発者は多いです。  
@@ -220,8 +216,3 @@ Happy coding, and may your PDFs always render exactly as you intended!
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

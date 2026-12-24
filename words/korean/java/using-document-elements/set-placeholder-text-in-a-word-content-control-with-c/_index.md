@@ -36,10 +36,6 @@ title: C#를 사용하여 Word 콘텐츠 컨트롤에 자리 표시자 텍스트
 url: /ko/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Word 콘텐츠 컨트롤에 자리 표시자 텍스트 설정하기
 
 Word 문서에 프로그래밍 방식으로 **자리 표시자 텍스트**를 설정해야 하는 경우, 이 가이드에서 정확한 방법을 보여줍니다. Aspose.Words for .NET을 사용하면 사용자 지정 태그를 만들고, 일반 텍스트 컨트롤을 삽입하며, 태그에 자리 표시자를 추가하여 문서를 사용자 입력 준비 상태로 만들 수 있습니다.
@@ -232,8 +228,3 @@ namespace WordPlaceholderDemo
 - [프로그램matically Word 문서 만들기 – 콘텐츠 컨트롤 및 자리 표시자 추가](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Aspose.Words에서 자리 표시자 텍스트 설정 – 완전한 C# 가이드](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [새 Word 문서 만들고 C#에서 콘텐츠 컨트롤 삽입](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

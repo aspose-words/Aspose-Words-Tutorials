@@ -53,10 +53,6 @@ title: วิธีตั้งเงาบนแผนภูมิ Word ด้�
 url: /th/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งเงาบนแผนภูมิ Word ด้วย Aspose.Words for Java
 
 หากคุณต้องการ **วิธีตั้งเงาบนแผนภูมิ Word** อย่างรวดเร็ว คู่มือนี้จะแสดงขั้นตอนที่แม่นยำโดยใช้ Aspose.Words for Java คุณจะได้เรียนรู้วิธี **โหลดเอกสาร Word** ดึงแผนภูมิแรกออกมา แล้วนำเอาเอฟเฟกต์เงาและขอบแบบกำหนดเองมาประยุกต์ใช้
@@ -228,8 +224,3 @@ API ปัจจุบันรองรับการสลับเปิด/
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

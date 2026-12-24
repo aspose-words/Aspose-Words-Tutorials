@@ -23,10 +23,6 @@ title: C# ile Klasör Oluştur – Word'ü Markdown'a Dönüştür ve Görseller
 url: /tr/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klasör Oluştur C# – Word'ü Markdown'a Dönüştür ve Görselleri Çıkar
 
 Hiç **create folder C#** yaparken bir Word belgesini markdown'a dönüştürüp içindeki tüm resimleri çıkarmak zorunda kaldınız mı? Bu konuda yalnız değilsiniz. Birçok otomasyon hattında dosya sistemi görevlerini, format dönüşümünü ve ikili veri işleme işlemlerini bir arada yürütmek zorunda kalırsınız.  
@@ -254,8 +250,3 @@ Markdown dosyasını herhangi bir görüntüleyicide (VS Code, GitHub veya bir
 | Soru | Cevap |
 |----------|--------|
 | **Hedef klasör zaten dosyalar içeriyorsa ne olur?** | `Directory.CreateDirectory` üzerine yazmaz. Temiz bir çalıştırma ihtiyacınız varsa, silin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

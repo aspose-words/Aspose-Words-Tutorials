@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lavorare con gli elenchi di documenti
-
 
 Siete pronti a immergervi nel mondo della manipolazione di documenti in Java con Aspose.Words? In questa guida completa, esploreremo le complessità dell'utilizzo di elenchi di documenti con Aspose.Words per Java. Vi forniremo istruzioni dettagliate ed esempi di codice sorgente per aiutarvi a sfruttare appieno la potenza di questa versatile API Java. Iniziamo!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 In questa guida completa, abbiamo esplorato il mondo dell'utilizzo degli elenchi di documenti utilizzando Aspose.Words per Java. Hai imparato a creare, modificare ed estrarre informazioni dagli elenchi di documenti, il tutto con la potenza e la flessibilità di Aspose.Words per Java. Inizia subito a implementare queste tecniche nei tuoi progetti Java e semplifica le attività di automazione dei documenti.
 
-
 ## Domande frequenti
 
 ### Come faccio ad aggiungere punti elenco a un elenco di documenti?
@@ -120,14 +112,3 @@ Per convertire un elenco di documenti in PDF, basta caricare il documento utiliz
 
 ### Aspose.Words per Java supporta l'utilizzo delle tabelle nei documenti?
 Sì, Aspose.Words per Java fornisce un ampio supporto per lavorare con le tabelle, consentendo di creare, modificare ed estrarre dati tabulari senza sforzo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

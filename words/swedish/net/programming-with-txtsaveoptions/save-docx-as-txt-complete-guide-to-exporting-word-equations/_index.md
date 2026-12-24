@@ -25,10 +25,6 @@ title: Spara docx som txt – Komplett guide för att exportera Word‑ekvatione
 url: /sv/net/programming-with-txtsaveoptions/save-docx-as-txt-complete-guide-to-exporting-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt – Export Word Equations to LaTeX
 
 Har du någonsin behövt **save docx as txt** men oroat dig för att du skulle förlora den avancerade matematiken som finns i din Word‑fil? Du är inte ensam. I många vetenskapliga arbetsflöden är en ren‑textversion av ett dokument ett måste, men du vill ändå att ekvationerna ska bevaras som ren LaTeX‑markup.  
@@ -240,8 +236,3 @@ Redo för nästa utmaning? Prova att kedja detta arbetsflöde med en markdown‑
 Om du stöter på problem, lämna en kommentar nedan. Lycka till med kodandet, och njut av enkelheten att omvandla Word‑ekvationer till ren LaTeX! 
 
 ![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

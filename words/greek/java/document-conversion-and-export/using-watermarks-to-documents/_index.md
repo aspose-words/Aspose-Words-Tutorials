@@ -10,12 +10,6 @@ url: /el/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου με υδατογράφημα χρησιμοποιώντας το Aspose.Words for Java
 
 Σε αυτό το tutorial θα **δημιουργήσετε έγγραφο με υδατογράφημα** χρησιμοποιώντας το API Aspose.Words for Java. Τα υδατογραφήματα—είτε κείμενο είτε εικόνες—σας βοηθούν να επισημάνετε ένα αρχείο ως εμπιστευτικό, πρόχειρο ή εγκεκριμένο, και μπορούν να εφαρμοστούν προγραμματιστικά σε οποιοδήποτε έγγραφο Word. Θα περάσουμε από τη ρύθμιση της βιβλιοθήκης, την προσθήκη τόσο κειμενικών όσο και εικόνων υδατογραφήματος, την προσαρμογή της εμφάνισής τους, και ακόμη και την αφαίρεσή τους όταν δεν χρειάζονται πια.
@@ -150,14 +144,6 @@ A: Ορίστε `options.setSemitransparent(true)` στο `TextWatermarkOptions`
 
 **Q: Μπορώ να προσθέσω υδατογραφήματα σε συγκεκριμένες ενότητες ενός εγγράφου;**  
 A: Ναι. Διασχίστε το `doc.getSections()` και προσθέστε το υδατογράφημα μόνο στις επιθυμητές ενότητες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

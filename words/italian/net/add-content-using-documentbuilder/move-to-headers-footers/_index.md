@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sposta in intestazioni e piè di pagina nel documento Word
 
 ## Introduzione
@@ -125,15 +119,3 @@ Assolutamente! Puoi avere intestazioni e piè di pagina unici per ogni sezione i
 
 ### Dove posso trovare altri esempi e tutorial?
 Dai un'occhiata al [documentazione](https://reference.aspose.com/words/net/) e il [forum di supporto](https://forum.aspose.com/c/words/8) per ulteriori esempi e supporto della comunità.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

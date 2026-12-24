@@ -35,10 +35,6 @@ title: Jak vložit ovládací prvek Forms2Ole do Wordu pomocí C# a Aspose.Words
 url: /cs/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit ovládací prvek Forms2Ole do Wordu pomocí C# a Aspose.Words
 
 Pokud potřebujete **vložit ovládací prvek Forms2Ole do Wordu**, tento tutoriál vám přesně ukáže, jak to provést pomocí C#. Ať už vytváříte vyplnitelnou šablonu nebo automatizujete tvorbu formulářů, níže uvedené řešení vám umožní programově přidat tlačítko příkazu.
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit OLE příkazové tlačítko do Word dokumentu pomocí C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [jak přidat ActiveX ovládací prvek do Wordu s Aspose.Words – krok za krokem](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Přidat tlačítko příkazu do Word dokumentu s Aspose.Words – kompletní průvodce](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

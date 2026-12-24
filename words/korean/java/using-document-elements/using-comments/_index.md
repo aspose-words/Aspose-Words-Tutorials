@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 주석 사용
-
 
 문서 처리 분야에서 문서에 주석을 추가하는 것은 필수적인 기능입니다. 콘텐츠에 대한 협업, 피드백, 주석 달기가 가능해집니다. Aspose.Words for Java는 문서 작업을 위한 강력하고 다재다능한 API를 제공하며, 이 단계별 튜토리얼에서는 Aspose.Words for Java에서 주석을 사용하는 방법을 살펴보겠습니다.
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. 결론
 이 튜토리얼에서는 Aspose.Words for Java에서 주석을 사용하는 방법을 알아보았습니다. 이제 설명과 주석을 추가하여 동적 문서를 생성하고 협업을 강화하고 문서의 명확성을 높일 수 있습니다.
 
@@ -96,15 +88,3 @@ Aspose.Words for Java를 사용하면 다양한 길이의 주석을 추가하여
 ### 5. Java용 Aspose.Words에 어디서 접근할 수 있나요?
 
 이제 Aspose.Words for Java에서 주석을 다루는 방법을 완벽하게 이해하셨으니, 동적이고 유익한 문서를 손쉽게 제작하실 수 있습니다. 즐거운 코딩 되세요!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

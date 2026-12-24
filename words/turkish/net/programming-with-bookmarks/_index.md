@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yer İşaretleriyle Kelime İşleme
-
 
 Aspose.Words for .NET eğitimleri, Word belgelerinizdeki yer imleriyle Word İşleme için çeşitli özellikler ve programlama tekniklerini size gösterir. Bu eğitimlerde yer imleri oluşturmayı, yeniden adlandırmayı, silmeyi ve aralarında gezinmeyi öğreneceksiniz. Ayrıca yer imi içeriğini nasıl çıkaracağınızı ve değiştireceğinizi, dinamik yer imleri nasıl ekleyeceğinizi ve bunları özel raporlar oluşturmak için nasıl kullanacağınızı da öğreneceksiniz.
 
@@ -34,14 +27,3 @@ Bu eğitimleri takip ederek, Word belgelerinizdeki yer imlerini etkili bir şeki
 | [Word Belgesinde İşaretlenmiş İçeriği Göster Gizle](./show-hide-bookmarked-content/) | Bu ayrıntılı, adım adım kılavuzla Aspose.Words for .NET'i kullanarak Word belgelerinde yer imlerine eklenen içeriğin nasıl gösterileceğini ve gizleneceğini öğrenin.
 | [Word Belgesinde Çözün](./untangle/) | Aspose.Words for .NET'i kullanarak Word belgelerindeki yer imlerini ayrıntılı adım adım kılavuzumuzla çözmede ustalaşın. .NET geliştiricileri için mükemmel. |
 | [Word Belgesinde Yer İmi Satırını Sil](./delete-row-by-bookmark/) | Aspose.Words for .NET kullanarak Word belgesinde yer imiyle bir satırı nasıl sileceğinizi öğrenin. Verimli belge yönetimi için adım adım kılavuzumuzu izleyin. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

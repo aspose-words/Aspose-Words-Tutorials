@@ -23,10 +23,6 @@ title: Word에서 마크다운 저장하기 – 완전 파이썬 가이드
 url: /ko/python/document-conversion/how-to-save-markdown-from-word-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 Markdown 저장하기 – 완전한 Python 가이드
 
 Word 문서에서 **markdown을 저장하는 방법**을 고민해 본 적 있나요? 머리카락이 빠질 정도로 어려운 일은 아닙니다. 많은 개발자들이 정적 사이트 생성기, 문서 파이프라인, 혹은 단순히 가볍게 유지하기 위해 **Word를 markdown으로 변환**해야 할 때 벽에 부딪히곤 합니다.  
@@ -275,8 +271,3 @@ $$E = mc^2$$
 
 | Pitfall | Why it Happens | Fix |
 |---------|----------------
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

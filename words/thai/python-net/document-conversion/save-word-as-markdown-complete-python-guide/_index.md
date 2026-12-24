@@ -30,10 +30,6 @@ title: บันทึก Word เป็น Markdown – คู่มือ Pyth
 url: /th/python/document-conversion/save-word-as-markdown-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น Markdown – คู่มือ Python ฉบับสมบูรณ์
 
 เคยต้องการ **บันทึก Word เป็น markdown** แต่ไม่แน่ใจว่าห้องสมุดใดสามารถจัดการงานหนักได้หรือไม่? คุณไม่ได้อยู่คนเดียว; นักพัฒนามักถามว่า “จะทำอย่างไรให้แปลง docx เป็น markdown พร้อมคงสมการไว้?” ในบทแนะนำนี้เราจะพาไปผ่านโซลูชันแบบครบวงจรโดยใช้ Aspose.Words for Python. เมื่อจบคุณจะสามารถ **แปลง docx เป็น markdown**, เลือกโหมดการส่งออกสมการที่เหมาะสม, และผสานทั้งหมดเข้ากับเวิร์กโฟลว์ Python ของคุณ.
@@ -265,8 +261,3 @@ $$
 
 - [วิธีบันทึก Markdown จาก Word – คู่มือ Python ฉบับสมบูรณ์](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

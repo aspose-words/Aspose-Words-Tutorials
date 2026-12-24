@@ -23,10 +23,6 @@ title: docx dosyasını txt olarak nasıl kaydedilir – docx dönüştür, LaTe
 url: /tr/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx dosyasını txt olarak kaydetme – tam bir C# kılavuzu
 
 Hiç **docx dosyalarını** düz metin olarak kaydederken gömülü denklemlerin LaTeX biçiminde korunmasını merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir Word belgesini `.txt` dosyasına **ve** matematik işaretlemesini daha sonraki işlemler için koruyarak dönüştürmek istediklerinde bir çıkmazla karşılaşıyor.  
@@ -132,8 +128,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 Place this
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

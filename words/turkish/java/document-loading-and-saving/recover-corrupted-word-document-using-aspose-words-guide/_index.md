@@ -22,10 +22,6 @@ title: Aspose.Words Kullanarak Bozuk Word Belgesini Kurtarma – Rehber
 url: /tr/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk Word Belgesini Kurtarma – Tam Java Öğreticisi
 
 Her zaman **bozuk bir Word belgesini kurtarmak** gerektiğinde ve hasar görmüş bir .docx dosyasını her şeyi kaybetmeden açmanın güvenilir bir yolu olup olmadığını merak ettiğiniz oldu mu? Yalnız değilsiniz. Gerçek dünyadaki birçok projede, bir kullanıcı transfer sırasında bozulmuş bir dosya yükleyebilir veya otomatik bir süreç kısmen yazılmış bir belge üretebilir. İyi haber? Aspose.Words, **hasar görmüş docx dosyasını açabilir** ve mümkün olduğunca çok içeriği koruyan yerleşik bir kurtarma modu sunar.
@@ -189,8 +185,3 @@ Bundan sonra şunları yapabilirsiniz:
 - Mantığı bir dizindeki birden fazla bozuk dosyayı toplu işlemek için genişletin.
 
 Farklı `RecoveryMode` değerleriyle deneyler yapın, ayrıntılı tanılamaları günlüğe kaydedin ve en karışık Word dosyalarının bile çoğu zaman kurtarılabileceğini göreceksiniz. Mutlu kodlamalar, ve belgelerinizin bozulmadan kalması dileğiyle!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 접근성 PDF 만들기 – 워드에서 PDF로 변환
 url: /ko/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 접근성 PDF 만들기 – Aspose.Words를 사용한 Word를 PDF로 변환
 
 Word 파일에서 **접근성 PDF 만들기**가 필요했지만 어떤 설정이 준수를 보장하는지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 일반 PDF 내보내기에서는 화면 판독기가 의존하는 접근성 메타데이터가 종종 누락된다는 것을 발견하고 난관에 부딪힙니다.  
@@ -230,8 +226,3 @@ class Program
 ## 결론
 
 우리는 이제 Word 소스에서 **접근성 PDF 만들기**를 완료했으며, `.docx` 로드(즉, **convert docx to pdf**)부터 PDF/UA‑2 준수 설정, 그리고 최종적으로 **save document as pdf**까지 모두 다루었습니다. 동일한 패턴은 **convert word to pdf**가 필요한 모든 .NET 프로젝트에 적용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

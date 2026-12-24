@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 표의 텍스트 바꾸기
 
 ## 소개
@@ -111,14 +105,3 @@ Aspose.Words for .NET을 사용하면 고급 방법을 사용하여 텍스트를
 
 ### 바꿀 텍스트에 특수문자가 포함되어 있으면 어떻게 되나요?
 특수 문자는 Aspose.Words for .NET에서 제공하는 적절한 방법을 사용하여 이스케이프하거나 올바르게 처리해야 합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

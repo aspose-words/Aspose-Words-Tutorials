@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # An das Lesezeichenende im Word-Dokument verschieben
 
 ## Einführung
@@ -110,7 +104,6 @@ builder.MoveToBookmark("MyBookmark1", false, true);
 
 ## Schritt 5: Text am Lesezeichenende einfügen
 
-
 Sobald Sie am Ende des Lesezeichens angekommen sind, können Sie Text oder anderen Inhalt einfügen. Fügen wir eine einfache Textzeile hinzu:
 
 ```csharp
@@ -120,7 +113,6 @@ builder.Writeln("This is a bookmark.");
 Und das war's! Sie sind erfolgreich zum Ende eines Lesezeichens gegangen und haben dort Text eingefügt.
 
 ## Schritt 6: Speichern Sie das Dokument
-
 
 Vergessen Sie abschließend nicht, Ihre Änderungen zu speichern:
 
@@ -155,15 +147,3 @@ Eine vorläufige Lizenz erhalten Sie bei der [Aspose-Website](https://purchase.a
 ### 5. Ist Aspose.Words für .NET kostenlos?
 
 Aspose.Words für .NET ist ein kommerzielles Produkt, aber Sie können eine kostenlose Testversion von der [Aspose-Website](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

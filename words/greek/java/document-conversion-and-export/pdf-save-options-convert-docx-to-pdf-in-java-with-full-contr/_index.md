@@ -24,10 +24,6 @@ title: επιλογές αποθήκευσης pdf – Μετατροπή DOCX �
 url: /el/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Μετατροπή DOCX σε PDF σε Java
 
 Σας έχει ποτέ χρειαστεί **pdf save options** όταν μετατρέπετε ένα αρχείο Word σε PDF; Ίσως έχετε δοκιμάσει μια γρήγορη εξαγωγή και παρατηρήσατε ότι τα πεδία φόρμας εξαφανίστηκαν ή η διαφάνεια χάθηκε. Αυτό είναι απογοητευτικό, ειδικά όταν παραδίδετε ένα έγγραφο έτοιμο για τον πελάτη.  
@@ -195,8 +191,3 @@ public class DocxToPdfConverter {
 Μη διστάσετε να πειραματιστείτε—αντικαταστήστε το `setPreserveGraphicsState(false)` και δείτε τη διαφορά στην εμφάνιση, ή προσθέστε το `pdfSaveOptions.setCompliance(PdfCompliance.PdfA1b)` για PDF αρχειοθέτησης.
 
 > *Καλή προγραμματιστική! Αν αυτός ο οδηγός σας βοήθησε, δώστε αστέρι στο repo, μοιραστείτε το με έναν συνεργάτη, ή αφήστε ένα σχόλιο παρακάτω.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

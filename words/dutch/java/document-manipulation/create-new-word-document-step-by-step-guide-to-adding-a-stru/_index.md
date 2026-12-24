@@ -46,10 +46,6 @@ title: Nieuw Word‑document maken – Stapsgewijze handleiding voor het toevoeg
 url: /nl/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een nieuw Word-document – Een gestructureerde documenttag toevoegen
 
 Heb je je ooit afgevraagd hoe je **een nieuw Word-document maakt** dat al een kant‑en‑klare tijdelijke aanduiding voor gebruikersinvoer bevat? Je bent niet de enige. In veel zakelijke apps heb je een Word‑bestand nodig met een besturingselement—denk aan een formulierveld dat “Enter text here” toont totdat de gebruiker iets typt.  
@@ -215,8 +211,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak een nieuw Word-document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Maak Word-document met Aspose.Words voor .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Maak een Word-document met tabel met Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

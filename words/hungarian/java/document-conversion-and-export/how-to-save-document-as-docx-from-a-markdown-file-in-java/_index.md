@@ -38,10 +38,6 @@ title: Hogyan menthetünk egy dokumentumot docx formátumban Markdown fájlból 
 url: /hu/java/document-conversion-and-export/how-to-save-document-as-docx-from-a-markdown-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a dokumentumot docx formátumban egy Markdown fájlból Java-ban
 
 Ha **document as docx** mentésére van szüksége egy Markdown forrásból, ez az útmutató megbízható módot mutat be a konverzió végrehajtására Java-ban. Megmutatjuk, hogyan konvertáljon markdown‑t docx‑be, megérti a szükséges beállításokat, és egy azonnal futtatható kódmintát kap.
@@ -212,8 +208,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to save Markdown as DOCX using Java – complete guide](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
 - [How to save Markdown as DOCX using Aspose.Words for Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 - [How to convert docx to markdown using Aspose.Words for Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

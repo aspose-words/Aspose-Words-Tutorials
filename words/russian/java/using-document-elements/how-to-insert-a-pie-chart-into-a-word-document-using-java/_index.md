@@ -52,10 +52,6 @@ title: Как вставить круговую диаграмму в докум
 url: /ru/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставить круговую диаграмму в документ Word с помощью Java
 
 Если вам нужно **how to insert pie chart** в файл Word, это руководство проведёт вас через весь процесс. Вы увидите, как **create pie chart in Word**, отобразить проценты на каждом сегменте и добавить линии‑выноски для аккуратного вида.
@@ -257,8 +253,3 @@ public class PieChartExample {
 - [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Скрыть оси диаграммы в документе Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Создать линейную диаграмму в Word с помощью Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

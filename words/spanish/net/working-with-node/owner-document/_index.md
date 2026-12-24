@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documento del propietario
 
 ## Introducción
@@ -122,14 +116,3 @@ Sí, siempre que el nodo pertenezca a un documento, puedes modificar sus propied
 
 ### ¿Qué sucede si agrego un nodo a un documento diferente?  
 Un nodo solo puede pertenecer a un documento. Si intenta agregarlo a otro documento, deberá crear un nuevo nodo en este.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

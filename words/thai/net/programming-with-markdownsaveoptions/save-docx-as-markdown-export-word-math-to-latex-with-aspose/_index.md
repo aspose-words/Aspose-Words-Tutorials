@@ -24,10 +24,6 @@ title: บันทึก docx เป็น markdown – ส่งออกส�
 url: /th/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น markdown – ส่งออก Word Math เป็น LaTeX ด้วย Aspose.Words
 
 เคยต้อง **บันทึก docx เป็น markdown** แล้วเจอปัญหาเรื่องสมการ Office Math ไม่คมชัดหรือเปล่า? คุณไม่ได้เป็นคนเดียวที่เจอเรื่องนี้ นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อการแปลงค่าเริ่มต้นทำให้สมการกลายเป็นภาพเบลอ ทำให้ต้องเขียนใหม่ด้วย LaTeX ด้วยตนเอง  
@@ -210,8 +206,3 @@ namespace WordToMarkdown
 มีขั้นตอนพิเศษในเวิร์กโฟลว์ของคุณ เช่น ดึงไฟล์ Word จาก Azure Blob storage หรือสตรีมจาก API? แค่เปลี่ยนคอนสตรัคเตอร์ `Document` ที่ใช้ไฟล์ระบบเป็นคอนสตรัคเตอร์ที่รับสตรีมก็ได้  
 
 ทดลองเล่นได้เลย และบอกเราผ่านคอมเมนต์ว่าแนวทางนี้ช่วยแก้ปัญหาการแปลงของคุณอย่างไร ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

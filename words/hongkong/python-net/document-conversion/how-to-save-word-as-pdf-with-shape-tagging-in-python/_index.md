@@ -34,10 +34,6 @@ title: 如何在 Python 中將 Word 另存為 PDF 並加入形狀標籤
 url: /zh-hant/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中將 Word 另存為 PDF 並標記圖形
 
 如果您需要 **將 Word 另存為 PDF** 並確保每個圖形都精確位於原本位置，本指南將示範如何使用 Aspose.Words for Python 可靠地完成此工作。您還會學會 **如何匯出圖形** 以及 **如何標記圖形**，讓浮動物件在轉換過程中變為內嵌元素。
@@ -212,8 +208,3 @@ if __name__ == "__main__":
 - [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [How to save Word as PDF with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

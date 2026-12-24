@@ -21,10 +21,6 @@ title: Convert DOCX to Markdown and Export LaTeX with Aspose.Words for .NET (C#)
 url: /java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-markdown-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export LaTeX from DOCX – Convert Word to Markdown with C#
 
 Ever wondered **how to export LaTeX** from a Word document when you need a clean Markdown file? You're not the only one. Many developers hit a wall when their equations disappear or turn into garbled images during the conversion. The good news? With a few lines of C# and the right save options, you can keep every math formula as proper LaTeX and still get a beautifully formatted Markdown file.
@@ -215,10 +211,3 @@ Ready for the next challenge? Try combining this pipeline with a CI/CD job that 
 If you hit any snags—like missing equations or unexpected image sizes—refer back to the tips section or drop a comment below. Happy converting! 
 
 ![Diagram showing the conversion flow from DOCX to Markdown with LaTeX export – how to export latex](https://example.com/convert-flow.png "Diagram illustrating how to export latex while converting DOCX to Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

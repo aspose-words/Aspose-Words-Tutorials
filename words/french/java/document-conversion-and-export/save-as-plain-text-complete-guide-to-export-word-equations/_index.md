@@ -49,10 +49,6 @@ title: Enregistrer sous texte brut – Guide complet pour exporter les équation
 url: /fr/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # enregistrer en texte brut – Tutoriel Full‑Stack pour convertir DOCX avec des équations
 
 Vous avez déjà eu besoin de **enregistrer en texte brut** mais votre fichier Word contient des formules mathématiques qui sont déformées ? Vous n'êtes pas le seul. Que vous archiviez des articles de recherche, alimentiez un index de recherche, ou que vous ayez simplement besoin d'une version légère d'un contrat, le défi est de garder ces objets OfficeMath lisibles après la conversion.
@@ -219,8 +215,3 @@ Bon codage, et que vos conversions en texte brut restent à jamais sans perte 
 - [Enregistrer le document en TXT – Guide rapide pour exporter les mathématiques Word](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Convertir docx en markdown – Exporter les équations mathématiques en LaTeX avec Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Comment exporter LaTeX depuis Word : Convertir DOCX en Markdown & enregistrer en PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

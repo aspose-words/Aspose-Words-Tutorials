@@ -27,10 +27,6 @@ title: Come impostare FontSettings – Gestire i caratteri mancanti
 url: /it/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare FontSettings – Gestire i font mancanti
 
 Ti sei mai chiesto **come impostare FontSettings** quando lavori con Aspose.Words e improvvisamente ti imbatti in un documento che fa riferimento a un font che non hai installato? È un inconveniente comune, soprattutto quando si elaborano file forniti dai clienti su un server che dispone solo di un set minimo di font. La buona notizia? Puoi intercettare queste lacune e **gestire i font mancanti** senza che la tua app vada in crash o produca PDF brutti.
@@ -204,8 +200,3 @@ Hai domande su casi limite, come la gestione di script da destra a sinistra o fo
 ## Cosa dovresti imparare dopo?
 
 - [Come rilevare i font in Aspose.Words – Gestire avvisi e impostazioni](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

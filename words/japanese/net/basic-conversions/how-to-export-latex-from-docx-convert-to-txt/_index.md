@@ -20,10 +20,6 @@ title: DOCXからLaTeXをエクスポートする方法 – TXTに変換
 url: /ja/net/basic-conversions/how-to-export-latex-from-docx-convert-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCXからLaTeXをエクスポートする方法 – TXTへ変換
 
 Word の *.docx* ファイルを手動で開かずに **LaTeX をエクスポートする方法** を考えたことはありませんか？ あなただけではありません。多くのプロジェクトで **docx を txt に変換** し、生のテキストを抽出し、厄介な OfficeMath 方程式をきれいな LaTeX または MathML として保持する必要があります。  
@@ -188,8 +184,3 @@ class Program
 次の課題に挑戦する準備はできましたか？ `OfficeMathExportMode.MathML` に切り替えて MathML を生成したり、この手法をバッチプロセッサと組み合わせて Word ファイルが入ったフォルダー全体を処理してみてください。生成された `.txt` を静的サイトジェネレータに流し込めば、検索可能なナレッジベースが作れます。
 
 このガイドが役に立ったと思ったら、GitHub でスターを付けたり、同僚と共有したり、下にコメントであなたのコツを教えてください。コーディングを楽しんで、LaTeX のエクスポートが常に完璧でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

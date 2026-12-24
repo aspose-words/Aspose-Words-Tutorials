@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุแบบอักษรเริ่มต้นเมื่อทำการเรนเดอร์
 
 ## การแนะนำ
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 หากทำตามขั้นตอนเหล่านี้ คุณจะมั่นใจได้ว่าเอกสาร Word ของคุณจะแสดงด้วยแบบอักษรเริ่มต้นที่ระบุไว้ และรักษาความสม่ำเสมอบนแพลตฟอร์มต่างๆ วิธีนี้มีประโยชน์อย่างยิ่งสำหรับเอกสารที่แชร์กันอย่างกว้างขวางหรือดูในระบบที่มีแบบอักษรให้เลือกหลากหลาย
 
-
 ## คำถามที่พบบ่อย
 
 ### เหตุใดจึงระบุแบบอักษรเริ่มต้นใน Aspose.Words?
@@ -101,14 +94,3 @@ Aspose.Words จะใช้แบบอักษรที่ใกล้เค�
 
 ### ฉันจะได้รับการสนับสนุนได้ที่ไหนหากประสบปัญหา?
 คุณสามารถรับการสนับสนุนจากชุมชน Aspose และนักพัฒนาได้ที่ [ฟอรั่มสนับสนุน Aspose.Words](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

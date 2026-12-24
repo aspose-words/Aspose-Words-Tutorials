@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Bagan Gelembung Dalam Dokumen Word
 
 ## Perkenalan
@@ -114,14 +108,3 @@ Anda bisa mendapatkan uji coba gratis dari [situs web](https://releases.aspose.c
 ### Di mana saya dapat menemukan lebih banyak tutorial dan dukungan untuk Aspose.Words untuk .NET?
 
 Untuk tutorial dan dukungan lebih lanjut, kunjungi [Forum dukungan Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Aspose.Words के साथ प्रोग्रामेटिकल�
 url: /hi/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ प्रोग्रामेटिकली वर्ड डॉक्यूमेंट कैसे बनाएं
 
 यदि आपको **प्रोग्रामेटिकली वर्ड डॉक्यूमेंट बनाना** है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने‑योग्य समाधान दिखाता है। आप देखेंगे कि खाली Word फ़ाइल से कैसे शुरू करें, एक कंटेंट कंट्रोल (जिसे Structured Document Tag भी कहा जाता है) कैसे डालें, और अंत में **Aspose.Words लाइब्रेरी** का उपयोग करके **डॉक्यूमेंट को docx के रूप में सहेजें**।
@@ -249,8 +245,3 @@ A: डॉक्यूमेंट को सहेजने और पुनः 
 - [Aspose.Words for .NET के साथ Word डॉक्यूमेंट में कॉम्बो बॉक्स फ़ॉर्म फ़ील्ड जोड़ें](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Aspose.Words for .NET के साथ Word डॉक्यूमेंट में चेक बॉक्स फ़ॉर्म फ़ील्ड जोड़ें](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Aspose.Words for .NET के साथ Word डॉक्यूमेंट बनाएं](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

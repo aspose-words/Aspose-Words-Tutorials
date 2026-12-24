@@ -10,12 +10,6 @@ url: /sv/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man **infoga bildform** med Aspose.Words för Java
 
 I den här omfattande handledningen kommer du att upptäcka hur du **infogar bildform**‑objekt i Word-dokument med hjälp av Aspose.Words för Java. Oavsett om du bygger rapporter, marknadsföringsmaterial eller interaktiva formulär, låter former dig lägga till förklarande textrutor, knappar, textrutor, vattenstämplar och till och med SmartArt. Vi går igenom varje steg, förklarar varför du skulle använda en viss form och tillhandahåller färdiga kodexempel.
@@ -208,11 +202,3 @@ A: Ja, Aspose.Words för Java stödjer SmartArt‑former, vilket gör att du kan
 **Senast uppdaterad:** 2025-12-14  
 **Testad med:** Aspose.Words för Java 24.12 (senaste)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

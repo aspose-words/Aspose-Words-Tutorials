@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la position horizontale ou verticale relative
 
 ## Introduction
@@ -109,14 +103,3 @@ Aspose.Words est conçu principalement pour .NET, mais il existe des versions di
 
 ### Où puis-je trouver une documentation plus détaillée ?  
 Pour des informations plus détaillées, consultez la documentation Aspose.Words [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

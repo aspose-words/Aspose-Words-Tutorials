@@ -23,10 +23,6 @@ title: Simpan Dokumen sebagai PDF dengan Java – Panduan Lengkap Langkah demi L
 url: /id/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen sebagai PDF dengan Java – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah membutuhkan untuk **simpan dokumen sebagai PDF** dari aplikasi Java tetapi tidak yakin panggilan API mana yang harus digunakan? Anda tidak sendirian; banyak pengembang mengalami hal yang sama saat mengotomatisasi laporan, faktur, atau alur kerja berbasis Word apa pun. Kabar baiknya? Dengan beberapa baris kode Anda dapat **convert Word to PDF** secara instan, dan Anda juga akan mendapatkan kontrol atas bagaimana floating shapes dirender.
@@ -190,8 +186,3 @@ Anda kini memiliki resep lengkap, ujung‑ke‑ujung untuk **save document as PD
 Siap untuk tantangan berikutnya? Cobalah menambahkan watermark, mengenkripsi PDF, atau menggabungkan beberapa PDF—semua itu memungkinkan dengan Aspose.Words dan perpustakaan saudaranya, Aspose.Pdf. Selamat coding!
 
 ![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: إنشاء ملف ماركداون من وورد – دليل كامل ل
 url: /ar/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف markdown من Word – دليل شامل
 
 هل احتجت يوماً إلى **create markdown file** من مستند Word لكنك لم تكن متأكدًا من كيفية الحفاظ على المعادلات سليمة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون **convert word markdown** مع الحفاظ على محتوى الرياضيات، خاصةً عندما يتوقع المنصَّة المستهدفة LaTeX أو MathML.  
@@ -212,8 +208,3 @@ dotnet run mathml     # Produces MathML markdown
 ![مثال إنشاء ملف markdown](/images/create-markdown-file.png "Screenshot of the generated markdown file showing LaTeX equations")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

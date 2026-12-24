@@ -62,10 +62,6 @@ title: Bozuk DOCX'i Kurtarın – Tam Python Rehberi
 url: /tr/python/document-operations/recover-corrupted-docx-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk DOCX Kurtarma – Tam Python Rehberi
 
 Hiç **bozuk DOCX** dosyalarını kurtarmaya çalıştınız ve çıkmazda kaldığınızı hissettiniz mi? Yalnız değilsiniz. Birçok gerçek‑dünya projesinde bir DOCX, bir çökme, kesintili bir yükleme veya kötü bir makro nedeniyle bozulabilir ve normal `Document` yapıcı sadece bir istisna fırlatır. Neyse ki, Aspose.Words for Python bize **bozuk DOCX'i aç** izin veren bir kurtarma modu sunar, böylece tüm süreç çökmez.
@@ -240,7 +236,6 @@ try:
     print("✅ Document loaded
 ```
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -248,8 +243,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Bozuk DOCX Kurtarma – Word Belgesini Aç ve Yükle](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Bozuk DOCX Kurtarma & Word'ü Markdown'a Dönüştür](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [docx nasıl kurtarılır – kurtarma modunu ayarla & bozuk Word dosyalarını aç](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: DOCX als Markdown exportieren – Vollständiger Java-Leitfaden
 url: /de/java/document-conversion-and-export/export-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX als Markdown exportieren – Vollständiger Java‑Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **DOCX als Markdown exportiert** ohne dabei eingebettete Bilder zu verlieren? Sie sind nicht allein. Ob Sie einen Static‑Site‑Generator bauen oder einfach nur eine lesbare Klartext‑Version eines Berichts benötigen, ein Word‑Dokument in Markdown zu verwandeln kann Ihnen eine Menge manuelles Kopieren‑Einfügen ersparen.
@@ -233,8 +229,3 @@ Viel Spaß beim Coden, und möge Ihr Markdown stets sauber und bildreich bleiben
 ## Was sollten Sie als Nächstes lernen?
 
 - [Wie man Bilder in Markdown einbettet beim Konvertieren von DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

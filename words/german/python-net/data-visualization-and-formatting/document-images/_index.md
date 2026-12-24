@@ -7,12 +7,7 @@ weight: 11
 url: /de/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wirkung von Dokumenten mit Rich Media-Bildern steigern
-
 
 ## Einführung
 
@@ -168,9 +163,3 @@ Auf jeden Fall! Aspose.Words kann nahtlos in Web- und Desktopanwendungen integri
 ### Wie kann ich sicherstellen, dass die Dateigröße meines Dokuments nicht zu groß wird?
 
 Um die Dateigröße zu verwalten, sollten Sie die Bilder für das Web optimieren und beim Speichern des Dokuments entsprechende Komprimierungseinstellungen verwenden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συγχώνευση και σύγκριση εγγράφων στο Word
-
 
 ## Εισαγωγή στο Aspose.Words για Python
 
@@ -116,14 +109,3 @@ pip install aspose-words
 ### Πού μπορώ να έχω πρόσβαση στη βιβλιοθήκη και στους πόρους;
 
 Επισκεφθείτε τη βιβλιοθήκη και μάθετε περισσότερα στο [εδώ](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 경고 콜백 튜토리얼 – Java에서 Word 문서 로드
 url: /ko/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # warning callback tutorial – Load Word Document in Java
 
 Java에서 **.docx** 파일을 로드하려고 했지만 누락된 글꼴에 대한 암호 같은 경고가 표시된 적이 있나요? 당신만 그런 것이 아닙니다. 이 **warning callback tutorial**에서는 Word 문서를 로드할 뿐만 아니라 글꼴 대체 경고를 포착하여 프로그래밍 방식으로 대응할 수 있는 완전하고 바로 실행 가능한 예제를 단계별로 살펴보겠습니다.
@@ -241,8 +237,3 @@ public class WordLoader {
 ### Got Questions?
 
 아래에 댓글을 남기시거나 GitHub에서 저에게 ping 주세요. 즐거운 코딩 되시고, 문서가 언제나 기대한 글꼴로 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

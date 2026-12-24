@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý tùy chọn khoảng trống
 
 ## Giới thiệu
@@ -120,14 +114,3 @@ Aspose.Words chủ yếu tập trung vào khoảng trắng đầu và cuối. Đ
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho .NET ở đâu?  
 Bạn có thể ghé thăm [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) để biết thêm thông tin chi tiết và tài nguyên.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

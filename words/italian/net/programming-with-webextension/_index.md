@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione di testi con Webextension
 
 tutorial di Aspose.Words per .NET sull'elaborazione di testi con estensioni web illustrano le funzionalità avanzate di elaborazione di testi con estensioni web nei documenti Word. I tutorial illustrano in dettaglio come utilizzare le API di Aspose.Words per creare, modificare ed eliminare estensioni web, nonché per interagire con il codice JavaScript incorporato nei documenti Word.
@@ -25,14 +19,3 @@ Seguendo questi tutorial, sarai in grado di sfruttare appieno le potenzialità d
 | Titolo | Descrizione |
 | --- | --- |
 | [Utilizzo dei riquadri attività dell'estensione Web](./using-web-extension-task-panes/) | Scopri come aggiungere e configurare i riquadri attività delle estensioni Web nei documenti Word utilizzando Aspose.Words per .NET in questa guida dettagliata e passo dopo passo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

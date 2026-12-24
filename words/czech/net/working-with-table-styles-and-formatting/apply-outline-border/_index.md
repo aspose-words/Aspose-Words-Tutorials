@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití obrysového ohraničení tabulky ve Wordu pomocí Aspose.Words
 
 Aspose.Words pro .NET je výkonná knihovna pro zpracování dokumentů Word. Tento příklad ukazuje, jak formátovat tabulku použitím obrysového ohraničení, vycentrováním tabulky a přidáním světle zeleného pozadí k buňkám tabulky. Ať už pracujete se složitými dokumenty Word nebo potřebujete přesnou kontrolu nad formátováním, Aspose.Words tento proces zjednodušuje. Vylepšete své dokumenty Word programově pomocí robustních a přizpůsobitelných funkcí, které tato knihovna poskytuje.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 
 ### Předpoklady  
@@ -48,12 +35,3 @@ Aspose.Words pro .NET je výkonná knihovna pro zpracování dokumentů Word. Te
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

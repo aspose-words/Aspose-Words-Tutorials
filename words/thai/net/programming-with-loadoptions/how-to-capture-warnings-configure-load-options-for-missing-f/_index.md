@@ -22,10 +22,6 @@ title: วิธีจับคำเตือน – กำหนดค่า�
 url: /th/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจับคำเตือน – กำหนดตัวเลือกการโหลดสำหรับฟอนต์ที่หายไป
 
 เคยสงสัยไหมว่า **how to capture warnings** ที่ปรากฏขึ้นเมื่อเอกสารพยายามใช้ฟอนต์ที่คุณไม่ได้ติดตั้ง? นี่เป็นสถานการณ์ที่ทำให้นักพัฒนาหลายคนที่ทำงานกับไลบรารีการประมวลผลคำสับสน, โดยเฉพาะเมื่อคุณต้อง **detect missing fonts** ก่อนที่มันจะทำให้ขั้นตอนการส่งออก PDF ของคุณล้มเหลว  
@@ -226,8 +222,3 @@ Document loaded – all fonts accounted for (or safely substituted).
 - **Automate testing** – write unit tests that load documents with known missing fonts and assert that the warning list contains the expected messages.  
 
 หากคุณเจอปัญหาใดหรือมีไอเดียปรับปรุง, อย่าลังเลที่จะคอมเมนต์. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

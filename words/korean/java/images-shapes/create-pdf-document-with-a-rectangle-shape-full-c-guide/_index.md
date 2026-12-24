@@ -21,10 +21,6 @@ title: 직사각형 도형으로 PDF 문서 만들기 – 전체 C# 가이드
 url: /ko/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사각형 모양이 포함된 PDF 문서 만들기 – 전체 C# 가이드
 
 PDF 문서를 만들 때 사용자 정의 스타일의 도형을 포함해야 하는데 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 보고서 생성기나 마케팅 전단지를 만들 때 프로그래밍으로 사각형을 그리며, 채우기 색상을 설정하고, 크기를 조정하고, 투명도를 조절할 수 있으면 PDF가 훨씬 더 전문적으로 보입니다.
@@ -214,8 +210,3 @@ A: 각 도형마다 단계 2‑4를 반복하면 되며, 필요에 따라 다른
 ---
 
 ![create pdf document with rectangle shape example](/images/rectangle-shadow.png "Screenshot showing the created PDF with a yellow rectangle and gray outer shadow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

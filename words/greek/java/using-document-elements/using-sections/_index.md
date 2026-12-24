@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση Ενοτήτων στο Aspose.Words για Java
 
-
 Αν θέλετε να χειριστείτε και να διαχειριστείτε ενότητες στις εφαρμογές Java σας χρησιμοποιώντας το Aspose.Words, έχετε έρθει στο σωστό μέρος. Σε αυτόν τον ολοκληρωμένο οδηγό, θα σας καθοδηγήσουμε βήμα προς βήμα στη διαδικασία, χρησιμοποιώντας τον παρεχόμενο πηγαίο κώδικα.
-
 
 ## Εισαγωγή
 
@@ -127,15 +119,3 @@ public void cloneSection() throws Exception {
 Μπορείτε να αγοράσετε μια άδεια χρήσης για το Aspose.Words για Java [εδώ](https://purchase.aspose.com/buy).
 
 Ξεκινήστε με το Aspose.Words για Java σήμερα και βελτιώστε τις δυνατότητες επεξεργασίας εγγράφων σας!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

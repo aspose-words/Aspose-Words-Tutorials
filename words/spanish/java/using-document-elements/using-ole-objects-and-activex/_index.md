@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de objetos OLE y controles ActiveX en Aspose.Words para Java
 
 En este tutorial, exploraremos cómo trabajar con objetos OLE (vinculación e incrustación de objetos) y controles ActiveX en Aspose.Words para Java. Los objetos OLE y los controles ActiveX son herramientas potentes que permiten mejorar los documentos incrustando o vinculando contenido externo, como hojas de cálculo, archivos multimedia o controles interactivos. Continúe mientras profundizamos en los ejemplos de código y aprende a usar estas funciones eficazmente.
@@ -140,15 +134,3 @@ En este código, iteramos a través de las formas en un documento de Word, ident
    - Puede descargar Aspose.Words para Java desde [aquí](https://releases.aspose.com/words/java/).
 
 ¡Empiece hoy mismo a utilizar Aspose.Words para Java y descubra todo el potencial de la automatización y personalización de documentos!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

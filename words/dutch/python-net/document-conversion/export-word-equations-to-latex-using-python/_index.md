@@ -32,10 +32,6 @@ title: Exporteer Word‑vergelijkingen naar LaTeX met Python
 url: /nl/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑vergelijkingen exporteren naar LaTeX met Python
 
 Als je **Word‑vergelijkingen wilt exporteren naar LaTeX**, laat deze Python‑tutorial je zien hoe je dat in drie eenvoudige stappen kunt doen. Je leert ook hoe je **Word als txt kunt opslaan** en **Word‑wiskunde naar LaTeX kunt converteren** zonder je ontwikkelomgeving te verlaten.
@@ -178,8 +174,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [save docx als txt – Export Word Math naar LaTeX met Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [Convert docx naar txt en export Word‑vergelijkingen naar LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [Document opslaan als TXT – Export Word Math naar LaTeX met Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

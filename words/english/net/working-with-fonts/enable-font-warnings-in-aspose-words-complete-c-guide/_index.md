@@ -23,10 +23,6 @@ title: Enable Font Warnings in Aspose.Words – Complete C# Guide
 url: /net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enable Font Warnings in Aspose.Words – Complete C# Guide
 
 Ever wondered why a Word document suddenly looks different after you load it programmatically? **Enable Font Warnings** and you’ll instantly know when Aspose.Words swaps a missing font for a fallback. In this tutorial we’ll walk through a hands‑on example that not only catches those substitutions but also explains *why* they happen.
@@ -163,8 +159,3 @@ You’ve just added a safety net to your **Aspose.Words** workflow that prevents
 - **Experiment with different document formats** (`.doc`, `.rtf`, `.html`) to see how each handles missing fonts.  
 
 Got questions or a quirky scenario? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

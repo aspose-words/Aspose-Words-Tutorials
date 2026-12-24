@@ -30,10 +30,6 @@ title: 'Uložit docx jako markdown: Převést docx na markdown pomocí Aspose.Wo
 url: /cs/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako markdown – Kompletní průvodce v Javě
 
 Už jste někdy potřebovali **save docx as markdown**, ale nebyli jste si jisti, která knihovna to dokáže udělat bez odstranění prázdných odstavců? Nejste v tom sami. V mnoha dokumentačních pipelinech je převod souborů Word do Markdownu při zachování vizuálního rozestupu každodenním problémem. Naštěstí s několika řádky Java kódu můžete **convert docx to markdown**, zachovat prázdné řádky a exportovat Word do Markdownu v jediné čisté operaci.  
@@ -212,8 +208,3 @@ Pokud je vše správně propojeno, uvidíte potvrzovací zprávu a soubor Markdo
 
 - [Jak exportovat LaTeX z Wordu: převést DOCX na Markdown a uložit jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Převést docx na markdown – Exportovat matematické rovnice do LaTeXu pomocí Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

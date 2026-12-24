@@ -69,10 +69,6 @@ title: Spara dokument som PDF med Aspose.Words Java – Fullständig guide för 
 url: /sv/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as PDF with Aspose.Words Java – Full Accessibility Guide
 
 Har du någonsin funderat på hur man **save document as PDF** samtidigt som du behåller tillgänglighet för skärmläsare? Du är inte ensam. Många utvecklare behöver *convert docx to pdf* och ändå uppfylla PDF/UA‑2‑standarder, särskilt när källan innehåller horisontella linjer som måste taggas korrekt. I den här handledningen går vi igenom de exakta stegen för att **save document as PDF** med Aspose.Words för Java, automatiskt **add accessibility to PDF**, och säkerställa att varje horisontell linje är **tagged** som ett artefakt.
@@ -272,8 +268,3 @@ Har du frågor om PDF/UA‑efterlevnad, licensiering eller hantering av andra Wo
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/) → **Hur man sparar dokument som pdf med Aspose.Words för Java**
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/) → **Hur man konverterar Word till PDF med Aspose.Words för Java**
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/) → **aspose word to pdf – Konvertera DOCX till PDF i Java**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

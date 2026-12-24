@@ -77,10 +77,6 @@ title: 'Cách xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới
 url: /vi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất LaTeX từ Word: chuyển DOCX sang markdown & lưu dưới dạng PDF
 
 Bạn có bao giờ tự hỏi **cách xuất LaTeX** từ một tệp Word mà không mất bất kỳ công thức đẹp mắt nào không? Bạn không phải là người duy nhất. Trong nhiều dự án—bài báo học thuật, blog kỹ thuật, hoặc tài liệu nội bộ—mọi người cần lấy LaTeX từ một `.docx`, chuyển toàn bộ sang markdown, và vẫn giữ một phiên bản PDF gọn gàng để phân phối.  
@@ -302,8 +298,3 @@ A: Không có sẵn; PDF không hiểu LaTeX. Bạn sẽ phải render các côn
 - [Cách xuất Latex từ Docx – Hướng dẫn Java đầy đủ](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [Chuyển Docx sang Markdown – Hướng dẫn đầy đủ với xuất Math](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [Lưu Docx dưới dạng Txt với xuất LaTeX Math – Hướng dẫn Java đầy đủ](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

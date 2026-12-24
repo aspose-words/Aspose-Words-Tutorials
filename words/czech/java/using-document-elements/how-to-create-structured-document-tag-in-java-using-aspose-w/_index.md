@@ -36,10 +36,6 @@ title: Jak vytvořit strukturovaný tag dokumentu v Javě pomocí Aspose.Words
 url: /cs/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit strukturovaný dokumentový tag v Javě pomocí Aspose.Words
 
 Pokud potřebujete **vytvořit strukturovaný dokumentový tag** v souboru Word, tento průvodce vám přesně ukáže, jak to provést v Javě. Naučíte se **přidat plain‑text content control**, dát mu přátelský název a **uložit dokument Word do konkrétní složky**—vše během několika stručných kroků.
@@ -215,8 +211,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit nový dokument Word – krok za krokem průvodce přidáním strukturovaného tagu](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [Vytvořit dokument Word s plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [Přidat content control do dokumentu Word pomocí Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

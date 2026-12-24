@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penggabungan dan Perbandingan Dokumen
 
 ## Pengantar Penggabungan dan Perbandingan Dokumen dengan Aspose.Words
@@ -48,13 +42,3 @@ Buat daftar isi yang mudah dibaca dengan Aspose.Words untuk Python. Pelajari car
 Amankan dokumen Anda dengan perlindungan tingkat lanjut menggunakan Aspose.Words untuk Python. Pelajari cara menambahkan kata sandi, mengenkripsi konten, menerapkan tanda tangan digital, dan banyak lagi.
 ### [Mengelola Tanda Tangan Digital dan Keaslian](./manage-digital-signatures/)
 Pelajari cara mengelola tanda tangan digital dan memastikan keaslian dokumen menggunakan Aspose.Words untuk Python. Panduan langkah demi langkah dengan kode sumber.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

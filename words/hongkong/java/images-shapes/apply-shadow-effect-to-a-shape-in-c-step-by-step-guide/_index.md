@@ -21,10 +21,6 @@ title: 在 C# 中為形狀套用陰影效果 – 步驟指南
 url: /zh-hant/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中為形狀套用陰影效果 – 步驟指南
 
 如果你需要在 **C# 中為形狀套用陰影效果**，你來對地方了。是否曾好奇如何在不翻閱大量文件的情況下 *add shadow to shape* 物件？本教學提供即用的解決方案，說明每一行程式碼的意義，並示範如何調整透明度與顏色，使陰影呈現出你所想像的樣子。
@@ -237,8 +233,3 @@ class ShadowDemo
 ## 結論
 
 你剛剛學會了如何使用 Aspose.Words 在 C# 中 **apply shadow effect** 於形狀，並且現在知道如何 **add shadow to shape**、**change shadow transparency**，以及 **how to change shadow color**。完整的範例展示了實務工作流程，說明了每一步背後的原因。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

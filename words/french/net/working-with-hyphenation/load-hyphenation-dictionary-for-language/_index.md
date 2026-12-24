@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger le dictionnaire de césure pour la langue
 
 ## Introduction
@@ -117,14 +111,3 @@ Aspose.Words prend en charge l'enregistrement de documents dans différents form
 ### Ai-je besoin d'une licence pour utiliser Aspose.Words ?
 
 Oui, Aspose.Words nécessite une licence pour bénéficier de toutes ses fonctionnalités. Vous pouvez acheter une licence. [ici](https://purchase.aspose.com/buy) ou obtenir un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

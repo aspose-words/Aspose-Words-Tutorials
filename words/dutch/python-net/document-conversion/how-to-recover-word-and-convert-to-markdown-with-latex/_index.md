@@ -37,10 +37,6 @@ title: Hoe Word te herstellen en omzetten naar Markdown met LaTeX
 url: /nl/python/document-conversion/how-to-recover-word-and-convert-to-markdown-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Word te herstellen en om te zetten naar Markdown met LaTeX
 
 Als je **hoe Word te herstellen** bestanden nodig hebt die weigeren te openen, laat deze tutorial een oplossing in één bestand zien die het document ook converteert naar Markdown terwijl elke vergelijking wordt geëxporteerd als LaTeX. Of de bron‑`.docx` nu gedeeltelijk beschadigd is of gewoon een formatwijziging nodig heeft, de onderstaande stappen leveren binnen enkele minuten een schoon `.md`‑bestand op.
@@ -180,15 +176,8 @@ Vervolgens kun je gerelateerde onderwerpen verkennen zoals **save document as ma
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Word naar Markdown converteren in C# – Vergelijkingen exporteren als LaTeX](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

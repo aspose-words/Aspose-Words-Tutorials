@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматически подогнать под размер окна
 
 ## Введение
@@ -109,14 +103,3 @@ Aspose.Words в первую очередь поддерживает докум�
 
 ### Как получить пробную версию Aspose.Words?  
 Вы можете скачать бесплатную пробную версию [здесь](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

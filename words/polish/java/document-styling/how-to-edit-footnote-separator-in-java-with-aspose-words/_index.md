@@ -51,10 +51,6 @@ title: Jak edytować separator przypisów w Javie przy użyciu Aspose.Words
 url: /pl/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak edytować separator przypisu w Javie z Aspose.Words
 
 Jeśli potrzebujesz **edytować separator przypisu** w dokumencie Word, ten przewodnik pokaże Ci dokładnie, jak to zrobić w Javie. Niezależnie od tego, czy chcesz **zmienić separator przypisu** na myślnik, gwiazdkę, czy dowolne **niestandardowe słowo separatora**, poniższe kroki obejmują wszystko, co jest potrzebne.
@@ -260,8 +256,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wstaw separator stylu dokumentu w Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Pobierz separator stylu akapitu w dokumencie Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Jak ładować dokumenty Word przy użyciu Aspose.Words Java: Kompletny przewodnik](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

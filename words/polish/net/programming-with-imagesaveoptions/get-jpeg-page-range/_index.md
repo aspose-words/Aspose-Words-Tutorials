@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz zakres stron Jpeg
 
 ## Wstęp
@@ -92,14 +86,3 @@ Konieczne będzie osobne zaimplementowanie mechanizmu podglądu, ponieważ Aspos
 
 ### Jak uzyskać tymczasową licencję na Aspose.Words?
 Możesz poprosić o [tymczasowa licencja tutaj](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C#でプレーンテキストのコンテンツコントロールを持�
 url: /ja/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でプレーンテキスト コンテンツ コントロールを持つ空の Word ドキュメントを作成する方法
 
 プログラムで **空の Word ドキュメント** を作成する必要がある場合、このガイドが具体的な手順を示します。Aspose.Words for .NET を使用すれば、空のファイルから開始し、プレーンテキストの StructuredDocumentTag (SDT) を挿入し、タイトルを付け、便利なプレースホルダーを追加することが数行の C# で実現できます。
@@ -183,7 +179,6 @@ myDoc.Save("OrderForm.docx");
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、プロジェクトで代替実装を試したりするのに役立ちます。
@@ -191,8 +186,3 @@ myDoc.Save("OrderForm.docx");
 - [C# で新しい Word ドキュメントを作成し、コンテンツ コントロールを挿入する](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [プログラムで Word ドキュメントを作成 – コンテンツ コントロールとプレースホルダーを追加](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Aspose を使用してコンテンツ コントロールを追加し、Word ドキュメントを作成する – 完全版](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

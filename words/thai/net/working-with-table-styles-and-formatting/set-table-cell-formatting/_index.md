@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างและจัดรูปแบบตารางในเอกสาร Word ด้วย Aspose.Words
 
 Aspose.Words สำหรับ .NET ทำให้การจัดการเอกสาร Word ง่ายขึ้น ทำให้การทำงานต่างๆ เช่น การสร้างและการจัดรูปแบบตารางเป็นเรื่องง่าย การใช้เครื่องมืออันทรงพลัง `DocumentBuilder` นักพัฒนาสามารถสร้างตาราง ปรับรูปแบบเซลล์ และแทรกเนื้อหาด้วยโปรแกรมได้อย่างง่ายดาย บทช่วยสอนนี้จะแสดงวิธีสร้างตาราง ตั้งค่าคุณสมบัติเซลล์ เช่น การเติมช่องว่างและความกว้าง และเพิ่มข้อความลงในเซลล์ทีละขั้นตอน ไม่ว่าคุณจะกำลังสร้างรายงานอัตโนมัติหรือสร้างเอกสาร คู่มือนี้จะช่วยให้คุณปลดล็อกศักยภาพทั้งหมดของ Aspose.Words สำหรับการจัดรูปแบบตารางใน Word ลงมือปฏิบัติและปรับปรุงโครงการสร้างอัตโนมัติใน Word ของคุณวันนี้!
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 ปฏิบัติตามขั้นตอนเหล่านี้เพื่อติดตั้งและใช้ Aspose.Words สำหรับ .NET ในโครงการของคุณ:  
 
@@ -57,12 +45,3 @@ Aspose.Words สำหรับ .NET ทำให้การจัดการ�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Java'da DOCX'i Markdown'a dönüştürürken görüntüleri base64 olarak
 url: /tr/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'yi Markdown'a Dönüştürürken Görüntüleri Base64 Olarak Gömme (Java)
 
 Word DOCX dosyasını Markdown'a dönüştürürken **görüntüleri base64 olarak gömmek** gerektiğinde hiç zorlandınız mı? Tek başınıza değilsiniz. Birçok geliştirici, oluşturulan Markdown'un harici görüntü dosyalarına referans vermesi ve bu durumun statik‑site jeneratörleri veya dokümantasyon boru hatları için taşınabilirliği bozması sorunuyla karşılaşıyor.  
@@ -295,11 +291,3 @@ Kodlamaktan keyif alın, ve dokümantasyonunuz her zaman taşınabilir ve güzel
 - [Docx Dönüştürürken Markdown'a Görüntüleri Nasıl Gömülür](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Docx'ten Markdown'a Dönüştürürken Görüntüleri CDN'ye Yükleme (Tam)](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Docx'i Markdown'a Dönüştür ve Matematik Denklemlerini LaTeX ile Dışa Aktar](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

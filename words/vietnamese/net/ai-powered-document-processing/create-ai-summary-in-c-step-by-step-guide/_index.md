@@ -36,10 +36,6 @@ title: Tạo bản tóm tắt AI bằng C# – hướng dẫn từng bước
 url: /vi/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tóm tắt AI bằng C# – hướng dẫn từng bước
 
 Nếu bạn cần **tạo tóm tắt AI** cho một tệp Word lớn, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng C# và GroupDocs AI SDK. Bạn sẽ học cách **tóm tắt nội dung tài liệu Word**, **đặt khóa API OpenAI**, và **tự động hoá việc tóm tắt tài liệu** cho các quy trình lặp lại.
@@ -252,8 +248,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo tài liệu Word mới](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Tạo tài liệu Word với Aspose.Words cho .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Tạo tài liệu Word với mục lục trong .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

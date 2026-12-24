@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zitat
 
 ## Einführung
@@ -105,14 +99,3 @@ Für Unterstützung können Sie das Aspose.Words-Forum besuchen [Hier](https://f
 ### Wo kann ich Aspose.Words für .NET herunterladen?
 
 Sie können Aspose.Words für .NET herunterladen von [Hier](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

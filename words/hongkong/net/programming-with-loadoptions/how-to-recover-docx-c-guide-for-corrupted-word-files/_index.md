@@ -22,10 +22,6 @@ title: 如何恢復 docx – C# 指南：處理損壞的 Word 檔案
 url: /zh-hant/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何復原 docx – 完整 C# 教學
 
 有沒有想過 **如何復原 docx** 檔案卻無法開啟？也許同事傳給你的 Word 文件會讓 Visual Studio 當機，或是每晚的批次工作卡在一份未完成的報告上。此時，能以程式方式拯救損壞的 Word 檔案就像是救命稻草。
@@ -177,8 +173,3 @@ Console.WriteLine($"Recovered document saved to {cleanPath}");
 準備好進一步嗎？試著將復原的文件轉成 PDF，或將此邏輯整合到接受上傳並回傳乾淨副本的 ASP .NET Core API 中。此模式具備極佳的可擴充性——只要記住關鍵要點：設定 `LoadOptions`、檢查 `PageCount`，且始終儲存為新檔案。
 
 有任何問題或仍無法開啟的疑難檔案嗎？在下方留言，我們一起來排除。祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

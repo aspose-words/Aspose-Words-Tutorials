@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में फ़ॉन्ट एम्बेड करें
 
 ## परिचय
@@ -102,14 +96,3 @@ Aspose.Words for .NET निःशुल्क परीक्षण प्र�
 
 ### क्या मैं .NET के लिए Aspose.Words का उपयोग करके अन्य दस्तावेज़ प्रारूपों में फ़ॉन्ट एम्बेड कर सकता हूं?
 हां, .NET के लिए Aspose.Words विभिन्न दस्तावेज़ स्वरूपों का समर्थन करता है, और आप उनमें से कई में फ़ॉन्ट एम्बेड कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

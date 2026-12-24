@@ -34,10 +34,6 @@ title: 將 docx 轉換成 txt，並將方程式匯出為 LaTeX
 url: /zh-hant/python/document-conversion/how-to-convert-docx-to-txt-and-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 docx 轉換為 txt 並將方程式匯出為 LaTeX
 
 如果您需要 **將 docx 轉換為 txt** 並保留每個方程式的 LaTeX 格式，本指南將帶您完整步驟。您將學會如何 **從 Word 中提取文字**、設定儲存選項，最後 **將 Word 儲存為 txt**，並保有乾淨的 LaTeX 標記。
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 - [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [save docx as txt – Complete Guide to Export Word Equations](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

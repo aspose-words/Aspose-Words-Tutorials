@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメント操作
-
-
 
 Javaでドキュメント操作の技術を習得したいですか？もう探す必要はありません！この記事では、Aspose.Words for Javaチュートリアルの世界をご案内し、ドキュメント処理をマスターするために必要な知識とスキルを身につけていただけます。
 
@@ -143,11 +135,3 @@ C#でActiveXコントロールを追加する方法を学びましょう—Activ
 
 ### [ActiveX コントロールを使用してドキュメントにコマンドボタンを挿入する](./insert-command-button-into-a-document-using-activex-controls/)
 ActiveX を使用して文書にコマンドボタンを挿入します。インタラクティブなボタンの追加方法、ボタンテキストの設定、ActiveX コントロールの追加を数ステップで学びましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

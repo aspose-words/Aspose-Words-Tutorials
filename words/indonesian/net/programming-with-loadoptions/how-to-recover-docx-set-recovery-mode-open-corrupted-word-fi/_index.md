@@ -24,10 +24,6 @@ title: cara memulihkan docx – atur mode pemulihan & buka file Word yang rusak
 url: /id/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara memulihkan docx – Panduan Lengkap untuk Pengembang .NET
 
 Pernah bertanya-tanya **cara memulihkan docx** yang tidak mau dibuka? Mungkin Anda menerima laporan dari klien, membukanya, dan *boom* – Word menampilkan error “file is corrupted”. Sangat menjengkelkan, apalagi dokumen tersebut berisi jam‑jam kerja.
@@ -182,8 +178,3 @@ Sekarang Anda memiliki resep mandiri, siap produksi, untuk menyelamatkan file Wo
 * Dalami `DocumentVisitor` Aspose.Words untuk membersihkan artefak yang tersisa setelah pemulihan.
 
 Punya pertanyaan atau file rumit yang masih tidak bisa dibuka? Tinggalkan komentar di bawah, dan kami akan membantu memecahkan bersama. Selamat coding, semoga dokumen Anda selalu dapat dipulihkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

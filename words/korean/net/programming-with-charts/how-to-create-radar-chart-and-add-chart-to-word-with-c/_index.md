@@ -34,10 +34,6 @@ title: C#로 레이더 차트를 만들고 Word에 차트를 추가하는 방법
 url: /ko/net/programming-with-charts/how-to-create-radar-chart-and-add-chart-to-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create radar chart and add chart to Word with C#
 
 Word 파일 안에 **radar chart**를 **생성**해야 할 경우, 이 가이드는 전체 과정을 단계별로 안내합니다. **blank word document**를 **생성**, radar chart 삽입, **set chart size word** 설정, 축 눈금 활성화 등을 몇 줄의 C# 코드만으로 수행하는 방법을 배울 수 있습니다.
@@ -198,17 +194,10 @@ namespace RadarChartDemo
 
 * `ChartType`을 활용해 다른 차트 유형 탐색(예: `Bar`, `Line`) – 관련 예시는 **add radar chart** 키워드를 참고하세요.
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제를 제공합니다.
 
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

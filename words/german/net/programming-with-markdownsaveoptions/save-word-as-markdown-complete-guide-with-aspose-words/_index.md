@@ -60,10 +60,6 @@ title: Word als Markdown speichern – Komplettanleitung mit Aspose.Words
 url: /de/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word als Markdown speichern – Komplettanleitung mit Aspose.Words
 
 Haben Sie jemals **Word als Markdown speichern** müssen, waren sich aber nicht sicher, welcher API‑Aufruf das erledigt? Sie sind nicht allein – Entwickler fragen ständig, wie man **docx zu Markdown konvertiert**, ohne Formatierungsdetails wie leere Absätze zu verlieren.  
@@ -279,13 +275,7 @@ Bereit, das in Ihr eigenes Projekt zu übernehmen? Holen Sie sich den Code, pass
 
 ![Illustration eines Word-Dokuments, das in eine Markdown-Datei umgewandelt wird – Prozess zum Speichern von Word als Markdown](/images/save-word-as-markdown.png "Illustration zum Speichern von Word als Markdown")
 
-
 ## Verwandte Tutorials
 
 - [Word zu Markdown in C# konvertieren – Vollständige Anleitung mit Bildextraktion](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [docx zu markdown konvertieren – Mathematische Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Enregistrer le docx en txt – Guide complet pour exporter les équations
 url: /fr/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Guide complet pour exporter les équations Word
 
 Vous vous êtes déjà demandé comment **save docx as txt** tout en conservant ces formules mathématiques embêtantes intactes ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils ont besoin d'une sortie en texte brut mais souhaitent toujours que les équations soient rendues dans un format exploitable.
@@ -241,8 +237,3 @@ Des questions sur des cas particuliers ou besoin d'aide pour intégrer cela dans
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
 - [Enregistrer le document au format TXT – Guide complet C# pour convertir DOCX en texte brut](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

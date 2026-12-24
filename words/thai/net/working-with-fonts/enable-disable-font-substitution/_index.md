@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดใช้งาน ปิดใช้งานการแทนที่แบบอักษร
 
 ## การแนะนำ
@@ -122,14 +116,3 @@ doc.Save(dataDir + "WorkingWithFonts.EnableDisableFontSubstitution.pdf");
 ### ฉันสามารถใช้วิธีนี้กับรูปแบบเอกสารอื่นนอกเหนือจาก DOCX ได้หรือไม่?
 
 แน่นอน! Aspose.Words รองรับรูปแบบต่างๆ และคุณสามารถนำการตั้งค่าแบบอักษรเหล่านี้ไปใช้กับรูปแบบที่รองรับใดๆ ก็ได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

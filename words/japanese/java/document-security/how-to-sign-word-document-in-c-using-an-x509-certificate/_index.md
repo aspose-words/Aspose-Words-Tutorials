@@ -32,10 +32,6 @@ title: C#でX509証明書を使用してWord文書に署名する方法
 url: /ja/java/document-security/how-to-sign-word-document-in-c-using-an-x509-certificate/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で X509 証明書を使用して Word 文書に署名する方法
 
 プログラムで **Word 文書に署名** する必要がある場合、このチュートリアルでは完全な、すぐに実行できるソリューションを示します。**x509 証明書をロード**する方法（*.pfx* ファイルから）、署名レベルの設定方法、そして契約書に添付できる標準準拠の XML 署名の生成方法を学びます。
@@ -216,8 +212,3 @@ class Program
 - [Word 文書のデジタル署名を検出](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Word 文書の署名へのアクセスと検証](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Word 文書の既存署名行に署名](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

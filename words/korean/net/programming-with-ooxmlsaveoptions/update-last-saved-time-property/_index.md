@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마지막으로 저장된 시간 속성 업데이트
 
 ## 소개
@@ -101,15 +95,3 @@ Aspose.Words for .NET은 무료 평가판을 제공하지만, 모든 기능을 �
 
 ### Aspose.Words for .NET에 대한 더 많은 튜토리얼은 어디에서 찾을 수 있나요?
 더 많은 튜토리얼과 문서를 찾을 수 있습니다. [여기](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

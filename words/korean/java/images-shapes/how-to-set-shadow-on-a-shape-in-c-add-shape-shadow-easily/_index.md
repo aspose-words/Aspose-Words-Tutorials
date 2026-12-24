@@ -22,10 +22,6 @@ title: C#에서 도형에 그림자 설정하는 방법 – 도형 그림자를 
 url: /ko/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 도형에 그림자 설정하기 – 도형 그림자 쉽게 추가하기
 
 끝없는 API 문서를 뒤져보지 않고 **도형에 그림자를 설정**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 다이어그램을 돋보이게 하는 미묘한 드롭‑쉐도우가 필요할 때, “무엇을” 해야 하는지와 “왜” 그렇게 해야 하는지를 동시에 보여주는 깔끔한 예제를 찾지 못해 난관에 봉착합니다.  
@@ -259,8 +255,3 @@ shadow.Color = Color.FromArgb(128, 255, 0, 0); // 50 % transparent red
 다음 도전 과제는 어떠신가요? **도형 회전**과 결합하거나, 각 차트마다 고유한 브랜드 그림자를 적용하는 전체 보고서를 자동 생성해 보세요. 가능성은 무궁무진하며, 지금 배운 코드는 훌륭한 출발점이 될 것입니다.
 
 이 가이드가 도움이 되었다면 저장소에 ⭐️를 달아 주시고, 댓글이나 직접 만든 그림자 튜닝 팁을 공유해 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

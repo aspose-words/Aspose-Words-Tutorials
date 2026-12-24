@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกแบบอักษรเป็นฐาน 64
 
 ## การแนะนำ
@@ -86,7 +80,6 @@ Document doc = new Document(dataDir + "Rendering.docx");
 
 ในการส่งออกแบบอักษรเป็น Base64 เราจำเป็นต้องกำหนดค่า `HtmlSaveOptions`-
 
-
 สร้างอินสแตนซ์ของ `HtmlSaveOptions` และตั้งค่า `ExportFontsAsBase64` ทรัพย์สินที่จะ `true`-
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## ขั้นตอนที่ 4: บันทึกเอกสารเป็น HTML
 
 สุดท้ายให้บันทึกเอกสารด้วยตัวเลือกที่กำหนดค่าไว้
-
 
 ใช้ `Save` วิธีการของ `Document` ชั้นเรียนเพื่อบันทึกเอกสารของคุณ:
 
@@ -126,15 +118,3 @@ Base64 เป็นวิธีการเข้ารหัสข้อมู�
 
 ### Aspose.Words สำหรับ .NET ใช้ได้ฟรีหรือไม่?
 Aspose.Words สำหรับ .NET เป็นไลบรารีเชิงพาณิชย์ อย่างไรก็ตาม คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้จาก [การเปิดตัว Aspose](https://releases.aspose.com/) หน้าหนังสือ.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

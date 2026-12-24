@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word avec des bordures et des trames de tableau personnalisées
 
 Cet exemple montre comment utiliser Aspose.Words pour .NET pour créer un document Word incluant un tableau avec des bordures et des styles d'ombrage personnalisés pour ses cellules. Vous apprendrez à initialiser un document, à définir les bordures du tableau, à appliquer des couleurs d'arrière-plan à chaque cellule et à enregistrer le document au format DOCX.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 1. Téléchargez Aspose.Words pour .NET : Visitez le [Site Web d'Aspose](https://www.aspose.com) et téléchargez la dernière version d'Aspose.Words pour .NET.
 2. Ajouter une référence : dans votre projet .NET, ajoutez une référence au fichier DLL Aspose.Words.
@@ -43,12 +31,3 @@ Cet exemple montre comment utiliser Aspose.Words pour .NET pour créer un docume
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

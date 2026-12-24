@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 파일에서 Active XControl 속성 읽기
 
 ## 소개
@@ -129,14 +123,3 @@ Aspose.Words for .NET은 무료 평가판을 제공하지만, 계속 사용하�
 
 ### Aspose.Words for .NET에 대한 추가 문서는 어디에서 찾을 수 있나요?
 자세한 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

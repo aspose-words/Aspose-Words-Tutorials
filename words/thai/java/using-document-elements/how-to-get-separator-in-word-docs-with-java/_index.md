@@ -53,10 +53,6 @@ title: วิธีดึงตัวคั่นในเอกสาร Word �
 url: /th/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึงตัวคั่นในไฟล์ Word ด้วย Java
 
 หากคุณต้องการ **how to get separator** จากไฟล์ Word คำแนะนำนี้จะแสดงขั้นตอนที่แน่นอนใน Java คุณจะได้เรียนรู้วิธี **load a Word document**, ค้นหา footnote แรก, ดึงอักขระตัวคั่น, และ **display footnote separator** ในคอนโซล
@@ -296,8 +292,3 @@ Footnote ID 3 separator: -
 - [วิธีโหลดเอกสาร Word ด้วย Aspose.Words Java: คู่มือฉบับสมบูรณ์](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [วิธีลบส่วนท้ายจากเอกสาร Word ด้วย Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Google AI を使用して C# で翻訳された Word ドキュメント�
 url: /ja/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Google AI を使用して翻訳済み Word ドキュメントを保存する方法
 
 プログラムで **翻訳済み Word ドキュメントを保存** したい場合、このガイドが手順をすべて示します。既存の .docx を読み込み、段落テキストを Google の AI 翻訳サービスに送信し、元の内容と置き換えて、最後に **翻訳済み Word ドキュメントをディスクに保存** します。
@@ -277,8 +273,3 @@ Happy coding, and enjoy building multilingual Word processing solutions!
 - [C# で Aspose.Words を使用して SDT 付き Word ドキュメントを保存する方法](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Aspose.Words for .NET で Word ドキュメントに動的ヘッダー日付を挿入する](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Aspose.Words for .NET で Word ドキュメントにテキスト透かしを追加する](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

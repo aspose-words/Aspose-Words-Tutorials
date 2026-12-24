@@ -23,10 +23,6 @@ title: DOCX 복구, Markdown 및 PDF/UA 내보내기 – 완전한 Java 가이�
 url: /ko/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX 복구, Markdown 및 PDF/UA 내보내기 – 완전한 Java 가이드
 
 DOCX 파일이 손상될 수 있다는 생각을 해본 적 있나요? Word 문서를 열었을 때 “파일이 손상되었습니다”라는 메시지를 본 적이 있을 겁니다. 제 경험상, 몇 줄의 Java 코드만 있으면 깨진 DOCX의 고통을 피할 수 있습니다—특히 복구 모드를 지원하는 라이브러리를 사용할 때 말이죠.  
@@ -208,8 +204,3 @@ IDE나 명령줄에서 이 클래스를 실행하세요—`YOUR_DIRECTORY` 자�
 | **다른 Markdown 변형으로 내보낼 수 있나요?** | 네—`MarkdownSaveOptions`는 `setSaveFormat(SaveFormat.MARKDOWN)`을 통해 GitHub‑flavored markdown도 지원합니다. LaTeX 내보내기는 동일하게 유지됩니다. |
 | **PDF/UA를 만족하려면 이미지에 alt 텍스트를 설정해야 하나요?** | 반드시 필요합니다. 로드 후 `IMAGE` 타입 `Shape` 노드를 순회하면서 `setAlternativeText("설명")`을 호출하세요. 이렇게 하면 PDF가 *alternative text* 검사를 통과합니다. |
 | **대용량 문서를 메모리 초과 없이 처리하려면 어떻게 해야 하나요?** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

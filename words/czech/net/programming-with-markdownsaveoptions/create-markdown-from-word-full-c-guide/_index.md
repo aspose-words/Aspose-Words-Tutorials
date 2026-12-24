@@ -24,10 +24,6 @@ title: Vytvořte markdown z Wordu – kompletní průvodce C#
 url: /cs/net/programming-with-markdownsaveoptions/create-markdown-from-word-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit markdown z Wordu – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **vytvořit markdown z Wordu**, ale nevedeli jste, kde začít? Nejste v tom sami; mnoho vývojářů narazí na tuto překážku, když se snaží převést obsah ze souboru .docx do generátoru statických stránek nebo repozitáře dokumentace. Dobrá zpráva? S Aspose.Words můžete **převést docx na markdown**, vyjmout všechny obrázky z původního souboru a přesně určit, kam tyto zdroje umístíte — vše pomocí jednoduchého callbacku.
@@ -245,8 +241,3 @@ Máte další otázky nebo obtížný Word soubor, který se nechce převést? Z
 ---
 
 ![Diagram ukazující proces konverze Word do Markdown](image.png "Diagram převodu Word na markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

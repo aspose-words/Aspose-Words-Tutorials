@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assinando documento do Word criptografado
 
 ## Introdução
@@ -117,14 +111,3 @@ Sim, o Aspose.Words também permite que você adicione assinaturas digitais vis�
 
 ### Existe uma maneira de verificar a assinatura?
 Sim, você pode usar o `DigitalSignatureUtil.Verify` método para verificar assinaturas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

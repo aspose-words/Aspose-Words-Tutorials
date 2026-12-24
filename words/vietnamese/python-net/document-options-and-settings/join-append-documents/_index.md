@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kỹ thuật nâng cao để nối và thêm tài liệu
-
 
 ## Giới thiệu
 
@@ -125,14 +118,3 @@ Hoàn toàn có thể, bạn có thể đóng gói logic hợp nhất vào các 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho Python ở đâu?
 
 Để biết thêm thông tin chi tiết, tài liệu và ví dụ, hãy truy cập [Tài liệu tham khảo API Aspose.Words cho Python](https://reference.aspose.com/words/python-net/) trang.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

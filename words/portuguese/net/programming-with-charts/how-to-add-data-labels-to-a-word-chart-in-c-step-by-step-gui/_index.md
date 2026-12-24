@@ -61,10 +61,6 @@ title: Como adicionar rótulos de dados a um gráfico do Word em C# – guia pas
 url: /pt/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar rótulos de dados a um gráfico do Word em C# – guia passo a passo
 
 Se você precisa **how to add data labels** a um gráfico que está dentro de um documento Word, este guia mostra o código exato que você deve executar. Você verá como editar propriedades do gráfico, centralizar rótulos de dados do gráfico, mostrar porcentagens no gráfico e personalizar rótulos de dados do gráfico para qualquer cenário.
@@ -241,8 +237,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

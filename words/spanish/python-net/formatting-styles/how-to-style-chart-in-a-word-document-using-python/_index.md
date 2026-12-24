@@ -35,10 +35,6 @@ title: Cómo dar estilo a un gráfico en un documento de Word usando Python
 url: /es/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aplicar estilo a un gráfico en un documento Word usando Python
 
 Si necesitas **aplicar estilo a un gráfico** en un archivo Word, este tutorial te muestra los pasos exactos. Al final de las dos primeras frases sabrás cómo cargar un documento Word con Python, obtener un gráfico y aplicar un estilo de gráfico predefinido. Esta solución funciona con la biblioteca Aspose.Words for Python y no requiere edición manual del documento.
@@ -206,17 +202,10 @@ A continuación, explora otras personalizaciones de gráficos como cambiar los c
 
 ¡Siéntete libre de experimentar con diferentes valores de `ChartStyle` e integrar este script en pipelines más grandes que generen informes Word a partir de bases de datos o APIs. ¡Feliz codificación!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

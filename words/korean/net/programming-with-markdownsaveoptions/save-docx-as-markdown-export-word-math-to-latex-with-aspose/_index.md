@@ -22,10 +22,6 @@ title: docx를 markdown으로 저장 – Aspose.Words로 Word 수식을 LaTeX로
 url: /ko/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 저장 – Aspose.Words로 Word 수학을 LaTeX로 내보내기
 
 Ever needed to **save docx as markdown** but got stuck on how to keep those Office Math equations looking sharp? You're not the only one. Most developers hit a wall when the default conversion drops equations as blurry images, forcing a manual rewrite in LaTeX.  
@@ -208,8 +204,3 @@ namespace WordToMarkdown
 워크플로에 Azure Blob 스토리지에서 Word 파일을 가져오거나 API에서 스트리밍하는 등 변형이 있나요? 동일한 패턴을 적용하면 됩니다; 파일 시스템 `Document` 생성자를 스트림 기반 생성자로 교체하면 됩니다.  
 
 자유롭게 실험해 보시고, 댓글에 이 방법이 변환 문제를 어떻게 해결했는지 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

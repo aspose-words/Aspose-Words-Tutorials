@@ -37,10 +37,6 @@ title: C# के साथ Word लाइन चार्ट में सीर
 url: /hi/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Word लाइन चार्ट में सीरीज़ को फ़ॉर्मेट कैसे करें
 
 यदि आपको Word लाइन चार्ट में **सीरीज़ को फ़ॉर्मेट** करने की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तुरंत चलाने योग्य समाधान प्रदान करता है। आप देखेंगे कि **Word दस्तावेज़ कैसे बनाएं**, **लाइन चार्ट कैसे डालें**, और Y‑मानों पर **कस्टम नंबर फ़ॉर्मेट कैसे लागू करें**—सब कुछ Aspose.Words for .NET के साथ।
@@ -181,8 +177,3 @@ class Program
 - [Aspose.Words for .NET का उपयोग करके Word में लाइन चार्ट बनाएं](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Word दस्तावेज़ में कॉलम चार्ट डालें](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Word दस्तावेज़ में एरिया चार्ट डालें | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

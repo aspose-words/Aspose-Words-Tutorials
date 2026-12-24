@@ -53,10 +53,6 @@ title: Cara menyisipkan diagram lingkaran ke dalam dokumen Word menggunakan Java
 url: /id/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan diagram pai ke dalam dokumen Word menggunakan Java
 
 Jika Anda perlu **cara menyisipkan diagram pai** ke dalam file Word, panduan ini akan memandu Anda melalui proses lengkap. Anda akan melihat cara **membuat diagram pai di Word**, menampilkan persentase pada setiap irisan, dan menambahkan garis pemimpin untuk tampilan yang rapi.
@@ -260,8 +256,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Sembunyikan Sumbu Diagram dalam Dokumen Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Buat Diagram Garis di Word menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

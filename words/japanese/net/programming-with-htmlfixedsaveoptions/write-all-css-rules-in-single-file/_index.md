@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # すべての CSS ルールを 1 つのファイルに記述する
 
 ## 導入
@@ -98,15 +92,3 @@ Aspose.Words for .NET は、PDF、TXT、JPEG や PNG などの画像形式を含
 
 ### Aspose.Words for .NET に関するその他のリソースはどこで入手できますか?
 チェックしてください [ドキュメント](https://reference.aspose.com/words/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

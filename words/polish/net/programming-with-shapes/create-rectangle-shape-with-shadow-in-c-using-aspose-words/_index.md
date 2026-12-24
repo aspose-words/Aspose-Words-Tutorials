@@ -23,10 +23,6 @@ title: Utwórz prostokątny kształt z cieniem w C# przy użyciu Aspose.Words
 url: /pl/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz prostokątny kształt z cieniem w C# przy użyciu Aspose.Words
 
 Czy kiedykolwiek potrzebowałeś **create rectangle shape** w dokumencie Word, ale nie byłeś pewien, jak dodać mu subtelny cień? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy zaczyna pracę z automatyzacją dokumentów. W tym przewodniku pokażemy dokładnie, jak **add shadow to shape** przy użyciu Aspose.Words, a także odpowiemy na pytania „**how to add shadow**”, „**how to create rectangle**” i „**how to set shadow**”.
@@ -175,8 +171,3 @@ Lub, aby uzyskać idealny kwadrat, ustaw `Width` równy `Height`. Te same właś
 ---
 
 Miłego kodowania! Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej lub sprawdź fora Aspose.Words – społeczność szybko pomaga.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

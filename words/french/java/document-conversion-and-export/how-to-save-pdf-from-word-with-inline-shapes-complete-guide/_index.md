@@ -50,10 +50,6 @@ title: Comment enregistrer un PDF depuis Word avec des formes en ligne – Guide
 url: /fr/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un PDF depuis Word avec des formes en ligne – Guide complet
 
 Vous vous êtes déjà demandé **comment enregistrer un PDF** à partir d’un fichier Word sans perdre la mise en page des images flottantes ? Vous n’êtes pas le seul. Dans de nombreuses applications de reporting ou de facturation, ces formes flottantes—pensez aux zones de texte, aux bulles d’appel ou aux icônes décoratives—se retrouvent souvent mal placées lorsque vous cliquez simplement sur « Enregistrer sous PDF ».  
@@ -258,8 +254,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [aspose word to pdf – Convertir DOCX en PDF en Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Comment convertir Word en PDF avec Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [enregistrer docx en pdf avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

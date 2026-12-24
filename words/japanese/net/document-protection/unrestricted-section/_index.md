@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書の制限なしセクション
 
 ## 導入
@@ -150,14 +144,3 @@ Aspose.Wordsは、次のようないくつかの保護タイプをサポート�
 
 ### セクションが保護されているかどうかを確認するにはどうすればよいですか?
 確認するには `ProtectedForForms` セクションのプロパティを調べて、保護されているかどうかを判断します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Hoe corrupte docx‑bestanden te herstellen met Aspose.Words voor Python
 url: /nl/python/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe corrupte docx‑bestanden te herstellen met Aspose.Words voor Python
 
 Als je **how to recover corrupted docx** bestanden moet herstellen, laat deze gids een complete, productie‑klare oplossing zien. Met Aspose.Words voor Python kun je een beschadigd .docx‑bestand openen, automatisch structurele problemen repareren, en vervolgens het schone document exporteren naar zowel Markdown als PDF, terwijl formules, lege alinea's en toegankelijkheidstags behouden blijven.
@@ -211,8 +207,3 @@ Veel programmeerplezier, en moge je documenten herstelbaar blijven!
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [hoe docx te herstellen – herstelmodus instellen & corrupte Word‑bestanden openen](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

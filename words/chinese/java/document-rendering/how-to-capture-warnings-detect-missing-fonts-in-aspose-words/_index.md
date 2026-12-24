@@ -20,10 +20,6 @@ title: 如何捕获警告 – 检测 Aspose.Words 中缺失的字体
 url: /zh/java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何捕获警告 – 检测 Aspose.Words 中缺失的字体
 
 是否曾想过在 Word 文档加载时某些字体在机器上不可用时**如何捕获警告**？你并不孤单。在许多实际项目中，缺失的字体会导致静默的布局偏移，而唯一了解发生了什么的方法是监听 Aspose.Words 发出的警告流。  
@@ -202,8 +198,3 @@ Requested: Comic Sans MS → Substituted: Arial
 准备好下一步了吗？尝试将此模式扩展到**检测缺失的图像**、**跟踪不受支持的特性**，甚至**自动嵌入缺失的字体**到输出文件中。相同的警告捕获方法适用于许多其他文档处理场景，使您的代码更加健壮且具备前瞻性。
 
 祝编码愉快，愿您的文档始终美观呈现！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

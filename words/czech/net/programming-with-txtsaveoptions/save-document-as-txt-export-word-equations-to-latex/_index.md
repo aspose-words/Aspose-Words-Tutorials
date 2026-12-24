@@ -23,10 +23,6 @@ title: Uložit dokument jako TXT – Exportovat rovnice z Wordu do LaTeXu
 url: /cs/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu jako TXT – Export rovnic z Wordu do LaTeXu
 
 Už jste někdy potřebovali **save document as txt**, ale obávali se, že vaše krásné rovnice ve Wordu zmizí? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když se snaží získat prostý text z .docx, který obsahuje objekty Office Math. Dobrá zpráva? S Aspose.Words můžete **save document as txt** *a* zachovat každou rovnici v čisté syntaxi LaTeX.
@@ -191,8 +187,3 @@ Odtud můžete:
 Vyzkoušejte to, pohrávejte si s režimem exportu a nechte prosté LaTeX soubory udělat těžkou práci pro váš další výzkumný článek nebo dokumentační projekt.
 
 *Šťastné kódování a ať se vaše rovnice vždy krásně vykreslí!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

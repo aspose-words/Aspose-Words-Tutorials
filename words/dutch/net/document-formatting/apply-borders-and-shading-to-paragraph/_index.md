@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Randen en arcering toepassen op een alinea in een Word-document
 
 ## Invoering
@@ -131,15 +125,3 @@ Ja, u kunt randen en schaduwen toepassen op specifieke tekstgedeelten met behulp
 
 ### Kan ik dit proces automatiseren voor meerdere alinea's?  
 Zeker! Je kunt door je alinea's heen lussen en dezelfde randen en schaduwinstellingen programmatisch toepassen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

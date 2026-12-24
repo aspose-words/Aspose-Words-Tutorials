@@ -64,10 +64,6 @@ title: DOCX mentése Markdownként – Teljes Java útmutató
 url: /hu/java/document-conversion-and-export/save-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése Markdownként – Teljes Java útmutató
 
 Gondolkodtál már azon, hogyan **mentheted a docx-et markdownként**, anélkül, hogy elveszítenéd a táblázatok szerkezetét? Nem vagy egyedül, aki ezen töpreng. Akár statikus weboldalgenerátort, dokumentációs pipeline‑t építesz, vagy csak gyorsan szeretnél egy Word‑jelentést Markdown fájlba konvertálni, a megfelelő megközelítés órákat takaríthat meg a kézi finomhangolásból.
@@ -245,8 +241,3 @@ Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a Markdown fájlok 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is felfedezhess.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

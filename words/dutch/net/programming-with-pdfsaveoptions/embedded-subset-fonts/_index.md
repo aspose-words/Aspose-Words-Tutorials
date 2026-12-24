@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Subsetlettertypen in PDF-document insluiten
 
 ## Invoering
@@ -91,15 +85,3 @@ Aspose.Words voor .NET ondersteunt subset-insluiting voor alle TrueType-letterty
 
 ### Hoe kan ik controleren welke lettertypen in mijn PDF zijn ingesloten?
 U kunt het PDF-bestand openen in Adobe Acrobat Reader en de eigenschappen onder het tabblad Lettertypen controleren om de ingesloten lettertypen te zien.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

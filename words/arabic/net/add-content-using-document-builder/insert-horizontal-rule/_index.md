@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word باستخدام المسطرة الأفقية
 يوضح هذا المثال استخدام Aspose.Words لـ .NET لإنشاء مستند Word وإضافة مسطرة أفقية باستخدام DocumentBuilder. اتبع الخطوات التالية لمعرفة كيفية تنسيق مستنداتك بفعالية.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 1. تثبيت Aspose.Words: استخدم NuGet Package Manager في Visual Studio.
    - افتح مشروعك في Visual Studio.
@@ -35,17 +23,6 @@
    using Aspose.Words.Drawing;
    ```
 
-
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteren naar horizontaal samengevoegde cellen
 
 ## Invoering
@@ -89,14 +83,3 @@ Ja, met Aspose.Words voor .NET kunt u een licentie toepassen vanuit zowel een be
 
 ### Welke andere functies biedt Aspose.Words voor .NET?  
 Aspose.Words voor .NET biedt een breed scala aan functies, waaronder het genereren, bewerken, converteren en renderen van documenten. Bekijk de [documentatie](https://reference.aspose.com/words/net/) voor meer details.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

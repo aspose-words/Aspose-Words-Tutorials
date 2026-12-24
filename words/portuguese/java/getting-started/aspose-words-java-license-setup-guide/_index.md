@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configuração da licença Java do Aspose.Words: métodos de arquivo e fluxo
 
 ## Introdução
@@ -167,13 +160,3 @@ Pronto para mais? Explore outras aplicações integrando o Aspose.Words com outr
 - [Fórum de Suporte à Comunidade](https://forum.aspose.com/c/words/10)
 
 Embarque em sua jornada com o Aspose.Words Java hoje mesmo e desbloqueie poderosos recursos de processamento de documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

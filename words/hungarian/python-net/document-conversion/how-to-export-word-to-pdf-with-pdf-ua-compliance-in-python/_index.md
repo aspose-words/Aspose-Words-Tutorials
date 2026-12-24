@@ -37,10 +37,6 @@ title: Hogyan exportáljunk Word dokumentumot PDF-be PDF/UA megfelelőséggel Py
 url: /hu/python/document-conversion/how-to-export-word-to-pdf-with-pdf-ua-compliance-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word exportálása PDF-be PDF/UA megfelelőséggel Pythonban
 
 Ha **Word dokumentumot PDF-be** kell exportálnod, miközben biztosítod, hogy a fájl megfelel a PDF/UA szabványoknak, ez az útmutató pontosan megmutatja, hogyan. Végigvezetünk a **megfelelőség beállításán**, a **PDF/UA kompatibilitás elérésén**, és a **PDF/UA** dokumentumok **létrehozásán** az Aspose.Words for Python segítségével.
@@ -157,8 +153,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [PDF létrehozása Wordből – Teljes Python útmutató az Aspose.Words használatával](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Akadálymentes PDF létrehozása Wordből Python segítségével – Lépésről‑lépésre útmutató](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

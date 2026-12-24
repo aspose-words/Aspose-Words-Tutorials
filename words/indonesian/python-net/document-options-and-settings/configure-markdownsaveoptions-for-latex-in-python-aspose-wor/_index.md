@@ -36,10 +36,6 @@ title: Konfigurasikan MarkdownSaveOptions untuk LaTeX di Python – Panduan Aspo
 url: /id/python/document-options-and-settings/configure-markdownsaveoptions-for-latex-in-python-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasi MarkdownSaveOptions untuk LaTeX di Python – Panduan Aspose.Words
 
 Jika Anda perlu **mengonfigurasi MarkdownSaveOptions untuk LaTeX** saat mengonversi dokumen Word, tutorial ini memberikan solusi lengkap yang siap dijalankan. Anda akan belajar cara mengekspor persamaan Word ke LaTeX, menyimpan konten sebagai file Markdown dan teks biasa, serta menangani kasus tepi yang paling umum.
@@ -218,8 +214,3 @@ Jika Anda mengonversi banyak dokumen secara batch, gunakan kembali objek `Markdo
 Anda kini tahu cara **mengonfigurasi MarkdownSaveOptions untuk LaTeX** dan **mengekspor persamaan Word ke LaTeX** menggunakan Aspose.Words untuk Python. Tutorial ini mencakup memuat dokumen, mengatur mode ekspor LaTeX untuk output Markdown dan teks biasa, serta menangani jebakan umum. Terapkan pola‑pola ini untuk mengotomatisasi pipeline dokumentasi Anda, menghasilkan konten siap LaTeX, atau mengintegrasikan dengan sistem apa pun yang mengonsumsi file Markdown atau TXT.
 
 Selamat coding, dan jangan ragu bereksperimen dengan opsi penyimpanan tambahan—seperti penanganan gambar atau gaya heading khusus—untuk menyesuaikan output secara tepat dengan kebutuhan proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

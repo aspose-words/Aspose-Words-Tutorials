@@ -67,23 +67,11 @@ og_description: Aspose.Words for .NET के साथ Word फ़ाइल म�
 og_image_alt: Aspose.Words for .NET का उपयोग करके सीरीज़ डेटा को अपडेट करने से पहले और बाद में कॉलम चार्ट वाले Word दस्तावेज़ को दिखाने वाला गाइड।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में चार्ट सीरीज़ डेटा अपडेट करें
 यह ट्यूटोरियल दिखाता है कि कैसे एक Word दस्तावेज़ जिसमें कॉलम चार्ट है, बनाया जाए, फिर फ़ाइल को पुनः खोलें, मौजूदा चार्ट सीरीज़ प्राप्त करें, उनके डेटा पॉइंट्स को संशोधित करें, और दस्तावेज़ को सहेजें ताकि चार्ट नए मान प्रदर्शित करे। चरण‑दर‑चरण कोड देखें कि Aspose.Words for .NET के साथ चार्ट डेटा को प्रोग्रामेटिकली समायोजित करना कितना सरल है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: गैर‑मौजूद सीरीज़ तक पहुँचने �
 
 **Q: चार्ट को संशोधित करने के बाद क्या मुझे मूल `document` को फिर से सहेजना चाहिए, या `openedDoc` को सहेजना पर्याप्त है?**  
 A: `openedDoc` को सहेजना पर्याप्त है क्योंकि यह वह दस्तावेज़ इंस्टेंस है जिसमें संशोधित चार्ट है; मूल `document` केवल प्रारंभिक फ़ाइल बनाने के लिए उपयोग किया गया था।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

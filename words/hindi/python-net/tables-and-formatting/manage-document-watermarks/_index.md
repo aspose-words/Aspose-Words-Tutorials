@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ सौंदर्य के लिए वॉटरमार्क बनाना और प्रारूपित करना
-
 
 वॉटरमार्क दस्तावेजों में एक सूक्ष्म लेकिन प्रभावशाली तत्व के रूप में काम करते हैं, जो व्यावसायिकता और सौंदर्यशास्त्र की एक परत जोड़ते हैं। Aspose.Words for Python के साथ, आप अपने दस्तावेज़ों की दृश्य अपील को बढ़ाने के लिए आसानी से वॉटरमार्क बना और प्रारूपित कर सकते हैं। यह ट्यूटोरियल आपको Aspose.Words for Python API का उपयोग करके अपने दस्तावेज़ों में वॉटरमार्क जोड़ने की चरण-दर-चरण प्रक्रिया के माध्यम से मार्गदर्शन करेगा।
 
@@ -154,14 +147,3 @@ Aspose.Words for Python का उपयोग करके अपने दस�
 हां, Python के लिए Aspose.Words विंडोज और लिनक्स दोनों वातावरणों के साथ संगत है।
 
 अधिक जानकारी और व्यापक API संदर्भों के लिए, Aspose.Words दस्तावेज़ देखें: [पायथन API संदर्भ के लिए Aspose.Words](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

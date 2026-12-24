@@ -37,10 +37,6 @@ title: Chèn biểu đồ tròn trong Java – Tách, Xoay & Làm nổi bật c�
 url: /vi/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Pie Chart trong Java – Bùng Nổ, Xoay & Làm Nổi Bật Các Phân Đoạn
 
 Bạn đã bao giờ cần **insert pie chart** vào một báo cáo Java nhưng không chắc làm sao để một phần của biểu đồ bật lên? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một dashboard, tạo hoá đơn, hay chỉ đơn giản là trực quan hoá kết quả khảo sát, một pie chart được thiết kế đẹp mắt có thể biến các con số thô thành những hiểu biết ngay lập tức.
@@ -216,17 +212,10 @@ Chạy chương trình sẽ tạo ra một file có tên **fruit-pie.png**. Mở
 - Toàn bộ biểu đồ được xoay sao cho “Apples” bắt đầu ở vị trí 45 độ.  
 - Phân đoạn đã explode
 
-
 ## What Should You Learn Next?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Scatter Chart](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Insert Area Chart](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

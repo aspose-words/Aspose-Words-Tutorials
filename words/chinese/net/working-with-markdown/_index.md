@@ -7,14 +7,7 @@
 "weight": 810
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Markdown 进行文字处理
-
 
 《Markdown 文字处理》提供了全面的资源，帮助您学习如何使用 Aspose.Words for .NET 库处理 Markdown 格式。教程提供了详细的讲解、完整的源代码和实际示例，帮助您操作和生成 Markdown 文档，包括导入 Markdown 文件、将 Word 文档转换为 Markdown、自定义 Markdown 样式、导出为 PDF 等其他格式等等。对于想要掌握 Markdown 与 Aspose.Words for .NET 的结合使用，并充分利用其高级文本内容生成功能的开发人员来说，本资源至关重要。
 
@@ -40,13 +33,3 @@
 | [阅读 Markdown 文档](./read-markdown-document/) 通过本教程学习如何使用 Aspose.Words for .NET 读取和操作 Markdown 文档，本教程详细且循序渐进，适合所有级别的开发人员。|
 | [重点](./emphases/) 学习如何使用 Aspose.Words for .NET 在 Markdown 中创建强调文本。本指南将逐步讲解粗体、斜体和组合样式。|
 | [使用警告源](./use-warning-source/) 掌握 Aspose.Words for .NET 的使用方法，了解如何使用 WarningSource 类处理 Markdown 警告。非常适合 C# 开发人员。|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

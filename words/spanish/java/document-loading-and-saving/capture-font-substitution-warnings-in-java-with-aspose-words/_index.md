@@ -25,10 +25,6 @@ title: Captura de advertencias de sustitución de fuentes en Java con Aspose.Wor
 url: /es/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Capturar advertencias de sustitución de fuentes – Tutorial completo de Java
 
 ¿Alguna vez necesitaste **capturar advertencias de sustitución de fuentes** al abrir un documento de Word con fuentes faltantes? Es un dolor de cabeza común, especialmente cuando generas PDFs o imprimes en un servidor que no tiene todas las tipografías instaladas. ¿La buena noticia? Aspose.Words for Java lo hace sin complicaciones: solo configura un objeto `LoadOptions` y conecta un callback de advertencia. En esta guía verás exactamente cómo hacerlo, por qué es importante y qué esperar cuando se dispara la advertencia.
@@ -220,8 +216,3 @@ Ahora sabes cómo **capturar advertencias de sustitución de fuentes** usando As
 Siéntete libre de ajustar el callback, dirigir las advertencias a un framework de registro, o incluso lanzar una excepción personalizada si falta una fuente crítica. El cielo es el límite, y ahora tienes una base sólida sobre la que construir.
 
 ¡Feliz codificación, y que tus documentos siempre se rendericen tal como esperas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

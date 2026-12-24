@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างโครงการ VBA ในเอกสาร Word
-
 
 ## การแนะนำ
 
@@ -146,14 +139,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
 
 ### ฉันสามารถซื้อ Aspose.Words สำหรับ .NET ได้จากที่ไหน  
 คุณสามารถซื้อ Aspose.Words สำหรับ .NET ได้จาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

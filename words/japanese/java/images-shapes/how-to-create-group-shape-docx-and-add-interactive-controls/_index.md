@@ -30,10 +30,6 @@ title: How to create group shape docx and add interactive controls in C#
 url: /ja/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でグループシェイプdocxを作成し、インタラクティブコントロールを追加する方法
 
 プログラムで **create group shape docx** ファイルを作成する必要がある場合、本ガイドはその手順を詳しく解説します。また、**ActiveX コマンドボタン** コントロールの挿入方法や、アンダーライン書式を失わずに **Markdown を Word 文書にロード** する方法も紹介します。チュートリアルの最後まで実行すれば、ベクターグラフィック、インタラクティブ UI 要素、Markdown ベースのコンテンツを組み合わせた完全に機能する `.docx` が作成できます。
@@ -294,8 +290,3 @@ class Program
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

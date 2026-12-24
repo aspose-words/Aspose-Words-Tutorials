@@ -49,10 +49,6 @@ title: DOCX에 Forms2OleControl 추가 – 완전한 Aspose.Words 가이드
 url: /ko/java/using-document-elements/add-forms2olecontrol-to-docx-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에 Forms2OleControl 추가 – 완전한 Aspose.Words 가이드
 
 머리카락을 뽑을 정도로 **DOCX에 Forms2OleControl 추가** 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 템플릿 기반 보고서를 만들든 Word 파일 안에 클릭 가능한 버튼이 필요하든, ActiveX 컨트롤을 삽입하는 것이 비결입니다.
@@ -188,8 +184,3 @@ commandButton.setCaption("Accept Terms");
 - [Aspose.Words for Java에서 DocumentBuilder를 사용하여 양식 필드 생성 및 콘텐츠 추가 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java로 워드에 책갈피 추가 – 삽입, 업데이트, 삭제](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Aspose.Words for Java를 사용하여 문서에 워터마크 추가 방법](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

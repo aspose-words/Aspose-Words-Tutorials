@@ -23,10 +23,6 @@ title: Uložte Word jako Markdown – Kompletní Java průvodce (2026)
 url: /cs/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako Markdown – Kompletní průvodce pro Javu
 
 Už jste někdy potřebovali **uložit Word jako markdown**, ale nebyli jste si jisti, kterou knihovnu použít? Nejste jediní – mnoho vývojářů narazí na tento problém, když musí převést dokumentaci z .docx do lehkého formátu pro statické weby nebo wiki.  
@@ -232,8 +228,3 @@ Vyzkoušejte to, upravte režim prázdných odstavců podle svého stylového ma
 ![Screenshot of output.md after saving word as markdown](/images/save-word-as-markdown-example.png "save word as markdown example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

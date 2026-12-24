@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manejo de tablas en documentos de Word con Aspose.Words para Java: una guía completa
 
 ## Introducción
@@ -206,14 +199,3 @@ Para mejorar tus habilidades, explora más funciones de Aspose.Words e integra e
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

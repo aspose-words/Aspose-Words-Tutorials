@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de fuente con opciones de carga
 
 ## Introducción
@@ -101,14 +95,3 @@ Sí, Aspose.Words para .NET admite una amplia gama de formatos de documentos de 
 
 ### ¿Puedo aplicar estas configuraciones de fuente a varios documentos a la vez?
 ¡Por supuesto! Puedes recorrer varios documentos y aplicar la misma configuración de fuente a cada uno.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Tambahkan kontrol konten dalam dokumen Word dengan Aspose.Words
 url: /id/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan kontrol konten dalam dokumen Word dengan Aspose.Words
 
 Jika Anda perlu **menambahkan kontrol konten dalam dokumen Word** secara programatis, tutorial ini menunjukkan secara tepat cara melakukannya dengan Aspose.Words untuk .NET. Baik Anda sedang membangun layanan pembuatan dokumen atau mengotomatiskan pembuatan formulir, Anda akan belajar cara menyisipkan Structured Document Tag (SDT) teks‑biasa dan memberi judul yang bermakna.
@@ -222,17 +218,10 @@ Siap melangkah lebih jauh? Jelajahi topik terkait berikut:
 
 Cobalah kode tersebut, sesuaikan dengan alur kerja pembuatan formulir Anda, dan nikmati kekuatan otomasi Word secara programatis.
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

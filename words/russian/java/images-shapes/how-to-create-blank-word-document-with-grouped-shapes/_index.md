@@ -34,10 +34,6 @@ title: Как создать пустой документ Word с группи�
 url: /ru/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пустой документ Word с группой фигур
 
 Если вам нужно **создать пустой документ Word**, содержащий пользовательскую графику, это руководство покажет вам, как это сделать. Вы научитесь **вставлять прямоугольную фигуру**, **группировать несколько фигур** и **добавлять фигуры в группу** с помощью Aspose.Words for .NET.
@@ -213,8 +209,3 @@ namespace GroupShapeDemo
 
 - [Вставка фигур в документы Word с использованием Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Создание групповой фигуры в документе Word с использованием Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

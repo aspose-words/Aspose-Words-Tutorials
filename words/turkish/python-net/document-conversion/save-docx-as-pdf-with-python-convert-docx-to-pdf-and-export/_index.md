@@ -33,10 +33,6 @@ title: Python ile docx'i pdf olarak kaydet – docx'i pdf'ye dönüştür ve şe
 url: /tr/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx dosyasını pdf olarak kaydet – Tam Python Rehberi
 
 Hiç **docx dosyasını pdf olarak kaydetmenin** zorlayıcı yüzen şekilleri kaybetmeden nasıl yapılacağını merak ettiniz mi? Belki hızlı bir kopyala‑yapıştır denediniz ve bozuk bir PDF elde ettiniz ya da erişilebilirlik denetleyicisi bağırmaya başladı. Bu duvara yalnızca siz takılmadınız.  
@@ -202,14 +198,8 @@ Bir sorunla karşılaşırsanız ya da bu rehberi genişletmek için fikirlerini
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım kod örnekleri içerir.
 
 - [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [DOCX’ten Erişilebilir PDF Oluşturma – Tam Kılavuz](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Aspose.Words for Java ile Word’ü PDF’e Dönüştürme](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

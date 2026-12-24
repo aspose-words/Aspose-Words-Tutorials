@@ -60,10 +60,6 @@ title: Cómo guardar PNG desde Word – Guía completa paso a paso
 url: /es/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar PNG desde Word – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado **cómo guardar PNG** directamente desde un documento de Word sin usar convertidores de terceros? No eres el único. En muchos proyectos—piensa en la generación automática de informes o el procesamiento por lotes de contratos—necesitas una forma fiable de convertir archivos `.docx` en imágenes PNG nítidas. ¿La buena noticia? Con unas pocas líneas de Java y Aspose.Words puedes **convertir Word a PNG**, elegir exactamente qué páginas deseas y, además, organizar la salida en un **diseño de tira horizontal**.
@@ -225,8 +221,3 @@ Si encuentras algún problema, deja un comentario abajo o revisa la documentaci�
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo establecer DPI al convertir Word a PNG – Guía completa en C#](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Cómo convertir Word a PDF usando Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

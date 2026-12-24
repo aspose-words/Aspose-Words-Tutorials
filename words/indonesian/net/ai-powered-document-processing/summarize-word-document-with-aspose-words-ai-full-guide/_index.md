@@ -58,10 +58,6 @@ title: Ringkas Dokumen Word dengan Aspose.Words AI – Panduan Lengkap
 url: /id/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ringkas Dokumen Word dengan Aspose.Words AI – Panduan Lengkap
 
 Pernahkah Anda perlu **summarize Word document** tanpa harus menyalin dan menempel baris secara manual? Anda tidak sendirian. Dalam panduan ini kami akan memandu Anda melalui cara yang bersih, end‑to‑end untuk **summarize Word document** menggunakan Aspose.Words AI, dan kami juga akan menunjukkan cara **set API key environment** variabel sehingga mesin dapat berkomunikasi dengan OpenAI atau Google. Pada akhir panduan Anda akan dapat **extract summary from report** hanya dengan beberapa baris kode C#.
@@ -280,8 +276,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

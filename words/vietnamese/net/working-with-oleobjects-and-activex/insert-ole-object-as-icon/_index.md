@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Đối Tượng Ole Vào Tài Liệu Word Làm Biểu Tượng
 
 ## Giới thiệu
@@ -98,14 +92,3 @@ Có, Aspose.Words cho .NET yêu cầu phải có giấy phép. Bạn có thể m
 ### Tôi có thể tìm thêm hướng dẫn về Aspose.Words cho .NET ở đâu?
 
 Bạn có thể tìm thêm hướng dẫn và tài liệu trên [Trang tài liệu Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

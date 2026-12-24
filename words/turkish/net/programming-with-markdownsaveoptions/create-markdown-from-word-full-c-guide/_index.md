@@ -25,10 +25,6 @@ title: Word'den markdown oluşturma – Tam C# Rehberi
 url: /tr/net/programming-with-markdownsaveoptions/create-markdown-from-word-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den Markdown Oluşturma – Tam C# Öğreticisi
 
 Word'den **markdown oluşturma** ihtiyacınız oldu mu ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz; birçok geliştirici .docx dosyasındaki içeriği bir static‑site jeneratörüne ya da bir dokümantasyon deposuna taşımaya çalışırken bu engelle karşılaşıyor. İyi haber? Aspose.Words ile **docx'i markdown'a dönüştürebilir**, orijinal dosyadan tüm görselleri çıkarabilir ve bu kaynakların tam olarak nereye yerleştirileceğini kontrol edebilirsiniz—hepsi basit bir callback ile.
@@ -246,8 +242,3 @@ Daha fazla sorunuz veya dönüştürülmesi zor bir Word dosyanız mı var? Aşa
 ---
 
 ![Word'ten Markdown'a dönüşüm sürecini gösteren diyagram](image.png "Word'den markdown oluşturma diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

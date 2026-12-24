@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью Sdt
 
 Учебники Aspose.Words для .NET позволяют вам подробно изучить возможности библиотеки и научиться программировать со структурированным содержимым в Word с помощью элементов управления структурированным содержимым (SDT). Эти пошаговые руководства проведут вас через шаги, необходимые для создания, обработки и извлечения данных из элементов управления SDT в ваших документах Word.
@@ -44,13 +38,3 @@
 | [Как создать элемент управления содержимым в C# с Aspose.Words](./how-to-create-content-control-in-c-with-aspose-words/) | Узнайте, как программно создать элемент управления содержимым в C# с помощью Aspose.Words. |
 | [Как сохранить документ Word с SDT, используя Aspose.Words в C#](./how-to-save-word-document-with-sdt-using-aspose-words-in-c/) | Узнайте, как сохранить документ Word, содержащий структурированные теги, с помощью Aspose.Words для .NET на C#. |
 | [Как создать документ Word с элементами управления содержимым на C#](./how-to-create-word-document-with-content-controls-in-c/) | Создайте документ Word с элементами управления содержимым, используя C# и Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Velden in alinea converteren
 
 ## Invoering
@@ -99,14 +93,3 @@ Deze methode brengt simpelweg geen wijzigingen aan, aangezien er geen velden zij
 
 ### Kan ik de wijzigingen ongedaan maken nadat ik de velden heb ontkoppeld?
 Nee, nadat velden zijn losgekoppeld en naar platte tekst zijn geconverteerd, kunt u ze niet meer terugzetten naar velden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

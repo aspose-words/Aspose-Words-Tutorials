@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить поле блока адреса для слияния с использованием DOM
 
 ## Введение
@@ -131,14 +125,3 @@ Aspose.Words предлагает бесплатную пробную верси
 
 ### Могу ли я автоматизировать другие аспекты документов Word с помощью Aspose.Words?
 Конечно! Aspose.Words для .NET предоставляет широкий спектр функций для автоматизации создания документов, редактирования, преобразования и многого другого. Ознакомьтесь с [документация](https://reference.aspose.com/words/net/) для более подробной информации.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何恢复 DOCX – 使用恢复选项加载损坏的文件
 url: /zh/java/document-loading-and-saving/how-to-recover-docx-load-corrupted-files-with-recovery-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何恢复 DOCX – 使用恢复选项加载损坏文件
 
 是否曾经想过 **如何恢复 docx** 文件却无法打开？也许同事发来的 Word 文档每次双击都会崩溃，亦或是批处理作业在一夜之间损坏了一批报告。此时，你需要一种可靠的 *加载 docx 并进行恢复* 方法，以拯救内容并让项目继续推进。
@@ -245,8 +241,3 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 有未覆盖的棘手场景吗？在下方留言，我们一起深入探讨。祝编码愉快，愿你的文档永远不受损！
 
 ![如何恢复 docx – 恢复流程的可视化概览](/images/recover-docx-flow.png "如何恢复 docx 工作流图示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

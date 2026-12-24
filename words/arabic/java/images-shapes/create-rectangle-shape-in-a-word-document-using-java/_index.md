@@ -52,10 +52,6 @@ title: إنشاء شكل مستطيل في مستند Word باستخدام Java
 url: /ar/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل مستطيل في مستند Word باستخدام Java
 
 إذا كنت بحاجة إلى **إنشاء شكل مستطيل** داخل ملف Word، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Java. سترى كيفية **إضافة أشكال إلى Word**، والتحكم في **تحديد أبعاد الشكل**، وأخيرًا **حفظ مستند Word** دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -233,8 +229,3 @@ public class RectangleShapeDemo {
 - [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [إنشاء شكل مستطيل في مستند Word Java – دليل خطوة بخطوة كامل](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [إنشاء مستند Word Java – إخفاء الشكل وتعيين لون التعبئة](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

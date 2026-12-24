@@ -36,10 +36,6 @@ title: Создать документ Word программно и встави
 url: /ru/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word‑документа программно и вставка кнопки
 
 Если вам нужно **создавать Word‑документ программно**, Aspose.Words предоставляет удобный API, который позволяет добавлять интерактивные элементы управления, такие как CommandButton. В этом руководстве также объясняется **как использовать DocumentBuilder**, как **сохранить кнопку Word‑документа**, и как **установить подпись кнопки**, так, чтобы кнопка отображалась точно так, как вы ожидаете, внутри файла .docx.
@@ -230,8 +226,3 @@ class Program
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

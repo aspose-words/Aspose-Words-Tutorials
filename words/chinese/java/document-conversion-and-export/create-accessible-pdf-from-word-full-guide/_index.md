@@ -61,10 +61,6 @@ title: 如何使用 Aspose.Words 将 Word 转换为可访问的 PDF
 url: /zh/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 将 Word 制作可访问的 PDF
 
 从 Word 文档创建可访问的 PDF 是政府表格、电子学习内容和企业报告的常见需求。在本指南中，您将学习使用 Aspose.Words for Java **制作可访问的 PDF**，涵盖如何 **将 Word 转换为 PDF**、**将 docx 保存为 pdf**、嵌入必要的字体，并实现完整的 PDF/UA 合规性。
@@ -232,11 +228,6 @@ public class AccessiblePdfDemo {
 **测试环境：** Aspose.Words for Java 24.11  
 **作者：** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.words.*;
 
@@ -264,11 +255,3 @@ public class AccessiblePdfDemo {
 - [使用 Aspose.Words for Java 文档转换 API 将 Word 转换为 PDF](/words/java/document-converting/)
 - [使用 Aspose Words 完整 Java 指南将 Docx 保存为 Pdf](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [使用 Aspose.Words for Java API 将 Word 文档渲染为 PDF、XPS、HTML](/words/java/document-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединение и добавление документов
-
 
 ## Введение
 
@@ -104,14 +97,3 @@ doc1.save("joined_document.docx");
 ### Нужно ли мне платить за лицензию для использования Aspose.Words для Java?
 
 Да, Aspose.Words for Java требует действующей лицензии для коммерческого использования. Вы можете получить лицензию на сайте Aspose [Документация Aspose.Words для Java](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

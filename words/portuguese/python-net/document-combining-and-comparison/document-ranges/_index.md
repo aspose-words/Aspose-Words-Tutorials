@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Navegando por intervalos de documentos para edição de precisão
-
 
 ## Introdução
 
@@ -159,14 +152,3 @@ Você pode navegar individualmente pelos cabeçalhos e rodapés de cada seção 
 ### Onde posso acessar a documentação do Aspose.Words para Python?
 
 Para documentação detalhada e referências, visite [aqui](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Create Text Box Shape in Java – Complete Guide to Adding Shadows
 url: /java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Text Box Shape in Java – Complete Guide to Adding Shadows
 
 Ever wondered how to **create text box shape** in Java and give it a sleek drop shadow? You're not the only one. Whether you're generating reports, crafting marketing flyers, or just playing with document styling, a shadowed textbox can make your output look far more professional.
@@ -278,12 +274,6 @@ Each of these builds on the foundation we’ve laid, letting you produce truly p
 
 We’ve just walked through a complete, end‑to‑end example that shows you how
 
-
 ## What Should You Learn Next?
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Programowo tworzyć dokument Word z kształtami w C#
 url: /pl/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowo tworzyć dokument Word z kształtami w C#
 
 Jeśli potrzebujesz **programowo tworzyć dokument Word**, który zawiera własne grafiki, ten przewodnik pokaże Ci, jak to zrobić przy użyciu Aspose.Words for .NET. Nauczysz się wstawiać kształt prostokąta, dodawać dodatkowe kształty, grupować je oraz ostatecznie zapisywać kształty do Worda — wszystko w kilku linijkach C#.
@@ -173,8 +169,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz dokument Word — wstaw prostokąt i cień w C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Utwórz dokument Word programowo i grupuj kształty w C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programowo utwórz dokument Word z grupowym kształtem](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

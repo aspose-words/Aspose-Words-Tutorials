@@ -78,23 +78,11 @@ og_description: Podívejte se, jak programově přidávat komentáře a přiřad
 og_image_alt: Snímek obrazovky zobrazující Word dokument s naformátovaným textem komentáře vytvořeným pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použijte vlastní styl na text komentářů ve Word dokumentech pomocí Aspose.Words pro .NET
 Tento tutoriál ukazuje, jak pomocí Aspose.Words pro .NET programově přidávat komentáře do souboru Word a poté aplikovat vlastní styl odstavce na každý odstavec komentáře. Stylováním textu komentářů můžete zajistit, že všechny poznámky budou odpovídat firemnímu brandu bez ručního formátování. Příklad zahrnuje vytváření komentářů, definování stylu a přiřazení tohoto stylu každému bloku komentáře.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -137,12 +125,3 @@ A: Vrací každý uzel `Comment` ve stromu dokumentu, včetně vnořených odpov
 
 **Q: Pokud spustím kód několikrát na stejném dokumentu, vytvoří se duplicitní styly "BrandComment"?**  
 A: Ne, `document.Styles.Add` vytvoří styl pouze v případě, že styl s tímto názvem ještě neexistuje; následné spuštění použije existující styl "BrandComment".
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

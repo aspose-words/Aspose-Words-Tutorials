@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cloner un document Word
 
 ## Introduction
@@ -124,14 +118,3 @@ Bien que vous puissiez utiliser Aspose.Words pour .NET avec un essai gratuit, il
 ### Où puis-je trouver plus de tutoriels sur Aspose.Words pour .NET ?
 
 Découvrez le [documentation](https://reference.aspose.com/words/net/) et le [Forums communautaires Aspose](https://forum.aspose.com/c/words/8) pour plus de ressources et de soutien.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

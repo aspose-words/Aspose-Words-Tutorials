@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekniker för dokumentdelning och extrahering
-
 
 världen av dokumentmanipulation och extrahering utmärker sig Aspose.Words för Java som ett kraftfullt verktyg. Denna omfattande guide tar dig igenom de viktigaste stegen för att dela och extrahera dokument med Aspose.Words för Java. Oavsett om du är en erfaren utvecklare eller precis har börjat använda det här biblioteket, kommer den här steg-för-steg-guiden med källkodsexempel att hjälpa dig att bemästra konsten att manipulera dokument.
 
@@ -138,14 +131,3 @@ Ja, Aspose.Words för Java är tillgängligt för både personligt och kommersie
 ### Var kan jag få tillgång till fler handledningar och resurser om Aspose.Words för Java?
 
 För ytterligare handledningar och resurser, besök Aspose-dokumentationen: [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

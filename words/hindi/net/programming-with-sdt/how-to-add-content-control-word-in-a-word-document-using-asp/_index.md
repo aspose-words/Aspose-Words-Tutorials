@@ -49,10 +49,6 @@ title: Aspose.Words का उपयोग करके वर्ड दस्�
 url: /hi/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके Word दस्तावेज़ में कंटेंट कंट्रोल शब्द कैसे जोड़ें
 
 यदि आपको Word फ़ाइल में **content control word** जोड़ने की आवश्यकता है, तो यह ट्यूटोरियल आपको Aspose.Words for .NET लाइब्रेरी का उपयोग करके इसे कैसे किया जाए, बिल्कुल दिखाता है। चाहे आप फ़ॉर्म‑जैसा दस्तावेज़ बना रहे हों या डेटा एंट्री को स्वचालित कर रहे हों, आप **content control बनाने का तरीका** सीखेंगे जो एक कर्मचारी की ID को एक ही कदम में कैप्चर करता है।
@@ -151,8 +147,3 @@ doc.Save(@"C:\Temp\EmployeeForm.docx");
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

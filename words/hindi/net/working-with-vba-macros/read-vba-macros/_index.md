@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # किसी वर्ड डॉक्यूमेंट से Vba मैक्रोज़ पढ़ें
 
 ## परिचय
@@ -145,14 +139,3 @@ Aspose.Words for .NET एक शक्तिशाली लाइब्रे�
 
 ### मैं .NET के लिए Aspose.Words कहां से खरीद सकता हूं?  
 आप .NET के लिए Aspose.Words को यहाँ से खरीद सकते हैं। [आधिकारिक खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

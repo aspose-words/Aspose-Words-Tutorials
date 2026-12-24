@@ -72,23 +72,11 @@ og_description: Fügen Sie einem bestimmten Absatz einen Autorenkommentar hinzu 
 og_image_alt: Anleitung, die zeigt, wie man mit Aspose.Words für .NET einen Kommentar zu einem Absatz in einem Word‑Dokument hinzufügt
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einen Comment zu einem bestimmten Absatz in einem Word‑Dokument mit Aspose.Words für .NET einfügen
 Mit Aspose.Words für .NET können Sie programmgesteuert Kommentare zu Word‑Dateien hinzufügen. Dieses Tutorial führt Sie durch das Erstellen eines neuen Dokuments, das Einfügen von drei Absätzen, das Auffinden des zweiten Absatzes und das Anhängen eines Kommentars, der Autor‑ und Datumsinformationen enthält. Abschließend wird das Dokument als DOCX‑Datei gespeichert, wobei der Kommentar erhalten bleibt.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: In diesem Beispiel wird der Kommentar über `AppendChild` mit dem gesamten `P
 
 **Q: Muss ich Kommentar‑Marker manuell einfügen, oder übernimmt das `AppendChild` das?**  
 A: `AppendChild` fügt den `Comment`‑Knoten zur Kind‑Collection des Absatzes hinzu, und Aspose.Words erzeugt beim Speichern des Dokuments automatisch die erforderlichen Kommentar‑Start‑/End‑Marker.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

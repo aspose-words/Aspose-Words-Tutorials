@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 가로줄 삽입
 
 ## 소개
@@ -134,14 +128,3 @@ Aspose.Words는 다음을 제공합니다. [무료 체험](https://releases.aspo
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?
 
 방문하시면 지원을 받으실 수 있습니다. [Aspose.Words 지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

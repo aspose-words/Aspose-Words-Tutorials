@@ -52,10 +52,6 @@ title: करप्टेड वर्ड दस्तावेज़ खोल�
 url: /hi/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दोषपूर्ण Word दस्तावेज़ खोलें – Java में रिकवरी मोड सेट करें
 
 क्या आपने कभी एक दोषपूर्ण Word दस्तावेज़ खोलने की कोशिश की है और प्रोग्राम को अपवाद पर अटकते देखा है? आप अकेले नहीं हैं—वे टूटे .docx फ़ाइलें वास्तव में सिरदर्द बन सकती हैं। अच्छी खबर यह है कि Aspose.Words for Java आपको सूक्ष्म नियंत्रण देता है ताकि आप **open corrupted word document** बिना एप्लिकेशन के क्रैश हुए खोल सकें, और यह भी तय कर सकें कि आप चेतावनियाँ चाहते हैं, चुपचाप रिकवरी चाहते हैं, या कठोर अस्वीकृति।
@@ -184,8 +180,3 @@ try {
 - [Aspose.Words Java&#58; Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/english/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java के साथ दो Word फ़ाइलों की तुलना कैसे करें](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

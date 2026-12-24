@@ -37,10 +37,6 @@ title: Java'da Dikdörtgen Şekil Ekle – Şekilleri Gruplandır ve Konumlandı
 url: /tr/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Dikdörtgen Şekil Ekle – Şekilleri Gruplama ve Konumlandırma
 
 Java kodu yazarken bir Word belgesine **dikdörtgen şekil ekleme** ihtiyacı hiç duydunuz mu? Tek başınıza değilsiniz—rapor, fatura veya özel şablonlar oluşturan geliştiriciler bu engelle sık sık karşılaşıyor. İyi haber şu ki, Aspose.Words for Java ile sadece birkaç satır kod yazarak **dikdörtgen şekil ekleyebilir**, **şekil boyutunu ayarlayabilir**, **şekli konumlandırabilir** ve hatta **şekilleri nasıl gruplayacağınızı** öğrenerek tek bir birim gibi hareket etmelerini sağlayabilirsiniz.
@@ -180,16 +176,9 @@ Sırada ne var? Şunları deneyebilirsiniz:
 
 - Her dikdörtgenin içine metin eklemek için
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri sunar; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımları keşfedebilirsiniz.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

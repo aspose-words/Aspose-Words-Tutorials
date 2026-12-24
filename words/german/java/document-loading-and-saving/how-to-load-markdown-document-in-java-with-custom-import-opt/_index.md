@@ -53,10 +53,6 @@ title: Wie man ein Markdown-Dokument in Java mit benutzerdefinierten Importoptio
 url: /de/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Markdown-Dokument in Java mit benutzerdefinierten Importoptionen lädt
 
 Wenn Sie ein **Markdown-Dokument laden** müssen, während Sie bestimmte Formatierungen beibehalten, zeigt Ihnen dieser Leitfaden eine prägnante, produktionsbereite Lösung. Durch die Konfiguration einer `LoadOptions`‑Instanz können Sie steuern, wie Unterstreichungsformatierungen und andere Features aus der Quelldatei importiert werden.
@@ -207,8 +203,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Markdown‑Unterstreichung in Java laden – vollständiger Programmierleitfaden](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [Wie man Markdown in Java lädt – vollständiger Leitfaden](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [Wie man eine Markdown‑Datei in Java mit Aspose.Words liest und lädt](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

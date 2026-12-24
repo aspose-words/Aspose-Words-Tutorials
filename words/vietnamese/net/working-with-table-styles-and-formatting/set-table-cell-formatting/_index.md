@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và định dạng bảng trong tài liệu Word với Aspose.Words
 
 Aspose.Words cho .NET đơn giản hóa thao tác tài liệu Word, giúp các tác vụ như tạo và định dạng bảng trở nên đơn giản. Sử dụng `DocumentBuilder` class, các nhà phát triển có thể dễ dàng xây dựng bảng, điều chỉnh định dạng ô và chèn nội dung theo chương trình. Hướng dẫn này trình bày từng bước cách tạo bảng, thiết lập các thuộc tính ô như đệm và chiều rộng, và thêm văn bản vào ô. Cho dù bạn đang tự động hóa báo cáo hay tạo tài liệu, hướng dẫn này giúp bạn mở khóa toàn bộ tiềm năng của Aspose.Words để định dạng bảng Word. Hãy tham gia và cải thiện các dự án tự động hóa Word của bạn ngay hôm nay!
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 Thực hiện theo các bước sau để cài đặt và sử dụng Aspose.Words cho .NET trong dự án của bạn:  
 
@@ -57,12 +45,3 @@ Thực hiện theo các bước sau để cài đặt và sử dụng Aspose.Wor
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

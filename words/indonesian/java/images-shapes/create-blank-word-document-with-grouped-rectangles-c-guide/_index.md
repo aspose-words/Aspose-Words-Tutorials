@@ -56,10 +56,6 @@ title: Buat dokumen Word kosong dengan persegi panjang yang dikelompokkan – Pa
 url: /id/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word kosong dengan persegi panjang yang dikelompokkan – Panduan C#
 
 Pernahkah Anda perlu **create blank word document** yang sudah berisi sekumpulan bentuk, tetapi tidak yakin bagaimana cara mengelompokkannya dengan rapi? Anda bukan satu-satunya. Dalam banyak skenario pelaporan atau pembuatan templat, Anda menginginkan kanvas bersih dengan beberapa persegi panjang yang berfungsi sebagai placeholder, dan Anda ingin mereka bergerak bersama sebagai satu unit.
@@ -257,8 +253,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

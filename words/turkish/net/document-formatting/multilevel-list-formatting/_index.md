@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Çok Düzeyli Liste Biçimlendirme
 
 ## giriiş
@@ -137,15 +131,3 @@ Girinti düzeyini dinamik olarak değiştirmek için şunu kullanabilirsiniz: `L
 
 ### PDF gibi diğer belge formatlarında çok düzeyli listeler oluşturabilir miyim?
 Evet, Aspose.Words PDF de dahil olmak üzere çeşitli formatlardaki belgeleri biçimlendirmeyi koruyarak kaydetmeyi destekler.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

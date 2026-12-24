@@ -25,10 +25,6 @@ title: Создание обратного вызова предупрежден
 url: /ru/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать обратный вызов предупреждения – загрузка Word‑документа и обнаружение отсутствующих шрифтов
 
 Когда‑нибудь нужно **создать обратный вызов предупреждения** при загрузке Word‑документа и возникает вопрос, почему некоторые шрифты просто исчезают? Вы не одиноки. Во многих корпоративных приложениях отсутствие шрифтов приводит к катастрофическим нарушениям разметки, и без правильного обратного вызова вы можете даже не заметить проблему.  
@@ -264,8 +260,3 @@ namespace FontWarningDemo
 ---
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

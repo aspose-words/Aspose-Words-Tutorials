@@ -57,10 +57,6 @@ title: Hoe ActiveX‑besturingselementen toe te voegen aan een Word‑document m
 url: /nl/java/document-manipulation/how-to-add-activex-controls-to-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe ActiveX‑besturingselementen toe te voegen aan een Word‑document met C#
 
 Als je **hoe je activex moet toevoegen** aan een Microsoft Word‑bestand, laat deze gids je de exacte stappen zien. Je ziet hoe je een ActiveX‑besturingselement invoegt, een opdrachtknop toevoegt en uiteindelijk **document opslaat als docx** zonder de IDE te verlaten.
@@ -234,17 +230,10 @@ Je weet nu **hoe je activex**‑besturingselementen aan een Word‑document toev
 
 Voel je vrij om met de code te experimenteren, deze aan je eigen workflow aan te passen en je resultaten te delen in de reacties!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to add an ActiveX control word in Word with C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [How to add a command button programmatically in a Word document](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

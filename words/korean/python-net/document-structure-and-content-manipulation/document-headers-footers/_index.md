@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 머리글 및 바닥글 조작
 
 Word 문서의 머리글과 바닥글은 콘텐츠에 맥락, 브랜딩, 그리고 추가 정보를 제공하는 데 중요한 역할을 합니다. Aspose.Words for Python API를 사용하여 이러한 요소를 조작하면 문서의 모양과 기능을 크게 향상시킬 수 있습니다. 이 단계별 가이드에서는 Aspose.Words for Python을 사용하여 머리글과 바닥글을 사용하는 방법을 살펴보겠습니다.
-
 
 ## Python용 Aspose.Words 시작하기
 
@@ -137,15 +130,3 @@ section.page_setup.odd_and_even_pages_header_footer = False
 ### Python용 Aspose.Words에 대한 자세한 내용은 어디에서 확인할 수 있나요?
 
 더 자세한 문서와 예제를 보려면 다음을 방문하세요. [Python API 참조를 위한 Aspose.Words](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

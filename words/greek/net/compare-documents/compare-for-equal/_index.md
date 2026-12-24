@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύγκριση για ίσο σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -99,15 +93,3 @@ Console.WriteLine(docA.Revisions.Count == 0 ? "Documents are equal" : "Documents
 
 ### Υποστηρίζει το Aspose.Words για .NET τη σύγκριση σε γλώσσες εκτός από τα Αγγλικά;
 Ναι, το Aspose.Words για .NET υποστηρίζει τη σύγκριση εγγράφων σε πολλές γλώσσες.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

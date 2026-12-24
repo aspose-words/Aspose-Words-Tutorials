@@ -50,10 +50,6 @@ title: إنشاء قالب دمج البريد وتحويل DOCX إلى PDF با
 url: /ar/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء قالب دمج البريد وتحويل DOCX إلى PDF في C#
 
 هل تساءلت يومًا كيف **create mail merge template** دون قضاء ساعات في العبث بماكروات Word؟ لست وحدك. في هذا الدرس سنستعرض بناء قالب دمج بريد قابل لإعادة الاستخدام، تحويل ملف DOCX إلى PDF، وحتى معالجة مجلد كامل من المستندات دفعة واحدة—كل ذلك باستخدام مكتبة LowCode في C#.
@@ -223,13 +219,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 بجمع كل ذلك، إليك ملف `Program.cs` بسيط يوضح سير العمل الكامل من إنشاء القالب إلى توليد دفعة من ملفات PDF:
 
-
-
 ## دروس ذات صلة
 
 - [إنشاء PDF قابل للوصول – دليل خطوة بخطوة للامتثال لـ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

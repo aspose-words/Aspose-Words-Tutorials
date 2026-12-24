@@ -36,10 +36,6 @@ title: Cara menyisipkan diagram lingkaran di Word – tambahkan label data perse
 url: /id/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menyisipkan diagram pai di Word – menambahkan label data persentase
 
 Pernah bertanya-tanya **how to insert pie chart** ke dalam dokumen Word tanpa berjuang dengan UI? Anda tidak sendirian. Dalam banyak skenario pelaporan Anda perlu *add pie chart to Word* dan, yang lebih penting, **show percent on pie chart** sehingga pembaca langsung memahami distribusi data.
@@ -208,8 +204,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Menyisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Menyisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Menyisipkan Diagram Bubble di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

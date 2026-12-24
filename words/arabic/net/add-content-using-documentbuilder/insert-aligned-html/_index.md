@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج HTML محاذى في مستند Word باستخدام Aspose.Words
 يوضح هذا البرنامج التعليمي كيفية استخدام DocumentBuilder الخاص بـ Aspose.Words for .NET لتضمين ترميز HTML في مستند Word والتحكم في محاذاته. ستتعرف على كيفية إدراج HTML، ضبط محاذاة الفقرة (يسار، وسط أو يمين)، ثم حفظ المستند الناتج. المثال مثالي للمطورين الذين يحتاجون إلى الحفاظ على تنسيق يشبه الويب أثناء إنشاء ملفات Word برمجيًا.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: يتم تجاهل الوسوم غير المدعومة ويتم إدراج ا
 
 **Q: هل أحتاج إلى إغلاق DocumentBuilder قبل حفظ المستند؟**  
 A: ليس هناك حاجة لإغلاق صريح؛ بعد إدراج HTML يمكنك مباشرة استدعاء doc.Save بالاسم والصيغة المطلوبة للملف، وتُحرَّر موارد builder تلقائيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

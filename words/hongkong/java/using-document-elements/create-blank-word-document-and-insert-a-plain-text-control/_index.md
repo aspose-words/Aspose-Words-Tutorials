@@ -55,10 +55,6 @@ title: 建立空白 Word 文件並插入純文字控制項
 url: /zh-hant/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立空白 Word 文件並插入純文字內容控制項
 
 如果您需要以程式方式 **create blank Word document**，本指南將示範如何使用 C# 完成。您將學會 **insert plain text control**、**set placeholder text**、**add placeholder name**，最後 **save document as docx**。這些步驟都是完整獨立的，您可以直接將程式碼複製到任何 .NET 專案並立即執行。
@@ -235,8 +231,3 @@ namespace WordSdtExample
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

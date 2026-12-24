@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw identyfikator dostawcy podpisu w dokumencie Word
 
 ## Wstęp
@@ -124,15 +118,3 @@ Tak, możesz przeglądać wiele dokumentów i stosować do każdego z nich tę s
 ### Co zrobić, jeśli w moim dokumencie nie ma linii podpisu?
 
 Najpierw musisz wstawić linię podpisu. Aspose.Words udostępnia metody dodawania linii podpisu programowo.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

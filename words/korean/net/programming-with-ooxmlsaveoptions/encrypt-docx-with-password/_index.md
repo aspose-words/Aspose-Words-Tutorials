@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 비밀번호로 Docx 암호화
 
 ## 소개
@@ -100,15 +94,3 @@ Aspose.Words for .NET은 주로 Word 문서를 처리합니다. 다른 파일 �
 ### Aspose.Words for .NET은 여러 문서의 일괄 암호화를 지원합니까?
 
 네, 이 튜토리얼에 설명된 것과 동일한 단계를 사용하여 여러 문서를 반복하고 각 문서에 암호화를 적용하는 스크립트를 작성할 수 있습니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'Word‑PDF útmutató: DOCX konvertálása PDF‑be az Aspose.Words seg�
 url: /hu/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word PDF oktató – DOCX konvertálása PDF-be C#-ban
 
 Gondolkodtál már azon, hogyan lehet egy **Word to PDF tutorial**-t működő kóddá alakítani? Lehet, hogy van egy csomó *.docx* fájlod, amit PDF-ként szeretnél, vagy egy nehezen elérhető követelménynek próbálsz megfelelni, miszerint a lebegő alakzatok be legyenek ágyazva a szövegbe. Röviden, megbízható módot keresel a **convert docx to pdf**-hez, anélkül, hogy a hajadba nyúlnál.
@@ -224,8 +220,3 @@ namespace WordToPdfDemo
 Innen már kísérletezhetsz – például vízjelet adhatsz hozzá, titkosíthatod a PDF‑et, vagy integrálhatod a konverziót egy web API‑ba. A lehetőségek végtelenek, és mivel a kód teljesen önálló, bármely .NET projektbe beillesztheted most azonnal.
 
 További kérdéseid vannak? Nyugodtan kommentelj alább, vagy nézd meg a kapcsolódó témákat, például **how to convert docx** felhőfüggvényben, vagy **save word as pdf** más könyvtárakkal, mint az Open XML SDK. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

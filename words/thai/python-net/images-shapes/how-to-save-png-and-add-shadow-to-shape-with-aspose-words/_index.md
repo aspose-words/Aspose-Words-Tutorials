@@ -49,10 +49,6 @@ title: วิธีบันทึก PNG และเพิ่มเงาใ�
 url: /th/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก PNG และเพิ่มเงาให้รูปทรงด้วย Aspose.Words
 
 หากคุณต้องการ **วิธีบันทึก PNG** จากไฟล์ Word คำแนะนำนี้จะให้วิธีแก้ที่สมบูรณ์และสามารถรันได้ คุณจะได้เห็นวิธี **เพิ่มเงาให้รูปทรง**, **บันทึกเอกสารเป็น PDF**, และ **ส่งออก Word เป็น PNG** โดยไม่ต้องออกจากสภาพแวดล้อมของ Aspose.Words
@@ -247,8 +243,3 @@ Aspose.Words เรนเดอร์เงาสำหรับรูปแบ�
 
 - [วิธีแปลง DOCX เป็น PNG ด้วย Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [บันทึกเอกสาร Word เป็น PostScript ด้วย Python โดยใช้ Aspose.Words: คู่มือฉบับสมบูรณ์](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

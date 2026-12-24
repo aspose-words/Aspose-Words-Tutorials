@@ -25,10 +25,6 @@ title: DOCX'i Markdown'a Dönüştür – Aspose.Words Kullanarak Tam Rehber
 url: /tr/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i Markdown'e Dönüştür – Aspose.Words Kullanarak Tam Kılavuz
 
 DOCX'i **markdown'e dönüştürmeye** hiç ihtiyaç duydunuz mu, ancak kutudan çıktığı gibi LaTeX‑hazır denklemler sağlayacak kütüphaneyi bulamadınız mı? Yalnız değilsiniz. Birçok dokümantasyon hattında, Word dosyaları gerçek kaynaktır, ancak nihai çıktı GitHub'ta markdown formatında bulunur.
@@ -224,8 +220,3 @@ Artık Aspose.Words ile **docx'i markdown'e dönüştürme** konusunda sağlam, 
 Sırada ne var? Belgelerinizi senkronize tutmak için bunu bir GitHub Action içinde otomatikleştirmeyi deneyin, farklı `MarkdownSaveOptions` (ör. `ExportHeadersAsHtml`) ile deney yapın veya çok‑formatlı bir pipeline oluşturmak için Aspose.Words PDF dışa aktarımını keşfedin. Sınır yoktur ve geliştirici araç kutunuza yeni bir araç eklediniz.
 
 Kodlamanın keyfini çıkarın! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

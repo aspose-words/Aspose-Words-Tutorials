@@ -25,10 +25,6 @@ title: Hoe controleer je grammatica in Word‑documenten – Complete C#‑gids
 url: /nl/net/ai-powered-document-processing/how-to-check-grammar-in-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe grammatica te controleren in Word‑documenten – Complete C#‑gids
 
 Heb je je ooit afgevraagd **hoe je grammatica kunt controleren in Word‑documenten** zonder het bestand handmatig te openen? Je bent niet de enige—ontwikkelaars die rapportagetools, e‑learningplatforms of andere content‑zware apps bouwen, lopen vaak tegen dit obstakel aan. Het goede nieuws? Met Aspose.Words AI kun je het cloud‑model het zware werk laten doen en automatisch getrackte revisies invoegen, zodat de eindgebruiker elke suggestie ziet, net als de native “Track Changes” van Word.
@@ -179,8 +175,3 @@ namespace GrammarCheckDemo
 
 - **Hoe zit het met licenties?**  
   Je hebt een geldig Aspose.Words‑licentiebestand nodig (`Aspose.Words.lic
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

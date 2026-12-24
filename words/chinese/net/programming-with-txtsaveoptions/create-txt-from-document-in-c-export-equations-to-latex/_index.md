@@ -41,10 +41,6 @@ title: 在 C# 中从文档创建 txt – 导出方程为 LaTeX
 url: /zh/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从文档创建 txt – 将公式导出为 LaTeX
 
 是否曾经想过如何 **create txt from document** 而不丢失花了数小时输入的数学公式？你并不是唯一的。在许多报告流水线中，你需要 Word 文件的纯文本版本，但仍希望公式以 LaTeX 形式呈现，以便下游工具进行处理。  
@@ -262,8 +258,3 @@ Found 3 equation(s).
 - [将文档保存为 Txt – 在 C# 中将 Word 公式导出为 LaTeX](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [将 docx 保存为 txt – 使用 C# 将 Word 公式导出为 LaTeX](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [将文档保存为 TXT – 完整的 C# 指南，将 DOCX 转换为纯文本](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'Aspose náhrada písma: Detekce chybějících písem v dokumentech Word
 url: /cs/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose náhrada fontů – Detekce chybějících fontů v dokumentech Word
 
 Už jste se někdy zamysleli, proč dokument Word vypadá špatně na jiném počítači? Často je viníkem chybějící font a **Aspose font substitution** je nástroj, který vám umožní tyto mezery odhalit dříve, než se stanou vizuální katastrofou. V tomto tutoriálu si projdeme, jak **detekovat chybějící fonty** v okamžiku, kdy **načtete dokument Word**, a poté **získat podrobnosti o chybějících fontech**, abyste je mohli opravit nebo nahradit.
@@ -275,8 +271,3 @@ Jste připraveni na další krok? Zkuste integrovat tuto logiku do většího pi
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

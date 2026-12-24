@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalom kinyerése és módosítása Word-dokumentumokban
-
 
 ## Bevezetés az Aspose.Words Pythonhoz használatába
 
@@ -150,14 +143,3 @@ Természetesen hiperhivatkozásokat adhatsz hozzá a dokumentumodhoz a következ
 ### Milyen más formátumokba konvertálhatom a Word-dokumentumaimat?
 
 Az Aspose.Words támogatja a konverziót különféle formátumokba, például PDF, HTML, EPUB és egyebekbe.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: حفظ كملف PDF باستخدام Aspose.Words – دليل البرم
 url: /ar/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ كملف PDF باستخدام Aspose.Words – دليل برمجة كامل
 
 هل احتجت يومًا إلى **save as PDF** من مستند Word لكنك كنت قلقًا بشأن إمكانية الوصول أو فقدان المعادلات المتقدمة؟ أنت لست الوحيد. في هذا الدرس سنستعرض سيناريو واقعي: تحميل ملف *.docx* قد يكون تالفًا، تحويله إلى PDF يمكن الوصول إليه، تحويل نفس الملف إلى Markdown مع **export equations latex**، وحتى إضافة شكل بظل مخصص على PDF النهائي.  
@@ -255,8 +251,3 @@ print("All tasks completed successfully.")
 - [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظ كـ PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [كيفية حفظ المستند كـ pdf باستخدام Aspose.Words للـ Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [حفظ docx كـ pdf باستخدام Aspose.Words – دليل C# كامل](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

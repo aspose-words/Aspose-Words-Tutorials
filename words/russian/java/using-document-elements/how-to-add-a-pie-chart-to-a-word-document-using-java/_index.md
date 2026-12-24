@@ -58,10 +58,6 @@ title: Как добавить круговую диаграмму в докум
 url: /ru/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить круговую диаграмму в документ Word – полное руководство на Java
 
 Если вам нужно **добавить круговую диаграмму в документ Word** программно, этот учебник покажет, как сделать это с помощью Aspose.Words for Java. Вы увидите полный процесс: загрузку DOCX, создание круговой диаграммы, «взрыв» первого сектора и преобразование диаграммы в пончик, задав размер отверстия.
@@ -316,8 +312,3 @@ public class AddPieChart {
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

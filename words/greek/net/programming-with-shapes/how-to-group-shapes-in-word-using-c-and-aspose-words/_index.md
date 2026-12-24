@@ -36,10 +36,6 @@ title: Πώς να ομαδοποιήσετε σχήματα στο Word χρη�
 url: /el/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ομαδοποιήσετε σχήματα στο Word χρησιμοποιώντας C# και Aspose.Words
 
 Αν χρειάζεστε **ομαδοποίηση σχημάτων στο Word** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε πώς να προσθέσετε ένα ορθογώνιο, ένα έλλειψο και στη συνέχεια να τα συνδυάσετε σε ένα ενιαίο ομαδικό σχήμα χρησιμοποιώντας τη βιβλιοθήκη Aspose.Words για .NET.
@@ -209,8 +205,3 @@ class Program
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

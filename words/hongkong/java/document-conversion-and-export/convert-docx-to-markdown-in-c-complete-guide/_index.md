@@ -50,10 +50,6 @@ title: Docx to markdown c# – 開發人員完整指南
 url: /zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx 轉 markdown c# – 開發人員完整指南
 
 如果您需要 **convert docx to markdown c#** 並且保持每張圖片在正確位置，本指南將示範如何使用 Aspose.Words 完成。您將學會如何從 DOCX 檔案匯出圖片、控制圖片資料夾結構，以及在產生的 markdown 中變更圖片路徑。此逐步範例適用於 .NET 6+ 主控台應用程式，僅需 Aspose.Words NuGet 套件。
@@ -244,9 +240,3 @@ A：此範例已在 Aspose.Words 22.12 及之後的版本測試。API 自 22.5
 - [使用 Java 儲存 Word 圖片並將 Docx 轉換為 Markdown](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [將 Docx 轉換為 Markdown 並匯出數學方程式為 LaTeX](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [在將 Docx 轉換為 Markdown 時上傳圖片至 CDN 完整版](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

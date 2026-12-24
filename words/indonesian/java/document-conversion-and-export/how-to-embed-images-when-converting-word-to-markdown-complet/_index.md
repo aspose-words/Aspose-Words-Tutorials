@@ -25,10 +25,6 @@ title: Cara Menyisipkan Gambar Saat Mengonversi Word ke Markdown – Panduan Len
 url: /id/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Gambar Saat Mengonversi Word ke Markdown – Panduan Lengkap
 
 Pernah bertanya-tanya **cara menyematkan gambar** dalam file Markdown yang Anda hasilkan dari dokumen Word? Mungkin Anda sudah mencoba ekspor cepat, hanya untuk berakhir dengan sekumpulan file gambar yang terputus dan tautan yang rusak. Itu adalah masalah umum—terutama ketika Anda membutuhkan satu file `.md` yang portabel untuk dimasukkan ke generator situs statis atau README GitHub.
@@ -244,8 +240,3 @@ public class WordToMarkdownWithEmbeddedImages {
 Tentu saja. `ResourceSavingCallback` yang sama bekerja untuk `HtmlSaveOptions`. Cukup ganti kelas opsi dan pertahankan logika Base64.
 
 ##
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

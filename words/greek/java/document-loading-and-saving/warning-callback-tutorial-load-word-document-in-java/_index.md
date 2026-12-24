@@ -22,10 +22,6 @@ title: Οδηγός προειδοποίησης callback – Φόρτωση ε�
 url: /el/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # warning callback tutorial – Load Word Document in Java
 
 Ποτέ προσπαθήσατε να φορτώσετε ένα αρχείο **.docx** σε Java μόνο για να δείτε μια ακατανόητη προειδοποίηση για ελλιπείς γραμματοσειρές; Δεν είστε μόνοι. Σε αυτό το **warning callback tutorial**, θα περάσουμε βήμα‑βήμα από ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα που όχι μόνο φορτώνει ένα έγγραφο Word αλλά και συλλαμβάνει προειδοποιήσεις αντικατάστασης γραμματοσειρών ώστε να μπορείτε να αντιδράτε προγραμματιστικά.
@@ -243,8 +239,3 @@ public class WordLoader {
 ### Got Questions?
 
 Μη διστάσετε να αφήσετε ένα σχόλιο παρακάτω ή να με ping στο GitHub. Καλό coding, και εύχομαι τα έγγραφά σας να εμφανίζονται πάντα με τις γραμματοσειρές που περιμένετε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

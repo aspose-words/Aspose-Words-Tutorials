@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera tabeller och layouter i dokument
-
 
 ## Introduktion
 
@@ -129,14 +122,3 @@ För djupgående dokumentation och ytterligare resurser, besök Aspose.Words fö
 ## Slutsats
 
 den här omfattande guiden har vi utforskat alla detaljer kring att hantera tabeller och layouter i dokument med Aspose.Words för Java. Från grundläggande tabellskapande till avancerad layoutmanipulation har du nu kunskapen och källkodsexemplen för att förbättra dina dokumentbehandlingsmöjligheter. Kom ihåg att effektiv dokumentlayout är avgörande för att skapa professionellt utseende dokument, och Aspose.Words ger dig verktygen för att uppnå just det.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

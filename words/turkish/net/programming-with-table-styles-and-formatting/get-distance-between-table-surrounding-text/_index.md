@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metni Çevreleyen Tablo Arasındaki Mesafeyi Alın
 
 ## giriiş
@@ -104,14 +98,3 @@ Visual Studio'daki NuGet Paket Yöneticisi aracılığıyla Aspose.Words for .NE
 
 ### Aspose.Words tarafından desteklenen belge türlerinde herhangi bir sınırlama var mı?
 Aspose.Words, DOCX, DOC, PDF, HTML ve daha fazlası dahil olmak üzere çok çeşitli belge biçimlerini destekler. [belgeleme](https://reference.aspose.com/words/net/) Desteklenen formatların tam listesi için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

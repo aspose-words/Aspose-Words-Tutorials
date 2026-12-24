@@ -48,10 +48,6 @@ title: ส่งออกไฟล์ docx เป็น txt ด้วย Java �
 url: /th/java/document-conversion-and-export/export-docx-to-txt-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก docx เป็น txt ด้วย Java – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **export docx to txt** แต่กังวลว่าจะสูญเสียอักขระพิเศษหรือไม่? คุณไม่ได้เป็นคนเดียว เมื่อคุณแปลงเอกสาร Word เป็นไฟล์ plain‑text สัญลักษณ์ Unicode ตาราง และแม้กระทั่งการจัดรูปแบบง่าย ๆ ก็อาจหายไปเหมือนกับเวทมนตร์  
@@ -229,8 +225,3 @@ public class BatchExport {
 - [แปลง Docx เป็น Txt](/words/english/net/basic-conversions/docx-to-txt/)
 - [aspose word to pdf – แปลง DOCX เป็น PDF ด้วย Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

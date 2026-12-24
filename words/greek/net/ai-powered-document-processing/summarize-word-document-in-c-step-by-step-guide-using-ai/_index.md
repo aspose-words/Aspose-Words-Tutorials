@@ -57,10 +57,6 @@ title: Σύνοψη εγγράφου Word σε C# – βήμα‑βήμα οδη
 url: /el/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύνοψη εγγράφου Word σε C# – βήμα‑βήμα οδηγός με χρήση AI
 
 Αν χρειάζεστε να **συνοψίσετε περιεχόμενο εγγράφου word** προγραμματιστικά, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα μάθετε να **φορτώνετε αρχείο docx**, να καλέσετε τη **λειτουργία AI summarize**, και να δημιουργήσετε μια **γρήγορη σύνοψη word** που μπορείτε να εμφανίσετε ή να αποθηκεύσετε.
@@ -289,8 +285,3 @@ dotnet run
 - [Φόρτωση με κωδικοποίηση σε έγγραφο Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Φόρτωση κρυπτογραφημένου σε έγγραφο Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Χρήση προσωρινού φακέλου σε έγγραφο Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

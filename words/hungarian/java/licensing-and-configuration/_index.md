@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencelés és konfiguráció
 
 A Java dokumentumfeldolgozás birodalmában az Aspose.Words egy lenyűgöző eszközkészlet. Akár tapasztalt fejlesztő vagy, akár csak most ismerkedsz a Java programozás világával, az Aspose.Words licencelésének és konfigurációjának árnyalatainak megértése kulcsfontosságú. Ez a cikk átfogó útmutatót nyújt az Aspose.Words Java-alapú licenceléséhez és konfigurálásához, biztosítva, hogy zökkenőmentesen kihasználhasd a benne rejlő összes lehetőséget.
@@ -51,13 +45,3 @@ Tanuld meg lépésről lépésre, hogyan igényelhetsz licencet az Aspose.Words 
 
 ### [DocumentConfig létrehozása Java-ban – Hiányzó betűtípusok nyomon követése az Aspose.Words segítségével](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 Ismerje meg, hogyan hozhat létre DocumentConfig objektumot Java-ban, és követheti a hiányzó betűtípusokat az Aspose.Words használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

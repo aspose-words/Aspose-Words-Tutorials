@@ -78,23 +78,11 @@ og_description: Přidejte sekundární osu X do čárového grafu Word a naform�
 og_image_alt: Průvodce ukazující, jak přidat sekundární osu X do čárového grafu Word a naformátovat její popisky tak, aby zobrazovaly jednotky v tisících pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování sekundární osy X a nastavení zobrazovacích jednotek na tisíce v čárových grafech Word pomocí Aspose.Words pro .NET
 Tento tutoriál vás provede vytvořením dokumentu Word, který obsahuje čárový graf, přidáním sekundární osy X a nastavením této osy tak, aby zobrazovala hodnoty v tisících. Také se naučíte, jak použít vlastní číselný formát na popisky sekundární osy, což vám poskytne přesnou kontrolu nad tím, jak jsou data prezentována. Postupujte podle kroků a zlepšete čitelnost víceosých grafů ve svých Word zprávách.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -134,12 +122,3 @@ A: Ne – kód formátu se použije pouze na osu, kterou upravujete (`secondaryG
 
 **Q: Co se stane, pokud zapomenu vymazat demonstrační sérii pomocí `lineChart.Series.Clear();`?**  
 A: Graf bude obsahovat výchozí demonstrační sérii vedle těch, které přidáte, což může vést k nadbytečným čarám a nesouladu kategorií; vymazání kolekce zajistí, že se zobrazí pouze zamýšlená data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

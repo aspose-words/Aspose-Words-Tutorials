@@ -31,10 +31,6 @@ title: 以程式方式建立 Word 文件並在 Java 中加入形狀
 url: /zh-hant/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中以程式方式建立 Word 文件並加入形狀
 
 如果您需要 **以程式方式建立 Word 文件**，本教學將一步步示範如何完成、加入形狀，並在 Word 中隱藏該物件。無論您是在建構報表產生器或自動化合約系統，都能在短短幾分鐘內取得完整、可直接執行的解決方案。
@@ -198,7 +194,6 @@ Document created successfully.
 
 祝開發順利，盡情自動化您的 Word 文件吧！
 
-
 ## 接下來您應該學習什麼？
 
 以下教學與本指南所示技術密切相關，提供完整的程式碼範例與逐步說明，協助您掌握更多 API 功能並探索其他實作方式。
@@ -206,8 +201,3 @@ Document created successfully.
 - [How to create blank word document with Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

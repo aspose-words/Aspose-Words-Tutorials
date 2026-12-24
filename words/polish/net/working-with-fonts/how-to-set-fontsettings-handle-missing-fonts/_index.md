@@ -28,10 +28,6 @@ title: Jak ustawić FontSettings – Obsługa brakujących czcionek
 url: /pl/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić FontSettings – Obsługa brakujących czcionek
 
 Zastanawiałeś się kiedyś **jak ustawić FontSettings** podczas pracy z Aspose.Words i nagle natrafiłeś na dokument, który odwołuje się do czcionki, której nie masz zainstalowanej? To częsty problem, szczególnie przy przetwarzaniu plików dostarczonych przez klienta na serwerze, który ma tylko minimalny zestaw czcionek. Dobra wiadomość? Możesz wykrywać te braki i **obsługiwać brakujące czcionki** bez awarii aplikacji czy generowania nieestetycznych PDF‑ów.
@@ -205,8 +201,3 @@ Masz pytania o przypadki brzegowe, np. obsługę skryptów od prawej do lewej lu
 ## What Should You Learn Next?
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

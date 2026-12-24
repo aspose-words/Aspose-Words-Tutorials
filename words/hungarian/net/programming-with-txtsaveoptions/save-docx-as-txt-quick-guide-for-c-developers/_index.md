@@ -23,10 +23,6 @@ title: docx mentése txt formátumba – Gyors útmutató C# fejlesztőknek
 url: /hu/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése txt‑ként – Teljes C# útmutató
 
 Valaha szükséged volt **docx mentése txt‑ként**, de nem tudtad, hogyan tartsd meg az egyenleteket érintetlenül? Nem vagy egyedül. Sok automatizálási folyamatban **Word konvertálása txt‑re** szükséges a matematikai jelölés megőrzése mellett, és a szokásos másol‑beillesztés trükk már nem elegendő.  
@@ -176,8 +172,3 @@ Mi a következő?
 Nyugodtan kísérletezz a `TxtSaveOptions` beállításaival, hogy finomhangold a kódolást, sortöréseket vagy akár egyedi határolókat. Ha problémába ütközöl, az Aspose közösségi fórumok jó helyek a segítségkéréshez.
 
 Boldog kódolást, és legyenek a szöveg exportjaid tiszták, az egyenleteid pedig gyönyörűen megjelenítve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

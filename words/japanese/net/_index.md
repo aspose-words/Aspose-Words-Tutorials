@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET ビジュアルチュートリアル
  
 Aspose.Words for .NET は、開発者が.NET アプリケーションにおけるドキュメント操作を最大限に活用できるよう設計された、豊富なビジュアルチュートリアルライブラリを提供しています。Aspose を初めてお使いになる方にも、スキルアップを目指す方にも、これらのステップバイステップのチュートリアルは、Word 文書の作成と編集から他の形式への変換まで、様々なトピックを網羅しています。ビジュアルガイドは、複雑なプロセスをシンプルで分かりやすい手順に分解することで、理解を容易にします。各チュートリアルを通して、プロジェクトにおけるドキュメント管理の効率的な実装に必要な知識を習得できます。
  
 Aspose.Words for .NET のビジュアルチュートリアルでは、画像、表、フォームフィールドの挿入、様々なソースからのライセンスの適用など、幅広いユースケースを網羅しています。これらのチュートリアルに従うことで、Word 文書作成タスクを自動化し、アプリケーションにシームレスに統合する方法を迅速に習得できます。各チュートリアルは実践的な学習を提供するように設計されており、理論の理解だけでなく、実践的な経験を積むことができます。明確な手順とビジュアルデモンストレーションを備えたこれらのチュートリアルは、ドキュメント処理能力を強化したい開発者にとって貴重なリソースとなります。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET のドキュメント ビルダーを使用してコンテンツを追加する ](./add-content-using-document-builder/)
 Document Builder クラスを使用して、プログラムによって Word 文書にテキスト、表、画像、その他の要素を挿入する方法を学習します。
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="Aspose.Words を使用して表を含む Word 文書を作成する" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="Aspose.Words で複数ページの Word 文書を作成する" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title=".NET でフローティング画像付きの Word 文書を作成する" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title=".NET で水平線付きの Word 文書を作成する" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="Word文書にインライン画像を挿入する" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title="Aspose.Words for .NET で Word 文書を作成する" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title=".NET で目次付きの Word 文書を作成する" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET での表スタイルと書式設定の操作](./working-with-table-styles-and-formatting/)
 境界線、スタイル、セルの余白の設定など、Word 文書で表を作成、書式設定、カスタマイズする方法を説明します。
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="Word で表にアウトライン罫線を適用する" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="Word文書で行の書式を適用する" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title="Word for .NET で表の罫線を変更する" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="Aspose.Words で Word にスタイル付き表を作成する" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="Aspose.Words でパディング付きの Word 表セルを作成する" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title=".NET 用 Word 文書でスタイル付き表を作成する" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="表の罫線と網掛け付きのWord文書を作成する" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="Word文書で表を作成して書式設定する" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="Aspose.Words を使用して Word で書式設定された表を作成する" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="Wordで表にタイトルと説明を追加する" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET によるドキュメントの書式設定](./document-styling/)
 段落、リスト、ドキュメント要素にさまざまな書式設定オプションを適用して、Word ファイルの見た目の魅力を高める方法を理解します。
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="Aspose.Words で段落に罫線と網掛けを適用する" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="Aspose.Words で Word 文書を作成し、スタイルを設定する" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="Aspose.Words で Word に多階層リストを作成する" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="段落の書式設定" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET でのグラフの操作](./working-with-charts/)
 Word 文書内に棒グラフ、折れ線グラフ、散布図などのさまざまな種類のグラフを挿入してカスタマイズする方法を学習します。
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="グラフ付きのドキュメントを作成する" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="Wordで折れ線グラフを作成する" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="Word文書に面グラフを挿入する" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="Wordにバブルチャートを挿入する" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="Word に縦棒グラフを挿入する" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="単語散布図を作成する" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="Word にシンプルな縦棒グラフを挿入する" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET でのフォントの操作](./font-styling/)
 Word 文書のフォント スタイル、行間隔、強調記号、その他のタイポグラフィ設定など、フォント関連の機能について説明します。
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="Wordでフォント書式を設定する" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="Word文書のフォント行間隔を取得する" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="Word文書に強調マークを設定する" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET でのフォームフィールドの操作](./working-with-form-fields/)
 Word 文書内にテキスト入力、ドロップダウン リスト、チェック ボックスなどのフォーム フィールドを挿入して管理する方法を説明します。
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="Word文書にコンボボックスフォームフィールドを挿入する" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET でのヘッダーとフッターの操作](./header-footer-formatting/)
 画像、ページ番号、テキストの追加など、ヘッダーとフッターを作成および操作する方法を学習します。
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="ヘッダーとフッター付きのWord文書を作成する" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="Word文書のヘッダーに画像を挿入する" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET でのセクションの操作](./document-sections/)
 さまざまなヘッダー、フッター、書式設定スタイルを許可しながら、ドキュメントをセクションに構造化する方法を理解します。
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="Word文書に新しいセクションを追加する" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="Word文書にコンテンツを追加または追加する" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET での図形の操作](./working-with-shapes/)
 Word 文書に、グループ化された図形や定義済みの描画など、さまざまな図形を挿入して操作する方法を説明します。
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="Word文書でグループ図形を作成する" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="Word文書に図形を挿入する" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET で透かしを操作する](./working-with-watermark)
 ブランディングやセキュリティ目的で Word 文書にテキストや画像の透かしを追加する方法を学びます。
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="Word文書にテキスト透かしを追加する" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## チュートリアル
 タイトル | 説明 |
@@ -233,13 +104,3 @@ Word 文書に、グループ化された図形や定義済みの描画など、
 | [Txtsaveoptions によるワード処理](./programming-with-txtsaveoptions/) Aspose.Words for .NET でテキストファイルの保存オプションを使ってプログラミングする方法を学びましょう。ステップバイステップのチュートリアルと C# のサンプルコードで、エンコードの指定、テキストの書式設定、改行の管理など、さまざまな方法を学習できます。 |  
 | [基本的な変換](./basic-conversions/) Aspose.Words for .NET を使った基本的な変換方法を学習します。Word 文書を PDF、HTML、RTF などの他の形式に簡単に変換できます。 |  
 | [ファイルフォーマットによるワード処理](./programming-with-fileformat/) Aspose.Words for .NET でファイル形式を操作する方法を学びましょう。チュートリアルでは、ファイル形式の検出や形式間の変換など、さまざまな機能の使い方を詳しく説明します。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

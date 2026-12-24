@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام خيارات وإعدادات المستند في Aspose.Words لـ Java
-
 
 ## مقدمة حول استخدام خيارات وإعدادات المستند في Aspose.Words لـ Java
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 تلعب لغات التحرير دورًا حيويًا في معالجة المستندات. باستخدام Aspose.Words لـ Java، يمكنك ضبط لغات التحرير وتخصيصها لتناسب احتياجات مستندك اللغوية.
 
-
 ## خاتمة
 
 في هذا الدليل، تعمقنا في خيارات وإعدادات المستندات المتنوعة المتاحة في Aspose.Words لجافا. من التحسين وعرض الأخطاء إلى خيارات تنظيف الأنماط والعرض، توفر هذه المكتبة القوية إمكانيات شاملة لإدارة مستنداتك وتخصيصها.
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

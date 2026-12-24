@@ -55,10 +55,6 @@ title: วิธีสร้างการควบคุมเนื้อห�
 url: /th/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Content Control ใน C# ด้วย Aspose.Words
 
 หากคุณต้องการ **วิธีสร้าง content control** ในเอกสาร Word อย่างโปรแกรมเมติก คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เรียนรู้วิธีเพิ่ม SDT ตั้งค่า placeholder เขียนข้อความเริ่มต้น และแทรก plain‑text control — ทั้งหมดนี้ด้วย Aspose.Words for .NET
@@ -223,8 +219,3 @@ Happy coding!
 - [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

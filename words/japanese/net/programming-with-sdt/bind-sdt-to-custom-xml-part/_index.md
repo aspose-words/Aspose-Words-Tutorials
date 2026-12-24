@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SDT をカスタム XML パーツにバインドする
 
 ## 導入
@@ -119,14 +113,3 @@ XMLデータを更新するには、 `CustomXmlPart` オブジェクトを作成
 
 ### Aspose.Words for .NET に関する詳細なドキュメントはどこで入手できますか?
 Aspose.Words for .NET に関する包括的なドキュメントは以下から参照できます。 [Aspose.Words ドキュメント](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將字體匯出為 Base 64
 
 ## 介紹
@@ -86,7 +80,6 @@ Document doc = new Document(dataDir + "Rendering.docx");
 
 要將字體匯出為 Base64，我們需要配置 `HtmlSaveOptions`。
 
-
 建立一個實例 `HtmlSaveOptions` 並設定 `ExportFontsAsBase64` 財產 `true`：
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## 步驟 4：將文件儲存為 HTML
 
 最後，讓我們儲存已配置選項的文件。
-
 
 使用 `Save` 方法 `Document` 儲存文件的類別：
 
@@ -126,15 +118,3 @@ Base64 是一種將二進位資料（如字體）編碼為文字格式的方法�
 
 ### Aspose.Words for .NET 可以免費使用嗎？
 Aspose.Words for .NET 是一個商業函式庫。不過，您可以從 [Aspose 版本](https://releases.aspose.com/) 頁。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

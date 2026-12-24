@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Sınırsız Düzenlenebilir Bölgeler
 
 ## giriiş
@@ -140,15 +134,3 @@ Hayır, belge düzeyinde koruma, tüm belge için tek bir parola uygular.
 
 ### Aspose.Words için lisans başvurusunu nasıl yapabilirim?
 Bir lisansı bir dosyadan veya akıştan yükleyerek uygulayabilirsiniz. Ayrıntılı adımlar için belgelere bakın.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

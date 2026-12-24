@@ -11,12 +11,6 @@ url: /hu/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az irányt és töltsünk be szövegfájlokat az Aspose.Words for Java-val
 
 ## Bevezetés a szövegfájlok betöltésébe az Aspose.Words for Java-val
@@ -242,11 +236,3 @@ Most már rendelkezik egy teljes eszközkészlettel a **txt fájlok betöltésé
 **Utolsó frissítés:** 2025-12-27  
 **Tesztelt verzió:** Aspose.Words for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

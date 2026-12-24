@@ -24,10 +24,6 @@ title: Dokumentum mentése TXT-ként – DOCX konvertálása szöveggé LaTeX-sz
 url: /hu/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése TXT-ként – DOCX konvertálása szöveggé LaTeX-szel
 
 Valaha szükséged volt már arra, hogy **save document as txt**, de nem tudtad, hogyan tartsd meg a matematikát érintetlenül? Nem vagy egyedül. Sok projektben – gondolj adat‑tudományi csővezetékekre vagy statikus‑weboldal generátorokra – szeretnél egy egyszerű szöveges verziót egy Word fájlból, és azt is, hogy a képletek túléljék a konverziót.  
@@ -225,8 +221,3 @@ Futtasd a programot, nyisd meg az `output.txt`-et, és látni fogod az eredeti t
 ## Következtetés
 
 Most bemutattuk, hogyan **save document as txt**, **convert docx to txt**, és **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

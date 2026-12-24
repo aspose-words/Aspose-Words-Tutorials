@@ -23,10 +23,6 @@ title: Simpan Dokumen sebagai TXT – Ekspor Matematika Word ke LaTeX dengan Asp
 url: /id/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen sebagai TXT – Ekspor Math Word ke LaTeX dengan Aspose.Words
 
 Pernah perlu **menyimpan dokumen sebagai txt** tetapi khawatir persamaan Office Math Anda akan menjadi berantakan? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan saat mencoba *mengonversi Word ke txt* dan tetap menjaga persamaan tetap terbaca. Kabar baiknya? Dengan Aspose.Words for Python Anda dapat mengekspor persamaan tersebut sebagai LaTeX bersih, sehingga file teks yang dihasilkan ramah manusia dan siap diproses lebih lanjut.
@@ -197,8 +193,3 @@ Ada pertanyaan lebih lanjut tentang *cara mengekspor math* dari format lain, ata
 ![Saving a Word document as a TXT file with LaTeX math export](https://example.com/images/save-doc-txt-latex.png "Image showing the output.txt file with LaTeX equations after conversion – save document as txt")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

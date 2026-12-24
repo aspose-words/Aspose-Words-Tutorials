@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeleri Birleştirme ve Kopyalama
-
 
 ## giriiş
 
@@ -157,14 +150,3 @@ Kesinlikle! Aspose.Words, klonlanmış belgelere özel stil ve biçimlendirme uy
 ### Aspose.Words for Java için daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Aspose.Words for Java için kapsamlı dokümanları ve ek kaynakları şu adreste bulabilirsiniz: [Burada](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: วิธีเพิ่มปุ่มในเอกสาร Word – 
 url: /th/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มปุ่มในเอกสาร Word – คำแนะนำเต็มของ Aspose.Words
 
 เคยสงสัย **วิธีเพิ่มปุ่มในเอกสาร Word** โดยไม่ต้องเปิด UI และคลิกหลายครั้งหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากต้องการฝังคอนโทรลแบบโต้ตอบโดยโปรแกรม—เช่นปุ่ม “Submit” ในเทมเพลตที่ผู้ใช้ปลายทางจะกรอกในภายหลัง ข่าวดีคือ? ด้วย Aspose.Words for Java คุณทำได้ในไม่กี่บรรทัด
@@ -238,8 +234,3 @@ public class AddButtonExample {
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [แทรกรูปภาพแบบ Inline ในเอกสาร Word โดยใช้ Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

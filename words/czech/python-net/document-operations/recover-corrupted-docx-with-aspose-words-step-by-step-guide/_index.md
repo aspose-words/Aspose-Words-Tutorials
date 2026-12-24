@@ -35,10 +35,6 @@ title: Obnovení poškozeného souboru docx pomocí Aspose.Words – krok za kro
 url: /cs/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovit poškozený docx pomocí Aspose.Words – krok za krokem průvodce
 
 Pokud potřebujete **obnovit poškozené docx** soubory, tento tutoriál vám přesně ukáže, jak to provést pomocí Aspose.Words pro .NET. Ať už byl dokument poškozen během přenosu, uložen z nestabilního editoru nebo oříznut při havárii, můžete soubor bezpečně otevřít a nechat knihovnu pokusit se o automatické opravy.
@@ -268,8 +264,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [jak obnovit docx – nastavit režim obnovy a otevřít poškozené soubory Word](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [obnovit poškozený docx pomocí Aspose.Words – nastavit režim obnovy a možnosti načítání](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

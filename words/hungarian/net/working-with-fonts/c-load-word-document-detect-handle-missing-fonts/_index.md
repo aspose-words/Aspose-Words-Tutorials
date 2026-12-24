@@ -24,10 +24,6 @@ title: c# Word dokumentum betöltése – hiányzó betűtípusok felismerése �
 url: /hu/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Hiányzó betűkészletek észlelése és kezelése
 
 Volt már, hogy **c# load word document** feladatot kellett megoldani, és azon tűnődött, hogy minden betűkészlet helyesen jelenik‑e meg? Nem vagy egyedül. A hiányzó betűkészletek csendes bűnözők, amelyek egy tökéletesen formázott jelentést összekuszálhatnak.
@@ -206,8 +202,3 @@ Következő lépések, amiket érdemes felfedezni:
 - **Integráció ASP.NET Core‑dal:** API‑végpont kiépítése, amely Word‑fájlt fogad, lefuttatja a detektálási rutint, és JSON‑jelentést ad vissza.
 
 Próbálja ki ezeket az ötleteket, és Ön lesz a csapat megbízható dokumentum‑renderelési szakértője. Boldog kódolást, és legyenek mindig megtalálhatóak a betűkészletek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

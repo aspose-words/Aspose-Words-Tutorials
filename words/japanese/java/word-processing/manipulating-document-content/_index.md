@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # クリーンアップ、フィールド、XML データを使用したドキュメント コンテンツの操作
 
 ## 導入
@@ -147,14 +141,3 @@ doc.save("cleaned_document.docx");
 ### Aspose.Words for Java は、XML データを使用した動的ドキュメントの生成に適していますか?
 
 はい、Aspose.Words for JavaはXMLデータを使った動的なドキュメント生成に最適です。XMLデータをテンプレートにバインドし、パーソナライズされたドキュメントを作成するための強力な機能を備えています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

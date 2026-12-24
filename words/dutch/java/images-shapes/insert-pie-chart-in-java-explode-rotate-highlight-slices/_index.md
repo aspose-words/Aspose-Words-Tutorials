@@ -37,10 +37,6 @@ title: Taartdiagram invoegen in Java – Exploderen, roteren & segmenten markere
 url: /nl/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pie chart invoegen in Java – Exploderen, roteren & segmenten markeren
 
 Heb je ooit een **pie chart invoegen** nodig gehad in een Java‑rapport maar wist je niet hoe je een enkel segment kunt laten uitsteken? Je bent niet de enige. Of je nu een dashboard bouwt, een factuur genereert, of gewoon enquête‑resultaten visualiseert, een goed gestyled pie chart kan ruwe cijfers omzetten in direct begrijpelijke inzichten.
@@ -223,8 +219,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een kolomgrafiek te maken met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Scatter‑grafiek invoegen](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Area‑grafiek invoegen](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

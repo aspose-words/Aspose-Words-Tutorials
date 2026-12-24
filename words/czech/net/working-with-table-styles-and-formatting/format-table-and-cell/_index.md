@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte dokument Word s vlastními ohraničeními tabulek a stínováním
 
 Tento příklad ukazuje, jak pomocí Aspose.Words pro .NET vytvořit dokument aplikace Word, který obsahuje tabulku s přizpůsobenými styly ohraničení a stínování pro buňky. Naučíte se inicializovat dokument, nastavit ohraničení tabulky, použít barvy pozadí na jednotlivé buňky a uložit dokument ve formátu DOCX.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 1. Stáhněte si Aspose.Words pro .NET: Navštivte [Webové stránky Aspose](https://www.aspose.com) a stáhněte si nejnovější verzi Aspose.Words pro .NET.
 2. Přidat odkaz: Ve vašem projektu .NET přidejte odkaz na soubor Aspose.Words DLL.
@@ -43,12 +31,3 @@ Tento příklad ukazuje, jak pomocí Aspose.Words pro .NET vytvořit dokument ap
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

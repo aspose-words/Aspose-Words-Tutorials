@@ -38,10 +38,6 @@ title: Πώς να αρχικοποιήσετε το DocumentBuilder για νέ
 url: /el/java/using-document-elements/how-to-initialize-documentbuilder-for-new-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αρχικοποιήσετε το DocumentBuilder για νέο έγγραφο χρησιμοποιώντας το Aspose.Words
 
 Αν χρειάζεστε να **initialize DocumentBuilder for new document** σε ένα έργο Java, αυτό το tutorial σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να δημιουργήσετε ένα κενό αρχείο Word, να προσθέσετε ένα κουμπί ActiveX command button και να αποθηκεύσετε το αποτέλεσμα — όλα με ένα ενιαίο, αυτόνομο δείγμα κώδικα.
@@ -208,8 +204,3 @@ Document saved to output/ActiveXButton.docx
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας το DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Πώς να αποθηκεύσετε ένα έγγραφο ως PDF με το Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Προσθήκη υδατογραφήματος σε έγγραφο χρησιμοποιώντας το Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος διαγραφής περιεχομένων
 
 ## Εισαγωγή
@@ -117,15 +111,3 @@ Install-Package Aspose.Words
 ### Πού μπορώ να βρω την τεκμηρίωση για το Aspose.Words;
 
 Η τεκμηρίωση είναι διαθέσιμη [εδώ](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

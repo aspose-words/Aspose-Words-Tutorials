@@ -7,12 +7,7 @@ weight: 12
 url: /el/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ευφυΐα εγγράφων
-
 
 Το Document Intelligence είναι ένα πεδίο αιχμής που αξιοποιεί την τεχνητή νοημοσύνη και τη μηχανική μάθηση για την εξαγωγή πληροφοριών από έγγραφα. Το Aspose.Words for Python προσφέρει ολοκληρωμένα σεμινάρια σχετικά με την ευφυΐα εγγράφων, δίνοντας τη δυνατότητα στους προγραμματιστές να ξεκλειδώσουν την κρυφή αξία στα έγγραφά τους.
 
@@ -31,9 +26,3 @@ url: /el/python-net/document-intelligence/
 ## Εκμάθηση Ευφυΐας Εγγράφων Python
 ### [Ευφυΐα Κύριου Εγγράφου](./master-document-intelligence/)
 Κύρια ευφυΐα εγγράφων με το Aspose.Words για Python. Αυτοματοποιήστε τις ροές εργασίας, αναλύστε δεδομένα και επεξεργάζεστε έγγραφα αποτελεσματικά. Ξεκινήστε τώρα!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

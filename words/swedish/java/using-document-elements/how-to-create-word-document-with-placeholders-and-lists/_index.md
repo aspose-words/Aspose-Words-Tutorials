@@ -61,10 +61,6 @@ title: Hur man skapar ett Word‑dokument med platshållare och listor
 url: /sv/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar Word-dokument med platshållare och listor
 
 Om du behöver **skapa Word-dokument** programatiskt, visar den här guiden exakt hur. Vi går igenom **att sätta platshållartext**, **lägga till listobjekt**, och **hur man använder SDT** (Structured Document Tag) kontroller med Aspose.Words för .NET.
@@ -229,8 +225,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 - [Skapa Word-dokument med Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Skapa Word-dokument med sidhuvud och sidfot med Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Skapa stiliserad tabell i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat PDF yang Aksesibel dengan C# – Tutorial Aksesibilitas PDF
 url: /id/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Aksesibel di C# – Tutorial Aksesibilitas PDF
 
 Pernah bertanya-tanya bagaimana cara **membuat PDF yang aksesibel** langsung dari aplikasi C# Anda? Anda bukan satu-satunya—para pengembang di seluruh dunia bergegas untuk memenuhi standar PDF/UA‑2 tanpa harus menggaruk kepala.  
@@ -201,8 +197,3 @@ Menjalankan kode ini menghasilkan `Accessible.pdf` yang sepenuhnya ditandai, sia
 ## Kesimpulan
 
 Anda kini memiliki resep lengkap, dari awal hingga akhir, untuk **membuat PDF yang aksesibel** di C#. Dengan menginstal Aspose.PDF, mengkonfigurasi `PdfSaveOptions` dengan `PdfCompliance.PdfUa2`, dan mengekspor hasilnya, Anda telah belajar cara **menandai PDF untuk aksesibilitas**, **mengekspor
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: تمكين وضع الاسترداد – استعادة مستند Word �
 url: /ar/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين وضع الاسترداد – استعادة مستند Word تالف
 
 هل حاولت يوماً فتح **docx تالف** ورأيت نافذة الخطأ تُحدّق فيك؟ إنه أمر محبط، خاصةً عندما يحتوي الملف على أسابيع من العمل. لحسن الحظ، توفر لك Aspose.Words طريقة *لتمكين وضع الاسترداد* حتى تتمكن من محاولة إنقاذ المحتوى دون الحاجة إلى النسخ واللصق اليدوي.
@@ -244,8 +240,3 @@ Recovered document saved to: C:\Temp\recovered.docx
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

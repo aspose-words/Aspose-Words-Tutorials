@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés HTML-mentési opciókkal
 
 Az Aspose.Words for .NET egy hatékony függvénykönyvtár Word dokumentumok .NET alkalmazásokban történő kezeléséhez és létrehozásához. Az Aspose.Words for .NET referenciaoldalán található oktatóanyagok értékes forrást biztosítanak azoknak a fejlesztőknek, akik szeretnék elsajátítani a függvénykönyvtár használatát és teljes mértékben kihasználni annak funkcióit.
@@ -33,14 +27,3 @@ Akár Word dokumentumokat szeretne HTML-be konvertálni webes megjelenítéshez,
 | [Cid URL-ek exportálása Mhtml erőforrásokhoz](./export-cid-urls-for-mhtml-resources/) | Tanulja meg, hogyan exportálhatja MHTML erőforrások Cid URL-jeit az Aspose.Words for .NET használatával ebben a lépésről lépésre szóló útmutatóban. Tökéletes minden szintű fejlesztő számára. |
 | [Betűtípusok neveinek feloldása](./resolve-font-names/) Ismerje meg, hogyan oldhatja fel a betűtípusneveket Word-dokumentumokban HTML-be konvertáláskor az Aspose.Words for .NET használatával. Lépésről lépésre útmutató részletes magyarázatokkal. |
 | [Szövegbeviteli űrlapmező exportálása szövegként](./export-text-input-form-field-as-text/) | Tanulja meg, hogyan exportálhat szövegbeviteli űrlapmezőket egyszerű szövegként az Aspose.Words for .NET használatával ebből az átfogó, lépésről lépésre szóló útmutatóból. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

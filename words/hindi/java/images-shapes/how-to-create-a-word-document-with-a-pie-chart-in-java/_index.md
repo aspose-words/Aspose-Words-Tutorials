@@ -52,10 +52,6 @@ title: जावा में पाई चार्ट के साथ वर�
 url: /hi/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में पाई चार्ट के साथ Word दस्तावेज़ कैसे बनाएं
 
 यदि आपको **Word दस्तावेज़** बनाना है जो डेटा को विज़ुअलाइज़ करे, तो यह गाइड Aspose.Words for Java के साथ इसे करने का तरीका दिखाता है। आप पाई चार्ट डालना, एक स्लाइस को एक्सप्लोड करना, चार्ट को घुमाना, और अंत में **Word फ़ाइल** जेनरेट करना सीखेंगे जिसे आप Microsoft Word में खोल सकते हैं।
@@ -215,17 +211,10 @@ chart.getSeries().get(0).getPoints().get(0).getFormat().getFill().setForeColor(C
 
 अगला, संबंधित विषयों का अन्वेषण करें जैसे **डेटाबेस से पाई चार्ट डेटा बनाना**, डेटा लेबल जोड़ना, या चार्ट को इमेज के रूप में एक्सपोर्ट करना। विभिन्न चार्ट टाइप (बार, लाइन, डोनट) के साथ प्रयोग करें ताकि आपका Word‑ऑटोमेशन टूलकिट विस्तृत हो सके।
 
-
 ## अब आपको क्या सीखना चाहिए?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

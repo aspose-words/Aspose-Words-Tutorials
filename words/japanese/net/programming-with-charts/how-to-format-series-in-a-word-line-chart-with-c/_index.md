@@ -33,10 +33,6 @@ title: C#でWordの折れ線グラフの系列をフォーマットする方法
 url: /ja/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用した Word ラインチャートの系列の書式設定方法
 
 Word ラインチャートで**系列の書式設定**が必要な場合、このガイドは完全な実行可能ソリューションを提供します。**Word ドキュメントの作成**、**ラインチャートの挿入**、そして Y 値への**カスタム数値書式の適用**を Aspose.Words for .NET を使って確認できます。
@@ -177,8 +173,3 @@ class Program
 - [Aspose.Words for .NET を使用して Word にラインチャートを作成する](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Word 文書に列チャートを挿入する](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Word 文書にエリアチャートを挿入する | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

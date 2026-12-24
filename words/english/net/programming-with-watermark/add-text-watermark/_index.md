@@ -69,23 +69,11 @@ og_description: See how to auto‑apply a red diagonal watermark to each Word do
 og_image_alt: Guide showing how to add a red diagonal text watermark to Word documents using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Red Diagonal Text Watermark to Word Documents Using Aspose.Words
 This tutorial demonstrates how to automatically embed a red diagonal text watermark into each Word document created during a batch report generation. Using Aspose.Words for .NET's Document and DocumentBuilder classes, the watermark is applied programmatically as the files are produced, ensuring every document carries the same branding or confidentiality notice without manual effort.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: The snippet creates a fresh **Document** instance, but you can open any exist
 
 **Q: How can I use a custom RGB color for the watermark instead of the predefined **Color.Red**?**  
 A: Assign a custom color with **Color.FromArgb(red, green, blue)** to the **Color** property of **TextWatermarkOptions**, e.g., `Color = Color.FromArgb(128, 0, 128)` for purple.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

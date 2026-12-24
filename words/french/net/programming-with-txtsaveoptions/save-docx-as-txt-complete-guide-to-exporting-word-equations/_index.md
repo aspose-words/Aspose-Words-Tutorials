@@ -26,10 +26,6 @@ title: Enregistrer le docx au format txt – Guide complet pour exporter les éq
 url: /fr/net/programming-with-txtsaveoptions/save-docx-as-txt-complete-guide-to-exporting-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer docx en txt – Exporter les équations Word vers LaTeX
 
 Vous avez déjà eu besoin de **sauvegarder un docx en txt** mais vous craigniez de perdre les belles formules qui se trouvent dans votre fichier Word ? Vous n'êtes pas seul. Dans de nombreux flux de travail scientifiques, la version texte brut d’un document est indispensable, tout en souhaitant que les équations restent sous forme de balisage LaTeX propre.  
@@ -241,8 +237,3 @@ Prêt pour le prochain défi ? Essayez d’enchaîner ce flux avec un généra
 Si vous rencontrez le moindre problème, laissez un commentaire ci‑dessous. Bon codage, et profitez de la simplicité de transformer les équations Word en LaTeX propre ! 
 
 ![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

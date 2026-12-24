@@ -21,10 +21,6 @@ title: 破損したWord文書の復元 – 完全C#ガイド
 url: /ja/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損した Word 文書の復元 – 完全 C# ガイド
 
 破損した **Word 文書を復元** しようとして、壁のようなエラーにぶつかったことはありませんか？ あなたは一人ではありません。多くのプロジェクトで、.docx が最も必要なときに壊れて現れ、通常の「ファイルが読めません」メッセージは行き止まりのように感じられます。 良いニュースは、Aspose.Words が **破損した docx を開く** 組み込み機能を提供していることです。
@@ -239,8 +235,3 @@ Aspose.Words を使って **破損した Word 文書を復元** するために�
 特定の破損パターンに関する質問がありますか？ コメントで教えてください。ハッピーコーディング！
 
 ![破損した Word 文書の復元プロセス](/images/recover-corrupted-word-document.png "ロードから修復済みファイルの保存までの破損した Word 文書フローを示す図")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

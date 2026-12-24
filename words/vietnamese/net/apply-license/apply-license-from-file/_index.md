@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Giấy phép Từ Tệp
 
 ## Giới thiệu
@@ -106,14 +100,3 @@ Bạn có thể xin giấy phép tạm thời từ [Trang web Aspose](https://pu
 
 ### Tệp giấy phép có dành riêng cho từng máy không?  
 Không, tệp giấy phép không bị ràng buộc với một máy cụ thể. Bạn có thể sử dụng nó trên bất kỳ máy nào miễn là nằm trong các điều khoản của thỏa thuận cấp phép.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

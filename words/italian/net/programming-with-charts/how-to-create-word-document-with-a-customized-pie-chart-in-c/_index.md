@@ -37,10 +37,6 @@ title: Come creare un documento Word con un grafico a torta personalizzato in C#
 url: /it/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un documento Word con un grafico a torta personalizzato in C#
 
 Se hai bisogno di **create word document** programmaticamente, questo tutorial ti mostra come **insert pie chart** e personalizzare le sue etichette dei dati usando Aspose.Words per .NET. Imparerai anche come **generate word file** che contiene un grafico completamente stilizzato, coprendo tutto, dalla configurazione del progetto al salvataggio del documento finale.
@@ -170,8 +166,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

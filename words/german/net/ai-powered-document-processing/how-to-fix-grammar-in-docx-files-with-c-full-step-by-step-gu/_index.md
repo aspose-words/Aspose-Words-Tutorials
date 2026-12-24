@@ -24,10 +24,6 @@ title: Wie man Grammatik in DOCX‑Dateien mit C# korrigiert – Vollständige S
 url: /de/net/ai-powered-document-processing/how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Grammatik in DOCX-Dateien mit C# korrigiert – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Grammatik** in einem Word-Dokument korrigiert, ohne Word selbst zu öffnen? Sie sind nicht allein. Viele Entwickler müssen das Korrekturlesen für Berichte, Verträge oder massenhaft erzeugte Briefe automatisieren, und dies manuell zu tun, widerspricht dem Zweck der Automatisierung.  
@@ -259,8 +255,3 @@ Führen Sie das Programm (`dotnet run`) aus und beobachten Sie, wie die Konsole 
 Sie haben nun ein solides, durchgängiges Beispiel für **how to fix grammar** in einer DOCX‑Datei mit C#. Durch das Laden des Dokuments, **run grammar checker**, **inspect grammar issues**, Anwenden von **c# grammar correction** und schließlich das Speichern des Ergebnisses können Sie das Korrekturlesen für jede .NET‑Anwendung automatisieren.  
 
 Probieren Sie es aus, passen Sie das KI‑Modell an oder integrieren Sie den Code in einen größeren Dokument‑Generierungs‑Service – Ihr automatisierter Editor ist einsatzbereit. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar; happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

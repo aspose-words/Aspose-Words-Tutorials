@@ -45,10 +45,6 @@ title: Ký tài liệu Word trong Java với Aspose.Words – Hướng dẫn to�
 url: /vi/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ký tài liệu Word trong Java với Aspose.Words – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **sign word document** nhưng không chắc làm sao thực hiện trong Java? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, bạn phải chứng minh tính toàn vẹn của tài liệu, và việc thực hiện tự động giúp tiết kiệm hàng giờ công việc thủ công. 
@@ -234,8 +230,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Ký tài liệu Word](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Aspose.Words Java: Hướng dẫn toàn diện về xử lý tài liệu Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose Word 轉 PDF – Chuyển DOCX sang PDF trong Java](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

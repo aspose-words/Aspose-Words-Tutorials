@@ -22,10 +22,6 @@ title: C#에서 사각형 모양 만들기 및 그림자 추가 방법
 url: /ko/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사각형 모양 만들기 및 그림자 추가 방법
 
 Word 문서에서 **사각형 모양 만들기**가 필요했지만 미묘한 드롭‑쉐도우를 어떻게 적용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고서나 브랜딩 상황에서 부드럽고 반투명한 그림자가 있는 간단한 사각형은 레이아웃을 손쉽게 세련되게 만들어 줍니다.
@@ -160,8 +156,3 @@ rect.Left = 72; // 1 inch from the left margin
 블러 반경, 색상, 투명도를 자유롭게 조정해 디자인 언어에 딱 맞는 그림자를 만들어 보세요. API는 관대하며, 콘솔 앱을 다시 실행하면 변경 사항이 즉시 반영됩니다.
 
 행복한 코딩 되시고, 문서에 언제나 깊이감 있는 터치를 더하시길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

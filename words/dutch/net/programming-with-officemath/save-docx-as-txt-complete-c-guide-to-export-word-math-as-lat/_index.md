@@ -24,10 +24,6 @@ title: Docx opslaan als txt – Complete C#‑gids voor het exporteren van Word�
 url: /nl/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx als txt – Complete C#‑gids voor het exporteren van Word‑wiskunde naar LaTeX
 
 Heb je ooit **docx als txt moeten opslaan** maar ook die vervelende vergelijkingen intact willen houden? Je bent niet de enige. In veel projecten—of je nu een doorzoekbaar archief bouwt, een machine‑learning‑pipeline voedt, of gewoon snel een platte‑tekst‑dump nodig hebt—het verliezen van wiskundesymbolen is een echte pijn.  
@@ -183,8 +179,3 @@ Onthoud:
 Voel je vrij om te experimenteren: probeer te exporteren naar Markdown (`.md`) door de bestandsextensie te wijzigen en `TxtSaveOptions` aan te passen, of combineer deze aanpak met PDF‑generatie voor een dual‑output‑workflow. De mogelijkheden zijn eindeloos, en Aspose.Words doet het zware werk zodat jij je kunt richten op je applicatielogica.
 
 Heb je vragen over het omgaan met tabellen, afbeeldingen, of aangepaste vergelijkingsnummering? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

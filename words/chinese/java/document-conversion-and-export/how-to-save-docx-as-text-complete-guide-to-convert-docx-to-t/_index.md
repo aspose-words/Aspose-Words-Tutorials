@@ -21,10 +21,6 @@ title: 如何将 DOCX 保存为文本——完整指南：将 DOCX 转换为 TXT
 url: /zh/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何保存 DOCX – 将 DOCX 转换为 TXT 并导出数学公式的完整指南
 
 是否曾经想过 **how to save docx**（如何保存 docx）为干净、可搜索的文本文件而不丢失嵌入的公式？也许您需要将内容输入搜索索引、机器学习流水线，或只是想快速获取 Word 文档的纯文本。根据我的经验，最简单的办法是使用一个专门的库，它能够处理 Office Math 对象并提供导出为 LaTeX 的选项。  
@@ -222,8 +218,3 @@ A: 将核心逻辑包装在 `foreach (string file in Directory.GetFiles(folder, 
 3. 研究 Aspose.Words 的 `SaveFormat` 枚举，以便在其他编码（UTF‑8、UTF‑16）下 **convert docx to txt**。
 
 有问题或遇到难以处理的 DOCX 文件？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

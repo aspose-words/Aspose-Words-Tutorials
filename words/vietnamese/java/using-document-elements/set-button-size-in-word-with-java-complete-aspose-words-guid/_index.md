@@ -55,10 +55,6 @@ title: Đặt kích thước nút trong Word bằng Java – Hướng dẫn đ�
 url: /vi/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Kích Thước Nút trong Word bằng Java – Hướng Dẫn Toàn Diện Aspose.Words
 
 Bạn đã bao giờ tự hỏi làm thế nào để **đặt kích thước nút** bên trong một tệp Word mà không cần mở giao diện người dùng chưa? Bạn không phải là người duy nhất. Khi bạn cần tạo một tài liệu điền form một cách nhanh chóng—ví dụ, một gói chào mừng nhân viên mới với nút “Submit”—việc thực hiện bằng mã sẽ tiết kiệm hàng giờ công việc thủ công.
@@ -230,8 +226,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

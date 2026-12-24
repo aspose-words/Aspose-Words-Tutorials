@@ -33,10 +33,6 @@ title: كيفية إضافة ظل إلى الشكل في مستند Word باس�
 url: /ar/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ظل إلى الشكل في مستند Word باستخدام Python
 
 إذا كنت بحاجة إلى **إضافة ظل إلى الشكل** في مستند Word، فإن هذا الدليل يوضح لك حلاً كاملاً قابلاً للتنفيذ. سترى كيفية إنشاء ملف Word، وإدراج شكل مستطيل، وتطبيق ظل شفاف بنسبة 30 % — كل ذلك باستخدام مكتبة Aspose.Words for Python.
@@ -194,8 +190,3 @@ if __name__ == "__main__":
 - [كيفية إنشاء شكل مستطيل في مستند Word باستخدام Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [إضافة ظل إلى الشكل في Python – دليل Aspose.Words الكامل](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [إنشاء مستند Word فارغ وإضافة ظل إلى الشكل – دليل Python كامل](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

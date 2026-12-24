@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA modul klónozása Word dokumentumból
-
 
 ## Bevezetés
 
@@ -135,14 +128,3 @@ A Word dokumentumokban található VBA-t gyakran használják ismétlődő felad
 
 ### Hol tudom megvásárolni az Aspose.Words .NET-hez készült verzióját?  
 Az Aspose.Words for .NET programot a következő címről vásárolhatja meg: [Aspose.Purchase](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

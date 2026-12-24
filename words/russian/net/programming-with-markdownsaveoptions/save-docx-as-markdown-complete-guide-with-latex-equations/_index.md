@@ -54,10 +54,6 @@ title: Сохранить docx в markdown – Полное руководс
 url: /ru/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как markdown – Полное руководство с уравнениями LaTeX
 
 Задумывались ли вы когда‑нибудь, как **сохранить docx как markdown** без потери математических формул? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужен чистый файл Markdown, который всё ещё поддерживает уравнения OfficeMath. В этом руководстве мы пройдём простое решение, которое **конвертирует docx в markdown**, сохраняет уравнения в виде LaTeX и работает с любым проектом .NET.
@@ -193,8 +189,3 @@ foreach (var file in files)
 
 - [Конвертировать docx в markdown – Экспорт уравнений в LaTeX с Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Сохранить изображения Word – Конвертировать Word в Markdown с Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

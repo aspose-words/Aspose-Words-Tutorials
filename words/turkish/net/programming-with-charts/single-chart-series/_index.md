@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Grafikteki Tek Grafik Serisini Özelleştir
 
 ## giriiş
@@ -130,14 +124,3 @@ Kesinlikle! Aspose.Words çubuk, pasta ve dağılım grafikleri gibi çeşitli g
 
 ### Daha fazla dokümanı nerede bulabilirim?
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/words/net/) Daha detaylı rehberler ve örnekler için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

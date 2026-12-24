@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stílusmásolat törlése
 
 ## Bevezetés
@@ -126,14 +120,3 @@ Részletes dokumentációt találhat [itt](https://reference.aspose.com/words/ne
 
 ### Van ingyenes próbaverzió az Aspose.Words for .NET-hez?
 Igen, letölthetsz egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

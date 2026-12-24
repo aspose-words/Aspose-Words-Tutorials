@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng đường viền phác thảo
 
 ## Giới thiệu
@@ -138,14 +132,3 @@ Chắc chắn rồi! Bạn có thể sử dụng bất kỳ màu nào có sẵn 
 
 ### Làm thế nào để căn giữa bảng theo chiều ngang?  
 Các `table.Alignment = TableAlignment.Center;` dòng trong mã sẽ căn giữa bảng theo chiều ngang trên trang.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

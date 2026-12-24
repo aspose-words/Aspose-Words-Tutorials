@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ों में आकृतियाँ और ग्राफ़िक्स प्रस्तुत करना
 
 ## परिचय
@@ -173,14 +167,3 @@ shape.setFillColor(Color.GREEN);
 ### मैं आकृतियों को एक विशिष्ट क्रम में कैसे व्यवस्थित कर सकता हूँ?
 
 आप Z-ऑर्डर प्रॉपर्टी का उपयोग करके आकृतियों के क्रम को नियंत्रित कर सकते हैं। `ZOrder` आकृतियों के ढेर में किसी आकृति की स्थिति निर्धारित करने के लिए उसका गुण। कम मान पीछे भेजे जाते हैं, जबकि उच्च मान सामने लाए जाते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

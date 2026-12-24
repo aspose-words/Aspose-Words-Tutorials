@@ -56,10 +56,6 @@ title: Shrňte Word dokument v C# – krok za krokem průvodce s AI
 url: /cs/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shrňte Word dokument v C# – krok‑za‑krokem průvodce s využitím AI
 
 Pokud potřebujete **shrňte Word dokument** programově, tento tutoriál vám přesně ukáže, jak na to. Naučíte se **načíst docx soubor**, zavolat **ai feature summarize** a vytvořit **rychlé shrnutí Wordu**, které můžete zobrazit nebo uložit.
@@ -288,8 +284,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načíst s kódováním ve Word dokumentu](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Načíst šifrovaný ve Word dokumentu](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Použít dočasnou složku ve Word dokumentu](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

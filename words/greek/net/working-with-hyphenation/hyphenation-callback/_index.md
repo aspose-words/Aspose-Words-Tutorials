@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επανάκληση με συλλαβισμό
-
 
 ## Εισαγωγή
 
@@ -155,14 +148,3 @@ public class CustomHyphenationCallback : IHyphenationCallback
 
 ### Τι συμβαίνει εάν λείπει ένα λεξικό παύλας;
 Εάν λείπει ένα λεξικό, το `RequestDictionary` Η μέθοδος δημιουργεί μια εξαίρεση, την οποία μπορείτε να χειριστείτε για να ενημερώσετε τον χρήστη ή να παρέχετε μια εφεδρική λύση.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

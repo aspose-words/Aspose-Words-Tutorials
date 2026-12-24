@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avancerade sök- och ersättningstekniker i Word-dokument
-
 
 ## Introduktion till avancerade sök- och ersättningstekniker i Word-dokument
 
@@ -127,14 +120,3 @@ Ja, du kan använda jokertecken och reguljära uttryck för att utföra avancera
 ### Kan jag ersätta text samtidigt som jag håller reda på ändringarna?
 
 Ja, du kan spåra ändringar genom att använda `revision` funktion i Aspose.Words. Den låter dig hålla reda på alla ändringar som gjorts i dokumentet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

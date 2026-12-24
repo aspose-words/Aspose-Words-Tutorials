@@ -60,23 +60,11 @@ og_description: Aprenda a inserir uma marca d'água de texto inclinado com sua p
 og_image_alt: Guia que mostra como adicionar uma marca d'água de texto diagonal com fonte personalizada a um documento Word usando Aspose.Words para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar uma Marca d'Água de Texto Diagonal com Fonte Personalizada em um Documento Word usando Aspose.Words para .NET
 Este tutorial orienta você na criação de um novo documento Word, na configuração de uma marca d'água de texto diagonal com as configurações de fonte escolhidas, na aplicação dela via a API Document.Watermark.SetText e na gravação do resultado como um arquivo .docx. Ao final, você terá um documento profissionalmente marcado que exibe sua marca ou propriedade. O código passo a passo está pronto para ser copiado em qualquer projeto .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: O Word usará sua fonte padrão para a marca d'água, portanto o texto ainda 
 
 **Q: É possível adicionar uma marca d'água a um arquivo `.docx` existente em vez de criar um novo?**  
 A: Carregue o arquivo existente com `Document document = new Document(\"Existing.docx\");` depois configure `TextWatermarkOptions` e chame `document.Watermark.SetText` conforme mostrado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Récupérer un document Word corrompu avec Aspose.Words – Guide
 url: /fr/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupérer un document Word corrompu – Tutoriel complet Java
 
 Vous avez déjà eu besoin de **récupérer un document Word corrompu** et vous vous êtes demandé s’il existait un moyen fiable d’ouvrir un .docx endommagé sans tout perdre ? Vous n’êtes pas seul. Dans de nombreux projets réels, un utilisateur peut télécharger un fichier qui a été altéré pendant le transfert, ou un processus automatisé peut produire un document partiellement écrit. La bonne nouvelle ? Aspose.Words vous propose un mode de récupération intégré qui peut **ouvrir un fichier docx endommagé** et conserver autant de contenu que possible.
@@ -188,8 +184,3 @@ Nous venons de démontrer comment **récupérer des documents Word corrompus** e
 - Étendre la logique pour traiter par lots plusieurs fichiers corrompus dans un répertoire.  
 
 Expérimentez avec les différentes valeurs de `RecoveryMode`, consignez des diagnostics détaillés, et vous constaterez que même les fichiers Word les plus désordonnés peuvent souvent être sauvés. Bon codage, et que vos documents restent intacts !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Jak vytvořit docx obsahující ActiveX pomocí Javy a Aspose.Words
 url: /cs/java/using-document-elements/how-to-create-docx-containing-activex-with-java-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit docx obsahující ActiveX pomocí Javy a Aspose.Words
 
 Pokud potřebujete **vytvořit docx obsahující ActiveX**, tento průvodce vám ukáže kompletní řešení. Naučíte se, jak **vložit ActiveX tlačítko příkazu** do souboru Word pomocí Aspose.Words for Java a poté výsledek uložit jako .docx, který lze otevřít v Microsoft Word.
@@ -248,8 +244,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Používání OLE objektů a ActiveX ovládacích prvků v Aspose.Words pro Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Vytvoření obdélníkového tvaru ve Wordu s Aspose.Words – krok za krokem průvodce](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

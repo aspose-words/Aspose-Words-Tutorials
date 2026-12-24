@@ -35,10 +35,6 @@ title: Cómo agrupar formas en Word usando C# y Aspose.Words
 url: /es/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agrupar formas en Word usando C# y Aspose.Words
 
 Si necesitas **group shapes in Word** de forma programática, esta guía te muestra exactamente cómo hacerlo. Verás cómo añadir un rectángulo, añadir una elipse y luego combinarlos en una única forma grupal usando la biblioteca Aspose.Words para .NET.
@@ -208,8 +204,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

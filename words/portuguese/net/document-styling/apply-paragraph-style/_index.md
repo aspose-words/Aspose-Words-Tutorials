@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie e estilize um documento do Word no Aspose.Words
 Aspose.Words para .NET permite que desenvolvedores criem, modifiquem e estilizem documentos do Word programaticamente, sem esforço algum. Este exemplo demonstra uma maneira simples, porém poderosa, de criar um documento do Word, aplicar um estilo de parágrafo "Título" e salvá-lo no formato .docx. Seja para criar uma solução de automação de documentos ou apenas explorar os recursos do Aspose.Words, este guia é um ponto de partida perfeito. Siga os passos abaixo para começar a estilizar documentos no .NET!  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-paragraph-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação  
 1. Baixe Aspose.Words para .NET:  
    Obtenha a versão mais recente do [Página de download do Aspose.Words para .NET](https://releases.aspose.com/words/net/).  
@@ -37,12 +25,3 @@ Aspose.Words para .NET permite que desenvolvedores criem, modifiquem e estilizem
 ## Veja também
 [Documentação do Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word para referências .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 处理 Word 文档中的字段和数据
-
 
 Word 文档中的字段和数据操作可以显著增强文档自动化和数据呈现。在本指南中，我们将探索如何使用 Aspose.Words for Python API 处理字段和数据。从插入动态内容到提取数据，我们将介绍基本步骤以及代码示例。
 
@@ -135,14 +128,3 @@ doc.update_fields()
 ## 获取更多资源
 
 有关更多详细信息和代码示例，请访问 [Aspose.Words for Python API 参考](https://reference.aspose.com/words/python-net/)。要下载最新版本的库，请访问 [Aspose.Words for Python下载页面](https://releases。aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

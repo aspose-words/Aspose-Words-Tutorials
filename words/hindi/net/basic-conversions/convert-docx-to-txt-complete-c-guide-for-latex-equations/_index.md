@@ -51,10 +51,6 @@ title: DOCX को TXT में परिवर्तित करें – La
 url: /hi/net/basic-conversions/convert-docx-to-txt-complete-c-guide-for-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को TXT में बदलें – LaTeX समीकरणों के लिए पूर्ण C# गाइड
 
 क्या आपको कभी **DOCX को TXT में बदलने** की ज़रूरत पड़ी है लेकिन उन शानदार समीकरणों को खोने की चिंता रही है? आप अकेले नहीं हैं। कई व्यापार रिपोर्टों या शैक्षणिक पेपरों में समीकरण दस्तावेज़ का दिल होते हैं, और अक्सर डाउनस्ट्रीम प्रोसेसिंग के लिए प्लेन‑टेक्स्ट आउटपुट आवश्यक होता है।  
@@ -220,8 +216,3 @@ public class DocxToTxtConverter
 
 - [docx को txt के रूप में सहेजें – Word Math को LaTeX में निर्यात करें C# के साथ](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Document को TXT के रूप में सहेजें – DOCX को प्लेन टेक्स्ट में बदलने के लिए पूर्ण C# गाइड](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

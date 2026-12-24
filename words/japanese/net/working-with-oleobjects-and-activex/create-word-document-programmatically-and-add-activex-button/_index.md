@@ -49,10 +49,6 @@ title: Word文書をプログラムで作成し、ActiveXボタンを追加す�
 url: /ja/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プログラムでWord文書を作成し、ActiveXボタンを追加する
 
 If you need to **create word document programmatically**, this guide walks you through the entire process with Aspose.Words for .NET. You’ll also learn how to **add activex control word** elements and **insert activex command button** objects in a single, self‑contained example.
@@ -245,8 +241,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Words for .NET を使用して Word 文書にグループ シェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words を使用してヘッダーとフッター付きの Word 文書を作成する](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Aspose.Words を使用して Word 文書にインライン画像を挿入する](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

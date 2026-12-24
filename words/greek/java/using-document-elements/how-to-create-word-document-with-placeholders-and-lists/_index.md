@@ -62,10 +62,6 @@ title: Πώς να δημιουργήσετε έγγραφο Word με σύμβ�
 url: /el/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έγγραφο Word με σύμβολα κράτησης θέσης και λίστες
 
 Αν χρειάζεστε να **δημιουργήσετε έγγραφο Word** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα περάσουμε από **ορισμό κειμένου κράτησης θέσης**, **προσθήκη στοιχείων λίστας**, και **πώς να χρησιμοποιήσετε SDT** (Structured Document Tag) ελέγχους με το Aspose.Words for .NET.
@@ -230,8 +226,3 @@ namespace WordSdtDemo
 - [Δημιουργία εγγράφου Word με Aspose.Words για .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Δημιουργία εγγράφου Word με Κεφαλίδα και Υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Δημιουργία Στυλιζαρισμένου Πίνακα σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

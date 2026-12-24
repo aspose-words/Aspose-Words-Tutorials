@@ -7,12 +7,6 @@
 "weight": 1540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Word Chart API
 
 Hướng dẫn lập trình đồ họa Aspose.Words for .NET cung cấp một nguồn tài nguyên toàn diện để học cách tạo và thao tác đồ họa trong tài liệu Word của bạn. Hướng dẫn hướng dẫn bạn từng bước để thêm biểu đồ, tùy chỉnh giao diện, chỉnh sửa dữ liệu, v.v. Cho dù bạn là người mới bắt đầu hay nhà phát triển có kinh nghiệm, những hướng dẫn này sẽ giúp bạn nắm vững các tính năng đồ họa trong Aspose.Words.
@@ -22,33 +16,6 @@ Trong các hướng dẫn này, bạn sẽ học cách tạo các loại biểu 
 Với các hướng dẫn này, bạn sẽ có thể cải thiện tài liệu Word của mình bằng cách thêm đồ họa hấp dẫn và nhiều thông tin. Bạn sẽ học cách tận dụng các tính năng đồ họa nâng cao trong Aspose.Words cho .NET và tích hợp chúng hiệu quả vào các ứng dụng của bạn. Khám phá các hướng dẫn này để mở rộng kỹ năng đồ họa của bạn trong Aspose.Words.
 
  ## Hướng dẫn
-
-{{< tutorial-card link="./uniform-data-labels/" title="Đặt Nhãn Dữ liệu Đồng nhất trong Biểu đồ Cột bằng Aspose.Words for .NET" imgSrc="./uniform-data-labels/images/thumb.png" >}}
-
-{{< tutorial-card link="./resize-chart/" title="Thay đổi kích thước biểu đồ một cách tỷ lệ khi thay đổi kích thước trang trong Word bằng Aspose.Words for .NET" imgSrc="./resize-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-custom-chart/" title="Chèn Biểu Đồ Cột Tùy Chỉnh vào Tài Liệu Word bằng Aspose.Words for .NET" imgSrc="./insert-custom-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./hide-plot-border/" title="Ẩn viền vùng vẽ trong biểu đồ cột bằng Aspose.Words for .NET" imgSrc="./hide-plot-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./remove-chart-series/" title="Xóa một Chart Series khỏi Word Document bằng Aspose.Words for .NET" imgSrc="./remove-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-sample-column-chart/" title="Chèn biểu đồ cột mẫu vào tài liệu Word bằng Aspose.Words for .NET" imgSrc="./insert-sample-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-named-series/" title="Thêm một Chuỗi Dữ liệu Có Nhãn vào Biểu đồ Histogram trong Word bằng Aspose.Words for .NET" imgSrc="./add-named-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./validate-chart-data/" title="Xác thực Chuỗi Biểu đồ và Điểm Dữ liệu trong Tài liệu Word bằng Aspose.Words cho .NET" imgSrc="./validate-chart-data/images/thumb.png" >}}
-
-{{< tutorial-card link="./customize-x-axis-gridlines/" title="Tùy chỉnh các đường lưới trục X trong biểu đồ cột bằng Aspose.Words for .NET" imgSrc="./customize-x-axis-gridlines/images/thumb.png" >}}
-
-{{< tutorial-card link="./format-secondary-axis/" title="Định dạng Trục X Phụ và Đặt Đơn vị Hiển thị thành Hàng nghìn trong Biểu đồ Đường Word bằng Aspose.Words cho .NET" imgSrc="./format-secondary-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./update-chart-title/" title="Cập nhật tiêu đề biểu đồ và bật/tắt hiển thị legend trong Word bằng Aspose.Words for .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
-
-
-
-
-
 
 | Tiêu đề | Mô tả |
 | --- | --- |
@@ -81,13 +48,3 @@ Với các hướng dẫn này, bạn sẽ có thể cải thiện tài liệu W
 | [Cách thêm nhãn dữ liệu vào biểu đồ Word trong C# – hướng dẫn từng bước](./how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/) | Hướng dẫn chi tiết cách thêm nhãn dữ liệu vào biểu đồ Word bằng C# trong Aspose.Words. |
 | [Tùy chỉnh vị trí nhãn dữ liệu cho biểu đồ trong C#](./custom-data-label-placement-for-charts-in-c/) | Hướng dẫn cách tùy chỉnh vị trí nhãn dữ liệu cho biểu đồ trong C# bằng Aspose.Words cho .NET. |
 | [Cách định dạng chuỗi trong biểu đồ đường Word bằng C#](./how-to-format-series-in-a-word-line-chart-with-c/) | Hướng dẫn cách định dạng chuỗi dữ liệu trong biểu đồ đường của tài liệu Word bằng Aspose.Words cho .NET và C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

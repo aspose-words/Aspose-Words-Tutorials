@@ -60,10 +60,6 @@ title: Načíst markdown v Pythonu s Aspose.Words – kompletní průvodce
 url: /cs/python/document-conversion/load-markdown-python-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst markdown python pomocí Aspose.Words – kompletní průvodce
 
 Pokud potřebujete **load markdown python** soubory a převést je na dokumenty Word, tento tutoriál vám přesně ukáže, jak na to. Naučíte se načíst markdown soubor, nakonfigurovat načítač a **convert markdown to docx** během několika řádků kódu.
@@ -209,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Ovládněte možnosti načítání Markdown v Aspose.Words v Pythonu pro pokročilé zpracování dokumentů](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Jak exportovat LaTeX z Wordu: Převést DOCX na Markdown a uložit jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

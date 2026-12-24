@@ -23,10 +23,6 @@ title: Docx naar PDF converteren met C# – Stapsgewijze handleiding
 url: /nl/net/basic-conversions/convert-docx-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer docx naar pdf met C# – Complete programmeerhandleiding
 
 Heb je ooit **docx naar pdf moeten converteren** maar wist je niet welke API‑aanroep het doet? Je bent niet de enige—ontwikkelaars vragen constant: “hoe sla ik een Word‑document op als PDF zonder de lay-out te verliezen?”
@@ -203,8 +199,3 @@ Samengevat hebben we een eenvoudige, productie‑klare methode getoond om **docx
 Probeer het, pas de opties aan naar jouw behoeften, en je hebt snel een betrouwbare PDF‑conversietool in je gereedschapskist. Heb je een eigen twist geprobeerd? Laat een reactie achter—kennis delen maakt de community sterker.
 
 Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

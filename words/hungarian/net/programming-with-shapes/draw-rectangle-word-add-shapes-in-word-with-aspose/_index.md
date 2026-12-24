@@ -36,10 +36,6 @@ title: Téglalap rajzolása Wordben – Alakzatok hozzáadása Wordben az Aspose
 url: /hu/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Teljes útmutató a formák hozzáadásához a Wordben
 
 Gondoltad már, hogyan **draw rectangle word** dokumentumokat hozhatsz létre anélkül, hogy minden alkalommal megnyitnád a felhasználói felületet? Nem vagy egyedül. Sok fejlesztőnek kell gyorsan Word‑fájlokat generálnia, és a legegyszerűbb módja, ha egy könyvtár veszi át a nehéz munkát. Ebben a tutorialban pontosan megmutatjuk, **hogyan adjunk hozzá formákat** – konkrétan egy téglalapot és egy vonalat – az Aspose.Words for .NET segítségével, és a *draw rectangle word* kifejezésre fókuszálunk, hogy ne tévedj el.
@@ -210,8 +206,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

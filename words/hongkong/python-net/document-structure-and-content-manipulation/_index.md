@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文檔結構和內容操作
-
 
 ## Aspose.Words教學中的文件結構與內容操作簡介
 
@@ -70,13 +63,3 @@
 使用 Aspose.Words Python 增強文件視覺效果！逐步了解如何在 Word 文件中建立和自訂文字方塊。提昇文件的內容版面、格式和樣式，使其更具吸引力。
 ### [使用 Word 文件中的 VBA 巨集解鎖高級自動化](./document-vba-macros/)
 使用 Aspose.Words Python API 和 VBA 巨集解鎖 Word 文件中的進階自動化。透過原始程式碼和常見問題逐步學習。立即提高生產力。訪問 [連結]。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

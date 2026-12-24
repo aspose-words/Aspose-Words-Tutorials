@@ -55,10 +55,6 @@ title: Tìm các phông chữ thiếu trong Java với Aspose.Words – Hướng
 url: /vi/java/document-rendering/find-missing-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm Kiếm Phông chữ Thiếu trong Java với Aspose.Words – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tìm phông chữ thiếu** trong một tài liệu Word trước khi nó làm hỏng bố cục? Bạn không phải là người duy nhất—các nhà phát triển thường gặp phải việc thay thế phông chữ âm thầm khiến PDF hoặc báo cáo in ra bị hỏng. Tin tốt là Aspose.Words for Java cung cấp cho bạn một API chẩn đoán tích hợp giúp việc phát hiện những phông chữ thiếu trở nên dễ dàng.
@@ -197,8 +193,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Sử dụng Phông chữ trong Aspose.Words cho Java](/words/english/java/using-document-elements/using-fonts/)
 - [Ghi lại Cảnh báo Thay thế Phông chữ trong Java với Aspose.Words – Hướng Dẫn Toàn Diện](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Cách Phát hiện Phông chữ trong Aspose.Words – Xử lý Cảnh báo & Cài đặt](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

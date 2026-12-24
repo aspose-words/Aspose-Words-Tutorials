@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń wiersz według zakładki w dokumencie Word
 
 ## Wstęp
@@ -98,14 +92,3 @@ Tak, Aspose.Words for .NET udostępnia różne metody nawigacji i manipulowania 
 
 ### Czy ta metoda działa dla wszystkich typów dokumentów Word?
 Ta metoda działa dla dokumentów zgodnych z Aspose.Words dla .NET. Upewnij się, że format Twojego dokumentu jest obsługiwany.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

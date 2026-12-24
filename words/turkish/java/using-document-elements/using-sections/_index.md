@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Bölümleri Kullanma
 
-
 Java uygulamalarınızdaki bölümleri Aspose.Words kullanarak düzenlemek ve yönetmek istiyorsanız doğru yerdesiniz. Bu kapsamlı kılavuzda, sağlanan kaynak kodunu kullanarak sizi adım adım süreçte yönlendireceğiz.
-
 
 ## giriiş
 
@@ -127,15 +119,3 @@ Destek ve yardım için Aspose.Words for Java forumunu ziyaret edebilirsiniz [Bu
 Aspose.Words for Java için bir lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
 
 Bugün Aspose.Words for Java'yı kullanmaya başlayın ve belge işleme yeteneklerinizi geliştirin!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

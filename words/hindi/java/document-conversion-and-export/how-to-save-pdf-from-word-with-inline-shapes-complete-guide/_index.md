@@ -49,10 +49,6 @@ title: इन्लाइन शैप्स के साथ वर्ड स�
 url: /hi/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से Inline Shapes के साथ PDF कैसे सेव करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to save PDF** को Word फ़ाइल से फ्लोटिंग इमेज़ की लेआउट खोए बिना? आप अकेले नहीं हैं। कई रिपोर्टिंग या इनवॉइसिंग ऐप्स में, ये फ्लोटिंग शैप्स—जैसे टेक्स्ट बॉक्स, कॉलआउट्स, या सजावटी आइकॉन—सिर्फ “Save As PDF” पर क्लिक करने से अक्सर गलत जगह पर हो जाते हैं।  
@@ -243,8 +239,3 @@ public class InlineShapePdfExporter {
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words 掌握 Java 文件中的邊框自訂
 
 ## 介紹
@@ -170,13 +163,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/BorderCollection.RemoveAllBorders.docx");
 - [支援論壇](https://forum.aspose.com/c/words/10)
 
 快樂編碼，並享受使用 Aspose.Words for Java 創建精美邊框的文檔！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

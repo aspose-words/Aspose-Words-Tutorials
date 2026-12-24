@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 수정 사항 사용
-
 
 문서 작업을 하고 버전 관리를 구현해야 하는 Java 개발자라면 Aspose.Words for Java가 효과적인 버전 관리에 도움이 되는 강력한 도구 세트를 제공합니다. 이 튜토리얼에서는 Aspose.Words for Java에서 버전 관리를 단계별로 사용하는 방법을 안내해 드립니다. 
 
@@ -150,15 +143,3 @@ doc.save(outPath + "WorkingWithRevisions.AcceptRevisions.docx");
 질문이나 문제가 있으면 다음을 방문하세요. [Aspose.Words for Java 지원 포럼](https://forum.aspose.com/).
 
 지금 당장 Aspose.Words for Java를 시작하여 문서 관리 프로세스를 간소화하세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

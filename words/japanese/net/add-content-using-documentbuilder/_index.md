@@ -7,25 +7,12 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocumentBuilderを使用してコンテンツを追加する
-
 
 DocumentBuilderを使用したコンテンツの追加は、Aspose.Words for .NETライブラリのDocumentBuilderクラスを使用してWord文書にコンテンツを追加するプロセスを段階的に説明する包括的なリソースです。ステップバイステップのチュートリアルでは、段落の作成、テキストの挿入、テキストの書式設定、画像や表の追加などについて、詳細な手順、包括的なコード例、そして詳細な説明が提供されます。さらに、このリソースは、Aspose.Words for .NETを使用してWord文書の生成を自動化し、特定のニーズに合わせてカスタムコンテンツを簡単に追加したい開発者にとって不可欠です。
 
  ## チュートリアル
 タイトル | 説明 |
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Aspose.Words for .NET を使用して Word ドキュメントに水平ルール シェイプを挿入する" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Aspose.Words for .NET を使用して Word 文書に配置された HTML を挿入する" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | --- | --- |
 | [新しいWord文書を作成する](./create-new-document/) Aspose.Words for .NET を使ってWord文書を作成する方法を学びましょう。このステップバイステップガイドでは、手順を詳しく説明し、文書作成の自動化を簡単に実現します。 |
@@ -52,14 +39,3 @@ DocumentBuilderを使用したコンテンツの追加は、Aspose.Words for .NE
 | [Word文書内の表のセルに移動する](./move-to-table-cell/) Aspose.Words for .NET を使用して Word 文書内の表のセルに移動する方法について、この包括的なステップバイステップガイドで学習します。開発者に最適です。 |
 | [Word文書のブックマークの末尾に移動](./move-to-bookmark-end/) Aspose.Words for .NET を使用して、Word 文書内のブックマークの末尾に移動する方法について説明します。詳細なステップバイステップガイドに従って、正確なドキュメント操作を行ってください。 |
 | [Word文書の差し込みフィールドに移動](./move-to-merge-field/) Aspose.Words for .NET を使用して Word 文書内の差し込みフィールドへ移動する方法を、包括的なステップバイステップガイドで学習します。.NET 開発者に最適です。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

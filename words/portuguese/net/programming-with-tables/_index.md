@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de texto com tabelas
 
 Os tutoriais do Aspose.Words para .NET sobre Processamento de Texto com tabelas guiarão você pelos diversos recursos e técnicas para manipular tabelas em seus documentos do Word. Você aprenderá a criar, modificar e formatar tabelas, além de adicionar células, linhas e colunas dinamicamente. Esses tutoriais fornecerão instruções passo a passo detalhadas, exemplos de código claros e explicações para ajudá-lo a dominar a manipulação de tabelas no Aspose.Words para .NET.
@@ -48,13 +42,3 @@ Seguindo estes tutoriais, você poderá explorar ao máximo os recursos de manip
 | [Posição da mesa flutuante](./floating-table-position/) | Aprenda a controlar a posição flutuante de tabelas em documentos do Word usando o Aspose.Words para .NET com nosso guia detalhado passo a passo. |
 | [Definir posição horizontal ou vertical relativa](./set-relative-horizontal-or-vertical-position/) Aprenda como definir posições horizontais e verticais relativas para tabelas em documentos do Word usando o Aspose.Words para .NET com este guia passo a passo. |
 | [Ocultar linha em tabela com C# – Guia simples para remover linhas de tabela](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | Aprenda a ocultar linhas em tabelas de documentos do Word usando Aspose.Words para .NET com este guia passo a passo. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

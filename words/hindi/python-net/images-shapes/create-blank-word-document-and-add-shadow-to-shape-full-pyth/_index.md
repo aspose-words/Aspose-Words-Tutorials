@@ -59,10 +59,6 @@ title: खाली वर्ड दस्तावेज़ बनाएं औ
 url: /hi/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ब्लैंक वर्ड डॉक्यूमेंट बनाएं और शैडो जोड़ें – पूर्ण Python गाइड
 
 क्या आपको कभी **ब्लैंक वर्ड डॉक्यूमेंट** स्क्रैच से बनाना पड़ा और फिर किसी आकार को सूक्ष्म शैडो के साथ पॉप करना पड़ा? आप अकेले नहीं हैं। चाहे आप टेम्प्लेटिंग इंजन बना रहे हों या सिर्फ रिपोर्ट का प्रोटोटाइप बना रहे हों, आकार में शैडो जोड़ना आपके Word फ़ाइलों को प्रोफ़ेशनल लुक दे सकता है।
@@ -264,8 +260,3 @@ print(f"Document saved to {output_path}")
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लानेशन शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

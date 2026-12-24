@@ -34,10 +34,6 @@ title: C#'ta belge şablonu oluşturma ve verilerle doldurma
 url: /tr/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta belge şablonu oluşturma ve veri ile doldurma
 
 Eğer faturalar, sözleşmeler veya raporlar için yeniden kullanılabilecek **generate document template** dosyalarına ihtiyacınız varsa, bu kılavuz size tam olarak nasıl yapılacağını gösterir. **populate word template** yer tutucularını doldurmayı, gerçek değerlerle değiştirmeyi ve sonunda **fill docx template** dosyalarını programlı olarak doldurmayı öğreneceksiniz.
@@ -224,8 +220,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Word Belgesi - Metin Bul ve Değiştir](/words/english/net/find-and-replace-text/)
 - [Word Belgesi Oluştur](/words/english/java/word-processing/generate-word-document/)
 - [Bozuk DOCX Kurtar – Word Belgesini Aç ve Yükle](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

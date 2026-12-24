@@ -23,10 +23,6 @@ title: DOCXからLaTeXへエクスポートする方法 – ステップバイ�
 url: /ja/net/programming-with-txtsaveoptions/how-to-export-latex-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX から LaTeX をエクスポートする方法 – 完全 C# ガイド
 
 Word 文書から **LaTeX をエクスポートする方法** を、髪の毛を抜かずに知りたくなったことはありませんか？ あなただけではありません。多くの開発者が *.docx* ファイルから数式を取り出し、プレーンテキストのパイプラインに流し込む必要がありますが、従来のコピー＆ペースト方式はすぐに悪夢のようになります。
@@ -170,8 +166,3 @@ txtSaveOptions.OfficeMathExportMode = OfficeMathExportMode.Text;
 - Aspose.Words の **MailMerge** 機能を利用して多数の DOCX ファイルをプログラムで生成し、ここで示した手法でバッチ変換してみましょう。
 
 他に質問がありますか？ コメントを残して実験し、LaTeX の流れを楽しんでください！ コーディングを楽しんでね。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

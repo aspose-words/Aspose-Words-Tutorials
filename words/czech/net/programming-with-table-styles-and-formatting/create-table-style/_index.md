@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit styl tabulky
 
 ## Zavedení
@@ -115,14 +109,3 @@ Ano, styly tabulek si můžete přizpůsobit mnoha způsoby, včetně změny bar
 
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 Podrobnější dokumentaci naleznete [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

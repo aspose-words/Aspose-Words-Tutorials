@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Field Form Combo Box ke Dokumen Word dengan Aspose.Words
 Tutorial ini menunjukkan cara menggunakan DocumentBuilder dari Aspose.Words for .NET untuk membuat dokumen Word baru dan menyisipkan field formulir combo box yang diisi dengan item yang telah ditentukan. Dengan mengikuti kode langkah demi langkah, Anda akan melihat cara mengonfigurasi opsi combo box dan kemudian menyimpan dokumen untuk digunakan dalam formulir interaktif.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Ya—pindahkan kursor `DocumentBuilder` ke tempat yang diinginkan menggunakan
 
 **Q: Format file apa yang dibuat oleh kode ini dan apakah dapat dibuka di versi Word yang lebih lama?**
 A: Kode ini menyimpan file `.docx`, yang dapat dibuka oleh Word 2007 ke atas, serta aplikasi apa pun yang mendukung format OpenXML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

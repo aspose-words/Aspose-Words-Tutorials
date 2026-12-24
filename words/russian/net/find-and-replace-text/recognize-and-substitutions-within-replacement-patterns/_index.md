@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавание и замена в шаблонах замены
 
 ## Введение
@@ -120,15 +114,3 @@ Aspose.Words for .NET — мощная библиотека для работы 
 
 ### Как получить поддержку по Aspose.Words для .NET?
 Вы можете получить поддержку на форумах сообщества Aspose. [здесь](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

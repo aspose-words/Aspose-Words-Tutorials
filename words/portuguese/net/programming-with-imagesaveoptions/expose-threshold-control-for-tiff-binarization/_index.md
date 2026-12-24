@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controle de Limiar de Exposição para Binarização Tiff
 
 ## Introdução
@@ -107,15 +101,3 @@ Aspose.Words para .NET é uma biblioteca comercial, mas você pode obter uma ava
 
 ### Onde posso encontrar mais documentação?
 Você pode encontrar documentação abrangente para Aspose.Words para .NET no [Site Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

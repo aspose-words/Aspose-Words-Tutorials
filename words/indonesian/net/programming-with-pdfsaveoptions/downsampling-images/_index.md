@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kurangi Ukuran Dokumen PDF dengan Downsampling Gambar
 
 ## Perkenalan
@@ -96,14 +90,3 @@ Resolusi ideal bergantung pada kebutuhan spesifik Anda. Umumnya, 72 DPI digunaka
 
 ### Apakah Aspose.Words untuk .NET gratis?
 Aspose.Words untuk .NET adalah produk komersial, tetapi Anda dapat mengunduh uji coba gratis [Di Sini](https://releases.aspose.com/) atau melamar [lisensi sementara](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

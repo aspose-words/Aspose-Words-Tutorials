@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Jeda Halaman dalam Dokumen Word dengan Aspose.Words
 Dalam tutorial interaktif ini Anda akan belajar cara menambahkan jeda halaman secara programatis ke dokumen Word menggunakan Aspose.Words for .NET. Dengan membuat objek Document dan menggunakan DocumentBuilder, Anda dapat mengontrol di mana halaman baru dimulai, yang penting untuk memformat laporan, faktur, atau dokumen multi‑bagian apa pun. Ikuti contoh langkah demi langkah untuk melihat kode beraksi dan pratinjau file yang dihasilkan.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Jika dataDir tidak memiliki garis miring akhir, nama file akan digabungkan la
 
 **Q: Apakah saya dapat menggunakan kembali instance DocumentBuilder yang sama untuk menyisipkan beberapa jeda di seluruh dokumen?**
 A: Ya, DocumentBuilder yang sama dapat digunakan berulang kali; setiap panggilan ke InsertBreak menyisipkan jeda pada posisi kursor builder saat ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

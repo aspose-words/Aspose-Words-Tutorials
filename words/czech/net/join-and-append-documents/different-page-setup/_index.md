@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Různé nastavení stránky
 
 ## Zavedení
@@ -145,15 +139,3 @@ Ano, `ImportFormatMode.KeepSourceFormatting` Tato možnost zajišťuje zachován
 
 ### Kde mohu získat další pomoc s Aspose.Words?
 Podívejte se na [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/) nebo navštivte jejich [fórum podpory](https://forum.aspose.com/c/words/8) pro další pomoc.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

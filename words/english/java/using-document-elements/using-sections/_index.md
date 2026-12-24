@@ -7,18 +7,9 @@ weight: 23
 url: /java/using-document-elements/using-sections/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Sections in Aspose.Words for Java
 
-
 If you're looking to manipulate and manage sections in your Java applications using Aspose.Words, you've come to the right place. In this comprehensive guide, we will walk you through the process step by step, using the provided source code.
-
 
 ## Introduction
 
@@ -128,15 +119,3 @@ For support and assistance, you can visit the Aspose.Words for Java forum [here]
 You can purchase a license for Aspose.Words for Java [here](https://purchase.aspose.com/buy).
 
 Get started with Aspose.Words for Java today and enhance your document processing capabilities!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

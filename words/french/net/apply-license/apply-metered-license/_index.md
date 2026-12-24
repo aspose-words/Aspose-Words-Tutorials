@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Demander une licence mesurée
 
 ## Introduction
@@ -116,13 +110,3 @@ Si les clés sont incorrectes, la licence ne sera pas appliquée et votre applic
 
 ### Comment puis-je vérifier que la licence mesurée est appliquée correctement ?
 Vous pouvez vérifier la licence mesurée en effectuant n'importe quelle opération sur un document Word (comme l'impression du nombre de pages) et en vous assurant qu'elle s'exécute sans erreurs de licence.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

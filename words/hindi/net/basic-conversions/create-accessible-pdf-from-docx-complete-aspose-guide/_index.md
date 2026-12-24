@@ -25,10 +25,6 @@ title: DOCX से सुलभ PDF बनाएं – पूर्ण Aspose �
 url: /hi/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX से सुलभ PDF बनाएं – पूर्ण Aspose गाइड
 
 क्या आपको कभी Word दस्तावेज़ से **सुलभ PDF** बनाने की ज़रूरत पड़ी लेकिन सेटिंग्स के बारे में अनिश्चित रहे? आप अकेले नहीं हैं। एक्सेसिबिलिटी सिर्फ एक ट्रेंड शब्द नहीं है; यह कई उद्योगों के लिए कानूनी और नैतिक आवश्यकता है। अच्छी खबर? Aspose.Words के साथ आप `.docx` को कुछ ही C# लाइनों में PDF/UA‑2‑अनुपालन फ़ाइल में बदल सकते हैं।
@@ -206,8 +202,3 @@ foreach (var file in docxFiles)
 ![सुलभ PDF उदाहरण, Adobe Acrobat में PDF/UA‑2 टैग ट्री दिखाते हुए](accessible-pdf-example.png){: .align-center alt="सुलभ pdf उदाहरण"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

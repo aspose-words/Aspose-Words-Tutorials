@@ -22,10 +22,6 @@ title: 사용자 정의 이미지 폴더 – Aspose.Words로 Word를 Markdown으
 url: /ko/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 커스텀 이미지 폴더 – Aspose.Words로 Word를 Markdown으로 변환
 
 Ever wondered how to **custom image folder** your Word‑to‑Markdown conversion so the pictures end up exactly where you want them? You’re not alone. Many developers hit a wall when the default Aspose.Words behavior scatters images in the same folder as the Markdown file, making project cleanup a nightmare.  
@@ -261,8 +257,3 @@ Here is an image:
 ---
 
 *다음 도전에 준비되셨나요?* Hugo나 MkDocs와 같은 정적 사이트 생성기와 이 변환을 연결해 문서 작업 흐름을 자동화해 보세요. 혹은 Aspose.Words의 **HTML** 및 **PDF** 익스포터를 활용해 다중 포맷 출판을 탐색해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

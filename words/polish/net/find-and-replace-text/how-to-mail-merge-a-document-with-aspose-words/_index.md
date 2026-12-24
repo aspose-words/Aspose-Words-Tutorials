@@ -52,10 +52,6 @@ title: Jak wykonać scalanie korespondencji dokumentu przy użyciu Aspose.Words
 url: /pl/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać scalanie korespondencji dokumentu z Aspose.Words
 
 Jeśli potrzebujesz **jak wykonać scalanie korespondencji** danych w szablonie Word, ten przewodnik pokaże Ci kompletną, end‑to‑end rozwiązanie. Nauczysz się, jak tworzyć scalone pliki dokumentów, zastępować masowe znaczniki oraz dzielić duży plik DOCX według nagłówków — wszystko przy użyciu Aspose.Words LowCode API.
@@ -258,8 +254,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zastąpić znaczniki w plikach docx przy użyciu Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [Jak wykonać scalanie korespondencji i konwersję DOCX do PDF w C# – Kompletny przewodnik Aspose](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Jak scalić wiele plików DOCX przy użyciu Aspose.Words dla Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

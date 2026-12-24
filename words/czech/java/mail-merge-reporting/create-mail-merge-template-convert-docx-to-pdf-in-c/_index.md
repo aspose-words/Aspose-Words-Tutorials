@@ -52,10 +52,6 @@ title: Vytvořte šablonu hromadné korespondence a převod DOCX na PDF v C#
 url: /cs/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte šablonu hromadné korespondence a převod DOCX do PDF v C#
 
 Už jste se někdy zamýšleli, jak **create mail merge template** bez strávení hodin laděním maker ve Wordu? Nejste v tom sami. V tomto tutoriálu si projdeme tvorbu znovupoužitelné šablony hromadné korespondence, převod souboru DOCX do PDF a dokonce zpracování celé složky dokumentů najednou – vše pomocí knihovny LowCode v C#.
@@ -225,13 +221,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 Spojením všech částí získáte minimální `Program.cs`, který demonstruje celý workflow od tvorby šablony až po hromadnou generaci PDF:
 
-
-
 ## Další související tutoriály
 
 - [Vytvořte přístupný PDF – krok za krokem pro shodu s PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

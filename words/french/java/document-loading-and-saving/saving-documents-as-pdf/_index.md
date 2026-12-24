@@ -10,12 +10,6 @@ url: /fr/java/document-loading-and-saving/saving-documents-as-pdf/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un document au format pdf avec Aspose.Words pour Java
 
 Dans ce tutoriel complet, vous découvrirez **comment enregistrer un document au format pdf** en utilisant la puissante bibliothèque Aspose.Words pour Java. Que vous construisiez un moteur de reporting, un système de facturation automatisé, ou que vous ayez simplement besoin d’archiver des fichiers Word au format PDF, ce guide vous accompagne pas à pas — de la conversion de base à l’ajustement fin du rendu PDF avec des options avancées.
@@ -198,11 +192,3 @@ Pour améliorer la qualité des images, activez l’interpolation d’image en d
 **Dernière mise à jour :** 2025-12-24  
 **Testé avec :** Aspose.Words pour Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

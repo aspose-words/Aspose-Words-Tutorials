@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 重命名合并字段
 
 ## 介绍
@@ -112,14 +106,3 @@ Aspose.Words for .NET 是一款商业产品，但您可以使用 [免费试用](
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多文档？
 
 您可以找到全面的文档 [这里](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

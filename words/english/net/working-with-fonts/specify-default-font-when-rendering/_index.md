@@ -7,13 +7,6 @@ weight: 10
 url: /net/working-with-fonts/specify-default-font-when-rendering/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specify Default Font When Rendering
 
 ## Introduction
@@ -85,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 By following these steps, you can ensure that your Word documents render with a specified default font, maintaining consistency across different platforms. This can be particularly useful for documents shared widely or viewed on systems with varying font availability.
 
-
 ## FAQ's
 
 ### Why specify a default font in Aspose.Words?
@@ -102,14 +94,3 @@ Yes, Aspose.Words for .NET supports a wide range of Word document formats, inclu
 
 ### Where can I get support if I encounter issues?
 You can get support from the Aspose community and developers on the [Aspose.Words Support Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

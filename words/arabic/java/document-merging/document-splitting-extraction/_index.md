@@ -7,12 +7,7 @@ weight: 14
 url: /ar/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم المستندات واستخراجها
-
 
 ## مقدمة
 
@@ -117,9 +112,3 @@ String extractedText = doc.getText();
 ### أين يمكنني الوصول إلى وثائق Aspose.Words لـ Java؟
 
  يمكنك العثور على الوثائق الخاصة بـ Aspose.Words لـ Java[هنا](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

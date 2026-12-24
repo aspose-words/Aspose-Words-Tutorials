@@ -24,15 +24,6 @@ title: Hogyan exportáljunk LaTeX-et DOCX-ből – Word átalakítása TXT-re ú
 url: /hu/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-txt-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan exportáljunk LaTeX-et DOCX-ből – Word konvertálása TXT-re útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk LaTeX-et** egy Word‑fájlból anélkül, hogy elveszítenénk a bonyolult egyenleteket? Nem vagy egyedül. Sok tudományos projektben a forrásdokumentum *.docx* formátumban van, míg a későbbi munkafolyamat LaTeX‑darabokat vár egy egyszerű szövegfájlban. A jó hír? Néhány C# sorral **konvertálhatod a docx‑et txt‑be**, megtarthatod minden Word‑egyenletet tiszta LaTeX‑ként, és egy használatra kész *.txt* fájlt kapsz.
@@ -171,8 +162,3 @@ Néhány sor kóddal megtanultad, **hogyan exportáljunk latex‑et** egy Word�
 - **Más formátumok felfedezése:** Az Aspose.Words támogatja a `HtmlSaveOptions`, `MarkdownSaveOptions` és további opciókat – tökéletes, ha webes tartalmat kell szolgáltatnod.
 
 Kísérletezz, finomítsd a `TxtSaveOptions`‑t, és oszd meg az eredményeidet. Ha problémába ütközöl vagy ötleted van a fejlesztéshez, írj egy megjegyzést alul. Boldog kódolást, és élvezd a Word és LaTeX közötti zökkenőmentes hidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

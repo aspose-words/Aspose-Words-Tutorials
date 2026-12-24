@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumente einfach und effizient aufteilen
-
 
 In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie Dokumente mit Aspose.Words für Java einfach und effizient aufteilen. Aspose.Words für Java ist eine leistungsstarke Text- und Dokumentverarbeitungsbibliothek, die Entwicklern die programmgesteuerte Arbeit mit Word-Dokumenten ermöglicht und eine breite Palette von Funktionen zur nahtlosen Bearbeitung und Verwaltung von Dokumenten bietet.
 
@@ -140,15 +133,3 @@ Sie können beginnen, indem Sie die [Aspose.Words für Java API-Referenz](https:
 ### Ist Aspose.Words für Java für die Dokumentenverarbeitung auf Unternehmensebene geeignet?
 
 Absolut! Aspose.Words für Java wird aufgrund seiner Robustheit und seines umfangreichen Funktionsumfangs häufig in Unternehmensanwendungen für verschiedene Dokumentverarbeitungsaufgaben eingesetzt.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

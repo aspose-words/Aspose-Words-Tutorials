@@ -36,10 +36,6 @@ title: Как установить тень для фигуры в Aspose.Words 
 url: /ru/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить тень для фигуры в Aspose.Words for Python
 
 Если вам нужно **как установить тень** для графического объекта, это руководство покажет полный процесс. Вы увидите, как добавить тень к фигуре, настроить размытие, смещение и цвет тени, и сохранить обновлённый документ, не выходя из кода.
@@ -209,8 +205,3 @@ if __name__ == "__main__":
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Добавить тень к фигуре в Word – Полное руководство Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

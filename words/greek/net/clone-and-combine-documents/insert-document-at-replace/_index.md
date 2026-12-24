@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή εγγράφου κατά την αντικατάσταση
 
 ## Εισαγωγή
@@ -177,14 +171,3 @@ private static void InsertDocument(Node insertionDestination, Document docToInse
 
 ### Μπορώ να διατηρήσω τη μορφοποίηση του εισαγόμενου εγγράφου;
 Ναι, το `NodeImporter` Η κλάση σάς επιτρέπει να καθορίσετε τον τρόπο χειρισμού της μορφοποίησης κατά την εισαγωγή κόμβων από ένα έγγραφο σε ένα άλλο.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot bladwijzers in Word-document
 
 ## Invoering
@@ -139,15 +133,3 @@ Ja, u kunt een bladwijzer verwijderen door de `Remove` methode op het bladwijzer
 
 ### Is Aspose.Words voor .NET compatibel met .NET Core?
 Ja, Aspose.Words voor .NET is compatibel met .NET Core.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

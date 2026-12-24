@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In ein Seriendruckfeld im Word-Dokument verschieben
 
 ## Einführung
@@ -127,14 +121,3 @@ Eine vorläufige Lizenz erhalten Sie bei [dieser Link](https://purchase.aspose.c
 
 ### Wo finde ich weitere Beispiele und Support für Aspose.Words für .NET?
 Weitere Beispiele und Unterstützung finden Sie auf der [Aspose.Words für .NET-Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

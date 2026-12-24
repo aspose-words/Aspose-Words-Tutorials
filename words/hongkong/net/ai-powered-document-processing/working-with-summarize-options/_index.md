@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用匯總選項
 
 ## 介紹
@@ -124,14 +118,3 @@ Aspose.Words 主要處理 Word 文件。為了總結 PDF，您可能需要查看
 
 ### 如果我遇到問題該怎麼辦？
 如果您遇到任何問題或有疑問，請訪問 [支援論壇](https://forum.aspose.com/c/words/8/) 尋求指導。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

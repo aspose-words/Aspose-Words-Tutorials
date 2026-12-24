@@ -24,10 +24,6 @@ title: Uložte docx jako markdown a extrahujte obrázky – průvodce C#
 url: /cs/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte docx jako markdown a extrahujte obrázky – Kompletní průvodce C#  
 
 Už jste někdy potřebovali **uložit docx jako markdown**, ale zároveň zachovat každý obrázek, diagram nebo SVG, který se nachází uvnitř souboru Word? Nejste v tom jediní. V mnoha projektech—generátorech statických stránek, dokumentačních pipelinech nebo jednoduchých nástrojích pro psaní poznámek—musíme **převést word na markdown** při zachování assetů, jinak výstupní soubor vypadá jako opuštěné město.
@@ -234,8 +230,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | Otázka | Odpověď |
 |----------|--------|
 | *Potřebuji licenci pro Aspose.Words?* | The library works in |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

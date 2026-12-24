@@ -83,23 +83,11 @@ og_description: Посмотрите, как программно добавля
 og_image_alt: Скриншот, показывающий документ Word со стилизованным текстом комментариев, созданный с помощью Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Примените пользовательский стиль к тексту комментариев в документах Word с помощью Aspose.Words
 Это руководство показывает, как использовать Aspose.Words for .NET для программного добавления комментариев в файл Word и последующего применения пользовательского стиля абзаца к каждому абзацу комментария. Оформляя текст комментариев, вы можете гарантировать, что все замечания соответствуют корпоративному бренду без ручного форматирования. В примере рассматривается создание комментариев, определение стиля и назначение этого стиля каждому блоку комментария.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -142,12 +130,3 @@ A: Он возвращает каждый узел `Comment` в дереве д�
 
 **Q: Если я запущу код несколько раз на одном и том же документе, будут ли создаваться дублирующие стили \"BrandComment\"?**  
 A: Нет, `document.Styles.Add` создаёт стиль только если стиль с таким именем ещё не существует; последующие запуски будут использовать уже существующий стиль \"BrandComment\".
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

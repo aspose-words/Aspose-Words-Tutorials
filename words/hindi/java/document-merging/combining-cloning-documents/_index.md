@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ों का संयोजन और क्लोनिंग
-
 
 ## परिचय
 
@@ -157,14 +150,3 @@ Aspose.Words for Java आपके Java अनुप्रयोगों मे
 ### मैं Aspose.Words for Java के लिए और अधिक संसाधन और दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose.Words for Java के लिए व्यापक दस्तावेज़ और अतिरिक्त संसाधन यहां पा सकते हैं [यहाँ](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

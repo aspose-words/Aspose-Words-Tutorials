@@ -53,10 +53,6 @@ title: Как указать кодировку при загрузке доку
 url: /ru/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как указать кодировку при загрузке документа с помощью Aspose.Words for Java
 
 Если вам нужно **указать кодировку** для исходного файла в Java, этот учебник покажет точные шаги. Независимо от того, использует ли документ Big5, UTF‑8 или другой набор символов, вы можете управлять процессом чтения с помощью `LoadOptions`. К концу руководства вы поймёте, почему кодировка важна, как применить метод `setEncoding` и как проверить, что документ загружается корректно.
@@ -267,8 +263,3 @@ Apache POI самостоятельно определяет кодировку 
 - [Как конвертировать RTF‑текст с кодировкой UTF-8 в Java с помощью Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Как установить параметры в Aspose.Words for Java – полное руководство](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Восстановление повреждённого DOCX‑документа Word с помощью Aspose.Words LoadOptions – руководство для Java](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

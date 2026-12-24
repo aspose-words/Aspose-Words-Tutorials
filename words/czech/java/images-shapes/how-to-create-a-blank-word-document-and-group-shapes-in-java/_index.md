@@ -35,10 +35,6 @@ title: Jak vytvořit prázdný dokument Word a seskupit tvary v Javě
 url: /cs/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit prázdný dokument Word a seskupit tvary v Javě
 
 Pokud potřebujete **vytvořit prázdný dokument Word** a poté uspořádat více kreslicích objektů, tento návod vám přesně ukáže, jak na to. Pomocí Aspose.Words pro Java můžete vložit skupinový tvar, přidat obdélníkový tvar, nakreslit čáru a ovládat velikost a umístění každého tvaru – vše v jednom spustitelném programu.
@@ -200,8 +196,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit obdélníkový tvar ve Wordu s Java – Kompletní průvodce](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Vytvořit skupinový tvar ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

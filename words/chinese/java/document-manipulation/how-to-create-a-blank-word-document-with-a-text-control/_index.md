@@ -32,10 +32,6 @@ title: 如何创建带文本控件的空白 Word 文档
 url: /zh/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用文本控件创建空白 Word 文档
 
 如果您需要**以编程方式创建空白 Word 文档**，本指南将一步步演示。您将看到如何添加纯文本控件、设置占位符文本，最后**将 docx 文件保存**到磁盘。
@@ -191,7 +187,6 @@ class Program
 
 欢迎尝试不同的占位符值和控件类型——文档生成是实现报告、合同以及任何可重复 Word 输出自动化的强大方式。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。
@@ -199,8 +194,3 @@ class Program
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

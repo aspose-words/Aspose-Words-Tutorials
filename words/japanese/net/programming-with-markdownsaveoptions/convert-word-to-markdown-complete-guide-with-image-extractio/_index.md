@@ -23,10 +23,6 @@ title: Word を Markdown に変換 – 画像抽出付き完全ガイド
 url: /ja/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown に変換 – 画像抽出付き完全ガイド
 
 Word文書をMarkdown形式に変換する必要があるけれど、画像が失われるのではないかと心配したことはありませんか？そんな悩みを抱えているのはあなただけではありません。多くの開発者がドキュメントや静的サイトを移行する際にこの問題に直面し、画像が失われることで作業全体が混乱してしまうのです。 
@@ -259,8 +255,3 @@ We’ve covered everything you need to **convert word to markdown**, **extract i
 - **カスタム markdown スタイル:** `MarkdownSaveOptions`（例: `ExportHeadersAsHtml`）を調整して、静的サイトジェネレーターの要件に合わせる。  
 
 ぜひ試してみて、問題があればコメントで教えてください。ハッピーコーディング、そして Word から markdown へのシームレスな橋渡しをお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vkládání objektů OLE a ovládacích prvků ActiveX do dokumentů aplikace Word
 
-
 V dnešní digitální době je vytváření bohatých a interaktivních dokumentů klíčové pro efektivní komunikaci. Aspose.Words pro Python poskytuje výkonnou sadu nástrojů, která umožňuje vkládat objekty OLE (Object Linking and Embedding) a ovládací prvky ActiveX přímo do dokumentů Wordu. Tato funkce otevírá svět možností a umožňuje vám vytvářet dokumenty s integrovanými tabulkami, grafy, multimédii a dalšími prvky. V tomto tutoriálu vás provedeme procesem vkládání objektů OLE a ovládacích prvků ActiveX pomocí Aspose.Words pro Python.
-
 
 ## Začínáme s Aspose.Words pro Python
 
@@ -78,14 +70,3 @@ Pokud ovládací prvek ActiveX nefunguje, může to být způsobeno nastavením 
 ## Závěr
 
 Začlenění objektů OLE a ovládacích prvků ActiveX pomocí Aspose.Words pro Python otevírá svět možností pro vytváření dynamických a interaktivních dokumentů Wordu. Ať už chcete vkládat tabulky, multimédia nebo interaktivní formuláře, tato funkce vám umožní efektivně sdělovat vaše myšlenky.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

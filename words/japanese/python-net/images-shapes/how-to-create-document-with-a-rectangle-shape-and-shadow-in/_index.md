@@ -49,10 +49,6 @@ title: Pythonで矩形シェイプと影付きのドキュメントを作成す�
 url: /ja/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで矩形シェイプと影付きドキュメントを作成する方法
 
 スタイル付きの矩形を含む **ドキュメントの作成方法** が必要な方へ。本ガイドでは、Aspose.Words for Python を使用して **シェイプに影を追加** し、影の色、オフセット、ぼかしを制御する完全なソリューションを提供します。チュートリアルの最後までに、洗練された外観の `.docx` ファイルを生成できるようになります。
@@ -254,8 +250,3 @@ Word ドキュメントの自動化をさらに進めたいですか？ テー�
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
 - [Aspose.Words for Pythonで文書変数を管理する方法：完全ガイド](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

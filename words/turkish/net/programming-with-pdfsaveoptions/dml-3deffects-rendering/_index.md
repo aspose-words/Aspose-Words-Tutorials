@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesinde 3D DML 3DEffects Oluşturun
 
 ## giriiş
@@ -101,14 +95,3 @@ Kesinlikle! Aspose.Words, sayfa düzeni, sıkıştırma ayarları ve daha fazlas
 ### Daha detaylı dokümanları nerede bulabilirim?
 
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

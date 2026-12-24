@@ -23,10 +23,6 @@ title: 마크다운 이미지 상대 경로 – 워드에서 마크다운으로 
 url: /ko/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown 이미지 상대 경로 – Word를 Markdown으로 변환
 
 Word를 markdown으로 변환할 때 **markdown 이미지 상대 경로**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 생성된 Markdown이 평면 폴더에 이미지를 가리키게 되어 정적 사이트나 GitHub 저장소에서 기대하는 상대 링크 구조가 깨지는 문제에 부딪힙니다.
@@ -196,8 +192,3 @@ And a picture inside a table:
 다음 단계는? 생성된 markdown을 Hugo나 Jekyll 같은 정적 사이트 생성기에 넣어 보거나, 콜백을 수정해 이미지를 직접 Base64 문자열로 임베드해 보세요. SVG 이미지나 매우 큰 파일 같은 특수 케이스가 발생하면 “Common pitfalls” 표를 다시 참고하세요—작은 조정만으로도 대부분 해결됩니다.
 
 행복한 코딩 되시고, markdown이 언제나 올바른 폴더를 가리키길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir campo avançado sem construtor de documentos
 
 ## Introdução
@@ -157,14 +151,3 @@ Aspose.Words para .NET oferece um teste gratuito, que você pode baixar [aqui](h
 ### Como obtenho suporte para o Aspose.Words para .NET?
 
 Para obter suporte, você pode visitar o [Fórum de suporte Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: วิธีบันทึกไฟล์ docx เป็น txt ด้�
 url: /th/python/document-conversion/how-to-save-docx-as-txt-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก docx เป็น txt ด้วย Aspose.Words for Python
 
 หากคุณต้องการ **save docx as txt** คู่มือนี้จะแสดงวิธีทำด้วย Aspose.Words for Python การแปลง Word เป็นข้อความธรรมดาโดยคงสมการไว้เป็นเรื่องง่ายเมื่อคุณทำตามขั้นตอนเหล่านี้.
@@ -172,8 +168,3 @@ if __name__ == "__main__":
 
 - [บันทึก docx เป็น txt – ส่งออกสมการเป็น LaTeX ด้วย Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [แปลง docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

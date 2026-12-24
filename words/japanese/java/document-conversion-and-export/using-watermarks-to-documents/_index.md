@@ -8,12 +8,6 @@ url: /ja/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java を使用して透かし付きドキュメントを作成する
 
 このチュートリアルでは **透かし付きドキュメントを作成** する方法を Aspose.Words for Java API を使って解説します。テキストでも画像でも透かしは、ファイルを機密、ドラフト、承認済みなどとラベル付けするのに役立ち、任意の Word 文書にプログラムから適用できます。ライブラリのセットアップ、テキストと画像の透かしの追加、外観のカスタマイズ、不要になったときの削除までを順に見ていきましょう。
@@ -149,14 +143,6 @@ A: `TextWatermarkOptions` で `options.setSemitransparent(true)` を設定しま
 
 **Q: 文書の特定のセクションだけに透かしを追加できますか？**  
 A: はい。`doc.getSections()` を走査し、目的のセクションだけに透かしを追加します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

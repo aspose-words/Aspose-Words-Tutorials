@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام العقد في Aspose.Words لـ Java
 
 في هذا البرنامج التعليمي الشامل، سنتعمق في عالم التعامل مع العقد في Aspose.Words لجافا. تُعدّ العقد عناصر أساسية في بنية المستند، وفهم كيفية التعامل معها أمر بالغ الأهمية لمهام معالجة المستندات. سنستكشف جوانب مختلفة، بما في ذلك الحصول على العقد الأصلية، وتعداد العقد الفرعية، وإنشاء وإضافة عقد الفقرات.
@@ -129,15 +123,3 @@ Aspose.Words for Java هي مكتبة Java تسمح للمطورين بإنشا�
 للحصول على الدعم والمناقشات، قم بزيارة [منتدى Aspose.Words لجافا](https://forum.aspose.com/).
 
 ابدأ الآن باستخدام Aspose.Words for Java واكتشف الإمكانات الكاملة لمعالجة المستندات!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

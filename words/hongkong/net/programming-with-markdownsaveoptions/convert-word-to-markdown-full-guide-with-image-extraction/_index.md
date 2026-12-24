@@ -21,10 +21,6 @@ title: 將 Word 轉換為 Markdown – 完整指南（含圖片提取）
 url: /zh-hant/net/programming-with-markdownsaveoptions/convert-word-to-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 轉換為 Markdown – 完整 C# 教學
 
 有沒有曾經需要**將 Word 轉換為 Markdown**，卻不確定如何保留內嵌圖片？你並不孤單。許多開發者都會遇到文字能成功轉換，但圖片卻消失無蹤的問題。好消息是，只要幾行 C# 程式碼，加上功能強大的 Aspose.Words 函式庫，你就能一次完成**將 Word 轉換為 Markdown***以及***從 docx 中提取圖片**的操作。
@@ -267,8 +263,3 @@ A: 在儲存之前調整 `mdOptions.ExportFootnotes` 或 `mdOptions.ExportCommen
 ---
 
 ![將 Word 轉換為 Markdown 範例](convert-word-to-markdown.png "將 Word 轉換為 Markdown 範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

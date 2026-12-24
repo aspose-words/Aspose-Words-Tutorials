@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layout in Zelle
 
 ## Einführung
@@ -153,14 +147,3 @@ Ja, Sie können für jede Reihe eine andere Höhe einstellen, indem Sie die `Row
 
 ### Wie entferne ich ein Wasserzeichen aus dem Dokument?
 Sie können das Wasserzeichen entfernen, indem Sie es in der Formensammlung des Dokuments suchen und den `Remove` Verfahren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: pdfua-conforme documenten maken met Aspose.Words Python – Volledige gid
 url: /nl/python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # maak pdfua‑conforme documenten met Aspose.Words Python – Volledige gids
 
 Heb je je ooit afgevraagd hoe je **pdfua‑conforme** bestanden kunt maken zonder uren te worstelen met toegankelijkheidstags? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een PDF/UA‑1‑klaar document nodig hebben voor juridische of overheidsinzendingen, en de gangbare PDF‑bibliotheken bieden ofwel geen goede ondersteuning of vereisen een doolhof van handmatige tag‑verwerking.
@@ -257,8 +253,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

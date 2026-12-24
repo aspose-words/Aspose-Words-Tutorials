@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok exportálása 64-es alapformátumban
 
 ## Bevezetés
@@ -86,7 +80,6 @@ Győződjön meg arról, hogy a „Rendering.docx” fájl a megadott könyvtár
 
 A betűtípusok Base64 formátumban történő exportálásához konfigurálnunk kell a következőt: `HtmlSaveOptions`.
 
-
 Hozz létre egy példányt a következőből: `HtmlSaveOptions` és állítsa be a `ExportFontsAsBase64` ingatlan `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## 4. lépés: Mentse el a dokumentumot HTML formátumban
 
 Végül mentsük el a dokumentumot a konfigurált beállításokkal.
-
 
 Használd a `Save` a módszer `Document` osztály a dokumentum mentéséhez:
 
@@ -126,15 +118,3 @@ Semmi gond! Az Aspose.Words for .NET beágyazza a dokumentumban használt össze
 
 ### Ingyenesen használható az Aspose.Words for .NET?
 Az Aspose.Words for .NET egy kereskedelmi forgalomban kapható könyvtár. Azonban letölthet egy ingyenes próbaverziót a következő címről: [Aspose kiadások](https://releases.aspose.com/) oldal.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

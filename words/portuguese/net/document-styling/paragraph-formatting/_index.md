@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatar parágrafos usando Aspose.Words
 Este guia fornece um exemplo de como formatar parágrafos em um documento do Word usando o Aspose.Words para .NET. Você aprenderá a definir diversas opções de formatação de parágrafo, como alinhamento, recuo e espaçamento entre parágrafos. O exemplo ilustra o uso das classes Document e DocumentBuilder, permitindo a criação de documentos bem estruturados programaticamente.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação
 1. Baixe Aspose.Words para .NET: Visite o [Site Aspose](https://www.aspose.com/downloads/words/net) para baixar a versão mais recente do Aspose.Words para .NET.
 
@@ -41,13 +29,6 @@ Este guia fornece um exemplo de como formatar parágrafos em um documento do Wor
 5. Aplicar licença (opcional):  
    Para usar a versão completa, [aplicar uma licença](https://purchase.aspose.com/temporary-license/) ou usar um [teste gratuito](https://releases.aspose.com/words/net/).  
 
-
 ## Veja também
 [Documentação do Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word para referências .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

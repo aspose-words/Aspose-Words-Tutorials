@@ -69,23 +69,11 @@ og_description: Steg‑för‑steg‑guide för att ändra ett diagrams serievä
 og_image_alt: Guide som visar ett Word‑dokument med ett stapeldiagram före och efter uppdatering av dess seriedata med Aspose.Words för .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera diagramseriedata i ett Word‑dokument med Aspose.Words för .NET
 Denna handledning visar hur man skapar ett Word‑dokument som innehåller ett stapeldiagram, sedan öppnar filen igen, hämtar de befintliga diagramserierna, ändrar deras datapunkter och sparar dokumentet så att diagrammet visar de nya värdena. Följ den steg‑för‑steg‑koden för att se hur enkelt det är att programatiskt justera diagramdata med Aspose.Words för .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: Försök att komma åt en icke‑existerande serie kastar ett `ArgumentOutOfR
 
 **Q: Behöver jag spara om det ursprungliga `document` efter att ha modifierat diagrammet, eller räcker det att spara `openedDoc`?**  
 A: Att spara `openedDoc` räcker eftersom det är den dokumentinstans som innehåller det modifierade diagrammet; det ursprungliga `document` användes bara för att skapa den initiala filen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

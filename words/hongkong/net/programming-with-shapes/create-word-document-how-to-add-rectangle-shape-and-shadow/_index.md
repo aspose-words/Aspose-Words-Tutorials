@@ -20,10 +20,6 @@ title: 建立 Word 文件 – 如何加入矩形圖形及陰影
 url: /zh-hant/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Word 文件 – 如何加入矩形形狀及陰影
 
 是否曾經需要以程式方式 **建立 Word 文件**，卻不知道從何開始？您並不孤單。許多開發者在首次嘗試產生包含自訂圖形的 .docx 檔案時，都會卡在同一個問題上。在本教學中，我們將完整說明整個流程——如何加入形狀，特別是 **加入矩形形狀**，為其添加時尚的 **為形狀加入陰影**，最後 **將文件儲存為 docx**。  
@@ -229,8 +225,3 @@ class Program
 對其他形狀類型有疑問，或需要將此功能整合至 ASP.NET Core 服務中？歡迎在下方留言，祝編程愉快！ 
 
 ![建立 Word 文件，帶有矩形形狀與陰影](placeholder-image.png "建立 Word 文件，帶有矩形形狀與陰影
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Save Word as PDF with Aspose.Words – Complete Guide
 url: /net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF with Aspose.Words – Complete Guide
 
 Ever needed to **save Word as PDF** on the fly and wondered whether you’d miss a font along the way? You’re not alone—developers constantly grapple with missing‑font headaches when converting documents. In this guide we’ll walk through a hands‑on solution that not only **convert docx to pdf** but also **detect missing fonts** using Aspose.Words’ font‑substitution warnings.
@@ -251,8 +247,3 @@ If no warnings appear, your **save word as pdf** operation used the exact same f
 You now have a solid, production‑ready pattern to **save Word as PDF** while **detecting missing fonts** and handling **Aspose.Words font substitution** scenarios. By attaching a warning callback, customizing font folders, and optionally tweaking `PdfSaveOptions`, you can reliably **convert docx to pdf** and keep your users informed about any font issues that might affect layout fidelity.
 
 Ready for the next step? Try generating PDFs from multiple documents in parallel, or explore adding watermarks and digital signatures—both are straightforward extensions of the code you just mastered. Happy coding, and may your PDFs always look exactly as intended!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

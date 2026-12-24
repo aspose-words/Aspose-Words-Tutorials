@@ -24,10 +24,6 @@ title: Créer un PDF à partir de Word – Guide complet C# avec détection de p
 url: /fr/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-font-detection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de Word – Guide complet C#
 
 Vous êtes‑vous déjà demandé comment **créer un PDF à partir de Word** sans perdre la tête ? Peut‑être avez‑vous essayé quelques bibliothèques, pour finir avec du texte illisible parce que le document original fait référence à des polices que vous n’avez pas installées. La bonne nouvelle, c’est qu’Aspose.Words rend toute la chaîne sans douleur, et il vous permet même de **détecter les polices manquantes** pendant que vous **convertissez Word en PDF**.
@@ -217,8 +213,3 @@ Vous disposez maintenant d’une recette complète et prête pour la production 
 Prêt pour le prochain défi ? Essayez d’incorporer directement les polices manquantes dans le PDF, ou expérimentez les `PdfSaveOptions` d’Aspose.Words pour ajuster la qualité d’image, la compression ou la conformité PDF/A. La bibliothèque est suffisamment riche pour couvrir pratiquement tous les scénarios d’automatisation de documents que vous pouvez imaginer.
 
 Si ce guide vous a été utile, n’hésitez pas à le partager avec vos collègues, à mettre une étoile sur le dépôt, ou à laisser un commentaire avec vos propres astuces. Bon codage, et que tous vos PDFs s’affichent parfaitement !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

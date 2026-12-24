@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ हेरफेर
-
-
 
 क्या आप जावा में दस्तावेज़ हेरफेर की कला में महारत हासिल करना चाहते हैं? आगे मत देखो! इस लेख में, हम आपको जावा ट्यूटोरियल के लिए Aspose.Words की दुनिया के माध्यम से मार्गदर्शन करेंगे, जो आपको दस्तावेज़ प्रसंस्करण में उत्कृष्टता प्राप्त करने के लिए आवश्यक ज्ञान और कौशल से लैस करेंगे।
 
@@ -147,11 +139,3 @@ C# में ActiveX नियंत्रण कैसे जोड़ें �
 
 ### [ActiveX नियंत्रणों का उपयोग करके दस्तावेज़ में कमांड बटन सम्मिलित करें](./insert-command-button-into-a-document-using-activex-controls/)
 ActiveX के साथ दस्तावेज़ में कमांड बटन डालें। इंटरैक्टिव बटन जोड़ना, बटन टेक्स्ट सेट करना, और कुछ चरणों में ActiveX नियंत्रण जोड़ना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

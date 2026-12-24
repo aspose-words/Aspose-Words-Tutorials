@@ -69,10 +69,6 @@ title: Aspose.Words を使用した Word のグループ シェイプ – 完全
 url: /ja/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word でシェイプをグループ化する – 完全な C# ガイド
 
 UI をいじらずに **Word でシェイプをグループ化** したいと思ったことはありませんか？ あなただけではありません。契約書、チラシ、図表をプログラムで生成する場合でも、**矩形シェイプを追加**し、**楕円シェイプを定義**し、そして **Word でシェイプをグループ化** できれば、手作業の時間を何時間も節約できます。
@@ -310,8 +306,3 @@ class Program
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

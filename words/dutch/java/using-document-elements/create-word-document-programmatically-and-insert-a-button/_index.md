@@ -37,10 +37,6 @@ title: Maak een Word‑document programmatisch aan en voeg een knop toe
 url: /nl/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Word-document programmatisch en voeg een knop toe
 
 Als je **een Word-document programmatisch wilt maken**, biedt Aspose.Words een vloeiende API waarmee je interactieve besturingselementen kunt toevoegen, zoals een CommandButton. Deze tutorial legt ook uit **hoe je DocumentBuilder gebruikt**, hoe je **een Word-document met knop opslaat**, en hoe je **de caption van de commandoknop instelt**, zodat de knop er precies uitziet zoals je verwacht in het .docx‑bestand.
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak een nieuw Word-document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Maak Word-document met Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Voeg inline afbeelding in Word-document toe met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

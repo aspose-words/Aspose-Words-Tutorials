@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用清理選項
-
 
 ## Aspose.Words for Java 中清理選項的使用簡介
 
@@ -183,14 +176,3 @@ Aspose.Words for Java 中的清理選項是允許您在郵件合併過程中控�
 ### 我可以自訂 Aspose.Words for Java 中的清理選項嗎？
 
 是的，您可以根據您的特定需求自訂清理選項。您可以選擇套用哪些清理選項並根據您的文件清理要求對其進行配置，以確保您的最終文件符合您期望的標準。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

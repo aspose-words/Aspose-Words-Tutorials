@@ -48,10 +48,6 @@ title: 워드를 마크다운으로 저장 – Java로 수학을 LaTeX로 내보
 url: /ko/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워드 파일을 마크다운으로 저장 – Java로 수학을 LaTeX로 내보내기
 
 Ever needed to **save word as markdown** but worried your equations would turn into a garbled mess? You're not alone. In this guide we’ll walk through **how to export math** from a `.docx` file straight into LaTeX while the rest of the document becomes clean Markdown.
@@ -215,8 +211,3 @@ public class MathToLatexMarkdown {
 - [워드에서 LaTeX 내보내기: DOCX를 마크다운으로 변환 및 PDF로 저장](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [docx를 마크다운으로 변환 – Aspose.Words로 수학 수식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Aspose.Words for Java를 사용해 워드를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

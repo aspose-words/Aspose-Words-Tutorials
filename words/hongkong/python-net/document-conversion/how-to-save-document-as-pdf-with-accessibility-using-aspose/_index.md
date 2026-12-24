@@ -34,10 +34,6 @@ title: 如何使用 Aspose.Words 將文件另存為具可存取性的 PDF
 url: /zh-hant/python/document-conversion/how-to-save-document-as-pdf-with-accessibility-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 將文件儲存為具可存取性的 PDF
 
 如果您需要在符合 PDF/UA 可存取性標準的同時 **將文件儲存為 PDF**，本指南將精確說明操作步驟。您將學習如何使用 Aspose.Words 內建功能，於 Python 中從 Word 檔案產生可存取的 PDF。
@@ -199,8 +195,3 @@ Successfully saved accessible PDF to YOUR_DIRECTORY/accessible.pdf
 - [使用 Python 產生可存取 PDF – 完整逐步指南](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
 - [如何將 Word 匯出為 PDF 並產生可存取的 PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 - [在 Python 中從 Word 文件建立 PDF – 逐步指南](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

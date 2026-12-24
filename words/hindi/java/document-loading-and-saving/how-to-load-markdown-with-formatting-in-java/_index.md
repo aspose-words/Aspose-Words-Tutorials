@@ -34,10 +34,6 @@ title: जावा में फॉर्मेटिंग के साथ �
 url: /hi/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में फ़ॉर्मेटिंग के साथ markdown लोड कैसे करें
 
 यदि आपको **markdown लोड करने का तरीका** उसकी दृश्य शैली को बनाए रखते हुए चाहिए, तो यह ट्यूटोरियल आपको एक तैयार‑से‑चलाने योग्य समाधान देता है। आप बिल्कुल देखेंगे कि **फ़ॉर्मेटिंग के साथ markdown पढ़ना** कैसे किया जाता है, जैसे कि अंडरलाइन किया हुआ टेक्स्ट, ताकि रेंडर किया गया दस्तावेज़ मूल स्रोत से मेल खाए।
@@ -235,8 +231,3 @@ Rendered HTML snippet:
 - [Java में कस्टम इम्पोर्ट विकल्पों के साथ markdown दस्तावेज़ लोड करने का तरीका](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [Aspose.Words के साथ Java में Markdown फ़ाइल पढ़ने और लोड करने का तरीका](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [Java में Markdown लोड करने का तरीका – पूर्ण गाइड](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

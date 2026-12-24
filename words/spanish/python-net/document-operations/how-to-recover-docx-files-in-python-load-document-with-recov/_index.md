@@ -31,10 +31,6 @@ title: Cómo recuperar archivos DOCX en Python – Cargar documento con recupera
 url: /es/python/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo recuperar archivos DOCX en Python – Cargar documento con recuperación usando Aspose.Words
 
 ¿Alguna vez te has preguntado **cómo recuperar docx** que se niegan a abrir? No eres el único: los documentos Word corruptos aparecen más a menudo de lo que nos gustaría, sobre todo cuando se trabaja con pipelines automatizados o recursos compartidos en red poco fiables. ¿La buena noticia? Aspose.Words para Python lo hace sorprendentemente fácil: basta con cargar un documento en modo de recuperación y devolver ese `.docx` dañado a la vida.
@@ -216,8 +212,3 @@ Los siguientes tutoriales tratan temas estrechamente relacionados que amplían l
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [how to recover docx – C# guide for corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Shrňte Word dokument s Aspose.Words AI – Kompletní průvodce
 url: /cs/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shrňte Word dokument pomocí Aspose.Words AI – Kompletní průvodce
 
 Už jste někdy potřebovali **summarize Word document** obsah, aniž byste si ručně kopírovali a vkládali řádky? Nejste v tom sami. V tomto průvodci vás provedeme čistým, end‑to‑end způsobem, jak **summarize Word document** soubory pomocí Aspose.Words AI, a také vám ukážeme, jak **set API key environment** proměnné, aby engine mohl komunikovat s OpenAI nebo Google. Na konci budete schopni **extract summary from report** soubory během několika řádků C#.
@@ -279,8 +275,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

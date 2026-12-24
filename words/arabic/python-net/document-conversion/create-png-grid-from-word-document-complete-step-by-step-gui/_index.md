@@ -30,10 +30,6 @@ title: إنشاء شبكة PNG من مستند Word – دليل خطوة بخط
 url: /ar/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شبكة PNG من مستند Word – دليل خطوة‑بخطوة كامل
 
 هل تساءلت يومًا كيف **create PNG grid** من ملف Word متعدد الصفحات دون التقاط لقطات شاشة يدويًا؟ لست وحدك. في العديد من مشاريع التقارير أو الأرشفة نحتاج إلى تحويل DOCX إلى صورة واحدة تُظهر عدة صفحات جنبًا إلى جنب — فكر في معاينة سريعة يمكنك إرسالها عبر البريد الإلكتروني للعميل. الخبر السار هو أن Aspose.Words for Python يجعل ذلك سهلًا للغاية.
@@ -244,8 +240,3 @@ if __name__ == "__main__":
 - [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

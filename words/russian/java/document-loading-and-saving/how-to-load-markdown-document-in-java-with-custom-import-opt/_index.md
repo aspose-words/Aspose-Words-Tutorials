@@ -53,10 +53,6 @@ title: Как загрузить markdown‑документ в Java с поль
 url: /ru/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить markdown‑документ в Java с пользовательскими параметрами импорта
 
 Если вам нужно **загрузить markdown‑документ**, сохранив определённое форматирование, это руководство покажет лаконичное, готовое к продакшну решение. Настраивая экземпляр `LoadOptions`, вы получаете контроль над тем, как импортируются подчёркнутый стиль и другие функции из исходного файла.
@@ -204,14 +200,8 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 
 ## Что изучать дальше?
 
-
 Ниже представлены руководства, тесно связанные с темой и расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Load markdown underline in Java – complete programming guide](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

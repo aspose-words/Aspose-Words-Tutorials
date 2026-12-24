@@ -37,10 +37,6 @@ title: Wie man docx-Dateien mit Aspose.Words für Python wiederherstellt
 url: /de/python/document-options-and-settings/how-to-recover-docx-files-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man docx-Dateien mit Aspose.Words für Python wiederherstellt
 
 Wenn Sie **wie man docx wiederherstellt** Dateien benötigen, die während des Transfers, der Bearbeitung oder der Speicherung beschädigt wurden, zeigt Ihnen dieser Leitfaden eine zuverlässige Lösung. Durch das Aktivieren des Wiederherstellungsmodus, das Laden des beschädigten Dokuments und das Anzeigen der Seitenzahl erhalten Sie eine schnelle Überprüfung, dass die Datei erfolgreich geöffnet wurde.
@@ -234,8 +230,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

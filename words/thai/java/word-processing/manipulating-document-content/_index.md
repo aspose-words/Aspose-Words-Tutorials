@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการเนื้อหาเอกสารด้วยการล้างข้อมูล ฟิลด์ และข้อมูล XML
 
 ## การแนะนำ
@@ -147,14 +141,3 @@ doc.save("cleaned_document.docx");
 ### Aspose.Words สำหรับ Java เหมาะกับการสร้างเอกสารแบบไดนามิกที่มีข้อมูล XML หรือไม่
 
 ใช่ Aspose.Words สำหรับ Java เหมาะอย่างยิ่งสำหรับการสร้างเอกสารแบบไดนามิกด้วยข้อมูล XML โดยมีคุณสมบัติที่แข็งแกร่งสำหรับการผูกข้อมูล XML กับเทมเพลตและสร้างเอกสารส่วนบุคคล
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

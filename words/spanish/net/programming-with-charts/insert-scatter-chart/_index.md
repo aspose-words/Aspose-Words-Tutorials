@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar gráfico de dispersión en un documento de Word
 
 ## Introducción
@@ -94,14 +88,3 @@ Por supuesto, puedes actualizar los datos del gráfico de forma dinámica median
 
 ### ¿Dónde puedo obtener más ayuda o soporte para Aspose.Words?
 Para obtener más ayuda, visite el sitio web [Foro de soporte de Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

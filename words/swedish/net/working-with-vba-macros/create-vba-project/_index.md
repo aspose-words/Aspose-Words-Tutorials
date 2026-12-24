@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Vba-projekt i Word-dokument
-
 
 ## Introduktion
 
@@ -146,14 +139,3 @@ VBA-moduler kan vara av olika typer, såsom procedurmoduler (för funktioner och
 
 ### Var kan jag köpa Aspose.Words för .NET?  
 Du kan köpa Aspose.Words för .NET från [köpsida](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

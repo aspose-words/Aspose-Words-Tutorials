@@ -23,12 +23,6 @@ title: إنشاء PDF قابل للوصول – تحويل Word إلى PDF مع 
 url: /ar/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول – تحويل Word إلى PDF مع إمكانية الوصول
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للوصول** من ملف Word لكنك لم تكن متأكدًا من الإعدادات التي تُحدث الفارق فعلاً؟ لست وحدك. كثير من المطورين ينظرون إلى ملف `docx` ويتساءلون لماذا يفشل PDF الناتج في اختبارات قارئ الشاشة. الخبر السار؟ ببضع أسطر من C# والخيارات الصحيحة للحفظ، يمكنك **تحويل Word إلى PDF**، **تصدير docx كـ PDF**، و**إضافة إمكانية الوصول إلى PDF** في تدفق واحد سلس.
@@ -178,8 +172,3 @@ namespace AccessiblePdfDemo
 
 **س: ماذا لو احتجت لتحويل العديد من الملفات دفعة واحدة؟**  
 ج: غلف المنطق في a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

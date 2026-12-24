@@ -24,10 +24,6 @@ title: Zapisz Word jako tekst – eksportuj równania do LaTeX z Aspose.Words
 url: /pl/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Word jako tekst – Eksportuj równania do LaTeX przy użyciu Aspose.Words
 
 Potrzebujesz **zapisz Word jako tekst**, zachowując przy tym te uciążliwe formuły matematyczne? Nie jesteś jedyny. W wielu naukowych przepływach pracy ostatecznym rezultatem jest plik zwykłego tekstu, który nadal zawiera równania gotowe do LaTeX. Na szczęście Aspose.Words dla Javy upraszcza to zadanie — wystarczy ustawić odpowiednie opcje i pozwolić bibliotece wykonać ciężką pracę.
@@ -152,8 +148,3 @@ Przeszliśmy przez kompletną, samodzielną rozwiązanie, aby **save Word as te
 Następnie możesz chcieć zbadać **export word equations latex** dla innych formatów, takich jak HTML czy Markdown, lub poeksperymentować z trybem `OMathXml` w celu własnego przetwarzania równań. Tak czy inaczej, masz teraz solidną podstawę do przekształcania bogatych dokumentów Word w lekkie, gotowe do LaTeX pliki tekstowe.
 
 Masz pytania lub natrafiłeś na dziwaczne równanie, które odmawia renderowania? Dodaj komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

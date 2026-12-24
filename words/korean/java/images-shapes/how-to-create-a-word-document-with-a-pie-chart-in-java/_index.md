@@ -50,10 +50,6 @@ title: Java에서 파이 차트가 포함된 Word 문서 만드는 방법
 url: /ko/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 파이 차트가 포함된 Word 문서 만들기
 
 데이터를 시각화하는 **Word 문서**를 만들어야 한다면, 이 가이드는 Aspose.Words for Java를 사용하여 수행하는 방법을 보여줍니다. 파이 차트를 삽입하고, 슬라이스를 분리하고, 차트를 회전하는 방법을 배우며, 마지막으로 Microsoft Word에서 열 수 있는 **Word 파일**을 **생성**하게 됩니다.
@@ -220,8 +216,3 @@ chart.getSeries().get(0).getPoints().get(0).getFormat().getFill().setForeColor(C
 - [Aspose.Words for Java를 사용하여 열 차트 만들기](/words/english/java/document-conversion-and-export/using-charts/)
 - [Java Word 문서 만들기 – 그림자 효과가 있는 사각형 모양 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java를 사용한 Word 문서 변경 추적: 문서 개정에 대한 완전 가이드](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

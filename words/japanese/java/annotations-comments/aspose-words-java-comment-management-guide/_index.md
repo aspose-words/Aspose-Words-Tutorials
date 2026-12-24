@@ -10,12 +10,6 @@ url: /ja/java/annotations-comments/aspose-words-java-comment-management-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用した Java のコメント追加方法
 
 Word 文書でコメントをプログラムで管理することは、特に **how to add comment java** をクリーンかつ再利用可能な方法で行う必要がある場合、迷路を進むように感じられます。このチュートリアルでは、コメントの追加、返信、印刷、削除、完了としてマーク、さらには UTC タイムスタンプの取得まで、すべて Aspose.Words for Java を使用した完全なプロセスを解説します。最後には、ドキュメントを整理する際に必要な **how to delete comment replies** も理解できるようになります。
@@ -210,11 +204,3 @@ A: コメントコレクションを反復処理し、プロパティ（author�
 **最終更新日:** 2025-11-25  
 **テスト環境:** Aspose.Words for Java 25.3  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Zapisz dokument Word jako PDF przy użyciu Aspose.Words – Kompletny prz
 url: /pl/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Word jako PDF – Kompletny przewodnik Java
 
 Czy kiedykolwiek potrzebowałeś **zapisać Word jako PDF** z aplikacji Java, ale nie wiedziałeś, której biblioteki możesz zaufać? Nie jesteś sam. Wielu programistów zmaga się z konwersją plików DOCX przy zachowaniu układu, zwłaszcza gdy w dokumencie znajdują się pływające kształty.  
@@ -247,7 +243,6 @@ public class PdfFloatingShapeTagDemo {
 
 Run
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -255,8 +250,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak konwertować Word na PDF przy użyciu Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Jak zapisać dokument jako PDF przy użyciu Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Konwertuj Word na PDF przy użyciu Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

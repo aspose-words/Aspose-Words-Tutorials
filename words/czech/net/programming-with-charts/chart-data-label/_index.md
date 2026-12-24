@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení popisku dat grafu
 
 ## Zavedení
@@ -141,15 +135,3 @@ Ano, Aspose.Words pro .NET je kompatibilní s .NET Core, .NET Standard a .NET Fr
 
 ### Kde mohu získat podporu pro Aspose.Words pro .NET?
 Můžete navštívit [fórum podpory](https://forum.aspose.com/c/words/8) za pomoc a podporu od komunity a odborníků Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

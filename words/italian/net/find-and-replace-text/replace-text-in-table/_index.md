@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituisci testo nella tabella
 
 ## Introduzione
@@ -111,14 +105,3 @@ Aspose.Words per .NET consente di sostituire il testo con vari oggetti, tra cui 
 
 ### Cosa succede se il testo da sostituire contiene caratteri speciali?
 I caratteri speciali devono essere sottoposti a escape o gestiti correttamente utilizzando i metodi appropriati forniti da Aspose.Words per .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

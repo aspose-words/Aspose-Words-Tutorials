@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη ιδιοτήτων θέματος εγγράφου στο Word
 
 ## Εισαγωγή
@@ -121,14 +115,3 @@ Console.WriteLine(theme.Colors.Accent1);
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Words για .NET;
 
 Για υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/words/8) όπου μπορείτε να κάνετε ερωτήσεις και να βρείτε λύσεις σε συνηθισμένα προβλήματα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

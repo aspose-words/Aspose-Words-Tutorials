@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatierungs- und Stil-Tutorials für Aspose.Words Java
 
 Entdecken Sie umfassende Schritt-für-Schritt-Anleitungen für Formatierungs- und Stilvorgänge mit Aspose.Words für Java. Diese Tutorials enthalten vollständige Codebeispiele und detaillierte Erklärungen.
@@ -64,13 +58,3 @@ Erfahren Sie, wie Sie den Zeilenabstand von Absätzen programmgesteuert mit Aspo
 - [Aspose.Words Forum](https://forum.aspose.com/c/words)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

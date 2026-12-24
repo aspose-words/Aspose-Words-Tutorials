@@ -36,10 +36,6 @@ title: Cara membuat dokumen Word kosong dan mengelompokkan beberapa bentuk
 url: /id/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word kosong dan mengelompokkan beberapa bentuk
 
 Jika Anda perlu **membuat dokumen Word kosong** secara programatis, tutorial ini menunjukkan secara tepat caranya. Anda akan melihat cara menyisipkan bentuk grup, lalu **menambahkan persegi panjang** ke grup tersebut, mencakup alur kerja lengkap dari dokumen kosong hingga gambar yang dikelompokkan.
@@ -159,8 +155,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Cara membuat dokumen Word kosong dan mengelompokkan bentuk di C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [Cara mengelompokkan bentuk di Word dan menambahkan bentuk ke dokumen Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

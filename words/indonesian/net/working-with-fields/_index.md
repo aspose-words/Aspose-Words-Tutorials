@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan Kata dengan Fields
 
 Ini adalah sumber daya yang komprehensif untuk mempelajari cara bekerja dengan kolom dalam dokumen Word menggunakan pustaka Aspose.Words for .NET. Tutorial menyediakan penjelasan langkah demi langkah, kode sumber terperinci, dan contoh praktis untuk memanipulasi dan mengelola kolom secara efektif seperti kode kolom, pembaruan, tampilan hasil, kondisi IF, gabungan surat, dan banyak lagi. Sumber daya ini penting bagi pengembang yang ingin mengotomatiskan pembuatan dan manipulasi dokumen Word menggunakan Aspose.Words for .NET.
@@ -46,14 +40,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Konversi Bidang Dalam Dokumen](./convert-fields-in-document/) | Pelajari cara mengonversi kolom dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan ini. Ikuti tutorial kami untuk mengelola dan mengubah kolom dalam dokumen Anda secara efisien. Bahasa Indonesia:
 | [Konversi Bidang Dalam Tubuh](./convert-fields-in-body/) | Pelajari cara menggunakan Aspose.Words untuk .NET untuk mengubah bidang Halaman menjadi teks di badan dokumen Word. Bahasa Indonesia:
 | [Ubah Lokal](./change-locale/) Pelajari cara mengubah lokal dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan ini. Sempurna untuk menangani klien dan proyek internasional. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

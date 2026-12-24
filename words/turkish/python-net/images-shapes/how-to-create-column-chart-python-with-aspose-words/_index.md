@@ -46,10 +46,6 @@ title: Aspose.Words ile Python’da sütun grafiği nasıl oluşturulur
 url: /tr/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Aspose.Words kullanarak sütun grafik nasıl oluşturulur
 
 Python'da sütun grafik oluşturmanız gerekiyorsa, bu rehber ihtiyacınız olan tam kodu ve mantığı gösterir. Aspose.Words grafik API'sini kullanarak kesin boyutlar tanımlayabilir, yerleşik bir stil uygulayabilir ve sonucu Python'dan çıkmadan dışa aktarabilirsiniz.
@@ -182,8 +178,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.Words for Java kullanarak sütun grafik nasıl oluşturulur](/words/english/java/document-conversion-and-export/using-charts/)
 - [.NET için Aspose.Words kullanarak Word'e Sütun Grafik Ekleme](/words/english/net/working-with-charts/insert-column-chart/)
 - [.NET için Aspose.Words kullanarak Word'e Basit Sütun Grafik Ekleme](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

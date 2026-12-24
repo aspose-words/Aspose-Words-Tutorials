@@ -4,9 +4,7 @@
 "url": "/hi/python-net/images-shapes/"
 "weight": 6
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Aspose.Words Python-net के लिए छवियाँ और आकृतियाँ ट्यूटोरियल
 
 Python-net के लिए Aspose.Words का उपयोग करके छवियों और आकृतियों के संचालन के लिए व्यापक चरण-दर-चरण मार्गदर्शिकाएँ देखें। इन ट्यूटोरियल में पूर्ण कोड उदाहरण और विस्तृत व्याख्याएँ शामिल हैं।
@@ -105,8 +103,3 @@ Aspose.Words for Python के साथ Word में आकृति पर �
 Python में एक खाली Word दस्तावेज़ बनाएं, फिर सीखें कि कैसे किसी आकार में छाया जोड़ें, छाया प्रभाव लागू करें, और परिष्कृत दस्तावेज़ों के लिए छाया की अपारदर्शिता बदलें।
 
 ## अतिरिक्त संसाधन
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

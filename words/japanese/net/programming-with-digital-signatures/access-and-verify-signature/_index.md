@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書の署名にアクセスして検証する
 
 ## 導入
@@ -98,7 +92,6 @@ foreach (DigitalSignature signature in doc.DigitalSignatures)
 
 すべての設定が完了したら、コードを実行して結果を確認します。
 
-
 1. プログラムを実行するには、F5 キーを押すか、Visual Studio の [スタート] ボタンをクリックします。
 2. ドキュメントがデジタル署名されている場合は、コンソールに署名の詳細が表示されます。
 
@@ -157,14 +150,3 @@ Aspose.Words for .NETの一時ライセンスは以下から入手できます�
 ### Aspose.Words for .NET に関する詳細なドキュメントはどこで入手できますか?
 
 Aspose.Words for .NETの詳細なドキュメントは以下をご覧ください。 [ここ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

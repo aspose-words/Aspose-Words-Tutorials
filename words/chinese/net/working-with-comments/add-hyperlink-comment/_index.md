@@ -52,23 +52,11 @@ og_description: 学习在 Word 批注中嵌入可点击链接并将其转换为 
 og_image_alt: 指南展示如何向 Word 文档添加带可点击超链接的批注，并使用 Aspose.Words for .NET 将其导出为 PDF 注释
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 添加超链接批注并导出为 PDF 注释
 在本教程中，您将了解如何创建 Word 文档，插入包含指向外部网站的可点击超链接的批注，配置该批注在 PDF 中显示为注释，导出文档为 PDF，并验证生成的 PDF 文件。一步一步的代码示例让您能够添加富文本、带链接的批注，并在转换为 PDF 时保留它们，从而轻松与读者共享交互式注释。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -108,12 +96,3 @@ A: 是的——您向段落追加的每个 `Comment` 都可以包含各自的 `I
 
 **Q: 如何验证生成的 PDF 中批注内的超链接实际可用？**  
 A: 打开生成的 PDF，定位批注注释（通常显示为便签图标），点击以展开批注文本，然后点击蓝色下划线链接；它应在网页浏览器中打开目标 URL。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocxをMHTMLに変換してメールを送信する
 
 ## 導入
@@ -107,15 +101,3 @@ client.Send(message);
 
 ### さらに詳しいドキュメントはどこで見つかりますか?
 Aspose.Wordsの詳細なドキュメントは以下をご覧ください。 [ここ](https://reference.aspose.com/words/net/) Aspose.Emailの場合 [ここ](https://reference。aspose.com/email/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

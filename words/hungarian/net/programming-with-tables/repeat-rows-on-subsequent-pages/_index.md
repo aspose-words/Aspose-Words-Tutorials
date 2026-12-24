@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok ismétlése a következő oldalakon
 
 ## Bevezetés
@@ -127,14 +121,3 @@ Igen, módosíthatja a meglévő táblázatokat azáltal, hogy hozzáfér hozzá
 
 ### Milyen egyéb táblázatformázási lehetőségek érhetők el az Aspose.Words for .NET programban?
 Az Aspose.Words for .NET számos táblázatformázási lehetőséget kínál, beleértve a cellaegyesítést, a szegélybeállításokat és a táblázat igazítását. Nézze meg a [dokumentáció](https://reference.aspose.com/words/net/) további részletekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

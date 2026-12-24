@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met documentlijsten
-
 
 Ben je klaar om je te verdiepen in de wereld van documentmanipulatie in Java met Aspose.Words? In deze uitgebreide handleiding verkennen we de complexiteit van het werken met documentlijsten met Aspose.Words voor Java. We geven je stapsgewijze instructies en broncodevoorbeelden om je te helpen de volledige kracht van deze veelzijdige Java API te benutten. Aan de slag!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 In deze uitgebreide handleiding hebben we de wereld van het werken met documentlijsten met Aspose.Words voor Java verkend. Je hebt geleerd hoe je documentlijsten kunt maken, wijzigen en er informatie uit kunt halen, allemaal met de kracht en flexibiliteit van Aspose.Words voor Java. Begin vandaag nog met de implementatie van deze technieken in je Java-projecten en stroomlijn je taken voor documentautomatisering.
 
-
 ## Veelgestelde vragen
 
 ### Hoe voeg ik opsommingstekens toe aan een documentenlijst?
@@ -120,14 +112,3 @@ Om een documentenlijst naar PDF te converteren, laadt u het document eenvoudig m
 
 ### Ondersteunt Aspose.Words voor Java het werken met tabellen in documenten?
 Ja, Aspose.Words voor Java biedt uitgebreide ondersteuning voor het werken met tabellen, zodat u moeiteloos tabelgegevens kunt maken, wijzigen en extraheren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

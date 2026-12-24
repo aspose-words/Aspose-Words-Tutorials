@@ -22,10 +22,6 @@ title: ส่งออก docx เป็น markdown ใน C# – คู่ม�
 url: /th/net/programming-with-markdownsaveoptions/export-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก docx เป็น markdown ใน C# – คู่มือเต็ม
 
 เคยต้อง **ส่งออก docx เป็น markdown** แต่ไม่แน่ใจว่ามีไลบรารีไหนทำได้โดยไม่เสียรูปแบบหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้อง *แปลง Word เป็น markdown* เพราะเครื่องมือในตัวมักลบช่องว่างสำคัญหรือทำให้ตารางเสียรูป
@@ -225,8 +221,3 @@ foreach (var file in docxFiles)
 ---
 
 ![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

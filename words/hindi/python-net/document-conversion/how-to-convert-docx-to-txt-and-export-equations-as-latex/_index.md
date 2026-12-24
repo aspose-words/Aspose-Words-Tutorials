@@ -36,10 +36,6 @@ title: docx को txt में कैसे बदलें और समी�
 url: /hi/python/document-conversion/how-to-convert-docx-to-txt-and-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt में कैसे बदलें और समीकरणों को LaTeX के रूप में निर्यात करें
 
 यदि आपको **docx को txt में बदलना** है और हर समीकरण को LaTeX फ़ॉर्मेट में रखना है, तो यह गाइड आपको पूरी प्रक्रिया के माध्यम से ले जाएगा। आप सीखेंगे कि **Word से टेक्स्ट निकालना** कैसे है, सहेजने के विकल्प कैसे कॉन्फ़िगर करें, और अंत में **Word को txt के रूप में सहेजें** साफ़ LaTeX मार्कअप के साथ।
@@ -205,8 +201,3 @@ if __name__ == "__main__":
 - [docx को txt में बदलें और Word से समीकरणों को LaTeX के रूप में निर्यात करें – पूर्ण गाइड](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [docx को txt के रूप में सहेजें – Python के साथ Word Math को LaTeX में निर्यात करें](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [docx को txt के रूप में सहेजें – Word समीकरणों को निर्यात करने के लिए पूर्ण गाइड](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

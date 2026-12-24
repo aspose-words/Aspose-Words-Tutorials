@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Markdownsaveoptions
-
 
 معالجة الكلمات باستخدام MarkdownSaveOptions هو مورد مُفصّل يُرشدك خلال عملية معالجة الكلمات باستخدام MarkdownSaveOptions باستخدام مكتبة Aspose.Words لـ .NET. تُقدّم هذه الدروس شرحًا مُفصّلًا، وشفرة مصدرية كاملة، وأمثلة عملية لفهم MarkdownSaveOptions واستخدامها لتصدير مستندات Word إلى تنسيق Markdown. ستتعلم كيفية تخصيص خيارات التصدير، مثل إدارة الصور، ومحاذاة محتويات الجداول، وتحويل الأنماط، وغيرها. يُعدّ هذا المورد ضروريًا للمطورين الذين يتطلعون إلى دمج وظيفة تصدير Markdown في تطبيقاتهم باستخدام Aspose.Words لـ .NET.
 
@@ -24,12 +17,7 @@
 | [التصدير إلى Markdown مع محاذاة محتوى الجدول](./export-into-markdown-with-table-content-alignment/) | تعلّم كيفية تصدير مستندات Word إلى Markdown مع جداول مُحاذاة باستخدام Aspose.Words لـ .NET. اتبع دليلنا خطوة بخطوة للحصول على جداول Markdown مثالية. |
 | [تعيين مجلد الصور](./set-images-folder/) حوّل مستندات Word إلى Markdown مع محاذاة الجداول بشكل صحيح باستخدام Aspose.Words لـ .NET. اتبع دليلنا المفصل للحصول على نتائج مثالية. |
 
-
-
-
 ### [تحويل docx إلى markdown – دليل خطوة بخطوة C#](./convert-docx-to-markdown-step-by-step-c-guide/)
-
-
 
 ### [حفظ docx كـ markdown – دليل C# كامل مع استخراج الصور](./save-docx-as-markdown-complete-c-guide-with-image-extraction/)
 
@@ -39,13 +27,6 @@
 ### [حفظ docx كـ markdown – دليل كامل مع استخراج الصور](./save-docx-as-markdown-complete-guide-with-image-extraction/)
 
 ### [كيفية تصدير Markdown من Word – دليل C# كامل](./how-to-export-markdown-from-word-complete-c-guide/)
-
-
-
-
-
-
-
 
 ### [حفظ صور Word – تحويل Word إلى Markdown باستخدام Aspose](./save-word-images-convert-word-to-markdown-with-aspose/)
 
@@ -57,20 +38,13 @@
 
 ### [حفظ docx كـ markdown واستخراج الصور – دليل C#](./save-docx-as-markdown-extract-images-c-guide/)
 
-
 ### [تحويل DOCX إلى Markdown – دليل كامل باستخدام Aspose.Words](./convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-
 
 ### [كيفية تضمين الصور في Markdown من DOCX](./how-to-embed-images-in-markdown-from-docx/)
 
-
 ### [حفظ Word كـ markdown مع الصور – دليل خطوة بخطوة C#](./save-word-as-markdown-with-images-c-step-by-step-guide/)
 
-
-
 ### [الحفاظ على فواصل الأسطر: تحويل DOCX إلى Markdown](./preserve-line-breaks-convert-docx-to-markdown/)
-
 
 ### [تحديد امتداد الملف أثناء تحويل DOCX إلى Markdown – دليل كامل](./determine-file-extension-while-converting-docx-to-markdown-c/)
 
@@ -78,23 +52,13 @@
 
 ### [تحويل Word إلى Markdown – استخراج الصور في C#](./convert-word-to-markdown-extract-images-in-c/)
 
-
-
-
-
-
 ### [إنشاء مجلد C# – تحويل Word إلى Markdown واستخراج الصور](./create-folder-c-convert-word-to-markdown-extract-images/)
-
-
 
 ### [إنشاء Markdown من Word باستخدام Aspose — دليل خطوة بخطوة](./create-markdown-from-word-with-aspose-step-by-step-guide/)
 
 ### [مجلد صور مخصص – تحويل Word إلى Markdown باستخدام Aspose.Words](./custom-image-folder-convert-word-to-markdown-with-aspose-wor/)
 
-
-
 ### [تحويل Word إلى Markdown – دليل كامل مع استخراج الصور](./convert-word-to-markdown-full-guide-with-image-extraction/)
-
 
 ### [حفظ Word كـ Markdown مع Aspose.Words – دليل C# كامل](./save-word-as-markdown-with-aspose-words-full-c-guide/)
 
@@ -105,11 +69,6 @@
 ### [حفظ Word كـ Markdown – دليل C# كامل](./save-word-as-markdown-complete-c-guide/)
 
 ### [إنشاء مجلد الأصول وتحويل DOCX إلى Markdown باستخدام Aspose.Words](./create-assets-folder-and-convert-docx-to-markdown-with-aspos/)
-
-
-
-
-
 
 ### [تحويل DOCX إلى Markdown في C# – دليل كامل](./convert-docx-to-markdown-in-c-complete-guide/)
 
@@ -123,7 +82,6 @@
 
 ### [تحويل docx إلى markdown وحفظ الصور من docx](./convert-docx-to-markdown-save-images-from-docx/)
 
-
 ### [إنشاء markdown من Word – دليل C# كامل](./create-markdown-from-word-full-c-guide/)
 
 ### [حفظ docx كـ markdown – دليل C# كامل مع Aspose.Words](./save-docx-as-markdown-complete-c-guide-with-aspose-words/)
@@ -132,12 +90,10 @@
 
 ### [كيفية حفظ Markdown – دليل كامل مع استخراج الصور](./how-to-save-markdown-full-guide-with-image-extraction/)
 
-
 ### [إنشاء markdown من Word باستخدام Aspose.Words – دليل C# كامل](./create-markdown-from-word-with-aspose-words-full-c-guide/)
 ### [كيفية استخدام Aspose لتحويل DOCX إلى Markdown مع تصدير الرياضيات](./how-to-use-aspose-to-convert-docx-to-markdown-with-math-expo/)
 
 ### [حفظ Word كـ Markdown – دليل C# كامل لتصدير صور Word](./save-word-as-markdown-complete-c-guide-to-export-word-images/)
-
 
 ### [حفظ المستند كـ markdown باستخدام C# – دليل كامل](./save-document-as-markdown-with-c-full-guide/)
 ### [حفظ docx كـ markdown – تصدير معادلات Word إلى LaTeX باستخدام Aspose.Words](./save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
@@ -147,14 +103,3 @@
 ### [حفظ markdown كـ docx في C# – دليل خطوة بخطوة](./save-markdown-as-docx-in-c-step-by-step-guide/)
 
 ### [Aspose docx إلى markdown – دليل كامل للتحويل واستخراج الصور](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

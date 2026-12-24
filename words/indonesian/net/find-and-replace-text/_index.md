@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumen Word - Temukan dan Ganti Teks
 
 Tutorial Temukan dan Ganti Teks menjelaskan cara menggunakan fitur Temukan dan Ganti teks untuk melakukan pengeditan cepat dan efisien dalam dokumen Word Anda. Anda akan mempelajari cara mencari kata, frasa, atau pola tertentu dan menggantinya dengan konten baru. Dengan teknik ini, Anda dapat mengotomatiskan tugas pengeditan teks, menghemat waktu, dan meningkatkan efisiensi alur kerja pemrosesan dokumen Anda.
@@ -38,13 +32,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Cara Membuat Templat Dokumen dan Mengisinya dengan Data di C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Pelajari cara membuat templat dokumen dan mengisinya dengan data menggunakan C# dan Aspose.Words untuk .NET. |
 | [Cara mengganti placeholder dalam file DOCX dengan Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Pelajari cara mengganti placeholder dalam file DOCX menggunakan Aspose.Words untuk .NET dengan contoh kode langkah demi langkah. |
 | [Cara melakukan mail merge dokumen dengan Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Pelajari cara melakukan mail merge dokumen menggunakan Aspose.Words untuk .NET dengan contoh kode langkah demi langkah. Bahasa Indonesia: |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

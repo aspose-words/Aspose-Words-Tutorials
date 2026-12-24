@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คุณสมบัติเอกสารและการจัดการข้อมูลเมตา
-
 
 ## บทนำเกี่ยวกับคุณสมบัติของเอกสารและข้อมูลเมตา
 
@@ -148,14 +141,3 @@ pip install aspose-words
 - ใช้คุณสมบัติที่กำหนดเองสำหรับบริบทเพิ่มเติม
 - ตรวจสอบและอัปเดตข้อมูลเมตาเป็นประจำ
 - ปกป้องข้อมูลที่ละเอียดอ่อนที่มีอยู่ในข้อมูลเมตา
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

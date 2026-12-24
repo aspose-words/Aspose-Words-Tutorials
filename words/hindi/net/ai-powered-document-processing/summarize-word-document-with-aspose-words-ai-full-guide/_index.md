@@ -58,10 +58,6 @@ title: Aspose.Words AI के साथ Word दस्तावेज़ का 
 url: /hi/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words AI के साथ Word दस्तावेज़ का सारांश बनाएं – पूर्ण गाइड
 
 क्या आपको कभी **summarize Word document** सामग्री को खुद कॉपी‑पेस्ट किए बिना सारांशित करने की ज़रूरत पड़ी है? आप अकेले नहीं हैं। इस गाइड में हम आपको Aspose.Words AI का उपयोग करके **summarize Word document** फ़ाइलों को साफ़, एंड‑टू‑एंड तरीके से कैसे सारांशित करें, दिखाएंगे, और साथ ही **set API key environment** वेरिएबल्स को कैसे सेट करें ताकि इंजन OpenAI या Google से बात कर सके। अंत तक आप कुछ ही C# लाइनों में **extract summary from report** फ़ाइलों से सारांश निकाल पाएँगे।
@@ -298,8 +294,3 @@ A: `maxSentences` आर्ग्यूमेंट बढ़ाएँ। ध्
 
 - [Aspose.Words for .NET में Word दस्तावेज़ बनाएं और स्टाइल करें](/words/english/net/document-styling/apply-paragraph-style/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में टेक्स्ट वॉटरमार्क जोड़ें](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

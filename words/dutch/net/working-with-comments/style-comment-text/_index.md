@@ -80,23 +80,11 @@ og_description: Bekijk hoe je programmatisch opmerkingen toevoegt en ze een aang
 og_image_alt: Schermafbeelding van een Word‑document met gestileerde opmerkingtekst, gemaakt met Aspose.Words voor .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste stijl toepassen op opmerkingtekst in Word‑documenten met Aspose.Words voor .NET
 Deze tutorial laat zien hoe je Aspose.Words voor .NET kunt gebruiken om programmatisch opmerkingen toe te voegen aan een Word‑bestand en vervolgens een aangepaste alinea‑stijl toe te passen op elke opmerking‑alinea. Door opmerkingtekst te stijlen kun je ervoor zorgen dat alle aantekeningen de bedrijfsbranding volgen zonder handmatige opmaak. Het voorbeeld behandelt het maken van opmerkingen, het definiëren van een stijl en het toewijzen van die stijl aan elk opmerking‑blok.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -139,12 +127,3 @@ A: Het retourneert elk `Comment`‑knooppunt in de documentboom, inclusief genes
 
 **Q: Als ik de code meerdere keren op hetzelfde document uitvoer, worden er dan dubbele "BrandComment"‑stijlen aangemaakt?**  
 A: Nee, `document.Styles.Add` maakt een stijl alleen aan als er nog geen stijl met die naam bestaat; latere uitvoeringen zullen de bestaande "BrandComment"‑stijl hergebruiken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

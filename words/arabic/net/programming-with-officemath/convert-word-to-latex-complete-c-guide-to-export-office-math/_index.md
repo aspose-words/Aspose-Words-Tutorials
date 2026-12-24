@@ -22,10 +22,6 @@ title: تحويل Word إلى LaTeX – دليل C# الكامل لتصدير م
 url: /ar/net/programming-with-officemath/convert-word-to-latex-complete-c-guide-to-export-office-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Word إلى LaTeX – دليل كامل بلغة C#
 
 هل احتجت يوماً إلى **تحويل Word إلى LaTeX** وشعرت بالعقبة عند التعامل مع “Office Math”؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون الحفاظ على المعادلات أثناء الانتقال من ملف .docx إلى مصدر LaTeX. الخبر السار؟ ببضع أسطر من C# و Aspose.Words يمكنك أتمتة العملية بالكامل—بدون الحاجة إلى النسخ واللصق اليدوي.
@@ -202,8 +198,3 @@ class WordToLatexConverter
 هل أنت مستعد للخطوة التالية؟ جرّب إدخال ملف `.txt` المُولَّد في قالب LaTeX، أتمتة تجميع PDF باستخدام `pdflatex`، أو استكشاف صيغ Aspose الأخرى مثل `SaveFormat.Pdf` لتصدير PDF بنقرة واحدة. السماء هي الحد عندما تجمع مكتبة قوية مع استراتيجية تحويل واضحة.
 
 برمجة سعيدة، ولتظهر معادلاتك دائماً بشكل مثالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

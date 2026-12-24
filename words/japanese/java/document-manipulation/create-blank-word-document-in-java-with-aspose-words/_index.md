@@ -35,10 +35,6 @@ title: Aspose.Words を使用して Java で空白の Word 文書を作成する
 url: /ja/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.Wordsを使用して空白のWord文書を作成する
 
 If you need to **create blank word document** programmatically, Aspose.Words for Java makes it straightforward. This guide walks you through creating a blank word document, adding a plain‑text control, **set placeholder text**, and finally **save document as docx** for downstream processing.
@@ -200,15 +196,9 @@ public class SDTDemo {
         // Step 5
 ```
 
-
 ## 次に学ぶべきことは？
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [JavaでWord文書を作成 – 影付き長方形シェイプを追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Javaでプレーンテキストファイルを作成する方法](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

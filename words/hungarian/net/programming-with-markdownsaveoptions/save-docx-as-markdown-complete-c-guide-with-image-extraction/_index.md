@@ -25,10 +25,6 @@ title: DOCX mentése markdown formátumba – Teljes C# útmutató képek kinyer
 url: /hu/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése markdownként – Teljes C# útmutató képek kinyerésével
 
 Gondolkodtál már azon, hogyan **save docx as markdown**-t végezhetsz anélkül, hogy elveszítenéd a beágyazott képeket? Nem vagy egyedül. Számos fejlesztőnek kell Word tartalmat átemelnie statikus weboldalakra, dokumentációs folyamatokba vagy fej nélküli CMS‑ekbe, és a szokásos másol‑beilleszt trükkök egyszerűen nem elegendőek.  
@@ -238,8 +234,3 @@ Készen állsz a következő lépésre? Próbáld meg egy ciklusban konvertálni
 ---
 
 ![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

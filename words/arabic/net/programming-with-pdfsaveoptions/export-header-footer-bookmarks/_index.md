@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير الإشارات المرجعية لرأس وتذييل مستند Word إلى مستند PDF
 
 ## مقدمة
@@ -97,14 +91,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.ExportHeaderFooterBookmarks.pdf", 
 ### هل يمكنني استخدام هذه الطريقة لأنواع أخرى من المستندات مثل DOCX أو RTF؟
 
 نعم، يدعم Aspose.Words for .NET أنواعًا مختلفة من المستندات، بما في ذلك DOCX وRTF وغيرها.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

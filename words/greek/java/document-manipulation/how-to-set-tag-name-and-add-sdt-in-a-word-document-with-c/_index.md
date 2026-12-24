@@ -36,10 +36,6 @@ title: Πώς να ορίσετε το όνομα ετικέτας και να �
 url: /el/java/document-manipulation/how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το όνομα ετικέτας και να προσθέσετε SDT σε έγγραφο Word με C#
 
 Εάν χρειάζεστε να **ορίσετε το όνομα ετικέτας** για ένα StructuredDocumentTag (SDT) ενώ εργάζεστε με αρχεία Word, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που **δημιουργεί έναν έλεγχο περιεχομένου**, γράφει κείμενο στην ετικέτα και **τροποποιεί το έγγραφο Word** από την αρχή μέχρι το τέλος.
@@ -223,8 +219,3 @@ Document saved to: YOUR_DIRECTORY\output.docx
 
 - [Προσθήκη περιεχομένου χρησιμοποιώντας Document Builder στο Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Έγγραφο Word - Πώς να αφαιρέσετε περιεχόμενο](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

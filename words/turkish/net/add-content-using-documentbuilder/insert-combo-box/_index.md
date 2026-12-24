@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET ile bir Word belgesine Combo Box Form Field ekleyin
 Bu öğreticide, Aspose.Words for .NET'in DocumentBuilder'ını kullanarak yeni bir Word belgesi oluşturmayı ve önceden tanımlı öğelerle doldurulmuş bir combo kutusu form alanı eklemeyi gösterir. Adım adım kodu izleyerek, combo kutusu seçeneklerini nasıl yapılandıracağınızı ve ardından belgeyi etkileşimli formlarda kullanmak üzere nasıl kaydedeceğinizi göreceksiniz.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Evet—`InsertComboBox`'ı çağırmadan önce `DocumentBuilder` imlecini `Mo
 
 **Q: Bu kod hangi dosya formatını oluşturur ve eski Word sürümlerinde açılabilir mi?**
 A: Kod, Word 2007 ve sonraki sürümlerinin yanı sıra OpenXML formatını destekleyen herhangi bir uygulama tarafından açılabilen bir .docx dosyası kaydeder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

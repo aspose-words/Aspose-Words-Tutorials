@@ -22,10 +22,6 @@ title: anpassad bildmapp – Konvertera Word till Markdown med Aspose.Words
 url: /sv/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # anpassad bildmapp – Convert Word to Markdown with Aspose.Words
 
 Har du någonsin undrat hur du **custom image folder** din Word‑till‑Markdown‑konvertering så att bilderna hamnar exakt där du vill ha dem? Du är inte ensam. Många utvecklare stöter på problem när standardbeteendet i Aspose.Words sprider bilder i samma mapp som Markdown‑filen, vilket gör projektstädning till en mardröm.  
@@ -263,8 +259,3 @@ Känn dig fri att experimentera: byt `SaveFormat.Jpeg` mot `SaveFormat.Png`, lä
 ---
 
 *Redo för nästa utmaning?* Prova att kedja denna konvertering med en statisk webbplatsgenerator som Hugo eller MkDocs för att automatisera ditt dokumentationsflöde. Eller utforska Aspose.Words **HTML**‑ och **PDF**‑exportörer för multi‑format publicering. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Thuộc tính Tài liệu Tùy chỉnh
 
 ## Giới thiệu
@@ -116,14 +110,3 @@ Kiểm tra các [tài liệu](https://reference.aspose.com/words/net/) để bi�
 
 ### 5. Làm thế nào tôi có thể mua giấy phép Aspose.Words cho .NET?
 Bạn có thể [mua giấy phép](https://purchase.aspose.com/buy) trực tiếp từ trang web Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

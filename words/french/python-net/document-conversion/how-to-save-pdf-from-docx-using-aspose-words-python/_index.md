@@ -38,10 +38,6 @@ title: Comment enregistrer un PDF à partir d’un DOCX avec Aspose.Words (Pytho
 url: /fr/python/document-conversion/how-to-save-pdf-from-docx-using-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un PDF à partir d'un DOCX avec Aspose.Words (Python)
 
 Si vous avez besoin de **how to save pdf** à partir d'un fichier DOCX, ce guide vous fournit une solution complète, prête à l'emploi. Que vous construisiez un service de génération de documents ou que vous automatisiez l'exportation de rapports, vous apprendrez comment **save docx as pdf**, contrôler la gestion des formes, et terminer avec un PDF propre.
@@ -216,8 +212,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convertir DOCX en PDF en Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Comment charger du HTML et enregistrer en DOCX avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

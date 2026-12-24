@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de texto com Sdt
 
 Os tutoriais do Aspose.Words para .NET permitem que você explore os recursos da biblioteca em profundidade e aprenda a programar com conteúdo estruturado no Word usando Controles de Conteúdo Estruturado (SDTs). Estes tutoriais passo a passo guiam você pelas etapas necessárias para criar, manipular e extrair dados de controles SDT em seus documentos do Word.
@@ -44,13 +38,3 @@ Os exemplos de código fornecidos nos tutoriais ajudarão você a entender os co
 | [Como adicionar controle de conteúdo Word em um documento Word usando Aspose.Words](./how-to-add-content-control-word-in-a-word-document-using-asp/) | Aprenda a inserir um controle de conteúdo em um documento Word usando Aspose.Words para .NET passo a passo. |
 | [Criar novo documento Word e inserir controle de conteúdo em C#](./create-new-word-document-and-insert-content-control-in-c/) | Aprenda a criar um documento Word e inserir um controle de conteúdo usando C# com Aspose.Words para .NET. |
 | [Como criar documento Word com controles de conteúdo em C#](./how-to-create-word-document-with-content-controls-in-c/) | Aprenda a criar um documento Word contendo controles de conteúdo usando C# e Aspose.Words para .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

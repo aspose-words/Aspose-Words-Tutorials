@@ -23,10 +23,6 @@ title: Word Belgesinden PNG Izgarası Oluşturma – Adım Adım Rehber
 url: /tr/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinden PNG Izgarası Oluşturma – Tam C# Öğreticisi
 
 Hiç çok sayfalı bir Word dosyasından **png ızgarası oluşturma** ihtiyacı duydunuz mu ve bunu görüntüleri manuel olarak birleştirmeden nasıl yapacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama veya arşivleme senaryosunda uzun bir .docx dosyanız olur ve birden fazla sayfayı aynı anda gösteren tek bir görüntü istersiniz—örneğin bir küçük resim sayfası ya da hızlı ön izleme.
@@ -193,8 +189,3 @@ Bunların tümü aynı temel kavramlar olan **word'ı görüntüye dönüştürm
 Artık herhangi bir çok sayfalı Word belgesinden **png ızgarası oluşturma** için eksiksiz, üretim‑hazır bir yönteme sahipsiniz. Belgeyi yükleyerek, `ImageSaveOptions`'ı ızgara düzeni için yapılandırarak ve tek bir çağrıyla kaydederek, **word'ı png'ye dönüştürme**, **görüntü çözünürlüğünü ayarlama** ve **docx'i png olarak kaydetme** konularını kapsadınız.  
 
 Deneyin, sütun sayısını ayarlayın, DPI ile oynayın ve ne kadar hızlı profesyonel görünümlü ön izleme sayfaları oluşturabileceğinizi izleyin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

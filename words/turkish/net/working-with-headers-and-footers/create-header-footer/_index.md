@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üstbilgi Altbilgi Oluştur
 
 ## giriiş
@@ -196,15 +190,3 @@ Kapsamlı belgeleri şurada bulabilirsiniz: [Aspose.Words API dokümantasyon say
 ### Aspose.Words için destek mevcut mu?
 
 Evet, Aspose, kendi aracılığıyla destek sunuyor [destek forumu](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Hoe maak je een cirkeldiagram in Word en sla je het op als PNG
 url: /nl/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een pie chart in Word en sla je het op als PNG
 
 Als je **create pie chart** objecten moet maken binnen een Microsoft Word‑bestand, laat deze gids je precies zien hoe je dat doet met Java. Je leert ook hoe je **add data series** aan het diagram kunt toevoegen en **save chart as PNG** zodat de visual buiten Word opnieuw kan worden gebruikt.
@@ -167,8 +163,6 @@ Kopieer de volgende klasse naar je project, pas de bestands‑paden aan en voer 
 3. **Save the chart as PNG** (`radial.png`).
 4. Sla het gewijzigde Word‑bestand op als `output.docx`.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -176,8 +170,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een kolomdiagram met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Maak een Word Scatter Chart met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Voeg een kolomdiagram in Word in met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

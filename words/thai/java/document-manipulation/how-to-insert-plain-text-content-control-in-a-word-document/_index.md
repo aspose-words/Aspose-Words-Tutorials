@@ -59,10 +59,6 @@ title: วิธีแทรกการควบคุมเนื้อหา�
 url: /th/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรก plain text content control ในเอกสาร Word ด้วย C#
 
 หากคุณต้องการ **แทรก plain text content control** ลงในไฟล์ Word, บทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าทำอย่างไรโดยใช้ Aspose.Words for .NET ไม่ว่าคุณจะกำลังสร้างบริการสร้างเอกสารอัตโนมัติหรือทำแบบฟอร์มอัตโนมัติ ขั้นตอนต่อไปนี้จะช่วยให้คุณเพิ่มพื้นที่ที่สามารถใช้ซ้ำและแก้ไขได้ซึ่งผู้ใช้ปลายทางสามารถกรอกข้อมูลได้
@@ -250,8 +246,3 @@ namespace InsertPlainTextContentControl
 - [วิธีสร้าง content control ด้วย C# และ Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [สร้างเอกสาร Word ใหม่และแทรก content control ด้วย C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [เพิ่มเนื้อหาโดยใช้ Document Builder ใน Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

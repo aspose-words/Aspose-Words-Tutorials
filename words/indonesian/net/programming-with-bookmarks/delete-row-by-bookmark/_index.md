@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Baris Berdasarkan Bookmark di Dokumen Word
 
 ## Perkenalan
@@ -98,14 +92,3 @@ Ya, Aspose.Words untuk .NET menyediakan berbagai metode untuk menavigasi dan mem
 
 ### Apakah metode ini berfungsi untuk semua jenis dokumen Word?
 Metode ini berfungsi untuk dokumen yang kompatibel dengan Aspose.Words for .NET. Pastikan format dokumen Anda didukung.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

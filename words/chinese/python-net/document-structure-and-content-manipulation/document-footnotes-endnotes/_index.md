@@ -7,12 +7,7 @@ weight: 14
 url: /zh/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 探索 Word 文档中的脚注和尾注
-
 
 脚注和尾注是 Word 文档中必不可少的元素，可让您提供其他信息或参考资料，而不会破坏内容的主要流程。这些工具通常用于学术、专业甚至创意写作，以提高您作品的清晰度和可信度。在本指南中，我们将探讨如何使用 Aspose.Words for Python API 在 Word 文档中有效使用脚注和尾注。
 
@@ -113,9 +108,3 @@ Aspose.Words允许您自定义脚注和尾注的外观和格式：
 ### 我可以将脚注转换为尾注吗？
 
 是的，您可以使用 Aspose.Words for Python 将脚注转换为尾注，方法是删除脚注并在其位置创建相应的尾注。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

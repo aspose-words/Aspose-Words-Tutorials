@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliser la police de la machine cible
 
 ## Introduction
@@ -119,15 +113,3 @@ Oui, vous pouvez utiliser le `DocumentRenderer` Classe pour prévisualiser le do
 
 ### Puis-je personnaliser davantage la sortie HTML ?
 Absolument ! Le `HtmlFixedSaveOptions` La classe fournit diverses propriétés permettant de personnaliser la sortie HTML. Explorez [documentation](https://reference.aspose.com/words/net/) pour toutes les options disponibles.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

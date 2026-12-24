@@ -25,10 +25,6 @@ title: Akadálymentes PDF létrehozása – Java útmutató Word dokumentumok ko
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférhető PDF létrehozása – Java útmutató a Word dokumentumok konvertálásához
 
 Valaha szükséged volt **hozzáférhető PDF** létrehozására egy Word fájlból, de nem tudtad, hogyan garantálhatod a PDF/UA megfelelőséget? Nem vagy egyedül. Sok fejlesztő küzd a „Word konvertálása PDF‑be” problémával, különösen akkor, ha a hozzáférhetőség követelmény a kormányzati szerződések vagy az inkluzív tervezési szabványok esetén.
@@ -196,8 +192,3 @@ A: Igen. Használd a `PdfSaveOptions.setEmbedStandardWindowsFonts(true)`‑t és
 ---
 
 Ennyivel végeztünk! Most már van egy megbízható, termelésre kész módod **hozzáférhető PDF** fájlok létrehozására Word dokumentumokból Java‑ban. Ha hibákkal találkozol vagy ötleteid vannak a bővítésekhez, hagyj egy megjegyzést alább. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

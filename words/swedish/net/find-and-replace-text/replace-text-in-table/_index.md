@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersätt text i tabell
 
 ## Introduktion
@@ -111,14 +105,3 @@ Aspose.Words för .NET låter dig ersätta text med olika objekt, inklusive bild
 
 ### Vad händer om texten som ska ersättas innehåller specialtecken?
 Specialtecken måste escape-tecken eller hanteras korrekt med hjälp av lämpliga metoder som tillhandahålls av Aspose.Words för .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

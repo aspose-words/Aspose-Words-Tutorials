@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 文档结构导出为 PDF 文档
 
 ## 介绍
@@ -93,14 +87,3 @@ Aspose.Words for .NET 是一个强大的库，允许开发人员以编程方式�
 
 ### 如果遇到问题该怎么办？
 您可以向 [Aspose 支持论坛](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdéscsomópont létrehozása és hozzáadása
 
 ## Bevezetés
@@ -90,14 +84,3 @@ Az Aspose közösségétől és támogató csapatától a következő elérhető
 
 ### Képes az Aspose.Words for .NET nagyméretű dokumentumokat kezelni?
 Abszolút! Az Aspose.Words for .NET-et úgy tervezték, hogy hatékonyan kezelje a nagyméretű dokumentumokat, így ideális vállalati szintű alkalmazásokhoz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

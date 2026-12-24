@@ -64,10 +64,6 @@ title: Comment enregistrer un document Word au format Markdown avec des équatio
 url: /fr/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un document Word au format Markdown avec des équations LaTeX à l’aide d’Aspose.Words pour Python
 
 Si vous devez **enregistrer Word au format Markdown** tout en conservant des équations complexes, ce guide vous montre exactement comment procéder. En configurant le `MarkdownSaveOptions`, vous pouvez également **exporter les équations Word vers LaTeX**, ce qui vous donne un fichier Markdown propre et portable qui rend les mathématiques correctement dans n’importe quel visualiseur compatible LaTeX.
@@ -250,8 +246,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Enregistrer Word au format Markdown – Guide complet pour convertir DOCX en Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [Enregistrer Word au format Markdown – Exporter les mathématiques vers LaTeX avec Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [Enregistrer docx au format Markdown – Exporter les équations Word vers LaTeX avec Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

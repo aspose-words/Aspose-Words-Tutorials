@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف صف بواسطة الإشارة المرجعية في مستند Word
 
 ## مقدمة
@@ -98,14 +92,3 @@ doc.Save("output-document.docx");
 
 ### هل تعمل هذه الطريقة مع جميع أنواع مستندات Word؟
 هذه الطريقة مناسبة للمستندات المتوافقة مع Aspose.Words لـ .NET. تأكد من دعم تنسيق مستندك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

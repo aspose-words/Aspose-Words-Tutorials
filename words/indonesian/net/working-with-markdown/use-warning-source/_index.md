@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gunakan Sumber Peringatan
 
 ## Perkenalan
@@ -114,14 +108,3 @@ Ya, Anda dapat menyesuaikan penanganan peringatan dengan menerapkan `IWarningCal
 
 ### Bagaimana cara menyimpan dokumen dalam format berbeda menggunakan Aspose.Words?
 Anda dapat menyimpan dokumen dalam berbagai format (seperti DOCX, PDF, Markdown) menggunakan `Save` metode dari `Document` kelas, menentukan format yang diinginkan sebagai parameter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

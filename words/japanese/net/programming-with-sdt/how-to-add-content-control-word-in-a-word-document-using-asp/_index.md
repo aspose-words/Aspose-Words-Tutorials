@@ -47,10 +47,6 @@ title: Aspose.Words を使用して Word 文書にコンテンツコントロー
 url: /ja/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word ドキュメントにコンテンツ コントロール ワードを追加する方法
 
 Word ファイルに **コンテンツ コントロール ワード** を追加する必要がある場合、このチュートリアルでは Aspose.Words for .NET ライブラリを使用して正確に行う方法を示します。フォームのようなドキュメントを作成したり、データ入力を自動化したりする場合でも、従業員の ID を 1 回の操作で取得する **コンテンツ コントロールの作成方法** を学べます。
@@ -149,8 +145,3 @@ doc.Save(@"C:\Temp\EmployeeForm.docx");
 - [Aspose.Words for .NET の Document Builder を使用したコンテンツの追加](/words/english/net/add-content-using-document-builder/)
 - [Aspose.Words for .NET を使用して Word ドキュメントにコンボ ボックス フィールドを追加](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Aspose.Words for .NET を使用して Word ドキュメントにチェック ボックス フィールドを追加](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

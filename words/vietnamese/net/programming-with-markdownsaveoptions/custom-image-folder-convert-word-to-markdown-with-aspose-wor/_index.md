@@ -23,10 +23,6 @@ title: Thư mục ảnh tùy chỉnh – Chuyển Word sang Markdown với Aspos
 url: /vi/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # custom image folder – Convert Word to Markdown with Aspose.Words
 
 Bạn đã bao giờ tự hỏi làm thế nào để **custom image folder** việc chuyển đổi Word‑to‑Markdown sao cho các hình ảnh được lưu đúng nơi bạn muốn chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi hành vi mặc định của Aspose.Words phân tán hình ảnh vào cùng một thư mục với tệp Markdown, khiến việc dọn dẹp dự án trở nên khó khăn.  
@@ -264,8 +260,3 @@ Hãy thoải mái thử nghiệm: thay `SaveFormat.Jpeg` bằng `SaveFormat.Png`
 ---
 
 *Ready for the next challenge?* Try chaining this conversion with a static‑site generator like Hugo or MkDocs to automate your documentation workflow. Or explore Aspose.Words’ **HTML** and **PDF** exporters for multi‑format publishing. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

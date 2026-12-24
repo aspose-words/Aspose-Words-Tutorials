@@ -22,10 +22,6 @@ title: إنشاء شكل مستطيل في بايثون – دليل كامل ل
 url: /ar/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل مستطيل – دليل كامل لمطوري بايثون
 
 هل احتجت يوماً إلى **create rectangle shape** في مستند Word وتساءلت كيف تضيف له ظلًا مصقولًا؟ ربما تقوم بإنشاء مولد تقارير وتهمك اللمسة البصرية—خاصة عندما يكون الناتج النهائي ملف PDF. الخبر السار؟ مع Aspose.Words for Python يمكنك ليس فقط **how to add shape** بل أيضًا تعديل كل خاصية للظل، من اللون إلى المسافة، ثم **save document as pdf** في تدفق واحد سلس.
@@ -202,8 +198,3 @@ print(f"PDF saved to {output_path}")
 لا تتردد في التجربة—غيّر `blur_radius`، العب بـ `direction`، أو استبدل `gray` بلون خاص بالعلامة التجارية. الـ API مرن بما يكفي ليُحدث تعديل بسيط تغييرًا كبيرًا في التأثير البصري.
 
 هل لديك أسئلة أو سيناريو صعب؟ اترك تعليقًا أدناه أو تواصل مع منتديات مجتمع Aspose. ترميز سعيد، واستمتع بالمستطيلات ذات الظلال الجميلة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Hogyan lehet a DOCX-et franciára fordítani és automatizálni a dokumen
 url: /hu/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan fordítsuk le a DOCX-et franciára és automatizáljuk a dokumentumfordítást
 
 Ha **translate DOCX to French**-ra van szükséged, ez az útmutató egy teljes, vég‑ponttól‑vég‑pontig megoldást mutat be az Aspose.Words használatával. Emellett megmutatjuk, hogyan **write summary to file**-t készíthetsz az OpenAI-val, ami egyetlen szkriptet biztosít, amely automatikusan lefordítja és összefoglalja a dokumentumokat.
@@ -252,8 +248,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Java szövegösszefoglalás és fordítás Aspose.Words & AI segítségével](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
 - [AI összefoglalás és fordítás Pythonban: Aspose.Words és OpenAI útmutató](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [Hogyan hozzunk létre egyszerű szövegfájlt Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

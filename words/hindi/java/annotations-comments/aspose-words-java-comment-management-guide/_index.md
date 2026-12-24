@@ -12,12 +12,6 @@ url: /hi/java/annotations-comments/aspose-words-java-comment-management-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ Comment Java कैसे जोड़ें
 
 Word दस्तावेज़ में प्रोग्रामेटिक रूप से टिप्पणियों का प्रबंधन एक भूलभुलैया में नेविगेट करने जैसा महसूस हो सकता है, विशेषकर जब आपको **how to add comment java** को साफ़ और दोहराने योग्य तरीके से करने की आवश्यकता हो। इस ट्यूटोरियल में हम टिप्पणियों को जोड़ने, उत्तर देने, प्रिंट करने, हटाने, पूर्ण के रूप में चिह्नित करने और यहां तक कि UTC टाइमस्टैम्प निकालने की पूरी प्रक्रिया को Aspose.Words for Java के साथ कवर करेंगे। अंत तक आप **how to delete comment replies** को भी जान जाएंगे जब आपको दस्तावेज़ को साफ़ करना हो।
@@ -212,11 +206,3 @@ assert currentComment.getDateTimeUtc().toString() == dateTime.toString();
 **अंतिम अपडेट:** 2025-11-25  
 **परीक्षित संस्करण:** Aspose.Words for Java 25.3  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

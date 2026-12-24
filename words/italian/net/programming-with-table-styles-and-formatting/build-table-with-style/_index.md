@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Costruisci un tavolo con stile
 
 ## Introduzione
@@ -154,14 +148,3 @@ Assolutamente sì! Aspose.Words per .NET supporta vari tipi di documenti, tra cu
 
 ### Dove posso trovare altri esempi e documentazione?
 Puoi trovare documentazione completa ed esempi su [Pagina di documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

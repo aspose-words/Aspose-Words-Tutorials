@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentstijlscheidingsteken in Word invoegen
 
 ## Invoering
@@ -147,14 +141,3 @@ Controleer of het bestandspad correct is en of u schrijfrechten hebt voor de opg
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Words?
 U kunt ondersteuning vinden en vragen stellen op de [Aspose-forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

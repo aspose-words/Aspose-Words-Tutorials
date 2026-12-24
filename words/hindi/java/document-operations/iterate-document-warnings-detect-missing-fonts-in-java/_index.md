@@ -23,10 +23,6 @@ title: 'दस्तावेज़ चेतावनियों को दो
 url: /hi/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ चेतावनियों को इटररेट करें – जावा में लापता फ़ॉन्ट्स का पता लगाएँ
 
 क्या आपको कभी Word फ़ाइल खोलते समय **iterate document warnings** करने की ज़रूरत पड़ी है और आप सोचते थे कि कौन से फ़ॉन्ट्स लापता हैं? आप अकेले नहीं हैं। लापता फ़ॉन्ट्स रिपोर्ट की रूपरेखा को बिगाड़ सकते हैं, और बिना उन्हें पहचानने के आप ऐसा दस्तावेज़ भेज सकते हैं जो मूल जैसा नहीं दिखेगा।  
@@ -149,8 +145,3 @@ Substituted with: Liberation Sans
 अगले चरण में, आप यह देखना चाह सकते हैं कि कैसे **load word document** को कस्टम फ़ॉन्ट स्रोतों (जैसे, कॉरपोरेट फ़ॉन्ट्स के फ़ोल्डर को जोड़ना) के साथ किया जाए या लापता फ़ॉन्ट्स को सीधे फ़ाइल में एम्बेड करके विभिन्न मशीनों पर लेआउट को सुरक्षित रखा जाए। दोनों विषय यहाँ कवर किए गए सामग्री पर स्वाभाविक रूप से आधारित हैं।
 
 कोडिंग का आनंद लें, और आपके PDFs हमेशा वही दिखें जैसा आप चाहते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

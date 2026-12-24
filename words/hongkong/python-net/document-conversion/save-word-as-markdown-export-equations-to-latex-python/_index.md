@@ -52,10 +52,6 @@ title: 將 Word 另存為 Markdown，將方程式匯出為 LaTeX（Python）
 url: /zh-hant/python/document-conversion/save-word-as-markdown-export-equations-to-latex-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 儲存為 Markdown，匯出方程式為 LaTeX（Python）
 
 如果你需要在保留複雜方程式的前提下 **將 Word 儲存為 Markdown**，本指南將一步一步說明。你將學會 **將 docx 轉換為 markdown**，並將每個 Office Math 物件匯出為 LaTeX，讓產生的 `.md` 檔案能在任何支援 LaTeX 數學的 Markdown 引擎中正確渲染。
@@ -174,8 +170,3 @@ for filename in os.listdir(source_dir):
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
 - [如何從 Word 儲存 Markdown – 完整 Python 教學](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

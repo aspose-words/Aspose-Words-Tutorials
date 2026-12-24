@@ -54,10 +54,6 @@ title: Aspose.Words를 사용하여 여러 워드 문서 생성
 url: /ko/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 여러 Word 문서 생성하기
 
 C#에서 **여러 Word 문서를 생성**해야 할 경우, Aspose.Words는 파일 처리에 필요한 보일러플레이트 코드를 없애는 간결한 API를 제공합니다. 청구서 시스템을 구축하거나 개인화된 편지를 일괄 생성해야 할 때, 이 가이드는 **템플릿에서 청구서 만들기**와 **워드 파일 일괄 생성**을 몇 줄의 코드만으로 수행하는 방법을 보여줍니다.
@@ -240,14 +236,8 @@ Parallel.ForEach(mergedDocument.Split(), (singleInvoice, state, index) =>
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각각은 단계별 설명과 완전한 코드 예제를 포함하고 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Aspose.Words를 사용한 Word 문서에 내용 추가 및 앞에 삽입하기](/words/english/net/document-sections/append-section-content/)
 - [Aspose.Words for Java로 여러 Word 파일 결합하기](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [Aspose.Words for .NET에서 Word 문서 행 서식 적용하기](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

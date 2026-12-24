@@ -59,23 +59,11 @@ og_description: تعلم كيفية تضمين علامة مائية نصية م
 og_image_alt: دليل يوضح كيفية إضافة علامة مائية نصية قطرية بخط مخصص إلى مستند Word باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء علامة مائية نصية قطرية بخط مخصص في مستند Word باستخدام Aspose.Words
 يأخذك هذا البرنامج التعليمي خطوة بخطوة عبر إنشاء مستند Word جديد، وتكوين علامة مائية نصية قطرية باستخدام إعدادات الخط التي تختارها، وتطبيقها عبر واجهة برمجة التطبيقات Document.Watermark.SetText، ثم حفظ النتيجة كملف .docx. في النهاية ستحصل على مستند مائي بشكل احترافي يُظهر علامتك التجارية أو ملكيتك. الشيفرة التفصيلية جاهزة للنسخ إلى أي مشروع .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -115,12 +103,3 @@ A: سيتراجع Word إلى الخط الافتراضي للعلامة الم�
 
 **Q: هل يمكن إضافة علامة مائية إلى ملف `.docx` موجود بدلاً من إنشاء ملف جديد؟**  
 A: حمّل الملف الموجود باستخدام `Document document = new Document(\"Existing.docx\");` ثم قم بتكوين `TextWatermarkOptions` واستدعِ `document.Watermark.SetText` كما هو موضح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ title: كيفية تعيين موضع الزر في مستند Word باستخد
 url: /ar/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط موضع الزر في مستند Word باستخدام Java
 
 إذا كنت بحاجة إلى **ضبط موضع الزر** داخل ملف Word، فإن هذا الدليل يوضح لك حلاً كاملاً وقابلاً للتنفيذ. سواءً كنت تبني قالبًا يتطلب تفاعل المستخدم أو تقوم بأتمتة نموذج، ستتعلم بالضبط **كيفية إدراج زر** باستخدام Aspose.Words for Java والتحكم في وضعه.
@@ -290,8 +286,3 @@ public class CommandButtonDemo {
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [إضافة حقل نموذج صندوق اختيار إلى مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [كيفية تحميل مستندات Word باستخدام Aspose.Words Java: دليل شامل](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

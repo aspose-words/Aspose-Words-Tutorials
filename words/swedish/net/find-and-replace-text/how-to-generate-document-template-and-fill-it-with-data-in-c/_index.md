@@ -33,10 +33,6 @@ title: Hur man genererar en dokumentmall och fyller den med data i C#
 url: /sv/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar dokumentmall och fyller den med data i C#
 
 Om du behöver **generate document template**-filer som kan återanvändas för fakturor, kontrakt eller rapporter, visar den här guiden exakt hur. Du kommer att lära dig att **populate word template**-platshållare, ersätta dem med riktiga värden, och slutligen **fill docx template**-filer programatiskt.
@@ -216,7 +212,6 @@ Experimentera med dessa variationer för att bygga en fullutrustad dokumentgener
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -224,8 +219,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Word-dokument - Hitta och ersätt text](/words/english/net/find-and-replace-text/)
 - [Generera Word-dokument](/words/english/java/word-processing/generate-word-document/)
 - [Återställ korrupt DOCX – Öppna & läs Word-dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

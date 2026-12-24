@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir título e descrição da tabela
 
 ## Introdução
@@ -102,14 +96,3 @@ Com certeza! Você pode personalizar quase todos os aspectos das suas tabelas e 
 
 ### E se eu quiser salvar o documento em um formato diferente?
 O Aspose.Words suporta salvar em vários formatos, como PDF, HTML e muito mais.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

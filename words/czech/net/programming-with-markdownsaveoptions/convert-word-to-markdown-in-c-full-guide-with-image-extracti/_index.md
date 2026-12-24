@@ -23,10 +23,6 @@ title: Převod Wordu do Markdownu v C# – Kompletní průvodce s extrakcí obr�
 url: /cs/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Wordu na Markdown v C# – Kompletní průvodce s extrakcí obrázků
 
 Už jste někdy potřebovali **převést Word na Markdown**, ale uvízli jste při zpracování vložených obrázků? Nejste v tom sami. Mnoho vývojářů narazí na problém, kdy převod rozptýlí obrázky do náhodného chaosu a markdown soubor tak zůstane s nefunkčními odkazy.  
@@ -246,8 +242,3 @@ Klidně experimentujte: upravte schéma pojmenování, přesměrujte markdown do
 Máte další scénáře, o které byste se chtěli zajímat – například převod tabulek, zachování vlastních stylů nebo zpracování velkých dávkách? Zanechte komentář nebo se podívejte na naše související návody na **c# convert docx markdown** a pokročilé techniky Aspose.Words.
 
 Šťastné kódování a ať se vám markdown vždy vykresluje perfektně!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

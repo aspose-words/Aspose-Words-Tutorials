@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للوصول – دليل جافا لتح�
 url: /ar/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF يمكن الوصول إليه – دليل Java لتحويل مستندات Word
 
 هل احتجت يوماً إلى **إنشاء PDF يمكن الوصول إليه** من ملف Word لكنك لم تكن متأكدًا من كيفية ضمان توافق PDF/UA؟ لست وحدك. يواجه العديد من المطورين مشكلة “تحويل Word إلى PDF” خاصةً عندما تكون إمكانية الوصول مطلبًا في العقود الحكومية أو معايير التصميم الشامل.
@@ -206,8 +202,3 @@ if (compliance == com.aspose.words.PdfCompliance.PDF_UA_1) {
 ---
 
 هذا كل شيء! الآن لديك طريقة موثوقة وجاهزة للإنتاج **create accessible PDF** من مستندات Word في Java. إذا واجهت أي صعوبات أو كان لديك أفكار لتوسعات، اترك تعليقًا أدناه. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

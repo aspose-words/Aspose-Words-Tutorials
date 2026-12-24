@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beállítása Mappák Több mappa
 
 ## Bevezetés
@@ -109,14 +103,3 @@ Nincs szigorú korlátozás a betűtípusmappák számára. Azonban ügyeljen a 
 
 ### Hogyan tudom ellenőrizni, hogy mely betűtípusokat használja a dokumentumom?
 Használhatod a `FontSettings.GetFontsSources` módszer a dokumentumhoz jelenleg beállított betűtípus-források lekérésére és ellenőrzésére.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

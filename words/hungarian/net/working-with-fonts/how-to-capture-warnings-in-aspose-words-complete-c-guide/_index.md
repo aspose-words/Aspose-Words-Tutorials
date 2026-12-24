@@ -24,10 +24,6 @@ title: Hogyan rögzítsük a figyelmeztetéseket az Aspose.Words-ben – Teljes 
 url: /hu/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rögzítsünk figyelmeztetéseket az Aspose.Words‑ben – Teljes C# útmutató
 
 Valaha is elgondolkodtál **arról, hogyan rögzítsd a figyelmeztetéseket**, amelyek megjelennek, amikor egy Word‑dokumentumot töltesz be az Aspose.Words‑szel? Lehet, hogy furcsa betűtípus‑változásokat látsz, és pontosan tudni szeretnéd, miért. Röviden, csatlakozhatsz a könyvtár figyelmeztetési rendszeréhez, **lekérheted a figyelmeztető üzeneteket**, és akár **kezelheted a hiányzó betűtípusokat** is, mielőtt azok tönkretennék a megjelenést.  
@@ -251,8 +247,3 @@ A következő lépések lehetnek:
 - A visszahívás kiterjesztése, hogy automatikusan cserélje a hiányzó betűtípusokat a márkád specifikus betűtípusaival.
 
 Nyugodtan kísérletezz – cseréld le a tartalék‑betűtípust, adj hozzá több dokumentumot a köteghez, vagy integráld a figyelmeztető gyűjtőt egy CI‑csővezetékbe, amely jelzi a betűtípus‑kapcsolódó regressziókat. Boldog kódolást, és legyenek a dokumentumaid mindig úgy megjelenítve, ahogy elvárod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

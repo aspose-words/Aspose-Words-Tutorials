@@ -25,10 +25,6 @@ title: DOCX als Markdown speichern – Vollständiger C#‑Leitfaden mit Bildext
 url: /de/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx als Markdown speichern – Vollständiger C#‑Leitfaden mit Bildextraktion
 
 Haben Sie sich jemals gefragt, wie man **docx als Markdown speichert**, ohne die eingebetteten Bilder zu verlieren? Sie sind nicht der Einzige. Viele Entwickler müssen Word‑Inhalte in statische Websites, Dokumentations‑Pipelines oder Headless‑CMSs übernehmen, und die üblichen Kopier‑Einfüge‑Tricks reichen einfach nicht aus.  
@@ -260,8 +256,3 @@ Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn gerne, geben Sie dem Re
 ---
 
 ![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

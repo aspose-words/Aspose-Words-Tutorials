@@ -67,10 +67,6 @@ title: Как редактировать сноску в Java с помощью 
 url: /ru/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как редактировать сноску в Java с Aspose.Words
 
 Если вам нужно **how to edit footnote** в документе Word с использованием Java, это руководство показывает полный процесс. Вы узнаете, как добавить пользовательское тире, изменить линию сноски и установить выравнивание абзаца, чтобы разделитель сносок выглядел профессионально.
@@ -218,8 +214,3 @@ public class FootnoteSeparatorDemo {
 - [Установить позицию сноски и концевой сноски](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words для Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Как задать LoadOptions в Aspose.Words для Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

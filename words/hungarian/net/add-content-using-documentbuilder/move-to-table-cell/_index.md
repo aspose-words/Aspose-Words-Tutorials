@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ugrás a táblázat cellájába Word dokumentumban
 
 ## Bevezetés
@@ -103,16 +97,3 @@ Igen, `DocumentBuilder` lehetővé teszi képek, táblázatok és egyéb elemek 
 
 ### Hogyan menthetem el a módosított dokumentumot?
 Használd a `Save` a módszer `Document` osztály a módosítások mentéséhez. Például: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

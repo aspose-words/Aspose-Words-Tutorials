@@ -56,10 +56,6 @@ title: Ustaw rozmiar przycisku w Wordzie przy użyciu Javy – Kompletny przewod
 url: /pl/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw rozmiar przycisku w Wordzie przy użyciu Javy – Kompletny przewodnik Aspose.Words
 
 Zastanawiałeś się kiedyś, jak **ustawić rozmiar przycisku** wewnątrz pliku Word bez otwierania interfejsu? Nie jesteś jedyny. Gdy musisz na bieżąco generować dokument wypełniony formularzem — na przykład pakiet powitalny z przyciskiem „Submit” — robienie tego programowo oszczędza godziny ręcznej pracy.
@@ -234,8 +230,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ustawić LoadOptions w Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Jak usunąć stopki z dokumentów Word przy użyciu Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java&#58; Kompletny przewodnik po przetwarzaniu dokumentów Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

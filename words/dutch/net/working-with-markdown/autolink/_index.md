@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisch koppelen
 
 ## Invoering
@@ -102,14 +96,3 @@ Ja, u kunt hyperlinks anders stylen door de `Font` eigenschappen voordat u elke 
 
 ### Hoe kan ik een bestaande hyperlink bijwerken of wijzigen?
 kunt een bestaande hyperlink bijwerken door deze via de documentknooppunten te openen en de eigenschappen ervan te wijzigen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 利用Word文件中的註解功能
-
 
 評論在協作和審查文件中起著至關重要的作用，允許多個人在 Word 文件中分享他們的想法和建議。 Aspose.Words for Python 提供了強大的 API，使開發人員能夠毫不費力地處理 Word 文件中的註解。在本文中，我們將探討如何使用 Aspose.Words for Python 來利用 Word 文件中的註解功能。
 
@@ -155,13 +148,3 @@ pip install aspose-words
 ### Aspose.Words for Python 是否支援為特定範圍的文字新增註解？
 
 當然，您可以使用 Aspose.Words for Python 的豐富 API 為文件中的特定文字範圍新增註解。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

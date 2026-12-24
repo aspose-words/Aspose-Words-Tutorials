@@ -24,10 +24,6 @@ title: C# में docx को markdown में निर्यात – प
 url: /hi/net/programming-with-markdownsaveoptions/export-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में docx को markdown में निर्यात करें – पूर्ण गाइड
 
 क्या आपको कभी **export docx to markdown** करने की ज़रूरत पड़ी है लेकिन आप यह नहीं जानते थे कि कौन‑सी लाइब्रेरी फॉर्मेटिंग खोए बिना यह कर सके? आप अकेले नहीं हैं। कई डेवलपर्स को *convert Word to markdown* करने पर समस्या आती है क्योंकि बिल्ट‑इन टूल्स या तो महत्वपूर्ण व्हाइटस्पेस को हटा देते हैं या टेबल्स को बिगाड़ देते हैं।
@@ -225,8 +221,3 @@ foreach (var file in docxFiles)
 ---
 
 ![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

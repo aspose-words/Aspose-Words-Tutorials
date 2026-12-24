@@ -59,10 +59,6 @@ title: Create Blank Word Document and Add Shadow to Shape – Full Python Guide
 url: /python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Blank Word Document and Add Shadow to Shape – Full Python Guide
 
 Ever needed to **create blank word document** from scratch and then make a shape pop with a subtle shadow? You're not the only one. Whether you’re building a templating engine or just prototyping a report, mastering how to add shadow to a shape can give your Word files that professional polish.
@@ -259,15 +255,8 @@ Each of these builds on the core concepts covered here, so feel free to experime
 
 **In a nutshell:** You now know how to **create blank word document**, **add shadow to shape**, understand the **how to add shadow** details (blur, offset), and confidently **apply shadow color** for a polished look. Give it a try in your next reporting project—no more dull rectangles
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

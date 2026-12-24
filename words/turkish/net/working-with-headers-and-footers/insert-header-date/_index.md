@@ -64,23 +64,11 @@ og_description: Aspose.Words ile Word üstbilginize canlı bir tarih alanı yerl
 og_image_alt: Aspose.Words for .NET kullanarak bir Word belgesi üstbilgisine dinamik bir DATE alanı nasıl ekleyeceğinizi gösteren ekran görüntüsü
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Word belgesine Dinamik Üstbilgi Tarihi ekleyin
 Bu öğreticide, Aspose.Words for .NET'teki Document ve DocumentBuilder sınıflarını kullanarak bir Word belgesinin birincil üstbilgisine dinamik bir DATE alanı eklemenin nasıl yapılacağı gösterilir. Eklenen alan, belge her açıldığında otomatik olarak geçerli tarihe güncellenir ve üstbilginizin her zaman en son tarihi yansıtmasını sağlar. Alanı eklemek ve güncellenmiş dosyayı kaydetmek için adım adım kodu izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: `MoveToHeaderFooter` çağrısında `HeaderFooterType.HeaderPrimary` yerine `
 
 **Q: Belge daha sonra açıldığında DATE alanı otomatik olarak güncellenir mi?**  
 A: Alan sadece `\\@` switch'i ile eklenir; bu, Word'e alan her yenilendiğinde (örneğin dosya açıldığında veya Ctrl+Alt+F9 tuşlarına basıldığında) geçerli tarihi göstermesini söyler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Uložení Wordu jako Markdown – kompletní průvodce s použitím Aspos
 url: /cs/java/document-conversion-and-export/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Wordu jako Markdown – kompletní průvodce s použitím Aspose.Words
 
 Pokud potřebujete **uložit Word jako Markdown**, tento průvodce vám ukáže připravené řešení připravené k okamžitému spuštění. Uvidíte, jak **převést docx na markdown**, nakonfigurovat export tabulek jako HTML a vytvořit čistý soubor Markdown jedním voláním API.
@@ -303,8 +299,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Ukládání obrázků z Wordu – převod Wordu do Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Převod docx na markdown – export matematických rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

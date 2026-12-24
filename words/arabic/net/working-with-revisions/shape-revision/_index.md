@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مراجعة الشكل
 
 ## مقدمة
@@ -135,14 +129,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح للمطورين بإن�
 
 ### هل يمكنني استخدام Aspose.Words لـ .NET مع لغات .NET أخرى بالإضافة إلى C#؟
 بالتأكيد! يُمكن استخدام Aspose.Words for .NET مع أي لغة .NET، بما في ذلك VB.NET وF#.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

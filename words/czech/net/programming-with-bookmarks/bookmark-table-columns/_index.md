@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sloupců tabulky do záložek v dokumentu Word
 
 ## Zavedení
@@ -133,15 +127,3 @@ Podporu od komunity Aspose a odborníků můžete získat na webových stránká
 
 ### Je k dispozici zkušební verze Aspose.Words pro .NET?
 Ano, můžete získat bezplatnou zkušební verzi od [zde](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

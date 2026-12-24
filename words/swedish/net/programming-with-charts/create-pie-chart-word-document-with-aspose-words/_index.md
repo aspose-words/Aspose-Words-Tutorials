@@ -53,10 +53,6 @@ title: Skapa ett Word‑dokument med ett cirkeldiagram med Aspose.Words
 url: /sv/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa pajdiagram Word-dokument med Aspose.Words
 
 Om du behöver **skapa pajdiagram Word-dokument** programatiskt, visar den här handledningen exakt hur. Vi går igenom hur du infogar ett diagram, **anpassar färger på pajdiagram**, och **ändrar färg på pajskiva** med Aspose.Words för .NET.
@@ -234,8 +230,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Infoga områdesdiagram i Word-dokument | Aspose.Words för .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Skapa spridningsdiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

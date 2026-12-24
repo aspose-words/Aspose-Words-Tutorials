@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten beveiligen in Aspose.Words voor Java
-
 
 ## Inleiding tot documentbeveiliging
 
@@ -53,7 +46,6 @@ int protectionType = doc.getProtectionType();
 
 De `getProtectionType` De methode retourneert een geheel getal dat het type beveiliging vertegenwoordigt dat op het document is toegepast.
 
-
 ## Conclusie
 
 In dit artikel hebben we besproken hoe je Word-documenten kunt beveiligen met Aspose.Words voor Java. We hebben geleerd hoe je een wachtwoord instelt om de toegang te beperken, de beveiliging verwijdert en het beveiligingstype controleert. Documentbeveiliging is essentieel en met Aspose.Words voor Java kun je de vertrouwelijkheid van je gegevens waarborgen.
@@ -79,14 +71,3 @@ Ja, u kunt specifieke gedeelten van een document beveiligen door beveiliging toe
 ### Is het mogelijk om documenten in andere formaten, zoals PDF of HTML, te beveiligen?
 
 Aspose.Words voor Java is voornamelijk bedoeld voor Word-documenten, maar u kunt uw documenten ook converteren naar andere formaten, zoals PDF of HTML, en indien nodig beveiliging toepassen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

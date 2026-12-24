@@ -55,10 +55,6 @@ title: Incorporar imagens como Base64 ao converter DOCX para Markdown
 url: /pt/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporar Imagens como Base64 ao Converter DOCX para Markdown
 
 Já se perguntou como **incorporar imagens como base64** enquanto **converte docx para markdown**? Você não está sozinho — desenvolvedores perguntam constantemente como manter as imagens embutidas sem lidar com arquivos separados. A boa notícia é que o Aspose.Words for Java facilita tudo: você pode converter um documento Word para Markdown e incorporar automaticamente cada imagem como uma string Base64.
@@ -205,8 +201,3 @@ Feliz codificação, e aproveite seus arquivos Markdown limpos e autossuficiente
 - [Como Incorporar Imagens em Markdown ao Converter DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Converter docx para markdown – Exportar Equações Matemáticas para LaTeX com Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Salvar Imagens do Word – Guia Aspose.Words for Java](/words/english/java/document-loading-and-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

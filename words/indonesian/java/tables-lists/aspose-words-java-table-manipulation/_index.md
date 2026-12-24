@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi Tabel dalam Dokumen Word Menggunakan Aspose.Words untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -206,14 +199,3 @@ Untuk mengembangkan keterampilan Anda lebih jauh, jelajahi lebih banyak fitur As
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

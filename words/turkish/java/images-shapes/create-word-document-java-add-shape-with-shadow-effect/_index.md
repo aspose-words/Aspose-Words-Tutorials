@@ -42,10 +42,6 @@ title: Java ile Word Belgesi Oluştur – Gölge Efektiyle Şekil Ekle
 url: /tr/java/images-shapes/create-word-document-java-add-shape-with-shadow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesi Oluştur Java – Gölge Efektiyle Şekil Ekle
 
 Hiç **create word document java** kodu yazarak bir dikdörtgen çizen ve ona hafif bir gölge veren bir şey ihtiyacınız oldu mu? Tek başınıza değilsiniz. Raporlar, faturalar ya da basit bir broşür üretirken, **add shape to word document** işlemini programatik olarak yapabilmek saatlerce manuel ayarlamayı önler.  
@@ -238,8 +234,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

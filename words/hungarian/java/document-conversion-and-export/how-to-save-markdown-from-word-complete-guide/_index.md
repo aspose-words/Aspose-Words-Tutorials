@@ -25,10 +25,6 @@ title: Hogyan mentse el a Markdownot a Wordből – Teljes útmutató
 url: /hu/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a Markdown‑t Word‑ből – Teljes útmutató
 
 Gondolt már arra, **hogyan mentse el a markdown** közvetlenül egy Word fájlból anélkül, hogy elveszítené az egyenleteket vagy a képeket? Nem csak Ön van ebben. Sok fejlesztő akad el, amikor megpróbálja a gazdag Word tartalmat egy könnyű Markdown munkafolyamatba átvinni. A jó hír? Néhány Java sorral és az Aspose.Words könyvtárral exportálhat egy `.docx`‑et `.md`‑be, minden Office Math objektumot tiszta LaTeX‑re alakíthat, és még a beágyazott képek felbontását is meghatározhat.
@@ -187,8 +183,3 @@ for (File docx : folder.listFiles((d, name) -> name.endsWith(".docx"))) {
 Mi legyen a következő lépés? Próbálja meg beépíteni ezt a kódrészletet egy CI/CD feladatba, amely automatikusan a Word‑ben tárolt dokumentációt a weboldal Markdown forrásává konvertálja. Vagy kísérletezzen más exportformátumokkal – HTML, PDF vagy akár egyszerű szöveg – a `MarkdownSaveOptions` helyettesítésével a megfelelő osztállyal. Az Aspose.Words rugalmassága lehetővé teszi, hogy egyetlen forrásfájlt (a Word dokumentumot) használjon több platformra való publikáláshoz.
 
 Van kérdése a széljegyekkel kapcsolatban, vagy szeretné megosztani, hogyan állította be a képfelbontást? Hagyjon megjegyzést alább, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

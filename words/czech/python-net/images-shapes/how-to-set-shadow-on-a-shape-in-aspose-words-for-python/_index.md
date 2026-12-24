@@ -36,10 +36,6 @@ title: Jak nastavit stín na tvar v Aspose.Words pro Python
 url: /cs/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit stín na tvar v Aspose.Words pro Python
 
 Pokud potřebujete **jak nastavit stín** pro kreslicí objekt, tento průvodce ukazuje kompletní postup. Uvidíte, jak přidat stín k tvaru, nakonfigurovat rozostření, posun a barvu stínu a uložit aktualizovaný dokument, aniž byste opustili kód.
@@ -213,8 +209,3 @@ Nyní máte kompletní, spustitelné řešení pro **jak nastavit stín** na tva
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Přidat stín k tvaru ve Wordu – Kompletní průvodce Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

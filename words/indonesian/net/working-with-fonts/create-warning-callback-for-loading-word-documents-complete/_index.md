@@ -23,10 +23,6 @@ title: Buat callback peringatan untuk memuat dokumen Word – Panduan Lengkap
 url: /id/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat callback peringatan – Muat dokumen Word & deteksi font yang hilang
 
 Pernah perlu **membuat callback peringatan** saat memuat dokumen Word dan bertanya-tanya mengapa beberapa font tiba‑tiba menghilang? Anda bukan satu‑satunya. Di banyak aplikasi perusahaan, font yang hilang menyebabkan bencana tata letak, dan tanpa callback yang tepat Anda mungkin tidak pernah menyadari masalah tersebut.  
@@ -260,8 +256,3 @@ Langkah selanjutnya? Coba ganti `FontWarningHandler` dengan logger yang menulis 
 Ada pertanyaan tentang kasus tepi tertentu—seperti menangani fitur OpenType atau berurusan dengan file DOCX terenkripsi? Tinggalkan komentar di bawah, dan selamat coding!  
 
 ![Diagram buat callback peringatan](https://example.com/images/create-warning-callback.png "Diagram buat callback peringatan")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

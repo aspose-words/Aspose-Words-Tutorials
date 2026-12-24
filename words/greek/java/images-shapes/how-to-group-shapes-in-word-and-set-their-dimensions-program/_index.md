@@ -55,10 +55,6 @@ title: Πώς να ομαδοποιήσετε σχήματα στο Word και 
 url: /el/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ομαδοποιήσετε σχήματα στο Word και να ορίσετε τις διαστάσεις τους προγραμματιστικά
 
 Αν χρειάζεστε **πώς να ομαδοποιήσετε σχήματα στο Word** και να ελέγξετε το ακριβές τους μέγεθος, αυτός ο οδηγός σας δείχνει μια πλήρη, εκτελέσιμη λύση. Χρησιμοποιώντας το Aspose.Words for Java μπορείτε να δημιουργήσετε ένα ορθογώνιο, μια έλλειψη, να τα προσθέσετε σε ένα `GroupShape` και στη συνέχεια **πώς να ορίσετε διαστάσεις σχήματος** όπως το πλάτος και το ύψος σε ένα ενιαίο αρχείο DOCX.
@@ -222,8 +218,3 @@ ellipse.getStroke().setWeight(2.0);
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

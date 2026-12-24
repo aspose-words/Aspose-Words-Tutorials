@@ -50,10 +50,6 @@ title: Converteer docx naar markdown & sla afbeeldingen op uit docx
 url: /nl/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-save-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx converteren naar markdown & afbeeldingen opslaan vanuit docx
 
 Heb je je ooit afgevraagd hoe je **docx naar markdown** kunt **converteren** zonder de afbeeldingen die in je Word‑bestand zijn ingebed te verliezen? Je bent niet de enige—ontwikkelaars hebben vaak een schone Markdown‑versie van een rapport nodig, terwijl ze elk diagram, logo of screenshot intact willen houden.
@@ -216,8 +212,3 @@ Happy coding, and may your documentation always stay both beautiful **and** mach
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Afbeeldingen opslaan uit Word – Word naar Markdown converteren met Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

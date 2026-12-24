@@ -51,10 +51,6 @@ title: Aspose.Words로 문서를 메일 머지하는 방법
 url: /ko/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words로 문서 메일 병합하는 방법
 
 Word 템플릿에 데이터를 **메일 병합**해야 하는 경우, 이 가이드는 완전한 엔드‑투‑엔드 솔루션을 보여줍니다. 병합된 문서 파일 생성, 대량 자리표시자 교체, 그리고 큰 DOCX를 헤딩별로 분할하는 방법을 Aspose.Words LowCode API로 배울 수 있습니다.
@@ -257,8 +253,3 @@ All operations completed successfully.
 - [Aspose.Words로 docx 파일의 자리표시자를 교체하는 방법](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [C#에서 메일 병합 및 DOCX를 PDF로 변환하는 방법 – 완전한 Aspose 가이드](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Aspose.Words for Java를 사용하여 여러 DOCX 파일 병합하는 방법](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

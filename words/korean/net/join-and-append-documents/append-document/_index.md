@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 추가
-
 
 ## 소개
 
@@ -108,14 +101,3 @@ Aspose.Words for .NET은 개발자가 Word 문서를 프로그래밍 방식으�
 ### 5. 다양한 형식의 문서를 첨부할 수 있나요?
 
 네, Aspose.Words는 다양한 형식을 지원하므로 DOCX, DOC, RTF 등 다양한 형식의 문서를 추가할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

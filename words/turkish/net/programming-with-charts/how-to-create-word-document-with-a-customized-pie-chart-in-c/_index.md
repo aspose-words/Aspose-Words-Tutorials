@@ -36,10 +36,6 @@ title: C#'ta özelleştirilmiş bir pasta grafiği ile Word belgesi nasıl oluş
 url: /tr/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta özelleştirilmiş bir pasta grafiği ile Word belgesi oluşturma
 
 Programlı olarak **create word document** oluşturmanız gerekiyorsa, bu öğreticide Aspose.Words for .NET kullanarak **insert pie chart** eklemeyi ve veri etiketlerini özelleştirmeyi öğreneceksiniz. Ayrıca tamamen biçimlendirilmiş bir grafik içeren **generate word file** nasıl oluşturulacağını, proje kurulumundan son belgeyi kaydetmeye kadar her şeyi kapsayan bir şekilde öğreneceksiniz.
@@ -169,8 +165,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Word Belgesine Sütun Grafiği Ekleme](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Word Belgesine Alan Grafiği Ekleme](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Word Belgesine Dağılım Grafiği Ekleme](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

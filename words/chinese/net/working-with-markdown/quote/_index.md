@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 引用
 
 ## 介绍
@@ -105,14 +99,3 @@ Aspose.Words for .NET 是一个功能强大的库，用于在 .NET 应用程序�
 ### 在哪里可以下载 Aspose.Words for .NET？
 
 您可以从以下位置下载 Aspose.Words for .NET [这里](https://releases。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

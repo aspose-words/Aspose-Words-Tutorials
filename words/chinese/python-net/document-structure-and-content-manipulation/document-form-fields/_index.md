@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Word 文档中的表单字段和数据捕获
 
 在当今的数字时代，高效的数据采集和文档组织至关重要。无论您处理的是调查问卷、反馈表还是任何其他数据收集流程，有效地管理数据都能节省时间并提高生产力。Microsoft Word 是一款广泛使用的文字处理软件，它提供了强大的功能来创建和管理文档中的表单字段。在本指南中，我们将探索如何使用 Aspose.Words for Python API 掌握表单字段和数据采集。从创建表单字段到提取和处理采集的数据，您将掌握简化基于文档的数据收集流程所需的技能。
@@ -259,14 +253,3 @@ pip install aspose-words
 ### 我可以将捕获的数据导出到外部数据库吗？
 
 是的，您可以以编程方式从表单字段中提取数据，并将其与外部数据库或其他系统集成。这实现了无缝的数据传输和处理。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

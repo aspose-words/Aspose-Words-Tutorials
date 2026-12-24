@@ -53,10 +53,6 @@ title: Jak wstawić wykres kołowy do dokumentu Word przy użyciu Javy
 url: /pl/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić wykres kołowy do dokumentu Word przy użyciu Javy
 
 Jeśli potrzebujesz **how to insert pie chart** do pliku Word, ten przewodnik przeprowadzi Cię przez cały proces. Zobaczysz, jak **create pie chart in Word**, wyświetlić procenty na każdym kawałku i dodać linie prowadzące dla eleganckiego wyglądu.
@@ -258,8 +254,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Ukryj oś wykresu w dokumencie Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Utwórz wykres liniowy w Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

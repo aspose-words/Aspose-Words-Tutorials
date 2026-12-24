@@ -33,10 +33,6 @@ title: 创建带隐藏图片的新 Word 文档 – 步骤指南
 url: /zh/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建带隐藏图片的新 Word 文档 – 步骤指南
 
 如果您需要 **创建新 Word 文档**，其中包含徽标但不希望徽标影响页面布局，本指南将准确演示如何操作。您将学习如何 **插入图像形状**，了解 **如何隐藏形状**，并最终 **添加隐藏图片** 到文件中而不产生任何视觉影响。
@@ -177,8 +173,3 @@ anotherShape.setHidden(true);
 - [使用 Java 在 Word 中创建矩形形状 – 完整指南](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [在 Word 中为形状添加阴影 – 完整 Aspose.Words 指南](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

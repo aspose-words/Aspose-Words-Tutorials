@@ -56,10 +56,6 @@ title: Comment obtenir le séparateur dans les documents Word avec Java
 url: /fr/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment obtenir le séparateur dans les documents Word avec Java
 
 Si vous avez besoin de **how to get separator** à partir d'un fichier Word, ce guide vous montre les étapes exactes en Java. Vous apprendrez comment **load word document**, localiser la première note de bas de page, récupérer son caractère séparateur, et **display footnote separator** dans la console.
@@ -299,8 +295,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment charger des documents Word avec Aspose.Words Java : guide complet](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Comment supprimer les pieds de page des documents Word avec Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Comment convertir Word en PDF avec Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

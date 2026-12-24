@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्वत: लिंक
 
 ## परिचय
@@ -102,14 +96,3 @@ builder.InsertHyperlink("Aspose Website", "http://www.aspose.com", गलत);
 
 ### मैं किसी मौजूदा हाइपरलिंक को कैसे अपडेट या परिवर्तित कर सकता हूँ?
 आप दस्तावेज़ नोड्स के माध्यम से किसी मौजूदा हाइपरलिंक तक पहुंचकर और उसके गुणों को संशोधित करके उसे अद्यतन कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

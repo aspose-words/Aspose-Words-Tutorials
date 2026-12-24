@@ -68,10 +68,6 @@ title: Πώς να ομαδοποιήσετε σχήματα στο Word με C#
 url: /el/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ομαδοποιήσετε σχήματα στο Word με C# και DocumentBuilder
 
 Αν χρειάζεστε **ομαδοποίηση σχημάτων στο Word** από μια εφαρμογή C#, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε πώς να *εισάγετε σχήμα ορθογωνίου*, να συνδυάσετε πολλά σχέδια σε μία ομάδα και, τελικά, **δημιουργήσετε ένα κενό αρχείο Word** που περιέχει τα ομαδοποιημένα αντικείμενα.
@@ -292,8 +288,3 @@ static Document CreateBlankWordFile()
 
 - [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Εισαγωγή Σχημάτων σε έγγραφα Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

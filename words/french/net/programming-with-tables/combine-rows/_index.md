@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combiner les lignes
 
 ## Introduction
@@ -121,14 +115,3 @@ Absolument ! Vous pouvez créer un script pour automatiser ce processus pour pl
 ### Où puis-je obtenir de l’aide si je rencontre des problèmes ?
 
 Le [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8) est un excellent endroit pour obtenir de l'aide et trouver des solutions aux problèmes courants.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

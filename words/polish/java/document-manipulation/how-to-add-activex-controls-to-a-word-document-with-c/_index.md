@@ -56,10 +56,6 @@ title: Jak dodać kontrolki ActiveX do dokumentu Word w C#
 url: /pl/java/document-manipulation/how-to-add-activex-controls-to-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać kontrolki ActiveX do dokumentu Word przy użyciu C#
 
 Jeśli potrzebujesz **how to add activex** do pliku Microsoft Word, ten przewodnik pokaże Ci dokładne kroki. Zobaczysz, jak wstawić kontrolkę ActiveX, dodać przycisk polecenia i w końcu **save document as docx** bez opuszczania IDE.
@@ -238,8 +234,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak dodać kontrolkę ActiveX do Worda w C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [Jak dodać przycisk polecenia programowo w dokumencie Word](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [Utwórz dokument Word programowo i dodaj przycisk ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # व्यापक गाइड - पायथन का उपयोग करके वर्ड दस्तावेज़ बनाना
 
 ## परिचय
@@ -172,14 +166,3 @@ Python के लिए Aspose.Words स्थापित करने के �
 ### 8. क्या पायथन के लिए Aspose.Words कई अनुभागों और शीर्षकों के साथ जटिल दस्तावेज़ बनाने के लिए उपयुक्त है?
 
 हां, पायथन के लिए Aspose.Words को कई अनुभागों, हेडर, फ़ुटर और पेज सेटिंग्स वाले जटिल दस्तावेज़ों को संभालने के लिए डिज़ाइन किया गया है। आप आवश्यकतानुसार दस्तावेज़ की संरचना को प्रोग्रामेटिक रूप से बना और संशोधित कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

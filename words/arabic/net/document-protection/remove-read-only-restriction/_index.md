@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة تقييد القراءة فقط
 
 ## مقدمة
@@ -122,14 +116,3 @@ doc.Save(dataDir + "DocumentProtection.RemoveReadOnlyRestriction.docx");
 ### ماذا لو كانت الوثيقة محمية بكلمة مرور وأنا لا أعرف كلمة المرور؟
 
 للأسف، يجب عليك معرفة كلمة المرور لإزالة أي قيود. بدونها، لن تتمكن من تعديل إعدادات الحماية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

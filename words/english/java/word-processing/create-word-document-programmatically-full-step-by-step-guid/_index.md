@@ -62,10 +62,6 @@ title: Create Word Document Programmatically – Full Step‑by‑Step Guide
 url: /java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Word Document Programmatically – Full Step‑by‑Step Guide
 
 Ever needed to **create Word document programmatically** but weren’t sure where to start? You’re not alone—most developers hit the same wall when they first try to automate Office files. The good news? With a few lines of C# and the right library you can spin up a .docx, drop in a content control, and write it to any folder on disk.
@@ -266,17 +262,10 @@ Next steps? Try adding a table of contents, inserting images, or looping over a 
 
 Got a twist you’d like to share? Drop a comment below, and let’s keep the automation conversation going. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

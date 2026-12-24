@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer Docx naar Txt
 
 ## Invoering
@@ -105,16 +99,3 @@ Ja, Aspose.Words voor .NET ondersteunt het converteren van DOCX-bestanden naar v
 ### Waar kan ik meer tutorials en ondersteuning vinden voor Aspose.Words voor .NET?
 
 Meer tutorials vindt u op de [Aspose-documentatie](https://reference.aspose.com/words/net/), en voor ondersteuning, bezoek de [Aspose Forum](https://forum.aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

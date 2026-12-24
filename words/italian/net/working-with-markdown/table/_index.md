@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tavolo
 
 ## Introduzione
@@ -100,13 +94,3 @@ Sì, puoi applicare stili diversi alle singole celle accedendovi tramite `Cells`
 
 ### Come faccio a rimuovere i bordi dalla tabella?
 È possibile rimuovere i bordi impostando lo stile del bordo su `LineStyle.None` per ogni tipo di confine.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

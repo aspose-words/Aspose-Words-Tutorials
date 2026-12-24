@@ -29,10 +29,6 @@ title: บันทึกไฟล์ docx เป็น pdf และตรว�
 url: /th/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น pdf & ตรวจจับฟอนต์ที่หายไปโดยใช้ Aspose.Words
 
 เคยต้องการ **save docx as pdf** แต่กังวลว่าผลลัพธ์ PDF อาจเปลี่ยนฟอนต์โดยไม่แจ้งเตือนโดยที่คุณไม่มีฟอนต์นั้นหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ สายงานขององค์กร คำเตือนฟอนต์ที่หายไปเป็นความแตกต่างระหว่างรายงานที่ดูเป็นมืออาชีพและข้อความที่เป็นกากกะทบ  
@@ -205,8 +201,3 @@ Happy coding, and may your PDFs always render with the fonts you intended!
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

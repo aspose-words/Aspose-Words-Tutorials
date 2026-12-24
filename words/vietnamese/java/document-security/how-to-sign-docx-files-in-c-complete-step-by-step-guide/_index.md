@@ -67,10 +67,6 @@ title: Cách ký tệp DOCX bằng C# – Hướng dẫn chi tiết từng bư�
 url: /vi/java/document-security/how-to-sign-docx-files-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách ký tệp DOCX trong C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi **cách ký docx** một cách lập trình chưa? Có thể bạn đang xây dựng một dịch vụ tự động hợp đồng hoặc cần nhúng con dấu pháp lý vào báo cáo mà không cần nhấp chuột thủ công. Bạn không đơn độc — rất nhiều nhà phát triển gặp khó khăn này khi họ lần đầu cần **kí số tài liệu word**.
@@ -236,8 +232,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
 - [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

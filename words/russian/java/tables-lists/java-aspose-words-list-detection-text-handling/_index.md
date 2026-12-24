@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Обнаружение основных списков и обработка текста в Java с помощью Aspose.Words: полное руководство
 
 ## Введение
@@ -218,14 +211,3 @@ try (ByteArrayInputStream stream = new ByteArrayInputStream(INPUT_TEXT.getBytes(
 ## Заключение
 
 Используя Aspose.Words для Java, вы можете эффективно управлять текстовыми данными в обычных текстовых документах. От обнаружения списков, разделенных пробелами, до обработки направления текста и гиперссылок, эти мощные инструменты обеспечивают надежную обработку документов. Для дальнейшего изучения см. [Документация Aspose.Words](https://reference.aspose.com/words/java/) или попробуйте бесплатную пробную версию.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

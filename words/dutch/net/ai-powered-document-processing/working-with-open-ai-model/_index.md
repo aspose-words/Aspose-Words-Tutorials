@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met een open AI-model
 
 ## Invoering
@@ -152,14 +146,3 @@ U kunt het installeren via NuGet Package Manager in Visual Studio door te zoeken
 
 ### Is er een gratis proefperiode voor Aspose.Words?  
 Ja, u kunt een gratis proefversie van Aspose.Words krijgen via hun [website](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

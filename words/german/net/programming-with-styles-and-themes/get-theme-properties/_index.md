@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentdesigneigenschaften in Word abrufen
 
 ## Einführung
@@ -121,14 +115,3 @@ Um ein neues Design anzuwenden, müssen Sie die Designeigenschaften auf Ihrem `D
 ### Wo erhalte ich Support für Aspose.Words für .NET?
 
 Für Unterstützung besuchen Sie bitte die [Aspose Support Forum](https://forum.aspose.com/c/words/8) Hier können Sie Fragen stellen und Lösungen für häufig auftretende Probleme finden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

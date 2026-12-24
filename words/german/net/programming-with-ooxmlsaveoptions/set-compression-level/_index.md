@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komprimierungsstufe festlegen
 
 ## Einführung
@@ -132,15 +126,3 @@ Ja, Aspose.Words für .NET unterstützt die Komprimierung für verschiedene Doku
 ### Wo erhalte ich Unterstützung, wenn Probleme auftreten?
 
 Sie können Unterstützung von der Aspose-Community erhalten, indem Sie deren [Support-Forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

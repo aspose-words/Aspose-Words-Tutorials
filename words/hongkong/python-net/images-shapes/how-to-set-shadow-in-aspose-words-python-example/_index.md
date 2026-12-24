@@ -46,10 +46,6 @@ title: 如何在 Aspose.Words 中設定陰影 – Python 範例
 url: /zh-hant/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Words 中設定陰影 – Python 範例
 
 Ever wondered **how to set shadow** on a Word shape without opening the document manually? You're not the only one—many developers hit this snag when automating reports or creating branding‑consistent templates. The good news? With Aspose.Words for Python you can tweak a shape’s shadow, opacity, blur, and distance in just a few lines of code.
@@ -259,8 +255,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [如何使用 Aspose.Words for Python 在 Word 文件中實作評論與回覆](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [如何在 Python 中使用 Aspose.Words 管理文件變數：完整指南](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 10
 url: /id/python-net/document-protection/document-security-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keamanan Dokumen dengan Python - Panduan Langkah demi Langkah
-
 
 ## Perkenalan
 
@@ -208,9 +203,3 @@ Ya, Aspose.Words untuk Python memungkinkan Anda untuk melindungi bagian-bagian t
 ### Apakah ada praktik terbaik untuk menerapkan keamanan dokumen dengan Aspose.Words untuk Python?
 
 Ya, saat menerapkan keamanan dokumen dengan Aspose.Words untuk Python, pertimbangkan untuk menggunakan kata sandi yang kuat, memilih algoritma enkripsi yang tepat, membatasi akses ke pengguna yang berwenang, dan memperbarui pustaka Aspose.Words secara berkala untuk patch keamanan terbaru.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

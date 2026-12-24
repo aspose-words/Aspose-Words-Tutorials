@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vergleichsziel im Word-Dokument
 
 ## Einführung
@@ -128,15 +122,3 @@ Absolut! Aspose.Words bietet eine Vielzahl von Optionen, um den Vergleich an Ihr
 ### Wo finde ich ausführlichere Dokumentation?
 
 Sie können die umfassende Dokumentation einsehen [Hier](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

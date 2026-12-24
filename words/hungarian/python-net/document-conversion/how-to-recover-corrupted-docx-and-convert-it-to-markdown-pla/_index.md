@@ -40,10 +40,6 @@ title: Hogyan állítsuk helyre a sérült docx fájlt, és konvertáljuk markdo
 url: /hu/python/document-conversion/how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk helyre a sérült docx fájlokat és konvertáljuk őket markdownba, egyszerű szövegbe és PDF-be az Aspose.Words segítségével
 
 Ha **sérült docx** fájlokat kell helyreállítania, ez az útmutató megbízható, programozott módot mutat be ehhez. Az Aspose.Words for Python segítségével betöltheti a sérült Word dokumentumot, kinyerheti a tartalmát, majd **docx konvertálása markdownba**, **docx konvertálása egyszerű szövegbe**, vagy akár az eredmény mentése PDF-ként.
@@ -246,8 +242,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Hogyan exportáljunk LaTeX-et a Wordből – DOCX konvertálása markdownba](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [hogyan állítsuk helyre a docx‑et – helyreállítási mód beállítása és sérült Word fájlok megnyitása](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

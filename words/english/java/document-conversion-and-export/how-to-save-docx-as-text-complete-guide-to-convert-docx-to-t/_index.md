@@ -23,10 +23,6 @@ title: How to Save DOCX as Text – Complete Guide to Convert DOCX to TXT with M
 url: /java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save DOCX – A Complete Guide to Convert DOCX to TXT and Export Math
 
 Ever wondered **how to save docx** as a clean, searchable text file without losing the embedded equations? Maybe you need to feed the content into a search index, a machine‑learning pipeline, or just want a quick way to grab the plain text from a Word document. In my experience, the easiest path is to use a dedicated library that knows how to handle Office Math objects and give you the option to export them as LaTeX.  
@@ -224,8 +220,3 @@ If you’re still curious about related topics, try exploring **convert word to 
 3. Look into Aspose.Words’ `SaveFormat` enumeration if you ever need to **convert docx to txt** in other encodings (UTF‑8, UTF‑16).
 
 Got questions or a tricky DOCX file you can’t crack? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

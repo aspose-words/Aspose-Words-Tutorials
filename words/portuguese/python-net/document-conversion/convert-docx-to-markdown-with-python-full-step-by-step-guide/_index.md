@@ -31,10 +31,6 @@ title: Converter docx para markdown com Python – Guia completo passo a passo
 url: /pt/python/document-conversion/convert-docx-to-markdown-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter docx para markdown com Python – Guia Completo Passo a Passo
 
 Já precisou **converter docx para markdown** mas não sabia qual biblioteca manteria suas equações intactas? Você não está sozinho — muitos desenvolvedores esbarram quando os conversores padrão removem a matemática. A boa notícia é que o Aspose.Words for Python torna isso simples: **converter docx para markdown** *e* renderizar equações como LaTeX ao mesmo tempo.
@@ -261,8 +257,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 
 - [Converter docx para markdown – Exportar Equações Matemáticas para LaTeX com Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Como Exportar LaTeX do Word: Converter DOCX para Markdown & Salvar como PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

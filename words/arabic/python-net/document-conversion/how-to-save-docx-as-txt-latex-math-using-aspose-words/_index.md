@@ -61,10 +61,6 @@ title: كيفية حفظ ملف docx كملف txt مع معادلات 
 url: /ar/python/document-conversion/how-to-save-docx-as-txt-latex-math-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ docx كملف txt مع معادلات LaTeX باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **حفظ docx كملف txt** مع الحفاظ على قابلية قراءة المعادلات، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. من خلال تكوين Aspose.Words for Python يمكنك أيضًا معرفة *كيفية تصدير الرياضيات* كـ LaTeX، وهو مثالي للمعالجة اللاحقة أو النشر.
@@ -174,8 +170,3 @@ A = \pi r^2
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [حفظ docx كملف txt – تصدير رياضيات Word إلى LaTeX باستخدام C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

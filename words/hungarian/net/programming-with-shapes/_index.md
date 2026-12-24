@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegfeldolgozás alakzatokkal
 
 Az Aspose.Words for .NET szövegszerkesztési útmutatói alakzatokkal átfogó útmutatást nyújtanak az alakzatok Word-dokumentumokban történő kezeléséhez és manipulálásához. Ezek az oktatóanyagok lépésről lépésre elmagyarázzák, hogyan hozhatók létre, módosíthatók és törölhetők alakzatok, valamint hogyan szabhatók testre szín, méret, pozíció és egyéb attribútumok tekintetében. Az oktatóanyagok világos kódpéldákat és lépésről lépésre bemutatott magyarázatokat tartalmaznak a könnyű megértés és megvalósítás érdekében.
@@ -58,13 +52,3 @@ Az Aspose.Words for .NET használatával és az alábbi oktatóanyagok követés
 | [Téglalap alakzat beszúrása Wordben C#-ban – teljes útmutató](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Tanulja meg, hogyan szúrjon be téglalap alakzatot Word dokumentumba C#-ban lépésről lépésre útmutatóval. |
 | [Üres Word dokumentum létrehozása és téglalap alakzat hozzáadása](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Tanulja meg, hogyan hozhat létre üres Word dokumentumot és adjon hozzá téglalap alakzatot C#-ban az Aspose.Words segítségével. |
 | [Programozott módon Word-dokumentum létrehozása alakzatokkal C#-ban](./programmatically-create-word-document-with-shapes-in-c/) | Ismerje meg, hogyan hozhat létre Word-dokumentumot alakzatokkal C#-ban programozott módon. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

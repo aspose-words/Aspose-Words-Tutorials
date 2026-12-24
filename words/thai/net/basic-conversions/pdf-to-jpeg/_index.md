@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกไฟล์ PDF เป็น Jpeg
 
 ## การแนะนำ
@@ -100,15 +94,3 @@ Install-Package Aspose.Words
 
 ### ฉันสามารถหาบทช่วยสอนเพิ่มเติมเกี่ยวกับ Aspose.Words ได้ที่ไหน
 ตรวจสอบออก [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับบทช่วยสอนและคำแนะนำมากมาย
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

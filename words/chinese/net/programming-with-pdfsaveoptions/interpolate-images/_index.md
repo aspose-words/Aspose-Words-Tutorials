@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文档中插入图像
 
 ## 介绍
@@ -109,14 +103,3 @@ Aspose.Words 主要支持 PDF 格式的图像插值。对于其他格式，请�
 ### 如果我遇到问题，我可以在哪里获得帮助？
 
 如需帮助，请访问 [Aspose 支持论坛](https://forum.aspose.com/c/words/8) 您可以在这里获得社区和 Aspose 专家的帮助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

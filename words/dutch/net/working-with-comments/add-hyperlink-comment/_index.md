@@ -79,23 +79,11 @@ og_description: Leer hoe je een klikbare link in een Word‑opmerking embedt en 
 og_image_alt: Gids die laat zien hoe je een opmerking met een klikbare hyperlink aan een Word‑document toevoegt en deze exporteert als een PDF‑annotatie met Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlink‑opmerking toevoegen en exporteren als PDF‑annotatie met Aspose.Words
 In deze tutorial zie je hoe je een Word‑document maakt, een opmerking invoegt die een klikbare hyperlink naar een externe website bevat, die opmerking configureert zodat deze verschijnt als een PDF‑annotatie, het document exporteert naar PDF, en het resulterende PDF‑bestand verifieert. De stapsgewijze code stelt je in staat rijke, link‑geactiveerde opmerkingen toe te voegen en te behouden bij het converteren naar PDF, waardoor het eenvoudig is interactieve notities met lezers te delen.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -135,12 +123,3 @@ A: Ja—elke `Comment` die je aan een alinea toevoegt kan zijn eigen `InsertHype
 
 **Q: Hoe verifieer ik dat de hyperlink binnen de opmerking daadwerkelijk werkt nadat de PDF is gegenereerd?**  
 A: Open de gegenereerde PDF, zoek de opmerking‑annotatie (meestal weergegeven als een notitie‑icoon), klik erop om de opmerkingstekst te tonen, en klik vervolgens op de blauwe onderstreepte link; deze zou de doel‑URL in een webbrowser moeten openen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

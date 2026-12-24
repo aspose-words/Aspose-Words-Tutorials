@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa dokumenttitel i fönstrets titelrad
 
 ## Introduktion
@@ -94,15 +88,3 @@ Ja, du kan konvertera olika filformat som DOCX, RTF, HTML och mer till PDF med A
 
 ### Hur får jag support om jag stöter på problem?
 Du kan besöka [Aspose.Words supportforum](https://forum.aspose.com/c/words/8) för hjälp med eventuella problem eller frågor du kan ha.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

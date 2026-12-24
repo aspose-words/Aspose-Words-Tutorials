@@ -52,10 +52,6 @@ title: Vytvořte dokument splňující PDF/UA-2 – kompletní Java průvodce
 url: /cs/java/document-conversion-and-export/create-pdf-ua-2-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření dokumentu splňujícího PDF/UA-2 – Kompletní průvodce pro Javu
 
 Už jste někdy potřebovali **vytvořit dokument splňující PDF/UA-2** z Word souboru, ale nebyli jste si jisti, které volání API udělá těžkou práci? Nejste v tom sami. Standardy přístupnosti jako PDF/UA‑2 mohou připomínat bludiště, zejména když v Java projektu manipulujete s konverzí dokumentů.
@@ -246,8 +242,3 @@ Všechny tyto postupy staví na základním vzoru, který jsme právě probrali:
 - [Vytvořit přístupný PDF z Wordu – Převod na PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Jak uložit dokument jako pdf s Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

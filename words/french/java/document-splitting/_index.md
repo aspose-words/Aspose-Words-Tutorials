@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fractionnement de documents
-
 
 Le fractionnement de documents est un aspect crucial du traitement de texte et des documents, permettant aux utilisateurs de diviser de volumineux documents en parties plus petites et plus faciles à gérer. Aspose.Words pour Java propose des tutoriels complets sur le fractionnement de documents, permettant aux développeurs de diviser efficacement des documents selon des critères spécifiques.
 
@@ -43,13 +36,3 @@ Apprenez à séparer les pages de vos documents avec Aspose.Words pour Java. Ce 
 Apprenez à extraire le contenu d'un document par page avec Aspose.Words pour Java. Ce guide étape par étape, accompagné du code source, fera de vous un expert en un rien de temps.
 ### [Techniques de fractionnement et d'extraction de documents](./document-splitting-extraction-techniques/)
 Apprenez à fractionner et extraire des documents avec Aspose.Words pour Java. Guide étape par étape avec code source pour une manipulation efficace. Exploitez toute la puissance d'Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何在 C# 中使用本地 LLM 檢查語法
 url: /zh-hant/net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用本地 LLM 檢查文法
 
 有沒有想過 **如何在 Word 文件中檢查文法**，而不必離開 C# 專案？你並不是唯一有此疑問的開發者——大家常問：「能否用同樣的程式碼自動校對，像聊天機器人一樣？」簡短的答案是可以。只要載入 DOCX、抽取文字，並將其送到本機部署的大型語言模型（LLM），就能即時取得文法修正，並把潤飾後的結果直接寫回檔案。
@@ -272,8 +268,3 @@ Writing corrected text to new document...
 ## Pro Tips & Best Practices
 
 - **Cache the client**: Re‑using the same `HttpClient` instance avoids
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

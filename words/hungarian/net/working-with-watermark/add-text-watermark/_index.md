@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveges vízjel hozzáadása Word dokumentumhoz az Aspose.Words használatával
 Szöveges vízjel hozzáadása egy Word-dokumentumhoz egyszerű folyamat az Aspose.Words for .NET segítségével. Ez az oktatóanyag bemutatja, hogyan alkalmazhat testreszabható szöveges vízjelet a dokumentumára. Az olyan funkciókkal, mint a betűcsalád, méret, szín, elrendezés és átlátszóság-szabályozás, a vízjelet pontosan az igényeihez igazíthatja. Akár márkaépítésről, akár titoktartásról, akár esztétikáról van szó, az Aspose.Words segítségével egyszerűen javíthatja dokumentumai professzionális vízjelekkel való kiegészítését.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 1. Aspose.Words letöltése .NET-hez:  
    Szerezd meg a legújabb verziót a [Aspose letöltési oldal](https://releases.aspose.com/words/net/).  
@@ -45,12 +33,3 @@ Szöveges vízjel hozzáadása egy Word-dokumentumhoz egyszerű folyamat az Aspo
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

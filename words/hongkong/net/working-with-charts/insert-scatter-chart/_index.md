@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 建立單字散佈圖
 
 Aspose.Words for .NET 簡化了以程式設計方式建立和操作 Word 文件的過程。本範例示範如何在 Word 文件中插入散佈圖。透過初始化文檔，使用 `DocumentBuilder` 用於內容創建，並以程式設計方式插入圖表數據，您可以有效地將專業級散點圖新增至您的文件。 Aspose.Words 憑藉其直覺的 API，簡化了 .NET 開發人員的文件自動化，節省了時間和精力。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 若要執行此範例，請按照以下步驟操作：  
 
@@ -49,12 +37,3 @@ Aspose.Words for .NET 簡化了以程式設計方式建立和操作 Word 文件�
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

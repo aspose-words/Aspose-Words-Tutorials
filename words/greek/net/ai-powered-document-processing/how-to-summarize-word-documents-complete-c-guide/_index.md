@@ -23,10 +23,6 @@ title: Πώς να συνοψίσετε έγγραφα Word – Πλήρης ο�
 url: /el/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Συνοψίσετε Έγγραφα Word – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να συνοψίσετε word** αρχεία χωρίς να αντιγράφετε και να επικολλάτε παραγράφους σε μια εφαρμογή σημειώσεων; Δεν είστε ο μόνος. Σε πολλά έργα—νομικές ανασκοπήσεις, ερευνητικές περιλήψεις ή γρήγορες αναφορές κατάστασης—η λήψη μιας σύντομης επισκόπησης ενός μεγάλου `.docx` είναι καθημερινό πρόβλημα.  
@@ -194,8 +190,3 @@ class Program
 ![πώς να συνοψίσετε word χρησιμοποιώντας Aspose.Words και ένα self-hosted LLM](/images/summary-flow.png)
 
 *Έτοιμοι να εξερευνήσετε περισσότερα; Ρίξτε μια ματιά στα tutorials μας για “**generate PDF with Aspose.Words**” και “**integrate Azure OpenAI with C#**” για πιο βαθιές εμβαθύνσεις στην αυτοματοποίηση εγγράφων.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

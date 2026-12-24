@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 임시 폴더 사용
 
 ## 소개
@@ -86,14 +80,3 @@ Document doc = new Document(dataDir + "Document.docx", loadOptions);
 
 ### Aspose.Words for .NET에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 참조할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/words/net/) 자세한 내용과 예를 보려면 클릭하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

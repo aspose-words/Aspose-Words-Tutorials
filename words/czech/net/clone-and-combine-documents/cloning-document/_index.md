@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonování dokumentu Word
 
 ## Zavedení
@@ -124,14 +118,3 @@ I když můžete Aspose.Words pro .NET používat s bezplatnou zkušební verzí
 ### Kde najdu další tutoriály o Aspose.Words pro .NET?
 
 Podívejte se na [dokumentace](https://reference.aspose.com/words/net/) a [Fóra komunity Aspose](https://forum.aspose.com/c/words/8) pro více zdrojů a podpory.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

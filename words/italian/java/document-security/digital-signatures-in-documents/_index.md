@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Firme digitali nei documenti
 
 ## Introduzione
@@ -157,14 +151,3 @@ Sì, le firme digitali forniscono un livello di sicurezza, garantendo che il doc
 
 ### Dove posso trovare maggiori informazioni su Aspose.Words?
 Puoi esplorare il [Documentazione di Aspose.Words](https://reference.aspose.com/words/java/) per maggiori dettagli e funzionalità avanzate.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh chủ đề tài liệu
-
 
 ## Giới thiệu
 
@@ -131,14 +124,3 @@ Aspose.Words for Java cung cấp một bộ chủ đề được xác định tr
 Tùy chỉnh chủ đề tài liệu bằng Aspose.Words for Java cho phép bạn tạo các tài liệu hấp dẫn và nhất quán về mặt hình ảnh trong các ứng dụng Java của mình. Trong hướng dẫn này, chúng tôi đã đề cập đến những điều cơ bản của việc tùy chỉnh chủ đề, bao gồm thay đổi màu sắc và phông chữ. Bằng cách làm theo các ví dụ và phương pháp hay nhất được cung cấp, bạn có thể thành thạo nghệ thuật tùy chỉnh chủ đề tài liệu.
 
 Bây giờ bạn đã có kiến thức và mã theo ý mình, hãy tiếp tục và nâng cao khả năng xử lý tài liệu Java của bạn với Aspose.Words. Tạo các tài liệu tuyệt đẹp nổi bật và gây ấn tượng với người dùng của bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

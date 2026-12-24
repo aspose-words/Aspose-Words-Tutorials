@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TCMeil beszúrása Word dokumentumba
 
 ## Bevezetés
@@ -110,15 +104,3 @@ További példákat és részletes dokumentációt talál a következő címen: 
 ### 5. Hogyan kaphatok támogatást, ha problémákba ütközöm?
 
 Ha bármilyen problémába ütközik, segítséget kérhet a [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

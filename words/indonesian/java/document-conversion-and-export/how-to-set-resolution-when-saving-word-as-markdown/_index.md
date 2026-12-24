@@ -25,10 +25,6 @@ title: Cara Mengatur Resolusi Saat Menyimpan Word sebagai Markdown
 url: /id/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Resolusi Saat Menyimpan Word sebagai Markdown
 
 Pernah bertanya-tanya **cara mengatur resolusi** untuk gambar yang muncul dalam file Markdown yang dihasilkan dari dokumen Word? Anda bukan satu‑satunya. Banyak pengembang mengalami masalah ketika gambar matematika yang diraster secara default terlihat buram, terutama pada layar ber‑DPI tinggi.  
@@ -179,8 +175,3 @@ Siap untuk langkah selanjutnya? Coba gabungkan pendekatan ini dengan Aspose.PDF 
 Jika Anda menemukan panduan ini berguna, beri bintang di GitHub, bagikan kepada rekan tim, atau tinggalkan komentar di bawah dengan tips Anda sendiri. Selamat coding!  
 
 ![How to set resolution example](resolution.png "How to set resolution when saving Word as Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

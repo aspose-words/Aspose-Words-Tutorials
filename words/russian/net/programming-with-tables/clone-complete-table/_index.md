@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Клонировать полную таблицу
 
 ## Введение
@@ -133,14 +127,3 @@ The `Clone` Метод сохраняет все форматирование, �
 
 ### Можно ли клонировать таблицы из других форматов документов?
 Aspose.Words поддерживает различные форматы, поэтому вы можете клонировать таблицы из таких форматов, как DOC, DOCX и RTF, при условии, что они поддерживаются Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

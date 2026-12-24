@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 범위 Word 문서에서 텍스트 가져오기
 
 ## 소개
@@ -115,14 +109,3 @@ Aspose.Words for .NET은 개발자가 Word 문서를 프로그래밍 방식으�
 ### Aspose.Words for .NET에 대한 지원은 어떻게 받을 수 있나요?
 
 지원을 받으려면 Aspose.Words 포럼을 방문하세요. [여기](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

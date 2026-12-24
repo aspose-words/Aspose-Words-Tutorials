@@ -52,10 +52,6 @@ title: Jak dodać kształt do dokumentów Word przy użyciu Aspose.Words dla Jav
 url: /pl/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać kształt do dokumentów Word przy użyciu Aspose.Words dla Javy
 
 Jeśli potrzebujesz **dodać kształt do Word** dokumentów programowo, Aspose.Words for Java ułatwia to. W tym przewodniku dowiesz się **jak wstawić kształt**, kontrolować jego widoczność oraz **jak ukryć kształt**, aby ostateczny plik wyglądał dokładnie tak, jak tego oczekujesz.
@@ -225,8 +221,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz dokument Word programowo, dodaj i ukryj kształt w Javie przy użyciu Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Jak ukryć kształt w dokumencie Word przy użyciu Javy](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Utwórz pusty dokument .docx Word i dodaj ukryty prostokątny kształt przy użyciu Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

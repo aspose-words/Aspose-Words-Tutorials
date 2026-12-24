@@ -75,23 +75,11 @@ og_description: Sehen Sie, wie man mit Aspose.Words ein rotes diagonales Wasserz
 og_image_alt: Leitfaden, der zeigt, wie man mit Aspose.Words für .NET ein rotes diagonales Textwasserzeichen zu Word-Dokumenten hinzufügt
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotes diagonales Textwasserzeichen zu Word-Dokumenten hinzufügen mit Aspose.Words für .NET
 Dieses Tutorial demonstriert, wie man automatisch ein rotes diagonales Textwasserzeichen in jedes während einer Batch‑Berichtserstellung erzeugte Word-Dokument einbettet. Mit den Klassen Document und DocumentBuilder von Aspose.Words für .NET wird das Wasserzeichen programmgesteuert beim Erzeugen der Dateien angewendet, sodass jedes Dokument dieselbe Markenkennzeichnung oder Vertraulichkeitsmitteilung ohne manuellen Aufwand enthält.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -131,12 +119,3 @@ A: Das Snippet erstellt eine neue **Document**‑Instanz, aber Sie können jede 
 
 **Q: Wie kann ich eine benutzerdefinierte RGB‑Farbe für das Wasserzeichen verwenden anstelle des vordefinierten **Color.Red**?**  
 A: Weisen Sie der **Color**‑Eigenschaft von **TextWatermarkOptions** eine benutzerdefinierte Farbe mit **Color.FromArgb(red, green, blue)** zu, z. B. `Color = Color.FromArgb(128, 0, 128)` für Lila.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: DOCX'ten Erişilebilir PDF Oluşturun – Tam Programlama Kılavuzu
 url: /tr/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten Erişilebilir PDF Oluşturma – Tam Programlama Kılavuzu
 
 Microsoft Word belgelerinden **erişilebilir PDF** dosyaları oluşturmanız gerekiyorsa, doğru yere geldiniz. Uyumluluk‑ağırlıklı bir portal inşa ediyor olun ya da sadece her okuyucunun—ekran okuyucularını da dahil ederek—içeriğinize erişmesini istiyor olun, bu öğretici bir DOCX'i PDF/UA‑1 etiketleme standartlarına uygun bir PDF'e dönüştürmeyi adım adım gösterir.
@@ -214,11 +210,6 @@ Artık **docx'i pdf'ye dönüştür**, **word'ı pdf'ye dışa aktar** ve **belg
 **Test Edilen:** Aspose.Words 23.12 for .NET  
 **Yazar:** Aspose  
 
-
-
-
-
-
 ## Sıkça Sorulan Sorular
 
 **S: Bu yaklaşımı bir web uygulamasında kullanabilir miyim?**  
@@ -274,11 +265,3 @@ Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-comp
 - [Java'da Docx'i PDF'ye Dönüştürme Tam Adım Adım Kılavuz](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 - [Java ile Belgeyi PDF Olarak Kaydetme Tam Adım Adım Kılavuz](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
 - [Java Geliştiricileri için Word'den PDF Oluşturma Adım Adım Kılavuz](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

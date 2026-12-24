@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 분할 및 추출 기술
-
 
 문서 조작 및 추출 분야에서 Aspose.Words for Java는 강력한 도구로 자리매김했습니다. 이 포괄적인 가이드는 Aspose.Words for Java를 사용하여 문서를 분할하고 추출하는 필수 단계를 안내합니다. 숙련된 개발자든 이 라이브러리를 처음 사용하는 개발자든, 소스 코드 예제가 포함된 이 단계별 가이드는 문서 조작 기술을 완벽하게 익히는 데 도움이 될 것입니다.
 
@@ -138,14 +131,3 @@ Aspose.Words for Java는 문서 분할 및 콘텐츠 추출을 위한 강력한 
 ### Aspose.Words for Java 튜토리얼과 리소스에 대한 추가 정보는 어디에서 볼 수 있나요?
 
 추가 튜토리얼과 리소스를 보려면 Aspose 설명서를 방문하세요. [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

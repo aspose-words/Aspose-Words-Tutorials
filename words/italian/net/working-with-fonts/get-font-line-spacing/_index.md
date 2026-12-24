@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni la spaziatura delle linee del carattere
 
 ## Introduzione
@@ -107,14 +101,3 @@ Sì, puoi ottenere una prova gratuita da [Qui](https://releases.aspose.com/).
 
 ### Dove posso trovare la documentazione per Aspose.Words per .NET?
 La documentazione per Aspose.Words per .NET è disponibile [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

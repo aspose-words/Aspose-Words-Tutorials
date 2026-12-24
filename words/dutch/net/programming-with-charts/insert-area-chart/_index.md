@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een vlakdiagram in een Word-document invoegen
 
 ## Invoering
@@ -124,14 +118,3 @@ Ja, Aspose.Words voor .NET ondersteunt verschillende grafiektypen, waaronder sta
 
 ### Waar kan ik een tijdelijke licentie voor Aspose.Words voor .NET krijgen?
 U kunt een tijdelijke vergunning verkrijgen bij [hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

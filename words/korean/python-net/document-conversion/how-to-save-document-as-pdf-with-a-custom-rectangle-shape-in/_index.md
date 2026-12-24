@@ -57,10 +57,6 @@ title: Python에서 사용자 지정 사각형 모양으로 문서를 PDF로 저
 url: /ko/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 사용자 정의 사각형 모양으로 문서를 PDF로 저장하는 방법
 
 맞춤 그래픽을 추가하면서 **save document as PDF**가 필요하다면, 이 가이드가 방법을 보여줍니다. 빈 Word 파일을 만들고, **drawing a rectangle shape**을 그리고, 크기를 설정하고, 보이는 그림자를 적용한 뒤, 마지막으로 Aspose.Words for Python 라이브러리를 사용해 **export Word to PDF**를 수행하는 과정을 단계별로 안내합니다.
@@ -219,8 +215,3 @@ if __name__ == "__main__":
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Aspose.Words로 문서를 PDF로 저장 – 완전한 C# 가이드](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

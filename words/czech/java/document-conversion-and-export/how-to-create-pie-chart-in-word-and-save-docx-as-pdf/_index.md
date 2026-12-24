@@ -36,10 +36,6 @@ title: Jak vytvořit koláčový graf ve Wordu a uložit soubor docx jako PDF
 url: /cs/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit koláčový graf ve Wordu a uložit docx jako PDF
 
 Pokud potřebujete **create pie chart** uvnitř dokumentu Word a následně **save docx as PDF**, tento tutoriál vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad, který převádí soubor .docx na PDF a zároveň do něj vkládá koláčový graf, takže můžete odpovědět na otázku „how to add chart“ bez hledání roztroušených útržků kódu.
@@ -195,8 +191,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit koláčový graf do dokumentu Word pomocí Javy](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Jak uložit Word jako PDF a vytvořit přístupný PDF v Javě](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [Jak vytvořit graf ve Wordu s Javou a Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

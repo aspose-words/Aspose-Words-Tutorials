@@ -53,10 +53,6 @@ title: Buat dokumen Word kosong dengan bentuk yang dikelompokkan – Panduan Jav
 url: /id/java/images-shapes/create-blank-word-document-with-grouped-shape-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word kosong dengan bentuk grup – Panduan Java
 
 Pernah bertanya-tanya bagaimana **membuat dokumen Word kosong** yang sudah berisi bentuk grup yang rapi? Mungkin Anda sedang membuat templat laporan, atau Anda memerlukan placeholder untuk logo dan keterangan. Bagaimanapun, masalahnya umum: Anda memulai dengan file kosong, lalu harus menambahkan grup, menaruh persegi panjang di dalamnya, dan akhirnya menyematkan gambar—semuanya secara programatik.
@@ -201,8 +197,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

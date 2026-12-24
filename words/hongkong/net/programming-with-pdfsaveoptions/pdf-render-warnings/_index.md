@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF渲染警告
 
 ## 介紹
@@ -151,14 +145,3 @@ MetafileRenderingOptions 是確定將文件轉換為 PDF 時如何呈現元檔�
 ### Q5：是否可以取得 Aspose.Words 的臨時授權？
 
 是的，你可以從 [臨時執照頁面](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

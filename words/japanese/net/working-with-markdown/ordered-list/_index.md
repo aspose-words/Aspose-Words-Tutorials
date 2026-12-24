@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 順序付きリスト
 
 ## 導入
@@ -103,14 +97,3 @@ Word文書にプログラムで順序付きリストを作成するのは、最�
 
 ### リスト形式を削除するにはどうすればよいですか?  
 リスト形式を削除するには、 `ListFormat.RemoveNumbers()`これにより、リスト項目が通常の段落に戻ります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

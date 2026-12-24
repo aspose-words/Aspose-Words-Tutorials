@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unit Interval Antara Label Pada Sumbu Bagan
 
 ## Perkenalan
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Selamat! Anda telah mempelajari cara mengintegrasikan dan memanipulasi grafik menggunakan Aspose.Words untuk .NET. Pustaka canggih ini memungkinkan pengembang membuat dokumen yang dinamis dan menarik secara visual dengan mudah.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Apa itu Aspose.Words untuk .NET?
@@ -101,15 +94,3 @@ Untuk dukungan dan diskusi komunitas, kunjungi [Forum Aspose.Words](https://foru
 
 ### Di mana saya dapat membeli lisensi Aspose.Words untuk .NET?
 Anda dapat membeli lisensi [Di Sini](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

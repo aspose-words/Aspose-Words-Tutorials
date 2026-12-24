@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και υπογραφή νέας γραμμής υπογραφής
 
 ## Εισαγωγή
@@ -123,14 +117,3 @@ DigitalSignatureUtil.Sign(dataDir + "SignDocuments.SignatureLine.docx",
 
 ### Πώς μπορώ να επαληθεύσω την ψηφιακή υπογραφή στο έγγραφο;
 Μπορείτε να ανοίξετε το υπογεγραμμένο έγγραφο στο Word και να μεταβείτε στις λεπτομέρειες της υπογραφής για να επαληθεύσετε την αυθεντικότητα και την ακεραιότητα της υπογραφής.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

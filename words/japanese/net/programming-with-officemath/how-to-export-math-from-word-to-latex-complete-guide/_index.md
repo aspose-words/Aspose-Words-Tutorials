@@ -30,10 +30,6 @@ title: WordからLaTeXへ数式をエクスポートする方法 – 完全ガ�
 url: /ja/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から LaTeX への数式エクスポート方法 – 完全ガイド
 
 Microsoft Word ファイルから数式を手動で再入力せずに **数式をエクスポートする方法** を考えたことはありませんか？ あなただけではありません。多くの科学・学術プロジェクトでは、Word の数式を LaTeX コードに変換する必要が思った以上に頻繁に出てきます。良いニュースは、数行の C# と適切なライブラリさえあれば、プロセス全体を自動化でき、コピー＆ペーストの手間は不要です。
@@ -238,8 +234,3 @@ System.IO.File.WriteAllText(
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースは、完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [ドキュメントを Txt として保存 – C# で Word の数式を LaTeX にエクスポート](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

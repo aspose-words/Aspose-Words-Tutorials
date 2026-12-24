@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Angka Untuk Sumbu Dalam Bagan
 
 ## Perkenalan
@@ -128,15 +122,3 @@ Ya, Aspose.Words untuk .NET kompatibel dengan bahasa .NET apa pun, termasuk VB.N
 
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?
 Dokumentasi terperinci tersedia di [Halaman dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

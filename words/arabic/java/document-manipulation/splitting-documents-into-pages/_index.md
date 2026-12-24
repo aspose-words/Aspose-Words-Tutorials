@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم المستندات إلى صفحات في Aspose.Words لـ Java
-
 
 إذا كنت تعمل على معالجة المستندات بلغة جافا، فإن Aspose.Words for Java واجهة برمجة تطبيقات فعّالة تساعدك على تقسيم المستندات إلى صفحات منفصلة بكفاءة. في هذا البرنامج التعليمي المفصل، سنرشدك خلال عملية تقسيم المستندات باستخدام الكود المصدري المُرفق. بنهاية هذا البرنامج التعليمي، ستتمكن من تقسيم المستندات بسهولة، مما يُحسّن من قدراتك في إدارة المستندات.
 
@@ -702,14 +695,3 @@ private static void removePageBreak(Run run)
 ### كيف يمكنني التعامل مع الرؤوس والتذييلات عند تقسيم المستندات؟
 
 يمكن معالجة الرؤوس والتذييلات عند تقسيم المستندات باستخدام مكتبة Aspose.Words لجافا. يمكنك نسخ محتوى الرؤوس والتذييلات من المستند الأصلي إلى المستندات المقسمة، مع ضمان حفظها بشكل صحيح. قد تحتاج إلى تخصيص هذه العملية وفقًا لمتطلباتك الخاصة بالرؤوس والتذييلات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

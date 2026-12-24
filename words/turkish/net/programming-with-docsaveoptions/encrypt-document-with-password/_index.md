@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi Parola ile Şifrele
 
 ## giriiş
@@ -112,14 +106,3 @@ Evet, belgeyi şifre belirtmeden kaydederek mevcut şifre korumasını kaldırab
 
 ### Aspose.Words for .NET tarafından sağlanan şifreleme ne kadar güvenlidir?
 Aspose.Words for .NET, belgelerinizin iyi korunmasını sağlamak için güçlü şifreleme standartları kullanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Kích hoạt chế độ khôi phục – Phục hồi tài liệu Word b
 url: /vi/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bật chế độ khôi phục – Phục hồi tài liệu Word bị hỏng
 
 Bạn đã bao giờ cố mở một **docx bị hỏng** và gặp hộp thoại lỗi hiện lên? Thật gây bực bội, nhất là khi tệp chứa công việc hàng tuần. May mắn là Aspose.Words cung cấp cách *bật chế độ khôi phục* để bạn có thể cố gắng lấy lại nội dung mà không cần sao chép‑dán thủ công.
@@ -244,8 +240,3 @@ Chúng ta vừa trình bày cách **bật chế độ khôi phục** trong Aspos
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [cách khôi phục docx – đặt chế độ khôi phục & mở file Word bị hỏng](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

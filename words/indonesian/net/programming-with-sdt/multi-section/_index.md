@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Multi Bagian
 
 ## Perkenalan
@@ -109,8 +103,6 @@ Anda dapat memfilter dan mengambil berbagai jenis SDT dengan menyesuaikan `NodeT
 ### Di mana saya bisa mendapatkan bantuan lebih lanjut dengan Aspose.Words untuk .NET?
 Untuk dukungan tambahan, Anda dapat mengunjungi [Forum Dukungan Aspose.Words](https://forum.aspose.com/c/words/8).
 
-
-
 ### Contoh kode sumber untuk Multi Section menggunakan Aspose.Words untuk .NET 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 Selesai! Anda telah berhasil mengambil dan memproses tag dokumen terstruktur multi-bagian dalam dokumen Word Anda menggunakan Aspose.Words for .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

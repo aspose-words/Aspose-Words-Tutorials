@@ -49,10 +49,6 @@ title: Cách tạo kiểu cho chú thích trong Java bằng Aspose.Words
 url: /vi/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách định dạng chú thích trong Java bằng Aspose.Words
 
 Nếu bạn cần định dạng chú thích trong tài liệu Word bằng Java, hướng dẫn này sẽ chỉ cho bạn **cách định dạng chú thích** với Aspose.Words. Bạn sẽ học cách thay đổi dấu phân cách chú thích, chỉnh sửa định dạng dấu phân cách chú thích, và lưu tài liệu đã chỉnh sửa trong một vài bước rõ ràng.
@@ -241,8 +237,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cách thay đổi viền ô trong bảng – Aspose.Words cho Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [Cách thêm Watermark – Chuyển đổi và xuất tài liệu với Aspose.Words cho Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

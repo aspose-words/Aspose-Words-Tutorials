@@ -22,10 +22,6 @@ title: docx를 txt로 저장 – Word 수식을 LaTeX로 내보내기
 url: /ko/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장 – Word 수식을 LaTeX로 내보내기
 
 Word에 정성 들여 입력한 수식을 잃지 않고 **docx를 txt로 저장**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Word 파일을 평문 텍스트로 추출하면서도 수식을 읽을 수 있게 유지해야 하는데, 일반적인 복사‑붙여넣기 방식은 기호를 망가뜨립니다.
@@ -209,8 +205,3 @@ mvn compile exec:java -Dexec.mainClass=TxtMathExport
 문제가 발생하면 아래에 댓글을 남기거나 Aspose 공식 문서를 확인하세요—예상보다 자세하며 실제 시나리오가 수십 개 포함되어 있습니다.
 
 코딩을 즐기세요, 그리고 풍부한 Word 파일을 가볍고 LaTeX 준비가 된 텍스트로 변환하는 간편함을 만끽하시기 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

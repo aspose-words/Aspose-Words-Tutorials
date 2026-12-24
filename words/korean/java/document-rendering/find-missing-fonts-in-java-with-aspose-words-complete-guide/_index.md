@@ -53,10 +53,6 @@ title: Aspose.Words와 함께 Java에서 누락된 글꼴 찾기 – 완전 가�
 url: /ko/java/document-rendering/find-missing-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Words로 누락된 폰트 찾기 – 완전 가이드
 
 Word 문서가 레이아웃을 깨뜨리기 전에 **누락된 폰트를 찾는** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—개발자들은 종종 PDF나 인쇄된 보고서를 망가뜨리는 조용한 폰트 교체 문제에 직면합니다. 좋은 소식은 Aspose.Words for Java가 내장된 진단 API를 제공하여 이러한 누락된 폰트를 손쉽게 찾아낼 수 있다는 점입니다.
@@ -197,8 +193,3 @@ for (String missingFont : missingFontsSet) {
 - [Java용 Aspose.Words에서 폰트 사용하기](/words/english/java/using-document-elements/using-fonts/)
 - [Java에서 Aspose.Words로 폰트 대체 경고 캡처 – 완전 가이드](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Aspose.Words에서 폰트 감지하기 – 경고 및 설정 처리](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Farklı Sayfa Düzeni
 
 ## giriiş
@@ -145,15 +139,3 @@ Evet, `ImportFormatMode.KeepSourceFormatting` seçeneği kaynak belgedeki stille
 
 ### Aspose.Words ile ilgili daha fazla yardımı nereden alabilirim?
 Şuna bir göz atın: [Aspose.Words belgeleri](https://reference.aspose.com/words/net/) veya ziyaret edin [destek forumu](https://forum.aspose.com/c/words/8) Daha fazla yardım için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

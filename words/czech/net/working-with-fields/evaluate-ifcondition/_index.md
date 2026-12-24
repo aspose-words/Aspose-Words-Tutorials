@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyhodnoťte podmínku IF
 
 ## Zavedení
@@ -108,14 +102,3 @@ Ano, s polem KDYŽ můžete použít složité podmínky zadáním různých vý
 
 ### Kde najdu více informací o Aspose.Words pro .NET?
 Pro více informací můžete navštívit [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/)nebo prozkoumejte další zdroje a možnosti podpory, které nabízí Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

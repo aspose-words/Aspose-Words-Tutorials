@@ -60,10 +60,6 @@ title: Создание круговой диаграммы в Word с помо�
 url: /ru/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать круговую диаграмму в Word с Aspose.Words
 
 Если вам нужно **create pie chart in Word**, это руководство показывает точные шаги для генерации профессионально выглядящей диаграммы непосредственно из C#. Вы также узнаете, как **add leader lines to chart**, что улучшает читаемость подписей, и увидите, как встроить диаграмму в документ Word.
@@ -264,8 +260,3 @@ lic.SetLicense("Aspose.Words.lic");
 - [Как создать круговую диаграмму в документе Word с Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Создать документ Word с круговой диаграммой с Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [Как добавить круговую диаграмму в документ Word с помощью Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

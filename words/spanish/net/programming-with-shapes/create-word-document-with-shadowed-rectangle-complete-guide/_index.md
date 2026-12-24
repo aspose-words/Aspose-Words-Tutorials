@@ -24,10 +24,6 @@ title: Crear documento de Word con rectángulo sombreado – Guía completa
 url: /es/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento de Word con rectángulo sombreado – Guía completa
 
 ¿Alguna vez necesitaste **crear documento de Word** que se vea un poco más pulido que una página de texto simple? Tal vez estés creando una plantilla de informe o un folleto y un rectángulo sencillo con una sombra sutil sea la solución. En este tutorial recorreremos exactamente eso: cómo insertar una forma de rectángulo, activar la sombra y personalizar su color, difuminado y desplazamientos, todo con C# y Aspose.Words.
@@ -164,8 +160,3 @@ Experimenta con diferentes colores, radios de difuminado y desplazamientos—qui
 - Guardamos el archivo, listo para su distribución.
 
 Ahora tienes una base sólida para añadir estilo visual a cualquier proyecto de automatización de Word. ¿Tienes más ideas? Deja un comentario y sigamos la conversación. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

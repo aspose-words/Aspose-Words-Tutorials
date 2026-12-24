@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกฟิลด์บล็อกที่อยู่จดหมายเวียนโดยใช้ DOM
 
 ## การแนะนำ
@@ -131,14 +125,3 @@ Aspose.Words เสนอรุ่นทดลองใช้งานฟรี�
 
 ### ฉันสามารถใช้ Aspose.Words เพื่อให้ส่วนอื่น ๆ ของเอกสาร Word เป็นอัตโนมัติได้หรือไม่
 แน่นอน! Aspose.Words สำหรับ .NET มีคุณสมบัติมากมายสำหรับการสร้าง แก้ไข แปลง และอื่นๆ ของเอกสารโดยอัตโนมัติ ลองดู [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับรายละเอียดเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

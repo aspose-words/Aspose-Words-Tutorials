@@ -56,23 +56,11 @@ og_description: Aspose.Words for .NET を使用して、プログラムからコ
 og_image_alt: Aspose.Words for .NET を使用して作成された、スタイルが適用されたコメントテキストを含む Word ドキュメントのスクリーンショット
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して、Word ドキュメントのコメントテキストにカスタムスタイルを適用する
 このチュートリアルでは、Aspose.Words for .NET を使用してプログラムから Word ファイルにコメントを追加し、すべてのコメント段落にカスタム段落スタイルを適用する方法を示します。コメントテキストにスタイルを付けることで、手動で書式設定することなく、すべてのコメントが企業のブランディングに従うように保証できます。例では、コメントの作成、スタイルの定義、およびそのスタイルを各コメントブロックに割り当てる手順をカバーしています。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -115,12 +103,3 @@ A: `true` 引数により検索が再帰的になるため、ドキュメント�
 
 **Q: 同じドキュメントでコードを複数回実行すると、重複した "BrandComment" スタイルが作成されますか？**  
 A: いいえ、`document.Styles.Add` は同名のスタイルが存在しない場合にのみスタイルを作成します。以降の実行では既存の "BrandComment" スタイルが再利用されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

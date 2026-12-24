@@ -23,10 +23,6 @@ title: Δημιουργία εγγράφου Word με ορθογώνιο με �
 url: /el/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου Word με Σκιασμένο Ορθογώνιο – Οδηγός Βήμα‑Βήμα
 
 Κάποτε χρειάστηκε να **create word document** που περιέχει ένα ωραία σκιασμένο ορθογώνιο, αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος σου—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο εμπόδιο όταν αρχίζουν να δουλεύουν με Aspose.Words.  
@@ -215,8 +211,3 @@ A: Το Aspose.Words υποστηρίζει μόνο μία σκιά ανά σχ
 ---
 
 *Έτοιμος να το βάλεις σε παραγωγή; Πάρε τον κώδικα, ρύθμισε τις παραμέτρους, και δες τα αρχεία Word σου να αποκτούν επαγγελματικό φινίρισμα σε δευτερόλεπτα.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

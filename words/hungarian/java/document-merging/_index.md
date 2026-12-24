@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok egyesítése
-
 
 A dokumentumegyesítés a szövegszerkesztés és a dokumentumfeldolgozás kulcsfontosságú aspektusa, amely lehetővé teszi a felhasználók számára, hogy több dokumentumot egyetlen, egységes fájlba egyesítsenek. Az Aspose.Words for Java egy hatékony és sokoldalú könyvtár, amely megkönnyíti a dokumentumok zökkenőmentes egyesítését Java alkalmazásokban. Ebben a cikkben a dokumentumegyesítés alapjait vizsgáljuk meg, és azt vizsgáljuk meg, hogyan egyszerűsíti az Aspose.Words a folyamatot a Java-fejlesztők számára.
 
@@ -42,13 +35,3 @@ Tanuld meg, hogyan illeszthetsz össze és fűzhetsz hozzá dokumentumokat az As
 Tanuld meg, hogyan hasonlíthatod össze a dokumentumokat az Aspose.Words segítségével Java nyelven. Lépésről lépésre útmutatónk biztosítja a pontos dokumentumkezelést.
 ### [Dokumentumok egyesítése a DocumentBuilderrel](./merging-documents-documentbuilder/)
 Tanuld meg, hogyan kezelhetsz Word dokumentumokat az Aspose.Words for Java segítségével. Hozz létre, szerkeszthetsz, egyesíthetsz és konvertálhatsz dokumentumokat programozottan Java nyelven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

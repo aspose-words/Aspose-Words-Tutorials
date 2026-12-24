@@ -35,10 +35,6 @@ title: 使用 Aspose.Words 將 docx 另存為 PDF：一步步指南
 url: /zh-hant/python/document-conversion/save-docx-as-pdf-with-aspose-words-a-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 pdf（使用 Aspose.Words）：逐步指南
 
 如果您需要 **save docx as pdf** 並保持結果具備可存取性，本指南將向您展示如何使用 Aspose.Words for Python 完成此操作。您還將看到如何 **convert word to pdf** 同時套用 *pdf accessibility options*，以提升 PDF 對螢幕閱讀器及其他輔助技術的可存取性。
@@ -211,8 +207,3 @@ for docx_file in input_folder.glob("*.docx"):
 - [Word to PDF 教學：使用 Aspose.Words 轉換 DOCX 為 PDF](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [在 C# 中將 Word 另存為 PDF – 完整指南：使用形狀匯出將 DOCX 轉換為 PDF](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [使用 Aspose.Words 將 docx 另存為 pdf – 完整 Java 指南](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

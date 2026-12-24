@@ -22,10 +22,6 @@ title: Tutoriel de rappel d’avertissement – Charger un document Word en Java
 url: /fr/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutoriel de rappel d'avertissement – Charger un document Word en Java
 
 Vous avez déjà essayé de charger un fichier **.docx** en Java pour voir un avertissement cryptique indiquant des polices manquantes ? Vous n'êtes pas seul. Dans ce **tutoriel de rappel d'avertissement**, nous parcourrons un exemple complet, prêt à l’emploi, qui non seulement charge un document Word mais capture également les avertissements de substitution de police afin que vous puissiez y réagir programmaticalement.
@@ -243,8 +239,3 @@ Essayez ces idées, et vous verrez rapidement à quel point un rappel d’averti
 ### Des questions ?
 
 N’hésitez pas à laisser un commentaire ci‑dessous ou à me pinguer sur GitHub. Bon codage, et que vos documents s’affichent toujours avec les polices que vous attendez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

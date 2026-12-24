@@ -52,10 +52,6 @@ title: إنشاء مستند Word يحتوي على مخطط دائري باست
 url: /ar/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word يحتوي على مخطط دائري باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **إنشاء مستند Word يحتوي على مخطط دائري** برمجيًا، فإن هذا الدرس يوضح لك الطريقة بالضبط. سنستعرض إدراج مخطط، **تخصيص ألوان المخطط الدائري**، و**تغيير لون شريحة الدائرة** باستخدام Aspose.Words for .NET.
@@ -235,8 +231,3 @@ namespace PieChartWordDemo
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

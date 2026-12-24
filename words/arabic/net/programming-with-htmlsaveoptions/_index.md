@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Htmlsaveoptions
 
 Aspose.Words for .NET مكتبة فعّالة لمعالجة مستندات Word وإنشائها في تطبيقات .NET. تُوفّر الدروس التعليمية على موقع Aspose.Words for .NET مرجعًا قيّمًا للمطورين الذين يتطلعون إلى إتقان هذه المكتبة والاستفادة القصوى من وظائفها.
@@ -33,14 +27,3 @@ Aspose.Words for .NET مكتبة فعّالة لمعالجة مستندات Word
 | [تصدير عناوين URL الخاصة بـ CID لموارد MHTML](./export-cid-urls-for-mhtml-resources/) تعرّف على كيفية تصدير عناوين URL الخاصة بـ Cid لموارد MHTML باستخدام Aspose.Words لـ .NET في هذا البرنامج التعليمي خطوة بخطوة. مثالي للمطورين من جميع المستويات.
 | [حل أسماء الخطوط](./resolve-font-names/) تعلّم كيفية تحليل أسماء الخطوط في مستندات Word عند التحويل إلى HTML باستخدام Aspose.Words لـ .NET. دليل خطوة بخطوة مع شرح مفصل. |
 | [تصدير حقل نموذج إدخال النص كنص](./export-text-input-form-field-as-text/) |تعرف على كيفية تصدير حقول نموذج إدخال النص كنص عادي باستخدام Aspose.Words لـ .NET باستخدام هذا الدليل الشامل خطوة بخطوة. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

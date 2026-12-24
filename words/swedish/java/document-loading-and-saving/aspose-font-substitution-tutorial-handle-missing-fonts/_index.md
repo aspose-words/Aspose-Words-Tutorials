@@ -24,10 +24,6 @@ title: 'Aspose teckensnittssubstitution – Handledning: Hantera saknade teckens
 url: /sv/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution handledning – Hantera saknade teckensnitt
 
 Har du någonsin behövt en **aspose font substitution tutorial** eftersom en DOCX du laddar plötsligt ser felaktig ut? Du är inte ensam—saknade teckensnitt är en lurig källa till buggar som kan förvandla en perfekt formaterad rapport till ett rörigt mess. Den goda nyheten är att Aspose.Words ger dig ett rent sätt att **hantera saknade teckensnitt** innan de förstör din layout.
@@ -165,8 +161,3 @@ Härifrån kan du utforska:
 - Utöka callbacken för att samla statistik över en batch av dokument.
 
 Ge det ett försök, justera reservteckensnitten, och låt dina dokument förbli vackra även när de ursprungliga teckensnitten försvinner. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

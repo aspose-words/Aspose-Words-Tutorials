@@ -51,23 +51,11 @@ og_description: Aspose.Words for .NET を使って、すべてのチャート �
 og_image_alt: Aspose.Words for .NET を使用して作成された、すべてのデータ ラベルが同じフォントサイズと色を共有する列チャートを含む Word ドキュメントのガイドです。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して列チャートのデータ ラベルを均一に設定する
 このチュートリアルでは、Aspose.Words for .NET を使用して Word ドキュメントを生成し、列チャートを挿入し、カスタム データ系列を追加する方法を示します。その後、デフォルトのデータ ラベルのフォントサイズと色を定義し、チャート内のすべての系列が同一のラベルを表示するようにします。単一のスタイルを適用することで、チャート全体の視覚的外観を一貫させることができます。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -107,12 +95,3 @@ A: データ ラベルが非表示になるため、適用したフォント設�
 
 **Q: コードの後半で別の系列を追加した場合、再度系列をループする必要がありますか？**  
 A: はい。各 `ChartSeries` には独自の `DataLabels` オブジェクトがあるため、最初のループ後に追加された系列でも `HasDataLabels`、`ShowValue`、フォントプロパティを設定する必要があります。再度ループするか、スタイリングをヘルパーメソッドに抽出して適用してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

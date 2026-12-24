@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie listy wielopoziomowej w dokumencie Word
 
 ## Wstęp
@@ -137,15 +131,3 @@ Poziom wcięcia można dynamicznie zmieniać za pomocą `ListIndent` I `ListOutd
 
 ### Czy mogę tworzyć listy wielopoziomowe w innych formatach dokumentów, np. PDF?
 Tak, Aspose.Words obsługuje zapisywanie dokumentów w różnych formatach, w tym PDF, z zachowaniem formatowania.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

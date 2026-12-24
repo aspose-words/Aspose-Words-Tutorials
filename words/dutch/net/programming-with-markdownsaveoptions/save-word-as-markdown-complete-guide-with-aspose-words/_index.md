@@ -60,10 +60,6 @@ title: Word opslaan als Markdown – Complete gids met Aspose.Words
 url: /nl/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als Markdown – Complete gids met Aspose.Words
 
 Heb je ooit **Word als markdown moeten opslaan** maar wist je niet welke API‑aanroep het zou doen? Je bent niet de enige—ontwikkelaars vragen voortdurend hoe ze **docx naar markdown kunnen converteren** zonder opmaak­eigenschappen zoals lege alinea's te verliezen.  
@@ -295,8 +291,3 @@ Klaar om dit in je eigen project te gebruiken? Pak de code, pas de bestands‑pa
 
 - [Word naar Markdown converteren in C# – Volledige gids met afbeeldingsextractie](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Docx naar markdown converteren – Wiskundige vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

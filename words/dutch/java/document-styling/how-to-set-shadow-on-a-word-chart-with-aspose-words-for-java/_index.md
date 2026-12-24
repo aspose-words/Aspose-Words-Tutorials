@@ -55,10 +55,6 @@ title: Hoe schaduw instellen op een Word‑grafiek met Aspose.Words voor Java
 url: /nl/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe je schaduw instelt op een Word-diagram met Aspose.Words voor Java
 
 Als je snel **hoe je schaduw instelt op een Word-diagram** nodig hebt, laat deze gids je de exacte stappen zien met Aspose.Words voor Java. Je leert hoe je een **Word-document laadt**, het eerste diagram ophaalt, en vervolgens zowel een schaduweffect als een aangepaste rand toepast.
@@ -230,8 +226,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe je een kolomdiagram maakt met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word‑document maken Java – Rechthoek‑shape toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Hoe je LoadOptions instelt in Aspose.Words voor Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

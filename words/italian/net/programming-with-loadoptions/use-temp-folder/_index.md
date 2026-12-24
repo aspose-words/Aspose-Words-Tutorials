@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzare la cartella temporanea nel documento Word
 
 ## Introduzione
@@ -86,14 +80,3 @@ Sì, può migliorare significativamente le prestazioni scaricando parte della me
 
 ### Dove posso trovare maggiori informazioni su Aspose.Words per .NET?
 Puoi fare riferimento al [documentazione](https://reference.aspose.com/words/net/) per maggiori dettagli ed esempi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

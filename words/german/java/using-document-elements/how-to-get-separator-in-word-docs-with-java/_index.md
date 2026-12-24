@@ -55,10 +55,6 @@ title: Wie man Trennzeichen in Word‑Dokumenten mit Java erhält
 url: /de/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Separator in Word-Dokumenten mit Java erhält
 
 Wenn Sie **how to get separator** aus einer Word-Datei benötigen, zeigt Ihnen dieser Leitfaden die genauen Schritte in Java. Sie lernen, wie man **load a Word document** lädt, die erste Fußnote findet, ihr Trennzeichen‑Zeichen abruft und **display footnote separator** in der Konsole ausgibt.
@@ -298,8 +294,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Word-Dokumente mit Aspose.Words Java lädt: Umfassender Leitfaden](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Wie man Fußzeilen aus Word-Dokumenten mit Aspose.Words für Java entfernt](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

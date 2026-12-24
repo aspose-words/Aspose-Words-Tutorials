@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Sdt
 
 Hướng dẫn Aspose.Words for .NET cho phép bạn khám phá sâu hơn các tính năng của thư viện và tìm hiểu cách lập trình với nội dung có cấu trúc trong Word bằng cách sử dụng Structured Content Controls (SDT). Các hướng dẫn từng bước này hướng dẫn bạn các bước cần thiết để tạo, thao tác và trích xuất dữ liệu từ các điều khiển SDT trong tài liệu Word của bạn.
@@ -44,13 +38,3 @@ Các mẫu mã được cung cấp trong hướng dẫn sẽ giúp bạn hiểu 
 | [Cách thêm kiểm soát nội dung từ trong tài liệu Word bằng Aspose.Words](./how-to-add-content-control-word-in-a-word-document-using-asp/) | Hướng dẫn chi tiết cách chèn kiểm soát nội dung vào tài liệu Word bằng Aspose.Words. |
 | [Cách tạo tài liệu Word với các điều khiển nội dung trong C#](./how-to-create-word-document-with-content-controls-in-c/) | Hướng dẫn tạo tài liệu Word có các điều khiển nội dung bằng C#. |
 | [Tạo tài liệu Word với điều khiển văn bản thuần trong C# sử dụng Aspose.Words](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Hướng dẫn tạo tài liệu Word với điều khiển văn bản thuần bằng C# và Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

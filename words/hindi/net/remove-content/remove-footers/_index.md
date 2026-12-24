@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में फ़ुटर हटाएँ
 
 ## परिचय
@@ -113,14 +107,3 @@ Aspose.Words .NET फ्रेमवर्क के विभिन्न स�
 
 ### मुझे अधिक विस्तृत दस्तावेज और सहायता कहां मिल सकती है?
 आप विस्तृत जानकारी प्राप्त कर सकते हैं [प्रलेखन](https://reference.aspose.com/words/net/) और समर्थन प्राप्त करें [Aspose.Words फ़ोरम](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

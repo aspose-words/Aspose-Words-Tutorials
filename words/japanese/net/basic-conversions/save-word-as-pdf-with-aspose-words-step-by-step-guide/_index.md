@@ -19,10 +19,6 @@ title: Aspose.WordsでWordをPDFとして保存する – ステップバイス�
 url: /ja/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用した Word の PDF への保存 – 完全チュートリアル
 
 浮動画像やチャートのレイアウトを失わずに **Word を PDF に保存** できるか、考えたことはありませんか？ あなただけではありません。DOCX に含まれるシェイプが変換後の PDF で突然位置ずれするという問題に直面する開発者は多いです。
@@ -177,8 +173,3 @@ foreach (string docxPath in Directory.GetFiles(sourceFolder, "*.docx"))
 ### コーディングを楽しんで！
 
 **save Word as PDF** を試す際に何か問題があれば、下にコメントを残してください。喜んでトラブルシューティングをお手伝いします。また、このスニペットをマスターすれば、数十件の DOCX を完璧な PDF に変換するのは簡単です。🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

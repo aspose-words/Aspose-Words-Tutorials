@@ -52,10 +52,6 @@ title: Převod Wordu na přístupný PDF pomocí Aspose.Words – kompletní pr�
 url: /cs/net/programming-with-pdfsaveoptions/convert-word-to-accessible-pdf-with-aspose-words-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Wordu do přístupného PDF – Kompletní tutoriál Aspose.Words
 
 Potřebujete **převést Word do přístupného PDF**? Nejste v tom sami. Mnoho vývojářů bojuje s převodem `.docx` do PDF, které splňuje přísné standardy přístupnosti PDF/UA‑2, zejména když výstup musí projít automatickými audity. V tomto průvodci projdeme čistým, end‑to‑end řešením, které přesně to dělá — s využitím Aspose.Words pro .NET, osvědčené knihovny, která za vás udělá těžkou práci.
@@ -238,15 +234,8 @@ Tyto tipy udrží vaši **pipeline přístupnosti dokumentů** robustní, i kdy�
 
 Někdy potřebujete označit konkrétní odstavec jako *poznámku* pro asistivní technologie. Zde je rychlý způsob, jak před uložením vložit vlastní tag:
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou ovládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Převod Word dokumentu do PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

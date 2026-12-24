@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматический подбор таблицы по содержанию
 
 ## Введение
@@ -109,14 +103,3 @@ The `AutoFit` Метод применяется ко всей таблице. Е
 
 ### Как узнать, прошла ли автоматическая подгонка успешно?
 Откройте сохраненный документ и проверьте макет таблицы. Он должен подстроиться под содержимое.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

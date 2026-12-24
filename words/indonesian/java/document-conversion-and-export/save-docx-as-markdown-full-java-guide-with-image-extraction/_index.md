@@ -54,10 +54,6 @@ title: Simpan docx sebagai markdown – Panduan Java Lengkap dengan Ekstraksi Ga
 url: /id/java/document-conversion-and-export/save-docx-as-markdown-full-java-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai markdown – Panduan Lengkap Java
 
 Pernah bertanya-tanya **bagaimana cara menyimpan docx sebagai markdown** tanpa kehilangan gambar yang disematkan? Anda tidak sendirian. Banyak pengembang perlu mengubah dokumen Word yang kaya menjadi file Markdown yang ringan sambil tetap mempertahankan gambar. Dalam tutorial ini kita akan membahas solusi praktis menggunakan Aspose.Words untuk Java, dan kami juga akan menjawab pertanyaan “**bagaimana cara mengekstrak gambar docx**” yang sering muncul.
@@ -239,8 +235,3 @@ Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan 
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

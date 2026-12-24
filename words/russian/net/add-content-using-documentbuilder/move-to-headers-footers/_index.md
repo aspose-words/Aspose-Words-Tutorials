@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Переместить в верхние и нижние колонтитулы в документе Word
 
 ## Введение
@@ -125,15 +119,3 @@ Aspose.Words для .NET — это библиотека, которая поз�
 
 ### Где я могу найти больше примеров и руководств?
 Проверьте [документация](https://reference.aspose.com/words/net/) и [форум поддержки](https://forum.aspose.com/c/words/8) для получения дополнительных примеров и поддержки сообщества.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

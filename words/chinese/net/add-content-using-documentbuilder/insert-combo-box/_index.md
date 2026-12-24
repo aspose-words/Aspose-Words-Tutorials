@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 向 Word 文档添加组合框表单字段
 本教程演示如何使用 Aspose.Words for .NET 的 DocumentBuilder 创建新 Word 文档并插入填充了预定义项目的组合框表单字段。通过逐步代码，你将了解如何配置组合框选项，然后保存文档以用于交互式表单。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: 可以——在调用 `InsertComboBox` 之前，使用 `MoveToParagraph`、`I
 
 **Q: 此代码生成的文件格式是什么，能否在旧版本的 Word 中打开？**
 A: 代码保存为 `.docx` 文件，可在 Word 2007 及更高版本以及任何支持 OpenXML 格式的应用程序中打开。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,15 +22,6 @@ title: c# تحميل مستند Word – اكتشاف ومعالجة الخطو�
 url: /ar/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – اكتشاف ومعالجة الخطوط المفقودة
 
 هل احتجت يوماً إلى **c# load word document** وتساءلت ما إذا كان كل خط سيظهر بشكل صحيح؟ لست الوحيد. الخطوط المفقودة هي السبب الصامت الذي يمكن أن يحول تقريرًا منسقًا بشكل مثالي إلى فوضى مشوشة.  
@@ -209,8 +200,3 @@ class Program
 - **التكامل مع ASP.NET Core:** إنشاء نقطة API تستقبل ملف Word، تشغّل روتين الكشف، وتعيد تقريرًا بصيغة JSON.
 
 جرّب هذه الأفكار وستصبح الشخص المرجعي في فريقك لتقديم عرض مستندات موثوق. برمجة سعيدة، ولتجد جميع خطوطك دائمًا! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

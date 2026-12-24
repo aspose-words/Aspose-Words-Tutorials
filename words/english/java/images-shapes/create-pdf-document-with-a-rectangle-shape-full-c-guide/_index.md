@@ -21,10 +21,6 @@ title: Create PDF Document with Aspose.Words for .NET, Add Rectangle Shape, and 
 url: /java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF Document with a Rectangle Shape – Full C# Guide
 
 Ever needed to **create PDF document** that contains a custom‑styled shape, but weren’t sure where to start? You’re not alone. Whether you’re building a report generator or a marketing flyer, being able to programmatically draw a rectangle, set its fill color, tweak its size and even adjust its transparency can make your PDFs look far more professional.
@@ -224,10 +220,3 @@ If you found this guide useful, give it a star on GitHub, share it with a teamma
 ---
 
 ![create pdf document with rectangle shape example](/images/rectangle-shadow.png "Screenshot showing the created PDF with a yellow rectangle and gray outer shadow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat text označený záložkou v dokumentu Word
 
 ## Zavedení
@@ -130,14 +124,3 @@ Ano, text můžete přidat na libovolnou pozici tak, že přejdete na požadovan
 
 ### Co když potřebuji přidat text ze záložky do nové sekce?
 cílovém dokumentu můžete vytvořit novou sekci a text tam přidat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: docx को txt में सहेजें – गणित निर�
 url: /hi/java/document-conversion-and-export/save-docx-as-txt-complete-c-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – गणित निर्यात के साथ पूर्ण C# गाइड
 
 क्या आपको कभी **save docx as txt** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि समीकरणों को कैसे बरकरार रखें? आप अकेले नहीं हैं। कई डेवलपर्स को समस्या आती है जब साधारण‑टेक्स्ट आउटपुट या तो गणित को हटा देता है या विशेष अक्षरों को बिगाड़ देता है।  
@@ -203,8 +199,3 @@ Another line of plain text.
 कोड को चलाएँ, तीन निर्यात मोड के साथ प्रयोग करें, और फिर संबंधित कार्यों की ओर बढ़ें जैसे **save word as text** बड़े‑स्तर पर रूपांतरण पाइपलाइन के लिए या आउटपुट को सर्च इंडेक्स में फीड करने के लिए।  
 
 यदि आपको कोई समस्या आती है—शायद कोई गायब NuGet पैकेज या अप्रत्याशित Unicode अक्षर—तो नीचे टिप्पणी छोड़ें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

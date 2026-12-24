@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des balises de document structurées (SDT) dans Aspose.Words pour Java
-
 
 ## Introduction à l'utilisation des balises de document structurées (SDT) dans Aspose.Words pour Java
 
@@ -248,14 +241,3 @@ Oui, vous pouvez lier un SDT à des données XML personnalisées, permettant ain
 ### Que sont les sections répétitives dans les SDT ?
 
 Les sections répétitives dans les SDT vous permettent de créer des tables avec des données dynamiques, où les lignes peuvent être répétées en fonction des données XML mappées.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

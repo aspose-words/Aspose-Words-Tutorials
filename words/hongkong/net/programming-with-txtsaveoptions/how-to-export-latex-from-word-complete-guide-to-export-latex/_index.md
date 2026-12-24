@@ -29,10 +29,6 @@ title: 如何從 Word 匯出 LaTeX – 匯出 LaTeX 完整指南
 url: /zh-hant/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Word 匯出 LaTeX – 完整的 LaTeX 匯出指南
 
 有沒有想過 **如何匯出 LaTeX** 從 Word 文件，而不必手動複製每個方程式？你並不是唯一的。許多開發者需要將充滿 OfficeMath 的 `.docx` 轉換成已包含 LaTeX 標記的純文字檔，並且希望有可靠且程式化的方式來完成。
@@ -208,8 +204,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.docx"))
 以下教學與本指南所示技術密切相關，能在此基礎上進一步延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
 - [將 docx 儲存為 txt – 使用 C# 匯出 Word 數學為 LaTeX](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với phạm vi
 
 Hướng dẫn "Xử lý văn bản với phạm vi" của Aspose.Words for .NET là một nguồn tài nguyên toàn diện để tìm hiểu cách thao tác và làm việc với các phạm vi văn bản trong tài liệu Word. Các hướng dẫn này sẽ hướng dẫn bạn qua các ví dụ thực tế, chỉ cho bạn cách chọn, sao chép, di chuyển và xóa các phạm vi văn bản, cũng như cách áp dụng định dạng cụ thể cho các phạm vi đó.
@@ -26,14 +20,3 @@ Cho dù bạn là người mới bắt đầu hay là nhà phát triển có kin
 | --- | --- |
 | [Xóa Phạm Vi Văn Bản Trong Tài Liệu Word](./ranges-delete-text/) | Tìm hiểu cách xóa văn bản khỏi một phạm vi trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước này. Hoàn hảo cho các nhà phát triển C#. |
 | [Phạm vi Lấy văn bản trong tài liệu Word](./ranges-get-text/) | Trích xuất văn bản từ tài liệu Word một cách dễ dàng bằng Aspose.Words cho .NET. Làm theo hướng dẫn chi tiết của chúng tôi để bắt đầu dễ dàng. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

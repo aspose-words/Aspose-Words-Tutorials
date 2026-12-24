@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra dokumentkoppling med HTML och bilder med Aspose.Words för Java
 
 ## Introduktion
@@ -235,13 +228,3 @@ Du har nu utforskat hur du kan använda Aspose.Words för Java för att utföra 
 - **Stöd**: [Aspose Forum Support](https://forum.aspose.com/c/words/10)
 
 Genom att följa den här guiden kommer du att vara väl rustad att använda Aspose.Words för Java i dina dokumentkopplingsprojekt, vilket gör att du enkelt kan skapa fylliga och dynamiska dokument.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

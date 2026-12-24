@@ -23,10 +23,6 @@ title: Simpan Dokumen sebagai TXT – Panduan Cepat Mengekspor Matematika Word
 url: /id/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as TXT – Panduan Cepat Mengekspor Word Math
 
 Pernah perlu **save document as txt** tetapi tidak yakin bagaimana menjaga persamaan matematika tetap utuh? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mencoba mengubah file Word yang kaya menjadi teks biasa, terutama ketika file tersebut berisi Office Math.  
@@ -224,8 +220,3 @@ Jika Anda siap menggali lebih dalam, coba ganti `OfficeMathExportMode.TXT` denga
 * **How to save txt** dengan konvensi akhir baris khusus untuk Windows vs. Unix.  
 
 Silakan tinggalkan komentar jika Anda mengalami kendala, atau bagikan tips Anda sendiri untuk menangani persamaan yang rumit. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

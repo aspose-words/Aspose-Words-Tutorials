@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Font Folder Sistem Dan Folder Kustom
 
 ## Perkenalan
@@ -119,14 +113,3 @@ Aspose.Words mendukung berbagai format, termasuk DOCX, PDF, HTML, dan banyak lag
 ### Bagaimana cara menangani pemberitahuan penggantian font?
 
 Anda dapat menangani pemberitahuan penggantian font dengan menggunakan `FontSettings` kelas `FontSubstitutionWarning` peristiwa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

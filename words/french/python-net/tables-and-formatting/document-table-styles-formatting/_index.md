@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styles et formatage des tableaux de documents avec Aspose.Words Python
-
 
 Les tableaux de documents jouent un rôle crucial dans la présentation organisée et visuelle des informations. Aspose.Words pour Python offre un ensemble d'outils puissants permettant aux développeurs de travailler efficacement avec les tableaux et de personnaliser leurs styles et leur mise en forme. Dans cet article, nous allons découvrir comment manipuler et améliorer les tableaux de documents grâce à l'API Aspose.Words pour Python. C'est parti !
 
@@ -205,15 +198,3 @@ Vous pouvez exporter vos tableaux vers différents formats comme PDF ou DOCX en 
 ### Où puis-je en savoir plus sur Aspose.Words pour Python ?
 
 Pour une documentation complète et des références, visitez [Références de l'API Python Aspose.Words](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

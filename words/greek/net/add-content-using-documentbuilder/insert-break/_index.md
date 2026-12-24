@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή αλλαγής σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -136,14 +130,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertBreak.docx");
 
 ### Μπορώ να αυτοματοποιήσω σύνθετες εργασίες εγγράφων με το Aspose.Words;
 Απολύτως! Το Aspose.Words έχει σχεδιαστεί για να χειρίζεται σύνθετες εργασίες αυτοματοποίησης εγγράφων, καθιστώντας το ένα ισχυρό εργαλείο για προγραμματιστές.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

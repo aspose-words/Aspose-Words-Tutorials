@@ -49,10 +49,6 @@ title: Aspose.Words를 사용하여 LaTeX 수식이 포함된 docx를 markdown�
 url: /ko/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 LaTeX 방정식이 포함된 docx를 markdown으로 변환
 
 docx를 markdown으로 **변환**하고 수식이 완벽하게 보이도록 유지해야 한다면, 올바른 곳에 오셨습니다. Word의 Office Math 개체는 순진한 변환이 실행될 때 읽을 수 없는 자리표시자로 바뀌어 Markdown이 반쯤만 완성됩니다. 이 튜토리얼에서는 단일 Java 프로그램으로 **docx를 markdown으로 변환**하면서 방정식을 LaTeX 또는 일반 텍스트로 선택하는 신뢰할 수 있는 방법을 배웁니다.
@@ -312,8 +308,3 @@ A: `MarkdownSaveOptions`를 `HtmlSaveOptions`로 교체하면 됩니다; 나머�
 - [수학 내보내기가 포함된 Docx를 Markdown으로 변환하는 전체 Java 가이드](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Java에서 Docx를 Markdown으로 저장하는 완전 단계별 가이드](/words/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
 - [Word에서 Markdown을 내보내는 단계별 Java 가이드](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

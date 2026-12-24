@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggabungkan dan Mengkloning Dokumen
-
 
 ## Perkenalan
 
@@ -157,14 +150,3 @@ Tentu saja! Aspose.Words memungkinkan Anda menerapkan gaya dan format khusus pad
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi untuk Aspose.Words untuk Java?
 
 Anda dapat menemukan dokumentasi lengkap dan sumber daya tambahan untuk Aspose.Words untuk Java di [Di Sini](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

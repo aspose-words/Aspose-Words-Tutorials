@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj tabelę w programie Word
 
-
 Microsoft Word to potężne narzędzie do przetwarzania tekstu, które pozwala użytkownikom na łatwe tworzenie i formatowanie dokumentów. Tabele są podstawową cechą dokumentów Word, umożliwiającą użytkownikom organizowanie i prezentowanie danych w sposób ustrukturyzowany. W tym samouczku krok po kroku przeprowadzimy Cię przez proces dodawania tabel w programie Word przy użyciu biblioteki Aspose.Words for Java. Aspose.Words to solidne API Java, które oferuje różne funkcjonalności do przetwarzania dokumentów, co czyni je doskonałym wyborem dla programistów. Zacznijmy od tego samouczka i dowiedzmy się, jak wydajnie dodawać tabele w programie Word.
-
 
 ## Krok 1: Skonfiguruj środowisko programistyczne
 
@@ -114,13 +106,3 @@ Tak, Aspose.Words pozwala na stosowanie różnych opcji formatowania komórek ta
 ### P5: Jak często Aspose.Words jest aktualizowany?
 
 Aplikacja Aspose.Words jest regularnie aktualizowana i udoskonalana, aby zapewnić zgodność z najnowszymi wersjami programów Microsoft Word i Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

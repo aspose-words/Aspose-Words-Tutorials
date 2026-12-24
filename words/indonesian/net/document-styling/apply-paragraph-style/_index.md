@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dan Menata Dokumen Word di Aspose.Words
 Aspose.Words untuk .NET memberdayakan para pengembang untuk membuat, memodifikasi, dan menata dokumen Word secara terprogram dengan mudah. Contoh ini menunjukkan cara yang sederhana namun ampuh untuk membuat dokumen Word, menerapkan gaya paragraf "Judul", dan menyimpannya dalam format .docx. Baik Anda sedang membangun solusi otomatisasi dokumen atau sekadar menjelajahi fitur-fitur Aspose.Words, panduan ini adalah titik awal yang sempurna. Ikuti langkah-langkah di bawah ini untuk memulai penataan dokumen dalam .NET!  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-paragraph-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 1. Unduh Aspose.Words untuk .NET:  
    Dapatkan versi terbaru dari [Halaman unduhan Aspose.Words untuk .NET](https://releases.aspose.com/words/net/).  
@@ -37,12 +25,3 @@ Aspose.Words untuk .NET memberdayakan para pengembang untuk membuat, memodifikas
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

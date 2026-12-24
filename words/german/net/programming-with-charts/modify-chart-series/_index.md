@@ -73,23 +73,11 @@ og_description: Schritt‑für‑Schritt‑Anleitung zum Ändern der Serienwerte
 og_image_alt: Leitfaden, der ein Word‑Dokument mit einem Säulendiagramm vor und nach der Aktualisierung seiner Seriendaten mit Aspose.Words für .NET zeigt.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramm‑Seriendaten in einem Word‑Dokument mit Aspose.Words für .NET aktualisieren
 Dieses Tutorial zeigt, wie man ein Word‑Dokument mit einem Säulendiagramm erstellt, die Datei anschließend erneut öffnet, die vorhandenen Diagrammserien abruft, deren Datenpunkte ändert und das Dokument speichert, sodass das Diagramm die neuen Werte anzeigt. Folgen Sie dem Schritt‑für‑Schritt‑Code, um zu sehen, wie einfach es ist, Diagrammdaten programmgesteuert mit Aspose.Words für .NET anzupassen.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -132,12 +120,3 @@ A: Der Versuch, auf eine nicht vorhandene Serie zuzugreifen, löst eine `Argumen
 
 **Q: Muss ich das ursprüngliche `document` nach der Diagramm‑Änderung erneut speichern, oder reicht das Speichern von `openedDoc` aus?**  
 A: Das Speichern von `openedDoc` reicht aus, da es die Dokumentinstanz ist, die das geänderte Diagramm enthält; das ursprüngliche `document` wurde nur zum Erstellen der Ausgangsdatei verwendet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

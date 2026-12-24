@@ -37,10 +37,6 @@ title: Buat dokumen Word secara programatik, grupkan bentuk di Java
 url: /id/java/images-shapes/create-word-document-programmatically-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dokumen Word secara programatis, mengelompokkan bentuk di Java
 
 Jika Anda perlu **membuat dokumen Word secara programatis**, panduan ini akan membawa Anda melalui solusi lengkap. Anda akan melihat cara **mengelompokkan bentuk di Word**, menyisipkan persegi panjang, mengatur ukurannya, dan menambahkan bentuk lain—semua menggunakan Java dan pustaka Aspose.Words for Java.
@@ -188,8 +184,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Buat bentuk persegi panjang di Word dengan Java – Panduan Lengkap](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Buat Group Shape di Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

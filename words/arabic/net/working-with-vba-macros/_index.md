@@ -7,12 +7,6 @@
 "weight": 1350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام وحدات الماكرو في Word VBA
 
 تُعد معالجة النصوص باستخدام وحدات ماكرو VBA موردًا قيّمًا للمطورين. ستوضح لك هذه الدروس التعليمية خطوات التعامل مع وحدات ماكرو VBA وإدارتها في مستندات Word. ستتعلم كيفية إضافة وحدات VBA وإزالتها واستنساخها وتعديلها، بالإضافة إلى كيفية تحميل وحفظ المستندات التي تحتوي على وحدات ماكرو. ستمكنك أمثلة التعليمات البرمجية الواضحة والشروحات المفصلة من إتقان تقنيات التعامل مع وحدات ماكرو VBA بفعالية في Aspose.Words for .NET.
@@ -29,14 +23,3 @@
 | [تعديل وحدات الماكرو Vba](./modify-vba-macros/) تعلّم كيفية تعديل وحدات ماكرو VBA في مستندات Word باستخدام Aspose.Words لـ .NET. اتبع دليلنا المفصل خطوة بخطوة لأتمتة المستندات بسلاسة! |
 | [مشروع استنساخ VBA](./clone-vba-project/) | تعلّم كيفية استنساخ مشاريع VBA في مستندات Word باستخدام Aspose.Words لـ .NET. اتبع دليلنا خطوة بخطوة للتعامل مع المستندات بسلاسة!
 | [استنساخ وحدة VBA](./clone-vba-module/) استنسخ وحدات VBA في مستندات Word بسهولة باستخدام Aspose.Words لـ .NET. اتبع دليلنا خطوة بخطوة للتعامل مع المستندات بسلاسة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

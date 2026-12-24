@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilen kombinieren
 
 ## Einführung
@@ -121,14 +115,3 @@ Absolut! Sie können ein Skript erstellen, um diesen Prozess für mehrere Dokume
 ### Wo bekomme ich Hilfe, wenn ich auf Probleme stoße?
 
 Der [Aspose.Words Support-Forum](https://forum.aspose.com/c/words/8) ist ein großartiger Ort, um Hilfe zu erhalten und Lösungen für häufige Probleme zu finden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

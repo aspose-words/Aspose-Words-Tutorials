@@ -53,10 +53,6 @@ title: Créer un document Word vierge et ajouter une forme rectangulaire
 url: /fr/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge et ajouter une forme rectangulaire
 
 Si vous avez besoin de créer un **document Word vierge** qui contient également une forme que vous ne souhaitez pas voir apparaître dans la mise en page, ce guide vous montre exactement comment le faire avec Aspose.Words pour .NET. Vous verrez un exemple complet et exécutable qui crée un nouveau document, ajoute une forme rectangulaire, masque cette forme et enregistre le fichier — aucune outil supplémentaire requis.
@@ -226,9 +222,3 @@ Une forme cachée ajoute la même charge XML qu'une forme visible, donc l'augmen
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

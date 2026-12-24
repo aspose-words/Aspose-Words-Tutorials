@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vertikaler Anker
 
 ## Einführung
@@ -111,14 +105,3 @@ Absolut! Verwenden Sie einfach `TextBoxAnchor.Center` um den Text vertikal im Te
 
 ### Wo finde ich weitere Informationen zu Aspose.Words für .NET?
 Schauen Sie sich die [Aspose.Words-Dokumentation](https://reference.aspose.com/words/net/) für weitere Details und Anleitungen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

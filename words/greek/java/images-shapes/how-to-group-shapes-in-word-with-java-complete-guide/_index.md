@@ -54,10 +54,6 @@ title: Πώς να ομαδοποιήσετε σχήματα στο Word με Ja
 url: /el/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ομαδοποιήσετε σχήματα στο Word με Java – πλήρης οδηγός
 
 Αν χρειάζεστε να **ομαδοποιήσετε σχήματα στο Word** προγραμματιστικά, αυτό το σεμινάριο σας παρέχει μια έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να **προσθέσετε σχήμα ορθογωνίου**, να προσαρμόσετε το μέγεθός του, να ορίσετε τις διαστάσεις του σχήματος και, τέλος, να αποθηκεύσετε ένα αρχείο DOCX που περιέχει ένα ομαδοποιημένο ορθογώνιο και μια έλλειψη.
@@ -244,8 +240,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Δημιουργία σχήματος ορθογωνίου στο Word με Java – Πλήρης Οδηγός](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Δημιουργία Ομαδικού Σχήματος σε Έγγραφο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

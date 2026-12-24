@@ -30,10 +30,6 @@ title: Δημιουργία προσβάσιμου PDF – Πλήρης Οδηγ
 url: /el/python/document-conversion/create-accessible-pdf-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # δημιουργία προσβάσιμου pdf – Πλήρης Οδηγός με Aspose.Words
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε προσβάσιμο pdf** αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε οι μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν τα PDF τους πρέπει να περάσουν ελέγχους προσβασιμότητας. Ευτυχώς, με το Aspose.Words for Python μπορείτε να **κάνετε το pdf προσβάσιμο** με λίγες μόνο γραμμές κώδικα, και θα μάθετε επίσης **πώς να ορίσετε τη συμμόρφωση pdf/ua** σωστά.
@@ -186,8 +182,3 @@ doc.save("YOUR_DIRECTORY/accessible.pdf", pdf_opts)
 - [Βελτιστοποίηση Σελιδοδεικτών PDF με Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Δημιουργία Προσβάσιμου PDF – Οδηγός Βήμα‑βήμα για Συμμόρφωση PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Δημιουργία Προσβάσιμου PDF από Word – Πλήρης Οδηγός](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Wie man in Java eine Markdown‑zu‑Docx‑Konvertierung durchführt
 url: /de/java/document-conversion-and-export/how-to-perform-markdown-to-docx-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Markdown‑zu‑DOCX‑Konvertierung in Java durchführt
 
 Wenn Sie eine zuverlässige **Markdown‑zu‑DOCX‑Konvertierung** in Java benötigen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie lernen außerdem **wie man Markdown** konvertiert und dabei **die Textformatierung beibehält**, einschließlich unterstrichenem Text.
@@ -301,7 +297,6 @@ Wenn Sie `result.docx` öffnen, erscheint jeder unterstrichene Text aus `sample.
 
 Sie haben nun ein solides, produktionsreifes
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
@@ -309,8 +304,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man LaTeX aus Word exportiert: DOCX zu Markdown konvertieren & als PDF speichern](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Wie man Bilder in Markdown einbettet, wenn man DOCX konvertiert](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [DOCX zu Markdown konvertieren – Math‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การฝังแบบอักษรลงในเอกสาร PDF
 
 ## การแนะนำ
@@ -102,14 +96,3 @@ Aspose.Words สำหรับ .NET นำเสนอรุ่นทดลอ�
 
 ### ฉันสามารถฝังแบบอักษรในรูปแบบเอกสารอื่นโดยใช้ Aspose.Words สำหรับ .NET ได้หรือไม่
 ใช่ Aspose.Words สำหรับ .NET รองรับรูปแบบเอกสารต่างๆ และคุณสามารถฝังฟอนต์ลงในเอกสารเหล่านั้นได้มากมาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

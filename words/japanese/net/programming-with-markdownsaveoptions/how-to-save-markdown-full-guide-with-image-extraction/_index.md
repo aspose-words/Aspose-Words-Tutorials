@@ -21,10 +21,6 @@ title: Markdownを保存する方法 – 画像抽出付き完全ガイド
 url: /ja/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown を保存する方法 – 完全な C# ガイド
 
 Ever wondered **markdown の保存方法** while keeping all the embedded pictures intact? You’re not the only one. Many developers hit a wall when their library drops images into a random folder or, worse, leaves them out completely. The good news? With a few lines of C# and Aspose.Words you can export a document to markdown, extract every image, and control exactly where each file lands.
@@ -242,8 +238,3 @@ Give it a spin, tweak the folder logic to suit your project, and let the markdow
 --- 
 
 ![how to save markdown example](/assets/how-to-save-markdown.png "how to save markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

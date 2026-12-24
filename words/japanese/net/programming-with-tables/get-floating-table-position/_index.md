@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フローティングテーブルの位置を取得する
 
 ## 導入
@@ -118,14 +112,3 @@ Aspose.Words for .NET を使えば、ドキュメント操作と自動化の可�
 
 ### Aspose.Words for .NET の詳細情報やリソースはどこで入手できますか?
 詳細なドキュメントとリソースについては、 [Aspose.Words for .NET ドキュメント ページ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

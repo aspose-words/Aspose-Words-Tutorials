@@ -53,10 +53,6 @@ title: Vytvořte obdélníkový tvar v Pythonu – Kompletní průvodce Aspose.W
 url: /cs/python/images-shapes/create-rectangle-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obdélníkového tvaru v Pythonu – Kompletní průvodce Aspose.Words
 
 Už jste se někdy zamysleli, jak **create rectangle shape** v dokumentu Word pomocí Pythonu? Možná potřebujete výrazný rámeček, vizuální nápovědu pro diagram, nebo jen hezký obdélník pro zprávu. Ať už je to jakkoli, jste na správném místě. V tomto tutoriálu projdeme celý proces – od vložení obdélníku, přes přidání jemného stínu, úpravu úhlu stínu a nakonec **save document as PDF**, abyste jej mohli sdílet s kýmkoli.
@@ -237,14 +233,8 @@ Máte nějaký vlastní tip, který jste vyzkoušeli? Podělte se o něj v komen
 
 ![Obdélníkový tvar se stínem – příklad vytvoření obdélníkového tvaru v Pythonu](/images/rectangle-shadow.png)
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Vytvoření Word dokumentu v Java – Přidání obdélníkového tvaru se stínem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinált lista tartalomvezérlője
 
 ## Bevezetés
@@ -122,14 +116,3 @@ A kombinált listákon kívül létrehozhat szövegbeviteli vezérlőket, jelöl
 
 ### Hol találok részletesebb dokumentációt az Aspose.Words for .NET-ről?
 Részletes dokumentációért látogassa meg a [Aspose.Words .NET dokumentációhoz](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum beszúrása körlevélhez
 
 ## Bevezetés
@@ -160,14 +154,3 @@ Igen, az Aspose.Words számos fájlformátumot támogat, beleértve a DOCX-et, P
 
 ### Hogyan kezeljem a dokumentumok beszúrása során felmerülő hibákat?
 Implementálj hibakezelést a visszahívási kezelődben az esetlegesen előforduló kivételek kezeléséhez.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

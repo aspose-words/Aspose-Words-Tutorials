@@ -64,10 +64,6 @@ title: Java'da şekle gölge ekle – Tam Programlama Rehberi
 url: /tr/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Şekle Gölge Ekle – Tam Programlama Rehberi
 
 Ever needed to **add shadow to shape** in a Word document but weren’t sure where to start? In this guide we’ll walk through loading a Word document, tweaking the shadow’s blur, angle, and even swapping the shadow color—all with clean Java code.
@@ -257,14 +253,8 @@ Kodlamaktan keyif alın, ve bir sorunla karşılaşırsanız yorum bırakmaktan 
 
 ![Add shadow to shape example in Java](add-shadow-to-shape-java.png)
 
-
 ## İlgili Öğreticiler
 
 - [Word Belgesi Oluştur Java – Dikdörtgen Şekle Gölge Efekti Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java ile Belgelere Filigran Ekleme](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

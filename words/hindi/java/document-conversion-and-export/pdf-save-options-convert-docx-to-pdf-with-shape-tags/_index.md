@@ -24,10 +24,6 @@ title: 'PDF सहेजने के विकल्प: DOCX को Shape ट�
 url: /hi/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Convert DOCX to PDF and Export Shapes as Inline Tags
 
 क्या आपने कभी सोचा है कि **pdf save options** आपको **convert docx to pdf** करने में कैसे मदद कर सकते हैं जबकि फ़्लोटिंग शैप्स को व्यवस्थित रखा जा सके? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उनके Word दस्तावेज़ में इमेजेज़, टेक्स्ट बॉक्स या ड्रॉइंग ऑब्जेक्ट्स होते हैं जो कन्वर्ज़न के बाद इधर‑उधर कूदते हैं।  
@@ -186,8 +182,3 @@ A: हाँ। `pdfSaveOptions.setImageDpi(300)` (या जो भी वै�
 ---
 
 ![Diagram illustrating pdf save options in action](image.png "pdf save options diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

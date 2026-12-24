@@ -38,10 +38,6 @@ title: Hur man sparar Markdown från en DOCX‑fil med Aspose.Words för Python
 url: /sv/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du Markdown från en DOCX-fil med Aspose.Words för Python
 
 Om du behöver **spara markdown** från ett Word‑dokument visar den här handledningen de exakta stegen med Aspose.Words för Python. Oavsett om du bygger en statisk‑webbplatsgenerator, förbereder dokumentation eller extraherar innehåll för en kunskapsbas, kan du konvertera docx till markdown, bevara ekvationer och styra resultatet med några rader kod.
@@ -198,8 +194,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man konverterar docx till markdown med Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [Hur man exporterar markdown från en DOCX med Aspose.Words för Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Hur man sparar Word som markdown och bevarar ekvationer med Aspose.Words för Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

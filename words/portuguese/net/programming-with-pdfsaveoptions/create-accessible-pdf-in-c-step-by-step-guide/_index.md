@@ -22,10 +22,6 @@ title: Criar PDF acessível em C# – Guia passo a passo
 url: /pt/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF Acessível em C# – Guia Passo a Passo
 
 Já precisou **criar PDFs acessíveis** a partir de uma aplicação C# mas não sabia por onde começar? Na minha experiência, o maior obstáculo é garantir que o PDF esteja em conformidade com o padrão PDF/UA e ainda mantenha exatamente a aparência do documento original.  
@@ -261,8 +257,3 @@ Acabamos de **criar PDFs acessíveis** em C# do zero, aprendendo como **exportar
 * Construa seu conteúdo com os objetos de alto nível do Aspose (cabeçalhos, tabelas) para que a biblioteca trate da marcação automaticamente.  
 
 Em seguida, você pode explorar a adição de imagens com texto alternativo, incorporar fontes compatíveis com PDF/UA, ou automatizar o processamento em lote de centenas de relatórios. Todos esses cenários seguem o mesmo padrão que descrevemos — basta ajustar as opções de salvamento ou a árvore de tags conforme necessário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

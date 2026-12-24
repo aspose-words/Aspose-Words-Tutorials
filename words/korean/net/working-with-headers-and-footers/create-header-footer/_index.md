@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 헤더 푸터 만들기
 
 ## 소개
@@ -196,15 +190,3 @@ Aspose.Words for .NET은 개발자가 .NET 애플리케이션 내에서 Word 문
 ### Aspose.Words에 대한 지원이 있나요?
 
 예, Aspose는 다음을 통해 지원을 제공합니다. [지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

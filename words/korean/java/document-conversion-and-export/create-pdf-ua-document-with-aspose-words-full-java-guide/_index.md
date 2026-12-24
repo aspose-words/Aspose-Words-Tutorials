@@ -22,10 +22,6 @@ title: Aspose.Words로 PDF UA 문서 만들기 – 전체 Java 가이드
 url: /ko/java/document-conversion-and-export/create-pdf-ua-document-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF UA 문서 만들기 – 완전 Java 튜토리얼
 
 Word 파일에서 손상된 콘텐츠를 처리하면서 **PDF UA 문서**를 만들고 싶으신가요? 이 튜토리얼에서는 복구 모드로 DOCX를 로드하고, 수식을 LaTeX로 내보내며, Word에서 Markdown을 저장하고, 누락된 글꼴을 검색하는 과정을 Aspose.Words for Java와 함께 안내합니다.  
@@ -245,8 +241,3 @@ A: `setExportFloatingShapesAsInlineTag(true)`를 사용하면 Aspose.Words가 �
 ## 마무리  
 
 우리는 Word 소스에서 **PDF UA 문서**를 **복구 모드로 docx 로드**, **수식을 LaTeX로 내보내기**, **Word에서 Markdown 저장**, 그리고 **누락된 글꼴 검색**까지 수행하는 방법을 보여드렸습니다. 이 코드는 완전히 독립적이며 Java 17+ 환경에서 실행 가능하고, 접근성 감사와 개발자를 위한 자산을 모두 준비합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Μετατροπή docx σε markdown – Πλήρης οδηγός Aspos
 url: /el/python/document-conversion/convert-docx-to-markdown-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή docx σε markdown – Πλήρης Οδηγός Aspose.Words
 
 Έχετε αναρωτηθεί ποτέ πώς να **convert docx to markdown** χωρίς να χάνετε την ποιότητα των εικόνων; Δεν είστε ο μόνος. Είτε μεταφέρετε μια βάση γνώσεων είτε εξάγετε αναφορές, η λήψη καθαρού markdown από ένα αρχείο Word είναι ένα συχνό πρόβλημα. Τα καλά νέα; Με μερικές γραμμές Python και Aspose.Words μπορείτε να **save Word as markdown** και ακόμη να ελέγξετε το DPI των εικόνων — ναι, μπορείτε να **set image resolution 300 dpi** για καθαρές ενσωματωμένες εικόνες.
@@ -227,8 +223,3 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 - [αποθήκευση docx ως markdown – Πλήρης Οδηγός C# με Εξαγωγή Εικόνων](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Μετατροπή Word σε Markdown σε C# – Πλήρης Οδηγός με Εξαγωγή Εικόνων](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Αποθήκευση Εικόνων Word – Μετατροπή Word σε Markdown με Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

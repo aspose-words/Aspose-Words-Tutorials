@@ -74,10 +74,6 @@ title: Hur man konverterar docx till markdown med bilder i en undermapp
 url: /sv/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar docx till markdown med bilder i en undermapp
 
 Om du behöver **konvertera docx till markdown** samtidigt som du håller varje inbäddad bild snyggt organiserad, har du kommit till rätt ställe. Många utvecklare genererar rapporter, manualer eller bloggutkast programatiskt och slutar med en kaotisk blandning av bildfiler utspridda i utmatningskatalogen. Den här handledningen visar dig ett rent, callback‑drivet tillvägagångssätt med Aspose.Words för .NET som exporterar ett dokument till markdown, lagrar varje bild i en dedikerad *md‑resources*‑mapp och sparar den slutliga markdown‑filen klar för publicering.
@@ -316,9 +312,3 @@ Har du fler frågor eller upptäckt ett hörnfall vi inte täckte? Lämna en kom
 - [Skapa Markdown från dokumentexport och spara bilder](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [Mästra Markdown‑konvertering med Aspose.Words: Tabeller & Bilder‑guide](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [Konvertera Docx till PDF med inline‑formsexport steg för steg Gu](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

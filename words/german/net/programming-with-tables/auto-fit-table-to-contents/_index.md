@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle automatisch an Inhalt anpassen
 
 ## Einführung
@@ -109,14 +103,3 @@ Ja, aber stellen Sie sicher, dass Sie über die erforderlichen Berechtigungen zu
 
 ### Woher weiß ich, ob die automatische Anpassung erfolgreich war?
 Öffnen Sie das gespeicherte Dokument und überprüfen Sie das Tabellenlayout. Es sollte sich an den Inhalt anpassen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

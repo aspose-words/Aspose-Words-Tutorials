@@ -55,10 +55,6 @@ title: แทรกรูปสี่เหลี่ยมใน Word ด้ว�
 url: /th/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกรูปสี่เหลี่ยมผืนผ้าใน Word ด้วย C# – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **insert rectangle shape** ในเอกสาร Word ด้วย C# คู่มือนี้จะแสดงขั้นตอนที่แน่นอนให้คุณ นอกจากนี้คุณยังจะได้เรียนรู้ **how to hide shape** เพื่อไม่ให้ปรากฏในไฟล์ขั้นสุดท้าย ซึ่งตอบคำถามทั่วไป **hide shape in Word** และสาธิตวิธี **create hidden shape** ด้วยโปรแกรม
@@ -215,8 +211,3 @@ foreach (Shape shp in document.GetChildNodes(NodeType.Shape, true))
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณ
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

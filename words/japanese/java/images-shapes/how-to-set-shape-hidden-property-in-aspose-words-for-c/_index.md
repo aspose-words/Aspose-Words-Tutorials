@@ -36,10 +36,6 @@ title: Aspose.Words for C# でシェイプの非表示プロパティを設定�
 url: /ja/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for C#でシェイプの非表示プロパティを設定する方法
 
 Word文書で **シェイプの非表示プロパティを設定** する必要がある場合、このチュートリアルでは Aspose.Words for .NET を使用した正確な手順を示します。テンプレートエンジンの構築、レポートの生成、または非表示にすべきロゴの埋め込みなど、画像を挿入しシェイプを非表示にして UI や印刷出力に現れないようにする方法を学べます。
@@ -199,8 +195,3 @@ Console.WriteLine($"Shape hidden? {isHidden}");
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تنسيق الخط في Word باستخدام Aspose.Words
 
 يقدم هذا الدليل مثالاً بسيطاً لإنشاء وتنسيق مستند Word باستخدام Aspose.Words لـ .NET. ستتعلم كيفية تخصيص خصائص الخط، مثل الحجم والنمط واللون، ثم كتابة نص في المستند. تُسهّل التعليمات خطوة بخطوة على كلٍّ من المبتدئين والمطورين ذوي الخبرة دمج Aspose.Words في تطبيقاتهم.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/font-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت 
 1. المتطلبات الأساسية: تأكد من تثبيت .NET على جهازك.
 2. تثبيت Aspose.Words: 
@@ -37,13 +25,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

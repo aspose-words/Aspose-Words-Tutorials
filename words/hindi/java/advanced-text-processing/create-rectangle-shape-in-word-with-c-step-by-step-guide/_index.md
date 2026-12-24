@@ -22,10 +22,6 @@ title: C# के साथ Word में आयताकार आकार ब
 url: /hi/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में C# के साथ आयताकार आकार बनाएं – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपको कभी Word फ़ाइल में **create rectangle shape** बनाने की ज़रूरत पड़ी, लेकिन शुरुआत नहीं जान पाते थे? आप अकेले नहीं हैं—कई डेवलपर्स को प्रोग्रामेटिक डॉक्यूमेंट जेनरेशन में पहला कदम रखने पर यही दिक्कत आती है। अच्छी खबर यह है कि कुछ ही C# लाइनों से आप एक आयत डाल सकते हैं, **add shadow to shape**, और **apply shadow effect** बिना Word खोले। इस गाइड में हम पूरी प्रक्रिया को कवर करेंगे, एक नई **create blank document** से लेकर अंतिम **save word document** को डिस्क पर सेव करने तक।
@@ -197,8 +193,3 @@ namespace ShapeShadowDemo
 हमने अभी **create rectangle shape**, **add shadow to shape**, और **apply shadow effect** को C# के साथ Word फ़ाइल में किया। पाँच संक्षिप्त स्टेप्स को फॉलो करके अब आपके पास किसी भी डॉक्यूमेंट‑ऑटोमेशन परिदृश्य के लिए एक पुन: उपयोग योग्य पैटर्न है, और आप **save word document** को भरोसेमंद तरीके से कर सकते हैं। आयाम, रंग, या यहाँ तक कि आयत को किसी अन्य ज्योमेट्री से बदलने में स्वतंत्र रहें—Aspose.Words इसे सब आसान बनाता है।
 
 यदि आपको यह ट्यूटोरियल उपयोगी लगा, तो GitHub पर स्टार दें, या कमेंट्स में अपने खुद के वैरिएशन शेयर करें। Happy coding, और आपके डॉक्यूमेंट हमेशा इस शैडो वाले आयत की तरह पॉलिश्ड दिखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

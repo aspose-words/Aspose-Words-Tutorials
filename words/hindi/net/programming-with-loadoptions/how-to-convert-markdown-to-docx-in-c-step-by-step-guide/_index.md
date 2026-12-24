@@ -35,10 +35,6 @@ title: C# में मार्कडाउन को DOCX में कैस�
 url: /hi/net/programming-with-loadoptions/how-to-convert-markdown-to-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मार्कडाउन को C# में docx में बदलें – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको **मार्कडाउन को docx में जल्दी बदलना** है, तो यह गाइड आपको बिल्कुल बताता है कि इसे C# में कैसे किया जाए। `LoadOptions` को अंडरलाइन फॉर्मेटिंग बनाए रखने के लिए कॉन्फ़िगर करके और फिर लोड किए गए कंटेंट को सेव करके, आप केवल तीन लाइनों के कोड से **मार्कडाउन को .docx के रूप में सेव** कर सकते हैं।
@@ -215,8 +211,3 @@ foreach (var mdFile in Directory.GetFiles(@"C:\Docs\MarkdownBatch", "*.md"))
 - [Save Document as DOCX – Convert Markdown to Word with Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [How to convert docx to markdown using Aspose.Words for Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

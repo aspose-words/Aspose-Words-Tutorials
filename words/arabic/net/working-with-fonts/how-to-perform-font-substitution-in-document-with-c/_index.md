@@ -35,10 +35,6 @@ title: كيفية تنفيذ استبدال الخط في المستند باس�
 url: /ar/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال الخط في المستند – دليل C# كامل
 
 إذا كنت بحاجة إلى **font substitution in document** لعرض ملفات الصينية القديمة بشكل صحيح، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. من خلال تكوين ترميز النص المناسب واستبدال خط قديم بآخر حديث، تضمن أن ملف DOCX النهائي يُعرض كما هو مقصود.
@@ -232,8 +228,3 @@ namespace FontSubstitutionDemo
 
 - [تسجيل تحذيرات استبدال الخط – دليل Aspose.Words كامل](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [التحميل مع الترميز في مستند Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

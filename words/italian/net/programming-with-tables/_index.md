@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione di testi con tabelle
 
 I tutorial di Aspose.Words per .NET sull'elaborazione di testi con tabelle vi guideranno attraverso le varie funzionalità e tecniche per la manipolazione delle tabelle nei vostri documenti Word. Imparerete come creare, modificare e formattare le tabelle, nonché come aggiungere celle, righe e colonne in modo dinamico. Questi tutorial vi forniranno istruzioni dettagliate passo passo, esempi di codice chiari e spiegazioni per aiutarvi a padroneggiare la manipolazione delle tabelle in Aspose.Words per .NET.
@@ -48,13 +42,3 @@ Seguendo questi tutorial, sarai in grado di sfruttare appieno le funzionalità d
 | [Posizione della tabella mobile](./floating-table-position/) | Scopri come controllare la posizione mobile delle tabelle nei documenti Word utilizzando Aspose.Words per .NET con la nostra guida dettagliata e passo dopo passo.
 | [Imposta la posizione orizzontale o verticale relativa](./set-relative-horizontal-or-vertical-position/) Scopri come impostare le posizioni relative orizzontali e verticali per le tabelle nei documenti Word utilizzando Aspose.Words per .NET con questa guida dettagliata.
 | [Nascondi riga in tabella con C# – Guida semplice per rimuovere righe di tabella](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | Scopri come nascondere una riga in una tabella Word utilizzando Aspose.Words per .NET con C# in questa guida semplice. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

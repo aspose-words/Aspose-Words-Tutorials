@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 追加 削除 コメント 返信
 
 ## 導入
@@ -102,14 +96,3 @@ Word文書内のコメントへの返信をプログラムで管理すること�
 ### Aspose.Words for .NET は他のコメント関連機能もサポートしていますか?
 
 はい、Aspose.Words for .NET は、新しいコメントの追加、コメント プロパティの設定など、さまざまなコメント関連機能を幅広くサポートしています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Как сохранить переведённый документ Word 
 url: /ru/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить переведённый документ Word в C# с помощью Google AI
 
 Если вам нужно **сохранить переведённый документ Word** программно, это руководство покажет, как именно это сделать. Вы загрузите существующий .docx, отправите текст его абзаца в сервис AI‑перевода Google, замените оригинальное содержимое и в конце **сохраните переведённый документ Word** на диск.
@@ -280,8 +276,3 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 - [Как сохранить документ Word с SDT, используя Aspose.Words в C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Вставить динамическую дату в заголовок документа Word с помощью Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Добавить текстовый водяной знак в документ Word с помощью Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

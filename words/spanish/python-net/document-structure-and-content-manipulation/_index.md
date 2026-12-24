@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estructura del documento y manipulación del contenido
-
 
 ## Introducción a la estructura de documentos y la manipulación de contenido en tutoriales de Aspose.Words
 
@@ -70,13 +63,3 @@ Aprende a gestionar secciones y diseños de documentos con Aspose.Words para Pyt
 ¡Mejora el aspecto visual de tus documentos con Aspose.Words Python! Aprende paso a paso a crear y personalizar cuadros de texto en documentos de Word. Optimiza el diseño, el formato y el estilo del contenido para crear documentos atractivos.
 ### [Cómo desbloquear la automatización avanzada con macros de VBA en documentos de Word](./document-vba-macros/)
 Desbloquee la automatización avanzada en documentos de Word con la API de Python de Aspose.Words y las macros de VBA. Aprenda paso a paso con el código fuente y las preguntas frecuentes. Mejore su productividad ahora. Acceda en [Enlace].
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

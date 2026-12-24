@@ -7,13 +7,6 @@ weight: 23
 url: /java/licensing-and-configuration/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licensing and Configuration
 
 In the realm of Java document processing, Aspose.Words stands as a formidable toolkit. Whether you're a seasoned developer or just starting your journey in the world of Java programming, understanding the nuances of licensing and configuration for Aspose.Words is pivotal. This article will provide you with a comprehensive guide to licensing and configuring Aspose.Words for Java, ensuring you harness its full potential seamlessly.
@@ -52,13 +45,3 @@ Learn how to apply licensing to Aspose.Words for Java step by step. Get access n
 
 ### [Create DocumentConfig in Java – Track Missing Fonts with Aspose.Words](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 Learn how to create a DocumentConfig in Java to detect and track missing fonts using Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

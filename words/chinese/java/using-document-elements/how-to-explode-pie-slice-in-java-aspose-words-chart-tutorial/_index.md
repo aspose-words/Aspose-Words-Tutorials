@@ -32,10 +32,6 @@ title: 如何在 Java 中突出显示饼图切片 – Aspose.Words 图表教程
 url: /zh/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中实现饼图扇形突出显示 – Aspose.Words 图表教程
 
 如果您需要了解 **如何在 Word 文档中使用 Java 突出显示饼图扇形**，本教程将为您提供完整方案。我们还将演示 **如何为饼图添加引导线**、**java 创建 Word 图表** 对象，以及 **自定义饼图扇形** 的方法，以获得精美效果。阅读完本指南后，您将拥有一个完整、可运行的示例，能够直接嵌入任何 Java 项目中。
@@ -234,7 +230,6 @@ public class PieChartDemo {
 </dependency>
 ```
 
-
 ## 接下来您可以学习什么？
 
 以下教程涉及与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索在实际项目中的替代实现方式。每篇资源均提供完整的可运行代码示例和逐步解释。
@@ -242,8 +237,3 @@ public class PieChartDemo {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

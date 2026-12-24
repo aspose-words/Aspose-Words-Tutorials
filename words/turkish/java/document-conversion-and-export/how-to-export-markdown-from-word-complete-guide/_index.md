@@ -24,10 +24,6 @@ title: Word'den Markdown Nasıl Dışa Aktarılır – Tam Kılavuz
 url: /tr/java/document-conversion-and-export/how-to-export-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten Markdown Nasıl Dışa Aktarılır – Tam Kılavuz
 
 Word belgesinden gömülü resimlerin hiçbirini kaybetmeden **markdown nasıl dışa aktarılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, statik site jeneratörleri, dokümantasyon siteleri veya GitHub README dosyaları için temiz bir Markdown dosyası ve düzenli bir resim klasörü gerektiğinde bir çıkmaza takılıyor.
@@ -235,8 +231,3 @@ Kodlamaktan keyif alın ve belgelerinizin her zaman temiz ve görsel açısında
 ---  
 
 ![Word'ten markdown dışa aktarımını gösteren diyagram – DOCX'ten Markdown'a akış ve alt‑klasördeki görseller](https://example.com/placeholder.png "markdown dışa aktarma diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Balonlarda Revizyonları Göster
 
 ## giriiş
@@ -97,14 +91,3 @@ Aspose.Words öncelikli olarak .NET için tasarlanmıştır, ancak VB.NET ve C++
 
 ### Aspose.Words, Word dışında başka belge biçimlerini de destekliyor mu?
 Evet, Aspose.Words PDF, HTML, EPUB ve daha fazlası dahil olmak üzere çeşitli belge biçimlerini destekler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

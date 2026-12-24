@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj znaku tabulacji na poziomie, aby uzyskać wcięcie listy
 
 ## Wstęp
@@ -133,14 +127,3 @@ Niestety rozmiar zakładki w `TxtSaveOptions` jest naprawione. Aby dostosować r
 
 ### Czy mogę użyć tych ustawień przy eksportowaniu do innych formatów, np. PDF lub DOCX?
 Konkretne ustawienia znaków tabulacji dotyczą plików tekstowych. W przypadku formatów takich jak PDF lub DOCX konieczne będzie dostosowanie opcji formatowania w tych formatach.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

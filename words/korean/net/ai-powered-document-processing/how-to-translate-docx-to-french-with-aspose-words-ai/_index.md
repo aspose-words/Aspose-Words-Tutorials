@@ -56,10 +56,6 @@ title: Aspose.Words AI를 사용하여 docx를 프랑스어로 번역하는 방�
 url: /ko/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words AI를 사용하여 docx를 프랑스어로 번역하는 방법
 
 docx를 **프랑스어로 번역**해야 한다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. Word 문서를 번역하고, 영어를 프랑스어로 변환하며, 전체 문서를 몇 줄의 C# 코드만으로 번역하는 방법을 확인할 수 있습니다.
@@ -206,8 +202,3 @@ Document successfully translated to French.
 - [DOCX를 프랑스어로 번역하고 문서 번역 자동화하는 방법](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [빈 Word 문서를 만들고 프랑스어로 번역하는 방법](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [C#에서 AI를 사용해 docx를 프랑스어로 번역하는 방법](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

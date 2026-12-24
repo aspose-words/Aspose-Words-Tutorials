@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfoga Word-dokument
 
 ## Introduktion
@@ -120,14 +114,3 @@ Du kan få stöd genom att besöka [Aspose supportforum](https://forum.aspose.co
 ### Kan jag sammanfoga andra filformat med Aspose.Words för .NET?
 
 Ja, Aspose.Words stöder sammanfogning av olika filformat, inklusive DOCX, PDF och HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

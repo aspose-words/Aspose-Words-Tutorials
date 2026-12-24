@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifieer gecodeerd Word-document
 
 ## Verifieer een gecodeerd Word-document met Aspose.Words voor .NET
@@ -82,14 +76,3 @@ Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.
 
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 Uitgebreide documentatie en voorbeelden vindt u op de [Aspose.Words voor .NET-documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

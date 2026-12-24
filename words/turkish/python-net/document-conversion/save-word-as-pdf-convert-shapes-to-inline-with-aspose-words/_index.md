@@ -60,10 +60,6 @@ title: Word'ü PDF olarak kaydet – Şekilleri Aspose.Words ile satır içi kon
 url: /tr/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word’ü PDF olarak kaydet – Şekilleri Aspose.Words ile Satır İçi (Inline) Dönüştürme
 
 Word dosyasını **PDF olarak kaydet**mek ve yüzen şekilleri tam istediğiniz yerde tutmak hiç aklınıza geldi mi? Yalnız değilsiniz—birçok geliştirici, DOCX içinde resimler, metin kutuları veya grafikler olduğunda ortaya çıkan PDF’de hizalanmamış içeriklerle karşılaşıyor.  
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

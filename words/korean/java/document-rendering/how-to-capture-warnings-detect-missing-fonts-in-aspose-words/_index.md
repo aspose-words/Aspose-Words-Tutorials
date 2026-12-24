@@ -22,10 +22,6 @@ title: 경고 캡처 방법 – Aspose.Words에서 누락된 글꼴 감지
 url: /ko/java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 경고 캡처 방법 – Aspose.Words에서 누락된 폰트 감지
 
 Word 문서를 로드할 때 일부 폰트가 시스템에 없을 경우 **경고를 캡처하는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서 누락된 폰트는 조용히 레이아웃이 변형되는 원인이 되며, 어떤 일이 일어났는지 알 수 있는 유일한 방법은 Aspose.Words가 발생시키는 경고 스트림을 청취하는 것입니다.  
@@ -204,8 +200,3 @@ Requested: Comic Sans MS → Substituted: Arial
 다음 단계가 준비되셨나요? 이 패턴을 확장하여 **누락된 이미지 감지**, **지원되지 않는 기능 추적**, 혹은 **누락된 폰트를 자동으로 내장**하도록 시도해 보세요. 동일한 경고 캡처 접근 방식은 다른 많은 문서 처리 시나리오에서도 작동하므로 코드를 견고하고 미래에도 안전하게 만들 수 있습니다.
 
 코딩을 즐기세요, 그리고 여러분의 문서가 언제나 아름답게 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

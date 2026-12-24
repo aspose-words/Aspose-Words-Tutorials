@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแปลงมาร์จิ้นอย่างเชี่ยวชาญด้วย Aspose.Words สำหรับ Java: คู่มือการตั้งค่าหน้าแบบสมบูรณ์
 
 ## การแนะนำ
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 คู่มือนี้ให้ภาพรวมที่ครอบคลุมเกี่ยวกับการแปลงระยะขอบหน้าโดยใช้ Aspose.Words สำหรับ Java โดยปฏิบัติตามแนวทางที่มีโครงสร้างและตัวอย่าง คุณจะสามารถจัดการเค้าโครงเอกสารในแอปพลิเคชันของคุณได้อย่างมีประสิทธิภาพ
 
 **ขั้นตอนต่อไป:** สำรวจคุณลักษณะเพิ่มเติมของ Aspose.Words เพื่อปรับปรุงความสามารถในการประมวลผลเอกสารของคุณให้ดียิ่งขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preferovaný typ ovládacího prvku v dokumentu Word
 
 ## Zavedení
@@ -119,15 +113,3 @@ Podrobnou dokumentaci a příklady naleznete na [Dokumentace k Aspose.Words pro 
 
 ### Je k dispozici bezplatná zkušební verze pro Aspose.Words pro .NET?
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [Webové stránky Aspose](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

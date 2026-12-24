@@ -31,10 +31,6 @@ title: 在 C# 中创建矩形形状并对多个形状进行分组
 url: /zh/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建矩形形状并对多个形状进行分组
 
 如果您需要在 Word 文档中 **创建矩形形状**，本教程提供完整解决方案。您将看到如何 **添加多个形状**、**将形状添加到组**，以及使用 Aspose.Words for .NET API **插入组形状**。
@@ -226,8 +222,3 @@ namespace GroupShapeDemo
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步运用这些技巧。每个资源均提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方式。
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

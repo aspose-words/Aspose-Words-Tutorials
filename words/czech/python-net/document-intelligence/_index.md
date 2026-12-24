@@ -7,12 +7,7 @@ weight: 12
 url: /cs/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inteligence dokumentů
-
 
 Document Intelligence je špičková oblast, která využívá umělou inteligenci a strojové učení k získávání informací z dokumentů. Aspose.Words pro Python nabízí komplexní výukové programy o Document Intelligence, které umožňují vývojářům odemknout skrytou hodnotu v jejich dokumentech.
 
@@ -31,9 +26,3 @@ Zvládnutím Document Intelligence pomocí Aspose.Words pro Python mohou vývoj�
 ## Výukové programy Python Document Intelligence
 ### [Inteligence hlavních dokumentů](./master-document-intelligence/)
 Ovládněte inteligenci dokumentů pomocí Aspose.Words pro Python. Automatizujte pracovní postupy, analyzujte data a efektivně zpracujte dokumenty. Začněte hned!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

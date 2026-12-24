@@ -36,10 +36,6 @@ title: Come creare un grafico a ciambella in un documento Word con Java
 url: /it/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un grafico a ciambella in un documento Word con Java
 
 Se hai bisogno di **create doughnut chart** all'interno di un file Word, questo tutorial ti mostra una soluzione completa, pronta‑da‑eseguire. Vedrai come **insert pie chart**, trasformarlo in una ciambella, **rotate pie chart** per un migliore equilibrio, e **format pie chart** per corrispondere al tuo branding. Alla fine avrai un documento Word professionale che può essere usato in report, dashboard o allegati email automatizzati.
@@ -211,8 +207,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un grafico a colonne usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Inserisci grafico a colonne in un documento Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Inserisci grafico a dispersione in documento Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

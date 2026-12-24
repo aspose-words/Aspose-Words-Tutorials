@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeleri DocumentBuilder ile Birleştirme
-
 
 ## DocumentBuilder ile Belgeleri Birleştirmeye Giriş
 
@@ -102,14 +95,3 @@ Evet, Aspose.Words DOC, RTF, HTML, PDF ve daha fazlası dahil olmak üzere çeş
 ### Daha fazla doküman ve kaynağı nerede bulabilirim?
 
 Aspose.Words for Java için kapsamlı dokümanları ve kaynakları Aspose web sitesinde bulabilirsiniz: [Java Belgeleri için Aspose.Words](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

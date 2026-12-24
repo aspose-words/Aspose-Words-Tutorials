@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie zawartości dokumentu według stron
-
 
 Czy jesteś gotowy wyruszyć w podróż, aby opanować sztukę wyodrębniania zawartości dokumentu według stron za pomocą Aspose.Words for Java? Jesteś we właściwym miejscu! W tym kompleksowym przewodniku zagłębimy się w zawiłości Aspose.Words for Java, oferując instrukcje krok po kroku i przykłady kodu źródłowego, które pomogą Ci odblokować pełny potencjał tego potężnego interfejsu API Java.
 
@@ -165,14 +158,3 @@ Aspose.Words for Java wymaga ważnej licencji do użytku komercyjnego. Upewnij s
 ## Wniosek
 
 Gratulacje! Ukończyłeś przewodnik krok po kroku dotyczący wyodrębniania zawartości dokumentu według stron za pomocą Aspose.Words dla Java. Posiadasz teraz cenne umiejętności do pracy z dokumentami Word programowo. Możesz swobodnie odkrywać więcej funkcji Aspose.Words i uwolnić swoją kreatywność w manipulacji dokumentami.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

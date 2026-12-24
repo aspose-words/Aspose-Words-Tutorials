@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg figyelmen kívül hagyása a törlési verziókban
 
 ## Bevezetés
@@ -93,15 +87,3 @@ Az Aspose.Words for .NET optimalizálva van a nagyméretű dokumentumok hatékon
 
 ### Hol találok további forrásokat és támogatást az Aspose.Words for .NET-hez?
 Átfogó dokumentációt böngészhetsz és támogatást kaphatsz az Aspose.Words for .NET közösségtől a következő címen: [Aspose.Words Fórum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

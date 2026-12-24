@@ -35,10 +35,6 @@ title: 在 Python 中创建带阴影形状的空白 Word 文档
 url: /zh/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 创建带阴影形状的空白 Word 文档
 
 如果您需要 **创建空白 Word 文档** 并添加自定义图形，本指南将为您提供完整步骤。我们将演示如何 **在 Word 中插入形状**、为其应用 **外部阴影**，并最终 **使用 Python 将其保存为 PDF**。
@@ -188,14 +184,8 @@ PDF generated at: output/shape_with_shadow.pdf
 
 祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源均提供完整可运行的代码示例和逐步说明。
 
 - [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

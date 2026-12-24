@@ -10,12 +10,6 @@ url: /el/java/document-loading-and-saving/saving-documents-as-pdf/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε ένα έγγραφο ως με το Aspose.Words για Java
 
 Σε αυτό το ολοκληρωμένο tutorial θα ανακαλύψετε **πώς να αποθηκεύσετε ένα έγγραφο ως pdf** χρησιμοποιώντας τη δυναμική βιβλιοθήκη Aspose.Words για Java. Είτε δημιουργείτε μηχανή αναφορών, αυτοματοποιημένο σύστημα τιμολόγησης, είτε απλώς χρειάζεστε να αρχειοθετήσετε αρχεία Word ως PDF, αυτός ο οδηγός σας καθοδηγεί βήμα‑βήμα—from τη βασική μετατροπή μέχρι τη λεπτομερή ρύθμιση της εξόδου PDF με προχωρημένες επιλογές.
@@ -198,11 +192,3 @@ doc.save("output.pdf", saveOptions);
 **Τελευταία ενημέρωση:** 2025-12-24  
 **Δοκιμή με:** Aspose.Words για Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

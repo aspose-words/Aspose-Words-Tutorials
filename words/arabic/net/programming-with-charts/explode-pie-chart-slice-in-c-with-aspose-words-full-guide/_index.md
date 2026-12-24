@@ -65,10 +65,6 @@ title: تفجير شريحة مخطط دائري في C# باستخدام Aspose
 url: /ar/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تفجير شريحة مخطط دائري في C# باستخدام Aspose.Words – دليل كامل
 
 هل تساءلت يومًا كيف **explode pie chart slice** في مستند Word باستخدام C#؟ لست وحدك. سواء كنت تُعد عرض مبيعات أو تُصوّر نتائج استبيان، يمكن للشريحة المتفجرة أن تجذب الأنظار إلى المكان الذي تريد بالضبط. في هذا الدرس سنستعرض العملية بالكامل — تحميل المستند، استخراج المخطط، تفجير الشريحة الأولى، تعديل حجم الفتحة الداخلية (دونات)، وحتى تغيير نقاط بيانات المخطط.
@@ -253,8 +249,3 @@ Aspose.Words يخزن القيم الرقمية كـ doubles، مستقلًا ع
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

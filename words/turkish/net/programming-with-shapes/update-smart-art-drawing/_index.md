@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı Sanat Çizimini Güncelle
 
 ## giriiş
@@ -136,14 +130,3 @@ Değerlendirme süresinin ötesinde özelliklerini kullanmak için geçerli bir 
 
 ### Aspose.Words hakkında daha fazla dokümanı nerede bulabilirim?
 Belgelere erişebilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

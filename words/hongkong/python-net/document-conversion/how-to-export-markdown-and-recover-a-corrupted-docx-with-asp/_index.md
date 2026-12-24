@@ -69,10 +69,6 @@ title: 如何使用 Aspose.Words 匯出 Markdown 並修復損毀的 DOCX
 url: /zh-hant/python/document-conversion/how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 匯出 Markdown 並復原受損的 DOCX
 
 如果您需要 **how to export markdown** 從可能受損的 Word 檔案中匯出，本指南將向您展示完整步驟。它亦涵蓋 **how to recover document** 的問題、**export docx to txt**，以及使用 Aspose.Words for Python API 的 **save word as pdf**。
@@ -283,8 +279,3 @@ doc.save("YOUR_DIRECTORY/shadowed.pdf", pdf_opts)
 - [如何復原 DOCX、匯出至 Markdown 與 PDF/UA – 完整 Java 指南](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
 - [如何使用 Aspose.Words for Python 從 DOCX 匯出 markdown](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [如何將 Word 儲存為 PDF 並將 DOCX 轉換為 Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

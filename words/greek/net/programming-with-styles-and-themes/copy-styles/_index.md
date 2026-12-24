@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή στυλ εγγράφων Word
 
 ## Εισαγωγή
@@ -94,14 +88,3 @@ doc.Save(dataDir + "WorkingWithStylesAndThemes.CopyStyles.docx");
 
 ### Είναι το Aspose.Words για .NET δωρεάν στη χρήση;  
 Το Aspose.Words για .NET είναι ένα εμπορικό προϊόν, αλλά μπορείτε να αποκτήσετε μια δωρεάν δοκιμαστική έκδοση από [Aspose.Words για δωρεάν δοκιμή .NET](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

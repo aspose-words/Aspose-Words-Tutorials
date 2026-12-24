@@ -25,10 +25,6 @@ title: Πώς να εξάγετε LaTeX από το Word – Οδηγός C# β�
 url: /el/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε LaTeX από το Word – Πλήρες C# Tutorial
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε LaTeX από το Word** χωρίς να αντιγράφετε χειροκίνητα κάθε εξίσωση; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζονται τον υποκείμενο κώδικα LaTeX για εξισώσεις ενσωματωμένες σε αρχείο `.docx`. Τα καλά νέα; Με μερικές γραμμές C# και τη βιβλιοθήκη Aspose.Words, μπορείτε να μετατρέψετε το Word σε TXT και να εξάγετε αυτόματα το LaTeX.
@@ -217,8 +213,3 @@ foreach (OfficeMath om in mathNodes)
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να μετατρέψετε ολόκληρο φάκελο ερευνητικών εργασιών, ή επεκτείνετε τον κώδικα για να δημιουργήσετε πλήρη αναφορά LaTeX που περιλαμβάνει τόσο κείμενο όσο και εξισώσεις. Ο ουρανός είναι το όριο, και τώρα έχετε ένα αξιόπιστο εργαλείο στην εργαλειοθήκη σας.
 
 Καλή προγραμματιστική, και εύχομαι οι εξαγωγές LaTeX σας να είναι χωρίς σφάλματα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

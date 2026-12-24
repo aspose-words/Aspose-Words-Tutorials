@@ -24,10 +24,6 @@ title: Egyedi AI modell létrehozása – Word bekezdések szerkesztése Java-ba
 url: /hu/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi AI modell létrehozása – Word bekezdések szerkesztése Java-ban
 
 Valaha szükséged volt már **create custom AI model**‑ra, amely fel tudja csiszolni a Word fájlban lévő bekezdést? Lehet, hogy van egy csomag szerződésed, amelyek mind kissé túl hétköznapi hangvételűek, és szeretnéd a szöveget egyetlen kódsorral formálisabbá tenni. A jó hír, hogy pontosan ezt megteheted – nincs szükség külső szolgáltatásokra, nehéz SDK‑kra, csak az Aspose.Words for Java és egy OpenAI‑compatible endpoint.
@@ -218,8 +214,3 @@ Az `AiModelEndpoint` elfogad egy `https://`‑vel kezdődő URL‑t. Ha a tanús
 ## Következtetés
 
 Megmutattuk, hogyan **create custom AI model** az Aspose.Words‑szal, hogyan csatlakoztasd egy OpenAI‑compatible endpoint‑hoz, és hogyan **edit paragraph with AI** a **make text more formal** érdekében. A hat lépés – az endpoint definiálása, a dokumentum betöltése, a modell inicializálása – követésével,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

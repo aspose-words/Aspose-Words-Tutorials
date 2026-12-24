@@ -7,24 +7,12 @@ keywords: [Aspose.Words for .NET, insert column chart, Word document, .NET chart
 url: /net/working-with-charts/insert-column-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Column Chart in Word Using Aspose.Words
 
 Aspose.Words for .NET makes it incredibly easy to create and manipulate Word documents programmatically. This example demonstrates how to insert a column chart into a Word document with just a few lines of code. Using the powerful API, you can add charts, define categories and values, and save the document in your desired format. Follow this guide to see how simple it is to generate professional charts directly from your .NET applications.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions  
 
 1. Download Aspose.Words for .NET  
@@ -49,12 +37,3 @@ Aspose.Words for .NET makes it incredibly easy to create and manipulate Word doc
 ## Also See
 [Aspose.Word for .NET Documentation](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET References](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

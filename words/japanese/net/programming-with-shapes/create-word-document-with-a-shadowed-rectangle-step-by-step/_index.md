@@ -20,10 +20,6 @@ title: 影付き長方形でWord文書を作成する – ステップバイス�
 url: /ja/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 影付き長方形でWord文書を作成する – ステップバイステップガイド
 
 きれいにシェードされた長方形を含む **create word document** が必要だったことはありませんか？しかし、どこから始めればよいか分からなかったことはありませんか？あなただけではありません—多くの開発者が Aspose.Words を初めて使うときに同じ壁にぶつかります。
@@ -212,10 +208,3 @@ A: はい。API はバージョンに依存せず、対象フレームワーク�
 ---
 
 *本番環境で使用する準備はできましたか？コードを取得し、パラメータを調整すれば、数秒で Word ファイルがプロフェッショナルな仕上がりになります。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

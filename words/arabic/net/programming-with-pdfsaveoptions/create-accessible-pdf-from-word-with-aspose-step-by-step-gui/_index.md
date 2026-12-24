@@ -22,10 +22,6 @@ title: إنشاء ملف PDF قابل للوصول من Word باستخدام As
 url: /ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للوصول من Word باستخدام Aspose – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للوصول** من مستند Word ولكنك لم تكن متأكدًا أي مكتبة ستتعامل مع تفاصيل الامتثال؟ أنت لست وحدك. كثير من المطورين يجرون للعثور على طريقة موثوقة لـ *تحويل Word إلى PDF* مع الحفاظ على إمكانية استخدام الملف لقراءة الشاشة وغيرها من تقنيات المساعدة.  
@@ -255,8 +251,3 @@ pdfOptions.Metadata = new PdfMetadata
 - اجمع هذا التحويل مع واجهة ويب API بحيث يمكن للمستخدمين رفع ملفات DOCX والحصول على PDF قابل للوصول فورًا.
 
 هل لديك المزيد من الأسئلة؟ اترك تعليقًا، أو اطلع على الوثائق الرسمية لـ Aspose للحصول على سيناريوهات متقدمة. برمجة سعيدة، ولتكن جميع ملفات PDF الخاصة بك قابلة للوصول!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Aspose.Words for Python を使用して DOCX から Markdown をエクス
 url: /ja/python/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python を使用して DOCX から Markdown をエクスポートする方法
 
 Word 文書から **Markdown をエクスポートする方法** が必要な場合、このガイドはすぐに実行できるソリューションを提供します。**docx から markdown への変換**、**数式を LaTeX に変換**、**文書を txt として保存**、そして **pdf を保存** する方法をすべて単一の Aspose.Words for Python スクリプトで実現します。
@@ -216,8 +212,3 @@ Aspose.Words for Python を使用して DOCX から **Markdown をエクスポ�
 - [How to save docx as markdown with LaTeX using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
 - [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [How to save PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

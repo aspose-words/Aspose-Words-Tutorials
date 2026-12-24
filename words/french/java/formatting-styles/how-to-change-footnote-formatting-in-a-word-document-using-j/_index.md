@@ -37,10 +37,6 @@ title: Comment modifier le format des notes de bas de page dans un document Word
 url: /fr/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment modifier le format des notes de bas de page dans un document Word avec Java
 
 Si vous devez **modifier le format des notes de bas de page** dans un document Word, ce tutoriel vous guide à travers les étapes exactes en utilisant Aspose.Words for Java. Que vous construisiez une chaîne de publication ou que vous ayez simplement besoin de **savoir comment modifier l'apparence des notes de bas de page** programmétiquement, la solution ci‑dessous couvre tout, du chargement du fichier à l'enregistrement de la version mise à jour.
@@ -200,8 +196,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Traitement de texte avec notes de bas de page et notes de fin](/words/english/net/working-with-footnote-and-endnote/)
 - [Définir la position des notes de bas de page et des notes de fin](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Comment afficher les informations de version d’Aspose.Words en Java : guide complet](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

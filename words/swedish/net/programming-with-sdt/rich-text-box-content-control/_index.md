@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontroll av innehåll i RTF-rutor
 
 ## Introduktion
@@ -129,15 +123,3 @@ Du kan skapa flera `StructuredDocumentTag` instanser och lägg till dem sekventi
 
 ### Kan jag använda Aspose.Words för att ändra befintliga dokument?
 Ja, Aspose.Words låter dig öppna, ändra och spara befintliga Word-dokument, inklusive att lägga till eller uppdatera SDT:er.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: इमेज़ मार्कडाउन को एम्बेड क
 url: /hi/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवियों को मार्कडाउन में एम्बेड करने का तरीका – Word दस्तावेज़ों को परिवर्तित करने के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **छवियों को मार्कडाउन में एम्बेड** कैसे किया जाए जब आपको एक Word फ़ाइल को साफ़ Markdown दस्तावेज़ में बदलना हो? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उनके चित्र गायब हो जाते हैं या सरल convert‑docx‑to‑markdown ऑपरेशन के बाद टूटे हुए लिंक बन जाते हैं। अच्छी खबर? कुछ ही पंक्तियों के C# और Aspose.Words के साथ आप हर चित्र को सीधे Markdown फ़ाइल में Base64 स्ट्रिंग के रूप में एम्बेड कर सकते हैं—बाहरी एसेट्स की कोई आवश्यकता नहीं। इस गाइड में आप सीखेंगे **कैसे छवियों को एम्बेड किया जाए** ताकि आपका Markdown स्वयं‑समाहित और पोर्टेबल रहे।
@@ -274,11 +270,3 @@ foreach (var file in files)
 - [Convert Docx To Markdown Full Java Guide With Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [Embed Images As Base64 When Converting Docx To Markdown In J](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [How to Save Page as JPEG and Extract Images from Documents with Aspose.Words for Java](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테이블을 함께 두세요
 
 ## 소개
@@ -139,14 +133,3 @@ Aspose.Words의 장점은 유연성과 사용 편의성입니다. Microsoft Word
 ### Aspose.Words for .NET은 무료 라이브러리인가요?
 
 Aspose.Words for .NET은 무료 평가판을 제공하지만, 모든 기능을 사용하려면 라이선스를 구매해야 합니다. 라이선스 옵션은 다음에서 확인하실 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

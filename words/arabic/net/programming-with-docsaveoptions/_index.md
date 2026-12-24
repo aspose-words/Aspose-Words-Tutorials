@@ -7,12 +7,6 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام DocSaveOptions
 
 تُقدم دروس Aspose.Words لـ .NET حول معالجة النصوص باستخدام DocSaveOptions دليلاً شاملاً لمعالجة النصوص باستخدام خيارات حفظ المستندات في Aspose.Words. تُرشدك هذه الدروس إلى ميزات مختلفة، بما في ذلك حفظ المستندات بتنسيقات PDF وXPS وHTML وغيرها. ستتعلم أيضًا كيفية إدارة خيارات الضغط، وأمان المستندات، والبيانات الوصفية، والخطوط المُضمنة، والمزيد.
@@ -27,14 +21,3 @@
 | [تشفير المستند بكلمة مرور](./encrypt-document-with-password/) | تعرّف على كيفية تشفير مستند بكلمة مرور باستخدام Aspose.Words لـ .NET في هذا الدليل المفصل خطوة بخطوة. وفّر الحماية لمعلوماتك الحساسة بسهولة. |
 | [لا تضغط ملفات التعريف الصغيرة](./do-not-compress-small-metafiles/) | تعرّف على كيفية استخدام Aspose.Words لـ .NET لضمان عدم ضغط ملفات التعريف الصغيرة في مستندات Word، مما يحافظ على جودتها وسلامتها. مرفق دليل خطوة بخطوة. |
 | [لا تحفظ صورة نقطية](./do-not-save-picture-bullet/) تعلّم كيفية التعامل مع الصور النقطية في Aspose.Words لـ .NET من خلال دليلنا المفصل. بسّط إدارة المستندات وأنشئ مستندات Word احترافية بسهولة. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

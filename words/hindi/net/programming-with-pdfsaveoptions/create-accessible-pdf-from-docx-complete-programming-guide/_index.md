@@ -46,10 +46,6 @@ title: DOCX से सुलभ PDF बनाएं – पूर्ण प्�
 url: /hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX से एक्सेसिबल PDF बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **एक्सेसिबल PDF बनाना** पड़ा है Word फ़ाइल से, लेकिन कौन‑से सेटिंग्स बदलनी हैं, यह नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स को एक्सेसिबिलिटी की ज़रूरत पड़ने पर रुकावट आती है। अच्छी ख़बर? कुछ ही लाइनों के कोड से आप DOCX को पूरी‑तरह से PDF/UA‑2 मानक के अनुरूप PDF में बदल सकते हैं, और साथ ही आप सीखेंगे **Word को PDF के रूप में सेव करना** और **PDF को एक्सेसिबल बनाना** बिना किसी थर्ड‑पार्टी झंझट के।
@@ -274,8 +270,3 @@ Accessible PDF saved to: C:\MyFiles\Accessible.pdf
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

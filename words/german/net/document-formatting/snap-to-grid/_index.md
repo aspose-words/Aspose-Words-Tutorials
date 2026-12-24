@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Am Raster im Word-Dokument ausrichten
 
 ## Einführung
@@ -146,14 +140,3 @@ Nein, die Aktivierung von „Am Raster ausrichten“ hat keine nennenswerten Aus
 
 ### Wo finde ich weitere Informationen zu Aspose.Words für .NET?
 Besuchen Sie die [Dokumentation](https://reference.aspose.com/words/net/) für detaillierte Informationen und Beispiele.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

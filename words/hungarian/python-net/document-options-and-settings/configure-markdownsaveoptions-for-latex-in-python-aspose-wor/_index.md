@@ -37,10 +37,6 @@ title: A MarkdownSaveOptions konfigurálása LaTeX-hez Pythonban – Aspose.Word
 url: /hu/python/document-options-and-settings/configure-markdownsaveoptions-for-latex-in-python-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MarkdownSaveOptions beállítása LaTeX-hez Pythonban – Aspose.Words útmutató
 
 Ha **configure MarkdownSaveOptions for LaTeX**-ra van szükség a Word dokumentum konvertálásakor, ez a tutorial egy teljes, azonnal futtatható megoldást nyújt. Megtanulja, hogyan exportálja a Word egyenleteket LaTeX-be, mentse a tartalmat Markdown és egyszerű szöveg fájlokként, és kezelje a leggyakoribb edge case-eket.
@@ -217,8 +213,3 @@ Ha sok dokumentumot konvertál egy kötegben, használja újra ugyanazt a `Markd
 Most már tudja, hogyan **configure MarkdownSaveOptions for LaTeX** és **export Word equations to LaTeX** az Aspose.Words for Python segítségével. A tutorial bemutatta a dokumentum betöltését, a LaTeX export mód beállítását mind a Markdown, mind az egyszerű szöveg kimenetekhez, valamint a tipikus buktatók kezelését. Alkalmazza ezeket a mintákat a dokumentációs pipeline automatizálásához, LaTeX‑kész tartalom generálásához, vagy bármely rendszerrel való integrációhoz, amely Markdown vagy TXT fájlokat fogyaszt.
 
 Boldog kódolást, és nyugodtan kísérletezzen további mentési opciókkal – például képek kezelése vagy egyedi címsor stílusok – hogy a kimenetet pontosan a projekt igényeihez igazítsa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

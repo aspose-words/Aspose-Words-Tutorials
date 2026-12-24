@@ -55,10 +55,6 @@ title: Come creare un documento Word in C# con un grafico a colonne e etichette 
 url: /it/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un documento Word C# con un grafico a colonne e etichette formattate
 
 Se hai bisogno di **create Word document C#** che includa un grafico, questa guida ti mostra esattamente come farlo. Imparerai come inserire un **column chart**, posizionare la sua etichetta dati e visualizzare i valori dell’etichetta—tutto con Aspose.Words per .NET.
@@ -207,8 +203,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Inserisci grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Inserisci un semplice grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Inserisci grafico ad area in documento Word | Aspose.Words per .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

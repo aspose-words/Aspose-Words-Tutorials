@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení bublinového grafu do Wordu pomocí Aspose.Words
 
 Snadno přidejte bublinový graf do dokumentu Word pomocí Aspose.Words pro .NET! Tato příručka vás provede vytvořením nového dokumentu, vložením bublinového grafu, přidáním datových řad s hodnotami X, Y a velikosti a uložením dokumentu. S Aspose.Words nebyla programová práce s dokumenty Word nikdy snazší.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 
 1. Stáhněte si Aspose.Words pro .NET  
@@ -46,12 +34,3 @@ Snadno přidejte bublinový graf do dokumentu Word pomocí Aspose.Words pro .NET
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

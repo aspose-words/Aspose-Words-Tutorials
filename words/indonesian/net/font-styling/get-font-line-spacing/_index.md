@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Spasi Baris Font di Dokumen Word
 Aspose.Words untuk .NET menyederhanakan pembuatan dan manipulasi dokumen Word. Contoh ini menunjukkan cara menginisialisasi dokumen Word, mengatur fon khusus, dan mengambil spasi baris dari fon tertentu. Baik Anda mengotomatiskan pembuatan dokumen atau menganalisis gaya teks, panduan ini menyediakan petunjuk yang jelas dan cuplikan kode praktis untuk mencapai tujuan Anda secara efisien. Aspose.Words untuk .NET adalah pustaka yang hebat bagi pengembang yang bekerja dengan dokumen Word dalam C# atau VB.NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 Untuk menggunakan contoh ini, ikuti langkah-langkah berikut:  
 1. Unduh dan Instal Aspose.Words untuk .NET  
@@ -45,12 +33,3 @@ Untuk menggunakan contoh ini, ikuti langkah-langkah berikut:
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

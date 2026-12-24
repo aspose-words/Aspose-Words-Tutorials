@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение границ таблиц в Word с помощью Aspose.Words
  
 Aspose.Words для .NET — это мощная библиотека для создания, редактирования и управления документами Word программным способом. В этом примере вы узнаете, как извлечь существующий документ Word, изменить границы первой таблицы и применить пользовательское форматирование с помощью Aspose.Words. Это руководство проведет вас через очистку существующих границ, применение зеленых границ вокруг и внутри таблицы и сохранение обновленного документа. С помощью этой функции вы можете эффективно улучшить представление таблиц в документах Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 Чтобы начать работу с Aspose.Words для .NET, выполните следующие действия:  
 
@@ -42,12 +30,3 @@ Aspose.Words для .NET — это мощная библиотека для с�
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

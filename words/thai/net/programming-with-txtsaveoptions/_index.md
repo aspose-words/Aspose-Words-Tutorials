@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วย Txtsaveoptions
 
 บทช่วยสอน Aspose.Words สำหรับ .NET จะแนะนำคุณเกี่ยวกับคุณลักษณะต่างๆ และการใช้งานไลบรารีในบริบทของการจัดการเอกสาร Word บทช่วยสอนหนึ่งจะเน้นที่การประมวลผลคำด้วยตัวเลือกการบันทึก TXT โดยจะแสดงให้คุณเห็นถึงวิธีการสร้างไฟล์ข้อความจากเอกสาร Word ในขณะที่ยังคงรักษารูปแบบและโครงสร้างของเนื้อหาไว้ คุณจะได้เรียนรู้วิธีการใช้ตัวเลือกต่างๆ ที่มีให้เพื่อปรับแต่งการแปลงเอกสารเป็นไฟล์ข้อความ เช่น การระบุตัวคั่นคอลัมน์และการจัดการช่องว่าง
@@ -35,13 +29,3 @@
 | [บันทึก docx เป็น txt – ส่งออกสมการเป็น LaTeX](./save-docx-as-txt-export-equations-to-latex/) | เรียนรู้วิธีบันทึกไฟล์ docx เป็น txt พร้อมส่งออกสมการเป็น LaTeX ด้วย Aspose.Words สำหรับ .NET |
 | [วิธีส่งออก LaTeX จาก Word – แปลง DOCX เป็น TXT พร้อมสมการ](./how-to-export-latex-from-word-convert-docx-to-txt-with-equat/) | เรียนรู้วิธีแปลงเอกสาร Word ที่มีสมการเป็นไฟล์ LaTeX TXT ด้วย Aspose.Words สำหรับ .NET -
 | [บันทึก docx เป็น txt – ส่งออก Math ไปยัง LaTeX ด้วย Aspose.Words](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | เรียนรู้วิธีบันทึกไฟล์ docx เป็น txt พร้อมส่งออกสมการ Math เป็น LaTeX ด้วย Aspose.Words สำหรับ .NET -
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

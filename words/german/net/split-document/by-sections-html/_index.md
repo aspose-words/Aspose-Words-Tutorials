@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument nach HTML-Abschnitten aufteilen
 
 ## Einführung
@@ -107,14 +101,3 @@ Eine umfassende Dokumentation finden Sie auf der [Aspose.Words für .NET-Dokumen
 ### In welche anderen Formate kann ich Word-Dokumente konvertieren?
 
 Aspose.Words für .NET unterstützt verschiedene Formate, darunter PDF, DOCX, TXT und viele mehr.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Word を Markdown に変換し、DOCX から画像を抽出する (C#)
 url: /ja/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-from-docx-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown に変換し、DOCX から画像を抽出する (C#)
 
 Ever needed to **Word を Markdown に変換** but got stuck on the images that magically disappear? You're not the only one. In many real‑world projects—think static site generators, documentation pipelines, or headless CMSes—you need the markdown text **と** the original pictures, neatly tucked away in an *assets* folder.  
@@ -217,8 +213,3 @@ Yes. The code above targets .NET 6, but you can downgrade to .NET Framework�
 - **意味のあるファイル名を使用する** – 人が読める画像名が必要な場合は、`args.ResourceFileName` から元の `AltText`（存在する場合）を抽出し、ファイル名に組み込みます。  
 - **バージョン管理** – リポジトリには Markdown のみを保存し、assets フォルダーは CI パイプラインの一部として生成できるようにして、リポジトリを軽量に保ちます。  
 - **パフォーマンス** – 大規模なドキュメントの場合、`markdownOptions.SaveFormat = SaveFormat.Markdown;` を設定して出力をストリーミングし、まず `MemoryStream` に書き込むことを検討してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

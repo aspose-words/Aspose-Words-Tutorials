@@ -25,10 +25,6 @@ title: Εκπαιδευτικό σεμινάριο αντικατάστασης 
 url: /el/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός Αντικατάστασης Γραμματοσειρών Aspose – Διαχείριση Ελλιπών Γραμματοσειρών
 
 Κάποτε χρειάστηκε ένα **οδηγός αντικατάστασης γραμματοσειρών Aspose** επειδή ένα DOCX που φορτώνετε εμφανίζεται ξαφνικά λανθασμένο; Δεν είστε μόνοι—οι ελλιπείς γραμματοσειρές είναι μια πονηρή πηγή σφαλμάτων που μπορεί να μετατρέψει μια τέλεια μορφοποιημένη αναφορά σε ακατάστατο μπερδεμένο κείμενο. Τα καλά νέα είναι ότι το Aspose.Words παρέχει έναν καθαρό τρόπο για **διαχείριση ελλιπών γραμματοσειρών** πριν αυτές σπάσουν τη διάταξη.
@@ -166,8 +162,3 @@ for (FontInfo fontInfo : doc.getFontInfos()) {
 - Επέκταση του callback για συλλογή στατιστικών σε παρτίδα εγγράφων.
 
 Δοκιμάστε το, τροποποιήστε τις fallback γραμματοσειρές, και αφήστε τα έγγραφά σας να παραμένουν όμορφα ακόμη και όταν οι αρχικές γραμματοσειρές εξαφανιστούν. Καλό προγραμματισμό!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Biểu đồ Diện tích vào Tài liệu Word 
 
 Aspose.Words for .NET giúp bạn dễ dàng thêm biểu đồ động và hấp dẫn trực quan vào tài liệu Word. Hướng dẫn này trình bày cách chèn biểu đồ vùng vào tài liệu Word theo chương trình. Hướng dẫn từng bước được cung cấp bao gồm khởi tạo tài liệu, chèn biểu đồ vùng, thêm chuỗi dữ liệu với các điểm dữ liệu tùy chỉnh và lưu tài liệu cuối cùng. Hoàn hảo cho các nhà phát triển muốn nâng cao quy trình làm việc tự động hóa tài liệu của họ bằng khả năng lập biểu đồ.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 
 Để làm theo ví dụ này, hãy đảm bảo bạn đã cài đặt Aspose.Words for .NET. Sau đây là cách bắt đầu:  
@@ -50,12 +38,3 @@ Aspose.Words for .NET giúp bạn dễ dàng thêm biểu đồ động và hấ
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

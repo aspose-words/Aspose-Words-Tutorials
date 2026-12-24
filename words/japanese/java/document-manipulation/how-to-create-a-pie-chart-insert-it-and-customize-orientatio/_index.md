@@ -32,10 +32,6 @@ title: Javaで円グラフを作成し、挿入し、向きをカスタマイズ
 url: /ja/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで円グラフを作成し、挿入し、向きをカスタマイズする方法
 
 Word 文書内に **円グラフを作成** したい場合、このガイドで手順をすべて解説します。**円グラフの挿入**、強調表示のためのスライスの爆発、そしてシンプルな回転で **チャートの向き変更** を行う方法が分かります。
@@ -182,15 +178,9 @@ public class PieChartDemo {
 
 データ、スライスインデックス、回転角度を自由に変更して、独自のレポート要件に合わせ、コミュニティと結果を共有してください！
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

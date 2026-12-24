@@ -57,10 +57,6 @@ title: Save Word as PDF – Generate Accessible PDF/A‑2U with Aspose.Words
 url: /python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF – Generate Accessible PDF/A‑2U with Aspose.Words
 
 Ever needed to **save Word as PDF** but also guarantee that the resulting file meets accessibility standards? You’re not alone—many developers hit that wall when they discover that a plain PDF isn’t enough for screen‑readers or legal archiving.  
@@ -226,16 +222,9 @@ Ready for the next challenge? Try adding PDF/A‑3 support, embedding custom met
 
 If you hit any snags, drop a comment below or check the Aspose.Words for Python documentation—there’s a wealth of examples you can adapt. Happy coding, and enjoy creating PDFs that are both beautiful **and** accessible!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

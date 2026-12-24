@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ms Word Sürümünü Ayarla
 
 ## giriiş
@@ -94,15 +88,3 @@ Evet, Aspose.Words Word belgelerinin hemen hemen her yönünü düzenlemenize ol
 
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/words/net/) Daha fazla örnek ve detaylı bilgi için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

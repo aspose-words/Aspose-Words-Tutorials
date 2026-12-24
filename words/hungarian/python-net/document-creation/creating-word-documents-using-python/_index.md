@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átfogó útmutató - Word dokumentumok létrehozása Python használatával
 
 ## Bevezetés
@@ -172,14 +166,3 @@ Igen, az Aspose.Words for Python támogatja a körlevelezési funkciót. Ez a fu
 ### 8. Alkalmas-e az Aspose.Words for Python összetett, több szekcióval és fejléccel rendelkező dokumentumok létrehozására?
 
 Igen, az Aspose.Words for Python összetett, több szekciót, fejlécet, láblécet és oldalbeállítást tartalmazó dokumentumok kezelésére készült. A dokumentum szerkezetét szükség szerint programozottan hozhatja létre és módosíthatja.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

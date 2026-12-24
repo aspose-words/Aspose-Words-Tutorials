@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu trúc tài liệu và thao tác nội dung
-
 
 ## Giới thiệu về Cấu trúc tài liệu và Thao tác nội dung trong Hướng dẫn Aspose.Words
 
@@ -70,13 +63,3 @@ Tìm hiểu cách quản lý các phần và bố cục tài liệu bằng Aspos
 Cải thiện hình ảnh tài liệu bằng Aspose.Words Python! Tìm hiểu từng bước cách tạo và tùy chỉnh hộp văn bản trong tài liệu Word. Nâng cao bố cục nội dung, định dạng và kiểu dáng cho tài liệu hấp dẫn.
 ### [Mở khóa Tự động hóa Nâng cao với Macro VBA trong Tài liệu Word](./document-vba-macros/)
 Mở khóa tính năng tự động hóa nâng cao trong tài liệu Word bằng Aspose.Words Python API và macro VBA. Tìm hiểu từng bước với mã nguồn và Câu hỏi thường gặp. Nâng cao năng suất ngay bây giờ. Truy cập tại [Liên kết].
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

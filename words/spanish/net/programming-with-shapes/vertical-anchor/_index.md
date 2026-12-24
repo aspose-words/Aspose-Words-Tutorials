@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anclaje vertical
 
 ## Introducción
@@ -111,14 +105,3 @@ Puede cambiar el punto de anclaje configurando el `VerticalAnchor` propiedad en 
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.Words para .NET?
 Echa un vistazo a la [Documentación de Aspose.Words](https://reference.aspose.com/words/net/) Para más detalles y guías.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Word 문서 복구 – Java에서 복구 모드 설정 완전 가이드
 url: /ko/java/document-loading-and-saving/recover-word-document-complete-guide-to-set-recovery-mode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 복구 – Java에서 복구 모드 설정 완전 가이드
 
 혹시 **손상된 .docx** 파일을 바라보며 내용을 복구할 수 있는지 궁금해 본 적이 있나요? 프로그래밍으로 Word 문서를 다루는 사람이라면 흔히 겪는 악몽입니다. 좋은 소식은? 올바른 복구 모드를 설정하기만 하면 **Word 문서 복구**가 가능합니다. 이 튜토리얼에서는 Aspose.Words for Java를 사용하여 **복구 모드 설정** 방법을 단계별로 안내하고, 경고를 캡처하여 사용 가능한 문서를 얻는 과정을 보여드립니다.
@@ -256,8 +252,3 @@ We’ve just demonstrated how to **recover word document** files in Java by corr
 Ready to take it further? Try combining this technique with a batch processor that scans a folder of DOCX files, logs all warnings to a CSV, and moves unrecoverable files to a quarantine directory. Or explore Aspose.Words’ richer features—like extracting text, converting to PDF, or programmatically fixing common problems such as missing styles.
 
 If you have questions, hit the comments below or check out the Aspose.Words Java documentation for deeper dives into `RecoveryMode` and `WarningInfo`. Happy coding, and may your documents stay ever‑recoverable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

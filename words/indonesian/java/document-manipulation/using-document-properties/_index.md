@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Properti Dokumen di Aspose.Words untuk Java
-
 
 ## Pengenalan Properti Dokumen
 
@@ -171,14 +164,3 @@ Dengan menautkan konten dalam dokumen, Anda dapat membuat referensi dinamis ke b
 ### Bagaimana cara mengkonversi antar satuan pengukuran yang berbeda di Aspose.Words untuk Java?
 
 Anda dapat mengonversi antara unit pengukuran yang berbeda di Aspose.Words untuk Java dengan menggunakan `ConvertUtil` kelas. Menyediakan metode untuk mengonversi satuan seperti inci ke poin, poin ke sentimeter, dan banyak lagi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

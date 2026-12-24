@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Να επιτρέπονται μόνο πεδία φόρμας Προστασία σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -107,15 +101,3 @@ doc.Save(dataDir + "DocumentProtection.AllowOnlyFormFieldsProtect.docx");
 
 ###	 Μπορώ να ελέγξω μέσω προγραμματισμού εάν ένα έγγραφο προστατεύεται;  
 Ναι, μπορείτε να χρησιμοποιήσετε το `doc.ProtectionType` ιδιότητα για να ελέγξετε την κατάσταση προστασίας ενός εγγράφου.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

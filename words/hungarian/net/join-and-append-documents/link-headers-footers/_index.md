@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link fejlécek és láblécek
 
 ## Bevezetés
@@ -101,14 +95,3 @@ Igen, az Aspose.Words API metódusokkal leválaszthatod a fejléceket és lábl�
 
 ### Hol találok részletesebb dokumentációt az Aspose.Words for .NET-ről?
 Látogatás [Aspose.Words .NET dokumentációhoz](https://reference.aspose.com/words/net/) átfogó útmutatókért és API-referenciákért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

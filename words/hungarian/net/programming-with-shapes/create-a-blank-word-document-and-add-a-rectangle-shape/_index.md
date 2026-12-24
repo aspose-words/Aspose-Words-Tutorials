@@ -53,10 +53,6 @@ title: Hozzon létre egy üres Word-dokumentumot, és adjon hozzá egy téglalap
 url: /hu/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása és egy téglalap alakzat hozzáadása
 
 Ha **blank word document** létrehozásra van szükséged, amely egy olyan alakzatot is tartalmaz, amelyet nem szeretnél megjeleníteni a layoutban, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Words for .NET segítségével. Egy teljes, futtatható példát láthatsz, amely új dokumentumot hoz létre, hozzáad egy téglalap alakzatot, elrejti azt, és elmenti a fájlt – extra eszközök nélkül.
@@ -226,9 +222,3 @@ Egy rejtett shape ugyanazt az XML terhelést adja hozzá, mint egy látható, í
 ## Mi legyen a következő tanulnivalód?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

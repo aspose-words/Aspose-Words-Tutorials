@@ -57,10 +57,6 @@ title: C#'ta AI sağlayıcıları kullanarak Word belgesini özetleme
 url: /tr/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta AI sağlayıcılarıyla Word belgesini özetleme
 
 Word belgesini **hızlı bir şekilde özetlemeniz** gerektiğinde, bu kılavuz tam olarak nasıl yapılacağını gösterir. **AI sağlayıcıyı seçebileceğiniz** (OpenAI veya Google) ve IDE'nizden çıkmadan **büyük belgeyi özetleme** senaryosunu yönetebileceğiniz tam, çalıştırılabilir bir örnek göreceksiniz.
@@ -229,15 +225,8 @@ Artık C#’ta esnek bir AI katmanı kullanarak **Word belgesini özetleme** yö
 
 İyi kodlamalar ve AI‑destekli belge özetlemenin gücünün tadını çıkarın!
 
-
 ## Bir Sonraki Öğrenmeniz Gereken Konular
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

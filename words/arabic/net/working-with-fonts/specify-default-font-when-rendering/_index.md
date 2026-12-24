@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الخط الافتراضي عند العرض
 
 ## مقدمة
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 باتباع هذه الخطوات، يمكنك ضمان عرض مستندات Word بخط افتراضي محدد، مع الحفاظ على التناسق بين مختلف المنصات. يُعد هذا مفيدًا بشكل خاص للمستندات المشتركة على نطاق واسع أو المعروضة على أنظمة ذات خطوط متنوعة.
 
-
 ## الأسئلة الشائعة
 
 ### لماذا تحديد الخط الافتراضي في Aspose.Words؟
@@ -101,14 +94,3 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 ### أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 يمكنك الحصول على الدعم من مجتمع Aspose والمطورين على [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Aspose.Words を使用して docx を PDF に保存し、欠落フォン�
 url: /ja/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して docx を pdf に保存し、欠落フォントを検出する
 
 **save docx as pdf** が必要だったことはありますか？しかし、生成された PDF がインストールされていないフォントに静かに置き換わってしまうことを心配していませんか？あなたは一人ではありません。多くのエンタープライズパイプラインでは、欠落フォントの警告がプロフェッショナルなレポートと文字化けした混乱の違いを生み出します。
@@ -203,8 +199,3 @@ Happy coding, and may your PDFs always render with the fonts you intended!
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
 - [PDF を Word 形式（Docx）に保存](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

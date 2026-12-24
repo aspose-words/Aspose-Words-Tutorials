@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automaticky přizpůsobit oknu
 
 ## Zavedení
@@ -109,14 +103,3 @@ Aspose.Words primárně podporuje dokumenty Word (.docx). U jiných formátů je
 
 ### Jak mohu získat zkušební verzi Aspose.Words?  
 Můžete si stáhnout bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Tagowanie dostępności PDF w Javie – generowanie dostępnych plików P
 url: /pl/java/document-manipulation/pdf-accessibility-tagging-in-java-generate-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tagowanie dostępności PDF w Javie – Generowanie dostępnych PDF‑ów
 
 Kiedykolwiek potrzebowałeś **pdf accessibility tagging** w Javie, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. Niezależnie od tego, czy tworzysz platformę e‑learningową, czy portal rządowy, dostarczanie plików PDF spełniających standardy PDF/UA‑1 jest niezbędne dla inkluzywnego projektowania. W tym przewodniku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przykład, który pokaże, jak **generate accessible pdf** pliki, **export accessible pdf** dokumenty oraz **add accessibility tags** przy użyciu biblioteki Aspose.PDF for Java.
@@ -261,17 +257,10 @@ Przeszliśmy przez wszystko, co potrzebne, aby opanować **pdf accessibility tag
 
 Następnie możesz
 
-
 ## Co warto się nauczyć dalej?
-
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

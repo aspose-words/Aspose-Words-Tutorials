@@ -36,10 +36,6 @@ title: Создать документ Word на Java – скрыть форм
 url: /ru/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word документа Java – скрыть фигуру и задать цвет заливки
 
 Если вам нужно **создать Word документ Java** с программной обработкой фигур, этот учебник покажет, как это сделать. Вы научитесь вставлять фигуру, задавать её цвет заливки и скрывать её в Word с помощью Aspose.Words for Java.
@@ -144,16 +140,9 @@ Aspose.Words поддерживает множество геометричес�
 
 Готовы автоматизировать больше функций Word? Ознакомьтесь с документацией Aspose.Words for Java по [работе с фигурами](https://docs.aspose.com/words/java/working-with-shapes/) и начните создавать более богатые программно генерируемые документы уже сегодня.
 
-
 ## Что вам стоит изучить дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

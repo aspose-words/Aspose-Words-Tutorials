@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 接尾辞なしの置換を取得する
 
 ## 導入
@@ -129,14 +123,3 @@ Aspose.Words for .NET を使って、サフィックスなしのフォント置�
 ### 一時ライセンスを購入することは可能ですか？
 
 はい、臨時免許証は取得できます。 [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

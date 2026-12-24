@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok mappáinak prioritás szerinti beállítása
 
 ## Bevezetés
@@ -98,14 +92,3 @@ A rendszerbetűtípusok alapértelmezés szerint mindig szerepelnek, de beállí
 
 ### Lehetséges hálózati elérési utakat használni egyéni betűtípus-mappákhoz?
 Igen, megadhat hálózati elérési utakat egyéni betűtípus-mappákként, így központosíthatja a betűtípus-erőforrásokat egy hálózati helyen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

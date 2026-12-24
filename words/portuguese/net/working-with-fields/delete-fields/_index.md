@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir campos
 
 ## Introdução
@@ -109,15 +103,3 @@ Sim, o método mostrado aqui tem como alvo específico apenas campos e deixa o r
 
 ### Onde posso encontrar mais recursos e suporte para o Aspose.Words?
 Visite o [Documentação da API Aspose.Words para .NET](https://reference.aspose.com/words/net/) e o [Fórum Aspose.Words](https://forum.aspose.com/c/words/8) para obter mais assistência.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

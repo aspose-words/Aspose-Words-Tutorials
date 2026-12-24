@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta TIFF-sidintervall
 
 ## Introduktion
@@ -114,14 +108,3 @@ Ja, du kan använda Aspose.Words för att lägga till anteckningar eller vattens
 ### Vilka andra bildformat stöds av Aspose.Words för .NET?
 
 Aspose.Words för .NET stöder en mängd olika bildformat, inklusive PNG, JPEG, BMP och GIF. Du kan ange önskat format i `ImageSaveOptions`.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

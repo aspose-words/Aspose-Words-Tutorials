@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'ID du fournisseur de signature dans un document Word
 
 ## Introduction
@@ -124,15 +118,3 @@ Oui, vous pouvez parcourir plusieurs documents et appliquer le même processus d
 ### Que faire si je n’ai pas de ligne de signature dans mon document ?
 
 Vous devrez d'abord insérer une ligne de signature. Aspose.Words fournit des méthodes pour ajouter des lignes de signature par programmation.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stylizacja dokumentu
-
 
 Aspose.Words for Java oferuje potężne narzędzia do stylizacji dokumentów, umożliwiając programistom łatwe ulepszanie wyglądu i układu dokumentów. W tych kompleksowych samouczkach zagłębimy się w sztukę stylizacji dokumentów przy użyciu Aspose.Words for Java, skupiając się na różnych opcjach formatowania, aby tworzyć wizualnie atrakcyjne i profesjonalne dokumenty. Od dostosowywania stylów czcionek, kolorów i rozmiarów po dostosowywanie odstępów i wyrównania akapitów, te samouczki obejmują pełne spektrum możliwości stylizacji dokumentów. Niezależnie od tego, czy jesteś początkującym, czy doświadczonym programistą, te przewodniki krok po kroku pozwolą Ci opanować stylizację dokumentów i przenieść Twoje umiejętności przetwarzania dokumentów na wyższy poziom.
 
@@ -58,13 +51,3 @@ Dowiedz się, jak formatować i stylizować przypisy w dokumentach Word przy uż
 Dowiedz się, jak zmienić odstępy przypisów w dokumentach DOCX przy użyciu Aspose.Words for Java. Praktyczny przewodnik z przykładami kodu.
 ### [Jak edytować przypis w Javie przy użyciu Aspose.Words](./how-to-edit-footnote-in-java-with-aspose-words/)
 Dowiedz się, jak modyfikować przypisy w dokumentach przy pomocy Aspose.Words for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

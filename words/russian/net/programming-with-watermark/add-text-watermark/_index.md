@@ -78,23 +78,11 @@ og_description: Посмотрите, как автоматически прим
 og_image_alt: Руководство, показывающее, как добавить красный диагональный текстовый водяной знак в документы Word с использованием Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление красного диагонального текстового водяного знака в документы Word с помощью Aspose.Words
 Этот учебный материал демонстрирует, как автоматически внедрять красный диагональный текстовый водяной знак в каждый документ Word, создаваемый в процессе пакетной генерации отчётов. С помощью классов Document и DocumentBuilder из Aspose.Words for .NET водяной знак применяется программно во время создания файлов, обеспечивая наличие одинакового брендинга или уведомления о конфиденциальности в каждом документе без ручных действий.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -134,12 +122,3 @@ A: Этот фрагмент кода создаёт новый экземпля
 
 **Q: Как использовать пользовательский RGB‑цвет для водяного знака вместо предопределённого **Color.Red**?**  
 A: Назначьте пользовательский цвет с помощью **Color.FromArgb(red, green, blue)** свойству **Color** в **TextWatermarkOptions**, например, `Color = Color.FromArgb(128, 0, 128)` для пурпурного.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

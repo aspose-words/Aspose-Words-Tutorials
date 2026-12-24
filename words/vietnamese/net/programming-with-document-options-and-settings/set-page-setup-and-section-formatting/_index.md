@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập trang và định dạng phần
 
 ## Giới thiệu
@@ -107,15 +101,3 @@ Bạn có thể nhận được bản dùng thử miễn phí từ [Trang phát 
 ### Tôi có thể tìm thấy sự hỗ trợ cho Aspose.Words dành cho .NET ở đâu?
 
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8) nơi bạn có thể đặt câu hỏi và nhận trợ giúp từ cộng đồng và các nhà phát triển Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

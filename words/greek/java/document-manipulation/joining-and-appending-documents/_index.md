@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ένωση και προσάρτηση εγγράφων στο Aspose.Words για Java
-
 
 ## Εισαγωγή στην ένωση και προσάρτηση εγγράφων στο Aspose.Words για Java
 
@@ -149,14 +142,3 @@ dstDoc.appendDocument(srcDoc, ImportFormatMode.KEEP_SOURCE_FORMATTING);
 ### Τι γίνεται αν θέλω να συνδέσω/αποσυνδέσω κεφαλίδες και υποσέλιδα μεταξύ εγγράφων;
 
 Μπορείτε να συνδέσετε κεφαλίδες και υποσέλιδα με `linkToPrevious(true)` ή να τα αποσυνδέσετε με `linkToPrevious(false)` όπως απαιτείται.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

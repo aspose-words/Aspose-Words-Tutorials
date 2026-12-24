@@ -20,10 +20,6 @@ title: Aspose フォント置換チュートリアル – 欠落したフォン�
 url: /ja/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose フォント置換チュートリアル – 欠落フォントの処理
 
 **aspose font substitution tutorial** が必要になったことはありませんか？読み込んだ DOCX が突然見た目が崩れる… そんな経験は誰にでもあります。欠落フォントは、完璧に整形されたレポートを文字化けさせる厄介なバグの原因です。良いニュースは、Aspose.Words がレイアウトが崩れる前に **欠落フォントを処理** するクリーンな方法を提供してくれることです。
@@ -161,8 +157,3 @@ A: デフォルト実装は同期化されていません。並列でドキュ�
 - バッチ処理全体で統計情報を収集するコールバックの拡張  
 
 ぜひ試してみて、フォールバックフォントを調整し、元のフォントが消えてもドキュメントが美しく保たれることを実感してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

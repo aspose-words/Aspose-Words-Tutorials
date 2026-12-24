@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nekomprimovat malé metasoubory
 
 ## Zavedení
@@ -111,15 +105,3 @@ Aspose.Words pro .NET umožňuje nastavit možnosti shody s předpisy, jako nap�
 ### Kde najdu více informací o Aspose.Words pro .NET?
 
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/words/net/)a můžete si stáhnout nejnovější verzi [zde](https://releases.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

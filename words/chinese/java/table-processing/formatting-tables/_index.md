@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 格式化文档中的表格
 
 ## 介绍
@@ -154,14 +148,3 @@ builder.insertHyperlink("Google website", "https://www.google.com", 错误);
 
 ### 在哪里可以找到有关 Aspose.Words for Java 的更多资源？  
 检查 [文档](https://reference.aspose.com/words/java/) 或 [支持论坛](https://forum.aspose.com/c/words/8/) 以获得详细指南。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

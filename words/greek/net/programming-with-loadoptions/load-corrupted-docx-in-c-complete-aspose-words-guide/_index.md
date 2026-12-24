@@ -24,10 +24,6 @@ title: Φόρτωση Κατεστραμμένου DOCX σε C# – Πλήρης
 url: /el/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση Κατεστραμμένου DOCX – Πλήρης Οδηγός Aspose.Words
 
 Προσπαθήσατε ποτέ να **φορτώσετε κατεστραμμένο docx** και είδατε την εφαρμογή σας να καταρρέει αμέσως; Είναι μια απογοητευτική εικόνα—ιδιαίτερα όταν το υπόλοιπο του αρχείου είναι τέλεια εντάξει. Τα καλά νέα; Το Aspose.Words σας δίνει λεπτομερή έλεγχο για το πώς να αντιμετωπίζετε τα κατεστραμμένα τμήματα, ώστε να μπορείτε ακόμη να εξάγετε ό,τι είναι χρήσιμο.
@@ -298,8 +294,3 @@ class LoadCorruptedDocxDemo
 Έχετε ερωτήσεις ή ένα δύσκολο αρχείο που δεν συνεργάζεται; Αφήστε ένα σχόλιο παρακάτω και θα το αντιμετωπίσουμε μαζί. Καλή προγραμματιστική!
 
 ![Diagram showing the load corrupted docx workflow](/images/load-corrupted-docx-workflow.png "load corrupted docx workflow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: 如何在 C# 中使用 Aspose.Words.AI 对 Word 文件进行摘要
 url: /zh/net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words.AI 在 C# 中概括 Word 文件
 
 如果您需要快速且可靠地**summarize word file**，本指南将向您展示具体步骤。结合 Aspose.Words.AI 与 OpenAI 摘要引擎，您还可以在无需编写任何自定义 NLP 代码的情况下**summarize large document AI** 工作负载。
@@ -323,8 +319,3 @@ A: 将 `options.PreserveNumberedLists = true` 启用。摘要器将在适当的�
 - [使用 Aspose.Words AI 概括 Word 文档 – 完整指南](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [如何使用 Aspose.Words AI 检查语法并概括 Word 文档](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
 - [如何在 C# 中使用 OpenAI 概括 Word 文档](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

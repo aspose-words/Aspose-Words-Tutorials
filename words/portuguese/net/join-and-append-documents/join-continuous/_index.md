@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Junte-se ao Contínuo
 
 ## Introdução
@@ -111,14 +105,3 @@ Sim, mas talvez seja necessário ajustar as propriedades de configuração da p�
 
 ### Onde posso obter suporte se tiver problemas?
 Você pode obter suporte no fórum da comunidade Aspose [aqui](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

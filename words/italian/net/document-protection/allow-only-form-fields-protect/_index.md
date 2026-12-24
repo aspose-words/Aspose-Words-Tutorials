@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Consenti solo la protezione dei campi modulo nel documento Word
 
 ## Introduzione
@@ -107,15 +101,3 @@ Se viene utilizzata una password errata, il documento rimarrà protetto e le mod
 
 ###	 Posso verificare tramite programmazione se un documento è protetto?  
 Sì, puoi usare il `doc.ProtectionType` proprietà per verificare lo stato di protezione di un documento.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

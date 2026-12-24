@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट में बराबर की तुलना करें
 
 ## परिचय
@@ -99,15 +93,3 @@ Aspose.Words for .NET का उपयोग करके समानता क
 
 ### क्या Aspose.Words for .NET अंग्रेजी के अलावा अन्य भाषाओं में तुलना का समर्थन करता है?
 हां, .NET के लिए Aspose.Words कई भाषाओं में दस्तावेज़ तुलना का समर्थन करता है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

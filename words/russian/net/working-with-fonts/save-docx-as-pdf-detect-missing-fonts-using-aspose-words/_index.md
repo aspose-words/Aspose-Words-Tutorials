@@ -31,10 +31,6 @@ title: Сохранить DOCX в PDF и обнаружить отсутству
 url: /ru/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как pdf и обнаружить недостающие шрифты с помощью Aspose.Words
 
 Когда‑то вам нужно **сохранить docx как pdf**, но вы боитесь, что полученный PDF тихо заменит шрифты, которых у вас нет? Вы не одиноки. Во многих корпоративных конвейерах предупреждение о недостающем шрифте — это разница между профессионально выглядящим отчётом и нечитаемым набором символов.  
@@ -207,8 +203,3 @@ namespace WordToPdfWithFontTracking
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

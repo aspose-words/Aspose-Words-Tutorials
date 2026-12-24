@@ -25,10 +25,6 @@ title: Πώς να ορίσετε την ανάλυση κατά την αποθ
 url: /el/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε την ανάλυση κατά την αποθήκευση του Word ως Markdown
 
 Έχετε αναρωτηθεί ποτέ **πώς να ορίσετε την ανάλυση** για τις εικόνες που εμφανίζονται σε ένα αρχείο Markdown που δημιουργείται από ένα έγγραφο Word; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν οι προεπιλεγμένες rasterized μαθηματικές εικόνες φαίνονται θολές, ειδικά σε οθόνες υψηλής ανάλυσης (DPI).
@@ -179,8 +175,3 @@ public class MarkdownMathExport {
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του ένα αστέρι στο GitHub, μοιραστείτε το με συναδέλφους, ή αφήστε ένα σχόλιο παρακάτω με τις δικές σας συμβουλές. Καλή προγραμματιστική!
 
 ![How to set resolution example](resolution.png "Πώς να ορίσετε την ανάλυση κατά την αποθήκευση του Word ως Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

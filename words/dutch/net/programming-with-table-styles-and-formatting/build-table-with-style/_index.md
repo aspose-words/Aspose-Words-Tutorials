@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bouw een tafel met stijl
 
 ## Invoering
@@ -154,14 +148,3 @@ Absoluut! Aspose.Words voor .NET ondersteunt verschillende documenttypen, waaron
 
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 Uitgebreide documentatie en voorbeelden vindt u op de [Aspose.Words voor .NET-documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

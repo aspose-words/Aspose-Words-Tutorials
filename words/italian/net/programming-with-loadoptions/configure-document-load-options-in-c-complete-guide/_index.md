@@ -73,10 +73,6 @@ title: Configura le opzioni di caricamento del documento in C# – Guida complet
 url: /it/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurare le opzioni di caricamento del documento in C# – Guida completa
 
 Ti è mai capitato di dover **configurare le opzioni di caricamento del documento** in C# perché il comportamento di caricamento predefinito non era sufficiente? Forse osservi sostituzioni di caratteri inattese o vuoi registrare ogni avviso che compare durante l’importazione di un file. In questo tutorial percorreremo una soluzione pratica, end‑to‑end, che non solo imposta tali opzioni ma dimostra anche un **callback di avviso** per gli avvisi di sostituzione dei font.
@@ -263,17 +259,10 @@ Prossimi passi? Prova a sostituire la registrazione su console con un sistema di
 
 Buona programmazione, e che i tuoi documenti vengano sempre renderizzati esattamente come desideri!
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑paso per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Optimizing Document Loading with HTML, RTF, and TXT Options](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

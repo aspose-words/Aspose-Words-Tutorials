@@ -37,10 +37,6 @@ title: कैसे भ्रष्ट .docx फ़ाइल को पुनर
 url: /hi/python/document-conversion/how-to-recover-corrupted-docx-and-convert-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # भ्रष्ट docx को पुनर्प्राप्त करने और markdown में बदलने का तरीका
 
 यदि आपको **corrupted docx** फ़ाइलों को **पुनर्प्राप्त** करने की आवश्यकता है, तो यह गाइड Aspose.Words for Python के साथ इसे करने का एक विश्वसनीय तरीका दिखाता है। इसके अतिरिक्त, आप सीखेंगे कि **docx को markdown में कैसे बदलें**, इनलाइन शैप्स के साथ PDF बनाएं, और पहले शैप की उपस्थिति को फाइन‑ट्यून कैसे करें।
@@ -181,8 +177,3 @@ doc.save("YOUR_DIRECTORY/sample_modified.docx")
 - [Aspose.Words for Python का उपयोग करके भ्रष्ट docx फ़ाइलों को पुनर्प्राप्त करने का तरीका](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
 - [Aspose.Words का उपयोग करके Python में DOCX को PDF में बदलने का तरीका](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 - [Word को PDF के रूप में सहेजें और DOCX को Markdown में बदलें](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

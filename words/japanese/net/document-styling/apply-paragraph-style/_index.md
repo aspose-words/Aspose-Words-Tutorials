@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で Word 文書を作成し、スタイルを設定する
 Aspose.Words for .NET を使えば、開発者は Word 文書をプログラムで簡単に作成、変更、スタイル設定できます。この例では、Word 文書を作成し、「タイトル」段落スタイルを適用して .docx 形式で保存する、シンプルながらも強力な方法を紹介します。ドキュメント自動化ソリューションを構築する場合でも、Aspose.Words の機能を試してみたい場合でも、このガイドは最適な出発点となります。以下の手順に従って、.NET でドキュメントのスタイル設定を始めましょう。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-paragraph-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 1. Aspose.Words for .NET をダウンロード:  
    最新バージョンを入手するには、 [Aspose.Words for .NET のダウンロード ページ](https://releases。aspose.com/words/net/).  
@@ -37,12 +25,3 @@ Aspose.Words for .NET を使えば、開発者は Word 文書をプログラム�
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

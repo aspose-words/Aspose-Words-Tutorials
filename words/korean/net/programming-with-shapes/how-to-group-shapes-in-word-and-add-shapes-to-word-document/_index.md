@@ -61,10 +61,6 @@ title: Word에서 도형을 그룹화하고 문서에 도형을 추가하는 방
 url: /ko/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 도형을 그룹화하고 문서에 도형 추가하기
 
 Word에서 **도형을 그룹화하는 방법**이 필요하다면, 이 가이드는 Aspose.Words for .NET을 사용한 전체 과정을 안내합니다. 또한 몇 줄의 C# 코드로 **Word 문서에 도형 추가**하는 방법을 배워, 보고서나 템플릿 시나리오에 바로 활용할 수 있습니다.
@@ -245,16 +241,9 @@ namespace WordShapeGrouping
 
 이러한 확장을 통해 코드를 깔끔하게 유지하면서 복잡한 Word 템플릿을 프로그래밍 방식으로 만들 수 있습니다. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

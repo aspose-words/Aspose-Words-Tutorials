@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم مستند Word حسب الأقسام HTML
 
 ## مقدمة
@@ -107,14 +101,3 @@ Aspose.Words for .NET هو منتج تجاري، ولكن يمكنك تنزيل 
 ### ما هي التنسيقات الأخرى التي يمكنني تحويل مستندات Word إليها؟
 
 يدعم Aspose.Words for .NET تنسيقات مختلفة، بما في ذلك PDF، وDOCX، وTXT، وغيرها الكثير.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Пользовательское размещение подписей д
 url: /ru/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательское размещение меток данных для диаграмм в C#
 
 **Custom Data‑Label Placement for Charts** позволяет точно контролировать, где появляется каждая метка на диаграмме в документе Word. В этом руководстве вы узнаете, как центрировать все метки данных на каждом сегменте, используя C# и API диаграмм Aspose.Words.
@@ -218,8 +214,3 @@ class Program
 - [Настройка меток данных диаграммы](/words/english/net/programming-with-charts/chart-data-label/)
 - [Форматирование числа метки данных в диаграмме](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Метка данных диаграммы](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

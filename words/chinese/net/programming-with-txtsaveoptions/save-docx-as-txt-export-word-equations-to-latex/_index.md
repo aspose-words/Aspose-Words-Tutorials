@@ -21,10 +21,6 @@ title: 将 DOCX 保存为 TXT – 导出 Word 方程为 LaTeX
 url: /zh/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存 DOCX 为 TXT – 导出 Word 方程为 LaTeX
 
 是否曾经需要 **save docx as txt**，但担心你的精美方程会消失？你并不孤单。许多开发者在尝试从 Word 文件中提取纯文本并仍然需要以下游工具能理解的格式保留数学公式时，都会遇到这个问题。  
@@ -209,8 +205,3 @@ foreach (OfficeMath math in doc.GetChildNodes(NodeType.OfficeMath, true))
 ## 完整端到端示例（无缺失部分）
 
 下面是 **完整的
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

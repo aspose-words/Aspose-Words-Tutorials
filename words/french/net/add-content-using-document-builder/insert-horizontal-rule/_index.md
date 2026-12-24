@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word avec une règle horizontale
 Cet exemple illustre l'utilisation d'Aspose.Words pour .NET pour créer un document Word et ajouter une règle horizontale avec DocumentBuilder. Suivez les étapes ci-dessous pour apprendre à mettre en forme efficacement vos documents.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 1. Installez Aspose.Words : utilisez le gestionnaire de packages NuGet dans Visual Studio.
    - Ouvrez votre projet dans Visual Studio.
@@ -35,17 +23,6 @@ Cet exemple illustre l'utilisation d'Aspose.Words pour .NET pour créer un docum
    using Aspose.Words.Drawing;
    ```
 
-
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

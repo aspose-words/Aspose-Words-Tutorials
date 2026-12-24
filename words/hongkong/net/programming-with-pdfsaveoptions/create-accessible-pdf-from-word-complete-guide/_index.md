@@ -21,10 +21,6 @@ title: 從 Word 建立無障礙 PDF – 完整指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 建立可存取的 PDF – 完整指南
 
 是否曾需要從 Word 文件 **create accessible PDF**，卻不確定要調整哪些設定？你並不孤單。許多開發者在發現普通的 PDF 匯出往往讓螢幕閱讀器使用者無法取得資訊時，會卡在這裡。  
@@ -193,8 +189,3 @@ namespace AccessiblePdfDemo
 請記住，可存取的 PDF 不僅是加分項目，更是包容性軟體的必要條件。試著實作、調整選項以符合你的專案，讓使用者都能享有適用於所有人的內容。  
 
 祝程式開發順利，願你的 PDF 永遠可讀！  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

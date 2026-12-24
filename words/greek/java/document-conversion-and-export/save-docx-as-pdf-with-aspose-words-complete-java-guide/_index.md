@@ -25,11 +25,6 @@ title: Αποθήκευση docx ως pdf με το Aspose.Words – Πλήρη�
 url: /el/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως pdf με Aspose.Words – Πλήρης Οδηγός Java
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε docx ως pdf** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας προσφέρει λεπτομερή έλεγχο; Δεν είστε μόνοι. Στον κόσμο της Java, το Aspose.Words είναι το εργαλείο επιλογής για τη μετατροπή εγγράφων Word σε PDF, και ακόμη σας επιτρέπει να αποφασίσετε πώς θα αποδίδονται τα αιωρούμενα σχήματα.
@@ -247,8 +242,3 @@ public class PdfFloatingShapeTagTutorial {
 - Χρησιμοποιώντας **java convert word pdf** σε συνδυασμό με OCR για εξαγωγή αναζητήσιμου κειμένου.  
 
 Δοκιμάστε τον κώδικα, δοκιμάστε διαφορετικές ρυθμίσεις `PdfSaveOptions`, και αφήστε τη βιβλιοθήκη να κάνει το σκληρό έργο. Καλή προγραμματιστική, και εύχομαι τα PDFs σας να αποδίδουν πάντα ακριβώς όπως το επιθυμείτε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση γραμματοσειρών σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -102,14 +96,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.EmbeddedFontsInPdf.pdf", saveOptio
 
 ### Μπορώ να ενσωματώσω γραμματοσειρές σε άλλες μορφές εγγράφων χρησιμοποιώντας το Aspose.Words για .NET;
 Ναι, το Aspose.Words για .NET υποστηρίζει διάφορες μορφές εγγράφων και μπορείτε να ενσωματώσετε γραμματοσειρές σε πολλές από αυτές.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

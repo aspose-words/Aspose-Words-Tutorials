@@ -52,10 +52,6 @@ title: Otwórz uszkodzony dokument Word – ustaw tryb odzyskiwania w Javie
 url: /pl/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otwieranie uszkodzonego dokumentu Word – ustaw tryb odzyskiwania w Javie
 
 Czy kiedykolwiek próbowałeś otworzyć uszkodzony dokument Word i zobaczyłeś, jak program wywala wyjątek? Nie jesteś sam — te zepsute pliki .docx mogą być prawdziwą uciążliwością. Dobrą wiadomością jest to, że Aspose.Words for Java daje Ci precyzyjną kontrolę, dzięki czemu możesz **otworzyć uszkodzony dokument Word** bez awarii aplikacji i samodzielnie zdecydować, czy chcesz otrzymywać ostrzeżenia, ciche odzyskiwanie, czy twarde odrzucenie.
@@ -184,8 +180,3 @@ Co dalej? Spróbuj zamienić tryb odzyskiwania na `RECOVER_WITHOUT_WARNINGS` i p
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to Compare Two Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

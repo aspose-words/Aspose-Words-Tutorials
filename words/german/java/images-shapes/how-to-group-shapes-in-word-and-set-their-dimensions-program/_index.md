@@ -53,10 +53,6 @@ title: Wie man Formen in Word gruppiert und ihre Abmessungen programmgesteuert f
 url: /de/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Formen in Word gruppiert und ihre Abmessungen programmgesteuert festlegt
 
 Wenn Sie **wie man Formen in Word gruppiert** und deren genaue Größe steuern möchten, zeigt Ihnen diese Anleitung eine vollständige, ausführbare Lösung. Mit Aspose.Words für Java können Sie ein Rechteck, eine Ellipse erstellen, sie zu einer `GroupShape` hinzufügen und dann **wie man Formabmessungen festlegt**, etwa Breite und Höhe, in einer einzigen DOCX‑Datei.
@@ -216,13 +212,7 @@ Experimentieren Sie gern mit verschiedenen Formtypen, Größen und Positionen �
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

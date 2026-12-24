@@ -23,10 +23,6 @@ title: Πώς να ανακτήσετε DOCX – Ορίστε τη λειτου�
 url: /el/java/document-loading-and-saving/how-to-recover-docx-set-recovery-mode-display-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ανακτήσετε DOCX – Ορίστε τη Λειτουργία Ανάκτησης & Εμφανίστε Προειδοποιήσεις
 
 Έχετε ανοίξει ποτέ ένα αρχείο **DOCX** μόνο για να δείτε ακατάληπτο κείμενο ή ένα ελλιπές παράγραφο; Αυτή είναι η στιγμή που αρχίζετε να αναρωτιέστε *πώς να ανακτήσετε docx* αρχεία χωρίς να χάσετε ώρες εργασίας. Τα καλά νέα είναι ότι το Aspose.Words for Java σας παρέχει μια ενσωματωμένη λειτουργία ανάκτησης που μπορεί να εντοπίσει προβλήματα, να διατηρήσει τα καλά τμήματα και ακόμη να σας πει τι πήγε στραβά.
@@ -202,8 +198,3 @@ Document doc = new Document(is, loadOptions);
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να αντικαταστήσετε το `RECOVER_WITH_WARNINGS` με `RECOVER_SILENTLY` σε μια εργασία υψηλού όγκου, ή ενσωματώστε τη λίστα προειδοποιήσεων στο σύστημα παρακολούθησής σας. Μπορείτε επίσης να εξερευνήσετε άλλες δυνατότητες του Aspose.Words όπως **document protection** ή **format conversion** — όλες σέβονται τις ίδιες ρυθμίσεις ανάκτησης.
 
 Έχετε περισσότερες ερωτήσεις σχετικά με την ανάκτηση εγγράφων, τη διαχείριση άλλων μορφών Office, ή τη ρύθμιση του Aspose.Words; Αφήστε ένα σχόλιο, και καλή προγραμματιστική εμπειρία!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีจำกัดระดับหัวเรื่องในไฟล์ XPS โดยใช้ Aspose.Words สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -203,13 +196,3 @@ doc.save("output/DocumentWithLimitedOutlines.xps", saveOptions);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/words/java/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

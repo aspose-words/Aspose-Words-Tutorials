@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neomezené upravitelné oblasti v dokumentu Word
 
 ## Zavedení
@@ -140,15 +134,3 @@ Ne, ochrana na úrovni dokumentu používá pro celý dokument jedno heslo.
 
 ### Jak si požádám o licenci pro Aspose.Words?
 Licenci můžete použít jejím načtením ze souboru nebo streamu. Podrobný postup naleznete v dokumentaci.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

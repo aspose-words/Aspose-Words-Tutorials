@@ -51,10 +51,6 @@ title: Python에서 DOCX를 PDF로 변환하기 – 완전한 단계별 가이�
 url: /ko/python/document-conversion/convert-docx-to-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 DOCX를 PDF로 변환 – 완전 단계별 가이드
 
 서드파티 서비스를 사용하지 않고 **convert docx to pdf** 하는 방법이 궁금하셨나요? 보고서 엔진을 구축 중이거나 Word 파일을 안정적으로 보관할 방법이 필요할 수도 있습니다. 어느 경우든 **save word document as pdf** 를 한 번의 깔끔한 호출로 수행하고 싶을 것입니다.  
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/)
 - [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

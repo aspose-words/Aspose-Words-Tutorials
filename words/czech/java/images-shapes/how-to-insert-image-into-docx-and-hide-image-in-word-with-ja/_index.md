@@ -46,10 +46,6 @@ title: Jak vložit obrázek do docx a skrýt obrázek ve Wordu pomocí Javy
 url: /cs/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit obrázek do docx a skrýt obrázek ve Wordu pomocí Javy
 
 Pokud potřebujete **vložit obrázek do docx** a zároveň zajistit, aby se obrázek nikdy neobjevil při tisku nebo prohlížení dokumentu, tento průvodce vám poskytne kompletní řešení. Naučíte se, jak skrýt obrázek ve Wordu tím, že obrázek převedete na skrytý tvar, a to pomocí několika řádků kódu v Javě.
@@ -235,8 +231,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vložit inline obrázek do Word dokumentu pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Vytvořit obdélníkový tvar ve Wordu s Javou – kompletní průvodce](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Vytvořit Word dokument v Javě – přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Créer un document vierge avec un bouton de commande interactif dans Word
 url: /fr/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document vierge avec un bouton de commande interactif dans Word à l'aide de Java
 
 Si vous devez **créer un document vierge** qui contient un bouton cliquable, ce guide vous montre exactement comment le faire avec Aspose.Words for Java. Vous apprendrez à créer un formulaire interactif, ajouter un bouton ActiveX, et enfin enregistrer le fichier Word — le tout en quelques étapes concises.
@@ -228,8 +224,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Créer un projet VBA dans un document Word](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Créer un nouveau document Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

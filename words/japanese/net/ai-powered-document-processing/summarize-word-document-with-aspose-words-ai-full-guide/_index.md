@@ -54,10 +54,6 @@ title: Aspose.Words AIでWord文書を要約する – 完全ガイド
 url: /ja/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words AI を使用した Word ドキュメントの要約 – 完全ガイド
 
 自分で行をコピー＆ペーストせずに **Word ドキュメントを要約** したいことはありませんか？ あなただけではありません。このガイドでは、Aspose.Words AI を使って **Word ドキュメント** を **要約** するクリーンでエンドツーエンドな方法をステップバイステップで解説し、さらに **API キー環境** 変数の設定方法も紹介します。最後まで読めば、数行の C# コードだけで **レポートから要約を抽出** できるようになります。
@@ -295,8 +291,3 @@ A: 現在の `DocumentSummarizer` では直接的なトーン指定はサポー�
 
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)  
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

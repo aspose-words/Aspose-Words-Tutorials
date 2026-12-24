@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グループ図形を追加
 
 ## 導入
@@ -143,14 +137,3 @@ Word文書にグループ図形を追加するのは、必ずしも複雑な作�
 
 ### ユーザー入力に基づいて図形を動的にグループ化することは可能ですか?
 はい、プロパティとメソッドを適切に調整することで、ユーザー入力に基づいて図形を動的に作成およびグループ化できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

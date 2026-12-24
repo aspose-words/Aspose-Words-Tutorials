@@ -23,10 +23,6 @@ title: Gölgelendirilmiş Dikdörtgenli Word Belgesi Oluşturma – Tam Rehber
 url: /tr/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gölgelendirilmiş Dikdörtgen ile Word Belgesi Oluşturma – Tam Kılavuz
 
 Hiç **Word belgesi oluşturma** ihtiyacınız oldu mu ve düz bir metin sayfasından daha şık bir görünüm istediğiniz oldu mu? Belki bir rapor şablonu ya da bir broşür hazırlıyorsunuz ve basit bir dikdörtgen ile hafif bir gölge işinizi görür. Bu öğreticide tam olarak bunu yapacağız—dikdörtgen şekli ekleme, gölgeyi etkinleştirme ve rengini, bulanıklığını ve ofsetlerini özelleştirme—hepsi C# ve Aspose.Words ile.
@@ -163,8 +159,3 @@ Farklı renkler, bulanıklık yarıçapları ve ofsetlerle deneyler yapın—bel
 - Dosyayı kaydettik, dağıtıma hazır hale getirdik.
 
 Artık herhangi bir Word otomasyon projesine görsel bir dokunuş katmak için sağlam bir temele sahipsiniz. Başka fikirleriniz mi var? Yorum bırakın, sohbeti sürdürelim. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

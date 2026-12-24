@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像
 
 ## 導入
@@ -84,14 +78,3 @@ Aspose.Words は、JPEG、PNG、BMP、GIF など、さまざまな画像形式�
 
 ### Aspose.Words for .NET の無料トライアルを入手するにはどうすればよいですか?  
 無料トライアルは [Aspose ウェブサイト](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

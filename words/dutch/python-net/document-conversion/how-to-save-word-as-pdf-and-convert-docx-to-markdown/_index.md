@@ -36,10 +36,6 @@ title: Hoe Word opslaan als PDF en DOCX converteren naar Markdown
 url: /nl/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Word opslaan als PDF en DOCX converteren naar Markdown
 
 Als je **Word wilt opslaan als PDF** terwijl je hetzelfde DOCX‑bestand naar Markdown converteert, laat deze tutorial je een enkele, herhaalbare workflow zien. Je ziet hoe Aspose.Words for Python corrupte bronbestanden kan verwerken, vergelijkingen kan exporteren als LaTeX, en je fijne controle geeft over zwevende vormen in de PDF‑output.
@@ -201,8 +197,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe LaTeX te exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Word opslaan als PDF in C# – Volledige gids om DOCX naar PDF te converteren met vorm‑export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Hoe LaTeX te exporteren vanuit Word en DOCX naar Markdown te converteren](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

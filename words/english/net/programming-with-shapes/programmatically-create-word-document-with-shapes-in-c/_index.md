@@ -47,10 +47,6 @@ title: Programmatically create Word document with shapes in C#
 url: /net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmatically create Word document with shapes in C#
 
 If you need to **programmatically create Word document** that contains custom graphics, this guide shows you how to do it with Aspose.Words for .NET. You’ll learn to insert a rectangle shape, add additional shapes, group them, and finally write the shapes to Word—all in a few lines of C#.
@@ -165,17 +161,10 @@ When you open `GroupShape.docx` in Microsoft Word, you’ll see a rectangle and 
 | **Different DPI or page size** | Explicitly set `builder.PageSetup.PaperSize` before inserting shapes to avoid unexpected scaling. |
 | **Need to position shapes precisely** | Use `builder.MoveTo` to move the insertion point, then set `groupShape.Left` and `groupShape.Top` properties (values are in points). |
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document – Insert Rectangle Shape & Shadow in C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Create word document programmatically and group shapes in C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programmatically create a Word document with a group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

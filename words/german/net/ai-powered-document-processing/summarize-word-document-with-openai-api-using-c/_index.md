@@ -52,10 +52,6 @@ title: Word-Dokument mit OpenAI‑API in C# zusammenfassen
 url: /de/net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument mit OpenAI API in C# zusammenfassen
 
 If you need to **summarize word document** content programmatically, this guide shows you exactly how. By loading a Word file C# and calling the OpenAI service, you can generate concise summaries in seconds. The solution works with the official OpenAI API and the popular GroupDocs Viewer SDK, so you get reliable results without building a custom language model.
@@ -264,8 +260,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Wie man Word-Dokument mit KI-Anbietern in C# zusammenfasst](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
 - [Word-Dokument in C# zusammenfassen – Schritt‑für‑Schritt‑Anleitung mit KI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

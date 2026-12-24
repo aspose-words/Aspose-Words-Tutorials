@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้ารหัสเอกสารด้วยรหัสผ่าน
 
 ## การแนะนำ
@@ -112,14 +106,3 @@ doc.Save(dataDir + "WorkingWithDocSaveOptions.EncryptDocumentWithPassword.docx",
 
 ### การเข้ารหัสที่ Aspose.Words ให้ไว้สำหรับ .NET มีความปลอดภัยเพียงใด
 Aspose.Words สำหรับ .NET ใช้มาตรฐานการเข้ารหัสที่แข็งแกร่ง ช่วยให้มั่นใจได้ว่าเอกสารของคุณได้รับการปกป้องอย่างดี
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

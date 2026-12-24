@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ooxmlsaveoptionsによるワードプロセッシング
 
 Aspose.Words for .NETのOOXMLSaveOptionsを使用したWords処理に関するチュートリアルでは、ドキュメント内のOOXML保存オプションを操作するための手順を段階的に説明します。これらのチュートリアルでは、後方互換性、画像圧縮、埋め込みフォントの処理など、バックアップ設定をカスタマイズする手順を詳しく説明します。これらのオプションを使用して、特定のニーズに合わせて最適化された正確なバックアップ結果を得る方法を習得できます。
@@ -29,14 +23,3 @@ Aspose.Words for .NETのOOXMLSaveOptionsを使用したWords処理に関する�
 | [最終保存時刻プロパティの更新](./update-last-saved-time-property/) Aspose.Words for .NET を使用して、Word 文書の最終保存日時プロパティを更新する方法を学びましょう。詳細なステップバイステップガイドをご覧ください。 |
 | [従来の制御文字を保持する](./keep-legacy-control-chars/) このステップバイステップ ガイドでは、Aspose.Words for .NET を使用して Word 文書内の従来の制御文字を保持する方法について説明します。 |
 | [圧縮レベルの設定](./set-compression-level/) Aspose.Words for .NET を使用して Word 文書の圧縮レベルを設定する方法を学びましょう。ステップバイステップのガイドに従って、ドキュメントの保存とパフォーマンスを最適化しましょう。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

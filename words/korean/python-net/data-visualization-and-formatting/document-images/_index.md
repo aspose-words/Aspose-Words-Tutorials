@@ -7,12 +7,7 @@ weight: 11
 url: /ko/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 리치 미디어 이미지로 문서 효과 강화
-
 
 ## 소개
 
@@ -168,9 +163,3 @@ Aspose.Words는 PDF, DOCX, HTML 등 다양한 형식으로 문서를 내보내�
 ### 문서의 파일 크기가 너무 커지지 않도록 하려면 어떻게 해야 하나요?
 
 파일 크기를 관리하려면 웹용 이미지를 최적화하고 문서를 저장할 때 적절한 압축 설정을 사용하는 것이 좋습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

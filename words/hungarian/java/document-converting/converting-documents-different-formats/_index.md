@@ -10,12 +10,6 @@ url: /hu/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése PDF‑ként és dokumentumok konvertálása különböző formátumokba
 
 ## Bevezetés a dokumentumok különböző formátumokba konvertálásához
@@ -127,14 +121,6 @@ A: Mindkettő ugyanazt a `save` metódust használja; a különbség csak szeman
 A: Állítsa be a `HtmlSaveOptions`‑t `ExportCssClassNames = true` értékkel a `save` hívása előtt.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -50,10 +50,6 @@ title: Αποθήκευση του Word ως markdown – Εξαγωγή μαθ�
 url: /el/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως Markdown – Εξαγωγή Μαθηματικών σε LaTeX με Java
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε το Word ως markdown** αλλά ανησυχείτε ότι οι εξισώσεις σας θα μετατραπούν σε ακατάληπτο μπερδεμένο κείμενο; Δεν είστε μόνοι. Σε αυτόν τον οδηγό θα σας δείξουμε **πώς να εξάγετε μαθηματικά** από ένα αρχείο `.docx` απευθείας σε LaTeX, ενώ το υπόλοιπο του εγγράφου γίνεται καθαρό Markdown.
@@ -227,8 +223,3 @@ public class MathToLatexMarkdown {
 - [Πώς να εξάγετε LaTeX από το Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Μετατροπή docx σε markdown – Εξαγωγή εξισώσεων μαθηματικών σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Πώς να μετατρέψετε το Word σε PDF χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

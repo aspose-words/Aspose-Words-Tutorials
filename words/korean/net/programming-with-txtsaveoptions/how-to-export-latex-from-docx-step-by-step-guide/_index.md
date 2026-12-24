@@ -24,10 +24,6 @@ title: DOCX에서 LaTeX 내보내는 방법 – 단계별 가이드
 url: /ko/net/programming-with-txtsaveoptions/how-to-export-latex-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에서 LaTeX 내보내기 – 완전한 C# 가이드
 
 Word 문서에서 **LaTeX 내보내기** 방법을 고민해 본 적 있나요? 혼자만 그런 것이 아닙니다. 많은 개발자들이 *.docx* 파일에서 수식을 추출해 일반 텍스트 파이프라인에 넣어야 하는데, 일반적인 복사‑붙여넣기 방식은 금세 악몽이 됩니다.
@@ -171,8 +167,3 @@ txtSaveOptions.OfficeMathExportMode = OfficeMathExportMode.Text;
 - Aspose.Words의 **MailMerge** 기능을 살펴보고, 많은 DOCX 파일을 프로그래밍 방식으로 생성한 뒤 여기서 소개한 방법으로 일괄 변환해 보세요.
 
 추가 질문이 있나요? 댓글을 남기고, 실험해 보며 LaTeX 흐름을 즐기세요! 코딩 즐겁게 하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Aspose.Words를 사용하여 Word를 PDF로 저장하기 – 완전한 Ja
 url: /ko/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF – Complete Java Guide
 
 Java 애플리케이션에서 **Word를 PDF로 저장**해야 하는데 어떤 라이브러리를 믿어야 할지 고민되셨나요? 혼자가 아닙니다. 많은 개발자들이 레이아웃을 유지하면서 DOCX 파일을 변환하는 데 어려움을 겪고 있습니다. 특히 떠다니는 도형이 포함된 경우에는 더욱 그렇습니다.  
@@ -244,17 +240,10 @@ public class PdfFloatingShapeTagDemo {
 
 Run
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

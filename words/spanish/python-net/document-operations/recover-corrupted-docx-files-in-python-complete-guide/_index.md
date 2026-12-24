@@ -62,10 +62,6 @@ title: Recuperar archivos DOCX corruptos en Python – Guía completa
 url: /es/python/document-operations/recover-corrupted-docx-files-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar archivos DOCX corruptos en Python – Guía completa
 
 ¿Necesitas **recuperar archivos DOCX corruptos** sin que se lance una excepción? No estás solo: muchos desarrolladores se topan con un problema cuando un documento de Word se daña durante la transferencia o la edición. Afortunadamente, Aspose.Words for Python ofrece un modo de recuperación incorporado que te permite **abrir DOCX corruptos** y seguir trabajando con el contenido. En esta guía paso a paso repasaremos el código exacto que necesitas para **cargar docx con recuperación**, explicaremos por qué cada configuración es importante y te mostraremos cómo verificar que el documento se haya cargado correctamente.
@@ -292,8 +288,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Recuperar DOCX corrupto – Abrir y cargar documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recuperar DOCX corrupto y convertir Word a Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [cómo recuperar docx – establecer modo de recuperación y abrir archivos Word corruptos](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

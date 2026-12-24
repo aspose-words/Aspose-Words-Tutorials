@@ -25,10 +25,6 @@ title: Cách xuất LaTeX từ Word – Hướng dẫn C# chi tiết từng bư�
 url: /vi/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất LaTeX từ Word – Hướng dẫn đầy đủ bằng C#
 
 Bạn đã bao giờ tự hỏi **cách xuất LaTeX từ Word** mà không cần sao chép từng phương trình một không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần mã LaTeX gốc cho các phương trình được nhúng trong tệp `.docx`. Tin tốt? Chỉ với vài dòng C# và thư viện Aspose.Words, bạn có thể chuyển Word sang TXT và tự động trích xuất LaTeX.
@@ -217,8 +213,3 @@ Chúng ta đã đề cập đến **cách xuất latex** từ tài liệu Word b
 Sẵn sàng cho thử thách tiếp theo? Hãy thử chuyển đổi toàn bộ thư mục các bài báo nghiên cứu, hoặc mở rộng mã để tạo một báo cáo LaTeX đầy đủ bao gồm cả văn bản và phương trình. Không có giới hạn, và giờ bạn đã có một công cụ đáng tin cậy trong bộ công cụ của mình.
 
 Chúc lập trình vui vẻ, và mong các xuất LaTeX của bạn không có lỗi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

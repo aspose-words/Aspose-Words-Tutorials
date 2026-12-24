@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 각주와 미주 사용
-
 
 이 튜토리얼에서는 Aspose.Words for Java에서 각주와 미주를 사용하는 방법을 안내합니다. 각주와 미주는 문서 서식의 필수 요소로, 인용, 참고 문헌 및 추가 정보에 자주 사용됩니다. Aspose.Words for Java는 각주와 미주를 원활하게 사용할 수 있는 강력한 기능을 제공합니다.
 
@@ -134,14 +127,3 @@ public void setEndnoteOptions() throws Exception {
 네, 각주와 미주는 문서에 참고문헌과 추가 정보를 제공하는 데 필수적입니다.
 
 Aspose.Words for Java의 더 많은 기능을 살펴보고 문서 작성 능력을 향상시켜 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

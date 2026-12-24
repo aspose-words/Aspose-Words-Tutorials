@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listaszint megadása
 
 ## Bevezetés
@@ -132,14 +126,3 @@ Igen, egyetlen dokumentumban is keverhet különböző típusú listákat a list
 
 ### Hol találok további dokumentációt az Aspose.Words for .NET-ről?
 Részletes dokumentációt találhat [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

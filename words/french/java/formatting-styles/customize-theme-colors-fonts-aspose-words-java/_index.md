@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personnalisation des couleurs et des polices de thème dans Aspose.Words Java : guide complet
 
 ## Introduction
@@ -182,14 +175,3 @@ Personnaliser les couleurs et les polices des thèmes dans Aspose.Words Java per
 - **Essai gratuit :** Essayez les fonctionnalités avant d'acheter [ici](https://releases.aspose.com/words/java/)
 - **Demande de licence temporaire :** Fonctionnalités de test sans limitations [ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** Obtenez de l'aide et partagez vos idées avec d'autres utilisateurs sur [Forum Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

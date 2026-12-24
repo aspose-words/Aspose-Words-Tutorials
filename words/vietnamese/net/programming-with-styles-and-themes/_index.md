@@ -7,12 +7,6 @@
 "weight": 1410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Themes và Styles trong Word Document
 
 Hướng dẫn Aspose.Words for .NET về cách sử dụng chủ đề và kiểu trong tài liệu Word cung cấp một nguồn tài nguyên tuyệt vời để học cách làm việc với các kiểu và chủ đề trong tài liệu Word. Các hướng dẫn chi tiết này sẽ hướng dẫn bạn từng bước qua nhiều khía cạnh khác nhau như tạo, áp dụng và sửa đổi kiểu, cũng như sử dụng các chủ đề được xác định trước. Bạn cũng sẽ học cách tùy chỉnh kiểu và chủ đề bằng cách sửa đổi các thuộc tính như phông chữ, kích thước, màu sắc, đường viền và nhiều hơn nữa.
@@ -29,14 +23,3 @@ Cho dù bạn là người mới bắt đầu hay là một nhà phát triển g
 | [Nhận Thuộc Tính Chủ Đề Tài Liệu Trong Word](./get-theme-properties/) Khám phá cách truy cập và quản lý các thuộc tính chủ đề tài liệu trong Word bằng Aspose.Words cho .NET. Tìm hiểu cách lấy phông chữ và màu sắc với hướng dẫn của chúng tôi. |
 | [Thiết lập Thuộc tính Chủ đề trong Tài liệu Word](./set-theme-properties/) | Tìm hiểu cách thiết lập thuộc tính chủ đề trong tài liệu Word bằng Aspose.Words cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để tùy chỉnh phông chữ và màu sắc dễ dàng. |
 | [Chèn Bộ phân cách kiểu tài liệu trong Word](./insert-style-separator/) | Tìm hiểu cách chèn dấu phân cách kiểu tài liệu trong Word bằng Aspose.Words cho .NET. Hướng dẫn này cung cấp hướng dẫn và mẹo để quản lý kiểu tài liệu. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

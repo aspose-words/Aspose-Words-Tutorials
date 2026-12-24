@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni stili di documento in Word
 
 ## Introduzione
@@ -124,14 +118,3 @@ Sì, puoi accedere e manipolare gli stili nei documenti esistenti e in quelli ap
 
 ### Dove posso trovare altre risorse su Aspose.Words per .NET?
 Puoi esplorare di più [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

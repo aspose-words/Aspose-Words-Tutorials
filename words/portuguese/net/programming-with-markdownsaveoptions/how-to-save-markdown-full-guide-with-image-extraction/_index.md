@@ -22,10 +22,6 @@ title: Como salvar Markdown – Guia completo com extração de imagens
 url: /pt/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar Markdown – Guia Completo em C#
 
 Já se perguntou **como salvar markdown** mantendo todas as imagens incorporadas intactas? Você não está sozinho. Muitos desenvolvedores esbarram em um problema quando sua biblioteca coloca imagens em uma pasta aleatória ou, pior, as deixa de fora completamente. A boa notícia? Com algumas linhas de C# e Aspose.Words você pode exportar um documento para markdown, extrair cada imagem e controlar exatamente onde cada arquivo será salvo.
@@ -243,8 +239,3 @@ Teste, ajuste a lógica de pastas para se adequar ao seu projeto e deixe a saíd
 --- 
 
 ![how to save markdown example](/assets/how-to-save-markdown.png "how to save markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

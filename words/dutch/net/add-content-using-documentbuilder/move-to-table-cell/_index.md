@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verplaatsen naar tabelcel in Word-document
 
 ## Invoering
@@ -103,16 +97,3 @@ Ja, `DocumentBuilder` Hiermee kunt u afbeeldingen, tabellen en andere elementen 
 
 ### Hoe sla ik het gewijzigde document op?
 Gebruik de `Save` methode van de `Document` klasse om uw wijzigingen op te slaan. Bijvoorbeeld: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

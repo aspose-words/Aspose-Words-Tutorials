@@ -56,10 +56,6 @@ title: C# ile bir Word belgesine ActiveX denetimlerini nasıl eklenir?
 url: /tr/java/document-manipulation/how-to-add-activex-controls-to-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile bir Word belgesine ActiveX denetimleri ekleme
 
 Microsoft Word dosyasına **ActiveX ekleme** ihtiyacınız varsa, bu rehber tam adımları gösterir. ActiveX denetimi nasıl eklenir, bir komut düğmesi nasıl eklenir ve IDE'den çıkmadan **belgeyi docx olarak kaydet** nasıl yapılır göreceksiniz.
@@ -233,17 +229,10 @@ Artık C# kullanarak bir Word belgesine **ActiveX ekleme** denetimlerini nasıl 
 
 Kodla denemeler yapmaktan, kendi iş akışınıza uyarlamaktan ve sonuçları yorumlarda paylaşmaktan çekinmeyin!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
 - [How to add an ActiveX control word in Word with C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [How to add a command button programmatically in a Word document](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

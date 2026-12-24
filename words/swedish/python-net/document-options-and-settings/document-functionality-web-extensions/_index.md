@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utöka dokumentfunktionalitet med webbtillägg
-
 
 ## Introduktion
 
@@ -122,14 +115,3 @@ Aspose.Words stöder olika format för att spara dokument, inklusive DOCX, PDF, 
 ### Finns det ett sätt att optimera prestandan för webbtillägg?
 
 För att optimera prestandan för webbtillägg, minimera externa förfrågningar, använd asynkron inläsning och utför noggranna tester på olika webbläsare och enheter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

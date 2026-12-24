@@ -25,10 +25,6 @@ title: Manejar fuentes faltantes en C# con Aspose.Words – Guía completa
 url: /es/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manejar fuentes faltantes en C# con Aspose.Words – Guía completa
 
 ¿Alguna vez necesitaste **manejar fuentes faltantes** al cargar un documento Word en C# y te preguntaste por qué la salida se ve extraña? No eres el único. Cuando un archivo fuente hace referencia a una fuente que no está instalada en la máquina, Aspose.Words sustituye silenciosamente otra, lo que puede romper tu diseño o identidad de marca.  
@@ -225,8 +221,3 @@ Ahora sabes **cómo manejar fuentes faltantes** en C# usando Aspose.Words. Al co
 A partir de aquí podrías explorar **incrustar fuentes faltantes** (`FontSettings.SubstitutionSettings`) o **descargarlas automáticamente desde un servidor corporativo de fuentes**—ambas son extensiones naturales del patrón que acabamos de construir.
 
 ¿Tienes más preguntas sobre **advertencias de fuentes en Aspose.Words**, **LoadOptions en C#**, o **carga de documentos con fuentes faltantes**? ¡Deja un comentario y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

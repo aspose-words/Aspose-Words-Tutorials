@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การผสานจดหมายด้วยแหล่งข้อมูลที่กำหนดเองใน Aspose.Words สำหรับ Java
 
 ## การแนะนำ
@@ -260,13 +253,3 @@ class EmployeeMailMergeDataSource implements IMailMergeDataSource {
    - มันเป็นการนำไปปฏิบัติ `IMailMergeDataSource` ช่วยให้คุณสามารถใช้ Java objects แบบกำหนดเองสำหรับการผสานจดหมายใน Aspose.Words ได้
 2. **ฉันจะจัดการโครงสร้างข้อมูลที่ซ้อนกันในการผสานจดหมายได้อย่างไร**
    - ใช้ `getChildDataSource` วิธีการในคลาสแหล่งข้อมูลของคุณในการจัดการความสัมพันธ์แบบลำดับชั้นอย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

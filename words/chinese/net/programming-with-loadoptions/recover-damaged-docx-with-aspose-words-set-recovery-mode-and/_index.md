@@ -21,10 +21,6 @@ title: 使用 Aspose.Words 恢复损坏的 docx – 设置恢复模式和加载�
 url: /zh/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 恢复损坏的 docx – Aspose.Words 恢复模式完整指南
 
 是否曾遇到无法打开的 **恢复损坏的 docx** 文件？你并不是唯一的——损坏的 Word 文档比我们想象的更常出现，尤其是在突发关机或网络故障后。好消息是？使用 Aspose.Words，你可以在几行 C# 代码中 **恢复损坏的 docx** 文件，瞬间重新编辑。
@@ -193,8 +189,3 @@ Recovered file saved to: C:\Docs\output_recovered.docx
 ---
 
 ![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

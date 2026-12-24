@@ -36,10 +36,6 @@ title: Πώς να μετατρέψετε το docx σε markdown σε Java με
 url: /el/java/document-conversion-and-export/how-to-convert-docx-to-markdown-in-java-with-table-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε docx σε markdown σε Java με υποστήριξη πινάκων
 
 Αν χρειάζεστε να **μετατρέψετε docx σε markdown** γρήγορα, αυτός ο οδηγός σας παρουσιάζει μια πλήρη λύση χρησιμοποιώντας το Aspose.Words for Java. Θα μάθετε πώς να **αποθηκεύσετε το Word ως markdown**, να διατηρήσετε τους πίνακες εξάγοντάς τους ως HTML, και να δημιουργήσετε ένα καθαρό αρχείο `.md` έτοιμο για γεννήτριες στατικών ιστοσελίδων ή αγωγούς τεκμηρίωσης.
@@ -232,8 +228,3 @@ public class DocxToMarkdown {
 - [Εξαγωγή και αποθήκευση εικόνων Word – Μετατροπή DOCX σε Markdown χρησιμοποιώντας το Aspose.Words for Java API](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Μετατροπή DOCX σε Markdown με Aspose.Words for Java – Αποθήκευση DOCX ως Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
 - [Αποθήκευση Word ως Markdown – Εξαγωγή πινάκων σε HTML με Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

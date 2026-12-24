@@ -52,10 +52,6 @@ title: JavaでWordの図形をグループ化する – 完全ステップバイ
 url: /ja/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWordの図形をグループ化 – 完全ステップバイステップガイド
 
 Javaを使用して**Wordで図形をグループ化**する必要がある場合、このガイドが役立ちます。レポートジェネレータや動的テンプレートエンジンを構築している場合でも、図形をグループ化することで文書が洗練され、関連するグラフィックが一緒に保たれます。
@@ -269,8 +265,3 @@ groupShape.setTop(200);
 - [Aspose.Words for Java でのドキュメント図形の使用](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Java で Word 文書を作成 – 影効果付き矩形形状の追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java での図形のレンダリング](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

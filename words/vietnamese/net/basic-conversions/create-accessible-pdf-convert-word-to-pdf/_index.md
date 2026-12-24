@@ -25,10 +25,6 @@ title: Create Accessible PDF – Convert Word to PDF
 url: /vi/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Có Thể Truy Cập – Chuyển Word sang PDF với Aspose.Words
 
 Bạn đã bao giờ cần **tạo PDF có thể truy cập** từ một tệp Word nhưng không chắc các cài đặt nào đảm bảo tuân thủ? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi phát hiện rằng việc xuất PDF thông thường thường bỏ qua siêu dữ liệu truy cập mà các trình đọc màn hình dựa vào.  
@@ -232,8 +228,3 @@ Chạy nó, mở PDF đã tạo, và bạn sẽ thấy một tài liệu đã đ
 ## Kết Luận
 
 Chúng ta vừa **tạo PDF có thể truy cập** từ nguồn Word, bao gồm mọi thứ từ việc tải `.docx` (tức là **convert docx to pdf**) đến cấu hình tuân thủ PDF/UA‑2, và cuối cùng **save document as pdf**. Cùng một mẫu này hoạt động cho bất kỳ dự án .NET nào cần **convert word to pdf
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

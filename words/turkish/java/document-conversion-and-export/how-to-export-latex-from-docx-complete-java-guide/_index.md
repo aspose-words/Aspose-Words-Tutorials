@@ -24,10 +24,6 @@ title: DOCX'ten LaTeX Nasıl Dışa Aktarılır – Tam Java Rehberi
 url: /tr/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten LaTeX Dışa Aktarma – Tam Java Rehberi
 
 Hiç **how to export latex**'i bir Word belgesinden güzel denklemleri kaybetmeden dışa aktarmayı merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler, makaleler, slaytlar veya bilimsel bloglar için LaTeX'e ihtiyaç duyduklarında sürekli bu soruna takılıyorlar. İyi haber? Aspose.Words for Java ile bir DOCX'i, her Office Math nesnesinin LaTeX kodu olarak render edildiği düz metin dosyasına dönüştürebilirsiniz. Bu öğreticide ayrıca **convert docx to txt**'i gösterecek, **how to save txt**'i açıklayacak ve **how to export equations**'i kapsayacağız, böylece hazır‑kopyalanabilir bir LaTeX snippet'ı elde edeceksiniz.
@@ -171,8 +167,3 @@ Artık bir Word belgesinden **how to export latex**'i, **convert docx to txt**'i
 Sonraki adımda, iş akışını genişletmeyi düşünün: oluşturulan LaTeX'i daha büyük bir `.tex` şablonuna yerleştirin, dosyayı `$` sınırlayıcılarını `\begin{equation}` bloklarıyla değiştirecek şekilde sonradan işleyin veya dönüşümü otomatik rapor üretimi için bir CI pipeline'ına entegre edin. Başka dışa aktarma formatları (Markdown veya HTML gibi) hakkında meraklıysanız, Aspose.Words benzer seçenekler sunar—sadece kaydetme formatını değiştirin ve dışa aktarma modunu ayarlayın.
 
 Kodlamaktan keyif alın, ve denklemleriniz her zaman LaTeX'te mükemmel render olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

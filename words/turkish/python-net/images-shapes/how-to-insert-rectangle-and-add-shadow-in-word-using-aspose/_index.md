@@ -53,10 +53,6 @@ title: Aspose kullanarak Word'de dikdörtgen ekleme ve gölge ekleme
 url: /tr/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de Aspose Kullanarak Dikdörtgen Ekleme ve Gölge Ekleme
 
 Hiç **how to insert rectangle** bir Word dosyasına UI'ı açmadan eklemenin nasıl olduğunu merak ettiniz mi? Tek değilsiniz. Birçok geliştirici, raporlar, faturalar veya sertifikaları anında oluşturmak zorunda ve basit bir dikdörtgeni hoş bir gölgeyle çizmek, çıktının daha profesyonel görünmesini sağlar. Bu öğreticide, bir Word belgesi oluşturma, bir dikdörtgen şekli ekleme ve Aspose.Words for Python kullanarak gerçekçi bir gölge uygulama adımlarını adım adım göstereceğiz.
@@ -224,12 +220,6 @@ Bu betiği çalıştırdığınızda, daha önce tartıştığımız aynı belge
 
 **Q: Does this work on Linux?**
 
-
 ## What Should You Learn Next?
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

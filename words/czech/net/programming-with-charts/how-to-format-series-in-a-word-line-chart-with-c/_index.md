@@ -36,10 +36,6 @@ title: Jak formátovat řady v čárovém grafu ve Wordu pomocí C#
 url: /cs/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak formátovat řady v čárovém grafu Wordu pomocí C#
 
 Pokud potřebujete **formátovat řady** v čárovém grafu Wordu, tento návod vám poskytne kompletní, připravené řešení. Uvidíte, jak **vytvořit dokument Word**, **vložit čárový graf** a **použít vlastní číselný formát** na hodnoty osy Y – vše pomocí Aspose.Words pro .NET.
@@ -180,8 +176,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

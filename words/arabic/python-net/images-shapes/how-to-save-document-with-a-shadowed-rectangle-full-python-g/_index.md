@@ -30,10 +30,6 @@ title: كيفية حفظ المستند مع مستطيل مُظلَّل – د�
 url: /ar/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المستند مع مستطيل مظلل – دليل بايثون كامل
 
 هل تساءلت يومًا **كيفية حفظ المستند** الذي يحتوي على مستطيل مظلل بشكل جميل؟ ربما تقوم بإنشاء مولد تقارير وتحتاج إلى تلك اللمسة البصرية الإضافية—​أنت لست وحدك. في هذا الدرس سنستعرض **كيفية إضافة الظل** إلى شكل، **كيفية إنشاء مستطيل**، **كيفية تطبيق الظل**، وأخيرًا **كيفية ضبط الشفافية** قبل أن **نحفظ المستند** فعليًا.
@@ -205,8 +201,3 @@ print(f"Document saved successfully at: {output_file}")
 
 - [كيفية حفظ Markdown من Word – دليل بايثون كامل](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [كيفية إضافة الظل في C# – دليل برمجة كامل](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

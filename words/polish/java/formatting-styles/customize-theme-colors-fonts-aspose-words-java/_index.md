@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dostosowywanie kolorów i czcionek motywu w Aspose.Words Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -182,14 +175,3 @@ Dostosowywanie kolorów i czcionek motywu w Aspose.Words Java pozwala programist
 - **Bezpłatna wersja próbna:** Wypróbuj funkcje przed zakupem [Tutaj](https://releases.aspose.com/words/java/)
 - **Wniosek o licencję tymczasową:** Testuj funkcje bez ograniczeń [Tutaj](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** Uzyskaj pomoc i podziel się swoimi spostrzeżeniami z innymi użytkownikami na stronie [Forum Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

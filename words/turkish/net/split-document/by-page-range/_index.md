@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesini Sayfa Aralığına Göre Böl
 
 ## giriiş
@@ -98,15 +92,3 @@ Evet, ancak her sayfa veya aralık için birden fazla çıkarma işlemi gerçekl
 ### Aspose.Words for .NET DOCX dışında başka formatları da destekliyor mu?
 
 Kesinlikle! Aspose.Words for .NET, DOC, PDF, HTML ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

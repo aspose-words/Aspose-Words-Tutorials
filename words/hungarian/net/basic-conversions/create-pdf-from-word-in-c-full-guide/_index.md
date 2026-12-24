@@ -24,10 +24,6 @@ title: PDF létrehozása Wordből C#‑ban – Teljes útmutató
 url: /hu/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása Wordből C#-ban – Teljes útmutató
 
 Valaha is szükséged volt **PDF létrehozására Wordből**, de nem tudtad, melyik API hívás teszi ezt meg? Nem vagy egyedül – a fejlesztők folyamatosan kérdezik, hogyan lehet egy `.docx`-et tiszta PDF‑vé alakítani anélkül, hogy elveszítenék a elrendezést, különösen, ha lebegő alakzatok is szerepelnek.  
@@ -186,8 +182,3 @@ Ezek mind ugyanazokra az alapvető koncepciókra épülnek, amelyeket bemutattun
 **Összegzés**: Csak három sor kóddal – betöltés, konfigurálás, mentés – megbízhatóan **PDF‑t hozhatsz létre Wordből** C#‑ban. Akár jelentéskészítő motor, dokumentumkezelő rendszer vagy egyszerű asztali segédprogram építése a cél, ez a minta szilárd, termelésre kész alapot biztosít. Próbáld ki, finomítsd a beállításokat igényeid szerint, és a PDF konvertálás gyerekjáték lesz.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

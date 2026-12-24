@@ -58,10 +58,6 @@ title: Převod DOCX na PDF v C# – Kompletní průvodce krok za krokem
 url: /cs/net/basic-conversions/convert-docx-to-pdf-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod DOCX na PDF C# – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli, jak **convert docx to pdf c#** provést bez spouštění Microsoft Word? Nejste sami. Mnoho vývojářů potřebuje převést soubor Word na PDF na serveru, v background úloze nebo v CI pipeline a nechtějí zátěž UI‑založené instalace Office.
@@ -300,8 +296,3 @@ Vyzkoušejte to ve svém projektu, dolaďte `PdfSaveOptions` podle svých požad
 
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

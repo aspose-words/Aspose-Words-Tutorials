@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में थीम गुण सेट करें
 
 ## परिचय
@@ -98,14 +92,3 @@ doc.Save("StyledDocument.docx");
 
 ### यदि मुझे कोई समस्या आती है तो क्या सहायता विकल्प उपलब्ध हैं?  
 Aspose एक प्रदान करता है [सहयता मंच](https://forum.aspose.com/c/words/8) जहाँ आप समुदाय और Aspose टीम से सहायता प्राप्त कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: إنشاء PDF قابل للوصول – دليل خطوة بخطوة ل�
 url: /ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول – دليل C# الكامل
 
 هل تساءلت يومًا كيف **إنشاء PDF قابل للوصول** دون قضاء ساعات في دراسة المواصفات؟ لست وحدك. يحتاج العديد من المطورين إلى **جعل PDF قابلًا للوصول** لمستخدمي قارئات الشاشة، ومع ذلك غالبًا ما تبدو واجهات برمجة التطبيقات كمتاهة.  
@@ -221,8 +217,3 @@ namespace AccessiblePdfDemo
 جرّبه، اكسر بعض ملفات PDF، وشاهد مدى السرعة التي يمكنك بها جعلها تجتاز فحوصات PDF/UA. إذا واجهت عائقًا، فإن رسائل الأخطاء من `PdfValidator` عادةً ما تكون واضحة جدًا—اتبع الإرشادات وستعود إلى المسار الصحيح.
 
 **هل أنت مستعد للارتقاء بسلسلة مستنداتك؟** اترك تعليقًا بحالتك الاستخدامية، أو شارك مقطعًا من PDF صعب تحاول جعله قابلًا للوصول. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

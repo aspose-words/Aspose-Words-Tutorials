@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Bảng Vào Word
 
-
 Microsoft Word là một công cụ xử lý văn bản mạnh mẽ cho phép người dùng tạo và định dạng tài liệu dễ dàng. Bảng là một tính năng cơ bản của tài liệu Word, cho phép người dùng sắp xếp và trình bày dữ liệu theo cách có cấu trúc. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình thêm bảng trong Word bằng thư viện Aspose.Words for Java. Aspose.Words là một API Java mạnh mẽ cung cấp nhiều chức năng khác nhau để xử lý tài liệu, khiến nó trở thành lựa chọn tuyệt vời cho các nhà phát triển. Hãy bắt đầu với hướng dẫn này và khám phá cách thêm bảng trong Word một cách hiệu quả.
-
 
 ## Bước 1: Thiết lập môi trường phát triển
 
@@ -114,13 +106,3 @@ Có, Aspose.Words cho phép bạn áp dụng nhiều tùy chọn định dạng 
 ### Câu hỏi 5: Aspose.Words được cập nhật thường xuyên như thế nào?
 
 Aspose.Words thường xuyên nhận được các bản cập nhật và cải tiến để đảm bảo khả năng tương thích với các phiên bản mới nhất của Microsoft Word và Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

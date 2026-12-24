@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szakasztörések eltávolítása a Word dokumentumban
 
 ## Bevezetés
@@ -115,14 +109,3 @@ Természetesen! Létrehozhatsz egy szkriptet, amely több dokumentumon keresztü
 Általában nem. A módosítások után azonban mindig ellenőrizze a dokumentumot, hogy megbizonyosodjon a formázás épségéről.
 
 ### Minta forráskód a szakasztörések eltávolításához az Aspose.Words for .NET használatával
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

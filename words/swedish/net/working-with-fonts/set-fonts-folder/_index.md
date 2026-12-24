@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange teckensnittsmapp
 
 ## Introduktion
@@ -106,14 +100,3 @@ Ja, Aspose.Words stöder .NET Core tillsammans med .NET Framework.
 
 ### Var kan jag få stöd om jag stöter på problem?
 Du kan få stöd från [Aspose.Words supportforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

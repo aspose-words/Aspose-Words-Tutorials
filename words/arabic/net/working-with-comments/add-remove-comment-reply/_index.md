@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إزالة التعليق الرد
 
 ## مقدمة
@@ -102,14 +96,3 @@ doc.Save(dataDir + "WorkingWithComments.AddRemoveCommentReply.docx");
 ### هل يدعم Aspose.Words for .NET ميزات أخرى متعلقة بالتعليق؟
 
 نعم، يوفر Aspose.Words لـ .NET دعمًا واسع النطاق للعديد من الميزات المرتبطة بالتعليق، بما في ذلك إضافة تعليقات جديدة، وتعيين خصائص التعليق، والمزيد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中插入面积图 
 
 Aspose.Words for .NET 可轻松向 Word 文档添加动态且美观的图表。本教程演示如何以编程方式将面积图插入 Word 文档。提供的分步指南包括初始化文档、插入面积图、添加包含自定义数据点的数据系列以及保存最终文档。非常适合希望通过图表功能增强文档自动化工作流程的开发人员。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 
 要遵循此示例，请确保您已安装 Aspose.Words for .NET。以下是入门方法：  
@@ -50,12 +38,3 @@ Aspose.Words for .NET 可轻松向 Word 文档添加动态且美观的图表。�
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

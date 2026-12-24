@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comprimeer geen kleine metabestanden
 
 ## Invoering
@@ -111,15 +105,3 @@ Met Aspose.Words voor .NET kunt u nalevingsopties instellen zoals `PdfCompliance
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 
 U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/words/net/), en u kunt de nieuwste versie downloaden [hier](https://releases.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

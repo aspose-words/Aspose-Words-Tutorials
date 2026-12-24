@@ -59,10 +59,6 @@ title: Enregistrer Word au format PDF – Générer un PDF/A‑2U accessible ave
 url: /fr/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Word en PDF – Générer un PDF/A‑2U accessible avec Aspose.Words
 
 Vous avez déjà eu besoin de **save Word as PDF** mais aussi garantir que le fichier résultant respecte les normes d'accessibilité ? Vous n'êtes pas seul—de nombreux développeurs rencontrent ce problème lorsqu'ils découvrent qu'un PDF simple n'est pas suffisant pour les lecteurs d'écran ou l'archivage légal.  
@@ -234,8 +230,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Créer un PDF accessible à partir de Word – Guide complet](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

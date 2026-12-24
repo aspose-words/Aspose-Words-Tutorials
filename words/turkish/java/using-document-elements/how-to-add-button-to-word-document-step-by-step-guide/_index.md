@@ -45,10 +45,6 @@ title: Word Belgesine Düğme Ekleme – Adım Adım Kılavuz
 url: /tr/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine Düğme Ekleme – Tam Aspose.Words Öğreticisi
 
 Hiç **Word belgesine nasıl düğme eklenir** sorusunu, UI’yı açmadan ve tıklamadan merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir şablonda son kullanıcı tarafından doldurulacak bir “Gönder” düğmesi gibi etkileşimli kontrolleri programlı olarak eklemek zorunda. İyi haber? Aspose.Words for Java ile bunu sadece birkaç satır kodla yapabilirsiniz.
@@ -250,8 +246,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili 
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

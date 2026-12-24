@@ -61,10 +61,6 @@ title: Převést rovnice z Wordu do LaTeXu – Uložit jako .md
 url: /cs/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod rovnic ve Wordu do LaTeXu – Uložení jako .md
 
 Už jste se někdy ptali, jak **convert Word equations to LaTeX** bez ručního kopírování každého vzorce? Nejste v tom sami. V mnoha technických dokumentacích jsou rovnice uloženy uvnitř souboru *.docx*, ale finální výstup má být soubor Markdown s úryvky LaTeX. Dobrá zpráva? Několika řádky Pythonu a Aspose.Words můžete **save Word document as .md**, přičemž knihovna udělá těžkou práci za vás.
@@ -304,8 +300,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

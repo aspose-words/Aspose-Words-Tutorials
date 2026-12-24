@@ -57,10 +57,6 @@ title: สร้างเอกสาร Word ว่างและแทรก�
 url: /th/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ว่างและแทรกการควบคุมข้อความธรรมดา
 
 หากคุณต้องการ **สร้างเอกสาร Word ว่าง** อย่างโปรแกรมมิ่ง คู่มือนี้จะแสดงวิธีทำด้วย C# คุณจะได้เรียนรู้การ **แทรกการควบคุมข้อความธรรมดา**, **ตั้งค่าข้อความตัวแทน**, **เพิ่มชื่อ placeholder**, และสุดท้าย **บันทึกเอกสารเป็น docx** ขั้นตอนทั้งหมดเป็นอิสระเต็มที่ ดังนั้นคุณสามารถคัดลอกโค้ดไปใส่ในโปรเจกต์ .NET ใดก็ได้และรันได้ทันที
@@ -237,8 +233,3 @@ namespace WordSdtExample
 - [แทรกฟิลด์ฟอร์มข้อความในเอกสาร Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [สร้างเอกสาร Word พร้อมตารางโดยใช้ Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [สร้างเอกสาร Word พร้อมส่วนหัวและส่วนท้ายโดยใช้ Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

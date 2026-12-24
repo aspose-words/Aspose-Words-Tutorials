@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentthema's aanpassen
-
 
 ## Invoering
 
@@ -131,14 +124,3 @@ Aspose.Words voor Java biedt een set vooraf gedefinieerde thema's die u als uitg
 Door documentthema's aan te passen met Aspose.Words voor Java kunt u visueel aantrekkelijke en consistente documenten maken in uw Java-applicaties. In deze handleiding hebben we de basisprincipes van thema-aanpassing behandeld, inclusief het wijzigen van kleuren en lettertypen. Door de gegeven voorbeelden en best practices te volgen, kunt u de kunst van het aanpassen van documentthema's onder de knie krijgen.
 
 Nu je de kennis en code tot je beschikking hebt, kun je je Java-documentverwerkingsmogelijkheden verbeteren met Aspose.Words. Creëer verbluffende documenten die opvallen en indruk maken op je gebruikers.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

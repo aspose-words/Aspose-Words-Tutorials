@@ -53,10 +53,6 @@ title: วิธีทำงานกับรูปทรงกำหนดเ�
 url: /th/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการทำงานกับ custom shapes word ใน C#
 
 หากคุณต้องการทำงานกับ custom shapes word ในไฟล์ .docx คำแนะนำนี้จะแสดงกระบวนการทั้งหมด คุณจะได้เรียนรู้วิธีแทรกรูปสี่เหลี่ยมผืนผ้า, จัดกลุ่มหลายรูป, และซ่อนรูป word ด้วย Aspose.Words for .NET
@@ -273,8 +269,3 @@ namespace CustomShapesWordDemo
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create rectangle shape and group multiple shapes in C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [How to group shapes in Word using C# and Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

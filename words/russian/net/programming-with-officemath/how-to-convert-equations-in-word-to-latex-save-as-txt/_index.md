@@ -25,10 +25,6 @@ title: Как преобразовать уравнения в Word в LaTeX �
 url: /ru/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать уравнения в Word в LaTeX – Сохранить как TXT
 
 Конвертировать уравнения из документа Word в разметку LaTeX — распространённая необходимость для разработчиков, работающих с научными статьями, e‑learning материалами или любыми процессами, связывающими Microsoft Office и LaTeX. Когда‑нибудь сталкивались с копированием сложного блока Office Math и получали искажённые символы? Вы не одиноки.  
@@ -202,8 +198,3 @@ class EquationConverter
 Отсюда вы можете захотеть исследовать **как экспортировать математику** в другие форматы (HTML, Markdown) или автоматизировать **сохранение docx как txt** для больших корпусов научных статей. Тот же шаблон — загрузить, настроить, сохранить — применим везде, так что экспериментируйте.  
 
 Есть другие сценарии, которые вас интересуют? Оставьте комментарий или напишите мне на GitHub. Счастливой конвертации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Skapa ett tomt Word‑dokument och lägg till en rektangel.
 url: /sv/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett tomt Word-dokument och lägg till en rektangelform
 
 Om du behöver **skapa ett tomt Word-dokument**, visar den här guiden hur du gör det med Aspose.Words för .NET. Du får också lära dig **hur du infogar en form**—specifikt en rektangel—och **döljer form i Word** så att den inte påverkar layouten.
@@ -196,8 +192,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Skapa Word-dokument – Hur man lägger till rektangelform och skugga](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Skapa gruppform i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Skapa ett tomt Word-dokument med en dold ellipsform – Fullständig C#‑guide](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

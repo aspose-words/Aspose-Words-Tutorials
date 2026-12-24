@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw wykres bąbelkowy do dokumentu Word
 
 ## Wstęp
@@ -114,14 +108,3 @@ Możesz otrzymać bezpłatną wersję próbną [strona internetowa](https://rele
 ### Gdzie mogę znaleźć więcej samouczków i pomocy dotyczącej Aspose.Words dla platformy .NET?
 
 Aby uzyskać więcej samouczków i pomocy, odwiedź stronę [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

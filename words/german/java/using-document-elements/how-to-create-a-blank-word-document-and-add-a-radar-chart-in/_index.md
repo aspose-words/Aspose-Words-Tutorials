@@ -63,10 +63,6 @@ title: Wie man ein leeres Word‑Dokument erstellt und ein Radar‑Diagramm in C
 url: /de/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein leeres Word‑Dokument erstellt und ein Radar‑Diagramm in C# hinzufügt
 
 Wenn Sie ein **leeres Word‑Dokument erstellen** und ein Radar‑ (radiales) Diagramm einbetten möchten, liefert dieses Tutorial eine sofort einsatzbereite Lösung. Sie sehen, wie Sie Aspose.Words .NET verwenden, um die Datei zu erzeugen, das Diagramm einzufügen und das Ergebnis zu speichern – alles in wenigen prägnanten Schritten.
@@ -270,8 +266,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Spalten‑Diagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-column-chart/)
 - [Streudiagramm in Word mit Aspose.Words für .NET erstellen](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Blasendiagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

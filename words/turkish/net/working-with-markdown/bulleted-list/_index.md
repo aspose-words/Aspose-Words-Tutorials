@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Madde işaretli liste
 
 ## giriiş
@@ -105,14 +99,3 @@ builder.ListFormat.ListOutdent(); // Ana liste düzeyine dön
 
 ### Çok sütunlu madde işaretli liste nasıl oluşturabilirim?
    Her hücresi ayrı madde işaretli liste içeren çok sütunlu listeler oluşturmak için tablo biçimlendirmesini kullanabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

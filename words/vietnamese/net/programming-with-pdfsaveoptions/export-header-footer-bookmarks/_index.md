@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Tiêu đề, Chân trang, Dấu trang của Tài liệu Word sang Tài liệu PDF
 
 ## Giới thiệu
@@ -97,14 +91,3 @@ Nếu tài liệu của bạn không có dấu trang, PDF sẽ được tạo m�
 ### Tôi có thể sử dụng phương pháp này cho các loại tài liệu khác như DOCX hoặc RTF không?
 
 Có, Aspose.Words for .NET hỗ trợ nhiều loại tài liệu khác nhau, bao gồm DOCX, RTF và nhiều loại khác.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

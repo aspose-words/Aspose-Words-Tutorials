@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten digitaler Signaturen und Authentizität
 
 ## Einführung in digitale Signaturen
@@ -105,14 +99,3 @@ Aspose.Words unterstützt X.509-Zertifikate, einschließlich PFX-Dateien, die h�
 ### Sind digitale Signaturen rechtsgültig?
 
 Ja, digitale Signaturen sind in vielen Ländern rechtsgültig und werden oft als handschriftlichen Unterschriften gleichwertig angesehen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

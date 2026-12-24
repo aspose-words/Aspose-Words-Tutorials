@@ -70,10 +70,6 @@ url: /id/java/ai-machine-learning-integration/java-aspose-words-text-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan aspose words maven untuk pemrosesan teks Java
 
 Mengotomatiskan rangkuman teks dan terjemahan di Java menjadi mudah ketika Anda menggabungkan **aspose words maven** dengan model AI modern seperti OpenAI GPT‑4 dan Google Gemini. Tutorial ini memandu Anda menyiapkan dependensi Maven, memuat dokumen Word, merangkum isinya, dan menerjemahkannya ke bahasa lain—semua dari kode Java.
@@ -230,11 +226,3 @@ J: Proses dokumen per bagian (mis., per bab) dan gunakan metode `Document.optimi
 - [How to Extract Text Using Aspose.Words for Java](/words/java/document-manipulation/extracting-content-from-documents/)
 - [Finding and Replacing Text in Aspose.Words for Java](/words/java/document-manipulation/finding-and-replacing-text/)
 - [Formatting Documents in Aspose.Words for Java](/words/java/document-manipulation/formatting-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Δημιουργία εγγράφου Word προγραμματιστικ
 url: /el/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word προγραμματιστικά και προσθήκη κουμπιού ActiveX
 
 Αν χρειάζεστε **δημιουργία εγγράφου Word προγραμματιστικά**, αυτός ο οδηγός σας καθοδηγεί βήμα‑βήμα στη διαδικασία με το Aspose.Words for .NET. Θα μάθετε επίσης πώς να **προσθέσετε στοιχεία ελέγχου ActiveX** και **εισάγετε αντικείμενα κουμπιού εντολής ActiveX** σε ένα ενιαίο, αυτόνομο παράδειγμα.
@@ -222,8 +218,3 @@ namespace WordActiveXDemo
 - [Δημιουργία ομαδικού σχήματος σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Δημιουργία εγγράφου Word με κεφαλίδα και υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

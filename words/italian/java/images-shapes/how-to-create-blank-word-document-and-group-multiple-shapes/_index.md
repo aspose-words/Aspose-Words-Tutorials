@@ -36,10 +36,6 @@ title: Come creare un documento Word vuoto e raggruppare più forme
 url: /it/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un documento Word vuoto e raggruppare più forme
 
 Se hai bisogno di **creare un documento Word vuoto** programmaticamente, questo tutorial ti mostra esattamente come fare. Vedrai come inserire una forma di gruppo, poi **aggiungere un rettangolo** a quel gruppo, coprendo l'intero flusso di lavoro da un documento vuoto a un disegno raggruppato.
@@ -159,8 +155,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Come creare un documento Word vuoto e raggruppare forme in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [Come raggruppare forme in Word e aggiungere forme al documento Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

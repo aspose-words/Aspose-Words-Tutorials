@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像フォルダの設定
 
 ## 導入
@@ -121,15 +115,3 @@ Aspose.Words for .NET を使えば、表のコンテンツの位置揃えを保�
 ### Aspose.Words のその他の例やドキュメントはどこで入手できますか?
 
 詳細なドキュメントと例は、 [Aspose ウェブサイト](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

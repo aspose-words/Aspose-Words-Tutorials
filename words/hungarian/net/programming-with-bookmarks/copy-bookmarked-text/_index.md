@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzővel ellátott szöveg másolása Word dokumentumban
 
 ## Bevezetés
@@ -130,14 +124,3 @@ Nincs konkrét korlát, de a teljesítmény rendkívül nagy dokumentumok eseté
 
 ### Másolhatok szöveget különböző Word dokumentumformátumok között?
 Igen, az Aspose.Words számos Word formátumot támogat, és a metódus ezekben a formátumokban működik.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

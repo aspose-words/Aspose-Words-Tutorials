@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guide complet : Création de documents Word avec Python
 
 ## Introduction
@@ -172,14 +166,3 @@ Oui, Aspose.Words pour Python prend en charge la fonctionnalité de publipostage
 ### 8. Aspose.Words pour Python est-il adapté à la génération de documents complexes avec plusieurs sections et en-têtes ?
 
 Oui, Aspose.Words pour Python est conçu pour gérer des documents complexes comportant plusieurs sections, en-têtes, pieds de page et paramètres de page. Vous pouvez créer et modifier la structure du document par programmation selon vos besoins.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

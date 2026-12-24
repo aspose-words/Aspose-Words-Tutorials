@@ -21,10 +21,6 @@ title: 破損したdocxの復元 – 文書の修復と処理の完全ガイド
 url: /ja/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 壊れた docx の復元 – ドキュメントの修正と処理の完全ガイド
 
 DOCX を開こうとしたら、突然読み込めなくなったことはありませんか？何時間もかかった作業を失わずに **recover corrupted docx** ファイルを復元する方法を知りたくなるでしょう。実際のプロジェクトでは、破損したドキュメントがワークフロー全体を停止させることがありますが、朗報です。Aspose.Words には **enable recovery mode** を組み込みで提供しており、ファイルを元に戻すことができます。
@@ -222,8 +218,3 @@ PDF version created at: YOUR_DIRECTORY/Recovered.pdf
 質問があればコメントを残すか、Aspose の公式フォーラムでコミュニティ主導のサンプルをチェックしてください。コーディングを楽しみながら、DOCX ファイルが健康であり続けることを願っています！  
 
 ![壊れた docx の復元](/images/recover-corrupted-docx.png "壊れた docx の復元例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

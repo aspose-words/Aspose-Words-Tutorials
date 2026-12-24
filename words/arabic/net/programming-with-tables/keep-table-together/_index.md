@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إبقاء الطاولة معًا
 
 ## مقدمة
@@ -101,14 +95,3 @@ doc.Save(dataDir + "WorkingWithTables.KeepTableTogether.docx");
 
 ### هل يمكنني تطبيق تنسيق آخر على الجدول مع الاحتفاظ به معًا؟  
 بالتأكيد! يمكنك تنسيق جدولك حسب الحاجة مع ضمان بقائه موحدًا في صفحة واحدة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

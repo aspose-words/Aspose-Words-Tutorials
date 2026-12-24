@@ -24,10 +24,6 @@ title: Carpeta de imágenes personalizada – Convertir Word a Markdown con Aspo
 url: /es/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # carpeta de imágenes personalizada – Convertir Word a Markdown con Aspose.Words
 
 ¿Alguna vez te has preguntado cómo **personalizar la carpeta de imágenes** en tu conversión de Word‑a‑Markdown para que las imágenes terminen exactamente donde deseas? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando el comportamiento predeterminado de Aspose.Words dispersa las imágenes en la misma carpeta que el archivo Markdown, lo que convierte la limpieza del proyecto en una pesadilla.  
@@ -265,8 +261,3 @@ Siéntete libre de experimentar: cambia `SaveFormat.Jpeg` por `SaveFormat.Png`, 
 ---
 
 *¿Listo para el próximo desafío?* Prueba encadenar esta conversión con un generador de sitios estáticos como Hugo o MkDocs para automatizar tu flujo de documentación. O explora los exportadores **HTML** y **PDF** de Aspose.Words para publicación multiformato. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Word'ü Markdown olarak kaydet, denklemleri LaTeX'e dışa aktar (Python)
 url: /tr/python/document-conversion/save-word-as-markdown-export-equations-to-latex-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydet, Denklemleri LaTeX'e Aktar (Python)
 
 Karmaşık denklemleri bozulmadan **Word'ü Markdown olarak kaydetmeniz** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. **docx'i markdown'a dönüştürmeyi** ve her Office Math nesnesini LaTeX olarak dışa aktarmayı öğreneceksiniz, böylece ortaya çıkan `.md` dosyası LaTeX matematiğini destekleyen herhangi bir Markdown motoru tarafından işlenebilir.
@@ -173,8 +169,3 @@ Farklı LaTeX paketleri veya Markdown renderlayıcılarıyla denemeler yapmaktan
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Word'den Markdown Kaydetme – Tam Python Kılavuzu](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

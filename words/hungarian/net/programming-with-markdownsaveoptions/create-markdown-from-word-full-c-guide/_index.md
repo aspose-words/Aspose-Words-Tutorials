@@ -25,10 +25,6 @@ title: Markdown létrehozása Wordből – Teljes C# útmutató
 url: /hu/net/programming-with-markdownsaveoptions/create-markdown-from-word-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown létrehozása Wordből – Teljes C# útmutató
 
 Valaha is szükséged volt **markdown létrehozására Wordből**, de nem tudtad, hol kezdjed? Nem vagy egyedül; sok fejlesztő ütközik ebbe a falba, amikor egy .docx fájlt szeretne áthelyezni egy statikus‑oldal generátorba vagy egy dokumentációs repóba. A jó hír? Az Aspose.Words segítségével **docx‑t markdown‑dá konvertálhatsz**, kinyerheted az összes képet az eredeti fájlból, és pontosan meghatározhatod, hova kerülnek azok – mindezt egy egyszerű callback‑kel.
@@ -246,8 +242,3 @@ Van még kérdésed, vagy egy makacs Word fájl, amely nem konvertálódik? Írj
 ---
 
 ![Diagram showing Word to Markdown conversion process](image.png "Create markdown from word diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Aspose.Words를 사용하여 Java에서 빈 워드 문서 만들기
 url: /ko/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Words를 사용하여 빈 워드 문서 만들기
 
 프로그램matically **빈 워드 문서 생성**해야 한다면, Aspose.Words for Java가 이를 간단하게 해줍니다. 이 가이드는 빈 워드 문서를 만들고, 일반 텍스트 컨트롤을 추가하며, **플레이스홀더 텍스트 설정** 및 최종적으로 **docx 형식으로 문서 저장**하는 과정을 단계별로 안내합니다.
@@ -179,16 +175,9 @@ SDT가 일반 콘텐츠와 매끄럽게 통합되는 것을 보여주기 위해,
 
 ## 전체 소스 코드 (실행 가능)
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
 
 - [Java로 워드 문서 만들기 – 그림자 효과가 있는 사각형 모양 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java로 일반 텍스트 파일 만드는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

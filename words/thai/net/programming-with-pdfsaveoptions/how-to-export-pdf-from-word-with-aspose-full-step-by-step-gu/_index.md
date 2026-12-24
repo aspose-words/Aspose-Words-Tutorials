@@ -30,10 +30,6 @@ title: วิธีส่งออก PDF จาก Word ด้วย Aspose –
 url: /th/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก PDF จาก Word ด้วย Aspose – คู่มือเต็มขั้นตอน
 
 เคยสงสัยไหมว่า **วิธีการส่งออก PDF** จากไฟล์ Word โดยไม่สูญเสียเลย์เอาต์หรือรูปภาพลอย? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น รายงานอัตโนมัติ, การสร้างใบแจ้งหนี้, หรือเนื้อหา e‑learning—การได้ PDF ที่เชื่อถือได้จากไฟล์ .docx เป็นปัญหาที่เจอทุกวัน  
@@ -194,15 +190,9 @@ Got questions about edge cases—like handling macros, encrypted Word files, or 
 
 ![วิธีการส่งออก pdf ด้วย Aspose.Words – แท็กรูปแบบ inline สำหรับรูปร่าง](/images/how-to-export-pdf-aspose.png)
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

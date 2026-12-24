@@ -19,10 +19,6 @@ title: 如何在 Aspose.Words 中偵測字型 – 處理警告與設定
 url: /zh-hant/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Words 中偵測字型 – 處理警告與設定
 
 有沒有想過 **如何偵測字型** 在 Word 文件中，避免在上線前出現問題？你並不是唯一的擔憂。缺少字型會導致版面混亂，若沒有適當的警告，你甚至可能在不知情的情況下發佈錯誤的 PDF 或 DOCX。
@@ -182,8 +178,3 @@ else
 - 在 CI/CD 流程中自動化警告檢查，阻止含有字型問題的版本發布——對於將 **處理警告** 作為品質門檻的團隊而言，這是完美的做法。
 
 對 **Aspose 字型設定** 有更多疑問，或需要將此整合到更大型服務中？歡迎在下方留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

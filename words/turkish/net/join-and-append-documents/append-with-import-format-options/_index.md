@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İçe Aktarma Biçim Seçenekleriyle Ekle
 
 ## giriiş
@@ -112,14 +106,3 @@ Görüntüler genellikle sorunsuz bir şekilde işlenir, ancak kaynak ve hedef b
 
 Kaydetmeden önce ###ment?
 Belgeyi bir akışa dönüştürebilir veya uygulamanızdaki bir görüntüleyiciyi kullanarak önizleme yapabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

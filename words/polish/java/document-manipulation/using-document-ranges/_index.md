@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z zakresów dokumentów w Aspose.Words dla Java
-
 
 ## Wprowadzenie do używania zakresów dokumentów w Aspose.Words dla Java
 
@@ -82,14 +75,3 @@ Oczywiście! Zakresy dokumentów są przydatne do wyodrębniania tekstu z okreś
 ### Gdzie mogę znaleźć bibliotekę Aspose.Words for Java?
 
 Bibliotekę Aspose.Words for Java można pobrać ze strony internetowej Aspose [Tutaj](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 製作無障礙 PDF – 將 Word 轉換為 PDF
 url: /zh-hant/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可存取的 PDF – 使用 Aspose.Words 將 Word 轉換為 PDF
 
 是否曾需要 **建立可存取的 PDF**，卻不確定哪些設定能保證符合規範？你並不孤單。許多開發者在發現普通的 PDF 匯出往往會遺漏螢幕閱讀器依賴的可存取性中繼資料時，卡在了這裡。
@@ -230,8 +226,3 @@ class Program
 ## 結論
 
 我們剛剛 **created accessible PDF**，從 Word 原始檔（即 **convert docx to pdf**）開始，完成 PDF/UA‑2 合規設定，最後 **save document as pdf**。相同的流程同樣適用於任何需要 **convert word to pdf** 的 .NET 專案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

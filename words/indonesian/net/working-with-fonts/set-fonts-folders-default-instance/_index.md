@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Font Folder Default Instance
 
 ## Perkenalan
@@ -100,14 +94,3 @@ Dengan mengatur `FontSettings` dengan benar dan memastikan font tersedia, Aspose
 
 ### Apa yang terjadi jika font tidak ditemukan dalam folder yang ditentukan?
 Aspose.Words akan menggunakan font cadangan jika font yang ditentukan tidak ditemukan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

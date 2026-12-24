@@ -51,10 +51,6 @@ title: Konversi DOCX ke Markdown dengan Aspose.Words Java – Panduan Lengkap
 url: /id/java/document-converting/convert-docx-to-markdown-with-aspose-words-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengonversi docx ke markdown dengan Aspose.Words Java – Panduan Lengkap
 
 Pernah perlu **mengonversi docx ke markdown** tetapi bingung di mana seharusnya gambar disimpan? Anda tidak sendirian. Dalam banyak proyek—generator situs statis, pipeline dokumentasi, atau aplikasi pencatatan sederhana—mendapatkan file Markdown yang bersih dari dokumen Word adalah masalah harian.
@@ -261,17 +257,10 @@ Apa selanjutnya? Coba tambahkan skema penamaan khusus untuk gambar, bereksperime
 
 Punya cara unik yang ingin Anda bagikan—mungkin cara menyisipkan SVG inline atau mengompresi gambar secara otomatis? Tinggalkan komentar di bawah; saya senang mendengar bagaimana Anda mengembangkan pola ini lebih jauh. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Convert HTML to DOCX with Aspose.Words for Java](/words/english/java/document-converting/converting-html-documents/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

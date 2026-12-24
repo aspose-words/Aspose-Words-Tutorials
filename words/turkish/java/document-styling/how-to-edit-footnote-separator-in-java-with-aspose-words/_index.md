@@ -52,10 +52,6 @@ title: Java'da Aspose.Words ile dipnot ayırıcıyı nasıl düzenlerim
 url: /tr/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Words Kullanarak Dipnot Ayırıcıyı Nasıl Düzenlersiniz
 
 Bir Word belgesinde **dipnot ayırıcıyı** düzenlemeniz gerekiyorsa, bu kılavuz tam olarak nasıl yapacağınızı Java’da gösterir. **Dipnot ayırıcıyı** bir tire, bir yıldız ya da herhangi bir **özel ayırıcı kelime** ile değiştirmek ister misiniz, aşağıdaki adımlar ihtiyacınız olan her şeyi kapsar.
@@ -256,17 +252,10 @@ Artık Java ve Aspose.Words kullanarak bir Word belgesindeki **dipnot ayırıcı
 
 Belgenizin marka kimliğine uygun karakterler ya da kelimelerle denemeler yapmaktan çekinmeyin. İyi kodlamalar!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Insert Document Style Separator in Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Get Paragraph Style Separator In Word Document](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

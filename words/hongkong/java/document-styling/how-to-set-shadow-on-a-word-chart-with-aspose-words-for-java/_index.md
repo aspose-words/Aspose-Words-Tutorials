@@ -51,10 +51,6 @@ title: 如何使用 Aspose.Words for Java 為 Word 圖表設定陰影
 url: /zh-hant/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Words for Java 中為 Word 圖表設定陰影
 
 如果您需要快速了解 **how to set shadow on a Word chart**，本指南將示範使用 Aspose.Words for Java 的具體步驟。您將學習如何 **load a Word document**、取得第一個圖表，然後同時套用陰影效果與自訂邊框。
@@ -226,8 +222,3 @@ for (Shape shape : charts) {
 - [如何使用 Aspose.Words for Java 建立直條圖](/words/english/java/document-conversion-and-export/using-charts/)
 - [建立 Word 文件（Java） – 新增帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [如何在 Aspose.Words for Java 中設定 LoadOptions](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

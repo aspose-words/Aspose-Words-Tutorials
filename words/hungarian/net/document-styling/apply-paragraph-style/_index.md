@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása és formázása az Aspose.Words programban
 Az Aspose.Words for .NET lehetővé teszi a fejlesztők számára, hogy könnyedén létrehozzanak, módosítsanak és formázzanak Word-dokumentumokat programozottan. Ez a példa egy egyszerű, mégis hatékony módszert mutat be egy Word-dokumentum létrehozására, a „Cím” bekezdésstílus alkalmazására és .docx formátumban történő mentésére. Akár egy dokumentumautomatizálási megoldást épít, akár csak az Aspose.Words funkcióit fedezi fel, ez az útmutató tökéletes kiindulópont. Kövesse az alábbi lépéseket a dokumentumformázás megkezdéséhez a .NET-ben!  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-paragraph-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 1. Aspose.Words letöltése .NET-hez:  
    Szerezd meg a legújabb verziót a [Aspose.Words .NET letöltési oldal](https://releases.aspose.com/words/net/).  
@@ -37,12 +25,3 @@ Az Aspose.Words for .NET lehetővé teszi a fejlesztők számára, hogy könnyed
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

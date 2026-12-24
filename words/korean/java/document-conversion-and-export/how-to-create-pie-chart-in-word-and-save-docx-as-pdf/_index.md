@@ -34,10 +34,6 @@ title: Word에서 파이 차트를 만들고 docx를 PDF로 저장하는 방법
 url: /ko/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 파이 차트를 만들고 docx를 PDF로 저장하는 방법
 
 Word 문서 안에 **pie chart**를 만들고 **docx를 PDF로 저장**해야 한다면, 이 튜토리얼이 정확히 방법을 보여줍니다. 파이 차트를 삽입한 상태에서 .docx 파일을 PDF로 변환하는 완전하고 실행 가능한 예제를 확인할 수 있어, “차트 추가 방법”을 찾아 헤매지 않아도 됩니다.
@@ -193,8 +189,3 @@ private static Chart createPieChart(Document doc, Map<String, Double> data, Stri
 - [Java를 사용하여 Word 문서에 파이 차트 삽입하기](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Java에서 Word를 PDF로 저장하고 접근 가능한 PDF 만들기](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [Java와 Aspose.Words를 사용하여 Word에서 차트 만들기](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

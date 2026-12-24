@@ -7,12 +7,7 @@ weight: 12
 url: /zh/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档智能
-
 
 文档智能是一个前沿领域，它利用人工智能和机器学习从文档中提取见解。Aspose.Words for Python 提供了有关文档智能的全面教程，使开发人员能够解锁文档中隐藏的价值。
 
@@ -31,9 +26,3 @@ url: /zh/python-net/document-intelligence/
 ## Python 文档智能教程
 ### [掌握文档智能](./master-document-intelligence/)
 使用 Aspose.Words for Python 掌握文档智能。自动化工作流程、分析数据并高效处理文档。立即开始！
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak nastavit stín pro tvar v C# – Přidejte stín tvaru snadno
 url: /cs/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit stín na tvar v C# – Jednoduše přidat stín tvaru
 
 Už jste se někdy zamysleli **jak nastavit stín** na tvar, aniž byste prohrabávali nekonečné dokumentace API? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují jemný drop‑shadow, aby diagram vynikl, a přitom nemohou najít čistý příklad, který ukazuje *obojí* – „co“ i „proč“.
@@ -260,8 +256,3 @@ Právě jsme prošli **jak nastavit stín** na tvar pomocí C#. Dodržením vý�
 Jste připraveni na další výzvu? Zkuste zkombinovat tuto techniku s **shape rotation**, nebo vygenerujte celý report, kde každý graf získá svůj vlastní značkový stín. Možnosti jsou neomezené a kód, který jste se právě naučili, je skvělým výchozím bodem.
 
 Pokud vám tento návod přišel užitečný, neváhejte dát hvězdičku repozitáři, zanechat komentář nebo sdílet své vlastní triky pro úpravu stínů níže. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

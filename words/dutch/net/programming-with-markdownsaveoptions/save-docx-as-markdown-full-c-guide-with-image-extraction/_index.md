@@ -24,10 +24,6 @@ title: docx opslaan als markdown – volledige C#‑gids met afbeeldingsextracti
 url: /nl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx opslaan als markdown – Complete C# Tutorial
 
 Heb je ooit **save docx as markdown** nodig gehad, maar wist je niet hoe je de ingesloten afbeeldingen intact kon houden? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de conversie afbeeldingen weglaat, waardoor het Markdown‑bestand er leeg uitziet. In deze gids lopen we een praktische oplossing door die niet alleen **convert word to markdown** laat zien, maar ook **how to extract images**, automatisch **create resources folder**, en correct **how to configure markdown** opties voor een schoon resultaat.
@@ -235,8 +231,3 @@ Nu kun je documentatie‑pijplijnen automatiseren, legacy Word‑handleidingen m
 - Duik dieper in Aspose’s andere exportformaten (HTML, PDF) en zie hoe hetzelfde callback‑patroon daarvoor werkt.
 
 Heb je meer scenario’s waar je nieuwsgierig naar bent? Laat een reactie achter of start een nieuw issue op de Aspose‑forums. Veel plezier met converteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

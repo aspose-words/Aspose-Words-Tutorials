@@ -36,10 +36,6 @@ title: Word를 PDF로 저장하고 DOCX를 Markdown으로 변환하는 방법
 url: /ko/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 PDF로 저장하고 DOCX를 Markdown으로 변환하는 방법
 
 If you need to **save Word as PDF** while also converting the same DOCX file to Markdown, this tutorial shows you a single, repeatable workflow. You’ll see how Aspose.Words for Python can handle corrupted source files, export equations as LaTeX, and give you fine‑grained control over floating shapes in the PDF output.
@@ -215,8 +211,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Word에서 LaTeX 내보내기: DOCX를 Markdown으로 변환 및 PDF로 저장](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [C#에서 Word를 PDF로 저장 – 도형 내보내기를 포함한 DOCX를 PDF로 변환하는 전체 가이드](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Word에서 LaTeX를 내보내고 DOCX를 Markdown으로 변환하는 방법](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

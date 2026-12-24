@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijen combineren
 
 ## Invoering
@@ -121,14 +115,3 @@ Absoluut! Je kunt een script maken om dit proces voor meerdere documenten te aut
 ### Waar kan ik hulp krijgen als ik problemen ondervind?
 
 De [Aspose.Words ondersteuningsforum](https://forum.aspose.com/c/words/8) is een geweldige plek om hulp te krijgen en oplossingen te vinden voor veelvoorkomende problemen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

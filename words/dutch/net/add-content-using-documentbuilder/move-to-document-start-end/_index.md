@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verplaatsen naar document Start Einde in Word-document
 
 ## Invoering
@@ -93,15 +87,3 @@ Ja, Aspose.Words voor .NET ondersteunt zowel .NET Framework als .NET Core.
 
 ### Waar kan ik meer tutorials vinden over Aspose.Words voor .NET?  
 Je kunt de [documentatie](https://reference.aspose.com/words/net/) of bezoek hun [ondersteuningsforum](https://forum.aspose.com/c/words/8) voor meer hulp.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

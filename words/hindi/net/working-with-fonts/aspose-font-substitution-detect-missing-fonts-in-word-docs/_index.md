@@ -23,10 +23,6 @@ title: 'Aspose फ़ॉन्ट प्रतिस्थापन: वर्�
 url: /hi/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose फ़ॉन्ट प्रतिस्थापन – Word दस्तावेज़ों में लापता फ़ॉन्ट का पता लगाएँ
 
 क्या आपने कभी सोचा है कि Word दस्तावेज़ दूसरे कंप्यूटर पर क्यों गलत दिखता है? अक्सर इसका कारण लापता फ़ॉन्ट होता है, और **Aspose फ़ॉन्ट प्रतिस्थापन** वह टूल है जो आपको ये गैप्स दृश्य आपदा बनने से पहले ही दिखा देता है। इस ट्यूटोरियल में हम **लापता फ़ॉन्ट का पता लगाने** के लिए दिखाएंगे कि **Word दस्तावेज़ को लोड** करते ही कैसे **लापता फ़ॉन्ट** की जानकारी प्राप्त की जाए ताकि आप उसे ठीक या बदल सकें।
@@ -275,8 +271,3 @@ Console.WriteLine("Missing fonts exported to missing-fonts.json");
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

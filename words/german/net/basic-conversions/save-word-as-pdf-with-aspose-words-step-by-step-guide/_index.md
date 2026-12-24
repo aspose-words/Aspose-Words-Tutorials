@@ -23,10 +23,6 @@ title: Word als PDF mit Aspose.Words speichern – Schritt‑für‑Schritt‑An
 url: /de/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word als PDF speichern mit Aspose.Words – Komplettes Tutorial
 
 Haben Sie sich jemals gefragt, wie man **Word als PDF speichert**, ohne das Layout von schwebenden Bildern oder Diagrammen zu verlieren? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn ein DOCX Formen enthält, die im resultierenden PDF plötzlich herumspringen.  
@@ -179,8 +175,3 @@ Fühlen Sie sich frei zu experimentieren: Tauschen Sie `ExportFloatingShapesAsIn
 ### Viel Spaß beim Coden!
 
 Wenn Sie beim Versuch, **save Word as PDF** zu verwenden, auf Probleme gestoßen sind, hinterlassen Sie unten einen Kommentar. Ich helfe Ihnen gern beim Troubleshooting. Und denken Sie daran – sobald Sie diesen Code beherrschen, wird das Konvertieren von Dutzenden DOCX‑Dateien in makellose PDFs zum Kinderspiel. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

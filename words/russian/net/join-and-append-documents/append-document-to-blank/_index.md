@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить документ к пустому
 
 ## Введение
@@ -143,14 +137,3 @@ The `ImportFormatMode.KeepSourceFormatting` обеспечивает сохра�
 ### Как устранить неполадки, если приложенный документ выглядит неправильно?
 
 Проверьте, полностью ли пуст целевой документ перед добавлением. Любое оставшееся содержимое может вызвать проблемы с форматированием.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

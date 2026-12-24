@@ -11,12 +11,6 @@ url: /id/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara **menyisipkan bentuk gambar** dengan Aspose.Words untuk Java
 
 Dalam tutorial komprehensif ini Anda akan menemukan cara **menyisipkan bentuk gambar** ke dalam dokumen Word menggunakan Aspose.Words untuk Java. Baik Anda membuat laporan, materi pemasaran, atau formulir interaktif, bentuk memungkinkan Anda menambahkan callout, tombol, kotak teks, watermark, bahkan SmartArt. Kami akan membahas setiap langkah, menjelaskan mengapa Anda menggunakan bentuk tertentu, dan menyediakan potongan kode yang siap dijalankan.
@@ -209,11 +203,3 @@ J: Ya, Aspose.Words untuk Java mendukung bentuk SmartArt, memungkinkan Anda beke
 **Terakhir Diperbarui:** 2025-12-14  
 **Diuji Dengan:** Aspose.Words untuk Java 24.12 (terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 在 Java 中編輯環形圖後儲存 Word 文件
 url: /zh-hant/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中編輯環形圖後儲存 Word 文件
 
 如果您需要 **儲存 Word 文件**，且其中包含自訂的環形圖，本指南將一步步說明如何操作。只需幾行 Java 程式碼，即可更改環形圖的內孔、旋轉環形圖，然後將結果寫回磁碟。
@@ -181,8 +177,3 @@ public class DoughnutChartEditor {
 - [如何使用 Aspose.Words for Java 建立柱狀圖](/words/english/java/document-conversion-and-export/using-charts/)
 - [如何使用 Aspose.Words for Java 將文件另存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [使用 Aspose.Words for Java 為 Word 加密儲存](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

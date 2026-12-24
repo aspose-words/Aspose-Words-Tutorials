@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument Word - Najít a nahradit text
 
 Výukový program Najít a nahradit text vysvětluje, jak používat funkce Najít a nahradit text k provádění rychlých a efektivních úprav v dokumentech Wordu. Naučíte se, jak vyhledávat konkrétní slova, fráze nebo vzory a nahrazovat je novým obsahem. Pomocí těchto technik můžete automatizovat úlohy úpravy textu, ušetřit čas a zlepšit efektivitu pracovního postupu zpracování dokumentů.
@@ -38,13 +32,3 @@ Ať už potřebujete nahradit konkrétní slova, aktualizovat textové šablony 
 | [Nahradit řetězcem](./replace-with-string/) | Naučte se, jak nahrazovat řetězce v dokumentech Wordu pomocí Aspose.Words pro .NET v tomto podrobném návodu. Ideální pro vývojáře, kteří chtějí automatizovat úpravy dokumentů. |
 | [Nahradit text v tabulce](./replace-text-in-table/) | Snadno nahraďte text v tabulce Wordu pomocí Aspose.Words pro .NET s tímto podrobným návodem krok za krokem. |
 | [Jak vygenerovat šablonu dokumentu a naplnit ji daty v C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Naučte se vytvořit šablonu dokumentu a naplnit ji daty pomocí Aspose.Words pro .NET v C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: 将 docx 转换为 txt 并导出 Word 方程为 LaTeX
 url: /zh/python/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 txt 并导出 Word 方程为 LaTeX
 
 如果您需要在保留数学内容的同时 **convert docx to txt**，本指南提供了一个完整、可直接运行的解决方案。您还将学习 **how to convert word equations to LaTeX** 和 **save word document as plain text** 的一步式方法，以便将输出输入到科学流水线或静态站点生成器中。
@@ -183,8 +179,3 @@ A: 完全可以。只要运行时满足版本要求，Aspose.Words for Python �
 
 - [将 docx 转换为 txt – 保存 Word 为纯文本的完整指南](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Vytvořte dokument Word s skrytým obrázkem v Javě pomocí Aspose.Wor
 url: /cs/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu s skrytým obrázkem v Javě pomocí Aspose.Words
 
 Pokud potřebujete **vytvořit Word dokument** programově, Aspose.Words pro Javu to usnadňuje. Tento tutoriál ukazuje **jak skrýt obrázek**, **přidat obrázek do Wordu** a **vložit skrytý obrázek** v jednom dokumentu při zachování čistého rozvržení.
@@ -179,8 +175,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vložit inline obrázek do Word dokumentu pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Vložit plovoucí obrázek do Word dokumentu](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

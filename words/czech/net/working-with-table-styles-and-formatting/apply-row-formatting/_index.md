@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití formátování řádků v dokumentech Word pomocí Aspose.Words
 
 Aspose.Words pro .NET nabízí výkonné nástroje pro programovou tvorbu a úpravu dokumentů Wordu. V tomto příkladu si ukážeme, jak pomocí Aspose.Words formátovat řádky v dokumentu Word. Naučíte se nastavovat výšku řádků, konfigurovat odsazení a používat přesné formátování pro vytváření dobře strukturovaných tabulek. Tato podrobná příručka obsahuje úryvky kódu a pokyny, které vám pomohou rychle implementovat tyto funkce ve vašich aplikacích .NET.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 Chcete-li ve svém projektu použít Aspose.Words pro .NET, postupujte takto:  
 
@@ -53,12 +40,3 @@ Chcete-li ve svém projektu použít Aspose.Words pro .NET, postupujte takto:
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

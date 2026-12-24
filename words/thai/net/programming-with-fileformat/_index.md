@@ -7,12 +7,6 @@
 "weight": 1610
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วย Fileformat
 
 บทช่วยสอน Aspose.Words สำหรับ .NET เกี่ยวกับการประมวลผลคำด้วยรูปแบบไฟล์เป็นแหล่งข้อมูลที่ครอบคลุมสำหรับนักพัฒนาที่ต้องการจัดการและทำงานกับรูปแบบไฟล์ต่างๆ ในแอปพลิเคชันของตน บทช่วยสอนครอบคลุมถึงด้านต่างๆ ของการประมวลผลคำด้วยรูปแบบไฟล์ รวมถึงการอ่าน การเขียน การแปลง และการจัดการเอกสาร Word
@@ -27,14 +21,3 @@
 - [ตรวจจับรูปแบบไฟล์เอกสาร](./detect-file-format/) | เรียนรู้วิธีตรวจจับรูปแบบไฟล์เอกสารโดยใช้ Aspose.Words สำหรับ .NET ด้วยคู่มือทีละขั้นตอนที่ครอบคลุมนี้
 - [ตรวจจับลายเซ็นดิจิทัลบนเอกสาร Word](./detect-document-signatures/) | เรียนรู้วิธีการตรวจจับลายเซ็นดิจิทัลในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ด้วยคู่มือทีละขั้นตอนของเรา -
 - [ตรวจสอบเอกสาร Word ที่เข้ารหัส](./verify-encrypted-document/) | เรียนรู้วิธีการตรวจสอบสถานะการเข้ารหัสของเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ด้วยคู่มือทีละขั้นตอนนี้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'instance par défaut des dossiers de polices
 
 ## Introduction
@@ -100,14 +94,3 @@ En définissant le `FontSettings` correctement et en s'assurant que les polices 
 
 ### Que se passe-t-il si une police n'est pas trouvée dans le dossier spécifié ?
 Aspose.Words utilisera une police de secours si la police spécifiée n'est pas trouvée.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

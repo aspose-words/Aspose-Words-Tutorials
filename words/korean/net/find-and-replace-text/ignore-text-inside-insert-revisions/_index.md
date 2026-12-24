@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 삽입 수정 사항 내부의 텍스트 무시
 
 ## 소개
@@ -101,14 +95,3 @@ Aspose.Words for .NET을 사용하여 삽입 수정 사항 내의 텍스트를 �
 
 ### .NET 관련 질문에 대한 Aspose.Words를 논의할 수 있는 커뮤니티 포럼이 있나요?
 네, 방문하실 수 있습니다. [Aspose.Words 포럼](https://forum.aspose.com/c/words/8) 지역사회의 지원과 토론을 위해.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

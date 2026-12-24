@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 AI 模型
 
 ## 介绍
@@ -140,14 +134,3 @@ Aspose 提供免费试用版，方便您测试其功能。您可以从他们的�
 
 ### 在哪里可以找到有关 Aspose.Words 的更多资源？
 您可以查看文档 [这里](https://reference.aspose.com/words/net/) 以获得全面的指南和见解。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

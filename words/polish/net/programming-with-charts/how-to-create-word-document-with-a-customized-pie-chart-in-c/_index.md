@@ -37,10 +37,6 @@ title: Jak utworzyć dokument Word z dostosowanym wykresem kołowym w C#
 url: /pl/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć dokument Word z dostosowanym wykresem kołowym w C#
 
 Jeśli potrzebujesz **utworzyć dokument Word** programowo, ten samouczek pokaże Ci, jak **wstawić wykres kołowy** i dostosować jego etykiety danych przy użyciu Aspose.Words for .NET. Dowiesz się również, jak **generować plik Word**, który zawiera w pełni stylizowany wykres, obejmując wszystko od konfiguracji projektu po zapisanie końcowego dokumentu.
@@ -172,8 +168,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

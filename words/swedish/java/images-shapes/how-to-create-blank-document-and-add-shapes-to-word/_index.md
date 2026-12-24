@@ -35,10 +35,6 @@ title: Hur man skapar ett tomt dokument och lägger till former i Word
 url: /sv/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett tomt dokument och lägger till former i Word
 
 Om du behöver **create blank document** och sedan berika det med grafik, visar den här guiden exakt hur. Vi går igenom att skapa en Word‑fil från början och **add shapes to Word**, inklusive **how to insert triangle**‑formen, med hjälp av Aspose.Words för Java.
@@ -185,8 +181,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

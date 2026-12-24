@@ -7,14 +7,7 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podstawowe konwersje
-
 
 Basic Conversions przeprowadzi Cię przez podstawowe konwersje dokumentów przy użyciu biblioteki Aspose.Words for .NET. Samouczki zawierają wyjaśnienia krok po kroku, szczegółowy kod źródłowy i praktyczne przykłady konwersji dokumentów Word do różnych formatów, takich jak PDF, HTML, EPUB, obrazy i inne. Dowiesz się również, jak określać opcje konwersji, zarządzać czcionkami, obrazami i układami. Ten zasób jest niezbędny dla deweloperów, którzy chcą zautomatyzować konwersje dokumentów przy użyciu Aspose.Words for .NET, zapewniając pełną elastyczność i kontrolę nad procesem konwersji.
 
@@ -72,13 +65,3 @@ Basic Conversions przeprowadzi Cię przez podstawowe konwersje dokumentów przy 
 | [Konwertuj DOCX do PDF w C# – Kompletny przewodnik krok po kroku](./convert-docx-to-pdf-c-complete-step-by-step-guide/) | Dowiedz się, jak w pełni konwertować pliki DOCX do PDF w C# przy użyciu Aspose.Words, krok po kroku z przykładami kodu. |
 | [Konwertuj docx do pdf w C# – Kompletny przewodnik krok po kroku](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Dowiedz się, jak w pełni konwertować pliki DOCX do PDF w C# przy użyciu Aspose.Words, krok po kroku. |
 | [Konwertuj docx na txt w C# – Kompletny przewodnik programistyczny](./convert-docx-to-txt-with-c-complete-programming-guide/) | Pełny przewodnik, jak konwertować pliki DOCX na TXT w C# przy użyciu Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

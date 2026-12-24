@@ -24,10 +24,6 @@ title: Maak een toegankelijke PDF van DOCX – Complete Aspose-gids
 url: /nl/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Toegankelijke PDF van DOCX – Complete Aspose Gids
 
 Heb je ooit moeten **toegankelijke PDF maken** vanuit een Word‑document, maar wist je niet welke instellingen je moest aanpassen? Je bent niet de enige. Toegankelijkheid is niet alleen een modewoord; het is een wettelijke en ethische vereiste voor veel sectoren. Het goede nieuws? Met Aspose.Words kun je een `.docx` omzetten naar een PDF/UA‑2‑conform bestand in slechts een paar regels C#.
@@ -223,8 +219,3 @@ Heb je vragen over randgevallen of heb je hulp nodig bij het debuggen van een sp
 ![Voorbeeld van toegankelijke PDF die de PDF/UA‑2‑tagboom in Adobe Acrobat toont](accessible-pdf-example.png){: .align-center alt="voorbeeld toegankelijke pdf"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

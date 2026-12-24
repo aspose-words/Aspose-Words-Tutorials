@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη νέας ενότητας σε έγγραφο του Word
 
 Το Aspose.Words για .NET διευκολύνει την εργασία με έγγραφα του Word, παρέχοντας ισχυρά API για τον χειρισμό σύνθετων δομών εγγράφων. Αυτό το σεμινάριο σας καθοδηγεί στην προσθήκη μιας νέας ενότητας σε ένα έγγραφο του Word μέσω προγραμματισμού. Χρησιμοποιώντας το `Document` και `DocumentBuilder` Στα μαθήματα, θα μάθετε να αρχικοποιείτε ένα έγγραφο, να προσθέτετε κείμενο και να προσθέτετε μια νέα ενότητα. Ιδανικό για προγραμματιστές που θέλουν να αυτοματοποιήσουν τη δημιουργία και τον χειρισμό εγγράφων Word με ακρίβεια.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/add-section" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης για το Aspose.Words για .NET  
 
 1. Λήψη Aspose.Words για .NET:  
@@ -48,12 +36,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

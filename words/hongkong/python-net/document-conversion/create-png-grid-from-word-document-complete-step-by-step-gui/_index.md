@@ -28,10 +28,6 @@ title: 從 Word 文件建立 PNG 網格 – 完整逐步指南
 url: /zh-hant/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 文件建立 PNG 網格 – 完整步驟指南
 
 有沒有想過如何 **從多頁 Word 檔案建立 PNG 網格**，而不必手動截圖？你並不是唯一有此需求的人。在許多報告或歸檔專案中，我們需要把 DOCX 轉成一張顯示多頁並排的單一影像──想像一下可以寄給客戶的快速預覽。好消息是 Aspose.Words for Python 讓這件事變得輕而易舉。
@@ -242,8 +238,3 @@ if __name__ == "__main__":
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

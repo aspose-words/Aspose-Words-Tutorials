@@ -22,10 +22,6 @@ title: Tạo tài liệu Word với hình chữ nhật có bóng – Hướng d�
 url: /vi/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word với hình chữ nhật có bóng – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **create word document** chứa một hình chữ nhật được tô bóng đẹp mắt, nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp cùng một khó khăn khi họ mới bắt đầu làm việc với Aspose.Words.  
@@ -214,8 +210,3 @@ Hãy thoải mái thử nghiệm—thay đổi màu, độ mờ hoặc kích th�
 ---
 
 *Sẵn sàng đưa vào sản xuất? Lấy mã, điều chỉnh các tham số, và xem các tệp Word của bạn trở nên chuyên nghiệp trong tích tắc.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

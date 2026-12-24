@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour les données des signets dans un document Word
 
 ## Introduction
@@ -132,14 +126,3 @@ Oui, Aspose.Words fournit le `Remove` méthode sur le `Bookmarks` collection pou
 ### Existe-t-il des limitations concernant le contenu des signets ?
 
 Bien que vous puissiez insérer du texte et même du code HTML formaté dans vos signets, des limitations peuvent s'appliquer aux objets complexes comme les images ou les tableaux. Consultez la documentation pour plus de détails.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

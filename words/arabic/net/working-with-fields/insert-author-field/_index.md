@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج حقل المؤلف
 
 ## مقدمة
@@ -151,14 +145,3 @@ doc.Save(dataDir + "InsertionAuthorField.docx");
 ### أين يمكنني العثور على الدعم إذا واجهت مشاكل؟
 
 يمكنك العثور على الدعم في منتدى Aspose.Words [هنا](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

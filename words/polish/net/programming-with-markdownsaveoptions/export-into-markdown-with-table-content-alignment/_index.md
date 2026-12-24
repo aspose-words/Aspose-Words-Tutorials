@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj do Markdown z wyrównaniem zawartości tabeli
 
 ## Wstęp
@@ -123,15 +117,3 @@ Tak, Aspose.Words obsługuje eksportowanie różnych elementów, takich jak nag�
 
 ### Gdzie mogę uzyskać pomoc, jeśli wystąpią problemy?
 Możesz uzyskać wsparcie od [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

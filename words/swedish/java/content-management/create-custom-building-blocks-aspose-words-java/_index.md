@@ -11,12 +11,6 @@ url: /sv/java/content-management/create-custom-building-blocks-aspose-words-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa anpassade byggblock i Microsoft Word med Aspose.Words för Java
 
 ## Introduktion
@@ -244,11 +238,3 @@ A: Omge Aspose.Words-anrop med try‑catch‑block, logga undantagsdetaljer och 
 
 ## Resurser
 - **Documentation:** [Aspose.Words Java Documentation](https://reference.aspose.com/words/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

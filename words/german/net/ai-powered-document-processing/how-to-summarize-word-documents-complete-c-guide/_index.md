@@ -23,10 +23,6 @@ title: Wie man Word‑Dokumente zusammenfasst – vollständiger C#‑Leitfaden
 url: /de/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Word‑Dokumente zusammenfasst – Vollständiger C#‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man Word‑Dateien** zusammenfasst, ohne Absätze in eine Notiz‑App zu kopieren und einzufügen? Sie sind nicht allein. In vielen Projekten – juristische Prüfungen, Forschungs‑Digestes oder schnelle Statusberichte – ist es ein tägliches Problem, einen knappen Überblick über ein großes `.docx` zu erhalten.  
@@ -209,8 +205,3 @@ Probieren Sie es aus, justieren Sie die Temperatur und sehen Sie, wie Ihre Word�
 --- 
 
 *Bereit, mehr zu entdecken? Schauen Sie sich unsere Tutorials zu “**generate PDF with Aspose.Words**” und “**integrate Azure OpenAI with C#**” für tiefere Einblicke in die Dokumenten‑Automatisierung an.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

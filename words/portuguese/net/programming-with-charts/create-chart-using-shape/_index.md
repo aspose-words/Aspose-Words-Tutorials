@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie e personalize gráficos usando formas
 
 ## Introdução
@@ -111,15 +105,3 @@ Você pode comprar uma licença diretamente no site da Aspose [aqui](https://pur
 ### E se eu precisar de uma licença temporária para um projeto de curto prazo?
 
 A Aspose oferece licenças temporárias, que você pode solicitar [aqui](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

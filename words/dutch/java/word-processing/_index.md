@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking
-
 
 Aspose.Words voor Java is een krachtige en veelzijdige bibliotheek waarmee Java-ontwikkelaars programmatisch Microsoft Word-documenten kunnen maken, bewerken, manipuleren en beheren. Met Aspose.Words kunnen ontwikkelaars eenvoudig een breed scala aan tekstverwerkingstaken uitvoeren, zoals het genereren van rapporten, het automatiseren van documentcreatie en het extraheren van gegevens uit bestanden.
 
@@ -53,13 +46,3 @@ Leer hoe u met Aspose.Words voor Java een Word-document volledig programmaticall
 ### [Radiale grafiek maken en invoegen in Word met Java](./create-radial-chart-and-insert-chart-into-word-with-java/)
 
 Leer hoe u een radiale grafiek maakt en deze in een Word-document invoegt met Aspose.Words voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントスタイル
-
 
 Aspose.Words for Java は、ドキュメントのスタイル設定のための強力なツールを提供し、開発者がドキュメントの外観とレイアウトを簡単に強化できるようにします。これらの包括的なチュートリアルでは、Aspose.Words for Java を用いたドキュメントのスタイル設定の技術を深く掘り下げ、視覚的に魅力的でプロフェッショナルなドキュメントを作成するための様々な書式設定オプションに焦点を当てます。フォントスタイル、色、サイズの調整から段落間隔や配置のカスタマイズまで、これらのチュートリアルではドキュメントのスタイル設定の可能性を幅広く網羅しています。初心者から経験豊富な開発者まで、これらのステップバイステップのガイドは、ドキュメントのスタイル設定を習得し、ドキュメント処理スキルを次のレベルに引き上げるのに役立ちます。
 
@@ -60,13 +53,3 @@ Aspose.Words for Java を使用して DOCX の脚注間隔を調整する方法�
 
 ### [JavaでAspose.Wordsを使用して脚注を編集する方法](./how-to-edit-footnote-in-java-with-aspose-words/)
 Aspose.Words for Java を使い、文書内の脚注を追加・編集・削除する手順を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

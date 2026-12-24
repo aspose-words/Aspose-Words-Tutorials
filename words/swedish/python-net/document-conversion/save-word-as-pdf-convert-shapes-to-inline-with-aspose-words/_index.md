@@ -58,10 +58,6 @@ title: Spara Word som PDF – Konvertera former till infogade med Aspose.Words
 url: /sv/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Word som PDF – Konvertera former till inline med Aspose.Words
 
 Har du någonsin funderat på hur du **sparar Word som PDF** samtidigt som du behåller de irriterande flytande formerna exakt där du vill ha dem? Du är inte ensam—många utvecklare stöter på problem när en DOCX med bilder, textrutor eller diagram resulterar i felplacerat innehåll i den genererade PDF‑filen.  
@@ -214,16 +210,9 @@ Nästa steg? Prova att lägga till ett vattenmärke, bädda in egna teckensnitt 
 
 Lycka till med kodandet, och må dina PDF‑filer alltid renderas exakt som du tänkt dig!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 모양 렌더링
-
 
 문서 처리 및 조작 분야에서 Aspose.Words for Java는 강력한 도구로 자리매김했습니다. 개발자는 이 도구를 사용하여 문서를 손쉽게 생성, 수정 및 변환할 수 있습니다. 주요 기능 중 하나는 도형 렌더링 기능인데, 이는 복잡한 문서를 다룰 때 매우 유용합니다. 이 튜토리얼에서는 Aspose.Words for Java에서 도형을 렌더링하는 과정을 단계별로 안내합니다.
 
@@ -108,15 +101,3 @@ render.save(outPath + "RenderShape.RenderShapeAsEmf.emf", imageOptions);
 질문이나 지원이 필요하면 다음을 방문하세요. [Aspose.Words for Java 포럼](https://forum.aspose.com/).
 
 이제 Aspose.Words for Java를 사용하여 도형 렌더링을 완벽하게 익혔으니, 문서 처리 프로젝트에서 이 다재다능한 API의 잠재력을 최대한 활용할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

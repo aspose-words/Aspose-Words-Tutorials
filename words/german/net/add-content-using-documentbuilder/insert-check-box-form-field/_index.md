@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrollkästchen-Formularfeld in Word-Dokument einfügen
 
 ## Einführung
@@ -119,15 +113,3 @@ Absolut! Aspose.Words für .NET bietet verschiedene Parameter zum Anpassen des K
 ### Wo finde ich weitere Tutorials zu Aspose.Words für .NET?
 
 Ausführliche Tutorials und Dokumentationen finden Sie auf der [Aspose.Words-Dokumentationsseite](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

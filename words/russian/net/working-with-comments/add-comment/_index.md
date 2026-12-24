@@ -71,23 +71,11 @@ og_description: Добавьте комментарий автора в опре
 og_image_alt: Руководство, показывающее, как добавить комментарий к абзацу в документе Word с использованием Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставьте Comment в определённый абзац Word‑документа с помощью Aspose.Words
 С помощью Aspose.Words for .NET вы можете программно добавлять комментарии в файлы Word. Этот учебник пошагово показывает создание нового документа, вставку трёх абзацев, поиск второго абзаца и прикрепление комментария, содержащего информацию об авторе и дате. В конце документ сохраняется как файл DOCX с сохранённым комментарием.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: В этом фрагменте комментарий привязан к в�
 
 **Q: Нужно ли вручную вставлять маркеры комментариев, или этим занимается `AppendChild`?**  
 A: `AppendChild` добавляет узел `Comment` в коллекцию дочерних элементов абзаца, а Aspose.Words автоматически генерирует необходимые маркеры начала/конца комментария при сохранении документа.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

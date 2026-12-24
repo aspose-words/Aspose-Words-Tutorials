@@ -55,10 +55,6 @@ title: วิธีบันทึกไฟล์ docx เป็น markdown พ
 url: /th/python/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก docx เป็น markdown พร้อม LaTeX ด้วย Aspose.Words
 
 หากคุณต้องการ **save docx as markdown** พร้อมคงสมการที่ซับซ้อนไว้ครบถ้วน คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณยังจะได้เรียนรู้วิธี **convert Word to markdown** และ **export math** ในรูปแบบ LaTeX ด้วยเพียงไม่กี่บรรทัดของโค้ด Python
@@ -235,8 +231,3 @@ python convert_to_markdown.py
 
 - [วิธีบันทึก Markdown จาก Word – คู่มือ Python ฉบับสมบูรณ์](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [แปลง DOCX เป็น Markdown – คู่มือเต็มด้วย Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

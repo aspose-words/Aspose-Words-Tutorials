@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo delle opzioni di pulizia in Aspose.Words per Java
-
 
 ## Introduzione all'utilizzo delle opzioni di pulizia in Aspose.Words per Java
 
@@ -183,14 +176,3 @@ Per abilitare la rimozione dei paragrafi con segni di punteggiatura, è possibil
 ### Posso personalizzare le opzioni di pulizia in Aspose.Words per Java?
 
 Sì, puoi personalizzare le opzioni di pulizia in base alle tue esigenze specifiche. Puoi scegliere quali opzioni di pulizia applicare e configurarle in base alle tue esigenze di pulizia del documento, assicurandoti che il documento finale soddisfi gli standard desiderati.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

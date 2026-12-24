@@ -52,10 +52,6 @@ title: Simpan sebagai PDF dengan Aspose.Words – Panduan Pemrograman Lengkap
 url: /id/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan sebagai PDF dengan Aspose.Words – Panduan Pemrograman Lengkap
 
 Pernahkah Anda perlu **save as PDF** dari dokumen Word tetapi khawatir tentang aksesibilitas atau kehilangan persamaan yang rumit? Anda tidak sendirian. Dalam tutorial ini kami akan membahas skenario dunia nyata: memuat *.docx* yang mungkin rusak, mengonversinya menjadi PDF yang dapat diakses, mengubah file yang sama menjadi Markdown sambil **export equations latex**, dan bahkan menambahkan bentuk dengan bayangan khusus pada PDF akhir.  
@@ -256,8 +252,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengekspor LaTeX dari Word: Konversi DOCX ke Markdown & Simpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [simpan docx sebagai pdf dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

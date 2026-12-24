@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रमाणपत्र धारक का उपयोग करके पीडीएफ में डिजिटल हस्ताक्षर जोड़ें
 
 ## परिचय
@@ -103,14 +97,3 @@ Aspose.Words for .NET एक वाणिज्यिक उत्पाद ह�
 
 ### क्या मैं अन्य प्रकार के दस्तावेजों पर हस्ताक्षर करने के लिए Aspose.Words for .NET का उपयोग कर सकता हूं?
 हां, .NET के लिए Aspose.Words का उपयोग न केवल PDF बल्कि विभिन्न प्रकार के दस्तावेजों पर हस्ताक्षर करने के लिए किया जा सकता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

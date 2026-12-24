@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penataan Header dan Footer Dokumen
 
 Apakah Anda ingin meningkatkan keterampilan pemformatan dokumen dengan Java? Dalam panduan lengkap ini, kami akan memandu Anda melalui proses penataan header dan footer dokumen menggunakan Aspose.Words untuk Java. Baik Anda pengembang berpengalaman atau baru memulai perjalanan, petunjuk langkah demi langkah dan contoh kode sumber kami akan membantu Anda menguasai aspek penting pemrosesan dokumen ini.
-
 
 ## Perkenalan
 
@@ -132,13 +125,3 @@ Dalam panduan lengkap ini, kami telah menjelajahi seni menata header dan footer 
 Ingatlah untuk melatih keterampilan ini dan bereksperimen dengan berbagai gaya untuk menemukan gaya yang paling sesuai untuk dokumen Anda. Aspose.Words untuk Java memberdayakan Anda untuk mengambil kendali penuh atas format dokumen Anda, membuka kemungkinan tak terbatas untuk menciptakan konten yang menakjubkan.
 
 Jadi, lanjutkan dan mulailah menyusun dokumen yang meninggalkan kesan abadi. Keahlian baru Anda dalam penataan header dan footer dokumen niscaya akan menuntun Anda menuju kesempurnaan dokumen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

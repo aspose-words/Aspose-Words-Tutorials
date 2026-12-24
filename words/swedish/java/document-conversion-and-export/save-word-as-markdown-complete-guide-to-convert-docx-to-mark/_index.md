@@ -63,10 +63,6 @@ title: Spara Word som Markdown – Komplett guide för att konvertera DOCX till 
 url: /sv/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Word som Markdown – Komplett guide för att konvertera DOCX till Markdown
 
 Har du någonsin undrat hur man **spara Word som markdown** utan att rycka upp håret? Du är inte ensam. Många utvecklare behöver ta en .docx‑fil—kanske en teknisk specifikation eller ett marknadsföringsbrief—och omvandla den till ren markdown för statiska webbplatser, dokumentationspipelines eller versionskontrollerade bloggar. De goda nyheterna? Med några rader Java och Aspose.Words kan du **konvertera docx till markdown**, kontrollera bildkvaliteten och hålla dina ekvationer skarpa.
@@ -261,8 +257,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Konvertera Word till Markdown i C# – Full guide med bildextraktion](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [spara docx som markdown – Full C#‑guide med bildextraktion](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

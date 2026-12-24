@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja dokumentów PCL przy użyciu Aspose.Words dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -205,13 +198,3 @@ W tym przewodniku opisano, jak można użyć Aspose.Words for Java do efektywnej
 **Następne kroki:**
 - Eksperymentuj z innymi funkcjami Aspose.Words, aby jeszcze bardziej usprawnić obieg dokumentów.
 - Poznaj możliwości integracji z innymi systemami, np. bazami danych lub aplikacjami internetowymi, w celu dynamicznego generowania dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

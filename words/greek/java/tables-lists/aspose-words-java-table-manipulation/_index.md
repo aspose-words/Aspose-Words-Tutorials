@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Χειρισμός Κύριου Πίνακα σε Έγγραφα Word Χρησιμοποιώντας το Aspose.Words για Java: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -206,14 +199,3 @@ System.out.println(columnText);
 
 ## Πόροι
 - [Τεκμηρίωση Aspose](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

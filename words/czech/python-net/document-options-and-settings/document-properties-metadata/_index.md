@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastnosti dokumentu a správa metadat
-
 
 ## Úvod do vlastností a metadat dokumentu
 
@@ -148,14 +141,3 @@ Chcete-li chránit citlivé informace v metadatech, můžete odebrat konkrétní
 - Pro další kontext použijte vlastní vlastnosti.
 - Pravidelně kontrolujte a aktualizujte metadata.
 - Chraňte citlivé informace obsažené v metadatech.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Python ile docx'i pdf'ye dönüştürme – Tam Kılavuz
 url: /tr/python/document-conversion/convert-docx-to-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile docx'i pdf'e dönüştür – Tam Kılavuz
 
 Her zaman **convert docx to pdf** işlemini anında yapmanız gerekti, ama hangi kütüphanenin bu işi üstleneceğinden emin değildiniz? Sadece birkaç satır kodla bir Word dosyasını şık bir PDF'e dönüştürebilir, dağıtıma ya da arşivlemeye hazır hale getirebilirsiniz.  
@@ -279,8 +275,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java için Aspose.Words kullanarak Word'i PDF'e Dönüştürme](/words/english/java/document-converting/using-document-converting/)
 - [Word Dosyasını PDF'e Dönüştür](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Word'den Erişilebilir PDF Oluştur – PDF/UA'ya Dönüştür](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

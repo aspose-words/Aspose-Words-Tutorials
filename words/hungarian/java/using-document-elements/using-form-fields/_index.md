@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Űrlapmezők használata az Aspose.Words Java-ban
-
 
 A mai digitális korban a dokumentumok automatizálása és kezelése a szoftverfejlesztés kulcsfontosságú aspektusai. Az Aspose.Words for Java robusztus megoldást kínál a Word-dokumentumokkal való programozott munkához. Ebben az oktatóanyagban végigvezetjük az űrlapmezők használatának folyamatán az Aspose.Words for Java-ban. Az űrlapmezők elengedhetetlenek az interaktív dokumentumok létrehozásához, ahol a felhasználók adatokat adhatnak meg vagy elemeket választhatnak ki.
 
@@ -106,15 +99,3 @@ Az Aspose.Words for Java leegyszerűsíti az űrlapmezők használatát a Word d
    Támogatásért és segítségért látogassa meg a [Aspose.Words fórum](https://forum.aspose.com/).
 
 Kezdj el az Aspose.Words for Java programmal dolgozni, és aknázd ki a dinamikus és interaktív Word dokumentumok létrehozásának lehetőségeit. Jó kódolást!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

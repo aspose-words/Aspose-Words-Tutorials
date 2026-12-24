@@ -22,10 +22,6 @@ title: Word दस्तावेज़ों का सारांश कै�
 url: /hi/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ों को सारांशित करने का तरीका – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **how to summarize word** फ़ाइलों को बिना पैराग्राफ़ कॉपी‑पेस्ट किए नोट्स ऐप में? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—क़ानूनी समीक्षाएँ, शोध सारांश, या त्वरित स्थिति रिपोर्ट—में बड़े `.docx` का संक्षिप्त अवलोकन प्राप्त करना एक दैनिक समस्या है।  
@@ -198,8 +194,3 @@ class Program
 --- 
 
 *और अधिक खोजने के लिए तैयार हैं? दस्तावेज़ ऑटोमेशन में गहराई से जाने के लिए हमारे ट्यूटोरियल देखें “**generate PDF with Aspose.Words**” और “**integrate Azure OpenAI with C#**”。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

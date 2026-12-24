@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Oluşturucu Olmadan TOA Alanı Ekle
 
 ## giriiş
@@ -132,14 +126,3 @@ Evet, istediğiniz paragraflara veya bölümlere yerleştirerek belirli yerlere 
 
 ### Tek bir belgede birden fazla TOA alanını nasıl işlerim?
 Farklı TOA alanlarını atayarak birden fazla TOA alanını yönetebilirsiniz. `EntryCategory` değerlerinin sağlanması ve her TOA alanının kendi kategorisine göre girdileri filtrelemesi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

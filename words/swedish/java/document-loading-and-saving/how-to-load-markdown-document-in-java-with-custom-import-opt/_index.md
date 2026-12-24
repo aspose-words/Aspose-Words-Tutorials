@@ -51,10 +51,6 @@ title: Hur man laddar ett markdown-dokument i Java med anpassade importalternati
 url: /sv/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man laddar markdown-dokument i Java med anpassade importalternativ
 
 Om du behöver **ladda markdown-dokument** samtidigt som du behåller specifik formatering, visar den här guiden en kortfattad, produktionsklar lösning. Genom att konfigurera en `LoadOptions`‑instans kan du styra hur understrykning och andra funktioner importeras från källfilen.
@@ -205,8 +201,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Ladda markdown-understrykning i Java – komplett programmeringsguide](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [Hur man laddar markdown i Java – komplett guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [Hur man läser och laddar en Markdown‑fil i Java med Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

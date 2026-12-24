@@ -24,10 +24,6 @@ title: Cách Lưu Markdown Từ Word – Hướng Dẫn Toàn Diện
 url: /vi/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Markdown Từ Word – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách lưu markdown** trực tiếp từ một tệp Word mà không mất các phương trình hay hình ảnh chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cố gắng chuyển nội dung Word phong phú sang quy trình làm việc Markdown nhẹ. Tin tốt? Chỉ với vài dòng Java và thư viện Aspose.Words, bạn có thể xuất một `.docx` thành `.md`, chuyển mọi đối tượng Office Math thành LaTeX sạch sẽ, và thậm chí chỉ định độ phân giải hình ảnh cho các ảnh nhúng.
@@ -186,8 +182,3 @@ Chúng tôi đã trình bày **cách lưu markdown** từ tài liệu Word bằn
 Bước tiếp theo? Hãy thử tích hợp đoạn mã này vào một công việc CI/CD tự động chuyển đổi tài liệu lưu dưới dạng tệp Word thành nguồn Markdown cho site của bạn. Hoặc thử nghiệm các định dạng xuất khác — HTML, PDF, hoặc thậm chí văn bản thuần — bằng cách thay thế `MarkdownSaveOptions` bằng lớp phù hợp. Tính linh hoạt của Aspose.Words cho phép bạn duy trì một nguồn duy nhất (tệp Word) trong khi xuất bản lên nhiều nền tảng.
 
 Có câu hỏi về các trường hợp đặc biệt, hoặc muốn chia sẻ cách bạn tùy chỉnh độ phân giải ảnh? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

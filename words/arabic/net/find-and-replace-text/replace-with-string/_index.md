@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال بسلسلة
-
 
 ## مقدمة
 
@@ -111,14 +104,3 @@ Aspose.Words for .NET هي مكتبة مدفوعة، ولكن يمكنك الح�
 
 ### كيف أحصل على الدعم لـ Aspose.Words لـ .NET؟
 يمكنك الحصول على الدعم من [مجتمع Aspose](https://forum.aspose.com/c/words/8) أو شراء الدعم المتميز إذا لزم الأمر.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

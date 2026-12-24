@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إظهار المراجعات في البالونات
 
 ## مقدمة
@@ -97,14 +91,3 @@ doc.Save(dataDir + "WorkingWithRevisions.ShowRevisionsInBalloons.pdf");
 
 ### هل يدعم Aspose.Words تنسيقات المستندات الأخرى بالإضافة إلى Word؟
 نعم، يدعم Aspose.Words تنسيقات المستندات المختلفة، بما في ذلك PDF وHTML وEPUB والمزيد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

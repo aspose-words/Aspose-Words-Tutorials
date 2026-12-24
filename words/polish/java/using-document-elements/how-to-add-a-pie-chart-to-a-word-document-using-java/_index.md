@@ -60,10 +60,6 @@ title: Jak dodać wykres kołowy do dokumentu Word przy użyciu Javy
 url: /pl/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj wykres kołowy do dokumentu Word – kompletny przewodnik Java
 
 Jeśli potrzebujesz **dodać wykres kołowy do dokumentu Word** programowo, ten tutorial pokazuje dokładnie, jak to zrobić przy użyciu Aspose.Words for Java. Zobaczysz pełny przepływ pracy: wczytywanie pliku DOCX, tworzenie wykresu kołowego, „wybuchanie” pierwszego kawałka oraz konwersję wykresu w pierścień poprzez ustawienie rozmiaru otworu.
@@ -318,8 +314,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak wybuchnąć kawałek kołowy w Javie – tutorial wykresów Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Utwórz wykres kołowy z Aspose.Words Java – pełny przewodnik krok po kroku](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: 'docx를 마크다운으로 저장: Aspose.Words를 사용하여 docx를 
 url: /ko/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as markdown – Complete Java Guide
 
 Word 파일을 **markdown으로 저장**해야 하는데 빈 단락을 제거하지 않는 라이브러리를 찾지 못하셨나요? 여러분만 그런 것이 아닙니다. 많은 문서 파이프라인에서 Word 파일을 Markdown으로 변환하면서 시각적 여백을 유지하는 것이 일상적인 어려움입니다. 다행히도 몇 줄의 Java 코드만으로 **docx를 markdown으로 변환**하고, 빈 줄을 보존하며, Word를 Markdown으로 한 번에 깔끔하게 내보낼 수 있습니다.  
@@ -211,8 +207,3 @@ java -cp "path/to/aspose-words.jar;." com.example.docx2md.DocxToMarkdown input.d
 
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

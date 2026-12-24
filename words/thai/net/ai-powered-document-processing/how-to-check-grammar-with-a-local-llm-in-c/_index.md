@@ -22,10 +22,6 @@ title: วิธีตรวจสอบไวยากรณ์ด้วย LLM
 url: /th/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบไวยากรณ์ด้วย LLM ภายในเครื่องใน C#
 
 เคยสงสัย **วิธีตรวจสอบไวยากรณ์** ในเอกสาร Word โดยไม่ต้องส่งข้อความของคุณไปยังคลาวด์หรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น นักพัฒนาจำนวนมากต้องการความเป็นส่วนตัวของโมเดลที่โฮสต์เองในขณะที่ยังได้รับข้อเสนอแนะจาก AI ในคู่มือนี้เราจะอธิบายขั้นตอนการลงทะเบียน LLM แบบกำหนดเอง, การกำหนดค่า Aspose.Words ให้ใช้มัน, และสุดท้าย **วิธีบันทึกไฟล์ที่แก้ไขแล้ว** — ทั้งหมดใน C# ธรรมดา
@@ -189,8 +185,3 @@ Corrected file saved to: YOUR_DIRECTORY/checked.docx
 ---
 
 *ขอให้เขียนโค้ดอย่างสนุก! หากคุณเจออุปสรรคใด ๆ ฝากคอมเมนต์ด้านล่าง—ฉันยินดีช่วยคุณปรับแต่งการตั้งค่า.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

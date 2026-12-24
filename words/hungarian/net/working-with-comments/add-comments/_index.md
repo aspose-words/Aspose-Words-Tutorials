@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzászólások hozzáadása
 
 ## Bevezetés
@@ -121,14 +115,3 @@ Igen, programozottan is eltávolíthatja a megjegyzéseket a dokumentumban talá
 ### Hozzáadhatok válaszokat a hozzászólásokhoz?
 
 Az Aspose.Words lehetővé teszi a hozzászólásláncokkal való munkát, így válaszokat adhatsz a meglévő hozzászólásokhoz a részletesebb megbeszélések érdekében.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

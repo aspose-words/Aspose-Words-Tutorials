@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des en-têtes et des pieds de page dans Aspose.Words pour Java
-
 
 Dans ce guide complet, nous vous expliquerons comment utiliser les en-têtes et pieds de page dans Aspose.Words pour Java. Les en-têtes et pieds de page sont des éléments essentiels de la mise en forme des documents, et Aspose.Words propose des outils puissants pour les créer et les personnaliser selon vos besoins.
 
@@ -235,14 +228,3 @@ Oui, vous pouvez utiliser `PageSetup.OddAndEvenPagesHeaderFooter` pour spécifie
 
 ### 5. Comment démarrer avec Aspose.Words pour Java ?
 Pour commencer, visitez le [Documentation Java d'Aspose.Words](https://reference.aspose.com/words/java/) pour des conseils complets sur l'utilisation de l'API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

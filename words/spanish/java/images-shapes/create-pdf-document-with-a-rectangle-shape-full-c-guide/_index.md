@@ -23,10 +23,6 @@ title: Crear documento PDF con una forma rectangular – Guía completa de C#
 url: /es/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento PDF con una forma rectangular – Guía completa en C#
 
 ¿Alguna vez necesitaste **crear un documento PDF** que contenga una forma con estilo personalizado, pero no sabías por dónde empezar? No estás solo. Ya sea que estés construyendo un generador de informes o un folleto de marketing, poder dibujar programáticamente un rectángulo, establecer su color de relleno, ajustar su tamaño e incluso modificar su transparencia puede hacer que tus PDFs se vean mucho más profesionales.
@@ -226,8 +222,3 @@ Si encontraste útil esta guía, dale una estrella en GitHub, compártela con un
 ---
 
 ![create pdf document with rectangle shape example](/images/rectangle-shadow.png "Screenshot showing the created PDF with a yellow rectangle and gray outer shadow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,23 +66,11 @@ og_description: Learn to set a custom chart title and control legend display in 
 og_image_alt: Guide showing code that updates a chart title and toggles the legend in a Word document using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Chart Title and Toggle Legend Visibility in Word Using Aspose.Words
 This tutorial shows how to programmatically modify a chart inside a Word document with Aspose.Words for .NET. You’ll learn to insert a column chart, replace its title with text supplied by the user, and control the legend’s visibility and overlay based on user preferences. These steps let you tailor chart presentation dynamically without manual editing.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -122,12 +110,3 @@ A: Yes—`InsertChart` returns a `Shape` that should contain a chart, but verify
 
 **Q: Can I place the legend somewhere other than the right side?**  
 A: Absolutely; assign any value from the `LegendPosition` enum (e.g., `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) to `chartLegend.Position` to reposition the legend as needed.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesindeki Paragraflara Kenarlıklar ve Gölgelendirme Uygula
 
 ## giriiş
@@ -131,15 +125,3 @@ Evet, belirli metin bölümlerine kenarlıklar ve gölgelendirme uygulayabilirsi
 
 ### Bu işlemi birden fazla paragraf için otomatikleştirebilir miyim?  
 Kesinlikle! Paragraflarınız arasında dolaşabilir ve aynı kenarlıkları ve gölgelendirme ayarlarını programatik olarak uygulayabilirsiniz.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

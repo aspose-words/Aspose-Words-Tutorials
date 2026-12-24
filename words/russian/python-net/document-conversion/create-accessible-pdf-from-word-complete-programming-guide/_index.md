@@ -30,10 +30,6 @@ title: Создание доступного PDF из Word – Полное р�
 url: /ru/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание доступного PDF из Word – Полное руководство по программированию
 
 Когда‑нибудь задумывались, как **создать доступный PDF**‑файл напрямую из документа Word, не перебирая бесконечные настройки? Вы не одиноки — доступность обязана быть, особенно для юридического, образовательного или корпоративного контента, который должен соответствовать стандарту PDF/UA‑1. В этом руководстве мы пошагово пройдем процесс преобразования `.docx` в полностью соответствующий PDF.
@@ -170,8 +166,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

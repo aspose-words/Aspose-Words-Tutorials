@@ -7,13 +7,6 @@ weight: 1530
 url: /net/programming-with-webextension/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Words Processing with Webextension
 
 The Aspose.Words for .NET tutorials on Words Processing with WebExtensions walk you through the advanced features of Words Processing with Web Extensions in your Word documents. The tutorials detail how to use the Aspose.Words APIs to create, edit, and delete web extensions, as well as interact with JavaScript code embedded in Word documents.
@@ -26,14 +19,3 @@ By following these tutorials, you will be able to fully exploit the capabilities
 | Title | Description |
 | --- | --- |
 | [Using Web Extension Task Panes](./using-web-extension-task-panes/) | Learn how to add and configure Web Extension Task Panes in Word documents using Aspose.Words for .NET in this detailed, step-by-step tutorial. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Regrouper les formes dans Word – guide complet de programmation
 url: /fr/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regrouper des formes dans Word – guide complet de programmation
 
 Si vous devez **regrouper des formes dans Word**, ce tutoriel vous guide à travers l’ensemble du processus avec Java et Aspose.Words. Vous apprendrez comment **créer un document Word vierge**, **créer une forme rectangulaire**, **définir les dimensions de la forme**, et enfin **regrouper plusieurs formes** afin qu’elles se comportent comme un seul objet.
@@ -225,14 +221,8 @@ N’hésitez pas à expérimenter, à adapter les dimensions ou à intégrer du 
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Menyisipkan bentuk persegi panjang di Word menggunakan C# – panduan len
 url: /id/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan bentuk persegi panjang di Word menggunakan C# – panduan lengkap
 
 Jika Anda perlu **insert rectangle shape** dalam dokumen Word menggunakan C#, tutorial ini menunjukkan secara tepat caranya. Anda juga akan belajar **how to group shapes** di Word, **save document as docx**, dan **how to use Builder** untuk kode yang bersih dan mudah dipelihara.
@@ -223,8 +219,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun pada teknik y
 - [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Sisipkan Bentuk dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Buat bentuk persegi panjang di Word dengan Aspose.Words – Panduan Langkah‑per‑Langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

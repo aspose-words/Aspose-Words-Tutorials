@@ -7,13 +7,6 @@ weight: 10
 url: /net/join-and-append-documents/append-document-to-blank/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Append Document To Blank
 
 ## Introduction
@@ -144,14 +137,3 @@ Yes, Aspose.Words supports various document formats, and you can append differen
 ### How can I troubleshoot if the appended document doesn't look right?
 
 Check if the destination document is completely empty before appending. Any leftover content can cause formatting issues.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Crear documento Word en Java – Insertar y ocultar imágenes con Aspose.
 url: /es/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento Word Java – Insertar y ocultar imágenes con Aspose.Words
 
 ¿Alguna vez te has preguntado cómo **create Word document java** proyectos que necesitan incrustar un logotipo pero mantenerlo invisible para el lector? No estás solo. Ya sea que estés generando contratos, informes o cartas de combinación de correspondencia, la capacidad de **insert image into docx** y luego **hide image in word** puede ser una verdadera salvación.
@@ -277,7 +273,6 @@ Siéntete libre de experimentar, adaptar el fragmento a tu propio caso de uso y 
 
 ![Diagrama que ilustra el flujo de crear un documento Word, insertar una imagen, ocultarla y guardar el archivo](image.png)
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -285,8 +280,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear documento Word Java – Añadir forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Guía completa para el procesamiento de documentos Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

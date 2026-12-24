@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và định dạng tài liệu Word trong Aspose.Words
 Aspose.Words for .NET cho phép các nhà phát triển dễ dàng tạo, chỉnh sửa và định dạng tài liệu Word theo chương trình. Ví dụ này minh họa một cách đơn giản nhưng mạnh mẽ để tạo tài liệu Word, áp dụng kiểu đoạn văn "Tiêu đề" và lưu ở định dạng .docx. Cho dù bạn đang xây dựng giải pháp tự động hóa tài liệu hay chỉ khám phá các tính năng của Aspose.Words, hướng dẫn này là điểm khởi đầu hoàn hảo. Thực hiện theo các bước dưới đây để bắt đầu định dạng tài liệu trong .NET!  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-paragraph-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 1. Tải xuống Aspose.Words cho .NET:  
    Nhận phiên bản mới nhất từ [Trang tải xuống Aspose.Words cho .NET](https://releases.aspose.com/words/net/).  
@@ -37,12 +25,3 @@ Aspose.Words for .NET cho phép các nhà phát triển dễ dàng tạo, chỉn
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

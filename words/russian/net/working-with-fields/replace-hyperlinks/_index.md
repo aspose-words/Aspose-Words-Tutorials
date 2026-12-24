@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменить гиперссылки
 
 ## Введение
@@ -101,13 +95,3 @@ Replace `"WorkingWithFields.ReplaceHyperlinks.docx"` с желаемым пут�
 
 ### Какие варианты поддержки доступны для Aspose.Words for .NET?
 Вы можете получить поддержку сообщества или отправить вопросы на [Форум Aspose.Words](https://forum.aspose.com/c/words/8).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

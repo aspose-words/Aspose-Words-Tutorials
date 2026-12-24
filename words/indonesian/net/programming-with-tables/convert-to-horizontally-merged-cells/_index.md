@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Ke Sel Gabungan Horizontal
 
 ## Perkenalan
@@ -89,14 +83,3 @@ Ya, Aspose.Words untuk .NET memungkinkan Anda menerapkan lisensi dari file dan a
 
 ### Fitur apa lagi yang ditawarkan Aspose.Words untuk .NET?  
 Aspose.Words untuk .NET menawarkan berbagai fitur termasuk pembuatan dokumen, manipulasi, konversi, dan rendering. Lihat [dokumentasi](https://reference.aspose.com/words/net/) untuk lebih jelasnya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

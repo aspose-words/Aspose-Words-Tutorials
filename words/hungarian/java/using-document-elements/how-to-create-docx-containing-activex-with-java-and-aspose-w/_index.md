@@ -54,10 +54,6 @@ title: Hogyan lehet Java és Aspose.Words segítségével ActiveX-et tartalmazó
 url: /hu/java/using-document-elements/how-to-create-docx-containing-activex-with-java-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre ActiveX-et tartalmazó docx fájlt Java-val és az Aspose.Words-szal
 
 Ha **ActiveX-et tartalmazó docx fájlt kell létrehoznod**, ez az útmutató egy komplett megoldást mutat be. Megtanulod, hogyan **helyezz be ActiveX parancsgombot** egy Word fájlba az Aspose.Words for Java segítségével, majd hogyan mentsd el az eredményt .docx formátumban, amely megnyitható a Microsoft Wordben.
@@ -244,7 +240,6 @@ Innen tovább:
 
 Kísérletezz különböző koordinátákkal, méretekkel és vezérlőtípusokkal, hogy a dokumentumod elrendezéséhez leginkább illeszkedjen. Jó kódolást!
 
-
 ## Mit érdemes még tanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess saját projektjeidben.
@@ -252,8 +247,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

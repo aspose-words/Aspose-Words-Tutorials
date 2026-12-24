@@ -54,10 +54,6 @@ title: Odzyskiwanie uszkodzonych plików DOCX – Kompletny przewodnik otwierani
 url: /pl/python/document-operations/recover-corrupted-docx-complete-guide-to-opening-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odzyskiwanie uszkodzonych DOCX – Kompletny przewodnik po otwieraniu plików Word przy użyciu Aspose
 
 Czy kiedykolwiek próbowałeś **odzyskać uszkodzone DOCX**, a napotkałeś mnóstwo komunikatów o błędach? Nie jesteś pierwszy. Niezależnie od tego, czy plik został uszkodzony podczas transferu sieciowego, czy nagłej utraty zasilania, wciąż możesz wyciągnąć z niego większość zawartości — pod warunkiem, że znasz odpowiedni trik. W tym tutorialu pokażemy dokładnie, jak **ustawić tryb odzyskiwania**, **otworzyć Word z odzyskiwaniem**, a nawet **uzyskać liczbę stron aspose**, gdy dokument zostanie załadowany.
@@ -250,8 +246,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Recover Damaged Word File – Complete Guide to Open Corrupted DOCX & Get Page](/words/english/net/programming-with-loadoptions/recover-damaged-word-file-complete-guide-to-open-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /vi/java/document-operations/aspose-words-java-handling-exceptions-formats/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác minh Chữ ký số và Xử lý Ngoại lệ & Định dạng với Aspose.Words cho Java
 
 ## Giới thiệu
@@ -255,11 +249,3 @@ A: Có, mỗi thư viện Aspose (Words, PDF, Cells, v.v.) yêu cầu một file
 **Cập nhật lần cuối:** 2026-02-06  
 **Được kiểm tra với:** Aspose.Words 25.3 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

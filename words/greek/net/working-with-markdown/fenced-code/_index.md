@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιφραγμένος Κώδικας
 
 ## Εισαγωγή
@@ -117,14 +111,3 @@ builder.Writeln("This is a fenced code block with info string - C#");
 
 ### Ποιες άλλες δυνατότητες προσφέρει το Aspose.Words;
 Το Aspose.Words προσφέρει ένα ευρύ φάσμα λειτουργιών, όπως μετατροπή εγγράφων, δημιουργία εγγράφων βάσει προτύπων, δημιουργία αναφορών και πολλά άλλα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

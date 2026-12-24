@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Gambar ke Header Dokumen Word
 
 Aspose.Words untuk .NET menyederhanakan pemrosesan dokumen Word dengan memungkinkan pengembang mengotomatiskan tugas-tugas seperti memasukkan gambar ke dalam header. Tutorial ini menunjukkan cara menggunakan kelas Document dan DocumentBuilder untuk menambahkan gambar dengan penyelarasan, dimensi, dan opsi pembungkusan yang tepat ke header utama dokumen Word. Prosesnya mudah, sehingga ideal bagi pengembang yang ingin menyempurnakan templat dokumen secara dinamis. Dengan langkah-langkah terperinci dan contoh kode, Anda akan dapat mengintegrasikan fungsionalitas ini ke dalam aplikasi .NET Anda dengan mudah.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 
 Untuk memulai Aspose.Words untuk .NET, ikuti langkah-langkah sederhana berikut:  
@@ -51,12 +39,3 @@ Untuk memulai Aspose.Words untuk .NET, ikuti langkah-langkah sederhana berikut:
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

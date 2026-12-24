@@ -21,10 +21,6 @@ title: docx を txt に保存 – C# 開発者向けクイックガイド
 url: /ja/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に保存 – 完全 C# チュートリアル
 
 **save docx as txt** が必要だったけど、数式をそのまま残す方法が分からなかったことはありませんか？ あなたは一人ではありません。多くの自動化パイプラインでは、数式のマークアップを保持しながら **convert Word to txt** する必要があり、通常のコピー＆ペーストだけではうまくいきません。  
@@ -160,8 +156,3 @@ Aspose.Words を使用した **save docx as txt** の方法、**convert word to 
 `TxtSaveOptions` の設定をいろいろ試して、エンコーディングや改行、カスタム区切り文字などを微調整してください。また、問題が発生した場合は Aspose コミュニティフォーラムで質問すると良いでしょう。
 
 コーディングを楽しんでください。テキストエクスポートがクリーンで、数式が美しくレンダリングされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

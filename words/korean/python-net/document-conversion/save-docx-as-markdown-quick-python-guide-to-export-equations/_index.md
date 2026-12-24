@@ -24,10 +24,6 @@ title: docx를 markdown으로 저장 – 방정식을 LaTeX로 내보내는 빠�
 url: /ko/python/document-conversion/save-docx-as-markdown-quick-python-guide-to-export-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 저장 – LaTeX 방정식이 포함된 Word를 Markdown으로 변환
 
 Word에서 **docx를 markdown으로 저장**하고 싶지만 수식 때문에 막히셨나요? 당신만 그런 것이 아닙니다—개발자들은 Word에서 텍스트 기반 포맷으로 옮길 때 방정식을 보존하는 데 자주 어려움을 겪습니다. 좋은 소식은? Aspose.Words for Python을 사용하면 **word를 markdown으로 변환**하면서 모든 Office Math 객체를 LaTeX으로 한 번에 렌더링할 수 있습니다.
@@ -225,8 +221,3 @@ for docx_file in glob.glob("YOUR_DIRECTORY/*.docx"):
 ![save docx as markdown example](image.png){: .img-fluid alt="save docx as markdown workflow illustration"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

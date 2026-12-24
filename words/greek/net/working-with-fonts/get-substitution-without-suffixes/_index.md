@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη αντικατάστασης χωρίς επιθήματα
 
 ## Εισαγωγή
@@ -129,14 +123,3 @@ public class DocumentSubstitutionWarnings : IWarningCallback
 ### Είναι δυνατή η αγορά προσωρινής άδειας;
 
 Ναι, μπορείτε να λάβετε προσωρινή άδεια από το [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

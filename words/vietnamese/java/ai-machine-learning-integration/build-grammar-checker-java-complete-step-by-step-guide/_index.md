@@ -32,10 +32,6 @@ title: Xây dựng Trình kiểm tra Ngữ pháp Java – Hướng dẫn chi ti�
 url: /vi/java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xây dựng Trình kiểm tra Ngữ pháp Java – Hướng dẫn chi tiết từng bước
 
 Bạn có bao giờ tự hỏi làm thế nào để **build grammar checker java** chạy cục bộ mà không gửi văn bản của mình tới API của bên thứ ba không? Bạn không phải là người duy nhất. Ở nhiều doanh nghiệp, dữ liệu không thể rời khỏi cơ sở, vì vậy mô hình ngôn ngữ tự lưu trữ là con đường duy nhất khả thi. Hướng dẫn này sẽ chỉ cho bạn cách tải tài liệu Word, tích hợp nhà cung cấp LLM tùy chỉnh, và thực hiện kiểm tra ngữ pháp dựa trên AI — tất cả bằng Java thuần.
@@ -328,8 +324,3 @@ Bạn sẽ thấy đầu ra console tương tự như mẫu đã trình bày ở
 - [Cách đặt hướng và tải tệp văn bản với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/loading-text-files/)
 - [Cách tải tài liệu RTF với mã hóa UTF-8 trong Java bằng Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words Java&#58; Hướng dẫn toàn diện về xử lý tài liệu Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

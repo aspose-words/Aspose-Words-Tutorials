@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toon grammaticale en spelfouten
 
 ## Invoering
@@ -105,15 +99,3 @@ Ja, u kunt een gratis proefperiode krijgen van [hier](https://releases.aspose.co
 
 ### Waar kan ik de documentatie voor Aspose.Words voor .NET vinden?
 De documentatie is beschikbaar [hier](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

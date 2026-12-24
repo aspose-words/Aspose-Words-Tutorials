@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 不使用文檔生成器插入高級字段
 
 ## 介紹
@@ -157,14 +151,3 @@ Aspose.Words for .NET 提供免費試用版，您可以下載 [這裡](https://r
 ### 如何獲得 Aspose.Words for .NET 的支援？
 
 如需支持，您可以訪問 [Aspose.Words 支援論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

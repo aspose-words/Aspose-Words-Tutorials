@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un documento de Word con encabezado y pie de página usando Aspose.Words
 
 Este ejemplo demuestra cómo usar Aspose.Words para .NET para crear un documento de Word con encabezado y pie de página principales. La guía le guía paso a paso por la inicialización de un nuevo documento, el acceso a las secciones de encabezado y pie de página, la adición de texto personalizado y el guardado del documento en formato DOCX. Gracias a su potente clase DocumentBuilder, Aspose.Words facilita la manipulación de documentos de Word. Tanto si añade elementos de marca como números de página, este ejemplo proporciona las bases para personalizar documentos de Word mediante programación.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/create-header-footer" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 1. Descargue Aspose.Words para .NET: Obtenga la última versión desde [Página de lanzamiento de Aspose](https://releases.aspose.com/words/net/).  
 2. Instalar Aspose.Words:  
@@ -40,12 +28,3 @@ Este ejemplo demuestra cómo usar Aspose.Words para .NET para crear un documento
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

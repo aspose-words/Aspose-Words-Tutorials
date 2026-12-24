@@ -37,10 +37,6 @@ title: Aspose.Words for Python kullanarak bir DOCX'ten markdown nasıl dışa ak
 url: /tr/python/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten Markdown Nasıl Dışa Aktarılır Aspose.Words for Python Kullanarak
 
 Bir Word belgesinden **markdown nasıl dışa aktarılır** öğrenmeniz gerekiyorsa, bu kılavuz hazır‑çalıştır bir çözüm sunar. **docx'i markdown'a dönüştürmeyi**, **denklemleri LaTeX'e dönüştürmeyi**, **belgeyi txt olarak kaydetmeyi** ve **pdf olarak kaydetmeyi** göreceksiniz – hepsi tek bir Aspose.Words for Python betiği ile.
@@ -216,8 +212,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Words kullanarak docx'i LaTeX ile markdown olarak kaydetme](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
 - [Word'den LaTeX Dışa Aktarma – DOCX'i Markdown'a Dönüştürme](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [PDF'yi kaydetme ve DOCX'i Markdown'a dönüştürme](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

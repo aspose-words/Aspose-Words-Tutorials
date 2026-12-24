@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 댓글 추가
 
 ## 소개
@@ -121,14 +115,3 @@ Aspose.Words는 댓글의 내용과 구조에 중점을 두지만, Word의 기�
 ### 댓글에 답변을 추가할 수 있나요?
 
 Aspose.Words를 사용하면 스레드된 댓글을 처리할 수 있으며, 기존 댓글에 답변을 추가하여 더욱 자세한 토론을 할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusion de documents avec DocumentBuilder
-
 
 ## Introduction à la fusion de documents avec DocumentBuilder
 
@@ -102,14 +95,3 @@ Oui, Aspose.Words prend en charge différents formats de documents, notamment DO
 ### Où puis-je trouver plus de documentation et de ressources ?
 
 Vous pouvez trouver une documentation et des ressources complètes pour Aspose.Words pour Java sur le site Web d'Aspose : [Documentation Aspose.Words pour Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

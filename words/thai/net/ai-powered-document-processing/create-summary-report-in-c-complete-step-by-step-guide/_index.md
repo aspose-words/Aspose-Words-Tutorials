@@ -42,10 +42,6 @@ title: สร้างรายงานสรุปใน C# – คู่ม�
 url: /th/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรายงานสรุปใน C# – คู่มือแบบเต็มขั้นตอน
 
 เคยสงสัย **วิธีสรุปเอกสาร Word** โดยอัตโนมัติโดยไม่ต้องคัดลอก‑วางย่อหน้าด้วยมือหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องการสรุปย่อสำหรับรายงานยาวหรืออยากใส่ข้อมูลสรุปสั้น ๆ ลงในแดชบอร์ด ความสามารถในการ **สร้างรายงานสรุป** ด้วยโปรแกรมสามารถประหยัดเวลาการทำงานด้วยมือได้หลายชั่วโมง
@@ -322,8 +318,3 @@ namespace SummaryReportDemo
 
 - [สร้าง markdown จาก Word – คู่มือ C# ฉบับเต็ม](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [สร้างเอกสาร Word พร้อมตารางโดยใช้ Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेबल को एक साथ रखें
 
 ## परिचय
@@ -101,14 +95,3 @@ doc.Save(dataDir + "WorkingWithTables.KeepTableTogether.docx");
 
 ### क्या मैं तालिका को एक साथ रखते हुए उस पर अन्य स्वरूपण लागू कर सकता हूँ?  
 बिल्कुल! आप अपनी तालिका को आवश्यकतानुसार प्रारूपित कर सकते हैं, तथा यह सुनिश्चित कर सकते हैं कि वह एक पृष्ठ पर एक साथ रहे।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

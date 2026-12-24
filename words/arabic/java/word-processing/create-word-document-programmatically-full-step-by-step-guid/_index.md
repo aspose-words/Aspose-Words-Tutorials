@@ -61,10 +61,6 @@ title: إنشاء مستند Word برمجيًا – دليل كامل خطوة 
 url: /ar/java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word برمجيًا – دليل كامل خطوة‑بخطوة
 
 هل احتجت يومًا إلى **create Word document programmatically** لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—معظم المطورين يواجهون نفس المشكلة عندما يحاولون أول مرة أتمتة ملفات Office. الخبر السار؟ ببضع أسطر من C# والمكتبة المناسبة يمكنك إنشاء ملف .docx، وإدراج عنصر تحكم محتوى، وكتابته إلى أي مجلد على القرص.
@@ -254,8 +250,3 @@ Document saved successfully to: C:\YourPath\WordAutomationDemo\Output\SDT.docx
 - [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [إنشاء مستند Word مع جدول محتويات في .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

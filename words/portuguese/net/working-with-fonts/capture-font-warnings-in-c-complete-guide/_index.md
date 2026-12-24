@@ -24,10 +24,6 @@ title: Capturar Avisos de Fonte em C# – Guia Completo
 url: /pt/net/working-with-fonts/capture-font-warnings-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Capturando Avisos de Fonte em C# – Guia Completo
 
 Já precisou **capturar avisos de fonte** ao processar um documento Word? Capturar esses avisos é essencial para **detectar fontes ausentes** e garantir que o resultado final fique exatamente como você deseja.  
@@ -253,8 +249,3 @@ Com esse padrão, você pode integrar a validação de fontes em qualquer pipeli
 - Use a mesma abordagem para capturar outros tipos de aviso, como resolução de imagens ou recursos não suportados.
 
 Tem mais dúvidas sobre manipulação de fontes ou Aspose.Words em geral? Deixe um comentário ou participe dos fóruns da comunidade Aspose. Boa codificação, e que seus documentos sempre renderizem com as fontes esperadas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

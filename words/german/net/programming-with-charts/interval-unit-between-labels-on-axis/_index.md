@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intervalleinheit zwischen Beschriftungen auf der Achse eines Diagramms
 
 ## Einführung
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Herzlichen Glückwunsch! Sie haben gelernt, wie Sie Diagramme mit Aspose.Words für .NET integrieren und bearbeiten. Diese leistungsstarke Bibliothek ermöglicht Entwicklern die mühelose Erstellung dynamischer und optisch ansprechender Dokumente.
 
-
 ## Häufig gestellte Fragen
 
 ### Was ist Aspose.Words für .NET?
@@ -101,15 +94,3 @@ Für Support und Community-Diskussionen besuchen Sie die [Aspose.Words-Forum](ht
 
 ### Wo kann ich eine Lizenz für Aspose.Words für .NET erwerben?
 Sie können eine Lizenz erwerben [Hier](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

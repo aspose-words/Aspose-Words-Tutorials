@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du skyddar dina dokument
-
 
 denna digitala tidsålder, där information är nyckeln, är det av yttersta vikt att hålla dina dokument säkra. Oavsett om det är personliga filer, affärsdokument eller konfidentiell information är det avgörande att skydda dem från obehörig åtkomst och potentiella hot. I den här omfattande guiden guidar vi dig genom processen att säkra dina dokument med Aspose.Words för Java, ett kraftfullt bibliotek för ordbehandling och dokumenthantering.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. Konvertera säkra dokument till andra format
 
 Aspose.Words för Java låter dig också konvertera dina säkrade dokument till olika format, till exempel PDF eller HTML:
@@ -200,13 +192,3 @@ Nej, Aspose.Words erbjuder inte funktioner för lösenordsåterställning. Se ti
 
 ### Kan jag anpassa utseendet på vattenstämplar?
 Ja, du kan helt anpassa utseendet på vattenstämplar, inklusive text, teckensnitt, färg, storlek och rotation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

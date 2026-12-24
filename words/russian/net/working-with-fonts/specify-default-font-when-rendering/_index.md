@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Укажите шрифт по умолчанию при рендеринге
 
 ## Введение
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 Выполнив эти шаги, вы можете гарантировать, что ваши документы Word будут отображаться с указанным шрифтом по умолчанию, сохраняя согласованность на разных платформах. Это может быть особенно полезно для документов, которые широко используются или просматриваются в системах с различной доступностью шрифтов.
 
-
 ## Часто задаваемые вопросы
 
 ### Зачем указывать шрифт по умолчанию в Aspose.Words?
@@ -101,14 +94,3 @@ Aspose.Words будет использовать ближайший доступ
 
 ### Где я могу получить поддержку, если у меня возникнут проблемы?
 Вы можете получить поддержку от сообщества Aspose и разработчиков на [Форум поддержки Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

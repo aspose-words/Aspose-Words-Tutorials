@@ -7,14 +7,7 @@
 "weight": 1490
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de documento
-
 
 El tutorial abarca diversos aspectos, como el formato de texto, párrafos, tablas, imágenes y mucho más. Ofrece ejemplos de código claros y explicaciones paso a paso para guiarte en el proceso de formatear documentos con Aspose.Words. Tanto si eres principiante como desarrollador experimentado, este tutorial será un recurso valioso para mejorar tus habilidades de formateo de documentos con Aspose.Words para .NET.
 
@@ -30,14 +23,3 @@ El tutorial abarca diversos aspectos, como el formato de texto, párrafos, tabla
 | [Cambiar el espaciado y la sangría de párrafos asiáticos en un documento de Word](./change-asian-paragraph-spacing-and-indents/) | Aprenda a cambiar el espaciado y las sangrías de párrafos asiáticos en documentos de Word usando Aspose.Words para .NET con esta guía completa paso a paso. |
 | [Ajustar a la cuadrícula en un documento de Word](./snap-to-grid/) Aprenda a habilitar la función Ajustar a la cuadrícula en documentos de Word con Aspose.Words para .NET. Este tutorial detallado incluye los prerrequisitos, una guía paso a paso y preguntas frecuentes.
 | [Obtener separador de estilo de párrafo en un documento de Word](./get-paragraph-style-separator/) Aprenda a identificar y manejar separadores de estilos de párrafo en documentos de Word usando Aspose.Words para .NET con este completo tutorial paso a paso. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

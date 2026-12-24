@@ -20,10 +20,6 @@ title: 捕捉 C# 中的字型警告 – 完整指南
 url: /zh-hant/net/working-with-fonts/capture-font-warnings-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中捕獲字體警告 – 完整指南
 
 有沒有需要在處理 Word 文件時**捕獲字體警告**？捕獲字體警告對於**偵測缺失字體**以及確保最終輸出與您預期完全相同至關重要。  
@@ -249,8 +245,3 @@ Document loaded successfully.
 - 使用相同方法捕獲其他警告類型，例如影像解析度或不支援的功能。
 
 對字體處理或 Aspose.Words 有其他問題嗎？歡迎留言或前往 Aspose 社群論壇。祝開發愉快，願您的文件永遠以預期的字體呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

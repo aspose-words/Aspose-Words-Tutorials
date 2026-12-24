@@ -19,10 +19,6 @@ title: 如何在 Aspose.Words 中检测字体 – 处理警告和设置
 url: /zh/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Words 中检测字体 – 处理警告与设置
 
 是否曾经想过在 Word 文档投入生产之前**如何检测字体**？你并不是唯一有此困惑的人。缺失的字体会导致布局灾难，如果没有适当的警告，你可能在不知情的情况下发布出错的 PDF 或 DOCX。  
@@ -182,8 +178,3 @@ else
 - 在 CI/CD 流水线中自动化警告检查，阻止包含字体问题的发布——这对将**处理警告**作为质量门的团队尤为理想。
 
 如果你对 **aspose 字体设置** 有更多疑问，或需要将其集成到更大的服务中，请在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

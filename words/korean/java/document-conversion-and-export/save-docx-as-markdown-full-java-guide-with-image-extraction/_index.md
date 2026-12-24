@@ -52,10 +52,6 @@ title: docx를 markdown으로 저장 – 이미지 추출 포함 전체 Java 가
 url: /ko/java/document-conversion-and-export/save-docx-as-markdown-full-java-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 저장 – 완전한 Java 가이드
 
 임베디드된 그림을 잃지 않고 **docx를 markdown으로 저장하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 풍부한 Word 문서를 가벼운 Markdown 파일로 변환하면서 이미지도 그대로 유지해야 합니다. 이 튜토리얼에서는 Aspose.Words for Java를 사용한 실용적인 솔루션을 단계별로 살펴보고, 동시에 지속적으로 제기되는 “**docx에서 이미지 추출하는 방법**” 질문에도 답변합니다.
@@ -235,8 +231,3 @@ public class MarkdownResourceCallback {
 
 - [docx를 markdown으로 변환 – Aspose.Words로 수학 방정식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [DOCX 변환 시 Markdown에 이미지를 삽입하는 방법](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

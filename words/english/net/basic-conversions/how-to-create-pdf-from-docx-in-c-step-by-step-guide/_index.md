@@ -21,10 +21,6 @@ title: How to Convert DOCX to PDF with Aspose.Words in C# – Step‑by‑Step G
 url: /net/basic-conversions/how-to-create-pdf-from-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create PDF from DOCX in C# – Complete Guide
 
 Ever wondered **how to create PDF** from a Word document without wrestling with fiddly command‑line tools? You're not the only one. In many enterprise apps we need to turn `.docx` files into PDFs on the fly—think invoices, reports, or legal contracts. The good news? With a few lines of C# and the Aspose.Words library, the whole process is a piece of cake.
@@ -197,8 +193,3 @@ Next, you might explore:
 Give it a spin, tweak the options, and let the library do the heavy lifting. Happy coding!
 
 ![how to create pdf using Aspose.Words in C#](path/to/image.png "how to create pdf using Aspose.Words in C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

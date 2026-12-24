@@ -10,12 +10,6 @@ url: /es/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un gráfico de columnas usando Aspose.Words para Java
 
 En este tutorial usted **creará un gráfico de columnas** visualizaciones directamente dentro de documentos Word usando Aspose.Words for Java. Recorreremos la creación de diferentes tipos de gráficos, la adición de múltiples series, el formato de etiquetas de datos del gráfico, el cambio del tipo de eje e incluso ocultar un eje del gráfico cuando necesite una apariencia más limpia. Al final tendrá un enfoque sólido y listo para producción para incrustar gráficos enriquecidos en sus documentos.
@@ -179,11 +173,3 @@ Hemos cubierto todo lo que necesita para **crear visualizaciones de gráficos de
 **Última actualización:** 2025-12-13  
 **Probado con:** Aspose.Words for Java 24.12 (última)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

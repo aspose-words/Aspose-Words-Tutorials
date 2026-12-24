@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προηγμένες τεχνικές εύρεσης και αντικατάστασης σε έγγραφα του Word
-
 
 ## Εισαγωγή στις τεχνικές προηγμένης εύρεσης και αντικατάστασης σε έγγραφα του Word
 
@@ -127,14 +120,3 @@ doc.save("path/to/save/document.docx")
 ### Μπορώ να αντικαταστήσω κείμενο ενώ παρακολουθώ τις αλλαγές που έγιναν;
 
 Ναι, μπορείτε να παρακολουθείτε τις αλλαγές χρησιμοποιώντας το `revision` χαρακτηριστικό του Aspose.Words. Σας επιτρέπει να παρακολουθείτε όλες τις τροποποιήσεις που έγιναν στο έγγραφο.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

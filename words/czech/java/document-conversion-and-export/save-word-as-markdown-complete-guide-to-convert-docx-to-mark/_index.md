@@ -62,10 +62,6 @@ title: Uložte Word jako Markdown – Kompletní průvodce převodem DOCX na Mar
 url: /cs/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako Markdown – Kompletní průvodce převodem DOCX na Markdown
 
 Už jste se někdy ptali, jak **uložit Word jako markdown** bez toho, aby vám to vypadalo jako ztráta vlasů? Nejste v tom sami. Mnoho vývojářů potřebuje vzít soubor .docx — možná technickou specifikaci nebo marketingový brief — a převést jej na čistý markdown pro statické weby, dokumentační pipeline nebo blogy pod verzovacím systémem. Dobrá zpráva? Několika řádky Java a Aspose.Words můžete **převést docx na markdown**, řídit kvalitu obrázků a udržet rovnice ostré.
@@ -252,8 +248,3 @@ Máte další otázky? Zanechte komentář, vyzkoušejte kód a dejte nám věd�
 - [Uložit obrázky z Wordu – Převod Wordu na Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Převod Wordu na Markdown v C# – Kompletní průvodce s extrakcí obrázků](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [uložit docx jako markdown – Kompletní průvodce v C# s extrakcí obrázků](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

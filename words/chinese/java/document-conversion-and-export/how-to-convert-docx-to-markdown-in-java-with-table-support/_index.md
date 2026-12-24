@@ -34,10 +34,6 @@ title: 如何在 Java 中将 docx 转换为带表格支持的 Markdown
 url: /zh/java/document-conversion-and-export/how-to-convert-docx-to-markdown-in-java-with-table-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中将 docx 转换为 markdown（支持表格）
 
 如果您需要 **快速将 docx 转换为 markdown**，本指南将展示使用 Aspose.Words for Java 的完整解决方案。您将学习如何 **将 Word 保存为 markdown**，通过将表格导出为 HTML 来保留表格，并生成可供静态站点生成器或文档流水线使用的干净 `.md` 文件。
@@ -232,8 +228,3 @@ public class DocxToMarkdown {
 - [Extract and Save Word Images – Convert DOCX to Markdown Using Aspose.Words for Java API](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Convert DOCX to Markdown with Aspose.Words for Java – Save DOCX as Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
 - [Save Word as Markdown – Export Tables to HTML with Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

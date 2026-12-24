@@ -50,10 +50,6 @@ title: Ομαδοποίηση σχημάτων στο Word – πλήρης οδ
 url: /el/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ομαδοποίηση σχημάτων στο Word – πλήρης προγραμματιστικός οδηγός
 
 Αν χρειάζεται να **ομαδοποιήσετε σχήματα στο Word**, αυτό το tutorial σας καθοδηγεί βήμα‑βήμα στη διαδικασία με Java και Aspose.Words. Θα μάθετε πώς να **δημιουργήσετε ένα κενό έγγραφο Word**, **δημιουργήσετε ορθογώνιο σχήμα**, **ορίσετε διαστάσεις σχήματος**, και τελικά **ομαδοποιήσετε πολλαπλά σχήματα** ώστε να συμπεριφέρονται ως ένα ενιαίο αντικείμενο.
@@ -230,8 +226,3 @@ public class GroupShapesDemo {
 - [Χρήση Σχημάτων Εγγράφου στο Aspose.Words για Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Δημιουργία Εγγράφου Word με Java – Προσθήκη Ορθογώνιου Σχήματος με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Δημιουργία Ομαδικού Σχήματος σε Έγγραφο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

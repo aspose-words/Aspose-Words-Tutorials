@@ -25,10 +25,6 @@ title: Hoe LLM te gebruiken met Aspose.Words – Alinea’s herschrijven in C#
 url: /nl/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe LLM te gebruiken met Aspose.Words – Alinea’s herschrijven in C#
 
 Heb je je ooit afgevraagd **hoe je LLM** kunt gebruiken om een Word‑document te polijsten zonder het handmatig te openen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze *alinea‑tekst* programmatically moeten vervangen, maar geen nette AI‑gedreven workflow hebben.
@@ -269,8 +265,3 @@ Nu je **how to use llm** voor een enkele alinea onder de knie hebt, overweeg dan
 We hebben de volledige stroom van **how to use llm** met Aspose.Words doorlopen: een document laden, **connect to local llm**, een alinea extraheren, **rewrite text using ai**, **replace paragraph text**, en uiteindelijk het resultaat opslaan. De code is zelf‑containend, werkt direct, en laat een praktische manier zien om AI te combineren met traditionele documentautomatisering.
 
 Probeer het, pas de prompts aan, en laat
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

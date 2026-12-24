@@ -57,10 +57,6 @@ title: AI-dokumentsammanfattning i C# – komplett guide
 url: /sv/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI-dokument sammanfattning i C# – komplett guide
 
 Om du behöver **ai document summarization** för en Word-fil, visar den här handledningen hur du gör det i C# från början till slut. Du kommer att lära dig hur du **load a docx file**, konfigurerar **summarization options**, och anropar antingen OpenAI eller Google för att **summarize text openai**‑stil eller **summarize docx google**‑stil.
@@ -254,8 +250,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hämta text i Word-dokument med Ranges](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Spara dokument som TXT – Komplett C#‑guide för att konvertera DOCX till vanlig text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Läs in med kodning i Word-dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

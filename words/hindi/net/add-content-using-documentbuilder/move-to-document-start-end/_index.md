@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में दस्तावेज़ आरंभ अंत पर ले जाएँ
 
 ## परिचय
@@ -93,15 +87,3 @@ Console.WriteLine("\nThis is the end of the document.");
 
 ### मैं .NET के लिए Aspose.Words पर अधिक ट्यूटोरियल कहां पा सकता हूं?  
 आप इसकी जांच कर सकते हैं [प्रलेखन](https://reference.aspose.com/words/net/) या उनके पास जाएँ [सहयता मंच](https://forum.aspose.com/c/words/8) अधिक सहायता के लिए.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตารางและการจัดรูปแบบ
-
-
 
 ## บทนำเกี่ยวกับตารางและการจัดรูปแบบในบทช่วยสอน Aspose.Words
 
@@ -48,13 +40,3 @@
 เรียนรู้วิธีเพิ่มประสิทธิภาพตารางสำหรับการนำเสนอข้อมูลในเอกสาร Word โดยใช้ Aspose.Words สำหรับ Python เพิ่มความสามารถในการอ่านและความน่าสนใจทางภาพด้วยคำแนะนำทีละขั้นตอนและตัวอย่างโค้ดต้นฉบับ
 ### [สไตล์และการจัดรูปแบบตารางเอกสาร](./document-table-styles-formatting/)
 เรียนรู้วิธีการกำหนดรูปแบบและสไตล์ของตารางเอกสารโดยใช้ Aspose.Words สำหรับ Python สร้าง ปรับแต่ง และส่งออกตารางด้วยคำแนะนำทีละขั้นตอนและตัวอย่างโค้ด ปรับปรุงการนำเสนอเอกสารของคุณวันนี้! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

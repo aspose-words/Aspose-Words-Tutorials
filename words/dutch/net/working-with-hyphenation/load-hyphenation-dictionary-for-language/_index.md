@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laad afbrekingswoordenboek voor taal
 
 ## Invoering
@@ -117,14 +111,3 @@ Aspose.Words ondersteunt het opslaan van documenten in verschillende formaten, w
 ### Heb ik een licentie nodig om Aspose.Words te gebruiken?
 
 Ja, Aspose.Words vereist een licentie voor volledige functionaliteit. U kunt een licentie aanschaffen. [hier](https://purchase.aspose.com/buy) of een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

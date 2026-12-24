@@ -37,10 +37,6 @@ title: C# ile belgede yazı tipi ikamesi nasıl yapılır
 url: /tr/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge içinde Yazı Tipi Değiştirme – Tam C# Öğreticisi
 
 Eğer **font substitution in document** özelliğini kullanarak eski Çin dosyalarını doğru şekilde görüntülemek istiyorsanız, bu kılavuz tam olarak nasıl yapılacağını gösterir. Doğru metin kodlamasını yapılandırarak ve eski bir yazı tipini modern bir yazı tipiyle değiştirerek, son DOCX’in istediğiniz gibi görüntülenmesini garantilersiniz.
@@ -228,16 +224,9 @@ Farklı hedef yazı tipleriyle denemeler yapmaktan veya tam taşınabilirlik iç
 
 İyi kodlamalar!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

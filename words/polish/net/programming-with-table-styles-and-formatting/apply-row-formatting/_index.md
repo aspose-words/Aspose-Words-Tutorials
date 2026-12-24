@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj formatowanie wiersza
 
 ## Wstęp
@@ -117,14 +111,3 @@ Oczywiście! Możesz dodać obramowania do wierszy, ustawiając `Borders` własn
 
 ### Jak stosować formatowanie warunkowe do wierszy?  
 Możesz użyć logiki warunkowej w swoim kodzie, aby zastosować różne formatowanie na podstawie określonych warunków.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

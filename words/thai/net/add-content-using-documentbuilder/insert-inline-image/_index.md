@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกภาพอินไลน์ในเอกสาร Word
 
 ## การแนะนำ
@@ -91,14 +85,3 @@ doc.Save(dataDir + "InsertInlineImage.docx");
 
 ### ฉันสามารถฝังรูปภาพจาก URL ลงในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ได้หรือไม่
 ใช่ คุณสามารถดาวน์โหลดรูปภาพจาก URL โดยใช้ไลบรารี .NET จากนั้นแทรกเข้าในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec Pdfloadoptions
 
 Les tutoriels Aspose.Words pour .NET sur le traitement de texte avec PDFLoadOptions sont une ressource précieuse pour les développeurs qui utilisent des fichiers PDF dans leurs applications. Ces tutoriels offrent une présentation détaillée de l'utilisation de la classe PDFLoadOptions pour personnaliser le chargement des fichiers PDF.
@@ -26,14 +20,3 @@ Avec ces tutoriels, vous pourrez optimiser le processus de chargement des fichie
 | --- | --- |
 | [Charger un PDF crypté](./load-encrypted-pdf/) Apprenez à charger des PDF chiffrés avec Aspose.Words pour .NET grâce à notre tutoriel étape par étape. Maîtrisez le chiffrement et le déchiffrement de vos PDF en un rien de temps. |
 | [Charger la plage de pages du PDF](./load-page-range-of-pdf/) | Apprenez à charger des plages de pages spécifiques à partir d'un PDF avec Aspose.Words pour .NET grâce à ce tutoriel complet et détaillé. Idéal pour les développeurs .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

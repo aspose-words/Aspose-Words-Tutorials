@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécifier la police par défaut lors du rendu
 
 ## Introduction
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 En suivant ces étapes, vous pouvez garantir que vos documents Word s'affichent avec une police par défaut spécifique, garantissant ainsi la cohérence sur différentes plateformes. Cela peut être particulièrement utile pour les documents largement partagés ou consultés sur des systèmes dont la disponibilité des polices varie.
 
-
 ## FAQ
 
 ### Pourquoi spécifier une police par défaut dans Aspose.Words ?
@@ -101,14 +94,3 @@ Oui, Aspose.Words pour .NET prend en charge une large gamme de formats de docume
 
 ### Où puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez obtenir du soutien de la communauté Aspose et des développeurs sur le [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

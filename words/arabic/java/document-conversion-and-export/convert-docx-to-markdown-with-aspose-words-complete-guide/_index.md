@@ -57,10 +57,6 @@ title: تحويل docx إلى markdown باستخدام Aspose.Words – دلي�
 url: /ar/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل docx إلى markdown باستخدام Aspose.Words – دليل كامل
 
 إذا كنت بحاجة إلى **تحويل docx إلى markdown** مع الحفاظ على كل معادلة Office Math سليمة، فقد وصلت إلى المكان الصحيح. يوضح هذا الدرس كيفية **حفظ Word كـ markdown** وتصدير المعادلات تلقائيًا إلى LaTeX (أو HTML/TEXT) باستخدام Aspose.Words for .NET، بحيث لا تحتاج أبدًا إلى نسخ‑لصق الصيغ يدويًا.
@@ -241,9 +237,3 @@ foreach (string file in files)
 
 - [تحويل Markdown إلى Docx باستخدام Aspose Words للـ Java خطوة بخطوة](/words/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
 - [كيفية حفظ Markdown كـ Docx باستخدام Aspose Words للـ Java](/words/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

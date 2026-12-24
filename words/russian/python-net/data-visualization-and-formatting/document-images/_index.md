@@ -7,12 +7,7 @@ weight: 11
 url: /ru/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Повышение эффективности документа с помощью мультимедийных изображений
-
 
 ## Введение
 
@@ -168,9 +163,3 @@ Aspose.Words поддерживает экспорт документов в р�
 ### Как я могу гарантировать, что размер файла моего документа не станет слишком большим?
 
 Чтобы управлять размером файла, рассмотрите возможность оптимизации изображений для Интернета и использования соответствующих настроек сжатия при сохранении документа.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

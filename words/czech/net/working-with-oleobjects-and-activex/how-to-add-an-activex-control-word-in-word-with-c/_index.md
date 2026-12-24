@@ -36,10 +36,6 @@ title: Jak přidat ActiveX ovládací prvek do Wordu pomocí C#
 url: /cs/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat ActiveX control word do Wordu pomocí C#
 
 Pokud potřebujete vložit **ActiveX control word** do souboru Microsoft Word, tento průvodce vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad, který vloží klikací tlačítko, uloží dokument a funguje s nejnovější verzí Aspose.Words pro .NET.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vkládání OLE objektů a ActiveX ovládacích prvků do Word dokumentů](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Přidání Combo Box formulářového pole do Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Přidání Check Box formulářového pole do Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Hogyan töltsünk be betűtípusokat a .NET-ben – Betűtípus-beállít
 url: /hu/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be betűtípusokat .NET-ben – Betűtípus beállítások és figyelmeztetések
 
 Gondolkodtál már azon, **hogyan töltsünk be betűtípusokat** egy .NET dokumentumba anélkül, hogy a hajadhoz nyúlnál? Nem vagy egyedül. Hiányzó glyfek, csendes helyettesítések és titokzatos figyelmeztetések egyszerű jelentésgenerátort rémálommá változtathatnak.  
@@ -247,8 +243,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Betűtípus mappák beállítása – rendszer és egyedi mappa](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [Hogyan észleljük a betűtípusokat az Aspose.Words‑ben – figyelmeztetések és beállítások kezelése](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Comment ajouter un ActiveX et insérer un diagramme circulaire dans un do
 url: /fr/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter ActiveX et insérer un diagramme circulaire dans un document Word
 
 Si vous avez besoin de **comment ajouter ActiveX** contrôles et d'intégrer un graphique dans un document Word, ce tutoriel vous montre une solution complète et exécutable. En utilisant Aspose.Words, vous pouvez placer un ActiveX CommandButton, créer un diagramme circulaire, éclater une tranche pour la mettre en évidence, et enfin **enregistrer au format DOCX** en quelques lignes de C#.
@@ -213,8 +209,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

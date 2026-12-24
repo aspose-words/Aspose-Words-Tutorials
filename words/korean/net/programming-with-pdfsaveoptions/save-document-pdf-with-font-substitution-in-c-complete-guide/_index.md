@@ -30,10 +30,6 @@ title: C#에서 폰트 대체를 사용하여 PDF 문서 저장하기 – 완전
 url: /ko/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document PDF with Font Substitution in C# – Complete Guide
 
 Word 파일에서 **PDF 문서 저장**을 할 때 글꼴이 최종 PDF에서 잘못 표시된 적이 있나요? 당신만 그런 것이 아닙니다—원본 글꼴이 대상 머신에 설치되어 있지 않을 때 글꼴 불일치는 흔한 골칫거리입니다.  
@@ -238,8 +234,3 @@ class Program
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Embed Subset Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Embed Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

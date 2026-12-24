@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter entre unidades de medida
 
 ## Introdução
@@ -108,14 +102,3 @@ Sim, você pode personalizar margens e outras configurações para diferentes se
 
 ### Quais outros recursos o Aspose.Words oferece?
 O Aspose.Words oferece suporte a uma ampla gama de recursos, incluindo conversão de documentos, mala direta e diversas opções de formatação. Confira [documentação](https://reference.aspose.com/words/net/) para mais detalhes.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

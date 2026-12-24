@@ -7,10 +7,6 @@ weight: 10
 url: /fr/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher Masquer les signets dans un document Word
 
 ## Introduction
@@ -158,9 +154,3 @@ Si le signet n'existe pas, la méthode générera une erreur. Assurez-vous que l
 
 ### Comment puis-je obtenir de l'aide si je rencontre des problèmes ?
  Vous pouvez obtenir le soutien de la communauté Aspose[ici](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

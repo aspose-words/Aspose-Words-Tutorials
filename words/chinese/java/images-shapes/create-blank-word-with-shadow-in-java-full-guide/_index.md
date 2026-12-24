@@ -20,10 +20,6 @@ title: 在 Java 中创建带阴影的空白文字 – 完整指南
 url: /zh/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建带阴影的空白 Word 文档 – 完整指南
 
 是否曾需要 **create blank word** 文件并让它看起来更精致？你并不孤单。在许多报表或模板生成项目中，第一步往往是生成一个空的 Word 文档，然后在其中加入带阴影的形状，以获得更专业的效果。  
@@ -180,8 +176,3 @@ private static void applyShadow(Shape shape, java.awt.Color color,
 - **探索其他格式化选项**，如线条样式、填充颜色或渐变填充——Aspose.Words 为这些提供了丰富的 API。
 
 随意调整模糊半径、偏移量或颜色，直至阴影与文档的设计语言完美契合。祝编码愉快，愿你生成的 Word 文件始终更加精致！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال النص في التذييل
 
 ## مقدمة
@@ -114,14 +108,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceTextInFooter.docx");
 
 ### كيف يمكنني التعامل مع تذييلات متعددة في مستند؟
 إذا كانت مستندك تحتوي على أقسام متعددة بتذييلات مختلفة، فقم بالتكرار في كل قسم وقم بتطبيق استبدال النص لكل تذييل على حدة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

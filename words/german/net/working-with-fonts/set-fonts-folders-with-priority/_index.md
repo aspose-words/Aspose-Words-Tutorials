@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie Schriftartenordner mit Priorität fest
 
 ## Einführung
@@ -98,14 +92,3 @@ Die Systemschriftarten sind standardmäßig immer enthalten, Sie können ihre Pr
 
 ### Ist es möglich, Netzwerkpfade für benutzerdefinierte Schriftartenordner zu verwenden?
 Ja, Sie können Netzwerkpfade als benutzerdefinierte Schriftartenordner angeben und so Schriftartenressourcen an einem Netzwerkspeicherort zentralisieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

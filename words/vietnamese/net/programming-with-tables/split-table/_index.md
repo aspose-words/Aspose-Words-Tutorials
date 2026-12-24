@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảng chia đôi
 
 ## Giới thiệu
@@ -128,14 +122,3 @@ Có, Aspose.Words cho .NET cũng hỗ trợ các thao tác trên các bảng l�
 
 ### Tôi có thể tự động hóa quy trình này cho nhiều tài liệu không?
 Hoàn toàn có thể! Bạn có thể tạo một tập lệnh hoặc ứng dụng để tự động hóa quá trình tách bảng cho nhiều tài liệu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

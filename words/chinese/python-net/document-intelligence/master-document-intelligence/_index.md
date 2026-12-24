@@ -7,12 +7,7 @@ weight: 10
 url: /zh/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握文档智能
-
 
 ## 了解文档智能
 
@@ -308,10 +303,3 @@ Aspose.Words 允许用户在 Word 文档中使用表格、图表、图像和形�
 
 ### 机器学习算法可以与 Aspose.Words 一起用于文档分类吗？
 是的，用户可以结合 Aspose.Words 使用机器学习算法（例如 scikit-learn 提供的算法）根据文档内容对其进行分类，帮助组织和分类大型文档存储库。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

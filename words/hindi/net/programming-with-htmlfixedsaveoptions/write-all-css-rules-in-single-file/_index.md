@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सभी CSS नियम एकल फ़ाइल में लिखें
 
 ## परिचय
@@ -98,15 +92,3 @@ Aspose.Words एक निःशुल्क परीक्षण प्रद�
 
 ### मैं .NET के लिए Aspose.Words पर अधिक संसाधन कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/words/net/) व्यापक गाइड और एपीआई संदर्भ के लिए.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

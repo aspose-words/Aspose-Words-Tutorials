@@ -34,10 +34,6 @@ title: Como estilizar gráfico em um documento Word usando Python
 url: /pt/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como aplicar estilo a um gráfico em um documento Word usando Python
 
 Se você precisa **como estilizar gráfico** em um arquivo Word, este tutorial mostra os passos exatos. Ao final das duas primeiras frases, você saberá como carregar um documento Word com Python, recuperar um gráfico e aplicar um estilo de gráfico predefinido. Esta solução funciona com a biblioteca Aspose.Words for Python e não requer edição manual do documento.
@@ -210,8 +206,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Inserir Gráfico de Colunas em um Documento Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Inserir Gráfico de Colunas Simples em um Documento Word](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Inserir Gráfico de Área em um Documento Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: การแทนที่ฟอนต์ของ Aspose – วิธ�
 url: /th/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – คู่มือเต็มสำหรับการกำหนดค่า Font Settings
 
 เคยเจอเอกสารที่ทันใดนั้นสลับฟอนต์ที่คุณกำหนดเองเป็นฟอนต์ทั่วไปหรือไม่? นั่นคือ **aspose font substitution** ทำหน้าที่ของมัน—แทนที่ฟอนต์ที่หายไปด้วยฟอนต์ที่ใกล้เคียงที่สุดที่มันหาได้ มันสะดวก แต่ถ้าคุณต้องการรู้ *อย่างแม่นยำ* ว่าฟอนต์ใดถูกสลับ คุณต้องเข้าถึงระบบคำเตือนของไลบรารีและกำหนดค่า font settings ด้วยตนเอง
@@ -242,8 +238,3 @@ Happy coding, and may your documents always render with the right typeface!
 ---  
 
 ![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

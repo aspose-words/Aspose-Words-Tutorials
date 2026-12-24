@@ -24,10 +24,6 @@ title: Αποθήκευση docx ως markdown – Πλήρης οδηγός C# 
 url: /el/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση docx ως markdown – Πλήρης Εκπαίδευση C#
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε docx ως markdown** αλλά δεν ήξερες πώς να διατηρήσεις τις ενσωματωμένες εικόνες; Δεν είσαι μόνος. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν η μετατροπή αφαιρεί τις εικόνες, αφήνοντας το αρχείο Markdown κενό. Σε αυτόν τον οδηγό θα περάσουμε βήμα-βήμα από μια πρακτική λύση που όχι μόνο **μετατρέπει word σε markdown** αλλά επίσης δείχνει **πώς να εξάγετε εικόνες**, δημιουργεί αυτόματα **φάκελο πόρων**, και ρυθμίζει σωστά τις **επιλογές markdown** για καθαρό αποτέλεσμα.
@@ -230,8 +226,3 @@ class Program
 - Εμβαθύνετε στις άλλες μορφές εξόδου του Aspose (HTML, PDF) και δείτε πώς λειτουργεί το ίδιο μοτίβο callback.
 
 Έχετε περισσότερα σενάρια που σας ενδιαφέρουν; Αφήστε ένα σχόλιο ή ανοίξτε νέο ζήτημα στα φόρουμ του Aspose. Καλή μετατροπή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Создание пустого документа Word с скрытым
 url: /ru/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пустого документа Word со скрытой эллипсной фигурой – Полное руководство на C#
 
 Когда‑нибудь нужно было создать **пустой документ Word**, а затем скрыть в нём форму? Возможно, вы генерируете шаблон, где определённые маркеры должны оставаться невидимыми до более позднего шага. В этом руководстве мы подробно разберём, **как скрыть форму**, как **создать скрытый объект**, и даже как **создать эллипсную форму** с помощью Aspose.Words для .NET. К концу вы получите готовый фрагмент C#, который создаёт DOCX‑файл с невидимым эллипсом.
@@ -227,8 +223,3 @@ class HiddenEllipseDemo
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

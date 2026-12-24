@@ -79,10 +79,6 @@ title: 'Wie man LaTeX aus Word exportiert: DOCX in Markdown konvertieren & als P
 url: /de/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX aus Word exportieren: DOCX in Markdown konvertieren & als PDF speichern
 
 Ever wondered **how to export LaTeX** from a Word file without losing any of those fancy equations? You're not alone. In many projects—academic papers, technical blogs, or internal docs—people need to pull LaTeX out of a `.docx`, turn the whole thing into markdown, and still keep a tidy PDF version for distribution.  
@@ -319,9 +315,3 @@ A: Nicht nativ; PDFs verstehen kein LaTeX. Sie müssten die Gleichungen zuerst a
 - [Wie man LaTeX aus Docx exportiert – vollständiger Java‑Leitfaden](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [Docx nach Markdown konvertieren – vollständiger Leitfaden mit Mathe‑Export](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [Docx als Txt speichern mit LaTeX‑Mathe‑Export – vollständiger Java‑Leitfaden](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

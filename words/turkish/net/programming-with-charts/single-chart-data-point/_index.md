@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Grafikteki Tek Bir Grafik Veri Noktasını Özelleştirin
 
 ## giriiş
@@ -149,14 +143,3 @@ Aspose.Words, görselleri doğrudan işaretçi olarak kullanmayı desteklemese d
 ### Grafikteki veri noktalarını canlandırmak mümkün müdür?
 
 Aspose.Words for .NET grafik veri noktaları için animasyonu desteklemez. Ancak, diğer araçları kullanarak animasyonlu grafikler oluşturabilir ve bunları Word belgelerinize gömebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

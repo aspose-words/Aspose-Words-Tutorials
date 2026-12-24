@@ -61,10 +61,6 @@ title: Как создать элемент управления ActiveX в до
 url: /ru/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать элемент управления ActiveX в документе Word с помощью C#
 
 Если вам нужно **создать элемент управления ActiveX** внутри файла Microsoft Word, это руководство покажет, как это сделать. Вы увидите, как **добавить кнопку в Word**, задать её размеры и сделать элемент кликабельным — всё с помощью небольшого, автономного C#‑приложения.
@@ -252,17 +248,10 @@ for (int i = 0; i < 3; i++)
 
 Не стесняйтесь экспериментировать с различными размерами
 
-
 ## Что вам следует изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Создать документ Word с плавающим изображением в .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Создать документ Word с верхним и нижним колонтитулом с помощью Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Создать доступный PDF из Word – Полное руководство](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

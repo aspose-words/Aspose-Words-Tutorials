@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stampa di pagine specifiche del documento
-
 
 ## Introduzione
 
@@ -107,14 +100,3 @@ Sì, puoi stampare sezioni specifiche di un documento Word specificando le pagin
 ### È disponibile una versione di prova di Aspose.Words per Java?
 
 Sì, puoi scaricare una versione di prova di Aspose.Words per Java dal sito web. Questo ti permette di esplorare le funzionalità della libreria e di verificare se soddisfa le tue esigenze prima di acquistare una licenza.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: c# worddocument laden – detecteer & verwerk ontbrekende lettertypen
 url: /nl/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Detecteer & behandel ontbrekende lettertypen
 
 Heb je ooit **c# load word document** moeten gebruiken en je afgevraagd of elk lettertype correct wordt weergegeven? Je bent niet de enige. Ontbrekende lettertypen zijn een stille boosdoener die een perfect opgemaakt rapport in een rommelige puinhoop kan veranderen.  
@@ -205,8 +201,3 @@ Volgende stappen die je kunt verkennen:
 - **Integratie met ASP.NET Core:** Maak een API‑endpoint beschikbaar die een Word‑bestand accepteert, de detectieroutine uitvoert, en een JSON‑rapport teruggeeft.
 
 Probeer die ideeën uit, en je wordt de go‑to persoon voor betrouwbare documentweergave in je team. Veel plezier met coderen, en moge je lettertypen altijd gevonden worden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

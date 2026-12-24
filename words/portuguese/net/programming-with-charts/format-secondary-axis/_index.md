@@ -84,23 +84,11 @@ og_description: Adicione um eixo X secundário a um gráfico de linhas Word e fo
 og_image_alt: Guia que mostra como adicionar um eixo X secundário a um gráfico de linhas Word e formatar seus rótulos para exibir unidades em milhares usando Aspose.Words para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formate o eixo X secundário e defina unidades de exibição para milhares em gráficos de linhas do Word usando Aspose.Words para .NET
 Este tutorial orienta você na criação de um documento Word que contém um gráfico de linhas, na adição de um eixo X secundário e na configuração desse eixo para exibir valores em milhares. Você também aprenderá a aplicar um formato numérico personalizado aos rótulos do eixo secundário, proporcionando controle preciso sobre como os dados são apresentados. Siga os passos para melhorar a legibilidade de gráficos com múltiplos eixos em seus relatórios Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -140,12 +128,3 @@ A: Não – o código de formato é aplicado apenas ao eixo que você modifica (
 
 **Q: O que acontece se eu esquecer de limpar a série de demonstração com `lineChart.Series.Clear();`?**  
 A: O gráfico conterá a série de demonstração padrão além das que você adicionou, o que pode gerar linhas extras e categorias incompatíveis; limpar a coleção garante que apareçam apenas os dados pretendidos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

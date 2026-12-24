@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pola formularza współpracują z właściwościami
 
 ## Wstęp
@@ -130,14 +124,3 @@ Jeśli potrzebujesz wsparcia, możesz odwiedzić forum Aspose.Words [Tutaj](http
 
 ### Gdzie mogę znaleźć dokumentację Aspose.Words dla .NET?
 Pełną dokumentację można znaleźć [Tutaj](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

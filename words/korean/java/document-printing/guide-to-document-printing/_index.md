@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 인쇄 가이드
-
 
 ## 소개
 
@@ -181,8 +174,6 @@ Aspose.Words for Java를 이용한 문서 인쇄는 다양한 시나리오에 �
 
 ### Java 애플리케이션에 문서 인쇄 통합
 
-
-
 개발자는 문서 인쇄 기능을 Java 애플리케이션에 통합하여 사용자가 중요한 문서의 인쇄본을 더 쉽게 생성할 수 있도록 해줍니다.
 
 ### 자동 문서 인쇄
@@ -214,13 +205,3 @@ Aspose.Words for Java를 사용하면 인쇄하려는 페이지나 페이지 범
 ### Aspose.Words for Java는 양면 인쇄를 지원합니까?
 
 네, Aspose.Words for Java는 양면 인쇄 옵션을 제공하므로 용지의 양쪽에 인쇄할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

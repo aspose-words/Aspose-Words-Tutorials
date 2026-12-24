@@ -23,10 +23,6 @@ title: Jak odzyskać docx przy użyciu Aspose.Words – Włącz tryb odzyskiwani
 url: /pl/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odzyskać pliki DOCX przy użyciu Aspose.Words – Włącz tryb odzyskiwania
 
 Zastanawiałeś się kiedyś **jak odzyskać docx**, gdy plik odmawia otwarcia? Być może otrzymałeś raport wygenerowany przez klienta, który powoduje awarię Twojego podglądu, albo chwilowa awaria sieci pozostawiła dokument Worda w połowie zapisany. W takich momentach ostatnią rzeczą, którą chcesz zrobić, jest ręczne odbudowywanie stron — istnieje lepszy sposób.
@@ -205,8 +201,3 @@ Omówiliśmy **jak odzyskać docx** poprzez włączenie trybu odzyskiwania w Asp
 Teraz, gdy wiesz **jak włączyć tryb odzyskiwania**, możesz wbudować tę logikę w dowolny potok przetwarzania dokumentów — czy to automatyczny skaner załączników e‑mail, narzędzie do masowej migracji, czy serwis przyjmujący pliki od użytkowników. Kolejnymi krokami mogą być eksploracja szczegółów `RecoveryWarning` lub rozszerzenie demo o obsługę PDF‑ów i innych formatów Office.
 
 Masz więcej pytań? Zostaw komentarz, poeksperymentuj z kodem i powodzenia w odzyskiwaniu! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

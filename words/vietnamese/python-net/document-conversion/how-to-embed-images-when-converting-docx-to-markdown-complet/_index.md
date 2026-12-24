@@ -25,10 +25,6 @@ title: Cách chèn hình ảnh khi chuyển DOCX sang Markdown – Hướng dẫ
 url: /vi/python/document-conversion/how-to-embed-images-when-converting-docx-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng hình ảnh khi chuyển DOCX sang Markdown – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách nhúng hình ảnh** vào một tệp Markdown xuất phát từ tài liệu Word chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cố gắng chuyển DOCX sang Markdown và kết quả là các liên kết hình ảnh bị hỏng. Tin tốt là gì? Chỉ với vài dòng Python và Aspose.Words, bạn có thể giữ nguyên mọi hình ảnh, ngay cả dưới dạng Base64 data‑URI.
@@ -246,8 +242,3 @@ Muốn tiến xa hơn? Hãy thử các bước tiếp theo:
 Hãy thoải mái thử nghiệm—có thể bạn sẽ thay thế việc nhúng Base64 bằng URL CDN cho các tệp lớn, hoặc thêm OCR cho các hình ảnh đã quét. Không gì là không thể, và giờ bạn đã có nền tảng vững chắc.
 
 If you hit any sn
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

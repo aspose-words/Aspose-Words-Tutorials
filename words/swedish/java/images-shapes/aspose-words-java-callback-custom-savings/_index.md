@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar anpassad sid- och bildsparning med Aspose.Words-återanrop i Java
 
 ## Introduktion
@@ -316,13 +309,3 @@ Testa att implementera lösningen idag och upplev fördelarna med anpassade doku
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/words/10)
 
 Genom att följa den här guiden kan du effektivt implementera anpassade funktioner för dokumentsparande i dina Java-applikationer med hjälp av Aspose.Words-återanrop. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

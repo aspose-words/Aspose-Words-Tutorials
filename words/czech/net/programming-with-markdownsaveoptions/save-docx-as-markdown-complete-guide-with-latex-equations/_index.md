@@ -53,10 +53,6 @@ title: Uložte docx jako markdown – Kompletní průvodce s LaTeXovými rovnice
 url: /cs/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte docx jako markdown – Kompletní průvodce s LaTeX rovnicemi
 
 Už jste se někdy zamysleli, jak **uložit docx jako markdown** bez ztráty vašich matematických vzorců? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují čistý soubor Markdown, který stále zachovává rovnice OfficeMath. V tomto tutoriálu projdeme jednoduché řešení, které **převádí docx na markdown**, zachovává rovnice jako LaTeX a funguje s jakýmkoli projektem .NET.
@@ -175,8 +171,3 @@ Rychlý způsob, jak se ujistit, že vše proběhlo hladce, je vykreslit Markdow
 
 - [Převést docx na markdown – Export rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Uložit obrázky Word – Převést Word na Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

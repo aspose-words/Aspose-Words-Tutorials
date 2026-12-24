@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java meistern: Ein umfassender Leitfaden zu benutzerdefinierten Zoom- und Anzeigeoptionen
 
 ## Einführung
@@ -243,13 +236,3 @@ Speichern Sie Ihr mehrseitiges Dokument mit sichtbaren Seitenrändern.
 
 ## Abschluss
 In diesem Handbuch haben Sie gelernt, wie Sie mit Aspose.Words für Java Zoomfaktoren anpassen, verschiedene Zoomtypen festlegen und visuelle Elemente wie Hintergrundformen und Seitenränder verwalten. Mit diesen Funktionen können Sie die Präsentation Ihrer Dokumente programmgesteuert verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Java kullanarak bir Word belgesinde resim kelimesini gizleme
 url: /tr/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak bir Word belgesinde görüntüyü gizleme
 
 Eğer bir Word belgesinde **hide image word** yapmanız gerekiyorsa, bu kılavuz Java ile bunu tam olarak nasıl yapacağınızı gösterir. Ayrıca **how to hide picture** programmatically nasıl yapılacağını öğrenecek, **hide picture code** görecek ve gerektiğinde **remove image word** veya **make shape invisible** nasıl gerçekleştirileceğini anlayacaksınız.
@@ -192,8 +188,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Gizli bir resimle yeni Word belgesi oluşturma – adım adım kılavuz](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [Word Belgesi Java Oluştur – Aspose.Words ile Resim Ekle ve Gizle](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Java kullanarak bir Word belgesinde şekli gizleme](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

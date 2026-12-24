@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat předponu názvu třídy CSS
 
 ## Zavedení
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Nakonec uložme dokument jako HTML soubor s našimi nakonfigurovanými možnostmi.
 
-
 Zadejte cestu k výstupnímu HTML souboru a uložte dokument.
 
 ```csharp
@@ -135,14 +128,3 @@ Rozhodně! Dokument můžete uložit do streamu předáním objektu streamu do `
 
 ### Jak získám podporu, pokud narazím na problémy?
 Podporu můžete získat od [Fórum Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

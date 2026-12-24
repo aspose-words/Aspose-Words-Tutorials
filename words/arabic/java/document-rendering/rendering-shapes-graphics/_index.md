@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض الأشكال والرسومات في المستندات
 
 ## مقدمة
@@ -173,14 +167,3 @@ shape.setFillColor(Color.GREEN);
 ### كيف يمكنني ترتيب الأشكال بترتيب معين؟
 
 يمكنك التحكم في ترتيب الأشكال باستخدام خاصية ترتيب Z. اضبط `ZOrder` خاصية الشكل لتحديد موقعه في كومة الأشكال. تُرسَل القيم الأقل إلى الخلف، بينما تُرسَل القيم الأعلى إلى الأمام.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

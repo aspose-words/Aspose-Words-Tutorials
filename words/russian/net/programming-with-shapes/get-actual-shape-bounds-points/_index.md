@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить фактические точки границ формы
 
 ## Введение
@@ -99,14 +93,3 @@ The `GetShapeRenderer` метод предоставляет средство в
 
 ### Можно ли получить границы в единицах, отличных от пунктов?
 Да, вы можете конвертировать баллы в другие единицы измерения, такие как дюймы или сантиметры, используя соответствующие коэффициенты конвертации.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

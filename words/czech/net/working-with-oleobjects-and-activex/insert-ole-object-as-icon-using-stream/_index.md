@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit objekt Ole jako ikonu pomocí Streamu
 
 ## Zavedení
@@ -105,14 +99,3 @@ Metoda vyvolá výjimku. Abyste předešli chybám, ujistěte se, že cesty k so
 
 ### Je možné vložený objekt propojit místo jeho vkládání?
 Ano, Aspose.Words umožňuje vkládat propojené objekty OLE, které odkazují na soubor bez vkládání jeho obsahu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rensa upp dubblettstil
 
 ## Introduktion
@@ -126,14 +120,3 @@ Du kan hitta detaljerad dokumentation [här](https://reference.aspose.com/words/
 
 ### Finns det en gratis testversion av Aspose.Words för .NET?
 Ja, du kan ladda ner en gratis provperiod [här](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

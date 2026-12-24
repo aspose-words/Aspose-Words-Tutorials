@@ -25,10 +25,6 @@ title: Resumir documento Word com um LLM local – Guia passo a passo em C#
 url: /pt/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resumir Documento Word com um LLM Local – Tutorial Completo em C#
 
 Já precisou **resumir documento word** automaticamente, mas sua organização se recusa a enviar dados para a nuvem? Você não está sozinho. Em muitos ambientes regulados, a única maneira segura é **executar o LLM localmente** e deixar que ele faça o trabalho pesado no local. Este tutorial mostra exatamente como **conectar a um llm local**, alimentar um arquivo Word no Aspose.Words e **gerar o resumo do documento** em poucas linhas de C#.
@@ -222,8 +218,3 @@ Agora você sabe como **resumir conteúdo de documento word** ao **conectar a um
 Próximos passos? Experimente trocar a chamada `Summarize` por `ExtractKeyPhrases` ou `TranslateDocument` — ambas estão disponíveis em `DocumentAI`. Você também pode testar diferentes LLMs (por exemplo, `phi‑3`, `gemma‑2b`) para comparar qualidade e latência. O padrão permanece o mesmo: carregar, conectar, invocar e consumir.
 
 Feliz codificação, e sinta‑se à vontade para compartilhar suas experiências ou fazer perguntas de follow‑up nos comentários!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

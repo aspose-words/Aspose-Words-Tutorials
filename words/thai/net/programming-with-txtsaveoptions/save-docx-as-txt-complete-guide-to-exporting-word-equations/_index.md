@@ -23,10 +23,6 @@ title: บันทึกไฟล์ docx เป็น txt – คู่มื�
 url: /th/net/programming-with-txtsaveoptions/save-docx-as-txt-complete-guide-to-exporting-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX
 
 เคยต้อง **บันทึก docx เป็น txt** แต่กังวลว่าจะเสียสมการคณิตศาสตร์ที่ซับซ้อนในไฟล์ Word หรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายกระบวนการทำงานด้านวิทยาศาสตร์ การมีเวอร์ชันข้อความธรรมดาของเอกสารเป็นสิ่งจำเป็น แต่คุณก็ยังต้องการให้สมการคงอยู่ในรูปแบบ LaTeX ที่สะอาดตา  
@@ -238,8 +234,3 @@ class Program
 หากคุณเจออุปสรรคใด ๆ แสดงความคิดเห็นด้านล่างได้เลย ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับการแปลงสมการ Word เป็น LaTeX ที่สะอาดตา!
 
 ![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

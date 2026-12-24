@@ -24,10 +24,6 @@ title: वर्ड को मार्कडाउन के रूप मे�
 url: /hi/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को markdown के रूप में सहेजें – PDF/A‑UA एक्सपोर्ट के साथ पूर्ण गाइड
 
 क्या आपको कभी **Word को markdown के रूप में सहेजने** की ज़रूरत पड़ी, लेकिन LaTeX समीकरणों और हाई‑रिज़ॉल्यूशन इमेज़ को बरकरार रखने का तरीका नहीं पता था? इस ट्यूटोरियल में हम आपको दिखाएंगे कि **Word को markdown के रूप में कैसे सहेजें** Aspose.Words for Python के साथ, और साथ ही **docx को markdown में बदलना**, **markdown इमेज़ रेज़ोल्यूशन सेट करना**, और **Word को PDF/A‑UA में बदलना** कैसे किया जाता है।
@@ -205,8 +201,3 @@ Aspose.Words फ्री इवैल्यूएशन मोड में क
 अब आप जानते हैं कि **Word को markdown के रूप में कैसे सहेजें** जबकि समीकरण, हाई‑रिज़ॉल्यूशन इमेज़, और खाली पैराग्राफ़ बरकरार रहें, और साथ ही **Word को PDF/A‑UA** फ़ॉर्मेट में कैसे बदलें। वही स्क्रिप्ट दिखाती है कि **रिकवरी के साथ docx लोड करें**, **markdown इमेज़ रेज़ोल्यूशन सेट करें**, और वास्तविक प्रोजेक्ट्स में मिलने वाले एज केस को कैसे हैंडल करें।
 
 अगले कदम के लिए तैयार हैं? इस स्क्रिप्ट को CI पाइपलाइन में जोड़ें ताकि हर `.docx` कमिट पर स्वचालित रूप से नया markdown और PDF एसेट्स बनें। या `HtmlSaveOptions` के साथ प्रयोग करके markdown के साथ एक वेब‑रेडी वर्ज़न भी जनरेट करें। संभावनाएँ अनंत हैं—सिर्�फ़ विकल्पों को ट्यून करें और देखें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

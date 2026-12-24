@@ -48,10 +48,6 @@ title: Aspose.WordsでPNGを保存し、図形に影を追加する方法
 url: /ja/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で PNG を保存し、図形に影を付ける方法
 
 Word ファイルから **PNG を保存する方法** が必要な場合、このガイドは完全で実行可能なソリューションを提供します。また、**図形に影を付ける**、**文書を PDF として保存**、そして **Word を PNG にエクスポート** する方法も確認できます。すべて Aspose.Words for Python via .NET 7 以降の環境内で完結します。
@@ -246,8 +242,3 @@ Aspose.Words は `SaveFormat` がサポートするすべてのラスタ形式�
 
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

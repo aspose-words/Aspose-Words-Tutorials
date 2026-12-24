@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # उपलब्ध फ़ॉन्ट्स की सूची प्राप्त करें
 
 ## परिचय
@@ -120,14 +114,3 @@ foreach (PhysicalFontInfo fontInfo in updatedFontSources[0].GetAvailableFonts())
 
 ### क्या Aspose.Words for .NET फ़ॉन्ट प्रतिस्थापन का समर्थन करता है?
 हां, यह फ़ॉन्ट प्रतिस्थापन का समर्थन करता है ताकि यह सुनिश्चित किया जा सके कि मूल फ़ॉन्ट उपलब्ध न होने पर भी पाठ सही ढंग से प्रस्तुत हो।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

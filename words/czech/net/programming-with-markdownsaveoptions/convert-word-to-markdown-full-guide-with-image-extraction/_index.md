@@ -23,10 +23,6 @@ title: Převod Wordu na Markdown – Kompletní průvodce s extrakcí obrázků
 url: /cs/net/programming-with-markdownsaveoptions/convert-word-to-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Word do Markdown – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **převést Word do Markdown**, ale nebyli jste si jisti, jak zachovat vložené obrázky? Nejste v tom sami. Mnoho vývojářů narazí na problém, kdy se text převede, ale obrázky zmizí. Dobrá zpráva? S několika řádky C# a výkonnou knihovnou Aspose.Words můžete **převést Word do Markdown** *a* **extrahovat obrázky z docx** v jedné plynulé operaci.
@@ -249,8 +245,3 @@ Právě jsme prošli **kompletní, end‑to‑end řešení pro převod Word do 
 Jste připraveni na další krok? Zvažte automatizaci hromadných konverzí, integraci této logiky do ASP.NET API, nebo rozšíření callbacku o generování miniatur pro každý extrahovaný obrázek. Možnosti jsou neomezené, jakmile máte základní konverzi pod kontrolou.
 
 ![convert word to markdown example](convert-word-to-markdown.png "convert word to markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

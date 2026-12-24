@@ -37,10 +37,6 @@ title: Jak wykonać zamianę czcionki w dokumencie przy użyciu C#
 url: /pl/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastępowanie czcionek w dokumencie – kompletny samouczek C#
 
 Jeśli potrzebujesz **font substitution in document**, aby poprawnie renderować starsze chińskie pliki, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Konfigurując odpowiednie kodowanie tekstu i zamieniając przestarzałą czcionkę na nowoczesną, zapewniasz, że końcowy plik DOCX wyświetli się zgodnie z zamierzeniami.
@@ -234,8 +230,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Loguj ostrzeżenia o zamianie czcionek – Kompletny przewodnik Aspose.Words](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Ładuj z kodowaniem w dokumencie Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

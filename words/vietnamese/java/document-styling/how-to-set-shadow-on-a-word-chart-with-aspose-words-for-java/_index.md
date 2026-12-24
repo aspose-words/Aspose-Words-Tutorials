@@ -54,10 +54,6 @@ title: Cách đặt bóng cho biểu đồ Word bằng Aspose.Words cho Java
 url: /vi/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt bóng cho biểu đồ Word bằng Aspose.Words cho Java
 
 Nếu bạn cần **cách đặt bóng cho biểu đồ Word** một cách nhanh chóng, hướng dẫn này sẽ chỉ cho bạn các bước chính xác bằng cách sử dụng Aspose.Words cho Java. Bạn sẽ học cách **tải tài liệu Word**, lấy biểu đồ đầu tiên, và sau đó áp dụng cả hiệu ứng bóng và viền tùy chỉnh.
@@ -229,8 +225,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

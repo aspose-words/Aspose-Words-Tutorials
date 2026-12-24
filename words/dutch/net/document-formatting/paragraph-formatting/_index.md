@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinea-opmaak in een Word-document
 
 ## Invoering
@@ -116,14 +110,3 @@ Absoluut! Aspose.Words voor .NET ondersteunt een breed scala aan opmaakopties, w
 
 ### Waar kan ik meer gedetailleerde documentatie en ondersteuning vinden?
 U kunt de gedetailleerde documentatie raadplegen [hier](https://reference.aspose.com/words/net/) en zoek steun [hier](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

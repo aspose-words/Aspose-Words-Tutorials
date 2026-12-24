@@ -37,10 +37,6 @@ title: Jak přidat vodící čáry do koláčového grafu v Javě pomocí Chart 
 url: /cs/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat vodící čáry do koláčového grafu v Javě pomocí Chart API
 
 Pokud potřebujete **přidat vodící čáry do koláčového grafu** v Javě, tento návod vás provede celým procesem. Uvidíte, jak vložit koláčový graf, „explodovat“ výsek pro zdůraznění, změnit jeho barvu a nakonec povolit vodící čáry, které označují explodovaný segment.
@@ -213,8 +209,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Přidat hodnoty data a času na osu grafu](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

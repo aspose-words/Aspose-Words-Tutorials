@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paragraftaki Alanları Dönüştür
 
 ## giriiş
@@ -99,14 +93,3 @@ Yöntem hiçbir değişiklik yapmayacaktır, çünkü bağlantısı kaldırılac
 
 ### Alanların bağlantısını kaldırdıktan sonra değişiklikleri geri alabilir miyim?
 Hayır, alanların bağlantısı kaldırılıp düz metne dönüştürüldüğünde, bunları tekrar alanlara dönüştüremezsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

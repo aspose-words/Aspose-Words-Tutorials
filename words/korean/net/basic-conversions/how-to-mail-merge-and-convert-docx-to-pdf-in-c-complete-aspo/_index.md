@@ -52,10 +52,6 @@ title: C#에서 메일 머지하고 DOCX를 PDF로 변환하는 방법 – 완�
 url: /ko/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 메일 병합 및 DOCX를 PDF로 변환하는 방법 – 완전한 Aspose 가이드
 
 여러 라이브러리를 번갈아 사용하지 않고 Word 템플릿을 **메일 병합**하고 결과를 PDF로 변환하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 동적 문서(메일 병합 덕분) **와** 다운스트림 시스템을 위한 깔끔한 PDF 출력이 동시에 필요할 때 벽에 부딪히곤 합니다.  
@@ -279,8 +275,3 @@ PDF generated at: C:\Docs\final.pdf
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Mail Merge in Java with Custom Data Using Aspose.Words: A Comprehensive Guide](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
 - [Master Mail Merge with HTML & Images using Aspose.Words for Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Java'da uyarı geri çağrısını kaydet – Eksik fontları izleyin
 url: /tr/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Uyarı Geri Çağrısını Kaydet – Eksik Yazı Tiplerini İzle
 
 Hiç **eksik yazı tiplerini** Aspose.Words for Java ile bir Word belgesi yüklerken izlemek istediğinizi merak ettiniz mi? Belki sessiz yazı tipi ikamelerini gördünüz ve “Düzenim neye dönüştü?” diye düşündünüz. İyi haber şu ki tahmin etmenize gerek yok. **Uyarı geri çağrısını kaydederek**, belge okunduğu anda her yazı tipi ikameleri olayını yakalayabilir ve **belge yüklemeyi** iş akışınıza uygun şekilde özelleştirebilirsiniz.
@@ -247,14 +243,8 @@ Sonraki adımlar? Uyarıları denetim amaçlı bir CSV dosyasına yazmak için g
 
 ![Uyarı geri çağrısı diyagramı](register-warning-callback.png "Uyarı geri çağrısı akışı")
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

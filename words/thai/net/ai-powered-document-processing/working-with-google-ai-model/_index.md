@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับโมเดล AI ของ Google
 
 ## การแนะนำ
@@ -134,15 +128,3 @@ Aspose.Words เป็นไลบรารีอันทรงพลังใ�
 
 ### ฉันสามารถค้นหาทรัพยากร Aspose.Words เพิ่มเติมได้ที่ไหน
 ตรวจสอบออก [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับตัวอย่างและคำแนะนำเพิ่มเติม
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

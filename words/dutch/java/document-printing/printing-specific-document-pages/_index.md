@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke documentpagina's afdrukken
-
 
 ## Invoering
 
@@ -107,14 +100,3 @@ U kunt extra afdrukopties instellen, zoals de pagina-oriëntatie en het papierfo
 ### Is er een proefversie van Aspose.Words voor Java beschikbaar?
 
 Ja, u kunt een proefversie van Aspose.Words voor Java downloaden van de website. Zo kunt u de functies van de bibliotheek verkennen en zien of deze aan uw eisen voldoet voordat u een licentie aanschaft.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

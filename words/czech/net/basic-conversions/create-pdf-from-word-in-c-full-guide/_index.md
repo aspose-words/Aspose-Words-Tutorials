@@ -22,10 +22,6 @@ title: Vytvořte PDF z Wordu v C# – kompletní průvodce
 url: /cs/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z Wordu v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit PDF z Wordu**, ale nebyli jste si jisti, která API volání to zvládne? Nejste v tom sami – vývojáři se často ptají, jak převést `.docx` na čisté PDF bez ztráty rozvržení, zejména když jsou ve hře plovoucí tvary.  
@@ -180,8 +176,3 @@ Každý z těchto kroků staví na stejných základních principech, které jsm
 **Závěr**: Pouze třemi řádky kódu – načíst, nakonfigurovat, uložit – můžete spolehlivě **vytvořit PDF z Wordu** v C#. Ať už budujete reporting engine, systém pro správu dokumentů nebo jednoduchý desktopový nástroj, tento vzor vám poskytne pevný, produkčně připravený základ. Vyzkoušejte to, upravte nastavení podle svých potřeb a nechte konverzi PDF stát se hračkou.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

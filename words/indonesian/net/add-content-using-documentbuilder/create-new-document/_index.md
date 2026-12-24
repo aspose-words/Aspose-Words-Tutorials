@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Word Baru
 
 ## Perkenalan
@@ -112,15 +106,3 @@ Anda dapat membuat dan memanipulasi DOC, DOCX, PDF, HTML, dan banyak format lain
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan contoh?
 
 Lihat di sini [Dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/) untuk contoh lebih lanjut dan panduan terperinci.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

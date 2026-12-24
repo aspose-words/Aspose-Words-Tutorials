@@ -66,10 +66,6 @@ title: Rozdzielenie segmentu wykresu kołowego w C# z Aspose.Words – pełny pr
 url: /pl/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdzielenie fragmentu wykresu kołowego w C# przy użyciu Aspose.Words – Pełny przewodnik
 
 Zastanawiałeś się kiedyś, jak **explode pie chart slice** w dokumencie Word przy użyciu C#? Nie jesteś jedyny. Niezależnie od tego, czy przygotowujesz prezentację sprzedażową, czy wizualizujesz wyniki ankiety, rozdzielony fragment przyciąga uwagę dokładnie tam, gdzie tego potrzebujesz. W tym tutorialu przeprowadzimy Cię przez cały proces – wczytanie dokumentu, pobranie wykresu, rozdzielenie pierwszego fragmentu, dostosowanie otworu w wykresie pierścieniowym oraz zmianę punktów danych wykresu.
@@ -254,8 +250,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire un grafico a bolle in Word utilizzando Aspose.Words
 
 Aggiungi facilmente un grafico a bolle al tuo documento Word utilizzando Aspose.Words per .NET! Questa guida ti guiderà nella creazione di un nuovo documento, nell'inserimento di un grafico a bolle, nell'aggiunta di serie di dati con valori X, Y e dimensione e nel salvataggio del documento. Con Aspose.Words, gestire i documenti Word a livello di codice non è mai stato così facile.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 
 1. Scarica Aspose.Words per .NET  
@@ -46,12 +34,3 @@ Aggiungi facilmente un grafico a bolle al tuo documento Word utilizzando Aspose.
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

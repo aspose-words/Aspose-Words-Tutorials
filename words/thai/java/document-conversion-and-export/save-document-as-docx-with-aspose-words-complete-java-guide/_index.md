@@ -52,10 +52,6 @@ title: บันทึกเอกสารเป็น DOCX ด้วย Aspose
 url: /th/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น DOCX ด้วย Aspose.Words – คู่มือ Java ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **save document as docx** ทำอย่างไรพร้อมกับเพิ่มความสวยงามให้กับรูปร่างของคุณ? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากมักเจออุปสรรคเมื่อจำเป็นต้องสร้างไฟล์ Word ที่มีสี่เหลี่ยมผืนผ้าพร้อมสีเติมแบบกำหนดเองและเงาแบบละเอียด ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนทั้งหมด—วิธีแทรกสี่เหลี่ยมผืนผ้า, ตั้งค่าสีเติม, ปรับความโปร่งใส, และสุดท้าย **save document as docx** ด้วยบรรทัดโค้ดเดียว
@@ -255,7 +251,6 @@ public class ShadowEffectDemo {
 
 ![save document as docx example](alt="save document as docx example showing rectangle with shadow")
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -263,8 +258,3 @@ public class ShadowEffectDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

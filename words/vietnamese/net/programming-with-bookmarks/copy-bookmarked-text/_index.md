@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép văn bản đã đánh dấu trong tài liệu Word
 
 ## Giới thiệu
@@ -130,14 +124,3 @@ Không có giới hạn cụ thể, nhưng hiệu suất có thể thay đổi �
 
 ### Tôi có thể sao chép văn bản giữa các định dạng tài liệu Word khác nhau không?
 Có, Aspose.Words hỗ trợ nhiều định dạng Word khác nhau và phương pháp này có thể áp dụng trên các định dạng này.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

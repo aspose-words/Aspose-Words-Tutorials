@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java elsajátítása fix formátumú XAML dokumentumok mentéséhez
 
 ## Bevezetés
@@ -228,13 +221,3 @@ Csomagold be a kódblokkjaidat try-catch utasításokkal a lehetséges kivétele
 
 **3. Használhatom az Aspose.Words-öt Java-ban licenc nélkül?**
 Igen, de korlátozásokkal kell majd szembenéznie, például vízjelekkel a dokumentumokon. Fontolja meg a jelentkezést [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) ha szükséges.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hoe DOCX naar PDF te converteren in Python met Aspose.Words
 url: /nl/python/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DOCX naar PDF te converteren in Python met Aspose.Words
 
 Wanneer je je afvraagt **how to convert docx to pdf python**, is het antwoord om Aspose.Words for Python via .NET te gebruiken. Deze tutorial biedt je een kant‑klaar werkende oplossing, legt uit waarom elke stap belangrijk is, en laat zien hoe je veelvoorkomende valkuilen kunt vermijden. Aan het einde heb je een PDF die overeenkomt met de oorspronkelijke Word‑indeling, klaar voor distributie of archivering.
@@ -245,8 +241,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [DOCX naar Fixed-Form XAML converteren in Python met Aspose.Words: Een uitgebreide gids](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [PDF maken van Word – Complete Python‑gids met Aspose.Words](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Word naar PDF tutorial: DOCX naar PDF converteren met Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

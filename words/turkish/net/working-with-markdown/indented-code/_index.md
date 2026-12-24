@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Girintili Kod
 
 ## giriiş
@@ -104,14 +98,3 @@ Evet, yazı tipi rengi, arka plan rengi ve hizalama gibi çeşitli biçimlendirm
 
 ### Kaydettiğim belgeyi oluşturduktan sonra nasıl açabilirim?  
 Biçimlendirilmiş içeriği görüntülemek için Microsoft Word veya uyumlu bir yazılım gibi herhangi bir Word işlemcisini kullanarak belgeyi açabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

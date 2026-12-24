@@ -62,23 +62,11 @@ og_description: Etichetta rapidamente una serie di grafico in Word con Aspose.Wo
 og_image_alt: Screenshot che mostra un documento Word con un grafico a istogramma che include una serie di dati etichettata creata usando Aspose.Words per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi una Serie di Dati Nominata a un Grafico a Istogramma in Word usando Aspose.Words per .NET
 Questo tutorial dimostra come creare un documento Word con Aspose.Words per .NET, inserire un grafico a istogramma e aggiungere una serie di dati etichettata usando il sovraccarico ChartSeriesCollection.Add che accetta un nome e dei valori. Assegnando un nome alla serie è possibile identificare chiaramente ogni insieme di dati nel grafico, rendendo l'output visivo più facile da leggere e interpretare.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: Il sovraccarico si aspetta un `double[]`; se hai `int[]` o altri array numeri
 
 **Q: Il nome della serie che fornisco apparirà automaticamente nel grafico?**  
 A: La stringa passata come primo argomento (ad esempio "Demo Series") è usata come titolo della serie ed è visualizzata nella legenda del grafico per impostazione predefinita.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

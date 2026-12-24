@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Śledzenie i przeglądanie wersji dokumentów
-
 
 Rewizja i śledzenie dokumentów to kluczowe aspekty środowisk pracy zespołowej. Aspose.Words for Python udostępnia potężne narzędzia ułatwiające efektywne śledzenie i przeglądanie rewizji dokumentów. W tym kompleksowym przewodniku zbadamy, jak to osiągnąć, używając Aspose.Words for Python krok po kroku. Pod koniec tego samouczka będziesz mieć solidne zrozumienie, jak zintegrować możliwości śledzenia rewizji z aplikacjami Python.
 
@@ -131,14 +124,3 @@ Tak, historia rewizji jest zachowywana podczas konwersji dokumentu do innych for
 ### Jak mogę programowo akceptować lub odrzucać poprawki?
 
 Można przeglądać kolekcję wersji i programowo akceptować lub odrzucać każdą wersję korzystając z funkcji API Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

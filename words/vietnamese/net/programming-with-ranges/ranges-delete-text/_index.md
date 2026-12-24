@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Phạm Vi Văn Bản Trong Tài Liệu Word
 
 ## Giới thiệu
@@ -110,14 +104,3 @@ Nếu bạn chưa lưu tài liệu sau khi xóa văn bản, bạn có thể tả
 ### Tôi có thể xóa văn bản khỏi nhiều phần cùng một lúc không?
 
 Có, bạn có thể lặp qua nhiều phần và sử dụng `Range.Delete` phương pháp xóa văn bản khỏi mỗi phần.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

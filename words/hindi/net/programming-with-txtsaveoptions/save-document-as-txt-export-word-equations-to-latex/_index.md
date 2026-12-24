@@ -26,10 +26,6 @@ title: दस्तावेज़ को TXT के रूप में सह�
 url: /hi/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डॉक्यूमेंट को TXT के रूप में सहेजें – Word समीकरणों को LaTeX में निर्यात करें
 
 क्या आपको कभी **save document as txt** करने की ज़रूरत पड़ी लेकिन इस बात की चिंता थी कि आपके सुंदर Word समीकरण गायब हो जाएंगे? आप अकेले नहीं हैं। कई डेवलपर्स इस समस्या का सामना करते हैं जब वे .docx से plain‑text निकालने की कोशिश करते हैं जिसमें Office Math ऑब्जेक्ट्स होते हैं। अच्छी खबर? Aspose.Words के साथ आप **save document as txt** *और* हर समीकरण को साफ़ LaTeX सिंटैक्स में रख सकते हैं।
@@ -196,8 +192,3 @@ A: हाँ। `doc.GetChildNodes(NodeType.OfficeMath, true)` के माध�
 इसे आज़माएँ, एक्सपोर्ट मोड के साथ प्रयोग करें, और plain‑text LaTeX फ़ाइलों को आपके अगले रिसर्च पेपर या डॉक्यूमेंटेशन प्रोजेक्ट के लिए भारी काम करने दें।
 
 *हैप्पी कोडिंग, और आपके समीकरण हमेशा खूबसूरती से रेंडर हों!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

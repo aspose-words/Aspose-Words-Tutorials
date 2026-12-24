@@ -22,10 +22,6 @@ title: 创建可访问的 PDF – PDF/UA 合规的分步指南
 url: /zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可访问的 PDF – 完整教程
 
 是否曾想过如何 **直接从 Word 文档创建可访问的 PDF**，而无需与第三方工具搏斗？你并不孤单。许多开发者需要生成符合 PDF/UA（通用可访问性）标准的 PDF，尤其是用于政府合同或包容性网络门户。在本指南中，我们将逐步演示 **生成可访问的 PDF** 的确切步骤，展示 **如何设置合规性**，并且还会介绍使用 Aspose.Words for .NET **如何创建 PDF/UA**。
@@ -175,8 +171,3 @@ namespace AccessiblePdfDemo
 接下来可以尝试添加自定义元数据、嵌入兼容 PDF/UA 的字体，或批量处理整个文件夹的文档。相同的原则依然适用，您的用户也会因您提供的真正包容的内容而感激不已。
 
 如果遇到任何问题，欢迎留言讨论，或分享您在项目中对该工作流的扩展。祝编码愉快，保持 PDF 可访问！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

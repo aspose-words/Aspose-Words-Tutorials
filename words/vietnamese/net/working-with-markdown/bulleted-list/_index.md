@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Danh sách có dấu đầu dòng
 
 ## Giới thiệu
@@ -105,14 +99,3 @@ Hãy thoải mái thử nghiệm các kiểu danh sách và định dạng khác
 
 ### Làm thế nào để tạo danh sách có nhiều cột dấu đầu dòng?
    Bạn có thể sử dụng định dạng bảng để tạo danh sách nhiều cột, trong đó mỗi ô chứa một danh sách có dấu đầu dòng riêng biệt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

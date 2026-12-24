@@ -61,10 +61,6 @@ title: Jak přeložit docx do francouzštiny pomocí AI v C#
 url: /cs/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přeložit docx do francouzštiny pomocí AI v C#
 
 Pokud potřebujete **přeložit docx do francouzštiny** rychle a spolehlivě, tento tutoriál vám představí kompletní řešení postavené na AI‑poháněné překladové službě. Na konci průvodce budete schopni **přeložit celý dokument**, zvládnout běžné okrajové případy a výsledek uložit, aniž byste opustili svůj C# projekt.
@@ -290,15 +286,9 @@ Dále prozkoumejte související témata:
 
 Experimentujte s různými poskytovateli, cílovými jazyky a formáty dokumentů, abyste plně využili AI‑řízený překlad ve svých .NET aplikacích. Šťastné kódování!
 
-
 ## What Should You Learn Next?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [Uložit dokument jako TXT – Kompletní C# průvodce konverzí DOCX do prostého textu](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Převést DOCX na Markdown – Kompletní průvodce pomocí Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

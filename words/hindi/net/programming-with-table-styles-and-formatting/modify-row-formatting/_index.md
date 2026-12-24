@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पंक्ति स्वरूपण संशोधित करें
 
 ## परिचय
@@ -121,14 +115,3 @@ firstRow.RowFormat.AllowBreakAcrossPages = true;
 
 ### क्या दस्तावेज़ के विभिन्न भागों पर अलग-अलग स्वरूपण लागू करना संभव है?
 बिल्कुल! .NET के लिए Aspose.Words एक दस्तावेज़ के भीतर व्यक्तिगत अनुभागों, पैराग्राफ और तत्वों को प्रारूपित करने के लिए व्यापक समर्थन प्रदान करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

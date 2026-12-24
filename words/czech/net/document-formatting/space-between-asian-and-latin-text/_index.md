@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mezera mezi asijským a latinským textem v dokumentu Word
 
 ## Zavedení
@@ -111,14 +105,3 @@ Rozhodně! Aspose.Words pro .NET nabízí širokou škálu možností formátov�
 ### Kde mohu získat podporu, pokud narazím na problémy?
 
 Podporu od komunity Aspose můžete získat na jejich [fóra](https://forum.aspose.com/c/words/8)Mají ochotnou komunitu a specializovaný tým podpory, který vám pomůže.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

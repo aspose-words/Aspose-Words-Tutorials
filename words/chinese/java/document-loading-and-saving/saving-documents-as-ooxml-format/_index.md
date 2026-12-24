@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中将文档保存为 OOXML 格式
-
 
 ## 在 Aspose.Words for Java 中将文档保存为 OOXML 格式的简介
 
@@ -185,14 +178,3 @@ public void setCompressionLevel() throws Exception
 ### 以 OOXML 格式保存文档时的默认压缩级别是多少？
 
 使用 Aspose.Words for Java 以 OOXML 格式保存文档时的默认压缩级别是 `NORMAL`。您可以将压缩级别更改为 `SUPER_FAST` 或者 `MAXIMUM` 根据需要。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

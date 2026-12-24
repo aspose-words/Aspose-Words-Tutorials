@@ -29,10 +29,6 @@ title: إنشاء PDF قابل للوصول من Word – دليل البرمج�
 url: /ar/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول من Word – دليل برمجي كامل
 
 هل تساءلت يومًا كيف **create accessible PDF** مباشرةً من مستند Word دون البحث في إعدادات لا حصر لها؟ لست وحدك—إمكانية الوصول أمر لا غنى عنه، خاصةً للمحتوى القانوني أو التعليمي أو المؤسسي الذي يحتاج إلى الالتزام بمعايير PDF/UA‑1. في هذا الدليل سنستعرض تحويل ملف `.docx` إلى PDF متوافق بالكامل، خطوة بخطوة.
@@ -169,8 +165,3 @@ if __name__ == "__main__":
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

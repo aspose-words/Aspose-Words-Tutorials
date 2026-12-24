@@ -75,10 +75,6 @@ url: /id/java/content-management/aspose-words-java-manage-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan bookmark Word dengan Aspose.Words untuk Java: menyisipkan, memperbarui, dan menghapus
 
 ## Pendahuluan
@@ -326,11 +322,3 @@ J: Aspose.Words untuk Java mendukung Java 8 hingga Java 17, termasuk semua r
 - [Menambahkan Kontrol Konten dalam Dokumen Word dengan Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Ekstrak Hyperlink Word Java – Manajemen Hyperlink Master dengan Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Cara membuat field formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

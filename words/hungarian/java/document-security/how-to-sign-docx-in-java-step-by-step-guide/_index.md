@@ -51,10 +51,6 @@ title: Hogyan írjunk alá docx fájlt Java-ban – lépésről lépésre útmut
 url: /hu/java/document-security/how-to-sign-docx-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan írjunk alá docx fájlokat Java‑ban – lépésről‑lépésre útmutató
 
 Ha **hogyan írjunk alá docx** fájlokat szeretne egy Java alkalmazásból, ez az útmutató végigvezet a teljes folyamaton. Megtanulja, hogyan lehet programozott módon aláírni Word dokumentumokat PFX tanúsítvány és az XAdES EPES aláírási szint használatával.
@@ -214,8 +210,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Aspose Words Java Digitális Aláírás Kezelés](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Hogyan hozzunk létre szerkeszthető tartományokat csak olvasható dokumentumokban az Aspose.Words for Java használatával](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Hogyan töltsünk be Word dokumentumokat Aspose.Words Java-val: Átfogó útmutató](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

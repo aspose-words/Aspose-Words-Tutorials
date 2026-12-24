@@ -66,10 +66,6 @@ title: ActiveX Düğmesiyle Word Belgesi Oluşturma – C# Rehberi
 url: /tr/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ActiveX Düğmesiyle Word Belgesi Oluşturma – Tam C# Rehberi
 
 Hiç **create word document** içeren işlevsel bir ActiveX düğmesinin nasıl oluşturulacağını merak ettiniz mi? Belki bir raporu otomatikleştiriyorsunuz ve dosyanın içinde tıklanabilir bir “Onayla” kontrolüne ihtiyacınız var. Bu öğreticide tam olarak bunu adım adım göstereceğiz—Aspose.Words for .NET kullanarak bir ActiveX komut düğmesi eklemek, boyutunu ayarlamak ve ihtiyacınız olan yere yerleştirmek.  
@@ -254,8 +250,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: วิธีใช้ตัวสรุปเอกสาร AI ใน C#
 url: /th/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ ai document summarizer ใน C#
 
 หากคุณต้องการ **ai document summarizer** สำหรับไฟล์ .docx คู่มือนี้จะแสดงวิธีสร้างสรุปจาก Word ด้วย C# คุณจะได้เห็นตัวอย่างที่สมบูรณ์และสามารถรันได้ซึ่งทำงานกับ OpenAI หรือ Google ให้คุณได้โซลูชัน **ai powered summarization** ภายในไม่กี่นาที
@@ -322,8 +318,3 @@ Save the file as `Program.cs`, place an `
 
 - [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [สร้างและจัดรูปแบบเอกสาร Word ใน Aspose.Words สำหรับ .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

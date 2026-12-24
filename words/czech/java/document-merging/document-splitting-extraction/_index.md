@@ -7,12 +7,7 @@ weight: 14
 url: /cs/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení a extrakce dokumentu
-
 
 ## Zavedení
 
@@ -117,9 +112,3 @@ Ano, Aspose.Words for Java dokáže extrahovat text z naskenovaných dokumentů 
 ### Kde mohu získat přístup k dokumentaci Aspose.Words for Java?
 
  Můžete najít dokumentaci pro Aspose.Words pro Java[zde](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

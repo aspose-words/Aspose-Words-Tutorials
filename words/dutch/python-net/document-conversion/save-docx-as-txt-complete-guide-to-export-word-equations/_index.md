@@ -40,10 +40,6 @@ title: docx opslaan als txt – Complete gids voor het exporteren van Word‑ver
 url: /nl/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Complete gids voor het exporteren van Word‑formules
 
 Heb je je ooit afgevraagd hoe je **save docx as txt** kunt uitvoeren terwijl je die vervelende wiskundige formules intact houdt? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze platte‑tekstoutput nodig hebben maar toch de formules in een bruikbaar formaat willen.
@@ -243,8 +239,3 @@ Heb je vragen over randgevallen of heb je hulp nodig bij het integreren hiervan 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Document opslaan als TXT – Complete C#‑gids om DOCX naar platte tekst te converteren](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

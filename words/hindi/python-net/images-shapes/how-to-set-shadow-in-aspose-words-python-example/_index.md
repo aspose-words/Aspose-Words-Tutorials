@@ -49,10 +49,6 @@ title: Aspose.Words में शैडो कैसे सेट करें �
 url: /hi/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words में शैडो सेट कैसे करें – Python उदाहरण
 
 क्या आपने कभी **शैडो सेट करने** के बारे में सोचा है बिना दस्तावेज़ को मैन्युअली खोले? आप अकेले नहीं हैं—कई डेवलपर्स को रिपोर्ट ऑटोमेट करने या ब्रांड‑कंसिस्टेंट टेम्प्लेट बनाने के दौरान यह समस्या आती है। अच्छी खबर? Aspose.Words for Python के साथ आप कुछ ही लाइनों में शैडो, अपारदर्शिता, ब्लर और दूरी को समायोजित कर सकते हैं।
@@ -262,8 +258,3 @@ if __name__ == "__main__":
 
 - [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

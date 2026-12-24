@@ -31,10 +31,6 @@ title: Cara Memulihkan File DOCX di Python – Memuat Dokumen dengan Pemulihan M
 url: /id/python/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memulihkan File DOCX di Python – Memuat Dokumen dengan Pemulihan Menggunakan Aspose.Words
 
 Pernah bertanya-tanya **bagaimana cara memulihkan docx** yang tidak mau dibuka? Anda bukan satu‑satunya—dokumen Word yang rusak muncul lebih sering daripada yang kita inginkan, terutama saat bekerja dengan pipeline otomatis atau jaringan berbagi yang tidak stabil. Kabar baiknya? Aspose.Words untuk Python membuatnya sangat mudah untuk memuat dokumen dengan mode pemulihan dan mengembalikan `.docx` yang rusak menjadi dapat digunakan kembali.
@@ -216,8 +212,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [how to recover docx – C# guide for corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

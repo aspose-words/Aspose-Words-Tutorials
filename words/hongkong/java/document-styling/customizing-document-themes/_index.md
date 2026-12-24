@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂文件主題
-
 
 ## 介紹
 
@@ -131,14 +124,3 @@ Aspose.Words for Java 提供了一組預訂主題，您可以將其用作自訂�
 使用 Aspose.Words for Java 自訂文件主題可讓您在 Java 應用程式中建立具有視覺吸引力且一致的文件。在本指南中，我們介紹了主題客製化的基本內容，包括更改顏色和字體。透過遵循提供的範例和最佳實踐，您可以掌握自訂文件主題的藝術。
 
 現在您已經掌握了知識和程式碼，請繼續使用 Aspose.Words 增強您的 Java 文件處理能力。創建引人注目並給用戶留下深刻印象的精彩文件。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

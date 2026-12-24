@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าการจัดรูปแบบแถวตาราง
 
 ## การแนะนำ
@@ -118,15 +112,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DocumentBuilderSetTableR
 
 ### มีวิธีกำหนดรูปแบบตารางด้วยสไตล์ที่กำหนดไว้ล่วงหน้าหรือไม่
 ใช่ Aspose.Words สำหรับ .NET ช่วยให้คุณสามารถใช้รูปแบบตารางที่กำหนดไว้ล่วงหน้าโดยใช้ `Table.Style` คุณสมบัติ.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

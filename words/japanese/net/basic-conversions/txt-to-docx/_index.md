@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テキストファイルをWord文書に変換する
 
 ## 導入
@@ -74,14 +68,3 @@ Aspose.Words はパフォーマンスが最適化されており、大きなテ�
 
 ### Aspose.Words に関するその他のリソースやサポートはどこで見つかりますか?
 訪問 [Aspose.Words ドキュメント](https://reference.aspose.com/words/net/) そして [サポートフォーラム](https://forum.aspose.com/c/words/8) 詳しい情報とサポートについては、こちらをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener rango de páginas JPEG
 
 ## Introducción
@@ -92,14 +86,3 @@ Necesitarías implementar un mecanismo de vista previa por separado, ya que Aspo
 
 ### ¿Cómo obtengo una licencia temporal para Aspose.Words?
 Puedes solicitar una [licencia temporal aquí](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

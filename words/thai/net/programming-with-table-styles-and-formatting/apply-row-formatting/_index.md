@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้การจัดรูปแบบแถว
 
 ## การแนะนำ
@@ -117,14 +111,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.ApplyRowFormatting.docx"
 
 ### ฉันจะใช้การจัดรูปแบบตามเงื่อนไขกับแถวได้อย่างไร  
 คุณสามารถใช้ตรรกะเงื่อนไขในโค้ดของคุณเพื่อใช้การจัดรูปแบบที่แตกต่างกันตามเงื่อนไขที่เฉพาะเจาะจง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

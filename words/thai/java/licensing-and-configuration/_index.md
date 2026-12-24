@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การออกใบอนุญาตและการกำหนดค่า
 
 ในแวดวงการประมวลผลเอกสาร Java Aspose.Words ถือเป็นชุดเครื่องมืออันยอดเยี่ยม ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้นเส้นทางในโลกแห่งการเขียนโปรแกรม Java การทำความเข้าใจความแตกต่างอย่างละเอียดอ่อนของการออกใบอนุญาตและการกำหนดค่าสำหรับ Aspose.Words ถือเป็นเรื่องสำคัญ บทความนี้จะให้คำแนะนำที่ครอบคลุมเกี่ยวกับการออกใบอนุญาตและการกำหนดค่า Aspose.Words สำหรับ Java เพื่อให้คุณใช้ประโยชน์จากศักยภาพทั้งหมดของโปรแกรมได้อย่างราบรื่น
@@ -51,13 +45,3 @@
 
 ### [สร้าง DocumentConfig ใน Java – ติดตามแบบอักษรที่หายไปด้วย Aspose.Words](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 เรียนรู้วิธีสร้าง DocumentConfig ใน Java เพื่อติดตามแบบอักษรที่หายไปและจัดการฟอนต์ด้วย Aspose.Words
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

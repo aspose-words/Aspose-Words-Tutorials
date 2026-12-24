@@ -25,10 +25,6 @@ title: Erişilebilir PDF Oluşturma – PDF/UA Uyumluluğu için Adım Adım Kı
 url: /tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erişilebilir PDF Oluşturma – Tam Kılavuz
 
 Hiç **erişilebilir PDF** oluşturmanın, üçüncü‑taraf araçlarıyla uğraşmadan doğrudan bir Word belgesinden nasıl yapılacağını merak ettiğiniz mi? Yalnız değildin. Birçok geliştirici, özellikle devlet sözleşmeleri veya kapsayıcı web portalları için PDF/UA (Evrensel Erişilebilirlik) süresinde uyan PDF'ler çalıştırılabilir. Bu rehberde **erişilebilir PDF oluşturma** adımlarını, **uyumluluğu nasıl ayarlayacağınızı** dışarı aktarın ve Aspose.Words for .NET kullanarak **PDF/UA nasıl oluşturulacağını** elde edebilirsiniz.
@@ -178,8 +174,3 @@ Artık Aspose.Words kullanarak Word'den **erişilebilir PDF** dosyaları nasıl 
 Sırada ne var? Özel meta veriler ekleyin, PDF/UA‑uyumlu bir font gömün veya bir klasördeki tüm belgeleri toplu işleyin. Aynı prensipler geçerli ve kullanıcılarınız gerçekten kapsayıcı içerik sunduğunuz için size teşekkür edecek.
 
 Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da bu iş akışını projelerinizde nasıl genişlettiğinizi paylaşın. İyi kodlamalar ve PDF'lerinizi erişilebilir tutun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

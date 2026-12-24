@@ -51,10 +51,6 @@ title: Mail merge sablon létrehozása és DOCX PDF-re konvertálása C#‑ban
 url: /hu/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mail merge sablon létrehozása és DOCX PDF‑re konvertálása C#‑ban
 
 Gondolkodtál már azon, hogyan **hozz létre mail merge sablont** anélkül, hogy órákat töltenél a Word makrókkal kísérletezve? Nem vagy egyedül. Ebben az útmutatóban végigvezetünk egy újrahasználható mail‑merge sablon felépítésén, egy DOCX fájl PDF‑re konvertálásán, és még egy teljes mappában lévő dokumentumok feldolgozásán egy lépésben – mindezt a LowCode könyvtárral C#‑ban.
@@ -249,12 +245,6 @@ class Program
         }
 ```
 
-
 ## Kapcsolódó útmutatók
 
 - [Elérhető PDF létrehozása – Lépésről‑lépésre útmutató a PDF/UA megfeleléshez](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

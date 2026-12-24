@@ -24,10 +24,6 @@ title: Ανάκτηση κατεστραμμένου εγγράφου Word – �
 url: /el/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση σπασμένου εγγράφου Word – Πλήρης Οδηγός Java
 
 Έχετε κολλήσει ποτέ μπροστά σε ένα **ανακτήστε σπασμένο έγγραφο Word** και αναρωτηθήκατε αν θα πρέπει να πληκτρολογήσετε ξανά τα πάντα; Δεν είστε οι μόνοι. Τα κατεστραμμένα *.docx* αρχεία εμφανίζονται όταν μια λειτουργία εγγραφής διακόπτεται, ένας σκληρός δίσκος «κολλάει», ή ακόμη και όταν ένα συνημμένο email καταστρέφεται. Τα καλά νέα; Δεν χρειάζεται να πετάξετε το αρχείο. Σε αυτό το tutorial θα σας δείξουμε έναν πρακτικό τρόπο για **άνοιγμα κατεστραμμένων docx** αρχείων και **ανάκτηση κατεστραμμένων Word** εγγράφων χρησιμοποιώντας το Aspose.Words for Java.
@@ -181,8 +177,3 @@ for (Table tbl : (Iterable<Table>) corruptedDoc.getChildNodes(NodeType.TABLE, tr
 ![Διάγραμμα που δείχνει τη ροή ανάκτησης για ένα σπασμένο έγγραφο Word](/images/recover-broken-word-document.png "recover broken word document")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

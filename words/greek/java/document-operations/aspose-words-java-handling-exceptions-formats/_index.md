@@ -13,12 +13,6 @@ url: /el/java/document-operations/aspose-words-java-handling-exceptions-formats/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επαλήθευση ψηφιακής υπογραφής και διαχείριση εξαιρέσεων & μορφών με το Aspose.Words για Java
 
 ## Εισαγωγή
@@ -255,11 +249,3 @@ for (Shape shape : (Iterable<Shape>) shapes) {
 **Τελευταία ενημέρωση:** 2026-02-06  
 **Δοκιμασμένο με:** Aspose.Words 25.3 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # マルチセクション
 
 ## 導入
@@ -109,8 +103,6 @@ Microsoft Word の「開発」タブからコンテンツ コントロールを�
 ### Aspose.Words for .NET に関する詳細なサポートはどこで受けられますか?
 さらにサポートが必要な場合は、 [Aspose.Words サポートフォーラム](https://forum。aspose.com/c/words/8).
 
-
-
 ### Aspose.Words for .NET を使用したマルチセクションのサンプルソースコード 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 これで完了です。Aspose.Words for .NET を使用して、Word 文書内の複数セクションの構造化ドキュメント タグを正常に取得して処理できました。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

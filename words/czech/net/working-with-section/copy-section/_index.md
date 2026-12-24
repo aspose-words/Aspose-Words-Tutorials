@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírovat sekci
-
 
 ## Zavedení
 
@@ -122,14 +115,3 @@ Pro více informací můžete navštívit [Dokumentace k API Aspose.Words](https
 ### Mohu si Aspose.Words pro .NET vyzkoušet zdarma?
 
 Ano, můžete si stáhnout bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

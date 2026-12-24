@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie i porównywanie dokumentów w programie Word
-
 
 ## Wprowadzenie do Aspose.Words dla Pythona
 
@@ -116,14 +109,3 @@ Tak, możesz połączyć dowolną liczbę dokumentów za pomocą `append_documen
 ### Gdzie mogę uzyskać dostęp do biblioteki i zasobów?
 
 Uzyskaj dostęp do biblioteki i dowiedz się więcej na stronie [Tutaj](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Ενεργοποίηση προειδοποιήσεων γραμματο�
 url: /el/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση Προειδοποιήσεων Γραμματοσειρών στο Aspose.Words – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ γιατί ένα έγγραφο Word φαίνεται ξαφνικά διαφορετικό μετά τη φόρτωσή του προγραμματιστικά; **Enable Font Warnings** και θα γνωρίζετε αμέσως πότε το Aspose.Words αντικαθιστά μια ελλιπή γραμματοσειρά με εναλλακτική. Σε αυτό το σεμινάριο θα περάσουμε από ένα πρακτικό παράδειγμα που όχι μόνο εντοπίζει αυτές τις αντικαταστάσεις αλλά και εξηγεί *γιατί* συμβαίνουν.
@@ -167,8 +163,3 @@ loadOptions.FontSettings.SubstitutionSettings.FontSubstitutes.AddSubstitutes(
 - **Πειραματιστείτε με διαφορετικές μορφές εγγράφων** (`.doc`, `.rtf`, `.html`) για να δείτε πώς η κάθε μία διαχειρίζεται τις ελλιπείς γραμματοσειρές.  
 
 Έχετε ερωτήσεις ή μια ιδιόρρυθμη περίπτωση; Αφήστε ένα σχόλιο παρακάτω, και καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 VBA 프로젝트 만들기
-
 
 ## 소개
 
@@ -146,14 +139,3 @@ VBA 모듈은 절차적 모듈(함수 및 Sub용), 클래스 모듈, 사용자 �
 
 ### Aspose.Words for .NET은 어디에서 구매할 수 있나요?  
 Aspose.Words for .NET을 다음에서 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

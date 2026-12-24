@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 헤더-푸터 연결 해제
 
 ## 소개
@@ -109,15 +103,3 @@ Aspose.Words for .NET은 .NET 애플리케이션에서 Word 문서를 작업할 
 
 ### Aspose.Words for .NET에 대한 추가 문서와 지원은 어디에서 찾을 수 있나요?  
 포괄적인 문서는 다음에서 찾을 수 있습니다. [.NET 문서 페이지용 Aspose.Words](https://reference.aspose.com/words/net/), 지원은 다음에서 가능합니다. [Aspose 포럼](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

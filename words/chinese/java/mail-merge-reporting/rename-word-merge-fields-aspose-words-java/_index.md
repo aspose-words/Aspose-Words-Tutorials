@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Words for Java 重命名 Word 合并字段：开发人员指南
 
 ## 介绍
@@ -221,13 +214,3 @@ doc.save("YOUR_DOCUMENT_DIRECTORY/RenameMergeFields.Rename.docx");
 - **支持**： [获取帮助](https://forum.aspose.com/c/words/10)
 
 通过学习本教程，您将能够使用 Aspose.Words for Java 重命名 Word 文档中的合并字段。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

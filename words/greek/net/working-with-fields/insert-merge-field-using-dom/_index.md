@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πεδίου συγχώνευσης χρησιμοποιώντας DOM
 
 ## Εισαγωγή
@@ -129,14 +123,3 @@ doc.Save(dataDir + "InsertionChampMergeChamp.docx");
 
 ###  Πού μπορώ να βρω την τεκμηρίωση API για το Aspose.Words;
 Η τεκμηρίωση του API είναι διαθέσιμη [εδώ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

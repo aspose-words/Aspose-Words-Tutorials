@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzergegevens bijwerken in Word-document
 
 ## Invoering
@@ -132,14 +126,3 @@ Ja, Aspose.Words biedt de `Remove` methode op de `Bookmarks` verzameling voor he
 ### Zijn er beperkingen op de inhoud van bladwijzers?
 
 Hoewel u tekst en zelfs opgemaakte HTML in bladwijzers kunt invoegen, kunnen er beperkingen gelden voor complexe objecten zoals afbeeldingen of tabellen. Raadpleeg de documentatie voor specifieke details.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

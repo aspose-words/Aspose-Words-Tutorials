@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer una marca de énfasis en un documento de Word con Aspose.Words
 
 Establecer una marca de énfasis en documentos de Word es una excelente manera de resaltar texto específico, asegurándose de que destaque en el contenido. Con Aspose.Words para .NET, puede aplicar fácilmente marcas de énfasis, como un círculo sólido debajo, con solo unas pocas líneas de código. Este ejemplo muestra cómo usarla. `DocumentBuilder` Clase para manipular documentos de Word, aplicar énfasis al texto y guardar el resultado en formato DOCX. Sigue esta guía para optimizar tus tareas de formato de documentos con precisión profesional.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 Para ejecutar el ejemplo de código proporcionado y utilizar Aspose.Words para .NET, siga estos pasos:  
 
@@ -51,12 +39,3 @@ Para ejecutar el ejemplo de código proporcionado y utilizar Aspose.Words para .
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

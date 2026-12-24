@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書に段落スタイルを適用する
 
 ## 導入
@@ -109,15 +103,3 @@ Aspose.Words でカスタム スタイルを作成し、組み込みスタイル
 ### Aspose.Words for .NET の無料試用版はありますか?
 
 はい、無料トライアルをご利用いただけます [ここ](https://releases。aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

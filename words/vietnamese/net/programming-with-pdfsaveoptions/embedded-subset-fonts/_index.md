@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng Phông chữ Con vào Tài liệu PDF
 
 ## Giới thiệu
@@ -91,15 +85,3 @@ Aspose.Words cho .NET hỗ trợ nhúng tập hợp con cho tất cả phông ch
 
 ### Làm thế nào tôi có thể xác minh phông chữ nào được nhúng trong tệp PDF của mình?
 Bạn có thể mở tệp PDF trong Adobe Acrobat Reader và kiểm tra thuộc tính trong tab Phông chữ để xem các phông chữ được nhúng.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: 使用 Java 建立符合 PDF/UA‑1 標準的檔案 – 完整指南
 url: /zh-hant/java/document-conversion-and-export/create-pdf-ua-1-compliant-file-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 建立符合 PDF/UA‑1 標準的檔案 – 完整指南
 
 是否曾需要 **建立符合 PDF/UA‑1 標準的檔案**，卻不確定要調整哪些設定？你並不孤單。對許多產業而言，可及性是法律與道德的要求，而 PDF/UA‑1 是確保 PDF 能被螢幕閱讀器、輔助技術與合規工具讀取的 ISO 標準。
@@ -235,8 +231,3 @@ public class PdfUaDemo {
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

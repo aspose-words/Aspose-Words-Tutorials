@@ -76,23 +76,11 @@ og_description: Οδηγός βήμα‑βήμα για την αλλαγή τω
 og_image_alt: Οδηγός που δείχνει ένα έγγραφο Word με γράφημα στήλης πριν και μετά την ενημέρωση των δεδομένων των σειρών του χρησιμοποιώντας Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση δεδομένων σειράς γραφήματος σε έγγραφο Word χρησιμοποιώντας Aspose.Words
 Αυτό το σεμινάριο δείχνει πώς να δημιουργήσετε ένα έγγραφο Word που περιέχει ένα γράφημα στήλης, να ανοίξετε ξανά το αρχείο, να ανακτήσετε τις υπάρχουσες σειρές γραφήματος, να τροποποιήσετε τα σημεία δεδομένων τους και να αποθηκεύσετε το έγγραφο ώστε το γράφημα να εμφανίζει τις νέες τιμές. Ακολουθήστε τον κώδικα βήμα‑βήμα για να δείτε πόσο απλό είναι να προσαρμόσετε προγραμματιστικά τα δεδομένα του γραφήματος με Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -135,12 +123,3 @@ A: Η προσπάθεια πρόσβασης σε μη υπάρχουσα σε�
 
 **Q: Πρέπει να αποθηκεύσω ξανά το αρχικό `document` μετά την τροποποίηση του γραφήματος, ή η αποθήκευση του `openedDoc` είναι επαρκής;**  
 A: Η αποθήκευση του `openedDoc` είναι αρκετή επειδή είναι η παρουσία του εγγράφου που περιέχει το τροποποιημένο γράφημα· το αρχικό `document` χρησιμοποιήθηκε μόνο για τη δημιουργία του αρχικού αρχείου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

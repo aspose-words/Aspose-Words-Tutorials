@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiera villkorsstyrd formatering
 
 ## Introduktion
@@ -128,14 +122,3 @@ Ja, du kan använda villkorsstyrd formatering på vilken tabell som helst, oavse
 
 ### Kan jag automatisera villkorsstyrd formatering för stora dokument?
 Ja, du kan automatisera processen med hjälp av loopar och villkor i din kod, vilket gör den effektiv för stora dokument.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

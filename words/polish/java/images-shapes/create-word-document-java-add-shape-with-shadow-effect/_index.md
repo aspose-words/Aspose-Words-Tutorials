@@ -43,10 +43,6 @@ title: Utwórz dokument Word w Javie – Dodaj kształt z efektem cienia
 url: /pl/java/images-shapes/create-word-document-java-add-shape-with-shadow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word w Javie – Dodaj kształt z efektem cienia
 
 Kiedykolwiek potrzebowałeś kodu **create word document java**, który rysuje prostokąt i nadaje mu subtelny cień? Nie jesteś jedyny. Niezależnie od tego, czy generujesz raporty, faktury, czy prostą ulotkę, możliwość **add shape to word document** programowo oszczędza godziny ręcznej edycji.  
@@ -232,7 +228,6 @@ Podejście jest celowo proste, abyś mógł je dostosować do bardziej złożony
 
 Masz własny wariant? Może nałożyłeś obraz za prostokątem lub dodałeś tabelę wewnątrz kształtu. Dodaj komentarz poniżej; uwielbiam słyszeć, jak programiści rozwijają te przykłady. Szczęśliwego kodowania
 
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -240,8 +235,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak tworzyć dokumenty PDF przy użyciu Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [Aspose.Words Java: Kompletny przewodnik po przetwarzaniu dokumentów Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

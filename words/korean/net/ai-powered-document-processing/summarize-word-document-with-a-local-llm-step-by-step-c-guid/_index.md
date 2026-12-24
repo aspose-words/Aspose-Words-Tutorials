@@ -23,10 +23,6 @@ title: 로컬 LLM으로 워드 문서 요약 – 단계별 C# 가이드
 url: /ko/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 로컬 LLM으로 Word 문서 요약 – 완전 C# 튜토리얼
 
 자동으로 **summarize word document** 해야 하는 상황이 있었지만 조직에서 데이터를 클라우드로 보내는 것을 거부한 적이 있나요? 당신만 그런 것이 아닙니다. 규제가 엄격한 환경에서는 **LLM을 로컬에서 실행**하고 온‑프레미스에서 무거운 작업을 수행하는 것이 유일한 안전한 방법입니다. 이 튜토리얼에서는 **local llm에 연결**하고 Word 파일을 Aspose.Words에 전달한 뒤, 몇 줄의 C# 코드로 **문서 요약을 생성**하는 방법을 정확히 보여드립니다.
@@ -220,8 +216,3 @@ doc.Save("output_with_summary.docx");
 다음 단계는? `Summarize` 호출을 `ExtractKeyPhrases` 혹은 `TranslateDocument` 로 바꿔 보세요—두 기능 모두 `DocumentAI` 에서 제공됩니다. 또한 `phi‑3`, `gemma‑2b` 와 같은 다양한 LLM 을 실험해 품질과 지연 시간을 비교해 볼 수 있습니다. 흐름은 동일합니다: 로드 → 연결 → 호출 → 활용.
 
 코딩을 즐기시고, 경험을 공유하거나 추가 질문이 있으면 댓글에 남겨 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

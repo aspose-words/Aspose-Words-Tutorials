@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa Dölj Bokmärkt Innehåll I Word-dokument
 
 ## Introduktion
@@ -140,14 +134,3 @@ Aspose.Words erbjuder en gratis provperiod [här](https://releases.aspose.com/),
 
 ### Hur kan jag få support om jag stöter på problem?
 Du kan få stöd från Aspose-communityn [här](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

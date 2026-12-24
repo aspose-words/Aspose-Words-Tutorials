@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mostrar revisiones en globos
 
 ## Introducción
@@ -97,14 +91,3 @@ Aspose.Words está diseñado principalmente para .NET, pero puede usarlo con cua
 
 ### ¿Aspose.Words admite otros formatos de documentos además de Word?
 Sí, Aspose.Words admite varios formatos de documentos, incluidos PDF, HTML, EPUB y más.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

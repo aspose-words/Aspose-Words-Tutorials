@@ -32,10 +32,6 @@ title: PDF-document opslaan met lettertypevervanging in C# – Complete gids
 url: /nl/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document PDF opslaan met lettertypevervanging in C# – Complete gids
 
 Heb je ooit **document PDF opslaan** moeten vanuit een Word‑bestand, maar zien de lettertypen er verkeerd uit in de uiteindelijke PDF? Je bent niet de enige—lettertype‑mismatches zijn een veelvoorkomend probleem, vooral wanneer de doelmachine de oorspronkelijke lettertypen niet geïnstalleerd heeft.  
@@ -232,7 +228,6 @@ class Program
 
 Voer het programma uit, open `vf.pdf`, en je zult het nieuwe lettertype overal zien waar het oorspronkelijke *MyFont* voorkwam
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -240,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Subset‑lettertypen insluiten in PDF‑document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Lettertypen insluiten in PDF‑document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

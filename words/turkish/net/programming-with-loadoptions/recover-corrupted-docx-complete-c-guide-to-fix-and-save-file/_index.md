@@ -26,10 +26,6 @@ title: Bozuk DOCX Dosyalarını Kurtarın – Dosyaları Düzeltmek ve Kaydetmek
 url: /tr/net/programming-with-loadoptions/recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk DOCX'i Kurtar – Dosyaları Düzeltmek ve Kaydetmek İçin Tam C# Rehberi
 
 Explorer'da düzgün görünüp uygulamanızda bir istisna atan bir DOCX dosyasını açmaya çalıştınız mı? Bu, klasik “bozuk Word dosyası” kabusudur ve genellikle görmek istemediğiniz bir yığın izleme (stack‑trace) ile sonuçlanır. İyi haber? Aspose.Words, dosya hasarlı olsa bile çalışmaya devam etmenizi sağlayan bir **recover corrupted docx** özelliği sunar.  
@@ -245,8 +241,3 @@ Aspose.Words kullanarak **recover corrupted docx** dosyalarını nasıl yapılan
 Bir sonraki adıma hazır mısınız? Bu mantığı bir yükleme klasörünü izleyen bir arka plan hizmetine entegre etmeyi deneyin veya hangi dosyaların kurtarma gerektirdiğine dair bir rapor oluşturmak için `WarningCallback` ile deney yapın. API ile ne kadar çok oynarsanız, Aspose.Words'un gerçek‑dünya belge işleme için ne kadar sağlam olduğunu o kadar takdir edersiniz.
 
 Paylaşmak istediğiniz bir farklı senaryo var mı—belki şifre korumalı dosyaları işlemek ya da kurtarılan belgeleri birleştirmek? Aşağıya bir yorum bırakın, sohbeti sürdürelim. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

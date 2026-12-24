@@ -70,10 +70,6 @@ title: การจัดกลุ่มรูปร่างใน Word ด้�
 url: /th/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดกลุ่มรูปร่างใน Word – คู่มือ C# ฉบับเต็ม
 
 เคยสงสัยไหมว่า **group shapes in Word** ทำอย่างไรโดยไม่ต้องยุ่งกับ UI? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างสัญญา ใบปลิว หรือแผนภาพโดยอัตโนมัติ การที่สามารถ **add rectangle shape**, **define ellipse shape**, และจากนั้น **group shapes in Word** จะช่วยประหยัดเวลามนุษย์หลายชั่วโมง
@@ -309,8 +305,3 @@ class Program
 
 - [แทรกรูปร่างในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [สร้างรูปสี่เหลี่ยมใน Word ด้วย Aspose.Words – คู่มือขั้นตอนต่อขั้นตอน](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

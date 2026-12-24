@@ -47,23 +47,11 @@ og_description: Aspose.Words for .NET を使って、数分で Word ドキュメ
 og_image_alt: Aspose.Words for .NET を使用して挿入されたサンプル縦棒グラフが表示された Word ドキュメントのスクリーンショット
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word ドキュメントにサンプル縦棒グラフを挿入する
 このチュートリアルでは、新しい Word ドキュメントの作成と DocumentBuilder.InsertChart を使用したデフォルトの縦棒グラフの挿入手順を説明します。また、埋め込み Chart オブジェクトを取得してさらに操作する方法も示します。最後に、ドキュメントを .docx ファイルとして保存する方法を紹介します。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -103,12 +91,3 @@ A: `InsertChart` 呼び出しで `ChartType.Column` を `ChartType.Line` など�
 
 **Q: ドキュメントを保存する前に、チャートを埋め込むための追加のメソッドを呼び出す必要がありますか？**  
 A: いいえ。`docBuilder.InsertChart` が自動的にチャートを `Shape` に埋め込みます。`wordDoc.Save` を呼び出すだけで、チャートはドキュメントと共に保存されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

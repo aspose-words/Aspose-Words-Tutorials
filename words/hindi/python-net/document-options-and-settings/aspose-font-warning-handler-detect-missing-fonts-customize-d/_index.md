@@ -32,10 +32,6 @@ title: Aspose फ़ॉन्ट चेतावनी हैंडलर – �
 url: /hi/python/document-options-and-settings/aspose-font-warning-handler-detect-missing-fonts-customize-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose फ़ॉन्ट वार्निंग हैंडलर – लापता फ़ॉन्ट्स का पता लगाएँ और दस्तावेज़ लोडिंग को कस्टमाइज़ करें
 
 क्या आपने कभी सोचा है कि **Aspose फ़ॉन्ट वार्निंग हैंडलर** का उपयोग करके **लापता फ़ॉन्ट्स** का पता कैसे लगाया जाए, इससे पहले कि वे आपके दस्तावेज़ लेआउट को बिगाड़ दें? इस ट्यूटोरियल में हम दिखाएंगे कि कैसे **Aspose.Words** में एक साधारण वार्निंग हैंडलर को Python में लिखकर **दस्तावेज़ लोडिंग** को कस्टमाइज़ किया जा सकता है।
@@ -250,8 +246,3 @@ First page rendered to first_page.png
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Master Document Loading with Aspose.Words for Python](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何恢復 docx – 設定恢復模式並開啟損毀的 Word 檔案
 url: /zh-hant/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何復原 docx – .NET 開發者完整指南
 
 有沒有想過 **how to recover docx** 無法開啟的檔案？也許你收到客戶的報告，打開後，*boom* – Word 顯示「檔案已損毀」錯誤。這相當令人沮喪，尤其當文件裡有數小時的工作內容。  
@@ -176,8 +172,3 @@ foreach (var file in Directory.GetFiles(folder, "*.docx"))
 * 深入研究 Aspose.Words 的 `DocumentVisitor`，以程式方式清除復原後遺留的任何雜項。
 
 有任何問題或仍無法開啟的檔案嗎？在下方留言，我們會一起排除故障。祝開發愉快，願你的文件永遠可復原！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

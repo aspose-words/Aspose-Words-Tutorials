@@ -24,10 +24,6 @@ title: Word konvertálása PDF-be – Akadálymentes PDF létrehozása
 url: /hu/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word konvertálása PDF‑re – Hozzon létre hozzáférhető PDF‑et
 
 Valaha is szükséged volt **Word konvertálására PDF‑re**, és azon tűnődtél, hogy a kapott fájl átmegy-e az akadálymentességi ellenőrzéseken? Nem vagy egyedül. Sok fejlesztő olyan PDF‑eket szállít, amelyek kinézetükben rendben vannak, de a képernyőolvasókat elbuktatják, mert hiányzik a megfelelő címkézés vagy megfelelőségi beállítás.
@@ -189,8 +185,3 @@ Ez a teljes **Word‑ról PDF‑re exportálás** folyamat kevesebb, mint 30 sor
 Nyugodtan kísérletezz – cseréld ki a forrásdokumentumot, próbálj ki különböző megfelelőségi szinteket, vagy adj hozzá egy címlapot. Minél többet játszol az API-val, annál magabiztosabb leszel a **hozzáférhető PDF‑ként mentés** terén bármely projektnél.
 
 Boldog kódolást, és legyenek a PDF‑jeid mindig olvashatóak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

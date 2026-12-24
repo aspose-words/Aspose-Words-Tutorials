@@ -38,10 +38,6 @@ title: Hogyan készítsünk rejtett alakzatot tartalmazó docx-et az Aspose.Word
 url: /hu/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre rejtett alakzatot tartalmazó docx fájlt az Aspose.Words segítségével C#-ban
 
 Ha programozott módon **rejtett alakzatot tartalmazó docx** fájlokat kell létrehoznod, ez a bemutató pontos lépéseket mutat be az Aspose.Words for .NET használatával. Megmutatjuk, hogyan **állítsd be az alakzat kitöltőszínét**, hogy az alakzat szerkesztés közben látható legyen, majd hogyan **rejtett alakzatot tegyél a Word dokumentumban**, hogy a végfelhasználó soha ne lássa, kivéve ha a rejtett objektumok megjelenítését bekapcsolják.
@@ -167,8 +163,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Téglalap alakzat létrehozása Wordben az Aspose.Words segítségével – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

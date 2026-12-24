@@ -22,10 +22,6 @@ title: docx를 markdown으로 저장 – 단계별 C# 튜토리얼
 url: /ko/net/programming-with-markdownsaveoptions/save-docx-as-markdown-step-by-step-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 마크다운으로 저장 – 단계별 C# 튜토리얼
 
 머리카락을 뽑지 않고 **DOCX를 마크다운으로 저장**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—개발자들은 정적 사이트, 문서 파이프라인, 혹은 헤드리스 CMS를 위해 **Word를 마크다운으로 변환**할 신뢰할 수 있는 방법이 지속적으로 필요합니다. 좋은 소식은? Aspose.Words for .NET을 사용하면 세 줄의 깔끔한 코드로 이를 수행할 수 있으며, 빈 단락을 출력에 포함시킬지 여부도 제어할 수 있습니다.
@@ -178,8 +174,3 @@ mdOptions.EmptyParagraphExportMode = MarkdownEmptyParagraphExportMode.Keep;
 ---
 
 **행복한 코딩!** 문제가 발생하거나 (각주나 임베디드 차트 처리와 같은) 더 고급 시나리오에 대한 아이디어가 있다면 아래에 댓글을 남겨 주세요. 대화를 이어가며 마크다운 변환을 더욱 원활하게 만들어 갑시다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

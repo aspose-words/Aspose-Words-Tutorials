@@ -23,10 +23,6 @@ title: Docx mentése txt formátumba – egyenletek exportálása LaTeX‑be
 url: /hu/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse a docx-et txt‑ként – Egyenletek exportálása LaTeX‑be
 
 Valaha is szüksége volt **docx mentésére txt‑ként**, de attól tartott, hogy a benne lévő matematikai képletek értelmetlen szöveggé válnak? Nem egyedül van ezzel. Sok fejlesztő ütközik ebbe a problémába, amikor egyszerű szöveget próbál kinyerni Word‑fájlokból, amelyek Office Math objektumokat tartalmaznak. A jó hír? Néhány C# sorral és a megfelelő beállításokkal **egyenleteket LaTeX‑be konvertálhat**, miközben a dokumentum többi része egyszerű szöveg marad.
@@ -221,8 +217,3 @@ Mindent áttekintettünk, ami szükséges ahhoz, hogy **docx‑t txt‑re** ment
 Mi a következő? Próbálja meg a generált `.txt`‑et egy LaTeX‑et értő Markdown‑processzorba betáplálni, vagy a LaTeX‑részleteket egy tudományos kiadási csővezetékbe küldeni. Kísérletezhet más exportformátumokkal (HTML, PDF) hasonló opcióobjektumokkal – az Aspose ezt is könnyedén megoldja.
 
 Ha bármilyen problémába ütközött, írjon kommentet alább. Boldog kódolást, és élvezze a Word‑dokumentumok tiszta, kereshető egyszerű szöveggé alakításának egyszerűségét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

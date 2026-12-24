@@ -22,10 +22,6 @@ title: Cách lưu PDF từ DOCX bằng Aspose.Words – Hướng dẫn từng b�
 url: /vi/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-docx-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu PDF từ DOCX bằng Aspose.Words – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách lưu PDF** từ một tài liệu Word mà không làm mất bố cục của các hình dạng nổi chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—trình tạo hoá đơn, xuất báo cáo, hoặc lưu trữ tài liệu đơn giản—các nhà phát triển cần một cách đáng tin cậy để chuyển đổi DOCX sang PDF đồng thời giữ mọi thứ trông giống hệt như trong Word.
@@ -190,8 +186,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử xuất sang các định d�
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn hiển thị đúng như mong muốn!
 
 ![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "sơ đồ cách lưu pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

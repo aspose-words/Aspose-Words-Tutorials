@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตารางด้วยเส้นขอบ
 
 ## การแนะนำ
@@ -117,14 +111,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.BuildTableWithBorders.do
 
 ### จำเป็นต้องล้างพรมแดนที่มีอยู่ก่อนกำหนดพรมแดนใหม่หรือไม่?
 แม้จะไม่บังคับ แต่การล้างเส้นขอบที่มีอยู่ก่อนตั้งค่าเส้นขอบใหม่ จะช่วยให้แน่ใจว่าการตั้งค่าเส้นขอบใหม่ของคุณจะถูกนำไปใช้โดยไม่มีการรบกวนจากรูปแบบเดิมใดๆ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

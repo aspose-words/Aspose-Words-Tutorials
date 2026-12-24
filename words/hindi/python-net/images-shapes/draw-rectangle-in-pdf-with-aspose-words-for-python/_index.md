@@ -37,10 +37,6 @@ title: Aspose.Words for Python के साथ PDF में आयत बन�
 url: /hi/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python के साथ PDF में आयत बनाएं
 
 यदि आप Python में काम करते समय **PDF में आयत बनाना** चाहते हैं, तो यह गाइड आपको एक पूर्ण, तैयार‑से‑चलाने वाला समाधान देता है। आप देखेंगे कि **आकार में छाया जोड़ना**, उस छाया को कॉन्फ़िगर करना, और अंत में **दस्तावेज़ को PDF के रूप में सहेजना** कैसे किया जाता है, ताकि वितरण या अभिलेखीय कार्य हो सके।
@@ -204,8 +200,3 @@ print(f"PDF successfully created at: {output_path}")
 - [Aspose.Words for Python का उपयोग करके PDF बुकमार्क अनुकूलित करें](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Python Aspose Words के साथ PDF लोडिंग अनुकूलित करें (इमेज स्किप)](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python PDF हेरफेर](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

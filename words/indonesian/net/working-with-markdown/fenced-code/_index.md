@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kode Pagar
 
 ## Perkenalan
@@ -117,14 +111,3 @@ Anda bisa mendapatkan dukungan dari komunitas dan pengembang Aspose [Di Sini](ht
 
 ### Fitur apa lagi yang ditawarkan Aspose.Words?
 Aspose.Words menawarkan berbagai fitur termasuk konversi dokumen, pembuatan dokumen berbasis templat, pelaporan, dan banyak lagi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

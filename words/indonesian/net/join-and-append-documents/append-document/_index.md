@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Dokumen
-
 
 ## Perkenalan
 
@@ -108,14 +101,3 @@ Anda bisa mendapatkan dukungan dengan mengunjungi [Forum dukungan Aspose](https:
 ### 5. Dapatkah saya menambahkan dokumen dengan format berbeda?
 
 Ya, Aspose.Words mendukung berbagai format, dan Anda dapat menambahkan dokumen dalam berbagai format, seperti DOCX, DOC, RTF, dll.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Aspose.Words AI ile Word Belgesini Özetle – Tam Kılavuz
 url: /tr/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words AI ile Word Belgesini Özetle – Tam Kılavuz
 
 Kendi kendinize satırları kopyala‑yapıştır yapmadan **summarize Word document** içeriğine ihtiyacınız oldu mu? Tek başınıza değilsiniz. Bu kılavuzda, Aspose.Words AI kullanarak **summarize Word document** dosyalarını temiz, uçtan uca bir şekilde nasıl özetleyeceğinizi adım adım göstereceğiz ve motorun OpenAI ya da Google ile iletişim kurabilmesi için **set API key environment** değişkenlerini nasıl ayarlayacağınızı da göstereceğiz. Sonunda sadece birkaç C# satırıyla **extract summary from report** dosyalarından özet çıkarabileceksiniz.
@@ -301,8 +297,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

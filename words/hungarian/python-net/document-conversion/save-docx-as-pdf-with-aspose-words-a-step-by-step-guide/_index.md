@@ -37,10 +37,6 @@ title: 'Docx mentése PDF‑be az Aspose.Words segítségével: lépésről‑l�
 url: /hu/python/document-conversion/save-docx-as-pdf-with-aspose-words-a-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése PDF-be az Aspose.Words segítségével: lépésről‑lépésre útmutató
 
 Ha **save docx as pdf** és az eredményt hozzáférhetővé szeretnéd tenni, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Words for Python segítségével. Emellett láthatod, hogyan **convert word to pdf**, miközben a *pdf accessibility options* beállításait alkalmazod, amelyek javítják a PDF hozzáférhetőségét a képernyőolvasók és egyéb segédeszközök számára.
@@ -213,8 +209,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Word to PDF oktató: DOCX konvertálása PDF-be az Aspose.Words segítségével](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [Word mentése PDF-ként C#‑ban – Teljes útmutató a DOCX PDF-be konvertálásához alakzat exportálással](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [DOCX mentése PDF-be az Aspose.Words segítségével – Teljes Java útmutató](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

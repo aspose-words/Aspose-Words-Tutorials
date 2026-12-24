@@ -29,10 +29,6 @@ title: Tạo PDF có khả năng truy cập – Hướng dẫn toàn diện vớ
 url: /vi/python/document-conversion/create-accessible-pdf-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tạo pdf có thể truy cập – Hướng dẫn đầy đủ với Aspose.Words
 
 Bạn đã bao giờ cần **tạo pdf có thể truy cập** nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp cùng một khó khăn khi PDF của họ phải vượt qua các cuộc kiểm tra khả năng truy cập. May mắn là, với Aspose.Words cho Python, bạn có thể **làm cho pdf có thể truy cập** chỉ trong vài dòng code, và bạn cũng sẽ học **cách thiết lập tuân thủ pdf/ua** một cách đúng đắn.
@@ -183,8 +179,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tối ưu dấu trang PDF bằng Aspose.Words cho Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Tạo PDF có thể truy cập – Hướng dẫn từng bước cho tuân thủ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Tạo PDF có thể truy cập từ Word – Hướng dẫn đầy đủ](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

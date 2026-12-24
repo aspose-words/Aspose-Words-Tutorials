@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra dokumentkoppling med anpassade datakällor i Aspose.Words för Java
 
 ## Introduktion
@@ -260,13 +253,3 @@ Redo att skapa avancerade dokument? Börja med att integrera Aspose.Words i dina
    - Det är en implementering av `IMailMergeDataSource` så att du kan använda anpassade Java-objekt för dokumentkopplingar i Aspose.Words.
 2. **Hur hanterar jag kapslade datastrukturer i dokumentkopplingar?**
    - Använd `getChildDataSource` metod i dina datakällklasser för att hantera hierarkiska relationer effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

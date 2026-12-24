@@ -24,10 +24,6 @@ title: Buat bentuk persegi panjang dan cara menambahkan bayangan di C#
 url: /id/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat bentuk persegi panjang dan menambahkan bayangan di C#
 
 Pernah perlu **membuat bentuk persegi panjang** dalam dokumen Word tetapi tidak yakin cara memberi bayangan tipis? Anda tidak sendirian. Dalam banyak skenario pelaporan atau branding, persegi panjang sederhana dengan bayangan semi‑transparan yang lembut dapat membuat tata letak terasa lebih halus tanpa banyak usaha.
@@ -162,8 +158,3 @@ Semua ini dicapai dengan hanya beberapa baris kode, membuktikan bahwa penyesuaia
 Silakan sesuaikan radius blur, warna, atau transparansi hingga bayangan terlihat tepat untuk bahasa desain Anda. API ini bersahabat, dan perubahan terlihat langsung saat Anda menjalankan kembali aplikasi console.
 
 Selamat coding, semoga dokumen Anda selalu memiliki sentuhan kedalaman ekstra!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta cartella dei font True Type
 
 ## Introduzione
@@ -103,14 +97,3 @@ Sì, Aspose.Words consente di incorporare i font nel documento per garantire la 
 
 ### In quali formati posso salvare il mio documento?
 Aspose.Words supporta vari formati, tra cui PDF, DOCX, HTML e altri ancora.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 10
 url: /zh/python-net/data-visualization-and-formatting/visualize-data-document-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用动态文档图表可视化数据
-
 
 ## 介绍
 
@@ -125,9 +120,3 @@ doc.save("dynamic_chart_document.pdf", aw.SaveFormat.PDF)
 
 ### 我可以在哪里访问 Aspose.Words 资源？
 访问 Aspose.Words 资源和文档：[这里](https://reference.aspose.com/words/python-net/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

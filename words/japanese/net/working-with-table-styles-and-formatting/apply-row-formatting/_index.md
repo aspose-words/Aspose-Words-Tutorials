@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word 文書に行の書式を適用する
 
 Aspose.Words for .NET は、Word 文書をプログラムで作成および変更するための強力なツールを提供します。この例では、Aspose.Words を使用して Word 文書に行の書式設定を適用する方法を説明します。行の高さの設定、パディングの設定、そして正確な書式設定を適用して、構造化された表を作成する方法を学習します。このステップバイステップガイドには、これらの機能を .NET アプリケーションに迅速に実装するためのコードスニペットと手順が含まれています。
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 プロジェクトで Aspose.Words for .NET を使用するには、次の手順に従います。  
 
@@ -53,12 +40,3 @@ Aspose.Words for .NET は、Word 文書をプログラムで作成および変�
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,13 +22,6 @@ title: c# carregar documento Word – detectar e tratar fontes ausentes
 url: /pt/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Detectar e Tratar Fontes Ausentes
 
 Já precisou **c# load word document** e se perguntou se todas as fontes serão renderizadas corretamente? Você não está sozinho. Fontes ausentes são um culpado silencioso que pode transformar um relatório perfeitamente formatado em uma bagunça ilegível.  
@@ -207,8 +200,3 @@ Próximos passos que você pode explorar:
 - **Integração com ASP.NET Core:** Exponha um endpoint de API que aceite um arquivo Word, execute a rotina de detecção e retorne um relatório JSON.
 
 Experimente essas ideias e você se tornará a pessoa de referência para renderização confiável de documentos em sua equipe. Boa codificação, e que suas fontes estejam sempre disponíveis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

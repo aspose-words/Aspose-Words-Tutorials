@@ -47,10 +47,6 @@ title: C# में प्रोग्रामेटिक रूप से श
 url: /hi/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में आकारों के साथ Word दस्तावेज़ को प्रोग्रामेटिकली बनाना
 
 यदि आपको कस्टम ग्राफिक्स वाला **Word दस्तावेज़ को प्रोग्रामेटिकली बनाना** है, तो यह गाइड आपको Aspose.Words for .NET के साथ यह करने का तरीका दिखाएगा। आप एक आयत आकार डालना, अतिरिक्त आकार जोड़ना, उन्हें समूहित करना, और अंत में आकारों को Word में लिखना सीखेंगे—सभी कुछ ही C# लाइनों में।
@@ -172,8 +168,3 @@ Console.WriteLine($"Document saved to {outputPath}");
 - [Word दस्तावेज़ बनाएं – आयत आकार और शैडो डालें C# में](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Word दस्तावेज़ को प्रोग्रामेटिकली बनाएं और C# में आकारों को समूहित करें](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [C# में ग्रुप शेप के साथ Word दस्तावेज़ को प्रोग्रामेटिकली बनाएं](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

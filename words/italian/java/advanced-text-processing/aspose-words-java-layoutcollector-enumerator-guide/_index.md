@@ -13,12 +13,6 @@ url: /it/java/advanced-text-processing/aspose-words-java-layoutcollector-enumera
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riavviare la numerazione delle pagine con Aspose.Words Java – LayoutCollector e LayoutEnumerator
 
 ## Introduzione
@@ -292,11 +286,3 @@ Padroneggiando **riavvio della numerazione delle pagine**, `LayoutCollector` e `
 **Ultimo aggiornamento:** 2026-01-14  
 **Testato con:** Aspose.Words for Java 25.3  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

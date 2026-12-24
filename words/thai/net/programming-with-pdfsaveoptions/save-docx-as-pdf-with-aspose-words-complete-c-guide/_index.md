@@ -22,10 +22,6 @@ title: บันทึกไฟล์ docx เป็น pdf ด้วย Aspose.
 url: /th/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น pdf ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **save docx as pdf** แต่เจออุปสรรคกับรูปแบบลอยหรือฟอนต์ที่หายไปหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการอัตโนมัติงานสำนักงาน การแปลงเอกสาร Word เป็น PDF เป็นกิจวัตรประจำวัน และการทำให้ถูกต้องสำคัญต่อการปฏิบัติตามกฎระเบียบ การสร้างแบรนด์ และประสบการณ์ผู้ใช้  
@@ -268,8 +264,3 @@ A: ห่อโค้ดการแปลงในลูป `foreach (var file 
 ---  
 
 ![Save docx as pdf example](/images/save-docx-as-pdf.png "Illustration of a DOCX converted to PDF using Aspose.Words")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

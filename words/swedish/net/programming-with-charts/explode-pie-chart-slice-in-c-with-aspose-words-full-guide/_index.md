@@ -66,10 +66,6 @@ title: Explodera pajdiagrammets del i C# med Aspose.Words – Fullständig guide
 url: /sv/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Explodera pajdiagramdel i C# med Aspose.Words – Fullständig guide
 
 Har du någonsin undrat hur man **exploderar en pajdiagramdel** i ett Word-dokument med C#? Du är inte ensam. Oavsett om du förbereder en säljpresentation eller visualiserar enkätresultat, kan en exploderad del dra uppmärksamheten exakt dit du vill. I den här handledningen går vi igenom hela processen – att ladda ett dokument, hämta diagrammet, explodera den första delen, justera ett munkhål och till och med ändra diagrammets datapunkter.
@@ -252,8 +248,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

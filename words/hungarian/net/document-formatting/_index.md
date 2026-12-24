@@ -7,14 +7,7 @@
 "weight": 1490
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumformázás
-
 
 Az oktatóanyag számos szempontot lefed, például a szöveg, bekezdések, táblázatok, képek formázását és sok mást. Világos kódpéldákat és lépésről lépésre bemutatott magyarázatokat tartalmaz, amelyek végigvezetnek a dokumentumok Aspose.Words használatával történő formázásának folyamatán. Akár kezdő, akár tapasztalt fejlesztő vagy, ez az oktatóanyag értékes forrás lesz a dokumentumformázási készségeid fejlesztéséhez az Aspose.Words for .NET segítségével.
 
@@ -30,14 +23,3 @@ Az oktatóanyag számos szempontot lefed, például a szöveg, bekezdések, táb
 | [Ázsiai bekezdések térközének és behúzásainak módosítása Word dokumentumban](./change-asian-paragraph-spacing-and-indents/) | Tanulja meg, hogyan módosíthatja az ázsiai bekezdések térközét és behúzását a Word-dokumentumokban az Aspose.Words for .NET segítségével ezzel az átfogó, lépésről lépésre szóló útmutatóval. |
 | [Rácshoz illesztés Word-dokumentumban](./snap-to-grid/) | Ismerje meg, hogyan engedélyezheti a rácshoz igazítást Word-dokumentumokban az Aspose.Words for .NET használatával. Ez a részletes oktatóanyag ismerteti az előfeltételeket, a lépésenkénti útmutatót és a gyakran ismételt kérdéseket. |
 | [Bekezdésstílus-elválasztó beszerzése Word-dokumentumban](./get-paragraph-style-separator/) Tanulja meg, hogyan azonosíthatja és kezelheti a bekezdésstílus-elválasztókat a Word-dokumentumokban az Aspose.Words for .NET használatával ezzel az átfogó, lépésről lépésre haladó oktatóanyaggal. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

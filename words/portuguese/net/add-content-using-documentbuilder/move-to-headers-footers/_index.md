@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mover para cabeçalhos e rodapés em documentos do Word
 
 ## Introdução
@@ -125,15 +119,3 @@ Você pode usar tabelas, imagens e várias opções de formatação fornecidas p
 
 ### Onde posso encontrar mais exemplos e tutoriais?
 Confira o [documentação](https://reference.aspose.com/words/net/) e o [fórum de suporte](https://forum.aspose.com/c/words/8) para mais exemplos e suporte da comunidade.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

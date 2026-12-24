@@ -65,23 +65,11 @@ og_description: Aspose.Words के साथ अपने Word हेडर म
 og_image_alt: Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ के हेडर में डायनेमिक DATE फ़ील्ड कैसे इन्सर्ट करें, यह दर्शाता हुआ स्क्रीनशॉट।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में डायनेमिक हेडर डेट इन्सर्ट करें
 यह ट्यूटोरियल दिखाता है कि Aspose.Words for .NET में Document और DocumentBuilder क्लासों का उपयोग करके Word दस्तावेज़ के प्राइमरी हेडर में एक डायनेमिक DATE फ़ील्ड कैसे इन्सर्ट किया जाए। जोड़ा गया फ़ील्ड हर बार दस्तावेज़ खोलने पर स्वचालित रूप से वर्तमान तिथि में अपडेट हो जाता है, जिससे आपका हेडर हमेशा नवीनतम तिथि दर्शाता है। फ़ील्ड जोड़ने और अपडेटेड फ़ाइल को सहेजने के लिए चरण‑दर‑चरण कोड का पालन करें।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -120,12 +108,3 @@ A: `MoveToHeaderFooter` कॉल करते समय `HeaderFooterType.Heade
 
 **Q: क्या DATE फ़ील्ड दस्तावेज़ बाद में खोलने पर स्वचालित रूप से अपडेट होता है?**  
 A: फ़ील्ड केवल `\@` स्विच के साथ इन्सर्ट किया गया है, जो Word को बताता है कि फ़ील्ड हर बार रिफ्रेश होने पर (जैसे फ़ाइल खोलने पर या Ctrl+Alt+F9 दबाने पर) वर्तमान तिथि प्रदर्शित करे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

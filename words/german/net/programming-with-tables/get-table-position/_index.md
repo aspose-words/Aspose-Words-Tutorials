@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellenposition abrufen
 
 ## Einführung
@@ -110,14 +104,3 @@ Sie müssen durch den Knotenbaum des Dokuments navigieren, um auf verschachtelte
 ### Gibt es eine Testversion?
 
 Ja, Sie können eine [kostenlose Testversion](https://releases.aspose.com/) oder ein [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) um Aspose.Words für .NET auszuprobieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

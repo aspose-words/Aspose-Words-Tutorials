@@ -7,15 +7,7 @@ weight: 10
 url: /python-net/tables-and-formatting/manage-document-watermarks/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating and Formatting Watermarks for Document Aesthetics
-
 
 Watermarks serve as a subtle yet impactful element in documents, adding a layer of professionalism and aesthetics. With Aspose.Words for Python, you can easily create and format watermarks to enhance the visual appeal of your documents. This tutorial will guide you through the step-by-step process of adding watermarks to your documents using the Aspose.Words for Python API.
 
@@ -155,14 +147,3 @@ While watermarks can't be fully protected, you can make them more resistant to t
 Yes, Aspose.Words for Python is compatible with both Windows and Linux environments.
 
 For more details and comprehensive API references, visit the  Aspose.Words documentation: [Aspose.Words for Python API References](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Java'da halka grafiğini düzenledikten sonra Word belgesini kaydet
 url: /tr/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da doughnut grafiği düzenledikten sonra Word belgesini kaydetme
 
 Eğer özelleştirilmiş bir doughnut grafiği içeren **Word belgesini** kaydetmeniz gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Sadece birkaç Java satırıyla doughnut deliğini değiştirebilir, doughnut grafiğini döndürebilir ve ardından sonucu diske yazabilirsiniz.
@@ -186,8 +182,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Words for Java kullanarak sütun grafiği oluşturma](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words for Java ile belgeyi PDF olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java kullanarak Word belgesini şifreyle kaydetme](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

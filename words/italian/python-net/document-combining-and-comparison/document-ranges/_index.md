@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Navigazione tra intervalli di documenti per una modifica di precisione
-
 
 ## Introduzione
 
@@ -159,14 +152,3 @@ Assolutamente. Utilizza il `append_document` Metodo per unire più documenti sen
 ### Dove posso accedere alla documentazione di Aspose.Words per Python?
 
 Per documentazione dettagliata e riferimenti, visitare [Qui](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

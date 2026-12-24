@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efficiënte strategieën voor het splitsen en opmaken van documenten
 
 In de snelle digitale wereld van vandaag is het efficiënt beheren en opmaken van documenten cruciaal voor zowel bedrijven als particulieren. Aspose.Words voor Python biedt een krachtige en veelzijdige API waarmee u documenten eenvoudig kunt bewerken en opmaken. In deze tutorial laten we u stap voor stap zien hoe u documenten efficiënt kunt splitsen en opmaken met Aspose.Words voor Python. We geven u ook broncodevoorbeelden voor elke stap, zodat u een praktisch begrip van het proces krijgt.
@@ -107,14 +101,3 @@ Ja, u kunt een specifieke sectie uit het document verwijderen met behulp van de 
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

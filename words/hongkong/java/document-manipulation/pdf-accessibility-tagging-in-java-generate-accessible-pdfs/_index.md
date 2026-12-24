@@ -52,10 +52,6 @@ title: Java 中的 PDF 可及性標記 – 產生可存取的 PDF
 url: /zh-hant/java/document-manipulation/pdf-accessibility-tagging-in-java-generate-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 中的 PDF 可及性標記 – 產生可存取的 PDF
 
 曾經需要在 Java 中進行 **pdf accessibility tagging**，卻不知從何開始嗎？  
@@ -268,8 +264,3 @@ public class AccessiblePdfDemo {
 - [從 Word 建立可及性 PDF – 轉換為 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [從 DOCX 建立可及性 PDF – 完整指南](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [如何使用 Aspose.Words for Java 將文件儲存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

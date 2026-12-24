@@ -22,10 +22,6 @@ title: Java로 문서를 PDF로 저장하기 – 완전한 Aspose 가이드
 url: /ko/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 문서를 PDF로 저장 – 완전 Aspose 가이드
 
 문서를 **PDF로 저장**해야 할 때, 속도와 정확성을 모두 제공하는 라이브러리를 찾기 어려우셨나요? 여러분만 그런 것이 아닙니다—개발자들은 레이아웃 문제를 잃지 않고 *docx를 pdf로 변환하는 방법*을 지속적으로 묻습니다.  
@@ -207,8 +203,3 @@ A: Apache POI는 DOCX를 읽을 수 있지만 강력한 PDF 렌더링 기능은 
 변환 시 어려운 상황이나 해결되지 않는 버그가 있나요? 댓글로 알려 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되시고, 새로 만든 PDF를 마음껏 활용하세요!  
 
 ![문서를 PDF로 저장하는 워크플로 다이어그램](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

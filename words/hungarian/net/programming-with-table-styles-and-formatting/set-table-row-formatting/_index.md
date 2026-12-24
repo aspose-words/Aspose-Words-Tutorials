@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat sorformázásának beállítása
 
 ## Bevezetés
@@ -118,15 +112,3 @@ Igen, a cellákat egyesítheted a használatával. `CellFormat.HorizontalMerge` 
 
 ### Van mód arra, hogy a táblázatot előre meghatározott stílusokkal formázzam?
 Igen, az Aspose.Words for .NET lehetővé teszi előre definiált táblázatstílusok alkalmazását a `Table.Style` ingatlan.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

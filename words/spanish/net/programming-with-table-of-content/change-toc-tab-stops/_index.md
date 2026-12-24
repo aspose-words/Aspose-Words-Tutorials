@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar las tabulaciones de la tabla de contenidos en un documento de Word
 
 ## Introducción
@@ -129,14 +123,3 @@ Sí, puedes especificar diferentes alineaciones y estilos de guía al agregar un
 
 ### ¿Necesito una licencia para usar Aspose.Words para .NET?
 Sí, necesita una licencia válida para usar Aspose.Words para .NET después del período de prueba. Puede obtener una [licencia temporal](https://purchase.aspose.com/tempoary-license/) or [compre uno](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

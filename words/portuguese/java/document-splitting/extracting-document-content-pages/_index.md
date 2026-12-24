@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraindo conteúdo do documento por páginas
-
 
 Pronto para embarcar em uma jornada para dominar a arte de extrair conteúdo de documentos por páginas usando o Aspose.Words para Java? Você está no lugar certo! Neste guia completo, vamos nos aprofundar nos detalhes do Aspose.Words para Java, apresentando instruções passo a passo e exemplos de código-fonte para ajudar você a explorar todo o potencial desta poderosa API Java.
 
@@ -165,14 +158,3 @@ O Aspose.Words para Java requer uma licença válida para uso comercial. Certifi
 ## Conclusão
 
 Parabéns! Você concluiu o guia passo a passo sobre como extrair conteúdo de documentos por páginas usando o Aspose.Words para Java. Agora você possui um conjunto valioso de habilidades para trabalhar com documentos do Word programaticamente. Sinta-se à vontade para explorar mais recursos do Aspose.Words e liberar sua criatividade na manipulação de documentos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

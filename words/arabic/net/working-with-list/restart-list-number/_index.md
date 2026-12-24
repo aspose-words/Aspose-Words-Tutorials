@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رقم قائمة إعادة التشغيل
 
 ## مقدمة
@@ -129,17 +123,3 @@ builder.Document.Save(dataDir + "WorkingWithList.RestartListNumber.docx");
 ### ماذا لو أردت الاستمرار في الترقيم من قائمة سابقة بدلاً من إعادة التشغيل؟
 
 إذا أردتَ مواصلة الترقيم، فلا حاجة لإنشاء نسخة من القائمة. ما عليك سوى مواصلة إضافة العناصر إلى القائمة الأصلية.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

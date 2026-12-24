@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خصائص المستندات وإدارة البيانات الوصفية
-
 
 ## مقدمة إلى خصائص المستند والبيانات الوصفية
 
@@ -148,14 +141,3 @@ pip install aspose-words
 - استخدم الخصائص المخصصة للسياق الإضافي.
 - مراجعة وتحديث البيانات الوصفية بشكل منتظم.
 - حماية المعلومات الحساسة الموجودة في البيانات الوصفية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

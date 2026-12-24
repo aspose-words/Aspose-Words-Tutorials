@@ -69,10 +69,6 @@ title: Insérer un diagramme circulaire en Java – guide complet
 url: /fr/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un diagramme circulaire Word en Java – guide complet
 
 Si vous devez **insérer un diagramme circulaire Word** dans un fichier DOCX, ce tutoriel vous montre exactement comment le faire avec Aspose.Words for Java. Vous verrez le flux complet, de la création du document à la personnalisation du graphique afin que la part soit éclatée, la taille du trou soit réglée à zéro et la part soit mise en évidence.
@@ -221,8 +217,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un diagramme en colonnes avec Aspose.Words pour Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Utilisation de l’API Word Chart](/words/english/net/programming-with-charts/)
 - [Insérer un diagramme à bulles dans Word avec Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

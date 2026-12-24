@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdések formázása az Aspose.Words használatával
 Ez az útmutató egy példát mutat be arra, hogyan formázhatók a bekezdések egy Word-dokumentumban az Aspose.Words for .NET használatával. Megtanulod, hogyan állíthatsz be különböző bekezdésformázási beállításokat, például igazítást, behúzást és a bekezdések utáni térközt. A példa a Document és a DocumentBuilder osztályok használatát szemlélteti, lehetővé téve jól strukturált dokumentumok programozott létrehozását.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 1. Aspose.Words letöltése .NET-hez: Látogassa meg a [Aspose weboldal](https://www.aspose.com/downloads/words/net) az Aspose.Words for .NET legújabb verziójának letöltéséhez.
 
@@ -41,13 +29,6 @@ Ez az útmutató egy példát mutat be arra, hogyan formázhatók a bekezdések 
 5. Licenc igénylése (opcionális):  
    A teljes verzió használatához [licencet igényelni](https://purchase.aspose.com/temporary-license/) vagy használjon egy [ingyenes próba](https://releases.aspose.com/words/net/).  
 
-
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

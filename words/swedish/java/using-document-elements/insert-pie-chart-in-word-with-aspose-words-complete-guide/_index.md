@@ -49,10 +49,6 @@ title: Infoga cirkeldiagram i Word med Aspose.Words – Komplett guide
 url: /sv/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga cirkeldiagram i Word med Aspose.Words – Komplett guide
 
 Har du någonsin behövt **infoga cirkeldiagram** i en Word‑rapport men varit osäker på var du ska börja? Du är inte ensam. I många affärsapplikationer ger den visuella effekten av ett cirkeldiagram data som omedelbart blir lättförståelig, och Aspose.Words gör det möjligt med bara några rader kod.
@@ -230,8 +226,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Infoga kolumndiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Infoga areadiagram i Word‑dokument \| Aspose.Words för .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Skapa spridningsdiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

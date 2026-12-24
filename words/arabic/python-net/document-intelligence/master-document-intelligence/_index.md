@@ -7,12 +7,7 @@ weight: 10
 url: /ar/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان استخبارات المستندات
-
 
 ## فهم استخبارات المستندات
 
@@ -308,10 +303,3 @@ Aspose.Words هي مكتبة Python قوية توفر مجموعة واسعة م
 
 ### هل يمكن استخدام خوارزميات التعلم الآلي مع Aspose.Words لتصنيف المستندات؟
 نعم، يمكن للمستخدمين استخدام خوارزميات التعلم الآلي، مثل تلك التي توفرها scikit-learn، بالاشتراك مع Aspose.Words لتصنيف المستندات بناءً على محتواها، مما يساعد في تنظيم وتصنيف مستودعات المستندات الكبيرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java를 사용하여 읽기 전용 문서에서 편집 가능한 범위를 만드는 방법
 
 읽기 전용 문서 내에 편집 가능한 범위를 만드는 것은 민감한 정보를 보호하는 동시에 특정 사용자나 그룹의 변경을 허용하는 강력한 기능입니다. 이 튜토리얼에서는 Aspose.Words for Java를 사용하여 이러한 편집 가능한 범위를 구현하고 관리하는 방법을 안내합니다. 여기에는 생성, 중첩, 편집 권한 제한, 예외 처리 등이 포함됩니다.
@@ -189,13 +182,3 @@ builder.startEditableRange();
 - 지원하다: [Aspose 포럼](https://forum.aspose.com/c/words/10)
 
 특정 사용자나 그룹의 편집 과정을 간소화하기 위해 오늘부터 문서에 편집 가능한 범위를 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

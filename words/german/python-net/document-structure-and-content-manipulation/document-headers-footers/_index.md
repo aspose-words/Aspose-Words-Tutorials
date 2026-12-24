@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopf- und Fußzeilen in Word-Dokumenten bearbeiten
 
 Kopf- und Fußzeilen in Word-Dokumenten spielen eine entscheidende Rolle bei der Bereitstellung von Kontext, Branding und zusätzlichen Informationen für Ihre Inhalte. Die Bearbeitung dieser Elemente mit der Aspose.Words für Python-API kann das Erscheinungsbild und die Funktionalität Ihrer Dokumente deutlich verbessern. In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie mit Aspose.Words für Python Kopf- und Fußzeilen bearbeiten.
-
 
 ## Erste Schritte mit Aspose.Words für Python
 
@@ -137,15 +130,3 @@ Ja, Sie können den Inhalt von Kopf- und Fußzeilen löschen, um sie effektiv zu
 ### Wo kann ich mehr über Aspose.Words für Python erfahren?
 
 Ausführlichere Dokumentation und Beispiele finden Sie im [Aspose.Words für Python API-Referenz](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

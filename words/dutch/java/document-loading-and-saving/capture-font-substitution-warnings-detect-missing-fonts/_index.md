@@ -22,10 +22,6 @@ title: Vang waarschuwingen voor lettertypevervanging op – Detecteer ontbrekend
 url: /nl/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Font‑substitutiewaarschuwingen vastleggen – Ontdek ontbrekende lettertypen
 
 Heb je ooit **font‑substitutiewaarschuwingen** moeten vastleggen bij het openen van een Word‑bestand, om vervolgens te ontdekken dat een cruciaal lettertype ontbreekt? Je bent niet de enige. In veel bedrijfsprocessen kan een ontbrekend lettertype een perfect opgemaakte rapport veranderen in een onleesbare rommel, en de enige aanwijzing is een stille waarschuwing die de meeste ontwikkelaars nooit zien.
@@ -180,8 +176,3 @@ Wil je verder gaan? Probeer:
 * **Een hele map** met documenten scannen op ontbrekende lettertypen en een samenvattend rapport produceren.
 
 Dat is alles voor nu—veel plezier met coderen, en moge je documenten altijd met het juiste lettertype worden weergegeven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 如何使用 Java 更改 Word 文件中的註腳格式
 url: /zh-hant/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 變更 Word 文件中的註腳格式
 
 如果您需要 **變更註腳格式**，本教學將透過 Aspose.Words for Java 手把手示範每一步。無論您是在建置出版工作流程，或只是想 **以程式方式編輯註腳** 外觀，以下解決方案都涵蓋了從載入檔案到儲存更新後版本的全部流程。
@@ -197,8 +193,3 @@ footnoteSeparator.appendChild(customRun);
 - [Words Processing with Footnote and Endnote](/words/english/net/working-with-footnote-and-endnote/)
 - [Set Footnote And End Note Position](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

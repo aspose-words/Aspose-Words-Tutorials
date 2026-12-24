@@ -46,10 +46,6 @@ title: Jak uložit Word jako markdown a zachovat rovnice pomocí Aspose.Words pr
 url: /cs/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Word jako markdown a zachovat rovnice pomocí Aspose.Words pro Python
 
 Pokud potřebujete **uložit Word jako markdown** a zachovat veškerou matematiku, tento průvodce vám přesně ukáže, jak na to. Ať už publikujete technické blogy, vytváříte dokumentaci pro statické weby, nebo migrujete staré zprávy, naučíte se **převádět docx na markdown** a **exportovat rovnice z Wordu do LaTeXu** během několika minut.
@@ -190,8 +186,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak uložit Markdown z Wordu – Kompletní průvodce pro Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Export dokumentů Word do Markdown pomocí Aspose.Words API pro .NET s MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

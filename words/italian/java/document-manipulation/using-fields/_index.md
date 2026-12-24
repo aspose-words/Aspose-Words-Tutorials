@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo dei campi in Aspose.Words per Java
 
- 
 ## Introduzione all'uso dei campi in Aspose.Words per Java
 
 In questa guida passo passo, esploreremo come utilizzare i campi in Aspose.Words per Java. I campi sono potenti segnaposto che possono inserire dinamicamente dati nei documenti. Analizzeremo diversi scenari, tra cui l'unione di campi di base, i campi condizionali, l'utilizzo di immagini e la formattazione alternata delle righe. Forniremo frammenti di codice Java e relative spiegazioni per ogni scenario.
@@ -128,14 +121,3 @@ Se hai bisogno di assistenza, hai domande o riscontri problemi durante l'utilizz
 ### Aspose.Words per Java è compatibile con diversi IDE Java?
 
 Sì, Aspose.Words per Java è compatibile con diversi IDE (Integrated Development Environment) Java come Eclipse, IntelliJ IDEA e NetBeans. Puoi integrarlo nel tuo IDE preferito per semplificare le attività di elaborazione dei documenti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

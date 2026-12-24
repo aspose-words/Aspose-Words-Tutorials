@@ -35,10 +35,6 @@ title: Cách lưu Word dưới dạng markdown có hỗ trợ bảng bằng Aspo
 url: /vi/python/document-conversion/how-to-save-word-as-markdown-with-table-support-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Word thành markdown với hỗ trợ bảng bằng Aspose.Words
 
 Nếu bạn cần **lưu Word thành markdown** trong khi giữ nguyên bố cục bảng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bằng cách cấu hình các tùy chọn lưu Markdown, bạn cũng có thể **xuất bảng dưới dạng HTML**, mang lại cho bạn một tệp markdown sạch sẽ mà hiển thị bảng đúng cách trong hầu hết các trình xem markdown.
@@ -165,8 +161,3 @@ Bây giờ bạn đã biết cách **lưu Word thành markdown**, cấu hình xu
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Lưu hình ảnh Word – Chuyển Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

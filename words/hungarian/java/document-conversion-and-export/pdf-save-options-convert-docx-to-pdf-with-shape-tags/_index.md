@@ -24,10 +24,6 @@ title: 'PDF mentési beállítások: DOCX konvertálása PDF‑be alakzatcímké
 url: /hu/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – DOCX konvertálása PDF-re és alakzatok exportálása inline címkéként
 
 Valaha is elgondolkodtál, hogyan segíthetnek a **pdf save options** abban, hogy **convert docx to pdf**, miközben a lebegő alakzatok rendezettek maradnak? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor Word dokumentumaik képeket, szövegdobozokat vagy rajzobjektumokat tartalmaznak, amelyek a konverzió után köröznek.  
@@ -186,8 +182,3 @@ Próbáld ki, finomítsd a beállításokat a projektedhez, és hagyd, hogy a k�
 ---
 
 ![Diagram, amely bemutatja a pdf save options működését](image.png "pdf save options diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

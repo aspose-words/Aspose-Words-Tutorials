@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सूची इंडेंटेशन के लिए प्रति स्तर टैब वर्ण का उपयोग करें
 
 ## परिचय
@@ -133,14 +127,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseTabCharacterPerLevelForListInde
 
 ### क्या मैं PDF या DOCX जैसे अन्य प्रारूपों में निर्यात करते समय इन सेटिंग्स का उपयोग कर सकता हूँ?
 विशिष्ट टैब वर्ण सेटिंग टेक्स्ट फ़ाइलों पर लागू होती हैं। PDF या DOCX जैसे फ़ॉर्मेट के लिए, आपको उन फ़ॉर्मेट में फ़ॉर्मेटिंग विकल्पों को समायोजित करना होगा।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

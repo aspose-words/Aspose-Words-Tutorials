@@ -37,10 +37,6 @@ title: Egyéni adatcímke elhelyezése diagramokhoz C#‑ban
 url: /hu/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni adatcímke‑elhelyezés diagramokhoz C#‑ban
 
 **Egyéni adatcímke‑elhelyezés diagramokhoz** lehetővé teszi, hogy pontosan meghatározd, hol jelenjen meg minden címke egy Word‑dokumentumban lévő diagramon. Ebben az útmutatóban megtanulod, hogyan helyezd középre az összes adatcímkét minden szeletnél C#‑ban és az Aspose.Words diagram‑API‑val.
@@ -218,8 +214,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Diagram adatcímke testreszabása](/words/english/net/programming-with-charts/chart-data-label/)
 - [Diagram adatcímke számformátumának beállítása](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Diagram adatcímke](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

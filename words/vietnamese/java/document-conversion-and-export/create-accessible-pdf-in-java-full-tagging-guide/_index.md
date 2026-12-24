@@ -43,10 +43,6 @@ title: Tạo PDF Truy cập được trong Java – Hướng dẫn Đánh dấu 
 url: /vi/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Truy cập được trong Java – Hướng dẫn Gắn thẻ đầy đủ
 
 Bạn có bao giờ tự hỏi làm thế nào để **tạo PDF truy cập được** trực tiếp từ mã Java không? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần phục vụ người dùng dựa vào trình đọc màn hình, và sự khác biệt giữa một PDF thông thường và một PDF truy cập được có thể rất lớn. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn **cách gắn thẻ PDF để hỗ trợ truy cập**, cho bạn thấy **cách tạo PDF có thẻ** với Aspose PDF for Java, và tiết lộ các bước chính xác để **thêm thẻ truy cập vào PDF** để mọi người đọc đều nhận được cùng một thông tin.
@@ -213,15 +209,8 @@ Nếu bất kỳ mục nào trong số này bị thiếu, hãy kiểm tra lại 
 
 ## Ví dụ Hoàn chỉnh (Sẵn sàng Sao chép‑Dán)
 
-
-
 ## Các hướng dẫn liên quan
 
 - [Tạo PDF Truy cập được từ Word – Chuyển đổi sang PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Tạo PDF Truy cập được từ DOCX – Hướng dẫn đầy đủ](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Cách lưu tài liệu dưới dạng PDF với Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

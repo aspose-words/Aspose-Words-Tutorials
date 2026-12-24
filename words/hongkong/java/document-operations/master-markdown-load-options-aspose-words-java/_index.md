@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Words for Java 中的 Markdown 載入選項
 
 了解如何利用 Aspose.Words for Java 的強大功能來有效管理 markdown 文件。本指南將向您展示如何在專案中保留空白行並識別下劃線格式。
@@ -187,13 +180,3 @@ A5：確保您的許可證文件在代碼中被正確引用，並考慮向 Aspos
 - **支援**： [Aspose 論壇幫助](https://forum.aspose.com/c/words/10)
 
 有了這些見解和資源，您就可以在 markdown-to-Word 專案中充分運用 Aspose.Words for Java。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

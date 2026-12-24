@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档加密和解密
 
 当然！以下是使用 Aspose.Words for Java 执行文档加密和解密的分步指南。
@@ -110,13 +104,3 @@ Aspose.Words for Java 使用默认加密算法。您无法通过 API 直接更�
 通过遵循本教程中概述的步骤，您可以增强 Java 应用程序的安全性并有效保护文档中的敏感信息。
 
 Aspose.Words for Java 简化了文档操作和安全流程，使开发人员能够创建满足其文档处理需求的强大应用程序。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

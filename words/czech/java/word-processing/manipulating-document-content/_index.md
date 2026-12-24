@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s obsahem dokumentu pomocí čištění, polí a XML dat
 
 ## Zavedení
@@ -147,14 +141,3 @@ doc.save("cleaned_document.docx");
 ### Je Aspose.Words pro Javu vhodný pro generování dynamických dokumentů s XML daty?
 
 Ano, Aspose.Words pro Javu je vhodný pro generování dynamických dokumentů s XML daty. Poskytuje robustní funkce pro vázání XML dat k šablonám a vytváření personalizovaných dokumentů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

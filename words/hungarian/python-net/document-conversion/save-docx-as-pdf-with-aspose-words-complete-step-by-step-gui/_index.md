@@ -63,10 +63,6 @@ title: DOCX mentése PDF‑be az Aspose.Words segítségével – Teljes lépés
 url: /hu/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése PDF‑ként Aspose.Words‑szel – Teljes lépésről‑lépésre útmutató
 
 Gondoltad már, hogyan **mentheted a DOCX‑t PDF‑ként** anélkül, hogy elveszítenéd a lebegő alakzatok elrendezését? Nem vagy egyedül – a fejlesztők folyamatosan küzdenek elhelyezkedő grafikákkal, amikor egyszerűen egy általános konvertert hívnak. A jó hír, hogy az Aspose.Words finomhangolt vezérlést biztosít, így a PDF pontosan úgy néz ki, mint az eredeti Word fájl.
@@ -231,7 +227,6 @@ Boldog kódolást, és nyugodtan kísérletezz a további beállításokkal – 
 
 ![Diagram showing DOCX to PDF conversion with shape handling](image.png "save docx as pdf diagram")
 
-
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -239,8 +234,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan exportáljunk LaTeX-et Word‑ből: DOCX konvertálása Markdown‑ra és mentése PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
 - [Hogyan töltsünk be HTML‑t és mentsünk DOCX‑et az Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

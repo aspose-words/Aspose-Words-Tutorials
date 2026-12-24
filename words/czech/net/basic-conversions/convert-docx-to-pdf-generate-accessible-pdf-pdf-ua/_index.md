@@ -23,10 +23,6 @@ title: Převést DOCX na PDF – Vytvořit přístupný PDF (PDF/UA)
 url: /cs/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod DOCX na PDF – Generování přístupného PDF (PDF/UA)
 
 Už jste někdy potřebovali **převést DOCX na PDF**, ale zároveň splnit standardy přístupnosti? Nejste v tom sami. Mnoho vývojářů narazí na překážku, když zjistí, že obyčejné PDF není dostatečné pro uživatele, kteří se spoléhají na čtečky obrazovky.  
@@ -200,8 +196,3 @@ Nyní můžete tento úryvek integrovat do větších pracovních toků—dávko
 - Přidání digitálních podpisů pomocí `PdfSignatureOptions`.  
 - Sloučení více souborů DOCX do jednoho PDF/UA dokumentu.  
 - Automatizace validačního kroku pomocí `verap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

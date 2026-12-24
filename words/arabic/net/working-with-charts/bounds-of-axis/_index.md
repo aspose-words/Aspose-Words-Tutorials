@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند يحتوي على مخططات بيانية باستخدام Aspose.Words
 
 يوضح هذا البرنامج التعليمي كيفية إنشاء مستند Word يحتوي على مخطط بياني باستخدام Aspose.Words لـ .NET. ستتعلم كيفية إدراج مخطط بياني عمودي، وحذف السلاسل البيانية الموجودة، وإضافة بيانات جديدة، وتخصيص حدود المحور الصادي. يُبسط هذا الدليل العمل مع المخططات البيانية في Aspose.Words لـ .NET، من خلال تعليمات خطوة بخطوة، تتضمن التهيئة، ومعالجة البيانات، وحفظ المستند كملف DOCX. سواء كنت تُطوّر تقارير احترافية أو تُنشئ تصورات بيانات ديناميكية، سيساعدك هذا المثال على البدء بسهولة.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 
 1. تنزيل Aspose.Words لـ .NET  
@@ -48,12 +36,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

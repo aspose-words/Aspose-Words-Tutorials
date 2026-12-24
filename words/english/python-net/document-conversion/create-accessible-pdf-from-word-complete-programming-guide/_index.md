@@ -29,10 +29,6 @@ title: Create Accessible PDF from Word – Complete Programming Guide
 url: /python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Accessible PDF from Word – Complete Programming Guide
 
 Ever wondered how to **create accessible PDF** files straight from a Word document without hunting through endless settings? You're not the only one—accessibility is a must‑have, especially for legal, educational, or corporate content that needs to meet PDF/UA‑1 standards. In this guide we’ll walk through converting a `.docx` into a fully compliant PDF, step by step.
@@ -163,16 +159,9 @@ Now you can confidently **save docx as pdf**, know **how to enable accessibility
 
 Got questions about edge cases or need help tweaking the script for your workflow? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

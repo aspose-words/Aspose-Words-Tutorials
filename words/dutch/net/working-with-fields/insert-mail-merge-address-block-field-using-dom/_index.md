@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mail Merge-adresblokveld invoegen met behulp van DOM
 
 ## Invoering
@@ -131,14 +125,3 @@ U kunt ondersteuning krijgen van de Aspose-community en het technische team [hie
 
 ### Kan ik andere aspecten van Word-documenten automatiseren met Aspose.Words?
 Absoluut! Aspose.Words voor .NET biedt een breed scala aan functies voor het automatiseren van documentgeneratie, -bewerking, -conversie en meer. Bekijk de [documentatie](https://reference.aspose.com/words/net/) voor meer details.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين أنماط الكلمات باستخدام Aspose.Words Java: إزالة الأنماط غير المستخدمة والمكررة
 
 ## مقدمة
@@ -176,13 +169,3 @@ doc.cleanup(cleanupOptions);
 - **نسخة تجريبية مجانية**: [احصل على ترخيص مجاني](https://releases.aspose.com/words/java/)
 - **رخصة مؤقتة**: [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Gaya dan Tema untuk Mengubah Dokumen
-
 
 ## Pengantar Gaya dan Tema
 
@@ -118,14 +111,3 @@ Tema memberikan tampilan dan nuansa yang kohesif dengan mengelompokkan gaya bers
 ### Bisakah saya menghapus format dari dokumen saya?
 
 Ya, Anda dapat dengan mudah menghapus pemformatan dan gaya menggunakan `clear_formatting()` metode yang disediakan oleh Aspose.Words untuk Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

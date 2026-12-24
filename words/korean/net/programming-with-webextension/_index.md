@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Webextension을 사용한 단어 처리
 
 Aspose.Words for .NET 튜토리얼에서는 웹 확장 기능을 사용한 워드 프로세싱에 대해 설명합니다. 이 튜토리얼에서는 Aspose.Words API를 사용하여 웹 확장 기능을 생성, 편집, 삭제하고 Word 문서에 포함된 JavaScript 코드와 상호 작용하는 방법을 자세히 설명합니다.
@@ -25,14 +19,3 @@ Aspose.Words for .NET 튜토리얼에서는 웹 확장 기능을 사용한 워�
 | 제목 | 설명 |
 | --- | --- |
 | [웹 확장 작업창 사용](./using-web-extension-task-panes/) | 이 자세하고 단계별 튜토리얼을 통해 Aspose.Words for .NET을 사용하여 Word 문서에 웹 확장 작업 창을 추가하고 구성하는 방법을 알아보세요. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

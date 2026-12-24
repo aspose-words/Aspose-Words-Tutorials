@@ -75,10 +75,6 @@ title: Αποθήκευση Word ως Markdown – Εξαγωγή πινάκων
 url: /el/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως Markdown – Εξαγωγή Πινάκων σε HTML με Aspose.Words
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε Word ως markdown** διατηρώντας τους πίνακες ακριβώς όπως εμφανίζονται στο αρχικό `.docx`; Δεν είστε οι μόνοι. Σε πολλές αλυσίδες αναφορών, η μορφή markdown είναι ιδανική για έλεγχο εκδόσεων, αλλά οι ενσωματωμένοι μετατροπείς markdown είτε αφαιρούν τους πίνακες είτε τους μετατρέπουν σε απλό κείμενο.  
@@ -274,8 +270,3 @@ Console.WriteLine(containsTable
 
 - [How to Export Markdown from Word – Complete C# Guide](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

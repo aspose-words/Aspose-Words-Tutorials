@@ -43,10 +43,6 @@ title: Vytvořte přístupný PDF v Javě – Kompletní průvodce značkování
 url: /cs/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření přístupného PDF v Javě – Kompletní průvodce značkováním
 
 Už jste se někdy ptali, jak **vytvořit přístupné PDF** soubory přímo z Java kódu? Nejste v tom sami. Mnoho vývojářů potřebuje obsluhovat uživatele, kteří spoléhají na čtečky obrazovky, a rozdíl mezi obyčejným PDF a přístupným může být obrovský. V tomto tutoriálu vás provedeme **značením PDF pro přístupnost**, ukážeme vám **jak vytvořit označené PDF** pomocí Aspose PDF for Java a odhalíme přesné kroky k **přidání značek přístupnosti do PDF**, aby každý čtenář získal stejné informace.
@@ -211,15 +207,8 @@ Pokud některá z těchto položek chybí, zkontrolujte znovu výše uvedené kr
 
 ## Kompletní funkční příklad (připravený ke zkopírování)
 
-
-
 ## Související tutoriály
 
 - [Vytvořit přístupné PDF z Wordu – převod na PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Vytvořit přístupné PDF z DOCX – kompletní průvodce](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Jak uložit dokument jako PDF pomocí Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

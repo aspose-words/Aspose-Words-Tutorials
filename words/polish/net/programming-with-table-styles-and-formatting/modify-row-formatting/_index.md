@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikuj formatowanie wiersza
 
 ## Wstęp
@@ -121,14 +115,3 @@ Tak, możesz ustawić stałą wysokość za pomocą `HeightRule` właściwość 
 
 ### Czy można stosować różne formatowanie w różnych częściach dokumentu?
 Oczywiście! Aspose.Words dla .NET zapewnia szerokie wsparcie dla formatowania poszczególnych sekcji, akapitów i elementów w dokumencie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

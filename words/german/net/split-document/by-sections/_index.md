@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument nach Abschnitten aufteilen
 
 ## Einführung
@@ -116,14 +110,3 @@ Absolut! Aspose.Words für .NET ist für die effiziente Verarbeitung umfangreich
 
 ### Wo finde ich weitere Dokumentation und Support für Aspose.Words für .NET?
 Eine umfassende Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/). Für Unterstützung besuchen Sie die [Aspose-Foren](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

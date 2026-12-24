@@ -59,10 +59,6 @@ title: Как сохранить Word в PDF – Полное руководст
 url: /ru/python/document-conversion/how-to-save-word-as-pdf-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить Word в PDF – Полное руководство Aspose.Words
 
 Задумывались ли вы когда‑нибудь **как сохранить Word в PDF** без борьбы с громоздкими сторонними инструментами? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужен надёжный программный способ преобразовать файл `.docx` в аккуратный PDF, особенно если исходный документ содержит плавающие объекты или сложные макеты.
@@ -251,8 +247,3 @@ for filename in os.listdir(source_folder):
 - [Как сохранить документ в PDF с Aspose.Words для Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Сохранить Word в PDF с Aspose.Words — Полное руководство C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Сохранить docx в PDF с Aspose.Words — Полное руководство C#](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

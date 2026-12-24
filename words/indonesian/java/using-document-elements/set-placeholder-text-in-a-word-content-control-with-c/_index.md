@@ -38,10 +38,6 @@ title: Atur teks placeholder dalam kontrol konten Word dengan C#
 url: /id/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set placeholder text in a Word content control with C#
 
 Jika Anda perlu **set placeholder text** dalam dokumen Word secara programatis, panduan ini menunjukkan secara tepat cara melakukannya. Menggunakan Aspose.Words for .NET Anda dapat membuat tag khusus, menyisipkan kontrol plain‑text, dan menambahkan placeholder ke tag sehingga dokumen siap untuk input pengguna.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas tekn
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

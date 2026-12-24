@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตำแหน่งโต๊ะลอย
 
 ## การแนะนำ
@@ -120,14 +114,3 @@ doc.Save(dataDir + "WorkingWithTables.FloatingTablePosition.docx");
 ### Aspose.Words รองรับตารางแบบลอยตัวในส่วนต่าง ๆ ของเอกสารหรือไม่
 
 ใช่ คุณสามารถวางตำแหน่งตารางลอยในส่วนต่าง ๆ ได้โดยการเข้าถึงส่วนที่ต้องการและตารางภายในเอกสารของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

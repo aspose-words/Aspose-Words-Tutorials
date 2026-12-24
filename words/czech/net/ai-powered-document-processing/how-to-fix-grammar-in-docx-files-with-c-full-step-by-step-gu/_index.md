@@ -24,10 +24,6 @@ title: Jak opravit gramatiku v souborech DOCX pomocí C# – Kompletní krok‑z
 url: /cs/net/ai-powered-document-processing/how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit gramatiku v souborech DOCX pomocí C# – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamysleli nad tím, **jak opravit gramatiku** v dokumentu Word, aniž byste Word otevírali? Nejste v tom sami. Mnoho vývojářů potřebuje automatizovat korekturu zpráv, smluv nebo hromadně generovaných dopisů a ruční provádění to zcela ruší.  
@@ -257,8 +253,3 @@ Spusťte program (`dotnet run`) a sledujte, jak konzole vypíše všechny probl�
 Nyní máte solidní, kompletní příklad **jak opravit gramatiku** v souboru DOCX pomocí C#. Načtením dokumentu, **spuštěním kontroly gramatiky**, **prohlížením problémů s gramatikou**, aplikací **c# grammar correction** a nakonec uložením výsledku můžete automatizovat korekturu pro jakoukoli .NET aplikaci.  
 
 Vyzkoušejte to, upravte AI model nebo zapojte kód do větší služby pro generování dokumentů – váš automatizovaný editor je připraven. Pokud narazíte na problémy, zanechte komentář níže; šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

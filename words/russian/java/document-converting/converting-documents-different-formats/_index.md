@@ -10,12 +10,6 @@ url: /ru/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ как PDF и конвертировать документы в разные форматы
 
 ## Введение в конвертирование документов в разные форматы
@@ -125,14 +119,6 @@ A: Оба используют один и тот же метод `save`; раз
 
 **Q: Есть ли способ конвертировать Word в HTML, сохраняя стили CSS?**  
 A: Установите `HtmlSaveOptions` с `ExportCssClassNames = true` перед вызовом `save`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML adatok használata az Aspose.Words for Java-ban
-
 
 ## Bevezetés az XML adatok használatába az Aspose.Words for Java nyelvben
 
@@ -84,14 +77,3 @@ Igen, a következővel szabályozhatja, hogy a körlevélkészítés során a ke
 ### Mi a Mustache szintaxis, és mikor kell használnom?
 
 A Mustache szintaxis lehetővé teszi a körlevelező mezők rugalmasabb formázását. `doc.getMailMerge().setUseNonMergeFields(true)` a Mustache szintaxis engedélyezéséhez.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

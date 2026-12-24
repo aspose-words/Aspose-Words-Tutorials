@@ -31,10 +31,6 @@ title: Hogyan exportáljunk LaTeX-et a Wordből – Teljes útmutató a LaTeX ex
 url: /hu/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX-et Word-ből – Teljes útmutató a LaTeX exportálásához
 
 Valaha is elgondolkodtál **hogyan exportáljunk LaTeX-et** egy Word‑dokumentumból anélkül, hogy kézzel másolnád ki minden egyenletet? Nem vagy egyedül. Sok fejlesztőnek kell egy `.docx`‑et, amely tele van OfficeMath‑szal, egyszerű szöveges fájlba konvertálni, amely már tartalmazza a LaTeX jelölést, és megbízható, programozható megoldást keresnek.
@@ -205,14 +201,8 @@ Van egy nehéz dokumentumod vagy kérdésed a licenceléssel kapcsolatban? Írj 
 
 ![Screenshot of exported LaTeX text file showing equations](/images/exported-latex-sample.png "Exported LaTeX text file with equations – how to export latex")
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak ehhez a leíráshoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket mutatnak be a saját projektjeidben.
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

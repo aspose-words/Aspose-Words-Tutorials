@@ -21,10 +21,6 @@ title: Hướng dẫn callback cảnh báo – Tải tài liệu Word trong Java
 url: /vi/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn callback cảnh báo – Tải tài liệu Word trong Java
 
 Bạn đã bao giờ cố gắng tải một tệp **.docx** trong Java mà chỉ thấy một cảnh báo mơ hồ về việc thiếu phông chữ chưa? Bạn không phải là người duy nhất. Trong **hướng dẫn callback cảnh báo** này, chúng tôi sẽ hướng dẫn qua một ví dụ hoàn chỉnh, sẵn sàng chạy mà không chỉ tải tài liệu Word mà còn bắt các cảnh báo thay thế phông chữ để bạn có thể phản hồi chúng một cách lập trình.
@@ -242,8 +238,3 @@ Hãy thử các ý tưởng này, và bạn sẽ nhanh chóng thấy sức mạn
 ### Có câu hỏi?
 
 Bạn có thể để lại bình luận bên dưới hoặc nhắn tin cho tôi trên GitHub. Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn hiển thị đúng phông chữ mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

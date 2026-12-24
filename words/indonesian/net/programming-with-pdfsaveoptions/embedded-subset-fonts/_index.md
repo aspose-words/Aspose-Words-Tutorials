@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sematkan Subset Font dalam Dokumen PDF
 
 ## Perkenalan
@@ -91,15 +85,3 @@ Aspose.Words untuk .NET mendukung penyematan subset untuk semua font TrueType ya
 
 ### Bagaimana saya dapat memverifikasi font mana yang tertanam dalam PDF saya?
 Anda dapat membuka PDF di Adobe Acrobat Reader dan memeriksa properti di bawah tab Font untuk melihat font yang tertanam.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

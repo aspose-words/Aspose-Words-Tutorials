@@ -24,10 +24,6 @@ title: Αποθήκευση Word ως Markdown – Πλήρης Οδηγός Jav
 url: /el/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως Markdown – Πλήρης Οδηγός Java
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε Word ως markdown** αλλά δεν ήξερατε σε ποια βιβλιοθήκη να εμπιστευτείτε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν πρέπει να μεταφέρουν τεκμηρίωση από .docx σε ελαφρύ φορμά για στατικούς ιστότοπους ή wikis.  
@@ -233,8 +229,3 @@ Second paragraph.
 ![Screenshot of output.md after saving word as markdown](/images/save-word-as-markdown-example.png "save word as markdown example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

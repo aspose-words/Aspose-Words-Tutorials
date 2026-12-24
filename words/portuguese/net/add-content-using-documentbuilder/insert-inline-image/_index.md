@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir imagem embutida em documento do Word
 
 ## Introdução
@@ -91,14 +85,3 @@ Sim, você pode especificar a posição de uma imagem embutida usando a posiçã
 
 ### Posso incorporar imagens de URLs em um documento do Word usando o Aspose.Words para .NET?
 Sim, você pode baixar imagens de URLs usando bibliotecas .NET e depois inseri-las em um documento do Word usando o Aspose.Words para .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

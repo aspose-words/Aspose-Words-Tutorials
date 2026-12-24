@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammdatenbeschriftung anpassen
 
 ## Einführung
@@ -141,15 +135,3 @@ Ja, Aspose.Words für .NET ist mit .NET Core, .NET Standard und .NET Framework k
 
 ### Wo erhalte ich Support für Aspose.Words für .NET?
 Besuchen Sie die [Support-Forum](https://forum.aspose.com/c/words/8) für Hilfe und Unterstützung durch die Aspose-Community und Experten.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 1480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jämför dokument
-
 
 Jämför dokument är en omfattande handledning om hur du jämför dokument med Aspose.Words för .NET. Handledningen ger detaljerad information om de olika metoder och funktioner som finns tillgängliga för att jämföra dokument, inklusive att ställa in jämförelsealternativ, analysera resultat och hantera upptäckta skillnader. Den innehåller många kodexempel och skärmdumpar för att göra det lättare att förstå. Oavsett om du är nybörjare eller en erfaren utvecklare, tar den här resursen dig steg för steg genom dokumentjämförelseprocessen med Aspose.Words för .NET.
 
@@ -26,14 +19,3 @@ Jämför dokument är en omfattande handledning om hur du jämför dokument med 
 | [Jämförelsemål i Word-dokument](./comparison-target/) | Jämför enkelt Word-dokument med Aspose.Words för .NET med den här detaljerade steg-för-steg-guiden. Spara tid och förbättra noggrannheten vid dokumentjämförelse. |
 | [Jämförelsegranularitet i Word-dokument](./comparison-granularity/) | Lär dig jämföra granularitet i Word-dokumentfunktionen i Aspose.Words för .NET som gör det möjligt att jämföra dokument tecken för tecken och rapportera gjorda ändringar. |
 | [Hur man jämför två Word-dokument och upptäcker ändringar](./how-to-compare-two-word-documents-and-detect-changes/) | Lär dig hur du jämför två Word-dokument och identifierar förändringar med Aspose.Words för .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

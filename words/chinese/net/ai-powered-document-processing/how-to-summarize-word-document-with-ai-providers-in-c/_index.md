@@ -55,10 +55,6 @@ title: 如何在 C# 中使用 AI 提供商对 Word 文档进行摘要
 url: /zh/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 AI 提供商对 Word 文档进行摘要
 
 如果您需要**快速摘要 Word 文档**，本指南将为您展示完整的实现方式。您将看到一个可直接运行的示例，能够**选择 AI 提供商**（OpenAI 或 Google），并在不离开 IDE 的情况下处理**大文档摘要**场景。
@@ -232,8 +228,3 @@ Google 的 Gemini 模型在多语言内容和简洁表达方面表现出色。�
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方式，每篇均提供完整可运行的代码示例和逐步说明。
 
 - [使用 Aspose.Words 创建空白 Word 文档 – 步骤指南](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

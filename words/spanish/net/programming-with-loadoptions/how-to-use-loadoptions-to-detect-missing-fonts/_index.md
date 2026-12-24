@@ -58,10 +58,6 @@ title: Cómo usar LoadOptions para detectar fuentes faltantes
 url: /es/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar LoadOptions para detectar fuentes faltantes
 
 ¿Alguna vez te has preguntado **cómo usar LoadOptions** al cargar un documento Word con Aspose.Words? En este tutorial te mostraremos exactamente **cómo usar LoadOptions** para **detectar fuentes faltantes** y manejarlas de forma elegante. Ya sea que estés construyendo un servicio de conversión de documentos o un motor de informes, las fuentes faltantes pueden causar sorpresas en el diseño, por lo que detectarlas temprano es imprescindible.
@@ -264,15 +260,8 @@ Document loaded successfully.
 
 - **Error:**
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

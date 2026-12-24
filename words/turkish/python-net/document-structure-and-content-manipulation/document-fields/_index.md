@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgelerinde Alanları ve Verileri İşleme
-
 
 Word belgelerindeki alanlar ve veri işleme, belge otomasyonunu ve veri temsilini büyük ölçüde iyileştirebilir. Bu kılavuzda, Aspose.Words for Python API'sini kullanarak alanlar ve verilerle nasıl çalışılacağını inceleyeceğiz. Dinamik içerik eklemekten veri çıkarmaya kadar, kod örnekleriyle birlikte temel adımları ele alacağız.
 
@@ -135,14 +128,3 @@ Evet, alanlar birbirinin içine yerleştirilerek karmaşık dinamik içerikler o
 ## Daha Fazla Kaynağa Erişim
 
 Daha ayrıntılı bilgi ve kod örnekleri için şu adresi ziyaret edin: [Aspose.Words for Python API referansı](https://reference.aspose.com/words/python-net/)Kütüphanenin en son sürümünü indirmek için şu adresi ziyaret edin: [Aspose.Words for Python indirme sayfası](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

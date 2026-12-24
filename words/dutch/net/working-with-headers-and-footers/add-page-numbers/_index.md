@@ -69,23 +69,11 @@ og_description: Stapsgewijze code om live paginanummers toe te voegen aan een Wo
 og_image_alt: Gids die laat zien hoe je automatische paginanummers toevoegt aan de voettekst van een Word‑document met Aspose.Words voor .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg paginanummers toe aan de voettekst van een Word‑document met Aspose.Words voor .NET
 Deze tutorial laat zien hoe je Aspose.Words Document en DocumentBuilder gebruikt om automatisch bijgewerkte paginanummers in te voegen in de primaire voettekst van een Word‑document. Door paginanummers programmatisch toe te voegen, zorg je voor consistente paginering in het hele bestand zonder handmatige bewerking. De voorbeeldcode is klaar om uitgevoerd te worden in een .NET‑omgeving.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -124,12 +112,3 @@ A: `InsertField` neemt de veldcode en een optioneel veldresultaat; door `null` d
 
 **Q: Kan ik dezelfde "Page X of Y"‑velden in de koptekst in plaats van de voettekst plaatsen?**  
 A: Ja—vervang `HeaderFooterType.FooterPrimary` door `HeaderFooterType.HeaderPrimary` (of een ander kopteksttype) voordat je de velden invoegt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

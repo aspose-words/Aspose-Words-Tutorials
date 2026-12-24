@@ -22,10 +22,6 @@ title: كيفية استعادة ملفات docx – ضبط وضع الاستر�
 url: /ar/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملفات docx – دليل شامل لمطوري .NET
 
 هل تساءلت يومًا **كيف تستعيد ملفات docx** التي ترفض الفتح؟ ربما استلمت تقرير عميل، فتحته، وفجأة – يظهر Word خطأ “الملف تالف”. هذا محبط، خاصةً عندما يحتوي المستند على ساعات من العمل.  
@@ -180,8 +176,3 @@ foreach (var file in Directory.GetFiles(folder, "*.docx"))
 * تعمق في `DocumentVisitor` الخاص بـ Aspose.Words لتنظيف أي بقايا بعد الاستعادة برمجيًا.
 
 هل لديك أسئلة أو ملف معقد لا يزال غير قابل للفتح؟ اترك تعليقًا أدناه، وسنساعدك في استكشافه معًا. برمجة سعيدة، ولتظل مستنداتك دائمًا قابلة للاستعادة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Vytvořte koláčový graf pomocí Aspose.Words Java – Kompletní prův
 url: /cs/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření koláčového grafu pomocí Aspose.Words Java – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli, jak **vytvořit koláčový graf** programově v Javě, aniž byste se potýkali s nízkoúrovňovými kreslícími API? Nejste v tom sami. Mnoho vývojářů potřebuje rychlou vizualizaci pro zprávy, dashboardy nebo automatizované dokumenty a sáhnou po Aspose.Words, protože zvládá těžkou práci.  
@@ -197,8 +193,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Jak vytvořit PDF dokumenty pomocí Aspose.Words pro Java | Document Processing API](/words/english/java/)
 - [Jak přidat vodoznak do dokumentů pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

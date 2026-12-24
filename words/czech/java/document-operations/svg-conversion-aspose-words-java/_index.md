@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplexní průvodce konverzí SVG pomocí Aspose.Words pro Javu: Správa zdrojů a pokročilé možnosti
 
 ## Zavedení
@@ -212,13 +205,3 @@ Nastavením maximálního rozlišení obrázku můžete vyvážit vizuální vě
 
 ## Závěr
 Tato příručka poskytla komplexní přehled o převodu dokumentů Word do formátu SVG pomocí nástroje Aspose.Words pro Javu. Pochopením a aplikací těchto pokročilých možností si můžete zajistit vysoce kvalitní výstupy SVG přizpůsobené vašim potřebám.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

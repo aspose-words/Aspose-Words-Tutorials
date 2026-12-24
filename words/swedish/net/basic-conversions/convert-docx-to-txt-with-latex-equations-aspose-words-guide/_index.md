@@ -22,10 +22,6 @@ title: Konvertera docx till txt med LaTeX‑ekvationer – Aspose.Words‑guide
 url: /sv/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera docx till txt – Komplett C#-handledning
 
 Har du någonsin behövt **convert docx to txt** men oroat dig för att matematiken inuti skulle gå förlorad? Du är inte ensam. Många utvecklare stöter på problem när deras Word‑filer innehåller Office Math‑objekt och de bara vill ha en ren textversion som fortfarande bevarar ekvationerna.  
@@ -217,8 +213,3 @@ Redo för nästa utmaning? Försök att mata den genererade `.txt`‑filen i en 
 Om du stöter på problem eller har idéer för vidare förbättringar, lämna en kommentar nedan. Lycka till med kodandet!
 
 ![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

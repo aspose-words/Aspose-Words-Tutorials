@@ -9,12 +9,6 @@ url: /ko/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java를 사용하여 열 차트 만들기
 
 이 튜토리얼에서는 Aspose.Words for Java를 사용해 Word 문서 안에 **열 차트** 시각화를 직접 생성합니다. 다양한 차트 유형 만들기, 여러 시리즈 추가, 차트 데이터 레이블 서식 지정, 축 유형 변경, 필요에 따라 차트 축을 숨겨 깔끔하게 보이게 하는 방법을 단계별로 안내합니다. 마지막까지 따라하면 문서에 풍부한 차트를 삽입할 수 있는 실무 수준의 방법을 익히게 됩니다.
@@ -178,11 +172,3 @@ Aspose.Words for Java를 사용해 **열 차트** 시각화를 만드는 모든 
 **마지막 업데이트:** 2025-12-13  
 **테스트 환경:** Aspose.Words for Java 24.12 (최신)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

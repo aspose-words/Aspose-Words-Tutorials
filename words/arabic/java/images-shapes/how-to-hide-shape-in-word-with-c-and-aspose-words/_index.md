@@ -64,10 +64,6 @@ title: كيفية إخفاء الشكل في Word باستخدام C# و Aspose.
 url: /ar/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إخفاء الشكل في Word باستخدام C# و Aspose.Words
 
 إذا كنت بحاجة إلى إخفاء الشكل في Word مع الحفاظ على وجوده في بنية المستند، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. باستخدام Aspose.Words for .NET يمكنك إدراج شكل مستطيل، إخفاؤه، وما زال يحتفظ بموقعه للمعالجة لاحقًا.
@@ -260,8 +256,3 @@ foreach (Shape s in doc.GetChildNodes(NodeType.Shape, true))
 
 - [إدراج أشكال في مستندات Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

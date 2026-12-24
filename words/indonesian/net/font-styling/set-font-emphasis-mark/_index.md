@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Tanda Penekanan dalam Dokumen Word Menggunakan Aspose.Words
 
 Menetapkan tanda penekanan dalam dokumen Word merupakan cara yang sangat baik untuk menyorot teks tertentu, memastikannya menonjol dalam konten Anda. Dengan Aspose.Words untuk .NET, Anda dapat dengan mudah menerapkan tanda penekanan, seperti lingkaran padat di bawah, menggunakan beberapa baris kode. Contoh ini menunjukkan cara menggunakan `DocumentBuilder` kelas untuk memanipulasi dokumen Word, memformat teks dengan tanda penekanan, dan menyimpan hasilnya dalam format DOCX. Ikuti panduan ini untuk menyederhanakan tugas pemformatan dokumen Anda dengan presisi profesional.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 Untuk menjalankan contoh kode yang disediakan dan menggunakan Aspose.Words untuk .NET, ikuti langkah-langkah berikut:  
 
@@ -51,12 +39,3 @@ Untuk menjalankan contoh kode yang disediakan dan menggunakan Aspose.Words untuk
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

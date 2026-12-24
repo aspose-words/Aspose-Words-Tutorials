@@ -54,10 +54,6 @@ title: C#'ta AI belge özetleyicisini nasıl kullanılır
 url: /tr/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta bir ai belge özetleyicisi nasıl kullanılır
 
 Eğer .docx dosyaları için bir **ai document summarizer**'a ihtiyacınız varsa, bu rehber C# kullanarak Word'ten özet oluşturmayı gösterir. OpenAI ya da Google ile çalışan, dakikalar içinde **ai powered summarization** çözümü sunan tam, çalıştırılabilir bir örnek göreceksiniz.
@@ -323,8 +319,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

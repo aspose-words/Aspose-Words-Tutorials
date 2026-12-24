@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επανάληψη γραμμών σε επόμενες σελίδες
 
 ## Εισαγωγή
@@ -127,14 +121,3 @@ doc.Save(dataDir + "WorkingWithTables.RepeatRowsOnSubsequentPages.docx");
 
 ### Ποιες άλλες επιλογές μορφοποίησης πίνακα είναι διαθέσιμες στο Aspose.Words για .NET;
 Το Aspose.Words για .NET προσφέρει ένα ευρύ φάσμα επιλογών μορφοποίησης πίνακα, όπως συγχώνευση κελιών, ρυθμίσεις περιγράμματος και στοίχιση πίνακα. Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για περισσότερες λεπτομέρειες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: การจัดกลุ่มรูปร่างใน Word ด้�
 url: /th/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Group shapes in Word using C# – complete programming guide
 
 หากคุณต้องการ **group shapes in Word** ด้วยโปรแกรมมิ่ง คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน ตั้งแต่บรรทัดแรกสองบรรทัดแรกคุณจะรู้โค้ดที่ต้องใช้ เหตุผลของแต่ละขั้นตอน และวิธี **add shapes to group** โดยไม่มีความประหลาดใจ
@@ -242,16 +238,9 @@ class Program
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

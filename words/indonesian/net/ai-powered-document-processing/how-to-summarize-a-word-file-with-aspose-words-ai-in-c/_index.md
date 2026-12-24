@@ -73,10 +73,6 @@ title: Cara merangkum file Word dengan Aspose.Words.AI di C#
 url: /id/net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara merangkum file Word dengan Aspose.Words.AI di C#
 
 Jika Anda perlu **merangkum file word** dengan cepat dan dapat diandalkan, panduan ini menunjukkan cara melakukannya secara tepat. Dengan menggunakan Aspose.Words.AI bersama mesin summarizer OpenAI, Anda juga dapat **merangkum dokumen besar AI** tanpa menulis kode NLP khusus.
@@ -326,8 +322,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ringkas Dokumen Word dengan Aspose.Words AI – Panduan Lengkap](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [Cara memeriksa tata bahasa dan merangkum dokumen Word dengan Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
 - [Cara merangkum dokumen Word dengan OpenAI di C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

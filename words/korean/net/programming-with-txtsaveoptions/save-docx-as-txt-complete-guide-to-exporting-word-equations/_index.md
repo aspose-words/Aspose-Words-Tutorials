@@ -23,10 +23,6 @@ title: docx를 txt로 저장 – Word 수식을 LaTeX로 내보내는 완전 가
 url: /ko/net/programming-with-txtsaveoptions/save-docx-as-txt-complete-guide-to-exporting-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장 – Word 수식들을 LaTeX로 내보내기
 
 Word 파일 안에 있는 복잡한 수식을 잃을까 걱정하면서 **docx를 txt로 저장**해야 할 때가 있나요? 당신만 그런 것이 아닙니다. 많은 과학 워크플로우에서 문서의 순수 텍스트 버전은 필수이지만, 수식은 깔끔한 LaTeX 마크업으로 유지하고 싶습니다.  
@@ -238,8 +234,3 @@ A: `txtSaveOptions.PreserveTableLayout = true;`와 `txtSaveOptions.PreserveSpace
 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, Word 수식을 깔끔한 LaTeX로 변환하는 단순함을 만끽하시길 바랍니다! 
 
 ![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chia tài liệu Word theo trang
 
 ## Giới thiệu
@@ -86,14 +80,3 @@ Aspose.Words giữ nguyên định dạng và hướng ban đầu của mỗi tr
 
 ### Tôi có thể tự động hóa quy trình này cho nhiều tài liệu không?
 Có, bạn có thể tạo một tập lệnh để tự động hóa quá trình tách nhiều tài liệu trong một thư mục.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

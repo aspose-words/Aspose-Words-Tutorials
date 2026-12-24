@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διακριτή διαγραφή
 
 ## Εισαγωγή
@@ -85,14 +79,3 @@ builder.Writeln("This text will be StrikeThrough");
 
 ### Μπορώ να εφαρμόσω άλλες επιλογές μορφοποίησης κειμένου χρησιμοποιώντας το Aspose.Words για .NET;
 Απολύτως! Το Aspose.Words για .NET υποστηρίζει ένα ευρύ φάσμα επιλογών μορφοποίησης κειμένου, όπως έντονη γραφή, πλάγια γραφή, υπογράμμιση και πολλά άλλα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de texto com opções e configurações de documentos
 
 Os tutoriais "Processamento de Palavras com Opções e Configurações de Documentos" do Aspose.Words para .NET apresentam os diversos recursos e técnicas para manipular opções e configurações de documentos no Aspose.Words para .NET. Esses tutoriais ajudam você a entender como personalizar as configurações de upload, gerenciar fontes, formatos de documentos, modelos e muito mais.
@@ -31,14 +25,3 @@ Os tutoriais explicam como personalizar as opções de carregamento de documento
 | [Adicionar japonês como idioma de edição](./add-japanese-as-editing-languages/) Aprenda como adicionar japonês como idioma de edição em seus documentos usando o Aspose.Words para .NET com este guia detalhado passo a passo. |
 | [Definir russo como idioma de edição padrão](./set-russian-as-default-editing-language/) | Aprenda a definir o russo como idioma de edição padrão em documentos do Word usando o Aspose.Words para .NET. Siga nosso guia passo a passo para obter instruções detalhadas. |
 | [Definir configuração de página e formatação de seção](./set-page-setup-and-section-formatting/) | Aprenda a configurar a página e a formatação de seções em documentos do Word usando o Aspose.Words para .NET com nosso guia passo a passo. Aprimore a apresentação do seu documento sem esforço. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

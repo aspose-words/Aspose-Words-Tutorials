@@ -7,12 +7,7 @@ weight: 20
 url: /zh/python-net/document-structure-and-content-manipulation/document-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 理解和导航文档节点
-
 
 文档处理是许多应用程序的基本方面，而 Aspose.Words for Python 提供了强大的 API 来以编程方式操作 Word 文档。本教程将指导您使用 Aspose.Words for Python 理解和导航文档节点的过程。在本指南结束时，您将能够利用此 API 的功能来增强您的文档操作任务。
 
@@ -217,9 +212,3 @@ pip install aspose-words
 ### 我可以在哪里获得更多资源和文档？
 
 如需全面的文档和示例，请访问[Aspose.Words for Python API 参考](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

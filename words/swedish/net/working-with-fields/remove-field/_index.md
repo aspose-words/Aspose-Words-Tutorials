@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort fält
 
 ## Introduktion
@@ -96,14 +90,3 @@ När du har tagit bort och sparat dokumentet kan du inte ångra åtgärden. Spar
 
 ### Fungerar den här metoden med alla Word-dokumentformat?
 Ja, det fungerar med DOCX, DOC och andra Word-format som stöds av Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

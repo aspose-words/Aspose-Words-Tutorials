@@ -7,28 +7,11 @@ weight: 1460
 url: /net/add-content-using-documentbuilder/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Content Using DocumentBuilder
-
 
 Adding Content Using DocumentBuilder is a comprehensive resource that walks you through the process of adding content to your Word documents using the DocumentBuilder class from the Aspose.Words library for .NET. Step-by-step tutorials give you step-by-step instructions, comprehensive code examples, and step-by-step explanations on creating paragraphs, inserting text, formatting text, adding images, tables, and more. Moreover. This resource is essential for developers who want to automate Word document generation using Aspose.Words for .NET and easily add custom content to meet their specific needs.
 
  ## Tutorials
-{{< tutorial-card link="./insert-combo-box/" title="Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET" imgSrc="./insert-combo-box/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-check-box/" title="Add a Check Box Form Field to a Word Document with Aspose.Words for .NET" imgSrc="./insert-check-box/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-page-break/" title="Insert Page Break in a Word Document with Aspose.Words for .NET" imgSrc="./insert-page-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Insert Aligned HTML into Word Document Using Aspose.Words for .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Insert Horizontal Rule Shape in Word Document Using Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
 
 | Title | Description |
 | --- | --- |
@@ -56,14 +39,3 @@ Adding Content Using DocumentBuilder is a comprehensive resource that walks you 
 | [Move To Table Cell In Word Document](./move-to-table-cell/) | Learn how to move to a table cell in a Word document using Aspose.Words for .NET with this comprehensive step-by-step guide. Perfect for developers. |
 | [Move To Bookmark End In Word Document](./move-to-bookmark-end/) | Learn how to move to a bookmark end in a Word document using Aspose.Words for .NET. Follow our detailed, step-by-step guide for precise document manipulation. |
 | [Move To Merge Field In Word Document](./move-to-merge-field/) | Learn how to move to a merge field in a Word document using Aspose.Words for .NET with our comprehensive step-by-step guide. Perfect for .NET developers. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

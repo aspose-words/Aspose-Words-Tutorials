@@ -64,10 +64,6 @@ title: 如何在 C# 中使用 Google 翻译 API 翻译文本——逐步指南
 url: /zh/net/ai-powered-document-processing/how-to-translate-text-with-google-translate-api-in-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Google Translate API 翻译文本 – 步骤指南
 
 如果您需要在 .NET 应用程序中 **翻译文本**，Google Cloud Translation API 提供了可靠的、语言无关的解决方案。在本教程中，您将看到一个 **Google Translate 示例**，它可以翻译一个简单的字符串，扩展为 **翻译多种语言**，并遵循 API 密钥和错误处理的最佳实践。
@@ -304,8 +300,3 @@ A: Google 按翻译的字符数计费。可使用定价页面估算费用，并�
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
 - [如何在 C# 中使用 Google AI 保存已翻译的 Word 文档](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

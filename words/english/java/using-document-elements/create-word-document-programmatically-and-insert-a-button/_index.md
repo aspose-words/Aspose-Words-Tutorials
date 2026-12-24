@@ -35,10 +35,6 @@ title: Create word document programmatically and insert a button
 url: /java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create word document programmatically and insert a button
 
 If you need to **create word document programmatically**, Aspose.Words provides a fluent API that lets you add interactive controls such as a CommandButton. This tutorial also explains **how to use DocumentBuilder**, how to **save word document button**, and how to **set command button caption** so the button appears exactly as you expect inside the .docx file.
@@ -220,17 +216,10 @@ Now that you know how to **create word document programmatically**, **insert com
 * Use **DocumentBuilder.InsertImage** to place icons on your buttons.
 * Integrate with ASP.NET to generate Word forms on
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

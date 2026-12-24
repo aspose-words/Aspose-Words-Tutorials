@@ -54,10 +54,6 @@ title: Genera più documenti Word con Aspose.Words
 url: /it/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genera più documenti Word con Aspose.Words
 
 Se devi **generare più documenti Word** in C#, Aspose.Words fornisce un'API concisa che elimina il boilerplate della gestione dei file. Che tu stia costruendo un sistema di fatturazione o abbia bisogno di produrre un set di lettere personalizzate, questa guida ti mostra come **creare fatture da un modello** e **generare in batch file Word** con poche righe di codice.
@@ -240,14 +236,8 @@ Da qui puoi estendere la soluzione aggiungendo immagini, tabelle o logica condiz
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Combine Multiple Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [Apply Row Formatting in Word Documents with Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

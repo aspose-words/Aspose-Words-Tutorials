@@ -33,10 +33,6 @@ title: Python에서 Aspose.Words를 사용하여 docx를 txt로 변환하는 방
 url: /ko/python/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python과 Aspose.Words를 사용하여 docx를 txt로 변환하는 방법
 
 If you need to **convert docx to txt** quickly, this guide shows you a complete solution in Python. You’ll learn how to **load word document python**, configure UTF‑8 encoding, and **export word document txt** with just a few lines of code.
@@ -183,8 +179,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Convert docx to txt – Word를 평문으로 저장하는 완전 가이드](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Word to PDF 튜토리얼: Aspose.Words로 DOCX를 PDF로 변환](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

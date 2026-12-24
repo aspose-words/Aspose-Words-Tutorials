@@ -65,10 +65,6 @@ title: Aspose.Words ile docx'i pdf olarak kaydet – Tam Java Rehberi
 url: /tr/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile docx dosyasını pdf olarak kaydet – Tam Java Kılavuzu
 
 Hiç **docx dosyasını pdf olarak kaydet**meye çalışıp, yüzen şekillerin kaybolması ya da düzenin bozulmasıyla karşılaştınız mı? Tek başınıza değilsiniz. Birçok kurumsal uygulamada, özellikle metin kutuları, resimler veya grafikler içeren bir Word dosyasının tam görünümünü korumak hayati öneme sahiptir. İyi haber? Aspose.Words for Java, **docx'i pdf'e dönüştür**ürken bu zorlayıcı yüzen nesneleri yerinde tutmayı çocuk oyuncağı hâline getiriyor.
@@ -251,8 +247,3 @@ Deneyin, seçenekleri kendi ihtiyaçlarınıza göre ayarlayın ve kütüphaneni
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

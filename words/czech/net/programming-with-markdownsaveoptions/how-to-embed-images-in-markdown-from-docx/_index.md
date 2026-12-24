@@ -22,16 +22,6 @@ title: Jak vložit obrázky do Markdownu z DOCX
 url: /cs/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vkládat obrázky v Markdownu z DOCX
 
 Už jste se někdy ptali **jak vkládat obrázky** při převodu souboru Word na čistý Markdown dokument? Nejste v tom sami — vývojáři často narazí na problém, když se obrázky po konverzi ztratí nebo jsou rozmazané. Dobrá zpráva? Několika řádky C# můžete zachovat každou fotografii ostrou, exportovat matematiku jako LaTeX a získat připravený k publikaci soubor `.md`.
@@ -231,8 +221,3 @@ Pokud jste připraveni jít dál, zvažte:
 Vyzkoušejte to, upravte možnosti a nechte své Markdown dokumenty vypadat stejně uhlazeně jako původní Word soubory. Máte otázky nebo zvláštní okrajový případ? Zanechte komentář — šťastné kódování!  
 
 ![příklad jak vkládat obrázky](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

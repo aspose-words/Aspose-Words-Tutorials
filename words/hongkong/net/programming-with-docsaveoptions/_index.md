@@ -7,12 +7,6 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 DocSaveOptions 進行文字處理
 
 Aspose.Words for .NET 教學中有關使用 DocSaveOptions 進行文字處理的內容提供了使用 Aspose.Words 中的文件儲存選項進行文字處理的綜合指南。這些教學課程將引導您了解不同的功能，包括以 PDF、XPS、HTML 等格式儲存文件。您還將學習如何管理壓縮選項、文件安全性、元資料、嵌入字體等。
@@ -27,14 +21,3 @@ Aspose.Words for .NET 教學中有關使用 DocSaveOptions 進行文字處理的
 | [使用密碼加密文檔](./encrypt-document-with-password/) |透過本詳細的逐步指南了解如何使用 Aspose.Words for .NET 使用密碼加密文件。輕鬆保護您的敏感資訊。 |
 | [不要壓縮小的圖元文件](./do-not-compress-small-metafiles/) |了解如何使用 Aspose.Words for .NET 確保 Word 文件中的小型元檔案不被壓縮，從而保持其品質和完整性。包含逐步指南。 |
 | [不保存圖片項目符號](./do-not-save-picture-bullet/) |透過我們的逐步指南了解如何在 Aspose.Words for .NET 中處理圖片項目符號。簡化文件管理並輕鬆建立專業的 Word 文件。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

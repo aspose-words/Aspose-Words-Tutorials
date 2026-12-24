@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn đoạn văn vào tài liệu Word
 
 ## Giới thiệu
@@ -96,15 +90,3 @@ Có, bạn có thể mã hóa và bảo mật tài liệu của mình theo chư�
 
 ### Tôi có thể tìm thêm trợ giúp và hỗ trợ cho Aspose.Words dành cho .NET ở đâu?
 Ghé thăm [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words/8) để cộng đồng hỗ trợ và thảo luận.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de texto com Pdfsaveoptions
 
 Os tutoriais do Aspose.Words para .NET sobre Processamento de Texto com PdfSaveOptions mostram os diversos recursos e técnicas para Processamento de Texto com opções de salvamento em PDF. Esses tutoriais ajudam você a entender como personalizar a conversão de Word para PDF, alterando configurações de layout, fontes, imagens, metadados e muito mais.
@@ -75,13 +69,3 @@ Quer você queira converter documentos do Word em PDF para distribuição online
 | [Salvar documento como PDF em C# – Guia completo](./save-document-as-pdf-in-c-complete-guide/) | Aprenda a salvar documentos do Word como PDF usando C# com o Aspose.Words para .NET neste guia completo passo a passo. |
 | [Salvar Word como PDF – Guia completo com acessibilidade](./save-word-as-pdf-complete-guide-with-accessibility/) | Aprenda passo a passo como converter documentos Word em PDF acessível usando Aspose.Words para .NET. |
 | [Criar arquivo PDF/UA compatível a partir do Word – Guia completo de exportação](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | Aprenda a gerar arquivos PDF/UA totalmente compatíveis a partir de documentos Word usando Aspose.Words para .NET com este guia passo a passo. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

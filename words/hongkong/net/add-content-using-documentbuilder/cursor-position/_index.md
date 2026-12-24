@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件中的遊標位置
 
 ## 介紹
@@ -145,15 +139,3 @@ Aspose.Words 提供免費試用，但要使用全部功能和商業用途，您�
 ### 在哪裡可以找到 Aspose.Words 的文檔？
 
 您可以找到有關 Aspose.Words for .NET 的全面文檔 [這裡](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

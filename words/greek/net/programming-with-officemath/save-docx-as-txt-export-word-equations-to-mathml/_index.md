@@ -59,10 +59,6 @@ title: Αποθήκευση docx ως txt – Εξαγωγή εξισώσεων 
 url: /el/net/programming-with-officemath/save-docx-as-txt-export-word-equations-to-mathml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση docx ως txt – Εξαγωγή Εξισώσεων Word σε MathML
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε docx ως txt** διατηρώντας εκείνες τις επίμονες εξισώσεις ανέπαφες; Δεν είστε ο μόνος. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να εξάγουν μαθηματικά από ένα αρχείο Word και να τα δώσουν σε έναν επεξεργαστή που καταλαβαίνει μόνο απλό κείμενο.
@@ -297,8 +293,3 @@ Post‑processed file created.
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Αρχείο PFX Ψηφιακής Υπογραφής σε Java – Πλή
 url: /el/java/document-security/digital-signature-pfx-file-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αρχείο PFX Ψηφιακής Υπογραφής σε Java – Πλήρης Οδηγός
 
 Σας έχει σκεφτεί ποτέ πώς να χρησιμοποιήσετε ένα **digital signature pfx file** για να υπογράψετε ένα έγγραφο σε Java; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο εμπόδιο όταν χρειάζεται να εφαρμόσουν μια νομικά δεσμευτική υπογραφή χωρίς υπηρεσία τρίτου. Το καλό νέο; Είναι στην πραγματικότητα αρκετά απλό μόλις έχετε τα σωστά βήματα και λίγο κώδικα.
@@ -263,8 +259,3 @@ MEUCIQDa1b... (truncated for brevity)
 - [Add Digital Signature to PDF using Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Aspose Words Java Digital Signature Management](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

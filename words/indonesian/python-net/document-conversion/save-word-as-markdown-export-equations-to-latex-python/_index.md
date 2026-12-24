@@ -54,10 +54,6 @@ title: Simpan Word sebagai Markdown, ekspor persamaan ke LaTeX (Python)
 url: /id/python/document-conversion/save-word-as-markdown-export-equations-to-latex-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai Markdown, ekspor persamaan ke LaTeX (Python)
 
 Jika Anda perlu **menyimpan Word sebagai Markdown** sambil mempertahankan persamaan kompleks, panduan ini menunjukkan cara melakukannya secara tepat. Anda akan belajar **mengonversi docx ke markdown** dan mengekspor setiap objek Office Math sebagai LaTeX, sehingga file `.md` yang dihasilkan dapat dirender oleh mesin Markdown apa pun yang mendukung matematika LaTeX.
@@ -171,15 +167,8 @@ Dari sini Anda dapat:
 
 Jelajahi paket LaTeX atau renderer Markdown yang berbeda, dan biarkan file Markdown yang bersih dan dapat dicari menjadi tulang punggung dokumentasi teknis Anda. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

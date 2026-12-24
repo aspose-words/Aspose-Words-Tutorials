@@ -37,10 +37,6 @@ title: Comment ajouter des SDT en C# – guide complet des espaces réservés Wo
 url: /fr/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter des SDT en C# – guide complet pour les espaces réservés Word
 
 Si vous avez besoin de **how to add sdt** dans un fichier Word, ce tutoriel vous montre les étapes exactes en utilisant Aspose.Words for .NET. À la fin du guide, vous serez capable de **create word placeholder** des balises qui permettent aux utilisateurs finaux de taper directement dans un document, et vous comprendrez comment **insert plain text control** de manière fiable.
@@ -226,8 +222,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Comment créer des plages modifiables dans des documents en lecture seule avec Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Ajouter des signets Word avec Aspose.Words for Java – Insérer, Mettre à jour, Supprimer](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

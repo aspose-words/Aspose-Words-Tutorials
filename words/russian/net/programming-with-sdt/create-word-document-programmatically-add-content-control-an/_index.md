@@ -37,10 +37,6 @@ title: Создать документ Word программно — доба�
 url: /ru/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word‑документа программно – добавление элемента управления содержимым и заполнителя
 
 Если вам нужно **создавать Word‑документ программно**, этот учебник покажет готовое решение, готовое к запуску. Вы увидите, как **добавить элемент управления содержимым в Word**, задать ему осмысленное название и **установить текст‑заполнитель**, чтобы конечные пользователи могли позже вводить данные.
@@ -236,8 +232,3 @@ class Program
 - [Создать новый Word‑документ](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Создать Word‑документ с верхним и нижним колонтитулом с помощью Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Создать Word‑документ с таблицей с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

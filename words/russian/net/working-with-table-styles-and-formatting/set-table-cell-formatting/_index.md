@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание и форматирование таблицы в документе Word с помощью Aspose.Words
 
 Aspose.Words для .NET упрощает работу с документами Word, делая такие задачи, как создание и форматирование таблиц, простыми. Используя мощный `DocumentBuilder` class, разработчики могут легко создавать таблицы, настраивать форматирование ячеек и вставлять содержимое программным способом. В этом руководстве шаг за шагом показано, как создать таблицу, задать свойства ячеек, такие как отступ и ширина, и добавить текст в ячейки. Независимо от того, автоматизируете ли вы отчеты или создаете документы, это руководство поможет вам раскрыть весь потенциал Aspose.Words для форматирования таблиц Word. Погрузитесь в мир и улучшите свои проекты автоматизации Word уже сегодня!
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 Чтобы установить и использовать Aspose.Words для .NET в своем проекте, выполните следующие действия:  
 
@@ -57,12 +45,3 @@ Aspose.Words для .NET упрощает работу с документами
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

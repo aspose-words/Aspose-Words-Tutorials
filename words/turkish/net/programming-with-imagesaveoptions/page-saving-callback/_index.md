@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa Kaydetme Geri Araması
 
 ## giriiş
@@ -113,14 +107,3 @@ Büyük belgelerde, bellek kullanımını etkili bir şekilde yönetmek için sa
 
 ### Aspose.Words for .NET hakkında daha fazla bilgiyi nerede bulabilirim?  
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/words/net/) Kapsamlı kılavuzlar ve örnekler için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

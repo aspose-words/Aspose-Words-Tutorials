@@ -76,23 +76,11 @@ og_description: Aprenda a incrustar un enlace clicable en un comentario Word y c
 og_image_alt: Guía que muestra cómo agregar un comentario con un hipervínculo clicable a un documento Word y exportarlo como una anotación PDF usando Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar comentario con hipervínculo y exportar como anotación PDF usando Aspose.Words
 En este tutorial verá cómo crear un documento Word, insertar un comentario que contiene un hipervínculo clicable a un sitio web externo, configurar ese comentario para que aparezca como una anotación PDF, exportar el documento a PDF y verificar el archivo PDF resultante. El código paso a paso le permite agregar comentarios enriquecidos y con enlaces y preservarlos al convertir a PDF, facilitando compartir notas interactivas con los lectores.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -132,12 +120,3 @@ A: Sí—cada `Comment` que añada a un párrafo puede contener su propia llamad
 
 **Q: ¿Cómo verifico que el hipervínculo dentro del comentario funcione realmente después de generar el PDF?**  
 A: Abra el PDF generado, localice la anotación del comentario (generalmente mostrada como un ícono de nota), haga clic en ella para revelar el texto del comentario y luego haga clic en el enlace azul subrayado; debería abrir la URL de destino en un navegador web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

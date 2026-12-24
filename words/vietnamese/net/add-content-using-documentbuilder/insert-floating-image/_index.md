@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hình ảnh nổi vào tài liệu Word
 
 ## Giới thiệu
@@ -151,14 +145,3 @@ Có, Aspose.Words hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, 
 ### Làm thế nào để tôi có thể dùng thử miễn phí Aspose.Words cho .NET?
 
 Bạn có thể nhận được bản dùng thử miễn phí từ [Trang dùng thử miễn phí Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

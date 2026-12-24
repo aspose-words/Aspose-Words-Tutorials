@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort anpassade dokumentegenskaper
 
 ## Introduktion
@@ -116,14 +110,3 @@ Kolla in [dokumentation](https://reference.aspose.com/words/net/) för fler hand
 
 ### 5. Hur kan jag köpa en licens för Aspose.Words för .NET?
 Du kan [köp en licens](https://purchase.aspose.com/buy) direkt från Asposes webbplats.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

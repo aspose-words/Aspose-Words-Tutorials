@@ -7,12 +7,7 @@ weight: 14
 url: /hi/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ विभाजन और निष्कर्षण
-
 
 ## परिचय
 
@@ -117,9 +112,3 @@ Java के लिए Aspose.Words दस्तावेज़ स्वरू�
 ### मैं Java के लिए Aspose.Words के दस्तावेज़ कहां से प्राप्त कर सकता हूं?
 
  आप Java के लिए Aspose.Words का दस्तावेज़ पा सकते हैं[यहाँ](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Crea una forma rettangolare in Python – Guida completa per aggiungere o
 url: /it/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea forma rettangolare – Tutorial completo per sviluppatori Python
 
 Hai mai dovuto **creare una forma rettangolare** in un documento Word e ti sei chiesto come aggiungere un’ombra curata? Forse stai costruendo un generatore di report e l’aspetto visivo è importante—soprattutto quando il risultato finale è un PDF. La buona notizia? Con Aspose.Words per Python puoi non solo **come aggiungere una forma** ma anche regolare ogni proprietà dell’ombra, dal colore alla distanza, e poi **salvare il documento come pdf** in un unico flusso fluido.
@@ -205,8 +201,3 @@ Esegui lo script, apri il file `ShadowedShape.pdf` generato, e vedrai un rettang
 Sentiti libero di sperimentare—cambia il `blur_radius`, gioca con `direction`, o sostituisci `gray` con una tonalità specifica del tuo brand. L’API è sufficientemente flessibile che pochi aggiustamenti possono cambiare drasticamente l’impatto visivo.
 
 Hai domande o uno scenario difficile? Lascia un commento qui sotto o contatta i forum della community Aspose. Buona programmazione e goditi quei rettangoli splendidamente ombreggiati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε διάγραμμα δακτυλί�
 url: /el/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε διάγραμμα δακτυλίου σε έγγραφο Word με Java
 
 Αν χρειάζεστε **δημιουργία διαγράμματος δακτυλίου** μέσα σε αρχείο Word, αυτό το tutorial σας δείχνει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να **εισάγετε διάγραμμα πίτας**, να το μετατρέψετε σε δακτύλιο, **περιστρέψετε το διάγραμμα πίτας** για καλύτερη ισορροπία, και **μορφοποιήσετε το διάγραμμα πίτας** ώστε να ταιριάζει με την επωνυμία σας. Στο τέλος θα έχετε ένα επαγγελματικό έγγραφο Word που μπορεί να χρησιμοποιηθεί σε αναφορές, πίνακες ελέγχου ή αυτόματες συνημμένες σε email.
@@ -211,8 +207,3 @@ Document saved successfully.
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

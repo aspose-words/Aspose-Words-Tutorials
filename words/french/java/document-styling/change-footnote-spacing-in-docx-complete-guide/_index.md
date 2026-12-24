@@ -38,10 +38,6 @@ title: Modifier l’espacement des notes de bas de page dans DOCX – Guide comp
 url: /fr/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier l'espacement des notes de bas de page dans DOCX – Guide complet
 
 Vous avez déjà eu besoin de **modifier l'espacement des notes de bas de page** dans un document Word mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul. Que vous peaufiniez une thèse ou ajustiez un contrat, obtenir le séparateur de note de bas de page parfaitement peut faire une grande différence.  
@@ -220,8 +216,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Modifier l'espacement et les retraits des paragraphes asiatiques dans un document Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Modifier l'espacement et les retraits des paragraphes asiatiques](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Modifier l'espacement et les retraits des paragraphes asiatiques](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 언어에 대한 하이픈 사전 로드
 
 ## 소개
@@ -117,14 +111,3 @@ Aspose.Words는 PDF, DOCX, DOC, HTML 등 다양한 형식으로 문서를 저장
 ### Aspose.Words를 사용하려면 라이센스가 필요합니까?
 
 네, Aspose.Words의 모든 기능을 사용하려면 라이선스가 필요합니다. 라이선스를 구매하실 수 있습니다. [여기](https://purchase.aspose.com/buy) 또는 임시 면허를 받으세요 [여기](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

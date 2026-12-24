@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khởi động lại Đánh số trang
 
 ## Giới thiệu
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 Đoạn mã này nhập `Aspose.Words` không gian tên, cung cấp quyền truy cập vào các lớp thao tác tài liệu cốt lõi. Ngoài ra, chúng tôi nhập `Aspose.Words.Settings` không gian tên, cung cấp các tùy chọn để tùy chỉnh hành vi của tài liệu.
-
 
 Bây giờ, chúng ta hãy cùng tìm hiểu các bước thực tế liên quan đến việc đánh số trang lại trong tài liệu của bạn:
 
@@ -118,14 +111,3 @@ Chắc chắn rồi! Aspose.Words cung cấp khả năng kiểm soát rộng rã
 ### Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ ở đâu?
 
 Aspose cung cấp một cổng thông tin tài liệu toàn diện [Liên kết tài liệu](https://reference.aspose.com/words/net/) đi sâu hơn vào các chức năng đánh số trang và các tính năng khác của Aspose.Words. Ngoài ra, diễn đàn hoạt động của họ [Liên kết hỗ trợ](https://forum.aspose.com/c/words/8) là một nền tảng tuyệt vời để kết nối với cộng đồng nhà phát triển và tìm kiếm sự hỗ trợ cho những thách thức cụ thể.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

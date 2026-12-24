@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java ile Belge Güvenliği ve Optimizasyonunda Uzmanlaşma
 
 ## giriiş
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## Pratik Uygulamalar
 1. **Gizli Raporların Güvenli Paylaşımı:** Hassas iş raporlarına yalnızca yetkili personelin erişebilmesini sağlamak için parola koruması kullanın.
 2. **İşbirlikli Düzenleme İş Akışları:** Ekip ortamlarında sorunsuz belge incelemeleri ve onayları için yönlendirme fişi verilerini koruyun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Převod docx na txt – Kompletní průvodce převodem Word Math do LaTeX
 url: /cs/net/basic-conversions/convert-docx-to-txt-complete-guide-for-word-math-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na txt – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **convert docx to txt**, ale nebyli jste si jisti, jak zachovat čitelnost matematických rovnic? Nejste sami. Mnoho vývojářů narazí na problém, když se snaží získat prostý text z dokumentu Word, který obsahuje objekty Office Math. Dobrá zpráva? Několika řádky C# a správnými možnostmi ukládání můžete nejen získat *plain text from Word*, ale také exportovat tyto rovnice jako LaTeX.
@@ -191,8 +187,3 @@ Spusťte tento program (`dotnet run` nebo z Visual Studio) a otevřete `output.t
 ### TL;DR
 
 Nyní přesně víte, **jak convert docx to txt** v C#, včetně klíčového kroku **convert word math** na LaTeX. Řešení je samostatné, funguje s nejnovější knihovnou Aspose.Words a řeší běžné okrajové případy jako kódování a rozvržení tabulek. Nebojte se experimentovat – měňte režim exportu, upravujte kódování nebo zapojte kód do většího automatizačního řetězce. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení oddělovače stylů dokumentů ve Wordu
 
 ## Zavedení
@@ -147,14 +141,3 @@ Ujistěte se, že je cesta k souboru správná a že máte oprávnění k zápis
 
 ### Kde mohu získat podporu pro Aspose.Words?
 Podporu a dotazy můžete najít na [Fórum Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

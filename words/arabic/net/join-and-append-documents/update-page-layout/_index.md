@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث تخطيط الصفحة
 
 ## مقدمة
@@ -115,7 +109,6 @@ doc.Save(dataDir + "Document.UpdatePageLayout.2.pdf");
 
 يُعد تحديث تخطيطات الصفحات في مستندات Word باستخدام Aspose.Words لـ .NET طريقة فعّالة لضمان ظهور مستنداتك بالشكل الذي تريده تمامًا. باتباع هذه الخطوات، يمكنك تحميل مستندك، وتطبيق التعديلات، وتحديث التخطيط، وحفظ التغييرات بسلاسة. سواء كنت تُعدّل الخطوط، أو تُغيّر الاتجاهات، أو تُعدّل الهوامش، تُساعد هذه العملية في الحفاظ على سلامة المظهر المرئي لمستنداتك.
 
-
 ## الأسئلة الشائعة
 
 ### ما هو استخدام Aspose.Words لـ .NET؟  
@@ -132,14 +125,3 @@ Aspose.Words for .NET هي مكتبة تستخدم لإنشاء وتعديل و�
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Words لـ .NET؟  
 يمكنك الحصول على الدعم من خلال [منتدى دعم Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

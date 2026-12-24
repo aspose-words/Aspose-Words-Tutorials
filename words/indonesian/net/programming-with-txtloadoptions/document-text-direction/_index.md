@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arah Teks Dokumen
 
 ## Perkenalan
@@ -114,14 +108,3 @@ Untuk dokumen dengan arahan teks campuran, Anda mungkin perlu menangani pemforma
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words untuk .NET?
 
 Untuk detail lebih lanjut, silakan cek [Dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/)Anda juga dapat menjelajahi sumber daya tambahan seperti [Tautan unduhan](https://releases.aspose.com/words/net/)Bahasa Indonesia: [Membeli](https://purchase.aspose.com/buy)Bahasa Indonesia: [Uji coba gratis](https://releases.aspose.com/)Bahasa Indonesia: [Lisensi sementara](https://purchase.aspose.com/temporary-license/), Dan [Mendukung](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

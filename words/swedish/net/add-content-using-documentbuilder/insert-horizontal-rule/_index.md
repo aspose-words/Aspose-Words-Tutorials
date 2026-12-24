@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga horisontell linje i Word-dokument
 
 ## Introduktion
@@ -134,14 +128,3 @@ De [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/) är ett
 ### Hur kan jag få support om jag stöter på problem?
 
 Du kan få stöd genom att besöka [Aspose.Words supportforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

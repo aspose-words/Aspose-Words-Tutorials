@@ -22,10 +22,6 @@ title: Betűtípusfigyelmeztetések kezelése az Aspose.Words-ben – Hiányzó 
 url: /hu/net/working-with-fonts/handle-font-warnings-in-aspose-words-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus Figyelmeztetések Kezelése az Aspose.Words‑ben – Hiányzó Betűtípusok Felismerése
 
 Valaha is szükséged volt **betűtípus figyelmeztetések** kezelésére egy Word-dokumentum betöltésekor, és azon tűnődtél, miért néz ki furcsán egyes szövegrészek? Nem vagy egyedül. A hiányzó betűtípusok helyettesítési figyelmeztetéseket váltanak ki, amelyek csendben tönkretehetik a vizuális elrendezést, és ha nem **észleled a hiányzó betűtípusokat**, sosem fogod tudni, mi ment rosszul.
@@ -214,8 +210,3 @@ Mindez a kiterjesztés a **betűtípus figyelmeztetések** tiszta, újrahasznál
 ---
 
 *Boldog kódolást! Ha bármilyen furcsasággal találkozol a **hiányzó betűtípusok** felismerése közben, hagyj egy megjegyzést alább. Szívesen segítek a hibaelhárításban.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

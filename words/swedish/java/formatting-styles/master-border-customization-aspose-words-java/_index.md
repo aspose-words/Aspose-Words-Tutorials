@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra kantlinjeanpassning i Java-dokument med Aspose.Words
 
 ## Introduktion
@@ -170,13 +163,3 @@ För kommersiellt bruk är det nödvändigt att skaffa en fullständig licens f�
 - [Supportforum](https://forum.aspose.com/c/words/10)
 
 Lycka till med kodningen och njut av att skapa dokument med vackert ramar med Aspose.Words för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

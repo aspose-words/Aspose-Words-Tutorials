@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verticale samenvoeging
 
 ## Invoering
@@ -124,14 +118,3 @@ Nee, Aspose.Words voor .NET werkt onafhankelijk van Microsoft Word. U hoeft Word
 
 ### Kan ik Aspose.Words voor .NET gebruiken om bestaande Word-documenten te bewerken?
 Absoluut! Met Aspose.Words voor .NET kunt u eenvoudig Word-documenten maken, wijzigen en beheren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

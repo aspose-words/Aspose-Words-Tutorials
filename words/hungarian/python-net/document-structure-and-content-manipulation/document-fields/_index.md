@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mezők és adatok kezelése Word dokumentumokban
-
 
 A Word-dokumentumokban található mezők és adatkezelés nagymértékben javíthatja a dokumentumok automatizálását és az adatok ábrázolását. Ebben az útmutatóban azt vizsgáljuk meg, hogyan lehet mezőkkel és adatokkal dolgozni az Aspose.Words for Python API használatával. A dinamikus tartalom beszúrásától az adatok kinyeréséig a legfontosabb lépéseket kódpéldákkal együtt ismertetjük.
 
@@ -135,14 +128,3 @@ Igen, a mezők egymásba ágyazhatók, így összetett dinamikus tartalmat hozha
 ## További források elérése
 
 Részletesebb információkért és kódpéldákért látogassa meg a következőt: [Aspose.Words Python API-referenciához](https://reference.aspose.com/words/python-net/)A könyvtár legújabb verziójának letöltéséhez látogassa meg a következőt: [Aspose.Words Pythonhoz letöltési oldal](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

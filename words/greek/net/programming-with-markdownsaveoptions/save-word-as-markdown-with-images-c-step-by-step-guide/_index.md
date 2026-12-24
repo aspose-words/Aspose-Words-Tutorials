@@ -23,10 +23,6 @@ title: Αποθήκευση Word ως Markdown με εικόνες – Οδηγ�
 url: /el/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση word ως markdown – Πλήρες παράδειγμα C#
 
 Ποτέ χρειάστηκε να **αποθηκεύσετε word ως markdown** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε τις ενσωματωμένες εικόνες; Δεν είστε μόνοι. Σε πολλά έργα η γρήγορη και ακατάστατη μετατροπή χάνει τις εικόνες, αφήνοντάς σας με ένα άδειο αρχείο markdown.  
@@ -226,8 +222,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 Στη συνέχεια, μπορείτε να εξερευνήσετε **markdown export with images** για άλλες μορφές (HTML, PDF) ή να ενσωματώσετε τον converter σε ένα ASP.NET Core API που σερβίρει markdown κατ’ απαίτηση. Το ίδιο pattern callback λειτουργεί για εξαγωγή γραμματοσειρών, φύλλων στυλ ή ακόμη και προσαρμοσμένων XML τμημάτων — απλώς ελέγξτε το `args.ResourceType` και χειριστείτε αναλόγως.
 
 Καλό coding, και ας είναι το markdown σας πάντα πλούσιο σε εικόνες!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

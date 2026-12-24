@@ -59,10 +59,6 @@ title: Wie man mit Java ein Kreisdiagramm in ein Word‑Dokument einfügt
 url: /de/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ein Kreisdiagramm zu einem Word‑Dokument hinzufügen – vollständige Java‑Anleitung
 
 Wenn Sie **programmgesteuert ein Kreisdiagramm zu einem Word‑Dokument hinzufügen** müssen, zeigt Ihnen dieses Tutorial genau, wie Sie das mit Aspose.Words für Java erledigen. Sie sehen den kompletten Ablauf: Laden einer DOCX, Erstellen eines Kreisdiagramms, Explodieren des ersten Segments und Umwandeln des Diagramms in ein Donut‑Diagramm, indem Sie eine Lochgröße festlegen.
@@ -319,8 +315,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

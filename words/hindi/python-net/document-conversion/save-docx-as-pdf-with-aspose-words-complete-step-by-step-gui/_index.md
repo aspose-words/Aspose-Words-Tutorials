@@ -62,10 +62,6 @@ title: Aspose.Words के साथ DOCX को PDF में सहेजे�
 url: /hi/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ DOCX को PDF के रूप में सहेजें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **DOCX को PDF के रूप में सहेजें** बिना आपके फ्लोटिंग शैप्स के लेआउट को खोए? आप अकेले नहीं हैं—डेवलपर्स अक्सर सामान्य कन्वर्टर को कॉल करने पर गलत जगह पर ग्राफिक्स के साथ संघर्ष करते हैं। अच्छी खबर यह है कि Aspose.Words आपको सूक्ष्म नियंत्रण देता है ताकि आपका PDF मूल Word फ़ाइल जैसा ही दिखे।
@@ -230,7 +226,6 @@ A: `docx2pdf` Windows पर इंस्टॉल किए गए Microsoft Wo
 
 ![डायग्राम जो शैप हैंडलिंग के साथ DOCX से PDF रूपांतरण दिखाता है](image.png "docx को pdf के रूप में सहेजें डायग्राम")
 
-
 ## अब आप क्या सीखें अगले?
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
@@ -238,8 +233,3 @@ A: `docx2pdf` Windows पर इंस्टॉल किए गए Microsoft Wo
 - [Word से LaTeX एक्सपोर्ट कैसे करें: DOCX को Markdown में बदलें और PDF के रूप में सहेजें](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/english/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java का उपयोग करके HTML लोड करें और DOCX के रूप में सहेजें](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

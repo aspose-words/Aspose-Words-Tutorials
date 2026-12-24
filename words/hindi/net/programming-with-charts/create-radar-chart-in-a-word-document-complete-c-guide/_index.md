@@ -57,10 +57,6 @@ title: Word दस्तावेज़ में रडार चार्ट �
 url: /hi/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में रडार चार्ट बनाना – पूर्ण C# गाइड
 
 यदि आपको Word फ़ाइल में **रडार चार्ट बनाना** है, तो यह ट्यूटोरियल आपको सटीक चरण दिखाता है। आप देखेंगे कि Aspose.Words के साथ **Word दस्तावेज़ में चार्ट कैसे डालें**, अक्ष ग्रेडुएशन को कॉन्फ़िगर करें, और डेटा सीरीज़ जोड़ें ताकि चार्ट प्रस्तुति के लिए तैयार हो।
@@ -218,8 +214,3 @@ document.Save("RadialChartGraduations.docx");
 - [Word दस्तावेज़ में एरिया चार्ट डालें | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट डालें](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET का उपयोग करके Word स्कैटर चार्ट बनाएं](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

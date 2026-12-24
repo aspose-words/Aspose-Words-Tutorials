@@ -32,10 +32,6 @@ title: Create a blank .docx Word document and add a hidden rectangle shape with 
 url: /java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create a blank Word document and add a rectangle shape
 
 If you need to **create a blank Word document**, this guide shows you how to do it with Aspose.Words for .NET. You’ll also learn **how to insert shape**—specifically a rectangle—and **hide shape word** so it doesn’t affect the layout.
@@ -193,13 +189,6 @@ Happy coding, and feel free to experiment with other shape types and visibility 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Word Document – How to Add Rectangle Shape and Shadow]({{< relref "net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/_index.md" >}})
-- [Create Group Shape in Word Document Using Aspose.Words for .NET]({{< relref "net/working-with-shapes/add-group-shape/_index.md" >}})
-- [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide]({{< relref "net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Create Word Document – How to Add Rectangle Shape and Shadow](../../../net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](../../../net/working-with-shapes/add-group-shape/)
+- [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide](../../../net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)

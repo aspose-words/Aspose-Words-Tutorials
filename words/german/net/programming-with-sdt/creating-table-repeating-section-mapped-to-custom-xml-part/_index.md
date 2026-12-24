@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines sich wiederholenden Tabellenabschnitts, der einem benutzerdefinierten XML-Teil zugeordnet ist
 
 ## Einführung
@@ -128,14 +122,3 @@ Ja, Sie können Ihren benutzerdefinierten XML-Teil mit beliebigen Datentypen str
 
 ### Wie füge ich dem sich wiederholenden Abschnitt weitere Zeilen hinzu?
 Der sich wiederholende Abschnitt repliziert automatisch die Zeilenstruktur für jedes Element im zugeordneten XML-Pfad.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

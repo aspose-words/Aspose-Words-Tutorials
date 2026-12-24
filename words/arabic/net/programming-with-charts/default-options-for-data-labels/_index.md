@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين الخيارات الافتراضية لعناوين البيانات في الرسم البياني
 
 ## مقدمة
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## الخطوة 1: إنشاء مستند جديد
-
 
 تبدأ الرحلة بإنشاء مستند جديد وتهيئة `DocumentBuilder`. ال `DocumentBuilder` توفر الفئة مجموعة من الأساليب للتعامل مع محتوى المستند بسهولة.
 
@@ -150,16 +143,3 @@ doc.Save(dataDir + "WorkingWithCharts.DefaultOptionsForDataLabels.docx");
 
 ### كيف يمكنني شراء ترخيص لـ Aspose.Words؟
 يمكنك شراء ترخيص من [متجر أسبووز](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Δημιουργία PDF από σελίδες – Οδηγός εξαγ�
 url: /el/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από Σελίδες – Οδηγός Εξαγωγής Συγκεκριμένων Σελίδων
 
 Έχετε ποτέ χρειαστεί να **create PDF from pages** αλλά δεν ήσασταν σίγουροι ποιες κλήσεις API εξάγουν το σωστό τμήμα από ένα μεγάλο έγγραφο; Δεν είστε μόνοι. Σε πολλά έργα—σκεφτείτε νομικά πακέτα, δημιουργούς αναφορών ή διαχωριστές e‑book—πρέπει να **extract specific pages** από ένα αρχείο προέλευσης και να το μετατρέψουμε σε ένα ολοκαίνουργιο PDF.  
@@ -180,8 +176,3 @@ customExtract.Save("custom-extract.pdf");
 Δείξαμε πώς να **create PDF from pages** φορτώνοντας ένα έγγραφο προέλευσης, ρυθμίζοντας το `PageExtractOptions`, εξάγοντας το επιθυμητό τμήμα και αποθηκεύοντας το ως νέο PDF. Το ίδιο μοτίβο λειτουργεί για **extract specific pages**, **extract multiple pages**, και οποιοδήποτε σενάριο **extract range of pages** που μπορεί να συναντήσετε. Πάρτε τον κώδικα, προσαρμόστε τις επιλογές στις ανάγκες σας, και θα έχετε ένα αξιόπιστο εργαλείο διαχωρισμού σελίδων σε λίγα λεπτά.
 
 Καλό κώδικα, και μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε προβλήματα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

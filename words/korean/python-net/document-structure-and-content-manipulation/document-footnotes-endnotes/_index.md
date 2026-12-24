@@ -7,12 +7,7 @@ weight: 14
 url: /ko/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 각주와 미주 탐색
-
 
 각주와 미주는 Word 문서에서 필수적인 요소로, 콘텐츠의 주요 흐름을 방해하지 않고 추가 정보나 참조를 제공할 수 있습니다. 이러한 도구는 일반적으로 학술적, 전문적, 심지어 창의적 글쓰기에서 작업의 명확성과 신뢰성을 강화하는 데 사용됩니다. 이 가이드에서는 Aspose.Words for Python API를 사용하여 Word 문서에서 각주와 미주를 효과적으로 사용하는 방법을 살펴보겠습니다.
 
@@ -113,9 +108,3 @@ Aspose.Words for Python을 사용하여 Word 문서에 각주와 미주를 통�
 ### 각주를 미주로 변환할 수 있나요?
 
 네, Aspose.Words for Python을 사용하여 각주를 미주로 변환할 수 있습니다. 각주를 제거하고 그 자리에 해당 미주를 만들면 됩니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

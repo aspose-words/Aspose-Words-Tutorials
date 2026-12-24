@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit složku s obrázky
 
 ## Zavedení
@@ -121,15 +115,3 @@ Zkušební verze má určitá omezení, jako například vodoznaky ve výstupní
 ### Kde najdu další příklady a dokumentaci k Aspose.Words?
 
 Podrobnou dokumentaci a příklady naleznete na [Webové stránky Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

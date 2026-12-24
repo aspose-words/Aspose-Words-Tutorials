@@ -12,12 +12,6 @@ url: /th/java/content-management/aspose-words-java-document-manipulation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าสีพื้นหลังของหน้าโดยใช้ Aspose.Words for Java
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีตั้งค่าสีพื้นหลังของหน้า** ด้วย Aspose.Words for Java และสำรวจงานที่เกี่ยวข้องเช่น **การเปลี่ยนสีหน้าในเอกสาร Word**, **การรวมส่วนของเอกสาร**, **การสร้างภาพพื้นหลังของเอกสาร**, และ **การนำเข้าส่วนจากเอกสาร** เมื่อเสร็จสิ้นคุณจะมีเวิร์กโฟลว์ที่พร้อมใช้งานในระดับผลิตเพื่อปรับแต่งลักษณะและโครงสร้างของไฟล์ Word อย่างเป็นโปรแกรม
@@ -278,11 +272,3 @@ public class SetBackgroundShape {
 **อัปเดตล่าสุด:** 2025-11-26  
 **ทดสอบกับ:** Aspose.Words for Java 25.3  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

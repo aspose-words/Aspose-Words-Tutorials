@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संपीड़न स्तर सेट करें
 
 ## परिचय
@@ -132,15 +126,3 @@ Aspose.Words for .NET सामान्य, अधिकतम, तेज़ �
 ### यदि मुझे कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?
 
 आप उनके यहाँ जाकर Aspose समुदाय से सहायता प्राप्त कर सकते हैं [सहयता मंच](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

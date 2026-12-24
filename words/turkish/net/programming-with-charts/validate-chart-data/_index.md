@@ -83,23 +83,11 @@ og_description: Sütun grafiği ekleme, serilerini ve noktalarını kontrol etme
 og_image_alt: Aspose.Words for .NET kullanarak bir Word belgesindeki grafik serileri ve veri noktalarını nasıl doğrulayacağınızı gösteren rehber.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak bir Word belgesindeki Grafik Serilerini ve Veri Noktalarını Doğrulama
 Bu öğreticide, içinde bir sütun grafiği bulunan bir Word belgesi oluşturmayı, istenen veri serilerini programlı olarak eklemeyi ve kaydetmeden önce grafiğin beklenen seri ve veri noktası sayısına sahip olduğunu doğrulamayı öğreneceksiniz. Bu, oluşturduğunuz grafiklerin eksiksiz ve doğru olmasını sağlar.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -142,12 +130,3 @@ A: Sabit `requiredPointsPerSeries` değerini seri bazlı bir kontrol ile değiş
 
 **Q: Önceden doldurulmuş serilere sahip bir grafik içeren bir belgeyi yüklerseniz, bu serileri hâlâ temizlemem gerekir mi?**  
 A: Sadece mevcut seriler `chartObj.Series.Count` değerinin beklenen `requiredSeriesCount` değerini aşmasına neden oluyorsa; aksi takdirde serileri tutabilir ve doğrulamak istediğiniz gerçek seri sayısına uyacak şekilde `requiredSeriesCount` değerini ayarlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

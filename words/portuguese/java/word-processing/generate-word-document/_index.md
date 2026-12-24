@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar documento do Word
 
 ## Introdução
@@ -206,13 +200,3 @@ Sim, além de documentos do Word, o Aspose.Words para Java pode converter arquiv
 ### 5. Com que frequência o Aspose.Words para Java é atualizado?
 
 A Aspose lança regularmente atualizações e melhorias para suas bibliotecas, garantindo desempenho ideal e resolvendo quaisquer problemas que surjam.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

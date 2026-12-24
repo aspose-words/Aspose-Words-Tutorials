@@ -23,10 +23,6 @@ title: 경고 캡처 방법 – 기본 글꼴 설정
 url: /ko/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 경고 캡처 방법 – 기본 글꼴 설정 지정
 
 **경고 캡처 방법**은 Aspose.Words를 사용할 때 흔히 필요한 작업이며, 특히 문서가 대상 머신에 없을 수 있는 특정 글꼴에 의존하는 경우에 중요합니다. DOCX 파일을 열었을 때 레이아웃이 어색하게 보인 적이 있나요? 그 원인은 종종 누락된 글꼴에 대한 경고에 숨겨져 있습니다.  
@@ -205,8 +201,3 @@ namespace CaptureWarningsDemo
 | **다중 경고** for the |  |  |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

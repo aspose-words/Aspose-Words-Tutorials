@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Bookmark di Aspose.Words untuk Java
-
 
 ## Pengantar Penggunaan Bookmark di Aspose.Words untuk Java
 
@@ -122,14 +115,3 @@ Bookmark umumnya digunakan untuk membuat daftar isi, mengekstrak konten tertentu
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words untuk Java?
 
 Untuk dokumentasi dan unduhan terperinci, kunjungi [Dokumentasi Aspose.Words untuk Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

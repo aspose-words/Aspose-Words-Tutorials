@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı Stil Davranışı
 
 ## giriiş
@@ -138,15 +132,3 @@ Bu eğitim Word belgelerine (.docx) özeldir. Diğer formatlar için ek adımlar
 
 ### Sorun yaşarsam nereden destek alabilirim?
 Herhangi bir sorun için şu adresi ziyaret edin: [Aspose.Words destek forumu](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκπαιδευτικά σεμινάρια ενσωμάτωσης και διαλειτουργικότητας για το Aspose.Words Java
 
 Εξερευνήστε αναλυτικούς οδηγούς βήμα προς βήμα για λειτουργίες ενσωμάτωσης και διαλειτουργικότητας χρησιμοποιώντας το Aspose.Words για Java. Αυτά τα σεμινάρια περιλαμβάνουν πλήρη παραδείγματα κώδικα και λεπτομερείς εξηγήσεις.
@@ -41,13 +35,3 @@
 - [Φόρουμ Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: C#で差し込み印刷テンプレートを作成し、DOCXをPDFに変�
 url: /ja/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でメールマージテンプレートを作成し、DOCX を PDF に変換する
 
 Word のマクロに何時間も手を費やさずに **メールマージテンプレートを作成** できたらと思ったことはありませんか？ あなただけではありません。このチュートリアルでは、再利用可能なメールマージテンプレートの構築、DOCX ファイルの PDF への変換、そしてフォルダー内のすべてのドキュメントを一括で処理する方法を、C# の LowCode ライブラリを使って解説します。
@@ -221,13 +217,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 全体の流れを示す最小限の `Program.cs` を以下に示します。テンプレート作成からバッチ PDF 生成までを網羅しています：
 
-
-
 ## 関連チュートリアル
 
 - [アクセシブル PDF の作成 – PDF/UA コンプライアンス向けステップバイステップガイド](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

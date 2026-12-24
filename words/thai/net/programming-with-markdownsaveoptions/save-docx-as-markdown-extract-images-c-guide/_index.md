@@ -24,10 +24,6 @@ title: บันทึกไฟล์ docx เป็น markdown แล�
 url: /th/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as markdown & extract images – Complete C# guide
 
 เคยต้องการ **save docx as markdown** แต่ยังต้องการเก็บรูปภาพ, แผนภาพ หรือ SVG ที่อยู่ในไฟล์ Word ไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลายโครงการ—static‑site generators, documentation pipelines, หรือเครื่องมือจดบันทึกง่ายๆ—เราต้อง **convert word to markdown** พร้อมกับรักษา assets ไว้ ไม่เช่นนั้นไฟล์ที่ได้จะดูเหมือนเมืองร้าง
@@ -244,8 +240,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | คำถาม | คำตอบ |
 |----------|--------|
 | *ฉันต้องการไลเซนส์สำหรับ Aspose.Words หรือไม่?* | ไลบรารีทำงานใน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

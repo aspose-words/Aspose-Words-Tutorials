@@ -59,10 +59,6 @@ title: Как создать кнопку макроса в документе W
 url: /ru/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать кнопку макроса в документе Word с помощью Aspose.Words для Java
 
 Если вам нужно **создать кнопку макроса** в файле Word, это руководство проведет вас через все необходимые шаги. Вы узнаете, как **вставить кнопку команды**, **установить текст кнопки** и **привязать макрос к кнопке**, чтобы документ стал полностью интерактивным.
@@ -250,8 +246,3 @@ public class MacroButtonDemo {
 - [Как вставить кнопку команды в документ Word с помощью Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Как установить позицию кнопки в документе Word с помощью Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Как вставить кнопку ActiveX в Word – задать подпись кнопки](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: 如何在 markdown 中嵌入图像 – 完整的 Word 文档转换指南
 url: /zh/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Markdown 中嵌入图像 – 将 Word 文档转换的完整指南
 
 Ever wondered how to **embed images markdown** when you need to turn a Word file into a clean Markdown document? You're not alone. Many developers hit a wall when their images disappear or end up as broken links after a simple convert‑docx‑to‑markdown operation. The good news? With a few lines of C# and Aspose.Words you can embed every picture directly into the Markdown file as a Base64 string—no external assets required. In this guide you’ll learn **how to embed images** so that your Markdown stays self‑contained and portable.
@@ -271,10 +267,3 @@ A: 是的，商业许可证可移除评估限制；免费试用可用于开发�
 - [使用 Aspose Words 的完整 Java 指南：将 Docx 转换为 Markdown](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [在 J 中将 Docx 转换为 Markdown 时将图像嵌入为 Base64](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [使用 Aspose.Words for Java 将页面保存为 JPEG 并从文档中提取图像](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

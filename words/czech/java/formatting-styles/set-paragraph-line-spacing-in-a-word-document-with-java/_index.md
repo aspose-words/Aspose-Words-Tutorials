@@ -48,10 +48,6 @@ title: Nastavte řádkování odstavce v dokumentu Word pomocí Javy
 url: /cs/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení řádkování odstavce ve Word dokumentu pomocí Javy
 
 Pokud potřebujete **nastavit řádkování odstavce** ve Word dokumentu, tento tutoriál vám ukáže, jak to provést pomocí Javy a Aspose.Words. Také se naučíte **jak nastavit řádkování** pro oddělovače poznámek pod čarou – běžný požadavek při formátování profesionálních dokumentů.
@@ -214,8 +210,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit možnosti v Aspose.Words pro Java – kompletní průvodce](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Jak nastavit LoadOptions v Aspose.Words pro Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Změna asijského řádkování a odsazení odstavců ve Word dokumentu](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

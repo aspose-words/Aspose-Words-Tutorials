@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างและเพิ่มโหนดย่อหน้า
 
 ## การแนะนำ
@@ -90,14 +84,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
 
 ### Aspose.Words สำหรับ .NET สามารถจัดการเอกสารขนาดใหญ่ได้หรือไม่
 แน่นอน! Aspose.Words สำหรับ .NET ได้รับการออกแบบมาเพื่อจัดการเอกสารขนาดใหญ่ได้อย่างมีประสิทธิภาพ จึงเหมาะอย่างยิ่งสำหรับแอปพลิเคชันระดับองค์กร
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

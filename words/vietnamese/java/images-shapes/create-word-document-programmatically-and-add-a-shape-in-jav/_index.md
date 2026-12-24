@@ -33,10 +33,6 @@ title: Tạo tài liệu Word bằng lập trình và thêm hình dạng trong J
 url: /vi/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word bằng chương trình và thêm hình dạng trong Java
 
 Nếu bạn cần **tạo tài liệu Word bằng chương trình**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện, thêm một hình dạng, và sau đó ẩn đối tượng trong Word. Dù bạn đang xây dựng một trình tạo báo cáo hay một hệ thống hợp đồng tự động, bạn sẽ có một giải pháp hoàn chỉnh, sẵn sàng chạy chỉ trong vài phút.
@@ -202,14 +198,8 @@ Chúc bạn lập trình vui vẻ và tận hưởng việc tự động hoá t�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to create blank word document with Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

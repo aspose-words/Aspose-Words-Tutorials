@@ -48,10 +48,6 @@ title: 在 C# 中创建邮件合并模板并将 DOCX 转换为 PDF
 url: /zh/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建邮件合并模板并在 C# 中将 DOCX 转换为 PDF
 
 有没有想过 **创建邮件合并模板** 而不需要花费数小时去摆弄 Word 宏？你并不孤单。在本教程中，我们将一步步构建可复用的邮件合并模板，将 DOCX 文件转换为 PDF，甚至一次性处理整个文件夹中的文档——全部使用 C# 的 LowCode 库。
@@ -221,13 +217,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 下面把所有步骤整合在一起，提供一个最小化的 `Program.cs`，演示从模板创建到批量生成 PDF 的完整工作流：
 
-
-
 ## 相关教程
 
 - [创建可访问的 PDF – PDF/UA 合规的步骤指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

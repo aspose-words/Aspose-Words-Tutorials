@@ -25,10 +25,6 @@ title: Cómo comprobar la gramática y resumir un documento Word con Aspose.Word
 url: /es/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo comprobar la gramática y resumir un documento Word con Aspose.Words AI
 
 ¿Alguna vez te has preguntado **cómo comprobar la gramática** en un documento Word sin enviar tu archivo a un servicio de terceros? Tal vez también necesites obtener un resumen rápido para un informe—suena como el dilema clásico de un desarrollador, ¿verdad? En este tutorial resolveremos ambos problemas de una vez: usaremos Aspose.Words AI para **comprobar la gramática**, luego **resumiremos el contenido del documento Word**, todo desde una sencilla aplicación de consola en C#.
@@ -237,8 +233,3 @@ Ahora tienes un ejemplo sólido de extremo a extremo de **cómo comprobar la gra
 ¿Listo para el siguiente paso? Prueba cambiar el endpoint local por un modelo basado en la nube, experimenta con prompts personalizados para obtener resúmenes más detallados, o encadena la comprobación de gramática con una rutina de corrección automática. El cielo es el límite cuando combinas Aspose.Words con IA moderna.
 
 ¡Feliz codificación, y no olvides compartir tus resultados en los comentarios! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

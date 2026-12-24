@@ -24,10 +24,6 @@ title: Utwórz PDF z Pages – Przewodnik po wyodrębnianiu konkretnych stron
 url: /pl/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie PDF z wybranych stron – Przewodnik po wyodrębnianiu konkretnych stron
 
 Kiedykolwiek potrzebowałeś **utworzyć PDF z wybranych stron**, ale nie wiedziałeś, które wywołania API faktycznie pobierają właściwy fragment dużego dokumentu? Nie jesteś sam. W wielu projektach — myśl o pakietach prawniczych, generatorach raportów czy podzielnikach e‑booków — musimy **wyodrębnić konkretne strony** z pliku źródłowego i zamienić je w zupełnie nowy PDF.  
@@ -180,8 +176,3 @@ Wszystkie te tematy naturalnie rozwijają umiejętności, które właśnie zdoby
 Pokazaliśmy, jak **utworzyć PDF z wybranych stron** poprzez załadowanie dokumentu źródłowego, skonfigurowanie `PageExtractOptions`, wyodrębnienie żądanego fragmentu i zapisanie go jako nowy PDF. Ten sam wzorzec działa dla **wyodrębniania konkretnych stron**, **wyodrębniania wielu stron** oraz każdego scenariusza **wyodrębniania zakresu stron**, który możesz napotkać. Pobierz kod, dopasuj opcje do swoich potrzeb i w kilka minut będziesz mieć niezawodne narzędzie do dzielenia stron.
 
 Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz jakiekolwiek problemy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

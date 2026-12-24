@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textverarbeitung mit Txtsaveoptions
 
 Die Tutorials zu Aspose.Words für .NET führen Sie durch die verschiedenen Funktionen und Einsatzmöglichkeiten der Bibliothek im Kontext der Bearbeitung von Word-Dokumenten. Eines der Tutorials konzentriert sich auf die Textverarbeitung mit TXT-Speicheroptionen und zeigt Ihnen, wie Sie Textdateien aus Word-Dokumenten erstellen und dabei die Formatierung und Struktur des Inhalts beibehalten. Sie lernen, wie Sie die verschiedenen Optionen nutzen, um die Konvertierung von Dokumenten in Textdateien anzupassen, z. B. das Festlegen des Spaltentrennzeichens und die Verwaltung von Leerzeichen.
@@ -42,13 +36,3 @@ Dank dieser Tutorials können Sie die Funktionalitäten von Aspose.Words für .N
 | [Wie man LaTeX aus Word exportiert – Vollständiger Leitfaden zum Export von LaTeX](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET LaTeX aus Word-Dokumenten exportieren – vollständige Anleitung mit C#-Beispielcode. |
 | [DOCX als TXT speichern – Vollständige Anleitung zum Exportieren von Word-Gleichungen nach LaTeX](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | Erfahren Sie, wie Sie DOCX-Dateien als TXT exportieren und dabei Word-Gleichungen in LaTeX-Formeln umwandeln. |
 | [DOCX als TXT speichern – Mathematik nach LaTeX exportieren mit Aspose.Words](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | Erfahren Sie, wie Sie mit Aspose.Words DOCX‑Dateien als TXT exportieren und mathematische Formeln in LaTeX‑Syntax umwandeln. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

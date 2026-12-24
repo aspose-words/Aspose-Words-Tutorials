@@ -24,10 +24,6 @@ title: Törött Word-dokumentum helyreállítása – Teljes Java útmutató
 url: /hu/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hibás Word dokumentum helyreállítása – Teljes Java útmutató
 
 Valaha is bámultál egy **hibás Word dokumentum helyreállítása** felé, és azon tűnődtél, hogy újra kell‑e gépelni mindent? Nem vagy egyedül. A sérült *.docx* fájlok akkor jelennek meg, amikor egy írási művelet megszakad, a merevlemez akadozik, vagy akár egy e‑mail melléklet megsérül. A jó hír? Nem kell a fájlt eldobni. Ebben az útmutatóban egy gyakorlati módszert mutatunk be, hogyan **nyiss meg sérült docx** fájlokat és **helyreállítsd a sérült word** dokumentumokat az Aspose.Words for Java segítségével.
@@ -182,8 +178,3 @@ További kérdéseid vannak a dokumentum‑helyreállítással kapcsolatban, vag
 ![Ábra, amely a hibás Word dokumentum helyreállítási folyamatát mutatja](/images/recover-broken-word-document.png "hibás Word dokumentum helyreállítása")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

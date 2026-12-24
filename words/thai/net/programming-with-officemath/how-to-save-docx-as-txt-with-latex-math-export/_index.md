@@ -22,10 +22,6 @@ title: วิธีบันทึก DOCX เป็น TXT พร้อมก�
 url: /th/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกไฟล์ DOCX เป็น TXT พร้อมการส่งออกสมการ LaTeX
 
 เคยสงสัย **วิธีบันทึกไฟล์ docx** เป็นข้อความธรรมดาโดยยังคงสมการอ่านได้หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องการเวอร์ชัน `.txt` ที่มีน้ำหนักเบาของเอกสาร Word สำหรับการควบคุมเวอร์ชันหรือการทำดัชนีการค้นหา  
@@ -189,8 +185,3 @@ class DocxToTxtConverter
 - สำรวจรูปแบบการส่งออกของ Aspose.Words อื่น ๆ (HTML, PDF) เพื่อดูว่าพวกมันจัดการรูปภาพและสไตล์อย่างไร  
 
 ปรับแต่งโค้ดของคุณ แบ่งปันเคล็ดลับในคอมเมนต์ และขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

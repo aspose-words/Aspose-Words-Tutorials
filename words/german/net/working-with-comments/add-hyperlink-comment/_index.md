@@ -81,23 +81,11 @@ og_description: Lernen Sie, wie man einen anklickbaren Link in einem Word‑Comm
 og_image_alt: Anleitung, die zeigt, wie man einem Word‑Dokument einen Kommentar mit einem anklickbaren Hyperlink hinzufügt und ihn mit Aspose.Words für .NET als PDF‑Annotation exportiert
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlink‑Comment hinzufügen und als PDF‑Annotation exportieren mit Aspose.Words für .NET
 In diesem Tutorial sehen Sie, wie man ein Word‑Dokument erstellt, einen Kommentar einfügt, der einen anklickbaren Hyperlink zu einer externen Website enthält, diesen Kommentar so konfiguriert, dass er als PDF‑Annotation angezeigt wird, das Dokument als PDF exportiert und die resultierende PDF‑Datei überprüft. Der Schritt‑für‑Schritt‑Code ermöglicht das Hinzufügen von reichhaltigen, link‑aktivierten Kommentaren und deren Erhalt beim Konvertieren in PDF, sodass interaktive Notizen leicht mit Lesern geteilt werden können.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -137,12 +125,3 @@ A: Ja – jeder `Comment`, den Sie einem Absatz hinzufügen, kann einen eigenen 
 
 **Q: Wie kann ich überprüfen, ob der Hyperlink im Kommentar nach der PDF‑Erstellung tatsächlich funktioniert?**  
 A: Öffnen Sie das erzeugte PDF, suchen Sie die Kommentar‑Annotation (in der Regel als Notiz‑Symbol angezeigt), klicken Sie darauf, um den Kommentartext anzuzeigen, und klicken Sie dann auf den blauen unterstrichenen Link; er sollte die Ziel‑URL in einem Webbrowser öffnen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

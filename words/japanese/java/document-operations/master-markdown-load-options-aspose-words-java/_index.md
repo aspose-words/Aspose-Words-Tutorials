@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java の Markdown 読み込みオプションをマスターする
 
 Aspose.Words for Java のパワーを活用して、Markdown ドキュメントを効果的に管理する方法を学びましょう。このガイドでは、プロジェクトで空行を保持し、下線付きの書式を認識する方法を説明します。
@@ -187,13 +180,3 @@ A5: ライセンス ファイルがコード内で正しく参照されている
 - **サポート**： [Aspose フォーラムのヘルプ](https://forum.aspose.com/c/words/10)
 
 これらの情報とリソースを活用することで、Markdown から Word に変換するプロジェクトで Aspose.Words for Java を活用する準備が整いました。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

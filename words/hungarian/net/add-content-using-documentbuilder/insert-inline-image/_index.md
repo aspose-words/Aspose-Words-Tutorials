@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott kép beszúrása Word-dokumentumba
 
 ## Bevezetés
@@ -91,14 +85,3 @@ Igen, a dokumentumszerkesztő kurzorpozíciójával megadhatja egy beágyazott k
 
 ### Beágyazhatok képeket URL-ekből egy Word-dokumentumba az Aspose.Words for .NET használatával?
 Igen, letölthet képeket URL-ekből .NET könyvtárak segítségével, majd beillesztheti azokat egy Word-dokumentumba az Aspose.Words for .NET segítségével.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

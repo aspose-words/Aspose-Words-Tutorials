@@ -53,10 +53,6 @@ title: Python'da Dikdörtgen Şekil Oluşturma – Tam Aspose.Words Rehberi
 url: /tr/python/images-shapes/create-rectangle-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Dikdörtgen Şekli Oluşturma – Tam Aspose.Words Rehberi
 
 Word belgesinde **dikdörtgen şekil** oluşturmayı hiç merak ettiniz mi? Belki kalın bir açıklama kutusuna, bir diyagram için görsel bir işarete ya da sadece rapor için şık bir dikdörtgene ihtiyacınız var. Hangi durumda olursanız olun, doğru yerdesiniz. Bu öğreticide, dikdörtgeni eklemek, hafif bir gölge eklemek, gölge açısını ayarlamak ve sonunda **belgeyi PDF olarak kaydetmek** sürecini adım adım inceleyeceğiz.
@@ -257,15 +253,8 @@ Denediğiniz bir varyasyon var mı? Yorumlarda paylaşın ya da aklınıza takı
 
 ![Rectangle shape with shadow – example of create rectangle shape in Python](/images/rectangle-shadow.png)
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

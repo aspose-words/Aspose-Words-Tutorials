@@ -23,10 +23,6 @@ title: Crea cartella C# – Converti Word in Markdown e estrai immagini
 url: /it/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cartella C# – Converti Word in Markdown ed estrai immagini
 
 Hai mai dovuto **creare cartella C#** mentre trasformavi un documento Word in markdown ed estraevi ogni immagine? Non sei l’unico a grattarsi la testa per questo. In molti pipeline di automazione ti ritrovi a gestire compiti di file system, conversione di formati e manipolazione di dati binari—tutto in un unico passo.  
@@ -264,8 +260,3 @@ Apri il markdown in qualsiasi visualizzatore (VS Code, GitHub o un generatore 
 | Domanda | Risposta |
 |----------|----------|
 | **E se la cartella di destinazione contiene già dei file?** | `Directory.CreateDirectory` non sovrascrive. Se ti serve un’esecuzione pulita, elimina… |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

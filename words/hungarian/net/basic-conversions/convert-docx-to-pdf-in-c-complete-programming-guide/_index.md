@@ -24,10 +24,6 @@ title: DOCX konvertálása PDF-re C#‑ban – Teljes programozási útmutató
 url: /hu/net/basic-conversions/convert-docx-to-pdf-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása PDF-be C#-ban – Teljes programozási útmutató
 
 Valaha szükséged volt **DOCX PDF‑be konvertálásra** egy C# alkalmazásban, de nem tudtad, hol kezdj? Nem vagy egyedül. Sok fejlesztő akad el, amikor rájön, hogy a Word egyszerű „Mentés PDF‑ként” gombja nem fordítható le kóddá. A jó hír? Néhány sor Aspose.Words (vagy bármely hasonló könyvtár) használatával automatizálhatod az egész folyamatot, megtarthatod a lebegő alakzatokat beágyazottként, és még PDF/UA‑2 megfelelőséget is elérhetsz izzadás nélkül.
@@ -210,8 +206,3 @@ Boldog kódolást, és legyenek a PDF‑eid mindig megfelelők!
 --- 
 
 ![Convert DOCX to PDF example output](convert-docx-to-pdf-output.png "Convert DOCX to PDF example output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

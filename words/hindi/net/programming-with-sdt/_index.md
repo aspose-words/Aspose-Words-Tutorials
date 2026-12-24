@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एसडीटी के साथ शब्द प्रसंस्करण
 
 Aspose.Words for .NET ट्यूटोरियल आपको लाइब्रेरी की विशेषताओं को गहराई से जानने और संरचित सामग्री नियंत्रण (SDT) का उपयोग करके Word में संरचित सामग्री के साथ प्रोग्राम करना सीखने देते हैं। ये चरण-दर-चरण ट्यूटोरियल आपको अपने Word दस्तावेज़ों में SDT नियंत्रणों से डेटा बनाने, हेरफेर करने और निकालने के लिए आवश्यक चरणों के माध्यम से चलते हैं।
@@ -44,13 +38,3 @@ Aspose.Words for .NET ट्यूटोरियल आपको लाइब�
 | [C# में नया Word दस्तावेज़ बनाएं और सामग्री नियंत्रण सम्मिलित करें](./create-new-word-document-and-insert-content-control-in-c/) | C# कोड के साथ नया Word फ़ाइल बनाकर उसमें कंटेंट कंट्रोल जोड़ना सीखें। |
 | [C# में कंटेंट कंट्रोल के साथ वर्ड दस्तावेज़ बनाना](./how-to-create-word-document-with-content-controls-in-c/) | C# में कंटेंट कंट्रोल के साथ वर्ड दस्तावेज़ बनाने की प्रक्रिया सीखें। |
 | [C# में Aspose.Words का उपयोग करके प्लेन‑टेक्स्ट कंट्रोल के साथ वर्ड दस्तावेज़ बनाएं](./create-word-document-with-a-plain-text-control-in-c-using-as/) |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

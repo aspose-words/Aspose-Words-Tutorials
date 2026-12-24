@@ -22,10 +22,6 @@ title: حفظ المستند كملف TXT – تصدير معادلات Word إ�
 url: /ar/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف TXT – تصدير معادلات Word إلى LaTeX باستخدام Aspose.Words
 
 هل احتجت يومًا إلى **حفظ المستند كملف txt** لكنك كنت قلقًا من أن تتحول معادلات Office Math إلى فوضى غير مقروءة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون *تحويل Word إلى txt* مع الحفاظ على قابلية قراءة المعادلات. الخبر السار؟ مع Aspose.Words for Python يمكنك تصدير تلك المعادلات كـ LaTeX نظيف، مما يجعل ملف النص الناتج صديقًا للبشر وجاهزًا للمعالجة الإضافية.
@@ -196,8 +192,3 @@ if __name__ == "__main__":
 ![Saving a Word document as a TXT file with LaTeX math export](https://example.com/images/save-doc-txt-latex.png "Image showing the output.txt file with LaTeX equations after conversion – save document as txt")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

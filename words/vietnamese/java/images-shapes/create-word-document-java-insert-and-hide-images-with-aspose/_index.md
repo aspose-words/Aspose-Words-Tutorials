@@ -70,10 +70,6 @@ title: Tạo tài liệu Word bằng Java – Chèn và ẩn hình ảnh với A
 url: /vi/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Word Document Java – Chèn và Ẩn Hình ảnh với Aspose.Words
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create Word document java** dự án cần nhúng logo nhưng lại giữ nó ẩn đối với người đọc? Bạn không đơn độc. Cho dù bạn đang tạo hợp đồng, báo cáo, hay thư mail‑merge, khả năng **insert image into docx** và sau đó **hide image in word** có thể thực sự cứu cánh.
@@ -277,7 +273,6 @@ Hãy thoải mái thử nghiệm, điều chỉnh đoạn mã cho trường hợ
 
 ![Sơ đồ minh họa quy trình tạo tài liệu Word, chèn hình ảnh, ẩn nó và lưu tệp](image.png)
 
-
 ## What Should You Learn Next?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -285,8 +280,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

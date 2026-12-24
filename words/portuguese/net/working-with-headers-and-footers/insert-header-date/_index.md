@@ -63,23 +63,11 @@ og_description: Guia passo a passo para incorporar um campo de data ao vivo no s
 og_image_alt: Captura de tela mostrando como inserir um campo DATE dinâmico no cabeçalho de um documento Word usando Aspose.Words para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir Data Dinâmica no Cabeçalho de Documento Word Usando Aspose.Words para .NET
 Este tutorial demonstra como usar as classes Document e DocumentBuilder no Aspose.Words para .NET para inserir um campo DATE dinâmico no cabeçalho principal de um documento Word. O campo adicionado atualiza automaticamente para a data atual sempre que o documento é aberto, garantindo que seu cabeçalho reflita sempre a data mais recente. Siga o código passo a passo para adicionar o campo e salvar o arquivo atualizado.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: Substitua `HeaderFooterType.HeaderPrimary` por `HeaderFooterType.HeaderFirst`
 
 **Q: O campo DATE atualiza automaticamente quando o documento é aberto posteriormente?**  
 A: O campo é inserido apenas com o switch `\\@`, que indica ao Word para exibir a data atual sempre que o campo for atualizado (por exemplo, ao abrir o arquivo ou ao pressionar Ctrl+Alt+F9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

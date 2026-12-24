@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्ट्रीम का उपयोग करके ओले ऑब्जेक्ट को आइकन के रूप में डालें
 
 ## परिचय
@@ -105,14 +99,3 @@ doc.Save(dataDir + "WorkingWithOleObjectsAndActiveX.InsertOleObjectAsIconUsingSt
 
 ### क्या एम्बेडेड ऑब्जेक्ट को एम्बेड करने के बजाय लिंक करना संभव है?
 हां, Aspose.Words आपको लिंक किए गए OLE ऑब्जेक्ट्स को सम्मिलित करने की अनुमति देता है, जो फ़ाइल की सामग्री को एम्बेड किए बिना उसे संदर्भित करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

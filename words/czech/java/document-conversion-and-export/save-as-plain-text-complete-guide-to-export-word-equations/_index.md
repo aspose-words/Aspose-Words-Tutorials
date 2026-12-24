@@ -48,10 +48,6 @@ title: Uložit jako prostý text – Kompletní průvodce exportem rovnic ve Wor
 url: /cs/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit jako prostý text – Full‑Stack tutoriál pro konverzi DOCX s rovnicemi
 
 Už jste někdy potřebovali **uložit jako prostý text**, ale váš soubor Word obsahuje matematické vzorce, které se po převodu rozpadnou? Nejste v tom sami. Ať už archivujete vědecké články, naplňujete vyhledávací index, nebo jen potřebujete odlehčenou verzi smlouvy, výzvou je zachovat objekty OfficeMath čitelné po konverzi.
@@ -218,8 +214,3 @@ Co dál? Zkuste přidat rozhraní příkazové řádky, aby uživatelé mohli na
 - [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

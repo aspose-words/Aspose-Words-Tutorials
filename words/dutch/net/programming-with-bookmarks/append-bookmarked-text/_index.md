@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzertekst toevoegen in Word-document
 
 ## Invoering
@@ -130,14 +124,3 @@ Ja, u kunt de tekst aan elke positie toevoegen door naar het gewenste knooppunt 
 
 ### Wat moet ik doen als ik tekst uit een bladwijzer aan een nieuwe sectie wil toevoegen?
 kunt een nieuwe sectie in het doeldocument maken en de tekst daar toevoegen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: relativní cesta k obrázku v markdownu – převod Wordu do Markdownu
 url: /cs/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # relativní cesta k obrázku v markdown – Převod Wordu do markdown
 
 Už jste někdy potřebovali **relativní cestu k obrázku v markdown** při **převodu Wordu do markdown**? Nejste v tom sami. Většina vývojářů narazí na problém, když vygenerovaný Markdown odkazuje na obrázky v jedné složce, čímž se naruší struktura relativních odkazů, kterou očekáváte u statického webu nebo v repozitáři GitHub.
@@ -200,8 +196,3 @@ Nyní máte plně funkční C# program, který **převádí Word do markdown**, 
 Další kroky? Zkuste nasadit vygenerovaný markdown do generátoru statických stránek jako Hugo nebo Jekyll, nebo experimentujte s callbackem a vkládejte obrázky přímo jako Base64 řetězce. Pokud narazíte na okrajové případy — např. SVG obrázky nebo neobvykle velké soubory — vrátíte se k tabulce „Common pitfalls“; malá úprava obvykle problém vyřeší.
 
 Šťastné kódování a ať vaše markdown vždy ukazuje na správnou složku!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

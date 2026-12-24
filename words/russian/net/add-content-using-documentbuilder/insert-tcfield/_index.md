@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить TCField в документ Word
 
 ## Введение
@@ -110,15 +104,3 @@ Aspose.Words в первую очередь поддерживает языки 
 ### 5. Как я могу получить поддержку, если у меня возникнут проблемы?
 
 Если у вас возникнут какие-либо проблемы, вы можете получить поддержку от [Форум поддержки Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

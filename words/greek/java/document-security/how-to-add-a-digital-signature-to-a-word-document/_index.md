@@ -59,10 +59,6 @@ title: Πώς να προσθέσετε ψηφιακή υπογραφή σε έ�
 url: /el/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε μια ψηφιακή υπογραφή σε ένα έγγραφο Word
 
 Αν χρειάζεστε μια ψηφιακή υπογραφή word για σύμβαση, αναφορά ή οποιοδήποτε επίσημο έγγραφο, αυτός ο οδηγός σας καθοδηγεί βήμα‑βήμα στη διαδικασία. Θα μάθετε πώς να υπογράψετε ένα αρχείο Word με ένα πιστοποιητικό, να διαμορφώσετε τις επιλογές XAdES‑EPES και να αποθηκεύσετε το υπογεγραμμένο έγγραφο χωρίς να αφήσετε το έργο σας σε Java.
@@ -209,8 +205,3 @@ signatureOptions.setXmlDsigLevel(XmlDsigLevel.XADES_T);
 - [Ανίχνευση ψηφιακής υπογραφής σε έγγραφο Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Επαλήθευση ψηφιακής υπογραφής με Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Διαχείριση ψηφιακής υπογραφής Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

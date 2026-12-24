@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm và thay thế văn bản trong Aspose.Words cho Java
-
 
 ## Giới thiệu về Tìm và Thay thế Văn bản trong Aspose.Words cho Java
 
@@ -364,14 +357,3 @@ Có, bạn có thể thay thế văn bản bên trong tiêu đề và chân tran
 ### Tùy chọn UseLegacyOrder có tác dụng gì?
 
 Các `UseLegacyOrder` tùy chọn trong `FindReplaceOptions` cho phép bạn sử dụng thứ tự cũ khi thực hiện các thao tác tìm và thay thế. Điều này có thể hữu ích trong một số trường hợp nhất định khi mong muốn hành vi thứ tự cũ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

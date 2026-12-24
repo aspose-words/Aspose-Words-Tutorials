@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java를 활용한 문서 보안 및 최적화 마스터링
 
 ## 소개
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## 실제 응용 프로그램
 1. **기밀 보고서의 안전한 공유:** 암호 보호를 사용하여 권한이 있는 직원만 민감한 비즈니스 보고서에 접근할 수 있도록 하세요.
 2. **협업 편집 워크플로:** 팀 설정에서 원활한 문서 검토 및 승인을 위해 라우팅 슬립 데이터를 보존합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: วิธีแปลงไฟล์ docx เป็น txt และส�
 url: /th/python/document-conversion/how-to-convert-docx-to-txt-and-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง docx เป็น txt และส่งออกสมการเป็น LaTeX
 
 หากคุณต้องการ **แปลง docx เป็น txt** และเก็บสมการทุกอันในรูปแบบ LaTeX คำแนะนำนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เรียนรู้วิธี **ดึงข้อความจาก Word** ตั้งค่าตัวเลือกการบันทึก และสุดท้าย **บันทึก Word เป็น txt** พร้อมกับมาร์กอัป LaTeX ที่สะอาด
@@ -205,8 +201,3 @@ if __name__ == "__main__":
 - [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [save docx as txt – Complete Guide to Export Word Equations](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

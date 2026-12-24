@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tanda Tangan Digital ke PDF menggunakan Pemegang Sertifikat
 
 ## Perkenalan
@@ -103,14 +97,3 @@ Aspose.Words untuk .NET adalah produk komersial, tetapi Anda dapat mengunduh uji
 
 ### Dapatkah saya menggunakan Aspose.Words untuk .NET untuk menandatangani jenis dokumen lain?
 Ya, Aspose.Words untuk .NET dapat digunakan untuk menandatangani berbagai jenis dokumen, tidak hanya PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

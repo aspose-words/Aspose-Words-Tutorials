@@ -36,10 +36,6 @@ title: Πώς να αποσπάσετε ένα τμήμα σε γράφημα τ
 url: /el/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτοξεύσετε τμήμα σε γράφημα Word και να προσαρμόσετε την εμφάνισή του
 
 Αν χρειάζεστε **how to explode slice** σε ένα γράφημα Word, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Είτε ετοιμάζετε μια παρουσίαση πωλήσεων είτε μια οικονομική αναφορά, η εκτόξευση ενός τμήματος πίτας ή η προσαρμογή της τρύπας του doughnut μπορεί να κάνει τα πιο σημαντικά δεδομένα να ξεχωρίζουν. Στις επόμενες ενότητες θα μάθετε επίσης πώς να **modify chart in Word**, **explode pie chart slice**, **change doughnut chart size**, και **customize pie chart word** έγγραφα χρησιμοποιώντας το Aspose.Words for Java.
@@ -222,8 +218,3 @@ public class ChartExploder {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Insert Bubble Chart In Word Document](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

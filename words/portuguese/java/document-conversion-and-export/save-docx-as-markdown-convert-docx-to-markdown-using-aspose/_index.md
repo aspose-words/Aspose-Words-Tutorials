@@ -30,10 +30,6 @@ title: 'Salvar docx como markdown: Converter docx para markdown usando Aspose.Wo
 url: /pt/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar docx como markdown – Guia Java Completo
 
 Já precisou **salvar docx como markdown** mas não tinha certeza de qual biblioteca poderia fazer isso sem remover os parágrafos vazios? Você não está sozinho. Em muitas pipelines de documentação, converter arquivos Word para Markdown mantendo o espaçamento visual intacto é um ponto doloroso diário. Felizmente, com algumas linhas de código Java você pode **converter docx para markdown**, preservar linhas em branco e exportar Word para Markdown em uma única operação limpa.  
@@ -212,8 +208,3 @@ Se tudo estiver configurado corretamente, você verá a mensagem de confirmaçã
 
 - [Como Exportar LaTeX do Word: Converter DOCX para Markdown & Salvar como PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Converter docx para markdown – Exportar Equações Matemáticas para LaTeX com Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

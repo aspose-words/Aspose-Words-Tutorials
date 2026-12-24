@@ -60,10 +60,6 @@ title: Aspose.Words का उपयोग करके Word दस्ताव�
 url: /hi/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके Word दस्तावेज़ में shapes को समूहित कैसे करें
 
 यदि आपको Word फ़ाइल में **how to group shapes** की आवश्यकता है, तो यह ट्यूटोरियल पूर्ण Java समाधान दिखाता है। आप देखेंगे कि **set shape size**, **insert image into document**, **add picture to group**, और **create rectangle shape** कैसे किया जाता है—सभी स्पष्ट व्याख्याओं और चलाने योग्य कोड उदाहरण के साथ।
@@ -231,8 +227,3 @@ public class GroupShapesDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

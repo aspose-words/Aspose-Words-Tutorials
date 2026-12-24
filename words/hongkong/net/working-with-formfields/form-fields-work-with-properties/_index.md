@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表單欄位與屬性配合使用
 
 ## 介紹
@@ -130,14 +124,3 @@ Aspose.Words for .NET 提供免費試用，但要獲得完整功能，您需要�
 
 ### 在哪裡可以找到 Aspose.Words for .NET 的文檔？
 您可以找到完整的文檔 [這裡](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

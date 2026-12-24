@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πίνακα με περιγράμματα
 
 ## Εισαγωγή
@@ -117,14 +111,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.BuildTableWithBorders.do
 
 ### Είναι απαραίτητο να καθαριστούν τα υπάρχοντα σύνορα πριν από τον καθορισμό νέων;
 Αν και δεν είναι υποχρεωτικό, η εκκαθάριση των υπαρχόντων περιγραμμάτων πριν από τον ορισμό νέων διασφαλίζει ότι οι νέες ρυθμίσεις περιγραμμάτων εφαρμόζονται χωρίς καμία παρέμβαση από προηγούμενα στυλ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF 二值化的曝光阈值控制
 
 ## 介绍
@@ -107,15 +101,3 @@ Aspose.Words for .NET 是一个商业库，但您可以获得免费试用版或�
 
 ### 在哪里可以找到更多文档？
 您可以在以下位置找到有关 Aspose.Words for .NET 的全面文档 [Aspose 网站](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

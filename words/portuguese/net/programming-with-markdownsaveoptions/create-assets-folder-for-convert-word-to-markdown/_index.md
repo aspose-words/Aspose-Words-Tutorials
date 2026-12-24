@@ -32,10 +32,6 @@ title: Criar pasta de ativos para converter Word em Markdown
 url: /pt/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Assets para Converter Word para Markdown
 
 Já precisou **criar pasta de assets** ao **converter Word para Markdown**? Se você está extraindo imagens de um DOCX, configurar essa pasta corretamente é o primeiro passo para uma conversão suave.  
@@ -226,13 +222,7 @@ Pronto para o próximo passo? Tente personalizar o callback para renomear imagen
 
 Se você encontrar algum problema ou tiver ideias de melhoria, deixe um comentário abaixo
 
-
 ## Tutoriais Relacionados
 
 - [Salvar Imagens do Word – Converter Word para Markdown com Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Converter Word para Markdown em C# – Guia Completo com Extração de Imagens](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

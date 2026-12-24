@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniques de fractionnement et d'extraction de documents
-
 
 Dans le monde de la manipulation et de l'extraction de documents, Aspose.Words pour Java s'impose comme un outil puissant. Ce guide complet vous guidera à travers les étapes essentielles du fractionnement et de l'extraction de documents avec Aspose.Words pour Java. Que vous soyez un développeur expérimenté ou que vous débutiez avec cette bibliothèque, ce guide étape par étape, accompagné d'exemples de code source, vous aidera à maîtriser l'art de la manipulation de documents.
 
@@ -138,14 +131,3 @@ Oui, Aspose.Words pour Java est disponible pour un usage personnel et commercial
 ### Où puis-je accéder à davantage de tutoriels et de ressources Aspose.Words pour Java ?
 
 Pour des tutoriels et des ressources supplémentaires, visitez la documentation Aspose : [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

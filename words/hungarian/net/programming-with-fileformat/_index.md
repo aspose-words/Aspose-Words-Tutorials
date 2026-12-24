@@ -7,12 +7,6 @@
 "weight": 1610
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés fájlformátummal
 
 Az Aspose.Words for .NET szövegszerkesztéssel és fájlformátummal kapcsolatos oktatóanyagai átfogó forrást kínálnak a fejlesztőknek, akik különböző fájlformátumokkal szeretnének dolgozni alkalmazásaikban. Az oktatóanyagok a szövegszerkesztés és a fájlformátumok különböző aspektusait fedik le, beleértve a Word-dokumentumok olvasását, írását, konvertálását és kezelését.
@@ -27,13 +21,3 @@ Akár jelentéseket kell generálnod, akár egyéni dokumentumokat kell létreho
 | [Dokumentumfájl formátumának észlelése](./detect-file-format/) | Tanulja meg, hogyan ismerheti fel a dokumentumfájl-formátumokat az Aspose.Words for .NET segítségével ezzel az átfogó, lépésről lépésre szóló útmutatóval. |
 | [Digitális aláírás észlelése Word dokumentumban](./detect-document-signatures/) | Tanulja meg, hogyan észlelheti a digitális aláírásokat Word-dokumentumokban az Aspose.Words for .NET segítségével lépésről lépésre bemutató útmutatónkkal. |
 | [Titkosított Word-dokumentum ellenőrzése](./verify-encrypted-document/) | Tanulja meg, hogyan ellenőrizheti egy Word-dokumentum titkosítási állapotát az Aspose.Words for .NET használatával ebből a lépésenkénti útmutatóból. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

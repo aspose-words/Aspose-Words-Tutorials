@@ -56,10 +56,6 @@ title: สรุปเอกสาร Word ด้วย C# – คู่มื�
 url: /th/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สรุปเอกสาร Word ด้วย C# – คู่มือขั้นตอนโดยใช้ AI
 
 หากคุณต้องการ **สรุปเอกสาร Word** อย่างโปรแกรมมิ่ง คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เรียนรู้วิธี **โหลดไฟล์ docx**, เรียกใช้ **ฟีเจอร์สรุป AI**, และสร้าง **สรุป Word อย่างรวดเร็ว** ที่คุณสามารถแสดงหรือบันทึกได้
@@ -288,8 +284,3 @@ dotnet run
 - [โหลดด้วยการเข้ารหัสในเอกสาร Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [โหลดไฟล์เข้ารหัสในเอกสาร Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [ใช้โฟลเดอร์ชั่วคราวในเอกสาร Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

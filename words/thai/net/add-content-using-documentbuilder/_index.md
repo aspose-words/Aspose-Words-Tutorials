@@ -7,26 +7,13 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเนื้อหาโดยใช้ DocumentBuilder
-
 
 การเพิ่มเนื้อหาโดยใช้ DocumentBuilder เป็นทรัพยากรที่ครอบคลุมซึ่งแนะนำคุณตลอดกระบวนการเพิ่มเนื้อหาลงในเอกสาร Word ของคุณโดยใช้คลาส DocumentBuilder จากไลบรารี Aspose.Words สำหรับ .NET บทช่วยสอนแบบทีละขั้นตอนจะให้คำแนะนำแบบทีละขั้นตอน ตัวอย่างโค้ดที่ครอบคลุม และคำอธิบายแบบทีละขั้นตอนเกี่ยวกับการสร้างย่อหน้า การแทรกข้อความ การจัดรูปแบบข้อความ การเพิ่มรูปภาพ ตาราง และอื่นๆ นอกจากนี้ ทรัพยากรนี้ยังจำเป็นสำหรับนักพัฒนาที่ต้องการทำให้การสร้างเอกสาร Word เป็นแบบอัตโนมัติโดยใช้ Aspose.Words สำหรับ .NET และเพิ่มเนื้อหาที่กำหนดเองได้อย่างง่ายดายเพื่อตอบสนองความต้องการเฉพาะของพวกเขา
 
  ## บทช่วยสอน
 | ชื่อเรื่อง | คำอธิบาย |
 -
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="แทรกรูปร่างเส้นกั้นแนวนอนในเอกสาร Word ด้วย Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="แทรก HTML ที่จัดแนวลงในเอกสาร Word ด้วย Aspose.Words for .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 - [สร้างเอกสาร Word ใหม่](./create-new-document/) เรียนรู้วิธีสร้างเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET คำแนะนำทีละขั้นตอนนี้จะแนะนำคุณตลอดกระบวนการ ทำให้การสร้างเอกสารอัตโนมัติเป็นเรื่องง่าย -
 | [เครื่องมือสร้างเอกสาร เพิ่มบุ๊กมาร์กในเอกสาร Word](./document-builder-insert-bookmark/) | เรียนรู้วิธีแทรกบุ๊กมาร์กในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ด้วยคู่มือทีละขั้นตอนโดยละเอียดนี้ เหมาะอย่างยิ่งสำหรับการจัดการเอกสารอัตโนมัติ -
@@ -52,14 +39,3 @@
 | [ย้ายไปยังเซลล์ตารางในเอกสาร Word](./move-to-table-cell/) | เรียนรู้วิธีการย้ายไปยังเซลล์ตารางในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET พร้อมคู่มือทีละขั้นตอนที่ครอบคลุมนี้ เหมาะสำหรับนักพัฒนา -
 | [ย้ายไปที่คั่นหน้าสิ้นสุดในเอกสาร Word](./move-to-bookmark-end/) | เรียนรู้วิธีการย้ายไปยังตำแหน่งบุ๊กมาร์กในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนโดยละเอียดของเราเพื่อการจัดการเอกสารอย่างแม่นยำ -
 | [ย้ายไปผสานเขตข้อมูลในเอกสาร Word](./move-to-merge-field/) เรียนรู้วิธีการย้ายไปยังฟิลด์ผสานในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET พร้อมคู่มือทีละขั้นตอนที่ครอบคลุมของเรา เหมาะสำหรับนักพัฒนา .NET |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

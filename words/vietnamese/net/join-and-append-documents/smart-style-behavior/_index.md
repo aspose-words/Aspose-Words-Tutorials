@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hành vi phong cách thông minh
 
 ## Giới thiệu
@@ -138,15 +132,3 @@ Hướng dẫn này dành riêng cho tài liệu Word (.docx). Đối với các
 
 ### Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?
 Đối với bất kỳ vấn đề nào, hãy truy cập [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

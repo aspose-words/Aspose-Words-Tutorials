@@ -53,10 +53,6 @@ title: Aspose.Words का उपयोग करके LaTeX समीकरण
 url: /hi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके LaTeX समीकरणों के साथ docx को markdown में परिवर्तित करें
 
 यदि आपको **docx को markdown में परिवर्तित** करना है और गणित को पूरी तरह से सही दिखाना है, तो आप सही जगह पर आए हैं। Word में Office Math ऑब्जेक्ट्स अक्सर एक साधारण रूपांतरण के दौरान अपठनीय प्लेसहोल्डर में बदल जाते हैं, जिससे आपका Markdown आधा‑पूरा रह जाता है। इस ट्यूटोरियल में आप एक भरोसेमंद तरीका सीखेंगे **docx को markdown में परिवर्तित** करने का, जहाँ आप चुन सकते हैं कि समीकरण LaTeX बनें या साधारण टेक्स्ट, और यह सब एक ही Java प्रोग्राम के साथ।
@@ -315,8 +311,3 @@ A: `MarkdownSaveOptions` को `HtmlSaveOptions` से बदलें; पा
 - [Math Export के साथ Docx को Markdown में परिवर्तित करने का पूर्ण Java गाइड](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Java में Docx को Markdown के रूप में सहेजने का पूर्ण चरण‑दर‑चरण गाइड](/words/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
 - [Word से Markdown निर्यात करने का चरण‑दर‑चरण Java गाइड](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

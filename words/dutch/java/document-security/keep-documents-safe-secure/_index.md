@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe u uw documenten veilig en beveiligd houdt
-
 
 In dit digitale tijdperk, waar informatie cruciaal is, is het van het grootste belang om uw documenten veilig te houden. Of het nu gaat om persoonlijke bestanden, zakelijke documenten of vertrouwelijke gegevens, het is cruciaal om ze te beschermen tegen ongeautoriseerde toegang en potentiële bedreigingen. In deze uitgebreide handleiding leiden we u door het proces van het beveiligen van uw documenten met Aspose.Words voor Java, een krachtige bibliotheek voor tekstverwerking en documentbewerking.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. Beveiligde documenten converteren naar andere formaten
 
 Met Aspose.Words voor Java kunt u uw beveiligde documenten ook converteren naar verschillende formaten, zoals PDF of HTML:
@@ -200,13 +192,3 @@ Nee, Aspose.Words biedt geen functies voor wachtwoordherstel. Zorg ervoor dat u 
 
 ### Kan ik het uiterlijk van watermerken aanpassen?
 Ja, u kunt het uiterlijk van watermerken volledig aanpassen, inclusief tekst, lettertype, kleur, grootte en rotatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

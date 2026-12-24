@@ -35,10 +35,6 @@ title: Como inserir o controle Forms2Ole no Word usando C# e Aspose.Words
 url: /pt/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como inserir o controle Forms2Ole no Word usando C# e Aspose.Words
 
 Se você precisa **inserir o controle Forms2Ole no Word**, este tutorial mostra exatamente como fazer isso com C#. Seja construindo um modelo preenchível ou automatizando a criação de formulários, a solução abaixo permite que você adicione um botão de comando programaticamente.
@@ -209,8 +205,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como inserir botão de comando OLE em um documento Word usando C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [como adicionar controle ActiveX no Word com Aspose.Words – guia passo a passo](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Adicionar botão de comando ao documento Word com Aspose.Words – Guia completo](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

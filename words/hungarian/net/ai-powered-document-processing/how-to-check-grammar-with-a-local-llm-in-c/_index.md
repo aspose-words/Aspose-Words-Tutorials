@@ -24,10 +24,6 @@ title: Hogyan ellenőrizhetjük a nyelvtant egy helyi LLM-mel C#-ban
 url: /hu/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetjük a nyelvtant egy helyi LLM-mel C#‑ban
 
 Gondolkodtál már **arról, hogyan ellenőrizheted a nyelvtant** egy Word‑dokumentumban anélkül, hogy a szöveget a felhőbe küldenéd? Nem vagy egyedül. Sok fejlesztő a saját, önállóan üzemeltetett modell adatvédelmét szeretné, miközben az AI‑alapú javaslatok előnyeit élvezi. Ebben az útmutatóban végigvezetünk egy egyedi LLM regisztrálásán, az Aspose.Words konfigurálásán, hogy használja azt, és végül **hogyan menthetjük el a javított** fájlokat – mindezt tisztán C#‑ban.
@@ -193,8 +189,3 @@ Ezekkel a kiegészítésekkel egy teljes körű „nyelvtan‑mint‑szolgáltat
 ---
 
 *Boldog kódolást! Ha elakadsz, írj egy megjegyzést alul – szívesen segítek a beállítás finomhangolásában.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

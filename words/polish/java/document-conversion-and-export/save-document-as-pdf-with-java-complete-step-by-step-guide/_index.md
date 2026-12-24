@@ -23,10 +23,6 @@ title: Zapisz dokument jako PDF w Javie – Kompletny przewodnik krok po kroku
 url: /pl/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument jako PDF w Javie – Kompletny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **zapisz dokument jako PDF** z aplikacji Java, ale nie wiedziałeś, którego wywołania API użyć? Nie jesteś sam; wielu programistów napotyka ten problem przy automatyzacji raportów, faktur czy dowolnego przepływu pracy opartego na Wordzie. Dobra wiadomość? Kilka linijek kodu pozwoli Ci **konwertować Word na PDF** natychmiast, a dodatkowo uzyskasz kontrolę nad tym, jak renderowane są pływające kształty.
@@ -210,8 +206,3 @@ Gotowy na kolejny wyzwanie? Spróbuj dodać znak wodny, zaszyfrować PDF lub po�
 ![Zapisz dokument jako PDF – przykład](https://example.com/images/save-document-as-pdf.png "Ilustracja zapisywania pliku Word jako PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

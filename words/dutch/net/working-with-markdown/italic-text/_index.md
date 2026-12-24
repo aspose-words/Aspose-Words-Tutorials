@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cursieve tekst
 
 ## Invoering
@@ -97,14 +91,3 @@ Absoluut! Gebruik dezelfde `DocumentBuilder` technieken om tekst in tabellen of 
 
 ### Wat als ik cursieve tekst in een specifieke lettergrootte of kleur wil weergeven?
 U kunt extra eigenschappen instellen, zoals: `builder.Font.Size = 14;` of `builder.Font.Color = Color.Red;` om het uiterlijk van de tekst verder aan te passen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

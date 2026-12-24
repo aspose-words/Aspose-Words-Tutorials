@@ -22,10 +22,6 @@ title: 'تكرار تحذيرات المستند: اكتشاف الخطوط ال
 url: /ar/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكرار تحذيرات المستند – اكتشاف الخطوط المفقودة في Java
 
 في أي مرة احتجت إلى **تكرار تحذيرات المستند** عند فتح ملف Word وتساءلت عن الخطوط المفقودة؟ لست وحدك. يمكن أن تتسبب الخطوط المفقودة في تشويه مظهر التقرير، وبدون وسيلة لاكتشافها قد تقوم بإرسال مستند لا يشبه الأصل على الإطلاق.  
@@ -148,8 +144,3 @@ Substituted with: Liberation Sans
 بعد ذلك، قد ترغب في استكشاف كيفية **تحميل مستند word** بمصادر خطوط مخصصة (مثلاً إضافة مجلد يحتوي على خطوط الشركة) أو كيفية تضمين الخطوط المفقودة مباشرةً في الملف للحفاظ على التخطيط عبر الأجهزة. كلا الموضوعين يبنيان بشكل طبيعي على ما غطيناه هنا.
 
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا تبدو كما تريد بالضبط!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

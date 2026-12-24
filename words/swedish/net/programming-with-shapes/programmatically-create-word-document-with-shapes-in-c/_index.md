@@ -47,10 +47,6 @@ title: Skapa Word-dokument med former programatiskt i C#
 url: /sv/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument programatiskt med former i C#
 
 Om du behöver **programatiskt skapa ett Word-dokument** som innehåller anpassade grafik, visar den här guiden hur du gör det med Aspose.Words för .NET. Du kommer att lära dig att infoga en rektangel, lägga till ytterligare former, gruppera dem och slutligen skriva formerna till Word—allt i några få rader C#.
@@ -172,8 +168,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Word-dokument – Infoga rektangel och skugga i C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Skapa Word-dokument programatiskt och gruppera former i C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programatiskt skapa ett Word-dokument med en gruppform](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

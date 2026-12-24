@@ -56,10 +56,6 @@ title: Cara menyisipkan gambar dalam markdown saat mengonversi docx
 url: /id/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan gambar dalam markdown saat mengonversi docx
 
 Pernah bertanya-tanya **cara menyisipkan gambar** dalam file Markdown yang berasal dari dokumen Word? Anda tidak sendirian. Kebanyakan pengembang mengalami masalah ketika konversi menghilangkan gambar atau menyimpannya dengan cara yang merusak tata letak akhir.  
@@ -290,11 +286,3 @@ J: Ya. Aspose.Words for Java bersifat platform‑agnostik dan berjalan di mana s
 - [Save Word Images Convert Docx To Markdown With Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Upload Images To CDN While Converting Docx To Markdown Full](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Convert Docx To Markdown Complete Java Guide](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

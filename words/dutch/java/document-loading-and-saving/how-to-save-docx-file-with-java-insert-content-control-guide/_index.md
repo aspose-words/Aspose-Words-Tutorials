@@ -56,10 +56,6 @@ title: Hoe een DOCX‑bestand op te slaan met Java – Gids voor het invoegen va
 url: /nl/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een DOCX‑bestand opslaan met Java – Inhoudsbesturingselement‑gids
 
 Het opslaan van een docx‑bestand is een veelvoorkomend obstakel voor Java‑ontwikkelaars die Word‑documenten on‑the‑fly moeten genereren. Als je je ook afvraagt **hoe je een inhoudsbesturingselement toevoegt**, ben je hier op de juiste plek—deze tutorial leidt je door beide taken in één enkel, uitvoerbaar voorbeeld.
@@ -265,8 +261,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

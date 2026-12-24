@@ -22,15 +22,6 @@ title: Cách chèn hình ảnh vào Markdown từ DOCX
 url: /vi/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn hình ảnh trong Markdown từ DOCX
 
 Bạn đã bao giờ tự hỏi **cách chèn hình ảnh** khi chuyển một tệp Word thành tài liệu Markdown sạch sẽ chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi hình ảnh bị mất hoặc bị mờ sau quá trình chuyển đổi. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể giữ mọi hình ảnh sắc nét, xuất công thức dưới dạng LaTeX, và có được tệp `.md` sẵn sàng để xuất bản.
@@ -231,8 +222,3 @@ Nếu bạn muốn tiến xa hơn, hãy cân nhắc:
 Hãy thử, tinh chỉnh các tùy chọn, và để tài liệu Markdown của bạn trông thật chuyên nghiệp như các tệp Word gốc. Có câu hỏi hay trường hợp đặc biệt nào? Hãy để lại bình luận—chúc lập trình vui!  
 
 ![ví dụ cách chèn hình ảnh](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

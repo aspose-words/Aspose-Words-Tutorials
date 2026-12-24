@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten von Tabellen und Layouts in Dokumenten
-
 
 ## Einführung
 
@@ -129,14 +122,3 @@ Ausführliche Dokumentation und zusätzliche Ressourcen finden Sie in der Aspose
 ## Abschluss
 
 In diesem umfassenden Leitfaden haben wir die Grundlagen der Tabellen- und Layoutverwaltung in Dokumenten mit Aspose.Words für Java erkundet. Von der einfachen Tabellenerstellung bis zur erweiterten Layoutbearbeitung verfügen Sie nun über das Wissen und die Quellcodebeispiele, um Ihre Dokumentverarbeitung zu verbessern. Denken Sie daran, dass ein effektives Dokumentlayout für die Erstellung professioneller Dokumente unerlässlich ist, und Aspose.Words bietet Ihnen die Werkzeuge dafür.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

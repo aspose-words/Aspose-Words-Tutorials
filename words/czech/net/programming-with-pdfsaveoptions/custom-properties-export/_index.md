@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export uživatelských vlastností do dokumentu PDF
 
 ## Zavedení
@@ -95,15 +89,3 @@ Aspose.Words pro .NET podporuje export do různých formátů, včetně DOCX, HT
 
 ### Kde mohu získat podporu, pokud narazím na problémy?
 Pro podporu můžete navštívit [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8) o pomoc.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

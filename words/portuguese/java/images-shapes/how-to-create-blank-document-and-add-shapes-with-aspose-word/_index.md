@@ -37,10 +37,6 @@ title: Como criar um documento em branco e adicionar formas com Aspose.Words em 
 url: /pt/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar um documento em branco e adicionar formas com Aspose.Words em C#
 
 Se você precisa **criar um documento em branco** e preenchê‑lo com gráficos, este guia mostra exatamente como fazer. Você verá como **inserir uma forma retangular**, adicionar outros objetos de desenho e, em seguida, **agrupar várias formas** para que elas se comportem como uma única unidade.
@@ -188,8 +184,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

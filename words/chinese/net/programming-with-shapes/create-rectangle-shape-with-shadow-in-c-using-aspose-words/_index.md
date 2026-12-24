@@ -20,10 +20,6 @@ title: 使用 Aspose.Words 在 C# 中创建带阴影的矩形形状
 url: /zh/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 C# 中创建带阴影的矩形形状
 
 是否曾需要在 Word 文档中 **创建矩形形状**，但不确定如何为其添加细腻的投影？你并不孤单——许多开发者在首次接触文档自动化时都会遇到这个难题。在本指南中，我们将逐步演示如何使用 Aspose.Words **为形状添加阴影**，并在过程中回答 “**如何添加阴影**”、 “**如何创建矩形**” 和 “**如何设置阴影**” 等问题。
@@ -176,8 +172,3 @@ rounded.Shadow.Enabled = true; // shadow works the same way
 ---
 
 祝编码愉快！如果遇到任何问题，欢迎在下方留言或访问 Aspose.Words 论坛——社区会快速提供帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام ملحقات الويب في Aspose.Words للغة Java
-
 
 ## مقدمة لاستخدام ملحقات الويب في Aspose.Words لـ Java
 
@@ -112,14 +105,3 @@ for (TaskPane taskPaneInfo : doc.getWebExtensionTaskPanes())
 ### كيف يمكنني العثور على مزيد من المعلومات والموارد حول استخدام ملحقات الويب في Aspose.Words لـ Java؟
 
 للحصول على وثائق وموارد مفصلة حول استخدام ملحقات الويب في Aspose.Words لـ Java، يمكنك الرجوع إلى وثائق Aspose على [هنا](https://reference.aspose.com/words/java/)إنه يوفر معلومات مفصلة وأمثلة وإرشادات للعمل مع ملحقات الويب لتحسين وظائف مستندك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

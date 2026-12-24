@@ -8,12 +8,6 @@ url: /hu/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI és gépi tanulás integrációs oktatóanyagok az Aspose.Words Java-hoz
 
 Az **AI** integrálása a dokumentumfolyamatokba már nem futurisztikus koncepció—gyakorlati módja a termelékenység növelésének és *okos dokumentumfeldolgozó* megoldások létrehozásának. Ebben az útmutatóban megtanulja, **hogyan integrálja az AI-t** az Aspose.Words for Java-val, lehetővé téve olyan funkciókat, mint az AI‑alapú adatkinyerés, tartalomgenerálás, és akár a dokumentumok fordítása modern gépi‑tanulási modellekkel.
@@ -107,11 +101,3 @@ A: A legtöbb esetben a előre‑tréningezett modellek jól működnek. Ha nagy
 **Last Updated:** 2025-11-25  
 **Tested With:** Aspose.Words for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

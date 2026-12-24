@@ -41,10 +41,6 @@ title: Java에서 DocumentConfig 만들기 – Aspose.Words로 누락된 폰트 
 url: /ko/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 DocumentConfig 만들기 – Aspose.Words로 누락된 폰트 추적
 
 **Create DocumentConfig in Java**를 사용해 Word 문서를 로드할 때 발생하는 폰트 대체 경고를 모니터링합니다. DOCX를 열었을 때 일부 문자가 이상하게 보인 적이 있나요? 원본 폰트가 머신에 없어서 Aspose.Words가 조용히 대체했을 가능성이 높습니다. 이 튜토리얼에서는 **누락된 폰트를 추적**하는 방법을 정확히 보여드려서 다시는 뜻밖의 글리프에 놀라지 않도록 합니다.
@@ -226,8 +222,3 @@ Happy coding, and may your PDFs always render with the fonts you expect!
 - [Aspose.Words for Java에서 폰트 사용하기](/words/english/java/using-document-elements/using-fonts/)
 - [Aspose.Words Java에서 테마 색상 및 폰트 사용자 지정: 종합 가이드](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Aspose.Words for Java로 PDF 문서 만들기 | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

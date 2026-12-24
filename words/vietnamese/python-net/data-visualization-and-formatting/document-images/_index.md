@@ -7,12 +7,7 @@ weight: 11
 url: /vi/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tăng cường tác động của tài liệu với hình ảnh đa phương tiện
-
 
 ## Giới thiệu
 
@@ -168,9 +163,3 @@ Chắc chắn rồi! Aspose.Words có thể được tích hợp liền mạch v
 ### Làm sao tôi có thể đảm bảo kích thước tệp tài liệu của mình không quá lớn?
 
 Để quản lý kích thước tệp, hãy cân nhắc tối ưu hóa hình ảnh cho web và sử dụng cài đặt nén phù hợp khi lưu tài liệu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

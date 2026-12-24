@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединить документы Word
 
 ## Введение
@@ -120,14 +114,3 @@ Aspose.Words предоставляет различные режимы форм
 ### Могу ли я объединить другие форматы файлов с Aspose.Words для .NET?
 
 Да, Aspose.Words поддерживает объединение различных форматов файлов, включая DOCX, PDF и HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

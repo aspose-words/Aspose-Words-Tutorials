@@ -11,12 +11,6 @@ url: /zh/java/document-operations/doc-to-pdf-sharepoint-aspose-words-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 SharePoint 中使用 Aspose.Words for Java 将 Word 转换为 PDF
 
 ## 介绍
@@ -218,11 +212,3 @@ try {
 **最后更新：** 2026-02-14  
 **测试环境：** Aspose.Words 25.3 for Java  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

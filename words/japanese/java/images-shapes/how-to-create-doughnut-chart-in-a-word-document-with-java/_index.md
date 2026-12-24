@@ -32,10 +32,6 @@ title: JavaでWord文書にドーナツチャートを作成する方法
 url: /ja/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWord文書にドーナツチャートを作成する方法
 
 Wordファイル内に **ドーナツチャートを作成** したい場合、このチュートリアルでは完全に実行可能なソリューションを示します。**円グラフを挿入**し、ドーナツに変換し、**円グラフを回転**してバランスを調整し、**円グラフをフォーマット**してブランドに合わせる方法が分かります。最後には、レポートやダッシュボード、あるいは自動メール添付として使用できるプロフェッショナルなWord文書が完成します。
@@ -207,8 +203,3 @@ Document saved successfully.
 - [Aspose.Words for Java を使用した縦棒グラフの作成方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word 文書に縦棒グラフを挿入する](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Word 文書に散布図を挿入する](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

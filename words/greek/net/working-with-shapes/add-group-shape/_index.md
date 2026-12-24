@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σχήματος ομάδας σε έγγραφο του Word χρησιμοποιώντας το Aspose.Words
 
 Αυτό το σεμινάριο δείχνει πώς να δημιουργείτε και να διαχειρίζεστε σχήματα ομάδας σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για .NET. Με αυτήν την ισχυρή βιβλιοθήκη, μπορείτε να συνδυάσετε εύκολα πολλά σχήματα, όπως μια επεξήγηση περιγράμματος έμφασης και ένα κουμπί ενέργειας, σε ένα μόνο σχήμα ομάδας. Ο οδηγός καλύπτει κάθε βήμα, από την αρχικοποίηση του εγγράφου έως την προσθήκη σχημάτων, την προσαρμογή διαστάσεων και την εισαγωγή του σχήματος ομάδας στο αρχείο Word. Τέλος, το παράδειγμα αποθηκεύει το έγγραφο, δείχνοντας πώς να ενσωματώνετε απρόσκοπτα δυναμικά σχήματα σε έγγραφα Word για οπτικά ελκυστικά αποτελέσματα.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/add-group-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 
 1. Λήψη Aspose.Words για .NET:  
@@ -41,12 +29,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: options d’enregistrement PDF – Convertir DOCX en PDF en Java avec un 
 url: /fr/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # options d’enregistrement PDF – Convertir DOCX en PDF en Java
 
 Avez‑vous déjà eu besoin de **pdf save options** lorsque vous convertissez un fichier Word en PDF ? Peut‑être avez‑vous essayé une exportation rapide et remarqué que les champs de formulaire ont disparu ou que la transparence a disparu. C’est frustrant, surtout lorsque vous livrez un document prêt pour le client.  
@@ -198,8 +194,3 @@ N’hésitez pas à expérimenter — remplacez `setPreserveGraphicsState(fa
 ---
 
 *Bon codage ! Si ce guide vous a été utile, ajoutez une étoile au dépôt, partagez‑le avec un collègue, ou laissez un commentaire ci‑dessous.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

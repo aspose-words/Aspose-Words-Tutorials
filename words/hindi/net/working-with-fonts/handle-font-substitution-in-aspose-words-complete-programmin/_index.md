@@ -44,10 +44,6 @@ title: Aspose.Words में फ़ॉन्ट प्रतिस्थाप�
 url: /hi/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words में फ़ॉन्ट प्रतिस्थापन को संभालें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आप कभी सोचते थे कि **फ़ॉन्ट प्रतिस्थापन को कैसे संभालें** जब कोई Word दस्तावेज़ सर्वर पर स्थापित नहीं किए गए फ़ॉन्ट को संदर्भित करता है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—जैसे इनवॉइस जेनरेटर या स्वचालित रिपोर्ट सेवाएँ—में अनुपलब्ध फ़ॉन्ट्स चुपचाप फॉलबैक होते हैं जो लेआउट को बिगाड़ देते हैं।  
@@ -264,8 +260,3 @@ public class DocumentController : ControllerBase
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
 - [Aspose.Words में फ़ॉन्ट्स का पता कैसे लगाएँ – चेतावनियों और सेटिंग्स को संभालें](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

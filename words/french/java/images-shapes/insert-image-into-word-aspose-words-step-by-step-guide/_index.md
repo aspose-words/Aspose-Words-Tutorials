@@ -52,10 +52,6 @@ title: Insérer une image dans Word – Guide pas à pas d'Aspose.Words
 url: /fr/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une image dans Word – Guide pas à pas Aspose.Words
 
 Vous vous êtes déjà demandé **comment insérer une image dans Word** tout en gardant le fichier propre ? Peut-être avez‑vous besoin d’un logo qui doit rester caché à moins que quelqu’un ne le révèle explicitement. Dans ce tutoriel, nous allons vous montrer exactement cela — comment insérer une image dans un document Word puis masquer la forme afin qu’elle n’encombre pas la mise en page.  
@@ -204,8 +200,6 @@ Il suffit de définir `picture.setHidden(false)` puis de réenregistrer. Si vous
 
 Below is the complete, self‑contained Java class you can copy‑paste into any IDE. It includes all imports, error handling, and the verification step.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -213,8 +207,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Insérer une image en ligne dans un document Word](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Insérer une image flottante dans un document Word](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Insérer des formes dans des documents Word avec Aspose.Words pour .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

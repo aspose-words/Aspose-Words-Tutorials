@@ -35,10 +35,6 @@ title: Java에서 사각형 도형 삽입 – 도형 그룹화 및 위치 지정
 url: /ko/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 사각형 도형 삽입 – 도형 그룹화 및 위치 지정
 
 Java 코드를 작성하면서 Word 문서에 **insert rectangle shape** 를 삽입해야 했던 적이 있나요? 당신만 그런 것이 아닙니다—보고서, 청구서, 맞춤 템플릿을 만드는 개발자들은 언제나 이 문제에 직면합니다. 좋은 소식은 Aspose.Words for Java 몇 줄만으로 **insert rectangle shape**, **set shape size**, **position shape**, 그리고 **how to group shapes** 를 사용해 도형을 하나의 단위로 움직일 수 있다는 것입니다.
@@ -184,8 +180,3 @@ public class GroupedRectanglesDemo {
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

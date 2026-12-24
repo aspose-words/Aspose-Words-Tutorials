@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # राउंडट्रिप जानकारी निर्यात करें
 
 ## परिचय
@@ -91,14 +85,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.ExportRoundtripInformation.html",
 
 ### क्या Word दस्तावेज़ों को HTML में परिवर्तित करते समय स्वरूपण को संरक्षित करना संभव है?
 हां, HtmlSaveOptions में ExportRoundtripInformation गुण का उपयोग करके, आप रूपांतरण के दौरान सभी स्वरूपण को संरक्षित कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Words 콜백을 사용하여 사용자 정의 페이지 및 이미지 저장을 구현하는 방법
 
 ## 소개
@@ -316,13 +309,3 @@ public static class CustomCssSavingCallback implements ICssSavingCallback {
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/words/10)
 
 이 가이드를 따르면 Aspose.Words 콜백을 사용하여 Java 애플리케이션에서 사용자 정의 문서 저장 기능을 효과적으로 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

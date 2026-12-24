@@ -22,10 +22,6 @@ title: Hur man bäddar in bilder i Markdown från DOCX
 url: /sv/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in bilder i Markdown från DOCX
 
 Har du någonsin undrat **hur man bäddar in bilder** när du omvandlar en Word‑fil till ett rent Markdown‑dokument? Du är inte ensam—utvecklare stöter ständigt på problem när bilder försvinner eller blir suddiga efter konvertering. Den goda nyheten? Med några rader C# kan du behålla varje bild skarp, exportera matematik som LaTeX och få en färdig‑att‑publicera `.md`‑fil.
@@ -226,8 +222,3 @@ Om du är redo att gå vidare, överväg:
 Prova det, justera alternativen, och låt dina Markdown‑dokument se lika polerade ut som de ursprungliga Word‑filerna. Har du frågor eller ett udda kantfall? Lämna en kommentar—lycklig kodning!  
 
 ![how to embed images example](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

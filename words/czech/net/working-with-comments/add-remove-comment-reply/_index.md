@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat Odebrat komentář Odpovědět
 
 ## Zavedení
@@ -102,14 +96,3 @@ Ano, sekcemi dokumentu se můžete pohybovat a komentářům v každé sekci se 
 ### Podporuje Aspose.Words pro .NET i další funkce související s komentáři?
 
 Ano, Aspose.Words pro .NET poskytuje rozsáhlou podporu pro různé funkce související s komentáři, včetně přidávání nových komentářů, nastavení vlastností komentářů a dalších.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

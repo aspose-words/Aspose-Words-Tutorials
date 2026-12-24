@@ -51,10 +51,6 @@ title: Docx to markdown c# – คู่มือเต็มสำหรับ�
 url: /th/java/document-conversion-and-export/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx to markdown c# – คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา
 
 ## คำตอบอย่างรวดเร็ว
@@ -243,9 +239,3 @@ A: ตัวอย่างนี้ทดสอบกับ Aspose.Words 22.1
 - [บันทึกรูปภาพ Word แปลง Docx เป็น Markdown ด้วย Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [แปลง Docx เป็น Markdown ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [อัปโหลดรูปภาพไปยัง CDN ขณะแปลง Docx เป็น Markdown อย่างเต็มรูปแบบ](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

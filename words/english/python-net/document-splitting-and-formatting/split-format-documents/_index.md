@@ -7,13 +7,6 @@ weight: 10
 url: /python-net/document-splitting-and-formatting/split-format-documents/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efficient Document Splitting and Formatting Strategies
 
 In today's fast-paced digital world, managing and formatting documents efficiently is crucial for businesses and individuals alike. Aspose.Words for Python provides a powerful and versatile API that allows you to manipulate and format documents with ease. In this tutorial, we will walk you through step by step on how to efficiently split and format documents using Aspose.Words for Python. We will also provide you with source code examples for each step, ensuring that you have a practical understanding of the process.
@@ -108,14 +101,3 @@ Yes, you can remove a specific section from the document using the `sections.rem
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

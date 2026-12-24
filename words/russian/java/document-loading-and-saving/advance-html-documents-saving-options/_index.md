@@ -10,12 +10,6 @@ url: /ru/java/document-loading-and-saving/advance-html-documents-saving-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать HTML с помощью Aspose.Words Java: расширенные параметры
 
 В этом руководстве вы узнаете **как экспортировать HTML** из документов Word, используя Aspose.Words for Java. Независимо от того, нужно ли вам **сохранить Word как HTML** для публикации в вебе или **конвертировать Word в HTML** для последующей обработки, расширенные параметры сохранения предоставляют точный контроль над результатом. Мы пошагово рассмотрим каждый параметр, объясним, когда его использовать, и покажем реальные сценарии, где эти настройки имеют значение.
@@ -249,11 +243,3 @@ public void exportTextInputFormFieldAsText() throws Exception {
 **Последнее обновление:** 2025-12-19  
 **Тестировано с:** Aspose.Words for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

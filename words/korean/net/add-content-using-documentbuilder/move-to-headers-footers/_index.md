@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 머리글 바닥글로 이동
 
 ## 소개
@@ -125,15 +119,3 @@ Aspose.Words가 제공하는 표, 이미지 및 다양한 서식 옵션을 사�
 
 ### 더 많은 예제와 튜토리얼은 어디에서 볼 수 있나요?
 확인해 보세요 [선적 서류 비치](https://reference.aspose.com/words/net/) 그리고 [지원 포럼](https://forum.aspose.com/c/words/8) 더 많은 사례와 커뮤니티 지원을 원하시면 여기를 클릭하세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

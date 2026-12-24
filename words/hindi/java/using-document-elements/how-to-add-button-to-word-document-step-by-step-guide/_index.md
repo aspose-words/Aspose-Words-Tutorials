@@ -46,10 +46,6 @@ title: वर्ड दस्तावेज़ में बटन कैसे
 url: /hi/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में बटन कैसे जोड़ें – पूर्ण Aspose.Words ट्यूटोरियल
 
 क्या आपने कभी **Word दस्तावेज़ में बटन कैसे जोड़ें** बिना UI खोले और क्लिक‑क्लिक किए सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को प्रोग्रामेटिक रूप से इंटरैक्टिव कंट्रोल्स एम्बेड करने की जरूरत पड़ती है—जैसे टेम्पलेट में “Submit” बटन, जिसे बाद में अंतिम उपयोगकर्ता भरता है। अच्छी खबर? Aspose.Words for Java के साथ आप इसे कुछ ही लाइनों में कर सकते हैं।
@@ -251,8 +247,3 @@ public class AddButtonExample {
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

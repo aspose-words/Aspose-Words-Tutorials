@@ -22,10 +22,6 @@ title: Aspose.Words AI를 사용하여 C#에서 문법 검사하는 방법
 url: /ko/net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Words AI로 문법 검사하는 방법
 
 Word 문서에서 직접 C# 애플리케이션으로 **문법을 검사하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 Word를 수동으로 열지 않고 교정을 자동화해야 할 때 벽에 부딪히곤 합니다. 좋은 소식은? Aspose.Words AI를 사용하면 .docx 파일을 로드하고 로컬 LLM에 문법 검사 요청을 보내 즉시 제안을 받을 수 있습니다.
@@ -271,8 +267,3 @@ The current `CheckGrammar` method is synchronous, but you can wrap it in `Task.R
 - 스타일 검사, 맞춤법 검사, 커스텀 언어 모델 통합 등 Aspose.Words AI의 추가 기능을 탐색합니다.
 
 코드를 자유롭게 수정하고, 로깅을 추가하거나, 이를  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

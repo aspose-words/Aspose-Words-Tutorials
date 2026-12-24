@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatering av dokumentsidhuvud och sidfot
 
 Vill du förbättra dina kunskaper i dokumentformatering med Java? I den här omfattande guiden guidar vi dig genom processen att formatera dokumentsidhuvuden och sidfot med Aspose.Words för Java. Oavsett om du är en erfaren utvecklare eller precis har börjat din resa, kommer våra steg-för-steg-instruktioner och källkodsexempel att hjälpa dig att bemästra denna viktiga aspekt av dokumentbehandling.
-
 
 ## Introduktion
 
@@ -132,13 +125,3 @@ I den här omfattande guiden har vi utforskat konsten att utforma dokumentsidhuv
 Kom ihåg att öva på dessa färdigheter och experimentera med olika stilar för att hitta den som bäst passar dina dokument. Aspose.Words för Java ger dig full kontroll över din dokumentformatering, vilket öppnar upp oändliga möjligheter för att skapa fantastiskt innehåll.
 
 Så sätt igång och skapa dokument som lämnar ett bestående intryck. Din nyfunna expertis inom formatering av dokumenthuvuden och sidfot kommer utan tvekan att sätta dig på rätt väg mot dokumentperfektion.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

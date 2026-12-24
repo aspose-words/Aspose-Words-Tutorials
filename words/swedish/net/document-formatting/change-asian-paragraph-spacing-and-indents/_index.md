@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra asiatiskt styckeavstånd och indrag i Word-dokument
 
 ## Introduktion
@@ -115,15 +109,3 @@ Absolut! Du kan loopa igenom en samling dokument och tillämpa dessa inställnin
 
 ### Vad händer om jag stöter på problem eller har frågor?
 Om du stöter på några problem eller har ytterligare frågor, [Aspose.Words supportforum](https://forum.aspose.com/c/words/8) är ett bra ställe att söka hjälp.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

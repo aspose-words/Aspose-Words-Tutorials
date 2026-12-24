@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslování tvarů a grafiky v dokumentech
 
 ## Zavedení
@@ -173,14 +167,3 @@ Ano, do tvaru můžete přidat text. Použijte `getTextPath` vlastnost tvaru pro
 ### Jak mohu uspořádat tvary v určitém pořadí?
 
 Pořadí tvarů můžete ovládat pomocí vlastnosti Z-order. Nastavte `ZOrder` vlastnost tvaru pro určení jeho pozice v zásobníku tvarů. Nižší hodnoty se odesílají dozadu, zatímco vyšší hodnoty se přesouvají dopředu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

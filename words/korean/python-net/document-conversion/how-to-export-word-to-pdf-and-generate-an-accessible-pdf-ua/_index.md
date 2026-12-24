@@ -47,10 +47,6 @@ title: Word를 PDF로 내보내고 접근 가능한 PDF/UA를 생성하는 방�
 url: /ko/python/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 PDF로 내보내고 접근 가능한 PDF/UA 생성하기
 
 Word를 PDF로 내보내면서 파일 접근성을 유지해야 한다면, 이 가이드는 Aspose.Words를 사용하여 수행하는 방법을 보여줍니다. Word 문서를 로드하고, docx를 PDF로 변환하며, 몇 줄의 코드만으로 접근 가능한 PDF/UA를 생성하는 방법을 배울 수 있습니다.
@@ -229,12 +225,6 @@ PDF/UA를 지원하는 모든 PDF 뷰어(Adobe Acrobat Reader, Foxit 등)에서 
 
 ## What Should You Learn Next?
 
-
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Export Word Document Structure to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

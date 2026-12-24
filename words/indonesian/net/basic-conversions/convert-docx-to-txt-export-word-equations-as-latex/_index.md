@@ -24,10 +24,6 @@ title: Konversi docx ke txt – Ekspor Persamaan Word ke LaTeX
 url: /id/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi docx ke txt – Mengekspor Persamaan Word sebagai LaTeX
 
 Pernah perlu **mengonversi docx ke txt** tetapi khawatir persamaan rumit Anda akan menjadi berantakan? Anda tidak sendirian. Banyak pengembang menemui kendala ketika fitur “Save As Plain Text” bawaan Word menghapus Office Math, meninggalkan Anda hanya dengan placeholder.
@@ -214,8 +210,3 @@ Anda baru saja mempelajari **cara mengonversi docx ke txt** sambil mempertahanka
 Sekarang setelah Anda dapat **mengekspor persamaan dari Word**, pertimbangkan langkah selanjutnya: masukkan file `.txt` ke generator situs statis, gunakan Pandoc untuk membuat PDF, atau impor ke Jupyter notebook untuk pelaporan ilmiah. Kemungkinannya tak terbatas, dan kode yang Anda miliki di sini adalah fondasi yang kuat.
 
 Masih ada pertanyaan tentang **convert word equations latex** atau butuh bantuan dengan format file lain? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Inserire un grafico a torta in Java – Esplodere, ruotare e evidenziare 
 url: /it/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire pie chart in Java – Esplodere, Ruotare e Evidenziare le Fette
 
 Hai mai avuto bisogno di **inserire pie chart** in un report Java ma non eri sicuro di come far sporgere una singola fetta? Non sei l’unico. Che tu stia costruendo un cruscotto, generando una fattura, o semplicemente visualizzando i risultati di un sondaggio, un pie chart ben stilizzato può trasformare numeri grezzi in intuizioni immediatamente comprensibili.
@@ -223,8 +219,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Inserire grafico a dispersione](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Inserire grafico ad area](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أتمتة الكلمات بسهولة
 
 ## مقدمة
@@ -185,14 +179,3 @@ doc.save("output.docx")
 
 ### هل يوفر Aspose.Words الدعم لمعالجة المستندات المستندة إلى السحابة؟
 نعم، يمكن دمج Aspose.Words بسلاسة مع منصات السحابة، مما يجعله خيارًا ممتازًا للتطبيقات المستندة إلى السحابة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

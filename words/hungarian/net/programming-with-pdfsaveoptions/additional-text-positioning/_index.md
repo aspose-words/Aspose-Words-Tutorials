@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF szövegpozicionálás javítása kiegészítő szövegpozicionálással
 
 ## Bevezetés
@@ -101,15 +95,3 @@ Igen, letölthet egy [ingyenes próba](https://releases.aspose.com/) az Aspose.W
 
 ### Hol találok további dokumentációt az Aspose.Words for .NET-ről?
 Részletes dokumentáció elérhető a [Aspose weboldal](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Lưu docx thành txt – Hướng dẫn nhanh cho các nhà phát triển
 url: /vi/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành txt – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **save docx as txt** nhưng không chắc làm sao để giữ nguyên các phương trình? Bạn không phải là người duy nhất. Trong nhiều quy trình tự động, chúng ta phải **convert Word to txt** trong khi bảo toàn đánh dấu toán học, và thủ thuật sao chép‑dán thông thường không đủ.  
@@ -175,8 +171,3 @@ Tiếp theo là gì?
 Hãy thoải mái thử nghiệm các cài đặt `TxtSaveOptions` để tinh chỉnh mã hoá, ngắt dòng, hoặc thậm chí các dấu phân cách tùy chỉnh. Và nếu bạn gặp khó khăn, diễn đàn cộng đồng Aspose là nơi đáng tin cậy để hỏi trợ giúp.
 
 Chúc lập trình vui vẻ, và chúc các tệp xuất văn bản của bạn luôn sạch sẽ, các phương trình được hiển thị đẹp mắt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

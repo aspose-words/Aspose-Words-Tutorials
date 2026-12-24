@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書にTCFieldを挿入する
 
 ## 導入
@@ -110,15 +104,3 @@ Aspose.Words は主に C# などの .NET 言語をサポートしていますが
 ### 5. 問題が発生した場合、どうすればサポートを受けることができますか?
 
 何か問題が発生した場合は、 [Aspose.Words サポートフォーラム](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

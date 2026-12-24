@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generering av innehållsförteckning
 
 ## Introduktion
@@ -42,7 +36,6 @@ Följ dessa steg för att generera en dynamisk innehållsförteckning i ditt Wor
 
 Det första steget är att skapa ett nytt dokument och använda `DocumentBuilder` klass för att manipulera den.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Steg 2: Infoga innehållsförteckningen
 
 Nu infogar vi innehållsförteckningen i början av dokumentet.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Steg 3: Lägg till rubriker för att fylla i innehållsförteckningen
 
 FÖR att fylla i innehållsförteckningen måste du lägga till stycken med rubrikformat.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 För att demonstrera innehållsförteckningsnivåer, inkludera kapslade rubriker.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 Innehållsförteckningsfältet måste uppdateras för att visa de senaste rubrikerna.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Steg 6: Spara dokumentet
 
 Slutligen, spara dokumentet i önskat format.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Ja, innehållsförteckningen visas i PDF-filen om du sparar dokumentet i `.pdf` 
 
 ### Var kan jag hitta mer dokumentation?
 Kolla in [Aspose.Words för Java-dokumentation](https://reference.aspose.com/words/java/) för fler exempel och detaljer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Aspose.Words के साथ Word आकार पर शैडो इ�
 url: /hi/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ Word आकार पर शैडो इफ़ेक्ट कैसे लागू करें
 
 यदि आपको Word दस्तावेज़ में किसी आकार पर **शैडो इफ़ेक्ट लागू करना** है, तो यह ट्यूटोरियल आपको ठीक-ठीक दिखाता है। Aspose.Words for Python का उपयोग करके आप **आकार पर शैडो जोड़ सकते हैं**, **शैडो रंग सेट कर सकते हैं**, और **संपादित दस्तावेज़ को सहेज सकते हैं** बिना मैन्युअली Word खोले।
@@ -189,8 +185,3 @@ print("Shadow effect applied and document saved as output.docx")
 
 - [Word में आकार पर शैडो जोड़ें – पूर्ण Aspose.Words गाइड](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Aspose.Words के साथ Word में आयताकार आकार बनाएं – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

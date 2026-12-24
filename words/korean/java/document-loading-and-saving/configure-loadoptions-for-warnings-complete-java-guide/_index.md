@@ -30,10 +30,6 @@ title: 경고를 위한 LoadOptions 구성 – 완전한 Java 가이드
 url: /ko/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 경고에 대한 LoadOptions 구성 – 완전한 Java 가이드
 
 Aspose.Words for Java로 Word 문서를 열 때 **경고에 대한 LoadOptions 구성**이 필요했던 적이 있나요? 혼자가 아닙니다. 많은 개발자들이 누락된 폰트가 조용히 대체되어 최종 PDF가 브랜드와 맞지 않게 되는 문제에 부딪힙니다. 좋은 소식은? `LoadOptions`에 **Java 경고 콜백**을 연결하면 발생하는 즉시 모든 폰트 대체 알림을 잡을 수 있습니다.
@@ -251,7 +247,6 @@ public class FontSubstitutionDemo {
 
 ![Diagram showing the flow of configuring LoadOptions for warnings, loading a document, capturing font substitution events, and saving the output](configure-loadoptions-for-warnings-diagram.png "Configure LoadOptions for warnings flow")
 
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 다양한 구현 방식을 탐색할 수 있습니다.
@@ -259,8 +254,3 @@ public class FontSubstitutionDemo {
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -84,23 +84,11 @@ og_description: Voeg een secundaire X‑as toe aan een Word‑lijndiagram en for
 og_image_alt: Gids die laat zien hoe je een secundaire X‑as toevoegt aan een Word‑lijndiagram en de labels formatteert om eenheden in duizenden weer te geven met Aspose.Words voor .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatteer de secundaire X‑as en stel weergave‑eenheden in op duizenden in Word‑lijndiagrammen met Aspose.Words voor .NET
 Deze tutorial leidt je stap voor stap door het maken van een Word‑document met een lijndiagram, het toevoegen van een secundaire X‑as, en het configureren van die as om waarden in duizenden weer te geven. Je leert ook hoe je een aangepast numeriek formaat toepast op de labels van de secundaire as, waardoor je nauwkeurige controle krijgt over hoe gegevens worden gepresenteerd. Volg de stappen om de leesbaarheid van multi‑as diagrammen in je Word‑rapporten te verbeteren.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -140,12 +128,3 @@ A: Nee – de opmaakcode wordt alleen toegepast op de as die je wijzigt (`second
 
 **Q: Wat gebeurt er als ik vergeet de demo‑reeks te wissen met `lineChart.Series.Clear();`?**  
 A: Het diagram bevat dan de standaard demo‑reeks naast de door jou toegevoegde reeksen, wat kan leiden tot extra lijnen en niet‑overeenkomende categorieën; het wissen van de collectie zorgt ervoor dat alleen de door jou bedoelde gegevens verschijnen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

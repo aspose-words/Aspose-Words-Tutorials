@@ -23,10 +23,6 @@ title: Đường dẫn tương đối cho hình ảnh markdown – Chuyển Word
 url: /vi/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đường dẫn ảnh markdown tương đối – Chuyển Word sang Markdown
 
 Bạn đã bao giờ cần một **markdown image relative path** khi **convert Word to markdown** chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi Markdown được tạo ra trỏ tới các ảnh trong một thư mục phẳng, làm phá vỡ cấu trúc liên kết tương đối mà bạn mong đợi trong một trang tĩnh hoặc repo GitHub.
@@ -181,8 +177,3 @@ Bây giờ bạn đã có một chương trình C# hoàn chỉnh có khả năng
 Bước tiếp theo? Hãy thử đưa markdown đã tạo vào một trình tạo site tĩnh như Hugo hoặc Jekyll, hoặc thử nghiệm callback để nhúng ảnh trực tiếp dưới dạng chuỗi Base64. Nếu gặp các trường hợp đặc biệt—ví dụ, ảnh SVG hoặc tệp rất lớn—hãy quay lại bảng “Common pitfalls”; một chỉnh sửa nhỏ thường giải quyết được vấn đề.
 
 Chúc lập trình vui vẻ, và mong markdown của bạn luôn trỏ tới đúng thư mục!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

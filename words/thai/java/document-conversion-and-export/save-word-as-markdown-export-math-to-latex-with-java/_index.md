@@ -48,10 +48,6 @@ title: บันทึก Word เป็น Markdown – ส่งออกค�
 url: /th/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save word as markdown – Export Math to LaTeX with Java
 
 เคยต้องการ **save word as markdown** แต่กังวลว่าสมการของคุณจะกลายเป็นข้อความที่สับสน? คุณไม่ได้อยู่คนเดียว ในคู่มือนี้เราจะพาคุณผ่าน **how to export math** จากไฟล์ `.docx` ไปยัง LaTeX โดยที่ส่วนที่เหลือของเอกสารจะกลายเป็น Markdown ที่สะอาด
@@ -211,8 +207,3 @@ public class MathToLatexMarkdown {
 - [วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown & บันทึกเป็น PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

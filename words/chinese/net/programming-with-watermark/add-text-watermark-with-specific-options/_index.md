@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用特定选项添加文本水印
 
 ## 介绍
@@ -118,14 +112,3 @@ Aspose.Words 支持一次添加一个水印。如需添加多个水印，您需�
 ### 如果我需要半透明水印怎么办？
 
 设置 `IsSemitrasparent` 财产 `true` 使您的水印变成半透明的。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

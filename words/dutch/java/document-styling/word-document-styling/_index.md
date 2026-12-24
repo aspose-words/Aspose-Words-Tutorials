@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijl van Word-documenten
-
 
 Als u de visuele uitstraling van uw documenten wilt verbeteren en stijlvolle en professioneel ogende resultaten wilt creëren met Aspose.Words voor Java, bent u hier aan het juiste adres. In deze stapsgewijze handleiding verkennen we het proces van documentstyling en -verwerking met Aspose.Words voor Java. Of u nu een ervaren Java-ontwikkelaar bent of net begint, u zult deze handleiding nuttig vinden bij het transformeren van uw documenten tot goed opgemaakte en esthetisch aantrekkelijke kunstwerken.
 
@@ -179,8 +172,6 @@ builder.writeln("Item 2");
 ### 2. Tabellen ontwerpen en opmaken
 
 Met Aspose.Words voor Java kunt u programmatisch tabellen maken en opmaken.
-
-
 
 ```java
 import com.aspose.words.Table;
@@ -383,15 +374,3 @@ Aspose.Words voor Java is een krachtige tool waarmee Java-ontwikkelaars hun docu
    Ja, Aspose biedt een gratis proefversie van de bibliotheek aan, zodat gebruikers de functies ervan kunnen uitproberen voordat ze een aankoopbeslissing nemen.
 
 ---
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

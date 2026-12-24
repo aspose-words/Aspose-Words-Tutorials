@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menandatangani Dokumen Word Terenkripsi
 
 ## Perkenalan
@@ -117,14 +111,3 @@ Ya, Aspose.Words memungkinkan Anda menambahkan tanda tangan digital yang terliha
 
 ### Apakah ada cara untuk memverifikasi tanda tangan?
 Ya, Anda bisa menggunakan `DigitalSignatureUtil.Verify` metode untuk memverifikasi tanda tangan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: إنشاء شكل مستطيل وتجميع أشكال متعددة في 
 url: /ar/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل مستطيل وتجميع أشكال متعددة في C#
 
 إذا كنت بحاجة إلى **إنشاء شكل مستطيل** في مستند Word، يوضح هذا الدليل حلاً كاملاً. سترى كيفية **إضافة أشكال متعددة**، **إضافة أشكال إلى مجموعة**، و **إدراج مجموعة أشكال** باستخدام Aspose.Words API لـ .NET.
@@ -227,8 +223,3 @@ namespace GroupShapeDemo
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

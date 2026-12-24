@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesi Üstbilgi Altbilgi Yer İşaretlerini PDF Belgesine Aktar
 
 ## giriiş
@@ -97,14 +91,3 @@ Belgenizde yer imi yoksa, PDF herhangi bir yer imi taslağı olmadan oluşturula
 ### Bu yöntemi DOCX veya RTF gibi diğer belge türleri için de kullanabilir miyim?
 
 Evet, Aspose.Words for .NET DOCX, RTF ve diğerleri de dahil olmak üzere çeşitli belge türlerini destekler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

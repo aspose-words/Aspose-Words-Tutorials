@@ -37,10 +37,6 @@ title: Crie um documento Word em branco e adicione formas coloridas com Aspose.W
 url: /pt/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie um documento Word em branco e adicione formas coloridas com Aspose.Words
 
 Se você precisa **criar um documento Word em branco** programaticamente, este guia mostra como fazer isso com Aspose.Words. Você aprenderá a **definir o tamanho da forma**, **definir a posição da forma**, **definir a cor da forma** e, finalmente, **salvar o arquivo docx** sem sair do seu IDE.
@@ -252,8 +248,3 @@ Sinta‑se à vontade para experimentar diferentes cores, tamanhos e lógicas de
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

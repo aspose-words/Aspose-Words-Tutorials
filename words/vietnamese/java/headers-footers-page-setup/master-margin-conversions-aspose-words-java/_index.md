@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi lề chính trong Aspose.Words cho Java: Hướng dẫn đầy đủ về thiết lập trang
 
 ## Giới thiệu
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Hướng dẫn này cung cấp tổng quan toàn diện về cách chuyển đổi lề trang bằng Aspose.Words for Java. Bằng cách làm theo cách tiếp cận có cấu trúc và các ví dụ, bạn có thể quản lý hiệu quả các bố cục tài liệu trong ứng dụng của mình.
 
 **Các bước tiếp theo:** Khám phá các tính năng bổ sung của Aspose.Words để nâng cao hơn nữa khả năng xử lý tài liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

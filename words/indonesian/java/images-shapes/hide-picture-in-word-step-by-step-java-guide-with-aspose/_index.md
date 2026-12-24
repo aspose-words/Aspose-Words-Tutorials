@@ -35,10 +35,6 @@ title: Menyembunyikan gambar di Word – panduan Java langkah demi langkah denga
 url: /id/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sembunyikan gambar di Word – panduan Java langkah demi langkah dengan Aspose
 
 Jika Anda perlu **menyembunyikan gambar di Word** secara programatis, panduan ini menunjukkan solusi lengkapnya. Anda akan melihat cara menemukan sebuah gambar, menerapkan flag tersembunyi, dan menulis kembali file yang telah diperbarui ke disk.
@@ -170,17 +166,10 @@ Anda kini tahu cara **menyembunyikan gambar di Word** menggunakan Java, Aspose.W
 
 Silakan bereksperimen dengan variasi, seperti menyembunyikan chart atau objek SmartArt, dan bagikan temuan Anda dengan komunitas pengembang. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Show Hide Bookmarked Content In Word Document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Hur man lägger till ett cirkeldiagram i ett Word‑dokument med Java
 url: /sv/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till ett cirkeldiagram i ett Word-dokument – komplett Java-guide
 
 Om du behöver **lägga till ett cirkeldiagram i ett Word-dokument** programatiskt, visar den här handledningen exakt hur du gör det med Aspose.Words för Java. Du får se hela arbetsflödet: läsa in en DOCX, skapa ett cirkeldiagram, explodera den första delen och omvandla diagrammet till en donut genom att ange en hålstorlek.
@@ -317,8 +313,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Hur man exploderar en pajskiva i Java – Aspose.Words diagramhandledning](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Skapa cirkeldiagram med Aspose.Words Java – Full steg‑för‑steg‑guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

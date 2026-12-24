@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε γράφημα διασποράς λέξεων χρησιμοποιώντας το Aspose.Words
 
 Το Aspose.Words για .NET απλοποιεί τη δημιουργία και τον χειρισμό εγγράφων Word μέσω προγραμματισμού. Αυτό το παράδειγμα δείχνει πώς να εισαγάγετε ένα γράφημα διασποράς σε ένα έγγραφο του Word. Αρχικοποιώντας ένα έγγραφο, χρησιμοποιώντας το `DocumentBuilder` Για τη δημιουργία περιεχομένου και την εισαγωγή δεδομένων γραφημάτων μέσω προγραμματισμού, μπορείτε να προσθέσετε αποτελεσματικά γραφήματα διασποράς επαγγελματικής ποιότητας στα έγγραφά σας. Με το εύχρηστο API του, το Aspose.Words βελτιστοποιεί την αυτοματοποίηση εγγράφων για προγραμματιστές .NET, εξοικονομώντας χρόνο και προσπάθεια.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 Για να εκτελέσετε αυτό το παράδειγμα, ακολουθήστε τα εξής βήματα:  
 
@@ -49,12 +37,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 使用 Aspose.Words 將 docx 轉換為 markdown 並匯出 PDF
 url: /zh-hant/python/document-conversion/convert-docx-to-markdown-and-export-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 轉換為 markdown 並匯出為 PDF（使用 Aspose.Words）
 
 如果您需要 **convert docx to markdown**，Aspose.Words for Python 可讓整個流程只需一行程式碼。本指南會示範如何載入 DOCX 檔案、在檔案損毀時進行復原、將所有 Office Math 方程式匯出為 LaTeX，最後產生具備正確形狀處理的 PDF。
@@ -207,8 +203,3 @@ if shape is not None:
 
 - [將 DOCX 轉換為 Markdown – 使用 Aspose.Words 的完整指南](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
 - [將 docx 轉換為 markdown 並使用 Aspose.Words 抽取圖片 – 完整 C# 指南](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přeškrtnuté
 
 ## Zavedení
@@ -85,14 +79,3 @@ Podporu můžete získat od komunity Aspose a odborníků na [fórum podpory](ht
 
 ### Mohu použít jiné možnosti formátování textu pomocí Aspose.Words pro .NET?
 Rozhodně! Aspose.Words pro .NET podporuje širokou škálu možností formátování textu, včetně tučného písma, kurzívy, podtržení a dalších.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

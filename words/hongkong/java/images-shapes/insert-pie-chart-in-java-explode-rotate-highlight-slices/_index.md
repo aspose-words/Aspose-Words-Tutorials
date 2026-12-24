@@ -33,10 +33,6 @@ title: 在 Java 中插入圓餅圖 – 分離、旋轉與高亮切片
 url: /zh-hant/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中插入圓餅圖 – 爆炸、旋轉與突顯切片
 
 是否曾需要在 Java 報表中 **插入圓餅圖**，卻不確定要如何讓單一切片突出顯示？你並非唯一遇到這個問題的人。無論是打造儀表板、產生發票，或是視覺化調查結果，一張設計精美的圓餅圖都能將原始數據瞬間轉化為易於理解的洞見。
@@ -219,8 +215,3 @@ public class PieChartDemo {
 - [如何使用 Aspose.Words for Java 建立柱狀圖](/words/english/java/document-conversion-and-export/using-charts/)
 - [插入散點圖](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [插入區域圖](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

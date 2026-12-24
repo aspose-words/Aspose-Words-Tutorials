@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng định dạng hàng trong tài liệu Word với Aspose.Words
 
 Aspose.Words for .NET cung cấp các công cụ mạnh mẽ để tạo và sửa đổi tài liệu Word theo chương trình. Trong ví dụ này, chúng tôi trình bày cách áp dụng định dạng hàng trong tài liệu Word bằng Aspose.Words. Bạn sẽ học cách đặt chiều cao hàng, cấu hình đệm và áp dụng định dạng chính xác để tạo bảng có cấu trúc tốt. Hướng dẫn từng bước này bao gồm các đoạn mã và hướng dẫn để giúp bạn nhanh chóng triển khai các tính năng này trong ứng dụng .NET của mình.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 Để sử dụng Aspose.Words cho .NET trong dự án của bạn, hãy làm theo các bước sau:  
 
@@ -53,12 +40,3 @@ Aspose.Words for .NET cung cấp các công cụ mạnh mẽ để tạo và s�
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

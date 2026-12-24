@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words Java 渲染文檔
-
 
 在當今數位時代，渲染文件在各種應用中發揮著至關重要的作用，從生成報告到創建用戶友好的介面。如果您是 Java 開發人員，希望利用文件渲染的強大功能，那麼您來對地方了。在本文中，我們將深入研究使用 Aspose.Words for Java 渲染文檔，為您提供所需的所有見解和指導。
 
@@ -41,13 +34,3 @@
 ## 渲染文件教學
 ### [在 Aspose.Words for Java 中渲染形狀](./rendering-shapes/)
 透過本逐步教學學習如何在 Aspose.Words for Java 中渲染形狀。以程式設計方式建立 EMF 影像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

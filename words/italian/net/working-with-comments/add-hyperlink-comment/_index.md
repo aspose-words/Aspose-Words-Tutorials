@@ -75,23 +75,11 @@ og_description: Impara a incorporare un collegamento cliccabile in un commento W
 og_image_alt: Guida che mostra come aggiungere un commento con un collegamento ipertestuale cliccabile a un documento Word ed esportarlo come annotazione PDF usando Aspose.Words per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi un commento con collegamento ipertestuale ed esporta come annotazione PDF usando Aspose.Words per .NET
 In questo tutorial vedrai come creare un documento Word, inserire un commento che contiene un collegamento ipertestuale cliccabile a un sito web esterno, configurare quel commento affinché appaia come un'annotazione PDF, esportare il documento in PDF e verificare il file PDF risultante. Il codice passo‑passo ti consente di aggiungere commenti ricchi e con link e di preservarli durante la conversione in PDF, facilitando la condivisione di note interattive con i lettori.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -131,12 +119,3 @@ A: Sì—ogni `Comment` che aggiungi a un paragrafo può contenere la propria ch
 
 **Q: Come verifico che il collegamento ipertestuale all'interno del commento funzioni effettivamente dopo che il PDF è stato generato?**  
 A: Apri il PDF generato, individua l'annotazione del commento (di solito mostrata come un'icona a forma di nota), cliccaci sopra per rivelare il testo del commento e poi clicca sul collegamento blu sottolineato; dovrebbe aprire l'URL di destinazione nel browser web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Dokumen Ke Kosong
 
 ## Perkenalan
@@ -143,14 +137,3 @@ Ya, Aspose.Words mendukung berbagai format dokumen, dan Anda dapat menambahkan b
 ### Bagaimana saya dapat memecahkan masalah apabila dokumen yang dilampirkan terlihat tidak benar?
 
 Periksa apakah dokumen tujuan benar-benar kosong sebelum menambahkannya. Konten yang tersisa dapat menyebabkan masalah pemformatan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

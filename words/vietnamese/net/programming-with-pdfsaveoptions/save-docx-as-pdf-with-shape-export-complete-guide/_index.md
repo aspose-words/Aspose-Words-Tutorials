@@ -24,10 +24,6 @@ title: Lưu docx thành pdf với Shape Export – Hướng dẫn chi tiết
 url: /vi/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành pdf – Hướng dẫn Full‑stack (C#)
 
 Bạn đã bao giờ cần **lưu docx thành pdf** và giữ cho các sơ đồ nổi vẫn giống hệt như trong Word chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi các hình dạng trong Word biến mất hoặc bị biến dạng sau khi chuyển đổi. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể yêu cầu thư viện xử lý mỗi hình dạng như một phần tử cấp khối, và kết quả là một bản sao PDF trung thực.
@@ -187,8 +183,3 @@ Chúng ta đã đề cập **cách lưu docx thành pdf** trong khi giữ mọi 
 - Khám phá các định dạng xuất khác (ví dụ: XPS, HTML) bằng cùng một đối tượng `Document`; chỉ cần thay đổi đối số định dạng trong phương thức `Save`.
 
 Có thắc mắc gì thêm? Để lại bình luận, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

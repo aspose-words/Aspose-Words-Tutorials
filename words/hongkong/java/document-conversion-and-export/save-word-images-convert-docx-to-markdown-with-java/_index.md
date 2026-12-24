@@ -23,10 +23,6 @@ title: 儲存 Word 圖片 – 使用 Java 將 DOCX 轉換為 Markdown
 url: /zh-hant/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 儲存 Word 圖片 – 使用 Java 將 DOCX 轉換為 Markdown
 
 需要在將 DOCX 檔案轉換為 Markdown 時 **save Word images** 嗎？你並不是唯一遇到這個問題的人。許多開發者會問，*「如何從 Word 中提取圖片，同時仍能得到乾淨的 markdown 檔案？」* 本指南將一步步帶你完成整個流程——載入 DOCX、設定 Aspose.Words 讓每張圖片存放到 `assets/` 資料夾，最後產生一個引用這些圖片的 markdown 文件。完成後，你就能使用幾行 Java 程式碼 **convert docx to markdown**、**export docx images**，以及 **create markdown from docx**。
@@ -226,8 +222,3 @@ public class MarkdownResourceDemo {
 ## 結論
 
 現在你已了解如何在使用 Aspose.Words for Java **convert docx to markdown** 的同時 **save Word images**。關鍵步驟包括載入文件、設定 `Markdown
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

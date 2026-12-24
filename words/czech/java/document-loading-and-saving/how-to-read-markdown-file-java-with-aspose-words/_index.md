@@ -34,10 +34,6 @@ title: Jak načíst markdown soubor v Javě pomocí Aspose.Words
 url: /cs/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst soubor markdown v Javě pomocí Aspose.Words
 
 Pokud potřebujete **read markdown file java**, tento průvodce vám ukáže, jak **load markdown document** pomocí Aspose.Words. Získáte připravený spustitelný příklad, vysvětlení každé možnosti a tipy pro reálné projekty.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovství možností načítání Markdown s Aspose.Words pro Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [převod markdown do docx s Aspose.Words pro Java – krok za krokem](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
 - [Mistrovství možností načítání Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

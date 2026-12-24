@@ -36,10 +36,6 @@ title: Aspose.Words ile bozuk docx dosyasını kurtarın – adım adım rehber
 url: /tr/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk docx dosyalarını Aspose.Words ile kurtarma – adım adım rehber
 
 Bozuk **docx** dosyalarını **kurtarmanız** gerektiğinde, bu öğretici Aspose.Words for .NET ile bunu tam olarak nasıl yapacağınızı gösterir. Belge bir aktarım sırasında zarar gördüyse, kararsız bir editörden kaydedildiyse veya bir çökme nedeniyle kesildiyse, dosyayı güvenli bir şekilde açabilir ve kütüphanenin otomatik onarımlar yapmasını sağlayabilirsiniz.
@@ -269,8 +265,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

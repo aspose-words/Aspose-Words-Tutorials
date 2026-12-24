@@ -23,10 +23,6 @@ title: Varlıklar klasörü oluştur ve Aspose.Words ile DOCX'i Markdown'a dön�
 url: /tr/net/programming-with-markdownsaveoptions/create-assets-folder-and-convert-docx-to-markdown-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assets klasörü oluşturma ve DOCX'i Aspose.Words ile Markdown'a dönüştürme
 
 Bir Word dosyasını Markdown'a dönüştürürken **assets klasörü oluşturma** ihtiyacınız oldu mu? Tek başınıza değilsiniz—geliştiriciler sürekli olarak *docx'i markdown'a dönüştürürken* görüntüleri düzenli tutmanın yolunu soruyor. İyi haber, Aspose.Words size her ikisini tek bir geçişte temiz, programatik bir şekilde yapma imkanı sunuyor.
@@ -231,8 +227,3 @@ Aspose.Words for .NET kullanarak **assets klasörü oluşturma**, **gömülü g�
 Bunu deneyin, görüntü formatını değiştirin ya da mantığı yeniden kullanılabilir bir servise sarın—ne seçerseniz seçin, artık *docx'i markdown'a dönüştürme* iş akışı için *Word'den görüntü çıkarma* ve *Word'ü markdown olarak kaydetme* ihtiyacı olan sağlam bir temele sahipsiniz.
 
 Kodlamanın tadını çıkarın! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

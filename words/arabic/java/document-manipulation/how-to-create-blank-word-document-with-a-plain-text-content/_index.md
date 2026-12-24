@@ -36,10 +36,6 @@ title: كيفية إنشاء مستند Word فارغ مع عنصر تحكم م�
 url: /ar/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word فارغ مع عنصر تحكم محتوى نص عادي في C#
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** برمجياً، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. باستخدام Aspose.Words for .NET يمكنك البدء بملف فارغ، وإدراج StructuredDocumentTag (SDT) نص عادي، وإعطائه عنوانًا، وإضافة عنصر نائب مفيد—كل ذلك في بضع أسطر من C#.
@@ -192,8 +188,3 @@ myDoc.Save("OrderForm.docx");
 - [إنشاء مستند Word جديد وإدراج عنصر تحكم محتوى في C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [إنشاء مستند Word برمجياً – إضافة عنصر تحكم محتوى وعنصر نائب](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [كيفية إضافة عنصر تحكم محتوى وإنشاء مستند Word باستخدام Aspose – كامل](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

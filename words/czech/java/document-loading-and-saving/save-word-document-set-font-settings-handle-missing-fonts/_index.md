@@ -23,10 +23,6 @@ title: Uložit dokument Word – nastavit nastavení písma, řešit chybějíc�
 url: /cs/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit Word dokument – nastavit nastavení fontů, řešit chybějící fonty
 
 Už jste někdy potřebovali **uložit Word dokument**, ale zdrojový soubor používá fonty, které na vašem serveru nejsou nainstalovány? Je to častý problém, který může z hladkého automatizačního řetězce udělat hlavu.  
@@ -207,8 +203,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Spusťte program, sledujte konzoli pro jakékoli **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

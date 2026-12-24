@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi filigrana di testo in un documento Word utilizzando Aspose.Words
 Aggiungere una filigrana di testo a un documento Word è un processo semplice con Aspose.Words per .NET. Questo tutorial illustra come applicare una filigrana di testo personalizzabile al documento. Grazie a funzionalità come il tipo di carattere, la dimensione, il colore, il layout e il controllo della trasparenza, è possibile personalizzare la filigrana in base alle proprie esigenze. Che si tratti di branding, riservatezza o estetica, Aspose.Words semplifica l'ottimizzazione dei documenti con filigrane professionali.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 1. Scarica Aspose.Words per .NET:  
    Ottieni l'ultima versione da [Pagina dei download di Aspose](https://releases.aspose.com/words/net/).  
@@ -45,12 +33,3 @@ Aggiungere una filigrana di testo a un documento Word è un processo semplice co
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

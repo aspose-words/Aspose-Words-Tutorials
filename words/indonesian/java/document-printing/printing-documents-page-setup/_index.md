@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mencetak Dokumen dengan Pengaturan Halaman
-
 
 ## Perkenalan
 
@@ -100,14 +93,3 @@ Tentu saja! Anda dapat menentukan printer tertentu dengan menggunakan `setPrintS
 ### Bagaimana cara menyimpan dokumen cetak sebagai PDF?
 
 Untuk menyimpan dokumen cetak sebagai PDF, Anda dapat menggunakan Aspose.Words untuk Java untuk menyimpan dokumen sebagai berkas PDF setelah dicetak.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 문서 결합 및 추가
-
 
 ## Aspose.Words for Java에서 문서 결합 및 추가 소개
 
@@ -149,14 +142,3 @@ Aspose.Words for Java는 서식 유지, 다양한 페이지 설정 관리, 머�
 ### 문서 간에 머리글과 바닥글을 연결/연결 해제하려면 어떻게 해야 하나요?
 
 헤더와 푸터를 연결할 수 있습니다. `linkToPrevious(true)` 또는 연결을 해제하세요 `linkToPrevious(false)` 필요에 따라.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Word에서 markdown 만들기 – Complete C# Guide
 url: /ko/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워드에서 마크다운 만들기 – 완전한 C# 가이드
 
 워드에서 마크다운을 **create markdown from word** 해야 할 때가 있었지만 어디서 시작해야 할지 몰랐나요? 이 튜토리얼에서는 DOCX 파일을 마크다운으로 변환하는 정확한 단계들을 안내하고, 수식과 일반적으로 사라지는 작은 서식까지 보존합니다.  
@@ -284,10 +280,3 @@ A: 예, 서로 다른 `SaveOptions`(예: `HtmlSaveOptions`)를 인스턴스화�
 - [Aspose Words를 사용한 Docx를 Markdown으로 변환하는 완전 가이드](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Docx를 Markdown으로 변환하고 수식을 LaTeX로 내보내기](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word에서 마크다운 내보내기 단계별 Java 가이드](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استدعاء الوصلة
-
 
 ## مقدمة
 
@@ -155,14 +148,3 @@ Aspose.Words for .NET هي مكتبة قوية لمعالجة المستندات
 
 ### ماذا يحدث إذا كان قاموس الوصل مفقودًا؟
 إذا كان القاموس مفقودًا، `RequestDictionary` تطرح الطريقة استثناءً، ويمكنك التعامل معه لإعلام المستخدم أو تقديم حل بديل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

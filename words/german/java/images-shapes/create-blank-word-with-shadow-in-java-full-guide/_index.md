@@ -23,10 +23,6 @@ title: Erstelle ein leeres Wort mit Schatten in Java – Vollständige Anleitung
 url: /de/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leeres Word‑Dokument mit Schatten in Java erstellen – Vollständige Anleitung
 
 Haben Sie jemals **create blank word** Dateien aus dem Code erstellen müssen und sie etwas ansprechender aussehen lassen wollen? Sie sind nicht allein. In vielen Reporting‑ oder Template‑Generierungsprojekten ist das Erste, was Sie tun, ein leeres Word‑Dokument zu erzeugen und dann eine Form mit einem Schatten zu versehen, um ihm ein poliertes Aussehen zu verleihen.
@@ -183,8 +179,3 @@ Wir begannen mit **create blank word** mittels `new Document()`, fügten dann ei
 - **Entdecken Sie weitere Formatierungsoptionen** wie Linienstil, Füllfarbe oder Farbverläufe – Aspose.Words bietet dafür eine umfangreiche API.
 
 Passen Sie den Unschärferadius, die Versätze oder Farben nach Belieben an, bis der Schatten genau zu Ihrer Design‑Sprache passt. Viel Spaß beim Programmieren, und möge Ihre generierten Word‑Dateien stets etwas polierter aussehen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

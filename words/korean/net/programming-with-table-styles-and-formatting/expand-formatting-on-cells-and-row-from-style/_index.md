@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스타일에서 셀 및 행의 서식 확장
 
 ## 소개
@@ -118,14 +112,3 @@ Aspose.Words for .NET은 개발자가 Word 문서를 프로그래밍 방식으�
 
 ### 이 방법은 Aspose.Words for .NET의 모든 버전에서 작동합니까?
 네, `ExpandTableStylesToDirectFormatting` 이 메서드는 최신 버전의 Aspose.Words for .NET에서 사용할 수 있습니다. 항상 다음을 확인하세요. [선적 서류 비치](https://reference.aspose.com/words/net/) 최신 업데이트를 확인하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

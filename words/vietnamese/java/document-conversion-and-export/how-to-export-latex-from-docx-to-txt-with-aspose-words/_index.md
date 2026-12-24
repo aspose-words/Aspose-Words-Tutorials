@@ -47,10 +47,6 @@ title: Cách xuất LaTeX từ DOCX sang TXT bằng Aspose.Words
 url: /vi/java/document-conversion-and-export/how-to-export-latex-from-docx-to-txt-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất LaTeX từ DOCX sang TXT với Aspise.Words
 
 Bạn đã bao giờ tự hỏi **cách xuất LaTeX** từ một tài liệu Word mà không mất bất kỳ công thức đẹp nào chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi *cách xuất LaTeX* khi họ cần một phiên bản văn bản thuần túy, có thể tìm kiếm được của báo cáo.  
@@ -227,8 +223,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo tệp văn bản thuần với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Chuyển đổi docx sang markdown – Xuất công thức toán học sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Cách xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

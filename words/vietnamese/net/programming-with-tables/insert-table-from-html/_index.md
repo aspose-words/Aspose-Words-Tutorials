@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Bảng Từ Html
 
 ## Giới thiệu
@@ -107,14 +101,3 @@ Aspose.Words for .NET tự động xử lý các bảng lớn, đảm bảo chú
 
 ### Tôi có thể sử dụng Aspose.Words cho .NET trong ứng dụng web không?
 Có, Aspose.Words for .NET có thể được sử dụng trong cả ứng dụng máy tính để bàn và web, khiến nó trở thành một công cụ đa năng để xử lý tài liệu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

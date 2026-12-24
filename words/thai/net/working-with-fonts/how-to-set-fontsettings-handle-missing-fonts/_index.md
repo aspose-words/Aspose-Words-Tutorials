@@ -27,10 +27,6 @@ title: วิธีตั้งค่า FontSettings – จัดการฟ�
 url: /th/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า FontSettings – จัดการกับฟอนต์ที่หายไป
 
 เคยสงสัย **how to set FontSettings** ขณะทำงานกับ Aspose.Words แล้วเจอเอกสารที่อ้างอิงฟอนต์ที่คุณไม่ได้ติดตั้งหรือไม่? นี่เป็นปัญหาที่พบบ่อย โดยเฉพาะเมื่อประมวลผลไฟล์จากลูกค้าบนเซิร์ฟเวอร์ที่มีฟอนต์เพียงเล็กน้อย ข่าวดีคือคุณสามารถตรวจจับช่องว่างเหล่านั้นและ **handle missing fonts** ได้โดยไม่ทำให้แอปของคุณพังหรือสร้าง PDF ที่ดูแย่
@@ -204,8 +200,3 @@ Document processed and saved successfully.
 ## สิ่งที่คุณควรเรียนต่อไป
 
 - [วิธีตรวจจับฟอนต์ใน Aspose.Words – จัดการคำเตือนและการตั้งค่า](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

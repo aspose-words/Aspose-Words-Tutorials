@@ -63,10 +63,6 @@ title: Sematkan gambar sebagai base64 saat mengonversi DOCX ke Markdown dengan J
 url: /id/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyematkan gambar sebagai base64 saat mengonversi DOCX ke Markdown dalam Java
 
 Pernah membutuhkan **menyematkan gambar sebagai base64** saat mengonversi file Word DOCX ke Markdown? Anda bukan satu-satunya. Banyak pengembang menemui kendala ketika Markdown yang dihasilkan merujuk ke file gambar eksternal, mengganggu portabilitas untuk generator situs statis atau pipeline dokumentasi.  
@@ -297,10 +293,3 @@ Selamat coding, dan semoga dokumentasi Anda selalu tetap portabel dan ditampilka
 - [Cara Menyematkan Gambar dalam Markdown Saat Mengonversi Docx](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Unggah Gambar ke CDN Saat Mengonversi Docx ke Markdown Secara Lengkap](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Konversi Docx ke Markdown Ekspor Persamaan Matematika ke LaTeX Dengan](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

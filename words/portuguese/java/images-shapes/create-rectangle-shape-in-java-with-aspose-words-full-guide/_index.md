@@ -53,10 +53,6 @@ title: Criar forma retangular em Java com Aspose.Words – Guia Completo
 url: /pt/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar forma retangular em Java com Aspose.Words – Guia Completo
 
 Já se perguntou como **criar forma retangular** em Java sem lutar com APIs de desenho de baixo nível? Você não está sozinho. Muitos desenvolvedores precisam de uma maneira rápida e confiável de inserir um retângulo em um documento Word, dar a ele uma sombra sutil, ajustar sua transparência e, em seguida, gerar o resultado como PDF.  
@@ -242,8 +238,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

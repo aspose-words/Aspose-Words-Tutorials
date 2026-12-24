@@ -13,12 +13,6 @@ url: /id/java/content-management/aspose-words-java-document-manipulation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Warna Latar Belakang Halaman dengan Aspose.Words untuk Java
 
 Dalam tutorial ini Anda akan menemukan **cara mengatur warna latar belakang halaman** menggunakan Aspose.Words untuk Java dan menjelajahi tugas terkait seperti **mengubah warna halaman dokumen word**, **menggabungkan bagian dokumen**, **membuat gambar latar belakang dokumen**, serta **mengimpor sebuah bagian dari dokumen**. Pada akhir tutorial, Anda akan memiliki alur kerja siap produksi untuk menyesuaikan tampilan dan struktur file Word secara programatis.
@@ -269,11 +263,3 @@ J: Muat dokumen dengan `new Document("file.doc")`, panggil `setPageColor`, dan s
 **Terakhir Diperbarui:** 2025-11-26  
 **Diuji Dengan:** Aspose.Words untuk Java 25.3  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

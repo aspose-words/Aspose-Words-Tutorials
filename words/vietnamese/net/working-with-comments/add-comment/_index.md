@@ -71,23 +71,11 @@ og_description: Thêm bình luận của tác giả vào một đoạn văn cụ
 og_image_alt: Hướng dẫn cách thêm bình luận vào một đoạn văn trong tài liệu Word bằng Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn một Comment vào Đoạn Văn Cụ Thể trong Tài liệu Word bằng Aspose.Words
 Với Aspose.Words for .NET, bạn có thể thêm bình luận vào các tệp Word một cách lập trình. Hướng dẫn này hướng qua việc tạo một tài liệu mới, chèn ba đoạn văn, xác định đoạn thứ hai, và gắn một bình luận bao gồm thông tin tác giả và ngày tháng. Cuối cùng, tài liệu được lưu dưới dạng tệp DOCX giữ lại bình luận.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: Trong đoạn mã này, bình luận được liên kết với toàn bộ `P
 
 **Q: Tôi có cần chèn thủ công các dấu hiệu bình luận không, hay `AppendChild` tự động xử lý việc này?**  
 A: `AppendChild` thêm node `Comment` vào bộ sưu tập con của đoạn, và Aspose.Words tự động tạo các dấu bắt đầu/kết thúc bình luận cần thiết khi tài liệu được lưu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

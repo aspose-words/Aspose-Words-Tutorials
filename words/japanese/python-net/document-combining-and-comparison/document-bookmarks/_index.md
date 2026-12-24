@@ -7,12 +7,7 @@ weight: 11
 url: /ja/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントブックマークの力を活用する
-
 
 ## 導入
 
@@ -158,9 +153,3 @@ else:
 ### Aspose.Words for Python API ドキュメントにはどこでアクセスできますか?
 
  Aspose.Words for Python APIのドキュメントは以下にあります。[ここ](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

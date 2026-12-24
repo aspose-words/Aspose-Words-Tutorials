@@ -48,10 +48,6 @@ title: วิธีตั้งเงาใน Aspose.Words – ตัวอย�
 url: /th/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งเงาใน Aspose.Words – ตัวอย่าง Python
 
 เคยสงสัย **วิธีตั้งเงา** ให้กับรูปทรงใน Word โดยไม่ต้องเปิดเอกสารด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อต้องทำอัตโนมัติรายงานหรือสร้างเทมเพลตที่สอดคล้องกับแบรนด์ ข่าวดีคือ? ด้วย Aspose.Words for Python คุณสามารถปรับเงาของรูปทรง, ความทึบ, ความเบลอ, และระยะห่างได้เพียงไม่กี่บรรทัดของโค้ด
@@ -255,15 +251,9 @@ if __name__ == "__main__":
 
 เราได้ครอบคลุม **
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

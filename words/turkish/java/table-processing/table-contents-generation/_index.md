@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İçindekiler Üretimi
 
 ## giriiş
@@ -42,7 +36,6 @@ Word belgenizde dinamik İçindekiler tablosu oluşturmak için şu adımları i
 
 İlk adım yeni bir belge oluşturmak ve kullanmaktır `DocumentBuilder` onu manipüle etmek için sınıf.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Adım 2: İçindekiler Tablosunu Ekleyin
 
 Şimdi İçindekiler bölümünü belgenin başına ekleyelim.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Adım 3: İçindekiler Tablosunu Doldurmak İçin Başlıklar Ekleyin
 
 İçindekiler tablosunu doldurmak için başlık stilleri içeren paragraflar eklemeniz gerekir.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 İçindekiler düzeylerini göstermek için iç içe başlıklar ekleyin.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 En son başlıkların görüntülenebilmesi için İçindekiler alanının güncellenmesi gerekmektedir.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Adım 6: Belgeyi Kaydedin
 
 Son olarak belgeyi istediğiniz formatta kaydedin.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Evet, belgeyi PDF'e kaydederseniz İçindekiler tablosu PDF'te görünecektir. `
 
 ### Daha fazla dokümanı nerede bulabilirim?
 Şuna bir göz atın: [Java için Aspose.Words belgeleri](https://reference.aspose.com/words/java/) Daha fazla örnek ve ayrıntı için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

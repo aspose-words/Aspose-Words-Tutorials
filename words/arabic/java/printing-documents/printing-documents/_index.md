@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طباعة المستندات في Aspose.Words لـ Java
-
 
 إذا كنت ترغب في طباعة مستندات باستخدام Aspose.Words لجافا، فأنت في المكان المناسب. في هذا الدليل التفصيلي، سنشرح لك عملية طباعة المستندات باستخدام Aspose.Words لجافا باستخدام الكود المصدري المرفق.
 
@@ -217,14 +210,3 @@ class MultipagePrintDocument implements Printable
 ---
 
 بعد أن تعلمتَ بنجاح كيفية طباعة المستندات باستخدام Aspose.Words لجافا، يمكنك البدء بتطبيق هذه الميزة في تطبيقات جافا. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: 'Iterálja a dokumentumfigyelmeztetéseket: Hiányzó betűtípusok észl
 url: /hu/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumfigyelmeztetések iterálása – Hiányzó betűkészletek észlelése Java-ban
 
 Valaha is szükséged volt **dokumentumfigyelmeztetések iterálására**, amikor egy Word‑fájlt nyitsz meg, és kíváncsi vagy, hogy mely betűkészletek hiányoznak? Nem vagy egyedül. A hiányzó betűkészletek tönkretehetik egy jelentés megjelenését, és ha nincs mód a felderítésükre, előfordulhat, hogy egy olyan dokumentumot küldesz ki, ami egyáltalán nem hasonlít az eredetihez.  
@@ -151,8 +147,3 @@ Most már tudod, hogyan **iteráld a dokumentumfigyelmeztetéseket** az Aspose.W
 A következő lépésként érdemes megvizsgálni, hogyan **tölts be word dokumentumot** egyedi betűkészlet‑forrásokkal (például egy vállalati betűkészlet‑mappával), vagy hogyan ágyazd be a hiányzó betűkészleteket közvetlenül a fájlba, hogy a megjelenés minden gépen megmaradjon. Mindkét téma természetes folytatása annak, amit itt megtanultál.
 
 Boldog kódolást, és legyenek a PDF‑jeid mindig úgy formázva, ahogy elvárod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

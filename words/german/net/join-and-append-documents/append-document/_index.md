@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument anhängen
-
 
 ## Einführung
 
@@ -108,14 +101,3 @@ Sie erhalten Unterstützung durch den Besuch der [Aspose-Supportforum](https://f
 ### 5. Kann ich Dokumente unterschiedlicher Formate anhängen?
 
 Ja, Aspose.Words unterstützt verschiedene Formate und Sie können Dokumente in verschiedenen Formaten wie DOCX, DOC, RTF usw. anhängen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

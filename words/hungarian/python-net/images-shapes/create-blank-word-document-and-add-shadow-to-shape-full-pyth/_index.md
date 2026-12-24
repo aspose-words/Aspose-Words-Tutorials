@@ -62,10 +62,6 @@ title: Üres Word-dokumentum létrehozása és árnyék hozzáadása alakzathoz 
 url: /hu/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word-dokumentum létrehozása és árnyék hozzáadása alakzathoz – Teljes Python útmutató
 
 Valaha szükséged volt **üres Word-dokumentum létrehozása**-ra a semmiből, majd egy alakzatot szeretnél kiemelni egy finom árnyékkal? Nem vagy egyedül. Akár sablonmotorral dolgozol, akár csak egy jelentést prototípozol, az árnyék hozzáadása egy alakzathoz professzionális megjelenést kölcsönöz a Word-fájljaidnak.
@@ -267,8 +263,3 @@ Mindez a jelen cikkben bemutatott alapelveken épül, így bátran kísérletezz
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

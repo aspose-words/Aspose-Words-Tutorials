@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้องค์ประกอบเอกสาร
-
 
 หากคุณเป็นนักพัฒนา Java ที่ต้องการใช้ประโยชน์จากความสามารถของ Aspose.Words for Java ในงานประมวลผลเอกสาร คุณมาถูกที่แล้ว ในบทความนี้ เราจะแนะนำคุณเกี่ยวกับการใช้องค์ประกอบเอกสารอย่างมีประสิทธิภาพโดยใช้บทช่วยสอน Aspose.Words for Java
 
@@ -46,7 +39,6 @@
 ### [สร้างเอกสาร Word ว่างด้วยปุ่มคำสั่ง – คู่มือทีละขั้นตอน](./create-blank-word-document-with-a-command-button-step-by-ste/)
 เรียนรู้วิธีสร้างเอกสาร Word ว่างและเพิ่มปุ่มคำสั่งด้วยขั้นตอนง่ายๆ ใน Aspose.Words สำหรับ Java
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [การใช้ความคิดเห็นใน Aspose.Words สำหรับ Java](./using-comments/)
 เรียนรู้วิธีใช้คำอธิบายประกอบใน Aspose.Words สำหรับ Java บทช่วยสอนแบบทีละขั้นตอนสำหรับการเพิ่มและปรับแต่งคำอธิบายประกอบในเอกสารของคุณ
@@ -137,13 +129,3 @@
 ### [วิธีสร้างปุ่มแมโครในเอกสาร Word ด้วย Aspose.Words สำหรับ Java](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 เรียนรู้วิธีเพิ่มปุ่มแมโครในเอกสาร Word ด้วย Aspose.Words for Java อย่างละเอียด
 ### [ตั้งค่าข้อความตัวแทนในคอนเทนต์คอนโทรลของ Word ด้วย C#](./set-placeholder-text-in-a-word-content-control-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,23 +65,11 @@ og_description: Märk snabbt en diagramserie i Word med Aspose.Words och se den 
 og_image_alt: Skärmbild som visar ett Word‑dokument med ett histogramdiagram som innehåller en märkt dataserie skapad med Aspose.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till en namngiven dataserie i ett histogramdiagram i Word med Aspose.Words för .NET
 Den här handledningen visar hur du skapar ett Word‑dokument med Aspose.Words för .NET, infogar ett histogramdiagram och lägger till en märkt dataserie med hjälp av overloaden ChartSeriesCollection.Add som accepterar ett namn och värden. Genom att namnge serien kan du tydligt identifiera varje dataset i diagrammet, vilket gör den visuella utskriften lättare att läsa och tolka.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: Overloaden förväntar sig en `double[]`; om du har `int[]` eller andra numer
 
 **Q: Kommer serienamnet jag anger att visas i diagrammet automatiskt?**  
 A: Strängen som skickas som första argument (t.ex. "Demo Series") används som serietitel och visas som standard i diagrammets legend.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /zh-hant/java/document-loading-and-saving/saving-documents-as-markdown/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 轉換為 Markdown（使用 Aspose.Words for Java）
 
 ## 簡介：使用 Aspose.Words for Java 將 Word 轉換為 Markdown
@@ -188,11 +182,3 @@ A: 請造訪 [文件說明](https://reference.aspose.com/words/java/) 取得更�
 **最後更新：** 2026-02-24  
 **測試環境：** Aspose.Words for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

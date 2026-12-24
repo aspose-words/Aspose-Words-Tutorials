@@ -7,12 +7,6 @@
 "weight": 1580
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés táblázatstílusokkal és formázással
 
 Az Aspose.Words for .NET szövegszerkesztéssel, táblázatstílusokkal és formázással foglalkozó oktatóanyagai értékes forrást biztosítanak azoknak a fejlesztőknek, akik hatékonyan szeretnék kezelni és formázni a táblázatokat Word-dokumentumaikban. Az oktatóanyagok a táblázatstílusok alapvető fogalmait tárgyalják, például a táblázatstílusok létrehozását, módosítását és törlését. Azt is elmagyarázzák, hogyan alkalmazhatunk előre definiált és egyéni stílusokat táblázatokra, valamint hogyan formázhatjuk a cellákat, szegélyeket és más táblázatelemeket.
@@ -40,14 +34,3 @@ Ezek az oktatóanyagok segítenek a fejlesztőknek elsajátítani a táblázatok
 | [Feltételes formázás definiálása](./define-conditional-formatting/) | Ismerje meg, hogyan definiálhat feltételes formázást Word-dokumentumokban az Aspose.Words for .NET segítségével. Fokozza dokumentuma vizuális megjelenését és olvashatóságát útmutatónkkal. |
 | [Táblázatcellák formázásának beállítása](./set-table-cell-formatting/) | Dobd fel Word-dokumentumaidat professzionális táblázatcella-formázással az Aspose.Words for .NET segítségével. Ez a lépésről lépésre szóló útmutató leegyszerűsíti a folyamatot. |
 | [Táblázat sorformázásának beállítása](./set-table-row-formatting/) | Útmutatónkkal megtanulhatod, hogyan állíthatod be a táblázat sorainak formázását Word dokumentumokban az Aspose.Words for .NET használatával. Tökéletes a jól formázott és professzionális dokumentumok létrehozásához. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

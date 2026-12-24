@@ -24,10 +24,6 @@ title: DOCX'i TXT Olarak Kaydetme – Tam Rehber
 url: /tr/java/document-conversion-and-export/how-to-save-docx-as-txt-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i TXT Olarak Kaydetme – Tam Kılavuz
 
 Hiç **how to save docx** dosyalarını düz‑metin olarak kaydederken zahmetle yazdığınız matematik denklemlerini kaybetmek istemediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, yalnızca `.txt` kabul eden sonraki aşama boru hatlarına Word belgelerini aktarmak zorunda, ancak yine de denklemlerin korunmasını istiyor—belki LaTeX, MathML ya da basit metin olarak.  
@@ -240,8 +236,3 @@ Bir sonraki adıma hazır mısınız? Bu rutini bir dosya‑izleyici servisiyle 
 ![DOCX'i TXT olarak kaydetme diyagramı](https://example.com/placeholder.png "DOCX'i TXT olarak kaydetme akışını gösteren diyagram")
 
 *Image alt text:* **Aspose.Words kullanarak docx'i txt olarak kaydetmeyi gösteren diyagram, belgeyi yüklemeden matematiği MathML olarak dışa aktarmaya kadar her adımı vurgular.**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

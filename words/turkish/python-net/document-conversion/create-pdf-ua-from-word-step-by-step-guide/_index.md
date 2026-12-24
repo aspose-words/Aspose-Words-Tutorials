@@ -25,10 +25,6 @@ title: Word'den PDF UA Oluşturma – Adım Adım Rehber
 url: /tr/python/document-conversion/create-pdf-ua-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten PDF UA Oluşturma – Adım Adım Kılavuz
 
 Word dosyasından **PDF UA** oluşturmanız gerektiğinde ama hangi API çağrısının gerçekten erişilebilirliği garanti ettiğinden emin olmadığınız oldu mu? Tek başınıza değilsiniz. Birçok geliştirici bir DOCX'e bakar, “Save As PDF”e tıklar ve ortaya çıkan dosyanın hâlâ WCAG kontrollerini geçememesine şaşırır.  
@@ -229,8 +225,3 @@ Bu varyasyonlarla denemeler yapmaktan çekinmeyin; temel desen aynı kalır: yü
 ### TL;DR
 
 Aspose.Words for Python kullanarak bir Word belgesinden **PDF UA** nasıl **create PDF UA** edeceğinizi gösterdik. Script `input.docx` dosyasını yükler, `PdfSaveOptions`'ı `PDF_UA_1` olarak ayarlar ve `output.pdf` olarak yazar. Birkaç opsiyonel doğrulama adımıyla ortaya çıkan dosyanın gerçekten erişilebilir olduğundan emin olabilirsiniz. Artık **convert word to pdf**, **export docx as pdf**, **generate accessible pdf** ve **save document as pdf** işlemlerini tek, öz bir kod tabanı ile yapabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

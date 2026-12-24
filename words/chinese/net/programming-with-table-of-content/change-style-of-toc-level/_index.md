@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中更改目录样式
 
 ## 介绍
@@ -89,14 +83,3 @@ Aspose.Words for .NET 是一个付费库，但你可以获得 [免费试用](htt
 
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多文档？
 您可以找到更详细的文档 [这里](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

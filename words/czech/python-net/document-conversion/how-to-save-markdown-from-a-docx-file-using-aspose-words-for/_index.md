@@ -38,10 +38,6 @@ title: Jak uložit Markdown z DOCX souboru pomocí Aspose.Words pro Python
 url: /cs/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Markdown ze souboru DOCX pomocí Aspose.Words pro Python
 
 Pokud potřebujete **jak uložit markdown** z dokumentu Word, tento tutoriál ukazuje přesné kroky s Aspose.Words pro Python. Ať už vytváříte generátor statických stránek, připravujete dokumentaci nebo extrahujete obsah pro znalostní bázi, můžete převést docx na markdown, zachovat rovnice a řídit výstup pomocí několika řádků kódu.
@@ -196,8 +192,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést docx na markdown pomocí Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [Jak exportovat markdown z DOCX pomocí Aspose.Words pro Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Jak uložit Word jako markdown a zachovat rovnice s Aspose.Words pro Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

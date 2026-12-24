@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozwiąż nazwy czcionek
 
 ## Wstęp
@@ -108,14 +102,3 @@ Może się tak zdarzyć, jeśli czcionki nie zostaną prawidłowo rozwiązane po
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Words dla .NET?
 Możesz uzyskać wsparcie od [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

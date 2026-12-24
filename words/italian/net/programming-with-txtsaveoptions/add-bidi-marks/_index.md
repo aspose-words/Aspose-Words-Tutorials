@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere segni Bidi nel documento Word
 
 ## Introduzione
@@ -98,14 +92,3 @@ Nell'esempio fornito, il documento viene salvato come file di testo. Tuttavia, A
 
 ### Dove posso trovare maggiori informazioni su Aspose.Words per .NET?
 Puoi esplorare di più su Aspose.Words per .NET tramite [Documentazione di Aspose](https://reference.aspose.com/words/net/) e accedere al [Forum di supporto](https://forum.aspose.com/c/words/8) per ulteriore assistenza.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

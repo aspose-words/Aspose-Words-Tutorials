@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모양을 이용한 단어 처리
 
 Aspose.Words for .NET 튜토리얼은 Word 문서에서 도형을 조작하고 관리하는 방법에 대한 포괄적인 가이드를 제공합니다. 이 튜토리얼에서는 도형을 만들고, 수정하고, 삭제하는 방법과 색상, 크기, 위치 및 기타 속성을 사용자 지정하는 방법을 단계별로 설명합니다. 튜토리얼에는 이해하기 쉬운 코드 예제와 단계별 설명이 포함되어 있어 쉽게 이해하고 구현할 수 있습니다.
@@ -59,13 +53,3 @@ Aspose.Words for .NET을 사용하고 이 튜토리얼을 따라 하면 Word 문
 | [C#를 사용하여 Word에 사각형 모양 삽입 – 전체 가이드](./insert-rectangle-shape-in-word-with-c-complete-guide/) | C# 코드로 Word 문서에 사각형 도형을 삽입하고 속성을 설정하는 전체 단계별 가이드입니다. |
 | [C#를 사용하여 프로그래밍 방식으로 Word 문서 만들기 및 그룹 모양 추가](./create-word-document-programmatically-and-group-shapes-in-c/) | C# 코드로 Word 문서를 생성하고 그룹 모양을 추가하는 방법을 단계별로 안내합니다. |
 | [빈 Word 문서 만들기 및 사각형 도형 추가](./create-a-blank-word-document-and-add-a-rectangle-shape/) | 빈 Word 문서에 사각형 도형을 삽입하는 방법을 단계별로 안내합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

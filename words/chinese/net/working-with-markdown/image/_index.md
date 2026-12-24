@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图像
 
 ## 介绍
@@ -84,14 +78,3 @@ Aspose.Words 支持各种图像格式，包括 JPEG、PNG、BMP、GIF 等。
 
 ### 如何免费试用 Aspose.Words for .NET？  
 您可以从 [Aspose 网站](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

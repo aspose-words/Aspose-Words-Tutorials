@@ -22,10 +22,6 @@ title: 'वर्ड से पीडीएफ ट्यूटोरियल: A
 url: /hi/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word to PDF ट्यूटोरियल – C# में DOCX को PDF में कनवर्ट करें
 
 क्या आपने कभी सोचा है कि **Word to PDF ट्यूटोरियल** को एक काम करने वाला कोड कैसे बनाया जाए? शायद आपके पास *.docx* फ़ाइलों का एक बैच है और आपको उन्हें PDF में चाहिए, या आप उस मुश्किल आवश्यकता को पूरा करने की कोशिश कर रहे हैं कि फ्लोटिंग शैप्स इनलाइन रहें। संक्षेप में, आप **docx को pdf में कनवर्ट** करने का एक भरोसेमंद तरीका चाहते हैं बिना सिर दर्द के।
@@ -225,8 +221,3 @@ namespace WordToPdfDemo
 अब आप प्रयोग कर सकते हैं—शायद वॉटरमार्क जोड़ें, PDF एन्क्रिप्ट करें, या इस कनवर्ज़न को वेब API में इंटीग्रेट करें। संभावनाएँ अनंत हैं, और क्योंकि कोड पूरी तरह से स्व‑निहित है, आप इसे अभी किसी भी .NET प्रोजेक्ट में डाल सकते हैं।
 
 और सवाल हों तो नीचे कमेंट करें या संबंधित टॉपिक्स जैसे **cloud function में docx को कैसे कनवर्ट करें**, या **Open XML SDK जैसी अन्य लाइब्रेरीज़ के साथ word को pdf में कैसे सेव करें** को एक्सप्लोर करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

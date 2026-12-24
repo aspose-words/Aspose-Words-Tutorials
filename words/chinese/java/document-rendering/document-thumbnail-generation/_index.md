@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档缩略图生成
-
 
 ## 文档缩略图生成简介
 
@@ -91,14 +84,3 @@ stream.writeTo(outputStream);
 ### 在哪里可以找到 Aspose.Words for Java 的更多文档？
 
 您可以在 Aspose.Words for Java 文档页面上找到全面的文档和 API 参考 [这里](https://reference。aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

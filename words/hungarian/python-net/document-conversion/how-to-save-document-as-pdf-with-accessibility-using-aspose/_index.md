@@ -39,10 +39,6 @@ title: Hogyan menthetünk dokumentumot PDF-ként hozzáférhetőséggel az Aspos
 url: /hu/python/document-conversion/how-to-save-document-as-pdf-with-accessibility-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a dokumentumot PDF‑ként hozzáférhetőséggel az Aspose.Words használatával
 
 Ha **PDF‑ként szeretné menteni a dokumentumot**, miközben megfelel a PDF/UA hozzáférhetőségi szabványoknak, ez az útmutató pontosan megmutatja, hogyan. Megtanulja, hogyan generáljon hozzáférhető PDF‑et egy Word‑fájlból Pythonban, az Aspose.Words beépített funkcióinak használatával.
@@ -206,8 +202,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hozzáférhető PDF generálása Python‑ban – Teljes lépésről‑lépésre útmutató](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
 - [Hogyan exportáljunk Word‑ot PDF‑be és generáljunk hozzáférhető PDF/UA‑t](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 - [PDF létrehozása Word dokumentumból Python‑ban – Lépésről‑lépésre útmutató](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

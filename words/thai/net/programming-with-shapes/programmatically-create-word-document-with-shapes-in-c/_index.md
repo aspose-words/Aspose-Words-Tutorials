@@ -47,10 +47,6 @@ title: สร้างเอกสาร Word พร้อมรูปทรง�
 url: /th/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word พร้อมรูปทรงโดยอัตโนมัติด้วย C#
 
 หากคุณต้องการ **สร้างเอกสาร Word โดยอัตโนมัติ** ที่มีกราฟิกแบบกำหนดเอง คำแนะนำนี้จะแสดงวิธีทำด้วย Aspose.Words for .NET คุณจะได้เรียนรู้การแทรกรูปสี่เหลี่ยม, เพิ่มรูปทรงอื่น ๆ, จัดกลุ่มรูปทรงเหล่านั้น, และสุดท้ายบันทึกรูปทรงลงใน Word—ทั้งหมดในไม่กี่บรรทัดของ C#.
@@ -172,8 +168,3 @@ Console.WriteLine($"Document saved to {outputPath}");
 - [Create Word Document – Insert Rectangle Shape & Shadow in C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Create word document programmatically and group shapes in C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programmatically create a Word document with a group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

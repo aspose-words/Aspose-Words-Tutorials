@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встроить шрифты в PDF-документ
 
 ## Введение
@@ -102,14 +96,3 @@ Aspose.Words для .NET предлагает бесплатную пробну�
 
 ### Можно ли встраивать шрифты в другие форматы документов с помощью Aspose.Words для .NET?
 Да, Aspose.Words для .NET поддерживает различные форматы документов, и во многие из них можно встраивать шрифты.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

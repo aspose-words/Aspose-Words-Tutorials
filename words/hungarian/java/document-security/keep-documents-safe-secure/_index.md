@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan őrizze meg dokumentumait biztonságban
-
 
 Ebben a digitális korban, ahol az információ kulcsfontosságú, a dokumentumok biztonsága rendkívül fontos. Legyen szó személyes fájlokról, üzleti dokumentumokról vagy bizalmas adatokról, kulcsfontosságú megvédeni őket a jogosulatlan hozzáféréstől és a potenciális fenyegetésektől. Ebben az átfogó útmutatóban végigvezetjük Önt a dokumentumok biztonságossá tételének folyamatán az Aspose.Words for Java segítségével, amely egy hatékony szövegszerkesztő és dokumentummanipulációs könyvtár.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. Biztonságos dokumentumok konvertálása más formátumokba
 
 Az Aspose.Words for Java lehetővé teszi a biztonságos dokumentumok különféle formátumokba, például PDF-be vagy HTML-be konvertálását is:
@@ -200,13 +192,3 @@ Nem, az Aspose.Words nem biztosít jelszó-helyreállítási funkciókat. Ügyel
 
 ### Testreszabhatom a vízjelek megjelenését?
 Igen, teljes mértékben testreszabhatja a vízjelek megjelenését, beleértve a szöveget, a betűtípust, a színt, a méretet és az elforgatást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

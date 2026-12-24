@@ -34,10 +34,6 @@ title: إنشاء مخطط شعاعي وإدراج المخطط في Word باس
 url: /ar/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط قطري وإدراج المخطط في Word باستخدام Java
 
 إذا كنت بحاجة إلى **إنشاء مخطط قطري** في ملف Word باستخدام Java، فإن هذا الدليل يوضح لك بالضبط كيفية ذلك. ستتعرف على كيفية **إدراج المخطط في Word**، وضبط أبعاد المخطط، وإنشاء **مستند Word فارغ** من الصفر.
@@ -234,8 +230,3 @@ public class RadialChartExample {
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [إنشاء مستند Word بـ Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [إدراج مخطط منطقة في مستند Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

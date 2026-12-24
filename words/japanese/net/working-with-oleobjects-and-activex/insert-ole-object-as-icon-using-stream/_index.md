@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ストリームを使用してOLEオブジェクトをアイコンとして挿入
 
 ## 導入
@@ -105,14 +99,3 @@ doc.Save(dataDir + "WorkingWithOleObjectsAndActiveX.InsertOleObjectAsIconUsingSt
 
 ### 埋め込まれたオブジェクトを埋め込むのではなく、リンクすることは可能ですか?
 はい、Aspose.Words では、ファイルの内容を埋め込まずにファイルを参照する、リンクされた OLE オブジェクトを挿入できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

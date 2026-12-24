@@ -31,10 +31,6 @@ title: Java 中的數位簽署 PFX 檔案 – 完整指南
 url: /zh-hant/java/document-security/digital-signature-pfx-file-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 中的數位簽章 PFX 檔案 – 完整指南
 
 有沒有想過如何在 Java 中使用 **digital signature pfx file** 來簽署文件？你並不孤單——許多開發者在需要在沒有第三方服務的情況下套用具法律效力的簽章時，都會遇到相同的障礙。好消息是？只要掌握正確步驟並寫一點程式碼，這其實相當簡單。
@@ -257,8 +253,3 @@ MEUCIQDa1b... (truncated for brevity)
 - [使用憑證持有者為 PDF 加入數位簽章](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
 - [偵測 Word 文件的數位簽章](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Aspose Words Java 數位簽章管理](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

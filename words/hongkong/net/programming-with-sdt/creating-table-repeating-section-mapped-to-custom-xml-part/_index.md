@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立對應到自訂 XML 部分的表重複部分
 
 ## 介紹
@@ -128,14 +122,3 @@ SDT（也稱為內容控制）是文件中用於包含結構化資料的有界�
 
 ### 如何為重複部分添加更多行？
 重複部分會自動複製已對應的 XML 路徑中每個項目的行結構。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

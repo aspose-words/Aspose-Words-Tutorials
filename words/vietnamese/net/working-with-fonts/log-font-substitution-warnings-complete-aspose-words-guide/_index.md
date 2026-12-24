@@ -21,10 +21,6 @@ title: Ghi nhật ký Cảnh báo Thay thế Phông chữ – Hướng dẫn To�
 url: /vi/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Log Font Substitution Warnings – Complete Aspose.Words Guide
 
 Ghi lại các cảnh báo thay thế phông chữ là điều cần thiết khi bạn muốn đảm bảo tài liệu Word hiển thị chính xác như khi nó được tải bởi Aspose.Words. Nếu bạn từng tự hỏi **cách phát hiện phông chữ thiếu** hoặc muốn biết **cách ghi lại các phông chữ thiếu**, bạn đang ở đúng chỗ.  
@@ -190,8 +186,3 @@ Hãy lấy mã, điều chỉnh logger cho phù hợp với stack của bạn, v
 - Khám phá API `FontSettings` của Aspose.Words để cung cấp các phông chữ dự phòng tùy chỉnh.
 
 Có câu hỏi hoặc kịch bản khó khăn? Để lại bình luận, chúng ta sẽ cùng giải quyết. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

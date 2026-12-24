@@ -48,10 +48,6 @@ title: كيفية إدراج زر أمر في مستند Word باستخدام J
 url: /ar/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج زر أمر في مستند Word باستخدام Java
 
 إذا كنت بحاجة إلى **إدراج زر أمر** في ملف Word، فإن هذا الدليل يوضح لك حلاً كاملاً باستخدام Aspose.Words for Java. سترى كيفية إضافة عنصر تحكم نموذج، ضبط التسمية التوضيحية له، وتعيين اسم الزر دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -219,8 +215,3 @@ public class InsertCommandButtonDemo {
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [إدراج حقل نموذج صندوق اختيار (Combo Box) في مستند Word](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [إدراج حقل نموذج مربع اختيار (Check Box) في مستند Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

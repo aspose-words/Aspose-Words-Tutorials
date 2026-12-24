@@ -26,10 +26,6 @@ title: Hogyan exportáljunk LaTeX-et a Wordből – DOCX konvertálása TXT-be e
 url: /hu/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX-et Word-ből – DOCX konvertálása TXT-be egyenletekkel
 
 Gondolkodtál már azon, **hogyan exportáljunk LaTeX-et** egy Word dokumentumból anélkül, hogy kézzel másolnád ki minden képletet? Nem vagy egyedül. A legtöbb fejlesztő szembe ütközik egy akadállyal, amikor ki kell nyernie az egyenleteket egy *.docx*-ből, és egy LaTeX‑tudó folyamatba kell betáplálni őket.  
@@ -218,8 +214,3 @@ Készen állsz a következő kihívásra? Próbáld ki a **save docx as txt** me
 ---
 
 ![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

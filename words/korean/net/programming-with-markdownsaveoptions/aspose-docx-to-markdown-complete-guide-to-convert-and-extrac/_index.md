@@ -46,10 +46,6 @@ title: Aspose docx를 markdown으로 – 변환 및 이미지 추출 완전 가�
 url: /ko/net/programming-with-markdownsaveoptions/aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose docx to markdown – 변환 및 이미지 추출 완전 가이드
 
 임베디드된 그림을 잃지 않고 **aspose docx to markdown** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 특히 차트나 스크린샷이 포함된 Word 보고서를 가벼운 markdown 파일로 변환해야 할 때 난관에 봉착합니다. 이 튜토리얼에서는 **docx에서 이미지 추출** 을 실용적이고 엔드‑투‑엔드 솔루션으로 단계별로 안내하고, markdown 파일을 저장하며 각 설정이 왜 중요한지 설명합니다.
@@ -267,9 +263,3 @@ class Program
 ## 다음에 배울 내용은?
 
 이 가이드에서 시연한 기술을 기반으로 하는 관련 주제 튜토리얼을 아래에서 확인할 수 있습니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움을 줍니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

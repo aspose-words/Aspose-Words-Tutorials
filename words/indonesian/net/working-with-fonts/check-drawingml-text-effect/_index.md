@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Periksa Efek Teks DrawingML
 
 ## Perkenalan
@@ -90,7 +84,6 @@ Baris kode ini akan dicetak `true` atau `false` tergantung pada apakah setiap ef
 
 Selamat! Anda baru saja mempelajari cara memeriksa efek teks DrawingML dalam dokumen Word menggunakan Aspose.Words untuk .NET. Fitur canggih ini memungkinkan Anda mendeteksi dan memanipulasi pemformatan teks yang canggih secara terprogram, sehingga Anda memiliki kendali yang lebih besar atas tugas pemrosesan dokumen Anda.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Apa itu efek teks DrawingML?
@@ -107,14 +100,3 @@ Ya, Anda dapat mengunduh [uji coba gratis](https://releases.aspose.com/) untuk m
 
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Words untuk .NET?
 Anda dapat menemukan dokumentasi terperinci di [Halaman Dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení možností osnovy v dokumentu PDF
 
 ## Zavedení
@@ -109,14 +103,3 @@ Ano, obrysy můžete odstranit pomocí softwaru pro úpravu PDF, ale po vytvoře
 ### Jaké další možnosti ukládání PDF mohu nakonfigurovat pomocí Aspose.Words?
 
 Aspose.Words nabízí různé možnosti, jako je nastavení úrovně kompatibility s PDF, vkládání písem a úprava kvality obrazu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

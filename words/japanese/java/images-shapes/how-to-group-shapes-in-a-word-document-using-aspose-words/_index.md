@@ -56,10 +56,6 @@ title: Aspose.Words を使用して Word 文書で図形をグループ化する
 url: /ja/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word 文書で図形をグループ化する方法
 
 Word ファイルで **図形をグループ化する方法** が必要な場合、このチュートリアルでは完全な Java ソリューションを示します。**図形のサイズを設定する**、**文書に画像を挿入する**、**グループに画像を追加する**、そして **長方形の図形を作成する** 方法を、わかりやすい解説と実行可能なコードサンプルとともに確認できます。
@@ -235,8 +231,3 @@ Microsoft Word で *GroupShapesDemo.docx* を開くと:
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

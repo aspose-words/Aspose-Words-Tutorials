@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar seções no Word
-
 
 ## Introdução
 
@@ -138,14 +131,3 @@ Não, as seções não podem ser aninhadas umas nas outras. No entanto, você po
 ### Onde posso encontrar mais recursos no Aspose.Words?
 
 Para mais informações, você pode visitar o [Documentação do Aspose.Words](https://reference.aspose.com/words/net/) ou o [fórum de suporte](https://forum.aspose.com/c/words/8) para ajuda e discussões.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s dokumenty
-
-
 
 Chcete zvládnout umění manipulace s dokumenty v Javě? Už nehledejte! V tomto článku vás provedeme světem tutoriálů Aspose.Words pro Javu a vybavíme vás znalostmi a dovednostmi potřebnými k vynikajícímu zpracování dokumentů.
 
@@ -178,11 +170,3 @@ Naučte se, jak přidávat ActiveX ovládací prvky v C# — vložit ActiveX ovl
 
 ### [Vložení příkazového tlačítka do dokumentu pomocí ovládacích prvků ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 Vložte příkazové tlačítko do dokumentu pomocí ActiveX. Naučte se, jak přidat interaktivní tlačítko, nastavit text tlačítka a přidat ActiveX ovládací prvek během několika kroků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

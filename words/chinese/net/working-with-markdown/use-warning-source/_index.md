@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用警告源
 
 ## 介绍
@@ -114,14 +108,3 @@ Aspose.Words for .NET 是一个用于以编程方式处理 Word 文档的库。�
 
 ### 如何使用 Aspose.Words 以不同的格式保存文档？
 您可以使用以下方式将文档保存为各种格式（例如 DOCX、PDF、Markdown） `Save` 方法 `Document` 类，指定所需的格式作为参数。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Сохраните DOCX в PDF с помощью Aspose.Words – пол
 url: /ru/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить DOCX как PDF с помощью Aspose.Words – Полное пошаговое руководство
 
 Когда‑нибудь задавались вопросом, как **сохранить DOCX как PDF** без потери расположения плавающих фигур? Вы не одиноки — разработчики постоянно сталкиваются с перемещёнными графическими элементами, когда просто вызывают общий конвертер. Хорошая новость в том, что Aspose.Words предоставляет тонкую настройку, позволяя PDF выглядеть точно так же, как оригинальный файл Word.
@@ -230,17 +226,10 @@ print(f"PDF page count: {pdf_doc.pages.count}")
 
 ![Диаграмма, показывающая конвертацию DOCX в PDF с обработкой фигур](image.png "диаграмма сохранения docx как pdf")
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
 - [Как экспортировать LaTeX из Word: конвертировать DOCX в Markdown и сохранить как PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Как конвертировать Word в PDF с помощью Aspose.Words для Java](/words/english/java/document-converting/using-document-converting/)
 - [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words для Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

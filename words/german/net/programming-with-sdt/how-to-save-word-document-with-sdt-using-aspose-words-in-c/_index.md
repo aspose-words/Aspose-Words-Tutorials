@@ -51,10 +51,6 @@ title: Wie man ein Word‑Dokument mit SDT mithilfe von Aspose.Words in C# speic
 url: /de/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So speichern Sie ein Word-Dokument mit SDT mithilfe von Aspose.Words in C#
 
 Wenn Sie **how to save word document with sdt** benötigen, bietet Ihnen dieses Tutorial eine sofort einsatzbereite Lösung. Sie sehen, wie man ein Structured Document Tag (SDT) erstellt, Standardinhalt hinzufügt und die Änderungen auf die Festplatte speichert – alles mit Aspose.Words für .NET.
@@ -240,8 +236,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Word als PDF speichern mit Aspose.Words – Vollständige C#‑Anleitung](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Inline‑Bild in Word‑Dokument einfügen mit Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

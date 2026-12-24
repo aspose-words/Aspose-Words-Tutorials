@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Autolink
 
 ## Introduction
@@ -102,14 +96,3 @@ Oui, vous pouvez styliser les hyperliens différemment en définissant le `Font`
 
 ### Comment puis-je mettre à jour ou modifier un lien hypertexte existant ?
 Vous pouvez mettre à jour un lien hypertexte existant en y accédant via les nœuds du document et en modifiant ses propriétés.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

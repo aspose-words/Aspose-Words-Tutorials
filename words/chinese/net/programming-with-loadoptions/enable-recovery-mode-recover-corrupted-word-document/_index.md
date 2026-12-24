@@ -43,10 +43,6 @@ title: 启用恢复模式 – 恢复损坏的 Word 文档
 url: /zh/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 启用恢复模式 – 恢复损坏的 Word 文档
 
 是否曾尝试打开一个 **损坏的 docx**，却只看到错误对话框盯着你？这令人沮丧，尤其是当文件中包含数周的工作时。幸运的是，Aspose.Words 提供了一种 *启用恢复模式* 的方法，让你无需手动复制粘贴即可尝试挽救内容。
@@ -242,8 +238,3 @@ Recovered document saved to: C:\Temp\recovered.docx
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [如何恢复 docx – 设置恢复模式并打开损坏的 Word 文件](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

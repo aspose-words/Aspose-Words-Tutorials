@@ -22,10 +22,6 @@ title: 如何从 Word 导出 LaTeX —— 将 DOCX 转换为含公式的 TXT
 url: /zh/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 导出 LaTeX – 将 DOCX 转换为带公式的 TXT
 
 是否曾经想过 **如何导出 LaTeX** 从 Word 文档而无需手动复制每个公式？你并不是唯一的。大多数开发者在需要将公式从 *.docx* 中提取并输入到支持 LaTeX 的流水线时都会遇到障碍。  
@@ -214,8 +210,3 @@ Aspose 并未提供原生的 `.tex` 写入器，但导出后你可以将 `.txt` 
 ---
 
 ![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

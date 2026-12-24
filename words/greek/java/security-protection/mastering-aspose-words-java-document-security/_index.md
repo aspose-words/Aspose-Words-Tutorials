@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατακτήστε την ασφάλεια και τη βελτιστοποίηση εγγράφων με το Aspose.Words Java
 
 ## Εισαγωγή
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## Πρακτικές Εφαρμογές
 1. **Ασφαλής κοινοποίηση εμπιστευτικών αναφορών:** Χρησιμοποιήστε προστασία με κωδικό πρόσβασης για να διασφαλίσετε ότι οι ευαίσθητες επιχειρηματικές αναφορές είναι προσβάσιμες μόνο από εξουσιοδοτημένο προσωπικό.
 2. **Ροές εργασίας συνεργατικής επεξεργασίας:** Διατηρήστε τα δεδομένα των δελτίων δρομολόγησης για απρόσκοπτες αναθεωρήσεις και εγκρίσεις εγγράφων στις ρυθμίσεις της ομάδας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

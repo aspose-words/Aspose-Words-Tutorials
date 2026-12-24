@@ -61,10 +61,6 @@ title: C# में Word चार्ट में डेटा लेबल क
 url: /hi/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word चार्ट में डेटा लेबल कैसे जोड़ें C# – चरण‑दर‑चरण गाइड
 
 यदि आपको Word दस्तावेज़ के भीतर मौजूद चार्ट में **how to add data labels** जोड़ने की आवश्यकता है, तो यह गाइड आपको वह सटीक कोड दिखाता है जिसे आपको चलाना होगा। आप देखेंगे कि चार्ट प्रॉपर्टीज़ को कैसे संपादित करें, चार्ट डेटा लेबल को केंद्र में रखें, चार्ट में प्रतिशत दिखाएँ, और किसी भी परिदृश्य के लिए चार्ट डेटा लेबल को कस्टमाइज़ करें।
@@ -241,8 +237,3 @@ chart.Title.Font.Size = 14;
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

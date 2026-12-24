@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentalternativ och inställningar
-
 
 ## Introduktion till dokumentalternativ och inställningar i Aspose.Words-handledningar
 
@@ -74,13 +67,3 @@ Lär dig återställa skadade docx-filer med Aspose.Words i Python. En detaljera
 
 ### [Hur man återställer korrupta docx‑filer i Python med Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Lär dig hur du återställer korrupta docx‑filer i Python med Aspose.Words. Den här guiden visar också hur du återställer en korrupt Word‑fil och laddar ett Word‑dokument med återställningsalternativ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

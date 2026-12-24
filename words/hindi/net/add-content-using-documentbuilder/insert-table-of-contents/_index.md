@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में विषय सूची डालें
 
 ## परिचय
@@ -136,14 +130,3 @@ Aspose.Words एक ही दस्तावेज़ में विभिन
 
 ### मैं Aspose.Words के लिए और अधिक सहायता और समर्थन कहां पा सकता हूं?
 अधिक सहायता के लिए, कृपया यहां जाएं [Aspose.Words फ़ोरम](https://forum.aspose.com/c/words/8) या जाँच करें [आधिकारिक दस्तावेज](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Определение расширения файла при конве�
 url: /ru/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определение расширения файла при конвертации DOCX в Markdown – Полное руководство
 
 Задумывались ли вы когда‑нибудь, как **определять расширение файла** для каждого ресурса, который появляется из DOCX при его преобразовании в Markdown? Вы не одиноки. Во многих реальных проектах нам нужно **конвертировать docx в markdown**, извлекать каждое изображение и сохранять диаграммы в виде чётких SVG‑файлов — и при этом не получать загадочный «resource_3.bin».  
@@ -248,8 +244,3 @@ namespace DocxToMarkdownDemo
 Есть вопросы о граничных случаях или хотите поделиться своими настройками? Оставьте комментарий ниже, и удачной разработки!  
 
 ![диаграмма определения расширения файла](determine_file_extension.png){: .align-center alt="пример определения расширения файла"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

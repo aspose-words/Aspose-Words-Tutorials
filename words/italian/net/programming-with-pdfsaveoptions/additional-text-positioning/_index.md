@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Migliora il posizionamento del testo PDF con il posizionamento aggiuntivo del testo
 
 ## Introduzione
@@ -101,15 +95,3 @@ Sì, puoi scaricare un [prova gratuita](https://releases.aspose.com/) di Aspose.
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Words per .NET?
 La documentazione dettagliata è disponibile su [Sito web di Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

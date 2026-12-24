@@ -10,12 +10,6 @@ url: /nl/java/document-loading-and-saving/saving-documents-as-markdown/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Markdown Exporteren met Aspose.Words voor Java
 
 ## Introductie tot het Exporteren van Markdown in Aspose.Words voor Java
@@ -180,11 +174,3 @@ A: Voor meer voorbeelden, documentatie en gedetailleerde informatie over Aspose.
 **Laatst bijgewerkt:** 2025-12-22  
 **Getest met:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

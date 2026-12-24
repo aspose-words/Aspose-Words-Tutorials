@@ -23,10 +23,6 @@ title: Ocultar linha em tabela com C# – Guia simples para remover linhas de ta
 url: /pt/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar Linha em Tabela – Tutorial Completo em C#
 
 Já precisou **hide row in table** ao gerar um documento Word programaticamente? Você não está sozinho—desenvolvedores perguntam constantemente *como ocultar linha* sem quebrar o layout. A boa notícia? Com algumas linhas de C# e a poderosa biblioteca Aspose.Words, você pode ocultar uma linha, removendo‑a efetivamente da saída final, e manter seu código limpo.
@@ -202,8 +198,3 @@ Acabamos de cobrir **how to hide row** em uma tabela Word usando C#. Carregando 
 Pronto para o próximo desafio? Experimente combinar esta técnica com lógica condicional—oculte linhas com base na entrada do usuário, ou gere relatórios dinâmicos onde certas seções desaparecem automaticamente. Você também pode explorar **hide row in word** para cabeçalhos, rodapés ou até seções inteiras.
 
 Tem perguntas sobre *hide row c#* ou precisa de ajuda para integrar isso em um fluxo maior? Deixe um comentário abaixo ou confira nossos tutoriais relacionados sobre **manipulação de tabelas no Word com Aspose.Words**. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Come inserire un controllo di contenuto di testo semplice in un documento
 url: /it/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire un controllo di contenuto di testo semplice in un documento Word con C#
 
 Se hai bisogno di **inserire un controllo di contenuto di testo semplice** in un file Word, questo tutorial ti mostra esattamente come farlo usando Aspose.Words per .NET. Che tu stia creando un servizio di generazione di documenti o automatizzando la creazione di moduli, i passaggi seguenti ti consentono di aggiungere un'area riutilizzabile e modificabile che gli utenti finali possono compilare.
@@ -250,14 +246,8 @@ Sperimenta con le variazioni illustrate in precedenza e integra il modello nei t
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
 - [Come creare un controllo di contenuto in C# con Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Creare un nuovo documento Word e inserire un controllo di contenuto in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Aggiungere contenuto usando Document Builder in Aspose.Words per .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

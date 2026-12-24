@@ -23,10 +23,6 @@ title: How to Configure LLM – Replace Text in DOCX with AI
 url: /vi/java/ai-machine-learning-integration/how-to-configure-llm-replace-text-in-docx-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách cấu hình LLM – Thay thế văn bản trong DOCX bằng AI
 
 Bạn đã bao giờ tự hỏi **cách cấu hình LLM** để nó có thể chỉnh sửa một tệp Word cho bạn chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần thay thế một cụm từ trong file `.docx` một cách lập trình mà không mở Microsoft Word. Tin tốt? Với một LLM cục bộ và một lớp bao Document AI nhỏ gọn, bạn có thể thay đổi văn bản trong file DOCX chỉ bằng vài dòng Java.
@@ -208,8 +204,3 @@ Bây giờ bạn đã biết **cách thay thế văn bản trong DOCX** bằng A
 - **Xử lý hàng loạt**: lặp qua một thư mục chứa các file DOCX và áp dụng cùng một phép thay thế.  
 
 Mỗi mục này dựa trên cùng nền tảng `AiModelConfig` và `DocumentAi`, vì vậy bạn không cần bắt đầu từ đầu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

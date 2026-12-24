@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intervalos Excluem Texto em Documento do Word
 
 ## Introdução
@@ -110,14 +104,3 @@ Se você não salvou o documento após excluir o texto, pode recarregá-lo para 
 ### Posso excluir texto de várias seções de uma só vez?
 
 Sim, você pode percorrer várias seções e usar o `Range.Delete` método para excluir texto de cada seção.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

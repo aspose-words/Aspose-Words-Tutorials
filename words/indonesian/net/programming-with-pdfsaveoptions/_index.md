@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan Kata dengan Pdfsaveoptions
 
 Tutorial Aspose.Words untuk .NET tentang Pemrosesan Kata dengan PdfSaveOptions memandu Anda melalui berbagai fitur dan teknik untuk Pemrosesan Kata dengan opsi penyimpanan PDF. Tutorial ini membantu Anda memahami cara menyesuaikan konversi Word ke PDF dengan mengubah pengaturan tata letak, font, gambar, metadata, dan lainnya.
@@ -74,10 +68,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Buat File PDF/UA yang Mematuhi Standar dari Word – Panduan Ekspor Lengkap](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | Panduan lengkap langkah demi langkah untuk membuat file PDF/UA yang mematuhi standar dari dokumen Word menggunakan Aspose.Words untuk .NET. |
 
 | [Simpan Dokumen sebagai PDF di C# – Ekspor Bentuk Inline](./save-document-as-pdf-in-c-export-inline-shapes/) | Pelajari cara mengekspor bentuk inline ke PDF menggunakan Aspose.Words untuk .NET dengan C# dalam panduan langkah demi langkah ini. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

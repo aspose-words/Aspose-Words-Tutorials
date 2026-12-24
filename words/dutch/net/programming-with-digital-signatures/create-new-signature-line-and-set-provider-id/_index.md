@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuwe handtekeningregel maken en provider-ID instellen
 
 ## Invoering
@@ -151,14 +145,3 @@ Ja, Aspose.Words voor .NET ondersteunt .NET Core, waardoor het veelzijdig is voo
 
 ### Hoe veilig zijn digitale handtekeningen?
 Digitale handtekeningen die met Aspose.Words zijn gemaakt, zijn zeer veilig, mits u een geldig en vertrouwd certificaat gebruikt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

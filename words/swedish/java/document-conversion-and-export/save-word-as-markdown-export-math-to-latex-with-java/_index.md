@@ -49,10 +49,6 @@ title: Spara Word som markdown – Exportera matematik till LaTeX med Java
 url: /sv/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Word som markdown – Exportera matematik till LaTeX med Java
 
 Har du någonsin behövt **spara word som markdown** men oroat dig för att dina ekvationer skulle bli en rörig röra? Du är inte ensam. I den här guiden går vi igenom **hur man exporterar matematik** från en `.docx`-fil direkt till LaTeX medan resten av dokumentet blir ren Markdown.
@@ -212,8 +208,3 @@ Har du frågor eller en knepig ekvation som inte renderades som förväntat? Lä
 - [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown & spara som PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Konvertera docx till markdown – Exportera matematikekvationer till LaTeX med Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

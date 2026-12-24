@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA-module klonen vanuit een Word-document
-
 
 ## Invoering
 
@@ -135,14 +128,3 @@ VBA in Word-documenten wordt vaak gebruikt voor het automatiseren van repetitiev
 
 ### Waar kan ik Aspose.Words voor .NET kopen?  
 U kunt Aspose.Words voor .NET kopen bij de [Aspose.Purchase](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

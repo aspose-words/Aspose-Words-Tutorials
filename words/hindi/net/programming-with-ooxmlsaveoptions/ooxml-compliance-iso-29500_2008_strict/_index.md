@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ooxml अनुपालन Iso 29500_2008_Strict
 
 ## परिचय
@@ -110,15 +104,3 @@ OOXML अनुपालन सुनिश्चित करता है क�
 
 ### मैं .NET के लिए Aspose.Words पर अधिक संसाधन कहां पा सकता हूं?
 आप अधिक संसाधन और दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

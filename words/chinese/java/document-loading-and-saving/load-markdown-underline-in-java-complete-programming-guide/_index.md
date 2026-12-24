@@ -47,10 +47,6 @@ title: 在 Java 中加载 Markdown 下划线 – 完整编程指南
 url: /zh/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中加载 Markdown 下划线 – 完整编程指南
 
 如果您需要在将 Markdown 文件转换为 `Document` 对象时 **加载 markdown 下划线**，本指南将一步步展示如何实现。您还将学习如何 **将 markdown 加载到文档** 而不丢失任何下划线样式，确保原始 Markdown 格式完整保留。
@@ -206,8 +202,3 @@ public class LoadMarkdownUnderlineDemo {
 
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

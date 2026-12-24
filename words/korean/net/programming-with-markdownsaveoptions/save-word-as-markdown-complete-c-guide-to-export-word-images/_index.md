@@ -21,10 +21,6 @@ title: Word를 Markdown으로 저장 – Word 이미지 내보내기 완전 C# �
 url: /ko/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide-to-export-word-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as Markdown – Complete C# Guide
 
 워드 파일을 **markdown으로 저장**하면서 그림을 그대로 유지하는 방법을 찾고 계셨나요? 혼자만 그런 게 아닙니다. 많은 개발자들이 DOCX 파일을 markdown으로 변환하면서 원본 이미지가 제대로 보이도록 하는 데 어려움을 겪습니다.  
@@ -262,8 +258,3 @@ class Program
 이제 여기서 확장해 보세요—정적 사이트 블로그를 만들거나, 문서 생성기에 markdown을 공급하거나, CI 파이프라인에 변환 과정을 통합할 수 있습니다. 여러 파일을 **docx를 markdown으로 변환**해야 한다면 코드를 루프에 감싸면 됩니다.
 
 Aspose.Words 사용법, 표 처리, markdown 구문 커스터마이징 등에 대해 궁금한 점이 있으면 댓글 남겨 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

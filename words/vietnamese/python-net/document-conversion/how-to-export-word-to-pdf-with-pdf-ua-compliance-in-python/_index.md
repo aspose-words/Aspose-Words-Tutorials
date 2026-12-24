@@ -36,10 +36,6 @@ title: Cách xuất Word sang PDF tuân thủ PDF/UA bằng Python
 url: /vi/python/document-conversion/how-to-export-word-to-pdf-with-pdf-ua-compliance-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Word sang PDF với tuân thủ PDF/UA trong Python
 
 Nếu bạn cần **xuất Word sang PDF** đồng thời đảm bảo tệp đáp ứng tiêu chuẩn PDF/UA, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Chúng tôi sẽ hướng dẫn **cách thiết lập tuân thủ**, cách **đảm bảo PDF/UA tuân thủ**, và cách **tạo tài liệu PDF/UA** bằng Aspose.Words cho Python.
@@ -158,8 +154,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Tạo PDF từ Word – Hướng dẫn Python đầy đủ với Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Tạo PDF có thể truy cập từ Word bằng Python – Hướng dẫn từng bước](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbandingan Granularitas Dalam Dokumen Word
 
 Berikut adalah panduan langkah demi langkah untuk menjelaskan kode sumber C# di bawah ini, yang menggunakan fitur Bandingkan Granularitas dalam dokumen Word dari Aspose.Words untuk .NET.
@@ -115,14 +109,3 @@ A: Aspose.Words untuk .NET menyediakan tiga tingkat Granularitas Perbandingan:
 #### T: Bagaimana saya dapat menafsirkan hasil perbandingan dengan tingkat ketelitian tingkat karakter?
 
 A: Dengan ketelitian tingkat karakter, setiap karakter dalam dokumen yang dibandingkan dianalisis untuk mengetahui perbedaannya. Hasil perbandingan akan menunjukkan perubahan pada tingkat karakter individual, termasuk penambahan, penghapusan, dan modifikasi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

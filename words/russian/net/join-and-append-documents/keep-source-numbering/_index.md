@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохраняйте исходную нумерацию
 
 ## Введение
@@ -99,15 +93,3 @@ Aspose.Words поддерживает версии .NET Framework и .NET Core �
 
 ### Где я могу найти более подробную документацию по Aspose.Words для .NET?
 Посетите [документация](https://reference.aspose.com/words/net/) для получения подробных руководств и справок по API.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

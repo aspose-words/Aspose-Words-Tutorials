@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مخطط فقاعي في Word باستخدام Aspose.Words
 
 أضف مخططًا فقاعيًا بسهولة إلى مستند Word باستخدام Aspose.Words لـ .NET! يرشدك هذا الدليل خلال إنشاء مستند جديد، وإدراج مخطط فقاعي، وإضافة سلاسل بيانات بقيم X وY والحجم، وحفظ المستند. مع Aspose.Words، أصبح التعامل مع مستندات Word برمجيًا أسهل من أي وقت مضى.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 
 1. تنزيل Aspose.Words لـ .NET  
@@ -46,12 +34,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

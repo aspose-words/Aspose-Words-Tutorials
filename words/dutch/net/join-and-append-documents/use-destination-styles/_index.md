@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik bestemmingsstijlen
 
 ## Invoering
@@ -97,14 +91,3 @@ Met Aspose.Words kunt u documenten met verschillende formaten toevoegen, maar he
 
 ### Hoe kan ik een gratis proefversie van Aspose.Words voor .NET krijgen?
 U kunt een gratis proefperiode krijgen [hier](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

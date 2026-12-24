@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keamanan Dokumen
-
 
 Memastikan keamanan dokumen merupakan hal terpenting dalam pemrosesan kata dan pemrosesan dokumen. Aspose.Words untuk Java menawarkan tutorial keamanan dokumen yang komprehensif, yang mencakup berbagai aspek perlindungan dokumen. Pengembang akan mempelajari cara menerapkan langkah-langkah keamanan yang kuat untuk melindungi informasi sensitif dan mencegah akses yang tidak sah.
 
@@ -59,13 +52,3 @@ Pelajari cara menggunakan file PFX untuk menandatangani dokumen secara digital d
 Panduan lengkap untuk menandatangani file docx menggunakan Aspose.Words untuk Java dengan contoh kode langkah demi langkah.
 ### [Cara menambahkan tanda tangan digital ke dokumen Word](./how-to-add-a-digital-signature-to-a-word-document/)
 Pelajari cara menambahkan tanda tangan digital ke dokumen Word menggunakan Aspose.Words untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

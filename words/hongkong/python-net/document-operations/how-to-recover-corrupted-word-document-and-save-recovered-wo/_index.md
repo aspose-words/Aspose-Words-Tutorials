@@ -45,10 +45,6 @@ title: 如何使用 Aspose.Words 復原損毀的 Word 文件並儲存復原後�
 url: /zh-hant/python/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何復原損毀的 Word 文件並儲存復原後的 Word 檔案
 
 如果您需要 **recover corrupted Word document**，本教學將會示範如何使用 Aspose.Words for Python 來完成。您亦會學習 **save recovered Word file** 的推薦做法，讓您可以在不需手動修復的情況下繼續處理文件。
@@ -230,8 +226,3 @@ for filename in os.listdir(source_folder):
 
 - [復原損毀的 DOCX – 開啟與載入 Word 文件](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [在 Python 中使用 Aspose.Words 將 Word 文件儲存為 PostScript：完整指南](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

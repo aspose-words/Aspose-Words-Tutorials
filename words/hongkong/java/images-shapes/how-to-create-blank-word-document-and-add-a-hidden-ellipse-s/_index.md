@@ -47,10 +47,6 @@ title: 如何在 C# 中建立空白 Word 文件並加入隱藏的橢圓形
 url: /zh-hant/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立空白 Word 文件並加入隱藏的橢圓形狀
 
 如果您需要 **create blank Word document**（建立空白 Word 文件）且其中包含不可見的圖形，本指南將完整說明操作步驟。完成本教學後，您將得到一個看似空白的 .docx 檔案，實際上卻儲存了一個在版面中隱藏的橢圓形狀。
@@ -224,8 +220,3 @@ A: `Hidden` 屬性屬於 OOXML 規範，任何完整實作 OOXML 的 Word 處理
 
 - [在 Word 文件中使用 Aspose.Words for .NET 建立群組形狀](/words/english/net/working-with-shapes/add-group-shape/)
 - [使用陰影矩形建立 Word 文件 – 步驟指南](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

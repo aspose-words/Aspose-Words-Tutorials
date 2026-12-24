@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áthúzás
 
 ## Bevezetés
@@ -85,14 +79,3 @@ Az Aspose közösségétől és szakértőitől támogatást kaphatsz a követke
 
 ### Alkalmazhatok más szövegformázási beállításokat az Aspose.Words for .NET használatával?
 Abszolút! Az Aspose.Words for .NET számos szövegformázási lehetőséget támogat, beleértve a félkövér, dőlt, aláhúzott és egyebeket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

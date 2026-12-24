@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignora il testo all'interno delle revisioni di inserimento
 
 ## Introduzione
@@ -101,14 +95,3 @@ Visita il [Documentazione di Aspose.Words per .NET](https://reference.aspose.com
 
 ### Esiste un forum della community in cui discutere di Aspose.Words per le query correlate a .NET?
 Sì, puoi visitare il [Forum di Aspose.Words](https://forum.aspose.com/c/words/8) per il supporto e le discussioni della comunità.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

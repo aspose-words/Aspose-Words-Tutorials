@@ -7,12 +7,6 @@
 "weight": 1670
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pclsaveoptions ile Kelime İşleme
 
 Aspose.Words for .NET eğitimleri, .NET ortamında Aspose.Words ile Words Processing için temel özellikler ve teknikler konusunda size yol gösterir. Bu eğitimlerden biri PclSaveOptions ile Words Processing'e odaklanır. Bu eğitim, Word belgelerini PCL'ye (Yazıcı Komut Dili) dönüştürmek için PclSaveOptions'ı nasıl kullanacağınızı gösterirken belgenin biçimlendirmesini ve öğelerini korur. Kaydetme seçeneklerini yapılandırmayı, çıktı biçimini belirlemeyi ve en iyi sonuçlar için gelişmiş ayarları yönetmeyi öğreneceksiniz.
@@ -23,14 +17,3 @@ Aspose.Words for .NET eğitimleri, .NET uygulamalarınızda bu kütüphanenin g�
 | Başlık | Açıklama |
 | --- | --- |
 | [Dönüştürülmüş Öğeleri Rasterleştir](./rasterize-transformed-elements/) | Aspose.Words for .NET kullanarak Word belgelerini PCL formatına dönüştürürken dönüştürülen öğelerin nasıl rasterleştirileceğini öğrenin. Adım adım kılavuz dahildir. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

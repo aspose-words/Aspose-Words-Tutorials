@@ -58,10 +58,6 @@ title: Cách sử dụng Aspose để chuyển đổi docx sang txt với các p
 url: /vi/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose để chuyển đổi docx sang txt với các phương trình LaTeX
 
 Nếu bạn đang tìm kiếm **cách sử dụng Aspose** để chuyển một tệp Word .docx thành văn bản thuần khi vẫn giữ nguyên mọi phương trình dưới dạng LaTeX sạch sẽ, bạn đã đến đúng nơi. Hướng dẫn này sẽ đưa bạn qua các bước C# chính xác, giải thích lý do mỗi cài đặt quan trọng, và cung cấp các mẹo thực tế cho các dự án thực tế như pipeline phân tích dữ liệu hoặc trình tạo trang tĩnh.
@@ -259,11 +255,3 @@ Hãy thoải mái thử nghiệm và chia sẻ kết quả của bạn. Nếu g�
 - [Chuyển đổi Docx sang Markdown với Hướng dẫn đầy đủ Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Lưu tài liệu dưới dạng Docx, Chuyển đổi Markdown sang Word với Java](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Xuất Word sang Markdown: Hướng dẫn Java sử dụng Aspose Words](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

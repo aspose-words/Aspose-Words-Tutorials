@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Phiên Bản Ms Word
 
 ## Giới thiệu
@@ -94,15 +88,3 @@ Có, Aspose.Words là một thư viện toàn diện cho phép bạn thao tác h
 
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Kiểm tra các [tài liệu](https://reference.aspose.com/words/net/) để biết thêm ví dụ và thông tin chi tiết.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

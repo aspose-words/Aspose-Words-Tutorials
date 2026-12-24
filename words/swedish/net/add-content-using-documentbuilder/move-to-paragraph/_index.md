@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flytta till stycke i Word-dokument
 
 ## Introduktion
@@ -100,15 +94,3 @@ Ja, Aspose.Words för .NET kräver en licens för full funktionalitet. Du kan f�
 
 ### Var kan jag hitta mer detaljerad dokumentation?
 Du kan hitta detaljerad dokumentation [här](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

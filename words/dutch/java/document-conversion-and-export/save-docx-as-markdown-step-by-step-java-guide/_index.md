@@ -24,10 +24,6 @@ title: Docx opslaan als markdown – Stapsgewijze Java-gids
 url: /nl/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als markdown – Complete Java Tutorial
 
 Heb je ooit **docx als markdown moeten opslaan** maar wist je niet welke bibliotheek dat kon doen zonder een dozijn work‑arounds? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer hun Word‑documenten Office Math‑vergelijkingen bevatten en ze een schone LaTeX‑output willen voor statische site‑generators.  
@@ -203,8 +199,3 @@ Probeer het: plaats een Word‑bestand met een paar vergelijkingen in `YOUR_DIRE
 **Volgende stappen** – verken gerelateerde onderwerpen zoals *“docx naar markdown converteren met afbeeldingen embedded als Base64”*, *“batch‑converteren van een map met Word‑bestanden”*, of *“de conversie integreren in een Spring Boot REST‑endpoint”*. Elk van deze bouwt voort op de kernconcepten die hier behandeld zijn en breidt je automatiseringsgereedschapskist uit.
 
 Happy coding, en moge je Markdown altijd perfect renderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

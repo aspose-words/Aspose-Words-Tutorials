@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF opslaan als Jpeg
 
 ## Invoering
@@ -100,15 +94,3 @@ U kunt een gratis proefperiode krijgen [hier](https://releases.aspose.com/) of k
 
 ### Waar kan ik meer tutorials over Aspose.Words vinden?
 Bekijk de [documentatie](https://reference.aspose.com/words/net/) voor een overvloed aan tutorials en gidsen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

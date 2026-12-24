@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flytta till kopplingsfält i Word-dokument
 
 ## Introduktion
@@ -127,14 +121,3 @@ Du kan få en tillfällig licens från [den här länken](https://purchase.aspos
 
 ### Var kan jag hitta fler exempel och stöd för Aspose.Words för .NET?
 För fler exempel och stöd, besök [Aspose.Words för .NET-forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

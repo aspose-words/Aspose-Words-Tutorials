@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить поле с помощью конструктора полей
 
 ## Введение
@@ -125,14 +119,3 @@ FieldBuilder поддерживает широкий спектр полей, в
 
 ### Где я могу получить поддержку по Aspose.Words?
 Если у вас есть вопросы или вам нужна поддержка, посетите форум поддержки Aspose.Words. [здесь](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le remplissage des cellules
 
 ## Introduction
@@ -109,14 +103,3 @@ Il n'y a pas de limite spécifique, mais un remplissage excessif peut affecter l
 
 ### Puis-je définir le remplissage des cellules à l’aide de Microsoft Word ?
 Oui, vous pouvez définir le remplissage des cellules dans Microsoft Word, mais l’utilisation d’Aspose.Words pour .NET permet une manipulation automatisée et programmable des documents.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

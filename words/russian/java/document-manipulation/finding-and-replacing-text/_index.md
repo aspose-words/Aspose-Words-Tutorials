@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поиск и замена текста в Aspose.Words для Java
-
 
 ## Введение в поиск и замену текста в Aspose.Words для Java
 
@@ -364,14 +357,3 @@ Aspose.Words for Java предоставляет комплексные возм
 ### Для чего нужна опция UseLegacyOrder?
 
 The `UseLegacyOrder` вариант в `FindReplaceOptions` позволяет использовать устаревший порядок при выполнении операций поиска и замены. Это может быть полезно в определенных сценариях, где желательно поведение устаревшего порядка.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

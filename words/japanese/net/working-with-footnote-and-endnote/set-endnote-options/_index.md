@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文末脚注オプションの設定
 
 ## 導入
@@ -100,14 +94,3 @@ Aspose.Wordsは無料トライアルでご利用いただけます。延長利�
 
 ### Aspose.Words for .NET に関する詳細なドキュメントはどこで入手できますか?
 詳細な資料は、 [Aspose.Words for .NET ドキュメント](https://reference.aspose.com/words/net/) ページ。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

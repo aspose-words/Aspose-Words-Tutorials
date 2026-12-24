@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォーマットされた表
 
 ## 導入
@@ -183,14 +177,3 @@ Aspose.Words for .NETは有料のライブラリですが、 [無料トライア
 
 ### Aspose.Words for .NET を使用して他の種類のドキュメントを作成できますか?
 はい、Aspose.Words for .NET は、PDF、HTML、TXT など、さまざまなドキュメント形式をサポートしています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

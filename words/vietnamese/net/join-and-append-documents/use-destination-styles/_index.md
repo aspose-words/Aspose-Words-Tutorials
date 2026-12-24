@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Kiểu đích
 
 ## Giới thiệu
@@ -97,14 +91,3 @@ Aspose.Words cho phép bạn thêm các tài liệu có định dạng khác nha
 
 ### Làm thế nào tôi có thể dùng thử miễn phí Aspose.Words cho .NET?
 Bạn có thể dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

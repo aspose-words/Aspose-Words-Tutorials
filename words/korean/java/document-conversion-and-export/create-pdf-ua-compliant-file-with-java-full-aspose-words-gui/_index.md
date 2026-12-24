@@ -71,10 +71,6 @@ title: Java로 PDF/UA 준수 파일 만들기 – 전체 Aspose.Words 가이드
 url: /ko/java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 PDF/UA 준수 파일 만들기 – 전체 Aspose.Words 가이드
 
 PDF/UA 준수 파일을 **create pdf/ua compliant file** 해야 할 때, 속도와 완전한 접근성 지원을 모두 제공하는 라이브러리를 찾기 어려웠던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 Java 개발자들이 일반 PDF 내보내기가 PDF/UA 1.0에서 요구하는 접근성 태그를 종종 생략한다는 것을 발견하고 난관에 부딪히곤 합니다.  
@@ -308,7 +304,6 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 
 다음 단계가 준비되셨나요? 맞춤 언어 태그를 추가해 보거나, 이미지 alt‑text 삽입을 실험하거나, 사용자 업로드 Word 파일을 처리하는 웹 서비스에 이 변환 로직을 통합해 보세요.
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 깊이 있게 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -316,8 +311,3 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 - [Aspose.Words for Java로 문서를 PDF로 저장하는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java를 사용해 Word를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java로 PDF 문서 만들기 | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

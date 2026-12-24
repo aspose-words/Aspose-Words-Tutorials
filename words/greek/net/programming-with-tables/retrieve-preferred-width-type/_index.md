@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση προτιμώμενου τύπου πλάτους
 
 ## Εισαγωγή
@@ -127,14 +121,3 @@ Console.WriteLine("Preferred Width Value: " + value);
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Words για .NET;
 
 Ναι, το Aspose.Words για .NET είναι ένα προϊόν με άδεια χρήσης. Μπορείτε να λάβετε μια δωρεάν δοκιμαστική περίοδο. [εδώ](https://releases.aspose.com/) ή προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

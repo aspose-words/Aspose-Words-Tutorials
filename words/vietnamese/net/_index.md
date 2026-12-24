@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words cho hướng dẫn trực quan .NET
  
 Aspose.Words for .NET cung cấp một thư viện hướng dẫn trực quan rộng lớn được thiết kế để giúp các nhà phát triển tận dụng tối đa thao tác tài liệu trong các ứng dụng .NET của họ. Cho dù bạn mới sử dụng Aspose hay muốn cải thiện kỹ năng của mình, các hướng dẫn từng bước này sẽ đề cập đến nhiều chủ đề khác nhau, từ việc tạo và chỉnh sửa tài liệu Word đến việc chuyển đổi chúng sang các định dạng khác. Các hướng dẫn trực quan giúp bạn dễ hiểu hơn các quy trình phức tạp bằng cách chia nhỏ chúng thành các bước đơn giản, dễ làm theo. Với mỗi hướng dẫn, bạn sẽ có được kiến thức cần thiết để triển khai hiệu quả việc quản lý tài liệu trong các dự án của mình.
  
 Các hướng dẫn trực quan Aspose.Words for .NET bao gồm nhiều trường hợp sử dụng, chẳng hạn như chèn hình ảnh, bảng, trường biểu mẫu và áp dụng giấy phép từ nhiều nguồn khác nhau. Bằng cách làm theo các hướng dẫn này, bạn sẽ nhanh chóng học được cách tự động hóa các tác vụ tài liệu Word và tích hợp chúng một cách liền mạch vào các ứng dụng của mình. Mỗi hướng dẫn được thiết kế để cung cấp việc học thực hành, đảm bảo rằng bạn không chỉ hiểu lý thuyết mà còn có được kinh nghiệm thực tế. Với hướng dẫn rõ ràng và các bản trình bày trực quan, các hướng dẫn này là nguồn tài nguyên vô giá cho các nhà phát triển muốn nâng cao khả năng xử lý tài liệu của mình.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Thêm nội dung bằng cách sử dụng Document Builder trong Aspose.Words cho .NET ](./add-content-using-document-builder/)
 Tìm hiểu cách chèn văn bản, bảng, hình ảnh và các thành phần khác vào tài liệu Word theo chương trình bằng cách sử dụng lớp Document Builder.
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="Tạo một tài liệu Word có bảng bằng Aspose.Words" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="Tạo một tài liệu Word nhiều trang với Aspose.Words" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title="Tạo tài liệu Word có hình ảnh nổi trong .NET" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title="Tạo tài liệu Word với quy tắc ngang trong .NET" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="Chèn hình ảnh trực tuyến vào tài liệu Word" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title="Tạo tài liệu Word với Aspose.Words cho .NET" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title="Tạo một tài liệu Word có mục lục trong .NET" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Làm việc với các kiểu bảng và định dạng trong Aspose.Words cho .NET](./working-with-table-styles-and-formatting/)
 Khám phá cách tạo, định dạng và tùy chỉnh bảng trong tài liệu Word, bao gồm cài đặt đường viền, kiểu và khoảng đệm ô.
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="Áp dụng Đường viền phác thảo cho Bảng trong Word" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="Áp dụng định dạng hàng trong tài liệu Word" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title="Sửa đổi đường viền bảng trong Word cho .NET" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="Tạo bảng có kiểu trong Word với Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="Tạo ô bảng Word có phần đệm trong Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title="Tạo bảng có kiểu trong tài liệu Word cho .NET" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="Tạo tài liệu Word với viền bảng và đổ bóng" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="Tạo và định dạng bảng trong tài liệu Word" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="Tạo bảng định dạng trong Word với Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="Thêm Tiêu đề & Mô tả vào Bảng trong Word" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Định dạng tài liệu với Aspose.Words cho .NET](./document-styling/)
 Hiểu cách áp dụng các tùy chọn định dạng khác nhau cho đoạn văn, danh sách và thành phần tài liệu để tăng tính hấp dẫn trực quan cho tệp Word của bạn.
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="Áp dụng Đường viền & Tô bóng cho Đoạn văn trong Aspose.Words" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="Tạo và định dạng tài liệu Word trong Aspose.Words" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="Tạo danh sách đa cấp trong Word với Aspose.Words" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="Định dạng đoạn văn" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Làm việc với Biểu đồ trong Aspose.Words cho .NET](./working-with-charts/)
 Học cách chèn và tùy chỉnh các loại biểu đồ khác nhau, chẳng hạn như biểu đồ thanh, biểu đồ đường và biểu đồ phân tán, trong tài liệu Word.
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="Tạo một tài liệu có biểu đồ" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="Tạo biểu đồ đường trong Word" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="Chèn Biểu đồ Diện tích vào Tài liệu Word" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="Chèn biểu đồ bong bóng vào Word" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="Chèn Biểu đồ Cột trong Word" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="Tạo biểu đồ phân tán từ" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="Chèn biểu đồ cột đơn giản vào Word" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Làm việc với Phông chữ trong Aspose.Words cho .NET](./font-styling/)
 Khám phá các tính năng liên quan đến phông chữ như kiểu phông chữ, khoảng cách dòng, dấu nhấn mạnh và các cài đặt kiểu chữ khác trong tài liệu Word.
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="Tạo định dạng phông chữ trong Word" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="Lấy khoảng cách dòng chữ trong tài liệu Word" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="Đặt Dấu Nhấn Mạnh Trong Tài Liệu Word" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Làm việc với các trường biểu mẫu trong Aspose.Words cho .NET](./working-with-form-fields/)
 Tìm hiểu cách chèn và quản lý các trường biểu mẫu như nhập văn bản, danh sách thả xuống và hộp kiểm trong tài liệu Word.
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="Chèn trường biểu mẫu hộp kết hợp vào tài liệu Word" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Làm việc với Header và Footer trong Aspose.Words cho .NET](./header-footer-formatting/)
 Tìm hiểu cách tạo và thao tác phần đầu trang và chân trang, bao gồm thêm hình ảnh, số trang và văn bản.
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="Tạo tài liệu Word có Header và Footer" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="Chèn hình ảnh vào tiêu đề tài liệu Word" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Làm việc với các phần trong Aspose.Words cho .NET](./document-sections/)
 Hiểu cách cấu trúc tài liệu thành các phần, cho phép sử dụng nhiều kiểu đầu trang, chân trang và định dạng khác nhau.
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="Thêm một phần mới vào tài liệu Word" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="Thêm và thêm nội dung vào trước trong tài liệu Word" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Làm việc với Hình dạng trong Aspose.Words cho .NET](./working-with-shapes/)
 Khám phá cách chèn và thao tác nhiều hình dạng khác nhau, bao gồm các hình dạng được nhóm lại và các bản vẽ được xác định trước, trong tài liệu Word.
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="Tạo hình nhóm trong tài liệu Word" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="Chèn hình dạng vào tài liệu Word" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Làm việc với Watermark trong Aspose.Words cho .NET](./working-with-watermark)
 Học cách thêm hình mờ văn bản và hình ảnh vào tài liệu Word vì mục đích xây dựng thương hiệu hoặc bảo mật.
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="Thêm hình mờ văn bản vào tài liệu Word" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Hướng dẫn
 | Tiêu đề | Mô tả |
@@ -233,13 +104,3 @@ Học cách thêm hình mờ văn bản và hình ảnh vào tài liệu Word v�
 | [Xử lý từ ngữ với Txtsaveoptions](./programming-with-txtsaveoptions/) | Tìm hiểu cách lập trình với các tùy chọn lưu tệp văn bản trong Aspose.Words cho .NET. Tìm hiểu cách chỉ định mã hóa, định dạng văn bản, quản lý ngắt dòng và nhiều hơn nữa với hướng dẫn từng bước và mã mẫu trong C#. |  
 | [Chuyển đổi cơ bản](./basic-conversions/) | Tìm hiểu các chuyển đổi cơ bản với Aspose.Words cho .NET. Dễ dàng chuyển đổi tài liệu Word sang các định dạng khác như PDF, HTML, RTF và nhiều định dạng khác. |  
 | [Xử lý từ ngữ với Fileformat](./programming-with-fileformat/) | Tìm hiểu cách làm việc với các định dạng tệp trong Aspose.Words cho .NET. Các hướng dẫn sẽ hướng dẫn bạn qua các tính năng khác nhau như phát hiện định dạng tệp, chuyển đổi giữa các định dạng. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

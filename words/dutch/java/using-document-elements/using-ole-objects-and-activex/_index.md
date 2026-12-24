@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-objecten en ActiveX-besturingselementen gebruiken in Aspose.Words voor Java
 
 In deze tutorial verkennen we hoe je met OLE-objecten (Object Linking and Embedding) en ActiveX-besturingselementen in Aspose.Words voor Java kunt werken. OLE-objecten en ActiveX-besturingselementen zijn krachtige tools waarmee je je documenten kunt verbeteren door externe content, zoals spreadsheets, multimediabestanden of interactieve besturingselementen, in te sluiten of te koppelen. Volg de codevoorbeelden en leer hoe je deze functies effectief kunt gebruiken.
@@ -140,15 +134,3 @@ Gefeliciteerd! Je hebt geleerd hoe je met OLE-objecten en ActiveX-besturingselem
    - U kunt Aspose.Words voor Java downloaden van [hier](https://releases.aspose.com/words/java/).
 
 Ga vandaag nog aan de slag met Aspose.Words voor Java en ontgrendel het volledige potentieel van document automatisering en aanpassing!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

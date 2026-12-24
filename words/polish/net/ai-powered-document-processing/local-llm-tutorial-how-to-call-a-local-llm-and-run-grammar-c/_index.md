@@ -55,10 +55,6 @@ title: Samouczek lokalnego LLM – Jak wywołać lokalny LLM i przeprowadzić sp
 url: /pl/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek lokalnego LLM – Wywołaj lokalny LLM i przeprowadź sprawdzanie gramatyki
 
 Zastanawiałeś się kiedyś, jak **przeprowadzić sprawdzanie gramatyki** w pliku Word bez wysyłania czegokolwiek do chmury? W tym **samouczku lokalnego LLM** podłączymy samodzielnie hostowany duży model językowy, wczytamy plik `.docx` i pozwolimy AI uporządkować tekst. Bez kluczy API, bez zewnętrznego ruchu — tylko Twój własny komputer wykonuje ciężką pracę.
@@ -261,8 +257,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Wczytaj z kodowaniem w dokumencie Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Wczytaj zaszyfrowany dokument Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Odzyskaj uszkodzony DOCX – otwórz i wczytaj dokument Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

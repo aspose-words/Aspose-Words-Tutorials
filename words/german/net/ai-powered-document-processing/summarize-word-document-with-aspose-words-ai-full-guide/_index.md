@@ -58,10 +58,6 @@ title: Word-Dokument mit Aspose.Words KI zusammenfassen – Vollständiger Leitf
 url: /de/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument mit Aspose.Words AI zusammenfassen – Vollständige Anleitung
 
 Haben Sie jemals den Inhalt eines **Word-Dokuments** zusammenfassen müssen, ohne die Zeilen selbst zu kopieren und einzufügen? Sie sind nicht allein. In diesem Leitfaden führen wir Sie durch einen sauberen, End‑to‑End‑Ansatz, um **Word-Dokument**‑Dateien mit Aspose.Words AI zusammenzufassen, und zeigen Ihnen, wie Sie **API‑Schlüssel‑Umgebungsvariablen festlegen**, damit die Engine mit OpenAI oder Google kommunizieren kann. Am Ende können Sie **Zusammenfassung aus Bericht**‑Dateien mit nur wenigen Zeilen C# extrahieren.
@@ -298,8 +294,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: สร้างเอกสาร Word ด้วยการควบค�
 url: /th/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ด้วยการควบคุมเนื้อหาแบบข้อความธรรมดา
 
 หากคุณต้องการ **สร้างเอกสาร Word** ที่มีพื้นที่ให้ผู้ใช้แก้ไขได้ การควบคุมเนื้อหาแบบข้อความธรรมดาเป็นวิธีที่เชื่อถือได้ที่สุด บทแนะนำนี้แสดงอย่างละเอียดว่าจะแทรก Structured Document Tag (SDT) อย่างไร ตั้งค่า placeholder และบันทึกผลลัพธ์เป็น **docx with placeholder** คุณจะได้เห็นตัวอย่าง Java ที่สมบูรณ์และสามารถรันได้ซึ่งทำงานร่วมกับ Aspose.Words for Java 23.8
@@ -228,8 +224,3 @@ Placeholder จะหายไปเมื่อผู้ใช้พิมพ�
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมผืนผ้าพร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [วิธีสร้างเอกสาร PDF ด้วย Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

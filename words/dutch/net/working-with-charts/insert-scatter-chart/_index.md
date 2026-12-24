@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een woordspreidingsdiagram met Aspose.Words
 
 Aspose.Words voor .NET vereenvoudigt het programmatisch maken en bewerken van Word-documenten. Dit voorbeeld laat zien hoe u een spreidingsdiagram in een Word-document invoegt. Door een document te initialiseren met behulp van de `DocumentBuilder` Voor het maken van content en het programmatisch invoegen van grafiekgegevens kunt u efficiënt professionele spreidingsdiagrammen aan uw documenten toevoegen. Met de intuïtieve API stroomlijnt Aspose.Words de documentautomatisering voor .NET-ontwikkelaars, wat tijd en moeite bespaart.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Om dit voorbeeld uit te voeren, volgt u deze stappen:  
 
@@ -49,12 +37,3 @@ Om dit voorbeeld uit te voeren, volgt u deze stappen:
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

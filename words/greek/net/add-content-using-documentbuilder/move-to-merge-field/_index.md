@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετακίνηση σε πεδίο συγχώνευσης σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -127,14 +121,3 @@ builder.Write(" Text immediately after the field.");
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και υποστήριξη για το Aspose.Words για .NET;
 Για περισσότερα παραδείγματα και υποστήριξη, επισκεφθείτε τη διεύθυνση [Aspose.Words για φόρουμ .NET](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

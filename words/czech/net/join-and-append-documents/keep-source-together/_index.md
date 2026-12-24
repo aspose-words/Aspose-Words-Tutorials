@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Udržujte stůl pohromadě
 
 ## Zavedení
@@ -139,14 +133,3 @@ Ano! Aspose.Words pro .NET podporuje mnoho formátů, jako například DOC, DOCX
 ### Je Aspose.Words pro .NET bezplatná knihovna?
 
 Aspose.Words pro .NET nabízí bezplatnou zkušební verzi, ale pro plný přístup ke všem funkcím si budete muset zakoupit licenci. Možnosti licencování si můžete prohlédnout na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

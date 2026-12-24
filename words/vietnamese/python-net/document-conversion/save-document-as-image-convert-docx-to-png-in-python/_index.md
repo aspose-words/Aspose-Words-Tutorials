@@ -50,10 +50,6 @@ title: 'Lưu tài liệu dưới dạng hình ảnh: chuyển DOCX sang PNG tron
 url: /vi/python/document-conversion/save-document-as-image-convert-docx-to-png-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng hình ảnh: chuyển DOCX sang PNG trong Python
 
 Nếu bạn cần **lưu tài liệu dưới dạng hình ảnh** và tạo một bản xem trước duy nhất cho tệp Word đa trang, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Words cho Python. Bạn cũng sẽ học cách **chuyển DOCX sang PNG** trong một thao tác đơn giản.
@@ -205,14 +201,8 @@ Thử nghiệm với các giá trị `layout` và `resolution` khác nhau để 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh cùng giải thích chi tiết từng bước, giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Optimize RTF Image Handling in Python using Aspose.Words API: Save as WMF and Ensure Compatibility](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
 - [Convert DOCX to Fixed-Form XAML in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Cách sử dụng LoadOptions để phát hiện phông chữ thiếu
 url: /vi/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng LoadOptions Để Phát Hiện Phông Chữ Thiếu
 
 Bạn đã bao giờ tự hỏi **cách sử dụng LoadOptions** khi tải một tài liệu Word bằng Aspose.Words chưa? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn chính xác **cách sử dụng LoadOptions** để **phát hiện phông chữ thiếu** và xử lý chúng một cách khéo léo. Dù bạn đang xây dựng dịch vụ chuyển đổi tài liệu hay một công cụ báo cáo, phông chữ thiếu có thể gây ra những bất ngờ về bố cục, vì vậy việc phát hiện sớm là điều cần thiết.
@@ -266,8 +262,3 @@ Document loaded successfully.
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

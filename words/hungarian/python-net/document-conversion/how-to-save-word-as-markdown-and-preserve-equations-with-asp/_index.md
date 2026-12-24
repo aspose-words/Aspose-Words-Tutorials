@@ -48,10 +48,6 @@ title: Hogyan menthetjük a Word dokumentumot markdown formátumba, és őrizhet
 url: /hu/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a Word dokumentumot markdown formátumba, és őrizze meg a képleteket az Aspose.Words for Python használatával
 
 Ha **Word dokumentumot szeretne markdown formátumba menteni**, miközben minden matematikai képletet érintetlenül hagy, ez az útmutató pontosan megmutatja, hogyan teheti. Akár technikai blogokat publikál, statikus weboldal dokumentációt épít, vagy örökölt jelentéseket migrál, megtanulja, hogyan **konvertálja a docx-et markdownba** és **exportálja a Word képleteket LaTeX-be** néhány perc alatt.
@@ -192,8 +188,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 
 - [Hogyan mentse a Markdown-t Word-ből – Teljes Python útmutató](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Word dokumentumok exportálása Markdownba az Aspose.Words API for .NET és a MarkdownSaveOptions használatával](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

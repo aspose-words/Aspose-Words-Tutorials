@@ -36,10 +36,6 @@ title: بناء cmake x64 – دليل كامل لإنشاء وبناء مشار
 url: /ar/python/integration-interoperability/cmake-build-x64-complete-guide-to-generating-and-building-vs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cmake build x64 – دليل شامل لتوليد وبناء مشاريع VS 2022
 
 هل تساءلت يومًا **how to use CMake** لإنتاج حل Visual Studio 64‑بت دون أن تشد شعرك؟ لست وحدك. في هذا الدرس سنستعرض سير عمل **cmake build x64** يحدد دليل المصدر، يشغّل المولد لـ Visual Studio 2022، وأخيرًا يبني مشروع VS — كل ذلك باستخدام بضع أوامر Bash نظيفة.
@@ -211,8 +207,3 @@ cmake -G "Visual Studio 17 2022" -Thost=x64 -Ax64 \
 - [إنشاء جدول](/words/hindi/net/add-content-using-documentbuilder/build-table/)
 - [إنشاء جدول مع نمط](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
 - [إنشاء جدول مع حدود](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

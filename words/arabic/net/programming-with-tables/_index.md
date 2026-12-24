@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام الجداول
 
 سترشدك دروس Aspose.Words for .NET حول معالجة النصوص باستخدام الجداول إلى مختلف الميزات والتقنيات اللازمة للتعامل مع الجداول في مستندات Word. ستتعلم كيفية إنشاء الجداول وتعديلها وتنسيقها، بالإضافة إلى كيفية إضافة الخلايا والصفوف والأعمدة ديناميكيًا. ستوفر لك هذه الدروس تعليمات مفصلة خطوة بخطوة، وأمثلة برمجية واضحة، وشروحات لمساعدتك على إتقان التعامل مع الجداول في Aspose.Words for .NET.
@@ -48,14 +42,3 @@
 | [موضع الجدول العائم](./floating-table-position/) |تعرف على كيفية التحكم في الموضع العائم للجداول في مستندات Word باستخدام Aspose.Words for .NET من خلال دليلنا المفصل خطوة بخطوة. |
 | [تعيين الوضع الأفقي أو الرأسي النسبي](./set-relative-horizontal-or-vertical-position/) |تعرف على كيفية تعيين المواضع الأفقية والرأسية النسبية للجداول في مستندات Word باستخدام Aspose.Words for .NET من خلال هذا الدليل خطوة بخطوة. |
 | [إخفاء صف في جدول باستخدام C#](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | تعلم كيفية إخفاء أو حذف صفوف الجداول في مستندات Word باستخدام Aspose.Words لـ .NET مع C#. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

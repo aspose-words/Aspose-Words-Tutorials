@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bifoga dokument
-
 
 ## Introduktion
 
@@ -108,14 +101,3 @@ Du kan få stöd genom att besöka [Aspose supportforum](https://forum.aspose.co
 ### 5. Kan jag lägga till dokument i olika format?
 
 Ja, Aspose.Words stöder olika format, och du kan lägga till dokument i olika format, till exempel DOCX, DOC, RTF, etc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

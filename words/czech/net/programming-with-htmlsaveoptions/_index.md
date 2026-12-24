@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu pomocí HTML saveoptions
 
 Aspose.Words for .NET je výkonná knihovna pro manipulaci a generování dokumentů Word v aplikacích .NET. Výukové programy na referenčním webu Aspose.Words for .NET poskytují cenný zdroj pro vývojáře, kteří chtějí tuto knihovnu zvládnout a plně využít její funkce.
@@ -33,14 +27,3 @@ Ať už chcete převést dokumenty Wordu do HTML pro zobrazení na webu, vložit
 | [Export adres URL CID pro zdroje MHTML](./export-cid-urls-for-mhtml-resources/) | Naučte se v tomto podrobném návodu, jak exportovat URL adresy CID pro zdroje MHTML pomocí Aspose.Words pro .NET. Ideální pro vývojáře všech úrovní. |
 | [Rozlišení názvů písem](./resolve-font-names/) Naučte se, jak překládat názvy písem v dokumentech Word při převodu do HTML pomocí Aspose.Words pro .NET. Podrobný návod s podrobným vysvětlením. |
 | [Exportovat pole formuláře pro vstup textu jako text](./export-text-input-form-field-as-text/) | Naučte se, jak exportovat pole formuláře pro zadávání textu jako prostý text pomocí Aspose.Words pro .NET s tímto komplexním podrobným návodem. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

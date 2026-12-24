@@ -45,10 +45,6 @@ title: 在 C# 中以编程方式创建带形状的 Word 文档
 url: /zh/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 编程方式创建带形状的 Word 文档
 
 如果您需要 **以编程方式创建包含自定义图形的 Word 文档**，本指南将展示如何使用 Aspose.Words for .NET 实现。您将学习插入矩形形状、添加其他形状、将它们分组，最后将形状写入 Word——全部只需几行 C# 代码。
@@ -163,7 +159,6 @@ Console.WriteLine($"Document saved to {outputPath}");
 | **不同 DPI 或页面尺寸** | 在插入形状前显式设置 `builder.PageSetup.PaperSize`，以避免意外的缩放。 |
 | **需要精确定位形状** | 使用 `builder.MoveTo` 移动插入点，然后设置 `groupShape.Left` 和 `groupShape.Top` 属性（单位为点）。 |
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
@@ -171,8 +166,3 @@ Console.WriteLine($"Document saved to {outputPath}");
 - [Create Word Document – Insert Rectangle Shape & Shadow in C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Create word document programmatically and group shapes in C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programmatically create a Word document with a group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

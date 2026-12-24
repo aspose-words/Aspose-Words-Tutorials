@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαίρεση πίνακα
 
 ## Εισαγωγή
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithTables.SplitTable.docx");
 
 ### Μπορώ να αυτοματοποιήσω αυτήν τη διαδικασία για πολλά έγγραφα;
 Απολύτως! Μπορείτε να δημιουργήσετε ένα σενάριο ή μια εφαρμογή για να αυτοματοποιήσετε τη διαδικασία διαίρεσης πινάκων για πολλά έγγραφα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

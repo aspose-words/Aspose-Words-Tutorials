@@ -9,12 +9,6 @@ url: /ko/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java로 **이미지 도형 삽입**하는 방법
 
 이 포괄적인 튜토리얼에서는 Aspose.Words for Java를 사용하여 Word 문서에 **이미지 도형** 객체를 삽입하는 방법을 알아봅니다. 보고서, 마케팅 자료, 인터랙티브 폼을 만들든, 도형을 사용하면 호출 상자, 버튼, 텍스트 상자, 워터마크, 심지어 SmartArt까지 추가할 수 있습니다. 각 단계를 차근차근 살펴보고, 특정 도형을 사용해야 하는 이유를 설명하며, 바로 실행 가능한 코드 스니펫을 제공합니다.
@@ -207,11 +201,3 @@ A: 예, Aspose.Words for Java는 SmartArt 도형을 지원하므로 복잡한 �
 **마지막 업데이트:** 2025-12-14  
 **테스트 환경:** Aspose.Words for Java 24.12 (최신)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

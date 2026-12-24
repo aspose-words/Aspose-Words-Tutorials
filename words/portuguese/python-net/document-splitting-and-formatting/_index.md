@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Divisão e formatação de documentos
-
 
 ## Introdução à divisão e formatação de documentos com tutoriais do Aspose.Words
 
@@ -50,13 +43,3 @@ Aprenda a combinar e clonar documentos com eficiência usando o Aspose.Words par
 Aprenda a comparar versões de documentos de forma eficaz usando o Aspose.Words para Python. Guia passo a passo com código-fonte para controle de revisão. Aprimore a colaboração e evite erros.
 ### [Dominando técnicas de formatação de documentos para impacto visual](./document-formatting-techniques/)
 Aprenda a dominar a formatação de documentos usando o Aspose.Words para Python. Crie documentos visualmente atraentes com estilos de fonte, tabelas, imagens e muito mais. Guia passo a passo com exemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: วิธีบันทึก Word เป็น PDF และสร้�
 url: /th/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Word เป็น PDF และสร้าง PDF ที่เข้าถึงได้ใน Java
 
 เคยต้องการ **สร้าง PDF ที่เข้าถึงได้** จากเอกสาร Word แต่ไม่แน่ใจว่าจะเลือก API ไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—การเข้าถึงเป็นสิ่งจำเป็นในปัจจุบัน และโค้ดที่ถูกต้องทำให้เรื่องนี้ง่ายดายมาก ในบทแนะนำนี้เราจะอธิบายขั้นตอนการแปลง DOCX เป็น PDF ที่เข้าถึงได้โดยใช้ Java โดยเน้นที่การปฏิบัติตาม PDF/UA‑2
@@ -268,11 +264,3 @@ A: เมื่อตั้งค่า `PdfCompliance.PDF_UA_2`, Aspose.Words �
 - [Save Docx As Pdf With Aspose Words Complete Java Guide](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Export Docx To Pdf Complete Guide To Creating Accessible Pdf](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Convert Docx To Pdf In Java Step By Step Guide](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

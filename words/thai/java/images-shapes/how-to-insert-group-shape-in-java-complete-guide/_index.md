@@ -61,10 +61,6 @@ title: วิธีแทรกกลุ่มรูปร่างใน Java �
 url: /th/java/images-shapes/how-to-insert-group-shape-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกกลุ่มรูปทรงใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีแทรกกลุ่มรูปทรง** ในเอกสาร Word ด้วย Java หรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างตัวสร้างรายงานหรือผู้สร้างโบรชัวร์แบบไดนามิก การจัดกลุ่มรูปทรงช่วยให้การจัดวางของคุณเป็นระเบียบและโค้ดของคุณจัดการได้ง่ายขึ้น.
@@ -226,8 +222,3 @@ doc.save("GroupShapeDemo.pdf", SaveFormat.PDF);
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมพร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [สร้างรูปสี่เหลี่ยมใน Word ด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

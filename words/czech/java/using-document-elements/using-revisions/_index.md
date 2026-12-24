@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání revizí v Aspose.Words pro Javu
-
 
 Pokud jste vývojář v Javě, který chce pracovat s dokumenty a potřebuje implementovat kontrolu revizí, Aspose.Words pro Javu nabízí výkonnou sadu nástrojů, které vám pomohou efektivně spravovat revize. V tomto tutoriálu vás krok za krokem provedeme používáním revizí v Aspose.Words pro Javu. 
 
@@ -150,15 +143,3 @@ Ano, pro používání Aspose.Words pro Javu ve vašich projektech budete muset 
 V případě jakýchkoli dotazů nebo problémů můžete navštívit [Fórum podpory Aspose.Words pro Javu](https://forum.aspose.com/).
 
 Začněte s Aspose.Words pro Javu ještě dnes a zefektivnite své procesy správy dokumentů.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

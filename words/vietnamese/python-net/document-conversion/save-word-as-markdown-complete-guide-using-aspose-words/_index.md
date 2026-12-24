@@ -31,10 +31,6 @@ title: Lưu Word dưới dạng Markdown – Hướng dẫn toàn diện sử d�
 url: /vi/python/document-conversion/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng Markdown – Hướng dẫn đầy đủ Aspose.Words
 
 Bạn đã bao giờ tự hỏi làm thế nào để **lưu Word dưới dạng Markdown** mà không mất đi các công thức đẹp mắt? Bạn không phải là người duy nhất. Các nhà phát triển thường gặp khó khăn khi một tệp DOCX chứa toán học, và các bộ chuyển đổi thông thường lại biến công thức thành hình ảnh hoặc văn bản thuần. Tin tốt là gì? Với Aspose.Words bạn có thể **lưu Word dưới dạng Markdown** và giữ mọi công thức ở dạng LaTeX sạch sẽ.
@@ -206,8 +202,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

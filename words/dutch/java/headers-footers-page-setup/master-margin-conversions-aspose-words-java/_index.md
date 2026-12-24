@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoofdmargeconversies in Aspose.Words voor Java: een complete gids voor pagina-instelling
 
 ## Invoering
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Deze handleiding biedt een uitgebreid overzicht van het converteren van paginamarges met Aspose.Words voor Java. Door de gestructureerde aanpak en voorbeelden te volgen, kunt u documentindelingen in uw applicaties efficiënt beheren.
 
 **Volgende stappen:** Ontdek de extra functies van Aspose.Words om uw documentverwerkingsmogelijkheden verder te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /vi/java/content-management/aspose-words-java-document-manipulation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Màu Nền Trang với Aspose.Words cho Java
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách đặt màu nền trang** bằng cách sử dụng Aspose.Words cho Java và tìm hiểu các nhiệm vụ liên quan như **thay đổi màu trang trong tài liệu Word**, **gộp các phần của tài liệu**, **tạo hình nền tài liệu**, và **nhập một phần từ tài liệu**. Khi kết thúc, bạn sẽ có một quy trình làm việc vững chắc, sẵn sàng cho sản xuất để tùy chỉnh giao diện và cấu trúc của các tệp Word một cách lập trình.
@@ -277,11 +271,3 @@ public class SetBackgroundShape {
 **Last Updated:** 2025-11-26  
 **Tested With:** Aspose.Words cho Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

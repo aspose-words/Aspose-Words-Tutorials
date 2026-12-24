@@ -49,10 +49,6 @@ title: Включите режим восстановления, чтобы во
 url: /ru/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включение режима восстановления для восстановления повреждённого документа Word
 
 Если вам необходимо **включить режим восстановления** при загрузке файла Word, это руководство покажет, как сделать это с помощью Aspose.Words for Python. Включив режим восстановления, вы сможете **восстановить повреждённый документ Word**, который иначе вызвал бы исключение.
@@ -208,17 +204,10 @@ if __name__ == "__main__":
 
 ---
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Восстановление повреждённого DOCX – Полное руководство по включению режима восстановления и получению страниц](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Восстановление повреждённого DOCX – Открытие и загрузка документа Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Восстановление повреждённого docx с Aspose.Words – установка режима восстановления и параметров загрузки](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

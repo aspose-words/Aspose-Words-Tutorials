@@ -47,10 +47,6 @@ title: Save Word as PDF with Shape Tagging – Full Python Guide
 url: /python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF with Shape Tagging – Full Python Guide
 
 Ever wondered how to **save Word as PDF** while keeping those floating shapes accessible? You're not the only one. In many compliance‑heavy environments, a plain PDF isn’t enough—screen readers need proper tags, especially for shapes that hover over text.  
@@ -230,13 +226,7 @@ A: The inline tagging respects the original layout; however, if you enable PDF/A
 
 We’ve just covered how to **save Word as PDF** while ensuring that floating shapes are tagged correctly for accessibility. The steps—load, configure, save—
 
-
 ## What Should You Learn Next?
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

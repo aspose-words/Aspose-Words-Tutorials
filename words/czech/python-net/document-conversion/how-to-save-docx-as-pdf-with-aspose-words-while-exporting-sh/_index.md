@@ -51,10 +51,6 @@ title: Jak uložit docx jako pdf pomocí Aspose.Words při exportu tvarů
 url: /cs/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit docx jako pdf pomocí Aspose.Words při exportu tvarů
 
 Pokud potřebujete **uložit docx jako pdf** a zachovat každou plovoucí grafiku přesně tam, kde patří, tento průvodce vám ukáže kompletní proces. Na konci tutoriálu budete schopni převést dokument Wordu na PDF, správně exportovat tvary a pochopit, proč je každé nastavení důležité.
@@ -200,8 +196,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to save docx as pdf with Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Save docx as pdf & detect missing fonts using Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

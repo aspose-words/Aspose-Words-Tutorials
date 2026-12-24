@@ -23,10 +23,6 @@ title: आयताकार आकार के साथ PDF दस्ता�
 url: /hi/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आयत आकार के साथ PDF दस्तावेज़ बनाएं – पूर्ण C# गाइड
 
 क्या आपको कभी **PDF दस्तावेज़** बनाना पड़ा है जिसमें एक कस्टम‑स्टाइल्ड आकार हो, लेकिन आप नहीं जानते थे कहाँ से शुरू करें? आप अकेले नहीं हैं। चाहे आप रिपोर्ट जेनरेटर बना रहे हों या मार्केटिंग फ़्लायर, प्रोग्रामेटिकली आयत बनाना, उसका भराव रंग सेट करना, आकार को समायोजित करना और यहाँ तक कि उसकी पारदर्शिता को नियंत्रित करना आपके PDFs को बहुत अधिक पेशेवर बना सकता है।
@@ -226,8 +222,3 @@ class Program
 ---
 
 ![create pdf document with rectangle shape example](/images/rectangle-shadow.png "स्क्रीनशॉट जिसमें पीला आयत और ग्रे बाहरी छाया के साथ निर्मित PDF दिखाया गया है")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

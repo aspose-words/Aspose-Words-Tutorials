@@ -12,12 +12,6 @@ url: /de/java/document-operations/chm-html-conversion-aspose-words-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CHM in HTML konvertieren mit Aspose.Words für Java
 
 ## Einleitung
@@ -171,11 +165,3 @@ Bereit zu konvertieren? Implementieren Sie diese Lösung in Ihrem nächsten Proj
 **Zuletzt aktualisiert:** 2026-02-09  
 **Getestet mit:** Aspose.Words 25.3 for Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

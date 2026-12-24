@@ -22,10 +22,6 @@ title: docx の復元方法 – 復元モードを設定して破損した Word 
 url: /ja/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx の復元方法 – .NET 開発者向け完全ガイド
 
 開かない **how to recover docx** ファイルについて疑問に思ったことはありませんか？クライアントからのレポートを受け取り、開いたら *boom* – Word が「ファイルが破損しています」というエラーを出すことがあります。特に文書に何時間もの作業が含まれている場合はイライラします。  
@@ -180,8 +176,3 @@ foreach (var file in Directory.GetFiles(folder, "*.docx"))
 * 復元後の残存アーティファクトをプログラムで除去するために Aspose.Words の `DocumentVisitor` を活用  
 
 質問やまだ開けない厄介なファイルがあれば、下のコメント欄に投稿してください。一緒にトラブルシューティングしましょう。コーディングを楽しみながら、ドキュメントが常に復元可能であることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

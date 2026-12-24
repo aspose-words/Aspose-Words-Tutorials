@@ -22,10 +22,6 @@ title: DOCX 파일 복구 방법 – 단계별 Java 가이드
 url: /ko/java/document-loading-and-saving/how-to-recover-docx-files-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX 파일 복구 방법 – 완전한 Java 가이드
 
 DOCX 파일을 열 수 없을 때 **DOCX 파일을 복구하는 방법**을 고민해 본 적 있나요? 동료가 보낸 워드 문서가 파일 탐색기에서는 정상처럼 보이지만 워드를 열자마자 바로 충돌한다면 얼마나 답답할까요? 특히 내용이 시급할 때는 더욱 그렇습니다. 좋은 소식은? Aspose.Words for Java를 사용하면 **복구 모드 설정**, **손상된 워드 파일 복구**, 그리고 **복구된 문서 저장**을 손쉽게 할 수 있습니다.
@@ -184,8 +180,3 @@ Aspose.Words for Java를 이용한 **DOCX 파일 복구 방법**에 대해 전�
 *코딩 즐겁게, 그리고 모든 DOCX 파일이 건강하게 유지되길 바랍니다!* 
 
 ![how to recover docx](/images/how-to-recover-docx.png "Illustration of how to recover docx using Aspose.Words")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

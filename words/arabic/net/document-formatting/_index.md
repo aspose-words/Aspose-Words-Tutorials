@@ -7,14 +7,7 @@
 "weight": 1490
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق المستندات
-
 
 يغطي هذا البرنامج التعليمي جوانب متنوعة، مثل تنسيق النصوص والفقرات والجداول والصور وغيرها الكثير. ويقدم أمثلة برمجية واضحة وشروحات خطوة بخطوة لإرشادك خلال عملية تنسيق المستندات باستخدام Aspose.Words. سواء كنت مبتدئًا أو مطورًا خبيرًا، سيكون هذا البرنامج التعليمي مرجعًا قيّمًا لتحسين مهاراتك في تنسيق المستندات باستخدام Aspose.Words لـ .NET.
 
@@ -30,14 +23,3 @@
 | [تغيير تباعد الفقرات والمسافات البادئة الآسيوية في مستند Word](./change-asian-paragraph-spacing-and-indents/) |تعرف على كيفية تغيير المسافات البادئة للفقرات والمسافات الآسيوية في مستندات Word باستخدام Aspose.Words for .NET باستخدام هذا الدليل الشامل خطوة بخطوة. |
 | [الالتقاط بالشبكة في مستند Word](./snap-to-grid/) | تعرّف على كيفية تفعيل ميزة "التوافق مع الشبكة" في مستندات Word باستخدام Aspose.Words لـ .NET. يغطي هذا البرنامج التعليمي المُفصّل المتطلبات الأساسية، ودليلًا خطوة بخطوة، والأسئلة الشائعة. |
 | [الحصول على فاصل نمط الفقرة في مستند Word](./get-paragraph-style-separator/) |تعرف على كيفية تحديد فواصل أنماط الفقرات والتعامل معها في مستندات Word باستخدام Aspose.Words for .NET من خلال هذا البرنامج التعليمي الشامل خطوة بخطوة. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování obsahu
 
 ## Zavedení
@@ -42,7 +36,6 @@ Chcete-li v dokumentu Word vygenerovat dynamický obsah, postupujte podle těcht
 
 Prvním krokem je vytvoření nového dokumentu a jeho použití. `DocumentBuilder` třídu s ní manipulovat.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Krok 2: Vložení obsahu
 
 Nyní vložme obsah na začátek dokumentu.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Krok 3: Přidání nadpisů k naplnění obsahu
 
 PRO naplnění obsahu je třeba přidat odstavce se styly nadpisů.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 Pro demonstraci úrovní obsahu zahrňte vnořené nadpisy.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 Pole Obsah musí být aktualizováno, aby se zobrazovaly nejnovější nadpisy.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Krok 6: Uložte dokument
 
 Nakonec dokument uložte v požadovaném formátu.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Ano, obsah se zobrazí v PDF, pokud dokument uložíte v `.pdf` formát.
 
 ### Kde najdu další dokumentaci?
 Podívejte se na [Dokumentace k Aspose.Words pro Javu](https://reference.aspose.com/words/java/) pro více příkladů a podrobností.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatikus linkelés
 
 ## Bevezetés
@@ -102,14 +96,3 @@ Igen, a hiperhivatkozásokat másképp is formázhatja a beállítással. `Font`
 
 ### Hogyan frissíthetek vagy módosíthatok egy meglévő hivatkozást?
 Egy meglévő hiperhivatkozást frissíthet úgy, hogy a dokumentumcsomópontokon keresztül éri el, és módosítja a tulajdonságait.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

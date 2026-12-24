@@ -40,10 +40,6 @@ title: Lưu docx thành txt – Hướng dẫn đầy đủ để xuất công t
 url: /vi/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Hướng Dẫn Toàn Diện để Xuất Phương Trình Word
 
 Bạn có bao giờ tự hỏi làm thế nào để **save docx as txt** trong khi vẫn giữ nguyên các công thức toán học phiền phức? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần đầu ra plain‑text nhưng vẫn muốn các phương trình được hiển thị ở định dạng có thể sử dụng được.  
@@ -243,8 +239,3 @@ Có câu hỏi về các trường hợp đặc biệt hoặc cần hỗ trợ t
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Lưu Tài Liệu dưới dạng TXT – Hướng Dẫn C# Toàn Diện để Chuyển DOCX sang Văn Bản Thuần](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

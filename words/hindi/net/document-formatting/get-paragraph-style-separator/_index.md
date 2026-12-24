@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में पैराग्राफ़ स्टाइल विभाजक प्राप्त करें
-
 
 ## परिचय
 
@@ -108,14 +101,3 @@ using System;
 
 ### क्या मैं Aspose.Words का निःशुल्क उपयोग कर सकता हूँ?
 Aspose.Words प्रदान करता है एक [मुफ्त परीक्षण](https://releases.aspose.com/) और यह भी प्रदान करता है [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) मूल्यांकन हेतु.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

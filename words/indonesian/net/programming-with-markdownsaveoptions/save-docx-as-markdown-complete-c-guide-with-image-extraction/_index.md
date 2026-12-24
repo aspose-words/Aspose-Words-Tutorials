@@ -25,10 +25,6 @@ title: Simpan docx sebagai markdown – Panduan Lengkap C# dengan Ekstraksi Gamb
 url: /id/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as markdown – Panduan Lengkap C# dengan Ekstraksi Gambar
 
 Pernah bertanya-tanya bagaimana cara **save docx as markdown** tanpa kehilangan gambar yang disematkan? Anda bukan satu-satunya. Banyak pengembang perlu mengambil konten Word ke situs statis, pipeline dokumentasi, atau CMS headless, dan trik salin‑tempel biasa tidak cukup.  
@@ -240,8 +236,3 @@ Siap untuk langkah selanjutnya? Coba konversi batch file DOCX dalam loop, atau b
 Jika Anda menemukan panduan ini berguna, silakan bagikan, beri bintang pada repositori tempat Anda menyimpan potongan kode, atau tinggalkan komentar dengan penyesuaian Anda sendiri. Selamat coding!
 
 ![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

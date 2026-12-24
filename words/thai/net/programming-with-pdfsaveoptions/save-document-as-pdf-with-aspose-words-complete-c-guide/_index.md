@@ -22,10 +22,6 @@ title: บันทึกเอกสารเป็น PDF ด้วย Aspose.
 url: /th/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น PDF ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **บันทึกเอกสารเป็น PDF** แต่ไม่แน่ใจว่าจะทำให้ฟอนต์ทั้งหมดคงเดิมได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการระดับองค์กร ไฟล์ Word ที่เรารับมามักอ้างอิงฟอนต์ที่ไม่ได้ติดตั้งบนเซิร์ฟเวอร์ และการแปลงจะเปลี่ยนฟอนต์เหล่านั้นโดยไม่แจ้งเตือน  
@@ -210,8 +206,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 สรุปสั้น ๆ ในหนึ่งประโยค: *โหลดไฟล์ Word, แนบ warning collection, บันทึกเป็น PDF, แล้ววนลูปคำเตือนเพื่อบันทึกการแทนที่ฟอนต์ใด ๆ*  
 
 หากคุณต้องการ **convert Word to PDF** ในบริบทอื่น ๆ ให้พิจารณาสำรวจตัวเลือกขั้นสูงของ Aspose.Words เช่น `PdfSaveOptions` สำหรับการบีบอัดภาพ, การปฏิบัติตาม PDF/A, หรือการลงลายเซ็นดิจิทัล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

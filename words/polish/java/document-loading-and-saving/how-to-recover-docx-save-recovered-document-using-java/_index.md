@@ -22,10 +22,6 @@ title: jak odzyskać docx – zapisz odzyskany dokument przy użyciu Javy
 url: /pl/java/document-loading-and-saving/how-to-recover-docx-save-recovered-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak odzyskać docx – przewodnik Java dotyczący zapisywania odzyskanych dokumentów
 
 Zastanawiałeś się kiedyś **jak odzyskać docx**, które odmawiają otwarcia? Być może otrzymałeś raport od klienta, w którym dokument zawiesza się w Wordzie, albo nocna praca wsadowa pozostawiła na dysku półnapisany plik. Z mojego doświadczenia ból spowodowany uszkodzonym .docx jest bardzo realny, ale dobra wiadomość jest taka, że nie musisz go wyrzucać. Korzystając z Aspose.Words for Java możesz **wczytać dokument word w stylu java**, włączyć tryb ścisłej naprawy, a następnie **zapisać odzyskany dokument** do czystego pliku.
@@ -217,8 +213,3 @@ Omówiliśmy **jak odzyskać docx** w Javie od początku do końca: konfiguracj�
 Co dalej? Spróbuj opakować tę logikę w usługę wielokrotnego użytku, dodaj logowanie do centralnego systemu monitoringu lub eksperymentuj z konwersją odzyskanego pliku do PDF w celach archiwizacji. Możesz także zbadać scenariusze **odzyskiwania uszkodzonego docx** z makrami lub osadzonymi obiektami – Aspose radzi sobie z wieloma z nich od ręki.
 
 Masz pytania dotyczące konkretnych przypadków brzegowych lub chcesz zobaczyć, jak przetwarzać wsadowo folder plików? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

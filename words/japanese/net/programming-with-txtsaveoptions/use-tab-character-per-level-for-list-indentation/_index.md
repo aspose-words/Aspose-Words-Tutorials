@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リストのインデントにはレベルごとにタブ文字を使用する
 
 ## 導入
@@ -133,14 +127,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseTabCharacterPerLevelForListInde
 
 ### PDF や DOCX などの他の形式にエクスポートするときにもこれらの設定を使用できますか?
 タブ文字に関する特定の設定はテキストファイルに適用されます。PDFやDOCXなどの形式では、それぞれの形式内で書式設定オプションを調整する必要があります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

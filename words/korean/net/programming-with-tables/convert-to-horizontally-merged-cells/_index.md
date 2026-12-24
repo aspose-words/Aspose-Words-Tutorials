@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 가로로 병합된 셀로 변환
 
 ## 소개
@@ -89,14 +83,3 @@ Aspose.Words for .NET은 주로 C#과 같은 .NET 언어용으로 설계되었�
 
 ### Aspose.Words for .NET은 어떤 다른 기능을 제공합니까?  
 Aspose.Words for .NET은 문서 생성, 조작, 변환, 렌더링 등 다양한 기능을 제공합니다. [선적 서류 비치](https://reference.aspose.com/words/net/) 자세한 내용은.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Koruma Türünü Alın
 
 ## giriiş
@@ -93,14 +87,3 @@ Herhangi bir sorun için şu adresi ziyaret edebilirsiniz: [Aspose.Words destek 
 
 ### Aspose.Words .NET Core ile uyumlu mu?
 Evet, Aspose.Words hem .NET Framework hem de .NET Core ile uyumludur.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Cách chèn biểu đồ tròn trong Word – thêm nhãn dữ liệu ph�
 url: /vi/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách chèn biểu đồ tròn trong Word – thêm nhãn dữ liệu phần trăm
 
 Bạn đã bao giờ tự hỏi **cách chèn biểu đồ tròn** vào tài liệu Word mà không phải vật lộn với giao diện người dùng chưa? Bạn không phải là người duy nhất. Trong nhiều tình huống báo cáo, bạn cần *thêm biểu đồ tròn vào Word* và, quan trọng hơn, **hiển thị phần trăm trên biểu đồ tròn** để người đọc ngay lập tức nắm bắt được phân bố dữ liệu.
@@ -208,8 +204,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Chèn biểu đồ khu vực trong tài liệu Word \| Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Chèn biểu đồ bong bóng trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

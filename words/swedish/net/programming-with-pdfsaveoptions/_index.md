@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med Pdfsavealternativ
 
 Aspose.Words för .NET-handledningarna om ordbehandling med PdfSaveOptions guidar dig genom de olika funktionerna och teknikerna för ordbehandling med PDF-sparalternativ. Dessa handledningar hjälper dig att förstå hur du anpassar konvertering från Word till PDF genom att ändra layoutinställningar, teckensnitt, bilder, metadata och mer.
@@ -74,13 +68,3 @@ Oavsett om du vill konvertera Word-dokument till PDF för onlinedistribution, ar
 | [Spara Word som PDF – Komplett guide med tillgänglighet](./save-word-as-pdf-complete-guide-with-accessibility/) | Lär dig hur du sparar Word-dokument som PDF med full tillgänglighet i en komplett guide. |
 | [Skapa PDF/UA‑kompatibel fil från Word – Fullständig exportguide](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | Lär dig hur du exporterar ett Word-dokument till en PDF/UA‑kompatibel fil med en komplett guide. |
 | [Spara dokument som PDF i C# – Exportera inline‑former](./save-document-as-pdf-in-c-export-inline-shapes/) | Lär dig hur du sparar ett Word‑dokument som PDF i C# och exporterar inbäddade inline‑former med Aspose.Words för .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

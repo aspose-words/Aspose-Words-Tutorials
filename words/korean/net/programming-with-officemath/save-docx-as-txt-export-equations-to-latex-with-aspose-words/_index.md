@@ -21,10 +21,6 @@ title: docx를 txt로 저장 – Aspose.Words로 방정식을 LaTeX로 내보내
 url: /ko/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장 – Aspose.Words로 Word 수식을 LaTeX로 내보내기
 
 Office Math이 포함된 문서에서 **docx를 txt로 저장**해야 할 때 막히는 경우가 있나요? 혼자가 아닙니다. 대부분의 개발자는 일반 텍스트 내보내기가 모든 것을 단순히 제거할 것이라고 생각하지만, 수식이 사라져 읽을 수 없는 혼란스러운 상태가 됩니다.  
@@ -167,8 +163,3 @@ Aspose.Words는 Microsoft에서 정의한 Office Math에서 LaTeX로의 매핑�
  downstream 처리를 위해 **docx를 txt로 변환**하려는 경우나 과학 논문을 위해 **수식을 내보내는 방법**이 필요하다면, 이 방법은 신뢰할 수 있고 확장하기 쉽습니다. 다음으로는 **수식을 다른 마크업 언어**(MathML, ASCIIMath)로 **내보내는 방법**을 탐색하거나 TXT 출력을 정적 사이트 생성기와 결합해 문서 사이트를 만들 수 있습니다.
 
 코딩을 즐기시고, 변환이 오류 없이 이루어지길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

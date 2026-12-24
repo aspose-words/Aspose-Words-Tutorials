@@ -20,10 +20,6 @@ title: C#で図形に影を設定する方法 – 簡単に図形の影を追加
 url: /ja/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でシェイプに影を設定する方法 – 簡単にシェイプの影を追加
 
 シェイプに **影を設定** する方法を、膨大な API ドキュメントを調べずに知りたくありませんか？ あなたは一人ではありません。多くの開発者が、図を際立たせるためのさりげないドロップシャドウが必要になると壁にぶつかりますが、*「何を」* と *「なぜ」* の両方を示す分かりやすい例が見つからないのです。  
@@ -257,8 +253,3 @@ C# でシェイプに **影を設定** する方法を解説しました。上�
 次のチャレンジに挑戦してみませんか？このテクニックと **シェイプの回転** を組み合わせたり、各チャートにブランド化された影を付与したレポートを自動生成したり。可能性は無限です。今回学んだコードはその出発点です。
 
 このガイドが役に立ったら、リポジトリにスターを付けたり、コメントを残したり、独自の影調整テクニックをシェアしてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

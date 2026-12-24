@@ -45,10 +45,6 @@ title: สร้างเอกสาร Word ด้วย Python – คู่�
 url: /th/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ด้วย Python – คู่มือเพิ่มเงาให้รูปทรง
 
 เคยสงสัยไหมว่า **สร้างเอกสาร Word ด้วย Python** อย่างไรที่ไม่เพียงแค่แทรกรูปทรง แต่ยังให้เงาที่ดูเรียบหรู? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ รายงาน ใบแจ้งหนี้ หรือโบรชัวร์ การเพิ่มเงาเล็ก ๆ สามารถทำให้สี่เหลี่ยมดูเหมือนลอยขึ้นจากหน้า เพิ่มความลึกโดยไม่ต้องใช้กราฟิกเพิ่มเติม
@@ -209,8 +205,3 @@ A: ผลกระทบน้อยสำหรับเอกสารทั�
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

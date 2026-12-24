@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szegélyek és árnyékolás alkalmazása bekezdésre Word dokumentumban
 
 ## Bevezetés
@@ -131,15 +125,3 @@ Igen, szegélyeket és árnyékolást alkalmazhat adott szövegrészekre a `Run`
 
 ### Automatizálhatom ezt a folyamatot több bekezdésre vonatkozóan?  
 Mindenképpen! Programozottan is végigmehetsz a bekezdéseken, és ugyanazokat a szegély- és árnyékolási beállításokat alkalmazhatod.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج الأشكال في مستندات Word باستخدام Aspose.Words
 يوضح هذا الدليل كيفية استخدام Aspose.Words لـ .NET لإدراج الأشكال، مثل مربعات النص، ومعالجتها في مستندات Word. ستتعلم كيفية تحديد موضع الأشكال بشكل مطلق أو نسبي، وضبط زوايا الدوران، وحفظ المستند بتنسيق DOCX الانتقالي ISO 29500:2008 باستخدام `OoxmlSaveOptions`يُبسط هذا المثال العمل مع الأشكال في مستندات Word، مما يُمكّن المطورين من إنشاء محتوى جذاب بصريًا بسهولة.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 1. تنزيل Aspose.Words لـ .NET:  
    احصل على أحدث إصدار من Aspose.Words لـ .NET من [صفحة التحميل](https://releases.aspose.com/words/net/).  
@@ -46,12 +34,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

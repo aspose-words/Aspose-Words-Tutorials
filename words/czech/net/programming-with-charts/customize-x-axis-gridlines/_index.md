@@ -56,23 +56,11 @@ og_description: Povolte a barevně přizpůsobte hlavní mřížky primární os
 og_image_alt: Návod ukazující dokument Word se sloupcovým grafem, kde jsou hlavní mřížky primární osy X zvýrazněny vlastní barvou pomocí Aspose.Words pro .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobte mřížky osy X ve sloupcovém grafu pomocí Aspose.Words pro .NET
 Cílem tohoto tutoriálu je naučit se, jak vytvořit dokument Word, vložit sloupcový graf, nahradit jeho výchozí data a poté povolit hlavní mřížky na primární ose X. Také uvidíte, jak změnit barvu čáry mřížek tak, aby odpovídala vašemu designu. Postupujte podle krok‑za‑krokem kódu a získáte přesnou kontrolu nad viditelností a stylem mřížek osy X.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -112,12 +100,3 @@ A: Použijte `horizontalAxis.Format.Stroke.Weight` a přiřaďte hodnotu typu do
 
 **Q: Mohu změnit vzor čáry hlavních mřížek osy X?**  
 A: Ano, nastavte `horizontalAxis.Format.Stroke.DashStyle` na hodnotu výčtu `DashStyle`, například `DashStyle.Dash` nebo `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

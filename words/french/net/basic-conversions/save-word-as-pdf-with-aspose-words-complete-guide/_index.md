@@ -23,10 +23,6 @@ title: Enregistrer Word en PDF avec Aspose.Words – Guide complet
 url: /fr/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Word en PDF avec Aspose.Words – Guide complet
 
 Vous avez déjà eu besoin d'**enregistrer Word en PDF** à la volée et vous vous êtes demandé si une police pourrait manquer en cours de route ? Vous n'êtes pas seul—les développeurs sont constamment confrontés aux maux de tête liés aux polices manquantes lors de la conversion de documents. Dans ce guide, nous parcourrons une solution pratique qui non seulement **convertit docx en pdf** mais aussi **détecte les polices manquantes** en utilisant les avertissements de substitution de police d'Aspose.Words.
@@ -253,8 +249,3 @@ Si aucune alerte n'apparaît, votre opération d'**enregistrement de Word en PDF
 Vous disposez maintenant d'un modèle solide et prêt pour la production afin d'**enregistrer Word en PDF** tout en **détectant les polices manquantes** et en gérant les scénarios de **substitution de police Aspose.Words**. En attachant un rappel d'avertissement, en personnalisant les dossiers de polices, et éventuellement en ajustant `PdfSaveOptions`, vous pouvez de manière fiable **convertir docx en pdf** et tenir vos utilisateurs informés de tout problème de police pouvant affecter la fidélité de la mise en page.
 
 Prêt pour l'étape suivante ? Essayez de générer des PDF à partir de plusieurs documents en parallèle, ou explorez l'ajout de filigranes et de signatures numériques—les deux sont des extensions simples du code que vous venez de maîtriser. Bon codage, et que vos PDF ressemblent toujours exactement à ce que vous attendez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить переменные
 
 ## Введение
@@ -101,7 +95,6 @@ using Aspose.Words;
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 Думайте об этом шаге как о перелистывании книги и записи всех важных заметок. Мы просматриваем документ, извлекаем пары ключ-значение и сохраняем их в строке для последующего отображения.
 
 ## Заключение
@@ -124,15 +117,3 @@ using Aspose.Words;
 
 ### Где я могу найти больше примеров и документации?
 Проверьте [Документация Aspose.Words](https://reference.aspose.com/words/net/) для получения дополнительных примеров и подробных руководств.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir campo de formulário de caixa de combinação em documento do Word
 
 O Aspose.Words para .NET facilita a criação e a manipulação programática de documentos do Word. Neste exemplo, você aprenderá a inserir um campo de formulário de caixa de combinação em um documento do Word. A caixa de combinação inclui itens predefinidos como "Um", "Dois" e "Três", com uma seleção padrão. Este tutorial passo a passo demonstra o uso de `DocumentBuilder` para criar documentos dinâmicos e interativos do Word sem esforço. Perfeito para desenvolvedores que buscam aprimorar seus aplicativos .NET com formulários personalizáveis do Word.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação  
 
 Para usar o exemplo, você precisa do Aspose.Words para .NET instalado em seu ambiente de desenvolvimento. Siga estes passos:  
@@ -49,12 +37,3 @@ Para usar o exemplo, você precisa do Aspose.Words para .NET instalado em seu am
 ## Veja também
 [Documentação do Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word para referências .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

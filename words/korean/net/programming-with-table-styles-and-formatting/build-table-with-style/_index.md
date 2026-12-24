@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스타일리시하게 테이블 만들기
 
 ## 소개
@@ -154,14 +148,3 @@ Aspose.Words for .NET은 개발자가 C#을 사용하여 프로그래밍 방식�
 
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 포괄적인 문서와 예제는 다음에서 찾을 수 있습니다. [.NET 문서 페이지용 Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

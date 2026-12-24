@@ -36,10 +36,6 @@ title: Cómo crear un gráfico de rosquilla en un documento de Word con Java
 url: /es/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un gráfico de dona en un documento Word con Java
 
 Si necesitas **crear un gráfico de dona** dentro de un archivo Word, este tutorial te muestra una solución completa y lista‑para‑ejecutar. Verás cómo **insertar un gráfico de pastel**, convertirlo en una dona, **rotar el gráfico de pastel** para lograr un mejor equilibrio, y **formatear el gráfico de pastel** para que coincida con tu marca. Al final tendrás un documento Word profesional que puede usarse en informes, paneles de control o adjuntos de correo electrónico automatizados.
@@ -211,8 +207,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear un gráfico de columnas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insertar gráfico de columnas en un documento Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insertar gráfico de dispersión en documento Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

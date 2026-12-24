@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج HTML في مستند Word
 
 ## مقدمة
@@ -116,14 +110,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertHtml.docx");
 
 ### أين يمكنني العثور على المزيد من الدروس والأمثلة؟  
 ال [التوثيق](https://reference.aspose.com/words/net/) و [منتديات الدعم](https://forum.aspose.com/c/words/8) تعتبر هذه أماكن رائعة للبدء في الحصول على أدلة أكثر تفصيلاً ودعم المجتمع.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

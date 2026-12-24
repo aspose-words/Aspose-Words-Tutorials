@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ छवियाँ छोड़ें
 
 ## परिचय
@@ -108,15 +102,3 @@ The `SkipPdfImages` विकल्प विशेष रूप से पी�
 ### यदि पीडीएफ में कोई छवि न हो तो क्या होगा?
 
 दस्तावेज़ हमेशा की तरह लोड होता है, प्रक्रिया पर कोई प्रभाव नहीं पड़ता। `SkipPdfImages` इस मामले में विकल्प का कोई प्रभाव नहीं है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

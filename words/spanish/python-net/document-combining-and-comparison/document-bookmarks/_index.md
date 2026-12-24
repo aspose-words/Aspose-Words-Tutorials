@@ -7,12 +7,7 @@ weight: 11
 url: /es/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aprovechar el poder de los marcadores de documentos
-
 
 ## Introducción
 
@@ -158,9 +153,3 @@ Sí, los marcadores se pueden usar en varios formatos de documentos, incluidos D
 ### ¿Dónde puedo acceder a la documentación de la API de Aspose.Words para Python?
 
  Puede encontrar la documentación de la API Aspose.Words para Python en[aquí](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

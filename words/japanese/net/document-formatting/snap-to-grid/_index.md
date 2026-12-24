@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書のグリッドにスナップ
 
 ## 導入
@@ -146,14 +140,3 @@ doc.Save(dataDir + "Paragraph.SnapToGrid.docx");
 
 ### Aspose.Words for .NET の詳細情報はどこで入手できますか?
 訪問 [ドキュメント](https://reference.aspose.com/words/net/) 詳細な情報と例については、こちらをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

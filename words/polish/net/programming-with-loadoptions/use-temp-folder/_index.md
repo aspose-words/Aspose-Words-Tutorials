@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj folderu tymczasowego w dokumencie Word
 
 ## Wstęp
@@ -86,14 +80,3 @@ Tak, może to znacznie poprawić wydajność poprzez przeniesienie części uży
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words dla .NET?
 Możesz zapoznać się z [dokumentacja](https://reference.aspose.com/words/net/) po więcej szczegółów i przykładów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

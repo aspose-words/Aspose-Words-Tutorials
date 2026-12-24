@@ -82,23 +82,11 @@ og_description: Ersetzen Sie die Standarddaten eines Diagramms durch Ihr eigenes
 og_image_alt: Screenshot, der ein Word‑Dokument mit einem benutzerdefinierten Säulendiagramm zeigt, erstellt mit Aspose.Words für .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefiniertes Säulendiagramm in Word‑Dokument einfügen mit Aspose.Words für .NET
 Dieses Tutorial führt Sie Schritt für Schritt durch das Erstellen eines Word‑Dokuments, das Einfügen eines Säulendiagramms, das Löschen der Standarddaten und das Befüllen des Diagramms mit benutzerdefinierten Werten aus einem zweidimensionalen Array – wobei jede Zeile einer Serie und jede Spalte einer Kategorie zugeordnet wird. Außerdem erfahren Sie, wie Sie vor dem Speichern des Dokuments einen Diagrammtitel hinzufügen. Folgen Sie den Schritten, um ein vollständig angepasstes Diagramm direkt in Ihrer Word‑Datei zu erzeugen.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -138,12 +126,3 @@ A: Passen Sie die Eigenschaften `Width` und `Height` des von `InsertChart` zurü
 
 **Q: Gibt es eine schnelle Möglichkeit, Datenbeschriftungen für jede Säule des Diagramms anzuzeigen?**  
 A: Setzen Sie `chartObj.Series[i].HasDataLabel = true;` für jede Serie nach dem Hinzufügen, oder iterieren Sie über `chartObj.Series` und aktivieren Sie `HasDataLabel`, um die Werte im Diagramm anzuzeigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

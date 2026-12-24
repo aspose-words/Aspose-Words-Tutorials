@@ -40,10 +40,6 @@ title: simpan docx sebagai txt – Panduan Lengkap untuk Mengekspor Persamaan Wo
 url: /id/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan docx sebagai txt – Panduan Lengkap untuk Mengekspor Persamaan Word
 
 Pernah bertanya-tanya bagaimana cara **save docx as txt** sambil mempertahankan rumus matematika yang mengganggu tetap utuh? Anda bukan satu-satunya. Banyak pengembang menemui kendala ketika mereka membutuhkan output teks biasa tetapi tetap menginginkan persamaan ditampilkan dalam format yang dapat digunakan.  
@@ -238,15 +234,8 @@ Jika Anda siap untuk tantangan berikutnya, coba ekspor dokumen yang sama ke **Ma
 
 Ada pertanyaan tentang kasus tepi atau butuh bantuan mengintegrasikan ini ke pipeline yang lebih besar? Tinggalkan komentar di bawah, dan selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Simpan Dokumen sebagai TXT – Panduan Lengkap C# untuk Mengonversi DOCX ke Teks Biasa](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

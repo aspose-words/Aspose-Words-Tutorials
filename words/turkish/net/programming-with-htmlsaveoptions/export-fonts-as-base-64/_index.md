@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tiplerini Base 64 Olarak Dışa Aktar
 
 ## giriiş
@@ -86,7 +80,6 @@ Document doc = new Document(dataDir + "Rendering.docx");
 
 Yazı tiplerini Base64 olarak dışa aktarmak için, şunu yapılandırmamız gerekir: `HtmlSaveOptions`.
 
-
 Bir örnek oluşturun `HtmlSaveOptions` ve ayarla `ExportFontsAsBase64` mülk `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Adım 4: Belgeyi HTML olarak kaydedin
 
 Son olarak, yapılandırılan seçeneklerle belgeyi kaydedelim.
-
 
 Kullanın `Save` yöntemi `Document` Belgenizi kaydetmek için sınıf:
 
@@ -126,15 +118,3 @@ Sorun değil! Aspose.Words for .NET, belgenizde kullanılan tüm fontları Base6
 
 ### Aspose.Words for .NET'i kullanmak ücretsiz mi?
 Aspose.Words for .NET ticari bir kütüphanedir. Ancak, ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Aspose Sürümleri](https://releases.aspose.com/) sayfa.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

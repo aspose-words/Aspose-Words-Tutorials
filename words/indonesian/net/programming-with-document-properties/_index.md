@@ -7,12 +7,6 @@
 "weight": 1520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan Kata dengan Properti Dokumen
 
 Tutorial Aspose.Words untuk .NET tentang Pemrosesan Kata dengan properti dokumen memberikan gambaran mendalam tentang pengelolaan properti dokumen dalam proyek Anda. Dalam tutorial ini, Anda akan mempelajari cara mengakses, mengubah, dan menghapus properti seperti judul, penulis, kata kunci, dsb., untuk mempersonalisasi dokumen Word Anda. Anda juga akan mempelajari cara menambahkan properti khusus untuk memenuhi kebutuhan spesifik Anda.
@@ -33,14 +27,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Konversi Antar Satuan Pengukuran](./convert-between-measurement-units/) | Pelajari cara mengonversi satuan ukuran di Aspose.Words untuk .NET. Ikuti panduan langkah demi langkah kami untuk mengatur margin, header, dan footer dokumen dalam inci dan poin. Bahasa Indonesia:
 | [Gunakan Karakter Kontrol](./use-control-characters/) | Temukan cara mengotomatiskan tugas dokumen Word menggunakan Aspose.Words untuk .NET. Panduan ini mencakup pengaturan, penggantian teks, dan banyak lagi, yang membuat alur kerja Anda efisien. |
 | [Cara Menghitung Halaman dalam Dokumen Word – Recover & Count](./how-to-count-pages-in-a-word-document-recover-count/) | Pelajari cara menghitung jumlah halaman dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan contoh praktis Recover & Count. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

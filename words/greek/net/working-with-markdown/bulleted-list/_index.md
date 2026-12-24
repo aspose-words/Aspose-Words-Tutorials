@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λίστα με κουκκίδες
 
 ## Εισαγωγή
@@ -105,14 +99,3 @@ builder.ListFormat.ListOutdent(); // Επιστροφή στο κύριο επί
 
 ### Πώς μπορώ να δημιουργήσω μια λίστα με κουκκίδες πολλών στηλών;
    Μπορείτε να χρησιμοποιήσετε μορφοποίηση πίνακα για να δημιουργήσετε λίστες πολλαπλών στηλών, όπου κάθε κελί περιέχει μια ξεχωριστή λίστα με κουκκίδες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

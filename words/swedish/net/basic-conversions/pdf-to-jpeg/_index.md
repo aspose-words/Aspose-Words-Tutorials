@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PDF som JPEG
 
 ## Introduktion
@@ -100,15 +94,3 @@ Du kan få en gratis provperiod [här](https://releases.aspose.com/) eller köpa
 
 ### Var kan jag hitta fler handledningar om Aspose.Words?
 Kolla in [dokumentation](https://reference.aspose.com/words/net/) för en mängd handledningar och guider.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

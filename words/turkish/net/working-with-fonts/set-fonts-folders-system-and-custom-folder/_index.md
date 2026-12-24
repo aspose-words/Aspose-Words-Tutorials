@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipleri Klasör Sistemi ve Özel Klasör Ayarla
 
 ## giriiş
@@ -119,14 +113,3 @@ Aspose.Words DOCX, PDF, HTML ve daha fazlası dahil olmak üzere çeşitli forma
 ### Yazı tipi değiştirme bildirimlerini nasıl işlerim?
 
 Yazı tipi değiştirme bildirimlerini kullanarak işleyebilirsiniz. `FontSettings` sınıfın `FontSubstitutionWarning` etkinlik.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

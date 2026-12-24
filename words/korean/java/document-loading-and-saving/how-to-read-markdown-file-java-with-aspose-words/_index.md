@@ -33,10 +33,6 @@ title: Aspose.Words를 사용하여 Java에서 마크다운 파일 읽는 방법
 url: /ko/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Java에서 마크다운 파일 읽는 방법
 
 만약 **read markdown file java**가 필요하다면, 이 가이드는 Aspose.Words를 사용하여 **load markdown document**하는 방법을 보여줍니다. 실행 가능한 예제, 각 옵션에 대한 설명, 그리고 실제 프로젝트에 대한 팁을 제공합니다.
@@ -233,8 +229,3 @@ loadOptions.setEncoding(java.nio.charset.StandardCharsets.ISO_8859_1);
 - [Aspose.Words for Java로 마크다운 로드 옵션 마스터](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Aspose.Words for Java로 마크다운을 DOCX로 변환 – 단계별 가이드](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
 - [Aspose Words Java 마크다운 로드 옵션 마스터](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: 将 docx 转换为 markdown —— 完整的 Python 指南与图片提取
 url: /zh/python/document-conversion/convert-docx-to-markdown-complete-python-guide-with-image-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 markdown – 完整的 Python 指南并提取图片
 
 有没有想过如何 **将 docx 转换为 markdown** 且不丢失 Word 文件中嵌入的图片？你并不是唯一有此困惑的人。许多开发者在转换时会遇到图片丢失的问题，导致 markdown 中出现断开的链接，甚至根本没有图片。
@@ -233,8 +229,3 @@ for doc_path in glob.glob("YOUR_DIRECTORY/*.docx"):
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

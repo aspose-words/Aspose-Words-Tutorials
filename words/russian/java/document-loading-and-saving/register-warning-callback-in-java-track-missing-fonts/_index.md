@@ -57,10 +57,6 @@ title: Регистрация обработчика предупреждени�
 url: /ru/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Регистрация обратного вызова предупреждений в Java – Отслеживание отсутствующих шрифтов
 
 Когда‑нибудь задумывались, как **отслеживать отсутствующие шрифты** при загрузке Word‑документа с помощью Aspose.Words for Java? Возможно, вы видели тихие подстановки шрифтов и думали: «Что случилось с моим макетом?» Хорошая новость — угадывать не придётся. **Зарегистрировав обратный вызов предупреждений**, вы сможете фиксировать каждое событие подстановки шрифта в момент чтения документа, а также **настроить загрузку документа** под ваш конвейер.
@@ -251,14 +247,8 @@ Document saved successfully.
 
 ![Диаграмма регистрации обратного вызова предупреждений](register-warning-callback.png "Схема регистрации обратного вызова предупреждений")
 
-
 ## Что стоит изучить дальше?
 
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

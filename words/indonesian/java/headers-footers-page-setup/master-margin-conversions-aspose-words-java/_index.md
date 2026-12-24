@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konversi Margin Master di Aspose.Words untuk Java: Panduan Lengkap untuk Pengaturan Halaman
 
 ## Perkenalan
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Panduan ini memberikan gambaran menyeluruh tentang cara mengonversi margin halaman menggunakan Aspose.Words untuk Java. Dengan mengikuti pendekatan terstruktur dan contoh-contohnya, Anda dapat mengelola tata letak dokumen dalam aplikasi Anda secara efisien.
 
 **Langkah Berikutnya:** Jelajahi fitur tambahan Aspose.Words untuk lebih meningkatkan kemampuan pemrosesan dokumen Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

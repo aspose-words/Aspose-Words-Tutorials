@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 Word 문서 만들기
 
 ## 소개
@@ -112,15 +106,3 @@ DOC, DOCX, PDF, HTML 등 다양한 형식을 만들고 조작할 수 있습니�
 ### 더 많은 문서와 예제는 어디에서 찾을 수 있나요?
 
 확인해 보세요 [.NET 문서용 Aspose.Words](https://reference.aspose.com/words/net/) 더 많은 예와 자세한 가이드를 보려면 여기를 클릭하세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

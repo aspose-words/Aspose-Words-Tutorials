@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إعادة تسمية حقول دمج الكلمات باستخدام Aspose.Words في Java: دليل المطور
 
 ## مقدمة
@@ -221,13 +214,3 @@ doc.save("YOUR_DOCUMENT_DIRECTORY/RenameMergeFields.Rename.docx");
 - **يدعم**: [احصل على المساعدة](https://forum.aspose.com/c/words/10)
 
 باتباع هذا البرنامج التعليمي، ستكون جاهزًا تمامًا لإعادة تسمية حقول الدمج في مستندات Word باستخدام Aspose.Words لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

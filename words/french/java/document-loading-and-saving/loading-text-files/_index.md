@@ -10,12 +10,6 @@ url: /fr/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la direction et charger des fichiers texte avec Aspose.Words pour Java
 
 ## Introduction au chargement de fichiers texte avec Aspose.Words pour Java
@@ -232,11 +226,3 @@ Vous disposez maintenant d’une boîte à outils complète pour **charger des f
 **Dernière mise à jour :** 2025-12-27  
 **Testé avec :** Aspose.Words pour Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

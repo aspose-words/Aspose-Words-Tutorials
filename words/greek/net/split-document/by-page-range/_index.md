@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαίρεση εγγράφου Word ανά εύρος σελίδων
 
 ## Εισαγωγή
@@ -98,15 +92,3 @@ extractedPages.Save(dataDir + "SplitDocument.ByPageRange.docx");
 ### Υποστηρίζει το Aspose.Words για .NET άλλες μορφές εκτός από το DOCX;
 
 Απολύτως! Το Aspose.Words για .NET υποστηρίζει ένα ευρύ φάσμα μορφών, όπως DOC, PDF, HTML και πολλά άλλα.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

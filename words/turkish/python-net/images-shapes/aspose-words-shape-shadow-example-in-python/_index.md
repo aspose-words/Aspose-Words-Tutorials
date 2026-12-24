@@ -61,10 +61,6 @@ title: Python'da Aspose.Words şekil gölgesi örneği
 url: /tr/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words şekil gölge örneği Python'da
 
 Aspose.Words şekil gölge örneği, Python kullanarak bir Word belgesindeki bir şekle gölge efekti eklemenin nasıl yapılacağını gösterir. Bu öğreticide, bir belgeyi yükleyen, gölgeyi yapılandıran ve sonucu kaydeden tam, çalıştırılabilir bir betik elde edeceksiniz.
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Python'da Şekle Gölge Ekle – Tam Aspose.Words Öğreticisi](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Aspose.Words for Python'da bir şekle gölge ayarlama](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [PNG kaydetme ve Aspose.Words ile şekle gölge ekleme](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

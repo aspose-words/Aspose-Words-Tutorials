@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák és sorok formázásának kibontása stílusból
 
 ## Bevezetés
@@ -118,14 +112,3 @@ A stílusok kibontása után a program közvetlenül alkalmazza azokat a cellák
 
 ### Ez a módszer az Aspose.Words for .NET összes verziójával működik?
 Igen, a `ExpandTableStylesToDirectFormatting` metódus elérhető az Aspose.Words for .NET újabb verzióiban. Mindig ellenőrizze a [dokumentáció](https://reference.aspose.com/words/net/) a legújabb frissítésekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

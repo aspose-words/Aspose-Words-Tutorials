@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozmotání v dokumentu Word
 
 ## Zavedení
@@ -118,14 +112,3 @@ Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/words/8)
 ### Potřebuji licenci k používání Aspose.Words pro .NET?
 
 Ano, Aspose.Words pro .NET vyžaduje pro plnou funkčnost licenci. Licenci si můžete zakoupit. [zde](https://purchase.aspose.com/buy) nebo požádejte o [dočasná licence](https://purchase.aspose.com/temporary-license) pro účely hodnocení.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

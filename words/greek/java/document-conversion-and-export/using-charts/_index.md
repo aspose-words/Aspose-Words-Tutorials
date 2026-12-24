@@ -11,12 +11,6 @@ url: /el/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γράφημα στήλης χρησιμοποιώντας το Aspose.Words για Java
 
 Σε αυτό το tutorial θα **create column chart** απευθείας μέσα σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για Java. Θα περάσουμε από τη δημιουργία διαφορετικών τύπων γραφημάτων, την προσθήκη πολλαπλών σειρών, τη μορφοποίηση ετικετών δεδομένων γραφήματος, την αλλαγή τύπου άξονα και ακόμη την απόκρυψη άξονα γραφήματος όταν χρειάζεστε πιο καθαρή εμφάνιση. Στο τέλος θα έχετε μια σταθερή, έτοιμη για παραγωγή προσέγγιση για την ενσωμάτωση πλούσιων γραφημάτων στα έγγραφά σας.
@@ -180,11 +174,3 @@ A: Ενεργοποιήστε τις με `series.hasDataLabels(true)` και σ
 **Τελευταία Ενημέρωση:** 2025-12-13  
 **Δοκιμή Με:** Aspose.Words for Java 24.12 (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

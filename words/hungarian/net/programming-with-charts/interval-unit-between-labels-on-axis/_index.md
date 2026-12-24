@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram tengelyén lévő feliratok közötti intervallumegység
 
 ## Bevezetés
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Gratulálunk! Megtanultad, hogyan integrálhatsz és manipulálhatsz diagramokat az Aspose.Words for .NET segítségével. Ez a hatékony könyvtár lehetővé teszi a fejlesztők számára, hogy könnyedén dinamikus és vizuálisan vonzó dokumentumokat készítsenek.
 
-
 ## GYIK
 
 ### Mi az Aspose.Words .NET-hez?
@@ -101,15 +94,3 @@ Támogatásért és közösségi beszélgetésekért látogassa meg a következ�
 
 ### Hol vásárolhatok Aspose.Words for .NET licencet?
 Licenc vásárlása lehetséges [itt](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

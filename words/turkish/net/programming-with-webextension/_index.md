@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Webextension ile Kelime İşleme
 
 WebExtensions ile Word İşleme konusunda Aspose.Words for .NET eğitimleri, Word belgelerinizde Web Uzantıları ile Word İşleme'nin gelişmiş özelliklerinde size yol gösterir. Eğitimler, web uzantıları oluşturmak, düzenlemek ve silmek için Aspose.Words API'lerinin nasıl kullanılacağını ve Word belgelerine gömülü JavaScript koduyla nasıl etkileşim kurulacağını ayrıntılı olarak açıklar.
@@ -25,14 +19,3 @@ Bu eğitimleri takip ederek, Word belgelerinizde web uzantılarının yetenekler
 | Başlık | Açıklama |
 | --- | --- |
 | [Web Uzantısı Görev Bölmelerini Kullanma](./using-web-extension-task-panes/) | Bu ayrıntılı, adım adım eğitimde Aspose.Words for .NET kullanarak Word belgelerine Web Uzantısı Görev Bölmeleri'nin nasıl ekleneceğini ve yapılandırılacağını öğrenin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

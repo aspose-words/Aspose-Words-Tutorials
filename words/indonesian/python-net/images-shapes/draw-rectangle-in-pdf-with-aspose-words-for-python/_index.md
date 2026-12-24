@@ -37,10 +37,6 @@ title: Gambar persegi panjang di PDF dengan Aspose.Words untuk Python
 url: /id/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggambar persegi panjang di PDF dengan Aspose.Words untuk Python
 
 Jika Anda perlu **draw rectangle in PDF** saat bekerja dengan Python, panduan ini memberi Anda solusi lengkap yang siap‑to‑run. Anda akan melihat secara tepat cara **add shadow to shape**, mengonfigurasi bayangan tersebut, dan akhirnya **save document as PDF** untuk distribusi atau pengarsipan.
@@ -204,8 +200,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

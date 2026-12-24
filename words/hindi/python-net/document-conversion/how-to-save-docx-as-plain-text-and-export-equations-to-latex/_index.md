@@ -57,10 +57,6 @@ title: डॉक्‍स को सादा टेक्स्ट के र�
 url: /hi/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को प्लेन टेक्स्ट के रूप में कैसे सहेजें और समीकरणों को LaTeX में निर्यात करें
 
 यदि आपको **how to save docx** फ़ाइलों को प्लेन‑टेक्स्ट के रूप में सहेजने की आवश्यकता है जबकि हर समीकरण को LaTeX फ़ॉर्मेट में रखना है, तो यह गाइड बिल्कुल वही दिखाता है। ट्यूटोरियल के अंत तक आप एक Word दस्तावेज़ को `.txt` फ़ाइल में बदलने, सभी Office Math समीकरणों को LaTeX में निर्यात करने, और मूल टेक्स्ट लेआउट को संरक्षित करने में सक्षम होंगे।
@@ -233,8 +229,3 @@ python convert_docx_to_txt.py ./sample/input.docx ./sample/output.txt
 - [Aspose.Words for Java API का उपयोग करके docx को txt के रूप में परिवर्तित और सहेजें – Word समीकरणों को LaTeX में निर्यात करें](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [docx को txt के रूप में सहेजें – C# के साथ Word समीकरणों को LaTeX में निर्यात करें](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [Aspose.Words का उपयोग करके LaTeX समीकरणों के साथ docx को txt के रूप में कैसे सहेजें](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

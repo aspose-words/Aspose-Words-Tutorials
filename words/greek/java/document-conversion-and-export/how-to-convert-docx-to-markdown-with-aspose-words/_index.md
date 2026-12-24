@@ -53,10 +53,6 @@ title: Πώς να μετατρέψετε το docx σε markdown με το Aspo
 url: /el/java/document-conversion-and-export/how-to-convert-docx-to-markdown-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε docx σε markdown με Aspose.Words
 
 Αν χρειάζεστε **convert docx to markdown**, αυτό το tutorial σας δείχνει έναν αξιόπιστο τρόπο για να το κάνετε χρησιμοποιώντας το Aspose.Words for Java. Θα δείτε πώς να φορτώσετε ένα έγγραφο Word, να διαμορφώσετε τις επιλογές αποθήκευσης Markdown ώστε οι πίνακες να εξαχθούν ως HTML, και να γράψετε το αποτέλεσμα σε ένα αρχείο .md. Στο τέλος θα έχετε ένα έτοιμο προς χρήση αρχείο Markdown που διατηρεί πολύπλοκες διατάξεις πινάκων.
@@ -234,8 +230,3 @@ public class DocxToMarkdown {
 - [Μετατροπή docx σε markdown – Οδηγός βήμα-βήμα C#](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
 - [Μετατροπή Word σε Markdown – Πλήρης Οδηγός με Εξαγωγή Εικόνων](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
 - [Αποθήκευση Εικόνων Word – Μετατροπή Word σε Markdown με Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

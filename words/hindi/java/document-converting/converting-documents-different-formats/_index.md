@@ -11,12 +11,6 @@ url: /hi/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ को PDF के रूप में सहेजें और विभिन्न फ़ॉर्मैट में दस्तावेज़ परिवर्तित करें
 
 ## विभिन्न फ़ॉर्मैट में दस्तावेज़ परिवर्तित करने का परिचय
@@ -115,14 +109,6 @@ A: दोनों एक ही `save` मेथड का उपयोग क�
 
 **Q: क्या Word को HTML में कन्वर्ट करते समय CSS स्टाइलिंग को संरक्षित रखने का कोई तरीका है?**  
 A: `save` कॉल करने से पहले `HtmlSaveOptions` को `ExportCssClassNames = true` सेट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

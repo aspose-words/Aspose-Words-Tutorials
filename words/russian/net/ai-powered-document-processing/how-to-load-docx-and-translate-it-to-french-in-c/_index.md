@@ -34,10 +34,6 @@ title: Как загрузить docx и перевести его на фран
 url: /ru/net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить docx и перевести его на французский в C#
 
 Если вам нужно **how to load docx** файлы и перевести их на другой язык, это руководство показывает полный рабочий процесс. Вы увидите практический пример *translate word document*, который запускается одной программой на C#, так что вы можете автоматизировать многоязычное содержание, не выходя из вашей IDE.
@@ -266,8 +262,3 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 - [Как перевести docx на французский с помощью ИИ в C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [Как загрузить DOCX в C# – Полное руководство](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Как переписать документ в C# – Загрузка, извлечение и редактирование DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 가로줄을 사용하여 Word 문서 만들기
 이 예제에서는 Aspose.Words for .NET을 사용하여 Word 문서를 만들고 DocumentBuilder를 사용하여 가로줄을 추가하는 방법을 보여줍니다. 아래 단계에 따라 문서 서식을 효과적으로 지정하는 방법을 알아보세요.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침
 1. Aspose.Words 설치: Visual Studio에서 NuGet 패키지 관리자를 사용합니다.
    - Visual Studio에서 프로젝트를 엽니다.
@@ -35,17 +23,6 @@
    using Aspose.Words.Drawing;
    ```
 
-
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

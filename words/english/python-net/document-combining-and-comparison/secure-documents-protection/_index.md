@@ -7,15 +7,7 @@ weight: 16
 url: /python-net/document-combining-and-comparison/secure-documents-protection/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Securing Documents with Advanced Protection Techniques
-
 
 ## Introduction
 
@@ -46,7 +38,6 @@ You can add a password to your document to restrict access:
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Encrypting Document Contents
 
@@ -101,14 +92,3 @@ Digital signatures ensure document authenticity and integrity, making it harder 
 ### How can I permanently remove sensitive information from a document?
 
 Utilize the redaction feature to permanently remove sensitive information from a document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 13
 url: /id/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bentuk dan Tata Letak Dokumen yang Menarik Secara Visual
-
 
 ## Perkenalan
 
@@ -105,9 +100,3 @@ Anda dapat menambahkan gambar ke dokumen Anda menggunakan`append_image` metode y
 
 ### Apakah ada fitur yang lebih canggih yang tersedia di Aspose.Words untuk Python?
 Ya, Aspose.Words untuk Python menawarkan berbagai fitur canggih, termasuk tabel, bagan, hyperlink, dan banyak lagi, untuk membuat dokumen yang dinamis dan menarik.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

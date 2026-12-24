@@ -24,10 +24,6 @@ title: Tutorial Penggantian Font Aspose – Menangani Font yang Hilang
 url: /id/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Substitusi Font Aspose – Menangani Font yang Hilang
 
 Pernah membutuhkan **tutorial substitusi font Aspose** karena sebuah DOCX yang Anda muat tiba‑tiba tampil salah? Anda tidak sendirian—font yang hilang adalah sumber bug yang licik yang dapat mengubah laporan yang terformat sempurna menjadi berantakan. Kabar baiknya, Aspose.Words menyediakan cara bersih untuk **menangani font yang hilang** sebelum mereka merusak tata letak Anda.
@@ -165,8 +161,3 @@ Dari sini Anda dapat menjelajahi:
 - Memperluas callback untuk mengumpulkan statistik across batch dokumen.
 
 Cobalah, sesuaikan font fallback, dan biarkan dokumen Anda tetap indah meskipun tipe huruf asli menghilang. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

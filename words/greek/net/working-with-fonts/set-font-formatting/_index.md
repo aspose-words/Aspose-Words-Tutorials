@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μορφοποίησης γραμματοσειράς
 
 ## Εισαγωγή
@@ -110,14 +104,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontFormatting.docx");
 
 ### Μπορώ να μορφοποιήσω διαφορετικά συγκεκριμένα μέρη του κειμένου;
 Ναι, μπορείτε να εφαρμόσετε διαφορετική μορφοποίηση σε συγκεκριμένα μέρη του κειμένου προσαρμόζοντας το `Font` ιδιότητες του `DocumentBuilder` όπως απαιτείται.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение макросов Vba из документа Word
 
 ## Введение
@@ -145,14 +139,3 @@ Aspose.Words для .NET совместим с широким спектром �
 
 ### Где можно купить Aspose.Words для .NET?  
 Вы можете приобрести Aspose.Words для .NET на сайте [официальная страница покупки](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

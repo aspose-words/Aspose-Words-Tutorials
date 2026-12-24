@@ -23,10 +23,6 @@ title: Como Inserir Imagens ao Converter Word para Markdown – Guia Completo
 url: /pt/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Incorporar Imagens ao Converter Word para Markdown – Guia Completo
 
 Já se perguntou **como incorporar imagens** em um arquivo Markdown que você gera a partir de um documento Word? Talvez você tenha tentado uma exportação rápida, apenas para acabar com um monte de arquivos de imagem soltos e links quebrados. Esse é um ponto de dor comum—especialmente quando você precisa de um único `.md` portátil que possa ser inserido em um gerador de site estático ou em um README do GitHub.
@@ -258,8 +254,3 @@ As `MarkdownSaveOptions` da Aspose já emitem sintaxe compatível com GFM. O ún
 Absolutamente. O mesmo `ResourceSavingCallback` funciona para `HtmlSaveOptions`. Basta mudar a classe de opções e manter a lógica Base64.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

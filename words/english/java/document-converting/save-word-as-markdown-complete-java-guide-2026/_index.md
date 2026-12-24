@@ -21,10 +21,6 @@ title: Save Word as Markdown with Aspose.Words for Java – Complete Guide (2026
 url: /java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as Markdown – Complete Java Guide
 
 Ever needed to **save Word as markdown** but weren't sure which library to trust? You're not the only one—many devs hit this wall when they have to move documentation from .docx to a lightweight format for static sites or wikis.  
@@ -230,10 +226,3 @@ Give it a try, tweak the empty‑paragraph mode to suit your style guide, and th
 ![Screenshot of output.md after saving word as markdown](/images/save-word-as-markdown-example.png "save word as markdown example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج حقل كتلة عنوان دمج البريد باستخدام DOM
 
 ## مقدمة
@@ -131,14 +125,3 @@ Aspose.Words for .NET هي مكتبة قوية تتيح للمطورين إنش�
 
 ### هل يمكنني أتمتة جوانب أخرى من مستندات Word باستخدام Aspose.Words؟
 بالتأكيد! يوفر Aspose.Words for .NET مجموعة واسعة من الميزات لأتمتة إنشاء المستندات وتحريرها وتحويلها والمزيد. اطلع على [التوثيق](https://reference.aspose.com/words/net/) لمزيد من التفاصيل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

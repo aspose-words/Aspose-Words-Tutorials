@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất khẩu tài nguyên
 
 ## Giới thiệu
@@ -113,14 +107,3 @@ Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PDF, DOCX, TXT, 
 
 ### Tôi có thể nhận thêm hỗ trợ và tài nguyên ở đâu?
 Để được trợ giúp thêm, hãy truy cập [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8). Bạn cũng có thể tìm thấy tài liệu chi tiết và ví dụ trên [Trang web Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

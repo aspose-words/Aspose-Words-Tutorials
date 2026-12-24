@@ -48,10 +48,6 @@ title: حفظ ملف Word كـ PDF مع وضع علامات على الأشكا�
 url: /ar/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Word كملف PDF مع وضع العلامات على الأشكال – دليل Python كامل
 
 هل تساءلت يومًا كيف **تحفظ Word كملف PDF** مع الحفاظ على إمكانية الوصول إلى الأشكال العائمة؟ لست الوحيد. في العديد من البيئات ذات المتطلبات الصارمة للامتثال، لا يكفي ملف PDF عادي—قُرّاء الشاشة يحتاجون إلى علامات صحيحة، خاصةً للأشكال التي تحلق فوق النص.
@@ -233,8 +229,3 @@ python convert_to_accessible_pdf.py
 
 - [إنشاء PDF قابل للوصول من Word – التحويل إلى PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [حفظ Word كملف PDF باستخدام Aspose.Words – دليل C# كامل](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

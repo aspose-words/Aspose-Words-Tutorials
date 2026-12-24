@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vizuální tutoriály k Aspose.Words pro .NET
  
 Aspose.Words pro .NET nabízí rozsáhlou knihovnu vizuálních tutoriálů, které pomáhají vývojářům co nejlépe využít manipulaci s dokumenty v jejich .NET aplikacích. Ať už jste v Aspose nováčkem, nebo si chcete zlepšit své dovednosti, tyto podrobné tutoriály pokrývají různá témata, od vytváření a úpravy dokumentů Word až po jejich převod do jiných formátů. Vizuální průvodci usnadňují pochopení složitých procesů tím, že je rozdělují na jednoduché a snadno sledovatelné kroky. S každým tutoriálem získáte znalosti potřebné k efektivní implementaci správy dokumentů ve vašich projektech.
  
 Vizuální tutoriály k Aspose.Words pro .NET pokrývají širokou škálu případů použití, jako je vkládání obrázků, tabulek, polí formulářů a používání licencí z různých zdrojů. Dodržováním těchto tutoriálů se rychle naučíte, jak automatizovat úlohy s dokumenty Wordu a bezproblémově je integrovat do vašich aplikací. Každý tutoriál je navržen tak, aby poskytoval praktické učení a zajistil, že nejen porozumíte teorii, ale také získáte praktické zkušenosti. Díky jasným pokynům a vizuálním ukázkám jsou tyto tutoriály neocenitelným zdrojem pro vývojáře, kteří chtějí vylepšit své schopnosti zpracování dokumentů.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Přidání obsahu pomocí nástroje pro tvorbu dokumentů v Aspose.Words pro .NET ](./add-content-using-document-builder/)
 Naučte se, jak programově vkládat text, tabulky, obrázky a další prvky do dokumentů aplikace Word pomocí třídy Document Builder.
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="Vytvořte dokument Word s tabulkou pomocí Aspose.Words" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="Vytvořte vícestránkový dokument Wordu pomocí Aspose.Words" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title="Vytvořte dokument Word s plovoucím obrázkem v .NET" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title="Vytvořte dokument Word s vodorovnou linií v .NET" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="Vložit vložený obrázek do dokumentu Word" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title="Vytvořte dokument Wordu pomocí Aspose.Words pro .NET" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title="Vytvořte dokument Word s obsahem v .NET" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Práce se styly tabulek a formátováním v Aspose.Words pro .NET](./working-with-table-styles-and-formatting/)
 Zjistěte, jak vytvářet, formátovat a upravovat tabulky v dokumentech Wordu, včetně nastavení ohraničení, stylů a odsazení buněk.
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="Použití obrysového ohraničení na tabulku v aplikaci Word" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="Použití formátování řádků v dokumentech Word" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title="Úprava ohraničení tabulky ve Wordu pro .NET" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="Vytvořte stylizované tabulky ve Wordu pomocí Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="Vytvoření buňky tabulky Word s odsazením v Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title="Vytvořte stylizovanou tabulku v dokumentu Word pro .NET" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="Vytvořte dokument Word s ohraničením tabulky a stínováním" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="Vytvoření a formátování tabulky v dokumentu Word" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="Vytvořte formátovanou tabulku ve Wordu pomocí Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="Přidání názvu a popisu do tabulky ve Wordu" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Formátování dokumentů pomocí Aspose.Words pro .NET](./document-styling/)
 Pochopte, jak aplikovat různé možnosti formátování na odstavce, seznamy a prvky dokumentu, abyste vylepšili vizuální atraktivitu vašich souborů Wordu.
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="Použití ohraničení a stínování na odstavec v Aspose.Words" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="Vytvořte a upravte styl dokumentu Word v Aspose.Words" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="Vytvořte víceúrovňové seznamy ve Wordu pomocí Aspose.Words" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="Formátování odstavců" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Práce s grafy v Aspose.Words pro .NET](./working-with-charts/)
 Naučte se vkládat a upravovat různé typy grafů, jako jsou sloupcové, spojnicové a bodové grafy, v dokumentech Wordu.
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="Vytvořte dokument s grafy" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="Vytvořte spojnicový graf ve Wordu" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="Vložení plošného grafu do dokumentu Word" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="Vložení bublinového grafu do Wordu" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="Vložení sloupcového grafu do Wordu" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="Vytvořte bodový graf slov" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="Vložení jednoduchého sloupcového grafu do Wordu" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Práce s fonty v Aspose.Words pro .NET](./font-styling/)
 Prozkoumejte funkce související s písmy, jako jsou styly písma, řádkování, zvýraznění a další nastavení typografie v dokumentech Wordu.
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="Vytvoření formátování písma ve Wordu" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="Získejte řádkování písma v dokumentu Word" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="Nastavení zvýraznění v dokumentu Word" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Práce s formulářovými poli v Aspose.Words pro .NET](./working-with-form-fields/)
 Zjistěte, jak vkládat a spravovat pole formuláře, jako je textový vstup, rozevírací seznamy a zaškrtávací políčka, v dokumentech Wordu.
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="Vložit pole formuláře se seznamem v dokumentu Word" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Práce se záhlavími a zápatími v Aspose.Words pro .NET](./header-footer-formatting/)
 Naučte se, jak vytvářet a manipulovat se záhlavími a zápatími, včetně přidávání obrázků, čísel stránek a textu.
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="Vytvořte dokument Word se záhlavím a zápatím" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="Vložení obrázku do záhlaví dokumentu Word" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Práce se sekcemi v Aspose.Words pro .NET](./document-sections/)
 Pochopte, jak strukturovat dokumenty do sekcí, s možností použití různých záhlaví, zápatí a stylů formátování.
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="Přidání nové sekce do dokumentu Word" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="Přidávání a začátek obsahu v dokumentech Word" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Práce s tvary v Aspose.Words pro .NET](./working-with-shapes/)
 Zjistěte, jak vkládat a manipulovat s různými tvary, včetně seskupených tvarů a předdefinovaných kreseb, do dokumentů Wordu.
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="Vytvoření skupinového tvaru v dokumentu Word" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="Vkládání tvarů do dokumentů Wordu" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Práce s vodoznakem v Aspose.Words pro .NET](./working-with-watermark)
 Naučte se přidávat textové a obrazové vodoznaky do dokumentů Wordu pro účely budování značky nebo zabezpečení.
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="Přidání textového vodoznaku do dokumentu Word" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Návody
 | Název | Popis |
@@ -233,13 +104,3 @@ Naučte se přidávat textové a obrazové vodoznaky do dokumentů Wordu pro ú�
 | [Zpracování textu s možností ukládání textu](./programming-with-txtsaveoptions/) | Naučte se programovat s možnostmi ukládání textových souborů v Aspose.Words pro .NET. Naučte se, jak zadat kódování, formátovat text, spravovat zalomení řádků a další s podrobnými tutoriály a ukázkovým kódem v C#. |  
 | [Základní konverze](./basic-conversions/) | Naučte se základní převody s Aspose.Words pro .NET. Snadno převádějte dokumenty Wordu do jiných formátů, jako je PDF, HTML, RTF a další. |  
 | [Zpracování textu pomocí Fileformat](./programming-with-fileformat/) | Naučte se pracovat s formáty souborů v Aspose.Words pro .NET. Výukové programy vás provedou různými funkcemi, jako je detekce formátu souboru a převod mezi formáty. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

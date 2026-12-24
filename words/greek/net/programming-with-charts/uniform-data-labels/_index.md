@@ -79,23 +79,11 @@ og_description: Δώστε γρήγορα σε κάθε ετικέτα γραφ�
 og_image_alt: Οδηγός που δείχνει ένα έγγραφο Word με γράφημα στήλης όπου όλες οι ετικέτες δεδομένων μοιράζονται το ίδιο μέγεθος γραμματοσειράς και χρώμα, δημιουργημένο με το Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ομοιόμορφων ετικετών δεδομένων σε γράφημα στήλης με χρήση του Aspose.Words
 Αυτό το σεμινάριο δείχνει πώς να δημιουργήσετε ένα έγγραφο Word, να εισάγετε ένα γράφημα στήλης και να προσθέσετε προσαρμοσμένες σειρές δεδομένων με το Aspose.Words for .NET. Στη συνέχεια, δείχνει πώς να ορίσετε το προεπιλεγμένο μέγεθος γραμματοσειράς και χρώμα ετικέτας δεδομένων ώστε κάθε σειρά στο γράφημα να εμφανίζει ταυτόσημες ετικέτες. Εφαρμόζοντας ένα ενιαίο στυλ, εξασφαλίζετε συνεπή οπτική εμφάνιση σε όλο το γράφημα.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -135,12 +123,3 @@ A: Οι ετικέτες δεδομένων θα κρυφτούν, έτσι οι
 
 **Q: Πρέπει να επαναλάβω τη βρόχο στις σειρές αν προσθέσω άλλη σειρά αργότερα στον κώδικα;**  
 A: Ναι—κάθε `ChartSeries` έχει το δικό του αντικείμενο `DataLabels`, επομένως οποιαδήποτε σειρά προστεθεί μετά τον αρχικό βρόχο πρέπει επίσης να έχει ορισμένα `HasDataLabels`, `ShowValue` και τις ιδιότητες γραμματοσειράς, είτε επαναλαμβάνοντας τη βρόχο είτε εξάγοντας το στυλ σε μια βοηθητική μέθοδο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

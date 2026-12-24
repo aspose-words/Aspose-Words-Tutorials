@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォントの通知を受け取る
 
 ## 導入
@@ -130,14 +124,3 @@ Aspose.Words for .NET を使ってフォント置換の通知を受け取る方�
 ### Q5: Aspose.Words の一時ライセンスを取得することは可能ですか?
 
 はい、臨時免許証は [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie bearbeitbare Bereiche in schreibgeschützten Dokumenten mit Aspose.Words für Java
 
 Das Erstellen editierbarer Bereiche in schreibgeschützten Dokumenten ist eine leistungsstarke Funktion, mit der Sie vertrauliche Informationen schützen und gleichzeitig bestimmten Benutzern oder Gruppen Änderungen ermöglichen können. Dieses Tutorial führt Sie durch die Implementierung und Verwaltung dieser editierbaren Bereiche mit Aspose.Words für Java und behandelt dabei die Erstellung, Verschachtelung, Einschränkung von Bearbeitungsrechten und die Behandlung von Ausnahmen.
@@ -189,13 +182,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie editierbare Bereiche in schreibge
 - Unterstützung: [Aspose Forum](https://forum.aspose.com/c/words/10)
 
 Beginnen Sie noch heute mit der Implementierung bearbeitbarer Bereiche in Ihren Dokumenten, um den Bearbeitungsprozess für bestimmte Benutzer oder Gruppen zu optimieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Восстановление повреждённого docx с помо�
 url: /ru/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Восстановление повреждённого docx с помощью Aspose.Words – пошаговое руководство
 
 Если вам нужно **восстановить повреждённые docx** файлы, этот учебник покажет, как сделать это с помощью Aspose.Words для .NET. Независимо от того, был ли документ повреждён при передаче, сохранён из нестабильного редактора или обрезан из‑за сбоя, вы можете безопасно открыть файл и позволить библиотеке попытаться выполнить автоматический ремонт.
@@ -269,8 +265,3 @@ Missing images  : False
 
 - [как восстановить docx – установить режим восстановления и открыть повреждённые Word‑файлы](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [восстановление повреждённого docx с помощью Aspose.Words – установить режим восстановления и параметры загрузки](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

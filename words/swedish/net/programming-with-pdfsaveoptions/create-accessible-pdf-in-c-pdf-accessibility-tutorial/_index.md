@@ -23,10 +23,6 @@ title: Skapa tillgänglig PDF i C# – PDF‑tillgänglighetstutorial
 url: /sv/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tillgänglig PDF i C# – PDF-tillgänglighetstutorial
 
 Har du någonsin undrat hur man **skapar tillgänglig PDF**-filer direkt från din C#-applikation? Du är inte ensam—utvecklare över hela världen kämpar för att uppfylla PDF/UA‑2-standarder utan att dra i håret.  
@@ -202,8 +198,3 @@ När du kör den här koden får du en `Accessible.pdf` som är fullt taggad, kl
 ## Slutsats
 
 Du har nu ett gediget, end‑to‑end‑recept för att **skapa tillgänglig PDF**-filer i C#. Genom att installera Aspose.PDF, konfigurera `PdfSaveOptions` med `PdfCompliance.PdfUa2` och exportera resultatet har du lärt dig hur man **taggar PDF för tillgänglighet**, **exporterar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

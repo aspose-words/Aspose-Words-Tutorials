@@ -43,10 +43,6 @@ title: ส่งออก Word ไปเป็น Markdown – คู่มื�
 url: /th/java/document-conversion-and-export/export-word-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก Word เป็น Markdown – คู่มือ Java ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **export Word to markdown** อย่างไรโดยไม่สูญเสียสมการที่ซับซ้อนของคุณ? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้. นักพัฒนาจำนวนมากต้องการย้ายเนื้อหาจากไฟล์ `.docx` ไปสู่รูปแบบ markdown ที่สะอาดและเหมาะกับการควบคุมเวอร์ชัน, โดยเฉพาะเมื่อเอกสารของพวกเขาอยู่บน GitHub หรือ static site generator.  
@@ -227,14 +223,8 @@ public class BatchMarkdownExport {
 
 ![Export Word to Markdown workflow diagram](export-word-to-markdown.png "Export Word to Markdown workflow")
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [บันทึกภาพ Word – แปลง Word เป็น Markdown ด้วย Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [กู้คืน DOCX ที่เสียหาย & แปลง Word เป็น Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

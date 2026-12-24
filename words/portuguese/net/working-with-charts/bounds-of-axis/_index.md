@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie um documento com gráficos usando Aspose.Words
 
 Este tutorial demonstra como criar um documento do Word com um gráfico usando o Aspose.Words para .NET. Você aprenderá a inserir um gráfico de colunas, limpar séries existentes, adicionar novos dados e personalizar os limites do eixo Y. Com instruções passo a passo, incluindo inicialização, manipulação de dados e salvamento do documento como um arquivo DOCX, este guia simplifica o trabalho com gráficos no Aspose.Words para .NET. Seja para desenvolver relatórios profissionais ou visualizações dinâmicas de dados, este exemplo ajuda você a começar sem esforço.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação  
 
 1. Baixe Aspose.Words para .NET  
@@ -48,12 +36,3 @@ Este tutorial demonstra como criar um documento do Word com um gráfico usando o
 ## Veja também
 [Documentação do Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word para referências .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

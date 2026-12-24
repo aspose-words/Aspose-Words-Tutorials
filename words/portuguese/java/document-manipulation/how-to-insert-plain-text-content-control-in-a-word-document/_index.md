@@ -60,10 +60,6 @@ title: Como inserir controle de conteúdo de texto simples em um documento Word 
 url: /pt/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir controle de conteúdo de texto simples em um documento Word com C#
 
 Se você precisa **inserir um controle de conteúdo de texto simples** em um arquivo Word, este tutorial mostra exatamente como fazer isso usando Aspose.Words para .NET. Seja você quem está construindo um serviço de geração de documentos ou automatizando a criação de formulários, os passos abaixo permitem adicionar uma região reutilizável e editável que os usuários finais podem preencher.
@@ -246,17 +242,10 @@ Agora você sabe como **inserir controle de conteúdo de texto simples** em um d
 
 Sinta‑se à vontade para experimentar as variações mostradas anteriormente e integrar o padrão em seus pipelines de geração de documentos maiores. Boa codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [How to create content control in C# with Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Serienbriefe mit HTML und Bildern mit Aspose.Words für Java meistern
 
 ## Einführung
@@ -235,13 +228,3 @@ Sie haben nun erfahren, wie Sie Aspose.Words für Java für erweiterte Serienbri
 - **Unterstützung**: [Aspose Forum-Support](https://forum.aspose.com/c/words/10)
 
 Wenn Sie dieser Anleitung folgen, sind Sie bestens gerüstet, um Aspose.Words für Java in Ihren Serienbriefprojekten zu verwenden und mühelos umfangreiche und dynamische Dokumente zu erstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

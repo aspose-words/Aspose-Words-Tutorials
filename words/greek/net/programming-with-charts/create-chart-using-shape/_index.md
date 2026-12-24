@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία & Προσαρμογή Γραφήματος Χρησιμοποιώντας Σχήμα
 
 ## Εισαγωγή
@@ -111,15 +105,3 @@ doc.Save(dataDir + "WorkingWithCharts.CreateChartUsingShape.docx");
 ### Τι γίνεται αν χρειαστώ προσωρινή άδεια για ένα βραχυπρόθεσμο έργο;
 
 Η Aspose προσφέρει προσωρινές άδειες, τις οποίες μπορείτε να ζητήσετε. [εδώ](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,23 +54,11 @@ og_description: Aspose.Words for .NET을 사용하여 Word 차트의 기본 X �
 og_image_alt: Aspose.Words for .NET을 사용하여 기본 X 축 주요 격자선을 사용자 정의 색상으로 강조 표시한 열 차트가 포함된 Word 문서를 보여주는 가이드입니다.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 열 차트의 X 축 격자선을 사용자 지정합니다.
 이 튜토리얼에서는 Word 문서를 생성하고, 열 차트를 삽입한 뒤 기본 데이터를 교체하고, 기본 X 축에 주요 격자선을 활성화하는 방법을 배웁니다. 또한 격자선의 선 색상을 디자인에 맞게 변경하는 방법도 확인할 수 있습니다. 단계별 코드를 따라 하면 X 축 격자선 표시와 스타일을 정확히 제어할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -110,12 +98,3 @@ A: `horizontalAxis.Format.Stroke.Weight`를 사용하고 double 값(예: `0.5`)�
 
 **Q: X 축 주요 격자선의 대시 패턴을 변경할 수 있나요?**  
 A: 예, `horizontalAxis.Format.Stroke.DashStyle`를 `DashStyle.Dash` 또는 `DashStyle.Dot`와 같은 `DashStyle` 열거형 값으로 설정하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

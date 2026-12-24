@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een Word-document klonen
 
 ## Invoering
@@ -124,14 +118,3 @@ Hoewel u Aspose.Words voor .NET kunt gebruiken met een gratis proefversie, is he
 ### Waar kan ik meer tutorials vinden over Aspose.Words voor .NET?
 
 Bekijk de [documentatie](https://reference.aspose.com/words/net/) en de [Aspose communityforums](https://forum.aspose.com/c/words/8) voor meer informatie en ondersteuning.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

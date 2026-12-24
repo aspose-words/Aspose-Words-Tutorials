@@ -21,10 +21,6 @@ title: How to Set Image Resolution When Saving Word as Markdown with Aspose.Word
 url: /java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Resolution When Saving Word as Markdown
 
 Ever wondered **how to set resolution** for images that appear in a Markdown file generated from a Word document? You're not the only one. Many developers hit a snag when the default rasterized math images look blurry, especially on high‑DPI screens.  
@@ -175,10 +171,3 @@ Ready for the next step? Try combining this approach with Aspose.PDF to convert 
 If you found this guide useful, give it a star on GitHub, share it with teammates, or drop a comment below with your own tips. Happy coding!  
 
 ![How to set resolution example](resolution.png "How to set resolution when saving Word as Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

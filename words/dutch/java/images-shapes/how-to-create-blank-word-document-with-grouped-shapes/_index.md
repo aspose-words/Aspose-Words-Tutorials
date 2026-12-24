@@ -34,10 +34,6 @@ title: Hoe maak je een leeg Word‑document met gegroepeerde vormen
 url: /nl/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een leeg Word‑document met gegroepeerde vormen te maken
 
 Als je een **blank Word document** moet maken dat aangepaste grafische elementen bevat, laat deze gids je precies zien hoe. Je leert **rectangle shape invoegen**, **meerdere vormen groeperen**, en **vormen aan een groep toevoegen** met Aspose.Words for .NET.
@@ -213,8 +209,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

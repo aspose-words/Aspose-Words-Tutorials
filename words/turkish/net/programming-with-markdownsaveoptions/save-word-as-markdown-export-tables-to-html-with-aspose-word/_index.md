@@ -76,10 +76,6 @@ title: Word'ü Markdown Olarak Kaydet – Aspose.Words ile Tabloları HTML'ye D�
 url: /tr/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydet – Tablo'ları HTML Olarak Dışa Aktar Aspose.Words ile
 
 Hiç **Word'ü markdown olarak kaydet**mek isterken tabloların orijinal `.docx` dosyasındaki gibi görünmesini sağlamak zorunda kaldınız mı? Tek başınıza değilsiniz. Birçok raporlama hattında markdown formatı sürüm kontrolü için ideal bir nokta, ancak yerleşik markdown dönüştürücüler ya tabloları tamamen kaldırıyor ya da düz metne çeviriyor.  
@@ -271,13 +267,7 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da daha
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, kendi projelerinizde ek API özelliklerini ustalaşmanız ve alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Export Markdown from Word – Complete C# Guide](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

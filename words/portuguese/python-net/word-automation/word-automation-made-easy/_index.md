@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automação de palavras facilitada
 
 ## Introdução
@@ -185,14 +179,3 @@ Com certeza! O Aspose.Words permite extrair texto de documentos do Word, tornand
 
 ### O Aspose.Words oferece suporte para manipulação de documentos baseada em nuvem?
 Sim, o Aspose.Words pode ser perfeitamente integrado com plataformas de nuvem, o que o torna uma excelente escolha para aplicativos baseados em nuvem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

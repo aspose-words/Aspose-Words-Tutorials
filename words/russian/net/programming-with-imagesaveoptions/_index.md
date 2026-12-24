@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью Imagesaveoptions
 
 Учебники Aspose.Words for .NET по обработке Words с ImageSaveOptions помогут вам освоить расширенные функции обработки изображений в документах Word. Эти пошаговые руководства проведут вас через использование параметров сохранения изображений, включая сжатие, выбор формата изображения, установку качества изображения и многое другое. Вы узнаете, как настраивать обработку изображений при создании или конвертации документов, что даст вам точный контроль над внешним видом и размером изображений в файлах Word.
@@ -32,13 +26,3 @@
 
 | [Как установить разрешение при конвертации Word в PNG – Полное руководство](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Узнайте, как задать разрешение при конвертации Word в PNG с помощью Aspose.Words for .NET в полном руководстве. |
 | [Конвертировать docx в png – Полное пошаговое руководство](./convert-docx-to-png-complete-step-by-step-guide/) | Узнайте, как преобразовать файлы DOCX в PNG с помощью Aspose.Words for .NET, следуя полному пошаговому руководству. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

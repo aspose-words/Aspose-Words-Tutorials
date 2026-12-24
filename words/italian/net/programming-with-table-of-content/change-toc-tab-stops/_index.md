@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificare le tabulazioni del sommario nel documento Word
 
 ## Introduzione
@@ -129,14 +123,3 @@ Sì, puoi specificare allineamenti e stili di riga diversi quando aggiungi una n
 
 ### Ho bisogno di una licenza per utilizzare Aspose.Words per .NET?
 Sì, è necessaria una licenza valida per utilizzare Aspose.Words per .NET oltre il periodo di prova. È possibile ottenere una [licenza temporanea](https://purchase.aspose.com/tempOary-license/) or [comprane uno](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

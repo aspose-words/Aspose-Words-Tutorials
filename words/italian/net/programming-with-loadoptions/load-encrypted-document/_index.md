@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica il documento crittografato in Word
 
 ## Introduzione
@@ -78,15 +72,3 @@ Sì, Aspose.Words offre diverse opzioni per crittografare i documenti, tra cui l
 
 ### Esiste un limite alla dimensione del documento che può essere crittografato?
 No, Aspose.Words può gestire documenti di qualsiasi dimensione, nel rispetto delle limitazioni di memoria del sistema.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

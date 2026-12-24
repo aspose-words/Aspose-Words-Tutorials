@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text in der Fußzeile ersetzen
 
 ## Einführung
@@ -114,14 +108,3 @@ Ja, Aspose.Words unterstützt die Verwendung regulärer Ausdrücke für Such- un
 
 ### Wie gehe ich mit mehreren Fußzeilen in einem Dokument um?
 Wenn Ihr Dokument mehrere Abschnitte mit unterschiedlichen Fußzeilen enthält, durchlaufen Sie jeden Abschnitt und wenden Sie den Textersatz für jede Fußzeile einzeln an.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

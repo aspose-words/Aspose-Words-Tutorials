@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un tableau à partir d'une table de données
 
 ## Introduction
@@ -215,14 +209,3 @@ Vous pouvez insérer différents types de données, notamment du texte, des nomb
 
 ### Où puis-je obtenir de l'aide pour Aspose.Words ?
 Vous pouvez trouver du soutien et poser des questions sur le [Forum Aspose](https://forum.aspose.com/c/words/8/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

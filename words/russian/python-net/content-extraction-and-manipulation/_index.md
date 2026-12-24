@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение и манипулирование контентом
 
 ## Введение в извлечение и обработку контента в учебных пособиях Aspose.Words
@@ -48,13 +42,3 @@
 Узнайте, как эффективно удалять и улучшать содержимое в документах Word с помощью Aspose.Words для Python. Пошаговое руководство с примерами исходного кода.
 ### [Как установить обратный вызов для экспорта изображений из DOCX](./how-to-set-callback-for-exporting-images-from-docx/)
 Узнайте, как задать обратный вызов при экспорте изображений из DOCX с помощью Aspose.Words для Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

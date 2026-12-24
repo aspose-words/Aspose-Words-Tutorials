@@ -24,10 +24,6 @@ title: Word'ü Markdown Olarak Kaydetme – Tam C# Kılavuzu
 url: /tr/net/programming-with-markdownsaveoptions/how-to-save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydetme – Tam C# Rehberi
 
 Hiç **Word'ü Markdown olarak nasıl kaydedeceğinizi** merak ettiniz mi, gömülü resimler, ses klipleri ya da diğer kaynakları kaybetmeden? Tek başınıza değilsiniz—geliştiriciler, hafif ve web‑hazır bir Word dosyası sürümüne ihtiyaç duyduklarında sık sık bu sorunla karşılaşıyor.  
@@ -253,8 +249,3 @@ namespace WordToMarkdownDemo
 
                 // Markdown'ı güncelle
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

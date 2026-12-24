@@ -20,10 +20,6 @@ title: PDF保存オプション：Shapeタグ付きでDOCXをPDFに変換
 url: /ja/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – DOCX を PDF に変換し、シェイプをインラインタグとしてエクスポート
 
 Ever wondered how to **pdf save options** can help you **convert docx to pdf** while keeping floating shapes tidy? You're not the only one. Many developers hit a snag when their Word documents contain images, text boxes, or drawing objects that jump around after conversion.  
@@ -180,8 +176,3 @@ Aspose.Words for Java を使用して **convert docx to pdf** する際に、**h
 ---
 
 ![pdf save options の動作を示す図](image.png "pdf save options 図")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

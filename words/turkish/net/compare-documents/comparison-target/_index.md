@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Karşılaştırma Hedefi
 
 ## giriiş
@@ -128,15 +122,3 @@ Kesinlikle! Aspose.Words, karşılaştırmayı ihtiyaçlarınıza göre uyarlama
 ### Daha detaylı dokümanları nerede bulabilirim?
 
 Kapsamlı dokümantasyonu inceleyebilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

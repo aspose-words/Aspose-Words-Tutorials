@@ -24,10 +24,6 @@ title: docx'i txt'ye dönüştür – Word denklemlerini LaTeX olarak dışa akt
 url: /tr/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i txt'ye dönüştür – Word denklemlerini LaTeX olarak dışa aktar
 
 Hiç **docx'i txt'ye dönüştürmek** istediğinizde şık denklemlerinizin karışık bir hâle gelmesinden endişe duydunuz mu? Tek başınıza değilsiniz. Birçok geliştirici, Word'ün yerleşik “Düz Metin Olarak Kaydet” özelliğinin Office Math'i kaldırmasıyla karşılaşıyor ve sadece yer tutucular kalıyor.  
@@ -214,8 +210,3 @@ C: Kesinlikle. Temel mantığı `foreach (var file in Directory.GetFiles(folder,
 Artık **denklemleri Word'ten dışa aktar**abildiğinize göre bir sonraki adımı düşünün: eldeki `.txt` dosyasını bir statik site üreticisine besleyin, Pandoc ile PDF oluşturun ya da bilimsel raporlamalar için bir Jupyter defterine aktarın. Olanaklar sınırsız ve burada verdiğimiz kod sağlam bir temel oluşturur.
 
 **convert word equations latex** hakkında daha fazla sorunuz mu var ya da farklı bir dosya formatı için yardıma mı ihtiyacınız var? Yorum bırakın, mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

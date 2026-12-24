@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ページ設定とセクションの書式設定
 
 ## 導入
@@ -107,15 +101,3 @@ Aspose.Words for .NETは以下からインストールできます。 [Aspose �
 ### Aspose.Words for .NET のサポートはどこで受けられますか?
 
 サポートについては、 [Aspose.Words サポートフォーラム](https://forum.aspose.com/c/words/8) ここでは、コミュニティや Aspose 開発者から質問したり、サポートを受けることができます。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

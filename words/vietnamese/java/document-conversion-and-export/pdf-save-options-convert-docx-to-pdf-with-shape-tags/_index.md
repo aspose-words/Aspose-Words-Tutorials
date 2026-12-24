@@ -24,10 +24,6 @@ title: 'Tùy chọn lưu PDF: Chuyển DOCX sang PDF với thẻ hình dạng'
 url: /vi/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Chuyển đổi DOCX sang PDF và Xuất hình dạng dưới dạng thẻ Inline
 
 Bạn đã bao giờ tự hỏi **pdf save options** có thể giúp bạn **convert docx to pdf** như thế nào mà vẫn giữ cho các hình dạng nổi gọn gàng? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi tài liệu Word của họ chứa hình ảnh, hộp văn bản hoặc các đối tượng vẽ mà sau khi chuyển đổi lại di chuyển khắp nơi.  
@@ -186,8 +182,3 @@ Hãy thử áp dụng, điều chỉnh các tùy chọn cho phù hợp dự án 
 ---
 
 ![Sơ đồ minh họa cách hoạt động của pdf save options](image.png "sơ đồ pdf save options")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

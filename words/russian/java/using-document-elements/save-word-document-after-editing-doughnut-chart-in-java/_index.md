@@ -39,10 +39,6 @@ title: Сохранить документ Word после редактиров�
 url: /ru/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ Word после редактирования кольцевой диаграммы в Java
 
 Если вам нужно **save Word document**, содержащий настроенную кольцевую диаграмму, это руководство покажет вам, как это сделать. Всего в несколько строк Java вы можете изменить отверстие кольца, повернуть кольцевую диаграмму и затем записать результат обратно на диск.
@@ -186,8 +182,3 @@ public class DoughnutChartEditor {
 - [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Как сохранить документ в PDF с помощью Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Сохранить Word с паролем, используя Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

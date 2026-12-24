@@ -23,10 +23,6 @@ title: Zapisz docx jako txt i wyeksportuj równania Worda do LaTeX
 url: /pl/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako txt i wyeksportuj równania Word do LaTeX
 
 Czy kiedykolwiek potrzebowałeś **save docx as txt**, ale jednocześnie zachować te uciążliwe równania Word w nienaruszonym stanie? Nie jesteś jedynym, który się nad tym zastanawia. W wielu pipeline'ach automatyzacji wymagana jest zrzut czystego tekstu do dalszego przetwarzania, jednak równania muszą przetrwać – najlepiej jako LaTeX, aby można je było później renderować.
@@ -184,8 +180,3 @@ Masz już podstawy? Następnie możesz:
 * Zautomatyzować konwersje wsadowe w całym folderze dokumentów.  
 
 Śmiało eksperymentuj z opcjami pokazanymi powyżej i zostaw komentarz, jeśli napotkasz problem. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

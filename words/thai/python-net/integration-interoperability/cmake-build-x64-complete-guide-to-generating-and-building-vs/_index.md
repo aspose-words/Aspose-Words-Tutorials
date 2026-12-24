@@ -37,10 +37,6 @@ title: cmake build x64 – คู่มือครบวงจรสำหร�
 url: /th/python/integration-interoperability/cmake-build-x64-complete-guide-to-generating-and-building-vs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cmake build x64 – คู่มือฉบับสมบูรณ์สำหรับการสร้างและสร้างโครงการ VS 2022
 
 เคยสงสัย **how to use CMake** ว่าจะผลิตโซลูชัน Visual Studio 64‑bit ได้อย่างไรโดยไม่ต้องบีบหัวของคุณไหม? คุณไม่ได้เป็นคนเดียว ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอน **cmake build x64** ที่ตั้งค่าไดเรกทอรีซอร์ส, รันเจนเนอเรเตอร์สำหรับ Visual Studio 2022, และสุดท้ายสร้างโครงการ VS — ทั้งหมดด้วยคำสั่ง Bash ที่เรียบง่ายไม่กี่บรรทัด
@@ -216,8 +212,3 @@ cmake -G "Visual Studio 17 2022" -Thost=x64 -Ax64 \
 - [สร้างตาราง](/words/hindi/net/add-content-using-documentbuilder/build-table/)
 - [สร้างตารางพร้อมสไตล์](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
 - [สร้างตารางพร้อมขอบ](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

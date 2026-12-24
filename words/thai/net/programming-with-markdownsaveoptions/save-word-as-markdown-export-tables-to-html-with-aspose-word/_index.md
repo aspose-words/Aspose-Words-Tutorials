@@ -74,10 +74,6 @@ title: บันทึก Word เป็น Markdown – ส่งออกต�
 url: /th/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น Markdown – ส่งออกตารางเป็น HTML ด้วย Aspose.Words
 
 เคยสงสัยไหมว่า **บันทึก Word เป็น markdown** อย่างไรให้ตารางยังคงรูปลักษณ์เหมือนในไฟล์ `.docx` ดั้งเดิม? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ pipeline การรายงาน รูปแบบ markdown เป็นจุดที่เหมาะสำหรับการควบคุมเวอร์ชัน แต่ตัวแปลง markdown ในตัวมักจะลบตารางออกหรือแปลงเป็นข้อความธรรมดา  
@@ -273,8 +269,3 @@ Console.WriteLine(containsTable
 
 - [How to Export Markdown from Word – Complete C# Guide](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

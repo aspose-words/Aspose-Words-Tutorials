@@ -24,10 +24,6 @@ title: Hur man detekterar teckensnitt i C# – Använd återanrop med Aspose.Wor
 url: /sv/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här upptäcker du teckensnitt i C# – Använd callback med Aspose.Words
 
 Har du någonsin behövt **hur man upptäcker teckensnitt** i ett Word‑dokument programmässigt och undrat varför vissa tecken ser konstiga ut efter konvertering? Du är inte ensam. I många verkliga projekt—fakturageneratorer, rapportexportörer eller batch‑processeringspipeline—orsakar saknade teckensnitt tysta layout‑buggar som är svåra att felsöka.  
@@ -318,8 +314,3 @@ No missing fonts detected.
 ## Avslutning
 
 Vi har gått igenom **hur man upptäcker teckensnitt** i ett Word‑dokument genom att koppla en anpassad varnings‑callback till Aspose.Words. Metoden är lättviktig, kräver
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

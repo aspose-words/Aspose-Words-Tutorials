@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des tableaux et des mises en page dans les documents
-
 
 ## Introduction
 
@@ -129,14 +122,3 @@ Pour une documentation détaillée et des ressources supplémentaires, visitez l
 ## Conclusion
 
 Dans ce guide complet, nous avons exploré les tenants et aboutissants de la gestion des tableaux et des mises en page dans les documents avec Aspose.Words pour Java. De la création de tableaux de base à la manipulation avancée des mises en page, vous disposez désormais des connaissances et des exemples de code source nécessaires pour améliorer vos capacités de traitement de documents. N'oubliez pas qu'une mise en page efficace est essentielle pour créer des documents d'aspect professionnel, et Aspose.Words vous fournit les outils nécessaires pour y parvenir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

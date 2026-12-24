@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de encabezados y pies de página en documentos de Word
 
 Los encabezados y pies de página en los documentos de Word desempeñan un papel crucial al proporcionar contexto, imagen de marca e información adicional a su contenido. Manipular estos elementos con la API de Aspose.Words para Python puede mejorar significativamente la apariencia y la funcionalidad de sus documentos. En esta guía paso a paso, exploraremos cómo trabajar con encabezados y pies de página con Aspose.Words para Python.
-
 
 ## Introducción a Aspose.Words para Python
 
@@ -137,15 +130,3 @@ Sí, puedes borrar el contenido de los encabezados y pies de página para elimin
 ### ¿Dónde puedo obtener más información sobre Aspose.Words para Python?
 
 Para obtener documentación más detallada y ejemplos, visite el sitio [Referencia de la API de Aspose.Words para Python](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

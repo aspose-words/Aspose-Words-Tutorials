@@ -37,10 +37,6 @@ title: Crea documento Word in Java – nascondi forma e imposta colore di riempi
 url: /it/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento Word java – nascondi forma e imposta colore di riempimento
 
 Se hai bisogno di **create word document java** con gestione programmatica delle forme, questo tutorial ti mostra come. Imparerai a inserire una forma, impostare il suo colore di riempimento e nascondere la forma in Word usando Aspose.Words per Java.
@@ -145,16 +141,9 @@ Successivamente, esplora argomenti correlati come **how to insert shape** con av
 
 Pronto a automatizzare altre funzionalità di Word? Consulta la documentazione di Aspose.Words per Java su [working with shapes](https://docs.aspose.com/words/java/working-with-shapes/) e inizia a creare documenti più ricchi e generati programmaticamente oggi stesso.
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

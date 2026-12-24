@@ -30,10 +30,6 @@ title: Lưu docx thành txt – Chuyển Word sang TXT bằng LaTeX
 url: /vi/python/document-conversion/save-docx-as-txt-convert-word-to-txt-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu docx thành txt – Chuyển Word sang TXT với LaTeX
 
 Bạn đã bao giờ cần **save docx as txt** nhưng lo lắng rằng các công thức của mình sẽ bị mất trong quá trình chuyển đổi? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cố gắng **convert word to txt** và giữ nguyên các công thức toán học.  
@@ -206,8 +202,3 @@ Bạn có một cách tiếp cận mới muốn chia sẻ—có thể xuất ra 
 
 - [Lưu docx thành txt – Xuất Word Math sang LaTeX với C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Cách xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

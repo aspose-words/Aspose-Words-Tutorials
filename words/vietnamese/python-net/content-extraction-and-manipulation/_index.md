@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất và xử lý nội dung
 
 ## Giới thiệu về Trích xuất và Xử lý Nội dung trong Hướng dẫn Aspose.Words
@@ -48,13 +42,3 @@ Tìm hiểu các kỹ thuật tìm và thay thế nâng cao trong tài liệu Wo
 Tìm hiểu cách xóa và tinh chỉnh nội dung hiệu quả trong tài liệu Word bằng Aspose.Words cho Python. Hướng dẫn từng bước với các ví dụ về mã nguồn.
 ### [Cách Đặt Callback để Xuất Hình Ảnh từ DOCX](./how-to-set-callback-for-exporting-images-from-docx/)
 Hướng dẫn cách thiết lập callback để xuất hình ảnh từ tài liệu DOCX bằng Aspose.Words cho Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

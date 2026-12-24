@@ -47,10 +47,6 @@ title: Java Word Belgesinde Dikdörtgen Şekli Oluşturma – Tam Adım Adım Re
 url: /tr/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Word Belgesinde Dikdörtgen Şekil Oluşturma – Tam Adım‑Adım Kılavuz
 
 Java Word belgesinde **create rectangle shape** oluşturmanız gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz—birçok geliştirici raporlar veya faturalar oluştururken bu sorunu yaşıyor. Bu öğreticide tam olarak nasıl **create rectangle shape** oluşturacağınızı, şık bir gölge uygulayacağınızı ve gölge mesafesini ince ayar yaparak sonucun profesyonel görünmesini sağlayacağımızı adım adım göstereceğiz.
@@ -234,8 +230,3 @@ Kodlamanın keyfini çıkar!
 - [Word Belgesi Java Oluştur – Dikdörtgen Şekil ve Gölge Efekti Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word'den PDF Oluşturma ve Barkod Üretimi – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

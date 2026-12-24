@@ -36,10 +36,6 @@ title: Comment créer un document Word avec des contrôles de contenu en C#
 url: /fr/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document Word avec des contrôles de contenu en C#
 
 Si vous devez **créer un document Word** qui inclut des contrôles de contenu structurés, ce guide vous montre comment ajouter une balise texte brut, **définir un texte de substitution**, et **enregistrer le document au format docx** à l’aide d’Aspose.Words pour .NET. L’exemple est entièrement exécutable et démontre l’approche recommandée pour la génération programmatique de Word.
@@ -242,8 +238,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

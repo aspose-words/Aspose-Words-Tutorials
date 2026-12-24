@@ -23,10 +23,6 @@ title: C# में DOCX कैसे लोड करें – पूर्ण
 url: /hi/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में DOCX लोड करने का तरीका – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **how to load docx** फ़ाइलों को .NET एप्लिकेशन में बिना फ़ॉन्ट्स की कमी के कारण परेशान हुए कैसे लोड किया जाए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के प्रोजेक्ट्स में, एक Word दस्तावेज़ कुछ कस्टम फ़ॉन्ट्स के साथ आता है जो सर्वर पर इंस्टॉल नहीं होते, और पूरी प्रक्रिया टूट जाती है या बहुत ख़राब दिखती है।  
@@ -222,8 +218,3 @@ Aspose.Words पहले उस फ़ॉन्ट पर फ़ॉल बै�
 बिना झिझक प्रयोग करें, अपने निष्कर्ष साझा करें, या टिप्पणियों में प्रश्न पूछें। कोडिंग का आनंद लें!
 
 ![Diagram showing how to load docx with custom font settings](/images/how-to-load-docx.png "how to load docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

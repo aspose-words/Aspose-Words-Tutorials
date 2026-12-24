@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snadné a efektivní rozdělení dokumentů
-
 
 V tomto podrobném návodu prozkoumáme, jak snadno a efektivně rozdělit dokumenty pomocí Aspose.Words pro Javu. Aspose.Words pro Javu je výkonná knihovna pro zpracování textu a dokumentů, která umožňuje vývojářům programově pracovat s dokumenty Wordu a poskytuje širokou škálu funkcí pro bezproblémovou manipulaci a správu dokumentů.
 
@@ -140,15 +133,3 @@ Můžete začít prozkoumáním [Referenční příručka k Aspose.Words pro Jav
 ### Je Aspose.Words pro Javu vhodný pro zpracování dokumentů na podnikové úrovni?
 
 Rozhodně! Aspose.Words pro Javu je díky své robustnosti a rozsáhlé sadě funkcí široce používán v podnikových aplikacích pro různé úkoly zpracování dokumentů.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

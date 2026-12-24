@@ -43,10 +43,6 @@ title: Tạo tài liệu tuân thủ PDF/UA – Hướng dẫn Java đầy đủ
 url: /vi/java/document-conversion-and-export/create-pdf-ua-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tạo tài liệu tuân thủ pdf/ua – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo tài liệu tuân thủ pdf/ua** mà không phải đào sâu vào vô vàn tài liệu API? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần một PDF không chỉ hiển thị đúng mà còn đáp ứng các tiêu chuẩn truy cập nghiêm ngặt PDF/UA‑1.
@@ -221,8 +217,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo tài liệu PDF với Aspose.Words cho Java | Document Processing API](/words/english/java/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cách chuyển đổi Word sang PDF bằng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

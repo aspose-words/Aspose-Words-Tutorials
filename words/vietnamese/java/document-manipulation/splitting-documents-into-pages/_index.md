@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chia tài liệu thành các trang trong Aspose.Words cho Java
-
 
 Nếu bạn đang làm việc với xử lý tài liệu trong Java, Aspose.Words for Java là một API mạnh mẽ có thể giúp bạn chia tài liệu thành các trang riêng biệt một cách hiệu quả. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình chia tài liệu bằng mã nguồn được cung cấp. Đến cuối hướng dẫn này, bạn sẽ có thể chia tài liệu một cách dễ dàng, cải thiện khả năng quản lý tài liệu của mình.
 
@@ -702,14 +695,3 @@ Aspose.Words for Java không áp đặt giới hạn cụ thể về số trang 
 ### Tôi có thể xử lý phần đầu trang và phần chân trang khi chia nhỏ tài liệu như thế nào?
 
 Có thể xử lý tiêu đề và chân trang khi chia tài liệu bằng cách sử dụng thư viện Aspose.Words for Java. Bạn có thể sao chép nội dung tiêu đề và chân trang từ tài liệu gốc sang tài liệu đã chia, đảm bảo chúng được bảo quản đúng cách. Bạn có thể cần tùy chỉnh quy trình này dựa trên các yêu cầu tiêu đề và chân trang cụ thể của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cài đặt chiều rộng ưa thích
 
 ## Giới thiệu
@@ -137,14 +131,3 @@ Có, bạn có thể áp dụng nhiều kiểu và định dạng khác nhau cho
 
 ### Điều gì xảy ra nếu tổng chiều rộng của bảng nhỏ hơn tổng chiều rộng của tất cả các ô?
 Bảng sẽ tự động điều chỉnh độ rộng của các ô cho vừa với không gian có sẵn, điều này có thể khiến một số ô bị co lại.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

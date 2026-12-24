@@ -69,23 +69,11 @@ og_description: Naucz się ustawiać własny tytuł wykresu i kontrolować wyśw
 og_image_alt: Poradnik prezentujący kod, który aktualizuje tytuł wykresu i przełącza legendę w dokumencie Word przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj tytuł wykresu i przełącz widoczność legendy w Wordzie przy użyciu Aspose.Words
 Ten samouczek pokazuje, jak programowo modyfikować wykres w dokumencie Word przy użyciu Aspose.Words for .NET. Nauczysz się wstawiać wykres kolumnowy, zamieniać jego tytuł na tekst dostarczony przez użytkownika oraz kontrolować widoczność i nakładanie legendy w zależności od preferencji użytkownika. Te kroki pozwalają dynamicznie dostosowywać prezentację wykresu bez ręcznej edycji.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: Tak — `InsertChart` zwraca obiekt `Shape`, który powinien zawierać wykres
 
 **Q: Czy mogę umieścić legendę w innym miejscu niż po prawej stronie?**  
 A: Oczywiście; przypisz dowolną wartość z wyliczenia `LegendPosition` (np. `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) do `chartLegend.Position`, aby przemieścić legendę w wybrane miejsce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: 如何使用 LoadOptions 检测缺失的字体
 url: /zh/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 LoadOptions 检测缺失的字体
 
 是否曾想过 **如何在加载 Word 文档时使用 LoadOptions**？在本教程中，我们将向您展示 **如何使用 LoadOptions** 来 **检测缺失的字体** 并优雅地处理它们。无论您是在构建文档转换服务还是报表引擎，缺失的字体都会导致布局异常，因此提前捕获它们是必须的。
@@ -261,14 +257,8 @@ Document loaded successfully.
 
 - **陷阱：**
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，进一步扩展所示技术。每个资源都包含完整的可运行代码示例以及逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

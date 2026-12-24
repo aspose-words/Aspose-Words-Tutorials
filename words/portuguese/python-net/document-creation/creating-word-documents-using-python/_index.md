@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guia Completo - Criação de Documentos do Word Usando Python
 
 ## Introdução
@@ -172,14 +166,3 @@ Sim, o Aspose.Words para Python suporta a funcionalidade de mala direta. Esse re
 ### 8. O Aspose.Words para Python é adequado para gerar documentos complexos com várias seções e cabeçalhos?
 
 Sim, o Aspose.Words para Python foi projetado para lidar com documentos complexos com múltiplas seções, cabeçalhos, rodapés e configurações de página. Você pode criar e modificar programaticamente a estrutura do documento conforme necessário.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: AsposeでWordからMarkdownを作成する — ステップバイステ�
 url: /ja/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から Markdown を作成 – 完全 Aspose.Words チュートリアル
 
 **Word から Markdown を作成** が必要だったことはありませんか？画像が消えてしまったり、書式が乱れたりして壁にぶつかっていませんか？あなただけではありません。多くのプロジェクト—静的サイトジェネレータ、ドキュメントパイプライン、さらには簡単なメモ—で、`.docx` をクリーンな Markdown に変換することは大幅な時間短縮になります。  
@@ -254,8 +250,3 @@ class MyResourceCallback : IResourceSavingCallback
 * Hugo や MkDocs などの静的サイトジェネレータにコンバータを統合し、ドキュメントビルドを自動化する。
 
 **aspose の他フォーマット（PDF、HTML、EPUB）での使い方** や画像命名スキームの調整について質問があれば、下のコメント欄に書くか GitHub で ping してください。変換を楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

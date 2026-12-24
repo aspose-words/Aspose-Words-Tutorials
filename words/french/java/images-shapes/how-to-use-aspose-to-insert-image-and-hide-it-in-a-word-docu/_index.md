@@ -56,10 +56,6 @@ title: Comment utiliser Aspose pour insérer une image et la masquer dans un doc
 url: /fr/java/images-shapes/how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose pour insérer une image et la masquer dans un document Word
 
 Si vous devez **aspose insert image** dans un fichier Word tout en gardant l'image invisible, ce guide vous montre exactement comment procéder. Vous verrez un exemple complet en Java qui insère une image, la marque comme masquée, et enregistre le document sans affecter la mise en page.  
@@ -215,8 +211,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment insérer une image dans un docx et masquer l'image dans Word avec Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 - [Créer un document Word avec une image masquée en Java en utilisant Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
 - [Masquer une image dans Word – guide Java étape par étape avec Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

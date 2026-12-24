@@ -31,10 +31,6 @@ title: สร้างโฟลเดอร์ Assets เพื่อแปล�
 url: /th/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างโฟลเดอร์ Assets สำหรับการแปลง Word เป็น Markdown
 
 เคยต้องการ **สร้างโฟลเดอร์ assets** เมื่อคุณ **แปลง Word เป็น Markdown** หรือไม่? หากคุณกำลังดึงรูปภาพออกจาก DOCX การตั้งค่าโฟลเดอร์นั้นอย่างถูกต้องเป็นขั้นตอนแรกสู่การแปลงที่ราบรื่น  
@@ -231,8 +227,3 @@ Assets folder: C:\Temp\Output\assets
 
 - [บันทึกรูปภาพจาก Word – แปลง Word เป็น Markdown ด้วย Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [แปลง Word เป็น Markdown ใน C# – คู่มือเต็มกับการดึงรูปภาพ](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

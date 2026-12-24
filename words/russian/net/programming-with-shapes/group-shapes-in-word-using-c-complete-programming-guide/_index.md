@@ -56,10 +56,6 @@ title: Группировка фигур в Word с помощью C# — по�
 url: /ru/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Группировка фигур в Word с помощью C# – полное руководство по программированию
 
 Если вам нужно **группировать фигуры в Word** программно, это руководство покажет вам точный способ. К концу первых двух предложений вы будете знать необходимый код, причину каждого шага и как **добавлять фигуры в группу** без неожиданностей.
@@ -249,8 +245,3 @@ class Program
 
 - [Вставка фигур в документы Word с использованием Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Создание групповой фигуры в документе Word с использованием Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

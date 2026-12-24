@@ -33,10 +33,6 @@ title: Hogyan menthetünk dokumentumot árnyékolt téglalappal – Teljes Pytho
 url: /hu/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentsünk dokumentumot árnyékolt téglalappal – Teljes Python útmutató
 
 Gondolkodtál már azon, **hogyan mentsünk dokumentumot**, amelyben egy szép árnyékolt téglalap található? Lehet, hogy jelentéskészítő alkalmazást építesz, és szükséged van egy extra vizuális hatásra — nem vagy egyedül. Ebben a tutorialban végigvezetünk **hogyan adjunk árnyékot** egy alakzathoz, **hogyan hozzunk létre téglalapot**, **hogyan alkalmazzuk az árnyékot**, és végül **hogyan állítsuk be az átlátszatlanságot**, mielőtt ténylegesen **mentenénk a dokumentumot**.
@@ -210,8 +206,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [Hogyan mentsünk Markdown‑ot Word‑ből – Teljes Python útmutató](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Hogyan adjunk árnyékot C#‑ban – Teljes programozási útmutató](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: วิธีตั้งเงาบนรูปร่างใน Aspose
 url: /th/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งเงาบนรูปร่างใน Aspose.Words for Python
 
 หากคุณต้องการ **วิธีตั้งเงา** ให้กับวัตถุวาดรูป คู่มือนี้จะแสดงกระบวนการทั้งหมด คุณจะได้เห็นวิธีเพิ่มเงาให้กับรูปร่าง ปรับค่าความเบลอ การเลื่อนตำแหน่ง และสีของเงา แล้วบันทึกเอกสารที่อัปเดตโดยไม่ต้องออกจากโค้ด
@@ -213,8 +209,3 @@ if __name__ == "__main__":
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

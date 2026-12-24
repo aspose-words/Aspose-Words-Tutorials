@@ -24,10 +24,6 @@ title: Cách sử dụng LLM với Aspose.Words – Viết lại các đoạn v�
 url: /vi/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng LLM với Aspose.Words – Viết lại các đoạn văn trong C#
 
 Bạn đã bao giờ tự hỏi **cách sử dụng LLM** để chỉnh sửa một tài liệu Word mà không cần mở thủ công chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần *thay thế văn bản đoạn* một cách lập trình nhưng lại thiếu quy trình làm việc dựa trên AI sạch sẽ.  
@@ -268,8 +264,3 @@ Bây giờ bạn đã thành thạo **cách sử dụng llm** cho một đoạn 
 Chúng ta đã đi qua toàn bộ quy trình **cách sử dụng llm** với Aspose.Words: tải tài liệu, **connect to local llm**, trích xuất một đoạn, **rewrite text using ai**, **replace paragraph text**, và cuối cùng lưu kết quả. Mã nguồn độc lập, hoạt động ngay khi chạy, và trình bày cách thực tế để kết hợp AI với tự động hoá tài liệu truyền thống.
 
 Hãy thử nghiệm, điều chỉnh các prompt, và để
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

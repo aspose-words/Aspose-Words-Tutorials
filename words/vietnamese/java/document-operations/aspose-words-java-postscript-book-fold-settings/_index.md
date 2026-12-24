@@ -11,12 +11,6 @@ url: /vi/java/document-operations/aspose-words-java-postscript-book-fold-setting
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang PostScript với Cài đặt Gập sách trong Java
 
 Khám phá cách **chuyển đổi Word sang PostScript** một cách dễ dàng và tạo ra các cuốn sách nhỏ chuyên nghiệp bằng Aspose.Words for Java. Hướng dẫn từng bước này sẽ chỉ cho bạn cách thiết lập môi trường Java, cấu hình các tùy chọn lưu cần thiết, và áp dụng cài đặt in gập sách để có đầu ra chất lượng cao.
@@ -224,11 +218,3 @@ Cải thiện hiệu năng chuyển đổi tài liệu của bạn bằng cách:
 **Cập nhật lần cuối:** 2026-02-06  
 **Được kiểm thử với:** Aspose.Words 25.3 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在替换处插入文档
 
 ## 介绍
@@ -177,14 +171,3 @@ Aspose.Words for .NET 是一个功能强大的库，用于以编程方式操作 
 
 ### 我可以保留插入文档的格式吗？
 是的， `NodeImporter` 类允许您指定在从一个文档向另一个文档导入节点时如何处理格式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

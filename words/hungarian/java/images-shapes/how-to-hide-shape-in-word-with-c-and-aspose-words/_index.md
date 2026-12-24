@@ -66,10 +66,6 @@ title: Hogyan rejtsünk el egy alakzatot a Wordben C# és az Aspose.Words segít
 url: /hu/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rejtsünk el egy alakzatot a Wordben C# és Aspose.Words segítségével
 
 Ha el kell rejteni egy alakzatot a Wordben, miközben az alakzat a dokumentumszerkezetben megmarad, ez a tutorial pontosan megmutatja, hogyan. Az Aspose.Words for .NET segítségével beilleszthet egy rectangle shape‑t, elrejtheti, és továbbra is megtarthatja a pozícióját későbbi feldolgozáshoz.
@@ -262,8 +258,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

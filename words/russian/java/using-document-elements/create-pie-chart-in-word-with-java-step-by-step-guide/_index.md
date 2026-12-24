@@ -62,10 +62,6 @@ title: Создание круговой диаграммы в Word с помо�
 url: /ru/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание круговой диаграммы в Word с помощью Java – пошаговое руководство
 
 Если вам нужно **создать круговую диаграмму в Word** программно, это руководство покажет, как сделать это с помощью Java и Aspose.Words. Вы узнаете полный рабочий процесс: от вставки диаграммы до добавления точек данных и поворота первого сектора.
@@ -201,8 +197,3 @@ public class PieChartInWord {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

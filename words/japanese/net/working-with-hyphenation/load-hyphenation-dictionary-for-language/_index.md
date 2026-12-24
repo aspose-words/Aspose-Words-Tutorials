@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 言語のハイフネーション辞書を読み込む
 
 ## 導入
@@ -117,14 +111,3 @@ Aspose.Words は、PDF、DOCX、DOC、HTML など、さまざまな形式での�
 ### Aspose.Words を使用するにはライセンスが必要ですか?
 
 はい、Aspose.Wordsの全機能を使用するにはライセンスが必要です。ライセンスをご購入いただけます。 [ここ](https://purchase.aspose.com/buy) または一時ライセンスを取得する [ここ](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

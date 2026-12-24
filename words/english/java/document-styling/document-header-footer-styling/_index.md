@@ -7,17 +7,9 @@ weight: 14
 url: /java/document-styling/document-header-footer-styling/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Header and Footer Styling
 
 Are you looking to enhance your document formatting skills with Java? In this comprehensive guide, we'll walk you through the process of styling document headers and footers using Aspose.Words for Java. Whether you're a seasoned developer or just starting your journey, our step-by-step instructions and source code examples will help you master this crucial aspect of document processing.
-
 
 ## Introduction
 
@@ -133,13 +125,3 @@ In this extensive guide, we've explored the art of styling document headers and 
 Remember to practice these skills and experiment with different styles to find the best fit for your documents. Aspose.Words for Java empowers you to take full control of your document formatting, opening up endless possibilities for creating stunning content.
 
 So, go ahead and start crafting documents that leave a lasting impression. Your newfound expertise in document header and footer styling will undoubtedly set you on the path to document perfection.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

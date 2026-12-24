@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni la posizione della tabella
 
 ## Introduzione
@@ -110,14 +104,3 @@ Per accedere alle tabelle nidificate sarà necessario spostarsi nell'albero dei 
 ### È disponibile una versione di prova?
 
 Sì, puoi ottenere un [prova gratuita](https://releases.aspose.com/) o un [licenza temporanea](https://purchase.aspose.com/temporary-license/) per provare Aspose.Words per .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

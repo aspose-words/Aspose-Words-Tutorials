@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शैली से कक्षों और पंक्तियों पर स्वरूपण का विस्तार करें
 
 ## परिचय
@@ -118,14 +112,3 @@ Console.WriteLine("Cell shading after style expansion: " + cellShadingAfter);
 
 ### क्या यह विधि .NET के लिए Aspose.Words के सभी संस्करणों के साथ काम करती है?
 हां `ExpandTableStylesToDirectFormatting` विधि Aspose.Words for .NET के हाल के संस्करणों में उपलब्ध है। हमेशा जाँच करें [प्रलेखन](https://reference.aspose.com/words/net/) नवीनतम अपडेट के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

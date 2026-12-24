@@ -22,10 +22,6 @@ title: Aspose.WordsでWordをPDFに変換する – 完全ガイド
 url: /ja/net/basic-conversions/convert-word-to-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で Word を PDF に変換する完全ガイド
 
 サードパーティのウェブツールを使わずに **Word を PDF に変換** したいと思ったことはありませんか？自動レポートエンジンを構築していて、リアルタイムで *save word as pdf* が必要な場合などに最適です。良いニュースは、Aspose.Words を使えばこのプロセスはとても簡単で、**PDF/UA‑2** に準拠したファイルも作成できるので、アクセシビリティ要件にも対応できます。
@@ -240,8 +236,3 @@ class Program
 
 **期待される結果:**  
 `C:\MyFiles` に `output.pdf` が生成されます。Adobe Acrobat で開くとコンプライアンスパネルに「PDF/A‑2b, PDF/UA‑1」と表示され、*convert word to pdf* が正常に完了したことが確認できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

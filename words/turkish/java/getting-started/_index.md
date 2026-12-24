@@ -5,12 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java için Başlangıç Eğitimleri
 
 Aspose.Words for Java kullanarak işlemleri başlatmak için kapsamlı adım adım kılavuzları keşfedin. Bu eğitimler eksiksiz kod örnekleri ve ayrıntılı açıklamalar içerir.
@@ -45,13 +39,3 @@ Java kullanarak özel boyutta, veri etiketli ve döndürülmüş pasta grafiği 
 - [Aspose.Words Forum](https://forum.aspose.com/c/words/8)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

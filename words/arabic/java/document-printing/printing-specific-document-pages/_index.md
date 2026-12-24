@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طباعة صفحات مستند محددة
-
 
 ## مقدمة
 
@@ -107,14 +100,3 @@ doc.print(printOptions);
 ### هل هناك نسخة تجريبية من Aspose.Words لـ Java متاحة؟
 
 نعم، يمكنك تنزيل نسخة تجريبية من Aspose.Words لجافا من الموقع الإلكتروني. يتيح لك هذا استكشاف ميزات المكتبة ومعرفة ما إذا كانت تلبي متطلباتك قبل شراء الترخيص.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

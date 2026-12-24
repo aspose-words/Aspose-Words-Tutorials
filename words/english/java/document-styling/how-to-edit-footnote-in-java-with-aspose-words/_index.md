@@ -65,10 +65,6 @@ title: How to edit footnote in Java with Aspose.Words
 url: /java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to edit footnote in Java with Aspose.Words
 
 If you need to **how to edit footnote** in a Word document using Java, this guide shows the complete workflow. You will learn to add a custom dash, change the footnote line, and set paragraph alignment so the footnote separator looks professional.
@@ -209,17 +205,10 @@ Each of these extensions builds on the same API surface you used to *add custom 
 
 *Happy coding! If the tutorial helped you master footnote editing, consider sharing it with your team or contributing a pull request to improve the example further.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Set Footnote And End Note Position](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

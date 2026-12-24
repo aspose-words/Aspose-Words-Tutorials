@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้โฟลเดอร์ชั่วคราวในเอกสาร Word
 
 ## การแนะนำ
@@ -86,14 +80,3 @@ Document doc = new Document(dataDir + "Document.docx", loadOptions);
 
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ .NET ได้จากที่ไหน
 คุณสามารถอ้างอิงได้จาก [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับรายละเอียดและตัวอย่างเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

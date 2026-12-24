@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل عناصر التحكم في المحتوى
 
 ## مقدمة
@@ -148,7 +142,6 @@ SDTs هي عناصر في مستندات Word تساعد في إدارة وتن�
 
 تأكد من أن SDT غير مخفي أو محمي. تحقق من إعدادات المستند وتأكد من أن الكود يستهدف نوع SDT بشكل صحيح.
 
-
 ### مثال على كود المصدر لتعديل عناصر التحكم في المحتوى باستخدام Aspose.Words لـ .NET 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 هذا كل شيء! لقد نجحت في تعديل أنواع مختلفة من عناصر التحكم بالمحتوى في مستند Word باستخدام Aspose.Words لـ .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

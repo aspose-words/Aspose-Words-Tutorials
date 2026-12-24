@@ -24,10 +24,6 @@ title: Simpan Dokumen sebagai PDF dengan Aspose.Words – Panduan Lengkap C#
 url: /id/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen sebagai PDF dengan Aspose.Words – Panduan Lengkap C#  
 
 Pernah membutuhkan untuk **save document as PDF** tetapi tidak yakin bagaimana menjaga setiap font tetap utuh? Anda tidak sendirian. Dalam banyak proyek perusahaan, file Word yang kami terima merujuk pada font yang tidak terpasang di server, dan konversi secara diam-diam menggantinya.  
@@ -226,8 +222,3 @@ Kami baru saja membahas alur kerja **save document as PDF** yang tidak hanya men
 Untuk merangkum dalam satu kalimat: *Muat file Word, lampirkan koleksi peringatan, simpan sebagai PDF, lalu iterasi peringatan untuk mencatat setiap substitusi font.*  
 
 Jika Anda ingin **convert Word to PDF** dalam konteks lain, pertimbangkan untuk menjelajahi opsi lanjutan Aspose.Words seperti `PdfSaveOptions` untuk kompresi gambar, kepatuhan PDF/A, atau tanda tangan digital.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

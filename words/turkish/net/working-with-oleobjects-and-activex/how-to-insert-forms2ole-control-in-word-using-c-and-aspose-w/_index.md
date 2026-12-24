@@ -34,10 +34,6 @@ title: C# ve Aspose.Words kullanarak Word'e Forms2Ole kontrolü nasıl eklenir
 url: /tr/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de Forms2Ole kontrolünü C# ve Aspose.Words kullanarak nasıl eklenir
 
 Word'de **Forms2Ole kontrolü eklemeniz** gerekiyorsa, bu öğretici C# ile bunu tam olarak nasıl yapacağınızı gösterir. Doldurulabilir bir şablon oluşturuyor ya da form oluşturmayı otomatikleştiriyor olun, aşağıdaki çözüm bir komut düğmesini programlı olarak eklemenizi sağlar.
@@ -206,8 +202,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C# kullanarak bir Word belgesine OLE komut düğmesi ekleme](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [Aspose.Words ile Word'e ActiveX kontrolü ekleme – adım adım rehber](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Aspose.Words ile Word Belgesine Komut Düğmesi Ekleme – Tam Kılavuz](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

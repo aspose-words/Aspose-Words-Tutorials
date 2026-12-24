@@ -22,10 +22,6 @@ title: Word dokumentum létrehozása Java-val – Téglalap alakzat hozzáadása
 url: /hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása Java‑val – Téglalap alakzat árnyékkal
 
 Szükséged volt már **word dokumentum java** létrehozására, és egy kicsit elegánsabb megjelenésre? Lehet, hogy jelentésgenerátort építesz, és egy egyszerű oldal nem elég. A jó hír? Az Aspose.Words for Java‑val könnyedén elhelyezhetsz egy téglalap alakzatot a dokumentumban, színt adhatsz neki, sőt egy finom árnyékot is hozzáadhatsz – mindezt néhány sor kóddal.
@@ -203,8 +199,3 @@ Most már van egy átfogó recepted a **create word document java** feladathoz, 
 Mi a következő lépés? Próbálj meg több alakzatot rétegezni, kísérletezz a `ShadowStyle.ETCHED`‑del egy másik vizuális hatásért, vagy kombináld ezt táblázatgenerálással, hogy teljes jelentéseket építs. A lehetőségek csak a képzeleted (és esetleg az Aspose licencszint) határain belül vannak.
 
 Ha bármilyen problémába ütköztél, vagy van ötleted a további fejlesztésekre, hagyj egy megjegyzést alább. Boldog kódolást, és élvezd, ahogy a Word dokumentumok már nem annyira unalmasak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

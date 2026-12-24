@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπογραφή κρυπτογραφημένου εγγράφου Word
 
 ## Εισαγωγή
@@ -117,14 +111,3 @@ DigitalSignatureUtil.Sign(
 
 ### Υπάρχει τρόπος να επαληθεύσω την υπογραφή;
 Ναι, μπορείτε να χρησιμοποιήσετε το `DigitalSignatureUtil.Verify` μέθοδος για την επαλήθευση υπογραφών.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

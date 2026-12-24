@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشاف شكل الفن الذكي
-
 
 ## مقدمة
 
@@ -111,14 +104,3 @@ Aspose.Words لـ .NET مكتبة فعّالة تُمكّن المطورين م�
 ### 5. هل يمكنني معالجة أشكال SmartArt برمجيًا؟
 
 نعم، يتيح لك Aspose.Words التعامل مع أشكال SmartArt برمجيًا. تحقق من [التوثيق](https://reference.aspose.com/words/net/) للحصول على تعليمات مفصلة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

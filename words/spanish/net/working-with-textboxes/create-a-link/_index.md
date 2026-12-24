@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vincular cuadros de texto en Word con Aspose.Words
 
 ## Introducción
@@ -144,14 +138,3 @@ Sí, puedes desvincular cuadros de texto configurando el `Next` propiedad de la 
 
 ### ¿Dónde puedo encontrar más tutoriales sobre Aspose.Words para .NET?
 Puede encontrar más tutoriales y recursos en [Página de documentación de Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

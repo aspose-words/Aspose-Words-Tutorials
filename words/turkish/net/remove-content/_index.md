@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesi - İçerik Nasıl Kaldırılır
 
 Belgeden içerik kaldırma, Aspose.Words kitaplığını kullanarak metin, resim veya tablo gibi belirli içerikleri bir Word belgesinden nasıl kaldıracağınızı adım adım anlamanıza yardımcı olur. Belge düzenleme sürecini basitleştirmek ve görevlerinizin otomasyonunu iyileştirmek için Aspose.Words'ün arama ve silme özelliklerini nasıl kullanacağınızı öğreneceksiniz.
@@ -29,13 +23,3 @@ Word belgelerini düzenlemeniz, oluşturmanız, dönüştürmeniz veya üretmeni
 | [Word Belgesindeki Altbilgileri Kaldır](./remove-footers/) Bu kapsamlı adım adım kılavuzla Aspose.Words for .NET'i kullanarak Word belgelerinden altbilgileri nasıl kaldıracağınızı öğrenin.
 | [Word Belgesindeki İçindekiler Tablosunu Kaldır](./remove-table-of-contents/) | Aspose.Words for .NET kullanarak Word belgesindeki içerik tablosunun nasıl kaldırılacağını öğrenin. |
 | [C#'ta LLM Çağırma – Yerel Model ile Tam Kılavuz](./how-to-call-llm-in-c-complete-guide-with-local-model/) | C# içinde yerel bir LLM modelini nasıl çağıracağınızı adım adım öğrenin. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

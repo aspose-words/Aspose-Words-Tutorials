@@ -20,10 +20,6 @@ title: Convert and Save docx as txt using Aspose.Words for Java API – Export W
 url: /java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt – Export Word Equations to LaTeX
 
 Ever wondered how to **save docx as txt** without losing the math you painstakingly typed into Word? You're not alone. Many developers need to dump a Word file into plain‑text while still keeping equations readable, and the usual copy‑paste trick just mangles the symbols.  
@@ -207,10 +203,3 @@ Feel free to experiment with `TxtSaveOptions`—you can toggle `setEncoding(Enco
 If you hit a snag, drop a comment below or check Aspose’s official docs—they’re surprisingly thorough and include dozens of real‑world scenarios.
 
 Happy coding, and enjoy the simplicity of turning rich Word files into lightweight, LaTeX‑ready text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

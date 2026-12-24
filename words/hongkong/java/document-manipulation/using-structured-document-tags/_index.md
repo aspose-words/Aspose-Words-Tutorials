@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用結構化文件標籤（SDT）
-
 
 ## Aspose.Words for Java 中結構化文件標籤（SDT）的使用簡介
 
@@ -248,14 +241,3 @@ Aspose.Words for Java 中的結構化文件標籤提供了一種多種方法來�
 ### SDT 中的重複部分是什麼？
 
 SDT 中的重複部分可讓您建立包含動態資料的資料表，其中可以根據已對應的 XML 資料重複行。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

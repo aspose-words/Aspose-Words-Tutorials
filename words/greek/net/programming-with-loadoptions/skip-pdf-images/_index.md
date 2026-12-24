@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράλειψη εικόνων PDF
 
 ## Εισαγωγή
@@ -108,15 +102,3 @@ Document doc = new Document(dataDir + "Pdf Document.pdf", loadOptions);
 ### Τι συμβαίνει εάν το PDF δεν έχει εικόνες;
 
 Το έγγραφο φορτώνεται κανονικά, χωρίς καμία επίδραση στη διαδικασία. `SkipPdfImages` Η επιλογή απλώς δεν έχει καμία επίδραση σε αυτήν την περίπτωση.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

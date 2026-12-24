@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mit Lesezeichen versehenen Text in Word-Dokument anhängen
 
 ## Einführung
@@ -130,14 +124,3 @@ Ja, Sie können den Text an jeder beliebigen Stelle anfügen, indem Sie zum gew�
 
 ### Was ist, wenn ich Text aus einem Lesezeichen an einen neuen Abschnitt anhängen muss?
 Sie können im Zieldokument einen neuen Abschnitt erstellen und den Text dort anhängen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

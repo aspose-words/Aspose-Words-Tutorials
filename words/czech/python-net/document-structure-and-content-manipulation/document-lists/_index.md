@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření a správa seznamů v dokumentech Wordu
-
 
 Seznamy jsou základní součástí mnoha dokumentů a poskytují strukturovaný a organizovaný způsob prezentace informací. S Aspose.Words pro Python můžete bez problémů vytvářet a spravovat seznamy ve svých dokumentech Word. V tomto tutoriálu vás provedeme procesem práce se seznamy pomocí rozhraní Aspose.Words Python API.
 
@@ -131,14 +124,3 @@ Ano, Aspose.Words v Pythonu poskytuje metody pro analýzu a formátování prost
 
 ### Jak mohu uložit dokument po vytvoření seznamů?
 Dokument můžete uložit pomocí `doc.save()` metodu a určení požadovaného výstupního formátu, například DOCX nebo PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

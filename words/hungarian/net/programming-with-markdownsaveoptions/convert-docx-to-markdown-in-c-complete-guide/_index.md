@@ -21,10 +21,6 @@ title: DOCX konvertálása Markdown-re C#-ban – Teljes útmutató
 url: /hu/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása Markdown formátumba az Aspose.Words segítségével
 
 Valaha is szükséged volt **DOCX konvertálásra markdown** formátumba, de nem tudtad, hogyan tartsd meg a beágyazott képeket? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor a Word tartalmat egy statikus weboldalkészítőbe vagy dokumentációs repóba akarja áthelyezni.  
@@ -270,8 +266,3 @@ A callback megkapja az eredeti kép stream‑jét. Ha PNG‑t JPEG‑re szeretn�
 
 **A `ResourceSavingCallback` szálbiztos?**  
 Az Aspose.Words a callback‑et sorban hívja meg minden erőforrásnál, ezért
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

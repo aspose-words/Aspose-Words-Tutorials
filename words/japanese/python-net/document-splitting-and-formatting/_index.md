@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントの分割とフォーマット
-
 
 ## Aspose.Words チュートリアルによるドキュメントの分割と書式設定の概要
 
@@ -50,13 +43,3 @@ Aspose.Words for Pythonを使って、ドキュメントを効率的に結合・
 Aspose.Words for Python を使用して、ドキュメントのバージョンを効果的に比較する方法を学びましょう。リビジョン管理のためのソースコード付きのステップバイステップガイド。コラボレーションを強化し、エラーを防止します。
 ### [視覚的なインパクトを高める文書フォーマットテクニックの習得](./document-formatting-techniques/)
 Aspose.Words for Pythonを使ってドキュメントの書式設定をマスターする方法を学びましょう。フォントスタイル、表、画像などを活用して、視覚的に魅力的なドキュメントを作成できます。コード例付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

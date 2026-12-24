@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ย้ายไปที่เอกสาร เริ่มต้น สิ้นสุดในเอกสาร Word
 
 ## การแนะนำ
@@ -93,15 +87,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีอัน�
 
 ### ฉันสามารถหาบทช่วยสอนเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ .NET ได้จากที่ไหน  
 คุณสามารถตรวจสอบได้ [เอกสารประกอบ](https://reference.aspose.com/words/net/) หรือเยี่ยมชมพวกเขา [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/words/8) สำหรับความช่วยเหลือเพิ่มเติม
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

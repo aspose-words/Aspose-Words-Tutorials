@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beeldverhouding vergrendeld
 
 ## Invoering
@@ -104,14 +98,3 @@ Ja, Aspose.Words voor .NET ondersteunt zowel .NET Framework als .NET Core.
 
 ### Waar kan ik meer documentatie vinden over Aspose.Words voor .NET?
 U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

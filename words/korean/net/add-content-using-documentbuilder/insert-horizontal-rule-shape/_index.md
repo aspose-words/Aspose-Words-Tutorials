@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서에 가로 구분선 형태 삽입
 이 튜토리얼에서는 Aspose.Words for .NET을 사용하여 프로그래밍 방식으로 Word 문서에 가로 구분선 형태를 삽입하는 방법을 배웁니다. Document와 DocumentBuilder 클래스를 이용해 새 문서를 만들고, 텍스트 단락을 추가한 뒤 원하는 위치에 가로 선 형태를 배치합니다. 가로 구분선은 섹션 구분이나 시각적 강조에 유용한 시각적 구분자를 제공합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: 물론입니다; 구분선은 .docx 파일 내부에 형태로 저장되므�
 
 **Q: `doc.Save(...)`를 호출하기 전에 `dataDir` 폴더가 존재하지 않으면 어떻게 되나요?**  
 A: `doc.Save`는 `DirectoryNotFoundException`을 발생시킵니다; 저장하기 전에 대상 디렉터리가 존재하는지 확인하거나 프로그래밍 방식으로 생성하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

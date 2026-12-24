@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmerkingen gebruiken in Aspose.Words voor Java
-
 
 In de wereld van documentverwerking kan het toevoegen van opmerkingen aan je documenten een essentiële functie zijn. Het maakt samenwerking, feedback en annotaties bij de inhoud mogelijk. Aspose.Words voor Java biedt een robuuste en veelzijdige API voor het werken met documenten. In deze stapsgewijze tutorial onderzoeken we hoe je opmerkingen kunt gebruiken in Aspose.Words voor Java.
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. Conclusie
 In deze tutorial hebben we geleerd hoe je opmerkingen kunt gebruiken in Aspose.Words voor Java. Je kunt nu dynamische documenten maken met uitleg en annotaties, wat de samenwerking verbetert en de duidelijkheid van het document verbetert.
 
@@ -96,15 +88,3 @@ Met Aspose.Words voor Java kunt u opmerkingen van verschillende lengtes toevoege
 ### 5. Waar kan ik toegang krijgen tot Aspose.Words voor Java?
 
 Nu je een goed begrip hebt van het werken met opmerkingen in Aspose.Words voor Java, kun je eenvoudig dynamische en informatieve documenten maken. Veel plezier met coderen!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

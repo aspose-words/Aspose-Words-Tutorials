@@ -56,10 +56,6 @@ title: Python kullanarak bir Word şekline gölge ekleme
 url: /tr/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python kullanarak bir Word şekline gölge ekleme
 
 Bir Word belgesindeki bir şekle **gölge ekleme** ihtiyacınız varsa, bu rehber size tam adımları gösterir. Gölge etkisini nasıl uygulayacağınızı, gölge etkisini nasıl oluşturacağınızı ve Word belgesini IDE'nizden çıkmadan nasıl kaydedeceğinizi öğreneceksiniz.
@@ -220,8 +216,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından il
 
 - [Word Belgesi Oluşturma Java – Dikdörtgen Şekle Gölge Efekti Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Word'den Markdown Kaydetme – Tam Python Rehberi](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

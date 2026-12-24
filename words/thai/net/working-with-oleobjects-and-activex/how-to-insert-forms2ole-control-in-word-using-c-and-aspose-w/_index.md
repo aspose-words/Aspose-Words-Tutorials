@@ -34,10 +34,6 @@ title: วิธีแทรกควบคุม Forms2Ole ใน Word ด้�
 url: /th/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรก Forms2Ole control ใน Word ด้วย C# และ Aspose.Words
 
 หากคุณต้องการ **แทรก Forms2Ole control ใน Word** นี้เป็นบทแนะนำที่แสดงให้คุณเห็นอย่างชัดเจนว่าจะทำอย่างไรด้วย C#. ไม่ว่าคุณจะกำลังสร้างเทมเพลตที่สามารถกรอกข้อมูลได้หรืออัตโนมัติการสร้างฟอร์ม โซลูชันด้านล่างนี้จะทำให้คุณสามารถเพิ่มปุ่มคำสั่ง (command button) ผ่านโปรแกรมได้
@@ -206,8 +202,3 @@ namespace InsertForms2OleDemo
 - [วิธีแทรกปุ่มคำสั่ง OLE ในเอกสาร Word ด้วย C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [วิธีเพิ่ม ActiveX control ใน Word ด้วย Aspose.Words – คู่มือขั้นตอนต่อขั้นตอน](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [เพิ่มปุ่มคำสั่งลงในเอกสาร Word ด้วย Aspose.Words – คู่มือเต็ม](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

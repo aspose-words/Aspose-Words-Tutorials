@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eltérő oldalbeállítás
 
 ## Bevezetés
@@ -145,15 +139,3 @@ Igen, a `ImportFormatMode.KeepSourceFormatting` Ez a beállítás biztosítja, h
 
 ### Hol kaphatok további segítséget az Aspose.Words-szel kapcsolatban?
 Nézd meg a [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/) vagy látogassa meg őket [támogatási fórum](https://forum.aspose.com/c/words/8) további segítségért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

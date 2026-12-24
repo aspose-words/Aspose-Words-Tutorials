@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文書内の段落とテキストのスタイル設定
 
 ## 導入
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // 下余白（ポイント）
 この包括的なガイドでは、Aspose.Words for Java の強力な機能を使って、ドキュメント内の段落やテキストにスタイルを設定する方法を解説しました。基本的なテキスト操作から高度な機能まで、プログラムでドキュメントを作成、書式設定、そして強化する方法を学習しました。Aspose.Words for Java は、開発者がドキュメントの書式設定タスクを効率的に自動化できるよう支援します。様々な機能を練習し、実験を重ねることで、Aspose.Words for Java を使ったドキュメントのスタイル設定を習得しましょう。
 
 Aspose.Words for Java を使用してドキュメント内の段落やテキストにスタイルを設定する方法をしっかりと理解できたので、特定のニーズに合わせて美しくフォーマットされたドキュメントを作成できるようになりました。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

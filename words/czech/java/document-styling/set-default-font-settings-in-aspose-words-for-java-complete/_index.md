@@ -40,10 +40,6 @@ title: Nastavte výchozí nastavení písma v Aspose.Words pro Javu – Kompletn
 url: /cs/java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení výchozích nastavení písma v Aspose.Words pro Java – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **nastavit výchozí nastavení písma** při načítání dokumentu Word pomocí Aspose.Words pro Java? Nejste v tom sami. Chybějící glyfy mohou proměnit vyladěnou zprávu v nečitelný chaos a zachycení varování o nahrazení písma včas ušetří hodiny ladění.  
@@ -209,8 +205,3 @@ Máte otázky nebo složitý scénář nahrazení písma? Zanechte komentář n�
 - [Nastavit nastavení náhradních písem](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [Nastavit nastavení náhradních písem](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [Nastavit nastavení náhradních písem](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

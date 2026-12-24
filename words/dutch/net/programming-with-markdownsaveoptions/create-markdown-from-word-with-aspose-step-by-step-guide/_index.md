@@ -23,10 +23,6 @@ title: Maak Markdown van Word met Aspose — Stapsgewijze gids
 url: /nl/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown maken vanuit Word – Complete Aspose.Words Tutorial
 
 Heb je ooit **markdown maken vanuit Word** moeten doen, maar steeds obstakels tegengekomen zoals verdwijnde afbeeldingen of vervormde opmaak? Je bent niet de enige. In veel projecten—static‑site generators, documentatie‑pijplijnen, zelfs snelle notities—het omzetten van een `.docx` naar schone Markdown is een echte tijdsbesparing.  
@@ -255,8 +251,3 @@ Volgende stappen? Probeer:
 * De converter te integreren in een static‑site generator zoals Hugo of MkDocs om documentatie‑builds te automatiseren.
 
 Heb je vragen over **hoe je Aspose** voor andere formaten (PDF, HTML, EPUB) kunt gebruiken of wil je het afbeeldings‑naamgevingsschema aanpassen? Laat een reactie achter of stuur me een bericht op GitHub. Veel plezier met converteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

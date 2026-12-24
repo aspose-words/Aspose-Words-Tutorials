@@ -24,10 +24,6 @@ title: Téglalap alakzat létrehozása Wordben Java-val – Teljes útmutató
 url: /hu/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakzat létrehozása Wordben Java‑val – Teljes útmutató
 
 Valaha is szükséged volt **téglalap alakzat** létrehozására egy Word‑dokumentumban, de nem tudtad, hol kezdjed? Nem vagy egyedül — sok fejlesztő ütközik ebbe a falba, amikor először próbál programozottan grafikát rajzolni Wordben. A jó hír? Az Aspose.Words for Java‑val könnyedén elhelyezhetsz egy téglalapot az oldalon, szép árnyékot adhatsz hozzá, és néhány másodperc alatt elmentheted a fájlt. Ebben a tutorialban pontosan végigvezetünk **hogyan adhatunk árnyékot**, **hogyan állítható be az árnyék színe**, és **hogyan hozhatunk létre Word‑dokumentumot** nulláról.  
@@ -213,8 +209,3 @@ Most, hogy tudod **hogyan adjunk árnyékot**, érdemes megismerned ezeket a kap
 * **Hogyan állítható be az árnyék színe** szövegrészekhez – finom emelést ad a címeknek.
 * **Create word document** táblázatokkal és képekkel – kombináld az alakzatokat más tartalommal.
 * **Hogyan hozható létre alakzat** animáció a Word beépített lehetőségeivel
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

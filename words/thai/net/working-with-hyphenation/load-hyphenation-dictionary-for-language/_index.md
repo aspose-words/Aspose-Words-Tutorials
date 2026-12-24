@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดพจนานุกรมการแบ่งคำสำหรับภาษา
 
 ## การแนะนำ
@@ -117,14 +111,3 @@ Aspose.Words รองรับการบันทึกเอกสารเ�
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.Words หรือไม่?
 
 ใช่ Aspose.Words ต้องมีใบอนุญาตจึงจะใช้งานได้เต็มรูปแบบ คุณสามารถซื้อใบอนุญาตได้ [ที่นี่](https://purchase.aspose.com/buy) หรือรับใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

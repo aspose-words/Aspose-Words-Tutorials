@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládací prvek obsahu typu zaškrtávacího políčka
 
 ## Zavedení
@@ -108,15 +102,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi z [Webové stránky Aspos
 
 ### Kde mohu získat podporu, pokud narazím na problémy?
 Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/words/8) o pomoc.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

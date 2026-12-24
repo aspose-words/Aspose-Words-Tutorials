@@ -23,10 +23,6 @@ title: วิธีฝังรูปภาพเมื่อแปลงไฟ�
 url: /th/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังรูปภาพเมื่อแปลง Word เป็น Markdown – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีฝังรูปภาพ** ในไฟล์ Markdown ที่คุณสร้างจากเอกสาร Word หรือไม่? บางครั้งคุณอาจลองส่งออกอย่างรวดเร็วแล้วเจอไฟล์รูปภาพที่ลอยอยู่หลายไฟล์และลิงก์ที่เสียหาย นี่เป็นปัญหาที่พบบ่อย—โดยเฉพาะเมื่อคุณต้องการไฟล์ `.md` เดียวที่พกพาได้และสามารถใส่ลงใน static‑site generator หรือ README ของ GitHub ได้
@@ -260,8 +256,3 @@ public class WordToMarkdownWithEmbeddedImages {
 ---
 
 ##
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

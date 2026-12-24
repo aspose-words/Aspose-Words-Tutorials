@@ -31,10 +31,6 @@ title: Barrierefreies PDF aus Word erstellen – Vollständiger Programmierleitf
 url: /de/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barrierefreies PDF aus Word erstellen – Vollständiger Programmierleitfaden
 
 Haben Sie sich schon einmal gefragt, wie man **barrierefreie PDF**‑Dateien direkt aus einem Word‑Dokument erstellt, ohne endlos durch Einstellungen zu wühlen? Sie sind nicht allein – Barrierefreiheit ist ein Muss, besonders für rechtliche, Bildungs‑ oder Unternehmensinhalte, die den PDF/UA‑1‑Standards entsprechen müssen. In diesem Leitfaden gehen wir Schritt für Schritt durch die Konvertierung einer `.docx`‑Datei in ein vollständig konformes PDF.
@@ -167,13 +163,7 @@ Haben Sie Fragen zu Randfällen oder benötigen Hilfe beim Anpassen des Skripts 
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

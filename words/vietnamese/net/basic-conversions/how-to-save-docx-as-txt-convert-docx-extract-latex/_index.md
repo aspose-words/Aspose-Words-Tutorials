@@ -22,10 +22,6 @@ title: cách lưu docx thành txt – chuyển đổi docx, trích xuất LaTeX
 url: /vi/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách lưu docx thành txt – hướng dẫn chi tiết bằng C#
 
 Bạn đã bao giờ tự hỏi **cách lưu docx** thành file văn bản thuần (plain‑text) trong khi vẫn giữ lại các công thức nhúng ở dạng LaTeX chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một cách nhanh chóng, lập trình để chuyển tài liệu Word sang file `.txt` **và** bảo tồn markup toán học để xử lý tiếp.  
@@ -131,8 +127,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 Place this
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

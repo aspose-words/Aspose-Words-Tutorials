@@ -34,10 +34,6 @@ title: Jak vložit ActiveX tlačítko do Wordu – nastavit popisek tlačítka
 url: /cs/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit ActiveX tlačítko do Wordu – nastavit popisek tlačítka
 
 Už jste se někdy zamýšleli **jak vložit ActiveX** ovládací prvky do souboru Word, aniž byste otevírali uživatelské rozhraní? Nejste v tom sami. V mnoha podnikových aplikacích potřebujete klikatelné tlačítko, které spustí makro, a provedení toho programově vám ušetří hodiny. Tento návod vám ukáže přesně **jak vložit ActiveX** CommandButton pomocí Aspose.Words for Java a — ano — jak **nastavit popisek tlačítka**, aby uživatel věděl, na co má kliknout.
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất tài liệu chính
-
 
 Trong hướng dẫn từng bước toàn diện này, chúng ta sẽ đi sâu vào thế giới kết xuất tài liệu và xử lý văn bản bằng Aspose.Words cho Java. Kết xuất tài liệu là một khía cạnh quan trọng của nhiều ứng dụng, cho phép người dùng xem và thao tác tài liệu một cách liền mạch. Cho dù bạn đang làm việc trên hệ thống quản lý nội dung, công cụ báo cáo hay bất kỳ ứng dụng tập trung vào tài liệu nào, thì việc hiểu kết xuất tài liệu là điều cần thiết. Trong suốt hướng dẫn này, chúng tôi sẽ cung cấp cho bạn kiến thức và mã nguồn bạn cần để thành thạo kết xuất tài liệu bằng Aspose.Words cho Java.
 
@@ -214,7 +207,6 @@ saveOptions.setPageSet(new PageSet(tableIndex));
 doc.save("output.png", saveOptions);
 ```
 
-
 ## Phần kết luận
 
 Việc thành thạo việc render tài liệu là điều cần thiết để xây dựng các ứng dụng mạnh mẽ xử lý tài liệu hiệu quả. Với Aspose.Words for Java, bạn có một bộ công cụ mạnh mẽ để thao tác và render tài liệu một cách liền mạch. Trong suốt hướng dẫn này, chúng tôi đã đề cập đến những điều cơ bản về render tài liệu, làm việc với các bố cục tài liệu, render sang nhiều định dạng đầu ra khác nhau và các kỹ thuật render nâng cao. Bằng cách sử dụng API mở rộng của Aspose.Words for Java, bạn có thể tạo các ứng dụng tập trung vào tài liệu hấp dẫn, mang lại trải nghiệm người dùng vượt trội.
@@ -240,14 +232,3 @@ Aspose.Words cho phép bạn áp dụng bảo vệ bằng mật khẩu cho các 
 ### Aspose.Words có thể hiển thị tài liệu bằng nhiều ngôn ngữ không?
 
 Có, Aspose.Words hỗ trợ hiển thị tài liệu bằng nhiều ngôn ngữ khác nhau và xử lý văn bản với nhiều mã hóa ký tự khác nhau một cách liền mạch.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

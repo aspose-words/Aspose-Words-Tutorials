@@ -7,12 +7,6 @@
 "weight": 1690
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés Rtfsaveoptions segítségével
 
 Az Aspose.Words for .NET oktatóanyagok célja, hogy végigvezessék az Aspose.Words for .NET könyvtár használatán, amely lehetővé teszi a Word dokumentumok egyszerű és hatékony kezelését és manipulálását. A „Szövegszerkesztés RTFSaveOptions használatával” oktatóanyag megtanítja, hogyan mentheti Word dokumentumait RTF formátumban különböző opciók és beállítások használatával. Megtanulja, hogyan szabhatja testre a konverziót, hogyan kezelheti a képeket, a betűtípusokat és sok mást. Kövesse a lépésről lépésre szóló utasításokat, és érjen el professzionális minőségű eredményeket.
@@ -25,14 +19,3 @@ Az Aspose.Words for .NET oktatóanyagok használatával könnyedén kezelheti é
 | Cím | Leírás |
 | --- | --- |
 | [Képek mentése Wmf formátumban](./saving-images-as-wmf/) | Tanulja meg, hogyan menthet képeket WMF formátumban Word dokumentumokban az Aspose.Words for .NET segítségével részletes, lépésről lépésre szóló útmutatónkkal. Növelje dokumentumai kompatibilitását és képminőségét. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

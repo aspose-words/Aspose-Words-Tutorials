@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesindeki Görüntüleri Araya Ekleme
 
 ## giriiş
@@ -109,14 +103,3 @@ Yapabilirsiniz [ücretsiz deneme sürümünü indirin](https://releases.aspose.c
 ### Sorunla karşılaşırsam nereden yardım alabilirim?
 
 Yardım için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/words/8) Topluluktan ve Aspose uzmanlarından yardım alabileceğiniz yer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

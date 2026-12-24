@@ -36,10 +36,6 @@ title: วิธีบันทึกเอกสารเป็น docx จา�
 url: /th/java/document-conversion-and-export/how-to-save-document-as-docx-from-a-markdown-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเอกสารเป็น docx จากไฟล์ Markdown ใน Java
 
 หากคุณต้องการ **save document as docx** จากแหล่งที่มาของ Markdown คู่มือนี้จะแสดงวิธีที่เชื่อถือได้ในการทำการแปลงใน Java คุณจะได้เห็นวิธีแปลง markdown เป็น docx เข้าใจการตั้งค่าที่จำเป็น และรับตัวอย่างโค้ดที่พร้อมรัน
@@ -208,8 +204,3 @@ Stream.of(markdownDir.listFiles((d, name) -> name.endsWith(".md")))
 - [How to save Markdown as DOCX using Java – complete guide](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
 - [How to save Markdown as DOCX using Aspose.Words for Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 - [How to convert docx to markdown using Aspose.Words for Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

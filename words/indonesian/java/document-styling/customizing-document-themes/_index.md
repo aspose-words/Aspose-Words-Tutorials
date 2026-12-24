@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Tema Dokumen
-
 
 ## Perkenalan
 
@@ -131,14 +124,3 @@ Aspose.Words untuk Java menyediakan serangkaian tema yang telah ditetapkan sebel
 Menyesuaikan tema dokumen menggunakan Aspose.Words untuk Java memungkinkan Anda membuat dokumen yang menarik secara visual dan konsisten dalam aplikasi Java Anda. Dalam panduan ini, kami telah membahas hal-hal penting dalam penyesuaian tema, termasuk mengubah warna dan font. Dengan mengikuti contoh dan praktik terbaik yang diberikan, Anda dapat menguasai seni dalam menyesuaikan tema dokumen.
 
 Sekarang setelah Anda memiliki pengetahuan dan kode yang Anda butuhkan, lanjutkan dan tingkatkan kemampuan pemrosesan dokumen Java Anda dengan Aspose.Words. Buat dokumen menakjubkan yang menonjol dan mengesankan pengguna Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

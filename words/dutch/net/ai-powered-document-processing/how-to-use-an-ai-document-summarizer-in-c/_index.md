@@ -54,10 +54,6 @@ title: Hoe een AI-documentensamenvatter te gebruiken in C#
 url: /nl/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een AI‑document‑samenvatter te gebruiken in C#
 
 Als je een **ai document summarizer** voor .docx‑bestanden nodig hebt, laat deze gids zien hoe je een samenvatting maakt van Word met C#. Je ziet een compleet, uitvoerbaar voorbeeld dat werkt met zowel OpenAI als Google, waardoor je binnen enkele minuten een **ai powered summarization**‑oplossing hebt.
@@ -317,15 +313,9 @@ class Program
 
 Sla het bestand op als `Program.cs`, plaats een `
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Nieuw Word‑document maken](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Een Word‑document maken en opmaken in Aspose.Words voor .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

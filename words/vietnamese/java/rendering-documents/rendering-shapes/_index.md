@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất hình dạng trong Aspose.Words cho Java
-
 
 Trong thế giới xử lý và thao tác tài liệu, Aspose.Words for Java nổi bật như một công cụ mạnh mẽ. Nó trao quyền cho các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu một cách dễ dàng. Một trong những tính năng chính của nó là khả năng kết xuất hình dạng, có thể cực kỳ hữu ích khi xử lý các tài liệu phức tạp. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn từng bước trong quy trình kết xuất hình dạng trong Aspose.Words for Java.
 
@@ -108,15 +101,3 @@ Chắc chắn rồi! Bạn có thể truy cập bản dùng thử miễn phí c�
 Đối với bất kỳ câu hỏi hoặc hỗ trợ nào, hãy truy cập [Diễn đàn Aspose.Words cho Java](https://forum.aspose.com/).
 
 Bây giờ bạn đã thành thạo việc kết xuất hình dạng bằng Aspose.Words for Java, bạn đã sẵn sàng khai thác toàn bộ tiềm năng của API đa năng này trong các dự án xử lý tài liệu của mình. Chúc bạn lập trình vui vẻ!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

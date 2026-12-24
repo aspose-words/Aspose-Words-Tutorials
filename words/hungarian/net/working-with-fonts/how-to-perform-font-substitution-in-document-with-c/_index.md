@@ -37,10 +37,6 @@ title: Hogyan hajtsunk végre betűtípus-helyettesítést egy dokumentumban C#�
 url: /hu/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus helyettesítés dokumentumban – teljes C# útmutató
 
 Ha **font substitution in document**-ra van szüksége a régi kínai fájlok helyes megjelenítéséhez, ez az útmutató pontosan megmutatja, hogyan kell ezt megtenni. A megfelelő szövegkódolás beállításával és egy elavult betűtípus modernra cserélésével garantálja, hogy a végső DOCX a kívánt módon jelenjen meg.
@@ -234,8 +230,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Betűtípus helyettesítési figyelmeztetések naplózása – Teljes Aspose.Words útmutató](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Betöltés kódolással Word dokumentumban](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

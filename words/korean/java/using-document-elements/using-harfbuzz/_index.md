@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 HarfBuzz 사용하기
-
 
 Aspose.Words for Java는 개발자가 Java 애플리케이션에서 Word 문서를 작업할 수 있도록 지원하는 강력한 API입니다. 텍스트 변형을 포함하여 Word 문서를 조작하고 생성하는 다양한 기능을 제공합니다. 이 단계별 튜토리얼에서는 Aspose.Words for Java에서 HarfBuzz를 사용하여 텍스트 변형을 수행하는 방법을 살펴보겠습니다.
 
@@ -99,14 +92,3 @@ HarfBuzz는 텍스트 모양을 지원하는 Aspose 제품과 함께 사용하�
 Aspose.Words for Java에 대한 자세한 설명서와 리소스는 다음에서 찾을 수 있습니다. [Aspose.Words API 문서](https://reference.aspose.com/words/java/).
 
 이제 Aspose.Words for Java에서 HarfBuzz를 사용하는 방법을 완전히 이해하셨으니, 고급 텍스트 셰이핑 기능을 Java 애플리케이션에 통합할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

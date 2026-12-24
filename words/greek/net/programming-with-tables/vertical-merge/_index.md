@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κάθετη συγχώνευση
 
 ## Εισαγωγή
@@ -124,14 +118,3 @@ doc.Save(dataDir + "WorkingWithTables.VerticalMerge.docx");
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Words για .NET για να χειριστώ υπάρχοντα έγγραφα του Word;
 Απολύτως! Το Aspose.Words για .NET σάς επιτρέπει να δημιουργείτε, να τροποποιείτε και να διαχειρίζεστε υπάρχοντα έγγραφα Word με ευκολία.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

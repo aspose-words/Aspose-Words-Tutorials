@@ -34,10 +34,6 @@ title: Pythonで形状タグ付け付きのWordをPDFとして保存する方法
 url: /ja/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで形状タグ付け付きでWordをPDFとして保存する方法
 
 WordをPDFとして保存し、すべての図形を正確な位置に保ちたい場合は、このガイドでAspose.Words for Pythonを使用した信頼できる方法をご紹介します。また、**形状のエクスポート方法**と**形状にタグを付ける方法**も学び、変換時にフローティングオブジェクトがインライン要素になるようにします。
@@ -212,8 +208,3 @@ if __name__ == "__main__":
 - [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [How to save Word as PDF with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

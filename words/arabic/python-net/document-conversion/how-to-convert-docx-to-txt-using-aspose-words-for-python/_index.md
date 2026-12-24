@@ -55,10 +55,6 @@ title: كيفية تحويل ملف docx إلى txt باستخدام Aspose.Word
 url: /ar/python/document-conversion/how-to-convert-docx-to-txt-using-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل docx إلى txt باستخدام Aspose.Words للبايثون
 
 إذا كنت بحاجة إلى **كيفية تحويل docx إلى txt**، فإن هذا الدليل يوضح لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعرف على كيفية تحميل ملف Word، ضبط خيارات النص العادي، وتصدير أي معادلات مضمّنة كترميز LaTeX. نفس النهج يتيح لك أيضًا **تحويل مستند Word إلى نص عادي** في استدعاء واحد، بحيث يمكنك دمجه في وظائف الدُفعات أو الخدمات الويب.
@@ -219,8 +215,3 @@ for file in pathlib.Path("batch_input").glob("*.docx"):
 - [How to convert docx to txt in Python with Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
 - [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

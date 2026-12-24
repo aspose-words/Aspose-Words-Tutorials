@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument Word - Jak odstranit obsah
 
 Kurz Odebrání obsahu z dokumentu vás krok za krokem provede pochopením, jak pomocí knihovny Aspose.Words odstranit konkrétní obsah, jako je text, obrázky nebo tabulky, z dokumentu Word. Naučíte se, jak používat funkce vyhledávání a mazání v knihovně Aspose.Words ke zjednodušení procesu manipulace s dokumenty a zlepšení automatizace vašich úkolů.
@@ -29,13 +23,3 @@ Ať už potřebujete manipulovat s dokumenty Word, vytvářet je, převádět ne
 | [Odstranění zápatí v dokumentu Word](./remove-footers/) | Naučte se, jak odstranit zápatí z dokumentů Wordu pomocí Aspose.Words pro .NET s tímto komplexním podrobným návodem. |
 | [Odebrat obsah v dokumentu Word](./remove-table-of-contents/) | Naučte se, jak odstranit obsah v dokumentu Word pomocí Aspose.Words pro .NET. |
 | [Jak volat LLM v C# – Kompletní průvodce s lokálním modelem](./how-to-call-llm-in-c-complete-guide-with-local-model/) | Naučte se, jak v C# volat velké jazykové modely pomocí lokálního modelu – krok za krokem s ukázkovým kódem. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

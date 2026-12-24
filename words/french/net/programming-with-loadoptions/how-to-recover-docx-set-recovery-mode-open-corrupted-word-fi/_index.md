@@ -25,10 +25,6 @@ title: Comment récupérer un docx – activer le mode récupération et ouvrir 
 url: /fr/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment récupérer un docx – Guide complet pour les développeurs .NET
 
 Vous êtes‑vous déjà demandé **comment récupérer un docx** qui refuse de s'ouvrir ? Peut‑être avez‑vous reçu le rapport d’un client, l’avez ouvert, et *boom* – Word affiche une erreur « le fichier est corrompu ». C’est frustrant, surtout lorsque le document contient des heures de travail.  
@@ -181,8 +177,3 @@ Vous disposez maintenant d’une recette autonome, prête pour la production, po
 * Plongez dans le `DocumentVisitor` d’Aspose.Words pour nettoyer programmétiquement les artefacts résiduels après la récupération.
 
 Des questions ou un fichier récalcitrant qui ne s’ouvre toujours pas ? Laissez un commentaire ci‑dessous, et nous résoudrons le problème ensemble. Bon codage, et que vos documents restent toujours récupérables !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 将文档另存为 TXT – 使用 Aspose.Words 将 Word 数学公式导�
 url: /zh/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文档保存为 TXT – 使用 Aspose.Words 将 Word 数学导出为 LaTeX
 
 是否曾经需要 **save document as txt**，却担心 Office Math 公式会变成乱码？你并不孤单。许多开发者在尝试 *convert Word to txt* 并保持公式可读时都会碰壁。好消息是？使用 Aspose.Words for Python，你可以将这些公式导出为干净的 LaTeX，使生成的文本文件既对人友好，又可用于后续处理。
@@ -195,8 +191,3 @@ if __name__ == "__main__":
 ![将 Word 文档保存为带 LaTeX 数学导出的 TXT 文件](https://example.com/images/save-doc-txt-latex.png "显示转换后 output.txt 文件中包含 LaTeX 公式的图示 – save document as txt")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /nl/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een kolomdiagram maken met Aspose.Words voor Java
 
 In deze tutorial **create column chart** visualisaties direct in Word / DOCX‑bestanden met Aspose.Words voor Java. We lopen door het maken van verschillende diagramtypen, het toevoegen van meerdere series, het opmaken van diagramdataclabels, het wijzigen van het as‑type, en zelfs het verbergen van een diagramas wanneer je een schonere weergave nodig hebt. Aan het einde heb je een solide, productie‑klare aanpak voor het insluiten van rijke diagrammen in je documenten.
@@ -179,11 +173,3 @@ We hebben alles behandeld wat je nodig hebt om **create column chart** visualisa
 **Last Updated:** 2025-12-13  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: 如何使用 Aspose.Words for Python 将 DOCX 文件保存为 Markdown
 url: /zh/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Python 将 DOCX 文件保存为 Markdown
 
 如果您需要 **how to save markdown** 从 Word 文档中提取，本教程展示了使用 Aspose.Words for Python 的完整步骤。无论您是在构建 static‑site generator、准备文档，还是为知识库提取内容，都可以将 docx 转换为 markdown，保留公式，并通过几行代码控制输出。
@@ -194,8 +190,3 @@ Markdown 的样式功能有限。Aspose.Words 会自动映射标题、粗体、�
 - [How to convert docx to markdown with Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [How to save Word as markdown and preserve equations with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

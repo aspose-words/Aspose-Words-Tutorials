@@ -32,10 +32,6 @@ title: Maak een leeg Word-document en voeg een rechthoekvorm toe
 url: /nl/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word‑document en voeg een rechthoekvorm toe
 
 Als je een **leeg Word‑document wilt maken**, laat deze gids je zien hoe je dat doet met Aspose.Words for .NET. Je leert ook **hoe je een vorm kunt invoegen**—specifiek een rechthoek—en **een vorm verbergen in Word** zodat deze de lay-out niet beïnvloedt.
@@ -196,8 +192,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Word‑document maken – Hoe een rechthoekvorm en schaduw toe te voegen](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Groepvorm maken in Word‑document met Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Leeg Word‑document maken met een verborgen ellipsvorm – volledige C#‑gids](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

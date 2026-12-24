@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aralıklar Word Belgesindeki Metni Sil
 
 ## giriiş
@@ -110,14 +104,3 @@ Metni sildikten sonra belgeyi kaydetmediyseniz, silinen metni geri yüklemek iç
 ### Birden fazla bölümden aynı anda metin silebilir miyim?
 
 Evet, birden fazla bölümde dolaşabilir ve `Range.Delete` Her bölümden metni silme yöntemi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

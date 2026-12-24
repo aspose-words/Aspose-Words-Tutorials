@@ -24,10 +24,6 @@ title: Převod Wordu na Markdown – Kompletní průvodce s extrakcí obrázků
 url: /cs/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Wordu do Markdown – Kompletní průvodce s extrakcí obrázků
 
 Už jste někdy potřebovali **převést Word do markdown**, ale báli jste se, že se obrázky ztratí? Nejste sami. Mnoho vývojářů narazí na tento problém při migraci dokumentace nebo statických stránek a chybějící obrázky celý proces zkazí.  
@@ -248,8 +244,3 @@ Probrali jsme vše, co potřebujete k **převodu Wordu do markdown**, **extrakci
 - **Vlastní stylování markdownu:** Upravit `MarkdownSaveOptions` (např. `ExportHeadersAsHtml`) tak, aby vyhovovalo vašemu generátoru statických stránek.  
 
 Experimentujte, a pokud narazíte na problémy, zanechte komentář níže. Šťastné kódování a užijte si plynulý most mezi Wordem a markdownem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

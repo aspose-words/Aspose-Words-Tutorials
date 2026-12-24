@@ -83,10 +83,6 @@ title: إنشاء مستند Word برمجيًا وتجميع الأشكال ف�
 url: /ar/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word برمجياً وتجميع الأشكال في C#
 
 إذا كنت بحاجة إلى **create word document programmatically**، يوضح لك هذا الدليل كيفية بناء ملف DOCX باستخدام Aspose.Words و **group multiple shapes word** معًا. سنغطي أيضًا **add rectangle to word** و **how to create group shape** التي تحتوي على كل من المستطيل والبيضة، بالإضافة إلى StructuredDocumentTag نصي بسيط لإدخال المستخدم.
@@ -246,8 +242,3 @@ doc.Save("GroupAndSDT.pdf", SaveFormat.Pdf);
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشروعاتك.
 
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

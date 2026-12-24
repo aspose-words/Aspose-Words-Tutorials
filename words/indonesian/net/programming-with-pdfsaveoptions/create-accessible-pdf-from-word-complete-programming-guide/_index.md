@@ -59,10 +59,6 @@ title: Buat PDF yang Aksesibel dari Word – Panduan Pemrograman Lengkap
 url: /id/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF Aksesibel dari Word – Panduan Pemrograman Lengkap
 
 Pernahkah Anda perlu **membuat PDF aksesibel** langsung dari dokumen Word tetapi tidak yakin pengaturan mana yang harus diubah? Anda tidak sendirian—banyak pengembang menemui kendala ketika mereka menemukan bahwa pemanggilan sederhana `doc.Save()` tidak secara otomatis menyematkan informasi aksesibilitas yang diperlukan untuk kepatuhan PDF/UA‑2.  
@@ -286,13 +282,7 @@ Ada pertanyaan atau mengalami kendala? Tinggalkan komentar di bawah, dan mari ki
 
 ![Contoh membuat PDF aksesibel](https://example.com/images/create-accessible-pdf.png "Contoh membuat PDF aksesibel")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Membuat PDF Aksesibel dari Word – Panduan Lengkap](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Membuat PDF Aksesibel – Panduan Langkah‑per‑Langkah untuk Kepatuhan PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

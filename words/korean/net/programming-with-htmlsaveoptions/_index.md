@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Htmlsaveoptions를 사용한 단어 처리
 
 Aspose.Words for .NET은 .NET 애플리케이션에서 Word 문서를 조작하고 생성하는 강력한 라이브러리입니다. Aspose.Words for .NET 참조 사이트의 튜토리얼은 이 라이브러리를 완벽하게 활용하고 그 기능을 최대한 활용하고자 하는 개발자에게 유용한 자료를 제공합니다.
@@ -33,14 +27,3 @@ Aspose.Words for .NET은 .NET 애플리케이션에서 Word 문서를 조작하�
 | [MHTML 리소스에 대한 CID URL 내보내기](./export-cid-urls-for-mhtml-resources/) | 이 단계별 튜토리얼에서는 Aspose.Words for .NET을 사용하여 MHTML 리소스의 Cid URL을 내보내는 방법을 알아봅니다. 모든 수준의 개발자에게 적합합니다. |
 | [글꼴 이름 확인](./resolve-font-names/) Aspose.Words for .NET을 사용하여 Word 문서에서 HTML로 변환할 때 글꼴 이름을 확인하는 방법을 알아보세요. 자세한 설명이 포함된 단계별 가이드입니다. |
 | [텍스트 입력 양식 필드를 텍스트로 내보내기](./export-text-input-form-field-as-text/) | 이 포괄적인 단계별 가이드를 통해 Aspose.Words for .NET을 사용하여 텍스트 입력 양식 필드를 일반 텍스트로 내보내는 방법을 알아보세요. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

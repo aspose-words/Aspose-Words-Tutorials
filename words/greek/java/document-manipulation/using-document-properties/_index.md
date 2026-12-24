@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση ιδιοτήτων εγγράφου στο Aspose.Words για Java
-
 
 ## Εισαγωγή στις Ιδιότητες Εγγράφου
 
@@ -171,14 +164,3 @@ public void useControlCharacters()
 ### Πώς μπορώ να μετατρέψω διαφορετικές μονάδες μέτρησης στο Aspose.Words για Java;
 
 Μπορείτε να μετατρέψετε μεταξύ διαφορετικών μονάδων μέτρησης στο Aspose.Words για Java χρησιμοποιώντας το `ConvertUtil` κλάση. Παρέχει μεθόδους για τη μετατροπή μονάδων όπως ίντσες σε σημεία, σημεία σε εκατοστά και άλλα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

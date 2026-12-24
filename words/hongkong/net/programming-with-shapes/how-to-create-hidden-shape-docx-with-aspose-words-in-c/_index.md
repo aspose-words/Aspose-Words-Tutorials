@@ -33,10 +33,6 @@ title: 如何在 C# 中使用 Aspose.Words 建立隱藏形狀的 docx
 url: /zh-hant/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Words 建立隱藏形狀的 docx
 
 如果您需要以程式方式 **建立隱藏形狀的 docx** 檔案，本教學將示範使用 Aspose.Words for .NET 的完整步驟。您將會看到如何 **設定形狀填色** 讓形狀在編輯時可見，然後 **在 Word 文件中隱藏形狀**，使最終使用者除非開啟「顯示隱藏物件」功能，否則不會看到它。
@@ -164,8 +160,3 @@ class Program
 
 - [使用 Aspose.Words 在 Word 中建立矩形形狀 – 步驟指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [使用 Aspose.Words for .NET 在 Word 文件中建立群組形狀](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: JavaのWord文書で長方形シェイプを作成する – 完全ステ
 url: /ja/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Word ドキュメントで矩形シェイプを作成 – 完全ステップバイステップガイド
 
 Java Word ドキュメントで **create rectangle shape** を作成したいと思ったことはありますか？しかし、どこから始めればよいか分からないことも多いでしょう。プログラムでレポートや請求書を生成する際、多くの開発者がこの壁にぶつかります。このチュートリアルでは、**create rectangle shape** の作成方法、洗練された影の適用方法、そして影の距離を微調整してプロフェッショナルな仕上がりにする手順を詳しく解説します。
@@ -232,8 +228,3 @@ Aspose.Words はシェイプごとに単一の影しかサポートしていま�
 - [Create Word Document Java – 影効果付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java の DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java でバーコード生成付き Word から PDF を作成](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

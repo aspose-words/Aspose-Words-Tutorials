@@ -57,10 +57,6 @@ title: บันทึก Word เป็น PDF – สร้าง PDF/A‑2U �
 url: /th/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น PDF – สร้าง PDF/A‑2U ที่เข้าถึงได้ด้วย Aspose.Words
 
 เคยต้องการ **save Word as PDF** แต่ยังต้องการรับประกันว่าไฟล์ที่ได้ตรงตามมาตรฐานการเข้าถึงหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อพบว่า PDF ธรรมดาไม่เพียงพอสำหรับโปรแกรมอ่านหน้าจอหรือการเก็บรักษาทางกฎหมาย  
@@ -232,8 +228,3 @@ if __name__ == "__main__":
 
 - [บันทึก Word เป็น PDF ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [สร้าง Accessible PDF จาก Word – คู่มือฉบับสมบูรณ์](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

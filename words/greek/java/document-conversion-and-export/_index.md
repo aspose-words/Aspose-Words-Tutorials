@@ -11,12 +11,6 @@ url: /el/java/document-conversion-and-export/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Υδατογράφημα – Μετατροπή και Εξαγωγή Εγγράφων
 
 Αν ψάχνετε για **how to add watermark** ενώ αξιοποιείτε πλήρως το Aspose.Words for Java για μετατροπή και εξαγωγή εγγράφων, βρίσκεστε στο σωστό μέρος. Σε αυτό το άρθρο, θα σας προσφέρουμε μια λεπτομερή λίστα εκπαιδευτικών σεμιναρίων για να κατακτήσετε αυτό το ισχυρό API, καθώς και συμβουλές για τη μετατροπή DOCX σε PDF, τη δημιουργία ετικετών barcode και τη μορφοποίηση πινάκων.
@@ -138,11 +132,3 @@ weight: 22
 
 ### [Πώς να αποθηκεύσετε markdown ως docx χρησιμοποιώντας Java](./how-to-save-markdown-as-docx-using-java/)
 Μάθετε πώς να αποθηκεύετε markdown ως docx με τη Java. Αυτός ο οδηγός βήμα‑βήμα σας δείχνει πώς να μετατρέψετε markdown σε Word, να εξάγετε markdown σε docx και να διατηρήσετε τη μορφοποίηση ανέπαφη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

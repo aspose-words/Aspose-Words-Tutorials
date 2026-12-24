@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Kolom Formulir di Aspose.Words untuk Java
-
 
 Di era digital saat ini, otomatisasi dan manipulasi dokumen merupakan aspek penting dalam pengembangan perangkat lunak. Aspose.Words untuk Java menyediakan solusi yang tangguh untuk bekerja dengan dokumen Word secara terprogram. Dalam tutorial ini, kami akan memandu Anda melalui proses penggunaan kolom formulir di Aspose.Words untuk Java. Kolom formulir sangat penting untuk membuat dokumen interaktif tempat pengguna dapat memasukkan data atau membuat pilihan.
 
@@ -106,15 +99,3 @@ Aspose.Words untuk Java menyederhanakan pekerjaan dengan kolom formulir di dokum
    Untuk dukungan dan bantuan, kunjungi [Forum Aspose.Words](https://forum.aspose.com/).
 
 Mulailah dengan Aspose.Words untuk Java dan manfaatkan potensi untuk membuat dokumen Word yang dinamis dan interaktif. Selamat membuat kode!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

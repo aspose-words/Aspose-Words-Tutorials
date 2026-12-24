@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover restrição somente leitura
 
 ## Introdução
@@ -122,14 +116,3 @@ Sim, você pode percorrer vários documentos e aplicar o mesmo método a cada um
 ### E se o documento estiver protegido por senha e eu não souber a senha?
 
 Infelizmente, você precisa saber a senha para remover quaisquer restrições. Sem a senha, você não poderá modificar as configurações de proteção.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

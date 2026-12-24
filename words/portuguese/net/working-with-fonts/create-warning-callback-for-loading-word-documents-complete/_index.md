@@ -21,10 +21,6 @@ title: Criar callback de aviso para carregamento de documentos Word – Guia Com
 url: /pt/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar callback de aviso – Carregar documento Word e detectar fontes ausentes
 
 Já precisou **criar um callback de aviso** ao carregar um documento Word e se perguntou por que algumas fontes simplesmente desaparecem? Você não está sozinho. Em muitas aplicações corporativas, fontes ausentes causam desastres de layout, e sem um callback adequado você pode nem perceber o problema.  
@@ -260,8 +256,3 @@ Tem perguntas sobre um caso extremo específico — como lidar com recursos Open
 ---
 
 ![Criar callback de aviso diagrama](https://example.com/images/create-warning-callback.png "Criar callback de aviso diagrama")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

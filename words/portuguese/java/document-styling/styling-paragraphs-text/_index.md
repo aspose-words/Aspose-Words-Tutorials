@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estilizando parágrafos e texto em documentos
 
 ## Introdução
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // Margem inferior em pontos
 Neste guia completo, exploramos os poderosos recursos do Aspose.Words para Java para estilizar parágrafos e texto em documentos. Você aprendeu a criar, formatar e aprimorar seus documentos programaticamente, desde a manipulação básica de texto até recursos avançados. O Aspose.Words para Java capacita desenvolvedores a automatizar tarefas de formatação de documentos com eficiência. Continue praticando e experimentando diferentes recursos para se tornar proficiente em estilização de documentos com o Aspose.Words para Java.
 
 Agora que você já tem uma sólida compreensão de como estilizar parágrafos e texto em documentos usando o Aspose.Words para Java, está pronto para criar documentos com uma formatação impecável, adaptados às suas necessidades específicas. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: إنشاء مستند Word برمجيًا، تجميع الأشكال ف�
 url: /ar/java/images-shapes/create-word-document-programmatically-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word برمجياً، تجميع الأشكال في Java
 
 إذا كنت بحاجة إلى **إنشاء مستند Word برمجياً**، فإن هذا الدليل يشرح لك حلًا كاملاً. ستتعرف على كيفية **تجميع الأشكال في Word**، وإدراج مستطيل، وتحديد حجمه، وإضافة أشكال أخرى—كل ذلك باستخدام Java ومكتبة Aspose.Words for Java.
@@ -187,8 +183,3 @@ public class GroupShapeExample {
 - [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [إنشاء شكل مستطيل في Word باستخدام Java – دليل كامل](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

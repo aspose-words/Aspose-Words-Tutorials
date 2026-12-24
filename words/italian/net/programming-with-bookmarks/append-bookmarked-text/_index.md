@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi testo aggiunto ai segnalibri nel documento Word
 
 ## Introduzione
@@ -130,14 +124,3 @@ Sì, puoi aggiungere il testo in qualsiasi posizione navigando fino al nodo desi
 
 ### Cosa succede se devo aggiungere del testo da un segnalibro a una nuova sezione?
 È possibile creare una nuova sezione nel documento di destinazione e aggiungervi il testo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

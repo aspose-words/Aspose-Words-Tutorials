@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة جدول في Word
 
-
 مايكروسوفت وورد أداة فعّالة لمعالجة النصوص، تُمكّن المستخدمين من إنشاء المستندات وتنسيقها بسهولة. تُعد الجداول ميزة أساسية في مستندات وورد، إذ تُمكّن المستخدمين من تنظيم البيانات وعرضها بطريقة منظمة. في هذا البرنامج التعليمي المُفصّل، سنرشدك خلال عملية إضافة الجداول في وورد باستخدام مكتبة Aspose.Words لجافا. Aspose.Words هي واجهة برمجة تطبيقات Java فعّالة تُوفّر وظائف مُتنوّعة لمعالجة المستندات، مما يجعلها خيارًا ممتازًا للمطورين. لنبدأ بهذا البرنامج التعليمي ونستكشف كيفية إضافة الجداول في وورد بكفاءة.
-
 
 ## الخطوة 1: إعداد بيئة التطوير
 
@@ -114,13 +106,3 @@ doc.save("output.docx");
 ### س5: ما مدى تكرار تحديث Aspose.Words؟
 
 يتلقى Aspose.Words تحديثات وتحسينات منتظمة لضمان التوافق مع أحدث إصدارات Microsoft Word وJava.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

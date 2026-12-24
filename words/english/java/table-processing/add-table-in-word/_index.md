@@ -7,18 +7,9 @@ weight: 10
 url: /java/table-processing/add-table-in-word/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Table In Word
 
-
 Microsoft Word is a powerful word processing tool that allows users to create and format documents with ease. Tables are a fundamental feature of Word documents, enabling users to organize and present data in a structured manner. In this step-by-step tutorial, we will guide you through the process of adding tables in Word using the Aspose.Words for Java library. Aspose.Words is a robust Java API that offers various functionalities for document processing, making it an excellent choice for developers. Let's get started with this tutorial and explore how to add tables in Word efficiently.
-
 
 ## Step 1: Set Up the Development Environment
 
@@ -115,13 +106,3 @@ Yes, Aspose.Words allows you to apply various formatting options to the table ce
 ### Q5: How often is Aspose.Words updated?
 
 Aspose.Words receives regular updates and improvements to ensure compatibility with the latest versions of Microsoft Word and Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

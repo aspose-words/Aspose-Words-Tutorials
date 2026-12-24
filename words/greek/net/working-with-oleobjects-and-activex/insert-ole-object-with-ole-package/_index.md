@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή αντικειμένου Ole στο Word με το πακέτο Ole
 
 ## Εισαγωγή
@@ -110,14 +104,3 @@ doc.Save(dataDir + "WorkingWithOleObjectsAndActiveX.InsertOleObjectWithOlePackag
 
 ### Μπορώ να επεξεργαστώ το ενσωματωμένο αντικείμενο OLE μέσα στο έγγραφο του Word;
 Όχι, δεν μπορείτε να επεξεργαστείτε το αντικείμενο OLE απευθείας μέσα στο Word. Πρέπει να το ανοίξετε στην εγγενή εφαρμογή του.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste documenteigenschappen toevoegen
 
 ## Invoering
@@ -141,15 +135,3 @@ Ja, u kunt aangepaste eigenschappen eenvoudig bewerken of verwijderen met vergel
 
 ### Kunnen aangepaste eigenschappen worden gebruikt voor het filteren van documenten?
 Absoluut! Aangepaste eigenschappen zijn uitstekend voor het categoriseren en filteren van documenten op basis van specifieke metagegevens.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

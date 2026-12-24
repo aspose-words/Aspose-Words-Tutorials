@@ -44,10 +44,6 @@ title: C# में सारांश रिपोर्ट बनाएं –
 url: /hi/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में सारांश रिपोर्ट बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **Word** दस्तावेज़ों को स्वचालित रूप से बिना हाथ से पैराग्राफ कॉपी‑पेस्ट किए सारांशित करने के बारे में सोचा है? आप अकेले नहीं हैं। चाहे आपको लंबी रिपोर्ट के लिए त्वरित ब्रीफ़िंग चाहिए या डैशबोर्ड को संक्षिप्त अंतर्दृष्टियों से भरना हो, प्रोग्रामेटिक रूप से **summary report बनाना** घंटों का मैन्युअल काम बचा सकता है।
@@ -324,8 +320,3 @@ namespace SummaryReportDemo
 
 - [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

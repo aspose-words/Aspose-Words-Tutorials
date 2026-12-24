@@ -5,9 +5,7 @@
 "url": "/th/python-net/annotations-comments/aspose-words-python-comments-replies/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # วิธีการใช้ความคิดเห็นและการตอบกลับในเอกสาร Word โดยใช้ Aspose.Words สำหรับ Python
 
 ## การแนะนำ
@@ -244,7 +242,3 @@ Aspose.Words สำหรับ Python สามารถผสานรวม�
 3. **ความร่วมมือทางวิชาการ**:อำนวยความสะดวกในการตอบรับระหว่างผู้เขียนและผู้ตรวจสอบในเอกสารวิชาการ
 
 คู่มือที่ครอบคลุมนี้ควรช่วยให้คุณใช้การจัดการความคิดเห็นและตอบกลับในเอกสาร Word ของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Words สำหรับ Python
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

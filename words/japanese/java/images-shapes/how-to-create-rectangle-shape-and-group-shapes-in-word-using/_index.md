@@ -55,10 +55,6 @@ title: C# を使用して Word で矩形の図形を作成し、図形をグル�
 url: /ja/java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して Word で長方形シェイプを作成し、シェイプをグループ化する方法
 
 Word 文書で **長方形シェイプを作成** する必要がある場合、このチュートリアルでは完全な実行可能ソリューションを示します。シェイプのサイズ設定、位置設定、そしてシェイプを Word でグループ化して単一のオブジェクトとして動作させる方法が分かります。
@@ -242,8 +238,3 @@ Feel free to experiment with different sizes, positions, and additional shape ty
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose.Words for .NET を使用して Word 文書にグループシェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

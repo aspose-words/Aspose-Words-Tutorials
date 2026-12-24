@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォントフォルダを設定する
 
 ## 導入
@@ -111,14 +105,3 @@ Aspose.Words は、DOCX、DOC、PDF、TXT、HTML など、幅広いファイル�
 ### Aspose.Words の一時ライセンスを取得するにはどうすればよいですか?
 
 あなたは [一時ライセンス](https://purchase.aspose.com/temporary-license/) Aspose.Words の全機能を試すには、Aspose Web サイトからダウンロードしてください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

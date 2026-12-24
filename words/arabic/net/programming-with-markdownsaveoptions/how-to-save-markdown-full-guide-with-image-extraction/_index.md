@@ -22,10 +22,6 @@ title: كيفية حفظ ملفات ماركداون – دليل كامل مع 
 url: /ar/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ Markdown – دليل C# الكامل
 
 هل تساءلت يومًا **how to save markdown** مع الحفاظ على جميع الصور المضمنة سليمة؟ لست الوحيد. يواجه العديد من المطورين مشكلة عندما تقوم مكتبتهم بوضع الصور في مجلد عشوائي أو، والأسوأ، تتركها تمامًا. الخبر السار؟ ببضع أسطر من C# و Aspose.Words يمكنك تصدير مستند إلى markdown، استخراج كل صورة، والتحكم بدقة في مكان حفظ كل ملف.
@@ -243,8 +239,3 @@ class Program
 --- 
 
 ![how to save markdown example](/assets/how-to-save-markdown.png "how to save markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

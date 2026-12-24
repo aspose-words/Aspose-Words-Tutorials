@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit pole pomocí nástroje Tvůrce polí
 
 ## Zavedení
@@ -125,14 +119,3 @@ Pole můžete aktualizovat pomocí `Update` metoda, jak je ukázáno v tutoriál
 
 ### Kde mohu získat podporu pro Aspose.Words?
 V případě jakýchkoli dotazů nebo potřeby podpory navštivte fórum podpory Aspose.Words. [zde](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

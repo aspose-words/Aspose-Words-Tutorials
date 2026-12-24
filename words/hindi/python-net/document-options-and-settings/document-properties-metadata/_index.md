@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ गुण और मेटाडेटा प्रबंधन
-
 
 ## दस्तावेज़ गुण और मेटाडेटा का परिचय
 
@@ -148,14 +141,3 @@ pip install aspose-words
 - अतिरिक्त संदर्भ के लिए कस्टम गुणों का उपयोग करें.
 - मेटाडेटा की नियमित समीक्षा करें और उसे अद्यतन करें.
 - मेटाडेटा में निहित संवेदनशील जानकारी की सुरक्षा करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

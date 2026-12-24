@@ -21,10 +21,6 @@ title: C#でDOCXをPDFに変換する – 完全ガイド
 url: /ja/net/basic-conversions/convert-docx-to-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で DOCX を PDF に変換する完全ガイド
 
 **DOCX を PDF に変換**したい場面で、組み込みオプションでは思い通りのレイアウトが得られないと感じたことはありませんか？ 多くのエンタープライズアプリでは、Word 文書を忠実な PDF に変換する作業が日常的です。特に、浮動形状（floating shapes）をインラインタグに変換する必要がある場合はそうです。
@@ -233,8 +229,3 @@ C# で **DOCX を PDF に変換**するシンプルかつ強力な手順を解�
 パスワード保護されたファイルの **convert word to pdf c#** やカスタムフォント埋め込みなど、他の変換シナリオに興味がある場合は Aspose.Words の公式ドキュメントや本シリーズの次回チュートリアルをご覧ください。`PdfSaveOptions` のさまざまな値を試すことで、ライブラリの柔軟性を実感できるはずです。
 
 エッジケースに関する質問や、発見した便利なテクニックがあればぜひコメントで共有してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

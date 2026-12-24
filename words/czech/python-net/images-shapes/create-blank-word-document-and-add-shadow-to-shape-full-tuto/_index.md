@@ -58,10 +58,6 @@ title: Vytvořte prázdný dokument Word a přidejte stín k tvaru – kompletn�
 url: /cs/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte prázdný dokument Word a přidejte stín k tvaru – Kompletní tutoriál
 
 Už jste někdy potřebovali **vytvořit prázdný dokument Word** a pak nechat tvar vyniknout jemným stínem? Nejste v tom sami. V mnoha zprávách, letácích nebo interních nástěnkách může trochu hloubky proměnit plochý obdélník ve vizuální prvek, který přitahuje pozornost.  
@@ -249,8 +245,3 @@ Máte vlastní úpravy? Zanechte komentář níže – sdílení reálných 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Vytvořte obdélníkový tvar ve Wordu s Aspose.Words – krok za krokem](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

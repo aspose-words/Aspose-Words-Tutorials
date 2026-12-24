@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onay Kutusu Türü İçerik Kontrolü
 
 ## giriiş
@@ -108,15 +102,3 @@ Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Aspose web s
 
 ### Sorun yaşarsam nereden destek alabilirim?
 Ziyaret edebilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/words/8) yardım için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

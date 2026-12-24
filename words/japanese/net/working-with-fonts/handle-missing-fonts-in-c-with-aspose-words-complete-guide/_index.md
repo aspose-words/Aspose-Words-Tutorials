@@ -21,10 +21,6 @@ title: Aspose.Words を使用した C# での欠落フォントの対処方法 �
 url: /ja/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で欠落フォントを処理する Aspose.Words – 完全ガイド
 
 C# で Word 文書を読み込む際に **欠落フォントを処理** する必要があり、出力が変になる理由が気になったことはありませんか？ あなただけではありません。ソースファイルがマシンにインストールされていないフォントを参照していると、Aspose.Words は黙って別のフォントに置き換えてしまい、レイアウトやブランドイメージが崩れることがあります。  
@@ -221,8 +217,3 @@ static void Main()
 ここからは **欠落フォントの埋め込み** (`FontSettings.SubstitutionSettings`) や **社内フォントサーバーからの自動ダウンロード** など、今回構築したパターンの自然な拡張を検討できます。
 
 **Aspose.Words フォント警告**、**C# LoadOptions**、または **欠落フォント付き文書の読み込み** についてさらに質問がありますか？ コメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

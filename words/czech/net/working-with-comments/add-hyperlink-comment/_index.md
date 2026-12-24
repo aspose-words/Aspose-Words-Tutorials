@@ -74,23 +74,11 @@ og_description: Naučte se vložit klikací odkaz do komentáře ve Wordu a pře
 og_image_alt: Průvodce ukazující, jak přidat komentář s klikacím hypertextovým odkazem do dokumentu Word a exportovat jej jako PDF anotaci pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte Hyperlink Comment a exportujte jako PDF anotaci pomocí Aspose.Words pro .NET
 V tomto tutoriálu uvidíte, jak vytvořit dokument Word, vložit komentář obsahující klikací hypertextový odkaz na externí webovou stránku, nastavit, aby se tento komentář zobrazoval jako anotace PDF, exportovat dokument do PDF a ověřit výsledný PDF soubor. Krok‑za‑krokem kód vám umožní přidat bohaté, na odkazy připravené komentáře a zachovat je při převodu do PDF, což usnadňuje sdílení interaktivních poznámek s čtenáři.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -130,12 +118,3 @@ A: Ano — každý `Comment`, který přidáte k odstavci, může obsahovat vl
 
 **Q: Jak ověřím, že hypertextový odkaz uvnitř komentáře skutečně funguje po vygenerování PDF?**  
 A: Otevřete vygenerované PDF, najděte anotaci komentáře (obvykle zobrazenou jako ikona poznámky), klikněte na ni pro zobrazení textu komentáře a poté klikněte na modrý podtržený odkaz; měl by otevřít cílovou URL v webovém prohlížeči.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

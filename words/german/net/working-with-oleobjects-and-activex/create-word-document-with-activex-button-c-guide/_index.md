@@ -67,10 +67,6 @@ title: Word-Dokument mit ActiveX-Schaltfläche erstellen – C#‑Leitfaden
 url: /de/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument mit ActiveX‑Button erstellen – Vollständige C#‑Anleitung
 
 Haben Sie sich jemals gefragt, wie man ein **Word‑Dokument** erstellt, das einen funktionierenden ActiveX‑Button enthält? Vielleicht automatisieren Sie einen Bericht und benötigen ein anklickbares „Genehmigen“-Steuerelement direkt in der Datei. In diesem Tutorial gehen wir genau darauf ein – wir verwenden Aspose.Words für .NET, um einen ActiveX‑Befehlsschalter hinzuzufügen, seine Größe festzulegen und ihn an die gewünschte Stelle einzufügen.  
@@ -259,8 +255,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

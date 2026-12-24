@@ -35,10 +35,6 @@ title: Word'de Dikdörtgen Çiz – Aspose ile Word'e Şekil Ekle
 url: /tr/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Word'de Şekil Ekleme Tam Kılavuzu
 
 Her seferinde UI'yi açmadan **draw rectangle word** belgeleri nasıl çizeceğinizi hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, Word dosyalarını anında oluşturmak zorunda ve en kolay yol, bir kütüphanenin ağır işi üstlenmesine izin vermektir. Bu öğreticide, Aspose.Words for .NET kullanarak **şekil ekleme**—özellikle bir dikdörtgen ve bir çizgi—nasıl ekleyeceğinizi tam olarak göstereceğiz ve *draw rectangle word* ifadesine odaklanarak asla kaybolmayacaksınız.
@@ -209,8 +205,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Aspose.Words ile Word'de dikdörtgen şekli oluşturma – Adım Adım Kılavuz](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Aspose.Words for .NET Kullanarak Word Belgelerine Şekil Ekleme](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

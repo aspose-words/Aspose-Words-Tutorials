@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 目次生成
 
 ## 導入
@@ -42,7 +36,6 @@ Word 文書に動的な目次を生成するには、次の手順に従います
 
 最初のステップは、新しいドキュメントを作成し、 `DocumentBuilder` それを操作するクラス。
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## ステップ2: 目次を挿入する
 
 それでは、ドキュメントの先頭に目次を挿入してみましょう。
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## ステップ3: 見出しを追加して目次を作成する
 
 TOC を入力するには、見出しスタイルを使用して段落を追加する必要があります。
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 TOC レベルを示すには、ネストされた見出しを含めます。
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 最新の見出しを表示するには、TOC フィールドを更新する必要があります。
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## ステップ6: ドキュメントを保存する
 
 最後に、ドキュメントを希望の形式で保存します。
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
 
 ### さらに詳しいドキュメントはどこで見つかりますか?
 チェックしてください [Aspose.Words for Java ドキュメント](https://reference.aspose.com/words/java/) さらなる例と詳細については、こちらをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo mật tài liệu bằng mật khẩu
 
-
 Mở khóa sức mạnh của Aspose.Words for Java để bảo mật tài liệu của bạn bằng mật khẩu. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn từng bước, cung cấp cho bạn mã nguồn và thông tin chuyên sâu của chuyên gia. Bảo vệ dữ liệu nhạy cảm của bạn một cách dễ dàng với Aspose.Words for Java.
-
 
 ## Giới thiệu
 
@@ -94,14 +86,3 @@ Có, bạn có thể tự động hóa quy trình áp dụng mật khẩu bằng
 Bảo mật tài liệu của bạn bằng mật khẩu là bước cơ bản trong bảo vệ dữ liệu. Aspose.Words for Java đơn giản hóa quy trình này, giúp các nhà phát triển có thể tiếp cận. Bằng cách làm theo hướng dẫn từng bước này và sử dụng mã nguồn được cung cấp, bạn có thể tự tin bảo mật các tài liệu có giá trị của mình.
 
 Giữ dữ liệu của bạn an toàn với Aspose.Words for Java và tăng cường bảo mật tài liệu của bạn ngay hôm nay.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

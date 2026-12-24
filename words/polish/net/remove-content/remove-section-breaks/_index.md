@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń podziały sekcji w dokumencie Word
 
 ## Wstęp
@@ -115,14 +109,3 @@ Oczywiście! Możesz utworzyć skrypt do iterowania po wielu dokumentach i zasto
 Generalnie nie. Jednak zawsze sprawdzaj swój dokument po modyfikacjach, aby upewnić się, że formatowanie pozostaje nienaruszone.
 
 ### Przykładowy kod źródłowy dla funkcji Usuń podziały sekcji przy użyciu Aspose.Words dla .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /ru/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # non breaking space java: Мастер управления управляющими символами с Aspose.Words для Java
 
 ## Введение
@@ -235,11 +229,3 @@ builder.write("Text at end of column 1." + ControlChar.COLUMN_BREAK + "Text at b
 **Последнее обновление:** 2026-01-14  
 **Тестировано с:** Aspose.Words 25.3 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

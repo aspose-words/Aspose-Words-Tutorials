@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить папку с изображениями
 
 ## Введение
@@ -121,15 +115,3 @@ using (MemoryStream stream = new MemoryStream())
 ### Где я могу найти больше примеров и документации по Aspose.Words?
 
 Подробную документацию и примеры вы можете найти на сайте [Сайт Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

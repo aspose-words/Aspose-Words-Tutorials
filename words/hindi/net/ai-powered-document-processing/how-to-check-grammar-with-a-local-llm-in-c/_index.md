@@ -22,10 +22,6 @@ title: C# में स्थानीय LLM के साथ व्याक�
 url: /hi/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में स्थानीय LLM के साथ व्याकरण कैसे जांचें
 
 क्या आपने कभी **व्याकरण जांच** को Word दस्तावेज़ में क्लाउड पर भेजे बिना करने के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स निजी‑होस्टेड मॉडल की गोपनीयता चाहते हैं जबकि AI‑संचालित सुझाव चाहते हैं। इस गाइड में हम कस्टम LLM को रजिस्टर करने, Aspose.Words को इसे उपयोग करने के लिए कॉन्फ़िगर करने, और अंत में **सुधारे गए** फ़ाइलों को **सेव** करने की प्रक्रिया को साधारण C# में दिखाएंगे।
@@ -191,8 +187,3 @@ Corrected file saved to: YOUR_DIRECTORY/checked.docx
 ---
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें—मैं सेट‑अप को फाइन‑ट्यून करने में मदद करने को तैयार हूँ।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

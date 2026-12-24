@@ -60,10 +60,6 @@ title: C#에서 빈 Word 문서를 만들고 레이더 차트를 추가하는 �
 url: /ko/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 빈 Word 문서를 만들고 레이더 차트 삽입하기
 
 **빈 Word 문서**를 만들고 레이더(방사형) 차트를 삽입해야 하는 경우, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 제공합니다. Aspose.Words .NET을 사용해 파일을 생성하고 차트를 삽입한 뒤 결과를 저장하는 과정을 몇 단계만에 확인할 수 있습니다.
@@ -260,17 +256,10 @@ class RadarChartDemo
 
 코드를 자유롭게 실험하고, 차트 크기를 조정하거나 샘플 데이터를 실제 비즈니스 지표로 교체해 보세요. 즐거운 코딩 되시길 바랍니다!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 아래 튜토리얼은 이번 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 돕습니다.
 
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

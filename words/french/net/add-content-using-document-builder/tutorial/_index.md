@@ -20,10 +20,6 @@ og_title: "convert docx to markdown – Export Word to Markdown"
 og_description: "convert docx to markdown with a complete C# guide. Export Word to markdown, save word as markdown, and control empty paragraph handling."
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convertir docx en markdown – Exporter Word en Markdown
 
 Vous avez déjà eu besoin de **convertir docx en markdown** mais vous n'étiez pas sûr de quel appel d'API fait réellement le travail ? Vous n'êtes pas le seul. La plupart des développeurs se heurtent à un mur lorsque la sortie contient des lignes vides parasites ou lorsque les paragraphes vides disparaissent complètement.  
@@ -158,8 +154,3 @@ Vous savez maintenant **comment convertir docx en markdown** en utilisant Aspose
 * Explorez le mot‑clé associé **how to convert docx** pour des scénarios plus avancés comme la conversion de grandes archives ou l'intégration avec des points de terminaison ASP.NET Core.
 
 Bon codage, et que votre markdown rende toujours exactement comme vous le souhaitez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

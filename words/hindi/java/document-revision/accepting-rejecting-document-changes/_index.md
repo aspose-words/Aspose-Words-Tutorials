@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ में परिवर्तन स्वीकार करना और अस्वीकार करना
-
 
 ## जावा के लिए Aspose.Words का परिचय
 
@@ -102,14 +95,3 @@ doc.save("document_with_accepted_changes.docx");
 ### मैं Aspose.Words for Java के लिए अधिक जानकारी और दस्तावेज़ कहां पा सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण और उदाहरणों के लिए, यहां जाएं [Aspose.Words for Java API संदर्भ](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

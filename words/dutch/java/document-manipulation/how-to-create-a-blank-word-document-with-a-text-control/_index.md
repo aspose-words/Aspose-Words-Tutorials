@@ -36,10 +36,6 @@ title: Hoe maak je een leeg Word‑document met een tekstbesturingselement
 url: /nl/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een leeg Word‑document met een tekstbesturingselement
 
 Als je **programmeer­matig een leeg Word‑document** moet maken, laat deze gids je precies zien hoe. Je ziet hoe je een plain‑text‑besturingselement toevoegt, placeholder‑tekst instelt en uiteindelijk **het docx‑bestand opslaat** op schijf.
@@ -202,8 +198,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

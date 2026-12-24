@@ -37,10 +37,6 @@ title: Crear documento Word en blanco en Java con Aspose.Words
 url: /es/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento de Word en blanco en Java con Aspose.Words
 
 Si necesita **crear un documento de Word en blanco** programáticamente, Aspose.Words para Java lo hace sencillo. Esta guía le muestra cómo crear un documento de Word en blanco, agregar un control de texto sin formato, **establecer texto de marcador de posición**, y finalmente **guardar el documento como docx** para procesamiento posterior.
@@ -184,16 +180,9 @@ El documento está en otro caso vacío, confirmando que ha creado con éxito **u
 
 ## Código fuente completo (ejecutable)
 
-
-
 ## ¿Qué debería aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
 - [Crear documento de Word en Java – Agregar forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cómo crear un archivo de texto plano con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

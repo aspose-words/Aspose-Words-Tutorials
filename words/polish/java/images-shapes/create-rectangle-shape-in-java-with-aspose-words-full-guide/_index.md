@@ -53,10 +53,6 @@ title: Utwórz prostokątny kształt w Javie przy użyciu Aspose.Words – Pełn
 url: /pl/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kształt prostokąta w Javie z Aspose.Words – Pełny przewodnik
 
 Zastanawiałeś się kiedyś, jak **utworzyć kształt prostokąta** w Javie bez walki z niskopoziomowymi interfejsami rysowania? Nie jesteś sam. Wielu programistów potrzebuje szybkiego, niezawodnego sposobu na wstawienie prostokąta do dokumentu Word, nadanie mu subtelnego cienia, dostosowanie przezroczystości i późniejsze udostępnienie wyniku jako PDF.
@@ -242,8 +238,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz dokument Word w Javie – Dodaj kształt prostokąta z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak zapisać dokument jako PDF przy użyciu Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

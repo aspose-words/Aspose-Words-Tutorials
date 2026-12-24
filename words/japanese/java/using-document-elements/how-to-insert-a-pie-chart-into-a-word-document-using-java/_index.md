@@ -49,10 +49,6 @@ title: Java を使用して Word 文書に円グラフを挿入する方法
 url: /ja/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して Word 文書に円グラフを挿入する方法
 
 Word ファイルに **円グラフを挿入する方法** が必要な場合、このガイドでは全工程を順を追って説明します。**Word で円グラフを作成する方法** を確認し、各スライスにパーセンテージを表示し、リーダーラインを追加して洗練された外観にする方法が分かります。
@@ -254,8 +250,3 @@ public class PieChartExample {
 - [Aspose.Words for Java を使用して縦棒グラフを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word 文書でチャート軸を非表示にする方法](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Aspose.Words for .NET を使用して Word に折れ線グラフを作成する方法](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

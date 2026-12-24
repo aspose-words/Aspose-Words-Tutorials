@@ -62,10 +62,6 @@ title: Aspose.Words ile DOCX'i PDF olarak kaydedin – Tam Adım Adım Kılavuz
 url: /tr/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile DOCX'yi PDF olarak kaydetme – Tam Adım‑Adım Kılavuz
 
 Yüzen şekillerinizin düzenini kaybetmeden **DOCX'yi PDF olarak kaydetmenin** nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler, yalnızca genel bir dönüştürücü çağırdıklarında yanlış konumlandırılmış grafiklerle sürekli mücadele ediyor. İyi haber şu ki, Aspose.Words size ince ayarlı kontrol sağlar, böylece PDF'niz orijinal Word dosyasıyla tam olarak aynı görünür.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve birbir
 - [Word'den LaTeX'i Dışa Aktarma: DOCX'i Markdown'a Dönüştürme ve PDF Olarak Kaydet](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Aspose.Words for Java ile Word'ü PDF'e Dönüştürme](/words/english/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java ile HTML'yi Yükleme ve DOCX Olarak Kaydetme](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

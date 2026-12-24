@@ -22,10 +22,6 @@ title: Tạo hình chữ nhật trong Word bằng C# – Hướng dẫn từng b
 url: /vi/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình chữ nhật trong Word bằng C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **tạo hình chữ nhật** trong một tệp Word nhưng không biết bắt đầu từ đâu? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn này khi lần đầu tiếp cận việc tạo tài liệu bằng mã. Tin tốt là chỉ với vài dòng C# bạn có thể chèn một hình chữ nhật, **thêm bóng cho hình**, và **áp dụng hiệu ứng bóng** mà không cần mở Word. Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình, từ **tạo tài liệu trống** mới đến **lưu tài liệu Word** cuối cùng lên đĩa.
@@ -197,8 +193,3 @@ Khi mở *shadowed_rectangle.docx* trong Microsoft Word, bạn sẽ thấy một
 Chúng ta vừa **tạo hình chữ nhật**, **thêm bóng cho hình**, và **áp dụng hiệu ứng bóng** trong một tệp Word bằng C#. Bằng cách làm theo năm bước ngắn gọn, bạn đã có một mẫu có thể tái sử dụng cho bất kỳ kịch bản tự động hoá tài liệu nào, và bạn biết cách **lưu tài liệu Word** một cách đáng tin cậy. Hãy thoải mái điều chỉnh kích thước, màu sắc, hoặc thậm chí thay hình chữ nhật bằng hình dạng khác—Aspose.Words làm cho mọi thứ trở nên đơn giản.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy cho nó một ngôi sao trên GitHub, hoặc chia sẻ các biến thể của bạn trong phần bình luận. Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn trông thật chuyên nghiệp như hình chữ nhật có bóng này!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

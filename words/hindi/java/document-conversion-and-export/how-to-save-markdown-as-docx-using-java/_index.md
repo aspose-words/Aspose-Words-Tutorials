@@ -36,10 +36,6 @@ title: जावा का उपयोग करके मार्कडाउ
 url: /hi/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके markdown को docx के रूप में सहेजें
 
 यदि आपको **markdown को docx के रूप में सहेजना** है, तो यह गाइड आपको जावा के साथ इसे कैसे करना है, ठीक‑ठीक दिखाता है। markdown को Word में बदलना रिपोर्ट, दस्तावेज़ीकरण, या ई‑बुक्स बनाते समय एक सामान्य आवश्यकता है, और नीचे दिए गए चरण आपको markdown को docx में निर्यात करने देते हैं जबकि अंडरलाइन फ़ॉर्मेटिंग और अन्य बुनियादी शैलियों को संरक्षित रखते हैं।
@@ -206,8 +202,3 @@ loadOptions.setPreserveFootnotes(true);
 - [Save Document as DOCX – Convert Markdown to Word with Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [How to save Markdown as DOCX using Java – complete guide](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
 - [Convert DOCX to Markdown with Aspose.Words for Java – Save DOCX as Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

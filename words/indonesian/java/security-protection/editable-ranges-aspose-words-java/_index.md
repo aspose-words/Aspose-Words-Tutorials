@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Rentang yang Dapat Diedit dalam Dokumen Hanya-Baca dengan Aspose.Words untuk Java
 
 Membuat rentang yang dapat diedit dalam dokumen yang hanya dapat dibaca adalah fitur hebat yang memungkinkan Anda melindungi informasi sensitif sekaligus mengizinkan pengguna atau grup tertentu untuk membuat perubahan. Tutorial ini akan memandu Anda dalam menerapkan dan mengelola rentang yang dapat diedit ini menggunakan Aspose.Words untuk Java, yang mencakup pembuatan, penyusunan, pembatasan hak pengeditan, dan penanganan pengecualian.
@@ -189,13 +182,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengelola rentang yang
 - Mendukung: [Forum Aspose](https://forum.aspose.com/c/words/10)
 
 Mulailah menerapkan rentang yang dapat diedit dalam dokumen Anda hari ini untuk menyederhanakan proses pengeditan bagi pengguna atau grup tertentu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية اكتشاف الخطوط في C# – استخدام رد ال
 url: /ar/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية اكتشاف الخطوط في C# – استخدام رد نداء (Callback) مع Aspose.Words
 
 هل احتجت يوماً إلى **كيفية اكتشاف الخطوط** في مستند Word برمجياً وتساءلت لماذا تبدو بعض الأحرف غريبة بعد التحويل؟ لست وحدك. في العديد من المشاريع الواقعية—مولدات الفواتير، مُصدِّري التقارير، أو خطوط معالجة الدُفعات—تؤدي الخطوط المفقودة إلى مشكلات تخطيط صامتة يصعب تتبعها.
@@ -316,8 +312,3 @@ No missing fonts detected.
 ## الخلاصة
 
 لقد استعرضنا **كيفية اكتشاف الخطوط** في مستند Word عبر ربط رد نداء تحذيري مخصص بـ Aspose.Words. هذه الطريقة خفيفة، ولا تتطلب سوى:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

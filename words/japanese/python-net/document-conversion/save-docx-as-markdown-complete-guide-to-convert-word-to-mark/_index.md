@@ -46,10 +46,6 @@ title: docx を markdown に保存 – Word を Markdown に変換する完全�
 url: /ja/python/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown として保存 – Word を Markdown に変換する完全ガイド
 
 Ever wondered **how to convert docx** files into clean, readable Markdown? Maybe you have a technical report riddled with Office Math equations and you need those formulas in LaTeX for a static site generator. **Save docx as markdown** is the answer, and with Aspose.Words for Python you can do it in just a few lines of code.
@@ -198,14 +194,8 @@ A: Aspose.Words はレイアウト保持に努めますが、非常に複雑な�
 
 ![Diagram showing the flow from a .docx file to a Markdown file with LaTeX equations – illustrating how to save docx as markdown](/images/save-docx-as-markdown-flow.png)
 
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

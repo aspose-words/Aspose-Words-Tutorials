@@ -71,23 +71,11 @@ og_description: Tanuld meg, hogyan állíts be egy egyedi diagramcímkét és sz
 og_image_alt: Útmutató, amely kódot mutat be a diagramcím frissítéséhez és a jelmagyarázat váltásához egy Word dokumentumban az Aspose.Words for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramcím frissítése és a jelmagyarázat láthatóságának váltása Word-ben az Aspose.Words for .NET használatával
 Ez az útmutató bemutatja, hogyan módosítható programozottan egy diagram egy Word dokumentumban az Aspose.Words for .NET segítségével. Megtanulod, hogyan szúrj be egy oszlopdiagramot, cseréld le a címét a felhasználó által megadott szövegre, és a felhasználói beállítások alapján szabályozd a jelmagyarázat láthatóságát és átfedését. Ezek a lépések lehetővé teszik, hogy a diagram megjelenését dinamikusan testre szabjad manuális szerkesztés nélkül.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: Igen — az `InsertChart` egy `Shape`‑t ad vissza, amelynek diagramot kel
 
 **Q: Elhelyezhetem a jelmagyarázatot a jobb oldal helyett máshová?**  
 A: Természetesen; rendelj bármely értéket a `LegendPosition` enum‑ból (pl. `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) a `chartLegend.Position`‑hoz, hogy a jelmagyarázatot a szükséges helyre helyezd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

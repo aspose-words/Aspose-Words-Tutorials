@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uitlijnen op raster in Word-document
 
 ## Invoering
@@ -146,14 +140,3 @@ Nee, het inschakelen van Snap to Grid heeft geen grote invloed op de documentpre
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 Bezoek de [documentatie](https://reference.aspose.com/words/net/) voor gedetailleerde informatie en voorbeelden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Dessiner un rectangle dans un PDF avec Aspose.Words pour Python
 url: /fr/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dessiner un rectangle dans un PDF avec Aspose.Words pour Python
 
 Si vous devez **dessiner un rectangle dans un PDF** en travaillant avec Python, ce guide vous fournit une solution complète, prête à l'emploi. Vous verrez exactement comment **ajouter une ombre à une forme**, configurer cette ombre, et enfin **enregistrer le document au format PDF** pour la distribution ou l'archivage.
@@ -207,8 +203,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Optimiser les signets PDF avec Aspose.Words pour Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimiser le chargement PDF Python Aspose Words Ignorer les images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Manipulation PDF Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

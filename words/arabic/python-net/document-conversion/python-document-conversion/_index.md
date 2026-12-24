@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل مستندات بايثون - الدليل الكامل
-
 
 ## مقدمة
 
@@ -256,14 +249,3 @@ Aspose.Words for Python متوافق مع إصداري Python 2.7 وPython 3.x. 
 ### كيف يمكنني التعامل مع مستندات Word كبيرة الحجم أثناء التحويل؟
 
 صُمم Aspose.Words لـ Python للتعامل بكفاءة مع مستندات Word كبيرة الحجم. يُمكّن المطورون من تحسين استخدام الذاكرة والأداء أثناء معالجة الملفات الضخمة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Set Button Size in Word with Java – Complete Aspose.Words Guide
 url: /java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Button Size in Word with Java – Complete Aspose.Words Guide
 
 Ever wondered how to **set button size** inside a Word file without opening the UI? You're not the only one. When you need to generate a form‑filled document on the fly—say, an onboarding packet with a “Submit” button—doing it programmatically saves hours of manual work.
@@ -224,17 +220,10 @@ What’s next? Try embedding the button inside a table cell, or attach a VBA mac
 
 If you hit any snags, drop a comment below. Happy coding, and enjoy the power of automated Word document creation!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

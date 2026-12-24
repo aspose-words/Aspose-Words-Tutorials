@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange dispositionsalternativ i ett PDF-dokument
 
 ## Introduktion
@@ -109,14 +103,3 @@ Ja, du kan ta bort konturer med PDF-redigeringsprogram, men detta är inte direk
 ### Vilka andra PDF-sparalternativ kan jag konfigurera med Aspose.Words?
 
 Aspose.Words erbjuder olika alternativ, till exempel att ställa in PDF-efterlevnadsnivå, bädda in teckensnitt och justera bildkvaliteten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

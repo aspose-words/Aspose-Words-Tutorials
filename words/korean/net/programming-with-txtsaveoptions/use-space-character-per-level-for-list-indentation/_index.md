@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 목록 들여쓰기에 레벨당 공백 문자 사용
 
 ## 소개
@@ -113,14 +107,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseSpaceCharacterPerLevelForListIn
 
 ### 목록 들여쓰기 설정을 지원하는 다른 문서 형식은 무엇입니까?
 Aspose.Words를 사용하면 텍스트 파일 외에도 DOCX, PDF, HTML 등의 다른 형식에도 목록 들여쓰기 설정을 적용할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

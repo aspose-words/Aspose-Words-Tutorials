@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός φακέλων γραμματοσειρών με προτεραιότητα
 
 ## Εισαγωγή
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersWithPriority.pdf");
 
 ### Είναι δυνατή η χρήση διαδρομών δικτύου για προσαρμοσμένους φακέλους γραμματοσειρών;
 Ναι, μπορείτε να καθορίσετε διαδρομές δικτύου ως προσαρμοσμένους φακέλους γραμματοσειρών, επιτρέποντάς σας να συγκεντρώνετε πόρους γραμματοσειρών σε μια τοποθεσία δικτύου.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

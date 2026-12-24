@@ -39,10 +39,6 @@ title: Comment créer un document Word vierge avec un contrôle de contenu texte
 url: /fr/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document Word vierge avec un contrôle de contenu texte brut en C#
 
 Si vous devez **créer un document Word vierge** de façon programmatique, ce guide vous montre exactement comment faire. En utilisant Aspose.Words pour .NET, vous pouvez partir d’un fichier vide, insérer un StructuredDocumentTag (SDT) texte brut, lui donner un titre et ajouter un texte d’espace réservé utile — le tout en quelques lignes de C#.
@@ -195,8 +191,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /sv/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du stapeldiagram med Aspose.Words för Java
 
 I den här handledningen kommer du **skapa stapeldiagram**‑visualiseringar direkt i Word‑dokument med Aspose.Words för Java. Vi går igenom hur du skapar olika diagramtyper, lägger till flera serier, formaterar diagrammets datalabels, ändrar axeltyp och även döljer en diagramaxel när du vill ha ett renare utseende. I slutet har du en solid, produktionsklar metod för att bädda in rika diagram i dina dokument.
@@ -179,11 +173,3 @@ Vi har gått igenom allt du behöver för att **skapa stapeldiagram**‑visualis
 **Senast uppdaterad:** 2025-12-13  
 **Testad med:** Aspose.Words for Java 24.12 (senaste)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 14
 url: /ja/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文書の脚注と文末脚注を調べる
-
 
 脚注と文末脚注は、Word 文書に不可欠な要素であり、コンテンツのメインの流れを乱すことなく、追加情報や参照情報を提供できます。これらのツールは、学術的、専門的、さらには創造的な執筆において、作品の明瞭性と信頼性を高めるためによく使用されます。このガイドでは、Aspose.Words for Python API を使用して、Word 文書で脚注と文末脚注を効果的に使用する方法について説明します。
 
@@ -113,9 +108,3 @@ Aspose.Words for Python を使用して Word 文書に脚注と文末脚注を�
 ### 脚注を文末注に変換できますか?
 
 はい、Aspose.Words for Python を使用して脚注を削除し、その代わりに対応する文末脚注を作成することで、脚注を文末脚注に変換できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Gruplandırılmış dikdörtgenlerle boş Word belgesi oluşturma – C# 
 url: /tr/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruplandırılmış dikdörtgenlerle boş Word belgesi oluşturma – C# rehberi
 
 Hiç **create blank word document** içeren, zaten bir dizi şekil bulunan bir boş Word belgesi oluşturmanız gerekti, ama bunları düzgün bir şekilde gruplandırmanın nasıl yapılacağından emin değildiniz mi? Tek başınıza değilsiniz. Birçok raporlama veya şablon‑oluşturma senaryosunda, yer tutucu olarak işlev gören birkaç dikdörtgenle temiz bir tuval istersiniz ve bunların tek bir birim olarak birlikte hareket etmesini istersiniz.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

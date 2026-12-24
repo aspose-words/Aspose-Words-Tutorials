@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd tillfällig mapp i Word-dokument
 
 ## Introduktion
@@ -86,14 +80,3 @@ Ja, det kan förbättra prestandan avsevärt genom att avlasta en del av minnesa
 
 ### Var kan jag hitta mer information om Aspose.Words för .NET?
 Du kan hänvisa till [dokumentation](https://reference.aspose.com/words/net/) för mer information och exempel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

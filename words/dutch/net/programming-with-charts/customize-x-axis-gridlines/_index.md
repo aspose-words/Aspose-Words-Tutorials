@@ -61,23 +61,11 @@ og_description: Schakel de primaire X‑as‑roosterlijnen van een Word‑grafie
 og_image_alt: Gids die een Word‑document toont met een kolomgrafiek waarin de hoofd‑roosterlijnen van de primaire X‑as zijn gemarkeerd met een aangepaste kleur met behulp van Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aanpassen van X‑as‑roosterlijnen in een kolomgrafiek met Aspose.Words
 In deze tutorial leer je hoe je een Word‑document maakt, een kolomgrafiek invoegt, de standaardgegevens vervangt, en vervolgens de hoofd‑roosterlijnen op de primaire X‑as inschakelt. Je ziet ook hoe je de lijmkleur van de roosterlijnen kunt aanpassen aan je ontwerp. Volg de stap‑voor‑stap‑code om nauwkeurige controle te krijgen over de zichtbaarheid en opmaak van X‑as‑roosterlijnen.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Gebruik `horizontalAxis.Format.Stroke.Weight` en ken een double‑waarde toe 
 
 **Q: Kan ik het stippelpatroon van de hoofd‑roosterlijnen van de X‑as wijzigen?**  
 A: Ja, stel `horizontalAxis.Format.Stroke.DashStyle` in op een `DashStyle`‑enumwaarde, zoals `DashStyle.Dash` of `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

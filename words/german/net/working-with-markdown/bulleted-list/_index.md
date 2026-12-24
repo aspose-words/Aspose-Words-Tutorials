@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aufzählungsliste
 
 ## Einführung
@@ -105,14 +99,3 @@ Experimentieren Sie mit verschiedenen Listenstilen und -formaten, um Ihren Anfor
 
 ### Wie kann ich eine mehrspaltige Aufzählungsliste erstellen?
    Mithilfe der Tabellenformatierung können Sie mehrspaltige Listen erstellen, in denen jede Zelle eine separate Aufzählungsliste enthält.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين الجداول لعرض البيانات في مستندات Word
-
 
 تلعب الجداول دورًا محوريًا في عرض البيانات بفعالية في مستندات Word. بتحسين تخطيط الجداول وتنسيقها، يمكنك تعزيز سهولة قراءة محتواك وجاذبيته البصرية. سواء كنت تُنشئ تقارير أو مستندات أو عروضًا تقديمية، فإن إتقان فن تحسين الجداول يُحسّن جودة عملك بشكل كبير. في هذا الدليل الشامل، سنتناول بالتفصيل عملية تحسين الجداول لعرض البيانات باستخدام واجهة برمجة تطبيقات Aspose.Words لـ Python خطوة بخطوة.
 
@@ -155,14 +148,3 @@ pip install aspose-words
 ### هل يمكنني تطبيق أنماط مختلفة على الخلايا الفردية؟
 
 نعم، يمكنك تخصيص أنماط الخلايا عن طريق ضبط تنسيق الخط وألوان الخلفية والمحاذاة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

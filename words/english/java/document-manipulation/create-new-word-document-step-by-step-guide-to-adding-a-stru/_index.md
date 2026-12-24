@@ -44,10 +44,6 @@ title: Create New Word Document – Step‑by‑Step Guide to Adding a Structure
 url: /java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create New Word Document – Adding a Structured Document Tag
 
 Ever wondered how to **create new word document** that already contains a ready‑to‑use placeholder for user input? You're not the only one. In many business apps you need a Word file with a control—think of a form field that says “Enter text here” until the user types something.  
@@ -206,17 +202,10 @@ From here you can expand the solution—add more controls, embed images, or gene
 
 If you found this guide useful, consider exploring related topics such as *how to populate a Structured Document Tag with data* or *how to extract user‑filled values from a Word form*. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Maak een leeg Word-document met Java – Volledige Aspose.Words-gids
 url: /nl/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word-document met Java – Volledige Aspose.Words-gids
 
 Heb je je ooit afgevraagd **hoe je een leeg Word-document** programmatically kunt maken terwijl je ook de zichtbaarheid van vormen beheert? Je bent niet de enige. Of je nu een schoon canvas nodig hebt voor een rapporttemplate of je een mail‑merge‑engine bouwt, beginnen met een leeg document is de eerste stap naar elk Word‑automatiseringsproject.
@@ -235,8 +231,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Maak Word-document Java – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Uitgebreide gids voor Word-documentverwerking](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

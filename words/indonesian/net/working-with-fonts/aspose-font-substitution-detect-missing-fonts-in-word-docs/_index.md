@@ -23,10 +23,6 @@ title: 'Penggantian Font Aspose: Deteksi Font yang Hilang pada Dokumen Word'
 url: /id/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Deteksi Font yang Hilang dalam Dokumen Word
 
 Pernah bertanya-tanya mengapa dokumen Word terlihat salah di mesin lain? Seringkali penyebabnya adalah font yang hilang, dan **Aspose font substitution** adalah alat yang memungkinkan Anda menemukan celah tersebut sebelum menjadi bencana visual. Dalam tutorial ini kami akan menjelaskan cara **mendeteksi font yang hilang** saat Anda **memuat dokumen Word**, dan kemudian **mengambil detail font yang hilang** sehingga Anda dapat memperbaiki atau menggantinya.
@@ -275,8 +271,3 @@ Siap melangkah ke tahap berikutnya? Cobalah mengintegrasikan logika ini ke dalam
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

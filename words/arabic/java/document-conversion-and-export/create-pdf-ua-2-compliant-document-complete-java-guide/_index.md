@@ -52,10 +52,6 @@ title: إنشاء مستند متوافق مع PDF/UA-2 – الدليل الك�
 url: /ar/java/document-conversion-and-export/create-pdf-ua-2-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند متوافق مع PDF/UA-2 – دليل Java الكامل
 
 هل احتجت يومًا إلى **إنشاء مستند متوافق مع PDF/UA-2** من ملف Word لكنك لم تكن متأكدًا أي استدعاء API سيقوم بالعمل الشاق؟ لست وحدك. يمكن أن تبدو معايير الوصول مثل PDF/UA‑2 كمتاهة، خاصةً عندما تتعامل مع تحويل المستندات في مشروع Java.
@@ -248,8 +244,3 @@ saveOptions.setUserPassword("userSecret");
 - [إنشاء PDF قابل للوصول من Word – التحويل إلى PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [كيفية حفظ المستند كملف PDF باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

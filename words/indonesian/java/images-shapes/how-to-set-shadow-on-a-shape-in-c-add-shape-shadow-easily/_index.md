@@ -25,10 +25,6 @@ title: Cara Mengatur Bayangan pada Bentuk di C# – Tambahkan Bayangan Bentuk de
 url: /id/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Bayangan pada Bentuk di C# – Tambahkan Bayangan Bentuk dengan Mudah
 
 Pernah bertanya‑tanya **bagaimana cara menambahkan bayangan** pada sebuah bentuk tanpa harus menyelam ke dalam dokumentasi API yang tak berujung? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika mereka membutuhkan drop‑shadow yang halus untuk membuat diagram lebih menonjol, namun tidak menemukan contoh bersih yang menunjukkan *apa* dan *mengapa*.
@@ -262,8 +258,3 @@ Kita baru saja membahas **cara menambahkan bayangan** pada bentuk menggunakan C#
 Siap untuk tantangan berikutnya? Cobalah menggabungkan teknik ini dengan **rotasi bentuk**, atau hasilkan laporan lengkap di mana setiap grafik mendapatkan bayangan bermerek masing‑masing. Kemungkinannya tak terbatas, dan kode yang baru saja Anda pelajari adalah batu loncatan yang sempurna.
 
 Jika Anda merasa panduan ini membantu, silakan beri bintang pada repositori, tinggalkan komentar, atau bagikan trik penyesuaian bayangan Anda di bawah ini. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

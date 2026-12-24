@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट फ़ोल्डर्स एकाधिक फ़ोल्डर्स सेट करें
 
 ## परिचय
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersMultipleFolders.pdf");
 
 ### मैं कैसे जांच सकता हूं कि मेरे दस्तावेज़ में कौन से फ़ॉन्ट उपयोग किए जा रहे हैं?
 आप इसका उपयोग कर सकते हैं `FontSettings.GetFontsSources` आपके दस्तावेज़ के लिए वर्तमान में सेट किए गए फ़ॉन्ट स्रोतों को पुनः प्राप्त करने और निरीक्षण करने की विधि।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

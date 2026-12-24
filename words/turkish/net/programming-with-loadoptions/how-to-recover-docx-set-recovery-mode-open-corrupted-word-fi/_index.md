@@ -24,10 +24,6 @@ title: docx nasıl kurtarılır – kurtarma modunu ayarla ve bozuk Word dosyala
 url: /tr/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to recover docx – .NET Geliştiricileri için Tam Kılavuz
 
 Hiç **docx dosyalarını nasıl kurtarabileceğinizi** merak ettiniz mi? Belki bir müşterinin raporunu aldınız, açtınız ve *boom* – Word “dosya bozuk” hatası veriyor. Özellikle belge saatlerce süren çalışmayı içeriyorsa bu çok sinir bozucu.
@@ -165,7 +161,6 @@ Bu kod parçacığı, **hasarlı word belge** koleksiyonlarını minimum kodla n
 | **Large files cause OutOfMemory** | Recovery may temporarily allocate extra buffers. | Increase process memory limit or run on a 64‑bit runtime. |
 | **Missing images after recovery** | Corrupted image parts are discarded. | If images are critical, ask the source for a fresh copy; recovery can’t reconstruct lost binary data. |
 
-
 ## Özet – Ele Aldığımız Konular
 
 * `LoadOptions.RecoveryMode = Recover` ayarını yaparak **docx dosyalarını nasıl kurtaracağınızı** öğrendik.
@@ -183,8 +178,3 @@ Artık C# içinde kırık Word dosyalarını kurtarmak için kendine yeterli, ü
 * Kurtarmadan sonra kalan kalıntıları programlı olarak temizlemek için Aspose.Words’ün `DocumentVisitor` özelliğine göz atın.
 
 Sorularınız veya hâlâ açılamayan zor bir dosyanız varsa, aşağıya yorum bırakın; birlikte sorun giderelim. İyi kodlamalar ve belgeleriniz her zaman kurtarılabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

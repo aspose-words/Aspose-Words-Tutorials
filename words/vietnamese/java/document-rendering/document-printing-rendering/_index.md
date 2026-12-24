@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In ấn và trình bày tài liệu
-
 
 ## Giới thiệu về Aspose.Words cho Java
 
@@ -95,14 +88,3 @@ Có, Aspose.Words for Java được thiết kế để xử lý cả tài liệu
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 
 Để biết thêm ví dụ và tài liệu chi tiết, hãy truy cập [Tài liệu Aspose.Words cho Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

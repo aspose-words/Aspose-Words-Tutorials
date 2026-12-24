@@ -35,10 +35,6 @@ title: Как конвертировать markdown в docx на C# – пош
 url: /ru/net/programming-with-loadoptions/how-to-convert-markdown-to-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать markdown в docx на C# – полное руководство по программированию
 
 Если вам нужно быстро **конвертировать markdown в docx**, это руководство покажет, как сделать это на C#. Настроив `LoadOptions` для сохранения подчеркивания и затем сохранив загруженный контент, вы можете **сохранить markdown как .docx** всего в три строки кода.
@@ -215,8 +211,3 @@ foreach (var mdFile in Directory.GetFiles(@"C:\Docs\MarkdownBatch", "*.md"))
 - [Сохранить документ как DOCX – Конвертировать Markdown в Word с помощью Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Как конвертировать docx в markdown с использованием Aspose.Words для Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Как сохранить Word как PDF и конвертировать DOCX в Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

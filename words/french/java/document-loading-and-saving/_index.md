@@ -10,12 +10,6 @@ url: /fr/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer des images depuis Word – Chargement et enregistrement de documents
 
 Aspose.Words for Java simplifie la **save images from Word** tout en offrant de puissantes capacités de chargement et d'enregistrement. Dans ce guide, vous découvrirez comment extraire des images, charger différents types de documents et enregistrer votre travail dans des formats tels que PDF, HTML, et plus encore — le tout avec des explications claires, étape par étape.
@@ -361,11 +355,3 @@ Apprenez à charger des fichiers Markdown en Java avec Aspose.Words, incluant le
 **Last Updated:** 2025-12-19  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

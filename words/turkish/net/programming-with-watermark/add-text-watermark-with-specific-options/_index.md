@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belirli Seçeneklerle Metin Filigranı Ekle
 
 ## giriiş
@@ -118,14 +112,3 @@ The `WatermarkLayout` özellik yönelimi belirler, ancak hassas konumlandırma a
 ### Yarı saydam bir filigrana ihtiyacım olursa ne olur?
 
 Ayarla `IsSemitrasparent` mülk `true` filigranınızı yarı saydam hale getirmek için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 在 C# 中將 DOCX 轉換為 PDF – 步驟指南
 url: /zh-hant/net/basic-conversions/convert-docx-to-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 DOCX 轉換為 PDF – 完整程式教學
 
 有沒有曾經需要即時 **convert DOCX to PDF**，卻不確定哪個函式庫能在不使用龐大設定的情況下完成？你並不孤單——許多開發者在構建以文件為中心的 Web 服務或桌面工具時都會碰到這個問題。好消息是？使用 Aspose.Words Low‑Code，你只需幾行程式碼就能將 Word 檔案轉成 PDF，且你還會學會如何 **save PDF file**、**generate PDF from DOCX**、**export DOCX as PDF**，甚至 **convert Word to PDF** 以應付批次工作。
@@ -216,8 +212,3 @@ A: 可以。將 `File.ReadAllBytes` 改為 `await new MemoryStream(await stream.
 下一步？嘗試使用 `PdfSaveOptions` 加入浮水印，或實驗其他輸出格式如 `SaveFormat.Xps`。如果需要在轉換前操作頁首、頁尾或合併多個 Word 檔案，也可以探索功能完整的 `Document` 類別。
 
 祝程式開發順利，願你的 PDF 永遠完美呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение слияния писем с пользовательскими источниками данных в Aspose.Words для Java
 
 ## Введение
@@ -260,13 +253,3 @@ class EmployeeMailMergeDataSource implements IMailMergeDataSource {
    - Это реализация `IMailMergeDataSource` позволяет использовать пользовательские объекты Java для почтовых слияний в Aspose.Words.
 2. **Как обрабатывать вложенные структуры данных при рассылке писем?**
    - Используйте `getChildDataSource` метод в классах источников данных для эффективного управления иерархическими отношениями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

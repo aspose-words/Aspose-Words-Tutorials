@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpětné volání varování v dokumentu Word
 
 ## Zavedení
@@ -112,14 +106,3 @@ Varování mohou zahrnovat problémy související s nepodporovanými funkcemi, 
 
 ### Kde najdu více informací o Aspose.Words pro .NET?
 Můžete se odvolat na [dokumentace](https://reference.aspose.com/words/net/) pro podrobné informace a příklady.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

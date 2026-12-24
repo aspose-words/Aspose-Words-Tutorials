@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstvakken in Word koppelen met Aspose.Words
 
 ## Invoering
@@ -144,14 +138,3 @@ Ja, u kunt tekstvakken loskoppelen door de `Next` eigendom van de `TextBox` bezw
 
 ### Waar kan ik meer tutorials vinden over Aspose.Words voor .NET?
 Meer tutorials en bronnen vindt u op de [Aspose.Words voor .NET-documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

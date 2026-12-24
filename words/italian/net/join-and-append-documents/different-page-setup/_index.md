@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione di pagina diversa
 
 ## Introduzione
@@ -145,15 +139,3 @@ Sì, il `ImportFormatMode.KeepSourceFormatting` L'opzione garantisce che gli sti
 
 ### Dove posso trovare ulteriore assistenza con Aspose.Words?
 Dai un'occhiata al [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/) o visita il loro [forum di supporto](https://forum.aspose.com/c/words/8) per ulteriore assistenza.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

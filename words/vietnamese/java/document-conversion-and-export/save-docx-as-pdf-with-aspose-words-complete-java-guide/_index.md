@@ -24,10 +24,6 @@ title: Lưu file docx thành pdf với Aspose.Words – Hướng dẫn Java đ�
 url: /vi/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành pdf với Aspose.Words – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **lưu docx thành pdf** nhưng không chắc thư viện nào sẽ cho phép kiểm soát chi tiết? Bạn không cô đơn. Trong thế giới Java, Aspose.Words là công cụ được ưa chuộng để chuyển đổi tài liệu Word sang PDF, và nó thậm chí còn cho phép bạn quyết định cách các hình dạng nổi được render như thế nào.  
@@ -245,8 +241,3 @@ Nếu bạn muốn khám phá các bước tiếp theo, hãy cân nhắc:
 - Sử dụng **java convert word pdf** kết hợp OCR để trích xuất văn bản có thể tìm kiếm.  
 
 Hãy chạy thử code, thử các thiết lập `PdfSaveOptions` khác nhau, và để thư viện thực hiện phần nặng. Chúc lập trình vui vẻ, và hy vọng PDF của bạn luôn render đúng như mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

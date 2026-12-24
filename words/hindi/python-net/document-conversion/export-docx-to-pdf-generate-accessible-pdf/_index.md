@@ -34,10 +34,6 @@ title: docx को pdf में निर्यात करें – सु�
 url: /hi/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को pdf में निर्यात करें – सुलभ PDF बनाएं
 
 यदि आपको **export docx to pdf** करना है और दस्तावेज़ को पूरी तरह सुलभ रखना है, तो यह गाइड एक पूर्ण समाधान प्रदान करता है। आप सीखेंगे कि कैसे एक सुलभ PDF उत्पन्न किया जाए जो PDF/A‑1a और PDF/UA के अनुरूप हो, जिससे स्क्रीन‑रीडर उपयोगकर्ताओं के लिए word to pdf accessibility सुनिश्चित हो।
@@ -151,8 +147,3 @@ print(f"Accessible PDF saved to {output_path}")
 
 - [DOCX से सुलभ PDF बनाएं – पूर्ण गाइड](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [C# में सुलभ PDF बनाएं – PDF सुलभता ट्यूटोरियल](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

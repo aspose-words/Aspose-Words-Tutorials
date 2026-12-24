@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Tabel Dengan Batas
 
 ## Perkenalan
@@ -117,14 +111,3 @@ Ya, Anda dapat menggunakan warna apa pun untuk batas dengan menentukan `Color` p
 
 ### Apakah perlu membersihkan batas-batas yang ada sebelum menetapkan batas-batas yang baru?
 Meskipun tidak wajib, menghapus batas yang ada sebelum menetapkan yang baru memastikan bahwa pengaturan batas baru Anda diterapkan tanpa gangguan dari gaya sebelumnya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

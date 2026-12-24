@@ -25,10 +25,6 @@ title: Aspose का उपयोग कैसे करें – DOCX को L
 url: /hi/net/programming-with-markdownsaveoptions/how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose का उपयोग कैसे करें – DOCX को LaTeX समीकरणों के साथ Markdown में बदलें
 
 क्या आपने कभी सोचा है **aspose का उपयोग कैसे करें** ताकि एक Word फ़ाइल को साफ़ Markdown में बदला जा सके? शायद आप एक .docx फ़ाइल में भरपूर समीकरणों को देख रहे हैं, और एकमात्र निर्यात विकल्प एक चमकीला PNG दिख रहा है। यह एक आम समस्या है, विशेष रूप से जब आपको आउटपुट को संस्करण‑नियंत्रित या स्थैतिक‑साइट जेनरेटर में फ़ीड करना हो।
@@ -212,8 +208,3 @@ class Program
 Happy coding, and may your Markdown always render beautifully!  
 
 ![aspose का उपयोग करके docx को markdown में बदलना](/images/aspose-markdown-conversion.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

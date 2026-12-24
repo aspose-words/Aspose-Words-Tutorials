@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วยช่วง
 
 บทช่วยสอน "การประมวลผลคำด้วยช่วง" ของ Aspose.Words for .NET เป็นแหล่งข้อมูลที่ครอบคลุมสำหรับการเรียนรู้วิธีการจัดการและทำงานกับช่วงข้อความในเอกสาร Word บทช่วยสอนเหล่านี้จะแนะนำคุณผ่านตัวอย่างจริง โดยแสดงให้คุณเห็นวิธีการเลือก คัดลอก ย้าย และลบช่วงข้อความ ตลอดจนวิธีการใช้การจัดรูปแบบเฉพาะกับช่วงเหล่านั้น
@@ -26,14 +20,3 @@
 -
 - [ช่วงการลบข้อความในเอกสาร Word](./ranges-delete-text/) | เรียนรู้วิธีลบข้อความจากช่วงในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ด้วยบทช่วยสอนทีละขั้นตอนนี้ เหมาะสำหรับนักพัฒนา C# -
 | [ช่วงการรับข้อความในเอกสาร Word](./ranges-get-text/) | แยกข้อความจากเอกสาร Word ได้อย่างง่ายดายโดยใช้ Aspose.Words สำหรับ .NET ปฏิบัติตามคำแนะนำโดยละเอียดของเราเพื่อเริ่มต้นใช้งานได้อย่างง่ายดาย |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

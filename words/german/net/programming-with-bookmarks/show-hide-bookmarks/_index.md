@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesezeichen im Word-Dokument ein- und ausblenden
 
 ## Einführung
@@ -158,9 +154,3 @@ Wenn das Lesezeichen nicht vorhanden ist, gibt die Methode einen Fehler aus. Ste
 
 ### Wie kann ich Unterstützung erhalten, wenn ich auf Probleme stoße?
  Sie können Unterstützung von der Aspose-Community erhalten[Hier](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter Metafiles para PNG
 
 ## Introdução
@@ -103,15 +97,3 @@ Sim, é necessária uma licença para a funcionalidade completa. Você pode obte
 
 ### Posso usar esse método para outros formatos gráficos como JPEG ou GIF?
 Este método específico é para metarquivos, mas o Aspose.Words para .NET suporta vários formatos de imagem. Consulte o [documentação](https://reference.aspose.com/words/net/) para maiores informações.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

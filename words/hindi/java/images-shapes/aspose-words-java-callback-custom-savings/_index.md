@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Words कॉलबैक के साथ कस्टम पेज और इमेज सेविंग को कैसे लागू करें
 
 ## परिचय
@@ -316,13 +309,3 @@ public static class CustomCssSavingCallback implements ICssSavingCallback {
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/words/10)
 
 इस गाइड का पालन करके, आप Aspose.Words कॉलबैक का उपयोग करके अपने जावा अनुप्रयोगों में कस्टम दस्तावेज़ सहेजने की सुविधाओं को प्रभावी ढंग से लागू कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

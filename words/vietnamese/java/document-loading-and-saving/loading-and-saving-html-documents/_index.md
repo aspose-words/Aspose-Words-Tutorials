@@ -9,12 +9,6 @@ url: /vi/java/document-loading-and-saving/loading-and-saving-html-documents/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải HTML và lưu dưới dạng DOCX với Aspose.Words cho Java
 
 Trong hướng dẫn này, bạn sẽ khám phá **how to load html** các tệp vào một đối tượng `Document` và sau đó **how to save docx** — tất cả với thư viện mạnh mẽ **Aspose.Words for Java**. Cho dù bạn đang chuyển đổi các đoạn mã đơn giản hay các trang web đầy đủ tính năng, các bước dưới đây sẽ cung cấp cho bạn một phương pháp đáng tin cậy, sẵn sàng cho môi trường sản xuất cho việc chuyển đổi HTML‑to‑DOCX.
@@ -125,11 +119,3 @@ Bây giờ bạn đã có một hướng dẫn toàn diện, từ đầu đến 
 **Last Updated:** 2026-02-24  
 **Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

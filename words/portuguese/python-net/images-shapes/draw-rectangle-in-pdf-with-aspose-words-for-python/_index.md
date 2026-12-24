@@ -37,10 +37,6 @@ title: Desenhar retângulo em PDF com Aspose.Words para Python
 url: /pt/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desenhar retângulo em PDF com Aspose.Words para Python
 
 Se você precisa **desenhar retângulo em PDF** enquanto trabalha em Python, este guia fornece uma solução completa, pronta‑para‑executar. Você verá exatamente como **adicionar sombra à forma**, configurar essa sombra e, finalmente, **salvar o documento como PDF** para distribuição ou arquivamento.
@@ -204,8 +200,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Otimizar marcadores PDF usando Aspose.Words para Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Otimizar carregamento de PDF em Python com Aspose Words – pular imagens](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Manipulação de PDF com Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

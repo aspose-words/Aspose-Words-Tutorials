@@ -53,10 +53,6 @@ title: Wie man ein leeres Word‑Dokument erstellt und in C# eine versteckte Ell
 url: /de/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein leeres Word‑Dokument erstellt und eine versteckte Ellipsenform in C# hinzufügt
 
 Wenn Sie ein **leeres Word‑Dokument** benötigen, das eine unsichtbare Grafik enthält, zeigt Ihnen diese Anleitung genau, wie das geht. Am Ende des Tutorials haben Sie eine .docx‑Datei, die leer aussieht, aber tatsächlich eine Ellipsenform enthält, die im Layout verborgen ist.
@@ -233,8 +229,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

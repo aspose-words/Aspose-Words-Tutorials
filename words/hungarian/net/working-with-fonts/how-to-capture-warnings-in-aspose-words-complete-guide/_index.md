@@ -22,10 +22,6 @@ title: Hogyan rögzítsük a figyelmeztetéseket az Aspose.Words-ben – Teljes 
 url: /hu/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rögzítsünk figyelmeztetéseket az Aspose.Words‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan rögzítsük a figyelmeztetéseket**, amelyek megjelennek, amikor az Aspose.Words betölt egy dokumentumot? Sok valós projektben font‑helyettesítési riasztásokat, elavult funkciókra vonatkozó megjegyzéseket vagy akár biztonsági üzeneteket láthatsz. Figyelmen kívül hagyni őket olyan, mintha repedt szélvédővel vezetnél – eljuthatsz a célba, de sosem fogod tudni, mikor fog valami meghibásodni.
@@ -250,8 +246,3 @@ A dokumentum betöltése után hívd meg a `handler.WriteReport(@"C:\Docs\warnin
 Következő lépések? Próbáld megcserélni a `Console.WriteLine` hívásokat egy strukturált naplózóval, például a Seriloggal, vagy küldd a figyelmeztetéseket az Application Insights‑be valós idejű megfigyeléshez. Érdemes lehet megvizsgálni a `DocumentVisitor` mintát is, ha a betöltés után a dokumentum tartalmát kell ellenőrizned.
 
 Van kérdésed más figyelmeztetéstípusok vagy betűtípus‑beágyazási stratégiák kapcsán? Írj egy megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

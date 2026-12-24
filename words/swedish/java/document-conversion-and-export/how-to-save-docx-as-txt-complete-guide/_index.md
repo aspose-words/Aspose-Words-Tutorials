@@ -22,10 +22,6 @@ title: Hur man sparar DOCX som TXT – Komplett guide
 url: /sv/java/document-conversion-and-export/how-to-save-docx-as-txt-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du DOCX som TXT – Komplett guide
 
 Har du någonsin undrat **hur man sparar docx**‑filer som ren text utan att förlora de matematiska ekvationerna du knappt har skrivit in? Du är inte ensam. Många utvecklare måste skicka Word‑dokument till efterföljande pipelines som bara accepterar `.txt`, men de vill ändå att matematiken ska överleva—kanske som LaTeX, MathML eller bara enkel text.  
@@ -254,8 +250,3 @@ Redo för nästa steg? Prova att kedja detta förfarande med en fil‑watcher‑
 ![Diagram som visar hur man sparar docx som txt](https://example.com/placeholder.png "Diagram som illustrerar flödet för hur man sparar docx som txt")
 
 *Bildtext:* **Diagram som visar hur man sparar docx som txt med Aspose.Words, och markerar varje steg från att ladda dokumentet till att exportera matematik som MathML.**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

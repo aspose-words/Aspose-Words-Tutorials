@@ -48,10 +48,6 @@ title: Vytvořte obdélníkový tvar v Java Word dokumentu – Kompletní krok�
 url: /cs/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obdélníkového tvaru v Java Word dokumentu – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **create rectangle shape** v Java Word dokumentu, ale nevedeli jste, kde začít? Nejste v tom sami – mnoho vývojářů narazí na tento problém při programovém generování reportů nebo faktur. V tomto tutoriálu vás provedeme přesně tím, jak **create rectangle shape**, aplikovat vylepšený stín a doladit vzdálenost stínu, aby výsledek vypadal profesionálně.
@@ -235,8 +231,3 @@ Vyzkoušejte kód, upravte rozostření, úhel a vzdálenost a sledujte, jak se 
 - [Vytvořit Word dokument Java – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Vytvořit PDF z Wordu s generováním čárových kódů – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

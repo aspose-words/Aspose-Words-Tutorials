@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύρεση και αντικατάσταση κειμένου στο Aspose.Words για Java
-
 
 ## Εισαγωγή στην εύρεση και αντικατάσταση κειμένου στο Aspose.Words για Java
 
@@ -364,14 +357,3 @@ doc.save("modified-document.docx");
 ### Σε τι χρησιμεύει η επιλογή UseLegacyOrder;
 
 Ο `UseLegacyOrder` επιλογή σε `FindReplaceOptions` σας επιτρέπει να χρησιμοποιείτε παλαιά σειρά κατά την εκτέλεση λειτουργιών εύρεσης και αντικατάστασης. Αυτό μπορεί να είναι χρήσιμο σε ορισμένα σενάρια όπου επιθυμείτε συμπεριφορά παλαιάς σειράς.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

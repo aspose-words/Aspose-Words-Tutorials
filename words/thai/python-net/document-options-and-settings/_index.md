@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวเลือกและการตั้งค่าเอกสาร
-
 
 ## บทนำเกี่ยวกับตัวเลือกเอกสารและการตั้งค่าในบทช่วยสอน Aspose.Words
 
@@ -78,13 +71,3 @@
 
 ### [วิธีกู้คืนไฟล์ docx ที่เสียหายใน Python ด้วย Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 เรียนรู้วิธีกู้คืนไฟล์ docx ที่เสียหายใน Python ด้วย Aspose.Words คู่มือนี้ยังแสดงวิธีกู้คืนไฟล์ Word ที่เสียหายและโหลดเอกสาร Word พร้อมตัวเลือกการกู้คืน.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

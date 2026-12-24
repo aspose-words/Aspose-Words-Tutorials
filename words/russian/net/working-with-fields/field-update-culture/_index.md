@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Культура обновления поля
 
 ## Введение
@@ -164,14 +158,3 @@ doc.Save(dataDir + "UpdateCultureChamps.pdf");
 ### Где я могу найти дополнительную информацию или получить помощь, если у меня возникнут проблемы?
 
 Подробную документацию и поддержку можно получить на сайте [Документация Aspose](https://reference.aspose.com/words/net/) и [Форум поддержки Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

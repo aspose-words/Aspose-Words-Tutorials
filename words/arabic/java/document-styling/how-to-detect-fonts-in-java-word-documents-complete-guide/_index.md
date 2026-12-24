@@ -24,10 +24,6 @@ title: كيفية اكتشاف الخطوط في مستندات Word باستخ�
 url: /ar/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية اكتشاف الخطوط في مستندات Word بلغة Java – دليل شامل
 
 هل تساءلت يومًا **عن كيفية اكتشاف الخطوط** في ملف Word أثناء كتابة كود Java؟ أنت لست الوحيد—فقدان الخطوط يمكن أن يحول تقريرًا منسقًا إلى فوضى مشوشة، ومعظم المطورين يكتشفون المشكلة فقط بعد نشر المستند.  
@@ -226,8 +222,3 @@ public class FontUtils {
 الخطوة التالية: حاول توسيع الدالة المساعدة لتضمين خطوط احتياطية تلقائيًا أو توليد تقرير لفريق QA. يمكنك أيضًا استكشاف **جداول استبدال الخطوط** في Aspose.Words لمزيد من التحكم الدقيق.  
 
 برمجة سعيدة، ولتظهر مستنداتك دائمًا كما تريد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحويل المستندات والأمان باستخدام Aspose.Words Java
 
 ## مقدمة
@@ -206,13 +199,3 @@ assert loadedDoc.getText().trim() == "Hello world!";
 
 **س: كيف يمكنني استكشاف مشكلات تحميل المستندات المشفرة وإصلاحها؟**
 أ: تأكد من استخدام كلمة المرور الصحيحة عند تحميل المستند.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

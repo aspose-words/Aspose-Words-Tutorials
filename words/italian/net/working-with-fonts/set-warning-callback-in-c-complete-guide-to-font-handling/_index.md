@@ -23,10 +23,6 @@ title: Imposta callback di avviso in C# – Guida completa alla gestione dei fon
 url: /it/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta callback di avviso in C# – Guida completa alla gestione dei font
 
 Ti è mai capitato di dover **impostare un callback di avviso** durante il caricamento di un documento Word e di chiederti come *configurare il font predefinito* allo stesso tempo? Non sei l'unico. In molti progetti reali—come generatori di report automatici o pipeline di conversione documenti—i font mancanti possono rompere silenziosamente il layout, e l'unico modo per intercettare questi problemi è **monitorare le modifiche dei font** tramite un callback di avviso.
@@ -239,8 +235,3 @@ Pronto per il livello successivo? Prova a combinare questo approccio con:
 - **Elaborazione parallela dei documenti** dove ogni thread ottiene il proprio `LoadOptions` per evitare interferenze.  
 
 Sentiti libero di sperimentare, adattare il codice alla tua architettura e condividere eventuali scoperte nei commenti. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

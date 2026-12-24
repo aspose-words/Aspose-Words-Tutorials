@@ -30,10 +30,6 @@ title: Maak PNG‑raster van Word‑document – Complete stap‑voor‑stap gid
 url: /nl/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PNG‑raster van Word‑document – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd hoe je een **PNG‑raster** kunt maken van een meer‑pagina Word‑bestand zonder handmatig screenshots te maken? Je bent niet de enige. In veel rapportage‑ of archiveringsprojecten moeten we een DOCX omzetten naar één afbeelding die meerdere pagina's naast elkaar toont — denk aan een snelle preview die je per e‑mail naar een klant kunt sturen. Het goede nieuws is dat Aspose.Words for Python dit kinderspel maakt.
@@ -242,8 +238,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe DOCX naar PNG converteren in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Hoe DOCX naar PNG converteren in Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Hoe DOCX naar PNG converteren in Java – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

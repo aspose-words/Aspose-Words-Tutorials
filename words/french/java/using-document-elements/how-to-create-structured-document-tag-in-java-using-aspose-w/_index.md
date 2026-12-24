@@ -37,10 +37,6 @@ title: Comment créer une balise de document structuré en Java avec Aspose.Word
 url: /fr/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer une balise de document structuré en Java avec Aspose.Words
 
 Si vous devez **créer une balise de document structuré** dans un fichier Word, ce guide vous montre exactement comment le faire avec Java. Vous apprendrez à **ajouter un contrôle de contenu texte brut**, à lui donner un titre convivial, et à **enregistrer le document Word dans un dossier spécifique** — le tout en quelques étapes concises.
@@ -211,17 +207,10 @@ N’hésitez pas à expérimenter avec différents types de balises, titres et e
 
 ---
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Create New Word Document – Step‑by‑Step Guide to Adding a Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [Create word document with a plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Simpan Word sebagai PDF – Hasilkan PDF/A‑2U yang Aksesibel dengan Asp
 url: /id/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai PDF – Hasilkan PDF/A‑2U yang Aksesibel dengan Aspose.Words
 
 Pernahkah Anda perlu **save Word as PDF** tetapi juga menjamin bahwa file yang dihasilkan memenuhi standar aksesibilitas? Anda tidak sendirian—banyak pengembang mengalami hal ini ketika mereka menyadari bahwa PDF biasa tidak cukup untuk pembaca layar atau arsip hukum.  
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

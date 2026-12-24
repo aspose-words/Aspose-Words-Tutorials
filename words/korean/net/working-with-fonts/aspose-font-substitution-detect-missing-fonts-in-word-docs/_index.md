@@ -21,10 +21,6 @@ title: 'Aspose 글꼴 대체: Word 문서에서 누락된 글꼴 감지'
 url: /ko/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Word 문서에서 누락된 글꼴 감지
 
 다른 컴퓨터에서 Word 문서가 왜 잘못 표시되는지 궁금해 본 적 있나요? 대부분 원인은 누락된 글꼴이며, **Aspose font substitution**은 시각적 재앙이 되기 전에 이러한 문제를 찾아낼 수 있는 도구입니다. 이 튜토리얼에서는 **Word 문서를 로드하는 순간 누락된 글꼴을 감지**하고, **누락된 글꼴** 세부 정보를 **검색**하여 수정하거나 교체하는 방법을 단계별로 안내합니다.
@@ -272,8 +268,3 @@ Console.WriteLine("Missing fonts exported to missing-fonts.json");
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

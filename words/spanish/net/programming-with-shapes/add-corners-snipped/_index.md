@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar esquinas recortadas
 
 ## Introducción
@@ -106,14 +100,3 @@ Puede utilizar propiedades y métodos adicionales proporcionados por Aspose.Word
 
 ### ¿Aspose.Words es compatible con otros formatos?
 Sí, Aspose.Words admite múltiples formatos de documentos, incluidos DOCX, PDF, HTML y más.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

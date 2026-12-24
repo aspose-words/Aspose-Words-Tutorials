@@ -57,10 +57,6 @@ title: LaTeX गणित निर्यात के साथ docx को txt
 url: /hi/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt with LaTeX Math Export – Complete Java Guide
 
 क्या आपने कभी सोचा है **docx को txt के रूप में कैसे सेव करें** जबकि उन परेशान करने वाले समीकरणों को बरकरार रखें? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब Word फ़ाइल में Office Math ऑब्जेक्ट्स होते हैं और plain‑text एक्सपोर्ट सिर्फ बकवास निकालता है।  
@@ -234,8 +230,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

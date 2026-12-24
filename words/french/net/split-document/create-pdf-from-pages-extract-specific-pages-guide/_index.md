@@ -24,10 +24,6 @@ title: Créer un PDF à partir de Pages – Guide d'extraction de pages spécifi
 url: /fr/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de pages – Guide d'extraction de pages spécifiques
 
 Vous avez déjà eu besoin de **create PDF from pages** mais vous n'étiez pas sûr des appels d'API qui extraient réellement la bonne partie d'un gros document ? Vous n'êtes pas seul. Dans de nombreux projets—pensez aux dossiers juridiques, aux générateurs de rapports ou aux séparateurs d'e‑book—nous devons **extract specific pages** d'un fichier source et les transformer en un tout nouveau PDF.  
@@ -180,8 +176,3 @@ Tous ces sujets prolongent naturellement les compétences que vous venez d’acq
 Nous avons montré comment **create PDF from pages** en chargeant un document source, en configurant `PageExtractOptions`, en extrayant la tranche souhaitée, et en l’enregistrant comme nouveau PDF. Le même schéma fonctionne pour **extract specific pages**, **extract multiple pages**, et tout scénario **extract range of pages** que vous pourriez rencontrer. Prenez le code, adaptez les options à vos besoins, et vous disposerez d’un utilitaire fiable de découpage de pages en quelques minutes.
 
 Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez des problèmes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý các trường và dữ liệu trong tài liệu Word
-
 
 Các trường và thao tác dữ liệu trong tài liệu Word có thể cải thiện đáng kể khả năng tự động hóa tài liệu và biểu diễn dữ liệu. Trong hướng dẫn này, chúng ta sẽ khám phá cách làm việc với các trường và dữ liệu bằng cách sử dụng API Aspose.Words for Python. Từ việc chèn nội dung động đến trích xuất dữ liệu, chúng ta sẽ đề cập đến các bước thiết yếu cùng với các ví dụ về mã.
 
@@ -135,14 +128,3 @@ Có, các trường có thể được lồng vào nhau để tạo ra nội dun
 ## Truy cập nhiều tài nguyên hơn
 
 Để biết thêm thông tin chi tiết và ví dụ về mã, hãy truy cập [Tài liệu tham khảo API Aspose.Words cho Python](https://reference.aspose.com/words/python-net/). Để tải xuống phiên bản mới nhất của thư viện, hãy truy cập [Trang tải xuống Aspose.Words cho Python](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

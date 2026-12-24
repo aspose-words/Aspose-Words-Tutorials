@@ -25,10 +25,6 @@ title: PDF létrehozása Wordből C#‑ban – Lépésről‑lépésre útmutat�
 url: /hu/net/basic-conversions/create-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása Wordből C#‑ban – Lépésről‑lépésre útmutató
 
 Valaha szükséged volt **PDF létrehozására Wordből**, de nem tudtad, melyik API-t válaszd? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával jelentések, számlák vagy e‑könyvek automatizálásakor. A jó hír? Az Aspose.Words for .NET segítségével néhány sor kóddal konvertálhatod a `.docx`‑et PDF‑be, és még finomhangolt vezérlést is kapsz a lebegő alakzatok kezelésére.
@@ -231,8 +227,3 @@ Mindezt lefedtük, ami ahhoz szükséges, hogy **PDF‑et hozz létre Wordből**
 Következő lépések? Próbáld meg egy mappa dokumentumait konvertálni, kísérletezz más `PdfSaveOptions` beállításokkal (például `EmbedFullFonts`), vagy láncolj ezt a konverziót egy PDF‑utófeldolgozó könyvtárral, mint az Aspose.PDF. Nincs határ, ha a **convert word to pdf** funkciót más .NET automatizálási trükkökkel kombinálod.
 
 Boldog kódolást, és legyenek a PDF‑eid mindig pontosan úgy, ahogy elvárod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

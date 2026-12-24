@@ -51,10 +51,6 @@ title: Převod docx na markdown – kompletní průvodce Aspose.Words
 url: /cs/python/document-conversion/convert-docx-to-markdown-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na markdown – Kompletní průvodce Aspose.Words
 
 Už jste se někdy zamýšleli, jak **převést docx na markdown** bez ztráty kvality obrázků? Nejste v tom sami. Ať už migrujete znalostní bázi nebo exportujete zprávy, získat čistý markdown z Word souboru je častý problém. Dobrá zpráva? Několik řádků Pythonu a Aspose.Words vám umožní **uložit Word jako markdown** a dokonce nastavit DPI obrázků — ano, můžete **nastavit rozlišení obrázku na 300 dpi** pro ostré vložené obrázky.
@@ -221,17 +217,10 @@ Chcete jít dál? Zkuste převádět tabulky, zachovávat poznámky pod čarou n
 
 ---
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

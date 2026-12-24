@@ -22,10 +22,6 @@ title: 그림자 사각형이 포함된 워드 문서 만들기 – 단계별 �
 url: /ko/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그림자 사각형이 있는 Word 문서 만들기 – 단계별 가이드
 
 아무리 **create word document** 를 만들고 싶어도, 멋진 그라데이션 사각형을 넣는 방법을 몰라서 막히신 적 있나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 Aspose.Words 를 처음 다룰 때 같은 벽에 부딪히곤 합니다.  
@@ -214,8 +210,3 @@ A: 네. API는 버전에 구애받지 않으며, 대상 프레임워크에 맞�
 ---
 
 *프로덕션에 바로 적용하고 싶나요? 코드를 복사하고 파라미터만 조정하면 몇 초 만에 Word 파일에 전문적인 마무리를 입힐 수 있습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

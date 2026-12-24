@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng ký tự Tab cho mỗi cấp độ để thụt lề danh sách
 
 ## Giới thiệu
@@ -133,14 +127,3 @@ Thật không may, kích thước tab trong `TxtSaveOptions` đã được sửa
 
 ### Tôi có thể sử dụng những cài đặt này khi xuất sang các định dạng khác như PDF hoặc DOCX không?
 Các thiết lập ký tự tab cụ thể áp dụng cho các tệp văn bản. Đối với các định dạng như PDF hoặc DOCX, bạn sẽ cần điều chỉnh các tùy chọn định dạng trong các định dạng đó.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

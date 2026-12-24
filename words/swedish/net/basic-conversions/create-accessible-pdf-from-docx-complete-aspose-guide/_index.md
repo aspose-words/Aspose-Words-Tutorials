@@ -24,16 +24,6 @@ title: Skapa tillgänglig PDF från DOCX – Komplett Aspose‑guide
 url: /sv/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tillgänglig PDF från DOCX – Komplett Aspose‑guide
 
 Har du någonsin behövt **skapa tillgänglig PDF** från ett Word‑dokument men varit osäker på vilka inställningar som ska ändras? Du är inte ensam. Tillgänglighet är inte bara ett modeord; det är ett juridiskt och etiskt krav för många branscher. Den goda nyheten? Med Aspose.Words kan du omvandla en `.docx` till en PDF/UA‑2‑kompatibel fil på bara några rader C#.
@@ -211,8 +201,3 @@ Har du frågor om edge‑cases eller behöver hjälp med att felsöka ett specif
 ![Exempel på skapad tillgänglig PDF som visar PDF/UA‑2‑taggträdet i Adobe Acrobat](accessible-pdf-example.png){: .align-center alt="exempel på skapad tillgänglig pdf"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

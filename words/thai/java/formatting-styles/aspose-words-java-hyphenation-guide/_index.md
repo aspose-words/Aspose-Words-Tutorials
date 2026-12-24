@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้เครื่องหมายยัติภังค์อย่างเชี่ยวชาญด้วย Aspose.Words สำหรับ Java
 
 ## การแนะนำ
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 การเพิ่มประสิทธิภาพการทำงานเมื่อใช้คุณลักษณะการแบ่งคำของ Aspose.Words:
 - **แคชไฟล์พจนานุกรม**:เก็บไฟล์พจนานุกรมไว้ในหน่วยความจำหากมีการใช้งานบ่อยครั้ง
 - **การจัดการสตรีม**:จัดการสตรีมอย่างมีประสิทธิภาพเพื่อหลีกเลี่ยงการใช้ทรัพยากรที่ไม่จำเป็น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

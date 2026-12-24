@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Énumérer les propriétés
 
 ## Introduction
@@ -121,15 +115,3 @@ Oui, Aspose.Words prend en charge plusieurs langages .NET, dont VB.NET.
 
 ### Où puis-je trouver plus d’exemples ?
 Découvrez le [Aspose.Words pour la documentation .NET](https://reference.aspose.com/words/net/) pour plus d'exemples et d'informations détaillées.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

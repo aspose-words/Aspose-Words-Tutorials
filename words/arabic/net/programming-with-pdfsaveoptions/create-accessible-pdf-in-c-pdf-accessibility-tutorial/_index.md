@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للوصول في C# – دليل إمكا
 url: /ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول في C# – دليل الوصول إلى PDF
 
 هل تساءلت يومًا كيف **إنشاء PDF قابل للوصول** مباشرةً من تطبيق C# الخاص بك؟ لست وحدك — المطورون حول العالم يجرون لتلبية معايير PDF/UA‑2 دون أن يقتلعوا شعرهم.  
@@ -206,8 +202,3 @@ class AccessiblePdfCreator
 ## الخاتمة
 
 أصبح لديك الآن وصفة شاملة من البداية إلى النهاية **إنشاء PDF قابل للوصول** في C#. من خلال تثبيت Aspose.PDF، تكوين `PdfSaveOptions` مع `PdfCompliance.PdfUa2`، وتصدير النتيجة، تعلمت كيف **وضع علامات PDF للوصول**، **تصدير
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

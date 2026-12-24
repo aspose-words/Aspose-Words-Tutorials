@@ -31,10 +31,6 @@ title: Lưu docx thành pdf bằng Python – chuyển docx sang pdf và xuất 
 url: /vi/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu docx thành pdf – Hướng dẫn Python toàn diện
 
 Bạn đã bao giờ tự hỏi **cách lưu docx thành pdf** mà không mất những hình dạng nổi khó xử không? Có thể bạn đã thử sao chép‑dán nhanh và kết quả là một file PDF lộn xộn, hoặc công cụ kiểm tra khả năng truy cập bắt đầu kêu to. Bạn không phải là người duy nhất gặp phải vấn đề này.  
@@ -187,8 +183,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách lưu tài liệu thành pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Tạo PDF khả dụng từ DOCX – Hướng dẫn toàn diện](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Cách chuyển Word sang PDF bằng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

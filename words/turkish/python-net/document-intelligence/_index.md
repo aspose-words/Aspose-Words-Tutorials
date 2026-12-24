@@ -7,12 +7,7 @@ weight: 12
 url: /tr/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Zekası
-
 
 Belge Zekası, belgelerden içgörüler çıkarmak için yapay zeka ve makine öğreniminden yararlanan son teknoloji bir alandır. Python için Aspose.Words, Belge Zekası hakkında kapsamlı eğitimler sunarak geliştiricilerin belgelerindeki gizli değeri ortaya çıkarmalarını sağlar.
 
@@ -31,9 +26,3 @@ Geliştiriciler, Python için Aspose.Words ile Belge Zekası'nda ustalaşarak be
 ## Python Belge Zekası Eğitimleri
 ### [Ana Belge Zekası](./master-document-intelligence/)
 Aspose.Words for Python ile belge zekasında ustalaşın. İş akışlarını otomatikleştirin, verileri analiz edin ve belgeleri verimli bir şekilde işleyin. Hemen başlayın!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

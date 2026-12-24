@@ -45,10 +45,6 @@ title: Как вставить прямоугольную форму в Python �
 url: /ru/python/images-shapes/how-to-insert-rectangle-shape-in-python-complete-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставить прямоугольную форму в Python – Полное руководство Aspose.Words
 
 Когда‑нибудь задумывались **как вставить прямоугольную форму** в документ Word с помощью Python? Вы не одиноки — многие разработчики сталкиваются с этой задачей при автоматизации отчетов или создании шаблонов. Хорошая новость в том, что Aspose.Words делает это проще простого, и в этом руководстве мы пройдем весь процесс, от рисования прямоугольника до добавления к нему стильной внешней тени.
@@ -204,15 +200,8 @@ print(f"✅ Document generated: {output_path}")
 
 ![Диаграмма, показывающая, как вставить прямоугольную форму с внешней тенью в документ Word](/images/rectangle-shadow.png)
 
-
 ## Что вам стоит изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

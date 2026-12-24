@@ -7,14 +7,7 @@
 "weight": 810
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów za pomocą Markdown
-
 
 Words Processing with Markdown to kompleksowe źródło wiedzy na temat pracy z formatem Markdown przy użyciu biblioteki Aspose.Words for .NET. Samouczki zawierają szczegółowe wyjaśnienia, kompletny kod źródłowy i praktyczne przykłady manipulowania dokumentami Markdown i generowania ich, w tym importowania plików Markdown, konwertowania dokumentów Word na Markdown, dostosowywania stylów Markdown, eksportowania do PDF itd. innych formatów i wiele więcej. Ten zasób jest niezbędny dla programistów, którzy chcą opanować korzystanie z Markdown z Aspose.Words for .NET i w pełni wykorzystać jego zaawansowane funkcje do generowania treści opartych na tekście.
 
@@ -40,13 +33,3 @@ Words Processing with Markdown to kompleksowe źródło wiedzy na temat pracy z 
 | [Przeczytaj dokument Markdown](./read-markdown-document/) Dowiedz się, jak czytać i manipulować dokumentami Markdown za pomocą Aspose.Words dla .NET dzięki temu szczegółowemu samouczkowi krok po kroku. Idealne dla programistów na każdym poziomie. |
 | [Akcenty](./emphases/) | Dowiedz się, jak tworzyć wyróżniony tekst w Markdown przy użyciu Aspose.Words dla .NET. Ten przewodnik obejmuje style pogrubione, kursywę i łączone z instrukcjami krok po kroku. |
 | [Użyj źródła ostrzeżenia](./use-warning-source/) | Poznaj Aspose.Words dla .NET dzięki temu przewodnikowi krok po kroku na temat używania klasy WarningSource do obsługi ostrzeżeń Markdown. Idealne dla programistów C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

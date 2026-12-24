@@ -24,10 +24,6 @@ title: Buat PDF yang Aksesibel – Panduan Langkah-demi-Langkah untuk Pengembang
 url: /id/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Aksesibel – Tutorial Lengkap C#
 
 Pernah bertanya-tanya bagaimana **membuat file PDF yang aksesibel** tanpa menghabiskan berjam‑jam membaca spesifikasi? Anda tidak sendirian. Banyak pengembang perlu **menjadikan PDF aksesibel** bagi pengguna pembaca layar, namun API‑nya sering terasa seperti labirin.  
@@ -223,8 +219,3 @@ Selanjutnya Anda dapat mengeksplorasi:
 Cobalah, pecahkan beberapa PDF, dan lihat seberapa cepat Anda dapat membuatnya lolos pemeriksaan PDF/UA. Jika Anda menemui kendala, pesan error dari `PdfValidator` biasanya sangat jelas—ikuti panduannya dan Anda akan kembali pada jalur yang benar.
 
 **Siap meningkatkan alur dokumen Anda?** Tinggalkan komentar dengan kasus penggunaan Anda, atau bagikan cuplikan PDF rumit yang sedang Anda coba buat aksesibel. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

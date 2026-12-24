@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントビルダーを使用せずにTOAフィールドを挿入する
 
 ## 導入
@@ -132,14 +126,3 @@ TOAフィールドを手動で更新することもできますが、 `Update` �
 
 ### 1 つのドキュメント内で複数の TOA フィールドを処理するにはどうすればよいですか?
 異なるTOAフィールドを割り当てることで複数のTOAフィールドを管理できます。 `EntryCategory` 値を設定し、各 TOA フィールドがカテゴリに基づいてエントリをフィルター処理するようにします。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

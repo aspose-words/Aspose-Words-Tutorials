@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java でカスタム データ ソースを使用した差し込み印刷をマスターする
 
 ## 導入
@@ -260,13 +253,3 @@ Aspose.Words for Java を活用して、カスタムデータソースを使用�
    - これは、 `IMailMergeDataSource` Aspose.Words での差し込み印刷にカスタム Java オブジェクトを使用できるようになります。
 2. **差し込み印刷でネストされたデータ構造を処理するにはどうすればよいですか?**
    - 使用 `getChildDataSource` データ ソース クラスでメソッドを使用して、階層関係を効果的に管理します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

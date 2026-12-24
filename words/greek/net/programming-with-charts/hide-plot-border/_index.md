@@ -73,23 +73,11 @@ og_description: Αφαιρέστε το περίγραμμα της περιοχ
 og_image_alt: Οδηγός που δείχνει ένα έγγραφο Word με γράφημα στήλης όπου το περίγραμμα της περιοχής σχεδίασης είναι κρυμμένο αλλά οι γραμμές των αξόνων παραμένουν ορατές, χρησιμοποιώντας Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη περιγράμματος περιοχής σχεδίασης σε γράφημα στήλης με Aspose.Words
 Σε αυτό το σεμινάριο θα μάθετε πώς να δημιουργήσετε ένα έγγραφο Word, να εισάγετε ένα γράφημα στήλης, να το γεμίσετε με δείγμα δεδομένων και στη συνέχεια να κρύψετε το περίγραμμα της περιοχής σχεδίασης του γραφήματος ενώ διατηρείτε τις γραμμές των αξόνων ορατές. Ο κώδικας βήμα‑βήμα δείχνει κάθε λειτουργία και ολοκληρώνεται με την αποθήκευση του εγγράφου, ώστε να δείτε το αποτέλεσμα αμέσως.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -129,12 +117,3 @@ A: Ναι, η ιδιότητα `Stroke` είναι ανεξάρτητη από �
 
 **Q: Μετά την κλήση `columnChart.Series.Clear()`, χρειάζεται να ανανεώσω το γράφημα πριν αποθηκεύσω το έγγραφο;**  
 A: Δεν απαιτείται πρόσθετη ανανέωση· η εκκαθάριση των σειρών και η προσθήκη μιας νέας ενημερώνει το γράφημα εσωτερικά, και το `wordDoc.Save(...)` γράφει την τρέχουσα κατάσταση στο αρχείο .docx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

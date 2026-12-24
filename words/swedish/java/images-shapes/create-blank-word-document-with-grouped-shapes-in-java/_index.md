@@ -37,10 +37,6 @@ title: Skapa tomt Word-dokument med grupperade former i Java
 url: /sv/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tomt Word‑dokument med grupperade former i Java
 
 Om du behöver **skapa tomt Word‑dokument** som innehåller flera former arrangerade som en enhet, visar den här handledningen exakt hur du gör. Du får ett komplett, körbart exempel som demonstrerar **hur man grupperar form**‑objekt, justerar deras dimensioner och **lägger till former i Word** med Aspose.Words för Java.
@@ -192,17 +188,10 @@ Härifrån kan du utforska mer avancerade funktioner såsom att gruppera diagram
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

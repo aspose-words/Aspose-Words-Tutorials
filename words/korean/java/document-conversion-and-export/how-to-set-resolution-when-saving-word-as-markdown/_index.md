@@ -23,10 +23,6 @@ title: Word를 마크다운으로 저장할 때 해상도 설정 방법
 url: /ko/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 저장할 때 해상도 설정 방법
 
 Word 문서에서 생성된 Markdown 파일에 나타나는 이미지의 **해상도 설정 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 기본 래스터화된 수식 이미지가 특히 고 DPI 화면에서 흐릿하게 보이는 문제에 많은 개발자들이 부딪히곤 합니다.  
@@ -169,8 +165,3 @@ Aspose.Words는 `setImageResolution`을 통해 DPI를 전역적으로 적용합�
 이 가이드가 도움이 되었다면 GitHub에 별을 달고, 팀원과 공유하거나 아래에 여러분만의 팁을 댓글로 남겨 주세요. 즐거운 코딩 되세요!  
 
 ![해상도 설정 예시](resolution.png "Word를 Markdown으로 저장할 때 해상도 설정")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codice indentato
 
 ## Introduzione
@@ -104,14 +98,3 @@ Sì, puoi personalizzare lo stile con varie opzioni di formattazione, tra cui il
 
 ### Come faccio ad aprire il documento salvato dopo averlo creato?  
 È possibile aprire il documento utilizzando qualsiasi elaboratore di testi, come Microsoft Word o un software compatibile, per visualizzare il contenuto formattato.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

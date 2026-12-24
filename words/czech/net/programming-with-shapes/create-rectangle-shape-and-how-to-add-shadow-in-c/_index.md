@@ -22,10 +22,6 @@ title: Vytvořit obdélníkový tvar a jak přidat stín v C#
 url: /cs/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obdélníkového tvaru a jak přidat stín v C#
 
 Už jste někdy potřebovali **create rectangle shape** v dokumentu Word, ale nebyli jste si jisti, jak mu přidat jemný drop‑shadow? Nejste v tom sami. V mnoha scénářích reportování nebo brandingu může jednoduchý obdélník s měkkým, poloprůhledným stínem dodat rozvržení vylepšený vzhled bez velké námahy.
@@ -160,8 +156,3 @@ Vše bylo dosaženo pomocí několika řádků, což dokazuje, že sofistikovan�
 Neváhejte upravit poloměr rozostření, barvu nebo průhlednost, dokud stín nebude vypadat přesně tak, jak potřebujete pro svůj designový jazyk. API je shovívavé a změny jsou okamžitě viditelné po opětovném spuštění konzolové aplikace.
 
 Šťastné kódování a ať vaše dokumenty vždy mají ten extra nádech hloubky!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

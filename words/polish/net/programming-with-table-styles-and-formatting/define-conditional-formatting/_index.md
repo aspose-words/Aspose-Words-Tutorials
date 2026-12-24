@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zdefiniuj formatowanie warunkowe
 
 ## Wstęp
@@ -128,14 +122,3 @@ Chociaż ten samouczek skupia się na tabelach, Aspose.Words for .NET oferuje ro
 
 ### Czy mogę zautomatyzować formatowanie warunkowe dużych dokumentów?
 Tak, możesz zautomatyzować ten proces, stosując w kodzie pętle i warunki, co usprawni pracę z dużymi dokumentami.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

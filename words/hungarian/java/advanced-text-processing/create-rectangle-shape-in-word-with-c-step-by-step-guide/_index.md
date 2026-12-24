@@ -23,10 +23,6 @@ title: Create rectangle shape in Word with C# – Step‑by‑Step Guide
 url: /hu/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakzat létrehozása Word-ben C#-al – Teljes programozási útmutató
 
 Szükséged volt már **téglalap alakzat létrehozása** egy Word fájlban, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor először merül el a programozott dokumentumgenerálásban. A jó hír, hogy néhány C# sorral beilleszthetsz egy téglalapot, **árnyékot adhatsz az alakzathoz**, és **árnyékhatást alkalmazhatsz**, anélkül, hogy magad nyitnád meg a Wordöt. Ebben az útmutatóban végigvezetünk a teljes folyamaton, egy friss **üres dokumentum létrehozása**-től a végső **Word dokumentum mentése**-ig a lemezen.
@@ -198,8 +194,3 @@ Amikor megnyitod a *shadowed_rectangle.docx* fájlt a Microsoft Wordben, egy ké
 Most **téglalap alakzatot hoztunk létre**, **árnyékot adtunk az alakzathoz**, és **árnyékhatást alkalmaztunk** egy Word fájlban C# használatával. Az öt tömör lépés követésével most már van egy újrahasználható minta bármilyen dokumentum‑automatizálási helyzethez, és tudod, hogyan **mentheted a Word dokumentumot** megbízhatóan. Nyugodtan módosítsd a méreteket, színeket, vagy cseréld le a téglalapot egy másik geometriai alakra – az Aspose.Words mindezt egyszerűvé teszi.
 
 Ha hasznosnak találtad ezt az útmutatót, adj egy csillagot a GitHubon, vagy oszd meg saját variációidat a megjegyzésekben. Boldog kódolást, és legyenek a dokumentumaid mindig olyan kifinomultak, mint ez az árnyékolt téglalap!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

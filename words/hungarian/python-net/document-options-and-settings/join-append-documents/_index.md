@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok összekapcsolásának és hozzáfűzésének speciális technikái
-
 
 ## Bevezetés
 
@@ -125,14 +118,3 @@ Természetesen az egyesítési logikát függvényekbe vagy osztályokba is beá
 ### Hol találok további információt az Aspose.Words for Pythonról?
 
 Részletesebb információkért, dokumentációért és példákért látogassa meg a következő weboldalt: [Aspose.Words Python API-hivatkozásokhoz](https://reference.aspose.com/words/python-net/) oldal.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estilo de documento do Word
-
 
 Se você busca aprimorar a aparência visual dos seus documentos e criar resultados elegantes e profissionais usando o Aspose.Words para Java, você veio ao lugar certo. Neste guia passo a passo, exploraremos o processo de estilização e processamento de documentos usando o Aspose.Words para Java. Seja você um desenvolvedor Java experiente ou iniciante, este guia será útil para transformar seus documentos em obras de arte bem formatadas e esteticamente agradáveis.
 
@@ -179,8 +172,6 @@ builder.writeln("Item 2");
 ### 2. Projetando e formatando tabelas
 
 O Aspose.Words para Java permite que você crie e formate tabelas programaticamente.
-
-
 
 ```java
 import com.aspose.words.Table;
@@ -383,15 +374,3 @@ O Aspose.Words para Java é uma ferramenta poderosa que permite que desenvolvedo
    Sim, o Aspose oferece uma versão de teste gratuita da biblioteca para que os usuários avaliem seus recursos antes de tomar uma decisão de compra.
 
 ---
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

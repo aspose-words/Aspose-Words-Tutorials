@@ -22,10 +22,6 @@ title: Word を Markdown に変換 – 画像抽出付き完全ガイド
 url: /ja/net/programming-with-markdownsaveoptions/convert-word-to-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown に変換 – 完全 C# チュートリアル
 
 Word を **Markdown に変換** したいけれど、埋め込まれた画像をそのまま保持できるか不安だったことはありませんか？ あなたは一人ではありません。多くの開発者が、テキストは変換できても画像が消えてしまうという壁にぶつかります。朗報です！数行の C# と強力な Aspose.Words ライブラリさえあれば、**Word を Markdown に変換** しながら **docx から画像を抽出** することがスムーズに行えます。
@@ -268,8 +264,3 @@ A: 保存前に `mdOptions.ExportFootnotes` や `mdOptions.ExportComments` プ�
 ---
 
 ![Word を Markdown に変換した例](convert-word-to-markdown.png "Word を Markdown に変換した例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

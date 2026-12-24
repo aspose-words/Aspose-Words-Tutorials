@@ -25,10 +25,6 @@ title: Hozzon létre akadálymentes PDF-et – Lépésről lépésre útmutató 
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et – Teljes útmutató
 
 Szüksége volt már **akadálymentes PDF** létrehozására egy Word dokumentumból, de nem tudta, mely API beállítások garantálják a PDF/UA megfelelőséget? Nem egyedül van ezzel. Sok vállalatnál a jogi osztály elutasítja a PDF-et, ha az nincs címkézve a hozzáférhetőséghez, még akkor is, ha a vizuális elrendezés tökéletes.
@@ -204,8 +200,3 @@ Van valami saját trükkje, amit meg szeretne osztani? Talán digitális aláír
 ![Screenshot of an accessible PDF opened in Adobe Acrobat showing the PDF/UA tag in the document properties](/images/accessible-pdf-properties.png){: .center-image alt="akadálymentes pdf példa az Acrobatban"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

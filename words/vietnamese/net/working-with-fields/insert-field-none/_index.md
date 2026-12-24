@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn trường Không có
 
 ## Giới thiệu
@@ -100,14 +94,3 @@ Aspose.Words for .NET cung cấp bản dùng thử miễn phí, nhưng để có
 
 ### Tôi có thể tìm thêm tài liệu và hỗ trợ cho Aspose.Words dành cho .NET ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện [đây](https://reference.aspose.com/words/net/) và nhận được sự hỗ trợ từ cộng đồng Aspose [đây](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

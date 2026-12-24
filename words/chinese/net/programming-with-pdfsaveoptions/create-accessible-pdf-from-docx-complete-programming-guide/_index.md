@@ -45,10 +45,6 @@ title: 从 DOCX 创建可访问的 PDF – 完整编程指南
 url: /zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 DOCX 创建可访问的 PDF – 完整编程指南
 
 是否曾经需要**创建可访问的 PDF**，但不确定该调整哪些设置？你并非唯一遇到此问题的人——许多开发者在需要满足可访问性时会卡住。好消息是，只需几行代码就能将 DOCX 转换为完全符合 PDF/UA‑2 标准的文档，并且你还将学习如何**将 Word 保存为 PDF**以及**使 PDF 可访问**，无需第三方工具。
@@ -273,8 +269,3 @@ Accessible PDF saved to: C:\MyFiles\Accessible.pdf
 - [创建可访问的 PDF – PDF/UA 合规性逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [从 Word 创建可访问的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [使用 Aspose.Words 将 Word 保存为 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

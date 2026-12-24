@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中获取文档样式
 
 ## 介绍
@@ -124,14 +118,3 @@ Aspose.Words for .NET 是一个库，允许您在 .NET 应用程序内以编程�
 
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多资源？
 您可以探索更多 [这里](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

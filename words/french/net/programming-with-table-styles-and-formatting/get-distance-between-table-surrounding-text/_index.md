@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la distance entre le tableau entourant le texte
 
 ## Introduction
@@ -104,14 +98,3 @@ Vous pouvez installer Aspose.Words pour .NET via le gestionnaire de packages NuG
 
 ### Existe-t-il des limitations sur les types de documents pris en charge par Aspose.Words ?
 Aspose.Words prend en charge une large gamme de formats de documents, notamment DOCX, DOC, PDF, HTML, etc. Consultez le [documentation](https://reference.aspose.com/words/net/) pour une liste complète des formats pris en charge.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

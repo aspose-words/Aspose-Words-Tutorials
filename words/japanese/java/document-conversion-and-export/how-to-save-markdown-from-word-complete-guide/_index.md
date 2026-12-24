@@ -23,10 +23,6 @@ title: WordからMarkdownを保存する方法 – 完全ガイド
 url: /ja/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から Markdown を保存する方法 – 完全ガイド
 
 Word ファイルから数式や画像を失うことなく **markdown を保存する方法** を直接知りたくなったことはありませんか？ あなただけではありません。多くの開発者が、リッチな Word コンテンツを軽量な Markdown ワークフローに移行しようとして壁にぶつかります。良いニュースは？ 数行の Java と Aspose.Words ライブラリを使えば、`.docx` を `.md` にエクスポートし、すべての Office Math オブジェクトをクリーンな LaTeX に変換し、埋め込み画像の解像度まで指定できます。
@@ -185,8 +181,3 @@ for (File docx : folder.listFiles((d, name) -> name.endsWith(".docx"))) {
 次のステップは？ Word ファイルで管理しているドキュメントを CI/CD ジョブに組み込み、自動でサイトの Markdown ソースに変換してみましょう。あるいは `MarkdownSaveOptions` を他のエクスポートクラスに置き換えて、HTML、PDF、プレーンテキストなど別形式への変換にも挑戦できます。Aspose.Words の柔軟性により、Word を唯一の真実の情報源としながら、複数プラットフォームへ同時に発信できます。
 
 エッジケースに関する質問や、画像解像度のカスタマイズ方法を共有したい方はぜひコメントを残してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

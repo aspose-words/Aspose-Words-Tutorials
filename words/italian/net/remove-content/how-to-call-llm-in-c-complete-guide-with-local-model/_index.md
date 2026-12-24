@@ -22,10 +22,6 @@ title: Come chiamare LLM in C# – Guida completa con modello locale
 url: /it/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come chiamare un LLM in C# – Guida completa con modello locale
 
 Ti sei mai chiesto **come chiamare un LLM** da un'applicazione .NET senza inviare dati al cloud? Non sei l'unico. Molti sviluppatori vogliono mantenere i propri prompt e documenti on‑premises, soprattutto quando si tratta di testo sensibile. In questo tutorial percorreremo uno scenario reale: utilizzare un endpoint LLM auto‑ospitato per riscrivere un documento Word, rimuovere tutto il contenuto, modificare il file e, infine, **come salvare un docx** su disco.  
@@ -182,8 +178,3 @@ Ognuna di queste estensioni si basa sul pattern centrale trattato, così potrai 
 In questa guida abbiamo coperto **come chiamare llm** da C# usando un endpoint auto‑ospitato, dimostrato **l’uso di llm locale**, mostrato il modo corretto per **rimuovere tutto il contenuto** da un file Word, spiegato **come modificare word** programmaticamente e concluso con un chiaro esempio di **come salvare docx**. Il campione completo, pronto per l’esecuzione, può essere inserito in qualsiasi progetto .NET, e le spiegazioni ti forniscono il “perché” di ogni passaggio—così potrai modificare, estendere o fare debug con sicurezza.
 
 Provalo, sperimenta con prompt diversi e lascia che il LLM locale faccia il lavoro pesante per le tue pipeline di automazione documentale. Se incontri ostacoli, la sezione di troubleshooting ti indirizzerà nella giusta direzione. Buona programmazione e goditi la potenza dei LLM on‑premise!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

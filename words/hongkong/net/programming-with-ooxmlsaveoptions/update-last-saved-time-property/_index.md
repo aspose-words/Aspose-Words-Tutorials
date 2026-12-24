@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新上次儲存時間屬性
 
 ## 介紹
@@ -101,15 +95,3 @@ Aspose.Words for .NET 提供免費試用，但要使用全部功能，則需要�
 
 ### 在哪裡可以找到更多關於 Aspose.Words for .NET 的教學？
 您可以找到更多教學和文檔 [這裡](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

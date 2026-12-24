@@ -60,10 +60,6 @@ title: Создайте пустой документ Word и добавьте �
 url: /ru/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пустого документа Word и добавление тени к фигуре — Полное руководство на Python
 
 Когда‑то вам нужно **создать пустой документ Word** с нуля и затем заставить фигуру выглядеть с лёгкой тенью? Вы не одиноки. Будь то построение движка шаблонов или простое прототипирование отчёта, умение добавить тень к фигуре придаёт вашим файлам Word профессиональный блеск.
@@ -265,8 +261,3 @@ print(f"Document saved to {output_path}")
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

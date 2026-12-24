@@ -58,10 +58,6 @@ title: Hoe een document opslaan als PDF met een aangepaste rechthoekvorm in Pyth
 url: /nl/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een document opslaan als PDF met een aangepaste rechthoekvorm in Python
 
 Als je een **document wilt opslaan als PDF** terwijl je aangepaste graphics toevoegt, laat deze gids je zien hoe. We lopen door het maken van een leeg Word‑bestand, **een rechthoekvorm tekenen**, de grootte instellen, een zichtbare schaduw toepassen, en uiteindelijk **Word exporteren naar PDF** met de Aspose.Words for Python‑bibliotheek.
@@ -220,8 +216,3 @@ Deze uitbreidingen volgen hetzelfde patroon: maak een vorm, configureer de eigen
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Document opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

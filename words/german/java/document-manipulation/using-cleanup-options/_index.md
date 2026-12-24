@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Bereinigungsoptionen in Aspose.Words für Java
-
 
 ## Einführung in die Verwendung von Bereinigungsoptionen in Aspose.Words für Java
 
@@ -183,14 +176,3 @@ Um das Entfernen von Absätzen mit Satzzeichen zu ermöglichen, können Sie die 
 ### Kann ich die Bereinigungsoptionen in Aspose.Words für Java anpassen?
 
 Ja, Sie können die Bereinigungsoptionen an Ihre spezifischen Bedürfnisse anpassen. Sie können die anzuwendenden Bereinigungsoptionen auswählen und entsprechend Ihren Dokumentbereinigungsanforderungen konfigurieren. So stellen Sie sicher, dass Ihr endgültiges Dokument Ihren gewünschten Standards entspricht.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 목록 들여쓰기를 위해 레벨당 탭 문자 사용
 
 ## 소개
@@ -133,14 +127,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseTabCharacterPerLevelForListInde
 
 ### PDF나 DOCX 등 다른 형식으로 내보낼 때에도 이러한 설정을 사용할 수 있나요?
 특정 탭 문자 설정은 텍스트 파일에 적용됩니다. PDF나 DOCX와 같은 형식의 경우, 해당 형식 내에서 서식 옵션을 조정해야 합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

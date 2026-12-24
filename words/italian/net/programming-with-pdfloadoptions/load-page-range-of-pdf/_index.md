@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica intervallo di pagine del PDF
 
 ## Introduzione
@@ -112,17 +106,3 @@ Assolutamente! Una volta caricate, puoi manipolare le pagine come qualsiasi altr
 
 ### Dove posso trovare una documentazione più dettagliata?
 Puoi trovare una documentazione completa su Aspose.Words per .NET [Qui](https://reference.aspose.com/words/net/).
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

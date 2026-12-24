@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne dopasowanie tabeli do zawartości
 
 ## Wstęp
@@ -109,14 +103,3 @@ Tak, ale upewnij się, że masz odpowiednie uprawnienia do modyfikacji dokumentu
 
 ### Skąd będę wiedzieć, czy automatyczne dopasowanie przebiegło pomyślnie?
 Otwórz zapisany dokument i sprawdź układ tabeli. Powinien dostosować się do zawartości.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

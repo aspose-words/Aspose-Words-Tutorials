@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में बहुस्तरीय सूची स्वरूपण
 
 ## परिचय
@@ -137,15 +131,3 @@ doc.Save(dataDir + "DocumentFormatting.MultilevelListFormatting.docx");
 
 ### क्या मैं पीडीएफ जैसे अन्य दस्तावेज़ प्रारूपों में बहुस्तरीय सूचियाँ बना सकता हूँ?
 हां, Aspose.Words पीडीएफ सहित विभिन्न प्रारूपों में दस्तावेजों को सहेजने का समर्थन करता है, तथा स्वरूपण को बनाए रखता है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

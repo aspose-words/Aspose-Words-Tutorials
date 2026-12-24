@@ -22,10 +22,6 @@ title: Создание пустого слова с тенью в Java — По
 url: /ru/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пустого Word‑документа с тенью в Java – Полное руководство
 
 Когда‑нибудь нужно **создать пустой Word**‑файл из кода и сделать его чуть более изящным? Вы не одиноки. Во многих проектах по генерации отчетов или шаблонов первая задача – создать пустой документ Word, а затем добавить форму с тенью, чтобы придать ему законченный вид.  
@@ -182,8 +178,3 @@ API `ShadowFormat` стабилен, начиная с версии 19.8, по
 - **Исследовать другие параметры форматирования**, такие как стиль линии, цвет заливки или градиентные заливки — Aspose.Words предоставляет богатый API для всего этого.
 
 Не бойтесь менять радиус размытия, смещения или цвета, пока тень не будет выглядеть идеально в контексте вашего документа. Приятного кодинга, и пусть ваши генерируемые Word‑файлы всегда выглядят чуть более отшлифованными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

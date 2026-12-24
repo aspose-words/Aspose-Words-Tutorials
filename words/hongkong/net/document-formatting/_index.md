@@ -7,14 +7,7 @@
 "weight": 1490
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件格式
-
 
 本教程涵蓋了文字、段落、表格、圖像格式化等各個方面。它提供了清晰的程式碼範例和逐步解釋，引導您完成使用 Aspose.Words 格式化文件的過程。無論您是初學者還是經驗豐富的開發人員，本教學都將成為使用 Aspose.Words for .NET 提高文件格式化技能的寶貴資源。
 
@@ -30,14 +23,3 @@
 | [更改 Word 文件中的亞洲段落間距和縮排](./change-asian-paragraph-spacing-and-indents/) |透過本全面的逐步指南了解如何使用 Aspose.Words for .NET 更改 Word 文件中的亞洲段落間距和縮排。 |
 | [Word 文件中的對齊網格](./snap-to-grid/) 了解如何使用 Aspose.Words for .NET 在 Word 文件中啟用對齊網格。本詳細教程涵蓋先決條件、逐步指南和常見問題。 |
 | [在 Word 文件中取得段落樣式分隔符](./get-paragraph-style-separator/) |透過本全面的逐步教學，了解如何使用 Aspose.Words for .NET 識別和處理 Word 文件中的段落樣式分隔符號。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

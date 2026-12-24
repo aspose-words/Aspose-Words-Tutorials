@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mostrar el título del documento en la barra de título de la ventana
 
 ## Introducción
@@ -94,15 +88,3 @@ Sí, puedes convertir varios formatos de archivos como DOCX, RTF, HTML y más a 
 
 ### ¿Cómo puedo obtener ayuda si encuentro problemas?
 Puedes visitar el [Foro de soporte de Aspose.Words](https://forum.aspose.com/c/words/8) para obtener ayuda con cualquier problema o consulta que pueda tener.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

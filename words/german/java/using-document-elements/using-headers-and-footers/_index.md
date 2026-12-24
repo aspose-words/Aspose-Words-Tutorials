@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Kopf- und Fußzeilen in Aspose.Words für Java
-
 
 In dieser umfassenden Anleitung führen wir Sie durch die Arbeit mit Kopf- und Fußzeilen in Aspose.Words für Java. Kopf- und Fußzeilen sind wesentliche Elemente der Dokumentformatierung, und Aspose.Words bietet leistungsstarke Tools, um sie nach Ihren Bedürfnissen zu erstellen und anzupassen.
 
@@ -235,14 +228,3 @@ Ja, Sie können `PageSetup.OddAndEvenPagesHeaderFooter` um unterschiedliche Kopf
 
 ### 5. Wie beginne ich mit Aspose.Words für Java?
 Besuchen Sie zunächst die [Aspose.Words Java-Dokumentation](https://reference.aspose.com/words/java/) für umfassende Anleitungen zur Verwendung der API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

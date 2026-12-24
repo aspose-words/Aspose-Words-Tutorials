@@ -34,10 +34,6 @@ title: ekspor docx ke pdf – hasilkan PDF yang dapat diakses
 url: /id/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengekspor docx ke pdf – menghasilkan PDF yang dapat diakses
 
 Jika Anda perlu **mengekspor docx ke pdf** dan menjaga dokumen tetap sepenuhnya dapat diakses, panduan ini menyediakan solusi lengkap. Anda akan belajar cara menghasilkan PDF yang dapat diakses dan mematuhi PDF/A‑1a serta PDF/UA, memastikan aksesibilitas word ke pdf untuk pengguna pembaca layar.
@@ -151,8 +147,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Buat PDF yang Dapat Diakses di C# – Tutorial Aksesibilitas PDF](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

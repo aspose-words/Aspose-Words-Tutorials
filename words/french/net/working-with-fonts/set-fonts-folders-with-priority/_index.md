@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les dossiers de polices avec priorité
 
 ## Introduction
@@ -98,14 +92,3 @@ Les polices système sont toujours incluses par défaut, mais vous pouvez défin
 
 ### Est-il possible d'utiliser des chemins réseau pour les dossiers de polices personnalisés ?
 Oui, vous pouvez spécifier des chemins réseau en tant que dossiers de polices personnalisés, ce qui vous permet de centraliser les ressources de polices sur un emplacement réseau.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

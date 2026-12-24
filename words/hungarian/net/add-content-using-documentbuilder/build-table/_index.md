@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat létrehozása Word dokumentumban
 
 ## Bevezetés
@@ -143,14 +137,3 @@ A táblázatok létrehozása mellett az Aspose.Words lehetővé teszi szövegekk
 
 ### Hol kérhetek segítséget, ha problémákba ütközöm?
 Ha támogatásra van szüksége, tekintse meg a [Aspose.Words fórum](https://forum.aspose.com/c/words/8) ahol kérdéseket tehetsz fel és segítséget kaphatsz a közösségtől és az Aspose fejlesztőitől.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

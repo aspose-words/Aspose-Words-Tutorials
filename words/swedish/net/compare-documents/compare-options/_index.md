@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jämför alternativ i Word-dokument
 
 ## Introduktion
@@ -138,14 +132,3 @@ Ja, men du måste först låsa upp dokumenten med rätt lösenord.
 
 ### Var kan jag hitta fler exempel och dokumentation?  
 Du hittar fler exempel och detaljerad dokumentation på [Aspose.Words för .NET-dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

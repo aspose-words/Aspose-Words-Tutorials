@@ -23,10 +23,6 @@ title: Pulihkan dokumen Word yang rusak – Panduan Java Lengkap
 url: /id/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan Dokumen Word Rusak – Panduan Lengkap Java
 
 Pernah menatap **pulihkan dokumen word rusak** dan bertanya-tanya apakah Anda harus mengetik ulang semuanya? Anda bukan satu-satunya. File *.docx* yang rusak muncul ketika operasi penulisan terhenti, hard‑drive mengalami gangguan, atau bahkan ketika lampiran email menjadi rusak. Kabar baik? Anda tidak perlu membuang file tersebut. Dalam tutorial ini kami akan membahas cara praktis untuk **buka docx yang rusak** file dan **pulihkan word yang rusak** dokumen menggunakan Aspose.Words for Java.
@@ -181,8 +177,3 @@ Ada pertanyaan lebih lanjut tentang pemulihan dokumen, atau ingin melihat demo d
 ![Diagram showing the recovery flow for a broken Word document](/images/recover-broken-word-document.png "recover broken word document")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

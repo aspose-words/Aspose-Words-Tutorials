@@ -22,10 +22,6 @@ title: إنشاء شكل مستطيل وكيفية إضافة الظل في C#
 url: /ar/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل مستطيل وكيفية إضافة الظل في C#
 
 هل احتجت يوماً إلى **إنشاء شكل مستطيل** في مستند Word لكنك لم تكن متأكدًا من كيفية إضافة ظل خفيف؟ لست وحدك. في العديد من سيناريوهات التقارير أو العلامة التجارية، يمكن للمستطيل البسيط مع ظل شفاف نصف شفاف أن يجعل التخطيط يبدو مصقولًا دون جهد كبير.
@@ -160,8 +156,3 @@ rect.Left = 72; // 1 inch from the left margin
 لا تتردد في تعديل نصف القطر للتمويه، اللون، أو الشفافية حتى يصبح الظل مناسبًا للغة تصميمك. الواجهة البرمجية مرنة، والتغييرات تظهر فورًا عند إعادة تشغيل تطبيق Console.
 
 برمجة سعيدة، ولتكن مستنداتك دائمًا ذات عمق إضافي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

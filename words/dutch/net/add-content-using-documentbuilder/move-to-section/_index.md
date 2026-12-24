@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verplaatsen naar sectie in Word-document
 
 ## Invoering
@@ -103,15 +97,3 @@ U kunt ondersteuning krijgen van de [Aspose.Words forum](https://forum.aspose.co
 
 ### Kan ik Aspose.Words voor .NET gebruiken in een commercieel project?
 Ja, maar u moet een licentie kopen bij de [kooplink](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आयात प्रारूप विकल्पों के साथ जोड़ें
 
 ## परिचय
@@ -112,14 +106,3 @@ Aspose.Words खास तौर पर Word दस्तावेज़ों �
 
 ###ment बचत से पहले?
 आप दस्तावेज़ को स्ट्रीम में प्रस्तुत कर सकते हैं या उसका पूर्वावलोकन करने के लिए अपने एप्लिकेशन में व्यूअर का उपयोग कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

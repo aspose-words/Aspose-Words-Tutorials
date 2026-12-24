@@ -36,10 +36,6 @@ title: Hoe docx opslaan als txt met Aspose.Words voor Python
 url: /nl/python/document-conversion/how-to-save-docx-as-txt-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe docx opslaan als txt met Aspose.Words voor Python
 
 Als je **docx als txt wilt opslaan**, laat deze gids je zien hoe je dit doet met Aspose.Words voor Python. Het converteren van Word naar platte tekst terwijl je vergelijkingen behoudt, is eenvoudig wanneer je deze stappen volgt.
@@ -173,8 +169,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Docx opslaan als txt – Vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Docx converteren naar txt – Word‑vergelijkingen exporteren als LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

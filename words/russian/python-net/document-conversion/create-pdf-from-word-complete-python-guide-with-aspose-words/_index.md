@@ -23,10 +23,6 @@ title: Создание PDF из Word – Полное руководство �
 url: /ru/python/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из Word – Полное руководство по Python с Aspose.Words
 
 Когда‑нибудь вам нужно было **создать PDF из Word**, но вы не знали, какая библиотека даст самый чистый результат? По моему опыту, Aspose.Words for Python (через .NET) — самый надёжный способ **конвертировать docx в pdf** без борьбы с проблемами макета.  
@@ -175,8 +171,3 @@ PDF saved successfully to YOUR_DIRECTORY/output.pdf
 ---
 
 *Счастливого кодинга! Если возникнут проблемы, оставьте комментарий ниже или обратитесь к официальной документации Aspose.Words for Python для более глубокого изучения.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

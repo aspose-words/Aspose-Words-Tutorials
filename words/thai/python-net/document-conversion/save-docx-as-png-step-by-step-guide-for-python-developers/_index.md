@@ -33,10 +33,6 @@ title: บันทึกไฟล์ docx เป็น png – คู่มื�
 url: /th/python/document-conversion/save-docx-as-png-step-by-step-guide-for-python-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น png – คำแนะนำ Python ฉบับเต็ม
 
 หากคุณต้องการ **บันทึก docx เป็น png** คำแนะนำนี้จะพาคุณผ่านกระบวนการทั้งหมดโดยใช้ Aspose.Words for Python ไม่ว่าคุณจะสร้างฟีเจอร์แสดงตัวอย่างเอกสารหรือสร้างภาพย่อสำหรับระบบจัดการเนื้อหา คุณจะได้เห็นวิธี **แปลง word เป็น png** การควบคุมขนาดผลลัพธ์ และ **ส่งออกทุกหน้าเป็น png** ด้วยการเรียกครั้งเดียว
@@ -219,8 +215,3 @@ image_options.save(document, "YOUR_DIRECTORY/output.png")
 - [วิธีตั้งค่า DPI เมื่อแปลง Word เป็น PNG – คำแนะนำ C# ฉบับเต็ม](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [วิธีแปลง DOCX เป็น PNG ใน Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

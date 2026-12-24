@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar contenido usando DocumentBuilder
-
 
 Añadir contenido con DocumentBuilder es un recurso completo que te guía por el proceso de añadir contenido a tus documentos de Word usando la clase DocumentBuilder de la biblioteca Aspose.Words para .NET. Los tutoriales paso a paso ofrecen instrucciones detalladas, ejemplos de código completos y explicaciones paso a paso sobre cómo crear párrafos, insertar texto, formatear texto, añadir imágenes, tablas y más. Además, este recurso es esencial para desarrolladores que desean automatizar la generación de documentos de Word con Aspose.Words para .NET y añadir fácilmente contenido personalizado para satisfacer sus necesidades específicas.
 
  ## Tutoriales
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Insertar forma de regla horizontal en documento Word usando Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Insertar HTML alineado en un documento Word usando Aspose.Words for .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | Título | Descripción |
 | --- | --- |
@@ -52,14 +39,3 @@ Añadir contenido con DocumentBuilder es un recurso completo que te guía por el
 | [Mover a la celda de la tabla en un documento de Word](./move-to-table-cell/) Aprenda a desplazarse a una celda de tabla en un documento de Word usando Aspose.Words para .NET con esta completa guía paso a paso. Ideal para desarrolladores.
 | [Mover al final del marcador en el documento de Word](./move-to-bookmark-end/) Aprenda a desplazarse al final de un marcador en un documento de Word con Aspose.Words para .NET. Siga nuestra guía detallada paso a paso para una manipulación precisa de documentos.
 | [Mover al campo de combinación en un documento de Word](./move-to-merge-field/) Aprenda a acceder a un campo de combinación en un documento de Word con Aspose.Words para .NET con nuestra completa guía paso a paso. Ideal para desarrolladores .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

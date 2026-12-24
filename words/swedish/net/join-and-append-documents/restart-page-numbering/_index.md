@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Starta om sidnumreringen
 
 ## Introduktion
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 Detta kodavsnitt importerar `Aspose.Words` namnrymden, som ger åtkomst till centrala dokumenthanteringsklasser. Dessutom importerar vi `Aspose.Words.Settings` namnrymd, som erbjuder alternativ för att anpassa dokumentbeteende.
-
 
 Nu ska vi dyka in i de praktiska stegen som ingår i att starta om sidnumreringen i dina dokument:
 
@@ -118,14 +111,3 @@ Absolut! Aspose.Words erbjuder omfattande kontroll över sidnumreringsformat. Ut
 ### Var kan jag hitta ytterligare resurser eller hjälp?
 
 Aspose tillhandahåller en omfattande dokumentationsportal [Dokumentationslänk](https://reference.aspose.com/words/net/) som fördjupar sig i sidnumreringsfunktioner och andra Aspose.Words-funktioner. Dessutom deras aktiva forum [Supportlänk](https://forum.aspose.com/c/words/8) är en utmärkt plattform för att få kontakt med utvecklarcommunityn och söka hjälp med specifika utmaningar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

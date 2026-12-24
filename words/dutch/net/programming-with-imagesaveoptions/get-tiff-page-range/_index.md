@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiff-paginabereik ophalen
 
 ## Invoering
@@ -114,14 +108,3 @@ Ja, u kunt Aspose.Words gebruiken om aantekeningen of watermerken aan uw Word-do
 ### Welke andere afbeeldingformaten worden ondersteund door Aspose.Words voor .NET?
 
 Aspose.Words voor .NET ondersteunt een breed scala aan afbeeldingsformaten, waaronder PNG, JPEG, BMP en GIF. U kunt het gewenste formaat opgeven in de `ImageSaveOptions`.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

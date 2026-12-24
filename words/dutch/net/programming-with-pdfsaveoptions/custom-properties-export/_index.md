@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste eigenschappen exporteren in een PDF-document
 
 ## Invoering
@@ -95,15 +89,3 @@ Aspose.Words voor .NET ondersteunt export naar verschillende formaten, waaronder
 
 ### Waar kan ik ondersteuning krijgen als ik problemen ondervind?
 Voor ondersteuning kunt u terecht op de [Aspose.Words ondersteuningsforum](https://forum.aspose.com/c/words/8) voor hulp.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

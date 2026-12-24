@@ -57,10 +57,6 @@ title: Cómo insertar un botón ActiveX en un documento de Word (C#)
 url: /es/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo insertar un botón ActiveX en un documento Word (C#)
 
 Si necesitas saber **cómo insertar controles ActiveX** en un archivo Word, esta guía te muestra los pasos exactos con Aspose.Words para .NET. **Agregarás un botón de comando**, **establecerás el texto del botón** y **generarás un botón interactivo** que funciona cuando se abre el documento.
@@ -242,13 +238,7 @@ Ahora que sabes **cómo insertar ActiveX** y tienes un ejemplo funcional de **cr
 
 ## ¿Qué deberías aprender a continuación?
 
-
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to add ActiveX button in a Word document with Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

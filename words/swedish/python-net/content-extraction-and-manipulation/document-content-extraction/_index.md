@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effektiv innehållsutvinning i Word-dokument
-
 
 ## Introduktion
 
@@ -122,14 +115,3 @@ Ja, du kan extrahera innehåll från både sidhuvuden och sidfoten med hjälp av
 ### Var kan jag hitta mer information om Aspose.Words för Python?
 
 För omfattande dokumentation och referenser, besök [här](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

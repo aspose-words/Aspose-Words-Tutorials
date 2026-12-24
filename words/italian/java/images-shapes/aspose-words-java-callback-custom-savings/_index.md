@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare il salvataggio personalizzato di pagine e immagini con callback Aspose.Words in Java
 
 ## Introduzione
@@ -316,13 +309,3 @@ Prova a implementare la soluzione oggi stesso e scopri in prima persona i vantag
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/words/10)
 
 Seguendo questa guida, puoi implementare efficacemente funzionalità di salvataggio documenti personalizzate nelle tue applicazioni Java utilizzando le callback di Aspose.Words. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

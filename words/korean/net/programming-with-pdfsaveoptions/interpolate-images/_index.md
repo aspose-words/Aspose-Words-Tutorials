@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서에서 이미지 보간
 
 ## 소개
@@ -109,14 +103,3 @@ Aspose.Words는 주로 PDF 이미지 보간을 지원합니다. 다른 형식의
 ### 문제가 발생하면 어디에서 도움을 받을 수 있나요?
 
 도움이 필요하면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/words/8) 커뮤니티와 Aspose 전문가로부터 도움을 받을 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

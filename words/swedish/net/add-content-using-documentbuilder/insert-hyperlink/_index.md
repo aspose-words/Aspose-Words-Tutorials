@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga hyperlänk i Word-dokument
 
 ## Introduktion
@@ -131,14 +125,3 @@ De `InsertHyperlink` Metoden validerar inte URL:er, så det är viktigt att se t
 ### Är det möjligt att ta bort en hyperlänk efter att den har infogats?
 
 Ja, du kan ta bort en hyperlänk genom att gå till `FieldHyperlink` och ringer till `Remove` metod.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

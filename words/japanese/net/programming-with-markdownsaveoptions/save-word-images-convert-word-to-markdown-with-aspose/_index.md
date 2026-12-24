@@ -20,10 +20,6 @@ title: Word画像を保存 – AsposeでWordをMarkdownに変換
 url: /ja/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word画像を保存 – AsposeでWordをMarkdownに変換
 
 Ever needed to **save Word images** when you’re turning a `.docx` into Markdown? You’re not alone. Many developers hit a wall when the conversion drops pictures into a single blob or, worse, loses them entirely.  
@@ -241,8 +237,3 @@ Aspose.Words を使用して、**convert docx with images** を Markdown に変�
 - 同様のコールバックを使用して、他のエクスポート形式（HTML、PDF）も探索。  
 
 実際のプロジェクトで試してみて、命名ロジックを自分の規約に合わせて調整し、オートメーションに重い作業を任せましょう。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

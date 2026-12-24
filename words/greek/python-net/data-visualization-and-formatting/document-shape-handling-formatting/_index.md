@@ -7,12 +7,7 @@ weight: 13
 url: /el/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία οπτικά εντυπωσιακών σχημάτων και διατάξεων εγγράφων
-
 
 ## Εισαγωγή
 
@@ -105,9 +100,3 @@ image.text_wrapping.side = aw.drawing.TextWrappingSide.BOTH
 
 ### Υπάρχουν πιο προηγμένες δυνατότητες διαθέσιμες στο Aspose.Words για Python;
 Ναι, το Aspose.Words για Python προσφέρει ένα ευρύ φάσμα προηγμένων δυνατοτήτων, συμπεριλαμβανομένων πινάκων, γραφημάτων, υπερσυνδέσμων και άλλων, για τη δημιουργία δυναμικών και ελκυστικών εγγράφων.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

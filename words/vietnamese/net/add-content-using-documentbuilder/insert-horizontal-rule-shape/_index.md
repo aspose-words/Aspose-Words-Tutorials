@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hình dạng đường kẻ ngang trong tài liệu Word bằng Aspose.Words
 Trong hướng dẫn này, bạn sẽ học cách chèn một hình dạng đường kẻ ngang vào tài liệu Word một cách lập trình bằng Aspose.Words for .NET. Sử dụng các lớp Document và DocumentBuilder, chúng ta tạo một tài liệu mới, thêm một đoạn văn bản, và sau đó đặt một hình dạng đường ngang tại vị trí mong muốn. Đường kẻ ngang cung cấp một ranh giới trực quan có thể hữu ích cho việc ngắt phần hoặc nhấn mạnh trực quan.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Chắc chắn; đường kẻ được lưu dưới dạng một hình dạng
 
 **Q: Điều gì sẽ xảy ra nếu thư mục `dataDir` không tồn tại trước khi gọi `doc.Save(...)`?**  
 A: `doc.Save` sẽ ném ra một `DirectoryNotFoundException`; hãy đảm bảo thư mục đích tồn tại hoặc tạo nó bằng mã trước khi lưu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

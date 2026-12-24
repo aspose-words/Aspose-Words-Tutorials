@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anpassa temafärger och teckensnitt i Aspose.Words Java: En omfattande guide
 
 ## Introduktion
@@ -182,14 +175,3 @@ Genom att anpassa temafärger och teckensnitt i Aspose.Words Java kan utvecklare
 - **Gratis provperiod:** Testa funktioner innan du köper [här](https://releases.aspose.com/words/java/)
 - **Ansökan om tillfällig licens:** Testfunktioner utan begränsningar [här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** Få hjälp och dela insikter med andra användare på [Aspose-forumet](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: วิธีส่งออก LaTeX จาก DOCX – คู่มื�
 url: /th/net/programming-with-txtsaveoptions/how-to-export-latex-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก LaTeX จาก DOCX – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีการส่งออก LaTeX** จากเอกสาร Word โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียวที่มีปัญหานี้ นักพัฒนาจำนวนมากต้องการดึงสมการออกจากไฟล์ *.docx* แล้วใส่ลงในกระบวนการ plain‑text, และวิธีคัดลอก‑วางทั่วไปมักกลายเป็นความยุ่งยากอย่างรวดเร็ว.
@@ -171,8 +167,3 @@ txtSaveOptions.OfficeMathExportMode = OfficeMathExportMode.Text;
 - ศึกษาฟีเจอร์ **MailMerge** ของ Aspose.Words เพื่อสร้างไฟล์ DOCX จำนวนมากโดยอัตโนมัติ แล้วทำการแปลงเป็นชุดตามวิธีที่แสดงในที่นี้.
 
 มีคำถามเพิ่มเติมไหม? ทิ้งคอมเมนต์, ทดลอง, แล้วให้ LaTeX ไหลลื่น! coding สนุกนะ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

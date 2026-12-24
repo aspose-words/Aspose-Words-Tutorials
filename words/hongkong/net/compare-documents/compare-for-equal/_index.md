@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中比較相等
 
 ## 介紹
@@ -99,15 +93,3 @@ Aspose.Words for .NET 將在比較過程中包含追蹤的更改，讓您可以�
 
 ### Aspose.Words for .NET 是否支援英語以外的語言比較？
 是的，Aspose.Words for .NET 支援多種語言的文檔比較。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word
 
 ## مقدمة
@@ -206,13 +200,3 @@ Aspose.Words for Java هي مكتبة Java تسمح للمطورين بإنشا�
 ### 5. ما مدى تكرار تحديث Aspose.Words لـ Java؟
 
 تقوم Aspose بإصدار تحديثات وتحسينات لمكتباتها بشكل منتظم، مما يضمن الأداء الأمثل ومعالجة أي مشكلات قد تنشأ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

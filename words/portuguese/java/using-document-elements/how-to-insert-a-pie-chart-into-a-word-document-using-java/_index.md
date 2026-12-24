@@ -53,10 +53,6 @@ title: Como inserir um gráfico de pizza em um documento Word usando Java
 url: /pt/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como inserir um gráfico de pizza em um documento Word usando Java
 
 Se você precisa **how to insert pie chart** em um arquivo Word, este guia o conduzirá por todo o processo. Você verá como **create pie chart in Word**, exibir porcentagens em cada fatia e adicionar linhas de ligação para um visual refinado.
@@ -260,8 +256,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Ocultar eixo do gráfico em um documento Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Criar um gráfico de linhas no Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

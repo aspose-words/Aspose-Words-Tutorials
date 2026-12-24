@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automazione delle parole semplificata
 
 ## Introduzione
@@ -185,14 +179,3 @@ Assolutamente sì! Aspose.Words consente di estrarre testo dai documenti Word, r
 
 ### Aspose.Words supporta la manipolazione di documenti basata sul cloud?
 Sì, Aspose.Words può essere integrato perfettamente con le piattaforme cloud, il che lo rende una scelta eccellente per le applicazioni basate su cloud.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

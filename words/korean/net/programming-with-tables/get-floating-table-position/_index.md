@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 플로팅 테이블 위치 가져오기
 
 ## 소개
@@ -118,14 +112,3 @@ Aspose.Words for .NET을 사용하면 문서 조작 및 자동화에 무한한 �
 
 ### Aspose.Words for .NET에 대한 자세한 정보와 리소스는 어디에서 찾을 수 있나요?
 자세한 문서와 리소스는 다음에서 찾을 수 있습니다. [.NET 문서 페이지용 Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

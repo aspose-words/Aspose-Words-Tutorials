@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول منسق في Word باستخدام Aspose.Words
 
 يوضح هذا المثال كيفية إنشاء مستند Word يحتوي على جدول مُنسّق باستخدام Aspose.Words لـ .NET. ستتعلم كيفية تهيئة مستند جديد، وإعداد جدول بتنسيق صفوف وتبطين مُحددين، وحفظ المستند في مسار مُحدد. يُعد هذا الدليل مثاليًا للمطورين الذين يتطلعون إلى تحسين قدراتهم في إنشاء المستندات باستخدام Aspose.Words.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 1. تثبيت Aspose.Words لـ .NET: استخدم مدير الحزم NuGet لتثبيت Aspose.Words. يمكنك تشغيل الأمر التالي في وحدة تحكم مدير الحزم:
    ```
@@ -39,12 +27,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Groepsvorm toevoegen
 
 ## Invoering
@@ -143,14 +137,3 @@ Ja, u kunt tekst aan vormen toevoegen met behulp van de `AppendChild` methode om
 
 ### Is het mogelijk om vormen dynamisch te groeperen op basis van gebruikersinvoer?
 Ja, u kunt dynamisch vormen maken en groeperen op basis van gebruikersinvoer door de eigenschappen en methoden dienovereenkomstig aan te passen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

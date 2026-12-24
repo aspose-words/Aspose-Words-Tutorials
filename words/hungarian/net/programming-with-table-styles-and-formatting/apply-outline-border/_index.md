@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Körvonal szegélyének alkalmazása
 
 ## Bevezetés
@@ -138,14 +132,3 @@ Természetesen! Bármelyik elérhető színt használhatod. `System.Drawing.Colo
 
 ### Hogyan tudom vízszintesen középre igazítani a táblázatot?  
 A `table.Alignment = TableAlignment.Center;` A kódban a sor vízszintesen középre igazítja a táblázatot az oldalon.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

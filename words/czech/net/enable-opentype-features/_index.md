@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolit funkce OpenType
 
 Naučte se, jak povolit funkce OpenType ve vašich dokumentech Word pomocí Aspose.Words pro .NET. Tento podrobný návod vás krok za krokem provede používáním funkcí OpenType, jako jsou ligatury, stylistické alternativy, kontextové substituce a další. Naučte se, jak tyto funkce povolit pro zlepšení typografie a vzhledu vašich dokumentů Word.
@@ -21,14 +15,3 @@ Naučte se, jak povolit funkce OpenType ve vašich dokumentech Word pomocí Aspo
 | Název | Popis |
 | --- | --- |
 | [Funkce otevřeného typu](./open-type-features/) | Naučte se, jak povolit funkce OpenType v dokumentech Word pomocí Aspose.Words pro .NET v tomto podrobném návodu krok za krokem. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Buat PDF Aksesibel dari Word – Panduan Pemrograman Lengkap
 url: /id/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF Aksesibel dari Word – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create accessible PDF** langsung dari dokumen Word tanpa harus mencari‑cari pengaturan yang tak berujung? Anda tidak sendirian—aksesibilitas adalah keharusan, terutama untuk konten hukum, pendidikan, atau korporat yang harus memenuhi standar PDF/UA‑1. Dalam panduan ini kami akan menunjukkan cara mengonversi `.docx` menjadi PDF yang sepenuhnya patuh, langkah demi langkah.
@@ -171,8 +167,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 
 - [Buat PDF Aksesibel dari Word – Panduan Lengkap](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Konversi File Word ke PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

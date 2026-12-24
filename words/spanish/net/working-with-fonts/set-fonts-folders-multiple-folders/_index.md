@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer carpetas de fuentes en varias carpetas
 
 ## Introducción
@@ -109,14 +103,3 @@ No hay un límite estricto para la cantidad de carpetas de fuentes. Sin embargo,
 
 ### ¿Cómo puedo comprobar qué fuentes se están utilizando en mi documento?
 Puedes utilizar el `FontSettings.GetFontsSources` método para recuperar e inspeccionar las fuentes configuradas actualmente para su documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

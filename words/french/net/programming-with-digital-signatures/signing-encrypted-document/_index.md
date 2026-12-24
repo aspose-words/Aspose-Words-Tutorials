@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signature d'un document Word crypté
 
 ## Introduction
@@ -117,14 +111,3 @@ Oui, Aspose.Words vous permet également d'ajouter des signatures numériques vi
 
 ### Existe-t-il un moyen de vérifier la signature ?
 Oui, vous pouvez utiliser le `DigitalSignatureUtil.Verify` méthode pour vérifier les signatures.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

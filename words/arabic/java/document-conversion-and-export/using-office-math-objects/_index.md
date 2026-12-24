@@ -9,12 +9,6 @@ url: /ar/java/document-conversion-and-export/using-office-math-objects/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام كائنات Office Math في Aspose.Words للـ Java
 
 ## مقدمة حول استخدام كائنات Office Math في Aspose.Words للـ Java
@@ -138,11 +132,3 @@ doc.save("Your Directory Path" + "ModifiedOfficeMath.docx");
 **آخر تحديث:** 2025-12-15  
 **تم الاختبار مع:** Aspose.Words for Java 24.12 (أحدث نسخة وقت كتابة هذا الدليل)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

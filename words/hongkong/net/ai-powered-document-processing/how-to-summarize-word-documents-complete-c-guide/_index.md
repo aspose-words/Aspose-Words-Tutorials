@@ -20,10 +20,6 @@ title: 如何彙總 Word 文件 – 完整 C# 指南
 url: /zh-hant/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何摘要 Word 文件 – 完整 C# 指南
 
 有沒有想過 **如何摘要 word** 檔案，而不必把段落複製貼上到筆記應用程式？你並不是唯一有此需求的人。在許多專案中——法律審查、研究摘要或快速狀態報告——要快速掌握大型 `.docx` 的重點是一大痛點。  
@@ -206,8 +202,3 @@ class Program
 --- 
 
 *想深入探索嗎？請查看我們關於「**generate PDF with Aspose.Words**」與「**integrate Azure OpenAI with C#**」的教學，深入了解文件自動化。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Word’ten LaTeX Nasıl Dışa Aktarılır – LaTeX Dışa Aktarma İçi
 url: /tr/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den LaTeX'i Dışa Aktarma – LaTeX Dışa Aktarma İçin Tam Kılavuz
 
 Word belgesinden **LaTeX'i nasıl dışa aktaracağınızı** manuel olarak her denklemi kopyalamadan hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, OfficeMath içeren bir `.docx` dosyasını zaten LaTeX işaretlemesi içeren düz metin dosyasına dönüştürmek istiyor ve bunu güvenilir, programatik bir şekilde yapmak istiyor.
@@ -205,14 +201,8 @@ Zor bir belgeniz mi var ya da lisanslama hakkında sorunuz mu var? Aşağıya yo
 
 ![Denklemler gösteren dışa aktarılmış LaTeX metin dosyasının ekran görüntüsü](/images/exported-latex-sample.png "Denklemlerle dışa aktarılmış LaTeX metin dosyası – nasıl LaTeX dışa aktarılır")
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

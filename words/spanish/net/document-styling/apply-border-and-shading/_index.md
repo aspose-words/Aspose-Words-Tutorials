@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar bordes y sombreado a un párrafo en Aspose.Words
 Aspose.Words para .NET permite a los desarrolladores crear documentos de Word con formato enriquecido mediante programación. Este ejemplo muestra cómo aplicar bordes y sombreado a un párrafo de un documento de Word con Aspose.Words. Aprenderá a configurar bordes de doble línea y sombreado cruzado diagonal con colores personalizados para lograr un aspecto elegante y profesional. El fragmento de código C# proporcionado simplifica el proceso de implementación, lo que lo convierte en la solución ideal para desarrolladores que buscan mejorar la estética de los documentos mediante programación.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 
 1. Descargar Aspose.Words para .NET  
@@ -39,16 +27,6 @@ Aspose.Words para .NET permite a los desarrolladores crear documentos de Word co
    using Aspose.Words.Drawing;
    ```  
 
-
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

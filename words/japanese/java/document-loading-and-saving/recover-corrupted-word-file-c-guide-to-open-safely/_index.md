@@ -19,10 +19,6 @@ title: 破損したWordファイルを復元 – 安全に開くためのC#ガ�
 url: /ja/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損した Word ファイルの復元 – 完全 C# チュートリアル
 
 破損した Word ファイルを **破損した Word ファイルを復元** しようとして、意味不明なエラーメッセージに直面したことはありませんか？ あなただけではありません。多くのオフィスでは、1つの損傷した *.docx* が締め切りを止めてしまい、通常の「ただ開くだけ」トリックがうまくいかないことがあります。
@@ -284,8 +280,3 @@ A: **DocX** や **Open XML SDK** などのオープンソースライブラリ�
 <img src="recover-word.png" alt="Recover corrupted word file illustration">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

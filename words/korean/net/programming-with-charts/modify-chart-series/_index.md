@@ -55,23 +55,11 @@ og_description: Aspose.Words for .NET을 사용하여 Word 파일에서 차트 �
 og_image_alt: Aspose.Words for .NET을 사용해 시리즈 데이터를 업데이트하기 전후의 열 차트가 포함된 Word 문서를 보여주는 가이드.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서의 차트 시리즈 데이터를 업데이트합니다.
 이 튜토리얼은 열 차트가 포함된 Word 문서를 생성한 뒤 파일을 다시 열어 기존 차트 시리즈를 가져오고 데이터 포인트를 수정하여 차트가 새로운 값을 표시하도록 문서를 저장하는 방법을 보여줍니다. 단계별 코드를 따라 하면 Aspose.Words for .NET으로 차트 데이터를 프로그래밍 방식으로 조정하는 것이 얼마나 간단한지 확인할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -114,12 +102,3 @@ A: 존재하지 않는 시리즈에 접근하려고 하면 `ArgumentOutOfRangeEx
 
 **Q: 차트를 수정한 후 원본 `document`를 다시 저장해야 하나요, 아니면 `openedDoc`을 저장하는 것으로 충분한가요?**  
 A: `openedDoc`을 저장하면 충분합니다. 왜냐하면 수정된 차트를 포함하고 있는 문서 인스턴스가 `openedDoc`이기 때문이며, 원본 `document`는 초기 파일을 만들 때만 사용되었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

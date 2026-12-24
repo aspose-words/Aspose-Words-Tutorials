@@ -53,10 +53,6 @@ title: 如何在 Java 中載入 Markdown – 完整指南
 url: /zh-hant/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中載入 Markdown – 完整指南
 
 有沒有想過在 Java 應用程式中 **如何載入 markdown** 而不讓自己抓狂？您並不是唯一有此困擾的人。無論您是要構建靜態網站產生器、文件門戶，或只是需要即時將 Markdown 轉換成 PDF，掌握這個流程都能大幅提升生產力。
@@ -292,8 +288,3 @@ Text : Item 2
 - [精通 Aspose.Words for Java 的 Markdown 載入選項](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [精通 Aspose Words Java 的 Markdown 載入選項](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [精通 Aspose Words Java 的 Markdown 載入選項](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

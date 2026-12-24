@@ -35,10 +35,6 @@ title: Wie man das Forms2Ole‑Steuerelement in Word mit C# und Aspose.Words ein
 url: /de/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man das Forms2Ole‑Steuerelement in Word mit C# und Aspose.Words einfügt
 
 Wenn Sie **ein Forms2Ole‑Steuerelement in Word einfügen** müssen, zeigt Ihnen dieses Tutorial genau, wie Sie dies mit C# erledigen. Egal, ob Sie eine ausfüllbare Vorlage erstellen oder die Formularerstellung automatisieren, die nachstehende Lösung ermöglicht es Ihnen, programmgesteuert eine Schaltfläche hinzuzufügen.
@@ -207,8 +203,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine OLE‑Befehlsschaltfläche in ein Word‑Dokument mit C# einfügt](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [Wie man ein ActiveX‑Steuerelement in Word mit Aspose.Words hinzufügt – Schritt‑für‑Schritt‑Anleitung](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Befehlsschaltfläche zu Word‑Dokument mit Aspose.Words hinzufügen – Komplett‑Leitfaden](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

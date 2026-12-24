@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx konvertálása Epub-ba
 
 ## Bevezetés
@@ -71,15 +65,3 @@ Látogassa meg a [Aspose.Words .NET dokumentációhoz](https://reference.aspose.
 
 ### Hogyan kaphatok támogatást az Aspose.Words-szel kapcsolatos problémákhoz?
 Támogatásért látogassa meg a [Aspose.Words fórum](https://forum.aspose.com/c/words/8) ahol kérdéseket tehet fel és kapcsolatba léphet a közösséggel.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

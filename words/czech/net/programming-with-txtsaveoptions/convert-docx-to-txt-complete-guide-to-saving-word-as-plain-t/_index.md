@@ -23,10 +23,6 @@ title: Převod docx na txt – Kompletní průvodce ukládáním Wordu jako pros
 url: /cs/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na txt – Kompletní průvodce ukládáním Wordu jako prostý text
 
 Už jste někdy potřebovali **convert docx to txt**, ale nebyli jste si jisti, jak zachovat matematické rovnice? Nejste jediní. Mnoho vývojářů narazí na problém, když zjistí, že jednoduchý export do textu odstraní Office Math a jejich vědecké dokumenty se stanou nepoužitelnými.  
@@ -248,8 +244,3 @@ Jste připraveni na další krok? Zkuste kombinovat tento konvertor se statický
 ![Diagram showing the conversion flow from DOCX → Aspose.Words → LaTeX‑enhanced TXT file](convert-docx-to-txt-flow.png "convert docx to txt flow diagram")
 
 *Neváhejte zanechat komentář, pokud narazíte na problémy, nebo se podělit, jak jste rozšířili skript pro své vlastní projekty. Šťastné programování!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

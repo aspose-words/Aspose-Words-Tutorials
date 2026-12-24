@@ -22,10 +22,6 @@ title: Aspose.Words में चेतावनियों को कैसे
 url: /hi/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words में चेतावनियों को कैप्चर कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **कैसे चेतावनियों को कैप्चर करें** जब Aspose.Words कोई दस्तावेज़ लोड करता है? कई वास्तविक‑दुनिया प्रोजेक्ट्स में आपको फ़ॉन्ट‑सब्स्टिट्यूशन अलर्ट, डिप्रिकेटेड‑फ़ीचर नोट्स, या यहाँ तक कि सुरक्षा‑संबंधी संदेश भी मिल सकते हैं। इन्हें अनदेखा करना ऐसे है जैसे टूटे हुए विंडशील्ड के साथ गाड़ी चलाना—आप गंतव्य तक पहुँच सकते हैं, लेकिन आपको कभी पता नहीं चलेगा कि कब कुछ बिगड़ने वाला है।
@@ -268,8 +264,3 @@ public class HtmlWarningHandler : IWarningCallback
 अगला कदम? `Console.WriteLine` कॉल को Serilog जैसे स्ट्रक्चर्ड लॉगर से बदलें, या चेतावनियों को Application Insights में पुश करके रीयल‑टाइम मॉनिटरिंग प्राप्त करें। यदि आपको डॉक्यूमेंट लोड होने के बाद उसकी सामग्री की जाँच करनी है तो `DocumentVisitor` पैटर्न भी एक्सप्लोर कर सकते हैं।
 
 क्या आपके पास अन्य चेतावनी प्रकारों या फ़ॉन्ट‑एम्बेडिंग स्ट्रैटेजी के बारे में प्रश्न हैं? नीचे कमेंट करें—हैप्पी कोडिंग!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

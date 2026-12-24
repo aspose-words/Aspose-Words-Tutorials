@@ -25,10 +25,6 @@ title: Δημιουργία προειδοποιητικής συνάρτηση�
 url: /el/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία callback προειδοποίησης – Φόρτωση εγγράφου Word & ανίχνευση ελλιπών γραμματοσειρών
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε callback προειδοποίησης** κατά τη φόρτωση ενός εγγράφου Word και να αναρωτηθείτε γιατί ορισμένες γραμματοσειρές εξαφανίζονται; Δεν είστε ο μόνος. Σε πολλές επιχειρηματικές εφαρμογές, οι ελλιπείς γραμματοσειρές προκαλούν καταστροφές διάταξης, και χωρίς ένα σωστό callback μπορεί να μην παρατηρήσετε καν το πρόβλημα.  
@@ -246,8 +242,3 @@ namespace FontWarningDemo
 Έχετε ερωτήσεις για κάποιο συγκεκριμένο edge case — όπως η διαχείριση χαρακτηριστικών OpenType ή η αντιμετώπιση κρυπτογραφημένων αρχείων DOCX; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปรียบเทียบตัวเลือกในเอกสาร Word
 
 ## การแนะนำ
@@ -138,14 +132,3 @@ Aspose.Words สำหรับ .NET เปรียบเทียบเอก�
 
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน  
 คุณสามารถค้นหาตัวอย่างเพิ่มเติมและเอกสารรายละเอียดได้ที่ [Aspose.Words สำหรับเอกสาร .NET](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

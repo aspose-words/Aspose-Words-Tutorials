@@ -51,10 +51,6 @@ title: Hogyan exportáljunk Word-et PDF-be, és generáljunk hozzáférhető PDF
 url: /hu/python/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Word-et PDF-be és generáljunk hozzáférhető PDF/UA fájlt
 
 Ha Word-et kell PDF-be exportálnia, miközben a fájl hozzáférhető marad, ez az útmutató megmutatja, hogyan teheti ezt meg az Aspose.Words segítségével. Megtanulja, hogyan töltsön be egy Word-dokumentumot, konvertálja a docx-et PDF-be, és generáljon hozzáférhető PDF/UA fájlt néhány kódsorral.
@@ -234,8 +230,3 @@ Most már tudja, hogyan **exportálja a Word-et PDF-be**, és hogyan állítson 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
 - [Word dokumentum struktúrájának exportálása PDF-dokumentumba](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Enregistrer le document Word – Définir les paramètres de police, gér
 url: /fr/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un document Word – Configurer les paramètres de police, gérer les polices manquantes
 
 Vous avez déjà eu besoin d'**enregistrer un document Word** mais le fichier source utilise des polices que votre serveur ne possède pas ? C’est un problème fréquent qui peut transformer une chaîne d’automatisation fluide en un vrai casse‑tête.  
@@ -211,8 +207,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Run the program, watch the console for any **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

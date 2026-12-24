@@ -56,10 +56,6 @@ title: Tạo tài liệu Word trống và thêm bóng cho hình dạng – Hư�
 url: /vi/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu Word Trống và Thêm Bóng cho Hình – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **create blank Word document** và sau đó làm cho một hình nổi bật với bóng nhẹ? Bạn không phải là người duy nhất. Trong nhiều báo cáo, tờ rơi, hoặc bảng điều khiển nội bộ, một chút độ sâu có thể biến một hình chữ nhật phẳng thành một tín hiệu trực quan thu hút mắt.
@@ -247,8 +243,3 @@ Bạn đã thử một cách khác? Để lại bình luận bên dưới—chia
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo Hình Chữ Nhật trong Word bằng Aspose.Words – Hướng Dẫn Từng Bước](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

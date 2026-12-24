@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản Utf8
 
 ## Giới thiệu
@@ -106,14 +100,3 @@ Có, Aspose.Words for .NET tương thích với .NET Core, khiến nó trở nê
 ### Tôi có thể tìm thêm tài liệu và hỗ trợ ở đâu?
 
 Để biết thêm tài liệu, hãy truy cập [Aspose.Words cho tài liệu .NET](https://reference.aspose.com/words/net/). Nếu bạn cần hỗ trợ, hãy kiểm tra [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

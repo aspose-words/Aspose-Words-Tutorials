@@ -39,10 +39,6 @@ title: Cara membuat tombol perintah ActiveX di Word menggunakan C#
 url: /id/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat tombol perintah ActiveX di Word menggunakan C#
 
 Jika Anda perlu **membuat tombol perintah ActiveX** di dalam file Word, panduan ini menunjukkan langkah‑langkah tepatnya. Dengan menggunakan Aspose.Words untuk .NET Anda dapat menambahkan, memposisikan, dan mengonfigurasi tombol sepenuhnya dari kode C#.
@@ -207,8 +203,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Buat bentuk persegi panjang di Word dengan Aspose.Words – Panduan Langkah‑per‑Langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Buat Dokumen Word dengan Tabel Menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

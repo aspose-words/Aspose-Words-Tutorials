@@ -24,10 +24,6 @@ title: Dokumentum mentése PDF-ként az Aspose.Words segítségével – Teljes 
 url: /hu/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése PDF-be az Aspose.Words segítségével – Teljes C# útmutató
 
 Valaha szükséged volt **dokumentum mentése PDF-be**, de nem tudtad, hogyan tartsd meg minden betűtípust? Nem vagy egyedül. Sok vállalati projektben a kapott Word fájlok olyan betűtípusokra hivatkoznak, amelyek egyszerűen nincsenek telepítve a szerveren, és a konverzió csendben helyettesíti őket.  
@@ -230,8 +226,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 Egy mondatban összefoglalva: *Töltsd be a Word fájlt, csatolj egy figyelmeztetési gyűjteményt, ments PDF-be, majd iteráld a figyelmeztetéseket a betűtípus-helyettesítések naplózásához.*  
 
 Ha más kontextusban szeretnél **convert Word to PDF** megoldást, érdemes megvizsgálni az Aspose.Words fejlett beállításait, például a `PdfSaveOptions`-t képtömörítéshez, PDF/A megfelelőséghez vagy digitális aláírásokhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

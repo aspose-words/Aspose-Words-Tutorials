@@ -20,10 +20,6 @@ title: كيفية إضافة الظل في C# – دليل البرمجة الك
 url: /ar/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة الظل في C# – دليل برمجة كامل
 
 إضافة الظل في C# هي حاجة شائعة عندما تريد أن تبرز رسوماتك من الصفحة. في هذا الدرس سنستعرض الخطوات الدقيقة لإعداد ظل الشكل، بما في ذلك كيفية ضبط مسافة الظل، تعديل الضبابية، واختيار اللون المناسب.
@@ -248,8 +244,3 @@ dotnet run
 كل تعديل يعزز المفاهيم الأساسية نفسها، لذا ستصبح مرتاحًا في تخصيص الظلال لأي سيناريو.
 
 هل لديك أسئلة أخرى؟ اترك تعليقًا، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Maak een cirkeldiagram in Word met Java – stap‑voor‑stap gids
 url: /nl/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een taartdiagram in Word met Java – stapsgewijze handleiding
 
 Als je **een taartdiagram in Word** programmatisch wilt maken, laat deze gids je precies zien hoe je dat doet met Java en Aspose.Words. Je leert de volledige workflow, van het invoegen van het diagram tot het toevoegen van gegevenspunten en het roteren van de eerste part.
@@ -200,8 +196,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een kolomdiagram te maken met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

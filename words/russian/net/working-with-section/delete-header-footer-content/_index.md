@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить содержимое верхнего и нижнего колонтитула
 
 ## Введение
@@ -122,15 +116,3 @@ foreach (Section section in doc.Sections)
 ### Могу ли я попробовать Aspose.Words для .NET бесплатно?
 
 Да, вы можете загрузить бесплатную пробную версию [здесь](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

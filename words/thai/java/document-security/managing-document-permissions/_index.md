@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการสิทธิ์การอนุญาตเอกสาร
-
 
 ## การแนะนำ
 
@@ -102,13 +95,3 @@ doc.save("unprotected_document.docx");
 ตอนนี้คุณมีความเข้าใจที่มั่นคงเกี่ยวกับการจัดการสิทธิ์เอกสารโดยใช้ Aspose.Words สำหรับ Java แล้ว ถึงเวลาที่จะนำความรู้นี้ไปปฏิบัติจริง ปรับปรุงกระบวนการจัดการเอกสารของคุณและปกป้องข้อมูลของคุณได้อย่างง่ายดาย
 
 โปรดจำไว้ว่าการรักษาความปลอดภัยเอกสารเป็นกระบวนการต่อเนื่อง ดังนั้นจงเฝ้าระวังและใช้ประโยชน์จากฟีเจอร์อันทรงพลังที่นำเสนอโดย Aspose.Words สำหรับ Java เพื่อปกป้องเอกสารอันมีค่าของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

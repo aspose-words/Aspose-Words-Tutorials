@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie wykresu bąbelkowego w programie Word za pomocą Aspose.Words
 
 Łatwo dodaj wykres bąbelkowy do dokumentu Word za pomocą Aspose.Words dla .NET! Ten przewodnik przeprowadzi Cię przez proces tworzenia nowego dokumentu, wstawiania wykresu bąbelkowego, dodawania serii danych z wartościami X, Y i rozmiaru oraz zapisywania dokumentu. Dzięki Aspose.Words programowe przetwarzanie dokumentów Word nigdy nie było łatwiejsze.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 
 1. Pobierz Aspose.Words dla .NET  
@@ -46,12 +34,3 @@
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

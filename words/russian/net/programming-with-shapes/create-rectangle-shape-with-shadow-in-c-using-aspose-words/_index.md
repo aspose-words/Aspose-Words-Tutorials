@@ -23,10 +23,6 @@ title: Создать прямоугольную форму с тенью в C# 
 url: /ru/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание прямоугольной фигуры с тенью в C# с использованием Aspose.Words
 
 Когда‑нибудь вам нужно было **create rectangle shape** в документе Word, но вы не знали, как добавить к нему нежную падающую тень? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда впервые начинают работать с автоматизацией документов. В этом руководстве мы подробно покажем, как **add shadow to shape** с помощью Aspose.Words, а также ответим на вопросы «**how to add shadow**», «**how to create rectangle**» и «**how to set shadow**».
@@ -173,8 +169,3 @@ rounded.Shadow.Enabled = true; // shadow works the same way
 Не стесняйтесь экспериментировать с разными цветами, углами или даже градиентными заливками. API достаточно гибок, чтобы вы могли создавать профессионально выглядящие документы, не открывая Word вручную.
 
 Счастливого кодинга! Если возникнут проблемы, оставьте комментарий ниже или загляните на форумы Aspose.Words — сообщество быстро поможет.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

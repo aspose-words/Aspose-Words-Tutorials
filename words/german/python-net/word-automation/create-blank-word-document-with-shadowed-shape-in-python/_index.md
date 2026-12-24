@@ -37,10 +37,6 @@ title: Erstelle ein leeres Word‑Dokument mit schattierter Form in Python
 url: /de/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leeres Word-Dokument mit schattierter Form in Python erstellen
 
 Wenn Sie ein **leeres Word-Dokument** erstellen und eine benutzerdefinierte Grafik hinzufügen müssen, deckt dieser Leitfaden alles ab. Wir führen Sie Schritt für Schritt durch das **Einfügen einer Form in Word**, das Anwenden einer **äußeren Schattenform** und schließlich das **Speichern als PDF mit Python**.
@@ -195,8 +191,3 @@ Viel Spaß beim Coden!
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [PDF aus Word erstellen – Vollständiger Python‑Leitfaden mit Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

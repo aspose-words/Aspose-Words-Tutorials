@@ -60,10 +60,6 @@ title: Word opslaan als PDF met Aspose.Words – Complete Java-gids
 url: /nl/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als PDF – Complete Java-gids
 
 Heb je ooit **Word als PDF opslaan** moeten vanuit een Java‑app, maar wist je niet welke bibliotheek je kunt vertrouwen? Je bent niet alleen. Veel ontwikkelaars worstelen met het converteren van DOCX‑bestanden terwijl ze de lay-out behouden, vooral wanneer zwevende vormen betrokken zijn.  
@@ -245,7 +241,6 @@ public class PdfFloatingShapeTagDemo {
 
 Uitvoeren
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -253,8 +248,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Word naar PDF converteren met Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Hoe een document opslaan als PDF met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Word naar PDF converteren met Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

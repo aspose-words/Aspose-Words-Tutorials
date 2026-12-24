@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทนที่ข้อความในตาราง
 
 ## การแนะนำ
@@ -111,14 +105,3 @@ Aspose.Words สำหรับ .NET ช่วยให้คุณสามา�
 
 ### จะเกิดอะไรขึ้นถ้าข้อความที่ต้องการแทนที่มีอักขระพิเศษ?
 อักขระพิเศษต้องได้รับการหลีกเลี่ยงหรือจัดการอย่างถูกต้องโดยใช้วิธีการที่เหมาะสมที่ Aspose.Words จัดทำไว้สำหรับ .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

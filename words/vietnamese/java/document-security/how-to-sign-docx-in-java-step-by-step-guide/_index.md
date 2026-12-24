@@ -49,10 +49,6 @@ title: Cách ký file docx trong Java – hướng dẫn từng bước
 url: /vi/java/document-security/how-to-sign-docx-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách ký file docx trong Java – hướng dẫn từng bước
 
 Nếu bạn cần **cách ký docx** từ một ứng dụng Java, hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình. Bạn sẽ học cách ký tài liệu Word một cách lập trình bằng chứng chỉ PFX và mức ký XAdES EPES.
@@ -212,8 +208,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Quản lý Chữ ký Kỹ thuật số Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Cách Tạo Phạm vi Có Thể Chỉnh Sửa trong Tài liệu Chỉ Đọc Sử dụng Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Cách Tải Tài liệu Word với Aspose.Words Java: Hướng dẫn Toàn diện](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

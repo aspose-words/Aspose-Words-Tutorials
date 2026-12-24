@@ -49,10 +49,6 @@ title: Wie man ein Inhaltssteuerelement in ein Word‑Dokument mit Aspose.Words 
 url: /de/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Content‑Control‑Wort in einem Word‑Dokument mit Aspose.Words hinzufügt
 
 Wenn Sie ein **content control word** zu einer Word‑Datei **hinzufügen** müssen, zeigt Ihnen dieses Tutorial genau, wie Sie das mit der Aspose.Words für .NET‑Bibliothek erledigen. Egal, ob Sie ein formularähnliches Dokument erstellen oder die Dateneingabe automatisieren, Sie lernen **wie man ein content control erstellt**, das die Mitarbeiter‑ID in einem einzigen Schritt erfasst.
@@ -144,17 +140,10 @@ Sie wissen jetzt, wie Sie ein **content control word** zu einem Word‑Dokument 
 
 Als Nächstes können Sie verwandte Themen erkunden, wie **Content‑Controls an XML‑Daten binden**, **wiederholbare Content‑Controls für Tabellen erstellen** oder **die Aspose.Words‑API verwenden, um Werte aus ausgefüllten Controls zu extrahieren**. Diese Erweiterungen ermöglichen den Bau vollwertiger, datengetriebener Word‑Formulare, ohne die Datei manuell öffnen zu müssen. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

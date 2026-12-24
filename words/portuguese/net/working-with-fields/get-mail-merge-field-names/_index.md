@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter nomes de campos de mala direta
 
 ## Introdução
@@ -118,14 +112,3 @@ Para obter suporte, você pode visitar o [Fórum Aspose](https://forum.aspose.co
 
 ### Como posso obter uma licença temporária para o Aspose.Words?
 Você pode solicitar uma licença temporária através de [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

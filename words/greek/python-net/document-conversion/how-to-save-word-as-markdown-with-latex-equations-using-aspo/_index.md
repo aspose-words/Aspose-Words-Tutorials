@@ -64,10 +64,6 @@ title: Πώς να αποθηκεύσετε το Word ως Markdown με εξι�
 url: /el/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε Word ως Markdown με εξισώσεις LaTeX χρησιμοποιώντας το Aspose.Words για Python
 
 Αν χρειάζεστε **αποθήκευση Word ως Markdown** διατηρώντας πολύπλοκες εξισώσεις, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Με τη ρύθμιση του `MarkdownSaveOptions` μπορείτε επίσης **να εξάγετε τις εξισώσεις Word σε LaTeX**, λαμβάνοντας ένα καθαρό, φορητό αρχείο Markdown που αποδίδει μαθηματικά σωστά σε οποιονδήποτε προβολέα που υποστηρίζει LaTeX.
@@ -250,8 +246,3 @@ python convert_to_md.py
 - [Save Word as Markdown – Complete Guide to Convert DOCX to Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [Save word as markdown – Export Math to LaTeX with Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [save docx as markdown – Export Word Math to LaTeX with Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

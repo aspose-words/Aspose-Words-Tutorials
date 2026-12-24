@@ -36,10 +36,6 @@ title: Vložení obdélníkového tvaru v Javě – seskupování a umístění 
 url: /cs/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení obdélníkového tvaru v Javě – Skupinování a umístění tvarů
 
 Už jste někdy potřebovali **insert rectangle shape** do Word dokumentu při psaní Java kódu? Nejste jediní — vývojáři vytvářející reporty, faktury nebo vlastní šablony na to narazí pořád. Dobrou zprávou je, že s několika řádky Aspose.Words for Java můžete **insert rectangle shape**, **set shape size**, **position shape** a dokonce **how to group shapes**, aby se pohybovaly jako jedna jednotka.
@@ -183,8 +179,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Vytvoření skupinového tvaru ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

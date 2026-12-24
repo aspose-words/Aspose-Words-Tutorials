@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liên kết
 
 ## Giới thiệu
@@ -89,14 +83,3 @@ Có, bạn có thể tạo siêu liên kết email bằng cách sử dụng `mai
 
 ### Tôi phải làm sao nếu cần liên kết đến một tài liệu được lưu trữ trên dịch vụ đám mây?
 Bạn có thể liên kết đến bất kỳ URL nào, bao gồm cả những URL trỏ đến tài liệu được lưu trữ trên dịch vụ đám mây, miễn là URL đó có thể truy cập được.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

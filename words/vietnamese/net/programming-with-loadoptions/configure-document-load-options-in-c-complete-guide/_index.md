@@ -71,10 +71,6 @@ title: Cấu hình các tùy chọn tải tài liệu trong C# – Hướng dẫ
 url: /vi/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình tùy chọn tải tài liệu trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **cấu hình tùy chọn tải tài liệu** trong C# vì hành vi tải mặc định không đáp ứng được yêu cầu? Có thể bạn đang gặp các trường hợp thay thế phông chữ không mong muốn hoặc muốn ghi lại mọi cảnh báo xuất hiện trong quá trình nhập tệp. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp thực tế, từ đầu tới cuối, không chỉ thiết lập các tùy chọn mà còn minh họa **callback cảnh báo** cho các cảnh báo thay thế phông chữ.
@@ -268,8 +264,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Làm chủ Aspose.Words Markdown Load Options trong Python để Nâng cao Xử lý Tài liệu](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Tối ưu hoá Tải Tài liệu với Các Tùy chọn HTML, RTF và TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Sử dụng Document Options và Settings trong Aspose.Words cho Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

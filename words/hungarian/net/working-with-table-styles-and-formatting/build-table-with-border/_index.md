@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatszegélyek módosítása Wordben az Aspose.Words használatával
  
 Az Aspose.Words for .NET egy hatékony függvénytár Word-dokumentumok programozott létrehozásához, szerkesztéséhez és kezeléséhez. Ebben a példában megtudhatja, hogyan kérhet le egy meglévő Word-dokumentumot, hogyan módosíthatja az első táblázat szegélyeit, és hogyan alkalmazhat egyéni formázást az Aspose.Words segítségével. Ez az útmutató végigvezeti Önt a meglévő szegélyek törlésében, a táblázat körüli és belüli zöld szegélyek alkalmazásában, valamint a frissített dokumentum mentésében. Ezzel a funkcióval hatékonyan javíthatja a táblázatok megjelenítését a Word-dokumentumokban.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 Az Aspose.Words for .NET használatának megkezdéséhez kövesse az alábbi lépéseket:  
 
@@ -42,12 +30,3 @@ Az Aspose.Words for .NET használatának megkezdéséhez kövesse az alábbi lé
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

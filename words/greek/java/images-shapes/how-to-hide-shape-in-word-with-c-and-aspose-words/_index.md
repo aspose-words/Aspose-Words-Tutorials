@@ -66,10 +66,6 @@ title: Πώς να κρύψετε σχήμα στο Word με C# και Aspose.W
 url: /el/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κρύψετε σχήμα στο Word με C# και Aspose.Words
 
 Εάν χρειάζεστε να κρύψετε ένα σχήμα στο Word ενώ διατηρείτε το σχήμα στη δομή του εγγράφου, αυτό το tutorial σας δείχνει ακριβώς πώς. Χρησιμοποιώντας το Aspose.Words για .NET μπορείτε να εισάγετε ένα σχήμα ορθογωνίου, να το κρύψετε και να διατηρήσετε τη θέση του για μετέπειτα επεξεργασία.
@@ -262,8 +258,3 @@ foreach (Shape s in doc.GetChildNodes(NodeType.Shape, true))
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Navigieren in Dokumentbereichen zur präzisen Bearbeitung
-
 
 ## Einführung
 
@@ -159,14 +152,3 @@ Sie können mithilfe der entsprechenden Methoden von Aspose.Words für Python ei
 ### Wo kann ich auf die Dokumentation zu Aspose.Words für Python zugreifen?
 
 Ausführliche Dokumentation und Referenzen finden Sie unter [Hier](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

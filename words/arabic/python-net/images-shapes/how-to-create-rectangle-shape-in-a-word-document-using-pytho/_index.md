@@ -35,10 +35,6 @@ title: كيفية إنشاء شكل مستطيل في مستند Word باستخ
 url: /ar/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء شكل مستطيل في مستند Word باستخدام Python
 
 إذا كنت بحاجة إلى **إنشاء شكل مستطيل** في ملف Word، فإن هذا الدليل يوضح لك حلاً كاملاً قابلاً للتنفيذ. ستتعرف على كيفية إضافة الشكل، تطبيق تأثير الظل، ضبط الضبابية، وأخيرًا **حفظ Word مع الشكل** بحيث يمكن فتح النتيجة في Microsoft Word أو أي عارض متوافق.
@@ -198,8 +194,3 @@ print(f"Document saved to {output_path}")
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

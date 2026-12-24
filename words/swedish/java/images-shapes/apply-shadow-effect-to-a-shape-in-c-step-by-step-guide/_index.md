@@ -25,10 +25,6 @@ title: Applicera skuggeffekt på en form i C# – Steg‑för‑steg‑guide
 url: /sv/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicera skuggeffekt på en form i C# – steg‑för‑steg‑guide
 
 Om du behöver **applicera skuggeffekt på en form i C#**, är du på rätt plats. Har du någonsin funderat på hur man *lägger till skugga på form* objekt utan att gräva igenom ändlösa dokument? Denna handledning ger dig en färdig‑att‑köra‑lösning, förklarar varför varje rad är viktig, och visar hur du justerar transparens och färg så att skuggan ser exakt ut som du föreställer dig. Under de kommande minuterna kommer vi att gå igenom allt från att hämta en form ur ett dokument till att anpassa dess `ShadowEffect`. I slutet kommer du att kunna **ändra skuggans transparens**, byta nyans med `how to change shadow color`, och till och med svara på den kvarstående frågan “*how to add shape shadow*?” som dyker upp under kodgranskningar.
@@ -241,8 +237,3 @@ När du öppnar det sparade dokumentet bör den första formen visa en **röd, h
 ## Slutsats
 
 Du har precis lärt dig hur du **applicerar skuggeffekt** på en form i C# med Aspose.Words, och du vet nu hur du **lägger till skugga på form**, **ändrar skuggans transparens**, och **hur man ändrar skuggans färg**. Det kompletta exemplet demonstrerar ett praktiskt arbetsflöde, förklarar resonemanget bakom varje
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

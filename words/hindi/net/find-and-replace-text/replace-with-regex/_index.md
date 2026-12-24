@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रेगेक्स से प्रतिस्थापित करें
 
 ## परिचय
@@ -111,14 +105,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceWithRegex.docx");
 
 ### क्या मैं वेब अनुप्रयोगों में .NET के लिए Aspose.Words का उपयोग कर सकता हूँ?  
 हां, .NET के लिए Aspose.Words बहुमुखी है और इसका उपयोग वेब, डेस्कटॉप और क्लाउड-आधारित अनुप्रयोगों सहित विभिन्न प्रकार के अनुप्रयोगों में किया जा सकता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ช่องว่างระหว่างข้อความภาษาเอเชียและภาษาละตินในเอกสาร Word
 
 ## การแนะนำ
@@ -111,14 +105,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีอัน�
 ### ฉันจะได้รับการสนับสนุนได้ที่ไหนหากประสบปัญหา?
 
 คุณสามารถรับการสนับสนุนจากชุมชน Aspose ได้ที่ [ฟอรั่ม](https://forum.aspose.com/c/words/8)พวกเขามีชุมชนที่พร้อมช่วยเหลือและทีมสนับสนุนที่ทุ่มเทเพื่อช่วยเหลือคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

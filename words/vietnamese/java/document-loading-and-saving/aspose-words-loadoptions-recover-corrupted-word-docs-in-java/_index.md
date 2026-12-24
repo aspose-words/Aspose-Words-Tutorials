@@ -23,10 +23,6 @@ title: aspose words loadoptions – Khôi phục tài liệu Word bị hỏng tr
 url: /vi/java/document-loading-and-saving/aspose-words-loadoptions-recover-corrupted-word-docs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose words loadoptions – Khôi phục tài liệu Word bị hỏng trong Java
 
 Bạn đã bao giờ cố gắng mở một tệp Word mà đột nhiên từ chối tải không? Đó là cảm giác như bị đấm vào bụng khi một khách hàng gửi cho bạn một **corrupted docx** và bạn không biết liệu có thể cứu được không. Tin tốt? Với **aspose words loadoptions** bạn có thể chỉ định cho Aspose.Words cách hành xử khi tài liệu bị hỏng, dù là ném ngoại lệ hay cố gắng sửa chữa im lặng.  
@@ -173,8 +169,3 @@ Bạn giờ đã có một công thức toàn diện, đầu‑tới‑cuối đ
 Sẵn sàng tiến xa hơn? Hãy thử thay `RecoveryMode.STRICT` bằng `REPAIR` trong một công việc batch, hoặc mở rộng ví dụ để tự động lưu tệp đã sửa vào một thư mục an toàn. Khả năng là vô hạn, và với Aspose.Words bạn đã sẵn sàng xử lý ngay cả những trục trặc Word khó chịu nhất.
 
 Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn tải sạch sẽ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

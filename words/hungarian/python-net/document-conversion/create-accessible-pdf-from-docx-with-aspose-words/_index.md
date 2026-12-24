@@ -58,10 +58,6 @@ title: Készítsen hozzáférhető PDF-et DOCX-ből az Aspose.Words használatá
 url: /hu/python/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása DOCX-ből hozzáférhető módon az Aspose.Words segítségével
 
 Ha **hozzáférhető PDF-et** szeretne létrehozni egy Word dokumentumból, ez az útmutató pontosan megmutatja, hogyan. A lépések követésével **docx‑t pdf‑re konvertálhat** PDF/UA megfelelőséggel, biztosítva, hogy a képernyőolvasó felhasználók problémamentesen navigálhassanak a fájlban.
@@ -219,8 +215,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hozzáférhető PDF létrehozása DOCX‑ből – Teljes útmutató](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Hozzáférhető PDF létrehozása Word‑ból – Konvertálás PDF/UA‑ra](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

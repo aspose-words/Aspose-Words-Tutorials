@@ -50,10 +50,6 @@ title: Aspose.Words के साथ भ्रष्ट वर्ड दस्�
 url: /hi/python/document-options-and-settings/recover-corrupted-word-document-with-aspose-words-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ भ्रष्ट Word दस्तावेज़ को पुनर्प्राप्त करें – चरण‑दर‑चरण Python गाइड
 
 यदि आपको **भ्रष्ट Word दस्तावेज़** को जल्दी से **पुनर्प्राप्त** करना है, तो यह ट्यूटोरियल Aspose.Words for Python के साथ इसे कैसे करना है, दिखाता है। सही लोड विकल्पों को कॉन्फ़िगर करके और उपयुक्त रिकवरी मोड चुनकर, आप एक क्षतिग्रस्त .docx फ़ाइल को खोल सकते हैं और उसे प्रोसेस करना जारी रख सकते हैं।
@@ -205,8 +201,3 @@ if __name__ == "__main__":
 
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

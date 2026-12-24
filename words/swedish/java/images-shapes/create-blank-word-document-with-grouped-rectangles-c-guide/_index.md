@@ -54,10 +54,6 @@ title: Skapa tomt Word-dokument med grupperade rektanglar – C#‑guide
 url: /sv/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tomt Word-dokument med grupperade rektanglar – C#-guide
 
 Har du någonsin behövt **create blank word document** som redan innehåller en uppsättning former, men var osäker på hur du får dem grupperade på ett snyggt sätt? Du är inte ensam. I många rapporterings- eller mallgenereringsscenarier vill du ha en ren duk med ett par rektanglar som fungerar som platshållare, och du vill att de ska röra sig tillsammans som en enhet.
@@ -255,8 +251,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

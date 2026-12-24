@@ -48,10 +48,6 @@ title: Leeres Word‑Dokument mit einem Schaltflächenbefehl erstellen – Schri
 url: /de/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leeres Word-Dokument mit einem Befehlsbutton erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie ein **blank word document** erstellen müssen, das einen interaktiven Button enthält, zeigt Ihnen dieses Tutorial genau, wie Sie das mit Aspose.Words für .NET erledigen. Sie lernen, **insert command button** einzufügen, das Aussehen anzupassen und es anklickbar zu machen – alles in wenigen Zeilen C#.
@@ -230,8 +226,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Gruppierungsform in Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
 - [Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

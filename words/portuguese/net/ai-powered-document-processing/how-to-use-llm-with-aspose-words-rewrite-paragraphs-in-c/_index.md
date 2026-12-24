@@ -24,10 +24,6 @@ title: Como usar LLM com Aspose.Words – Reescrever parágrafos em C#
 url: /pt/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar LLM com Aspose.Words – Reescrever Parágrafos em C#
 
 Já se perguntou **como usar LLM** para aprimorar um documento Word sem abri‑lo manualmente? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam *substituir o texto de um parágrafo* programaticamente, mas não têm um fluxo de trabalho limpo baseado em IA.  
@@ -268,8 +264,3 @@ Agora que você dominou **como usar LLM** para um único parágrafo, considere o
 Percorremos todo o fluxo de **como usar LLM** com Aspose.Words: carregar um documento, **conectar a LLM local**, extrair um parágrafo, **reescrever texto usando IA**, **substituir texto de parágrafo**, e finalmente salvar o resultado. O código é autocontido, funciona imediatamente e demonstra uma maneira prática de combinar IA com automação tradicional de documentos.
 
 Dê uma experimentada, ajuste os prompts e deixe
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

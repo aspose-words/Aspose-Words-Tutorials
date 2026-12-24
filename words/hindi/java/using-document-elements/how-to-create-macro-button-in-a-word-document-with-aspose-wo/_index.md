@@ -59,10 +59,6 @@ title: Aspose.Words for Java का उपयोग करके Word दस्�
 url: /hi/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में Aspose.Words for Java के साथ मैक्रो बटन कैसे बनाएं
 
 यदि आपको Word फ़ाइल में **मैक्रो बटन बनाना** है, तो यह गाइड आपको आवश्यक सटीक चरणों के माध्यम से ले जाएगा। आप सीखेंगे कि **कमांड बटन कैसे डालें**, **बटन का टेक्स्ट कैसे सेट करें**, और **मैक्रो को बटन से कैसे लिंक करें** ताकि दस्तावेज़ पूरी तरह इंटरैक्टिव बन सके।
@@ -248,8 +244,3 @@ public class MacroButtonDemo {
 - [Java का उपयोग करके Word दस्तावेज़ में कमांड बटन कैसे डालें](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Java के साथ Word दस्तावेज़ में बटन की स्थिति कैसे सेट करें](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Word में ActiveX बटन कैसे डालें – बटन कैप्शन सेट करें](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

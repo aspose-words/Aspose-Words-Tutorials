@@ -9,14 +9,6 @@ url: /zh-hant/java/document-converting/document-conversion-saveoptions/
 weight: 13
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words SaveOptions (Java) 從 docx 建立 epub
 
 ## 簡介
@@ -161,11 +153,3 @@ Aspose.Words 會自動保留大部分格式，但仍建議測試具代表性的�
 **最後更新：** 2026-02-19  
 **測試環境：** Aspose.Words 24.12 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

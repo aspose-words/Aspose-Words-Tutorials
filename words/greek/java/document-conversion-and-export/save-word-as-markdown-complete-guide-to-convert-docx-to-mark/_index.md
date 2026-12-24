@@ -64,10 +64,6 @@ title: Αποθήκευση Word ως Markdown – Πλήρης Οδηγός γ�
 url: /el/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως Markdown – Πλήρης Οδηγός για Μετατροπή DOCX σε Markdown
 
 Έχετε ποτέ αναρωτηθεί πώς να **αποθηκεύσετε το Word ως markdown** χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος. Πολλοί προγραμματιστές χρειάζονται να πάρουν ένα αρχείο .docx—ίσως μια τεχνική προδιαγραφή ή ένα marketing brief—και να το μετατρέψουν σε καθαρό markdown για στατικούς ιστότοπους, pipelines τεκμηρίωσης ή blogs ελεγχόμενα από έκδοση. Τα καλά νέα; Με μερικές γραμμές Java και Aspose.Words μπορείτε να **μετατρέψετε docx σε markdown**, να ελέγξετε την ποιότητα των εικόνων και να διατηρήσετε τις εξισώσεις σας οξίνες.
@@ -278,8 +274,3 @@ A: Ναι. Η βιβλιοθήκη είναι ανεξάρτητη από πλα
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

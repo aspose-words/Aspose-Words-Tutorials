@@ -56,10 +56,6 @@ title: Create Blank Word Document and Add Shadow to Shape – Full Tutorial
 url: /python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Blank Word Document and Add Shadow to Shape – Full Tutorial
 
 Ever needed to **create blank Word document** and then make a shape pop with a subtle shadow? You're not the only one. In many reports, flyers, or internal dashboards a little depth can turn a flat rectangle into a visual cue that draws the eye.  
@@ -242,15 +238,8 @@ Next, you might explore **add shadow effect** to pictures, experiment with diffe
 
 Got a twist you tried? Drop a comment below—sharing real‑world tweaks makes the community stronger. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

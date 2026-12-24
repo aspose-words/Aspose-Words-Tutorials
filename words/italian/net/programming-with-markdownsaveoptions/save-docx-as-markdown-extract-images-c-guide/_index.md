@@ -25,11 +25,6 @@ title: Salva docx come markdown ed estrai immagini – Guida C#
 url: /it/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva docx come markdown e estrai immagini – Guida completa C# 
 
 Hai mai avuto bisogno di **save docx as markdown** ma anche di conservare ogni immagine, diagramma o SVG presente nel file Word? Non sei l'unico a scontrarsi con questo ostacolo. In molti progetti—generatori di siti statici, pipeline di documentazione o semplici strumenti per prendere appunti—dobbiamo **convert word to markdown** mantenendo le risorse, altrimenti il file risultante sembra una città fantasma.
@@ -246,8 +241,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | Domanda | Risposta |
 |----------|--------|
 | *Ho bisogno di una licenza per Aspose.Words?* | La libreria funziona in
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

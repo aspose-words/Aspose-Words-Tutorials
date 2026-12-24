@@ -51,10 +51,6 @@ title: Převod docx na markdown s rovnicemi LaTeX pomocí Aspose.Words
 url: /cs/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na markdown s LaTeX rovnicemi pomocí Aspose.Words
 
 Pokud potřebujete **převést docx na markdown** a zachovat matematiku v dokonalém vzhledu, jste na správném místě. Objektu Office Math ve Wordu se často při nešikovné konverzi změní na nečitelné zástupce, což zanechá váš Markdown nedokončený. V tomto tutoriálu se naučíte spolehlivý způsob, jak **převést docx na markdown**, přičemž si můžete zvolit, zda se rovnice převedou na LaTeX nebo prostý text, a to vše pomocí jediného Java programu.
@@ -314,9 +310,3 @@ Máte další otázky ohledně **uložení dokumentu jako markdown** nebo potře
 - [Převod Docx na Markdown s exportem matematiky – kompletní Java průvodce](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Uložení Docx jako Markdown v Javě – kompletní krok za krokem průvodce](/words/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
 - [Jak exportovat Markdown z Wordu – krok za krokem Java průvodce](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

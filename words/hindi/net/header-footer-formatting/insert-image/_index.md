@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट हेडर में एक छवि डालें
 
 Aspose.Words for .NET डेवलपर्स को हेडर में इमेज डालने जैसे कार्यों को स्वचालित करने में सक्षम बनाकर Word दस्तावेज़ प्रसंस्करण को सरल बनाता है। यह ट्यूटोरियल दर्शाता है कि Word दस्तावेज़ के प्राथमिक हेडर में सटीक संरेखण, आयाम और रैपिंग विकल्पों के साथ एक छवि जोड़ने के लिए Document और DocumentBuilder वर्गों का उपयोग कैसे करें। प्रक्रिया सीधी है, जो इसे डेवलपर्स के लिए आदर्श बनाती है जो दस्तावेज़ टेम्पलेट्स को गतिशील रूप से बढ़ाने का लक्ष्य रखते हैं। विस्तृत चरणों और नमूना कोड के साथ, आप इस कार्यक्षमता को अपने .NET अनुप्रयोगों में आसानी से एकीकृत करने में सक्षम होंगे।  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 
 .NET के लिए Aspose.Words के साथ आरंभ करने के लिए, इन सरल चरणों का पालन करें:  
@@ -51,12 +39,3 @@ Aspose.Words for .NET डेवलपर्स को हेडर में इ
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

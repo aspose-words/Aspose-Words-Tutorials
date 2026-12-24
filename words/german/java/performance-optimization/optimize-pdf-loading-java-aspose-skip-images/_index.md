@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So optimieren Sie das Laden von PDF-Dateien in Java mit Aspose.Words: Tutorial zum Überspringen von Bildern
 
 ## Einführung
@@ -162,14 +155,3 @@ Entdecken Sie weitere Funktionen von Aspose.Words für erweiterte Dokumentverarb
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/words/10)
 
 Mit Aspose.Words für Java können Sie Ihre PDF-Verarbeitung optimieren und die Anwendungsleistung verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

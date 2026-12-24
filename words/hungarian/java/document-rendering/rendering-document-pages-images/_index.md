@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumoldalak képként való megjelenítése
-
 
 ## Bevezetés az Aspose.Words Java-ba
 
@@ -101,14 +94,3 @@ Igen, az Aspose.Words kiválóan alkalmas kötegelt dokumentumfeldolgozásra. Ja
 ### Hol találok további dokumentációt és példákat?
 
 Átfogó dokumentációért és példákért látogassa meg az Aspose.Words for Java API Reference oldalt a következő címen: [itt](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

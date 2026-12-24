@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création de tableaux et de lignes dans des documents
-
 
 ## Introduction
 Créer des tableaux et des lignes dans vos documents est un aspect fondamental du traitement de documents, et Aspose.Words pour Java simplifie cette tâche plus que jamais. Dans ce guide étape par étape, nous allons découvrir comment utiliser Aspose.Words pour Java pour créer des tableaux et des lignes dans vos documents. Que vous créiez des rapports, des factures ou tout autre document nécessitant une présentation structurée des données, ce guide vous accompagnera.
@@ -127,14 +120,3 @@ Aspose.Words pour Java vous permet d'enregistrer vos documents dans différents 
 
 ## Conclusion
 Créer des tableaux et des lignes dans des documents avec Aspose.Words pour Java est une puissante fonctionnalité d'automatisation documentaire. Grâce au code source et aux conseils de ce guide complet, vous êtes parfaitement équipé pour exploiter le potentiel d'Aspose.Words pour Java dans vos applications Java. Que vous créiez des rapports, des documents ou des présentations, la présentation de données structurées est à portée de code.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

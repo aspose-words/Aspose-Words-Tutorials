@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Bagian Baru ke Dokumen Word
 
 Aspose.Words untuk .NET membuat bekerja dengan dokumen Word menjadi mudah dengan menyediakan API yang canggih untuk menangani struktur dokumen yang kompleks. Tutorial ini memandu Anda menambahkan bagian baru ke dokumen Word secara terprogram. Menggunakan `Document` Dan `DocumentBuilder` kelas, Anda akan belajar menginisialisasi dokumen, menambahkan teks, dan menambahkan bagian baru. Sempurna untuk pengembang yang ingin mengotomatiskan pembuatan dan manipulasi dokumen Word dengan presisi.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/add-section" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi Aspose.Words untuk .NET  
 
 1. Unduh Aspose.Words untuk .NET:  
@@ -48,12 +36,3 @@ Aspose.Words untuk .NET membuat bekerja dengan dokumen Word menjadi mudah dengan
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

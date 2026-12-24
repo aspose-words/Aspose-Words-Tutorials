@@ -50,10 +50,6 @@ title: 使用 Aspose.Words 另存為 PDF – 完整程式設計指南
 url: /zh-hant/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 另存為 PDF – 完整程式指南
 
 有沒有需要從 Word 文件 **另存為 PDF**，但又擔心可存取性或會遺失精美方程式？你並不是唯一有此困擾的人。在本教學中，我們將示範一個真實情境：載入可能受損的 *.docx*，將其轉換為可存取的 PDF，同時將同一檔案轉成 Markdown 並 **export equations latex**，最後在最終 PDF 上加入自訂陰影形狀。
@@ -254,8 +250,3 @@ print("All tasks completed successfully.")
 - [如何從 Word 匯出 LaTeX：將 DOCX 轉為 Markdown 並另存為 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [如何使用 Aspose.Words for Java 將文件另存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [將 docx 另存為 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

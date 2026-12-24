@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Kullanarak Word'de Yazı Tipi Biçimlendirmesi Oluşturma
 
 Bu kılavuz, Aspose.Words for .NET kullanarak bir Word belgesi oluşturma ve biçimlendirme konusunda basit bir örnek sunar. Boyut, stil ve renk gibi yazı tipi özelliklerini özelleştirmeyi ve ardından belgeye metin yazmayı öğreneceksiniz. Adım adım talimatlar, hem yeni başlayanların hem de deneyimli geliştiricilerin Aspose.Words'ü uygulamalarına dahil etmelerini kolaylaştırır.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/font-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları 
 1. Önkoşullar: Bilgisayarınızda .NET'in yüklü olduğundan emin olun.
 2. Aspose.Words'ü yükleyin: 
@@ -37,13 +25,3 @@ Bu kılavuz, Aspose.Words for .NET kullanarak bir Word belgesi oluşturma ve bi�
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

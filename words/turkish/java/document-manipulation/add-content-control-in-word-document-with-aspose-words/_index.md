@@ -37,10 +37,6 @@ title: Aspose.Words ile Word belgesine içerik denetimi ekleyin
 url: /tr/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word belgesine içerik denetimi ekleme Aspose.Words ile
 
 Programlı olarak **add content control in Word document** yapmanız gerekiyorsa, bu öğretici Aspose.Words for .NET ile bunu nasıl yapacağınızı tam olarak gösterir. Belge‑oluşturma hizmeti oluşturuyor ya da form oluşturmayı otomatikleştiriyor olun, düz‑metin Structured Document Tag (SDT) eklemeyi ve ona anlamlı bir başlık vermeyi öğreneceksiniz.
@@ -227,8 +223,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

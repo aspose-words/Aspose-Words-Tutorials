@@ -44,10 +44,6 @@ title: Python’da erişilebilirlikle docx’i pdf’ye nasıl dönüştürürs�
 url: /tr/python/document-conversion/how-to-convert-docx-to-pdf-with-accessibility-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da docx'i PDF'e Erişilebilirlik ile Dönüştürme
 
 Eğer **docx'i pdf'e dönüştürmeniz** ve ortaya çıkan dosyanın erişilebilirlik standartlarını karşılamasını garanti etmeniz gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. Aspose.Words for Python kullanarak ekstra yapılandırma gerektirmeden PDF/UA kurallarına uyan bir PDF üretebilirsiniz.
@@ -202,8 +198,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Docx'i PDF'e Dönüştür – Erişilebilir PDF'ler için Tam Kılavuz](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
 - [Erişilebilir PDF Oluştur – Word'den PDF Erişilebilirliği](/words/english/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

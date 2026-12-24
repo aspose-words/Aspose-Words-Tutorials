@@ -64,10 +64,6 @@ title: Πώς να αποθηκεύσετε ένα docx ως txt με εξισώ
 url: /el/python/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε docx ως txt με εξισώσεις LaTeX χρησιμοποιώντας το Aspose.Words
 
 Αν χρειάζεστε **αποθήκευση docx ως txt** διατηρώντας τις μαθηματικές φόρμουλες ως LaTeX, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε Python. Θα δείτε ένα πλήρες, εκτελέσιμο script που φορτώνει ένα έγγραφο Word, ρυθμίζει τις επιλογές εξαγωγής και γράφει ένα αρχείο απλού κειμένου όπου οι εξισώσεις αποδίδονται σε σύνταξη LaTeX.
@@ -253,8 +249,3 @@ Another paragraph follows.
 
 - [Convert docx to txt with LaTeX equations – Aspose.Words guide](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
 - [How to Convert Equations in Word to LaTeX – Save as TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

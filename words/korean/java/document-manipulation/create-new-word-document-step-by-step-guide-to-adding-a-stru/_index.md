@@ -44,10 +44,6 @@ title: 새 워드 문서 만들기 – 구조화된 태그 추가 단계별 가�
 url: /ko/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 Word 문서 만들기 – 구조화된 문서 태그 추가
 
 Ever wondered how to **새 Word 문서 만들기** that already contains a ready‑to‑use placeholder for user input? You're not the only one. In many business apps you need a Word file with a control—think of a form field that says “Enter text here” until the user types something.  
@@ -213,8 +209,3 @@ Successfully created new word document with a control at: C:\YourProject\output.
 - [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words for .NET으로 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words를 사용해 표가 포함된 Word 문서 만들기](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

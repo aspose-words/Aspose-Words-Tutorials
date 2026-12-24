@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Construir tabla con bordes
 
 ## Introducción
@@ -117,14 +111,3 @@ Sí, puedes usar cualquier color para los bordes especificando el `Color` propie
 
 ### ¿Es necesario limpiar las fronteras existentes antes de establecer otras nuevas?
 Si bien no es obligatorio, borrar los bordes existentes antes de configurar los nuevos garantiza que las nuevas configuraciones de bordes se apliquen sin ninguna interferencia de los estilos anteriores.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

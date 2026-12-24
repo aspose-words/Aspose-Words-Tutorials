@@ -67,23 +67,11 @@ og_description: Κώδικας βήμα‑βήμα για την προσθήκ�
 og_image_alt: Οδηγός που δείχνει πώς να προσθέσετε αυτόματους αριθμούς σελίδων σε υποσέλιδο εγγράφου Word χρησιμοποιώντας το Aspose.Words για .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη αριθμών σελίδων στο υποσέλιδο ενός εγγράφου Word χρησιμοποιώντας το Aspose.Words για .NET
 Αυτό το σεμινάριο δείχνει πώς να χρησιμοποιήσετε το Aspose.Words Document και το DocumentBuilder για να εισάγετε αυτόματα ενημερωτικούς αριθμούς σελίδων στο κύριο υποσέλιδο ενός εγγράφου Word. Προσθέτοντας αριθμούς σελίδων προγραμματιστικά, εξασφαλίζετε συνεπή σελιδοποίηση σε όλο το αρχείο χωρίς χειροκίνητη επεξεργασία. Ο κώδικας παραδείγματος είναι έτοιμος να εκτελεστεί σε περιβάλλον .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -122,12 +110,3 @@ A: Η `InsertField` δέχεται τον κωδικό του πεδίου κα�
 
 **Q: Μπορώ να τοποθετήσω τα ίδια πεδία "Page X of Y" στην κεφαλίδα αντί για το υποσέλιδο;**  
 A: Ναι—αντικαταστήστε το `HeaderFooterType.FooterPrimary` με το `HeaderFooterType.HeaderPrimary` (ή κάποιο άλλο τύπο κεφαλίδας) πριν εισάγετε τα πεδία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

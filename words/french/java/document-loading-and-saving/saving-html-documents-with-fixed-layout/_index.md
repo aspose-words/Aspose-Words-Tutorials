@@ -11,12 +11,6 @@ url: /fr/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer du HTML avec une mise en page fixe à l'aide d'Aspose.Words for Java
 
 ## Réponses rapides
@@ -113,11 +107,3 @@ Vous savez maintenant **comment enregistrer du HTML** avec une mise en page fixe
 **Dernière mise à jour :** 2025-12-27  
 **Testé avec :** Aspose.Words for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

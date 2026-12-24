@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Üstbilgiler Altbilgilere Taşı
 
 ## giriiş
@@ -125,15 +119,3 @@ Karmaşık düzenler oluşturmak için Aspose.Words tarafından sağlanan tablol
 
 ### Daha fazla örnek ve öğreticiyi nerede bulabilirim?
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/words/net/) ve [destek forumu](https://forum.aspose.com/c/words/8) Daha fazla örnek ve topluluk desteği için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

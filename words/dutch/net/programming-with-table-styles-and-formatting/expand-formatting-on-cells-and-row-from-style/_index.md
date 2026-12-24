@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmaak uitbreiden op cellen en rijen vanuit stijl
 
 ## Invoering
@@ -118,14 +112,3 @@ Zodra stijlen zijn uitgevouwen, worden ze direct op de cellen toegepast. Om teru
 
 ### Werkt deze methode met alle versies van Aspose.Words voor .NET?
 Ja, de `ExpandTableStylesToDirectFormatting` De methode is beschikbaar in recente versies van Aspose.Words voor .NET. Controleer altijd de [documentatie](https://reference.aspose.com/words/net/) voor de laatste updates.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

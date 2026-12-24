@@ -22,10 +22,6 @@ title: Java ile docx'i PDF olarak kaydet – Tam Adım Adım Rehber
 url: /tr/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile docx dosyasını pdf olarak kaydet – Tam Adım‑Adım Kılavuz
 
 Hiç **docx dosyasını pdf olarak kaydetmek** gerektiğinde hangi API çağrısını kullanacağınızdan emin olmadınız mı? Yalnız değilsiniz—çoğu geliştirici, Word‑to‑PDF iş akışlarını otomatikleştirmeye ilk kez çalıştıklarında bu engelle karşılaşır.
@@ -187,8 +183,3 @@ Sonraki adımlar? PNG ön izlemeleri oluşturmak için `PdfSaveOptions` yerine `
 Kodlamanın tadını çıkarın, ve herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin! 
 
 ![docx dosyasını pdf olarak kaydetme çıktısı önizlemesi](https://example.com/images/save-docx-as-pdf.png "docx dosyasını pdf olarak kaydet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

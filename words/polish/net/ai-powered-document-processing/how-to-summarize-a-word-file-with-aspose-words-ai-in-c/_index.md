@@ -73,10 +73,6 @@ title: Jak streszczyć plik Word przy użyciu Aspose.Words.AI w C#
 url: /pl/net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podsumować plik Word przy użyciu Aspose.Words.AI w C#
 
 Jeśli potrzebujesz szybko i niezawodnie **podsumować plik Word**, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Korzystając z Aspose.Words.AI razem z silnikiem podsumowującym OpenAI, możesz także **podsumować duże dokumenty AI** bez pisania własnego kodu NLP.
@@ -324,8 +320,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [How to check grammar and summarize Word document with Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
 - [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

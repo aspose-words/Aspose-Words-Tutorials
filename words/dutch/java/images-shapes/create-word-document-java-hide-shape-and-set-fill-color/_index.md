@@ -36,10 +36,6 @@ title: Word-document maken in Java – vorm verbergen en vulkleur instellen
 url: /nl/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Word‑document Java – vorm verbergen en vulkleur instellen
 
 Als je een **Word‑document Java** wilt maken met programmatische vormafhandeling, laat deze tutorial je zien hoe. Je leert een vorm in te voegen, de vulkleur in te stellen en de vorm te verbergen in Word met Aspose.Words for Java.
@@ -144,16 +140,9 @@ Ga vervolgens verder met gerelateerde onderwerpen zoals **how to insert shape** 
 
 Klaar om meer Word‑functies te automatiseren? Bekijk de Aspose.Words for Java‑documentatie over [working with shapes](https://docs.aspose.com/words/java/working-with-shapes/) en begin vandaag nog met het bouwen van rijkere, programmatisch gegenereerde documenten.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

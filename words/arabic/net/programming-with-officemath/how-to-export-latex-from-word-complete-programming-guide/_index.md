@@ -28,10 +28,6 @@ title: كيفية تصدير LaTeX من Word – دليل البرمجة الك�
 url: /ar/net/programming-with-officemath/how-to-export-latex-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير LaTeX من Word – دليل برمجة شامل
 
 هل تساءلت يومًا **كيف تصدر LaTeX** من ملف Microsoft Word دون نسخ كل معادلة يدويًا؟ لست وحدك. في العديد من خطوط الأنابيب العلمية أو الأكاديمية تحتاج إلى المعادلات بصيغة LaTeX، وتخزين المستند بالكامل كنص عادي، وربما وضع النتيجة في ملف `.txt` للمعالجة لاحقًا.  
@@ -217,8 +213,3 @@ dotnet run
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

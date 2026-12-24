@@ -22,10 +22,6 @@ title: إنشاء مجلد C# – تحويل Word إلى Markdown واستخرا
 url: /ar/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مجلد C# – تحويل Word إلى Markdown واستخراج الصور
 
 هل احتجت يوماً إلى **إنشاء مجلد C#** مع تحويل مستند Word إلى markdown واستخراج كل صورة منه؟ لست وحدك في هذه المشكلة. في العديد من خطوط الأتمتة تجد نفسك تتعامل مع مهام نظام الملفات، تحويل الصيغ، ومعالجة البيانات الثنائية—كل ذلك في خطوة واحدة.  
@@ -263,8 +259,3 @@ public class ImageSavingCallback : IResourceSavingCallback
 | السؤال | الجواب |
 |----------|--------|
 | **ماذا لو كان المجلد الهدف يحتوي بالفعل على ملفات؟** | `Directory.CreateDirectory` لا يكتب فوق الملفات. إذا كنت تحتاج تشغيل نظيف، احذف |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

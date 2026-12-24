@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word z obrazem pływającym
 
 Ten przykład pokazuje, jak utworzyć dokument Word przy użyciu Aspose.Words dla .NET i wstawić obraz z układem pływającym. Dostarczony kod inicjuje Document i DocumentBuilder, wstawia obraz o określonych wymiarach i pozycjonowaniu, a na koniec zapisuje dokument. Ten przewodnik jest idealny dla programistów, którzy chcą udoskonalić swoje możliwości generowania dokumentów przy użyciu Aspose.Words.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-floating-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 1. Zainstaluj Aspose.Words: Dodaj pakiet NuGet Aspose.Words do swojego projektu .NET. Możesz to zrobić, uruchamiając następujące polecenie w konsoli Menedżera pakietów:
    ```
@@ -38,13 +26,3 @@ Ten przykład pokazuje, jak utworzyć dokument Word przy użyciu Aspose.Words dl
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

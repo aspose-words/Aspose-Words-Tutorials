@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stílusok és témák alkalmazása dokumentumok átalakítására
-
 
 ## Bevezetés a stílusokba és témákba
 
@@ -118,14 +111,3 @@ A témák egységes megjelenést és érzetet biztosítanak a stílusok csoporto
 ### Lehetséges a formázást törölni a dokumentumomból?
 
 Igen, a formázást és a stílusokat könnyen eltávolíthatja a használatával. `clear_formatting()` Az Aspose.Words által for Python biztosított metódus.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

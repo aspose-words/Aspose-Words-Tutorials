@@ -64,10 +64,6 @@ title: Dodaj cień do kształtu w Javie – Kompletny przewodnik programistyczny
 url: /pl/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj cień do kształtu w Javie – Kompletny przewodnik programistyczny
 
 Czy kiedykolwiek potrzebowałeś **add shadow to shape** w dokumencie Word, ale nie byłeś pewien, od czego zacząć? W tym przewodniku przeprowadzimy Cię przez ładowanie dokumentu Word, dostosowywanie rozmycia cienia, kąta oraz nawet zamianę koloru cienia — wszystko przy użyciu czystego kodu Java.
@@ -253,14 +249,8 @@ Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz problemy!
 
 ![Add shadow to shape example in Java](add-shadow-to-shape-java.png)
 
-
 ## Powiązane tutoriale
 
 - [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Jak dodać znak wodny do dokumentów przy użyciu Aspose.Words dla Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

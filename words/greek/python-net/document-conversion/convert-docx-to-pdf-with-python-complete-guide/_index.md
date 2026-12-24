@@ -62,10 +62,6 @@ title: Μετατροπή docx σε pdf με Python – Πλήρης Οδηγό�
 url: /el/python/document-conversion/convert-docx-to-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή docx σε pdf με Python – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **convert docx to pdf** άμεσα, αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα κάνει τη βαριά δουλειά; Με λίγες μόνο γραμμές μπορείτε να μετατρέψετε ένα αρχείο Word σε ένα επαγγελματικό PDF, έτοιμο για διανομή ή αρχειοθέτηση.  
@@ -279,8 +275,3 @@ A: Αντικαταστήστε το `PdfSaveOptions` με `PngSaveOptions` ή `
 - [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
 - [Μετατροπή Αρχείου Word σε PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Δημιουργία Προσβάσιμου PDF από Word – Μετατροπή σε PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

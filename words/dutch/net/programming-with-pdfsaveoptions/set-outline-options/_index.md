@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Overzichtopties instellen in een PDF-document
 
 ## Invoering
@@ -109,14 +103,3 @@ Ja, u kunt contouren verwijderen met behulp van PDF-bewerkingssoftware, maar dit
 ### Welke andere PDF-opslagopties kan ik configureren met Aspose.Words?
 
 Aspose.Words biedt verschillende opties, zoals het instellen van het PDF-nalevingsniveau, het insluiten van lettertypen en het aanpassen van de beeldkwaliteit.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

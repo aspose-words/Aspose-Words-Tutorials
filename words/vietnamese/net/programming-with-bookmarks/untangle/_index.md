@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gỡ rối trong tài liệu Word
 
 ## Giới thiệu
@@ -118,14 +112,3 @@ Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose
 ### Tôi có cần giấy phép để sử dụng Aspose.Words cho .NET không?
 
 Có, Aspose.Words cho .NET yêu cầu giấy phép để có đầy đủ chức năng. Bạn có thể mua giấy phép [đây](https://purchase.aspose.com/buy) hoặc yêu cầu một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license) cho mục đích đánh giá.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

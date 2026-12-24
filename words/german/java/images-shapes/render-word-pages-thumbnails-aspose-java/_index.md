@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So rendern Sie Dokumentseiten als Miniaturansichten mit Aspose.Words für Java
 
 ## Einführung
@@ -215,13 +208,3 @@ A3: Ja, indem Sie Rendering-Hinweise wie Text-Antialiasing festlegen und hochauf
 
 **F4: Welche Probleme treten häufig beim Rendern von Dokumenten auf?**
 A4: Häufige Probleme sind falsche Dokumentpfade, unzureichende Berechtigungen oder Speicherbeschränkungen. Stellen Sie sicher, dass Ihre Umgebung für optimale Leistung korrekt konfiguriert ist.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

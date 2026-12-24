@@ -7,12 +7,7 @@ weight: 15
 url: /vi/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng và trực quan hóa dữ liệu
-
 
 ## Giới thiệu về Định dạng và Trực quan hóa Dữ liệu trong Hướng dẫn Aspose.Words
 
@@ -46,9 +41,3 @@ Tăng cường tác động của tài liệu bằng hình ảnh đa phương ti
 Tìm hiểu cách tận dụng Office Math cho các biểu thức toán học nâng cao bằng Aspose.Words cho Python. Tạo, định dạng và chèn phương trình từng bước.
 ### [Tạo hình dạng và bố cục tài liệu ấn tượng về mặt thị giác](./document-shape-handling-formatting/)
 Tạo bố cục tài liệu trực quan tuyệt đẹp bằng Aspose.Words for Python. Tìm hiểu cách thêm hình dạng, tùy chỉnh kiểu, chèn hình ảnh, quản lý luồng văn bản và tăng cường sức hấp dẫn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

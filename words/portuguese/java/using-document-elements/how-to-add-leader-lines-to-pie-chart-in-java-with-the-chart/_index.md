@@ -37,10 +37,6 @@ title: Como adicionar linhas de ligação ao gráfico de pizza em Java com a API
 url: /pt/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar linhas de ligação a um gráfico de pizza em Java com a Chart API
 
 Se você precisa **adicionar linhas de ligação a um gráfico de pizza** em Java, este guia o conduzirá por todo o processo. Você verá como inserir um gráfico de pizza, explodir uma fatia para ênfase, mudar sua cor e, finalmente, habilitar linhas de ligação que rotulam o segmento explodido.
@@ -213,8 +209,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Como criar gráfico de colunas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Adicionar valores de data e hora ao eixo de um gráfico](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Inserir gráfico de colunas no Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

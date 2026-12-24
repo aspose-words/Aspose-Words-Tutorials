@@ -25,10 +25,6 @@ title: Cách xuất Markdown từ Word – Hướng dẫn Java từng bước
 url: /vi/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất Markdown từ Word – Hướng Dẫn Java Hoàn Chỉnh
 
 Bạn đã bao giờ tự hỏi **cách xuất markdown** từ một tệp Word mà không mất bất kỳ hình ảnh nhúng nào chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như các trình tạo trang tĩnh hoặc quy trình tài liệu—các nhà phát triển cần một cách đáng tin cậy để chuyển `.docx` thành markdown sạch sẽ đồng thời giữ nguyên hình ảnh.  
@@ -214,8 +210,3 @@ Bước tiếp theo? Thử đổi các tùy chọn markdown sang HTML, thử ngh
 Có thêm câu hỏi về **convert word to markdown** hoặc cần hỗ trợ tinh chỉnh xử lý hình ảnh? Hãy để lại bình luận, chúc bạn lập trình vui vẻ!  
 
 ![Sơ đồ minh họa cách xuất markdown từ Word](/assets/how-to-export-markdown-diagram.png "how to export markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

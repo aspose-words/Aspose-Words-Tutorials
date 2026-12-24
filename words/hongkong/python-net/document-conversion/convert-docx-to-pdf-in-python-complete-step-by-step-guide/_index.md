@@ -49,10 +49,6 @@ title: 在 Python 中將 DOCX 轉換為 PDF – 完整逐步指南
 url: /zh-hant/python/document-conversion/convert-docx-to-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中將 DOCX 轉換為 PDF – 完整逐步指南
 
 有沒有想過要 **convert docx to pdf** 而不必依賴第三方服務？也許你正在打造報表引擎，或只是需要一個可靠的方式來保存 Word 檔案。無論哪種情況，你都會想要在一次簡潔的呼叫中 **save word document as pdf**。  
@@ -201,8 +197,3 @@ if __name__ == "__main__":
 
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/)
 - [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: 从 Word 创建可访问的 PDF – 转换为 PDF/UA
 url: /zh/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建可访问的 PDF – 转换为 PDF/UA
 
 如果您需要从 Microsoft Word 文档 **create accessible PDF** 并且必须符合 PDF/UA 1 标准，您来对地方了。许多组织面临法律或合规要求，要求 PDF 能被屏幕阅读器读取，而开发团队常常在寻找可靠的代码优先解决方案。使用 Aspose.Words for Java，您可以将 Word 转换为 PDF，启用 PDF/UA 合规性，并生成无需手动后处理即可通过可访问性审计的文档。
@@ -298,11 +294,3 @@ A: 该库采用流式处理方式，典型的 8 GB RAM 服务器上可转换�
 - [Aspose Word 转 PDF 将 Docx 转为 Pdf（Java）](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [使用 Aspose Words 步骤指南将 Word 保存为 PDF（Java）](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Pdf 保存选项 将 Docx 转为 Pdf（Java） 完整控制](/words/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

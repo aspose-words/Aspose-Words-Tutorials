@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフ内の単一のグラフデータポイントをカスタマイズする
 
 ## 導入
@@ -149,14 +143,3 @@ Aspose.Words では画像を直接マーカーとして使用することはサ�
 ### グラフ内のデータポイントをアニメーション化することは可能ですか?
 
 Aspose.Words for .NET はグラフのデータポイントのアニメーションをサポートしていません。ただし、他のツールを使用してアニメーショングラフを作成し、Word 文書に埋め込むことは可能です。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

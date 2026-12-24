@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer ASKField sans Document Builder
 
 ## Introduction
@@ -129,14 +123,3 @@ Oui, la mise à jour du champ ASK garantit que toutes les propriétés sont corr
 
 ### Puis-je personnaliser le texte de l’invite et la réponse par défaut ?
 Absolument ! Vous pouvez personnaliser le texte de l'invite et les réponses par défaut pour adapter le champ « Demander » à vos besoins spécifiques.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Űrlapmezők Űrlapmezők gyűjteményének lekérése
 
 ## Bevezetés
@@ -105,14 +99,3 @@ Az Aspose.Words .NET-hez készült dokumentációja itt található: [itt](https
 
 ### Hogyan kaphatok támogatást az Aspose.Words for .NET-hez?
 Az Aspose.Words for .NET-hez támogatást a támogatási fórumukon keresztül kaphatsz. [itt](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

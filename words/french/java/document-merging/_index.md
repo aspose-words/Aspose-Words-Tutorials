@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusion de documents
-
 
 La fusion de documents est un aspect crucial du traitement de texte et du traitement de documents. Elle permet aux utilisateurs de combiner plusieurs documents en un seul fichier unifié. Aspose.Words pour Java est une bibliothèque puissante et polyvalente qui facilite la fusion de documents dans les applications Java. Dans cet article, nous aborderons les fondamentaux de la fusion de documents et verrons comment Aspose.Words simplifie le processus pour les développeurs Java.
 
@@ -42,13 +35,3 @@ Apprenez à joindre et à ajouter des documents avec Aspose.Words pour Java. Gui
 Apprenez à comparer des documents pour identifier leurs différences avec Aspose.Words en Java. Notre guide étape par étape garantit une gestion précise des documents.
 ### [Fusion de documents avec DocumentBuilder](./merging-documents-documentbuilder/)
 Apprenez à manipuler des documents Word avec Aspose.Words pour Java. Créez, modifiez, fusionnez et convertissez des documents par programmation en Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

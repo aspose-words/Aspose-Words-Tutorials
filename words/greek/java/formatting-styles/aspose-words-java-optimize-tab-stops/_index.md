@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση των Tab Stop σε Έγγραφα Word Χρησιμοποιώντας το Aspose.Words για Java
 
 ## Εισαγωγή
@@ -203,13 +196,3 @@ public void useDocumentBuilder() throws Exception {
 - **Αγορά**: [Αγοράστε το Aspose.Words](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Αίτηση Προσωρινής Άδειας](https://releases.aspose.com/words/java/)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

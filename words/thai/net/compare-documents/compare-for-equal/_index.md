@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปรียบเทียบเพื่อความเท่าเทียมกันในเอกสาร Word
 
 ## การแนะนำ
@@ -99,15 +93,3 @@ Aspose.Words สำหรับ .NET จะรวมการติดตาม�
 
 ### Aspose.Words สำหรับ .NET รองรับการเปรียบเทียบในภาษาอื่นนอกเหนือจากภาษาอังกฤษหรือไม่
 ใช่ Aspose.Words สำหรับ .NET รองรับการเปรียบเทียบเอกสารในหลายภาษา
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

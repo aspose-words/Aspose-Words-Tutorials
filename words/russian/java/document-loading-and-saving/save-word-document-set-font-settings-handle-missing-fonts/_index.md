@@ -26,10 +26,6 @@ title: Сохранить документ Word – задать настрой
 url: /ru/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ Word – установить параметры шрифтов, обработать отсутствующие шрифты
 
 Когда‑нибудь вам нужно было **save Word document**, но исходный файл использует шрифты, которых нет на вашем сервере? Это распространённая проблема, которая может превратить гладкую автоматизированную цепочку в головную боль.  
@@ -210,8 +206,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Запустите программу, следите за консолью на наличие любых **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

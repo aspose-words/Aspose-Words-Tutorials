@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con OleObjects y ActiveX
-
 
 Los tutoriales de Aspose.Words para .NET sobre procesamiento de textos con objetos OLE y ActiveX le guían a través de las diversas funciones y técnicas para manipular eficazmente objetos OLE y ActiveX en sus documentos de Word. En estos tutoriales, aprenderá a insertar, extraer, actualizar y eliminar objetos OLE y ActiveX, como gráficos, hojas de cálculo y controles ActiveX, en sus documentos de Word. También aprenderá a personalizar la apariencia y el comportamiento de estos objetos, así como a gestionar errores y excepciones relacionados con ellos.
 
@@ -37,13 +30,3 @@ Estos tutoriales le ofrecen un enfoque práctico, paso a paso, para el procesami
 | [Cómo crear un documento Word C# con un botón de comando ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) Guía paso a paso para añadir un botón de comando ActiveX a un documento Word mediante C# y Aspose.Words. |
 | [Crear documento en blanco, añadir control ActiveX con resumen de IA](./create-blank-document-add-activex-control-with-ai-summary/) Aprenda a crear un documento vacío y agregar un control ActiveX que genera un resumen mediante IA usando Aspose.Words para .NET.
 | [Cómo insertar un botón ActiveX en un documento Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) Aprenda a insertar un botón ActiveX en documentos Word usando C# y Aspose.Words para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

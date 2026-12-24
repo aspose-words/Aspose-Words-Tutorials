@@ -57,10 +57,6 @@ title: Mengelompokkan bentuk di Word menggunakan C# – panduan pemrograman leng
 url: /id/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelompokkan bentuk di Word menggunakan C# – panduan pemrograman lengkap
 
 Jika Anda perlu **mengelompokkan bentuk di Word** secara programatis, panduan ini menunjukkan secara tepat caranya. Pada akhir dua kalimat pertama Anda akan mengetahui kode yang diperlukan, alasan di balik setiap langkah, dan cara **menambahkan bentuk ke grup** tanpa kejutan.
@@ -250,8 +246,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Menyisipkan Bentuk dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Membuat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

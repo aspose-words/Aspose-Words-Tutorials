@@ -52,10 +52,6 @@ title: 在 Python 中为形状添加阴影 – 完整的 Aspose.Words 指南
 url: /zh/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中为形状添加阴影 – 完整 Aspose.Words 指南
 
 如果您需要在 Word 文档中 **add shadow to shape**，本教程将向您展示如何使用 Aspose.Words for Python 完成此操作。无论您是在构建报表生成器还是文档模板服务，您都将学习如何为形状添加阴影、对形状应用模糊以及仅用几行代码微调阴影外观。
@@ -274,8 +270,3 @@ if shape.is_group:
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

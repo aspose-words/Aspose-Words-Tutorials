@@ -58,10 +58,6 @@ title: Aspose.Words를 사용한 워드 방정식 LaTeX 내보내기 – 단계�
 url: /ko/python/document-conversion/export-word-equations-latex-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용한 워드 방정식 LaTeX 내보내기 – 단계별 가이드
 
 워드 방정식 LaTeX를 **export word equations latex**해야 한다면, 이 튜토리얼이 정확한 방법을 보여줍니다. 또한 **convert word math latex**를 수행하고 Word 파일에 있는 모든 방정식의 기본 LaTeX 표현을 추출하는 방법도 배울 수 있습니다.
@@ -213,8 +209,3 @@ for filename in os.listdir(source_dir):
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

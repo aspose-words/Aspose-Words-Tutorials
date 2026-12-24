@@ -56,10 +56,6 @@ title: Cara mengatur opsi di Aspose.Words untuk Java – panduan lengkap
 url: /id/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur opsi di Aspose.Words untuk Java – panduan lengkap
 
 Jika Anda perlu **cara mengatur opsi** untuk memuat file Word lama di Java, tutorial ini menunjukkan langkah‑langkah yang tepat. Anda akan belajar cara mengubah encoding dokumen, mengonfigurasi source encoding java, dan akhirnya **save as docx** dengan format file modern.
@@ -237,8 +233,3 @@ Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditu
 
 - [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Menggunakan Opsi dan Pengaturan Dokumen di Aspose.Words untuk Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

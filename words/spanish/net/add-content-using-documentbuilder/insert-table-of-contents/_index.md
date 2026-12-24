@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar tabla de contenido en un documento de Word
 
 ## Introducción
@@ -136,14 +130,3 @@ Sí, Aspose.Words garantiza la compatibilidad con varias versiones de formatos d
 
 ### ¿Dónde puedo encontrar más ayuda y soporte para Aspose.Words?
 Para obtener más ayuda, visite el sitio web [Foro de Aspose.Words](https://forum.aspose.com/c/words/8) o echa un vistazo a la [documentación oficial](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การลบและปรับแต่งเนื้อหาในเอกสาร Word
-
 
 ## บทนำเกี่ยวกับการลบและปรับแต่งเนื้อหาในเอกสาร Word
 
@@ -150,14 +143,3 @@ pip install aspose-words
 ### ฉันสามารถเข้าถึงเอกสาร Aspose.Words สำหรับ Python ได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารรายละเอียดและการอ้างอิง API ได้ที่ [เอกสารประกอบ Aspose.Words สำหรับ Python](https://reference-aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

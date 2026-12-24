@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format wiersza Wyłącz podział na strony
 
 ## Wstęp
@@ -93,14 +87,3 @@ Możesz sprawdzić, czy wiersz umożliwia podział na strony, uzyskując dostęp
 
 ### Czy istnieje sposób, aby zastosować to ustawienie do wszystkich tabel w dokumencie?  
 Tak, możesz przejść przez wszystkie tabele w dokumencie i zastosować to ustawienie do każdej z nich.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

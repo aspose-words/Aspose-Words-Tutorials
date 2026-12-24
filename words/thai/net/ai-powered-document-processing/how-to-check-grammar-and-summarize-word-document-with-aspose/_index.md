@@ -23,10 +23,6 @@ title: วิธีตรวจสอบไวยากรณ์และสร�
 url: /th/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบไวยากรณ์และสรุปเอกสาร Word ด้วย Aspose.Words AI
 
 เคยสงสัย **วิธีตรวจสอบไวยากรณ์** ในเอกสาร Word โดยไม่ต้องส่งไฟล์ของคุณไปยังบริการของบุคคลที่สามหรือไม่? หรืออาจต้องการสรุปอย่างรวดเร็วสำหรับรายงาน—ฟังดูเหมือนปัญหาที่นักพัฒนามักเจอใช่ไหม? ในบทเรียนนี้เราจะแก้ปัญหาทั้งสองอย่างพร้อมกัน: เราจะใช้ Aspose.Words AI เพื่อ **ตรวจสอบไวยากรณ์**, แล้วจึง **สรุปเอกสาร Word** ทั้งหมดจากแอปคอนโซล C# ง่าย ๆ
@@ -251,8 +247,3 @@ The report outlines Q1 sales performance, highlighting a 12% increase in revenue
 พร้อมก้าวต่อไปหรือยัง? ลองสลับ endpoint ไปยังโมเดลคลาวด์, ทดลองปรับ prompt เพื่อให้ได้สรุปที่ละเอียดขึ้น, หรือเชื่อมต่อการตรวจสอบไวยากรณ์กับกระบวนการแก้ไขอัตโนมัติ. ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อคุณผสาน Aspose.Words กับ AI สมัยใหม่
 
 ขอให้เขียนโค้ดสนุกนะครับ, และอย่าลืมแชร์ผลลัพธ์ของคุณในคอมเมนต์! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

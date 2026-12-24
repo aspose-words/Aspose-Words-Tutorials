@@ -26,10 +26,6 @@ title: JavaでdocxをPDFに変換する – 完全ステップバイステップ
 url: /ja/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでdocxをpdfに変換 – 完全ステップバイステップガイド
 
 高価なサードパーティサービスに支払わずに **convert docx to pdf** できる方法を考えたことはありませんか？ あなたは一人ではありません。多くの開発者が **save word as pdf** をリアルタイムで行う必要があります—自動レポートジェネレータ、請求書エンジン、シンプルな文書ビューアなどを想像してください。このチュートリアルでは、レイアウトを保ったまま浮動形状（floating shapes）を正しく処理できる、シンプルで余計なもののないアプローチを順を追って解説します。
@@ -202,14 +198,8 @@ Java で **convert docx to pdf** を実現し、難しい **how to export shapes
 
 ![Diagram showing the convert docx to pdf flow: load DOCX → set PDF options (export shapes) → save as PDF](convert-docx-to-pdf-flow.png "convert docx to pdf flowchart")
 
-
 ## 関連チュートリアル
 
 - [Word から LaTeX をエクスポートする方法：DOCX を Markdown に変換し PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [aspose word to pdf – Java で DOCX を PDF に変換](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

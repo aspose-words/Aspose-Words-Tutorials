@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazioni di larghezza preferite
 
 ## Introduzione
@@ -137,14 +131,3 @@ Sì, puoi applicare vari stili e formattazioni alle celle, indipendentemente dal
 
 ### Cosa succede se la larghezza totale della tabella è inferiore alla somma delle larghezze di tutte le celle?
 La tabella adatterà automaticamente la larghezza delle celle per adattarle allo spazio disponibile, il che potrebbe causare il restringimento di alcune celle.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

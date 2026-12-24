@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte formátovanou tabulku ve Wordu pomocí Aspose.Words
 
 Tento příklad ukazuje, jak vytvořit dokument Word obsahující formátovanou tabulku pomocí Aspose.Words pro .NET. Naučíte se inicializovat nový dokument, nastavit tabulku se specifickým formátováním a odsazením řádků a uložit dokument do zadané cesty. Tato příručka je ideální pro vývojáře, kteří chtějí vylepšit své možnosti generování dokumentů pomocí Aspose.Words.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 1. Instalace Aspose.Words pro .NET: K instalaci Aspose.Words použijte Správce balíčků NuGet. V konzoli Správce balíčků můžete spustit následující příkaz:
    ```
@@ -39,12 +27,3 @@ Tento příklad ukazuje, jak vytvořit dokument Word obsahující formátovanou 
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

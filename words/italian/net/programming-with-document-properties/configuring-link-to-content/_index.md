@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurazione del collegamento al contenuto
 
 ## Introduzione
@@ -104,15 +98,3 @@ Aspose.Words per .NET è un prodotto commerciale, ma puoi iniziare con una prova
 
 ### Dove posso ottenere supporto per Aspose.Words per .NET?
 È possibile ottenere supporto per Aspose.Words per .NET su [Forum di supporto di Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Recuperar documento Word corrompido – Guia Completo de Java
 url: /pt/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar documento Word corrompido – Guia Completo em Java
 
 Já se deparou com um **recover broken word document** e se perguntou se precisaria digitar tudo novamente? Você não está sozinho. Arquivos *.docx* corrompidos aparecem quando uma operação de gravação é interrompida, um disco rígido falha ou até mesmo quando um anexo de e‑mail é danificado. A boa notícia? Você não precisa descartar o arquivo. Neste tutorial vamos percorrer um método prático para **open corrupted docx** e **recover damaged word** usando Aspose.Words for Java.
@@ -180,8 +176,3 @@ Tem mais perguntas sobre recuperação de documentos, ou quer ver uma demonstra�
 ![Diagrama mostrando o fluxo de recuperação para um documento Word corrompido](/images/recover-broken-word-document.png "recover broken word document")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

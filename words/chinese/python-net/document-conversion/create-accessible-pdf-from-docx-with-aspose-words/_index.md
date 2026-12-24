@@ -54,10 +54,6 @@ title: 使用 Aspose.Words 将 DOCX 转换为可访问的 PDF
 url: /zh/python/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 从 DOCX 创建可访问的 PDF
 
 如果您需要 **创建可访问的 PDF**，本指南将手把手教您如何操作。按照步骤操作后，您即可 **convert docx to pdf** 并符合 PDF/UA 标准，确保屏幕阅读器用户能够顺畅浏览文件。
@@ -217,8 +213,3 @@ if __name__ == "__main__":
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

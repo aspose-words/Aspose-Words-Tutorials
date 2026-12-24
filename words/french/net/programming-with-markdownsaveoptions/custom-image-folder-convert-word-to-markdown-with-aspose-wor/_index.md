@@ -24,10 +24,6 @@ title: dossier d'images personnalisé – Convertir Word en Markdown avec Aspose
 url: /fr/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # dossier d'images personnalisé – Convertir Word en Markdown avec Aspose.Words
 
 Vous êtes-vous déjà demandé comment **dossier d'images personnalisé** votre conversion Word‑to‑Markdown afin que les images se retrouvent exactement où vous le souhaitez ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsque le comportement par défaut d’Aspose.Words disperse les images dans le même dossier que le fichier Markdown, rendant le nettoyage du projet cauchemardesque.  
@@ -265,8 +261,3 @@ N’hésitez pas à expérimenter : remplacez `SaveFormat.Jpeg` par `SaveForma
 ---
 
 *Prêt pour le prochain défi ?* Essayez d’enchaîner cette conversion avec un générateur de site statique comme Hugo ou MkDocs pour automatiser votre flux de documentation. Ou explorez les exportateurs **HTML** et **PDF** d’Aspose.Words pour une publication multi‑format. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

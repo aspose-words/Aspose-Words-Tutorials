@@ -7,14 +7,7 @@
 "weight": 810
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Markdown
-
 
 Words Processing with Markdown menyediakan sumber daya yang komprehensif untuk mempelajari cara bekerja dengan format Markdown menggunakan pustaka Aspose.Words for .NET. Tutorial menyediakan penjelasan terperinci, kode sumber lengkap, dan contoh praktis untuk memanipulasi dan membuat dokumen Markdown, termasuk mengimpor file Markdown, mengonversi dokumen Word ke Markdown, menyesuaikan gaya Markdown, mengekspor ke PDF, dsb., dalam format lain, dan masih banyak lagi. Sumber daya ini penting bagi pengembang yang ingin menguasai penggunaan Markdown dengan Aspose.Words for .NET dan memanfaatkan sepenuhnya fitur-fitur canggihnya untuk pembuatan konten berbasis teks.
 
@@ -40,13 +33,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Baca Dokumen Markdown](./read-markdown-document/) Pelajari cara membaca dan memanipulasi dokumen Markdown menggunakan Aspose.Words untuk .NET dengan tutorial terperinci dan langkah demi langkah ini. Sempurna untuk pengembang dari semua tingkatan. Bahasa Indonesia:
 | [Penekanan](./emphases/) | Pelajari cara membuat teks yang ditekankan di Markdown menggunakan Aspose.Words untuk .NET. Panduan ini mencakup gaya tebal, miring, dan gabungan dengan petunjuk langkah demi langkah. Bahasa Indonesia:
 | [Gunakan Sumber Peringatan](./use-warning-source/) | Kuasai Aspose.Words untuk .NET dengan panduan langkah demi langkah tentang penggunaan kelas WarningSource untuk menangani peringatan Markdown. Sempurna untuk pengembang C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

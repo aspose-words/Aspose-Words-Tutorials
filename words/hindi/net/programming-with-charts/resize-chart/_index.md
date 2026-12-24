@@ -76,23 +76,11 @@ og_description: दस्तावेज़ को A4 में बदलने 
 og_image_alt: Aspose.Words for .NET का उपयोग करके A4‑साइज़ Word दस्तावेज़ में फिट होने के लिए स्वचालित रूप से री-साइज़ किए गए कॉलम चार्ट की स्क्रीनशॉट
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word में पेज साइज बदलते समय चार्ट को अनुपातिक रूप से री-साइज़ करें
 यह ट्यूटोरियल दिखाता है कि कैसे एक कॉलम चार्ट को Word दस्तावेज़ में डालें, दस्तावेज़ का पेज साइज A4 में बदलें, और चार्ट को स्वचालित रूप से री-साइज़ किया जाए ताकि वह नई पेज चौड़ाई के अनुपात में बना रहे। चरणों का पालन करने पर आप देखेंगे कि चार्ट अपने आयामों को मैन्युअल स्केलिंग के बिना समायोजित करता है, जिससे विभिन्न पेज फ़ॉर्मेट्स में एकसमान लेआउट सुनिश्चित होता है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -135,12 +123,3 @@ A: `if (chartContainer.HasChart)` गार्ड कोड को तब `Width
 
 **Q: क्या मैं 80 % स्केलिंग फैक्टर को किसी अन्य मान में बदल सकता हूँ?**  
 A: बिल्कुल—`0.8` मल्टिप्लायर को अपनी पसंद के किसी भी अनुपात से बदल दें; बाकी री‑साइज़ लॉजिक अभी भी मूल आस्पेक्ट रेशियो को बरकरार रखेगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

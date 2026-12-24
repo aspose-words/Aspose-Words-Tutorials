@@ -22,10 +22,6 @@ title: 從 Word 建立無障礙 PDF – 步驟指南
 url: /zh-hant/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 建立可存取的 PDF – 步驟指南
 
 是否曾需要從 Word 文件 **建立可存取的 PDF**，卻不確定要調整哪些設定？你並不孤單。在許多企業環境中，可存取性不是可有可無，而是必須，尤其是當你必須符合 PDF/UA‑2 標準時。
@@ -201,8 +197,3 @@ If you’re looking to **save word as pdf** in other scenarios—like server‑s
 Ready for the next challenge? Try **export docx to pdf** while also adding watermarks, or experiment with **convert word to pdf** in a web API that returns the PDF as a byte array. The sky’s the limit, and you now have a solid foundation for building accessible document workflows.
 
 *祝程式開發愉快，願你的 PDF 永遠可讀！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

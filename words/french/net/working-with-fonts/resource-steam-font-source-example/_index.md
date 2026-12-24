@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exemple de source de police Steam
 
 ## Introduction
@@ -117,15 +111,3 @@ Visitez le [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8)
 ### Q5 : Est-il possible d'obtenir une licence temporaire pour Aspose.Words ?
 
 Oui, vous pouvez obtenir un permis temporaire auprès du [page de licence temporaire](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

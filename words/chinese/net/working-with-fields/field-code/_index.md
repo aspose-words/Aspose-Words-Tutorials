@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 字段代码
 
 ## 介绍
@@ -124,14 +118,3 @@ Aspose.Words 支持各种字段类型，例如书签、邮件合并等。您可�
 ### 在哪里可以获得有关 Aspose.Words 的更多信息？
 
 如需详细文档、教程和支持，请访问 [Aspose.Words 文档](https://reference.aspose.com/words/net/)， [下载页面](https://releases.aspose.com/words/net/)， 或者 [支持论坛](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

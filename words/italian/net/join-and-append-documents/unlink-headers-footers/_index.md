@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Scollega intestazioni e piè di pagina
 
 ## Introduzione
@@ -109,15 +103,3 @@ Assolutamente! Aspose.Words per .NET può essere utilizzato con qualsiasi lingua
 
 ### Dove posso trovare ulteriore documentazione e supporto per Aspose.Words per .NET?  
 Puoi trovare una documentazione completa su [Pagina di documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/)e il supporto è disponibile su [Forum di Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

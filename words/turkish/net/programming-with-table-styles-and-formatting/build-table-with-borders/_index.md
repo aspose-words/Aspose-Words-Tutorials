@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kenarlıklı Tablo Oluştur
 
 ## giriiş
@@ -117,14 +111,3 @@ Evet, kenarlıklar için istediğiniz rengi belirterek kullanabilirsiniz. `Color
 
 ### Yeni sınırlar çizilmeden önce mevcut sınırların temizlenmesi gerekli midir?
 Zorunlu olmamakla birlikte, yeni kenarlıklar ayarlamadan önce mevcut kenarları temizlemek, yeni kenarlık ayarlarınızın önceki stillerden kaynaklanan herhangi bir müdahale olmadan uygulanmasını sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

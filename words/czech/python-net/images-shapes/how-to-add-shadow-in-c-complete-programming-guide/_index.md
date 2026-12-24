@@ -21,10 +21,6 @@ title: Jak přidat stín v C# – Kompletní programovací průvodce
 url: /cs/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat stín v C# – Kompletní programovací průvodce
 
 Jak přidat stín v C# je častá potřeba, když chcete, aby vaše grafika vypadala živěji. V tomto tutoriálu projdeme přesné kroky, jak nastavit stín tvaru, včetně nastavení vzdálenosti stínu, úpravy rozostření a výběru správné barvy.  
@@ -249,8 +245,3 @@ Nyní, když ovládáte základy, vyzkoušejte experimentovat:
 Každá variace posiluje stejné základní koncepty, takže se rychle zorientujete v přizpůsobování stínů pro jakýkoli scénář.  
 
 Máte další otázky? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

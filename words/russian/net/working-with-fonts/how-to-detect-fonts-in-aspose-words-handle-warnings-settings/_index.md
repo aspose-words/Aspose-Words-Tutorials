@@ -21,10 +21,6 @@ title: Как обнаружить шрифты в Aspose.Words – Обрабо
 url: /ru/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обнаружить шрифты в Aspose.Words – Обработка предупреждений и настроек
 
 Когда‑нибудь задумывались **как обнаружить шрифты** в документе Word до выхода в продакшн? Вы не одиноки. Отсутствующие шрифты могут вызвать кошмары с разметкой, а без надлежащих предупреждений вы можете выпустить битый PDF или DOCX, даже не заметив этого.  
@@ -184,8 +180,3 @@ else
 - Автоматизируйте проверку предупреждений в CI/CD‑конвейере, чтобы блокировать релизы с проблемами шрифтов — идеально для команд, которые **обрабатывают предупреждения** как часть контрольных точек качества.
 
 Есть дополнительные вопросы по **aspose font settings** или нужна помощь с интеграцией в более крупный сервис? Оставьте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

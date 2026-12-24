@@ -33,10 +33,6 @@ title: Eszközök mappa létrehozása a Word Markdown konvertáláshoz
 url: /hu/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eszközmappa létrehozása a Word Markdown formátumba konvertálásához
 
 Szükséged volt már **eszközmappa létrehozására**, amikor **Word‑t konvertálsz Markdown‑ba**? Ha képeket húzol ki egy DOCX‑ből, a mappa helyes beállítása az első lépés a zökkenőmentes konverzióhoz.  
@@ -229,13 +225,7 @@ Készen állsz a következő lépésre? Próbáld meg testreszabni a callback‑
 
 Ha bármilyen problémába ütközöl vagy ötleted van a fejlesztéshez, hagyj egy megjegyzést alább
 
-
 ## Kapcsolódó oktatóanyagok
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

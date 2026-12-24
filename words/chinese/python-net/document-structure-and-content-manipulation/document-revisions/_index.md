@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 跟踪和审查文档修订
-
 
 文档修订和跟踪是协同工作环境的关键环节。Aspose.Words for Python 提供了强大的工具，可帮助您高效地跟踪和审查文档修订。在本指南中，我们将逐步探索如何使用 Aspose.Words for Python 实现这一目标。在本教程结束时，您将对如何将修订跟踪功能集成到您的 Python 应用程序中有深入的理解。
 
@@ -131,14 +124,3 @@ Aspose.Words for Python 简化了文档的修订和跟踪，增强了协作并�
 ### 我如何以编程方式接受或拒绝修订？
 
 您可以遍历修订集合，并使用 Aspose.Words 的 API 函数以编程方式接受或拒绝每个修订。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

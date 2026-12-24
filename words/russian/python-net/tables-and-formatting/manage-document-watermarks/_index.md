@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание и форматирование водяных знаков для эстетики документа
-
 
 Водяные знаки служат тонким, но впечатляющим элементом в документах, добавляя слой профессионализма и эстетики. С Aspose.Words для Python вы можете легко создавать и форматировать водяные знаки для улучшения визуальной привлекательности ваших документов. Это руководство проведет вас через пошаговый процесс добавления водяных знаков в ваши документы с помощью API Aspose.Words для Python.
 
@@ -154,14 +147,3 @@ doc.save(output_path)
 Да, Aspose.Words для Python совместим со средами Windows и Linux.
 
 Более подробную информацию и подробные справочные материалы по API можно найти в документации Aspose.Words: [Ссылки на API Aspose.Words для Python](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

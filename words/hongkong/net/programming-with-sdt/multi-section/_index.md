@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 多節
 
 ## 介紹
@@ -109,8 +103,6 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ### 在哪裡可以獲得更多有關 Aspose.Words for .NET 的協助？
 如需更多支持，您可以訪問 [Aspose.Words 支援論壇](https://forum。aspose.com/c/words/8).
 
-
-
 ### 使用 Aspose.Words for .NET 的多部分範例原始程式碼 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 就是這樣！您已成功使用 Aspose.Words for .NET 擷取和處理 Word 文件中的多節結構化文件標籤。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图像插入 Word 文档页眉
 
 Aspose.Words for .NET 简化了 Word 文档的处理，使开发人员能够自动执行诸如将图像插入页眉等任务。本教程演示了如何使用 Document 和 DocumentBuilder 类将具有精确对齐、尺寸和换行选项的图像添加到 Word 文档的主页眉。该过程非常简单，非常适合希望动态增强文档模板的开发人员。通过详细的步骤和示例代码，您将能够轻松地将此功能集成到您的 .NET 应用程序中。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 
 要开始使用 Aspose.Words for .NET，请按照以下简单步骤操作：  
@@ -51,12 +39,3 @@ Aspose.Words for .NET 简化了 Word 文档的处理，使开发人员能够自�
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

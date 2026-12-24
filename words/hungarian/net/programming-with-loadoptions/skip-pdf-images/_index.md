@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pdf képek kihagyása
 
 ## Bevezetés
@@ -108,15 +102,3 @@ A képek hiányának vizuális ellenőrzéséhez megnyithatja a kimeneti dokumen
 ### Mi történik, ha a PDF-ben nincsenek képek?
 
 A dokumentum a szokásos módon töltődik be, a folyamatra gyakorolt hatás nélkül. `SkipPdfImages` opciónak ebben az esetben egyszerűen nincs hatása.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

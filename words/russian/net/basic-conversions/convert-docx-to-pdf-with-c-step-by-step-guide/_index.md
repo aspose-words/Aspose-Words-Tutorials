@@ -23,10 +23,6 @@ title: Конвертировать docx в pdf с помощью C# – пош
 url: /ru/net/basic-conversions/convert-docx-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация docx в pdf с помощью C# – Полный программный walkthrough
 
 Когда‑то вам нужно было **конвертировать docx в pdf**, но вы не знали, какой вызов API делает это? Вы не одиноки — разработчики постоянно спрашивают: «как сохранить документ Word как PDF, не теряя макет?»
@@ -203,8 +199,3 @@ namespace DocxToPdfDemo
 Попробуйте, поиграйте с параметрами под свои нужды, и скоро у вас будет надёжный утилита конвертации PDF в вашем арсенале. Есть свои находки? Оставляйте комментарий — обмен знаниями укрепляет сообщество.
 
 Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

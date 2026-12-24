@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vetgedrukte tekst
 
 ## Invoering
@@ -78,14 +72,3 @@ Aspose.Words biedt een breed scala aan opties voor tekstopmaak, zoals lettergroo
 
 ### Heb ik een licentie nodig om Aspose.Words te gebruiken?
 U kunt Aspose.Words gebruiken met een gratis proefversie of een tijdelijke licentie, maar voor volledige functionaliteit wordt een betaalde licentie aanbevolen. Bekijk de [kopen](https://purchase.aspose.com/buy) pagina voor meer details.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

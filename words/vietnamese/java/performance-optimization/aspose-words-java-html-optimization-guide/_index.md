@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa việc xử lý tài liệu HTML với Aspose.Words Java: Hướng dẫn toàn diện
 
 Tận dụng sức mạnh của Aspose.Words for Java để hợp lý hóa các tác vụ xử lý tài liệu của bạn, từ quản lý tài nguyên hiệu quả đến tối ưu hóa hiệu suất nâng cao. Hướng dẫn này sẽ chỉ cho bạn cách xử lý tài nguyên bên ngoài và cải thiện thời gian tải hiệu quả.
@@ -220,14 +213,3 @@ Sau đây là một số tình huống thực tế mà những tính năng này 
 Để đảm bảo hiệu suất tối ưu:
 - **Tối ưu hóa việc xử lý tài nguyên:** Chỉ tải các tài nguyên cần thiết và lưu trữ chúng cục bộ khi cần thiết.
 - **Theo dõi thời gian tải:** Sử dụng lệnh gọi lại tiến trình để cảnh báo người dùng về thời gian xử lý quá dài, cho phép bạn tối ưu hóa thêm.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

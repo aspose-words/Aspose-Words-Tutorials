@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extracción y manipulación de contenido
 
 ## Introducción a la extracción y manipulación de contenido en tutoriales de Aspose.Words
@@ -52,13 +46,3 @@ Aprenda a eliminar y refinar contenido de forma eficiente en documentos de Word 
 
 ### [Cómo establecer una devolución de llamada para exportar imágenes desde DOCX](./how-to-set-callback-for-exporting-images-from-docx/)
 Aprenda a configurar una devolución de llamada para exportar imágenes de documentos DOCX usando Aspose.Words para Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

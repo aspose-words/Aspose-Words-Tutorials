@@ -4,9 +4,7 @@
 "url": "/es/python-net/images-shapes/"
 "weight": 6
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Tutoriales de imágenes y formas para Aspose.Words Python-net
 
 Explora guías paso a paso completas para operaciones con imágenes y formas usando Aspose.Words para Python-net. Estos tutoriales incluyen ejemplos de código completos y explicaciones detalladas.
@@ -73,7 +71,3 @@ Crear un documento de Word en blanco en Python, luego aprender cómo agregar som
 - [Foro de Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

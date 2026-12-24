@@ -23,10 +23,6 @@ title: 创建可访问的PDF – 将Word转换为PDF可访问性
 url: /zh/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可访问的 PDF – 将 Word 转换为 PDF 可访问性
 
 是否曾需要 **创建可访问的 PDF**，但不确定哪些设置真正起作用？你并不孤单。许多开发者面对 `docx` 时会疑惑为何生成的 PDF 未通过屏幕阅读器检查。好消息是，只需几行 C# 代码并使用正确的保存选项，就可以 **将 Word 转换为 PDF**、**导出 docx 为 PDF**，并 **为 PDF 添加可访问性**，整个过程流畅无阻。
@@ -176,8 +172,3 @@ namespace AccessiblePdfDemo
 
 **问：如果需要批量转换大量文件怎么办？**  
 答：将逻辑封装在一个循环或并行任务中即可。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

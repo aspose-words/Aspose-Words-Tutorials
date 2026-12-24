@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pular imagens em PDF
 
 ## Introdução
@@ -108,15 +102,3 @@ Você pode abrir o documento de saída em um processador de texto para confirmar
 ### O que acontece se o PDF não tiver imagens?
 
 O documento carrega normalmente, sem impacto no processo. `SkipPdfImages` opção simplesmente não tem efeito neste caso.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

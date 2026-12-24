@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में विकल्पों की तुलना करें
 
 ## परिचय
@@ -138,14 +132,3 @@ Aspose.Words for .NET एक समय में दो दस्तावेज
 
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?  
 आप अधिक उदाहरण और विस्तृत दस्तावेज़ यहाँ पा सकते हैं [.NET दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

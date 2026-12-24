@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words for Java 优化 PCL 文档：综合指南
 
 ## 介绍
@@ -205,13 +198,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/PclSaveOptions.GetPreservedPaperTrayInformation.
 **后续步骤：**
 - 尝试其他 Aspose.Words 功能以进一步增强您的文档处理工作流程。
 - 探索与其他系统（如数据库或 Web 应用程序）集成的可能性，以实现动态文档生成。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

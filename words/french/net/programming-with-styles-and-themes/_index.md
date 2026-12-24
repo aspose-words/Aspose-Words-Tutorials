@@ -7,12 +7,6 @@
 "weight": 1410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation de thèmes et de styles dans un document Word
 
 Les tutoriels Aspose.Words pour .NET sur l'utilisation des thèmes et des styles dans les documents Word constituent une excellente ressource pour apprendre à utiliser les styles et les thèmes dans les documents Word. Ces tutoriels détaillés vous guident pas à pas à travers différents aspects, tels que la création, l'application et la modification de styles, ainsi que l'utilisation des thèmes prédéfinis. Vous apprendrez également à personnaliser les styles et les thèmes en modifiant des propriétés telles que la police, la taille, la couleur, les bordures, etc.
@@ -29,14 +23,3 @@ Que vous soyez débutant ou développeur expérimenté, les tutoriels Aspose.Wor
 | [Obtenir les propriétés du thème du document dans Word](./get-theme-properties/) Découvrez comment accéder aux propriétés des thèmes de documents et les gérer dans Word avec Aspose.Words pour .NET. Apprenez à récupérer les polices et les couleurs grâce à notre guide. |
 | [Définir les propriétés du thème dans un document Word](./set-theme-properties/) | Apprenez à définir les propriétés d'un thème dans vos documents Word avec Aspose.Words pour .NET. Suivez notre guide étape par étape pour personnaliser facilement les polices et les couleurs. |
 | [Insérer un séparateur de style de document dans Word](./insert-style-separator/) | Apprenez à insérer un séparateur de style de document dans Word avec Aspose.Words pour .NET. Ce guide fournit des instructions et des conseils pour gérer les styles de document. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chia tài liệu với Content Builder để có độ chính xác
-
 
 Aspose.Words for Python cung cấp một API mạnh mẽ để làm việc với các tài liệu Word, cho phép bạn thực hiện nhiều tác vụ khác nhau một cách hiệu quả. Một tính năng thiết yếu là chia tài liệu bằng Content Builder, giúp đạt được độ chính xác và tổ chức trong tài liệu của bạn. Trong hướng dẫn này, chúng ta sẽ khám phá cách sử dụng Aspose.Words for Python để chia tài liệu bằng mô-đun Content Builder.
 
@@ -110,15 +103,3 @@ Chắc chắn rồi! Aspose.Words for Python được sử dụng rộng rãi đ
 
 ### Tôi có thể truy cập tài liệu và tải xuống ở đâu?
 Ghé thăm [Aspose.Words cho tài liệu Python](https://reference.aspose.com/words/python-net/) và tải xuống thư viện từ [Aspose.Words Python phát hành](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แบ่งเอกสารอย่างง่ายดายและมีประสิทธิภาพ
-
 
 ในคู่มือทีละขั้นตอนนี้ เราจะอธิบายวิธีการแยกเอกสารอย่างง่ายดายและมีประสิทธิภาพโดยใช้ Aspose.Words สำหรับ Java Aspose.Words สำหรับ Java เป็นไลบรารีการประมวลผลคำและเอกสารอันทรงพลังที่ช่วยให้นักพัฒนาสามารถทำงานกับเอกสาร Word ได้ด้วยโปรแกรม โดยให้คุณสมบัติมากมายเพื่อจัดการและจัดการเอกสารได้อย่างราบรื่น
 
@@ -140,15 +133,3 @@ for (int i = 0; i < doc.getSections().getCount(); i++) {
 ### Aspose.Words สำหรับ Java เหมาะกับการประมวลผลเอกสารระดับองค์กรหรือไม่
 
 แน่นอน! Aspose.Words สำหรับ Java ถูกใช้กันอย่างแพร่หลายในแอปพลิเคชันระดับองค์กรสำหรับงานประมวลผลเอกสารต่างๆ เนื่องจากมีความทนทานและมีชุดคุณสมบัติที่ครอบคลุม
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

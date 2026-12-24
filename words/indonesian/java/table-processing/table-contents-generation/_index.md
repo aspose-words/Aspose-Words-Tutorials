@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daftar Isi Generasi
 
 ## Perkenalan
@@ -42,7 +36,6 @@ Ikuti langkah-langkah ini untuk membuat Daftar Isi dinamis pada dokumen Word And
 
 Langkah pertama adalah membuat dokumen baru dan menggunakan `DocumentBuilder` kelas untuk memanipulasinya.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Langkah 2: Masukkan Daftar Isi
 
 Sekarang, mari masukkan TOC di awal dokumen.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Langkah 3: Tambahkan Judul untuk Mengisi Daftar Isi
 
 UNTUK mengisi Daftar Isi, Anda perlu menambahkan paragraf dengan gaya judul.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 Untuk menunjukkan tingkat Daftar Isi, sertakan judul bertingkat.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 Kolom TOC harus diperbarui untuk menampilkan judul terkini.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Langkah 6: Simpan Dokumen
 
 Terakhir, simpan dokumen ke format yang Anda inginkan.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Ya, TOC akan muncul dalam PDF jika Anda menyimpan dokumen di `.pdf` format.
 
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut?
 Lihat di sini [Dokumentasi Aspose.Words untuk Java](https://reference.aspose.com/words/java/) untuk contoh dan detail lebih lanjut.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

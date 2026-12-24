@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tiền tố tên lớp Css
 
 ## Giới thiệu
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Cuối cùng, hãy lưu tài liệu dưới dạng tệp HTML với các tùy chọn đã cấu hình.
 
-
 Chỉ định đường dẫn tệp HTML đầu ra và lưu tài liệu.
 
 ```csharp
@@ -135,14 +128,3 @@ Chắc chắn rồi! Bạn có thể lưu tài liệu vào một luồng bằng 
 
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

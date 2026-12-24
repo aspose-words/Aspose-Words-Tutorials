@@ -57,10 +57,6 @@ title: How to create rectangle shape and group shapes in Word using C#
 url: /java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create rectangle shape and group shapes in Word using C#
 
 If you need to **create rectangle shape** in a Word document, this tutorial shows you a complete, ready‑to‑run solution. You’ll see how to set shape size, set shape position, and group shapes in Word so that they behave as a single object.
@@ -239,15 +235,8 @@ Next, you might explore:
 
 Feel free to experiment with different sizes, positions, and additional shape types to fit your project's needs. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

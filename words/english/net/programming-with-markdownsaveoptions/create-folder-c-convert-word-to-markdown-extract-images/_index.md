@@ -22,10 +22,6 @@ title: Create folder C# – Convert Word to Markdown & Extract Images
 url: /net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create folder C# – Convert Word to Markdown & Extract Images
 
 Ever needed to **create folder C#** while also turning a Word document into markdown and pulling every picture out of it? You're not the only one scratching your head over this. In many automation pipelines you end up juggling file system chores, format conversion, and binary data handling—all in one go.  
@@ -267,8 +263,3 @@ Open the markdown in any viewer (VS Code, GitHub, or a static‑site generator
 | **Can I change the image format?** | The stream contains the original image format. To convert, read the stream into an `Image` (e.g., `System.Drawing.Image`) and save it in a different format before writing to disk. |
 | **What if the document has no images?** | The callback simply won’t be invoked, and the markdown will contain no image references. |
 | **Do I need to set `ExportImagesAsBase64`?** | No. By providing a `ResourceSavingCallback` we control how images are saved, so the default `ExportImagesAsBase64` setting (false) is fine. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

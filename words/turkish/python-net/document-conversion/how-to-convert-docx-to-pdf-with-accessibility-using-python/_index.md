@@ -36,10 +36,6 @@ title: Python kullanarak erişilebilirlik özellikli docx'i pdf'ye nasıl dönü
 url: /tr/python/document-conversion/how-to-convert-docx-to-pdf-with-accessibility-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python kullanarak erişilebilirlik ile docx'i pdf'e nasıl dönüştürülür
 
 Eğer **docx'i pdf'e dönüştürmek** ve ortaya çıkan dosyanın erişilebilir olmasını istiyorsanız, bu kılavuz size tam adımları gösterir. Aspose.Words for Python kullanarak **word belgesini pdf olarak dışa aktarmayı** PDF/UA‑1 uyumluluğu ile öğreneceksiniz.
@@ -174,8 +170,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Python ile docx'i pdf olarak kaydet – docx'i pdf'e dönüştür ve şekilleri dışa aktar](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
 - [docx'i pdf'e dönüştür – Erişilebilir PDF'ler için Tam Kılavuz](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
 - [DOCX'i PDF'e dönüştür – Erişilebilir PDF (PDF/UA) Oluştur](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

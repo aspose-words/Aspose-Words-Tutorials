@@ -35,10 +35,6 @@ title: สร้างสรุป AI ด้วย C# – คู่มือข�
 url: /th/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างสรุป AI ด้วย C# – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **สร้างสรุป AI** ของไฟล์ Word ขนาดใหญ่ บทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะทำอย่างไรด้วย C# และ GroupDocs AI SDK คุณจะได้เรียนรู้วิธี **สรุปเนื้อหาเอกสาร Word**, **ตั้งค่า OpenAI API key**, และ **ทำงานอัตโนมัติการสรุปเอกสาร** สำหรับกระบวนการทำงานที่ทำซ้ำได้
@@ -253,8 +249,3 @@ class Program
 - [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [สร้างเอกสาร Word พร้อมสารบัญใน .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

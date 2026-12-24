@@ -35,10 +35,6 @@ title: Vytvořte radiální graf a vložte graf do Wordu pomocí Javy
 url: /cs/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření radiálního grafu a vložení grafu do Wordu pomocí Javy
 
 Pokud potřebujete **vytvořit radiální graf** v souboru Word pomocí Javy, tento tutoriál vám přesně ukáže, jak na to. Uvidíte, jak **vložit graf do Wordu**, nastavit rozměry grafu a vytvořit **prázdný dokument Word** od nuly.
@@ -235,8 +231,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Vložit plošný graf do Word dokumentu](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

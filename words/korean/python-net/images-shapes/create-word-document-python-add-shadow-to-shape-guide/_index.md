@@ -45,10 +45,6 @@ title: Python으로 워드 문서 만들기 – 도형에 그림자 추가 가�
 url: /ko/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 Python 만들기 – 도형에 그림자 추가 가이드
 
 Word 문서에 도형을 삽입할 뿐만 아니라 세련된 그림자를 입히는 **create Word document python** 코드를 궁금해 본 적 있나요? 여러분만 그런 것이 아닙니다. 많은 보고서, 청구서, 마케팅 전단지에서 미묘한 그림자는 사각형이 페이지에서 살짝 떠 있는 듯한 깊이를 제공해 별도의 그래픽 없이도 시각적 효과를 높여줍니다.
@@ -203,15 +199,9 @@ A: 일반 문서에서는 거의 영향을 주지 않습니다. 수천 개의 �
 
 행복한 코딩 되시고, 여러분의 문서에 언제나 깊이감이 더해지길 바랍니다!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하여 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

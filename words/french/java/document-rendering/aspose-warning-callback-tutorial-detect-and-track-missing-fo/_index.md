@@ -24,10 +24,6 @@ title: Tutoriel sur le rappel d’avertissement Aspose – Détecter et suivre l
 url: /fr/java/document-rendering/aspose-warning-callback-tutorial-detect-and-track-missing-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutoriel du rappel d'avertissement aspose – Détecter et suivre les polices manquantes
 
 Vous vous êtes déjà demandé comment **détecter les polices manquantes** lors de la conversion ou de la modification de fichiers Word avec Aspose.Words ? Vous n'êtes pas seul. Dans de nombreux projets réels, une police errante peut provoquer des anomalies de mise en page, et vous avez besoin d'un moyen fiable pour **suivre les polices manquantes** avant qu'elles ne vous posent problème plus tard.  
@@ -204,8 +200,3 @@ Ensuite, vous pourriez explorer :
 - Intégrer le rapport CSV dans un pipeline CI/CD pour faire échouer les builds lorsqu'apparaissent des polices non documentées.
 
 Essayez-le, ajustez les rappels pour qu'ils correspondent à votre framework de journalisation, et voyez votre flux de travail documentaire devenir beaucoup plus robuste. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

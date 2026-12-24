@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Words Java: Hướng dẫn toàn diện về các tùy chọn Thu phóng và Xem tùy chỉnh
 
 ## Giới thiệu
@@ -243,13 +236,3 @@ Lưu tài liệu nhiều trang của bạn với ranh giới trang rõ ràng.
 
 ## Phần kết luận
 Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Words for Java để tùy chỉnh các hệ số thu phóng, thiết lập các loại thu phóng khác nhau và quản lý các thành phần trực quan như hình nền và ranh giới trang. Các tính năng này cho phép bạn nâng cao khả năng trình bày tài liệu của mình theo chương trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

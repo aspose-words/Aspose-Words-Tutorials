@@ -26,10 +26,6 @@ title: Cara Menggunakan LLM dengan Aspose.Words – Menulis Ulang Paragraf di C#
 url: /id/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan LLM dengan Aspose.Words – Menulis Ulang Paragraf dalam C#
 
 Pernah bertanya-tanya **bagaimana cara menggunakan LLM** untuk memperbaiki dokumen Word tanpa membukanya secara manual? Anda bukan satu-satunya. Banyak pengembang menemui kebuntuan ketika mereka perlu *mengganti teks paragraf* secara programatik tetapi tidak memiliki alur kerja AI yang bersih.  
@@ -270,8 +266,3 @@ Setelah Anda menguasai **cara menggunakan llm** untuk satu paragraf, pertimbangk
 Kami telah menelusuri seluruh alur **cara menggunakan llm** dengan Aspose.Words: memuat dokumen, **connect to local llm**, mengekstrak paragraf, **rewrite text using ai**, **replace paragraph text**, dan akhirnya menyimpan hasilnya. Kode ini mandiri, siap pakai, dan menampilkan cara praktis menggabungkan AI dengan otomasi dokumen tradisional.
 
 Cobalah, ubah prompt, dan biarkan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

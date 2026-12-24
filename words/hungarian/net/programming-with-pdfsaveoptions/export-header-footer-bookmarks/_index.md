@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum fejlécének, láblécének könyvjelzőinek exportálása PDF dokumentumba
 
 ## Bevezetés
@@ -97,14 +91,3 @@ Ha a dokumentumban nincsenek könyvjelzők, a PDF könyvjelző körvonal nélkü
 ### Használhatom ezt a módszert más dokumentumtípusokhoz, például DOCX-hez vagy RTF-hez?
 
 Igen, az Aspose.Words for .NET különféle dokumentumtípusokat támogat, beleértve a DOCX, RTF és másokat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

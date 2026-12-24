@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vergleichsoptionen im Word-Dokument
 
 ## Einführung
@@ -138,14 +132,3 @@ Ja, allerdings müssen Sie die Dokumente zunächst mit dem entsprechenden Passwo
 
 ### Wo finde ich weitere Beispiele und Dokumentation?  
 Weitere Beispiele und eine ausführliche Dokumentation finden Sie auf der [Aspose.Words für .NET-Dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

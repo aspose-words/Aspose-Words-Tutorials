@@ -32,10 +32,6 @@ title: Javaで放射状チャートを作成し、Wordに挿入する
 url: /ja/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでラジアルチャートを作成し、Wordに挿入する
 
 Word ファイル内に **ラジアルチャートを作成** したい場合、このチュートリアルで手順をすべて解説します。**チャートを Word に挿入** する方法、チャートのサイズ設定、**空の Word ドキュメント** を最初から作成する方法が分かります。
@@ -232,8 +228,3 @@ public class RadialChartExample {
 - [Aspose.Words for Java を使用してコラムチャートを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word Document Java – 影付き長方形シェイプを追加する](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Word ドキュメントにエリアチャートを挿入する](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

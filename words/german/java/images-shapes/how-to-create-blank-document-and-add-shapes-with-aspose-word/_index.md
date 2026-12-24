@@ -37,10 +37,6 @@ title: Wie man ein leeres Dokument erstellt und Formen mit Aspose.Words in C# hi
 url: /de/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein leeres Dokument erstellt und Formen mit Aspose.Words in C# hinzufügt
 
 Wenn Sie ein **leeres Dokument erstellen** und es mit Grafiken füllen müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie sehen, wie Sie eine **Rechteckform einfügen**, weitere Zeichenobjekte hinzufügen und dann **mehrere Formen gruppieren** können, sodass sie sich wie eine Einheit verhalten.
@@ -181,17 +177,10 @@ Sie wissen jetzt, wie man **ein leeres Dokument erstellt**, **ein Rechteck einf�
 
 Bereit, weiter zu erkunden? Versuchen Sie, eine Bildform zur Gruppe hinzuzufügen, experimentieren Sie mit unterschiedlichen Füllfarben oder erzeugen Sie einen mehrseitigen Bericht, bei dem jede Seite ihr eigenes gruppiertes Diagramm enthält. Die gleichen Prinzipien gelten, sodass Sie dieses Muster auf jedes Dokument‑Automatisierungsprojekt skalieren können.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

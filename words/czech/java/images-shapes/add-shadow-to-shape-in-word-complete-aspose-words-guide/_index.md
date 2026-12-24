@@ -20,13 +20,6 @@ title: Přidání stínu k tvaru ve Wordu – kompletní průvodce Aspose.Words
 url: /cs/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání stínu k tvaru ve Wordu – Kompletní průvodce Aspose.Words
 
 Už jste někdy potřebovali **přidat stín k tvaru** v dokumentu Word, ale nevedeli ste, kde začít? Nejste v tom sami – vývojáři se často ptají *jak změnit barvu stínu ve Wordu*, když chtějí dodat vizuální efekt.  
@@ -249,8 +242,3 @@ Jste připraveni na další výzvu? Zkuste aplikovat různé barvy na jednotliv�
 Pokud se vám tento průvodce hodil, sdílejte ho s kolegy, dejte hvězdičku repozitáři Aspose.Words nebo zanechte komentář s vlastními experimenty. Šťastné kódování!  
 
 ![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

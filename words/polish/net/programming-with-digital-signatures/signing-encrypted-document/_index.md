@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpisywanie zaszyfrowanego dokumentu Word
 
 ## Wstęp
@@ -117,14 +111,3 @@ Tak, Aspose.Words pozwala również na dodawanie widocznych podpisów cyfrowych.
 
 ### Czy istnieje sposób na sprawdzenie podpisu?
 Tak, możesz użyć `DigitalSignatureUtil.Verify` metoda weryfikacji podpisów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

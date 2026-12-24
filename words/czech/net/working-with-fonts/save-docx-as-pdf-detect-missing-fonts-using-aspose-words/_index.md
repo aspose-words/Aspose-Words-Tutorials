@@ -30,10 +30,6 @@ title: Uložte docx jako PDF a detekujte chybějící písma pomocí Aspose.Word
 url: /cs/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako pdf a detekce chybějících fontů pomocí Aspose.Words
 
 Už jste někdy potřebovali **save docx as pdf**, ale obávali se, že výsledné PDF může tiše nahradit fonty, které nemáte? Nejste v tom sami. V mnoha podnikových pipelinech je varování o chybějícím fontu rozdílem mezi profesionálně vypadající zprávou a nečitelným chaosem.  
@@ -206,8 +202,3 @@ Další kroky? Zkuste přidat vlastní složku fontů, automatizovat ingest log�
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Uložení PDF do formátu Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

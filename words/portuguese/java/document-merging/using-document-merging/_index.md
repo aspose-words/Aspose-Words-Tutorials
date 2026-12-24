@@ -10,12 +10,6 @@ url: /pt/java/document-merging/using-document-merging/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesclar Vários Arquivos DOCX Usando Aspose.Words para Java
 
 Mesclar vários arquivos DOCX é uma necessidade frequente quando você precisa montar relatórios, contratos ou cartas geradas em lote em um único documento polido. Neste tutorial você aprenderá **como mesclar vários arquivos DOCX** de forma rápida e confiável com Aspose.Words para Java, mantendo a formatação intacta e lidando com desafios comuns, como conflitos de estilos e inserção de quebras de página.
@@ -218,11 +212,3 @@ Aspose.Words para Java capacita desenvolvedores Java a **mesclar múltiplos arqu
 **Última atualização:** 2026-02-11  
 **Testado com:** Aspose.Words 24.12 para Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

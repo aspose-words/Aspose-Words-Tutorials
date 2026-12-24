@@ -34,10 +34,6 @@ title: C# में आयत आकार बनाएं और कई आक�
 url: /hi/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में आयताकार आकार बनाएं और कई आकारों को समूहित करें
 
 यदि आपको Word दस्तावेज़ में **आयताकार आकार** बनाना है, तो यह ट्यूटोरियल एक पूर्ण समाधान दिखाता है। आप देखेंगे कि **कई आकार कैसे जोड़ें**, **आकारों को समूह में कैसे जोड़ें**, और **समूह आकार को कैसे सम्मिलित करें** Aspose.Words API for .NET का उपयोग करके।
@@ -229,8 +225,3 @@ namespace GroupShapeDemo
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करेंगे।
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

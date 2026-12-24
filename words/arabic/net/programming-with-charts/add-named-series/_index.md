@@ -60,23 +60,11 @@ og_description: قم بتسمية سلسلة المخطط بسرعة في Word �
 og_image_alt: لقطة شاشة تُظهر مستند Word يحتوي على مخطط هيستوجرام يتضمن سلسلة بيانات معنونة تم إنشاؤها باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة سلسلة بيانات مسماة إلى مخطط هيستوجرام في Word باستخدام Aspose.Words
 يوضح هذا البرنامج التعليمي كيفية إنشاء مستند Word باستخدام Aspose.Words for .NET، وإدراج مخطط هيستوجرام، وإضافة سلسلة بيانات معنونة باستخدام التحميل الزائد ChartSeriesCollection.Add الذي يقبل اسمًا وقيمًا. من خلال تسمية السلسلة يمكنك التعرف بوضوح على كل مجموعة بيانات داخل المخطط، مما يجعل المخرجات البصرية أسهل للقراءة والتفسير.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: التحميل الزائد يتوقع `double[]`؛ إذا كان لديك `i
 
 **Q: هل سيظهر اسم السلسلة الذي أزوده في المخطط تلقائيًا؟**  
 A: السلسلة التي تُمرّر كأول وسيط (مثلاً "Demo Series") تُستخدم كعنوان السلسلة وتُعرض في وسيلة إيضاح المخطط بشكل افتراضي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

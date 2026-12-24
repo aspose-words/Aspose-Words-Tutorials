@@ -73,10 +73,6 @@ url: /ar/java/content-management/aspose-words-java-manage-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إشارات مرجعية في Word باستخدام Aspose.Words for Java: الإدراج، التحديث، والإزالة
 
 ## مقدمة
@@ -323,10 +319,3 @@ doc.save(YOUR_OUTPUT_DIRECTORY + "RemovedBookmarks.docx");
 - [إضافة عنصر تحكم محتوى في مستند Word باستخدام Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [استخراج الروابط التشعبية في Word Java – إتقان إدارة الروابط التشعبية مع Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

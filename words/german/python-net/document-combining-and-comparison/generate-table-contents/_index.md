@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines umfassenden Inhaltsverzeichnisses für Word-Dokumente
-
 
 ## Einführung zum Inhaltsverzeichnis
 
@@ -104,14 +97,3 @@ Ja, Sie können ein Inhaltsverzeichnis für bestehende Dokumente erstellen. Lade
 ### Wie entferne ich das Inhaltsverzeichnis aus meinem Dokument?
 
 Wenn Sie das Inhaltsverzeichnis entfernen möchten, löschen Sie einfach den Abschnitt mit dem Inhaltsverzeichnis. Vergessen Sie nicht, die restlichen Seitenzahlen entsprechend zu aktualisieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

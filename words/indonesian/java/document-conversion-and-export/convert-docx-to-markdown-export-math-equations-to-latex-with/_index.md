@@ -51,10 +51,6 @@ title: Konversi docx ke markdown dengan persamaan LaTeX menggunakan Aspose.Words
 url: /id/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi docx ke markdown dengan persamaan LaTeX menggunakan Aspose.Words
 
 Jika Anda perlu **convert docx to markdown** dan menjaga matematika terlihat sempurna, Anda berada di tempat yang tepat. Objek Office Math di Word sering berubah menjadi placeholder yang tidak dapat dibaca ketika konversi yang naif dijalankan, meninggalkan Markdown Anda setengah selesai. Dalam tutorial ini Anda akan belajar cara yang dapat diandalkan untuk **convert docx to markdown** sambil memilih apakah persamaan menjadi LaTeX atau teks biasa, semuanya dengan satu program Java.
@@ -315,8 +311,3 @@ Ada pertanyaan lebih lanjut tentang **save document as markdown** atau membutuhk
 - [Mengonversi Docx ke Markdown dengan Ekspor Matematika Panduan Java Lengkap](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Simpan Docx sebagai Markdown di Java Panduan Lengkap Langkah demi Langkah](/words/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
 - [Cara Mengekspor Markdown dari Word Panduan Java Langkah demi Langkah](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

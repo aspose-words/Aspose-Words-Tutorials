@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan Gambar Sebagai Wmf
 
 ## Perkenalan
@@ -90,14 +84,3 @@ Tentu saja! Aspose menawarkan dukungan komprehensif melalui forum mereka. Anda d
 
 ### Apakah ada persyaratan sistem khusus untuk Aspose.Words for .NET?
 Aspose.Words untuk .NET kompatibel dengan .NET Framework, .NET Core, dan .NET Standard. Pastikan lingkungan pengembangan Anda memenuhi persyaratan ini.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

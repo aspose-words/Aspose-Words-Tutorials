@@ -22,10 +22,6 @@ title: Kırık Word belgesini kurtarmak için kurtarma modunu ayarla
 url: /tr/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – Aspose.Words ile Bozuk Bir Word Belgesini Nasıl Kurtarabilirsiniz
 
 Hiç bir Word dosyasını açmaya çalıştınız mı ve aniden yüklenmeyi reddediyor? Bozuk bir *.docx* dosyasına bakıyor ve sıfırdan başlamanız gerekip gerekmediğini merak ediyor olabilirsiniz. İyi haber? Aspose.Words'ta **set recovery mode**, *load document with recovery* yapmanın zarif bir yolunu sunar ve içeriğin çoğunu sağlam tutar.  
@@ -174,8 +170,3 @@ Aspose.Words'ta **set recovery mode** yapmanız için gereken her şeyi ele ald�
 Bir sonraki zorluğa hazır mısınız? **set recovery mode**'u Aspose.Words'un **document cleaning** API'leriyle birleştirmeyi deneyin—gizli paragrafları kaldırma, bozuk bağlantıları düzeltme veya hatta kurtarılan dosyayı tek seferde PDF'ye dönüştürme. Olanaklar sınırsızdır ve artık bozuk Word dosyalarını doğrudan ele almak için sağlam bir temele sahipsiniz.
 
 Kodlamaktan keyif alın, ve belgeleriniz sağlıklı kalsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

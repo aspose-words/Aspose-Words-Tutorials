@@ -24,10 +24,6 @@ title: determinar la extensión de archivo al convertir DOCX a Markdown – Guí
 url: /es/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # determinar la extensión de archivo al convertir DOCX a Markdown – Guía completa
 
 ¿Alguna vez te has preguntado cómo **determinar la extensión de archivo** para cada recurso que sale de un DOCX al convertirlo a Markdown? No eres el único. En muchos proyectos del mundo real necesitamos **convertir docx a markdown**, extraer cada imagen y mantener los gráficos como archivos SVG nítidos, todo sin terminar con un misterioso “resource_3.bin”.  
@@ -248,8 +244,3 @@ Siéntete libre de experimentar—cambia el `.png` por `.jpg` si el tamaño del 
 ¿Tienes preguntas sobre casos límite o quieres compartir tus propias mejoras? Deja un comentario abajo, ¡y feliz codificación!  
 
 ![determine file extension diagram](determine_file_extension.png){: .align-center alt="ejemplo de determinar la extensión de archivo"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

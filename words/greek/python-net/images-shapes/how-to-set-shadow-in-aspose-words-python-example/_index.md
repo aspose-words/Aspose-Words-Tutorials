@@ -50,10 +50,6 @@ title: Πώς να ορίσετε σκιά στο Aspose.Words – Παράδε�
 url: /el/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε σκιά στο Aspose.Words – Παράδειγμα Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να ορίσετε σκιά** σε ένα σχήμα Word χωρίς να ανοίξετε το έγγραφο χειροκίνητα; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν αυτοματοποιούν αναφορές ή δημιουργούν πρότυπα με συνεπή εταιρική ταυτότητα. Τα καλά νέα; Με το Aspose.Words for Python μπορείτε να ρυθμίσετε τη σκιά ενός σχήματος, τη διαφάνεια, το θόλωμα και την απόσταση με λίγες μόνο γραμμές κώδικα.
@@ -261,8 +257,3 @@ if __name__ == "__main__":
 
 - [Πώς να Εφαρμόσετε Σχόλια και Απαντήσεις σε Έγγραφα Word χρησιμοποιώντας Aspose.Words για Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [Πώς να Διαχειριστείτε Μεταβλητές Εγγράφου με Aspose.Words σε Python: Πλήρης Οδηγός](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

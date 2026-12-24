@@ -78,23 +78,11 @@ og_description: Stapsgewijze code om een tabel met vaste breedte te bouwen met v
 og_image_alt: Schermafbeelding die een Word‑document toont met een tabel die vaste kolombreedtes, gedraaide tekst in cellen en gedefinieerde rijhoogtes heeft, gemaakt met Aspose.Words voor .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een gedraaide‑tekst‑tabel in een Word‑document met Aspose.Words voor .NET
 Deze tutorial laat zien hoe u een Word‑document genereert en een tabel toevoegt waarvan de kolommen vaste breedtes hebben, de rijen exacte hoogtes, en de celtekst verticaal gedraaid is. U leert verticale uitlijning in te stellen, tekstoriëntatie toe te passen, elke cel met inhoud te vullen en uiteindelijk het document op te slaan — alles met Aspose.Words voor .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -132,12 +120,3 @@ A: Ja—stel `builder.RowFormat.Height` en `builder.RowFormat.HeightRule = Heigh
 
 **Q: Hoe zet ik de tekstoriëntatie terug naar de standaard nadat ik `TextOrientation.Upward` of `Downward` heb gebruikt?**  
 A: Reset de oriëntatie door `builder.CellFormat.Orientation = TextOrientation.Horizontal;` toe te wijzen voordat u naar de volgende cel schrijft.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

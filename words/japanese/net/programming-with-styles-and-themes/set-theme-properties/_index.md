@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書でテーマのプロパティを設定する
 
 ## 導入
@@ -98,14 +92,3 @@ doc.Save("StyledDocument.docx");
 
 ### 問題が発生した場合、どのようなサポート オプションが利用できますか?  
 Asposeは [サポートフォーラム](https://forum.aspose.com/c/words/8) コミュニティと Aspose チームからサポートを受けることができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

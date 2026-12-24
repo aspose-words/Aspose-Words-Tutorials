@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat řádkování písma
 
 ## Zavedení
@@ -107,14 +101,3 @@ Ano, můžete získat bezplatnou zkušební verzi od [zde](https://releases.aspo
 
 ### Kde najdu dokumentaci k Aspose.Words pro .NET?
 Dokumentace k Aspose.Words pro .NET je k dispozici. [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

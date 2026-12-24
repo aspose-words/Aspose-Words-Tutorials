@@ -10,12 +10,6 @@ url: /ar/java/document-loading-and-saving/saving-documents-as-pdf/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المستند كملف PDF باستخدام Aspose.Words للـ Java
 
 في هذا الدرس الشامل ستكتشف **كيفية حفظ المستند كملف PDF** باستخدام مكتبة Aspose.Words للـ Java القوية. سواءً كنت تبني محرك تقارير، نظام فواتير آلي، أو تحتاج ببساطة إلى أرشفة ملفات Word بصيغة PDF، فإن هذا الدليل يرشّحك خلال كل خطوة—من التحويل الأساسي إلى ضبط مخرجات PDF بدقة باستخدام الخيارات المتقدمة.
@@ -198,11 +192,3 @@ doc.save("output.pdf", saveOptions);
 **آخر تحديث:** 2025-12-24  
 **تم الاختبار مع:** Aspose.Words للـ Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

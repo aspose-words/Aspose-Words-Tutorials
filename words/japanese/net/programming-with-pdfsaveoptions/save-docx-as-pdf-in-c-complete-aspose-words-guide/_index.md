@@ -22,10 +22,6 @@ title: C#でDOCXをPDFとして保存 – 完全なAspose.Wordsガイド
 url: /ja/net/programming-with-pdfsaveoptions/save-docx-as-pdf-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で DOCX を PDF に保存 – 完全 Aspose.Words ガイド  
 
 「レイアウトの微妙な違いを失わずに **save docx as pdf** できるか、考えたことはありませんか？ いくつかのライブラリを試して、浮動画像で手間取って「もっと簡単な方法があるはずだ」と思ったかもしれません。 良いニュースは、Aspose.Words がこのプロセスをとても簡単にしてくれることです。このチュートリアルでは、Word 文書を PDF に変換する手順を解説し、**Aspose PDF save options** を調整し、さらに浮動シェイプをインラインタグとしてエクスポートします。」  
@@ -225,8 +221,3 @@ doc.FirstSection.PageSetup.Orientation = Orientation.Landscape;
 次のステップに進む準備はできましたか？同様のオプションで他の形式（例: XPS、HTML）へのエクスポートを試すか、複数の DOCX を単一の PDF に結合する Aspose の **PDF conversion** 機能を探ってみてください。可能性は無限で、ここで築いた基盤はすべての文書処理プロジェクトで役立ちます。  
 
 コーディングを楽しんでください。問題が発生したら遠慮なくコメントを残してください—必ず回避策があります！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

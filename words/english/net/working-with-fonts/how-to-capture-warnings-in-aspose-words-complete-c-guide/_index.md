@@ -22,10 +22,6 @@ title: How to Capture Warnings in Aspose.Words – Complete C# Guide
 url: /net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Capture Warnings in Aspose.Words – Complete C# Guide
 
 Ever wondered **how to capture warnings** that pop up when you load a Word document with Aspose.Words? Maybe you’re seeing strange font changes and you need to know exactly why. In short, you can hook into the library’s warning system, **get warning messages**, and even **handle missing fonts** before they ruin your layout.  
@@ -243,8 +239,3 @@ Next, you might explore:
 - Extending the callback to automatically replace missing fonts with brand‑specific typefaces.
 
 Feel free to experiment—swap the fallback font, add more documents to the batch, or integrate the warning collector into a CI pipeline that flags font‑related regressions. Happy coding, and may your documents always render exactly as you expect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

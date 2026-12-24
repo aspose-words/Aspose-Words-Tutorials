@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام بيانات XML في Aspose.Words للغة Java
-
 
 ## مقدمة لاستخدام بيانات XML في Aspose.Words لـ Java
 
@@ -84,14 +77,3 @@ doc.save("Your Directory Path" + "MustacheSyntaxUsingDataSet.docx");
 ### ما هو تركيب الشارب ومتى يجب أن أستخدمه؟
 
 يتيح لك بناء جملة Mustache تنسيق حقول دمج البريد بطريقة أكثر مرونة. استخدم `doc.getMailMerge().setUseNonMergeFields(true)` لتفعيل صيغة Mustache.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

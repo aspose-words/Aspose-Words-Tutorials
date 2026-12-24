@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mover para célula de tabela em documento do Word
 
 ## Introdução
@@ -103,16 +97,3 @@ Sim, `DocumentBuilder` permite que você insira imagens, tabelas e outros elemen
 
 ### Como faço para salvar o documento modificado?
 Use o `Save` método do `Document` classe para salvar suas alterações. Por exemplo: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

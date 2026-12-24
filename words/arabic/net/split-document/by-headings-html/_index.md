@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم مستند Word حسب العناوين HTML
 
 ## مقدمة
@@ -104,14 +98,3 @@ Aspose.Words for .NET هي مكتبة قوية للعمل مع مستندات Wo
 
 ### كيف أحصل على الدعم؟
 للحصول على الدعم، قم بزيارة Aspose.Words [المنتدى](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

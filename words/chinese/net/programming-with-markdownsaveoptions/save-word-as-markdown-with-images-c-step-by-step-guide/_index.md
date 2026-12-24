@@ -20,10 +20,6 @@ title: 将 Word 保存为带图片的 Markdown – C# 步骤指南
 url: /zh/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 Markdown – 完整 C# 示例
 
 是否曾经需要**将 Word 保存为 Markdown**，但不确定如何保留嵌入的图片？你并不孤单。在许多项目中，快速且粗糙的转换会丢失图片，导致得到的 Markdown 文件空空如也。
@@ -223,8 +219,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 接下来，你可以探索对其他格式（HTML、PDF）的**markdown export with images**，或将转换器集成到 ASP.NET Core API 中，实现按需提供 Markdown。相同的回调模式同样适用于提取字体、样式表或自定义 XML 部分——只需检查 `args.ResourceType` 并相应处理即可。
 
 祝编码愉快，愿你的 Markdown 永远图文并茂！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

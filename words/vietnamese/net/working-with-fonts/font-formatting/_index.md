@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng phông chữ
 
 ## Giới thiệu
@@ -98,14 +92,3 @@ Sử dụng nhiều `DocumentBuilder` trường hợp hoặc chuyển đổi cà
 
 ### Aspose.Words cho .NET có hỗ trợ các định dạng tài liệu khác ngoài DOCX không?
 Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PDF, HTML, EPUB, v.v. 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

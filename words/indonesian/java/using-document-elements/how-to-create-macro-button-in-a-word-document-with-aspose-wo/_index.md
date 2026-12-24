@@ -59,10 +59,6 @@ title: Cara membuat tombol makro dalam dokumen Word dengan Aspose.Words untuk Ja
 url: /id/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat tombol makro dalam dokumen Word dengan Aspose.Words untuk Java
 
 Jika Anda perlu **membuat tombol makro** dalam file Word, panduan ini akan memandu Anda melalui langkah‑langkah yang tepat. Anda akan belajar cara **menyisipkan tombol perintah**, **mengatur teks tombol**, dan **menautkan makro ke tombol** sehingga dokumen menjadi sepenuhnya interaktif.
@@ -250,8 +246,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara menyisipkan tombol perintah dalam dokumen Word menggunakan Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Cara mengatur posisi tombol dalam dokumen Word dengan Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Cara Menyisipkan Tombol ActiveX di Word – Mengatur Caption Tombol](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Vytvořte souhrn dokumentu v C# – Kompletní průvodce OpenAI
 url: /cs/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření souhrnu dokumentu v C# – Kompletní průvodce OpenAI
 
 Už jste se někdy zamýšleli, jak **vytvořit souhrn dokumentu** z obrovského souboru Word bez celonočního hackathonu? Nejste v tom sami. Ať už potřebujete rychlé briefing pro klienta nebo automatizovaný výpis pro reportingový pipeline, převod `.docx` na stručný textový úryvek je běžný problém.
@@ -304,8 +300,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit dokument jako TXT – Kompletní C# průvodce převodem DOCX na prostý text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Uložit dokument jako Txt – Export matematických rovnic Word do LaTeXu v C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Vytvořit nový Word dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

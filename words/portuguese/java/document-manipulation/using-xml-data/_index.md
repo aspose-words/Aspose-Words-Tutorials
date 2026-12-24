@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando dados XML no Aspose.Words para Java
-
 
 ## Introdução ao uso de dados XML no Aspose.Words para Java
 
@@ -84,14 +77,3 @@ Sim, você pode controlar se os espaços em branco à esquerda e à direita são
 ### O que é a sintaxe Mustache e quando devo usá-la?
 
 A sintaxe Mustache permite formatar campos de mala direta de forma mais flexível. Use `doc.getMailMerge().setUseNonMergeFields(true)` para habilitar a sintaxe Mustache.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

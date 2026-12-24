@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dokumentumbiztonság és optimalizálás elsajátítása Aspose.Words Java segítségével
 
 ## Bevezetés
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## Gyakorlati alkalmazások
 1. **Bizalmas jelentések biztonságos megosztása:** Használjon jelszóvédelmet annak biztosítására, hogy a bizalmas üzleti jelentésekhez csak a jogosult személyzet férhessen hozzá.
 2. **Együttműködéses szerkesztési munkafolyamatok:** Őrizze meg az útvonaljegyzék adatait a zökkenőmentes dokumentum-ellenőrzés és -jóváhagyás érdekében a csapatbeállításokban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

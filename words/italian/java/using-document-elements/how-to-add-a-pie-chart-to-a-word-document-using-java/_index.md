@@ -59,10 +59,6 @@ title: Come aggiungere un grafico a torta a un documento Word usando Java
 url: /it/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi un grafico a torta a un documento Word – guida completa Java
 
 Se hai bisogno di **aggiungere un grafico a torta a un documento Word** in modo programmatico, questo tutorial ti mostra esattamente come farlo con Aspose.Words for Java. Vedrai l'intero flusso di lavoro: caricamento di un DOCX, creazione di un grafico a torta, esplosione della prima fetta e conversione del grafico in una ciambella impostando la dimensione del foro.
@@ -319,8 +315,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

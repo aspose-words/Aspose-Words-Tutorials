@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypeopmaak
 
 ## Invoering
@@ -98,14 +92,3 @@ Gebruik meerdere `DocumentBuilder` instanties of wissel lettertype-instellingen 
 
 ### Ondersteunt Aspose.Words voor .NET andere documentformaten naast DOCX?
 Ja, het ondersteunt verschillende formaten, waaronder PDF, HTML, EPUB en meer. 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

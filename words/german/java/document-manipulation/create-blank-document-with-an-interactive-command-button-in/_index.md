@@ -53,10 +53,6 @@ title: Ein leeres Dokument mit einer interaktiven Befehlsschaltfläche in Word m
 url: /de/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines leeren Dokuments mit einer interaktiven Schaltfläche in Word mit Java
 
 Wenn Sie ein **leeres Dokument erstellen** müssen, das eine anklickbare Schaltfläche enthält, zeigt Ihnen diese Anleitung genau, wie Sie dies mit Aspose.Words für Java tun. Sie lernen, ein interaktives Formular zu erstellen, eine ActiveX‑Schaltfläche hinzuzufügen und schließlich die Word‑Datei zu speichern – alles in wenigen prägnanten Schritten.
@@ -228,8 +224,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create Vba Project in Word Document](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

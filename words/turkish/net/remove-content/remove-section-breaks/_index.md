@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesindeki Bölüm Sonlarını Kaldır
 
 ## giriiş
@@ -115,14 +109,3 @@ Kesinlikle! Birden fazla belge üzerinde yineleme yapmak için bir betik oluştu
 Genellikle öyle olmaz. Ancak, biçimlendirmenin bozulmadan kaldığından emin olmak için değişikliklerden sonra belgenizi her zaman inceleyin.
 
 ### .NET için Aspose.Words kullanarak Bölüm Sonlarını Kaldırmak için örnek kaynak kodu
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat és cella formázása eltérő szegélyekkel
 
 ## Bevezetés
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Árnyékolást alkalmazzon a cellákra, hogy vizuálisan megkülönböztethetőek legyenek. Ebben a példában az első cella háttérszínét pirosra állítjuk.
 
-
 ```csharp
 // Állítsa be a cella árnyékolását.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## 6. lépés: Cellaformázás törlése
 
 Töröld a korábbi műveletekből származó cellaformázást, hogy a következő cellák ne örököljék ugyanazokat a stílusokat.
-
 
 ```csharp
 // Törölje a cellaformázást az előző műveletekből.
@@ -153,14 +145,3 @@ Bár az Aspose.Words nem támogatja közvetlenül a képeket cella háttereként
 
 ### Hogyan tudok cellákat egyesíteni egy táblázatban?
 A cellákat a következővel egyesítheti: `CellFormat.HorizontalMerge` és `CellFormat.VerticalMerge` tulajdonságok.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

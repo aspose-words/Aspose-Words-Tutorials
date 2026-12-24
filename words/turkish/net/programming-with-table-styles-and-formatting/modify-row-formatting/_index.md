@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Satır Biçimlendirmesini Değiştir
 
 ## giriiş
@@ -121,14 +115,3 @@ Evet, kullanarak sabit bir yükseklik ayarlayabilirsiniz. `HeightRule` özelliğ
 
 ### Belgenin farklı bölümlerine farklı biçimlendirme uygulamak mümkün müdür?
 Kesinlikle! Aspose.Words for .NET, bir belgedeki bireysel bölümlerin, paragrafların ve öğelerin biçimlendirilmesi için kapsamlı destek sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: प्रोग्रामेटिक रूप से वर्ड द
 url: /hi/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ प्रोग्रामेटिकली बनाएं – कंटेंट कंट्रोल और प्लेसहोल्डर जोड़ें
 
 यदि आपको **प्रोग्रामेटिकली Word दस्तावेज़ बनाना** है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑से‑चलाने वाला समाधान दिखाता है। आप देखेंगे कि **Word में कंटेंट कंट्रोल कैसे जोड़ें**, उसे एक सार्थक शीर्षक दें, और **प्लेसहोल्डर टेक्स्ट सेट करें** ताकि अंतिम उपयोगकर्ता बाद में डेटा भर सकें।
@@ -233,8 +229,3 @@ class Program
 - [नया Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words के साथ हेडर और फुटर के साथ Word दस्तावेज़ बनाएं](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Aspose.Words के साथ टेबल वाला Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

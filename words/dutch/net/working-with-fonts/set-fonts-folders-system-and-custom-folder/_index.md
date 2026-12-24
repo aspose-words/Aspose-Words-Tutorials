@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel lettertypemappen in Systeem en aangepaste map
 
 ## Invoering
@@ -119,14 +113,3 @@ Aspose.Words ondersteunt verschillende formaten, waaronder DOCX, PDF, HTML en me
 ### Hoe ga ik om met meldingen over lettertypevervanging?
 
 U kunt meldingen over lettertypevervanging afhandelen met behulp van de `FontSettings` klas `FontSubstitutionWarning` evenement.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

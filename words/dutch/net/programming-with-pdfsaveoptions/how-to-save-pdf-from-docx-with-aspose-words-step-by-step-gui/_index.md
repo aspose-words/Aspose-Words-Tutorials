@@ -24,10 +24,6 @@ title: Hoe PDF opslaan vanuit DOCX met Aspose.Words – Stapsgewijze handleiding
 url: /nl/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-docx-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF op te slaan vanuit DOCX met Aspose.Words – Complete Tutorial
 
 Heb je je ooit afgevraagd **hoe je PDF kunt opslaan** vanuit een Word‑document zonder de lay‑out van zwevende vormen te verliezen? Je bent niet de enige. In veel projecten—factuurgeneratoren, rapport‑exporteurs of eenvoudige documentarchiveringssystemen—moeten ontwikkelaars een betrouwbare manier hebben om DOCX naar PDF te converteren terwijl alles er precies uitziet als in Word.
@@ -192,8 +188,3 @@ Klaar voor de volgende uitdaging? Probeer te exporteren naar andere formaten (bi
 Happy coding, en moge je PDF’s altijd precies zo eruitzien als jij ze bedoeld hebt! 
 
 ![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

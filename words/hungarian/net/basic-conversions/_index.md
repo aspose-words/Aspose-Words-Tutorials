@@ -7,14 +7,7 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alapvető konverziók
-
 
 Az Alapvető konverziók című útmutató végigvezeti Önt az Aspose.Words for .NET könyvtár alapvető dokumentumkonverzióin. Az oktatóanyagok lépésről lépésre bemutatják a Word-dokumentumok különböző formátumokba, például PDF, HTML, EPUB, képek és egyebek konvertálását. Azt is megtanulja, hogyan adhatja meg a konverziós beállításokat, hogyan kezelheti a betűtípusokat, a képeket és az elrendezéseket. Ez az erőforrás elengedhetetlen azoknak a fejlesztőknek, akik az Aspose.Words for .NET segítségével szeretnék automatizálni a dokumentumkonverziókat, teljes rugalmasságot és kontrollt biztosítva a konverziós folyamat felett.
 
@@ -72,13 +65,3 @@ Az Alapvető konverziók című útmutató végigvezeti Önt az Aspose.Words for
 | [Word mentése PDF-be az Aspose.Words segítségével – Teljes útmutató](./save-word-as-pdf-with-aspose-words-complete-guide/) | Tanulja meg, hogyan menthet Word dokumentumokat PDF-be az Aspose.Words használatával, részletes lépésekkel. |
 | [Markdown konvertálása DOCX-be az Aspose.Words segítségével – Teljes C# útmutató](./convert-markdown-to-docx-with-aspose-words-complete-c-guide/) | Tanulja meg, hogyan konvertálhat Markdown fájlokat DOCX formátumba C#-ban az Aspose.Words használatával, részletes lépésről‑lépésre útmutató. |
 | [Docx konvertálása PDF-be C#‑ban – Teljes lépésről‑lépésre útmutató](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Tanulja meg, hogyan konvertálhat docx fájlokat PDF-be C#‑ban az Aspose.Words segítségével részletes, lépésről‑lépésre útmutatóval. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

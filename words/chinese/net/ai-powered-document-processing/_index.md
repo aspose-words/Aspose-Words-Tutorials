@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 进行 AI 文档处理
 
 ## 介绍
@@ -71,11 +65,3 @@
 | [如何在 C# 中加载 docx 并翻译成法语](./how-to-load-docx-and-translate-it-to-french-in-c/) 使用 Aspose.Words for .NET 在 C# 中加载 docx 文件并将其翻译为法语的完整步骤指南。|
 | [如何使用 Aspose.Words AI 汇总 Word 文档](./how-to-ai-summarize-word-document-using-aspose-words/) 使用 Aspose.Words for .NET 与 AI 集成，实现 Word 文档的自动摘要，提供完整步骤和示例。|
 | [使用 Aspose.Words AI 将 docx 翻译为法语](./how-to-translate-docx-to-french-with-aspose-words-ai/) 使用 Aspose.Words for .NET 与 AI 将 docx 文档翻译为法语的完整指南。|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

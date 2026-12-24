@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok védelme az Aspose.Words for Java programban
-
 
 ## Bevezetés a dokumentumvédelembe
 
@@ -53,7 +46,6 @@ int protectionType = doc.getProtectionType();
 
 A `getProtectionType` A metódus egy egész számot ad vissza, amely a dokumentumra alkalmazott védelmi típust jelöli.
 
-
 ## Következtetés
 
 Ebben a cikkben azt vizsgáltuk meg, hogyan védhetők Word-dokumentumok az Aspose.Words for Java segítségével. Megtanultuk, hogyan állíthatunk be jelszót a hozzáférés korlátozásához, hogyan távolíthatjuk el a védelmet, és hogyan ellenőrizhetjük a védelem típusát. A dokumentumok biztonsága elengedhetetlen, és az Aspose.Words for Java segítségével biztosíthatjuk adataink bizalmas kezelését.
@@ -79,14 +71,3 @@ Igen, a dokumentum egyes részeit védheti a dokumentumon belüli egyes tartomá
 ### Lehetséges-e más formátumú, például PDF vagy HTML dokumentumokat is védeni?
 
 Az Aspose.Words for Java elsősorban Word dokumentumokkal foglalkozik, de a dokumentumokat más formátumokba, például PDF vagy HTML formátumba is konvertálhatja, majd szükség esetén védelmet alkalmazhat rájuk.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

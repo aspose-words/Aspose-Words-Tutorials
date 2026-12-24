@@ -25,10 +25,6 @@ title: Menangani Font yang Hilang di C# dengan Aspose.Words – Panduan Lengkap
 url: /id/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menangani Font yang Hilang di C# dengan Aspose.Words – Panduan Lengkap
 
 Pernah perlu **menangani font yang hilang** saat memuat dokumen Word di C# dan bertanya-tanya mengapa hasilnya terlihat aneh? Anda tidak sendirian. Ketika file sumber merujuk ke font yang tidak terpasang di mesin, Aspose.Words secara diam-diam menggantinya dengan yang lain, yang dapat merusak tata letak atau merek Anda.  
@@ -225,8 +221,3 @@ Anda kini tahu **cara menangani font yang hilang** di C# menggunakan Aspose.Word
 Dari sini Anda dapat mengeksplorasi **menyematkan font yang hilang** (`FontSettings.SubstitutionSettings`) atau **mengunduhnya secara otomatis dari server font perusahaan**—kedua-duanya merupakan ekstensi alami dari pola yang baru saja kami bangun.
 
 Ada pertanyaan lebih lanjut tentang **peringatan font Aspose.Words**, **C# LoadOptions**, atau **pemuat dokumen dengan font yang hilang**? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

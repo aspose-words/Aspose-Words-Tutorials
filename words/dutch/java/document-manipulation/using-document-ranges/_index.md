@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentbereiken gebruiken in Aspose.Words voor Java
-
 
 ## Inleiding tot het gebruik van documentbereiken in Aspose.Words voor Java
 
@@ -82,14 +75,3 @@ Absoluut! Documentbereiken zijn handig om tekst uit specifieke delen van een doc
 ### Waar kan ik de Aspose.Words voor Java-bibliotheek vinden?
 
 U kunt de Aspose.Words voor Java-bibliotheek downloaden van de Aspose-website [hier](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

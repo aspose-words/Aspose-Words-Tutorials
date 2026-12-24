@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penggabungan Vertikal
 
 ## Perkenalan
@@ -124,14 +118,3 @@ Tidak, Aspose.Words untuk .NET bekerja secara independen dari Microsoft Word. An
 
 ### Dapatkah saya menggunakan Aspose.Words untuk .NET untuk memanipulasi dokumen Word yang ada?
 Tentu saja! Aspose.Words untuk .NET memungkinkan Anda membuat, memodifikasi, dan mengelola dokumen Word yang ada dengan mudah.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

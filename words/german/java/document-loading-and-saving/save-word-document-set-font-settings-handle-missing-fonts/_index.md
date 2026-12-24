@@ -26,10 +26,6 @@ title: Word‑Dokument speichern – Schriftarteinstellungen festlegen, fehlende
 url: /de/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑Dokument speichern – Schriftarteinstellungen festlegen, fehlende Schriften behandeln
 
 Haben Sie schon einmal **ein Word‑Dokument speichern** müssen, obwohl die Quelldatei Schriften verwendet, die Ihr Server nicht hat? Das ist ein häufiges Problem, das eine reibungslose Automatisierungspipeline schnell zu einer Kopfschmerz‑Situation machen kann.  
@@ -210,8 +206,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Führen Sie das Programm aus, beobachten Sie die Konsole auf etwaige **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

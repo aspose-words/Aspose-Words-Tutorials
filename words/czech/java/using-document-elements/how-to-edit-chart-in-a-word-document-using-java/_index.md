@@ -53,10 +53,6 @@ title: Jak upravit graf v dokumentu Word pomocí Javy
 url: /cs/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak upravit graf v dokumentu Word pomocí Javy
 
 Pokud potřebujete **jak upravit graf** v souboru Word, tento průvodce vám ukáže přesné kroky. Naučíte se, jak aktualizovat nastavení grafu, povolit mřížky grafu, změnit možnosti grafu a nakonec **uložit aktualizovaný dokument** bez ztráty formátování.
@@ -274,8 +270,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Jak uložit dokument jako PDF s Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Nastavit výchozí možnosti pro popisky dat v grafu](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

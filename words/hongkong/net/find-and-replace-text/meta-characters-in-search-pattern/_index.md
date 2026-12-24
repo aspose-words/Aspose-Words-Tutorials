@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 搜尋模式中的元字符
 
 ## 介紹
@@ -122,14 +116,3 @@ Aspose.Words for .NET 是專門為 C# 等 .NET 語言設計的。但是，Aspose
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更詳細文件？
 您可以找到有關 [Aspose 文件頁面](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

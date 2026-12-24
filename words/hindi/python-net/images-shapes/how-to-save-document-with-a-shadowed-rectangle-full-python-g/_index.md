@@ -31,10 +31,6 @@ title: छाया वाले आयत के साथ दस्ताव�
 url: /hi/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शैडो वाले आयत के साथ दस्तावेज़ कैसे सहेजें – पूर्ण Python गाइड
 
 क्या आप कभी सोचते रहे हैं **दस्तावेज़ कैसे सहेजें** जिसमें एक सुंदर शैडो वाला आयत हो? शायद आप एक रिपोर्ट जेनरेटर बना रहे हैं और आपको अतिरिक्त विज़ुअल इम्पैक्ट चाहिए—​आप अकेले नहीं हैं। इस ट्यूटोरियल में हम **शैडो कैसे जोड़ें** किसी आकार में, **आयत कैसे बनाएं**, **शैडो कैसे लागू करें**, और अंत में **अपारदर्शिता कैसे सेट करें** इस बात को देखेंगे, इससे पहले कि हम वास्तव में **दस्तावेज़ सहेजें**।
@@ -206,8 +202,3 @@ print(f"Document saved successfully at: {output_file}")
 
 - [Word से Markdown कैसे सहेजें – पूर्ण Python गाइड](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [C# में शैडो कैसे जोड़ें – पूर्ण प्रोग्रामिंग गाइड](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok HTML-re renderelése
-
 
 ## Bevezetés a dokumentumok HTML-re rendereléséhez
 
@@ -103,14 +96,3 @@ Míg az Aspose.Words for Java zökkenőmentesen kezeli a legtöbb dokumentumtíp
 ### Meg tudom jeleníteni a dokumentumokat HTML-en kívül más formátumban is?
 
 Igen, az Aspose.Words for Java különféle kimeneti formátumokat támogat, beleértve a PDF-et, DOCX-et és egyebeket. Kiválaszthatja az igényeinek leginkább megfelelő formátumot.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: How to summarize Word document with AI providers in C#
 url: /net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to summarize Word document with AI providers in C#
 
 If you need to **summarize Word document** quickly, this guide shows you exactly how. You’ll see a complete, runnable example that lets you **choose AI provider** (OpenAI or Google) and handle a **summarize large document** scenario without leaving your IDE.
@@ -229,15 +225,8 @@ You now know how to **summarize Word document** in C# using a flexible AI layer.
 
 Happy coding, and enjoy the power of AI‑driven document summarization!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

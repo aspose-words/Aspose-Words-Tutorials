@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thao tác bảng chính trong tài liệu Word bằng Aspose.Words cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -206,14 +199,3 @@ Trong hướng dẫn toàn diện này, bạn đã học cách thành thạo tha
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

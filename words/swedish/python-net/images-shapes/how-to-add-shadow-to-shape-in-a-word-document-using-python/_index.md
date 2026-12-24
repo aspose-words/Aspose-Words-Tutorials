@@ -34,10 +34,6 @@ title: Hur man lägger till skugga på en form i ett Word‑dokument med Python
 url: /sv/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till skugga på en form i ett Word-dokument med Python
 
 Om du behöver **lägga till skugga på en form** i ett Word-dokument, visar den här guiden en komplett, körbar lösning. Du kommer att se hur du skapar en Word‑fil, infogar en rektangel‑form och applicerar en 30 % transparent skugga — allt med Aspose.Words for Python‑biblioteket.
@@ -193,8 +189,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar rektangel‑form i ett Word‑dokument med Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [Lägg till skugga på form i Python – Komplett Aspose.Words‑handledning](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Skapa tomt Word‑dokument och lägg till skugga på form – Fullständig Python‑guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

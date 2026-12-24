@@ -23,10 +23,6 @@ title: Cách kiểm tra ngữ pháp và tóm tắt tài liệu Word bằng Aspos
 url: /vi/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách kiểm tra ngữ pháp và tóm tắt tài liệu Word bằng Aspose.Words AI
 
 Bạn đã bao giờ tự hỏi **cách kiểm tra ngữ pháp** trong một tài liệu Word mà không cần gửi file lên dịch vụ bên thứ ba chưa? Có lẽ bạn cũng muốn nhanh chóng lấy một bản tóm tắt cho báo cáo—đây là một tình huống phổ biến của các nhà phát triển, phải không? Trong tutorial này, chúng ta sẽ giải quyết cả hai vấn đề cùng một lúc: sử dụng Aspose.Words AI để **kiểm tra ngữ pháp**, sau đó **tóm tắt nội dung tài liệu Word**, tất cả từ một ứng dụng console C# đơn giản.
@@ -251,8 +247,3 @@ Bạn đã có một ví dụ toàn diện, đầu‑cuối về **cách kiểm 
 Sẵn sàng cho bước tiếp theo? Hãy thử thay endpoint cục bộ bằng mô hình đám mây, thử nghiệm các prompt tùy chỉnh để có bản tóm tắt chi tiết hơn, hoặc nối kiểm tra ngữ pháp với quy trình tự động sửa lỗi. Khi kết hợp Aspose.Words với AI hiện đại, khả năng của bạn là vô hạn.
 
 Chúc lập trình vui vẻ, và đừng quên chia sẻ kết quả của bạn trong phần bình luận! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

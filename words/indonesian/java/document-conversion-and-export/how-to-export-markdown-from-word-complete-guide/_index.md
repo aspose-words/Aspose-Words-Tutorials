@@ -24,10 +24,6 @@ title: Cara Mengekspor Markdown dari Word – Panduan Lengkap
 url: /id/java/document-conversion-and-export/how-to-export-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Markdown dari Word – Panduan Lengkap
 
 Pernah bertanya‑tanya **cara mengekspor markdown** dari dokumen Word tanpa kehilangan gambar yang disisipkan? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka membutuhkan file Markdown bersih dan folder gambar rapi untuk generator situs statis, situs dokumentasi, atau file README GitHub.  
@@ -237,8 +233,3 @@ Selamat coding, semoga dokumentasi Anda selalu bersih dan kaya gambar!
 ---  
 
 ![Diagram illustrating how to export markdown from Word – the flow from DOCX to Markdown with images in a sub‑folder](https://example.com/placeholder.png "how to export markdown diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

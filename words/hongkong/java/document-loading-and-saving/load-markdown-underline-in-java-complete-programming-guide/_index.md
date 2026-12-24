@@ -47,10 +47,6 @@ title: 在 Java 中載入 Markdown 底線 – 完整程式設計指南
 url: /zh-hant/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中載入 Markdown 底線 – 完整程式指南
 
 如果您需要在將 Markdown 檔案轉換為 `Document` 物件時 **載入 markdown 底線**，本指南將一步步說明如何操作。您還會學會如何 **載入 markdown 到文件** 而不遺失任何底線樣式，確保原始 Markdown 格式完整保留。
@@ -206,8 +202,3 @@ public class LoadMarkdownUnderlineDemo {
 
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

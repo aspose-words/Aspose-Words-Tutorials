@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm bình luận
 
 ## Giới thiệu
@@ -121,14 +115,3 @@ Có, bạn có thể xóa bình luận theo chương trình bằng cách lặp l
 ### Tôi có thể thêm phản hồi vào bình luận không?
 
 Aspose.Words cho phép bạn làm việc với các bình luận theo chủ đề, cho phép bạn thêm phản hồi vào các bình luận hiện có để thảo luận chi tiết hơn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

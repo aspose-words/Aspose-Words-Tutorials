@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός προεπιλεγμένης παρουσίας φακέλων γραμματοσειρών
 
 ## Εισαγωγή
@@ -100,14 +94,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersDefaultInstance.pdf");
 
 ### Τι συμβαίνει εάν δεν βρεθεί μια γραμματοσειρά στον καθορισμένο φάκελο;
 Το Aspose.Words θα χρησιμοποιήσει μια εφεδρική γραμματοσειρά εάν δεν βρεθεί η καθορισμένη γραμματοσειρά.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

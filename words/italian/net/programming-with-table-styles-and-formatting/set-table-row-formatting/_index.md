@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta formattazione riga tabella
 
 ## Introduzione
@@ -118,15 +112,3 @@ Sì, puoi unire le celle utilizzando `CellFormat.HorizontalMerge` E `CellFormat.
 
 ### Esiste un modo per definire lo stile della tabella con stili predefiniti?
 Sì, Aspose.Words per .NET consente di applicare stili di tabella predefiniti utilizzando `Table.Style` proprietà.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

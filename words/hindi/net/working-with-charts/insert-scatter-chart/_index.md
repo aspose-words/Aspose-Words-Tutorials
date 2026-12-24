@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके वर्ड स्कैटर चार्ट बनाएं
 
 Aspose.Words for .NET, Word दस्तावेज़ों को प्रोग्रामेटिक रूप से बनाना और उनमें हेरफेर करना आसान बनाता है। यह उदाहरण दर्शाता है कि Word दस्तावेज़ में स्कैटर चार्ट कैसे डालें। दस्तावेज़ को आरंभीकृत करके, `DocumentBuilder` सामग्री निर्माण के लिए, और चार्ट डेटा को प्रोग्रामेटिक रूप से सम्मिलित करने के लिए, आप अपने दस्तावेज़ों में पेशेवर-ग्रेड स्कैटर चार्ट को कुशलतापूर्वक जोड़ सकते हैं। अपने सहज API के साथ, Aspose.Words .NET डेवलपर्स के लिए दस्तावेज़ स्वचालन को सुव्यवस्थित करता है, जिससे समय और प्रयास की बचत होती है।  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 इस उदाहरण को चलाने के लिए, इन चरणों का पालन करें:  
 
@@ -49,12 +37,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों को प्र�
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

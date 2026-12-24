@@ -50,10 +50,6 @@ title: Hoe de voetnootscheiding te bewerken in Java met Aspose.Words
 url: /nl/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe voetnootseparator te bewerken in Java met Aspose.Words
 
 Als je de **voetnootseparator** in een Word‑document moet **bewerken**, laat deze gids je precies zien hoe dat in Java kan. Of je nu de **voetnootseparator** wilt wijzigen naar een streepje, een ster, of een **aangepast separator‑woord**, de onderstaande stappen behandelen alles wat je nodig hebt.
@@ -261,8 +257,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Documentstijlseparator invoegen in Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Paragraafstijlseparator ophalen in Word‑document](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Hoe Word‑documenten te laden met Aspose.Words Java: uitgebreide gids](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

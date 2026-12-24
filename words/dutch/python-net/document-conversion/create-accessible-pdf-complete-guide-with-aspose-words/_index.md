@@ -30,10 +30,6 @@ title: Maak een toegankelijke PDF – Complete gids met Aspose.Words
 url: /nl/python/document-conversion/create-accessible-pdf-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # maak toegankelijke pdf – Complete gids met Aspose.Words
 
 Heb je ooit **toegankelijke pdf**‑bestanden moeten **maken** maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer hun PDF's een toegankelijkheidsaudit moeten doorstaan. Gelukkig kun je met Aspose.Words voor Python **pdf toegankelijk maken** in slechts een paar regels, en leer je ook **hoe je pdf/ua**‑conformiteit correct instelt.
@@ -184,8 +180,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Optimaliseer PDF-bladwijzers met Aspose.Words voor Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Maak toegankelijke PDF – Stapsgewijze gids voor PDF/UA‑conformiteit](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Maak toegankelijke PDF vanuit Word – Complete gids](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

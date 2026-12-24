@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen en rijen in documenten maken
-
 
 ## Invoering
 Het maken van tabellen en rijen in documenten is een fundamenteel aspect van documentverwerking, en Aspose.Words voor Java maakt deze taak eenvoudiger dan ooit. In deze stapsgewijze handleiding laten we zien hoe u Aspose.Words voor Java kunt gebruiken om tabellen en rijen in uw documenten te maken. Of u nu rapporten maakt, facturen genereert of een document creëert dat een gestructureerde gegevenspresentatie vereist, deze handleiding helpt u verder.
@@ -127,14 +120,3 @@ Met Aspose.Words voor Java kunt u uw document opslaan in verschillende formaten,
 
 ## Conclusie
 Het maken van tabellen en rijen in documenten met Aspose.Words voor Java is een krachtige functie voor documentautomatisering. Met de meegeleverde broncode en richtlijnen in deze uitgebreide handleiding bent u goed toegerust om de mogelijkheden van Aspose.Words voor Java in uw Java-applicaties te benutten. Of u nu rapporten, documenten of presentaties maakt, gestructureerde datapresentatie is slechts een codefragment verwijderd.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

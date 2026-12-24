@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้คุณสมบัติเอกสารใน Aspose.Words สำหรับ Java
-
 
 ## บทนำเกี่ยวกับคุณสมบัติของเอกสาร
 
@@ -171,14 +164,3 @@ public void useControlCharacters()
 ### ฉันจะแปลงหน่วยการวัดต่างๆ ใน Aspose.Words สำหรับ Java ได้อย่างไร
 
 คุณสามารถแปลงระหว่างหน่วยการวัดที่แตกต่างกันใน Aspose.Words สำหรับ Java ได้โดยใช้ `ConvertUtil` คลาสนี้มีวิธีการในการแปลงหน่วย เช่น นิ้วเป็นจุด จุดเป็นเซนติเมตร และอื่นๆ อีกมากมาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

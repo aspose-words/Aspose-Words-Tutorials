@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un document lors du remplacement
 
 ## Introduction
@@ -177,14 +171,3 @@ Vous pouvez obtenir de l'aide en visitant le [Forum Aspose.Words](https://forum.
 
 ### Puis-je conserver la mise en forme du document inséré ?
 Oui, le `NodeImporter` La classe vous permet de spécifier comment le formatage est géré lors de l'importation de nœuds d'un document à un autre.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

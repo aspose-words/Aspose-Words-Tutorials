@@ -46,10 +46,6 @@ title: Cách chèn hình ảnh vào file docx và ẩn hình ảnh trong Word b�
 url: /vi/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn hình ảnh vào docx và ẩn hình ảnh trong Word bằng Java
 
 Nếu bạn cần **chèn hình ảnh vào docx** đồng thời đảm bảo hình ảnh không bao giờ xuất hiện khi tài liệu được in hoặc xem, hướng dẫn này cung cấp cho bạn giải pháp hoàn chỉnh. Bạn sẽ học cách ẩn hình ảnh trong Word bằng cách biến hình ảnh thành một shape ẩn, tất cả chỉ với vài dòng mã Java.
@@ -233,8 +229,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chèn hình ảnh nội tuyến trong tài liệu Word bằng Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Tạo hình chữ nhật trong Word bằng Java – Hướng dẫn đầy đủ](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

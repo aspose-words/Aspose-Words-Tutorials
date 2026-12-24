@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp wpisywany
 
 ## Wstęp
@@ -118,14 +112,3 @@ Oczywiście! Typed Access jest zaprojektowany do wydajnego obsługiwania dokumen
 
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację?
 Możesz uzyskać dostęp do szczegółowej dokumentacji [Tutaj](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

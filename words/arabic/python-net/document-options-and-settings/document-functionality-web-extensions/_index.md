@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توسيع وظائف المستندات باستخدام ملحقات الويب
-
 
 ## مقدمة
 
@@ -122,14 +115,3 @@ document.save("output.docx")
 ### هل هناك طريقة لتحسين أداء ملحقات الويب؟
 
 لتحسين أداء ملحقات الويب، وتقليل الطلبات الخارجية، واستخدام التحميل غير المتزامن، وإجراء اختبارات شاملة على المتصفحات والأجهزة المختلفة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

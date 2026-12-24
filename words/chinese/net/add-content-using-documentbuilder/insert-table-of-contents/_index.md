@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Word文档中插入目录
 
 ## 介绍
@@ -136,14 +130,3 @@ Aspose.Words 支持在单个文档中生成具有不同设置的多个目录。
 
 ### 在哪里可以找到有关 Aspose.Words 的更多帮助和支持？
 如需更多帮助，请访问 [Aspose.Words 论坛](https://forum.aspose.com/c/words/8) 或查看 [官方文档](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

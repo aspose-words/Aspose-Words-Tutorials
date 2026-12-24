@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузить с кодировкой в документе Word
 
 ## Введение
@@ -96,15 +90,3 @@ Aspose.Words предлагает бесплатную пробную верси
 
 ### Где я могу получить поддержку, если у меня возникнут проблемы?
 Вы можете посетить [Форум поддержки Aspose.Words](https://forum.aspose.com/c/words/8) за помощь от сообщества и службы поддержки Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

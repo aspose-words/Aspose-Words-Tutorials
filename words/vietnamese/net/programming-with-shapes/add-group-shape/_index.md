@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình dạng nhóm
 
 ## Giới thiệu
@@ -143,14 +137,3 @@ Có, bạn có thể thêm văn bản vào hình dạng bằng cách sử dụng
 
 ### Có thể nhóm các hình dạng một cách linh hoạt dựa trên thông tin đầu vào của người dùng không?
 Có, bạn có thể tạo và nhóm các hình dạng một cách linh hoạt dựa trên thông tin đầu vào của người dùng bằng cách điều chỉnh các thuộc tính và phương pháp cho phù hợp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

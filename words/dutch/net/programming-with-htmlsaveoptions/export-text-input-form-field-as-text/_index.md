@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstinvoerformulierveld exporteren als tekst
 
 ## Invoering
@@ -137,15 +131,3 @@ Absoluut! Aspose.Words biedt verschillende opties om de HTML-uitvoer aan te pass
 ### Is Aspose.Words compatibel met .NET Core?
 
 Ja, Aspose.Words is compatibel met .NET Core, .NET Framework en andere .NET-platformen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

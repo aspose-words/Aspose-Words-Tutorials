@@ -37,10 +37,6 @@ title: Σχεδίαση ορθογωνίου σε PDF με Aspose.Words για P
 url: /el/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σχεδίαση ορθογωνίου σε PDF με το Aspose.Words για Python
 
 Αν χρειάζεστε να **draw rectangle in PDF** ενώ εργάζεστε με Python, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε ακριβώς πώς να **add shadow to shape**, να ρυθμίσετε αυτήν τη σκιά, και τελικά να **save document as PDF** για διανομή ή αρχειοθέτηση.
@@ -204,8 +200,3 @@ print(f"PDF successfully created at: {output_path}")
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

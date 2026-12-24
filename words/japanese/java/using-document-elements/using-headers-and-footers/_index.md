@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java でヘッダーとフッターを使用する
-
 
 この包括的なガイドでは、Aspose.Words for Java でヘッダーとフッターを操作する手順を詳しく説明します。ヘッダーとフッターはドキュメントの書式設定に不可欠な要素であり、Aspose.Words はニーズに合わせてヘッダーとフッターを作成およびカスタマイズするための強力なツールを提供します。
 
@@ -235,14 +228,3 @@ copyHeadersFootersFromPreviousSectionメソッドのソースコード
 
 ### 5. Aspose.Words for Java を使い始めるにはどうすればよいですか?
 まずは、 [Aspose.Words Java ドキュメント](https://reference.aspose.com/words/java/) API の使用に関する包括的なガイダンス。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

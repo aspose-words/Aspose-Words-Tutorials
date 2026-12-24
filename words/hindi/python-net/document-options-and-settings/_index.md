@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ विकल्प और सेटिंग्स
-
 
 ## Aspose.Words ट्यूटोरियल में दस्तावेज़ विकल्प और सेटिंग्स का परिचय
 
@@ -74,13 +67,3 @@ Aspose.Words में फ़ॉन्ट चेतावनियों को 
 
 ### [Python में Aspose.Words के साथ भ्रष्ट docx फ़ाइलों को कैसे पुनर्प्राप्त करें](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Aspose.Words का उपयोग करके Python में भ्रष्ट docx फ़ाइलों को पुनर्प्राप्त करना सीखें। यह गाइड यह भी दिखाता है कि कैसे भ्रष्ट Word फ़ाइल को पुनर्प्राप्त किया जाए और पुनर्प्राप्ति विकल्पों के साथ Word दस्तावेज़ लोड किया जाए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

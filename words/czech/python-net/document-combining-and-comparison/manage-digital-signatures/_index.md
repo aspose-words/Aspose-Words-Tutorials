@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa digitálních podpisů a autenticity
 
 ## Úvod do digitálních podpisů
@@ -105,14 +99,3 @@ Aspose.Words podporuje certifikáty X.509, včetně souborů PFX, které se bě�
 ### Jsou digitální podpisy právně platné?
 
 Ano, digitální podpisy jsou v mnoha zemích právně platné a často jsou považovány za rovnocenné ručně psaným podpisům.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

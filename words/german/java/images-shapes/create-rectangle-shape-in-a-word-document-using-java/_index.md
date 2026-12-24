@@ -53,10 +53,6 @@ title: Erstelle ein Rechteck in einem Word-Dokument mit Java
 url: /de/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform in einem Word-Dokument mit Java erstellen
 
 Wenn Sie **eine Rechteckform** in einer Word-Datei erstellen müssen, zeigt Ihnen diese Anleitung genau, wie Sie dies mit Java tun. Sie sehen, wie Sie **Formen zu Word hinzufügen**, die **Formabmessungen festlegen** steuern und schließlich **das Word-Dokument speichern**, ohne Ihre IDE zu verlassen.
@@ -234,8 +230,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Word-Dokument mit Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Rechteckform in Java-Word-Dokument erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [Word-Dokument mit Java erstellen – Form ausblenden und Füllfarbe setzen](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Tangkap Peringatan Substitusi Font – Deteksi Font yang Hilang
 url: /id/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tangkap Peringatan Substitusi Font – Deteksi Font yang Hilang
 
 Pernahkah Anda perlu **menangkap peringatan substitusi font** saat membuka file Word, hanya untuk menemukan bahwa jenis huruf penting tidak ada? Anda tidak sendirian. Dalam banyak alur kerja perusahaan, font yang hilang dapat mengubah laporan yang diformat dengan sempurna menjadi kekacauan, dan satu-satunya petunjuk yang Anda dapatkan adalah peringatan diam yang jarang dilihat oleh pengembang.
@@ -178,8 +174,3 @@ Ingin melangkah lebih jauh? Coba:
 * **Memindai seluruh folder** dokumen untuk font yang hilang dan menghasilkan laporan ringkasan.
 
 Itu saja untuk saat ini—selamat coding, dan semoga dokumen Anda selalu ditampilkan dengan jenis huruf yang tepat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

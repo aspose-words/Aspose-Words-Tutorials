@@ -22,10 +22,6 @@ title: How to Detect Fonts in C# – Use Callback with Aspose.Words
 url: /net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Detect Fonts in C# – Use Callback with Aspose.Words
 
 Ever needed **how to detect fonts** in a Word document programmatically and wondered why some characters look odd after conversion? You're not alone. In many real‑world projects—invoice generators, report exporters, or batch‑processing pipelines—missing fonts cause silent layout glitches that are hard to debug.  
@@ -316,8 +312,3 @@ No missing fonts detected.
 ## Wrapping Up
 
 We’ve walked through **how to detect fonts** in a Word document by wiring a custom warning callback into Aspose.Words. The approach is lightweight, requires
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

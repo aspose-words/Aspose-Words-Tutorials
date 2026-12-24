@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus kiemelésjelének beállítása
 
 ## Bevezetés
@@ -112,14 +106,3 @@ Az Aspose közösségétől és támogató csapatától támogatást kaphatsz, h
 ### Használhatom az Aspose.Words for .NET-et más .NET keretrendszerekkel?
 
 Igen, az Aspose.Words for .NET kompatibilis számos .NET keretrendszerrel, beleértve a .NET Core-t és a .NET 5/6-ot.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

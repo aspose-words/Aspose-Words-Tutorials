@@ -69,10 +69,6 @@ title: กำหนดค่าตัวเลือกการโหลดเ�
 url: /th/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดค่าตัวเลือกการโหลดเอกสารใน C# – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **configure document load options** ใน C# เพราะพฤติกรรมการโหลดเริ่มต้นไม่ตอบโจทย์หรือไม่? บางทีคุณอาจเห็นการแทนที่ฟอนต์ที่ไม่คาดคิดหรือคุณต้องการบันทึกคำเตือนทุกข้อความที่ปรากฏระหว่างการนำเข้าไฟล์ ในบทเรียนนี้เราจะพาคุณผ่านโซลูชันเชิงปฏิบัติแบบครบวงจรที่ไม่เพียงตั้งค่าตัวเลือกเหล่านั้นเท่านั้น แต่ยังสาธิต **warning callback** สำหรับคำเตือนการแทนที่ฟอนต์
@@ -266,8 +262,3 @@ callback ทำงานบนเธรดเดียวกับที่โ�
 - [เชี่ยวชาญ Aspose.Words Markdown Load Options ใน Python เพื่อการประมวลผลเอกสารที่ดียิ่งขึ้น](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [เพิ่มประสิทธิภาพการโหลดเอกสารด้วยตัวเลือก HTML, RTF, และ TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [การใช้ Document Options และ Settings ใน Aspose.Words สำหรับ Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

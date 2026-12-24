@@ -10,12 +10,6 @@ url: /ar/java/document-conversion-and-export/using-barcode-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام توليد الباركود في Aspose.Words للغة Java
 
 ## مقدمة حول استخدام توليد الباركود في Aspose.Words للغة Java
@@ -114,11 +108,3 @@ doc.save("WorkingWithBarcodeGenerator.GenerateACustomBarCodeImage.pdf");
 **آخر تحديث:** 2025-12-11  
 **تم الاختبار مع:** Aspose.Words للغة Java 24.12 (الأحدث)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

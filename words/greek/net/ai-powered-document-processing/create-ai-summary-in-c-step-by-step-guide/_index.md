@@ -37,10 +37,6 @@ title: Δημιουργία περίληψης AI σε C# – βήμα‑βήμ�
 url: /el/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία AI περίληψης σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **να δημιουργήσετε AI περίληψη** ενός μεγάλου αρχείου Word, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με C# και το GroupDocs AI SDK. Θα μάθετε πώς να **συνοψίζετε το περιεχόμενο ενός Word εγγράφου**, **να ορίσετε το OpenAI API key**, και **να αυτοματοποιήσετε τη σύνοψη εγγράφων** για επαναλαμβανόμενες ροές εργασίας.
@@ -255,8 +251,3 @@ class Program
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

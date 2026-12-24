@@ -23,10 +23,6 @@ title: Summarize Word Document with a Local LLM – Step‑by‑Step C# Guide
 url: /net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Summarize Word Document with a Local LLM – Complete C# Tutorial
 
 Ever needed to **summarize word document** automatically but your organization refuses to send data to the cloud? You're not alone. In many regulated environments, the only safe way is to **run LLM locally** and let it do the heavy lifting on‑premises. This tutorial shows you exactly how to **connect to a local LLM**, feed a Word file into Aspose.Words, and **generate document summary** in a few lines of C#.
@@ -242,8 +238,3 @@ You now know how to **summarize word document** content by **running a local LLM
 Next steps? Try swapping the `Summarize` call for `Translate` or `CheckGrammar`—both are available in `AsposeLlmModel`. You could also experiment with different presets (e.g., `"Phi3MiniPresetCpu"`) to compare quality and latency. The pattern stays the same: load, connect, invoke, and consume.
 
 Happy coding, and feel free to share your experiences or ask follow‑up questions in the comments!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

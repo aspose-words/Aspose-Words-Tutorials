@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum-együttműködés és -felülvizsgálat
-
 
 ## Bevezetés az Aspose.Words Java-ba
 
@@ -91,14 +84,3 @@ Igen, az Aspose.Words for Java kiváló választás az együttműködésen alapu
 ### Hol találok további információt és dokumentációt az Aspose.Words for Java-hoz?
 
 Az Aspose.Words for Java átfogó dokumentációját itt találja: [itt](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

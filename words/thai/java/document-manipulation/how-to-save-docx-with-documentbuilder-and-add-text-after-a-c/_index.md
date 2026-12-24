@@ -48,10 +48,6 @@ title: วิธีบันทึกไฟล์ docx ด้วย DocumentBuil
 url: /th/java/document-manipulation/how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกไฟล์ docx ด้วย DocumentBuilder และเพิ่มข้อความหลังคอนโทรล
 
 หากคุณต้องการ **บันทึกไฟล์ docx ด้วย DocumentBuilder** บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้วิธี **แทรก plain text control**, ตั้งค่าชื่อและ placeholder, แล้ว **เพิ่มข้อความหลังคอนโทรล** เพื่อให้เอกสารสุดท้ายอ่านได้อย่างเป็นธรรมชาติ
@@ -271,8 +267,3 @@ public class DocxBuilderDemo {
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Save docx as pdf with Java – Complete Step‑by‑Step Guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Save docx as markdown in Java – Complete Step‑by‑Step Guide](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

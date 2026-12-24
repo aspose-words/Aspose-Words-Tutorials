@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormrevisie
 
 ## Invoering
@@ -135,14 +129,3 @@ Ja, Aspose.Words voor .NET biedt methoden om revisies programmatisch te accepter
 
 ### Kan ik Aspose.Words voor .NET gebruiken met andere .NET-talen dan C#?
 Absoluut! Aspose.Words voor .NET kan gebruikt worden met elke .NET-taal, inclusief VB.NET en F#.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

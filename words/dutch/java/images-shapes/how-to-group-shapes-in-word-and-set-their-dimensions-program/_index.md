@@ -53,10 +53,6 @@ title: Hoe vormen in Word te groeperen en hun afmetingen via code in te stellen
 url: /nl/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe vormen groeperen in Word en hun afmetingen programmatisch instellen
 
 Als je **how to group shapes in Word** moet en hun exacte grootte wilt controleren, laat deze gids je een complete, uitvoerbare oplossing zien. Met Aspose.Words for Java kun je een rechthoek, een ellips maken, ze toevoegen aan een `GroupShape`, en vervolgens **how to set shape dimensions** zoals breedte en hoogte in één DOCX‑bestand.
@@ -220,8 +216,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

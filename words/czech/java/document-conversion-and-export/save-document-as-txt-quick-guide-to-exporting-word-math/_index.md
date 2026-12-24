@@ -24,10 +24,6 @@ title: Uložení dokumentu jako TXT – rychlý průvodce exportem matematickýc
 url: /cs/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu jako TXT – Rychlý průvodce exportem Word Math
 
 Už jste někdy potřebovali **save document as txt**, ale nebyli jste si jisti, jak zachovat matematické rovnice? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží převést bohatý soubor Word do prostého textu, zejména pokud tyto soubory obsahují Office Math.
@@ -223,8 +219,3 @@ Pokud jste připraveni jít dál, zkuste vyměnit `OfficeMathExportMode.TXT` za 
 * **How to save txt** s vlastními konvencemi konců řádků pro Windows vs. Unix.  
 
 Neváhejte zanechat komentář, pokud narazíte na problém, nebo sdílet své tipy pro práci se složitými rovnicemi. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

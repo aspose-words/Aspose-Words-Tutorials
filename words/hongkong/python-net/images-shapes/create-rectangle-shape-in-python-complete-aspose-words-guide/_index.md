@@ -50,10 +50,6 @@ title: 在 Python 中建立矩形形狀 – 完整 Aspose.Words 指南
 url: /zh-hant/python/images-shapes/create-rectangle-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中建立矩形形狀 – 完整 Aspose.Words 指南
 
 有沒有想過要如何在 Word 文件中使用 Python **create rectangle shape**？也許你需要一個醒目的說明框、圖表的視覺提示，或只是想在報告中加入一個漂亮的矩形。無論是哪種情況，你都來對地方了。本教學將一步步說明整個流程——從插入矩形、加入細緻陰影、調整陰影角度，最後 **save document as PDF**，讓你可以隨時分享。
@@ -254,14 +250,8 @@ Aspose.Words 會把陰影渲染為向量效果，支援度相當廣泛。但極�
 
 ![Rectangle shape with shadow – example of create rectangle shape in Python](/images/rectangle-shadow.png)
 
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容密切相關，能進一步延伸本指南所示的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你精通更多 API 功能，或在專案中探索其他實作方式。
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

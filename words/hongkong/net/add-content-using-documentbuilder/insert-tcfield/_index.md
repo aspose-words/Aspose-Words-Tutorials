@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中插入 TCField
 
 ## 介紹
@@ -110,15 +104,3 @@ Aspose.Words 主要支援 C# 等 .NET 語言，但也有 Java 和其他平台的
 ### 5. 如果遇到問題，如何獲得支援？
 
 如果您遇到任何問題，您可以從 [Aspose.Words 支援論壇](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

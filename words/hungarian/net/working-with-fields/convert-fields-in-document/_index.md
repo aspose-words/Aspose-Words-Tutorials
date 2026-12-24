@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mezők konvertálása a dokumentumban
 
 ## Bevezetés
@@ -98,14 +92,3 @@ Abszolút! Az Aspose.Words for .NET gazdag funkciókészletet kínál a Word-dok
 
 ### Hol találok további oktatóanyagokat és példákat az Aspose.Words for .NET-hez?
 További oktatóanyagokat és példákat találsz a [Aspose.Words .NET dokumentációhoz](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

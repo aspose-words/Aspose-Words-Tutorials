@@ -22,10 +22,6 @@ title: 将 docx 保存为 txt – 快速 C# 指南，带 LaTeX 数学导出
 url: /zh/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 txt – 完整 C# 教程（包括 LaTeX 数学导出）
 
 是否曾经想过 **将 docx 保存为 txt** 时不丢失花了数小时敲写的数学公式？你并不孤单。许多开发者需要 Word 文件的纯文本转储 *以及* 方程的干净 LaTeX 表示。在本指南中，我们将一步步演示一个简洁、可投入生产的解决方案，二者兼顾。
@@ -188,8 +184,3 @@ namespace DocxToTxtWithLatex
 接下来可以尝试将此转换与静态站点生成器链式调用，自动生成 LaTeX‑ready 文档，或将 TXT 输出喂入自定义解析器，仅提取公式用于数学数据库。你也可以探索 **convert word file txt** 在多语言语料库中的应用，或在复杂科研论文上实验 `convert word math latex` 标志。
 
 如果遇到问题，欢迎留言讨论或分享你的改进。祝编码愉快，愿你的文本文件永远干净，LaTeX 永远完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

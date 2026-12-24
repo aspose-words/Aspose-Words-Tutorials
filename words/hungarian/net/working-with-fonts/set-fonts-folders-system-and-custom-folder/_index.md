@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beállítása Mappák Rendszer és Egyéni mappa
 
 ## Bevezetés
@@ -119,14 +113,3 @@ Az Aspose.Words számos formátumot támogat, beleértve a DOCX-et, PDF-et, HTML
 ### Hogyan kezelhetem a betűtípus-helyettesítési értesítéseket?
 
 A betűtípus-helyettesítési értesítéseket a következővel kezelheti: `FontSettings` osztály `FontSubstitutionWarning` esemény.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

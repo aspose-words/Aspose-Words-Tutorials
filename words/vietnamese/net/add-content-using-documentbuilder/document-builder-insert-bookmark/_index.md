@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trình tạo tài liệu Chèn dấu trang vào tài liệu Word
 
 ## Giới thiệu
@@ -121,14 +115,3 @@ Hoàn toàn được! Bạn có thể thêm văn bản, bảng, hình ảnh ho�
 
 ### Aspose.Words cho .NET có miễn phí sử dụng không?
 Aspose.Words cho .NET là một sản phẩm thương mại, nhưng bạn có thể tải xuống bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετακίνηση σε κελί πίνακα σε έγγραφο Word
 
 ## Εισαγωγή
@@ -103,16 +97,3 @@ Console.WriteLine(table.Rows[2].Cells[3].GetText().Trim());
 
 ### Πώς μπορώ να αποθηκεύσω το τροποποιημένο έγγραφο;
 Χρησιμοποιήστε το `Save` μέθοδος του `Document` κλάση για να αποθηκεύσετε τις αλλαγές σας. Για παράδειγμα: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

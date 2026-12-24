@@ -36,10 +36,6 @@ title: วิธีเพิ่ม SDT ใน C# – คู่มือฉบั
 url: /th/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม SDT ใน C# – คู่มือเต็มสำหรับตัวแทน Word
 
 หากคุณต้องการ **how to add sdt** ในไฟล์ Word, บทแนะนำนี้จะแสดงขั้นตอนที่แน่นอนโดยใช้ Aspose.Words for .NET. เมื่อจบคู่มือคุณจะสามารถ **create word placeholder** แท็กที่ให้ผู้ใช้พิมพ์โดยตรงในเอกสาร, และคุณจะเข้าใจวิธี **insert plain text control** อย่างเชื่อถือได้.
@@ -225,8 +221,3 @@ After the SDT
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [วิธีสร้าง Editable Ranges ในเอกสารแบบอ่านอย่างเดียวโดยใช้ Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [เพิ่ม Bookmarks Word ด้วย Aspose.Words for Java – แทรก, อัปเดต, ลบ](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

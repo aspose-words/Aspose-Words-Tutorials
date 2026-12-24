@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar bordas de tabela no Word usando Aspose.Words
  
 Aspose.Words para .NET é uma biblioteca poderosa para criar, editar e manipular documentos do Word programaticamente. Neste exemplo, você aprenderá como recuperar um documento do Word existente, modificar as bordas da primeira tabela e aplicar formatação personalizada usando o Aspose.Words. Este guia explica como limpar bordas existentes, aplicar bordas verdes ao redor e dentro da tabela e salvar o documento atualizado. Com essa funcionalidade, você pode aprimorar a apresentação de tabelas em documentos do Word com eficiência.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação  
 Para começar a usar o Aspose.Words para .NET, siga estas etapas:  
 
@@ -42,12 +30,3 @@ Para começar a usar o Aspose.Words para .NET, siga estas etapas:
 ## Veja também
 [Documentação do Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word para referências .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

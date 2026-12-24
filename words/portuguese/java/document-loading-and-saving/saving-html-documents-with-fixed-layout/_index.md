@@ -10,12 +10,6 @@ url: /pt/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar HTML com layout fixo usando Aspose.Words para Java
 
 ## Respostas rápidas
@@ -112,11 +106,3 @@ Agora você sabe **como salvar html** documentos com layout fixo usando Aspose.W
 **Última atualização:** 2025-12-27  
 **Testado com:** Aspose.Words for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer l'axe du graphique dans un document Word
 
 ## Introduction
@@ -127,15 +121,3 @@ Vous trouverez une documentation détaillée sur Aspose.Words pour .NET [ici](ht
 
 ### Comment puis-je obtenir de l'aide pour Aspose.Words pour .NET ?
 Vous pouvez obtenir du soutien de la communauté Aspose [ici](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

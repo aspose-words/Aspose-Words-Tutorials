@@ -46,10 +46,6 @@ title: Crear un nuevo documento de Word – Guía paso a paso para agregar una e
 url: /es/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear nuevo documento Word – Añadiendo una etiqueta de documento estructurado
 
 ¿Alguna vez te has preguntado cómo **crear nuevo documento Word** que ya contenga un marcador de posición listo para usar por el usuario? No eres el único. En muchas aplicaciones empresariales necesitas un archivo Word con un control—piensa en un campo de formulario que diga “Enter text here” hasta que el usuario escriba algo.  
@@ -210,14 +206,8 @@ Si este guía te resultó útil, considera explorar temas relacionados como *có
 
 ## ¿Qué deberías aprender a continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

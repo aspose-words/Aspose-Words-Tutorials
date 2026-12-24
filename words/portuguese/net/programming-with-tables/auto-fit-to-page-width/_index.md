@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar automaticamente à janela
 
 ## Introdução
@@ -109,14 +103,3 @@ O Aspose.Words suporta principalmente documentos do Word (.docx). Para outros fo
 
 ### Como posso obter uma versão de teste do Aspose.Words?  
 Você pode baixar uma versão de teste gratuita [aqui](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

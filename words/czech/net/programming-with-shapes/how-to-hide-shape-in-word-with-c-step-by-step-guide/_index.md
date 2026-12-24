@@ -47,10 +47,6 @@ title: Jak skrýt tvar ve Wordu pomocí C# – průvodce krok po kroku
 url: /cs/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skrýt tvar ve Wordu – kompletní tutoriál v C#
 
 Už jste se někdy zamýšleli **jak skrýt tvar** v souboru Word, aniž byste jej ručně mazali? Nejste v tom sami. V mnoha automatizovaných scénářích reportování budete chtít zachovat grafiku jako zástupný prvek pro rozvržení, ale zabránit jejímu zobrazení ve finálním PDF nebo DOCX, který odesíláte klientům.  
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvořit skupinový tvar v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Vytvořit obdélníkový tvar ve Wordu s Aspose.Words – krok za krokem](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

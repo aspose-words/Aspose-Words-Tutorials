@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 実際の形状境界ポイントを取得する
 
 ## 導入
@@ -99,14 +93,3 @@ Console.WriteLine(shape.GetShapeRenderer().BoundsInPoints);
 
 ### ポイント以外の単位で境界を取得することは可能ですか?
 はい、適切な変換係数を使用して、ポイントをインチやセンチメートルなどの他の単位に変換できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desvincular encabezados y pies de página
 
 ## Introducción
@@ -109,15 +103,3 @@ Sí, al adjuntar el documento fuente, utilice el `ImportFormatMode.KeepSourceFor
 
 ### ¿Dónde puedo encontrar más documentación y soporte para Aspose.Words para .NET?  
 Puede encontrar documentación completa en el [Página de documentación de Aspose.Words para .NET](https://reference.aspose.com/words/net/), y el soporte está disponible en el [Foro de Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga justerad HTML i Word-dokument med Aspose.Words för .NET
 Den här handledningen visar hur du använder Aspose.Words för .NET:s DocumentBuilder för att bädda in HTML-markup i ett Word-dokument och styra dess justering. Du kommer att se hur du infogar HTML, sätter styckejustering (vänster, centrerad eller höger) och sedan sparar det resulterande dokumentet. Exemplet är idealiskt för utvecklare som behöver bevara webbliknande formatering när de genererar Word-filer programmässigt.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Taggar som inte stöds ignoreras och deras innertext infogas som vanlig text;
 
 **Q: Behöver jag stänga DocumentBuilder innan jag sparar dokumentet?**  
 A: Ingen explicit stängning krävs; efter att ha infogat HTML kan du direkt anropa doc.Save med önskat filnamn och format, och builderns resurser frigörs automatiskt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: DOCX'ten LaTeX Nasıl Dışa Aktarılır – Word'ü C# ile Markdown'a D�
 url: /tr/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-markdown-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten LaTeX Nasıl Dışa Aktarılır – Word'ü C# ile Markdown'a Dönüştürme
 
 Temiz bir Markdown dosyasına ihtiyacınız olduğunda **LaTeX'i nasıl dışa aktaracağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, denklemlerin kaybolması ya da dönüşüm sırasında karışık resimlere dönüşmesi sorunuyla karşılaşıyor. İyi haber? Birkaç satır C# ve doğru kaydetme seçenekleriyle, her matematik formülünü doğru LaTeX olarak tutabilir ve hâlâ güzel biçimlendirilmiş bir Markdown dosyası elde edebilirsiniz.
@@ -217,8 +213,3 @@ Bir sonraki meydan okumaya hazır mısınız? Bu pipeline'ı, yeni `.docx` dosya
 Herhangi bir sorunla (ör. eksik denklemler veya beklenmedik resim boyutları) karşılaşırsanız, ipuçları bölümüne geri dönün ya da aşağıya yorum bırakın. İyi dönüşümler! 
 
 ![Diagram showing the conversion flow from DOCX to Markdown with LaTeX export – how to export latex](https://example.com/convert-flow.png "Diagram illustrating how to export latex while converting DOCX to Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

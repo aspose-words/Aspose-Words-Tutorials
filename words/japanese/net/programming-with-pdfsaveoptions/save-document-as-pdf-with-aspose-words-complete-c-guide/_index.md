@@ -21,10 +21,6 @@ title: Aspose.Wordsで文書をPDFとして保存 – 完全なC#ガイド
 url: /ja/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で文書を PDF として保存 – 完全な C# ガイド
 
 文書を **PDF として保存** したいが、すべてのフォントをそのまま保持する方法が分からないことはありませんか？ あなたは一人ではありません。多くのエンタープライズプロジェクトでは、受け取った Word ファイルがサーバーにインストールされていないフォントを参照しており、変換時にそれらが静かに置き換えられてしまいます。
@@ -207,8 +203,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 要点を一文でまとめると: *Word ファイルを読み込み、警告コレクションを添付し、PDF として保存し、最後に警告を反復してフォント置換を記録する*。
 
 他のシナリオで **Word を PDF に変換** したい場合は、画像圧縮、PDF/A 準拠、デジタル署名などのための `PdfSaveOptions` といった Aspose.Words の高度なオプションを検討してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak exportovat LaTeX z DOCX – převést na TXT
 url: /cs/net/basic-conversions/how-to-export-latex-from-docx-convert-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat LaTeX z DOCX – převod na TXT
 
 Už jste se někdy zamýšleli **jak exportovat LaTeX** z Word *.docx* souboru, aniž byste dokument otevírali ručně? Nejste sami. V mnoha projektech potřebujeme **převést docx na txt**, získat čistý text a zachovat ty otravné OfficeMath rovnice jako čistý LaTeX nebo MathML.  
@@ -190,8 +186,3 @@ Právě jsme probrali **jak exportovat LaTeX** z DOCX souboru, převedli dokumen
 Jste připraveni na další výzvu? Zkuste zaměnit `OfficeMathExportMode.MathML` za generování MathML, nebo zkombinujte tento přístup s dávkovým procesorem, který projde celou složku souborů Word. Výsledný `.txt` můžete také nasměrovat do generátoru statických stránek pro vyhledávatelnou znalostní bázi.
 
 Pokud vám tento návod přišel užitečný, dejte mu hvězdičku na GitHubu, sdílejte ho s kolegou nebo zanechte komentář níže s vlastními tipy. Šťastné programování a ať jsou vaše LaTeX exporty vždy bezchybné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

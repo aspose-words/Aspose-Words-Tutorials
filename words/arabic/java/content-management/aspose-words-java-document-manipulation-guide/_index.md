@@ -12,12 +12,6 @@ url: /ar/java/content-management/aspose-words-java-document-manipulation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين لون خلفية الصفحة باستخدام Aspose.Words for Java
 
 في هذا الدرس ستكتشف **كيفية تعيين لون خلفية الصفحة** باستخدام Aspose.Words for Java وتستكشف المهام ذات الصلة مثل **تغيير لون صفحة مستندات Word**، **دمج أقسام المستند**، **إنشاء صور خلفية للمستند**، و**استيراد قسم من مستند**. في النهاية، ستحصل على سير عمل جاهز للإنتاج لتخصيص مظهر وبنية ملفات Word برمجيًا.
@@ -279,11 +273,3 @@ public class SetBackgroundShape {
 **آخر تحديث:** 2025-11-26  
 **تم الاختبار مع:** Aspose.Words for Java 25.3  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

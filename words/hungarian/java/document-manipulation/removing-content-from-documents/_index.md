@@ -11,12 +11,6 @@ url: /hu/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan távolítsuk el a lábléceket Word dokumentumokból az Aspose.Words for Java segítségével
 
 ## Bevezetés az Aspose.Words for Java-ba
@@ -143,11 +137,3 @@ Mindezt áttekintettük, ami szükséges a **láblécek eltávolításához Word
 **Last Updated:** 2026-01-06  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

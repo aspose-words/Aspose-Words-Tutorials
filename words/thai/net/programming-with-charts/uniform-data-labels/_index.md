@@ -59,23 +59,11 @@ og_description: ให้ทุกป้ายกำกับของแผน�
 og_image_alt: คู่มือที่แสดงเอกสาร Word พร้อมแผนภูมิคอลัมน์ที่ป้ายกำกับข้อมูลทั้งหมดใช้ขนาดฟอนต์และสีเดียวกัน ซึ่งสร้างด้วย Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าป้ายกำกับข้อมูลแบบสม่ำเสมอในแผนภูมิคอลัมน์โดยใช้ Aspose.Words
 บทแนะนำนี้แสดงวิธีสร้างเอกสาร Word, แทรกแผนภูมิคอลัมน์, และเพิ่มชุดข้อมูลแบบกำหนดเองด้วย Aspose.Words for .NET จากนั้นจะแสดงการกำหนดขนาดฟอนต์และสีของป้ายกำกับข้อมูลเริ่มต้นเพื่อให้ทุกชุดข้อมูลในแผนภูมิแสดงป้ายกำกับที่เหมือนกัน การใช้สไตล์เดียวช่วยให้ลักษณะภาพรวมของแผนภูมิมีความสอดคล้องกันทั่วทั้งแผนภูมิ
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -115,12 +103,3 @@ A: ป้ายกำกับข้อมูลจะถูกซ่อน ท�
 
 **Q: ฉันต้องวนลูปผ่านชุดข้อมูลอีกครั้งหรือไม่ หากฉันเพิ่มชุดข้อมูลอื่นในภายหลังในโค้ด?**  
 A: ใช่ — แต่ละ `ChartSeries` มีอ็อบเจ็กต์ `DataLabels` ของตนเอง ดังนั้นชุดข้อมูลใด ๆ ที่เพิ่มหลังจากลูปแรกต้องตั้งค่า `HasDataLabels`, `ShowValue` และคุณสมบัติฟอนต์เช่นกัน ไม่ว่าจะโดยการวนลูปอีกครั้งหรือโดยการแยกสไตล์ออกเป็นเมธอดช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

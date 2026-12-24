@@ -10,13 +10,6 @@ url: /es/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento con marca de agua usando Aspose.Words para Java
 
 En este tutorial **crearás documento con marca de agua** usando la API de Aspose.Words para Java. Las marcas de agua—ya sean de texto o de imágenes—te ayudan a etiquetar un archivo como confidencial, borrador o aprobado, y pueden aplicarse programáticamente a cualquier documento Word. Recorreremos la configuración de la biblioteca, la adición de marcas de agua de texto e imagen, la personalización de su apariencia e incluso su eliminación cuando ya no sean necesarias.
@@ -152,14 +145,6 @@ A: Establezca `options.setSemitransparent(true)` en `TextWatermarkOptions`. Para
 
 **Q: ¿Puedo agregar marcas de agua a secciones específicas de un documento?**  
 A: Sí. Recorra `doc.getSections()` y agregue la marca de agua solo a las secciones deseadas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

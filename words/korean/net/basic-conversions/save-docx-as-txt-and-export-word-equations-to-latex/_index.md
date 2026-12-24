@@ -22,10 +22,6 @@ title: docx를 txt로 저장하고 Word 수식을 LaTeX로 내보내기
 url: /ko/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장하고 Word 수식을 LaTeX로 내보내기
 
 Ever needed to **save docx as txt** but also keep those pesky Word equations intact? You're not the only one scratching your head over this. In many automation pipelines, a plain‑text dump is required for downstream processing, yet the equations must survive – preferably as LaTeX so they can be rendered later.
@@ -183,8 +179,3 @@ Got the basics down? Next you might:
 * Automate batch conversions across a folder of documents.  
 
 Feel free to experiment with the optional settings shown above, and drop a comment if you hit a snag. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

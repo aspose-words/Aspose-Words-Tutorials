@@ -56,10 +56,6 @@ title: Hur man infogar en form och grupperar flera former med DocumentBuilder i 
 url: /sv/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar form och grupperar flera former med DocumentBuilder i C#
 
 Om du behöver veta **how to insert shape** i ett Word‑dokument med Aspose.Words, visar den här guiden de exakta stegen. Du kommer också att lära dig hur du **group multiple shapes** så att de beter sig som ett enda objekt, och hur du **insert rectangle shape** tillsammans med annan grafik.
@@ -216,8 +212,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Infoga former i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Hur man skapar och infogar ellips‑ och rektangelformer i en gruppform i ett Word-dokument med Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Hur man grupperar former i ett Word-dokument med Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

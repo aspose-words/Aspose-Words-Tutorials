@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellaközök engedélyezése
 
 ## Bevezetés
@@ -138,14 +132,3 @@ Igen, letölthetsz egy ingyenes próbaverziót innen [itt](https://releases.aspo
 ### Hol találok további dokumentációt az Aspose.Words for .NET-ről?
 
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

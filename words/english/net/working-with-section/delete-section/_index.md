@@ -7,13 +7,6 @@ weight: 10
 url: /net/working-with-section/delete-section/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Section
 
 ## Introduction
@@ -56,7 +49,6 @@ With the section identified, it’s time to remove it.
 doc.FirstSection.Remove();
 ```
 
-
 ## Conclusion
 
 Manipulating Word documents programmatically can save you heaps of time and effort. With Aspose.Words for .NET, tasks like deleting sections become a breeze. Remember to explore the extensive [documentation](https://reference.aspose.com/words/net/) to unlock even more powerful features. Happy coding!
@@ -77,14 +69,3 @@ Absolutely! Aspose.Words supports a variety of formats including DOCX, PDF, HTML
 
 ### Where can I get help if I run into issues?
 You can get support from the Aspose community [here](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

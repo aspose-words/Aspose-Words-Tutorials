@@ -34,10 +34,6 @@ title: Aspose.Words kullanarak C#'ta bir dizinden dosya nasıl yüklenir
 url: /tr/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile C#'ta dizinden dosya yükleme
 
 Bir Word işleme akışına **load file from directory** yüklemeniz gerekiyorsa, Aspose.Words bunu basit hale getirir. Bu kılavuz, **default load options**, **set document encoding** ve **set load options** nasıl kullanılacağını, belirli senaryonuza uyacak şekilde gösterir.
@@ -253,8 +249,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [hasar görmüş docx'i Aspose.Words ile kurtarma – kurtarma modunu ve yükleme seçeneklerini ayarlama](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [Aspose.Words for Java'da RTF Yükleme Seçeneklerini Yapılandırarak RTF Belgelerini Nasıl Yüklenir](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Aspose.Words for Java ile Markdown Yükleme Seçeneklerinde Uzmanlaşın](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

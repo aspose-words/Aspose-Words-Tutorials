@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Контроль версий документов и история
-
 
 ## Введение
 
@@ -103,14 +96,3 @@ doc.save("sample_v2.docx");
 ### Где я могу найти больше ресурсов и документации?
 
 Вы можете получить доступ к полной документации и дополнительным ресурсам по Aspose.Words для Java по адресу [здесь](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

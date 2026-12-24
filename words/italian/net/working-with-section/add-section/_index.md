@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere sezioni in Word
-
 
 ## Introduzione
 
@@ -138,14 +131,3 @@ No, le sezioni non possono essere annidate l'una nell'altra. Tuttavia, è possib
 ### Dove posso trovare altre risorse su Aspose.Words?
 
 Per maggiori informazioni, puoi visitare il sito [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/) o il [forum di supporto](https://forum.aspose.com/c/words/8) per aiuto e discussioni.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

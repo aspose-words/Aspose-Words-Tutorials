@@ -24,10 +24,6 @@ title: Wie man DOCX als TXT speichert – DOCX konvertieren, LaTeX extrahieren
 url: /de/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man docx als txt speichert – ein vollständiger C# Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man docx**‑Dateien als Nur‑Text speichert, während eingebettete Gleichungen in LaTeX‑Form erhalten bleiben? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie schnell und programmgesteuert ein Word‑Dokument in eine `.txt`‑Datei **und** die mathematischen Markups für die Weiterverarbeitung umwandeln wollen.  
@@ -133,8 +129,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 Platzieren Sie diese
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

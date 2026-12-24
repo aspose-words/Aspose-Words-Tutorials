@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中拆分文档
-
 
 ## Aspose.Words for Java 文档拆分简介
 
@@ -121,14 +114,3 @@ Aspose.Words for Java 提供丰富的功能，包括文档创建、编辑、转�
 ### 我可以在哪里访问 Aspose.Words for Java 并开始使用它？
 
 您可以从 Aspose 网站访问并下载 Aspose.Words for Java。立即访问 [Aspose.Words for Java 下载](https://releases。aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

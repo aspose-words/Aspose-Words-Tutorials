@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 OLE 개체 및 ActiveX 컨트롤 포함
 
-
 오늘날의 디지털 시대에는 풍부하고 인터랙티브한 문서를 만드는 것이 효과적인 커뮤니케이션에 필수적입니다. Aspose.Words for Python은 OLE(Object Linking and Embedding) 개체와 ActiveX 컨트롤을 Word 문서에 직접 삽입할 수 있는 강력한 도구 모음을 제공합니다. 이 기능을 통해 스프레드시트, 차트, 멀티미디어 등이 통합된 문서를 만들 수 있는 무한한 가능성을 열어줍니다. 이 튜토리얼에서는 Aspose.Words for Python을 사용하여 OLE 개체와 ActiveX 컨트롤을 삽입하는 과정을 안내합니다.
-
 
 ## Python용 Aspose.Words 시작하기
 
@@ -78,14 +70,3 @@ ActiveX 컨트롤이 작동하지 않는 경우, 문서의 보안 설정이나 �
 ## 결론
 
 Aspose.Words for Python을 사용하여 OLE 개체와 ActiveX 컨트롤을 통합하면 동적이고 인터랙티브한 Word 문서를 제작할 수 있는 무한한 가능성이 열립니다. 스프레드시트, 멀티미디어 또는 인터랙티브 양식을 삽입하든, 이 기능을 통해 아이디어를 효과적으로 전달할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

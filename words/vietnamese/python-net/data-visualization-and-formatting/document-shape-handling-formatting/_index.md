@@ -7,12 +7,7 @@ weight: 13
 url: /vi/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình dạng và bố cục tài liệu ấn tượng về mặt thị giác
-
 
 ## Giới thiệu
 
@@ -105,9 +100,3 @@ Bạn có thể thêm hình ảnh vào tài liệu của mình bằng cách sử
 
 ### Có những tính năng nâng cao nào khả dụng trong Aspose.Words dành cho Python không?
 Có, Aspose.Words for Python cung cấp nhiều tính năng nâng cao, bao gồm bảng, biểu đồ, siêu liên kết, v.v., để tạo ra các tài liệu năng động và hấp dẫn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

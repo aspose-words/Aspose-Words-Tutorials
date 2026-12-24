@@ -49,10 +49,6 @@ title: Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide
 url: /java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide
 
 Ever wondered how to **create pie chart** programmatically in Java without wrestling with low‑level drawing APIs? You're not the only one. Many developers need a quick visual for reports, dashboards, or automated documents, and they reach for Aspose.Words because it handles the heavy lifting.  
@@ -191,17 +187,10 @@ If you’re curious about other chart types—column, bar, line—just replace `
 
 *Happy charting!* Feel free to drop a comment if something didn’t work as expected, or share how you customized the legend position. Your feedback helps us all build better automated documents.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

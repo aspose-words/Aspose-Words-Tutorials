@@ -56,10 +56,6 @@ title: Spara dokument som DOCX – Konvertera Markdown till Word med Java
 url: /sv/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara dokument som DOCX – Konvertera Markdown till Word med Java
 
 Har du någonsin undrat hur man **save document as DOCX** när din källa finns i en Markdown‑fil? Du är inte ensam. Många utvecklare stöter på detta problem när de behöver generera Word‑rapporter från lättviktigt `.md`‑innehåll. I den här guiden går vi igenom en ren, end‑to‑end‑lösning som inte bara **save document as docx** utan också visar det bästa sättet att **convert markdown to docx** med Java och Aspose.Words‑biblioteket.
@@ -222,8 +218,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

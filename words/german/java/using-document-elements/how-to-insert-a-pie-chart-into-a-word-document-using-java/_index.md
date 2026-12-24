@@ -53,10 +53,6 @@ title: Wie man ein Kreisdiagramm in ein Word‑Dokument mit Java einfügt
 url: /de/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Kreisdiagramm in ein Word‑Dokument mit Java einfügt
 
 Wenn Sie **wie man ein Kreisdiagramm einfügt** in eine Word‑Datei, führt Sie diese Anleitung durch den gesamten Prozess. Sie sehen, wie Sie **ein Kreisdiagramm in Word erstellen**, Prozentsätze auf jedem Segment anzeigen und Führungslinien für ein professionelles Aussehen hinzufügen.
@@ -260,8 +256,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

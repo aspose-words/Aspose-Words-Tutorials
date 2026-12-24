@@ -50,10 +50,6 @@ title: Come recuperare un documento Word corrotto e salvare il file Word recuper
 url: /it/python/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come recuperare un documento Word corrotto e salvare il file Word recuperato
 
 Se hai bisogno di **recuperare un documento Word corrotto**, questo tutorial ti mostra esattamente come farlo con Aspose.Words per Python. Imparerai anche il modo consigliato per **salvare il file Word recuperato** così potrai continuare a elaborarlo senza riparazioni manuali.
@@ -231,8 +227,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Recupera DOCX corrotto – Apri e carica documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Salva documenti Word come PostScript in Python usando Aspose.Words: Guida completa](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

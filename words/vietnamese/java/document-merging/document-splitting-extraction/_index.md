@@ -7,12 +7,7 @@ weight: 14
 url: /vi/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tách và trích xuất tài liệu
-
 
 ## Giới thiệu
 
@@ -117,9 +112,3 @@ Có, Aspose.Words for Java có thể trích xuất văn bản từ các tài li�
 ### Tôi có thể truy cập tài liệu về Aspose.Words cho Java ở đâu?
 
  Bạn có thể tìm thấy tài liệu về Aspose.Words cho Java[đây](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

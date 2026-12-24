@@ -36,10 +36,6 @@ title: Change footnote spacing in DOCX – Complete Guide
 url: /java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change footnote spacing in DOCX – Complete Guide
 
 Ever needed to **change footnote spacing** in a Word document but weren't sure where to start? You're not alone. Whether you're polishing a thesis or tweaking a contract, getting that footnote separator just right can make a big difference.  
@@ -215,17 +211,10 @@ From here you can explore related tweaks, such as modifying footnote text style,
 
 Got more questions about **adjust footnote separator** or other Word automation tasks? Drop a comment, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Change Asian Paragraph Spacing And Indents](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Change Asian Paragraph Spacing And Indents](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

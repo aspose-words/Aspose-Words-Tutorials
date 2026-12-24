@@ -9,12 +9,6 @@ url: /nl/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als PDF en documenten converteren naar verschillende formaten
 
 ## Introductie tot het converteren van documenten naar verschillende formaten
@@ -124,14 +118,6 @@ A: Beide gebruiken dezelfde `save`‑methode; het verschil is alleen semantisch.
 
 **Q: Is er een manier om Word naar HTML te converteren terwijl de CSS‑styling behouden blijft?**  
 A: Stel `HtmlSaveOptions` in met `ExportCssClassNames = true` vóór het aanroepen van `save`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

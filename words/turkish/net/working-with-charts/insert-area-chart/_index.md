@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine Alan Grafiği Ekleme 
 
 Aspose.Words for .NET, Word belgelerine dinamik ve görsel olarak çekici grafikler eklemeyi kolaylaştırır. Bu eğitim, bir Word belgesine programatik olarak bir alan grafiğinin nasıl ekleneceğini gösterir. Sağlanan adım adım kılavuz, belgeyi başlatmayı, bir alan grafiği eklemeyi, özel veri noktalarıyla veri serileri eklemeyi ve son belgeyi kaydetmeyi içerir. Belge otomasyon iş akışlarını grafik yetenekleriyle geliştirmek isteyen geliştiriciler için mükemmeldir.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 
 Bu örneği takip etmek için, Aspose.Words for .NET'in yüklü olduğundan emin olun. Başlamak için yapmanız gerekenler şunlardır:  
@@ -50,12 +38,3 @@ Bu örneği takip etmek için, Aspose.Words for .NET'in yüklü olduğundan emin
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: Aspose.Words के साथ Word में समूह आकार �
 url: /hi/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में शैप्स को ग्रुप करना – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है कि **Word में शैप्स को ग्रुप** कैसे किया जाए बिना UI के साथ झंझट किए? आप अकेले नहीं हैं। चाहे आप अनुबंध, फ़्लायर या डायग्राम प्रोग्रामेटिकली बना रहे हों, **rectangle shape जोड़ना**, **ellipse shape परिभाषित करना**, और फिर **Word में शैप्स को ग्रुप करना** आपके कई घंटे के मैन्युअल काम को बचा सकता है।
@@ -314,8 +310,3 @@ class Program
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

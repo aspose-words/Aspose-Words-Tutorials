@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekle Kaldır Yorum Cevapla
 
 ## giriiş
@@ -102,14 +96,3 @@ Evet, belgenin bölümleri arasında gezinebilir ve her bölümdeki yorumlara er
 ### Aspose.Words for .NET yorumlarla ilgili diğer özellikleri destekliyor mu?
 
 Evet, Aspose.Words for .NET, yeni yorumlar ekleme, yorum özelliklerini ayarlama ve daha fazlası dahil olmak üzere çeşitli yorumlarla ilgili özellikler için kapsamlı destek sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

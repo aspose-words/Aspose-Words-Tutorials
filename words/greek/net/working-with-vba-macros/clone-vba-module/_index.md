@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλωνοποίηση ενότητας Vba από ένα έγγραφο του Word
-
 
 ## Εισαγωγή
 
@@ -135,14 +128,3 @@ destDoc.Save(dataDir + "WorkingWithVba.CloneVbaModule.docm");
 
 ### Πού μπορώ να αγοράσω το Aspose.Words για .NET;  
 Μπορείτε να αγοράσετε το Aspose.Words για .NET από το [Aspose.Purchase](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda Noto-alternativinställningar
 
 ## Introduktion
@@ -111,14 +105,3 @@ Du kan installera Aspose.Words för .NET via NuGet Package Manager i Visual Stud
 
 ### Finns det en gratis provversion av Aspose.Words för .NET?
 Ja, du kan ladda ner en gratis provperiod [här](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

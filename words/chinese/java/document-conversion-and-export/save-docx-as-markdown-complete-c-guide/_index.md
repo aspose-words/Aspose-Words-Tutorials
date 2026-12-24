@@ -22,10 +22,6 @@ title: 将 docx 保存为 markdown – 完整 C# 指南
 url: /zh/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 markdown – 完整 C# 指南
 
 是否曾经需要 **将 docx 保存为 markdown**，却不确定哪个库能够在不丢失精美公式的情况下完成任务？你并不孤单。许多开发者在将文档从 Word 转移到静态站点生成器时都会遇到这个问题，往往会发现数学公式消失或变成乱码。
@@ -234,8 +230,3 @@ class Program
 ---
 
 ![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

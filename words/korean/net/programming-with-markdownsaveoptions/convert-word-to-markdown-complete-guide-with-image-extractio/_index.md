@@ -23,10 +23,6 @@ title: Word를 Markdown으로 변환 – 이미지 추출 포함 완전 가이�
 url: /ko/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 변환 – 이미지 추출 포함 완전 가이드
 
 문서에서 **Word를 markdown으로 변환**해야 하는데 이미지가 사라질까 걱정한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 문서나 정적 사이트를 마이그레이션할 때 같은 문제에 부딪히며, 이미지가 누락되면 전체가 엉망이 됩니다.  
@@ -247,8 +243,3 @@ namespace WordToMarkdownDemo
 - **맞춤형 markdown 스타일링:** `MarkdownSaveOptions`(예: `ExportHeadersAsHtml`)를 조정해 정적 사이트 생성기의 요구에 맞춥니다.  
 
 자유롭게 실험해 보시고, 문제가 생기면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, Word와 markdown 사이의 매끄러운 다리를 경험해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

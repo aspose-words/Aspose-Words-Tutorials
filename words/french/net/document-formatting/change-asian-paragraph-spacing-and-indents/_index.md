@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier l'espacement et le retrait des paragraphes asiatiques dans un document Word
 
 ## Introduction
@@ -115,15 +109,3 @@ Absolument ! Vous pouvez parcourir une collection de documents et appliquer ces
 
 ### Que faire si je rencontre des problèmes ou si j'ai des questions ?
 Si vous rencontrez des problèmes ou avez d'autres questions, le [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8) est un excellent endroit pour demander de l'aide.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

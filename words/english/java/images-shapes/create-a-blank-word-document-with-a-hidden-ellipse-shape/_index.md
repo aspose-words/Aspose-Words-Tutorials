@@ -63,10 +63,6 @@ title: Create a blank Word document with a hidden ellipse shape
 url: /java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create a blank Word document with a hidden ellipse shape
 
 If you need to **create a blank Word document** that contains a shape you don't want to appear in the layout, this guide shows you exactly how to do it. By using Aspose.Words for .NET you can programmatically insert an ellipse and then hide the shape so the document stays visually empty while still holding the shape data.
@@ -230,16 +226,9 @@ You now know how to **create a blank Word document**, **insert ellipse**, and **
 
 Feel free to experiment with different shape types, sizes, and hidden‑state logic to fit your automation scenario. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generovat tabulku z datové tabulky
 
 ## Zavedení
@@ -215,14 +209,3 @@ Můžete vkládat různé datové typy, včetně textu, čísel a dat, které lz
 
 ### Kde mohu získat podporu pro Aspose.Words?
 Podporu a dotazy můžete najít na [Fórum Aspose](https://forum.aspose.com/c/words/8/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

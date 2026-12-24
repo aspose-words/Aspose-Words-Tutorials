@@ -23,10 +23,6 @@ title: เส้นทางสัมพัทธ์ของรูปภาพ�
 url: /th/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown image relative path – แปลง Word เป็น Markdown
 
 เคยต้องการ **markdown image relative path** ขณะ **convert Word to markdown** หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาส่วนใหญ่เจอปัญหาเมื่อ Markdown ที่สร้างขึ้นชี้ไปที่ภาพในโฟลเดอร์แบน ทำให้โครงสร้างลิงก์สัมพัทธ์ที่คุณคาดหวังในเว็บไซต์สถิตหรือรีโป GitHub แตกหัก
@@ -182,8 +178,3 @@ And a picture inside a table:
 ขั้นตอนต่อไป? ลองนำ markdown ที่สร้างไปใช้กับ static site generator เช่น Hugo หรือ Jekyll, หรือทดลองปรับ callback เพื่อฝังภาพโดยตรงเป็นสตริง Base64. หากเจอกรณีขอบเช่น ภาพ SVG หรือไฟล์ขนาดใหญ่มาก ให้กลับไปดูตาราง “ข้อผิดพลาดทั่วไป”; การปรับเล็กน้อยมักแก้ปัญหาได้.
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้ markdown ของคุณชี้ไปยังโฟลเดอร์ที่ถูกต้องเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

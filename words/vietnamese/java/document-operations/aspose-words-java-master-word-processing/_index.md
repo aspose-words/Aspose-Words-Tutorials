@@ -12,12 +12,6 @@ url: /vi/java/document-operations/aspose-words-java-master-word-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tài liệu Word bằng Aspose.Words Java
 
 **Giới thiệu**  
@@ -192,11 +186,3 @@ Bạn đã có nền tảng vững chắc để **cách tải word** tài liệu
 **Cập nhật lần cuối:** 2026-02-06  
 **Kiểm tra với:** Aspose.Words cho Java 25.3  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

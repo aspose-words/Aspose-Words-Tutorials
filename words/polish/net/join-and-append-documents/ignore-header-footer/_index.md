@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignoruj nagłówek i stopkę
 
 ## Wstęp
@@ -134,15 +128,3 @@ Tak, możesz dołączać wiele dokumentów w pętli, powtarzając `AppendDocumen
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.Words dla .NET?
 
 Pełną dokumentację i przykłady można znaleźć na stronie [Strona internetowa Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

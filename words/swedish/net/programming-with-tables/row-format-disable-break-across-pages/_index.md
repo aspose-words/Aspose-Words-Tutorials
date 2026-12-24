@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radformat Inaktivera brytning över sidor
 
 ## Introduktion
@@ -93,14 +87,3 @@ Du kan kontrollera om en rad tillåter brytning mellan sidor genom att öppna `A
 
 ### Finns det något sätt att tillämpa den här inställningen på alla tabeller i ett dokument?  
 Ja, du kan loopa igenom alla tabeller i dokumentet och tillämpa den här inställningen på var och en.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

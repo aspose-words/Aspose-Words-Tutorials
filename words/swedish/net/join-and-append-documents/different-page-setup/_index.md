@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Olika sidinställningar
 
 ## Introduktion
@@ -145,15 +139,3 @@ Ja, den `ImportFormatMode.KeepSourceFormatting` alternativet säkerställer att 
 
 ### Var kan jag få mer hjälp med Aspose.Words?
 Kolla in [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/) eller besök deras [supportforum](https://forum.aspose.com/c/words/8) för mer hjälp.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

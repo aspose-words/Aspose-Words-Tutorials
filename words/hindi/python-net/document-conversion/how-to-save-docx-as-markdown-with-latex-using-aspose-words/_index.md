@@ -56,10 +56,6 @@ title: Aspose.Words का उपयोग करके docx को LaTeX के
 url: /hi/python/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके LaTeX के साथ docx को markdown में कैसे सहेजें
 
 यदि आपको जटिल समीकरणों को बरकरार रखते हुए **docx को markdown में सहेजने** की आवश्यकता है, तो यह गाइड आपको बिल्कुल वही दिखाएगा। आप यह भी जानेंगे कि **Word को markdown में कैसे बदलें** और LaTeX फ़ॉर्मेट में **गणित निर्यात** कैसे करें, केवल कुछ पंक्तियों के Python कोड के साथ।
@@ -230,16 +226,9 @@ python convert_to_markdown.py
 
 विभिन्न `OfficeMathExportMode` मानों के साथ प्रयोग करें, markdown विकल्पों को समायोजित करें, और अपने परिणाम समुदाय के साथ साझा करें। Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का पता लगा सकें।
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Convert DOCX to Markdown – Complete Guide Using Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

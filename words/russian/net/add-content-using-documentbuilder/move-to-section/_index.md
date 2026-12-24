@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Перейти к разделу в документе Word
 
 ## Введение
@@ -103,15 +97,3 @@ Aspose.Words for .NET делает невероятно простым прог�
 
 ### Могу ли я использовать Aspose.Words для .NET в коммерческом проекте?
 Да, но вам необходимо приобрести лицензию у [купить ссылку](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Создайте документ Word с прямоугольником 
 url: /ru/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word‑документа с затенённым прямоугольником – пошаговое руководство
 
 Когда‑нибудь вам нужно было **create word document**, содержащий аккуратно затенённый прямоугольник, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с тем же, когда впервые работают с Aspose.Words.  
@@ -215,8 +211,3 @@ A: Да. API не зависит от версии; просто подключ�
 ---
 
 *Готовы вывести это в продакшн? Возьмите код, подкорректируйте параметры и наблюдайте, как ваши Word‑файлы за секунды получают профессиональный блеск.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

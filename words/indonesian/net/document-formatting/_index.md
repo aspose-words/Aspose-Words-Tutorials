@@ -7,14 +7,7 @@
 "weight": 1490
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemformatan Dokumen
-
 
 Tutorial ini mencakup berbagai aspek seperti memformat teks, paragraf, tabel, gambar, dan banyak lagi. Tutorial ini menyediakan contoh kode yang jelas dan penjelasan langkah demi langkah untuk memandu Anda melalui proses pemformatan dokumen menggunakan Aspose.Words. Baik Anda seorang pemula atau pengembang berpengalaman, tutorial ini akan menjadi sumber daya yang berharga untuk meningkatkan keterampilan pemformatan dokumen Anda dengan Aspose.Words untuk .NET.
 
@@ -30,14 +23,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Mengubah Spasi Paragraf Asia dan Indentasi dalam Dokumen Word](./change-asian-paragraph-spacing-and-indents/) | Pelajari cara mengubah spasi dan indentasi paragraf Asia dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah yang komprehensif ini. Bahasa Indonesia:
 | [Snap Ke Grid Dalam Dokumen Word](./snap-to-grid/) | Pelajari cara mengaktifkan Snap to Grid di dokumen Word menggunakan Aspose.Words untuk .NET. Tutorial terperinci ini mencakup prasyarat, panduan langkah demi langkah, dan Tanya Jawab Umum. Bahasa Indonesia:
 | [Dapatkan Pemisah Gaya Paragraf di Dokumen Word](./get-paragraph-style-separator/) Pelajari cara mengidentifikasi dan menangani pemisah gaya paragraf dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan tutorial langkah demi langkah yang komprehensif ini. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

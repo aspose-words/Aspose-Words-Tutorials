@@ -57,10 +57,6 @@ title: Jak vytvořit ActiveX příkazové tlačítko v Javě
 url: /cs/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit ActiveX tlačítko příkazu v Javě
 
 Pokud potřebujete **vytvořit ActiveX tlačítko příkazu** v dokumentu Word pomocí Javy, tento návod vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad, který **programově přidá tlačítko příkazu**, umístí jej pomocí `setLeft` a `setTop` a uloží výsledek jako soubor `.docx`.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vkládání OLE objektů a ActiveX ovládacích prvků do dokumentů Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Vytvoření obdélníkového tvaru ve Wordu pomocí Javy – Kompletní průvodce](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

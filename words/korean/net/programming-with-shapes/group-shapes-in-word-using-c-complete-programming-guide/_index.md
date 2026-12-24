@@ -55,10 +55,6 @@ title: C#를 사용한 Word 도형 그룹화 – 완전한 프로그래밍 가�
 url: /ko/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용한 Word에서 도형 그룹화 – 완전 프로그래밍 가이드
 
 프로그램matically **Word에서 도형을 그룹화**해야 한다면, 이 가이드는 정확한 방법을 보여줍니다. 처음 두 문장을 읽으면 필요한 코드, 각 단계의 이유, 그리고 **그룹에 도형을 추가**하는 방법을 바로 알 수 있습니다.
@@ -242,15 +238,9 @@ class Program
 
 행복한 코딩 되세요!
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

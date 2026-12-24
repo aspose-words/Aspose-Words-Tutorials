@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中附加书签文本
 
 ## 介绍
@@ -130,14 +124,3 @@ dstDoc.Save("appended_document.docx");
 
 ### 如果我需要将书签中的文本附加到新部分怎么办？
 您可以在目标文档中创建一个新的部分并将文本附加到那里。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

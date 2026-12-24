@@ -63,10 +63,6 @@ title: Buat dokumen Word kosong dengan bentuk elips tersembunyi
 url: /id/java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word kosong dengan bentuk elips tersembunyi
 
 Jika Anda perlu **create a blank Word document** yang berisi bentuk yang tidak ingin muncul di tata letak, panduan ini menunjukkan cara melakukannya secara tepat. Dengan menggunakan Aspose.Words untuk .NET Anda dapat secara programatis menyisipkan sebuah elips dan kemudian menyembunyikan bentuk tersebut sehingga dokumen tetap kosong secara visual sementara masih menyimpan data bentuk.
@@ -236,8 +232,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 
 - [Buat bentuk persegi panjang di Word dengan Aspose.Words – Panduan Langkah demi Langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Buat Bentuk Grup dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

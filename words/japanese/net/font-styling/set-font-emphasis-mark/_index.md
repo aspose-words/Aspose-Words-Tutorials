@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word 文書に強調マークを設定する
 
 Word文書に強調記号を設定すると、特定のテキストを強調表示し、コンテンツの中で目立たせることができます。Aspose.Words for .NETを使えば、数行のコードで、下線付きの実線などの強調記号を簡単に適用できます。この例では、 `DocumentBuilder` クラスを使ってWord文書を操作し、強調記号でテキストを書式設定し、結果をDOCX形式で保存します。このガイドに従って、文書の書式設定作業をプロフェッショナルな精度で効率化しましょう。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 提供されているコード例を実行し、Aspose.Words for .NET を使用するには、次の手順に従います。  
 
@@ -51,12 +39,3 @@ Word文書に強調記号を設定すると、特定のテキストを強調表�
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

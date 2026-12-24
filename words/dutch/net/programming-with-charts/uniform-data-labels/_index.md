@@ -71,23 +71,11 @@ og_description: Geef snel elk grafieklabel dezelfde lettergrootte en kleur met A
 og_image_alt: Gids die een Word‑document toont met een kolomgrafiek waarin alle data‑labels dezelfde lettergrootte en kleur delen, gemaakt met Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uniforme data‑labels instellen in een kolomgrafiek met Aspose.Words
 Deze tutorial laat zien hoe je een Word‑document genereert, een kolomgrafiek invoegt en aangepaste data‑series toevoegt met Aspose.Words for .NET. Vervolgens wordt getoond hoe je de standaard data‑label lettergrootte en -kleur definieert zodat elke series in de grafiek identieke labels weergeeft. Door één stijl toe te passen, zorg je voor een consistente visuele weergave van de gehele grafiek.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: De data‑labels worden verborgen, waardoor de door jou toegepaste lettertype
 
 **Q: Moet ik opnieuw door de series itereren als ik later in de code een extra series toevoeg?**  
 A: Ja—elke `ChartSeries` heeft zijn eigen `DataLabels`‑object, dus elke series die na de eerste lus wordt toegevoegd, moet ook `HasDataLabels`, `ShowValue` en de lettertype‑eigenschappen hebben ingesteld, hetzij door opnieuw te itereren, hetzij door de opmaak in een hulpfunctie onder te brengen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

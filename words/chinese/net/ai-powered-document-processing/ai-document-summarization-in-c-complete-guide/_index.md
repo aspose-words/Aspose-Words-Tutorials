@@ -54,10 +54,6 @@ title: C# 中的 AI 文档摘要 – 完整指南
 url: /zh/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的 AI 文档摘要 – 完整指南
 
 如果你需要 **ai document summarization**（AI 文档摘要）来处理 Word 文件，本教程将手把手教你在 C# 中从头到尾完成整个流程。你将学习如何 **加载 docx 文件**、配置摘要选项，并调用 OpenAI 或 Google 实现 **summarize text openai** 风格或 **summarize docx google** 风格的摘要。
@@ -251,8 +247,3 @@ namespace DocumentSummarizerDemo
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

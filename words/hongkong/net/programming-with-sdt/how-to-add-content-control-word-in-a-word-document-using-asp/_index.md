@@ -45,10 +45,6 @@ title: 如何使用 Aspose.Words 在 Word 文件中新增內容控制項
 url: /zh-hant/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 在 Word 文件中加入內容控制元件
 
 如果您需要 **加入內容控制元件** 到 Word 檔案，本教學將會示範如何使用 Aspose.Words for .NET 函式庫完成。無論您是在建立類表單的文件或是自動化資料輸入，您都會學會 **如何建立內容控制元件**，以在單一步驟中捕捉員工的 ID。
@@ -147,8 +143,3 @@ doc.Save(@"C:\Temp\EmployeeForm.docx");
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijopmaak toepassen in Word-documenten met Aspose.Words
 
 Aspose.Words voor .NET biedt krachtige tools voor het programmatisch maken en wijzigen van Word-documenten. In dit voorbeeld laten we zien hoe u rijopmaak toepast in een Word-document met Aspose.Words. U leert hoe u rijhoogtes instelt, opvulling configureert en nauwkeurige opmaak toepast om goed gestructureerde tabellen te maken. Deze stapsgewijze handleiding bevat codefragmenten en instructies om u te helpen deze functies snel te implementeren in uw .NET-applicaties.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Volg deze stappen om Aspose.Words voor .NET in uw project te gebruiken:  
 
@@ -53,12 +40,3 @@ Volg deze stappen om Aspose.Words voor .NET in uw project te gebruiken:
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabalhando com o modelo Open AI
 
 ## Introdução
@@ -152,14 +146,3 @@ Você pode instalá-lo por meio do Gerenciador de Pacotes NuGet no Visual Studio
 
 ### Existe um teste gratuito do Aspose.Words?  
 Sim, você pode acessar uma avaliação gratuita do Aspose.Words por meio de seu [site](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

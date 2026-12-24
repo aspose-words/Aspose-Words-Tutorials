@@ -74,10 +74,6 @@ url: /ar/java/document-conversion-and-export/generating-custom-barcode-labels/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملصقات QR code Java باستخدام Aspose.Words
 
 الباركودات أساسية في التطبيقات الحديثة — سواء كنت تدير المخزون، أو تطبع التذاكر، أو تنشئ بطاقات الهوية. في هذا الدرس ستقوم **بإنشاء ملصقات QR code Java** وتضمينها مباشرةً في مستند Word باستخدام واجهة `IBarcodeGenerator`. سنستعرض كل خطوة، من إعداد البيئة إلى إدراج صورة الباركود، حتى تتمكن من البدء في استخدام الباركودات في مشاريع Java الخاصة بك فورًا.
@@ -278,11 +274,3 @@ public class GenerateCustomBarcodeLabels {
 - [Create PDF from Word with Barcode Generation – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Save Word As Pdf With Aspose Words Step By Step Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Create Blank Word Document In Java With Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

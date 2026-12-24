@@ -23,10 +23,6 @@ title: 워드에서 마크다운으로 변환할 때 이미지 삽입 방법 –
 url: /ko/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워드 파일을 마크다운으로 변환할 때 이미지 삽입하기 – 완전 가이드
 
 워드 문서에서 생성한 마크다운 파일에 **이미지를 삽입하는 방법**이 궁금하셨나요? 빠르게 내보내기를 시도했지만 이미지 파일이 떠돌아다니고 링크가 깨지는 경우를 겪어보셨을 겁니다. 특히 단일하고 휴대 가능한 `.md` 파일을 정적 사이트 생성기나 GitHub README에 바로 넣어야 할 때 흔히 겪는 고충입니다.
@@ -258,8 +254,3 @@ Aspose의 `MarkdownSaveOptions`는 이미 GFM 호환 구문을 출력합니다. 
 물론 가능합니다. 동일한 `ResourceSavingCallback`이 `HtmlSaveOptions`에서도 동작합니다. 옵션 클래스만 HTML용으로 교체하고 Base64 로직은 그대로 유지하면 됩니다.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

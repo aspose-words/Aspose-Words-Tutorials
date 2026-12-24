@@ -60,10 +60,6 @@ title: プレースホルダーとリストを使用したWord文書の作成方
 url: /ja/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレースホルダーとリストを使用した Word ドキュメントの作成方法
 
 プログラムで **Word ドキュメントを作成** する必要がある場合、本ガイドで具体的な手順を示します。**プレースホルダー文字列の設定**、**リスト項目の追加**、そして **SDT**（Structured Document Tag）コントロールの使用方法を Aspose.Words for .NET と共に解説します。
@@ -228,8 +224,3 @@ namespace WordSdtDemo
 - [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words を使用した ヘッダーとフッター付き Word ドキュメントの作成](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Aspose.Words for .NET を使用した Word ドキュメントのスタイル付きテーブル作成](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

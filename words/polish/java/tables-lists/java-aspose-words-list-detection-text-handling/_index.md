@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wykrywanie list głównych i obsługa tekstu w Javie z Aspose.Words: kompletny przewodnik
 
 ## Wstęp
@@ -218,14 +211,3 @@ Aby zoptymalizować wydajność:
 ## Wniosek
 
 Wykorzystując Aspose.Words for Java, możesz wydajnie zarządzać danymi tekstowymi w dokumentach zwykłego tekstu. Od wykrywania list rozdzielonych odstępami po obsługę kierunku tekstu i hiperłączy, te potężne narzędzia umożliwiają solidną manipulację dokumentami. Aby uzyskać więcej informacji, zapoznaj się z [Dokumentacja Aspose.Words](https://reference.aspose.com/words/java/) lub wypróbuj bezpłatną wersję próbną.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

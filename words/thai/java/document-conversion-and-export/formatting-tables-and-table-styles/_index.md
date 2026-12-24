@@ -67,10 +67,6 @@ url: /th/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนเส้นขอบในเซลล์ของตารางโดยใช้ Aspose.Words for Java
 
 ## บทนำ
@@ -278,10 +274,3 @@ A: [Aspose.Words API documentation](https://reference.aspose.com/words/java/) �
 - [บทแนะนำการจัดรูปแบบและสไตล์ Aspose.Words Java - ปรับปรุงเอกสารของคุณ](/words/java/formatting-styles/)
 - [ขอบเอกสารขั้นสูงด้วย Aspose.Words for Java: คู่มือฉบับสมบูรณ์](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [เพิ่มลายน้ำให้กับเอกสารโดยใช้ Aspose.Words for Java](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat PDF UA dari Word – Panduan Langkah demi Langkah
 url: /id/python/document-conversion/create-pdf-ua-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF UA dari Word – Panduan Langkah‑demi‑Langkah
 
 Pernah perlu **membuat PDF UA** dari file Word tetapi tidak yakin panggilan API mana yang benar‑benar menjamin aksesibilitas? Anda tidak sendirian. Banyak pengembang menatap sebuah DOCX, mengklik “Save As PDF”, dan bertanya‑tanya mengapa file yang dihasilkan masih gagal pemeriksaan WCAG.  
@@ -228,8 +224,3 @@ Silakan bereksperimen dengan variasi ini; pola inti tetap sama: muat, konfiguras
 ### TL;DR
 
 Kami menunjukkan cara **membuat PDF UA** dari dokumen Word menggunakan Aspose.Words untuk Python. Skrip memuat `input.docx`, mengatur `PdfSaveOptions` ke `PDF_UA_1`, dan menulis `output.pdf`. Dengan beberapa langkah validasi opsional Anda dapat yakin bahwa file yang dihasilkan benar‑benar dapat diakses. Sekarang Anda dapat **mengonversi word ke pdf**, **mengekspor docx sebagai pdf**, **menghasilkan pdf yang dapat diakses**, dan **menyimpan dokumen sebagai pdf**—semua dengan satu basis kode yang singkat. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

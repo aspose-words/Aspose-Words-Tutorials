@@ -49,23 +49,11 @@ og_description: إضافة مخطط عمودي جاهز إلى مستند Word �
 og_image_alt: لقطة شاشة تُظهر مستند Word مع مخطط عمودي نموذجي مُدرج باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مخطط عمودي نموذجي في مستند Word باستخدام Aspose.Words
 يرشدك هذا البرنامج التعليمي إلى إنشاء مستند Word جديد وإدراج مخطط عمودي افتراضي باستخدام DocumentBuilder.InsertChart. ستتعرف أيضًا على كيفية استرجاع كائن Chart المضمن للتلاعب الإضافي. أخيرًا، يوضح الدليل كيفية حفظ المستند كملف .docx.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -105,12 +93,3 @@ A: ما عليك سوى استبدال `ChartType.Column` بقيمة تعداد 
 
 **Q: هل أحتاج إلى استدعاء أي طريقة إضافية لتضمين المخطط قبل حفظ المستند؟**  
 A: لا—`docBuilder.InsertChart` يضمّن المخطط تلقائيًا في `Shape`؛ استدعاء `wordDoc.Save` يكتب المخطط مع المستند.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

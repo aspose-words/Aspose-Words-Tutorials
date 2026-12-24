@@ -53,10 +53,6 @@ title: Aspose를 사용하여 Word에 사각형을 삽입하고 그림자를 추
 url: /ko/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 Word에 사각형 삽입 및 그림자 추가 방법
 
 워드 파일을 UI를 열지 않고 **사각형 삽입 방법**을 궁금해 본 적 있나요? 혼자가 아닙니다. 많은 개발자들이 실시간으로 보고서, 청구서, 인증서를 생성해야 하는데, 간단한 사각형에 멋진 그림자를 추가하면 결과물이 한층 깔끔해집니다. 이번 튜토리얼에서는 Aspose.Words for Python을 사용해 워드 문서를 만들고, 사각형 도형을 삽입한 뒤 현실적인 그림자를 적용하는 정확한 단계를 살펴보겠습니다.
@@ -224,12 +220,6 @@ print(f"Document saved to {output_path}")
 
 **Q: Does this work on Linux?**
 
-
 ## What Should You Learn Next?
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

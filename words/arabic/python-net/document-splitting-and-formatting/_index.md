@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم المستندات وتنسيقها
-
 
 ## مقدمة لتقسيم المستندات وتنسيقها باستخدام دروس Aspose.Words
 
@@ -50,13 +43,3 @@
 تعلّم كيفية مقارنة إصدارات المستندات بفعالية باستخدام Aspose.Words لبايثون. دليل خطوة بخطوة مع شيفرة المصدر للتحكم في المراجعات. حسّن التعاون وتجنب الأخطاء.
 ### [إتقان تقنيات تنسيق المستندات للتأثير البصري](./document-formatting-techniques/)
 تعلم كيفية إتقان تنسيق المستندات باستخدام Aspose.Words للغة بايثون. أنشئ مستندات جذابة بصريًا باستخدام أنماط الخطوط والجداول والصور وغيرها. دليل خطوة بخطوة مع أمثلة برمجية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

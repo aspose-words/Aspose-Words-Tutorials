@@ -35,10 +35,6 @@ title: C#'de AI ile Metni Özetle – Tam Programlama Rehberi
 url: /tr/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile AI Kullanarak Metin Özetleme – Tam Programlama Rehberi
 
 IDE’nizden çıkmadan **AI ile metin özetleme** nasıl yapılır hiç merak ettiniz mi? Belki *.docx* formatında bir yığın raporunuz var ve hızlı bir yönetici özeti hazırlamanız gerekiyor. İyi haber şu ki, tüm bunları C# içinde yapabilirsiniz—Word belgesini yükleyin, bir AI özetleyicisine çağrı yapın ve şık bir beş cümlelik özet yazdırın.
@@ -293,14 +289,8 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alarak yakın konuları ele alır. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

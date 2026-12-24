@@ -22,10 +22,6 @@ title: Сохранить docx как txt – экспортировать ур
 url: /ru/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как txt – Экспорт уравнений в LaTeX
 
 Когда‑нибудь вам нужно было **save docx as txt**, но вы боялись, что формулы внутри превратятся в бессмыслицу? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой, когда пытаются извлечь обычный текст из файлов Word, содержащих объекты Office Math. Хорошая новость? С несколькими строками C# и правильными параметрами вы можете **convert equations to LaTeX**, а остальная часть документа станет обычным текстом.
@@ -202,8 +198,3 @@ class Program
 Что дальше? Попробуйте передать сгенерированный `.txt` в Markdown‑процессор, умеющий работать с LaTeX, или отправьте фрагменты LaTeX в научный издательский конвейер. Вы также можете поэкспериментировать с другими форматами экспорта (HTML, PDF), используя аналогичные объекты настроек — Aspose делает это без проблем.
 
 Если столкнётесь с трудностями, оставьте комментарий ниже. Приятного кодинга и наслаждайтесь простотой превращения Word в чистый, индексируемый plain‑text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

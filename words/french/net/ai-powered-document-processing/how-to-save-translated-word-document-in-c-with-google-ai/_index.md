@@ -37,10 +37,6 @@ title: Comment enregistrer un document Word traduit en C# avec l'IA de Google
 url: /fr/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un document Word traduit en C# avec Google AI
 
 Si vous devez **enregistrer un document Word traduit** de manière programmatique, ce guide vous montre exactement comment faire. Vous chargerez un .docx existant, enverrez le texte de ses paragraphes au service de traduction IA de Google, remplacerez le contenu original, et enfin **enregistrerez le document Word traduit** sur le disque.
@@ -280,8 +276,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment enregistrer un document Word avec SDT en utilisant Aspose.Words en C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Insérer une date d’en-tête dynamique dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Ajouter un filigrane texte dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

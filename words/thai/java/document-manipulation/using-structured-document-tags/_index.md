@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ Structured Document Tags (SDT) ใน Aspose.Words สำหรับ Java
-
 
 ## บทนำเกี่ยวกับการใช้ Structured Document Tags (SDT) ใน Aspose.Words สำหรับ Java
 
@@ -248,14 +241,3 @@ doc.save("ModifiedMultiSectionDocument.docx");
 ### การทำซ้ำส่วนต่างๆ ใน SDT คืออะไร
 
 การทำซ้ำส่วนต่างๆ ใน SDT ช่วยให้คุณสามารถสร้างตารางที่มีข้อมูลแบบไดนามิก ซึ่งสามารถทำซ้ำแถวต่างๆ ได้โดยอิงตามข้อมูล XML ที่แมปไว้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

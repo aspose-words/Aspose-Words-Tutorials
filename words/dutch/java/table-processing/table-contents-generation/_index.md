@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoudsopgave Generatie
 
 ## Invoering
@@ -42,7 +36,6 @@ Volg deze stappen om een dynamische inhoudsopgave in uw Word-document te generer
 
 De eerste stap is het maken van een nieuw document en het gebruiken van de `DocumentBuilder` klasse om het te manipuleren.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Stap 2: De inhoudsopgave invoegen
 
 Laten we de inhoudsopgave nu aan het begin van het document plaatsen.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Stap 3: Voeg koppen toe om de inhoudsopgave te vullen
 
 Om de inhoudsopgave te vullen, moet u alinea's met koptekstopmaak toevoegen.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 Om inhoudsopgaveniveaus weer te geven, kunt u geneste koppen gebruiken.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 Het inhoudsopgaveveld moet worden bijgewerkt om de nieuwste koppen weer te geven.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Stap 6: Sla het document op
 
 Sla het document ten slotte op in het door u gewenste formaat.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Ja, de inhoudsopgave verschijnt in de PDF als u het document opslaat in `.pdf` f
 
 ### Waar kan ik meer documentatie vinden?
 Bekijk de [Aspose.Words voor Java-documentatie](https://reference.aspose.com/words/java/) voor meer voorbeelden en details.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

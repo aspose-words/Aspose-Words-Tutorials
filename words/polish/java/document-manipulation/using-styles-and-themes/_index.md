@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Używanie stylów i motywów w Aspose.Words dla Java
-
 
 ## Wprowadzenie do używania stylów i motywów w Aspose.Words dla Java
 
@@ -121,7 +114,6 @@ tym kodzie tworzymy niestandardowy styl akapitu i wstawiamy separator stylów, a
 
 W tym przewodniku omówiono podstawy pracy ze stylami i motywami w Aspose.Words for Java. Nauczyłeś się, jak pobierać i kopiować style, zarządzać motywami i wstawiać separatory stylów, aby tworzyć wizualnie atrakcyjne i dobrze sformatowane dokumenty. Eksperymentuj z tymi technikami, aby dostosować dokumenty do swoich wymagań.
 
-
 ## Najczęściej zadawane pytania
 
 ### Jak mogę pobrać właściwości motywu w Aspose.Words dla Java?
@@ -135,14 +127,3 @@ Właściwości motywu można ustawić poprzez modyfikację właściwości obiekt
 ### Jak mogę używać separatorów stylów do zmiany stylów w obrębie tego samego akapitu?
 
 Możesz wstawiać separatory stylów za pomocą `insertStyleSeparator` metoda `DocumentBuilder` klasa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

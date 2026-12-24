@@ -23,10 +23,6 @@ title: वर्ड दस्तावेज़ से PNG ग्रिड ब�
 url: /hi/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Document से PNG ग्रिड बनाएं – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी मल्टी‑पेज Word फ़ाइल से **create png grid** बनाने की ज़रूरत पड़ी है और यह सोचते रहे हैं कि इसे मैन्युअली इमेजेज़ को जोड़ें बिना कैसे किया जाए? आप अकेले नहीं हैं। कई रिपोर्टिंग या अभिलेखीय स्थितियों में आपके पास एक लंबा .docx होता है और आप एक ही इमेज चाहते हैं जो एक साथ कई पेज दिखाए—जैसे थंबनेल शीट या त्वरित‑देख पूर्वावलोकन।  
@@ -193,8 +189,3 @@ A: पेज अपनी मूल अभिविन्यास में र
 अब आपके पास कोई भी मल्टी‑पेज Word दस्तावेज़ से **create png grid** बनाने की एक पूर्ण, प्रोडक्शन‑रेडी विधि है। दस्तावेज़ को लोड करके, ग्रिड लेआउट के लिए `ImageSaveOptions` कॉन्फ़िगर करके, और एक ही कॉल से सहेजकर, आपने **convert word to png** से लेकर **set image resolution** और **save docx as png** तक सब कवर कर लिया है।  
 
 इसे आज़माएँ, कॉलम संख्या बदलें, DPI के साथ प्रयोग करें, और देखें कि आप कितनी जल्दी प्रोफ़ेशनल‑लुकिंग प्रीव्यू शीट्स जेनरेट कर सकते हैं। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

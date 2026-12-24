@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อมูลประเภทความกว้างที่ต้องการ
 
 ## การแนะนำ
@@ -127,14 +121,3 @@ Console.WriteLine("Preferred Width Value: " + value);
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.Words สำหรับ .NET หรือไม่?
 
 ใช่ Aspose.Words สำหรับ .NET เป็นผลิตภัณฑ์ที่ได้รับอนุญาต คุณสามารถทดลองใช้งานฟรีได้ [ที่นี่](https://releases.aspose.com/) หรือใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

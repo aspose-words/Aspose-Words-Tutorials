@@ -53,10 +53,6 @@ title: JavaでWordのボタンサイズを設定する – 完全なAspose.Words
 url: /ja/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWordのボタンサイズを設定 – 完全な Aspose.Words ガイド
 
 Word ファイルを UI を開かずに **set button size** したいと思ったことはありませんか？ あなただけではありません。たとえば「Submit」ボタン付きのオンボーディングパケットをその場で生成する必要があるとき、プログラムで行うことで手作業の時間を大幅に削減できます。
@@ -228,8 +224,3 @@ public class InsertCommandButtonDemo {
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

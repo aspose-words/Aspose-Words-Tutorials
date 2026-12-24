@@ -22,10 +22,6 @@ title: Capture Font Substitution Warnings in Java with Aspose.Words – Complete
 url: /java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Capture Font Substitution Warnings – Full Java Tutorial
 
 Ever needed to **capture font substitution warnings** when opening a Word document with missing fonts? It’s a common headache, especially when you’re generating PDFs or printing on a server that doesn’t have every typeface installed. The good news? Aspose.Words for Java makes it painless—just configure a `LoadOptions` object and plug in a warning callback. In this guide you’ll see exactly how to do that, why it matters, and what to expect when the warning fires.
@@ -217,8 +213,3 @@ You now know how to **capture font substitution warnings** using Aspose.Words fo
 Feel free to tweak the callback, route warnings to a logging framework, or even throw a custom exception if a critical font is missing. The sky’s the limit, and now you have a solid foundation to build on.
 
 Happy coding, and may your documents always render just the way you expect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

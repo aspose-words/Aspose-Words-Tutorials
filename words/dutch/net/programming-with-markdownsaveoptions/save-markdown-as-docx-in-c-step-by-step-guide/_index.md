@@ -51,10 +51,6 @@ title: Markdown opslaan als docx in C# – stapsgewijze handleiding
 url: /nl/net/programming-with-markdownsaveoptions/save-markdown-as-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sla markdown op als docx in C# – stapsgewijze handleiding
 
 Als je **markdown wilt opslaan als docx** in een .NET‑applicatie, laat deze gids je de exacte code en configuratie zien die nodig zijn. Je ziet hoe je **markdown naar docx** (Word) kunt **converteren** met GroupDocs.Viewer, onderstreping kunt verwerken en een schoon DOCX‑bestand kunt produceren dat klaar is voor verdere verwerking.
@@ -223,16 +219,9 @@ Klaar om je documentatiestroom te automatiseren? Probeer een batch van Markdown�
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

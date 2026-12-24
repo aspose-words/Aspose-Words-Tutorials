@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất nội dung tài liệu theo trang
-
 
 Bạn đã sẵn sàng bắt đầu hành trình để thành thạo nghệ thuật trích xuất nội dung tài liệu theo trang bằng Aspose.Words for Java chưa? Bạn đã đến đúng nơi rồi! Trong hướng dẫn toàn diện này, chúng ta sẽ đi sâu vào những điều phức tạp của Aspose.Words for Java, có hướng dẫn từng bước và ví dụ về mã nguồn để giúp bạn khai thác toàn bộ tiềm năng của API Java mạnh mẽ này.
 
@@ -165,14 +158,3 @@ Aspose.Words for Java yêu cầu giấy phép hợp lệ để sử dụng thư�
 ## Phần kết luận
 
 Xin chúc mừng! Bạn đã hoàn thành hướng dẫn từng bước về cách trích xuất nội dung tài liệu theo trang bằng Aspose.Words for Java. Bây giờ bạn đã có một bộ kỹ năng có giá trị để làm việc với các tài liệu Word theo chương trình. Hãy thoải mái khám phá thêm các tính năng của Aspose.Words và giải phóng sự sáng tạo của bạn trong việc thao tác tài liệu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

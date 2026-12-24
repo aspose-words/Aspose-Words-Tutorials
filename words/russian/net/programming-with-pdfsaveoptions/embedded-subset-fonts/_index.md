@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встроить подмножество шрифтов в PDF-документ
 
 ## Введение
@@ -91,15 +85,3 @@ Aspose.Words для .NET поддерживает внедрение подмн�
 
 ### Как проверить, какие шрифты встроены в мой PDF-файл?
 Вы можете открыть PDF-файл в Adobe Acrobat Reader и проверить свойства на вкладке «Шрифты», чтобы увидеть встроенные шрифты.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

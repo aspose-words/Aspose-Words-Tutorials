@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar texto en rangos en un documento de Word
 
 ## Introducción
@@ -110,14 +104,3 @@ Si no ha guardado el documento después de eliminar el texto, puede volver a car
 ### ¿Puedo eliminar texto de varias secciones a la vez?
 
 Sí, puedes recorrer varias secciones y usar el `Range.Delete` Método para eliminar texto de cada sección.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

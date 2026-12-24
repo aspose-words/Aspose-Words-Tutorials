@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中新增雙向標記
 
 ## 介紹
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.AddBidiMarks.txt", saveOptions);
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更多資訊？
 您可以透過以下方式了解有關 Aspose.Words for .NET 的更多信息 [Aspose 文檔](https://reference.aspose.com/words/net/) 並訪問 [支援論壇](https://forum.aspose.com/c/words/8) 以獲得更多幫助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

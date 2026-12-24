@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書のブックマークにアクセスする
 
 ## 導入
@@ -139,15 +133,3 @@ Word 文書内のブックマークは、すぐにアクセスしたり参照し
 
 ### Aspose.Words for .NET は .NET Core と互換性がありますか?
 はい、Aspose.Words for .NET は .NET Core と互換性があります。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

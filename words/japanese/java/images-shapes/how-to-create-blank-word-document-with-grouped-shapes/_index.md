@@ -32,10 +32,6 @@ title: グループ化された図形を含む空白のWord文書の作成方法
 url: /ja/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空白の Word ドキュメントをグループ化されたシェイプで作成する方法
 
 カスタムグラフィックを含む **blank Word document** を作成する必要がある場合、このガイドではその手順を正確に示します。Aspose.Words for .NET を使用して **insert rectangle shape**、**group multiple shapes**、および **add shapes to group** を学びます。
@@ -213,8 +209,3 @@ namespace GroupShapeDemo
 
 - [Aspose.Words for .NET を使用した Word ドキュメントへのシェイプ挿入](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words for .NET を使用した Word ドキュメントでのグループシェイプ作成](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

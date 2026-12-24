@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak renderować strony dokumentu jako miniatury za pomocą Aspose.Words dla Java
 
 ## Wstęp
@@ -215,13 +208,3 @@ A3: Tak, poprzez ustawienie wskazówek dotyczących renderowania, takich jak wyg
 
 **P4: Jakie są najczęstsze problemy występujące podczas renderowania dokumentów?**
 A4: Typowe problemy obejmują nieprawidłowe ścieżki dokumentów, niewystarczające uprawnienia lub ograniczenia pamięci. Upewnij się, że Twoje środowisko jest poprawnie skonfigurowane, aby zapewnić optymalną wydajność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

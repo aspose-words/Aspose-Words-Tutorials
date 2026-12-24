@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รวมเอกสาร Word
 
 ## การแนะนำ
@@ -120,14 +114,3 @@ Aspose.Words มีโหมดการผสานรูปแบบต่า�
 ### ฉันสามารถรวมรูปแบบไฟล์อื่นด้วย Aspose.Words สำหรับ .NET ได้หรือไม่
 
 ใช่ Aspose.Words รองรับการรวมไฟล์รูปแบบต่างๆ รวมถึง DOCX, PDF และ HTML
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

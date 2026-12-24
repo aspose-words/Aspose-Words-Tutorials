@@ -55,10 +55,6 @@ title: บันทึกเอกสารเป็น DOCX – แปลง Ma
 url: /th/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น DOCX – แปลง Markdown เป็น Word ด้วย Java
 
 เคยสงสัยไหมว่า **บันทึกเอกสารเป็น DOCX** อย่างไรเมื่อแหล่งข้อมูลของคุณอยู่ในไฟล์ Markdown? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องสร้างรายงาน Word จากเนื้อหา `.md` ที่เบา ในคู่มือนี้เราจะพาคุณผ่านโซลูชันแบบครบวงจรที่ไม่เพียงแต่ **บันทึกเอกสารเป็น docx** แต่ยังแสดงวิธีที่ดีที่สุดในการ **แปลง markdown เป็น docx** ด้วย Java และไลบรารี Aspose.Words
@@ -221,8 +217,3 @@ for (File mdFile : folder.listFiles((dir, name) -> name.endsWith(".md"))) {
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

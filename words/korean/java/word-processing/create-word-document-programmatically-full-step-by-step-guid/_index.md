@@ -61,10 +61,6 @@ title: 프로그래밍으로 워드 문서 만들기 – 전체 단계별 가이
 url: /ko/java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서를 프로그래밍 방식으로 생성하기 – 전체 단계별 가이드
 
 프로그램matically Word 문서를 **Word 문서를 프로그래밍 방식으로 생성**해야 할 때가 있었지만 어디서 시작해야 할지 몰랐나요? 당신만 그런 것이 아닙니다—대부분의 개발자는 Office 파일을 자동화하려고 할 때 같은 장벽에 부딪힙니다. 좋은 소식은? 몇 줄의 C# 코드와 적절한 라이브러리만 있으면 .docx 파일을 만들고, 콘텐츠 컨트롤을 삽입한 뒤 디스크의 아무 폴더에든 저장할 수 있습니다.
@@ -252,8 +248,3 @@ Microsoft Word에서 생성된 파일을 열어보세요. “Comment”라는 �
 - [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words를 사용해 표가 있는 Word 문서 만들기](/words/english/net/add-content-using-document-builder/build-table/)
 - [.NET에서 목차가 있는 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

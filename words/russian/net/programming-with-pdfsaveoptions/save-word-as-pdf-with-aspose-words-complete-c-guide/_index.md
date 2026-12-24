@@ -25,10 +25,6 @@ title: Сохранение Word в PDF с помощью Aspose Words – П
 url: /ru/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Word в PDF с помощью Aspose Words – Полное руководство на C#
 
 Когда‑нибудь задумывались, как **сохранить Word в PDF** без потери точности макета? Возможно, вы пробовали несколько бесплатных конвертеров и получали изображения в неправильных местах или сломанные таблицы. Такое разочарование встречается слишком часто, особенно при работе с плавающими объектами, которые любят «перепрыгивать».
@@ -199,8 +195,3 @@ A: Да. Используйте `PdfSaveOptions.EmbeddedFiles.Add(new EmbeddedFi
 Не стесняйтесь менять код, добавлять собственное логирование или интегрировать его в веб‑API. Возможности безграничны, когда у вас есть надёжная база для задач *convert word document pdf*.
 
 Удачной разработки, и пусть ваши PDF всегда отображаются точно так, как вы ожидаете!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

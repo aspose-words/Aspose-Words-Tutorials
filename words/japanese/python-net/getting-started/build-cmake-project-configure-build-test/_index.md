@@ -27,10 +27,6 @@ title: CMakeプロジェクトのビルド：設定、ビルド、テスト
 url: /ja/python/getting-started/build-cmake-project-configure-build-test/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CMake プロジェクトをビルド: 設定、ビルド、テスト
 
 StackOverflow を何時間も探さずに **CMake プロジェクトをビルド** する方法を考えたことはありませんか？ あなただけではありません。ほとんどの開発者は、シンプルな `CMakeLists.txt` から再現可能なビルドパイプラインへ移行しようとすると同じ壁にぶつかります。
@@ -158,8 +154,3 @@ Happy building, and may your CMake builds always be reproducible!
 以下のチュートリアルは、本ガイドで示したテクニックを応用できる関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API 機能の習得や代替実装アプローチの探求に役立ちます。
 
 - [How to Display Aspose.Words Version in Python and .NET&#58; A Step-by-Step Guide](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

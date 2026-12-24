@@ -55,10 +55,6 @@ title: Καταχώρηση κλήσης προειδοποίησης σε Java 
 url: /el/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καταχώρηση warning callback σε Java – Παρακολούθηση ελλιπών γραμματοσειρών
 
 Έχετε αναρωτηθεί ποτέ πώς να **παρακολουθήσετε ελλιπείς γραμματοσειρές** κατά τη φόρτωση ενός εγγράφου Word με το Aspose.Words for Java; Ίσως έχετε δει εκείνες τις σιωπηλές αντικαταστάσεις γραμματοσειρών και σκεφτείτε, “Τι συνέβη στη διάταξή μου?” Τα καλά νέα είναι ότι δεν χρειάζεται να μαντεύετε. Με **καταχώρηση ενός warning callback**, μπορείτε να συλλάβετε κάθε γεγονός αντικατάστασης γραμματοσειράς τη στιγμή που διαβάζεται το έγγραφο, και μπορείτε επίσης να **προσαρμόσετε τη φόρτωση του εγγράφου** ώστε να ταιριάζει στη διαδικασία σας.
@@ -252,8 +248,3 @@ Document saved successfully.
 - [Callback Προειδοποίησης Σε Έγγραφο Word](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Προσαρμογή Χρωμάτων Θέματος & Γραμματοσειρών στο Aspose.Words Java: Ένας Πλήρης Οδηγός](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Παρακολούθηση Αλλαγών σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words Java: Ένας Πλήρης Οδηγός για Αναθεωρήσεις Εγγράφων](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

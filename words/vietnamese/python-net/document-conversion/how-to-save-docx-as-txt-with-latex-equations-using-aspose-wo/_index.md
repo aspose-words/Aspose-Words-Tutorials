@@ -64,10 +64,6 @@ title: Cách lưu file docx thành txt với các phương trình LaTeX bằng A
 url: /vi/python/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu docx thành txt với các phương trình LaTeX bằng Aspose.Words
 
 Nếu bạn cần **lưu docx thành txt** trong khi giữ nguyên các công thức toán học dưới dạng LaTeX, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong Python. Bạn sẽ thấy một script hoàn chỉnh, có thể chạy được, tải một tài liệu Word, cấu hình các tùy chọn xuất, và ghi một tệp văn bản thuần túy mà các phương trình được hiển thị dưới cú pháp LaTeX.
@@ -253,8 +249,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Chuyển đổi docx sang txt với các phương trình LaTeX – Hướng dẫn Aspose.Words](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
 - [Cách Chuyển Đổi Phương Trình trong Word sang LaTeX – Lưu dưới dạng TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

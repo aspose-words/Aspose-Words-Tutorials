@@ -31,10 +31,6 @@ title: Как восстановить DOCX и преобразовать его
 url: /ru/python/document-conversion/how-to-recover-docx-and-convert-it-to-markdown-and-pdf-compl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как восстановить DOCX и преобразовать его в Markdown и PDF – Полное руководство по Python
 
 Когда‑нибудь задавались вопросом **как восстановить docx** файлы, которые отказываются открываться в Word? Возможно, вы получили повреждённый отчёт от клиента, или ночная пакетная задача создала полуполный документ. В такие моменты вам нужен не просто «повторить попытку» — вам нужен надёжный способ извлечь хорошие части, подправить внешний вид и затем доставить результат в форматах, которые действительно используют ваши заинтересованные стороны.
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 ## Что стоит изучить дальше?
 
 - [Сохранить docx как pdf с Aspose.Words – полное руководство C#](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

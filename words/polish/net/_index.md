@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words dla .NET Visual Tutorials
  
 Aspose.Words for .NET oferuje obszerną bibliotekę samouczków wizualnych zaprojektowanych, aby pomóc deweloperom w maksymalnym wykorzystaniu manipulacji dokumentami w ich aplikacjach .NET. Niezależnie od tego, czy dopiero zaczynasz korzystać z Aspose, czy chcesz poprawić swoje umiejętności, te samouczki krok po kroku obejmują różne tematy, od tworzenia i edytowania dokumentów Word po konwertowanie ich do innych formatów. Przewodniki wizualne ułatwiają zrozumienie złożonych procesów, dzieląc je na proste, łatwe do wykonania kroki. Dzięki każdemu samouczkowi zdobędziesz wiedzę potrzebną do efektywnego wdrożenia zarządzania dokumentami w swoich projektach.
  
 Samouczki wizualne Aspose.Words for .NET obejmują szeroki zakres przypadków użycia, takich jak wstawianie obrazów, tabel, pól formularzy i stosowanie licencji z różnych źródeł. Dzięki tym samouczkom szybko nauczysz się, jak automatyzować zadania związane z dokumentami Word i bezproblemowo integrować je z aplikacjami. Każdy samouczek ma na celu zapewnienie praktycznej nauki, zapewniając, że nie tylko zrozumiesz teorię, ale także zdobędziesz praktyczne doświadczenie. Dzięki przejrzystym instrukcjom i demonstracjom wizualnym te samouczki są nieocenionym zasobem dla programistów, którzy chcą udoskonalić swoje możliwości przetwarzania dokumentów.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Dodawanie zawartości za pomocą narzędzia Document Builder w Aspose.Words dla platformy .NET ](./add-content-using-document-builder/)
 Dowiedz się, jak programowo wstawiać tekst, tabele, obrazy i inne elementy do dokumentów programu Word, korzystając z klasy Document Builder.
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="Utwórz dokument Word z tabelą za pomocą Aspose.Words" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="Utwórz wielostronicowy dokument Word za pomocą Aspose.Words" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title="Utwórz dokument Word z obrazem pływającym w .NET" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title="Utwórz dokument Word z linią poziomą w .NET" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="Wstaw obraz w tekście do dokumentu Word" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title="Utwórz dokument Word za pomocą Aspose.Words dla .NET" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title="Utwórz dokument Word ze spisem treści w .NET" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Praca ze stylami i formatowaniem tabel w Aspose.Words dla .NET](./working-with-table-styles-and-formatting/)
 Dowiedz się, jak tworzyć, formatować i dostosowywać tabele w dokumentach programu Word, m.in. jak ustawiać obramowania, style i odstępy komórek.
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="Zastosuj obramowanie konturowe do tabeli w programie Word" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="Zastosuj formatowanie wierszy w dokumentach Word" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title="Modyfikowanie obramowań tabeli w programie Word dla platformy .NET" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="Tworzenie stylizowanych tabel w programie Word za pomocą Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="Utwórz komórkę tabeli Word z wypełnieniem w Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title="Utwórz tabelę stylów w dokumencie Word dla .NET" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="Utwórz dokument Word z obramowaniem i cieniowaniem tabeli" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="Tworzenie i formatowanie tabeli w dokumencie Word" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="Utwórz sformatowaną tabelę w programie Word za pomocą Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="Dodaj tytuł i opis do tabeli w programie Word" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Formatowanie dokumentów za pomocą Aspose.Words dla .NET](./document-styling/)
 Dowiedz się, jak stosować różne opcje formatowania do akapitów, list i elementów dokumentu, aby poprawić atrakcyjność wizualną plików programu Word.
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="Zastosuj obramowanie i cieniowanie do akapitu w Aspose.Words" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="Tworzenie i stylizowanie dokumentu Word w Aspose.Words" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="Tworzenie list wielopoziomowych w programie Word za pomocą Aspose.Words" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="Formatuj akapity" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Praca z wykresami w Aspose.Words dla .NET](./working-with-charts/)
 Naucz się wstawiać i dostosowywać różne typy wykresów, takie jak wykresy słupkowe, liniowe i punktowe, w dokumentach programu Word.
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="Utwórz dokument z wykresami" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="Utwórz wykres liniowy w programie Word" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="Wstaw wykres obszarowy do dokumentu Word" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="Wstawianie wykresu bąbelkowego w programie Word" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="Wstaw wykres kolumnowy w programie Word" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="Utwórz wykres punktowy słów" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="Wstawianie prostego wykresu kolumnowego w programie Word" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Praca z czcionkami w Aspose.Words dla .NET](./font-styling/)
 Poznaj funkcje związane z czcionkami, takie jak style czcionek, odstępy między wierszami, znaki podkreślenia i inne ustawienia typograficzne w dokumentach programu Word.
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="Utwórz formatowanie czcionki w programie Word" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="Uzyskaj odstęp między wierszami czcionki w dokumencie Word" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="Ustaw znak podkreślenia w dokumencie Word" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Praca z polami formularzy w Aspose.Words dla .NET](./working-with-form-fields/)
 Dowiedz się, jak wstawiać i zarządzać polami formularzy, takimi jak pola wprowadzania tekstu, listy rozwijane i pola wyboru, w dokumentach programu Word.
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="Wstaw pole formularza Combo Box do dokumentu Word" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Praca z nagłówkami i stopkami w Aspose.Words dla .NET](./header-footer-formatting/)
 Dowiedz się, jak tworzyć i modyfikować nagłówki i stopki, m.in. dodawać obrazy, numery stron i tekst.
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="Utwórz dokument Word z nagłówkiem i stopką" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="Wstawianie obrazu do nagłówka dokumentu Word" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Praca z sekcjami w Aspose.Words dla .NET](./document-sections/)
 Dowiedz się, jak podzielić dokumenty na sekcje, stosując różne nagłówki, stopki i style formatowania.
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="Dodaj nową sekcję do dokumentu Word" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="Dołączanie i dodawanie treści na początku dokumentów programu Word" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Praca z kształtami w Aspose.Words dla .NET](./working-with-shapes/)
 Dowiedz się, jak wstawiać i modyfikować różne kształty, w tym kształty zgrupowane i wstępnie zdefiniowane rysunki, w dokumentach programu Word.
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="Utwórz kształt grupy w dokumencie Word" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="Wstawianie kształtów w dokumentach Word" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Praca ze znakiem wodnym w Aspose.Words dla .NET](./working-with-watermark)
 Dowiedz się, jak dodawać znaki wodne (tekstowe i graficzne) do dokumentów Word w celu wzmocnienia marki lub zapewnienia bezpieczeństwa.
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="Dodaj znak wodny w dokumencie Word" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Samouczki
 | Tytuł | Opis |
@@ -233,13 +104,3 @@ Dowiedz się, jak dodawać znaki wodne (tekstowe i graficzne) do dokumentów Wor
 | [Przetwarzanie słów z opcjami Txtsaveoptions](./programming-with-txtsaveoptions/) | Dowiedz się, jak programować z opcjami zapisywania plików tekstowych w Aspose.Words dla .NET. Dowiedz się, jak określić kodowanie, sformatować tekst, zarządzać podziałami wierszy i nie tylko, korzystając z samouczków krok po kroku i przykładowego kodu w języku C#. |  
 | [Podstawowe konwersje](./basic-conversions/) | Poznaj podstawowe konwersje z Aspose.Words dla .NET. Łatwo konwertuj dokumenty Word do innych formatów, takich jak PDF, HTML, RTF i inne. |  
 | [Przetwarzanie tekstu z formatem pliku](./programming-with-fileformat/) | Dowiedz się, jak pracować z formatami plików w Aspose.Words dla .NET. Samouczki przeprowadzą Cię przez różne funkcje, takie jak wykrywanie formatu pliku, konwersja między formatami. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiuj zakładkę do tekstu w dokumencie Word
 
 ## Wstęp
@@ -130,14 +124,3 @@ Nie ma konkretnego limitu, ale wydajność może się różnić w przypadku bard
 
 ### Czy mogę kopiować tekst pomiędzy różnymi formatami dokumentów Word?
 Tak, Aspose.Words obsługuje różne formaty Worda, a opisana metoda działa w przypadku wszystkich tych formatów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

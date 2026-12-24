@@ -48,10 +48,6 @@ title: 如何在 Java 中將 DOCX 轉換為 PDF – shape export guide
 url: /zh-hant/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 DOCX 轉換為 PDF – 形狀匯出指南
 
 如果你想了解 **how to convert DOCX to PDF in Java** 同時保留浮動圖片或文字方塊，恭喜你來對地方了。在許多專案——例如自動化報告產生器或批次處理管線——保留 Word 文件的精確版面是絕對不能妥協的。
@@ -227,11 +223,6 @@ A: 啟用 `pdfOptions.setMemoryOptimization(true)`，並考慮串流輸出，以
 **測試環境：** Aspose.Words for Java 23.12  
 **作者：** Aspose  
 
-
-
-
-
-
 ```java
 LoadOptions loadOptions = new LoadOptions();
 loadOptions.setPassword("mySecret");
@@ -247,11 +238,3 @@ pdfOptions.setRasterizeTransformedElements(false);
 - [在 Java 中逐步將 Docx 轉換為 Pdf 教學](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
 - [使用 Java 完整逐步教學：將 Docx 儲存為 Pdf](/words/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [使用 Aspose.Words 在 Java 中將 DOCX 轉換為 PDF – 文件轉換應用](/words/java/document-converting/using-document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

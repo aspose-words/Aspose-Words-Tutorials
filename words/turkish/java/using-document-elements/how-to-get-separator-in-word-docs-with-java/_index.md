@@ -55,10 +55,6 @@ title: Java ile Word belgelerinde ayırıcıyı nasıl alabilirsiniz
 url: /tr/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Word belgelerinde ayırıcıyı nasıl alırsınız
 
 Bir Word dosyasından **ayırıcıyı nasıl alacağınızı** öğrenmeniz gerekiyorsa, bu rehber Java'da tam adımları gösterir. **Word belgesini yüklemeyi**, ilk dipnotu bulmayı, ayırıcı karakterini almayı ve **dipnot ayırıcıyı konsolda görüntülemeyi** öğreneceksiniz.
@@ -298,8 +294,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.Words Java ile Word Belgelerini Yükleme: Kapsamlı Rehber](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose.Words for Java kullanarak Word belgelerinden altbilgileri kaldırma](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words for Java ile Word'ü PDF'ye Dönüştürme](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

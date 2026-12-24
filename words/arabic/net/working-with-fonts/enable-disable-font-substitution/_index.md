@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين تعطيل استبدال الخط
 
 ## مقدمة
@@ -122,14 +116,3 @@ doc.Save(dataDir + "WorkingWithFonts.EnableDisableFontSubstitution.pdf");
 ### هل يمكنني استخدام هذه الطريقة لتنسيقات المستندات الأخرى بالإضافة إلى DOCX؟
 
 بالتأكيد! يدعم Aspose.Words تنسيقات متعددة، ويمكنك تطبيق إعدادات الخط هذه على أي تنسيق مدعوم.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

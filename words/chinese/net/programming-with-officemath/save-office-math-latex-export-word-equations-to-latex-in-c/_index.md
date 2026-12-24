@@ -22,10 +22,6 @@ title: 保存 Office Math LaTeX – 在 C# 中将 Word 方程导出为 LaTeX
 url: /zh/net/programming-with-officemath/save-office-math-latex-export-word-equations-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save office math latex – Export Word equations to LaTeX with Aspose.Words
 
 是否曾经需要从 `.docx` 文件中 **save office math latex**，却不知从何入手？你并不孤单，好消息是解决方案相当直接。在本指南中，我们将逐步演示如何使用 Aspose.Words for .NET 导出 Word 方程的 LaTeX（甚至是 MathML），并展示如何 **save word plain text** 与数学公式一起保存。
@@ -214,8 +210,3 @@ class Program
 
 - **Performance concerns for huge documents?**  
   库会流式写入输出，内存占用保持在合理范围。不过
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

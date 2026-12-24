@@ -58,10 +58,6 @@ title: Πώς να δημιουργήσετε κουμπί εντολής Active
 url: /el/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κουμπί εντολής ActiveX σε Java
 
 Αν χρειάζεστε να **δημιουργήσετε κουμπί εντολής ActiveX** σε ένα έγγραφο Word χρησιμοποιώντας Java, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που **προσθέτει προγραμματιστικά ένα κουμπί εντολής**, το τοποθετεί με `setLeft` και `setTop`, και αποθηκεύει το αποτέλεσμα ως αρχείο `.docx`.
@@ -230,8 +226,3 @@ public class ActiveXButtonDemo {
 - [Ενσωμάτωση αντικειμένων OLE και ελέγχων ActiveX σε έγγραφα Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Δημιουργία σχήματος ορθογωνίου στο Word με Java – Πλήρης Οδηγός](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

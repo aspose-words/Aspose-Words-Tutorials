@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinált lista űrlapmező beszúrása Word-dokumentumba
 
 ## Bevezetés
@@ -127,14 +121,3 @@ Igen, az Aspose.Words különféle űrlapmezőket támogat, például szövegdob
 
 ### Hol találok további dokumentációt?  
 Részletes dokumentációt találhat a [Aspose.Words dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

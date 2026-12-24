@@ -25,10 +25,6 @@ title: Ringkas Dokumen Word dengan LLM Lokal – Panduan C# Langkah demi Langkah
 url: /id/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ringkas Dokumen Word dengan LLM Lokal – Tutorial Lengkap C#
 
 Pernah perlu **meringkas dokumen word** secara otomatis tetapi organisasi Anda menolak mengirim data ke cloud? Anda tidak sendirian. Di banyak lingkungan yang diatur, satu‑satunya cara aman adalah **menjalankan LLM secara lokal** dan membiarkannya melakukan pekerjaan berat di‑premises. Tutorial ini menunjukkan secara tepat cara **menghubungkan ke llm lokal**, memasukkan file Word ke Aspose.Words, dan **menghasilkan ringkasan dokumen** dalam beberapa baris C#.
@@ -222,8 +218,3 @@ Anda kini tahu cara **meringkas konten dokumen word** dengan **menghubungkan ke 
 Langkah selanjutnya? Coba ganti pemanggilan `Summarize` dengan `ExtractKeyPhrases` atau `TranslateDocument`—keduanya tersedia di `DocumentAI`. Anda juga dapat bereksperimen dengan LLM berbeda (misalnya `phi‑3`, `gemma‑2b`) untuk membandingkan kualitas dan latensi. Polanya tetap sama: muat, hubungkan, panggil, dan konsumsi.
 
 Selamat coding, dan jangan ragu berbagi pengalaman atau mengajukan pertanyaan lanjutan di kolom komentar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

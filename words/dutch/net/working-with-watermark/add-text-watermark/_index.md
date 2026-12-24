@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een tekstwatermerk toe aan een Word-document met Aspose.Words
 Het toevoegen van een tekstwatermerk aan een Word-document is een eenvoudig proces met Aspose.Words voor .NET. Deze tutorial laat zien hoe u een aanpasbaar tekstwatermerk aan uw document kunt toevoegen. Met functies zoals lettertype, grootte, kleur, lay-out en transparantie kunt u het watermerk precies aan uw wensen aanpassen. Of het nu gaat om branding, vertrouwelijkheid of esthetiek, Aspose.Words maakt het eenvoudig om uw documenten te verfraaien met professionele watermerken.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 1. Download Aspose.Words voor .NET:  
    Download de nieuwste versie van de [Aspose Downloads-pagina](https://releases.aspose.com/words/net/).  
@@ -45,12 +33,3 @@ Het toevoegen van een tekstwatermerk aan een Word-document is een eenvoudig proc
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

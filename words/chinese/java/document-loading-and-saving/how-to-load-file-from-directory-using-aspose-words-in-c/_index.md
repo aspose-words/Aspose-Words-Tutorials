@@ -30,10 +30,6 @@ title: 如何在 C# 中使用 Aspose.Words 从目录加载文件
 url: /zh/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 在 C# 中从目录加载文件
 
 如果您需要 **从目录加载文件** 进入 Word 处理工作流，Aspose.Words 提供了简便的方法。本指南展示了如何使用 **默认加载选项**、**设置文档编码**，以及 **设置加载选项** 来满足您的特定场景。
@@ -257,8 +253,3 @@ Saved PDF version to "C:\MyDocuments\big5.pdf"
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

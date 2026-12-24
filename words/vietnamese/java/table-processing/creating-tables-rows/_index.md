@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Bảng và Hàng trong Tài liệu
-
 
 ## Giới thiệu
 Tạo bảng và hàng trong tài liệu là một khía cạnh cơ bản của quá trình xử lý tài liệu và Aspose.Words for Java giúp nhiệm vụ này dễ dàng hơn bao giờ hết. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách sử dụng Aspose.Words for Java để tạo bảng và hàng trong tài liệu của bạn. Cho dù bạn đang xây dựng báo cáo, tạo hóa đơn hay tạo bất kỳ tài liệu nào yêu cầu trình bày dữ liệu có cấu trúc, hướng dẫn này sẽ giúp bạn.
@@ -127,14 +120,3 @@ Aspose.Words for Java cho phép bạn lưu tài liệu của mình ở nhiều �
 
 ## Phần kết luận
 Tạo bảng và hàng trong tài liệu bằng Aspose.Words for Java là khả năng mạnh mẽ để tự động hóa tài liệu. Với mã nguồn và hướng dẫn được cung cấp trong hướng dẫn toàn diện này, bạn được trang bị đầy đủ để khai thác tiềm năng của Aspose.Words for Java trong các ứng dụng Java của mình. Cho dù bạn đang tạo báo cáo, tài liệu hay bản trình bày, trình bày dữ liệu có cấu trúc chỉ là một đoạn mã.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

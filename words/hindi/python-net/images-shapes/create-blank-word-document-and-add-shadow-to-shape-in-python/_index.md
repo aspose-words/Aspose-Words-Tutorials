@@ -36,10 +36,6 @@ title: Python में खाली Word दस्तावेज़ बना�
 url: /hi/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में खाली Word दस्तावेज़ बनाएं और आकार में छाया जोड़ें
 
 यदि आपको Aspose.Words for Python के साथ **खाली Word दस्तावेज़ बनाना** है, तो यह गाइड आपको सटीक चरण दिखाता है। आप यह भी जानेंगे कि **एक आकार में छाया कैसे जोड़ें**, **छाया प्रभाव लागू करें**, और **छाया की अपारदर्शिता बदलें** ताकि पेशेवर लुक मिले।
@@ -204,8 +200,3 @@ if __name__ == "__main__":
 - [खाली Word दस्तावेज़ बनाएं और आकार में छाया जोड़ें – पूर्ण Python गाइड](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [Python का उपयोग करके Word आकार में छाया कैसे जोड़ें](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Python के साथ Word में आकार में छाया जोड़ें – पूर्ण गाइड](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

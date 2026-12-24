@@ -5,9 +5,7 @@
 "url": "/nl/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Word-documenten opslaan als PostScript in Python met Aspose.Words
 
 ## Invoering
@@ -165,7 +163,3 @@ Volgende stappen kunnen bestaan uit het verkennen van andere functies van de Asp
 - [Community Ondersteuningsforum](https://forum.aspose.com/c/words/10)
 
 We hopen dat deze handleiding je helpt om documenten efficiënt op te slaan in PostScript-formaat met Aspose.Words voor Python. Veel plezier met coderen!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

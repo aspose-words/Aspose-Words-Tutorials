@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir quebra em documento do Word
 
 ## Introdução
@@ -136,14 +130,3 @@ Sim, o Aspose.Words é compatível com o .NET Core e também com o .NET Framewor
 
 ### Posso automatizar tarefas complexas de documentos com o Aspose.Words?
 Com certeza! O Aspose.Words foi projetado para lidar com tarefas complexas de automação de documentos, tornando-se uma ferramenta poderosa para desenvolvedores.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث عن نص بسيط واستبداله في Word
 
 ## مقدمة
@@ -123,14 +117,3 @@ doc.Save(dataDir + "FindAndReplace.SimpleFindReplace.docx");
 
 ### هل يدعم Aspose.Words ميزات معالجة النصوص الأخرى؟
 نعم، Aspose.Words هي مكتبة قوية تدعم ميزات معالجة النصوص والمستندات المختلفة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

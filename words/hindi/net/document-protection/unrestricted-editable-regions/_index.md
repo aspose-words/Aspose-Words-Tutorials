@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में अप्रतिबंधित संपादन योग्य क्षेत्र
 
 ## परिचय
@@ -140,15 +134,3 @@ Aspose.Words विभिन्न सुरक्षा प्रकारो�
 
 ### मैं Aspose.Words के लिए लाइसेंस कैसे लागू करूं?
 आप किसी फ़ाइल या स्ट्रीम से लाइसेंस लोड करके उसे लागू कर सकते हैं। विस्तृत चरणों के लिए दस्तावेज़ देखें।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

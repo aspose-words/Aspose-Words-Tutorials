@@ -34,10 +34,6 @@ title: Come creare un gruppo di forme docx e aggiungere controlli interattivi in
 url: /it/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un gruppo di forme docx e aggiungere controlli interattivi in C#
 
 Se hai bisogno di **create group shape docx** file programmaticamente, questa guida ti mostra esattamente come fare. Vedrai anche come **insert ActiveX command button** controlli e **load Markdown into a Word document** senza perdere la formattazione del sottolineato. Alla fine del tutorial avrai un file `.docx` completamente funzionante che combina grafica vettoriale, elementi UI interattivi e contenuti basati su markdown.
@@ -298,8 +294,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Crea Group Shape in documento Word usando Aspose.Words per .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Crea markdown da Word – Guida completa C#](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,23 +56,11 @@ og_description: Przewodnik krok po kroku, jak usunąć serię danych z wykresu W
 og_image_alt: Poradnik pokazujący, jak usunąć określoną serię danych z wykresu kolumnowego w dokumencie Word przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie serii wykresu z dokumentu Word przy użyciu Aspose.Words
 Ten samouczek pokazuje, jak utworzyć dokument Word, dodać wykres kolumnowy przy użyciu DocumentBuilder, a następnie usunąć określoną serię danych z tego wykresu metodą ChartSeriesCollection.RemoveAt. Po zakończeniu będziesz mieć zapisany dokument z usuniętą niechcianą serią, co daje precyzyjną kontrolę nad zawartością wykresu bezpośrednio z kodu .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -112,12 +100,3 @@ A: Kod działa dla każdego typu wykresu, który obsługuje kolekcję `Series`; 
 
 **Q: Jeśli usunę jedyną serię w wykresie, czy wykres nadal zostanie poprawnie zapisany?**  
 A: Wykres bez serii jest nadal prawidłowym obiektem `Shape` i zostanie zapisany, ale w wynikowym dokumencie będzie wyglądał na pusty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

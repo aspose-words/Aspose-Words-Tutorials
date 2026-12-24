@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Pemformatan Bersyarat
 
 ## Perkenalan
@@ -128,14 +122,3 @@ Sementara tutorial ini berfokus pada tabel, Aspose.Words untuk .NET menawarkan o
 
 ### Bisakah saya mengotomatiskan pemformatan bersyarat untuk dokumen besar?
 Ya, Anda dapat mengotomatiskan proses menggunakan loop dan kondisi dalam kode Anda, membuatnya efisien untuk dokumen besar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

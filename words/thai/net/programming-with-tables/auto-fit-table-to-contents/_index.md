@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับตารางให้พอดีกับเนื้อหาโดยอัตโนมัติ
 
 ## การแนะนำ
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTables.AutoFitTableToContents.docx");
 
 ### ฉันจะรู้ได้อย่างไรว่าการปรับอัตโนมัติสำเร็จหรือไม่
 เปิดเอกสารที่บันทึกไว้และตรวจสอบเค้าโครงตาราง ควรปรับเปลี่ยนตามเนื้อหา
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

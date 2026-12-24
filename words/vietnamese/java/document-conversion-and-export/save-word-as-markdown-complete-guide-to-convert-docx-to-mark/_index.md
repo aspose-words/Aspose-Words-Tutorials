@@ -64,10 +64,6 @@ title: Lưu Word dưới dạng Markdown – Hướng dẫn toàn diện chuyể
 url: /vi/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng Markdown – Hướng Dẫn Đầy Đủ để Chuyển DOCX sang Markdown
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save Word as markdown** mà không phải rối bời không? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần lấy một tệp .docx — có thể là một bản đặc tả kỹ thuật hoặc một bản tóm tắt marketing — và chuyển nó thành markdown sạch sẽ cho các trang tĩnh, quy trình tài liệu, hoặc blog được kiểm soát phiên bản. Tin tốt? Chỉ với vài dòng Java và Aspose.Words, bạn có thể **convert docx to markdown**, kiểm soát chất lượng hình ảnh, và giữ cho các phương trình của bạn luôn sắc nét.
@@ -258,8 +254,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Lưu Hình Ảnh Word – Chuyển Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Chuyển Word sang Markdown trong C# – Hướng Dẫn Đầy Đủ với Trích Xuất Hình Ảnh](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [lưu docx thành markdown – Hướng Dẫn Đầy Đủ C# với Trích Xuất Hình Ảnh](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

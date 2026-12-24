@@ -32,10 +32,6 @@ title: Vytvořit složku Assets pro převod Wordu na Markdown
 url: /cs/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření složky assets pro převod Wordu na Markdown
 
 Už jste někdy potřebovali **vytvořit složku assets**, když **převádíte Word na Markdown**? Pokud vytahujete obrázky z DOCX, správné nastavení této složky je prvním krokem k plynulému převodu.  
@@ -228,13 +224,7 @@ Jste připraveni na další krok? Zkuste přizpůsobit callback tak, aby přejme
 
 Pokud narazíte na problémy nebo máte nápady na vylepšení, zanechte komentář níže
 
-
 ## Související tutoriály
 
 - [Uložit obrázky z Wordu – Převod Wordu na Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Převod Wordu na Markdown v C# – Kompletní průvodce s extrakcí obrázků](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: إخفاء الصورة في Word – دليل Java خطوة بخطوة �
 url: /ar/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء الصورة في Word – دليل Java خطوة بخطوة باستخدام Aspose
 
 إذا كنت بحاجة إلى **إخفاء الصورة في Word** برمجياً، يوضح هذا الدليل الحل الكامل. سترى كيف يتم تحديد موقع صورة، تطبيق علامة الإخفاء، وكتابة الملف المحدث مرة أخرى إلى القرص.
@@ -173,8 +169,3 @@ public class HidePictureExample {
 - [إخفاء محور المخطط في مستند Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [إظهار/إخفاء المحتوى المعلم في مستند Word](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [إدراج صورة مدمجة في مستند Word باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

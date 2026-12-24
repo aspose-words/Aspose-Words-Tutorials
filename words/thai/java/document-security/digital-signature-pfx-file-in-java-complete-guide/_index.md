@@ -33,10 +33,6 @@ title: ไฟล์ PFX ลายเซ็นดิจิทัลใน Java �
 url: /th/java/document-security/digital-signature-pfx-file-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digital Signature PFX File in Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะใช้ **digital signature pfx file** เพื่อเซ็นเอกสารใน Java อย่างไร? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคเดียวกันเมื่อจำเป็นต้องทำลายลายเซ็นที่มีผลผูกพันทางกฎหมายโดยไม่ใช้บริการของบุคคลที่สาม ข่าวดีคือ? มันจริง ๆ แล้วค่อนข้างตรงไปตรงมาถ้าคุณมีขั้นตอนที่ถูกต้องและโค้ดเล็กน้อย
@@ -259,8 +255,3 @@ MEUCIQDa1b... (truncated for brevity)
 - [Add Digital Signature to PDF using Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Aspose Words Java Digital Signature Management](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

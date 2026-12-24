@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gunakan Folder Temp Dalam Dokumen Word
 
 ## Perkenalan
@@ -86,14 +80,3 @@ Ya, ini dapat meningkatkan kinerja secara signifikan dengan memindahkan sebagian
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words untuk .NET?
 Anda dapat merujuk ke [dokumentasi](https://reference.aspose.com/words/net/) untuk rincian dan contoh lebih lanjut.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

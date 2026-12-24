@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kustomisasi Seri Bagan Tunggal Dalam Bagan
 
 ## Perkenalan
@@ -130,14 +124,3 @@ Tentu saja! Aspose.Words mendukung berbagai jenis bagan seperti bagan batang, pa
 
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut?
 Lihat di sini [dokumentasi](https://reference.aspose.com/words/net/) untuk panduan dan contoh yang lebih rinci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

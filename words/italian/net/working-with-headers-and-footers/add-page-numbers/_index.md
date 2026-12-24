@@ -64,23 +64,11 @@ og_description: Codice passo‑paso per aggiungere numeri di pagina in tempo rea
 og_image_alt: Guida che mostra come aggiungere numeri di pagina automatici al piè di pagina di un documento Word usando Aspose.Words per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi numeri di pagina al piè di pagina di un documento Word usando Aspose.Words per .NET
 Questo tutorial mostra come utilizzare Aspose.Words Document e DocumentBuilder per inserire numeri di pagina aggiornati automaticamente nel piè di pagina primario di un documento Word. Aggiungendo i numeri di pagina programmaticamente, garantisci una paginazione coerente in tutto il file senza modifiche manuali. Il codice di esempio è pronto per essere eseguito in un ambiente .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: `InsertField` accetta il codice del campo e un risultato opzionale; passare `
 
 **Q: Posso inserire gli stessi campi "Page X of Y" nell'intestazione invece che nel piè di pagina?**  
 A: Sì—sostituisci `HeaderFooterType.FooterPrimary` con `HeaderFooterType.HeaderPrimary` (o un altro tipo di intestazione) prima di inserire i campi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

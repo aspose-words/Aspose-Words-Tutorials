@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 PDF 文件中的自訂屬性
 
 ## 介紹
@@ -95,15 +89,3 @@ Aspose.Words for .NET 支援匯出為各種格式，包括 DOCX、HTML、EPUB �
 
 ### 如果遇到問題，我可以在哪裡獲得支援？
 如需支持，您可以訪問 [Aspose.Words 支援論壇](https://forum.aspose.com/c/words/8) 尋求幫助。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

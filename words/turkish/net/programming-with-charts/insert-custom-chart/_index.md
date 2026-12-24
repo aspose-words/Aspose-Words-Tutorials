@@ -70,23 +70,11 @@ og_description: Bir grafiğin varsayılan verilerini kendi dizinizle değiştiri
 og_image_alt: Aspose.Words for .NET kullanılarak oluşturulan özel bir column chart içeren Word belgesinin ekran görüntüsü.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Word belgesine Custom Column Chart ekleyin.
 Bu öğreticide, bir Word belgesi oluşturma, bir column chart ekleme, varsayılan verileri temizleme ve grafiği iki boyutlu bir diziden özel değerlerle doldurma—her satırı bir seriye, her sütunu bir kategoriye eşleştirerek—adım adım gösterilmektedir. Dosyayı kaydetmeden önce bir grafik başlığı eklemeyi de göreceksiniz. Word dosyanızda doğrudan tam özelleştirilmiş bir grafik üretmek için adımları izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: `InsertChart` tarafından döndürülen `Shape` nesnesinin `Width` ve `Height
 
 **Q: Grafiğin her sütununda veri etiketlerini hızlıca göstermek mümkün mü?**  
 A: Her seriyi ekledikten sonra `chartObj.Series[i].HasDataLabel = true;` ayarlayın veya `chartObj.Series` üzerinde döngü yaparak `HasDataLabel` özelliğini etkinleştirip değerleri grafikte gösterin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

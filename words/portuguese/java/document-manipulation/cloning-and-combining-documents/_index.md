@@ -9,12 +9,6 @@ url: /pt/java/document-manipulation/cloning-and-combining-documents/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combinar vários arquivos Word com Aspose.Words para Java
 
 ## Introdução à clonagem e combinação de documentos no Aspose.Words para Java
@@ -143,11 +137,3 @@ Combinar vários arquivos Word com Aspose.Words para Java é simples uma vez que
 **Última atualização:** 2026-01-01  
 **Testado com:** Aspose.Words for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

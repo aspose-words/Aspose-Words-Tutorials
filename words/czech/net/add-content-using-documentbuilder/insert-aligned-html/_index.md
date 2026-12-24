@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení zarovnaného HTML do dokumentu Word pomocí Aspose.Words pro .NET
 Tento tutoriál ukazuje, jak použít DocumentBuilder z Aspose.Words pro .NET k vložení HTML značek do dokumentu Word a řízení jejich zarovnání. Uvidíte, jak vložit HTML, nastavit zarovnání odstavce (vlevo, na střed nebo vpravo) a poté uložit výsledný dokument. Příklad je ideální pro vývojáře, kteří potřebují zachovat formátování ve stylu webu při programovém generování souborů Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Nepodporované tagy jsou ignorovány a jejich vnitřní text je vložen jako 
 
 **Q: Musím před uložením dokumentu zavřít DocumentBuilder?**  
 A: Explicitní zavření není potřeba; po vložení HTML můžete přímo zavolat doc.Save s požadovaným názvem souboru a formátem a prostředky builderu jsou uvolněny automaticky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

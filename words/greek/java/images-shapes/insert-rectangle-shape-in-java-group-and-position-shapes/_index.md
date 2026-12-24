@@ -37,10 +37,6 @@ title: Εισαγωγή σχήματος ορθογωνίου στη Java – Ο
 url: /el/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή Σχήματος Ορθογωνίου σε Java – Ομαδοποίηση και Τοποθέτηση Σχημάτων
 
 Έχετε ποτέ χρειαστεί να **εισάγετε σχήμα ορθογωνίου** σε ένα έγγραφο Word ενώ γράφετε κώδικα Java; Δεν είστε μόνοι—προγραμματιστές που δημιουργούν αναφορές, τιμολόγια ή προσαρμοσμένα πρότυπα συναντούν αυτό το πρόβλημα συνεχώς. Τα καλά νέα είναι ότι με μερικές γραμμές κώδικα Aspose.Words for Java μπορείτε να **εισάγετε σχήμα ορθογωνίου**, **ορίσετε το μέγεθος του σχήματος**, **τοποθετήσετε το σχήμα**, και ακόμη **πώς να ομαδοποιήσετε σχήματα** ώστε να μετακινούνται ως μία μονάδα.
@@ -186,8 +182,3 @@ public class GroupedRectanglesDemo {
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Hogyan konvertáljunk docx-et pdf-re hozzáférhetőséggel Python haszn�
 url: /hu/python/document-conversion/how-to-convert-docx-to-pdf-with-accessibility-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk docx-et pdf-be hozzáférhetőséggel Python használatával
 
 Ha **convert docx to pdf**-t kell végrehajtania, és szeretné, hogy a létrehozott fájl hozzáférhető legyen, ez az útmutató bemutatja a pontos lépéseket. Megtanulja, hogyan **export word document as pdf**-t készíthet PDF/UA‑1 megfelelőséggel az Aspose.Words for Python használatával.
@@ -176,8 +172,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [docx mentése pdf-ként Python‑nal – docx konvertálása pdf-be és alakzatok exportálása](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
 - [docx konvertálása pdf-be – Teljes útmutató a hozzáférhető PDF-ekhez](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
 - [DOCX konvertálása PDF-be – Hozzáférhető PDF (PDF/UA) generálása](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheers de beveiliging en optimalisatie van documenten met Aspose.Words Java
 
 ## Invoering
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## Praktische toepassingen
 1. **Veilig delen van vertrouwelijke rapporten:** Gebruik wachtwoordbeveiliging om ervoor te zorgen dat vertrouwelijke bedrijfsrapporten alleen toegankelijk zijn voor bevoegd personeel.
 2. **Workflows voor samenwerkend bewerken:** Bewaar routebongegevens voor naadloze documentbeoordelingen en -goedkeuringen in teamverband.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

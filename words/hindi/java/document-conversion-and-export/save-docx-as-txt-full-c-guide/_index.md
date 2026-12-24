@@ -23,10 +23,6 @@ title: docx को txt के रूप में सहेजें – पू�
 url: /hi/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को TXT के रूप में सहेजें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **save docx as txt** करने की ज़रूरत पड़ी है लेकिन समीकरणों को बरकरार रखने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब plain‑text आउटपुट गणित को हटा देता है, जिससे प्रतीकों का गड़बड़ मिश्रण बन जाता है।  
@@ -240,8 +236,3 @@ class DocxToTxtConverter
 - LaTeX रेंडरर (जैसे `MathJax`) के साथ इंटीग्रेट करें ताकि वेब UI में समीकरणों का पूर्वावलोकन किया जा सके।
 
 **export latex equations** के बारे में कोई प्रश्न हैं या अपने विशिष्ट वर्कफ़्लो के लिए प्रक्रिया को समायोजित करने में मदद चाहिए? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 如何使用 Java 在 Word 文档中获取分隔符
 url: /zh/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文档中使用 Java 获取分隔符
 
 如果您需要 **获取分隔符**，本指南将向您展示在 Java 中的具体步骤。您将学习如何 **加载 Word 文档**、定位第一个脚注、获取其分隔符字符，并在控制台 **显示脚注分隔符**。
@@ -287,7 +283,6 @@ Footnote ID 3 separator: -
 
 接下来，您可以进一步探索以下相关主题，如 **更新脚注编号**、**将脚注导出为 PDF**，或 **
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步使用 API 功能并探索替代实现方式。每个资源均提供完整的可运行代码示例和逐步解释。
@@ -295,8 +290,3 @@ Footnote ID 3 separator: -
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

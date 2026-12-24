@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Position von Fuß- und Endnoten festlegen
 
 ## Einführung
@@ -102,14 +96,3 @@ Ja, Sie können eine kostenlose Testversion erhalten [Hier](https://releases.asp
 ### Wo finde ich ausführlichere Dokumentation zu Aspose.Words für .NET?
 
 Ausführliche Dokumentation ist verfügbar [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

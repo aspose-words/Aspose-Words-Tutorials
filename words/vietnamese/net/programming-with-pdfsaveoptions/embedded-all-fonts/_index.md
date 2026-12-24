@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng Phông chữ vào Tài liệu PDF
 
 ## Giới thiệu
@@ -102,14 +96,3 @@ Aspose.Words for .NET cung cấp bản dùng thử miễn phí, nhưng để có
 
 ### Tôi có thể nhúng phông chữ vào các định dạng tài liệu khác bằng Aspose.Words cho .NET không?
 Có, Aspose.Words for .NET hỗ trợ nhiều định dạng tài liệu khác nhau và bạn có thể nhúng phông chữ vào nhiều định dạng đó.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

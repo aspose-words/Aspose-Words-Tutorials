@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Construtor de documentos Inserir marcador em documento do Word
 
 ## Introdução
@@ -121,14 +115,3 @@ Com certeza! Você pode adicionar texto, tabelas, imagens ou qualquer outro elem
 
 ### O Aspose.Words para .NET é gratuito?
 Aspose.Words para .NET é um produto comercial, mas você pode baixar uma versão de avaliação gratuita em [aqui](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

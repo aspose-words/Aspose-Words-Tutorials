@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ข้อมูล XML ใน Aspose.Words สำหรับ Java
-
 
 ## บทนำเกี่ยวกับการใช้ข้อมูล XML ใน Aspose.Words สำหรับ Java
 
@@ -84,14 +77,3 @@ doc.save("Your Directory Path" + "MustacheSyntaxUsingDataSet.docx");
 ### Mustache syntax คืออะไร และฉันควรใช้เมื่อใด?
 
 รูปแบบ Mustache ช่วยให้คุณจัดรูปแบบเขตข้อมูลจดหมายเวียนได้อย่างยืดหยุ่นยิ่งขึ้น ใช้ `doc.getMailMerge().setUseNonMergeFields(true)` เพื่อเปิดใช้งานรูปแบบ Mustache
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

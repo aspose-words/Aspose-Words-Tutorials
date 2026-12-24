@@ -37,10 +37,6 @@ title: Δημιουργία εγγράφου Word προγραμματιστικ
 url: /el/java/images-shapes/create-word-document-programmatically-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word προγραμματιστικά, ομαδοποίηση σχημάτων σε Java
 
 Αν χρειάζεστε **να δημιουργήσετε έγγραφο Word προγραμματιστικά**, αυτός ο οδηγός σας καθοδηγεί βήμα προς βήμα σε μια πλήρη λύση. Θα δείτε πώς να **ομαδοποιήσετε σχήματα στο Word**, να εισάγετε ένα ορθογώνιο, να ορίσετε το μέγεθός του και να προσθέσετε άλλα σχήματα—όλα χρησιμοποιώντας Java και τη βιβλιοθήκη Aspose.Words for Java.
@@ -188,8 +184,3 @@ public class GroupShapeExample {
 - [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιά](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Δημιουργία σχήματος ορθογωνίου στο Word με Java – Πλήρης Οδηγός](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

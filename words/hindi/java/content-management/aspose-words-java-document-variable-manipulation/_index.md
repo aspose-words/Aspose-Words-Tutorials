@@ -71,10 +71,6 @@ url: /hi/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java के साथ इनवॉइस टेम्पलेट कैसे बनाएं
 
 इस ट्यूटोरियल में आप **इनवॉइस टेम्पलेट** बनाएँगे और Aspose.Words for Java के साथ **डॉक्यूमेंट वेरिएबल्स** को कैसे मैनीपुलेट करें सीखेंगे। चाहे आप बिलिंग सिस्टम बना रहे हों, डायनेमिक रिपोर्ट जेनरेट कर रहे हों, या कॉन्ट्रैक्ट निर्माण को ऑटोमेट कर रहे हों, वेरिएबल कलेक्शन में महारत हासिल करने से आप वर्ड डॉक्यूमेंट्स में व्यक्तिगत डेटा को तेज़ और विश्वसनीय तरीके से इन्जेक्ट कर सकते हैं।
@@ -248,11 +244,3 @@ A: हाँ – वेरिएबल मैनीपुलेशन को ब
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड्स कैसे बनाएं और कंटेंट जोड़ें](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java का उपयोग करके वर्ड डॉक्यूमेंट्स में टेबल मैनीपुलेशन में महारत: एक व्यापक गाइड](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Aspose.Words के साथ जावा में डॉक्यूमेंट साइनिंग को ऑटोमेट करें: एक व्यापक गाइड](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Wie man docx mit Aspose.Words als PDF speichert und dabei Formen exportie
 url: /de/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man docx als pdf mit Aspose.Words speichert und dabei Formen exportiert
 
 Wenn Sie **docx als pdf speichern** und jede schwebende Form genau dort behalten möchten, wo sie hingehört, zeigt Ihnen dieser Leitfaden den kompletten Prozess. Am Ende des Tutorials können Sie ein Word-Dokument in eine PDF-Datei konvertieren, Formen korrekt exportieren und verstehen, warum jede Einstellung wichtig ist.
@@ -200,8 +196,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to save docx as pdf with Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Save docx as pdf & detect missing fonts using Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Simpan Word sebagai Markdown – Panduan Lengkap dengan Ekspor PDF/A‑UA
 url: /id/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan word sebagai markdown – Panduan Lengkap dengan Ekspor PDF/A‑UA
 
 Pernah perlu **simpan Word sebagai markdown** tetapi tidak yakin bagaimana menjaga persamaan LaTeX dan gambar resolusi tinggi tetap utuh? Dalam tutorial ini kami akan menunjukkan cara **simpan Word sebagai markdown** dengan Aspose.Words for Python, serta cara **mengonversi docx ke markdown**, **mengatur resolusi gambar markdown**, dan **mengonversi Word ke PDF/A‑UA**.
@@ -205,8 +201,3 @@ Jika salah satu pemeriksaan ini gagal, periksa kembali flag pemulihan `LoadOptio
 Anda kini tahu cara **simpan Word sebagai markdown** sambil mempertahankan persamaan, gambar resolusi tinggi, dan paragraf kosong, serta cara **mengonversi word ke pdf** dalam format PDF/A‑UA. Skrip yang sama menunjukkan cara **memuat docx dengan recovery**, **mengatur resolusi gambar markdown**, dan menangani kasus tepi yang mungkin Anda temui dalam proyek dunia nyata.
 
 Siap untuk langkah selanjutnya? Coba sambungkan skrip ini ke pipeline CI sehingga setiap commit `.docx` secara otomatis menghasilkan aset markdown dan PDF terbaru. Atau bereksperimen dengan `HtmlSaveOptions` untuk menghasilkan versi siap web bersamaan dengan markdown. Kemungkinannya tak terbatas—cukup sesuaikan opsi dan saksikan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

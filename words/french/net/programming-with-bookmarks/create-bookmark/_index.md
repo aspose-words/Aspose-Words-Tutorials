@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un signet dans un document Word
 
 ## Introduction
@@ -142,14 +136,3 @@ Oui, Aspose.Words prend en charge les signets dans divers formats, notamment DOC
 ### Comment puis-je m'assurer que les signets apparaissent correctement dans le PDF ?
 
 Assurez-vous de définir le `BookmarksOutlineLevels` correctement dans le `PdfSaveOptions`Cela garantit que les signets sont inclus dans le plan du PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

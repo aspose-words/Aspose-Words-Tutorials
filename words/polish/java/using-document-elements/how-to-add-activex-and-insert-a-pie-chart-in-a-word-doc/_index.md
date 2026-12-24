@@ -35,10 +35,6 @@ title: Jak dodać ActiveX i wstawić wykres kołowy w dokumencie Word
 url: /pl/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać kontrolki ActiveX i wstawić wykres kołowy w dokumencie Word
 
 Jeśli potrzebujesz **jak dodać kontrolki ActiveX** i osadzić wykres w dokumencie Word, ten tutorial pokazuje kompletną, gotową do uruchomienia rozwiązanie. Korzystając z Aspose.Words możesz umieścić przycisk CommandButton typu ActiveX, utworzyć wykres kołowy, „wybuchnąć” (explode) wycinek dla podkreślenia, a na koniec **zapisz jako DOCX** w zaledwie kilku linijkach C#.
@@ -211,8 +207,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

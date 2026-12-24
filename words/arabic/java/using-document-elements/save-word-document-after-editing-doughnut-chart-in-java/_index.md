@@ -36,10 +36,6 @@ title: حفظ مستند Word بعد تعديل مخطط الدونات في Jav
 url: /ar/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستند Word بعد تعديل مخطط الدونات في Java
 
 إذا كنت بحاجة إلى **حفظ مستند Word** يحتوي على مخطط دونات مخصص، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. في بضع أسطر فقط من Java يمكنك تغيير حجم فتحة الدونات، تدوير مخطط الدونات، ثم كتابة النتيجة مرة أخرى إلى القرص.
@@ -183,8 +179,3 @@ public class DoughnutChartEditor {
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [كيفية حفظ المستند كملف PDF باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [حفظ Word مع كلمة مرور باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

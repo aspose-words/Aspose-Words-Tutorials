@@ -47,10 +47,6 @@ title: แทรกแผนภูมิวงกลมใน Word ด้วย 
 url: /th/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกแผนภูมิวงกลมใน Word ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **insert pie chart** ลงในรายงาน Word แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายแอปธุรกิจ การใช้แผนภูมิวงกลมทำให้ข้อมูลดูเข้าใจได้ทันที และ Aspose.Words ทำให้สิ่งนั้นเป็นไปได้ด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -212,8 +208,3 @@ namespace PieChartDemo
 - [แทรกแผนภูมิคอลัมน์ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [แทรกแผนภูมิพื้นที่ในเอกสาร Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [สร้างแผนภูมิ Scatter ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

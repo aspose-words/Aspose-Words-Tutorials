@@ -53,10 +53,6 @@ title: एक खाली वर्ड दस्तावेज़ बनाए
 url: /hi/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ब्लैंक वर्ड डॉक्यूमेंट बनाएं और एक आयताकार आकार जोड़ें
 
 यदि आपको **खाली वर्ड दस्तावेज़** निर्माण की आवश्यकता है जिसमें ऐसा आकार भी हो जिसे आप लेआउट में दिखाई नहीं देना चाहते, तो यह गाइड Aspose.Words for .NET के साथ इसे ठीक‑ठीक कैसे करना है दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो एक नया दस्तावेज़ बनाता है, एक आयताकार आकार जोड़ता है, उस आकार को छिपाता है, और फ़ाइल को सहेजता है—कोई अतिरिक्त टूलिंग आवश्यक नहीं।
@@ -228,9 +224,3 @@ rectangle.GetShapeRenderer().GetShapeXml()
 ## आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण, चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

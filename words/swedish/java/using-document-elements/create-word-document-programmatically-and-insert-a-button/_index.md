@@ -35,10 +35,6 @@ title: Skapa Word-dokument programatiskt och infoga en knapp
 url: /sv/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument programatiskt och infoga en knapp
 
 Om du behöver **skapa Word-dokument programatiskt**, erbjuder Aspose.Words ett flytande API som låter dig lägga till interaktiva kontroller såsom en CommandButton. Denna handledning förklarar också **hur man använder DocumentBuilder**, hur man **sparar Word-dokumentknapp**, och hur man **sätter kommandoknappens rubrik** så att knappen visas exakt som du förväntar dig i .docx-filen.
@@ -227,8 +223,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa nytt Word-dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Skapa Word-dokument med Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Infoga inbäddad bild i Word-dokument med Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

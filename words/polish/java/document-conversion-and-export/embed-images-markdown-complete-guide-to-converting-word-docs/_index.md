@@ -64,10 +64,6 @@ title: Jak osadzić obrazy markdown – kompletny przewodnik po konwertowaniu do
 url: /pl/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzać obrazy w markdown – kompletny przewodnik po konwertowaniu dokumentów Word
 
 Zastanawiałeś się kiedyś, jak **osadzać obrazy w markdown**, gdy musisz przekształcić plik Word w czysty dokument Markdown? Nie jesteś sam. Wielu programistów napotyka problem, gdy ich obrazy znikają lub stają się uszkodzonymi linkami po prostej operacji konwersji docx‑to‑markdown. Dobra wiadomość? Kilkoma liniami C# i Aspose.Words możesz osadzić każdy obraz bezpośrednio w pliku Markdown jako ciąg Base64 — bez potrzeby zewnętrznych zasobów. W tym przewodniku dowiesz się **jak osadzać obrazy**, aby Twój Markdown był samodzielny i przenośny.
@@ -274,10 +270,3 @@ A: Tak, licencja komercyjna usuwa ograniczenia wersji próbnej; darmowa wersja p
 - [Konwertuj Docx na Markdown – Pełny przewodnik Java z Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [Osadź obrazy jako Base64 przy konwertowaniu Docx na Markdown w J](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [Jak zapisać stronę jako JPEG i wyodrębnić obrazy z dokumentów przy użyciu Aspose.Words dla Java](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: اجعل ملف PDF قابلاً للوصول باستخدام Aspose.Wor
 url: /ar/python/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # جعل PDF قابلاً للوصول باستخدام Aspose.Words – دليل خطوة‑بخطوة كامل
 
 هل تساءلت يومًا كيف **تجعل PDF قابلاً للوصول** دون قضاء ساعات في تعديل الإعدادات؟ لست وحدك. يحتاج العديد من المطورين إلى طريقة موثوقة لإنشاء ملفات PDF تتوافق مع معايير PDF/UA (الوصولية الشاملة)، خاصةً للبوابات الحكومية أو التعليمية.  
@@ -254,8 +250,3 @@ if __name__ == "__main__":
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

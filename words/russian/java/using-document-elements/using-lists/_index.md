@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование списков в Aspose.Words для Java
-
 
 В этом всеобъемлющем руководстве мы рассмотрим, как эффективно использовать списки в Aspose.Words для Java, мощном API для программной работы с документами Microsoft Word. Списки необходимы для структурирования и организации контента в ваших документах. Мы рассмотрим два ключевых аспекта работы со списками: перезапуск списков в каждом разделе и указание уровней списков. Давайте погрузимся!
 
@@ -242,15 +235,3 @@ builder.getDocument().save(outPath + "SpecifyListLevel.docx");
 
 ### Где я могу получить временную лицензию для Aspose.Words для Java?
 Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

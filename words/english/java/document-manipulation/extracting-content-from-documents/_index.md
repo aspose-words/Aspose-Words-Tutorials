@@ -8,12 +8,6 @@ url: /java/document-manipulation/extracting-content-from-documents/
 date: 2026-01-01
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Extract Text Using Aspose.Words for Java
 
 ## How to Extract Text Using Aspose.Words for Java
@@ -268,11 +262,3 @@ A: Yes, but consider using `LoadOptions` with `LoadFormat` and `MemoryOptimizati
 **Last Updated:** 2026-01-01  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

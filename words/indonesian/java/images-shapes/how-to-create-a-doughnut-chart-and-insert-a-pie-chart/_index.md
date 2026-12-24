@@ -33,10 +33,6 @@ title: Cara membuat diagram donat dan menyisipkan diagram lingkaran
 url: /id/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat diagram donat dan menyisipkan diagram pai
 
 Jika Anda perlu **membuat diagram donat** di Java, tutorial ini akan memandu Anda melalui langkah‑langkah yang tepat. Kami juga akan menunjukkan cara **menyisipkan diagram pai** menggunakan API builder yang sama, sehingga Anda dapat beralih antara gaya visual dengan mudah. Pada akhir panduan, Anda akan memiliki program lengkap yang dapat dijalankan yang menghasilkan kedua jenis diagram dan menunjukkan kustomisasi umum.
@@ -190,8 +186,3 @@ Tutorial berikut mencakup topik terkait yang erat yang membangun teknik yang dit
 - [Cara membuat diagram donat dalam dokumen Word dengan Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Simpan dokumen Word setelah mengedit diagram donat di Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Sisipkan Diagram Pai di Java – Ekspansi, Rotasi & Sorot Irisan](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

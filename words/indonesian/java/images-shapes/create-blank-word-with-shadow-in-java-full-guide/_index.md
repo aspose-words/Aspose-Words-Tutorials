@@ -22,10 +22,6 @@ title: Buat kata kosong dengan bayangan di Java – Panduan lengkap
 url: /id/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create blank word dengan bayangan di Java – Panduan Lengkap
 
 Pernahkah Anda perlu **create blank word** file dari kode dan membuatnya terlihat lebih menarik? Anda bukan satu-satunya. Dalam banyak proyek pelaporan atau pembuatan templat, hal pertama yang Anda lakukan adalah membuat dokumen Word kosong, lalu menambahkan sebuah bentuk dengan bayangan untuk memberi kesan yang lebih halus.
@@ -182,8 +178,3 @@ Kami memulai dengan **create blank word** menggunakan `new Document()`, lalu men
 - **Jelajahi opsi pemformatan lain** seperti gaya garis, warna isi, atau isian gradien—Aspose.Words menyediakan API yang kaya untuk semua itu.
 
 Silakan sesuaikan radius blur, offset, atau warna hingga bayangan terasa tepat untuk bahasa desain dokumen Anda. Selamat coding, dan semoga file Word yang Anda hasilkan selalu tampak lebih halus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

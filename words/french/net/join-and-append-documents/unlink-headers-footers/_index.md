@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dissocier les en-têtes et les pieds de page
 
 ## Introduction
@@ -109,15 +103,3 @@ Absolument ! Aspose.Words pour .NET est compatible avec tous les langages .NET,
 
 ### Où puis-je trouver plus de documentation et d'assistance pour Aspose.Words pour .NET ?  
 Vous trouverez une documentation complète sur le [Page de documentation d'Aspose.Words pour .NET](https://reference.aspose.com/words/net/), et le support est disponible sur le [Forum Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: docx को markdown में बदलें – LaTeX समीकर�
 url: /hi/python/document-conversion/convert-docx-to-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को Markdown में बदलें – पूर्ण चरण‑दर‑चरण ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **docx को markdown में कैसे बदलें** बिना उन परेशान करने वाले समीकरणों को खोए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—तकनीकी ब्लॉग, शैक्षणिक नोट्स, या स्टैटिक‑साइट जेनरेटर्स—में एक साफ़ Markdown फ़ाइल होना जो अभी भी LaTeX गणित रेंडर करे, एक बड़ी जीत है।  
@@ -258,8 +254,3 @@ for filename in os.listdir(source_dir):
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [Word इमेज सहेजें – Aspose के साथ Word को Markdown में बदलें](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

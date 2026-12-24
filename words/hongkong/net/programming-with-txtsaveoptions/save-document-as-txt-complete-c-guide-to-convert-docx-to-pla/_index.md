@@ -21,10 +21,6 @@ title: 儲存文件為 TXT – 完整 C# 指南：將 DOCX 轉換為純文字
 url: /zh-hant/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as TXT – 完整 C# 指南：將 DOCX 轉換為純文字
 
 是否曾需要 **save document as txt**，卻不確定如何保留那些討厭的公式？你並不孤單。許多開發者在嘗試 **convert docx to txt** 時會卡住，因為 Word 內建的「另存為」要麼會破壞數學式，要麼直接省略它。
@@ -181,8 +177,3 @@ LaTeX 匯出功能於 Aspose.Words 20.10 版首次加入。若使用較舊版本
 對文件轉換、授權或批次處理有更多疑問嗎？歡迎在下方留言，祝開發順利！
 
 ![Screenshot of the C# code saving a DOCX as TXT](/images/save-document-as-txt.png "save document as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

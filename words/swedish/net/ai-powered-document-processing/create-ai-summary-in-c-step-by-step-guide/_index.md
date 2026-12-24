@@ -37,10 +37,6 @@ title: Skapa AI‑sammanfattning i C# – steg‑för‑steg‑guide
 url: /sv/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa AI‑sammanfattning i C# – steg‑för‑steg‑guide
 
 Om du behöver **skapa AI‑sammanfattning** av en stor Word‑fil, visar den här handledningen exakt hur du gör det med C# och GroupDocs AI SDK. Du kommer att lära dig hur du **sammanfattar Word‑dokument**‑innehåll, **ställer in OpenAI API‑nyckel**, och **automatiserar dokumentsammanfattning** för återanvändbara arbetsflöden.
@@ -255,8 +251,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa nytt Word‑dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Skapa Word‑dokument med Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Skapa ett Word‑dokument med innehållsförteckning i .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

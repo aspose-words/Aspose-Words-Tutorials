@@ -48,10 +48,6 @@ title: save as plain text – Complete Guide to Export Word Equations
 url: /java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save as plain text – Full‑Stack Tutorial for Converting DOCX with Equations
 
 Ever needed to **save as plain text** but your Word file contains math formulas that get mangled? You're not the only one. Whether you're archiving research papers, feeding a search index, or just need a lightweight version of a contract, the challenge is keeping those OfficeMath objects readable after the conversion.
@@ -213,14 +209,8 @@ What’s next? Try adding a command‑line interface so users can point the tool
 
 Happy coding, and may your plain‑text conversions be forever lossless!
 
-
 ## What Should You Learn Next?
 
 - [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

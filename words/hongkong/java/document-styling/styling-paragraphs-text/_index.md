@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文檔中的段落和文字樣式
 
 ## 介紹
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // 下邊距（以磅為單位）
 在本綜合指南中，我們探索了 Aspose.Words for Java 用於設定文件中段落和文字樣式的強大功能。您已經學習如何以程式設計方式建立、格式化和增強文檔，從基本的文字操作到高級功能。 Aspose.Words for Java 使開發人員能夠有效率地自動執行文件格式化任務。不斷練習和嘗試不同的功能，以熟練使用 Aspose.Words for Java 進行文件樣式設計。
 
 現在您已經對如何使用 Aspose.Words for Java 設定文件中的段落和文字樣式有了深入的了解，您可以根據自己的特定需求建立格式精美的文件。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablo İçeriği Hizalamasıyla Markdown'a Aktarma
 
 ## giriiş
@@ -123,15 +117,3 @@ Evet, Aspose.Words başlıklar, listeler ve resimler gibi çeşitli öğelerin M
 
 ### Sorun yaşarsam nereden destek alabilirim?
 Destek alabilirsiniz [Aspose.Words Destek Forumu](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

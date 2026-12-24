@@ -47,10 +47,6 @@ title: C# ile Word’te Şekli Gizleme – Adım Adım Rehber
 url: /tr/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word’de Şekli Gizleme – Tam C# Öğreticisi
 
 Hiç **Word dosyasında şekli nasıl gizleyeceğinizi** manuel olarak silmeden merak ettiniz mi? Tek başınıza değilsiniz. Birçok otomatik raporlama senaryosunda, düzen amaçlı bir yer tutucu grafik tutmak isteyebilir, ancak müşterilere gönderdiğiniz son PDF veya DOCX dosyasında görünmesini engellemek isteyebilirsiniz.  
@@ -216,15 +212,9 @@ Bu öğreticiyi faydalı bulduysanız, **C# ile Word’de resimleri nasıl deği
 
 Kodlamanın tadını çıkarın ve Word dosyalarınızı düzenli ve profesyonel tutmanın keyfini yaşayın!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

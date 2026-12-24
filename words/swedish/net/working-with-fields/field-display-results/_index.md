@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resultat från fältvisning
 
 ## Introduktion
@@ -106,14 +100,3 @@ Fält som kräver användarinmatning (som formulärfält) måste fyllas i manuel
 
 ### Är det möjligt att visa fältresultat i ett annat format?  
 De `DisplayResult` egenskapen tillhandahåller den formaterade utdata. Om du behöver ett annat format kan du överväga ytterligare bearbetning baserat på dina krav.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

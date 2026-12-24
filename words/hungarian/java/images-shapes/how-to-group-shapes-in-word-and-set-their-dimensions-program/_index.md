@@ -56,10 +56,6 @@ title: Hogyan csoportosítsuk a formákat a Wordben, és programozottan állíts
 url: /hu/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csoportosítsuk a formákat a Wordben, és állítsuk be programozottan a méreteiket
 
 Ha szükséged van arra, hogy **how to group shapes in Word** és szabályozd a pontos méretüket, ez az útmutató egy teljes, futtatható megoldást mutat be. Az Aspose.Words for Java segítségével létrehozhatsz egy téglalapot, egy ellipszist, hozzáadhatod őket egy `GroupShape`-hez, majd **how to set shape dimensions**-t, például a szélességet és magasságot egyetlen DOCX fájlban.
@@ -223,8 +219,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Hogyan hozzunk létre üres Word dokumentumot és csoportosítsuk a formákat Java‑ban](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [Hogyan csoportosítsuk a formákat a Wordben Java‑val – teljes útmutató](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

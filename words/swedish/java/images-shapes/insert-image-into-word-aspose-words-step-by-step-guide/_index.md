@@ -52,10 +52,6 @@ title: Infoga bild i Word – Aspose.Words steg‑för‑steg‑guide
 url: /sv/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga bild i Word – Aspose.Words steg-för-steg guide
 
 Har du någonsin undrat **hur man infogar en bild i Word** samtidigt som filen hålls prydlig? Kanske behöver du en logotyp som ska förbli dold tills någon uttryckligen avslöjar den. I den här handledningen visar vi exakt det—hur du infogar en bild i ett Word‑dokument och sedan döljer formen så att den inte rör till layouten.  
@@ -204,8 +200,6 @@ Sätt helt enkelt `picture.setHidden(false)` och spara igen. Om du växlar synli
 
 Nedan är den kompletta, fristående Java‑klassen som du kan kopiera‑klistra in i vilken IDE som helst. Den innehåller alla imports, felhantering och verifieringssteget.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -213,8 +207,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Infoga inbäddad bild i Word‑dokument](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Infoga flytande bild i Word‑dokument](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: สรุปเอกสาร Word ด้วย LLM ภายในเ�
 url: /th/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สรุปเอกสาร Word ด้วย Local LLM – คำแนะนำ C# ฉบับเต็ม
 
 เคยต้องการ **สรุปเอกสาร word** โดยอัตโนมัติแต่องค์กรของคุณปฏิเสธการส่งข้อมูลไปยังคลาวด์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสภาพแวดล้อมที่มีการควบคุม วิธีที่ปลอดภัยที่สุดคือ **รัน LLM locally** และให้มันทำงานหนักบนเครื่องของคุณ คำแนะนำนี้จะแสดงให้คุณเห็นอย่างละเอียดว่า **เชื่อมต่อกับ local llm** อย่างไร, ป้อนไฟล์ Word เข้าไปใน Aspose.Words, และ **สร้างสรุปเอกสาร** ด้วยไม่กี่บรรทัดของ C#.
@@ -218,8 +214,3 @@ doc.Save("output_with_summary.docx");
 ขั้นตอนต่อไป? ลองเปลี่ยนการเรียก `Summarize` เป็น `ExtractKeyPhrases` หรือ `TranslateDocument`—ทั้งสองมีใน `DocumentAI`. คุณยังสามารถทดลองกับ LLM ต่าง ๆ (เช่น `phi‑3`, `gemma‑2b`) เพื่อเปรียบเทียบคุณภาพและความหน่วงเวลา รูปแบบยังคงเหมือนเดิม: โหลด, เชื่อมต่อ, เรียกใช้, และใช้ผลลัพธ์.
 
 ขอให้สนุกกับการเขียนโค้ด, และอย่าลังเลที่จะแบ่งปันประสบการณ์หรือถามคำถามต่อในคอมเมนต์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

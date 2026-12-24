@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Gaya Paragraf Dalam Dokumen Word
 
 ## Perkenalan
@@ -109,15 +103,3 @@ Ya, Aspose.Words untuk .NET kompatibel dengan bahasa .NET apa pun seperti VB.NET
 ### Apakah ada uji coba gratis yang tersedia untuk Aspose.Words untuk .NET?
 
 Ya, Anda bisa mendapatkan uji coba gratis [Di Sini](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

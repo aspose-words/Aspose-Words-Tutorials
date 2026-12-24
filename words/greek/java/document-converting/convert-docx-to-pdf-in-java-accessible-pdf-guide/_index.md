@@ -21,10 +21,6 @@ title: Μετατροπή DOCX σε PDF με Java – Οδηγός Προσβά�
 url: /el/java/document-converting/convert-docx-to-pdf-in-java-accessible-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή DOCX σε PDF σε Java – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **convert DOCX to PDF** σε Java και δεν ήσασταν σίγουροι πώς να διατηρήσετε το αποτέλεσμα προσβάσιμο; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν ανακαλύπτουν ότι ένα απλό PDF δεν είναι αρκετό για χρήστες που εξαρτώνται από προγράμματα ανάγνωσης οθόνης ή άλλες βοηθητικές τεχνολογίες.  
@@ -203,8 +199,3 @@ public class ConvertDocxToPdfAccessible {
 *Καλό προγραμματισμό, και κρατήστε αυτά τα PDF φιλικά για όλους!* 
 
 ![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

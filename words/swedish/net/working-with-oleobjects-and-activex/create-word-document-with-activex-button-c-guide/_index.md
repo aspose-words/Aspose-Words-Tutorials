@@ -66,10 +66,6 @@ title: Skapa Word-dokument med ActiveX‑knapp – C#‑guide
 url: /sv/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word‑dokument med ActiveX‑knapp – Komplett C#‑guide
 
 Har du någonsin funderat på hur man **skapar word‑dokument** som innehåller en fungerande ActiveX‑knapp? Kanske automatiserar du en rapport och behöver en klickbar ”Godkänn”‑kontroll direkt i filen. I den här handledningen går vi igenom exakt det – med Aspose.Words för .NET för att lägga till en ActiveX‑kommandoknapp, sätta dess storlek och infoga den där du vill ha den.  
@@ -258,8 +254,3 @@ De följande handledningarna täcker nära besläktade ämnen som bygger vidare 
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

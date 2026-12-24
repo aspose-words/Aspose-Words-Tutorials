@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interpoler des images dans un document PDF
 
 ## Introduction
@@ -109,14 +103,3 @@ Tu peux [télécharger un essai gratuit](https://releases.aspose.com/) d'Aspose.
 ### Où puis-je obtenir de l’aide si je rencontre des problèmes ?
 
 Pour obtenir de l'aide, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/words/8) où vous pouvez obtenir de l'aide de la communauté et des experts Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

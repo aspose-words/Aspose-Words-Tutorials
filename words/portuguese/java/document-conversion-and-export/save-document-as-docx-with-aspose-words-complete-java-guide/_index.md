@@ -54,10 +54,6 @@ title: Salvar documento como DOCX com Aspose.Words – Guia completo de Java
 url: /pt/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Documento como DOCX com Aspose.Words – Guia Completo em Java
 
 Já se perguntou como **save document as docx** enquanto adiciona um toque visual às suas formas? Você não está sozinho. Muitos desenvolvedores se deparam com dificuldades quando precisam de uma maneira rápida de gerar um arquivo Word com um retângulo que tem uma cor de preenchimento personalizada e uma sombra sutil. Neste tutorial, vamos percorrer exatamente isso — como inserir uma forma retangular, definir sua cor de preenchimento, ajustar sua transparência e, finalmente, **save document as docx** com uma única linha de código.
@@ -257,7 +253,6 @@ Sinta‑se à vontade para experimentar — troque cores, altere a opacidade da 
 
 ![save document as docx example](alt="save document as docx example showing rectangle with shadow")
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -265,8 +260,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

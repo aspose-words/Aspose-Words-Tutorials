@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collegamento automatico
 
 ## Introduzione
@@ -102,14 +96,3 @@ Sì, puoi formattare i collegamenti ipertestuali in modo diverso impostando `Fon
 
 ### Come posso aggiornare o modificare un collegamento ipertestuale esistente?
 È possibile aggiornare un collegamento ipertestuale esistente accedendovi tramite i nodi del documento e modificandone le proprietà.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

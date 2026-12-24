@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحكم في محتوى مربع النص الغني
 
 ## مقدمة
@@ -129,15 +123,3 @@ doc.Save(dataDir + "WorkingWithSdt.RichTextBoxContentControl.docx");
 
 ### هل يمكنني استخدام Aspose.Words لتعديل المستندات الموجودة؟
 نعم، يسمح لك Aspose.Words بفتح مستندات Word الموجودة وتعديلها وحفظها، بما في ذلك إضافة أو تحديث SDTs.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

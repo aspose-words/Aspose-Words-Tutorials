@@ -51,10 +51,6 @@ title: Как добавить цифровую подпись в докумен
 url: /ru/java/document-security/how-to-add-a-digital-signature-to-a-word-document-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление цифровой подписи в документ Word с помощью Aspose.Words
 
 Если вам нужна **digital signature word** в файле Word, это руководство покажет, как внедрить подпись на основе сертификата, используя RSA‑SHA256. К концу урока у вас будет подписанный *.docx*, который можно проверить в Microsoft Word или любом совместимом просмотрщике. Решение работает с Aspose.Words for Java, поэтому его можно интегрировать в серверные или настольные приложения без дополнительных нативных зависимостей.
@@ -199,17 +195,10 @@ public class SignWord {
 
 ---
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом гайде. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Verify Digital Signature with Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java Digital Signature Management](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Aspose Words Java Digital Signature Management](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

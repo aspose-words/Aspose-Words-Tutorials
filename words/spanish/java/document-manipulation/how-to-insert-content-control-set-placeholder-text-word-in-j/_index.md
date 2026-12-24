@@ -34,10 +34,6 @@ title: Cómo insertar un control de contenido y establecer texto de marcador de 
 url: /es/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo insertar control de contenido, establecer texto de marcador de posición en Java
 
 Si necesitas **cómo insertar control de contenido** en un archivo Word, este tutorial te muestra una solución completa y lista para ejecutar. Aprenderás a añadir un StructuredDocumentTag editable, darle un título significativo y **establecer texto de marcador de posición** que aparece cuando la etiqueta está vacía.
@@ -186,8 +182,6 @@ El marcador de posición “Enter text here” aparece en gris claro. Al hacer c
 
 ## Resumen de la solución completa
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -195,8 +189,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Agregar control de contenido en documento Word con Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Crear documento Word en blanco e insertar un control de texto plano](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [Cómo guardar archivo DOCX con Java – Guía de inserción de control de contenido](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

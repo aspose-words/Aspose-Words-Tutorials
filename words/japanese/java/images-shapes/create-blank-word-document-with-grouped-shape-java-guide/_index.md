@@ -50,10 +50,6 @@ title: グループ化されたシェイプを持つ空白のWord文書を作成
 url: /ja/java/images-shapes/create-blank-word-document-with-grouped-shape-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グループ化されたシェイプを持つ空白のWordドキュメントを作成 – Javaガイド
 
 すでにきれいにグループ化されたシェイプが含まれる **create blank word document** を作成する方法を考えたことはありますか？レポートテンプレートを作成しているか、ロゴとキャプションのプレースホルダーが必要なのかもしれません。どちらにせよ、共通の課題があります：空のファイルから始め、グループを追加し、内部に矩形を配置し、最後に画像を埋め込む—すべてプログラムで行います。
@@ -198,8 +194,3 @@ public class GroupShapeExample {
 - [JavaでWordドキュメントを作成 – 影効果付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for JavaでDocumentBuilderを使用してフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for JavaでPDFドキュメントを作成する方法 | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

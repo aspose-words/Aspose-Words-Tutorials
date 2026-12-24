@@ -21,10 +21,6 @@ title: 在 Python 中创建矩形形状 – 添加阴影与保存为 PDF 的完�
 url: /zh/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建矩形形状 – Python 开发者完整教程
 
 是否曾经需要在 Word 文档中**创建矩形形状**并想为其添加精致的阴影？也许你正在构建报告生成器，视觉效果很重要——尤其是最终输出为 PDF 时。好消息是？使用 Aspose.Words for Python，你不仅可以**如何添加形状**，还能微调每个阴影属性，从颜色到距离，然后在一次流畅的操作中**将文档保存为 pdf**。
@@ -201,8 +197,3 @@ print(f"PDF saved to {output_path}")
 随意实验——更改 `blur_radius`、尝试不同的 `direction`，或将 `gray` 替换为品牌专属色调。API 足够灵活，少量调整即可显著改变视觉冲击力。
 
 有问题或遇到棘手场景？在下方留言或在 Aspose 社区论坛发帖。祝编码愉快，尽情享受这些精美的带阴影矩形吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

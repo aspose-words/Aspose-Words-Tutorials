@@ -24,10 +24,6 @@ title: Wie man DOCX wiederherstellt, nach Markdown und PDF/UA exportiert – Vol
 url: /de/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man DOCX wiederherstellt, nach Markdown & PDF/UA exportiert – Vollständiger Java‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man docx**‑Dateien wiederherstellt, die beschädigt sein könnten? Vielleicht haben Sie versucht, ein Word‑Dokument zu öffnen, und nur die gefürchtete Meldung „Datei ist beschädigt“ erhalten. Nach meiner Erfahrung lässt sich der Schmerz einer kaputten DOCX mit ein paar Zeilen Java‑Code vermeiden – besonders wenn Sie eine Bibliothek verwenden, die einen Wiederherstellungsmodus unterstützt.  
@@ -209,8 +205,3 @@ Führen Sie diese Klasse aus Ihrer IDE oder der Kommandozeile aus – achten Sie
 | **Kann ich zu anderen Markdown‑Varianten exportieren?** | Ja – `MarkdownSaveOptions` unterstützt auch GitHub‑flavored Markdown über `setSaveFormat(SaveFormat.MARKDOWN)`. Der LaTeX‑Export bleibt gleich. |
 | **Muss ich Alt‑Text für Bilder setzen, um PDF/UA zu erfüllen?** | Absolut. Nach dem Laden iterieren Sie über `Shape`‑Knoten vom Typ `IMAGE` und rufen `setAlternativeText("Beschreibung")` auf. Das sorgt dafür, dass das PDF den *alternative text*‑Check besteht. |
 | **Wie gehe ich mit sehr großen Dokumenten um, ohne den Speicher zu sprengen?** | Verwenden Sie `LoadOptions` mit `setLoadFormat(LoadFormat.DOCX)` und aktivieren Sie `setMemoryOptimization(true)`. Außerdem können Sie das Dokument in Teilen verarbeiten, indem Sie Abschnitte einzeln speichern und zusammenführen. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

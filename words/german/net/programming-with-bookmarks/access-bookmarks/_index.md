@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf Lesezeichen im Word-Dokument
 
 ## Einführung
@@ -139,15 +133,3 @@ Ja, Sie können ein Lesezeichen entfernen, indem Sie die `Remove` Methode für d
 
 ### Ist Aspose.Words für .NET mit .NET Core kompatibel?
 Ja, Aspose.Words für .NET ist mit .NET Core kompatibel.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

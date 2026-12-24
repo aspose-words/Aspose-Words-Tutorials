@@ -37,10 +37,6 @@ title: Come aggiungere ActiveX e inserire un grafico a torta in un documento Wor
 url: /it/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere ActiveX e inserire un grafico a torta in un documento Word
 
 Se hai bisogno di **how to add ActiveX** controlli e incorporare un grafico in un documento Word, questo tutorial ti mostra una soluzione completa e eseguibile. Utilizzando Aspose.Words puoi posizionare un ActiveX CommandButton, creare un grafico a torta, far esplodere una fetta per enfatizzare, e infine **save as DOCX** in poche righe di C#.
@@ -213,8 +209,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Inserire un semplice grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Inserire un grafico a bolle in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

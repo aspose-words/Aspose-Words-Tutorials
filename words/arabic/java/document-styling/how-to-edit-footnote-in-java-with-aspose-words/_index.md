@@ -65,10 +65,6 @@ title: كيفية تعديل الحاشية السفلية في جافا باس�
 url: /ar/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل الحاشية السفلية في Java باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **كيفية تعديل الحاشية السفلية** في مستند Word باستخدام Java، فإن هذا الدليل يوضح سير العمل الكامل. ستتعلم كيفية إضافة شرطة مخصصة، تغيير خط الحاشية السفلية، وتعيين محاذاة الفقرة بحيث يبدو فاصل الحاشية السفلية احترافيًا.
@@ -214,8 +210,3 @@ public class FootnoteSeparatorDemo {
 - [تعيين موضع الحاشية السفلية وملاحظة النهاية](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [كيفية تعيين LoadOptions في Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

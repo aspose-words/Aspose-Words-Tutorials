@@ -57,10 +57,6 @@ title: 建立空白 Word 文件並為形狀添加陰影 – 完整 Python 指南
 url: /zh-hant/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立空白 Word 文件並為圖形加入陰影 – 完整 Python 教學
 
 是否曾需要 **從頭建立空白 word 文件**，然後讓圖形呈現細緻的陰影？你並不孤單。無論是打造模板引擎或僅是快速製作報告，掌握如何為圖形加入陰影，都能讓你的 Word 檔案更具專業感。
@@ -262,8 +258,3 @@ print(f"Document saved to {output_path}")
 以下教學與本指南緊密相關，能延伸本章所示技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

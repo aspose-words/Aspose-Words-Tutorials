@@ -35,10 +35,6 @@ title: Guardar docx como png – guía paso a paso para desarrolladores de Pytho
 url: /es/python/document-conversion/save-docx-as-png-step-by-step-guide-for-python-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar docx como png – tutorial completo de Python
 
 Si necesitas **save docx as png**, esta guía te lleva a través de todo el proceso usando Aspose.Words for Python. Ya sea que estés construyendo una función de vista previa de documentos o generando miniaturas para un sistema de gestión de contenido, verás cómo **convert word to png**, controlar el tamaño de salida y **export all pages png** con una sola llamada.
@@ -219,8 +215,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo establecer DPI al convertir Word a PNG – Guía completa de C#](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

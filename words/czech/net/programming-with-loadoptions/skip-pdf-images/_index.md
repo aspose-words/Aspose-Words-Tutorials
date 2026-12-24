@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přeskočit obrázky PDF
 
 ## Zavedení
@@ -108,15 +102,3 @@ Výstupní dokument můžete otevřít v editoru Word a vizuálně si ověřit a
 ### Co se stane, když PDF neobsahuje žádné obrázky?
 
 Dokument se načte jako obvykle, bez jakéhokoli vlivu na proces. `SkipPdfImages` Tato možnost v tomto případě jednoduše nemá žádný účinek.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

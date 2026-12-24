@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokročilé techniky spojování a připojování dokumentů
-
 
 ## Zavedení
 
@@ -125,14 +118,3 @@ Rozhodně můžete logiku slučování zapouzdřit do funkcí nebo tříd, abyst
 ### Kde najdu více informací o Aspose.Words pro Python?
 
 Pro podrobnější informace, dokumentaci a příklady navštivte [Aspose.Words pro reference Python API](https://reference.aspose.com/words/python-net/) strana.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

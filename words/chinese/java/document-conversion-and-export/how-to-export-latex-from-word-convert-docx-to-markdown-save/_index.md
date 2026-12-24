@@ -75,10 +75,6 @@ title: 如何从 Word 导出 LaTeX：将 DOCX 转换为 Markdown 并保存为 PD
 url: /zh/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 导出 LaTeX：将 DOCX 转换为 markdown 并保存为 PDF
 
 是否曾想过 **如何导出 LaTeX** 从 Word 文件而不丢失那些精美的公式？你并不孤单。在许多项目——学术论文、技术博客或内部文档——中，人们需要从 `.docx` 中提取 LaTeX，将整个文档转换为 markdown，并且仍然保留一个整洁的 PDF 版本用于分发。
@@ -313,9 +309,3 @@ A: 不能直接实现；PDF 不支持 LaTeX。你必须先将公式渲染为图�
 - [如何从 Docx 完整导出 LaTeX 的 Java 指南](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [使用数学导出将 Docx 转换为 Markdown 的完整指南](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [将 Docx 保存为 Txt 并导出 LaTeX 数学的完整 Java 指南](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

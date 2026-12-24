@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用不同的邊框格式化表格和儲存格
 
 ## 介紹
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 對單元格應用陰影以使它們在視覺上有所區別。在這個例子中，我們將第一個單元格的背景顏色設為紅色。
 
-
 ```csharp
 // 設定此儲存格的儲存格陰影。
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## 步驟6：清除儲存格格式
 
 清除先前操作的儲存格格式，以確保下一個儲存格不會繼承相同的樣式。
-
 
 ```csharp
 // 清除先前操作的儲存格格式。
@@ -153,14 +145,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.FormatTableAndCellWithDi
 
 ### 如何合併表格中的儲存格？
 您可以使用 `CellFormat.HorizontalMerge` 和 `CellFormat.VerticalMerge` 特性。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

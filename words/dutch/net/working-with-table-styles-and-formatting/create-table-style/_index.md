@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een gestileerde tabel in een Word-document met Aspose.Words
 
 In deze tutorial leiden we je door het proces van het maken van een Word-document met een aangepaste tabel met Aspose.Words voor .NET. Je leert hoe je een nieuw document initialiseert, tabelrijen en -kolommen invoegt en een aangepaste tabelstijl toepast met specifieke randinstellingen en opvulling. Uiteindelijk kun je een volledig opgemaakt Word-document opslaan met een opgemaakte tabel die aan je wensen voldoet.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies:
 Om aan de slag te gaan met Aspose.Words voor .NET, volgt u deze stappen:
 
@@ -43,12 +31,3 @@ Om aan de slag te gaan met Aspose.Words voor .NET, volgt u deze stappen:
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

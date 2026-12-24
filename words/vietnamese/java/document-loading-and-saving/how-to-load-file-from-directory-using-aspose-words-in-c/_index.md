@@ -34,10 +34,6 @@ title: Cách tải tệp từ thư mục bằng Aspose.Words trong C#
 url: /vi/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tệp từ thư mục bằng Aspose.Words trong C#
 
 Nếu bạn cần **load file from directory** vào quy trình xử lý Word, Aspose.Words làm cho việc này trở nên đơn giản. Hướng dẫn này cho thấy cách sử dụng **default load options**, **set document encoding**, và **set load options** để phù hợp với kịch bản cụ thể của bạn.
@@ -253,8 +249,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, dự
 - [khôi phục docx bị hỏng với Aspose.Words – đặt chế độ phục hồi và tùy chọn tải](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [Cách tải tài liệu RTF với cấu hình RTF Load Options trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Thành thạo Markdown Load Options với Aspose.Words cho Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

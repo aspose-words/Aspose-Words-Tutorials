@@ -66,10 +66,6 @@ title: สร้าง PDF ที่เข้าถึงได้ด้วย P
 url: /th/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้ด้วย Python – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **สร้าง PDF ที่เข้าถึงได้** จากไฟล์ Word แต่ไม่แน่ใจว่าจะทำให้เป็นไปตามมาตรฐาน PDF/UA อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายอุตสาหกรรม—รัฐบาล, การศึกษา, การเงิน—การสร้าง PDF ที่จริง ๆ แล้วเข้าถึงได้ไม่ใช่เรื่องเลือกทำ แต่เป็นข้อกำหนดทางกฎหมาย โชคดีที่ Aspose.Words for Python ทำให้ **ทำให้ PDF เข้าถึงได้** ง่าย ๆ เพียงไม่กี่บรรทัดของโค้ด
@@ -277,8 +273,3 @@ if __name__ == "__main__":
 - [เพิ่มประสิทธิภาพบุ๊คมาร์ค PDF ด้วย Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [การจัดการ PDF ขั้นสูงด้วย Aspose.Words for Python: คู่มือฉบับสมบูรณ์](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose Words Python การจัดการ PDF](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentstijlen in Word verkrijgen
 
 ## Invoering
@@ -124,14 +118,3 @@ kunt stijlen filteren door eigenschappen te controleren zoals `IsBuiltin` of doo
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 Je kunt meer ontdekken [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

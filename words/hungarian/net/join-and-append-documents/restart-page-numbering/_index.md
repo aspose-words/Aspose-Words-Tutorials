@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalszámozás újraindítása
 
 ## Bevezetés
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 Ez a kódrészlet importálja a `Aspose.Words` névtér, amely hozzáférést biztosít az alapvető dokumentumkezelési osztályokhoz. Ezenkívül importáljuk a `Aspose.Words.Settings` névtér, amely a dokumentumok viselkedésének testreszabására kínál lehetőségeket.
-
 
 Most pedig nézzük meg a dokumentumokon belüli oldalszámozás újraindításának gyakorlati lépéseit:
 
@@ -118,14 +111,3 @@ Abszolút! Az Aspose.Words széleskörű kontrollt kínál az oldalszámozási f
 ### Hol találok további forrásokat vagy segítséget?
 
 Az Aspose átfogó dokumentációs portált biztosít [Dokumentációs link](https://reference.aspose.com/words/net/) amely mélyebben foglalkozik az oldalszámozási funkciókkal és az Aspose.Words egyéb funkcióival. Ezenkívül az aktív fórumuk [Támogatási link](https://forum.aspose.com/c/words/8) nagyszerű platform a fejlesztői közösséggel való kapcsolatfelvételre és a konkrét kihívásokkal kapcsolatos segítségkérésekre.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

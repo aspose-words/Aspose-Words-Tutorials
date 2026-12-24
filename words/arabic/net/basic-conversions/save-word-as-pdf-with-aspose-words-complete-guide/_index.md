@@ -22,10 +22,6 @@ title: حفظ مستند Word كملف PDF باستخدام Aspose.Words – د�
 url: /ar/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Word كملف PDF باستخدام Aspose.Words – دليل كامل
 
 هل احتجت يومًا إلى **حفظ Word كملف PDF** مباشرة وتساءلت ما إذا كنت ستفتقد خطًا ما على الطريق؟ لست وحدك—المطورون يواجهون باستمرار صداع الخطوط المفقودة عند تحويل المستندات. في هذا الدليل سنستعرض حلًا عمليًا لا يقتصر فقط على **تحويل docx إلى pdf** بل أيضًا **اكتشاف الخطوط المفقودة** باستخدام تحذيرات استبدال الخطوط في Aspose.Words.
@@ -251,8 +247,3 @@ class FullDemo
 أصبح لديك الآن نمط جاهز للإنتاج **لحفظ Word كملف PDF** مع **اكتشاف الخطوط المفقودة** ومعالجة سيناريوهات **استبدال خطوط Aspose.Words**. عبر ربط رد نداء التحذير، تخصيص مجلدات الخطوط، وربما تعديل `PdfSaveOptions`، يمكنك تحويل docx إلى pdf بثقة وإبقاء مستخدميك على علم بأي مشاكل قد تؤثر على دقة التخطيط.
 
 هل أنت مستعد للخطوة التالية؟ جرّب توليد PDFs من مستندات متعددة بالتوازي، أو استكشف إضافة علامات مائية وتوقيعات رقمية—كلاهما توسيعات مباشرة للكود الذي تعلمته. برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا كما تريد!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

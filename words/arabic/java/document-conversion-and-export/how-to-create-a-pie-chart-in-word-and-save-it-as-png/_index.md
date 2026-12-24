@@ -49,10 +49,6 @@ title: كيفية إنشاء مخطط دائري في Word وحفظه بصيغة
 url: /ar/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط دائري في Word وحفظه كملف PNG
 
 إذا كنت بحاجة إلى **إنشاء مخطط دائري** داخل ملف Microsoft Word، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Java. ستتعلم أيضًا كيفية **إضافة سلسلة بيانات** إلى المخطط و**حفظ المخطط كملف PNG** حتى يمكن إعادة استخدام الصورة خارج Word.
@@ -167,8 +163,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 3. **حفظ المخطط كملف PNG** (`radial.png`).
 4. حفظ ملف Word المعدل كـ `output.docx`.
 
-
-
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -176,8 +170,3 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

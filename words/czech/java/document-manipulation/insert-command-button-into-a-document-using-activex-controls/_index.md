@@ -36,10 +36,6 @@ title: Vložení příkazového tlačítka do dokumentu pomocí ovládacích prv
 url: /cs/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení příkazového tlačítka do dokumentu pomocí ActiveX ovládacích prvků
 
 Pokud potřebujete **vložit příkazové tlačítko** do dokumentu, tento tutoriál ukazuje celý proces. Uvidíte, jak přidat interaktivní tlačítko, nastavit jeho popisek a vložit ActiveX ovládací prvek pomocí několika řádků kódu.
@@ -198,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit ActiveX tlačítko do Wordu – nastavit popisek tlačítka](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [Jak nastavit pozici tlačítka ve Word dokumentu pomocí Javy](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Vytvořit prázdný Word dokument a přidat ActiveX tlačítko (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

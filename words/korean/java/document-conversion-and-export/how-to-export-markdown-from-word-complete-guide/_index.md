@@ -23,10 +23,6 @@ title: Word에서 마크다운을 내보내는 방법 – 완전 가이드
 url: /ko/java/document-conversion-and-export/how-to-export-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Markdown from Word – Complete Guide
 
 Word 문서에서 **마크다운을 내보내는 방법**을 고민해 본 적 있나요? 삽입된 그림이 사라지지 않으면서요. 당신만 그런 것이 아닙니다. 정적 사이트 생성기, 문서 사이트, 혹은 GitHub README 파일을 위해 깔끔한 마크다운 파일과 정돈된 이미지 폴더가 필요할 때 많은 개발자들이 난관에 봉착합니다.  
@@ -236,8 +232,3 @@ public class Main {
 ---  
 
 ![Diagram illustrating how to export markdown from Word – the flow from DOCX to Markdown with images in a sub‑folder](https://example.com/placeholder.png "how to export markdown diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

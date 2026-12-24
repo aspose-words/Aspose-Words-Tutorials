@@ -29,10 +29,6 @@ title: วิธีใช้ IWarningCallback – ตรวจจับฟอน
 url: /th/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ IWarningCallback – ตรวจจับฟอนต์ที่หายไปด้วย Aspose.Words
 
 การใช้ **IWarningCallback** มีความสำคัญเมื่อคุณทำงานกับ Aspose.Words และต้องการ **ตรวจจับฟอนต์ที่หายไป** ในไฟล์ DOCX ในคู่มือนี้เราจะพาคุณผ่านตัวอย่างเต็มรูปแบบที่สามารถคัดลอก‑วางได้ ซึ่งจะแสดงให้เห็นอย่างชัดเจนว่าต้องใช้ IWarningCallback อย่างไรเพื่อดักจับคำเตือนการแทนที่ฟอนต์ ทำไมจึงสำคัญ และต้องทำอย่างไรหลังจากที่คุณจับได้แล้ว
@@ -215,8 +211,3 @@ File.AppendAllText("font-warnings.log", $"{DateTime.Now}: {info.Description}{Env
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่อธิบายในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozbalit formátování buněk a řádků ze stylu
 
 ## Zavedení
@@ -118,14 +112,3 @@ Jakmile jsou styly rozbaleny, jsou přímo aplikovány na buňky. Chcete-li je v
 
 ### Funguje tato metoda se všemi verzemi Aspose.Words pro .NET?
 Ano, `ExpandTableStylesToDirectFormatting` Metoda je k dispozici v novějších verzích Aspose.Words pro .NET. Vždy zkontrolujte [dokumentace](https://reference.aspose.com/words/net/) pro nejnovější aktualizace.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

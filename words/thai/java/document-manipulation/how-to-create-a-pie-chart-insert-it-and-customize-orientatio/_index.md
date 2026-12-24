@@ -33,10 +33,6 @@ title: วิธีสร้างแผนภูมิวงกลม แทร
 url: /th/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิวงกลม แทรกลงในเอกสาร และปรับทิศทางใน Java
 
 หากคุณต้องการ **สร้างแผนภูมิวงกลม** ภายในไฟล์ Word คำแนะนำนี้จะแสดงขั้นตอนทั้งหมดให้คุณทำได้ คุณจะได้เรียนรู้วิธี **แทรกแผนภูมิวงกลม** การทำให้ส่วนหนึ่งของแผนภูมิระเบิดเพื่อเน้นจุดสำคัญ และ **เปลี่ยนทิศทางของแผนภูมิ** ด้วยการหมุนอย่างง่าย
@@ -189,8 +185,3 @@ public class PieChartDemo {
 
 - [วิธีแทรกแผนภูมิวงกลมลงในเอกสาร Word ด้วย Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [วิธีระเบิดส่วนของแผนภูมิวงกลมใน Java – บทเรียนแผนภูมิ Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

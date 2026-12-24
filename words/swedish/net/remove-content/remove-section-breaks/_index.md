@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort avsnittsbrytningar i Word-dokument
 
 ## Introduktion
@@ -115,14 +109,3 @@ Absolut! Du kan skapa ett skript för att iterera över flera dokument och till�
 Generellt sett gör det inte det. Granska dock alltid dokumentet efter ändringar för att säkerställa att formateringen förblir intakt.
 
 ### Exempel på källkod för att ta bort avsnittsbrytningar med Aspose.Words för .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

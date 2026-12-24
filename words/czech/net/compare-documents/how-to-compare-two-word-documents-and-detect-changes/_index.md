@@ -51,10 +51,6 @@ title: Jak porovnat dva dokumenty Word a zjistit změny
 url: /cs/net/compare-documents/how-to-compare-two-word-documents-and-detect-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak porovnat dva dokumenty Word a zjistit změny
 
 Pokud potřebujete **porovnat dva dokumenty Word** programově, tento návod vám ukáže kompletní řešení v C#. Naučíte se, jak **porovnávat soubory docx**, **detekovat změny ve Wordu** a **uložit výsledek porovnání** jako nový soubor, který zvýrazní rozdíly. Ať už sledujete revize nebo budujete workflow pro revizi dokumentů, níže uvedené kroky pokrývají vše, co potřebujete.
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Možnosti porovnání v dokumentu Word](/words/english/net/compare-documents/compare-options/)
 - [Porovnání pro rovnost v dokumentu Word](/words/english/net/compare-documents/compare-for-equal/)
 - [Jak načíst dokumenty Word pomocí Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

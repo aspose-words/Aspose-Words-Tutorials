@@ -35,10 +35,6 @@ title: Vytvořte prázdný dokument Word a přidejte stín k tvaru v Pythonu
 url: /cs/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte prázdný dokument Word a přidejte stín k tvaru v Pythonu
 
 Pokud potřebujete **vytvořit prázdný dokument Word** pomocí Aspose.Words pro Python, tento průvodce vám ukáže přesné kroky. Také se dozvíte **jak přidat stín** k tvaru, **aplikovat efekt stínu** a **změnit neprůhlednost stínu** pro profesionální vzhled.
@@ -203,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit prázdný dokument Word a přidat stín k tvaru – kompletní průvodce v Pythonu](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [Jak přidat stín k tvaru Wordu pomocí Pythonu](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Přidat stín k tvaru ve Wordu s Pythonem – kompletní průvodce](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

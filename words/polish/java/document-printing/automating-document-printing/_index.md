@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drukowanie dokumentów
-
 
 ## Wstęp
 
@@ -144,14 +137,3 @@ Możesz zapisać ustawienia drukowania, zapisując `PrintRequestAttributeSet` at
 ### 5. Gdzie mogę znaleźć więcej informacji o Aspose.Words dla Java?
 
 Aby uzyskać szczegółowe informacje i dodatkowe przykłady, odwiedź stronę [Dokumentacja Aspose.Words](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

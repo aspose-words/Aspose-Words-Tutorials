@@ -24,10 +24,6 @@ title: Simpan Dokumen sebagai TXT – Konversi DOCX ke Teks dengan LaTeX
 url: /id/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen sebagai TXT – Konversi DOCX ke Teks dengan LaTeX
 
 Pernah perlu **menyimpan dokumen sebagai txt** tetapi tidak yakin bagaimana menjaga persamaan matematika tetap utuh? Anda tidak sendirian. Dalam banyak proyek—misalnya pipeline data‑science atau generator situs statis—Anda akan menginginkan versi teks biasa dari file Word, dan Anda juga ingin persamaan tetap ada setelah konversi.  
@@ -225,8 +221,3 @@ Jalankan program, buka `output.txt`, dan Anda akan melihat konten asli Anda dita
 ## Kesimpulan
 
 Kami baru saja menunjukkan cara **menyimpan dokumen sebagai txt**, **mengonversi docx ke txt**, dan **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

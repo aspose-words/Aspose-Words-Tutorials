@@ -76,10 +76,6 @@ title: Aspose.Words를 사용하여 손상된 docx 복구 – 완전한 Java 가
 url: /ko/java/document-loading-and-saving/recover-corrupted-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용한 손상된 docx 복구 – 완전 Java 가이드
 
 열어볼 수 없는 **손상된 docx** 파일을 복구해야 했던 적이 있나요? Java에서 Aspose.Words를 사용하면 **손상된 docx**를 손쉽게 복구할 수 있으며, 어떤 경고가 발생했는지 상세히 알려줍니다. 깨진 Word 문서를 보고 *손상된 docx를 어떻게 복구할까* 고민했던 분이라면 이곳이 바로 정답입니다.
@@ -240,7 +236,6 @@ A: 로직을 루프 안에 넣고 `LoadOptions` 인스턴스를 재사용하며 
 
 문서 복구에 대한 추가 질문이 있거나 복구된 파일을 PDF로 변환하는 방법을 보고 싶다면 댓글을 남겨 주세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하거나 연관된 주제를 다룹니다. 각각 완전한 코드 예제와 단계별 설명을 제공하므로 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -248,8 +243,3 @@ A: 로직을 루프 안에 넣고 `LoadOptions` 인스턴스를 재사용하며 
 - [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

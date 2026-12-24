@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση κεφαλίδων και υποσέλιδων στο Aspose.Words για Java
-
 
 Σε αυτόν τον ολοκληρωμένο οδηγό, θα σας καθοδηγήσουμε στη διαδικασία εργασίας με κεφαλίδες και υποσέλιδα στο Aspose.Words για Java. Οι κεφαλίδες και τα υποσέλιδα είναι απαραίτητα στοιχεία στη μορφοποίηση εγγράφων και το Aspose.Words παρέχει ισχυρά εργαλεία για να τα δημιουργήσετε και να τα προσαρμόσετε ανάλογα με τις ανάγκες σας.
 
@@ -235,14 +228,3 @@ builder.moveToHeaderFooter(HeaderFooterType.FOOTER_PRIMARY);
 
 ### 5. Πώς μπορώ να ξεκινήσω με το Aspose.Words για Java;
 Για να ξεκινήσετε, επισκεφθείτε το [Τεκμηρίωση Java για το Aspose.Words](https://reference.aspose.com/words/java/) για ολοκληρωμένες οδηγίες σχετικά με τη χρήση του API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

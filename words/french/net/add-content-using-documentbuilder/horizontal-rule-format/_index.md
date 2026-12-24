@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format de règle horizontale dans un document Word
 
 ## Introduction
@@ -105,15 +99,3 @@ Oui, Aspose.Words est largement utilisé dans les environnements d’entreprise 
 
 ### Où puis-je obtenir de l'aide pour Aspose.Words pour .NET ?
 Pour obtenir du soutien et de l'engagement communautaire, visitez le [Forum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχωρισμός και Μορφοποίηση Εγγράφων
-
 
 ## Εισαγωγή στον διαχωρισμό και τη μορφοποίηση εγγράφων με το Aspose.Words - Εκπαιδευτικά σεμινάρια
 
@@ -50,13 +43,3 @@
 Μάθετε πώς να συγκρίνετε αποτελεσματικά εκδόσεις εγγράφων χρησιμοποιώντας το Aspose.Words για Python. Οδηγός βήμα προς βήμα με πηγαίο κώδικα για έλεγχο αναθεωρήσεων. Βελτιώστε τη συνεργασία και αποτρέψτε σφάλματα.
 ### [Κατακτώντας Τεχνικές Μορφοποίησης Εγγράφων για Οπτικό Εντυπωσιακό Αποτέλεσμα](./document-formatting-techniques/)
 Μάθετε πώς να τελειοποιείτε τη μορφοποίηση εγγράφων χρησιμοποιώντας το Aspose.Words για Python. Δημιουργήστε οπτικά ελκυστικά έγγραφα με στυλ γραμματοσειράς, πίνακες, εικόνες και πολλά άλλα. Οδηγός βήμα προς βήμα με παραδείγματα κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

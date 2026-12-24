@@ -22,10 +22,6 @@ title: docx'i txt olarak kaydet – Denklemleri LaTeX'e aktar
 url: /tr/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i txt olarak kaydet – Denklemleri LaTeX'e aktar
 
 Hiç **docx'i txt olarak kaydetmek** gerekti ve içindeki matematiğin anlamsız bir hal alacağından endişe ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, Office Math nesneleri içeren Word dosyalarından düz metin çıkarmaya çalıştığında bu sorunla karşılaşıyor. İyi haber? Birkaç C# satırı ve doğru seçeneklerle, **denklemleri LaTeX'e dönüştürebilir** ve belgenin geri kalanını sıradan metin haline getirebilirsiniz.
@@ -200,8 +196,3 @@ LaTeX olarak denklemleri koruyarak **docx'i txt olarak kaydetmek** için ihtiyac
 Sırada ne var? Oluşturulan `.txt` dosyasını LaTeX'i anlayan bir Markdown işlemcisine yönlendirmeyi deneyin veya LaTeX parçacıklarını bilimsel bir yayın akışına besleyin. Benzer seçenek nesneleriyle diğer dışa aktarma formatlarını (HTML, PDF) da deneyebilirsiniz—Aspose bunu zahmetsiz kılar.
 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın. Kodlamaktan keyif alın ve Word'ü temiz, aranabilir düz metne dönüştürmenin sadeliğinin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

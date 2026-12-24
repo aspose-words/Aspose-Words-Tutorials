@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกเอกสาร
-
 
 การแบ่งเอกสารเป็นส่วนสำคัญของการประมวลผลคำและเอกสาร ช่วยให้ผู้ใช้สามารถแบ่งเอกสารขนาดใหญ่เป็นส่วนย่อยที่จัดการได้ Aspose.Words สำหรับ Java นำเสนอบทช่วยสอนที่ครอบคลุมเกี่ยวกับการแบ่งเอกสาร ช่วยให้นักพัฒนาสามารถแบ่งเอกสารได้อย่างมีประสิทธิภาพตามเกณฑ์เฉพาะ
 
@@ -43,13 +36,3 @@
 เรียนรู้วิธีแยกเนื้อหาเอกสารตามหน้าต่างๆ โดยใช้ Aspose.Words สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับนี้จะช่วยให้คุณกลายเป็นผู้เชี่ยวชาญได้ในเวลาอันรวดเร็ว
 ### [เทคนิคการแยกและแยกเอกสาร](./document-splitting-extraction-techniques/)
 เรียนรู้การแยกและแยกเอกสารโดยใช้ Aspose.Words สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับการจัดการอย่างมีประสิทธิภาพ ปลดล็อกพลังของ Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

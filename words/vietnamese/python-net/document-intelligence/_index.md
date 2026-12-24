@@ -7,12 +7,7 @@ weight: 12
 url: /vi/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trí thông minh tài liệu
-
 
 Document Intelligence là một lĩnh vực tiên tiến tận dụng AI và máy học để trích xuất thông tin chi tiết từ tài liệu. Aspose.Words for Python cung cấp hướng dẫn toàn diện về Document Intelligence, giúp các nhà phát triển mở khóa giá trị ẩn trong tài liệu của họ.
 
@@ -31,9 +26,3 @@ Bằng cách làm chủ Document Intelligence với Aspose.Words for Python, cá
 ## Hướng dẫn Python Document Intelligence
 ### [Trí thông minh tài liệu chính](./master-document-intelligence/)
 Làm chủ trí thông minh tài liệu với Aspose.Words cho Python. Tự động hóa quy trình làm việc, phân tích dữ liệu và xử lý tài liệu hiệu quả. Bắt đầu ngay!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

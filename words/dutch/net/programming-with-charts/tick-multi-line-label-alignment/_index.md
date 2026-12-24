@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Selecteer de uitlijning van labels met meerdere regels in een grafiek
 
 ## Invoering
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Stap 1: Stel uw documentenmap in
 
 Allereerst moeten we het pad naar uw documentmap opgeven. Dit is waar uw Word-document wordt opgeslagen.
-
 
 Laten we het pad naar uw documentmap definiëren. Vervangen `"YOUR DOCUMENT DIRECTORY"` met het daadwerkelijke pad waar u uw document wilt opslaan.
 
@@ -133,14 +126,3 @@ U kunt ondersteuning krijgen van de [Aspose communityforum](https://forum.aspose
 ### Wat zijn de systeemvereisten voor Aspose.Words voor .NET?
 
 Aspose.Words voor .NET vereist een .NET-omgeving. Specifieke systeemvereisten vindt u in de [documentatie](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

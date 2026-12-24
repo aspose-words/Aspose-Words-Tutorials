@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa thông tin cá nhân
 
 ## Giới thiệu
@@ -97,14 +91,3 @@ Bạn có thể ghé thăm Aspose.Words [diễn đàn hỗ trợ](https://forum.
 ### Aspose.Words còn cung cấp những tính năng nào khác?
 
 Aspose.Words được tích hợp nhiều tính năng. Bạn có thể tạo, chỉnh sửa, chuyển đổi và thao tác tài liệu theo nhiều cách. Để biết danh sách đầy đủ, hãy xem [tài liệu](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

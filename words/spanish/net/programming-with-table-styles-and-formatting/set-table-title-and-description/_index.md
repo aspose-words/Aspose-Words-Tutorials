@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer título y descripción de la tabla
 
 ## Introducción
@@ -102,14 +96,3 @@ No, pero puedes empezar con un [prueba gratuita](https://releases.aspose.com/).
 
 ### ¿Qué pasa si quiero guardar el documento en un formato diferente?
 Aspose.Words admite el guardado en varios formatos como PDF, HTML y más.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빌더로 문서 삽입
 
 ## 소개
@@ -130,14 +124,3 @@ Aspose.Words for .NET은 개발자가 Word 문서를 프로그래밍 방식으�
 
 ### 더 많은 리소스와 지원은 어디에서 찾을 수 있나요?  
 자세한 내용은 다음을 확인하세요. [선적 서류 비치](https://reference.aspose.com/words/net/)또는 방문하세요 [지원 포럼](https://forum.aspose.com/c/words/8) 도움이 필요하면.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

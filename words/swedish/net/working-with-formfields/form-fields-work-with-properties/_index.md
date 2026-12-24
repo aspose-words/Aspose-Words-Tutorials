@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formulärfält fungerar med egenskaper
 
 ## Introduktion
@@ -130,14 +124,3 @@ För support kan du besöka Aspose.Words-forumet. [här](https://forum.aspose.co
 
 ### Var kan jag hitta dokumentationen för Aspose.Words för .NET?
 Du hittar den fullständiga dokumentationen [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

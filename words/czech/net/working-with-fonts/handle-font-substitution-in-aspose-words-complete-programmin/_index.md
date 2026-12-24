@@ -44,10 +44,6 @@ title: Zpracování náhrady písma v Aspose.Words – Kompletní programovací 
 url: /cs/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování náhrady písma v Aspose.Words – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **zpracovat náhradu písma**, když Word dokument odkazuje na písmo, které není nainstalováno na serveru? Nejste v tom sami. V mnoha reálných aplikacích – například generátorech faktur nebo automatizovaných službách pro tvorbu zpráv – chybějící písma způsobují tiché náhrady, které zničí rozvržení.  
@@ -259,15 +255,8 @@ Co dál? Zkuste kombinovat tuto logiku s **dynamickým načítáním písem** (`
 
 Máte složitý scénář náhrady písma, se kterým bojujete? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování!
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

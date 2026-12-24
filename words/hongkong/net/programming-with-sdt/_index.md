@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Sdt 進行文字處理
 
 Aspose.Words for .NET 教學讓您深入探索程式庫的功能，並學習如何使用結構化內容控制項 (SDT) 在 Word 中使用結構化內容進行程式設計。這些逐步教學將引導您完成在 Word 文件中建立、操作和從 SDT 控制項提取資料所需的步驟。
@@ -44,13 +38,3 @@ Aspose.Words for .NET 教學讓您深入探索程式庫的功能，並學習如�
 | [使用 Aspose.Words 在 C# 中建立含純文字控制項的 Word 文件](./create-word-document-with-a-plain-text-control-in-c-using-as/) |  |
 | [程式化建立 Word 文件 – 新增內容控制項與佔位符](./create-word-document-programmatically-add-content-control-an/) |  |
 | [如何在 C# 中使用 Aspose.Words 建立內容控制項](./how-to-create-content-control-in-c-with-aspose-words/) |本教學說明如何使用 Aspose.Words for .NET 在 C# 中建立並設定內容控制項。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

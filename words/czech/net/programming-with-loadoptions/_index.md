@@ -7,12 +7,6 @@
 "weight": 1610
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu s Loadoptions
 
 Výukové programy Aspose.Words pro .NET nabízejí cenný zdroj pro vývojáře, kteří si chtějí osvojit zpracování textu pomocí funkce LoadOptions. Tyto výukové programy podrobně pokrývají různé funkce a techniky načítání dokumentů Wordu do aplikací .NET. Ať už potřebujete zadat konkrétní možnosti načítání, ošetřit chyby při načítání dokumentů nebo upravit nastavení písma, tyto výukové programy vás krok za krokem provedou k dosažení vašich cílů.
@@ -50,13 +44,3 @@ V těchto tutoriálech se naučíte, jak používat LoadOptions k načítání d
 | [Jak zachytit varování – nakonfigurujte LoadOptions pro chybějící písma](./how-to-capture-warnings-configure-load-options-for-missing-f/) | Naučte se zachytit varování při načítání dokumentů a nastavit LoadOptions pro chybějící písma v Aspose.Words pro .NET. |
 | [Obnovit poškozený DOCX – Kompletní průvodce C# pro opravu a uložení souborů](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) | Naučte se, jak opravit poškozené soubory DOCX a uložit je pomocí Aspose.Words pro .NET v C#. |
 | [Povolit režim obnovy – Obnovit poškozený dokument Word](./enable-recovery-mode-recover-corrupted-word-document/) | Naučte se, jak povolit režim obnovy a obnovit poškozené dokumenty Word pomocí Aspose.Words pro .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

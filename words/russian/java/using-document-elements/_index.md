@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование элементов документа
-
 
 Если вы разработчик Java, который хочет использовать мощь Aspose.Words для Java в своих задачах по обработке документов, вы попали по адресу. В этой статье мы покажем вам, как эффективно использовать элементы документа с помощью учебных пособий Aspose.Words для Java.
 
@@ -140,9 +133,3 @@
 
 ### [Как создать структурированный тег документа в Java с использованием Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 Научитесь создавать структурированные теги документа в Java с помощью Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

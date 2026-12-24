@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # セクションのインデックスによるアクセス
-
 
 ## 導入
 
@@ -148,15 +141,3 @@ doc.Sections.Add(newSection);
 ### Aspose.Words for .NET に関する詳細なドキュメントはどこで入手できますか?
 
 詳細なAPIドキュメントは以下をご覧ください。 [ここ](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

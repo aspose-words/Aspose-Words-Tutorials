@@ -23,10 +23,6 @@ title: Jak exportovat LaTeX z Wordu – krok za krokem průvodce v C#
 url: /cs/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat LaTeX z Wordu – Kompletní C# tutoriál
 
 Už jste se někdy zamýšleli **jak exportovat LaTeX z Wordu** bez ručního kopírování každé rovnice? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují podkladový LaTeX kódy rovnic vložených v souboru `.docx`. Dobrá zpráva? S několika řádky C# a knihovnou Aspose.Words můžete Word převést na TXT a automaticky získat LaTeX.
@@ -215,8 +211,3 @@ Probrali jsme **jak exportovat latex** z Word dokumentu pomocí Aspose.Words, uk
 Jste připraveni na další výzvu? Zkuste převést celou složku výzkumných prací, nebo rozšířit kód o generování kompletního LaTeX reportu, který zahrnuje jak text, tak rovnice. Možnosti jsou neomezené a nyní máte spolehlivý nástroj ve svém arzenálu.
 
 Šťastné kódování a ať jsou vaše LaTeX exporty bez chyb!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

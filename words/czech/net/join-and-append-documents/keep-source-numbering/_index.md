@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachovat číslování zdrojů
 
 ## Zavedení
@@ -99,15 +93,3 @@ Pro zpracování výjimek, které mohou nastat během procesu importu, použijte
 
 ### Kde najdu podrobnější dokumentaci k Aspose.Words pro .NET?
 Navštivte [dokumentace](https://reference.aspose.com/words/net/) pro komplexní průvodce a reference API.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

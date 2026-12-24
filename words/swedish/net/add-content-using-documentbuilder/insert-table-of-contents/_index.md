@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga innehållsförteckning i Word-dokument
 
 ## Introduktion
@@ -136,14 +130,3 @@ Ja, Aspose.Words garanterar kompatibilitet med olika versioner av Microsoft Word
 
 ### Var kan jag hitta mer hjälp och support för Aspose.Words?
 För mer hjälp, besök [Aspose.Words Forum](https://forum.aspose.com/c/words/8) eller kolla in [officiell dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

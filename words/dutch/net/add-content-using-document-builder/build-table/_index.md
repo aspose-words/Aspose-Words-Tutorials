@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een Word-document met een tabel met behulp van Aspose.Words
   
 Dit voorbeeld laat zien hoe u een Word-document met een tabel maakt met behulp van de Aspose.Words-bibliotheek voor .NET. De code initialiseert een nieuw document, construeert een tabel met twee rijen en formatteert de cellen met verschillende stijlen en oriëntaties. U leert hoe u de inhoud en uitlijning van cellen kunt bewerken en hoe u programmatisch een gestructureerd document kunt maken.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/build-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies:  
 1. Installeer Aspose.Words voor .NET:
    - NuGet Package Manager gebruiken:
@@ -38,13 +26,3 @@ Dit voorbeeld laat zien hoe u een Word-document met een tabel maakt met behulp v
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

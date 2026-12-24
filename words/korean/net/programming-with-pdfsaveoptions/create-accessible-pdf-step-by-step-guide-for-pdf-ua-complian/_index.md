@@ -23,10 +23,6 @@ title: 접근성 PDF 만들기 – PDF/UA 준수를 위한 단계별 가이드
 url: /ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 접근성 있는 PDF 만들기 – 전체 튜토리얼
 
 Word 문서에서 **접근성 있는 PDF**를 서드‑파티 도구 없이 바로 만들고 싶었던 적 있나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 특히 정부 계약이나 포괄적인 웹 포털을 위해 PDF/UA(Universal Accessibility) 표준을 충족하는 PDF를 생성해야 합니다. 이 가이드에서는 **접근성 있는 PDF 생성** 절차를 정확히 안내하고, **규정 준수 설정 방법**을 보여주며, Aspose.Words for .NET을 사용해 **PDF/UA 만들기**까지 다룹니다.
@@ -176,8 +172,3 @@ namespace AccessiblePdfDemo
 다음 단계는 커스텀 메타데이터 추가, PDF/UA 호환 폰트 삽입, 혹은 폴더 전체를 일괄 처리하는 것입니다. 동일한 원칙을 적용하면 사용자는 진정으로 포괄적인 콘텐츠를 경험하게 됩니다.
 
 궁금한 점이 있거나 워크플로우를 확장한 사례가 있다면 댓글로 알려 주세요. 코딩 즐겁게, PDF는 언제나 접근 가능하게 유지하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

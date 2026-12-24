@@ -24,10 +24,6 @@ title: Как установить тень для фигуры в Aspose.Words 
 url: /ru/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить тень для фигуры в Aspose.Words – Полное руководство
 
 Когда‑то задавались вопросом **как установить тень** для фигуры, не просматривая бесконечные API‑документы? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужна лёгкая падающая тень для диаграммы, логотипа или выноски в документе Word. Хорошая новость? Это проще простого с Aspose.Words for Java, и это можно сделать всего в нескольких строках кода.
@@ -231,8 +227,3 @@ shadowFormat.setColor(Color.fromArgb(0, 0, 255));
 Если это руководство оказалось полезным, оставьте комментарий, поделитесь своими вариантами или изучите наши другие уроки по **форматированию фигур**, **текстовым эффектам** и **конвертации документов**. Приятного кодинга! 
 
 ![пример установки тени для фигуры](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

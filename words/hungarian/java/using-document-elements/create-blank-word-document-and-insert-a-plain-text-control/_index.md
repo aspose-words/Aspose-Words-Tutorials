@@ -59,10 +59,6 @@ title: Üres Word-dokumentum létrehozása és egyszerű szöveges vezérlő bes
 url: /hu/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása és egyszerű szövegvezérlő beszúrása
 
 Ha programozott módon **blank Word document**-ot kell létrehoznod, ez az útmutató megmutatja, hogyan teheted meg C#-ban. Megtanulod, hogyan **insert plain text control**, **set placeholder text**, **add placeholder name**, és végül **save document as docx**. A lépések teljesen önállóak, így a kódot bármely .NET projektbe bemásolhatod és azonnal futtathatod.
@@ -239,8 +235,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Szövegbevitelű űrlapmező beszúrása Word dokumentumba](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Word dokumentum létrehozása táblázattal az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/build-table/)
 - [Word dokumentum fejléccel és lábléccel az Aspose.Words használatával](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

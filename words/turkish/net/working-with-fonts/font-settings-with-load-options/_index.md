@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yükleme Seçenekleriyle Yazı Tipi Ayarları
 
 ## giriiş
@@ -101,14 +95,3 @@ Evet, Aspose.Words for .NET, DOC, DOCX ve diğerleri de dahil olmak üzere çok 
 
 ### Bu yazı tipi ayarlarını aynı anda birden fazla belgeye uygulayabilir miyim?
 Kesinlikle! Birden fazla belge arasında geçiş yapabilir ve her birine aynı yazı tipi ayarlarını uygulayabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

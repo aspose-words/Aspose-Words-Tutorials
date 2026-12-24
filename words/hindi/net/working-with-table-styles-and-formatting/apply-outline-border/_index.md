@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके Word में किसी तालिका पर आउटलाइन बॉर्डर लागू करें
 
 Aspose.Words for .NET, Word दस्तावेज़ प्रोसेसिंग के लिए एक शक्तिशाली लाइब्रेरी है। यह उदाहरण दर्शाता है कि आउटलाइन बॉर्डर लगाकर, टेबल को बीच में रखकर और टेबल सेल में हल्का हरा बैकग्राउंड जोड़कर टेबल को कैसे फ़ॉर्मेट किया जाए। चाहे आप जटिल Word दस्तावेज़ों के साथ काम कर रहे हों या फ़ॉर्मेटिंग पर सटीक नियंत्रण की आवश्यकता हो, Aspose.Words प्रक्रिया को सरल बनाता है। इस लाइब्रेरी द्वारा प्रदान की गई मज़बूत और अनुकूलन योग्य सुविधाओं के साथ अपने Word दस्तावेज़ों को प्रोग्रामेटिक रूप से बेहतर बनाएँ।
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 
 ### आवश्यक शर्तें  
@@ -48,12 +35,3 @@ Aspose.Words for .NET, Word दस्तावेज़ प्रोसेसि
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

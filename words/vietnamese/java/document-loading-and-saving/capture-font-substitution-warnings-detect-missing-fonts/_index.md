@@ -20,10 +20,6 @@ title: Ghi lại Cảnh báo Thay thế Phông chữ – Phát hiện Phông ch�
 url: /vi/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ghi lại Cảnh báo Thay thế Phông chữ – Phát hiện Phông chữ Thiếu
 
 Bạn đã bao giờ cần **ghi lại cảnh báo thay thế phông chữ** khi mở một tệp Word, chỉ để phát hiện ra rằng một kiểu chữ quan trọng đang thiếu? Bạn không phải là người duy nhất. Trong nhiều quy trình doanh nghiệp, một phông chữ thiếu có thể biến một báo cáo được định dạng hoàn hảo thành một mớ hỗn độn, và manh mối duy nhất bạn nhận được là một cảnh báo im lặng mà hầu hết các nhà phát triển không bao giờ thấy.
@@ -178,8 +174,3 @@ Muốn tiến xa hơn? Hãy thử:
 * **Quét toàn bộ thư mục** các tài liệu để tìm phông chữ thiếu và tạo báo cáo tóm tắt.
 
 Đó là tất cả trong thời điểm này—chúc bạn lập trình vui vẻ, và mong tài liệu của bạn luôn hiển thị đúng kiểu chữ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

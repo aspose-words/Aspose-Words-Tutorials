@@ -35,10 +35,6 @@ title: Dịch file docx sang tiếng Pháp bằng AI trong C#
 url: /vi/net/ai-powered-document-processing/translate-docx-to-french-with-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dịch file docx sang tiếng Pháp bằng AI trong C#
 
 Nếu bạn cần **dịch docx sang tiếng Pháp** nhanh chóng, hướng dẫn này sẽ cho bạn một giải pháp C# hoàn chỉnh sử dụng AI để dịch tài liệu. Bạn sẽ thấy cách đặt ngôn ngữ đích, dịch tài liệu Word, và thậm chí dịch hàng loạt tài liệu mà không rời khỏi IDE.
@@ -206,17 +202,10 @@ Tiếp theo, hãy khám phá các ngôn ngữ đích khác bằng cách thay đ�
 
 Chúc lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Using Themes and Styles in Word Document](/words/english/net/programming-with-styles-and-themes/)
 - [Set Theme Properties in Word Document](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

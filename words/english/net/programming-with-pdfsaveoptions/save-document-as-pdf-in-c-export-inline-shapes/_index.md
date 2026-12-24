@@ -42,10 +42,6 @@ title: Save Document as PDF in C# – Export Inline Shapes
 url: /net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as PDF in C# – Export Inline Shapes
 
 Ever wondered how to **save document as PDF** directly from C# without losing the layout of floating images? You're not the only one. Many developers hit a snag when a Word file contains pictures or text boxes that float above the text—those elements often disappear or shift when you simply call `doc.Save("output.pdf")`.  
@@ -241,16 +237,9 @@ Give it a spin: try converting a complex report with multiple floating images, t
 
 Feel free to drop a comment if you hit any snags or discover a clever shortcut. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

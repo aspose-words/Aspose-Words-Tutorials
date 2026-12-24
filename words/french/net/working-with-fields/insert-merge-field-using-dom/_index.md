@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un champ de fusion à l'aide de DOM
 
 ## Introduction
@@ -129,14 +123,3 @@ Aspose.Words prend en charge plusieurs versions de .NET, notamment .NET Framewor
 
 ###  Où puis-je trouver la documentation de l'API pour Aspose.Words ?
 La documentation de l'API est disponible [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

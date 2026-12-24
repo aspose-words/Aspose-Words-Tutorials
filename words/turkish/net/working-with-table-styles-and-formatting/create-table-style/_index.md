@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words kullanarak Word Belgesinde Biçimlendirilmiş Tablo Oluşturma
 
 Bu eğitimde, Aspose.Words for .NET kullanarak özelleştirilmiş bir tablo içeren bir Word belgesi oluşturma sürecinde size yol göstereceğiz. Yeni bir belgeyi nasıl başlatacağınızı, tablo satırlarını ve sütunlarını nasıl ekleyeceğinizi ve belirli kenarlık ayarları ve dolgu ile özel bir tablo stilini nasıl uygulayacağınızı öğreneceksiniz. Sonunda, ihtiyaçlarınıza uyan biçimlendirilmiş bir tablo içeren tam biçimlendirilmiş bir Word belgesini kaydedebileceksiniz.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları:
 Aspose.Words for .NET'i kullanmaya başlamak için şu adımları izleyin:
 
@@ -43,12 +31,3 @@ Aspose.Words for .NET'i kullanmaya başlamak için şu adımları izleyin:
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Rechthoekvorm maken in Word met Aspose.Words – Stapsgewijze handleiding
 url: /nl/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak rechthoekige vorm in Word met Aspose.Words – Stapsgewijze gids
 
 Heb je ooit **een rechthoekige vorm** in een Word‑bestand moeten **maken**, maar wist je niet waar te beginnen? Je bent niet de enige—ontwikkelaars vragen vaak: “hoe voeg ik een schaduw toe aan een vorm en houd ik het document toch bewerkbaar?” In deze tutorial beantwoorden we dat en laten we je ook zien hoe je **schaduw toevoegt**, **de vormgrootte instelt**, en **een Word‑document opslaat**, allemaal in één vloeiende stroom.
@@ -187,8 +183,3 @@ Je weet nu hoe je **een rechthoekige vorm** in een Word‑bestand maakt met Aspo
 Klaar voor de volgende uitdaging? Probeer de rechthoek te vervangen door een vorm met afgeronde hoeken, experimenteer met verschillende schaduwkleur­en, of embed de vorm in een tabelcel. Elke aanpassing versterkt dezelfde kernconcepten die we hier hebben behandeld.
 
 Als je deze gids nuttig vond, deel hem, laat een reactie achter met je eigen variaties, of verken onze andere tutorials over Word‑automatisering, zoals het invoegen van afbeeldingen of het genereren van tabellen met Aspose.Words. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

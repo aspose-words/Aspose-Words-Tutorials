@@ -26,10 +26,6 @@ title: 'options d''enregistrement PDF : convertir le DOCX en PDF avec des balise
 url: /fr/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Convertir DOCX en PDF et Exporter les formes en balises inline
 
 Vous vous êtes déjà demandé comment les **pdf save options** peuvent vous aider à **convertir docx en pdf** tout en gardant les formes flottantes bien rangées ? Vous n'êtes pas le seul. De nombreux développeurs rencontrent un problème lorsque leurs documents Word contiennent des images, des zones de texte ou des objets de dessin qui se déplacent après la conversion.  
@@ -188,8 +184,3 @@ Essayez, ajustez les options selon votre projet, et laissez la bibliothèque fai
 ---
 
 ![Diagramme illustrant les options d'enregistrement PDF en action](image.png "diagramme des options d'enregistrement PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

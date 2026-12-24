@@ -37,10 +37,6 @@ title: Cara menandatangani dokumen Word di C# menggunakan sertifikat X509
 url: /id/java/document-security/how-to-sign-word-document-in-c-using-an-x509-certificate/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menandatangani dokumen Word di C# menggunakan sertifikat X509
 
 Jika Anda perlu **menandatangani dokumen Word** secara programatis, tutorial ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan belajar cara **memuat sertifikat x509** dari file *.pfx*, mengonfigurasi level tanda tangan, dan menghasilkan tanda tangan XML yang sesuai standar yang dapat dilampirkan ke kontrak.  
@@ -221,8 +217,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Mendeteksi Tanda Tangan Digital pada Dokumen Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Mengakses dan Memverifikasi Tanda Tangan di Dokumen Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Menandatangani Garis Tanda Tangan yang Ada di Dokumen Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

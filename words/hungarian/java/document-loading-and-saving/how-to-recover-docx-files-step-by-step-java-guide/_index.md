@@ -24,10 +24,6 @@ title: DOCX fájlok helyreállítása – Lépésről lépésre Java útmutató
 url: /hu/java/document-loading-and-saving/how-to-recover-docx-files-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet helyreállítani a DOCX fájlokat – Teljes Java útmutató
 
 Gondolkodtál már azon, **hogyan lehet helyreállítani a docx** fájlokat, amelyek nem nyílnak meg? Lehet, hogy a kollégád küldött egy Word dokumentumot, ami a fájlkezelőben rendben látszik, de a Word-et azonnal összeomlasztja. Ez frusztráló helyzet, különösen, ha a tartalom időkritikus. A jó hír? Az Aspose.Words for Java segítségével **beállíthatod a helyreállítási módot**, **megjavíthatod a sérült Word fájlt**, és **elmentheted a helyreállított dokumentumot** gond nélkül.
@@ -186,8 +182,3 @@ Készen állsz a termelésbe helyezni? Szerezd be a legújabb Aspose.Words JAR�
 *Boldog kódolást, és legyenek a DOCX fájljaid mindig egészségesek!* 
 
 ![hogyan lehet helyreállítani a docx](/images/how-to-recover-docx.png "Ábra a docx helyreállításáról Aspose.Words használatával")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

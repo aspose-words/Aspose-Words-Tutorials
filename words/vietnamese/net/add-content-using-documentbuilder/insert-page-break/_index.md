@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Ngắt Trang trong Tài liệu Word bằng Aspose.Words
 Trong hướng dẫn tương tác này, bạn sẽ học cách thêm ngắt trang vào tài liệu Word một cách lập trình bằng Aspose.Words for .NET. Bằng cách tạo một đối tượng Document và sử dụng DocumentBuilder, bạn có thể kiểm soát vị trí bắt đầu các trang mới, điều này rất quan trọng cho việc định dạng báo cáo, hoá đơn hoặc bất kỳ tài liệu đa phần nào. Hãy làm theo ví dụ từng bước để xem mã thực thi và xem trước tệp kết quả.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Nếu dataDir thiếu dấu gạch chéo cuối cùng, tên tệp sẽ đư�
 
 **Q: Tôi có thể tái sử dụng cùng một thể hiện DocumentBuilder để chèn nhiều ngắt trong toàn bộ tài liệu không?**
 A: Đúng, cùng một DocumentBuilder có thể được sử dụng liên tục; mỗi lần gọi InsertBreak sẽ chèn một ngắt tại vị trí con trỏ hiện tại của builder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

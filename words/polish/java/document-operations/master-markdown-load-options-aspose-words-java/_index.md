@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie opcji ładowania Markdown w Aspose.Words dla Java
 
 Dowiedz się, jak wykorzystać moc Aspose.Words for Java, aby skutecznie zarządzać dokumentami markdown. Ten przewodnik pokaże Ci, jak zachować puste linie i rozpoznawać formatowanie podkreślenia w swoich projektach.
@@ -187,13 +180,3 @@ A5: Upewnij się, że plik licencji jest prawidłowo odwoływany w kodzie i rozw
 - **Wsparcie**: [Fora Aspose w celu uzyskania pomocy](https://forum.aspose.com/c/words/10)
 
 Dzięki tym spostrzeżeniom i zasobom jesteś dobrze przygotowany do wykorzystania Aspose.Words for Java w swoich projektach markdown-to-Word. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

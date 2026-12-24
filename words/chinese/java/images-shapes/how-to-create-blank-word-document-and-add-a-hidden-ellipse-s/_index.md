@@ -47,10 +47,6 @@ title: 如何在 C# 中创建空白 Word 文档并添加隐藏的椭圆形
 url: /zh/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建空白 Word 文档并添加隐藏的椭圆形状
 
 如果您需要 **创建空白 Word 文档** 并包含一个不可见的图形，本指南将精确演示操作步骤。教程结束时，您将拥有一个看似空白但实际上存有隐藏椭圆形状的 .docx 文件。
@@ -227,8 +223,3 @@ namespace HiddenShapeDemo
 
 - [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
 - [使用阴影矩形创建 Word 文档 – 步骤指南](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

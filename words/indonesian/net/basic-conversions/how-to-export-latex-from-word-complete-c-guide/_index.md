@@ -25,10 +25,6 @@ title: Cara Mengekspor LaTeX dari Word – Panduan Lengkap C#
 url: /id/net/basic-conversions/how-to-export-latex-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor LaTeX dari Word – Panduan Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara mengekspor LaTeX** dari file Microsoft Word tanpa menyalin setiap persamaan secara manual? Anda bukan satu-satunya. Banyak pengembang perlu memindahkan dokumen yang penuh matematika ke alur kerja yang ramah LaTeX—pikirkan makalah penelitian, solusi pekerjaan rumah, atau pipeline laporan otomatis.  
@@ -204,8 +200,3 @@ Dari sini Anda mungkin:
 * Menggabungkan pendekatan ini dengan generator Markdown untuk menghasilkan situs dokumentasi lengkap.
 
 Cobalah pada proyek Anda sendiri—mungkin tesis yang kini berada di Word dapat hidup di LaTeX tanpa harus mengetik ulang setiap persamaan. Jika Anda mengalami kendala, tinggalkan komentar di bawah; selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

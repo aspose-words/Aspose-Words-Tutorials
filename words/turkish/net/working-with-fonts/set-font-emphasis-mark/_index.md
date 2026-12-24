@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipi Vurgu İşaretini Ayarla
 
 ## giriiş
@@ -112,14 +106,3 @@ Aspose topluluğundan ve destek ekibinden destek almak için şu adresi ziyaret 
 ### Aspose.Words for .NET'i diğer .NET framework'leriyle birlikte kullanabilir miyim?
 
 Evet, Aspose.Words for .NET, .NET Core ve .NET 5/6 dahil olmak üzere çeşitli .NET çerçeveleriyle uyumludur.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: วิธีสร้างเทมเพลตเอกสารแล�
 url: /th/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเทมเพลตเอกสารและเติมข้อมูลใน C#
 
 หากคุณต้องการ **generate document template** ไฟล์ที่สามารถนำกลับมาใช้ใหม่สำหรับใบแจ้งหนี้, สัญญา หรือรายงาน คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เรียนรู้การ **populate word template** ตัวแปรแทนที่, แทนที่ด้วยค่าจริง, และในที่สุด **fill docx template** ไฟล์โดยโปรแกรม
@@ -223,8 +219,3 @@ Verification – name found: True
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Generate Word Document](/words/english/java/word-processing/generate-word-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

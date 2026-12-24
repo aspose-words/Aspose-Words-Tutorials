@@ -20,10 +20,6 @@ title: docx を txt に保存 – Aspose.Words で数式を LaTeX にエクス�
 url: /ja/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt として保存 – Aspose.Words で Word の数式を LaTeX にエクスポート
 
 Ever needed to **save docx as txt** but kept hitting a wall when your document contains Office Math? You’re not alone. Most developers assume a plain‑text export will simply strip everything away, yet the equations vanish, leaving you with an unreadable mess.  
@@ -218,8 +214,3 @@ If you’re looking to **convert docx to txt** for downstream processing, or you
 Happy coding, and may your conversions be error‑free!  
 
 コーディングを楽しんで、変換がエラーなく行われますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

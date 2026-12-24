@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera smart konstform
-
 
 ## Introduktion
 
@@ -111,14 +104,3 @@ Du kan få stöd genom att besöka [Aspose supportforum](https://forum.aspose.co
 ### 5. Kan jag manipulera SmartArt-former programmatiskt?
 
 Ja, Aspose.Words låter dig manipulera SmartArt-former programmatiskt. Kontrollera [dokumentation](https://reference.aspose.com/words/net/) för detaljerade instruktioner.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

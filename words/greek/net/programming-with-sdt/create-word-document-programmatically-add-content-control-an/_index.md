@@ -37,10 +37,6 @@ title: Δημιουργία εγγράφου Word προγραμματιστικ
 url: /el/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word προγραμματιστικά – προσθήκη ελέγχου περιεχομένου και κράτησης θέσης
 
 Αν χρειάζεστε **create word document programmatically**, αυτό το tutorial σας δείχνει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να **add content control to word**, να του δώσετε έναν περιγραφικό τίτλο και να **set placeholder text word** ώστε οι τελικοί χρήστες να μπορούν να συμπληρώνουν δεδομένα αργότερα.
@@ -232,8 +228,3 @@ class Program
 - [Δημιουργία Νέου Εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Δημιουργία Εγγράφου Word με Κεφαλίδα και Υποσέλιδο Χρησιμοποιώντας Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

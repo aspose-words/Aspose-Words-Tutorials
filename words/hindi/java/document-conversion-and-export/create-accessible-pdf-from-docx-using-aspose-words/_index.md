@@ -56,10 +56,6 @@ title: Aspose के साथ Word को PDF के रूप में सह
 url: /hi/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को PDF के रूप में सहेजें और Aspose के साथ इसे सुलभ बनाएं
 
 यदि आपको **save word as pdf** करने की आवश्यकता है जबकि यह सुनिश्चित करना है कि परिणामी फ़ाइल स्क्रीन रीडर्स के साथ काम करे, तो आप सही जगह पर आए हैं। इस ट्यूटोरियल में हम एक DOCX को PDF में बदलेंगे, एक्सेसिबिलिटी के लिए फ्लोटिंग शैप्स को टैग करेंगे, और एक ऐसा PDF आउटपुट करेंगे जो WCAG 2.1 AA के अनुरूप हो। आप यह भी देखेंगे कि `setExportFloatingShapesAsInlineTag(true)` फ़्लैग एक सुलभ परिणाम के लिए मुख्य सेटिंग क्यों है।
@@ -218,8 +214,3 @@ public class PdfShapeTagging {
 - [Aspose.Words for Java डॉक्यूमेंट कन्वर्ज़न API के साथ Word को PDF में बदलें](/words/java/document-converting/)
 - [Aspose.Words के साथ Java में DOCX को PDF में बदलें – डॉक्यूमेंट कन्वर्ज़न का उपयोग करके](/words/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java के साथ DOCX दस्तावेज़ों में वॉटरमार्क जोड़ें – कन्वर्ट और एक्सपोर्ट](/words/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

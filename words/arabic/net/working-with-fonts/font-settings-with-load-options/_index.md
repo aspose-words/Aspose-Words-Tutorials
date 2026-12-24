@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعدادات الخط مع خيارات التحميل
 
 ## مقدمة
@@ -101,14 +95,3 @@ Document doc = new Document(dataDir + "Rendering.docx", loadOptions);
 
 ### هل يمكنني تطبيق إعدادات الخط هذه على مستندات متعددة في وقت واحد؟
 بالتأكيد! يمكنك التنقل بين عدة مستندات وتطبيق نفس إعدادات الخط على كل منها.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

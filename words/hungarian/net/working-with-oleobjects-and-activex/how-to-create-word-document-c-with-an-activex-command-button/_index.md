@@ -37,10 +37,6 @@ title: Hogyan készítsünk Word-dokumentumot C#-ban egy ActiveX parancsgombbal
 url: /hu/net/working-with-oleobjects-and-activex/how-to-create-word-document-c-with-an-activex-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Word dokumentumot C#‑ban egy ActiveX parancsgombbal
 
 Ha **Word dokumentumot C#‑ban** kell létrehoznod, amely interaktív gombot tartalmaz, ez az útmutató pontosan megmutatja, hogyan. Az első két mondat végére már ismerni fogod az általános megközelítést, és a következő lépések végigvezetik a szükséges kódsorokon.
@@ -199,8 +195,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Hogyan adjunk hozzá ActiveX gombot egy Word dokumentumban az Aspose.Words segítségével](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Word dokumentum létrehozása ActiveX gombbal – C# útmutató](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

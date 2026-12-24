@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drucken von Dokumenten mit Seiteneinrichtung
-
 
 ## Einführung
 
@@ -100,14 +93,3 @@ Sicher! Sie können einen bestimmten Drucker angeben, indem Sie `setPrintService
 ### Wie speichere ich das ausgedruckte Dokument als PDF?
 
 Um das gedruckte Dokument als PDF zu speichern, können Sie Aspose.Words für Java verwenden, um das Dokument nach dem Drucken als PDF-Datei zu speichern.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

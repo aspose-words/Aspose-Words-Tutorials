@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm soát nội dung hộp văn bản phong phú
 
 ## Giới thiệu
@@ -129,15 +123,3 @@ Bạn có thể tạo nhiều `StructuredDocumentTag` các trường hợp và t
 
 ### Tôi có thể sử dụng Aspose.Words để chỉnh sửa tài liệu hiện có không?
 Có, Aspose.Words cho phép bạn mở, chỉnh sửa và lưu các tài liệu Word hiện có, bao gồm cả việc thêm hoặc cập nhật SDT.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

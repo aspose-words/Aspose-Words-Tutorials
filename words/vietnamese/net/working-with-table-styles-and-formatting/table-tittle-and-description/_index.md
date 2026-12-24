@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Tiêu đề & Mô tả vào Bảng trong Word bằng Aspose.Words
 
 Hướng dẫn này trình bày cách cải thiện tài liệu Word của bạn bằng cách thêm tiêu đề và mô tả vào bảng bằng Aspose.Words cho .NET. Bạn sẽ học cách thao tác các thuộc tính bảng trong tài liệu Word hiện có, cấu hình tùy chọn lưu để có khả năng tương thích mong muốn và đảm bảo định dạng được tối ưu hóa cho Word 2016. Mã ví dụ hướng dẫn bạn cách tải tài liệu, cập nhật thuộc tính bảng và lưu tệp với các thiết lập cấu hình chính xác.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/table-tittle-and-description" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt:
 
 Để bắt đầu sử dụng Aspose.Words cho .NET và chạy ví dụ này, hãy làm theo các bước đơn giản sau:
@@ -39,12 +27,3 @@ Hướng dẫn này trình bày cách cải thiện tài liệu Word của bạn
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

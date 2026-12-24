@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizace dat záložek v dokumentu Word
 
 ## Zavedení
@@ -132,14 +126,3 @@ Ano, Aspose.Words poskytuje `Remove` metoda na `Bookmarks` kolekce pro mazání 
 ### Existují nějaká omezení ohledně obsahu záložek?
 
 I když můžete do záložek vkládat text a dokonce i formátovaný HTML, mohou existovat omezení týkající se složitých objektů, jako jsou obrázky nebo tabulky. Konkrétní podrobnosti naleznete v dokumentaci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Tóm tắt tài liệu Word bằng Aspose.Words AI – Hướng dẫn đ�
 url: /vi/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tóm tắt tài liệu Word bằng Aspose.Words AI – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **summarize Word document** nội dung mà không phải tự sao chép và dán các dòng? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **summarize Word document** các tệp bằng Aspose.Words AI một cách sạch sẽ, từ đầu đến cuối, và chúng tôi cũng sẽ chỉ cách **set API key environment** biến môi trường để engine có thể giao tiếp với OpenAI hoặc Google. Khi hoàn thành, bạn sẽ có thể **extract summary from report** các tệp chỉ trong vài dòng C#.
@@ -296,8 +292,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Tạo và Định dạng tài liệu Word trong Aspose.Words cho .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Thêm Watermark Văn bản trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

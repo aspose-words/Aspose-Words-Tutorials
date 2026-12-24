@@ -60,10 +60,6 @@ title: Πώς να χρησιμοποιήσετε το Aspose για να μετ
 url: /el/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το Aspose για να μετατρέψετε docx σε txt με εξισώσεις LaTeX
 
 Αν ψάχνετε για **πώς να χρησιμοποιήσετε το Aspose** για να μετατρέψετε ένα αρχείο Word .docx σε απλό κείμενο διατηρώντας κάθε εξίσωση ως καθαρό LaTeX, βρίσκεστε στο σωστό μέρος. Αυτό το tutorial σας οδηγεί βήμα‑βήμα μέσω των ακριβών βημάτων C#, εξηγεί γιατί κάθε ρύθμιση είναι σημαντική και δίνει πρακτικές συμβουλές για πραγματικά έργα, όπως pipelines ανάλυσης δεδομένων ή static‑site generators.
@@ -261,11 +257,3 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 - [Μετατροπή Docx σε Markdown με το Aspose Words – Πλήρης Οδηγός](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Αποθήκευση Εγγράφου ως Docx – Μετατροπή Markdown σε Word με Java](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Εξαγωγή Word σε Markdown – Οδηγός Java με χρήση Aspose Words](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

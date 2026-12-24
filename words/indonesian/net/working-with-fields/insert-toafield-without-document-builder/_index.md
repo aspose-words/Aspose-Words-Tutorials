@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Bidang TOA Tanpa Pembuat Dokumen
 
 ## Perkenalan
@@ -132,14 +126,3 @@ Ya, Anda dapat menambahkan kolom TA di lokasi tertentu dengan memasukkannya ke d
 
 ### Bagaimana cara menangani beberapa bidang TOA dalam satu dokumen?
 Anda dapat mengelola beberapa bidang TOA dengan menetapkan yang berbeda `EntryCategory` nilai dan memastikan setiap bidang TOA memfilter entri berdasarkan kategorinya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

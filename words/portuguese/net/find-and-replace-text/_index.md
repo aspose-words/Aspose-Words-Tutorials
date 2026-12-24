@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documento do Word - Localizar e substituir texto
 
 O tutorial "Localizar e Substituir Texto" explica como usar os recursos de "Localizar e Substituir" para fazer edições rápidas e eficientes em seus documentos do Word. Você aprenderá a pesquisar palavras, frases ou padrões específicos e substituí-los por novos conteúdos. Com essas técnicas, você pode automatizar tarefas de edição de texto, economizar tempo e melhorar a eficiência do seu fluxo de trabalho de processamento de documentos.
@@ -38,13 +32,3 @@ Quer você precise substituir palavras específicas, atualizar modelos de texto 
 | [Como substituir marcadores de posição em arquivos docx com Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Aprenda a substituir marcadores de posição em arquivos DOCX usando o Aspose.Words para .NET. Guia passo a passo detalhado. |
 | [Como mesclar correspondência em um documento com Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Aprenda a usar mesclagem de correspondência para gerar documentos personalizados com Aspose.Words para .NET. |
 | [Como gerar modelo de documento e preenchê-lo com dados em C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Aprenda a criar um modelo de documento Word e preenchê-lo com dados usando C# e Aspose.Words para .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

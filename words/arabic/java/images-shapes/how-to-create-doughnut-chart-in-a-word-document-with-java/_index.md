@@ -34,10 +34,6 @@ title: كيفية إنشاء مخطط دونات في مستند Word باستخ
 url: /ar/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط دونات في مستند Word باستخدام Java
 
 إذا كنت بحاجة إلى **إنشاء مخطط دونات** داخل ملف Word، فإن هذا الدليل يوضح لك حلاً كاملاً جاهزًا للتنفيذ. ستتعرف على كيفية **إدراج مخطط دائري**، تحويله إلى دونات، **تدوير المخطط الدائري** لتحقيق توازن أفضل، و**تنسيق المخطط الدائري** ليتماشى مع هوية علامتك التجارية. في النهاية ستحصل على مستند Word احترافي يمكن استخدامه في التقارير، لوحات التحكم، أو مرفقات البريد الإلكتروني الآلية.
@@ -209,8 +205,3 @@ Document saved successfully.
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [إدراج مخطط عمودي في مستند Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [إدراج مخطط مبعثر في مستند Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

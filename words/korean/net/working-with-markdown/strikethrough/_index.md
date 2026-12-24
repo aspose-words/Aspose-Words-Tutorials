@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 취소선
 
 ## 소개
@@ -85,14 +79,3 @@ Aspose 커뮤니티와 전문가로부터 지원을 받을 수 있습니다. [�
 
 ### Aspose.Words for .NET을 사용하여 다른 텍스트 서식 옵션을 적용할 수 있나요?
 물론입니다! Aspose.Words for .NET은 굵게, 기울임꼴, 밑줄 등 다양한 텍스트 서식 옵션을 지원합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

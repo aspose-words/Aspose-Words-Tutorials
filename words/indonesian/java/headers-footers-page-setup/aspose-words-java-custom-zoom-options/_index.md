@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Words Java: Panduan Lengkap untuk Opsi Zoom & Tampilan Kustom
 
 ## Perkenalan
@@ -243,13 +236,3 @@ Simpan dokumen multi-halaman Anda dengan batas halaman yang terlihat.
 
 ## Kesimpulan
 Dalam panduan ini, Anda telah mempelajari cara menggunakan Aspose.Words untuk Java guna menyesuaikan faktor pembesaran, mengatur berbagai jenis pembesaran, dan mengelola elemen visual seperti bentuk latar belakang dan batas halaman. Fitur-fitur ini memungkinkan Anda menyempurnakan penyajian dokumen secara terprogram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ title: docx를 txt로 저장 – Word 수식 내보내기 완전 가이드
 url: /ko/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Word 수식 내보내기 완전 가이드
 
 많은 분들이 **save docx as txt** 하면서 까다로운 수식들을 그대로 유지하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 순수 텍스트 출력이 필요하지만 수식을 활용 가능한 형태로 유지하고 싶을 때 벽에 부딪히곤 합니다.  
@@ -243,8 +239,3 @@ if __name__ == "__main__":
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하고, 프로젝트에 적용할 수 있는 다양한 API 기능과 대체 구현 방법을 단계별 예제로 제공합니다.
 
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

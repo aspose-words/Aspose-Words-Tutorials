@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフデータラベルをカスタマイズする
 
 ## 導入
@@ -141,15 +135,3 @@ Aspose.Words for .NET は、開発者がプログラムによって Word 文書�
 
 ### Aspose.Words for .NET のサポートはどこで受けられますか?
 訪問することができます [サポートフォーラム](https://forum.aspose.com/c/words/8) Aspose コミュニティと専門家からのヘルプと支援を受けられます。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

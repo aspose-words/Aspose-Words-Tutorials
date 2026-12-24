@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dil İçin Heceleme Sözlüğünü Yükle
 
 ## giriiş
@@ -117,14 +111,3 @@ Aspose.Words, PDF, DOCX, DOC, HTML ve daha birçok format dahil olmak üzere bel
 ### Aspose.Words'ü kullanmak için lisansa ihtiyacım var mı?
 
 Evet, Aspose.Words tam işlevsellik için bir lisans gerektirir. Bir lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/buy) veya geçici bir lisans alın [Burada](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

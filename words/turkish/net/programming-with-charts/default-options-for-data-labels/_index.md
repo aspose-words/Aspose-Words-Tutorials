@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Grafikteki Veri Etiketleri İçin Varsayılan Seçenekleri Ayarlama
 
 ## giriiş
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## Adım 1: Yeni Bir Belge Oluşturun
-
 
 Yolculuk yeni bir belge oluşturmak ve bir belgeyi başlatmakla başlar. `DocumentBuilder`. `DocumentBuilder` sınıfı, belge içeriğini kolayca düzenlemek için bir dizi yöntem sağlar.
 
@@ -150,16 +143,3 @@ Evet, Aspose.Words .NET Core ile uyumludur. Daha fazla bilgiyi şurada bulabilir
 
 ### Aspose.Words için lisansı nasıl satın alabilirim?
 Lisansı şuradan satın alabilirsiniz: [Aspose mağazası](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

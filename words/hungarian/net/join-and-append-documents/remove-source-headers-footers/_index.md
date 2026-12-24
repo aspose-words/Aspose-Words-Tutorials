@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forrás fejlécek és láblécek eltávolítása
 
 ## Bevezetés
@@ -107,15 +101,3 @@ Igen, az Aspose.Words for .NET lehetővé teszi a fejlécek és láblécek eltá
 
 ### Hol találok további forrásokat és támogatást az Aspose.Words for .NET-hez?
 Látogassa meg a [Aspose.Words .NET dokumentációhoz](https://reference.aspose.com/words/net/) részletes API-referenciákért és példákért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

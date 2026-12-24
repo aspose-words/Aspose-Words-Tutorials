@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit dem Google AI-Modell
 
 ## Einführung
@@ -134,15 +128,3 @@ Sie können je nach Bedarf zwischen kurzen, mittleren und langen Zusammenfassung
 
 ### Wo finde ich weitere Aspose.Words-Ressourcen?
 Schauen Sie sich die [Dokumentation](https://reference.aspose.com/words/net/) für weitere Beispiele und Anleitungen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Merender Bentuk dan Grafik dalam Dokumen
 
 ## Perkenalan
@@ -173,14 +167,3 @@ Ya, Anda dapat menambahkan teks di dalam bentuk. Gunakan `getTextPath` properti 
 ### Bagaimana saya dapat menyusun bentuk dalam urutan tertentu?
 
 Anda dapat mengontrol urutan bentuk menggunakan properti Z-order. Atur `ZOrder` properti suatu bentuk untuk menentukan posisinya dalam tumpukan bentuk. Nilai yang lebih rendah dikirim ke belakang, sedangkan nilai yang lebih tinggi dibawa ke depan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

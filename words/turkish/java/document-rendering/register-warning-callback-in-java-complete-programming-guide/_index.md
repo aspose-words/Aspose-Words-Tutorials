@@ -30,10 +30,6 @@ title: Java’da Uyarı Geri Çağrısını Kaydet – Tam Programlama Rehberi
 url: /tr/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Uyarı Geri Çağrısını Kaydet – Tam Programlama Kılavuzu
 
 Hiç **warning callback** (uyarı geri çağrısı) kaydetmeniz gerektiğinde eksik font sorunlarını nasıl yakalayacağınızı bilemediniz mi? Yalnız değilsiniz. Belgeler özel tipografilere dayandığında sessiz font ikameleri düzeni bozabilir ve bunları fark etmenin tek güvenilir yolu uyarıları dinlemektir. Bu rehberde, sadece **warning callback** kaydetmekle kalmayıp **eksik fontları** çıktınız sessizce bozulmadan önce tespit eden pratik bir çözümü adım adım inceleyeceğiz.
@@ -237,8 +233,3 @@ Happy coding, and may your PDFs always render exactly as intended!
 
 - [Java’da Font İkame Uyarılarını Yakalama – Aspose.Words ile Tam Kılavuz](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Word Belgesinde Uyarı Geri Çağrısı](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

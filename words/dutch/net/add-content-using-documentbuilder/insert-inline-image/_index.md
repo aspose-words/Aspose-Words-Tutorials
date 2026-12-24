@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inline-afbeelding invoegen in Word-document
 
 ## Invoering
@@ -91,14 +85,3 @@ Ja, u kunt de positie van een inline-afbeelding opgeven met behulp van de cursor
 
 ### Kan ik afbeeldingen van URL's insluiten in een Word-document met Aspose.Words voor .NET?
 Ja, u kunt afbeeldingen downloaden van URL's met behulp van .NET-bibliotheken en ze vervolgens invoegen in een Word-document met Aspose.Words voor .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

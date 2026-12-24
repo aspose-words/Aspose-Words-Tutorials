@@ -61,10 +61,6 @@ title: Python में Aspose.Words शैप शैडो का उदाह�
 url: /hi/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words shape shadow उदाहरण Python में
 
 Aspose.Words shape shadow उदाहरण दर्शाता है कि कैसे एक Word दस्तावेज़ में किसी shape पर shadow प्रभाव जोड़ें Python का उपयोग करके। इस ट्यूटोरियल में आपको एक पूर्ण, चलाने योग्य स्क्रिप्ट मिलेगी जो दस्तावेज़ को लोड करती है, shadow को कॉन्फ़िगर करती है, और परिणाम को सहेजती है।
@@ -234,8 +230,3 @@ for shp in doc.get_child_nodes(aw.NodeType.SHAPE, True):
 - [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [How to set shadow on a shape in Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [How to save PNG and add shadow to shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

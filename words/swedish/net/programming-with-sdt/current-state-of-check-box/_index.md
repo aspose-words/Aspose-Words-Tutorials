@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kryssrutans nuvarande tillstånd
 
 ## Introduktion
@@ -110,14 +104,3 @@ Absolut. Du kan läsa statusen för en kryssruta genom att öppna `Checked` egen
 
 ### Hur får jag en tillfällig licens för Aspose.Words för .NET?
 Du kan få en tillfällig licens från [Aspose köpsida](https://purchase.aspose.com/temporary-license/), vilket gör att du kan utvärdera bibliotekets fullständiga funktionalitet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

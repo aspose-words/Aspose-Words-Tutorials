@@ -7,12 +7,7 @@ weight: 14
 url: /pl/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksplorowanie przypisów dolnych i końcowych w dokumentach programu Word
-
 
 Przypisy dolne i końcowe to niezbędne elementy dokumentów Word, które umożliwiają podanie dodatkowych informacji lub odniesień bez zakłócania głównego przepływu treści. Te narzędzia są powszechnie używane w pisaniu akademickim, zawodowym, a nawet kreatywnym, aby zwiększyć przejrzystość i wiarygodność Twojej pracy. W tym przewodniku przyjrzymy się, jak skutecznie używać przypisów dolnych i końcowych w dokumentach Word, korzystając z interfejsu API Aspose.Words for Python.
 
@@ -113,9 +108,3 @@ Można programowo zmieniać kolejność przypisów dolnych i końcowych, manipul
 ### Czy mogę zamienić przypisy dolne na przypisy końcowe?
 
 Tak, możesz przekonwertować przypisy dolne na przypisy końcowe za pomocą Aspose.Words dla języka Python, usuwając przypis dolny i tworząc w jego miejsce odpowiadający mu przypis końcowy.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

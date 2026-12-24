@@ -73,23 +73,11 @@ og_description: Tartsa diagramját arányosnak az automatikus átméretezéssel 
 og_image_alt: Képernyőkép, amely egy oszlopdiagramot mutat, amely automatikusan átméretezve van, hogy illeszkedjen egy A4 méretű Word dokumentumba az Aspose.Words for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram arányos átméretezése Wordben oldalméret változtatásakor az Aspose.Words for .NET használatával
 Ez a bemutató azt mutatja be, hogyan lehet oszlopdiagramot beszúrni egy Word dokumentumba, a dokumentum oldalméretét A4-re váltani, és a diagramot automatikusan átméretezni, hogy arányos maradjon az új oldal szélességével. A lépések követésével láthatja, hogy a diagram a méreteit kézi skálázás nélkül módosítja, ezáltal konzisztens elrendezést biztosítva a különböző oldalformátumok között.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -132,12 +120,3 @@ A: Az `if (chartContainer.HasChart)` ellenőrzés megakadályozza, hogy a kód `
 
 **Q: Megváltoztathatom a 80 %-os skálázási tényezőt egy másik értékre?**  
 A: Természetesen—cserélje le a `0.8` szorzót bármelyik kívánt arányra; a többi átméretezési logika továbbra is megőrzi az eredeti képarányt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

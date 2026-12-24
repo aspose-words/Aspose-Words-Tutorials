@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la combinación de correspondencia con HTML e imágenes usando Aspose.Words para Java
 
 ## Introducción
@@ -235,13 +228,3 @@ Ya ha explorado cómo aprovechar Aspose.Words para Java para realizar operacione
 - **Apoyo**: [Soporte del foro de Aspose](https://forum.aspose.com/c/words/10)
 
 Si sigue esta guía, estará bien equipado para utilizar Aspose.Words para Java en sus proyectos de combinación de correspondencia, lo que le permitirá crear documentos enriquecidos y dinámicos con facilidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

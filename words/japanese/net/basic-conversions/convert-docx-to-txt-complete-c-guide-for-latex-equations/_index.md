@@ -49,10 +49,6 @@ title: DOCX を TXT に変換 – LaTeX 方程式の完全な C# ガイド
 url: /ja/net/basic-conversions/convert-docx-to-txt-complete-c-guide-for-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を TXT に変換 – LaTeX 数式対応の完全 C# ガイド
 
 **DOCX を TXT に変換**したいけど、数式が失われるのが心配…という方は多いですよね。ビジネスレポートや学術論文では、数式が文書の核となることが多く、下流処理のためにプレーンテキストが必要になることがあります。
@@ -218,8 +214,3 @@ HTML に埋め込んだ MathML など、他のエクスポート形式に興味�
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

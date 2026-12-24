@@ -50,10 +50,6 @@ title: Crear PDF accesible desde Word – guía paso a paso
 url: /es/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF accesible desde Word – guía paso a paso
 
 ¿Alguna vez necesitaste **crear PDF accesible** a partir de un documento de Word pero no estabas seguro de qué configuraciones cambiar? No estás solo. En muchos proyectos el PDF debe pasar las comprobaciones PDF/UA (PDF/Universal Accessibility), y una bandera faltante puede convertir un informe perfectamente formateado en una barrera para los usuarios de lectores de pantalla.
@@ -251,10 +247,3 @@ Desde aquí puedes experimentar con ajustes adicionales de accesibilidad—incor
 - [Convertir Word a Pdf Generar Pdf accesible](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [Crear Pdf Ua En Java Convertir Docx A Pdf](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word A Pdf Convertir Docx A Pdf En Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

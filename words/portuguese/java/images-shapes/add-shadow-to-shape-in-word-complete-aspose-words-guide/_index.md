@@ -21,11 +21,6 @@ title: Adicionar sombra a forma no Word – Guia Completo do Aspose.Words
 url: /pt/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar sombra a forma no Word – Guia Completo do Aspose.Words
 
 Já precisou **adicionar sombra a forma** em um documento Word, mas não sabia por onde começar? Você não está sozinho — desenvolvedores frequentemente perguntam *como mudar a cor da sombra no Word* quando querem aquele toque visual extra.  
@@ -248,8 +243,3 @@ Pronto para o próximo desafio? Experimente aplicar cores diferentes a formas in
 Se este guia foi útil, compartilhe com colegas, dê uma estrela ao repositório Aspose.Words ou deixe um comentário com suas próprias experimentações. Boa codificação!  
 
 ![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "exemplo de adicionar sombra a forma")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Voeg taartdiagram‑woord in Java toe – volledige gids
 url: /nl/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invoegen pie chart word in Java – volledige gids
 
 Als je **insert pie chart word** in een DOCX‑bestand moet invoegen, laat deze tutorial je precies zien hoe je dat doet met Aspose.Words for Java. Je ziet de volledige workflow, van het maken van het document tot het aanpassen van de grafiek zodat het segment wordt geëxplodeerd, de gatgrootte op nul wordt gezet en het segment wordt gemarkeerd.
@@ -219,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een kolomgrafiek te maken met Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word Chart API gebruiken](/words/english/net/programming-with-charts/)
 - [Een bubbelgrafiek invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

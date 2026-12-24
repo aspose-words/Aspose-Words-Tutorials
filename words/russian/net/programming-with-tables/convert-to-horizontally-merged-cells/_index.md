@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразовать в горизонтально объединенные ячейки
 
 ## Введение
@@ -89,14 +83,3 @@ Aspose.Words для .NET в первую очередь разработан д�
 
 ### Какие еще функции предлагает Aspose.Words для .NET?  
 Aspose.Words для .NET предлагает широкий спектр функций, включая генерацию документов, манипуляцию, преобразование и рендеринг. Ознакомьтесь с [документация](https://reference.aspose.com/words/net/) для более подробной информации.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

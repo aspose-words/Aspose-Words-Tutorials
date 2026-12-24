@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ecuaciones matemáticas
 
 ## Introducción
@@ -107,14 +101,3 @@ Sí, puedes configurar el `Justification` propiedad a `Right` o `Center` dependi
 
 ### ¿Dónde puedo encontrar documentación más detallada de Aspose.Words para .NET?
 Puede encontrar documentación completa en el [Documentación de Aspose.Words](https://reference.aspose.com/words/net/) página.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

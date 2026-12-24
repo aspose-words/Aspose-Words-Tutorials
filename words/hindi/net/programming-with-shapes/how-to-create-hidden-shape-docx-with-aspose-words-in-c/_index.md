@@ -37,10 +37,6 @@ title: C# में Aspose.Words के साथ छिपा हुआ आक�
 url: /hi/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ C# में hidden shape docx कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिकली **create hidden shape docx** फ़ाइलें बनानी हैं, तो यह ट्यूटोरियल Aspose.Words for .NET का उपयोग करके सटीक चरण दिखाता है। आप देखेंगे कि **set shape fill color** कैसे सेट करें ताकि संपादन के दौरान shape दिखाई दे, और फिर **hide shape in Word document** कैसे करें ताकि अंतिम उपयोगकर्ता इसे न देखे जब तक कि hidden objects प्रदर्शित न किए जाएँ।
@@ -166,8 +162,3 @@ class Program
 
 - [Aspose.Words के साथ Word में आयताकार shape बनाएं – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह shape बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

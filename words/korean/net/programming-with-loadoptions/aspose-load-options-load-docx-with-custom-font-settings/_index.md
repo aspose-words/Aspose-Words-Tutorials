@@ -22,10 +22,6 @@ title: Aspose 로드 옵션 – 사용자 지정 글꼴 설정으로 DOCX 로드
 url: /ko/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Load Options – 사용자 정의 폰트 설정으로 DOCX 로드
 
 C#에서 누락된 폰트 때문에 문제 없이 DOCX 파일을 로드하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. **Aspose Load Options**는 Word 문서를 여는 방식을 정확히 제어할 수 있는 기능을 제공하며, 사용자 정의 폰트 설정을 지정하고 누락된 폰트를 문제 발생 전에 감지할 수 있습니다.
@@ -262,8 +258,3 @@ First paragraph text: This is the first line of my DOCX file.
 이제 **load word document**를 PDF로 변환하거나 워터마크를 추가하고, 폴더 내 수십 개 파일을 배치 처리하는 등 관련 주제를 탐색할 수 있습니다. `LoadOptions`를 생성하고 콜백을 연결한 뒤 `new Document(...)`를 호출하는 동일한 패턴이 Aspose.Words API 전체에 적용됩니다.
 
 오른쪽‑왼쪽 언어 처리나 암호화된 DOCX 파일과 같은 특정 엣지 케이스에 대한 질문이 있나요? 댓글을 남기거나 Aspose.Words 문서를 확인해 더 깊이 파고들어 보세요. 즐거운 코딩 되시고, 문서가 항상 의도한 대로 정확히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

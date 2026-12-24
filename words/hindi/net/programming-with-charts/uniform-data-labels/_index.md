@@ -71,23 +71,11 @@ og_description: Aspose.Words for .NET के साथ जल्दी से �
 og_image_alt: एक गाइड जो दिखाता है कि Aspose.Words for .NET का उपयोग करके बनाए गए Word दस्तावेज़ में कॉलम चार्ट है जहाँ सभी डेटा लेबल समान फ़ॉन्ट आकार और रंग साझा करते हैं।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके कॉलम चार्ट में समान डेटा लेबल सेट करें
 यह ट्यूटोरियल दिखाता है कि कैसे Word दस्तावेज़ जनरेट करें, एक कॉलम चार्ट डालें, और Aspose.Words for .NET के साथ कस्टम डेटा सीरीज़ जोड़ें। फिर यह डिफ़ॉल्ट डेटा‑लेबल फ़ॉन्ट आकार और रंग निर्धारित करता है ताकि चार्ट की प्रत्येक सीरीज़ समान लेबल दिखाए। एक ही शैली लागू करके आप पूरे चार्ट में सुसंगत दृश्य रूप सुनिश्चित कर सकते हैं।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: डेटा लेबल छिप जाएंगे, इसलिए आ�
 
 **Q: यदि मैं बाद में कोड में एक और सीरीज़ जोड़ूँ तो क्या मुझे फिर से सभी सीरीज़ पर लूप करना पड़ेगा?**  
 A: हाँ—प्रत्येक `ChartSeries` का अपना `DataLabels` ऑब्जेक्ट होता है, इसलिए प्रारंभिक लूप के बाद जोड़ी गई किसी भी सीरीज़ को भी `HasDataLabels`, `ShowValue` और फ़ॉन्ट प्रॉपर्टीज़ सेट करनी होंगी, या तो फिर से लूप करके या स्टाइलिंग को हेल्पर मेथड में निकालकर।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 11
 url: /ru/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование возможностей закладок документов
-
 
 ## Введение
 
@@ -158,9 +153,3 @@ else:
 ### Где я могу получить доступ к документации API Aspose.Words для Python?
 
  Документацию по API Aspose.Words for Python можно найти по адресу[здесь](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

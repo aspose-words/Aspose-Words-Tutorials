@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 中插入简单柱形图
 
 Aspose.Words for .NET 让您轻松创建内容丰富的专业 Word 文档。在本教程中，您将学习如何以编程方式将简单的柱形图插入 Word 文档。我们将涵盖从初始化文档到自定义图表系列以及保存文件的每个步骤。无论您是要生成报告还是可视化数据，本指南都能提供您使用 Aspose.Words for .NET 掌握图表插入所需的所有细节。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-simple-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 要使用此示例，请确保已安装 Aspose.Words for .NET。请按以下步骤操作：  
 
@@ -49,12 +37,3 @@ Aspose.Words for .NET 让您轻松创建内容丰富的专业 Word 文档。在�
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

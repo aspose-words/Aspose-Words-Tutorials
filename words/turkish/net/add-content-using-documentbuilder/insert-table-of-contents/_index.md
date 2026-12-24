@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine İçindekiler Tablosu Ekle
 
 ## giriiş
@@ -136,14 +130,3 @@ Evet, Aspose.Words Microsoft Word formatlarının çeşitli sürümleriyle uyuml
 
 ### Aspose.Words için daha fazla yardım ve desteği nerede bulabilirim?
 Daha fazla yardım için şu adresi ziyaret edin: [Aspose.Words Forum](https://forum.aspose.com/c/words/8) veya kontrol edin [resmi belgeler](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

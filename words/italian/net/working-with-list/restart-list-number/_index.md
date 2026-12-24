@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Numero elenco di riavvio
 
 ## Introduzione
@@ -129,17 +123,3 @@ Esatto! Ogni livello di elenco può avere le proprie impostazioni di formattazio
 ### Cosa succede se voglio continuare la numerazione da un elenco precedente invece di ricominciare?
 
 Se vuoi continuare a numerare, non è necessario creare una copia dell'elenco. Continua semplicemente ad aggiungere elementi all'elenco originale.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

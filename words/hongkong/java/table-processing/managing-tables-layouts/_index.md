@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理文件中的表格和佈局
-
 
 ## 介紹
 
@@ -129,14 +122,3 @@ table.getRows().get(0).getCells().get(0).getParagraphs().get(0).getRuns().get(0)
 ## 結論
 
 在本綜合指南中，我們探討了使用 Aspose.Words for Java 管理文件中的表格和版面的來龍去脈。從基本的表格建立到進階佈局操作，您現在擁有增強文件處理能力的知識和原始程式碼範例。請記住，有效的文件佈局對於建立具有專業外觀的文件至關重要，而 Aspose.Words 為您提供了實現這一目標的工具。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

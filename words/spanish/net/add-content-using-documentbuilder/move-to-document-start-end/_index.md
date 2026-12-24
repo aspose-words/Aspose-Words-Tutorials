@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mover al inicio y fin del documento en Word
 
 ## Introducción
@@ -93,15 +87,3 @@ Sí, Aspose.Words para .NET es compatible con .NET Framework y .NET Core.
 
 ### ¿Dónde puedo encontrar más tutoriales sobre Aspose.Words para .NET?  
 Puedes consultar el [documentación](https://reference.aspose.com/words/net/) o visite su [foro de soporte](https://forum.aspose.com/c/words/8) para obtener más ayuda.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

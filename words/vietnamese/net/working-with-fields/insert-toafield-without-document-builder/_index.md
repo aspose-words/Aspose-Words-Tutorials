@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Trường TOA Không Có Trình Tạo Tài Liệu
 
 ## Giới thiệu
@@ -132,14 +126,3 @@ Có, bạn có thể thêm trường TA vào các vị trí cụ thể bằng c�
 
 ### Làm thế nào để xử lý nhiều trường TOA trong một tài liệu?
 Bạn có thể quản lý nhiều trường TOA bằng cách chỉ định các trường khác nhau `EntryCategory` giá trị và đảm bảo mỗi trường TOA lọc các mục nhập dựa trên danh mục của nó.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับเปลี่ยนการจัดรูปแบบแถว
 
 ## การแนะนำ
@@ -121,14 +115,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีอัน�
 
 ### เป็นไปได้ไหมที่จะใช้การจัดรูปแบบที่แตกต่างกันในแต่ละส่วนของเมืองเอกสาร?
 แน่นอน! Aspose.Words สำหรับ .NET รองรับการจัดรูปแบบส่วน ย่อหน้า และองค์ประกอบต่างๆ ภายในเอกสารอย่างครอบคลุม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

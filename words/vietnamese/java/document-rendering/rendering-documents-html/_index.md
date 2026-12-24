@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất tài liệu sang HTML
-
 
 ## Giới thiệu về việc kết xuất tài liệu sang HTML
 
@@ -103,14 +96,3 @@ Trong khi Aspose.Words for Java xử lý hầu hết các loại tài liệu m�
 ### Tôi có thể xuất tài liệu sang các định dạng khác ngoài HTML không?
 
 Có, Aspose.Words for Java hỗ trợ nhiều định dạng đầu ra, bao gồm PDF, DOCX, v.v. Bạn có thể chọn định dạng phù hợp nhất với nhu cầu của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

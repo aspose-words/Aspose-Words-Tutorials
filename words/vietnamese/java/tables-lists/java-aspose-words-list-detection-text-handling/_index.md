@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Phát hiện danh sách chính và xử lý văn bản trong Java với Aspose.Words: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -218,14 +211,3 @@ try (ByteArrayInputStream stream = new ByteArrayInputStream(INPUT_TEXT.getBytes(
 ## Phần kết luận
 
 Bằng cách tận dụng Aspose.Words for Java, bạn có thể quản lý hiệu quả dữ liệu văn bản trong các tài liệu văn bản thuần túy. Từ việc phát hiện danh sách được phân tách bằng khoảng trắng đến xử lý hướng văn bản và siêu liên kết, các công cụ mạnh mẽ này cho phép thao tác tài liệu mạnh mẽ. Để khám phá thêm, hãy tham khảo [Tài liệu Aspose.Words](https://reference.aspose.com/words/java/) hoặc dùng thử miễn phí.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

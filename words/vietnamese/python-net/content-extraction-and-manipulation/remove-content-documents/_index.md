@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa và tinh chỉnh nội dung trong tài liệu Word
-
 
 ## Giới thiệu về Xóa và Tinh chỉnh Nội dung trong Tài liệu Word
 
@@ -150,14 +143,3 @@ Sử dụng `save` phương pháp trên đối tượng tài liệu, chỉ đị
 ### Tôi có thể truy cập tài liệu Aspose.Words cho Python ở đâu?
 
 Bạn có thể tìm thấy tài liệu chi tiết và tham chiếu API tại [Aspose.Words cho Tài liệu Python](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

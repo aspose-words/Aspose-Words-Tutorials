@@ -49,10 +49,6 @@ title: Comment récupérer des fichiers docx corrompus avec Python
 url: /fr/python/document-options-and-settings/how-to-recover-corrupted-docx-files-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment récupérer des fichiers docx corrompus avec Python
 
 Si vous devez **récupérer des fichiers docx corrompus**, ce guide vous montre une méthode fiable pour le faire en Python. En activant le mode de récupération, vous pouvez ouvrir un fichier Word corrompu, puis **vérifier le nombre de pages** pour vous assurer que le document a été chargé correctement.
@@ -234,8 +230,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Activer le mode de récupération pour récupérer un document Word corrompu](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
 - [Comment récupérer des fichiers DOCX en Python – Charger le document avec récupération en utilisant Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
 - [Récupérer un DOCX corrompu et le convertir en PDF avec Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Vytvořte PNG mřížku z dokumentu Word – krok za krokem
 url: /cs/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG mřížky z Word dokumentu – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **vytvořit png mřížku** z více‑stránkového Word souboru a přemýšleli, jak to udělat, aniž byste museli ručně spojovat obrázky? Nejste v tom sami. V mnoha reportovacích nebo archivních scénářích máte dlouhý .docx a chcete jediný obrázek, který zobrazí několik stránek najednou – například náhledový list nebo rychlý náhled.
@@ -195,8 +191,3 @@ Všechny tyto scénáře staví na stejných základních konceptech **convert w
 Máte nyní kompletní, připravenou metodu pro **create png grid** z libovolného více‑stránkového Word dokumentu. Načtením dokumentu, nastavením `ImageSaveOptions` pro rozvržení mřížky a uložením jedním voláním jste pokryli vše od **convert word to png** po **set image resolution** a **save docx as png**.  
 
 Vyzkoušejte to, upravte počet sloupců, pohrávejte si s DPI a sledujte, jak rychle můžete generovat profesionální náhledové listy. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: เพิ่มเงาให้รูปทรงใน Python – ค�
 url: /th/python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเงาให้รูปทรงใน Python – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเพิ่มเงารูปทรง** ให้กับเอกสาร Word เมื่อคุณทำการอัตโนมัติรายงานหรือไม่? คุณไม่ได้เป็นคนเดียว การเพิ่มเงาตกแบบอ่อนโยนสามารถทำให้สี่เหลี่ยมเด่นขึ้น เปลี่ยนบล็อกข้อความที่น่าเบื่อให้กลายเป็นสัญญาณภาพที่ดึงดูดสายตาผู้อ่าน  
@@ -203,8 +199,3 @@ license.set_license("Aspose.Words.lic")
 
 - [สร้างรูปทรงสี่เหลี่ยมใน Word ด้วย Aspose.Words – คู่มือขั้นตอน](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปทรงสี่เหลี่ยมพร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Jak převést docx na txt pomocí Aspose.Words pro Python
 url: /cs/python/document-conversion/how-to-convert-docx-to-txt-using-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést docx na txt pomocí Aspose.Words pro Python
 
 Pokud potřebujete **how to convert docx to txt**, tento průvodce vám ukáže kompletní, připravené řešení. Uvidíte, jak načíst soubor Word, nakonfigurovat možnosti prostého textu a exportovat všechny vložené rovnice jako LaTeX značky. Stejný přístup vám také umožní **convert word document to plain text** v jediném volání, takže jej můžete integrovat do dávkových úloh nebo webových služeb.
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést docx na txt v Pythonu s Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
 - [convert docx to txt a export rovnic z Word jako LaTeX – Kompletní průvodce](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [Převést docx na txt – Kompletní průvodce ukládáním Word jako prostý text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

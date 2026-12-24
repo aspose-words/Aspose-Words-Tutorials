@@ -21,10 +21,6 @@ title: إنشاء مستند Word بلغة Java مع فحص القواعد ال�
 url: /ar/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word باستخدام Java مع فحص القواعد المخصص LLM
 
 هل تساءلت يومًا كيف يمكنك **إنشاء مستند word java** يراجع نفسه تلقائيًا؟ لست وحدك—العديد من المطورين يرغبون في خط أنابيب واحد ينتج ملف *.docx* مصقول دون الحاجة إلى أدوات متعددة. في هذا الدرس سنستعرض ذلك خطوة بخطوة، موضحين لك **كيفية إنشاء ملفات docx** باستخدام Aspose.Words، وربط خادم LLM محلي، وأخيرًا **كيفية فحص القواعد** تلقائيًا. بحلول النهاية ستحصل على برنامج Java مستقل يكتب، يتحقق، ويحفظ مستند Word—كل ذلك باستخدام **نقاط نهاية LLM مخصصة** تتحكم فيها.
@@ -196,8 +192,3 @@ builder.endTable();
 | خطأ `Connection refused` | خادم LLM غير مشغل أو المنفذ غير صحيح | شغّل Ollama (`ollama serve`) وتأكد من أن `http://localhost:11434/api/generate` يعمل باستخدام `curl`. |
 | استجابة JSON تفتقد حقل `completion` | اسم النموذج غير متطابق | تأكد من أن النموذج المحدد (`llama3.1:8b`) مثبت (`ollama list`). |
 | فحص القواعد يُعيد النص الأصلي دون تغيير | الطلب غير مفهوم للـ LLM | عدّل نظام النموذج |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

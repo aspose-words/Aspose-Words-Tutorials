@@ -48,10 +48,6 @@ title: Set paragraph line spacing in a Word document with Java
 url: /java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set paragraph line spacing in a Word document with Java
 
 If you need to **set paragraph line spacing** in a Word document, this tutorial shows you how to do it with Java and Aspose.Words. You'll also learn **how to set line spacing** for footnote separators—a common requirement when formatting professional documents.
@@ -207,17 +203,10 @@ You now know how to **set paragraph line spacing** in a Word document using Java
 
 Experiment with the values, combine them with other formatting options, and you’ll have full control over document layout in any Java application. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

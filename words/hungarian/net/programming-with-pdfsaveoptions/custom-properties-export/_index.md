@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni tulajdonságok exportálása PDF dokumentumban
 
 ## Bevezetés
@@ -95,15 +89,3 @@ Az Aspose.Words for .NET támogatja a különféle formátumokba történő expo
 
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 Támogatásért látogassa meg a következőt: [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8) segítségért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

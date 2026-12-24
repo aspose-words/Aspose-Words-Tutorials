@@ -20,10 +20,6 @@ title: 將 docx 轉換為 pdf – 完整的無障礙 PDF 指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 轉換為 pdf – 可存取 PDF 完整指南
 
 是否曾需要 **convert docx to pdf**，卻不確定哪個 API 能提供真正可存取的輸出？你並不孤單。在許多企業專案中，PDF 必須通過 PDF/UA 驗證，否則會在可存取性稽核中失敗。  
@@ -183,8 +179,3 @@ PDF is UA‑compliant ✅
 準備好進一步了嗎？嘗試在 **export docx to pdf** 時加入浮水印，或探索 Aspose.Words API，將多個 Word 檔合併為單一可存取的 PDF。可能性無窮，只要有此基礎，你就能應對任何 PDF 產生的挑戰。
 
 祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

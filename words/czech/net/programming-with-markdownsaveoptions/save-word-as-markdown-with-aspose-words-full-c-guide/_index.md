@@ -23,10 +23,6 @@ title: Uložte Word jako Markdown pomocí Aspose.Words – Kompletní průvodce 
 url: /cs/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit Word jako Markdown – Kompletní průvodce C#
 
 Už jste někdy potřebovali **save Word as markdown**, ale nebyli jste si jisti, kde začít? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží převést bohatý .docx na čistý .md a přitom zachovat obrázky. Dobrá zpráva? S Aspose.Words můžete **convert word to markdown** během několika řádků, extrahovat obrázky z Word a dokonce nahrát tyto obrázky na CDN pro rychlé doručení.
@@ -188,8 +184,3 @@ Odtud můžete:
 - Rozšířit callback o generování miniatur nebo přidání metadat obrázků.
 
 Vyzkoušejte to, upravte callback tak, aby odpovídal vaší infrastruktuře, a nechte výstup markdown udělat těžkou práci pro vaše statické stránky nebo dokumentační pipeline. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

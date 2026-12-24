@@ -54,10 +54,6 @@ title: Python में आयताकार आकार बनाएं – A
 url: /hi/python/images-shapes/create-rectangle-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में आयताकार आकार बनाएं – पूर्ण Aspose.Words गाइड
 
 क्या आपने कभी सोचा है कि Python का उपयोग करके Word दस्तावेज़ में **आयताकार आकार** कैसे बनाएं? शायद आपको एक बोल्ड कॉल‑आउट बॉक्स, एक आरेख के लिए दृश्य संकेत, या सिर्फ रिपोर्ट के लिए एक शानदार आयत चाहिए। जो भी हो, आप सही जगह पर आए हैं। इस ट्यूटोरियल में हम पूरी प्रक्रिया को समझेंगे—आयत को डालने से लेकर, एक सूक्ष्म छाया जोड़ने, छाया के कोण को समायोजित करने, और अंत में **दस्तावेज़ को PDF के रूप में सहेजने** तक, ताकि आप इसे किसी के साथ भी साझा कर सकें।
@@ -256,14 +252,8 @@ Aspose.Words शैडो को एक वेक्टर इफ़ेक्ट
 
 ![शैडो के साथ आयताकार आकार – Python में आयताकार आकार बनाने का उदाहरण](/images/rectangle-shadow.png)
 
-
 ## अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
 - [Word दस्तावेज़ Java बनाएं – शैडो इफ़ेक्ट के साथ आयताकार आकार जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,13 +23,6 @@ title: Πώς να ανακτήσετε DOCX, εξαγωγή σε Markdown & PDF
 url: /el/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επαναφέρετε DOCX, Εξαγωγή σε Markdown & PDF/UA – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να επαναφέρετε docx** αρχεία που μπορεί να είναι κατεστραμμένα; Ίσως έχετε προσπαθήσει να ανοίξετε ένα έγγραφο Word μόνο για να λάβετε εκείνο το τρομακτικό μήνυμα “το αρχείο είναι κατεστραμμένο”. Κατά την εμπειρία μου, ο πόνος ενός σπασμένου DOCX μπορεί να αποφευχθεί με λίγες γραμμές κώδικα Java—ιδιαίτερα όταν χρησιμοποιείτε μια βιβλιοθήκη που υποστηρίζει λειτουργία ανάκτησης.  
@@ -211,8 +204,3 @@ public class LatestFeaturesDemo {
 | **Μπορώ να εξάγω σε άλλες γεύσεις markdown;** | Ναι—το `MarkdownSaveOptions` υποστηρίζει επίσης GitHub‑flavored markdown μέσω `setSaveFormat(SaveFormat.MARKDOWN)`. Η εξαγωγή LaTeX παραμένει η ίδια. |
 | **Πρέπει να ορίσω alt text για τις εικόνες ώστε να ικανοποιηθεί το PDF/UA;** | Απόλυτα. Μετά τη φόρτωση, διατρέξτε τους κόμβους `Shape` τύπου `IMAGE` και καλέστε `setAlternativeText("Description")`. Αυτό εξασφαλίζει ότι το PDF περνάει τον έλεγχο *alternative text*. |
 | **Πώς να διαχειριστώ μεγάλα έγγραφα χωρίς να εξαντλήσω τη μνήμη;** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

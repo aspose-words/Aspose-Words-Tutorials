@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie kształtów do dokumentów Word za pomocą Aspose.Words
 W tym przewodniku pokazano, jak używać Aspose.Words dla .NET do wstawiania i manipulowania kształtami, takimi jak pola tekstowe, w dokumentach Word. Dowiesz się, jak pozycjonować kształty bezwzględnie lub względnie, ustawiać kąty obrotu i zapisywać dokument w formacie ISO 29500:2008 Transitional DOCX przy użyciu `OoxmlSaveOptions`. Ten przykład upraszcza pracę z kształtami w dokumentach Word, umożliwiając deweloperom łatwe tworzenie wizualnie atrakcyjnej zawartości.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 1. Pobierz Aspose.Words dla .NET:  
    Pobierz najnowszą wersję Aspose.Words dla .NET ze strony [strona do pobrania](https://releases.aspose.com/words/net/).  
@@ -46,12 +34,3 @@ W tym przewodniku pokazano, jak używać Aspose.Words dla .NET do wstawiania i m
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

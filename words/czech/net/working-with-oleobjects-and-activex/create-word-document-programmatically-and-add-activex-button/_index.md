@@ -50,10 +50,6 @@ title: Vytvořit Word dokument programově a přidat ActiveX tlačítko
 url: /cs/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte Word dokument programově a přidejte ActiveX tlačítko
 
 Pokud potřebujete **vytvořit Word dokument programově**, tento průvodce vás provede celým procesem s Aspose.Words pro .NET. Také se naučíte, jak **přidat ActiveX ovládací prvky Wordu** a **vložit ActiveX tlačítko CommandButton** v jednom samostatném příkladu.
@@ -221,8 +217,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit skupinový tvar ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Vytvořit Word dokument s hlavičkou a patičkou pomocí Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Vložit vložený obrázek do Word dokumentu pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

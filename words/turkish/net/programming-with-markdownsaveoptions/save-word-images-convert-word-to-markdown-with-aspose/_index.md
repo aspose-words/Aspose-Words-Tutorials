@@ -22,10 +22,6 @@ title: Word Görsellerini Kaydet – Aspose ile Word'ü Markdown'a Dönüştür
 url: /tr/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Görsellerini Kaydet – Word'ü Aspose ile Markdown'a Dönüştür
 
 Bir `.docx` dosyasını Markdown'a dönüştürürken **Word görsellerini kaydetmeniz** gerektiğinde hiç oldu mu? Yalnız değilsiniz. Birçok geliştirici, dönüşüm sırasında resimleri tek bir blokta topladığında ya da daha da kötüsü tamamen kaybolduğunda sorun yaşar.
@@ -245,8 +241,3 @@ Buradan sonra şunları yapabilirsiniz:
 - Benzer callback'lerle diğer dışa aktarma formatlarını (HTML, PDF) keşfedin.  
 
 Gerçek bir projede deneyin, adlandırma mantığını kendi kurallarınıza göre ayarlayın ve otomasyonun ağır işi halletmesine izin verin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

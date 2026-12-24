@@ -59,10 +59,6 @@ title: Maak een leeg Word‑document en voeg een schaduw toe aan een vorm – Vo
 url: /nl/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word-document en voeg een schaduw toe aan vorm – Volledige tutorial
 
 Heb je ooit een **leeg Word-document** moeten maken en vervolgens een vorm laten opvallen met een subtiele schaduw? Je bent niet de enige. In veel rapporten, flyers of interne dashboards kan een beetje diepte een vlakke rechthoek omtoveren tot een visuele aanwijzing die de aandacht trekt.  
@@ -250,8 +246,3 @@ Heb je een variant geprobeerd? Laat een reactie achter—het delen van real‑wo
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Maak een rechthoekvorm in Word met Aspose.Words – Stapsgewijze gids](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

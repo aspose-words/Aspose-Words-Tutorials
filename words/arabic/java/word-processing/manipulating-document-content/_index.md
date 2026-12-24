@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة محتوى المستند باستخدام التنظيف والحقول وبيانات XML
 
 ## مقدمة
@@ -147,14 +141,3 @@ doc.save("cleaned_document.docx");
 ### هل Aspose.Words for Java مناسب لإنشاء مستندات ديناميكية باستخدام بيانات XML؟
 
 نعم، يُعد Aspose.Words for Java مثاليًا لإنشاء مستندات ديناميكية ببيانات XML. فهو يوفر ميزات قوية لربط بيانات XML بالقوالب وإنشاء مستندات مخصصة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

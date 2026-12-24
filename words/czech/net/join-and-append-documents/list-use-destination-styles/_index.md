@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styly cíle pro použití v seznamu
 
 ## Zavedení
@@ -100,15 +94,3 @@ Možnosti formátování importu umožňují určit, jak se formátování zprac
 
 ### Kde mohu získat podporu pro Aspose.Words?
 Podporu můžete získat od [Fórum Aspose.Words](https://forum.aspose.com/c/words/8), kde můžete klást otázky a získat pomoc od komunity a vývojářů Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

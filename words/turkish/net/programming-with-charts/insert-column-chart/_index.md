@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine Sütun Grafiği Ekle
 
 ## giriiş
@@ -94,16 +88,3 @@ Evet, Aspose.Words for .NET, grafik içeren belgeleri PDF, HTML ve resimler dahi
 
 ### Aspose.Words for .NET için daha fazla destek veya yardımı nereden alabilirim?
 Daha fazla yardım için şu adresi ziyaret edin: [Aspose.Words for .NET forumu](https://forum.aspose.com/c/words/8) veya Aspose desteğiyle iletişime geçin.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

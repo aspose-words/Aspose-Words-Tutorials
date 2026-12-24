@@ -23,10 +23,6 @@ title: 如何从 Word 导出 LaTeX – 完整的 C# 指南
 url: /zh/net/basic-conversions/how-to-export-latex-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 导出 LaTeX – 完整的 C# 指南
 
 是否曾经想过 **如何导出 LaTeX**，而不必手动复制每个公式，直接从 Microsoft Word 文件中导出？你并不是唯一有此需求的人。许多开发者需要将大量数学公式的文档迁移到 LaTeX 友好的工作流——比如科研论文、作业解答或自动化报告流水线。
@@ -202,8 +198,3 @@ A: 直接保留不可行。LaTeX 与 Word 使用不同的样式模型。你可�
 * 将此方法与 Markdown 生成器结合，生成完整的文档站点。
 
 在自己的项目中试一试——也许现在用 Word 撰写的论文可以直接迁移到 LaTeX，而无需重新输入每个公式。如果遇到任何问题，欢迎在下方留言；祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

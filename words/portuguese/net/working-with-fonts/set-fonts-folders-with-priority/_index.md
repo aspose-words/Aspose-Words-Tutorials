@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir pastas de fontes com prioridade
 
 ## Introdução
@@ -98,14 +92,3 @@ As fontes do sistema são sempre incluídas por padrão, mas você pode definir 
 
 ### É possível usar caminhos de rede para pastas de fontes personalizadas?
 Sim, você pode especificar caminhos de rede como pastas de fontes personalizadas, permitindo centralizar recursos de fontes em um local de rede.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

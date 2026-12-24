@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразовать форму в офисную математику
 
 ## Введение
@@ -95,15 +89,3 @@ Aspose.Words для .NET предназначен для использован�
 
 ### Существует ли бесплатная пробная версия Aspose.Words?  
 Да, вы можете загрузить бесплатную пробную версию [здесь](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

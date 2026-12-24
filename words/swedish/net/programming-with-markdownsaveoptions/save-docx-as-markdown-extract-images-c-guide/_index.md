@@ -24,10 +24,6 @@ title: Spara docx som markdown och extrahera bilder – C#‑guide
 url: /sv/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara docx som markdown & extrahera bilder – Komplett C#-guide
 
 Har du någonsin behövt **spara docx som markdown** men också behålla varje bild, diagram eller SVG som finns i Word‑filen? Du är inte ensam om att stöta på detta hinder. I många projekt—statisk‑site‑generatorer, dokumentations‑pipelines eller enkla anteckningsverktyg—måste vi **konvertera word till markdown** samtidigt som vi bevarar resurser, annars ser den resulterande filen ut som en spökstad.
@@ -242,8 +238,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | Question | Answer |
 |----------|--------|
 | *Behöver jag en licens för Aspose.Words?* | The library works in
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,13 +10,6 @@ url: /ar/java/document-converting/document-conversion-saveoptions/
 weight: 13
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء epub من docx باستخدام Aspose.Words SaveOptions (Java)
 
 ## المقدمة
@@ -160,11 +153,3 @@ doc.save("HtmlSaveOptions.Doc2EpubSaveOptions.epub", saveOptions);
 **آخر تحديث:** 2026-02-19  
 **تم الاختبار مع:** Aspose.Words 24.12 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

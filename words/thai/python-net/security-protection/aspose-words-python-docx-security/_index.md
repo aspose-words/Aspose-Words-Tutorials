@@ -5,9 +5,7 @@
 "url": "/th/python-net/security-protection/aspose-words-python-docx-security/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # ปลดล็อกพลังของระบบอัตโนมัติของเอกสาร: การสร้างไฟล์ DOCX ที่ปลอดภัยและเป็นไปตามข้อกำหนดด้วย Aspose.Words ใน Python
 
 ## การแนะนำ
@@ -160,7 +158,3 @@ A: ตรวจสอบและต่ออายุใบอนุญาต�
 - **การสนับสนุนและชุมชน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/words/10)
 
 ตอนนี้ ก้าวไปสู่ขั้นตอนต่อไปในการทำให้เอกสารเป็นระบบอัตโนมัติโดยนำ Aspose.Words มาใช้กับโปรเจ็กต์ Python ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

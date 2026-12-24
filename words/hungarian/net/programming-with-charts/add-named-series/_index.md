@@ -65,23 +65,11 @@ og_description: Gyorsan címkézze fel a diagram sorozatot Word-ben az Aspose.Wo
 og_image_alt: Képernyőkép, amely egy Word dokumentumot mutat egy hisztogram diagrammal, amely tartalmaz egy Aspose.Words for .NET segítségével létrehozott címkézett adat sorozatot.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Címkézett adat sorozat hozzáadása egy hisztogram diagramhoz Word-ben az Aspose.Words for .NET használatával
 Ez az útmutató bemutatja, hogyan lehet létrehozni egy Word dokumentumot az Aspose.Words for .NET segítségével, beilleszteni egy hisztogram diagramot, és hozzáadni egy címkézett adat sorozatot a ChartSeriesCollection.Add túlterhelésével, amely név és értékek paramétert fogad. A sorozat elnevezésével egyértelműen azonosítható minden adatkészlet a diagramon, így a vizuális kimenet könnyebben olvasható és értelmezhető.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: A túlterhelés `double[]` típusú tömböt vár; ha `int[]` vagy más numer
 
 **Q: Automatikusan megjelenik-e a megadott sorozatnév a diagramon?**  
 A: Az első argumentumként (pl. "Demo Series") átadott karakterlánc a sorozat címeként szolgál, és alapértelmezés szerint a diagram jelmagyarázatában jelenik meg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt ID Nhà cung cấp chữ ký trong Tài liệu Word
 
 ## Giới thiệu
@@ -124,15 +118,3 @@ Có, bạn có thể lặp qua nhiều tài liệu và áp dụng cùng một qu
 ### Tôi phải làm sao nếu tài liệu của tôi không có dòng chữ ký?
 
 Trước tiên, bạn cần chèn dòng chữ ký. Aspose.Words cung cấp các phương pháp để thêm dòng chữ ký theo chương trình.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Wie man ein Dokument mit einem schattierten Rechteck speichert – Vollst
 url: /de/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Dokument mit einem schattierten Rechteck speichert – Vollständige Python-Anleitung
 
 Haben Sie sich jemals gefragt **wie man ein Dokument speichert**, das ein schön schattiertes Rechteck enthält? Vielleicht bauen Sie einen Berichtsgenerator und benötigen diesen zusätzlichen visuellen Kick – Sie sind nicht allein. In diesem Tutorial führen wir Sie durch **wie man einem Objekt einen Schatten hinzufügt**, **wie man ein Rechteck erstellt**, **wie man einen Schatten anwendet** und schließlich **wie man die Deckkraft einstellt**, bevor wir das **Dokument tatsächlich speichern**.
@@ -212,8 +208,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man Markdown aus Word speichert – Vollständige Python‑Anleitung](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Wie man in C# Schatten hinzufügt – Vollständige Programmieranleitung](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

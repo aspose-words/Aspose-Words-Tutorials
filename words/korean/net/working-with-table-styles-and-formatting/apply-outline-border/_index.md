@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word에서 표에 윤곽선 테두리 적용
 
 Aspose.Words for .NET은 Word 문서 처리를 위한 강력한 라이브러리입니다. 이 예제에서는 윤곽선 테두리를 적용하고, 표를 가운데 정렬하고, 표 셀에 연한 녹색 배경을 추가하여 표 서식을 지정하는 방법을 보여줍니다. 복잡한 Word 문서 작업이나 서식을 정밀하게 제어해야 하는 경우, Aspose.Words를 사용하면 작업이 간소화됩니다. 이 라이브러리가 제공하는 강력하고 사용자 정의 가능한 기능을 사용하여 Word 문서를 프로그래밍 방식으로 개선해 보세요.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 
 ### 필수 조건  
@@ -48,12 +35,3 @@ Aspose.Words for .NET은 Word 문서 처리를 위한 강력한 라이브러리�
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

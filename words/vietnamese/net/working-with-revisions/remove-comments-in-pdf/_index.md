@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Bình Luận Trong File Pdf
 
 ## Giới thiệu
@@ -45,7 +39,6 @@ Các không gian tên này cung cấp cho chúng ta quyền truy cập vào các
 
 Hãy bắt đầu bằng cách tải tài liệu có chứa các bình luận. Tài liệu này phải được lưu trữ trong thư mục mà bạn có quyền truy cập.
 
-
 ```csharp
 // Đường dẫn đến thư mục tài liệu.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ Dòng mã này yêu cầu Aspose.Words ẩn các bình luận khi hiển thị t
 ## Bước 3: Lưu tài liệu dưới dạng PDF
 
 Cuối cùng, chúng tôi lưu tài liệu đã sửa đổi dưới dạng PDF. Bước này đảm bảo các bình luận của chúng tôi được xóa khỏi tệp đầu ra.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ Bạn có thể ghé thăm [diễn đàn hỗ trợ](https://forum.aspose.com/c/
 
 ### Làm thế nào tôi có thể mua giấy phép cho Aspose.Words?
 Bạn có thể mua giấy phép từ [đây](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Guardar docx como PDF y detectar fuentes faltantes usando Aspose.Words
 url: /es/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar docx como pdf y detectar fuentes faltantes con Aspose.Words
 
 ¿Alguna vez necesitaste **guardar docx como pdf** pero te preocupaba que el PDF resultante cambiara silenciosamente fuentes que no tienes? No estás solo. En muchos flujos de trabajo empresariales una advertencia de fuente faltante es la diferencia entre un informe profesional y un desastre ilegible.  
@@ -207,8 +203,3 @@ Ahora dispones de un patrón sólido y listo para producción que **guarda docx 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

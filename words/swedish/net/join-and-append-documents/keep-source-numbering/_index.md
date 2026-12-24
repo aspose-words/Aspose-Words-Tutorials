@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behåll källnumreringen
 
 ## Introduktion
@@ -99,15 +93,3 @@ Använd try-catch-block för att hantera undantag som kan uppstå under importpr
 
 ### Var kan jag hitta mer detaljerad dokumentation om Aspose.Words för .NET?
 Besök [dokumentation](https://reference.aspose.com/words/net/) för omfattande guider och API-referenser.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi điểm dừng tab Toc trong tài liệu Word
 
 ## Giới thiệu
@@ -129,14 +123,3 @@ Có, bạn có thể chỉ định các kiểu căn chỉnh và kiểu dẫn hư
 
 ### Tôi có cần giấy phép để sử dụng Aspose.Words cho .NET không?
 Có, bạn cần giấy phép hợp lệ để sử dụng Aspose.Words cho .NET sau thời gian dùng thử. Bạn có thể nhận được [giấy phép tạm thời](https://purchase.aspose.com/temphoặcary-license/) or [mua một cái](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

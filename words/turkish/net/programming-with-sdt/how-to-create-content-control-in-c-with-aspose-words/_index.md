@@ -57,10 +57,6 @@ title: Aspose.Words ile C#'ta içerik denetimi nasıl oluşturulur
 url: /tr/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Words kullanarak içerik kontrolü nasıl oluşturulur
 
 Bir Word belgesinde programlı olarak **içerik kontrolü nasıl oluşturulur** gerekiyorsa, bu rehber tam olarak bunu gösterir. SDT eklemeyi, yer tutucu ayarlamayı, varsayılan metin yazmayı ve düz‑metin kontrolü eklemeyi göreceksiniz—hepsi Aspose.Words for .NET ile.
@@ -225,8 +221,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Zengin Metin Kutusu İçerik Kontrolü](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Zengin Metin Kutusu İçerik Kontrolü](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Zengin Metin Kutusu İçerik Kontrolü](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

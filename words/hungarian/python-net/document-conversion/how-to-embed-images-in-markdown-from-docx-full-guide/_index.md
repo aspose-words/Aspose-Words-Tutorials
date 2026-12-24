@@ -24,10 +24,6 @@ title: Hogyan ágyazzunk be képeket a Markdownba DOCX-ből – Teljes útmutat�
 url: /hu/python/document-conversion/how-to-embed-images-in-markdown-from-docx-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan ágyazzunk be képeket a Markdownba DOCX‑ből – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be képeket** a Markdownba egy DOCX fájl konvertálása közben? Ez az útmutató pontosan megmutatja, **hogyan ágyazzunk be képeket** Python és Aspose.Words segítségével, és úgy teszi, hogy még akkor is működjön, ha a forrásdokumentum részben sérült. Kitérünk a **convert docx to markdown** témára, elmagyarázzuk, **how to convert docx**, bemutatjuk a **embed images as base64** módszert, és megmutatjuk, hogyan **recover corrupted docx** fájlokat anélkül, hogy izzadnál.
@@ -185,8 +181,3 @@ Ha képek hiányoznak, ellenőrizd:
 | **Corrupted DOCX still throws errors** | Állítsd be a `load_options.password`‑t, ha a fájl jelszóval védett, vagy próbáld meg a fájlt Word‑ben megnyitni és újra menteni. |
 | **Very large images cause huge Markdown files** | Méretezd át a képeket a konvertálás előtt, vagy módosítsd a callback‑et, hogy a Pillow‑al (`PIL.Image`) lecsökkentse őket. |
 | **You need external image files instead of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

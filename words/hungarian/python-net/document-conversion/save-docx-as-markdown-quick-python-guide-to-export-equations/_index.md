@@ -26,10 +26,6 @@ title: docx mentése markdownként – Gyors Python útmutató az egyenletek LaT
 url: /hu/python/document-conversion/save-docx-as-markdown-quick-python-guide-to-export-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése markdownként – Word konvertálása markdownra LaTeX egyenletekkel
 
 Valaha is szükséged volt **docx mentése markdownként**, de elakadtál a matematikai részben? Nem vagy egyedül – a fejlesztők gyakran küzdenek az egyenletek megőrzésével, amikor a Word‑ből egyszerű szövegformátumokba lépnek át. A jó hír? Az Aspose.Words for Python segítségével **word konvertálása markdownra** és minden Office Math objektum LaTeX‑ként történő megjelenítése egyetlen futtatásban megoldható.
@@ -227,8 +223,3 @@ Kérdésed van a licenceléssel, beágyazott képek kezelésével, vagy egy Flas
 ![save docx as markdown workflow illustration](image.png){: .img-fluid alt="docx mentése markdownként munkafolyamat ábra"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

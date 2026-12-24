@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seguimiento y revisión de revisiones de documentos
-
 
 La revisión y el seguimiento de documentos son aspectos cruciales en los entornos de trabajo colaborativo. Aspose.Words para Python proporciona potentes herramientas para facilitar el seguimiento y la revisión eficientes de las revisiones de documentos. En esta guía completa, exploraremos paso a paso cómo lograrlo usando Aspose.Words para Python. Al finalizar este tutorial, comprenderá a fondo cómo integrar las funciones de seguimiento de revisiones en sus aplicaciones Python.
 
@@ -131,14 +124,3 @@ Sí, los historiales de revisión se conservan cuando convierte su documento a d
 ### ¿Cómo puedo aceptar o rechazar revisiones programáticamente?
 
 Puede iterar a través de la colección de revisiones y aceptar o rechazar programáticamente cada revisión utilizando las funciones de API de Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

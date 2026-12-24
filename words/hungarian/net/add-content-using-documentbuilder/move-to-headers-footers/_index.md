@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ugrás a fejlécek és láblécek közé Word-dokumentumban
 
 ## Bevezetés
@@ -125,15 +119,3 @@ Az Aspose.Words által biztosított táblázatok, képek és különféle formá
 
 ### Hol találok további példákat és oktatóanyagokat?
 Nézd meg a [dokumentáció](https://reference.aspose.com/words/net/) és a [támogatási fórum](https://forum.aspose.com/c/words/8) további példákért és közösségi támogatásért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Comment vérifier la grammaire en C# à l'aide d'un LLM local
 url: /fr/net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment vérifier la grammaire en C# à l'aide d'un LLM local
 
 Vous vous êtes déjà demandé **comment vérifier la grammaire** dans un document Word sans quitter votre projet C# ? Vous n'êtes pas le seul—les développeurs demandent constamment, « Puis-je automatiser la relecture avec le même code qui alimente les chatbots ? » La réponse courte est oui. En chargeant un DOCX, en extrayant son texte et en le transmettant à un modèle de langage de grande taille (LLM) hébergé localement, vous pouvez obtenir des corrections grammaticales instantanées et écrire le résultat poli directement dans le fichier.
@@ -263,8 +259,3 @@ Absolument. Remplacez simplement l’URL du point de terminaison et le format du
 ## Astuces pro & bonnes pratiques
 
 - **Mettre en cache le client** : Réutiliser la même instance `HttpClient` évite
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

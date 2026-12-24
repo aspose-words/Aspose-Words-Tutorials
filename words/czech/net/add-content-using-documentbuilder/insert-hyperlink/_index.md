@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit hypertextový odkaz do dokumentu Word
 
 ## Zavedení
@@ -131,14 +125,3 @@ Ten/Ta/To `InsertHyperlink` Metoda neověřuje adresy URL, proto je důležité 
 ### Je možné odstranit hypertextový odkaz po jeho vložení?
 
 Ano, hypertextový odkaz můžete odstranit přístupem k `FieldHyperlink` a volání `Remove` metoda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

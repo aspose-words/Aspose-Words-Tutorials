@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 렌더링 시 기본 글꼴 지정
 
 ## 소개
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 다음 단계를 따르면 Word 문서가 지정된 기본 글꼴로 렌더링되어 다양한 플랫폼에서 일관성을 유지할 수 있습니다. 이 기능은 널리 공유되거나 글꼴 지원 여부가 다양한 시스템에서 문서를 볼 때 특히 유용합니다.
 
-
 ## 자주 묻는 질문
 
 ### Aspose.Words에서 기본 글꼴을 지정하는 이유는 무엇입니까?
@@ -101,14 +94,3 @@ Aspose.Words는 문서의 모양을 최대한 비슷하게 유지하기 위해 �
 
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 Aspose 커뮤니티와 개발자로부터 지원을 받을 수 있습니다. [Aspose.Words 지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

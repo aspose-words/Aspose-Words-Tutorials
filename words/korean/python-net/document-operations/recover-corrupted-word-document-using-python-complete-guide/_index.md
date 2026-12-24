@@ -21,10 +21,6 @@ title: Python으로 손상된 Word 문서 복구 – 완전 가이드
 url: /ko/python/document-operations/recover-corrupted-word-document-using-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용하여 손상된 Word 문서 복구 – 완전 가이드
 
 손상된 Word 문서를 **복구**하려고 시도해 본 적이 있나요? 파일을 열면 오류가 발생하고 작업이 복구 가능한지 궁금해집니다. 제 경험상 좌절감은 실감 나지만, 머리카락을 뽑지 않고도 손상된 docx 파일을 고칠 수 있는 신뢰할 만한 방법이 있습니다.  
@@ -222,8 +218,3 @@ python recover_docx.py
 시도해 보고, 워크플로에 맞게 오류 처리를 조정해 보세요. 아직도 열리지 않는 완고한 파일이 있다면 Aspose 포럼에 문의해 보세요—예상보다 도움이 많이 됩니다.
 
 *행복한 코딩 되시고, 파일이 계속해서 손상되지 않길 바랍니다!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

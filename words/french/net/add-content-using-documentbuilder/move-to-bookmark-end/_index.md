@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déplacer vers la fin du signet dans le document Word
 
 ## Introduction
@@ -110,7 +104,6 @@ builder.MoveToBookmark("MyBookmark1", false, true);
 
 ## Étape 5 : Insérer du texte à la fin du signet
 
-
 Une fois arrivé à la fin du signet, vous pouvez insérer du texte ou tout autre contenu. Ajoutons une simple ligne de texte :
 
 ```csharp
@@ -120,7 +113,6 @@ builder.Writeln("This is a bookmark.");
 Et voilà ! Vous avez réussi à atteindre la fin d'un signet et à y insérer du texte.
 
 ## Étape 6 : Enregistrer le document
-
 
 Enfin, n'oubliez pas de sauvegarder vos modifications :
 
@@ -155,15 +147,3 @@ Vous pouvez obtenir un permis temporaire auprès du [Site Web d'Aspose](https://
 ### 5. Aspose.Words pour .NET est-il gratuit ?
 
 Aspose.Words pour .NET est un produit commercial, mais vous pouvez obtenir un essai gratuit auprès du [Site Web d'Aspose](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

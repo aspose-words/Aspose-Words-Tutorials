@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documento do Word - Como remover conteúdo
 
 Remover conteúdo de um documento guia você passo a passo para entender como usar a biblioteca Aspose.Words para remover conteúdo específico, como texto, imagens ou tabelas, de um documento do Word. Você aprenderá a usar os recursos de pesquisa e exclusão do Aspose.Words para simplificar o processo de manipulação de documentos e aprimorar a automação de suas tarefas.
@@ -29,13 +23,3 @@ Quer você precise manipular, criar, converter ou gerar documentos do Word, os t
 | [Remover rodapés em documentos do Word](./remove-footers/) Aprenda como remover rodapés de documentos do Word usando o Aspose.Words para .NET com este guia passo a passo abrangente. |
 | [Remover índice em documento do Word](./remove-table-of-contents/) | Aprenda como remover o índice em um documento do Word usando o Aspose.Words para .NET. |
 | [Como chamar LLM em C# – Guia completo com modelo local](./how-to-call-llm-in-c-complete-guide-with-local-model/) | Aprenda a integrar e usar modelos de linguagem local em aplicações C# com este guia passo a passo completo. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

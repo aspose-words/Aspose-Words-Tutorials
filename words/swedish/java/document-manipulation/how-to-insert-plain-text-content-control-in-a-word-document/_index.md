@@ -59,10 +59,6 @@ title: Hur man infogar en enkeltextinnehållskontroll i ett Word‑dokument med 
 url: /sv/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga innehållskontroll för vanlig text i ett Word‑dokument med C#
 
 Om du behöver **infoga en innehållskontroll för vanlig text** i en Word‑fil visar den här handledningen exakt hur du gör det med Aspose.Words för .NET. Oavsett om du bygger en dokumentgenereringstjänst eller automatiserar formulärskapande, låter stegen nedan dig lägga till ett återanvändbart, redigerbart område som slutanvändare kan fylla i.
@@ -252,8 +248,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [How to create content control in C# with Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

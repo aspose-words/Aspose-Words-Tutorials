@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words Java 掌握文档转换和安全
 
 ## 介绍
@@ -206,13 +199,3 @@ assert loadedDoc.getText().trim() == "Hello world!";
 
 **问：如何解决加密文档的加载问题？**
 答：请确保加载文档时使用正确的密码。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

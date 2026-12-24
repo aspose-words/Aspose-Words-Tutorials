@@ -63,10 +63,6 @@ title: PDF hozzáférhetővé tétele az Aspose.Words segítségével – Teljes
 url: /hu/python/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF elérhetővé tétele Aspose.Words segítségével – Teljes lépésről‑lépésre útmutató
 
 Valaha is azon töprengtél, hogyan **teheted a PDF-et elérhetővé** anélkül, hogy órákat töltenél a beállítások finomhangolásával? Nem vagy egyedül. Sok fejlesztőnek megbízható módra van szüksége PDF-ek előállításához, amelyek megfelelnek a PDF/UA (Universal Accessibility) szabványoknak, különösen kormányzati vagy oktatási portálok esetén.  
@@ -257,8 +253,3 @@ Próbáld ki, finomítsd a beállításokat a projektedhez, és engedd, hogy a P
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

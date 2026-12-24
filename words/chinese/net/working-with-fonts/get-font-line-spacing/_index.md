@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取字体行距
 
 ## 介绍
@@ -107,14 +101,3 @@ Aspose.Words for .NET 是一个功能强大的库，允许开发人员使用 C# 
 
 ### 在哪里可以找到 Aspose.Words for .NET 的文档？
 Aspose.Words for .NET 文档现已发布 [这里](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

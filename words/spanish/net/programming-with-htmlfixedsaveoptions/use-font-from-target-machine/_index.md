@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usar fuente de la máquina de destino
 
 ## Introducción
@@ -119,15 +113,3 @@ Sí, puedes utilizar el `DocumentRenderer` Clase para previsualizar el documento
 
 ### ¿Puedo personalizar aún más la salida HTML?
 ¡Por supuesto! El `HtmlFixedSaveOptions` La clase proporciona varias propiedades para personalizar la salida HTML. Explora la [documentación](https://reference.aspose.com/words/net/) para todas las opciones disponibles.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

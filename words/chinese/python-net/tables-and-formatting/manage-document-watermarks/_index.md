@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建和格式化水印以提升文档美观度
-
 
 水印是文档中一个微妙而又令人印象深刻的元素，它能提升文档的专业性和美感。使用 Aspose.Words for Python，您可以轻松创建和格式化水印，以增强文档的视觉吸引力。本教程将指导您使用 Aspose.Words for Python API 逐步为文档添加水印。
 
@@ -154,14 +147,3 @@ doc.save(output_path)
 是的，Aspose.Words for Python 与 Windows 和 Linux 环境兼容。
 
 有关更多详细信息和全面的 API 参考，请访问 Aspose.Words 文档： [Aspose.Words for Python API 参考](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

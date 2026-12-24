@@ -40,10 +40,6 @@ title: Create PDF/UA‑1 Compliant File with Java – Complete Guide
 url: /java/document-conversion-and-export/create-pdf-ua-1-compliant-file-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF/UA‑1 Compliant File with Java – Complete Guide
 
 Ever needed to **create PDF/UA‑1 compliant file** from a Word document but weren’t sure which settings to tweak? You’re not the only one. Accessibility is a legal and ethical requirement for many industries, and PDF/UA‑1 is the ISO standard that guarantees your PDFs can be read by screen readers, assistive tech, and compliance tools.
@@ -229,17 +225,10 @@ Each of these extensions builds on the core technique we covered, keeping your P
 
 We showed you how to **create PDF/UA‑1 compliant file** in Java with Aspose.Words, step by step, from project setup to final verification. By enriching the source document, configuring `PdfSaveOptions`, and validating the output, you guarantee that your PDFs meet the highest accessibility standards. Feel free to tweak the code, experiment with different Word sources, and let us know how it works for you in the comments below. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

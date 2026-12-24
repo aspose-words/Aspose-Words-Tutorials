@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เอกสาร Word - ค้นหาและแทนที่ข้อความ
 
 บทช่วยสอนค้นหาและแทนที่ข้อความจะอธิบายวิธีใช้คุณลักษณะค้นหาและแทนที่ข้อความเพื่อแก้ไขเอกสาร Word ของคุณอย่างรวดเร็วและมีประสิทธิภาพ คุณจะได้เรียนรู้วิธีค้นหาคำ วลี หรือรูปแบบเฉพาะและแทนที่ด้วยเนื้อหาใหม่ ด้วยเทคนิคเหล่านี้ คุณสามารถทำให้การแก้ไขข้อความเป็นอัตโนมัติ ประหยัดเวลา และปรับปรุงประสิทธิภาพของเวิร์กโฟลว์การประมวลผลเอกสารของคุณได้
@@ -38,13 +32,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
 | [แทนที่ข้อความในตาราง](./replace-text-in-table/) | แทนที่ข้อความในตาราง Word ได้อย่างง่ายดายโดยใช้ Aspose.Words สำหรับ .NET ด้วยคำแนะนำทีละขั้นตอนโดยละเอียดนี้
 - [วิธีสร้างเทมเพลตเอกสารและเติมข้อมูลใน C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | เรียนรู้วิธีสร้างเทมเพลตเอกสาร Word และเติมข้อมูลอัตโนมัติด้วย Aspose.Words สำหรับ .NET ใน C#
 - [วิธีทำเมลเมิร์จเอกสารด้วย Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | เรียนรู้วิธีใช้เมลเมิร์จเพื่อสร้างเอกสารหลายฉบับจากเทมเพลตด้วย Aspose.Words สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

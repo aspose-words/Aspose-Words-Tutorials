@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit vložený obrázek do dokumentu Word
 
 ## Zavedení
@@ -91,14 +85,3 @@ Ano, můžete před voláním zadat pozici vloženého obrázku pomocí pozice k
 
 ### Mohu vkládat obrázky z URL adres do dokumentu Wordu pomocí Aspose.Words pro .NET?
 Ano, obrázky si můžete stáhnout z URL adres pomocí knihoven .NET a poté je vložit do dokumentu Wordu pomocí Aspose.Words pro .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

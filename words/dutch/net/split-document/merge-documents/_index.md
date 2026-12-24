@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-documenten samenvoegen
 
 ## Invoering
@@ -120,14 +114,3 @@ U kunt ondersteuning krijgen door de [Aspose-ondersteuningsforum](https://forum.
 ### Kan ik andere bestandsformaten samenvoegen met Aspose.Words voor .NET?
 
 Ja, Aspose.Words ondersteunt het samenvoegen van verschillende bestandsformaten, waaronder DOCX, PDF en HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

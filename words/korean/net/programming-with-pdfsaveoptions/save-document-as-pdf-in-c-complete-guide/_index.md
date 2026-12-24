@@ -22,10 +22,6 @@ title: C#에서 문서를 PDF로 저장하기 – 완전 가이드
 url: /ko/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 문서를 PDF로 저장하기 – 완전 가이드
 
 워드 파일에서 직접 **save document as pdf**를 수행하면서 서드파티 변환기를 뒤적거리지 않으셨나요? 혼자가 아닙니다. 특히 규제 산업에서 PDF/UA‑1을 준수하는 접근성 PDF가 필요할 때 많은 개발자가 난관에 부딪힙니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose.Words 라이브러리만 있으면 **convert word to pdf**, **generate accessible pdf**, **export docx to pdf**를 한 번에 반복 가능한 워크플로우로 처리할 수 있습니다.
@@ -227,8 +223,3 @@ C#에서 **save document as pdf**를 수행하고 PDF/UA‑1 표준을 충족하
 다음 단계가 준비되셨나요? 워터마크 추가, 암호 보호, 혹은 여러 PDF를 병합하는 것도 시도해 보세요—Aspose.Words가 이러한 확장도 손쉽게 해줍니다. 문제가 발생하면 “Common Pitfalls” 표를 다시 확인하거나 PDF/UA 검증기를 실행해 PDF가 준수하도록 유지하세요.
 
 코딩 즐겁게 하시고, 여러분의 PDF가 언제나 아름답게 유지되길 바랍니다 *
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

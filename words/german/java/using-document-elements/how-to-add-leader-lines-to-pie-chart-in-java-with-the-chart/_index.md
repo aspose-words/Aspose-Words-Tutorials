@@ -37,10 +37,6 @@ title: Wie man Leitlinien zu einem Kreisdiagramm in Java mit der Chart‑API hin
 url: /de/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Führungs‑Linien zu einem Kreisdiagramm in Java mit der Chart API hinzufügt
 
 Wenn Sie in Java **Führungs‑Linien zu einem Kreisdiagramm hinzufügen** müssen, führt Sie diese Anleitung durch den gesamten Prozess. Sie sehen, wie man ein Kreisdiagramm einfügt, ein Segment zur Hervorhebung herauslöst, dessen Farbe ändert und schließlich Führungs‑Linien aktiviert, die das herausgelöste Segment beschriften.
@@ -211,8 +207,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Datums‑ und Zeitwerte zur Achse eines Diagramms hinzufügen](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Säulendiagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

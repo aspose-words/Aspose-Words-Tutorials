@@ -37,10 +37,6 @@ title: Jak utworzyć prostokątny kształt w dokumencie Word przy użyciu Python
 url: /pl/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć prostokątny kształt w dokumencie Word przy użyciu Pythona
 
 Jeśli potrzebujesz **utworzyć prostokątny kształt** w pliku Word, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak dodać kształt, zastosować efekt cienia, dostosować rozmycie i w końcu **zapisać Word z kształtem**, aby wynik mógł zostać otwarty w Microsoft Word lub dowolnym kompatybilnym podglądzie.
@@ -200,8 +196,3 @@ Teraz wiesz, jak **utworzyć prostokątny kształt**, **dodać kształt** do dok
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

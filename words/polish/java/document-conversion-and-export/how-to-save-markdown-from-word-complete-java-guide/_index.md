@@ -23,10 +23,6 @@ title: Jak zapisać Markdown z Worda – Kompletny przewodnik Java
 url: /pl/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Markdown z Worda – Kompletny przewodnik Java
 
 Zastanawiałeś się kiedyś **jak zapisać markdown** z dokumentu Word bez utraty osadzonych obrazków? Nie jesteś jedyny. W wielu projektach — witrynach dokumentacji, statycznych blogach czy zautomatyzowanych pipeline'ach — musimy przekształcić `.docx` w czysty Markdown, zachowując jednocześnie zasoby wizualne.
@@ -170,8 +166,3 @@ Masz teraz kompletną, gotową do skopiowania i wklejenia rozwiązanie, które p
 Gotowy na kolejny krok? Spróbuj konwertować batch plików w pętli lub zintegrować ten kod z pipeline'em CI, który automatycznie generuje dokumentację. Jeśli interesują Cię inne formaty — HTML, PDF lub plain text — Aspose.Words obsługuje je podobnym wzorcem, więc możesz rozbudować ten workflow bez nauki nowego API.
 
 Miłego kodowania i niech Twój Markdown zawsze renderuje się pięknie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

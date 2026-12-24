@@ -22,10 +22,6 @@ title: Aspose 글꼴 대체 튜토리얼 – 누락된 글꼴 처리
 url: /ko/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 폰트 대체 튜토리얼 – 누락된 폰트 처리
 
 로드한 DOCX 파일이 갑자기 이상하게 보일 때 **aspose font substitution tutorial**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다—누락된 폰트는 완벽하게 포맷된 보고서를 엉망으로 만들 수 있는 교묘한 버그 원인입니다. 좋은 소식은 Aspose.Words가 레이아웃이 깨지기 전에 **누락된 폰트 처리**를 위한 깔끔한 방법을 제공한다는 것입니다.
@@ -163,8 +159,3 @@ A: 기본 구현은 동기화되지 않습니다. 병렬로 문서를 로드한�
 - 배치 문서 전체에 대한 통계 수집을 위해 콜백 확장.
 
 한 번 실행해 보고, 대체 폰트를 조정해 보세요. 원본 폰트가 사라져도 문서는 아름답게 유지됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

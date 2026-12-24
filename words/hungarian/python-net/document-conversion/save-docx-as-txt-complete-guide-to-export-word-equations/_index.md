@@ -42,10 +42,6 @@ title: docx mentése txt‑ként – Teljes útmutató a Word egyenletek export�
 url: /hu/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Teljes útmutató a Word egyenletek exportálásához
 
 Valaha is elgondolkodtál, hogyan **save docx as txt**-t végezhetsz, miközben a makacs matematikai képleteket érintetlenül hagyod? Nem vagy egyedül. Sok fejlesztő akad el, amikor egyszerű szöveges kimenetre van szükségük, de mégis használható formában szeretnék a képleteket.
@@ -245,8 +241,3 @@ Van kérdésed a széljegyekkel kapcsolatban, vagy segítségre van szükséged 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

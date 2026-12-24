@@ -38,10 +38,6 @@ title: Recuperar docx corrupto con Aspose.Words para Python
 url: /es/python/document-operations/recover-corrupted-docx-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar docx corrupto con Aspose.Words para Python
 
 Si necesitas **recuperar archivos docx corruptos**, esta guía te muestra una forma fiable de hacerlo en Python. Configurando Aspose.Words for Python puedes *abrir archivos Word corruptos* de forma segura, habilitar el modo de recuperación y **reparar automáticamente el documento Word** sin intervención manual.
@@ -217,8 +213,6 @@ if __name__ == "__main__":
 
 **Salida esperada** (cuando la recuperación tiene éxito):
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -226,8 +220,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Recuperar DOCX corrupto – Guía completa usando Aspose.Words para Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
 - [Recuperar DOCX corrupto – Guía completa para habilitar el modo de recuperación y obtener la página](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Recuperar DOCX corrupto y convertir a PDF con Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

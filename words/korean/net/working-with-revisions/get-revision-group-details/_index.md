@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 개정 그룹 세부 정보 가져오기
 
 ## 소개
@@ -115,14 +109,3 @@ Word 문서를 프로그래밍 방식으로 만들고, 편집하고, 변환하�
 
 ### Aspose.Words for .NET에 대한 추가 문서는 어디에서 찾을 수 있나요?
 자세한 문서가 제공됩니다. [여기](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

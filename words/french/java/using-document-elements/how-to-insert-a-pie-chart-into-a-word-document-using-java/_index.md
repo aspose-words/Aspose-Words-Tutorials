@@ -53,10 +53,6 @@ title: Comment insérer un diagramme circulaire dans un document Word à l’aid
 url: /fr/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment insérer un diagramme circulaire dans un document Word avec Java
 
 Si vous devez **insérer un diagramme circulaire** dans un fichier Word, ce guide vous accompagne pas à pas dans le processus complet. Vous verrez comment **créer un diagramme circulaire dans Word**, afficher les pourcentages sur chaque part et ajouter des lignes de repère pour un rendu soigné.
@@ -260,8 +256,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un diagramme en colonnes avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Masquer les axes du graphique dans un document Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Créer un graphique linéaire dans Word avec Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

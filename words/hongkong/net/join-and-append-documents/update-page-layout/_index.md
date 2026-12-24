@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新頁面佈局
 
 ## 介紹
@@ -115,7 +109,6 @@ doc.Save(dataDir + "Document.UpdatePageLayout.2.pdf");
 
 使用 Aspose.Words for .NET 更新 Word 文件中的頁面佈局是確保您的文件完全符合您的要求的有效方法。透過遵循這些步驟，您可以載入文件、套用修改、更新版面配置並無縫儲存變更。無論您調整字體、更改方向或調整邊距，此過程都有助於維護文件的視覺完整性。
 
-
 ## 常見問題解答
 
 ### Aspose.Words for .NET 用於什麼？  
@@ -132,14 +125,3 @@ Aspose 提供了該庫的免費試用版，您可以獲得 [這裡](https://rele
 
 ### 在哪裡可以獲得 Aspose.Words for .NET 的支援？  
 您可以透過以下方式獲得支持 [Aspose 支援論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

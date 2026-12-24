@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Nodes trong Aspose.Words cho Java
 
 Trong hướng dẫn toàn diện này, chúng ta sẽ đi sâu vào thế giới làm việc với các nút trong Aspose.Words for Java. Các nút là các thành phần cơ bản của cấu trúc tài liệu và việc hiểu cách thao tác chúng là rất quan trọng đối với các tác vụ xử lý tài liệu. Chúng ta sẽ khám phá nhiều khía cạnh khác nhau, bao gồm việc lấy các nút cha, liệt kê các nút con và tạo và thêm các nút đoạn văn.
@@ -129,15 +123,3 @@ Bạn có thể có được giấy phép tạm thời cho Aspose.Words dành ch
 Để được hỗ trợ và thảo luận, hãy truy cập [Diễn đàn Aspose.Words cho Java](https://forum.aspose.com/).
 
 Hãy bắt đầu sử dụng Aspose.Words for Java ngay bây giờ và khai thác toàn bộ tiềm năng xử lý tài liệu!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

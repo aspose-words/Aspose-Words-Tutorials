@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копировать стили документа Word
 
 ## Введение
@@ -94,14 +88,3 @@ The `CopyStylesFromTemplate` метод перезапишет существу�
 
 ### Является ли Aspose.Words для .NET бесплатным для использования?  
 Aspose.Words для .NET — это коммерческий продукт, но вы можете получить бесплатную пробную версию на сайте [Бесплатная пробная версия Aspose.Words для .NET](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

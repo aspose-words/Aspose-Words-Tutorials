@@ -22,10 +22,6 @@ title: 將 docx 另存為 txt – 完整 C# 指南：將 Word 數學公式匯出
 url: /zh-hant/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 txt – 完整 C# 指南：將 Word 數學公式匯出為 LaTeX
 
 有沒有遇過需要 **save docx as txt** 同時又想保留那些討厭的公式？你並不孤單。在許多專案中——無論是建立可搜尋的檔案庫、供給機器學習管線，或只是需要快速的純文字匯出——失去數學符號都相當痛苦。  
@@ -181,8 +177,3 @@ using (FileStream fs = new FileStream("output.txt", FileMode.Create, FileAccess.
 歡迎自行嘗試：透過變更檔案副檔名並調整 `TxtSaveOptions`，可匯出為 Markdown（`.md`），或將此方法與 PDF 產生結合，實現雙輸出工作流程。可能性無窮，而 Aspose.Words 會處理繁重的工作，讓你專注於應用程式邏輯。
 
 對於處理表格、圖片或自訂公式編號有任何問題嗎？歡迎在下方留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

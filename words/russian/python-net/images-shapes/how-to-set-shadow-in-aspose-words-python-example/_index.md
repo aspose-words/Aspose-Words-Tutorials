@@ -50,10 +50,6 @@ title: Как задать тень в Aspose.Words – пример на Python
 url: /ru/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить тень в Aspose.Words – пример на Python
 
 Когда‑нибудь задумывались **как установить тень** на объект Word, не открывая документ вручную? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при автоматизации отчетов или создании шаблонов, соответствующих фирменному стилю. Хорошая новость? С Aspose.Words для Python вы можете настроить тень объекта, её непрозрачность, размытие и расстояние всего в несколько строк кода.
@@ -263,8 +259,3 @@ if __name__ == "__main__":
 
 - [Как реализовать комментарии и ответы в документах Word с помощью Aspose.Words для Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [Как управлять переменными документа с помощью Aspose.Words в Python: Полное руководство](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Salva Word in PDF con etichettatura delle forme – Guida completa Python
 url: /it/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Word come PDF con Tag dei Forme – Guida Completa Python
 
 Ti sei mai chiesto come **salvare Word come PDF** mantenendo quelle forme fluttuanti accessibili? Non sei l'unico. In molti ambienti ad alta conformità, un semplice PDF non basta: i lettori di schermo hanno bisogno di tag corretti, soprattutto per le forme che si sovrappongono al testo.  
@@ -232,13 +228,7 @@ R: Il tagging inline rispetta il layout originale; tuttavia, se abiliti la confo
 
 Abbiamo appena coperto come **salvare Word come PDF** garantendo che le forme fluttuanti siano taggate correttamente per l'accessibilità. I passaggi—caricamento, configurazione, salvataggio—
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 - [Crea PDF Accessibile da Word – Converti in PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Salva Word come PDF con Aspose.Words – Guida Completa C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

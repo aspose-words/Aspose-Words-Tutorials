@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طباعة المستندات
-
 
 إذا كنت ترغب في الاستفادة من قوة Aspose.Words لجافا لطباعة المستندات بسلاسة، فأنت في المكان المناسب. في هذا الدليل الشامل، سنرشدك عبر مجموعة متنوعة من الدروس التعليمية التي ستمكنك من إنشاء حلول طباعة مستندات جافا وتنسيقها وتخصيصها. 
 
@@ -39,13 +32,3 @@
 ## دروس طباعة المستندات
 ### [طباعة المستندات في Aspose.Words لـ Java](./printing-documents/)
 تعرّف على كيفية طباعة المستندات باستخدام Aspose.Words لجافا. دليل خطوة بخطوة لطباعة سلسة في تطبيقات جافا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

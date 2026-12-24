@@ -58,10 +58,6 @@ title: 如何使用 C# 在 Word 文件中插入純文字內容控制項
 url: /zh-hant/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中使用 C# 插入純文字內容控制項
 
 如果您需要在 Word 檔案中 **插入純文字內容控制項**，本教學將會示範如何使用 Aspose.Words for .NET 完成。無論您是建立文件產生服務或自動化表單建立，以下步驟都能讓您加入可重複使用、可編輯的區域，讓最終使用者填寫。
@@ -249,8 +245,3 @@ namespace InsertPlainTextContentControl
 - [如何在 C# 使用 Aspose.Words 建立內容控制項](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [在 C# 建立新 Word 文件並插入內容控制項](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [在 Aspose.Words for .NET 中使用 Document Builder 添加內容](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

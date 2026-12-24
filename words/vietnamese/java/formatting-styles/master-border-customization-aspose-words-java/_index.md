@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tùy chỉnh đường viền trong tài liệu Java với Aspose.Words
 
 ## Giới thiệu
@@ -170,13 +163,3 @@ Có, truy cập vào từng đường biên giới bằng các phương pháp nh
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/words/10)
 
 Chúc bạn lập trình vui vẻ và tận hưởng việc tạo ra các tài liệu có đường viền đẹp mắt với Aspose.Words for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Utwórz wywołanie zwrotne ostrzeżenia przy ładowaniu dokumentów Word 
 url: /pl/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz callback ostrzeżenia – Ładuj dokument Word i wykrywaj brakujące czcionki
 
 Czy kiedykolwiek potrzebowałeś **utworzyć callback ostrzeżenia** podczas ładowania dokumentu Word i zastanawiałeś się, dlaczego niektóre czcionki po prostu znikają? Nie jesteś jedyny. W wielu aplikacjach korporacyjnych brakujące czcionki powodują katastrofy układu, a bez odpowiedniego callbacku możesz nigdy nie zauważyć problemu.  
@@ -264,8 +260,3 @@ Masz pytania dotyczące konkretnego przypadku brzegowego — np. obsługi funkcj
 ---
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

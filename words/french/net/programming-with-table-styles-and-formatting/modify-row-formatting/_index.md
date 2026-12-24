@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier le formatage des lignes
 
 ## Introduction
@@ -121,14 +115,3 @@ Oui, vous pouvez définir une hauteur fixe en utilisant le `HeightRule` proprié
 
 ### Est-il possible d’appliquer une mise en forme différente à différentes parties du document ?
 Absolument ! Aspose.Words pour .NET offre une prise en charge complète du formatage des sections, paragraphes et éléments individuels d'un document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

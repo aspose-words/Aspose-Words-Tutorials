@@ -46,10 +46,6 @@ title: DocumentBuilderでdocxを保存し、コントロールの後にテキス
 url: /ja/java/document-manipulation/how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocumentBuilder で docx を保存し、コントロールの後にテキストを追加する方法
 
 **DocumentBuilder で docx を保存**する必要がある場合、このチュートリアルで手順を詳しく解説します。**プレーンテキスト コントロール**の挿入方法、タイトルとプレースホルダーの設定方法、そして **コントロールの後にテキストを追加**して自然な文書にする方法を学べます。
@@ -269,8 +265,3 @@ public class DocxBuilderDemo {
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Save docx as pdf with Java – Complete Step‑by‑Step Guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Save docx as markdown in Java – Complete Step‑by‑Step Guide](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Figyelmeztető visszahívás beállítása C#-ban – A betűkészlet-kez
 url: /hu/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Figyelmeztető visszahívás beállítása C#‑ban – Teljes útmutató a betűkészlet kezeléséhez
 
 Valaha szükséged volt **set warning callback** beállítására egy Word dokumentum betöltésekor, és azon tűnődtél, hogyan *configure default font*-ot állíthatsz be egyszerre? Nem vagy egyedül. Sok valós projektben—például automatizált jelentésgenerátorokban vagy dokumentumkonverziós csővezetékekben—a hiányzó betűkészletek csendben tönkretehetik az elrendezést, és az egyetlen módja annak, hogy ezeket a problémákat észrevegyük, a **monitor font changes** végrehajtása egy figyelmeztető visszahíváson keresztül.
@@ -241,8 +237,3 @@ Készen állsz a következő szintre? Próbáld ki a következőket:
 - **Parallel document processing**, ahol minden szál saját `LoadOptions`‑t kap, hogy elkerülje a kereszt‑kommunikációt.
 
 Nyugodtan kísérletezz, igazítsd a kódot a saját architektúrádhoz, és oszd meg felfedezéseidet a hozzászólásokban. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

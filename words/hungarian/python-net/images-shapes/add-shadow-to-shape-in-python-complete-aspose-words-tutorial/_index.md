@@ -54,10 +54,6 @@ title: Árnyék hozzáadása alakzathoz Pythonban – Teljes Aspose.Words útmut
 url: /hu/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Árnyék hozzáadása alakzathoz Pythonban – Teljes Aspose.Words útmutató
 
 Valaha is elgondolkodtál, hogyan **adj hozzá árnyékot egy alakzathoz** a dokumentum generálásakor az Aspose.Words for Python segítségével? Nem vagy egyedül. Akár jelentés sablont, marketing szórólapot vagy technikai diagramot építesz, egy finom árnyék kiemelheti a téglalapot és professzionálisabbá teheti.
@@ -236,8 +232,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Set Up Aspose.Words License in Python](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

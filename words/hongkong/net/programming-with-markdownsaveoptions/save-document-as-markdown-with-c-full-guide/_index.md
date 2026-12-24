@@ -23,10 +23,6 @@ title: 儲存文件為 Markdown（使用 C#）– 完整指南
 url: /zh-hant/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將文件另存為 Markdown – 完整程式教學
 
 是否曾經需要 **將文件另存為 markdown**，卻不確定如何把圖片、CSS 檔案以及其他外部資源放在正確的位置？你並不是唯一遇到這個問題的人。在許多專案中，開發者會將 Word 或 HTML 內容匯出為 Markdown，結果卻因為資源未被儲存或 URI 未重新寫入而出現斷裂的連結。
@@ -243,8 +239,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 祝開發順利，願你的 Markdown 永遠保持整潔！
 
 ![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

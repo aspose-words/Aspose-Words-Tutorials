@@ -49,10 +49,6 @@ title: Come caricare i font in .NET – Impostare le impostazioni dei font e gli
 url: /it/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Caricare i Font in .NET – Impostare le Impostazioni dei Font e gli Avvisi
 
 Ti sei mai chiesto **come caricare i font** in un documento .NET senza impazzire? Non sei l'unico. Glyph mancanti, fallback silenziosi e avvisi criptici possono trasformare un semplice generatore di report in un incubo.  
@@ -246,13 +242,7 @@ Abbiamo coperto **come caricare i font** in .NET:
 
 ## Cosa Dovresti Imparare Dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
 - [Impostare le Cartelle dei Font di Sistema e Personalizzate](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [Come Rilevare i Font in Aspose.Words – Gestire Avvisi e Impostazioni](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

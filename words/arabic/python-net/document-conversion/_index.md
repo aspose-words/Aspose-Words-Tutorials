@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل المستندات
-
 
 يُعد تحويل المستندات جانبًا أساسيًا في إدارة المستندات ومعالجة مستندات Word. يوفر Aspose.Words for Python دروسًا تعليمية شاملة حول تحويل المستندات، مما يُمكّن المطورين من تحويل المستندات بسلاسة بين مختلف التنسيقات.
 
@@ -179,13 +172,3 @@
 
 ### [كيفية تحويل ملف docx إلى pdf مع إمكانية الوصول باستخدام بايثون](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 تحويل docx إلى pdf مع الحفاظ على إمكانية الوصول. تعلم كيفية تصدير مستند Word كملف pdf مع التوافق مع PDF/UA باستخدام Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

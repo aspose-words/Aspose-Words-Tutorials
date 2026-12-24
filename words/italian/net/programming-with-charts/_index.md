@@ -7,12 +7,6 @@
 "weight": 1540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo dell'API Word Chart
 
 tutorial di programmazione grafica di Aspose.Words per .NET offrono una risorsa completa per imparare a creare e manipolare elementi grafici nei documenti Word. I tutorial illustrano i passaggi per aggiungere grafici, personalizzarne l'aspetto, modificare i dati e altro ancora. Che siate principianti o sviluppatori esperti, questi tutorial vi aiuteranno a padroneggiare le funzionalità grafiche di Aspose.Words.
@@ -22,32 +16,6 @@ In questi tutorial imparerai a creare diversi tipi di grafici, come grafici a ba
 Con questi tutorial, potrai migliorare i tuoi documenti Word aggiungendo grafica accattivante e informativa. Imparerai a sfruttare le funzionalità grafiche avanzate di Aspose.Words per .NET e a integrarle efficacemente nelle tue applicazioni. Esplora questi tutorial per ampliare le tue competenze grafiche in Aspose.Words.
 
  ## Tutorial
-
-{{< tutorial-card link="./uniform-data-labels/" title="Imposta etichette dati uniformi in un grafico a colonne usando Aspose.Words per .NET" imgSrc="./uniform-data-labels/images/thumb.png" >}}
-
-{{< tutorial-card link="./resize-chart/" title="Ridimensiona il grafico proporzionalmente cambiando il formato della pagina in Word con Aspose.Words per .NET" imgSrc="./resize-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-custom-chart/" title="Inserisci un grafico a colonne personalizzato in un documento Word usando Aspose.Words per .NET" imgSrc="./insert-custom-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./hide-plot-border/" title="Nascondi il bordo dell'area di tracciamento in un grafico a colonne con Aspose.Words per .NET" imgSrc="./hide-plot-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./remove-chart-series/" title="Rimuovi una Chart Series da un Word Document utilizzando Aspose.Words for .NET" imgSrc="./remove-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-sample-column-chart/" title="Inserisci un grafico a colonne di esempio in un documento Word utilizzando Aspose.Words per .NET" imgSrc="./insert-sample-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-named-series/" title="Aggiungi una Serie di Dati Nominata a un Grafico a Istogramma in Word usando Aspose.Words per .NET" imgSrc="./add-named-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./validate-chart-data/" title="Convalida le serie e i punti dati del grafico in un documento Word utilizzando Aspose.Words per .NET" imgSrc="./validate-chart-data/images/thumb.png" >}}
-
-{{< tutorial-card link="./customize-x-axis-gridlines/" title="Personalizza le linee della griglia dell'asse X in un grafico a colonne utilizzando Aspose.Words per .NET" imgSrc="./customize-x-axis-gridlines/images/thumb.png" >}}
-
-{{< tutorial-card link="./format-secondary-axis/" title="Formatta l'asse X secondario e imposta le unità di visualizzazione su migliaia nei grafici a linee di Word utilizzando Aspose.Words per .NET" imgSrc="./format-secondary-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./update-chart-title/" title="Aggiorna il titolo del grafico e attiva/disattiva la visibilità della legenda in Word usando Aspose.Words per .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
-
-
-
-
 
 | Titolo | Descrizione |
 | --- | --- |
@@ -80,13 +48,3 @@ Con questi tutorial, potrai migliorare i tuoi documenti Word aggiungendo grafica
 | [Come formattare le serie in un grafico a linee Word con C#](./how-to-format-series-in-a-word-line-chart-with-c/) | Scopri come formattare le serie di un grafico a linee in Word usando Aspose.Words per .NET e C#. |
 | [Come creare un grafico radar e aggiungerlo a Word con C#](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Scopri come creare un grafico radar e inserirlo in un documento Word usando Aspose.Words per .NET con C#. |
 | [Crea un grafico a torta in Word con Aspose.Words](./create-pie-chart-in-word-with-aspose-words/) | Scopri come creare un grafico a torta in Word usando Aspose.Words per .NET con questa guida passo passo. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

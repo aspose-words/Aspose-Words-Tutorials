@@ -50,10 +50,6 @@ title: 將圖片插入 Word – Aspose.Words 步驟指南
 url: /zh-hant/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中插入圖片 – Aspose.Words 步驟指南
 
 有沒有想過 **how to insert image into Word** 同時保持檔案整潔？亦或你需要一個標誌，除非有人特別顯示，否則應保持隱藏。在本教學中，我們將會示範——如何在 Word 文件中插入圖片，然後隱藏該形狀，以免佔用版面。  
@@ -202,8 +198,6 @@ shape.setHidden(true);
 
 以下是完整、獨立的 Java 類別，你可以直接複製貼上至任何 IDE。它包含所有匯入、錯誤處理，以及驗證步驟。
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
@@ -211,8 +205,3 @@ shape.setHidden(true);
 - [在 Word 文件中插入內嵌圖片](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [在 Word 文件中插入浮動圖片](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [使用 Aspose.Words for .NET 在 Word 文件中插入形狀](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

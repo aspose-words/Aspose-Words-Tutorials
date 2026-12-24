@@ -32,10 +32,6 @@ title: Configura LoadOptions per gli avvisi – Guida completa a Java
 url: /it/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configura LoadOptions per gli Avvisi – Guida Completa Java
 
 Ti è mai capitato di dover **configurare LoadOptions per gli avvisi** quando apri un documento Word con Aspose.Words per Java? Non sei il solo. Molti sviluppatori incontrano un problema quando un font mancante viene sostituito silenziosamente, facendo apparire il PDF finale fuori dal brand. La buona notizia? Collegando un **callback di avviso Java** al tuo `LoadOptions`, puoi catturare ogni avviso di sostituzione del font nel momento in cui si verifica.
@@ -237,7 +233,6 @@ Provalo, modifica la tabella di sostituzione per farla corrispondere ai font del
 
 ![Diagram showing the flow of configuring LoadOptions for warnings, loading a document, capturing font substitution events, and saving the output](configure-loadoptions-for-warnings-diagram.png "Configure LoadOptions for warnings flow")
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -245,8 +240,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Cattura gli Avvisi di Sostituzione dei Font in Java con Aspose.Words – Guida Completa](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Come Impostare LoadOptions in Aspose.Words per Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Come Caricare Documenti RTF Configurando le Opzioni di Caricamento RTF in Aspose.Words per Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

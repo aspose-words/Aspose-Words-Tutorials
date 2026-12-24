@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mező beszúrása a Mezőszerkesztő használatával
 
 ## Bevezetés
@@ -125,14 +119,3 @@ mezőt a következővel frissítheti: `Update` módszer, ahogy az az oktatóanya
 
 ### Hol kaphatok támogatást az Aspose.Words-höz?
 Bármilyen kérdés vagy támogatás esetén látogassa meg az Aspose.Words támogatási fórumot. [itt](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

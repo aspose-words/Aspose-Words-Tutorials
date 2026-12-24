@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz zakres stron Tiff
 
 ## Wstęp
@@ -114,14 +108,3 @@ Tak, możesz użyć Aspose.Words, aby dodać adnotacje lub znaki wodne do dokume
 ### Jakie inne formaty obrazów są obsługiwane przez Aspose.Words dla platformy .NET?
 
 Aspose.Words dla .NET obsługuje szeroki zakres formatów obrazów, w tym PNG, JPEG, BMP i GIF. Możesz określić żądany format w `ImageSaveOptions`.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

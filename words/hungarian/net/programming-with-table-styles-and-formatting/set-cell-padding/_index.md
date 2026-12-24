@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellakitöltés beállítása
 
 ## Bevezetés
@@ -109,14 +103,3 @@ Nincs konkrét korlát, de a túlzott kitöltés befolyásolhatja a táblázat �
 
 ### Beállíthatom a cellakitöltést a Microsoft Wordben?
 Igen, a Microsoft Wordben beállíthatod a cellaközöket, de az Aspose.Words for .NET használata automatizált és programozható dokumentumkezelést tesz lehetővé.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aláírás-szolgáltató azonosítójának beállítása Word-dokumentumban
 
 ## Bevezetés
@@ -124,15 +118,3 @@ Igen, több dokumentumon keresztül is végigmehet, és mindegyikre ugyanazt az 
 ### Mi van, ha nincs aláírássor a dokumentumomban?
 
 Először be kell szúrnod egy aláírási sort. Az Aspose.Words metódusokat biztosít az aláírási sorok programozott hozzáadásához.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

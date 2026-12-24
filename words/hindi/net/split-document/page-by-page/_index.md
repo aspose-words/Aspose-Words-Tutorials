@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ को पृष्ठ के अनुसार विभाजित करें
 
 ## परिचय
@@ -86,14 +80,3 @@ Aspose.Words निष्कर्षण के दौरान प्रत्�
 
 ### क्या मैं एकाधिक दस्तावेज़ों के लिए इस प्रक्रिया को स्वचालित कर सकता हूँ?
 हां, आप किसी निर्देशिका में एकाधिक दस्तावेज़ों के विभाजन की प्रक्रिया को स्वचालित करने के लिए एक स्क्रिप्ट बना सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

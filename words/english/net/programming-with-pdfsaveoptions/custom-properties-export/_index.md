@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-pdfsaveoptions/custom-properties-export/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Custom Properties in a PDF Document
 
 ## Introduction
@@ -96,15 +89,3 @@ Aspose.Words for .NET supports exporting to various formats, including DOCX, HTM
 
 ### Where can I get support if I encounter issues?
 For support, you can visit the [Aspose.Words support forum](https://forum.aspose.com/c/words/8) for assistance.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

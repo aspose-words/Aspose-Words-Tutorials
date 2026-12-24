@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 制御文字を使用する
 
 ## 導入
@@ -125,15 +119,3 @@ C# の基本的な知識は役立ちますが、ライブラリはあらゆる�
 
 ### さらに詳しい情報やサポートはどこで入手できますか?
 チェックしてください [Aspose.Words ドキュメント](https://reference.aspose.com/words/net/) または、 [サポートフォーラム](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

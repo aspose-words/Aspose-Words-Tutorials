@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用字體
-
 
 在文件處理領域，Aspose.Words for Java 是一款出色的強大工具，可讓開發人員輕鬆建立和操作 Word 文件。文件格式化的重要方面之一是使用字體，在本逐步教學中，我們將探討如何在 Aspose.Words for Java 中有效地使用字體。
 
@@ -99,14 +92,3 @@ public class FontFormattingDemo {
 
 ### Q：文件中可使用的字體數量有限制嗎？
 答：Aspose.Words for Java 支援多種字體，並且通常對文件中可使用的字體數量沒有嚴格的限制。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

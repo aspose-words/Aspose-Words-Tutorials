@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать таблицу из DataTable
 
 ## Введение
@@ -215,14 +209,3 @@ Aspose.Words для Java — мощная библиотека для прогр
 
 ### Где я могу получить поддержку по Aspose.Words?
 Вы можете найти поддержку и задать вопросы на [Форум Aspose](https://forum.aspose.com/c/words/8/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

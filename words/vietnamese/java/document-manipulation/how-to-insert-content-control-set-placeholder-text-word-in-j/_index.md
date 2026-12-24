@@ -32,10 +32,6 @@ title: Cách chèn điều khiển nội dung và đặt văn bản chỗ giữ 
 url: /vi/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn kiểm soát nội dung, đặt từ placeholder trong Word bằng Java
 
 Nếu bạn cần **how to insert content control** trong một tệp Word, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ học cách thêm một StructuredDocumentTag có thể chỉnh sửa, đặt cho nó một tiêu đề có ý nghĩa, và **set placeholder text word** xuất hiện khi thẻ trống.
@@ -184,8 +180,6 @@ Placeholder “Enter text here” xuất hiện màu xám nhạt. Nhấp vào b�
 
 ## Tóm tắt giải pháp hoàn chỉnh
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -193,8 +187,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Thêm kiểm soát nội dung trong tài liệu Word với Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Tạo tài liệu Word trống và chèn một kiểm soát dạng văn bản thuần](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [Cách lưu tệp DOCX bằng Java – Hướng dẫn chèn kiểm soát nội dung](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

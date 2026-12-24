@@ -7,25 +7,12 @@ keywords: [Aspose.Words for .NET, row formatting Word, apply row format, Word do
 url: /net/working-with-table-styles-and-formatting/apply-row-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Row Formatting in Word Documents with Aspose.Words
 
 Aspose.Words for .NET offers powerful tools for creating and modifying Word documents programmatically. In this example, we demonstrate how to apply row formatting in a Word document using Aspose.Words. You will learn to set row heights, configure padding, and apply precise formatting to create well-structured tables. This step-by-step guide includes code snippets and instructions to help you quickly implement these features in your .NET applications.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions  
 To use Aspose.Words for .NET in your project, follow these steps:  
 
@@ -55,12 +42,3 @@ To use Aspose.Words for .NET in your project, follow these steps:
 ## Also See
 [Aspose.Word for .NET Documentation](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET References](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

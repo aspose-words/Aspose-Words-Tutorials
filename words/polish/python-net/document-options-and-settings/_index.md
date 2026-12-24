@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opcje i ustawienia dokumentu
-
 
 ## Wprowadzenie do opcji i ustawień dokumentu w samouczkach Aspose.Words
 
@@ -74,13 +67,3 @@ Dowiedz się, jak naprawić uszkodzone pliki docx przy użyciu Pythona i Aspose.
 
 ### [Jak odzyskać uszkodzone pliki docx w Pythonie przy użyciu Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Dowiedz się, jak odzyskać uszkodzone pliki docx w Pythonie przy użyciu Aspose.Words. Ten przewodnik pokazuje również, jak odzyskać uszkodzony plik Word oraz wczytać dokument Word z opcjami odzyskiwania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

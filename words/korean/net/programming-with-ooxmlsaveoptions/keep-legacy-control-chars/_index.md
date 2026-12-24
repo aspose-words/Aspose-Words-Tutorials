@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 레거시 제어 문자 유지
 
 ## 소개
@@ -108,15 +102,3 @@ using Aspose.Words.Saving;
 ### Aspose.Words for .NET에 대한 추가 문서는 어디에서 찾을 수 있나요?
 
 자세한 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/words/net/).
- 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

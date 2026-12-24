@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Daftar Isi yang Komprehensif untuk Dokumen Word
-
 
 ## Pendahuluan Daftar Isi
 
@@ -104,14 +97,3 @@ Ya, Anda dapat membuat daftar isi untuk dokumen yang sudah ada. Cukup muat dokum
 ### Bagaimana cara menghapus daftar isi dari dokumen saya?
 
 Jika Anda memutuskan untuk menghapus daftar isi, cukup hapus bagian yang memuat daftar isi tersebut. Jangan lupa untuk memperbarui nomor halaman yang tersisa agar sesuai dengan perubahan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

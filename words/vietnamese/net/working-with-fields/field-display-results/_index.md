@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết quả hiển thị trường
 
 ## Giới thiệu
@@ -106,14 +100,3 @@ Các trường yêu cầu người dùng nhập dữ liệu (như trường bi�
 
 ### Có thể hiển thị kết quả thực địa theo định dạng khác không?  
 Các `DisplayResult` thuộc tính cung cấp đầu ra được định dạng. Nếu bạn cần định dạng khác, hãy cân nhắc xử lý bổ sung dựa trên yêu cầu của bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

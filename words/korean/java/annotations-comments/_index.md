@@ -49,10 +49,6 @@ url: /ko/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Word 댓글을 삭제하고 주석을 관리하는 방법
 
 현대의 문서 중심 애플리케이션에서 **delete word comments**는 Java 개발자에게 빈번한 요구 사항입니다. 협업 검토 도구, 자동 피드백 엔진을 구축하거나 단순히 Word 파일을 프로그래밍 방식으로 정리해야 할 때, 댓글 및 주석 처리를 숙달하면 시간 절약과 오류 감소에 큰 도움이 됩니다. 이 튜토리얼에서는 Aspose.Words for Java 라이브러리를 사용하여 주석 추가, 댓글 삽입, 주석 제거, Word 댓글 삭제, 댓글을 완료로 표시하는 핵심 기술을 단계별로 안내합니다.
@@ -214,11 +210,3 @@ A: 댓글을 배치 처리하고 문서를 반복적으로 전체 로드하는 �
 - [Aspose.Words로 Java에서 댓글 추가하는 방법](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [Aspose.Words Java로 Word 문서 로드하기: 종합 가이드](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose Words로 Word를 PDF로 저장하기 단계별 Java 가이드](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

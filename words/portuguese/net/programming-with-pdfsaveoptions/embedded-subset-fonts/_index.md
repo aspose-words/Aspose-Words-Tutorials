@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporar fontes de subconjunto em documento PDF
 
 ## Introdução
@@ -91,15 +85,3 @@ O Aspose.Words para .NET oferece suporte à incorporação de subconjuntos para 
 
 ### Como posso verificar quais fontes estão incorporadas no meu PDF?
 Você pode abrir o PDF no Adobe Acrobat Reader e verificar as propriedades na aba Fontes para ver as fontes incorporadas.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

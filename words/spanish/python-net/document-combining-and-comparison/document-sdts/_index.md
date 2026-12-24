@@ -7,12 +7,7 @@ weight: 13
 url: /es/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de etiquetas de documentos estructurados (SDT) para datos estructurados
-
 
 ## Introducción a las etiquetas de documentos estructurados (SDT)
 
@@ -160,9 +155,3 @@ A partir de ahora, Microsoft Word admite un conjunto predefinido de tipos de SDT
 ### ¿Cómo puedo eliminar un SDT de un documento?
 
 Puede eliminar un SDT de un documento seleccionándolo y presionando la tecla "Eliminar" o utilizando el método apropiado en la API de Aspose.Words.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

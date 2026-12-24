@@ -22,10 +22,6 @@ title: สร้าง markdown จาก Word ด้วย Aspose.Words – ค
 url: /th/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง markdown จาก Word – คอร์ส C# ฉบับสมบูรณ์  
 
 เคยต้อง **สร้าง markdown จาก word** แต่ไม่รู้จะเริ่มอย่างไรหรือเปล่า? คุณไม่ได้เป็นคนเดียว; นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องการไฟล์ Markdown ที่สะอาดจากไฟล์ .docx พร้อมรูปภาพในโฟลเดอร์ที่ถูกต้อง  
@@ -206,8 +202,3 @@ Aspose.Words จะเปลี่ยน SVG เป็น PNG โดยอัต
 Happy coding!  
 
 ![แผนภาพแสดงกระบวนการแปลงจาก DOCX ไปเป็น Markdown พร้อมรูปภาพที่จัดเก็บในโฟลเดอร์ img – create markdown from word](/images/conversion-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

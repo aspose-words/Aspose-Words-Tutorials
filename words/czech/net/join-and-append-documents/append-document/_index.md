@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Připojit dokument
-
 
 ## Zavedení
 
@@ -108,14 +101,3 @@ Podporu můžete získat návštěvou [Fórum podpory Aspose](https://forum.aspo
 ### 5. Mohu připojit dokumenty různých formátů?
 
 Ano, Aspose.Words podporuje různé formáty a můžete přidávat dokumenty různých formátů, jako například DOCX, DOC, RTF atd.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

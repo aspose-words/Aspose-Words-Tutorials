@@ -48,10 +48,6 @@ title: Αποθήκευση docx ως markdown – Πλήρης οδηγός γ�
 url: /el/python/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως markdown – Πλήρης Οδηγός για Μετατροπή Word σε Markdown
 
 Έχετε αναρωτηθεί ποτέ **πώς να μετατρέψετε docx** αρχεία σε καθαρό, αναγνώσιμο Markdown; Ίσως έχετε μια τεχνική αναφορά γεμάτη εξισώσεις Office Math και χρειάζεστε αυτές τις φόρμουλες σε LaTeX για έναν στατικό δημιουργό ιστοσελίδων. **Save docx as markdown** είναι η λύση, και με το Aspose.Words for Python μπορείτε να το κάνετε με λίγες μόνο γραμμές κώδικα.
@@ -200,14 +196,8 @@ print("✅ Conversion succeeded – LaTeX equations are present.")
 
 ![Διάγραμμα που δείχνει τη ροή από ένα αρχείο .docx σε αρχείο Markdown με εξισώσεις LaTeX – εικονογραφεί πώς να αποθηκεύσετε docx ως markdown](/images/save-docx-as-markdown-flow.png)
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Αποθήκευση Εικόνων Word – Μετατροπή Word σε Markdown με Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

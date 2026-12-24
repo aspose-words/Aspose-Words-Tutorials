@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применить измеренную лицензию
 
 ## Введение
@@ -116,13 +110,3 @@ catch (Exception e)
 
 ### Как проверить правильность применения лимитированной лицензии?
 Вы можете проверить лимитированную лицензию, выполнив любую операцию с документом Word (например, распечатав количество страниц) и убедившись, что она выполняется без ошибок лицензирования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPEG 페이지 범위 가져오기
 
 ## 소개
@@ -92,14 +86,3 @@ Aspose.Words는 기본 미리보기 기능을 제공하지 않으므로, 미리�
 
 ### Aspose.Words에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?
 요청할 수 있습니다 [여기 임시 면허증](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

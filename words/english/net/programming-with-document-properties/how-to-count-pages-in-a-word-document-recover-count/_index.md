@@ -21,10 +21,6 @@ title: How to Count Pages in a Word Document – Recover & Count
 url: /net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Count Pages in a Word Document – Recover & Count
 
 Ever wondered **how to count pages** in a Word file that refuses to open? Maybe the document is corrupted, or you just need the page total without launching Microsoft Word. You're not alone—developers constantly hit this snag when building reporting engines or migration tools.  
@@ -243,8 +239,3 @@ That clear feedback is exactly why we emphasized strict recovery.
 ---
 
 ## Wrap‑Up
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

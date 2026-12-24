@@ -84,10 +84,6 @@ title: Konversi DOCX ke Markdown – Tutorial Java Lengkap
 url: /id/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi DOCX ke Markdown – Tutorial Java Lengkap
 
 Pernah bertanya-tanya bagaimana **mengonversi DOCX ke Markdown** tanpa kehilangan gambar yang ada di dalam file Word Anda? Anda tidak sendirian. Dalam banyak proyek—generator dokumentasi, pipeline situs statis, atau sekadar mencadangkan laporan—para pengembang membutuhkan cara yang dapat diandalkan untuk mengubah `.docx` menjadi Markdown bersih sambil mempertahankan setiap gambar yang disematkan.
@@ -249,17 +245,10 @@ Silakan sesuaikan DPI, tata letak folder, atau bahkan beralih ke penyematan Base
 - Jelajahi **Styling Markdown output** (tabel, blok kode) dengan menyesuaikan properti lain pada `MarkdownSaveOptions`.  
 - Gabungkan konverter ini dengan a
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

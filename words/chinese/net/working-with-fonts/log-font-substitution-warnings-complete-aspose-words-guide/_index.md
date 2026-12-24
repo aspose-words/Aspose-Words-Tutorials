@@ -18,10 +18,6 @@ title: 记录字体替换警告 – 完整的 Aspose.Words 指南
 url: /zh/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 日志字体替换警告 – 完整的 Aspose.Words 指南
 
 在需要确保 Word 文档在 Aspose.Words 加载后外观完全一致时，记录字体替换警告至关重要。如果你曾想了解如何 **detect missing fonts** 或想知道 **how to capture missing fonts**，那么你来对地方了。  
@@ -187,8 +183,3 @@ foreach ($font in $fonts) {
 - 探索 Aspose.Words 的 `FontSettings` API，以提供自定义的回退字体。
 
 有问题或遇到棘手的情况？留下评论，让我们一起排查。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

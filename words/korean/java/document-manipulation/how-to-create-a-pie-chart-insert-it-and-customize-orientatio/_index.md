@@ -33,10 +33,6 @@ title: Java에서 파이 차트를 만들고 삽입하며 방향을 사용자 �
 url: /ko/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 파이 차트를 만들고, 삽입하고, 방향을 사용자 지정하는 방법
 
 Word 문서 안에 **파이 차트 만들기**가 필요하다면, 이 가이드는 정확한 방법을 보여줍니다. **파이 차트 삽입**, 강조를 위해 슬라이스를 폭발시키기, 그리고 간단한 회전을 통해 **차트 방향 변경**을 확인할 수 있습니다.
@@ -189,8 +185,3 @@ public class PieChartDemo {
 
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

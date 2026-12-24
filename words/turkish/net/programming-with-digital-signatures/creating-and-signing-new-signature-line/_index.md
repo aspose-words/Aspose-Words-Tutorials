@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni İmza Hattı Oluşturma ve İmzalama
 
 ## giriiş
@@ -123,14 +117,3 @@ Güvenilir bir sertifika kuruluşundan dijital sertifika almanız veya OpenSSL g
 
 ### Belgedeki dijital imzayı nasıl doğrularım?
 İmzalanmış belgeyi Word'de açıp imza ayrıntılarına giderek imzanın gerçekliğini ve bütünlüğünü doğrulayabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

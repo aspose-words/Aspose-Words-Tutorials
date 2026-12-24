@@ -66,10 +66,6 @@ url: /hu/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre könyvjelzőket PDF-ben az Aspose.Words for Java segítségével
 
 ## Bevezetés
@@ -260,10 +256,3 @@ V: Igen, az Aspose.PDF for Java-val szerkesztheti, hozzáadhatja vagy eltávolí
 - [Könyvjelzők hozzáadása Word-hez az Aspose.Words for Java-val – Beszúrás, frissítés, törlés](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Word mentése PDF-ként az Aspose Words lépésről‑lépésre Java útmutatóval](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Word konvertálása PDF‑re az Aspose.Words for Java-val](/words/java/document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

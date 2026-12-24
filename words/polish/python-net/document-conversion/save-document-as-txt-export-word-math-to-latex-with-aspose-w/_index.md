@@ -22,10 +22,6 @@ title: Zapisz dokument jako TXT – eksportuj równania Word do LaTeX przy użyc
 url: /pl/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument jako TXT – eksportuj matematyki Word do LaTeX przy użyciu Aspose.Words
 
 Kiedykolwiek potrzebowałeś **zapisz dokument jako txt**, ale obawiałeś się, że równania Office Math zamienią się w nieczytelny bałagan? Nie jesteś sam. Wielu programistów napotyka problem przy *konwersji Word do txt* i zachowaniu czytelności równań. Dobra wiadomość? Dzięki Aspose.Words for Python możesz wyeksportować te równania jako czysty LaTeX, co sprawia, że otrzymany plik tekstowy jest przyjazny dla człowieka i gotowy do dalszego przetwarzania.
@@ -196,8 +192,3 @@ Masz więcej pytań o *jak eksportować matematykę* z innych formatów, lub pot
 ![Saving a Word document as a TXT file with LaTeX math export](https://example.com/images/save-doc-txt-latex.png "Image showing the output.txt file with LaTeX equations after conversion – save document as txt")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

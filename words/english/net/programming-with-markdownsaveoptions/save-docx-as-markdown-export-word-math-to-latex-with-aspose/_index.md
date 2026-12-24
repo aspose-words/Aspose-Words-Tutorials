@@ -22,10 +22,6 @@ title: save docx as markdown – Export Word Math to LaTeX with Aspose.Words
 url: /net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as markdown – Export Word Math to LaTeX with Aspose.Words
 
 Ever needed to **save docx as markdown** but got stuck on how to keep those Office Math equations looking sharp? You're not the only one. Most developers hit a wall when the default conversion drops equations as blurry images, forcing a manual rewrite in LaTeX.  
@@ -208,8 +204,3 @@ What’s next? Try feeding the generated `.md` into a static‑site generator li
 Got a twist in your workflow, like pulling Word files from Azure Blob storage or streaming them from an API? The same pattern applies; just replace the file‑system `Document` constructor with a stream‑based one.  
 
 Feel free to experiment, and let us know in the comments how this approach solved your conversion headaches. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

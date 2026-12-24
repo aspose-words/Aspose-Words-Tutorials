@@ -77,23 +77,11 @@ og_description: Az Aspose.Words for .NET segítségével gyorsan adjon minden di
 og_image_alt: Útmutató, amely egy Word dokumentumot mutat be oszlopdiagrammal, ahol az összes adatcímke ugyanazt a betűméretet és színt használja, az Aspose.Words for .NET használatával létrehozva.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egységes adatcímkék beállítása oszlopdiagramon az Aspose.Words for .NET használatával
 Ez a bemutató azt mutatja be, hogyan generálhatunk Word dokumentumot, szúrhatunk be oszlopdiagramot, és adhatunk hozzá egyéni adat sorozatokat az Aspose.Words for .NET segítségével. Ezután bemutatja az alapértelmezett adatcímke betűméret és szín definiálását, hogy a diagram minden sorozata azonos címkéket jelenítsen meg. Egyetlen stílus alkalmazásával biztosítható a következetes megjelenés az egész diagramon.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: Az adatcímkék el lesznek rejtve, így a beállított betűstílus láthatat
 
 **Q: Újra kell-e végigmenni a sorozatokon, ha később a kódban egy további sorozatot adok hozzá?**  
 A: Igen – minden `ChartSeries` saját `DataLabels` objektummal rendelkezik, ezért az első ciklus után hozzáadott sorozatoknak is be kell állítani a `HasDataLabels`, `ShowValue` és a betűstílus tulajdonságokat, akár újra végigmenve a sorozatokon, akár a stílusokat egy segédmetódusba kiszervezve.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

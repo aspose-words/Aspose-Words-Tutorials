@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование стилей и тем в Aspose.Words для Java
-
 
 ## Введение в использование стилей и тем в Aspose.Words для Java
 
@@ -121,7 +114,6 @@ public void insertStyleSeparator() throws Exception
 
 В этом руководстве рассматриваются основы работы со стилями и темами в Aspose.Words для Java. Вы узнали, как извлекать и копировать стили, управлять темами и вставлять разделители стилей для создания визуально привлекательных и хорошо отформатированных документов. Поэкспериментируйте с этими приемами, чтобы настроить документы в соответствии с вашими требованиями.
 
-
 ## Часто задаваемые вопросы
 
 ### Как получить свойства темы в Aspose.Words для Java?
@@ -135,14 +127,3 @@ public void insertStyleSeparator() throws Exception
 ### Как использовать разделители стилей для переключения стилей в пределах одного абзаца?
 
 Разделители стилей можно вставлять с помощью `insertStyleSeparator` Метод `DocumentBuilder` сорт.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Inserir Gráfico de Pizza em Java – Explodir, Rotacionar e Destacar Fat
 url: /pt/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir Gráfico de Pizza em Java – Explodir, Rotacionar e Destacar Fatias
 
 Já precisou **inserir gráfico de pizza** em um relatório Java, mas não tinha certeza de como fazer uma única fatia sobressair? Você não está sozinho. Seja construindo um painel, gerando uma fatura ou apenas visualizando os resultados de uma pesquisa, um gráfico de pizza bem‑estilizado pode transformar números brutos em insights instantaneamente compreensíveis.
@@ -223,8 +219,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como criar gráfico de colunas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Inserir Gráfico de Dispersão](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Inserir Gráfico de Área](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

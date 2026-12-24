@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi interruzioni di pagina nel documento Word
 
 ## Introduzione
@@ -125,14 +119,3 @@ Puoi ottenere supporto dalla comunità e dai forum di Aspose su [Supporto Aspose
 
 ### Quali formati di file supporta Aspose.Words?
 Aspose.Words supporta numerosi formati di file, tra cui DOCX, DOC, PDF, HTML e altri. Puoi trovare l'elenco completo nel [Documentazione di Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

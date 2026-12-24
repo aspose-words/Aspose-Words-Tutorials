@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κενό μεταξύ ασιατικού και λατινικού κειμένου σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -111,14 +105,3 @@ doc.Save(dataDir + "DocumentFormatting.SpaceBetweenAsianAndLatinText.docx");
 ### Πού μπορώ να βρω υποστήριξη σε περίπτωση που αντιμετωπίσω κάποιο πρόβλημα;
 
 Μπορείτε να λάβετε υποστήριξη από την κοινότητα Aspose στο [φόρουμ](https://forum.aspose.com/c/words/8)Έχουν μια χρήσιμη κοινότητα και μια αφοσιωμένη ομάδα υποστήριξης για να σας βοηθήσουν.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

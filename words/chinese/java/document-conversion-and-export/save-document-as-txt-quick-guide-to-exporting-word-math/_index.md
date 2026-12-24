@@ -20,10 +20,6 @@ title: 将文档另存为 TXT – Word 数学导出快速指南
 url: /zh/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文档另存为 TXT – 导出 Word 数学公式的快速指南
 
 是否曾经需要 **save document as txt** 但不确定如何保持数学公式完整？你并不孤单。许多开发者在尝试将富含内容的 Word 文件转换为纯文本时会遇到障碍，尤其是当文件包含 Office Math 时。
@@ -219,8 +215,3 @@ A: 检查控制台是否有异常，确认源 `.docx` 实际包含可见内容�
 * **How to save txt** 使用自定义换行约定，适配 Windows 与 Unix。  
 
 如遇到问题，欢迎留言讨论，或分享你处理棘手公式的技巧。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

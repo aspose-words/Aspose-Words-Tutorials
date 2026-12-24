@@ -54,10 +54,6 @@ title: Menambahkan Bayangan pada Bentuk di Python – Tutorial Lengkap Aspose.Wo
 url: /id/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Bayangan ke Bentuk di Python – Tutorial Lengkap Aspose.Words
 
 Pernah bertanya-tanya bagaimana cara **menambahkan bayangan ke bentuk** saat menghasilkan dokumen dengan Aspose.Words untuk Python? Anda tidak sendirian. Baik Anda membuat templat laporan, selebaran pemasaran, atau diagram teknis, bayangan halus dapat membuat persegi panjang menonjol dan terlihat lebih profesional.  
@@ -236,8 +232,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 
 - [Menyiapkan Lisensi Aspose.Words di Python](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
 - [Membuat bentuk persegi panjang di Word dengan Aspose.Words – Panduan Langkah demi Langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

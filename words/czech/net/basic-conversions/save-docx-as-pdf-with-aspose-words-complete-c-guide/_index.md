@@ -23,10 +23,6 @@ title: Uložte DOCX jako PDF pomocí Aspose.Words – Kompletní průvodce C#
 url: /cs/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit docx jako pdf – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **save docx as pdf**, ale nebyli jste si jisti, která knihovna vám poskytne čistý a přístupný výsledek? Nejste v tom sami. Mnoho vývojářů narazí na problém, když chtějí **convert word to pdf** a zároveň zachovat shodu se standardy PDF/UA.  
@@ -254,8 +250,3 @@ Další kroky? Zkuste přidat obrázky, tabulky nebo dokonce vodoznaky do PDF �
 Šťastné kódování a ať jsou vaše PDF vždy přístupná! 🚀
 
 ![save docx as pdf example](/images/save-docx-as-pdf.png){alt="uložit docx jako pdf pomocí Aspose.Words"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

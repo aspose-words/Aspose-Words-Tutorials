@@ -49,10 +49,6 @@ title: Hoe een docx opslaan met DocumentBuilder en tekst toevoegen na een bestur
 url: /nl/java/document-manipulation/how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe docx opslaan met DocumentBuilder en tekst toevoegen na een besturingselement
 
 Als je **docx wilt opslaan met DocumentBuilder**, laat deze tutorial je precies zien hoe je dat doet. Je ziet hoe je een **plain text control** invoegt, de titel en placeholder instelt, en vervolgens **tekst na het besturingselement** toevoegt zodat het uiteindelijke document natuurlijk leest.
@@ -272,8 +268,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe formulier‑velden maken en inhoud toevoegen met DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Docx opslaan als PDF met Java – Complete stapsgewijze gids](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Docx opslaan als markdown in Java – Complete stapsgewijze gids](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

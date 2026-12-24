@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحفاظ على تنسيق المصدر
 
 ## مقدمة
@@ -103,14 +97,3 @@ dstDoc.Save(dataDir + "MergedDocument.docx");
 
 ### أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Words؟
 قم بزيارة [وثائق Aspose.Words لـ .NET](https://reference.aspose.com/words/net/) للحصول على مراجع API التفصيلية والأمثلة والإرشادات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

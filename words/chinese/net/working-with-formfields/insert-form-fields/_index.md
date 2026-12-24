@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 插入表单字段
 
 ## 介绍
@@ -41,7 +35,6 @@ using Aspose.Words.Tables;
 ## 步骤 1：创建新文档
 
 首先，您需要创建一个新的 Word 文档。该文档将作为添加表单字段的画布。
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ doc.Save("OutputDocument.docx");
 ### 购买之前如何试用 Aspose.Words for .NET？
 
 您可以从下载免费试用版 [这里](https://releases.aspose.com/) 并申请临时执照 [这里](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

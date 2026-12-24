@@ -25,10 +25,6 @@ title: Simpan Word sebagai PDF dengan Aspose Words – Panduan Lengkap C#
 url: /id/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai PDF dengan Aspose Words – Panduan Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **menyimpan Word sebagai PDF** tanpa kehilangan kesetiaan tata letak? Mungkin Anda sudah mencoba beberapa konverter gratis dan berakhir dengan gambar yang salah tempat atau tabel yang rusak. Kekecewaan itu sangat umum, terutama ketika berhadapan dengan bentuk mengambang yang suka melompat ke mana-mana.  
@@ -199,8 +195,3 @@ Dalam beberapa baris C# Anda kini tahu cara **menyimpan Word sebagai PDF** secar
 Silakan modifikasi kode, tambahkan logging Anda sendiri, atau integrasikan ke API web. Langit adalah batasnya ketika Anda memiliki fondasi yang kuat untuk tugas *convert word document pdf*.
 
 Selamat coding, semoga PDF Anda selalu tampil persis seperti yang Anda harapkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

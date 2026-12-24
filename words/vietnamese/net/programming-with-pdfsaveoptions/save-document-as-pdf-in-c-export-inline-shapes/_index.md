@@ -43,10 +43,6 @@ title: Lưu tài liệu dưới dạng PDF trong C# – Xuất hình dạng nộ
 url: /vi/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng PDF trong C# – Xuất hình dạng nội tuyến
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save document as PDF** trực tiếp từ C# mà không làm mất bố cục của các hình ảnh nổi không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi một tệp Word chứa hình ảnh hoặc hộp văn bản nổi trên văn bản—các phần tử này thường biến mất hoặc dịch chuyển khi bạn chỉ gọi `doc.Save("output.pdf")`.  
@@ -224,8 +220,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

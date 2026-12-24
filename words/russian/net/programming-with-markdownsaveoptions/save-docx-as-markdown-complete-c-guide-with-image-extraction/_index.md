@@ -25,10 +25,6 @@ title: Сохранение docx в markdown – Полное руководс�
 url: /ru/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как markdown – Полное руководство C# с извлечением изображений
 
 Вы когда‑нибудь задумывались, как **save docx as markdown** без потери встроенных изображений? Вы не одиноки. Многие разработчики нуждаются в том, чтобы перенести содержимое Word в статические сайты, конвейеры документации или безголовые CMS, и обычные приёмы копировать‑вставить просто не работают.  
@@ -240,8 +236,3 @@ Aspose.Words сохраняет большую часть форматирова
 Если это руководство оказалось полезным, смело делитесь им, ставьте звёздочку репозиторию, где храните свои сниппеты, или оставляйте комментарий со своими улучшениями. Приятного кодинга!
 
 ![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

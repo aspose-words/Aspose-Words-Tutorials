@@ -22,10 +22,6 @@ title: aspose words loadoptions – Java에서 손상된 Word 문서 복구
 url: /ko/java/document-loading-and-saving/aspose-words-loadoptions-recover-corrupted-word-docs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose words loadoptions – Java에서 손상된 Word 문서 복구
 
 Word 파일을 열려고 했는데 갑자기 로드가 안 되는 경험을 해본 적 있나요? 클라이언트가 **손상된 docx** 파일을 보내고, 복구할 수 있을지 전혀 감이 잡히지 않을 때의 그 답답함을 말합니다. 좋은 소식은? **aspose words loadoptions**를 사용하면 Aspose.Words에 문서가 손상되었을 때 예외를 발생시킬지, 조용히 복구를 시도할지를 정확히 지정할 수 있습니다.  
@@ -172,8 +168,3 @@ Aspose.Words는 세부 복구 토글을 제공하지 않지만, 로드 후 `Node
 더 나아가고 싶나요? 배치 작업에서 `RecoveryMode.STRICT` 대신 `REPAIR`를 사용해 보거나, 복구된 파일을 안전한 폴더에 자동 저장하도록 예제를 확장해 보세요. 가능성은 무궁무진하며, Aspose.Words와 함께라면 가장 까다로운 Word 파일 오류도 손쉽게 처리할 수 있습니다.
 
 Happy coding, and may your documents always load cleanly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

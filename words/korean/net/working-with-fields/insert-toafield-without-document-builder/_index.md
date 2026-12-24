@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 작성기 없이 TOA 필드 삽입
 
 ## 소개
@@ -132,14 +126,3 @@ TOA 필드를 수동으로 업데이트할 수 있습니다. `Update` 메서드,
 
 ### 하나의 문서에서 여러 TOA 필드를 어떻게 처리합니까?
 다양한 TOA 필드를 할당하여 여러 TOA 필드를 관리할 수 있습니다. `EntryCategory` 값을 지정하고 각 TOA 필드가 해당 범주에 따라 항목을 필터링하도록 합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

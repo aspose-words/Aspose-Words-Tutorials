@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การตั้งค่าใบอนุญาต Java ของ Aspose.Words: วิธีการไฟล์และสตรีม
 
 ## การแนะนำ
@@ -167,13 +160,3 @@ try (FileInputStream myStream = new FileInputStream("YOUR_DOCUMENT_DIRECTORY/Asp
 - [ฟอรั่มการสนับสนุนชุมชน](https://forum.aspose.com/c/words/10)
 
 ร่วมออกเดินทางของคุณด้วย Aspose.Words Java วันนี้และปลดล็อคความสามารถในการประมวลผลเอกสารอันทรงพลัง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение безопасности и оптимизации документов с помощью Aspose.Words Java
 
 ## Введение
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## Практические применения
 1. **Безопасный обмен конфиденциальными отчетами:** Используйте защиту паролем, чтобы гарантировать, что доступ к конфиденциальным бизнес-отчетам будет предоставлен только уполномоченному персоналу.
 2. **Рабочие процессы совместного редактирования:** Сохраняйте данные маршрутных листов для бесперебойного рассмотрения и утверждения документов в рабочих группах.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

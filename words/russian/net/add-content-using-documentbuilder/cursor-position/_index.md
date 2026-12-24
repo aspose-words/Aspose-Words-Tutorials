@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Положение курсора в документе Word
 
 ## Введение
@@ -145,15 +139,3 @@ Aspose.Words предлагает бесплатную пробную верси
 ### Где я могу найти документацию по Aspose.Words?
 
 Вы можете найти полную документацию по Aspose.Words для .NET [здесь](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

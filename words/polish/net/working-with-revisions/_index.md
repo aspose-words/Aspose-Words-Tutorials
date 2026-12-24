@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów z poprawkami
 
 Samouczki Words Processing with Revisions przeprowadzą Cię przez funkcje Words Processing with revisions w Aspose.Words dla .NET. Te samouczki pokażą Ci, jak dodawać, akceptować, odrzucać i przeglądać wersje w dokumencie Word. Dowiesz się również, jak przeglądać wersje, pobierać szczegółowe informacje o każdej wersji i wykonywać zaawansowane operacje, takie jak scalanie wersji.
@@ -33,14 +27,3 @@ Niezależnie od tego, czy jesteś początkującym, czy doświadczonym programist
 | [Dostęp do wersji poprawionej](./access-revised-version/) Dowiedz się, jak uzyskać dostęp i wyświetlić poprawioną wersję dokumentu za pomocą Aspose.Words dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby płynnie zarządzać dokumentami. |
 | [Przenieś węzeł w śledzonym dokumencie](./move-node-in-tracked-document/) | Dowiedz się, jak przenosić węzły w śledzonym dokumencie Word za pomocą Aspose.Words dla .NET dzięki naszemu szczegółowemu przewodnikowi krok po kroku. Idealne dla programistów. |
 | [Zmiana kształtu](./shape-revision/) | Dowiedz się, jak obsługiwać zmiany kształtów w dokumentach Word za pomocą Aspose.Words dla .NET dzięki temu kompleksowemu przewodnikowi. Opanuj śledzenie zmian, wstawianie kształtów i wiele więcej. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

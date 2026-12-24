@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件中的水平線格式
 
 ## 介紹
@@ -105,15 +99,3 @@ Aspose.Words for .NET 是一個功能強大的程式庫，用於在 .NET 應用�
 
 ### 在哪裡可以獲得 Aspose.Words for .NET 的支援？
 如需支援和社區參與，請訪問 [Aspose.Words論壇](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

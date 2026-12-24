@@ -64,10 +64,6 @@ title: C# と Aspose.Words を使用して Word で図形を非表示にする�
 url: /ja/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Words で Word の図形を非表示にする方法
 
 Word の図形を文書構造内に残したまま非表示にしたい場合、本チュートリアルでその手順を詳しく解説します。Aspose.Words for .NET を使用すれば、矩形の図形を挿入し、非表示にし、後から処理できるように位置情報を保持したままにできます。
@@ -260,8 +256,3 @@ A: PDF 変換時はデフォルトで非表示の図形は除外され、Word �
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

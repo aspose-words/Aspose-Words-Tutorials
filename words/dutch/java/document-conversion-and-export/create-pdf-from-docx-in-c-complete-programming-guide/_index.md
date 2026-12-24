@@ -48,10 +48,6 @@ title: PDF maken van DOCX in C# – Complete programmeergids
 url: /nl/java/document-conversion-and-export/create-pdf-from-docx-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken van DOCX in C# – Complete programmeergids
 
 In deze gids leer je hoe je **PDF maakt van DOCX** met Aspose.Words voor .NET, waarbij alles wordt behandeld van het laden van een Word‑bestand tot het exporteren van zwevende vormen zodat de lay-out perfect blijft. Of je nu een document‑generatieservice bouwt of een één‑klik exportknop toevoegt aan een intern hulpmiddel, de onderstaande stappen bieden een productie‑klare oplossing.
@@ -252,11 +248,3 @@ pdfSaveOptions.Metadata.Title = "Converted Document";
 - [DOCX naar PDF converteren in Java met Aspose.Words – Document Converteren gebruiken](/words/java/document-converting/using-document-converting/)
 - [Hoe document opslaan als pdf met Aspose.Words voor Java](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [PDF maken van Word met Barcode‑generatie – Aspose.Words voor Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

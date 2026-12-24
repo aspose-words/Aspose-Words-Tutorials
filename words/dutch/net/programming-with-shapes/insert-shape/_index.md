@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vorm invoegen
 
 ## Invoering
@@ -127,14 +121,3 @@ Gebruik de `RelativeHorizontalPosition` En `RelativeVerticalPosition` Eigenschap
 
 ### Kan ik meerdere vormen groeperen?
 Ja, Aspose.Words voor .NET maakt het mogelijk om vormen te groeperen met behulp van de `GroupShape` klas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

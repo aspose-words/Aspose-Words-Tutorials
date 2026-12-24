@@ -35,10 +35,6 @@ title: Come esplodere una fetta in un grafico Word e personalizzarne l'aspetto
 url: /it/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esplodere una sezione in un grafico Word e personalizzarne l'aspetto
 
 Se hai bisogno di **come esplodere una sezione** in un grafico Word, questa guida ti mostra esattamente come fare. Che tu stia preparando una presentazione di vendita o un rapporto finanziario, esplodere una fetta di un grafico a torta o regolare il foro di un grafico a ciambella può far risaltare i dati più importanti. Nelle sezioni seguenti imparerai anche a **modificare il grafico in Word**, **esplodere la fetta del grafico a torta**, **cambiare la dimensione del grafico a ciambella** e **personalizzare i documenti Word con grafici a torta** usando Aspose.Words for Java.
@@ -216,14 +212,8 @@ Sentiti libero di sperimentare con valori di esplosione diversi o percentuali de
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Insert Bubble Chart In Word Document](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับรายการเอกสาร
-
 
 คุณพร้อมที่จะก้าวเข้าสู่โลกแห่งการจัดการเอกสารใน Java ด้วย Aspose.Words แล้วหรือยัง ในคู่มือฉบับสมบูรณ์นี้ เราจะมาสำรวจความซับซ้อนของการทำงานกับรายการเอกสารโดยใช้ Aspose.Words สำหรับ Java เราจะให้คำแนะนำแบบทีละขั้นตอนและตัวอย่างโค้ดต้นฉบับแก่คุณ เพื่อช่วยให้คุณใช้ประโยชน์จาก Java API อเนกประสงค์นี้ได้อย่างเต็มที่ มาเริ่มกันเลย!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 ในคู่มือฉบับสมบูรณ์นี้ เราได้สำรวจโลกของการทำงานกับรายการเอกสารโดยใช้ Aspose.Words สำหรับ Java คุณได้เรียนรู้วิธีการสร้าง แก้ไข และดึงข้อมูลจากรายการเอกสารแล้ว โดยทั้งหมดนี้ทำได้ด้วยพลังและความยืดหยุ่นของ Aspose.Words สำหรับ Java เริ่มนำเทคนิคเหล่านี้ไปใช้ในโครงการ Java ของคุณวันนี้ และปรับปรุงงานจัดการเอกสารอัตโนมัติของคุณให้มีประสิทธิภาพ
 
-
 ## คำถามที่พบบ่อย
 
 ### ฉันจะเพิ่มจุดหัวข้อลงในรายการเอกสารได้อย่างไร
@@ -120,14 +112,3 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 ### Aspose.Words สำหรับ Java รองรับการทำงานกับตารางในเอกสารหรือไม่
 ใช่ Aspose.Words สำหรับ Java ให้การสนับสนุนอย่างครอบคลุมสำหรับการทำงานกับตาราง ช่วยให้คุณสร้าง แก้ไข และแยกข้อมูลตารางได้อย่างง่ายดาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

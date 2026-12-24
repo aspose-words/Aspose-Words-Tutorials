@@ -57,10 +57,6 @@ title: วิธีเพิ่มปุ่ม ActiveX ในเอกสาร 
 url: /th/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มปุ่ม ActiveX ในเอกสาร Word ด้วย Aspose.Words
 
 หากคุณต้องการ **วิธีเพิ่ม ActiveX** คอนโทรลในไฟล์ Word ที่สร้างขึ้น คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เรียนรู้การ **แทรกปุ่ม ActiveX** อย่างโปรแกรมเมติก ตั้งแต่ **สร้างเอกสาร Word ว่าง** จนถึงไฟล์ที่บันทึกแล้วซึ่งสามารถเปิดใน Microsoft Word ได้
@@ -219,8 +215,3 @@ cmdBtn.Top = 200;    // points from the top margin
 - [สร้างเอกสาร Word พร้อม Header และ Footer ด้วย Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [สร้างเอกสาร Word พร้อมตารางด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

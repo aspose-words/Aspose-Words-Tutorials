@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren in Markdown mit Ausrichtung des Tabelleninhalts
 
 ## Einführung
@@ -123,15 +117,3 @@ Ja, Aspose.Words unterstützt den Export verschiedener Elemente wie Überschrift
 
 ### Wo erhalte ich Unterstützung, wenn Probleme auftreten?
 Unterstützung erhalten Sie von der [Aspose.Words Support Forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

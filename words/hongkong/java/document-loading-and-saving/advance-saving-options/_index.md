@@ -8,12 +8,6 @@ url: /zh-hant/java/document-loading-and-saving/advance-saving-options/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以密碼儲存 Word 及進階選項 – Aspose.Words for Java
 
 在現代 Java 應用程式中，**saving Word with password** 保護是一項常見需求，用於保護敏感內容。Aspose.Words for Java 不僅讓您加密文件，還提供對 metafile 壓縮、picture bullets 以及其他許多儲存功能的細緻控制。在本步驟教學中，我們將逐步說明可透過 Aspose.Words Java API 套用的最實用 *advanced saving options*。
@@ -164,11 +158,3 @@ A: 是，`DocSaveOptions` 可用於 Aspose.Words 支援的所有格式，儘管�
 **最後更新：** 2026-02-22  
 **測試環境：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

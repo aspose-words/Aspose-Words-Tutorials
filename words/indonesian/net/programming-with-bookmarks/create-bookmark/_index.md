@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bookmark di Dokumen Word
 
 ## Perkenalan
@@ -142,14 +136,3 @@ Ya, Aspose.Words mendukung bookmark dalam berbagai format, termasuk DOCX, HTML, 
 ### Bagaimana saya dapat memastikan penanda buku muncul dengan benar dalam PDF?
 
 Pastikan untuk menentukan `BookmarksOutlineLevels` dengan benar di `PdfSaveOptions`Ini memastikan penanda buku disertakan dalam kerangka PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

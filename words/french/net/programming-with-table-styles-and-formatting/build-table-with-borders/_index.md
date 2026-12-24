@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Construire un tableau avec des bordures
 
 ## Introduction
@@ -117,14 +111,3 @@ Oui, vous pouvez utiliser n'importe quelle couleur pour les bordures en spécifi
 
 ### Est-il nécessaire de supprimer les frontières existantes avant d’en fixer de nouvelles ?
 Bien que cela ne soit pas obligatoire, effacer les bordures existantes avant d'en définir de nouvelles garantit que vos nouveaux paramètres de bordure sont appliqués sans aucune interférence des styles précédents.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Cara Menandatangani File DOCX di C# – Panduan Lengkap Langkah demi Lang
 url: /id/java/document-security/how-to-sign-docx-files-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menandatangani File DOCX di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya **cara menandatangani docx** secara programatis? Mungkin Anda sedang membangun layanan otomatisasi kontrak atau perlu menempelkan segel hukum pada laporan tanpa klik manual. Anda tidak sendirian—banyak pengembang menemui hambatan ini saat pertama kali harus **menandatangani dokumen word secara digital**.
@@ -231,17 +227,10 @@ Setelah Anda menguasai **cara menandatangani docx**, Anda mungkin ingin menjelaj
 * **Integrasi dengan Azure Key Vault** – menyimpan PFX secara aman dan mengambilnya saat runtime.
 * **Membuat REST API** yang menerima DOCX, menandatanganinya, dan mengembalikan hasilnya
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
 - [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

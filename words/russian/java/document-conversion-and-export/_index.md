@@ -11,12 +11,6 @@ url: /ru/java/document-conversion-and-export/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить водяной знак – Конвертация и экспорт документов
 
 Если вы ищете **как добавить водяной знак**, используя весь потенциал Aspose.Words for Java для конвертации и экспорта документов, вы попали по адресу. В этой статье мы предоставим вам подробный список руководств, которые помогут освоить этот мощный API, а также советы по конвертации DOCX в PDF, генерации штрих‑кодов и форматированию таблиц.
@@ -71,9 +65,7 @@ weight: 22
 ## Учебные пособия по конвертации и экспорту документов
 ### [How to convert docx to markdown with table support in Java](./how-to-convert-docx-to-markdown-with-table-support-in-java/)
 
-
 ### [Как конвертировать docx в markdown в Java с поддержкой таблиц](./how-to-convert-docx-to-markdown-in-java-with-table-support/)
-
 
 ### [Создание пользовательских этикеток штрихкода в Aspose.Words для Java](./generating-custom-barcode-labels/)
 Генерация пользовательских этикеток штрихкодов в Aspose.Words для Java. Узнайте, как создавать персонализированные решения для штрихкодов с помощью Aspose.Words для Java в этом пошаговом руководстве.
@@ -538,11 +530,3 @@ A: Да, коммерческая лицензия необходима для �
 **Последнее обновление:** 2025-12-10  
 **Тестировано с:** Aspose.Words for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

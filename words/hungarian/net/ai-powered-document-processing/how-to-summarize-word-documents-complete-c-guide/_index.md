@@ -23,10 +23,6 @@ title: Hogyan összefoglaljunk Word-dokumentumokat – Teljes C# útmutató
 url: /hu/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan összefoglaljunk Word dokumentumokat – Teljes C# útmutató
 
 Valaha is elgondolkodtál azon, **how to summarize word** fájlok összefoglalásán anélkül, hogy be másolnád és beillesztenéd a bekezdéseket egy jegyzetalkalmazásba? Nem vagy egyedül. Sok projektben—jogi felülvizsgálatok, kutatási összefoglalók vagy gyors állapotjelentések—egy nagy `.docx` fájl tömör áttekintése mindennapi fájdalomforrás.  
@@ -209,8 +205,3 @@ Próbáld ki, állítsd a temperature‑t, és nézd, ahogy a Word fájljaid azo
 --- 
 
 *Készen állsz további felfedezésre? Nézd meg a tutorialjainkat a “**generate PDF with Aspose.Words**” és a “**integrate Azure OpenAI with C#**” témakörökben a dokumentumautomatizálás mélyebb megismeréséhez.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

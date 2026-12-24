@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में संशोधन का उपयोग करना
-
 
 यदि आप एक जावा डेवलपर हैं और दस्तावेजों के साथ काम करना चाहते हैं और संशोधन नियंत्रण लागू करना चाहते हैं, तो Aspose.Words for Java आपको संशोधनों को प्रभावी ढंग से प्रबंधित करने में मदद करने के लिए उपकरणों का एक शक्तिशाली सेट प्रदान करता है। इस ट्यूटोरियल में, हम आपको Aspose.Words for Java में संशोधन का उपयोग करने के बारे में चरण दर चरण मार्गदर्शन करेंगे। 
 
@@ -150,15 +143,3 @@ doc.save(outPath + "WorkingWithRevisions.AcceptRevisions.docx");
 किसी भी प्रश्न या समस्या के लिए, आप यहां जा सकते हैं [Aspose.Words for Java समर्थन मंच](https://forum.aspose.com/).
 
 आज ही Aspose.Words for Java के साथ शुरुआत करें और अपनी दस्तावेज़ प्रबंधन प्रक्रियाओं को सुव्यवस्थित करें।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

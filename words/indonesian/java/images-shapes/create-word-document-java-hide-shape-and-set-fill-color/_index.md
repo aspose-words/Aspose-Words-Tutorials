@@ -36,10 +36,6 @@ title: Buat dokumen Word Java – sembunyikan bentuk dan atur warna isi
 url: /id/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen word java – sembunyikan bentuk dan atur warna isi
 
 Jika Anda perlu **create word document java** dengan penanganan bentuk secara programatik, tutorial ini akan menunjukkan caranya. Anda akan belajar cara menyisipkan sebuah bentuk, mengatur warna isi, dan menyembunyikan bentuk di Word menggunakan Aspose.Words for Java.
@@ -150,8 +146,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Buat Bentuk Grup dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

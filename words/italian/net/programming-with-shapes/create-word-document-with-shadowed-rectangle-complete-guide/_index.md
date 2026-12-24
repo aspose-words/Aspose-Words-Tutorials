@@ -24,10 +24,6 @@ title: Crea documento Word con rettangolo ombreggiato – Guida completa
 url: /it/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento Word con rettangolo ombreggiato – Guida completa
 
 Ti è mai capitato di dover **create word document** che abbia un aspetto più curato rispetto a una semplice pagina di testo? Forse stai creando un modello di report o un volantino e un semplice rettangolo con un'ombra delicata farebbe al caso tuo. In questo tutorial ti guideremo passo passo—come inserire una forma rettangolare, attivare l'ombra e personalizzarne colore, sfocatura e spostamenti—tutto con C# e Aspose.Words.
@@ -164,8 +160,3 @@ Sperimenta con diversi colori, raggi di sfocatura e offset—magari un bagliore 
 - Abbiamo salvato il file, pronto per la distribuzione.
 
 Ora hai una solida base per aggiungere elementi visivi a qualsiasi progetto di automazione Word. Hai altre idee? Lascia un commento e continuiamo la conversazione. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

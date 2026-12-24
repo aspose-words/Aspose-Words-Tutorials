@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisation des thèmes de documents
-
 
 ## Introduction
 
@@ -131,14 +124,3 @@ Aspose.Words pour Java propose un ensemble de thèmes prédéfinis que vous pouv
 Personnaliser les thèmes de documents avec Aspose.Words pour Java vous permet de créer des documents visuellement attrayants et cohérents dans vos applications Java. Ce guide aborde les bases de la personnalisation des thèmes, notamment la modification des couleurs et des polices. En suivant les exemples et les bonnes pratiques fournis, vous maîtriserez l'art de la personnalisation des thèmes de documents.
 
 Maintenant que vous disposez des connaissances et du code nécessaires, améliorez vos capacités de traitement de documents Java avec Aspose.Words. Créez des documents époustouflants qui se démarqueront et impressionneront vos utilisateurs.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

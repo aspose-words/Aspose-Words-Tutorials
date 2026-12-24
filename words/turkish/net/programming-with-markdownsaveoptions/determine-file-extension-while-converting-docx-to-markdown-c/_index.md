@@ -24,12 +24,6 @@ title: DOCX'ten Markdown'a Dönüştürürken Dosya Uzantısını Belirleme – 
 url: /tr/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i Markdown'e dönüştürürken dosya uzantısını belirleme – Tam Kılavuz
 
 Her DOCX dosyasından Markdown'e dönüştürdüğünüzde ortaya çıkan her kaynağın **dosya uzantısını belirleme** konusunda hiç merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede **docx to markdown** dönüştürmemiz, tüm resimleri çıkarmamız ve grafikleri keskin SVG dosyaları olarak tutmamız gerekiyor—ve bir “resource_3.bin” gibi gizemli bir dosyayla karşılaşmamak için.
@@ -250,8 +244,3 @@ Denemeler yapmaktan çekinmeyin—dosya boyutu önemliyse `.png` yerine `.jpg` k
 Kenar durumlarıyla ilgili sorularınız varsa ya da kendi ayarlamalarınızı paylaşmak isterseniz, aşağıya yorum bırakın ve kodlamanın tadını çıkarın!  
 
 ![dosya uzantısını belirleme diyagramı](determine_file_extension.png){: .align-center alt="dosya uzantısını belirleme örneği"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

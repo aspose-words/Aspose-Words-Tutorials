@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování stylů dokumentů Word
 
 ## Zavedení
@@ -94,14 +88,3 @@ Ten/Ta/To `CopyStylesFromTemplate` Metoda přepíše existující styly v cílov
 
 ### Je Aspose.Words pro .NET zdarma k použití?  
 Aspose.Words pro .NET je komerční produkt, ale bezplatnou zkušební verzi si můžete stáhnout zde. [Aspose.Words pro .NET - zkušební verze zdarma](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

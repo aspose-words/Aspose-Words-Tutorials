@@ -36,10 +36,6 @@ title: كيفية تطبيق تأثير الظل على شكل Word باستخد
 url: /ar/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق تأثير الظل على شكل Word باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **تطبيق تأثير الظل** على شكل في مستند Word، فإن هذا الدليل يوضح لك الطريقة بالضبط. باستخدام Aspose.Words for Python يمكنك **إضافة ظل إلى الشكل**، التحكم في **تعيين لون الظل**، و**حفظ المستند المعدل** دون الحاجة إلى فتح Word يدويًا.
@@ -189,8 +185,3 @@ print("Shadow effect applied and document saved as output.docx")
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

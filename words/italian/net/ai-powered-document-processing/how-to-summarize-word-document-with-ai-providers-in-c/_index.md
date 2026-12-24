@@ -59,10 +59,6 @@ title: Come riassumere un documento Word con i provider di IA in C#
 url: /it/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come riassumere un documento Word con fornitori AI in C#
 
 Se hai bisogno di **riassumere un documento Word** rapidamente, questa guida ti mostra esattamente come fare. Vedrai un esempio completo e eseguibile che ti permette di **scegliere provider AI** (OpenAI o Google) e gestire uno scenario di **riassumere documento grande** senza uscire dal tuo IDE.
@@ -236,8 +232,3 @@ Buon coding e goditi la potenza del riassunto di documenti guidato dall'AI!
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

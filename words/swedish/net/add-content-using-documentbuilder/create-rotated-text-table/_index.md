@@ -75,23 +75,11 @@ og_description: Steg‑för‑steg‑kod för att bygga en tabell med fasta bred
 og_image_alt: Skärmbild som visar ett Word‑dokument med en tabell som har fasta kolumnbredder, roterad text i cellerna och definierade radhöjder, skapad med Aspose.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa roterad text‑tabell i Word‑dokument med Aspose.Words för .NET
 Denna handledning visar hur du genererar ett Word‑dokument och lägger till en tabell vars kolumner har fasta bredder, rader har exakta höjder och celltext är roterad vertikalt. Du kommer att lära dig att sätta vertikal justering, tillämpa textorientering, fylla varje cell med innehåll och slutligen spara dokumentet – allt med Aspose.Words för .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -129,12 +117,3 @@ A: Ja – sätt `builder.RowFormat.Height` och `builder.RowFormat.HeightRule = H
 
 **Q: Hur återställer jag textorienteringen till standard efter att ha använt `TextOrientation.Upward` eller `Downward`?**  
 A: Återställ orienteringen genom att tilldela `builder.CellFormat.Orientation = TextOrientation.Horizontal;` innan du skriver till nästa cell.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

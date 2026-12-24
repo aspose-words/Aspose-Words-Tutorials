@@ -34,10 +34,6 @@ title: Buat dokumen Word kosong dan terjemahkan ke dalam bahasa Prancis
 url: /id/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word kosong dan terjemahkan ke Bahasa Prancis
 
 Jika Anda perlu **membuat dokumen Word kosong** dan kemudian **menerjemahkan teks ke Bahasa Prancis**, panduan ini menunjukkan cara melakukan keduanya dengan Aspose.Words AI dalam beberapa baris kode C#. Anda akan mendapatkan file Word yang berisi Rich‑Text StructuredDocumentTag dan terjemahan Bahasa Prancis dari string input apa pun.
@@ -229,8 +225,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Buat Dokumen Word Multi-Halaman dengan Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
 - [Buat dan Gaya Dokumen Word di Aspose.Words untuk .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dilbilgisi ve Yazım Hatalarını Göster
 
 ## giriiş
@@ -105,15 +99,3 @@ Evet, ücretsiz deneme sürümünü şu adresten alabilirsiniz: [Burada](https:/
 
 ### Aspose.Words for .NET'in belgelerini nerede bulabilirim?
 Belgeler mevcuttur [Burada](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # I campi del modulo funzionano con le proprietà
 
 ## Introduzione
@@ -130,14 +124,3 @@ Per supporto, puoi visitare il forum di Aspose.Words [Qui](https://forum.aspose.
 
 ### Dove posso trovare la documentazione per Aspose.Words per .NET?
 Puoi trovare la documentazione completa [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

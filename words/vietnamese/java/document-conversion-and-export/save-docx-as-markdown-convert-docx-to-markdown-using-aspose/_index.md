@@ -30,10 +30,6 @@ title: 'Lưu docx dưới dạng markdown: Chuyển docx sang markdown bằng As
 url: /vi/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx dưới dạng markdown – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **save docx as markdown** nhưng không chắc thư viện nào có thể thực hiện mà không loại bỏ các đoạn văn trống không? Bạn không phải là người duy nhất. Trong nhiều quy trình tài liệu, việc chuyển đổi các tệp Word sang Markdown trong khi giữ nguyên khoảng cách trực quan là một vấn đề hàng ngày. May mắn là, chỉ với vài dòng mã Java, bạn có thể **convert docx to markdown**, giữ lại các dòng trống và **export word to markdown** trong một thao tác sạch sẽ.  
@@ -212,8 +208,3 @@ Nếu mọi thứ được cấu hình đúng, bạn sẽ thấy thông báo xá
 
 - [Cách Xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Chuyển docx sang markdown – Xuất Phương Trình Toán sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

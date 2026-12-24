@@ -20,10 +20,6 @@ title: C#でPDFオプションを設定する方法 – WordをPDFに変換
 url: /ja/net/programming-with-pdfsaveoptions/how-to-set-pdf-options-in-c-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPDFオプションを設定する方法 – WordをPDFに変換
 
 C#で**PDFオプションを設定**し、Word文書を準拠したアクセシブルなPDFに変換する方法を考えたことはありますか？ あなただけではありません。多くの企業アプリでは、**WordをPDFに変換**する必要があり、結果がアクセシビリティ監査（PDF/UA‑2）に合格しなければならないことがよくあります。  
@@ -267,8 +263,3 @@ A: はい。`Document` が自動で形式を検出するため、同じコード
 本稿では、C# で **PDFオプションを設定**し **WordをPDFに変換**、**docxをPDFにエクスポート**、そして **save word as pdf** しながら、**アクセシブルな PDF を生成**する方法を解説しました。重要なポイントは `PdfSaveOptions.Compliance` プロパティで、これがなければアクセシビリティ準拠は夢物語にすぎません。  
 
 このスニペットを Web サービス、バックグラウンドジョブ、デスクトップツールに組み込むことができます。さらに進めたいですか？ OCR レイヤーやデジタル署名、複数 PDF の結合などを試してみてください。これらのトピックはすべて、本日示した基盤の上に構築できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

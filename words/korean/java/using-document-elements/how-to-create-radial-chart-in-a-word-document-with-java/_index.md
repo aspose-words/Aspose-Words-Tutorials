@@ -34,10 +34,6 @@ title: Java로 Word 문서에 방사형 차트 만드는 방법
 url: /ko/java/using-document-elements/how-to-create-radial-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 Java로 방사형 차트 만들기
 
 Word 문서에 방사형 차트를 만들어야 한다면, 이 가이드는 정확한 단계들을 보여줍니다. 또한 차트 데이터 레이블을 추가하고 시리즈 데이터를 삽입하는 방법을 배워 차트를 프레젠테이션에 바로 사용할 수 있게 됩니다.
@@ -190,8 +186,3 @@ Microsoft Word에서 `output/RadialChart.docx`를 열면 *Quarterly Sales*라는
 - [Aspose.Words for Java를 사용하여 열 차트 만들기](/words/english/java/document-conversion-and-export/using-charts/)
 - [Java로 Word 문서 만들기 – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [차트에서 데이터 레이블 기본 옵션 설정](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

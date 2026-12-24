@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Activer Désactiver la substitution de police
 
 ## Introduction
@@ -122,14 +116,3 @@ Oui, Aspose.Words fournit des méthodes pour enregistrer et suivre la substituti
 ### Puis-je utiliser cette méthode pour d’autres formats de documents en plus de DOCX ?
 
 Absolument ! Aspose.Words prend en charge différents formats et vous pouvez appliquer ces paramètres de police à n'importe quel format pris en charge.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

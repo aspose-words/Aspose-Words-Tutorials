@@ -24,10 +24,6 @@ title: Převod DOCX na Markdown – Extrahování obrázků z DOCX pomocí Aspos
 url: /cs/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-extract-images-from-docx-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod DOCX na Markdown – Extrahování obrázků z DOCX v C#
 
 Už jste někdy potřebovali **convert DOCX to Markdown**, ale potýkali se s tím, že se obrázky v výstupu ztratily? Nejste v tom sami. V mnoha projektech je verze markdown ideální pro správu verzí nebo generátory statických stránek, ale obrázky zůstávají pozadu, což promění bohatý dokument na pustý textový soubor.  
@@ -308,8 +304,3 @@ V jediném průchodu kód:
 From here you can:
 
 - Plug
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

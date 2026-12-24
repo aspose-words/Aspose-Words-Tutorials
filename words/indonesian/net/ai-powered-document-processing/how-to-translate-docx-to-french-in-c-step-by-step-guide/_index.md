@@ -67,10 +67,6 @@ title: Cara menerjemahkan docx ke bahasa Prancis dalam C# – panduan langkah de
 url: /id/net/ai-powered-document-processing/how-to-translate-docx-to-french-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # translate docx ke bahasa Perancis di C# – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **translate docx to french** secara programatis, tutorial ini menunjukkan secara tepat cara melakukannya. Anda akan melihat contoh lengkap yang dapat dijalankan yang memuat file Word, menerjemahkan **entire document**, dan kemudian **saves the translated document** ke disk.
@@ -242,8 +238,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara menerjemahkan DOCX ke Perancis dan mengotomatisasi terjemahan dokumen](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [Buat dokumen Word kosong dan terjemahkan ke Perancis](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [Cara menerjemahkan docx ke Perancis dengan AI di C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Komentar
 
 ## Perkenalan
@@ -121,14 +115,3 @@ Ya, Anda dapat menghapus komentar secara terprogram dengan mengulangi komentar d
 ### Bisakah saya membalas komentar?
 
 Aspose.Words memungkinkan Anda bekerja dengan komentar berulir, memungkinkan Anda menambahkan balasan ke komentar yang ada untuk diskusi yang lebih terperinci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

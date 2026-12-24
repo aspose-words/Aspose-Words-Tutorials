@@ -48,10 +48,6 @@ title: 以程式方式建立 Word 文件並加入 ActiveX 按鈕
 url: /zh-hant/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式方式建立 Word 文件並加入 ActiveX 按鈕
 
 如果您需要 **以程式方式建立 Word 文件**，本指南將帶您完整了解使用 Aspose.Words for .NET 的流程。您亦會學習如何 **加入 ActiveX 控制項** 元素以及 **插入 ActiveX 指令按鈕** 物件，全部示範於單一自足範例中。
@@ -219,8 +215,3 @@ namespace WordActiveXDemo
 - [使用 Aspose.Words for .NET 在 Word 文件中建立群組圖形](/words/english/net/working-with-shapes/add-group-shape/)
 - [使用 Aspose.Words 建立含頁首與頁尾的 Word 文件](/words/english/net/header-footer-formatting/create-header-footer/)
 - [使用 Aspose.Words 在 Word 文件中插入行內圖片](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

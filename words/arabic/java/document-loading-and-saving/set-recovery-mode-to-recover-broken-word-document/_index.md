@@ -21,11 +21,6 @@ title: ضبط وضع الاسترداد لاستعادة مستند Word الم�
 url: /ar/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – كيفية استعادة مستند Word تالف باستخدام Aspose.Words
 
 هل حاولت يوماً فتح ملف Word يرفض التحميل فجأة؟ قد تكون تواجه ملف *.docx* تالف وتتساءل ما إذا كان عليك البدء من الصفر. الخبر السار؟ **set recovery mode** في Aspose.Words يوفّر لك طريقة سلسة لـ *load document with recovery* ويحافظ على معظم المحتوى سليماً.
@@ -168,8 +163,3 @@ public class RecoverWordDocument {
 هل أنت مستعد للتحدي التالي؟ جرّب دمج **set recovery mode** مع واجهات برمجة تطبيقات **تنظيف المستند** في Aspose.Words—إزالة الفقرات المخفية، إصلاح الروابط المكسورة، أو حتى تحويل الملف المستعاد إلى PDF دفعة واحدة. الاحتمالات لا حصر لها، والآن لديك أساس قوي لمواجهة ملفات Word التالفة مباشرة.
 
 برمجة سعيدة، ولتظل مستنداتك بصحة جيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

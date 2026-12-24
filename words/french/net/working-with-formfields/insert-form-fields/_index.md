@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer des champs de formulaire
 
 ## Introduction
@@ -41,7 +35,6 @@ Maintenant, plongeons dans le guide étape par étape pour insérer un champ de 
 ## Étape 1 : Créer un nouveau document
 
 Tout d'abord, vous devez créer un nouveau document Word. Ce document servira de base pour l'ajout de vos champs de formulaire.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Oui, Aspose.Words pour .NET prend en charge différents types de champs de formu
 ### Comment puis-je essayer Aspose.Words pour .NET avant de l'acheter ?
 
 Vous pouvez télécharger une version d'essai gratuite à partir de [ici](https://releases.aspose.com/) et demander une licence temporaire à [ici](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

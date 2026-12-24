@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 복제
 
 ## 소개
@@ -124,14 +118,3 @@ Aspose.Words를 사용하면 문서 복제가 아주 쉽습니다.
 ### Aspose.Words for .NET에 대한 더 많은 튜토리얼은 어디에서 찾을 수 있나요?
 
 확인해 보세요 [선적 서류 비치](https://reference.aspose.com/words/net/) 그리고 [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/words/8) 더 많은 리소스와 지원을 원하시면.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

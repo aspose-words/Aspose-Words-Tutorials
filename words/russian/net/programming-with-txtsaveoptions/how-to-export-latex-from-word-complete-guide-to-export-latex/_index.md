@@ -30,10 +30,6 @@ title: Как экспортировать LaTeX из Word — Полное ру
 url: /ru/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать LaTeX из Word – Полное руководство по экспорту LaTeX
 
 Когда‑нибудь задавались вопросом **how to export LaTeX** из документа Word без ручного копирования каждой формулы? Вы не одиноки. Многие разработчики должны превратить `.docx`, наполненный OfficeMath, в обычный текстовый файл, уже содержащий разметку LaTeX, и им нужен надёжный программный способ сделать это.
@@ -207,8 +203,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.docx"))
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Сохранить docx как txt – экспортировать Word Math в LaTeX с C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

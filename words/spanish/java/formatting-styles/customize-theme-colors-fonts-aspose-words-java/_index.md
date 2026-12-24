@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalización de colores y fuentes de temas en Aspose.Words Java: una guía completa
 
 ## Introducción
@@ -182,14 +175,3 @@ Personalizar los colores y las fuentes del tema en Aspose.Words Java permite a l
 - **Prueba gratuita:** Pruebe las funciones antes de comprar [aquí](https://releases.aspose.com/words/java/)
 - **Solicitud de licencia temporal:** Pruebe funciones sin limitaciones [aquí](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** Obtenga ayuda y comparta información con otros usuarios en [Foro de Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

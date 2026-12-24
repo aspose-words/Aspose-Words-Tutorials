@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sposta alla cella della tabella nel documento Word
 
 ## Introduzione
@@ -103,16 +97,3 @@ SÌ, `DocumentBuilder` consente di inserire immagini, tabelle e altri elementi n
 
 ### Come posso salvare il documento modificato?
 Utilizzare il `Save` metodo del `Document` classe per salvare le modifiche. Ad esempio: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

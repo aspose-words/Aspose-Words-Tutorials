@@ -22,10 +22,6 @@ title: Aspose를 사용하여 DOCX를 수학 내보내기와 함께 Markdown으�
 url: /ko/net/programming-with-markdownsaveoptions/how-to-use-aspose-to-convert-docx-to-markdown-with-math-expo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 수식 내보내기가 포함된 DOCX를 Markdown으로 변환하는 방법
 
 Aspose를 **사용하여** 방정식이 가득한 Word 파일을 깔끔한 Markdown으로 변환하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 복잡한 수학 객체를 보존하면서 *docx를 markdown으로 변환*할 신뢰할 수 있는 방법이 지속적으로 필요합니다. 좋은 소식은? Aspose.Words for .NET을 사용하면 C# 몇 줄만으로 가능합니다.
@@ -207,8 +203,3 @@ class DocxToMarkdown
 시도해 보고 `MarkdownSaveOptions`를 워크플로에 맞게 조정해 보세요. 복잡한 작업은 Aspose가 대신 처리해 줍니다. 문제가 발생하면 Aspose 커뮤니티 포럼과 API 레퍼런스를 참고하면 도움이 됩니다.
 
 행복한 코딩 되시고, 방정식이 언제나 아름답게 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

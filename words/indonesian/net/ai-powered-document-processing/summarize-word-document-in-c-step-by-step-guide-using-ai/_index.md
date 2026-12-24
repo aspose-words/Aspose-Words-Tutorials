@@ -56,10 +56,6 @@ title: Ringkas dokumen Word dengan C# – panduan langkah demi langkah menggunak
 url: /id/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ringkas dokumen Word dalam C# – panduan langkah demi langkah menggunakan AI
 
 Jika Anda perlu **meringkas dokumen Word** secara programatis, tutorial ini menunjukkan secara tepat caranya. Anda akan belajar untuk **memuat file docx**, memanggil **fitur AI summarize**, dan menghasilkan **ringkasan kata cepat** yang dapat Anda tampilkan atau simpan.
@@ -288,8 +284,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Muat dengan Encoding dalam Dokumen Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Muat Enkripsi dalam Dokumen Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Gunakan Folder Sementara dalam Dokumen Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

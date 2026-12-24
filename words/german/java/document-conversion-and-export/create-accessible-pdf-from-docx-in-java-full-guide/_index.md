@@ -72,10 +72,6 @@ title: Wie man Word als PDF speichert und ein barrierefreies PDF in Java erstell
 url: /de/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Word als PDF speichert und ein barrierefreies PDF in Java erstellt
 
 Haben Sie jemals **ein barrierefreies PDF** aus einem Word‑Dokument erstellen müssen, waren sich aber nicht sicher, welche API Sie wählen sollen? Sie sind nicht allein – Barrierefreiheit ist heutzutage ein Muss, und der richtige Code macht es zum Kinderspiel. In diesem Tutorial führen wir Sie durch die Konvertierung einer DOCX in ein barrierefreies PDF mit Java, mit Fokus auf PDF/UA‑2‑Konformität.
@@ -286,11 +282,3 @@ A: Wenn `PdfCompliance.PDF_UA_2` gesetzt ist, erstellt Aspose.Words einen konfor
 - [DOCX als PDF mit Aspose Words vollständiger Java‑Leitfaden](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [DOCX nach PDF exportieren – vollständiger Leitfaden zur Erstellung barrierefreier PDFs](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [DOCX nach PDF in Java – Schritt‑für‑Schritt‑Leitfaden](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

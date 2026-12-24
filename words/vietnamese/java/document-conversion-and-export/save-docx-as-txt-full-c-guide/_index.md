@@ -22,10 +22,6 @@ title: Lưu docx thành txt – Hướng dẫn C# đầy đủ
 url: /vi/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành txt – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **save docx as txt** nhưng không chắc làm sao để giữ lại các phương trình? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi đầu ra plain‑text loại bỏ toán học, để lại một đống ký hiệu lộn xộn.  
@@ -239,8 +235,3 @@ Nếu bạn muốn khám phá các chế độ xuất khác, thử thay `OfficeM
 - Tích hợp với bộ render LaTeX (ví dụ, `MathJax`) để xem trước các phương trình trong giao diện web.  
 
 Có câu hỏi về **export latex equations** hoặc cần trợ giúp tinh chỉnh quy trình cho luồng công việc cụ thể của bạn? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

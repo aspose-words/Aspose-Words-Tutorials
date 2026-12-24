@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定內容控制項顏色
 
 ## 介紹
@@ -102,14 +96,3 @@ Aspose.Words 不直接支援 SDT 的事件處理。但是，您可以透過表�
 ### 是否可以從文件中刪除 SDT？
 
 是的，您可以透過調用 `Remove()` SDT 父節點上的方法。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

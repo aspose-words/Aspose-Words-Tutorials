@@ -63,10 +63,6 @@ title: Markdown'da resim ekleme – Word belgelerini dönüştürme tam rehberi
 url: /tr/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown'da Görselleri Gömme – Word Belgelerini Dönüştürme İçin Tam Kılavuz
 
 Bir Word dosyasını temiz bir Markdown belgesine dönüştürmeniz gerektiğinde **markdown'da görselleri gömme** nasıl yapılır hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, basit bir convert‑docx‑to‑markdown işlemi sonrasında görsellerinin kaybolması veya kırık bağlantılar haline gelmesiyle karşılaşıyor. İyi haber? Birkaç C# satırı ve Aspose.Words ile her resmi doğrudan Markdown dosyasına Base64 dizesi olarak gömebilirsiniz—harici varlıklara gerek yok. Bu rehberde **görselleri nasıl gömeceğinizi** öğrenecek ve Markdown'unuzun kendi içinde taşınabilir ve bağımsız kalmasını sağlayacaksınız.
@@ -271,10 +267,3 @@ C: Evet, ticari bir lisans değerlendirme sınırlamalarını kaldırır; geliş
 - [Aspose Words ile Tam Java Kılavuzu: Docx'i Markdown'a Dönüştürme](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [Java'da Docx'i Markdown'a Dönüştürürken Görselleri Base64 Olarak Gömme](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [Aspose.Words for Java ile Sayfayı JPEG Olarak Kaydetme ve Belgelerden Görselleri Çıkarma](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

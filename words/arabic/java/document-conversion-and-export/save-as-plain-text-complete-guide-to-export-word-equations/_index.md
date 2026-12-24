@@ -48,10 +48,6 @@ title: حفظ كملف نص عادي – الدليل الكامل لتصدير 
 url: /ar/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ كنص عادي – دليل كامل لتحويل DOCX مع المعادلات
 
 هل احتجت يومًا إلى **حفظ كنص عادي** لكن ملف Word الخاص بك يحتوي على صيغ رياضية تتشوه؟ لست وحدك. سواءً كنت تقوم بأرشفة الأوراق البحثية، أو تغذية فهرس بحث، أو تحتاج فقط إلى نسخة خفيفة من عقد، فإن التحدي هو الحفاظ على كائنات OfficeMath قابلة للقراءة بعد التحويل.
@@ -218,8 +214,3 @@ txtSaveOptions.setOfficeMathExportMode(OfficeMathExportMode.TEXT);
 - [حفظ المستند كملف TXT – دليل سريع لتصدير معادلات Word](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [تحويل docx إلى markdown – تصدير معادلات الرياضيات إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظ كملف PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

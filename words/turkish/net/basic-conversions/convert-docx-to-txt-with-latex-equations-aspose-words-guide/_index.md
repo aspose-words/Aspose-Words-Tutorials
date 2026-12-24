@@ -23,10 +23,6 @@ title: LaTeX denklemleriyle docx'i txt'ye dönüştür – Aspose.Words rehberi
 url: /tr/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i txt'ye Dönüştür – Tam C# Öğreticisi
 
 Hiç **convert docx to txt** yapmanız gerektiğinde, içindeki matematiğin kaybolacağından endişe ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, Word dosyalarında Office Math nesneleri olduğunda bir duvara çarpar ve sadece denklemleri koruyan bir düz‑met sürümü ister.
@@ -218,8 +214,3 @@ Bir sonraki zorluk için hazır mısınız? Oluşturulan `.txt` dosyasını bir 
 Bir sorunla karşılaşırsanız veya ek geliştirme fikirleriniz varsa, aşağıya bir yorum bırakın. Kodlamanın tadını çıkarın! 
 
 ![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

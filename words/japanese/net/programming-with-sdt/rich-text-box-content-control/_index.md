@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リッチテキストボックスコンテンツコントロール
 
 ## 導入
@@ -129,15 +123,3 @@ Aspose.Words for .NET を使用してリッチテキストボックス コンテ
 
 ### Aspose.Words を使用して既存のドキュメントを変更できますか?
 はい、Aspose.Words を使用すると、SDT の追加や更新など、既存の Word 文書を開いて変更および保存できます。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,23 +45,11 @@ og_description: 使用 Aspose.Words for .NET 在數分鐘內將現成的直條�
 og_image_alt: 螢幕截圖顯示使用 Aspose.Words for .NET 插入範例直條圖的 Word 文件
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文件中插入範例直條圖
 本教學逐步說明如何建立新的 Word 文件，並使用 DocumentBuilder.InsertChart 插入預設直條圖。您還會了解如何取得嵌入的 Chart 物件以進行進一步操作。最後，說明如何將文件儲存為 .docx 檔案。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -101,12 +89,3 @@ A: 只需在 `InsertChart` 呼叫中將 `ChartType.Column` 替換為其他列舉
 
 **Q: 在儲存文件之前，我需要呼叫其他方法來嵌入圖表嗎？**  
 A: 不需要——`docBuilder.InsertChart` 會自動將圖表嵌入 `Shape` 中；呼叫 `wordDoc.Save` 即會將圖表與文件一起寫入。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

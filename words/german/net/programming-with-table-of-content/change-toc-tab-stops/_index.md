@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toc-Tabstopps im Word-Dokument ändern
 
 ## Einführung
@@ -129,14 +123,3 @@ Ja, Sie können beim Hinzufügen eines neuen Tabstopps unterschiedliche Ausricht
 
 ### Benötige ich eine Lizenz, um Aspose.Words für .NET zu verwenden?
 Ja, Sie benötigen eine gültige Lizenz, um Aspose.Words für .NET über den Testzeitraum hinaus zu nutzen. Sie erhalten eine [vorläufige Lizenz](https://purchase.aspose.com/tempoderary-license/) or [kauf eins](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Восстановление повреждённого Word‑докум
 url: /ru/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Восстановление повреждённого документа Word – Полное руководство на Java
 
 Когда‑то вы смотрели на **recover broken word document** и задавались вопросом, придётся ли вам перепечатывать всё? Вы не одиноки. Файлы *.docx* могут повреждаться, когда операция записи прерывается, жёсткий диск «подвисает», или даже когда вложение в письме искажается. Хорошая новость? Вам не нужно выбрасывать файл. В этом руководстве мы покажем практический способ **open corrupted docx** файлов и **recover damaged word** документов с помощью Aspose.Words for Java.
@@ -181,8 +177,3 @@ Microsoft Word также имеет встроенный режим восст�
 ![Diagram showing the recovery flow for a broken Word document](/images/recover-broken-word-document.png "recover broken word document")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

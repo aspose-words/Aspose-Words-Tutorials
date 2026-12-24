@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة مصغرة للمستندات
-
 
 ## مقدمة حول إنشاء الصور المصغرة للمستندات
 
@@ -91,14 +84,3 @@ stream.writeTo(outputStream);
 ### أين يمكنني العثور على وثائق إضافية لـ Aspose.Words for Java؟
 
 يمكنك العثور على وثائق شاملة ومراجع API على صفحة وثائق Aspose.Words لـ Java [هنا](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

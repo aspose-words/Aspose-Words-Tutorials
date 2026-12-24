@@ -49,10 +49,6 @@ title: C#에서 빈 Word 문서를 만들고 숨겨진 타원 도형을 추가�
 url: /ko/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 빈 Word 문서를 만들고 숨겨진 타원 도형을 추가하는 방법
 
 빈 **Word 문서**에 보이지 않는 그래픽을 포함해야 할 때, 이 가이드는 정확한 절차를 보여줍니다. 튜토리얼을 마치면 레이아웃에는 보이지 않지만 실제로는 타원 도형이 숨겨진 .docx 파일을 얻게 됩니다.
@@ -229,8 +225,3 @@ Happy coding!
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

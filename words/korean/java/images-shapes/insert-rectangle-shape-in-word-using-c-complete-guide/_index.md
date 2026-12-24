@@ -34,10 +34,6 @@ title: C#를 사용하여 Word에 사각형 도형 삽입하기 – 완전 가�
 url: /ko/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Word에 사각형 도형 삽입 – 완전 가이드
 
 Word 문서에 **사각형 도형을 삽입**해야 할 경우, 이 튜토리얼에서 정확한 방법을 보여드립니다. 또한 **Word에서 도형을 그룹화**하는 방법, **문서를 docx로 저장**하는 방법, 그리고 **Builder**를 사용해 깔끔하고 유지보수 가능한 코드를 작성하는 방법도 배울 수 있습니다.
@@ -215,17 +211,10 @@ class Program
 
 Word 문서 자동화가 준비되셨나요? 예제를 확장해 더 많은 도형을 추가하고, 그라데이션을 적용하거나, 데이터를 순회해 한 번에 전체 보고서를 생성해 보세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

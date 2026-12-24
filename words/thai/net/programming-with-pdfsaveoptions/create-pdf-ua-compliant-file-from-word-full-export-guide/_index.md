@@ -53,10 +53,6 @@ title: สร้างไฟล์ PDF/UA ที่เป็นไปตาม�
 url: /th/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ที่เป็นไปตามมาตรฐาน PDF/UA – คำแนะนำการส่งออกแบบครบถ้วน
 
 เคยต้องการ **สร้างไฟล์ที่เป็นไปตามมาตรฐาน PDF/UA** แต่ไม่แน่ใจว่าต้องปรับตั้งค่าอะไรบ้างหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อแปลงเอกสาร Word ให้เป็น PDF ที่ *เข้าถึงได้* โดยเฉพาะเมื่อจำเป็นต้องปฏิบัติตามมาตรฐาน PDF/UA (Universal Accessibility).
@@ -269,8 +265,3 @@ dotnet run
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF in C# – PDF Accessibility Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

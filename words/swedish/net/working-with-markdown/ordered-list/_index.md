@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordnad lista
 
 ## Introduktion
@@ -103,14 +97,3 @@ Ja, du kan fortsätta numreringen genom att använda samma listformat. Aspose.Wo
 
 ### Hur kan jag ta bort listformatet?  
 Du kan ta bort listformatet genom att anropa `ListFormat.RemoveNumbers()`Detta kommer att återställa listposterna till vanliga stycken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

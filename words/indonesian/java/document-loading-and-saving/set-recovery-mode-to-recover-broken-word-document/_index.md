@@ -21,10 +21,6 @@ title: atur mode pemulihan untuk memperbaiki dokumen Word yang rusak
 url: /id/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – Cara Memulihkan Dokumen Word Rusak dengan Aspose.Words
 
 Pernah mencoba membuka file Word yang tiba‑tiba menolak untuk dimuat? Anda mungkin sedang melihat *.docx* yang rusak dan bertanya-tanya apakah Anda harus memulai dari awal. Kabar baik? **set recovery mode** di Aspose.Words memberi Anda cara yang elegan untuk *load document with recovery* dan menjaga sebagian besar konten tetap utuh.  
@@ -167,8 +163,3 @@ Kami telah membahas semua yang Anda perlukan untuk **set recovery mode** di Aspo
 Siap untuk tantangan berikutnya? Cobalah menggabungkan **set recovery mode** dengan API **pembersihan dokumen** Aspose.Words—menghapus paragraf tersembunyi, memperbaiki tautan yang rusak, atau bahkan mengonversi file yang dipulihkan ke PDF dalam satu langkah. Kemungkinannya tak terbatas, dan kini Anda memiliki fondasi kuat untuk menangani file Word yang rusak secara langsung.
 
 Selamat coding, semoga dokumen Anda tetap sehat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

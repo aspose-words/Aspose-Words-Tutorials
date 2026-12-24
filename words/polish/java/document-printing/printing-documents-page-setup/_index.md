@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drukowanie dokumentów z ustawieniami strony
-
 
 ## Wstęp
 
@@ -100,14 +93,3 @@ Oczywiście! Możesz określić konkretną drukarkę, używając `setPrintServic
 ### Jak zapisać wydrukowany dokument w formacie PDF?
 
 Aby zapisać wydrukowany dokument w formacie PDF, możesz użyć Aspose.Words for Java, aby zapisać dokument jako plik PDF po wydrukowaniu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

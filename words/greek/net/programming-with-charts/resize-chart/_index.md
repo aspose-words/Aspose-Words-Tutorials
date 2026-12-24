@@ -84,23 +84,11 @@ og_description: Διατηρήστε το chart σας ανάλογο αλλάζ
 og_image_alt: Στιγμιότυπο οθόνης που δείχνει ένα column chart να αλλάζει αυτόματα το μέγεθός του ώστε να ταιριάζει σε ένα έγγραφο Word μεγέθους A4 χρησιμοποιώντας Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή μεγέθους Chart αναλογικά κατά την αλλαγή μεγέθους σελίδας στο Word χρησιμοποιώντας Aspose.Words
 Αυτό το tutorial δείχνει πώς να εισάγετε ένα column chart σε ένα έγγραφο Word, να αλλάξετε το μέγεθος σελίδας του εγγράφου σε A4 και να κάνετε το chart να αλλάζει αυτόματα το μέγεθός του ώστε να παραμένει ανάλογο με το νέο πλάτος της σελίδας. Ακολουθώντας τα βήματα, θα δείτε το chart να προσαρμόζει τις διαστάσεις του χωρίς χειροκίνητη κλιμάκωση, εξασφαλίζοντας μια συνεπή διάταξη σε διαφορετικές μορφές σελίδας.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -143,12 +131,3 @@ A: Η προϋπόθεση `if (chartContainer.HasChart)` αποτρέπει τ�
 
 **Q: Μπορώ να αλλάξω τον παράγοντα κλιμάκωσης 80 % σε άλλη τιμή;**  
 A: Απολύτως—αντικαταστήστε τον πολλαπλασιαστή `0.8` με οποιαδήποτε αναλογία προτιμάτε· η υπόλοιπη λογική αλλαγής μεγέθους θα διατηρήσει ακόμα την αρχική αναλογία διαστάσεων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

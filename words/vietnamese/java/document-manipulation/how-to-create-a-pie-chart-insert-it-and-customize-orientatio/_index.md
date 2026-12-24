@@ -34,10 +34,6 @@ title: Cách tạo biểu đồ tròn, chèn nó và tùy chỉnh hướng trong
 url: /vi/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ tròn, chèn vào và tùy chỉnh hướng trong Java
 
 Nếu bạn cần **tạo một biểu đồ tròn** trong tài liệu Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chi tiết. Bạn sẽ thấy cách **chèn biểu đồ tròn**, làm nổ một lát để nhấn mạnh, và **thay đổi hướng biểu đồ** bằng một phép quay đơn giản.
@@ -190,8 +186,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

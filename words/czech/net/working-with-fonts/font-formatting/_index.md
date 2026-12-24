@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování písma
 
 ## Zavedení
@@ -98,14 +92,3 @@ Použijte více `DocumentBuilder` instance nebo přepínat nastavení písma mez
 
 ### Podporuje Aspose.Words pro .NET i jiné formáty dokumentů než DOCX?
 Ano, podporuje různé formáty včetně PDF, HTML, EPUB a dalších. 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

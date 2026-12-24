@@ -58,10 +58,6 @@ title: สร้างสรุปเอกสารใน C# – คู่ม�
 url: /th/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างสรุปเอกสารใน C# – คู่มือ OpenAI ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **สร้างสรุปเอกสาร** จากไฟล์ Word ขนาดมหึมาโดยไม่ต้องทำแฮกคาธอนท์ตลอดคืน? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องการสรุปสั้น ๆ ให้ลูกค้าหรือสรุปอัตโนมัติสำหรับไพป์ไลน์การรายงาน การแปลง `.docx` ให้เป็นข้อความสั้น ๆ เป็นปัญหาที่หลายคนเจอ
@@ -302,8 +298,3 @@ class Program
 - [บันทึกเอกสารเป็น TXT – คู่มือ C# ฉบับสมบูรณ์เพื่อแปลง DOCX เป็นข้อความธรรมดา](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [บันทึกเอกสารเป็น Txt – ส่งออก Math ของ Word ไปเป็น LaTeX ใน C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des signets dans Aspose.Words pour Java
-
 
 ## Introduction à l'utilisation des signets dans Aspose.Words pour Java
 
@@ -122,14 +115,3 @@ Les signets sont couramment utilisés pour générer une table des matières, ex
 ### Où puis-je trouver plus d'informations sur Aspose.Words pour Java ?
 
 Pour une documentation détaillée et des téléchargements, visitez [Documentation Aspose.Words pour Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

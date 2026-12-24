@@ -49,10 +49,6 @@ title: शेप टैगिंग के साथ वर्ड को पी�
 url: /hi/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को PDF के रूप में सहेजें – Shape टैगिंग (पूर्ण Python गाइड)
 
 क्या आपने कभी सोचा है कि **Word को PDF के रूप में कैसे सहेजें** जबकि उन लटकी हुई आकृतियों को सुलभ रखें? आप अकेले नहीं हैं। कई अनुपालन‑भारी वातावरणों में, साधारण PDF पर्याप्त नहीं है—स्क्रीन रीडर को उचित टैग की आवश्यकता होती है, विशेष रूप से उन आकृतियों के लिए जो टेक्स्ट के ऊपर तैरती हैं।  
@@ -236,8 +232,3 @@ python convert_to_accessible_pdf.py
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

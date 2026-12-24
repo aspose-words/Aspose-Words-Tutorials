@@ -57,10 +57,6 @@ title: Wie man Word als PDF speichert und es mit Aspose barrierefrei macht
 url: /de/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Word als PDF speichert und mit Aspose barrierefrei macht
 
 Wenn Sie **Word als PDF speichern** müssen und gleichzeitig garantieren wollen, dass die resultierende Datei mit Screenreadern funktioniert, sind Sie hier genau richtig. In diesem Tutorial konvertieren wir ein DOCX zu PDF, versehen schwebende Formen mit Tags für Barrierefreiheit und erzeugen ein PDF, das WCAG 2.1 AA entspricht. Außerdem sehen Sie, warum das Flag `setExportFloatingShapesAsInlineTag(true)` die Schlüssel‑Einstellung für ein barrierefreies Ergebnis ist.
@@ -221,9 +217,3 @@ Sie wissen jetzt, wie Sie **Word als PDF speichern** und gleichzeitig sicherstel
 - [Word in PDF konvertieren mit Aspose.Words für Java Document Conversion API](/words/java/document-converting/)
 - [DOCX in PDF in Java konvertieren mit Aspose.Words – Using Document Converting](/words/java/document-converting/using-document-converting/)
 - [Wasserzeichen zu DOCX-Dokumenten hinzufügen mit Aspose.Words für Java – Convert and Export](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

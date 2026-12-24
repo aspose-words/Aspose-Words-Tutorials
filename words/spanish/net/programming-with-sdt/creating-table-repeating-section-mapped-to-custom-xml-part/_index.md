@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación de una sección repetida de tabla asignada a una parte XML personalizada
 
 ## Introducción
@@ -128,14 +122,3 @@ Sí, puedes estructurar tu parte XML personalizada con cualquier tipo de datos y
 
 ### ¿Cómo agrego más filas a la sección repetida?
 La sección de repetición replica automáticamente la estructura de filas para cada elemento en la ruta XML asignada.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

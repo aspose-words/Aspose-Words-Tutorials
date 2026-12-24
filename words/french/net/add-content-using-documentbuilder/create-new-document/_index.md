@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau document Word
 
 ## Introduction
@@ -112,15 +106,3 @@ Vous pouvez créer et manipuler des formats DOC, DOCX, PDF, HTML et bien d'autre
 ### Où puis-je trouver plus de documentation et d'exemples ?
 
 Découvrez le [Documentation Aspose.Words pour .NET](https://reference.aspose.com/words/net/) pour plus d'exemples et de guides détaillés.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

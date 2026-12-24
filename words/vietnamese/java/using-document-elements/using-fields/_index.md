@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Fields trong Aspose.Words cho Java
-
 
 Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn cách sử dụng các trường trong Aspose.Words for Java để thao tác tài liệu một cách dễ dàng. Aspose.Words for Java là một API mạnh mẽ cho phép bạn làm việc với các tài liệu Word theo chương trình, giúp bạn kiểm soát hoàn toàn nội dung và định dạng của chúng.
 
@@ -386,16 +379,3 @@ Có, Aspose.Words for Java cung cấp hỗ trợ tuyệt vời cho việc xử l
 Aspose.Words for Java là một sản phẩm thương mại, nhưng bạn có thể khám phá các tính năng của nó với bản dùng thử miễn phí [đây](https://releases.aspose.com/).
 
 Hãy bắt đầu sử dụng Aspose.Words for Java ngay hôm nay và kiểm soát các tài liệu Word của bạn theo cách chưa từng có!
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

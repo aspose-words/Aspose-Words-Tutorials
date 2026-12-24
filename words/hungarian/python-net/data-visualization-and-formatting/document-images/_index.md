@@ -7,12 +7,7 @@ weight: 11
 url: /hu/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A dokumentumok hatásának fokozása multimédiás képekkel
-
 
 ## Bevezetés
 
@@ -168,9 +163,3 @@ Teljesen! Az Aspose.Words zökkenőmentesen integrálható webes és asztali alk
 ### Hogyan biztosíthatom, hogy a dokumentumom fájlmérete ne legyen túl nagy?
 
 A fájlméret kezeléséhez fontolja meg a képek webre való optimalizálását és a megfelelő tömörítési beállítások használatát a dokumentum mentésekor.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

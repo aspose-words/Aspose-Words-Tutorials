@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fußnotenspalten festlegen
 
 ## Einführung
@@ -89,14 +83,3 @@ Nein, das Festlegen von Fußnotenspalten wirkt sich nur auf den Fußnotenbereich
 
 ### Kann ich eine Vorschau der Änderungen anzeigen, bevor ich das Dokument speichere?  
 Ja, Sie können die Rendering-Optionen von Aspose.Words verwenden, um eine Vorschau des Dokuments anzuzeigen. Dies erfordert jedoch zusätzliche Schritte und Einstellungen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 머리글 및 바닥글 스타일
 
 Java를 사용하여 문서 서식 지정 기술을 향상시키고 싶으신가요? 이 포괄적인 가이드에서는 Aspose.Words for Java를 사용하여 문서 머리글과 바닥글에 스타일을 지정하는 과정을 안내합니다. 숙련된 개발자든 이제 막 시작하는 개발자든, 단계별 지침과 소스 코드 예제를 통해 문서 처리의 핵심적인 측면을 완벽하게 익힐 수 있습니다.
-
 
 ## 소개
 
@@ -132,13 +125,3 @@ Aspose.Words for Java는 DOC, DOCX, PDF 등 다양한 문서 형식을 지원합
 이러한 기술을 연습하고 다양한 스타일을 실험하여 문서에 가장 적합한 스타일을 찾으세요. Aspose.Words for Java를 사용하면 문서 서식을 완벽하게 제어할 수 있어 멋진 콘텐츠를 제작할 수 있는 무한한 가능성이 열립니다.
 
 자, 이제 오래도록 기억에 남는 문서를 만들어 보세요. 문서 머리글과 바닥글 스타일링에 대한 새로운 전문 지식이 분명 완벽한 문서로 가는 길로 안내해 줄 것입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

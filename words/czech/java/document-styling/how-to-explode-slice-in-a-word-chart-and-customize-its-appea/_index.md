@@ -33,10 +33,6 @@ title: Jak rozbalit výseč v grafu Wordu a přizpůsobit její vzhled
 url: /cs/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozšířit výsek v grafu Wordu a přizpůsobit jeho vzhled
 
 Pokud potřebujete **rozšířit výsek** v grafu Wordu, tento průvodce vám přesně ukáže, jak na to. Ať už připravujete prodejní prezentaci nebo finanční zprávu, rozšíření výseku koláčového grafu nebo úprava otvoru v prstenci může zvýraznit nejdůležitější data. V následujících sekcích se také naučíte, jak **upravit graf ve Wordu**, **rozšířit výsek koláčového grafu**, **změnit velikost prstencového grafu** a **přizpůsobit koláčový graf v dokumentech Word** pomocí Aspose.Words for Java.
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Skrýt osu grafu v dokumentu Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Vložit bublinový graf do dokumentu Word](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

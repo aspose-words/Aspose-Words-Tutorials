@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Dokumenteigenschaften in Aspose.Words für Java
-
 
 ## Einführung in Dokumenteigenschaften
 
@@ -171,14 +164,3 @@ Durch Verlinken von Inhalten innerhalb eines Dokuments können Sie dynamische Ve
 ### Wie kann ich in Aspose.Words für Java zwischen verschiedenen Maßeinheiten umrechnen?
 
 Sie können in Aspose.Words für Java zwischen verschiedenen Maßeinheiten konvertieren, indem Sie die `ConvertUtil` Klasse. Sie bietet Methoden zum Umrechnen von Einheiten wie Zoll in Punkte, Punkte in Zentimeter und mehr.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

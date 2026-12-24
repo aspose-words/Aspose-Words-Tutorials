@@ -44,10 +44,6 @@ title: Aspose.Words を使用して Python で列チャートを作成する方�
 url: /ja/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用した Python の縦棒グラフの作成方法
 
 Python で縦棒グラフを作成する必要がある場合、このガイドでは正確なコードとその考え方を示します。Aspose.Words のチャート API を使用すれば、正確なサイズを指定し、組み込みスタイルを適用し、Python から離れることなく結果をエクスポートできます。
@@ -182,8 +178,3 @@ Aspose.Words を使用して Python で縦棒グラフを作成し、正確な�
 - [Aspose.Words for Java で縦棒グラフを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words for .NET で Word に縦棒グラフを挿入する](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET でシンプルな縦棒グラフを Word に挿入する](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

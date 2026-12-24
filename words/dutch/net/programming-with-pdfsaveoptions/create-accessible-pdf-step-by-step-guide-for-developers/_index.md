@@ -24,10 +24,6 @@ title: Maak Toegankelijke PDF – Stapsgewijze gids voor ontwikkelaars
 url: /nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegankelijke PDF maken – Complete C#‑tutorial
 
 Heb je je ooit afgevraagd hoe je **toegankelijke PDF**‑bestanden kunt **maken** zonder urenlang specificaties te bestuderen? Je bent niet de enige. Veel ontwikkelaars moeten **PDF toegankelijk maken** voor schermlezer‑gebruikers, maar de API’s voelen vaak als een doolhof.  
@@ -223,8 +219,3 @@ Vervolgens kun je:
 Probeer het, breek een paar PDF’s, en zie hoe snel je ze door de PDF/UA‑checks krijgt. Als je ergens vastloopt, zijn de foutmeldingen van `PdfValidator` meestal glashelder – volg de aanwijzingen en je bent snel weer op de goede weg.
 
 **Klaar om je document‑pipeline naar een hoger niveau te tillen?** Laat een reactie achter met jouw use‑case, of deel een fragment van een lastige PDF die je toegankelijk wilt maken. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

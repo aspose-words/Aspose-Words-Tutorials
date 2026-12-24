@@ -23,10 +23,6 @@ title: บันทึกเอกสารเป็น Markdown ด้วย C#
 url: /th/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น Markdown – การสอนโปรแกรมเต็มรูปแบบ
 
 เคยต้องการ **save document as markdown** แต่ไม่แน่ใจว่าจะเก็บรูปภาพ, ไฟล์ CSS, และทรัพยากรภายนอกอื่น ๆ ไว้ในตำแหน่งที่ถูกต้องอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ นักพัฒนาจะส่งออกเนื้อหา Word หรือ HTML ไปเป็น Markdown แล้วเจอปัญหา link ขาดเพราะทรัพยากรไม่ได้ถูกบันทึกหรือ URI ของมันไม่ได้ถูกเขียนใหม่
@@ -243,8 +239,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 ขอให้เขียนโค้ดอย่างสนุกสนานและ Markdown ของคุณคงเป็นระเบียบเสมอ!
 
 ![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

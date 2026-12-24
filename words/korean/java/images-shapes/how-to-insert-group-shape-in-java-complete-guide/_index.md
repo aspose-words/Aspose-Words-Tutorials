@@ -61,10 +61,6 @@ title: Java에서 그룹 도형을 삽입하는 방법 – 완전 가이드
 url: /ko/java/images-shapes/how-to-insert-group-shape-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 그룹 도형 삽입 방법 – 완전 가이드
 
 Java를 사용하여 Word 문서에 **그룹 도형을 삽입하는 방법**을 궁금해 본 적이 있나요? 당신만 그런 것이 아닙니다. 보고서 생성기나 동적 전단지 제작기를 만들고 있든, 도형을 그룹화하면 레이아웃이 깔끔해지고 코드 관리가 쉬워집니다.
@@ -226,8 +222,3 @@ doc.save("GroupShapeDemo.pdf", SaveFormat.PDF);
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Aspose.Words ile bir Word belgesinde pasta grafiği nasıl oluşturulur
 url: /tr/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile Word belgesinde pasta grafiği nasıl oluşturulur
 
 Programlı olarak **pasta grafiği oluşturmanız** gerektiğinde, Aspose.Words bunu çok basit hâle getirir. Bu öğreticide **grafiği Word’e ekleme**, serileri yapılandırma, **pasta grafiğine veri etiketleri ekleme** ve sonunda **pasta grafiğinde yüzde gösterme** konularını göreceksiniz, böylece görsel tam değerleri aktarır. Sonunda, herhangi bir .NET projesine ekleyebileceğiniz tam, çalıştırılabilir bir örnek elde edeceksiniz.
@@ -288,8 +284,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Words for .NET ile Word’e Sütun Grafiği Ekleme](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET ile Word Scatter Grafiği Oluşturma](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Aspose.Words for .NET ile Word Belgesine Alan Grafiği Ekleme](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

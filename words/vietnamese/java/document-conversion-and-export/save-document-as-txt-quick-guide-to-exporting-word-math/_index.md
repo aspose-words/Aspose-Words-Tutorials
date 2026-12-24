@@ -22,10 +22,6 @@ title: Lưu tài liệu dưới dạng TXT – Hướng dẫn nhanh xuất công
 url: /vi/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng TXT – Hướng dẫn nhanh về xuất công thức Word
 
 Bạn đã bao giờ cần **save document as txt** nhưng không chắc làm sao để giữ nguyên các phương trình toán học? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cố gắng chuyển một tệp Word phong phú thành văn bản thuần, đặc biệt khi các tệp đó chứa Office Math.  
@@ -223,8 +219,3 @@ Nếu bạn muốn đi sâu hơn, hãy thử thay `OfficeMathExportMode.TXT` b�
 * **How to save txt** với quy ước kết thúc dòng tùy chỉnh cho Windows vs. Unix.  
 
 Hãy để lại bình luận nếu bạn gặp khó khăn, hoặc chia sẻ mẹo của mình về việc xử lý các phương trình khó. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

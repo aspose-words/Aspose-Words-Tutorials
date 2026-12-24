@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將文件附加到空白處
 
 ## 介紹
@@ -143,14 +137,3 @@ using Aspose.Words;
 ### 如果附加的文檔看起來不正確，我該如何排除故障？
 
 附加之前檢查目標文件是否完全為空。任何剩餘的內容都可能導致格式問題。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

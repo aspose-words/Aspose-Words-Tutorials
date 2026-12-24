@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatuj tabelę i komórkę z różnymi obramowaniami
 
 ## Wstęp
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Zastosuj cieniowanie do komórek, aby były wizualnie odrębne. W tym przykładzie ustawimy kolor tła pierwszej komórki na czerwony.
 
-
 ```csharp
 // Ustaw cieniowanie komórki dla tej komórki.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Krok 6: Wyczyść formatowanie komórek
 
 Wyczyść formatowanie komórek z poprzednich operacji, aby mieć pewność, że kolejne komórki nie odziedziczą tego samego stylu.
-
 
 ```csharp
 // Wyczyść formatowanie komórek z poprzednich operacji.
@@ -153,14 +145,3 @@ Chociaż Aspose.Words nie obsługuje bezpośrednio obrazów jako tła komórek, 
 
 ### Jak połączyć komórki w tabeli?
 Możesz scalić komórki za pomocą `CellFormat.HorizontalMerge` I `CellFormat.VerticalMerge` Właściwości.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

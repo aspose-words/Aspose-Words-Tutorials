@@ -50,10 +50,6 @@ title: Javaで長方形シェイプを追加し、シェイプをグループ化
 url: /ja/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で矩形シェイプを追加し、シェイプをグループ化する
 
 Java で Word 文書に **矩形シェイプを追加** したい場合、このガイドが正確な手順を案内します。**シェイプのサイズ設定**、**複数シェイプのグループ化**、そして **シェイプをグループに追加** する方法も学べます。IDE を離れることなく完了できます。
@@ -237,8 +233,3 @@ Java を使用して Word 文書に **矩形シェイプを追加** し、**シ�
 - [Insert Rectangle Shape in Java – Group and Position Shapes](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Create rectangle shape in a Word document using Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

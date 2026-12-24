@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelas e formatação
-
-
 
 ## Introdução a tabelas e formatação em tutoriais do Aspose.Words
 
@@ -48,13 +40,3 @@ Aprenda a criar e formatar marcas d'água em documentos usando o Aspose.Words pa
 Aprenda a otimizar tabelas para apresentação de dados em documentos do Word usando o Aspose.Words para Python. Melhore a legibilidade e o apelo visual com orientações passo a passo e exemplos de código-fonte.
 ### [Estilos e formatação de tabelas de documentos](./document-table-styles-formatting/)
 Aprenda a estilizar e formatar tabelas de documentos usando o Aspose.Words para Python. Crie, personalize e exporte tabelas com guias passo a passo e exemplos de código. Aprimore suas apresentações de documentos hoje mesmo! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

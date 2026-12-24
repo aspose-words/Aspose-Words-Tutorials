@@ -11,12 +11,6 @@ url: /ko/java/advanced-text-processing/aspose-words-java-layoutcollector-enumera
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java로 페이지 번호 재시작 – LayoutCollector 및 LayoutEnumerator
 
 ## 소개
@@ -314,11 +308,3 @@ A: `LayoutCollector`는 2020년 초 릴리스부터 제공되며, 본 예제는 
 **최종 업데이트:** 2026-01-14  
 **테스트 환경:** Aspose.Words for Java 25.3  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή περιγραμμάτων και σκίασης σε παράγραφο στο Aspose.Words
 Το Aspose.Words για .NET δίνει τη δυνατότητα στους προγραμματιστές να δημιουργούν έγγραφα Word με πλούσια μορφοποίηση μέσω προγραμματισμού. Αυτό το παράδειγμα δείχνει πώς να εφαρμόσετε περιγράμματα και σκίαση σε μια παράγραφο σε ένα έγγραφο Word χρησιμοποιώντας το Aspose.Words. Θα μάθετε να ορίζετε περιγράμματα διπλής γραμμής και διαγώνια σκίαση με προσαρμοσμένα χρώματα για μια κομψή και επαγγελματική εμφάνιση. Το παρεχόμενο απόσπασμα κώδικα C# απλοποιεί τη διαδικασία υλοποίησης, καθιστώντας την ιδανική λύση για προγραμματιστές που επιθυμούν να βελτιώσουν την αισθητική των εγγράφων μέσω προγραμματισμού.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 
 1. Λήψη Aspose.Words για .NET  
@@ -39,16 +27,6 @@
    using Aspose.Words.Drawing;
    ```  
 
-
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

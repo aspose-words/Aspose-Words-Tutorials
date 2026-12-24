@@ -35,10 +35,6 @@ title: Hur man sparar Word som PDF med formtaggning i Python
 url: /sv/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du Word som PDF med formtaggning i Python
 
 Om du behöver **save Word as PDF** och behålla varje ritning exakt där den hör hemma, visar den här guiden ett pålitligt sätt att göra det med Aspose.Words för Python. Du får också lära dig **how to export shapes** och **how to tag shapes** så att flytande objekt blir inline‑element under konverteringen.
@@ -213,8 +209,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Spara Word som PDF – Konvertera former till inline med Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [Hur man sparar Word som PDF med Aspose.Words för Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [Hur man konverterar DOCX till PDF i Python med Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

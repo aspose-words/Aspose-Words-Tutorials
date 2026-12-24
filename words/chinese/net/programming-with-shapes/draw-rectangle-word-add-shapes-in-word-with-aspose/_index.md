@@ -32,10 +32,6 @@ title: 在 Word 中绘制矩形 – 使用 Aspose 添加形状
 url: /zh/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – 在 Word 中添加形状的完整指南
 
 是否曾想过如何在不每次打开 UI 的情况下 **draw rectangle word** 文档？你并不孤单。许多开发者需要即时生成 Word 文件，最简单的方法是让库来完成繁重的工作。在本教程中，我们将向您展示如何 **add shapes**——具体来说是矩形和直线——使用 Aspose.Words for .NET，并且我们将重点放在 *draw rectangle word* 这一短语上，确保您不会迷失。
@@ -206,8 +202,3 @@ Aspose.Words 可以保存为旧的 `.doc` 格式，但某些现代形状功能�
 
 - [使用 Aspose.Words 在 Word 中创建矩形形状 – 步骤指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [使用 Aspose.Words for .NET 在 Word 文档中插入形状](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

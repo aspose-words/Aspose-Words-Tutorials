@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट को बेस 64 के रूप में निर्यात करें
 
 ## परिचय
@@ -86,7 +80,6 @@ Document doc = new Document(dataDir + "Rendering.docx");
 
 फ़ॉन्ट्स को बेस64 के रूप में निर्यात करने के लिए, हमें कॉन्फ़िगर करने की आवश्यकता है `HtmlSaveOptions`.
 
-
 इसका एक उदाहरण बनाएं `HtmlSaveOptions` और सेट करें `ExportFontsAsBase64` संपत्ति को `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## चरण 4: दस्तावेज़ को HTML के रूप में सहेजें
 
 अंत में, आइए कॉन्फ़िगर किए गए विकल्पों के साथ दस्तावेज़ को सेव करें।
-
 
 उपयोग `Save` की विधि `Document` अपने दस्तावेज़ को सहेजने के लिए क्लास:
 
@@ -126,15 +118,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.ExportFontsAsBase64.html", saveOp
 
 ### क्या .NET के लिए Aspose.Words का उपयोग निःशुल्क है?
 Aspose.Words for .NET एक व्यावसायिक लाइब्रेरी है। हालाँकि, आप यहाँ से एक निःशुल्क परीक्षण डाउनलोड कर सकते हैं। [एस्पोज रिलीज](https://releases.aspose.com/) पृष्ठ.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: वर्ड को मार्कडाउन में परिवर
 url: /hi/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को Markdown में बदलने के लिए Assets फ़ोल्डर बनाएं
 
 क्या आपको कभी **assets फ़ोल्डर बनाना** पड़ा है जब आप **Word को Markdown में बदलते** हैं? यदि आप DOCX से चित्र निकाल रहे हैं, तो उस फ़ोल्डर को सही तरीके से सेट करना सुगम परिवर्तन की पहली कदम है।  
@@ -232,8 +228,3 @@ Assets folder: C:\Temp\Output\assets
 
 - [Word इमेज़ सहेजें – Aspose के साथ Word को Markdown में बदलें](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [C# में Word को Markdown में बदलें – इमेज़ निष्कर्षण के साथ पूर्ण गाइड](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

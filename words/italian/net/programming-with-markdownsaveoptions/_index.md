@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione testi con Markdownsaveoptions
-
 
 "Elaborazione testi con MarkdownSaveOptions" è una risorsa approfondita che illustra l'elaborazione testi con MarkdownSaveOptions utilizzando la libreria Aspose.Words per .NET. I tutorial forniscono spiegazioni dettagliate, codice sorgente completo ed esempi pratici per comprendere e utilizzare MarkdownSaveOptions per esportare documenti Word in formato Markdown. Imparerai a personalizzare le opzioni di esportazione, come la gestione delle immagini, l'allineamento del contenuto delle tabelle, la conversione degli stili e altro ancora. Questa risorsa è essenziale per gli sviluppatori che desiderano integrare la funzionalità di esportazione in Markdown nelle proprie applicazioni utilizzando Aspose.Words per .NET.
 
@@ -74,13 +67,3 @@
 | [Carica immagini su cloud durante la conversione da Word a Markdown](./upload-images-to-cloud-when-converting-word-to-markdown/) | Scopri come caricare le immagini su un servizio cloud durante la conversione di documenti Word in Markdown con Aspose.Words per .NET. |
 | [Salva Word come Markdown – Esporta tabelle in HTML con Aspose.Words](./save-word-as-markdown-export-tables-to-html-with-aspose-word/) | Scopri come esportare tabelle da documenti Word in HTML durante la conversione in Markdown usando Aspose.Words per .NET. |
 | [Salva markdown come docx in C# – guida passo‑passo](./save-markdown-as-docx-in-c-step-by-step-guide/) | Impara a convertire file Markdown in documenti Word DOCX usando Aspose.Words per .NET con una guida passo‑passo in C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

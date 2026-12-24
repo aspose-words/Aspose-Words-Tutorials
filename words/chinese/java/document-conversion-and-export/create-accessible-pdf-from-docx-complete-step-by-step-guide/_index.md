@@ -49,10 +49,6 @@ title: 从 DOCX 创建可访问 PDF – 完整分步指南
 url: /zh/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 DOCX 创建可访问 PDF – 完整分步指南
 
 是否曾需要 **create accessible PDF**（创建可访问 PDF），但不确定哪些设置才能让文件被屏幕阅读器读取？你并不孤单。在许多合规驱动的项目中，仅将 *.docx* 转换为 PDF 并不足够——你必须告诉 PDF 引擎如何为内容加标签、目标的合规级别以及如何处理水平线等视觉元素。
@@ -213,8 +209,3 @@ doc.save("plain.pdf", plainOpts);
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

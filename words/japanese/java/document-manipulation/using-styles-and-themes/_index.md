@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java でのスタイルとテーマの使用
-
 
 ## Aspose.Words for Java でのスタイルとテーマの使用入門
 
@@ -121,7 +114,6 @@ public void insertStyleSeparator() throws Exception
 
 このガイドでは、Aspose.Words for Java におけるスタイルとテーマの基本操作について説明しました。スタイルの取得とコピー、テーマの管理、スタイルセパレーターの挿入方法を学び、見た目も美しく、フォーマットも整ったドキュメントを作成できるようになりました。これらのテクニックを試して、ニーズに合わせてドキュメントをカスタマイズしてみてください。
 
-
 ## よくある質問
 
 ### Aspose.Words for Java でテーマのプロパティを取得するにはどうすればよいですか?
@@ -135,14 +127,3 @@ public void insertStyleSeparator() throws Exception
 ### スタイルセパレーターを使用して同じ段落内でスタイルを切り替えるにはどうすればよいですか?
 
 スタイルセパレーターを挿入するには、 `insertStyleSeparator` の方法 `DocumentBuilder` クラス。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

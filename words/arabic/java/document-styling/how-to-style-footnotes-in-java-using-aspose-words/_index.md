@@ -47,10 +47,6 @@ title: كيفية تنسيق الحواشي السفلية في جافا باس�
 url: /ar/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنسيق الحواشي في Java باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى تنسيق الحواشي في مستند Word باستخدام Java، فإن هذا الدليل يوضح لك **كيفية تنسيق الحواشي** باستخدام Aspose.Words. ستتعلم كيفية تغيير فاصل الحاشية، تعديل تنسيق فاصل الحاشية، وحفظ المستند المعدل في بضع خطوات واضحة.
@@ -239,8 +235,3 @@ public class FootnoteStyler {
 - [كيفية حفظ المستند كملف pdf باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [كيفية تغيير حدود الخلايا في الجداول – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [كيفية إضافة علامة مائية – تحويل المستند وتصديره باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

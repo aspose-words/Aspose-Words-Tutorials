@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Navigeren door documentbereiken voor nauwkeurige bewerking
-
 
 ## Invoering
 
@@ -159,14 +152,3 @@ U kunt naar de kop- en voetteksten van elke sectie afzonderlijk navigeren met be
 ### Waar kan ik de documentatie van Aspose.Words voor Python vinden?
 
 Voor gedetailleerde documentatie en referenties, bezoek [hier](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

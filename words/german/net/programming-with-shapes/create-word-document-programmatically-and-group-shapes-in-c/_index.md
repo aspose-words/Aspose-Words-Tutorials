@@ -84,10 +84,6 @@ title: Word‑Dokument programmgesteuert erstellen und Formen in C# gruppieren
 url: /de/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument programmgesteuert erstellen und Formen gruppieren in C#
 
 Wenn Sie **ein Word-Dokument programmgesteuert erstellen** möchten, zeigt Ihnen dieses Tutorial, wie Sie eine DOCX‑Datei mit Aspose.Words bauen und **mehrere Formen in Word gruppieren**. Wir behandeln außerdem **ein Rechteck zu Word hinzufügen** und **wie man eine Gruppenform erstellt**, die sowohl ein Rechteck als auch eine Ellipse enthält, plus ein einfaches StructuredDocumentTag für Benutzereingaben.
@@ -246,12 +242,6 @@ Alle gruppierten Formen und das SDT (als Textfeld gerendert) erscheinen im PDF.
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

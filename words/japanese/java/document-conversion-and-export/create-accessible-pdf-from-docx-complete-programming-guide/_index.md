@@ -50,10 +50,6 @@ title: DOCXからアクセシブルPDFを作成 – 完全プログラミング�
 url: /ja/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX からアクセシブルな PDF を作成 – 完全プログラミングガイド
 
 Microsoft Word ドキュメントから **アクセシブルな PDF** を作成する必要がある場合、ここが適切な場所です。コンプライアンス重視のポータルを構築している場合でも、スクリーンリーダーを使用する読者を含むすべての読者がコンテンツにアクセスできるようにしたいだけの場合でも、このチュートリアルでは PDF/UA‑1 タグ付け標準に準拠した DOCX を PDF に変換する手順を説明します。
@@ -208,11 +204,6 @@ class Program
 **テスト環境:** Aspose.Words 23.12 for .NET  
 **作者:** Aspose  
 
-
-
-
-
-
 ## よくある質問
 
 **Q: このアプローチをウェブアプリケーションで使用できますか？**  
@@ -268,10 +259,3 @@ Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-comp
 - [Java での Docx から Pdf への完全ステップバイステップガイド](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 - [Java でのドキュメントを PDF として保存する完全ステップバイステップガイド](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
 - [Java 開発者向けの Word から PDF 作成ステップバイステップガイド](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

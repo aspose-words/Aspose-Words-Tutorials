@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование полей формы в Aspose.Words для Java
-
 
 В сегодняшнюю цифровую эпоху автоматизация и обработка документов являются важнейшими аспектами разработки программного обеспечения. Aspose.Words for Java предоставляет надежное решение для программной работы с документами Word. В этом руководстве мы проведем вас через процесс использования полей форм в Aspose.Words for Java. Поля форм необходимы для создания интерактивных документов, в которых пользователи могут вводить данные или делать выбор.
 
@@ -106,15 +99,3 @@ Aspose.Words for Java упрощает работу с полями форм в 
    Для поддержки и помощи посетите [Форум Aspose.Words](https://forum.aspose.com/).
 
 Начните работу с Aspose.Words для Java и раскройте потенциал создания динамических и интерактивных документов Word. Удачного кодирования!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

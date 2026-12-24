@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ターゲットマシンのフォントを使用する
 
 ## 導入
@@ -119,15 +113,3 @@ System.Diagnostics.Process.Start(dataDir + "WorkingWithHtmlFixedSaveOptions.UseF
 
 ### HTML 出力をさらにカスタマイズできますか?
 まさに！ `HtmlFixedSaveOptions` クラスはHTML出力をカスタマイズするための様々なプロパティを提供します。 [ドキュメント](https://reference.aspose.com/words/net/) 利用可能なすべてのオプション。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

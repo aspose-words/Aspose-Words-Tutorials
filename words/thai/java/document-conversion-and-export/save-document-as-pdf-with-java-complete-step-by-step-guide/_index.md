@@ -21,10 +21,6 @@ title: บันทึกเอกสารเป็น PDF ด้วย Java �
 url: /th/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น PDF ด้วย Java – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **save document as PDF** จากแอปพลิเคชัน Java แต่ไม่แน่ใจว่าจะใช้ API call ไหนหรือไม่? คุณไม่ได้อยู่คนเดียว; นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องอัตโนมัติรายงาน, ใบแจ้งหนี้, หรือกระบวนการทำงานที่ใช้ Word. ข่าวดี? ด้วยไม่กี่บรรทัดของโค้ดคุณสามารถ **convert Word to PDF** ได้ทันที และคุณยังสามารถควบคุมวิธีการแสดงผลของรูปแบบลอยได้.
@@ -188,8 +184,3 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองเพิ่มลายน้ำ, เข้ารหัส PDF, หรือเชื่อมหลาย PDF เข้าด้วยกัน—ทั้งหมดทำได้ด้วย Aspose.Words และไลบรารีพี่น้อง Aspose.Pdf. Happy coding!
 
 ![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

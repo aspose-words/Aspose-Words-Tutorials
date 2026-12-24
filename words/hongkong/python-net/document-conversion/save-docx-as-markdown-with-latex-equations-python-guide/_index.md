@@ -44,10 +44,6 @@ title: 將 docx 另存為 Markdown 並保留 LaTeX 方程式 – Python 指南
 url: /zh-hant/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 markdown 並保留 LaTeX 方程式 – 完整 Python 教學
 
 有沒有想過如何 **save docx as markdown** 而不失去那些討厭的方程式？你並不是唯一有此困擾的人。許多開發者在 Word 的數學物件無法順利轉換成純文字格式時，常會卡關。  
@@ -236,14 +232,8 @@ python convert.py MathDocument.docx MathExport.md
 
 ![顯示 LaTeX 方程式的 markdown 檔案截圖（在將 docx 另存為 markdown 後）](image-placeholder.png "save docx as markdown 範例")
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
 - [如何從 Word 儲存 Markdown – 完整 Python 教學](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

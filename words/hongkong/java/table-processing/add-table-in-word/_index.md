@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中新增表格
 
-
 Microsoft Word 是一款功能強大的文字處理工具，可讓使用者輕鬆建立和格式化文件。表格是 Word 文件的基本功能，使用戶能夠以結構化的方式組織和呈現資料。在本逐步教學中，我們將引導您完成使用 Aspose.Words for Java 函式庫在 Word 中新增表格的過程。 Aspose.Words 是一個強大的 Java API，提供各種文件處理功能，使其成為開發人員的絕佳選擇。讓我們開始本教學並探索如何在 Word 中有效地新增表格。
-
 
 ## 步驟 1：設定開發環境
 
@@ -114,13 +106,3 @@ doc.save("output.docx");
 ### Q5：Aspose.Words 多久更新一次？
 
 Aspose.Words 會定期更新和改進，以確保與最新版本的 Microsoft Word 和 Java 相容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

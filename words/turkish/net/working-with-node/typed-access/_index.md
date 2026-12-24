@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazılı Erişim
 
 ## giriiş
@@ -118,14 +112,3 @@ Kesinlikle! Typed Access, tüm boyutlardaki belgeleri etkin bir şekilde işleme
 
 ### Daha detaylı dokümanları nerede bulabilirim?
 Ayrıntılı dokümanlara erişebilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

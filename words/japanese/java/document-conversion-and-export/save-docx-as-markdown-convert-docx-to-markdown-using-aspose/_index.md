@@ -28,10 +28,6 @@ title: 'docx を markdown に保存: Aspose.Words を使って docx を markdown
 url: /ja/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown として保存 – 完全な Java ガイド
 
 Word ファイルを **save docx as markdown** したいが、空の段落を削除せずに処理できるライブラリが分からないことはありませんか？ あなたは一人ではありません。多くのドキュメントパイプラインでは、Word ファイルを Markdown に変換しつつ視覚的な余白を保持することが日々の課題です。幸い、数行の Java コードで **convert docx to markdown** を実行し、空行を保持し、Word を Markdown にエクスポートする単一のクリーンな操作が可能です。
@@ -210,8 +206,3 @@ java -cp "path/to/aspose-words.jar;." com.example.docx2md.DocxToMarkdown input.d
 
 - [Word から LaTeX をエクスポートする方法：DOCX を Markdown に変換して PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

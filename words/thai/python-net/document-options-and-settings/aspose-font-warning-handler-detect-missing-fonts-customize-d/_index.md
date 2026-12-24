@@ -28,10 +28,6 @@ title: ตัวจัดการคำเตือนฟอนต์ของ 
 url: /th/python/document-options-and-settings/aspose-font-warning-handler-detect-missing-fonts-customize-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Warning Handler – ตรวจจับฟอนต์ที่หายไป & ปรับแต่งการโหลดเอกสาร
 
 เคยสงสัยไหมว่าจะใช้ **Aspose Font Warning Handler** อย่างไรเพื่อ **ตรวจจับฟอนต์ที่หายไป** ก่อนที่มันจะทำให้รูปแบบเอกสารของคุณเสียหาย? ในบทแนะนำนี้เราจะสาธิตวิธี **ปรับแต่งการโหลดเอกสาร** ใน Aspose.Words ด้วยตัวจัดการคำเตือนแบบง่ายที่เขียนด้วย Python  
@@ -246,8 +242,3 @@ First page rendered to first_page.png
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Master Document Loading with Aspose.Words for Python](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

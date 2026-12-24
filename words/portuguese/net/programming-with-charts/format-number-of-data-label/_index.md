@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato Número de Rótulo de Dados em um Gráfico
 
 ## Introdução
@@ -140,15 +134,3 @@ Sim, você pode vincular rótulos de dados às células de origem, permitindo qu
 
 ### Onde posso encontrar documentação mais detalhada do Aspose.Words para .NET?
 Você pode encontrar documentação abrangente [aqui](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

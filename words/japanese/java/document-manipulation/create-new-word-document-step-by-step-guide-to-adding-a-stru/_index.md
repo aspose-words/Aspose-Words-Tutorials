@@ -42,10 +42,6 @@ title: 新規Word文書の作成 – 構造化タグ追加のステップバイ�
 url: /ja/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新しい Word ドキュメントの作成 – 構造化ドキュメントタグの追加
 
 ユーザー入力用のプレースホルダーがすでに組み込まれた **create new word document** を作成する方法を考えたことはありませんか？ あなただけではありません。多くの業務アプリでは、Word ファイルにコントロールが必要です—たとえば、ユーザーが入力するまで「Enter text here」と表示されるフォームフィールドのようなものです。  
@@ -211,8 +207,3 @@ Successfully created new word document with a control at: C:\YourProject\output.
 - [新しい Word ドキュメントの作成](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words を使用したテーブル付き Word ドキュメントの作成](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

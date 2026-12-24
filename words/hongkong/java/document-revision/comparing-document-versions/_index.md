@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 比較文件版本
 
 ## 介紹
@@ -27,7 +21,6 @@
 2. Aspose.Words for Java：下載 [最新版本在這裡](https://releases。aspose.com/words/java/).  
 3. 整合開發環境 (IDE)：使用您喜歡的任何 Java IDE，例如 IntelliJ IDEA 或 Eclipse。
 4. Aspose 許可證：您可以獲得 [臨時執照](https://purchase.aspose.com/temporary-license/) 了解全部功能，或透過免費試用進行探索。
-
 
 ## 導入包
 
@@ -56,7 +49,6 @@ import java.util.Date;
 
 2. 在 IDE 中開啟您的項目，並確保 Aspose.Words 庫已正確新增至類別路徑。
 
-
 ## 第 2 步：載入 Word 文檔
 
 要比較兩個 Word 文檔，您需要使用 `Document` 班級。
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`：此變數保存包含 Word 文件的資料夾的路徑。
 - `DocumentA.doc` 和 `DocumentB.doc`：將其替換為您的實際文件的名稱。
-
 
 ## 步驟3：比較文檔
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`：計算文件之間的修訂次數（差異）。
 - 根據計數，控制台將列印文件是否相同。
 
-
 ## 步驟5：儲存比較文檔（可選）
 
 如果您想保存與修訂版本相比較的文檔，您可以輕鬆地做到這一點。
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - 這 `save` 方法將變更寫入新文件，並保留修訂。
-
 
 ## 結論
 
@@ -129,14 +118,3 @@ docA.save(dataDir + "ComparedDocument.docx");
 
 ### 比較過程中格式差異會發生什麼情況？  
 根據您的設置，Aspose.Words 可以偵測格式變更並將其標記為修訂。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

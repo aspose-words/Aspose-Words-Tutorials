@@ -10,12 +10,6 @@ url: /th/java/document-loading-and-saving/saving-documents-as-text-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างไฟล์ข้อความธรรมดาด้วย Aspose.Words for Java
 
 ## แนะนำการบันทึกเอกสารเป็นไฟล์ข้อความใน Aspose.Words for Java
@@ -187,11 +181,3 @@ saveOptions.getListIndentation().setCharacter('\t');
 **อัปเดตล่าสุด:** 2025-12-24  
 **ทดสอบด้วย:** Aspose.Words for Java 24.12 (ล่าสุด)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

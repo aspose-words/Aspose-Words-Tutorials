@@ -24,10 +24,6 @@ title: Képek feltöltése a felhőbe Word Markdown formátumba konvertálásako
 url: /hu/net/programming-with-markdownsaveoptions/upload-images-to-cloud-when-converting-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek feltöltése a felhőbe Word‑ból Markdown‑ba konvertálás közben
 
 Volt már, hogy **képeket kell feltölteni a felhőbe**, miközben egy Word‑fájlt markdown‑ná alakítasz? Nem vagy egyedül – a fejlesztők folyamatosan egyensúlyoznak a dokumentumkonverzió és az eszközkezelés között, és mindkettőt egy sima folyamatban megvalósítani olyan, mintha egy mozgó célt próbálnál elkapni.  
@@ -242,8 +238,3 @@ A program futtatása `sample.docx`‑szel, amely két képet tartalmaz, a követ
   ![Image 1](https://myaccount.blob.core.windows.net/images/image001.png)
   ![Image 2
   ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

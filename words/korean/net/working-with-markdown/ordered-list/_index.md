@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 순서가 있는 목록
 
 ## 소개
@@ -103,14 +97,3 @@ Word 문서에서 순서 있는 목록을 프로그래밍 방식으로 만드는
 
 ### 목록 형식을 제거하려면 어떻게 해야 하나요?  
 다음을 호출하여 목록 형식을 제거할 수 있습니다. `ListFormat.RemoveNumbers()`이렇게 하면 목록 항목이 일반 문단으로 돌아갑니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

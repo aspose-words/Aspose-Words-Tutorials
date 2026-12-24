@@ -63,10 +63,6 @@ title: Jak uložit Word jako Markdown s LaTeX rovnicemi pomocí Aspose.Words pro
 url: /cs/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Word jako Markdown s rovnicemi LaTeX pomocí Aspose.Words pro Python
 
 Pokud potřebujete **uložit Word jako Markdown** a zachovat složité rovnice, tento průvodce vám přesně ukáže, jak na to. Nastavením `MarkdownSaveOptions` můžete také **exportovat rovnice Wordu do LaTeXu**, což vám poskytne čistý, přenosný soubor Markdown, který vykresluje matematiku správně v jakémkoli prohlížeči podporujícím LaTeX.
@@ -247,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit Word jako Markdown – Kompletní průvodce převodem DOCX na Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [Uložit Word jako markdown – Exportovat matematiku do LaTeXu s Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [Uložit docx jako markdown – Exportovat Word Math do LaTeXu s Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Come convertire markdown in docx con Java e Aspose.Words
 url: /it/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come convertire markdown in docx con Java e Aspose.Words
 
 Se hai bisogno di **convertire markdown in docx** in un'applicazione Java, questa guida ti accompagna passo passo attraverso l'intero processo. Imparerai come caricare un file Markdown, preservare la formattazione sottolineata e salvare il risultato come documento Word, il tutto con Aspose.Words per Java.
@@ -224,8 +220,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 - [Convertire docx in markdown – Esportare equazioni matematiche in LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Convertire file Docx in Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

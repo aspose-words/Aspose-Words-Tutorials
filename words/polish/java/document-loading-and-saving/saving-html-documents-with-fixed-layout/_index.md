@@ -10,12 +10,6 @@ url: /pl/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać HTML z układem stałym przy użyciu Aspose.Words dla Javy
 
 W tym samouczku odkryjesz **jak zapisać html** dokumenty z układem stałym, zachowując oryginalne formatowanie Worda. Niezależnie od tego, czy potrzebujesz **konwertować Word do HTML**, **eksportować Word HTML** do przeglądania w sieci, czy po prostu **zapisać dokument jako html** w celach archiwizacji, poniższe kroki przeprowadzą Cię przez cały proces przy użyciu Aspose.Words dla Javy.
@@ -114,11 +108,3 @@ Teraz wiesz **jak zapisać html** dokumenty z układem stałym przy użyciu Aspo
 **Ostatnia aktualizacja:** 2025-12-27  
 **Testowano z:** Aspose.Words for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

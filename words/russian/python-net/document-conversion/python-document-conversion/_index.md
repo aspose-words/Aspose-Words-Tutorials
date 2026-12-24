@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование документов Python — полное руководство
-
 
 ## Введение
 
@@ -256,14 +249,3 @@ Aspose.Words для Python совместим с версиями Python 2.7 и 
 ### Как обрабатывать большие документы Word во время конвертации?
 
 Aspose.Words for Python разработан для эффективной обработки больших документов Word. Разработчики могут оптимизировать использование памяти и производительность при обработке больших файлов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

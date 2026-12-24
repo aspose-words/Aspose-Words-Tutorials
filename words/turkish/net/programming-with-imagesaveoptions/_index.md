@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagesaveoptions ile Kelime İşleme
 
 Aspose.Words for .NET öğreticileri ImageSaveOptions ile Word İşleme konusunda Word belgelerinizdeki gelişmiş görüntü işleme özelliklerinde ustalaşmanıza yardımcı olacaktır. Bu adım adım öğreticiler, sıkıştırma, görüntü biçimini seçme, görüntü kalitesini ayarlama ve daha fazlası dahil olmak üzere görüntü kaydetme seçeneklerini kullanma konusunda size rehberlik edecektir. Belgeleri oluştururken veya dönüştürürken görüntü işlemeyi nasıl özelleştireceğinizi öğreneceksiniz ve bu da Word dosyalarınızın görüntülerin görünümü ve boyutu üzerinde size kesin bir kontrol sağlayacaktır.
@@ -31,13 +25,3 @@ Eğitimler ayrıca, Aspose.Words for .NET kullanarak bir Word belgesine resim ek
 | [Word Belgesinden PNG Izgara Oluşturma – Adım Adım Kılavuz](./create-png-grid-from-word-document-step-by-step-guide/) | Aspose.Words for .NET kullanarak bir Word belgesindeki sayfaları PNG ızgarasına dönüştürmeyi ve düzenlemeyi adım adım öğrenin. |
 | [Word'ü PNG'ye Dönüştürürken Çözünürlük Nasıl Ayarlanır – Tam Rehber](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Aspose.Words for .NET kullanarak Word belgelerini PNG'ye dönüştürürken çözünürlüğü nasıl ayarlayacağınızı adım adım öğrenin. |
 | [docx'yi png'ye Dönüştür – Tam Adım‑Adım Kılavuz](./convert-docx-to-png-complete-step-by-step-guide/) | Aspose.Words for .NET kullanarak bir docx belgesini PNG formatına dönüştürmek için tam adım adım rehber. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un documento Word con un'immagine mobile
 
 Questo esempio illustra come creare un documento Word utilizzando Aspose.Words per .NET e inserire un'immagine con un layout flottante. Il codice fornito inizializza un Document e un DocumentBuilder, inserisce un'immagine con dimensioni e posizionamento specificati e infine salva il documento. Questa guida è ideale per gli sviluppatori che desiderano migliorare le proprie capacità di generazione di documenti utilizzando Aspose.Words.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-floating-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 1. Installa Aspose.Words: aggiungi il pacchetto NuGet Aspose.Words al tuo progetto .NET. Puoi farlo eseguendo il seguente comando nella console di Gestione Pacchetti:
    ```
@@ -38,13 +26,3 @@ Questo esempio illustra come creare un documento Word utilizzando Aspose.Words p
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

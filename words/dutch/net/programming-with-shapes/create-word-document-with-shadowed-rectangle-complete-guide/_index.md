@@ -23,10 +23,6 @@ title: Maak een Word‑document met een schaduwrechthoek – Complete gids
 url: /nl/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Word-document met Schaduwrechthoek – Complete Gids
 
 Heb je ooit een **een Word-document maken** moeten die er net iets netter uitziet dan een eenvoudige tekstpagina? Misschien bouw je een rapporttemplate of een flyer en zou een eenvoudige rechthoek met een subtiele schaduw het gewenste effect geven. In deze tutorial lopen we precies dat stap voor stap door—hoe je een rechthoekvorm invoegt, de schaduw inschakelt en de kleur, vervaging en offsets aanpast—alles met C# en Aspose.Words.
@@ -163,8 +159,3 @@ Experimenteer met verschillende kleuren, vervagingsradii en offsets—misschien 
 - We hebben het bestand opgeslagen, klaar voor distributie.
 
 Nu heb je een solide basis om visuele flair toe te voegen aan elk Word‑automatiseringsproject. Heb je meer ideeën? Laat een reactie achter, en laten we het gesprek voortzetten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

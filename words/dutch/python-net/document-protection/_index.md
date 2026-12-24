@@ -7,10 +7,6 @@ weight: 14
 url: /nl/python-net/document-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentbeveiliging
 
 Documentbeveiliging is essentieel voor het beschermen van gevoelige informatie en het waarborgen van documentbeveiliging. Aspose.Words voor Python biedt uitgebreide tutorials over documentbeveiliging, waarmee ontwikkelaars robuuste beveiligingsmaatregelen kunnen implementeren en de toegang tot hun documenten kunnen beheren.
@@ -30,9 +26,3 @@ Door documentbeveiliging onder de knie te krijgen met Aspose.Words voor Python, 
 ## Documentbeveiliging met Python
 ### [Documentbeveiliging met Python - Een stapsgewijze handleiding](./document-security-python/)
 Beveilig uw gevoelige documenten met Aspose.Words voor Python! Versleutel, bescherm en beheer de toegang tot uw Word-bestanden programmatisch.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

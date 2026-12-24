@@ -36,10 +36,6 @@ title: C# ile bir Word belgesinde etiket adını ayarlama ve SDT ekleme
 url: /tr/java/document-manipulation/how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile bir Word belgesinde etiket adını ayarlama ve SDT ekleme
 
 Word dosyalarıyla çalışırken StructuredDocumentTag (SDT) için **etiket adını ayarlamanız** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. **İçerik kontrolü oluşturur**, etikete metin yazar ve **Word belgesini** uçtan uca **değiştirir** tam, çalıştırılabilir bir örnek göreceksiniz.
@@ -223,8 +219,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Aspose.Words for .NET'te Document Builder Kullanarak İçerik Ekleme](/words/english/net/add-content-using-document-builder/)
 - [Word Belgesi - İçerik Nasıl Kaldırılır](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

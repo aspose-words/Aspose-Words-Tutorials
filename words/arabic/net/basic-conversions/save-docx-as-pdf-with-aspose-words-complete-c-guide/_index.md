@@ -23,10 +23,6 @@ title: حفظ ملف docx كـ pdf باستخدام Aspose.Words –
 url: /ar/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ pdf – دليل C# كامل
 
 هل احتجت يومًا إلى **save docx as pdf** لكنك لم تكن متأكدًا أي مكتبة ستعطيك نتيجة نظيفة وسهلة الوصول؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يرغبون في **convert word to pdf** مع الحفاظ على الامتثال لمعايير PDF/UA.  
@@ -242,8 +238,3 @@ namespace DocxToPdfDemo
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا سهلة الوصول! 🚀
 
 ![save docx as pdf example](/images/save-docx-as-pdf.png){alt="حفظ docx كـ pdf باستخدام Aspose.Words"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

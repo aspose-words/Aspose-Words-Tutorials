@@ -49,10 +49,6 @@ title: Guardar Word como PDF con etiquetado de formas – Guía completa de Pyth
 url: /es/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Word como PDF con Etiquetado de Formas – Guía Completa en Python
 
 ¿Alguna vez te has preguntado cómo **guardar Word como PDF** manteniendo esas formas flotantes accesibles? No eres el único. En muchos entornos con estrictas normativas, un PDF simple no basta: los lectores de pantalla necesitan etiquetas adecuadas, especialmente para las formas que se superponen al texto.  
@@ -234,8 +230,3 @@ Acabamos de cubrir cómo **guardar Word como PDF** asegurando que las formas flo
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

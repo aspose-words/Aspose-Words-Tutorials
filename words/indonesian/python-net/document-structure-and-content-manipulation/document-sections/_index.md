@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Bagian dan Tata Letak Dokumen
 
 Dalam ranah manipulasi dokumen, Aspose.Words untuk Python merupakan alat yang ampuh untuk mengelola bagian dan tata letak dokumen dengan mudah. Tutorial ini akan memandu Anda melalui langkah-langkah penting dalam memanfaatkan API Python Aspose.Words untuk memanipulasi bagian dokumen, mengubah tata letak, dan menyempurnakan alur kerja pemrosesan dokumen Anda.
@@ -108,14 +102,3 @@ Anda dapat menggunakan `Shape` kelas untuk menambahkan gambar ke header atau foo
 
 ### Di mana saya dapat mengunduh versi terbaru Aspose.Words untuk Python?
 Anda dapat mengunduh versi terbaru Aspose.Words untuk Python dari [Aspose.Words merilis halaman](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

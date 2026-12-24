@@ -53,10 +53,6 @@ title: PDF/UA‑kompatibilis fájl létrehozása Wordből – Teljes export útm
 url: /hu/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/UA‑kompatibilis fájl létrehozása – Teljes export útmutató
 
 Valaha szükséged volt **PDF/UA‑kompatibilis fájl** létrehozására, de nem tudtad, mely beállításokat kell módosítani? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy Word dokumentumot *hozzáférhető* PDF‑vé alakít, különösen, ha a PDF/UA (Universal Accessibility) megfelelés kötelező.
@@ -269,15 +265,9 @@ További kérdéseid vannak a hozzáférhető PDF generálásával kapcsolatban?
 
 ![Diagram showing the flow from Word document to PDF/UA compliant file](/images/create-pdf-ua-compliant-file-diagram.png "create pdf/ua compliant file flow diagram")
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy a saját projektjeidben is mesteri szinten használhasd az API‑kat és felfedezd az alternatív megvalósítási megközelítéseket.
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF in C# – PDF Accessibility Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

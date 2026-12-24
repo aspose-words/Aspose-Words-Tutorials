@@ -45,10 +45,6 @@ title: Créer un document Word avec Python – Guide d'ajout d'ombre à une form
 url: /fr/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word avec Python – Guide d’ajout d’ombre à une forme
 
 Vous vous êtes déjà demandé comment **create Word document python** code qui non seulement insère une forme mais lui donne également une ombre élégante ? Vous n’êtes pas le seul. Dans de nombreux rapports, factures ou dépliants marketing, une ombre subtile peut donner l’impression qu’un rectangle se détache de la page, ajoutant de la profondeur sans graphiques supplémentaires.
@@ -209,8 +205,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

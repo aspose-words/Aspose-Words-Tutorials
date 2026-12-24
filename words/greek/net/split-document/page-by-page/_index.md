@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαίρεση εγγράφου Word ανά σελίδα
 
 ## Εισαγωγή
@@ -86,14 +80,3 @@ for (int page = 0; page < pageCount; page++)
 
 ### Μπορώ να αυτοματοποιήσω αυτήν τη διαδικασία για πολλά έγγραφα;
 Ναι, μπορείτε να δημιουργήσετε ένα σενάριο για να αυτοματοποιήσετε τη διαδικασία διαίρεσης για πολλά έγγραφα σε έναν κατάλογο.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hogyan állítsuk helyre a sérült docx-et, és konvertáljuk markdown f
 url: /hu/python/document-conversion/how-to-recover-corrupted-docx-and-convert-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk helyre a sérült docx fájlokat és konvertáljuk markdownra
 
 Ha **sérült docx** fájlokat kell helyreállítania, ez az útmutató megbízható módot mutat be az Aspose.Words for Python segítségével. Emellett megtanulja, hogyan **konvertálja a docx-et markdownra**, hogyan generáljon PDF-et beágyazott alakzatokkal, és hogyan finomhangolja az első alakzat megjelenését.
@@ -180,8 +176,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan állítsuk helyre a sérült docx fájlokat az Aspose.Words for Python használatával](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
 - [Hogyan konvertáljunk DOCX‑et PDF‑be Pythonban az Aspose.Words segítségével](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 - [Hogyan mentsünk Word‑et PDF‑ként és konvertáljunk DOCX‑et Markdownra](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: إنشاء مستند Word – كيفية إضافة شكل مستطيل 
 url: /ar/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word – كيفية إضافة شكل مستطيل وظل
 
 هل احتجت يوماً إلى **إنشاء مستند word** برمجياً وتساءلت من أين تبدأ؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يحاولون أول مرة إنشاء ملف .docx يحتوي على رسومات مخصصة. في هذا الدرس سنستعرض العملية بالكامل — كيفية إضافة شكل، وبشكل محدد **إضافة شكل مستطيل**، ومنحه **إضافة ظل إلى الشكل** بأناقة، وأخيراً **حفظ المستند كـ docx**.  
@@ -231,8 +227,3 @@ class Program
 هل لديك أسئلة حول أنواع أشكال أخرى أو تحتاج مساعدة في دمج هذا في خدمة ASP.NET Core؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة! 
 
 ![إنشاء مستند word مع شكل مستطيل وظل](placeholder-image.png "إنشاء مستند word مع شكل مستطيل وظل
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

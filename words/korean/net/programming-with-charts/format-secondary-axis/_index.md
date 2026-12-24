@@ -61,23 +61,11 @@ og_description: Word 선 차트에 보조 X축을 추가하고 사용자 지정 
 og_image_alt: Aspose.Words for .NET을 사용하여 Word 선 차트에 보조 X축을 추가하고 레이블을 천 단위로 표시하도록 서식 지정하는 방법을 안내합니다.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 선 차트에서 보조 X축을 서식 지정하고 표시 단위를 천 단위로 설정합니다.
 이 튜토리얼에서는 선 차트가 포함된 Word 문서를 만들고, 보조 X축을 추가한 뒤 해당 축을 천 단위로 표시하도록 구성하는 과정을 단계별로 안내합니다. 또한 보조 축 레이블에 사용자 지정 숫자 형식을 적용하는 방법을 배워 데이터 표시 방식을 정확히 제어할 수 있습니다. 단계별로 따라 하면 Word 보고서에서 다중 축 차트의 가독성을 높일 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: 아니요 – 형식 코드는 수정한 축(`secondaryGroup.AxisX.NumberForm
 
 **Q: `lineChart.Series.Clear();`로 데모 시리즈를 삭제하는 것을 잊으면 어떻게 되나요?**  
 A: 차트에 기본 데모 시리즈가 추가된 상태로 남아, 추가한 시리즈와 함께 표시되어 불필요한 선과 카테고리 불일치가 발생할 수 있습니다. 컬렉션을 비우면 의도한 데이터만 표시됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

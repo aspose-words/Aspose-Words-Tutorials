@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clona tabella completa
 
 ## Introduzione
@@ -133,14 +127,3 @@ Sì, dopo la clonazione è possibile modificare la formattazione della tabella c
 
 ### È possibile clonare tabelle da altri formati di documenti?
 Aspose.Words supporta vari formati, quindi è possibile clonare tabelle da formati come DOC, DOCX e RTF, a condizione che siano supportati da Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

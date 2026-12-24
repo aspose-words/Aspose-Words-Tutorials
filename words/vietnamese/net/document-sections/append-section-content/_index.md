@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm và thêm nội dung vào trước trong tài liệu Word
 
 Aspose.Words for .NET là một thư viện mạnh mẽ để tạo, thao tác và chuyển đổi tài liệu Word trong các ứng dụng .NET. Ví dụ này minh họa cách thêm và thêm nội dung từ phần này sang phần khác trong tài liệu Word. Bằng cách sử dụng các API đơn giản và trực quan, bạn có thể thao tác các phần, hợp nhất nội dung và thực hiện các tác vụ chỉnh sửa tài liệu nâng cao một cách liền mạch. Cho dù bạn đang xây dựng quy trình làm việc tự động hóa hay trình chỉnh sửa tài liệu tùy chỉnh, Aspose.Words đều đơn giản hóa quy trình phát triển của bạn.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 
 Để sử dụng Aspose.Words cho .NET, hãy làm theo các bước sau:  
@@ -51,16 +39,6 @@ Aspose.Words for .NET là một thư viện mạnh mẽ để tạo, thao tác v
      ```  
    - Để đánh giá hoặc thử nghiệm, bạn có thể yêu cầu [giấy phép tạm thời miễn phí](https://purchase.aspose.com/temporary-license/).  
 
-
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

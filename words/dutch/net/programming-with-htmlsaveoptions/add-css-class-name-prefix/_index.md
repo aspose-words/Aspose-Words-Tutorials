@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een CSS-klassenaamprefix toe
 
 ## Invoering
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Ten slotte slaan we het document op als een HTML-bestand met onze geconfigureerde opties.
 
-
 Geef het pad naar het HTML-uitvoerbestand op en sla het document op.
 
 ```csharp
@@ -135,14 +128,3 @@ Absoluut! Je kunt het document opslaan in een stream door het streamobject door 
 
 ### Hoe krijg ik ondersteuning als ik problemen ondervind?
 U kunt ondersteuning krijgen van de [Aspose-forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

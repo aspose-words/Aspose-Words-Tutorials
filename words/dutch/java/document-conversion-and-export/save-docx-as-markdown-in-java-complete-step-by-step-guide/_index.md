@@ -23,10 +23,6 @@ title: Docx opslaan als markdown in Java – Complete stapsgewijze handleiding
 url: /nl/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als markdown in Java – Complete Staps‑voor‑Staps Gids
 
 Wil je **docx opslaan als markdown** snel? In deze tutorial lopen we stap voor stap door het converteren van een Word‑bestand naar markdown in Java, met behoud van vergelijkingen en afbeeldingen. Of je nu een static‑site generator bouwt of gewoon een draagbare tekstversie van een rapport nodig hebt, je vindt het volledige proces—*van het laden van de DOCX tot het aanpassen van de afbeeldingsresolutie*—hier.
@@ -186,8 +182,3 @@ Je weet nu **hoe je docx opslaat als markdown** met Java, hoe je **word naar mar
 - Duik dieper in de andere markdown‑functies van Aspose.Words, zoals aangepaste kopniveaus (`mdOptions.setHeadingStyle(HeadingStyle.TITLE)`).  
 
 Heb je vragen over **docx naar markdown java** of over het renderen van **markdown met latex‑vergelijkingen**? Laat een reactie achter of open een issue in de repository. Veel programmeerplezier, en geniet van het omzetten van die Word‑documenten naar lichte markdown‑schatten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

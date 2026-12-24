@@ -51,10 +51,6 @@ title: 손상된 DOCX 복구 – Aspose를 사용한 워드 파일 열기 완전
 url: /ko/python/document-operations/recover-corrupted-docx-complete-guide-to-opening-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 DOCX 복구 – Aspose로 Word 파일 열기 완전 가이드
 
 손상된 DOCX 파일을 **recover corrupted DOCX** 하려고 시도했지만 오류 메시지에 부딪힌 적 있나요? 당신만 그런 것이 아닙니다. 파일이 네트워크 전송 중이거나 갑작스러운 전원 손실로 손상되었더라도, 올바른 방법만 알면 대부분의 내용을 추출할 수 있습니다. 이 튜토리얼에서는 **set recovery mode**, **open Word with recovery**, 그리고 문서가 로드된 후 **get page count aspose** 를 정확히 수행하는 방법을 보여드립니다.
@@ -246,8 +242,3 @@ Aspose.Words for Python을 사용해 **손상된 DOCX 파일을 복구**하는 �
 
 - [손상된 DOCX 복구 – Word 문서 열기 및 로드](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [손상된 DOCX 복구 및 Word를 Markdown으로 변환](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

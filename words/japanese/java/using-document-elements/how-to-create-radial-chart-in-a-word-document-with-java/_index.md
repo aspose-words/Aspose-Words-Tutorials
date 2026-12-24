@@ -32,10 +32,6 @@ title: JavaでWord文書にレーダーチャートを作成する方法
 url: /ja/java/using-document-elements/how-to-create-radial-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWord文書に放射状チャートを作成する方法
 
 Word文書に放射状チャートを作成する必要がある場合、このガイドでは正確な手順を示します。また、チャートのデータラベルの追加方法やシリーズデータの挿入方法も学び、プレゼンテーション用にチャートを準備できるようになります。
@@ -188,8 +184,3 @@ Microsoft Word で `output/RadialChart.docx` を開くと、*Quarterly Sales* �
 - [Aspose.Words for Java を使用した列チャートの作成方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [Java で Word 文書を作成 – 影効果付き長方形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [チャートのデータラベルのデフォルトオプションを設定する](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

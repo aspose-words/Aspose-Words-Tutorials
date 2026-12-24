@@ -20,10 +20,6 @@ title: 破損したDOCXの復元とWordのMarkdown変換
 url: /ja/python/document-conversion/recover-corrupted-docx-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損したDOCXの復元とWordからMarkdownへの変換
 
 破損したdocxファイルを**recover corrupted docx**しようとして苦労したことはありませんか？また、クリーンなMarkdownに変換できないかと考えたことはありませんか？あなたは一人ではありません。実際のパイプラインでは、壊れたWord文書が現れ、コンテンツを救出し、画像を埋め込み、さらには数式をLaTeXとしてエクスポートする必要があります—場合によってはPDF/UAバージョンも必要です。
@@ -202,8 +198,3 @@ Markdown は VS Code やブラウザ拡張で開き、埋め込まれた画像
 次のステップとして、Markdown の代わりに `HtmlSaveOptions` を使用して HTML を生成したり、`PdfSaveOptions` のフラグで暗号化やデジタル署名を追加したりしてみてください。同じリカバリーモードは `.dotx` や `.rtf` ファイルでも機能するため、ドキュメント修復ツールボックスの対象を広げることができます。
 
 カスタムのリソース保存コールバックで SVG を扱う方法など、独自のアイデアがあればぜひコメントで共有してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

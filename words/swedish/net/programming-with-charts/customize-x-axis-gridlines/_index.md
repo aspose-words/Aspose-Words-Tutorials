@@ -59,23 +59,11 @@ og_description: Aktivera och färg‑anpassa den primära X‑axelns rutnätslin
 og_image_alt: Guide som visar ett Word‑dokument med ett stapeldiagram där den primära X‑axelns huvudrutnätslinjer är markerade i en anpassad färg med Aspose.Words för .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa X‑axelns rutnätslinjer i ett stapeldiagram med Aspose.Words för .NET
 I den här handledningen kommer du att lära dig hur du skapar ett Word‑dokument, infogar ett stapeldiagram, ersätter dess standarddata och sedan aktiverar huvudrutnätslinjerna på den primära X‑axeln. Du får också se hur du ändrar rutnätslinjernas färg så att den matchar din design. Följ den steg‑för‑steg‑kod som ger exakt kontroll över X‑axelns rutnätslinjers synlighet och formatering.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -115,12 +103,3 @@ A: Använd `horizontalAxis.Format.Stroke.Weight` och tilldela ett dubbelvärde (
 
 **Q: Kan jag ändra streckmönstret för X‑axelns huvudrutnätslinjer?**  
 A: Ja, sätt `horizontalAxis.Format.Stroke.DashStyle` till ett `DashStyle`‑enum‑värde, till exempel `DashStyle.Dash` eller `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

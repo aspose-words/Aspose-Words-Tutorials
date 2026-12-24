@@ -57,10 +57,6 @@ title: Aspose.Words를 사용하여 Word 문서에 ActiveX 버튼 추가하는 �
 url: /ko/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word 문서에 ActiveX 버튼 추가하는 방법
 
 생성된 Word 파일에 **ActiveX** 컨트롤을 **추가하는 방법**이 필요하다면, 이 가이드는 정확한 단계를 보여줍니다. **ActiveX 버튼 삽입**을 프로그래밍 방식으로 수행하는 방법을 배우게 되며, **빈 Word 문서 만들기**부터 Microsoft Word에서 열 수 있는 파일 저장까지 다룹니다.
@@ -212,7 +208,6 @@ cmdBtn.Top = 200;    // points from the top margin
 
 Happy coding!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있도록 돕습니다.
@@ -220,8 +215,3 @@ Happy coding!
 - [Aspose.Words를 사용하여 머리글 및 바닥글이 있는 Word 문서 만들기](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Aspose.Words for .NET을 사용하여 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words를 사용하여 표가 포함된 Word 문서 만들기](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

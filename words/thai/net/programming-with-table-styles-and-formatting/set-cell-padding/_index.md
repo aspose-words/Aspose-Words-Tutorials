@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าการเติมเซลล์
 
 ## การแนะนำ
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.SetCellPadding.docx");
 
 ### ฉันสามารถตั้งค่าการเติมเซลล์โดยใช้ Microsoft Word ได้หรือไม่
 ใช่ คุณสามารถตั้งค่าการเติมช่องว่างเซลล์ใน Microsoft Word ได้ แต่การใช้ Aspose.Words สำหรับ .NET จะทำให้สามารถจัดการเอกสารโดยอัตโนมัติและตั้งโปรแกรมได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

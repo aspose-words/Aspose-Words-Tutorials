@@ -39,10 +39,6 @@ title: Hogyan lehet helyreállítani a sérült docx fájlokat az Aspose.Words f
 url: /hu/python/document-operations/how-to-recover-corrupted-docx-files-with-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk helyre a sérült docx fájlokat az Aspose.Words for Python segítségével
 
 Ha **sérült docx** fájlokat kell **helyreállítani**, az Aspose.Words for Python egyszerű megoldást kínál. Ez a bemutató megmutatja, hogyan **engedélyezzük a helyreállítási módot**, töltsük be a sérült dokumentumot, és hogyan **ellenőrizzük az oldalszámot**, hogy megerősítsük a **word dokumentum helyreállítása** művelet sikerét.
@@ -207,7 +203,6 @@ Ezek a kiegészítések mind ugyanazt a `Document` objektumot használják, amel
 
 *Megtanultad, hogyan helyreállíts egy sérült DOCX fájlt, hogyan engedélyezd a helyreállítási módot, és hogyan ellenőrizd a sikerességet az oldalszám lekérdezésével. Alkalmazd ezeket a mintákat, hogy dokumentumfeldolgozó szolgáltatásaid ellenállóak és felhasználóbarátok legyenek.*
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -215,8 +210,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [How to recover docx – Enable Recovery Mode & Read Warnings](/words/english/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Pemformatan Baris
 
 ## Perkenalan
@@ -121,14 +115,3 @@ Ya, Anda dapat mengatur ketinggian tetap dengan menggunakan `HeightRule` propert
 
 ### Apakah mungkin untuk menerapkan format yang berbeda pada bagian yang berbeda dalam dokumen?
 Tentu saja! Aspose.Words untuk .NET menyediakan dukungan yang luas untuk memformat bagian, paragraf, dan elemen individual dalam sebuah dokumen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

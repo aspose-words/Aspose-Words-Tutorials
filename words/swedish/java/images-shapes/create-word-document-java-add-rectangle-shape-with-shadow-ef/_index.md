@@ -22,10 +22,6 @@ title: Skapa Word-dokument i Java – Lägg till rektangel med skuggeffekt
 url: /sv/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument Java – Lägg till rektangelform med skuggeffekt
 
 Har du någonsin behövt **create word document java** och få det att se lite mer polerat ut? Kanske bygger du en rapportgenerator och en enkel sida räcker inte. De goda nyheterna? Med Aspose.Words for Java kan du lägga till en rektangelform i ett dokument, ge den en färgklick och till och med kasta en subtil skugga på den – allt på några få rader.
@@ -203,8 +199,3 @@ Du har nu ett gediget, end‑to‑end‑recept för **create word document java*
 Vad blir nästa steg? Prova att stapla flera former, experimentera med `ShadowStyle.ETCHED` för en annan visuell känsla, eller kombinera detta med tabellgenerering för att bygga fullt utvecklade rapporter. Möjligheterna är bara begränsade av din fantasi (och kanske Aspose‑licenstypen).
 
 Om du stött på några problem eller har idéer för vidare förbättringar, lämna en kommentar nedan. Lycka till med kodandet, och njut av att göra dina Word‑dokument lite mindre tråkiga!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

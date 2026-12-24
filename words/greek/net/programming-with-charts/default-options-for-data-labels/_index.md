@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός προεπιλεγμένων επιλογών για ετικέτες δεδομένων σε ένα γράφημα
 
 ## Εισαγωγή
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## Βήμα 1: Δημιουργία νέου εγγράφου
-
 
 Η διαδρομή ξεκινά με τη δημιουργία ενός νέου εγγράφου και την αρχικοποίηση ενός `DocumentBuilder`Το `DocumentBuilder` Η κλάση παρέχει ένα σύνολο μεθόδων για τον εύκολο χειρισμό του περιεχομένου του εγγράφου.
 
@@ -150,16 +143,3 @@ doc.Save(dataDir + "WorkingWithCharts.DefaultOptionsForDataLabels.docx");
 
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Words;
 Μπορείτε να αγοράσετε μια άδεια χρήσης από το [Κατάστημα Aspose](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: 'Belgeyi resim olarak kaydet: DOCX''i Python''da PNG''ye dönüştür'
 url: /tr/python/document-conversion/save-document-as-image-convert-docx-to-png-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi resim olarak kaydet: Python’da DOCX’i PNG’ye dönüştürme
 
 Eğer **belgeyi resim olarak kaydet**mek ve çok sayfalı bir Word dosyası için tek bir önizleme oluşturmak istiyorsanız, bu kılavuz Aspose.Words for Python ile bunu nasıl yapacağınızı gösterir. Ayrıca **DOCX’i PNG’ye dönüştür**meyi tek bir adımda öğrenmiş olacaksınız.
@@ -210,8 +206,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Python'da Aspose.Words API kullanarak RTF Görüntü İşlemeyi Optimize Et: WMF Olarak Kaydet ve Uyumluluğu Sağlayın](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
 - [Python’da Aspose.Words ile DOCX’i Sabit‑Form XAML’e Dönüştürme: Kapsamlı Rehber](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [Aspose.Words ile Word Belgesine Satır İçi Resim Ekleme](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

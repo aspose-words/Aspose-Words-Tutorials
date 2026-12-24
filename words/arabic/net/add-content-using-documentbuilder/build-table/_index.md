@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول في مستند Word
 
 ## مقدمة
@@ -143,14 +137,3 @@ Aspose.Words for .NET هي مكتبة فعّالة للتعامل مع مستن�
 
 ### أين يمكنني الحصول على المساعدة إذا واجهت مشاكل؟
 إذا كنت بحاجة إلى الدعم، تحقق من [منتدى Aspose.Words](https://forum.aspose.com/c/words/8) حيث يمكنك طرح الأسئلة والحصول على المساعدة من المجتمع ومطوري Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

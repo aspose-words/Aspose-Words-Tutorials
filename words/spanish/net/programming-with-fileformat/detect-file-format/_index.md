@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detectar el formato de archivo del documento
 
 ## Introducción
@@ -180,15 +174,3 @@ Puede obtener una licencia temporal de la [Compra de Aspose](https://purchase.as
 
 ### ¿Dónde puedo encontrar la documentación de Aspose.Words?
 La documentación de Aspose.Words se puede encontrar [aquí](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

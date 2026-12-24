@@ -24,10 +24,6 @@ title: Tạo PDF Truy cập được – Hướng dẫn từng bước cho nhà 
 url: /vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Truy cập – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo PDF truy cập** mà không phải dành hàng giờ đọc các thông số kỹ thuật? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần **làm cho PDF truy cập** cho người dùng trình đọc màn hình, nhưng các API thường giống như mê cung.  
@@ -223,8 +219,3 @@ Từ đây bạn có thể khám phá:
 Hãy thử, phá vỡ một vài PDF, và xem bạn có thể nhanh chóng đưa chúng qua kiểm tra PDF/UA như thế nào. Nếu gặp khó khăn, các thông báo lỗi từ `PdfValidator` thường rất rõ ràng—chỉ cần làm theo hướng dẫn và bạn sẽ trở lại trên đường đúng.
 
 **Sẵn sàng nâng cấp quy trình tài liệu của mình?** Để lại bình luận với trường hợp sử dụng của bạn, hoặc chia sẻ đoạn mã của một PDF khó khăn mà bạn đang cố làm truy cập. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

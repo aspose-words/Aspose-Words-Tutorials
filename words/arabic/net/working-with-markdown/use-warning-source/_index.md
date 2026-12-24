@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدم مصدر التحذير
 
 ## مقدمة
@@ -114,14 +108,3 @@ Aspose.Words for .NET هي مكتبة للعمل مع مستندات Word برم
 
 ### كيف يمكنني حفظ مستند بتنسيقات مختلفة باستخدام Aspose.Words؟
 يمكنك حفظ مستند بتنسيقات مختلفة (مثل DOCX وPDF وMarkdown) باستخدام `Save` طريقة `Document` الفئة، مع تحديد التنسيق المطلوب كمعلمة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

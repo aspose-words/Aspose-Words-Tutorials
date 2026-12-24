@@ -24,10 +24,6 @@ title: Учебник по преобразованию docx в pdf – Конв
 url: /ru/net/basic-conversions/docx-to-pdf-tutorial-convert-word-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по преобразованию docx в pdf – Конвертация Word в PDF на C#
 
 Когда‑нибудь вам нужен был **docx to pdf tutorial**, который действительно работает с первой попытки? Возможно, вы создаёте сервис автоматизации документов, или просто хотите позволить пользователям скачать PDF‑версию контракта, не покидая ваше приложение .NET. В любом случае решение довольно простое: вы можете **convert word to pdf** одним вызовом Aspose.Words.LowCode.  
@@ -224,8 +220,3 @@ foreach (var docxFile in Directory.GetFiles(baseFolder, "*.docx"))
 Что дальше? Попробуйте настроить внешний вид PDF, добавить защиту паролем или интегрировать конверсию в ASP.NET Core API, чтобы пользователи могли загружать DOCX‑файлы и получать PDF‑файлы «на лету». Возможности практически безграничны, и теперь у вас есть ключевой элемент в руках.
 
 Happy coding, and may your PDFs always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une forme de groupe dans un document Word à l'aide d'Aspose.Words
 
 Ce tutoriel explique comment créer et gérer des formes de groupe dans des documents Word avec Aspose.Words pour .NET. Grâce à cette puissante bibliothèque, vous pouvez facilement combiner plusieurs formes, comme une bordure d'accentuation et un bouton d'action, en une seule forme de groupe. Ce guide couvre chaque étape, de l'initialisation du document à l'ajout de formes, en passant par la personnalisation des dimensions et l'insertion de la forme de groupe dans votre fichier Word. Enfin, l'exemple enregistre le document et montre comment intégrer facilement des formes dynamiques dans des documents Word pour un résultat visuel attrayant.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/add-group-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 
 1. Téléchargez Aspose.Words pour .NET :  
@@ -41,12 +29,3 @@ Ce tutoriel explique comment créer et gérer des formes de groupe dans des docu
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

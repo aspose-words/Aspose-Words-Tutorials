@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj formatowanie wierszy w dokumentach Word za pomocą Aspose.Words
 
 Aspose.Words dla .NET oferuje potężne narzędzia do tworzenia i modyfikowania dokumentów Word programowo. W tym przykładzie pokazujemy, jak stosować formatowanie wierszy w dokumencie Word za pomocą Aspose.Words. Nauczysz się ustawiać wysokości wierszy, konfigurować wypełnienia i stosować precyzyjne formatowanie, aby tworzyć dobrze ustrukturyzowane tabele. Ten przewodnik krok po kroku zawiera fragmenty kodu i instrukcje, które pomogą Ci szybko wdrożyć te funkcje w aplikacjach .NET.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 Aby użyć Aspose.Words dla .NET w swoim projekcie, wykonaj następujące kroki:  
 
@@ -53,12 +40,3 @@ Aby użyć Aspose.Words dla .NET w swoim projekcie, wykonaj następujące kroki:
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

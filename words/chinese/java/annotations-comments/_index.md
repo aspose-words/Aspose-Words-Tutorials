@@ -49,10 +49,6 @@ url: /zh/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中删除 Word 注释并管理标注
 
 在现代以文档为中心的应用程序中，**delete word comments** 是 Java 开发者的常见需求。无论您是构建协作审阅工具、自动化反馈引擎，还是仅需以编程方式整理 Word 文件，掌握注释和标注的处理可节省时间并降低错误。本教程将使用强大的 Aspose.Words for Java 库，逐步讲解关键技术——添加标注、插入注释、移除标注、删除 word comments、以及将注释标记为已完成。
@@ -213,11 +209,3 @@ A: 分批处理注释，避免重复加载整个文档，并及时释放对象�
 - [如何使用 Aspose.Words 添加 Java 注释](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [如何使用 Aspose.Words Java 加载 Word 文档：综合指南](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [使用 Aspose Words 将 Word 保存为 PDF 的分步 Java 指南](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

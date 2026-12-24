@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controllo del contenuto del tipo di casella di controllo
 
 ## Introduzione
@@ -108,15 +102,3 @@ Sì, puoi scaricare una versione di prova gratuita da [Sito web di Aspose](https
 
 ### Dove posso ottenere supporto se riscontro problemi?
 Puoi visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/words/8) per assistenza.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

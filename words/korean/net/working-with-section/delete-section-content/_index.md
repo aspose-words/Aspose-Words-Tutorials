@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 섹션 콘텐츠 삭제
 
 ## 소개
@@ -122,14 +116,3 @@ foreach (Section section in doc.Sections)
 ### Aspose.Words for .NET을 무료로 사용해 볼 수 있나요?
 
 네, 무료 체험판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

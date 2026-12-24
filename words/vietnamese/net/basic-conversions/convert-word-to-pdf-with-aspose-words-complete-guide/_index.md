@@ -24,10 +24,6 @@ title: Chuyển đổi Word sang PDF với Aspose.Words – Hướng dẫn đầ
 url: /vi/net/basic-conversions/convert-word-to-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang PDF với Aspose.Words – Hướng dẫn toàn diện
 
 Bạn đã bao giờ tự hỏi cách **chuyển đổi Word sang PDF** mà không cần dùng các công cụ web của bên thứ ba chưa? Có thể bạn đang xây dựng một engine báo cáo tự động và cần một cách đáng tin cậy để *save word as pdf* ngay trong quá trình chạy. Tin tốt là Aspose.Words làm cho toàn bộ quá trình trở nên đơn giản, và bạn thậm chí có thể tạo ra một tệp **PDF/UA‑2** tuân thủ – hoàn hảo cho các yêu cầu về khả năng truy cập.
@@ -242,8 +238,3 @@ class Program
 
 **Kết quả mong đợi:**  
 Một tệp có tên `output.pdf` sẽ xuất hiện trong `C:\MyFiles`. Mở nó bằng Adobe Acrobat sẽ hiển thị “PDF/A‑2b, PDF/UA‑1” trong bảng tuân thủ, xác nhận rằng bạn đã thành công *convert word to pdf*.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Menyisipkan bentuk persegi panjang di Word dengan C# – panduan lengkap
 url: /id/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyisipkan bentuk persegi panjang di Word dengan C# – panduan lengkap
 
 Jika Anda perlu **menyisipkan bentuk persegi panjang** dalam dokumen Word menggunakan C#, panduan ini menunjukkan langkah‑langkah tepatnya. Anda juga akan belajar **cara menyembunyikan bentuk** agar tidak muncul di file akhir, yang menjawab pertanyaan umum **menyembunyikan bentuk di Word** dan memperlihatkan cara **membuat bentuk tersembunyi** secara programatik.
@@ -220,8 +216,3 @@ Jangan ragu bereksperimen dengan dimensi, warna, dan pengaturan visibilitas yang
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Buat bentuk persegi panjang di Word dengan Aspose.Words – Panduan langkah‑per‑langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

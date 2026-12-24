@@ -50,10 +50,6 @@ title: 두 개의 Word 문서를 비교하고 변경 사항을 감지하는 방�
 url: /ko/net/compare-documents/how-to-compare-two-word-documents-and-detect-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 두 개의 Word 문서를 비교하고 변경 사항을 감지하는 방법
 
 프로그램matically 두 개의 Word 문서를 **compare two Word documents** 해야 한다면, 이 가이드는 C#에서 완전한 솔루션을 보여줍니다. **compare docx files**, **detect changes in Word**, 그리고 차이를 강조하는 새 파일로 **save comparison result** 하는 방법을 배웁니다. 수정 사항을 추적하거나 문서 검토 워크플로를 구축하든, 아래 단계가 필요한 모든 것을 다룹니다.
@@ -239,8 +235,3 @@ Comparison complete. Result saved to: C:\Docs\ComparisonResult.docx
 - [Compare Options In Word Document](/words/english/net/compare-documents/compare-options/)
 - [Compare For Equal In Word Document](/words/english/net/compare-documents/compare-for-equal/)
 - [How to Load Word Documents Using Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

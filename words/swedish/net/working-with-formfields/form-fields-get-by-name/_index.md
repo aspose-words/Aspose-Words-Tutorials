@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formulärfält Hämta efter namn
 
 ## Introduktion
@@ -136,14 +130,3 @@ Du kan besöka [Aspose supportforum](https://forum.aspose.com/c/words/8) för hj
 ### Var kan jag hitta mer dokumentation om Aspose.Words för .NET?
 
 Detaljerad dokumentation finns tillgänglig [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

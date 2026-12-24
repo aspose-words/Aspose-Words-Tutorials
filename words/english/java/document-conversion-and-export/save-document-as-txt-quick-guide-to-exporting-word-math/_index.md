@@ -22,10 +22,6 @@ title: Save Document as TXT – Quick Guide to Exporting Word Math
 url: /java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as TXT – Quick Guide to Exporting Word Math
 
 Ever needed to **save document as txt** but weren’t sure how to keep the math equations intact? You’re not alone. Many developers hit a wall when they try to turn a rich Word file into plain text, especially when those files contain Office Math.  
@@ -223,8 +219,3 @@ If you’re ready to go deeper, try swapping `OfficeMathExportMode.TXT` for `MAT
 * **How to save txt** with custom line‑ending conventions for Windows vs. Unix.  
 
 Feel free to drop a comment if you hit a snag, or share your own tips for handling tricky equations. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

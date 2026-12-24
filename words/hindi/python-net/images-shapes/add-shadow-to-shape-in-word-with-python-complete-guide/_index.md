@@ -54,10 +54,6 @@ title: Python के साथ Word में आकृति में छा�
 url: /hi/python/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Shadow to Shape in Word with Python – Complete Guide
 
 क्या आपको कभी **Word दस्तावेज़ में shape पर shadow जोड़ने** की ज़रूरत पड़ी लेकिन शुरुआत नहीं पता थी? इस ट्यूटोरियल में हम आपको Aspose.Words for Python लाइब्रेरी का उपयोग करके **Word फ़ाइलों में shadow effect लागू करने** का व्यावहारिक तरीका दिखाएंगे।  
@@ -252,8 +248,3 @@ shape.shadow_type = aw.ShadowType.OUTER
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

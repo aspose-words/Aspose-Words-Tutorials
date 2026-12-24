@@ -23,10 +23,6 @@ title: Convertir docx a txt – Guía completa para guardar Word como texto plan
 url: /es/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir docx a txt – Guía completa para guardar Word como texto plano
 
 ¿Alguna vez necesitaste **convertir docx a txt** pero no sabías cómo mantener intactas las ecuaciones matemáticas? No eres el único. Muchos desarrolladores se topan con un obstáculo cuando descubren que una exportación simple a texto elimina Office Math, dejando sus documentos científicos inutilizables.  
@@ -250,8 +246,3 @@ Hemos cubierto todo lo necesario para **convertir docx a txt** con Aspose.Words,
 ![Diagrama que muestra el flujo de conversión de DOCX → Aspose.Words → Archivo TXT mejorado con LaTeX](convert-docx-to-txt-flow.png "diagrama de flujo de convertir docx a txt")
 
 *No dudes en dejar un comentario si encuentras algún obstáculo, o compartir cómo extendiste el script para tus propios proyectos. ¡Feliz codificación!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

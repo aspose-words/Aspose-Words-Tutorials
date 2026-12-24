@@ -51,10 +51,6 @@ title: Jak podpisać plik docx w Javie – przewodnik krok po kroku
 url: /pl/java/document-security/how-to-sign-docx-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podpisać plik docx w Javie – przewodnik krok po kroku
 
 Jeśli potrzebujesz **jak podpisać docx** pliki z aplikacji Java, ten przewodnik przeprowadzi Cię przez cały proces. Nauczysz się programowo podpisywać dokumenty Word przy użyciu certyfikatu PFX oraz poziomu podpisu XAdES EPES.
@@ -214,8 +210,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zarządzanie podpisami cyfrowymi Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Jak tworzyć edytowalne zakresy w dokumentach tylko do odczytu przy użyciu Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Jak wczytać dokumenty Word przy użyciu Aspose.Words Java: Kompletny przewodnik](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

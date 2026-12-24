@@ -35,10 +35,6 @@ title: Cómo insertar un botón ActiveX en Word – Establecer el texto del bot�
 url: /es/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo insertar un botón ActiveX en Word – Establecer el texto del botón
 
 ¿Alguna vez te has preguntado **cómo insertar controles ActiveX** en un archivo Word sin abrir la interfaz de usuario? No eres el único. En muchas aplicaciones empresariales necesitas un botón clicable que ejecute una macro, y hacerlo programáticamente ahorra horas. Esta guía te muestra exactamente **cómo insertar un CommandButton ActiveX** usando Aspose.Words for Java, y—sí—cómo **establecer el texto del botón** para que el usuario sepa qué pulsar.
@@ -225,8 +221,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

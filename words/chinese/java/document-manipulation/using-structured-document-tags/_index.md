@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用结构化文档标签（SDT）
-
 
 ## Aspose.Words for Java 中结构化文档标签（SDT）的使用简介
 
@@ -248,14 +241,3 @@ Aspose.Words for Java 中的结构化文档标签 (SDT) 提供了一种灵活的
 ### SDT 中的重复部分是什么？
 
 SDT 中的重复部分允许您创建包含动态数据的表，其中可以根据映射的 XML 数据重复行。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

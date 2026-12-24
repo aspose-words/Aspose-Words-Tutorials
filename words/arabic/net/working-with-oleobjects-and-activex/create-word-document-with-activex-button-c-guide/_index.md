@@ -65,10 +65,6 @@ title: إنشاء مستند Word مع زر ActiveX – دليل C#
 url: /ar/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word مع زر ActiveX – دليل C# كامل
 
 هل تساءلت يومًا كيف **إنشاء مستند Word** يحتوي على زر ActiveX فعال؟ ربما تقوم بأتمتة تقرير وتحتاج إلى عنصر تحكم “Approve” قابل للنقر داخل الملف. في هذا الدرس سنستعرض ذلك بالضبط—باستخدام Aspose.Words for .NET لإضافة زر أمر ActiveX، ضبط حجمه، وإدراجه حيث تحتاجه.  
@@ -257,8 +253,3 @@ class Program
 - [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إدراج صورة مدمجة في مستند Word باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

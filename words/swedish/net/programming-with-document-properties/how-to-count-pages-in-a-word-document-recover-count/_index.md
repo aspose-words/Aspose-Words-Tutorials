@@ -21,10 +21,6 @@ title: Hur man räknar sidor i ett Word‑dokument – Återställ och räkna
 url: /sv/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räknar sidor i ett Word‑dokument – Återställ & Räkna
 
 Har du någonsin funderat **hur man räknar sidor** i en Word‑fil som vägrar att öppnas? Kanske är dokumentet korrupt, eller så behöver du bara sidantalet utan att starta Microsoft Word. Du är inte ensam – utvecklare stöter ständigt på detta problem när de bygger rapporteringsmotorer eller migrationsverktyg.  
@@ -240,8 +236,3 @@ Den tydliga återkopplingen är exakt varför vi betonade strikt återställning
 ---
 
 ## Sammanfattning
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

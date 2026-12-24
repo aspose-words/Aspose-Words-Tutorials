@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη τύπου προστασίας σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -93,14 +87,3 @@ Console.WriteLine("The protection type of the document is: " + protectionType);
 
 ### Είναι το Aspose.Words συμβατό με το .NET Core;
 Ναι, το Aspose.Words είναι συμβατό τόσο με το .NET Framework όσο και με το .NET Core.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

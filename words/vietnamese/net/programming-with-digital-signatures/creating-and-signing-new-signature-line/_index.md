@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và ký dòng chữ ký mới
 
 ## Giới thiệu
@@ -123,14 +117,3 @@ Bạn sẽ cần phải xin chứng chỉ số từ một cơ quan cấp chứng
 
 ### Làm thế nào để xác minh chữ ký số trong tài liệu?
 Bạn có thể mở tài liệu đã ký trong Word và đi tới chi tiết chữ ký để xác minh tính xác thực và toàn vẹn của chữ ký.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

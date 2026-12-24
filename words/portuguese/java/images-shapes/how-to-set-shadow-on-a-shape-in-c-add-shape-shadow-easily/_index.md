@@ -24,10 +24,6 @@ title: Como definir sombra em uma forma no C# – Adicione sombra à forma facil
 url: /pt/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Definir Sombra em uma Forma em C# – Adicione Sombra à Forma Facilmente
 
 Já se perguntou **como definir sombra** em uma forma sem vasculhar intermináveis documentos de API? Você não está sozinho. Muitos desenvolvedores esbarram em um obstáculo quando precisam de uma sombra sutil para fazer um diagrama se destacar, mas não encontram um exemplo claro que mostre *o que* fazer e *por que* funciona.  
@@ -261,8 +257,3 @@ Acabamos de cobrir **como definir sombra** em uma forma usando C#. Seguindo as o
 Pronto para o próximo desafio? Experimente combinar esta técnica com **rotação de forma**, ou gere um relatório completo onde cada gráfico recebe sua própria sombra personalizada. As possibilidades são infinitas, e o código que você acabou de aprender é um trampolim perfeito.
 
 Se este guia foi útil, sinta‑se à vontade para dar uma estrela ao repositório, deixar um comentário ou compartilhar suas próprias dicas de ajuste de sombra abaixo. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

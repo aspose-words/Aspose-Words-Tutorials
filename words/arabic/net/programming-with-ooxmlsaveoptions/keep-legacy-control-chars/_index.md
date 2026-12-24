@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الاحتفاظ بأحرف التحكم القديمة
 
 ## مقدمة
@@ -108,15 +102,3 @@ using Aspose.Words.Saving;
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Words لـ .NET؟
 
 يمكنك العثور على وثائق مفصلة [هنا](https://reference.aspose.com/words/net/).
- 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

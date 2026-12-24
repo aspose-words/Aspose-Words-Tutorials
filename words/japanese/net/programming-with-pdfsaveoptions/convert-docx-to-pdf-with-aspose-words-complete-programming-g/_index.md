@@ -27,10 +27,6 @@ title: Aspose.WordsでDOCXをPDFに変換 – 完全プログラミングガイ�
 url: /ja/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-with-aspose-words-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用した DOCX から PDF への変換 – 完全プログラミングガイド
 
 レイアウトが乱れることなく **DOCX を PDF に変換** できる方法を考えたことはありませんか？ あなただけではありません。多くの開発者が **Word を PDF として保存** しようとしたときに、特に浮動画像が含まれる場合、結果が元の文書と全く違ってしまう壁にぶつかります。  
@@ -207,8 +203,3 @@ PDF saved successfully to: YOUR_DIRECTORY/FloatingShapes.pdf
 - [Aspose.Words for Java を使用した Word から PDF への変換方法](/words/english/java/document-converting/using-document-converting/)
 - [Aspose.Words で docx を pdf に保存 – 完全 C# ガイド](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Word から LaTeX をエクスポートする方法：DOCX を Markdown に変換し PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

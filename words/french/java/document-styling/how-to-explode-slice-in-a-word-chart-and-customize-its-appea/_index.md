@@ -35,10 +35,6 @@ title: Comment détacher une part dans un graphique Word et personnaliser son ap
 url: /fr/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exploser une tranche dans un graphique Word et personnaliser son apparence
 
 Si vous avez besoin de **how to explode slice** dans un graphique Word, ce guide vous montre exactement comment faire. Que vous prépariez une présentation de vente ou un rapport financier, exploser une tranche de diagramme circulaire ou ajuster le trou d’un graphique en anneau peut faire ressortir les données les plus importantes. Dans les sections suivantes, vous apprendrez également comment **modify chart in Word**, **explode pie chart slice**, **change doughnut chart size**, et **customize pie chart word** documents en utilisant Aspose.Words for Java.
@@ -221,8 +217,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un graphique en colonnes avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Masquer l’axe du graphique dans un document Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Insérer un graphique à bulles dans un document Word](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

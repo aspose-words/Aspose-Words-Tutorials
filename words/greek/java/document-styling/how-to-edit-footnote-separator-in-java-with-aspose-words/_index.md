@@ -52,10 +52,6 @@ title: Πώς να επεξεργαστείτε το διαχωριστικό υ
 url: /el/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επεξεργαστείτε το διαχωριστικό υποσημειώσεων σε Java με Aspose.Words
 
 Αν χρειάζεστε να **επεξεργαστείτε το διαχωριστικό υποσημειώσεων** σε ένα έγγραφο Word, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε Java. Είτε θέλετε να **αλλάξετε το διαχωριστικό υποσημειώσεων** σε παύλα, αστέρι ή σε οποιαδήποτε **προσαρμοσμένη λέξη διαχωριστικού**, τα παρακάτω βήματα καλύπτουν όλα όσα χρειάζεστε.
@@ -261,8 +257,3 @@ public class EditFootnoteSeparator {
 - [Εισαγωγή Διαχωριστικού Στυλ Εγγράφου σε Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Λήψη Διαχωριστικού Στυλ Παραγράφου σε Έγγραφο Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Πώς να Φορτώσετε Έγγραφα Word με Aspose.Words Java: Αναλυτικός Οδηγός](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

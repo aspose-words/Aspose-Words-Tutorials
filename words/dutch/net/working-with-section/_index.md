@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met sectie
 
 Tekstverwerking met secties biedt een waardevolle bron voor ontwikkelaars die tekstverwerking met secties in Word-documenten onder de knie willen krijgen. Deze tutorials bieden stapsgewijze instructies, voorbeeldcode en stapsgewijze uitleg om u te helpen sectiegerelateerde functies in Aspose.Words te begrijpen en effectief te gebruiken.
@@ -36,14 +30,3 @@ Door deze tutorials te volgen, kunt u eenvoudig secties in uw Word-documenten be
 | [Sectie-inhoud verwijderen](./delete-section-content/) | Leer hoe u sectie-inhoud in Word-documenten verwijdert met Aspose.Words voor .NET. Deze stapsgewijze handleiding zorgt voor efficiënt documentbeheer. |
 | [Wijzig de Word-pagina-instelling in alle secties](./modify-page-setup-in-all-sections/) In deze tutorial leert u hoe u de pagina-indeling van Word in alle secties van een Word-document kunt wijzigen met Aspose.Words voor .NET. |
 | [Secties Toegang via index](./sections-access-by-index/) | Leer hoe u secties in Word-documenten kunt openen en bewerken met Aspose.Words voor .NET. Deze stapsgewijze handleiding zorgt voor efficiënt documentbeheer. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

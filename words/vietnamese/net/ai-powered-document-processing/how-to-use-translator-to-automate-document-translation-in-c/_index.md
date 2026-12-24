@@ -35,10 +35,6 @@ title: Cách sử dụng trình dịch để tự động dịch tài liệu tro
 url: /vi/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng translator để tự động dịch tài liệu trong C#
 
 Nếu bạn cần **cách sử dụng translator** để thực hiện chuyển đổi ngôn ngữ nhanh chóng và đáng tin cậy, hướng dẫn này sẽ chỉ cho bạn cách làm. Bạn sẽ thấy cách dịch tệp DOCX sang tiếng Tây Ban Nha bằng mô hình sinh của Google, biến quy trình sao chép‑dán thủ công thành một pipeline dịch tài liệu hoàn toàn tự động.
@@ -197,8 +193,3 @@ Hãy thử nghiệm với các ngôn ngữ khác, thêm xử lý lỗi, hoặc t
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

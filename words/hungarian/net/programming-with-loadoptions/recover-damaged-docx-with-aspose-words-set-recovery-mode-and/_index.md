@@ -26,10 +26,6 @@ title: Sérült docx helyreállítása az Aspose.Words segítségével – helyr
 url: /hu/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recover damaged docx – Teljes útmutató az Aspose.Words helyreállítási módhoz
 
 Valaha is belefutottál egy **recover damaged docx** fájlba, amely nem nyílik meg? Nem vagy egyedül – a sérült Word-dokumentumok gyakrabban jelentkeznek, mint szeretnénk, különösen hirtelen leállások vagy hálózati hibák után. A jó hír? Az Aspose.Words segítségével néhány C# sorral **recover damaged docx** fájlokat helyreállíthatsz, és pillanatok alatt újra szerkesztheted őket.
@@ -218,8 +214,3 @@ Boldog kódolást, és legyenek a dokumentumaid mindig készen állóak!
 ---
 
 ![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

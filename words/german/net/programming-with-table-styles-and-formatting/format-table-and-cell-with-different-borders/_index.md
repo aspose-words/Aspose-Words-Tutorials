@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle und Zelle mit unterschiedlichen Rändern formatieren
 
 ## Einführung
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Wenden Sie Schattierungen auf die Zellen an, um sie optisch hervorzuheben. In diesem Beispiel legen wir die Hintergrundfarbe der ersten Zelle auf Rot fest.
 
-
 ```csharp
 // Legen Sie die Zellenschattierung für diese Zelle fest.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Schritt 6: Zellenformatierung löschen
 
 Löschen Sie die Zellenformatierung aus vorherigen Vorgängen, um sicherzustellen, dass die nächsten Zellen nicht dieselben Stile erben.
-
 
 ```csharp
 // Löschen Sie die Zellenformatierung aus vorherigen Vorgängen.
@@ -153,14 +145,3 @@ Obwohl Aspose.Words Bilder nicht direkt als Zellenhintergründe unterstützt, k�
 
 ### Wie füge ich Zellen in einer Tabelle zusammen?
 Sie können Zellen verbinden, indem Sie `CellFormat.HorizontalMerge` Und `CellFormat.VerticalMerge` Eigenschaften.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

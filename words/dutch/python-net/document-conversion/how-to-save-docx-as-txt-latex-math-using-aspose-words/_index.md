@@ -62,10 +62,6 @@ title: Hoe een docx opslaan als txt LaTeX-wiskunde met Aspose.Words
 url: /nl/python/document-conversion/how-to-save-docx-as-txt-latex-math-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe docx opslaan als txt LaTeX‑wiskunde met Aspose.Words
 
 Als je **docx als txt wilt opslaan** terwijl je vergelijkingen leesbaar blijven, laat deze gids je precies zien hoe. Door Aspose.Words voor Python te configureren kun je ook beantwoorden *hoe wiskunde te exporteren* als LaTeX, wat ideaal is voor downstream verwerking of publicatie.
@@ -179,8 +175,3 @@ Klaar om je documentatieworkflow te automatiseren? Probeer vandaag een batch Wor
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Docx opslaan als txt – Word‑wiskunde exporteren naar LaTeX met C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabulatorzeichen pro Ebene für Listeneinrückung verwenden
 
 ## Einführung
@@ -133,14 +127,3 @@ Leider ist die Tab-Größe in `TxtSaveOptions` ist festgelegt. Um die Einrückun
 
 ### Kann ich diese Einstellungen beim Exportieren in andere Formate wie PDF oder DOCX verwenden?
 Die spezifischen Tabulatorzeicheneinstellungen gelten für Textdateien. Für Formate wie PDF oder DOCX müssen Sie die Formatierungsoptionen innerhalb dieser Formate anpassen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

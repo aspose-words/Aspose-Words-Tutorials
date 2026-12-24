@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik tijdelijke map in Word-document
 
 ## Invoering
@@ -86,14 +80,3 @@ Ja, het kan de prestaties aanzienlijk verbeteren door een deel van het geheugeng
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 U kunt verwijzen naar de [documentatie](https://reference.aspose.com/words/net/) voor meer details en voorbeelden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

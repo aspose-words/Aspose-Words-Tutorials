@@ -22,10 +22,6 @@ title: Tutoriál k nahrazování fontů Aspose – Řešení chybějících font
 url: /cs/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution Tutorial – Řešení chybějících fontů
 
 Už jste někdy potřebovali **aspose font substitution tutorial**, protože načtený DOCX najednou vypadá špatně? Nejste sami — chybějící fonty jsou záludným zdrojem chyb, které mohou dokonalý formátovaný report přeměnit na nečitelný chaos. Dobrou zprávou je, že Aspose.Words vám poskytuje čistý způsob, jak **zacházet s chybějícími fonty**, než rozbijí váš layout.
@@ -163,8 +159,3 @@ Od sem můžete dále zkoumat:
 - Rozšíření callbacku pro sběr statistik napříč dávkou dokumentů.
 
 Vyzkoušejte to, upravte náhradní fonty a nechte své dokumenty zůstat krásné i tehdy, když původní typy písma zmizí. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

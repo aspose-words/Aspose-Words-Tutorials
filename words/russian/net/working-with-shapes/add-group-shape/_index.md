@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание групповой фигуры в документе Word с помощью Aspose.Words
 
 В этом руководстве показано, как создавать и управлять групповыми фигурами в документах Word с помощью Aspose.Words для .NET. С помощью этой мощной библиотеки вы можете без усилий объединить несколько фигур, таких как выноска акцентной границы и кнопка действия, в одну групповую фигуру. Руководство охватывает каждый шаг, от инициализации документа до добавления фигур, настройки размеров и вставки групповой фигуры в файл Word. Наконец, пример сохраняет документ, демонстрируя, как легко интегрировать динамические фигуры в документы Word для получения визуально привлекательных результатов.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/add-group-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 
 1. Загрузите Aspose.Words для .NET:  
@@ -41,12 +29,3 @@
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

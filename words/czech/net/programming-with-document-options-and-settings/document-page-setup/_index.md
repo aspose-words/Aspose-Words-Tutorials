@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení stránky dokumentu
 
 ## Zavedení
@@ -103,14 +97,3 @@ Podporuje širokou škálu jazyků včetně asijských jazyků, jako je čínšt
 
 ### Kde najdu podrobnější dokumentaci?
 Podrobná dokumentace je k dispozici [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

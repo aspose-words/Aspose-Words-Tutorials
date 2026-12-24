@@ -59,10 +59,6 @@ title: Leeres Word‑Dokument erstellen und Schatten zu einer Form hinzufügen �
 url: /de/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Blank‑Word‑Dokument erstellen und Schatten zu Form hinzufügen – Vollständiges Tutorial
 
 Haben Sie schon einmal **ein leeres Word‑Dokument erstellen** müssen und dann einer Form einen dezenten Schatten verleihen wollen? Sie sind nicht allein. In vielen Berichten, Flyern oder internen Dashboards kann ein wenig Tiefe ein flaches Rechteck in einen visuellen Hinweis verwandeln, der das Auge anzieht.  
@@ -245,15 +241,8 @@ Als Nächstes könnten Sie **Schatten‑Effekte** zu Bildern hinzufügen, mit ve
 
 Haben Sie eine eigene Variante ausprobiert? Hinterlassen Sie einen Kommentar unten – das Teilen von Praxis‑Tipps stärkt die Community. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

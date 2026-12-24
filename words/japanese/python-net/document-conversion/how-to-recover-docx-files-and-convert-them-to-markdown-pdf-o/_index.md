@@ -34,10 +34,6 @@ title: Aspose.Words for Python を使用して docx ファイルを復元し、m
 url: /ja/python/document-conversion/how-to-recover-docx-files-and-convert-them-to-markdown-pdf-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python を使用して docx ファイルを復元し、markdown、PDF、または txt に変換する方法
 
 部分的に破損した **how to recover docx** ファイルが必要な場合、このガイドでは Aspose.Words for Python を使用した信頼できる方法を示します。リカバリーモードを有効にすると、破損した DOCX を開き、**convert docx to markdown**、**save docx as pdf**、**convert docx to txt** を、埋め込まれた Office Math 方程式を失うことなく実行できます。
@@ -235,8 +231,3 @@ python convert_docx.py
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックをカバーしています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
 - [Aspose.Words を使用した DOCX から Markdown への変換完全ガイド](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 修復損毀的 DOCX 並將 Word 轉換為 Markdown
 url: /zh-hant/python/document-conversion/recover-corrupted-docx-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 恢復損毀的 DOCX 並將 Word 轉換為 Markdown
 
 是否曾經為 **recover corrupted docx** 檔案而苦惱，並想知道是否也能將它們轉換成乾淨的 Markdown？你並不孤單。在許多實務流程中，會出現損毀的 Word 文件，你需要挽救內容、嵌入圖片，甚至將數學公式匯出為 LaTeX——有時還需要同時產生 PDF/UA 版本。
@@ -204,8 +200,3 @@ print("✅ Recovery and conversion complete! Check output.md and output.pdf.")
 下一步？如果需要 HTML 而非 Markdown，可將 `MarkdownSaveOptions` 換成 `HtmlSaveOptions`，或探索 `PdfSaveOptions` 的加密與數位簽章旗標。同樣的恢復模式亦適用於 `.dotx` 與 `.rtf` 檔案，讓你的文件修復工具箱更為廣泛。
 
 有想分享的變化嗎？例如自訂 SVG 的資源儲存回呼？歡迎在下方留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /th/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธี **insert image shape** ด้วย Aspose.Words for Java
 
 ในบทแนะนำที่ครอบคลุมนี้ คุณจะได้ค้นพบวิธี **insert image shape** ลงในเอกสาร Word ด้วย Aspose.Words for Java ไม่ว่าคุณจะสร้างรายงาน เอกสารการตลาด หรือแบบฟอร์มแบบโต้ตอบ Shape จะช่วยให้คุณเพิ่ม Callouts, Buttons, Text Boxes, Watermarks และแม้กระทั่ง SmartArt เราจะเดินผ่านแต่ละขั้นตอน อธิบายเหตุผลที่ควรใช้ Shape ประเภทใด และให้โค้ดตัวอย่างที่พร้อมรัน
@@ -207,11 +201,3 @@ A: Yes, Aspose.Words for Java supports SmartArt shapes, allowing you to work wit
 **Last Updated:** 2025-12-14  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

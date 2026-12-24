@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 문서 서식 지정
-
 
 ## Java용 Aspose.Words에서 문서 서식 지정 소개
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## 결론
 
 이 글에서는 Aspose.Words for Java에서 문서 서식을 지정하는 다양한 측면을 살펴보았습니다. 이러한 통찰력을 바탕으로 Java 애플리케이션에 맞게 아름답게 서식이 적용된 문서를 만들 수 있습니다. 다음 내용을 참조하세요. [Java 설명서를 위한 Aspose.Words](https://reference.aspose.com/words/java/) 더 자세한 지침을 보려면.
@@ -190,14 +182,3 @@ Aspose.Words for Java는 다음에서 다운로드할 수 있습니다. [이 링
 ### 아시아 텍스트의 문단 간격을 최적화하려면 어떻게 해야 하나요?
 
 Aspose.Words for Java에서 관련 설정을 조정하여 아시아 텍스트의 문단 간격을 미세하게 조정할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

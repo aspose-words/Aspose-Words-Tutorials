@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrol Konten Kotak Teks Kaya
 
 ## Perkenalan
@@ -129,15 +123,3 @@ Anda dapat membuat beberapa `StructuredDocumentTag` contoh dan menambahkannya se
 
 ### Dapatkah saya menggunakan Aspose.Words untuk memodifikasi dokumen yang ada?
 Ya, Aspose.Words memungkinkan Anda untuk membuka, memodifikasi, dan menyimpan dokumen Word yang ada, termasuk menambahkan atau memperbarui SDT.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

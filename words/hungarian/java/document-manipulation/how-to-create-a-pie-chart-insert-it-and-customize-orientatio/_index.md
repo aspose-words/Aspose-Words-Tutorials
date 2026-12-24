@@ -37,10 +37,6 @@ title: Hogyan hozhatunk létre kördiagramot, illesszük be, és testre szabjuk 
 url: /hu/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre kördiagramot, szúrjuk be, és testre szabjuk a tájolást Java-ban
 
 Ha **kördiagramot** kell létrehoznia egy Word-dokumentumban, ez az útmutató pontosan megmutatja, hogyan teheti meg. Megtanulja, hogyan **szúrjon be kördiagramot**, hogyan emelje ki egy szeletet a hangsúlyozás érdekében, és hogyan **változtassa meg a diagram tájolását** egy egyszerű forgatással.
@@ -193,8 +189,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

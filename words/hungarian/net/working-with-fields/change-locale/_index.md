@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyelv módosítása
 
 ## Bevezetés
@@ -122,14 +116,3 @@ Igen, az eredeti kultúra mentésével és későbbi visszaállításával vissz
 
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 Támogatást kaphatsz az Aspose közösségtől [itt](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Como criar documento com forma de retângulo e sombra em Python
 url: /pt/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar documento com forma retangular e sombra em Python
 
 Se você precisa **como criar documento** que contém um retângulo estilizado, este guia oferece uma solução completa. Você verá como **adicionar sombra à forma**, definir a cor da sombra e controlar seu deslocamento e desfoque — tudo com Aspose.Words for Python. Ao final do tutorial você pode gerar um arquivo `.docx` que parece polido e pronto para distribuição.
@@ -256,8 +252,3 @@ Pronto para automatizar mais documentos Word? Experimente adicionar tabelas, cab
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Como gerenciar variáveis de documento com Aspose.Words em Python: Um guia completo](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

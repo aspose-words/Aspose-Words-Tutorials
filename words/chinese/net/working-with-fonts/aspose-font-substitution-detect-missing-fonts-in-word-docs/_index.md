@@ -19,10 +19,6 @@ title: Aspose 字体替换：检测 Word 文档中缺失的字体
 url: /zh/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 字体替换 – 检测 Word 文档中缺失的字体
 
 有没有想过为什么同一份 Word 文档在不同机器上显示异常？通常是因为缺少字体，而 **Aspose 字体替换** 可以帮助你在问题变成视觉灾难之前发现这些缺口。在本教程中，我们将演示如何在 **加载 Word 文档** 的瞬间 **检测缺失的字体**，以及随后 **检索缺失字体** 的详细信息，以便你进行修复或替换。
@@ -271,8 +267,3 @@ Console.WriteLine("Missing fonts exported to missing-fonts.json");
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

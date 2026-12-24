@@ -56,10 +56,6 @@ title: Cómo especificar la codificación al cargar un documento con Aspose.Word
 url: /es/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo especificar la codificación al cargar un documento con Aspose.Words para Java
 
 Si necesitas **cómo especificar la codificación** para un archivo fuente en Java, este tutorial te muestra los pasos exactos. Ya sea que el documento use Big5, UTF‑8 u otro conjunto de caracteres, puedes controlar el proceso de lectura con `LoadOptions`. Al final de la guía comprenderás por qué la codificación de caracteres es importante, cómo aplicar el método `setEncoding` y cómo verificar que el documento se cargue correctamente.
@@ -272,8 +268,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Convert RTF Text with UTF-8 Encoding in Java Using Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Recover Corrupted DOCX Word Document Using Aspose.Words LoadOptions – Java Guide](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

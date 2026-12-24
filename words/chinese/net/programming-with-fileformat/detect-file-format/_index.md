@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检测文档文件格式
 
 ## 介绍
@@ -180,15 +174,3 @@ Aspose.Words 可以检测多种格式，包括 DOC、DOCX、RTF、HTML、MHTML�
 
 ### 在哪里可以找到 Aspose.Words 的文档？
 Aspose.Words 的文档可以在 [这里](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odpojit záhlaví a zápatí
 
 ## Zavedení
@@ -109,15 +103,3 @@ Rozhodně! Aspose.Words pro .NET lze použít s jakýmkoli jazykem .NET, včetn�
 
 ### Kde najdu další dokumentaci a podporu pro Aspose.Words pro .NET?  
 Komplexní dokumentaci naleznete na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/)a podpora je k dispozici na [Fórum Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

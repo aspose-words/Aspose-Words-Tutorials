@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamień tekst Word zawierający znaki meta
 
 ## Wstęp
@@ -131,14 +125,3 @@ Tak, możesz dostosować czcionki i inne opcje formatowania za pomocą `Document
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words dla .NET?
 Możesz odwiedzić [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/) po więcej szczegółów i przykładów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

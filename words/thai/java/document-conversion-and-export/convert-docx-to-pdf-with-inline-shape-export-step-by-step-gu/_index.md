@@ -48,10 +48,6 @@ title: วิธีแปลง DOCX เป็น PDF ใน Java – คู่�
 url: /th/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง DOCX เป็น PDF ใน Java – คู่มือการส่งออกรูปทรง
 
 หากคุณกำลังสงสัย **วิธีแปลง DOCX เป็น PDF ใน Java** พร้อมกับการคงภาพหรือกล่องข้อความที่ลอยอยู่ คุณมาถูกที่แล้ว ในหลายโครงการ—เช่น ตัวสร้างรายงานอัตโนมัติหรือสายงานประมวลผลแบบชุด—การคงรูปแบบที่แม่นยำของเอกสาร Word เป็นสิ่งที่ไม่อาจประนีประนอมได้
@@ -227,11 +223,6 @@ A: เปิดใช้งาน `pdfOptions.setMemoryOptimization(true)` แ�
 **Tested with:** Aspose.Words for Java 23.12  
 **Author:** Aspose  
 
-
-
-
-
-
 ```java
 LoadOptions loadOptions = new LoadOptions();
 loadOptions.setPassword("mySecret");
@@ -247,11 +238,3 @@ pdfOptions.setRasterizeTransformedElements(false);
 - [แปลง Docx เป็น Pdf ใน Java ขั้นตอนโดยขั้นตอน](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
 - [บันทึก Docx เป็น Pdf ด้วย Java คู่มือครบถ้วน](/words/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [แปลง DOCX เป็น PDF ใน Java ด้วย Aspose.Words – การใช้ Document Converting](/words/java/document-converting/using-document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

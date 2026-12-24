@@ -65,23 +65,11 @@ og_description: Quickly give every chart label the same font size and color with
 og_image_alt: Guide showing a Word document with a column chart where all data labels share the same font size and color, created using Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Uniform Data Labels in a Column Chart Using Aspose.Words
 This tutorial shows how to generate a Word document, insert a column chart, and add custom data series with Aspose.Words for .NET. It then demonstrates defining default data‑label font size and colour so that every series in the chart displays identical labels. By applying a single style you ensure consistent visual appearance across the whole chart.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: The data labels will be hidden, so the font settings you applied become invis
 
 **Q: Do I need to loop through the series again if I add another series later in the code?**  
 A: Yes—each `ChartSeries` has its own `DataLabels` object, so any series added after the initial loop must also have `HasDataLabels`, `ShowValue`, and the font properties set, either by looping again or by extracting the styling into a helper method.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kibontás Word dokumentumban
 
 ## Bevezetés
@@ -118,14 +112,3 @@ Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/words/
 ### Szükségem van licencre az Aspose.Words for .NET használatához?
 
 Igen, az Aspose.Words for .NET teljes funkcionalitásához licenc szükséges. Licenc vásárlása lehetséges. [itt](https://purchase.aspose.com/buy) vagy kérjen egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license) értékelési célokra.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

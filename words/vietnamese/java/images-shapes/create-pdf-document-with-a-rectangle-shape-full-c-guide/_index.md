@@ -22,10 +22,6 @@ title: Tạo tài liệu PDF với hình chữ nhật – Hướng dẫn C# đ�
 url: /vi/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF với hình chữ nhật – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **tạo tài liệu PDF** chứa một hình dạng được tùy chỉnh, nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một trình tạo báo cáo hay một tờ rơi marketing, khả năng vẽ một hình chữ nhật bằng mã, đặt màu nền, điều chỉnh kích thước và thậm chí điều chỉnh độ trong suốt có thể làm cho PDF của bạn trông chuyên nghiệp hơn rất nhiều.
@@ -225,8 +221,3 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy star trên GitHub, chia 
 ---
 
 ![tạo tài liệu pdf với hình chữ nhật và bóng ngoài](/images/rectangle-shadow.png "Ảnh chụp màn hình hiển thị PDF đã tạo với hình chữ nhật màu vàng và bóng ngoài màu xám")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

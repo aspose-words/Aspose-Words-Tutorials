@@ -61,10 +61,6 @@ title: Как добавить подписи данных к диаграмме
 url: /ru/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить подписи данных к диаграмме Word в C# – пошаговое руководство
 
 Если вам нужно **how to add data labels** к диаграмме, находящейся в документе Word, это руководство покажет точный код, который необходимо выполнить. Вы увидите, как редактировать свойства диаграммы, центрировать подписи данных, показывать проценты в диаграмме и настраивать подписи данных для любой ситуации.
@@ -245,8 +241,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

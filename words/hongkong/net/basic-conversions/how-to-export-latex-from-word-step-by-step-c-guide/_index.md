@@ -23,10 +23,6 @@ title: 如何從 Word 匯出 LaTeX – C# 逐步指南
 url: /zh-hant/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Word 匯出 LaTeX – 完整 C# 教學
 
 有沒有想過 **如何從 Word 匯出 LaTeX**，卻不必手動逐一複製每個方程式？你並不是唯一有這個困擾的人。許多開發者在需要取得 `.docx` 檔案中嵌入方程式的原始 LaTeX 程式碼時，常常卡住。好消息是，只要寫幾行 C# 程式，搭配 Aspose.Words 函式庫，就能將 Word 轉成 TXT，並自動抽取 LaTeX。
@@ -215,8 +211,3 @@ A: `TxtSaveOptions` 本身就是設計成純文字輸出。若需要更豐富的
 準備好迎接下一個挑戰了嗎？試著一次轉換整個研究論文資料夾，或是擴充程式碼產生同時包含文字與方程式的完整 LaTeX 報告。工具已備好，未來由你掌控。
 
 祝開發順利，願你的 LaTeX 匯出永遠無錯誤！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

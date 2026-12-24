@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mostrar y ocultar contenido marcado en un documento de Word
 
 ## Introducción
@@ -140,14 +134,3 @@ Aspose.Words ofrece una prueba gratuita [aquí](https://releases.aspose.com/), p
 
 ### ¿Cómo puedo obtener ayuda si encuentro problemas?
 Puede obtener soporte de la comunidad Aspose [aquí](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

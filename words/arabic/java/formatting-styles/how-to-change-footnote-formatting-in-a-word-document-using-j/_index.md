@@ -35,10 +35,6 @@ title: كيفية تغيير تنسيق الحواشي السفلية في مس�
 url: /ar/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير تنسيق الحاشية السفلية في مستند Word باستخدام Java
 
 إذا كنت بحاجة إلى **تغيير تنسيق الحاشية السفلية** في مستند Word، فإن هذا الدليل يشرح لك الخطوات الدقيقة باستخدام Aspose.Words for Java. سواءً كنت تبني خط أنابيب للنشر أو تحتاج فقط إلى **كيفية تحرير مظهر الحاشية السفلية** برمجياً، فإن الحل أدناه يغطي كل شيء من تحميل الملف إلى حفظ النسخة المحدثة.
@@ -200,8 +196,3 @@ footnoteSeparator.appendChild(customRun);
 - [معالجة الكلمات مع الحواشي السفلية والحواشي الختامية](/words/english/net/working-with-footnote-and-endnote/)
 - [تعيين موضع الحاشية السفلية والحاشية الختامية](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [كيفية عرض معلومات إصدار Aspose.Words في Java: دليل شامل](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,23 +60,11 @@ og_description: Naučte se během několika minut vložit šikmý textový vodoz
 og_image_alt: Průvodce ukazující, jak přidat diagonální textový vodoznak s vlastním písmem do dokumentu Word pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte diagonální textový vodoznak s vlastním písmem v dokumentu Word pomocí Aspose.Words pro .NET
 Tento tutoriál vás provede vytvořením nového dokumentu Word, nastavením diagonálního textového vodoznaku s vámi zvolenými nastaveními písma, jeho aplikací pomocí API Document.Watermark.SetText a uložením výsledku jako soubor .docx. Na konci budete mít profesionálně vodoznakovaný dokument, který prezentuje vaši značku nebo vlastnictví. Krok‑za‑krokem připravený kód je připraven ke zkopírování do libovolného projektu .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: Word použije jako náhradní výchozí písmo pro vodoznak, takže text se s
 
 **Q: Je možné přidat vodoznak do existujícího souboru `.docx` místo vytvoření nového?**  
 A: Načtěte existující soubor pomocí `Document document = new Document(\"Existing.docx\");`, poté nakonfigurujte `TextWatermarkOptions` a zavolejte `document.Watermark.SetText` podle ukázky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

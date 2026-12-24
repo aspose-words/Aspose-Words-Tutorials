@@ -38,10 +38,6 @@ title: Jak vytvořit prázdný dokument Word s ovládacím prvkem prostého text
 url: /cs/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit prázdný dokument Word s ovládacím prvkem prostého textu v C#
 
 Pokud potřebujete **programově vytvořit prázdný dokument Word**, tento návod vám přesně ukáže, jak na to. Pomocí Aspose.Words pro .NET můžete začít s prázdným souborem, vložit StructuredDocumentTag (SDT) s prostým textem, přiřadit mu název a přidat užitečný zástupný text – vše během několika řádků C#.
@@ -192,8 +188,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit nový dokument Word a vložit ovládací prvek v C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Programově vytvořit dokument Word – přidat ovládací prvek a zástupný znak](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Jak přidat ovládací prvek a vytvořit dokument Word s Aspose – Kompletní](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

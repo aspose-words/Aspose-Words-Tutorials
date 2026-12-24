@@ -56,10 +56,6 @@ title: Ai document summarization in C# – complete guide
 url: /net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ai document summarization in C# – complete guide
 
 If you need **ai document summarization** for a Word file, this tutorial shows you how to do it in C# from start to finish. You’ll learn how to **load a docx file**, configure summarization options, and call either OpenAI or Google to **summarize text openai**‑style or **summarize docx google**‑style.
@@ -246,17 +242,10 @@ This tutorial demonstrated **ai document summarization** in C# by showing how to
 
 Feel free to experiment with different `MaxSentences` values, provider settings, or even combine OpenAI and Google results for a hybrid approach. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

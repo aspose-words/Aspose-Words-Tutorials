@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-charts/interval-unit-between-labels-on-axis/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interval Unit Between Labels On Axis Of A Chart
 
 ## Introduction
@@ -85,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Congratulations! You've learned how to integrate and manipulate charts using Aspose.Words for .NET. This powerful library empowers developers to create dynamic and visually appealing documents effortlessly.
 
-
 ## FAQ's
 
 ### What is Aspose.Words for .NET?
@@ -102,15 +94,3 @@ For support and community discussions, visit the [Aspose.Words forum](https://fo
 
 ### Where can I purchase a license for Aspose.Words for .NET?
 You can purchase a license [here](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

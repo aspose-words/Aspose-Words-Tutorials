@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń stopki w dokumencie Word
 
 ## Wstęp
@@ -113,14 +107,3 @@ Aspose.Words obsługuje różne wersje platformy .NET, w tym .NET Core.
 
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację i pomoc?
 Możesz uzyskać dostęp do szczegółowych informacji [dokumentacja](https://reference.aspose.com/words/net/) i uzyskaj wsparcie w zakresie [Forum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

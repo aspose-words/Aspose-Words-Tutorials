@@ -25,10 +25,6 @@ title: Αποθήκευση docx ως markdown – Πλήρης οδηγός C# 
 url: /el/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση docx ως markdown – Πλήρης Οδηγός C# με Aspose.Words
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε docx ως markdown** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να το κάνει χωρίς άσκοπο χειροκίνητο κόπο; Δεν είστε μόνοι. Σε πολλά έργα πρέπει να μετατρέψουμε μια αναφορά Word σε ένα ελαφρύ αρχείο Markdown, να κρατήσουμε τις εικόνες και να διατηρήσουμε την αρχική διάταξη. Τα καλά νέα; Με το Aspose.Words μπορείτε να **μετατρέψετε word σε markdown**, να εξάγετε κάθε εικόνα από το έγγραφο και να **εξάγετε docx ως markdown** σε μια ενιαία, τακτοποιημένη λειτουργία.
@@ -248,8 +244,3 @@ class Program
 Τώρα έχετε ένα δοκιμασμένο μοτίβο για να **αποθηκεύσετε docx ως markdown** χρησιμοποιώντας Aspose.Words, με ένα callback που **εξάγει εικόνες από word** και τις αποθηκεύει σε έναν καθαρό φάκελο `assets`. Είτε δημιουργείτε έναν γεννήτορα τεκμηρίωσης, ένα pipeline στατικού site, είτε απλώς χρειάζεστε να αρχειοθετήσετε αναφορές σε ελαφρύ Markdown, αυτή η προσέγγιση κλιμακώνεται άψογα.
 
 Θυμηθείτε, μπορείτε να **μετατρέψετε word σε markdown** για ολόκληρους φακέλους, να προσαρμόσετε το callback για να μετονομάζει αρχεία όπως θέλετε, ή ακόμη και να...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

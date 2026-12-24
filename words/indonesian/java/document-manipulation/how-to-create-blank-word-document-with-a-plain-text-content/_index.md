@@ -37,10 +37,6 @@ title: Cara membuat dokumen Word kosong dengan kontrol konten teks biasa di C#
 url: /id/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word kosong dengan kontrol konten teks biasa di C#
 
 Jika Anda perlu **membuat dokumen Word kosong** secara programatis, panduan ini menunjukkan cara melakukannya secara tepat. Dengan menggunakan Aspose.Words untuk .NET, Anda dapat memulai dengan file kosong, menyisipkan StructuredDocumentTag (SDT) teks‑biasa, memberi judul, dan menambahkan placeholder yang berguna—semua dalam beberapa baris C#.
@@ -188,14 +184,8 @@ Tutorial ini memandu Anda melalui pembuatan **dokumen Word kosong**, penyisipan 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

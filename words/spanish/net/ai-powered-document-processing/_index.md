@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de documentos con IA y Aspose.Words
 
 ## Introducción
@@ -78,10 +72,3 @@ Por último, no olvides visitar nuestra [Trabajar con opciones de resumen](./wor
 | [Cómo cargar un docx y traducirlo al francés en C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Aprenda a cargar un archivo docx y traducirlo al francés usando C# y Aspose.Words. |
 
 | [Cómo resumir un documento Word con IA usando Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Aprenda a generar resúmenes automáticos de documentos Word con IA y Aspose.Words en C#. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

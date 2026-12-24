@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn định dạng và kiểu cho Aspose.Words Java
 
 Khám phá hướng dẫn từng bước toàn diện về các thao tác định dạng & kiểu dáng sử dụng Aspose.Words cho Java. Các hướng dẫn này bao gồm các ví dụ mã hoàn chỉnh và giải thích chi tiết.
@@ -64,13 +58,3 @@ Hướng dẫn cách thiết lập khoảng cách dòng cho đoạn văn trong t
 - [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

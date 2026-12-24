@@ -57,10 +57,6 @@ title: كيفية حفظ المستند كملف PDF مع شكل مستطيل م
 url: /ar/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المستند كملف PDF مع شكل مستطيل مخصص في بايثون
 
 إذا كنت بحاجة إلى **حفظ المستند كملف PDF** مع إضافة رسومات مخصصة، يوضح لك هذا الدليل كيفية القيام بذلك. سنستعرض إنشاء ملف Word فارغ، **رسم شكل مستطيل**، ضبط حجمه، تطبيق ظل مرئي، وأخيرًا **تصدير Word إلى PDF** باستخدام مكتبة Aspose.Words للبايثون.
@@ -218,8 +214,3 @@ if __name__ == "__main__":
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [حفظ المستند كملف PDF باستخدام Aspose.Words – دليل C# كامل](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

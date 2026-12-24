@@ -24,10 +24,6 @@ title: Lưu file docx thành pdf với Aspose.Words – Hướng dẫn C# đầy
 url: /vi/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành pdf – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **save docx as pdf** nhưng không chắc thư viện nào sẽ cho kết quả sạch sẽ, có khả năng truy cập? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi muốn **convert word to pdf** đồng thời tuân thủ các tiêu chuẩn PDF/UA.  
@@ -241,8 +237,3 @@ Bước tiếp theo? Hãy thử thêm hình ảnh, bảng hoặc thậm chí wat
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn có khả năng truy cập! 🚀
 
 ![lưu docx thành pdf bằng Aspose.Words](/images/save-docx-as-pdf.png){alt="lưu docx thành pdf bằng Aspose.Words"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Aspose.WordsでWordをPDFに保存する – 完全ガイド
 url: /ja/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.WordsでWordをPDFとして保存 – 完全ガイド
 
 Word をその場で **PDF に保存** したいとき、フォントが欠けていないか心配したことはありませんか？ 開発者はドキュメント変換時にフォント欠損の問題に常に直面しています。このガイドでは、**docx を pdf に変換** するだけでなく、Aspose.Words のフォント置換警告を利用して **欠損フォントを検出** するハンズオンの解決策をご紹介します。
@@ -250,8 +246,3 @@ class FullDemo
 これで **Word を PDF として保存** しながら **欠損フォントを検出** し、**Aspose.Words のフォント置換** シナリオに対応できる、実務レベルのパターンが手に入りました。警告コールバックの設定、フォントフォルダーのカスタマイズ、必要に応じた `PdfSaveOptions` の調整により、**docx を pdf に変換** しつつレイアウト忠実度に関する問題をユーザーに確実に通知できます。
 
 次のステップに進みませんか？複数文書を並列で PDF に変換したり、透かしやデジタル署名の追加に挑戦してみましょう。どちらも今回習得したコードをベースに簡単に拡張できます。コーディングを楽しんで、PDF が常に意図した通りに表示されますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

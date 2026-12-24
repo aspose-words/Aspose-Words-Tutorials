@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서에 정렬된 HTML 삽입
 이 튜토리얼은 Aspose.Words for .NET의 DocumentBuilder를 사용해 HTML 마크업을 Word 문서에 삽입하고 정렬을 제어하는 방법을 보여줍니다. HTML을 삽입하고 단락 정렬(왼쪽, 가운데, 오른쪽)을 설정한 뒤 결과 문서를 저장하는 과정을 확인할 수 있습니다. 이 예제는 웹 스타일 형식을 유지하면서 프로그래밍 방식으로 Word 파일을 생성해야 하는 개발자에게 적합합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: 지원되지 않는 태그는 무시되고 내부 텍스트는 일반 텍스�
 
 **Q: 문서를 저장하기 전에 DocumentBuilder를 닫아야 하나요?**  
 A: 명시적으로 닫을 필요는 없습니다; HTML을 삽입한 후 원하는 파일 이름과 형식으로 doc.Save를 바로 호출하면 되며, Builder의 리소스는 자동으로 해제됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

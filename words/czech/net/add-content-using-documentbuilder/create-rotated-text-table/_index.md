@@ -76,23 +76,11 @@ og_description: Krok‑za‑krokem kód pro vytvoření tabulky s pevnou šířk
 og_image_alt: Snímek obrazovky zobrazující dokument Word s tabulkou, která má pevné šířky sloupců, otočený text v buňkách a definované výšky řádků, vytvořenou pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte tabulku s otočeným textem v dokumentu Word pomocí Aspose.Words pro .NET
 Tento tutoriál ukazuje, jak vygenerovat dokument Word a přidat tabulku, jejíž sloupce mají pevné šířky, řádky přesné výšky a text v buňkách je otočen vertikálně. Naučíte se nastavit svislé zarovnání, použít orientaci textu, naplnit každou buňku obsahem a nakonec dokument uložit – vše pomocí Aspose.Words pro .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -130,12 +118,3 @@ A: Ano — nastavte `builder.RowFormat.Height` a `builder.RowFormat.HeightRule
 
 **Q: Jak mohu po použití `TextOrientation.Upward` nebo `Downward` vrátit orientaci textu zpět na výchozí hodnotu?**  
 A: Resetujte orientaci přiřazením `builder.CellFormat.Orientation = TextOrientation.Horizontal;` před zápisem do další buňky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

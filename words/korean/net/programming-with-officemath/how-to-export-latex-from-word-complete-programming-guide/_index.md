@@ -28,10 +28,6 @@ title: Word에서 LaTeX 내보내는 방법 – 완전 프로그래밍 가이드
 url: /ko/net/programming-with-officemath/how-to-export-latex-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 LaTeX 내보내기 – 완전 프로그래밍 가이드
 
 Microsoft Word 파일에서 **LaTeX로 내보내는 방법**을 수동으로 각 수식을 복사하지 않고도 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 과학·학술 파이프라인에서는 수식을 LaTeX 형태로 필요로 하고, 전체 문서를 순수 텍스트로 저장한 뒤 결과를 나중에 처리하기 위해 `.txt` 파일에 넣어야 할 때가 있습니다.  
@@ -217,8 +213,3 @@ dotnet run
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하거나 변형하는 내용으로, 단계별 코드 예제와 자세한 설명을 제공합니다.
 
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

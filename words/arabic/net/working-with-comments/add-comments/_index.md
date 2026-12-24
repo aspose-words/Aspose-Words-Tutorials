@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أضف تعليقات
 
 ## مقدمة
@@ -121,14 +115,3 @@ Aspose.Words for .NET عبارة عن واجهة برمجة تطبيقات قو�
 ### هل يمكنني إضافة ردود على التعليقات؟
 
 يتيح لك Aspose.Words العمل مع التعليقات المترابطة، مما يتيح لك إضافة ردود على التعليقات الموجودة لإجراء مناقشات أكثر تفصيلاً.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

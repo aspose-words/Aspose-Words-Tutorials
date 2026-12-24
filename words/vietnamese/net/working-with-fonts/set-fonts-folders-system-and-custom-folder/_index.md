@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập hệ thống thư mục phông chữ và thư mục tùy chỉnh
 
 ## Giới thiệu
@@ -119,14 +113,3 @@ Aspose.Words hỗ trợ nhiều định dạng khác nhau, bao gồm DOCX, PDF, 
 ### Tôi phải xử lý thông báo thay thế phông chữ như thế nào?
 
 Bạn có thể xử lý thông báo thay thế phông chữ bằng cách sử dụng `FontSettings` lớp học `FontSubstitutionWarning` sự kiện.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

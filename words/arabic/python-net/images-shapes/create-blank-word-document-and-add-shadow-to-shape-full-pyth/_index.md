@@ -59,10 +59,6 @@ title: إنشاء مستند Word فارغ وإضافة ظل إلى الشكل �
 url: /ar/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ وإضافة ظل إلى الشكل – دليل Python الكامل
 
 هل احتجت يومًا إلى **إنشاء مستند Word فارغ** من الصفر ثم جعل شكل يبرز بظل خفيف؟ لست وحدك. سواء كنت تبني محرك قوالب أو تقوم بنمذجة تقرير، فإن إتقان طريقة إضافة ظل إلى الشكل يمكن أن يمنح ملفات Word مظهرًا احترافيًا.
@@ -264,8 +260,3 @@ print(f"Document saved to {output_path}")
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

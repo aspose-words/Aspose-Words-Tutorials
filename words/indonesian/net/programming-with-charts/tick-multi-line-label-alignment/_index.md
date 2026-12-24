@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Centang Penyelarasan Label Multi Baris Dalam Bagan
 
 ## Perkenalan
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Langkah 1: Siapkan Direktori Dokumen Anda
 
 Pertama-tama, kita perlu menentukan jalur ke direktori dokumen Anda. Di sinilah dokumen Word Anda akan disimpan.
-
 
 Mari kita tentukan jalur ke direktori dokumen Anda. Ganti `"YOUR DOCUMENT DIRECTORY"` dengan jalur sebenarnya tempat Anda ingin menyimpan dokumen Anda.
 
@@ -133,14 +126,3 @@ Anda bisa mendapatkan dukungan dari [Forum komunitas Aspose](https://forum.aspos
 ### Apa persyaratan sistem untuk Aspose.Words for .NET?
 
 Aspose.Words untuk .NET memerlukan lingkungan .NET. Persyaratan sistem khusus dapat ditemukan di [dokumentasi](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Cách chèn hình chữ nhật trong Python – Hướng dẫn đầy đ�
 url: /vi/python/images-shapes/how-to-insert-rectangle-shape-in-python-complete-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn rectangle shape trong Python – Hướng dẫn đầy đủ Aspose.Words
 
 Bạn đã bao giờ tự hỏi **cách chèn rectangle shape** vào tài liệu Word bằng Python chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi tự động hoá báo cáo hoặc tạo mẫu. Tin tốt là Aspose.Words làm cho việc này trở nên đơn giản, và trong hướng dẫn này chúng ta sẽ đi qua toàn bộ quy trình, từ việc vẽ hình chữ nhật đến việc thêm bóng ngoài mượt mà.
@@ -204,14 +200,8 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy nhấn thích, chia sẻ
 
 ![Diagram showing how to insert rectangle shape with an outer shadow applied in a Word document](/images/rectangle-shadow.png)
 
-
 ## What Should You Learn Next?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

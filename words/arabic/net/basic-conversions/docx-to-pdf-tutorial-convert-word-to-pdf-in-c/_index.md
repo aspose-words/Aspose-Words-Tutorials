@@ -22,10 +22,6 @@ title: دليل تحويل docx إلى pdf – تحويل Word إلى PDF باس
 url: /ar/net/basic-conversions/docx-to-pdf-tutorial-convert-word-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل docx إلى pdf – تحويل Word إلى PDF في C#
 
 هل احتجت يومًا إلى **دليل docx إلى pdf** يعمل من أول محاولة؟ ربما تكون تبني خدمة أتمتة المستندات، أو تريد فقط السماح للمستخدمين بتحميل نسخة PDF من عقد دون مغادرة تطبيق .NET الخاص بك. في كلتا الحالتين، الحل بسيط جدًا: يمكنك **تحويل word إلى pdf** باستدعاء واحد لـ Aspose.Words.LowCode.  
@@ -222,8 +218,3 @@ foreach (var docxFile in Directory.GetFiles(baseFolder, "*.docx"))
 ما الخطوة التالية؟ جرّب تخصيص مظهر PDF، إضافة حماية بكلمة مرور، أو ربط التحويل بواجهة API في ASP.NET Core ليتمكن المستخدمون من رفع ملفات DOCX والحصول على PDFs فورًا. الاحتمالات لا حصر لها، والآن لديك القطعة الأساسية.
 
 برمجة سعيدة، ولتظهر ملفات PDF دائمًا بشكل مثالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

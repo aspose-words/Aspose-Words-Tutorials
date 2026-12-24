@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ссылка Заголовки Нижние колонтитулы
 
 ## Введение
@@ -101,14 +95,3 @@ Aspose.Words поддерживает различные версии .NET Frame
 
 ### Где я могу найти более подробную документацию по Aspose.Words для .NET?
 Посещать [Документация Aspose.Words для .NET](https://reference.aspose.com/words/net/) для получения подробных руководств и справок по API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

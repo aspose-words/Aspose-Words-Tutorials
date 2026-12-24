@@ -60,10 +60,6 @@ url: /th/java/content-management/master-hyperlink-management-word-aspose-words-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการลิงก์ไฮเปอร์ใน Word ด้วย Aspose.Words Maven ใน Java
 
 ## บทนำ
@@ -256,11 +252,3 @@ class InitializeAsposeWords {
 - [Aspose Words Java จัดการ Bookmarks](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Building Blocks ใน Word - Blocks กับ Aspose.Words Java](/words/java/content-management/create-custom-building-blocks-aspose-words-java/)
 - [สร้างเอกสาร Word ว่างด้วย Java คู่มือ Aspose Words เต็มรูปแบบ](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

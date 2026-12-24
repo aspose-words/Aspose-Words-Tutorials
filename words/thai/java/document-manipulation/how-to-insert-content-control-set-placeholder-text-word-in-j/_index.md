@@ -30,10 +30,6 @@ title: วิธีแทรก Content Control และตั้งค่า�
 url: /th/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกคอนเทนต์คอนโทรลและตั้งข้อความตัวอย่างใน Java
 
 หากคุณต้องการ **how to insert content control** ในไฟล์ Word นี้เป็นบทแนะนำที่แสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เรียนรู้วิธีเพิ่ม StructuredDocumentTag ที่แก้ไขได้ ตั้งชื่อที่มีความหมายให้กับมัน และ **set placeholder text word** ที่จะแสดงเมื่อแท็กว่างเปล่า
@@ -182,8 +178,6 @@ public class ContentControlDemo {
 
 ## สรุปโซลูชันทั้งหมด
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
@@ -191,8 +185,3 @@ public class ContentControlDemo {
 - [เพิ่มคอนเทนต์คอนโทรลในเอกสาร Word ด้วย Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [สร้างเอกสาร Word เปล่าและแทรกคอนเทนต์คอนโทรลแบบข้อความธรรมดา](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [วิธีบันทึกไฟล์ DOCX ด้วย Java – คู่มือแทรกคอนเทนต์คอนโทรล](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

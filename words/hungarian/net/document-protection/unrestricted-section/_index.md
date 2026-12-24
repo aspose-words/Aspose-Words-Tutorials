@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korlátlan szakasz a Word dokumentumban
 
 ## Bevezetés
@@ -150,14 +144,3 @@ Igen, jelszó megadása nélkül is védhető egy dokumentum.
 
 ### Hogyan tudom ellenőrizni, hogy egy szakasz védett-e?
 Ellenőrizheti a `ProtectedForForms` egy szakasz tulajdonsága annak megállapítására, hogy védett-e.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

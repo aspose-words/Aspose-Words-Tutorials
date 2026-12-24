@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 소스 헤더 및 푸터 제거
 
 ## 소개
@@ -107,15 +101,3 @@ Aspose.Words for .NET을 사용하여 Word 문서에서 머리글과 바닥글�
 
 ### Aspose.Words for .NET에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 방문하세요 [.NET 설명서를 위한 Aspose.Words](https://reference.aspose.com/words/net/) 자세한 API 참조 및 예제는 여기에서 확인하세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

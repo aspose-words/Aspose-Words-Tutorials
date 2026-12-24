@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar licencia desde archivo
 
 ## Introducción
@@ -106,14 +100,3 @@ Puede obtener una licencia temporal en la [Sitio web de Aspose](https://purchase
 
 ### ¿El archivo de licencia es específico de la máquina?  
 No, el archivo de licencia no está vinculado a una máquina específica. Puede usarlo en cualquier máquina, siempre que cumpla con los términos del acuerdo de licencia.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

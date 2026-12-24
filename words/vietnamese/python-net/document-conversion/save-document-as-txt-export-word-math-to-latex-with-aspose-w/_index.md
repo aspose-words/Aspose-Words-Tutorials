@@ -22,10 +22,6 @@ title: Lưu tài liệu dưới dạng TXT – Xuất công thức Word sang LaT
 url: /vi/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng TXT – Xuất công thức Word Math sang LaTeX với Aspose.Words
 
 Bạn đã bao giờ cần **lưu tài liệu dưới dạng txt** nhưng lo lắng rằng các công thức Office Math sẽ biến thành mớ hỗn độn? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi *chuyển đổi Word sang txt* và muốn giữ các công thức đọc được. Tin tốt? Với Aspose.Words for Python, bạn có thể xuất các công thức đó dưới dạng LaTeX sạch sẽ, khiến tệp văn bản kết quả vừa thân thiện với con người vừa sẵn sàng cho các xử lý tiếp theo.
@@ -196,8 +192,3 @@ Có thêm câu hỏi về *cách xuất công thức* từ các định dạng k
 ![Lưu tài liệu Word dưới dạng tệp TXT với xuất công thức LaTeX](https://example.com/images/save-doc-txt-latex.png "Hình ảnh hiển thị file output.txt với các công thức LaTeX sau khi chuyển đổi – lưu tài liệu dưới dạng txt")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

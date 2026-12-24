@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx versleutelen met wachtwoord
 
 ## Invoering
@@ -100,15 +94,3 @@ Als u het wachtwoord vergeet, kunt u het versleutelde document niet herstellen m
 ### Ondersteunt Aspose.Words voor .NET batchversleuteling van meerdere documenten?
 
 Ja, u kunt een script schrijven om door meerdere documenten te loopen en op elk document encryptie toe te passen. Hiervoor gebruikt u dezelfde stappen als in deze tutorial.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

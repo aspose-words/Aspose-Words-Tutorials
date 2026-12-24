@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 주석 기능 활용하기
-
 
 댓글은 문서 공동 작업 및 검토에 중요한 역할을 하며, 여러 사용자가 Word 문서 내에서 생각과 제안을 공유할 수 있도록 합니다. Aspose.Words for Python은 개발자가 Word 문서에서 댓글 작업을 손쉽게 수행할 수 있도록 강력한 API를 제공합니다. 이 글에서는 Aspose.Words for Python을 사용하여 Word 문서에서 댓글 기능을 활용하는 방법을 살펴보겠습니다.
 
@@ -155,13 +148,3 @@ pip install aspose-words
 ### Python용 Aspose.Words는 특정 텍스트 범위에 주석을 추가하는 기능을 지원합니까?
 
 물론입니다. Python의 풍부한 API인 Aspose.Words를 사용하면 문서 내 특정 텍스트 범위에 주석을 추가할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

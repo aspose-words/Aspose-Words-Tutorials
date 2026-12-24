@@ -38,10 +38,6 @@ title: Zapisz dokument Word po edycji wykresu pierścieniowego w Javie
 url: /pl/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument Word po edycji wykresu pierścieniowego w Javie
 
 Jeśli potrzebujesz **zapisać dokument Word**, który zawiera spersonalizowany wykres pierścieniowy, ten przewodnik pokaże Ci dokładnie, jak to zrobić. W kilku linijkach Javy możesz zmienić rozmiar otworu wykresu, obrócić wykres pierścieniowy, a następnie zapisać wynik na dysku.
@@ -182,14 +178,8 @@ Obie zmiany wizualne są od razu widoczne w Wordzie.
 
 ## Co powinieneś nauczyć się dalej?
 
-
 Poniższe samouczki dotyczą tematów ściśle powiązanych, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Save Word with Password using Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

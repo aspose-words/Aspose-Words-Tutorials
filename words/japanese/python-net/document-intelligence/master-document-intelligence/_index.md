@@ -7,12 +7,7 @@ weight: 10
 url: /ja/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントインテリジェンスをマスターする
-
 
 ## ドキュメントインテリジェンスを理解する
 
@@ -308,10 +303,3 @@ Aspose.Words を使用すると、Word 文書内の表、グラフ、画像、�
 
 ### ドキュメント分類のために Aspose.Words で機械学習アルゴリズムを使用できますか?
 はい、ユーザーは scikit-learn が提供するような機械学習アルゴリズムを Aspose.Words と組み合わせて使用し、コンテンツに基づいてドキュメントを分類して、大規模なドキュメント リポジトリを整理および分類することができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

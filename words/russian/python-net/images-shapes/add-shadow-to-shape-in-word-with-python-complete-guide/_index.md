@@ -54,10 +54,6 @@ title: Добавьте тень к фигуре в Word с помощью Pytho
 url: /ru/python/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление тени к фигуре в Word с помощью Python – Полное руководство
 
 Когда‑нибудь вам нужно было **add shadow to shape** в документе Word, но вы не знали, с чего начать? В этом руководстве мы покажем практический способ **apply shadow effect Word** файлов с использованием библиотеки Aspose.Words for Python.  
@@ -250,8 +246,3 @@ shape.shadow_type = aw.ShadowType.OUTER
 
 - [Создание прямоугольной фигуры в Word с Aspose.Words – Пошаговое руководство](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Создание документа Word на Java – Добавление прямоугольной фигуры с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

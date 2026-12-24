@@ -11,12 +11,6 @@ url: /el/java/document-loading-and-saving/advance-saving-options/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word με Κωδικό Πρόσβασης και Προηγμένες Επιλογές – Aspose.Words for Java
 
 Σε σύγχρονες εφαρμογές Java, η **αποθήκευση Word με κωδικό πρόσβασης** είναι συχνή απαίτηση για την προστασία ευαίσθητου περιεχομένου. Το Aspose.Words for Java όχι μόνο επιτρέπει την κρυπτογράφηση εγγράφων, αλλά προσφέρει επίσης λεπτομερή έλεγχο της συμπίεσης μετααρχείων, των εικόνων‑κουκίδων και πολλών άλλων λειτουργιών αποθήκευσης. Σε αυτό το βήμα‑βήμα tutorial θα εξετάσουμε τις πιο χρήσιμες *προηγμένες επιλογές αποθήκευσης* που μπορείτε να εφαρμόσετε με το Aspose.Words Java API.
@@ -167,11 +161,3 @@ public void doNotSavePictureBullet() throws Exception {
 **Τελευταία ενημέρωση:** 2026-02-22  
 **Δοκιμασμένο με:** Aspose.Words for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

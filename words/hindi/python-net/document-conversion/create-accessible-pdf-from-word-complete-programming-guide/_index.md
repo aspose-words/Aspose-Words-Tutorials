@@ -30,10 +30,6 @@ title: वर्ड से सुलभ पीडीएफ बनाएं – �
 url: /hi/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से Accessible PDF बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आप कभी सोचते थे कि **accessible PDF बनाएं** फ़ाइलें सीधे Word दस्तावेज़ से कैसे बनाएं बिना अनगिनत सेटिंग्स की खोज किए? आप अकेले नहीं हैं—accessibility एक अनिवार्य आवश्यकता है, विशेष रूप से कानूनी, शैक्षिक, या कॉर्पोरेट सामग्री के लिए जिसे PDF/UA‑1 मानकों को पूरा करना होता है। इस गाइड में हम `.docx` को पूरी तरह से अनुपालन वाला PDF में बदलने की प्रक्रिया को चरण‑दर‑चरण देखेंगे।
@@ -168,8 +164,3 @@ if __name__ == "__main__":
 
 - [Word से Accessible PDF बनाएं – पूर्ण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Word फ़ाइल को PDF में बदलें](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

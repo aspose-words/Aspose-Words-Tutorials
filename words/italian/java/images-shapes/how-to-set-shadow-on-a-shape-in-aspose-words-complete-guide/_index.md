@@ -24,10 +24,6 @@ title: Come impostare l'ombra su una forma in Aspose.Words – Guida completa
 url: /it/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare l'ombra su una forma in Aspose.Words – Guida completa
 
 Ti sei mai chiesto **come impostare l'ombra** su una forma senza dover setacciare infinite documentazioni API? Non sei solo. Molti sviluppatori si trovano in difficoltà quando hanno bisogno di un'ombra delicata per un diagramma, un logo o una didascalia in un documento Word. La buona notizia? È un gioco da ragazzi con Aspose.Words per Java, e puoi farlo in poche righe.
@@ -229,8 +225,3 @@ Pronto per la prossima sfida? Prova a combinare queste impostazioni di ombra con
 Se hai trovato utile questa guida, lascia un commento, condividi le tue varianti, o esplora gli altri tutorial su **shape formatting**, **text effects** e **document conversion**. Buona programmazione! 
 
 ![how to set shadow on a shape example](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words 中创建带填充的 Word 表格单元格
 
 Aspose.Words for .NET 让 Word 文档处理变得轻而易举！本教程演示如何创建包含自定义填充的格式化单元格的 Word 表格。通过使用强大的 `DocumentBuilder` 类，您可以轻松定义表格单元格的填充并添加专业格式的内容。无论您是自动生成报告、构建复杂表格还是创建 Word 模板，Aspose.Words for .NET 都能确保您的任务高效、直观。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 要运行示例并使用 Aspose.Words for .NET，请按照以下步骤操作：  
 
@@ -46,12 +34,3 @@ Aspose.Words for .NET 让 Word 文档处理变得轻而易举！本教程演示�
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

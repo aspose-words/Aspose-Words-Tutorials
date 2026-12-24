@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書にCHMファイルを読み込む
 
 ## 導入
@@ -130,15 +124,3 @@ doc.Save(outputPath);
 ### Aspose.Words for .NET の詳細情報はどこで入手できますか?
 
 訪問することができます [ドキュメント](https://reference.aspose.com/words/net/) より詳しい情報と例については、こちらをご覧ください。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

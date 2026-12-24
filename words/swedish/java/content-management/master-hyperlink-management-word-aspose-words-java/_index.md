@@ -61,10 +61,6 @@ url: /sv/java/content-management/master-hyperlink-management-word-aspose-words-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera Word‑hyperlänkar med Aspose.Words Maven i Java
 
 ## Introduktion
@@ -257,11 +253,3 @@ class InitializeAsposeWords {
 - [Aspose Words Java Hantera bokmärken](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Byggblock i Word – Block med Aspose.Words Java](/words/java/content-management/create-custom-building-blocks-aspose-words-java/)
 - [Skapa tomt Word‑dokument med Java – Fullständig Aspose Words‑guide](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: 使用 Aspose.Words 在 Word 中插入饼图 – 完整指南
 url: /zh/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 Aspose.Words 插入饼图 – 完整指南
 
 是否曾经需要在 Word 报告中 **插入饼图**，但不知从何入手？你并不孤单。在许多业务应用中，饼图的视觉冲击力能让数据瞬间易于理解，而 Aspose.Words 只需几行代码即可实现这一点。
@@ -224,8 +220,3 @@ namespace PieChartDemo
 - [在 Word 中使用 Aspose.Words for .NET 插入柱形图](/words/english/net/working-with-charts/insert-column-chart/)
 - [在 Word 文档中插入面积图 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [使用 Aspose.Words for .NET 创建 Word 散点图](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

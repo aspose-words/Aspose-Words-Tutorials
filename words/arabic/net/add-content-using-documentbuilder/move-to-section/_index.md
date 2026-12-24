@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نقل إلى قسم في مستند Word
 
 ## مقدمة
@@ -103,15 +97,3 @@ builder.Writeln("This is a new third paragraph.");
 
 ### هل يمكنني استخدام Aspose.Words لـ .NET في مشروع تجاري؟
 نعم، ولكنك بحاجة إلى شراء ترخيص من [رابط الشراء](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

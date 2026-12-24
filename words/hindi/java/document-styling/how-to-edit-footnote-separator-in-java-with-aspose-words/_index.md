@@ -50,10 +50,6 @@ title: जावा में Aspose.Words के साथ फुटनोट �
 url: /hi/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Aspose.Words में फुटनोट सेपरेटर को कैसे संपादित करें
 
 यदि आपको Word दस्तावेज़ में **footnote separator** को संपादित करने की आवश्यकता है, तो यह गाइड आपको बिल्कुल बताता है कि इसे Java में कैसे किया जाए। चाहे आप **footnote separator** को डैश, स्टार, या किसी भी **custom separator word** में बदलना चाहते हों, नीचे दिए गए चरण सभी आवश्यक चीज़ें कवर करते हैं।
@@ -259,8 +255,3 @@ public class EditFootnoteSeparator {
 - [Word में दस्तावेज़ शैली सेपरेटर डालें](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Word दस्तावेज़ में पैराग्राफ शैली सेपरेटर प्राप्त करें](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Aspose.Words Java के साथ Word दस्तावेज़ लोड करने की पूरी गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

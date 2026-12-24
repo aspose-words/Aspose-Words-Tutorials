@@ -37,10 +37,6 @@ title: Jak vytvořit skrytý tvar v docx pomocí Aspose.Words v C#
 url: /cs/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit skrytý tvar docx pomocí Aspose.Words v C#
 
 Pokud potřebujete programově **vytvořit skrytý tvar docx** soubory, tento tutoriál ukazuje přesné kroky pomocí Aspose.Words pro .NET. Uvidíte, jak **nastavit barvu výplně tvaru**, aby byl tvar viditelný během úprav, a poté **skrýt tvar v dokumentu Word**, aby jej koncový uživatel nikdy neviděl, pokud nejsou zobrazeny skryté objekty.
@@ -166,8 +162,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvořit obdélníkový tvar ve Wordu s Aspose.Words – průvodce krok za krokem](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Vytvořit skupinový tvar v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

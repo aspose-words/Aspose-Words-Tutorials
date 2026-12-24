@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πίνακα περιεχομένων σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -136,14 +130,3 @@ doc.Save(dataDir + "InsertTableOfContentsUsingAsposeWords.docx");
 
 ### Πού μπορώ να βρω περισσότερη βοήθεια και υποστήριξη για το Aspose.Words;
 Για περισσότερη βοήθεια, επισκεφθείτε την [Φόρουμ Aspose.Words](https://forum.aspose.com/c/words/8) ή ελέγξτε το [επίσημη τεκμηρίωση](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

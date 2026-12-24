@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير الخطوط بصيغة 64 الأساسية
 
 ## مقدمة
@@ -86,7 +80,6 @@ Document doc = new Document(dataDir + "Rendering.docx");
 
 لتصدير الخطوط بتنسيق Base64، نحتاج إلى تكوين `HtmlSaveOptions`.
 
-
 إنشاء مثيل لـ `HtmlSaveOptions` وضبط `ExportFontsAsBase64` الممتلكات إلى `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## الخطوة 4: حفظ المستند بصيغة HTML
 
 وأخيرًا، دعنا نحفظ المستند بالخيارات التي قمنا بتكوينها.
-
 
 استخدم `Save` طريقة `Document` الفئة لحفظ مستندك:
 
@@ -126,15 +118,3 @@ Base64 هي طريقة لترميز البيانات الثنائية (مثل ا
 
 ### هل استخدام Aspose.Words for .NET مجاني؟
 Aspose.Words for .NET هي مكتبة تجارية. مع ذلك، يمكنك تنزيل نسخة تجريبية مجانية من [إصدارات Aspose](https://releases.aspose.com/) صفحة.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # セクションを削除
 
 ## 導入
@@ -55,7 +49,6 @@ Document doc = new Document("input.docx");
 doc.FirstSection.Remove();
 ```
 
-
 ## 結論
 
 Word文書をプログラムで操作すれば、時間と労力を大幅に節約できます。Aspose.Words for .NETを使えば、セクションの削除といった作業も簡単になります。豊富な機能もぜひお試しください。 [ドキュメント](https://reference.aspose.com/words/net/) さらに強力な機能をアンロックしましょう。コーディングを楽しみましょう！
@@ -76,14 +69,3 @@ Aspose.Wordsは無料トライアルを提供しており、 [ここ](https://re
 
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 Asposeコミュニティからサポートを受けることができます [ここ](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

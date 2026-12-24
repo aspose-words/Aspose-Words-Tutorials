@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Améliorer le contenu visuel avec des zones de texte dans les documents Word
-
 
 Les zones de texte sont une fonctionnalité puissante des documents Word qui vous permet de créer des mises en page visuellement attrayantes et organisées. Avec Aspose.Words pour Python, vous pouvez améliorer la génération de vos documents en intégrant facilement des zones de texte. Dans ce guide étape par étape, nous allons découvrir comment enrichir votre contenu visuel grâce aux zones de texte grâce à l'API Python Aspose.Words.
 
@@ -131,13 +124,3 @@ Absolument ! Vous pouvez insérer des hyperliens dans la zone de texte pour fou
 Oui, vous pouvez copier une zone de texte d'un document et la coller dans un autre à l'aide de la `builder.insert_node` méthode.
 
 Avec Aspose.Words pour Python, vous disposez des outils nécessaires pour créer des documents visuellement attrayants et bien structurés, intégrant parfaitement les zones de texte. Expérimentez différents styles, mises en page et contenus pour optimiser l'impact de vos documents Word. Bonne conception !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

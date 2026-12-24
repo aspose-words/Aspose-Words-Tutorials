@@ -36,10 +36,6 @@ title: Jak podepsat dokument Word v C# pomocí certifikátu X509
 url: /cs/java/document-security/how-to-sign-word-document-in-c-using-an-x509-certificate/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podepsat dokument Word v C# pomocí certifikátu X509
 
 Pokud potřebujete **sign word document** programově, tento tutoriál vám ukáže kompletní, připravené řešení. Naučíte se, jak **load x509 certificate** z *.pfx* souboru, nakonfigurovat úroveň podpisu a vygenerovat standardy‑kompatibilní XML podpis, který lze připojit ke smlouvě.  
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Detekce digitálního podpisu v dokumentu Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Přístup a ověření podpisu v dokumentu Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Podepisování existující řádky podpisu v dokumentu Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

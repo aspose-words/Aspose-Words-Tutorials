@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Phông chữ Từ Máy đích
 
 ## Giới thiệu
@@ -119,15 +113,3 @@ Có, bạn có thể sử dụng `DocumentRenderer` lớp để xem trước tà
 
 ### Tôi có thể tùy chỉnh thêm đầu ra HTML không?
 Chắc chắn rồi! `HtmlFixedSaveOptions` lớp cung cấp nhiều thuộc tính khác nhau để tùy chỉnh đầu ra HTML. Khám phá [tài liệu](https://reference.aspose.com/words/net/) cho tất cả các tùy chọn có sẵn.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

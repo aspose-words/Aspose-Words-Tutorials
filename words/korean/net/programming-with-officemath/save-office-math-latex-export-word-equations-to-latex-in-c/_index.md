@@ -22,10 +22,6 @@ title: save office math latex – C#에서 Word 수식을 LaTeX로 내보내기
 url: /ko/net/programming-with-officemath/save-office-math-latex-export-word-equations-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save office math latex – Aspose.Words를 사용하여 Word 수식을 LaTeX로 내보내기
 
 `.docx` 파일에서 **save office math latex**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아니라, 해결책은 꽤 간단합니다. 이 가이드에서는 Aspose.Words for .NET을 사용해 Word 수식(LaTeX 및 MathML)을 내보내는 정확한 단계를 살펴보고, 수식과 함께 **save word plain text**를 저장하는 방법도 보여드립니다.
@@ -214,8 +210,3 @@ class Program
 
 - **Performance concerns for huge documents?**  
   라이브러리는 출력 스트리밍 방식을 사용하므로 메모리 사용량이 제한됩니다. 그러나
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

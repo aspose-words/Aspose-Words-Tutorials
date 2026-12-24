@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Officemath 进行文字处理
 
 Aspose.Words for .NET 教程“使用 OfficeMath 进行文字处理”将指导您如何使用 OfficeMath 功能在 Word 文档中操作和格式化数学公式。您将学习如何创建、修改和删除数学公式，以及如何应用特定的样式和格式。这些教程将帮助您深入了解如何在 Word 文档中操作数学公式。
@@ -35,13 +29,3 @@ Aspose.Words for .NET 教程“使用 OfficeMath 进行文字处理”将指导�
 | [如何从 Word 导出 LaTeX – 完整编程指南](./how-to-export-latex-from-word-complete-programming-guide/) 了解如何使用 Aspose.Words for .NET 将 Word 文档中的数学公式导出为 LaTeX，并提供完整的编程示例。|
 | [将 Word 方程式转换为 LaTeX – 完整 C# 指南](./convert-word-equations-to-latex-complete-c-guide/) 了解如何使用 C# 将 Word 文档中的数学公式完整转换为 LaTeX 格式的详细指南。|
 | [将 docx 保存为 txt – 导出 Word 方程为 MathML](./save-docx-as-txt-export-word-equations-to-mathml/) 了解如何使用 C# 将 Word 文档中的数学公式导出为 MathML，并将 docx 文件保存为 txt 格式。|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

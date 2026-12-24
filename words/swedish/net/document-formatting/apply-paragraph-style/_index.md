@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd styckeformat i Word-dokument
 
 ## Introduktion
@@ -109,15 +103,3 @@ Ja, Aspose.Words för .NET är kompatibelt med alla .NET-språk som VB.NET, F#, 
 ### Finns det en gratis testversion av Aspose.Words för .NET?
 
 Ja, du kan få en gratis provperiod [här](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

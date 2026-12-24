@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar gráfico de burbujas en un documento de Word
 
 ## Introducción
@@ -114,14 +108,3 @@ Puede obtener una prueba gratuita en [sitio web](https://releases.aspose.com/)Es
 ### ¿Dónde puedo encontrar más tutoriales y soporte para Aspose.Words para .NET?
 
 Para obtener más tutoriales y soporte, visite el sitio [Foro de soporte de Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

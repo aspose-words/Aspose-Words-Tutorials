@@ -33,10 +33,6 @@ title: Δημιουργία εγγράφου Word με κρυφή εικόνα �
 url: /el/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word με κρυφή εικόνα σε Java χρησιμοποιώντας το Aspose.Words
 
 Αν χρειάζεστε να **δημιουργήσετε έγγραφο Word** προγραμματιστικά, το Aspose.Words for Java το καθιστά απλό. Αυτό το tutorial δείχνει **πώς να κρύψετε μια εικόνα**, **πώς να προσθέσετε εικόνα σε Word**, και **πώς να εισάγετε κρυφή εικόνα** σε ένα ενιαίο έγγραφο διατηρώντας την διάταξη καθαρή.
@@ -179,8 +175,3 @@ public class HiddenShapeDemo {
 - [Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο Word χρησιμοποιώντας το Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Εισαγωγή αιωρούμενης εικόνας σε έγγραφο Word](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Создание Word‑документа на Python – Руковод
 url: /ru/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word документа Python – Руководство по добавлению тени к фигуре
 
 Когда‑то задавались вопросом, как **создать Word документ python** код, который не только вставляет фигуру, но и придаёт ей стильную тень? Вы не одиноки. Во многих отчетах, счетах‑фактурах или рекламных листовках тонкая тень может заставить прямоугольник выглядеть так, будто он отрывается от страницы, добавляя глубину без дополнительных графических элементов.
@@ -209,8 +205,3 @@ A: Минимально для типичных документов. Если �
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

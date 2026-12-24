@@ -21,10 +21,6 @@ title: Aspose.Words에서 글꼴 감지 방법 – 경고 및 설정 처리
 url: /ko/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words에서 글꼴 감지하기 – 경고 및 설정 처리
 
 프로덕션에 배포하기 전에 **워드 문서의 글꼴을 감지**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 글꼴이 없으면 레이아웃이 엉망이 되고, 적절한 경고 없이 깨진 PDF나 DOCX를 배포할 수도 있습니다.  
@@ -184,8 +180,3 @@ else
 - CI/CD 파이프라인에 경고 검사를 자동화해 글꼴 문제가 있는 릴리스를 차단하세요—품질 게이트의 일환으로 **경고를 처리**하는 팀에 최적입니다.
 
 **Aspose 글꼴 설정**에 대해 추가 질문이 있거나 더 큰 서비스에 통합하는 데 도움이 필요하면 아래 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

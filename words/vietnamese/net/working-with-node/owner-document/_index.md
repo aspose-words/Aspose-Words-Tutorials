@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tài liệu chủ sở hữu
 
 ## Giới thiệu
@@ -122,14 +116,3 @@ Có, miễn là nút đó thuộc về một tài liệu, bạn có thể sửa 
 
 ### Điều gì xảy ra nếu tôi thêm một nút vào một tài liệu khác?  
 Một nút chỉ có thể thuộc về một tài liệu. Nếu bạn thử thêm nó vào một tài liệu khác, bạn sẽ cần tạo một nút mới trong tài liệu mới.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Jak ukryć kształt w Wordzie przy użyciu C# – Przewodnik krok po krok
 url: /pl/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ukryć kształt w Word – Kompletny samouczek C#
 
 Zastanawiałeś się kiedyś **jak ukryć kształt** w pliku Word bez ręcznego usuwania? Nie jesteś jedyny. W wielu scenariuszach automatycznego raportowania chcesz zachować grafikę zastępczą ze względów układu, ale nie chcesz, aby pojawiła się w ostatecznym PDF‑ie lub DOCX‑ie, który wysyłasz do klientów.  
@@ -222,8 +218,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ एन्क्रिप्शन और डिक्रिप्शन
 
 ज़रूर! यहाँ Java के लिए Aspose.Words का उपयोग करके दस्तावेज़ एन्क्रिप्शन और डिक्रिप्शन करने के तरीके पर चरण-दर-चरण मार्गदर्शिका दी गई है।
@@ -110,13 +104,3 @@ Aspose.Words for Java डिफ़ॉल्ट एन्क्रिप्शन
 इस ट्यूटोरियल में बताए गए चरणों का पालन करके, आप अपने जावा अनुप्रयोगों की सुरक्षा बढ़ा सकते हैं और अपने दस्तावेज़ों में संवेदनशील जानकारी को प्रभावी ढंग से सुरक्षित रख सकते हैं।
 
 जावा के लिए Aspose.Words दस्तावेज़ हेरफेर और सुरक्षा की प्रक्रिया को सरल बनाता है, डेवलपर्स को मजबूत अनुप्रयोग बनाने के लिए सशक्त बनाता है जो उनकी दस्तावेज़ प्रसंस्करण आवश्यकताओं को पूरा करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

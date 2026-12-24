@@ -49,10 +49,6 @@ title: Definir callback de aviso Aspose – Guia completo para carregamento de d
 url: /pt/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # definir callback de aviso aspose – Guia Completo para Carregamento de Documentos Word
 
 Já se perguntou como **definir callback de aviso aspose** para nunca perder um alerta de substituição de fonte novamente? Você não está sozinho. Quando um DOCX referencia uma fonte que não está instalada, o Aspose.Words a substitui silenciosamente, e sem um callback adequado você pode nunca saber que algo mudou.
@@ -286,8 +282,3 @@ Experimente com seus próprios arquivos DOCX, ajuste o `FontSettings` e observe 
 
 - [Capturar Avisos de Substituição de Fonte em Java com Aspose.Words – Guia Completo](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Como Definir LoadOptions no Aspose.Words para Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

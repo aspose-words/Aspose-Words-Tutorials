@@ -36,10 +36,6 @@ title: Jak odzyskać pliki docx przy użyciu Aspose.Words dla Pythona
 url: /pl/python/document-options-and-settings/how-to-recover-docx-files-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odzyskać pliki docx przy użyciu Aspose.Words dla Pythona
 
 Jeśli potrzebujesz **how to recover docx** plików, które zostały uszkodzone podczas transferu, edycji lub przechowywania, ten przewodnik pokaże Ci niezawodne rozwiązanie. Włączając tryb odzyskiwania, ładując uszkodzony dokument i wyświetlając liczbę stron, uzyskasz szybkie potwierdzenie, że plik został pomyślnie otwarty.
@@ -233,8 +229,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Odzyskaj uszkodzony DOCX – otwórz i załaduj dokument Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Odzyskaj uszkodzony DOCX i konwertuj Word do Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

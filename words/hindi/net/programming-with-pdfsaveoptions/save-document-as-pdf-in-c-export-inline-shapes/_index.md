@@ -44,10 +44,6 @@ title: C# में दस्तावेज़ को PDF के रूप म�
 url: /hi/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में दस्तावेज़ को PDF के रूप में सहेजें – इनलाइन शैप्स निर्यात करें
 
 क्या आपने कभी सोचा है कि **save document as PDF** को सीधे C# से कैसे सहेजा जाए बिना फ्लोटिंग इमेज़ की लेआउट खोए? आप अकेले नहीं हैं। कई डेवलपर्स को समस्या आती है जब Word फ़ाइल में चित्र या टेक्स्ट बॉक्स होते हैं जो टेक्स्ट के ऊपर फ़्लोट करते हैं—ये तत्व अक्सर गायब हो जाते हैं या शिफ्ट हो जाते हैं जब आप बस `doc.Save("output.pdf")` को कॉल करते हैं।  
@@ -225,8 +221,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [Aspose.Words के साथ docx को pdf के रूप में सहेजें – पूर्ण C# गाइड](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Aspose.Words के साथ Word को PDF के रूप में सहेजें – पूर्ण C# गाइड](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

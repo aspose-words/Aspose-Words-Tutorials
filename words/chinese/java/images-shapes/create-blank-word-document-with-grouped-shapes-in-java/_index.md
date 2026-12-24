@@ -34,10 +34,6 @@ title: 在 Java 中创建带有分组形状的空白 Word 文档
 url: /zh/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 创建带有组合形状的空白 Word 文档
 
 如果您需要 **create blank Word document**，且其中包含多个形状作为一个整体排列，本教程将一步步演示完整可运行的示例，展示 **how to group shape** 对象、调整它们的尺寸以及使用 Aspose.Words for Java **add shapes to Word** 的方法。
@@ -189,7 +185,6 @@ public class GroupShapeDemo {
 
 ---
 
-
 ## 接下来您可以学习什么？
 
 以下教程与本指南紧密相关，进一步扩展了本教程中展示的技术。每篇资源均提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中尝试不同实现方式。
@@ -197,8 +192,3 @@ public class GroupShapeDemo {
 - [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
 - [Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [使用 Aspose.Words for .NET 在 Word 文档中插入形状](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

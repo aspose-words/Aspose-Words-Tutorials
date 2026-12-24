@@ -23,10 +23,6 @@ title: استعادة ملفات DOCX التالفة وتحويل Word إلى Ma
 url: /ar/python/document-conversion/recover-corrupted-docx-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة ملف DOCX التالف وتحويل Word إلى Markdown
 
 هل واجهت صعوبة في **استعادة ملفات docx التالفة** وتساءلت إذا كان بإمكانك تحويلها إلى Markdown نظيف؟ لست وحدك. في العديد من خطوط الأنابيب الواقعية يظهر مستند Word معطوب، وتحتاج إلى إنقاذ المحتوى، وإدراج الصور، وحتى تصدير الصيغ الرياضية كـ LaTeX—أحيانًا مع الحاجة إلى نسخة PDF/UA.
@@ -205,8 +201,3 @@ print("✅ Recovery and conversion complete! Check output.md and output.pdf.")
 ما الخطوة التالية؟ جرّب استبدال `MarkdownSaveOptions` بـ `HtmlSaveOptions` إذا كنت تحتاج HTML بدلاً من Markdown، أو استكشف علامات `PdfSaveOptions` للتشفير والتوقيعات الرقمية. وضع الاستعادة نفسه يعمل مع ملفات `.dotx` و `.rtf`، لذا يمكنك توسيع نطاق أدوات إصلاح المستندات الخاصة بك.
 
 هل لديك تعديل ترغب في مشاركته—ربما رد نداء مخصص لتضمين SVGs؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

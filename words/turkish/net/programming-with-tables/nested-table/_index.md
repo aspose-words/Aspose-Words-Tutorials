@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İç içe geçmiş tablo
 
 ## giriiş
@@ -147,14 +141,3 @@ Aspose.Words for .NET, DOC, DOCX, RTF ve daha fazlası dahil olmak üzere çok �
 ### Aspose.Words for .NET desteğini nasıl alabilirim?
 
 Destek alabilirsiniz [Aspose.Words Destek Forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

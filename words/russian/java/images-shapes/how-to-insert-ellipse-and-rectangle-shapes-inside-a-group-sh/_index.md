@@ -36,10 +36,6 @@ title: Как вставить эллипс и прямоугольник в г�
 url: /ru/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставить эллипс и прямоугольник в группу фигур с Aspose.Words
 
 Если вам нужно узнать **how to insert ellipse** в документ Word программно, это руководство показывает полный процесс. Вы также увидите **how to add rectangle** shape, узнаете **move cursor to shape**, и откроете **how to create group shape**, который содержит несколько графических объектов.
@@ -171,8 +167,3 @@ class GroupShapeDemo
 
 - [How to create blank Word document and add a hidden ellipse shape in C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [How to create group shape docx and add interactive controls in C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

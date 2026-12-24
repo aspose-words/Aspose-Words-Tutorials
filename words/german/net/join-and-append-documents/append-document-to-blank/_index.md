@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument an leeres Feld anhängen
 
 ## Einführung
@@ -143,14 +137,3 @@ Ja, Aspose.Words unterstützt verschiedene Dokumentformate und Sie können versc
 ### Wie kann ich das Problem beheben, wenn das angehängte Dokument nicht richtig aussieht?
 
 Überprüfen Sie vor dem Anhängen, ob das Zieldokument vollständig leer ist. Überschüssiger Inhalt kann zu Formatierungsproblemen führen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chia tài liệu Word theo phần HTML
 
 ## Giới thiệu
@@ -107,14 +101,3 @@ Bạn có thể tìm thấy tài liệu toàn diện về [Trang tài liệu Asp
 ### Tôi có thể chuyển đổi tài liệu Word sang những định dạng nào khác?
 
 Aspose.Words for .NET hỗ trợ nhiều định dạng khác nhau, bao gồm PDF, DOCX, TXT và nhiều định dạng khác nữa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

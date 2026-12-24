@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में टेक्स्ट ढूँढना और बदलना
-
 
 ## जावा के लिए Aspose.Words में टेक्स्ट ढूँढने और बदलने का परिचय
 
@@ -364,14 +357,3 @@ Aspose.Words for Java, Word दस्तावेज़ों में टे�
 ### UseLegacyOrder विकल्प किसके लिए है?
 
 The `UseLegacyOrder` विकल्प में `FindReplaceOptions` आपको खोज और प्रतिस्थापन संचालन करते समय विरासत क्रम का उपयोग करने की अनुमति देता है। यह कुछ परिदृश्यों में उपयोगी हो सकता है जहां विरासत क्रम व्यवहार वांछित है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

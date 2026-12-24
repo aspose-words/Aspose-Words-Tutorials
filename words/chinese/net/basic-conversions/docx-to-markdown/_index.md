@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Docx 文件转换为 Markdown
 
 ## 介绍
@@ -74,15 +68,3 @@ Aspose.Words 支持多种文档格式，包括 DOCX、DOC、PDF、HTML 和 Markd
 
 ### 我可以在哪里获得 Aspose.Words for .NET 的社区支持？
 您可以找到社区支持并与其他用户互动 [这里](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

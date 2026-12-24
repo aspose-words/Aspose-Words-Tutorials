@@ -37,10 +37,6 @@ title: जावा में एक खाली वर्ड दस्ता�
 url: /hi/java/images-shapes/create-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # खाली Word दस्तावेज़ बनाएं और Java में शैप्स को समूहित करें
 
 यदि आपको प्रोग्रामेटिक रूप से **खाली Word दस्तावेज़ बनाना** है, तो Aspose.Words for Java इसे सरल बनाता है। यह ट्यूटोरियल आपको बिल्कुल दिखाता है कि कैसे **खाली Word दस्तावेज़ बनाएं**, **Word में शैप्स को समूहित करें**, **रंगीन आयताकार शैप लागू करें**, और अंत में **दस्तावेज़ को docx के रूप में सहेजें**। अंत तक आपके पास एक पुन: उपयोग योग्य कोड स्निपेट होगा जिसे आप किसी भी Java प्रोजेक्ट में डाल सकते हैं।
@@ -240,8 +236,3 @@ public class GroupShapeDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 将 DOCX 导出为 Markdown – 完整 C# 指南
 url: /zh/java/document-conversion-and-export/export-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 DOCX 导出为 Markdown – 完整 C# 指南
 
 是否曾经需要 **export DOCX as markdown**，但不确定该使用哪个 API 调用？你并不是唯一遇到这种情况的人——许多开发者在想要获得干净、适合版本控制的 Word 文件表示时都会碰到这道墙。  
@@ -226,8 +222,3 @@ A: Aspose.Words 通过 `MarkdownSaveOptions` 提供细粒度控制，原生 .NET
 准备好升级了吗？尝试转换包含复杂表格的 DOCX，然后使用 `ExportTableAsHtml` 进行实验，观察差异，或将生成的 markdown 输入到像 Hugo 这样的静态站点生成器中。可能性无限，随着每一次迭代，你的工作流会变得更加顺畅。
 
 祝编码愉快，愿你的 markdown 永远像代码一样干净！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

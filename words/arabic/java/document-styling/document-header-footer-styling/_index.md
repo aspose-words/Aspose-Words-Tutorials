@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق رأس وتذييل المستند
 
 هل ترغب في تحسين مهاراتك في تنسيق المستندات باستخدام جافا؟ في هذا الدليل الشامل، سنشرح لك عملية تنسيق رؤوس وتذييلات المستندات باستخدام Aspose.Words لجافا. سواء كنت مطورًا محترفًا أو بدأت رحلتك للتو، ستساعدك تعليماتنا التفصيلية وأمثلة الكود المصدري على إتقان هذا الجانب الحيوي من معالجة المستندات.
-
 
 ## مقدمة
 
@@ -132,13 +125,3 @@ header.getFirstParagraph().getParagraphFormat().setAlignment(ParagraphAlignment.
 تذكر أن تتدرب على هذه المهارات وتجرب أنماطًا مختلفة للعثور على الأسلوب الأنسب لمستنداتك. يُمكّنك Aspose.Words for Java من التحكم الكامل في تنسيق مستنداتك، مما يفتح لك آفاقًا لا حصر لها لإنشاء محتوى رائع.
 
 لذا، انطلق وابدأ بإنشاء مستندات تترك انطباعًا دائمًا. خبرتك المكتسبة حديثًا في تنسيق رؤوس وتذييلات المستندات ستضعك بلا شك على طريق الكمال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

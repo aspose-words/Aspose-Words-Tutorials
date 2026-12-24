@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reemplazar texto en el pie de página
 
 ## Introducción
@@ -114,14 +108,3 @@ Sí, Aspose.Words admite el uso de expresiones regulares para operaciones de bú
 
 ### ¿Cómo manejo múltiples pies de página en un documento?
 Si su documento tiene varias secciones con diferentes pies de página, repita cada sección y aplique el reemplazo de texto para cada pie de página individualmente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

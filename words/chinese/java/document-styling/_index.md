@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档样式
-
 
 Aspose.Words for Java 提供了强大的文档样式工具，帮助开发人员轻松提升文档的外观和布局。在这些全面的教程中，我们将深入探讨如何使用 Aspose.Words for Java 进行文档样式设计，重点介绍各种格式选项，以创建美观且专业的文档。从调整字体样式、颜色和大小，到自定义段落间距和对齐方式，这些教程涵盖了文档样式设计的所有可能性。无论您是初学者还是经验丰富的开发人员，这些循序渐进的指南都将帮助您掌握文档样式设计，并将您的文档处理技能提升到更高的水平。
 
@@ -59,13 +52,3 @@ Aspose.Words for Java 提供了强大的文档样式工具，帮助开发人员�
 学习如何使用 Aspose.Words for Java 更改 DOCX 文档中脚注的间距。提供源代码示例和完整步骤。
 ### [如何在 Java 中使用 Aspose.Words 编辑脚注](./how-to-edit-footnote-in-java-with-aspose-words/)
 学习如何使用 Aspose.Words for Java 编辑文档中的脚注，包含示例代码。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: WordからアクセシブルPDFを作成する – 完全プログラミ�
 url: /ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word からアクセシブルな PDF を作成 – 完全プログラミングガイド
 
 Word 文書から **アクセシブルな PDF** を直接作成したいけれど、どの設定を変更すればよいか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。単に `doc.Save()` を呼び出すだけでは、PDF/UA‑2 準拠に必要なアクセシビリティ情報が自動的に埋め込まれません。  
@@ -298,13 +294,7 @@ Aspose.Words を使用して Word 文書から **アクセシブルな PDF** を
 
 ![アクセシブルな PDF の例](https://example.com/images/create-accessible-pdf.png "アクセシブルな PDF の例")
 
-
 ## 次に学ぶべきこと
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

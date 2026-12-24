@@ -55,10 +55,6 @@ title: Insert rectangle shape in Word with C# – complete guide
 url: /net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert rectangle shape in Word with C# – complete guide
 
 If you need to **insert rectangle shape** in a Word document using C#, this guide shows you the exact steps. You will also learn **how to hide shape** so it does not appear in the final file, which answers the common query **hide shape in Word** and demonstrates how to **create hidden shape** programmatically.
@@ -212,15 +208,8 @@ Next, you might explore **how to hide shape** based on user input, or combine hi
 
 Feel free to experiment with different dimensions, colors, and visibility settings. If you encounter any issues, revisit the steps above or consult the Aspose.Words documentation for deeper API details. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

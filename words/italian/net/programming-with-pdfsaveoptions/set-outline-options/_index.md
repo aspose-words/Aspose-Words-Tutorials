@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostare le opzioni di struttura in un documento PDF
 
 ## Introduzione
@@ -109,14 +103,3 @@ Sì, è possibile rimuovere i contorni utilizzando un software di modifica PDF, 
 ### Quali altre opzioni di salvataggio PDF posso configurare con Aspose.Words?
 
 Aspose.Words offre diverse opzioni, come l'impostazione del livello di conformità PDF, l'incorporamento dei font e la regolazione della qualità delle immagini.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

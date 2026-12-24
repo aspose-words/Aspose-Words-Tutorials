@@ -50,10 +50,6 @@ title: Aspose.Words के साथ PNG को कैसे सहेजें 
 url: /hi/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ PNG कैसे सहेजें और आकार में छाया जोड़ें
 
 यदि आपको Word फ़ाइल से **PNG कैसे सहेजें** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान देता है। आप यह भी देखेंगे कि **आकार में छाया कैसे जोड़ें**, **दस्तावेज़ को PDF के रूप में सहेजें**, और **Word को PNG में निर्यात करें** Aspose.Words पर्यावरण से बाहर निकले बिना।
@@ -248,8 +244,3 @@ Aspose.Words `SaveFormat` द्वारा समर्थित सभी र
 
 - [Java में DOCX को PNG में कैसे बदलें – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Python में Aspose.Words का उपयोग करके Word दस्तावेज़ को PostScript के रूप में सहेजें: एक व्यापक गाइड](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

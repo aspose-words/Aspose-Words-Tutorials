@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tulajdonságok felsorolása
 
 ## Bevezetés
@@ -121,15 +115,3 @@ Igen, az Aspose.Words több .NET nyelvet is támogat, beleértve a VB.NET-et is.
 
 ### Hol találok további példákat?
 Nézd meg a [Aspose.Words .NET dokumentációhoz](https://reference.aspose.com/words/net/) további példákért és részletes információkért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

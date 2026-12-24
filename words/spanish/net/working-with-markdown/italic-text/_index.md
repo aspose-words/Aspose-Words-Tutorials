@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texto en cursiva
 
 ## Introducción
@@ -97,14 +91,3 @@ Usar `builder.Font.Italic` para comprobar si el formato de texto actual incluye 
 
 ### ¿Qué pasa si quiero que el texto esté en cursiva en un tamaño de fuente o color específico?
 Puede configurar propiedades adicionales como `builder.Font.Size = 14;` o `builder.Font.Color = Color.Red;` para personalizar aún más la apariencia del texto.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mhtml संसाधनों के लिए Cid URL निर्यात करें
 
 ## परिचय
@@ -114,14 +108,3 @@ MHTML संसाधनों के लिए Cid URL निर्यात �
 
 ### यदि मुझे कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?
 यदि आपको सहायता की आवश्यकता है, तो Aspose सहायता फ़ोरम पर जाएँ [यहाँ](https://forum.aspose.com/c/words/8) समुदाय और Aspose डेवलपर्स से सहायता के लिए।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

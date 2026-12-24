@@ -44,10 +44,6 @@ title: Erstelle einen Zusammenfassungsbericht in C# – Vollständige Schritt‑
 url: /de/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zusammenfassungsbericht in C# erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Word**‑Dokumente automatisch zusammenfassen kann, ohne Absätze per Hand zu kopieren und einzufügen? Sie sind nicht allein. Ob Sie eine schnelle Zusammenfassung für einen langen Bericht benötigen oder ein Dashboard mit prägnanten Erkenntnissen füttern wollen – die Möglichkeit, **summary report erstellen** programmatisch zu erzeugen, kann Stunden manueller Arbeit sparen.
@@ -320,13 +316,7 @@ Ersetzen Sie die Stub‑`Summarize`‑Methoden durch echte HTTP‑Aufrufe zu den
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Markdown aus Word erstellen – Vollständige C#‑Anleitung](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Ein Word‑Dokument mit Tabelle erstellen mit Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

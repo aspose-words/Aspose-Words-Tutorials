@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word 文書に図形を挿入する
 このガイドでは、Aspose.Words for .NETを使用して、テキストボックスなどの図形をWord文書に挿入および操作する方法を説明します。図形を絶対位置または相対位置で配置する方法、回転角度を設定する方法、そしてISO 29500:2008 Transitional DOCX形式で文書を保存する方法を学びます。 `OoxmlSaveOptions`この例では、Word 文書内の図形の操作が簡素化され、開発者は視覚的に魅力的なコンテンツを簡単に作成できるようになります。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 1. Aspose.Words for .NET をダウンロード:  
    Aspose.Words for .NETの最新バージョンは、 [ダウンロードページ](https://releases。aspose.com/words/net/).  
@@ -46,12 +34,3 @@
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumfelosztás
-
 
 A dokumentumok felosztása a szövegszerkesztés és a dokumentumfeldolgozás kulcsfontosságú aspektusa, amely lehetővé teszi a felhasználók számára, hogy nagy dokumentumokat kisebb, kezelhető részekre bontsák. Az Aspose.Words for Java átfogó oktatóanyagokat kínál a dokumentumok felosztásáról, lehetővé téve a fejlesztők számára, hogy hatékonyan osszák fel a dokumentumokat meghatározott kritériumok alapján.
 
@@ -43,13 +36,3 @@ Tanulja meg, hogyan végezhet dokumentumoldalak szétválasztását az Aspose.Wo
 Tanuld meg, hogyan kinyerheted a dokumentum tartalmát oldalakonként az Aspose.Words for Java használatával. Ez a lépésről lépésre szóló útmutató forráskóddal pillanatok alatt szakértővé tesz.
 ### [Dokumentumfelosztási és -kinyerési technikák](./document-splitting-extraction-techniques/)
 Tanulja meg a dokumentumok felosztását és kinyerését az Aspose.Words for Java segítségével. Lépésről lépésre útmutató forráskóddal a hatékony kezeléshez. Engedje szabadjára az Aspose erejét
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

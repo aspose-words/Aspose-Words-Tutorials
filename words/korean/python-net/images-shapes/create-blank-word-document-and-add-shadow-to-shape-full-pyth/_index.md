@@ -58,10 +58,6 @@ title: 빈 워드 문서 만들기 및 도형에 그림자 추가 – 전체 파
 url: /ko/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 Word 문서 만들기 및 도형에 그림자 추가 – 전체 Python 가이드
 
 처음부터 **create blank word document**를 만들고 도형에 은은한 그림자를 넣어야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 템플릿 엔진을 구축하든 보고서를 프로토타이핑하든, 도형에 그림자를 추가하는 방법을 마스터하면 Word 파일에 전문적인 마무리를 줄 수 있습니다.
@@ -263,8 +259,3 @@ print(f"Document saved to {output_path}")
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Word 문서 만들기 Java – 사각형 도형에 그림자 효과 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

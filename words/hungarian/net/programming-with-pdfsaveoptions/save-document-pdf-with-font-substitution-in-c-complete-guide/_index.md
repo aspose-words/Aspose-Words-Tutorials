@@ -33,10 +33,6 @@ title: PDF dokumentum mentése betűtípus helyettesítéssel C#-ban – Teljes 
 url: /hu/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum mentése betűtípus helyettesítéssel C#‑ban – Teljes útmutató
 
 Valaha is szükséged volt **save document pdf**-t egy Word fájlból menteni, de a betűtípusok rosszul jelennek meg a végső PDF‑ben? Nem vagy egyedül – a betűtípus-eltérések gyakori fejfájás, különösen akkor, ha a célgép nem rendelkezik az eredeti betűtípusokkal.  
@@ -239,8 +235,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Word mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Betűtípusok részhalmazának beágyazása PDF dokumentumba](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Betűtípusok beágyazása PDF dokumentumba](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

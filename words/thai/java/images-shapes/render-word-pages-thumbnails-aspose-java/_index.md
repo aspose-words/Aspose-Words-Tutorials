@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเรนเดอร์หน้าเอกสารเป็นภาพขนาดย่อโดยใช้ Aspose.Words สำหรับ Java
 
 ## การแนะนำ
@@ -215,13 +208,3 @@ A3: ใช่ โดยตั้งค่าคำแนะนำการเร
 
 **คำถามที่ 4: ปัญหาทั่วไปในการเรนเดอร์เอกสารคืออะไร**
 A4: ปัญหาทั่วไป ได้แก่ เส้นทางเอกสารไม่ถูกต้อง สิทธิ์ไม่เพียงพอ หรือข้อจำกัดหน่วยความจำ ตรวจสอบให้แน่ใจว่าสภาพแวดล้อมของคุณได้รับการกำหนดค่าอย่างถูกต้องเพื่อประสิทธิภาพที่เหมาะสมที่สุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Tạo tài liệu Word có biểu đồ tròn bằng Aspose.Words
 url: /vi/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word có biểu đồ tròn với Aspose.Words
 
 Nếu bạn cần **tạo tài liệu Word có biểu đồ tròn** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Chúng ta sẽ đi qua việc chèn biểu đồ, **tùy chỉnh màu sắc biểu đồ tròn**, và **thay đổi màu sắc lát cắt** bằng Aspose.Words cho .NET.
@@ -236,8 +232,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

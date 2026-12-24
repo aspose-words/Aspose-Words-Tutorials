@@ -31,10 +31,6 @@ title: DOCX als PDF speichern & fehlende Schriftarten mit Aspose.Words erkennen
 url: /de/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx als PDF speichern & fehlende Schriftarten mit Aspose.Words erkennen
 
 Haben Sie jemals **docx als pdf speichern** müssen, waren sich aber Sorgen, dass das resultierende PDF stillschweigend Schriftarten austauscht, die Sie nicht besitzen? Sie sind nicht allein. In vielen Unternehmens‑Pipelines ist eine fehlende‑Schrift‑Warnung der Unterschied zwischen einem professionell aussehenden Bericht und einem wirren Durcheinander.  
@@ -207,8 +203,3 @@ Viel Spaß beim Coden, und mögen Ihre PDFs stets mit den gewünschten Schriftar
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [PDF in Word‑Format (Docx) speichern](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina riga tramite segnalibro nel documento Word
 
 ## Introduzione
@@ -98,14 +92,3 @@ Sì, Aspose.Words per .NET fornisce vari metodi per esplorare e manipolare gli e
 
 ### Questo metodo funziona per tutti i tipi di documenti Word?
 Questo metodo funziona per i documenti compatibili con Aspose.Words per .NET. Assicurati che il formato del documento sia supportato.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

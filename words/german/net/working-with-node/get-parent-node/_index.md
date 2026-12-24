@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Übergeordneten Knoten abrufen
 
 ## Einführung
@@ -87,14 +81,3 @@ Ja, für den vollen Funktionsumfang benötigen Sie eine Lizenz. Sie können mit 
 
 ### Wo finde ich ausführlichere Dokumentation?
 Eine umfassende Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

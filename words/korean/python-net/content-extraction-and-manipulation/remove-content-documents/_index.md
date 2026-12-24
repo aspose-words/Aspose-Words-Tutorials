@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 콘텐츠 제거 및 정제
-
 
 ## Word 문서에서 콘텐츠 제거 및 정제 소개
 
@@ -150,14 +143,3 @@ pip install aspose-words
 ### Python용 Aspose.Words 문서는 어디에서 볼 수 있나요?
 
 자세한 문서와 API 참조는 다음에서 찾을 수 있습니다. [Python 문서용 Aspose.Words](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

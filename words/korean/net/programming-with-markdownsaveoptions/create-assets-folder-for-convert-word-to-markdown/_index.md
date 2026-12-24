@@ -31,10 +31,6 @@ title: 워드 파일을 마크다운으로 변환하기 위한 에셋 폴더 만
 url: /ko/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 변환하기 위한 Assets 폴더 만들기
 
 Word를 Markdown으로 변환할 때 **assets 폴더를 만들** 필요가 있었나요? DOCX에서 이미지를 추출한다면, 해당 폴더를 올바르게 설정하는 것이 원활한 변환의 첫 단계입니다.  
@@ -227,13 +223,7 @@ Assets folder: C:\Temp\Output\assets
 
 문제가 발생하거나 개선 아이디어가 있으면 아래에 댓글을 남겨 주세요.
 
-
 ## 관련 튜토리얼
 
 - [Word 이미지 저장 – Aspose를 사용한 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [C#에서 Word를 Markdown으로 변환 – 이미지 추출 전체 가이드](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

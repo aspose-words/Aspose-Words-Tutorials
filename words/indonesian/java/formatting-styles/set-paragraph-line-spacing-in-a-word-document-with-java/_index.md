@@ -49,10 +49,6 @@ title: Atur spasi baris paragraf dalam dokumen Word dengan Java
 url: /id/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur jarak baris paragraf dalam dokumen Word dengan Java
 
 Jika Anda perlu **mengatur jarak baris paragraf** dalam dokumen Word, tutorial ini menunjukkan cara melakukannya dengan Java dan Aspose.Words. Anda juga akan belajar **cara mengatur jarak baris** untuk pemisah catatan kaki—sebuah kebutuhan umum saat memformat dokumen profesional.
@@ -215,8 +211,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara mengatur opsi di Aspose.Words untuk Java – panduan lengkap](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Ubah Jarak Paragraf Asia dan Inden dalam Dokumen Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

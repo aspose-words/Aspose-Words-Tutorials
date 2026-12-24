@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Webextension
 
 Hướng dẫn Aspose.Words for .NET về Xử lý Words với WebExtensions hướng dẫn bạn các tính năng nâng cao của Xử lý Words với Web Extensions trong tài liệu Word của bạn. Hướng dẫn trình bày chi tiết cách sử dụng API Aspose.Words để tạo, chỉnh sửa và xóa tiện ích mở rộng web, cũng như tương tác với mã JavaScript được nhúng trong tài liệu Word.
@@ -25,14 +19,3 @@ Bằng cách làm theo các hướng dẫn này, bạn sẽ có thể khai thác
 | Tiêu đề | Mô tả |
 | --- | --- |
 | [Sử dụng Bảng tác vụ của Tiện ích mở rộng Web](./using-web-extension-task-panes/) | Tìm hiểu cách thêm và cấu hình Bảng tác vụ mở rộng web trong tài liệu Word bằng Aspose.Words cho .NET trong hướng dẫn chi tiết từng bước này. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

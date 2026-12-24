@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Revizyonlarının İzlenmesi ve İncelenmesi
-
 
 Belge revizyonu ve takibi, işbirlikçi çalışma ortamlarının önemli yönleridir. Aspose.Words for Python, belge revizyonlarının etkili bir şekilde izlenmesini ve incelenmesini kolaylaştırmak için güçlü araçlar sunar. Bu kapsamlı kılavuzda, Aspose.Words for Python kullanarak bunu adım adım nasıl başaracağınızı inceleyeceğiz. Bu eğitimin sonunda, revizyon takibi yeteneklerini Python uygulamalarınıza nasıl entegre edeceğiniz konusunda sağlam bir anlayışa sahip olacaksınız.
 
@@ -131,14 +124,3 @@ Evet, Aspose.Words kullanarak belgenizi farklı biçimlere dönüştürdüğün�
 ### Revizyonları programatik olarak nasıl kabul veya reddedebilirim?
 
 Aspose.Words'ün API fonksiyonlarını kullanarak revizyon koleksiyonunda yineleme yapabilir ve her bir revizyonu programlı olarak kabul edebilir veya reddedebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Word dokumentum programozott szerkesztése és parancsgomb hozzáadása
 url: /hu/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum programozott szerkesztése és parancsgomb hozzáadása
 
 Ha **edit Word document programmatically**, a leggyorsabb módja az Aspose.Words API használata. Ez a bemutató pontosan megmutatja, **how to add button** vezérlőket, konfigurálja a feliratukat, és **set command button name**, hogy a dokumentum egyszerű űrlapként működhessen. A végére egy teljesen szerkeszthető *.docx* lesz, amely egy funkcionális parancsgombot tartalmaz, készen áll a downstream processing-re.
@@ -256,8 +252,3 @@ Nyugodtan kísérletezz a gomb méretével, pozíciójával és eseménykezelés
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Word dokumentum programozott létrehozása és ActiveX gomb hozzáadása](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

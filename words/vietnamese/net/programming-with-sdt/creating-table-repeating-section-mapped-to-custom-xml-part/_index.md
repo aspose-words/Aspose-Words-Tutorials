@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Bảng Lặp Lại Phần Ánh Xạ Đến Phần Xml Tùy Chỉnh
 
 ## Giới thiệu
@@ -128,14 +122,3 @@ Có, bạn có thể cấu trúc phần XML tùy chỉnh của mình với bất
 
 ### Làm thế nào để thêm nhiều hàng hơn vào phần lặp lại?
 Phần lặp lại sẽ tự động sao chép cấu trúc hàng cho từng mục trong đường dẫn XML được ánh xạ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 병합
 
 ## 소개
@@ -120,14 +114,3 @@ Aspose.Words는 다음과 같은 다양한 병합 형식 모드를 제공합니�
 ### Aspose.Words for .NET을 사용하여 다른 파일 형식을 병합할 수 있나요?
 
 네, Aspose.Words는 DOCX, PDF, HTML 등 다양한 파일 형식의 병합을 지원합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

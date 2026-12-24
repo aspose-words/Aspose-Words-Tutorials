@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Struktur Dokumen dan Manipulasi Konten
-
 
 ## Pengantar Struktur Dokumen dan Manipulasi Konten di Aspose.Words Tutorial
 
@@ -70,13 +63,3 @@ Pelajari cara mengelola bagian dan tata letak dokumen dengan Aspose.Words untuk 
 Tingkatkan visual dokumen menggunakan Aspose.Words Python! Pelajari langkah demi langkah cara membuat dan menyesuaikan kotak teks dalam dokumen Word. Tingkatkan tata letak, pemformatan, dan gaya konten untuk dokumen yang menarik.
 ### [Membuka Kunci Otomatisasi Tingkat Lanjut dengan Makro VBA di Dokumen Word](./document-vba-macros/)
 Buka kunci otomatisasi tingkat lanjut dalam dokumen Word menggunakan API Python Aspose.Words dan makro VBA. Pelajari langkah demi langkah dengan kode sumber dan Tanya Jawab Umum. Tingkatkan produktivitas sekarang. Akses di [Link].
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

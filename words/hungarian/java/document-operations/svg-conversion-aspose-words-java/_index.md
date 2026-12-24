@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató az SVG konvertáláshoz az Aspose.Words segítségével Java-ban: Erőforrás-kezelés és speciális beállítások
 
 ## Bevezetés
@@ -212,13 +205,3 @@ maximális képfelbontás beállításával egyensúlyt teremthet a vizuális h�
 
 ## Következtetés
 Ez az útmutató átfogó áttekintést nyújtott a Word dokumentumok SVG formátumba konvertálásának módjáról az Aspose.Words for Java segítségével. Ezen speciális beállítások megértésével és alkalmazásával biztosíthatja az Ön igényeire szabott, kiváló minőségű SVG kimeneteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

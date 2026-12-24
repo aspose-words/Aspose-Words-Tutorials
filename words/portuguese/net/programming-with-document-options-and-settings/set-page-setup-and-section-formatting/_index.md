@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir configuração de página e formatação de seção
 
 ## Introdução
@@ -107,15 +101,3 @@ Você pode obter um teste gratuito no [Página de lançamentos do Aspose](https:
 ### Onde posso encontrar suporte para o Aspose.Words para .NET?
 
 Para obter suporte, você pode visitar o [Fórum de suporte Aspose.Words](https://forum.aspose.com/c/words/8) onde você pode fazer perguntas e obter ajuda da comunidade e dos desenvolvedores do Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

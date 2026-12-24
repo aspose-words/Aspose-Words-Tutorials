@@ -7,12 +7,7 @@ weight: 14
 url: /vi/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khám phá chú thích cuối trang và chú thích cuối văn bản trong tài liệu Word
-
 
 Chú thích cuối trang và chú thích cuối văn bản là những thành phần thiết yếu trong tài liệu Word cho phép bạn cung cấp thông tin hoặc tài liệu tham khảo bổ sung mà không làm gián đoạn luồng nội dung chính của bạn. Những công cụ này thường được sử dụng trong văn bản học thuật, chuyên nghiệp và thậm chí là sáng tạo để tăng cường sự rõ ràng và độ tin cậy cho tác phẩm của bạn. Trong hướng dẫn này, chúng ta sẽ khám phá cách sử dụng chú thích cuối trang và chú thích cuối văn bản hiệu quả trong tài liệu Word của bạn bằng cách sử dụng API Aspose.Words for Python.
 
@@ -113,9 +108,3 @@ Bạn có thể sắp xếp lại chú thích cuối trang hoặc chú thích cu
 ### Tôi có thể chuyển đổi chú thích cuối trang thành chú thích cuối trang không?
 
 Có, bạn có thể chuyển đổi chú thích thành chú thích cuối văn bản bằng Aspose.Words cho Python bằng cách xóa chú thích và tạo chú thích cuối văn bản tương ứng vào vị trí đó.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

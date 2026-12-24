@@ -22,10 +22,6 @@ title: docx를 markdown으로 저장 – 이미지 추출이 포함된 전체 C#
 url: /ko/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 저장 – 완전한 C# 튜토리얼
 
 임베디드된 그림을 유지하면서 **docx를 markdown으로 저장**해야 할 때가 있었나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 변환 과정에서 이미지가 사라져 Markdown 파일이 빈 화면처럼 보이는 문제에 부딪히곤 합니다. 이 가이드에서는 **워드를 markdown으로 변환**할 뿐만 아니라 **이미지를 추출하는 방법**, 자동으로 **Resources 폴더를 생성**하고, 깔끔한 출력물을 위해 **markdown 옵션을 올바르게 구성하는 방법**을 단계별로 살펴보겠습니다.
@@ -228,8 +224,3 @@ Aspose는 SVG를 별도 리소스 유형으로 취급합니다. 콜백에서 `ar
 - Aspose의 다른 출력 형식(HTML, PDF 등)도 살펴보고 동일한 콜백 패턴이 어떻게 작동하는지 확인해 보세요.
 
 더 궁금한 시나리오가 있나요? 댓글을 남기거나 Aspose 포럼에 새 이슈를 열어 주세요. 즐거운 변환 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

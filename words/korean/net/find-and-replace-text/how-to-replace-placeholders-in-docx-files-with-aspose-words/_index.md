@@ -31,10 +31,6 @@ title: Aspose.Words를 사용하여 docx 파일의 자리 표시자를 교체하
 url: /ko/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx 파일에서 자리 표시자를 Aspose.Words 로 교체하는 방법
 
 docx 파일에서 **자리 표시자를 교체**해야 하는 경우, 이 가이드는 Aspose.Words for .NET을 사용하여 수행하는 방법을 보여줍니다. 또한 **데이터로 워드 템플릿을 채우는** 방법을 배워 자동으로 개인화된 문서를 생성할 수 있습니다.
@@ -273,8 +269,3 @@ Aspose.Words는 저장 시 스트리밍 방식으로 문서를 처리합니다. 
 - [Aspose.Words를 사용하여 워드 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Aspose.Words for .NET을 사용하여 워드 문서에 동적 머리글 날짜 삽입](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Aspose.Words로 빈 워드 문서 만들기 – 단계별 가이드](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

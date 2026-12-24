@@ -34,10 +34,6 @@ title: إدراج زر أمر في مستند باستخدام عناصر تحك
 url: /ar/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج زر أمر في مستند باستخدام عناصر تحكم ActiveX
 
 إذا كنت بحاجة إلى **إدراج زر أمر** في مستند، فإن هذا الدرس يوضح العملية بالكامل. سترى كيف تضيف زرًا تفاعليًا، وتحدد تسميته، وتدمج عنصر تحكم ActiveX ببضع أسطر من الشيفرة فقط.
@@ -196,8 +192,3 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 - [كيفية إدراج زر ActiveX في Word – تعيين تسمية الزر](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [كيفية تعيين موضع الزر في مستند Word باستخدام Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [إنشاء مستند Word فارغ وإضافة زر ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

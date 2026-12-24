@@ -24,11 +24,6 @@ title: 将 docx 保存为 markdown 并提取图片 – C# 指南
 url: /zh/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 markdown 并提取图片 – 完整 C# 指南
 
 是否曾经需要 **将 docx 保存为 markdown**，同时保留 Word 文件中所有的图片、图表或 SVG？你并不是唯一遇到这个难题的人。在许多项目中——静态站点生成器、文档流水线或简单的笔记工具——我们都必须 **将 word 转换为 markdown** 并保留资源，否则生成的文件就像一座鬼城。
@@ -253,8 +248,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | Question | Answer |
 |----------|--------|
 | *Do I need a license for Aspose.Words?* | The library works in
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

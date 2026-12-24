@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar para Markdown com alinhamento de conteúdo de tabela
 
 ## Introdução
@@ -123,15 +117,3 @@ Sim, o Aspose.Words suporta a exportação de vários elementos como títulos, l
 
 ### Onde posso obter suporte se tiver problemas?
 Você pode obter suporte do [Fórum de Suporte Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

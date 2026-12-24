@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 移动到 Word 文档中的部分
 
 ## 介绍
@@ -103,15 +97,3 @@ Aspose.Words for .NET 让您能够轻松通过编程操作 Word 文档。按照�
 
 ### 我可以在商业项目中使用 Aspose.Words for .NET 吗？
 是的，但您需要从 [购买链接](https://purchase。aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Aspose.Words を使用して docx を LaTeX 付きの markdown として�
 url: /ja/python/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して LaTeX 付きで docx を markdown に保存する方法
 
 複雑な数式をそのまま保持しながら **docx を markdown に保存** したい場合は、このガイドが手順を示します。また、**Word を markdown に変換** し、**数式を LaTeX 形式でエクスポート** する方法も、数行の Python コードで実現できます。
@@ -235,8 +231,3 @@ Aspose.Words for Python を使って LaTeX 数式付きで **docx を markdown �
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Convert DOCX to Markdown – Complete Guide Using Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toevoegen met importformaatopties
 
 ## Invoering
@@ -112,14 +106,3 @@ Meestal worden afbeeldingen naadloos verwerkt, maar zorg ervoor dat uw bron- en 
 
 ###ment voordat u opslaat?
 U kunt het document weergeven in een stream of een viewer in uw toepassing gebruiken om een voorbeeld ervan te bekijken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

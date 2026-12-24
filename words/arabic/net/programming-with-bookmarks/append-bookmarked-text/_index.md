@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة نص مُضاف إلى الإشارات المرجعية في مستند Word
 
 ## مقدمة
@@ -130,14 +124,3 @@ dstDoc.Save("appended_document.docx");
 
 ### ماذا لو كنت بحاجة إلى إضافة نص من إشارة مرجعية إلى قسم جديد؟
 يمكنك إنشاء قسم جديد في المستند الوجهة وإضافة النص إليه.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: 从 Word 创建 markdown – 完整的 C# 指南
 url: /zh/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建 Markdown – 完整 C# 指南
 
 是否曾经需要**从 Word 创建 markdown**但不确定从何入手？在本教程中，我们将逐步演示将 DOCX 文件转换为 Markdown 的确切步骤，保留公式以及通常会丢失的各种细微格式。  
@@ -288,10 +284,3 @@ A: 可以，您可以实例化不同的 `SaveOptions`（例如 `HtmlSaveOptions`
 - [使用 Aspose Words 将 Docx 转换为 Markdown 完整指南](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [将 Docx 转换为 Markdown 并导出数学公式为 LaTeX](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [如何从 Word 导出 Markdown 步骤指南（Java）](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

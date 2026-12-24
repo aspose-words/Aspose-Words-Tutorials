@@ -42,10 +42,6 @@ title: 建立新 Word 文件 – 添加結構化標籤的逐步指南
 url: /zh-hant/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立新 Word 文件 – Adding Structured Document Tag
 
 Ever wondered how to **create new word document** that already contains a ready‑to‑use placeholder for user input? You're not the only one. In many business apps you need a Word file with a control—think of a form field that says “Enter text here” until the user types something.  
@@ -211,8 +207,3 @@ Successfully created new word document with a control at: C:\YourProject\output.
 - [建立新 Word 文件](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [使用 Aspose.Words for .NET 建立 Word 文件](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [使用 Aspose.Words 建立含表格的 Word 文件](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

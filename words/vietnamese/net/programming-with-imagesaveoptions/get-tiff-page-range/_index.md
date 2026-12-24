@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Phạm vi Trang Tiff
 
 ## Giới thiệu
@@ -114,14 +108,3 @@ Có, bạn có thể sử dụng Aspose.Words để thêm chú thích hoặc hì
 ### Aspose.Words hỗ trợ những định dạng hình ảnh nào khác cho .NET?
 
 Aspose.Words cho .NET hỗ trợ nhiều định dạng hình ảnh, bao gồm PNG, JPEG, BMP và GIF. Bạn có thể chỉ định định dạng mong muốn trong `ImageSaveOptions`.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

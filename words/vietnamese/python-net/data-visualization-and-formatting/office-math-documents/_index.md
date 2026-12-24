@@ -7,12 +7,7 @@ weight: 12
 url: /vi/python-net/data-visualization-and-formatting/office-math-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Office Math cho các biểu thức toán học nâng cao
-
 
 ## Giới thiệu về Office Math
 
@@ -163,9 +158,3 @@ Hoàn toàn có thể chèn nhiều biểu thức toán học phức tạp bằn
 ### Tôi có thể tìm thêm tài nguyên về cách làm việc với Aspose.Words cho Python ở đâu?
 
 Để biết thêm tài liệu và ví dụ chi tiết, hãy truy cập[Tài liệu tham khảo API Aspose.Words cho Python](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

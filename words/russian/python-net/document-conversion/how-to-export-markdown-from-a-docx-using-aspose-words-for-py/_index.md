@@ -37,10 +37,6 @@ title: Как экспортировать markdown из DOCX с помощью 
 url: /ru/python/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать markdown из DOCX с помощью Aspose.Words for Python
 
 Если вам нужно **how to export markdown** из документа Word, это руководство предоставляет готовое решение. Вы увидите, как **convert docx to markdown**, как **convert equations to LaTeX**, как **save document as txt**, и **how to save pdf** — всё с помощью единственного скрипта Aspose.Words for Python.
@@ -216,8 +212,3 @@ for filename in os.listdir(input_folder):
 - [Как сохранить docx как markdown с LaTeX, используя Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
 - [Как экспортировать LaTeX из Word – Конвертировать DOCX в Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [Как сохранить PDF и конвертировать DOCX в Markdown](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

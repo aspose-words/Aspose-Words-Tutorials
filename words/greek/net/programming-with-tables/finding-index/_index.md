@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύρεση Ευρετηρίου
 
 ## Εισαγωγή
@@ -105,14 +99,3 @@ Console.WriteLine("\nCell index is " + cellIndex);
 
 ### Μπορώ να τροποποιήσω τις ιδιότητες ενός συγκεκριμένου κελιού χρησιμοποιώντας τον δείκτη του;
 Ναι, μόλις έχετε το ευρετήριο κελιών, μπορείτε εύκολα να τροποποιήσετε τις ιδιότητές του, όπως κείμενο, μορφοποίηση και άλλα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

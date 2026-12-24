@@ -22,10 +22,6 @@ title: How to Save Word as Markdown – Complete C# Guide
 url: /net/programming-with-markdownsaveoptions/how-to-save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save Word as Markdown – Complete C# Guide
 
 Ever wondered **how to save Word as Markdown** without losing any of those embedded pictures, audio clips, or other resources? You're not the only one—developers constantly hit this snag when they need a lightweight, web‑ready version of a Word file.  
@@ -251,8 +247,3 @@ namespace WordToMarkdownDemo
 
                 // Update the Markdown
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

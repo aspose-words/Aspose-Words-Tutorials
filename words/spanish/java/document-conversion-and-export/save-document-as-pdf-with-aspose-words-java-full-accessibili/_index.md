@@ -69,10 +69,6 @@ title: Guardar documento como PDF con Aspose.Words Java – Guía completa de ac
 url: /es/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar documento como PDF con Aspose.Words Java – Guía completa de accesibilidad
 
 ¿Alguna vez te has preguntado cómo **guardar documento como PDF** manteniéndolo accesible para lectores de pantalla? No estás solo. Muchos desarrolladores necesitan *convertir docx a pdf* y seguir cumpliendo con los estándares PDF/UA‑2, especialmente cuando la fuente contiene reglas horizontales que deben etiquetarse correctamente. En este tutorial recorreremos paso a paso cómo **guardar documento como PDF** usando Aspose.Words para Java, **añadir accesibilidad al PDF** de forma automática y garantizar que cada regla horizontal esté **etiquetada** como un artefacto.
@@ -272,8 +268,3 @@ Acabamos de demostrar cómo **guardar documento como pdf** con Aspose.Words para
 - [Cómo guardar documento como pdf con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convertir DOCX a PDF en Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

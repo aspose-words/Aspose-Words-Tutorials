@@ -61,10 +61,6 @@ title: Cara menyimpan dokumen sebagai PDF dengan bentuk persegi panjang khusus d
 url: /id/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan dokumen sebagai PDF dengan bentuk persegi panjang khusus di Python
 
 Jika Anda perlu **save document as PDF** sambil menambahkan grafik khusus, panduan ini akan menunjukkan caranya. Kami akan melangkah melalui pembuatan file Word kosong, **drawing a rectangle shape**, mengatur ukurannya, menerapkan bayangan yang terlihat, dan akhirnya **export Word to PDF** menggunakan pustaka Aspose.Words untuk Python.
@@ -223,8 +219,3 @@ Ekstensi ini mengikuti pola yang sama: buat bentuk, konfigurasikan propertinya, 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Simpan Dokumen sebagai PDF dengan Aspose.Words – Panduan Lengkap C#](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

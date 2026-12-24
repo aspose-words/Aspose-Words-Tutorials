@@ -35,10 +35,6 @@ title: كيفية تنسيق السلاسل في مخطط خطي في Word با�
 url: /ar/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنسيق السلاسل في مخطط خطي في Word باستخدام C#
 
 إذا كنت بحاجة إلى **كيفية تنسيق السلاسل** في مخطط خطي في Word، فإن هذا الدليل يقدم لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعرف على كيفية **إنشاء مستند Word**، **إدراج مخطط خطي**، و**تطبيق تنسيق رقم مخصص** على قيم Y—كل ذلك باستخدام Aspose.Words for .NET.
@@ -179,8 +175,3 @@ class Program
 - [إنشاء مخطط خطي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [إدراج مخطط عمودي في مستند Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [إدراج مخطط مساحة في مستند Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

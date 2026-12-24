@@ -36,10 +36,6 @@ title: Cómo crear un documento en blanco y agregar formas a Word
 url: /es/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un documento en blanco y agregar formas a Word
 
 Si necesitas **crear un documento en blanco** y luego enriquecerlo con gráficos, esta guía te muestra exactamente cómo hacerlo. Recorreremos la creación de un archivo Word desde cero y **agregar formas a Word**, incluido **cómo insertar una forma de triángulo**, usando Aspose.Words for Java.
@@ -188,8 +184,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Crear forma de grupo en documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Crear forma de rectángulo en Word con Aspose.Words – Guía paso a paso](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

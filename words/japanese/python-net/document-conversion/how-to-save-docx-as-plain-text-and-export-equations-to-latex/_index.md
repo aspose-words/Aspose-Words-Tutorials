@@ -52,10 +52,6 @@ title: docx をプレーンテキストとして保存し、数式を LaTeX に�
 url: /ja/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX をプレーンテキストとして保存し、数式を LaTeX にエクスポートする方法
 
 DOCX ファイルをプレーンテキストとして保存し、すべての数式を LaTeX 形式のまま保持したい場合、このガイドがまさにその方法を示します。チュートリアルの最後までに、Word 文書を `.txt` ファイルに変換し、すべての Office Math 数式を LaTeX としてエクスポートし、元のテキストレイアウトを保持できるようになります。
@@ -228,8 +224,3 @@ python convert_docx_to_txt.py ./sample/input.docx ./sample/output.txt
 - [Aspose.Words for Java API を使用して docx を txt に変換・保存 – Word の数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [save docx as txt – C# で Word の数式を LaTeX にエクスポート](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [Aspose.Words を使用して LaTeX 数式付きで docx を txt に保存する方法](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

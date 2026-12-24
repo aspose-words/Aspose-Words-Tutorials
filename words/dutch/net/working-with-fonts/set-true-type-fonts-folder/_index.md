@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Map voor True Type-lettertypen instellen
 
 ## Invoering
@@ -103,14 +97,3 @@ Ja, met Aspose.Words kunt u lettertypen in het document insluiten om consistenti
 
 ### In welke formaten kan ik mijn document opslaan?
 Aspose.Words ondersteunt verschillende formaten, waaronder PDF, DOCX, HTML en meer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

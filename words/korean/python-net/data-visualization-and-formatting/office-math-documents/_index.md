@@ -7,12 +7,7 @@ weight: 12
 url: /ko/python-net/data-visualization-and-formatting/office-math-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고급 수학 표현을 위한 Office Math 활용
-
 
 ## 오피스 수학 소개
 
@@ -163,9 +158,3 @@ download_link = "https://releases.aspose.com/words/python/" + save_response.save
 ### Python에서 Aspose.Words를 사용하는 데 필요한 추가 리소스는 어디에서 찾을 수 있나요?
 
 더 자세한 설명서와 예를 보려면 다음을 방문하세요.[Python API 참조를 위한 Aspose.Words](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: كيفية إنشاء مستند Word برمجيًا باستخدام Asp
 url: /ar/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word برمجيًا باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **إنشاء مستند Word برمجيًا**، فإن هذا الدرس يُظهر لك حلًا كاملًا وجاهزًا للتنفيذ. ستتعرف على كيفية البدء من ملف Word فارغ، وإدراج عنصر تحكم محتوى (المعروف أيضًا باسم Structured Document Tag)، وأخيرًا **حفظ المستند كملف docx** باستخدام مكتبة Aspose.Words.
@@ -249,8 +245,3 @@ Document created and saved as SDT.docx
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

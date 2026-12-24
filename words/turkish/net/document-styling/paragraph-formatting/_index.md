@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Kullanarak Paragrafları Biçimlendirin
 Bu kılavuz, .NET için Aspose.Words kullanarak bir Word belgesindeki paragrafların nasıl biçimlendirileceğine dair bir örnek sunar. Hizalama, girinti ve paragraflardan sonra boşluk gibi çeşitli paragraf biçimlendirme seçeneklerinin nasıl ayarlanacağını öğreneceksiniz. Örnek, iyi yapılandırılmış belgelerin programatik olarak oluşturulmasını sağlayan Document ve DocumentBuilder sınıflarının kullanımını gösterir.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 1. .NET için Aspose.Words'ü indirin: Ziyaret edin [Aspose web sitesi](https://www.aspose.com/downloads/words/net) Aspose.Words for .NET'in en son sürümünü indirmek için.
 
@@ -41,13 +29,6 @@ Bu kılavuz, .NET için Aspose.Words kullanarak bir Word belgesindeki paragrafla
 5. Lisans Uygula (İsteğe bağlı):  
    Tam sürümü kullanmak için, [lisans başvurusunda bulunmak](https://purchase.aspose.com/temporary-license/) veya birini kullanın [ücretsiz deneme](https://releases.aspose.com/words/net/).  
 
-
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

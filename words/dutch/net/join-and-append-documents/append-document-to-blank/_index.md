@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document toevoegen aan blanco
 
 ## Invoering
@@ -143,14 +137,3 @@ Ja, Aspose.Words ondersteunt verschillende documentformaten en u kunt verschille
 ### Hoe kan ik problemen oplossen als het bijgevoegde document er niet goed uitziet?
 
 Controleer of het doeldocument helemaal leeg is voordat u inhoud toevoegt. Overgebleven inhoud kan opmaakproblemen veroorzaken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

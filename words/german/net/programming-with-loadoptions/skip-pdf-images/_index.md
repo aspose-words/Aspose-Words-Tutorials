@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Bilder überspringen
 
 ## Einführung
@@ -108,15 +102,3 @@ Sie können das Ausgabedokument in einem Textverarbeitungsprogramm öffnen, um d
 ### Was passiert, wenn das PDF keine Bilder enthält?
 
 Das Dokument wird wie gewohnt geladen, ohne dass der Prozess beeinträchtigt wird. `SkipPdfImages` Option hat in diesem Fall einfach keine Wirkung.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

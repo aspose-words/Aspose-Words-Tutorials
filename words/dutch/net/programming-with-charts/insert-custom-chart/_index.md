@@ -76,23 +76,11 @@ og_description: Vervang de standaardgegevens van een grafiek door je eigen array
 og_image_alt: Schermafbeelding van een Word‑document met een aangepaste kolomgrafiek gemaakt met Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste kolomgrafiek invoegen in Word‑document met Aspose.Words
 Deze tutorial leidt je stap voor stap door het maken van een Word‑document, het invoegen van een kolomgrafiek, het wissen van de standaardgegevens en het vullen van de grafiek met aangepaste waarden uit een tweedimensionale array—waarbij elke rij wordt gemapt op een serie en elke kolom op een categorie. Je ziet ook hoe je een grafiektitel toevoegt voordat je het bestand opslaat. Volg de stappen om een volledig aangepaste grafiek direct in je Word‑bestand te maken.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -132,12 +120,3 @@ A: Pas de `Width`‑ en `Height`‑eigenschappen van de `Shape` aan die door `In
 
 **Q: Is er een snelle manier om gegevenslabels op elke kolom van de grafiek weer te geven?**  
 A: Stel `chartObj.Series[i].HasDataLabel = true;` in voor elke serie na het toevoegen, of loop door `chartObj.Series` en schakel `HasDataLabel` in om de waarden op de grafiek weer te geven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

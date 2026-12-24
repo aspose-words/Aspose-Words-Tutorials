@@ -22,16 +22,6 @@ title: استعادة مستند Word التالف – دليل C# الكامل
 url: /ar/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة مستند Word تالف – دليل C# كامل
 
 هل حاولت يومًا **استعادة مستند Word تالف** وانتهى بك الأمر بخطأ يبدو كجدار من الطوب؟ لست وحدك. في العديد من المشاريع، يظهر ملف .docx تالف في اللحظة التي تحتاجه فيها أكثر، والرسالة المعتادة “الملف غير قابل للقراءة” تشعر وكأنها طريق مسدود. الخبر السار؟ Aspose.Words يوفر لك طريقة مدمجة **لفتح ملفات docx التالفة** دون إلقاء استثناء.
@@ -246,8 +236,3 @@ First paragraph: This is the first line of the recovered document.
 هل لديك أسئلة إضافية حول التعامل مع أنماط فساد محددة؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
 
 ![عملية استعادة مستند Word تالف](/images/recover-corrupted-word-document.png "مخطط يوضح تدفق استعادة مستند Word التالف من التحميل إلى حفظ الملف المُصلَح")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

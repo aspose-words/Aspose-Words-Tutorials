@@ -11,12 +11,6 @@ url: /zh-hant/java/document-operations/aspose-words-java-master-word-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 載入 Word 文件
 
 **簡介**  
@@ -189,11 +183,3 @@ A: 自早期版本即已支援密碼；最新版本 (25.3) 亦包含效能提升
 **最後更新：** 2026-02-06  
 **測試環境：** Aspose.Words for Java 25.3  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

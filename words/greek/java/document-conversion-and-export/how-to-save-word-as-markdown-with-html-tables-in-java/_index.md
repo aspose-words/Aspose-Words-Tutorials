@@ -38,10 +38,6 @@ title: Πώς να αποθηκεύσετε το Word ως markdown με πίν�
 url: /el/java/document-conversion-and-export/how-to-save-word-as-markdown-with-html-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το Word ως markdown με πίνακες HTML σε Java
 
 Αν χρειάζεστε να **αποθηκεύσετε το Word ως markdown** διατηρώντας σύνθετους πίνακες, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε. Χρησιμοποιώντας το Aspose.Words for Java μπορείτε να **convert docx to markdown** και **export word tables html** ώστε οι πίνακες να αποδίδονται σωστά στο παραγόμενο αρχείο markdown.
@@ -193,8 +189,3 @@ private static MarkdownSaveOptions getMarkdownOptions() {
 - [Πώς να εξάγετε LaTeX από το Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Μετατροπή Word σε HTML και Διαχωρισμός Εγγράφων σε Σελίδες HTML με Aspose.Words for Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
 - [Πώς να φορτώσετε HTML και να αποθηκεύσετε ως DOCX χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abaikan Header dan Footer
 
 ## Perkenalan
@@ -134,15 +128,3 @@ Ya, Anda dapat menambahkan beberapa dokumen dalam satu lingkaran dengan mengulan
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.Words untuk .NET?
 
 Anda dapat menemukan dokumentasi dan contoh yang lengkap di [Situs web Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

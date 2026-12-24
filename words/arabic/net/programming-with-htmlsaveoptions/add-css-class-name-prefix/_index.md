@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة بادئة اسم فئة CSS
 
 ## مقدمة
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 وأخيرًا، دعنا نحفظ المستند كملف HTML باستخدام خياراتنا التي قمنا بتكوينها.
 
-
 حدد مسار ملف HTML الناتج واحفظ المستند.
 
 ```csharp
@@ -135,14 +128,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.AddCssClassNamePrefix.html", save
 
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 يمكنك الحصول على الدعم من [منتدى Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

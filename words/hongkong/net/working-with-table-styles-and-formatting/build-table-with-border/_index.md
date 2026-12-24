@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 修改 Word 中的表格邊框
  
 Aspose.Words for .NET 是一個功能強大的程式庫，用於以程式設計方式建立、編輯和操作 Word 文件。在此範例中，您將學習如何擷取現有的 Word 文件、修改第一個表格的邊框以及使用 Aspose.Words 套用自訂格式。本指南將引導您清除現有邊框、在表格周圍和內部套用綠色邊框以及儲存更新的文件。透過此功能，您可以有效增強Word文件中表格的呈現效果。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 若要開始使用 Aspose.Words for .NET，請依照下列步驟操作：  
 
@@ -42,12 +30,3 @@ Aspose.Words for .NET 是一個功能強大的程式庫，用於以程式設計�
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

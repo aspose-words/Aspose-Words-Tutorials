@@ -54,10 +54,6 @@ title: إنشاء مستند Word فارغ مع مستطيلات مجمعة – 
 url: /ar/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ مع مستطيلات مجمعة – دليل C#
 
 هل احتجت يوماً إلى **إنشاء مستند Word فارغ** يحتوي بالفعل على مجموعة من الأشكال، لكنك لم تكن متأكدًا من كيفية تجميعها بشكل جميل؟ لست وحدك. في العديد من سيناريوهات التقارير أو إنشاء القوالب، تريد لوحة نظيفة مع بعض المستطيلات التي تعمل كعناصر نائبة، وتود أن تتحرك معًا كوحدة واحدة.
@@ -255,8 +251,3 @@ Aspose.Words ي抽象 تنسيق الملف، لذا يعمل نفس الكود 
 
 - [إدراج أشكال في مستندات Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: إنشاء ماركداون من وورد باستخدام Aspose — د�
 url: /ar/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Markdown من Word – دليل Aspose.Words الكامل
 
 هل احتجت يوماً إلى **إنشاء markdown من word** لكنك واجهت عقبات مع اختفاء الصور أو تشويه التنسيق؟ لست وحدك. في العديد من المشاريع—مولدات المواقع الثابتة، خطوط توثيق، وحتى الملاحظات السريعة—تحويل ملف `.docx` إلى Markdown نظيف يوفر وقتاً كبيراً.  
@@ -254,8 +250,3 @@ class MyResourceCallback : IResourceSavingCallback
 * دمج المحول في مولد مواقع ثابتة مثل Hugo أو MkDocs لأتمتة بناء الوثائق.
 
 هل لديك أسئلة حول **كيفية استخدام aspose** لصيغ أخرى (PDF, HTML, EPUB) أو تريد تعديل نظام تسمية الصور؟ اترك تعليقاً أدناه أو تواصل معي على GitHub. تحويل سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

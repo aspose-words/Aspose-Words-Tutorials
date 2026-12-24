@@ -59,10 +59,6 @@ title: Create Document Summary in C# – Complete OpenAI Guide
 url: /net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Document Summary in C# – Complete OpenAI Guide
 
 Ever wondered how to **create document summary** from a massive Word file without pulling an all‑night hackathon? You’re not the only one. Whether you need a quick briefing for a client or an automated digest for a reporting pipeline, turning a `.docx` into a concise text snippet is a common pain point.
@@ -298,17 +294,10 @@ Inside `SummaryOutput` you’ll find:
 | **Memory blow‑up on huge docs** | Aspose loads the whole file into RAM. | Stream pages and summarize in chunks; concatenate partial summaries. |
 | **Missing API key** | Environment variable not set. | `Environment.SetEnvironmentVariable("OPENAI_API_KEY", "sk‑…")` **or** use a `appsettings.json`
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

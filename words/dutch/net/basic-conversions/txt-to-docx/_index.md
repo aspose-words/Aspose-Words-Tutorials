@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstbestand naar Word-document converteren
 
 ## Invoering
@@ -74,14 +68,3 @@ Ja, u kunt meerdere tekstbestanden batchgewijs verwerken met behulp van Aspose.W
 
 ### Waar kan ik meer bronnen en ondersteuning voor Aspose.Words vinden?
 Bezoek de [Aspose.Words-documentatie](https://reference.aspose.com/words/net/) En [ondersteuningsforum](https://forum.aspose.com/c/words/8) voor meer informatie en assistentie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

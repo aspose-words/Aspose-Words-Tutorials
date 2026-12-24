@@ -51,10 +51,6 @@ title: วิธีตั้งค่าความละเอียดขณ�
 url: /th/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าความละเอียดขณะแปลง docx เป็น markdown
 
 เคยต้องการ **convert docx to markdown** แต่ไม่แน่ใจว่าห้องสมุดใดสามารถจัดการสมการ รูปภาพ และการจัดรูปแบบได้โดยไม่มีปัญหาไหม? คุณไม่ได้อยู่คนเดียว ในหลายโครงการ—เครื่องสร้างเว็บไซต์แบบสถิต, กระบวนการเอกสาร, หรือเพียงแค่ย้ายเนื้อหาไปยังรูปแบบที่เป็นมิตรกับระบบควบคุมเวอร์ชัน—การแปลงไฟล์ Word ให้เป็น Markdown ที่สะอาดเป็นความต้องการที่พบบ่อย.
@@ -245,11 +241,3 @@ A: การส่งออก LaTeX สำหรับ Office Math ได้ร
 - [วิธีแปลง Docx เป็น Markdown ด้วย Aspose Words สำหรับ Java](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [แปลง Docx เป็น Markdown ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [แปลง Docx เป็น Markdown คู่มือ Java พร้อมการดึงรูปภาพ](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

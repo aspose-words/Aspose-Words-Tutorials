@@ -43,10 +43,6 @@ title: docx を txt に変換し、Word の数式を LaTeX にエクスポート
 url: /ja/python/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に変換し、Word の数式を LaTeX にエクスポートする
 
 数式を保持したまま **docx を txt に変換** したい場合、本ガイドでは完全に実行可能なソリューションを示します。また、**Word の数式を LaTeX に変換する方法** と **Word 文書をプレーンテキストとして保存する方法** を一度の手順で学べるので、出力を科学的パイプラインや静的サイトジェネレータに流し込むことができます。
@@ -185,8 +181,3 @@ A: 完全に対応しています。Aspose.Words for Python はランタイム�
 
 - [docx を txt に変換 – Word をプレーンテキストとして保存する完全ガイド](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Espaço entre texto asiático e latino em documento do Word
 
 ## Introdução
@@ -111,14 +105,3 @@ Com certeza! O Aspose.Words para .NET oferece uma ampla gama de opções de form
 ### Onde posso obter suporte se tiver problemas?
 
 Você pode obter suporte da comunidade Aspose em seu [fóruns](https://forum.aspose.com/c/words/8). Eles têm uma comunidade útil e uma equipe de suporte dedicada para ajudar você.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: 如何使用 Java 在 Word 中对形状进行分组——完整指南
 url: /zh/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中使用 Java 对形状进行分组 – 完整指南
 
 如果您需要以编程方式 **group shapes in Word**，本教程为您提供一个可直接运行的解决方案。您将看到如何 **add rectangle shape**、调整其大小、设置 shape dimensions，最后保存一个包含分组矩形和椭圆的 DOCX 文件。
@@ -238,8 +234,3 @@ shape.setWidth(points);
 - [创建 Word 文档（Java） – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [使用 Java 在 Word 中创建矩形形状 – 完整指南](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

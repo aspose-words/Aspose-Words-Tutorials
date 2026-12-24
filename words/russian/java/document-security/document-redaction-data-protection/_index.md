@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Редактирование документов и защита данных
-
 
 В сегодняшнюю цифровую эпоху защита конфиденциальной информации и конфиденциальность данных имеют первостепенное значение. Независимо от того, работаете ли вы с юридическими документами, финансовыми отчетами или медицинскими записями, обеспечение конфиденциальности конфиденциальной информации имеет важное значение. Это пошаговое руководство проведет вас через процесс редактирования документов и защиты данных с помощью Aspose.Words для Java, мощного API Java, который позволяет вам легко манипулировать документами Word.
 
@@ -107,14 +100,3 @@ A: Да, Aspose.Words for Java требует действующей лицен�
 A: Посетите документацию Aspose.Words для Java по адресу [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) для получения исчерпывающих ресурсов и руководств.
 
 Повысьте безопасность документов и защиту данных с помощью Aspose.Words для Java. Начните защищать свою конфиденциальную информацию уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

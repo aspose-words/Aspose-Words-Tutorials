@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir pasta de imagens
 
 ## Introdução
@@ -121,15 +115,3 @@ A versão de teste tem algumas limitações, como marcas d'água nos arquivos de
 ### Onde posso encontrar mais exemplos e documentação para Aspose.Words?
 
 Você pode encontrar documentação detalhada e exemplos em [Site Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

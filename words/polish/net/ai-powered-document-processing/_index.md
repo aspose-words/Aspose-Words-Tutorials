@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie dokumentów z wykorzystaniem sztucznej inteligencji przy użyciu Aspose.Words
 
 ## Wstęp
@@ -77,10 +71,3 @@ Na koniec nie zapomnij sprawdzić naszego [Praca z opcjami podsumowania](./worki
 | [Jak podsumować plik Word przy użyciu Aspose.Words.AI w C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Dowiedz się, jak używać Aspose.Words.AI w C# do podsumowywania plików Word. |
 
 | [Jak przetłumaczyć docx na francuski przy użyciu Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Dowiedz się, jak używać Aspose.Words AI do tłumaczenia plików DOCX na francuski w C#. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

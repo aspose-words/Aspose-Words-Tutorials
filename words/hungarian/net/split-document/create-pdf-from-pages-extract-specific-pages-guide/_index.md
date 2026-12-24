@@ -24,10 +24,6 @@ title: PDF létrehozása a Pages-ből – Útmutató a konkrét oldalak kinyeré
 url: /hu/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása oldalakról – Specifikus oldalak kinyerése útmutató
 
 Volt már, hogy **PDF-et kellett létrehozni oldalakról**, de nem tudtad, melyik API‑hívás nyeri ki a megfelelő szeletet egy nagy dokumentumból? Nem vagy egyedül. Sok projektben – legyen szó jogi csomagokról, jelentéskészítőkről vagy e‑könyv szétválasztókról – **specifikus oldalakat** kell kinyerni egy forrásfájlból, és egy vadonatúj PDF‑be átalakítani.  
@@ -180,8 +176,3 @@ Ezek a témák természetesen a most megszerzett tudásra épülnek, és gyakran
 Megmutattuk, hogyan **hozz létre PDF‑et oldalakról** egy forrásdokumentum betöltésével, a `PageExtractOptions` konfigurálásával, a kívánt szelet kinyerésével, és újbóli PDF‑ként mentésével. Ugyanez a minta működik **specifikus oldalak kinyerésére**, **több oldal kinyerésére**, és bármely **oldaltartomány kinyerésére**, amellyel találkozhatsz. Vedd a kódot, igazítsd a beállításokat a saját igényeidhez, és perceken belül egy megbízható oldalszeletelő segédprogramod lesz.
 
 Boldog kódolást, és nyugodtan hagyj kommentet, ha elakadsz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

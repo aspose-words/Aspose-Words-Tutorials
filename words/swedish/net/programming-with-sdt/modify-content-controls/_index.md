@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra innehållskontroller
 
 ## Introduktion
@@ -148,7 +142,6 @@ Använd `GetChildNodes` metod med lämpliga parametrar för att komma åt kapsla
 
 Se till att SDT:n inte är dold eller skyddad. Kontrollera dokumentinställningarna och se till att din kod är korrekt riktad mot SDT-typen.
 
-
 ### Exempel på källkod för att ändra innehållskontroller med Aspose.Words för .NET 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 Det var allt! Du har framgångsrikt modifierat olika typer av innehållskontroller i ditt Word-dokument med hjälp av Aspose.Words för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

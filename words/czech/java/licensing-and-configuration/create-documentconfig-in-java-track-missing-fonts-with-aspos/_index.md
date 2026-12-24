@@ -41,10 +41,6 @@ title: Vytvořte DocumentConfig v Javě – Sledujte chybějící fonty pomocí 
 url: /cs/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte DocumentConfig v Javě – Sledujte chybějící písma s Aspose.Words
 
 **Create DocumentConfig in Java** pro sledování varování o nahrazení písma při načítání dokumentu Word. Už jste se někdy ptali, proč některé znaky vypadají podivně po otevření DOCX? Pravděpodobně původní písmo není nainstalováno a Aspose.Words jej tiše nahradí. V tomto tutoriálu vám ukážeme, jak **sledovat chybějící písma**, abyste už nikdy nebyli překvapeni neznámým glyphem.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Používání písem v Aspose.Words pro Java](/words/english/java/using-document-elements/using-fonts/)
 - [Přizpůsobení barev motivu a písem v Aspose.Words Java: Komplexní průvodce](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Jak vytvořit PDF dokumenty s Aspose.Words pro Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

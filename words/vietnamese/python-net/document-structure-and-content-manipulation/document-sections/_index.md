@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý các phần và bố cục của tài liệu
 
 Trong lĩnh vực thao tác tài liệu, Aspose.Words for Python là một công cụ mạnh mẽ để quản lý các phần và bố cục tài liệu một cách dễ dàng. Hướng dẫn này sẽ hướng dẫn bạn qua các bước thiết yếu để sử dụng API Python Aspose.Words để thao tác các phần tài liệu, thay đổi bố cục và nâng cao quy trình xử lý tài liệu của bạn.
@@ -108,14 +102,3 @@ Bạn có thể sử dụng `Shape` lớp để thêm hình ảnh vào đầu tr
 
 ### Tôi có thể tải xuống phiên bản mới nhất của Aspose.Words cho Python ở đâu?
 Bạn có thể tải xuống phiên bản mới nhất của Aspose.Words cho Python từ [Trang phát hành Aspose.Words](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

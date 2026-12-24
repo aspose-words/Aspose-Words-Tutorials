@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين حشو الخلية
 
 ## مقدمة
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.SetCellPadding.docx");
 
 ### هل يمكنني ضبط حشو الخلايا باستخدام Microsoft Word؟
 نعم، يمكنك تعيين حشو الخلايا في Microsoft Word، ولكن استخدام Aspose.Words لـ .NET يسمح بالتعامل التلقائي والقابل للبرمجة مع المستندات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

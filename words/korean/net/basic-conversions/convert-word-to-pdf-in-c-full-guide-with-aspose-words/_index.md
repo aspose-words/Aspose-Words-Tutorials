@@ -23,10 +23,6 @@ title: C#에서 Word를 PDF로 변환 – Aspose.Words를 활용한 완전 가�
 url: /ko/net/basic-conversions/convert-word-to-pdf-in-c-full-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Word를 PDF로 변환 – 완전 프로그래밍 튜토리얼
 
 복잡한 커맨드‑라인 도구나 서드‑파티 서비스를 사용하지 않고 **convert word to pdf** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 클라이언트가 DOCX 파일에서 바로 접근 가능한 PDF를 요구할 때 이 문제에 부딪힙니다. 좋은 소식은? 몇 줄의 C# 코드와 강력한 Aspose.Words 라이브러리만 있으면 Word 문서를 표준‑준수 PDF로 순식간에 변환할 수 있다는 것입니다.
@@ -199,8 +195,3 @@ class Program
 ## Conclusion
 
 우리는 C#과 Aspose.Words를 사용해 **convert word to pdf** 하는 완전한 엔드‑투‑엔드 솔루션을 살펴보았습니다. **load word document** 로 문서를 읽고, 적절한 `PdfSaveOptions` 를 설정한 뒤, 마지막으로 **save docx as pdf** 를 호출하면 최소한의 코드로 고품질·접근성 PDF를 얻을 수 있습니다. 문서‑생성 마이크로서비스를 구축하든, 온‑프레미스 배치 변환기를 만들든,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

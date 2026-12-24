@@ -7,12 +7,6 @@
 "weight": 1520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文档属性进行文字处理
 
 Aspose.Words for .NET 教程“使用文档属性进行文字处理”深入讲解了如何在项目中管理文档属性。在这些教程中，您将学习如何访问、修改和删除标题、作者、关键字等属性，从而个性化您的 Word 文档。您还将学习如何添加自定义属性以满足您的特定需求。
@@ -33,13 +27,3 @@ Aspose.Words for .NET 教程“使用文档属性进行文字处理”深入讲�
 | [测量单位转换](./convert-between-measurement-units/) 了解如何在 Aspose.Words for .NET 中转换测量单位。按照我们的分步指南，以英寸和磅为单位设置文档边距、页眉和页脚。|
 | [使用控制字符](./use-control-characters/) 了解如何使用 Aspose.Words for .NET 自动执行 Word 文档任务。本指南涵盖设置、文本替换等内容，让您的工作流程更加高效。|
 | [如何统计 Word 文档页数 – 恢复与计数](./how-to-count-pages-in-a-word-document-recover-count/) 了解如何使用 Aspose.Words for .NET 在 Word 文档中统计页数并进行恢复计数。|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

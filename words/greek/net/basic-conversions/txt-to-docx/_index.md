@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή αρχείου κειμένου σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -74,14 +68,3 @@ doc.Save(dataDir + "ConvertedDocument.docx", SaveFormat.Docx);
 
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Words;
 Επισκεφθείτε το [Τεκμηρίωση Aspose.Words](https://reference.aspose.com/words/net/) και [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8) για περισσότερες πληροφορίες και βοήθεια.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

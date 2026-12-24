@@ -79,23 +79,11 @@ og_description: Geben Sie jedem Diagrammbeschriftung schnell dieselbe Schriftgr�
 og_image_alt: Leitfaden, der ein Word‑Dokument mit einem Säulendiagramm zeigt, bei dem alle Datenbeschriftungen dieselbe Schriftgröße und Farbe teilen, erstellt mit Aspose.Words für .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einheitliche Datenbeschriftungen in einem Säulendiagramm mit Aspose.Words für .NET festlegen
 Dieses Tutorial zeigt, wie man ein Word‑Dokument erzeugt, ein Säulendiagramm einfügt und benutzerdefinierte Datenreihen mit Aspose.Words für .NET hinzufügt. Anschließend wird demonstriert, wie man die Standard‑Schriftgröße und -Farbe für Datenbeschriftungen definiert, sodass jede Reihe im Diagramm identische Beschriftungen anzeigt. Durch die Anwendung eines einzigen Stils wird ein konsistentes Erscheinungsbild im gesamten Diagramm gewährleistet.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -135,12 +123,3 @@ A: Die Datenbeschriftungen werden ausgeblendet, sodass die von Ihnen festgelegte
 
 **Q: Muss ich die Reihen erneut durchlaufen, wenn ich später im Code eine weitere Reihe hinzufüge?**  
 A: Ja – jede `ChartSeries` besitzt ihr eigenes `DataLabels`‑Objekt, sodass jede nach der ersten Schleife hinzugefügte Reihe ebenfalls `HasDataLabels`, `ShowValue` und die Schriftarteigenschaften setzen muss, entweder durch erneutes Durchlaufen oder indem man das Styling in eine Hilfsmethode auslagert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

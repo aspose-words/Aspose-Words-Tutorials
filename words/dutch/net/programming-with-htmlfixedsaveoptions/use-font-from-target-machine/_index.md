@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik lettertype van doelcomputer
 
 ## Invoering
@@ -119,15 +113,3 @@ Ja, u kunt de `DocumentRenderer` klasse om een voorbeeld van het document te bek
 
 ### Kan ik de HTML-uitvoer verder aanpassen?
 Absoluut! De `HtmlFixedSaveOptions` klasse biedt verschillende eigenschappen om de HTML-uitvoer aan te passen. Ontdek de [documentatie](https://reference.aspose.com/words/net/) voor alle beschikbare opties.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

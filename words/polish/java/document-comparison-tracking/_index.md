@@ -69,10 +69,6 @@ url: /pl/java/document-comparison-tracking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak porównać dwa pliki Word przy użyciu Aspose.Words for Java
 
 W nowoczesnych aplikacjach Java **porównywanie dwóch plików Word** i utrzymywanie pełnego śladu audytu każdej edycji jest kluczowe. Niezależnie od tego, czy tworzysz system zarządzania dokumentami, platformę współpracy przy edycji, czy zautomatyzowany potok raportowania, Aspose.Words for Java zapewnia niezawodny, po‑stronne rozwiązanie do porównywania, scalania i śledzenia wersji bez Microsoft Word. Ten przewodnik przeprowadzi Cię przez podstawowe koncepcje, rzeczywiste scenariusze użycia oraz wzorce najlepszych praktyk przy efektywnej implementacji śledzenia zmian i porównywania dokumentów.
@@ -168,11 +164,3 @@ O: Aktualnie stabilna wersja (24.11) w pełni wspiera Java 8‑21 i wprowadza 
 - [Implementacja śledzenia zmian w Aspose.Words for Java](/words/java/document-comparison-tracking/)
 - [Łączenie wielu plików Word przy użyciu Aspose.Words for Java](/words/java/document-manipulation/cloning-and-combining-documents/)
 - [Konwersja Word do PDF przy użyciu Aspose.Words for Java Document Conversion API](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

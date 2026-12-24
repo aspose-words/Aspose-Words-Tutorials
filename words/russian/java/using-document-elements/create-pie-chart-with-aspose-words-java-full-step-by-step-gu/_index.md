@@ -50,10 +50,6 @@ title: Создание круговой диаграммы с помощью As
 url: /ru/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание круговой диаграммы с Aspose.Words Java – Полное пошаговое руководство
 
 Задумывались ли вы когда‑нибудь, как **создать круговую диаграмму** программно на Java без борьбы с низкоуровневыми API рисования? Вы не одиноки. Многие разработчики нуждаются в быстрой визуализации для отчетов, панелей мониторинга или автоматических документов, и они выбирают Aspose.Words, потому что он справляется с тяжелой работой.  
@@ -199,8 +195,3 @@ Aspose.Words делает вставку диаграммы однострочн
 - [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Как создавать PDF‑документы с помощью Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [Как добавить водяной знак в документы с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

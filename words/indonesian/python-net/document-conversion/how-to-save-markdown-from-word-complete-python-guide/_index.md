@@ -25,10 +25,6 @@ title: Cara Menyimpan Markdown dari Word – Panduan Python Lengkap
 url: /id/python/document-conversion/how-to-save-markdown-from-word-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan Markdown dari Word – Panduan Python Lengkap
 
 Pernah bertanya-tanya **cara menyimpan markdown** dari dokumen Word tanpa membuat kepala pusing? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka perlu **mengonversi Word ke markdown** untuk generator situs statis, pipeline dokumentasi, atau hanya untuk menjaga semuanya ringan.  
@@ -277,8 +273,3 @@ Perhatikan bagaimana persamaan dibungkus dalam `$$`—sempurna untuk MathJax. Ta
 
 | Jebakan | Mengapa Terjadi | Solusi |
 |---------|----------------|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

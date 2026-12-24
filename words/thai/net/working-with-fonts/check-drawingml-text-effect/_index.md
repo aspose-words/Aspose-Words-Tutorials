@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบเอฟเฟกต์ข้อความ DrawingML
 
 ## การแนะนำ
@@ -90,7 +84,6 @@ Console.WriteLine(runFont.HasDmlEffect(TextDmlEffect.Fill));
 
 ขอแสดงความยินดี! คุณเพิ่งเรียนรู้วิธีการตรวจสอบเอฟเฟกต์ข้อความ DrawingML ในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ฟีเจอร์อันทรงพลังนี้ช่วยให้คุณตรวจจับและจัดการการจัดรูปแบบข้อความที่ซับซ้อนด้วยโปรแกรม ทำให้คุณควบคุมงานประมวลผลเอกสารของคุณได้ดียิ่งขึ้น
 
-
 ## คำถามที่พบบ่อย
 
 ### เอฟเฟกต์ข้อความ DrawingML คืออะไร
@@ -107,14 +100,3 @@ Console.WriteLine(runFont.HasDmlEffect(TextDmlEffect.Fill));
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ .NET ได้จากที่ใด
 คุณสามารถค้นหาเอกสารรายละเอียดได้ที่ [หน้าเอกสาร Aspose.Words สำหรับ .NET](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

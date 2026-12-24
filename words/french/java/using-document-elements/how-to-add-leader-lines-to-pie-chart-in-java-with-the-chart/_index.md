@@ -39,10 +39,6 @@ title: Comment ajouter des lignes de repère à un diagramme circulaire en Java 
 url: /fr/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter des lignes de repère à un diagramme circulaire en Java avec l'API Chart
 
 Si vous devez **ajouter des lignes de repère à un diagramme circulaire** en Java, ce guide vous accompagne à travers le processus complet. Vous verrez comment insérer un diagramme circulaire, exploser une tranche pour la mettre en évidence, changer sa couleur, et enfin activer les lignes de repère qui étiquettent le segment explosé.
@@ -215,8 +211,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer un diagramme en colonnes avec Aspose.Words pour Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Ajouter des valeurs de date et d'heure à l'axe d'un diagramme](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Insérer un diagramme en colonnes dans Word avec Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

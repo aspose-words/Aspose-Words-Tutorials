@@ -23,10 +23,6 @@ title: Maak een Word-document met een rechthoek met schaduw – Stapsgewijze han
 url: /nl/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-document maken met een schaduwrijke rechthoek – Stapsgewijze handleiding
 
 Heb je ooit een **create word document** nodig gehad die een mooi schaduwrand‑rechthoek bevat, maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst met Aspose.Words werken.  
@@ -213,8 +209,3 @@ Voel je vrij om te experimenteren—het wijzigen van de kleur, vervaging of groo
 ---
 
 *Klaar om dit in productie te nemen? Pak de code, pas de parameters aan, en zie hoe je Word‑bestanden binnen enkele seconden een professionele polish krijgen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Barrierefreies PDF aus DOCX erstellen – Vollständiger Programmierleitf
 url: /de/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines barrierefreien PDFs aus DOCX – Vollständiger Programmierleitfaden
 
 Haben Sie jemals **ein barrierefreies PDF** aus einer Word‑Datei erstellen müssen, waren sich aber nicht sicher, welche Einstellungen Sie anpassen müssen? Sie sind nicht allein – viele Entwickler stoßen an Grenzen, wenn Barrierefreiheit zur Anforderung wird. Die gute Nachricht? Mit wenigen Code‑Zeilen können Sie ein DOCX in ein vollständig konformes PDF/UA‑2‑Dokument konvertieren, und Sie lernen außerdem, wie Sie **Word als PDF speichern** und **PDF barrierefrei machen** ohne Drittanbieter‑Umwege.
@@ -275,8 +271,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Barrierefreies PDF erstellen – Schritt‑für‑Schritt‑Leitfaden für PDF/UA‑Konformität](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Barrierefreies PDF aus Word erstellen – Vollständiger Leitfaden](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Word als PDF speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum HTML-szekciók szerinti felosztása
 
 ## Bevezetés
@@ -107,14 +101,3 @@ Az Aspose.Words for .NET egy kereskedelmi termék, de letölthet egy ingyenes pr
 ### Milyen más formátumokba konvertálhatok Word dokumentumokat?
 
 Az Aspose.Words for .NET számos formátumot támogat, beleértve a PDF, DOCX, TXT és sok más fájlformátumot.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Стол
 
 ## Введение
@@ -100,13 +94,3 @@ builder.Writeln("d");
 
 ### Как удалить границы таблицы?
 Вы можете удалить границы, установив стиль границ на `LineStyle.None` для каждого типа границы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

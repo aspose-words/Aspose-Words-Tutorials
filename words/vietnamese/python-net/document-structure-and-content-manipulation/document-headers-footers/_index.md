@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác Header và Footer trong Tài liệu Word
 
 Tiêu đề và chân trang trong tài liệu Word đóng vai trò quan trọng trong việc cung cấp ngữ cảnh, thương hiệu và thông tin bổ sung cho nội dung của bạn. Việc thao tác các thành phần này bằng API Aspose.Words for Python có thể cải thiện đáng kể giao diện và chức năng của tài liệu của bạn. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách làm việc với tiêu đề và chân trang bằng Aspose.Words for Python.
-
 
 ## Bắt đầu với Aspose.Words cho Python
 
@@ -137,15 +130,3 @@ Có, bạn có thể xóa nội dung của phần đầu trang và chân trang �
 ### Tôi có thể tìm hiểu thêm về Aspose.Words cho Python ở đâu?
 
 Để biết thêm tài liệu và ví dụ chi tiết, hãy truy cập [Tài liệu tham khảo API Aspose.Words cho Python](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

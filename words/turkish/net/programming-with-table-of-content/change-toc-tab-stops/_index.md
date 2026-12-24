@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Toc Sekmesi Duraklarını Değiştir
 
 ## giriiş
@@ -129,14 +123,3 @@ Evet, yeni bir sekme durağı eklerken farklı hizalamalar ve lider stilleri bel
 
 ### Aspose.Words for .NET'i kullanmak için lisansa ihtiyacım var mı?
 Evet, Aspose.Words for .NET'i deneme süresinin ötesinde kullanmak için geçerli bir lisansa ihtiyacınız var. Bir tane alabilirsiniz [geçici lisans](https://purchase.aspose.com/tempveyaary-license/) or [bir tane satın al](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vị trí con trỏ trong tài liệu Word
 
 ## Giới thiệu
@@ -145,15 +139,3 @@ Có, Aspose.Words hoàn toàn tương thích với .NET Core, cho phép bạn x�
 ### Tôi có thể tìm tài liệu về Aspose.Words ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện về Aspose.Words cho .NET [đây](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

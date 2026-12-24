@@ -55,10 +55,6 @@ title: كيفية إضافة ظل إلى شكل Word باستخدام Python
 url: /ar/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ظل إلى شكل Word باستخدام Python
 
 إذا كنت بحاجة إلى **كيفية إضافة ظل** إلى شكل داخل مستند Word، يوضح لك هذا الدليل الخطوات الدقيقة. ستتعلم كيفية تطبيق تأثير الظل، إنشاء تأثير الظل، وحفظ مستند Word دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -221,8 +217,3 @@ shape = doc.inline_shapes[0]._inline
 
 - [إنشاء مستند Word بلغة Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [كيفية حفظ Markdown من Word – دليل Python كامل](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

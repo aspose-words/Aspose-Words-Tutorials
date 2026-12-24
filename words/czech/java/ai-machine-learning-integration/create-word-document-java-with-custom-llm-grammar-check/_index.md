@@ -21,10 +21,6 @@ title: Vytvořit Word dokument v Javě s vlastním LLM kontrolou gramatiky
 url: /cs/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte word document java s vlastním LLM kontrolou gramatiky
 
 Už jste se někdy zamýšleli, jak **create word document java** projekty, které se zároveň samy kontrolují? Nejste sami — mnoho vývojářů chce jediné řešení, které vygeneruje upravený *.docx* soubor bez nutnosti přepínat mezi několika nástroji. V tomto tutoriálu vás provedeme přesně tímto procesem, ukážeme vám **how to create docx** soubory pomocí Aspose.Words, připojíme lokálně hostovaný LLM a nakonec **how to check grammar** automaticky. Na konci budete mít samostatný Java program, který zapisuje, ověřuje a ukládá Word dokument — a to vše při **using custom LLM** endpointů, které ovládáte.
@@ -196,8 +192,3 @@ Při **using custom llm** endpointů se často vyskytují následující potíž
 | `Connection refused` error | LLM server neběží nebo špatný port | Spusťte Ollama (`ollama serve`) a ověřte, že `http://localhost:11434/api/generate` funguje pomocí `curl`. |
 | Response JSON missing `completion` field | Neshoda názvu modelu | Ujistěte se, že nastavený model (`llama3.1:8b`) je nainstalován (`ollama list`). |
 | Grammar check returns the original text unchanged | Prompt not recognized by LLM | Adjust the model’s system |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

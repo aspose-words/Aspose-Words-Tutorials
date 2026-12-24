@@ -70,10 +70,6 @@ url: /th/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเทมเพลตใบแจ้งหนี้ด้วย Aspose.Words for Java
 
 ในบทแนะนำนี้คุณจะ **สร้างเทมเพลตใบแจ้งหนี้** และเรียนรู้วิธี **จัดการตัวแปรเอกสาร** ด้วย Aspose.Words for Java ไม่ว่าคุณจะกำลังสร้างระบบการเรียกเก็บเงิน, สร้างรายงานแบบไดนามิก, หรืออัตโนมัติการสร้างสัญญา การเชี่ยวชาญการจัดการคอลเลกชันของตัวแปรจะทำให้คุณสามารถใส่ข้อมูลส่วนบุคคลลงในเอกสาร Word ได้อย่างรวดเร็วและเชื่อถือได้
@@ -244,11 +240,3 @@ int indexCustomer = variables.indexOfKey("CustomerName"); // Should be 2
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [คู่มือการจัดการตารางในเอกสาร Word ด้วย Aspose.Words for Java: คู่มือฉบับสมบูรณ์](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [อัตโนมัติการลงนามเอกสารใน Java ด้วย Aspose.Words: คู่มือฉบับสมบูรณ์](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

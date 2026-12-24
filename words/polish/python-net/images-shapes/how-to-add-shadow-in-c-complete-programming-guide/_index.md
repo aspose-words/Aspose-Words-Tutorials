@@ -21,10 +21,6 @@ title: Jak dodać cień w C# – Kompletny przewodnik programistyczny
 url: /pl/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać cień w C# – Kompletny przewodnik programistyczny
 
 Jak dodać cień w C# to powszechna potrzeba, gdy chcesz, aby Twoje grafiki wyróżniały się na stronie. W tym samouczku przeprowadzimy Cię krok po kroku przez ustawienie cienia kształtu, w tym określenie odległości cienia, regulację rozmycia i wybór odpowiedniego koloru.  
@@ -249,8 +245,3 @@ Teraz, gdy opanowałeś podstawy, poeksperymentuj:
 Każda wariacja utrwala te same podstawowe koncepcje, dzięki czemu poczujesz się pewnie przy dostosowywaniu cieni w dowolnym scenariuszu.  
 
 Masz więcej pytań? zostaw komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

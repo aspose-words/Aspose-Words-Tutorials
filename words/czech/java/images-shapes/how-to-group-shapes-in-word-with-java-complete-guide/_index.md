@@ -53,10 +53,6 @@ title: Jak seskupit tvary ve Wordu pomocí Javy – kompletní průvodce
 url: /cs/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak seskupit tvary ve Wordu pomocí Javy – kompletní průvodce
 
 Pokud potřebujete **seskupit tvary ve Wordu** programově, tento tutoriál vám poskytne připravené řešení k okamžitému spuštění. Uvidíte, jak **přidat obdélníkový tvar**, upravit jeho velikost, nastavit rozměry tvaru a nakonec uložit soubor DOCX, který obsahuje seskupený obdélník a elipsu.
@@ -238,7 +234,6 @@ You now know how to **group shapes in Word** using Java, how to **add rectangle 
 
 Feel free to experiment, adapt the **rectangle shape code**, and share your results
 
-
 ## Co byste se měli naučit dál?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -246,8 +241,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Vytvořit obdélníkový tvar ve Wordu s Javou – Kompletní průvodce](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Vytvořit skupinový tvar ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

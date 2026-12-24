@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση επιλογών και ρυθμίσεων εγγράφου στο Aspose.Words για Java
-
 
 ## Εισαγωγή στη χρήση επιλογών και ρυθμίσεων εγγράφων στο Aspose.Words για Java
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 Οι γλώσσες επεξεργασίας παίζουν ζωτικό ρόλο στην επεξεργασία εγγράφων. Με το Aspose.Words για Java, μπορείτε να ορίσετε και να προσαρμόσετε τις γλώσσες επεξεργασίας ώστε να ταιριάζουν στις γλωσσικές ανάγκες του εγγράφου σας.
 
-
 ## Σύναψη
 
 Σε αυτόν τον οδηγό, έχουμε εμβαθύνει στις διάφορες επιλογές και ρυθμίσεις εγγράφων που είναι διαθέσιμες στο Aspose.Words για Java. Από τη βελτιστοποίηση και την εμφάνιση σφαλμάτων έως τον καθαρισμό στυλ και τις επιλογές προβολής, αυτή η ισχυρή βιβλιοθήκη προσφέρει εκτεταμένες δυνατότητες για τη διαχείριση και την προσαρμογή των εγγράφων σας.
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

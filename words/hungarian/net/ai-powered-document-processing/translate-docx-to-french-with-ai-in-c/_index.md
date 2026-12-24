@@ -36,10 +36,6 @@ title: DOCX fordítása franciára AI-val C#-ban
 url: /hu/net/ai-powered-document-processing/translate-docx-to-french-with-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx fájl francia nyelvre fordítása AI-val C#-ban
 
 Ha **docx fájlt francia nyelvre szeretnél fordítani** gyorsan, ez az útmutató egy komplett C# megoldást mutat be, amely AI dokumentumfordítást használ. Megtanulod, hogyan állítsd be a célnyelvet, hogyan fordítsd le a Word dokumentumot, és akár kötegelt fordítást is végezhetsz anélkül, hogy elhagynád az IDE‑t.
@@ -207,7 +203,6 @@ Ezután próbáld ki a többi nyelvet a `TargetLanguage` módosításával, vagy
 
 Boldog kódolást!
 
-
 ## Mit érdemes még tanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat a saját projektjeidben.
@@ -215,8 +210,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Using Themes and Styles in Word Document](/words/english/net/programming-with-styles-and-themes/)
 - [Set Theme Properties in Word Document](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Google AI를 사용하여 C#에서 번역된 Word 문서를 저장하는 
 url: /ko/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Google AI를 사용하여 번역된 Word 문서 저장하는 방법
 
 프로그램matically **번역된 Word 문서**를 저장해야 한다면, 이 가이드가 정확히 어떻게 하는지 보여줍니다. 기존 .docx 파일을 로드하고, 해당 문단 텍스트를 Google AI 번역 서비스에 보내고, 원본 내용을 교체한 뒤 최종적으로 디스크에 **번역된 Word 문서**를 **저장**합니다.
@@ -259,8 +255,3 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 - [Aspose.Words를 사용하여 C#에서 SDT가 포함된 Word 문서 저장 방법](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Aspose.Words for .NET을 사용하여 Word 문서에 동적 헤더 날짜 삽입](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Aspose.Words for .NET을 사용하여 Word 문서에 텍스트 워터마크 추가](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Changer le champ Mettre à jour la culture Source
 
 ## Introduction
@@ -104,14 +98,3 @@ Oui, vous pouvez définir `FieldUpdateCultureSource` à `FieldUpdateCultureSourc
 
 ### Comment formater les dates selon un modèle différent ?
 Vous pouvez modifier le modèle de format de date dans le `InsertField` méthode en modifiant le `\\@` valeur de commutation.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

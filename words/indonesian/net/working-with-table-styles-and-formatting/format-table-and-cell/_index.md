@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Word dengan Batas Tabel dan Bayangan Kustom
 
 Contoh ini menunjukkan cara menggunakan Aspose.Words for .NET untuk membuat dokumen Word yang menyertakan tabel dengan gaya batas dan bayangan yang disesuaikan untuk sel-selnya. Anda akan mempelajari cara menginisialisasi dokumen, mengatur batas tabel, menerapkan warna latar belakang ke sel-sel individual, dan menyimpan dokumen dalam format DOCX.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 1. Unduh Aspose.Words untuk .NET: Kunjungi [Situs web Aspose](https://www.aspose.com) dan unduh versi terbaru Aspose.Words untuk .NET.
 2. Tambahkan Referensi: Dalam proyek .NET Anda, tambahkan referensi ke file DLL Aspose.Words.
@@ -43,12 +31,3 @@ Contoh ini menunjukkan cara menggunakan Aspose.Words for .NET untuk membuat doku
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

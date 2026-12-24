@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ölçü Birimi
 
 ## giriiş
@@ -101,15 +95,3 @@ Aspose.Words for .NET için kapsamlı belgelere şu adresten erişebilirsiniz: [
 
 ### Aspose.Words for .NET desteğini nasıl alabilirim?
 Destek için Aspose.Words forumunu ziyaret edebilirsiniz. [bu bağlantı](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

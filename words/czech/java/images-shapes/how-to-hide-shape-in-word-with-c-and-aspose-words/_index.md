@@ -64,10 +64,6 @@ title: Jak skrýt tvar ve Wordu pomocí C# a Aspose.Words
 url: /cs/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skrýt tvar ve Wordu pomocí C# a Aspose.Words
 
 Pokud potřebujete ve Wordu skrýt tvar a zároveň zachovat tvar ve struktuře dokumentu, tento tutoriál vám přesně ukáže, jak na to. Pomocí Aspose.Words pro .NET můžete vložit obdélníkový tvar, skrýt jej a stále si zachovat jeho pozici pro pozdější zpracování.
@@ -287,8 +283,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vkládání tvarů do Word dokumentů pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Vytvoření skupinového tvaru ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

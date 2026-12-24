@@ -61,10 +61,6 @@ title: كيفية إنشاء مستند Word فارغ وإضافة مخطط را
 url: /ar/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word فارغ وإضافة مخطط راداري في C#
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** وإدراج مخطط راداري (مخطط شعاعي)، فإن هذا الدليل يقدم حلاً جاهزًا للتنفيذ. ستتعرف على كيفية استخدام Aspose.Words .NET لإنشاء الملف، وإدراج المخطط، وحفظ النتيجة—كل ذلك في بضع خطوات مختصرة.
@@ -268,8 +264,3 @@ class RadarChartDemo
 - [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [إدراج مخطط فقاعة في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Exporter Word en Markdown – Guide complet Java
 url: /fr/java/document-conversion-and-export/export-word-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter Word vers Markdown – Guide Java complet
 
 Vous vous êtes déjà demandé comment **exporter Word vers markdown** sans perdre vos belles équations ? Vous n'êtes pas seul. De nombreux développeurs doivent transférer le contenu d'un fichier `.docx` vers un format markdown propre, compatible avec le contrôle de version, surtout lorsque leurs documents vivent sur GitHub ou un générateur de site statique.  
@@ -229,14 +225,8 @@ Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez des
 
 ![Export Word to Markdown workflow diagram](export-word-to-markdown.png "Export Word to Markdown workflow")
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 - [Convertir docx en markdown – Exporter les équations mathématiques en LaTeX avec Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Enregistrer les images Word – Convertir Word en Markdown avec Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Récupérer un DOCX corrompu & convertir Word en Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporteer Cid-URL's voor Mhtml-bronnen
 
 ## Invoering
@@ -114,14 +108,3 @@ Absoluut! Je kunt een script maken om het proces voor meerdere documenten te aut
 
 ### Waar kan ik ondersteuning krijgen als ik problemen ondervind?
 Als u ondersteuning nodig hebt, bezoek dan het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/words/8) voor hulp van de community en Aspose-ontwikkelaars.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

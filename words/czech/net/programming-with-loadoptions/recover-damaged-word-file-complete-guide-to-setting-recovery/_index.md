@@ -42,10 +42,6 @@ title: Obnovit poškozený soubor Word – Kompletní průvodce nastavením rež
 url: /cs/net/programming-with-loadoptions/recover-damaged-word-file-complete-guide-to-setting-recovery/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnova poškozeného souboru Word – Kompletní průvodce nastavením režimu obnovy
 
 Už jste někdy otevřeli soubor **Word**, který se prostě nenačetl, protože byl poškozený? Nejste v tom sami. Scénáře **Recover damaged word file** se objevují stále – ať už jde o pád, špatnou synchronizaci sítě nebo nevyzpytatelné makro. Dobrá zpráva? Se správným režimem obnovy můžete často přivést ten dokument zpět k životu bez ruční opravy.
@@ -261,8 +257,3 @@ Neváhejte upravit ukázku, přidat logování nebo zabalit logiku do znovupouž
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [jak obnovit docx – nastavit recovery mode a otevřít poškozené soubory Word](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

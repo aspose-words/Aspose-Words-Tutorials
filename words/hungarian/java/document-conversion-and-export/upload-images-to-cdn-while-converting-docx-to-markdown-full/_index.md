@@ -28,10 +28,6 @@ title: Képek feltöltése CDN-re a DOCX Markdownra konvertálása közben – T
 url: /hu/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek feltöltése CDN-re DOCX‑ról Markdownra konvertálás közben
 
 Volt már szükséged **képek CDN-re való feltöltésére** a DOCX‑ról‑Markdownra konvertálás részeként? Nem vagy egyedül. Sok fejlesztő akad el, amikor a generált markdown helyi képfájlokra mutat, amelyek sosem jutnak el a produkcióba. A jó hír? Az Aspose.Words for Java‑val pontosan szabályozhatod, hová kerül minden kép – akár egy helyi „imgs” mappában marad, akár a választott CDN‑re kerül feltöltésre.
@@ -228,8 +224,3 @@ Ha elakadtál, vagy találtál egy okos trükköt, nyugodtan hagyj megjegyzést 
 ---
 
 ![Diagram illustrating the upload images to cdn workflow during DOCX to Markdown conversion](upload-images-to-cdn-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

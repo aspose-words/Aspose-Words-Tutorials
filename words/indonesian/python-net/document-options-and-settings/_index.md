@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsi dan Pengaturan Dokumen
-
 
 ## Pengenalan Opsi dan Pengaturan Dokumen di Tutorial Aspose.Words
 
@@ -73,13 +66,3 @@ Pelajari cara mengaktifkan mode pemulihan di Aspose.Words untuk memperbaiki doku
 
 ### [Cara memulihkan file docx yang rusak di Python dengan Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Pelajari cara memulihkan file docx yang rusak di Python menggunakan Aspose.Words. Panduan ini juga menunjukkan cara memulihkan file Word yang rusak dan memuat dokumen Word dengan opsi pemulihan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words를 사용하여 Java 문서의 테두리 사용자 정의 마스터하기
 
 ## 소개
@@ -170,13 +163,3 @@ Aspose.Words를 Java 애플리케이션과 통합하면 웹이나 데스크톱 �
 - [지원 포럼](https://forum.aspose.com/c/words/10)
 
 즐거운 코딩을 하고, Aspose.Words for Java를 사용하여 아름다운 테두리가 있는 문서를 만들어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παραθέτω
 
 ## Εισαγωγή
@@ -105,14 +99,3 @@ builder.Writeln("1. Nested blockquote");
 ### Πού μπορώ να κατεβάσω το Aspose.Words για .NET;
 
 Μπορείτε να κατεβάσετε το Aspose.Words για .NET από [εδώ](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Java'da Metin Kutusu Şekli Oluşturma – Gölge Ekleme İçin Tam Kıla
 url: /tr/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Metin Kutusu Şekli Oluşturma – Gölge Ekleme İçin Tam Kılavuz
 
 Java’da **metin kutusu şekli oluşturmayı** ve ona şık bir düşen gölge vermeyi hiç merak ettiniz mi? Tek başınıza değilsiniz. Raporlar oluşturuyor, pazarlama broşürleri tasarlıyor ya da sadece belge stilizasyonuyle oynuyorsanız, gölgeli bir metin kutusu çıktınızı çok daha profesyonel gösterir.
@@ -282,8 +278,3 @@ Tam bir uçtan uca örnek üzerinden **metin kutusu şekli oluşturma**, **gölg
 ## Sonraki Öğrenmeniz Gerekenler
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đánh dấu cột bảng trong tài liệu Word
 
 ## Giới thiệu
@@ -133,15 +127,3 @@ Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose và c
 
 ### Có phiên bản dùng thử của Aspose.Words dành cho .NET không?
 Có, bạn có thể nhận được bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

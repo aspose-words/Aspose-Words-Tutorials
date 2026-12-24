@@ -22,10 +22,6 @@ title: استعادة ملف DOCX التالف – دليل كامل لتفعي�
 url: /ar/python/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة ملفات DOCX التالفة – كيفية تمكين وضع الاسترداد والحصول على عدد الصفحات
 
 هل احتجت يومًا إلى **recover corrupted docx** files وتساءلت عما إذا كان هناك طريقة برمجية للقيام بذلك؟ لست وحدك. في العديد من المشاريع الواقعية قد يصبح مستند Word غير قابل للقراءة بسبب حفظ سيء، أو خلل في الشبكة، أو إغلاق غير متوقع. الخبر السار؟ Aspose.Words for Python via .NET يزودك بمحرك استرداد مدمج يمكنه غالبًا **fix corrupted Word file** دون تدخل يدوي.
@@ -215,8 +211,3 @@ load_options.password = "mySecret"
 بعد ذلك، قد تستكشف تقنيات **fix corrupted word file** مثل استخراج تدفقات النص، إعادة بناء الأجزاء المفقودة، أو تحويل المستند المستعاد إلى PDF لأغراض الأرشفة. اتجاه مفيد آخر هو أتمتة العملية لمجلد كامل من الملفات—اجمع دالة `recover_docx` مع مسح على مستوى نظام التشغيل لإنشاء مستودع مستندات ذاتي الشفاء.
 
 لا تتردد في التجربة، تعديل إعداد `RecoveryMode`، ومشاركة تجاربك في التعليقات. برمجة سعيدة، ولتظل ملفات Word الخاصة بك بصحة جيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng nguồn cảnh báo
 
 ## Giới thiệu
@@ -114,14 +108,3 @@ Có, bạn có thể tùy chỉnh cách xử lý cảnh báo bằng cách triể
 
 ### Làm thế nào để lưu tài liệu ở nhiều định dạng khác nhau khi sử dụng Aspose.Words?
 Bạn có thể lưu tài liệu ở nhiều định dạng khác nhau (như DOCX, PDF, Markdown) bằng cách sử dụng `Save` phương pháp của `Document` lớp, chỉ định định dạng mong muốn làm tham số.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

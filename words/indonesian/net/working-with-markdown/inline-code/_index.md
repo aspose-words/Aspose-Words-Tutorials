@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kode Sebaris
 
 ## Perkenalan
@@ -121,14 +115,3 @@ Untuk menerapkan gaya pada teks yang ada, Anda perlu memilih teks terlebih dahul
 
 ### Dapatkah saya menggunakan Aspose.Words untuk format dokumen lain?
 Aspose.Words dirancang khusus untuk dokumen Word. Untuk format lain, Anda mungkin perlu menggunakan pustaka yang berbeda atau mengonversi dokumen ke format yang kompatibel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

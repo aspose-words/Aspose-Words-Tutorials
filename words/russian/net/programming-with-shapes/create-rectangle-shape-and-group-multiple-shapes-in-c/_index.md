@@ -35,10 +35,6 @@ title: Создать прямоугольную форму и сгруппир�
 url: /ru/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать прямоугольную форму и сгруппировать несколько форм в C#
 
 Если вам нужно **создать прямоугольную форму** в документе Word, этот учебник показывает полное решение. Вы увидите, как **добавлять несколько форм**, **добавлять формы в группу** и **вставлять групповую форму** с использованием Aspose.Words API для .NET.
@@ -230,8 +226,3 @@ namespace GroupShapeDemo
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Создать групповую форму в документе Word с использованием Aspose.Words для .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

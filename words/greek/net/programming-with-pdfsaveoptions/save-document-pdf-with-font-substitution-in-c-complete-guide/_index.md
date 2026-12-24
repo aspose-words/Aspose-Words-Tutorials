@@ -33,10 +33,6 @@ title: Αποθήκευση εγγράφου PDF με αντικατάσταση
 url: /el/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εγγράφου PDF με αντικατάσταση γραμματοσειράς σε C# – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **save document PDF** από ένα αρχείο Word αλλά οι γραμματοσειρές φαίνονται λανθασμένες στο τελικό PDF; Δεν είστε μόνοι—οι ασυμφωνίες γραμματοσειρών είναι ένα κοινό πρόβλημα, ειδικά όταν ο υπολογιστής‑στόχος δεν έχει εγκατεστημένες τις αρχικές γραμματοσειρές.  
@@ -239,8 +235,3 @@ class Program
 - [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης οδηγός C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Ενσωμάτωση υποσυνόλου γραμματοσειρών σε έγγραφο PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Ενσωμάτωση γραμματοσειρών σε έγγραφο PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

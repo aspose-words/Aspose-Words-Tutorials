@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypenamen oplossen
 
 ## Invoering
@@ -108,14 +102,3 @@ Dit kan gebeuren als de lettertypen niet goed worden omgezet tijdens de conversi
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Words voor .NET?
 U kunt ondersteuning krijgen van de [Aspose.Words ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

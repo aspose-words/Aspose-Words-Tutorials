@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में तुलनात्मक विवरण
 
 नीचे C# स्रोत कोड को समझाने के लिए चरण-दर-चरण मार्गदर्शिका दी गई है, जो .NET के लिए Aspose.Words की वर्ड डॉक्यूमेंट सुविधा में ग्रैन्युलरिटी की तुलना का उपयोग करती है।
@@ -115,14 +109,3 @@ A: .NET के लिए Aspose.Words तुलना ग्रैन्यु�
 #### प्रश्न: मैं तुलनात्मक परिणामों को वर्ण-स्तरीय विस्तृत विवरण के साथ कैसे व्याख्या कर सकता हूँ?
 
 उत्तर: वर्ण-स्तरीय ग्रैन्युलैरिटी के साथ, तुलना किए गए दस्तावेज़ों में प्रत्येक वर्ण का अंतर के लिए विश्लेषण किया जाता है। तुलना के परिणाम व्यक्तिगत वर्ण स्तर पर परिवर्तन दिखाएंगे, जिसमें जोड़, हटाना और संशोधन शामिल हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

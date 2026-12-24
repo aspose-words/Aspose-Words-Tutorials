@@ -23,10 +23,6 @@ title: Как получить недостающие шрифты в Java — �
 url: /ru/java/document-loading-and-saving/how-to-get-missing-fonts-in-java-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить недостающие шрифты в Java – руководство Aspose.Words
 
 Вы когда‑нибудь открывали документ Word в Java и видели странные замены шрифтов, задаваясь вопросом **как получить недостающие шрифты**? Вы не первый, кто столкнулся с этим сюрпризом. Во многих корпоративных приложениях предупреждения о недостающих шрифтах могут нарушить визуальную точность отчётов, контрактов или маркетинговых материалов.
@@ -256,8 +252,3 @@ public class MissingFontDetector {
 Что дальше? Попробуйте внедрить заменённые шрифты непосредственно в документ (`doc.getFontInfos().add(...)`), чтобы итоговый файл был полностью автономным, либо интегрировать отчёт о предупреждениях в панель мониторинга. Также стоит изучить связанные темы, такие как **document processing Java**, **Aspose.Words font substitution warning** и **Java LoadOptions warning callback**, чтобы углубить свои знания.
 
 Счастливого кодинга, и пусть ваши документы всегда отображаются с ожидаемыми шрифтами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

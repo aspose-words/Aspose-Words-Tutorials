@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση πεδίων φόρμας στο Aspose.Words για Java
-
 
 Στη σημερινή ψηφιακή εποχή, η αυτοματοποίηση και ο χειρισμός εγγράφων αποτελούν κρίσιμες πτυχές της ανάπτυξης λογισμικού. Το Aspose.Words για Java παρέχει μια ισχυρή λύση για την εργασία με έγγραφα του Word μέσω προγραμματισμού. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία χρήσης πεδίων φόρμας στο Aspose.Words για Java. Τα πεδία φόρμας είναι απαραίτητα για τη δημιουργία διαδραστικών εγγράφων όπου οι χρήστες μπορούν να εισάγουν δεδομένα ή να κάνουν επιλογές.
 
@@ -106,15 +99,3 @@ public void formFieldsGetByName() throws Exception {
    Για υποστήριξη και βοήθεια, επισκεφθείτε την [Φόρουμ Aspose.Words](https://forum.aspose.com/).
 
 Ξεκινήστε με το Aspose.Words για Java και ξεκλειδώστε τις δυνατότητες δημιουργίας δυναμικών και διαδραστικών εγγράφων Word. Καλή κωδικοποίηση!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Aspose-Schriftartenersetzung – So konfigurieren Sie Schriftarteinstellu
 url: /de/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Vollständige Anleitung zum Konfigurieren von Schriftarteinstellungen
 
 Haben Sie schon einmal ein Dokument gehabt, das plötzlich Ihre benutzerdefinierte Schriftart durch etwas Generisches ersetzt? Das ist **aspose font substitution**, das seine Arbeit tut — fehlende Schriftarten durch die am besten passende ersetzt. Das ist praktisch, aber wenn Sie *genau* wissen müssen, welche Schriftart ausgetauscht wurde, müssen Sie das Warnsystem der Bibliothek nutzen und die Schriftarteinstellungen selbst konfigurieren.
@@ -245,8 +241,3 @@ Viel Spaß beim Coden und mögen Ihre Dokumente stets mit der richtigen Schrifta
 ---  
 
 ![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

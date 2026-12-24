@@ -53,10 +53,6 @@ title: Alakzatok csoportosítása a Wordben és téglalap hozzáadása az Aspose
 url: /hu/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csoportosítsa a formákat a Word-ben, és adjon hozzá egy téglalapot az Aspose.Words segítségével
 
 Ha **csoportosítja a formákat a Word-ben**, miközben programozottan ad egy téglalapot, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Megmutatja pontosan, hogyan szúrjon be egy csoportos alakzatot, adjon hozzá egy téglalap alakzatot, állítsa be az alakzat méretét, és végül mentse a dokumentumot, hogy azonnal megtekinthesse az eredményt.
@@ -203,8 +199,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Word-dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Űrlapmezők létrehozása és tartalom hozzáadása a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word PDF‑re konvertálása az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

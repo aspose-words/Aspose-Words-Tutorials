@@ -44,10 +44,6 @@ title: Crea un nuovo documento Word – Guida passo passo per aggiungere un tag 
 url: /it/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un nuovo documento Word – Aggiungere un Structured Document Tag
 
 Ti sei mai chiesto come **create new word document** che contenga già un segnaposto pronto all'uso per l'input dell'utente? Non sei l'unico. In molte app aziendali hai bisogno di un file Word con un controllo — pensa a un campo modulo che dice “Enter text here” finché l'utente non digita qualcosa.  
@@ -211,8 +207,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Crea nuovo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Crea documento Word con Aspose.Words per .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Crea un documento Word con tabella usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

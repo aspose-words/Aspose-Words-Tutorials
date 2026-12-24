@@ -38,10 +38,6 @@ title: Python में LaTeX के लिए MarkdownSaveOptions को कॉ
 url: /hi/python/document-options-and-settings/configure-markdownsaveoptions-for-latex-in-python-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में LaTeX के लिए MarkdownSaveOptions कॉन्फ़िगर करें – Aspose.Words गाइड
 
 यदि आपको Word दस्तावेज़ को परिवर्तित करते समय **LaTeX के लिए MarkdownSaveOptions कॉन्फ़िगर करने** की आवश्यकता है, तो यह ट्यूटोरियल आपको एक पूर्ण, तुरंत चलाने योग्य समाधान देता है। आप सीखेंगे कि Word समीकरणों को LaTeX में कैसे निर्यात करें, सामग्री को Markdown और plain‑text दोनों फ़ाइलों के रूप में कैसे सहेजें, और सबसे सामान्य किनारे के मामलों को कैसे संभालें।
@@ -218,8 +214,3 @@ print("Conversion completed: Markdown and TXT files contain LaTeX equations.")
 आप अब जानते हैं कि Aspose.Words for Python का उपयोग करके **LaTeX के लिए MarkdownSaveOptions कॉन्फ़िगर करना** और **Word समीकरणों को LaTeX में निर्यात करना** कैसे किया जाता है। ट्यूटोरियल ने दस्तावेज़ लोड करने, दोनों Markdown और plain‑text आउटपुट के लिए LaTeX निर्यात मोड सेट करने, और सामान्य समस्याओं को संभालने को कवर किया। इन पैटर्न को अपने दस्तावेज़ीकरण पाइपलाइन को स्वचालित करने, LaTeX‑तैयार सामग्री उत्पन्न करने, या किसी भी सिस्टम के साथ एकीकृत करने के लिए लागू करें जो Markdown या TXT फ़ाइलें उपभोग करता है।
 
 कोडिंग का आनंद लें, और अतिरिक्त सेव विकल्पों—जैसे इमेज हैंडलिंग या कस्टम हेडिंग स्टाइल्स—के साथ प्रयोग करने में संकोच न करें ताकि आउटपुट को बिल्कुल अपने प्रोजेक्ट की जरूरतों के अनुसार ढाल सकें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

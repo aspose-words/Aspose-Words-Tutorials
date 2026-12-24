@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสกัดและการจัดการเนื้อหา
 
 ## บทนำสู่การแยกและจัดการเนื้อหาในบทช่วยสอน Aspose.Words
@@ -48,13 +42,3 @@
 เรียนรู้วิธีการลบและปรับแต่งเนื้อหาในเอกสาร Word อย่างมีประสิทธิภาพโดยใช้ Aspose.Words สำหรับ Python คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ดต้นฉบับ
 ### [วิธีตั้ง Callback สำหรับการส่งออกรูปภาพจาก DOCX](./how-to-set-callback-for-exporting-images-from-docx/)
 เรียนรู้วิธีตั้ง Callback เพื่อควบคุมการส่งออกรูปภาพจากไฟล์ DOCX ด้วย Aspose.Words สำหรับ Python
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

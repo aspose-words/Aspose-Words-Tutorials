@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントの暗号化と復号化
 
 もちろんです！Aspose.Words for Java を使用してドキュメントの暗号化と復号化を実行する方法について、ステップバイステップで説明するガイドをご紹介します。
@@ -110,13 +104,3 @@ Aspose.Words for Java はデフォルトの暗号化アルゴリズムを使用�
 このチュートリアルで説明されている手順に従うことで、Java アプリケーションのセキュリティを強化し、ドキュメント内の機密情報を効果的に保護できます。
 
 Aspose.Words for Java はドキュメント操作とセキュリティのプロセスを簡素化し、開発者がドキュメント処理のニーズを満たす堅牢なアプリケーションを作成できるようにします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

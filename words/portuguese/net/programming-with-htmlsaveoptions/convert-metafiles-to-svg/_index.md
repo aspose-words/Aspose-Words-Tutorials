@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter metarquivos para SVG
 
 ## Introdução
@@ -119,15 +113,3 @@ Sim, o Aspose.Words suporta a conversão de vários formatos de imagem, incluind
 
 ### Onde posso encontrar a documentação do Aspose.Words para .NET?
 Você pode encontrar documentação detalhada sobre o [Página de documentação do Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

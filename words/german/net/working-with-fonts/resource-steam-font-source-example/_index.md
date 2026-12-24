@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beispiel für eine Steam-Schriftartquelle für Ressourcen
 
 ## Einführung
@@ -117,15 +111,3 @@ Besuchen Sie die [Aspose.Words Support-Forum](https://forum.aspose.com/c/words/8
 ### F5: Ist es möglich, eine temporäre Lizenz für Aspose.Words zu erhalten?
 
 Ja, Sie können eine vorläufige Lizenz erhalten von der [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

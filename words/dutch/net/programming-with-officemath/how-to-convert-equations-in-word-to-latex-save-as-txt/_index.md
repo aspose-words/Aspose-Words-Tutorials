@@ -25,10 +25,6 @@ title: Hoe je vergelijkingen in Word naar LaTeX converteert – Opslaan als TXT
 url: /nl/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe vergelijkingen in Word naar LaTeX converteren – Opslaan als TXT
 
 Hoe je vergelijkingen uit een Word‑document omzet naar LaTeX‑markup is een veelvoorkomende behoefte voor ontwikkelaars die werken met wetenschappelijke papers, e‑learning‑content, of elke workflow die Microsoft Office en LaTeX verbindt. Heb je ooit geprobeerd een complex Office‑Math‑blok te kopiëren en eindigde je met onleesbare symbolen? Je bent niet de enige.
@@ -202,8 +198,3 @@ Je beschikt nu over een solide, end‑to‑end‑recept voor **hoe je vergelijki
 Vanaf hier kun je wellicht **hoe je wiskunde exporteert** naar andere formaten (HTML, Markdown) verkennen of **docx opslaan als txt** automatiseren voor grote corpora van wetenschappelijke papers. Hetzelfde patroon—laden, configureren, opslaan—geldt overal, dus experimenteer gerust.
 
 Heb je meer scenario’s waar je nieuwsgierig naar bent? Laat een reactie achter of ping me op GitHub. Veel plezier met converteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

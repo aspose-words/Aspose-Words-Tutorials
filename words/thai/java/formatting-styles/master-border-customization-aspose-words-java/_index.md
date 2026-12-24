@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การปรับแต่งขอบในเอกสาร Java ด้วย Aspose.Words
 
 ## การแนะนำ
@@ -170,13 +163,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/BorderCollection.RemoveAllBorders.docx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/words/10)
 
 สนุกกับการเขียนโค้ด และเพลิดเพลินไปกับการสร้างเอกสารที่มีขอบสวยงามด้วย Aspose.Words สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام ميزات التعليق في مستندات Word
-
 
 تلعب التعليقات دورًا محوريًا في التعاون ومراجعة المستندات، إذ تتيح لعدة أشخاص مشاركة أفكارهم واقتراحاتهم ضمن مستند وورد. يوفر Aspose.Words لبايثون واجهة برمجة تطبيقات قوية تُمكّن المطورين من العمل مع التعليقات في مستندات وورد بسهولة. في هذه المقالة، سنستكشف كيفية استخدام ميزات التعليقات في مستندات وورد باستخدام Aspose.Words لبايثون.
 
@@ -155,13 +148,3 @@ pip install aspose-words
 ### هل يدعم Aspose.Words for Python إضافة تعليقات إلى نطاقات محددة من النص؟
 
 بالتأكيد، يمكنك إضافة تعليقات إلى نطاقات محددة من النص داخل مستند باستخدام Aspose.Words لواجهة برمجة التطبيقات الغنية الخاصة بـ Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

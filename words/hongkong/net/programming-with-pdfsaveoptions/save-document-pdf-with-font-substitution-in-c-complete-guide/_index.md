@@ -30,10 +30,6 @@ title: 在 C# 中以字型替換儲存 PDF 文件 – 完整指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用字型替換儲存 PDF 文件 – 完整指南
 
 是否曾需要從 Word 檔案 **save document PDF**，但最終 PDF 的字型顯示不正確？你並非唯一遇到此問題的人——字型不匹配是常見的麻煩，尤其是目標機器沒有安裝原始字型時。
@@ -238,8 +234,3 @@ class Program
 - [使用 Aspose.Words 將 Word 儲存為 PDF – 完整 C# 教學](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [在 PDF 文件中嵌入子集字型](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [在 PDF 文件中嵌入全部字型](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

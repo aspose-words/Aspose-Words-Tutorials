@@ -56,10 +56,6 @@ title: Aspose.Words로 DOCX를 PDF로 변환하기 – 가이드
 url: /ko/python/document-conversion/convert-docx-to-pdf-with-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words로 DOCX를 PDF로 변환하기 – 가이드
 
 문서에서 **convert docx to pdf**가 필요했지만 떠다니는 도형을 올바르게 유지하는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 PDF 버전에서 다이어그램이 사라지거나 텍스트 상자가 떠다니는 선으로 변하는 문제에 부딪히곤 합니다.  
@@ -219,8 +215,3 @@ for docx_file in source_folder.glob("*.docx"):
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

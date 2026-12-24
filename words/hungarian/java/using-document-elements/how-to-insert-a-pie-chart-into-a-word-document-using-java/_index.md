@@ -53,10 +53,6 @@ title: Hogyan szúrjunk be egy kördiagramot egy Word-dokumentumba Java használ
 url: /hu/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan illesszünk be egy kördiagramot egy Word dokumentumba Java segítségével
 
 Ha **how to insert pie chart** egy Word fájlba, ez az útmutató végigvezeti a teljes folyamaton. Megmutatjuk, hogyan **create pie chart in Word**, hogyan jelenítsünk meg százalékokat minden szeletnél, és hogyan adjunk hozzá vezetővonalakat a kifinomult megjelenésért.
@@ -248,8 +244,3 @@ Ezután érdemes lehet felfedezni:
 - [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
 - [Diagram tengely elrejtése egy Word dokumentumban](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Vonaldiagram létrehozása Wordben az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

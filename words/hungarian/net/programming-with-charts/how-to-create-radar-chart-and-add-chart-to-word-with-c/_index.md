@@ -36,10 +36,6 @@ title: Hogyan készítsünk radar diagramot, és adjuk hozzá a diagramot a Word
 url: /hu/net/programming-with-charts/how-to-create-radar-chart-and-add-chart-to-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre radar diagramot és adjunk diagramot a Word dokumentumhoz C#-ban
 
 Ha **radar diagramot** kell létrehoznod egy Word fájlban, ez az útmutató végigvezet a teljes folyamaton. Megtanulod, hogyan **generálj üres Word dokumentumot**, hogyan illessz be egy radar diagramot, **állítsd be a diagram méretét Wordben**, és hogyan engedélyezd a tengely felosztásait – mindezt néhány C# sorral.
@@ -205,8 +201,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

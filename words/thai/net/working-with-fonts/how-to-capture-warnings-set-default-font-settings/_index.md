@@ -23,10 +23,6 @@ title: วิธีดักจับคำเตือน – ตั้งค�
 url: /th/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจับคำเตือน – ตั้งค่าฟอนต์เริ่มต้น
 
 **How to capture warnings** เป็นความต้องการทั่วไปเมื่อคุณทำงานกับ Aspose.Words, โดยเฉพาะอย่างยิ่งหากเอกสารของคุณพึ่งพาฟอนต์เฉพาะที่อาจไม่มีบนเครื่องเป้าหมาย. เคยเปิดไฟล์ DOCX แล้วสงสัยว่าทำไมการจัดวางถึงดูผิดปกติไหม? คำตอบมักซ่อนอยู่ในคำเตือนเกี่ยวกับฟอนต์ที่หายไป.  
@@ -203,8 +199,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **ไม่มีคำเตือนปรากฏ** แม้ว่าการจัดวางจะแสดงผลผิด | เอกสารอาจใช้ฟอนต์ *embedded* ซึ่ง Aspose.Words จะเรนเดอร์โดยไม่ต้องทำการแทนที่. | ตรวจสอบ `Document.HasEmbeddedFonts` และพิจารณาดึงฟอนต์ที่ฝังไว้ออกมา หากคุณต้องการใช้บนเครื่องอื่น. |
 | **หลายคำเตือนสำหรับ** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

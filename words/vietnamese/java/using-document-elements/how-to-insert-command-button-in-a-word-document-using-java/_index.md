@@ -48,10 +48,6 @@ title: Cách chèn nút lệnh vào tài liệu Word bằng Java
 url: /vi/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn nút lệnh vào tài liệu Word bằng Java
 
 Nếu bạn cần **chèn nút lệnh** vào một tệp Word, hướng dẫn này sẽ cho bạn giải pháp hoàn chỉnh với Aspose.Words for Java. Bạn sẽ thấy cách thêm điều khiển biểu mẫu, cấu hình chú thích của nó và đặt tên nút mà không rời khỏi IDE của mình.
@@ -219,8 +215,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Chèn trường biểu mẫu Combo Box trong tài liệu Word](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Chèn trường biểu mẫu Check Box trong tài liệu Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

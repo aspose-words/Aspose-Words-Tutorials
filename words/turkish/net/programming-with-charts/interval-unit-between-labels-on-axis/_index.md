@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Grafik Eksenindeki Etiketler Arasındaki Aralık Birimi
 
 ## giriiş
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Tebrikler! Aspose.Words for .NET kullanarak grafikleri nasıl entegre edeceğinizi ve yöneteceğinizi öğrendiniz. Bu güçlü kütüphane, geliştiricilerin dinamik ve görsel olarak çekici belgeleri zahmetsizce oluşturmasını sağlar.
 
-
 ## SSS
 
 ### Aspose.Words for .NET nedir?
@@ -101,15 +94,3 @@ Destek ve topluluk tartışmaları için şu adresi ziyaret edin: [Aspose.Words 
 
 ### Aspose.Words for .NET lisansını nereden satın alabilirim?
 Bir lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

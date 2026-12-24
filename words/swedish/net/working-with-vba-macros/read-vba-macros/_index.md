@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs VBA-makron från ett Word-dokument
 
 ## Introduktion
@@ -145,14 +139,3 @@ Aspose.Words för .NET är kompatibelt med en mängd olika Word-versioner, vilke
 
 ### Var kan jag köpa Aspose.Words för .NET?  
 Du kan köpa Aspose.Words för .NET från [officiell köpsida](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

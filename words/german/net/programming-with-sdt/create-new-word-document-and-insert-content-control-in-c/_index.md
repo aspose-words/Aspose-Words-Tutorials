@@ -51,10 +51,6 @@ title: Ein neues Word-Dokument erstellen und ein Inhaltssteuerelement in C# einf
 url: /de/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines neuen Word-Dokuments und Einfügen eines Inhaltssteuerelements in C#
 
 Wenn Sie programmgesteuert ein **neues Word-Dokument erstellen** müssen, zeigt Ihnen dieser Leitfaden, wie Sie dies mit Aspose.Words für .NET tun. Sie lernen, **ein Inhaltssteuerelement einzufügen**, **Platzhaltertext** zuzuweisen und schließlich **Word-Dokument in C# speichern** Code, den Sie in Ihr Projekt kopieren können.
@@ -229,8 +225,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Neues Word-Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Text‑Eingabe‑Formularfeld in Word-Dokument einfügen](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Aspose.Words を使用してプログラムで Word 文書を作成する
 url: /ja/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用したプログラムによる Word ドキュメントの作成方法
 
 プログラムで **Word ドキュメントを作成** する必要がある場合、このチュートリアルでは、完全で実行可能なソリューションを示します。空の Word ファイルから開始し、コンテンツ コントロール（Structured Document Tag とも呼ばれます）を挿入し、最後に Aspose.Words ライブラリを使用して **ドキュメントを docx として保存** する方法が分かります。
@@ -245,8 +241,3 @@ A: ドキュメントを保存して再度開いた後、`doc.GetChildNodes(Node
 - [Aspose.Words for .NET を使用して Word ドキュメントにコンボ ボックス フォーム フィールドを追加する](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Aspose.Words for .NET を使用して Word ドキュメントにチェック ボックス フォーム フィールドを追加する](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Aspose.Words for .NET を使用して Word ドキュメントを作成する](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Bozuk Word Dosyasını Kurtarın – Güvenli Açma için C# Rehberi
 url: /tr/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk Word Dosyasını Kurtar – Tam C# Öğreticisi
 
 Bozuk bir Word dosyasını **kurtarmaya** çalıştığınızda gizemli bir hata mesajıyla karşılaştınız mı? Tek başınıza değilsiniz. Birçok ofiste tek bir hasarlı *.docx* dosyası bir teslim tarihini durdurabilir ve genellikle “sadece aç” numarası işe yaramaz.  
@@ -268,8 +264,3 @@ Artık .NET projelerinizde hasar görmüş Word belgelerini ele almak için sağ
 <img src="recover-word.png" alt="Bozuk word dosyasını kurtarma illüstrasyonu">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

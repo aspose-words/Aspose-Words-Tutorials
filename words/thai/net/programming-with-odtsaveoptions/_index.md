@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วย Odtsaveoptions
 
 บทช่วยสอน Aspose.Words สำหรับ .NET เป็นแหล่งข้อมูลอันมีค่าสำหรับการเรียนรู้วิธีการจัดการและใช้ประโยชน์จากคุณลักษณะต่างๆ ของซอฟต์แวร์ในโครงการพัฒนาของคุณอย่างเต็มที่ บทช่วยสอน "การประมวลผลคำด้วย OdtSaveOptions" จะพาคุณไปทีละขั้นตอนในการใช้คลาส OdtSaveOptions เพื่อบันทึกและแปลงเอกสาร Word เป็นรูปแบบ ODT (Open Document Text) คุณจะได้เรียนรู้วิธีระบุตัวเลือกการสำรองข้อมูลต่างๆ เช่น การบีบอัดรูปภาพ การจัดการแบบอักษร ตัวเลือกการจัดรูปแบบข้อความ และอื่นๆ อีกมากมาย
@@ -25,14 +19,3 @@
 | ชื่อเรื่อง | คำอธิบาย |
 -
 - [หน่วยวัด](./measure-unit/) | เรียนรู้วิธีการกำหนดค่าฟีเจอร์หน่วยการวัดใน Aspose.Words สำหรับ .NET เพื่อรักษาการจัดรูปแบบเอกสารในระหว่างการแปลง ODT
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

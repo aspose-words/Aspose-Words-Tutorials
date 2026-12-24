@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collegamento di caselle di testo in Word con Aspose.Words
 
 ## Introduzione
@@ -144,14 +138,3 @@ Sì, puoi scollegare le caselle di testo impostando `Next` proprietà del `TextB
 
 ### Dove posso trovare altri tutorial su Aspose.Words per .NET?
 Puoi trovare altri tutorial e risorse su [Pagina di documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

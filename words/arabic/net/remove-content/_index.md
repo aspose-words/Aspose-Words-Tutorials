@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مستند Word - كيفية إزالة المحتوى
 
 يرشدك دليل "إزالة محتوى من مستند" خطوة بخطوة لفهم كيفية استخدام مكتبة Aspose.Words لإزالة محتوى محدد، مثل النصوص والصور والجداول، من مستند Word. ستتعلم كيفية استخدام ميزات البحث والحذف في Aspose.Words لتبسيط عملية معالجة المستندات وتحسين أتمتة مهامك.
@@ -29,13 +23,3 @@
 | [إزالة التذييلات في مستند Word](./remove-footers/) |تعرف على كيفية إزالة التذييلات من مستندات Word باستخدام Aspose.Words لـ .NET من خلال هذا الدليل الشامل خطوة بخطوة. |
 | [إزالة جدول المحتويات في مستند Word](./remove-table-of-contents/) |تعرف على كيفية إزالة جدول المحتويات في مستند Word باستخدام Aspose.Words لـ .NET. |
 | [كيفية استدعاء نموذج لغة كبير (LLM) في C# – دليل كامل مع نموذج محلي](./how-to-call-llm-in-c-complete-guide-with-local-model/) | تعلم كيفية استدعاء نموذج لغة كبير (LLM) في C# باستخدام نموذج محلي خطوة بخطوة. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

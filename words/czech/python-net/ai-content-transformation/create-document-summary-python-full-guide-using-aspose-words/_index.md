@@ -52,10 +52,6 @@ title: Vytvoření souhrnu dokumentu v Pythonu – Kompletní průvodce s využi
 url: /cs/python/ai-content-transformation/create-document-summary-python-full-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření souhrnu dokumentu v Pythonu – Kompletní průvodce s Aspose.Words AI
 
 Už jste se někdy zamýšleli, jak **create document summary python**‑styl vytvořit bez ručního procházení stránek? Nejste v tom sami. Když máte obrovskou zprávu, roční přehled nebo právní podání, poslední, co chcete, je číst řádek po řádku jen kvůli získání podstaty. Naštěstí Aspose.Words pro Python v kombinaci s modelem Claude od Anthropic to dělá hračkou.
@@ -312,8 +308,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovství možností načítání Markdown v Aspose.Words v Pythonu pro vylepšené zpracování dokumentů](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Jak spravovat proměnné dokumentu s Aspose.Words v Pythonu: Kompletní průvodce](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
 - [Odemkněte sílu automatizace dokumentů: Vytváření bezpečných a souladných DOCX souborů s Aspose.Words v Pythonu](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Spara Word som Markdown – Komplett C#-guide för att exportera Word-bil
 url: /sv/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide-to-export-word-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Word som Markdown – Komplett C#‑guide
 
 Har du någonsin behövt **save Word as markdown** men varit osäker på hur du behåller bilderna intakta? Du är inte ensam. Många utvecklare stöter på problem när de försöker konvertera en DOCX‑fil till markdown och ändå vill att de ursprungliga bilderna ska visas korrekt.  
@@ -263,8 +259,3 @@ Vi har precis gått igenom hur man **save Word as markdown** samtidigt som man b
 Härifrån kan du gå vidare—kanske generera en statisk‑site‑blogg, mata in markdown i en dokumentationsgenerator, eller integrera konverteringen i en CI‑pipeline. Om du behöver **convert docx to markdown** i farten för dussintals filer, bara omslut koden i en loop så är du klar.
 
 Har du fler frågor om Aspose.Words, hantering av tabeller eller anpassning av markdown‑syntax? Lämna en kommentar, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

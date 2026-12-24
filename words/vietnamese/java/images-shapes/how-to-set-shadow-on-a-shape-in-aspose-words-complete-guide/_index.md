@@ -24,10 +24,6 @@ title: Cách Đặt Bóng Cho Hình Dạng trong Aspose.Words – Hướng Dẫn
 url: /vi/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Bóng Đổ cho Hình Dạng trong Aspose.Words – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách đặt bóng** cho một hình dạng mà không phải lục lọi qua vô vàn tài liệu API chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một bóng đổ nhẹ nhàng cho sơ đồ, logo hoặc chú thích trong tài liệu Word. Tin tốt là gì? Với Aspose.Words for Java, việc này cực kỳ đơn giản và bạn có thể thực hiện chỉ trong vài dòng mã.
@@ -231,8 +227,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp các thiết l�
 Nếu bạn thấy hướng dẫn này hữu ích, hãy để lại bình luận, chia sẻ các biến thể của bạn, hoặc khám phá các hướng dẫn khác của chúng tôi về **định dạng hình dạng**, **hiệu ứng văn bản**, và **chuyển đổi tài liệu**. Chúc lập trình vui vẻ! 
 
 ![how to set shadow on a shape example](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

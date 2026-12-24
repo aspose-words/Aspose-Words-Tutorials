@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea intestazione piè di pagina
 
 ## Introduzione
@@ -196,15 +190,3 @@ Puoi trovare una documentazione completa su [Pagina di documentazione dell'API A
 ### È disponibile il supporto per Aspose.Words?
 
 Sì, Aspose offre supporto tramite il loro [forum di supporto](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

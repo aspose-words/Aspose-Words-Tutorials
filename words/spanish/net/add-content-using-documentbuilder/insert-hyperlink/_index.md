@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar hipervínculo en un documento de Word
 
 ## Introducción
@@ -131,14 +125,3 @@ El `InsertHyperlink` El método no valida las URL, por lo que es importante aseg
 ### ¿Es posible eliminar un hipervínculo después de haberlo insertado?
 
 Sí, puedes eliminar un hipervínculo accediendo a la `FieldHyperlink` y llamando al `Remove` método.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

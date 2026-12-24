@@ -36,10 +36,6 @@ title: กู้คืนไฟล์ docx ที่เสียหายด้�
 url: /th/python/document-operations/recover-corrupted-docx-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กู้คืนไฟล์ docx ที่เสียหายด้วย Aspose.Words สำหรับ Python
 
 หากคุณต้องการ **กู้คืนไฟล์ docx ที่เสียหาย** คู่มือนี้จะแสดงวิธีที่เชื่อถือได้ในการทำใน Python โดยการกำหนดค่า Aspose.Words สำหรับ Python คุณสามารถ *เปิดไฟล์ Word ที่เสียหาย* อย่างปลอดภัย เปิดโหมดการกู้คืน และ **ซ่อมแซมเอกสาร Word โดยอัตโนมัติ** โดยไม่ต้องทำด้วยตนเอง
@@ -217,8 +213,6 @@ if __name__ == "__main__":
 
 **ผลลัพธ์ที่คาดหวัง** (เมื่อการกู้คืนสำเร็จ):
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
@@ -226,8 +220,3 @@ if __name__ == "__main__":
 - [กู้คืน DOCX ที่เสียหาย – คู่มือเต็มโดยใช้ Aspose.Words สำหรับ Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
 - [กู้คืน DOCX ที่เสียหาย – คู่มือเต็มเพื่อเปิดใช้งานโหมดการกู้คืนและรับหน้า](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [กู้คืน DOCX ที่เสียหายและแปลงเป็น PDF ด้วย Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

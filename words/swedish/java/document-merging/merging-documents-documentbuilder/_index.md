@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfoga dokument med DocumentBuilder
-
 
 ## Introduktion till att sammanfoga dokument med DocumentBuilder
 
@@ -102,14 +95,3 @@ Ja, Aspose.Words stöder olika dokumentformat, inklusive DOC, RTF, HTML, PDF med
 ### Var kan jag hitta mer dokumentation och resurser?
 
 Du hittar omfattande dokumentation och resurser för Aspose.Words för Java på Asposes webbplats: [Aspose.Words för Java-dokumentation](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

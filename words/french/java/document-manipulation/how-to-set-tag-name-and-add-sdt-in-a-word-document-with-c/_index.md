@@ -38,10 +38,6 @@ title: Comment définir le nom de balise et ajouter un SDT dans un document Word
 url: /fr/java/document-manipulation/how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir le nom de balise et ajouter un SDT dans un document Word avec C#
 
 Si vous devez **définir le nom de balise** pour un StructuredDocumentTag (SDT) lors de la manipulation de fichiers Word, ce guide vous montre exactement comment procéder. Vous verrez un exemple complet et exécutable qui **crée un contrôle de contenu**, écrit du texte dans la balise, et **modifie le document Word** de bout en bout.
@@ -225,8 +221,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Ajouter du contenu avec Document Builder dans Aspose.Words pour .NET](/words/english/net/add-content-using-document-builder/)
 - [Document Word – Comment supprimer du contenu](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

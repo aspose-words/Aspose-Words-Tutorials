@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق مستندات Word
-
 
 إذا كنت ترغب في تحسين المظهر المرئي لمستنداتك وإنشاء مخرجات أنيقة واحترافية باستخدام Aspose.Words لجافا، فأنت في المكان المناسب. في هذا الدليل المفصل، سنستكشف عملية تنسيق المستندات ومعالجتها باستخدام Aspose.Words لجافا. سواء كنت مطور جافا محترفًا أو مبتدئًا، ستجد هذا الدليل مفيدًا في تحويل مستنداتك إلى أعمال فنية منسقة وجذابة.
 
@@ -179,8 +172,6 @@ builder.writeln("Item 2");
 ### 2. تصميم وتنسيق الجداول
 
 يتيح لك Aspose.Words for Java إنشاء الجداول وتنسيقها برمجيًا.
-
-
 
 ```java
 import com.aspose.words.Table;
@@ -383,15 +374,3 @@ Aspose.Words for Java أداة فعّالة تُمكّن مطوري Java من ت
    نعم، تقدم Aspose نسخة تجريبية مجانية من المكتبة للمستخدمين لتقييم ميزاتها قبل اتخاذ قرار الشراء.
 
 ---
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

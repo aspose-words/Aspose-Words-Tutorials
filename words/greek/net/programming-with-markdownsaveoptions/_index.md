@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία κειμένων με Markdownsaveoptions
-
 
 Το "Επεξεργασία Κειμένου με το MarkdownSaveOptions" είναι ένας εις βάθος πόρος που σας καθοδηγεί στην Επεξεργασία Κειμένου με το MarkdownSaveOptions χρησιμοποιώντας τη βιβλιοθήκη Aspose.Words για .NET. Τα εκπαιδευτικά σεμινάρια σας παρέχουν βήμα προς βήμα εξηγήσεις, πλήρη πηγαίο κώδικα και πρακτικά παραδείγματα για την κατανόηση και τη χρήση του MarkdownSaveOptions για την εξαγωγή εγγράφων Word σε μορφή Markdown. Θα μάθετε πώς να προσαρμόζετε τις επιλογές εξαγωγής, όπως διαχείριση εικόνων, ευθυγράμμιση περιεχομένου πίνακα, μετατροπή στυλ και πολλά άλλα. Αυτός ο πόρος είναι απαραίτητος για προγραμματιστές που θέλουν να ενσωματώσουν τη λειτουργικότητα εξαγωγής Markdown στις εφαρμογές τους χρησιμοποιώντας το Aspose.Words για .NET.
 
@@ -72,13 +65,3 @@
 | [Αποθήκευση Word ως Markdown – Εξαγωγή Πινάκων σε HTML με Aspose.Words](./save-word-as-markdown-export-tables-to-html-with-aspose-word/) | Μάθετε πώς να εξάγετε πίνακες από έγγραφα Word σε HTML κατά τη μετατροπή σε Markdown χρησιμοποιώντας Aspose.Words. |
 | [Αποθήκευση markdown ως docx σε C# – οδηγός βήμα‑βήμα](./save-markdown-as-docx-in-c-step-by-step-guide/) | Μάθετε πώς να αποθηκεύσετε αρχεία markdown ως docx χρησιμοποιώντας C# με βήμα‑βήμα οδηγίες. |
 | [Aspose docx σε markdown – Πλήρης Οδηγός για τη Μετατροπή και Εξαγωγή Εικόνων](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/) | Μάθετε πώς να μετατρέψετε αρχεία docx σε markdown και να εξάγετε εικόνες με πλήρη οδηγό C# χρησιμοποιώντας Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

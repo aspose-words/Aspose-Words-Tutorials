@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar Borda de Contorno
 
 ## Introdução
@@ -138,14 +132,3 @@ Com certeza! Você pode usar qualquer cor disponível no `System.Drawing.Color` 
 
 ### Como faço para centralizar a tabela horizontalmente?  
 O `table.Alignment = TableAlignment.Center;` a linha no código centraliza a tabela horizontalmente na página.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

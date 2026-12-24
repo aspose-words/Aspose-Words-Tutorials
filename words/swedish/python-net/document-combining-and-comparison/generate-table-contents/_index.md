@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en omfattande innehållsförteckning för Word-dokument
-
 
 ## Introduktion till innehållsförteckningen
 
@@ -104,14 +97,3 @@ Ja, du kan generera en innehållsförteckning för befintliga dokument. Ladda ba
 ### Hur tar jag bort innehållsförteckningen från mitt dokument?
 
 Om du väljer att ta bort innehållsförteckningen, ta helt enkelt bort avsnittet som innehåller innehållsförteckningen. Glöm inte att uppdatera de återstående sidnumren för att återspegla ändringarna.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

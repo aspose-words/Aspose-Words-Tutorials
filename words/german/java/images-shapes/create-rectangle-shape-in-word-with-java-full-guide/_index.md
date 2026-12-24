@@ -24,10 +24,6 @@ title: Rechteckform in Word mit Java erstellen – Vollständige Anleitung
 url: /de/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform in Word mit Java erstellen – Vollständige Anleitung
 
 Haben Sie jemals **eine Rechteckform** in einem Word-Dokument erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen an diese Grenze, wenn sie zum ersten Mal versuchen, Grafiken programmgesteuert in Word zu zeichnen. Die gute Nachricht? Mit Aspose.Words für Java können Sie ein Rechteck auf eine Seite setzen, ihm einen schönen Schatten geben und die Datei in Sekunden speichern. In diesem Tutorial führen wir Sie Schritt für Schritt durch **wie man einen Schatten hinzufügt**, **die Schattenfarbe festlegt** und **ein Word-Dokument erstellt** von Grund auf.
@@ -209,8 +205,3 @@ Jetzt, wo Sie **wissen, wie man einen Schatten hinzufügt**, sollten Sie diese v
 * **Wie man die Schattenfarbe** für Textläufe festlegt – verleiht Überschriften einen dezenten Auftrieb.
 * **Word-Dokument erstellen** mit Tabellen und Bildern – Formen mit anderem Inhalt kombinieren.
 * **Wie man Form‑Animationen** mit Word‑eingebauten Möglichkeiten erstellt
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

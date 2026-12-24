@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Daftar di Aspose.Words untuk Java
-
 
 Dalam tutorial komprehensif ini, kita akan menjelajahi cara menggunakan daftar secara efektif di Aspose.Words untuk Java, API yang hebat untuk bekerja dengan dokumen Microsoft Word secara terprogram. Daftar sangat penting untuk menyusun dan mengatur konten dalam dokumen Anda. Kita akan membahas dua aspek utama dalam bekerja dengan daftar: memulai ulang daftar di setiap bagian dan menentukan level daftar. Mari kita mulai!
 
@@ -242,15 +235,3 @@ Tentu saja! Aspose.Words untuk Java mendukung pemformatan dokumen tingkat lanjut
 
 ### Di mana saya bisa mendapatkan lisensi sementara untuk Aspose.Words untuk Java?
 Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

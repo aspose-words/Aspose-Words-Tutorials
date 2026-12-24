@@ -35,10 +35,6 @@ title: كيفية تفجير شريحة الفطيرة في جافا – دلي�
 url: /ar/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تفجير شريحة الفطيرة في Java – دليل مخطط Aspose.Words
 
 إذا كنت بحاجة إلى معرفة **how to explode pie slice** في مستند Word باستخدام Java، فإن هذا الدليل يغطي ذلك. سنظهر لك أيضًا **how to add leader lines to pie** المخططات، **java create word chart** objects، و **customize pie chart slices** للحصول على نتيجة مصقولة. في نهاية هذا الدليل ستحصل على مثال كامل قابل للتنفيذ يمكنك إدراجه في أي مشروع Java.
@@ -242,8 +238,3 @@ public class PieChartDemo {
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [كيفية تحميل مستندات Word باستخدام Aspose.Words Java: دليل شامل](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

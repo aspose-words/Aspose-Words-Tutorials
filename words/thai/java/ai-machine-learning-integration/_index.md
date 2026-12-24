@@ -7,12 +7,6 @@ url: /th/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำการผสานรวม AI & Machine Learning สำหรับ Aspose.Words Java
 
 การผสาน **AI** เข้ากับกระบวนการทำงานเอกสารของคุณไม่ได้เป็นแค่แนวคิดในอนาคตอีกต่อไป—เป็นวิธีที่เป็นประโยชน์เพื่อเพิ่มประสิทธิภาพและสร้างโซลูชัน *smart document processing* ในคู่มือนี้คุณจะได้เรียนรู้ **วิธีการผสาน AI** กับ Aspose.Words for Java เพื่อเปิดใช้งานคุณสมบัติต่าง ๆ เช่น การสกัดข้อมูลด้วย AI, การสร้างเนื้อหา, และแม้กระทั่งการแปลเอกสารโดยใช้โมเดลแมชชีน‑เลิร์นนิงสมัยใหม่
@@ -109,11 +103,3 @@ AI document processing ผสานการจัดการเอกสาร
 **Last Updated:** 2025-11-25  
 **Tested With:** Aspose.Words for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

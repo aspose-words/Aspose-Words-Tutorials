@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mező módosítása Kultúraforrás frissítése
 
 ## Bevezetés
@@ -104,14 +98,3 @@ Igen, beállíthatja `FieldUpdateCultureSource` hogy `FieldUpdateCultureSource.D
 
 ### Hogyan formázhatom a dátumokat más mintában?
 A dátumformátum mintáját módosíthatja a `InsertField` módszer módosításával `\\@` kapcsoló értéke.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

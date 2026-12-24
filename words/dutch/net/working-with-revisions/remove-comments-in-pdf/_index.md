@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmerkingen in PDF-bestand verwijderen
 
 ## Invoering
@@ -45,7 +39,6 @@ Via deze naamruimten hebben we toegang tot de opties voor documentverwerking en 
 
 Laten we beginnen met het laden van het document met de opmerkingen. Dit document moet worden opgeslagen in een map waartoe u toegang hebt.
 
-
 ```csharp
 // Het pad naar de documentenmap.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ Deze regel code vertelt Aspose.Words om opmerkingen te verbergen tijdens het ren
 ## Stap 3: Sla het document op als PDF
 
 Ten slotte slaan we het gewijzigde document op als pdf. Deze stap zorgt ervoor dat onze opmerkingen in het uitvoerbestand worden verwijderd.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ U kunt de [ondersteuningsforum](https://forum.aspose.com/c/words/8) voor hulp bi
 
 ### Hoe kan ik een licentie voor Aspose.Words aanschaffen?
 U kunt een licentie kopen bij [hier](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: docx in Markdown und andere Formate in Python konvertieren
 url: /de/python/document-conversion/convert-docx-to-markdown-and-other-formats-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX in Markdown und andere Formate in Python konvertieren
 
 Wenn Sie **docx in markdown konvertieren** müssen, zeigt Ihnen dieser Leitfaden eine sofort einsatzbereite Lösung. Mit Aspose.Words für Python können Sie außerdem **docx in pdf konvertieren** und **docx in Klartext konvertieren**, ohne Ihren Code verlassen zu müssen.
@@ -197,7 +193,6 @@ Durch das Befolgen dieses Leitfadens wissen Sie jetzt, wie man **docx in markdow
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -205,8 +200,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man docx in markdown mit Aspose.Words (Python) konvertiert](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [Wie man DOCX in PDF in Python mit Aspose.Words konvertiert](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 - [Wie man markdown in docx mit Aspose.Words in Python konvertiert](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 10
 url: /nl/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheers de Document Intelligence
-
 
 ## Documentintelligentie begrijpen
 
@@ -308,10 +303,3 @@ Gebruikers kunnen gebruikmaken van Python NLP-bibliotheken, zoals spaCy, in comb
 
 ### Kunnen machine learning-algoritmen worden gebruikt met Aspose.Words voor documentclassificatie?
 Ja, gebruikers kunnen machine learning-algoritmen, zoals die van scikit-learn, gebruiken in combinatie met Aspose.Words om documenten te classificeren op basis van hun inhoud. Dit helpt bij het organiseren en categoriseren van grote documentopslagplaatsen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

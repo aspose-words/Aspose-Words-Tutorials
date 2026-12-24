@@ -7,13 +7,6 @@ weight: 1450
 url: /net/split-document/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Document Splitting
 
 Split Document is a comprehensive resource that explains how to split a document into separate parts using the Aspose.Words for .NET library. The tutorials provide detailed step-by-step explanations, complete source code examples, and practical tips for splitting a document according to different conditions, such as number of pages, sections, paragraphs, etc. This resource is essential for developers who want to automate the process of splitting large documents and simplifying the management of individual parts. With Aspose.Words for .NET, you can easily extract, save and manipulate different parts of a document, greatly improving the efficiency and flexibility of your document processing workflow.
@@ -28,14 +21,3 @@ Split Document is a comprehensive resource that explains how to split a document
 | [Create PDF from Pages – Extract Specific Pages Guide](./create-pdf-from-pages-extract-specific-pages-guide/) | Learn how to create a PDF from specific pages using Aspose.Words for .NET with a step-by-step guide. |
 | [Merge Documents](./merge-documents/) | Step by step guide to explain C# source code of Merge Documents feature of Aspose.Words for .NET |
 | [Split Word Document By Page Range](./by-page-range/) | Learn how to split a Word document by page range using Aspose.Words for .NET with our detailed step-by-step guide. Perfect for developers. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

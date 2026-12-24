@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw formatowanie wierszy tabeli
 
 ## Wstęp
@@ -118,15 +112,3 @@ Tak, możesz scalić komórki za pomocą `CellFormat.HorizontalMerge` I `CellFor
 
 ### Czy istnieje sposób na nadanie tabeli stylu przy użyciu predefiniowanych stylów?
 Tak, Aspose.Words dla .NET umożliwia stosowanie wstępnie zdefiniowanych stylów tabel za pomocą `Table.Style` nieruchomość.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

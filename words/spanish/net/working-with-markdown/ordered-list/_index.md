@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista ordenada
 
 ## Introducción
@@ -103,14 +97,3 @@ Sí, puede seguir numerando usando el mismo formato de lista. Aspose.Words le pe
 
 ### ¿Cómo puedo eliminar el formato de lista?  
 Puede eliminar el formato de lista llamando `ListFormat.RemoveNumbers()`Esto convertirá los elementos de la lista nuevamente en párrafos normales.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

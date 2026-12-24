@@ -50,10 +50,6 @@ title: जावा का उपयोग करके वर्ड दस्�
 url: /hi/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके Word दस्तावेज़ में कमांड बटन कैसे डालें
 
 यदि आपको Word फ़ाइल में **insert command button** डालने की आवश्यकता है, तो यह ट्यूटोरियल Aspose.Words for Java के साथ एक पूर्ण समाधान दिखाता है। आप देखेंगे कि फ़ॉर्म कंट्रोल कैसे जोड़ें, उसके कैप्शन को कॉन्फ़िगर करें, और बटन का नाम अपने IDE से बाहर निकले बिना सेट करें।
@@ -221,8 +217,3 @@ public class InsertCommandButtonDemo {
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना कैसे करें](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word दस्तावेज़ में कॉम्बो बॉक्स फ़ॉर्म फ़ील्ड डालें](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Word दस्तावेज़ में चेक बॉक्स फ़ॉर्म फ़ील्ड डालें](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

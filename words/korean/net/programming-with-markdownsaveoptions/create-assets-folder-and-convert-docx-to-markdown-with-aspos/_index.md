@@ -22,10 +22,6 @@ title: assets 폴더를 만들고 Aspose.Words로 DOCX를 Markdown으로 변환�
 url: /ko/net/programming-with-markdownsaveoptions/create-assets-folder-and-convert-docx-to-markdown-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create assets folder and convert DOCX to Markdown with Aspose.Words
 
 Word 파일을 Markdown으로 변환할 때 **assets 폴더를 만들** 필요가 있었나요? 여러분만 그런 것이 아닙니다—개발자들은 이미지 정리를 어떻게 할지, *docx를 markdown으로 변환*할 때 항상 물어봅니다. 좋은 소식은 Aspose.Words가 한 번의 실행으로 두 작업을 모두 깔끔하게 프로그래밍 방식으로 처리할 수 있다는 점입니다.
@@ -240,8 +236,3 @@ class Program
 코드를 실행해 보고, 이미지 포맷을 바꾸거나 로직을 재사용 가능한 서비스로 래핑해 보세요—어떤 선택을 하든 이제 *docx를 markdown으로 변환*하면서 *Word에서 이미지를 추출*하고 *Word를 markdown으로 저장*하는 견고한 기반을 갖추게 되었습니다.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

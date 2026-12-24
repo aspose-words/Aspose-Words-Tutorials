@@ -62,10 +62,6 @@ title: docx in PDF mit Java konvertieren und PDF/UA erstellen
 url: /de/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx in pdf in Java konvertieren und PDF/UA erstellen
 
 Wenn Sie **docx in pdf konvertieren** müssen und sicherstellen wollen, dass die resultierende Datei den PDF/UA 1.0‑Barrierefreiheitsstandards entspricht, sind Sie hier genau richtig. In diesem Tutorial führen wir Sie durch ein vollständiges, sofort ausführbares Java‑Beispiel, das **ein barrierefreies PDF erzeugt**, **ein Word‑Dokument als PDF speichert** und zeigt, wie man **docx nach pdf exportiert** mit nur wenigen Codezeilen. Sie erfahren außerdem, warum jede Einstellung für Benutzer, die auf unterstützende Technologien angewiesen sind, wichtig ist.
@@ -265,8 +261,3 @@ A: Ja, Aspose.Words bewahrt Schriften, Tabellen, Kopf‑/Fußzeilen und benutzer
 - [Erstellen Sie ein barrierefreies PDF Schritt‑für‑Schritt‑Leitfaden zum Konvertieren von Word](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
 - [Exportieren Sie Docx nach Pdf – Vollständiger Leitfaden zur Erstellung barrierefreier PDFs](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Generieren Sie ein barrierefreies PDF aus Word mit Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

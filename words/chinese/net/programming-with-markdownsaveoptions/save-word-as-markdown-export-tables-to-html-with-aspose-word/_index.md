@@ -73,10 +73,6 @@ title: 将 Word 保存为 Markdown – 使用 Aspose.Words 将表格导出为 HT
 url: /zh/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 Markdown – 使用 Aspose.Words 导出表格为 HTML
 
 是否曾想过在 **将 Word 保存为 markdown** 时，表格能够保持原始 `.docx` 中的样式？你并不是唯一有此需求的人。在许多报表流水线中，markdown 格式因其对版本控制的友好而备受青睐，但内置的 markdown 转换器要么会去除表格，要么把表格转成纯文本。
@@ -266,15 +262,9 @@ Console.WriteLine(containsTable
 
 如果遇到问题，欢迎在下方留言或查阅 Aspose.Words 文档获取更深入的 API 细节。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
 
 - [How to Export Markdown from Word – Complete C# Guide](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चर प्राप्त करें
 
 ## परिचय
@@ -101,7 +95,6 @@ using Aspose.Words;
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 इस चरण को किताब को पलटने और सभी महत्वपूर्ण नोट्स को नोट करने के रूप में सोचें। हम दस्तावेज़ को देख रहे हैं, कुंजी-मूल्य जोड़े निकाल रहे हैं, और उन्हें बाद में प्रदर्शित करने के लिए एक स्ट्रिंग में संग्रहीत कर रहे हैं।
 
 ## निष्कर्ष
@@ -124,15 +117,3 @@ using Aspose.Words;
 
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [Aspose.Words दस्तावेज़ीकरण](https://reference.aspose.com/words/net/) अधिक उदाहरणों और विस्तृत मार्गदर्शिकाओं के लिए.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

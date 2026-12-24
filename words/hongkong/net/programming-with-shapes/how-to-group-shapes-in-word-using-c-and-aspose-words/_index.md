@@ -32,10 +32,6 @@ title: 如何在 Word 中使用 C# 與 Aspose.Words 進行圖形分組
 url: /zh-hant/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中使用 C# 與 Aspose.Words 進行圖形分組
 
 如果您需要以程式方式 **在 Word 中分組圖形**，本教學將一步步示範。您將看到如何加入矩形、加入橢圓，然後使用 Aspose.Words for .NET 將它們合併為單一群組圖形。
@@ -199,15 +195,9 @@ class Program
 
 祝開發順利！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並提供其他實作方式的範例。
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

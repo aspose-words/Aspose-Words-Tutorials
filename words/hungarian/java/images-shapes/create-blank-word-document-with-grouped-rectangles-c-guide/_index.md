@@ -56,10 +56,6 @@ title: Üres Word-dokumentum létrehozása csoportosított téglalapokkal – C#
 url: /hu/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása csoportosított téglalapokkal – C# útmutató
 
 Volt már szükséged arra, hogy **create blank word document**, amely már tartalmaz egy sor alakzatot, de nem tudtad, hogyan csoportosítsd őket szépen? Nem vagy egyedül. Sok jelentés‑ vagy sablon‑generálási szituációban tiszta vászonra van szükség néhány téglalappal, amelyek helyőrzőként funkcionálnak, és szeretnéd, ha egyszerre mozognának egy egységként.
@@ -257,8 +253,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tov
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

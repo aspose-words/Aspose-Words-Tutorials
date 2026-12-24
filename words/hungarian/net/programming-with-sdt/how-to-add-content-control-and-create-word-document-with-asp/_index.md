@@ -60,10 +60,6 @@ title: Hogyan adjon hozzá tartalomvezérlést, és hozzon létre Word-dokumentu
 url: /hu/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá tartalomvezérlőt – Word dokumentum létrehozása Aspose-szal
 
 Gondolkodtál már azon, **hogyan adjunk hozzá tartalomvezérlőt** egy Word fájlhoz anélkül, hogy megnyitnád a felhasználói felületet? Lehet, hogy szerződéseket, számlákat vagy sablonokat kell generálnod menet közben, és inkább a kódra bízod a nehéz munkát. A jó hír, hogy az Aspose.Words ezt gyerekjátékra változtatja. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan **hozzunk létre Word dokumentumot Aspose**‑stílusban, egy egyszerű szöveges tartalomvezérlővel, és mentjük az eredményt – mindezt C#‑ban.
@@ -296,8 +292,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Tartalom hozzáadása Document Builder segítségével az Aspose.Words for .NET-ben](/words/english/net/add-content-using-document-builder/)
 - [Tartalom hozzáfűzése és előfűzése Word dokumentumokban az Aspose.Words használatával](/words/english/net/document-sections/append-section-content/)
 - [Új szakasz hozzáadása Word dokumentumhoz | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

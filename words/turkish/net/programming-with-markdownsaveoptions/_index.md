@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdownsaveoptions ile Kelime İşleme
-
 
 Words Processing with MarkdownSaveOptions, .NET için Aspose.Words kütüphanesini kullanarak Words Processing with MarkdownSaveOptions'ı adım adım açıklayan, derinlemesine bir kaynaktır. Eğitimler, Word belgelerini Markdown formatına aktarmak için MarkdownSaveOptions'ı anlamanız ve kullanmanız için adım adım açıklamalar, eksiksiz kaynak kodu ve pratik örnekler sunar. Görüntüleri yönetme, tablo içeriğini hizalama, stilleri dönüştürme ve daha fazlası gibi dışa aktarma seçeneklerini nasıl özelleştireceğinizi öğreneceksiniz. Bu kaynak, .NET için Aspose.Words kullanarak uygulamalarına Markdown dışa aktarma işlevselliğini entegre etmek isteyen geliştiriciler için olmazsa olmazdır.
 
@@ -72,13 +65,3 @@ Words Processing with MarkdownSaveOptions, .NET için Aspose.Words kütüphanesi
 | [Word'ü Markdown olarak Kaydet – Aspose.Words ile Tabloları HTML'ye Dışa Aktar](./save-word-as-markdown-export-tables-to-html-with-aspose-word/) | Aspose.Words for .NET kullanarak Word belgelerini Markdown kaydederken tabloları HTML'ye dışa aktarmayı öğrenin. |
 | [Markdown'ı docx olarak kaydet – C# adım adım rehber](./save-markdown-as-docx-in-c-step-by-step-guide/) | Aspose.Words for .NET kullanarak markdown dosyasını docx formatına dönüştürün ve kaydedin. |
 | [Aspose docx'ten markdown'a – Dönüştürme ve Görüntü Çıkarma Tam Rehberi](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/) | Aspose.Words for .NET kullanarak docx dosyalarını markdown'a dönüştürün ve görüntüleri ayıklayın. Tam rehber. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

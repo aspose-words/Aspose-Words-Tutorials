@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォント強調マークの設定
 
 ## 導入
@@ -112,14 +106,3 @@ Asposeコミュニティとサポートチームからのサポートを受け�
 ### Aspose.Words for .NET を他の .NET フレームワークと一緒に使用できますか?
 
 はい、Aspose.Words for .NET は、.NET Core や .NET 5/6 を含むさまざまな .NET フレームワークと互換性があります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

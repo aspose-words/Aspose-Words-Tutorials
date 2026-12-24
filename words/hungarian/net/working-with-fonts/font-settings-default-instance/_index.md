@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusbeállítások Alapértelmezett példány
 
 ## Bevezetés
@@ -105,15 +99,3 @@ Támogatásért látogassa meg a [Aspose.Words támogatói fórum](https://forum
 ### Vásárolhatok ideiglenes jogosítványt?
 
 Igen, ideiglenes jogosítványt kaphat az intézménytől. [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

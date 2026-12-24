@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von OLE-Objekten und ActiveX-Steuerelementen in Aspose.Words für Java
 
 In diesem Tutorial erfahren Sie, wie Sie mit OLE-Objekten (Object Linking and Embedding) und ActiveX-Steuerelementen in Aspose.Words für Java arbeiten. OLE-Objekte und ActiveX-Steuerelemente sind leistungsstarke Tools, mit denen Sie Ihre Dokumente durch das Einbetten oder Verknüpfen externer Inhalte wie Tabellenkalkulationen, Multimediadateien oder interaktiver Steuerelemente verbessern können. Folgen Sie uns, während wir uns mit den Codebeispielen befassen und lernen, wie Sie diese Funktionen effektiv nutzen.
@@ -140,15 +134,3 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie mit OLE-Objekten und ActiveX
    - Sie können Aspose.Words für Java herunterladen von [Hier](https://releases.aspose.com/words/java/).
 
 Beginnen Sie noch heute mit Aspose.Words für Java und schöpfen Sie das volle Potenzial der Dokumentenautomatisierung und -anpassung aus!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

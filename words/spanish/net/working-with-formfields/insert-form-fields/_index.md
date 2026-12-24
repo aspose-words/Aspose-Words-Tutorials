@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar campos de formulario
 
 ## Introducción
@@ -41,7 +35,6 @@ Ahora, profundicemos en la guía paso a paso para insertar un campo de formulari
 ## Paso 1: Crear un nuevo documento
 
 Primero, necesitas crear un nuevo documento de Word. Este documento te servirá como lienzo para agregar los campos del formulario.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Sí, Aspose.Words para .NET admite varios tipos de campos de formulario, incluye
 ### ¿Cómo puedo probar Aspose.Words para .NET antes de comprarlo?
 
 Puede descargar una prueba gratuita desde [aquí](https://releases.aspose.com/) y solicitar una licencia temporal de [aquí](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

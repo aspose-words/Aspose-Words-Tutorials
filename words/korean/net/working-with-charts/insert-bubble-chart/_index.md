@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word에 거품형 차트 삽입
 
 Aspose.Words for .NET을 사용하여 Word 문서에 거품형 차트를 쉽게 추가하세요! 이 가이드에서는 새 문서 만들기, 거품형 차트 삽입, X, Y 및 크기 값이 포함된 데이터 시리즈 추가, 문서 저장 방법을 안내합니다. Aspose.Words를 사용하면 Word 문서를 프로그래밍 방식으로 처리하는 것이 그 어느 때보다 쉬워집니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 
 1. Aspose.Words for .NET 다운로드  
@@ -46,12 +34,3 @@ Aspose.Words for .NET을 사용하여 Word 문서에 거품형 차트를 쉽게 
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

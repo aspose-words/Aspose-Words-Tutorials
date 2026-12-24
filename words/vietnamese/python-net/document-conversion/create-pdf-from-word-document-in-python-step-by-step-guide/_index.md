@@ -53,10 +53,6 @@ title: Tạo PDF từ tài liệu Word trong Python – Hướng dẫn chi tiế
 url: /vi/python/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ Tài liệu Word trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm sao **tạo PDF từ tài liệu Word** mà không làm mất bố cục hoàn hảo mà bạn đã tỉ mỉ chỉnh sửa? Bạn không phải là người duy nhất. Dù bạn đang tự động hoá việc tạo báo cáo hay chỉ cần một lần chuyển đổi nhanh, quá trình này có thể hơi bí ẩn—đặc biệt khi bạn muốn PDF trông giống hệt bản *.docx* gốc.
@@ -263,8 +259,3 @@ Các tutorial dưới đây đề cập đến các chủ đề liên quan chặ
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

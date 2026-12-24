@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abstand zwischen asiatischem und lateinischem Text im Word-Dokument
 
 ## Einführung
@@ -111,14 +105,3 @@ Absolut! Aspose.Words für .NET bietet eine breite Palette an Formatierungsoptio
 ### Wo erhalte ich Unterstützung, wenn Probleme auftreten?
 
 Sie können Unterstützung von der Aspose-Community erhalten auf deren [Foren](https://forum.aspose.com/c/words/8). Sie haben eine hilfreiche Community und ein engagiertes Support-Team, das Ihnen zur Seite steht.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

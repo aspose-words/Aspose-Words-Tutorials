@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document invoegen bij samenvoeging
 
 ## Invoering
@@ -160,14 +154,3 @@ Ja, Aspose.Words ondersteunt verschillende bestandsformaten, waaronder DOCX, PDF
 
 ### Hoe ga ik om met fouten tijdens het invoegen van documenten?
 Implementeer foutverwerking in uw callback-handler om eventuele uitzonderingen te beheren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

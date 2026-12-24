@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ Word दस्तावेज़ों में पंक्ति स्वरूपण लागू करें
 
 Aspose.Words for .NET, Word दस्तावेज़ों को प्रोग्रामेटिक रूप से बनाने और संशोधित करने के लिए शक्तिशाली उपकरण प्रदान करता है। इस उदाहरण में, हम प्रदर्शित करते हैं कि Aspose.Words का उपयोग करके Word दस्तावेज़ में पंक्ति स्वरूपण कैसे लागू किया जाए। आप पंक्ति की ऊँचाई निर्धारित करना, पैडिंग कॉन्फ़िगर करना और अच्छी तरह से संरचित तालिकाएँ बनाने के लिए सटीक स्वरूपण लागू करना सीखेंगे। इस चरण-दर-चरण मार्गदर्शिका में कोड स्निपेट और निर्देश शामिल हैं जो आपको अपने .NET अनुप्रयोगों में इन सुविधाओं को जल्दी से लागू करने में मदद करते हैं।
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 अपने प्रोजेक्ट में .NET के लिए Aspose.Words का उपयोग करने के लिए, इन चरणों का पालन करें:  
 
@@ -53,12 +40,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों को प्र�
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

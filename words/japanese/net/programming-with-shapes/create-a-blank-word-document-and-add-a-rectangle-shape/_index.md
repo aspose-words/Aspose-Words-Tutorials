@@ -51,10 +51,6 @@ title: 空白のWord文書を作成し、長方形の図形を追加する
 url: /ja/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空白の Word ドキュメントを作成し、矩形シェイプを追加する
 
 レイアウトに表示したくないシェイプを含む **blank word document** を作成したい場合は、このガイドで Aspose.Words for .NET を使用した手順をすべてご紹介します。新しいドキュメントを作成し、矩形シェイプを追加し、そのシェイプを非表示にしてファイルを保存する、完全に実行可能なサンプルをご覧いただけます。追加のツールは不要です。
@@ -226,9 +222,3 @@ rectangle.GetShapeRenderer().GetShapeXml()
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを取り上げています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりする際に役立ちます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

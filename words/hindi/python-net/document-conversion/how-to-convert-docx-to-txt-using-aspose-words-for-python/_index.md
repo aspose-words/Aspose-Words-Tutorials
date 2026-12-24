@@ -57,10 +57,6 @@ title: Aspose.Words for Python का उपयोग करके docx को t
 url: /hi/python/document-conversion/how-to-convert-docx-to-txt-using-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python का उपयोग करके docx को txt में कैसे बदलें
 
 यदि आपको **docx को txt में कैसे बदलें** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाती है। आप देखेंगे कि Word फ़ाइल को कैसे लोड करें, plain‑text विकल्पों को कैसे कॉन्फ़िगर करें, और किसी भी एम्बेडेड समीकरण को LaTeX मार्कअप के रूप में कैसे निर्यात करें। वही तरीका आपको **शब्द दस्तावेज़ को plain text में बदलने** की भी अनुमति देता है, जिससे आप इसे बैच जॉब्स या वेब सर्विसेज़ में एक ही कॉल में इंटीग्रेट कर सकते हैं।
@@ -221,8 +217,3 @@ for file in pathlib.Path("batch_input").glob("*.docx"):
 - [How to convert docx to txt in Python with Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
 - [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

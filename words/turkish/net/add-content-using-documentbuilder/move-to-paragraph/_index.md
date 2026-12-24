@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Paragrafa Taşı
 
 ## giriiş
@@ -100,15 +94,3 @@ Evet, Aspose.Words for .NET tam işlevsellik için bir lisans gerektirir. Bir ta
 
 ### Daha detaylı dokümanları nerede bulabilirim?
 Ayrıntılı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

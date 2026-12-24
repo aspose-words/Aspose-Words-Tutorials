@@ -51,10 +51,6 @@ title: 使用 Java 建立空白 Word 文件 – 完整 Aspose.Words 指南
 url: /zh-hant/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 建立空白 Word 文件 – 完整 Aspose.Words 指南
 
 你是否曾好奇 **如何建立空白 Word 文件** 程式化地同時控制圖形的可見性？你並非唯一有此需求的人。無論你需要一個乾淨的畫布來製作報告範本，或是正在建構合併列印引擎，從空白文件開始都是任何 Word 自動化專案的第一步。
@@ -230,8 +226,3 @@ public class ShapeVisibilityDemo {
 
 - [建立 Word 文件 Java – 加入帶陰影效果的矩形圖形](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java：完整的 Word 文件處理指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drukowanie dokumentów
-
 
 Jeśli chcesz wykorzystać moc Aspose.Words for Java do bezproblemowego drukowania dokumentów, trafiłeś we właściwe miejsce. W tym kompleksowym przewodniku przeprowadzimy Cię przez różne samouczki, które pozwolą Ci tworzyć, formatować i dostosowywać rozwiązania do drukowania dokumentów Java. 
 
@@ -39,13 +32,3 @@ Pamiętaj, jeśli masz jakiekolwiek pytania lub potrzebujesz dalszej pomocy, mo�
 ## Samouczki dotyczące drukowania dokumentów
 ### [Drukowanie dokumentów w Aspose.Words dla Java](./printing-documents/)
 Dowiedz się, jak drukować dokumenty za pomocą Aspose.Words for Java. Przewodnik krok po kroku dotyczący bezproblemowego drukowania w aplikacjach Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

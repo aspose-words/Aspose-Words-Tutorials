@@ -51,10 +51,6 @@ title: Crea PDF accessibile da DOCX – guida completa di programmazione
 url: /it/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF accessibile da DOCX – guida completa di programmazione
 
 Se devi **creare PDF accessibili** da documenti Microsoft Word, sei nel posto giusto. Che tu stia costruendo un portale con requisiti di conformità rigorosi o semplicemente voglia che ogni lettore—compresi quelli che usano screen reader—possa accedere al tuo contenuto, questo tutorial ti guida nella conversione di un DOCX in un PDF che soddisfa gli standard di marcatura PDF/UA‑1.
@@ -221,11 +217,6 @@ Ora sai come **convert docx to pdf**, **export word to pdf** e **save document a
 **Testato con:** Aspose.Words 23.12 per .NET  
 **Autore:** Aspose  
 
-
-
-
-
-
 ## Domande frequenti
 
 **D: Posso usare questo approccio in un'applicazione web?**  
@@ -281,11 +272,3 @@ Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-comp
 - [Converti Docx in Pdf in Java Guida Completa Passo‑Passo](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 - [Salva Documento Come Pdf Con Java Guida Completa Passo‑Passo](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
 - [Crea Pdf Da Word Guida Passo‑Passo Per Sviluppatori Java](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

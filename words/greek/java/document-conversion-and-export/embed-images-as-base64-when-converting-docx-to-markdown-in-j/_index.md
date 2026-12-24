@@ -62,10 +62,6 @@ title: Ενσωμάτωση εικόνων ως base64 κατά τη μετατ�
 url: /el/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση εικόνων ως base64 κατά τη μετατροπή DOCX σε Markdown σε Java
 
 Έχετε χρειαστεί ποτέ να **ενσωματώσετε εικόνες ως base64** κατά τη μετατροπή ενός αρχείου Word DOCX σε Markdown; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν το παραγόμενο Markdown αναφέρεται σε εξωτερικά αρχεία εικόνας, διαταράσσοντας τη φορητότητα για γεννήτριες στατικών ιστοσελίδων ή pipelines τεκμηρίωσης.  
@@ -295,10 +291,3 @@ A: Αυξήστε το heap της JVM (`-Xmx4g`) ή χωρίστε το πηγ�
 - [Πώς να ενσωματώσετε εικόνες σε Markdown κατά τη μετατροπή Docx](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Ανέβασμα εικόνων σε CDN κατά τη μετατροπή Docx σε Markdown πλήρης](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Μετατροπή Docx σε Markdown με εξαγωγή μαθηματικών εξισώσεων σε LaTeX](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

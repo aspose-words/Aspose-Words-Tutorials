@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận biến
 
 ## Giới thiệu
@@ -101,7 +95,6 @@ Bây giờ, chúng ta hãy trích xuất các biến từ tài liệu của mìn
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 Hãy nghĩ về bước này như việc lật qua cuốn sách và ghi lại tất cả các ghi chú quan trọng. Chúng ta đang xem qua tài liệu, trích xuất các cặp khóa-giá trị và lưu trữ chúng trong một chuỗi để hiển thị sau.
 
 ## Phần kết luận
@@ -124,15 +117,3 @@ Có, bạn có thể tích hợp Aspose.Words vào các ứng dụng web, ứng 
 
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Kiểm tra các [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) để biết thêm ví dụ và hướng dẫn chi tiết.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

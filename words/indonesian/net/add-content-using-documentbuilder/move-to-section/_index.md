@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pindah Ke Bagian Dalam Dokumen Word
 
 ## Perkenalan
@@ -103,15 +97,3 @@ Anda bisa mendapatkan dukungan dari [Forum Aspose.Words](https://forum.aspose.co
 
 ### Dapatkah saya menggunakan Aspose.Words untuk .NET dalam proyek komersial?
 Ya, tetapi Anda perlu membeli lisensi dari [tautan pembelian](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Handle Missing Fonts in C# with Aspose.Words – Complete Guide
 url: /net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handle Missing Fonts in C# with Aspose.Words – Complete Guide
 
 Ever needed to **handle missing fonts** when loading a Word document in C# and wondered why the output looks odd? You're not the only one. When a source file references a font that isn’t installed on the machine, Aspose.Words silently substitutes another one, which can break your layout or branding.  
@@ -225,8 +221,3 @@ You now know **how to handle missing fonts** in C# using Aspose.Words. By wiring
 From here you might explore **embedding missing fonts** (`FontSettings.SubstitutionSettings`) or **automatically downloading them from a corporate font server**—both natural extensions of the pattern we just built.
 
 Got more questions about **Aspose.Words font warning**, **C# LoadOptions**, or **document loading with missing fonts**? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

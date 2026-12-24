@@ -29,10 +29,6 @@ title: Uložit docx jako txt – převést Word na TXT pomocí LaTeXu
 url: /cs/python/document-conversion/save-docx-as-txt-convert-word-to-txt-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit docx jako txt – Convert Word to TXT with LaTeX
 
 Už jste někdy potřebovali **save docx as txt**, ale obávali se, že se vaše rovnice při převodu ztratí? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží **convert word to txt** a zachovat matematiku nedotčenou.  
@@ -205,8 +201,3 @@ Máte nápad, který byste chtěli sdílet – třeba export do CSV nebo předá
 
 - [Uložit docx jako txt – Exportovat Word Math do LaTeXu s C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Jak exportovat LaTeX z Wordu: Převod DOCX na Markdown a uložení jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

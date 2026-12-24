@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licentie aanvragen vanuit stream
 
 ## Invoering
@@ -106,15 +100,3 @@ Bewaar het op een veilige locatie in uw projectmap en zorg ervoor dat uw toepass
 
 ###5. Kan ik de licentie ook van andere bronnen gebruiken, zoals een webstream?
 Ja, hetzelfde principe geldt. Zorg er alleen voor dat de stream de licentiebestandsgegevens bevat.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose Load Options – Load DOCX with Custom Font Settings
 url: /net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Load Options – Load DOCX with Custom Font Settings
 
 Ever wondered how to load a DOCX file in C# without tripping over missing fonts? You're not alone. **Aspose Load Options** give you the power to control exactly how a Word document is opened, letting you set custom font settings and even detect missing fonts before they become a problem.
@@ -302,8 +298,3 @@ We’ve walked through a complete solution for **aspose load options**, showing 
 From here you can explore related topics such as **load word document** conversion to PDF, adding watermarks, or batch‑processing dozens of files in a folder. The same pattern—create `LoadOptions`, attach callbacks, and call `new Document(...)`—works across the entire Aspose.Words API.
 
 Got questions about a specific edge case, like handling right‑to‑left languages or encrypted DOCX files? Drop a comment or check the Aspose.Words documentation for deeper dives. Happy coding, and may your documents always render exactly as intended!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

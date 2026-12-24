@@ -23,10 +23,6 @@ title: PNG létrehozása Wordből – Teljes lépésről‑lépésre útmutató
 url: /hu/java/document-conversion-and-export/create-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása Wordből – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **create png from word**-ra, de nem tudtad, melyik API-t vegyed elő a szerszámosládából? Nem vagy egyedül. Akár egy bélyegkép‑generátort építesz egy dokumentumkezelő portálhoz, akár egy szerződés gyors pillanatképére van szükséged egy e‑mailhez, a DOCX PNG‑képpé alakítása gyakori, néha fájdalmas feladat.  
@@ -234,8 +230,3 @@ Most már egy stabil, vég‑től‑végig megoldással rendelkezel a **create p
 Kísérletezz a DPI‑val, a layout‑okkal és a streaminggel, hogy megfeleljenek a konkrét igényeidnek—legyen szó egy webszolgáltatásról, amely valós időben ad vissza bélyegképeket, vagy egy asztali batch‑konvertálóról archiválási célokra.  
 
 Van kérdésed a nagy méretű fájlok kezelésével kapcsolatban
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

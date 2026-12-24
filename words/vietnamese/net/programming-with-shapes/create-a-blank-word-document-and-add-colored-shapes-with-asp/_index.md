@@ -36,10 +36,6 @@ title: Tạo tài liệu Word trống và thêm các hình dạng màu sắc b�
 url: /vi/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo một tài liệu Word trống và thêm các hình dạng màu sắc với Aspose.Words
 
 Nếu bạn cần **tạo một tài liệu Word trống** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Words. Bạn sẽ học cách **đặt kích thước hình dạng**, **đặt vị trí hình dạng**, **đặt màu sắc hình dạng**, và cuối cùng **lưu tệp docx** mà không rời khỏi IDE của mình.
@@ -251,8 +247,3 @@ Hãy thoải mái thử nghiệm với các màu sắc, kích thước và logic
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo Nhóm Hình Dạng trong Tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

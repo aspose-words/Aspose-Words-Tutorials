@@ -23,10 +23,6 @@ title: Πώς να αποθηκεύσετε DOCX ως TXT με εξαγωγή μ
 url: /el/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε DOCX ως TXT με εξαγωγή μαθηματικών LaTeX
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε docx** αρχεία ως απλό‑κείμενο διατηρώντας τις μαθηματικές εξισώσεις αναγνώσιμες; Δεν είστε ο μόνος—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζονται μια ελαφριά έκδοση `.txt` ενός εγγράφου Word για έλεγχο εκδόσεων ή ευρετηρίαση αναζήτησης.  
@@ -190,8 +186,3 @@ class DocxToTxtConverter
 - Εξερευνήστε άλλες μορφές εξαγωγής του Aspose.Words (HTML, PDF) για να δείτε πώς διαχειρίζονται εικόνες και στυλ.  
 
 Μη διστάσετε να τροποποιήσετε τον κώδικα, να μοιραστείτε τις δικές σας συμβουλές στα σχόλια, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

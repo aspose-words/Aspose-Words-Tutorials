@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan valósítsunk meg egyéni oldal- és képmentést Aspose.Words visszahívásokkal Java-ban?
 
 ## Bevezetés
@@ -316,13 +309,3 @@ Próbálja ki a megoldás bevezetését még ma, és tapasztalja meg első kézb
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/words/10)
 
 Ezt az útmutatót követve hatékonyan valósíthat meg egyéni dokumentummentési funkciókat Java-alkalmazásaiban az Aspose.Words visszahívások használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

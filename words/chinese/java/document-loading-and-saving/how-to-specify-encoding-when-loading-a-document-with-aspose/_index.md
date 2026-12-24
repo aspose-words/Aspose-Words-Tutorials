@@ -51,10 +51,6 @@ title: 如何在使用 Aspose.Words for Java 加载文档时指定编码
 url: /zh/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在使用 Aspose.Words for Java 加载文档时指定编码
 
 如果您需要在 Java 中**指定编码**用于源文件，本教程将向您展示具体步骤。无论文档使用的是 Big5、UTF‑8 还是其他字符集，您都可以使用 `LoadOptions` 来控制读取过程。阅读完本指南后，您将了解字符编码为何重要、如何使用 `setEncoding` 方法以及如何验证文档是否正确加载。
@@ -267,8 +263,3 @@ Apache POI 会为旧的二进制格式自行进行字符集检测，但向加载
 - [如何在 Java 中使用 Aspose.Words 将 RTF 文本转换为 UTF-8 编码](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words for Java 设置选项完整指南](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [使用 Aspose.Words LoadOptions 恢复损坏的 DOCX Word 文档 – Java 指南](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: グループ化された矩形で空白のWord文書を作成 – C# ガ�
 url: /ja/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グループ化された長方形を含む空白のWord文書を作成 – C# ガイド
 
 すでに形状のセットが含まれた **create blank word document** を作成したいと思ったことはありませんか？ しかし、うまくグループ化する方法が分からなかった… あなただけではありません。多くのレポート作成やテンプレート生成シナリオでは、プレースホルダーとして機能する数個の長方形があるクリーンなキャンバスが欲しく、これらを単一のユニットとして一緒に移動させたいものです。
@@ -235,8 +231,3 @@ Aspose.Words はファイル形式を抽象化しているため、同じコー�
 
 - [Aspose.Words for .NET を使用した Word 文書へのシェイプ挿入](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words for .NET を使用した Word 文書でのグループシェイプ作成](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επανεκκίνηση αρίθμησης σελίδων
 
 ## Εισαγωγή
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 Αυτό το απόσπασμα κώδικα εισάγει το `Aspose.Words` ονοματοθέτη, ο οποίος παρέχει πρόσβαση σε βασικές κλάσεις χειρισμού εγγράφων. Επιπλέον, εισάγουμε το `Aspose.Words.Settings` χώρο ονομάτων, προσφέροντας επιλογές για την προσαρμογή της συμπεριφοράς του εγγράφου.
-
 
 Τώρα, ας εμβαθύνουμε στα πρακτικά βήματα που περιλαμβάνονται στην επανεκκίνηση της αρίθμησης σελίδων στα έγγραφά σας:
 
@@ -118,14 +111,3 @@ dstDoc.Save(dataDir + "final_document.docx");
 ### Πού μπορώ να βρω περαιτέρω πόρους ή βοήθεια;
 
 Το Aspose παρέχει μια ολοκληρωμένη πύλη τεκμηρίωσης. [Σύνδεσμος τεκμηρίωσης](https://reference.aspose.com/words/net/) που εμβαθύνει στις λειτουργίες αρίθμησης σελίδων και σε άλλες δυνατότητες του Aspose.Words. Επιπλέον, το ενεργό φόρουμ τους [Σύνδεσμος υποστήριξης](https://forum.aspose.com/c/words/8) είναι μια εξαιρετική πλατφόρμα για να συνδεθείτε με την κοινότητα προγραμματιστών και να αναζητήσετε βοήθεια με συγκεκριμένες προκλήσεις.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

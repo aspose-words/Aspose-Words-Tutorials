@@ -21,10 +21,6 @@ title: docxをtxtに保存 – Wordの数式をLaTeXへエクスポートする�
 url: /ja/net/programming-with-txtsaveoptions/save-docx-as-txt-complete-guide-to-exporting-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に保存 – Word の数式を LaTeX にエクスポート
 
 **docx を txt に保存**したいけど、Word ファイル内の高度な数式が失われるのが心配、ということはありませんか？ 多くの科学的ワークフローでは、文書のプレーンテキスト版が必須ですが、数式はきれいな LaTeX マークアップとして残したいものです。
@@ -236,8 +232,3 @@ A: `txtSaveOptions.PreserveTableLayout = true;` と `txtSaveOptions.PreserveSpac
 問題が発生したら、遠慮なくコメントを残してください。コーディングを楽しみながら、Word の数式をきれいな LaTeX に変換するシンプルさを体感してください！
 
 ![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση κειμένου στο υποσέλιδο
 
 ## Εισαγωγή
@@ -114,14 +108,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceTextInFooter.docx");
 
 ### Πώς μπορώ να χειριστώ πολλά υποσέλιδα σε ένα έγγραφο;
 Εάν το έγγραφό σας έχει πολλές ενότητες με διαφορετικά υποσέλιδα, επαναλάβετε την ανάγνωση κάθε ενότητας και εφαρμόστε την αντικατάσταση κειμένου για κάθε υποσέλιδο ξεχωριστά.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

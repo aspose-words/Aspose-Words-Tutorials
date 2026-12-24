@@ -23,10 +23,6 @@ title: Create rectangle shape in Word with C# – Step‑by‑Step Guide
 url: /fr/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une forme rectangulaire dans Word avec C# – Tutoriel complet de programmation
 
 Vous avez déjà eu besoin de **créer une forme rectangulaire** dans un fichier Word mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu'ils s'initient à la génération de documents par programme. La bonne nouvelle, c’est qu’avec quelques lignes de C# vous pouvez insérer un rectangle, **ajouter une ombre à la forme**, et **appliquer un effet d’ombre** sans jamais ouvrir Word vous‑même. Dans ce guide, nous parcourrons l’ensemble du processus, depuis la **création d’un document vierge** jusqu’à l’enregistrement du **document Word** final sur le disque.
@@ -198,8 +194,3 @@ Lorsque vous ouvrez *shadowed_rectangle.docx* dans Microsoft Word, vous verrez u
 Nous venons de **créer une forme rectangulaire**, **ajouter une ombre à la forme**, et **appliquer un effet d’ombre** dans un fichier Word à l’aide de C#. En suivant ces cinq étapes concises, vous disposez maintenant d’un modèle réutilisable pour tout scénario d’automatisation de documents, et vous savez comment **enregistrer le document Word** de façon fiable. N’hésitez pas à ajuster les dimensions, les couleurs, ou même à remplacer le rectangle par une autre géométrie — Aspose.Words rend tout cela simple.
 
 Si ce tutoriel vous a été utile, donnez‑lui une étoile sur GitHub, ou partagez vos propres variantes dans les commentaires. Bon codage, et que vos documents soient toujours aussi soignés que ce rectangle ombré !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

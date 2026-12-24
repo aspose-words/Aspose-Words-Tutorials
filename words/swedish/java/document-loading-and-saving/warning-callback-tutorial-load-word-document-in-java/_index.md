@@ -22,10 +22,6 @@ title: Varningsåteruppringningshandledning – Ladda Word-dokument i Java
 url: /sv/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # varningscallback‑tutorial – Ladda Word-dokument i Java
 
 Har du någonsin försökt ladda en **.docx**‑fil i Java bara för att se en kryptisk varning om saknade teckensnitt? Du är inte ensam. I den här **warning callback tutorial**‑en kommer vi att gå igenom ett komplett, färdigt‑att‑köra‑exempel som inte bara laddar ett Word‑dokument utan också fångar teckensnittssubstitutionsvarningar så att du kan reagera på dem programmässigt.
@@ -243,8 +239,3 @@ Prova dessa idéer, så kommer du snabbt att se hur kraftfull en välplacerad va
 ### Har du frågor?
 
 Känn dig fri att lämna en kommentar nedan eller kontakta mig på GitHub. Lycka till med kodandet, och må dina dokument alltid renderas med de teckensnitt du förväntar dig!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

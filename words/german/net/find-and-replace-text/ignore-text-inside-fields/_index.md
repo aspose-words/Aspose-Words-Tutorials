@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text in Feldern ignorieren
 
 ## Einführung
@@ -102,14 +96,3 @@ Besuchen [Aspose.Words-Dokumentation](https://reference.aspose.com/words/net/) f
 
 ### Wie erhalte ich technischen Support für Aspose.Words?
 Technische Unterstützung erhalten Sie auf der [Aspose.Words Support Forum](https://forum.aspose.com/c/words/8) wo Sie Ihre Fragen posten und mit der Community interagieren können.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

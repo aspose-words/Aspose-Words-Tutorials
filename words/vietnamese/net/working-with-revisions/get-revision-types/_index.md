@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận các loại từ sửa đổi
 
 ## Giới thiệu
@@ -109,14 +103,3 @@ Tài liệu chi tiết có sẵn trên [Trang web Aspose](https://reference.aspo
 ### Tôi có thể sử dụng Aspose.Words cho .NET trong một dự án phi thương mại không?
 
 Có, Aspose.Words cho .NET có thể được sử dụng trong cả dự án thương mại và phi thương mại, nhưng hãy đảm bảo kiểm tra các điều khoản cấp phép.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

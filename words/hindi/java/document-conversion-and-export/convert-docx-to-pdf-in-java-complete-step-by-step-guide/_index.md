@@ -30,10 +30,6 @@ title: जावा में docx को pdf में बदलें – प�
 url: /hi/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में docx को pdf में बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **convert docx to pdf** बिना महंगे थर्ड‑पार्टी सर्विस के कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को **save word as pdf** तुरंत चाहिए—जैसे स्वचालित रिपोर्ट जेनरेटर, इनवॉइस इंजन, या साधारण दस्तावेज़ व्यूअर। इस ट्यूटोरियल में हम एक साफ़, बिना अतिरिक्त सुविधाओं वाला तरीका दिखाएंगे जो न केवल रूपांतरण करता है बल्कि आपके फ्लोटिंग शैप्स की लेआउट को भी बनाए रखता है।
@@ -202,14 +198,8 @@ public class DocxToPdfConverter {
 
 ![डायग्राम जो convert docx to pdf प्रवाह दिखाता है: DOCX लोड करें → PDF विकल्प सेट करें (शैप्स निर्यात) → PDF के रूप में सहेजें](convert-docx-to-pdf-flow.png "convert docx to pdf फ्लोचार्ट")
 
-
 ## संबंधित ट्यूटोरियल
 
 - [Word से LaTeX निर्यात कैसे करें: DOCX को Markdown में बदलें और PDF के रूप में सहेजें](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [aspose word to pdf – Java में DOCX को PDF में बदलें](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

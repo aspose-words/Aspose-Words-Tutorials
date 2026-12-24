@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание документа Word с пользовательскими границами и заливкой таблиц
 
 В этом примере показано, как использовать Aspose.Words для .NET для создания документа Word, включающего таблицу с настраиваемыми границами и стилями заливки для ячеек. Вы научитесь инициализировать документ, устанавливать границы таблицы, применять фоновые цвета к отдельным ячейкам и сохранять документ в формате DOCX.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 1. Загрузите Aspose.Words для .NET: Посетите [Сайт Aspose](https://www.aspose.com) и загрузите последнюю версию Aspose.Words для .NET.
 2. Добавить ссылку: в вашем проекте .NET добавьте ссылку на файл DLL Aspose.Words.
@@ -43,12 +31,3 @@
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

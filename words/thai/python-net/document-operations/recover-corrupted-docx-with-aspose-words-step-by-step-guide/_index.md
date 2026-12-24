@@ -34,10 +34,6 @@ title: กู้ไฟล์ docx ที่เสียหายด้วย Asp
 url: /th/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กู้คืนไฟล์ docx ที่เสียหายด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้อง **กู้คืนไฟล์ docx ที่เสียหาย** คำแนะนำนี้จะแสดงวิธีทำอย่างชัดเจนด้วย Aspose.Words for .NET ไม่ว่าหนังสือจะเสียหายระหว่างการถ่ายโอน, บันทึกจากโปรแกรมแก้ไขที่ไม่เสถียร, หรือถูกตัดทอนจากการพังของระบบ, คุณสามารถเปิดไฟล์ได้อย่างปลอดภัยและให้ไลบรารีพยายามซ่อมแซมอัตโนมัติ
@@ -267,8 +263,3 @@ Missing images  : False
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

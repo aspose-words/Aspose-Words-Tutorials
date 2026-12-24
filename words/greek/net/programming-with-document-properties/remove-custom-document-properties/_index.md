@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση ιδιοτήτων προσαρμοσμένου εγγράφου
 
 ## Εισαγωγή
@@ -116,14 +110,3 @@ doc.Save(savePath);
 
 ### 5. Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Words για .NET;
 Μπορείτε [αγοράστε μια άδεια](https://purchase.aspose.com/buy) απευθείας από την ιστοσελίδα της Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Προγραμματιστική δημιουργία εγγράφου Wo
 url: /el/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word προγραμματιστικά με σχήματα σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε προγραμματιστικά ένα έγγραφο Word** που περιέχει προσαρμοσμένα γραφικά, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με το Aspose.Words for .NET. Θα μάθετε να εισάγετε ένα σχήμα ορθογωνίου, να προσθέσετε επιπλέον σχήματα, να τα ομαδοποιήσετε και τελικά να γράψετε τα σχήματα στο Word—όλα σε λίγες γραμμές C#.
@@ -174,8 +170,3 @@ Console.WriteLine($"Document saved to {outputPath}");
 - [Δημιουργία Εγγράφου Word – Εισαγωγή Σχήματος Ορθογωνίου & Σκιά σε C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Δημιουργία εγγράφου Word προγραμματιστικά και ομαδοποίηση σχημάτων σε C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Δημιουργία εγγράφου Word προγραμματιστικά με ομαδικό σχήμα](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

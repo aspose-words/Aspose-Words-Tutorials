@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tafelpositie verkrijgen
 
 ## Invoering
@@ -110,14 +104,3 @@ U moet door de knooppuntboom van het document navigeren om toegang te krijgen to
 ### Is er een proefversie beschikbaar?
 
 Ja, je kunt een [gratis proefperiode](https://releases.aspose.com/) of een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om Aspose.Words voor .NET uit te proberen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

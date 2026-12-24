@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatieren der Anzahl der Datenbeschriftungen in einem Diagramm
 
 ## Einführung
@@ -140,15 +134,3 @@ Ja, Sie können Datenbeschriftungen mit Quellzellen verknüpfen, sodass das Zahl
 
 ### Wo finde ich ausführlichere Dokumentation zu Aspose.Words für .NET?
 Eine umfassende Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

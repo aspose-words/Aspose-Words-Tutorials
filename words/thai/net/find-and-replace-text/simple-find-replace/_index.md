@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาและแทนที่ข้อความธรรมดาใน Word
 
 ## การแนะนำ
@@ -123,14 +117,3 @@ Aspose.Words สำหรับ .NET นำเสนอรุ่นทดลอ�
 
 ### Aspose.Words รองรับฟีเจอร์การจัดการข้อความอื่น ๆ หรือไม่
 ใช่ Aspose.Words เป็นไลบรารีอันทรงพลังที่รองรับฟีเจอร์การจัดการข้อความและการประมวลผลเอกสารต่างๆ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

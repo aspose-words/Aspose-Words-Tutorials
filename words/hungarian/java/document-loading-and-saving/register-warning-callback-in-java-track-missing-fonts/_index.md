@@ -57,10 +57,6 @@ title: Figyelmeztető visszahívás regisztrálása Java-ban – Hiányzó betű
 url: /hu/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regisztrálja a figyelmeztető visszahívást Java‑ban – Hiányzó betűtípusok nyomon követése
 
 Gondolkodtál már azon, hogyan **követhesd a hiányzó betűtípusokat** egy Word dokumentum betöltésekor az Aspose.Words for Java‑val? Lehet, hogy láttad már azokat a csendes betűtípus‑helyettesítéseket, és azt kérdezted: „Mi történt a elrendezéssel?” A jó hír, hogy nem kell találgatnod. **Figyelmeztető visszahívás regisztrálásával** minden betűtípus‑helyettesítési eseményt el tudsz kapni a dokumentum beolvasásakor, és **testreszabhatod a dokumentum betöltését** is, hogy illeszkedjen a folyamatodba.
@@ -251,14 +247,8 @@ Boldog kódolást, és legyenek a dokumentumaid mindig úgy megjelenítve, ahogy
 
 ![Regisztrálja a figyelmeztető visszahívás diagramja](register-warning-callback.png "Regisztrálja a figyelmeztető visszahívás folyamata")
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

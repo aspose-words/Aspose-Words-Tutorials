@@ -35,10 +35,6 @@ title: วิธีทำการแทนที่ฟอนต์ในเอ�
 url: /th/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทนที่ฟอนต์ในเอกสาร – คำแนะนำ C# ฉบับสมบูรณ์
 
 หากคุณต้องการ **font substitution in document** เพื่อแสดงไฟล์จีนแบบเก่าอย่างถูกต้อง คู่มือนี้จะแสดงขั้นตอนที่ต้องทำอย่างชัดเจน โดยการกำหนดการเข้ารหัสข้อความที่เหมาะสมและเปลี่ยนฟอนต์ที่ล้าสมัยเป็นฟอนต์สมัยใหม่ คุณจะมั่นใจได้ว่า DOCX สุดท้ายจะแสดงผลตามที่ต้องการ
@@ -232,8 +228,3 @@ namespace FontSubstitutionDemo
 
 - [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Wie man in Word mit Python einer Form Schatten hinzufügt
 url: /de/python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einem Shape in Word mit Python einen Schatten hinzufügt
 
 Wenn Sie **wie man einem Shape in Word einen Schatten hinzufügt** benötigen, zeigt Ihnen diese Anleitung die genauen Schritte mit Aspose.Words für Python. Am Ende des Tutorials haben Sie ein Word‑Dokument, in dem das erste Shape einen schwarzen Schatten mit benutzerdefiniertem Versatz und Weichzeichnung aufweist.
@@ -150,14 +146,8 @@ Als Nächstes können Sie diese Technik mit anderen Formatierungsoptionen kombin
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [How to apply shadow effect to a Word shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [Create Word Document Python – Add Shadow to Shape Guide](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

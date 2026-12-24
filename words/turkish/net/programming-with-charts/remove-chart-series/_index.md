@@ -61,23 +61,11 @@ og_description: Aspose.Words for .NET kullanarak bir Word grafiğinden veri seri
 og_image_alt: Aspose.Words for .NET kullanarak bir Word belgesindeki sütun grafiğinden belirli bir veri serisini nasıl sileceğinizi gösteren rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak bir Word Document'ten Chart Series kaldırma
 Bu öğreticide bir Word belgesi nasıl oluşturulur, DocumentBuilder ile bir sütun grafik eklenir ve ardından ChartSeriesCollection.RemoveAt yöntemiyle o grafikten belirli bir veri serisi nasıl silinir gösterilir. Sonunda, istenmeyen serinin kaldırıldığı kaydedilmiş bir belgeye sahip olacaksınız ve .NET kodundan doğrudan grafik içeriği üzerinde hassas kontrol elde edeceksiniz.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Kod, `Series` koleksiyonunu destekleyen herhangi bir grafik türü için çal
 
 **Q: Bir grafikteki tek seriyi kaldırırsam, grafik hâlâ doğru şekilde kaydedilir mi?**  
 A: Sıfır serili bir grafik hâlâ geçerli bir `Shape` olup kaydedilir, ancak ortaya çıkan belgede boş görünür.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: บทเรียนการแทนที่ฟอนต์ของ 
 url: /th/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution Tutorial – จัดการฟอนต์ที่หายไป
 
 เคยต้องการ **aspose font substitution tutorial** เพราะไฟล์ DOCX ที่คุณโหลดขึ้นมาดูผิดรูปหรือไม่? คุณไม่ได้เป็นคนเดียว—ฟอนต์ที่หายไปเป็นสาเหตุที่ซ่อนเร้นของบั๊กที่ทำให้รายงานที่จัดรูปแบบอย่างสมบูรณ์กลายเป็นข้อความยุ่งเหยิง ข่าวดีคือ Aspose.Words มีวิธีที่สะอาดตาในการ **จัดการฟอนต์ที่หายไป** ก่อนที่มันจะทำลายเลย์เอาต์ของคุณ
@@ -163,8 +159,3 @@ for (FontInfo fontInfo : doc.getFontInfos()) {
 - การขยาย callback เพื่อเก็บสถิติทั่วทั้งชุดเอกสาร
 
 ลองใช้งาน ปรับฟอนต์สำรอง แล้วให้เอกสารของคุณสวยงามแม้ฟอนต์ต้นฉบับจะหายไป ขอให้เขียนโค้ดสนุกนะ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

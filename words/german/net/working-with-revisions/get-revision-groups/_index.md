@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revisionsgruppen abrufen
 
 ## Einführung
@@ -110,14 +104,3 @@ Ja, Sie können Unterstützung von der Aspose-Community erhalten [Hier](https://
 ### Wie kann ich Aspose.Words für .NET kaufen?
 
 Sie können Aspose.Words für .NET kaufen [Hier](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

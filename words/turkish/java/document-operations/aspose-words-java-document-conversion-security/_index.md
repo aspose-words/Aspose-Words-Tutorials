@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java ile Belge Dönüştürme ve Güvenliğinde Ustalaşma
 
 ## giriiş
@@ -206,13 +199,3 @@ A: Bir parola belirlediğinizden emin olun `saveOptions.setPassword()`Şifreleme
 
 **S: Şifrelenmiş belgelerdeki yükleme sorunlarını nasıl giderebilirim?**
 A: Belgeyi yüklerken doğru şifrenin kullanıldığından emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

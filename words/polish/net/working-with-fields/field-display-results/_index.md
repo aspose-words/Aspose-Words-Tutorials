@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyniki wyświetlania pola
 
 ## Wstęp
@@ -106,14 +100,3 @@ Pola wymagające podania danych przez użytkownika (np. pola formularzy) należy
 
 ### Czy istnieje możliwość wyświetlania wyników pól w innym formacie?  
 Ten `DisplayResult` property zapewnia sformatowany wynik. Jeśli potrzebujesz innego formatu, rozważ dodatkowe przetwarzanie w oparciu o swoje wymagania.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

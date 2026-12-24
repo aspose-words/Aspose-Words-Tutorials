@@ -25,10 +25,6 @@ title: C# में किसी आकार पर शैडो इफ़े�
 url: /hi/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में आकार पर छाया प्रभाव लागू करें – चरण‑दर‑चरण गाइड
 
 यदि आपको **C# में आकार पर छाया प्रभाव लागू करना** है, तो आप सही जगह पर हैं। क्या आपने कभी सोचा है कि *आकार पर छाया जोड़ना* कैसे किया जाए बिना अनगिनत दस्तावेज़ों में खोए? यह ट्यूटोरियल आपको तैयार‑से‑चलाने वाला समाधान देता है, बताता है कि प्रत्येक पंक्ति क्यों महत्वपूर्ण है, और दिखाता है कि पारदर्शिता और रंग को कैसे समायोजित करें ताकि छाया ठीक वैसी दिखे जैसी आप कल्पना करते हैं।
@@ -243,8 +239,3 @@ class ShadowDemo
 ## Conclusion
 
 आपने अभी-अभी **C# में Aspose.Words का उपयोग करके आकार पर छाया प्रभाव लागू करना** सीख लिया है, और अब आप **add shadow to shape**, **change shadow transparency**, और **how to change shadow color** करना जानते हैं। पूरा उदाहरण एक व्यावहारिक वर्कफ़्लो दर्शाता है, प्रत्येक चरण के पीछे के तर्क को समझाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

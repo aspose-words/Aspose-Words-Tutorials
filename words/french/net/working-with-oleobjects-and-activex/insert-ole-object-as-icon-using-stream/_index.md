@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un objet Ole comme icône à l'aide de Stream
 
 ## Introduction
@@ -105,14 +99,3 @@ La méthode générera une exception. Assurez-vous que les chemins d'accès à v
 
 ### Est-il possible de lier l'objet incorporé au lieu de l'incorporer ?
 Oui, Aspose.Words vous permet d'insérer des objets OLE liés, qui référencent le fichier sans incorporer son contenu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

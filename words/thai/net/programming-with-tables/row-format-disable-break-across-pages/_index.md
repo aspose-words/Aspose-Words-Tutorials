@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปแบบแถวปิดใช้งานการแบ่งข้ามหน้า
 
 ## การแนะนำ
@@ -93,14 +87,3 @@ doc.Save(dataDir + "WorkingWithTables.RowFormatDisableBreakAcrossPages.docx");
 
 ### มีวิธีนำการตั้งค่านี้ไปใช้กับตารางทั้งหมดในเอกสารหรือไม่  
 ใช่ คุณสามารถวนซ้ำผ่านตารางทั้งหมดในเอกสารและนำการตั้งค่านี้ไปใช้กับแต่ละตารางได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

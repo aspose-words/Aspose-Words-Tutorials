@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bergabung dan Tambahkan Dokumen
 
 Tutorial Aspose.Words untuk .NET memandu Anda melalui berbagai fitur dan teknik untuk Pemrosesan Kata dengan dokumen Word di aplikasi Anda. Salah satu tutorial tersebut adalah "Gabungkan dan Gabungkan Dokumen", yang menunjukkan kepada Anda cara menggabungkan beberapa dokumen Word menjadi satu. Anda akan mempelajari cara menggunakan `Document` kelas untuk membuka dan memanipulasi dokumen, serta `AppendDocument` metode untuk menambahkan konten dari satu dokumen ke dokumen lain. Tutorial ini memberikan petunjuk langkah demi langkah untuk melakukan operasi ini dengan mudah.
@@ -48,14 +42,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Tautan Header dan Footer](./link-headers-footers/) | Pelajari cara menautkan header dan footer antar dokumen di Aspose.Words untuk .NET. Pastikan konsistensi dan integritas format dengan mudah. Bahasa Indonesia:
 | [Hapus Header dan Footer Sumber](./remove-source-headers-footers/) | Pelajari cara menghapus header dan footer dalam dokumen Word menggunakan Aspose.Words untuk .NET. Sederhanakan pengelolaan dokumen Anda dengan panduan langkah demi langkah kami. Bahasa Indonesia:
 | [Hapus Tautan Header dan Footer](./unlink-headers-footers/) Pelajari cara menghapus tautan header dan footer dalam dokumen Word menggunakan Aspose.Words untuk .NET. Ikuti panduan terperinci kami, langkah demi langkah untuk menguasai manipulasi dokumen. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

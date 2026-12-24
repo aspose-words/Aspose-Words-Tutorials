@@ -56,10 +56,6 @@ title: Summarize word document in C# – step‑by‑step guide using AI
 url: /net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Summarize word document in C# – step‑by‑step guide using AI
 
 If you need to **summarize word document** content programmatically, this tutorial shows you exactly how. You’ll learn to **load docx file**, call the **ai feature summarize**, and produce a **quick word summary** that you can display or store.
@@ -281,17 +277,10 @@ The console prints the AI‑generated abstract. Replace `largeReport.docx` with 
 
 By following this guide you now know how to **summarize word document** files efficiently, how to **load docx file**, and how to **use ai summarize** to produce a **quick word summary** that meets real‑world needs. Experiment with the options, handle the edge cases, and integrate the solution into your larger document‑processing pipeline. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Use Temp Folder In Word Document](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

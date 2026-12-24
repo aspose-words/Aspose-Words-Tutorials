@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rastrování transformovaných prvků
 
 ## Zavedení
@@ -105,15 +99,3 @@ Ujistěte se, že máte nejnovější verzi Aspose.Words, a zkontrolujte dokumen
 
 ### Existují nějaká omezení zkušební verze Aspose.Words pro .NET?  
 Zkušební verze má určitá omezení, například vodoznak pro zkušební verzi. Pro plně funkční zážitek zvažte pořízení [dočasná licence](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

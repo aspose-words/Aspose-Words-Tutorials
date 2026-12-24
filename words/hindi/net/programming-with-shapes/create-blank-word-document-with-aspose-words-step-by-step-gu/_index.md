@@ -24,10 +24,6 @@ title: Aspose.Words के साथ खाली वर्ड दस्ता�
 url: /hi/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # खाली वर्ड दस्तावेज़ बनाएं – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **create blank word document** को प्रोग्रामेटिकली Microsoft Word खोले बिना कैसे बनाएं? आप अकेले नहीं हैं। कई ऑटोमेशन प्रोजेक्ट्स में हमें एक नई .docx फ़ाइल चाहिए, उस पर एक शैप डालना होता है, उस शैप को एक सुंदर शैडो देना होता है, और फिर **save word with shape** को बाद में उपयोग के लिए सहेजना होता है।  
@@ -218,8 +214,3 @@ rectangleShape.FillColor = Color.LightBlue;
 और सवाल हैं? टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

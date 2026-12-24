@@ -69,10 +69,6 @@ title: C#에서 문서 로드 옵션 구성 – 완전 가이드
 url: /ko/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 문서 로드 옵션 구성 – 완전 가이드
 
 기본 로딩 동작이 만족스럽지 않아 C#에서 **문서 로드 옵션을 구성**해야 했던 적이 있나요? 예상치 못한 글꼴 대체가 나타나거나 파일 가져오기 중에 발생하는 모든 경고를 기록하고 싶을 수도 있습니다. 이 튜토리얼에서는 옵션을 설정할 뿐만 아니라 글꼴 대체 경고에 대한 **경고 콜백**을 보여주는 실용적인 엔드‑투‑엔드 솔루션을 단계별로 살펴보겠습니다.
@@ -266,8 +262,3 @@ Document loaded and saved to C:\Your\Path\output.pdf
 - [Python에서 향상된 문서 처리를 위한 Aspose.Words Markdown 로드 옵션 마스터](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [HTML, RTF 및 TXT 옵션으로 문서 로드 최적화](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Java용 Aspose.Words에서 문서 옵션 및 설정 사용](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

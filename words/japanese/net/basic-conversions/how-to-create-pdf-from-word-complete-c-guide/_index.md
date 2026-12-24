@@ -22,10 +22,6 @@ title: WordからPDFを作成する方法 – 完全C#ガイド
 url: /ja/net/basic-conversions/how-to-create-pdf-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から PDF を作成する方法 – 完全 C# ガイド
 
 Word ドキュメントから **PDF を作成する方法** を、面倒なサードパーティツールと格闘せずに知りたくなったことはありませんか？ あなただけではありません。多くのプロジェクト—たとえば自動レポート生成、請求書パイプライン、またはコンプライアンス重視のアーカイブ—では、`.docx` を信頼性の高いアクセシブルな PDF に変換することが日常的な必須作業です。
@@ -187,8 +183,3 @@ pdfSaveOptions.CustomProperties["GeneratedBy"] = Environment.MachineName;
 次は何をしますか？ 目次を追加したり、ハイパーリンクを埋め込んだり、アーカイブ目的で PDF/A‑1a を試したりしてみてください。フォントが欠けている、複雑な数式が正しく表示されないといった問題が発生したら、コメントで教えてください。一緒にトラブルシュートしましょう。
 
 Happy coding, and enjoy the peace of mind that comes with truly accessible PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

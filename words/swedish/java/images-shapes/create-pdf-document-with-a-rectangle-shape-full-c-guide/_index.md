@@ -23,10 +23,6 @@ title: Skapa PDF-dokument med en rektangel – Fullständig C#-guide
 url: /sv/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF-dokument med en rektangel‑form – Fullständig C#‑guide
 
 Har du någonsin behövt **skapa PDF-dokument** som innehåller en anpassad form, men varit osäker på var du ska börja? Du är inte ensam. Oavsett om du bygger en rapportgenerator eller en marknadsföringsflyer, kan möjligheten att programatiskt rita en rektangel, sätta dess fyllningsfärg, justera dess storlek och till och med justera dess transparens göra dina PDF‑filer mycket mer professionella.
@@ -226,8 +222,3 @@ Om du fann den här guiden användbar, ge den ett stjärnmärke på GitHub, dela
 ---
 
 ![create pdf document with rectangle shape example](/images/rectangle-shadow.png "Skärmbild som visar den skapade PDF‑filen med en gul rektangel och grå yttre skugga")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 將 DOCX 轉換為 PDF – 產生無障礙 PDF（PDF/UA）
 url: /zh-hant/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 DOCX 轉換為 PDF – 產生符合可存取性標準的 PDF（PDF/UA）
 
 是否曾需要 **convert DOCX to PDF**，但同時必須符合可存取性標準？你並不孤單。許多開發者在發現普通 PDF 無法滿足依賴螢幕閱讀器的使用者時，往往會卡關。  
@@ -215,8 +211,3 @@ namespace DocxToPdfDemo
 - 使用 `PdfSignatureOptions` 加入數位簽章。  
 - 將多個 DOCX 檔合併為單一 PDF/UA 文件。  
 - 使用 `verap` 自動化驗證步驟。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

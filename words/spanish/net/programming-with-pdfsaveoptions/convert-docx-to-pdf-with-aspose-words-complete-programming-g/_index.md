@@ -27,10 +27,6 @@ title: Convertir DOCX a PDF con Aspose.Words – Guía completa de programación
 url: /es/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-with-aspose-words-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir DOCX a PDF con Aspose.Words – Guía de Programación Completa
 
 ¿Alguna vez te has preguntado cómo **convertir DOCX a PDF** sin luchar contra problemas de diseño desordenados? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando intentan **guardar Word como PDF** y el resultado no se parece en nada al original, especialmente cuando hay imágenes flotantes.  
@@ -207,8 +203,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
 - [guardar docx como pdf con Aspose.Words – Guía completa de C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Cómo exportar LaTeX desde Word: convertir DOCX a Markdown y guardar como PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

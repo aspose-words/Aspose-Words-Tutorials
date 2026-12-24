@@ -37,10 +37,6 @@ title: Cara mengekspor markdown dari dokumen Word dengan Aspose.Words
 url: /id/python/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor markdown dari dokumen Word dengan Aspose.Words
 
 Jika Anda perlu **how to export markdown** dari file Word, tutorial ini memberi Anda solusi siap‑jalankan. Anda akan melihat secara tepat cara mengonversi dokumen DOCX ke Markdown, menjaga paragraf kosong tetap utuh, dan menyimpan hasilnya sebagai file *.md* — semua dengan beberapa baris kode Python.
@@ -212,8 +208,3 @@ Silakan bereksperimen dengan opsi penyimpanan tambahan, memproses banyak file se
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Menyisipkan Gambar dalam Markdown Saat Mengonversi DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: DOCX als Markdown speichern – Vollständiger C#‑Leitfaden mit Bildext
 url: /de/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx als markdown speichern – Vollständiges C#‑Tutorial
 
 Haben Sie schon einmal **docx als markdown speichern** müssen, waren sich aber nicht sicher, wie Sie die eingebetteten Bilder erhalten? Sie sind nicht allein. Viele Entwickler stoßen auf das Problem, dass bei der Konvertierung die Bilder verloren gehen und die Markdown‑Datei leer aussieht. In diesem Leitfaden zeigen wir eine praktische Lösung, die nicht nur **Word in markdown konvertiert**, sondern auch **zeigt, wie man Bilder extrahiert**, automatisch einen **Resources‑Ordner erstellt** und **wie man die markdown‑Optionen korrekt konfiguriert**, um ein sauberes Ergebnis zu erhalten.
@@ -230,8 +226,3 @@ Jetzt können Sie Dokumentations‑Pipelines automatisieren, alte Word‑Anleitu
 - Tauchen Sie tiefer in Asposes weitere Export‑Formate (HTML, PDF) ein und sehen Sie, wie das gleiche Callback‑Muster dort funktioniert.
 
 Haben Sie weitere Szenarien, die Sie interessieren? Hinterlassen Sie einen Kommentar oder eröffnen Sie ein neues Issue im Aspose‑Forum. Viel Spaß beim Konvertieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

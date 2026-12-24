@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Kullanarak Word Belgesinde Grup Şekli Oluşturma
 
 Bu eğitim, Aspose.Words for .NET kullanarak Word belgelerinde grup şekillerinin nasıl oluşturulacağını ve yönetileceğini gösterir. Bu güçlü kitaplıkla, vurgu kenarlığı açıklaması ve eylem düğmesi gibi birden fazla şekli zahmetsizce tek bir grup şekline birleştirebilirsiniz. Kılavuz, belgeyi başlatmaktan şekiller eklemeye, boyutları özelleştirmeye ve grup şeklini Word dosyanıza eklemeye kadar her adımı kapsar. Son olarak, örnek belgeyi kaydeder ve görsel olarak çekici sonuçlar için dinamik şekilleri Word belgelerine sorunsuz bir şekilde nasıl entegre edeceğinizi gösterir.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/add-group-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 
 1. .NET için Aspose.Words'ü indirin:  
@@ -41,12 +29,3 @@ Bu eğitim, Aspose.Words for .NET kullanarak Word belgelerinde grup şekillerini
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

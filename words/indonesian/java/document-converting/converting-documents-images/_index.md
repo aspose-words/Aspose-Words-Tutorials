@@ -10,12 +10,6 @@ url: /id/java/document-converting/converting-documents-images/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengonversi DOCX ke PNG di Java
 
 ## Pendahuluan: Cara Mengonversi DOCX ke PNG
@@ -149,11 +143,3 @@ Jelajahi lebih lanjut tentang kemampuan Aspose.Words for Java di [API documentat
 **Last Updated:** 2025-12-19  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

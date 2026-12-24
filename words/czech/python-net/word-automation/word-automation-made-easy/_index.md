@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatizace slov snadno a rychle
 
 ## Zavedení
@@ -185,14 +179,3 @@ Rozhodně! Aspose.Words umožňuje extrahovat text z dokumentů Wordu, což je u
 
 ### Nabízí Aspose.Words podporu pro manipulaci s dokumenty v cloudu?
 Ano, Aspose.Words lze bezproblémově integrovat s cloudovými platformami, což z něj činí vynikající volbu pro cloudové aplikace.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

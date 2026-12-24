@@ -25,10 +25,6 @@ title: Αποθήκευση docx ως markdown – Εξαγωγή μαθηματ
 url: /el/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση docx ως markdown – Εξαγωγή Word Math σε LaTeX με Aspose.Words
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε docx ως markdown** αλλά να μπλέψατε πώς να διατηρήσετε τις εξισώσεις Office Math καθαρές; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές συναντούν πρόβλημα όταν η προεπιλεγμένη μετατροπή μετατρέπει τις εξισώσεις σε θολές εικόνες, αναγκάζοντάς τους να τις ξαναγράψουν χειροκίνητα σε LaTeX.  
@@ -211,8 +207,3 @@ namespace WordToMarkdown
 Έχετε μια παραλλαγή στη ροή εργασίας σας, όπως λήψη αρχείων Word από Azure Blob storage ή ροή τους από ένα API; Το ίδιο μοτίβο ισχύει· απλώς αντικαταστήστε τον κατασκευαστή `Document` του συστήματος αρχείων με έναν βασισμένο σε ροή.  
 
 Νιώστε ελεύθεροι να πειραματιστείτε, και ενημερώστε μας στα σχόλια πώς αυτή η προσέγγιση έλυσε τα προβλήματα μετατροπής σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

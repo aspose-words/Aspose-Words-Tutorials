@@ -75,23 +75,11 @@ og_description: Học cách nhúng một liên kết có thể nhấp vào trong
 og_image_alt: Hướng dẫn cách thêm một comment có siêu liên kết có thể nhấp vào vào tài liệu Word và xuất nó dưới dạng PDF annotation bằng Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Hyperlink Comment và Xuất dưới dạng PDF Annotation bằng Aspose.Words
 Trong hướng dẫn này, bạn sẽ thấy cách tạo tài liệu Word, chèn một comment chứa siêu liên kết có thể nhấp tới một trang web bên ngoài, cấu hình comment đó để hiển thị dưới dạng chú thích PDF, xuất tài liệu ra PDF và xác minh tệp PDF kết quả. Mã từng bước cho phép bạn thêm các comment phong phú, có liên kết và giữ chúng lại khi chuyển đổi sang PDF, giúp dễ dàng chia sẻ ghi chú tương tác với người đọc.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -131,12 +119,3 @@ A: Có — mỗi `Comment` bạn gắn vào một đoạn văn có thể chứa 
 
 **Q: Làm sao tôi kiểm tra rằng siêu liên kết trong comment thực sự hoạt động sau khi PDF được tạo?**  
 A: Mở PDF đã tạo, tìm chú thích comment (thường hiển thị dưới dạng biểu tượng ghi chú), nhấp vào để hiển thị văn bản comment, sau đó nhấp vào liên kết màu xanh gạch chân; nó sẽ mở URL mục tiêu trong trình duyệt web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

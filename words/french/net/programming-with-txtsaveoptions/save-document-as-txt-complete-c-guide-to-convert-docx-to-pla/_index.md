@@ -26,10 +26,6 @@ title: Enregistrer le document au format TXT – Guide complet C# pour convertir
 url: /fr/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le document au format TXT – Guide complet C# pour convertir DOCX en texte brut
 
 Vous avez déjà eu besoin de **save document as txt** sans savoir comment garder ces fichues équations intactes ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils essaient de **convert docx to txt** parce que la fonction « Enregistrer sous » intégrée de Word déforme les formules ou les supprime complètement.  
@@ -186,8 +182,3 @@ Ensuite, vous pourrez alimenter les fichiers `.txt` générés dans un générat
 Vous avez d’autres questions sur la conversion de documents, les licences ou le traitement par lots ? Laissez un commentaire ci‑dessous, et bon codage ! 
 
 ![Screenshot of the C# code saving a DOCX as TXT](/images/save-document-as-txt.png "save document as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

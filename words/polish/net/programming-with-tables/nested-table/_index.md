@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zagnieżdżona tabela
 
 ## Wstęp
@@ -147,14 +141,3 @@ Aspose.Words for .NET jest kompatybilny z szeroką gamą formatów dokumentów W
 ### Jak mogę uzyskać pomoc techniczną dotyczącą Aspose.Words dla .NET?
 
 Możesz uzyskać wsparcie od [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

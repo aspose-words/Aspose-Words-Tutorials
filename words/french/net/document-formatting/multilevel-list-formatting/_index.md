@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatage de liste à plusieurs niveaux dans un document Word
 
 ## Introduction
@@ -137,15 +131,3 @@ Vous pouvez modifier dynamiquement le niveau d'indentation en utilisant `ListInd
 
 ### Puis-je créer des listes à plusieurs niveaux dans d’autres formats de documents comme PDF ?
 Oui, Aspose.Words prend en charge l'enregistrement de documents dans divers formats, y compris PDF, en conservant la mise en forme.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

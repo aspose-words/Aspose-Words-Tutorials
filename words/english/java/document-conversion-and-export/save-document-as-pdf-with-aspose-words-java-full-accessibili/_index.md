@@ -68,10 +68,6 @@ title: Save Document as PDF with Aspose.Words Java – Full Accessibility Guide
 url: /java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as PDF with Aspose.Words Java – Full Accessibility Guide
 
 Ever wondered how to **save document as PDF** while keeping it accessible for screen readers? You're not alone. Many developers need to *convert docx to pdf* and still meet PDF/UA‑2 standards, especially when the source contains horizontal rules that must be correctly tagged. In this tutorial we’ll walk through the exact steps to **save document as PDF** using Aspose.Words for Java, automatically **add accessibility to PDF**, and ensure every horizontal rule is **tagged** as an artifact.
@@ -266,14 +262,8 @@ Got questions about PDF/UA compliance, licensing, or handling other Word element
 
 ![save document as pdf using Aspose.Words Java – accessible PDF example](placeholder-image.png "save document as pdf using Aspose.Words Java")
 
-
 ## Related Tutorials
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

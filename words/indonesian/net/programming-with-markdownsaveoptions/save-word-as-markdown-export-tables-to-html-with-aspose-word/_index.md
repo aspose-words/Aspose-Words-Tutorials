@@ -75,10 +75,6 @@ title: Simpan Word sebagai Markdown – Ekspor Tabel ke HTML dengan Aspose.Words
 url: /id/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai Markdown – Ekspor Tabel ke HTML dengan Aspose.Words
 
 Pernah bertanya-tanya bagaimana cara **save Word as markdown** sambil menjaga tabel Anda terlihat persis seperti di file `.docx` asli? Anda bukan satu-satunya. Dalam banyak pipeline pelaporan, format markdown menjadi pilihan tepat untuk kontrol versi, namun konverter markdown bawaan biasanya menghapus tabel atau mengubahnya menjadi teks biasa.  
@@ -258,8 +254,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 
 - [How to Export Markdown from Word – Complete C# Guide](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

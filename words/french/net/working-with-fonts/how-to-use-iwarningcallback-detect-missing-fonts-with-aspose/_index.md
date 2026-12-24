@@ -31,10 +31,6 @@ title: Comment utiliser IWarningCallback – Détecter les polices manquantes av
 url: /fr/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser IWarningCallback – Détecter les polices manquantes avec Aspose.Words
 
 Utiliser **IWarningCallback** est essentiel lorsque vous travaillez avec Aspose.Words et devez **détecter les polices manquantes** dans un fichier DOCX. Dans ce guide, nous parcourrons un exemple complet, copiable‑collable, qui vous montre exactement comment utiliser IWarningCallback pour intercepter les avertissements de substitution de police, pourquoi c’est important, et quoi faire une fois que vous les avez capturés.
@@ -205,8 +201,3 @@ Essayez-le dans votre propre projet — plus de texte illisible mystérieux, s
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment détecter les polices dans Aspose.Words – Gérer les avertissements et les paramètres](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

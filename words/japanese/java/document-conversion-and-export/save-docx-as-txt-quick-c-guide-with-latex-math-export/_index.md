@@ -22,10 +22,6 @@ title: docx を txt に保存 – LaTeX 数式エクスポート付きの簡易 
 url: /ja/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に保存 – 完全 C# チュートリアル（LaTeX 数式エクスポートを含む）
 
 時間をかけて入力した数式を失わずに **save docx as txt** できるか、気になったことはありませんか？ あなたは一人ではありません。多くの開発者は Word ファイルのプレーンテキストダンプと、内部の数式のクリーンな LaTeX 表現の両方を必要としています。このガイドでは、両方を実現する簡潔で本番環境向けのソリューションを順に解説します。
@@ -188,8 +184,3 @@ A: `MarkdownSaveOptions`（新しい Aspose リリースで利用可能）を使
 次のステップは？この変換を静的サイトジェネレータと連携させて LaTeX 準備済みのドキュメントを自動生成したり、TXT 出力をカスタムパーサに流して数式だけを抽出し数学データベースに格納したりできます。また、**convert word file txt** を多言語コーパスで試したり、複雑な研究論文で `convert word math latex` フラグを実験的に使用することも可能です。
 
 問題が発生した場合や独自の調整を共有したい場合は、遠慮なくコメントを残してください。コーディングを楽しんで、テキストファイルが常にクリーンで、LaTeX が完璧でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

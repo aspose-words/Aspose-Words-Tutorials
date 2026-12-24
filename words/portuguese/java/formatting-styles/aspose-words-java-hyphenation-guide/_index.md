@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a hifenização com Aspose.Words para Java
 
 ## Introdução
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 Para otimizar o desempenho ao usar os recursos de hifenização do Aspose.Words:
 - **Arquivos de dicionário de cache**: Mantenha os arquivos de dicionário na memória se eles forem usados com frequência.
 - **Gerenciamento de fluxo**: Gerencie fluxos com eficiência para evitar o uso desnecessário de recursos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

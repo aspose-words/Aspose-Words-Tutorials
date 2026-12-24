@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得實際形狀邊界點
 
 ## 介紹
@@ -99,14 +93,3 @@ Console.WriteLine(shape.GetShapeRenderer().BoundsInPoints);
 
 ### 是否有可能以點以外的單位取得邊界？
 是的，您可以使用適當的轉換因子將點轉換為其他單位，例如英吋或公分。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

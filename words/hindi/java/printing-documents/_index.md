@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ मुद्रण
-
 
 यदि आप दस्तावेज़ों को सहजता से प्रिंट करने के लिए Aspose.Words for Java की शक्ति का उपयोग करना चाहते हैं, तो आप सही जगह पर आए हैं। इस व्यापक गाइड में, हम आपको कई तरह के ट्यूटोरियल दिखाएंगे जो आपको अपने Java दस्तावेज़ प्रिंटिंग समाधान बनाने, फ़ॉर्मेट करने और कस्टमाइज़ करने में सक्षम बनाएंगे। 
 
@@ -39,13 +32,3 @@ Aspose.Words for Java में महारत हासिल करने क
 ## दस्तावेज़ मुद्रण ट्यूटोरियल
 ### [Java के लिए Aspose.Words में दस्तावेज़ प्रिंट करना](./printing-documents/)
 Java के लिए Aspose.Words का उपयोग करके दस्तावेज़ों को प्रिंट करना सीखें। अपने Java अनुप्रयोगों में निर्बाध प्रिंटिंग के लिए चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

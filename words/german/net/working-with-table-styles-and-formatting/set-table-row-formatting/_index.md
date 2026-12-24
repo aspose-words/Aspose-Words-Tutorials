@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie mit Aspose.Words eine formatierte Tabelle in Word
 
 Dieses Beispiel zeigt, wie Sie mit Aspose.Words für .NET ein Word-Dokument mit einer formatierten Tabelle erstellen. Sie lernen, ein neues Dokument zu initialisieren, eine Tabelle mit spezifischer Zeilenformatierung und Auffüllung einzurichten und das Dokument unter einem angegebenen Pfad zu speichern. Diese Anleitung ist ideal für Entwickler, die ihre Dokumenterstellung mit Aspose.Words verbessern möchten.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen
 1. Installieren Sie Aspose.Words für .NET: Verwenden Sie den NuGet-Paketmanager, um Aspose.Words zu installieren. Sie können den folgenden Befehl in der Paketmanager-Konsole ausführen:
    ```
@@ -39,12 +27,3 @@ Dieses Beispiel zeigt, wie Sie mit Aspose.Words für .NET ein Word-Dokument mit 
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

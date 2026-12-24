@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les dossiers de polices, le système et le dossier personnalisé
 
 ## Introduction
@@ -119,14 +113,3 @@ Aspose.Words prend en charge divers formats, notamment DOCX, PDF, HTML, etc.
 ### Comment gérer les notifications de substitution de police ?
 
 Vous pouvez gérer les notifications de substitution de police en utilisant le `FontSettings` classe `FontSubstitutionWarning` événement.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

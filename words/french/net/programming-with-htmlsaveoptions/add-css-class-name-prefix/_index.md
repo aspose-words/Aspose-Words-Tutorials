@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un préfixe de nom de classe CSS
 
 ## Introduction
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Enfin, enregistrons le document sous forme de fichier HTML avec nos options configurées.
 
-
 Spécifiez le chemin du fichier HTML de sortie et enregistrez le document.
 
 ```csharp
@@ -135,14 +128,3 @@ Absolument ! Vous pouvez enregistrer le document dans un flux en transmettant l
 
 ### Comment puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez obtenir du soutien auprès du [Forum Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

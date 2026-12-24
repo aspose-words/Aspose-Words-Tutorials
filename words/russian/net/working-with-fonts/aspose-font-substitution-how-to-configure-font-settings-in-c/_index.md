@@ -24,10 +24,6 @@ title: Замена шрифтов Aspose – Как настроить пар�
 url: /ru/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Полное руководство по настройке параметров шрифтов
 
 Случалось ли вам сталкиваться с документом, который внезапно заменяет ваш пользовательский шрифт на что‑то общее? Это **aspose font substitution** делает свою работу — заменяя отсутствующие шрифты на самое близкое совпадение, которое она может найти. Это удобно, но если вам нужно точно знать, какой шрифт был заменён, вам придётся воспользоваться системой предупреждений библиотеки и самостоятельно настроить параметры шрифтов.
@@ -230,8 +226,3 @@ loadOptions.FontSettings.SubstitutionSettings.DefaultFontSubstitution = false;
 ---  
 
 ![Диаграмма, показывающая загрузку документа Aspose.Words, вызов FontSettings, срабатывание callback предупреждений и вывод информации о замене шрифтов](image-placeholder.png "рабочий процесс замены шрифтов Aspose")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

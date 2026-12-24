@@ -23,10 +23,6 @@ title: Ustaw funkcję zwrotną ostrzeżenia w C# – Kompletny przewodnik po obs
 url: /pl/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw callback ostrzeżeń w C# – Kompletny przewodnik po obsłudze czcionek
 
 Czy kiedykolwiek potrzebowałeś **set warning callback** podczas ładowania dokumentu Word i zastanawiałeś się, jak jednocześnie *configure default font*? Nie jesteś sam. W wielu rzeczywistych projektach — takich jak automatyczne generatory raportów czy potoki konwersji dokumentów — brakujące czcionki mogą cicho zepsuć układ, a jedynym sposobem na wykrycie tych problemów jest **monitor font changes** za pomocą callbacku ostrzeżeń.
@@ -239,8 +235,3 @@ Gotowy na kolejny poziom? Spróbuj połączyć to podejście z:
 - **Parallel document processing**, w którym każdy wątek otrzymuje własny `LoadOptions`, aby uniknąć konfliktów.
 
 Śmiało eksperymentuj, dostosowuj kod do własnej architektury i dziel się odkryciami w komentarzach. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

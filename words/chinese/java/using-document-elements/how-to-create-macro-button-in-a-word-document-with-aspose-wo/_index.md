@@ -55,10 +55,6 @@ title: 如何使用 Aspose.Words for Java 在 Word 文档中创建宏按钮
 url: /zh/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 在 Word 文档中创建宏按钮
 
 如果您需要在 Word 文件中 **创建宏按钮**，本指南将逐步带您完成所需的全部步骤。您将学习如何 **插入命令按钮**、**设置按钮文本**，以及 **将宏链接到按钮**，从而使文档实现完整的交互性。
@@ -246,8 +242,3 @@ public class MacroButtonDemo {
 - [如何使用 Java 在 Word 文档中插入命令按钮](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [如何使用 Java 在 Word 文档中设置按钮位置](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [如何在 Word 中插入 ActiveX 按钮 – 设置按钮标题](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

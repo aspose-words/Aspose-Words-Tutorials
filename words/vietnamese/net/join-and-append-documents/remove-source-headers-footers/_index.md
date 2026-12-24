@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Nguồn Đầu Trang Chân Trang
 
 ## Giới thiệu
@@ -107,15 +101,3 @@ Có, Aspose.Words for .NET cho phép bạn xóa phần đầu trang và chân tr
 
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Words dành cho .NET ở đâu?
 Ghé thăm [Aspose.Words cho tài liệu .NET](https://reference.aspose.com/words/net/) để biết ví dụ và tài liệu tham khảo API chi tiết.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

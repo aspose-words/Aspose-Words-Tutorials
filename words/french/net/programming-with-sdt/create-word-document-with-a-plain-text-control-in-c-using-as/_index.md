@@ -52,10 +52,6 @@ title: Créer un document Word avec un contrôle de texte brut en C# à l'aide d
 url: /fr/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word avec un contrôle de texte brut en C# à l'aide d'Aspose.Words
 
 Si vous devez **create word document** qui contient des champs interactifs, ce guide vous montre comment **insert plain text control** (un Structured Document Tag, ou SDT) à l'aide de la bibliothèque Aspose.Words. À la fin du tutoriel, vous disposerez d'un fichier `.docx` entièrement fonctionnel avec un contrôle de contenu texte brut intitulé, prêt à être rempli par l'utilisateur.
@@ -267,8 +263,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un document Word vierge et insérer un contrôle de contenu texte brut avec Aspose.Words pour .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [Comment insérer un contrôle de contenu texte brut dans un document Word à l'aide de l'API Aspose.Words pour .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [Comment ajouter un contrôle de contenu et créer un document Word avec Aspose – Complet](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

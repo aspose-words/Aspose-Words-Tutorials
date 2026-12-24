@@ -37,10 +37,6 @@ title: Jak skrýt tvar v dokumentu Word pomocí Javy
 url: /cs/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skrýt tvar v dokumentu Word pomocí Javy
 
 Pokud potřebujete v souboru Word skrýt tvar, tento průvodce vám přesně ukáže **jak skrýt tvar** programově. Ať už generujete zprávy, čistíte šablony nebo připravujete dokumenty pro soulad, můžete tvar učinit neviditelným, aniž byste jej odstranili ze struktury souboru.
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit obdélníkový tvar ve Wordu pomocí Javy – Kompletní průvodce](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Přidat stín k tvaru ve Wordu – Kompletní průvodce Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

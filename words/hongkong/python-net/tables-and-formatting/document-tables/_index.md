@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 優化 Word 文件中的表格資料呈現
-
 
 表格在 Word 文件中有效呈現資料方面發揮關鍵作用。透過優化表格的版面和格式，您可以增強內容的可讀性和視覺吸引力。無論您建立的是報告、文件還是簡報，掌握表格最佳化的技巧都可以顯著提高您的工作品質。在本綜合指南中，我們將深入研究使用 Aspose.Words for Python API 優化表格以進行資料呈現的逐步過程。
 
@@ -155,14 +148,3 @@ pip install aspose-words
 ### 我可以對單一儲存格套用不同的樣式嗎？
 
 是的，您可以透過調整字型格式、背景顏色和對齊方式來自訂儲存格樣式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Cách lưu Word dưới dạng PDF và chuyển DOCX sang Markdown
 url: /vi/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Word thành PDF và chuyển DOCX sang Markdown
 
 Nếu bạn cần **lưu Word thành PDF** đồng thời chuyển cùng một tệp DOCX sang Markdown, hướng dẫn này sẽ chỉ cho bạn một quy trình duy nhất, có thể lặp lại. Bạn sẽ thấy cách Aspose.Words cho Python có thể xử lý các tệp nguồn bị hỏng, xuất phương trình dưới dạng LaTeX, và cung cấp cho bạn khả năng kiểm soát chi tiết các hình dạng nổi trong đầu ra PDF.
@@ -207,8 +203,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu thành PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Lưu Word thành PDF trong C# – Hướng dẫn đầy đủ chuyển DOCX sang PDF với xuất hình dạng](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Cách xuất LaTeX từ Word và chuyển DOCX sang Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

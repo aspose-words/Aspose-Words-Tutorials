@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # फिक्स्ड-फॉर्म XAML दस्तावेज़ों को सहेजने के लिए Aspose.Words Java में महारत हासिल करना
 
 ## परिचय
@@ -228,13 +221,3 @@ try {
 
 **3. क्या मैं बिना लाइसेंस के Java के लिए Aspose.Words का उपयोग कर सकता हूँ?**
 हां, लेकिन आपको दस्तावेजों पर वॉटरमार्क जैसी सीमाओं का सामना करना पड़ेगा। [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) यदि आवश्यक है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

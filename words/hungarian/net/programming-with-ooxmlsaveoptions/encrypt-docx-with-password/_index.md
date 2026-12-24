@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx titkosítása jelszóval
 
 ## Bevezetés
@@ -100,15 +94,3 @@ Ha elfelejti a jelszót, az Aspose.Words használatával nem lehet visszaállít
 ### Az Aspose.Words for .NET támogatja több dokumentum kötegelt titkosítását?
 
 Igen, írhatsz egy szkriptet, amely több dokumentumon keresztül végighalad, és mindegyikre titkosítást alkalmaz az ebben az oktatóanyagban ismertetett lépések segítségével.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

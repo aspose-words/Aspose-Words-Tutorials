@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải các tập tin Chm vào tài liệu Word
 
 ## Giới thiệu
@@ -130,15 +124,3 @@ Có, bạn có thể tạo một tập lệnh hoặc hàm để tự động hó
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho .NET ở đâu?
 
 Bạn có thể ghé thăm [tài liệu](https://reference.aspose.com/words/net/) để biết thêm thông tin chi tiết và ví dụ.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

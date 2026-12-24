@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vinculando caixas de texto no Word com Aspose.Words
 
 ## Introdução
@@ -144,14 +138,3 @@ Sim, você pode desvincular caixas de texto definindo o `Next` propriedade do `T
 
 ### Onde posso encontrar mais tutoriais sobre Aspose.Words para .NET?
 Você pode encontrar mais tutoriais e recursos no [Página de documentação do Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

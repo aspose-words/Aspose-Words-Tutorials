@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange formatering av tabellceller
 
 ## Introduktion
@@ -132,14 +126,3 @@ Ja, du kan ändra textjusteringen med hjälp av `ParagraphFormat` egendomen till
 
 ### Finns det något sätt att lägga till ramar runt tabellcellerna?
 Ja, du kan lägga till ramar till tabellcellerna genom att ställa in `Borders` egendomen tillhörande `CellFormat` klass.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

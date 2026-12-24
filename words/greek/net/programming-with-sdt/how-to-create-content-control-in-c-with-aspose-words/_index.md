@@ -57,10 +57,6 @@ title: Πώς να δημιουργήσετε έλεγχο περιεχομέν�
 url: /el/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έλεγχο περιεχομένου σε C# με Aspose.Words
 
 Αν χρειάζεστε **how to create content control** σε ένα έγγραφο Word προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς αυτό. Θα δείτε πώς να προσθέσετε ένα SDT, να ορίσετε ένα placeholder, να γράψετε προεπιλεγμένο κείμενο και να εισάγετε έναν έλεγχο απλού κειμένου—όλα με το Aspose.Words για .NET.
@@ -223,8 +219,3 @@ string placeholder = sdt.PlaceholderName; // returns "Enter name here"
 - [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

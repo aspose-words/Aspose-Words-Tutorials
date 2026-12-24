@@ -33,10 +33,6 @@ title: كيفية إنشاء مخطط دونات وإدراج مخطط دائر�
 url: /ar/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط دونات وإدراج مخطط دائري
 
 إذا كنت بحاجة إلى **create doughnut chart** في Java، فإن هذا الدرس يشرح لك الخطوات الدقيقة. سنوضح أيضًا كيفية **insert pie chart** باستخدام نفس واجهة الـ builder API، بحيث يمكنك التبديل بين الأنماط البصرية بسهولة. في نهاية الدليل ستحصل على برنامج كامل قابل للتنفيذ ينتج كلا النوعين من المخططات ويظهر التخصيصات الشائعة.
@@ -190,8 +186,3 @@ public class DoughnutAndPieDemo {
 - [كيفية إنشاء مخطط دونات في مستند Word باستخدام Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [حفظ مستند Word بعد تعديل مخطط الدونات في Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [إدراج مخطط دائري في Java – تفجير، تدوير وتحديد الشرائح](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

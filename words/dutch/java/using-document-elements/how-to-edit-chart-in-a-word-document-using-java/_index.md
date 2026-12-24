@@ -53,10 +53,6 @@ title: Hoe een grafiek in een Word‑document te bewerken met Java
 url: /nl/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een chart te bewerken in een Word-document met Java
 
 Als je een **chart bewerken** in een Word‑bestand, laat deze gids je de exacte stappen zien. Je leert hoe je chart‑instellingen bijwerkt, chart‑gridlines inschakelt, chart‑opties wijzigt, en uiteindelijk **het bijgewerkte document opslaat** zonder enige opmaak te verliezen.
@@ -274,8 +270,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een kolomgrafiek maken met Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hoe een document opslaan als pdf met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Standaardopties instellen voor gegevenslabels in een chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ keywords:
 - manage document templates Aspose.Words
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Custom Building Blocks in Microsoft Word Using Aspose.Words for Java
 
 ## Introduction
@@ -253,12 +247,3 @@ A: Wrap Aspose.Words calls in try‑catch blocks, log the exception details, and
 - [Aspose.Words Java Tutorials for Content Management - Master Document Handling](/words/java/content-management/)
 - [Aspose.Words Java&#58; Mastering Comment Management in Word Documents](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [Master Aspose.Words for Java&#58; How to Insert and Manage Bookmarks in Word Documents](/words/java/content-management/aspose-words-java-manage-bookmarks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

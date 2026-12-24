@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 脚注の列を設定する
 
 ## 導入
@@ -89,14 +83,3 @@ Aspose.Words for .NET は、開発者がプログラムによって Word 文書�
 
 ### ドキュメントを保存する前に変更をプレビューできますか?  
 はい、Aspose.Wordsのレンダリングオプションを使用してドキュメントをプレビューできます。ただし、追加の手順と設定が必要です。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Aspose 글꼴 대체 – C#에서 글꼴 설정 구성 방법
 url: /ko/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 글꼴 대체 – 글꼴 설정 구성 완전 가이드
 
 문서가 갑자기 사용자 지정 글꼴을 일반적인 글꼴로 바꾸는 경우를 겪어본 적 있나요? 그것이 **aspose font substitution**이 작업을 수행하는 것으로, 누락된 글꼴을 가장 가까운 매치로 교체합니다. 편리하지만, *정확히* 어떤 글꼴이 교체되었는지 알아야 한다면 라이브러리의 경고 시스템에 접근하고 직접 글꼴 설정을 구성해야 합니다.
@@ -240,8 +236,3 @@ loadOptions.FontSettings.SubstitutionSettings.DefaultFontSubstitution = false;
 ---  
 
 ![Aspose.Words가 문서를 로드하고 FontSettings를 호출하며 경고 콜백을 트리거하고 대체 정보를 출력하는 흐름도](image-placeholder.png "aspose 글꼴 대체 워크플로우")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

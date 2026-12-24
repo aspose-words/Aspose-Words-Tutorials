@@ -22,10 +22,6 @@ title: C#에서 Word를 사용해 접근성 PDF 만들기 – 단계별 가이�
 url: /ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Word를 사용해 접근성 PDF 만들기 – 완전 가이드
 
 Word 파일에서 **접근성 PDF 만들기**가 필요하신가요? 이 튜토리얼에서는 Aspose.Words를 사용해 **Word를 PDF로 변환**하면서 엄격한 PDF/UA‑1 접근성 표준을 충족하는 방법을 보여드립니다. 컴플라이언스 중심 포털을 구축하든, 모든 사용자가 문서를 읽을 수 있게 하든, 아래 단계는 .docx를 몇 줄의 C# 코드만으로 완전 태그가 지정된 PDF로 변환합니다.
@@ -198,8 +194,3 @@ PDF를 생성한 후:
 이 가이드가 도움이 되었다면 공유하고, 여러분만의 팁을 댓글로 남기거나 **Word를 PDF로 저장**, **PDF/UA 검증**, **문서 자동화**에 관한 다른 Aspose.Words 튜토리얼을 살펴보세요. 즐거운 코딩 되시고, 진정으로 접근 가능한 문서를 만드는 즐거움을 누리세요!  
 
 ![Create accessible pdf example](image-placeholder.png "Create accessible pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

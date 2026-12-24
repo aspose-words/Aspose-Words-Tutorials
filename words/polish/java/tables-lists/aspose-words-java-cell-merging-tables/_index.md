@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie pionowego i poziomego scalania komórek w tabelach za pomocą Aspose.Words Java
 
 ## Wstęp
@@ -197,13 +190,3 @@ A2: Aspose.Words obsługuje formatowanie spójnie w różnych formatach. Upewnij
 
 **P3: Czy istnieją ograniczenia dotyczące scalania komórek zawierających obrazy lub złożoną treść?**
 A3: Podstawowy tekst działa bezproblemowo, ale należy upewnić się, że wszelkie złożone elementy zachowają swój format podczas procesu scalania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

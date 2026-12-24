@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตข้อมูลบุ๊กมาร์กในเอกสาร Word
 
 ## การแนะนำ
@@ -132,14 +126,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 ### มีข้อจำกัดใด ๆ สำหรับเนื้อหาบุ๊กมาร์กหรือไม่?
 
 แม้ว่าคุณจะสามารถแทรกข้อความและแม้แต่ HTML ที่ได้รับการจัดรูปแบบไว้ภายในบุ๊กมาร์กได้ แต่วัตถุที่ซับซ้อน เช่น รูปภาพหรือตารางอาจมีข้อจำกัด โปรดดูรายละเอียดเฉพาะในเอกสารประกอบ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

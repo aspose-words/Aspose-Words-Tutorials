@@ -24,10 +24,6 @@ title: sauvegarder office math latex – Exporter les équations Word vers LaTeX
 url: /fr/net/programming-with-officemath/save-office-math-latex-export-word-equations-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save office math latex – Export Word equations to LaTeX with Aspose.Words
 
 Vous avez déjà eu besoin de **save office math latex** à partir d’un fichier `.docx` sans savoir par où commencer ? Vous n’êtes pas seul, et la bonne nouvelle, c’est que la solution est assez simple. Dans ce guide, nous parcourrons les étapes exactes pour exporter les équations Word en LaTeX (et même en MathML) avec Aspose.Words for .NET, tout en vous montrant comment **save word plain text** en même temps que les formules.
@@ -216,8 +212,3 @@ class Program
 
 - **Des problèmes de performance pour de très gros documents ?**  
   La bibliothèque diffuse la sortie, de sorte que l’utilisation mémoire reste modeste. Cependant
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

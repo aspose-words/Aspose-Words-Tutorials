@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã được rào chắn
 
 ## Giới thiệu
@@ -117,14 +111,3 @@ Bạn có thể nhận được sự hỗ trợ từ cộng đồng và nhà ph�
 
 ### Aspose.Words còn cung cấp những tính năng nào khác?
 Aspose.Words cung cấp nhiều tính năng bao gồm chuyển đổi tài liệu, tạo tài liệu theo mẫu, báo cáo và nhiều tính năng khác.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

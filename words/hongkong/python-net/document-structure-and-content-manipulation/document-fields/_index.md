@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 處理 Word 文件中的欄位和數據
-
 
 Word 文件中的欄位和資料操作可以大幅增強文件自動化和資料表示。在本指南中，我們將探討如何使用 Aspose.Words for Python API 處理欄位和資料。從插入動態內容到提取數據，我們將介紹基本步驟以及程式碼範例。
 
@@ -135,14 +128,3 @@ doc.update_fields()
 ## 取得更多資源
 
 有關更多詳細資訊和程式碼範例，請訪問 [Aspose.Words for Python API 參考](https://reference.aspose.com/words/python-net/)。要下載最新版本的庫，請訪問 [Aspose.Words for Python下載頁面](https://releases。aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

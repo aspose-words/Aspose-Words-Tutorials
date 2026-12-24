@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar espaçamento e recuos de parágrafos asiáticos em documentos do Word
 
 ## Introdução
@@ -115,15 +109,3 @@ Com certeza! Você pode percorrer uma coleção de documentos e aplicar essas co
 
 ### E se eu tiver problemas ou dúvidas?
 Se você tiver algum problema ou tiver dúvidas, o [Fórum de suporte Aspose.Words](https://forum.aspose.com/c/words/8) é um ótimo lugar para buscar ajuda.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

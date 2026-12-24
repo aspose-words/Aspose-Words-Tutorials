@@ -64,10 +64,6 @@ title: Schatten zu einer Form in Java hinzufügen – Vollständiger Programmier
 url: /de/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schatten zu einer Form in Java hinzufügen – Vollständiger Programmierleitfaden
 
 Haben Sie jemals **Schatten zu einer Form** in einem Word‑Dokument hinzufügen wollen, wussten aber nicht, wo Sie anfangen sollen? In diesem Leitfaden zeigen wir Ihnen, wie Sie ein Word‑Dokument laden, den Unschärfe‑Wert, den Winkel des Schattens anpassen und sogar die Schattenfarbe austauschen – alles mit sauberem Java‑Code.
@@ -253,14 +249,8 @@ Viel Spaß beim Coden und hinterlassen Sie gern einen Kommentar, falls Sie auf P
 
 ![Beispiel für Schatten zu Form hinzufügen in Java](add-shadow-to-shape-java.png)
 
-
 ## Verwandte Tutorials
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

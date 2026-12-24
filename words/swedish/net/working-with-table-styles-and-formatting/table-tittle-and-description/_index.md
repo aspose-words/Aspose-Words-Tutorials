@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till titel och beskrivning till tabell i Word med Aspose.Words
 
 Den här guiden visar hur du förbättrar dina Word-dokument genom att lägga till en titel och beskrivning till tabeller med hjälp av Aspose.Words för .NET. Du lär dig hur du manipulerar tabellegenskaperna i ett befintligt Word-dokument, konfigurerar sparalternativ för önskad kompatibilitet och säkerställer optimerad formatering för Word 2016. Exempelkoden guidar dig genom hur du laddar ett dokument, uppdaterar dess tabellegenskaper och sparar filen med exakta konfigurationsinställningar.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/table-tittle-and-description" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar:
 
 För att komma igång med Aspose.Words för .NET och köra det här exemplet, följ dessa enkla steg:
@@ -39,12 +27,3 @@ För att komma igång med Aspose.Words för .NET och köra det här exemplet, f�
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

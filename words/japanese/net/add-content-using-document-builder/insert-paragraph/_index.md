@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.WordsでWord文書を作成する
 この例では、Aspose.Words for .NET ライブラリを使用してプログラム的に Word 文書を作成する方法を示します。DocumentBuilder クラスを利用することで、カスタマイズされたフォント設定でスタイル設定された段落を文書に挿入できます。このガイドでは、各手順を順を追って説明し、アプリケーション用の Word 文書を効率的に生成できるようにします。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-paragraph" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 1. Aspose.Words ライブラリをインストールします。
    - Visual Studio の NuGet パッケージ マネージャーを使用して Aspose.Words for .NET をインストールできます。
@@ -46,13 +34,3 @@
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

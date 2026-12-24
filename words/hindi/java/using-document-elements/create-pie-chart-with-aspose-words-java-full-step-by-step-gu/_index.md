@@ -49,10 +49,6 @@ title: Aspose.Words Java के साथ पाई चार्ट बनाए
 url: /hi/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java के साथ पाई चार्ट बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **पाई चार्ट** को प्रोग्रामेटिकली Java में बिना लो‑लेवल ड्रॉइंग API के झंझट के कैसे बनाएं? आप अकेले नहीं हैं। कई डेवलपर्स को रिपोर्ट, डैशबोर्ड या ऑटोमेटेड डॉक्यूमेंट्स के लिए जल्दी से विज़ुअल चाहिए होता है, और वे Aspose.Words का उपयोग करते हैं क्योंकि यह भारी काम संभाल लेता है।  
@@ -191,7 +187,6 @@ Aspose.Words चार्ट इन्सर्शन को एक‑लाइ�
 
 *हैप्पी चार्टिंग!* अगर कुछ अपेक्षित रूप से काम नहीं किया, तो कमेंट करें या बताएं कि आपने लेजेंड पोज़िशन कैसे कस्टमाइज़ किया। आपका फीडबैक हम सभी को बेहतर ऑटोमेटेड डॉक्यूमेंट्स बनाने में मदद करता है।
 
-
 ## अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -199,8 +194,3 @@ Aspose.Words चार्ट इन्सर्शन को एक‑लाइ�
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

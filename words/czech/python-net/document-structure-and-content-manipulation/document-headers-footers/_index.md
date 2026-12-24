@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace se záhlavími a zápatími v dokumentech Wordu
 
 Záhlaví a zápatí v dokumentech Wordu hrají klíčovou roli v poskytování kontextu, brandingu a dalších informací k vašemu obsahu. Manipulace s těmito prvky pomocí rozhraní API Aspose.Words pro Python může výrazně vylepšit vzhled a funkčnost vašich dokumentů. V tomto podrobném návodu se podíváme na to, jak pracovat se záhlavími a zápatími pomocí Aspose.Words pro Python.
-
 
 ## Začínáme s Aspose.Words pro Python
 
@@ -137,15 +130,3 @@ Ano, můžete vymazat obsah záhlaví a zápatí, abyste je efektivně odstranil
 ### Kde se mohu dozvědět více o Aspose.Words pro Python?
 
 Podrobnější dokumentaci a příklady naleznete na [Referenční příručka k Aspose.Words pro Python API](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: DOCX Nasıl Kurtarılır – Bozuk Word Belgelerini Geri Yükleme İçin 
 url: /tr/python/document-operations/how-to-recover-docx-complete-guide-to-restoring-corrupted-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX Nasıl Kurtarılır – Bozuk Word Belgelerini Geri Yükleme Tam Kılavuzu
 
 Açılmayan **how to recover docx** dosyalarını hiç merak ettiniz mi? Bu duvara yalnızca siz çarpmıyorsunuz—bozuk Word belgeleri, özellikle ani kapanışlar veya hatalı ağ aktarımından sonra, istediğimizden daha sık karşımıza çıkıyor. İyi haber? Birkaç satır Python ve Aspose.Words ile bu dosyaları yeniden hayata döndürebilirsiniz.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Répéter les lignes sur les pages suivantes
 
 ## Introduction
@@ -127,14 +121,3 @@ Oui, vous pouvez modifier les tables existantes en y accédant via le `Document`
 
 ### Quelles autres options de formatage de tableau sont disponibles dans Aspose.Words pour .NET ?
 Aspose.Words pour .NET offre un large éventail d'options de mise en forme de tableaux, notamment la fusion de cellules, la définition des bordures et l'alignement des tableaux. Découvrez [documentation](https://reference.aspose.com/words/net/) pour plus de détails.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

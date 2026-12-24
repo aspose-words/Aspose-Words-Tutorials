@@ -53,10 +53,6 @@ title: Jak vytvořit Word dokument v C# se sloupcovým grafem a formátovanými 
 url: /cs/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Word dokument v C# s sloupcovým grafem a formátovanými popisky
 
 Pokud potřebujete **create Word document C#**, který obsahuje graf, tento průvodce vám přesně ukáže, jak na to. Naučíte se, jak vložit sloupcový graf, umístit jeho popisek dat a zobrazit hodnoty popisku – vše pomocí Aspose.Words pro .NET.
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Vložit jednoduchý sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Vložit oblastní graf do Word dokumentu | Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

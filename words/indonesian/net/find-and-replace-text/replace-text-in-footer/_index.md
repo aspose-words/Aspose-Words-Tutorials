@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Teks Di Footer
 
 ## Perkenalan
@@ -114,14 +108,3 @@ Ya, Aspose.Words mendukung penggunaan ekspresi reguler untuk operasi pencarian d
 
 ### Bagaimana cara menangani beberapa footer dalam satu dokumen?
 Jika dokumen Anda memiliki beberapa bagian dengan footer yang berbeda, ulangi setiap bagian dan terapkan penggantian teks untuk setiap footer satu per satu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

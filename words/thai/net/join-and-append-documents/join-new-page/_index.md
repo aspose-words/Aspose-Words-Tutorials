@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าร่วมหน้าใหม่
 
 ## การแนะนำ
@@ -103,14 +97,3 @@ Aspose.Words รองรับการผนวกเอกสารด้ว�
 
 ### ฉันสามารถทำให้การผนวกเอกสารเป็นอัตโนมัติในกระบวนการแบตช์โดยใช้ Aspose.Words ได้หรือไม่
 Aspose.Words สำหรับ .NET ช่วยให้คุณสามารถจัดการงานผนวกเอกสารแบบอัตโนมัติในกระบวนการแบบแบตช์ ช่วยเพิ่มประสิทธิภาพในการจัดการเอกสาร
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

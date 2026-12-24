@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट में डेटा लेबल के लिए डिफ़ॉल्ट विकल्प सेट करें
 
 ## परिचय
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## चरण 1: नया दस्तावेज़ बनाएँ
-
 
 यात्रा एक नया दस्तावेज़ बनाने और एक आरंभीकरण से शुरू होती है `DocumentBuilder`. द `DocumentBuilder` क्लास दस्तावेज़ सामग्री को आसानी से हेरफेर करने के लिए विधियों का एक सेट प्रदान करता है।
 
@@ -150,16 +143,3 @@ doc.Save(dataDir + "WorkingWithCharts.DefaultOptionsForDataLabels.docx");
 
 ### मैं Aspose.Words के लिए लाइसेंस कैसे खरीद सकता हूं?
 आप यहां से लाइसेंस खरीद सकते हैं [एस्पोज स्टोर](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

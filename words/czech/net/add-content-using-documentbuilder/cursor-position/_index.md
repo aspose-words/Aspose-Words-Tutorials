@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pozice kurzoru v dokumentu Word
 
 ## Zavedení
@@ -145,15 +139,3 @@ Ano, Aspose.Words je plně kompatibilní s .NET Core, což vám umožňuje vytv�
 ### Kde najdu dokumentaci k Aspose.Words?
 
 Komplexní dokumentaci k Aspose.Words pro .NET naleznete zde. [zde](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

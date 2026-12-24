@@ -40,10 +40,6 @@ title: 在 Java 中將 Word 匯出為 Markdown – 將文件儲存為 Markdown
 url: /zh-hant/java/document-conversion-and-export/export-word-to-markdown-in-java-save-document-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 Word 匯出為 Markdown – 儲存文件為 Markdown
 
 有沒有需要 **export Word to markdown** 卻不確定如何保持圖片整潔？你並不是唯一遇到這個問題的人。在許多專案——靜態網站生成器、文件管道或快速閱讀原型——從 *.docx* 獲得乾淨的 *.md* 檔案真的是省時利器。  
@@ -268,8 +264,3 @@ public class WordToMarkdown {
 - [如何使用 Aspose.Words for Java 匯出 Markdown](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [將 docx 轉換為 markdown – 使用 Aspose.Words 匯出數學方程式為 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [嵌入圖片至 markdown – 完整的 Word 文件轉換指南](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

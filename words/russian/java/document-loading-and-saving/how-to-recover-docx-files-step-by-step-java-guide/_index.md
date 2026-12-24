@@ -24,10 +24,6 @@ title: Как восстановить файлы DOCX – пошаговое �
 url: /ru/java/document-loading-and-saving/how-to-recover-docx-files-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как восстановить файлы DOCX – Полное руководство на Java
 
 Когда‑нибудь задавались вопросом, **как восстановить docx** файлы, которые отказываются открываться? Возможно, ваш коллега отправил документ Word, который выглядит нормально в проводнике, но сразу же приводит к сбою Word. Это раздражающая ситуация, особенно когда содержимое критически важно по времени. Хорошие новости? С Aspose.Words for Java вы можете **установить режим восстановления**, **починить повреждённый файл Word** и **сохранить восстановленный документ** без усилий.
@@ -186,8 +182,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".docx"))) {
 *Счастливого кодинга, и пусть все ваши DOCX‑файлы остаются здоровыми!* 
 
 ![как восстановить docx](/images/how-to-recover-docx.png "Иллюстрация того, как восстановить docx с помощью Aspose.Words")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

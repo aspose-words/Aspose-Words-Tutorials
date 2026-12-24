@@ -57,10 +57,6 @@ title: Πώς να καθορίσετε την κωδικοποίηση κατά
 url: /el/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να καθορίσετε την κωδικοποίηση κατά τη φόρτωση ενός εγγράφου με το Aspose.Words for Java
 
 Αν χρειάζεστε **πώς να καθορίσετε την κωδικοποίηση** για ένα αρχείο προέλευσης σε Java, αυτό το tutorial σας δείχνει τα ακριβή βήματα. Είτε το έγγραφο χρησιμοποιεί Big5, UTF‑8 ή κάποιο άλλο σύνολο χαρακτήρων, μπορείτε να ελέγξετε τη διαδικασία ανάγνωσης με το `LoadOptions`. Στο τέλος του οδηγού θα καταλάβετε γιατί η κωδικοποίηση χαρακτήρων είναι σημαντική, πώς να εφαρμόσετε τη μέθοδο `setEncoding` και πώς να επαληθεύσετε ότι το έγγραφο φορτώνεται σωστά.
@@ -273,8 +269,3 @@ Text from stream:
 - [Πώς να μετατρέψετε κείμενο RTF με κωδικοποίηση UTF-8 σε Java χρησιμοποιώντας το Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Πώς να ορίσετε επιλογές στο Aspose.Words for Java – πλήρης οδηγός](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Ανάκτηση κατεστραμμένου εγγράφου DOCX Word χρησιμοποιώντας Aspose.Words LoadOptions – Οδηγός Java](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

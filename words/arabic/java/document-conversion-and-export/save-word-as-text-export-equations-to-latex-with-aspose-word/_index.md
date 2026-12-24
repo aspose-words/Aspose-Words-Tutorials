@@ -22,10 +22,6 @@ title: حفظ ملف Word كنص – تصدير المعادلات إلى LaTeX 
 url: /ar/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستند Word كنص – تصدير المعادلات إلى LaTeX باستخدام Aspose.Words
 
 هل تحتاج إلى **حفظ Word كنص** مع الحفاظ على تلك المعادلات الرياضية المزعجة؟ لست وحدك. في العديد من سير عمل العلوم يكون المخرَج النهائي ملف نصي عادي لا يزال يحتوي على معادلات جاهزة لـ LaTeX. لحسن الحظ، تجعل Aspose.Words for Java هذا الأمر سهلًا—فقط اضبط الخيارات الصحيحة ودع المكتبة تقوم بالعمل الشاق.
@@ -152,8 +148,3 @@ Document largeDoc = new Document("big.docx", loadOpts);
 بعد ذلك، قد ترغب في استكشاف **export word equations latex** لصيغ أخرى مثل HTML أو Markdown، أو تجربة وضع `OMathXml` لمعالجة المعادلات المخصصة. في كلتا الحالتين، لديك الآن أساس موثوق لتحويل مستندات Word الغنية إلى ملفات نصية خفيفة جاهزة لـ LaTeX.
 
 هل لديك أسئلة أو صادفت معادلة غريبة لا تريد التحويل؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

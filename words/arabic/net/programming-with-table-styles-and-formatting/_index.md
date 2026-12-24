@@ -7,12 +7,6 @@
 "weight": 1580
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام أنماط الجدول والتنسيق
 
 تُعدّ دروس Aspose.Words لـ .NET حول معالجة النصوص باستخدام أنماط الجداول والتنسيق موردًا قيّمًا للمطورين الذين يرغبون في التعامل مع الجداول وتنسيقها بفعالية في مستندات Word. تُغطي هذه الدروس المفاهيم الأساسية لأنماط الجداول، مثل إنشاء وتعديل وحذف أنماط الجداول. كما تشرح كيفية تطبيق أنماط مُحددة مسبقًا ومخصصة على الجداول، بالإضافة إلى تنسيق الخلايا والحدود وعناصر الجدول الأخرى.
@@ -40,14 +34,3 @@
 | [تعريف التنسيق الشرطي](./define-conditional-formatting/) | تعرّف على كيفية تعريف التنسيق الشرطي في مستندات Word باستخدام Aspose.Words لـ .NET. حسّن مظهر مستندك ووضوح قراءته مع دليلنا. |
 | [تعيين تنسيق خلايا الجدول](./set-table-cell-formatting/) حسّن مستندات Word لديك بتنسيق احترافي لخلايا الجداول باستخدام Aspose.Words لـ .NET. هذا الدليل المفصل يُبسّط العملية لك.
 | [تعيين تنسيق صف الجدول](./set-table-row-formatting/) تعرّف على كيفية ضبط تنسيق صفوف الجدول في مستندات Word باستخدام Aspose.Words لـ .NET من خلال دليلنا. مثالي لإنشاء مستندات بتنسيق جيد واحترافي.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

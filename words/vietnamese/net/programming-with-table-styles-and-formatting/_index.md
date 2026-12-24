@@ -7,12 +7,6 @@
 "weight": 1580
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý văn bản với kiểu bảng và định dạng
 
 Hướng dẫn Aspose.Words for .NET về Xử lý Words với Kiểu bảng và Định dạng cung cấp một nguồn tài nguyên có giá trị cho các nhà phát triển muốn thao tác và định dạng bảng hiệu quả trong tài liệu Word của họ. Các hướng dẫn bao gồm các khái niệm cơ bản về kiểu bảng, chẳng hạn như tạo, sửa đổi và xóa kiểu bảng. Chúng cũng giải thích cách áp dụng các kiểu được xác định trước và tùy chỉnh cho bảng, cũng như cách định dạng ô, đường viền và các thành phần bảng khác.
@@ -40,14 +34,3 @@ Các hướng dẫn này sẽ giúp các nhà phát triển nắm vững các k�
 | [Định nghĩa định dạng có điều kiện](./define-conditional-formatting/) | Tìm hiểu cách xác định định dạng có điều kiện trong tài liệu Word bằng Aspose.Words cho .NET. Tăng cường sức hấp dẫn trực quan và khả năng đọc của tài liệu của bạn bằng hướng dẫn của chúng tôi. |
 | [Thiết lập định dạng ô bảng](./set-table-cell-formatting/) | Cải thiện tài liệu Word của bạn bằng cách định dạng ô bảng chuyên nghiệp bằng Aspose.Words cho .NET. Hướng dẫn từng bước này giúp đơn giản hóa quy trình cho bạn. |
 | [Thiết lập định dạng hàng bảng](./set-table-row-formatting/) | Tìm hiểu cách thiết lập định dạng hàng bảng trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn của chúng tôi. Hoàn hảo để tạo tài liệu được định dạng tốt và chuyên nghiệp. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

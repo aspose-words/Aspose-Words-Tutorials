@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odtsaveoptions ile Kelime İşleme
 
 Aspose.Words for .NET eğitimleri, geliştirme projelerinizde yazılımın özelliklerini nasıl kullanacağınızı ve tam olarak kullanacağınızı öğrenmek için değerli bir kaynaktır. "OdtSaveOptions ile Word İşleme" eğitimi, Word belgelerini ODT (Açık Belge Metni) biçimine kaydetmek ve dönüştürmek için OdtSaveOptions sınıfını kullanma konusunda sizi adım adım yönlendirir. Görüntü sıkıştırma, yazı tipi yönetimi, metin biçimlendirme seçenekleri ve daha fazlası gibi çeşitli yedekleme seçeneklerini nasıl belirleyeceğinizi öğreneceksiniz.
@@ -25,14 +19,3 @@ Belgeleri dönüştürmeniz, içerikleri düzenlemeniz, biçimlendirmeyi yönetm
 | Başlık | Açıklama |
 | --- | --- |
 | [Ölçü Birimi](./measure-unit/) | ODT dönüştürme sırasında belge biçimlendirmesini korumak için Aspose.Words for .NET'te ölçüm birimi özelliğinin nasıl yapılandırılacağını öğrenin. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

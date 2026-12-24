@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yapılandırılmış Belge Etiket Aralığı Başlat Xml Eşlemesi
 
 ## giriiş
@@ -128,14 +122,3 @@ Kesinlikle! Karmaşık XML yapılarını, XML parçası içindeki istenen öğel
 
 ### Bir belgeden XML parçasını nasıl kaldırabilirim?
 Bir XML parçasını, çağırarak kaldırabilirsiniz. `Remove` yöntem üzerinde `CustomXmlParts` koleksiyon, geçiş `xmlPartId` Kaldırmak istediğiniz XML parçasının.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Docx to pdf java – конвертировать DOCX в PDF с помо
 url: /ru/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx to pdf java – конвертация DOCX в PDF с Aspose.Words
 
 Если вам нужен **docx to pdf java** быстро и надёжно, вы попали по адресу. Во многих корпоративных конвейерах Java‑приложения должны генерировать PDF‑версии Word‑документов, содержащих плавающие изображения, текстовые блоки или сложные макеты. Это руководство проведёт вас через полностью готовый пример, использующий Aspose.Words for Java для выполнения конвертации, объяснит, почему важна каждая настройка, и покажет, как работать с лицензированием и типичными подводными камнями.
@@ -298,11 +294,3 @@ Aspose.Words for Java поддерживает Java 8‑21, с полной с
 - [Как конвертировать DOCX в PNG на Java – Aspose.Words](/words/java/document-converting/converting-documents-images/)
 - [Aspose.Words Java: Руководства по изображениям и фигурам | Освойте свои документы](/words/java/images-shapes/)
 - [Оптимизация загрузки PDF в Java с помощью Aspose.Words: пропуск изображений для повышения производительности](/words/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

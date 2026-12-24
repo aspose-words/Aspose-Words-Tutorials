@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binden Sie SDT an einen benutzerdefinierten XML-Teil
 
 ## Einführung
@@ -119,14 +113,3 @@ Ja, Sie können SDTs an XML-Attribute binden, indem Sie den entsprechenden XPath
 
 ### Wo finde ich weitere Dokumentation zu Aspose.Words für .NET?
 Eine umfassende Dokumentation zu Aspose.Words für .NET finden Sie unter [Aspose.Words-Dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

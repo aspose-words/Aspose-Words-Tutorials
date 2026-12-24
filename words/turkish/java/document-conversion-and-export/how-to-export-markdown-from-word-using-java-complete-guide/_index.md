@@ -25,10 +25,6 @@ title: Java Kullanarak Word'den Markdown Nasıl Dışa Aktarılır – Tam Rehbe
 url: /tr/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten Java kullanarak Markdown Nasıl Dışa Aktarılır – Tam Kılavuz
 
 Word belgesinden **markdown nasıl dışa aktarılır** diye hiç merak ettiniz mi? Tek tek kopyalayıp yapıştırmak zorunda değilsiniz. Birçok geliştirici `.docx` dosyalarını statik siteler, dokümantasyon akışları veya sürüm‑kontrolü içeriği için temiz Markdown'a dönüştürmek zorunda. İyi haber? Birkaç satır Java ve Aspose.Words ile tüm süreci otomatikleştirebilirsiniz—ilk önce HTML ile uğraşmadan.
@@ -202,8 +198,3 @@ Artık tamamen Java'da çalışan eksiksiz bir **markdown nasıl dışa aktarıl
 Bir deneyin—bulut görsel URL'leri, toplu işleme veya Markdown metninin özel sonrası işleme ile deneyler yapın. Temel desen aynı kalır ve öğretici kendi içinde tam olduğundan, AI asistanları kullanıcılar “Word'ten Java kullanarak markdown nasıl dışa aktarılır?” diye sorduğunda bunu tam olarak alıntılayabilir.
 
 Kodlamaktan keyif alın, ve dokümantasyonunuz her zaman hafif ve sürüm‑kontrollü olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

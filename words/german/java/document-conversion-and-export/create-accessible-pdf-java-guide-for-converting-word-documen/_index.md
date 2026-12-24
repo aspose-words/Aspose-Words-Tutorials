@@ -25,10 +25,6 @@ title: Barrierefreies PDF erstellen – Java-Anleitung zum Konvertieren von Word
 url: /de/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barrierefreies PDF erstellen – Java‑Leitfaden zum Konvertieren von Word‑Dokumenten
 
 Haben Sie jemals **ein barrierefreies PDF** aus einer Word‑Datei erstellen müssen, waren sich aber nicht sicher, wie Sie die PDF/UA‑Konformität gewährleisten können? Sie sind nicht allein. Viele Entwickler kämpfen mit dem Problem „Word in PDF konvertieren“, insbesondere wenn Barrierefreiheit eine Anforderung für Regierungsaufträge oder inklusive Design‑Standards ist.
@@ -198,8 +194,3 @@ A: Bibliotheken wie **iText 7** oder **PDFBox** unterstützen ebenfalls PDF/UA
 A: Ja. Verwenden Sie `PdfSaveOptions.setEmbedStandardWindowsFonts(true)` und registrieren Sie die Schriftart mit `FontSettings`.
 
 Das war’s! Sie haben jetzt eine zuverlässige, produktionsreife Methode, um mit Java **barrierefreie PDF**‑Dateien aus Word‑Dokumenten zu **erstellen**. Wenn Sie auf Eigenheiten stoßen oder Ideen für Erweiterungen haben, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

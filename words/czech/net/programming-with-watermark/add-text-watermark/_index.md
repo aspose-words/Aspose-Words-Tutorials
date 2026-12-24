@@ -70,23 +70,11 @@ og_description: Podívejte se, jak automaticky aplikovat červený diagonální 
 og_image_alt: Průvodce ukazující, jak přidat červený diagonální textový vodoznak do dokumentů Word pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte červený diagonální textový vodoznak do dokumentů Word pomocí Aspose.Words pro .NET
 Tento tutoriál ukazuje, jak automaticky vložit červený diagonální textový vodoznak do každého dokumentu Word vytvořeného během hromadného generování reportů. Pomocí tříd Document a DocumentBuilder z Aspose.Words pro .NET se vodoznak aplikuje programově při vytváření souborů, což zajišťuje, že každý dokument nese stejné značení nebo upozornění na důvěrnost bez ručního zásahu.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: Ukázka vytvoří novou instanci **Document**, ale můžete otevřít libovol
 
 **Q: Jak mohu použít vlastní RGB barvu pro vodoznak místo předdefinované **Color.Red**?**  
 A: Přiřaďte vlastní barvu pomocí **Color.FromArgb(red, green, blue)** k vlastnosti **Color** v **TextWatermarkOptions**, např. `Color = Color.FromArgb(128, 0, 128)` pro fialovou.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

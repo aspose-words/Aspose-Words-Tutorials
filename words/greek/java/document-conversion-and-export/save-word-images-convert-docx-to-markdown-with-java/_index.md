@@ -25,10 +25,6 @@ title: Αποθήκευση εικόνων Word – Μετατροπή DOCX σε
 url: /el/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εικόνων Word – Μετατροπή DOCX σε Markdown με Java
 
 Χρειάζεστε **αποθήκευση εικόνων Word** όταν μετατρέπετε ένα αρχείο DOCX σε Markdown; Δεν είστε ο μόνος που αντιμετωπίζει αυτό το πρόβλημα. Πολλοί προγραμματιστές ρωτούν, *«Πώς μπορώ να εξάγω εικόνες από το Word και να έχω ταυτόχρονα ένα καθαρό αρχείο markdown;»* Σε αυτόν τον οδηγό θα σας καθοδηγήσουμε βήμα‑βήμα στη διαδικασία—φόρτωση ενός DOCX, ρύθμιση του Aspose.Words ώστε κάθε εικόνα να τοποθετείται σε φάκελο `assets/`, και τέλος δημιουργία ενός αρχείου markdown που αναφέρει αυτές τις εικόνες. Στο τέλος θα μπορείτε να **μετατρέψετε docx σε markdown**, **εξάγετε εικόνες docx**, και **δημιουργήσετε markdown από docx** με λίγες μόνο γραμμές Java.
@@ -228,8 +224,3 @@ public class MarkdownResourceDemo {
 ## Συμπέρασμα
 
 Τώρα ξέρετε **πώς να αποθηκεύσετε εικόνες Word** ενώ **μετατρέπετε docx σε markdown** χρησιμοποιώντας το Aspose.Words για Java. Τα βασικά βήματα είναι η φόρτωση του εγγράφου, η διαμόρφωση ενός `Markdown
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

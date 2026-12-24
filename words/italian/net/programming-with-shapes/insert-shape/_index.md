@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci forma
 
 ## Introduzione
@@ -127,14 +121,3 @@ Utilizzare il `RelativeHorizontalPosition` E `RelativeVerticalPosition` propriet
 
 ### Posso raggruppare più forme insieme?
 Sì, Aspose.Words per .NET consente di raggruppare le forme utilizzando `GroupShape` classe.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

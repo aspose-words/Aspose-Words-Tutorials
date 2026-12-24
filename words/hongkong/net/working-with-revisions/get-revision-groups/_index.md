@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得修訂組
 
 ## 介紹
@@ -110,14 +104,3 @@ Aspose.Words for .NET 提供接受或拒絕修訂、比較文件等功能。檢�
 ### 如何購買 Aspose.Words for .NET？
 
 您可以購買 Aspose.Words for .NET [這裡](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

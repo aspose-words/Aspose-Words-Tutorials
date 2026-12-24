@@ -20,10 +20,6 @@ title: docx を pdf に変換 – アクセシブルな PDF の完全ガイド
 url: /ja/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を pdf に変換 – アクセシブル PDF の完全ガイド
 
 本当にアクセシブルな出力を提供する API がどれか分からずに、**docx を pdf に変換**したくなったことはありませんか？ あなただけではありません。多くのエンタープライズプロジェクトでは、PDF が PDF/UA の検証に合格しなければならず、合格しないとアクセシビリティ監査に失敗します。  
@@ -183,8 +179,3 @@ PDF is UA‑compliant ✅
 次のステップに進む準備はできましたか？ **docx を pdf にエクスポート** しながら透かしを追加したり、複数の Word ファイルを単一のアクセシブル PDF に結合する Aspose.Words API を探求したりしてみてください。可能性は無限で、ここで築いた基盤があれば、あらゆる PDF 生成の課題に対応できます。  
 
 コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

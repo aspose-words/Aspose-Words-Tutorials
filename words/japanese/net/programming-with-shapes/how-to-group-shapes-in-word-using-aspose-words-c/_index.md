@@ -54,10 +54,6 @@ title: Aspose.Words C# を使用して Word で図形をグループ化する方
 url: /ja/net/programming-with-shapes/how-to-group-shapes-in-word-using-aspose-words-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words C# を使用した Word での図形のグループ化方法
 
 レポートやチラシ、あるいは自動生成ドキュメントで **Word の図形をグループ化する方法** が必要な場合、本ガイドはすぐに実行できるソリューションを提供します。Aspose.Words C# API を使用すれば、矩形、楕円、またはカスタム描画を任意の組み合わせで作成し、単一のグループ図形にまとめて、1 つのユニットとして扱うことができます。
@@ -270,8 +266,3 @@ Happy coding, and feel free to experiment with different shapes, colors, and gro
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Group Shapes in Word with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

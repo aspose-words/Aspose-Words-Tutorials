@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Bahasa Rusia Sebagai Bahasa Pengeditan Default
 
 ## Perkenalan
@@ -122,15 +116,3 @@ Ya, Anda dapat mengatur bahasa apa pun yang didukung oleh Aspose.Words dengan me
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Words untuk .NET?
 
 Anda bisa mendapatkan dukungan dari [Dukungan Aspose](https://forum.aspose.com/c/words/8) forum, tempat Anda dapat mengajukan pertanyaan dan mendapatkan bantuan dari komunitas dan pengembang Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

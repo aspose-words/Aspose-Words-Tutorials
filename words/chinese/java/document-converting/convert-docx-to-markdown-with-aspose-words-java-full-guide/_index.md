@@ -49,10 +49,6 @@ title: 使用 Aspose.Words Java 将 docx 转换为 markdown – 完整指南
 url: /zh/java/document-converting/convert-docx-to-markdown-with-aspose-words-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 markdown 使用 Aspose.Words Java – 完整指南
 
 是否曾经需要**将 docx 转换为 markdown**，却卡在了图片应该存放在哪里的难题上？你并不是唯一遇到这种情况的人。在许多项目中——静态站点生成器、文档流水线或简单的笔记应用——从 Word 文档中获取干净的 Markdown 文件是日常的痛点。
@@ -259,7 +255,6 @@ java -cp ".:path/to/aspose-words-24.9.jar" MarkdownResourceCallback
 
 有什么新思路想分享——比如将 SVG 内联或在运行时压缩图片？在下方留言，我很乐意听到你们的创新用法。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均附完整可运行的代码示例和逐步解释。
@@ -267,8 +262,3 @@ java -cp ".:path/to/aspose-words-24.9.jar" MarkdownResourceCallback
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Convert HTML to DOCX with Aspose.Words for Java](/words/english/java/document-converting/converting-html-documents/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

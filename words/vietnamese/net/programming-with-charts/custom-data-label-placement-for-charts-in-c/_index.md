@@ -37,10 +37,6 @@ title: Định vị nhãn dữ liệu tùy chỉnh cho biểu đồ trong C#
 url: /vi/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt vị trí nhãn dữ liệu tùy chỉnh cho biểu đồ trong C#
 
 **Custom Data‑Label Placement for Charts** cho phép bạn kiểm soát chính xác vị trí của mỗi nhãn trên biểu đồ trong tài liệu Word. Trong hướng dẫn này, bạn sẽ học cách căn giữa tất cả các nhãn dữ liệu trên mỗi phần bằng C# và API biểu đồ của Aspose.Words.
@@ -218,8 +214,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναθεώρηση σχήματος
 
 ## Εισαγωγή
@@ -135,14 +129,3 @@ shapes = doc.GetChildNodes(NodeType.Shape, true).Cast<Shape>().ToList();
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Words για .NET με άλλες γλώσσες .NET εκτός από C#;
 Απολύτως! Το Aspose.Words για .NET μπορεί να χρησιμοποιηθεί με οποιαδήποτε γλώσσα προγραμματισμού .NET, συμπεριλαμβανομένων των VB.NET και F#.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

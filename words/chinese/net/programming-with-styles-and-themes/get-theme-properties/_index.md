@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中获取文档主题属性
 
 ## 介绍
@@ -121,14 +115,3 @@ Aspose.Words for .NET 是一个功能强大的库，用于在 .NET 应用程序�
 ### 在哪里可以获得 Aspose.Words for .NET 的支持？
 
 如需支持，您可以访问 [Aspose 支持论坛](https://forum.aspose.com/c/words/8) 您可以在这里提出问题并找到常见问题的解决方案。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

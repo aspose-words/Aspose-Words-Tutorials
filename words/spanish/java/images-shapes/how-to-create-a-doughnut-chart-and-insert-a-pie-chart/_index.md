@@ -34,10 +34,6 @@ title: Cómo crear un gráfico de rosquilla e insertar un gráfico circular
 url: /es/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un doughnut chart e insertar un pie chart
 
 Si necesitas **create doughnut chart** en Java, este tutorial te guiará paso a paso. También mostraremos cómo **insert pie chart** usando la misma builder API, para que puedas cambiar entre estilos visuales sin esfuerzo. Al final de la guía tendrás un programa completo y ejecutable que produce ambos tipos de gráficos y demuestra personalizaciones comunes.
@@ -193,8 +189,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear un doughnut chart en un documento Word con Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Guardar documento Word después de editar doughnut chart en Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Insertar Pie Chart en Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

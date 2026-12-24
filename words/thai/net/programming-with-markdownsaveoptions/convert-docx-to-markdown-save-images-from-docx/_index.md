@@ -48,10 +48,6 @@ title: แปลง docx เป็น markdown และบันทึกรู
 url: /th/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-save-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น markdown และบันทึกรูปภาพจาก docx
 
 เคยสงสัยไหมว่า **convert docx to markdown** อย่างไรโดยไม่สูญเสียรูปภาพที่ฝังอยู่ในไฟล์ Word ของคุณ? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องการเวอร์ชัน Markdown ที่สะอาดของรายงานพร้อมกับคงไว้ทุกแผนภาพ โลโก้ หรือภาพหน้าจอให้ครบถ้วน
@@ -214,8 +210,3 @@ Happy coding, and may your documentation always stay both beautiful **and** mach
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [บันทึกรูปภาพ Word – แปลง Word เป็น Markdown ด้วย Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

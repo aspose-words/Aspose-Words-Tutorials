@@ -55,10 +55,6 @@ title: Nhúng hình ảnh dưới dạng Base64 khi chuyển DOCX sang Markdown
 url: /vi/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng Hình Ảnh Dưới Dạng Base64 Khi Chuyển DOCX Sang Markdown
 
 Bạn đã bao giờ tự hỏi làm thế nào để **nhúng hình ảnh dưới dạng base64** khi **chuyển docx sang markdown**? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi làm sao giữ hình ảnh trong dòng mà không phải quản lý các tệp riêng biệt. Tin tốt là Aspose.Words for Java làm cho việc này trở nên dễ dàng: bạn có thể chuyển tài liệu Word sang Markdown và tự động nhúng mọi hình ảnh dưới dạng chuỗi Base64.
@@ -205,8 +201,3 @@ Chúc bạn lập trình vui vẻ và tận hưởng các tệp Markdown tự ch
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Images from Word – Aspose.Words for Java Guide](/words/english/java/document-loading-and-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

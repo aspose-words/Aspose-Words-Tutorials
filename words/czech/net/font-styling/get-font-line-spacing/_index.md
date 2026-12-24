@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte řádkování písma v dokumentu Word
 Aspose.Words pro .NET zjednodušuje vytváření a manipulaci s dokumenty Word. Tento příklad ukazuje, jak inicializovat dokument Word, nastavit vlastní písmo a načíst řádkování konkrétního písma. Ať už automatizujete generování dokumentů nebo analyzujete textové styly, tato příručka poskytuje jasné pokyny a praktické úryvky kódu pro efektivní dosažení vašich cílů. Aspose.Words pro .NET je výkonná knihovna pro vývojáře pracující s dokumenty Word v jazyce C# nebo VB.NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 Chcete-li použít tento příklad, postupujte takto:  
 1. Stáhněte a nainstalujte Aspose.Words pro .NET  
@@ -45,12 +33,3 @@ Chcete-li použít tento příklad, postupujte takto:
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

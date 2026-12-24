@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java'da Ustalaşma: Özel Yakınlaştırma ve Görüntüleme Seçeneklerine Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -243,13 +236,3 @@ Belgenizin sayfalar arasında nasıl yapılandırıldığını görmek için say
 
 ## Çözüm
 Bu kılavuzda, yakınlaştırma faktörlerini özelleştirmek, farklı yakınlaştırma türleri ayarlamak ve arka plan şekilleri ve sayfa sınırları gibi görsel öğeleri yönetmek için Aspose.Words for Java'yı nasıl kullanacağınızı öğrendiniz. Bu özellikler, belgelerinizin sunumunu programatik olarak geliştirmenize olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

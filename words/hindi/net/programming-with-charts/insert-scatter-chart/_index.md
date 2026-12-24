@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट में स्कैटर चार्ट डालें
 
 ## परिचय
@@ -94,14 +88,3 @@ Aspose.Words माइक्रोसॉफ्ट वर्ड के विभ�
 
 ### मुझे Aspose.Words के लिए और सहायता या समर्थन कहां मिल सकता है?
 अधिक सहायता के लिए कृपया यहां जाएं [Aspose.Words समर्थन मंच](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

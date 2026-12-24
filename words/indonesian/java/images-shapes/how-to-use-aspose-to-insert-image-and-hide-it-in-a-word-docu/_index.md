@@ -56,10 +56,6 @@ title: Cara menggunakan Aspose untuk menyisipkan gambar dan menyembunyikannya da
 url: /id/java/images-shapes/how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan Aspose untuk menyisipkan gambar dan menyembunyikannya dalam dokumen Word
 
 Jika Anda perlu **aspose insert image** ke dalam file Word sambil menjaga gambar tetap tidak terlihat, panduan ini menunjukkan secara tepat caranya. Anda akan melihat contoh lengkap Java yang menyisipkan gambar, menandainya sebagai tersembunyi, dan menyimpan dokumen tanpa memengaruhi tata letak.  
@@ -215,8 +211,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menyisipkan gambar ke dalam docx dan menyembunyikan gambar di Word dengan Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 - [Buat dokumen Word dengan gambar tersembunyi di Java menggunakan Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
 - [Sembunyikan gambar di Word – panduan Java langkah demi langkah dengan Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

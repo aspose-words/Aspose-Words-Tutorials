@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 连接和附加文档的高级技术
-
 
 ## 介绍
 
@@ -125,14 +118,3 @@ pip install aspose-words
 ### 在哪里可以找到有关 Aspose.Words for Python 的更多信息？
 
 有关更多详细信息、文档和示例，请访问 [Aspose.Words for Python API 参考](https://reference.aspose.com/words/python-net/) 页。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

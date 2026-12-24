@@ -34,10 +34,6 @@ title: Wie man ein leeres Word‑Dokument mit gruppierten Formen erstellt
 url: /de/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein leeres Word-Dokument mit gruppierten Formen erstellt
 
 Wenn Sie ein **leeres Word-Dokument** erstellen müssen, das benutzerdefinierte Grafiken enthält, zeigt Ihnen diese Anleitung genau, wie das geht. Sie lernen, **ein Rechteck einfügen**, **mehrere Formen gruppieren** und **Formen zur Gruppe hinzufügen** mit Aspose.Words für .NET.
@@ -213,8 +209,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

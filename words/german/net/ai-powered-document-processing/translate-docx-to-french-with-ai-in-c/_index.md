@@ -36,10 +36,6 @@ title: DOCX mit KI in C# ins Französische übersetzen
 url: /de/net/ai-powered-document-processing/translate-docx-to-french-with-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX ins Französische mit KI in C# übersetzen
 
 Wenn Sie **DOCX ins Französische** schnell übersetzen müssen, zeigt Ihnen diese Anleitung eine komplette C#‑Lösung, die KI‑basierte Dokumentübersetzung nutzt. Sie sehen, wie Sie die Zielsprache festlegen, ein Word‑Dokument übersetzen und sogar Dokumente stapelweise übersetzen, ohne Ihre IDE zu verlassen.
@@ -207,17 +203,10 @@ Als Nächstes können Sie weitere Zielsprachen testen, indem Sie `TargetLanguage
 
 Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Using Themes and Styles in Word Document](/words/english/net/programming-with-styles-and-themes/)
 - [Set Theme Properties in Word Document](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

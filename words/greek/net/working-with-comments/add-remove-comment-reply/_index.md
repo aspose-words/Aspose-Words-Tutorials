@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Αφαίρεση σχολίου Απάντηση
 
 ## Εισαγωγή
@@ -102,14 +96,3 @@ doc.Save(dataDir + "WorkingWithComments.AddRemoveCommentReply.docx");
 ### Υποστηρίζει το Aspose.Words για .NET άλλες λειτουργίες που σχετίζονται με σχόλια;
 
 Ναι, το Aspose.Words για .NET παρέχει εκτεταμένη υποστήριξη για διάφορες λειτουργίες που σχετίζονται με σχόλια, όπως η προσθήκη νέων σχολίων, ο ορισμός ιδιοτήτων σχολίων και πολλά άλλα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

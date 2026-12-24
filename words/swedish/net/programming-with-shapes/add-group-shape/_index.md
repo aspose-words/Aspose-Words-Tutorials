@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till gruppform
 
 ## Introduktion
@@ -143,14 +137,3 @@ Ja, du kan lägga till text i former med hjälp av `AppendChild` metod för att 
 
 ### Är det möjligt att gruppera former dynamiskt baserat på användarinmatning?
 Ja, du kan dynamiskt skapa och gruppera former baserat på användarinmatning genom att justera egenskaper och metoder därefter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

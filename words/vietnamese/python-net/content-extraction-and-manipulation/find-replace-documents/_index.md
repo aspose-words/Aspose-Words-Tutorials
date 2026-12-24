@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kỹ thuật tìm và thay thế nâng cao trong tài liệu Word
-
 
 ## Giới thiệu về các kỹ thuật tìm và thay thế nâng cao trong tài liệu Word
 
@@ -127,14 +120,3 @@ Có, bạn có thể sử dụng ký tự đại diện và biểu thức chính
 ### Tôi có thể thay thế văn bản trong khi vẫn theo dõi những thay đổi đã thực hiện không?
 
 Có, bạn có thể theo dõi những thay đổi bằng cách sử dụng `revision` Tính năng của Aspose.Words. Cho phép bạn theo dõi mọi sửa đổi được thực hiện trên tài liệu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: Uložte docx jako txt – Kompletní průvodce exportem rovnic ve Wordu
 url: /cs/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložení docx jako txt – Kompletní průvodce exportem rovnic z Wordu
 
 Už jste se někdy zamýšleli, jak **uložit docx jako txt** a přitom zachovat ty otravné matematické vzorce? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují výstup v prostém textu, ale stále chtějí, aby byly rovnice vykresleny ve využitelném formátu.  
@@ -244,8 +240,3 @@ Máte otázky ohledně okrajových případů nebo potřebujete pomoc s integrac
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

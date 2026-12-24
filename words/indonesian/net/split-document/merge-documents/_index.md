@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gabungkan Dokumen Word
 
 ## Perkenalan
@@ -120,14 +114,3 @@ Anda bisa mendapatkan dukungan dengan mengunjungi [Forum dukungan Aspose](https:
 ### Bisakah saya menggabungkan format file lain dengan Aspose.Words untuk .NET?
 
 Ya, Aspose.Words mendukung penggabungan berbagai format file, termasuk DOCX, PDF, dan HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

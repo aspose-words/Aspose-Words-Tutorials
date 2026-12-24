@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 서식 있는 텍스트 상자 콘텐츠 컨트롤
 
 ## 소개
@@ -129,15 +123,3 @@ Aspose.Words는 서식 있는 텍스트 외에도 일반 텍스트, 날짜 선�
 
 ### Aspose.Words를 사용하여 기존 문서를 수정할 수 있나요?
 네, Aspose.Words를 사용하면 기존 Word 문서를 열고, 수정하고, 저장할 수 있으며 SDT를 추가하거나 업데이트할 수도 있습니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

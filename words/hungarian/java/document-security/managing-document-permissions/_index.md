@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumengedélyek kezelése
-
 
 ## Bevezetés
 
@@ -102,13 +95,3 @@ A dokumentumengedélyek kezelése kulcsfontosságú a dokumentumok titkosságán
 Most, hogy alaposan ismeri a dokumentumengedélyek kezelését az Aspose.Words for Java segítségével, itt az ideje, hogy ezt a tudást a gyakorlatban is alkalmazza. Fejlessze dokumentumkezelési folyamatait és védje adatait könnyedén.
 
 Ne feledd, a dokumentumbiztonság egy folyamatos folyamat, ezért maradj éber, és használd ki az Aspose.Words for Java által kínált hatékony funkciókat értékes dokumentumaid védelme érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

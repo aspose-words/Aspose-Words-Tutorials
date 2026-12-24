@@ -30,10 +30,6 @@ title: กำหนดค่า LoadOptions สำหรับคำเตือ
 url: /th/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดค่า LoadOptions สำหรับคำเตือน – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้อง **กำหนดค่า LoadOptions สำหรับคำเตือน** เมื่อเปิดไฟล์ Word ด้วย Aspose.Words for Java หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อฟอนต์ที่หายไปถูกแทนที่โดยเงียบ ๆ ทำให้ไฟล์ PDF สุดท้ายดูไม่ตรงกับแบรนด์ ข่าวดีคือ? ด้วยการเชื่อม **Java warning callback** เข้าไปใน `LoadOptions` ของคุณ คุณสามารถดักจับการแจ้งเตือนการแทนที่ฟอนต์ได้ทันทีเมื่อเกิดขึ้น
@@ -256,8 +252,3 @@ public class FontSubstitutionDemo {
 - [จับคำเตือนการแทนที่ฟอนต์ใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [วิธีตั้งค่า LoadOptions ใน Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [วิธีโหลดเอกสาร RTF พร้อมกำหนดค่า RTF Load Options ใน Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

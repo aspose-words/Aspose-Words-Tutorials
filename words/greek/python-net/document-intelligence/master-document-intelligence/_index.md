@@ -7,12 +7,7 @@ weight: 10
 url: /el/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτήστε την ευφυΐα εγγράφων
-
 
 ## Κατανόηση της ευφυΐας εγγράφων
 
@@ -308,10 +303,3 @@ else:
 
 ### Μπορούν να χρησιμοποιηθούν αλγόριθμοι μηχανικής μάθησης με το Aspose.Words για ταξινόμηση εγγράφων;
 Ναι, οι χρήστες μπορούν να χρησιμοποιήσουν αλγόριθμους μηχανικής εκμάθησης, όπως αυτούς που παρέχονται από το scikit-learn, σε συνδυασμό με το Aspose.Words για την ταξινόμηση εγγράφων με βάση το περιεχόμενό τους, βοηθώντας στην οργάνωση και την κατηγοριοποίηση μεγάλων αποθετηρίων εγγράφων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

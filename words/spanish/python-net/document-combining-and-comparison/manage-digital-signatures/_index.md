@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestión de firmas digitales y autenticidad
 
 ## Introducción a las firmas digitales
@@ -105,14 +99,3 @@ Aspose.Words admite certificados X.509, incluidos archivos PFX, que se utilizan 
 ### ¿Son legalmente válidas las firmas digitales?
 
 Sí, las firmas digitales son legalmente válidas en muchos países y a menudo se consideran equivalentes a las firmas manuscritas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 손상된 워드 문서 복구 – 완전한 Java 가이드
 url: /ko/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 워드 문서 복구 – 완전한 Java 가이드
 
 **손상된 워드 문서 복구**를 시도하면서 모든 내용을 다시 입력해야 할까 고민해 본 적 있나요? 당신만 그런 것이 아닙니다. 쓰기 작업이 중단되거나 하드디스크에 오류가 발생하거나 이메일 첨부파일이 손상될 때 *.docx* 파일이 깨질 수 있습니다. 좋은 소식은 파일을 버릴 필요가 없다는 것입니다. 이번 튜토리얼에서는 Aspose.Words for Java를 사용해 **손상된 docx** 파일을 **열고** **손상된 워드** 문서를 복구하는 실용적인 방법을 단계별로 살펴보겠습니다.
@@ -179,8 +175,3 @@ Microsoft Word에도 복구 모드가 있지만 스크립트화가 불가능합�
 ![Diagram showing the recovery flow for a broken Word document](/images/recover-broken-word-document.png "손상된 워드 문서 복구 흐름도")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

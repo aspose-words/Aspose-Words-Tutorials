@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Документ Word — Как удалить содержимое
 
 Удаление содержимого из документа пошагово поможет вам понять, как использовать библиотеку Aspose.Words для удаления определенного содержимого, например текста, изображений или таблиц, из документа Word. Вы узнаете, как использовать функции поиска и удаления Aspose.Words для упрощения процесса обработки документов и улучшения автоматизации ваших задач.
@@ -29,13 +23,3 @@
 | [Удалить нижние колонтитулы в документе Word](./remove-footers/) Узнайте, как удалить нижние колонтитулы из документов Word с помощью Aspose.Words для .NET с помощью этого подробного пошагового руководства. |
 | [Удалить оглавление в документе Word](./remove-table-of-contents/) | Узнайте, как удалить оглавление в документе Word с помощью Aspose.Words для .NET. |
 | [Как вызвать LLM в C# – Полное руководство с локальной моделью](./how-to-call-llm-in-c-complete-guide-with-local-model/) | Узнайте, как интегрировать локальную модель LLM в C# с полным пошаговым руководством и примерами кода. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

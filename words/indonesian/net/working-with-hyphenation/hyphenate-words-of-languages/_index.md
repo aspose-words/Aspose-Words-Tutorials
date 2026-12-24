@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kata-kata yang Dihubungkan dengan Bahasa
 
 ## Perkenalan
@@ -83,14 +77,3 @@ Ya, Aspose.Words untuk .NET mendukung .NET Framework dan .NET Core.
 
 ### Bagaimana cara menangani beberapa bahasa dalam satu dokumen?
 Anda dapat mendaftarkan beberapa kamus pemenggalan kata seperti ditunjukkan dalam contoh, dan Aspose.Words akan menanganinya sebagaimana mestinya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

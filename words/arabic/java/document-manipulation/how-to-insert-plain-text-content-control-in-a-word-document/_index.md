@@ -59,10 +59,6 @@ title: كيفية إدراج عنصر تحكم نص عادي في مستند Wor
 url: /ar/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج عنصر تحكم محتوى نص عادي في مستند Word باستخدام C#
 
 إذا كنت بحاجة إلى **إدراج عنصر تحكم محتوى نص عادي** في ملف Word، يوضح لك هذا الدرس بالضبط كيفية القيام بذلك باستخدام Aspose.Words for .NET. سواءً كنت تبني خدمة توليد مستندات أو تقوم بأتمتة إنشاء النماذج، فإن الخطوات أدناه تتيح لك إضافة منطقة قابلة لإعادة الاستخدام والتحرير يمكن للمستخدمين النهائيين ملؤها.
@@ -250,8 +246,3 @@ namespace InsertPlainTextContentControl
 - [كيفية إنشاء عنصر تحكم محتوى في C# باستخدام Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [إنشاء مستند Word جديد وإدراج عنصر تحكم محتوى في C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [إضافة محتوى باستخدام Document Builder في Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

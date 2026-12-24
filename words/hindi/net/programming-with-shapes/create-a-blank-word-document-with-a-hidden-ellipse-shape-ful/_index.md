@@ -54,10 +54,6 @@ title: छुपी हुई दीर्घवृत्त आकृति क
 url: /hi/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक खाली Word दस्तावेज़ बनाएं जिसमें छिपा हुआ एलिप्स आकार हो – पूर्ण C# गाइड
 
 क्या आपको कभी **खाली Word दस्तावेज़** बनाकर उसमें कोई आकार छिपाना पड़ा है? शायद आप ऐसा टेम्प्लेट बना रहे हैं जहाँ कुछ मार्कर बाद में दिखाए जाने तक अदृश्य रहने चाहिए। इस ट्यूटोरियल में हम ठीक‑ठीक **आकार को कैसे छिपाएँ**, **छिपा हुआ ऑब्जेक्ट कैसे बनाएँ**, और **एलिप्स आकार कैसे बनाएँ** Aspose.Words for .NET का उपयोग करके दिखाएंगे। अंत तक आपके पास एक तैयार‑चलाने‑योग्य C# स्निपेट होगा जो एक DOCX फ़ाइल उत्पन्न करता है जिसमें एक अदृश्य एलिप्स होता है।
@@ -225,8 +221,3 @@ class HiddenEllipseDemo
 
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह आकार बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words के साथ Word में आयताकार आकार बनाएं – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

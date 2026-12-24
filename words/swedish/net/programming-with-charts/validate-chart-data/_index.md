@@ -81,23 +81,11 @@ og_description: Steg‑för‑steg‑guide för att lägga till ett stapeldiagra
 og_image_alt: Guide som visar hur man validerar diagramserier och datapunkter i ett Word‑dokument med Aspose.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validera diagramserier och datapunkter i ett Word‑dokument med Aspose.Words för .NET
 I den här handledningen lär du dig hur du genererar ett Word‑dokument som innehåller ett stapeldiagram, programatiskt lägger till önskade dataserier och verifierar att diagrammet har det förväntade antalet serier och datapunkter innan du sparar. Detta säkerställer att dina genererade diagram är kompletta och korrekta.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -140,12 +128,3 @@ A: Ersätt den konstanta `requiredPointsPerSeries` med en per‑serie‑kontroll
 
 **Q: Om jag laddar ett dokument som redan innehåller ett diagram med förifyllda serier, måste jag fortfarande rensa dem?**  
 A: Endast om de befintliga serierna skulle få `chartObj.Series.Count` att överstiga det förväntade `requiredSeriesCount`; annars kan du behålla dem och justera `requiredSeriesCount` så att det matchar det faktiska antalet serier du avser att validera.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Umrissrahmen anwenden
 
 ## Einführung
@@ -138,14 +132,3 @@ Absolut! Sie können jede Farbe verwenden, die im `System.Drawing.Color` Klasse.
 
 ### Wie zentriere ich die Tabelle horizontal?  
 Der `table.Alignment = TableAlignment.Center;` Zeile im Code zentriert die Tabelle horizontal auf der Seite.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

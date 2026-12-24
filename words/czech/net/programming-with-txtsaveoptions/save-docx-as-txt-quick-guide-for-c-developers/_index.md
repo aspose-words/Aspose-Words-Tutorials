@@ -22,10 +22,6 @@ title: Uložte docx jako txt – Rychlý průvodce pro vývojáře C#
 url: /cs/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako txt – Kompletní C# tutoriál
 
 Ever needed to **save docx as txt** but weren’t sure how to keep your equations intact? You’re not alone. In many automation pipelines we have to **convert Word to txt** while preserving the math markup, and the usual copy‑paste trick just won’t cut it.  
@@ -175,8 +171,3 @@ Co dál?
 Neváhejte experimentovat s nastavením `TxtSaveOptions` pro jemné ladění kódování, zalomení řádků nebo i vlastních oddělovačů. A pokud narazíte na problém, fóra komunity Aspose jsou dobrým místem, kde požádat o pomoc.
 
 Šťastné kódování a ať jsou vaše textové exporty čisté a rovnice krásně vykreslené!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

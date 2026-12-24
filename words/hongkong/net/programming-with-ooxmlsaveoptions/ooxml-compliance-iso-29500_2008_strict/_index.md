@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ooxml 合規性 ISO 29500_2008_Strict
 
 ## 介紹
@@ -110,15 +104,3 @@ OOXML 合規性可確保您的文件與各種版本的 Microsoft Word 相容，�
 
 ### 在哪裡可以找到更多有關 Aspose.Words for .NET 的資源？
 您可以找到更多資源和文檔 [這裡](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

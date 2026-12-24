@@ -30,10 +30,6 @@ title: 'Simpan docx sebagai markdown: Konversi docx ke markdown menggunakan Aspo
 url: /id/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai markdown – Panduan Java Lengkap
 
 Pernah perlu **menyimpan docx sebagai markdown** tetapi tidak yakin pustaka mana yang dapat melakukannya tanpa menghapus paragraf kosong? Anda tidak sendirian. Dalam banyak alur kerja dokumentasi, mengonversi file Word ke Markdown sambil mempertahankan jarak visual merupakan titik sakit harian. Untungnya, dengan beberapa baris kode Java Anda dapat **mengonversi docx ke markdown**, mempertahankan baris kosong, dan mengekspor Word ke Markdown dalam satu operasi bersih.  
@@ -212,8 +208,3 @@ Jika semuanya terhubung dengan benar, Anda akan melihat pesan konfirmasi dan fil
 
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

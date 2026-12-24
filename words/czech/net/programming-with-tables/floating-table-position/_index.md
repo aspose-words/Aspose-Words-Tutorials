@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Plovoucí poloha stolu
 
 ## Zavedení
@@ -120,14 +114,3 @@ Ano, Aspose.Words podporuje relativní polohování pro horizontální i vertik�
 ### Podporuje Aspose.Words plovoucí tabulky v různých částech dokumentu?
 
 Ano, plovoucí tabulky můžete umístit do různých sekcí tak, že v dokumentu otevřete konkrétní sekci a její tabulky.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

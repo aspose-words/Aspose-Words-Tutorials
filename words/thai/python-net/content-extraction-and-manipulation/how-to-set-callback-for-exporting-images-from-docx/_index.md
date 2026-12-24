@@ -44,10 +44,6 @@ title: วิธีตั้งค่า Callback สำหรับการส
 url: /th/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้ง Callback สำหรับการส่งออกภาพจาก DOCX
 
 เคยสงสัย **วิธีตั้ง callback** เพื่อให้คุณ **ส่งออกภาพจาก DOCX** ขณะแปลงเป็น Markdown หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเมื่อการแปลงเริ่มต้นบันทึกภาพทั้งหมดลงในโฟลเดอร์ทั่วไป หรือแย่กว่านั้นคือสูญเสียกราฟิก SVG ไปทั้งหมด  
@@ -249,9 +245,3 @@ md_options.export_svg = True  # Keep original SVG markup
 ## ควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

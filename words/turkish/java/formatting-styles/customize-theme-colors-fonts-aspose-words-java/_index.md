@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java'da Tema Renklerini ve Yazı Tiplerini Özelleştirme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -182,14 +175,3 @@ Aspose.Words Java'da tema renklerini ve yazı tiplerini özelleştirmek, gelişt
 - **Ücretsiz Deneme:** Satın almadan önce özellikleri deneyin [Burada](https://releases.aspose.com/words/java/)
 - **Geçici Lisans Talebi:** Sınırlama olmaksızın test özellikleri [Burada](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** Yardım alın ve diğer kullanıcılarla fikirlerinizi paylaşın [Aspose Forum](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

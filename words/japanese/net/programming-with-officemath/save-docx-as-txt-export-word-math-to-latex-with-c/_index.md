@@ -22,10 +22,6 @@ title: docx を txt に保存 – C# で Word の数式を LaTeX にエクスポ
 url: /ja/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt として保存 – C# で Word の数式を LaTeX にエクスポート
 
 **docxファイルをtxtファイルとして保存**する必要があるけれど、数式が消えたり、判読不能な文字化けになってしまうのではないかと心配したことはありませんか？そんな人はあなただけではありません。多くの開発者が、特にLaTeX対応の数式が必須となる科学系や教育系のアプリケーションで、後続の処理のために**Wordファイルをtxtファイルに変換**しようとした際に、この問題に直面します。
@@ -206,8 +202,3 @@ Word Interop では Office Math が完全に削除され、文字化けが発生
 ぜひ試してみて、ご自身の環境に合わせてコードを調整し、結果をお知らせください。コーディングを楽しんでください。そして、LaTeXが常に初回実行でコンパイルされることを願っています！
 
 ![docx を txt として保存して生成された txt ファイルのスクリーンショット（LaTeX 数式が表示されている)](/images/save-docx-as-txt-latex.png "docx を txt として保存した例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

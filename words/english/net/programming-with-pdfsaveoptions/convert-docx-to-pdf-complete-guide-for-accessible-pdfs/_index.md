@@ -22,10 +22,6 @@ title: Convert docx to pdf – Complete Guide for Accessible PDFs
 url: /net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to pdf – Complete Guide for Accessible PDFs
 
 Ever needed to **convert docx to pdf** but weren’t sure which API would give you a truly accessible output? You’re not alone. In many enterprise projects the PDF has to pass PDF/UA validation, otherwise it fails accessibility audits.  
@@ -186,8 +182,3 @@ You now have a solid, production‑ready method to **convert docx to pdf**, **sa
 Ready for the next step? Try **export docx to pdf** while adding watermarks, or explore the Aspose.Words API for merging multiple Word files into a single accessible PDF. The possibilities are endless, and with the foundation laid here you’ll be able to tackle any PDF‑generation challenge that comes your way.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

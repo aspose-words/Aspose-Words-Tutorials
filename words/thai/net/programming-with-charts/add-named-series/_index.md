@@ -51,23 +51,11 @@ og_description: ตั้งป้ายชื่อชุดข้อมูล�
 og_image_alt: ภาพหน้าจอแสดงเอกสาร Word ที่มีแผนภูมิฮิสโตแกรมซึ่งรวมชุดข้อมูลที่มีป้ายชื่อที่สร้างด้วย Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มชุดข้อมูลที่มีชื่อให้กับแผนภูมิฮิสโตแกรมใน Word ด้วย Aspose.Words
 บทแนะนำนี้แสดงวิธีสร้างเอกสาร Word ด้วย Aspose.Words for .NET, แทรกแผนภูมิฮิสโตแกรม, และเพิ่มชุดข้อมูลที่มีป้ายชื่อโดยใช้การ overload ของ ChartSeriesCollection.Add ที่รับชื่อและค่า การตั้งชื่อชุดข้อมูลช่วยให้คุณระบุแต่ละชุดข้อมูลในแผนภูมิได้อย่างชัดเจน ทำให้ผลลัพธ์ภาพง่ายต่อการอ่านและตีความ
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -107,12 +95,3 @@ A: การ overload นี้คาดหวัง `double[]`; หากคุ
 
 **Q: ชื่อชุดข้อมูลที่ฉันระบุจะปรากฏในแผนภูมิโดยอัตโนมัติหรือไม่?**  
 A: สตริงที่ส่งเป็นอาร์กิวเมนต์แรก (เช่น "Demo Series") จะถูกใช้เป็นชื่อชุดข้อมูลและจะแสดงในคำอธิบายแผนภูมิโดยค่าเริ่มต้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

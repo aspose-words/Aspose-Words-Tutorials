@@ -54,10 +54,6 @@ title: สร้างเอกสาร Word ว่างพร้อมสี�
 url: /th/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word เปล่าพร้อมสี่เหลี่ยมผูกกลุ่ม – คู่มือ C#
 
 เคยต้องการ **create blank word document** ที่มีชุดรูปทรงอยู่แล้ว แต่ไม่แน่ใจว่าจะทำให้พวกมันจัดกลุ่มอย่างสวยงามได้อย่างไร? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ สถานการณ์การรายงานหรือการสร้างเทมเพลต คุณต้องการผืนผ้าใบที่สะอาดพร้อมสี่เหลี่ยมสองสามอันทำหน้าที่เป็นตัวแทนตำแหน่ง และคุณต้องการให้พวกมันเคลื่อนที่ร่วมกันเป็นหน่วยเดียว
@@ -255,8 +251,3 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 - [แทรกรูปทรงในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [สร้าง Group Shape ในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

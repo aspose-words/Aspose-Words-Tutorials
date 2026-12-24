@@ -23,10 +23,6 @@ title: Hur man fångar varningar – Ställ in standardteckensnitt
 url: /sv/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man fångar varningar – Ställ in standard teckensnittinställningar
 
 **How to capture warnings** är ett vanligt behov när du arbetar med Aspose.Words, särskilt om dina dokument är beroende av specifika teckensnitt som kanske inte finns på målmaskinen. Har du någonsin öppnat en DOCX och undrat varför layouten såg felaktig ut? Svaret är ofta gömt i en varning om ett saknat teckensnitt.  
@@ -203,8 +199,3 @@ namespace CaptureWarningsDemo
 |-----------|-------------------|----------------------|
 | **Inga varningar visas** även om layouten ser felaktig ut | Dokumentet kan använda *inbäddade* teckensnitt, vilka Aspose.Words renderar utan ersättning. | Kontrollera `Document.HasEmbeddedFonts` och överväg att extrahera de inbäddade teckensnitten om du behöver dem på en annan maskin. |
 | **Multiple warnings for the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

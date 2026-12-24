@@ -25,10 +25,6 @@ title: Dokumentum mentése TXT‑ként – Word egyenletek exportálása LaTeX�
 url: /hu/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése TXT-ként – Word egyenletek exportálása LaTeX-be
 
 Valaha szükséged volt már arra, hogy **save document as txt**, de aggódtál, hogy a gyönyörű Word egyenletek eltűnnek? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor tiszta szöveget próbál kinyerni egy .docx fájlból, amely Office Math objektumokat tartalmaz. A jó hír? Az Aspose.Words segítségével **save document as txt** *és* megtarthatod minden egyenletet tiszta LaTeX szintaxisban.
@@ -195,8 +191,3 @@ Innen tovább:
 Próbáld ki, kísérletezz az export módokkal, és hagyd, hogy a plain‑text LaTeX fájlok végezzék a nehéz munkát a következő kutatási dolgozatod vagy dokumentációs projekted számára.
 
 *Boldog kódolást, és legyenek az egyenleteid mindig gyönyörűen megjelenítve!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

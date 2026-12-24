@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高效率的文檔拆分和格式化策略
 
 在當今快節奏的數位世界中，有效地管理和格式化文件對於企業和個人來說都至關重要。 Aspose.Words for Python 提供了強大且多功能的 API，讓您可以輕鬆地操作和格式化文件。在本教學中，我們將逐步指導您如何使用 Aspose.Words for Python 有效地分割和格式化文件。我們還將為您提供每個步驟的原始程式碼範例，確保您對該過程有實際的了解。
@@ -107,14 +101,3 @@ for paragraph in section.paragraphs:
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

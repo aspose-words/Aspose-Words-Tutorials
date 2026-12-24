@@ -54,10 +54,6 @@ title: Tạo Mô Hình AI Tùy Chỉnh – Hướng Dẫn Toàn Diện Kiểm Tr
 url: /vi/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mô Hình AI Tùy Chỉnh – Hướng Dẫn Toàn Diện Kiểm Tra Ngữ Pháp trong C#
 
 Bạn có bao giờ tự hỏi làm thế nào để **create custom AI model** có thể phát hiện lỗi ngữ pháp trong tài liệu Word của mình không? Bạn không phải là người duy nhất. Trong nhiều dự án, nhu cầu **check grammar with AI** xuất hiện, nhưng các dịch vụ đám mây thường nặng nề hoặc chi phí quá cao.  
@@ -282,8 +278,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 
 - [Aspose Load Options – Tải DOCX với Cài Đặt Phông Tùy Chỉnh](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [Chuyển Đổi Tệp Docx Sang Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

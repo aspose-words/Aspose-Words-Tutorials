@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit pole včetně textu bez nástroje pro tvorbu dokumentů
 
 ## Zavedení
@@ -119,14 +113,3 @@ Ano, Aspose.Words pro .NET podporuje .NET Framework, .NET Core a .NET 5/6.
 
 ### Jak mohu získat bezplatnou zkušební verzi Aspose.Words pro .NET?  
 Bezplatnou zkušební verzi můžete získat od [zde](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

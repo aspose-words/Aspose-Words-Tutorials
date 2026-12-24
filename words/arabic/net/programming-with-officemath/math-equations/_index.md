@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معادلات الرياضيات
 
 ## مقدمة
@@ -107,14 +101,3 @@ doc.Save(dataDir + "WorkingWithOfficeMath.MathEquations.docx");
 
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية لـ Aspose.Words لـ .NET؟
 يمكنك العثور على وثائق شاملة حول [توثيق Aspose.Words](https://reference.aspose.com/words/net/) صفحة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

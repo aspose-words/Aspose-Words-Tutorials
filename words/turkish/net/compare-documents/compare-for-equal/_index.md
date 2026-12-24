@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Eşitlik İçin Karşılaştır
 
 ## giriiş
@@ -99,15 +93,3 @@ Belgeyi kullanarak kaydedebilirsiniz `Save` yöntemi ve revizyonlar çıktı dos
 
 ### Aspose.Words for .NET İngilizce dışındaki dillerde karşılaştırmayı destekliyor mu?
 Evet, Aspose.Words for .NET birden fazla dilde belge karşılaştırmasını destekler.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

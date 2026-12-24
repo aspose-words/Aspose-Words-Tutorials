@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj źródła ostrzeżenia
 
 ## Wstęp
@@ -114,14 +108,3 @@ Tak, możesz dostosować obsługę ostrzeżeń, implementując `IWarningCallback
 
 ### Jak zapisać dokument w różnych formatach za pomocą Aspose.Words?
 Możesz zapisać dokument w różnych formatach (takich jak DOCX, PDF, Markdown) za pomocą `Save` metoda `Document` klasę, określając żądany format jako parametr.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

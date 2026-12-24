@@ -36,10 +36,6 @@ title: Cara menambahkan bayangan pada bentuk di dokumen Word menggunakan Python
 url: /id/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan bayangan pada bentuk di dokumen Word menggunakan Python
 
 Jika Anda perlu **menambahkan bayangan pada bentuk** di dokumen Word, panduan ini menunjukkan solusi lengkap yang dapat dijalankan. Anda akan melihat cara membuat file Word, menyisipkan bentuk persegi panjang, dan menerapkan bayangan transparan 30 %—semua dengan pustaka Aspose.Words untuk Python.
@@ -199,8 +195,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [Cara membuat bentuk persegi panjang di dokumen Word menggunakan Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [Menambahkan Bayangan pada Bentuk di Python – Tutorial Lengkap Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Buat Dokumen Word Kosong dan Tambahkan Bayangan pada Bentuk – Panduan Python Lengkap](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

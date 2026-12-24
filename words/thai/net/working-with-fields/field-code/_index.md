@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รหัสฟิลด์
 
 ## การแนะนำ
@@ -124,14 +118,3 @@ Aspose.Words รองรับประเภทฟิลด์ต่างๆ 
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Words ได้จากที่ไหน
 
 สำหรับเอกสารโดยละเอียด บทช่วยสอน และการสนับสนุน โปรดไปที่ [เอกสารประกอบ Aspose.Words](https://reference.aspose.com/words/net/)- [หน้าดาวน์โหลด](https://releases.aspose.com/words/net/), หรือ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Belgeyi TXT Olarak Kaydet – DOCX'i LaTeX ile Metne Dönüştür
 url: /tr/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi TXT Olarak Kaydet – DOCX'i LaTeX ile Metne Dönüştür
 
 Hiç **save document as txt** yapmak zorunda kaldınız mı ama matematiği aynı şekilde korumanın nasıl yapılacağından emin değildiniz? Yalnız değilsiniz. Birçok projede—veri‑bilim boru hatları veya statik‑site jeneratörlerini düşünün—Word dosyasının düz‑metin bir sürümüne ihtiyacınız olur ve aynı zamanda denklemlerin dönüşüm sırasında korunmasını da istersiniz.
@@ -223,8 +219,3 @@ Programı çalıştırın, `output.txt` dosyasını açın ve orijinal içeriği
 ## Sonuç
 
 We’ve just demonstrated how to **save document as txt**, **convert docx to txt**, and **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

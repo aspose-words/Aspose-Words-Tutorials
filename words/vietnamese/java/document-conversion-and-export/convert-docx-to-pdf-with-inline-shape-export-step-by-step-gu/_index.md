@@ -49,10 +49,6 @@ title: Cách chuyển DOCX sang PDF trong Java – hướng dẫn xuất hình d
 url: /vi/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển DOCX sang PDF trong Java – hướng dẫn xuất hình dạng
 
 Nếu bạn đang tự hỏi **cách chuyển DOCX sang PDF trong Java** trong khi giữ nguyên các hình ảnh hoặc hộp văn bản nổi, bạn đã đến đúng nơi. Trong nhiều dự án—như các công cụ tạo báo cáo tự động hoặc các quy trình xử lý hàng loạt—việc giữ nguyên bố cục chính xác của tài liệu Word là điều không thể thỏa hiệp.
@@ -228,11 +224,6 @@ Hãy thử nghiệm, điều chỉnh các tùy chọn, và để các PDF của 
 **Kiểm tra với:** Aspose.Words for Java 23.12  
 **Tác giả:** Aspose  
 
-
-
-
-
-
 ```java
 LoadOptions loadOptions = new LoadOptions();
 loadOptions.setPassword("mySecret");
@@ -248,11 +239,3 @@ pdfOptions.setRasterizeTransformedElements(false);
 - [Chuyển Docx sang Pdf trong Java Hướng dẫn từng bước](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
 - [Lưu Docx dưới dạng Pdf với Java Hướng dẫn đầy đủ từng bước](/words/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Chuyển DOCX sang PDF trong Java với Aspose.Words – Sử dụng chuyển đổi tài liệu](/words/java/document-converting/using-document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

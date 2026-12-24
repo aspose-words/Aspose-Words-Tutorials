@@ -23,10 +23,6 @@ title: Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance
 url: /net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Accessible PDF – Complete Tutorial
 
 Ever wondered how to **create accessible PDF** directly from a Word document without wrestling with third‑party tools? You're not alone. Many developers need to produce PDFs that meet PDF/UA (Universal Accessibility) standards, especially for government contracts or inclusive web portals. In this guide we’ll walk through the exact steps to **generate accessible PDF**, show **how to set compliance**, and even cover **how to create PDF/UA** using Aspose.Words for .NET.
@@ -176,8 +172,3 @@ You now know exactly **how to create accessible PDF** files from Word using Aspo
 What’s next? Try adding custom metadata, embed a PDF/UA‑compatible font, or batch‑process an entire folder of documents. The same principles apply, and your users will thank you for delivering truly inclusive content.
 
 Feel free to drop a comment if you hit any snags, or share how you’ve extended this workflow in your projects. Happy coding, and keep those PDFs accessible!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

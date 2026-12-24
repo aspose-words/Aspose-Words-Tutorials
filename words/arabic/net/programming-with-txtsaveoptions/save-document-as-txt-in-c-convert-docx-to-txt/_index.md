@@ -22,15 +22,6 @@ title: حفظ المستند كملف TXT في C# – تحويل DOCX إلى TXT
 url: /ar/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-convert-docx-to-txt/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف TXT في C# – تحويل DOCX إلى TXT
 
 هل احتجت يوماً إلى **حفظ المستند كملف txt** لكن المصدر هو ملف Word؟ لست وحدك. في العديد من خطوط الأتمتة نستقبل تقارير DOCX، بينما الأنظمة اللاحقة لا تفهم سوى النص العادي. الخبر السار؟ ببضع أسطر من C# يمكنك **تحويل docx إلى txt**، الحفاظ على أحرف Unicode، وحتى تصدير Office Math كرموز قابلة للقراءة—كل ذلك دون مغادرة بيئة التطوير المتكاملة.
@@ -204,8 +195,3 @@ class TxtExportDemo
 **خلاصة:** الآن تعرف كيف *save document as txt* في C#، كيف *convert docx to txt*، الطريقة الصحيحة لـ *set encoding*، وأسرع طريقة لـ *export math* كنص عادي. ضع الكود في مشروعك، عدّل الخيارات لتناسب بيئتك، وستتعامل مع تصدير النصوص كالمحترفين.
 
 هل لديك أسئلة أو ملف DOCX معقد يرفض التعاون؟ اترك تعليقًا أدناه، ولنحل المشكلة معًا. happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

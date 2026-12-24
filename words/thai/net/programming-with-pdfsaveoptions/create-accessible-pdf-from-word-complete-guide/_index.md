@@ -22,10 +22,6 @@ title: สร้าง PDF ที่เข้าถึงได้จาก Word
 url: /th/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้จาก Word – คู่มือฉบับเต็ม
 
 เคยต้องการ **สร้าง PDF ที่เข้าถึงได้** จากเอกสาร Word แต่ไม่แน่ใจว่าจะปรับตั้งค่าอะไรบ้างหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อพบว่าการส่งออก PDF ธรรมดามักทำให้ผู้ใช้โปรแกรมอ่านหน้าจอไม่สามารถเข้าถึงข้อมูลได้  
@@ -198,8 +194,3 @@ namespace AccessiblePdfDemo
 จำไว้ว่า PDF ที่เข้าถึงได้ไม่ใช่แค่สิ่งที่ดีเท่านั้น—มันเป็นข้อกำหนดสำหรับซอฟต์แวร์ที่รวมทุกคน ลองทำดู ปรับตัวเลือกให้เหมาะกับโครงการของคุณ แล้วให้ผู้ใช้ของคุณได้สัมผัสเนื้อหาที่ทำงานได้สำหรับทุกคน  
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้ PDF ของคุณอ่านได้เสมอ!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

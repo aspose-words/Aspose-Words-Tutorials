@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konverze dokumentů
-
 
 Konverze dokumentů je klíčovým aspektem správy dokumentů a zpracování dokumentů v aplikaci Word. Aspose.Words pro Python nabízí komplexní návody na konverzi dokumentů, které vývojářům umožňují bezproblémově převádět dokumenty mezi různými formáty.
 
@@ -261,11 +254,3 @@ Exportujte rovnice z Wordu do LaTeXu pomocí Pythonu. Tento průvodce ukazuje, j
 
 ### [Jak převést docx na pdf s přístupností pomocí Pythonu](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Převést docx na pdf při zachování přístupnosti. Naučte se exportovat dokument Word jako pdf s dodržením PDF/UA v Pythonu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

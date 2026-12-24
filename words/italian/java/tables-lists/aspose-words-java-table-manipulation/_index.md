@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipolazione delle tabelle master nei documenti Word utilizzando Aspose.Words per Java: una guida completa
 
 ## Introduzione
@@ -206,14 +199,3 @@ Per ampliare le tue competenze, esplora altre funzionalità di Aspose.Words e in
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Zastosuj efekt cienia do kształtu w C# – Przewodnik krok po kroku
 url: /pl/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj efekt cienia do kształtu w C# – Przewodnik krok po kroku
 
 Jeśli potrzebujesz **zastosować efekt cienia do kształtu w C#**, jesteś we właściwym miejscu. Zastanawiałeś się kiedyś, jak *dodać cień do obiektów kształtu* bez przeszukiwania niekończących się dokumentacji? Ten tutorial dostarcza gotowe rozwiązanie, wyjaśnia, dlaczego każda linijka ma znaczenie, oraz pokazuje, jak dostosować przezroczystość i kolor, aby cień wyglądał dokładnie tak, jak sobie wyobrażasz.
@@ -242,8 +238,3 @@ Po otwarciu zapisanego dokumentu pierwszy kształt powinien wyświetlać **czerw
 ## Zakończenie
 
 Właśnie nauczyłeś się, jak **apply shadow effect** do kształtu w C# przy użyciu Aspose.Words, a także jak **add shadow to shape**, **change shadow transparency** oraz **how to change shadow color**. Pełny przykład demonstruje praktyczny przepływ pracy i wyjaśnia uzasadnienie każdego
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

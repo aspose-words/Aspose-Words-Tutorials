@@ -46,10 +46,6 @@ title: Aspose.Wordsで影を設定する方法 – Pythonの例
 url: /ja/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で影を設定する方法 – Python の例
 
 Word のシェイプに対して、ドキュメントを手動で開かずに **影を設定する方法** を考えたことはありませんか？ あなただけではありません—レポートの自動化やブランド一貫性のあるテンプレート作成時に、多くの開発者がこの問題に直面します。良いニュースは、Aspose.Words for Python を使えば、シェイプの影、透明度、ぼかし、距離を数行のコードで調整できることです。
@@ -259,8 +255,3 @@ if __name__ == "__main__":
 
 - [Aspose.Words for Python を使用した Word ドキュメントでのコメントと返信の実装方法](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [Aspose.Words for Python でドキュメント変数を管理する方法：完全ガイド](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

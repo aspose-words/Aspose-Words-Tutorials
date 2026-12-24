@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protezione dei documenti con tecniche di protezione avanzate
-
 
 ## Introduzione
 
@@ -45,7 +38,6 @@ Puoi aggiungere una password al tuo documento per limitarne l'accesso:
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Crittografia del contenuto del documento
 
@@ -100,14 +92,3 @@ Le firme digitali garantiscono l'autenticità e l'integrità dei documenti, rend
 ### Come posso rimuovere definitivamente le informazioni sensibili da un documento?
 
 Utilizza la funzione di redazione per rimuovere definitivamente le informazioni sensibili da un documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wordの自動化が簡単に
 
 ## 導入
@@ -185,14 +179,3 @@ A6: はい、Aspose.Words for Python を使用すると Word 文書に画像を�
 
 ### Aspose.Words はクラウドベースのドキュメント操作をサポートしていますか?
 はい、Aspose.Words はクラウド プラットフォームとシームレスに統合できるため、クラウドベースのアプリケーションに最適です。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

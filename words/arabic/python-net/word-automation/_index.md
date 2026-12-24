@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أتمتة الكلمات
 
 ## دروس أتمتة الكلمات باستخدام Aspose.Words للغة بايثون
@@ -41,13 +35,3 @@
 
 ### [إنشاء مستند Word فارغ مع شكل مظلّل في بايثون](./create-blank-word-document-with-shadowed-shape-in-python/)
 إنشاء مستند Word فارغ وإضافة شكل مظلّل باستخدام Aspose.Words للبايثون.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una tabella stilizzata in un documento Word utilizzando Aspose.Words
 
 In questo tutorial, ti guideremo attraverso il processo di creazione di un documento Word con una tabella personalizzata utilizzando Aspose.Words per .NET. Imparerai come inizializzare un nuovo documento, inserire righe e colonne nella tabella e applicare uno stile di tabella personalizzato con impostazioni specifiche per i bordi e la spaziatura interna. Al termine, sarai in grado di salvare un documento Word completamente formattato con una tabella con stili adatti alle tue esigenze.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione:
 Per iniziare a utilizzare Aspose.Words per .NET, segui questi passaggi:
 
@@ -43,12 +31,3 @@ Per iniziare a utilizzare Aspose.Words per .NET, segui questi passaggi:
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

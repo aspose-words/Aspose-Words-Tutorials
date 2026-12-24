@@ -64,23 +64,11 @@ og_description: เพิ่มแกน X รองให้กับแผน�
 og_image_alt: คู่มือแสดงวิธีเพิ่มแกน X รองให้กับแผนภูมิเส้น Word และจัดรูปแบบป้ายของมันให้แสดงหน่วยเป็นพันโดยใช้ Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดรูปแบบแกน X รองและตั้งหน่วยการแสดงผลเป็นพันในแผนภูมิเส้นของ Word โดยใช้ Aspose.Words
 บทแนะนำนี้จะพาคุณผ่านขั้นตอนการสร้างเอกสาร Word ที่มีแผนภูมิเส้น, การเพิ่มแกน X รอง, และการกำหนดค่าแกนนั้นให้แสดงค่าเป็นพัน คุณยังจะได้เรียนรู้วิธีใช้รูปแบบตัวเลขแบบกำหนดเองกับป้ายแกนรอง เพื่อให้คุณควบคุมการแสดงข้อมูลได้อย่างแม่นยำ ปฏิบัติตามขั้นตอนเพื่อเพิ่มความอ่านง่ายของแผนภูมิหลายแกนในรายงาน Word ของคุณ.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -120,12 +108,3 @@ A: ไม่ – รหัสรูปแบบจะถูกนำไปใช
 
 **Q: จะเกิดอะไรขึ้นหากฉันลืมล้างซีรีส์ตัวอย่างด้วย `lineChart.Series.Clear();` ?**  
 A: แผนภูมิจะมีซีรีส์ตัวอย่างเริ่มต้นรวมกับซีรีส์ที่คุณเพิ่ม ซึ่งอาจทำให้มีเส้นเพิ่มและหมวดหมู่ไม่ตรงกัน; การล้างคอลเลกชันจะทำให้มีเฉพาะข้อมูลที่คุณต้องการแสดงเท่านั้น.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

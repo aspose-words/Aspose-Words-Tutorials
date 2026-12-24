@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolit pouze ochranu polí formuláře v dokumentu Word
 
 ## Zavedení
@@ -107,15 +101,3 @@ Pokud je použito nesprávné heslo, dokument zůstane chráněný a zadané zm�
 
 ###	 Mohu programově zkontrolovat, zda je dokument chráněn?  
 Ano, můžete použít `doc.ProtectionType` vlastnost pro kontrolu stavu ochrany dokumentu.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx 转 Txt
 
 ## 介绍
@@ -105,16 +99,3 @@ TXT 文件不支持富文本格式，因此输出将是没有格式的纯文本�
 ### 在哪里可以找到更多有关 Aspose.Words for .NET 的教程和支持？
 
 您可以在 [Aspose 文档](https://reference.aspose.com/words/net/)，如需支持，请访问 [Aspose 论坛](https://forum。aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

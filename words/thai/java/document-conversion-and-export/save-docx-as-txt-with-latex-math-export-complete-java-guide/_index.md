@@ -54,10 +54,6 @@ title: บันทึกไฟล์ docx เป็น txt พร้อมก�
 url: /th/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น txt พร้อมการส่งออก LaTeX Math – คู่มือ Java ฉบับสมบูรณ์
 
 เคยสงสัยไหม **วิธีบันทึก docx เป็น txt** พร้อมคงสมการที่น่ารำคาญไว้? คุณไม่ได้เป็นคนเดียวที่เจอ ปัญหานี้ทำให้นักพัฒนาจำนวนมากติดขัดเมื่อไฟล์ Word มีวัตถุ Office Math และการส่งออกเป็นข้อความธรรมดากลับออกมาเป็นอักขระไร้ความหมาย  
@@ -215,8 +211,3 @@ Aspose.Words จะสตรีมผลลัพธ์ ทำให้การ
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

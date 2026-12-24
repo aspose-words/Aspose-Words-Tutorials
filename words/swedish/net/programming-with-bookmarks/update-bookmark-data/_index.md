@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera bokmärkesdata i Word-dokument
 
 ## Introduktion
@@ -132,14 +126,3 @@ Ja, Aspose.Words tillhandahåller `Remove` metod på `Bookmarks` samling för at
 ### Finns det några begränsningar för bokmärkesinnehåll?
 
 Även om du kan infoga text och till och med formaterad HTML i bokmärken kan det finnas begränsningar gällande komplexa objekt som bilder eller tabeller. Se dokumentationen för specifik information.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

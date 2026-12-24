@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งออกบุ๊กมาร์กส่วนหัวส่วนท้ายของเอกสาร Word ไปยังเอกสาร PDF
 
 ## การแนะนำ
@@ -97,14 +91,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.ExportHeaderFooterBookmarks.pdf", 
 ### ฉันสามารถใช้วิธีนี้กับเอกสารประเภทอื่นเช่น DOCX หรือ RTF ได้หรือไม่
 
 ใช่ Aspose.Words สำหรับ .NET รองรับเอกสารประเภทต่างๆ รวมถึง DOCX, RTF และอื่นๆ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

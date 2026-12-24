@@ -69,10 +69,6 @@ title: Enregistrer le docx au format markdown et exporter les équations en LaTe
 url: /fr/python/document-conversion/save-docx-as-markdown-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer docx en markdown et exporter les équations en LaTeX
 
 Si vous devez **save docx as markdown** tout en préservant les équations Office Math complexes, ce guide vous montre exactement comment faire. En configurant le bon mode d'exportation, vous pouvez **convert word equations to latex** et produire un fichier Markdown propre qui fonctionne avec n'importe quel générateur de site statique ou pipeline de documentation.
@@ -242,9 +238,3 @@ Bon codage, et profitez du pont fluide entre Word et Markdown avec un support co
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

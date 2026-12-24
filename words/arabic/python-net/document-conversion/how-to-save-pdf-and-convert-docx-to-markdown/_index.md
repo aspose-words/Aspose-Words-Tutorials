@@ -33,10 +33,6 @@ title: كيفية حفظ ملف PDF وتحويل DOCX إلى Markdown
 url: /ar/python/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ PDF وتحويل DOCX إلى Markdown
 
 إذا كنت بحاجة إلى **كيفية حفظ PDF** من مستند Word مع تحويل نفس الملف إلى Markdown، يوضح لك هذا الدليل حلاً كاملاً من البداية إلى النهاية. ستتعلم كيفية استعادة DOCX تالف، وتصدير Office Math المضمّن كـ LaTeX، ووضع علامات على الأشكال العائمة كعناصر مضمنة—all with a few lines of Python code.
@@ -183,8 +179,3 @@ print(f"PDF size: {os.path.getsize(pdf_path)} bytes")
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentformatierung
-
 
 Aspose.Words für Java bietet leistungsstarke Tools für die Dokumentgestaltung, mit denen Entwickler das Erscheinungsbild und Layout ihrer Dokumente mühelos verbessern können. In diesen umfassenden Tutorials vertiefen wir uns in die Kunst der Dokumentgestaltung mit Aspose.Words für Java und konzentrieren uns auf verschiedene Formatierungsoptionen zur Erstellung optisch ansprechender und professioneller Dokumente. Von der Anpassung von Schriftarten, Farben und Größen bis hin zur Anpassung von Absatzabständen und -ausrichtung decken diese Tutorials das gesamte Spektrum der Dokumentgestaltungsmöglichkeiten ab. Egal, ob Sie Anfänger oder erfahrener Entwickler sind, diese Schritt-für-Schritt-Anleitungen befähigen Sie, die Dokumentgestaltung zu meistern und Ihre Fähigkeiten in der Dokumentverarbeitung auf das nächste Level zu heben.
 
@@ -59,13 +52,3 @@ Erfahren Sie, wie Sie ein Segment in einem Word-Diagramm explodieren und das Aus
 Erfahren Sie, wie Sie den Abstand von Fußnoten in DOCX-Dokumenten mit Aspose.Words für Java anpassen. Schritt-für-Schritt-Anleitung mit Codebeispielen.
 ### [Fußnoten in Java mit Aspose.Words bearbeiten](./how-to-edit-footnote-in-java-with-aspose-words/)
 Erfahren Sie, wie Sie Fußnoten in Dokumenten mit Aspose.Words für Java programmgesteuert bearbeiten und anpassen. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

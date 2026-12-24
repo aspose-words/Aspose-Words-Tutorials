@@ -63,10 +63,6 @@ title: Hogyan szúrj be csoport alakzatot Java-ban – Teljes útmutató
 url: /hu/java/images-shapes/how-to-insert-group-shape-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan szúrjunk be csoport alakzatot Java‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan szúrjunk be csoport alakzatot** egy Word dokumentumba Java‑val? Nem vagy egyedül. Akár jelentésgenerátort, akár dinamikus szórólapkészítőt építesz, az alakzatok csoportosítása rendezetten tartja a megjelenést és a kódot is kezelhetővé teszi.
@@ -228,8 +224,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Word dokumentum létrehozása Java‑ban – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilder segítségével az Aspose.Words for Java‑ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Téglalap alakzat létrehozása Word‑ben az Aspose.Words‑szal – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

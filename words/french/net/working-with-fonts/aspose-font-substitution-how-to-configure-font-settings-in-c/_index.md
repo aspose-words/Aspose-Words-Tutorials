@@ -26,10 +26,6 @@ title: Substitution de polices Aspose – Comment configurer les paramètres de 
 url: /fr/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Guide complet pour configurer les paramètres de police
 
 Vous êtes déjà tombé sur un document qui remplace soudainement votre police personnalisée par quelque chose de générique ? C’est **aspose font substitution** qui fait son travail — en remplaçant les polices manquantes par la correspondance la plus proche qu’il peut trouver. C’est pratique, mais si vous devez savoir *exactement* quelle police a été remplacée, vous devez exploiter le système d’avertissement de la bibliothèque et configurer vous‑même les paramètres de police.
@@ -232,8 +228,3 @@ Bon codage, et que vos documents s’affichent toujours avec la bonne police !
 ---  
 
 ![Diagramme montrant Aspose.Words chargeant un document, invoquant FontSettings, déclenchant un rappel d’avertissement et affichant les informations de substitution](image-placeholder.png "flux de travail de substitution de police aspose")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

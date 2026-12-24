@@ -38,10 +38,6 @@ title: Jak utworzyć pusty dokument i dodać kształty przy użyciu Aspose.Words
 url: /pl/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć pusty dokument i dodać kształty przy użyciu Aspose.Words w C#
 
 Jeśli potrzebujesz **utworzyć pusty dokument** i wypełnić go grafiką, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak **wstawić prostokąt**, dodać inne obiekty rysunkowe oraz **zgrupować wiele kształtów**, aby zachowywały się jak jedna jednostka.
@@ -189,8 +185,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz kształt grupowy w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Wstaw kształty w dokumentach Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Utwórz pusty dokument Word przy użyciu Aspose.Words – przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Word als Markdown speichern – Vollständiger Leitfaden mit PDF/A‑UA�
 url: /de/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word als Markdown speichern – Komplett‑Anleitung mit PDF/A‑UA‑Export
 
 Haben Sie schon einmal **Word als Markdown speichern** wollen, waren sich aber nicht sicher, wie Sie LaTeX‑Formeln und hochauflösende Bilder erhalten? In diesem Tutorial zeigen wir Ihnen, wie Sie **Word als Markdown speichern** mit Aspose.Words für Python und behandeln außerdem, wie Sie **docx zu markdown konvertieren**, **die Bildauflösung in Markdown festlegen** und **Word zu PDF/A‑UA konvertieren**.
@@ -205,8 +201,3 @@ Falls einer dieser Punkte nicht erfüllt ist, prüfen Sie das `LoadOptions`‑Wi
 Sie wissen jetzt, wie Sie **Word als Markdown speichern** und dabei Formeln, hochauflösende Bilder und leere Absätze bewahren, und Sie haben gelernt, **Word zu PDF** im PDF/A‑UA‑Format zu konvertieren. Das gleiche Skript demonstriert, wie man **docx mit recovery lädt**, **die Bildauflösung für Markdown setzt** und Edge‑Cases aus der Praxis behandelt.
 
 Bereit für den nächsten Schritt? Binden Sie dieses Skript in eine CI‑Pipeline ein, sodass bei jedem Commit einer `.docx`‑Datei automatisch frische Markdown‑ und PDF‑Assets erzeugt werden. Oder experimentieren Sie mit `HtmlSaveOptions`, um neben dem Markdown eine web‑fertige Version zu erzeugen. Die Möglichkeiten sind endlos – justieren Sie die Optionen und beobachten Sie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 読み込みオプションによるフォント設定
 
 ## 導入
@@ -101,14 +95,3 @@ Aspose.Words は、不足しているフォントをシステムで使用可能�
 
 ### これらのフォント設定を複数のドキュメントに一度に適用できますか?
 もちろんです！複数のドキュメントをループして、それぞれに同じフォント設定を適用できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

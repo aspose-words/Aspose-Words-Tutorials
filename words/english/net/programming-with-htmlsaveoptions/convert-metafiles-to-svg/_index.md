@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-htmlsaveoptions/convert-metafiles-to-svg/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Metafiles To Svg
 
 ## Introduction
@@ -120,15 +113,3 @@ Yes, Aspose.Words supports converting various image formats, including metafiles
 
 ### Where can I find the documentation for Aspose.Words for .NET?
 You can find detailed documentation on the [Aspose documentation page](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

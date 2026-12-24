@@ -58,10 +58,6 @@ title: Συνοψίστε το έγγραφο Word με το Aspose.Words AI –
 url: /el/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συνοψίστε Έγγραφο Word με Aspose.Words AI – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **συνοψίσετε το περιεχόμενο ενός εγγράφου Word** χωρίς να αντιγράφετε και να επικολλάτε γραμμές μόνοι σας; Δεν είστε οι μόνοι. Σε αυτόν τον οδηγό θα σας δείξουμε έναν καθαρό, από‑αρχή‑μέχρι‑τέλος τρόπο για να **συνοψίσετε αρχεία Word** χρησιμοποιώντας το Aspose.Words AI, και επίσης θα σας δείξουμε πώς να **ορίσετε μεταβλητές περιβάλλοντος κλειδιού API** ώστε η μηχανή να μπορεί να επικοινωνήσει με το OpenAI ή το Google. Στο τέλος θα μπορείτε να **εξάγετε σύνοψη από αναφορά** σε λίγες γραμμές C#.
@@ -280,8 +276,3 @@ A: Αυξήστε την παράμετρο `maxSentences`. Λάβετε υπό�
 
 - [Δημιουργία και Στυλιζάρισμα Εγγράφου Word σε Aspose.Words για .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Προσθήκη Υδατογράφηματος Κειμένου σε Έγγραφο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

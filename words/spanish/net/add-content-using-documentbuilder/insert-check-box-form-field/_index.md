@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar campo de formulario de casilla de verificación en un documento de Word
 
 ## Introducción
@@ -119,15 +113,3 @@ Sí, Aspose.Words para .NET se puede integrar con cualquier aplicación .NET, in
 ### ¿Dónde puedo encontrar más tutoriales sobre Aspose.Words para .NET?
 
 Puede encontrar tutoriales completos y documentación en el [Página de documentación de Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

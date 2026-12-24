@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取Word文档中的字体行距
 Aspose.Words for .NET 简化了 Word 文档的创建和操作。本示例演示了如何初始化 Word 文档、设置自定义字体以及检索特定字体的行距。无论您是要自动生成文档还是分析文本样式，本指南都能提供清晰的说明和实用的代码片段，帮助您高效地实现目标。Aspose.Words for .NET 是一个功能强大的库，适用于使用 C# 或 VB.NET 处理 Word 文档的开发人员。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 要使用此示例，请按照以下步骤操作：  
 1. 下载并安装 Aspose.Words for .NET  
@@ -45,12 +33,3 @@ Aspose.Words for .NET 简化了 Word 文档的创建和操作。本示例演示�
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

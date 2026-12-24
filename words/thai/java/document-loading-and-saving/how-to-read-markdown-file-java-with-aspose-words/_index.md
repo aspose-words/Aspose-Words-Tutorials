@@ -32,10 +32,6 @@ title: วิธีอ่านไฟล์ markdown ด้วย Java และ
 url: /th/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านไฟล์ markdown ด้วย Java ด้วย Aspose.Words
 
 หากคุณต้องการ **read markdown file java**, คู่มือนี้จะแสดงวิธี **load markdown document** ด้วย Aspose.Words คุณจะได้ตัวอย่างที่พร้อมรัน คำอธิบายของแต่ละตัวเลือก และเคล็ดลับสำหรับโครงการจริง
@@ -234,8 +230,3 @@ loadOptions.setEncoding(java.nio.charset.StandardCharsets.ISO_8859_1);
 - [ทำความเข้าใจ Markdown Load Options กับ Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [แปลง markdown เป็น docx ด้วย Aspose.Words for Java – คู่มือขั้นตอนโดยละเอียด](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
 - [ทำความเข้าใจ Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

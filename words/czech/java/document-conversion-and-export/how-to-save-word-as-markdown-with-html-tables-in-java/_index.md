@@ -38,10 +38,6 @@ title: Jak uložit Word jako markdown s HTML tabulkami v Javě
 url: /cs/java/document-conversion-and-export/how-to-save-word-as-markdown-with-html-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Word jako markdown s HTML tabulkami v Javě
 
 Pokud potřebujete **uložit Word jako markdown** a zachovat složité tabulky, tento tutoriál vám přesně ukáže, jak na to. Pomocí Aspose.Words pro Java můžete **convert docx to markdown** a **export word tables html**, aby se tabulky ve vygenerovaném markdown souboru zobrazily správně.
@@ -193,8 +189,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat LaTeX z Wordu: Převést DOCX na Markdown a uložit jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Převést Word na HTML a rozdělit dokumenty na HTML stránky pomocí Aspose.Words pro Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
 - [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Simpan DOCX sebagai TXT – Ekspor Persamaan Word ke LaTeX
 url: /id/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save DOCX as TXT – Export Word Equations to LaTeX
 
 Pernah perlu **save docx as txt** tetapi khawatir persamaan rumit Anda akan hilang? Anda tidak sendirian. Banyak pengembang mengalami masalah ini ketika mencoba mengekstrak teks biasa dari file Word dan tetap membutuhkan matematika dalam format yang dapat dipahami oleh alat‑alat downstream.  
@@ -218,8 +214,3 @@ Sekarang Anda memiliki kumpulan snippet `.tex` yang siap disisipkan ke dalam dok
 ## Full End‑to‑End Sample (No Missing Pieces)
 
 Below is the **entire
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Jak stworzyć wykres pierścieniowy i wstawić wykres kołowy
 url: /pl/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wykres pierścieniowy i wstawić wykres kołowy
 
 Jeśli potrzebujesz **utworzyć wykres pierścieniowy** w Javie, ten samouczek przeprowadzi Cię krok po kroku. Pokażemy także, jak **wstawić wykres kołowy** przy użyciu tego samego API buildera, abyś mógł łatwo przełączać się między stylami wizualnymi. Po zakończeniu przewodnika będziesz mieć kompletny, działający program, który generuje oba typy wykresów i demonstruje typowe dostosowania.
@@ -191,8 +187,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć wykres pierścieniowy w dokumencie Word przy użyciu Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Zapisz dokument Word po edycji wykresu pierścieniowego w Javie](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Wstaw wykres kołowy w Javie – Wybuch, Obrót i podświetlenie kawałków](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

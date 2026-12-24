@@ -24,10 +24,6 @@ title: Maak assets‑map en converteer DOCX naar Markdown met Aspose.Words
 url: /nl/net/programming-with-markdownsaveoptions/create-assets-folder-and-convert-docx-to-markdown-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assets-map maken en DOCX naar Markdown converteren met Aspose.Words
 
 Heb je ooit **een assets‑map moeten maken** bij het omzetten van een Word‑bestand naar Markdown? Je bent niet de enige—ontwikkelaars vragen voortdurend hoe ze afbeeldingen netjes kunnen houden terwijl ze *docx naar markdown converteren*. Het goede nieuws is dat Aspose.Words je een schone, programmeerbare manier biedt om beide in één stap te doen.
@@ -242,8 +238,3 @@ We hebben zojuist een volledige, end‑to‑end‑oplossing doorlopen die **een 
 Probeer het, pas het afbeeldingsformaat aan, of verpak de logica in een herbruikbare service—wat je ook kiest, je hebt nu een solide basis voor elke *convert docx to markdown* workflow die *extract images from word* en *save word as markdown* vereist.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

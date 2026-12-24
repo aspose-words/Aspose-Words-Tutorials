@@ -52,10 +52,6 @@ title: Java를 사용하여 Word 문서에 사각형 도형 만들기
 url: /ko/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Word 문서에 사각형 모양 만들기
 
 Word 파일 안에 **사각형 모양을 만들**어야 할 경우, 이 가이드는 Java로 정확히 어떻게 하는지 보여줍니다. **Word에 도형을 추가**하는 방법, **도형 크기 설정**을 제어하는 방법, 그리고 IDE를 떠나지 않고 **Word 문서 저장**하는 방법을 확인할 수 있습니다.
@@ -226,17 +222,10 @@ public class RectangleShapeDemo {
 
 차원, 색상, 위치 등을 자유롭게 실험해 보세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Rectangle Shape in Java Word Document – Full Step‑by‑Step Guide](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [Create word document java – hide shape and set fill color](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

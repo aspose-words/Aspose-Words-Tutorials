@@ -54,10 +54,6 @@ title: كيفية إدراج شكل وتجميع أشكال متعددة باس�
 url: /ar/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج شكل وتجميع أشكال متعددة باستخدام DocumentBuilder في C#
 
 إذا كنت بحاجة إلى معرفة **how to insert shape** في مستند Word باستخدام Aspose.Words، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعلم أيضًا كيفية **group multiple shapes** بحيث تتصرف ككائن واحد، وكيفية **insert rectangle shape** إلى جانب رسومات أخرى.
@@ -214,8 +210,3 @@ doc.Save("GroupedShapesDemo.docx");
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [How to group shapes in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

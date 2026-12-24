@@ -7,13 +7,6 @@ weight: 10
 url: /net/add-content-using-documentbuilder/move-to-table-cell/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Move To Table Cell In Word Document
 
 ## Introduction
@@ -104,16 +97,3 @@ Yes, `DocumentBuilder` allows you to insert images, tables, and other elements a
 
 ### How do I save the modified document?
 Use the `Save` method of the `Document` class to save your changes. For example: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

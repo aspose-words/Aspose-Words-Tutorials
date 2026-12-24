@@ -36,10 +36,6 @@ title: Aspose.Words for Python में एक आकार पर छाया
 url: /hi/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python में किसी shape पर shadow कैसे सेट करें
 
 यदि आपको ड्राइंग ऑब्जेक्ट के लिए **shadow कैसे सेट करें** की आवश्यकता है, तो यह गाइड पूरी प्रक्रिया दिखाता है। आप देखेंगे कि shape में shadow कैसे जोड़ें, shadow के blur, offset, और color को कैसे कॉन्फ़िगर करें, और कोड से बाहर निकले बिना अपडेटेड डॉक्यूमेंट को सहेजें।
@@ -208,14 +204,8 @@ if __name__ == "__main__":
 
 *कोड को अन्य shape प्रकारों, रंगों, या offset मानों के लिए अनुकूलित करने में संकोच न करें। यदि आपको कोई समस्या आती है, तो “सामान्य समस्याएँ” तालिका की समीक्षा पहला अच्छा कदम है।*
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
 - [Word में shape पर shadow जोड़ें – पूर्ण Aspose.Words गाइड](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

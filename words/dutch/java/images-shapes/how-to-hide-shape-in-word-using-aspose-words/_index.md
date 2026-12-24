@@ -72,10 +72,6 @@ title: Hoe een vorm verbergen in Word met Aspose.Words
 url: /nl/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een vorm verbergen in Word met Aspose.Words
 
 Als je **een vorm in Word wilt verbergen** tijdens het programmatisch genereren van documenten, maakt Aspose.Words het moeiteloos. In deze gids zie je precies hoe je een Word‑document aspose maakt, een rechthoekige vorm word invoegt, en vervolgens die vorm verbergt zodat deze niet in de lay-out verschijnt. Het volledige, uitvoerbare voorbeeld wordt geleverd zodat je het kunt copy‑pasten in je IDE en het resultaat meteen kunt zien.
@@ -287,8 +283,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak een Word‑document programmatisch, voeg een vorm toe en verberg deze in Java met Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Hoe een vorm te verbergen in een Word‑document met Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Maak een leeg .docx Word‑document en voeg een verborgen rechthoekige vorm toe met Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

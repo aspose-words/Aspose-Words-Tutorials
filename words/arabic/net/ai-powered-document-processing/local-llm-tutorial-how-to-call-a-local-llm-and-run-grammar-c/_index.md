@@ -53,10 +53,6 @@ title: دورة تعليمية للـ LLM المحلي – كيفية استدع
 url: /ar/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دورة LLM محلية – استدعاء LLM محلي وتشغيل فحص القواعد
 
 هل تساءلت يومًا كيف **تشغّل فحص القواعد** على ملف Word دون إرسال أي شيء إلى السحابة؟ في هذه **دورة LLM محلية** سنقوم بربط نموذج لغة كبير مستضاف ذاتيًا، تحميل ملف `.docx`، والسماح للذكاء الاصطناعي بتنظيم النص. لا مفاتيح API، لا حركة مرور خارجية—فقط جهازك الخاص يقوم بالمعالجة.
@@ -254,7 +250,6 @@ doc.Save(@"C:\Projects\GrammarDemo\output_corrected.docx", result.CorrectedText)
 
 *برمجة سعيدة! إذا واجهت أي مشكلة، اترك تعليقًا أدناه وسنساعدك في حلها.*
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -262,8 +257,3 @@ doc.Save(@"C:\Projects\GrammarDemo\output_corrected.docx", result.CorrectedText)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Tạo tài liệu tuân thủ PDF/UA với Aspose.Words Python – Hướ
 url: /vi/python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu tuân thủ pdfua với Aspose.Words Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm sao **tạo file pdfua compliant** mà không phải mất hàng giờ để xử lý các thẻ truy cập? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một tài liệu sẵn sàng PDF/UA‑1 cho các hồ sơ pháp lý hoặc chính phủ, và các thư viện PDF thông thường thường thiếu hỗ trợ đầy đủ hoặc yêu cầu một loạt các thao tác gắn thẻ thủ công.
@@ -258,8 +254,3 @@ Các tutorial dưới đây đề cập đến các chủ đề liên quan chặ
 - [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

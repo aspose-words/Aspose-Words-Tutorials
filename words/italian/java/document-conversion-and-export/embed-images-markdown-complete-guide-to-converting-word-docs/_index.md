@@ -64,10 +64,6 @@ title: Come incorporare le immagini markdown – guida completa alla conversione
 url: /it/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare immagini markdown – guida completa alla conversione di documenti Word
 
 Ti sei mai chiesto come **incorporare immagini markdown** quando devi trasformare un file Word in un documento Markdown pulito? Non sei solo. Molti sviluppatori si trovano in difficoltà quando le loro immagini scompaiono o finiscono come link rotti dopo una semplice operazione di conversione da docx a markdown. La buona notizia? Con poche righe di C# e Aspose.Words puoi incorporare ogni immagine direttamente nel file Markdown come stringa Base64—senza bisogno di risorse esterne. In questa guida imparerai **come incorporare immagini** affinché il tuo Markdown rimanga autonomo e portabile.
@@ -274,10 +270,3 @@ A: Sì, una licenza commerciale rimuove i limiti di valutazione; è disponibile 
 - [Converti Docx in Markdown Guida completa Java con Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [Incorpora immagini come Base64 durante la conversione di Docx in Markdown in J](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [Come salvare la pagina come JPEG ed estrarre immagini dai documenti con Aspose.Words per Java](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

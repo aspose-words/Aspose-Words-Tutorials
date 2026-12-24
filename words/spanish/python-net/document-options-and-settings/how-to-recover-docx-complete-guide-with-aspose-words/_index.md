@@ -51,10 +51,6 @@ title: Cómo recuperar DOCX – Guía completa con Aspose.Words
 url: /es/python/document-options-and-settings/how-to-recover-docx-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo recuperar DOCX – Guía completa con Aspose.Words
 
 ¿Alguna vez te has preguntado **cómo recuperar docx** archivos que se niegan a abrirse después de una pérdida repentina de energía o de un editor de terceros con errores? No estás solo. En muchos proyectos del mundo real, un DOCX corrupto puede detener por completo un flujo de trabajo, pero Aspose.Words te brinda una red de seguridad que puedes controlar programáticamente.
@@ -250,8 +246,3 @@ Pruébalo con algunos archivos rotos; la mayoría de las veces obtendrás un doc
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [cómo recuperar docx – establecer modo de recuperación y abrir archivos Word corruptos](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

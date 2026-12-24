@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-dokumentum klónozása
 
 ## Bevezetés
@@ -124,14 +118,3 @@ Bár az Aspose.Words for .NET ingyenes próbaverzióval is használható, ajánl
 ### Hol találok további oktatóanyagokat az Aspose.Words for .NET-ről?
 
 Nézd meg a [dokumentáció](https://reference.aspose.com/words/net/) és a [Aspose közösségi fórumok](https://forum.aspose.com/c/words/8) további forrásokért és támogatásért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

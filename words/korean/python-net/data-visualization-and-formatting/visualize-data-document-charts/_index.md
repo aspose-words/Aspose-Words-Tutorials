@@ -7,12 +7,7 @@ weight: 10
 url: /ko/python-net/data-visualization-and-formatting/visualize-data-document-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 동적 문서 차트로 데이터 시각화
-
 
 ## 소개
 
@@ -125,9 +120,3 @@ DOCX, PDF 등 다양한 형식으로 문서를 저장할 수 있습니다.
 
 ### Aspose.Words 리소스는 어디에서 접근할 수 있나요?
  Aspose.Words 리소스와 문서는 다음에서 확인하세요.[여기](https://reference.aspose.com/words/python-net/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

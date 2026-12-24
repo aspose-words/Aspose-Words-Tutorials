@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimaliseren voor MS Word
 
 ## Invoering
@@ -91,15 +85,3 @@ Gedetailleerde documentatie vindt u hier [hier](https://reference.aspose.com/wor
 
 ### Wat als ik hulp nodig heb?
 Als u problemen ondervindt, kunt u altijd hulp zoeken op de [Aspose.Words ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

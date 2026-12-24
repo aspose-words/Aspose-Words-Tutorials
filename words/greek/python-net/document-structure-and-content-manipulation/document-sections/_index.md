@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Ενοτήτων Εγγράφων και Διάταξης
 
 Στον τομέα της διαχείρισης εγγράφων, το Aspose.Words για Python αποτελεί ένα ισχυρό εργαλείο για την εύκολη διαχείριση ενοτήτων και διάταξης εγγράφων. Αυτό το σεμινάριο θα σας καθοδηγήσει στα βασικά βήματα χρήσης του Aspose.Words Python API για τον χειρισμό ενοτήτων εγγράφων, την αλλαγή διατάξεων και τη βελτίωση της ροής εργασίας επεξεργασίας εγγράφων.
@@ -108,14 +102,3 @@ doc_builder.write("Content after page break.")
 
 ### Πού μπορώ να κατεβάσω την τελευταία έκδοση του Aspose.Words για Python;
 Μπορείτε να κατεβάσετε την τελευταία έκδοση του Aspose.Words για Python από το [Σελίδα κυκλοφορίας του Aspose.Words](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

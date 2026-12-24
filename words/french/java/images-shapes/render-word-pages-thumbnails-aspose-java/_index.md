@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment afficher des pages de document sous forme de vignettes avec Aspose.Words pour Java
 
 ## Introduction
@@ -215,13 +208,3 @@ A3 : Oui, en définissant des conseils de rendu tels que l’anticrénelage du 
 
 **Q4 : Quels sont les problèmes courants lors du rendu de documents ?**
 A4 : Les problèmes courants incluent des chemins d'accès aux documents incorrects, des autorisations insuffisantes ou des limitations de mémoire. Assurez-vous que votre environnement est correctement configuré pour des performances optimales.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cách khôi phục file docx bằng Aspose.Words – Bật chế độ kh
 url: /vi/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Khôi Phục Tệp DOCX với Aspose.Words – Bật Chế Độ Khôi Phục
 
 Bạn đã bao giờ tự hỏi **cách khôi phục docx** khi tệp không mở được chưa? Có thể bạn nhận được một báo cáo do khách hàng tạo khiến trình xem của bạn bị treo, hoặc có thể một sự cố mạng đã để lại tài liệu Word chỉ viết một phần. Trong những lúc đó, điều cuối cùng bạn muốn là bắt đầu tự tay xây dựng lại các trang—có một cách tốt hơn.
@@ -187,8 +183,3 @@ Chúng tôi đã trình bày **cách khôi phục docx** bằng cách bật ch�
 Bây giờ bạn đã biết **cách bật chế độ khôi phục**, bạn có thể tích hợp logic này vào bất kỳ quy trình xử lý tài liệu nào—dù là bộ quét tệp đính kèm email tự động, công cụ di chuyển hàng loạt, hay dịch vụ tải lên cho người dùng. Các bước tiếp theo có thể bao gồm khám phá chi tiết `RecoveryWarning`, hoặc mở rộng bản demo để xử lý PDF và các định dạng Office khác.
 
 Có thêm câu hỏi? Để lại bình luận, thử nghiệm với mã, và chúc bạn khôi phục thành công!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

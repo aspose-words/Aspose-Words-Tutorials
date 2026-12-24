@@ -12,12 +12,6 @@ url: /id/java/content-management/create-custom-building-blocks-aspose-words-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Blok Bangunan Kustom di Microsoft Word Menggunakan Aspose.Words untuk Java
 
 ## Pendahuluan
@@ -242,11 +236,3 @@ A: Bungkus panggilan Aspose.Words dalam blok try‑catch, catat detail pengecual
 **Last Updated:** 2025-12-10  
 **Tested With:** Aspose.Words for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

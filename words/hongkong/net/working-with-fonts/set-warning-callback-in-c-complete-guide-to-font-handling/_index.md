@@ -19,10 +19,6 @@ title: 在 C# 中設定警告回呼 – 完整字型處理指南
 url: /zh-hant/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中設定警告回呼 – 完整字型處理指南
 
 是否曾在載入 Word 文件時需要 **設定警告回呼**，同時又想 *設定預設字型*？你並不孤單。在許多實務專案——例如自動化報表產生器或文件轉換管線——缺少字型會悄悄破壞版面，而唯一能捕捉這類問題的方式，就是透過警告回呼 **監控字型變更**。
@@ -235,8 +231,3 @@ PDF saved to C:\MyProject\output.pdf
 - **平行文件處理**，為每個執行緒建立獨立的 `LoadOptions`，避免互相干擾。
 
 歡迎自行實驗、依照自家架構調整程式碼，並在留言區分享你的發現。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

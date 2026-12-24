@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samenvoegveld invoegen met behulp van DOM
 
 ## Invoering
@@ -129,14 +123,3 @@ Aspose.Words ondersteunt meerdere versies van .NET, waaronder .NET Framework, .N
 
 ###  Waar kan ik de API-documentatie voor Aspose.Words vinden?
 De API-documentatie is beschikbaar [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

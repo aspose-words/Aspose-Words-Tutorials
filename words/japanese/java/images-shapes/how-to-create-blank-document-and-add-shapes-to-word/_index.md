@@ -33,10 +33,6 @@ title: Wordで空白の文書を作成し、図形を追加する方法
 url: /ja/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wordで空白文書を作成し、図形を追加する方法
 
 If you need to **create blank document** and then enrich it with graphics, this guide shows you exactly how. We'll walk through creating a Word file from scratch and **add shapes to Word**, including **how to insert triangle** shape, using Aspose.Words for Java.
@@ -183,8 +179,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Aspose.Words for .NET を使用して Word 文書にグループ図形を作成する](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words を使用して Word に長方形図形を作成する – ステップバイステップガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

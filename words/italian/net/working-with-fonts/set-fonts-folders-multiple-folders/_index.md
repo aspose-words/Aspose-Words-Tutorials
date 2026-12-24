@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta cartelle di caratteri Cartelle multiple
 
 ## Introduzione
@@ -109,14 +103,3 @@ Non esiste un limite massimo al numero di cartelle di font. Tuttavia, è importa
 
 ### Come posso verificare quali font sono utilizzati nel mio documento?
 Puoi usare il `FontSettings.GetFontsSources` Metodo per recuperare e ispezionare le sorgenti dei font attualmente impostate per il documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: 如何使用 Python 為 Word 形狀添加陰影
 url: /zh-hant/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 為 Word 形狀添加陰影
 
 如果您需要 **how to add shadow** 在 Word 文件中的形狀上添加陰影，本指南將向您展示具體步驟。您將學會如何套用陰影效果、建立陰影效果，並在不離開 IDE 的情況下儲存 Word 文件。
@@ -219,8 +215,3 @@ shape = doc.inline_shapes[0]._inline
 
 - [建立 Word 文件 Java – 新增矩形形狀並套用陰影效果](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [如何從 Word 儲存 Markdown – 完整 Python 指南](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

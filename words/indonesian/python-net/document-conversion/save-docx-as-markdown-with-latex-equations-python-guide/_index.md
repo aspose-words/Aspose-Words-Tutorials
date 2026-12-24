@@ -46,10 +46,6 @@ title: Simpan docx sebagai markdown dengan persamaan LaTeX – Panduan Python
 url: /id/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai markdown dengan persamaan LaTeX – Tutorial Python Lengkap
 
 Pernah bertanya‑tanya bagaimana cara **save docx as markdown** tanpa kehilangan persamaan yang mengganggu itu? Anda bukan satu‑satunya. Banyak pengembang menemui kendala ketika objek matematika Word menolak untuk diterjemahkan secara bersih ke format teks biasa.  
@@ -236,15 +232,8 @@ Ada masukan, cerita kasus‑tepi, atau alur kerja berbeda? Tinggalkan komentar d
 
 ![Screenshot of a markdown file showing LaTeX equations after saving docx as markdown](image-placeholder.png "save docx as markdown example")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

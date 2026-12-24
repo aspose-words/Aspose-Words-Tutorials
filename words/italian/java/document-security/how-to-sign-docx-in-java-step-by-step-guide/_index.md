@@ -51,10 +51,6 @@ title: Come firmare un file docx in Java – guida passo passo
 url: /it/java/document-security/how-to-sign-docx-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come firmare docx in Java – guida passo‑passo
 
 Se hai bisogno di **come firmare docx** file da un'applicazione Java, questa guida ti accompagna attraverso l'intero processo. Imparerai a firmare programmaticamente documenti Word usando un certificato PFX e il livello di firma XAdES EPES.
@@ -214,8 +210,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Gestione della firma digitale Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Come creare intervalli modificabili in documenti di sola lettura usando Aspose.Words per Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Come caricare documenti Word con Aspose.Words Java: Guida completa](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

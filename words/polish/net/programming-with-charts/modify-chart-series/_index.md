@@ -72,23 +72,11 @@ og_description: Przewodnik krok po kroku, jak zmienić wartości serii wykresu w
 og_image_alt: Poradnik pokazujący dokument Word z wykresem słupkowym przed i po zaktualizowaniu danych serii przy użyciu Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj dane serii wykresu w dokumencie Word przy użyciu Aspose.Words
 Ten samouczek pokazuje, jak utworzyć dokument Word zawierający wykres słupkowy, następnie ponownie otworzyć plik, pobrać istniejące serie wykresu, zmodyfikować ich punkty danych i zapisać dokument, aby wykres wyświetlał nowe wartości. Postępuj zgodnie z kodem krok po kroku, aby zobaczyć, jak proste jest programowe dostosowanie danych wykresu przy użyciu Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -131,12 +119,3 @@ A: Próba uzyskania dostępu do nieistniejącej serii powoduje wyrzucenie `Argum
 
 **Q: Czy muszę ponownie zapisać oryginalny `document` po modyfikacji wykresu, czy zapisanie `openedDoc` jest wystarczające?**  
 A: Zapisanie `openedDoc` jest wystarczające, ponieważ jest to instancja dokumentu zawierająca zmodyfikowany wykres; oryginalny `document` został użyty jedynie do stworzenia początkowego pliku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

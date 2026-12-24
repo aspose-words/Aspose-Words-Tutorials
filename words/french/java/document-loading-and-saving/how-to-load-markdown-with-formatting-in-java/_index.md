@@ -35,10 +35,6 @@ title: Comment charger du markdown avec mise en forme en Java
 url: /fr/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger du markdown avec mise en forme en Java
 
 Si vous avez besoin de **charger du markdown** tout en conservant ses styles visuels, ce tutoriel vous propose une solution prête à l’emploi. Vous verrez exactement comment **lire du markdown avec mise en forme** telle que le texte souligné, afin que le document rendu corresponde à la source originale.
@@ -238,8 +234,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment charger un document markdown en Java avec des options d’importation personnalisées](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [Comment lire et charger un fichier Markdown en Java avec Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [Comment charger du Markdown en Java – Guide complet](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

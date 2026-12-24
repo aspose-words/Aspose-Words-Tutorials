@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Evalueer IF-voorwaarde
 
 ## Invoering
@@ -108,14 +102,3 @@ Ja, u kunt complexe voorwaarden gebruiken met het ALS-veld door indien nodig ver
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 Voor meer informatie kunt u terecht op de [Aspose.Words-documentatie](https://reference.aspose.com/words/net/), of verken de aanvullende bronnen en ondersteuningsopties die Aspose biedt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

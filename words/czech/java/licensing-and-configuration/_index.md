@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencování a konfigurace
 
 V oblasti zpracování dokumentů v Javě představuje Aspose.Words impozantní sadu nástrojů. Ať už jste zkušený vývojář, nebo teprve začínáte svou cestu ve světě programování v Javě, pochopení nuancí licencování a konfigurace Aspose.Words je klíčové. Tento článek vám poskytne komplexního průvodce licencováním a konfigurací Aspose.Words pro Javu, který vám zajistí bezproblémové využití jeho plného potenciálu.
@@ -51,13 +45,3 @@ Naučte se krok za krokem, jak licencovat Aspose.Words pro Javu. Získejte pří
 
 ### [Vytvoření DocumentConfig v Javě – Sledování chybějících písem s Aspose.Words](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 Naučte se, jak v Javě vytvořit DocumentConfig a detekovat chybějící písma při práci s Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Wie man KI ein Word‑Dokument mit Aspose.Words zusammenfassen lässt
 url: /de/net/ai-powered-document-processing/how-to-ai-summarize-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Word‑Dokument mit KI zusammenfasst mit Aspose.Words
 
 Wenn Sie ein **KI‑Zusammenfassung von Word‑Dokument** schnell benötigen, führt Sie diese Anleitung durch eine vollständige C#‑Lösung. Egal, ob Sie einen Knowledge‑Base‑Extraktor oder eine Content‑Preview‑Funktion bauen, Sie lernen, **docx‑Datei zusammenfassen** automatisch mit minimalem Code.
@@ -235,8 +231,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Word-Dokument mit Aspose.Words KI zusammenfassen – Vollständige Anleitung](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [Wie man ein Word-Dokument mit OpenAI in C# zusammenfasst](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
 - [Wie man ein Word-Dokument mit KI-Anbietern in C# zusammenfasst](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

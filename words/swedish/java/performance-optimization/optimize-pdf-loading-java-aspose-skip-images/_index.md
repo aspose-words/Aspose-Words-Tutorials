@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man optimerar PDF-inläsning i Java med Aspose.Words: Handledning för att hoppa över bilder
 
 ## Introduktion
@@ -162,14 +155,3 @@ Genom att följa den här guiden kan du effektivt ladda PDF-filer i Java med Asp
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/words/10)
 
 Genom att använda Aspose.Words för Java kan du optimera dina PDF-bearbetningsuppgifter och förbättra applikationernas prestanda. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

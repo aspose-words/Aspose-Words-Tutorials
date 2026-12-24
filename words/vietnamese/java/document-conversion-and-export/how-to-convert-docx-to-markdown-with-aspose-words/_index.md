@@ -53,10 +53,6 @@ title: Cách chuyển đổi docx sang markdown bằng Aspose.Words
 url: /vi/java/document-conversion-and-export/how-to-convert-docx-to-markdown-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi docx sang markdown với Aspose.Words
 
 Nếu bạn cần **chuyển đổi docx sang markdown**, hướng dẫn này sẽ cho bạn một cách đáng tin cậy để thực hiện bằng cách sử dụng Aspose.Words cho Java. Bạn sẽ thấy cách tải tài liệu Word, cấu hình các tùy chọn lưu Markdown sao cho các bảng được xuất dưới dạng HTML, và ghi kết quả vào một tệp .md. Khi hoàn thành, bạn sẽ có một tệp Markdown sẵn sàng sử dụng, bảo tồn bố cục bảng phức tạp.
@@ -236,8 +232,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển đổi docx sang markdown – Hướng dẫn từng bước C#](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
 - [Chuyển đổi Word sang Markdown – Hướng dẫn đầy đủ với trích xuất hình ảnh](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
 - [Lưu hình ảnh Word – Chuyển đổi Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

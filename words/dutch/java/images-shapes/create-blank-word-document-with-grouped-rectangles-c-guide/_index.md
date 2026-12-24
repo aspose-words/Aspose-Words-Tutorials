@@ -54,10 +54,6 @@ title: Maak een leeg Word‑document met gegroepeerde rechthoeken – C#‑gids
 url: /nl/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word‑document met gegroepeerde rechthoeken – C#‑handleiding
 
 Heb je ooit een **leeg Word‑document maken** moeten, dat al een set vormen bevat, maar wist je niet hoe je ze netjes kunt groeperen? Je bent niet de enige. In veel rapportage‑ of sjabloongeneratiescenario’s wil je een schoon canvas met een paar rechthoeken die fungeren als tijdelijke aanduidingen, en je wilt dat ze samen als één geheel bewegen.
@@ -255,8 +251,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

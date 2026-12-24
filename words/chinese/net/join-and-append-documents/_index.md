@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 连接并附加文档
 
 Aspose.Words for .NET 教程将引导您了解在应用程序中使用 Word 文档进行文字处理的各种功能和技巧。其中一个教程是“合并和合并文档”，它向您展示了如何将多个 Word 文档合并为一个。您将学习如何使用 `Document` 用于打开和操作文档的类，以及 `AppendDocument` 方法将一个文档的内容附加到另一个文档。本教程将逐步指导您轻松执行此操作。
@@ -48,14 +42,3 @@ Aspose.Words for .NET 教程将引导您了解在应用程序中使用 Word 文�
 | [链接页眉页脚](./link-headers-footers/) 了解如何在 Aspose.Words for .NET 中链接文档之间的页眉和页脚。轻松确保一致性和格式完整性。|
 | [删除源页眉页脚](./remove-source-headers-footers/) 了解如何使用 Aspose.Words for .NET 删除 Word 文档中的页眉和页脚。遵循我们的分步指南，简化您的文档管理。|
 | [取消页眉页脚链接](./unlink-headers-footers/) 了解如何使用 Aspose.Words for .NET 取消 Word 文档中的页眉和页脚链接。遵循我们详细的分步指南，掌握文档操作技巧。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

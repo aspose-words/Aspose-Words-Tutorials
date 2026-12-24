@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování dokumentů v Aspose.Words pro Javu
-
 
 ## Úvod do formátování dokumentů v Aspose.Words pro Javu
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## Závěr
 
 V tomto článku jsme prozkoumali různé aspekty formátování dokumentů v Aspose.Words pro Javu. Vyzbrojeni těmito poznatky můžete vytvářet krásně formátované dokumenty pro vaše Java aplikace. Nezapomeňte se řídit [Dokumentace k Aspose.Words pro Javu](https://reference.aspose.com/words/java/) pro podrobnější pokyny.
@@ -190,14 +182,3 @@ Ano, Aspose.Words pro Javu poskytuje vynikající podporu pro vytváření a for
 ### Jak mohu optimalizovat rozteč odstavců pro asijský text?
 
 Rozestupy odstavců pro asijský text můžete jemně doladit úpravou příslušných nastavení v Aspose.Words pro Javu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

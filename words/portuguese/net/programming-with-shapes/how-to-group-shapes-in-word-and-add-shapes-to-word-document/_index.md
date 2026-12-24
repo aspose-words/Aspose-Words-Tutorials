@@ -62,10 +62,6 @@ title: Como agrupar formas no Word e adicionar formas ao documento do Word
 url: /pt/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como agrupar formas no Word e adicionar formas ao documento Word
 
 Se você precisa de **how to group shapes in Word**, este guia o conduz por todo o processo usando Aspose.Words for .NET. Você também aprenderá **add shapes to Word document** com algumas linhas de código C#, de modo que o resultado esteja pronto para qualquer cenário de relatórios ou modelagem.
@@ -250,8 +246,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 
 - [Criar forma de grupo em documento Word usando Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Inserir formas em documentos Word usando Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

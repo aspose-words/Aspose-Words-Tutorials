@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer des bordures et un ombrage à un paragraphe dans un document Word
 
 ## Introduction
@@ -131,15 +125,3 @@ Oui, vous pouvez appliquer des bordures et des ombrages à des passages de texte
 
 ### Puis-je automatiser ce processus pour plusieurs paragraphes ?  
 Absolument ! Vous pouvez parcourir vos paragraphes et appliquer les mêmes bordures et paramètres d'ombrage par programmation.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

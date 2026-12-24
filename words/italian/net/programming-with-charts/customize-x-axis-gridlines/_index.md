@@ -70,23 +70,11 @@ og_description: Attiva e personalizza il colore delle linee della griglia dell'a
 og_image_alt: Guida che mostra un documento Word con un grafico a colonne in cui le linee della griglia principale dell'asse X primario sono evidenziate con un colore personalizzato usando Aspose.Words per .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizza le linee della griglia dell'asse X in un grafico a colonne utilizzando Aspose.Words per .NET
 In questo tutorial imparerai come creare un documento Word, inserire un grafico a colonne, sostituire i dati predefiniti e quindi abilitare le linee della griglia principale sull'asse X primario. Vedrai anche come cambiare il colore delle linee della griglia per adattarlo al tuo design. Segui il codice passo‑passo per ottenere un controllo preciso sulla visibilità e lo stile delle linee della griglia dell'asse X.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: Usa `horizontalAxis.Format.Stroke.Weight` e assegna un valore double (ad es.,
 
 **Q: Posso cambiare il modello di tratteggio delle linee della griglia principale dell'asse X?**  
 A: Sì, imposta `horizontalAxis.Format.Stroke.DashStyle` su un valore enum `DashStyle` come `DashStyle.Dash` o `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

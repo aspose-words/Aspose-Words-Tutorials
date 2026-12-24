@@ -53,10 +53,6 @@ title: Leeres Word-Dokument mit gruppierter Form erstellen – Java‑Leitfaden
 url: /de/java/images-shapes/create-blank-word-document-with-grouped-shape-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines leeren Word-Dokuments mit gruppierter Form – Java‑Leitfaden
 
 Haben Sie sich jemals gefragt, wie man ein **leeres Word-Dokument** erstellt, das bereits eine schön gruppierte Form enthält? Vielleicht erstellen Sie eine Berichtsvorlage oder benötigen einen Platzhalter für ein Logo und eine Beschriftung. So oder so ist das Problem häufig: Sie beginnen mit einer leeren Datei, dann müssen Sie eine Gruppe hinzufügen, ein Rechteck darin platzieren und schließlich ein Bild einbetten – alles programmgesteuert.
@@ -187,8 +183,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Word-Dokument mit Java erstellen – Rechteck-Shape mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Wie man PDF-Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tisztítási beállítások használata az Aspose.Words for Java programban
-
 
 ## Bevezetés a takarítási beállítások használatába az Aspose.Words for Java programban
 
@@ -183,14 +176,3 @@ Az írásjeleket tartalmazó bekezdések eltávolításának engedélyezéséhez
 ### Testreszabhatom a tisztítási beállításokat az Aspose.Words for Java fájlban?
 
 Igen, testreszabhatja a tisztítási beállításokat az Ön igényei szerint. Kiválaszthatja, hogy mely tisztítási beállításokat alkalmazza, és konfigurálhatja azokat a dokumentumtisztítási követelményeinek megfelelően, biztosítva, hogy a végső dokumentum megfeleljen a kívánt szabványoknak.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

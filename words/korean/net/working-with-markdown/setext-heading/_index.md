@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setext 제목
 
 ## 소개
@@ -150,14 +144,3 @@ Aspose는 다음을 제공합니다. [무료 체험](https://releases.aspose.com
 
 ### Aspose.Words for .NET에 대한 지원은 어디에서 받을 수 있나요?
 Aspose 커뮤니티에서 지원을 받을 수 있습니다. [지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

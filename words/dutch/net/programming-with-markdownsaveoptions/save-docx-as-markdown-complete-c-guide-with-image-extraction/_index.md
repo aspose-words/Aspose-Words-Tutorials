@@ -25,10 +25,6 @@ title: Docx opslaan als markdown – Complete C#‑gids met afbeeldingsextractie
 url: /nl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als markdown – Complete C# gids met afbeeldingsextractie
 
 Heb je je ooit afgevraagd hoe je **docx als markdown kunt opslaan** zonder de ingesloten afbeeldingen te verliezen? Je bent niet de enige. Veel ontwikkelaars moeten Word‑inhoud naar statische sites, documentatie‑pijplijnen of headless CMS‑systemen halen, en de gebruikelijke copy‑paste‑trucs werken gewoon niet.  
@@ -260,8 +256,3 @@ Als je deze gids nuttig vond, deel hem dan, geef een ster aan de repository waar
 ---
 
 ![Workflow-diagram die het proces van docx opslaan als markdown toont](https://example.com/placeholder.png "workflow van docx opslaan als markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

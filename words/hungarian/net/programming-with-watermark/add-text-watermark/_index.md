@@ -72,23 +72,11 @@ og_description: Tekintse meg, hogyan lehet automatikusan alkalmazni egy piros á
 og_image_alt: Útmutató, amely bemutatja, hogyan adjon hozzá piros átlós szöveges vízjelet Word-dokumentumokhoz az Aspose.Words for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Piros átlós szöveges vízjel hozzáadása Word-dokumentumokhoz az Aspose.Words for .NET használatával
 Ez az útmutató bemutatja, hogyan lehet automatikusan beágyazni egy piros átlós szöveges vízjelet minden, a kötegelt jelentéskészítés során létrehozott Word-dokumentumba. Az Aspose.Words for .NET Document és DocumentBuilder osztályainak használatával a vízjelet programozottan alkalmazzák a fájlok létrehozásakor, biztosítva, hogy minden dokumentum ugyanazt a márkát vagy titoktartási megjegyzést tartalmazza manuális beavatkozás nélkül.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: A kódrészlet egy új **Document** példányt hoz létre, de bármely meglé
 
 **Q: Hogyan használhatok egy egyedi RGB színt a vízjelhez a beépített **Color.Red** helyett?**  
 A: Rendeljen egy egyedi színt a **Color.FromArgb(red, green, blue)** segítségével a **TextWatermarkOptions** **Color** tulajdonságához, például `Color = Color.FromArgb(128, 0, 128)` a lila színhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

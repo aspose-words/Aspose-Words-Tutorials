@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档属性和元数据管理
-
 
 ## 文档属性和元数据简介
 
@@ -148,14 +141,3 @@ pip install aspose-words
 - 利用自定义属性来获取更多上下文。
 - 定期审查和更新元数据。
 - 保护元数据中包含的敏感信息。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

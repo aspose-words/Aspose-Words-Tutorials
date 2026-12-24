@@ -23,10 +23,6 @@ title: How to Recover DOCX – Set Recovery Mode & Display Warnings
 url: /hi/java/document-loading-and-saving/how-to-recover-docx-set-recovery-mode-display-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को रिकवर कैसे करें – रिकवरी मोड सेट करें और चेतावनियों को प्रदर्शित करें
 
 क्या आपने कभी **DOCX** फ़ाइल खोली है और केवल गड़बड़ टेक्स्ट या गायब पैराग्राफ देखा है? वही वह क्षण है जब आप सोचने लगते हैं कि *how to recover docx* फ़ाइलों को बिना कई घंटे का काम खोए कैसे रिकवर किया जाए। अच्छी खबर यह है कि Aspose.Words for Java आपको एक बिल्ट‑इन रिकवरी मोड देता है जो समस्याओं का पता लगा सकता है, अच्छे हिस्सों को रख सकता है, और यहाँ तक कि यह बता सकता है कि क्या गलत हुआ।
@@ -202,8 +198,3 @@ Word ऑटो‑रिपेयर करने की कोशिश कर�
 अगला कदम? हाई‑वॉल्यूम जॉब में `RECOVER_WITH_WARNINGS` को `RECOVER_SILENTLY` से बदलें, या चेतावनी सूची को अपने मॉनिटरिंग सिस्टम में इंटीग्रेट करें। आप Aspose.Words की अन्य सुविधाओं जैसे **document protection** या **format conversion** भी एक्सप्लोर कर सकते हैं—जो सभी समान रिकवरी सेटिंग्स का सम्मान करती हैं।
 
 दस्तावेज़ रिकवरी, अन्य Office फ़ॉर्मेट्स को हैंडल करने, या Aspose.Words सेटिंग्स को ट्यून करने के बारे में और प्रश्न हैं? टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

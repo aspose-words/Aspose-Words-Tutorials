@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bố trí trong ô
 
 ## Giới thiệu
@@ -153,14 +147,3 @@ Có, bạn có thể thiết lập chiều cao khác nhau cho mỗi hàng bằng
 
 ### Làm thế nào để xóa hình mờ khỏi tài liệu?
 Bạn có thể xóa hình mờ bằng cách định vị nó trong bộ sưu tập hình dạng của tài liệu và gọi `Remove` phương pháp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

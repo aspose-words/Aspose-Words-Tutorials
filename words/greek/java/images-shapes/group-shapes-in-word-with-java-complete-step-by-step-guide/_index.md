@@ -55,10 +55,6 @@ title: Ομαδοποίηση Σχημάτων στο Word με Java – Πλή�
 url: /el/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ομαδοποίηση Σχημάτων στο Word με Java – Πλήρης Οδηγός Βήμα-Βήμα
 
 Αν χρειάζεστε **ομαδοποίηση σχημάτων στο Word** χρησιμοποιώντας Java, αυτός ο οδηγός σας καλύπτει. Είτε δημιουργείτε έναν γεννήτρια αναφορών είτε μια δυναμική μηχανή προτύπων, η ομαδοποίηση σχημάτων κάνει τα έγγραφά σας πιο επαγγελματικά και κρατά τα σχετικά γραφικά μαζί.
@@ -254,8 +250,3 @@ groupShape.setTop(200);
 - [Χρήση Σχημάτων Εγγράφου στο Aspose.Words για Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Απόδοση Σχημάτων στο Aspose.Words για Java](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

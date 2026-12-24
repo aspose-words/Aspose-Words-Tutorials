@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントの結合と追加
 
 Aspose.Words for .NETのチュートリアルでは、アプリケーションでWord文書を処理するためのさまざまな機能とテクニックを解説します。「文書の結合とマージ」はその一例で、複数のWord文書を1つに結合する方法を解説します。 `Document` ドキュメントを開いて操作するためのクラス、および `AppendDocument` ある文書の内容を別の文書に追加する方法です。このチュートリアルでは、この操作を簡単に実行するための手順を段階的に説明します。
@@ -48,14 +42,3 @@ Aspose.Words for .NET のこれらのチュートリアルは、実践的な例�
 | [リンクヘッダーフッター](./link-headers-footers/) Aspose.Words for .NET でドキュメント間のヘッダーとフッターをリンクする方法を学びましょう。一貫性と書式の整合性を簡単に確保できます。 |
 | [ソースヘッダーフッターを削除](./remove-source-headers-footers/) Aspose.Words for .NET を使用して Word 文書のヘッダーとフッターを削除する方法を学びましょう。ステップバイステップのガイドでドキュメント管理を簡素化しましょう。 |
 | [ヘッダーとフッターのリンクを解除](./unlink-headers-footers/) Aspose.Words for .NET を使用して、Word 文書のヘッダーとフッターのリンクを解除する方法を学びましょう。詳細なステップバイステップガイドに従って、文書操作をマスターしましょう。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

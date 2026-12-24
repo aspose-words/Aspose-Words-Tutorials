@@ -21,10 +21,6 @@ title: C#でLLMを呼び出す方法 – ローカルモデルを使った完全
 url: /ja/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で LLM を呼び出す方法 – ローカルモデルを使った完全ガイド
 
 .NET アプリケーションから **LLM を呼び出す** 方法で、データをクラウドに送信せずに済む方法をご存知ですか？ 同じ悩みを抱える開発者は多いです。特に機密テキストを扱う場合、プロンプトやドキュメントをオンプレミスに保ちたいというニーズがあります。このチュートリアルでは、実際のシナリオとして、自己ホスト型 LLM エンドポイントを利用して Word 文書を書き換え、すべてのコンテンツを削除し、ファイルを編集し、最後に **docx を保存** する手順を解説します。
@@ -181,8 +177,3 @@ catch (HttpRequestException ex)
 本ガイドでは、自己ホスト型エンドポイントを利用した **C# からの LLM 呼び出し** 方法、**ローカル LLM の使用**、Word ファイルから **すべてのコンテンツを削除** する正しい手順、**Word をプログラムで編集** する方法、そして **docx を保存** する具体例を網羅しました。完成したサンプルは任意の .NET プロジェクトにそのまま組み込め、各ステップの「なぜ」を理解した上で自由に調整・拡張・デバッグが可能です。
 
 ぜひ試してみて、プロンプトを変えて実験し、ローカル LLM に文書自動化の重荷を任せてみてください。問題が発生したらトラブルシューティングセクションが道しるべになります。コーディングを楽しみ、オンプレミス LLM の力を存分に活用しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

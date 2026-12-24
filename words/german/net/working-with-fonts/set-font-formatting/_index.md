@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftformatierung festlegen
 
 ## Einführung
@@ -110,14 +104,3 @@ Sie können Unterstützung von der Aspose-Community und dem Support-Team erhalte
 
 ### Kann ich bestimmte Textteile anders formatieren?
 Ja, Sie können bestimmte Teile des Textes unterschiedlich formatieren, indem Sie die `Font` Eigenschaften der `DocumentBuilder` nach Bedarf.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

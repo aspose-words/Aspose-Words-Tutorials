@@ -22,10 +22,6 @@ title: Java ile Özel LLM Dilbilgisi Kontrolü Kullanarak Word Belgesi Oluştur
 url: /tr/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Word belgesi oluşturma ve Özel LLM Dilbilgisi Kontrolü
 
 Kendini otomatik olarak düzeltme yeteneğine sahip **create word document java** projelerini hiç merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici, birden fazla aracı yönetmeden şık bir *.docx* dosyası üreten tek bir akış istiyor. Bu öğreticide tam olarak bunu adım adım göstereceğiz; Aspose.Words ile **how to create docx** dosyalarını nasıl oluşturacağınızı, yerel bir LLM'yi nasıl bağlayacağınızı ve sonunda **how to check grammar** adımını otomatik olarak nasıl yapacağınızı göstereceğiz. Sonunda, bir Word belgesi yazan, doğrulayan ve kaydeden, **using custom LLM** uç noktalarını kontrol ettiğiniz bağımsız bir Java programına sahip olacaksınız.
@@ -197,8 +193,3 @@ Bu kodu belge‑oluşturma bloğu (Adım 2.1) ile dilbilgisi‑kontrol çağr�
 | `Connection refused` hatası | LLM sunucusu çalışmıyor veya yanlış port | Ollama'yı başlatın (`ollama serve`) ve `http://localhost:11434/api/generate` adresinin `curl` ile çalıştığını doğrulayın. |
 | Yanıt JSON'inde `completion` alanı eksik | Model adı uyuşmazlığı | Ayarladığınız modelin (`llama3.1:8b`) kurulu olduğundan emin olun (`ollama list`). |
 | Dilbilgisi kontrolü orijinal metni değiştirmeden döndürüyor | İstemci LLM tarafından tanınmıyor | Modelin sistem ayarını değiştirin. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

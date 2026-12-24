@@ -21,10 +21,6 @@ title: วิธีตรวจจับฟอนต์ใน C# – ใช้ C
 url: /th/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจจับฟอนต์ใน C# – ใช้ Callback กับ Aspose.Words
 
 เคยต้องการ **วิธีตรวจจับฟอนต์** ในเอกสาร Word อย่างโปรแกรมเมติกและสงสัยว่าทำไมบางอักขระถึงดูแปลกหลังการแปลงหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง—เช่น ตัวสร้างใบแจ้งหนี้, ตัวส่งออกรายงาน, หรือไพป์ไลน์การประมวลผลแบบแบตช์—ฟอนต์ที่หายไปทำให้เกิดข้อบกพร่องของเลย์เอาต์แบบเงียบที่ยากต่อการดีบัก  
@@ -315,8 +311,3 @@ No missing fonts detected.
 ## สรุป
 
 เราได้อธิบาย **วิธีตรวจจับฟอนต์** ในเอกสาร Word โดยการเชื่อมต่อ warning callback แบบกำหนดเองเข้ากับ Aspose.Words วิธีนี้เบา, ต้องการเพียง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

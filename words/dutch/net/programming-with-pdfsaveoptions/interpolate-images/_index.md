@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen in een PDF-document interpoleren
 
 ## Invoering
@@ -109,14 +103,3 @@ Je kan [download een gratis proefversie](https://releases.aspose.com/) van Aspos
 ### Waar kan ik hulp krijgen als ik problemen ondervind?
 
 Voor hulp kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/words/8) waar u hulp kunt krijgen van de community en Aspose-experts.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

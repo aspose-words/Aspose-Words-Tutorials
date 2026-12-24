@@ -53,10 +53,6 @@ title: إنشاء مستند Word فارغ باستخدام Java – دليل ك
 url: /ar/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ باستخدام Java – دليل Aspose.Words الكامل
 
 هل تساءلت يومًا **كيف تنشئ مستند Word فارغ** برمجيًا مع التحكم أيضًا في رؤية الأشكال؟ لست وحدك. سواء كنت بحاجة إلى لوحة نظيفة لقالب تقرير أو كنت تبني محرك دمج بريد، فإن البدء بمستند فارغ هو الخطوة الأولى نحو أي مشروع أتمتة Word.
@@ -253,8 +249,3 @@ public class ShapeVisibilityDemo {
 
 - [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: دليل شامل لمعالجة مستندات Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

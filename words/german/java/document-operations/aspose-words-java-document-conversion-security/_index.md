@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie die Dokumentenkonvertierung und -sicherheit mit Aspose.Words Java
 
 ## Einführung
@@ -206,13 +199,3 @@ A: Stellen Sie sicher, dass Sie ein Passwort festgelegt haben mit `saveOptions.s
 
 **F: Wie behebe ich Ladeprobleme bei verschlüsselten Dokumenten?**
 A: Stellen Sie sicher, dass beim Laden des Dokuments das richtige Passwort verwendet wird.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

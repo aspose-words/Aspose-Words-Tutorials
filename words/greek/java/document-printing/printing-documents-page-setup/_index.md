@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτύπωση εγγράφων με ρύθμιση σελίδας
-
 
 ## Εισαγωγή
 
@@ -100,14 +93,3 @@ job.print();
 ### Πώς μπορώ να αποθηκεύσω το εκτυπωμένο έγγραφο ως PDF;
 
 Για να αποθηκεύσετε το εκτυπωμένο έγγραφο ως PDF, μπορείτε να χρησιμοποιήσετε το Aspose.Words για Java για να αποθηκεύσετε το έγγραφο ως αρχείο PDF μετά την εκτύπωση.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

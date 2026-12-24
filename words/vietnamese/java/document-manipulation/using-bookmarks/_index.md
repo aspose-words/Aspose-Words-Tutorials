@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Bookmarks trong Aspose.Words cho Java
-
 
 ## Giới thiệu về cách sử dụng Bookmarks trong Aspose.Words cho Java
 
@@ -122,14 +115,3 @@ Dấu trang thường được sử dụng để tạo mục lục, trích xuấ
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho Java ở đâu?
 
 Để biết tài liệu chi tiết và tải xuống, hãy truy cập [Tài liệu Aspose.Words cho Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

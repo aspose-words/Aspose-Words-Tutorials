@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ों को एकाधिक फ़ाइलों में विभाजित करना
 
 ## परिचय
@@ -93,14 +87,3 @@ Aspose.Words विभिन्न प्रारूपों जैसे DOCX
 
 ### क्या मैं इस कोड का उपयोग वेब अनुप्रयोग में कर सकता हूँ?
 बिल्कुल! बस यह सुनिश्चित करें कि फ़ाइल I/O संचालन के लिए आवश्यक अनुमतियाँ कॉन्फ़िगर की गई हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

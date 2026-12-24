@@ -21,10 +21,6 @@ title: Uložte docx jako pdf v Javě – Kompletní průvodce krok za krokem
 url: /cs/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte docx jako pdf pomocí Javy – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **save docx as pdf**, ale nebyli jste si jisti, kterou API volání použít? Nejste sami – většina vývojářů narazí na tuto překážku, když poprvé zkusí automatizovat workflow Word‑to‑PDF.
@@ -188,8 +184,3 @@ Další kroky? Zkuste vyměnit `PdfSaveOptions` za `ImageSaveOptions` pro genero
 ![náhled výstupu save docx as pdf](https://example.com/images/save-docx-as-pdf.png "save docx as pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

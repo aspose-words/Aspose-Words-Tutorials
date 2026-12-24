@@ -23,10 +23,6 @@ title: Vytvořte markdown z Wordu pomocí Aspose.Words – Kompletní C# průvod
 url: /cs/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte markdown z Wordu – Kompletní C# tutoriál  
 
 Už jste někdy potřebovali **vytvořit markdown z Wordu**, ale nebyli jste si jisti, kde začít? Nejste sami; mnoho vývojářů narazí na stejný problém, když projekt vyžaduje čistou verzi Markdownu souboru .docx, včetně obrázků ve správné složce.  
@@ -207,8 +203,3 @@ Jste připraveni na další krok? Zkuste propojit tuto konverzi s generátorem s
 Šťastné kódování!  
 
 ![Diagram ukazující konverzní pipeline z DOCX do Markdownu s obrázky uloženými ve složce img – vytvořte markdown z Wordu](/images/conversion-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Építs stílusos asztalt
 
 ## Bevezetés
@@ -154,14 +148,3 @@ Abszolút! Az Aspose.Words for .NET különféle dokumentumtípusokat támogat, 
 
 ### Hol találok további példákat és dokumentációt?
 Átfogó dokumentációt és példákat talál a következő címen: [Aspose.Words .NET dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

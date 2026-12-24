@@ -32,10 +32,6 @@ title: Hoe een bestand uit een map te laden met Aspose.Words in C#
 url: /nl/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een bestand uit een map te laden met Aspose.Words in C#
 
 Als je een **bestand uit een map moet laden** in een Word‑verwerkingsworkflow, maakt Aspose.Words het eenvoudig. Deze gids laat zien hoe je de **default load options**, **set document encoding**, en **set load options** kunt gebruiken voor jouw specifieke scenario.
@@ -253,8 +249,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [herstel beschadigd docx met Aspose.Words – herstelmodus en laadopties instellen](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [Hoe RTF‑documenten te laden met het configureren van RTF‑laadopties in Aspose.Words voor Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Beheers Markdown‑laadopties met Aspose.Words voor Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

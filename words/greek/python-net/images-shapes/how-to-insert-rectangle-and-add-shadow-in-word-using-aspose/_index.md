@@ -57,10 +57,6 @@ title: Πώς να εισάγετε ορθογώνιο και να προσθέ�
 url: /el/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εισάγετε ορθογώνιο και να προσθέσετε σκιά στο Word χρησιμοποιώντας το Aspose
 
 Έχετε αναρωτηθεί ποτέ **πώς να εισάγετε ορθογώνιο** σε ένα αρχείο Word χωρίς να ανοίξετε το UI; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να δημιουργούν αναφορές, τιμολόγια ή πιστοποιητικά επί τόπου, και η σχεδίαση ενός απλού ορθογωνίου με ωραία σκιά μπορεί να κάνει το αποτέλεσμα πιο επαγγελματικό. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από τη δημιουργία ενός εγγράφου Word, την προσθήκη ενός σχήματος ορθογωνίου, και την εφαρμογή μιας ρεαλιστικής σκιάς χρησιμοποιώντας το Aspose.Words for Python.
@@ -231,8 +227,3 @@ print(f"Document saved to {output_path}")
 ## Τι Πρέπει Να Μάθετε Στη Σύντομη Μελλοντική
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

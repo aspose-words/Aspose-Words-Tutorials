@@ -53,10 +53,6 @@ title: วิธีฝังรูปภาพใน markdown เมื่อแ
 url: /th/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังรูปภาพใน markdown เมื่อแปลง docx
 
 เคยสงสัย **วิธีฝังรูปภาพ** ในไฟล์ Markdown ที่มาจากเอกสาร Word หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อการแปลงทำให้รูปภาพหายไปหรือจัดเก็บในรูปแบบที่ทำให้เค้าโครงสุดท้ายเสียหาย  
@@ -279,11 +275,3 @@ A: ใช่ Aspose.Words for Java เป็นแบบ platform‑agnostic แ
 - [บันทึกรูปภาพ Word แปลง Docx เป็น Markdown ด้วย Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [อัปโหลดรูปภาพไปยัง CDN ขณะแปลง Docx เป็น Markdown แบบเต็ม](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [แปลง Docx เป็น Markdown คู่มือ Java ฉบับสมบูรณ์](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

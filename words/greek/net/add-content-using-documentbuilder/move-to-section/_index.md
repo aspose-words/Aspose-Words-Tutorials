@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετακίνηση σε ενότητα σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -103,15 +97,3 @@ builder.Writeln("This is a new third paragraph.");
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Words για .NET σε ένα εμπορικό έργο;
 Ναι, αλλά πρέπει να αγοράσετε μια άδεια χρήσης από το [σύνδεσμος αγοράς](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

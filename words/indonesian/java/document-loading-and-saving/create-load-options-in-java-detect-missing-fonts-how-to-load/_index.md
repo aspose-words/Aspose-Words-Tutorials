@@ -22,14 +22,6 @@ title: Buat Opsi Memuat di Java – Deteksi Font yang Hilang & Cara Memuat DOCX
 url: /id/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Load Options di Java – Mendeteksi Font yang Hilang & Cara Memuat DOCX
 
 Pernah bertanya-tanya bagaimana **membuat load options** yang tidak hanya membaca sebuah DOCX tetapi juga memberi tahu Anda ketika sebuah font hilang? Anda tidak sendirian. Font yang hilang dapat mengubah dokumen yang sudah bergaya menjadi berantakan, dan menemukan masalah ini lebih awal menghemat berjam‑jam debugging. Pada tutorial ini kami akan menelusuri langkah‑langkah tepat untuk **mendeteksi font yang hilang** sambil menunjukkan **cara memuat file DOCX** dengan callback peringatan khusus.
@@ -181,8 +173,3 @@ Silakan bereksperimen: ganti konstruktor `Document` dengan stream (`new Document
 Kami menunjukkan cara **membuat load options** di Java, menyiapkan callback yang **mendeteksi font yang hilang**, dan akhirnya **memuat file DOCX** dengan aman. Dengan hanya tiga langkah singkat, Anda kini memiliki pola yang dapat dipakai ulang dalam proyek Aspose.Words mana pun.
 
 Ada pertanyaan tentang format file lain atau butuh bantuan menyesuaikan callback untuk lingkungan spesifik Anda? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Hogyan állítsuk vissza a docx fájlokat – Teljes útmutató a sérül
 url: /hu/java/document-loading-and-saving/how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk helyre a docx – Teljes útmutató a sérült Word fájlok olvasásához
 
 Gondolkodtál már azon, **hogyan állítsuk helyre a docx** fájlokat, amelyek egyszerűen nem nyílnak meg? Mindannyiunkkal előfordul – akár egy áramkimaradás a mentés közben, akár egy hálózati hiba miatt a Word dokumentum sérül. A jó hír, hogy nem kell a fájlt eldobni; programozottan beolvashatod a sérült Word fájlt, és kinyerheted, ami még megmenthető.
@@ -185,8 +181,3 @@ Most már van egy komplett, vég‑től‑végig megoldásod a **hogyan állíts
 Mi a következő lépés? Próbáld ki a `RecoveryMode.RECOVER_WITH_WARNINGS` helyett a `RECOVER_SILENTLY`‑t egy nagy teljesítményű kötegelt feladatban, vagy kísérletezz a tiszta szöveg kinyerésével a `doc.getText()`‑vel. Felfedezheted továbbá a helyreállított dokumentum PDF‑re vagy HTML‑re konvertálását – mindkettő egyetlen soros hívásra van az Aspose.Words‑nél.
 
 Van még kérdésed a Word dokumentumok helyreállításával kapcsolatban, vagy szeretnéd látni, hogyan kezeljünk titkosított fájlokat? Írj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

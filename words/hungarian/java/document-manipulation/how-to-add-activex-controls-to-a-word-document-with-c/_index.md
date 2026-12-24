@@ -56,10 +56,6 @@ title: Hogyan adhatunk hozzá ActiveX vezérlőket egy Word-dokumentumhoz C#-ban
 url: /hu/java/document-manipulation/how-to-add-activex-controls-to-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adhatunk ActiveX vezérlőket egy Word dokumentumhoz C#‑ban
 
 Ha **hogyan adhatunk activex** elemet egy Microsoft Word fájlhoz, ez az útmutató pontos lépéseket mutat. Megtanulja, hogyan szúrjon be egy ActiveX vezérlőt, hogyan adjon hozzá egy parancsgombot, és végül **mentse a dokumentumot docx‑ként** anélkül, hogy elhagyná a fejlesztői környezetet.
@@ -240,8 +236,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to add an ActiveX control word in Word with C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [How to add a command button programmatically in a Word document](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

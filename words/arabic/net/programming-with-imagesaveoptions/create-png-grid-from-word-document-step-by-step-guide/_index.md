@@ -22,10 +22,6 @@ title: إنشاء شبكة PNG من مستند Word – دليل خطوة بخط
 url: /ar/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شبكة PNG من مستند Word – دليل C# كامل
 
 هل احتجت يومًا إلى **create png grid** من ملف Word متعدد الصفحات وتساءلت كيف تقوم بذلك دون تجميع الصور يدويًا؟ لست وحدك. في العديد من سيناريوهات التقارير أو الأرشفة لديك ملف .docx طويل وتريد صورة واحدة تُظهر عدة صفحات في آنٍ واحد—فكر في ورقة مصغرات أو معاينة سريعة.
@@ -192,8 +188,3 @@ namespace WordToPngGrid
 أصبح لديك الآن طريقة كاملة وجاهزة للإنتاج لإنشاء **create png grid** من أي مستند Word متعدد الصفحات. من خلال تحميل المستند، تكوين `ImageSaveOptions` لتخطيط الشبكة، والحفظ بدعوة واحدة، غطيت كل شيء من **convert word to png** إلى **set image resolution** و **save docx as png**.
 
 جرّبها، عدّل عدد الأعمدة، العب مع DPI، وشاهد مدى السرعة التي يمكنك بها إنشاء أوراق معاينة ذات مظهر احترافي. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bedingte Formatierung definieren
 
 ## Einführung
@@ -128,14 +122,3 @@ Während sich dieses Tutorial auf Tabellen konzentriert, bietet Aspose.Words fü
 
 ### Kann ich die bedingte Formatierung für große Dokumente automatisieren?
 Ja, Sie können den Prozess mithilfe von Schleifen und Bedingungen in Ihrem Code automatisieren und ihn so bei großen Dokumenten effizient gestalten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

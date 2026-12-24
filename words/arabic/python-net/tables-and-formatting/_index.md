@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الجداول والتنسيق
-
-
 
 ## مقدمة إلى الجداول والتنسيق في دروس Aspose.Words
 
@@ -48,13 +40,3 @@
 تعلّم كيفية تحسين الجداول لعرض البيانات في مستندات Word باستخدام Aspose.Words لـ Python. حسّن سهولة القراءة والجاذبية البصرية من خلال إرشادات خطوة بخطوة وأمثلة على الكود المصدري.
 ### [أنماط وتنسيق جدول المستندات](./document-table-styles-formatting/)
 تعلّم كيفية تصميم وتنسيق جداول المستندات باستخدام Aspose.Words لبايثون. أنشئ الجداول، خصّصها، وصدّرهَا باستخدام أدلة خطوة بخطوة وأمثلة برمجية. حسّن عروض مستنداتك التقديمية اليوم! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

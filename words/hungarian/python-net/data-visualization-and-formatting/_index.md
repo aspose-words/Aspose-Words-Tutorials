@@ -7,12 +7,7 @@ weight: 15
 url: /hu/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok megjelenítése és formázása
-
 
 ## Bevezetés az adatok megjelenítésébe és formázásába az Aspose.Words oktatóanyagokban
 
@@ -46,9 +41,3 @@ Növelje a dokumentumok hatását multimédiás képekkel az Aspose.Words for Py
 Ismerje meg, hogyan használhatja ki az Office Math-ot fejlett matematikai kifejezésekhez az Aspose.Words for Python használatával. Egyenletek létrehozása, formázása és beillesztése lépésről lépésre.
 ### [Vizuálisan lenyűgöző dokumentumformák és elrendezések készítése](./document-shape-handling-formatting/)
 Az Aspose.Words for Python segítségével vizuálisan lenyűgöző dokumentumelrendezéseket hozhat létre. Tanulja meg, hogyan adhat formákat, hogyan szabhat testre stílusokat, hogyan szúrhat be képeket, hogyan kezelheti a szövegáramlást és fokozhatja a vonzerőt.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

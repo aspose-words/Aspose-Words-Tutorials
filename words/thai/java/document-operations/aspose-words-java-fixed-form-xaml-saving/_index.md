@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Words ใน Java เพื่อบันทึกเอกสาร XAML ในรูปแบบคงที่
 
 ## การแนะนำ
@@ -228,13 +221,3 @@ try {
 
 **3. ฉันสามารถใช้ Aspose.Words สำหรับ Java โดยไม่ต้องมีใบอนุญาตได้หรือไม่**
 ใช่ แต่คุณจะต้องเผชิญกับข้อจำกัด เช่น ลายน้ำบนเอกสาร ลองพิจารณาสมัคร [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) หากจำเป็น.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

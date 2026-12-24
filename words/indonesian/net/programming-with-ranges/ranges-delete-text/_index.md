@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rentang Menghapus Teks Dalam Dokumen Word
 
 ## Perkenalan
@@ -110,14 +104,3 @@ Jika Anda belum menyimpan dokumen setelah menghapus teks, Anda dapat memuat ulan
 ### Bisakah saya menghapus teks dari beberapa bagian sekaligus?
 
 Ya, Anda dapat mengulang beberapa bagian dan menggunakan `Range.Delete` metode untuk menghapus teks dari setiap bagian.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 如何使用 Aspose.Words for Java 將 docx 轉換為 Markdown
 url: /zh-hant/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 將 docx 轉換為 markdown
 
 如果您需要快速 **convert docx to markdown**，本指南將展示使用 Aspose.Words for Java 的完整流程。您將看到如何將 Word 文件 **export word document as markdown**，將文件 **save document as markdown file**，以及 **convert word tables to html**——全部只需幾行程式碼。
@@ -214,8 +210,3 @@ A: The library follows CommonMark 0.29, which is compatible with most static‑s
 - [將 docx 轉換為 markdown – 使用 Aspose.Words 匯出數學方程式為 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [將 DOCX 轉換為 Markdown 並匯出數學方程式 – 完整 Java 指南](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [使用 Aspose.Words for Java 將 Word 轉換為 Markdown](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

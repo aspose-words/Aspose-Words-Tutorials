@@ -44,10 +44,6 @@ title: docx를 txt로 변환하고 Word 수식을 LaTeX로 내보내기
 url: /ko/python/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 변환하고 Word 수식을 LaTeX로 내보내기
 
 수학 콘텐츠를 보존하면서 **docx를 txt로 변환**해야 한다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. 또한 **Word 수식을 LaTeX로 변환하는 방법**과 **Word 문서를 일반 텍스트로 저장하는 방법**을 한 번에 배울 수 있어, 출력물을 과학 파이프라인이나 정적 사이트 생성기에 바로 활용할 수 있습니다.
@@ -186,8 +182,3 @@ A: Absolutely. Aspose.Words for Python is platform‑agnostic as long as the run
 
 - [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

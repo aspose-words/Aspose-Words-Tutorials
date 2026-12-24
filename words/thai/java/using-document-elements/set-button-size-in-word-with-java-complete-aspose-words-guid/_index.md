@@ -55,10 +55,6 @@ title: ตั้งขนาดปุ่มใน Word ด้วย Java – ค
 url: /th/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งขนาดปุ่มใน Word ด้วย Java – คู่มือ Aspose.Words ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **การตั้งขนาดปุ่ม** ภายในไฟล์ Word โดยไม่ต้องเปิด UI ทำอย่างไร? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น เมื่อคุณต้องการสร้างเอกสารฟอร์มที่กรอกข้อมูลได้แบบอัตโนมัติ—เช่น แพ็คเกจต้อนรับพนักงานใหม่ที่มีปุ่ม “Submit”—การทำแบบโปรแกรมเมติกจะช่วยประหยัดเวลาการทำงานหลายชั่วโมง
@@ -233,8 +229,3 @@ public class InsertCommandButtonDemo {
 - [วิธีตั้งค่า LoadOptions ใน Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [วิธีลบส่วนท้ายจากเอกสาร Word ด้วย Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java&#58; คู่มือครบวงจรการประมวลผลเอกสาร Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

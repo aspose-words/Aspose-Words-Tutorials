@@ -53,10 +53,6 @@ title: Aspose.Words for Java のオプション設定方法 – 完全ガイド
 url: /ja/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java のオプション設定方法 – 完全ガイド
 
 Java でレガシー Word ファイルを読み込む際の **how to set options** が必要な場合、本チュートリアルで正確な手順を示します。ドキュメントのエンコーディング変更、source encoding java の設定、そして最終的に **save as docx** でモダンなファイル形式に保存する方法を学びます。
@@ -234,8 +230,3 @@ Document protectedDoc = new Document("protected.docx", loadOptions);
 
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

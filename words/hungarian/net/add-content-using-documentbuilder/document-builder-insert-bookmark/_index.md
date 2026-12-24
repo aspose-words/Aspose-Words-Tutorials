@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumszerkesztő Könyvjelző beszúrása Word-dokumentumba
 
 ## Bevezetés
@@ -121,14 +115,3 @@ Természetesen! Szöveget, táblázatokat, képeket vagy bármilyen más elemet 
 
 ### Ingyenesen használható az Aspose.Words for .NET?
 Az Aspose.Words for .NET egy kereskedelmi termék, de letölthet egy ingyenes próbaverziót innen: [itt](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

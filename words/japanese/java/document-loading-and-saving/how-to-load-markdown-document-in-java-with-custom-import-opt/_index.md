@@ -49,10 +49,6 @@ title: Javaでカスタムインポートオプションを使用してMarkdown�
 url: /ja/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでカスタムインポートオプションを使用してMarkdownドキュメントをロードする方法
 
 特定の書式設定を保持しながら **Markdownドキュメントをロード** する必要がある場合、このガイドでは簡潔で本番環境向けのソリューションを示します。`LoadOptions` インスタンスを構成することで、下線スタイルやその他の機能がソースファイルからどのようにインポートされるかを制御できます。
@@ -198,7 +194,6 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 * Markdown パースを細かく調整できる `LoadOptions` プロパティの全リストを確認する。  
 * 本番環境向けアプリケーションのためにエラーハンドリングとロギングを統合する。  
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの説明と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -206,8 +201,3 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 - [Load markdown underline in Java – complete programming guide](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

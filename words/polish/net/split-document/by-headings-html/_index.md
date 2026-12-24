@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podziel dokument Word według nagłówków Html
 
 ## Wstęp
@@ -104,14 +98,3 @@ Dostępna jest kompleksowa dokumentacja [Tutaj](https://reference.aspose.com/wor
 
 ### Jak uzyskać pomoc?
 Aby uzyskać pomoc, odwiedź stronę Aspose.Words [forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

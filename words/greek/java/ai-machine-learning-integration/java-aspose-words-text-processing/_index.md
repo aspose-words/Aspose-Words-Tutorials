@@ -70,10 +70,6 @@ url: /el/java/ai-machine-learning-integration/java-aspose-words-text-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το aspose words maven για επεξεργασία κειμένου Java
 
 Η αυτοματοποίηση της περίληψης και της μετάφρασης κειμένου σε Java γίνεται απλή όταν συνδυάζετε το **aspose words maven** με σύγχρονα μοντέλα AI όπως το OpenAI GPT‑4 και το Google Gemini. Αυτό το εκπαιδευτικό υλικό σας καθοδηγεί στη ρύθμιση της εξάρτησης Maven, τη φόρτωση ενός εγγράφου Word, τη σύνοψη του περιεχομένου του και τη μετάφρασή του σε άλλη γλώσσα — όλα από κώδικα Java.
@@ -221,7 +217,6 @@ translatedDoc.save(getArtifactsDir() + "AI.AiTranslate.docx");
 
 ---
 
-
 **Τελευταία ενημέρωση:** 2026-10-07  
 **Δοκιμασμένο με:** Aspose.Words 25.3 for Java  
 **Συγγραφέας:** Aspose
@@ -231,11 +226,3 @@ translatedDoc.save(getArtifactsDir() + "AI.AiTranslate.docx");
 - [How to Extract Text Using Aspose.Words for Java](/words/java/document-manipulation/extracting-content-from-documents/)
 - [Finding and Replacing Text in Aspose.Words for Java](/words/java/document-manipulation/finding-and-replacing-text/)
 - [Formatting Documents in Aspose.Words for Java](/words/java/document-manipulation/formatting-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

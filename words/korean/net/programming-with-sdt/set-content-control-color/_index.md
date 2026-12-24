@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 콘텐츠 컨트롤 색상 설정
 
 ## 소개
@@ -102,14 +96,3 @@ Aspose.Words는 SDT에 대한 이벤트 처리를 직접 지원하지 않습니�
 ### 문서에서 SDT를 제거할 수 있나요?
 
 예, SDT를 제거하려면 다음을 호출하세요. `Remove()` SDT의 부모 노드에 대한 메서드입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

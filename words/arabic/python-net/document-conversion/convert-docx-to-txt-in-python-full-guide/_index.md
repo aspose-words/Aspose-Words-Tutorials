@@ -49,10 +49,6 @@ title: تحويل ملف docx إلى txt في بايثون – دلي
 url: /ar/python/document-conversion/convert-docx-to-txt-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل docx إلى txt في Python – دليل كامل
 
 إذا كنت بحاجة إلى **convert docx to txt** برمجيًا، يشرح هذا الدليل العملية بالكامل باستخدام Python ومكتبة Aspose.Words. سواءً كنت تبني خط أنابيب لمعالجة المستندات أو تحتاج فقط لاستخراج النص من ملفات docx للتحليل، ستتعلم كيفية حفظ word كنص عادي وحتى **export word equations to LaTeX**.
@@ -205,8 +201,3 @@ Another paragraph without equations.
 
 - [تحويل docx إلى txt – دليل كامل لحفظ Word كنص عادي](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [حفظ docx كـ txt – تصدير معادلات Word إلى LaTeX باستخدام C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

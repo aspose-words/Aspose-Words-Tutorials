@@ -54,10 +54,6 @@ title: Crear plantilla de combinación de correspondencia y convertir DOCX a PDF
 url: /es/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear plantilla de combinación de correspondencia y convertir DOCX a PDF en C#
 
 ¿Alguna vez te has preguntado cómo **crear una plantilla de combinación de correspondencia** sin pasar horas trasteando con macros de Word? No estás solo. En este tutorial recorreremos la creación de una plantilla de combinación reutilizable, la conversión de un archivo DOCX a PDF y, incluso, el procesamiento de una carpeta completa de documentos de una sola vez, todo con la biblioteca LowCode en C#.
@@ -227,13 +223,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 Juntando todo, aquí tienes un `Program.cs` mínimo que demuestra todo el flujo de trabajo, desde la creación de la plantilla hasta la generación de PDFs por lotes:
 
-
-
 ## Tutoriales relacionados
 
 - [Crear PDF accesible – Guía paso a paso para cumplimiento PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

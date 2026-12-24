@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-document - Inhoud verwijderen
 
 Inhoud uit een document verwijderen leert u stap voor stap hoe u de Aspose.Words-bibliotheek kunt gebruiken om specifieke inhoud, zoals tekst, afbeeldingen of tabellen, uit een Word-document te verwijderen. U leert hoe u de zoek- en verwijderfuncties van Aspose.Words kunt gebruiken om het documentbewerkingsproces te vereenvoudigen en de automatisering van uw taken te verbeteren.
@@ -29,14 +23,3 @@ Of u nu Word-documenten moet bewerken, maken, converteren of genereren, de tutor
 | [Voetteksten verwijderen in Word-document](./remove-footers/) Leer hoe u voetteksten uit Word-documenten verwijdert met Aspose.Words voor .NET met deze uitgebreide stapsgewijze handleiding. |
 | [Inhoudsopgave verwijderen uit Word-document](./remove-table-of-contents/) | Leer hoe u de inhoudsopgave uit een Word-document verwijdert met Aspose.Words voor .NET. |
 | [Hoe LLM aanroepen in C# – Complete gids met lokaal model](./how-to-call-llm-in-c-complete-guide-with-local-model/) | Leer hoe u een lokaal LLM-model vanuit C# kunt aanroepen met deze volledige stapsgewijze handleiding. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

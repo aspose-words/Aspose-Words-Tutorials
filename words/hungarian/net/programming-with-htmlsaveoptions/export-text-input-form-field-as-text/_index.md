@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegbeviteli űrlapmező exportálása szövegként
 
 ## Bevezetés
@@ -137,15 +131,3 @@ Abszolút! Az Aspose.Words számos lehetőséget kínál a HTML-kimenet testresz
 ### Kompatibilis az Aspose.Words a .NET Core-ral?
 
 Igen, az Aspose.Words kompatibilis a .NET Core-ral, a .NET Frameworkkel és más .NET platformokkal.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

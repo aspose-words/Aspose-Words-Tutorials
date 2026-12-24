@@ -25,10 +25,6 @@ title: Αποθήκευση docx ως markdown – Πλήρης οδηγός C# 
 url: /el/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως markdown – Πλήρης Οδηγός C# με Εξαγωγή Εικόνων
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε docx ως markdown** χωρίς να χάσετε τις ενσωματωμένες εικόνες; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να εξάγουν περιεχόμενο Word σε στατικούς ιστότοπους, γραμμές παραγωγής τεκμηρίωσης ή headless CMS, και τα συνηθισμένα κόλπα αντιγραφής‑επικόλλησης δεν επαρκούν.  
@@ -253,8 +249,3 @@ class MyMarkdownResourceCallback : IResourceSavingCallback
 ---
 
 ![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

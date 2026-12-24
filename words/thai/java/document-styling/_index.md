@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบเอกสาร
-
 
 Aspose.Words for Java มอบเครื่องมืออันทรงพลังสำหรับการจัดรูปแบบเอกสาร ช่วยให้นักพัฒนาสามารถปรับปรุงรูปลักษณ์และเค้าโครงของเอกสารได้อย่างง่ายดาย ในบทช่วยสอนที่ครอบคลุมเหล่านี้ เราจะเจาะลึกถึงศิลปะของการจัดรูปแบบเอกสารโดยใช้ Aspose.Words for Java โดยเน้นที่ตัวเลือกการจัดรูปแบบต่างๆ เพื่อสร้างเอกสารที่ดึงดูดสายตาและเป็นมืออาชีพ ตั้งแต่การปรับรูปแบบแบบอักษร สี และขนาด ไปจนถึงการปรับแต่งระยะห่างและการจัดตำแหน่งย่อหน้า บทช่วยสอนเหล่านี้ครอบคลุมถึงความเป็นไปได้ในการจัดรูปแบบเอกสารอย่างครบถ้วน ไม่ว่าคุณจะเป็นมือใหม่หรือเป็นนักพัฒนาที่มีประสบการณ์ คำแนะนำทีละขั้นตอนเหล่านี้จะช่วยให้คุณเชี่ยวชาญการจัดรูปแบบเอกสารและยกระดับทักษะการประมวลผลเอกสารของคุณไปสู่อีกระดับ
 
@@ -32,7 +25,6 @@ Aspose.Words for Java มอบเครื่องมืออันทรง�
 
 ## บทช่วยสอนเกี่ยวกับการจัดรูปแบบเอกสาร
 ### [How to explode slice in a Word chart and customize its appearance](./how-to-explode-slice-in-a-word-chart-and-customize-its-appea/)
-
 
 ### [การจัดรูปแบบเอกสาร Word](./word-document-styling/)
 เรียนรู้วิธีการจัดรูปแบบและประมวลผลเอกสารด้วย Aspose.Words สำหรับ Java! สร้างผลลัพธ์ที่สวยงามด้วยตัวอย่างโค้ดต้นฉบับ 
@@ -58,13 +50,3 @@ Aspose.Words for Java มอบเครื่องมืออันทรง�
 ### [เปลี่ยนระยะห่างของเชิงอรรถใน DOCX – คู่มือฉบับสมบูรณ์](./change-footnote-spacing-in-docx-complete-guide/)
 เรียนรู้วิธีปรับระยะห่างของเชิงอรรถในไฟล์ DOCX ด้วย Aspose.Words for Java พร้อมตัวอย่างโค้ดเต็มรูปแบบ
 ### [วิธีแก้ไขเชิงอรรถใน Java ด้วย Aspose.Words](./how-to-edit-footnote-in-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

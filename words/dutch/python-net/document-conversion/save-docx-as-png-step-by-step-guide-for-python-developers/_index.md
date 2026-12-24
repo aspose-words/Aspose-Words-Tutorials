@@ -35,10 +35,6 @@ title: Docx opslaan als PNG – stap‑voor‑stap gids voor Python‑ontwikkela
 url: /nl/python/document-conversion/save-docx-as-png-step-by-step-guide-for-python-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als png – volledige Python‑tutorial
 
 Als je **docx wilt opslaan als png**, leidt deze gids je door het volledige proces met Aspose.Words voor Python. Of je nu een document‑preview‑functie bouwt of miniaturen genereert voor een content‑managementsysteem, je ziet hoe je **word naar png kunt converteren**, de uitvoergrootte kunt regelen, en **alle pagina's png kunt exporteren** met één enkele aanroep.
@@ -219,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe DPI in te stellen bij het converteren van Word naar PNG – Complete C#‑gids](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Hoe DOCX naar PNG te converteren in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Hoe DOCX naar PNG te converteren in Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

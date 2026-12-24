@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compressieniveau instellen
 
 ## Invoering
@@ -132,15 +126,3 @@ Ja, Aspose.Words voor .NET ondersteunt compressie voor verschillende documentfor
 ### Waar kan ik ondersteuning krijgen als ik problemen ondervind?
 
 U kunt ondersteuning krijgen van de Aspose-community door hun website te bezoeken [Ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

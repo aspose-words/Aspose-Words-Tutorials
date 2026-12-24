@@ -27,10 +27,6 @@ title: كيفية ضبط إعدادات الخط – التعامل مع الخ�
 url: /ar/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط FontSettings – معالجة الخطوط المفقودة
 
 هل تساءلت يومًا **كيفية ضبط FontSettings** عند العمل مع Aspose.Words وفجأة صادفت مستندًا يشير إلى خط غير مثبت لديك؟ هذه مشكلة شائعة، خاصةً عند معالجة ملفات يقدمها العميل على خادم يحتوي فقط على مجموعة خطوط قليلة. الخبر السار؟ يمكنك التقاط هذه الفجوات و**معالجة الخطوط المفقودة** دون أن يتعطل تطبيقك أو ينتج ملفات PDF غير جميلة.
@@ -204,8 +200,3 @@ Document processed and saved successfully.
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

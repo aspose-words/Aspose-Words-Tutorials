@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Räkna upp underordnade noder
 
 ## Introduktion
@@ -111,15 +105,3 @@ Du kan börja med en gratis provperiod eller skaffa en tillfällig licens från 
 
 ### Var kan jag hitta fler exempel och dokumentation?
 Besök [Aspose.Words för .NET API-dokumentation](https://reference.aspose.com/words/net/) för fler exempel och detaljerad dokumentation.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

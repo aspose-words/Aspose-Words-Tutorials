@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta information om revisionsgruppen
 
 ## Introduktion
@@ -115,14 +109,3 @@ Ja, Aspose.Words för .NET kräver en licens för full funktionalitet. Du kan k�
 
 ### Var kan jag hitta mer dokumentation om Aspose.Words för .NET?
 Detaljerad dokumentation finns tillgänglig [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

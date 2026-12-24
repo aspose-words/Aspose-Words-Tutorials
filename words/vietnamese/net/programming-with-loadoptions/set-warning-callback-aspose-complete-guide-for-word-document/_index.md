@@ -47,10 +47,6 @@ title: Đặt callback cảnh báo Aspose – Hướng dẫn đầy đủ về t
 url: /vi/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set warning callback aspose – Hướng Dẫn Toàn Diện cho Việc Tải Tài Liệu Word
 
 Bạn có bao giờ tự hỏi làm thế nào để **set warning callback aspose** để không bao giờ bỏ lỡ cảnh báo thay thế phông chữ nữa không? Bạn không phải là người duy nhất. Khi một tệp DOCX tham chiếu tới một phông chữ chưa được cài đặt, Aspose.Words sẽ im lặng thay thế nó, và nếu không có callback thích hợp, bạn có thể không bao giờ biết có gì đã thay đổi.
@@ -270,8 +266,3 @@ Hãy thử với các tệp DOCX của bạn, điều chỉnh `FontSettings`, v�
 
 - [Ghi lại Cảnh báo Thay thế Phông chữ trong Java với Aspose.Words – Hướng Dẫn Toàn Diện](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Cách Đặt LoadOptions trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

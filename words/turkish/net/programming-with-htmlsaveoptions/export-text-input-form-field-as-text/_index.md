@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metin Giriş Formu Alanını Metin Olarak Dışa Aktar
 
 ## giriiş
@@ -137,15 +131,3 @@ Kesinlikle! Aspose.Words, HTML çıktısını özelleştirmek için çeşitli se
 ### Aspose.Words .NET Core ile uyumlu mu?
 
 Evet, Aspose.Words .NET Core, .NET Framework ve diğer .NET platformlarıyla uyumludur.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

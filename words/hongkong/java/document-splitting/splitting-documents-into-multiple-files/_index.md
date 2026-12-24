@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將文檔拆分為多個文件
 
 ## 介紹
@@ -93,14 +87,3 @@ Aspose.Words 支援各種格式，如 DOCX、PDF、HTML 等。檢查 [文件](ht
 
 ### 我可以在 Web 應用程式中使用此程式碼嗎？
 絕對地！只需確保設定檔 I/O 操作所需的權限。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Cách thêm điều khiển ActiveX vào tài liệu Word bằng C#
 url: /vi/java/document-manipulation/how-to-add-activex-controls-to-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm điều khiển ActiveX vào tài liệu Word bằng C#
 
 Nếu bạn cần **how to add activex** vào một tệp Microsoft Word, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn sẽ thấy cách chèn một điều khiển ActiveX, thêm một nút lệnh, và cuối cùng **save document as docx** mà không rời khỏi IDE.
@@ -238,8 +234,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách thêm một điều khiển ActiveX vào Word bằng C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [Cách thêm nút lệnh một cách lập trình trong tài liệu Word](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [Tạo tài liệu Word một cách lập trình và thêm nút ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Skapa Word-dokument i Java – Infoga och dölja bilder med Aspose.Words
 url: /sv/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word‑dokument Java – Infoga och dölja bilder med Aspose.Words
 
 Har du någonsin funderat på hur du **skapar Word‑dokument java**‑projekt som måste bädda in en logotyp men hålla den osynlig för läsaren? Du är inte ensam. Oavsett om du genererar kontrakt, rapporter eller brev med kopplad utskick, kan förmågan att **infoga bild i docx** och sedan **dölja bild i word** vara en riktig livräddare.
@@ -277,17 +273,10 @@ Känn dig fri att experimentera, anpassa snippet‑en till ditt eget användning
 
 ![Diagram illustrating the flow of creating a Word document, inserting an image, hiding it, and saving the file](image.png)
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

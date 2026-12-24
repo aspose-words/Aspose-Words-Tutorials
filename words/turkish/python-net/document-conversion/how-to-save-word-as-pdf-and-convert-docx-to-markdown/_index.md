@@ -38,10 +38,6 @@ title: Word'ü PDF olarak kaydetme ve DOCX'i Markdown'a dönüştürme
 url: /tr/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PDF olarak kaydetme ve DOCX'i Markdown'a dönüştürme
 
 Eğer **Word'ü PDF olarak kaydetmeniz** ve aynı DOCX dosyasını Markdown'a dönüştürmeniz gerekiyorsa, bu öğretici size tek bir tekrarlanabilir iş akışı gösterir. Aspose.Words for Python'ın bozuk kaynak dosyalarını nasıl işleyebileceğini, denklemleri LaTeX olarak dışa aktarabileceğini ve PDF çıktısındaki yüzen şekiller üzerinde ince ayarlı kontrol sağlayabileceğini göreceksiniz.
@@ -207,8 +203,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Word'den LaTeX Dışa Aktarma: DOCX'i Markdown'a Dönüştür ve PDF Olarak Kaydet](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [C#'ta Word'ü PDF Olarak Kaydet – Şekil Dışa Aktarımlı DOCX'ten PDF'e Dönüştürme Tam Kılavuzu](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Word'den LaTeX Dışa Aktarma ve DOCX'i Markdown'a Dönüştürme](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

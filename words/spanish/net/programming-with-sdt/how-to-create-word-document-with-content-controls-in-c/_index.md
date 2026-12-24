@@ -35,10 +35,6 @@ title: Cómo crear un documento de Word con controles de contenido en C#
 url: /es/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un documento Word con controles de contenido en C#
 
 Si necesitas **crear un documento Word** que incluya controles de contenido estructurados, esta guía muestra cómo agregar una etiqueta de texto sin formato, **establecer texto de marcador de posición**, y **guardar el documento como docx** usando Aspose.Words para .NET. El ejemplo es completamente ejecutable y demuestra el enfoque recomendado para la generación programática de Word.
@@ -241,8 +237,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

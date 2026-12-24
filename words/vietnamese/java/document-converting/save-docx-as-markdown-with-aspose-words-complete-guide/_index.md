@@ -23,10 +23,6 @@ title: Lưu file docx thành markdown với Aspose.Words – Hướng dẫn đ�
 url: /vi/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx dưới dạng markdown – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **save docx as markdown** nhưng không chắc thư viện nào sẽ giữ nguyên các phương trình của bạn? Bạn không phải là người duy nhất; nhiều nhà phát triển gặp khó khăn này khi di chuyển nội dung dựa trên Word sang các trình tạo trang tĩnh hoặc cổng tài liệu.  
@@ -205,8 +201,3 @@ Hãy thoải mái thử nghiệm—đổi `LATEX` sang `Unicode`, bật nhúng h
 Chúc lập trình vui vẻ, và hy vọng tài liệu của bạn luôn đồng bộ!
 
 ![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

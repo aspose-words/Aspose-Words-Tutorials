@@ -56,10 +56,6 @@ title: Hoe Aspose te gebruiken om een afbeelding in te voegen en te verbergen in
 url: /nl/java/images-shapes/how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose te gebruiken om een afbeelding in te voegen en te verbergen in een Word‑document
 
 Als je een **aspose insert image** in een Word‑bestand moet invoegen terwijl je de afbeelding onzichtbaar houdt, laat deze gids je precies zien hoe. Je ziet een volledig Java‑voorbeeld dat een afbeelding invoegt, deze als verborgen markeert en het document opslaat zonder de lay‑out te beïnvloeden.  
@@ -215,8 +211,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe afbeelding in te voegen in docx en afbeelding te verbergen in Word met Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 - [Word‑document maken met een verborgen afbeelding in Java met Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
 - [Afbeelding verbergen in Word – stap‑voor‑stap Java‑gids met Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

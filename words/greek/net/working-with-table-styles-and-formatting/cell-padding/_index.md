@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κελιού πίνακα Word με συμπλήρωση στο Aspose.Words
 
 Το Aspose.Words για .NET κάνει την εργασία με έγγραφα του Word παιχνιδάκι! Αυτό το σεμινάριο δείχνει πώς να δημιουργήσετε έναν πίνακα του Word με ένα μορφοποιημένο κελί που περιλαμβάνει προσαρμοσμένη συμπλήρωση. Χρησιμοποιώντας το ισχυρό `DocumentBuilder` Στην κλάση, μπορείτε να ορίσετε εύκολα την αναπλήρωση για τα κελιά του πίνακα και να προσθέσετε επαγγελματικά μορφοποιημένο περιεχόμενο. Είτε αυτοματοποιείτε τη δημιουργία αναφορών, είτε δημιουργείτε σύνθετους πίνακες είτε πρότυπα Word, το Aspose.Words για .NET διασφαλίζει ότι οι εργασίες σας είναι αποτελεσματικές και απλές.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 Για να εκτελέσετε το παράδειγμα και να χρησιμοποιήσετε το Aspose.Words για .NET, ακολουθήστε τα εξής βήματα:  
 
@@ -46,12 +34,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

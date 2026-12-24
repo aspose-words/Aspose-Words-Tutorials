@@ -22,10 +22,6 @@ title: Πώς να προσθέσετε σκιά σε C# – Πλήρης οδη
 url: /el/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Σκιά σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Η προσθήκη σκιάς σε C# είναι μια συχνή ανάγκη όταν θέλετε τα γραφικά σας να ξεχωρίζουν από τη σελίδα. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα τις ακριβείς διαδικασίες για να ρυθμίσετε τη σκιά ενός σχήματος, συμπεριλαμβανομένου του πώς να ορίσετε την απόσταση σκιάς, να προσαρμόσετε τη θόλωση και να επιλέξετε το σωστό χρώμα.
@@ -250,8 +246,3 @@ dotnet run
 Κάθε παραλλαγή ενισχύει τις ίδιες βασικές έννοιες, ώστε να αισθάνεστε άνετα να προσαρμόζετε σκιάς για οποιοδήποτε σενάριο.  
 
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο, και καλή προγραμματιστική δουλειά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

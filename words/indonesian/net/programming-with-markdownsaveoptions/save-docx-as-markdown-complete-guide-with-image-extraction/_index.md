@@ -48,10 +48,6 @@ title: Simpan docx sebagai markdown – Panduan Lengkap dengan Ekstraksi Gambar
 url: /id/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as markdown – Panduan Lengkap dengan Ekstraksi Gambar
 
 Pernah bertanya-tanya bagaimana cara **save docx as markdown** tanpa kehilangan gambar yang tersembunyi di dalam file Word Anda? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mencoba mengubah dokumen rich‑text menjadi markdown bersih dan berakhir dengan tautan gambar yang rusak.  
@@ -296,8 +292,3 @@ Dari sini Anda dapat:
 
 - [Cara Menyematkan Gambar dalam Markdown Saat Mengonversi DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Simpan Gambar Word – Konversi Word ke Markdown dengan Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: C#'ta boş bir Word belgesi oluşturma ve gizli bir elips şekli ekleme
 url: /tr/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile boş Word belgesi oluşturma ve gizli elips şekli ekleme
 
 Eğer **görünmez bir grafik içeren boş bir Word belgesi** oluşturmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Eğitim sonunda, boş gibi görünen ancak içinde gizli bir elips şekli barındıran bir .docx dosyanız olacak.
@@ -225,16 +221,9 @@ Farklı şekiller ve görünürlük ayarlarıyla deney yapın; gizli içerik, Wo
 
 Kodlamanın tadını çıkarın!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Aspose.Words for .NET ile Word Belgesine Grup Şekli Ekleme](/words/english/net/working-with-shapes/add-group-shape/)
 - [Gölgelendirilmiş Dikdörtgen ile Word Belgesi Oluşturma – Adım‑adım Kılavuz](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,13 +7,6 @@ weight: 10
 url: /net/add-content-using-documentbuilder/insert-paragraph/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Paragraph In Word Document
 
 ## Introduction
@@ -84,15 +77,3 @@ Congratulations! You've successfully inserted a formatted paragraph into a Word 
 
 ### Where can I find more help and support for Aspose.Words for .NET?
 Visit the [Aspose.Words forum](https://forum.aspose.com/c/words/8) for community support and discussions.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

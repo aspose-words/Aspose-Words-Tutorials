@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ील्ड स्तर पर लोकेल निर्दिष्ट करें
 
 ## परिचय
@@ -108,14 +102,3 @@ Aspose.Words में लोकेल आईडी एक संख्यात
 ### मैं Aspose.Words लाइब्रेरी को नवीनतम संस्करण में कैसे अपडेट करूं?
 
 आप .NET के लिए Aspose.Words का नवीनतम संस्करण यहाँ से डाउनलोड कर सकते हैं। [डाउनलोड पृष्ठ](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

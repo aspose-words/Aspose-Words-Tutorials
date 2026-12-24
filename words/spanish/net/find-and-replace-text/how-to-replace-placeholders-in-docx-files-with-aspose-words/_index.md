@@ -33,10 +33,6 @@ title: Cómo reemplazar marcadores de posición en archivos docx con Aspose.Word
 url: /es/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo reemplazar marcadores de posición en archivos docx con Aspose.Words
 
 Si necesita **reemplazar marcadores de posición en docx** archivos, esta guía le muestra cómo hacerlo con Aspose.Words para .NET. También aprenderá a **llenar una plantilla de Word con datos** para que pueda generar documentos personalizados automáticamente.
@@ -277,8 +273,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Insertar imagen en línea en documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insertar fecha de encabezado dinámica en documento Word usando Aspose.Words para .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Crear documento Word en blanco con Aspose.Words – Guía paso a paso](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

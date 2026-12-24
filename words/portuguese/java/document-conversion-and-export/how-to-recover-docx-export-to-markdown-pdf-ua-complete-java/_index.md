@@ -23,10 +23,6 @@ title: Como Recuperar DOCX, Exportar para Markdown e PDF/UA – Guia Completo de
 url: /pt/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Recuperar DOCX, Exportar para Markdown & PDF/UA – Guia Java Completo
 
 Já se perguntou **como recuperar docx** arquivos que podem estar corrompidos? Talvez você tenha tentado abrir um documento Word e recebeu aquela temida mensagem “arquivo está danificado”. Na minha experiência, a dor de um DOCX quebrado pode ser evitada com algumas linhas de código Java — especialmente quando você está usando uma biblioteca que suporta modo de recuperação.  
@@ -208,8 +204,3 @@ Execute esta classe a partir da sua IDE ou linha de comando — certifique‑se 
 | **Posso exportar para outros sabores de markdown?** | Sim — `MarkdownSaveOptions` também suporta markdown no estilo GitHub via `setSaveFormat(SaveFormat.MARKDOWN)`. A exportação LaTeX permanece a mesma. |
 | **Preciso definir texto alternativo para imagens para atender ao PDF/UA?** | Absolutamente. Após o carregamento, itere sobre nós `Shape` do tipo `IMAGE` e chame `setAlternativeText("Description")`. Isso garante que o PDF passe na verificação de *texto alternativo*. |
 | **Como lidar com documentos grandes sem estourar a memória? |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

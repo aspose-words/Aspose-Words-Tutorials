@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất URL Cid cho Tài nguyên Mhtml
 
 ## Giới thiệu
@@ -114,14 +108,3 @@ Chắc chắn rồi! Bạn có thể tạo một tập lệnh để tự động
 
 ### Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?
 Nếu bạn cần hỗ trợ, hãy truy cập diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/words/8) để được hỗ trợ từ cộng đồng và các nhà phát triển Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

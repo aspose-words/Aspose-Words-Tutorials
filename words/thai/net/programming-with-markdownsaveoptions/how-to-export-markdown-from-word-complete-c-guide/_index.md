@@ -21,10 +21,6 @@ title: วิธีส่งออก Markdown จาก Word – คู่ม�
 url: /th/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก markdown จาก Word ด้วย Aspose.Words
 
 เคยสงสัย **วิธีส่งออก markdown** จากเอกสาร Word โดยไม่สูญเสียรูปภาพที่สำคัญของคุณหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามบ่อยว่า *“ฉันสามารถแปลง Word เป็น markdown และยังคงเก็บรูปภาพไว้ในที่ปลอดภัยได้หรือไม่?”* คำตอบสั้นคือ **ใช่**, และคำตอบยาวคือโค้ดสแนป C# ที่เรียบร้อยซึ่งทำหน้าที่หนักให้คุณ.
@@ -194,8 +190,3 @@ WordToMarkdownConverter.Convert(
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองเปลี่ยน `UploadToCloud` ตัวแทนด้วยการเรียก Azure Blob จริง, หรือทดลองอัปโหลดแบบ async สำหรับชุดใหญ่. รูปแบบยังคงเดิม; เพียงรายละเอียดการจัดเก็บที่เปลี่ยน.
 
 หากคุณเจออุปสรรคใด ๆ, ฝากคอมเมนต์ด้านล่าง—ขอให้เขียนโค้ดอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

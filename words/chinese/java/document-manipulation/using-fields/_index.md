@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用字段
 
- 
 ## Aspose.Words for Java 中字段使用简介
 
 在本分步指南中，我们将探索如何在 Aspose.Words for Java 中使用字段。字段是功能强大的占位符，可以动态地将数据插入到您的文档中。我们将涵盖各种场景，包括基本字段合并、条件字段、图像处理以及交替行格式。我们将为每个场景提供 Java 代码片段和说明。
@@ -128,14 +121,3 @@ Aspose.Words for Java 中的条件字段允许您根据特定条件有条件地�
 ### Aspose.Words for Java 是否与不同的 Java IDE 兼容？
 
 是的，Aspose.Words for Java 与各种 Java 集成开发环境 (IDE) 兼容，例如 Eclipse、IntelliJ IDEA 和 NetBeans。您可以将其集成到您常用的 IDE 中，以简化您的文档处理任务。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

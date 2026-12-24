@@ -23,10 +23,6 @@ title: cara mengekspor LaTeX dari DOCX – Panduan Mengonversi Word ke TXT
 url: /id/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-txt-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengekspor latex dari DOCX – Panduan Mengonversi Word ke TXT
 
 Pernah bertanya-tanya **cara mengekspor latex** dari file Word tanpa kehilangan persamaan yang rumit? Anda bukan satu-satunya. Dalam banyak proyek ilmiah, dokumen sumber berada dalam format *.docx* sementara alur kerja berikutnya mengharapkan potongan LaTeX yang disisipkan dalam file teks biasa. Kabar baiknya? Dengan beberapa baris kode C# Anda dapat **mengonversi docx ke txt**, mempertahankan setiap persamaan Word sebagai LaTeX bersih, dan menghasilkan file *.txt* yang siap pakai.
@@ -165,8 +161,3 @@ Dalam beberapa baris kode Anda telah mempelajari **cara mengekspor latex** dari 
 - **Jelajahi Format Lain:** Aspose.Words juga mendukung `HtmlSaveOptions`, `MarkdownSaveOptions`, dan lainnya—sempurna jika Anda perlu menyajikan konten di web.
 
 Silakan bereksperimen, ubah `TxtSaveOptions`, dan bagikan temuan Anda. Jika Anda menemukan kejanggalan atau memiliki ide perbaikan, tinggalkan komentar di bawah. Selamat coding, dan nikmati jembatan mulus antara Word dan LaTeX!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

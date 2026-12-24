@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Advertencia de devolución de llamada en un documento de Word
 
 ## Introducción
@@ -112,14 +106,3 @@ Las advertencias pueden incluir problemas relacionados con funciones no compatib
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.Words para .NET?
 Puedes consultar el [documentación](https://reference.aspose.com/words/net/) para obtener información detallada y ejemplos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

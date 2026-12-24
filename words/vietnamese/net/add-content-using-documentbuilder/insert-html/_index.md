@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Html vào tài liệu Word
 
 ## Giới thiệu
@@ -116,14 +110,3 @@ Bạn có thể bắt đầu với một [dùng thử miễn phí](https://relea
 
 ### Tôi có thể tìm thêm hướng dẫn và ví dụ ở đâu?  
 Các [tài liệu](https://reference.aspose.com/words/net/) Và [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8) là nơi tuyệt vời để bắt đầu tìm kiếm hướng dẫn chi tiết hơn và nhận được sự hỗ trợ của cộng đồng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Δημιουργία εγγράφου συμβατού με PDF/UA-2 – 
 url: /el/java/document-conversion-and-export/create-pdf-ua-2-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Συμβατικού Εγγράφου PDF/UA-2 – Πλήρης Οδηγός Java
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε έγγραφο συμβατό με PDF/UA-2** από ένα αρχείο Word αλλά δεν ήσασταν σίγουροι ποια κλήση API θα έκανε τη βαριά δουλειά; Δεν είστε μόνοι. Τα πρότυπα προσβασιμότητας όπως το PDF/UA‑2 μπορεί να φαίνονται σαν λαβύρινθος, ειδικά όταν διαχειρίζεστε τη μετατροπή εγγράφων σε ένα έργο Java.
@@ -248,8 +244,3 @@ All of these build on the core pattern we just covered: load → configure → s
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

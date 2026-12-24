@@ -37,10 +37,6 @@ title: Hoe lettertypevervanging uit te voeren in een document met C#
 url: /nl/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypevervanging in document – volledige C#‑handleiding
 
 Als u **font substitution in document** nodig heeft om legacy Chinese bestanden correct weer te geven, laat deze gids u precies zien hoe u dit doet. Door de juiste tekencodering te configureren en een verouderd lettertype te vervangen door een modern lettertype, garandeert u dat de uiteindelijke DOCX wordt weergegeven zoals bedoeld.
@@ -234,8 +230,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

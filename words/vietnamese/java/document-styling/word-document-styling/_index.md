@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểu dáng tài liệu Word
-
 
 Nếu bạn đang muốn cải thiện giao diện trực quan của tài liệu và tạo ra các đầu ra chuyên nghiệp và phong cách bằng Aspose.Words for Java, bạn đã đến đúng nơi rồi. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá quy trình định dạng tài liệu và xử lý tài liệu bằng Aspose.Words for Java. Cho dù bạn là một nhà phát triển Java dày dạn kinh nghiệm hay chỉ mới bắt đầu, bạn sẽ thấy hướng dẫn này hữu ích trong việc biến tài liệu của mình thành các tác phẩm nghệ thuật được định dạng tốt và đẹp mắt.
 
@@ -179,8 +172,6 @@ builder.writeln("Item 2");
 ### 2. Thiết kế và định dạng bảng
 
 Aspose.Words for Java cho phép bạn tạo và định dạng bảng theo chương trình.
-
-
 
 ```java
 import com.aspose.words.Table;
@@ -383,15 +374,3 @@ Aspose.Words for Java là một công cụ mạnh mẽ giúp các nhà phát tri
    Có, Aspose cung cấp phiên bản dùng thử miễn phí của thư viện để người dùng đánh giá các tính năng trước khi quyết định mua.
 
 ---
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

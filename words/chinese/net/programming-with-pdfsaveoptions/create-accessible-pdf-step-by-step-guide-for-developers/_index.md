@@ -20,10 +20,6 @@ title: 创建可访问的 PDF – 开发者分步指南
 url: /zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可访问的 PDF – 完整 C# 教程
 
 是否曾想过 **创建可访问的 PDF** 文件而不需要花费数小时研读规范？你并不孤单。许多开发者需要 **让 PDF 可访问** 以供屏幕阅读器使用，但相关 API 常常让人摸不着头脑。
@@ -219,8 +215,3 @@ namespace AccessiblePdfDemo
 动手尝试一下，挑战几份 PDF，看看多快就能通过 PDF/UA 检查。如果遇到问题，`PdfValidator` 的错误信息通常非常明确——按照提示操作即可恢复。
 
 **准备好提升你的文档流水线了吗？** 在评论中留下你的使用场景，或分享一段你正在尝试让其可访问的棘手 PDF 代码片段。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

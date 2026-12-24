@@ -7,13 +7,6 @@ weight: 10
 url: /net/document-formatting/multilevel-list-formatting/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Multilevel List Formatting In Word Document
 
 ## Introduction
@@ -138,15 +131,3 @@ You can dynamically change the indentation level by using `ListIndent` and `List
 
 ### Can I create multilevel lists in other document formats like PDF?
 Yes, Aspose.Words supports saving documents in various formats including PDF, maintaining the formatting.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

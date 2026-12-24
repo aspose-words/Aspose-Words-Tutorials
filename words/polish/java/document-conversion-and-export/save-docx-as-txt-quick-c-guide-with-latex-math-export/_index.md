@@ -25,10 +25,6 @@ title: Zapisz docx jako txt – Szybki przewodnik C# z eksportem matematyki LaTe
 url: /pl/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako txt – Kompletny samouczek C# (w tym eksport matematyki LaTeX)
 
 Zastanawiałeś się kiedyś, jak **save docx as txt** zrobić, nie tracąc matematyki, którą spędziłeś godziny na wpisywaniu? Nie jesteś sam. Wielu programistów potrzebuje zwykłego zrzutu tekstowego pliku Word *i* czystej reprezentacji LaTeX równań w nim zawartych. W tym przewodniku przeprowadzimy Cię przez zwięzłe, gotowe do produkcji rozwiązanie, które robi obie rzeczy.
@@ -189,8 +185,3 @@ Właśnie pokazaliśmy, jak **save docx as txt** zachowując każde równanie w 
 Co dalej? Spróbuj połączyć tę konwersję z generatorem stron statycznych, aby automatycznie budować dokumentację gotową do LaTeX, lub wprowadź wynik TXT do własnego parsera, który wyodrębni tylko równania do bazy danych skoncentrowanej na matematyce. Możesz także zbadać **convert word file txt** dla korpusów wielojęzycznych lub poeksperymentować z flagą `convert word math latex` w złożonych pracach naukowych.
 
 Śmiało zostaw komentarz, jeśli napotkasz problem, lub podziel się własnymi usprawnieniami. Szczęśliwego kodowania, niech Twoje pliki tekstowe będą zawsze czyste, a LaTeX bezbłędny!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

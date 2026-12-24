@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テーブルの位置を取得する
 
 ## 導入
@@ -110,14 +104,3 @@ Aspose.Words for .NETはVisual StudioのNuGetパッケージマネージャー�
 ### 試用版はありますか？
 
 はい、 [無料トライアル](https://releases.aspose.com/) または [一時ライセンス](https://purchase.aspose.com/temporary-license/) Aspose.Words for .NET を試してみます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

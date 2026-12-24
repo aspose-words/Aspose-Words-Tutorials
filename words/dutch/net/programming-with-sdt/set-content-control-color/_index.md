@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoudsbesturingskleur instellen
 
 ## Invoering
@@ -102,14 +96,3 @@ Aspose.Words ondersteunt geen directe gebeurtenisafhandeling voor SDT's. U kunt 
 ### Is het mogelijk om een SDT uit een document te verwijderen?
 
 Ja, u kunt een SDT verwijderen door de `Remove()` methode op het bovenliggende knooppunt van de SDT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Πώς να χρησιμοποιήσετε τον μεταφραστή γ
 url: /el/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε τον μεταφραστή για αυτοματοποιημένη μετάφραση εγγράφων σε C#
 
 Αν χρειάζεστε **πώς να χρησιμοποιήσετε τον μεταφραστή** για γρήγορη, αξιόπιστη γλωσσική μετατροπή, αυτός ο οδηγός σας δείχνει ακριβώς αυτό. Θα δείτε πώς να μεταφράσετε ένα αρχείο DOCX στα Ισπανικά χρησιμοποιώντας το γενετικό μοντέλο της Google, μετατρέποντας μια χειροκίνητη διαδικασία αντιγραφής‑επικόλλησης σε μια πλήρως αυτοματοποιημένη γραμμή εργασίας μετάφρασης εγγράφων.
@@ -200,8 +196,3 @@ Translation complete. Output saved to output.docx
 Τα παρακάτω σεμινάρια καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

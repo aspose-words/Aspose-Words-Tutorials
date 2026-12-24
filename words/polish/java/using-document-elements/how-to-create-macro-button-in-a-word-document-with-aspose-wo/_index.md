@@ -61,10 +61,6 @@ title: Jak utworzyć przycisk makra w dokumencie Word przy użyciu Aspose.Words 
 url: /pl/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć przycisk makra w dokumencie Word przy użyciu Aspose.Words dla Javy
 
 Jeśli potrzebujesz **utworzyć przycisk makra** w pliku Word, ten przewodnik przeprowadzi Cię przez dokładne wymagane kroki. Nauczysz się **wstawiać przycisk polecenia**, **ustawiać tekst przycisku** oraz **powiązać makro z przyciskiem**, aby dokument stał się w pełni interaktywny.
@@ -252,8 +248,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to insert command button in a Word document using Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Word opslaan als PDF met Aspose Words – Complete C#‑gids
 url: /nl/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als PDF met Aspose Words – Complete C#‑gids
 
 Heb je je ooit afgevraagd hoe je **Word als PDF** kunt opslaan zonder verlies van lay‑out? Misschien heb je een paar gratis converters geprobeerd en eindigde je met verkeerd geplaatste afbeeldingen of kapotte tabellen. Die frustratie komt veel voor, vooral bij zwevende vormen die graag rondhoppen.  
@@ -198,8 +194,3 @@ In slechts een paar regels C# weet je nu hoe je **Word als PDF** betrouwbaar kun
 Voel je vrij om de code aan te passen, eigen logging toe te voegen, of het te integreren in een web‑API. De mogelijkheden zijn eindeloos zodra je een solide basis hebt voor *convert word document pdf*‑taken.
 
 Happy coding, en moge je PDF‑bestanden altijd exact renderen zoals je verwacht!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Come creare un controllo di contenuto in C# con Aspose.Words
 url: /it/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un controllo contenuto in C# con Aspose.Words
 
 Se hai bisogno di **come creare un controllo contenuto** in un documento Word in modo programmatico, questa guida ti mostra esattamente come fare. Vedrai come aggiungere un SDT, impostare un segnaposto, scrivere testo predefinito e inserire un controllo di testo semplice—tutto con Aspose.Words per .NET.
@@ -225,8 +221,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

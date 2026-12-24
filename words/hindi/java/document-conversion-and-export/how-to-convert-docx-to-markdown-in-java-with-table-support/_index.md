@@ -36,10 +36,6 @@ title: जावा में टेबल सपोर्ट के साथ d
 url: /hi/java/document-conversion-and-export/how-to-convert-docx-to-markdown-in-java-with-table-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में टेबल समर्थन के साथ docx को markdown में कैसे बदलें
 
 यदि आपको **convert docx to markdown** जल्दी से करना है, तो यह गाइड Aspose.Words for Java का उपयोग करके एक पूर्ण समाधान दिखाता है। आप सीखेंगे कि **save Word as markdown** कैसे किया जाता है, टेबल को HTML के रूप में निर्यात करके संरक्षित किया जाता है, और एक साफ़ `.md` फ़ाइल उत्पन्न की जाती है जो static‑site generators या documentation pipelines के लिए तैयार है।
@@ -232,8 +228,3 @@ public class DocxToMarkdown {
 - [Word इमेज निकालें और सहेजें – Aspose.Words for Java API का उपयोग करके DOCX को Markdown में बदलें](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Aspose.Words for Java के साथ DOCX को Markdown में बदलें – DOCX को Markdown के रूप में सहेजें](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
 - [Word को Markdown के रूप में सहेजें – Aspose.Words के साथ टेबल को HTML में निर्यात करें](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

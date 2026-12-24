@@ -67,10 +67,6 @@ title: Вставка слова «pie chart» в Java — полное руко
 url: /ru/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка круговой диаграммы в Java – полное руководство
 
 Если вам нужно **вставить круговую диаграмму** в файл DOCX, этот учебник покажет, как это сделать с помощью Aspose.Words for Java. Вы увидите полный процесс от создания документа до настройки диаграммы, чтобы сектор был «взрывным», размер отверстия был установлен в ноль, а сектор выделен.
@@ -219,8 +215,3 @@ public class PieChartFormattingDemo {
 - [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Использование Word Chart API](/words/english/net/programming-with-charts/)
 - [Вставка пузырьковой диаграммы в Word с помощью Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

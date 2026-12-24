@@ -19,10 +19,6 @@ title: إضافة ظل إلى الشكل في Word – دليل Aspose.Words ا�
 url: /ar/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ظل إلى الشكل في Word – دليل Aspose.Words الكامل
 
 هل احتجت يومًا إلى **إضافة ظل إلى الشكل** في مستند Word لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—فالمطورون غالبًا ما يسألون *كيف تغير لون الظل في Word* عندما يرغبون في لمسة بصرية إضافية.  
@@ -239,8 +235,3 @@ System.Console.WriteLine($"Blur: {s.BlurRadius}, OffsetX: {s.OffsetX}, OffsetY: 
 إذا وجدت هذا الدليل مفيدًا، شاركه مع زملائك، ضع نجمة على مستودع Aspose.Words، أو اترك تعليقًا بتجاربك الخاصة. برمجة سعيدة!  
 
 ![شكل Word بظل أزرق – مثال إضافة ظل إلى الشكل](https://example.com/images/shape-shadow.png "مثال إضافة ظل إلى الشكل")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

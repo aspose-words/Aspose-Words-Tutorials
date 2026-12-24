@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक चार्ट में एकल चार्ट श्रृंखला को अनुकूलित करें
 
 ## परिचय
@@ -130,14 +124,3 @@ Aspose.Words for .NET एक शक्तिशाली लाइब्रे�
 
 ### मैं अधिक दस्तावेज कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/words/net/) अधिक विस्तृत मार्गदर्शिका और उदाहरण के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

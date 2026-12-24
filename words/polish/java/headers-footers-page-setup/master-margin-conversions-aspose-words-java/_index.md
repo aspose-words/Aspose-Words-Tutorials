@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersje głównych marginesów w Aspose.Words dla Java: Kompletny przewodnik po ustawieniach strony
 
 ## Wstęp
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Ten przewodnik zawiera kompleksowy przegląd konwersji marginesów stron przy użyciu Aspose.Words for Java. Postępując zgodnie ze strukturalnym podejściem i przykładami, możesz wydajnie zarządzać układami dokumentów w swoich aplikacjach.
 
 **Następne kroki:** Poznaj dodatkowe funkcje Aspose.Words, aby jeszcze bardziej zwiększyć możliwości przetwarzania dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

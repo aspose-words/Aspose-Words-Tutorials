@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件產生器在 Word 文件中插入書籤
 
 ## 介紹
@@ -121,14 +115,3 @@ Word 文件中的書籤是一種標記或占位符，您可以使用它快速跳
 
 ### Aspose.Words for .NET 可以免費使用嗎？
 Aspose.Words for .NET 是一款商業產品，但您可以從 [這裡](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

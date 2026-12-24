@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok egyesítése
 
 ## Bevezetés
@@ -121,14 +115,3 @@ Természetesen! Létrehozhatsz egy szkriptet, amely automatizálja ezt a folyama
 ### Hol kérhetek segítséget, ha problémákba ütközöm?
 
 A [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8) nagyszerű hely segítségért és gyakori problémák megoldásának megtalálásához.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

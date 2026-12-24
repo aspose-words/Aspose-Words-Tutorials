@@ -46,10 +46,6 @@ title: Java와 Aspose.Words를 사용하여 Word에서 차트 만드는 방법
 url: /ko/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Words를 사용하여 Word에서 차트 만들기
 
 Java 애플리케이션에서 **Word에 차트 만들기**가 필요하다면, 이 가이드는 전체 과정을 단계별로 안내합니다. 방사형 차트를 추가하고, 필요에 따라 시리즈 데이터를 채우며, 마지막으로 Aspose.Words for Java 라이브러리를 사용해 **문서를 docx로 저장**하는 방법을 보여줍니다.
@@ -204,8 +200,3 @@ Word에서 `RadialChartDemo.docx`를 엽니다:
 - [Aspose.Words for Java를 사용하여 열 차트 만들기](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words로 빈 Word 문서 만들기 – 단계별 가이드](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Word Document Java – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

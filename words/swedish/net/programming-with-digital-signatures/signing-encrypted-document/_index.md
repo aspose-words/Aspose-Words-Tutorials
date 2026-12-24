@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signera krypterat Word-dokument
 
 ## Introduktion
@@ -117,14 +111,3 @@ Ja, Aspose.Words låter dig även lägga till synliga digitala signaturer.
 
 ### Finns det något sätt att verifiera signaturen?
 Ja, du kan använda `DigitalSignatureUtil.Verify` metod för att verifiera signaturer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

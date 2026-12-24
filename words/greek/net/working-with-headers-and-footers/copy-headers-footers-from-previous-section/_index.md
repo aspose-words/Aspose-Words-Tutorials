@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή κεφαλίδων, υποσέλιδων από την προηγούμενη ενότητα
 
 ## Εισαγωγή
@@ -115,14 +109,3 @@ doc.Save("OutputDocument.docx");
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμαστική έκδοση για το Aspose.Words για .NET;
 
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από το [σελίδα λήψης](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

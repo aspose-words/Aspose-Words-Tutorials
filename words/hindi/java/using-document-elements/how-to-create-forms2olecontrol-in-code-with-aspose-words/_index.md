@@ -63,10 +63,6 @@ title: Aspose.Words के साथ कोड में forms2olecontrol कै
 url: /hi/java/using-document-elements/how-to-create-forms2olecontrol-in-code-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ कोड में forms2olecontrol कैसे बनाएं
 
 यदि आपको **कोड में forms2olecontrol बनाना** है, तो यह गाइड Aspose.Words .NET API का उपयोग करके इसे कैसे किया जाए, दिखाता है। चाहे आप एक ActiveX कमांड बटन की आवश्यकता वाले टेम्पलेट को ऑटोमेट कर रहे हों या आप प्रोग्रामेटिक रूप से Word दस्तावेज़ को समृद्ध बनाना चाहते हों, नीचे दिए गए चरण नियंत्रण को सम्मिलित करने से लेकर उसकी उपस्थिति को कॉन्फ़िगर करने तक सब कुछ कवर करते हैं।
@@ -286,8 +282,3 @@ namespace Forms2OleControlDemo
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

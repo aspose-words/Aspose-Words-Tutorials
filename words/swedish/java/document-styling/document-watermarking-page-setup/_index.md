@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vattenstämpel för dokument och sidinställningar
 
 ## Introduktion
@@ -149,14 +143,3 @@ Du kan centrera text i sidhuvudet eller sidfoten genom att använda metoden setA
 den här omfattande guiden har vi utforskat konsten att vattenmärka dokument och skapa sidinställningar med hjälp av Aspose.Words för Java. Beväpnad med de medföljande källkodsavsnitten och insikterna har du nu verktygen för att manipulera och formatera dina dokument med finess. Aspose.Words för Java ger dig möjlighet att skapa professionella, varumärkesbyggda dokument skräddarsydda efter dina exakta specifikationer.
 
 Att bemästra dokumenthantering är en värdefull färdighet för utvecklare, och Aspose.Words för Java är din pålitliga följeslagare på denna resa. Börja skapa fantastiska dokument idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Words में दस्तावेज़ों को जोड़ना और जोड़ना
-
 
 ## जावा के लिए Aspose.Words में दस्तावेज़ों को जोड़ने और जोड़ने का परिचय
 
@@ -149,14 +142,3 @@ Aspose.Words for Java दस्तावेज़ों को जोड़न�
 ### यदि मैं दस्तावेजों के बीच हेडर और फूटर को लिंक/अनलिंक करना चाहूं तो क्या होगा?
 
 आप हेडर और फ़ुटर को लिंक कर सकते हैं `linkToPrevious(true)` या उन्हें अनलिंक करें `linkToPrevious(false)` जरुरत के अनुसार।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

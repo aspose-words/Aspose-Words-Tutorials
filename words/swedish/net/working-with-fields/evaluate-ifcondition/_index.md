@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utvärdera IF-villkor
 
 ## Introduktion
@@ -108,14 +102,3 @@ Ja, du kan använda komplexa villkor med OM-fältet genom att ange olika uttryck
 
 ### Var kan jag hitta mer information om Aspose.Words för .NET?
 För mer information kan du besöka [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/), eller utforska ytterligare resurser och supportalternativ som tillhandahålls av Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Dấu Bidi vào Tài liệu Word
 
 ## Giới thiệu
@@ -98,14 +92,3 @@ Trong ví dụ được cung cấp, tài liệu được lưu dưới dạng t�
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho .NET ở đâu?
 Bạn có thể khám phá thêm về Aspose.Words cho .NET thông qua [Tài liệu Aspose](https://reference.aspose.com/words/net/) và truy cập [Diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8) để được trợ giúp thêm.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

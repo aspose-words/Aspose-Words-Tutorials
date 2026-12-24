@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Docx sang Txt
 
 ## Giới thiệu
@@ -105,16 +99,3 @@ Có, Aspose.Words for .NET hỗ trợ chuyển đổi tệp DOCX sang nhiều đ
 ### Tôi có thể tìm thêm hướng dẫn và hỗ trợ cho Aspose.Words dành cho .NET ở đâu?
 
 Bạn có thể tìm thêm hướng dẫn trên [Tài liệu Aspose](https://reference.aspose.com/words/net/)và để được hỗ trợ, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从流应用许可证
 
 ## 介绍
@@ -106,15 +100,3 @@ catch (Exception e)
 
 ###5. 我可以从其他来源（例如网络流）应用许可证吗？
 是的，同样的原则适用。只需确保流包含许可证文件数据即可。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

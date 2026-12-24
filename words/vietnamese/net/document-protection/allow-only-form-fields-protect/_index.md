@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ cho phép bảo vệ các trường biểu mẫu trong tài liệu Word
 
 ## Giới thiệu
@@ -107,15 +101,3 @@ Nếu sử dụng mật khẩu không đúng, tài liệu vẫn sẽ được b�
 
 ###	 Tôi có thể kiểm tra bằng chương trình xem một tài liệu có được bảo vệ hay không?  
 Có, bạn có thể sử dụng `doc.ProtectionType` thuộc tính để kiểm tra trạng thái bảo vệ của tài liệu.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

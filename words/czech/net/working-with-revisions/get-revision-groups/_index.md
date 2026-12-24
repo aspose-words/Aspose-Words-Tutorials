@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat skupiny revizí
 
 ## Zavedení
@@ -110,14 +104,3 @@ Ano, můžete získat podporu od komunity Aspose [zde](https://forum.aspose.com/
 ### Jak si mohu koupit Aspose.Words pro .NET?
 
 Můžete si zakoupit Aspose.Words pro .NET [zde](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

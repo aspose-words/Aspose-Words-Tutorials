@@ -69,10 +69,6 @@ title: Lưu file docx dưới dạng markdown và xuất các phương trình sa
 url: /vi/python/document-conversion/save-docx-as-markdown-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx dưới dạng markdown và xuất các phương trình sang LaTeX
 
 Nếu bạn cần **lưu docx dưới dạng markdown** đồng thời giữ nguyên các phương trình Office Math phức tạp, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bằng cách cấu hình đúng chế độ xuất, bạn có thể **chuyển đổi các phương trình Word sang latex** và tạo ra một tệp Markdown sạch sẽ, hoạt động với bất kỳ trình tạo site tĩnh nào hoặc quy trình tài liệu nào.
@@ -244,9 +240,3 @@ Chúc lập trình vui vẻ, và tận hưởng cầu nối liền mạch từ W
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

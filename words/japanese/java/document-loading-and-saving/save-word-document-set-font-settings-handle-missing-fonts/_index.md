@@ -22,10 +22,6 @@ title: Word文書を保存 – フォント設定を行い、欠落フォント�
 url: /ja/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文書を保存 – フォント設定を行い、欠損フォントに対処する
 
 ソースファイルで使用されているフォントがサーバーに存在しない状態で **Word 文書を保存** したことはありませんか？ これは自動化パイプラインを頭痛の種に変えてしまう一般的な問題です。  
@@ -206,8 +202,3 @@ public class SaveWordWithFontHandling {
 ```
 
 プログラムを実行し、コンソールに出力される **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

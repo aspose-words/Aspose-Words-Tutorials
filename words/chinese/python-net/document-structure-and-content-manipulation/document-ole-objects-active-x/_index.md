@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中嵌入 OLE 对象和 ActiveX 控件
 
-
 在当今的数字时代，创建内容丰富且交互性强的文档对于有效沟通至关重要。Aspose.Words for Python 提供了一套强大的工具集，可让您将 OLE（对象链接与嵌入）对象和 ActiveX 控件直接嵌入到 Word 文档中。此功能开启了无限可能，让您可以创建集成电子表格、图表、多媒体等功能的文档。在本教程中，我们将引导您完成使用 Aspose.Words for Python 嵌入 OLE 对象和 ActiveX 控件的过程。
-
 
 ## Aspose.Words for Python入门
 
@@ -78,14 +70,3 @@ doc.save(ARTIFACTS_DIR + "WorkingWithOleObjectsAndActiveX.insert_ole_object.docx
 ## 结论
 
 使用 Aspose.Words for Python 集成 OLE 对象和 ActiveX 控件，为创建动态交互式 Word 文档开辟了无限可能。无论您是想嵌入电子表格、多媒体还是交互式表单，此功能都能帮助您有效地表达想法。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

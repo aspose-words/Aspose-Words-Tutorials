@@ -69,10 +69,6 @@ title: Создать круговую диаграмму с пользоват�
 url: /ru/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание круговой диаграммы с пользовательским размером, метками данных и вращением в Java
 
 Если вам нужно **create pie chart** в Java, это руководство проведёт вас через весь процесс. Вы узнаете, как **set chart size**, включить **show percentages pie chart**, добавить **data labels pie chart** и **rotate pie chart slice**, чтобы первый сегмент начинался под углом 45 градусов.
@@ -247,8 +243,3 @@ chart.setFirstSliceAngle(45);
 - [как вставить круговую диаграмму в Word – добавить процент метки данных](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Как разорвать сегмент круговой диаграммы в Java – учебник по Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Вставка круговой диаграммы в Java – разрыв, вращение и выделение сегментов](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

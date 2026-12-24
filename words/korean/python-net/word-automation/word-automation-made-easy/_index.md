@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 단어 자동화를 간편하게
 
 ## 소개
@@ -185,14 +179,3 @@ A6: 네, Aspose.Words for Python을 사용하면 Word 문서에 이미지를 쉽
 
 ### Aspose.Words는 클라우드 기반 문서 조작을 지원합니까?
 네, Aspose.Words는 클라우드 플랫폼과 완벽하게 통합되므로 클라우드 기반 애플리케이션에 매우 적합한 선택입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

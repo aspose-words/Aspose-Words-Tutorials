@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم المستندات باستخدام Content Builder لتحقيق الدقة
-
 
 يوفر Aspose.Words for Python واجهة برمجة تطبيقات قوية للعمل مع مستندات Word، مما يتيح لك أداء مهام متنوعة بكفاءة. من أهم ميزاته تقسيم المستندات باستخدام Content Builder، مما يساعد على تحقيق الدقة والتنظيم في مستنداتك. في هذا البرنامج التعليمي، سنستكشف كيفية استخدام Aspose.Words for Python لتقسيم المستندات باستخدام وحدة Content Builder.
 
@@ -110,15 +103,3 @@ for section in sections:
 
 ### أين يمكنني الوصول إلى الوثائق والتنزيلات؟
 قم بزيارة [توثيق Aspose.Words للغة بايثون](https://reference.aspose.com/words/python-net/) وتحميل المكتبة من [إصدارات Aspose.Words Python](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

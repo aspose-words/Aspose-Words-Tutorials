@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un champ TOA sans générateur de documents
 
 ## Introduction
@@ -132,14 +126,3 @@ Oui, vous pouvez ajouter des champs TA à des emplacements spécifiques en les i
 
 ### Comment gérer plusieurs champs TOA dans un seul document ?
 Vous pouvez gérer plusieurs champs TOA en attribuant différents `EntryCategory` valeurs et en veillant à ce que chaque champ TOA filtre les entrées en fonction de sa catégorie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

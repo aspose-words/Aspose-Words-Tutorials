@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocxをEPUBに変換する
 
 ## 導入
@@ -71,15 +65,3 @@ Aspose.Words は、DOCX、EPUB、PDF、HTML など、幅広いドキュメント
 
 ### Aspose.Words 関連の問題に関するサポートを受けるにはどうすればよいですか?
 サポートについては、 [Aspose.Words フォーラム](https://forum.aspose.com/c/words/8) 質問したり、コミュニティと交流したりできる場所です。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

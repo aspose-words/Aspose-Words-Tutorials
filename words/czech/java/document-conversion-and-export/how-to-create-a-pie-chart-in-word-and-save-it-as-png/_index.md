@@ -51,10 +51,6 @@ title: Jak vytvořit koláčový graf ve Wordu a uložit jej jako PNG
 url: /cs/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit koláčový graf ve Wordu a uložit jej jako PNG
 
 Pokud potřebujete **vytvořit koláčový graf** objektů uvnitř souboru Microsoft Word, tento průvodce vám přesně ukáže, jak to provést pomocí Javy. Také se naučíte, jak **přidat datové řady** do grafu a **uložit graf jako PNG**, aby bylo vizuální zobrazení možné znovu použít mimo Word.
@@ -167,8 +163,6 @@ Zkopírujte následující třídu do svého projektu, upravte cesty k souborům
 3. **Uložit graf jako PNG** (`radial.png`).
 4. Uložit upravený soubor Word jako `output.docx`.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -176,8 +170,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Vytvořit rozptylový graf ve Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

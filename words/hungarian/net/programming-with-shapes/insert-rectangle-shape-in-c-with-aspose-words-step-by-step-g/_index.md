@@ -66,10 +66,6 @@ title: Téglalap alakzat beszúrása C#-ban az Aspose.Words segítségével – 
 url: /hu/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakzat beszúrása C#-ban az Aspose.Words segítségével – lépésről lépésre útmutató
 
 Ha **téglalap alakzatot** kell beszúrni egy Word dokumentumba C#-ból, ez az útmutató pontosan megmutatja, hogyan teheted meg. Megmutatjuk, hogyan állítsd be a kitöltő színt, hogyan rejtsd el az alakzatot, hogy ne jelenjen meg a végső elrendezésben, és hogyan mentsd el a fájlt – mindezt csak néhány kódsorral.
@@ -279,8 +275,3 @@ Nyugodtan adaptáld a kódot a saját projektedhez, és írd meg a hozzászólá
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

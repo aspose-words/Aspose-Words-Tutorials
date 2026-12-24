@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Félkövér szöveg
 
 ## Bevezetés
@@ -78,14 +72,3 @@ Az Aspose.Words számos szövegformázási lehetőséget kínál, például bet�
 
 ### Szükségem van licencre az Aspose.Words használatához?
 Az Aspose.Words programot ingyenes próbaverzióval vagy ideiglenes licenccel is használhatod, de a teljes funkcionalitás eléréséhez licenc vásárlása ajánlott. Nézd meg a [vétel](https://purchase.aspose.com/buy) oldal további részletekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'Iterasi peringatan dokumen: Deteksi Font yang Hilang di Java'
 url: /id/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterasi peringatan dokumen – Deteksi Font yang Hilang di Java
 
 Pernah perlu **iterate document warnings** saat membuka file Word dan bertanya-tanya font apa yang hilang? Anda bukan satu‑satunya. Font yang hilang dapat merusak tampilan laporan, dan tanpa cara untuk menemukannya Anda mungkin mengirimkan dokumen yang tampak sangat berbeda dari aslinya.  
@@ -149,8 +145,3 @@ Anda baru saja mempelajari cara **iterate document warnings** di Aspose.Words fo
 Selanjutnya, Anda mungkin ingin menjelajahi cara **load word document** dengan sumber font khusus (misalnya menambahkan folder berisi font perusahaan) atau cara menyematkan font yang hilang langsung ke dalam file untuk mempertahankan tata letak di semua mesin. Kedua topik tersebut merupakan kelanjutan alami dari apa yang telah kami bahas.
 
 Selamat coding, semoga PDF Anda selalu tampil persis seperti yang Anda harapkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

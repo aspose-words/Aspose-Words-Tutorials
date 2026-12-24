@@ -48,10 +48,6 @@ title: C# を使用して OpenAI API で Word 文書を要約する
 url: /ja/net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OpenAI API を使って Word ドキュメントを要約する
 
 プログラムで **Word ドキュメントを要約** したい場合、本ガイドが手順をすべて示します。C# で Word ファイルを読み込み、OpenAI サービスを呼び出すだけで、数秒で簡潔な要約を生成できます。公式の OpenAI API と人気の GroupDocs Viewer SDK を組み合わせているため、カスタム言語モデルを構築しなくても信頼性の高い結果が得られます。
@@ -260,8 +256,3 @@ class Program
 
 - [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
 - [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszóvédelem Word dokumentumban
 
 ## Bevezetés
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 Végül mentsük el a védett dokumentumunkat egy megadott könyvtárba.
 
-
 Használd a `Save` dokumentum mentési módszere. Adja meg az elérési utat, ahová a dokumentumot menteni szeretné, a fájlnévvel együtt.
 
 ```csharp
@@ -119,15 +112,3 @@ Természetesen! Betölthet egy meglévő dokumentumot a következővel: `Documen
 ### Hol találok további dokumentációt az Aspose.Words-ről?
 
 További dokumentációt találhat a következő címen: [Aspose.Words dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

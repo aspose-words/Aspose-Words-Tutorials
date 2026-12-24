@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giữ bàn lại với nhau
 
 ## Giới thiệu
@@ -101,14 +95,3 @@ Bạn có thể bắt đầu với bản dùng thử miễn phí từ [đây](ht
 
 ### Tôi có thể áp dụng định dạng khác cho bảng trong khi vẫn giữ nguyên bảng không?  
 Hoàn toàn có thể! Bạn có thể định dạng bảng theo nhu cầu trong khi vẫn đảm bảo bảng nằm trọn trên một trang.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

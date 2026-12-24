@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klona VBA-projekt från ett Word-dokument
-
 
 ## Introduktion
 
@@ -122,14 +115,3 @@ VBA i Word-dokument används ofta för att automatisera uppgifter, skapa anpassa
 
 ### Var kan jag köpa Aspose.Words för .NET?  
 Du kan köpa Aspose.Words för .NET från [Aspose.Köp](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

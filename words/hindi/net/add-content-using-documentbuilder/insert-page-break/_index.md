@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET के साथ Word दस्तावेज़ में पेज ब्रेक डालें
 इस इंटरैक्टिव ट्यूटोरियल में आप सीखेंगे कि Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में प्रोग्रामेटिकली पेज ब्रेक कैसे जोड़ें। एक Document ऑब्जेक्ट बनाकर और DocumentBuilder का उपयोग करके आप यह नियंत्रित कर सकते हैं कि नई पृष्ठें कहाँ शुरू हों, जो रिपोर्ट, इनवॉइस या किसी भी मल्टी‑सेक्शन दस्तावेज़ को फॉर्मेट करने के लिए आवश्यक है। चरण‑दर‑चरण उदाहरण का पालन करें ताकि कोड को क्रियान्वित होते देखें और परिणामी फ़ाइल का पूर्वावलोकन कर सकें।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: यदि dataDir के अंत में स्लैश नहीं ह
 
 **Q: क्या मैं दस्तावेज़ में कई ब्रेक डालने के लिए वही DocumentBuilder इंस्टेंस पुनः उपयोग कर सकता हूँ?**
 A: हाँ, वही DocumentBuilder को बार‑बार उपयोग किया जा सकता है; InsertBreak की प्रत्येक कॉल बिल्डर की वर्तमान कर्सर स्थिति पर एक ब्रेक डालती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

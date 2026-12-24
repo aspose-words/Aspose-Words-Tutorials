@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger avec codage dans un document Word
 
 ## Introduction
@@ -96,15 +90,3 @@ Absolument ! Aspose.Words prend en charge le chargement de documents à partir 
 
 ### Où puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez visiter le [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8) pour l'aide de la communauté et de l'équipe de support Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

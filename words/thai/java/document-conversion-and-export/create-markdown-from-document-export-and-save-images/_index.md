@@ -72,10 +72,6 @@ title: วิธีแปลง docx เป็น markdown พร้อมรู
 url: /th/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง docx เป็น markdown พร้อมรูปภาพในโฟลเดอร์ย่อย
 
 หากคุณต้องการ **แปลง docx เป็น markdown** พร้อมจัดระเบียบรูปภาพที่ฝังอยู่ให้เป็นระเบียบเรียบร้อย คุณมาถูกที่แล้ว นักพัฒนาหลายคนสร้างรายงาน คู่มือ หรือร่างบล็อกโดยอัตโนมัติและจบลงด้วยไฟล์รูปภาพกระจัดกระจายอยู่ทั่วไดเรกทอรีผลลัพธ์ บทแนะนำนี้จะแสดงวิธีที่สะอาดและขับเคลื่อนด้วย callback โดยใช้ Aspose.Words for .NET ที่ส่งออกเอกสารเป็น markdown เก็บรูปแต่ละไฟล์ไว้ในโฟลเดอร์ *md‑resources* แยกจากกัน และบันทึกไฟล์ markdown สุดท้ายพร้อมพร้อมสำหรับการเผยแพร่
@@ -314,9 +310,3 @@ class Program
 - [Create Markdown From Document Export And Save Images](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [Master Markdown Conversion with Aspose.Words: Tables & Images Guide](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [Convert Docx To Pdf With Inline Shape Export Step By Step Gu](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

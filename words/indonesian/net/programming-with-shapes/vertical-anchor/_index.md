@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jangkar Vertikal
 
 ## Perkenalan
@@ -111,14 +105,3 @@ Tentu saja! Gunakan saja `TextBoxAnchor.Center` untuk memusatkan teks secara ver
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words untuk .NET?
 Lihat di sini [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/) untuk rincian dan panduan lebih lanjut.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

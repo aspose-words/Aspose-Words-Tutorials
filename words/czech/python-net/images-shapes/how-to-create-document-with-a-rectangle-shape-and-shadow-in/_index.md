@@ -52,10 +52,6 @@ title: Jak vytvořit dokument s obdélníkovým tvarem a stínem v Pythonu
 url: /cs/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit dokument s obdélníkovým tvarem a stínem v Pythonu
 
 Pokud potřebujete **jak vytvořit dokument**, který obsahuje stylovaný obdélník, tento průvodce poskytuje kompletní řešení. Uvidíte, jak **přidat stín k tvaru**, nastavit barvu stínu a ovládat jeho posun a rozostření – vše pomocí Aspose.Words for Python. Na konci tutoriálu můžete vygenerovat soubor `.docx`, který vypadá profesionálně a je připraven k distribuci.
@@ -255,8 +251,3 @@ Jste připraveni automatizovat další dokumenty Word? Zkuste přidat tabulky, z
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak spravovat proměnné dokumentu s Aspose.Words v Pythonu: Kompletní průvodce](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

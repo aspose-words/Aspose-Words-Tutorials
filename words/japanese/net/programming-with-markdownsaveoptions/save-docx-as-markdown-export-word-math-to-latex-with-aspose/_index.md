@@ -21,10 +21,6 @@ title: docx を markdown として保存 – Aspose.Words で Word の数式を 
 url: /ja/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown として保存 – Aspose.Words で Word Math を LaTeX にエクスポート
 
 Office Math の数式を鮮明に保ったまま **docx を markdown として保存** したいことはありませんか？ あなただけではありません。多くの開発者が、既定の変換で数式がぼやけた画像として落ち込み、手作業で LaTeX に書き直すという壁にぶつかります。  
@@ -207,8 +203,3 @@ Aspose.Words を使って **docx を markdown として保存** する一連の�
 Word ファイルを Azure Blob ストレージから取得したり、API からストリームで受け取ったりするようなワークフローでも、同様のパターンが適用できます。`Document` コンストラクタをストリーム版に差し替えるだけです。  
 
 ぜひ色々試してみて、コメントでこの手法がどのように変換の悩みを解決したか教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

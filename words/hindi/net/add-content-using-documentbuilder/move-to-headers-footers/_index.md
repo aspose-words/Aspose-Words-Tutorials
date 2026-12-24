@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट में हेडर फूटर पर जाएँ
 
 ## परिचय
@@ -125,15 +119,3 @@ Aspose.Words for .NET एक लाइब्रेरी है जो डेव
 
 ### मैं और अधिक उदाहरण और ट्यूटोरियल कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/words/net/) और यह [सहयता मंच](https://forum.aspose.com/c/words/8) अधिक उदाहरणों और सामुदायिक समर्थन के लिए.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

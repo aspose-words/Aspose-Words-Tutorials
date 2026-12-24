@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 改訂版にアクセス
 
 ## 導入
@@ -144,14 +138,3 @@ Aspose.Words for .NETは幅広い.NETバージョンと互換性があります�
 
 ### Aspose.Words for .NET のサポートはどこで受けられますか?
 Asposeコミュニティからサポートを受けることができます。 [フォーラム](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

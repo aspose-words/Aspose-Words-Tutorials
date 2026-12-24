@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Pdf sebagai Jpeg
 
 ## Perkenalan
@@ -100,15 +94,3 @@ Anda bisa mendapatkan uji coba gratis [Di Sini](https://releases.aspose.com/) at
 
 ### Di mana saya dapat menemukan lebih banyak tutorial tentang Aspose.Words?
 Lihat di sini [dokumentasi](https://reference.aspose.com/words/net/) untuk berbagai macam tutorial dan panduan.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

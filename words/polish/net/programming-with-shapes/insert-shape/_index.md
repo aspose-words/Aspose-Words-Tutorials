@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw kształt
 
 ## Wstęp
@@ -127,14 +121,3 @@ Użyj `RelativeHorizontalPosition` I `RelativeVerticalPosition` właściwości u
 
 ### Czy mogę grupować wiele kształtów?
 Tak, Aspose.Words dla .NET umożliwia grupowanie kształtów za pomocą `GroupShape` klasa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

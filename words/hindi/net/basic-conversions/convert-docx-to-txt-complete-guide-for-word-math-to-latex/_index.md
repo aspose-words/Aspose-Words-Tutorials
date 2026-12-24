@@ -22,10 +22,6 @@ title: docx को txt में बदलें – Word Math से LaTeX क�
 url: /hi/net/basic-conversions/convert-docx-to-txt-complete-guide-for-word-math-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt में बदलें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **convert docx to txt** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि गणितीय समीकरणों को पढ़ने योग्य कैसे रखें? आप अकेले नहीं हैं। कई डेवलपर्स को वह समस्या आती है जब वे Word दस्तावेज़ से साधारण टेक्स्ट निकालने की कोशिश करते हैं जिसमें Office Math ऑब्जेक्ट्स होते हैं। अच्छी खबर? कुछ ही C# लाइनों और सही save options के साथ, आप न केवल *plain text from Word* प्राप्त कर सकते हैं बल्कि उन समीकरणों को LaTeX के रूप में भी एक्सपोर्ट कर सकते हैं।
@@ -191,8 +187,3 @@ class DocxToTxtConverter
 ### TL;DR
 
 अब आप जानते हैं कि C# में **convert docx to txt** कैसे किया जाता है, जिसमें **convert word math** को LaTeX में बदलने का महत्वपूर्ण कदम भी शामिल है। यह समाधान स्व-समाहित है, नवीनतम Aspose.Words लाइब्रेरी के साथ काम करता है, और एन्कोडिंग व टेबल लेआउट जैसी सामान्य किनारी स्थितियों को संभालता है। प्रयोग करने में संकोच न करें—एक्सपोर्ट मोड बदलें, एन्कोडिंग को ट्यून करें, या कोड को बड़े ऑटोमेशन पाइपलाइन में जोड़ें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

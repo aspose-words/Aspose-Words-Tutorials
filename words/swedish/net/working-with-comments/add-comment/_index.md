@@ -69,23 +69,11 @@ og_description: Lägg till en författarkommentar till ett specifikt stycke och 
 og_image_alt: Guide som visar hur man lägger till en kommentar till ett stycke i ett Word-dokument med Aspose.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga en Comment på ett specifikt stycke i ett Word-dokument med Aspose.Words för .NET
 Med Aspose.Words för .NET kan du programatiskt lägga till kommentarer i Word-filer. Den här handledningen går igenom att skapa ett nytt dokument, infoga tre stycken, hitta det andra stycket och bifoga en kommentar som innehåller författar- och datuminformation. Slutligen sparas dokumentet som en DOCX-fil som bevarar kommentaren.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: I detta kodsnutt är kommentaren kopplad till hela `Paragraph` via `AppendChi
 
 **Q: Behöver jag manuellt infoga kommentarmarkörer, eller hanterar `AppendChild` det?**  
 A: `AppendChild` lägger till `Comment`‑noden i styckets barnsamling, och Aspose.Words genererar automatiskt de nödvändiga kommentarstart‑/slutmärkarna när dokumentet sparas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Jak používat IWarningCallback – Detekce chybějících fontů v Aspos
 url: /cs/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat IWarningCallback – Detekce chybějících fontů v Aspose.Words
 
 Použití **IWarningCallback** je nezbytné, když pracujete s Aspose.Words a potřebujete **detekovat chybějící fonty** v souboru DOCX. V tomto průvodci vás provedeme kompletním příkladem, který můžete zkopírovat a vložit, a ukážeme vám přesně, jak použít IWarningCallback k zachycení varování o substituci fontů, proč je to důležité a co s nimi udělat, až je získáte.
@@ -216,8 +212,3 @@ Vyzkoušejte to ve svém projektu – už žádný tajemný rozmazaný text,
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en tabellcell i Word med utfyllnad i Aspose.Words
 
 Aspose.Words för .NET gör det enkelt att arbeta med Word-dokument! Den här handledningen visar hur man skapar en Word-tabell med en formaterad cell som inkluderar anpassad utfyllnad. Genom att använda den kraftfulla `DocumentBuilder` Med klassen kan du enkelt definiera utfyllnaden för tabellceller och lägga till professionellt formaterat innehåll. Oavsett om du automatiserar rapportgenerering, bygger komplexa tabeller eller skapar Word-mallar, säkerställer Aspose.Words för .NET att dina uppgifter är effektiva och enkla.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 För att köra exemplet och använda Aspose.Words för .NET, följ dessa steg:  
 
@@ -46,12 +34,3 @@ För att köra exemplet och använda Aspose.Words för .NET, följ dessa steg:
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

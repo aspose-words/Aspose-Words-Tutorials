@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сравнение параметров в документе Word
 
 ## Введение
@@ -138,14 +132,3 @@ Aspose.Words for .NET сравнивает два документа однов�
 
 ### Где я могу найти больше примеров и документации?  
 Больше примеров и подробную документацию вы можете найти на сайте [Документация Aspose.Words для .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

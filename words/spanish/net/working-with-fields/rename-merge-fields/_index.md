@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar el nombre de los campos de combinación
 
 ## Introducción
@@ -112,14 +106,3 @@ Aspose.Words para .NET es un producto comercial, pero puedes utilizar un [prueba
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Words para .NET?
 
 Puede encontrar documentación completa [aquí](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

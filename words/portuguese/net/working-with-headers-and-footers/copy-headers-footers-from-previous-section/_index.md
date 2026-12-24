@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar cabeçalhos e rodapés da seção anterior
 
 ## Introdução
@@ -115,14 +109,3 @@ Você pode encontrar documentação completa sobre o [Página de documentação 
 ### Existe uma avaliação gratuita disponível do Aspose.Words para .NET?
 
 Sim, você pode baixar uma versão de teste gratuita do [página de download](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

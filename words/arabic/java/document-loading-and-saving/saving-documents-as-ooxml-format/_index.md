@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستندات بتنسيق OOXML في Aspose.Words لـ Java
-
 
 ## مقدمة لحفظ المستندات بتنسيق OOXML في Aspose.Words لـ Java
 
@@ -185,14 +178,3 @@ public void setCompressionLevel() throws Exception
 ### ما هو مستوى الضغط الافتراضي عند حفظ مستند بتنسيق OOXML؟
 
 مستوى الضغط الافتراضي عند حفظ مستند بتنسيق OOXML باستخدام Aspose.Words لـ Java هو `NORMAL`. يمكنك تغيير مستوى الضغط إلى `SUPER_FAST` أو `MAXIMUM` حسب الحاجة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

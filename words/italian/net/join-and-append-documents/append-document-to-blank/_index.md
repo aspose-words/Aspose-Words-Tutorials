@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi documento a vuoto
 
 ## Introduzione
@@ -143,14 +137,3 @@ Sì, Aspose.Words supporta vari formati di documenti ed è possibile unire insie
 ### Come posso risolvere il problema se il documento allegato non sembra corretto?
 
 Prima di aggiungere, verifica che il documento di destinazione sia completamente vuoto. Eventuali contenuti rimanenti possono causare problemi di formattazione.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

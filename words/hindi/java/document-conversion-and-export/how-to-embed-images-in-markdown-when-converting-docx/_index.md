@@ -54,10 +54,6 @@ title: DOCX को परिवर्तित करते समय markdown �
 url: /hi/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को Markdown में परिवर्तित करते समय छवियों को एम्बेड करने का तरीका
 
 क्या आप कभी सोचते रहे हैं कि **छवियों को एम्बेड कैसे करें** एक Markdown फ़ाइल में जो Word दस्तावेज़ से उत्पन्न होती है? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को तब समस्या आती है जब रूपांतरण के दौरान चित्र हट जाते हैं या ऐसे तरीके से संग्रहीत होते हैं जिससे अंतिम लेआउट बिगड़ जाता है।
@@ -288,11 +284,3 @@ API `markdown_resources` फ़ोल्डर में लिखते सम�
 - [Word छवियों को सहेजें, Java के साथ DOCX को Markdown में परिवर्तित करें](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [DOCX को Markdown में परिवर्तित करते समय CDN पर छवियों को अपलोड करें (पूर्ण)](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [DOCX को Markdown में परिवर्तित करें – पूर्ण Java गाइड](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

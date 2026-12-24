@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nadrukmarkering in Word-document instellen met Aspose.Words
 
 Een nadrukmarkering instellen in Word-documenten is een uitstekende manier om specifieke tekst te markeren en ervoor te zorgen dat deze opvalt in uw content. Met Aspose.Words voor .NET kunt u moeiteloos nadrukmarkeringen toepassen, zoals een ononderbroken cirkel, met slechts een paar regels code. Dit voorbeeld laat zien hoe u de `DocumentBuilder` Klasse om Word-documenten te bewerken, tekst op te maken met nadruktekens en het resultaat op te slaan in DOCX-formaat. Volg deze handleiding om uw documentopmaaktaken te stroomlijnen met professionele precisie.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Volg deze stappen om het gegeven codevoorbeeld uit te voeren en Aspose.Words voor .NET te gebruiken:  
 
@@ -51,12 +39,3 @@ Volg deze stappen om het gegeven codevoorbeeld uit te voeren en Aspose.Words voo
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

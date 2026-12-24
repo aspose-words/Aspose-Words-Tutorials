@@ -66,10 +66,6 @@ title: 손상된 DOCX 복구 및 Aspose.Words(Python)으로 PDF 변환
 url: /ko/python/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words (Python)으로 손상된 DOCX 복구 및 PDF 변환
 
 Word에서 열리지 않는 **손상된 DOCX** 파일을 복구해야 했던 적이 있나요? 당신만 그런 것이 아닙니다—자동 파이프라인이나 사용자 업로드를 다룰 때 특히 깨진 문서가 자주 발생합니다. 이 튜토리얼에서는 손상된 DOCX를 복구하고, **DOCX를 PDF로 변환**, **도형에 그림자 적용**, **DOCX를 Markdown으로 저장**, 그리고 마지막으로 **수식을 LaTeX로 내보내기**까지 한 번에 깔끔한 Python 스크립트로 보여드립니다.
@@ -303,8 +299,3 @@ A: LaTeX 변환은 Aspose.Words 기본 기능에 포함되어 있어 별도의 �
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

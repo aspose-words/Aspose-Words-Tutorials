@@ -39,10 +39,6 @@ title: 使用 Java 创建 Word 文档 – 添加带阴影效果的形状
 url: /zh/java/images-shapes/create-word-document-java-add-shape-with-shadow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Word Document Java – 添加带阴影效果的形状
 
 是否曾需要编写 **create word document java** 代码来绘制矩形并为其添加细微的阴影？你并不是唯一有此需求的人。无论是生成报告、发票，还是简单的传单，能够以编程方式 **add shape to word document** 能为您节省大量手动调整的时间。  
@@ -235,8 +231,3 @@ public class ShadowEffectDemo {
 - [创建 Word Document Java – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/english/java/)
 - [Aspose.Words Java：Word 文档处理综合指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

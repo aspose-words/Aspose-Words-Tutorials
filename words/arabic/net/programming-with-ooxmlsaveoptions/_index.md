@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Ooxmlsaveoptions
 
 تقدم دروس Aspose.Words لـ .NET حول معالجة النصوص باستخدام OOXMLSaveOptions تعليماتٍ خطوة بخطوة للتعامل مع خيارات حفظ OOXML في مستنداتك. ترشدك هذه الدروس إلى خطوات تخصيص إعدادات النسخ الاحتياطي، مثل التوافق مع الإصدارات السابقة، وضغط الصور، ومعالجة الخطوط المُدمجة. ستتعلم كيفية استخدام هذه الخيارات لتحقيق نتائج نسخ احتياطي دقيقة ومُحسّنة لتلبية احتياجاتك الخاصة.
@@ -29,13 +23,3 @@
 | [تحديث خاصية آخر وقت تم حفظه](./update-last-saved-time-property/) | تعرّف على كيفية تحديث خاصية آخر وقت محفوظ في مستندات Word باستخدام Aspose.Words لـ .NET. اتبع دليلنا المفصل خطوة بخطوة. |
 | [الاحتفاظ بأحرف التحكم القديمة](./keep-legacy-control-chars/) |تعرف على كيفية الحفاظ على أحرف التحكم القديمة في مستندات Word باستخدام Aspose.Words لـ .NET من خلال هذا الدليل خطوة بخطوة. |
 | [ضبط مستوى الضغط](./set-compression-level/) تعرّف على كيفية ضبط مستوى الضغط في مستندات Word باستخدام Aspose.Words لـ .NET. اتبع دليلنا خطوة بخطوة لتحسين تخزين مستنداتك وأدائها. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

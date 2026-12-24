@@ -39,10 +39,6 @@ title: Ustaw tekst zastępczy w kontrolce zawartości Word za pomocą C#
 url: /pl/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw tekst zastępczy w kontrolce zawartości Word przy użyciu C#
 
 Jeśli potrzebujesz **ustawić tekst zastępczy** w dokumencie Word programowo, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Korzystając z Aspose.Words for .NET możesz utworzyć niestandardowy znacznik, wstawić kontrolkę tekstu zwykłego i dodać tekst zastępczy do znacznika, aby dokument był gotowy do wprowadzania danych przez użytkownika.
@@ -233,8 +229,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

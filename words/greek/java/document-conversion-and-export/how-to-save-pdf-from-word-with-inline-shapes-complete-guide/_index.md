@@ -49,10 +49,6 @@ title: Πώς να αποθηκεύσετε PDF από το Word με ενσωμ
 url: /el/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε PDF από το Word με Ενσωματωμένα Σχήματα – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε PDF** από ένα αρχείο Word χωρίς να χάσετε τη διάταξη των πλωτών εικόνων; Δεν είστε μόνοι. Σε πολλές εφαρμογές αναφοράς ή τιμολόγησης, αυτά τα πλωτά σχήματα—σκεφτείτε πλαίσια κειμένου, επεξηγήσεις ή διακοσμητικά εικονίδια—συχνά καταλήγουν σε λάθος θέση όταν απλώς κάνετε κλικ στο “Save As PDF.”  
@@ -257,8 +253,3 @@ public class InlineShapePdfExporter {
 - [aspose word to pdf – Μετατροπή DOCX σε PDF σε Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας το Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [αποθήκευση docx ως pdf με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata
-
 
 Aspose.Words untuk Java adalah pustaka yang kuat dan serbaguna yang memungkinkan pengembang Java untuk membuat, mengedit, memanipulasi, dan mengelola dokumen Microsoft Word secara terprogram. Dengan Aspose.Words, pengembang dapat dengan mudah melakukan berbagai tugas pemrosesan kata, seperti membuat laporan, mengotomatiskan pembuatan dokumen, dan mengekstrak data dari file.
 
@@ -58,13 +51,3 @@ Panduan lengkap membuat dokumen Word secara programatis dengan Aspose.Words untu
 ### [Buat diagram radial dan sisipkan diagram ke Word dengan Java](./create-radial-chart-and-insert-chart-into-word-with-java/)
 
 Pelajari cara membuat diagram radial dan menyisipkannya ke dokumen Word menggunakan Aspose.Words untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

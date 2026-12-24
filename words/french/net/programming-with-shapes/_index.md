@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de mots avec des formes
 
 Les tutoriels Aspose.Words pour .NET sur le traitement de texte avec des formes offrent un guide complet pour manipuler et gérer les formes dans les documents Word. Ces tutoriels expliquent étape par étape comment créer, modifier et supprimer des formes, ainsi que comment les personnaliser (couleur, taille, position et autres attributs). Ils incluent des exemples de code clairs et des explications étape par étape pour une compréhension et une mise en œuvre faciles.
@@ -58,11 +52,3 @@ En utilisant Aspose.Words pour .NET et en suivant ces tutoriels, vous maîtriser
 | [Comment créer un document Word vierge et regrouper des formes en C#](./how-to-create-blank-word-document-and-group-shapes-in-c/) | Apprenez à créer un document Word vierge et à regrouper des formes en C# avec Aspose.Words. |
 | [Créer un document Word vierge et ajouter une forme rectangulaire](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Apprenez à créer un document Word vierge et y insérer une forme rectangulaire avec Aspose.Words pour .NET. |
 | [Créer un document Word programmatique avec des formes en C#](./programmatically-create-word-document-with-shapes-in-c/) | Apprenez à créer un document Word contenant des formes en C# à l'aide d'Aspose.Words pour .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีบันทึก Markdown จาก Word – คู่ม�
 url: /th/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Markdown จาก Word – คู่มือ Java ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึก markdown** จากเอกสาร Word โดยไม่สูญเสียรูปภาพที่ฝังอยู่หรือไม่? คุณไม่ได้เป็นคนเดียวในเรื่องนี้ ในหลายโครงการ—เว็บไซต์เอกสาร, บล็อกสถิต, หรือ pipeline อัตโนมัติ—เราต้องแปลงไฟล์ `.docx` ให้เป็น Markdown ที่สะอาดพร้อมกับรักษา assets ภาพไว้
@@ -170,8 +166,3 @@ Aspose.Words สตรีมข้อมูลอย่างมีประส�
 พร้อมก้าวต่อไปหรือยัง? ลองแปลงไฟล์หลายไฟล์ในลูป, หรือรวมโค้ดนี้เข้าไปใน pipeline CI ที่สร้างเอกสารอัตโนมัติ หากคุณสนใจรูปแบบอื่น—HTML, PDF, หรือ plain text—Aspose.Words รองรับด้วยรูปแบบคล้ายกัน, ดังนั้นคุณสามารถขยาย workflow นี้ได้โดยไม่ต้องเรียนรู้ API ใหม่
 
 Happy coding, and may your Markdown always render beautifully!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

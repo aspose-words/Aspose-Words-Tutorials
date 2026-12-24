@@ -24,10 +24,6 @@ title: Создание прямоугольной формы в Word с пом�
 url: /ru/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание прямоугольной фигуры в Word с помощью Java – Полное руководство
 
 Когда‑то вам нужно было **создать прямоугольную фигуру** в документе Word, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, пытаясь программно рисовать графику в Word. Хорошая новость: с Aspose.Words for Java вы можете добавить прямоугольник на страницу, придать ему красивую тень и сохранить файл за считанные секунды. В этом руководстве мы подробно разберём, **как добавить тень**, **установить цвет тени** и **создать документ Word** с нуля.  
@@ -213,8 +209,3 @@ private static void applyStandardShadow(Shape shape) {
 * **How to set shadow color** для текстовых фрагментов — придаёт заголовкам лёгкое поднятие.
 * **Create word document** с таблицами и изображениями — комбинируйте фигуры с другим контентом.
 * **How to create shape** анимации с помощью встроенных возможностей Word
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

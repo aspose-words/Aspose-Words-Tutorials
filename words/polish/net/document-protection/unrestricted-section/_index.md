@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieograniczona sekcja w dokumencie Word
 
 ## Wstęp
@@ -150,14 +144,3 @@ Tak, można zabezpieczyć dokument bez podawania hasła.
 
 ### Jak mogę sprawdzić czy dana sekcja jest chroniona?
 Możesz sprawdzić `ProtectedForForms` Właściwość sekcji w celu ustalenia, czy jest ona chroniona.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

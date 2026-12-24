@@ -52,10 +52,6 @@ title: إنشاء PDF مُتاح من DOCX – دليل خطوة بخطوة كا
 url: /ar/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF يمكن الوصول إليه من DOCX – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **إنشاء PDF يمكن الوصول إليه** من مستند Word لكنك لم تكن متأكدًا من الإعدادات التي تجعل الملف قابلًا للقراءة بواسطة قارئات الشاشة؟ لست وحدك. في العديد من المشاريع التي تعتمد على الامتثال، مجرد تحويل *.docx* إلى PDF لا يكفي — عليك إبلاغ محرك PDF بكيفية وضع العلامات على المحتوى، ومستوى الامتثال المستهدف، وحتى كيفية معالجة العناصر البصرية مثل الخطوط الأفقية.
@@ -216,8 +212,3 @@ doc.save("plain.pdf", plainOpts);
 - [إنشاء PDF يمكن الوصول إليه – دليل خطوة بخطوة للامتثال PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [كيفية إنشاء مستندات PDF باستخدام Aspose.Words لـ Java | واجهة برمجة معالجة المستندات](/words/english/java/)
 - [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظه كـ PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

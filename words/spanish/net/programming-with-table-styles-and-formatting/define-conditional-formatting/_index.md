@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir formato condicional
 
 ## Introducción
@@ -128,14 +122,3 @@ Si bien este tutorial se centra en las tablas, Aspose.Words para .NET ofrece amp
 
 ### ¿Puedo automatizar el formato condicional para documentos grandes?
 Sí, puedes automatizar el proceso usando bucles y condiciones en tu código, haciéndolo eficiente para documentos grandes.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

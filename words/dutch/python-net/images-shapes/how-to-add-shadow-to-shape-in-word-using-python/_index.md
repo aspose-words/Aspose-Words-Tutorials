@@ -37,10 +37,6 @@ title: Hoe voeg je een schaduw toe aan een vorm in Word met Python
 url: /nl/python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe schaduw toevoegen aan een vorm in Word met Python
 
 Als je **hoe schaduw toevoegen aan een vorm in Word** nodig hebt, laat deze gids je de exacte stappen zien met Aspose.Words voor Python. Aan het einde van de tutorial heb je een Word‑document waarin de eerste vorm een zwarte schaduw toont met aangepaste offset en vervaging.
@@ -148,17 +144,10 @@ Probeer vervolgens deze techniek te combineren met andere opmaakopties zoals **s
 
 *Klaar om meer Word‑functies te automatiseren? Bekijk onze tutorials over “how to change shape fill color in Word” en “how to insert watermarks with Aspose.Words”.*
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Schaduw toevoegen aan vorm in Python met Aspose.Words – Volledige gids](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [Hoe een schaduweffect toepassen op een Word‑vorm met Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [Word‑document maken met Python – Schaduw aan vorm toevoegen gids](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

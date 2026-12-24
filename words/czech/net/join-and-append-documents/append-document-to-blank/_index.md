@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat dokument k prázdnému
 
 ## Zavedení
@@ -143,14 +137,3 @@ Ano, Aspose.Words podporuje různé formáty dokumentů a můžete k sobě přip
 ### Jak mohu vyřešit problém, pokud připojený dokument nevypadá správně?
 
 Před přidáním zkontrolujte, zda je cílový dokument zcela prázdný. Jakýkoli zbývající obsah může způsobit problémy s formátováním.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

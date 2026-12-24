@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabalhando com opções de resumo
 
 ## Introdução
@@ -124,14 +118,3 @@ Com certeza! Você pode baixar uma versão de teste gratuita em [aqui](https://r
 
 ### O que fazer se eu tiver problemas?
 Se você estiver enfrentando algum problema ou tiver dúvidas, visite o [fórum de suporte](https://forum.aspose.com/c/words/8/) para orientação.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

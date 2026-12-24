@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Şifreleme ve Şifre Çözme
 
 Elbette! İşte Java için Aspose.Words kullanarak belge şifreleme ve şifre çözmenin nasıl gerçekleştirileceğine dair adım adım bir kılavuz.
@@ -110,13 +104,3 @@ Belge şifrelemenin değerli bir güvenlik önlemi olduğunu unutmamak önemlidi
 Bu eğitimde özetlenen adımları izleyerek Java uygulamalarınızın güvenliğini artırabilir ve belgelerinizdeki hassas bilgileri etkili bir şekilde koruyabilirsiniz.
 
 Java için Aspose.Words, belge düzenleme ve güvenlik sürecini basitleştirerek geliştiricilerin belge işleme ihtiyaçlarını karşılayan sağlam uygulamalar oluşturmalarına olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

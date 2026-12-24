@@ -52,10 +52,6 @@ title: Hoe een vorm in te voegen met DocumentBuilder in C#
 url: /nl/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een vorm in te voegen met DocumentBuilder in C#
 
 Als je **een vorm wilt invoegen met DocumentBuilder** in een .docx‑bestand, laat deze tutorial je precies zien hoe je dat doet met Aspose.Words voor .NET. Of je nu contracten, rapporten of aangepaste diagrammen genereert, je leert een groepsvorm te maken, een rechthoek toe te voegen en het resultaat op te slaan — alles in een paar beknopte regels C#.
@@ -250,17 +246,10 @@ Je weet nu hoe je **een vorm kunt invoegen met DocumentBuilder** om gegroepeerde
 
 *Volgende stappen*: Verken **groepsvorm‑transformaties** (rotatie, schalen), voeg **afbeeldingen** toe binnen groepen, of genereer flow‑chart‑achtige diagrammen door verschillende vormen te combineren. Al deze mogelijkheden bouwen voort op dezelfde **Aspose.Words DocumentBuilder**‑basisprincipes die hier worden getoond.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

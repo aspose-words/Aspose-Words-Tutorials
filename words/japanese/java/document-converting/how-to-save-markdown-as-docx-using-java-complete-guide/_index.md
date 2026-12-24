@@ -45,10 +45,6 @@ title: JavaでMarkdownをDOCXとして保存する方法 – 完全ガイド
 url: /ja/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して Markdown を DOCX として保存する方法 – 完全ガイド
 
 Java アプリケーションで **Markdown を DOCX として保存** したい場合、Aspose.Words for Java は Markdown を解析し、ワンパスで Word ドキュメントを書き出すシンプルな API を提供します。このチュートリアルでは、**markdown を docx に変換** および **markdown ファイルを Word に変換** する方法を、下線フォーマットを保持したまま紹介します。
@@ -194,8 +190,3 @@ A: もちろんです。Markdown を読み込んだ後、`doc.save("output.pdf")
 - [DOCX を Markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [DOCX を Markdown に変換（数式エクスポート付き） – 完全な Java ガイド](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [DOCX を Markdown として保存 – Aspose.Words 完全ガイド](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

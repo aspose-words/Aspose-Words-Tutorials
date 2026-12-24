@@ -26,10 +26,6 @@ title: Jak sprawdzić gramatykę i podsumować dokument Word przy użyciu Aspose
 url: /pl/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sprawdzić gramatykę i podsumować dokument Word przy użyciu Aspose.Words AI
 
 Zastanawiałeś się kiedyś **jak sprawdzić gramatykę** w dokumencie Word bez wysyłania pliku do zewnętrznej usługi? Może potrzebujesz też szybkiego podsumowania do raportu — brzmi jak klasyczny dylemat dewelopera, prawda? W tym tutorialu rozwiążemy oba problemy jednocześnie: użyjemy Aspose.Words AI do **sprawdzenia gramatyki**, a następnie **podsumujemy zawartość dokumentu Word**, wszystko z prostą aplikacją konsolową w C#.
@@ -254,8 +250,3 @@ Masz teraz solidny, kompletny przykład **how to check grammar** w dokumencie Wo
 Gotowy na kolejny krok? Spróbuj zamienić lokalny endpoint na model w chmurze, eksperymentuj z własnymi promptami dla bardziej szczegółowych podsumowań lub połącz sprawdzanie gramatyki z automatyczną korektą. Nie ma granic, gdy łączysz Aspose.Words z nowoczesną AI.
 
 Miłego kodowania i nie zapomnij podzielić się wynikami w komentarzach! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

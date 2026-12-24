@@ -25,10 +25,6 @@ title: Aspose.Words ile bozuk docx dosyasını kurtarın – kurtarma modunu ve 
 url: /tr/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hasar görmüş docx – Aspose.Words Kurtarma Modu için Tam Kılavuz
 
 Hiç **hasar görmüş docx** dosyasını açmaya çalışıp başarısız oldunuz mu? Tek başınıza değilsiniz—bozuk Word belgeleri, özellikle ani kapanışlar veya ağ hataları sonrası, istediğimizden daha sık karşımıza çıkıyor. İyi haber? Aspose.Words ile **hasar görmüş docx** dosyalarını birkaç satır C# koduyla **kurtarabilir** ve kısa sürede düzenlemeye geri dönebilirsiniz.
@@ -217,8 +213,3 @@ Sonraki adım? Çıktı formatını PDF’ye dönüştürmeyi deneyin, özel hat
 ---
 
 ![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Yer İmi Oluştur
 
 ## giriiş
@@ -142,14 +136,3 @@ Evet, Aspose.Words DOCX, HTML ve EPUB dahil olmak üzere çeşitli formatlardaki
 ### Yer imlerinin PDF'de doğru şekilde görünmesini nasıl sağlayabilirim?
 
 Tanımladığınızdan emin olun `BookmarksOutlineLevels` düzgün bir şekilde `PdfSaveOptions`Bu, yer imlerinin PDF'in ana hatlarına dahil edilmesini sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

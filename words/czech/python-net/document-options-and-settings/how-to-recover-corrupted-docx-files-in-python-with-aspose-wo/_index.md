@@ -36,10 +36,6 @@ title: Jak obnovit poškozené soubory docx v Pythonu pomocí Aspose.Words
 url: /cs/python/document-options-and-settings/how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit poškozené soubory docx v Pythonu pomocí Aspose.Words
 
 Pokud potřebujete **obnovit poškozené docx** soubory, tento návod vám ukáže spolehlivý způsob, jak to provést pomocí Aspose.Words pro Python. Ať už byl soubor přerušen během ukládání, přenesen přes nestabilní síť, nebo byl jednoduše poškozen chybou disku, můžete dokument načíst v režimu obnovy a zachránit většinu obsahu.
@@ -170,8 +166,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak obnovit poškozený dokument Word a uložit obnovený soubor Word pomocí Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
 - [Obnovit poškozený DOCX a převést na PDF pomocí Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
 - [Obnovit poškozený DOCX – Kompletní průvodce pomocí Aspose.Words pro Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

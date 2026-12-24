@@ -36,10 +36,6 @@ title: जावा का उपयोग करके वर्ड दस्�
 url: /hi/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके Word दस्तावेज़ में **hide image word** को छुपाने का तरीका
 
 यदि आपको Word दस्तावेज़ में **hide image word** छुपाना है, तो यह गाइड आपको Java के साथ इसे कैसे करना है, बिल्कुल दिखाएगा। आप यह भी सीखेंगे कि **how to hide picture** को प्रोग्रामेटिकली कैसे किया जाए, **hide picture code** देखें, और समझें कि आवश्यक होने पर **remove image word** या **make shape invisible** कैसे किया जाए।
@@ -192,8 +188,3 @@ Happy coding!
 - [छुपी हुई तस्वीर के साथ नया Word दस्तावेज़ बनाएं – चरण-दर-चरण गाइड](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [Word दस्तावेज़ Java बनाएं – Aspose.Words के साथ इमेज सम्मिलित और छुपाएँ](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Java का उपयोग करके Word दस्तावेज़ में शेप को कैसे छुपाएँ](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

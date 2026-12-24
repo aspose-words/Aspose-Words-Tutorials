@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เทคนิคการแยกและแยกเอกสาร
-
 
 ในโลกของการจัดการและแยกเอกสาร Aspose.Words สำหรับ Java ถือเป็นเครื่องมือที่มีประสิทธิภาพ คู่มือฉบับสมบูรณ์นี้จะพาคุณผ่านขั้นตอนสำคัญต่างๆ ของการแยกและแยกเอกสารด้วย Aspose.Words สำหรับ Java ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้นใช้ไลบรารีนี้ คู่มือทีละขั้นตอนพร้อมตัวอย่างโค้ดต้นฉบับนี้จะช่วยให้คุณเชี่ยวชาญศิลปะการจัดการเอกสาร
 
@@ -138,14 +131,3 @@ Aspose.Words สำหรับ Java มอบความสามารถท�
 ### ฉันสามารถเข้าถึงบทช่วยสอนและทรัพยากร Aspose.Words สำหรับ Java เพิ่มเติมได้ที่ไหน
 
 สำหรับบทช่วยสอนและทรัพยากรเพิ่มเติม โปรดไปที่เอกสาร Aspose: [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

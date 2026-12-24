@@ -54,10 +54,6 @@ title: Hogyan menthetünk docx-et pdf-be az Aspose.Words használatával alakzat
 url: /hu/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a docx-et pdf-ként az Aspose.Words használatával alakzatok exportálása közben
 
 Ha **save docx as pdf**-t kell végrehajtania, és minden lebegő alakzatot pontosan ott szeretne tartani, ahol kell, ez az útmutató bemutatja a teljes folyamatot. A tutorial végére képes lesz egy Word dokumentumot PDF fájlba konvertálni, az alakzatokat helyesen exportálni, és megérteni, miért fontos minden beállítás.
@@ -201,8 +197,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan mentse el a docx-et pdf-ként az Aspose.Words használatával Pythonban](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [Word mentése PDF-ként C#‑ban – Teljes útmutató a DOCX PDF‑re konvertálásához alakzat exportálással](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Docx mentése pdf‑ként és hiányzó betűtípusok felismerése az Aspose.Words használatával](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

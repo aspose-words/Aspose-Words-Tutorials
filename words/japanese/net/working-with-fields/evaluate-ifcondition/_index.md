@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # IF条件を評価する
 
 ## 導入
@@ -108,14 +102,3 @@ IFフィールドを挿入するには、 `InsertField` の方法 `DocumentBuild
 
 ### Aspose.Words for .NET の詳細情報はどこで入手できますか?
 詳細については、 [Aspose.Words ドキュメント](https://reference.aspose.com/words/net/)、または Aspose が提供する追加のリソースとサポート オプションを調べてください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz zakładkę w dokumencie Word
 
 ## Wstęp
@@ -142,14 +136,3 @@ Tak, Aspose.Words obsługuje zakładki w różnych formatach, w tym DOCX, HTML i
 ### Jak mogę mieć pewność, że zakładki będą prawidłowo wyświetlane w pliku PDF?
 
 Pamiętaj o zdefiniowaniu `BookmarksOutlineLevels` właściwie w `PdfSaveOptions`. Dzięki temu zakładki zostaną uwzględnione w konspekcie pliku PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

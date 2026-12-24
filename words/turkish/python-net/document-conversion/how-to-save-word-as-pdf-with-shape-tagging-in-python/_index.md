@@ -36,10 +36,6 @@ title: Python'da şekil etiketleme ile Word'ü PDF olarak kaydetme
 url: /tr/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PDF Olarak Kaydetme ve Şekil Etiketleme Python ile
 
 Eğer **Word'ü PDF olarak kaydetmeniz** ve her çizimi tam olarak bulunduğu yerde tutmanız gerekiyorsa, bu kılavuz Aspose.Words for Python ile bunu yapmanın güvenilir bir yolunu gösterir. Ayrıca **şekilleri nasıl dışa aktaracağınızı** ve **şekilleri nasıl etiketleyeceğinizi** öğreneceksiniz, böylece dönüşüm sırasında yüzen nesneler satır içi öğeler haline gelir.
@@ -214,8 +210,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili 
 - [Word'ü PDF Olarak Kaydet – Şekilleri Satır İçi Dönüştür Aspose.Words ile](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [Aspose.Words for Python ile Word'ü PDF Olarak Kaydetme](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [Aspose.Words kullanarak Python’da DOCX’i PDF’e Dönüştürme](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

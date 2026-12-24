@@ -67,10 +67,6 @@ title: Insertar palabra de gráfico de pastel en Java – guía completa
 url: /es/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar pie chart word en Java – guía completa
 
 Si necesita **insert pie chart word** en un archivo DOCX, este tutorial le muestra exactamente cómo hacerlo con Aspose.Words for Java. Verá el flujo de trabajo completo, desde crear el documento hasta personalizar el gráfico para que la porción se explote, el tamaño del agujero se establezca en cero y la porción se resalte.
@@ -217,8 +213,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear un gráfico de columnas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Uso de la API de gráficos de Word](/words/english/net/programming-with-charts/)
 - [Insertar un gráfico de burbujas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

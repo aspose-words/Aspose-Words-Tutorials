@@ -7,12 +7,6 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Txtloadoptions ile Kelime İşleme
 
 Aspose.Words for .NET eğitimleri, Word belgelerini işlemek için güçlü bir kütüphane olan Aspose.Words ile Word İşlemenin farklı özellikleri ve yönleri hakkında size yol gösterir. "TxtLoadOptions ile Word İşleme" eğitimi, Aspose.Words'de metin dosyalarını nasıl yükleyeceğinizi ve işleyeceğinizi gösterir. Yükleme seçeneklerini nasıl belirleyeceğinizi, bir metin dosyasından metni nasıl çıkaracağınızı ve bir Word belgesine nasıl ekleyeceğinizi ve diğer kelime işleme işlemlerini nasıl yapacağınızı öğreneceksiniz.
@@ -27,14 +21,3 @@ Aspose.Words'ü kullanarak Word belge işleme görevlerini etkili bir şekilde o
 | [Boşluklarla Numaralandırmayı Algıla](./detect-numbering-with-whitespaces/) | Düz metin belgelerinde boşluk içeren numaralandırmayı algılamak ve listelerinizin doğru şekilde tanınmasını sağlamak için Aspose.Words for .NET'in nasıl kullanılacağını keşfedin. |
 | [Kulp Alanları Seçenekleri](./handle-spaces-options/) | Aspose.Words for .NET ile metin belgelerinde önde ve arkada boşlukların nasıl işleneceğini öğrenin. Bu eğitim, metin biçimlendirmesini temizlemeye yönelik bir kılavuz sağlar. |
 | [Belge Metin Yönü](./document-text-direction/) | Bu adım adım kılavuzla Aspose.Words for .NET kullanarak Word'de belge metin yönünü nasıl ayarlayacağınızı öğrenin. Sağdan sola dilleri işlemek için mükemmeldir. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

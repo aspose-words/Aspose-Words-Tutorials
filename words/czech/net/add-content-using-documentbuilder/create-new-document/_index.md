@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit nový dokument Wordu
 
 ## Zavedení
@@ -112,15 +106,3 @@ Můžete vytvářet a manipulovat s formáty DOC, DOCX, PDF, HTML a mnoha dalš�
 ### Kde najdu další dokumentaci a příklady?
 
 Podívejte se na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/) pro další příklady a podrobné návody.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

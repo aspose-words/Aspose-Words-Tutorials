@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgelerdeki Tabloları Biçimlendirme
 
 ## giriiş
@@ -154,14 +148,3 @@ Evet, kullanabilirsiniz `DocumentBuilder` Tablo hücrelerine resim eklemek için
 
 ### Aspose.Words for Java hakkında daha fazla kaynağı nerede bulabilirim?  
 Kontrol et [belgeleme](https://reference.aspose.com/words/java/) veya [destek forumu](https://forum.aspose.com/c/words/8/) Detaylı rehberler için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 替換超連結
 
 ## 介紹
@@ -101,13 +95,3 @@ Replace `"WorkingWithFields.ReplaceHyperlinks.docx"` 使用您想要的輸出檔
 
 ### Aspose.Words for .NET 有哪些支援選項？
 您可以獲得社區支持或提交疑問 [Aspose.Words論壇](https://forum。aspose.com/c/words/8).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

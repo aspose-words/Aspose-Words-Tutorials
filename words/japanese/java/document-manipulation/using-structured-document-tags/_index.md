@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java で構造化ドキュメントタグ (SDT) を使用する
-
 
 ## Aspose.Words for Java での構造化ドキュメントタグ (SDT) の使用入門
 
@@ -248,14 +241,3 @@ Aspose.Words for Javaの構造化ドキュメントタグ（SDT）は、ドキ�
 ### SDT の繰り返しセクションとは何ですか?
 
 SDT の繰り返しセクションを使用すると、マップされた XML データに基づいて行を繰り返すことができる動的なデータを含むテーブルを作成できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Simpan Word sebagai PDF – Panduan Lengkap dengan Aksesibilitas
 url: /id/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF – Panduan Lengkap dengan Aksesibilitas  
 
 Pernahkah Anda perlu **save Word as PDF** tetapi juga memastikan file yang dihasilkan dapat digunakan oleh pembaca layar? Anda tidak sendirian. Dalam banyak proyek korporat dan sektor publik kami harus **convert docx to PDF** dan menjamin bahwa output memenuhi persyaratan PDF/UA (PDF untuk Universal Accessibility).  
@@ -178,8 +174,3 @@ Cobalah, sesuaikan opsi, dan biarkan PDF Anda berbicara kepada semua orang—ter
 ## Tutorial Terkait
 
 - [Simpan Word sebagai PDF dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

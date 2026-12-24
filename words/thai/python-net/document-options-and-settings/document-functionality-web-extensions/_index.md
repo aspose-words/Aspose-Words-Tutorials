@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การขยายฟังก์ชันการทำงานของเอกสารด้วยส่วนขยายเว็บ
-
 
 ## การแนะนำ
 
@@ -122,14 +115,3 @@ Aspose.Words รองรับรูปแบบต่างๆ สำหรั
 ### มีวิธีเพิ่มประสิทธิภาพการทำงานของส่วนขยายเว็บหรือไม่
 
 เพื่อเพิ่มประสิทธิภาพการทำงานของส่วนขยายเว็บ ลดการร้องขอจากภายนอก ใช้การโหลดแบบอะซิงโครนัส และดำเนินการทดสอบอย่างละเอียดบนเบราว์เซอร์และอุปกรณ์ที่แตกต่างกัน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir les champs dans le document
 
 ## Introduction
@@ -98,14 +92,3 @@ Absolument ! Aspose.Words pour .NET offre un riche ensemble de fonctionnalités
 
 ### Où puis-je trouver plus de tutoriels et d'exemples pour Aspose.Words pour .NET ?
 Vous pouvez trouver plus de tutoriels et d'exemples dans le [Aspose.Words pour la documentation .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

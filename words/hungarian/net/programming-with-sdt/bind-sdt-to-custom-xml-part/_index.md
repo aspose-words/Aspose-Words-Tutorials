@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SDT kötése egyéni XML-alkatrészhez
 
 ## Bevezetés
@@ -119,14 +113,3 @@ Igen, az SDT-ket XML attribútumokhoz kötheti a kívánt attribútumot célzó 
 
 ### Hol találok további dokumentációt az Aspose.Words for .NET-ről?
 Az Aspose.Words for .NET átfogó dokumentációját itt találja: [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

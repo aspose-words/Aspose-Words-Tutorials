@@ -72,10 +72,6 @@ url: /zh/java/advanced-text-processing/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 将 Word 生成 PDF
 
 ## 快速答案
@@ -212,10 +208,3 @@ A: 启用 `Document.optimizeResources()`，复用 `DocumentBuilder` 实例，避
 - [使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/java/document-converting/)
 - [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [使用条形码生成将 Word 创建为 PDF – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

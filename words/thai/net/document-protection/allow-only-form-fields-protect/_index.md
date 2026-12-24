@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อนุญาติให้ป้องกันเฉพาะช่องฟอร์มในเอกสาร Word เท่านั้น
 
 ## การแนะนำ
@@ -107,15 +101,3 @@ doc.Save(dataDir + "DocumentProtection.AllowOnlyFormFieldsProtect.docx");
 
 ###	 ฉันสามารถตรวจสอบโดยโปรแกรมว่าเอกสารได้รับการป้องกันหรือไม่ได้หรือไม่  
 ใช่คุณสามารถใช้ `doc.ProtectionType` คุณสมบัติเพื่อตรวจสอบสถานะการคุ้มครองของเอกสาร
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

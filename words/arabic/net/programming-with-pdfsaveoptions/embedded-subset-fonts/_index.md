@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين مجموعة فرعية من الخطوط في مستند PDF
 
 ## مقدمة
@@ -91,15 +85,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.EmbedSubsetFonts.pdf", saveOptions
 
 ### كيف يمكنني التحقق من الخطوط المضمنة في ملف PDF الخاص بي؟
 يمكنك فتح ملف PDF في Adobe Acrobat Reader والتحقق من الخصائص ضمن علامة التبويب الخطوط لرؤية الخطوط المضمنة.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

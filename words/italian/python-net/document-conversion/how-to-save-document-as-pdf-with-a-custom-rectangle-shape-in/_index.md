@@ -60,10 +60,6 @@ title: Come salvare un documento come PDF con una forma rettangolare personalizz
 url: /it/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare un documento come PDF con una forma rettangolare personalizzata in Python
 
 Se hai bisogno di **salvare un documento come PDF** aggiungendo grafiche personalizzate, questa guida ti mostra come. Passeremo in rassegna la creazione di un file Word vuoto, **disegnare una forma rettangolare**, impostarne le dimensioni, applicare un'ombra visibile e infine **esportare Word in PDF** utilizzando la libreria Aspose.Words per Python.
@@ -222,8 +218,3 @@ Queste estensioni seguono lo stesso schema: crea una forma, configura le sue pro
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Salva documento come PDF con Aspose.Words – Guida completa C#](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Create Rectangle Shape in Java Word Document – Full Step‑by‑Step Gu
 url: /java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Rectangle Shape in Java Word Document – Full Step‑by‑Step Guide
 
 Ever needed to **create rectangle shape** in a Java Word document but weren’t sure where to start? You’re not alone—many developers hit this snag when generating reports or invoices programmatically. In this tutorial we’ll walk through exactly how to **create rectangle shape**, apply a polished shadow, and fine‑tune the shadow distance so the result looks professional.
@@ -249,14 +245,8 @@ Give the code a spin, tweak the blur, angle, and distance, and watch your docume
 
 Happy coding!
 
-
 ## Related Tutorials
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create PDF from Word with Barcode Generation – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

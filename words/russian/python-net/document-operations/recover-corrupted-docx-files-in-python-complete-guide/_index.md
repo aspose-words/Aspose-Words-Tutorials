@@ -62,10 +62,6 @@ title: Восстановление повреждённых DOCX‑файлов
 url: /ru/python/document-operations/recover-corrupted-docx-files-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Восстановление повреждённых файлов DOCX в Python – Полное руководство
 
 Нужно **восстановить повреждённый DOCX** без возникновения исключения? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда документ Word повреждается при передаче или редактировании. К счастью, Aspose.Words for Python предлагает встроенный режим восстановления, который позволяет **открыть повреждённый DOCX** и продолжать работать с содержимым. В этом пошаговом руководстве мы пройдёмся по точному коду, необходимому для **загрузки docx с восстановлением**, объясним, почему каждый параметр важен, и покажем, как проверить, что документ успешно загружен.
@@ -272,8 +268,3 @@ if __name__ == "__main__":
 - [Восстановление повреждённого DOCX — открытие и загрузка Word‑документа](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [как восстановить docx — установить режим восстановления и открыть повреждённые файлы Word](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 在 Java 中建立含有群組圖形的空白 Word 文件
 url: /zh-hant/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立空白 Word 文件並使用群組形狀
 
 如果您需要 **create blank Word document**（建立空白 Word 文件），且該文件包含多個形狀作為單一單位排列，本教學將完整說明如何操作。您將看到一個完整且可執行的範例，示範 **how to group shape**（如何群組形狀）物件、調整其尺寸，並使用 Aspose.Words for Java **add shapes to Word**（將形狀加入 Word）。
@@ -192,8 +188,3 @@ public class GroupShapeDemo {
 - [使用 Aspose.Words for .NET 在 Word 文件中建立群組形狀](/words/english/net/working-with-shapes/add-group-shape/)
 - [建立 Word 文件 Java – 新增帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [使用 Aspose.Words for .NET 在 Word 文件中插入形狀](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

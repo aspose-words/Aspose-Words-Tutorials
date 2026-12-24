@@ -23,10 +23,6 @@ title: Maak PNG‑raster van Word‑document – Stapsgewijze handleiding
 url: /nl/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PNG‑raster van Word‑document – Complete C#‑handleiding
 
 Heb je ooit een **create png grid** nodig gehad van een meer‑pagina Word‑bestand en je afgevraagd hoe je dit kunt doen zonder afbeeldingen handmatig aan elkaar te plakken? Je bent niet de enige. In veel rapportage‑ of archiveringsscenario's heb je een lang .docx‑bestand en wil je één afbeelding die meerdere pagina's tegelijk toont—denk aan een miniatuurblad of een snelle preview.  
@@ -193,8 +189,3 @@ Al deze opties bouwen voort op dezelfde kernconcepten van **convert word to imag
 Je hebt nu een complete, productie‑klare methode om **create png grid** te maken van elk meer‑pagina Word‑document. Door het document te laden, `ImageSaveOptions` te configureren voor een raster‑lay‑out, en met één enkele oproep op te slaan, heb je alles behandeld van **convert word to png** tot **set image resolution** en **save docx as png**.  
 
 Probeer het, pas het aantal kolommen aan, speel met DPI, en zie hoe snel je professionele preview‑bladen kunt genereren. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

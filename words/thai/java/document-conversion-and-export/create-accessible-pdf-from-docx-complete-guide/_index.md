@@ -67,10 +67,6 @@ title: Docx to pdf java – สร้าง PDF ที่เข้าถึง�
 url: /th/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx to pdf java – สร้าง PDF ที่เข้าถึงได้จาก DOCX
 
 ## คำตอบด่วน
@@ -228,11 +224,3 @@ Document securedDoc = new Document("protected.docx", loadOpts);
 - [สร้าง PDF ที่เข้าถึงได้จาก Word ด้วย Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
 - [สร้าง PDF จาก Word พร้อมการสร้างบาร์โค้ด – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [แปลง Word เป็น PDF ใน SharePoint ด้วย Aspose.Words for Java](/words/java/document-operations/doc-to-pdf-sharepoint-aspose-words-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

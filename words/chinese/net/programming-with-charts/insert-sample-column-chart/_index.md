@@ -45,23 +45,11 @@ og_description: 使用 Aspose.Words for .NET 在几分钟内向 Word 文档添�
 og_image_alt: 截图显示使用 Aspose.Words for .NET 插入示例柱形图后的 Word 文档。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文档中插入示例柱形图
 本教程一步步指导您创建一个新的 Word 文档并使用 DocumentBuilder.InsertChart 插入默认柱形图。您还将了解如何获取嵌入的 Chart 对象以进行进一步操作。最后，指南展示了如何将文档保存为 .docx 文件。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -101,12 +89,3 @@ A: 只需在 `InsertChart` 调用中将 `ChartType.Column` 替换为其他枚举
 
 **Q: 在保存文档之前，我需要调用其他方法来嵌入图表吗？**  
 A: 不需要——`docBuilder.InsertChart` 会自动将图表嵌入到 `Shape` 中；调用 `wordDoc.Save` 会将图表连同文档一起写入。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

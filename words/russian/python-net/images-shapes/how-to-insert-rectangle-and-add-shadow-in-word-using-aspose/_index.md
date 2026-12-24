@@ -53,10 +53,6 @@ title: Как вставить прямоугольник и добавить т
 url: /ru/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставить прямоугольник и добавить тень в Word с помощью Aspose
 
 Вы когда‑нибудь задавались вопросом **how to insert rectangle** в файл Word без открытия пользовательского интерфейса? Вы не одиноки. Многие разработчики нуждаются в генерации отчетов, счетов‑фактур или сертификатов «на лету», и рисование простого прямоугольника с приятной тенью может сделать вывод более изысканным. В этом руководстве мы пройдем все шаги по созданию документа Word, вставке формы прямоугольника и применению реалистичной тени с помощью Aspose.Words for Python.
@@ -225,8 +221,3 @@ print(f"Document saved to {output_path}")
 ## Что изучать дальше?
 
 - [Создать Word документ на Java – добавить форму прямоугольника с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

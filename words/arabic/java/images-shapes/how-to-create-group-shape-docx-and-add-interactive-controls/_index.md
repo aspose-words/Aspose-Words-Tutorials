@@ -32,10 +32,6 @@ title: كيفية إنشاء مجموعة أشكال في ملف docx وإضاف
 url: /ar/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مجموعة أشكال docx وإضافة عناصر تحكم تفاعلية في C#
 
 إذا كنت بحاجة إلى **إنشاء مجموعة أشكال docx** برمجيًا، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعرف أيضًا على كيفية **إدراج زر أمر ActiveX** وعناصر التحكم و**تحميل Markdown إلى مستند Word** دون فقدان تنسيق التسطير. في نهاية الدرس ستحصل على ملف `.docx` كامل الوظائف يجمع بين الرسومات المتجهية، وعناصر واجهة المستخدم التفاعلية، ومحتوى مبني على Markdown.
@@ -296,8 +292,3 @@ class Program
 
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إنشاء markdown من Word – دليل C# كامل](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

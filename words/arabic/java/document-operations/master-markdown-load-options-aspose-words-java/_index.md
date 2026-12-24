@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان خيارات تحميل Markdown في Aspose.Words لـ Java
 
 تعرّف على كيفية تسخير قوة Aspose.Words لجافا لإدارة مستندات Markdown بفعالية. سيوضح لك هذا الدليل كيفية الحفاظ على الأسطر الفارغة والتعرف على تنسيق التسطير في مشاريعك.
@@ -187,13 +180,3 @@ A5: تأكد من الإشارة إلى ملف الترخيص الخاص بك ب
 - **يدعم**: [منتديات Aspose للمساعدة](https://forum.aspose.com/c/words/10)
 
 بفضل هذه الأفكار والموارد، أنت جاهز تمامًا لاستخدام Aspose.Words لجافا في مشاريعك من ترميز Markdown إلى Word. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

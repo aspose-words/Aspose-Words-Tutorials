@@ -34,10 +34,6 @@ title: C#でコンテンツコントロールを使用したWord文書の作成�
 url: /ja/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でコンテンツ コントロール付き Word 文書を作成する方法
 
 構造化コンテンツ コントロールを含む **Word 文書を作成** する必要がある場合、このガイドではプレーンテキスト タグの追加方法、**プレースホルダー テキストの設定**、および Aspose.Words for .NET を使用した **docx としての保存** 方法を示します。サンプルは完全に実行可能で、プログラムによる Word 生成の推奨アプローチをデモンストレーションしています。
@@ -240,8 +236,3 @@ class Program
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

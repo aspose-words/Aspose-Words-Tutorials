@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nối các từ trong ngôn ngữ
 
 ## Giới thiệu
@@ -83,14 +77,3 @@ Có, Aspose.Words cho .NET hỗ trợ cả .NET Framework và .NET Core.
 
 ### Làm thế nào để xử lý nhiều ngôn ngữ trong một tài liệu?
 Bạn có thể đăng ký nhiều từ điển ngắt dòng như trong ví dụ và Aspose.Words sẽ xử lý chúng theo cách phù hợp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

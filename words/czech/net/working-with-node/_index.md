@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování slov pomocí Node
 
 Uzly v Aspose.Words pro .NET představují různé prvky dokumentu Word, jako jsou odstavce, tabulky, obrázky a další. Manipulací s těmito uzly mohou vývojáři programově upravovat obsah a formátování dokumentu Word. Uzly poskytují dokumentu hierarchickou strukturu, která umožňuje snadnou navigaci a manipulaci s konkrétními prvky.
@@ -28,14 +22,3 @@ Pro práci s uzly v knihovně Aspose.Words pro .NET mohou vývojáři využít m
 | [Výčet podřízených uzlů](./enumerate-child-nodes/) | Naučte se, jak v tomto podrobném tutoriálu vyjmenovat podřízené uzly v dokumentu Word pomocí Aspose.Words pro .NET. |
 | [Typový přístup](./typed-access/) | Naučte se, jak používat typovaný přístup v Aspose.Words pro .NET k snadné manipulaci s prvky dokumentu, jako jsou tabulky a řádky. Tato podrobná příručka zjednoduší váš pracovní postup. |
 | [Vytvořit a přidat uzel odstavce](./create-and-add-paragraph-node/) | Naučte se, jak vytvořit a přidat uzel odstavce v dokumentu pomocí Aspose.Words pro .NET v tomto podrobném návodu krok za krokem. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

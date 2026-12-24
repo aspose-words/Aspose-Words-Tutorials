@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-styles-and-themes/access-styles/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Document Styles In Word
 
 ## Introduction
@@ -125,13 +118,3 @@ You can filter styles by checking properties such as `BuiltIn` or using custom l
 
 ### Where can I find more resources on Aspose.Words for .NET?
 You can explore more [here](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

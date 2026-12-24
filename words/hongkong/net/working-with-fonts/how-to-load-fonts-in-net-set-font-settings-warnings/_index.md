@@ -44,10 +44,6 @@ title: 在 .NET 中載入字型 – 設定字型設定與警示
 url: /zh-hant/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中載入字型 – 設定字型設定與警告
 
 有沒有想過 **如何在 .NET 文件中載入字型** 而不讓人抓狂？你並不是唯一遇到這種情況的人。缺少字形、靜默的備用字型以及難以理解的警告，可能會把一個簡單的報表產生器變成噩夢。  
@@ -243,8 +239,3 @@ Loaded font sources:
 
 - [設定字型資料夾（系統與自訂資料夾}](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [如何在 Aspose.Words 中偵測字型 – 處理警告與設定](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

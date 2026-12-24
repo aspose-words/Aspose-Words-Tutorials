@@ -56,10 +56,6 @@ title: Πώς να ελέγξετε τη γραμματική με το Aspose.W
 url: /el/net/ai-powered-document-processing/how-to-check-grammar-with-aspose-words-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ελέγξετε τη Γραμματική με το Aspose.Words AI – Πλήρης Οδηγός
 
 Ο έλεγχος της γραμματικής σε ένα έγγραφο Word χρησιμοποιώντας το Aspose.Words AI είναι πιο εύκολος απ' ό,τι νομίζετε. Αν ποτέ αναρωτηθήκατε αν ένα αυτο‑φιλοξενούμενο μοντέλο γλώσσας μπορεί να τροφοδοτήσει έλεγχο γραμματικής σε πραγματικό χρόνο, βρίσκεστε στο σωστό μέρος. Σε αυτό το tutorial θα δούμε πώς να φορτώσουμε ένα αρχείο .docx, να ρυθμίσουμε ένα τοπικό LLM endpoint, και τελικά να εκτελέσουμε το ενσωματωμένο `GrammarChecker`. Στο τέλος θα γνωρίζετε ακριβώς **πώς να χρησιμοποιήσετε το GrammarChecker** σε μια παραγωγική εφαρμογή C# — χωρίς κλειδιά cloud.
@@ -254,8 +250,3 @@ Issues found: 3 (processed in 1.42s)
 
 - [Πώς να Ενσωματώσετε AI με το Aspose.Words για Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
 - [Πώς να Φορτώσετε HTML και να Αποθηκεύσετε ως DOCX χρησιμοποιώντας το Aspose.Words για Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

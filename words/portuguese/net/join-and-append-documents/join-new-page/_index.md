@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Junte-se à nova página
 
 ## Introdução
@@ -103,14 +97,3 @@ Aspose.Words suporta anexar documentos com macros e campos de formulário, mante
 
 ### Posso automatizar tarefas de anexação de documentos em um processo em lote usando o Aspose.Words?
 O Aspose.Words para .NET permite automatizar tarefas de anexação de documentos em processos em lote, aumentando a produtividade no gerenciamento de documentos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

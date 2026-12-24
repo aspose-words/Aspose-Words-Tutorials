@@ -54,10 +54,6 @@ title: 워드 문서를 프로그래밍으로 편집하고 명령 버튼 추가
 url: /ko/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서를 프로그래밍 방식으로 편집하고 명령 버튼 추가하기
 
 프로그래밍 방식으로 **Word 문서를 편집**해야 한다면 가장 빠른 방법은 Aspose.Words API를 사용하는 것입니다. 이 튜토리얼에서는 **버튼 추가** 방법, 캡션 구성, 그리고 **명령 버튼 이름 설정**을 정확히 보여줍니다. 이를 통해 문서를 간단한 양식으로 활용할 수 있습니다. 마지막에는 downstream 처리를 위해 사용할 수 있는 기능성 명령 버튼이 포함된 완전 편집 가능한 *.docx* 파일을 얻게 됩니다.
@@ -254,8 +250,3 @@ public class WordButtonDemo {
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [프로그래밍 방식으로 Word 문서를 생성하고 ActiveX 버튼 추가](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

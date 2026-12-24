@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar Campo Atualizar Cultura Fonte
 
 ## Introdução
@@ -104,14 +98,3 @@ Sim, você pode definir `FieldUpdateCultureSource` para `FieldUpdateCultureSourc
 
 ### Como posso formatar datas em um padrão diferente?
 Você pode alterar o padrão de formato de data no `InsertField` método modificando o `\\@` valor do interruptor.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

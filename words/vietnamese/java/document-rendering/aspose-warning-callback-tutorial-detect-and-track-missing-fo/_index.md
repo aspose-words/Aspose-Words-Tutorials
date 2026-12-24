@@ -21,10 +21,6 @@ title: Hướng dẫn callback cảnh báo Aspose – Phát hiện và theo dõi
 url: /vi/java/document-rendering/aspose-warning-callback-tutorial-detect-and-track-missing-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn callback cảnh báo aspose – Phát hiện và Theo dõi Phông chữ bị thiếu
 
 Bạn đã bao giờ tự hỏi làm thế nào để **phát hiện phông chữ bị thiếu** khi chuyển đổi hoặc chỉnh sửa tệp Word bằng Aspose.Words? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, một phông chữ lạc lõng có thể gây ra lỗi bố cục, và bạn cần một cách đáng tin cậy để **theo dõi phông chữ bị thiếu** trước khi chúng gây rắc rối sau này.  
@@ -201,8 +197,3 @@ Tiếp theo, bạn có thể khám phá:
 - Tích hợp báo cáo CSV vào pipeline CI/CD để làm thất bại các build khi xuất hiện phông chữ chưa được ghi chú.
 
 Hãy thử nghiệm, điều chỉnh các callback cho phù hợp với framework ghi log của bạn, và xem quy trình làm việc với tài liệu của bạn trở nên mạnh mẽ hơn nhiều. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

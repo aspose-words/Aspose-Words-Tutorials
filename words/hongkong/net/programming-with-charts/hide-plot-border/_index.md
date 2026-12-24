@@ -45,23 +45,11 @@ og_description: 使用 Aspose.Words for .NET 在 Word 直條圖中移除繪圖�
 og_image_alt: 本指南展示一個包含直條圖的 Word 文件，該圖的繪圖區邊框已隱藏，但座標軸線仍保持可見，使用 Aspose.Words for .NET。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 隱藏直條圖的繪圖區邊框
 在本教學中，您將學習如何產生 Word 文件、插入直條圖、以範例資料填充，然後隱藏圖表的繪圖區邊框同時保留座標軸線可見。逐步示範的程式碼展示每個操作，最後儲存文件，讓您立即看到結果。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -101,12 +89,3 @@ A: 會的，`Stroke` 屬性與 `ChartType` 無關，將其 `Weight` 設為 0 會
 
 **Q: 在呼叫 `columnChart.Series.Clear()` 後，我需要在儲存文件前刷新圖表嗎？**  
 A: 不需要額外刷新；清除系列並加入新系列會在內部更新圖表，`wordDoc.Save(...)` 會將目前狀態寫入 .docx 檔案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

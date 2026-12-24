@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表と書式設定
-
-
 
 ## Aspose.Words チュートリアルにおける表と書式設定の概要
 
@@ -48,13 +40,3 @@ Aspose.Words for Pythonを使って、ドキュメントに透かしを作成し
 Aspose.Words for Python を使用して、Word 文書内のデータ表示に適した表を最適化する方法を学びます。ステップバイステップのガイダンスとソースコード例で、読みやすさと視覚的な魅力を高めます。
 ### [ドキュメントの表のスタイルと書式設定](./document-table-styles-formatting/)
 Aspose.Words for Python を使って、ドキュメントの表のスタイルと書式設定方法を学びましょう。ステップバイステップのガイドとコード例を使って、表を作成、カスタマイズ、エクスポートできます。今すぐドキュメントのプレゼンテーションを強化しましょう！ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: แปลง docx เป็น pdf ด้วย Python – คู่ม�
 url: /th/python/document-conversion/convert-docx-to-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น pdf ด้วย Python – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **แปลง docx เป็น pdf** อย่างรวดเร็ว แต่ไม่แน่ใจว่าห้องสมุดใดจะทำงานหนักให้คุณหรือไม่? เพียงไม่กี่บรรทัดคุณก็สามารถแปลงไฟล์ Word ให้เป็น PDF ที่ดูเป็นมืออาชีพ พร้อมสำหรับการแจกจ่ายหรือเก็บรักษา  
@@ -271,7 +267,6 @@ for docx_path in SOURCE_DIR.glob("*.docx"):
 
 มีคำถามเพิ่มเติมเกี่ยวกับ **แปลงเอกสาร Word เป็น pdf ด้วย python** หรืออยากดูการเจาะลึกการจัดรูปแบบ PDF? ส่งข้อความมาได้เลย
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
@@ -279,8 +274,3 @@ for docx_path in SOURCE_DIR.glob("*.docx"):
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

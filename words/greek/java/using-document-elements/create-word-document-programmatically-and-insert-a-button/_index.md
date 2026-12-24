@@ -37,10 +37,6 @@ title: Δημιουργία εγγράφου Word προγραμματιστικ
 url: /el/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word προγραμματιστικά και εισαγωγή κουμπιού
 
 Αν χρειάζεστε να **δημιουργήσετε έγγραφο Word προγραμματιστικά**, το Aspose.Words παρέχει ένα ευέλικτο API που σας επιτρέπει να προσθέτετε διαδραστικούς ελέγχους όπως ένα CommandButton. Αυτό το tutorial εξηγεί επίσης **πώς να χρησιμοποιήσετε το DocumentBuilder**, πώς να **αποθηκεύσετε το κουμπί εγγράφου Word**, και πώς να **ορίσετε την λεζάντα του κουμπιού CommandButton** ώστε το κουμπί να εμφανίζεται ακριβώς όπως αναμένετε μέσα στο αρχείο .docx.
@@ -229,8 +225,3 @@ class Program
 - [Δημιουργία νέου εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Δημιουργία εγγράφου Word με Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

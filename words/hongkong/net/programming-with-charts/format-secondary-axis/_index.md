@@ -57,23 +57,11 @@ og_description: 在 Word 折線圖中加入次要 X 軸，並以自訂樣式將�
 og_image_alt: 指南說明如何使用 Aspose.Words for .NET 在 Word 折線圖中加入次要 X 軸，並將標籤格式化為千位顯示單位。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 折線圖中格式化次要 X 軸並將顯示單位設定為千位
 本教學逐步說明如何建立包含折線圖的 Word 文件、加入次要 X 軸，並將該軸設定為以千位顯示數值。您還將學習如何對次要軸標籤套用自訂數字格式，從而精確控制資料的呈現方式。依照步驟操作，可提升 Word 報告中多軸圖表的可讀性。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -113,12 +101,3 @@ A: 不會——格式碼僅套用於您修改的軸 (`secondaryGroup.AxisX.Numbe
 
 **Q: 如果忘記使用 `lineChart.Series.Clear();` 清除示範系列，會發生什麼情況？**  
 A: 圖表會同時包含預設的示範系列以及您自行加入的系列，可能導致多餘的線條與類別不匹配；清除集合可確保僅顯示您預期的資料。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

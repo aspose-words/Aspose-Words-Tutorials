@@ -65,10 +65,6 @@ title: Word'den Erişilebilir PDF Oluştur – PDF/UA'ya Dönüştür
 url: /tr/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten Erişilebilir PDF Oluştur – PDF/UA'ya Dönüştür
 
 Microsoft Word belgelerinden **erişilebilir PDF** dosyaları oluşturmanız ve PDF/UA 1 standardına uymanız gerekiyorsa, doğru yerdesiniz. Birçok kuruluş, PDF'lerin ekran okuyucular tarafından okunabilir olmasını gerektiren yasal veya uyumluluk gereksinimleriyle karşı karşıyadır ve geliştirme ekibi genellikle güvenilir, kod‑öncelikli bir çözüm arayışına girer. Aspose.Words for Java ile Word'ü PDF'ye dönüştürebilir, PDF/UA uyumluluğunu etkinleştirebilir ve erişilebilirlik denetimlerini manuel sonrası işlem olmadan geçen bir belge üretebilirsiniz.
@@ -270,10 +266,3 @@ Kodlamada iyi şanslar, ve herhangi bir uç durumla karşılaşırsanız yorum b
 - [Java'da Aspose Word To Pdf Convert Docx To Pdf](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Aspose Words ile Word'ü PDF Olarak Kaydetme Adım Adım Java Rehberi](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Pdf Save Options ile Java'da Docx'i PDF'ye Dönüştürme Tam Kontrol ile](/words/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

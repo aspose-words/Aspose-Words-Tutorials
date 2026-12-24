@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Detekce hlavních seznamů a zpracování textu v Javě s Aspose.Words: Kompletní průvodce
 
 ## Zavedení
@@ -218,14 +211,3 @@ Optimalizace výkonu:
 ## Závěr
 
 Využitím Aspose.Words pro Javu můžete efektivně spravovat textová data v dokumentech v prostém textu. Od detekce seznamů oddělených mezerami až po práci se směrem textu a hypertextovými odkazy, tyto výkonné nástroje umožňují robustní manipulaci s dokumenty. Další informace naleznete v [Dokumentace k Aspose.Words](https://reference.aspose.com/words/java/) nebo si vyzkoušejte bezplatnou zkušební verzi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

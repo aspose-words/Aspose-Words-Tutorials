@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Htmlsaveoptions 进行文字处理
 
 Aspose.Words for .NET 是一个功能强大的库，用于在 .NET 应用程序中操作和生成 Word 文档。Aspose.Words for .NET 参考站点上的教程为希望掌握此库并充分利用其功能的开发人员提供了宝贵的资源。
@@ -33,14 +27,3 @@ Aspose.Words for .NET 是一个功能强大的库，用于在 .NET 应用程序�
 | [导出 Mhtml 资源的 Cid Url](./export-cid-urls-for-mhtml-resources/) | 在本分步教程中学习如何使用 Aspose.Words for .NET 导出 MHTML 资源的 Cid URL。适合所有级别的开发人员。|
 | [解析字体名称](./resolve-font-names/) 了解如何在使用 Aspose.Words for .NET 将 Word 文档转换为 HTML 时解析其字体名称。提供详细分步指南。|
 | [将文本输入表单字段导出为文本](./export-text-input-form-field-as-text/) 通过本全面的分步指南了解如何使用 Aspose.Words for .NET 将文本输入表单字段导出为纯文本。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

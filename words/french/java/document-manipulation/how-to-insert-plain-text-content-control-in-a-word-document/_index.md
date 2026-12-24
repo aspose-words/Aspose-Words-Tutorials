@@ -62,10 +62,6 @@ title: Comment insérer un contrôle de contenu texte brut dans un document Word
 url: /fr/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un contrôle de contenu texte brut dans un document Word avec C#
 
 Si vous devez **insérer un contrôle de contenu texte brut** dans un fichier Word, ce tutoriel vous montre exactement comment le faire en utilisant Aspose.Words pour .NET. Que vous construisiez un service de génération de documents ou que vous automatisiez la création de formulaires, les étapes ci‑dessous vous permettent d’ajouter une zone réutilisable et éditable que les utilisateurs finaux peuvent remplir.
@@ -255,8 +251,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to create content control in C# with Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: วิธีแทรกปุ่ม ActiveX ในเอกสาร Wor
 url: /th/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกปุ่ม ActiveX ในเอกสาร Word (C#)
 
 หากคุณต้องการรู้ **วิธีแทรก ActiveX** คอนโทรลลงในไฟล์ Word คำแนะนำนี้จะแสดงขั้นตอนที่แน่นอนด้วย Aspose.Words for .NET คุณจะ **เพิ่มปุ่มคำสั่ง**, **ตั้งค่าคำบรรยายของปุ่ม**, และ **สร้างปุ่มเชิงโต้ตอบ** ที่ทำงานเมื่อเปิดเอกสาร
@@ -244,8 +240,3 @@ namespace WordActiveXDemo
 
 - [วิธีเพิ่มปุ่ม ActiveX ในเอกสาร Word ด้วย Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

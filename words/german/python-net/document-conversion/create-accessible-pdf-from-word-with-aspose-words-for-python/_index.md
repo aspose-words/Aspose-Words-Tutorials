@@ -57,10 +57,6 @@ title: Erstelle ein barrierefreies PDF aus Word mit Aspose.Words für Python
 url: /de/python/document-conversion/create-accessible-pdf-from-word-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barrierefreie PDFs aus Word mit Aspose.Words für Python erstellen
 
 Wenn Sie **barrierefreie PDFs** aus einem Word‑Dokument erstellen müssen, zeigt Ihnen diese Anleitung genau, wie es geht. Am Ende wissen Sie, wie Sie *PDF barrierefrei* machen und in nur wenigen Zeilen Python‑Code eine PDF/UA‑konforme Datei erzeugen.
@@ -245,17 +241,10 @@ Als Nächstes können Sie verwandte Themen erkunden, etwa **wie man PDF/UA mit J
 
 Bereit, das Gelernte anzuwenden? Führen Sie das Skript aus, öffnen Sie das resultierende `output_ua.pdf` und erleben Sie den Unterschied, den ein barrierefreies PDF für alle Nutzer macht.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Create accessible PDF from DOCX with Aspose.Words](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
 - [How to create an accessible PDF from a Word document using Python](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
 - [Make PDF Accessible with Aspose.Words – Complete Step‑by‑Step Guide](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

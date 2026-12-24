@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الكود المسنن
 
 ## مقدمة
@@ -104,14 +98,3 @@ builder.Writeln("This is an indented code block.");
 
 ### كيف أقوم بفتح المستند المحفوظ بعد إنشائه؟  
 يمكنك فتح المستند باستخدام أي معالج Word مثل Microsoft Word أو برنامج متوافق لعرض المحتوى المصمم.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

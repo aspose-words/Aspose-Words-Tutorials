@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoudsbedieningen wijzigen
 
 ## Invoering
@@ -148,7 +142,6 @@ Gebruik de `GetChildNodes` methode met geschikte parameters om toegang te krijge
 
 Zorg ervoor dat de SDT niet verborgen of beveiligd is. Controleer de documentinstellingen en zorg ervoor dat uw code het SDT-type correct target.
 
-
 ### Voorbeeldbroncode voor het wijzigen van inhoudsbesturingselementen met Aspose.Words voor .NET 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 Dat is alles! U hebt met succes verschillende typen inhoudsbesturingselementen in uw Word-document gewijzigd met Aspose.Words voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

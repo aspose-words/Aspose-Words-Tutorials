@@ -46,10 +46,6 @@ title: บันทึกไฟล์ docx เป็น markdown – คู่�
 url: /th/python/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น markdown – คู่มือฉบับสมบูรณ์สำหรับแปลง Word เป็น Markdown
 
 เคยสงสัยไหมว่า **how to convert docx** จะทำอย่างไรให้ไฟล์เป็น Markdown ที่สะอาดและอ่านง่าย? บางทีคุณอาจมีรายงานเทคนิคที่เต็มไปด้วยสมการ Office Math และคุณต้องการสูตรเหล่านั้นในรูปแบบ LaTeX สำหรับตัวสร้างเว็บไซต์แบบสแตติก **Save docx as markdown** คือคำตอบ, และด้วย Aspose.Words for Python คุณสามารถทำได้ในเพียงไม่กี่บรรทัดของโค้ด.
@@ -198,14 +194,8 @@ A: Aspose.Words พยายามรักษาเลย์เอาต์, �
 
 ![แผนภาพแสดงกระบวนการจากไฟล์ .docx ไปยังไฟล์ Markdown พร้อมสมการ LaTeX – แสดงวิธีบันทึก docx เป็น markdown](/images/save-docx-as-markdown-flow.png)
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ.
 
 - [บันทึกรูปภาพ Word – แปลง Word เป็น Markdown ด้วย Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

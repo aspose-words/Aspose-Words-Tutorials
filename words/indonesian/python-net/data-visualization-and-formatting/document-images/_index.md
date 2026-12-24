@@ -7,12 +7,7 @@ weight: 11
 url: /id/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meningkatkan Dampak Dokumen dengan Gambar Media Kaya
-
 
 ## Perkenalan
 
@@ -168,9 +163,3 @@ Tentu saja! Aspose.Words dapat diintegrasikan dengan lancar ke dalam aplikasi we
 ### Bagaimana saya dapat memastikan bahwa ukuran berkas dokumen saya tidak menjadi terlalu besar?
 
 Untuk mengelola ukuran file, pertimbangkan untuk mengoptimalkan gambar untuk web dan menggunakan pengaturan kompresi yang sesuai saat menyimpan dokumen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

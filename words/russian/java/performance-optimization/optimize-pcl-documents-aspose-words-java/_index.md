@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизация документов PCL с помощью Aspose.Words для Java: подробное руководство
 
 ## Введение
@@ -205,13 +198,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/PclSaveOptions.GetPreservedPaperTrayInformation.
 **Следующие шаги:**
 - Поэкспериментируйте с другими функциями Aspose.Words, чтобы еще больше улучшить рабочие процессы обработки документов.
 - Изучите возможности интеграции с другими системами, такими как базы данных или веб-приложения, для динамической генерации документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: docx を markdown に変換 – 完全な Java ガイド
 url: /ja/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown に変換 – 完全な Java ガイド
 
 docx を **markdown に変換** したいと思ったことはありませんか？でもどこから始めればいいか分からない…という方は多いです。リッチな Word コンテンツを軽量な markdown ワークフローに移行しようとすると、同じ壁にぶつかる開発者が多数います。良いニュースは、数行の Java と Aspose.Words を使えば **Word を markdown にエクスポート** でき、画像などの埋め込みリソースの保存方法まで細かく指定できることです。
@@ -206,8 +202,3 @@ Aspose.Words for Java を使用して **docx を markdown に変換** し、画�
 - [Aspose.Words for Java で Markdown をエクスポートする方法](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [Word から LaTeX をエクスポートする方法: DOCX を Markdown に変換して PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

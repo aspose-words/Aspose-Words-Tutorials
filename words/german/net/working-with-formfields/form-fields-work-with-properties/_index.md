@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formularfelder arbeiten mit Eigenschaften
 
 ## Einführung
@@ -130,14 +124,3 @@ Für Unterstützung können Sie das Aspose.Words-Forum besuchen [Hier](https://f
 
 ### Wo finde ich die Dokumentation für Aspose.Words für .NET?
 Die vollständige Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

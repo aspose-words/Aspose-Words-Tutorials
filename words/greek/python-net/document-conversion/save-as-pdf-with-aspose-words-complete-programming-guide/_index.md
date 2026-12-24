@@ -52,10 +52,6 @@ title: Αποθήκευση ως PDF με το Aspose.Words – Πλήρης Ο�
 url: /el/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση ως PDF με Aspose.Words – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε χρειαστεί ποτέ να **save as PDF** από ένα έγγραφο Word αλλά να ανησυχείτε για την προσβασιμότητα ή την απώλεια πολύπλοκων εξισώσεων; Δεν είστε ο μόνος. Σε αυτό το tutorial θα περάσουμε από ένα πραγματικό σενάριο: φόρτωση ενός πιθανώς κατεστραμμένου *.docx*, μετατροπή του σε προσβάσιμο PDF, μετατροπή του ίδιου αρχείου σε Markdown ενώ **export equations latex**, και ακόμη προσθήκη ενός προσαρμοσμένου σχήματος με σκιά στο τελικό PDF.  
@@ -256,8 +252,3 @@ print("All tasks completed successfully.")
 - [Πώς να Εξάγετε LaTeX από το Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words για Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Αποθήκευση docx ως pdf με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

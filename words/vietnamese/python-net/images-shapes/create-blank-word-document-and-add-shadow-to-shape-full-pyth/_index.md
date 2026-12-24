@@ -59,10 +59,6 @@ title: Tạo Tài liệu Word Trống và Thêm Bóng Đổ cho Hình – Hướ
 url: /vi/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài Liệu Word Trống và Thêm Bóng Đổ cho Hình – Hướng Dẫn Python Đầy Đủ
 
 Bạn đã bao giờ **tạo tài liệu word trống** từ đầu và sau đó làm cho một hình xuất hiện với bóng đổ nhẹ nhàng chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một engine tạo mẫu hay chỉ đơn giản là thử nghiệm một báo cáo, việc thành thạo cách thêm bóng đổ cho một hình sẽ giúp các tệp Word của bạn trở nên chuyên nghiệp hơn.
@@ -264,8 +260,3 @@ Mỗi mục trên dựa trên các khái niệm cốt lõi đã được trình 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

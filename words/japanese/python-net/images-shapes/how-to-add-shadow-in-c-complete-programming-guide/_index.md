@@ -18,10 +18,6 @@ title: C#で影を追加する方法 – 完全プログラミングガイド
 url: /ja/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で影を追加する方法 – 完全プログラミングガイド
 
 C# で影を追加することは、グラフィックに立体感を持たせたいときの一般的なニーズです。このチュートリアルでは、形状の影を設定する正確な手順を解説します。影の距離の設定、ぼかしの調整、適切な色の選択方法を含みます。
@@ -246,8 +242,3 @@ C# で形状に **影を追加する方法** を、開始から完了まで網�
 各バリエーションは同じコア概念を強化し、どんなシナリオでも影を自在にカスタマイズできるようになります。
 
 質問があればコメントでどうぞ。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

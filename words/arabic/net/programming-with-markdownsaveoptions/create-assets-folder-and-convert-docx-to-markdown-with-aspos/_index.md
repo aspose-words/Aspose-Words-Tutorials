@@ -22,10 +22,6 @@ title: إنشاء مجلد الأصول وتحويل DOCX إلى Markdown باس
 url: /ar/net/programming-with-markdownsaveoptions/create-assets-folder-and-convert-docx-to-markdown-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مجلد الأصول وتحويل DOCX إلى Markdown باستخدام Aspose.Words
 
 هل احتجت يوماً إلى **إنشاء مجلد الأصول** عند تحويل ملف Word إلى Markdown؟ لست وحدك—المطورون يسألون باستمرار كيف يمكن الحفاظ على تنظيم الصور أثناء *تحويل docx إلى markdown*. الخبر السار هو أن Aspose.Words يوفر لك طريقة نظيفة وبرمجية للقيام بالأمرين في خطوة واحدة.
@@ -240,8 +236,3 @@ class Program
 جرّبه، عدّل تنسيق الصورة، أو غلف المنطق في خدمة قابلة لإعادة الاستخدام—أياً كان اختيارك، لديك الآن أساس قوي لأي سير عمل *convert docx to markdown* يحتاج إلى *extract images from word* و*save word as markdown*.
 
 برمجة سعيدة! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

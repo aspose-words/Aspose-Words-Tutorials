@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать метафайлы в SVG
 
 ## Введение
@@ -119,15 +113,3 @@ Aspose.Words для .NET — это мощная библиотека, кото�
 
 ### Где я могу найти документацию по Aspose.Words для .NET?
 Подробную документацию вы можете найти на [Страница документации Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

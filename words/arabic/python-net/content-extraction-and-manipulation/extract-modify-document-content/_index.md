@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج وتعديل المحتوى في مستندات Word
-
 
 ## مقدمة إلى Aspose.Words للغة بايثون
 
@@ -150,14 +143,3 @@ Aspose.Words لبايثون مكتبة متعددة الاستخدامات تُ�
 ### ما هي التنسيقات الأخرى التي يمكنني تحويل مستندات Word إليها؟
 
 يدعم Aspose.Words التحويل إلى تنسيقات مختلفة مثل PDF وHTML وEPUB والمزيد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

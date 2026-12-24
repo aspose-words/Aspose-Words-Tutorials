@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metabestanden naar SVG converteren
 
 ## Invoering
@@ -119,15 +113,3 @@ Ja, Aspose.Words ondersteunt het converteren van verschillende afbeeldingsformat
 
 ### Waar kan ik de documentatie voor Aspose.Words voor .NET vinden?
 Gedetailleerde documentatie vindt u op de [Aspose documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

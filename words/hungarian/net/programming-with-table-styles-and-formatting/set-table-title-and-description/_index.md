@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat címének és leírásának beállítása
 
 ## Bevezetés
@@ -102,14 +96,3 @@ Abszolút! A táblázatok és dokumentumok szinte minden aspektusát testreszabh
 
 ### Mi van, ha más formátumban szeretném menteni a dokumentumot?
 Az Aspose.Words különféle formátumokban, például PDF-ben, HTML-ben és egyebekben támogatja a mentést.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Cómo guardar Word como PDF con Aspose Words – guía paso a paso
 url: /es/python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar Word como PDF con Aspose Words – guía paso a paso
 
 Si necesitas **guardar Word como PDF** de forma programática, esta guía te muestra exactamente cómo hacerlo con Aspose Words para Python. Ya sea que estés construyendo un servicio de procesamiento por lotes o un botón de exportación de un solo clic, la solución a continuación te permite convertir docx a pdf en unas pocas líneas de código.
@@ -212,8 +208,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Guardar Word como PDF con Aspose.Words – Guía completa en C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Guardar Word como PDF con Aspose Words – Guía completa en C#](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

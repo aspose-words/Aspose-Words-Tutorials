@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatando tabelas em documentos
 
 ## Introdução
@@ -154,14 +148,3 @@ Sim, você pode usar o `DocumentBuilder` para inserir imagens em células de tab
 
 ### Onde posso encontrar mais recursos no Aspose.Words para Java?  
 Verifique o [documentação](https://reference.aspose.com/words/java/) ou o [fórum de suporte](https://forum.aspose.com/c/words/8/) para guias detalhados.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

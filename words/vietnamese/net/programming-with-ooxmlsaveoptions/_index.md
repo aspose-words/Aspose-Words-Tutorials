@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Ooxmlsaveoptions
 
 Hướng dẫn Aspose.Words for .NET về Xử lý Words với OOXMLSaveOptions cung cấp hướng dẫn từng bước để thao tác tùy chọn lưu OOXML trong tài liệu của bạn. Các hướng dẫn này hướng dẫn bạn từng bước để tùy chỉnh cài đặt sao lưu, chẳng hạn như khả năng tương thích ngược, nén hình ảnh và xử lý phông chữ nhúng. Bạn sẽ học cách sử dụng các tùy chọn này để đạt được kết quả sao lưu chính xác được tối ưu hóa cho nhu cầu cụ thể của mình.
@@ -29,14 +23,3 @@ Cho dù bạn muốn tạo tài liệu tương thích với các phiên bản Wo
 | [Cập nhật Thuộc tính Thời gian Lưu cuối cùng](./update-last-saved-time-property/) | Tìm hiểu cách cập nhật thuộc tính thời gian đã lưu cuối cùng trong tài liệu Word bằng Aspose.Words cho .NET. Làm theo hướng dẫn chi tiết từng bước của chúng tôi. |
 | [Giữ lại các ký tự điều khiển cũ](./keep-legacy-control-chars/) | Tìm hiểu cách giữ nguyên các ký tự điều khiển cũ trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước này. |
 | [Đặt mức độ nén](./set-compression-level/) | Tìm hiểu cách thiết lập mức độ nén trong tài liệu Word bằng Aspose.Words cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để tối ưu hóa hiệu suất và lưu trữ tài liệu của bạn. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tối ưu hóa tệp Excel bằng Aspose.Words cho Java: Nén và chia nhỏ sổ làm việc hiệu quả
 
 ## Giới thiệu
@@ -185,13 +178,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách nén và chia
 - **Diễn đàn hỗ trợ:** [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/words/10)
 
 Bằng cách tận dụng các tài nguyên này, bạn có thể nâng cao hơn nữa sự hiểu biết và khả năng sử dụng Aspose.Words cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

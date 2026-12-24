@@ -49,10 +49,6 @@ title: วิธีลงนามไฟล์ docx ใน Java – คู่ม
 url: /th/java/document-security/how-to-sign-docx-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลงนามไฟล์ docx ใน Java – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **how to sign docx** ไฟล์จากแอปพลิเคชัน Java คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เรียนรู้วิธีลงนามเอกสาร Word อย่างโปรแกรมโดยใช้ใบรับรอง PFX และระดับลายเซ็น XAdES EPES
@@ -212,8 +208,3 @@ if (cert.getNotAfter().before(new Date())) {
 - [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
 - [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

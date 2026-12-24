@@ -25,10 +25,6 @@ title: Zapisz Worda jako PDF w C# – Pełny przewodnik konwersji DOCX do PDF z 
 url: /pl/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Word jako PDF w C# – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **zapisania Word jako PDF** z aplikacji .NET, ale nie wiedziałeś, jak utrzymać te pływające obrazy we właściwym miejscu? Nie jesteś sam. Wielu programistów napotyka problem przy konwertowaniu DOCX zawierającego obrazy, pola tekstowe lub wykresy – te elementy znikają albo przesuwają się na nową stronę.  
@@ -211,8 +207,3 @@ Weź ten fragment kodu, dostosuj opcje do własnych potrzeb i będziesz mógł *
 Następnie możesz zbadać **convert word pdf c#** dla innych formatów wyjściowych (HTML, XPS) lub zagłębić się w zaawansowane funkcje PDF, takie jak podpisy cyfrowe. Możliwości są nieograniczone, a podstawowy wzorzec pozostaje ten sam: load → configure → save.
 
 Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz lub otwórz Pull Request w powiązanym gist na GitHubie. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum oldalbeállítása
 
 ## Bevezetés
@@ -103,14 +97,3 @@ Számos nyelvet támogat, beleértve az ázsiai nyelveket, mint például a kín
 
 ### Hol találok részletesebb dokumentációt?
 Részletes dokumentáció elérhető [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

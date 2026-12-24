@@ -35,10 +35,6 @@ title: Wie man Formen in Word mit C# ausblendet – Schritt-für-Schritt-Anleitu
 url: /de/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Formen in Word mit C# ausblendet – vollständiger Programmierleitfaden
 
 Wenn Sie **how to hide shape** in einer Microsoft‑Word‑Datei ausblenden müssen, zeigt Ihnen dieser Leitfaden die genauen Schritte in C#. Sie sehen, wie Sie ein Word‑Dokument laden, die erste Form finden, deren Hidden‑Eigenschaft setzen und die aktualisierte Datei speichern – alles mit einem einzigen, ausführbaren Beispiel.
@@ -205,8 +201,3 @@ Viel Spaß beim Coden!
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Gruppenform in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

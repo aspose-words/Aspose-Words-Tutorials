@@ -37,10 +37,6 @@ title: Jak uložit PDF z DOCX pomocí Aspose.Words (Python)
 url: /cs/python/document-conversion/how-to-save-pdf-from-docx-using-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit PDF z DOCX pomocí Aspose.Words (Python)
 
 Pokud potřebujete **how to save pdf** z DOCX souboru, tento průvodce vám poskytne kompletní, připravené řešení. Ať už vytváříte službu pro generování dokumentů nebo automatizujete exporty zpráv, naučíte se, jak **save docx as pdf**, řídit zpracování tvarů a získat čistý výstup PDF.
@@ -216,8 +212,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

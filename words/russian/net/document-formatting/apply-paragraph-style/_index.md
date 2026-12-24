@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применить стиль абзаца в документе Word
 
 ## Введение
@@ -109,15 +103,3 @@ doc.Save(dataDir + "DocumentFormatting.ApplyParagraphStyle.docx");
 ### Существует ли бесплатная пробная версия Aspose.Words для .NET?
 
 Да, вы можете получить бесплатную пробную версию. [здесь](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

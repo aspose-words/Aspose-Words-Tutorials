@@ -71,10 +71,6 @@ title: Vytvořte soubor kompatibilní s PDF/UA pomocí Javy – Kompletní prův
 url: /cs/java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF/UA kompatibilního souboru v Java – Kompletní průvodce Aspose.Words
 
 Už jste někdy potřebovali **vytvořit pdf/ua kompatibilní soubor**, ale nebyli jste si jisti, která knihovna vám poskytne jak rychlost, tak plnou podporu přístupnosti? Nejste v tom sami. Mnoho vývojářů Java narazí na problém, když zjistí, že běžný export PDF často vynechává značky přístupnosti požadované PDF/UA 1.0.  
@@ -308,7 +304,6 @@ Právě jsme ukázali, jak **vytvořit pdf/ua kompatibilní soubor** v Java pomo
 
 Jste připraveni na další krok? Zkuste přidat vlastní jazykové značky, experimentujte s injekcí alt‑textu u obrázků nebo integrujte tento převod do webové služby, která zpracovává nahrané Word soubory
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -316,8 +311,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

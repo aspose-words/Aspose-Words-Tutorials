@@ -24,10 +24,6 @@ title: Сохранить документ в PDF с помощью Java – П
 url: /ru/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ как pdf с Java – Полное руководство Aspose
 
 Когда‑нибудь вам нужно было **save document as pdf**, но вы не были уверены, какая библиотека обеспечит и скорость, и точность? Вы не одиноки — разработчики постоянно задают вопрос *how to convert docx to pdf* без потери особенностей макета.  
@@ -209,8 +205,3 @@ A: Apache POI может читать DOCX, но ему не хватает на
 Есть сложный сценарий конвертации или ошибка, которую не удаётся исправить? Оставьте комментарий, и мы разберёмся вместе. Приятного кодинга и наслаждайтесь вашими новыми PDF!
 
 ![save document as pdf workflow diagram](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

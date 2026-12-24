@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 영역 차트 삽입 
 
 Aspose.Words for .NET을 사용하면 Word 문서에 동적이고 시각적으로 매력적인 차트를 쉽게 추가할 수 있습니다. 이 튜토리얼에서는 Word 문서에 영역형 차트를 프로그래밍 방식으로 삽입하는 방법을 보여줍니다. 제공되는 단계별 가이드에는 문서 초기화, 영역형 차트 삽입, 사용자 지정 데이터 요소가 포함된 데이터 계열 추가, 최종 문서 저장 등이 포함되어 있습니다. 차트 기능을 통해 문서 자동화 워크플로를 개선하려는 개발자에게 적합합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 
 이 예제를 따라 하려면 Aspose.Words for .NET이 설치되어 있어야 합니다. 시작하는 방법은 다음과 같습니다.  
@@ -50,12 +38,3 @@ Aspose.Words for .NET을 사용하면 Word 문서에 동적이고 시각적으�
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

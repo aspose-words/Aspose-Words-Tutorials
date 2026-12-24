@@ -52,10 +52,6 @@ title: Export docx do markdownu – Kompletní krok‑za‑krokem průvodce
 url: /cs/python/document-conversion/export-docx-as-markdown-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export docx as markdown – Full Step‑by‑Step Guide
 
 Už jste někdy potřebovali **export docx as markdown**, ale narazili na překážky? Možná jste zkoušeli kopírovat‑vkládat, pohrávali s online konvertory a stále jste skončili s rozbitým formátováním. Dobrá zpráva? S Aspose.Words pro Python můžete **convert Word to markdown** jedním čistým voláním – žádná ruční úprava není potřeba.
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit Markdown z Wordu – Kompletní průvodce pro Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Uložit obrázky z Wordu – Převod Wordu do Markdownu s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Převod docx do markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

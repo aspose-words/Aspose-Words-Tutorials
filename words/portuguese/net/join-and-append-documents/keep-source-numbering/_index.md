@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manter numeração de origem
 
 ## Introdução
@@ -99,15 +93,3 @@ Use blocos try-catch para lidar com exceções que podem ocorrer durante o proce
 
 ### Onde posso encontrar documentação mais detalhada sobre o Aspose.Words para .NET?
 Visite o [documentação](https://reference.aspose.com/words/net/) para guias abrangentes e referências de API.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

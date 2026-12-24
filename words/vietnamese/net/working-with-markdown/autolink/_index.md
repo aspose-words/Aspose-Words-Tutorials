@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động liên kết
 
 ## Giới thiệu
@@ -102,14 +96,3 @@ Có, bạn có thể định dạng siêu liên kết theo cách khác bằng c�
 
 ### Làm thế nào để cập nhật hoặc thay đổi siêu liên kết hiện có?
 Bạn có thể cập nhật siêu liên kết hiện có bằng cách truy cập siêu liên kết đó thông qua các nút tài liệu và sửa đổi thuộc tính của siêu liên kết đó.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

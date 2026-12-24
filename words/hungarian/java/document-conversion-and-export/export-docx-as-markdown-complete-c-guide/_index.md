@@ -25,10 +25,6 @@ title: DOCX exportálása Markdown formátumba – Teljes C# útmutató
 url: /hu/java/document-conversion-and-export/export-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX exportálása Markdown formátumba – Teljes C# útmutató
 
 Valaha is szükséged volt **DOCX exportálására markdownként**, de nem tudtad, melyik API‑hívást kellene használni? Nem vagy egyedül – sok fejlesztő ütközik ebbe a helyzetbe, amikor tiszta, verzió‑kezelő‑barát reprezentációt szeretne egy Word‑fájlról.
@@ -228,8 +224,3 @@ Innen tovább felfedezheted a fejlettebb forgatókönyveket – például egyedi
 Készen állsz a következő szintre? Próbálj meg egy komplex táblázatos DOCX‑et konvertálni, majd kísérletezz a `ExportTableAsHtml`‑el, vagy csővezesd a generált markdownot egy statikus weboldalkészítő, például a Hugo felé. A lehetőségek végtelenek, és a munkafolyamatod egyre simább lesz minden iterációval.
 
 Boldog kódolást, és legyen a markdownod mindig olyan tiszta, mint a kódod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

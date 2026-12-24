@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Words Java: kompleksowy przewodnik po opcjach niestandardowego powiększania i wyświetlania
 
 ## Wstęp
@@ -243,13 +236,3 @@ Zapisz swój wielostronicowy dokument z widocznymi granicami stron.
 
 ## Wniosek
 W tym przewodniku nauczyłeś się, jak używać Aspose.Words for Java do dostosowywania współczynników powiększenia, ustawiania różnych typów powiększenia i zarządzania elementami wizualnymi, takimi jak kształty tła i granice stron. Te funkcje pozwalają programowo ulepszyć prezentację dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

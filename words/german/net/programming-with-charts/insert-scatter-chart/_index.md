@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Streudiagramm in Word-Dokument einfügen
 
 ## Einführung
@@ -94,14 +88,3 @@ Natürlich können Sie Diagrammdaten mithilfe von Aspose.Words-API-Aufrufen dyna
 
 ### Wo kann ich weitere Hilfe oder Unterstützung für Aspose.Words erhalten?
 Weitere Hilfe erhalten Sie auf der [Aspose.Words Support-Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

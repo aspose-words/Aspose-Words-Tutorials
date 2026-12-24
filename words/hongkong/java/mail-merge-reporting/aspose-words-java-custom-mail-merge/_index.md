@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Words for Java 中自訂資料來源的郵件合併
 
 ## 介紹
@@ -260,13 +253,3 @@ class EmployeeMailMergeDataSource implements IMailMergeDataSource {
    - 這是 `IMailMergeDataSource` 允許您在 Aspose.Words 中使用自訂 Java 物件進行郵件合併。
 2. **如何處理郵件合併中的巢狀資料結構？**
    - 使用 `getChildDataSource` 方法來有效管理層次關係。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cara Mengonfigurasi LLM – Ganti Teks di DOCX dengan AI
 url: /id/java/ai-machine-learning-integration/how-to-configure-llm-replace-text-in-docx-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengonfigurasi LLM – Mengganti Teks di DOCX dengan AI
 
 Pernah bertanya-tanya **how to configure LLM** sehingga dapat mengedit file Word untuk Anda? Anda bukan satu-satunya. Banyak pengembang menemui kendala ketika mereka perlu mengganti frasa secara programatis di dalam `.docx` tanpa membuka Microsoft Word. Kabar baiknya? Dengan LLM lokal dan pembungkus Document AI yang kecil, Anda dapat menukar teks dalam file DOCX hanya dengan beberapa baris Java.
@@ -224,8 +220,3 @@ Setelah Anda mengetahui **how to replace text in DOCX** dengan AI, Anda mungkin 
 - **Batch processing**: iterasi melalui direktori file DOCX dan terapkan penggantian yang sama.  
 
 Setiap hal ini dibangun di atas fondasi `AiModelConfig` dan `DocumentAi` yang sama, sehingga Anda tidak perlu memulai dari awal
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

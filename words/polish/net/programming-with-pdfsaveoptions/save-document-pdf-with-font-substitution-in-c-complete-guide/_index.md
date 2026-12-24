@@ -32,10 +32,6 @@ title: Zapisz dokument PDF z podstawianiem czcionek w C# – kompletny przewodni
 url: /pl/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument PDF z podstawieniem czcionki w C# – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **save document PDF** z pliku Word, ale czcionki wyglądają niepoprawnie w ostatecznym PDF? Nie jesteś jedyny — niezgodności czcionek to powszechny problem, szczególnie gdy docelowa maszyna nie ma zainstalowanych oryginalnych krojów.  
@@ -238,8 +234,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zapisz Word jako PDF z Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Osadź podzestaw czcionek w dokumencie PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Osadź czcionki w dokumencie PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

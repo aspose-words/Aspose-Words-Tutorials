@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ancoraggio verticale
 
 ## Introduzione
@@ -111,14 +105,3 @@ Assolutamente! Usalo e basta `TextBoxAnchor.Center` per centrare il testo vertic
 
 ### Dove posso trovare maggiori informazioni su Aspose.Words per .NET?
 Dai un'occhiata al [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/) per maggiori dettagli e guide.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบสารบัญออกจากเอกสาร Word
 
 ## การแนะนำ
@@ -110,14 +104,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารี .NET ท�
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Words ได้จากที่ใด
 
 สำหรับเอกสารรายละเอียดเพิ่มเติม โปรดไปที่ [เอกสารประกอบ API Aspose.Words สำหรับ .NET](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

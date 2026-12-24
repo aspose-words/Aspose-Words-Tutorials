@@ -53,10 +53,6 @@ title: Cách ký file docx bằng chứng chỉ PFX – hướng dẫn từng b�
 url: /vi/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách ký tệp docx bằng chứng chỉ PFX – hướng dẫn từng bước
 
 Nếu bạn cần **how to sign docx** tệp một cách lập trình, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn sẽ học cách **sign document pfx** tệp, cấu hình XAdES‑EPES, và tạo ra đầu ra DOCX có thể xác minh — tất cả bằng Java thuần.
@@ -250,8 +246,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Ký tài liệu Word](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Ký tài liệu](/words/hindi/net/programming-with-digital-signatures/sign-document/)
 - [Ký tài liệu](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

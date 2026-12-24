@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení verze MS Word
 
 ## Zavedení
@@ -94,15 +88,3 @@ Ano, Aspose.Words je komplexní knihovna, která umožňuje manipulovat s témě
 
 ### Kde najdu další příklady a dokumentaci?
 Podívejte se na [dokumentace](https://reference.aspose.com/words/net/) pro více příkladů a podrobnější informace.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

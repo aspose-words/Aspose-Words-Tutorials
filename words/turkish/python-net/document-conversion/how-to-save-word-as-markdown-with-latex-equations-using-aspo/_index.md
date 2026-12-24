@@ -64,10 +64,6 @@ title: Aspose.Words for Python kullanarak Word belgesini LaTeX denklemleriyle Ma
 url: /tr/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dosyasını LaTeX denklemleriyle Markdown olarak kaydetme – Aspose.Words for Python ile
 
 Eğer **Word dosyasını Markdown** olarak kaydederken karmaşık denklemleri korumak istiyorsanız, bu kılavuz tam olarak nasıl yapılacağını gösterir. `MarkdownSaveOptions` yapılandırmasıyla **Word denklemlerini LaTeX olarak dışa aktarabilir**, böylece matematiği doğru şekilde render eden taşınabilir bir Markdown dosyasına sahip olursunuz.
@@ -250,8 +246,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Word dosyasını Markdown olarak kaydet – DOCX'ten Markdown'a tam kılavuz](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [Word dosyasını markdown olarak kaydet – Java ile Math'i LaTeX'e dışa aktar](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [docx'i markdown olarak kaydet – Aspose.Words ile Word Math'i LaTeX'e dışa aktar](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

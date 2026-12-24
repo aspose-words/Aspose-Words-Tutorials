@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Sections trong Aspose.Words cho Java
 
-
 Nếu bạn đang muốn thao tác và quản lý các phần trong ứng dụng Java của mình bằng Aspose.Words, bạn đã đến đúng nơi rồi. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn từng bước thực hiện quy trình, sử dụng mã nguồn được cung cấp.
-
 
 ## Giới thiệu
 
@@ -127,15 +119,3 @@ Bạn có thể có được giấy phép tạm thời cho Aspose.Words dành ch
 Bạn có thể mua giấy phép cho Aspose.Words cho Java [đây](https://purchase.aspose.com/buy).
 
 Hãy bắt đầu sử dụng Aspose.Words for Java ngay hôm nay và nâng cao khả năng xử lý tài liệu của bạn!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

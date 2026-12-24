@@ -59,10 +59,6 @@ title: Как добавить элемент управления содерж�
 url: /ru/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить элемент управления содержимым – создать документ Word с помощью Aspose
 
 Вы когда‑нибудь задумывались **как добавить элемент управления содержимым** в файл Word без открытия пользовательского интерфейса? Возможно, вам нужно генерировать контракты, счета‑фактуры или шаблоны «на лету», и вы предпочли бы, чтобы код делал всю тяжелую работу. Хорошая новость в том, что Aspose.Words делает это проще простого. В этом руководстве мы пройдем все шаги, чтобы **создать документ Word в стиле Aspose**, добавить простой текстовый элемент управления содержимым и сохранить результат — всё на C#.
@@ -279,8 +275,3 @@ if (existing.Title == "CustomerName")
 - [Добавить содержимое с помощью Document Builder в Aspose.Words для .NET](/words/english/net/add-content-using-document-builder/)
 - [Добавление и предварительное добавление содержимого в документы Word с помощью Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Добавить новый раздел в документ Word | Aspose.Words для .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contrôle de contenu de type case à cocher
 
 ## Introduction
@@ -108,15 +102,3 @@ Oui, vous pouvez télécharger une version d'essai gratuite à partir du [Site W
 
 ### Où puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/words/8) pour obtenir de l'aide.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

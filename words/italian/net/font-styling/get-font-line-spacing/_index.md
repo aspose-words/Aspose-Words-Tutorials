@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni la spaziatura delle linee dei caratteri nel documento Word
 Aspose.Words per .NET semplifica la creazione e la manipolazione di documenti Word. Questo esempio illustra come inizializzare un documento Word, impostare un font personalizzato e recuperare l'interlinea di un font specifico. Che si tratti di automatizzare la generazione di documenti o di analizzare stili di testo, questa guida fornisce istruzioni chiare e frammenti di codice pratici per raggiungere i propri obiettivi in modo efficiente. Aspose.Words per .NET è una potente libreria per sviluppatori che lavorano con documenti Word in C# o VB.NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 Per utilizzare questo esempio, segui questi passaggi:  
 1. Scarica e installa Aspose.Words per .NET  
@@ -45,12 +33,3 @@ Per utilizzare questo esempio, segui questi passaggi:
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

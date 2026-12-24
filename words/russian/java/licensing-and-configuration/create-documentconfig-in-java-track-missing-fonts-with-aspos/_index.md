@@ -42,10 +42,6 @@ title: Создайте DocumentConfig в Java – Отслеживание о�
 url: /ru/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание DocumentConfig в Java – Отслеживание отсутствующих шрифтов с Aspose.Words
 
 **Create DocumentConfig in Java** для мониторинга предупреждений о замене шрифтов при загрузке Word‑документа. Когда вы открываете DOCX и замечаете странные символы, скорее всего оригинальный шрифт отсутствует на машине, и Aspose.Words тихо заменяет его. В этом руководстве мы покажем, как **отслеживать отсутствующие шрифты**, чтобы больше никогда не удивляться неожиданным глифам.
@@ -227,8 +223,3 @@ public class FontSubstitutionDiagnostics {
 - [Using Fonts in Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatar tabela e célula com bordas diferentes
 
 ## Introdução
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Aplique sombreamento às células para torná-las visualmente distintas. Neste exemplo, definiremos a cor de fundo da primeira célula como vermelho.
 
-
 ```csharp
 // Defina o sombreamento da célula para esta célula.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Etapa 6: Limpar formatação de célula
 
 Limpe a formatação de células de operações anteriores para garantir que as próximas células não herdem os mesmos estilos.
-
 
 ```csharp
 // Limpe a formatação de células de operações anteriores.
@@ -153,14 +145,3 @@ Embora o Aspose.Words não suporte diretamente imagens como planos de fundo de c
 
 ### Como faço para mesclar células em uma tabela?
 Você pode mesclar células usando o `CellFormat.HorizontalMerge` e `CellFormat.VerticalMerge` propriedades.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

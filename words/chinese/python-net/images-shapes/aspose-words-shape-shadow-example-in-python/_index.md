@@ -57,10 +57,6 @@ title: Aspose.Words 在 Python 中的形状阴影示例
 url: /zh/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words 形状阴影示例（Python）
 
 Aspose.Words shape shadow example 演示了如何使用 Python 在 Word 文档中的形状添加阴影效果。在本教程中，您将获得一个完整且可运行的脚本，加载文档、配置阴影并保存结果。
@@ -230,8 +226,3 @@ for shp in doc.get_child_nodes(aw.NodeType.SHAPE, True):
 - [在 Python 中为形状添加阴影 – 完整的 Aspose.Words 教程](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [如何在 Aspose.Words for Python 中为形状设置阴影](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [如何保存 PNG 并使用 Aspose.Words 为形状添加阴影](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

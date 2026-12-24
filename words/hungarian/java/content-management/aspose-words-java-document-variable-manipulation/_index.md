@@ -71,10 +71,6 @@ url: /hu/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk számla sablont az Aspose.Words for Java segítségével
 
 Ebben az útmutatóban **létrehoz egy számla sablont**, és megtanulja, hogyan **manipulálja a dokumentumváltozókat** az Aspose.Words for Java segítségével. Akár számlázási rendszert épít, dinamikus jelentéseket generál, vagy szerződéskészítést automatizál, a változógyűjtemények elsajátítása lehetővé teszi, hogy személyre szabott adatokat gyorsan és megbízhatóan illesszen be a Word dokumentumokba.
@@ -249,12 +245,3 @@ A: Igen – kombinálja a változókezelést kötegelt feldolgozással és megfe
 - [Hogyan hozzon létre űrlapmezőket és adjon hozzá tartalmat a DocumentBuilder használatával az Aspose.Words for Java-ban](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Mesteri táblakezelés Word dokumentumokban az Aspose.Words for Java használatával: Átfogó útmutató](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Dokumentum aláírás automatizálása Java-ban az Aspose.Words segítségével: Átfogó útmutató](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

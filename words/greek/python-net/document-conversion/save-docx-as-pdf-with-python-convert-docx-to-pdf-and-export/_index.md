@@ -32,10 +32,6 @@ title: Αποθήκευση docx ως pdf με Python – μετατροπή doc
 url: /el/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση docx ως pdf – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε docx ως pdf** χωρίς να χάσετε εκείνα τα δύσκολα αιωρούμενα σχήματα; Ίσως δοκιμάσατε μια γρήγορη αντιγραφή‑επικόλληση και καταλήξατε με ένα χαοτικό PDF, ή ο ελεγκτής προσβασιμότητας άρχισε να φωνάζει. Δεν είστε ο μόνος που αντιμετωπίζει αυτό το πρόβλημα.  
@@ -188,8 +184,3 @@ if __name__ == "__main__":
 - [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρης Οδηγός](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

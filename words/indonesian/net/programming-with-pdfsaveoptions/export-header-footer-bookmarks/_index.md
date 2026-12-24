@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Penanda Header dan Footer Dokumen Word ke Dokumen PDF
 
 ## Perkenalan
@@ -97,14 +91,3 @@ Jika dokumen Anda tidak memiliki penanda, PDF akan dibuat tanpa kerangka penanda
 ### Dapatkah saya menggunakan metode ini untuk tipe dokumen lain seperti DOCX atau RTF?
 
 Ya, Aspose.Words untuk .NET mendukung berbagai jenis dokumen, termasuk DOCX, RTF, dan lainnya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

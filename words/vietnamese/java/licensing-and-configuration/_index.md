@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấp phép và Cấu hình
 
 Trong lĩnh vực xử lý tài liệu Java, Aspose.Words là một bộ công cụ mạnh mẽ. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay chỉ mới bắt đầu hành trình của mình trong thế giới lập trình Java, việc hiểu được các sắc thái của việc cấp phép và cấu hình cho Aspose.Words là rất quan trọng. Bài viết này sẽ cung cấp cho bạn hướng dẫn toàn diện về việc cấp phép và cấu hình Aspose.Words cho Java, đảm bảo bạn khai thác toàn bộ tiềm năng của nó một cách liền mạch.
@@ -51,13 +45,3 @@ Tìm hiểu cách áp dụng cấp phép cho Aspose.Words for Java từng bướ
 
 ### [Tạo DocumentConfig trong Java – Theo dõi phông chữ thiếu với Aspose.Words](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 Hướng dẫn tạo DocumentConfig để phát hiện và ghi lại các phông chữ thiếu trong tài liệu Java bằng Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

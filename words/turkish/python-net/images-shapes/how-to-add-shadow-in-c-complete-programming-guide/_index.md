@@ -21,10 +21,6 @@ title: C#'de Gölge Nasıl Eklenir – Tam Programlama Rehberi
 url: /tr/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Gölge Ekleme – Tam Programlama Rehberi
 
 C#'ta gölge eklemek, grafiklerinizin sayfadan çıkıyormuş gibi görünmesi istediğinizde yaygın bir ihtiyaçtır. Bu öğreticide, bir şeklin gölgesini ayarlamak için tam adımları, gölge mesafesini nasıl ayarlayacağınızı, bulanıklığı nasıl düzenleyeceğinizi ve doğru rengi nasıl seçeceğinizi göstereceğiz.  
@@ -249,8 +245,3 @@ Temel bilgileri kavradığınıza göre, şu deneyleri yapın:
 Her varyasyon aynı temel kavramları pekiştirir, böylece herhangi bir senaryoda gölgeleri özelleştirmeye alışırsınız.  
 
 Başka sorularınız mı var? Yorum bırakın, iyi kodlamalar!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

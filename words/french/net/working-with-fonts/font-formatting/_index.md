@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatage des polices
 
 ## Introduction
@@ -98,14 +92,3 @@ Utiliser plusieurs `DocumentBuilder` instances ou changer les paramètres de pol
 
 ### Aspose.Words pour .NET prend-il en charge d’autres formats de documents en plus de DOCX ?
 Oui, il prend en charge une variété de formats, notamment PDF, HTML, EPUB, etc. 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

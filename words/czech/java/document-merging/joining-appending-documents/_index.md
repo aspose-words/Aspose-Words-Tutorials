@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spojování a připojování dokumentů
-
 
 ## Zavedení
 
@@ -104,14 +97,3 @@ Přestože Aspose.Words nabízí robustní možnosti manipulace s dokumenty, je 
 ### Musím platit za licenci k používání Aspose.Words pro Javu?
 
 Ano, Aspose.Words pro Javu vyžaduje platnou licenci pro komerční použití. Licenci můžete získat na webových stránkách Aspose. [Dokumentace k Aspose.Words pro Javu](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

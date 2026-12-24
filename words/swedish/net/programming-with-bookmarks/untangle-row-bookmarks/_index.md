@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reda ut radbokmärken i Word-dokument
 
 ## Introduktion
@@ -142,9 +138,3 @@ För närvarande fokuserar koden på att reda ut bokmärken som sträcker sig ö
 ### Finns det några begränsningar för att använda detta tillvägagångssätt?
 
 Detta tillvägagångssätt förutsätter att bokmärken är väldefinierade i tabellceller. Om bokmärken placeras utanför celler eller på oväntade ställen kanske urslagningsprocessen inte fungerar som avsett.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

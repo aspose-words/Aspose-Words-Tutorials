@@ -46,23 +46,11 @@ og_description: Aspose.Words for .NET を使用して、Word のチャートか�
 og_image_alt: Aspose.Words for .NET を使用して、Word ドキュメント内の縦棒グラフから特定のデータ系列を削除する方法を示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word ドキュメントからチャート系列を削除する
 このチュートリアルでは、Word ドキュメントを作成し、DocumentBuilder で縦棒グラフを追加し、ChartSeriesCollection.RemoveAt メソッドを使用してそのグラフから特定のデータ系列を削除する方法を示します。最後には、不要な系列が削除された状態で保存されたドキュメントが得られ、.NET コードから直接チャートの内容を正確に制御できます。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -102,12 +90,3 @@ A: このコードは `Series` コレクションをサポートするすべて�
 
 **Q: チャートの唯一の系列を削除した場合、チャートは正しく保存されますか？**  
 A: 系列がゼロのチャートでも有効な `Shape` として保存されますが、生成されたドキュメントでは空のチャートとして表示されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

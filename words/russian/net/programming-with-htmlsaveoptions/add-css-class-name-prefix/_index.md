@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить префикс имени класса CSS
 
 ## Введение
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Наконец, давайте сохраним документ как HTML-файл с настроенными нами параметрами.
 
-
 Укажите путь к выходному HTML-файлу и сохраните документ.
 
 ```csharp
@@ -135,14 +128,3 @@ The `CssClassNamePrefix` свойство работает с внешним CSS
 
 ### Как мне получить поддержку, если у меня возникнут проблемы?
 Вы можете получить поддержку от [Форум Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

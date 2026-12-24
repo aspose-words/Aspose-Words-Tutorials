@@ -61,10 +61,6 @@ title: Simpan Word sebagai PDF dengan Aspose.Words – Panduan Java Lengkap
 url: /id/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai PDF – Panduan Java Lengkap
 
 Pernah perlu **save Word as PDF** dari aplikasi Java tetapi tidak yakin pustaka mana yang dapat diandalkan? Anda tidak sendirian. Banyak pengembang berjuang mengonversi file DOCX sambil mempertahankan tata letak, terutama ketika ada bentuk mengambang.  
@@ -253,8 +249,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Konversi Word ke PDF dengan Aspose.Words untuk Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

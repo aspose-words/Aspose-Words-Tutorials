@@ -53,10 +53,6 @@ title: Bozuk DOCX Dosyalarını Kurtarın – Aspose ile Word Dosyalarını Açm
 url: /tr/python/document-operations/recover-corrupted-docx-complete-guide-to-opening-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk DOCX Kurtarma – Aspose ile Word Dosyalarını Açma Tam Kılavuzu
 
 Hiç **bozuk DOCX** dosyalarını **kurtarmaya** çalışıp bir dizi hata mesajı ile karşılaştınız mı? İlk siz değilsiniz. Dosya bir ağ aktarımı sırasında ya da ani bir güç kesintisi nedeniyle zarar görmüş olsun, doğru yöntemi bilirseniz içeriğinin çoğunu hâlâ çıkarabilirsiniz. Bu öğreticide **kurtarma modunu ayarlamayı**, **Word'ü kurtarma ile açmayı** ve belge yüklendikten sonra **sayfa sayısını aspose** almayı adım adım göstereceğiz.
@@ -244,13 +240,7 @@ Sorularınız mı var, ya da akıllı bir çözüm mü buldunuz? Aşağıya yoru
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her bir kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

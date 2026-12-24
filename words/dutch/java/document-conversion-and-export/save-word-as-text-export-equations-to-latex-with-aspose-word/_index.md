@@ -22,10 +22,6 @@ title: Word opslaan als tekst – Formules exporteren naar LaTeX met Aspose.Word
 url: /nl/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan Word als Tekst – Formules Exporteren naar LaTeX met Aspose.Words
 
 Moet u **Word opslaan als tekst** terwijl die vervelende wiskundige formules intact blijven? U bent niet de enige. In veel wetenschappelijke workflows is het eindresultaat een platte‑tekstbestand dat nog steeds LaTeX‑klare vergelijkingen bevat. Gelukkig maakt Aspose.Words for Java dit eenvoudig—stel gewoon de juiste opties in en laat de bibliotheek het zware werk doen.
@@ -152,8 +148,3 @@ We hebben een volledige, zelfstandige oplossing doorlopen om **Word op te slaan 
 Vervolgens wilt u misschien **export word equations latex** verkennen voor andere formaten, zoals HTML of Markdown, of experimenteren met de `OMathXml`‑modus voor aangepaste vergelijkingverwerking. Hoe dan ook, u heeft nu een betrouwbare basis om rijke Word‑documenten om te zetten in lichte, LaTeX‑klare tekstbestanden.
 
 Heeft u vragen of loopt u tegen een eigenzinnige vergelijking aan die niet wil renderen? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

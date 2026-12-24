@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinált lista űrlapmező beszúrása Word dokumentumba
 
 Az Aspose.Words for .NET egyszerűvé teszi a Word-dokumentumok programozott létrehozását és kezelését. Ebben a példában megtudhatja, hogyan szúrhat be egy kombinált lista űrlapmezőt egy Word-dokumentumba. A kombinált lista előre definiált elemeket tartalmaz, például „Egy”, „Kettő” és „Három”, alapértelmezett kiválasztási készlettel. Ez a lépésenkénti útmutató bemutatja a használatát. `DocumentBuilder` dinamikus, interaktív Word-dokumentumok könnyed létrehozására. Tökéletes azoknak a fejlesztőknek, akik testreszabható Word-űrlapokkal szeretnék fejleszteni .NET-alkalmazásaikat.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 A példa használatához telepíteni kell az Aspose.Words for .NET programot a fejlesztői környezetedben. Kövesd az alábbi lépéseket:  
@@ -49,12 +37,3 @@ A példa használatához telepíteni kell az Aspose.Words for .NET programot a f
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Insert rectangle shape in C# with Aspose.Words – step‑by‑step guide
 url: /net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert rectangle shape in C# with Aspose.Words – step‑by‑step guide
 
 If you need to **insert rectangle shape** in a Word document from C#, this guide shows you exactly how to do it. You’ll see how to set the fill color, hide the shape so it doesn’t appear in the final layout, and save the file—all with just a few lines of code.
@@ -269,15 +265,8 @@ You now know how to **insert rectangle shape** in a Word document using C# and A
 
 Feel free to adapt the code to your own project, and let us know in the comments which shape‑related challenge you solved next!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

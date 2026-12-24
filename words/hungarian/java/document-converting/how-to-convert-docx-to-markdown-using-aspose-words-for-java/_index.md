@@ -53,10 +53,6 @@ title: Hogyan konvertáljunk docx-et markdownra az Aspose.Words for Java segíts
 url: /hu/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk docx-et markdown formátumba az Aspose.Words for Java segítségével
 
 Ha gyorsan **convert docx to markdown**-t szeretne végezni, ez az útmutató bemutatja a teljes folyamatot az Aspose.Words for Java segítségével. Megmutatjuk, hogyan exportálhat egy Word dokumentumot markdown formátumba, hogyan mentheti a dokumentumot markdown fájlként, és hogyan konvertálhatja a word táblázatokat html-re – mindezt néhány kódsorral.
@@ -218,8 +214,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Docx konvertálása markdown formátumba – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [DOCX konvertálása Markdown-be matematikai exporttal – Teljes Java útmutató](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Word konvertálása Markdown-be az Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: วิธีแทรกรูปทรงโดยใช้ DocumentBuil
 url: /th/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกรูปทรงโดยใช้ DocumentBuilder ใน C#
 
 หากคุณต้องการ **แทรกรูปทรงโดยใช้ DocumentBuilder** ในไฟล์ .docx, บทเรียนนี้จะแสดงวิธีทำอย่างละเอียดด้วย Aspose.Words for .NET ไม่ว่าคุณจะสร้างสัญญา รายงาน หรือแผนภาพแบบกำหนดเอง คุณจะได้เรียนรู้การสร้างกลุ่มรูปทรง (GroupShape) เพิ่มรูปสี่เหลี่ยม (Rectangle) และบันทึกผลลัพธ์—ทั้งหมดในไม่กี่บรรทัดของ C# ที่กระชับ
@@ -256,8 +252,3 @@ Aspose.Words รองรับค่า `ShapeType` มากมาย เช�
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

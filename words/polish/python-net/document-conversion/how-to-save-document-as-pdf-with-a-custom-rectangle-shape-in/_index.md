@@ -60,10 +60,6 @@ title: Jak zapisać dokument jako PDF z niestandardowym kształtem prostokąta w
 url: /pl/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać dokument jako PDF z niestandardowym kształtem prostokąta w Pythonie
 
 Jeśli potrzebujesz **save document as PDF** dodając własne grafiki, ten przewodnik pokaże Ci, jak to zrobić. Przejdziemy przez tworzenie pustego pliku Word, **drawing a rectangle shape**, ustawianie jego rozmiaru, zastosowanie widocznego cienia oraz w końcu **export Word to PDF** przy użyciu biblioteki Aspose.Words for Python.
@@ -222,8 +218,3 @@ Te rozszerzenia podążają za tym samym schematem: utwórz kształt, skonfiguru
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Zapisz dokument jako PDF z Aspose.Words – kompletny przewodnik C#](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

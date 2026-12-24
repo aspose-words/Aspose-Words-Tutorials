@@ -48,10 +48,6 @@ title: Cómo convertir DOCX a PDF en Java – guía de exportación de formas
 url: /es/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir DOCX a PDF en Java – guía de exportación de formas
 
 Si te preguntas **cómo convertir DOCX a PDF en Java** mientras preservas imágenes flotantes o cuadros de texto, has llegado al lugar correcto. En muchos proyectos—piensa en generadores de informes automáticos o pipelines de procesamiento por lotes—preservar el diseño exacto de un documento Word es innegociable.
@@ -227,11 +223,6 @@ Pruébalo, ajusta las opciones, y haz que tus PDFs se vean exactamente como los 
 **Tested with:** Aspose.Words for Java 23.12  
 **Author:** Aspose  
 
-
-
-
-
-
 ```java
 LoadOptions loadOptions = new LoadOptions();
 loadOptions.setPassword("mySecret");
@@ -247,11 +238,3 @@ pdfOptions.setRasterizeTransformedElements(false);
 - [Convertir Docx a Pdf en Java Guía paso a paso](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
 - [Guardar Docx como Pdf con Java Guía completa paso a paso](/words/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Convertir DOCX a PDF en Java con Aspose.Words – Usando la conversión de documentos](/words/java/document-converting/using-document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

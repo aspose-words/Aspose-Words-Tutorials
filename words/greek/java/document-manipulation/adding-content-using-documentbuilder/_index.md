@@ -11,12 +11,6 @@ url: /el/java/document-manipulation/adding-content-using-documentbuilder/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Περιεχομένου χρησιμοποιώντας το DocumentBuilder στο Aspose.Words for Java
 
 ## Εισαγωγή στην Προσθήκη Περιεχομένου χρησιμοποιώντας το DocumentBuilder στο Aspose.Words for Java
@@ -351,11 +345,3 @@ builder.writeln("This is the 3rd paragraph.");
 **Τελευταία Ενημέρωση:** 2026-01-01  
 **Δοκιμασμένο Με:** Aspose.Words for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

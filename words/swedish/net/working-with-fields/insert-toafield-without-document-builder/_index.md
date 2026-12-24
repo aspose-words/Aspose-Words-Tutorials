@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga TOA-fält utan dokumentbyggare
 
 ## Introduktion
@@ -132,14 +126,3 @@ Ja, du kan lägga till TA-fält på specifika platser genom att infoga dem i ön
 
 ### Hur hanterar jag flera användarvillkorsfält i ett enda dokument?
 Du kan hantera flera användarvillkorsfält genom att tilldela olika `EntryCategory` värden och säkerställa att varje TOA-fält filtrerar poster baserat på dess kategori.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

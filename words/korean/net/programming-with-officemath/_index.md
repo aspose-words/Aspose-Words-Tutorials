@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Officemath를 활용한 단어 처리
 
 Aspose.Words for .NET 튜토리얼에서는 OfficeMath를 활용한 단어 처리 방법을 안내합니다. OfficeMath 기능을 사용하여 Word 문서에서 수학 방정식을 조작하고 서식을 지정하는 방법을 안내합니다. 수학 방정식을 만들고, 수정하고, 삭제하는 방법은 물론, 특정 스타일과 서식을 적용하는 방법도 배우게 됩니다. 이 튜토리얼을 통해 Word 문서에서 수학 방정식을 조작하는 방법에 대한 심층적인 이해를 얻을 수 있습니다.
@@ -35,13 +29,3 @@ Aspose.Words for .NET 튜토리얼에서는 OfficeMath를 활용한 단어 처�
 | [Word에서 LaTeX 내보내기 – 완전 프로그래밍 가이드](./how-to-export-latex-from-word-complete-programming-guide/) | C#를 사용해 Word 문서의 수학 방정식을 LaTeX 형식으로 내보내는 전체 단계별 가이드입니다. |
 | [Word 방정식을 LaTeX로 변환 – C# 완전 가이드](./convert-word-equations-to-latex-complete-c-guide/) | C#를 사용해 Word 문서의 방정식을 LaTeX 형식으로 변환하는 방법을 단계별로 안내합니다. |
 | [docx를 txt로 저장 – Word 방정식을 MathML로 내보내기](./save-docx-as-txt-export-word-equations-to-mathml/) | docx 파일을 txt로 변환하고, Word 방정식을 MathML 형식으로 내보내는 방법을 단계별로 안내합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

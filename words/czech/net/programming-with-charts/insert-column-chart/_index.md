@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení sloupcového grafu do dokumentu Word
 
 ## Zavedení
@@ -94,16 +88,3 @@ Ano, Aspose.Words pro .NET umožňuje ukládat dokumenty s grafy v různých for
 
 ### Kde mohu získat další podporu nebo pomoc s Aspose.Words pro .NET?
 Pro další pomoc navštivte [Fórum Aspose.Words pro .NET](https://forum.aspose.com/c/words/8) nebo kontaktujte podporu Aspose.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

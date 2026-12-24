@@ -25,10 +25,6 @@ title: Word mentése Markdownba – Teljes C# útmutató
 url: /hu/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése markdownként – Teljes C# útmutató
 
 Valaha is szükséged volt **Word mentése markdownként**, de nem tudtad, melyik könyvtár képes a konverziót elvégezni anélkül, hogy elveszítené az egyenleteket? Nem vagy egyedül. Sok projektben—dokumentációgenerátorokban, statikus weboldal pipeline-okban vagy tudományos blogokban—a fejlesztők egy `.docx` fájlt néznek, és azt kívánják, hogy varázslatosan tiszta markdown legyen.  
@@ -185,8 +181,3 @@ Most megtanultad, hogyan **save Word as markdown** az Aspose.Words segítségév
 Mi a következő? Próbáld meg cserélni a `MarkdownSaveOptions`-t `HtmlSaveOptions`-ra, ha HTML kimenetre van szükséged, vagy fedezd fel az `ExportImagesAsBase64` flag-et, hogy a képeket közvetlenül a markdownba ágyazd. Mindkét megközelítés hasznos, ha egyetlen fájlból álló markdown csomagot szeretnél.
 
 Ha bármilyen furcsasággal találkozol—például egy szokatlan táblázat elrendezés vagy egy nem támogatott Word funkció—hagyd meg a megjegyzést alább. Boldog konvertálást, és élvezd a **convert word to markdown** egyszerűségét az Aspose.Words-szel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

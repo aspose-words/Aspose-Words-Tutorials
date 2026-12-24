@@ -23,10 +23,6 @@ title: Zapisz docx jako txt – Kompletny przewodnik C# po eksporcie matematyki 
 url: /pl/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako txt – Kompletny przewodnik C# po eksporcie równań Word do LaTeX
 
 Czy kiedykolwiek potrzebowałeś **zapisz docx jako txt**, ale jednocześnie zachować te uciążliwe równania? Nie jesteś jedyny. W wielu projektach — czy to budujesz przeszukiwalne archiwum, zasilasz pipeline uczenia maszynowego, czy po prostu potrzebujesz szybkiego zrzutu tekstowego — utrata symboli matematycznych jest prawdziwym problemem.  
@@ -182,8 +178,3 @@ Pamiętaj:
 Śmiało eksperymentuj: spróbuj wyeksportować do Markdown (`.md`), zmieniając rozszerzenie pliku i dostosowując `TxtSaveOptions`, lub połącz to podejście z generowaniem PDF dla podwójnego wyjścia. Możliwości są nieograniczone, a Aspose.Words zajmuje się ciężką pracą, abyś Ty mógł skupić się na logice aplikacji.
 
 Masz pytania dotyczące obsługi tabel, obrazów lub niestandardowego numerowania równań? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

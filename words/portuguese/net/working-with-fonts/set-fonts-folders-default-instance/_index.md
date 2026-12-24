@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir instância padrão de pastas de fontes
 
 ## Introdução
@@ -100,14 +94,3 @@ Ao definir o `FontSettings` corretamente e garantindo que as fontes estejam disp
 
 ### que acontece se uma fonte não for encontrada na pasta especificada?
 O Aspose.Words usará uma fonte reserva se a fonte especificada não for encontrada.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

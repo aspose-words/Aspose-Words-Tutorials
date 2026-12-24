@@ -27,10 +27,6 @@ title: Αποθήκευση εγγράφου Word – Ορισμός ρυθμί�
 url: /el/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εγγράφου Word – Ορισμός ρυθμίσεων γραμματοσειράς, Διαχείριση ελλιπών γραμματοσειρών
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε έγγραφο Word** αλλά το αρχείο προέλευσης χρησιμοποιεί γραμματοσειρές που δεν υπάρχουν στον διακομιστή σας; Είναι ένα συχνό πρόβλημα που μπορεί να μετατρέψει μια ομαλή διαδικασία αυτοματοποίησης σε πονοκέφαλο.  
@@ -211,8 +207,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Εκτελέστε το πρόγραμμα, παρακολουθήστε την κονσόλα για τυχόν **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

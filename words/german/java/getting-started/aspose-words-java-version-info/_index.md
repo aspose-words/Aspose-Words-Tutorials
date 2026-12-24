@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So zeigen Sie Aspose.Words-Versionsinformationen in Java an: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -164,14 +157,3 @@ A5: Stellen Sie sicher, dass Ihre `build.gradle` Datei enthält die richtige Imp
 - **Kostenlose Testversion**: [Jetzt starten](https://releases.aspose.com/words/java/)
 - **Temporäre Lizenz**: [Hierher kommen](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

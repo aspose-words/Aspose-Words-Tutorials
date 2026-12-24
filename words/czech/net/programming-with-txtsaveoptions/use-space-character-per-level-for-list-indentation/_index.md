@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použijte mezeru na úroveň pro odsazení seznamu
 
 ## Zavedení
@@ -113,14 +107,3 @@ Ano, formátování seznamu a nastavení odsazení můžete kdykoli před ulože
 
 ### Jaké další formáty dokumentů podporují nastavení odsazení seznamu?
 Kromě textových souborů lze nastavení odsazení seznamu při použití Aspose.Words použít i na jiné formáty, jako jsou DOCX, PDF a HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

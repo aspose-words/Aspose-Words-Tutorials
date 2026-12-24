@@ -25,10 +25,6 @@ title: Créer un rappel d’avertissement pour le chargement de documents Word �
 url: /fr/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un rappel d’avertissement – Charger un document Word et détecter les polices manquantes
 
 Vous avez déjà eu besoin de **créer un rappel d’avertissement** lors du chargement d’un document Word et vous vous êtes demandé pourquoi certaines polices disparaissent simplement ? Vous n’êtes pas seul. Dans de nombreuses applications d’entreprise, les polices manquantes provoquent des désastres de mise en page, et sans un rappel approprié vous pourriez ne jamais remarquer le problème.  
@@ -264,8 +260,3 @@ Des questions sur un cas particulier — par exemple la gestion des fonctionna
 ---
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

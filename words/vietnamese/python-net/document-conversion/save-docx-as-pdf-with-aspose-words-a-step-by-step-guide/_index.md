@@ -36,10 +36,6 @@ title: 'Lưu file docx thành pdf với Aspose.Words: hướng dẫn từng bư�
 url: /vi/python/document-conversion/save-docx-as-pdf-with-aspose-words-a-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành pdf với Aspose.Words: hướng dẫn từng bước
 
 Nếu bạn cần **save docx as pdf** và giữ kết quả có khả năng truy cập, hướng dẫn này sẽ cho bạn thấy cách thực hiện với Aspose.Words cho Python. Bạn cũng sẽ thấy cách **convert word to pdf** trong khi áp dụng *pdf accessibility options* giúp cải thiện khả năng truy cập PDF cho các trình đọc màn hình và các công nghệ hỗ trợ khác.
@@ -212,8 +208,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Word to PDF Tutorial: Convert DOCX to PDF with Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Save docx as pdf with Aspose.Words – Complete Java Guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

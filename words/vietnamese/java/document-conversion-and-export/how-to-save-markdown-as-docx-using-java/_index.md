@@ -35,10 +35,6 @@ title: Cách lưu markdown thành file docx bằng Java
 url: /vi/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu markdown dưới dạng docx bằng Java
 
 Nếu bạn cần **lưu markdown dưới dạng docx**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Java. Chuyển đổi markdown sang Word là một nhu cầu phổ biến khi tạo báo cáo, tài liệu, hoặc e‑book, và các bước dưới đây cho phép bạn xuất markdown ra docx đồng thời giữ nguyên định dạng gạch chân và các kiểu cơ bản khác.
@@ -207,8 +203,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Lưu tài liệu dưới dạng DOCX – Chuyển đổi Markdown sang Word bằng Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Cách lưu Markdown dưới dạng DOCX bằng Java – Hướng dẫn đầy đủ](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
 - [Chuyển DOCX sang Markdown với Aspose.Words for Java – Lưu DOCX dưới dạng Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Programově upravit dokument Word a přidat příkazové tlačítko
 url: /cs/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit dokument Word programově a přidat příkazové tlačítko
 
 Pokud potřebujete **upravit dokument Word programově**, nejrychlejší cesta je použít API Aspose.Words. Tento tutoriál vám přesně ukáže **jak přidat tlačítko** ovládací prvky, nastavit jejich popisek a **nastavit název příkazového tlačítka**, aby dokument mohl fungovat jako jednoduchý formulář. Na konci budete mít plně editovatelný *.docx*, který obsahuje funkční příkazové tlačítko připravené pro další zpracování.
@@ -256,8 +252,3 @@ Neváhejte experimentovat s velikostí, pozicí a obsluhou událostí tlačítka
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

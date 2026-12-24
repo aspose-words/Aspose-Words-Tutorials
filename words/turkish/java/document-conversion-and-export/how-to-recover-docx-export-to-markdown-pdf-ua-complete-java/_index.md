@@ -23,10 +23,6 @@ title: DOCX Nasıl Kurtarılır, Markdown ve PDF/UA'ya Dışa Aktar – Tam Java
 url: /tr/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX Nasıl Kurtarılır, Markdown ve PDF/UA'ya Dönüştürülür – Tam Java Rehberi
 
 Hiç **docx nasıl kurtarılır** diye merak ettiniz mi? Belki bir Word belgesini açmaya çalıştınız ve korkunç “dosya hasarlı” mesajını aldınız. Benim deneyimime göre, kırık bir DOCX'in acısı birkaç satır Java kodu ile önlenebilir—özellikle kurtarma modunu destekleyen bir kütüphane kullandığınızda.  
@@ -208,8 +204,3 @@ Bu sınıfı IDE'nizden veya komut satırından çalıştırın—`YOUR_DIRECTOR
 | **Başka markdown türlerine dışa aktarabilir miyim?** | Evet—`MarkdownSaveOptions`, `setSaveFormat(SaveFormat.MARKDOWN)` aracılığıyla GitHub‑tarzı markdown'ı da destekler. LaTeX dışa aktarımı aynı kalır. |
 | **PDF/UA uyumlu olması için görsellere alt metin eklemem gerekiyor mu?** | Kesinlikle. Yüklemeden sonra, `IMAGE` tipindeki `Shape` düğümlerini döngüyle gezip `setAlternativeText("Description")` çağrısı yapın. Bu, PDF'in *alternatif metin* kontrolünü geçmesini sağlar. |
 | **Büyük belgeleri bellek tüketmeden nasıl yönetirim?** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

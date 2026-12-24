@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sertifika Sahibini kullanarak PDF'ye Dijital İmza Ekleme
 
 ## giriiş
@@ -103,14 +97,3 @@ Aspose.Words for .NET ticari bir üründür, ancak ücretsiz deneme sürümünü
 
 ### Aspose.Words for .NET'i diğer belge türlerini imzalamak için kullanabilir miyim?
 Evet, Aspose.Words for .NET yalnızca PDF'leri değil, çeşitli türdeki belgeleri imzalamak için kullanılabilir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

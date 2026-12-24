@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java で目次を生成する
-
 
 ## Aspose.Words for Java での目次生成の概要
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 これで、ページ番号の位置合わせのためにタブ ストップが調整された、カスタマイズされた目次がドキュメントに作成されました。
 
-
 ## 結論
 
 このチュートリアルでは、Word文書を扱うための強力なライブラリであるAspose.Words for Javaを使用して、目次（TOC）を作成する方法を解説しました。長大な文書を整理し、操作するには、適切に構造化された目次が不可欠です。Aspose.Wordsは、TOCを簡単に作成およびカスタマイズするためのツールを提供します。
@@ -108,14 +100,3 @@ TOC にさらに多くのレベルを含めるには、TOC フィールドを変
 ### 特定の TOC エントリのタブ ストップの位置を変更できますか?
 
 はい、上記のコード例に示されているように、段落を反復処理し、それに応じてタブ ストップを変更することで、特定の TOC エントリのタブ ストップの位置を変更できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převést pole v dokumentu
 
 ## Zavedení
@@ -98,14 +92,3 @@ Rozhodně! Aspose.Words pro .NET nabízí bohatou sadu funkcí pro automatizaci 
 
 ### Kde najdu další návody a příklady pro Aspose.Words pro .NET?
 Další návody a příklady najdete v [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

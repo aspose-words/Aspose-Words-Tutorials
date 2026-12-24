@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaynak Başlıklarını ve Altbilgilerini Kaldır
 
 ## giriiş
@@ -107,15 +101,3 @@ Evet, Aspose.Words for .NET, belgenin geri kalan biçimlendirmesini koruyarak ü
 
 ### Aspose.Words for .NET için daha fazla kaynak ve desteği nerede bulabilirim?
 Ziyaret edin [Aspose.Words for .NET belgeleri](https://reference.aspose.com/words/net/) Ayrıntılı API referansları ve örnekleri için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

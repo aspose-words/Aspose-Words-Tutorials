@@ -46,10 +46,6 @@ title: Word exportálása Markdown-be – Teljes Java útmutató
 url: /hu/java/document-conversion-and-export/export-word-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word exportálása Markdownba – Teljes Java útmutató
 
 Gondolkodtál már azon, hogyan **exportálj Word‑t markdownba** anélkül, hogy elveszítenéd a bonyolult egyenleteket? Nem vagy egyedül. Sok fejlesztőnek kell tartalmat áthelyeznie egy `.docx` fájlból egy tiszta, verzió‑kezelő‑barát markdown formátumba, különösen akkor, ha a dokumentációjuk a GitHubon vagy egy statikus weboldalkészítőben él.
@@ -235,8 +231,3 @@ Boldog kódolást, és nyugodtan hagyj egy megjegyzést, ha elakadsz!
 - [Convert docx to markdown – Matematikai egyenletek exportálása LaTeX‑be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Word képek mentése – Convert Word to Markdown az Aspose‑szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Corrupt DOCX helyreállítása & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

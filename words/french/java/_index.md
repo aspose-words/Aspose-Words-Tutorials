@@ -10,12 +10,6 @@ url: /fr/java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ### [Intégration IA & Apprentissage automatique](./ai-machine-learning-integration/)
 Explorez les capacités de documents de pointe avec les tutoriels d'intégration IA. Apprenez à implémenter la synthèse de texte, la traduction et d'autres fonctionnalités intelligentes de traitement de documents.
 
@@ -123,14 +117,6 @@ Ces fonctionnalités sont couvertes dans les catégories de tutoriels ci‑above
 Aspose.Words pour Java permet aux développeurs de créer des solutions de gestion de documents sophistiquées avec un effort minimal. Ces tutoriels offrent les connaissances et les exemples pratiques nécessaires pour mettre en œuvre une automatisation de documents de niveau entreprise dans vos applications.
 
 Commencez dès aujourd'hui à explorer notre collection complète de tutoriels et transformez votre approche du traitement de documents avec Aspose.Words pour Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

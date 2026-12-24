@@ -29,10 +29,6 @@ title: Πώς να ορίσετε τις ρυθμίσεις γραμματοσε
 url: /el/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το FontSettings – Διαχείριση Ελλειπουσών Γραμματοσειρών
 
 Έχετε αναρωτηθεί ποτέ **πώς να ορίσετε το FontSettings** όταν εργάζεστε με το Aspose.Words και ξαφνικά αντιμετωπίζετε ένα έγγραφο που αναφέρει μια γραμματοσειρά που δεν έχετε εγκαταστήσει; Είναι ένα κοινό πρόβλημα, ειδικά όταν επεξεργάζεστε αρχεία που παρέχονται από πελάτες σε έναν διακομιστή που διαθέτει μόνο ένα ελάχιστο σύνολο γραμματοσειρών. Τα καλά νέα; Μπορείτε να εντοπίσετε αυτά τα κενά και **να διαχειριστείτε τις ελλειπούσες γραμματοσειρές** χωρίς η εφαρμογή σας να καταρρεύσει ή να παράγει άσχημα PDF.
@@ -206,8 +202,3 @@ Document processed and saved successfully.
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 - [Πώς να εντοπίσετε τις γραμματοσειρές στο Aspose.Words – Διαχείριση Προειδοποιήσεων & Ρυθμίσεων](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

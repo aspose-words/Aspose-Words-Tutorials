@@ -10,12 +10,6 @@ url: /pl/java/document-loading-and-saving/saving-documents-as-odt-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save as odt java – Zapisz dokumenty jako ODT przy użyciu Aspose.Words
 
 ## Wprowadzenie do zapisywania dokumentów w formacie ODT w Aspose.Words dla Javy
@@ -123,11 +117,3 @@ Masz teraz kompletną, gotową do produkcji metodę **save as odt java** przy u�
 **Ostatnia aktualizacja:** 2025-12-22  
 **Testowano z:** Aspose.Words for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

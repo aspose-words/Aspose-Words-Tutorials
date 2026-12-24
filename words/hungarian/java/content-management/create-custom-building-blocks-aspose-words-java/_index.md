@@ -12,12 +12,6 @@ url: /hu/java/content-management/create-custom-building-blocks-aspose-words-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni építőelemek létrehozása a Microsoft Wordben az Aspose.Words for Java használatával
 
 ## Bevezetés
@@ -239,11 +233,3 @@ A: Tekerj be az Aspose.Words hívásokat try‑catch blokkokba, naplózd a kivé
 
 ## Erőforrások
 - **Documentation:** [Aspose.Words Java Documentation](https://reference.aspose.com/words/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Word文書をプログラムで編集し、コマンドボタンを追加
 url: /ja/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プログラムでWord文書を編集し、コマンドボタンを追加する
 
 プログラムで **Word 文書を編集** する必要がある場合、最速の方法は Aspose.Words API を使用することです。このチュートリアルでは、**ボタンを追加** する方法、キャプションの設定方法、そして **コマンドボタン名を設定** する方法を正確に示します。これにより、ドキュメントはシンプルなフォームとして機能します。最後には、機能するコマンドボタンを含む完全に編集可能な *.docx* が得られ、下流処理にすぐ使えるようになります。
@@ -252,8 +248,3 @@ public class WordButtonDemo {
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [プログラムで Word 文書を作成し、ActiveX ボタンを追加する](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

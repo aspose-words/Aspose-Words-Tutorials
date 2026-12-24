@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Multisezione
 
 ## Introduzione
@@ -109,8 +103,6 @@ Sì, puoi modificare il contenuto degli SDT accedendo e aggiornando le loro prop
 ### Dove posso trovare ulteriore assistenza con Aspose.Words per .NET?
 Per ulteriore supporto, puoi visitare il [Forum di supporto di Aspose.Words](https://forum.aspose.com/c/words/8).
 
-
-
 ### Esempio di codice sorgente per Multi Section utilizzando Aspose.Words per .NET 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 Ecco fatto! Hai recuperato ed elaborato correttamente i tag di documento strutturati multisezione nel tuo documento Word utilizzando Aspose.Words per .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

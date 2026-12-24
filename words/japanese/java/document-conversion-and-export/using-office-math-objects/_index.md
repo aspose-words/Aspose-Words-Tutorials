@@ -8,12 +8,6 @@ url: /ja/java/document-conversion-and-export/using-office-math-objects/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java で Office Math を使用したインライン数式の表示
 
 ## Aspose.Words for Java で Office Math オブジェクトを使用する概要
@@ -52,7 +46,6 @@ Office Math オブジェクトは Microsoft Office が使用するリッチな�
 
 ## Office Math を使用するステップバイステップ ガイド
 
-
 以下は簡潔な番号付き手順です。各ステップには元のコードブロック（変更なし）を添えているので、プロジェクトにそのままコピーペーストできます。
 
 ### 手順 1: ドキュメントの読み込み
@@ -70,7 +63,6 @@ Document doc = new Document("Your Directory Path" + "OfficeMath.docx");
 ```java
 OfficeMath officeMath = (OfficeMath) doc.getChild(NodeType.OFFICE_MATH, 0, true);
 ```
-
 
 ### 手順 3: 表示タイプの設定
 
@@ -139,11 +131,3 @@ A: 公式サイトから最新リリースを取得できます: [Download Aspos
 **最終更新日:** 2025-12-15  
 **テスト環境:** Aspose.Words for Java 24.12（執筆時点での最新）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

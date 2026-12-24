@@ -10,12 +10,6 @@ url: /hi/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java का उपयोग करके फिक्स्ड लेआउट के साथ HTML कैसे सहेजें
 
 ## त्वरित उत्तर
@@ -112,11 +106,3 @@ doc.save("Your Directory Path" + "FixedLayoutDocument.html", saveOptions);
 **अंतिम अद्यतन:** 2025-12-27  
 **परीक्षित संस्करण:** Aspose.Words for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

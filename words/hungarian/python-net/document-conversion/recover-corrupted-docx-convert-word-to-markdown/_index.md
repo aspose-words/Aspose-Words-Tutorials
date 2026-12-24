@@ -24,10 +24,6 @@ title: Sérült DOCX helyreállítása és Word konvertálása Markdownra
 url: /hu/python/document-conversion/recover-corrupted-docx-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sérült DOCX helyreállítása és Word konvertálása Markdownba
 
 Volt már nehézséged **sérült docx** fájlok helyreállításával, és azon tűnődtél, hogy lehet-e őket tiszta Markdownba konvertálni? Nem vagy egyedül. Sok valós folyamatban előfordul, hogy egy elromlott Word-dokumentum jelenik meg, és meg kell menteni a tartalmat, be kell ágyazni a képeket, sőt a matematikát LaTeX‑ként exportálni – néha mindezt egy PDF/UA verzióval együtt.
@@ -206,8 +202,3 @@ Most megtanultad, hogyan **recover corrupted docx**, **convert word to markdown*
 Mi a következő lépés? Próbáld ki a `MarkdownSaveOptions` helyett a `HtmlSaveOptions` használatát, ha HTML‑re van szükséged a Markdown helyett, vagy fedezd fel a `PdfSaveOptions` jelzőket titkosításhoz és digitális aláírásokhoz. Ugyanez a helyreállítási mód működik `.dotx` és `.rtf` fájloknál is, így bővítheted a dokumentum‑javító eszköztárad körét.
 
 Van valami saját trükköd, amit megosztanál – például egy egyedi resource‑saving callback SVG‑khez? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

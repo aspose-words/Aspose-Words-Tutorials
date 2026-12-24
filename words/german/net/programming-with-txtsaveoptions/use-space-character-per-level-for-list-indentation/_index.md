@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leerzeichen pro Ebene für Listeneinrückung verwenden
 
 ## Einführung
@@ -113,14 +107,3 @@ Ja, Sie können die Listenformatierung und Einrückungseinstellungen jederzeit �
 
 ### Welche anderen Dokumentformate unterstützen Einstellungen für Listeneinrückungen?
 Neben Textdateien können bei Verwendung von Aspose.Words Einstellungen für Listeneinrückungen auch auf andere Formate wie DOCX, PDF und HTML angewendet werden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

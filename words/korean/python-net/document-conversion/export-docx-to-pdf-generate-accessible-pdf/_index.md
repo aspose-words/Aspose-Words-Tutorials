@@ -32,10 +32,6 @@ title: DOCX를 PDF로 내보내기 – 접근성 있는 PDF 생성
 url: /ko/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # export docx to pdf – generate accessible PDF
 
 문서를 **docx에서 pdf로 내보내면서** 완전한 접근성을 유지하고 싶다면, 이 가이드는 완전한 솔루션을 제공합니다. PDF/A‑1a 및 PDF/UA를 준수하는 접근성 PDF를 생성하는 방법을 배우게 되며, 화면 읽기 프로그램 사용자를 위한 word to pdf 접근성을 보장합니다.
@@ -149,8 +145,3 @@ Happy coding, and remember: accessibility is a feature, not an afterthought.
 
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Create Accessible PDF in C# – PDF Accessibility Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

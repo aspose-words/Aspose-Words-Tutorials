@@ -84,10 +84,6 @@ title: Создание Word‑документа программно и гру
 url: /ru/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word‑документа программно и группировка фигур в C#
 
 Если вам нужно **создать Word‑документ программно**, этот учебник покажет, как собрать файл DOCX с помощью Aspose.Words и **группировать несколько фигур в Word**. Мы также рассмотрим, как **добавить прямоугольник в Word** и **как создать групповую фигуру**, содержащую как прямоугольник, так и эллипс, плюс простой StructuredDocumentTag для ввода пользователем текста.
@@ -247,8 +243,3 @@ doc.Save("GroupAndSDT.pdf", SaveFormat.Pdf);
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

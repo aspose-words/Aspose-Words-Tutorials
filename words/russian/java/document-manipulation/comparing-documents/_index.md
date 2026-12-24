@@ -9,12 +9,6 @@ url: /ru/java/document-manipulation/comparing-documents/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сравнить два файла Word с помощью Aspose.Words for Java
 
 ## Введение в сравнение документов
@@ -151,11 +145,3 @@ builderA.getDocument().compare(builderB.getDocument(), "author", new Date(), com
 **Последнее обновление:** 2026-01-01  
 **Тестировано с:** последняя стабильная версия Aspose.Words for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

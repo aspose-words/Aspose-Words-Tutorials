@@ -9,12 +9,6 @@ url: /ar/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إزالة التذييلات من مستندات Word باستخدام Aspose.Words for Java
 
 ## مقدمة عن Aspose.Words for Java
@@ -141,12 +135,3 @@ doc.save("Your Directory Path" + "RemoveContent.RemoveToc.doc");
 **آخر تحديث:** 2026-01-06  
 **تم الاختبار مع:** Aspose.Words for Java 24.12  
 **المؤلف:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

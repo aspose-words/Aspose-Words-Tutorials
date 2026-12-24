@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm soát nội dung rõ ràng
 
 ## Giới thiệu
@@ -117,15 +111,3 @@ Thẻ tài liệu có cấu trúc (SDT) là các nút điều khiển nội dung
 ### Tôi có thể tìm tài liệu về Aspose.Words ở đâu?
 
 Tài liệu có sẵn [đây](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

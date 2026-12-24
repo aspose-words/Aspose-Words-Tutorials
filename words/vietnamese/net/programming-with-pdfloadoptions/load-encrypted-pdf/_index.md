@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải PDF đã mã hóa
 
 ## Giới thiệu
@@ -117,15 +111,3 @@ Thật không may, nếu không có mật khẩu chính xác, PDF không thể �
 
 ### Làm thế nào để tôi có thể dùng thử miễn phí Aspose.Words cho .NET?
 Bạn có thể tải xuống bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

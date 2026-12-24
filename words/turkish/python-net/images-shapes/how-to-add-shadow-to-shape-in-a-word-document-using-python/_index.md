@@ -35,10 +35,6 @@ title: Python kullanarak bir Word belgesindeki şekle gölge ekleme
 url: /tr/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python kullanarak bir Word belgesine şekle gölge ekleme
 
 Eğer bir Word belgesinde **şekle gölge eklemek** istiyorsanız, bu kılavuz size tam, çalıştırılabilir bir çözüm gösterir. Word dosyası oluşturmayı, bir dikdörtgen şekli eklemeyi ve %30 şeffaf bir gölge uygulamayı—hepsini Aspose.Words for Python kütüphanesiyle nasıl yapacağınızı göreceksiniz.
@@ -198,8 +194,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Python kullanarak bir Word belgesinde dikdörtgen şekil oluşturma](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [Python’da Şekle Gölge Ekle – Tam Aspose.Words Öğreticisi](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Boş Word Belgesi Oluşturma ve Şekle Gölge Ekle – Tam Python Kılavuzu](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

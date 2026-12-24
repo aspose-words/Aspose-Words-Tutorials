@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Position de la table flottante
 
 ## Introduction
@@ -120,14 +114,3 @@ Oui, Aspose.Words prend en charge le positionnement relatif pour les alignements
 ### Aspose.Words prend-il en charge les tableaux flottants dans différentes sections d'un document ?
 
 Oui, vous pouvez positionner des tableaux flottants dans différentes sections en accédant à la section spécifique et à ses tableaux dans votre document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

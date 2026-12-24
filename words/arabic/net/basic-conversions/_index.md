@@ -7,14 +7,7 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويلات الأساسية
-
 
 يشرح لك كتاب "التحويلات الأساسية" أساسيات تحويل المستندات باستخدام مكتبة Aspose.Words لـ .NET. تقدم الدروس التعليمية شرحًا مفصلاً، وشفرة مصدرية مفصلة، وأمثلة عملية لتحويل مستندات Word إلى صيغ مختلفة مثل PDF وHTML وEPUB والصور وغيرها. ستتعلم أيضًا كيفية تحديد خيارات التحويل، وإدارة الخطوط والصور والتخطيطات. يُعد هذا المورد أساسيًا للمطورين الراغبين في أتمتة تحويل المستندات باستخدام Aspose.Words لـ .NET، حيث يوفر مرونة وتحكمًا كاملين في عملية التحويل.
 
@@ -73,13 +66,3 @@
 | [إنشاء PDF من Word باستخدام C# – دليل كامل](./create-pdf-from-word-in-c-full-guide/) | تعرّف على كيفية إنشاء ملفات PDF من مستندات Word باستخدام C# و Aspose.Words خطوة بخطوة مع أمثلة عملية. |
 | [تحويل Markdown إلى DOCX باستخدام Aspose.Words – دليل C# كامل](./convert-markdown-to-docx-with-aspose-words-complete-c-guide/) | تعرّف على كيفية تحويل ملفات Markdown إلى DOCX باستخدام Aspose.Words في C# خطوة بخطوة مع أمثلة عملية. |
 | [تحويل Docx إلى Txt باستخدام C# – دليل برمجة كامل](./convert-docx-to-txt-with-c-complete-programming-guide/) | تعلّم كيفية تحويل ملفات DOCX إلى TXT باستخدام C# و Aspose.Words خطوة بخطوة مع أمثلة عملية. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

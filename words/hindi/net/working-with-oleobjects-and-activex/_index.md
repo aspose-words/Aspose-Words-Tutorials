@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OleObjects और ActiveX के साथ शब्द प्रसंस्करण
-
 
 OLE और ActiveX ऑब्जेक्ट के साथ वर्ड प्रोसेसिंग पर Aspose.Words for .NET ट्यूटोरियल आपको अपने Word दस्तावेज़ों में OLE और ActiveX ऑब्जेक्ट को प्रभावी ढंग से मैनिपुलेट करने के लिए विभिन्न सुविधाओं और तकनीकों से परिचित कराते हैं। इन ट्यूटोरियल में, आप सीखेंगे कि अपने Word दस्तावेज़ों में चार्ट, स्प्रेडशीट और ActiveX नियंत्रण जैसे OLE और ActiveX ऑब्जेक्ट को कैसे डालें, चेक आउट करें, अपडेट करें और डिलीट करें। आप यह भी सीखेंगे कि इन ऑब्जेक्ट की उपस्थिति और व्यवहार को कैसे अनुकूलित किया जाए, साथ ही OLE और ActiveX ऑब्जेक्ट से संबंधित त्रुटियों और अपवादों को कैसे हैंडल किया जाए।
 
@@ -37,13 +30,3 @@ OLE और ActiveX ऑब्जेक्ट के साथ वर्ड प्
 | [खाली दस्तावेज़ बनाकर AI सारांश के साथ ActiveX नियंत्रण जोड़ें](./create-blank-document-add-activex-control-with-ai-summary/) | खाली दस्तावेज़ बनाकर AI सारांश के साथ ActiveX नियंत्रण जोड़ें। |
 | [C# के साथ ActiveX कमांड बटन वाला Word दस्तावेज़ कैसे बनाएं](./how-to-create-word-document-c-with-an-activex-command-button/) | C# में Aspose.Words का उपयोग करके ActiveX कमांड बटन के साथ Word दस्तावेज़ बनाने की चरण‑दर‑स्टेप गाइड। |
 | [Word दस्तावेज़ में ActiveX बटन कैसे डालें (C#)](./how-to-insert-activex-button-in-a-word-document-c/) |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

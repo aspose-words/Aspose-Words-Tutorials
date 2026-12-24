@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Bantalan Sel
 
 ## Perkenalan
@@ -109,14 +103,3 @@ Tidak ada batasan khusus, tetapi bantalan yang berlebihan dapat memengaruhi tata
 
 ### Bisakah saya mengatur pengisi sel menggunakan Microsoft Word?
 Ya, Anda dapat mengatur pengisi sel di Microsoft Word, tetapi menggunakan Aspose.Words untuk .NET memungkinkan manipulasi dokumen secara otomatis dan terprogram.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

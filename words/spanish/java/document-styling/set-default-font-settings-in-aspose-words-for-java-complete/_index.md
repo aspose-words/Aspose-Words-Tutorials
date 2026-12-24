@@ -44,10 +44,6 @@ title: Establecer la configuración de fuente predeterminada en Aspose.Words par
 url: /es/java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar la configuración de fuentes predeterminadas en Aspose.Words para Java – Guía completa
 
 ¿Alguna vez te has preguntado cómo **establecer la configuración de fuentes predeterminadas** al cargar un documento Word con Aspose.Words para Java? No estás solo. Los glifos faltantes pueden convertir un informe pulido en un desastre confuso, y detectar esas advertencias de sustitución de fuentes temprano ahorra horas de depuración.  
@@ -231,8 +227,3 @@ Acabamos de cubrir todo lo que necesitas para **establecer la configuración de 
 - [Set Font Fallback Settings](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [Set Font Fallback Settings](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [Set Font Fallback Settings](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

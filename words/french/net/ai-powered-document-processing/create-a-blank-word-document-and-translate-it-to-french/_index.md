@@ -35,10 +35,6 @@ title: Créer un document Word vierge et le traduire en français
 url: /fr/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge et le traduire en français
 
 Si vous devez **créer un document Word vierge** puis **traduire du texte en français**, ce guide vous montre comment faire les deux avec Aspose.Words AI en seulement quelques lignes de C#. Vous obtiendrez un fichier Word contenant un Rich‑Text StructuredDocumentTag et une traduction française de n'importe quelle chaîne d'entrée.
@@ -231,8 +227,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Multi-Page Word Document with Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

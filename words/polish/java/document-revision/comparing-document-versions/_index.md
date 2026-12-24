@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porównywanie wersji dokumentów
 
 ## Wstęp
@@ -27,7 +21,6 @@ Zanim przejdziemy do kodu, upewnijmy się, że masz wszystko, czego potrzebujesz
 2. Aspose.Words dla Java: Pobierz [najnowsza wersja tutaj](https://releases.aspose.com/words/java/).  
 3. Zintegrowane środowisko programistyczne (IDE): Możesz używać dowolnego preferowanego środowiska IDE Java, np. IntelliJ IDEA lub Eclipse.
 4. Licencja Aspose: Możesz uzyskać [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) aby zapoznać się ze wszystkimi funkcjami lub skorzystaj z bezpłatnej wersji próbnej.
-
 
 ## Importuj pakiety
 
@@ -56,7 +49,6 @@ Po pierwsze, musisz skonfigurować swój projekt Java z Aspose.Words. Wykonaj na
 
 2. Otwórz projekt w środowisku IDE i upewnij się, że biblioteka Aspose.Words została prawidłowo dodana do ścieżki klas.
 
-
 ## Krok 2: Załaduj dokumenty Word
 
 Aby porównać dwa dokumenty programu Word, należy je załadować do aplikacji za pomocą `Document` klasa.
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`:Ta zmienna przechowuje ścieżkę do folderu zawierającego dokumenty Word.
 - `DocumentA.doc` I `DocumentB.doc`: Zastąp je nazwami swoich rzeczywistych plików.
-
 
 ## Krok 3: Porównaj dokumenty
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`:Zlicza liczbę rewizji (różnic) między dokumentami.
 - W zależności od liczby, konsola wyświetli informację, czy dokumenty są identyczne, czy nie.
 
-
 ## Krok 5: Zapisz porównywany dokument (opcjonalnie)
 
 Jeśli chcesz zapisać porównany dokument ze wszystkimi poprawkami, możesz to łatwo zrobić.
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - Ten `save` Metoda zapisuje zmiany do nowego pliku, zachowując rewizje.
-
 
 ## Wniosek
 
@@ -129,14 +118,3 @@ Nie, ale możesz to zbadać za pomocą [bezpłatny okres próbny](https://releas
 
 ### Co się dzieje z różnicami w formatowaniu podczas porównywania?  
 Aspose.Words potrafi wykrywać i oznaczać zmiany formatowania jako poprawki, zależnie od wybranych ustawień.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

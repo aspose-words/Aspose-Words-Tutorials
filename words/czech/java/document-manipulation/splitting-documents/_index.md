@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělování dokumentů v Aspose.Words pro Javu
-
 
 ## Úvod do dělení dokumentů v Aspose.Words pro Javu
 
@@ -121,14 +114,3 @@ Rozhodně. Aspose.Words pro Javu umožňuje bezproblémově sloučit rozdělené
 ### Kde mohu získat přístup k Aspose.Words pro Javu a začít ho používat?
 
 Aspose.Words pro Javu si můžete stáhnout z webových stránek Aspose. Začněte ještě dnes návštěvou [Aspose.Words pro stažení v Javě](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

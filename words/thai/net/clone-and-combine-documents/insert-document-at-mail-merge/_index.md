@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกเอกสารในจดหมายเวียน
 
 ## การแนะนำ
@@ -160,14 +154,3 @@ private static void InsertDocument(Node insertionDestination, Document docToInse
 
 ### ฉันจะจัดการข้อผิดพลาดในระหว่างกระบวนการแทรกเอกสารได้อย่างไร
 นำการจัดการข้อผิดพลาดไปใช้ในตัวจัดการการโทรกลับเพื่อจัดการข้อยกเว้นใดๆ ที่อาจเกิดขึ้น
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

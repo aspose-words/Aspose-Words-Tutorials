@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用生成器插入文档
 
 ## 介绍
@@ -130,14 +124,3 @@ Aspose.Words for .NET 是一个强大的库，允许开发人员以编程方式�
 
 ### 我可以在哪里找到更多资源和支持？  
 欲了解更多信息，您可以查看 [文档](https://reference.aspose.com/words/net/)或访问 [支持论坛](https://forum.aspose.com/c/words/8) 寻求帮助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

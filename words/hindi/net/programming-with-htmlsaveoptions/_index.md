@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Htmlsaveoptions के साथ शब्द प्रसंस्करण
 
 Aspose.Words for .NET .NET अनुप्रयोगों में Word दस्तावेज़ों को हेरफेर करने और बनाने के लिए एक शक्तिशाली लाइब्रेरी है। Aspose.Words for .NET संदर्भ साइट पर ट्यूटोरियल इस लाइब्रेरी में महारत हासिल करने और इसकी कार्यक्षमता का पूरा फायदा उठाने के इच्छुक डेवलपर्स के लिए एक मूल्यवान संसाधन प्रदान करते हैं।
@@ -33,14 +27,3 @@ Aspose.Words for .NET .NET अनुप्रयोगों में Word द�
 | [Mhtml संसाधनों के लिए Cid URL निर्यात करें](./export-cid-urls-for-mhtml-resources/) | इस चरण-दर-चरण ट्यूटोरियल में .NET के लिए Aspose.Words का उपयोग करके MHTML संसाधनों के लिए Cid URL निर्यात करना सीखें। सभी स्तरों के डेवलपर्स के लिए बिल्कुल सही। |
 | [फ़ॉन्ट नाम हल करें](./resolve-font-names/) .NET के लिए Aspose.Words का उपयोग करके HTML में कनवर्ट करते समय Word दस्तावेज़ों में फ़ॉन्ट नामों को हल करना सीखें। विस्तृत स्पष्टीकरण के साथ चरण-दर-चरण मार्गदर्शिका। |
 | [टेक्स्ट इनपुट फ़ॉर्म फ़ील्ड को टेक्स्ट के रूप में निर्यात करें](./export-text-input-form-field-as-text/) | इस व्यापक, चरण-दर-चरण मार्गदर्शिका के साथ .NET के लिए Aspose.Words का उपयोग करके टेक्स्ट इनपुट फ़ॉर्म फ़ील्ड को सादे टेक्स्ट के रूप में निर्यात करना सीखें। |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

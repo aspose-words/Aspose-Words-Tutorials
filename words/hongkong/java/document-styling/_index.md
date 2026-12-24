@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件樣式
-
 
 Aspose.Words for Java 提供了強大的文件樣式工具，讓開發人員可以輕鬆增強其文件的外觀和佈局。在這些全面的教程中，我們將深入研究使用 Aspose.Words for Java 進行文件樣式設計的藝術，重點介紹各種格式選項，以創建具有視覺吸引力的專業文件。從調整字體樣式、顏色和大小到自訂段落間距和對齊方式，這些教學涵蓋了文件樣式設定的全部可能性。無論您是初學者還是經驗豐富的開發人員，這些逐步指南都將幫助您掌握文件樣式並將您的文件處理技能提升到一個新的水平。
 
@@ -33,9 +26,7 @@ Aspose.Words for Java 提供了強大的文件樣式工具，讓開發人員可�
 ## 文件樣式教學
 ### [How to explode slice in a Word chart and customize its appearance](./how-to-explode-slice-in-a-word-chart-and-customize-its-appea/)
 
-
 ### [How to edit footnote separator in Java with Aspose.Words](./how-to-edit-footnote-separator-in-java-with-aspose-words/)
-
 
 ### [Word 文件樣式](./word-document-styling/)
 了解如何使用 Aspose.Words for Java 設定樣式和處理文件！使用原始程式碼範例創建視覺上令人驚嘆的輸出。 
@@ -61,13 +52,3 @@ Aspose.Words for Java 提供了強大的文件樣式工具，讓開發人員可�
 了解如何使用 Aspose.Words for Java 在 DOCX 文件中調整註腳間距，提供完整的程式碼範例與步驟說明。
 ### [如何在 Java 中使用 Aspose.Words 編輯註腳](./how-to-edit-footnote-in-java-with-aspose-words/)
 了解如何使用 Aspose.Words for Java 編輯文件中的註腳，提供原始程式碼範例。 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

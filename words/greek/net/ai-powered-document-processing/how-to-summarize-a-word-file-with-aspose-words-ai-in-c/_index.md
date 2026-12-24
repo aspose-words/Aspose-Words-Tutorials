@@ -73,10 +73,6 @@ title: Πώς να συνοψίσετε ένα αρχείο Word με το Aspos
 url: /el/net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να συνοψίσετε ένα αρχείο Word με το Aspose.Words.AI σε C#
 
 Αν χρειάζεστε να **συνοψίσετε αρχείο word** γρήγορα και αξιόπιστα, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Χρησιμοποιώντας το Aspose.Words.AI μαζί με τη μηχανή συνοψίσεων OpenAI, μπορείτε επίσης να **συνοψίσετε μεγάλες εργασίες AI εγγράφων** χωρίς να γράψετε κάποιο προσαρμοσμένο κώδικα NLP.
@@ -324,8 +320,3 @@ A: Ενεργοποιήστε `options.PreserveNumberedLists = true`. Η σύν�
 - [Σύνοψη Εγγράφου Word με Aspose.Words AI – Πλήρης Οδηγός](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [Πώς να ελέγξετε τη γραμματική και να συνοψίσετε έγγραφο Word με Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
 - [Πώς να συνοψίσετε έγγραφο Word με OpenAI σε C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

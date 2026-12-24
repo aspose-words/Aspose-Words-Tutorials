@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการส่วนและเค้าโครงเอกสาร
 
 ในแวดวงการจัดการเอกสาร Aspose.Words for Python ถือเป็นเครื่องมืออันทรงพลังสำหรับการจัดการส่วนต่างๆ และเค้าโครงของเอกสารได้อย่างง่ายดาย บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับขั้นตอนสำคัญในการใช้ Aspose.Words Python API เพื่อจัดการส่วนต่างๆ ของเอกสาร เปลี่ยนเค้าโครง และปรับปรุงเวิร์กโฟลว์การประมวลผลเอกสารของคุณ
@@ -108,14 +102,3 @@ doc_builder.write("Content after page break.")
 
 ### ฉันสามารถดาวน์โหลด Aspose.Words for Python เวอร์ชันล่าสุดได้ที่ไหน
 คุณสามารถดาวน์โหลด Aspose.Words เวอร์ชันล่าสุดสำหรับ Python ได้จาก [หน้าเผยแพร่ Aspose.Words](https://releases-aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

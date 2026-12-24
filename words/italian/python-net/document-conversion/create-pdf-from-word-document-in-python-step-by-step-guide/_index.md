@@ -53,10 +53,6 @@ title: Crea PDF da documento Word in Python – Guida passo passo
 url: /it/python/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF da documento Word in Python – Guida completa
 
 Ti sei mai chiesto come **creare PDF da documento Word** senza perdere quel layout perfetto su cui hai passato ore a perfezionare? Non sei l'unico. Che tu stia automatizzando la generazione di report o abbia solo bisogno di una conversione rapida, il processo può sembrare un po' misterioso—soprattutto quando vuoi che il PDF abbia esattamente l'aspetto dell'originale *.docx*.
@@ -261,8 +257,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Converti file Word in PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Come convertire Word in PDF usando Aspose.Words per Java](/words/english/java/document-converting/using-document-converting/)
 - [Crea PDF accessibile da Word – Guida completa](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

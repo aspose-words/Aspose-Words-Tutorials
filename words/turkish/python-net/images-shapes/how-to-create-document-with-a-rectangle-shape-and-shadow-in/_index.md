@@ -53,10 +53,6 @@ title: Python'da Dikdörtgen Şekilli ve Gölgelikli Belge Nasıl Oluşturulur
 url: /tr/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Dikdörtgen Şekli ve Gölge ile Belge Oluşturma
 
 Eğer **how to create document** içinde stilize bir dikdörtgen barındıran bir belgeye ihtiyacınız varsa, bu kılavuz eksiksiz bir çözüm sunar. **add shadow to shape** nasıl yapılır, gölgenin rengi nasıl ayarlanır ve ofset ile bulanıklığı nasıl kontrol edilir—tüm bunları Aspose.Words for Python ile göreceksiniz. Eğitim sonunda, dağıtıma hazır, şık görünümlü bir `.docx` dosyası oluşturabileceksiniz.
@@ -258,8 +254,3 @@ Daha fazla Word belgesi otomatikleştirmeye hazır mısınız? Bir sonraki adım
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

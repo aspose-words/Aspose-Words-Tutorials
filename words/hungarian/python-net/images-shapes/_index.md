@@ -4,9 +4,7 @@
 "url": "/hu/python-net/images-shapes/"
 "weight": 6
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Képek és alakzatok oktatóanyagai az Aspose.Words Python-nethez
 
 Fedezz fel átfogó, lépésről lépésre bemutató útmutatókat a kép- és alakzatműveletekhez az Aspose.Words for Python-net használatával. Ezek az oktatóanyagok teljes kódpéldákat és részletes magyarázatokat tartalmaznak.
@@ -106,7 +104,3 @@ Hozzon létre üres Word-dokumentumot Pythonban, majd tanulja meg, hogyan adjon 
 - [Aspose.Words Fórum](https://forum.aspose.com/c/words/8)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

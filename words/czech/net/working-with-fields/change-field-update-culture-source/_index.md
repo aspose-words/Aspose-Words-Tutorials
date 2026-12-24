@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změnit zdroj kultury aktualizace pole
 
 ## Zavedení
@@ -104,14 +98,3 @@ Ano, můžete nastavit `FieldUpdateCultureSource` na `FieldUpdateCultureSource.D
 
 ### Jak formátuji data v jiném vzoru?
 Vzor formátu data můžete změnit v `InsertField` metodu úpravou `\\@` hodnota přepínače.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

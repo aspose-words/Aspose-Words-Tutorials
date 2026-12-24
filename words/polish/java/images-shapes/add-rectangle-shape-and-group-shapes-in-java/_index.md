@@ -53,10 +53,6 @@ title: Dodaj kształt prostokąta i grupuj kształty w Javie
 url: /pl/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj kształt prostokąta i grupuj kształty w Javie
 
 Jeśli potrzebujesz **add rectangle shape** do dokumentu Word przy użyciu Javy, ten przewodnik przeprowadzi Cię krok po kroku. Dowiesz się także, jak **set shape size**, **group multiple shapes** oraz **append shape to group** bez opuszczania IDE.
@@ -238,8 +234,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wstaw kształt prostokąta w Javie – grupowanie i pozycjonowanie kształtów](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [Jak tworzyć i wstawiać elipsy oraz prostokąty wewnątrz grupy kształtów w dokumencie Word przy użyciu Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Utwórz kształt prostokąta w dokumencie Word przy użyciu Javy](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

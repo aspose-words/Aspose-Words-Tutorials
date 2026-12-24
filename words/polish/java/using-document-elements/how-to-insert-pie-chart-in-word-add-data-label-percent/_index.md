@@ -36,10 +36,6 @@ title: Jak wstawić wykres kołowy w Word – dodać etykietę danych z procente
 url: /pl/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak wstawić wykres kołowy w Word – dodać etykietę danych procentowych
 
 Ever wondered **how to insert pie chart** into a Word document without wrestling with the UI? You’re not alone. In many reporting scenarios you need to *add pie chart to Word* and, more importantly, **show percent on pie chart** so readers instantly grasp the data distribution.
@@ -186,8 +182,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Wstaw wykres kolumnowy w Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Wstaw wykres powierzchniowy w dokumencie Word | Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Wstaw wykres bąbelkowy w Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

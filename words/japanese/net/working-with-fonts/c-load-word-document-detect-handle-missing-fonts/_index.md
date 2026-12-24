@@ -20,10 +20,6 @@ title: C#でWord文書を読み込む – 欠落フォントを検出・対処
 url: /ja/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – フォントの欠如を検出・処理する
 
 **c# load word document** が必要になり、すべてのフォントが正しく表示されるか気になったことはありませんか？ あなただけではありません。フォントが欠如していると、完璧に整形されたレポートが文字化けした状態になることがあります。  
@@ -202,8 +198,3 @@ class Program
 - **ASP.NET Core との統合:** Word ファイルを受け取り、検出ルーチンを実行し、JSON レポートを返す API エンドポイントを提供  
 
 ぜひこれらのアイデアを試してみてください。あなたはチーム内で信頼できる文書レンダリングのエキスパートになるでしょう。コーディングを楽しみ、フォントが常に見つかりますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

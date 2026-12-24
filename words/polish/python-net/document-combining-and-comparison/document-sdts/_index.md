@@ -7,12 +7,7 @@ weight: 13
 url: /pl/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykorzystanie ustrukturyzowanych znaczników dokumentów (SDT) w przypadku ustrukturyzowanych danych
-
 
 ## Wprowadzenie do strukturalnych znaczników dokumentów (SDT)
 
@@ -160,9 +155,3 @@ Obecnie Microsoft Word obsługuje wstępnie zdefiniowany zestaw typów SDT. Nie 
 ### Jak mogę usunąć SDT z dokumentu?
 
 Możesz usunąć SDT z dokumentu, zaznaczając SDT i naciskając klawisz „Delete” lub korzystając z odpowiedniej metody w API Aspose.Words.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

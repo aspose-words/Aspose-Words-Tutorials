@@ -26,10 +26,6 @@ title: Как сохранить DOCX в виде текста – Полное 
 url: /ru/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить DOCX – Полное руководство по конвертации DOCX в TXT и экспорту формул
 
 Когда‑нибудь задавались вопросом **how to save docx**, как сохранить docx в чистый, индексируемый текстовый файл без потери встроенных уравнений? Возможно, вам нужно передать содержимое в поисковый индекс, конвейер машинного обучения или просто быстро получить обычный текст из документа Word. По моему опыту самый простой путь — использовать специализированную библиотеку, умеющую работать с объектами Office Math и предоставляющую возможность экспортировать их в LaTeX.  
@@ -227,8 +223,3 @@ A: Оберните основную логику в цикл `foreach (string f
 3. Изучите перечисление `SaveFormat` в Aspose.Words, если когда‑нибудь понадобится **convert docx to txt** в других кодировках (UTF‑8, UTF‑16).
 
 Есть вопросы или сложный DOCX, который не поддаётся? Оставьте комментарий ниже, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

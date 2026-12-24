@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj rysunek Smart Art
 
 ## Wstęp
@@ -136,14 +130,3 @@ Do korzystania z funkcji poza okresem ewaluacyjnym wymagana jest ważna licencja
 
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Words?
 Możesz uzyskać dostęp do dokumentacji [Tutaj](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: วิธีแทรกแผนภูมิวงกลมใน Word �
 url: /th/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกแผนภูมิวงกลมใน Word – เพิ่มป้ายข้อมูลเปอร์เซ็นต์
 
 เคยสงสัย **วิธีแทรกแผนภูมิวงกลม** ลงในเอกสาร Word โดยไม่ต้องต่อสู้กับ UI หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานคุณต้อง *เพิ่มแผนภูมิวงกลมลงใน Word* และที่สำคัญกว่า **แสดงเปอร์เซ็นต์บนแผนภูมิวงกลม** เพื่อให้ผู้อ่านเข้าใจการกระจายข้อมูลได้ทันที
@@ -204,8 +200,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieer Word-documentstijlen
 
 ## Invoering
@@ -94,14 +88,3 @@ De `CopyStylesFromTemplate` methode overschrijft de bestaande stijlen in het doe
 
 ### Is Aspose.Words voor .NET gratis te gebruiken?  
 Aspose.Words voor .NET is een commercieel product, maar u kunt een gratis proefversie krijgen van [Aspose.Words voor .NET gratis proefversie](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

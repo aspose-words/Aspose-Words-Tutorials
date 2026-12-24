@@ -57,10 +57,6 @@ title: 빈 Word 문서를 만들고 일반 텍스트 컨트롤을 삽입하십�
 url: /ko/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 Word 문서를 만들고 일반 텍스트 컨트롤 삽입하기
 
 프로그램matically **빈 Word 문서를 만들**어야 할 경우, 이 가이드는 C#을 사용하여 수행하는 방법을 보여줍니다. **일반 텍스트 컨트롤 삽입**, **플레이스홀더 텍스트 설정**, **플레이스홀더 이름 추가**, 그리고 마지막으로 **docx 형식으로 문서 저장**하는 방법을 배웁니다. 단계는 완전히 독립적이므로 코드를 .NET 프로젝트에 복사해 바로 실행할 수 있습니다.
@@ -237,8 +233,3 @@ namespace WordSdtExample
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

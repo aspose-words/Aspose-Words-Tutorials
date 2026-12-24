@@ -48,10 +48,6 @@ title: Cara mengonversi DOCX ke PDF di Java – panduan ekspor shape
 url: /id/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengonversi DOCX ke PDF di Java – panduan ekspor bentuk
 
 Jika Anda bertanya‑tanya **cara mengonversi DOCX ke PDF di Java** sambil mempertahankan gambar mengambang atau kotak teks, Anda berada di tempat yang tepat. Dalam banyak proyek—misalnya generator laporan otomatis atau pipeline pemrosesan batch—mempertahankan tata letak tepat dokumen Word adalah hal yang tidak dapat dinegosiasikan.
@@ -225,11 +221,6 @@ Berikan percobaan, sesuaikan opsi, dan biarkan PDF Anda terlihat persis seperti 
 **Diuji dengan:** Aspose.Words for Java 23.12  
 **Penulis:** Aspose  
 
-
-
-
-
-
 ```java
 LoadOptions loadOptions = new LoadOptions();
 loadOptions.setPassword("mySecret");
@@ -245,11 +236,3 @@ pdfOptions.setRasterizeTransformedElements(false);
 - [Panduan Langkah demi Langkah Mengonversi Docx ke Pdf di Java](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
 - [Simpan Docx Sebagai Pdf Dengan Java Panduan Lengkap Langkah demi Langkah](/words/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Mengonversi DOCX ke PDF di Java dengan Aspose.Words – Menggunakan Konversi Dokumen](/words/java/document-converting/using-document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

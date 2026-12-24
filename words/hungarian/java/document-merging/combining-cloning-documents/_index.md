@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok egyesítése és klónozása
-
 
 ## Bevezetés
 
@@ -157,14 +150,3 @@ Abszolút! Az Aspose.Words lehetővé teszi egyéni stílusok és formázások a
 ### Hol találok további forrásokat és dokumentációt az Aspose.Words for Java-hoz?
 
 Az Aspose.Words for Java programhoz átfogó dokumentációt és további forrásokat talál a következő címen: [itt](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

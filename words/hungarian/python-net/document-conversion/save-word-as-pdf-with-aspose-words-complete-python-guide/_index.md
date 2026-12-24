@@ -60,10 +60,6 @@ title: Word mentése PDF-be az Aspose.Words segítségével – Teljes Python ú
 url: /hu/python/document-conversion/save-word-as-pdf-with-aspose-words-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése PDF-ként az Aspose.Words segítségével – Teljes Python útmutató
 
 Gondolkodtál már azon, hogyan **mentheted a Word dokumentumot PDF‑ként** anélkül, hogy bonyolult UI párbeszédekkel kellene vesződni? Nem vagy egyedül. Sok automatizálási projektben szükség van arra, hogy a Word fájlokat helyben PDF‑re konvertáljuk, és a beépített Office interop egyszerűen nem megbízható egy szerveren.  
@@ -229,8 +225,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
 - [Word mentése PDF‑ként az Aspose.Words segítségével – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Hogyan exportáljunk LaTeX‑et Word‑ból: DOCX konvertálása Markdown‑ra és mentése PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

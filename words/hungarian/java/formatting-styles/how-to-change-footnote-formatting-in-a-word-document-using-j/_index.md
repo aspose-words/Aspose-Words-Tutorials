@@ -37,10 +37,6 @@ title: Hogyan változtassuk meg a lábjegyzet formázását egy Word-dokumentumb
 url: /hu/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a lábjegyzet formázását egy Word dokumentumban Java használatával
 
 Ha **meg kell változtatni a lábjegyzet formázását** egy Word dokumentumban, ez a tutorial pontos lépéseket mutat be az Aspose.Words for Java használatával. Akár egy kiadási folyamatot építesz, akár csak **hogyan szerkeszd a lábjegyzet** megjelenését programozottan, az alábbi megoldás mindent lefed a fájl betöltésétől a frissített verzió mentéséig.
@@ -202,8 +198,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Words Processing with Footnote and Endnote](/words/english/net/working-with-footnote-and-endnote/)
 - [Set Footnote And End Note Position](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

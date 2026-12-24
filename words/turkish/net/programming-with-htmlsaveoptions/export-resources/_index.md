@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İhracat Kaynakları
 
 ## giriiş
@@ -113,14 +107,3 @@ Evet, PDF, DOCX, TXT ve daha fazlası dahil olmak üzere çeşitli formatları d
 
 ### Daha fazla destek ve kaynağı nereden alabilirim?
 Daha fazla yardım için şu adresi ziyaret edin: [Aspose.Words Destek Forumu](https://forum.aspose.com/c/words/8)Ayrıca ayrıntılı dokümanları ve örnekleri şu adreste bulabilirsiniz: [Aspose web sitesi](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

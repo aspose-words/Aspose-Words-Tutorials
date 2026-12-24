@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επέκταση λειτουργικότητας εγγράφων με επεκτάσεις ιστού
-
 
 ## Εισαγωγή
 
@@ -122,14 +115,3 @@ document.save("output.docx")
 ### Υπάρχει τρόπος βελτιστοποίησης της απόδοσης των επεκτάσεων ιστού;
 
 Για να βελτιστοποιήσετε την απόδοση των επεκτάσεων ιστού, ελαχιστοποιήστε τα εξωτερικά αιτήματα, χρησιμοποιήστε ασύγχρονη φόρτωση και εκτελέστε διεξοδικές δοκιμές σε διαφορετικά προγράμματα περιήγησης και συσκευές.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

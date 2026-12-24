@@ -54,10 +54,6 @@ title: Egyedi AI modell létrehozása – Teljes útmutató a nyelvtani ellenőr
 url: /hu/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi AI modell létrehozása – Teljes útmutató a nyelvtani ellenőrzéshez C#-ban
 
 Gondolkodtál már azon, hogyan **create custom AI model** lehet létrehozni, amely megtalálja a nyelvtani hibákat a Word dokumentumaidban? Nem vagy egyedül. Sok projektben felmerül a **check grammar with AI** igény, de a szokásos felhőszolgáltatások nehezek vagy költség‑problémásak.  
@@ -296,8 +292,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Aspose Load Options – DOCX betöltése egyéni betűtípus beállításokkal](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [DOCX fájl konvertálása Markdownra](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

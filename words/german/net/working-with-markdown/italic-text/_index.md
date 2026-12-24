@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kursiver Text
 
 ## Einführung
@@ -97,14 +91,3 @@ Absolut! Verwenden Sie dasselbe `DocumentBuilder` Techniken zum Formatieren von 
 
 ### Was ist, wenn ich Text in einer bestimmten Schriftgröße oder Farbe kursiv formatieren möchte?
 Sie können zusätzliche Eigenschaften festlegen wie `builder.Font.Size = 14;` oder `builder.Font.Color = Color.Red;` um das Erscheinungsbild des Textes weiter anzupassen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

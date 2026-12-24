@@ -59,10 +59,6 @@ title: Tạo PDF có thể truy cập từ Word – Hướng dẫn lập trình 
 url: /vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Truy cập được từ Word – Hướng dẫn Lập trình Toàn diện
 
 Bạn đã bao giờ cần **tạo PDF truy cập được** trực tiếp từ tài liệu Word nhưng không chắc phải bật cài đặt nào không? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn khi phát hiện rằng một lời gọi đơn giản `doc.Save()` không tự động nhúng thông tin truy cập cần thiết cho tuân thủ PDF/UA‑2.  
@@ -300,13 +296,7 @@ Có câu hỏi hoặc gặp khó khăn? Để lại bình luận bên dưới, c
 
 ![Ví dụ tạo PDF truy cập được](https://example.com/images/create-accessible-pdf.png "Ví dụ tạo PDF truy cập được")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 - [Tạo PDF Truy cập được từ Word – Hướng dẫn Toàn diện](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Tạo PDF Truy cập được – Hướng dẫn Từng Bước cho Tuân thủ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

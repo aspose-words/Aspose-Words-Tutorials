@@ -24,10 +24,6 @@ title: Πώς να ανακτήσετε αρχεία DOCX – Οδηγός Java 
 url: /el/java/document-loading-and-saving/how-to-recover-docx-files-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ανακτήσετε Αρχεία DOCX – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να ανακτήσετε docx** αρχεία που αρνούνται να ανοίξουν; Ίσως ο συνεργάτης σας έστειλε ένα έγγραφο Word που φαίνεται εντάξει στον εξερευνητή αρχείων αλλά καταρρέει το Word αμέσως. Είναι ένα απογοητευτικό σενάριο, ειδικά όταν το περιεχόμενο είναι κρίσιμο χρονικά. Τα καλά νέα; Με το Aspose.Words for Java μπορείτε να **ορίσετε λειτουργία ανάκτησης**, **επισκευάσετε ένα κατεστραμμένο αρχείο Word**, και **αποθηκεύσετε το ανακτημένο έγγραφο** χωρίς κανένα κόπο.
@@ -186,8 +182,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".docx"))) {
 *Καλό προγραμματισμό, και εύχομαι όλα τα αρχεία DOCX σας να παραμείνουν υγιή!* 
 
 ![πώς να ανακτήσετε docx](/images/how-to-recover-docx.png "Εικονογράφηση του πώς να ανακτήσετε docx χρησιμοποιώντας το Aspose.Words")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

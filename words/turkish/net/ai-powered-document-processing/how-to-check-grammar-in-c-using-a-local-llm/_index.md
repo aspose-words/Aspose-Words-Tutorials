@@ -23,10 +23,6 @@ title: C#'ta Yerel LLM Kullanarak Dilbilgisi Nasıl Kontrol Edilir
 url: /tr/net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Yerel LLM Kullanarak Dilbilgisi Nasıl Kontrol Edilir
 
 Bir Word belgesinde **dilbilgisi nasıl kontrol edilir** sorusunu hiç merak ettiniz mi, C# projenizden çıkmadan? Tek başınıza değilsiniz—geliştiriciler sürekli olarak “Chatbotları besleyen aynı kodla düzeltme otomatikleştirilebilir mi?” sorusunu soruyor. Kısa cevap evet. Bir DOCX dosyasını yükleyip, metnini çıkarıp, yerel olarak barındırılan bir büyük dil modeli (LLM) ile besleyerek anında dilbilgisi düzeltmeleri alabilir ve düzeltilmiş sonucu doğrudan dosyaya yazabilirsiniz.
@@ -275,8 +271,3 @@ Kesinlikle. `LocalLargeLanguageModel` içindeki uç nokta URL'si ve payload form
 ## Pro İpuçları & En İyi Uygulamalar
 
 - **Cache the client**: Re‑using the same `HttpClient` instance avoids
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: 如何使用 Aspose.Words 讓 AI 摘要 Word 文件
 url: /zh-hant/net/ai-powered-document-processing/how-to-ai-summarize-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words AI 摘要 Word 文件
 
 如果您需要快速 **ai summarize word document**，本指南將帶您完成完整的 C# 解決方案。無論您是構建知識庫提取器或內容預覽功能，都能學會以最少的程式碼自動 **summarize docx file**。
@@ -236,8 +232,3 @@ AI summarization quickly condenses Word files into concise overviews, helping re
 - [使用 Aspose.Words AI 摘要 Word 文件 – 完整指南](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [如何在 C# 中使用 OpenAI 摘要 Word 文件](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
 - [如何在 C# 中使用 AI 供應商摘要 Word 文件](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

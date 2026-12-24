@@ -31,10 +31,6 @@ title: जावा में वार्निंग कॉलबैक रज
 url: /hi/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Warning Callback पंजीकृत करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **register warning callback** Java में करना पड़ा लेकिन फ़ॉन्ट की कमी को पकड़ने का तरीका नहीं पता था? आप अकेले नहीं हैं। जब दस्तावेज़ कस्टम टाइपफ़ेस पर निर्भर होते हैं, तो चुप‑चाप फ़ॉन्ट प्रतिस्थापन लेआउट को बिगाड़ सकता है, और इन्हें पहचानने का भरोसेमंद तरीका केवल चेतावनियों को सुनना है। इस गाइड में हम एक व्यावहारिक समाधान पर चलेंगे जो न केवल **warning callback पंजीकृत करता है** बल्कि **missing fonts** को तब ही पहचान लेता है जब वे चुप‑चाप आपके आउटपुट को बिगाड़ने वाले हों।
@@ -238,8 +234,3 @@ Happy coding, and may your PDFs always render exactly as intended!
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

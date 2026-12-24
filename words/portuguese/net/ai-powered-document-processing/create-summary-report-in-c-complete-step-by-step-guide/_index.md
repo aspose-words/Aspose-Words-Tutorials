@@ -43,10 +43,6 @@ title: Criar relatório resumido em C# – Guia completo passo a passo
 url: /pt/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar relatório resumido em C# – Guia Completo Passo a Passo
 
 Já se perguntou **como resumir documentos Word** automaticamente sem copiar e colar parágrafos manualmente? Você não está sozinho. Seja porque você precisa de um briefing rápido para um relatório extenso ou quer alimentar um painel com insights concisos, a capacidade de **criar relatório resumido** programaticamente pode economizar horas de trabalho manual.
@@ -323,8 +319,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 
 - [Criar markdown a partir de Word – Guia Completo C#](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Criar um Documento Word com Tabela Usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

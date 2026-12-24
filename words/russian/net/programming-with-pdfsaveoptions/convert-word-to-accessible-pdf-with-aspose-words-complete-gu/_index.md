@@ -52,10 +52,6 @@ title: Конвертировать Word в доступный PDF с помощ
 url: /ru/net/programming-with-pdfsaveoptions/convert-word-to-accessible-pdf-with-aspose-words-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование Word в доступный PDF – Полный учебник Aspose.Words
 
 Нужно **преобразовать Word в доступный PDF**? Вы не одиноки. Многие разработчики сталкиваются с задачей превратить `.docx` в PDF, соответствующий строгим требованиям PDF/UA‑2, особенно когда результат должен пройти автоматические проверки. В этом руководстве мы пройдём чистое, сквозное решение, которое делает именно это — используя Aspose.Words для .NET, проверенную библиотеку, берущую на себя всю тяжёлую работу.
@@ -238,15 +234,8 @@ class Program
 
 Иногда требуется пометить конкретный абзац как *заметка* для вспомогательных технологий. Ниже быстрый способ внедрить пользовательский тег перед сохранением:
 
-
-
 ## Что стоит изучить дальше?
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Конвертировать документ Word в PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

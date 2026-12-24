@@ -49,10 +49,6 @@ title: Schriftart‑Substitutionswarnungen in Java mit Aspose.Words protokollier
 url: /de/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protokollieren von Schriftart‑Substitutionswarnungen in Java – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, wie man **Schriftart‑Substitutionswarnungen** protokolliert, wenn ein Word‑Dokument eine Schriftart lädt, die Sie auf dem Server nicht haben? Sie sind nicht der Einzige, der sich über fehlende Schriftarten ärgert, die stillschweigend ausgetauscht werden. Die gute Nachricht? Aspose.Words for Java bietet Ihnen eine saubere Möglichkeit, diese Substitutionen sofort beim Laden eines Dokuments abzufangen.
@@ -280,8 +276,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

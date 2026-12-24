@@ -33,10 +33,6 @@ title: 손상된 docx 복구 및 마크다운으로 변환하는 방법
 url: /ko/python/document-conversion/how-to-recover-corrupted-docx-and-convert-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 docx 복구 및 마크다운으로 변환하는 방법
 
 손상된 **docx** 파일을 **복구**해야 하는 경우, 이 가이드는 Aspose.Words for Python을 사용한 신뢰할 수 있는 방법을 보여줍니다. 또한 **docx를 마크다운으로 변환**하고, 인라인 도형이 포함된 PDF를 생성하며, 첫 번째 도형의 외관을 미세 조정하는 방법도 배울 수 있습니다.
@@ -177,8 +173,3 @@ doc.save("YOUR_DIRECTORY/sample_modified.docx")
 - [How to recover corrupted docx files using Aspose.Words for Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
 - [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 - [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

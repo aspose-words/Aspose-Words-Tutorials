@@ -24,10 +24,6 @@ title: Jak vytvořit PDF z Wordu v C# – kompletní průvodce
 url: /cs/net/programming-with-pdfsaveoptions/how-to-create-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit PDF z Wordu v C# – Kompletní průvodce
 
 Už jste se někdy ptali, **jak vytvořit PDF** ze souboru Word, aniž byste se potýkali s nepořádkem v interop knihovnách? Nejste v tom sami. V mnoha projektech – například automatizované reportování, generování faktur nebo archivace – je převod `.docx` na čisté, prohledávatelné PDF každodenní úkol. Dobrá zpráva? S Aspose.Words můžete **převést Word do PDF** během několika řádků kódu a dokonce učinit výstup **přístupným** pro čtečky obrazovky.
@@ -228,8 +224,3 @@ Jednoduše řečeno: nainstalujte NuGet balíček, načtěte svůj `.docx`, nast
 Co dál? Zkuste přidat vlastní záhlaví/patičku, vložit firemní logo nebo sloučit více PDF souborů pomocí Aspose.PDF. Můžete také zkoumat převod dalších formátů (např. HTML) do PDF pomocí stejné knihovny.
 
 Máte-li otázky – třeba o zpracování velkých dokumentů nebo ladění komprese – zanechte komentář níže. Šťastné kódování a užívejte si jednoduchost převodu Wordu do PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

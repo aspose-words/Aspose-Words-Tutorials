@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci campo modulo casella combinata nel documento Word
 
 Aspose.Words per .NET semplifica la creazione e la manipolazione di documenti Word a livello di codice. In questo esempio, imparerai come inserire un campo modulo di tipo casella combinata in un documento Word. La casella combinata include elementi predefiniti come "Uno", "Due" e "Tre", con un set di selezione predefinito. Questo tutorial passo passo illustra l'utilizzo di `DocumentBuilder` Per creare documenti Word dinamici e interattivi senza sforzo. Perfetto per gli sviluppatori che desiderano migliorare le proprie applicazioni .NET con moduli Word personalizzabili.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 
 Per utilizzare l'esempio, è necessario che Aspose.Words per .NET sia installato nel proprio ambiente di sviluppo. Seguire questi passaggi:  
@@ -49,12 +37,3 @@ Per utilizzare l'esempio, è necessario che Aspose.Words per .NET sia installato
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

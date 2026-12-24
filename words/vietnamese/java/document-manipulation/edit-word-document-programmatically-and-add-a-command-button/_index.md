@@ -54,10 +54,6 @@ title: Chỉnh sửa tài liệu Word bằng lập trình và thêm nút lệnh
 url: /vi/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa tài liệu Word bằng chương trình và thêm nút lệnh
 
 Nếu bạn cần **chỉnh sửa tài liệu Word bằng chương trình**, cách nhanh nhất là sử dụng API Aspose.Words. Hướng dẫn này cho bạn thấy chính xác **cách thêm nút** vào các điều khiển, cấu hình chú thích của chúng, và **đặt tên nút lệnh** để tài liệu có thể hoạt động như một biểu mẫu đơn giản. Khi kết thúc, bạn sẽ có một tệp *.docx* có thể chỉnh sửa hoàn toàn chứa một nút lệnh hoạt động sẵn sàng cho việc xử lý tiếp theo.
@@ -254,8 +250,3 @@ Hãy tự do thử nghiệm với kích thước, vị trí và xử lý sự ki
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

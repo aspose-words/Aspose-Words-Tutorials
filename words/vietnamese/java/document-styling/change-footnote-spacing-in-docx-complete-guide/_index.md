@@ -37,10 +37,6 @@ title: Thay đổi khoảng cách chú thích trong DOCX – Hướng dẫn đ�
 url: /vi/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi khoảng cách chú thích trong DOCX – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **thay đổi khoảng cách chú thích** trong một tài liệu Word nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Dù bạn đang hoàn thiện một luận văn hay chỉnh sửa một hợp đồng, việc điều chỉnh đúng khoảng cách của bộ tách chú thích có thể tạo ra sự khác biệt lớn.  
@@ -223,8 +219,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Change Asian Paragraph Spacing And Indents](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Change Asian Paragraph Spacing And Indents](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Uložit obrázky z Wordu – převést Word do Markdownu s Aspose
 url: /cs/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte obrázky z Wordu – Převod Wordu do Markdownu pomocí Aspose
 
 Už jste někdy potřebovali **uložit obrázky z Wordu**, když převádíte `.docx` do Markdownu? Nejste v tom sami. Mnoho vývojářů narazí na problém, kdy konverze vloží obrázky do jedné hromady nebo, ještě hůř, je úplně ztratí.  
@@ -261,8 +257,3 @@ From here you can:
 Vyzkoušejte to na reálném projektu, upravte logiku pojmenování podle vašich konvencí a nechte automatizaci zvládnout těžkou práci. Šťastné programování!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

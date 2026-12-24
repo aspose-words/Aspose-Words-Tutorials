@@ -48,10 +48,6 @@ title: Nastavení varovného zpětného volání Aspose – Kompletní průvodce
 url: /cs/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set warning callback aspose – Kompletní průvodce načítáním Word dokumentů
 
 Už jste se někdy zamysleli, jak **set warning callback aspose**, abyste už nikdy nepromeškali upozornění na náhradu písma? Nejste v tom sami. Když DOCX odkazuje na písmo, které není nainstalováno, Aspose.Words jej tiše nahradí a bez správného callbacku můžete o změně vůbec nevědět.
@@ -285,8 +281,3 @@ Vyzkoušejte to na svých vlastních DOCX souborech, upravte `FontSettings` a sl
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

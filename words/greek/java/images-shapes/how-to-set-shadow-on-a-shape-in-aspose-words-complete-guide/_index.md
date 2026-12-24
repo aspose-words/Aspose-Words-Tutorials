@@ -24,10 +24,6 @@ title: Πώς να ορίσετε σκιά σε σχήμα στο Aspose.Words �
 url: /el/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε σκιά σε ένα σχήμα στο Aspose.Words – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ορίσετε σκιά** σε ένα σχήμα χωρίς να σκάβετε μέσα σε ατελείωτα API docs; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν χρειάζονται μια διακριτική πτώση‑σκιά για ένα διάγραμμα, λογότυπο ή σημείωση σε ένα έγγραφο Word. Τα καλά νέα; Είναι παιχνιδάκι με το Aspose.Words for Java, και μπορείτε να το κάνετε με λίγες μόνο γραμμές.
@@ -231,8 +227,3 @@ shadowFormat.setColor(Color.fromArgb(0, 0, 255));
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, αφήστε ένα σχόλιο, μοιραστείτε τις δικές σας παραλλαγές, ή εξερευνήστε τα άλλα tutorials μας για **μορφοποίηση σχήματος**, **εφέ κειμένου**, και **μετατροπή εγγράφων**. Καλό coding! 
 
 ![παράδειγμα ορισμού σκιάς σε σχήμα](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

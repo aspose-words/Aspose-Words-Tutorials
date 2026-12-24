@@ -22,10 +22,6 @@ title: Zaznamenávání varování o nahrazení písma – Kompletní průvodce 
 url: /cs/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Log Font Substitution Warnings – Complete Aspose.Words Guide
 
 Logování varování o náhradě fontů je nezbytné, když potřebujete zajistit, aby se Word dokument po načtení Aspose.Words zobrazoval naprosto stejně. Pokud jste se někdy ptali, **jak zjistit chybějící fonty**, nebo chcete vědět, **jak zachytit chybějící fonty**, jste na správném místě.  
@@ -191,8 +187,3 @@ Vezměte kód, upravte logger podle svého stacku a už vás nikdy nepřekvapí 
 - Prozkoumání Aspose.Words `FontSettings` API pro poskytování vlastních náhradních fontů.
 
 Máte otázky nebo složitý scénář? Zanechte komentář a pojďme to společně vyřešit. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

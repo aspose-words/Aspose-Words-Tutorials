@@ -22,10 +22,6 @@ title: Aspose を使用して DOCX を数式エクスポート付きで Markdown
 url: /ja/net/programming-with-markdownsaveoptions/how-to-use-aspose-to-convert-docx-to-markdown-with-math-expo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用して数式エクスポート付きで DOCX を Markdown に変換する方法
 
 Word ファイルにたくさんの数式が含まれているものを、きれいな Markdown に変換する方法を **Aspose の使い方** で考えたことはありませんか？ あなただけではありません—開発者は常に、*docx を markdown に変換* しながら、あの扱いにくい数式オブジェクトを保持できる信頼できる方法を必要としています。 良いニュースは、Aspose.Words for .NET を使えば、C# の数行で実現できるということです。
@@ -211,8 +207,3 @@ class DocxToMarkdown
 ぜひ試してみて、`MarkdownSaveOptions` を自分のワークフローに合わせて調整し、Aspose のパワーに重い処理を任せてください。問題が発生した場合は、Aspose コミュニティフォーラムや API リファレンスが有用な情報源です。
 
 Happy coding, and may your equations always render beautifully!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

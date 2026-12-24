@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vylepšení umístění textu v PDF pomocí dodatečného umístění textu
 
 ## Zavedení
@@ -101,15 +95,3 @@ Ano, můžete si stáhnout [bezplatná zkušební verze](https://releases.aspose
 
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 Podrobná dokumentace je k dispozici na [Webové stránky Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

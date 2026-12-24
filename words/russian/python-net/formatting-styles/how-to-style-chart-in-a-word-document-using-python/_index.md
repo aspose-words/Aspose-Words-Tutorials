@@ -34,10 +34,6 @@ title: Как оформить график в документе Word с пом
 url: /ru/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как стилизовать диаграмму в документе Word с помощью Python
 
 Если вам нужно **how to style chart** в файле Word, этот учебник покажет точные шаги. К концу первых двух предложений вы узнаете, как загрузить документ Word с помощью Python, получить диаграмму и применить предопределённый стиль диаграммы. Это решение работает с библиотекой Aspose.Words for Python и не требует ручного редактирования документа.
@@ -212,8 +208,3 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 - [Вставить столбчатую диаграмму в документ Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Вставить простую столбчатую диаграмму в документ Word](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Вставить областную диаграмму в документ Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

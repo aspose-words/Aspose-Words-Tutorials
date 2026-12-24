@@ -24,10 +24,6 @@ title: Сохранить документ в формате TXT – Кратк
 url: /ru/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ как TXT – Краткое руководство по экспорту математических формул из Word
 
 Когда‑то вам нужно **сохранить документ как txt**, но вы не знали, как сохранить формулы? Вы не одиноки. Многие разработчики сталкиваются с проблемой, пытаясь превратить богатый файл Word в обычный текст, особенно когда в этих файлах присутствует Office Math.  
@@ -225,8 +221,3 @@ txtOpts.setExportHeadersFootersMode(TxtSaveOptions.ExportHeadersFootersMode.CUST
 * **How to save txt** с пользовательскими соглашениями о переносах строк для Windows vs. Unix.  
 
 Оставляйте комментарии, если столкнётесь с проблемой, или делитесь своими советами по работе со сложными уравнениями. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

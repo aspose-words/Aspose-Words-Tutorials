@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhaltsverzeichnis im Word-Dokument entfernen
 
 ## Einführung
@@ -110,14 +104,3 @@ Obwohl Visual Studio zur Vereinfachung der Entwicklung dringend empfohlen wird, 
 ### Wo finde ich weitere Informationen zu Aspose.Words?
 
 Ausführlichere Dokumentation finden Sie im [Aspose.Words für .NET API-Dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres liniowy w programie Word za pomocą Aspose.Words  
 
 Aspose.Words for .NET umożliwia programistom łatwe tworzenie atrakcyjnych wizualnie i profesjonalnych dokumentów. Ten samouczek przeprowadzi Cię przez proces tworzenia wykresu liniowego w dokumencie Word krok po kroku przy użyciu Aspose.Words for .NET. Niezależnie od tego, czy tworzysz raporty, pulpity nawigacyjne czy prezentacje, możliwość osadzania dynamicznych wykresów zwiększa wpływ Twoich dokumentów. Postępuj zgodnie z prostym przykładem kodu, aby rozpocząć, uzupełnionym o szczegółowe wyjaśnienia, obrazy i wskazówki, aby zapewnić bezproblemową integrację z Twoim projektem.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/create-chart-using-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 
 1. Pobierz Aspose.Words dla .NET:  
@@ -38,16 +26,6 @@ Aspose.Words for .NET umożliwia programistom łatwe tworzenie atrakcyjnych wizu
    - W celu uzyskania oceny poproś o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/).  
    - Kup pełną licencję od [Sklep Aspose](https://purchase.aspose.com/buy).  
 
-
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

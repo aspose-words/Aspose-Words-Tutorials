@@ -23,13 +23,6 @@ title: docxの復旧方法 – 破損したWordファイルを読む完全ガイ
 url: /ja/java/document-loading-and-saving/how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx の復元方法 – 壊れた Word ファイルを読む完全ガイド
 
 開けなくなった **how to recover docx** ファイルについて考えたことはありませんか？ これは誰にでも起こり得ます—保存途中の停電やネットワークの一時的な不具合で Word 文書が破損してしまうことがあります。 良いニュースは、ファイルを捨てる必要はなく、プログラムで壊れた Word ファイルを読み取り、まだ復元可能な部分を抽出できるということです。
@@ -187,8 +180,3 @@ Microsoft Word で `Recovered.docx` を開くと、欠落した画像はあり�
 次は何をしますか？ 高スループットのバッチジョブで `RecoveryMode.RECOVER_WITH_WARNINGS` を `RECOVER_SILENTLY` に置き換えてみたり、`doc.getText()` を使ってプレーンテキストだけを抽出したりしてみてください。また、復元した文書を PDF や HTML に変換することも検討できます—どちらも Aspose.Words のワンライン呼び出しで実現可能です。
 
 Word 文書の復元についてさらに質問がありますか、または暗号化ファイルの扱い方を見たいですか？ コメントを残してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

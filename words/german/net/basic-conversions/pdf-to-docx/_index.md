@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF im Word-Format (Docx) speichern
 
 ## Einführung
@@ -100,14 +94,3 @@ Ja, Aspose.Words für .NET ist plattformübergreifend und kann unter Windows, Li
 
 ### Wo finde ich weitere Dokumentation zu Aspose.Words für .NET?
 Eine umfassende Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

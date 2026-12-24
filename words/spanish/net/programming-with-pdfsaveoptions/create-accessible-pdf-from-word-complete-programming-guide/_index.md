@@ -59,10 +59,6 @@ title: Crear PDF accesible desde Word – Guía completa de programación
 url: /es/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF accesible desde Word – Guía completa de programación
 
 ¿Alguna vez necesitaste **crear PDF accesibles** directamente desde un documento de Word pero no estabas seguro de qué configuraciones cambiar? No estás solo—muchos desarrolladores se topan con un obstáculo cuando descubren que una simple llamada `doc.Save()` no incrusta automáticamente la información de accesibilidad requerida para el cumplimiento de PDF/UA‑2.  
@@ -300,13 +296,7 @@ Acabamos de **crear PDF accesibles** a partir de documentos Word usando Aspose.W
 
 ![Ejemplo de PDF accesible](https://example.com/images/create-accessible-pdf.png "Ejemplo de PDF accesible")
 
-
 ## ¿Qué deberías aprender a continuación?
 
 - [Crear PDF accesible desde Word – Guía completa](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Crear PDF accesible – Guía paso a paso para cumplimiento PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

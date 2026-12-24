@@ -59,10 +59,6 @@ title: Chuyển đổi docx sang markdown – Hướng dẫn đầy đủ với 
 url: /vi/python/document-conversion/convert-docx-to-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang markdown – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **convert docx to markdown** mà không mất các phương trình phiền phức không? Bạn không phải là người duy nhất. Trong nhiều dự án—blog kỹ thuật, ghi chú học thuật, hoặc các trình tạo site tĩnh—việc có một file Markdown sạch sẽ mà vẫn hiển thị được công thức LaTeX là một lợi thế lớn.  
@@ -256,8 +252,3 @@ Có câu hỏi về các trường hợp đặc biệt, giấy phép, hoặc hi�
 Các tutorial sau đây liên quan chặt chẽ tới các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Lưu hình ảnh Word – Chuyển Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

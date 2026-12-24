@@ -83,10 +83,6 @@ title: DOCX を Markdown に変換 – 完全な Java チュートリアル
 url: /ja/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を Markdown に変換 – 完全な Java チュートリアル
 
 Word ファイル内に埋め込まれた画像を失わずに **DOCX を Markdown に変換** できる方法を考えたことはありませんか？ あなただけではありません。ドキュメントジェネレータや静的サイトパイプライン、あるいは単にレポートをバックアップするなど、さまざまなプロジェクトで開発者は `.docx` をクリーンな Markdown に変換し、埋め込まれた画像をすべて保持できる信頼できる方法を必要としています。
@@ -255,8 +251,3 @@ DPI、フォルダー構成、あるいは Base64 埋め込みへの切り替え
 - [DOCX を Markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [DOCX を変換するときに Markdown に画像を埋め込む方法](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Word から LaTeX をエクスポートする方法: DOCX を Markdown に変換して PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

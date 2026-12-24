@@ -36,10 +36,6 @@ title: Vytvořit Word dokument v Javě – skrýt tvar a nastavit barvu výplně
 url: /cs/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit Word dokument v Javě – skrýt tvar a nastavit barvu výplně
 
 Pokud potřebujete **vytvořit Word dokument v Javě** s programovým ovládáním tvarů, tento tutoriál vám ukáže, jak na to. Naučíte se vložit tvar, nastavit jeho barvu výplně a skrýt tvar ve Wordu pomocí Aspose.Words pro Java.
@@ -150,8 +146,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

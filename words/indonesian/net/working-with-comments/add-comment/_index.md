@@ -71,23 +71,11 @@ og_description: Tambahkan komentar penulis ke paragraf tertentu dan ekspor file 
 og_image_alt: Panduan yang menunjukkan cara menambahkan komentar ke paragraf dalam dokumen Word menggunakan Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Comment pada Paragraf Tertentu dalam Dokumen Word Menggunakan Aspose.Words
 Dengan Aspose.Words for .NET Anda dapat menambahkan komentar ke file Word secara programatik. Tutorial ini menjelaskan cara membuat dokumen baru, menyisipkan tiga paragraf, menemukan paragraf kedua, dan melampirkan komentar yang mencakup informasi penulis dan tanggal. Akhirnya, dokumen disimpan sebagai file DOCX yang mempertahankan komentar.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: Dalam potongan kode ini komentar terhubung ke seluruh `Paragraph` melalui `Ap
 
 **Q: Apakah saya perlu menyisipkan penanda komentar secara manual, atau `AppendChild` menangani itu?**  
 A: `AppendChild` menambahkan node `Comment` ke koleksi anak paragraf, dan Aspose.Words secara otomatis menghasilkan penanda mulai/akhir komentar yang diperlukan saat dokumen disimpan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

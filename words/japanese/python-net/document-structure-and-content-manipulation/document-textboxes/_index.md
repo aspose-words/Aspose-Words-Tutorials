@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書のテキストボックスでビジュアルコンテンツを強化する
-
 
 テキストボックスはWord文書の強力な機能であり、視覚的に魅力的で整理されたコンテンツレイアウトを作成できます。Aspose.Words for Pythonを使えば、テキストボックスを文書にシームレスに統合することで、文書作成を次のレベルに引き上げることができます。このステップバイステップガイドでは、Aspose.Words Python APIを用いてテキストボックスを活用し、視覚的なコンテンツを強化する方法を説明します。
 
@@ -131,13 +124,3 @@ doc.save("output.docx")
 はい、ある文書からテキストボックスをコピーして、別の文書に貼り付けることができます。 `builder.insert_node` 方法。
 
 Aspose.Words for Python を使えば、テキストボックスをシームレスに組み込んだ、視覚的に魅力的で構造化されたドキュメントを作成できます。様々なスタイル、レイアウト、コンテンツを試して、Word ドキュメントのインパクトを高めましょう。ドキュメントデザインを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: カスタム画像フォルダー – Aspose.WordsでWordをMarkdownに�
 url: /ja/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム画像フォルダー – Aspose.WordsでWordをMarkdownに変換
 
 Word‑to‑Markdown 変換時に画像を **custom image folder** に配置し、画像が希望通りの場所に保存されるか気になったことはありませんか？ あなたは一人ではありません。デフォルトの Aspose.Words の動作では画像が Markdown ファイルと同じフォルダーに散らばってしまい、プロジェクトのクリーンアップが大変になるという壁に多くの開発者がぶつかっています。
@@ -260,8 +256,3 @@ Here is an image:
 自由に試してみてください。`SaveFormat.Jpeg` を `SaveFormat.Png` に置き換えたり、ファイル名にタイムスタンプを付与したり、画像圧縮ライブラリを統合してアセットを小さくしたりできます。このパターンはバッチ処理、CI パイプライン、あるいはアップロードされた Word ファイルを受け取り、すぐに公開できる Markdown を返す Web サービスにも拡張できます。
 
 *次のチャレンジの準備はできましたか？* Hugo や MkDocs といった静的サイトジェネレーターと組み合わせてこの変換を連結し、ドキュメント作成フローを自動化してみてください。または、Aspose.Words の **HTML** と **PDF** エクスポーターを調べて、マルチフォーマットでの公開を検討してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

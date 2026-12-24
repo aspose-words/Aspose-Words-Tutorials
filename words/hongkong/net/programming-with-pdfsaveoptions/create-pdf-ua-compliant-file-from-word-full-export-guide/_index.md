@@ -51,10 +51,6 @@ title: 從 Word 建立符合 PDF/UA 標準的檔案 – 完整匯出指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立符合 PDF/UA 標準的檔案 – 完整匯出教學
 
 曾經需要 **建立符合 PDF/UA 標準的檔案**，但不確定要調整哪些設定嗎？你並不孤單。許多開發者在將 Word 文件轉換為 *可存取* PDF 時會卡關，尤其當必須符合 PDF/UA（通用可存取性）標準時。  
@@ -271,8 +267,3 @@ dotnet run
 
 - [從 Word 建立可存取 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [在 C# 中建立可存取 PDF – PDF 可存取性教學](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar intervalos editáveis em documentos somente leitura com Aspose.Words para Java
 
 Criar intervalos editáveis em documentos somente leitura é um recurso poderoso que permite proteger informações confidenciais e, ao mesmo tempo, autorizar usuários ou grupos específicos a fazer alterações. Este tutorial guiará você pela implementação e gerenciamento desses intervalos editáveis usando o Aspose.Words para Java, abordando criação, aninhamento, restrição de direitos de edição e tratamento de exceções.
@@ -189,13 +182,3 @@ Seguindo este guia, você aprendeu a gerenciar com eficiência intervalos editá
 - Apoiar: [Fórum Aspose](https://forum.aspose.com/c/words/10)
 
 Comece a implementar intervalos editáveis em seus documentos hoje mesmo para agilizar o processo de edição para usuários ou grupos específicos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

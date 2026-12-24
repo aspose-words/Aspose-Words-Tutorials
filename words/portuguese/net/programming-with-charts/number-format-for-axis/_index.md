@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato numérico para eixo em um gráfico
 
 ## Introdução
@@ -128,15 +122,3 @@ Sim, o Aspose.Words para .NET é compatível com qualquer linguagem .NET, inclui
 
 ### Onde posso encontrar documentação mais detalhada?
 A documentação detalhada está disponível em [Página de documentação do Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

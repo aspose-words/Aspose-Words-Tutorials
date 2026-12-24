@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Mục Lục Trong Tài Liệu Word
 
 ## Giới thiệu
@@ -110,14 +104,3 @@ Mặc dù Visual Studio được khuyến khích sử dụng vì dễ phát tri�
 ### Tôi có thể tìm thêm thông tin về Aspose.Words ở đâu?
 
 Để biết thêm tài liệu chi tiết, hãy truy cập [Aspose.Words cho tài liệu API .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

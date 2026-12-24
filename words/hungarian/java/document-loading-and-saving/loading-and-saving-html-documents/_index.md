@@ -10,12 +10,6 @@ url: /hu/java/document-loading-and-saving/loading-and-saving-html-documents/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML betöltése és DOCX mentése az Aspose.Words for Java segítségével
 
 Ebben az útmutatóban megtudja, **hogyan töltsön be html** fájlokat egy `Document` objektumba, majd **hogyan mentse el a docx** fájlokat – mindezt a hatékony **Aspose.Words for Java** könyvtárral. Akár egyszerű kódrészleteket, akár teljes funkcionalitású weboldalakat konvertál, az alábbi lépések megbízható, termelésre kész megközelítést biztosítanak a HTML‑ról‑DOCX átalakításhoz.
@@ -124,11 +118,3 @@ Most már rendelkezik egy átfogó, vég‑től‑végig útmutatóval arról, *
 **Utolsó frissítés:** 2026-02-24  
 **Tesztelve a következővel:** Aspose.Words for Java 24.12 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

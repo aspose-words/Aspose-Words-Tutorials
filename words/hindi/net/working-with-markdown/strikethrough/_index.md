@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्ट्राइकथ्रू
 
 ## परिचय
@@ -85,14 +79,3 @@ builder.Writeln("This text will be StrikeThrough");
 
 ### क्या मैं .NET के लिए Aspose.Words का उपयोग करके अन्य पाठ स्वरूपण विकल्प लागू कर सकता हूँ?
 बिल्कुल! Aspose.Words for .NET बोल्ड, इटैलिक्स, अंडरलाइन और अधिक सहित पाठ स्वरूपण विकल्पों की एक विस्तृत श्रृंखला का समर्थन करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

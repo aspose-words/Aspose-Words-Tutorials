@@ -36,10 +36,6 @@ title: Cách khôi phục file docx bị hỏng và chuyển sang markdown
 url: /vi/python/document-conversion/how-to-recover-corrupted-docx-and-convert-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách khôi phục tệp docx bị hỏng và chuyển sang markdown
 
 Nếu bạn cần **khôi phục tệp docx bị hỏng**, hướng dẫn này sẽ cho bạn một cách đáng tin cậy để thực hiện với Aspose.Words cho Python. Ngoài ra, bạn sẽ học cách **chuyển docx sang markdown**, tạo PDF với các hình dạng nội tuyến, và tinh chỉnh ngoại hình của hình dạng đầu tiên.
@@ -180,8 +176,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách khôi phục tệp docx bị hỏng bằng Aspose.Words cho Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
 - [Cách chuyển DOCX sang PDF trong Python bằng Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 - [Cách lưu Word dưới dạng PDF và chuyển DOCX sang Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

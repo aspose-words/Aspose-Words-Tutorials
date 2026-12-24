@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 太字テキスト
 
 ## 導入
@@ -78,14 +72,3 @@ Aspose.Words は、フォント サイズ、下線、取り消し線など、幅
 
 ### Aspose.Words を使用するにはライセンスが必要ですか?
 Aspose.Wordsは無料トライアルまたは一時ライセンスでご利用いただけますが、すべての機能をご利用いただくには、ご購入ライセンスのご購入をお勧めします。 [買う](https://purchase.aspose.com/buy) 詳細についてはページをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

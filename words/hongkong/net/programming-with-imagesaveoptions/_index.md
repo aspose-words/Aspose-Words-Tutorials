@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Imagesaveoptions 進行文字處理
 
 Aspose.Words for .NET 教學課程中使用 ImageSaveOptions 進行文字處理的教學課程將協助您掌握 Word 文件中的進階影像處理功能。這些逐步教學將引導您使用影像儲存選項，包括壓縮、選擇影像格式、設定影像品質等。您將學習如何在生成或轉換文件時自訂圖像處理，從而精確控制 Word 文件中圖像的外觀和大小。
@@ -31,14 +25,3 @@ Aspose.Words for .NET 教學課程中使用 ImageSaveOptions 進行文字處理�
 | [從 Word 文件建立 PNG 網格 – 逐步指南](./create-png-grid-from-word-document-step-by-step-guide/) |本指南說明如何使用 Aspose.Words for .NET 將 Word 文件的內容匯出為 PNG 圖片網格，並自訂排列與尺寸。 |
 | [將 Word 轉換為 PNG 時設定解析度 – 完整指南](./how-to-set-resolution-when-converting-word-to-png-complete-g/) |本完整指南說明如何在將 Word 文件轉換為 PNG 時設定解析度，以控制圖像品質與大小。 |
 | [將 DOCX 轉換為 PNG – 完整步驟指南](./convert-docx-to-png-complete-step-by-step-guide/) |完整步驟說明如何將 DOCX 文件轉換為 PNG 圖像，涵蓋設定、品質與最佳化技巧。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec Txtloadoptions
 
 Les tutoriels Aspose.Words pour .NET vous présentent les différentes fonctionnalités et aspects du traitement de texte avec Aspose.Words, une puissante bibliothèque dédiée au traitement de documents Word. Le tutoriel « Traitement de texte avec TxtLoadOptions » vous explique comment charger et manipuler des fichiers texte dans Aspose.Words. Vous apprendrez à spécifier les options de chargement, à extraire du texte d'un fichier texte et à l'insérer dans un document Word, ainsi qu'à effectuer d'autres opérations de traitement de texte.
@@ -27,14 +21,3 @@ En utilisant Aspose.Words, vous pouvez automatiser efficacement le traitement de
 | [Détecter la numérotation avec des espaces](./detect-numbering-with-whitespaces/) | Découvrez comment utiliser Aspose.Words pour .NET pour détecter la numérotation avec des espaces dans les documents en texte brut et garantir que vos listes sont correctement reconnues. |
 | [Options de gestion des espaces](./handle-spaces-options/) | Apprenez à gérer les espaces de début et de fin dans les documents texte avec Aspose.Words pour .NET. Ce tutoriel vous guidera pour nettoyer la mise en forme du texte. |
 | [Direction du texte du document](./document-text-direction/) | Apprenez à définir l'orientation du texte d'un document dans Word avec Aspose.Words pour .NET grâce à ce guide étape par étape. Idéal pour les langues s'écrivant de droite à gauche. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

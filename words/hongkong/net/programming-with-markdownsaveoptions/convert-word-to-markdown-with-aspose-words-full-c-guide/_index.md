@@ -22,10 +22,6 @@ title: 使用 Aspose.Words 將 Word 轉換為 Markdown – 完整 C# 教程
 url: /zh-hant/net/programming-with-markdownsaveoptions/convert-word-to-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 Word 為 Markdown – 完整 C# 教程
 
 有沒有曾經需要 **convert word to markdown**，卻不確定如何保留圖片？在本教學中，我們將一步步示範完整的 C# 解決方案，讓你在 **export word as markdown** 的同時 **extract images from word**。  
@@ -264,8 +260,3 @@ class Program
 
 1. **Missing Images** – 若文件引用的圖片已被刪除，callback 不會被觸發，產生的 markdown 會出現破碎連結。可在寫入前檢查 `args.Stream.Length` 以避免此情況。  
 2. **File Name Length**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#에서 Word를 PDF로 변환하는 방법 – 단계별 가이드
 url: /ko/net/basic-conversions/how-to-create-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Word에서 PDF 만들기 – 단계별 가이드
 
 복잡한 COM 인터옵 없이 Word 파일에서 **PDF를 만드는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 .NET 프로젝트에서 우리는 아카이빙, 이메일 전송, 또는 규정 준수를 위해 **Word를 PDF로 변환**해야 하는데, 올바른 방법으로 하면 나중에 디버깅에 드는 시간을 크게 절약할 수 있습니다.  
@@ -231,8 +227,3 @@ namespace WordToPdfDemo
 이제 **docx를 PDF로 저장**할 수 있게 되었으니, 워터마크, 암호화, 장기 보관을 위한 PDF/A 준수 등 추가 기능을 실험해 보세요. 동일한 라이브러리를 사용하면 **Word를 PDF로 내보내기**를 다양한 형태로 활용할 수 있으니 가능성은 무한합니다.
 
 질문이나 까다로운 사례가 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

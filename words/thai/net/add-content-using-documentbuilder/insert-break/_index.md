@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกตัวแบ่งในเอกสาร Word
 
 ## การแนะนำ
@@ -136,14 +130,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
 
 ### ฉันสามารถใช้ Aspose.Words เพื่อทำงานเอกสารที่ซับซ้อนโดยอัตโนมัติได้หรือไม่
 แน่นอน! Aspose.Words ได้รับการออกแบบมาเพื่อจัดการกับงานการจัดการเอกสารอัตโนมัติที่ซับซ้อน ทำให้เป็นเครื่องมืออันทรงพลังสำหรับนักพัฒนา
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

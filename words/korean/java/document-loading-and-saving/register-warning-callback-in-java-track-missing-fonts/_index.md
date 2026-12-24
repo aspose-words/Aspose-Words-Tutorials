@@ -52,10 +52,6 @@ title: Java에서 경고 콜백 등록 – 누락된 글꼴 추적
 url: /ko/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 경고 콜백 등록 – 누락된 폰트 추적
 
 Aspose.Words for Java로 Word 문서를 로드할 때 **누락된 폰트를 추적**하는 방법이 궁금하셨나요? 조용히 폰트가 대체되는 것을 보고 “레이아웃이 어떻게 변했지?”라고 생각한 적이 있을 겁니다. 좋은 소식은 추측할 필요가 없다는 것입니다. **경고 콜백을 등록**하면 문서를 읽는 순간마다 모든 폰트 대체 이벤트를 포착할 수 있으며, **문서 로딩을 맞춤화**하여 파이프라인에 맞출 수도 있습니다.
@@ -249,8 +245,3 @@ Document saved successfully.
 - [Word 문서에서 경고 콜백](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Aspose.Words Java에서 테마 색상 및 폰트 맞춤화: 종합 가이드](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Aspose.Words Java를 사용한 Word 문서 변경 추적: 문서 개정에 대한 완전 가이드](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

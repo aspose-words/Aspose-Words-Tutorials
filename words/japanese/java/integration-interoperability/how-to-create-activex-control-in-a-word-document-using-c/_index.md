@@ -58,10 +58,6 @@ title: C# を使用して Word 文書に ActiveX コントロールを作成す�
 url: /ja/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して Word 文書に ActiveX コントロールを作成する方法
 
 Microsoft Word ファイル内に **ActiveX コントロールを作成** する必要がある場合、このガイドで手順を正確に示します。**Word にボタンを追加** し、ボタンのサイズを設定し、コントロールをクリック可能にする方法を、短く自己完結型の C# プログラムで確認できます。
@@ -256,8 +252,3 @@ for (int i = 0; i < 3; i++)
 - [Create Word Document with Floating Image in .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

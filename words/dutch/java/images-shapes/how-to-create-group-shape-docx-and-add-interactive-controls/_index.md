@@ -33,10 +33,6 @@ title: Hoe een groepsvorm in docx te maken en interactieve besturingselementen t
 url: /nl/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een groepsvorm docx en voeg je interactieve besturingselementen toe in C#
 
 Als je programmatically **group shape docx** bestanden moet maken, laat deze gids je precies zien hoe. Je ziet ook hoe je **ActiveX command button** besturingselementen kunt **invoegen** en **Markdown in een Word‑document kunt laden** zonder onderstrepingsopmaak te verliezen. Aan het einde van de tutorial heb je een volledig functioneel `.docx` dat vector‑graphics, interactieve UI‑elementen en markdown‑gebaseerde inhoud combineert.
@@ -297,8 +293,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Groepsvorm maken in Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Markdown maken vanuit Word – Complete C#‑gids](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

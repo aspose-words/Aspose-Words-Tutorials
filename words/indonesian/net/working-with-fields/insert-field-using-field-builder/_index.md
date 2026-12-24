@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Bidang Menggunakan Pembuat Bidang
 
 ## Perkenalan
@@ -125,14 +119,3 @@ Anda dapat memperbarui bidang menggunakan `Update` metode, seperti yang ditunjuk
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Words?
 Untuk pertanyaan atau dukungan apa pun, kunjungi forum dukungan Aspose.Words [Di Sini](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

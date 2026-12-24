@@ -51,10 +51,6 @@ title: 如何在 C# 中使用 AI 文档摘要器
 url: /zh/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 ai document summarizer
 
 如果您需要用于 .docx 文件的 **ai document summarizer**，本指南将向您展示如何使用 C# 从 Word 创建摘要。您将看到一个完整、可运行的示例，支持 OpenAI 或 Google，几分钟内即可获得 **ai powered summarization** 解决方案。
@@ -320,8 +316,3 @@ class Program
 
 - [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [在 Aspose.Words for .NET 中创建并设置 Word 文档样式](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

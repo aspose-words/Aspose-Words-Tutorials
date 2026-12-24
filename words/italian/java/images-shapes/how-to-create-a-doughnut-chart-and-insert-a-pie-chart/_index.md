@@ -34,10 +34,6 @@ title: Come creare un grafico a ciambella e inserire un grafico a torta
 url: /it/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un grafico a ciambella e inserire un grafico a torta
 
 Se hai bisogno di **creare doughnut chart** in Java, questo tutorial ti guida passo passo. Mostreremo anche come **inserire pie chart** usando la stessa API builder, così potrai passare facilmente tra i diversi stili visivi. Alla fine della guida avrai un programma completo e eseguibile che produce entrambi i tipi di grafico e dimostra le personalizzazioni più comuni.
@@ -193,8 +189,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come creare doughnut chart in un documento Word con Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Salva documento Word dopo aver modificato doughnut chart in Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Inserire Pie Chart in Java – Esplodere, Ruotare e Evidenziare le Sezioni](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /ja/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java を使用して縦棒グラフを作成する方法
 
 このチュートリアルでは、Aspose.Words for Java を使用して Word 文書内に **縦棒グラフ** を直接作成します。さまざまなグラフタイプの作成、複数シリーズの追加、グラフデータラベルの書式設定、軸タイプの変更、さらにはクリーンな外観が必要なときに軸を非表示にする方法まで順を追って解説します。最後まで読めば、ドキュメントにリッチなグラフを埋め込むための堅牢で本番環境向けのアプローチが身につきます。
@@ -177,11 +171,3 @@ Aspose.Words for Java を使用した **縦棒グラフ** の作成方法を網�
 **Last Updated:** 2025-12-13  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

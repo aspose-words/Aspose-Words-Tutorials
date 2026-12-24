@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除和优化Word文档中的内容
-
 
 ## Word 文档内容删除与精炼简介
 
@@ -150,14 +143,3 @@ pip install aspose-words
 ### 在哪里可以访问 Aspose.Words for Python 文档？
 
 您可以在以下位置找到详细的文档和 API 参考 [Aspose.Words for Python文档](https://reference。aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

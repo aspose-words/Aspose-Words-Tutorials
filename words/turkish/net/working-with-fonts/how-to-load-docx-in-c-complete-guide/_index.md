@@ -24,10 +24,6 @@ title: C#'de DOCX Nasıl Yüklenir – Tam Kılavuz
 url: /tr/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'da DOCX Yükleme – Tam Kılavuz
 
 Bir .NET uygulamasında eksik yazı tipleri yüzünden saçınızı yolmadan **docx** dosyalarını nasıl yükleyeceğinizi hiç merak ettiniz mi? Yalnız değilsiniz. Birçok gerçek dünya projesinde, sunucuda kurulu olmayan bir avuç özel yazı tipiyle gelen bir Word belgesi, her şeyi bozar veya berbat görünür.
@@ -239,8 +235,3 @@ Deney yapmaktan, bulgularınızı paylaşmaktan veya yorumlarda sorular sormakta
 ---
 
 ![Diagram showing how to load docx with custom font settings](/images/how-to-load-docx.png "docx yükleme örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

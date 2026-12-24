@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biçimlendirilmiş Tablo
 
 ## giriiş
@@ -183,14 +177,3 @@ Destek alabilirsiniz [Aspose topluluk forumları](https://forum.aspose.com/c/wor
 
 ### Aspose.Words for .NET ile başka türde belgeler oluşturabilir miyim?
 Evet, Aspose.Words for .NET, PDF, HTML ve TXT dahil olmak üzere çeşitli belge biçimlerini destekler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

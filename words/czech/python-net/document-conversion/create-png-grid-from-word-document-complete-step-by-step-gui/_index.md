@@ -30,10 +30,6 @@ title: Vytvořte PNG mřížku z dokumentu Word – kompletní průvodce krok za
 url: /cs/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG mřížky z dokumentu Word – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit PNG mřížku** z vícestránkového souboru Word bez ručního pořizování snímků obrazovky? Nejste v tom sami. V mnoha projektech reportování nebo archivace potřebujeme převést DOCX na jediný obrázek, který zobrazuje několik stránek vedle sebe — představte si rychlý náhled, který můžete poslat klientovi e-mailem. Dobrou zprávou je, že Aspose.Words pro Python to dělá hračkou.
@@ -244,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

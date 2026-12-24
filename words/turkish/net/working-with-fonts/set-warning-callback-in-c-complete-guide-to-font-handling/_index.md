@@ -23,12 +23,6 @@ title: C#'ta uyarı geri çağrısını ayarla – Yazı Tipi İşleme İçin Ta
 url: /tr/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Uyarı Geri Çağrısını Ayarlama – Yazı Tipi İşleme İçin Tam Kılavuz
 
 Bir Word belgesi yüklerken **set warning callback**'i ayarlamanız gerektiğinde ve aynı anda *configure default font*'u nasıl yapacağınızı merak ettiğiniz oldu mu? Yalnız değilsiniz. Otomatik rapor oluşturucular veya belge dönüştürme hatları gibi birçok gerçek‑dünya projesinde eksik yazı tipleri sessizce düzeni bozabilir ve bu sorunları yakalamanın tek yolu, bir uyarı geri çağrısı aracılığıyla **monitor font changes** yapmaktır.
@@ -241,8 +235,3 @@ Bir sonraki seviyeye hazır mısınız? Bu yaklaşımı şu şeylerle birleştir
 - **Parallel document processing** her iş parçacığının kendi `LoadOptions`'ını alarak çapraz iletişimi önleyen.  
 
 Denemekten çekinmeyin, kodu kendi mimarinize uyarlayın ve keşiflerinizi yorumlarda paylaşın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

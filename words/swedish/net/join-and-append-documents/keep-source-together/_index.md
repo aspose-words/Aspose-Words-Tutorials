@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Håll ihop bordet
 
 ## Introduktion
@@ -139,14 +133,3 @@ Ja! Aspose.Words för .NET stöder många format som DOC, DOCX, PDF och andra. S
 ### Är Aspose.Words för .NET ett gratis bibliotek?
 
 Aspose.Words för .NET erbjuder en gratis provperiod, men för fullständig åtkomst till alla funktioner måste du köpa en licens. Du kan utforska licensalternativ på [Aspose köpsida](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

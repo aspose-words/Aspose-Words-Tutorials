@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optionen für Leerzeichen behandeln
 
 ## Einführung
@@ -120,14 +114,3 @@ Aspose.Words konzentriert sich hauptsächlich auf führende und nachfolgende Lee
 
 ### Wo finde ich weitere Informationen zu Aspose.Words für .NET?  
 Besuchen Sie die [Aspose.Words-Dokumentation](https://reference.aspose.com/words/net/) für ausführlichere Informationen und Ressourcen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

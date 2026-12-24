@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مستند Word - البحث عن نص واستبداله
 
 يشرح هذا البرنامج التعليمي كيفية استخدام ميزات "البحث عن النص واستبداله" لإجراء تعديلات سريعة وفعّالة في مستندات Word. ستتعلم كيفية البحث عن كلمات أو عبارات أو أنماط محددة واستبدالها بمحتوى جديد. باستخدام هذه التقنيات، يمكنك أتمتة مهام تحرير النصوص، وتوفير الوقت، وتحسين كفاءة سير عمل معالجة المستندات.
@@ -38,13 +32,3 @@ Aspose.Words لـ .NET مكتبة فعّالة تُقدّم مجموعة واس�
 | [كيفية استبدال العناصر النائبة في ملفات docx باستخدام Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | تعلم كيفية استبدال العناصر النائبة في ملفات DOCX باستخدام Aspose.Words من خلال دليل شامل خطوة بخطوة. |
 | [كيفية دمج البريد في مستند باستخدام Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | تعلم كيفية دمج البريد في مستندات Word باستخدام Aspose.Words لـ .NET خطوة بخطوة. |
 | [كيفية إنشاء قالب مستند وتعبئته بالبيانات في C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | تعلم إنشاء قالب مستند Word وتعبئته بالبيانات باستخدام Aspose.Words لـ .NET في C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

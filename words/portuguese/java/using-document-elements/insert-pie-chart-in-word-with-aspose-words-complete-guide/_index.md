@@ -49,10 +49,6 @@ title: Inserir Gráfico de Pizza no Word com Aspose.Words – Guia Completo
 url: /pt/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir Gráfico de Pizza no Word com Aspose.Words – Guia Completo
 
 Já precisou **inserir gráfico de pizza** em um relatório Word, mas não sabia por onde começar? Você não está sozinho. Em muitos aplicativos empresariais, o impacto visual de um gráfico de pizza torna os dados instantaneamente digeríveis, e o Aspose.Words torna isso possível com apenas algumas linhas de código.
@@ -228,8 +224,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Inserir Gráfico de Colunas no Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Inserir Gráfico de Área em Documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Criar Gráfico de Dispersão no Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Come aggiungere linee di collegamento al grafico a torta in Java con l'AP
 url: /it/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere linee guida a un grafico a torta in Java con l'API Chart
 
 Se hai bisogno di **aggiungere linee guida a un grafico a torta** in Java, questa guida ti accompagna passo passo nel processo completo. Vedrai come inserire un grafico a torta, far esplodere una fetta per enfatizzarla, cambiarne il colore e, infine, abilitare le linee guida che etichettano il segmento esploso.
@@ -215,8 +211,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aggiungere valori data/ora all'asse di un grafico](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

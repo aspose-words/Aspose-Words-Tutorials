@@ -23,10 +23,6 @@ title: Cách bắt cảnh báo – Phát hiện phông chữ thiếu trong Aspos
 url: /vi/java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Ghi Nhận Cảnh Báo – Phát Hiện Phông Chữ Thiếu Trong Aspose.Words
 
 Bạn có bao giờ tự hỏi **cách ghi nhận cảnh báo** khi một tài liệu Word được tải và một số phông chữ không có trên máy tính không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, phông chữ thiếu gây ra sự thay đổi bố cục im lặng, và cách duy nhất để biết điều gì đã xảy ra là lắng nghe luồng cảnh báo mà Aspose.Words phát ra.  
@@ -205,8 +201,3 @@ Bạn đã biết **cách ghi nhận cảnh báo** trong Aspose.Words cho Java, 
 Sẵn sàng cho bước tiếp theo? Hãy thử mở rộng mẫu này để **phát hiện hình ảnh thiếu**, **theo dõi các tính năng không được hỗ trợ**, hoặc thậm chí **tự động nhúng phông chữ thiếu** vào tệp đầu ra. Cách tiếp cận ghi nhận cảnh báo tương tự hoạt động cho nhiều kịch bản xử lý tài liệu khác, làm cho mã của bạn mạnh mẽ và chuẩn bị cho tương lai.  
 
 Chúc lập trình vui vẻ, và mong các tài liệu của bạn luôn hiển thị một cách tuyệt đẹp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Vytvořte dokument Word s ovládacím prvkem prostého textu v C# pomocí
 url: /cs/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu s ovládacím prvkem prostého textu v C# pomocí Aspose.Words
 
 Pokud potřebujete **vytvořit Word dokument** obsahující interaktivní pole, tento průvodce vám ukáže, jak **vložit ovládací prvek prostého textu** (Structured Document Tag, nebo SDT) pomocí knihovny Aspose.Words. Na konci tutoriálu budete mít plně funkční soubor `.docx` s pojmenovaným ovládacím prvkem prostého textu připraveným pro zadání uživatelem.
@@ -267,8 +263,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit prázdný Word dokument a vložit ovládací prvek prostého textu pomocí Aspose.Words pro .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [Jak vložit ovládací prvek prostého textu do Word dokumentu pomocí Aspose.Words API pro .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [Jak přidat ovládací prvek a vytvořit Word dokument s Aspose – kompletní](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

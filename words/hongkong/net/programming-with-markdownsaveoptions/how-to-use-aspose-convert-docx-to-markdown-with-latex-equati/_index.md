@@ -22,10 +22,6 @@ title: 如何使用 Aspose – 將 DOCX 轉換為含 LaTeX 方程式的 Markdown
 url: /zh-hant/net/programming-with-markdownsaveoptions/how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 aspose – 將 DOCX 轉換為帶 LaTeX 方程式的 Markdown
 
 有沒有想過 **如何使用 aspose** 把 Word 檔案轉成乾淨的 Markdown？也許你正盯著一個充滿方程式的 .docx，而唯一的匯出選項卻是刺眼的 PNG。這是常見的卡關，尤其是當你需要將輸出納入版本控制或靜態網站產生器時。
@@ -227,8 +223,3 @@ class Program
 祝開發順利，願你的 Markdown 永遠渲染得美觀！  
 
 ![如何使用 aspose 將 docx 轉換為 markdown](/images/aspose-markdown-conversion.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

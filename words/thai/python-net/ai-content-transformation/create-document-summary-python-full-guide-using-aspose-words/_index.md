@@ -50,10 +50,6 @@ title: สร้างสรุปเอกสารด้วย Python – ค�
 url: /th/python/ai-content-transformation/create-document-summary-python-full-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างสรุปเอกสารด้วย Python – คู่มือเต็มโดยใช้ Aspose.Words AI
 
 เคยสงสัยไหมว่า **สร้างสรุปเอกสาร python**‑style อย่างไรโดยไม่ต้องอ่านหน้า‑หน้าเอง? คุณไม่ได้เป็นคนเดียว เมื่อคุณมีรายงานขนาดใหญ่ การทบทวนประจำปี หรือบันทึกกฎหมาย สิ่งสุดท้ายที่คุณต้องการคือการอ่านบรรทัดต่อบรรทัดเพื่อหาจุดสำคัญ โชคดีที่ Aspose.Words for Python ร่วมกับโมเดล Claude ของ Anthropic ทำให้เรื่องนี้ง่ายเหมือนเค้ก
@@ -303,7 +299,6 @@ aw.License().set_license("Aspose.Words.lic")
 
 ขั้นตอนต่อไปที่คุณอาจสนใจ
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -311,8 +306,3 @@ aw.License().set_license("Aspose.Words.lic")
 - [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
 - [Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: 在 Python 中修復損壞的 DOCX 檔案 – 完整指南
 url: /zh-hant/python/document-operations/recover-corrupted-docx-files-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中修復損壞的 DOCX 檔案 – 完整指南
 
 需要 **修復損壞的 DOCX** 檔案而不拋出例外嗎？你並不孤單——許多開發者在 Word 文件於傳輸或編輯過程中損毀時都會卡住。幸好，Aspose.Words for Python 提供內建的修復模式，讓你可以 **開啟損壞的 DOCX** 並繼續操作內容。在本步驟說明中，我們將逐行示範 **使用修復模式載入 docx** 的完整程式碼，說明每個設定的意義，並示範如何驗證文件是否成功載入。
@@ -288,8 +284,3 @@ A: 當然可以。修復完成後，呼叫 `doc.save("output.pdf")` 即可。Asp
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

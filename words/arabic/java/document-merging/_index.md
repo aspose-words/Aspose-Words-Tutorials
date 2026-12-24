@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج المستندات
-
 
 يُعد دمج المستندات جانبًا أساسيًا في معالجة النصوص والمستندات، إذ يتيح للمستخدمين دمج مستندات متعددة في ملف واحد موحد. تُعد Aspose.Words لجافا مكتبة قوية ومتعددة الاستخدامات تُسهّل دمج المستندات بسلاسة في تطبيقات جافا. في هذه المقالة، سنتعمق في أساسيات دمج المستندات ونستكشف كيف تُبسّط Aspose.Words العملية لمطوري جافا.
 
@@ -42,13 +35,3 @@
 تعلّم كيفية مقارنة المستندات لمعرفة الاختلافات باستخدام Aspose.Words في جافا. يضمن دليلنا المفصل إدارة دقيقة للمستندات.
 ### [دمج المستندات باستخدام DocumentBuilder](./merging-documents-documentbuilder/)
 تعلّم كيفية التعامل مع مستندات Word باستخدام Aspose.Words لجافا. أنشئ، حرّر، ادمج، وحوّل المستندات برمجيًا باستخدام جافا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

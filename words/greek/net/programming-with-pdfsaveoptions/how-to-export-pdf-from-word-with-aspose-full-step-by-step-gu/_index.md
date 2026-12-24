@@ -32,10 +32,6 @@ title: Πώς να εξάγετε PDF από το Word με το Aspose – Πλ
 url: /el/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε PDF από Word με Aspose – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε PDF** από ένα αρχείο Word χωρίς να χάσετε τη διάταξη ή τις αιωρούμενες εικόνες; Δεν είστε ο μόνος. Σε πολλά έργα—σκεφτείτε αυτοματοποιημένες αναφορές, δημιουργία τιμολογίων ή περιεχόμενο e‑learning—η λήψη ενός αξιόπιστου PDF από ένα .docx αποτελεί καθημερινό πρόβλημα.  
@@ -196,15 +192,9 @@ foreach (string file in Directory.GetFiles(sourceFolder, "*.docx"))
 
 ![how to export pdf using Aspose.Words – inline figure tags for shapes](/images/how-to-export-pdf-aspose.png)
 
-
 ## What Should You Learn Next?
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

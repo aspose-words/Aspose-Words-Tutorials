@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szótípusok felülvizsgálatának beszerzése
 
 ## Bevezetés
@@ -109,14 +103,3 @@ Részletes dokumentáció elérhető a [Aspose weboldal](https://reference.aspos
 ### Használhatom az Aspose.Words for .NET-et nem kereskedelmi projektben?
 
 Igen, az Aspose.Words for .NET használható mind kereskedelmi, mind nem kereskedelmi projektekben, de mindenképpen ellenőrizd a licencfeltételeket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

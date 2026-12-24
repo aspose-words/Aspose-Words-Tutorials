@@ -23,10 +23,6 @@ title: Aspose Nasıl Kullanılır – DOCX'i LaTeX Denklemleriyle Markdown'a Dö
 url: /tr/net/programming-with-markdownsaveoptions/how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose nasıl kullanılır – DOCX'i LaTeX Denklemleriyle Markdown'a Dönüştürme
 
 Hiç **aspose nasıl kullanılır** diye merak ettiniz mi bir Word dosyasını temiz Markdown'a dönüştürmek için? Belki denklemlerle dolu bir .docx'e bakıyorsunuz ve gördüğünüz tek dışa aktarma seçeneği çirkin bir PNG. Bu, özellikle çıktının sürüm‑kontrolünde tutulması ya da bir static‑site generator'ına beslenmesi gerektiğinde yaygın bir sorun.
@@ -210,8 +206,3 @@ Diğer dönüşümlerle ilgili merakınız varsa, aynı kütüphane ile **docx'i
 Kodlamaktan keyif alın ve Markdown'ınız her zaman güzel render olsun!  
 
 ![aspose kullanarak docx'i markdown'a dönüştürme](/images/aspose-markdown-conversion.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

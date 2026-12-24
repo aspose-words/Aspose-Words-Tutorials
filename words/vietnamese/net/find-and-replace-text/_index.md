@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tài liệu Word - Tìm và thay thế văn bản
 
 Hướng dẫn Tìm và Thay Thế Văn Bản giải thích cách sử dụng các tính năng Tìm và Thay Thế Văn Bản để thực hiện các chỉnh sửa nhanh chóng và hiệu quả trong tài liệu Word của bạn. Bạn sẽ học cách tìm kiếm các từ, cụm từ hoặc mẫu cụ thể và thay thế chúng bằng nội dung mới. Với các kỹ thuật này, bạn có thể tự động hóa các tác vụ chỉnh sửa văn bản, tiết kiệm thời gian và cải thiện hiệu quả quy trình xử lý tài liệu của mình.
@@ -38,13 +32,3 @@ Cho dù bạn cần thay thế các từ cụ thể, cập nhật mẫu văn b�
 | [Cách tạo mẫu tài liệu và điền dữ liệu vào bằng C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Hướng dẫn tạo mẫu tài liệu và tự động điền dữ liệu bằng C# với Aspose.Words cho .NET. |
 | [Cách thay thế các placeholder trong tệp docx bằng Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Hướng dẫn chi tiết cách thay thế các placeholder trong tệp DOCX bằng Aspose.Words cho .NET. |
 | [Cách mail merge tài liệu với Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Hướng dẫn cách sử dụng tính năng mail merge trong Aspose.Words để tạo tài liệu Word tự động từ dữ liệu. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

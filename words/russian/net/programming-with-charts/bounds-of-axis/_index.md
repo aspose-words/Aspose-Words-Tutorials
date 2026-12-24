@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Границы оси на диаграмме
 
 ## Введение
@@ -130,14 +124,3 @@ Aspose.Words для .NET — это библиотека, которая поз�
 
 ### Как я могу получить поддержку по Aspose.Words?
 Вы можете посетить [форум поддержки](https://forum.aspose.com/c/words/8) за помощь.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

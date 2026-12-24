@@ -24,10 +24,6 @@ title: Tạo hình chữ nhật và cách thêm bóng trong C#
 url: /vi/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình chữ nhật và cách thêm bóng trong C#
 
 Bạn đã bao giờ cần **create rectangle shape** trong một tài liệu Word nhưng không chắc cách thêm một bóng đổ nhẹ nhàng? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo hoặc thương hiệu, một hình chữ nhật đơn giản với bóng mềm, bán trong suốt có thể làm cho bố cục trông tinh tế mà không tốn nhiều công sức.
@@ -162,8 +158,3 @@ Tất cả những điều này được thực hiện chỉ với một vài d�
 Bạn có thể tự do điều chỉnh bán kính mờ, màu sắc hoặc độ trong suốt cho đến khi bóng trông phù hợp với ngôn ngữ thiết kế của bạn. API rất linh hoạt, và các thay đổi sẽ hiển thị ngay khi bạn chạy lại ứng dụng console.
 
 Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn có chiều sâu thêm vào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Iterar advertencias del documento: Detectar fuentes faltantes en Java'
 url: /es/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterar advertencias del documento – Detectar fuentes faltantes en Java
 
 ¿Alguna vez necesitaste **iterar advertencias del documento** al abrir un archivo Word y te preguntaste qué fuentes faltan? No eres el único. Las fuentes faltantes pueden arruinar el aspecto de un informe, y sin una forma de detectarlas podrías distribuir un documento que no se parece en nada al original.  
@@ -150,8 +146,3 @@ Acabas de aprender cómo **iterar advertencias del documento** en Aspose.Words p
 A continuación, podrías explorar cómo **cargar documento Word** con fuentes personalizadas (p. ej., añadiendo una carpeta de fuentes corporativas) o cómo incrustar fuentes faltantes directamente en el archivo para preservar el diseño en diferentes máquinas. Ambos temas se basan naturalmente en lo que cubrimos aquí.
 
 ¡Feliz codificación, y que tus PDFs siempre se vean exactamente como lo deseas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

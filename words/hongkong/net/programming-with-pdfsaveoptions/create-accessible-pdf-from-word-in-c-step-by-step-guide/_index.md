@@ -22,10 +22,6 @@ title: 使用 C# 從 Word 建立可存取的 PDF – 逐步指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從 Word 建立可存取的 PDF – 完整指南
 
 需要 **create accessible pdf** 從 Word 檔案嗎？在本教學中，我們將示範如何使用 Aspose.Words **convert Word to pdf**，同時符合嚴格的 PDF/UA‑1 可存取性標準。無論您是在建置以合規為導向的入口網站，或只是希望所有使用者都能閱讀您的文件，以下步驟可讓您在幾行 C# 程式碼內，將 .docx 轉換為完整標記的 PDF。
@@ -198,8 +194,3 @@ pdfSaveOptions.FontEmbeddingMode = FontEmbeddingMode.EmbedAll;
 如果您覺得本指南有幫助，請分享、留下您的技巧評論，或探索其他 Aspose.Words 教學，例如 **saving Word as PDF**、**PDF/UA validation** 與 **document automation**。祝程式開發愉快，並享受打造真正可存取文件的過程！  
 
 ![建立可存取的 pdf 範例](image-placeholder.png "建立可存取的 pdf 範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

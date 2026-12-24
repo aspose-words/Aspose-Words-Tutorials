@@ -31,10 +31,6 @@ title: 以程式方式建立 Word 文件 – 新增內容控制項與佔位符
 url: /zh-hant/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式方式建立 Word 文件 – 新增內容控制項與佔位文字
 
 如果您需要 **create word document programmatically**，本教學會提供一個完整、可直接執行的解決方案。您將會看到如何 **add content control to word**、為它設定有意義的標題，並 **set placeholder text word**，讓最終使用者之後可以填入資料。
@@ -230,8 +226,3 @@ class Program
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

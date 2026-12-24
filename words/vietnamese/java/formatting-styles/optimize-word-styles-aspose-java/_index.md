@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa các kiểu từ với Aspose.Words Java: Xóa các kiểu không sử dụng và trùng lặp
 
 ## Giới thiệu
@@ -176,13 +169,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 - **Dùng thử miễn phí**: [Nhận giấy phép miễn phí](https://releases.aspose.com/words/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

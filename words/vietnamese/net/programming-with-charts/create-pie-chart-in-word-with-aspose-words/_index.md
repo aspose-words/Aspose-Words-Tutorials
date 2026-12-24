@@ -60,10 +60,6 @@ title: Tạo biểu đồ tròn trong Word bằng Aspose.Words
 url: /vi/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ tròn trong Word bằng Aspose.Words
 
 Nếu bạn cần **tạo biểu đồ tròn trong Word**, hướng dẫn này sẽ chỉ cho bạn các bước chính xác để tạo một biểu đồ chuyên nghiệp trực tiếp từ C#. Bạn cũng sẽ học cách **thêm đường dẫn dẫn (leader lines) vào biểu đồ**, giúp cải thiện khả năng đọc nhãn, và xem cách nhúng biểu đồ vào tài liệu Word.
@@ -259,17 +255,10 @@ Từ đây bạn có thể khám phá:
 
 * Thêm tiêu đề và
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn làm việc đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to create pie chart in a Word document with Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Create pie chart Word document with Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [How to add a pie chart to a Word document using Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

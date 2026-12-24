@@ -22,10 +22,6 @@ title: Maak een leeg woord met schaduw in Java – Volledige gids
 url: /nl/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word‑document met schaduw in Java – Volledige gids
 
 Heb je ooit **een leeg Word‑bestand** moeten aanmaken vanuit code en het er een beetje stijlvoller uit laten zien? Je bent niet de enige. In veel rapportage‑ of sjabloongeneratie‑projecten is het eerste wat je doet een leeg Word‑document maken, en daarna een vorm met een schaduw toevoegen om het een gepolijste uitstraling te geven.  
@@ -182,8 +178,3 @@ We begonnen met **create blank word** via `new Document()`, voegden een rechthoe
 - **Ontdek andere opmaakopties** zoals lijnstijl, vulkleur, of gradientvullingen—Aspose.Words biedt een rijke API voor al deze mogelijkheden.
 
 Voel je vrij om de blur‑radius, offsets of kleuren aan te passen totdat de schaduw precies goed voelt voor de ontwerp‑taal van je document. Veel programmeerplezier, en moge je gegenereerde Word‑bestanden altijd net wat gepolijster zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

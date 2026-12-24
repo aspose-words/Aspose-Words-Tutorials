@@ -28,10 +28,6 @@ title: Java에서 docx를 PDF로 변환하기 – 완전한 단계별 가이드
 url: /ko/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 docx를 pdf로 변환 – 완전 단계별 가이드
 
 비싼 서드파티 서비스를 이용하지 않고 **docx를 pdf로 변환**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 실시간으로 **워드를 pdf로 저장**해야 합니다—자동 보고서 생성기, 청구서 엔진, 혹은 간단한 문서 뷰어 등을 생각해 보세요. 이 튜토리얼에서는 변환뿐 아니라 떠 있는 도형들의 레이아웃을 유지하는 깔끔하고 간결한 방법을 단계별로 안내합니다.
@@ -207,8 +203,3 @@ public class DocxToPdfConverter {
 - [Word에서 LaTeX 내보내기: DOCX를 Markdown으로 변환하고 PDF로 저장](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [aspose word to pdf – Java에서 DOCX를 PDF로 변환](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Aspose.Words for Java를 사용해 Word를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

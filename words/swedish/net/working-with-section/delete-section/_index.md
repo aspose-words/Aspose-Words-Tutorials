@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort avsnitt
 
 ## Introduktion
@@ -55,7 +49,6 @@ När sektionen är identifierad är det dags att ta bort den.
 doc.FirstSection.Remove();
 ```
 
-
 ## Slutsats
 
 Att manipulera Word-dokument programmatiskt kan spara dig massor av tid och ansträngning. Med Aspose.Words för .NET blir uppgifter som att ta bort avsnitt en barnlek. Kom ihåg att utforska den omfattande [dokumentation](https://reference.aspose.com/words/net/) för att låsa upp ännu fler kraftfulla funktioner. Lycka till med kodningen!
@@ -76,14 +69,3 @@ Absolut! Aspose.Words stöder en mängd olika format, inklusive DOCX, PDF, HTML 
 
 ### Var kan jag få hjälp om jag stöter på problem?
 Du kan få stöd från Aspose-communityn [här](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

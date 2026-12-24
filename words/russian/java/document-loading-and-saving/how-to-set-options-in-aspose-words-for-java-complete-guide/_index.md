@@ -56,10 +56,6 @@ title: Как установить параметры в Aspose.Words для Jav
 url: /ru/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить параметры в Aspose.Words for Java – полное руководство
 
 Если вам нужно **как установить параметры** для загрузки устаревшего файла Word в Java, этот учебник покажет точные шаги. Вы узнаете, как изменить кодировку документа, настроить source encoding java и, наконец, **сохранить как docx** в современном формате файла.
@@ -237,8 +233,3 @@ Document protectedDoc = new Document("protected.docx", loadOptions);
 
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

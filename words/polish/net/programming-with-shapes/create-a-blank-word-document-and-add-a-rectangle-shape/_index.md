@@ -53,10 +53,6 @@ title: Utwórz pusty dokument Word i dodaj kształt prostokąta
 url: /pl/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument Word i dodaj kształt prostokąta
 
 Jeśli potrzebujesz tworzenia **pustego dokumentu Word**, który dodatkowo zawiera kształt, którego nie chcesz, aby pojawił się w układzie, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Words dla .NET. Zobaczysz kompletny, działający przykład, który tworzy nowy dokument, dodaje kształt prostokąta, ukrywa ten kształt i zapisuje plik — bez dodatkowych narzędzi.
@@ -226,9 +222,3 @@ Ukryty kształt dodaje taki sam ładunek XML jak widoczny, więc zwiększenie ro
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

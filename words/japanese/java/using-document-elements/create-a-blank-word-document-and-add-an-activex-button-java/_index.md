@@ -30,10 +30,6 @@ title: 空白のWord文書を作成し、ActiveXボタンを追加する（Java�
 url: /ja/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空白のWord文書を作成し、ActiveXボタンを追加する (Java)
 
 プログラムで **空白のWord文書を作成** する必要がある場合、このガイドではJavaとAspose.Wordsを使用してその方法を示します。また、**ActiveXボタンを追加**、**ボタンのキャプションを設定**、**ボタンのサイズを設定** する方法も学び、コントロールが期待通りに表示されるようにします。
@@ -191,8 +187,3 @@ public class ActiveXButtonDemo {
 - [Word文書作成 Java – 影付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java の DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java を使用して文書に透かしを追加する](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

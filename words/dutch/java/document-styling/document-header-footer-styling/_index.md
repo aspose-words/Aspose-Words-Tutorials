@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijl van documentkoptekst en -voettekst
 
 Wilt u uw vaardigheden in documentopmaak met Java verbeteren? In deze uitgebreide handleiding leiden we u door het proces van het stylen van documentkopteksten en -voetteksten met Aspose.Words voor Java. Of u nu een ervaren ontwikkelaar bent of net begint, onze stapsgewijze instructies en broncodevoorbeelden helpen u dit cruciale aspect van documentverwerking onder de knie te krijgen.
-
 
 ## Invoering
 
@@ -132,13 +125,3 @@ In deze uitgebreide gids hebben we de kunst van het stylen van documentkoptekste
 Vergeet niet om deze vaardigheden te oefenen en te experimenteren met verschillende stijlen om de beste stijl voor uw documenten te vinden. Aspose.Words voor Java geeft u volledige controle over de opmaak van uw documenten, wat eindeloze mogelijkheden biedt voor het creëren van verbluffende content.
 
 Ga dus aan de slag met het creëren van documenten die een blijvende indruk achterlaten. Je nieuwe expertise in het stylen van kop- en voetteksten zal je ongetwijfeld op weg helpen naar een perfect document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

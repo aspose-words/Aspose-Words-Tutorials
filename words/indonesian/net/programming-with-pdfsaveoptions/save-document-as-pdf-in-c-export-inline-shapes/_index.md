@@ -43,10 +43,6 @@ title: Simpan Dokumen sebagai PDF di C# – Ekspor Bentuk Inline
 url: /id/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as PDF di C# – Ekspor Bentuk Inline
 
 Pernah bertanya-tanya bagaimana cara **save document as PDF** langsung dari C# tanpa kehilangan tata letak gambar mengambang? Anda bukan satu-satunya. Banyak pengembang mengalami masalah ketika file Word berisi gambar atau kotak teks yang mengambang di atas teks—elemen‑elemen tersebut sering menghilang atau bergeser ketika Anda hanya memanggil `doc.Save("output.pdf")`.  
@@ -248,8 +244,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 
 - [simpan docx sebagai pdf dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Simpan Word sebagai PDF dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

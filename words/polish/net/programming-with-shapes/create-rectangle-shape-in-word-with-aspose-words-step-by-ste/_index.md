@@ -23,10 +23,6 @@ title: Tworzenie prostokątnego kształtu w Wordzie przy użyciu Aspose.Words �
 url: /pl/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kształt prostokąta w Wordzie przy użyciu Aspose.Words – Przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **utworzyć kształt prostokąta** w pliku Word, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — programiści często pytają: „jak dodać cień do kształtu i jednocześnie zachować możliwość edycji dokumentu?” W tym tutorialu odpowiemy na to pytanie oraz pokażemy, **jak dodać cień**, **ustawić rozmiar kształtu** i **zapisać dokument Word** w jednym płynnym procesie.
@@ -208,8 +204,3 @@ Teraz wiesz, jak **utworzyć kształt prostokąta** w pliku Word przy użyciu As
 Gotowy na kolejne wyzwanie? Spróbuj zamienić prostokąt na kształt z zaokrąglonymi rogami, poeksperymentuj z różnymi kolorami cieni lub osadź kształt wewnątrz komórki tabeli. Każda modyfikacja utrwala te same podstawowe koncepcje, które omówiliśmy.
 
 Jeśli ten przewodnik okazał się pomocny, udostępnij go, zostaw komentarz z własnymi wariantami lub zapoznaj się z innymi tutorialami o automatyzacji Worda, takimi jak wstawianie obrazów czy generowanie tabel przy użyciu Aspose.Words. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

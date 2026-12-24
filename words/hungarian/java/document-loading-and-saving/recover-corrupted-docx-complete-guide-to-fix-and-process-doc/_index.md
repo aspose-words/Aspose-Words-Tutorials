@@ -26,10 +26,6 @@ title: Sérült docx helyreállítása – Teljes útmutató a dokumentumok jav�
 url: /hu/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korrupt docx helyreállítása – Teljes útmutató a dokumentumok javításához és feldolgozásához
 
 Próbált már megnyitni egy DOCX‑et, ami hirtelen nem tölt be? Lehet, hogy azon gondolkodik, hogyan **helyreállíthatja a korrupt docx** fájlokat anélkül, hogy órákat veszítene. Sok valós projektben egy sérült dokumentum megállíthat egy egész munkafolyamatot, de a jó hír, hogy az Aspose.Words beépített módot kínál a **helyreállítási mód engedélyezésére**, így a fájl visszaállítható.
@@ -229,8 +225,3 @@ Kísérletezzen a különböző `RecoveryMode` opciókkal (`STRICT`, `IGNORE`), 
 Van kérdése? Hagyjon megjegyzést, vagy tekintse meg az Aspose hivatalos fórumait a közösség által készített példákért. Boldog kódolást, és legyenek egészségesek a DOCX fájljai!  
 
 ![korrupt docx helyreállítása](/images/recover-corrupted-docx.png "korrupt docx helyreállítási példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: C#でWord文書にプレーンテキストのコンテンツコントロ�
 url: /ja/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Word 文書にプレーンテキスト コンテンツ コントロールを挿入する
 
 Word ファイルに **プレーンテキスト コンテンツ コントロール** を挿入する必要がある場合、このチュートリアルでは Aspose.Words for .NET を使用して正確に行う方法を示します。ドキュメント生成サービスを構築している場合や、フォーム作成を自動化している場合でも、以下の手順でエンドユーザーが入力できる再利用可能な編集領域を追加できます。
@@ -250,8 +246,3 @@ namespace InsertPlainTextContentControl
 - [C# で Aspose.Words を使用してコンテンツ コントロールを作成する方法](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [C# で新しい Word 文書を作成し、コンテンツ コントロールを挿入する](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Aspose.Words for .NET の Document Builder を使用してコンテンツを追加する](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

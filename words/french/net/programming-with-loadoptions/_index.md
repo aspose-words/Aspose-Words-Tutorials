@@ -7,12 +7,6 @@
 "weight": 1610
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec Loadoptions
 
 Les tutoriels Aspose.Words pour .NET constituent une ressource précieuse pour les développeurs souhaitant maîtriser le traitement de texte avec LoadOptions. Ces tutoriels détaillent les différentes fonctionnalités et techniques de chargement de documents Word dans des applications .NET. Que vous ayez besoin de spécifier des options de chargement spécifiques, de gérer les erreurs lors du chargement de documents ou de personnaliser les paramètres de police, ces tutoriels vous guideront pas à pas pour atteindre vos objectifs.
@@ -50,13 +44,3 @@ Dans ces tutoriels, vous apprendrez à utiliser LoadOptions pour charger des doc
 | [Définir le rappel d'avertissement Aspose – Guide complet pour le chargement de documents Word](./set-warning-callback-aspose-complete-guide-for-word-document/) | Apprenez à configurer le rappel d'avertissement lors du chargement de documents Word avec Aspose.Words pour .NET. |
 | [Activer le mode de récupération – Récupérer un document Word corrompu](./enable-recovery-mode-recover-corrupted-word-document/) | Apprenez à activer le mode de récupération pour ouvrir et réparer des documents Word corrompus avec Aspose.Words pour .NET. |
 | [Comment convertir le markdown en docx en C# – guide étape par étape](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) | Apprenez à convertir du markdown en DOCX avec Aspose.Words pour .NET en C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

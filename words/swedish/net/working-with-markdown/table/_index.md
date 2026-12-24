@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabell
 
 ## Introduktion
@@ -100,13 +94,3 @@ Ja, du kan använda olika stilar på enskilda celler genom att komma åt dem via
 
 ### Hur tar jag bort ramar från tabellen?
 Du kan ta bort ramar genom att ställa in ramstilen till `LineStyle.None` för varje gränstyp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

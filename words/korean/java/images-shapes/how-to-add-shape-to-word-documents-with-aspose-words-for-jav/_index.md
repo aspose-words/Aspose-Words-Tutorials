@@ -52,10 +52,6 @@ title: Aspose.Words for Java를 사용하여 Word 문서에 도형 추가하는 
 url: /ko/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java를 사용하여 Word 문서에 도형 추가하는 방법
 
 프로그래밍 방식으로 **Word에 도형을 추가**해야 할 경우, Aspose.Words for Java를 사용하면 간단합니다. 이 가이드에서는 **도형 삽입 방법**, 도형의 가시성 제어, 그리고 **도형 숨기기** 방법을 배워 최종 파일이 기대한 대로 보이도록 할 수 있습니다.
@@ -227,8 +223,3 @@ Happy coding, and enjoy the flexibility that programmatic Word manipulation brin
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Lưu tài liệu dưới dạng TXT – Xuất công thức Word sang LaT
 url: /vi/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng TXT – Xuất công thức Word sang LaTeX trong C#
 
 Bạn đã bao giờ cần **save document as txt** trong khi vẫn giữ nguyên các công thức đẹp mắt? Bạn không phải là người duy nhất. Tính năng “Save as plain text” tích hợp sẵn của Word loại bỏ Office Math, để lại cho bạn những ký tự vô nghĩa không đọc được. Nếu bạn có thể giữ lại các công thức đó, nhưng dưới dạng LaTeX sạch sẽ thì sao?  
@@ -225,8 +221,3 @@ Chạy chương trình (`dotnet run`), mở `Math.txt`, và bạn sẽ thấy n�
 Bây giờ bạn đã biết cách **save document as txt** trong khi giữ nguyên mọi công thức dưới dạng LaTeX sạch sẽ. Cách tiếp cận này cho phép bạn **convert Word to LaTeX** mà không cần công cụ bên thứ ba, và có thể mở rộng từ một tệp duy nhất tới toàn bộ thư mục. Tiếp theo, bạn có thể khám phá **convert word equations to LaTeX** cho xử lý hàng loạt, hoặc tìm hiểu **export word math latex** cho các pipeline HTML hoặc Markdown.
 
 Hãy thoải mái thử nghiệm—đổi `OfficeMathExportMode` sang MathML, tinh chỉnh cách xử lý ngắt dòng, hoặc tích hợp đoạn mã này vào quy trình tạo tài liệu lớn hơn. Chúc lập trình vui vẻ, và hy vọng các công thức của bạn luôn được render hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

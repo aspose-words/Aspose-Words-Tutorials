@@ -37,10 +37,6 @@ title: Créer un document Word vierge avec une forme ombrée en Python
 url: /fr/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge avec forme ombrée en Python
 
 Si vous devez **créer un document Word vierge** et ajouter un graphique personnalisé, ce guide vous couvre. Nous allons parcourir comment **insérer une forme dans Word**, appliquer une **forme d'ombre extérieure**, et enfin **enregistrer en PDF avec Python**.
@@ -193,8 +189,3 @@ Bon codage !
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
 - [Créer un PDF à partir de Word – Guide complet Python avec Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

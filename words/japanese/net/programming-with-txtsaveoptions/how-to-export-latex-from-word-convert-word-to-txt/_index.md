@@ -21,10 +21,6 @@ title: WordからLaTeXをエクスポートする方法 – WordをTXTに変換
 url: /ja/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から LaTeX をエクスポートする方法 – Word を TXT に変換
 
 Word から **LaTeX をエクスポートする方法** を、髪の毛を抜かずに知りたくありませんか？ あなただけではありません。多くの開発者が `.docx` ファイルから数式を取り出し、LaTeX パイプラインに流し込む必要があり、最も簡単な方法は **Word を TXT に変換** し、ライブラリに OfficeMath オブジェクトを LaTeX で出力させることです。
@@ -206,8 +202,3 @@ A: `HtmlSaveOptions` を使用し、`OfficeMathExportMode = OfficeMathExportMode
 次のチャレンジに挑戦してみませんか？このユーティリティを PDF ジェネレータと連携させたり、学術論文のフォルダ全体をバッチ処理したり。`OfficeMathExportMode` の他の値（`MathML`、`Image`）を試して、パイプラインに最適な形式を見つけるのも面白いでしょう。
 
 このチュートリアルが役に立ったら、GitHub でスターを付けたり、チームメンバーと共有したり、コメントで独自のコツを教えてください。ハッピーコーディング、そして数式が常に最初のコンパイルで通りますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

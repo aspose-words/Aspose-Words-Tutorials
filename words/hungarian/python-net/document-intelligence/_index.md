@@ -7,12 +7,7 @@ weight: 12
 url: /hu/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumintelligencia
-
 
 A dokumentumintelligencia egy élvonalbeli terület, amely az AI-t és a gépi tanulást használja fel, hogy betekintést nyerjen a dokumentumokból. Az Aspose.Words for Python átfogó oktatóanyagokat kínál a dokumentumintelligenciáról, lehetővé téve a fejlesztőknek, hogy feltárják dokumentumaik rejtett értékét.
 
@@ -31,9 +26,3 @@ A Document Intelligence elsajátításával az Aspose.Words for Python segítsé
 ## Python dokumentumintelligencia oktatóanyagok
 ### [Mesterdokumentum-intelligencia](./master-document-intelligence/)
 Dokumentum-intelligencia elsajátítása az Aspose.Words for Python segítségével. A munkafolyamatok automatizálása, az adatok elemzése és a dokumentumok hatékony feldolgozása. Kezdje el most!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

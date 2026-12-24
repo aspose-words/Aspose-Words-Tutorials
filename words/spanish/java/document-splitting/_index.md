@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # División de documentos
-
 
 La división de documentos es un aspecto crucial del procesamiento de textos y documentos, ya que permite a los usuarios dividir documentos grandes en partes más pequeñas y manejables. Aspose.Words para Java ofrece tutoriales completos sobre la división de documentos, lo que permite a los desarrolladores dividir documentos eficientemente según criterios específicos.
 
@@ -43,13 +36,3 @@ Aprenda a separar páginas de documentos con Aspose.Words para Java. Esta guía 
 Aprende a extraer el contenido de documentos por páginas con Aspose.Words para Java. Esta guía paso a paso con código fuente te convertirá en un experto en un abrir y cerrar de ojos.
 ### [Técnicas de división y extracción de documentos](./document-splitting-extraction-techniques/)
 Aprenda a dividir y extraer documentos con Aspose.Words para Java. Guía paso a paso con código fuente para una manipulación eficiente. Descubra el poder de Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

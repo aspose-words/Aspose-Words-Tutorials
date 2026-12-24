@@ -35,10 +35,6 @@ title: Как добавить тень к фигуре в документе Wo
 url: /ru/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить тень к фигуре в документе Word с помощью Python
 
 Если вам нужно **добавить тень к фигуре** в документе Word, это руководство покажет полное, готовое к запуску решение. Вы увидите, как создать файл Word, вставить прямоугольную фигуру и применить 30 % прозрачную тень — всё с помощью библиотеки Aspose.Words for Python.
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 - [How to create rectangle shape in a Word document using Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

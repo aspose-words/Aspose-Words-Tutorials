@@ -48,10 +48,6 @@ title: 'Docx to markdown java: DOCX를 Markdown으로 변환하고 이미지 추
 url: /ko/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx to markdown java: DOCX를 마크다운으로 변환하고 이미지 추출
 
 Java에서 DOCX를 마크다운으로 변환하면서 이미지를 그대로 유지하는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 Word 문서를 정적 사이트로 옮길 때 같은 문제에 직면합니다. 이 **docx to markdown java** 가이드는 Aspose.Words를 사용해 Word 문서를 깔끔한 마크다운으로 변환하고 모든 삽입 이미지를 자동으로 추출하는 방법을 보여줍니다. 외부 서비스도 없고, 명령줄 해킹도 없습니다—그냥 순수 Java 코드만 Maven이나 Gradle 프로젝트에 넣으면 됩니다.
@@ -266,10 +262,3 @@ A: 20.12 이후 모든 버전이 마크다운 내보내기와 `IResourceSavingCa
 - [Word에서 이미지 저장 – Aspose.Words for Java 가이드](/words/java/document-loading-and-saving/)
 - [Aspose.Words로 마크다운 변환 마스터: 표·이미지 가이드](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [Java 단계별 Docx → Pdf 변환 가이드](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

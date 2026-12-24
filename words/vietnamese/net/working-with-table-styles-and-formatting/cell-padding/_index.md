@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo ô bảng Word có phần đệm trong Aspose.Words
 
 Aspose.Words for .NET giúp làm việc với các tài liệu Word trở nên dễ dàng! Hướng dẫn này trình bày cách tạo bảng Word với ô được định dạng bao gồm phần đệm tùy chỉnh. Bằng cách sử dụng `DocumentBuilder` class, bạn có thể dễ dàng xác định phần đệm cho các ô bảng và thêm nội dung được định dạng chuyên nghiệp. Cho dù bạn đang tự động tạo báo cáo, xây dựng các bảng phức tạp hay tạo mẫu Word, Aspose.Words for .NET đảm bảo các tác vụ của bạn hiệu quả và đơn giản.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 Để chạy ví dụ và sử dụng Aspose.Words cho .NET, hãy làm theo các bước sau:  
 
@@ -46,12 +34,3 @@ Aspose.Words for .NET giúp làm việc với các tài liệu Word trở nên d
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

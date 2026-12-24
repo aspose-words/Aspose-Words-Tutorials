@@ -10,12 +10,6 @@ url: /cs/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit obrázky z Wordu – Načítání a ukládání dokumentů
 
 Aspose.Words for Java usnadňuje **uložení obrázků z Wordu** dokumentů a zároveň poskytuje výkonné možnosti načítání a ukládání. V tomto průvodci se dozvíte, jak extrahovat obrázky, načíst různé typy dokumentů a uložit svou práci do formátů jako PDF, HTML a dalších – vše s jasnými, krok‑za‑krokem vysvětleními.
@@ -183,7 +177,6 @@ Naučte se načíst soubor z adresáře v C# pomocí knihovny Aspose.Words s pra
 ### [Obnovení poškozeného DOCX s Aspose.Words pro Java – Kompletní průvodce](./recover-corrupted-docx-with-aspose-words-for-java-complete-g/)
 Kompletní návod, jak opravit poškozené soubory DOCX pomocí Aspose.Words for Java, včetně kroků pro načtení, opravu a uložení dokumentu.
 
-
 ## Často kladené otázky
 
 **Q:** Jak mohu programově **uložit obrázky z Wordu** dokumentů?  
@@ -204,11 +197,3 @@ Kompletní návod, jak opravit poškozené soubory DOCX pomocí Aspose.Words for
 **Poslední aktualizace:** 2025-12-19  
 **Testováno s:** Aspose.Words for Java 24.12 (latest)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

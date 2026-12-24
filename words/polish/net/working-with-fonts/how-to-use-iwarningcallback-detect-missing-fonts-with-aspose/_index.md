@@ -30,10 +30,6 @@ title: Jak używać IWarningCallback – wykrywanie brakujących czcionek w Aspo
 url: /pl/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać IWarningCallback – Wykrywanie brakujących czcionek w Aspose.Words
 
 Używanie **IWarningCallback** jest niezbędne, gdy pracujesz z Aspose.Words i musisz **wykrywać brakujące czcionki** w pliku DOCX. W tym przewodniku przeprowadzimy Cię przez kompletny przykład, który możesz skopiować i wkleić, pokazując dokładnie, jak używać IWarningCallback do przechwytywania ostrzeżeń o podstawianiu czcionek, dlaczego jest to ważne i co zrobić po ich przechwyceniu.
@@ -206,8 +202,3 @@ Wypróbuj to w swoim projekcie — koniec z tajemniczymi zniekształconymi tekst
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak wykrywać czcionki w Aspose.Words – Obsługa ostrzeżeń i ustawień](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

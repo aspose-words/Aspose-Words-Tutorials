@@ -34,10 +34,6 @@ title: Java를 사용해 Word 문서에 도넛 차트 만드는 방법
 url: /ko/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Word 문서에 도넛 차트 만들기
 
 Word 파일 안에 **create doughnut chart**가 필요하다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. **insert pie chart**, 이를 도넛으로 변환, **rotate pie chart**로 균형을 맞추고, **format pie chart**을 브랜드에 맞게 조정하는 방법을 확인할 수 있습니다. 끝까지 진행하면 보고서, 대시보드 또는 자동 이메일 첨부 파일에 사용할 수 있는 전문적인 Word 문서를 얻게 됩니다.
@@ -209,8 +205,3 @@ Document saved successfully.
 - [Java용 Aspose.Words를 사용하여 컬럼 차트 만들기](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word 문서에 컬럼 차트 삽입](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Word 문서에 스캐터 차트 삽입](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

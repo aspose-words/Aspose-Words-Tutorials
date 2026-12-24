@@ -20,12 +20,6 @@ title: Java에서 로드 옵션 만들기 – 누락된 폰트 감지 및 DOCX �
 url: /ko/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Load Options 만들기 – 누락된 폰트 감지 및 DOCX 로드 방법
 
 DOCX를 읽을 뿐만 아니라 폰트가 누락되었을 때 알려주는 **로드 옵션**을 만든 적이 있나요? 당신만 그런 것이 아닙니다. 누락된 폰트는 완벽하게 스타일링된 문서를 엉망으로 만들 수 있으며, 이를 조기에 발견하면 디버깅에 들어가는 시간을 크게 절약할 수 있습니다. 이번 튜토리얼에서는 **누락된 폰트를 감지**하는 정확한 단계와 **DOCX 파일을 로드**하는 방법을 맞춤형 경고 콜백과 함께 살펴보겠습니다.
@@ -177,8 +171,3 @@ DOCX loaded – you can now work with it.
 Java에서 **로드 옵션을 만들고**, 누락된 폰트를 **감지하는 콜백**을 설정한 뒤, **DOCX 파일을 안전하게 로드**하는 방법을 보여드렸습니다. 세 단계만 따라 하면 어떤 Aspose.Words 프로젝트에도 바로 적용할 수 있는 재사용 가능한 패턴을 얻게 됩니다.
 
 다른 파일 형식에 대한 질문이 있거나 콜백을 특정 환경에 맞게 조정하고 싶다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

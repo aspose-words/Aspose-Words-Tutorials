@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak optimalizovat soubory Excelu pomocí Aspose.Words pro Javu: Efektivní komprese a rozdělení sešitů
 
 ## Zavedení
@@ -185,13 +178,3 @@ Dodržováním tohoto návodu jste se naučili, jak komprimovat a rozdělovat do
 - **Fórum podpory:** [Fórum komunity Aspose](https://forum.aspose.com/c/words/10)
 
 Využitím těchto zdrojů si můžete dále prohloubit znalosti a využití Aspose.Words pro Javu. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

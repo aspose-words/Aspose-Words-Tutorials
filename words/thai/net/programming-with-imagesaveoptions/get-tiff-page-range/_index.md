@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับช่วงหน้า TIFF
 
 ## การแนะนำ
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithImageSaveOptions.GetTiffPageRange.tiff", saveOpti
 ### รูปแบบภาพอื่น ๆ อะไรบ้างที่ได้รับการรองรับโดย Aspose.Words สำหรับ .NET?
 
 Aspose.Words สำหรับ .NET รองรับรูปแบบภาพหลากหลาย เช่น PNG, JPEG, BMP และ GIF คุณสามารถระบุรูปแบบที่ต้องการได้ใน `ImageSaveOptions`-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

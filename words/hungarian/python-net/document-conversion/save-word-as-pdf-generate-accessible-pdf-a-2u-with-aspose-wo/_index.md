@@ -60,10 +60,6 @@ title: Word mentése PDF‑ként – Hozzon létre hozzáférhető PDF/A‑2U‑
 url: /hu/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése PDF‑ként – Hozzon létre hozzáférhető PDF/A‑2U-t az Aspose.Words segítségével
 
 Valaha szüksége volt **Word mentése PDF‑ként**, de emellett garantálni akarja, hogy a létrehozott fájl megfeleljen a hozzáférhetőségi szabványoknak? Nem egyedül van – sok fejlesztő ütközik ebbe a problémába, amikor rájön, hogy egy egyszerű PDF nem elegendő a képernyőolvasók vagy a jogi archiválás számára.
@@ -235,8 +231,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 
 - [Word mentése PDF‑ként az Aspose.Words segítségével – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Hozzáférhető PDF létrehozása Word‑ből – Teljes útmutató](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

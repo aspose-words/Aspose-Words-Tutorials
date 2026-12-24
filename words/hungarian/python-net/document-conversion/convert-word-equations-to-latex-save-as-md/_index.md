@@ -61,10 +61,6 @@ title: Word egyenletek konvertálása LaTeX-re – Mentés .md formátumban
 url: /hu/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word egyenletek konvertálása LaTeX‑be – Mentés .md formátumban
 
 Gondoltad már, hogyan **konvertálhatod a Word egyenleteket LaTeX‑be** anélkül, hogy kézzel másolnád minden képletet? Nem vagy egyedül. Sok műszaki dokumentumban az egyenletek egy *.docx* fájlban élnek, de a végső kimenetnek egy LaTeX kódrészleteket tartalmazó Markdown fájlnak kell lennie. A jó hír? Néhány Python sorral és az Aspose.Words‑szel **elmentheted a Word dokumentumot .md‑ként**, miközben a könyvtár elvégzi a nehéz munkát helyetted.
@@ -304,8 +300,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [docx konvertálása markdown‑ba – Matematikai egyenletek exportálása LaTeX‑be Aspose.Words‑szal](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Dokumentum mentése Txt‑ként – Word Math exportálása LaTeX‑be C#‑ban](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

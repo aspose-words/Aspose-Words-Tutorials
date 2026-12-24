@@ -50,10 +50,6 @@ title: DOCX exportálása TXT-be Java-val – Teljes programozási útmutató
 url: /hu/java/document-conversion-and-export/export-docx-to-txt-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export docx txt-be Java-val – Teljes programozási útmutató
 
 Ever needed to **export docx to txt** but worried about losing special characters? You're not the only one. When you convert Word documents to plain‑text files, Unicode symbols, tables, and even simple formatting can vanish like magic.  
@@ -231,8 +227,3 @@ Happy coding, and may your text files always stay Unicode‑rich!
 - [Docx konvertálása Txt-re](/words/english/net/basic-conversions/docx-to-txt/)
 - [aspose word to pdf – DOCX konvertálása PDF-re Java-ban](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Docx konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

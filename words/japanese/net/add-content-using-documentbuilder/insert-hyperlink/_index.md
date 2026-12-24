@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書にハイパーリンクを挿入する
 
 ## 導入
@@ -131,14 +125,3 @@ Aspose.Words for .NET を使ってWord文書にハイパーリンクを挿入す
 ### 挿入したハイパーリンクを削除することは可能ですか?
 
 はい、ハイパーリンクを削除するには、 `FieldHyperlink` そして、 `Remove` 方法。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,23 +53,11 @@ og_description: คู่มือขั้นตอนต่อขั้นต�
 og_image_alt: คำแนะนำที่แสดงวิธีลบ series ของข้อมูลที่ระบุจาก column chart ใน Word document ด้วย Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบ Chart Series จาก Word Document ด้วย Aspose.Words
 บทเรียนนี้แสดงวิธีสร้าง Word document, เพิ่ม column chart ด้วย DocumentBuilder, แล้วลบ series ของข้อมูลที่ระบุจาก chart นั้นโดยใช้เมธอด ChartSeriesCollection.RemoveAt. เมื่อเสร็จสิ้น คุณจะได้เอกสารที่บันทึกไว้โดยที่ series ที่ไม่ต้องการถูกลบออก ทำให้คุณควบคุมเนื้อหา chart ได้อย่างแม่นยำโดยตรงจากโค้ด .NET
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -109,12 +97,3 @@ A: โค้ดนี้ทำงานได้กับประเภท char
 
 **Q: หากฉันลบ series เพียงอันเดียวใน chart, chart จะยังคงถูกบันทึกอย่างถูกต้องหรือไม่?**  
 A: chart ที่ไม่มี series เลยยังคงเป็น `Shape` ที่ถูกต้องและจะถูกบันทึกไว้ แต่จะปรากฏเป็นช่องว่างในเอกสารที่ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

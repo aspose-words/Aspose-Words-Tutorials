@@ -48,10 +48,6 @@ title: Sérült Word-fájl megnyitása C#-ban – Teljes útmutató
 url: /hu/net/programming-with-loadoptions/open-corrupted-word-file-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sérült Word fájl megnyitása C#‑ban – Teljes útmutató
 
 Valaha is szükséged volt **open corrupted word file** megnyitására egy .NET projektben, és azon tűnődtél, hogy a fájl már helyrehozhatatlan‑e? Nem vagy az első – a dokumentumok sérülése sokkal gyakrabban fordul elő, mint gondolnád, különösen, ha a fájlok megbízhatatlan hálózatokon keresztül kerülnek átvitelre, vagy régebbi Office verziókkal szerkesztik őket.  
@@ -252,15 +248,8 @@ namespace OpenCorruptedWordFileDemo
 
 **Várható kimenet (ha a fájl megnyitható):**
 
-
-
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [hogyan állítsuk helyre a docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

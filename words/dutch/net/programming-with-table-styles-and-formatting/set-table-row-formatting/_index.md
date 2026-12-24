@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmaak van tabelrijen instellen
 
 ## Invoering
@@ -118,15 +112,3 @@ Ja, u kunt cellen samenvoegen met behulp van de `CellFormat.HorizontalMerge` En 
 
 ### Is er een manier om de tabel te stylen met vooraf gedefinieerde stijlen?
 Ja, Aspose.Words voor .NET stelt u in staat om vooraf gedefinieerde tabelstijlen toe te passen met behulp van de `Table.Style` eigendom.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

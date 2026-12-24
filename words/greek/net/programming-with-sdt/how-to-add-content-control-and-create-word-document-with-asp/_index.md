@@ -59,10 +59,6 @@ title: Πώς να προσθέσετε έλεγχο περιεχομένου κ
 url: /el/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε Content Control – Δημιουργία εγγράφου Word με Aspose
 
 Έχετε αναρωτηθεί ποτέ **πώς να προσθέσετε content control** σε ένα αρχείο Word χωρίς να ανοίξετε το UI; Ίσως χρειάζεται να δημιουργήσετε συμβόλαια, τιμολόγια ή πρότυπα εν κινήσει και προτιμάτε ο κώδικας να κάνει τη βαριά δουλειά. Τα καλά νέα είναι ότι το Aspose.Words το κάνει παιχνιδάκι. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα τις ακριβείς ενέργειες για **δημιουργία εγγράφου Word σε στυλ Aspose**, προσθέτοντας ένα plain‑text content control, και αποθηκεύοντας το αποτέλεσμα—όλα σε C#.
@@ -295,8 +291,3 @@ if (existing.Title == "CustomerName")
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Add a New Section to Word Document | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

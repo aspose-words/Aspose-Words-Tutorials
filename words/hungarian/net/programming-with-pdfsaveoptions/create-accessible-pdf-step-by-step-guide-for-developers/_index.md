@@ -24,10 +24,6 @@ title: Akadálymentes PDF létrehozása – Lépésről lépésre útmutató fej
 url: /hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et – Teljes C# útmutató
 
 Valaha is elgondolkodtál, hogyan **hozz létre akadálymentes PDF** fájlokat anélkül, hogy órákat töltenél a specifikációk tanulmányozásával? Nem vagy egyedül. Sok fejlesztőnek szüksége van arra, hogy **PDF-et akadálymentessé** tegyen a képernyőolvasó felhasználók számára, ám az API-k gyakran labirintusnak tűnnek.
@@ -223,8 +219,3 @@ Innen tovább felfedezheted:
 Próbáld ki, törj össze néhány PDF-et, és nézd meg, milyen gyorsan tudod őket a PDF/UA ellenőrzéseken átvinni. Ha elakadsz, a `PdfValidator` hibajelzései általában kristálytiszták – csak kövesd az útmutatót, és vissza leszel a helyes úton.
 
 **Készen állsz, hogy fejleszd a dokumentumfolyamodat?** Hagyj egy megjegyzést a felhasználási esetedről, vagy ossz meg egy kódrészletet egy nehéz PDF‑ről, amelyet akadálymentessé szeretnél tenni. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文档保护
 
 Aspose.Words for .NET 文档保护教程提供了一步步指导，教您如何使用强大的保护功能保护您的 Word 文档。这些教程将教您如何为文档设置密码、如何通过特定权限保护内容、如何限制编辑和修改，以及如何添加数字签名以确保文档的完整性。
@@ -32,14 +26,3 @@ Aspose.Words for .NET 文档保护教程将通过实际示例和分步讲解指�
 | [获取 Word 文档中的保护类型](./get-protection-type/) 了解如何使用 Aspose.Words for .NET 检查 Word 文档的保护类型。包含分步指南、代码示例和常见问题解答。|
 | [Word 文档中的只读保护](./read-only-protection/) 了解如何使用 Aspose.Words for .NET 应用只读保护来保护您的 Word 文档。请按照我们的分步指南操作。|
 | [删除只读限制](./remove-read-only-restriction/) 使用 Aspose.Words for .NET，按照我们详细的分步指南轻松移除 Word 文档的只读限制。非常适合开发人员。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

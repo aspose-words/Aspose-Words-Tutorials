@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σημειώστε την στοίχιση ετικετών πολλαπλών γραμμών σε ένα γράφημα
 
 ## Εισαγωγή
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Βήμα 1: Ρύθμιση του καταλόγου εγγράφων σας
 
 Πρώτα απ 'όλα, πρέπει να καθορίσουμε τη διαδρομή προς τον κατάλογο εγγράφων σας. Εδώ θα αποθηκευτεί το έγγραφό σας στο Word.
-
 
 Ας ορίσουμε τη διαδρομή προς τον κατάλογο εγγράφων σας. Αντικατάσταση `"YOUR DOCUMENT DIRECTORY"` με την πραγματική διαδρομή όπου θέλετε να αποθηκεύσετε το έγγραφό σας.
 
@@ -133,14 +126,3 @@ doc.Save(dataDir + "WorkingWithCharts.TickMultiLineLabelAlignment.docx");
 ### Ποιες είναι οι απαιτήσεις συστήματος για το Aspose.Words για .NET;
 
 Το Aspose.Words για .NET απαιτεί περιβάλλον .NET. Μπορείτε να βρείτε συγκεκριμένες απαιτήσεις συστήματος στο [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

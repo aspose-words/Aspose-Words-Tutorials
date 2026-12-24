@@ -24,10 +24,6 @@ title: Buat PDF Aksesibel dari Word – Panduan Langkah demi Langkah
 url: /id/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Aksesibel dari Word – Panduan Langkah‑per‑Langkah
 
 Pernah perlu **membuat PDF yang aksesibel** dari dokumen Word tetapi tidak yakin pengaturan mana yang harus diubah? Anda tidak sendirian. Di banyak lingkungan korporat, aksesibilitas bukan sekadar tambahan—itu keharusan, terutama ketika Anda harus memenuhi standar PDF/UA‑2.  
@@ -205,8 +201,3 @@ Jika Anda ingin **menyimpan word sebagai pdf** dalam skenario lain—seperti pem
 Siap untuk tantangan berikutnya? Coba **mengekspor docx ke pdf** sambil menambahkan watermark, atau bereksperimen dengan **mengonversi word ke pdf** dalam API web yang mengembalikan PDF sebagai array byte. Langit adalah batasnya, dan Anda kini memiliki fondasi yang kuat untuk membangun alur kerja dokumen yang aksesibel.
 
 *Selamat coding, semoga PDF Anda selalu dapat dibaca!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

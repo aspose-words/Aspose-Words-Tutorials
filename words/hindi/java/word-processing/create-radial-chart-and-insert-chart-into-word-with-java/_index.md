@@ -35,10 +35,6 @@ title: जावा का उपयोग करके रेडियल च�
 url: /hi/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Word में रेडियल चार्ट बनाएं और चार्ट सम्मिलित करें
 
 यदि आपको Java का उपयोग करके Word फ़ाइल में **रेडियल चार्ट बनाना** है, तो यह ट्यूटोरियल आपको बिल्कुल बताता है कि कैसे करना है। आप देखेंगे कि **चार्ट को Word में सम्मिलित करना**, चार्ट के आयाम सेट करना, और शुरू से **एक खाली Word दस्तावेज़** बनाना कैसे है।
@@ -235,8 +231,3 @@ public class RadialChartExample {
 - [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
 - [Java – आयताकार आकार को शैडो इफ़ेक्ट के साथ जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Word दस्तावेज़ में एरिया चार्ट सम्मिलित करें](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

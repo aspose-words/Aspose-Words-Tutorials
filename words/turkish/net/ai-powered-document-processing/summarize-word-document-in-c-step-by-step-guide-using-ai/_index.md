@@ -56,10 +56,6 @@ title: C# ile Word belgesini özetle – AI kullanarak adım adım rehber
 url: /tr/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Word belgesini özetleme – AI kullanarak adım adım rehber
 
 Programlı bir şekilde **summarize word document** içeriğini özetlemeniz gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. **load docx file** öğrenecek, **ai feature summarize** çağıracak ve görüntüleyebileceğiniz ya da depolayabileceğiniz bir **quick word summary** oluşturacaksınız.
@@ -288,8 +284,3 @@ Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsaya
 - [Word Belgesinde Kodlama ile Yükleme](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Word Belgesinde Şifreli Yükleme](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Word Belgesinde Geçici Klasör Kullanma](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

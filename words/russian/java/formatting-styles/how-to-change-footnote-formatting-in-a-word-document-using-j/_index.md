@@ -36,10 +36,6 @@ title: Как изменить форматирование сносок в до
 url: /ru/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить форматирование сносок в документе Word с помощью Java
 
 Если вам нужно **изменить форматирование сносок** в документе Word, этот учебник проведёт вас через точные шаги с использованием Aspose.Words for Java. Независимо от того, создаёте ли вы конвейер публикаций или просто хотите **как редактировать сноску** программно, приведённое решение охватывает всё — от загрузки файла до сохранения обновлённой версии.
@@ -199,8 +195,3 @@ footnoteSeparator.appendChild(customRun);
 - [Обработка слов с сносками и концевыми сносками](/words/english/net/working-with-footnote-and-endnote/)
 - [Установить позицию сноски и концевой сноски](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Как отобразить информацию о версии Aspose.Words в Java: Полное руководство](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

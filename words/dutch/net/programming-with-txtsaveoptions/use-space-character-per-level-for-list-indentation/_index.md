@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik spatieteken per niveau voor lijstinspringing
 
 ## Invoering
@@ -113,14 +107,3 @@ Ja, u kunt de opmaak en inspringingsinstellingen van lijsten op elk gewenst mome
 
 ### Welke andere documentformaten ondersteunen lijstinspringinstellingen?
 Naast tekstbestanden kunnen instellingen voor lijstinspringing worden toegepast op andere formaten, zoals DOCX, PDF en HTML, wanneer u Aspose.Words gebruikt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

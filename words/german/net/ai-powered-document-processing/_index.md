@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # KI-gestützte Dokumentenverarbeitung mit Aspose.Words
 
 ## Einführung
@@ -77,11 +71,3 @@ Und vergessen Sie nicht, einen Blick auf unsere [Arbeiten mit Zusammenfassungsop
 | [Wie man eine Word-Datei mit Aspose.Words.AI in C# zusammenfasst](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Erfahren Sie, wie Sie mit Aspose.Words.AI und C# Word-Dateien automatisch zusammenfassen. |
 | [Wie man docx lädt und in C# ins Französische übersetzt](./how-to-load-docx-and-translate-it-to-french-in-c/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein DOCX in C# laden und automatisch ins Französische übersetzen. |
 | [Wie man ein Word-Dokument mit KI und Aspose.Words zusammenfasst](./how-to-ai-summarize-word-document-using-aspose-words/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET und KI Word‑Dokumente automatisch zusammenfassen. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

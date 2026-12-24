@@ -51,10 +51,6 @@ title: Word mentése markdownként – Matematikai kifejezések exportálása La
 url: /hu/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése markdownként – Matematikai képletek exportálása LaTeX-be Java-val
 
 Valaha is szükséged volt **save word as markdown**-ra, de attól tartottál, hogy a képletek összegabalyodott szöveggé válnak? Nem vagy egyedül. Ebben az útmutatóban végigvezetünk a **how to export math** folyamatán, egy `.docx` fájlból közvetlenül LaTeX-be exportálva, miközben a dokumentum többi része tiszta Markdown lesz.
@@ -228,8 +224,3 @@ Van kérdésed vagy egy nehéz egyenleted, ami nem úgy renderelődött, ahogy v
 - [Hogyan exportáljunk LaTeX-et Word-ből: DOCX konvertálása Markdown-be és mentés PDF-ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [docx konvertálása markdown-re – Matematikai képletek exportálása LaTeX-be Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hogyan konvertáljunk Word-et PDF-re Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

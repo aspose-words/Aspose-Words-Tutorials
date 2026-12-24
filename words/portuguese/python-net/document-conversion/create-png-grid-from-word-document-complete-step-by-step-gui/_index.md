@@ -31,10 +31,6 @@ title: Criar Grade PNG a partir de Documento Word – Guia Completo Passo a Pass
 url: /pt/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Grade PNG a partir de Documento Word – Guia Completo Passo a Passo
 
 Já se perguntou como **criar grade PNG** a partir de um arquivo Word com várias páginas sem precisar tirar capturas de tela manualmente? Você não está sozinho. Em muitos projetos de relatório ou arquivamento precisamos transformar um DOCX em uma única imagem que mostre várias páginas lado a lado — pense em uma pré‑visualização rápida que você pode enviar por e‑mail a um cliente. A boa notícia é que o Aspose.Words for Python torna isso muito simples.
@@ -245,8 +241,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

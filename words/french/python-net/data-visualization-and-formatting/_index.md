@@ -7,12 +7,7 @@ weight: 15
 url: /fr/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualisation et formatage des données
-
 
 ## Introduction à la visualisation et au formatage des données dans Aspose.Words Tutoriels
 
@@ -46,9 +41,3 @@ Améliorez l'impact de vos documents avec des images multimédias enrichies à l
 Découvrez comment exploiter Office Math pour des expressions mathématiques avancées à l'aide d'Aspose.Words pour Python. Créez, formatez et insérez des équations étape par étape.
 ### [Créer des formes et des mises en page de documents visuellement impressionnantes](./document-shape-handling-formatting/)
 Créez des présentations de documents visuellement époustouflantes à l'aide d'Aspose.Words pour Python. Apprenez à ajouter des formes, à personnaliser des styles, à insérer des images, à gérer le flux de texte et à améliorer l'attrait.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

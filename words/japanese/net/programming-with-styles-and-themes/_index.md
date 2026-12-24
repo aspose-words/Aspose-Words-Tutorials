@@ -7,12 +7,6 @@
 "weight": 1410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書でテーマとスタイルを使用する
 
 Aspose.Words for .NET の Word 文書におけるテーマとスタイルの使用に関するチュートリアルは、Word 文書でスタイルとテーマを操作する方法を学ぶための優れたリソースです。これらの詳細なチュートリアルでは、スタイルの作成、適用、変更、定義済みテーマの使用など、様々な側面を段階的に解説します。また、フォント、サイズ、色、境界線などのプロパティを変更して、スタイルとテーマをカスタマイズする方法も学習できます。
@@ -29,14 +23,3 @@ Aspose.Words for .NET の Word 文書におけるテーマとスタイルの使�
 | [Wordでドキュメントテーマのプロパティを取得する](./get-theme-properties/) Aspose.Words for .NET を使用して、Word ドキュメントのテーマプロパティにアクセスし、管理する方法を学びます。フォントと色の取得方法については、ガイドをご覧ください。 |
 | [Word文書でテーマのプロパティを設定する](./set-theme-properties/) Aspose.Words for .NET を使用して Word 文書のテーマプロパティを設定する方法を学びましょう。ステップバイステップのガイドに従って、フォントと色を簡単にカスタマイズできます。 |
 | [Wordに文書スタイルセパレーターを挿入する](./insert-style-separator/) Aspose.Words for .NET を使用して Word にドキュメントスタイルセパレーターを挿入する方法を学びます。このガイドでは、ドキュメントスタイルを管理するための手順とヒントを紹介します。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

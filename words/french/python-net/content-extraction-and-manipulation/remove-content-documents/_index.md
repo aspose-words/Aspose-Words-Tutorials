@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suppression et affinement du contenu dans les documents Word
-
 
 ## Introduction à la suppression et à l'affinage du contenu dans les documents Word
 
@@ -150,14 +143,3 @@ Utilisez le `save` méthode sur l'objet document, spécifiant le chemin du fichi
 ### Où puis-je accéder à la documentation Aspose.Words pour Python ?
 
 Vous pouvez trouver une documentation détaillée et des références API sur [Documentation Aspose.Words pour Python](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

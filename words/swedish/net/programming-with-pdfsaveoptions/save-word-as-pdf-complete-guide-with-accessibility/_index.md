@@ -44,10 +44,6 @@ title: Spara Word som PDF – Komplett guide med tillgänglighet
 url: /sv/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF – Komplett guide med tillgänglighet  
 
 Har du någonsin behövt **save Word as PDF** men också säkerställa att den resulterande filen kan användas av skärmläsare? Du är inte ensam. I många företags- och offentliga projekt måste vi **convert docx to PDF** och garantera att resultatet uppfyller PDF/UA‑kraven (PDF för universell tillgänglighet).  
@@ -178,8 +174,3 @@ Prova det, justera alternativen, och låt dina PDF‑filer tala till alla—skä
 ## Relaterade handledningar
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォント設定のデフォルトインスタンス
 
 ## 導入
@@ -105,15 +99,3 @@ Aspose.Wordsでは、PDFなどの一部の形式でフォントを埋め込む�
 ### 一時ライセンスを購入できますか？
 
 はい、臨時免許証は取得できます。 [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

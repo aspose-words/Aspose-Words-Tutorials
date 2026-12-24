@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 启用 OpenType 功能
 
 了解如何使用 Aspose.Words for .NET 在 Word 文档中启用 OpenType 功能。本详细教程将逐步指导您使用 OpenType 功能，例如连字、样式替代、上下文替换等。了解如何启用这些功能来改善 Word 文档的排版和外观。
@@ -21,13 +15,3 @@
 标题 | 描述 |
 | --- | --- |
 | [开放式特征](./open-type-features/) 通过这份详细的分步指南了解如何使用 Aspose.Words for .NET 在 Word 文档中启用 OpenType 功能。|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

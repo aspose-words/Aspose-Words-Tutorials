@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salta le immagini PDF
 
 ## Introduzione
@@ -108,15 +102,3 @@ IL `SkipPdfImages` Questa opzione è specifica per i documenti PDF. Per altri fo
 ### Cosa succede se il PDF non contiene immagini?
 
 Il documento viene caricato come di consueto, senza alcun impatto sul processo. `SkipPdfImages` In questo caso l'opzione non ha alcun effetto.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

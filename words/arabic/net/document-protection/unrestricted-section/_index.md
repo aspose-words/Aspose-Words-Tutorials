@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قسم غير مقيد في مستند Word
 
 ## مقدمة
@@ -150,14 +144,3 @@ doc = new Document(dataDir + "DocumentProtection.UnrestrictedSection.docx");
 
 ### كيف يمكنني التحقق من أن القسم محمي؟
 يمكنك التحقق من `ProtectedForForms` خاصية القسم لتحديد ما إذا كان محميًا أم لا.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

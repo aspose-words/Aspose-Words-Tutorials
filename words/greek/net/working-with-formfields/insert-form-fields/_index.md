@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πεδίων φόρμας
 
 ## Εισαγωγή
@@ -41,7 +35,6 @@ using Aspose.Words.Tables;
 ## Βήμα 1: Δημιουργία νέου εγγράφου
 
 Αρχικά, πρέπει να δημιουργήσετε ένα νέο έγγραφο του Word. Αυτό το έγγραφο θα χρησιμεύσει ως καμβάς για την προσθήκη των πεδίων της φόρμας σας.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ doc.Save("OutputDocument.docx");
 ### Πώς μπορώ να δοκιμάσω το Aspose.Words για .NET πριν το αγοράσω;
 
 Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από [εδώ](https://releases.aspose.com/) και να ζητήσουν προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

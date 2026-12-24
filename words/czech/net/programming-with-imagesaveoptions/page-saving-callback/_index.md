@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpětné volání pro uložení stránky
 
 ## Zavedení
@@ -113,14 +107,3 @@ U velkých dokumentů zvažte dávkové zpracování stránek, abyste efektivně
 
 ### Kde najdu více informací o Aspose.Words pro .NET?  
 Podívejte se na [dokumentace](https://reference.aspose.com/words/net/) pro komplexní návody a příklady.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: إنشاء مستند Word فارغ وإضافة أشكال ملونة ب
 url: /ar/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ وإضافة أشكال ملونة باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** برمجيًا، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام Aspose.Words. ستتعلم كيفية **تحديد حجم الشكل**، **تحديد موضع الشكل**، **تحديد لون الشكل**، وأخيرًا **حفظ ملف docx** دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -249,8 +245,3 @@ class Program
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

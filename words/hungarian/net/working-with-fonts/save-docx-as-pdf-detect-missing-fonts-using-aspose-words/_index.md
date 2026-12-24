@@ -32,10 +32,6 @@ title: DOCX mentése PDF‑ként és hiányzó betűtípusok felismerése az Asp
 url: /hu/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse a docx-et pdf-ként és észlelje a hiányzó betűtípusokat az Aspose.Words segítségével
 
 Valaha is szüksége volt **docx mentésére pdf-ként**, de aggódott amiatt, hogy a létrejövő PDF csendben kicserélheti a nem telepített betűtípusokat? Nem egyedül van ezzel. Sok vállalati folyamatban a hiányzó betűtípus figyelmeztetés a professzionális megjelenésű jelentés és a kusza káosz közötti különbség.
@@ -206,8 +202,3 @@ Boldog kódolást, és legyenek a PDF‑jei mindig a kívánt betűtípusokkal r
 ## Mit érdemes legközelebb megtanulni?
 
 - [PDF mentése Word formátumba (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

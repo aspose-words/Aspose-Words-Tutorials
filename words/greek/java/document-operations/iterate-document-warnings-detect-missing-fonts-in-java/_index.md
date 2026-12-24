@@ -27,10 +27,6 @@ title: 'Επανάληψη προειδοποιήσεων εγγράφου: Εν
 url: /el/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επανάληψη προειδοποιήσεων εγγράφου – Ανίχνευση ελλιπών γραμματοσειρών σε Java
 
 Έχετε ποτέ χρειαστεί να **iterate document warnings** κατά το άνοιγμα ενός αρχείου Word και να αναρωτηθείτε ποιες γραμματοσειρές λείπουν; Δεν είστε ο μόνος. Οι ελλιπείς γραμματοσειρές μπορούν να χαλάσουν την εμφάνιση μιας αναφοράς, και χωρίς τρόπο να τις εντοπίσετε μπορεί να στείλετε ένα έγγραφο που δεν μοιάζει καθόλου με το πρωτότυπο.  
@@ -153,8 +149,3 @@ Substituted with: Liberation Sans
 Στη συνέχεια, ίσως θέλετε να εξερευνήσετε πώς να **load word document** με προσαρμοσμένες πηγές γραμματοσειρών (π.χ., προσθέτοντας έναν φάκελο εταιρικών γραμματοσειρών) ή πώς να ενσωματώσετε τις ελλιπείς γραμματοσειρές απευθείας στο αρχείο για να διατηρήσετε τη διάταξη σε διαφορετικές μηχανές. Και τα δύο θέματα βασίζονται φυσικά σε ό,τι καλύψαμε εδώ.
 
 Καλό κώδικα, και εύχομαι τα PDF σας να φαίνονται πάντα ακριβώς όπως θέλετε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

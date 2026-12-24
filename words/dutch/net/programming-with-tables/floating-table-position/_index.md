@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zwevende tafelpositie
 
 ## Invoering
@@ -120,14 +114,3 @@ Ja, Aspose.Words ondersteunt relatieve positionering voor zowel horizontale als 
 ### Ondersteunt Aspose.Words zwevende tabellen in verschillende secties van een document?
 
 Ja, u kunt zwevende tabellen in verschillende secties positioneren door de specifieke sectie en de bijbehorende tabellen in uw document te openen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

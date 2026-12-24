@@ -25,10 +25,6 @@ title: Captura de Avisos de Substituição de Fonte em Java com Aspose.Words –
 url: /pt/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Capturar Avisos de Substituição de Fonte – Tutorial Completo em Java
 
 Já precisou **capturar avisos de substituição de fonte** ao abrir um documento Word com fontes ausentes? É uma dor de cabeça comum, especialmente quando você gera PDFs ou imprime em um servidor que não tem todas as tipografias instaladas. A boa notícia? Aspose.Words for Java torna isso simples — basta configurar um objeto `LoadOptions` e conectar um callback de aviso. Neste guia você verá exatamente como fazer isso, por que isso importa e o que esperar quando o aviso é disparado.
@@ -220,8 +216,3 @@ Agora você sabe como **capturar avisos de substituição de fonte** usando Aspo
 Sinta‑se à vontade para ajustar o callback, encaminhar avisos para um framework de logging ou até lançar uma exceção personalizada se uma fonte crítica estiver ausente. O céu é o limite, e agora você tem uma base sólida para construir.
 
 Feliz codificação, e que seus documentos sempre sejam renderizados exatamente como você espera!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

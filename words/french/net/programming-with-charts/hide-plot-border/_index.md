@@ -72,23 +72,11 @@ og_description: Supprimez la bordure de la zone de tracé tout en conservant les
 og_image_alt: Guide montrant un document Word contenant un graphique en colonnes où la bordure de la zone de tracé est masquée mais les lignes d'axes restent visibles grâce à Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer la bordure de la zone de tracé dans un graphique en colonnes avec Aspose.Words
 Dans ce tutoriel, vous apprendrez à générer un document Word, insérer un graphique en colonnes, le remplir avec des données d'exemple, puis masquer la bordure de la zone de tracé du graphique tout en conservant les lignes d'axes visibles. Le code pas à pas montre chaque opération et se termine par l’enregistrement du document, afin que vous puissiez voir le résultat immédiatement.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: Oui, la propriété `Stroke` est indépendante du `ChartType`, ainsi le fait 
 
 **Q: Après avoir appelé `columnChart.Series.Clear()`, dois‑je rafraîchir le graphique avant d’enregistrer le document ?**  
 A: Aucun rafraîchissement supplémentaire n’est nécessaire ; la suppression des séries et l’ajout d’une nouvelle mettent à jour le graphique en interne, et `wordDoc.Save(...)` écrit l’état actuel dans le fichier .docx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

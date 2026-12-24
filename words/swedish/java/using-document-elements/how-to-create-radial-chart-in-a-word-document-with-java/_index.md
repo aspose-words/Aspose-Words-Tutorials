@@ -34,10 +34,6 @@ title: Hur man skapar ett radialdiagram i ett Word‑dokument med Java
 url: /sv/java/using-document-elements/how-to-create-radial-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du ett radialdiagram i ett Word‑dokument med Java
 
 Om du behöver skapa ett radialdiagram i ett Word‑dokument visar den här guiden dig de exakta stegen. Du kommer också att lära dig hur du lägger till diagrammets datamärkningar och infogar seriedata så att diagrammet är redo för presentation.
@@ -190,8 +186,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger vidare på t
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

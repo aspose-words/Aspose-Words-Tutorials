@@ -7,12 +7,7 @@ weight: 14
 url: /ru/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделение и извлечение документов
-
 
 ## Введение
 
@@ -117,9 +112,3 @@ Aspose.Words для Java поддерживает широкий спектр ф
 ### Где я могу получить доступ к документации по Aspose.Words для Java?
 
  Вы можете найти документацию по Aspose.Words для Java[здесь](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

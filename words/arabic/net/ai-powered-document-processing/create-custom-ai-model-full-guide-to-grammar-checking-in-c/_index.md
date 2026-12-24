@@ -54,10 +54,6 @@ title: إنشاء نموذج ذكاء اصطناعي مخصص – دليل كا�
 url: /ar/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نموذج AI مخصص – دليل كامل للتحقق من القواعد في C#
 
 هل تساءلت يومًا كيف **create custom AI model** التي يمكنها اكتشاف أخطاء القواعد في مستندات Word الخاصة بك؟ لست وحدك. في العديد من المشاريع تظهر الحاجة إلى **check grammar with AI**، لكن خدمات السحابة المعتادة تبدو ثقيلة أو مكلفة للغاية.  
@@ -296,8 +292,3 @@ Console.WriteLine("Corrected document saved as output_corrected.docx");
 
 - [خيارات تحميل Aspose – تحميل DOCX بإعدادات خطوط مخصصة](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [تحويل ملف Docx إلى Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm phần trong Word
-
 
 ## Giới thiệu
 
@@ -138,14 +131,3 @@ Không, các phần không thể lồng vào nhau. Tuy nhiên, bạn có thể c
 ### Tôi có thể tìm thêm tài nguyên về Aspose.Words ở đâu?
 
 Để biết thêm thông tin, bạn có thể truy cập [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) hoặc [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8) để được trợ giúp và thảo luận.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

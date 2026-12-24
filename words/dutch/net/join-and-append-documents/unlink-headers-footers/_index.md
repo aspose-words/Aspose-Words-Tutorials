@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopteksten en voetteksten ontkoppelen
 
 ## Invoering
@@ -109,15 +103,3 @@ Absoluut! Aspose.Words voor .NET kan gebruikt worden met elke .NET-taal, inclusi
 
 ### Waar kan ik meer documentatie en ondersteuning vinden voor Aspose.Words voor .NET?  
 Uitgebreide documentatie vindt u op de [Aspose.Words voor .NET-documentatiepagina](https://reference.aspose.com/words/net/), en ondersteuning is beschikbaar op de [Aspose-forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

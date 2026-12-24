@@ -55,10 +55,6 @@ title: PFX sertifikasıyla docx dosyalarını imzalama – adım adım rehber
 url: /tr/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PFX sertifikası ile docx dosyalarını imzalama – adım adım rehber
 
 Programlı olarak **how to sign docx** dosyalarını imzalamanız gerekiyorsa, bu rehber tam adımları gösterir. **sign document pfx** dosyalarını nasıl imzalayacağınızı, XAdES‑EPES'i nasıl yapılandıracağınızı ve doğrulanabilir bir DOCX çıktısı üretmeyi – hepsini saf Java ile – öğreneceksiniz.
@@ -250,8 +246,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Word Belgesini İmzala](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Belgeyi İmzala](/words/hindi/net/programming-with-digital-signatures/sign-document/)
 - [Belgeyi İmzala](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

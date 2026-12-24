@@ -37,10 +37,6 @@ title: Insert Pie Chart in Java – Explode, Rotate & Highlight Slices
 url: /java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Pie Chart in Java – Explode, Rotate & Highlight Slices
 
 Ever needed to **insert pie chart** in a Java report but weren’t sure how to make a single slice pop out? You’re not the only one. Whether you’re building a dashboard, generating an invoice, or just visualizing survey results, a well‑styled pie chart can turn raw numbers into instantly understandable insight.
@@ -216,17 +212,10 @@ Running the program creates a file called **fruit-pie.png**. Open it and you’l
 - The entire chart rotated so “Apples” starts at the 45‑degree position.  
 - The exploded
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Scatter Chart](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Insert Area Chart](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

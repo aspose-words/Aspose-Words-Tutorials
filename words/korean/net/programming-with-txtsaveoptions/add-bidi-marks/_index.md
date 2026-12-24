@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 비디 마크 추가
 
 ## 소개
@@ -98,14 +92,3 @@ Word 문서에 Bidi 마크를 추가하는 것은 텍스트 방향이 다른 언
 
 ### Aspose.Words for .NET에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 Aspose.Words for .NET에 대해 자세히 알아보려면 다음을 참조하세요. [Aspose 문서](https://reference.aspose.com/words/net/) 그리고 접근하세요 [지원 포럼](https://forum.aspose.com/c/words/8) 추가 도움이 필요하면.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

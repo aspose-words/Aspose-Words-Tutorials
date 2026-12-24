@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export záložek záhlaví, zápatí a patičky dokumentu Word do dokumentu PDF
 
 ## Zavedení
@@ -97,14 +91,3 @@ Pokud váš dokument neobsahuje žádné záložky, bude PDF vygenerován bez ob
 ### Mohu tuto metodu použít i pro jiné typy dokumentů, jako je DOCX nebo RTF?
 
 Ano, Aspose.Words pro .NET podporuje různé typy dokumentů, včetně DOCX, RTF a dalších.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

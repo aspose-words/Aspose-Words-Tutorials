@@ -30,10 +30,6 @@ title: spara docx som pdf med Python – konvertera docx till pdf och exportera 
 url: /sv/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # spara docx som pdf – Komplett Python‑guide
 
 Har du någonsin undrat **hur man sparar docx som pdf** utan att förlora de knepiga flytande formerna? Kanske provade du en snabb kopiera‑klistra och fick en förvrängd PDF, eller så började tillgänglighetskontrollen skrika. Du är inte den enda som stöter på den muren.  
@@ -188,8 +184,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man sparar dokument som pdf med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Skapa tillgänglig PDF från DOCX – Komplett guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

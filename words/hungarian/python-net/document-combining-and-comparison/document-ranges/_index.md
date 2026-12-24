@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumtartományok navigálása a precíziós szerkesztéshez
-
 
 ## Bevezetés
 
@@ -159,14 +152,3 @@ Az egyes szakaszok fejléceire és lábléceire egyenként navigálhatsz az Aspo
 ### Hol férhetek hozzá az Aspose.Words Pythonhoz készült dokumentációjához?
 
 Részletes dokumentációért és referenciákért látogasson el a következő oldalra: [itt](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

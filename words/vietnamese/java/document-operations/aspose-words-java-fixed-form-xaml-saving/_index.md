@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Words Java để lưu tài liệu XAML dạng cố định
 
 ## Giới thiệu
@@ -228,13 +221,3 @@ Bọc các khối mã của bạn bằng các câu lệnh try-catch để quản
 
 **3. Tôi có thể sử dụng Aspose.Words cho Java mà không cần giấy phép không?**
 Có, nhưng bạn sẽ phải đối mặt với những hạn chế như hình mờ trên tài liệu. Hãy cân nhắc nộp đơn xin [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) nếu cần thiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

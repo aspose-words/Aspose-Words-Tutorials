@@ -69,10 +69,6 @@ title: حفظ المستند كملف PDF باستخدام Aspose.Words Java –
 url: /ar/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف PDF باستخدام Aspose.Words Java – دليل كامل لإمكانية الوصول
 
 هل تساءلت يومًا كيف **تحفظ المستند كملف PDF** مع الحفاظ على إمكانية الوصول لقارئات الشاشة؟ لست وحدك. يحتاج العديد من المطورين إلى *تحويل docx إلى pdf* مع الالتزام بمعايير PDF/UA‑2، خاصةً عندما يحتوي المصدر على خطوط أفقية يجب وضع العلامات عليها بشكل صحيح. في هذا الدرس سنستعرض الخطوات الدقيقة **لحفظ المستند كملف PDF** باستخدام Aspose.Words for Java، وإضافة إمكانية الوصول إلى PDF تلقائيًا، وضمان أن كل خط أفقي يتم **وضع علامة** عليه كعنصر غير محتوى (artifact).
@@ -272,8 +268,3 @@ public class PdfUaHorizontalRule {
 - [كيفية حفظ المستند كملف pdf باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – تحويل DOCX إلى PDF في Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

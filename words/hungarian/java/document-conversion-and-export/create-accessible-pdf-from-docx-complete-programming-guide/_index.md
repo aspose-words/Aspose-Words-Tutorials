@@ -53,10 +53,6 @@ title: Hozzon létre akadálymentes PDF-et DOCX-ből – teljes programozási ú
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et DOCX‑ből – teljes programozási útmutató
 
 Ha **akadálymentes PDF** fájlokat kell létrehoznia Microsoft Word dokumentumokból, jó helyen jár. Akár egy megfelelőségi szempontból igényes portált épít, akár egyszerűen azt szeretné, hogy minden olvasó – beleértve a képernyőolvasókat is – hozzáférjen a tartalmához, ez a bemutató végigvezeti a DOCX PDF‑re konvertálásán, amely megfelel a PDF/UA‑1 címkézési szabványoknak.
@@ -212,11 +208,6 @@ Most már tudja, hogyan **convert docx to pdf**, **export word to pdf**, és **s
 **Tested with:** Aspose.Words 23.12 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
 ## Gyakran ismételt kérdések
 
 **Q: Használhatom ezt a megközelítést webalkalmazásban?**  
@@ -272,11 +263,3 @@ Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-comp
 - [Java-ban a Docx PDF‑re konvertálása – teljes lépésről‑lépésre útmutató](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 - [Java-val a dokumentum PDF‑ként mentése – teljes lépésről‑lépésre útmutató](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
 - [PDF létrehozása Word‑ből – lépésről‑lépésre útmutató Java fejlesztőknek](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

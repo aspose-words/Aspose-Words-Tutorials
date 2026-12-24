@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書でVBAプロジェクトを作成する
-
 
 ## 導入
 
@@ -146,14 +139,3 @@ VBAモジュールには、手続き型モジュール（関数とサブルー�
 
 ### Aspose.Words for .NET はどこで購入できますか?  
 Aspose.Words for .NETは以下からご購入いただけます。 [購入ページ](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

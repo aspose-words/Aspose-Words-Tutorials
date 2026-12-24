@@ -35,10 +35,6 @@ title: Jak uložit Word jako markdown s podporou tabulek pomocí Aspose.Words
 url: /cs/python/document-conversion/how-to-save-word-as-markdown-with-table-support-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Word jako markdown s podporou tabulek pomocí Aspose.Words
 
 Pokud potřebujete **uložit Word jako markdown** a zachovat rozvržení tabulek, tento návod vám ukáže přesně jak na to. Nastavením možností uložení do Markdown můžete také **exportovat tabulky jako HTML**, což vám poskytne čistý markdown soubor, který správně vykresluje tabulky ve většině markdown prohlížečů.
@@ -167,8 +163,3 @@ Nyní víte, jak **uložit Word jako markdown**, jak nastavit export **tabulek j
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Ukládání obrázků z Wordu – převod Wordu na Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

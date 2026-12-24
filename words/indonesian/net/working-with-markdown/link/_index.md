@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link
 
 ## Perkenalan
@@ -89,14 +83,3 @@ Ya, Anda dapat membuat hyperlink email dengan menggunakan `mailto:` protokol di 
 
 ### Bagaimana jika saya perlu menautkan ke dokumen yang disimpan di layanan cloud?
 Anda dapat menautkan ke URL mana pun, termasuk URL yang menunjuk ke dokumen yang disimpan di layanan cloud, selama URL tersebut dapat diakses.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

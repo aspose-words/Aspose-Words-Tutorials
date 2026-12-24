@@ -23,10 +23,6 @@ title: hur man använder aspose – Konvertera DOCX till Markdown med LaTeX‑ek
 url: /sv/net/programming-with-markdownsaveoptions/how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # så här använder du aspose – Konvertera DOCX till Markdown med LaTeX‑ekvationer
 
 Har du någonsin undrat **hur man använder aspose** för att omvandla en Word‑fil till ren Markdown? Kanske har du stirrat på en .docx full av ekvationer, och det enda exportalternativet du ser är en skrikig PNG. Det är ett vanligt problem, särskilt när du behöver att resultatet ska vara versionskontrollerat eller matas in i en statisk webbplatsgenerator.
@@ -208,8 +204,3 @@ Om du är nyfiken på andra konverteringar, kolla in handledningar om **how to c
 Lycka till med kodningen, och må din Markdown alltid renderas vackert!  
 
 ![how to use aspose to convert docx to markdown](/images/aspose-markdown-conversion.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Benutzerdefinierte Platzierung von Datenbeschriftungen für Diagramme in 
 url: /de/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierte Daten‑Label‑Platzierung für Diagramme in C#
 
 **Custom Data‑Label Placement for Charts** ermöglicht es Ihnen, genau zu steuern, wo jede Beschriftung in einem Diagramm in einem Word‑Dokument erscheint. In diesem Tutorial lernen Sie, wie Sie alle Daten‑Labels jeder Scheibe zentrieren, indem Sie C# und die Aspose.Words‑Diagramm‑API verwenden.
@@ -219,8 +215,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Diagrammdatenbeschriftung anpassen](/words/english/net/programming-with-charts/chart-data-label/)
 - [Zahl der Datenbeschriftungen in einem Diagramm formatieren](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Diagrammdatenbeschriftung](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

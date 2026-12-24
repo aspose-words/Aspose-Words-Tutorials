@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel yang diformat
 
 ## Perkenalan
@@ -183,14 +177,3 @@ Anda bisa mendapatkan dukungan dari [Forum komunitas Aspose](https://forum.aspos
 
 ### Bisakah saya membuat jenis dokumen lain dengan Aspose.Words untuk .NET?
 Ya, Aspose.Words untuk .NET mendukung berbagai format dokumen, termasuk PDF, HTML, dan TXT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

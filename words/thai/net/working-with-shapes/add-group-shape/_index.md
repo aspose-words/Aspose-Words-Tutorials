@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปร่างกลุ่มในเอกสาร Word โดยใช้ Aspose.Words
 
 บทช่วยสอนนี้สาธิตวิธีการสร้างและจัดการรูปร่างกลุ่มในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ด้วยไลบรารีอันทรงพลังนี้ คุณสามารถรวมรูปร่างต่างๆ เช่น คำบรรยายขอบเน้น และปุ่มการกระทำ ให้เป็นรูปร่างกลุ่มเดียวได้อย่างง่ายดาย คู่มือนี้ครอบคลุมทุกขั้นตอน ตั้งแต่การเริ่มต้นเอกสาร การเพิ่มรูปร่าง การกำหนดขนาด และการแทรกรูปร่างกลุ่มลงในไฟล์ Word ของคุณ ในที่สุด ตัวอย่างนี้จะบันทึกเอกสาร โดยแสดงวิธีการผสานรูปร่างแบบไดนามิกเข้ากับเอกสาร Word ได้อย่างราบรื่นเพื่อให้ได้ผลลัพธ์ที่ดึงดูดสายตา  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/add-group-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 
 1. ดาวน์โหลด Aspose.Words สำหรับ .NET:  
@@ -41,12 +29,3 @@
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

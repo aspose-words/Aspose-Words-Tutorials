@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sécuriser les documents avec des mots de passe
 
-
 Exploitez toute la puissance d'Aspose.Words pour Java pour sécuriser vos documents avec des mots de passe. Dans ce guide complet, nous vous accompagnons étape par étape, en vous fournissant le code source et des conseils d'experts. Protégez vos données sensibles en toute simplicité avec Aspose.Words pour Java.
-
 
 ## Introduction
 
@@ -94,14 +86,3 @@ Oui, vous pouvez automatiser le processus de demande de mot de passe à l’aide
 Sécuriser vos documents avec des mots de passe est une étape fondamentale pour la protection des données. Aspose.Words pour Java simplifie ce processus et le rend accessible aux développeurs. En suivant ce guide étape par étape et en utilisant le code source fourni, vous pouvez sécuriser vos précieux documents en toute confiance.
 
 Protégez vos données avec Aspose.Words pour Java et renforcez la sécurité de vos documents dès aujourd'hui.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

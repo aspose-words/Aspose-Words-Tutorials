@@ -34,10 +34,6 @@ title: วิธีสร้างเอกสาร Word ว่างและ�
 url: /th/java/images-shapes/how-to-create-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร Word เปล่าและจัดกลุ่มรูปร่างใน Java
 
 หากคุณต้องการ **สร้างเอกสาร Word เปล่า** อย่างโปรแกรมเมติก คู่มือฉบับนี้จะแสดงวิธีทำโดยใช้ Aspose.Words for Java อย่างละเอียด คุณจะได้เรียนรู้วิธี **จัดกลุ่มรูปร่างใน Word**, ตั้งขนาดของแต่ละรูปร่าง, ใส่สีพื้นหลัง, และ **เพิ่ม child เข้าไปในกลุ่ม** เพื่อให้วัตถุทำงานเป็นหน่วยเดียว
@@ -158,8 +154,3 @@ public class GroupShapesDemo {
 - [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

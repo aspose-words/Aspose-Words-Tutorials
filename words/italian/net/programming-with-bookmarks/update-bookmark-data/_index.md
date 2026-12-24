@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiorna i dati dei segnalibri nel documento Word
 
 ## Introduzione
@@ -132,14 +126,3 @@ Sì, Aspose.Words fornisce il `Remove` metodo sul `Bookmarks` raccolta per l'eli
 ### Ci sono limitazioni per il contenuto dei segnalibri?
 
 Sebbene sia possibile inserire testo e persino HTML formattato nei segnalibri, potrebbero esserci delle limitazioni per oggetti complessi come immagini o tabelle. Consultare la documentazione per dettagli specifici.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

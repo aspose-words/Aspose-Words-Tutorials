@@ -7,12 +7,6 @@
 "weight": 1450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書の分割
 
 Split Documentは、Aspose.Words for .NETライブラリを用いてドキュメントを複数のパーツに分割する方法を解説した包括的なリソースです。チュートリアルでは、詳細なステップバイステップの説明、完全なソースコード例、そしてページ数、セクション数、段落数などの様々な条件に基づいてドキュメントを分割するための実用的なヒントが提供されます。このリソースは、大規模なドキュメントの分割プロセスを自動化し、個々のパーツの管理を簡素化したい開発者にとって不可欠です。Aspose.Words for .NETを使えば、ドキュメントの様々なパーツを簡単に抽出、保存、操作できるため、ドキュメント処理ワークフローの効率と柔軟性が大幅に向上します。
@@ -27,13 +21,3 @@ Split Documentは、Aspose.Words for .NETライブラリを用いてドキュメ
 | [ドキュメントの結合](./merge-documents/) Aspose.Words for .NET の Merge Documents 機能の C# ソース コードを説明するステップ バイ ステップ ガイド |
 | [ページ範囲でWord文書を分割する](./by-page-range/) Aspose.Words for .NET を使用して Word 文書をページ範囲で分割する方法を、詳細なステップバイステップガイドで学習できます。開発者に最適です。 |
 | [ページからPDFを作成 – 特定ページ抽出ガイド](./create-pdf-from-pages-extract-specific-pages-guide/) Aspose.Words for .NET を使用して、指定したページだけを抽出し PDF を作成する方法をステップバイステップで解説します。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

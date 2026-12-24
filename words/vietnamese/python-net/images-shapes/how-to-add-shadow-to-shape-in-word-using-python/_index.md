@@ -36,10 +36,6 @@ title: Cách thêm bóng cho hình dạng trong Word bằng Python
 url: /vi/python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm bóng cho hình dạng trong Word bằng Python
 
 Nếu bạn cần **cách thêm bóng cho hình dạng trong Word**, hướng dẫn này sẽ chỉ cho bạn các bước chính xác với Aspose.Words for Python. Khi kết thúc bài học, bạn sẽ có một tài liệu Word trong đó hình dạng đầu tiên hiển thị bóng đen với độ lệch và độ mờ tùy chỉnh.
@@ -147,17 +143,10 @@ Tiếp theo, hãy thử kết hợp kỹ thuật này với các tùy chọn đ�
 
 *Bạn đã sẵn sàng tự động hoá nhiều tính năng Word hơn? Hãy xem các hướng dẫn của chúng tôi về “cách thay đổi màu nền hình dạng trong Word” và “cách chèn watermark với Aspose.Words”.*
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [How to apply shadow effect to a Word shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [Create Word Document Python – Add Shadow to Shape Guide](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

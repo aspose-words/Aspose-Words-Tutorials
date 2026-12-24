@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nonaktifkan Format Baris, Jeda Antar Halaman
 
 ## Perkenalan
@@ -93,14 +87,3 @@ Anda dapat memeriksa apakah suatu baris memungkinkan pemisahan antar halaman den
 
 ### Apakah ada cara untuk menerapkan pengaturan ini ke semua tabel dalam dokumen?  
 Ya, Anda dapat melakukan pengulangan pada semua tabel dalam dokumen dan menerapkan pengaturan ini pada masing-masing tabel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Lưu docx thành txt – Hướng dẫn C# đầy đủ để xuất côn
 url: /vi/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành txt – Hướng dẫn C# đầy đủ để xuất Word Math thành LaTeX
 
 Bạn đã bao giờ cần **save docx as txt** nhưng vẫn muốn giữ nguyên những công thức phiền phức không? Bạn không phải là người duy nhất. Trong nhiều dự án—cho dù bạn đang xây dựng một kho lưu trữ có thể tìm kiếm, cung cấp dữ liệu cho pipeline machine‑learning, hay chỉ cần một bản dump plain‑text nhanh—việc mất các ký hiệu toán học là một rắc rối thực sự.  
@@ -182,8 +178,3 @@ Nhớ rằng:
 Hãy thử nghiệm: bạn có thể xuất sang Markdown (`.md`) bằng cách thay đổi phần mở rộng tệp và tinh chỉnh `TxtSaveOptions`, hoặc kết hợp cách này với việc tạo PDF để có workflow đầu ra kép. Khả năng là vô hạn, và Aspose.Words sẽ lo phần nặng, để bạn tập trung vào logic ứng dụng.
 
 Có câu hỏi về xử lý bảng, hình ảnh, hay đánh số công thức tùy chỉnh? Hãy để lại bình luận bên dưới, và chúc bạn coding vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

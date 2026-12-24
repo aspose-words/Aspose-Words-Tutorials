@@ -48,10 +48,6 @@ title: Восстановление повреждённого документ�
 url: /ru/python/document-operations/recover-corrupted-word-document-with-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Восстановление повреждённого документа Word – Полное руководство на Python
 
 Вы когда‑нибудь задумывались, как восстановить повреждённый документ Word, когда клиент присылает вам сломанный DOCX? Вы не одиноки. Во многих реальных проектах повреждённый файл может остановить конвейер, но хорошая новость в том, что Aspose.Words for Python делает исправление удивительно простым.
@@ -217,8 +213,3 @@ if __name__ == "__main__":
 - [Восстановление повреждённого DOCX – открытие и загрузка Word документа](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Как реализовать комментарии и ответы в документах Word с помощью Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

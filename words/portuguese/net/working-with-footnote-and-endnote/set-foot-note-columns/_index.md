@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir colunas de notas de rodapé
 
 ## Introdução
@@ -89,14 +83,3 @@ Não, a definição de colunas de notas de rodapé afeta apenas a área de notas
 
 ### Posso visualizar as alterações antes de salvar o documento?  
 Sim, você pode usar as opções de renderização do Aspose.Words para visualizar o documento. No entanto, isso requer etapas e configurações adicionais.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

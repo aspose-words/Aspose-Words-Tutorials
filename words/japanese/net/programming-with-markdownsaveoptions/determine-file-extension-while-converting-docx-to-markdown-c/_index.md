@@ -22,10 +22,6 @@ title: DOCX を Markdown に変換する際のファイル拡張子の判定 –
 url: /ja/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を Markdown に変換しながらファイル拡張子を決定する – 完全ガイド
 
 DOCX を Markdown に変換したときに出てくるすべてのリソースの **ファイル拡張子を決定** する方法を考えたことがありますか？ あなただけではありません。実際のプロジェクトでは **docx を markdown に変換** し、すべての画像を抽出し、チャートは鮮明な SVG ファイルとして保持する必要があります—「resource_3.bin」のような謎のファイルができることは避けたいですよね。
@@ -246,8 +242,3 @@ namespace DocxToMarkdownDemo
 エッジケースに関する質問や独自の調整を共有したい方は、下にコメントを残してください。ハッピーコーディング！
 
 ![ファイル拡張子決定図](determine_file_extension.png){: .align-center alt="ファイル拡張子決定例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

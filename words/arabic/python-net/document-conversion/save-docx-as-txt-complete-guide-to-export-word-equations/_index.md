@@ -40,10 +40,6 @@ title: حفظ ملف docx كـ txt – دليل شامل لتصدير مع
 url: /ar/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ txt – دليل كامل لتصدير معادلات Word
 
 هل تساءلت يومًا كيف **حفظ docx كـ txt** مع الحفاظ على صيغ الرياضيات المزعجة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى مخرجات نصية بسيطة لكنهم لا يزالون يرغبون في أن تُعرض المعادلات بصيغة قابلة للاستخدام.  
@@ -243,8 +239,3 @@ if __name__ == "__main__":
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [حفظ المستند كـ TXT – دليل C# كامل لتحويل DOCX إلى نص عادي](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

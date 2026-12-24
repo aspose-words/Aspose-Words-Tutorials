@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporando objetos OLE e controles ActiveX em documentos do Word
 
-
 Na era digital atual, criar documentos ricos e interativos é crucial para uma comunicação eficaz. O Aspose.Words para Python oferece um poderoso conjunto de ferramentas que permite incorporar objetos OLE (Object Linking and Embedding) e controles ActiveX diretamente em seus documentos do Word. Esse recurso abre um mundo de possibilidades, permitindo a criação de documentos com planilhas, gráficos, multimídia e muito mais integrados. Neste tutorial, mostraremos o processo de incorporação de objetos OLE e controles ActiveX usando o Aspose.Words para Python.
-
 
 ## Introdução ao Aspose.Words para Python
 
@@ -78,14 +70,3 @@ Se o controle ActiveX não estiver funcionando, pode ser devido às configuraç�
 ## Conclusão
 
 Incorporar objetos OLE e controles ActiveX usando o Aspose.Words para Python abre um mundo de possibilidades para a criação de documentos Word dinâmicos e interativos. Seja para incorporar planilhas, multimídia ou formulários interativos, este recurso permite que você comunique suas ideias de forma eficaz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

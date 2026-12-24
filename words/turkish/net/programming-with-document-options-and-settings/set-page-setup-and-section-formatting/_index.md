@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa Düzeni ve Bölüm Biçimlendirmesini Ayarla
 
 ## giriiş
@@ -107,15 +101,3 @@ Evet, Aspose.Words for .NET, .NET Core ile uyumludur ve platformlar arası uygul
 ### Aspose.Words for .NET için desteği nerede bulabilirim?
 
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose.Words destek forumu](https://forum.aspose.com/c/words/8) Sorularınızı sorabileceğiniz ve topluluktan ve Aspose geliştiricilerinden yardım alabileceğiniz bir yer.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

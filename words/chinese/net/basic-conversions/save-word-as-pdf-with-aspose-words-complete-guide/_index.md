@@ -20,10 +20,6 @@ title: 使用 Aspose.Words 将 Word 保存为 PDF – 完全指南
 url: /zh/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 将 Word 保存为 PDF – 完整指南
 
 是否曾经需要即时 **save Word as PDF** 并且担心会缺少字体？你并不孤单——开发者在转换文档时经常会遇到缺失字体的麻烦。在本指南中，我们将演示一个实用的解决方案，它不仅能够 **convert docx to pdf**，还能使用 Aspose.Words 的字体替换警告 **detect missing fonts**。
@@ -249,8 +245,3 @@ class FullDemo
 现在你已经拥有了一套稳固、可用于生产环境的模式，能够 **save Word as PDF**，同时 **detecting missing fonts** 并处理 **Aspose.Words font substitution** 场景。通过附加警告回调、定制字体文件夹，并可选地调整 `PdfSaveOptions`，你可以可靠地 **convert docx to pdf**，并让用户了解可能影响布局精度的任何字体问题。
 
 准备好下一步了吗？尝试并行生成多个文档的 PDF，或探索添加水印和数字签名——这两者都是你刚掌握的代码的直接扩展。祝编码愉快，愿你的 PDF 始终如预期般完美呈现！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Hogyan lehet összefoglalni egy Word-dokumentumot AI szolgáltatókkal C#
 url: /hu/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan összefoglaljunk Word dokumentumot AI szolgáltatókkal C#-ban
 
 Ha **gyorsan szeretnél Word dokumentumot összefoglalni**, ez az útmutató pontosan megmutatja, hogyan. Egy teljes, futtatható példát láthatsz, amely lehetővé teszi az **AI szolgáltató kiválasztását** (OpenAI vagy Google) és egy **nagy dokumentum összefoglalása** szituáció kezelését anélkül, hogy elhagynád a fejlesztői környezetet.
@@ -236,8 +232,3 @@ Boldog kódolást, és élvezd az AI‑vezérelt dokumentum‑összefoglalás er
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

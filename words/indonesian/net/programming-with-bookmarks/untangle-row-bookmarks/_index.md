@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguraikan Penanda Baris Dalam Dokumen Word
 
 ## Perkenalan
@@ -142,9 +138,3 @@ Saat ini, kode tersebut berfokus pada mengurai kekusutan bookmark yang tersebar 
 ### Apakah ada batasan dalam menggunakan pendekatan ini?
 
 Pendekatan ini mengasumsikan bahwa bookmark terdefinisi dengan baik di dalam sel tabel. Jika penanda ditempatkan di luar sel atau di lokasi yang tidak terduga, proses penguraian mungkin tidak berfungsi sebagaimana mestinya.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

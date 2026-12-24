@@ -52,10 +52,6 @@ title: Aspose.Words を使用して Word 文書から LaTeX をエクスポー�
 url: /ja/python/document-conversion/how-to-export-latex-from-word-documents-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word 文書から LaTeX をエクスポートする方法
 
 Word 文書から LaTeX をエクスポートする必要は、数式コンテンツを学術論文で再利用したいときに一般的です。Office Math オブジェクトを保持しながら DOCX を LaTeX に変換したい場合、本チュートリアルでは Aspose.Words for Python を使用した正確な手順を解説します。
@@ -223,8 +219,3 @@ for i, eq in enumerate(eqs, 1):
 - [DOCX を TXT として保存 – Word の数式を LaTeX にエクスポート](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
 - [docx を txt に変換 – Word の数式を LaTeX としてエクスポート](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
 - [Word の数式を LaTeX に変換する方法 – TXT として保存](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

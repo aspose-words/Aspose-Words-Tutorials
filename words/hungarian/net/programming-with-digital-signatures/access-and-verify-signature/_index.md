@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférés és aláírás ellenőrzése Word-dokumentumban
 
 ## Bevezetés
@@ -98,7 +92,6 @@ Ez a kód végigmegy a dokumentumban található összes digitális aláíráson
 
 Miután minden beállított, itt az ideje futtatni a kódot és megnézni az eredményeket.
 
-
 1. A program futtatásához nyomd meg az F5 billentyűt, vagy kattints a Start gombra a Visual Studioban.
 2. Ha a dokumentum digitálisan alá van írva, az aláírás részletei megjelennek a konzolon.
 
@@ -157,14 +150,3 @@ Ideiglenes Aspose.Words for .NET licencet szerezhet be a következő címen: [it
 ### Hol találok további dokumentációt az Aspose.Words for .NET-ről?
 
 Az Aspose.Words for .NET részletes dokumentációját itt találja: [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

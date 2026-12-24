@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 북마크된 텍스트 추가
 
 ## 소개
@@ -130,14 +124,3 @@ dstDoc.Save("appended_document.docx");
 
 ### 북마크의 텍스트를 새 섹션에 추가해야 하는 경우는 어떻게 되나요?
 대상 문서에 새 섹션을 만들고 거기에 텍스트를 추가할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,23 +46,11 @@ og_description: 向特定段落添加作者批注，并使用 Aspose.Words 将�
 og_image_alt: 指南：展示如何使用 Aspose.Words for .NET 向 Word 文档的段落添加批注
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文档的特定段落中插入 Comment。
 使用 Aspose.Words for .NET，您可以以编程方式向 Word 文件添加批注。本教程演示了创建新文档、插入三个段落、定位第二个段落，并附加包含作者和日期信息的批注。最后，文档以保留批注的方式保存为 DOCX 文件。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -102,12 +90,3 @@ A: 在此代码片段中，批注通过 `AppendChild` 链接到整个 `Paragraph
 
 **Q: 我需要手动插入批注标记吗，还是 `AppendChild` 会自动处理？**  
 A: `AppendChild` 将 `Comment` 节点添加到段落的子集合中，Aspose.Words 会在文档保存时自动生成所需的批注开始/结束标记。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daftar Gunakan Gaya Tujuan
 
 ## Perkenalan
@@ -100,15 +94,3 @@ ImportFormatOptions memungkinkan Anda menentukan bagaimana format ditangani saat
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Words?
 Anda bisa mendapatkan dukungan dari [Forum Aspose.Words](https://forum.aspose.com/c/words/8), tempat Anda dapat mengajukan pertanyaan dan mendapatkan bantuan dari komunitas dan pengembang Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

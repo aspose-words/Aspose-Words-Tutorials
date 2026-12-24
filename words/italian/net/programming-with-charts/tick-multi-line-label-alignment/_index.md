@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allineamento delle etichette multi-linea in un grafico
 
 ## Introduzione
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Passaggio 1: imposta la directory dei documenti
 
 Per prima cosa, dobbiamo specificare il percorso della directory del documento. È qui che verrà salvato il documento Word.
-
 
 Definiamo il percorso della directory dei documenti. Sostituisci `"YOUR DOCUMENT DIRECTORY"` con il percorso effettivo in cui vuoi salvare il documento.
 
@@ -133,14 +126,3 @@ Puoi ottenere supporto da [Forum della comunità Aspose](https://forum.aspose.co
 ### Quali sono i requisiti di sistema per Aspose.Words per .NET?
 
 Aspose.Words per .NET richiede un ambiente .NET. I requisiti di sistema specifici sono disponibili nella [documentazione](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

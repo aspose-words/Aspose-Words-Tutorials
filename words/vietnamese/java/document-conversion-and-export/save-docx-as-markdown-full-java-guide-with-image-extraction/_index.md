@@ -53,10 +53,6 @@ title: Lưu docx thành markdown – Hướng dẫn Java đầy đủ kèm tríc
 url: /vi/java/document-conversion-and-export/save-docx-as-markdown-full-java-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành markdown – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách lưu docx thành markdown** mà không mất các hình ảnh nhúng chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần chuyển các tài liệu Word phong phú thành các tệp Markdown nhẹ nhàng trong khi vẫn giữ nguyên hình ảnh. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế bằng cách sử dụng Aspose.Words for Java, và đồng thời trả lời câu hỏi “**cách trích xuất hình ảnh docx**” đang lưu lại.
@@ -236,8 +232,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

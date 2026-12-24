@@ -35,10 +35,6 @@ title: การจัดตำแหน่งป้ายข้อมูลแ�
 url: /th/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวางตำแหน่ง Data‑Label แบบกำหนดเองสำหรับแผนภูมิใน C#
 
 **Custom Data‑Label Placement for Charts** ช่วยให้คุณควบคุมตำแหน่งที่แต่ละป้ายแสดงบนแผนภูมิในเอกสาร Word ได้อย่างแม่นยำ ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีการจัดศูนย์ป้ายข้อมูลทั้งหมดบนแต่ละส่วนโดยใช้ C# และ Aspose.Words chart API.
@@ -204,8 +200,3 @@ class Program
 - [ปรับแต่ง Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [จัดรูปแบบ Number Of Data Label ในแผนภูมิ](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

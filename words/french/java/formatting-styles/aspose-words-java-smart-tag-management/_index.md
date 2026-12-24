@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création de balises intelligentes dans Aspose.Words Java : guide complet
 
 Dans le domaine de l'automatisation des documents, la création et la gestion de balises intelligentes peuvent changer la donne. Ce guide complet vous explique comment utiliser Aspose.Words pour Java pour créer, supprimer et manipuler des balises intelligentes, et enrichir vos documents d'éléments dynamiques comme des dates ou des cours boursiers.
@@ -219,13 +212,3 @@ A : Assurez-vous que les exceptions sont correctement gérées et vérifiez que
 
 **Q : Quelles sont les fonctionnalités avancées d’Aspose.Words Java ?**
 A : Explorez la personnalisation des documents, l’intégration avec d’autres logiciels et bien plus encore pour des fonctionnalités améliorées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

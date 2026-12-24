@@ -22,11 +22,6 @@ title: Vytvořte obdélníkový tvar ve Wordu pomocí Aspose.Words – krok za k
 url: /cs/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obdélníkového tvaru ve Wordu s Aspose.Words – krok za krokem průvodce
 
 Už jste někdy potřebovali **vytvořit obdélníkový tvar** v souboru Word, ale nebyli jste si jisti, kde začít? Nejste jediní – vývojáři se často ptají: „jak přidat stín k tvaru a zároveň zachovat editovatelnost dokumentu?“ V tomto tutoriálu na to odpovíme a také vám ukážeme **jak přidat stín**, **nastavit velikost tvaru** a **uložit Word dokument** v jednom plynulém postupu.
@@ -188,8 +183,3 @@ Nyní víte, jak **vytvořit obdélníkový tvar** v souboru Word pomocí Aspose
 Jste připraveni na další výzvu? Zkuste nahradit obdélník tvarem se zaoblenými rohy, experimentujte s různými barvami stínů nebo vložte tvar do buňky tabulky. Každá úprava posiluje stejné základní koncepty, které jsme zde probírali.
 
 Pokud se vám tento průvodce líbil, sdílejte ho, zanechte komentář s vlastními variantami nebo prozkoumejte naše další tutoriály o automatizaci Wordu, například vkládání obrázků nebo generování tabulek pomocí Aspose.Words. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum beszúrása cserekor
 
 ## Bevezetés
@@ -177,14 +171,3 @@ Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose.Words fór
 
 ### Megtarthatom a beszúrt dokumentum formázását?
 Igen, a `NodeImporter` Az osztály lehetővé teszi a formázás kezelésének meghatározását, amikor a csomópontokat egyik dokumentumból a másikba importáljuk.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar marcadores de encabezado y pie de página de un documento de Word a un documento PDF
 
 ## Introducción
@@ -97,14 +91,3 @@ Si su documento no tiene marcadores, el PDF se generará sin ningún contorno. A
 ### ¿Puedo utilizar este método para otros tipos de documentos como DOCX o RTF?
 
 Sí, Aspose.Words para .NET admite varios tipos de documentos, incluidos DOCX, RTF y otros.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

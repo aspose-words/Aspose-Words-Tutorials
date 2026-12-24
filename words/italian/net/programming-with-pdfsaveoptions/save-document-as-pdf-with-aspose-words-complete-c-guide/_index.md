@@ -22,15 +22,6 @@ title: Salva documento come PDF con Aspose.Words – Guida completa C#
 url: /it/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva documento come PDF con Aspose.Words – Guida completa in C#
 
 Ti è mai capitato di dover **salvare un documento come PDF** senza essere sicuro di mantenere intatti tutti i caratteri? Non sei solo. In molti progetti aziendali i file Word che riceviamo fanno riferimento a font che semplicemente non sono installati sul server, e la conversione li sostituisce silenziosamente.  
@@ -233,8 +224,3 @@ Abbiamo appena percorso un workflow **save document as PDF** che non solo conver
 Per riassumere in una frase: *Carica il file Word, collega una collezione di avvisi, salva come PDF, poi itera gli avvisi per registrare eventuali sostituzioni di font.*  
 
 Se desideri **convert Word to PDF** in altri contesti, considera le opzioni avanzate di Aspose.Words come `PdfSaveOptions` per la compressione delle immagini, la conformità PDF/A o le firme digitali.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

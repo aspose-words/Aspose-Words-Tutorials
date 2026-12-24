@@ -51,10 +51,6 @@ title: كيفية تعديل المخطط في مستند Word باستخدام 
 url: /ar/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل المخطط في مستند Word باستخدام Java
 
 إذا كنت بحاجة إلى **كيفية تعديل المخطط** في ملف Word، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعلم كيفية تحديث إعدادات المخطط، تمكين خطوط الشبكة للمخطط، تغيير خيارات المخطط، وأخيرًا **حفظ المستند المحدث** دون فقدان أي تنسيق.
@@ -272,8 +268,3 @@ Aspose.Words يج abstracts تنسيق الملف، لذا تعمل الشيفر
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [كيفية حفظ المستند كملف PDF باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [تعيين الخيارات الافتراضية لتسميات البيانات في المخطط](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Dokumentum mentése TXT formátumban – Word-matematikai képletek expor
 url: /hu/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése TXT‑ként – Word Math exportálása LaTeX‑be az Aspose.Words segítségével
 
 Valaha szükséged volt **dokumentum mentése txt‑ként**‑re, de aggódtál, hogy az Office Math egyenleteid összekuszálódott szöveggé válnak? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja *Word konvertálása txt‑re*‑t, és az egyenleteket olvashatóan tartani. A jó hír? Az Aspose.Words for Python segítségével exportálhatod ezeket az egyenleteket tiszta LaTeX‑be, így a kapott szövegfájl emberi‑barát és készen áll a további feldolgozásra.
@@ -177,8 +173,3 @@ Innen kiindulva **Word‑ot txt‑re konvertálhatsz** tömegesen, integrálhato
 További kérdésed van arról, *hogyan exportáljunk matematikát* más formátumokból, vagy segítségre van szükséged a szkript finomhangolásához a saját munkafolyamatodhoz? Hagyj egy megjegyzést, és jó kódolást!
 
 ![Word dokumentum mentése TXT fájlba LaTeX matematikai exporttal](https://example.com/images/save-doc-txt-latex.png "Kép, amely a konverzió után a LaTeX egyenletekkel ellátott output.txt fájlt mutatja – dokumentum mentése txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

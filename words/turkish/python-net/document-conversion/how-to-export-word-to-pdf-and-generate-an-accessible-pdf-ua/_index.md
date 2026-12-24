@@ -50,10 +50,6 @@ title: Word'ü PDF'ye nasıl dışa aktarır ve erişilebilir bir PDF/UA oluştu
 url: /tr/python/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PDF'ye dışa aktarma ve erişilebilir PDF/UA oluşturma
 
 Word'ü PDF'ye dışa aktarırken dosyanın erişilebilir kalmasını istiyorsanız, bu kılavuz Aspose.Words ile bunu nasıl yapacağınızı gösterir. Bir Word belgesini nasıl yükleyeceğinizi, docx'i PDF'ye dönüştüreceğinizi ve sadece birkaç satır kodla erişilebilir bir PDF/UA oluşturacağınızı öğreneceksiniz.
@@ -235,8 +231,3 @@ Artık **Word'ü PDF'ye dışa aktarma** ve Aspose.Words ile PDF/UA‑uyumlu bir
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları kapsayan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Export Word Document Structure to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

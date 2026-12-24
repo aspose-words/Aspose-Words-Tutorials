@@ -55,10 +55,6 @@ title: Python'da şekle gölge ekleme – tam Aspose.Words rehberi
 url: /tr/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şekle gölge ekleme Python’da – tam Aspose.Words rehberi
 
 Bir Word belgesine **şekle gölge eklemeniz** gerekiyorsa, bu öğretici Aspose.Words for Python ile bunu tam olarak nasıl yapacağınızı gösterir. Rapor oluşturucu ya da belge‑şablonlama hizmeti geliştiriyor olun, şekle gölge eklemeyi, şekle bulanıklık uygulamayı ve gölgenin görünümünü sadece birkaç satır kodla ince ayarlamayı öğreneceksiniz.
@@ -275,8 +271,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [Aspose.Words ile Word'de Dikdörtgen Şekil Oluşturma – Adım‑adım kılavuz](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

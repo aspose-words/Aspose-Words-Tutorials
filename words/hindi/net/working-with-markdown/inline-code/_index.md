@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इनलाइन कोड
 
 ## परिचय
@@ -121,14 +115,3 @@ Aspose.Words में, आप एक समय में केवल एक �
 
 ### क्या मैं अन्य दस्तावेज़ प्रारूपों के लिए Aspose.Words का उपयोग कर सकता हूँ?
 Aspose.Words को खास तौर पर Word दस्तावेज़ों के लिए डिज़ाइन किया गया है। अन्य फ़ॉर्मेट के लिए, आपको अलग-अलग लाइब्रेरी का इस्तेमाल करना पड़ सकता है या दस्तावेज़ों को संगत फ़ॉर्मेट में बदलना पड़ सकता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

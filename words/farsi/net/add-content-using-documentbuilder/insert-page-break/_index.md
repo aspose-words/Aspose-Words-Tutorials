@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # درج شکست صفحه در یک سند Word با Aspose.Words برای .NET
 در این آموزش تعاملی، یاد می‌گیرید چگونه به‌صورت برنامه‌نویسی‌شده، شکست صفحه را به یک سند Word با استفاده از Aspose.Words برای .NET اضافه کنید. با ایجاد یک شیء Document و استفاده از DocumentBuilder می‌توانید مکان شروع صفحات جدید را کنترل کنید که برای قالب‌بندی گزارش‌ها، فاکتورها یا هر سند چندبخشی ضروری است. مثال گام‌به‌گام را دنبال کنید تا کد را در عمل ببینید و فایل حاصل را پیش‌نمایش کنید.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: اگر dataDir اسلش پایانی نداشته باشد، نام فایل 
 
 **Q: آیا می‌توانم از همان نمونهٔ DocumentBuilder برای وارد کردن چندین شکست در سراسر سند استفاده کنم؟**
 A: بله، می‌توان از همان DocumentBuilder به‌صورت مکرر استفاده کرد؛ هر بار فراخوانی InsertBreak یک شکست را در موقعیت فعلی نشانگر builder وارد می‌کند.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

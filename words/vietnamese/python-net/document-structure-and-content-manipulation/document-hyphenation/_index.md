@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý ngắt dòng và luồng văn bản trong tài liệu Word
 
 Ngắt dòng và luồng văn bản là những khía cạnh quan trọng khi tạo các tài liệu Word có cấu trúc tốt và trông chuyên nghiệp. Cho dù bạn đang chuẩn bị báo cáo, bài thuyết trình hay bất kỳ loại tài liệu nào khác, việc đảm bảo văn bản chảy liền mạch và ngắt dòng được xử lý phù hợp có thể cải thiện đáng kể khả năng đọc và tính thẩm mỹ của nội dung của bạn. Trong bài viết này, chúng ta sẽ khám phá cách quản lý ngắt dòng và luồng văn bản hiệu quả bằng cách sử dụng API Aspose.Words for Python. Chúng ta sẽ đề cập đến mọi thứ, từ hiểu về ngắt dòng cho đến triển khai nó theo chương trình trong tài liệu của bạn.
@@ -135,15 +129,3 @@ Sử dụng cài đặt khoảng cách dòng trong Aspose.Words cho Python để
 ### Tôi có thể truy cập tài liệu Aspose.Words cho Python ở đâu?
 
 Bạn có thể truy cập tài liệu API tại [https://reference.aspose.com/words/python-net/](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

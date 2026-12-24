@@ -50,10 +50,6 @@ title: 將 docx 轉換為 markdown 時如何設定解析度
 url: /zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在將 docx 轉換為 markdown 時設定解析度
 
 是否曾需要 **將 docx 轉換為 markdown**，卻不確定哪個函式庫能同時處理方程式、圖片與格式而不讓人頭疼？你並不孤單。無論是在靜態網站產生器、文件管線，或只是想把內容搬移到版本控制友善的格式，將 Word 檔案轉成乾淨的 Markdown 都是常見需求。
@@ -249,11 +245,3 @@ A: 從 22.9 版起已支援 Office Math 的 LaTeX 匯出，最新的 24.x 版更
 - [How To Convert Docx To Markdown Using Aspose Words For Java](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Convert Docx To Markdown Export Math Equations To Latex With](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Convert Docx To Markdown Java Guide With Image Extraction](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

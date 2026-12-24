@@ -26,10 +26,6 @@ title: Πώς να εξάγετε LaTeX από DOCX – Οδηγός βήμα‑
 url: /el/net/programming-with-txtsaveoptions/how-to-export-latex-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε LaTeX από DOCX – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε LaTeX** από ένα έγγραφο Word χωρίς να τρελαθείτε; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές χρειάζεται να εξάγουν εξισώσεις από αρχεία *.docx* και να τις βάλουν σε αγωγούς απλού‑κειμένου, και η συνηθισμένη μέθοδος copy‑paste γρήγορα γίνεται εφιάλτης.
@@ -173,8 +169,3 @@ txtSaveOptions.OfficeMathExportMode = OfficeMathExportMode.Text;
 - Ρίξτε μια ματιά στη λειτουργία **MailMerge** του Aspose.Words για δημιουργία πολλαπλών αρχείων DOCX προγραμματιστικά, και στη συνέχεια μαζική μετατροπή τους με την προσέγγιση που δείξαμε.
 
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο, πειραματιστείτε, και αφήστε το LaTeX να ρέει! Καλό κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Jak vložit elipsové a obdélníkové tvary do skupinového tvaru pomoc�
 url: /cs/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit elipsu a obdélníkové tvary do skupinového tvaru pomocí Aspose.Words
 
 Pokud potřebujete vědět **jak vložit elipsu** do dokumentu Word programově, tento průvodce ukazuje kompletní postup. Také uvidíte **jak přidat obdélník** tvar, naučíte se **přesunout kurzor na tvar** a objevíte **jak vytvořit skupinový tvar**, který obsahuje více kreslicích objektů.
@@ -170,8 +166,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vytvořit prázdný dokument Word a přidat skrytý elipsový tvar v C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [Jak vytvořit docx se skupinovým tvarem a přidat interaktivní ovládací prvky v C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

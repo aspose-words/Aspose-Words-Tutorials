@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Bagian
 
 ## Perkenalan
@@ -55,7 +49,6 @@ Setelah bagian tersebut teridentifikasi, saatnya untuk menghapusnya.
 doc.FirstSection.Remove();
 ```
 
-
 ## Kesimpulan
 
 Memanipulasi dokumen Word secara terprogram dapat menghemat banyak waktu dan tenaga Anda. Dengan Aspose.Words untuk .NET, tugas seperti menghapus bagian menjadi mudah. Ingatlah untuk menjelajahi [dokumentasi](https://reference.aspose.com/words/net/) untuk membuka fitur yang lebih hebat lagi. Selamat membuat kode!
@@ -76,14 +69,3 @@ Tentu saja! Aspose.Words mendukung berbagai format termasuk DOCX, PDF, HTML, dan
 
 ### Di mana saya bisa mendapatkan bantuan jika saya mengalami masalah?
 Anda bisa mendapatkan dukungan dari komunitas Aspose [Di Sini](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

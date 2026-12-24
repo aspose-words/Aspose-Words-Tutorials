@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # केवल पढ़ने का प्रतिबंध हटाएं
 
 ## परिचय
@@ -122,14 +116,3 @@ The `doc.Protect(ProtectionType.NoProtection)` यह विधि यह सु
 ### यदि दस्तावेज़ पासवर्ड से सुरक्षित है और मुझे पासवर्ड नहीं पता तो क्या होगा?
 
 दुर्भाग्य से, किसी भी प्रतिबंध को हटाने के लिए आपको पासवर्ड जानना आवश्यक है। पासवर्ड के बिना, आप सुरक्षा सेटिंग को संशोधित नहीं कर पाएंगे।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Word を PDF にエクスポートし、アクセシブルな PDF/UA を�
 url: /ja/python/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を PDF にエクスポートし、アクセシブルな PDF/UA を生成する方法
 
 ファイルをアクセシブルな状態で Word を PDF にエクスポートする必要がある場合、このガイドでは Aspose.Words を使用した手順を示します。Word ドキュメントの読み込み、docx から PDF への変換、そして数行のコードでアクセシブルな PDF/UA を生成する方法を学びます。
@@ -230,8 +226,3 @@ Saved plain PDF to 'YOUR_DIRECTORY\plain.pdf'.
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [Word 文書構造を PDF 文書にエクスポート](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

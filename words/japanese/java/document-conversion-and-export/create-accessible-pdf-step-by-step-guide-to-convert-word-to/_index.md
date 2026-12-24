@@ -20,10 +20,6 @@ title: アクセシブルPDFを作成 – WordからPDFへのステップバイ�
 url: /ja/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アクセシブルPDFの作成 – 完全ガイド
 
 Wordドキュメントから**アクセシブルPDFを作成**したいと思ったことはありますか、しかしどのAPI設定が実際にPDF/UA準拠を保証するのか分からなかったことはありませんか？ あなただけではありません。多くの企業では、見た目のレイアウトが完璧でも、アクセシビリティ用のタグが付いていないPDFは法務チームに却下されます。  
@@ -199,8 +195,3 @@ Java を使って Word 文書から **アクセシブルPDF** を作成する方
 ![Screenshot of an accessible PDF opened in Adobe Acrobat showing the PDF/UA tag in the document properties](/images/accessible-pdf-properties.png){: .center-image alt="AcrobatでのアクセシブルPDF例"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Stilen und Designs in Aspose.Words für Java
-
 
 ## Einführung in die Verwendung von Stilen und Designs in Aspose.Words für Java
 
@@ -121,7 +114,6 @@ In diesem Code erstellen wir einen benutzerdefinierten Absatzstil und fügen ein
 
 Dieses Handbuch behandelt die Grundlagen der Arbeit mit Stilen und Designs in Aspose.Words für Java. Sie haben gelernt, wie Sie Stile abrufen und kopieren, Designs verwalten und Stiltrennzeichen einfügen, um optisch ansprechende und gut formatierte Dokumente zu erstellen. Experimentieren Sie mit diesen Techniken, um Ihre Dokumente Ihren Anforderungen entsprechend anzupassen.
 
-
 ## Häufig gestellte Fragen
 
 ### Wie kann ich Designeigenschaften in Aspose.Words für Java abrufen?
@@ -135,14 +127,3 @@ Sie können Designeigenschaften festlegen, indem Sie die Eigenschaften des Desig
 ### Wie kann ich Stiltrennzeichen verwenden, um Stile innerhalb desselben Absatzes zu wechseln?
 
 Sie können Stiltrennzeichen einfügen, indem Sie `insertStyleSeparator` Methode der `DocumentBuilder` Klasse.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi ai segnalibri le colonne della tabella nel documento Word
 
 ## Introduzione
@@ -133,15 +127,3 @@ Puoi ottenere supporto dalla comunità e dagli esperti di Aspose visitando il [f
 
 ### È disponibile una versione di prova di Aspose.Words per .NET?
 Sì, puoi ottenere una prova gratuita da [Qui](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

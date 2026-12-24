@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với mục lục
 
 Hướng dẫn Aspose.Words for .NET về Xử lý Words với mục lục hướng dẫn bạn các bước để thao tác và tùy chỉnh mục lục trong tài liệu Word của bạn. Bạn sẽ học cách tạo, cập nhật và tùy chỉnh mục lục để sắp xếp nội dung tài liệu của mình một cách hiệu quả.
@@ -26,14 +20,3 @@ Cho dù bạn là người mới bắt đầu hay là nhà phát triển giàu k
 | --- | --- |
 | [Thay đổi kiểu Toc trong tài liệu Word](./change-style-of-toc-level/) | Tìm hiểu cách thay đổi kiểu TOC trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước này. Tùy chỉnh TOC của bạn một cách dễ dàng. |
 | [Thay đổi điểm dừng tab Toc trong tài liệu Word](./change-toc-tab-stops/) | Tìm hiểu cách thay đổi điểm dừng tab TOC trong tài liệu Word bằng Aspose.Words cho .NET. Hướng dẫn từng bước này sẽ giúp bạn tạo Mục lục trông chuyên nghiệp. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Buat dokumen Word kosong dan tambahkan bentuk berwarna dengan Aspose.Word
 url: /id/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word kosong dan tambahkan bentuk berwarna dengan Aspose.Words
 
 Jika Anda perlu **membuat dokumen Word kosong** secara programatis, panduan ini menunjukkan cara melakukannya dengan Aspose.Words. Anda akan belajar cara **mengatur ukuran bentuk**, **mengatur posisi bentuk**, **mengatur warna bentuk**, dan akhirnya **menyimpan file docx** tanpa meninggalkan IDE Anda.
@@ -250,8 +246,3 @@ Silakan bereksperimen dengan warna, ukuran, dan logika tata letak yang berbeda u
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

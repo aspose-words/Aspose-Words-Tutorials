@@ -20,10 +20,6 @@ title: 使用 Aspose.Words 在 Word 中创建矩形形状 – 步骤指南
 url: /zh/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 Aspose.Words 创建矩形形状 – 步骤指南
 
 是否曾经需要在 Word 文件中 **创建矩形形状**，但不知从何入手？你并非唯一遇到此问题的开发者——大家常问：“如何为形状添加阴影并保持文档可编辑？”本教程将为你解答，并演示 **如何添加阴影**、**设置形状大小**以及 **保存 Word 文档** 的完整流程。
@@ -185,8 +181,3 @@ class Program
 准备好迎接下一个挑战了吗？尝试将矩形换成圆角形状，实验不同的阴影颜色，或将形状嵌入表格单元格中。每一次微调都在巩固我们在本指南中覆盖的核心概念。
 
 如果你觉得本指南对你有帮助，请分享、留下你的变体评论，或浏览我们关于 Word 自动化的其他教程，例如插入图像或使用 Aspose.Words 生成表格。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

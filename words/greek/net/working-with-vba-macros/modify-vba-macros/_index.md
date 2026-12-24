@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τροποποίηση μακροεντολών VBA ενός εγγράφου του Word
 
 ## Εισαγωγή
@@ -138,14 +132,3 @@ doc.Save(dataDir + "WorkingWithVba.ModifyVbaMacros.docm");
 
 ### Πού μπορώ να αγοράσω το Aspose.Words για .NET;  
 Μπορείτε να αγοράσετε το Aspose.Words για .NET από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: 使用 Aspose.Words 將 Word 另存為 PDF – 完整 Java 指南
 url: /zh-hant/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 另存為 PDF – 完整 Java 指南
 
 是否曾在 Java 應用程式中需要 **將 Word 另存為 PDF**，卻不確定該選擇哪個函式庫？你並不孤單。許多開發者在轉換 DOCX 檔案且要保留版面配置時，尤其是當文件中有浮動圖形時，常會遇到困難。
@@ -252,8 +248,3 @@ public class PdfFloatingShapeTagDemo {
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Přidat ovládací prvek obsahu do dokumentu Word pomocí Aspose.Words
 url: /cs/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání ovládacího prvku obsahu do dokumentu Word pomocí Aspose.Words
 
 Pokud potřebujete **přidat ovládací prvek obsahu do dokumentu Word** programově, tento tutoriál vám přesně ukáže, jak to provést pomocí Aspose.Words pro .NET. Ať už vytváříte službu pro generování dokumentů nebo automatizujete tvorbu formulářů, naučíte se vložit prostý textový Structured Document Tag (SDT) a přiřadit mu smysluplný název.
@@ -225,8 +221,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidání obsahu pomocí Document Builder v Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/)
 - [Vložení vloženého obrázku do dokumentu Word pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Vytvoření dokumentu Word s tabulkou pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

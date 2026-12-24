@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Důrazy
 
 ## Zavedení
@@ -132,14 +126,3 @@ Rozhodně! Můžete navštívit [Fórum podpory Aspose.Words](https://forum.aspo
 
 ### Jak získám dočasnou licenci pro Aspose.Words pro .NET?
 Můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) zhodnotit všechny možnosti knihovny.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Obnovení poškozeného DOCX v Javě – Kompletní programovací průvod
 url: /cs/java/document-loading-and-saving/recover-corrupted-docx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovit poškozený DOCX v Javě – Kompletní programovací průvodce
 
 Už jste někdy zkusili otevřít DOCX, který najednou odmítá načíst? Pravděpodobně se díváte na *poškozený* soubor a přemýšlíte, jestli je ještě naděje. **Obnovit poškozené docx** soubory v Javě je snazší, než si myslíte – Aspose.Words vám poskytuje vestavěný obnovovací engine, který dokáže automaticky vyčistit většinu problémů.
@@ -298,8 +294,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [How to Merge Multiple DOCX Files Using Aspose.Words for Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

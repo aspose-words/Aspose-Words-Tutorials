@@ -19,10 +19,6 @@ title: 如何從 Word 匯出 Markdown – 完整 C# 指南
 url: /zh-hant/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 從 Word 匯出 Markdown
 
 有沒有想過 **如何從 Word 文件匯出 Markdown** 同時不遺失珍貴的圖片？你並不是唯一有此疑問的人——開發者常常會問 *「能否把 Word 轉成 Markdown，且圖片仍保留在安全的雲端？」* 簡短的答案是 **可以**，而詳細的答案則是一段整潔的 C# 程式碼，幫你完成繁重的工作。
@@ -192,8 +188,3 @@ WordToMarkdownConverter.Convert(
 準備好進一步行動了嗎？試著把佔位的 `UploadToCloud` 換成真實的 Azure Blob 呼叫，或針對大量批次實作非同步上傳。模式不變，只有儲存細節會改變。
 
 如果在實作過程中遇到任何問題，歡迎在下方留言——祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Come utilizzare il traduttore per automatizzare la traduzione dei documen
 url: /it/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come utilizzare il traduttore per automatizzare la traduzione di documenti in C#
 
 Se hai bisogno di **how to use translator** per una conversione linguistica rapida e affidabile, questa guida ti mostra esattamente come fare. Vedrai come tradurre un file DOCX in spagnolo usando il modello generativo di Google, trasformando un flusso di lavoro manuale di copia‑incolla in una pipeline di traduzione di documenti completamente automatizzata.
@@ -197,8 +193,3 @@ Sentiti libero di sperimentare con altre lingue, aggiungere gestione degli error
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Documento Word - Come rimuovere il contenuto](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

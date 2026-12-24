@@ -7,12 +7,7 @@ weight: 10
 url: /nl/python-net/data-visualization-and-formatting/visualize-data-document-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevens visualiseren met dynamische documentdiagrammen
-
 
 ## Invoering
 
@@ -125,9 +120,3 @@ kunt uw document in verschillende formaten opslaan, waaronder DOCX en PDF.
 
 ### Waar kan ik toegang krijgen tot Aspose.Words-bronnen?
  Toegang tot Aspose.Words-bronnen en documentatie op:[hier](https://reference.aspose.com/words/python-net/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Aspose.Words के साथ Word में पाई चार्ट �
 url: /hi/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ Word में पाई चार्ट डालें – पूर्ण गाइड
 
 क्या आपको कभी Word रिपोर्ट में **पाई चार्ट डालने** की ज़रूरत पड़ी है लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं। कई बिज़नेस ऐप्स में पाई चार्ट का विज़ुअल इम्पैक्ट डेटा को तुरंत समझने योग्य बनाता है, और Aspose.Words कुछ ही कोड लाइनों से इसे संभव बनाता है।
@@ -227,8 +223,3 @@ namespace PieChartDemo
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

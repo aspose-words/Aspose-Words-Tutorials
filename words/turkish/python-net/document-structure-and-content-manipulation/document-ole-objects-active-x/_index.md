@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgelerine OLE Nesneleri ve ActiveX Denetimlerini Yerleştirme
 
-
 Günümüzün dijital çağında, zengin ve etkileşimli belgeler oluşturmak etkili iletişim için çok önemlidir. Aspose.Words for Python, OLE (Nesne Bağlama ve Gömme) nesnelerini ve ActiveX denetimlerini doğrudan Word belgelerinize yerleştirmenizi sağlayan güçlü bir araç seti sunar. Bu özellik, entegre elektronik tablolar, grafikler, multimedya ve daha fazlasıyla belgeler oluşturmanıza olanak tanıyarak bir olasılıklar dünyasının kapılarını açar. Bu eğitimde, Aspose.Words for Python kullanarak OLE nesnelerini ve ActiveX denetimlerini yerleştirme sürecini adım adım ele alacağız.
-
 
 ## Python için Aspose.Words'e Başlarken
 
@@ -78,14 +70,3 @@ ActiveX denetimi çalışmıyorsa, bunun nedeni belgedeki güvenlik ayarları ve
 ## Çözüm
 
 Aspose.Words for Python kullanarak OLE nesnelerini ve ActiveX denetimlerini dahil etmek, dinamik ve etkileşimli Word belgeleri oluşturmak için bir olasılıklar dünyasının kapılarını açar. İster elektronik tabloları, ister multimedyayı veya etkileşimli formları yerleştirmek isteyin, bu özellik fikirlerinizi etkili bir şekilde iletmenizi sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

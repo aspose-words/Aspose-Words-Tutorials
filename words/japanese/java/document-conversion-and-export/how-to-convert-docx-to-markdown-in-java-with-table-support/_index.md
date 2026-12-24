@@ -34,10 +34,6 @@ title: Javaでテーブル対応のdocxをMarkdownに変換する方法
 url: /ja/java/document-conversion-and-export/how-to-convert-docx-to-markdown-in-java-with-table-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java でテーブル対応の docx を markdown に変換する方法
 
 **docx を markdown に変換**したい場合、このガイドでは Aspose.Words for Java を使用した完全なソリューションを紹介します。**Word を markdown として保存**し、テーブルを HTML としてエクスポートして保持し、静的サイトジェネレータやドキュメントパイプラインで使用できるクリーンな `.md` ファイルを生成する方法を学べます。
@@ -232,8 +228,3 @@ Happy coding, and enjoy the seamless bridge from Word to markdown!
 - [Word 画像の抽出と保存 – Aspose.Words for Java API を使用した DOCX から Markdown への変換](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Aspose.Words for Java で DOCX を Markdown に変換 – DOCX を Markdown として保存](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
 - [Word を Markdown として保存 – Aspose.Words でテーブルを HTML にエクスポート](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

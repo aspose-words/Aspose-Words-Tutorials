@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Revizyonları Kullanma
-
 
 Belgelerle çalışmak isteyen ve revizyon kontrolleri uygulamak isteyen bir Java geliştiricisiyseniz, Aspose.Words for Java revizyonları etkili bir şekilde yönetmenize yardımcı olacak güçlü bir araç seti sunar. Bu eğitimde, Aspose.Words for Java'da revizyonun adım adım kullanımında size rehberlik edeceğiz. 
 
@@ -150,15 +143,3 @@ Evet, projelerinizde Aspose.Words for Java'yı kullanmak için bir lisans edinme
 Herhangi bir soru veya sorununuz varsa, şu adresi ziyaret edebilirsiniz: [Aspose.Words for Java destek forumu](https://forum.aspose.com/).
 
 Bugün Aspose.Words for Java'yı kullanmaya başlayın ve belge yönetimi süreçlerinizi kolaylaştırın.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

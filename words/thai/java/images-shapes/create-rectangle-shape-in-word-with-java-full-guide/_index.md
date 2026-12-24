@@ -22,13 +22,6 @@ title: สร้างรูปสี่เหลี่ยมใน Word ด้�
 url: /th/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปสี่เหลี่ยมใน Word ด้วย Java – คู่มือเต็ม
 
 เคยต้องการ **create rectangle shape** ในเอกสาร Word แต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อลองวาดกราฟิกใน Word ด้วยโปรแกรมครั้งแรก ข่าวดีคืออะไร? ด้วย Aspose.Words for Java คุณสามารถวางสี่เหลี่ยมลงบนหน้า เพิ่มเงาที่สวยงาม แล้วบันทึกไฟล์ได้ในไม่กี่วินาที ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอน **how to add shadow**, **set shadow color**, และ **create word document** ตั้งแต่ต้นจนจบ  
@@ -214,8 +207,3 @@ Now that you know **how to add shadow**, consider exploring these related topics
 * **How to set shadow color** for text runs – gives titles a subtle lift.
 * **Create word document** with tables and images – combine shapes with other content.
 * **How to create shape** animations using Word’s built‑in
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

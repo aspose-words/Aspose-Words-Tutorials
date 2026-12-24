@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มลายเซ็นดิจิทัลลงใน PDF โดยใช้ผู้ถือใบรับรอง
 
 ## การแนะนำ
@@ -103,14 +97,3 @@ Aspose.Words สำหรับ .NET เป็นผลิตภัณฑ์เ�
 
 ### ฉันสามารถใช้ Aspose.Words สำหรับ .NET เพื่อลงนามในเอกสารประเภทอื่นได้หรือไม่
 ใช่ Aspose.Words สำหรับ .NET สามารถใช้ลงนามในเอกสารหลายประเภท ไม่เพียงแค่ PDF เท่านั้น
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

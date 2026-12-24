@@ -55,10 +55,6 @@ title: Cómo establecer sombra en un gráfico de Word con Aspose.Words para Java
 url: /es/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aplicar sombra a un gráfico de Word con Aspose.Words para Java
 
 Si necesitas **cómo aplicar sombra a un gráfico de Word** rápidamente, esta guía te muestra los pasos exactos usando Aspose.Words para Java. Aprenderás cómo **cargar un documento Word**, obtener el primer gráfico y luego aplicar tanto un efecto de sombra como un borde personalizado.
@@ -230,8 +226,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear un gráfico de columnas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Crear documento Word Java – Agregar forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cómo establecer LoadOptions en Aspose.Words para Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

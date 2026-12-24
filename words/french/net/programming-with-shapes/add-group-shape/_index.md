@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une forme de groupe
 
 ## Introduction
@@ -143,14 +137,3 @@ Oui, vous pouvez ajouter du texte aux formes en utilisant le `AppendChild` méth
 
 ### Est-il possible de regrouper des formes de manière dynamique en fonction des entrées de l'utilisateur ?
 Oui, vous pouvez créer et regrouper dynamiquement des formes en fonction des entrées de l'utilisateur en ajustant les propriétés et les méthodes en conséquence.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

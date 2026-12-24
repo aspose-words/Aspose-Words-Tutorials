@@ -46,10 +46,6 @@ title: Μετατροπή εξισώσεων Word σε LaTeX – Πλήρης ο
 url: /el/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Εξισώσεων Word σε LaTeX – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **μετατρέψετε εξισώσεις Word σε LaTeX** αλλά δεν ήσασταν σίγουροι ποια κλήση API θα έκανε τη βαριά δουλειά; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν προσπαθούν να εξάγουν αντικείμενα OfficeMath από ένα αρχείο *.docx* και να τα μετατρέψουν σε καθαρό κώδικα LaTeX.
@@ -176,8 +172,3 @@ using (MemoryStream ms = new MemoryStream())
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
 - [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

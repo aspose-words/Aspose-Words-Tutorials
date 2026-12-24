@@ -7,14 +7,7 @@
 "weight": 1490
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Biçimlendirme
-
 
 Eğitim, metin, paragraf, tablo, resim ve çok daha fazlasını biçimlendirme gibi çeşitli yönleri kapsar. Aspose.Words kullanarak belgeleri biçimlendirme sürecinde size yol gösterecek net kod örnekleri ve adım adım açıklamalar sağlar. İster yeni başlayan ister deneyimli bir geliştirici olun, bu eğitim, .NET için Aspose.Words ile belge biçimlendirme becerilerinizi geliştirmek için değerli bir kaynak olacaktır.
 
@@ -30,14 +23,3 @@ Eğitim, metin, paragraf, tablo, resim ve çok daha fazlasını biçimlendirme g
 | [Word Belgesinde Asya Paragraf Aralığını ve Girintilerini Değiştirme](./change-asian-paragraph-spacing-and-indents/) | Bu kapsamlı, adım adım kılavuzla, Aspose.Words for .NET'i kullanarak Word belgelerindeki Asya paragraf aralıklarını ve girintilerini nasıl değiştireceğinizi öğrenin.
 | [Word Belgesinde Izgaraya Yapış](./snap-to-grid/) | Aspose.Words for .NET kullanarak Word belgelerinde Izgaraya Yakalama'nın nasıl etkinleştirileceğini öğrenin. Bu ayrıntılı eğitim ön koşulları, adım adım kılavuzu ve SSS'leri kapsar. |
 | [Word Belgesinde Paragraf Stili Ayırıcısını Alın](./get-paragraph-style-separator/) Bu kapsamlı, adım adım eğitimle Aspose.Words for .NET'i kullanarak Word belgelerindeki paragraf stili ayırıcılarını nasıl belirleyeceğinizi ve kullanacağınızı öğrenin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

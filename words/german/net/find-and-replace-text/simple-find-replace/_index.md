@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einfaches Suchen und Ersetzen von Text in Word
 
 ## Einführung
@@ -123,14 +117,3 @@ Sie können mehrere Dokumente durchlaufen und die Such- und Ersetzungsfunktion p
 
 ### Unterstützt Aspose.Words andere Textbearbeitungsfunktionen?
 Ja, Aspose.Words ist eine leistungsstarke Bibliothek, die verschiedene Funktionen zur Textbearbeitung und Dokumentverarbeitung unterstützt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

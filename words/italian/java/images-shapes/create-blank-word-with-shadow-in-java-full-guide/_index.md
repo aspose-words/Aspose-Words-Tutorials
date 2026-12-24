@@ -23,10 +23,6 @@ title: Crea una parola vuota con ombra in Java – Guida completa
 url: /it/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento Word vuoto con ombra in Java – Guida completa
 
 Ti è mai capitato di dover **create blank word** da codice e renderli un po' più eleganti? Non sei il solo. In molti progetti di reporting o generazione di template, la prima cosa che si fa è creare un documento Word vuoto, per poi aggiungere una forma con ombra per dare un aspetto più curato.  
@@ -183,8 +179,3 @@ Abbiamo iniziato con **create blank word** usando `new Document()`, poi inserito
 - **Esplora altre opzioni di formattazione** come lo stile della linea, il colore di riempimento o i riempimenti a gradiente—Aspose.Words offre un'API ricca per tutti questi casi.
 
 Sentiti libero di modificare il raggio di sfocatura, gli offset o i colori finché l'ombra non si adatta perfettamente al linguaggio di design del tuo documento. Buona programmazione, e che i tuoi file Word generati siano sempre un po' più raffinati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

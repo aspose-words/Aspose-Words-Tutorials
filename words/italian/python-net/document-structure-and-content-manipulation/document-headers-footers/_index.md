@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione di intestazioni e piè di pagina nei documenti di Word
 
 Intestazioni e piè di pagina nei documenti Word svolgono un ruolo cruciale nel fornire contesto, branding e informazioni aggiuntive ai contenuti. La manipolazione di questi elementi tramite l'API Aspose.Words per Python può migliorare significativamente l'aspetto e la funzionalità dei documenti. In questa guida passo passo, esploreremo come utilizzare intestazioni e piè di pagina utilizzando Aspose.Words per Python.
-
 
 ## Introduzione ad Aspose.Words per Python
 
@@ -137,15 +130,3 @@ Sì, puoi cancellare il contenuto delle intestazioni e dei piè di pagina per ri
 ### Dove posso trovare maggiori informazioni su Aspose.Words per Python?
 
 Per documentazione ed esempi più dettagliati, visitare il [Riferimento API Aspose.Words per Python](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

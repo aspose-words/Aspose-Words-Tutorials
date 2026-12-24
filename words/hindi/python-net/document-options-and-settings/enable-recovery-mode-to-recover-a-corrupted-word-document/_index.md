@@ -49,10 +49,6 @@ title: भ्रष्ट वर्ड दस्तावेज़ को पु
 url: /hi/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # भ्रष्ट Word दस्तावेज़ को पुनर्प्राप्त करने के लिए रिकवरी मोड सक्षम करें
 
 यदि आपको Word फ़ाइल लोड करते समय **रिकवरी मोड सक्षम** करने की आवश्यकता है, तो यह गाइड Aspose.Words for Python के साथ इसे कैसे करना है, बिल्कुल दिखाता है। रिकवरी मोड को चालू करके आप **एक भ्रष्ट Word दस्तावेज़ को पुनर्प्राप्त** कर सकते हैं, जिसे अन्यथा एक अपवाद फेंका जाता।
@@ -208,7 +204,6 @@ if __name__ == "__main__":
 
 ---
 
-
 ## अगला आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करती हैं।
@@ -216,8 +211,3 @@ if __name__ == "__main__":
 - [भ्रष्ट DOCX पुनर्प्राप्त करें – रिकवरी मोड सक्षम करने और पेज प्राप्त करने के लिए पूर्ण गाइड](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [भ्रष्ट DOCX पुनर्प्राप्त करें – वर्ड दस्तावेज़ खोलें और लोड करें](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Aspose.Words के साथ क्षतिग्रस्त docx को पुनर्प्राप्त करें – रिकवरी मोड सेट करें और लोड विकल्प](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

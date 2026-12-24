@@ -64,10 +64,6 @@ title: Jak zapisać plik docx jako txt z równaniami LaTeX przy użyciu Aspose.W
 url: /pl/python/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać docx jako txt z równaniami LaTeX przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **zapisać docx jako txt** zachowując formuły matematyczne w formacie LaTeX, ten przewodnik pokaże Ci dokładnie, jak to zrobić w Pythonie. Zobaczysz kompletny, uruchamialny skrypt, który ładuje dokument Word, konfiguruje opcje eksportu i zapisuje plik tekstowy, w którym równania są renderowane w składni LaTeX.
@@ -253,8 +249,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Konwertuj docx na txt z równaniami LaTeX – przewodnik Aspose.Words](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
 - [Jak konwertować równania w Wordzie do LaTeX – Zapisz jako TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

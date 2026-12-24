@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE objektumok és ActiveX vezérlők használata az Aspose.Words for Java programban
 
 Ebben az oktatóanyagban azt vizsgáljuk meg, hogyan használhatók az OLE (Object Linking and Embedding) objektumok és az ActiveX vezérlők az Aspose.Words for Java programban. Az OLE objektumok és az ActiveX vezérlők hatékony eszközök, amelyek lehetővé teszik a dokumentumok minőségének javítását külső tartalmak, például táblázatok, multimédiás fájlok vagy interaktív vezérlők beágyazásával vagy csatolásával. Kövesd a kódpéldákat, és tanuld meg, hogyan használhatod hatékonyan ezeket a funkciókat.
@@ -140,15 +134,3 @@ Gratulálunk! Megtanultad, hogyan kell OLE objektumokkal és ActiveX vezérlőkk
    - Az Aspose.Words Java-hoz letölthető innen: [itt](https://releases.aspose.com/words/java/).
 
 Kezdje el az Aspose.Words for Java használatát még ma, és aknázza ki a dokumentumautomatizálás és -testreszabás teljes potenciálját!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

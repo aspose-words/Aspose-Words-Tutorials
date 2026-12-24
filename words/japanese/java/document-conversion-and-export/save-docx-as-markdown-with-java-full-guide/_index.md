@@ -19,10 +19,6 @@ title: JavaでdocxをMarkdownとして保存する – 完全ガイド
 url: /ja/java/document-conversion-and-export/save-docx-as-markdown-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでdocxをmarkdownとして保存 – 完全チュートリアル
 
 リッチな Word コンテンツを軽量な Markdown 形式にエクスポートしたいときに、**docx を markdown として保存**する方法が分からずに悩んだことはありませんか？同じ壁にぶつかる Java 開発者は多いです。朗報として、Aspose.Words for Java を使えばこの変換はとても簡単にでき、さらに小さなコールバックで埋め込み画像の取り扱いを自由に決められます。
@@ -251,8 +247,3 @@ public class MarkdownResources {
 ---
 
 ## Pro Tips & Gotchas
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

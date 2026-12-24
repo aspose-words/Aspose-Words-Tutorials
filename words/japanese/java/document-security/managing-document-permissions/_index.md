@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメント権限の管理
-
 
 ## 導入
 
@@ -102,13 +95,3 @@ Aspose.Words for Java を使用すると、保護設定とアクセス制御オ�
 Aspose.Words for Java を使ったドキュメント権限管理についてしっかりと理解できたので、次は実践してみましょう。ドキュメント管理プロセスを強化し、データを簡単に保護しましょう。
 
 ドキュメントのセキュリティは継続的なプロセスであることを忘れないでください。常に注意を払い、Aspose.Words for Java が提供する強力な機能を活用して貴重なドキュメントを保護してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

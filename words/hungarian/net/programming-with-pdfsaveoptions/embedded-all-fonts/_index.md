@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beágyazása PDF dokumentumba
 
 ## Bevezetés
@@ -102,14 +96,3 @@ Az Aspose.Words for .NET ingyenes próbaverziót kínál, de a teljes funkciók 
 
 ### Beágyazhatok betűtípusokat más dokumentumformátumokba az Aspose.Words for .NET használatával?
 Igen, az Aspose.Words for .NET számos dokumentumformátumot támogat, és sokukba beágyazhatsz betűtípusokat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

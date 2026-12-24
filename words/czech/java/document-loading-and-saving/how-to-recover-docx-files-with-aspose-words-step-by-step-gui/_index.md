@@ -23,10 +23,6 @@ title: Jak obnovit soubory DOCX pomocí Aspose.Words – krok za krokem
 url: /cs/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit soubory DOCX pomocí Aspose.Words – Kompletní průvodce
 
 Už jste někdy otevřeli dokument Word a setkali se s kryptickou chybovou zprávou? Pokud potřebujete **obnovit DOCX** soubor, který se odmítá načíst, naučit se **jak obnovit DOCX** pomocí Aspose.Words je nejrychlejší cesta. V tomto tutoriálu projdeme praktickým příkladem, který **obnoví dokument Word** a zároveň vám poskytne plnou kontrolu nad režimem obnovy.
@@ -244,8 +240,3 @@ Nyní víte, **jak obnovit DOCX** soubory pomocí Aspose.Words, jak **nastavit r
 Další kroky? Zkuste změnit výstupní formát na PDF, HTML nebo dokonce prostý text a podívejte se, jak se obnova chová při konverzích. Můžete také prozkoumat třídu `DocumentBuilder`, která umožňuje programově opravit běžné problémy (např. přidat chybějící záhlaví) před uložením.
 
 Klidně experimentujte, sdílejte své poznatky nebo se ptejte na doplňující otázky v komentářích. Šťastné programování a ať jsou vaše dokumenty zdravé!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

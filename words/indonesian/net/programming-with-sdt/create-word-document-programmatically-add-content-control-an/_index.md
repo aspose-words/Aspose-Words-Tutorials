@@ -34,10 +34,6 @@ title: Buat dokumen Word secara programatis – tambahkan kontrol konten dan pla
 url: /id/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word secara programatis – tambahkan kontrol konten dan placeholder
 
 Jika Anda perlu **create word document programmatically**, tutorial ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara **add content control to word**, memberi judul yang bermakna, dan **set placeholder text word** sehingga pengguna akhir dapat mengisi data nanti.
@@ -229,8 +225,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Buat Dokumen Word Baru](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Buat Dokumen Word dengan Header dan Footer Menggunakan Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Buat Dokumen Word dengan Tabel Menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

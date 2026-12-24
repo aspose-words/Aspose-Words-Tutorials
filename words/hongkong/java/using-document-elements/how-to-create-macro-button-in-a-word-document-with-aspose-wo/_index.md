@@ -55,10 +55,6 @@ title: 如何在 Word 文件中使用 Aspose.Words for Java 建立巨集按鈕
 url: /zh-hant/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文件中使用 Aspose.Words for Java 建立巨集按鈕
 
 如果您需要在 Word 檔案中 **建立巨集按鈕**，本指南將逐步說明所需的確切步驟。您將學習如何 **插入指令按鈕**、**設定按鈕文字**，以及 **將巨集連結至按鈕**，使文件具備完整的互動性。
@@ -244,8 +240,3 @@ public class MacroButtonDemo {
 - [如何使用 Java 在 Word 文件中插入指令按鈕](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [如何使用 Java 設定 Word 文件中按鈕的位置](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [如何在 Word 中插入 ActiveX 按鈕 – 設定按鈕標題](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

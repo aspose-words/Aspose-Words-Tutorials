@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建页眉页脚
 
 ## 介绍
@@ -196,15 +190,3 @@ Aspose.Words for .NET 是一个库，使开发人员能够在 .NET 应用程序�
 ### 是否支持 Aspose.Words？
 
 是的，Aspose 通过其 [支持论坛](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何捕获警告 – 设置默认字体设置
 url: /zh/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何捕获警告 – 设置默认字体
 
 **如何捕获警告** 是在使用 Aspose.Words 时的常见需求，尤其是当你的文档依赖于目标机器上可能不存在的特定字体时。是否曾打开过 DOCX，却发现布局怪怪的？答案往往隐藏在缺失字体的警告中。  
@@ -201,8 +197,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **即使布局异常仍没有警告出现** | 文档可能使用了 *嵌入* 字体，Aspose.Words 会直接渲染而不进行替换。 | 检查 `Document.HasEmbeddedFonts`，如有需要可提取嵌入的字体以在其他机器上使用。 |
 | **Multiple warnings for the |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

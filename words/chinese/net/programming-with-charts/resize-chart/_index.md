@@ -55,23 +55,11 @@ og_description: 在将文档更改为 A4 后自动调整图表大小，以保持
 og_image_alt: 截图显示使用 Aspose.Words for .NET 将柱形图自动调整大小以适配 A4 大小的 Word 文档
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 中更改页面尺寸时按比例调整图表大小
 本教程展示如何在 Word 文档中插入柱形图、将文档的页面尺寸切换为 A4，并让图表自动调整大小，使其在新页面宽度下保持比例。按照步骤操作后，您将看到图表在无需手动缩放的情况下自行调整尺寸，确保在不同页面格式下布局一致。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -114,12 +102,3 @@ A: `if (chartContainer.HasChart)` 检查可防止在没有图表时对 `Width` �
 
 **Q: 我可以将 80% 的缩放比例改为其他数值吗？**  
 A: 当然可以——将 `0.8` 乘数替换为您想要的任意比例，其他的缩放逻辑仍会保持原始宽高比。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

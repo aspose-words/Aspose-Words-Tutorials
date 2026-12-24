@@ -34,10 +34,6 @@ title: docx を txt に変換し、数式を LaTeX としてエクスポート�
 url: /ja/python/document-conversion/how-to-convert-docx-to-txt-and-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に変換し、数式を LaTeX としてエクスポートする方法
 
 docx を **変換**し、すべての数式を LaTeX 形式で保持したい場合、このガイドでは全工程を順を追って説明します。**Word からテキストを抽出**する方法、保存オプションの設定方法、そして最終的に **Word を txt として保存**し、クリーンな LaTeX マークアップを得る方法を学びます。
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 - [docx を txt に変換し、Word の数式を LaTeX としてエクスポート – 完全ガイド](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [docx を txt として保存 – Python で Word Math を LaTeX にエクスポート](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [docx を txt として保存 – Word の数式エクスポート完全ガイド](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

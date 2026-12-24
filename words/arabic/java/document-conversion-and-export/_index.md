@@ -9,12 +9,6 @@ url: /ar/java/document-conversion-and-export/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة علامة مائية – تحويل المستندات وتصديرها
 
 إذا كنت تبحث عن **how to add watermark** أثناء الاستفادة الكاملة من Aspose.Words for Java لتحويل المستندات وتصديرها، فقد وجدت المكان المناسب. في هذه المقالة، سنقدم لك قائمة مفصلة من الدروس لمساعدتك على إتقان هذه الـ API القوية، بالإضافة إلى نصائح حول تحويل DOCX إلى PDF، وإنشاء ملصقات الباركود، وتنسيق الجداول.
@@ -61,7 +55,6 @@ weight: 22
 
 لمزيد من المعلومات، راجع [توثيق واجهة برمجة تطبيقات Aspose.Words لـ Java](https://reference.aspose.com/words/java/)وللبدء، قم بتنزيله من [هنا](https://releases.aspose.com/words/java/)إذا كانت لديك أي أسئلة أو تحتاج إلى مساعدة، فلا تتردد في التواصل معنا [منتدى الدعم](https://forum.aspose.com/).
 
-
 ### كيفية إضافة علامة مائية إلى المستندات المصدرة
 1. أنشئ `DocumentBuilder` للمستند الخاص بك.  
 2. استخدم `builder.insertWatermarkText("CONFIDENTIAL");` أو `builder.insertWatermarkImage(imageStream);`.  
@@ -75,7 +68,6 @@ weight: 22
 
 ## دروس تحويل المستندات وتصديرها
 ### [How to create pie chart in Word and save docx as PDF](./how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
-
 
 ### [How to convert docx to markdown with table support in Java](./how-to-convert-docx-to-markdown-with-table-support-in-java/)
 
@@ -413,11 +405,3 @@ weight: 22
 **آخر تحديث:** 2025-12-10  
 **تم الاختبار مع:** Aspose.Words for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

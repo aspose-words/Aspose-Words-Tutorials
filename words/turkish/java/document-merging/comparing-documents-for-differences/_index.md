@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeleri Farklılıklar Açısından Karşılaştırma
 
 ## giriiş
@@ -39,9 +33,7 @@ import java.util.Date;
 
 Bu paketlerin projenizin bağımlılıklarına doğru şekilde eklendiğinden emin olun.
 
-
 Bu bölümde süreci basit adımlara ayıracağız.
-
 
 ## Adım 1: Belgelerinizi Ayarlayın
 
@@ -59,7 +51,6 @@ builder.writeln("This is the edited document.");
 
 Bu, temel içerikle bellekte iki belge oluşturur. Ayrıca, mevcut Word belgelerini kullanarak yükleyebilirsiniz `new Document("path/to/document.docx")`.
 
-
 ## Adım 2: Mevcut Revizyonları Kontrol Edin
 
 Word belgelerindeki revizyonlar izlenen değişiklikleri temsil eder. Karşılaştırmadan önce, hiçbir belgenin önceden var olan revizyonları içermediğinden emin olun:
@@ -72,7 +63,6 @@ if (doc1.getRevisions().getCount() == 0 && doc2.getRevisions().getCount() == 0) 
 
 Eğer düzeltmeler varsa, devam etmeden önce bunları kabul edebilir veya reddedebilirsiniz.
 
-
 ## Adım 3: Belgeleri Karşılaştırın
 
 Kullanın `compare` farklılıkları bulma yöntemi. Bu yöntem hedef belgeyi (`doc2`) kaynak belgeyle (`doc1`):
@@ -84,7 +74,6 @@ doc1.compare(doc2, "AuthorName", new Date());
 Burada:
 - AuthorName, değişiklikleri yapan kişinin adıdır.
 - Tarih karşılaştırma zaman damgasıdır.
-
 
 ## Adım 4: Süreç Revizyonları
 
@@ -100,7 +89,6 @@ for (Revision r : doc1.getRevisions()) {
 
 Bu döngü, her revizyon hakkında, değişikliğin türü ve etkilenen metin gibi ayrıntılı bilgiler sağlar.
 
-
 ## Adım 5: Tüm Revizyonları Kabul Et
 
 Kaynak belgeyi istiyorsanız (`doc1`) hedef belgeyle eşleşmesi için (`doc2`), tüm revizyonları kabul et:
@@ -110,7 +98,6 @@ doc1.getRevisions().acceptAll();
 ```
 
 Bu güncellemeler `doc1` yapılan tüm değişiklikleri yansıtmak için `doc2`.
-
 
 ## Adım 6: Güncellenen Belgeyi Kaydedin
 
@@ -129,7 +116,6 @@ if (doc1.getRevisions().getCount() == 0) {
 }
 ```
 
-
 ## Adım 7: Belgenin Eşitliğini Doğrulayın
 
 Belgelerin aynı olduğundan emin olmak için metinlerini karşılaştırın:
@@ -141,7 +127,6 @@ if (doc1.getText().trim().equals(doc2.getText().trim())) {
 ```
 
 Eğer metinler uyuşuyorsa tebrikler! Belgeleri başarıyla karşılaştırdınız ve senkronize ettiniz!
-
 
 ## Çözüm
 
@@ -163,14 +148,3 @@ Evet, Aspose.Words revizyonların nasıl görüntüleneceğini özelleştirmeniz
 
 ### Bu özellik diğer programlama dillerinde de mevcut mu?  
 Evet, Aspose.Words .NET ve Python da dahil olmak üzere birden fazla dili destekler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

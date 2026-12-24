@@ -23,10 +23,6 @@ title: Como Exportar LaTeX de DOCX – Converter Word para Markdown com C#
 url: /pt/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-markdown-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar LaTeX de DOCX – Converter Word para Markdown com C#
 
 Já se perguntou **como exportar LaTeX** de um documento Word quando você precisa de um arquivo Markdown limpo? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando suas equações desaparecem ou se transformam em imagens distorcidas durante a conversão. A boa notícia? Com algumas linhas de C# e as opções de salvamento corretas, você pode manter cada fórmula matemática como LaTeX adequado e ainda obter um arquivo Markdown formatado lindamente.
@@ -217,8 +213,3 @@ Pronto para o próximo desafio? Tente combinar este pipeline com um job CI/CD qu
 Se você encontrar algum problema—como equações ausentes ou tamanhos de imagem inesperados—consulte a seção de dicas ou deixe um comentário abaixo. Boa conversão! 
 
 ![Diagrama mostrando o fluxo de conversão de DOCX para Markdown com exportação LaTeX – how to export latex](https://example.com/convert-flow.png "Diagrama ilustrando como exportar latex ao converter DOCX para Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

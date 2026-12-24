@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج المستندات ومقارنتها في Word
-
 
 ## مقدمة إلى Aspose.Words للغة بايثون
 
@@ -116,14 +109,3 @@ pip install aspose-words
 ### أين يمكنني الوصول إلى المكتبة والموارد؟
 
 يمكنك الوصول إلى المكتبة ومعرفة المزيد على [هنا](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

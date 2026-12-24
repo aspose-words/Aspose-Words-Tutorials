@@ -22,12 +22,6 @@ title: Skapa rektangelform i Word med Aspose.Words – Steg‑för‑steg‑guid
 url: /sv/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa rektangelform i Word med Aspose.Words – Steg‑för‑steg‑guide
 
 Har du någonsin behövt **create rectangle shape** i en Word‑fil men varit osäker på var du ska börja? Du är inte ensam—utvecklare frågar ofta, “hur lägger jag till en skugga på en form och ändå behåller dokumentet redigerbart?” I den här handledningen svarar vi på det och visar dig också **how to add shadow**, **set shape size** och **save Word document** i ett smidigt flöde.
@@ -189,8 +183,3 @@ Du vet nu hur du **create rectangle shape** i en Word‑fil med Aspose.Words, hu
 Redo för nästa utmaning? Prova att byta rektangeln mot en form med rundade hörn, experimentera med olika skuggfärger, eller bädda in formen i en tabellcell. Varje justering förstärker samma grundläggande koncept som vi gick igenom här.
 
 Om du fann den här guiden hjälpsam, dela den, lämna en kommentar med dina egna variationer, eller utforska våra andra handledningar om Word‑automatisering, som att infoga bilder eller generera tabeller med Aspose.Words. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

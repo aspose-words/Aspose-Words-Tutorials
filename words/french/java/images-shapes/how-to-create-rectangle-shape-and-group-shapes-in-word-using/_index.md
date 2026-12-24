@@ -59,10 +59,6 @@ title: Comment créer une forme rectangle et regrouper des formes dans Word avec
 url: /fr/java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer une forme rectangulaire et regrouper des formes dans Word avec C#
 
 Si vous devez **create rectangle shape** dans un document Word, ce tutoriel vous montre une solution complète, prête à l'exécution. Vous verrez comment définir la taille de la forme, définir la position de la forme, et regrouper des formes dans Word afin qu'elles se comportent comme un seul objet.
@@ -246,8 +242,3 @@ N'hésitez pas à expérimenter avec différentes tailles, positions et types de
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
 - [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hozzon létre akadálymentes PDF-et – Lépésről lépésre útmutató 
 url: /hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon Létre Hozzáférhető PDF-et – Teljes Bemutató
 
 Elgondolkodtál már azon, hogyan **hozz létre hozzáférhető PDF-et** közvetlenül egy Word dokumentumból anélkül, hogy harmadik fél eszközeivel vesződnél? Nem vagy egyedül. Sok fejlesztőnek PDF-eket kell előállítania, amelyek megfelelnek a PDF/UA (Universal Accessibility) szabványoknak, különösen kormányzati szerződések vagy inkluzív webportálok esetén. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan **generálj hozzáférhető PDF-et**, megmutatjuk, **hogyan állíts be megfelelőséget**, és még azt is lefedjük, **hogyan hozd létre a PDF/UA-t** az Aspose.Words for .NET használatával.
@@ -176,8 +172,3 @@ Most már pontosan tudod, **hogyan hozd létre a hozzáférhető PDF** fájlokat
 Mi a következő? Próbálj meg egyedi metaadatokat hozzáadni, beágyazni egy PDF/UA‑kompatibilis betűtípust, vagy kötegelt feldolgozással egy egész mappát kezelni. Ugyanazok az elvek érvényesek, és a felhasználóid meg fogják köszönni, hogy valóban inkluzív tartalmat biztosítasz.
 
 Nyugodtan hagyj megjegyzést, ha bármilyen problémába ütközöl, vagy oszd meg, hogyan bővítetted ezt a munkafolyamatot a projektjeidben. Boldog kódolást, és tartsd a PDF-eket hozzáférhetően!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

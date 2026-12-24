@@ -9,12 +9,6 @@ url: /vi/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ cột bằng Aspose.Words cho Java
 
 Trong hướng dẫn này, bạn sẽ **tạo biểu đồ cột** trực tiếp trong tài liệu Word bằng Aspose.Words cho Java. Chúng ta sẽ đi qua cách tạo các loại biểu đồ khác nhau, thêm nhiều series, định dạng nhãn dữ liệu của biểu đồ, thay đổi loại trục, và thậm chí ẩn một trục biểu đồ khi bạn cần giao diện sạch sẽ hơn. Khi hoàn thành, bạn sẽ có một phương pháp sẵn sàng cho sản xuất để nhúng các biểu đồ phong phú vào tài liệu của mình.
@@ -178,11 +172,3 @@ Chúng tôi đã trình bày mọi thứ bạn cần để **tạo biểu đồ 
 **Cập nhật lần cuối:** 2025-12-13  
 **Kiểm tra với:** Aspose.Words cho Java 24.12 (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

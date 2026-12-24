@@ -22,10 +22,6 @@ title: บันทึกไฟล์ docx เป็น txt – ส่งออ�
 url: /th/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX
 
 เคยสงสัยไหมว่า จะ **save docx as txt** อย่างไรโดยไม่สูญเสียสูตรคณิตศาสตร์ที่คุณพิมพ์อย่างละเอียดใน Word? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนต้องการแปลงไฟล์ Word เป็นข้อความธรรมดาโดยยังคงรักษาสมการให้อ่านได้, และวิธีคัดลอก‑วางทั่วไปมักทำให้สัญลักษณ์เสียรูป  
@@ -209,8 +205,3 @@ mvn compile exec:java -Dexec.mainClass=TxtMathExport
 หากคุณเจอปัญหา, ทิ้งคอมเมนต์ด้านล่างหรือดูเอกสารอย่างเป็นทางการของ Aspose—พวกเขามีรายละเอียดครบถ้วนและรวมกรณีใช้งานจริงหลายสิบกรณี.
 
 ขอให้สนุกกับการเขียนโค้ด, และเพลิดเพลินกับความง่ายของการแปลงไฟล์ Word ที่เต็มรูปแบบเป็นข้อความเบา ๆ พร้อม LaTeX!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

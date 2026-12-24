@@ -52,10 +52,6 @@ title: 如何使用 C# 中的 DocumentBuilder 插入形狀並將多個形狀分�
 url: /zh-hant/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 DocumentBuilder 在 C# 中插入圖形並將多個圖形分組
 
 如果您需要了解 **how to insert shape** 到 Word 文件中使用 Aspose.Words，本指南會向您展示具體步驟。您還會學習如何 **group multiple shapes**，使它們作為單一物件運作，以及如何 **insert rectangle shape** 與其他圖形一起使用。
@@ -212,8 +208,3 @@ doc.Save("GroupedShapesDemo.docx");
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [How to group shapes in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Schatten zu einer Form in Python mit Aspose.Words hinzufügen – Vollst�
 url: /de/python/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schatten zu Form in Python mit Aspose.Words – Vollständige Anleitung
 
 Schatten zu einer Form in einem Word‑Dokument mit Aspose.Words für Python hinzuzufügen ist einfacher, als Sie denken. Wenn Sie sich jemals gefragt haben, **wie man den Schattenabstand festlegt** oder **wie man einer Form einen Schatten hinzufügt**, um ein professionelles Aussehen zu erzielen, deckt dieser Leitfaden alles ab.
@@ -229,16 +225,9 @@ Bereit für die nächste Herausforderung? Kombinieren Sie mehrere Schatten, schi
 
 Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn gerne, geben Sie dem Aspose.Words‑Repository einen Stern oder hinterlassen Sie einen Kommentar mit Ihren eigenen Schatten‑Tipps. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

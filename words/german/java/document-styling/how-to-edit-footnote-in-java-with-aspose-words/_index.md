@@ -68,10 +68,6 @@ title: Wie man Fußnoten in Java mit Aspose.Words bearbeitet
 url: /de/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Fußnoten in Java mit Aspose.Words bearbeitet
 
 Wenn Sie **wie man Fußnoten bearbeitet** in einem Word‑Dokument mit Java benötigen, zeigt diese Anleitung den kompletten Workflow. Sie lernen, wie man einen benutzerdefinierten Gedankenstrich hinzufügt, die Fußnotenlinie ändert und die Absatzausrichtung festlegt, sodass der Fußnoten‑Separator professionell aussieht.
@@ -214,14 +210,8 @@ Jede dieser Erweiterungen baut auf derselben API‑Oberfläche auf, die Sie zum 
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Set Footnote And End Note Position](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

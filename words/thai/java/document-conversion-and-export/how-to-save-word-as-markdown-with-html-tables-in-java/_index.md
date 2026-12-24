@@ -36,10 +36,6 @@ title: วิธีบันทึก Word เป็น markdown พร้อม
 url: /th/java/document-conversion-and-export/how-to-save-word-as-markdown-with-html-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Word เป็น markdown พร้อมตาราง HTML ใน Java
 
 หากคุณต้องการ **บันทึก Word เป็น markdown** พร้อมคงตารางที่ซับซ้อนไว้ การสอนนี้จะแสดงวิธีทำอย่างละเอียด ด้วย Aspose.Words for Java คุณสามารถ **แปลง docx เป็น markdown** และ **ส่งออกตาราง Word เป็น html** เพื่อให้ตารางแสดงผลอย่างถูกต้องในไฟล์ markdown ที่สร้างขึ้น
@@ -191,8 +187,3 @@ private static MarkdownSaveOptions getMarkdownOptions() {
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Convert Word to HTML and Split Documents into HTML Pages with Aspose.Words for Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

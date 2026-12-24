@@ -60,10 +60,6 @@ title: Wie man ein Dokument in Python als PDF mit einer benutzerdefinierten Rech
 url: /de/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Dokument als PDF mit einer benutzerdefinierten Rechteckform in Python speichert
 
 Wenn Sie ein **Dokument als PDF speichern** müssen, während Sie benutzerdefinierte Grafiken hinzufügen, zeigt Ihnen diese Anleitung, wie es geht. Wir gehen durch das Erstellen einer leeren Word-Datei, das **Zeichnen einer Rechteckform**, das Festlegen ihrer Größe, das Anwenden eines sichtbaren Schattens und schließlich das **Exportieren von Word nach PDF** mit der Aspose.Words für Python-Bibliothek.
@@ -222,8 +218,3 @@ Diese Erweiterungen folgen dem gleichen Muster: Eine Form erstellen, ihre Eigens
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Dokument als PDF speichern mit Aspose.Words – Vollständige C#‑Anleitung](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

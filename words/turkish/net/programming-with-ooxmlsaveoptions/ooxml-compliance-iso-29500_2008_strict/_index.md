@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ooxml Uyumluluğu Iso 29500_2008_Strict
 
 ## giriiş
@@ -110,15 +104,3 @@ Zorunlu olmamakla birlikte, belirli bir Word sürümü için optimizasyon yapmak
 
 ### Aspose.Words for .NET hakkında daha fazla kaynağı nerede bulabilirim?
 Daha fazla kaynak ve belge bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg figyelmen kívül hagyása a beszúráson belüli módosításokban
 
 ## Bevezetés
@@ -101,14 +95,3 @@ Látogassa meg a [Aspose.Words .NET dokumentációhoz](https://reference.aspose.
 
 ### Van közösségi fórum az Aspose.Words for .NET-tel kapcsolatos kérdések megvitatására?
 Igen, meglátogathatja a [Aspose.Words fórum](https://forum.aspose.com/c/words/8) a közösségi támogatásért és a beszélgetésekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

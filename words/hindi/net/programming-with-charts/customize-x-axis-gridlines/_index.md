@@ -63,23 +63,11 @@ og_description: Aspose.Words for .NET के साथ Word चार्ट क�
 og_image_alt: Aspose.Words for .NET का उपयोग करके एक Word दस्तावेज़ जिसमें कॉलम चार्ट है, जहाँ प्राथमिक X‑अक्ष की प्रमुख ग्रिडलाइन को कस्टम रंग में हाइलाइट किया गया है, का गाइड।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके कॉलम चार्ट में X अक्ष की ग्रिडलाइन को कस्टमाइज़ करें।
 इस ट्यूटोरियल में आप सीखेंगे कि कैसे एक Word दस्तावेज़ बनाएं, एक कॉलम चार्ट डालें, उसके डिफ़ॉल्ट डेटा को बदलें, और फिर प्राथमिक X अक्ष पर प्रमुख ग्रिडलाइन को सक्षम करें। आप यह भी देखेंगे कि ग्रिडलाइन की लाइन का रंग आपके डिज़ाइन के अनुसार कैसे बदलें। चरण‑दर‑चरण कोड का पालन करके X‑अक्ष की ग्रिडलाइन की दृश्यता और स्टाइलिंग पर सटीक नियंत्रण प्राप्त करें।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: ग्रिडलाइन को पतला करने के लिए
 
 **Q: क्या मैं X‑अक्ष की प्रमुख ग्रिडलाइन का डैश पैटर्न बदल सकता हूँ?**  
 A: हाँ, `horizontalAxis.Format.Stroke.DashStyle` को `DashStyle` एन्‍उम वैल्यू जैसे `DashStyle.Dash` या `DashStyle.Dot` पर सेट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

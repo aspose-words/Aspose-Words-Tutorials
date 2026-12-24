@@ -40,10 +40,6 @@ title: 在 C# 中將文件另存為 PDF – 匯出內嵌圖形
 url: /zh-hant/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將文件另存為 PDF – 匯出內嵌圖形
 
 有沒有想過如何直接在 C# 中 **save document as PDF**，同時不失去浮動圖片的版面配置？你並非唯一遇到此問題的人。許多開發者在 Word 檔案中包含浮於文字之上的圖片或文字方塊時會卡關——當你僅僅呼叫 `doc.Save("output.pdf")` 時，這些元素常會消失或移位。  
@@ -245,8 +241,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

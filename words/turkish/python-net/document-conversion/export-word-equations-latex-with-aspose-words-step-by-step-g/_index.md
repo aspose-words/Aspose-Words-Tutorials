@@ -60,10 +60,6 @@ title: Aspose.Words ile Word denklemlerini LaTeX olarak dışa aktar – adım a
 url: /tr/python/document-conversion/export-word-equations-latex-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile Word denklemlerini LaTeX olarak dışa aktarma – adım adım kılavuz
 
 Eğer **export word equations latex**'e ihtiyacınız varsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Ayrıca **convert word math latex**'i nasıl yapacağınızı ve bir Word dosyasındaki her denklemin temel LaTeX temsilini nasıl çıkaracağınızı öğreneceksiniz.
@@ -213,8 +209,3 @@ Ayarlarla denemeler yapmaktan ve betiği belge‑oluşturma hattınıza entegre 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [docx'i txt olarak kaydet – Word Math'i C# ile LaTeX'e Dışa Aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

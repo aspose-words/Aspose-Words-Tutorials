@@ -46,10 +46,6 @@ title: DOCX से इमेज निर्यात करने के लि
 url: /hi/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX से इमेज निर्यात करने के लिए कॉलबैक कैसे सेट करें
 
 क्या आप कभी सोचते रहे हैं **how to set callback** ताकि आप **DOCX से इमेज निर्यात** कर सकें जबकि इसे Markdown में बदल रहे हों? आप अकेले नहीं हैं। कई डेवलपर्स को समस्या आती है जब डिफ़ॉल्ट रूपांतरण सभी इमेज को एक सामान्य फ़ोल्डर में डाल देता है या, और भी बुरा, SVG ग्राफ़िक्स पूरी तरह खो देता है।  
@@ -259,9 +255,3 @@ md_options.export_svg = True  # Keep original SVG markup
 ## आप आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

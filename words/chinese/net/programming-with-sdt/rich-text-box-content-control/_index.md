@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 富文本框内容控件
 
 ## 介绍
@@ -129,15 +123,3 @@ doc.Save(dataDir + "WorkingWithSdt.RichTextBoxContentControl.docx");
 
 ### 我可以使用 Aspose.Words 修改现有文档吗？
 是的，Aspose.Words 允许您打开、修改和保存现有的 Word 文档，包括添加或更新 SDT。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

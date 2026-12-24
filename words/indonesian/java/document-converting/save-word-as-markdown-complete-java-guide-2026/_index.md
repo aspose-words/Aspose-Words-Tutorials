@@ -24,10 +24,6 @@ title: Simpan Word sebagai Markdown – Panduan Java Lengkap (2026)
 url: /id/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai Markdown – Panduan Java Lengkap
 
 Pernah perlu **menyimpan Word sebagai markdown** tetapi tidak yakin pustaka mana yang dapat dipercaya? Anda bukan satu-satunya—banyak pengembang menghadapi hal ini ketika harus memindahkan dokumentasi dari .docx ke format ringan untuk situs statis atau wiki.  
@@ -233,8 +229,3 @@ Cobalah, sesuaikan mode paragraf kosong sesuai panduan gaya Anda, lalu masukkan 
 ![Tangkapan layar output.md setelah menyimpan word sebagai markdown](/images/save-word-as-markdown-example.png "contoh menyimpan word sebagai markdown")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

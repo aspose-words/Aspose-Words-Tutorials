@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ों को HTML में प्रस्तुत करना
-
 
 ## दस्तावेज़ों को HTML में रेंडर करने का परिचय
 
@@ -103,14 +96,3 @@ public class DocumentRenderer {
 ### क्या मैं दस्तावेज़ों को HTML के अतिरिक्त अन्य प्रारूपों में भी प्रस्तुत कर सकता हूँ?
 
 हां, Aspose.Words for Java विभिन्न आउटपुट फॉर्मेट का समर्थन करता है, जिसमें PDF, DOCX, और बहुत कुछ शामिल है। आप अपनी ज़रूरतों के हिसाब से सबसे अच्छा फॉर्मेट चुन सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

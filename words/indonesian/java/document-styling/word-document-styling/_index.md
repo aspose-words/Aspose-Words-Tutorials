@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penataan Dokumen Word
-
 
 Jika Anda ingin meningkatkan tampilan visual dokumen Anda dan membuat hasil yang bergaya dan tampak profesional menggunakan Aspose.Words untuk Java, Anda telah datang ke tempat yang tepat. Dalam panduan langkah demi langkah ini, kita akan menjelajahi proses penataan dan pemrosesan dokumen menggunakan Aspose.Words untuk Java. Apakah Anda seorang pengembang Java berpengalaman atau baru memulai, Anda akan menemukan panduan ini bermanfaat dalam mengubah dokumen Anda menjadi karya seni yang diformat dengan baik dan menarik secara estetika.
 
@@ -179,8 +172,6 @@ builder.writeln("Item 2");
 ### 2. Mendesain dan Memformat Tabel
 
 Aspose.Words untuk Java memungkinkan Anda membuat dan memformat tabel secara terprogram.
-
-
 
 ```java
 import com.aspose.words.Table;
@@ -383,15 +374,3 @@ Aspose.Words untuk Java adalah alat hebat yang memberdayakan pengembang Java unt
    Ya, Aspose menawarkan versi uji coba gratis dari pustaka tersebut bagi pengguna untuk mengevaluasi fitur-fiturnya sebelum membuat keputusan pembelian.
 
 ---
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

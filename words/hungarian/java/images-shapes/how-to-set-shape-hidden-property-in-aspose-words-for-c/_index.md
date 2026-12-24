@@ -39,10 +39,6 @@ title: Hogyan állítsuk be az alakzat rejtett tulajdonságát az Aspose.Words f
 url: /hu/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a shape rejtett tulajdonságát az Aspose.Words for C#‑ban
 
 Ha **shape rejtett tulajdonságát** kell beállítania egy Word dokumentumban, ez a tutorial bemutatja a pontos lépéseket az Aspose.Words for .NET használatával. Akár sablonmotorral dolgozik, jelentéseket generál, vagy egy logót ágyaz be, amelynek láthatatlannak kell maradnia, megtanulja, hogyan szúrjon be egy képet, és hogyan rejtse el a shape‑et, hogy az soha ne jelenjen meg a felhasználói felületen vagy a nyomtatási kimenetben.
@@ -202,8 +198,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Téglalap shape létrehozása Word‑ben az Aspose.Words‑szal – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Csoport shape létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
 - [Inline kép beszúrása Word dokumentumba az Aspose.Words segítségével](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

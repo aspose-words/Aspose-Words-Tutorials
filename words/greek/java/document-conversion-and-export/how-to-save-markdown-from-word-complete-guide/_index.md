@@ -25,10 +25,6 @@ title: Πώς να αποθηκεύσετε Markdown από το Word – Πλή
 url: /el/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε Markdown από το Word – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε markdown** απευθείας από ένα αρχείο Word χωρίς να χάσετε τις εξισώσεις ή τις εικόνες σας; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν προσπαθούν να μεταφέρουν πλούσιο περιεχόμενο Word σε μια ελαφριά ροή εργασίας Markdown. Τα καλά νέα; Με λίγες γραμμές Java και τη βιβλιοθήκη Aspose.Words, μπορείτε να εξάγετε ένα `.docx` σε `.md`, να μετατρέψετε κάθε αντικείμενο Office Math σε καθαρό LaTeX, και ακόμη να ορίσετε την ανάλυση εικόνας για τις ενσωματωμένες εικόνες.
@@ -187,8 +183,3 @@ for (File docx : folder.listFiles((d, name) -> name.endsWith(".docx"))) {
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να ενσωματώσετε αυτό το snippet σε μια εργασία CI/CD που μετατρέπει αυτόματα τεκμηρίωση αποθηκευμένη ως αρχεία Word σε πηγαίο κώδικα Markdown του site σας. Ή πειραματιστείτε με άλλες μορφές εξόδου — HTML, PDF, ή ακόμη και απλό κείμενο — αντικαθιστώντας το `MarkdownSaveOptions` με την αντίστοιχη κλάση. Η ευελιξία της Aspose.Words σημαίνει ότι μπορείτε να διατηρήσετε μια ενιαία πηγή αλήθειας (το αρχείο Word) ενώ δημοσιεύετε σε πολλαπλές πλατφόρμες.
 
 Έχετε ερωτήσεις για ειδικές περιπτώσεις, ή θέλετε να μοιραστείτε πώς προσαρμόσατε την ανάλυση εικόνας; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

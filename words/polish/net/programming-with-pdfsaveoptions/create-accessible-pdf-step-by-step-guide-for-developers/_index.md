@@ -22,10 +22,6 @@ title: Tworzenie dostępnych PDF – Przewodnik krok po kroku dla programistów
 url: /pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dostępnego PDF – Kompletny samouczek C#
 
 Zastanawiałeś się kiedyś, jak **tworzyć dostępne pliki PDF** bez spędzania godzin nad specyfikacjami? Nie jesteś sam. Wielu programistów musi **uczynić PDF dostępny** dla użytkowników czytników ekranu, a API często przypominają labirynt.  
@@ -221,8 +217,3 @@ Od tego momentu możesz rozważyć:
 Spróbuj, poeksperymentuj z kilkoma PDF‑ami i zobacz, jak szybko przejdą testy PDF/UA. Jeśli napotkasz problem, komunikaty błędów z `PdfValidator` są zazwyczaj bardzo przejrzyste – postępuj zgodnie z ich wskazówkami, a wrócisz na właściwą drogę.
 
 **Gotowy, aby podnieść poziom swojego potoku dokumentów?** Napisz komentarz z opisem swojego przypadku użycia lub podziel się fragmentem trudnego PDF‑a, który starasz się uczynić dostępnym. Powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

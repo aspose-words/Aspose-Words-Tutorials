@@ -24,10 +24,6 @@ title: Hogyan menthetünk DOCX-et TXT formátumba LaTeX matematikai exporttal
 url: /hu/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk DOCX-et TXT formátumba LaTeX matematikai exporttal
 
 Gondolkodtál már azon, **hogyan mentheted el a docx** fájlokat egyszerű szövegként, miközben a matematikai egyenletek olvashatóak maradnak? Nem vagy egyedül – sok fejlesztő ütközik ebbe a helyzetbe, amikor egy könnyű `.txt` verzióra van szüksége egy Word dokumentumból verziókezelés vagy keresőindexelés céljából.  
@@ -191,8 +187,3 @@ Mi a következő lépés?
 - Fedezd fel az Aspose.Words további export formátumait (HTML, PDF), hogy lásd, hogyan kezelik a képeket és a stílusokat.  
 
 Nyugodtan módosítsd a kódot, oszd meg saját tippjeidet a kommentekben, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

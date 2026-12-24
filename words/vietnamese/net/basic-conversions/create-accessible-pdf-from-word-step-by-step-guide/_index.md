@@ -23,10 +23,6 @@ title: Tạo PDF Truy cập được từ Word – Hướng dẫn từng bước
 url: /vi/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Truy cập được từ Word – Hướng dẫn Từng Bước
 
 Bạn đã bao giờ cần **tạo PDF truy cập được** từ tài liệu Word nhưng không chắc phải điều chỉnh những cài đặt nào? Bạn không phải là người duy nhất. Trong nhiều môi trường doanh nghiệp, khả năng truy cập không phải là một tính năng phụ – nó là bắt buộc, đặc biệt khi bạn phải đáp ứng tiêu chuẩn PDF/UA‑2.  
@@ -204,8 +200,3 @@ Nếu bạn muốn **save word as pdf** trong các kịch bản khác—như t�
 Sẵn sàng cho thử thách tiếp theo? Hãy thử **export docx to pdf** đồng thời thêm watermark, hoặc thử **convert word to pdf** trong một Web API trả về PDF dưới dạng mảng byte. Bầu trời là giới hạn, và bạn đã có nền tảng vững chắc để xây dựng quy trình tài liệu truy cập được.
 
 *Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn có thể đọc được!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

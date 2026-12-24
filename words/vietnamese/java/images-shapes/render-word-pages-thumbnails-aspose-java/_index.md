@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách kết xuất các trang tài liệu dưới dạng hình thu nhỏ bằng Aspose.Words cho Java
 
 ## Giới thiệu
@@ -215,13 +208,3 @@ A3: Có, bằng cách thiết lập các gợi ý kết xuất như khử răng 
 
 **Câu hỏi 4: Một số vấn đề thường gặp khi kết xuất tài liệu là gì?**
 A4: Các vấn đề thường gặp bao gồm đường dẫn tài liệu không đúng, quyền không đủ hoặc giới hạn bộ nhớ. Đảm bảo môi trường của bạn được cấu hình đúng để có hiệu suất tối ưu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

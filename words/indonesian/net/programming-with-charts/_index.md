@@ -7,12 +7,6 @@
 "weight": 1540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Word Chart API
 
 Tutorial Pemrograman Grafik Aspose.Words untuk .NET menawarkan sumber daya yang lengkap untuk mempelajari cara membuat dan memanipulasi grafik dalam dokumen Word Anda. Tutorial memandu Anda melalui langkah-langkah untuk menambahkan grafik, menyesuaikan tampilannya, mengedit data, dan banyak lagi. Baik Anda seorang pemula atau pengembang berpengalaman, tutorial ini akan membantu Anda menguasai fitur grafik di Aspose.Words.
@@ -24,27 +18,6 @@ Dengan tutorial ini, Anda akan dapat menyempurnakan dokumen Word Anda dengan men
  ## Tutorial
 | Judul | Deskripsi |
 Bahasa Indonesia: --- | --- Bahasa Indonesia:
-
-{{< tutorial-card link="./uniform-data-labels/" title="Atur Label Data Seragam dalam Diagram Kolom Menggunakan Aspose.Words untuk .NET" imgSrc="./uniform-data-labels/images/thumb.png" >}}
-
-{{< tutorial-card link="./resize-chart/" title="Ubah Ukuran Chart Secara Proporsional Saat Mengubah Ukuran Halaman di Word Menggunakan Aspose.Words for .NET" imgSrc="./resize-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-custom-chart/" title="Masukkan Diagram Kolom Kustom ke Dokumen Word Menggunakan Aspose.Words for .NET" imgSrc="./insert-custom-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./hide-plot-border/" title="Sembunyikan Batas Area Plot pada Diagram Kolom dengan Aspose.Words for .NET" imgSrc="./hide-plot-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./remove-chart-series/" title="Hapus Seri Diagram dari Word Document Menggunakan Aspose.Words for .NET" imgSrc="./remove-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-sample-column-chart/" title="Sisipkan Diagram Kolom Contoh dalam Dokumen Word Menggunakan Aspose.Words for .NET" imgSrc="./insert-sample-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./modify-chart-series/" title="Perbarui Data Seri Diagram dalam Dokumen Word Menggunakan Aspose.Words for .NET" imgSrc="./modify-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./format-secondary-axis/" title="Format Sumbu X Sekunder dan Atur Unit Tampilan ke Ribuan dalam Diagram Garis Word Menggunakan Aspose.Words untuk .NET" imgSrc="./format-secondary-axis/images/thumb.png" >}}
-
-
-
-
-
 
 | [Format Nomor Label Data Dalam Bagan](./format-number-of-data-label/) | Pelajari cara memformat label data dalam bagan menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah ini. Sempurnakan dokumen Word Anda dengan mudah. Bahasa Indonesia:
 | [Membuat & Menyesuaikan Bagan Menggunakan Bentuk](./create-chart-using-shape/) | Pelajari cara membuat dan menyesuaikan bagan dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah ini. Sempurna untuk visualisasi data. Bahasa Indonesia:
@@ -75,13 +48,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Buat Bagan Pai dalam Dokumen Word dengan Aspose.Words](./create-pie-chart-word-document-with-aspose-words/) | Pelajari cara membuat bagan pai di dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah. Bahasa Indonesia:
 | [Cara Membuat Bagan Radar dan Menambahkan Bagan ke Word dengan C#](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Pelajari cara membuat bagan radar dan menambahkannya ke dokumen Word menggunakan C# dengan Aspose.Words. Bahasa Indonesia: |
 | [Membuat diagram pai di Word dengan Aspose.Words](./create-pie-chart-in-word-with-aspose-words/) | Pelajari cara membuat diagram pai dalam dokumen Word menggunakan Aspose.Words dengan contoh kode lengkap. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

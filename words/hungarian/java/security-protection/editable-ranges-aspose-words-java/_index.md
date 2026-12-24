@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szerkeszthető tartományok létrehozása írásvédett dokumentumokban az Aspose.Words for Java segítségével
 
 A csak olvasható dokumentumokon belüli szerkeszthető tartományok létrehozása egy hatékony funkció, amely lehetővé teszi az érzékeny információk védelmét, miközben bizonyos felhasználók vagy csoportok számára engedélyezi a módosításokat. Ez az oktatóanyag végigvezeti Önt ezen szerkeszthető tartományok megvalósításán és kezelésén az Aspose.Words for Java használatával, ismertetve a létrehozást, a beágyazást, a szerkesztési jogok korlátozását és a kivételek kezelését.
@@ -189,13 +182,3 @@ Az útmutató követésével megtanultad, hogyan kezelheted hatékonyan a szerke
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/words/10)
 
 Kezdje el szerkeszthető tartományok bevezetését dokumentumaiba még ma, hogy egyszerűsítse a szerkesztési folyamatot bizonyos felhasználók vagy csoportok számára!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

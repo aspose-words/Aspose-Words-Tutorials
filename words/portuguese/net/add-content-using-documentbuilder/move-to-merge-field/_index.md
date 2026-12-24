@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mover para campo de mesclagem em documento do Word
 
 ## Introdução
@@ -127,14 +121,3 @@ Você pode obter uma licença temporária em [este link](https://purchase.aspose
 
 ### Onde posso encontrar mais exemplos e suporte para Aspose.Words para .NET?
 Para mais exemplos e suporte, visite o [Fórum Aspose.Words para .NET](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

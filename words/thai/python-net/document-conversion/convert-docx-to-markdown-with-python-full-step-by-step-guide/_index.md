@@ -28,10 +28,6 @@ title: แปลง docx เป็น markdown ด้วย Python – คู่
 url: /th/python/document-conversion/convert-docx-to-markdown-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น markdown ด้วย Python – คู่มือเต็มขั้นตอน
 
 เคยต้องการ **convert docx to markdown** แต่ไม่แน่ใจว่าห้องสมุดใดจะคงสมการของคุณไว้ได้หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อโปรแกรมแปลงเริ่มต้นลบคณิตศาสตร์ออก ข่าวดีคือ Aspose.Words for Python ทำให้การ **convert docx to markdown** *และ* การแสดงสมการเป็น LaTeX ทำได้อย่างง่ายดายในเวลาเดียวกัน
@@ -258,8 +254,3 @@ preview(txt_path)
 
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown & บันทึกเป็น PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

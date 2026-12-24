@@ -23,10 +23,6 @@ title: Создание PNG‑сетки из документа Word – по
 url: /ru/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PNG‑сетку из Word‑документа – Полный C#‑урок
 
 Когда‑нибудь вам нужно было **create png grid** из многостраничного Word‑файла и вы задавались вопросом, как сделать это без ручного склеивания изображений? Вы не одиноки. Во многих сценариях отчётности или архивирования у вас есть длинный .docx, и вы хотите получить одно изображение, показывающее несколько страниц одновременно — представьте лист с миниатюрами или быстрый предварительный просмотр.  
@@ -193,8 +189,3 @@ A: Страницы рендерятся в своей исходной орие
 Теперь у вас есть полный, готовый к продакшену метод для **create png grid** из любого многостраничного Word‑документа. Загрузив документ, настроив `ImageSaveOptions` для сеточного расположения и сохранив одним вызовом, вы охватили всё от **convert word to png** до **set image resolution** и **save docx as png**.  
 
 Попробуйте, поиграйте с количеством столбцов, измените DPI и посмотрите, как быстро можно генерировать профессионально выглядящие листы‑превью. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

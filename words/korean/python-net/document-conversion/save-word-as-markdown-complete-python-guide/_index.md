@@ -30,10 +30,6 @@ title: Word를 Markdown으로 저장하기 – 완전한 파이썬 가이드
 url: /ko/python/document-conversion/save-word-as-markdown-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 저장 – 완전한 Python 가이드
 
 Word를 **Markdown으로 저장**해야 하는데 어떤 라이브러리가 적합한지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다. 개발자들은 “수식까지 보존하면서 docx를 markdown으로 변환하려면 어떻게 해야 할까?” 라는 질문을 자주 합니다. 이번 튜토리얼에서는 Aspose.Words for Python을 활용한 실용적인 엔드‑투‑엔드 솔루션을 단계별로 살펴보겠습니다. 끝까지 따라오시면 **docx를 markdown으로 변환**하고, 수식에 맞는 내보내기 모드를 선택하며, 전체 흐름을 Python 워크플로에 통합하는 방법을 익히게 됩니다.
@@ -277,13 +273,7 @@ $$
 
 이제 **docx를 markdown으로 변환**하고, 사이트에 맞는 `export word equations latex` 전략을 선택하며, 위의 전체 스크립트를 활용해 워크플로를 자동화할 수 있습니다. 다음 단계는 직접 렌더링을 시도해 보는 것입니다.
 
-
 ## 다음에 배울 내용
 
 - [Word에서 Markdown 저장 – 완전한 Python 가이드](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [DOCX를 Markdown으로 변환 – Aspose.Words로 수식 LaTeX 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

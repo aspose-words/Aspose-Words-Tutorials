@@ -34,10 +34,6 @@ title: Cách tóm tắt tài liệu Word bằng OpenAI trong C#
 url: /vi/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tóm tắt tài liệu Word bằng OpenAI trong C#
 
 Nếu bạn cần **summarize Word document** một cách nhanh chóng và chính xác, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng OpenAI trong C#. Chúng tôi sẽ hướng dẫn cách tải một tài liệu lớn, **generate summary OpenAI** bằng bộ tóm tắt tích hợp, và **write summary file** vào đĩa để quá trình có thể được tự động hoá hoàn toàn.
@@ -235,15 +231,8 @@ class Program
 
 Khi bạn chạy chương trình (ví dụ, `dotnet run`), bạn sẽ thấy một kết quả tương tự như:
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tóm tắt tài liệu Word trong C# – hướng dẫn từng bước sử dụng AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

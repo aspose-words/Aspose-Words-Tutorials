@@ -7,18 +7,9 @@ weight: 21
 url: /python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embedding OLE Objects and ActiveX Controls in Word Documents
 
-
 In today's digital age, creating rich and interactive documents is crucial for effective communication. Aspose.Words for Python provides a powerful toolset that enables you to embed OLE (Object Linking and Embedding) objects and ActiveX controls directly into your Word documents. This feature opens up a world of possibilities, allowing you to create documents with integrated spreadsheets, charts, multimedia, and more. In this tutorial, we'll walk you through the process of embedding OLE objects and ActiveX controls using Aspose.Words for Python.
-
 
 ## Getting Started with Aspose.Words for Python
 
@@ -79,14 +70,3 @@ If the ActiveX control is not working, it might be due to security settings in t
 ## Conclusion
 
 Incorporating OLE objects and ActiveX controls using Aspose.Words for Python opens up a world of possibilities for creating dynamic and interactive Word documents. Whether you want to embed spreadsheets, multimedia, or interactive forms, this feature empowers you to communicate your ideas effectively.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

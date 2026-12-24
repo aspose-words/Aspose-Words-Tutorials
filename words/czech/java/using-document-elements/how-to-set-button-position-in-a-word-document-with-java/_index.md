@@ -79,10 +79,6 @@ title: Jak nastavit pozici tlačítka v dokumentu Word pomocí Javy
 url: /cs/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit pozici tlačítka ve Word dokumentu pomocí Javy
 
 Pokud potřebujete **nastavit pozici tlačítka** uvnitř souboru Word, tento průvodce vám ukáže kompletní, spustitelné řešení. Ať už vytváříte šablonu, která vyžaduje interakci uživatele, nebo automatizujete formulář, přesně se naučíte **jak vložit tlačítko** pomocí Aspose.Words for Java a ovládat jeho umístění.
@@ -292,8 +288,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Přidání pole Combo Box do Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Jak načíst Word dokumenty pomocí Aspose.Words Java: komplexní průvodce](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Create rectangle shape in Word with C# – Step‑by‑Step Guide
 url: /id/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat bentuk persegi panjang di Word dengan C# – Tutorial Pemrograman Lengkap
 
 Pernah membutuhkan untuk **create rectangle shape** dalam file Word tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebingungan yang sama saat pertama kali menyelam ke pembuatan dokumen secara programatik. Kabar baiknya, dengan beberapa baris C# Anda dapat menyisipkan sebuah persegi panjang, **add shadow to shape**, dan **apply shadow effect** tanpa pernah membuka Word secara manual. Dalam panduan ini kami akan membahas seluruh proses, mulai dari **create blank document** yang baru hingga menyimpan **save word document** akhir ke disk.
@@ -199,8 +195,3 @@ Saat Anda membuka *shadowed_rectangle.docx* di Microsoft Word, Anda akan melihat
 Kami baru saja **create rectangle shape**, **add shadow to shape**, dan **apply shadow effect** dalam file Word menggunakan C#. Dengan mengikuti lima langkah singkat ini, Anda kini memiliki pola yang dapat digunakan kembali untuk skenario otomatisasi dokumen apa pun, dan Anda tahu cara **save word document** secara andal. Jangan ragu untuk menyesuaikan dimensi, warna, atau bahkan mengganti persegi panjang dengan geometri lain—Aspose.Words membuat semuanya mudah.
 
 Jika Anda menemukan tutorial ini bermanfaat, beri bintang di GitHub, atau bagikan variasi Anda sendiri di komentar. Selamat coding, dan semoga dokumen Anda selalu tampak sehalus persegi panjang berbayang ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

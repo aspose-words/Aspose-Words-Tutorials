@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw kolor kontrolki zawartości
 
 ## Wstęp
@@ -102,14 +96,3 @@ Aspose.Words nie obsługuje bezpośrednio obsługi zdarzeń dla SDT. Możesz jed
 ### Czy można usunąć SDT z dokumentu?
 
 Tak, możesz usunąć SDT dzwoniąc pod numer `Remove()` metodę na węźle nadrzędnym SDT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

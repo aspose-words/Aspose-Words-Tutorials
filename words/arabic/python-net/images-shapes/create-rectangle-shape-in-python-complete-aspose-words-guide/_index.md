@@ -52,10 +52,6 @@ title: إنشاء شكل مستطيل في بايثون – دليل Aspose.Word
 url: /ar/python/images-shapes/create-rectangle-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل مستطيل في بايثون – دليل Aspose.Words الكامل
 
 هل تساءلت يوماً كيف **create rectangle shape** في مستند Word باستخدام بايثون؟ ربما تحتاج إلى صندوق توضيحي جريء، إشارة بصرية لمخطط، أو مجرد مستطيل أنيق لتقرير. أياً كان السبب، فقد وصلت إلى المكان الصحيح. في هذا الدرس سنستعرض العملية بالكامل — من إدراج المستطيل، إلى إضافة ظل خفيف، تعديل زاوية الظل، وأخيراً **save document as PDF** لتتمكن من مشاركته مع أي شخص.
@@ -236,14 +232,8 @@ print(f"✅ PDF created at: {pdf_path}")
 
 ![شكل مستطيل مع ظل – مثال على إنشاء شكل مستطيل في بايثون](/images/rectangle-shadow.png)
 
-
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

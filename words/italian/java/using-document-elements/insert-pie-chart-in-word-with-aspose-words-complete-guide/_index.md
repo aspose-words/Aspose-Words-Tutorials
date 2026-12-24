@@ -49,10 +49,6 @@ title: Inserire un grafico a torta in Word con Aspose.Words – Guida completa
 url: /it/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire un grafico a torta in Word con Aspose.Words – Guida completa
 
 Ti è mai capitato di dover **inserire un grafico a torta** in un report Word ma non sapevi da dove cominciare? Non sei l’unico. In molte applicazioni aziendali l’impatto visivo di un grafico a torta rende i dati immediatamente digeribili, e Aspose.Words lo rende possibile con poche righe di codice.
@@ -225,14 +221,8 @@ Buona programmazione, e che i tuoi documenti siano sempre chiari come una torta 
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak wczytać DOCX w C# – Kompletny przewodnik
 url: /pl/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wczytać DOCX w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, **jak wczytać pliki docx** w aplikacji .NET, nie tracąc włosów z powodu brakujących czcionek? Nie jesteś sam. W wielu rzeczywistych projektach dokument Word przychodzi z kilkoma niestandardowymi czcionkami, które nie są zainstalowane na serwerze, i wszystko się psuje lub wygląda fatalnie.  
@@ -238,8 +234,3 @@ Teraz możesz pewnie **wczytywać dokumenty Word** w dowolnej usłudze .NET, apl
 ---
 
 ![Diagram przedstawiający, jak wczytać docx z niestandardowymi ustawieniami czcionek](/images/how-to-load-docx.png "przykład wczytywania docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

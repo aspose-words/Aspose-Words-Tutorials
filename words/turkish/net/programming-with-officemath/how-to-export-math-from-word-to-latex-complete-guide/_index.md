@@ -32,10 +32,6 @@ title: Word'den LaTeX'e Matematik Nasıl Dışa Aktarılır – Tam Kılavuz
 url: /tr/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten LaTeX'e Matematik Nasıl Dışa Aktarılır – Tam Kılavuz
 
 Hiç **matematik nasıl dışa aktarılır** sorusunu, Microsoft Word dosyasındaki her denklemi manuel olarak yeniden yazmadan merak ettiniz mi? Tek başınıza değilsiniz. Birçok bilimsel veya akademik projede, Word denklemlerini LaTeX koduna dönüştürme ihtiyacı düşündüğünüzden çok daha sık ortaya çıkıyor. İyi haber? Birkaç satır C# ve doğru kütüphane ile tüm süreci otomatikleştirebilirsiniz—kopyala‑yapıştır akrobasiğine gerek yok.
@@ -256,8 +252,3 @@ Deneyin, seçenekleri ayarlayın ve kodun işi halletmesine izin verin. Mutlu ko
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak yakın konuları kapsar. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif yaklaşımları keşfedebilirsiniz.
 
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 PDF 檔案中的註釋
 
 ## 介紹
@@ -45,7 +39,6 @@ using Aspose.Words.Layout;
 
 讓我們先載入包含評論的文件。該文件應儲存在您有權存取的目錄中。
 
-
 ```csharp
 // 文檔目錄的路徑。
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ doc.LayoutOptions.CommentDisplayMode = CommentDisplayMode.Hide;
 ## 步驟 3：將文件儲存為 PDF
 
 最後，我們將修改後的文件儲存為PDF。此步驟確保我們的註釋在輸出檔案中刪除。
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
 
 ### 如何購買 Aspose.Words 的授權？
 您可以從 [這裡](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

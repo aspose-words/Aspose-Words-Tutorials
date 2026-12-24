@@ -53,10 +53,6 @@ title: Εισαγωγή εικόνας στο Word – Οδηγός βήμα‑�
 url: /el/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή εικόνας σε Word – Οδηγός βήμα‑βήμα Aspose.Words
 
 Έχετε αναρωτηθεί ποτέ **πώς να εισαγάγετε εικόνα σε Word** ενώ διατηρείτε το αρχείο τακτοποιημένο; Ίσως χρειάζεστε ένα λογότυπο που πρέπει να παραμένει κρυφό εκτός εάν κάποιος το αποκαλύψει ρητά. Σε αυτό το σεμινάριο θα σας δείξουμε ακριβώς αυτό — πώς να εισαγάγετε μια εικόνα σε ένα έγγραφο Word και στη συνέχεια να κρύψετε το σχήμα ώστε να μην γεμίζει τη διάταξη.  
@@ -205,8 +201,6 @@ shape.setHidden(true);
 
 Παρακάτω είναι η πλήρης, αυτόνομη κλάση Java που μπορείτε να αντιγράψετε‑και‑επικολλήσετε σε οποιοδήποτε IDE. Περιλαμβάνει όλες τις εισαγωγές, τη διαχείριση σφαλμάτων και το βήμα επαλήθευσης.
 
-
-
 ## Τι Θα Μάθετε Στη Σύντομη Επόμενη
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -214,8 +208,3 @@ shape.setHidden(true);
 - [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: Définir le texte de l’espace réservé dans un contrôle de contenu Wo
 url: /fr/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le texte d'espace réservé dans un contrôle de contenu Word avec C#
 
 Si vous devez **définir le texte d'espace réservé** dans un document Word de façon programmatique, ce guide vous montre exactement comment le faire. En utilisant Aspose.Words for .NET, vous pouvez créer une balise personnalisée, insérer un contrôle de texte brut, et ajouter un espace réservé à la balise afin que le document soit prêt pour la saisie de l'utilisateur.
@@ -235,8 +231,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un document Word programmatique – ajouter un contrôle de contenu et un espace réservé](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Définir le texte d'espace réservé dans Aspose.Words – Guide complet C#](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Créer un nouveau document Word et insérer un contrôle de contenu en C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

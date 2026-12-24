@@ -78,10 +78,6 @@ title: 'Word''den LaTeX''i Nasıl Dışa Aktarılır: DOCX''i Markdown''a Dönü
 url: /tr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten LaTeX'i dışa aktarma: DOCX'i markdown'a dönüştür ve PDF olarak kaydet
 
 Word dosyasından **LaTeX'i nasıl dışa aktaracağınızı** hiç merak ettiniz mi ve bu şık denklemleri kaybetmeden? Tek değilsiniz. Birçok projede—akademik makaleler, teknik bloglar veya iç dokümanlar—kişiler bir `.docx` dosyasından LaTeX'i çekmek, tüm içeriği markdown'a dönüştürmek ve dağıtım için düzenli bir PDF sürümünü de tutmak istiyor.
@@ -318,9 +314,3 @@ C: Yerel olarak mümkün değil; PDF'ler LaTeX'i anlayamaz. Önce denklemleri g�
 - [Docx'ten LaTeX'i Dışa Aktarma Tam Java Rehberi](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [Docx'i Markdown'a Dönüştürme ve Matematik Dışa Aktarma Tam Rehberi](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [Docx'i Txt Olarak Kaydetme ve LaTeX Matematik Dışa Aktarma Tam Java Rehberi](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

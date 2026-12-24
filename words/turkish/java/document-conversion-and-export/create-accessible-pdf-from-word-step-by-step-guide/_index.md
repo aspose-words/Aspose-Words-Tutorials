@@ -52,10 +52,6 @@ title: Word'den erişilebilir PDF oluşturma – adım adım rehber
 url: /tr/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den erişilebilir PDF oluştur – adım adım kılavuz
 
 Hiç **erişilebilir PDF oluştur**manız gerektiğinde Word belgesinden, ancak hangi ayarları değiştirmeniz gerektiğinden emin olmadınız mı? Tek başınıza değilsiniz. Birçok projede PDF, PDF/UA (PDF/Universal Accessibility) kontrollerini geçmek zorundadır ve eksik bir işaret, mükemmel biçimlendirilmiş bir raporu ekran okuyucu kullanıcıları için bir engel haline getirebilir.
@@ -251,10 +247,3 @@ Kenar durumları, lisanslama veya bunu bir ASP.NET Core servisine entegre etme h
 - [Word'ü PDF'ye Dönüştür ve Erişilebilir PDF Oluştur](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [Java'da PDF/UA Oluştur ve Docx'i PDF'ye Dönüştür](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word'ı PDF'ye Dönüştür, Java'da Docx'i PDF'ye Dönüştür](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

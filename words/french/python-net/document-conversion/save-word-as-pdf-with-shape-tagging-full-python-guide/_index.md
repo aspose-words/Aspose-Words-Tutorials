@@ -49,10 +49,6 @@ title: Enregistrer Word au format PDF avec étiquetage des formes – Guide comp
 url: /fr/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Word en PDF avec balisage des formes – Guide complet Python
 
 Vous vous êtes déjà demandé comment **enregistrer Word en PDF** tout en conservant ces formes flottantes accessibles ? Vous n'êtes pas le seul. Dans de nombreux environnements très réglementés, un PDF simple ne suffit pas — les lecteurs d’écran ont besoin de balises appropriées, en particulier pour les formes qui flottent au-dessus du texte.  
@@ -236,8 +232,3 @@ Nous venons de couvrir comment **enregistrer Word en PDF** tout en veillant à c
 
 - [Créer un PDF accessible à partir de Word – Convertir en PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

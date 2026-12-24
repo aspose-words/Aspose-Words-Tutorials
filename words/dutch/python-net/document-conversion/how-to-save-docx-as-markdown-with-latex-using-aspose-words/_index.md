@@ -56,10 +56,6 @@ title: Hoe docx opslaan als markdown met LaTeX met Aspose.Words
 url: /nl/python/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe docx opslaan als markdown met LaTeX met Aspose.Words
 
 Als je **docx als markdown wilt opslaan** terwijl je complexe vergelijkingen intact houdt, laat deze gids je precies zien hoe. Je ontdekt ook hoe je **Word naar markdown kunt converteren** en **wiskunde kunt exporteren** in LaTeX‑formaat, allemaal met een paar regels Python‑code.
@@ -236,8 +232,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe Markdown opslaan vanuit Word – Complete Python‑gids](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [DOCX naar Markdown converteren – Complete gids met Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Como Exportar LaTeX do Word – Guia Completo de Programação
 url: /pt/net/programming-with-officemath/how-to-export-latex-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar LaTeX do Word – Guia Completo de Programação
 
 Já se perguntou **como exportar LaTeX** de um arquivo Microsoft Word sem copiar manualmente cada equação? Você não está sozinho. Em muitos fluxos científicos ou acadêmicos você precisa das equações em formato LaTeX, armazenar todo o documento como texto simples e talvez colocar o resultado em um arquivo `.txt` para processamento posterior.  
@@ -219,8 +215,3 @@ Tem perguntas sobre casos extremos, como lidar com equações aninhadas ou macro
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Salvar Documento como Txt – Exportar Word Math para LaTeX em C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

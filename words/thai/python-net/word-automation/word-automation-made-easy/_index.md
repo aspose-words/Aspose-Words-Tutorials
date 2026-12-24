@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานอัตโนมัติของคำศัพท์ทำได้ง่าย
 
 ## การแนะนำ
@@ -185,14 +179,3 @@ A6: ใช่ คุณสามารถแทรกภาพลงในเอ
 
 ### Aspose.Words รองรับการจัดการเอกสารบนคลาวด์หรือไม่
 ใช่ Aspose.Words สามารถบูรณาการเข้ากับแพลตฟอร์มคลาวด์ได้อย่างราบรื่น ทำให้เป็นตัวเลือกที่ยอดเยี่ยมสำหรับแอปพลิเคชันบนคลาวด์
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

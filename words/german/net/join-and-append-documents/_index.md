@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumente zusammenführen und anhängen
 
 Aspose.Words für .NET-Tutorials führen Sie durch verschiedene Funktionen und Techniken zur Textverarbeitung mit Word-Dokumenten in Ihren Anwendungen. Ein solches Tutorial ist "Dokumente zusammenführen und zusammenführen", das Ihnen zeigt, wie Sie mehrere Word-Dokumente zu einem einzigen zusammenführen. Sie lernen, wie Sie die `Document` Klasse zum Öffnen und Bearbeiten von Dokumenten sowie die `AppendDocument` Methode zum Anhängen des Inhalts eines Dokuments an ein anderes. Dieses Tutorial erklärt Ihnen Schritt für Schritt, wie Sie diesen Vorgang problemlos durchführen können.
@@ -48,14 +42,3 @@ Diese Aspose.Words für .NET-Tutorials bieten Ihnen wertvolle Ressourcen zur Beh
 | [Link-Kopfzeilen-Fußzeilen](./link-headers-footers/) | Erfahren Sie, wie Sie Kopf- und Fußzeilen zwischen Dokumenten in Aspose.Words für .NET verknüpfen. Sorgen Sie mühelos für Konsistenz und Formatierungsintegrität. |
 | [Quellkopfzeilen und -fußzeilen entfernen](./remove-source-headers-footers/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET Kopf- und Fußzeilen in Word-Dokumenten entfernen. Vereinfachen Sie Ihre Dokumentenverwaltung mit unserer Schritt-für-Schritt-Anleitung. |
 | [Verknüpfung von Kopf- und Fußzeilen aufheben](./unlink-headers-footers/) Erfahren Sie, wie Sie Kopf- und Fußzeilen in Word-Dokumenten mit Aspose.Words für .NET trennen. Folgen Sie unserer detaillierten Schritt-für-Schritt-Anleitung zur perfekten Dokumentbearbeitung. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

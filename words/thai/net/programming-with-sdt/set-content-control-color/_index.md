@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าสีควบคุมเนื้อหา
 
 ## การแนะนำ
@@ -102,14 +96,3 @@ Aspose.Words ไม่รองรับการจัดการเหตุ�
 ### สามารถลบ SDT ออกจากเอกสารได้หรือไม่
 
 ใช่ คุณสามารถลบ SDT ได้โดยเรียกใช้ `Remove()` วิธีการที่โหนดหลักของ SDT
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

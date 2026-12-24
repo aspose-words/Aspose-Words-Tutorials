@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un documento con grafici utilizzando Aspose.Words
 
 Questo tutorial illustra come creare un documento Word con un grafico utilizzando Aspose.Words per .NET. Imparerai a inserire un istogramma, cancellare serie esistenti, aggiungere nuovi dati e personalizzare i limiti dell'asse Y. Con istruzioni dettagliate, che includono l'inizializzazione, la manipolazione dei dati e il salvataggio del documento come file DOCX, questa guida semplifica l'utilizzo dei grafici in Aspose.Words per .NET. Che tu stia sviluppando report professionali o visualizzazioni dinamiche di dati, questo esempio ti aiuterà a iniziare senza problemi.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 
 1. Scarica Aspose.Words per .NET  
@@ -48,12 +36,3 @@ Questo tutorial illustra come creare un documento Word con un grafico utilizzand
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

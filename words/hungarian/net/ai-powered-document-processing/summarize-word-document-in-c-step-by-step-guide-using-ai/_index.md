@@ -57,10 +57,6 @@ title: Word dokumentum összefoglalása C#‑ban – lépésről‑lépésre út
 url: /hu/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összefoglalás Word dokumentum C#‑ban – lépésről‑lépésre útmutató AI használatával
 
 Ha programozott módon kell **summarize word document** tartalmat összefoglalni, ez a tutorial pontosan megmutatja, hogyan. Megtanulod, hogyan **load docx file**, hogyan hívod a **ai feature summarize**‑t, és hogyan készíthetsz egy **quick word summary**‑t, amelyet megjeleníthetsz vagy tárolhatsz.
@@ -289,8 +285,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek az ebbe
 - [Betöltés kódolással Word dokumentumban](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Titkosított betöltés Word dokumentumban](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Ideiglenes mappa használata Word dokumentumban](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

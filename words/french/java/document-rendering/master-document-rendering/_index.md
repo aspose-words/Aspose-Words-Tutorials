@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu du document principal
-
 
 Dans ce tutoriel complet, étape par étape, nous vous présenterons le rendu de documents et le traitement de texte avec Aspose.Words pour Java. Le rendu de documents est un aspect crucial de nombreuses applications, permettant aux utilisateurs de visualiser et de manipuler des documents de manière fluide. Que vous travailliez sur un système de gestion de contenu, un outil de reporting ou toute autre application centrée sur les documents, comprendre le rendu de documents est essentiel. Tout au long de ce tutoriel, nous vous fournirons les connaissances et le code source nécessaires pour maîtriser le rendu de documents avec Aspose.Words pour Java.
 
@@ -214,7 +207,6 @@ saveOptions.setPageSet(new PageSet(tableIndex));
 doc.save("output.png", saveOptions);
 ```
 
-
 ## Conclusion
 
 Maîtriser le rendu de documents est essentiel pour créer des applications robustes et performantes. Aspose.Words pour Java vous offre un ensemble d'outils performants pour manipuler et restituer vos documents de manière fluide. Ce tutoriel a abordé les bases du rendu de documents, la gestion des mises en page, le rendu vers différents formats de sortie et les techniques de rendu avancées. Grâce à l'API complète d'Aspose.Words pour Java, vous pouvez créer des applications attrayantes centrées sur les documents et offrant une expérience utilisateur optimale.
@@ -240,14 +232,3 @@ Aspose.Words vous permet d'appliquer une protection par mot de passe aux documen
 ### Aspose.Words peut-il rendre des documents dans plusieurs langues ?
 
 Oui, Aspose.Words prend en charge le rendu de documents dans différentes langues et gère de manière transparente le texte avec différents encodages de caractères.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

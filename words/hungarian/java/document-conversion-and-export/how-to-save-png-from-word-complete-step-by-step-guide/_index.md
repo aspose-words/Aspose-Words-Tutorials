@@ -61,10 +61,6 @@ title: Hogyan mentse el a PNG-t a Wordből – Teljes lépésről lépésre útm
 url: /hu/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a PNG-t a Word‑ből – Teljes lépésről‑lépésre útmutató
 
 Gondolkodott már azon, **hogyan mentse el a PNG-t** közvetlenül egy Word dokumentumból anélkül, hogy harmadik fél konverterekkel babrálna? Nem csak Ön. Sok projektben – gondoljon az automatizált jelentéskészítésre vagy a szerződések kötegelt feldolgozására – megbízható módra van szükség, hogy a `.docx` fájlokat éles PNG képekké alakítsa. A jó hír? Néhány Java és az Aspose.Words sorával **convert Word to PNG**, kiválaszthatja a kívánt oldalakat, és még a kimenetet **horizontal strip layout**‑ban is elrendezheti.
@@ -224,8 +220,3 @@ Ha bármilyen problémába ütközik, hagyjon megjegyzést alább, vagy nézze m
 - [Hogyan konvertáljunk DOCX‑t PNG‑re Java‑ban – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Hogyan állítsuk be a DPI‑t Word‑t PNG‑re konvertáláskor – Teljes C# útmutató](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Hogyan konvertáljunk Word‑t PDF‑re az Aspose.Words for Java segítségével](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

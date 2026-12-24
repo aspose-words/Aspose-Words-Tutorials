@@ -23,10 +23,6 @@ title: 如何在 C# 中將 DOCX 轉換為 PDF – 一步一步指南
 url: /zh-hant/net/basic-conversions/how-to-create-pdf-from-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中從 DOCX 建立 PDF – 完整指南
 
 有沒有想過 **如何建立 PDF** 從 Word 文件，而不必與繁雜的指令列工具糾纏？你並不是唯一有此疑問的人。在許多企業應用程式中，我們需要即時將 `.docx` 檔案轉換成 PDF——例如發票、報告或法律合約。好消息是？只要幾行 C# 程式碼加上 Aspose.Words 函式庫，整個流程就輕而易舉。
@@ -197,8 +193,3 @@ cover.Save(pdfPath, pdfSaveOptions);
 試著執行看看，微調選項，讓函式庫幫你處理繁重工作。祝程式開發愉快！
 
 ![使用 Aspose.Words 在 C# 中建立 PDF 的方法](path/to/image.png "使用 Aspose.Words 在 C# 中建立 PDF 的方法")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

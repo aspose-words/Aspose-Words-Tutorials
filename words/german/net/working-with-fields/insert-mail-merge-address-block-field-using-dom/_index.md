@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einfügen eines Serienbrief-Adressblockfelds mithilfe von DOM
 
 ## Einführung
@@ -131,14 +125,3 @@ Sie können Unterstützung von der Aspose-Community und dem technischen Team erh
 
 ### Kann ich mit Aspose.Words andere Aspekte von Word-Dokumenten automatisieren?
 Absolut! Aspose.Words für .NET bietet eine breite Palette an Funktionen zur Automatisierung der Dokumenterstellung, -bearbeitung, -konvertierung und mehr. Schauen Sie sich die [Dokumentation](https://reference.aspose.com/words/net/) für weitere Details.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

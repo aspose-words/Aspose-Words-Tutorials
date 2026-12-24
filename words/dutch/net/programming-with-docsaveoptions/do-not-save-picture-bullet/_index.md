@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding Bullet niet opslaan
 
 ## Invoering
@@ -103,15 +97,3 @@ Ja, u kunt een gratis proefperiode krijgen [hier](https://releases.aspose.com/).
 
 ### Hoe koop ik een licentie voor Aspose.Words voor .NET?
 U kunt een licentie kopen bij de [Aspose Winkel](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

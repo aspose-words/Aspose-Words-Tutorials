@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rappel de césure
-
 
 ## Introduction
 
@@ -155,14 +148,3 @@ Vous pouvez télécharger des dictionnaires de césure à partir de diverses res
 
 ### Que se passe-t-il si un dictionnaire de césure est manquant ?
 Si un dictionnaire est manquant, le `RequestDictionary` la méthode génère une exception, que vous pouvez gérer pour informer l'utilisateur ou fournir une solution de secours.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

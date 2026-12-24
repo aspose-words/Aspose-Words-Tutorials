@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Kiểu và Phông chữ trong Tài liệu
 
 Trong thế giới xử lý tài liệu, Aspose.Words for Java nổi bật như một công cụ mạnh mẽ để thao tác và định dạng tài liệu. Nếu bạn đang muốn tạo tài liệu với các kiểu và phông chữ tùy chỉnh, bạn đã đến đúng nơi rồi. Hướng dẫn toàn diện này sẽ hướng dẫn bạn từng bước trong quy trình, hoàn chỉnh với các ví dụ về mã nguồn. Đến cuối bài viết này, bạn sẽ có chuyên môn để áp dụng các kiểu và phông chữ vào tài liệu của mình một cách dễ dàng.
@@ -123,14 +117,3 @@ Aspose.Words for Java có thể xử lý các tài liệu có kích thước và
 ## Phần kết luận
 
 Trong hướng dẫn toàn diện này, chúng tôi đã khám phá nghệ thuật áp dụng kiểu và phông chữ trong tài liệu bằng Aspose.Words for Java. Cho dù bạn đang tạo báo cáo kinh doanh, tạo hóa đơn hay tạo tài liệu đẹp, việc thành thạo định dạng tài liệu là rất quan trọng. Với sức mạnh của Aspose.Words for Java, bạn có các công cụ để làm cho tài liệu của mình trở nên nổi bật.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

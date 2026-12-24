@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování tabulky a buňky s různými ohraničeními
 
 ## Zavedení
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Pro vizuální odlišení buněk použijte na ně stínování. V tomto příkladu nastavíme barvu pozadí první buňky na červenou.
 
-
 ```csharp
 // Nastavte stínování buňky pro tuto buňku.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Krok 6: Vymazání formátování buněk
 
 Vymažte formátování buněk z předchozích operací, abyste zajistili, že další buňky nebudou dědit stejné styly.
-
 
 ```csharp
 // Vymaže formátování buněk z předchozích operací.
@@ -153,14 +145,3 @@ I když Aspose.Words přímo nepodporuje obrázky jako pozadí buněk, můžete 
 
 ### Jak sloučím buňky v tabulce?
 Buňky můžete sloučit pomocí `CellFormat.HorizontalMerge` a `CellFormat.VerticalMerge` vlastnosti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

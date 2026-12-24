@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga textinmatningsfält i Word-dokument
 
 ## Introduktion
@@ -105,15 +99,3 @@ Du kan anpassa utseendet på formulärfält med hjälp av olika egenskaper hos `
 
 ### Var kan jag hitta fler handledningar om Aspose.Words för .NET?
 Du kan hitta fler handledningar och dokumentation på [Dokumentationssida för Aspose.Words för .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

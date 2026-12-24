@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ qua hình ảnh PDF
 
 ## Giới thiệu
@@ -108,15 +102,3 @@ Bạn có thể mở tài liệu đầu ra trong trình xử lý Word để xác
 ### Điều gì xảy ra nếu tệp PDF không có hình ảnh?
 
 Tài liệu tải như bình thường, không ảnh hưởng đến quá trình. `SkipPdfImages` tùy chọn này không có tác dụng gì trong trường hợp này.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

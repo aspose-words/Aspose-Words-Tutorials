@@ -52,10 +52,6 @@ title: Как добавить фигуру в документы Word с пом
 url: /ru/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить форму в документы Word с помощью Aspose.Words для Java
 
 Если вам нужно **добавлять формы в документы Word** программно, Aspose.Words for Java делает это простым. В этом руководстве вы узнаете **как вставлять форму**, управлять её видимостью и **как скрыть форму**, чтобы конечный файл выглядел точно так, как вы ожидаете.
@@ -225,8 +221,3 @@ builder.write("Confidential");
 - [Создать документ Word программно, добавить и скрыть форму в Java с помощью Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Как скрыть форму в документе Word с помощью Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Создать пустой документ .docx Word и добавить скрытую прямоугольную форму с Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegfeldolgozás javításokkal
 
 A Szövegszerkesztés módosításokkal oktatóanyagok végigvezetik az Aspose.Words for .NET szövegszerkesztésének funkcióin. Ezek az oktatóanyagok bemutatják, hogyan adhatsz hozzá, fogadhatsz el, utasíthatsz el és tekinthetsz meg módosításokat egy Word-dokumentumban. Azt is megtanulod, hogyan böngészhetsz a módosítások között, hogyan kérhetsz le részletes információkat az egyes módosításokról, és hogyan végezhetsz speciális műveleteket, például a módosítások egyesítését.
@@ -33,14 +27,3 @@ Akár kezdő, akár tapasztalt fejlesztő vagy, ezek az oktatóanyagok segítene
 | [Hozzáférés a módosított verzióhoz](./access-revised-version/) Ismerje meg, hogyan érheti el és jelenítheti meg egy dokumentum módosított verzióját az Aspose.Words for .NET használatával. Kövesse lépésről lépésre szóló útmutatónkat a zökkenőmentes dokumentumkezeléshez. |
 | [Csomópont áthelyezése a nyomon követett dokumentumban](./move-node-in-tracked-document/) | Tanulja meg, hogyan helyezhet át csomópontokat egy nyomon követett Word-dokumentumban az Aspose.Words for .NET használatával részletes, lépésről lépésre szóló útmutatónkkal. Tökéletes fejlesztők számára. |
 | [Alakzat módosítása](./shape-revision/) | Tanulja meg, hogyan kezelheti az alakzatok módosítását Word-dokumentumokban az Aspose.Words for .NET használatával ebből az átfogó útmutatóból. Sajátítsa el a változások követését, az alakzatok beszúrását és sok mást. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

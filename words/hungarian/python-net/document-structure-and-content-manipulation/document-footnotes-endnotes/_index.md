@@ -7,12 +7,7 @@ weight: 14
 url: /hu/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lábjegyzetek és végjegyzetek felfedezése Word dokumentumokban
-
 
 lábjegyzetek és végjegyzetek a Word-dokumentumok alapvető elemei, amelyek lehetővé teszik további információk vagy hivatkozások biztosítását anélkül, hogy megzavarnák a tartalom fő áramlását. Ezeket az eszközöket gyakran használják az akadémiai, professzionális és akár kreatív írásban is, hogy javítsák munkája egyértelműségét és hitelességét. Ebben az útmutatóban megvizsgáljuk, hogyan lehet hatékonyan használni lábjegyzeteket és végjegyzeteket a Word-dokumentumokban az Aspose.Words for Python API segítségével.
 
@@ -113,9 +108,3 @@ A lábjegyzeteket vagy végjegyzeteket programozottan átrendezheti, ha módosí
 ### Átalakíthatom a lábjegyzeteket végjegyzetekké?
 
 Igen, az Aspose.Words for Python segítségével a lábjegyzeteket végjegyzetekké alakíthatja, ha eltávolítja a lábjegyzetet, és létrehoz egy megfelelő végjegyzetet a helyére.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

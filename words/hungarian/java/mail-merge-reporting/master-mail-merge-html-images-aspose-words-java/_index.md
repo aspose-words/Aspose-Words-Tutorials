@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Körlevélkészítés elsajátítása HTML-lel és képekkel az Aspose.Words for Java használatával
 
 ## Bevezetés
@@ -235,13 +228,3 @@ Most már felfedezted, hogyan használhatod az Aspose.Words for Java-t fejlett k
 - **Támogatás**: [Aspose Fórum Támogatás](https://forum.aspose.com/c/words/10)
 
 Az útmutató követésével felkészült leszel az Aspose.Words for Java használatára a körlevelezési projektekben, lehetővé téve a gazdag és dinamikus dokumentumok egyszerű létrehozását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

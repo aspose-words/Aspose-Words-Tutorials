@@ -52,10 +52,6 @@ title: C# में कॉलम चार्ट और स्वरूपित
 url: /hi/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ कॉलम चार्ट और फ़ॉर्मेटेड लेबल्स वाला Word दस्तावेज़ कैसे बनाएं
 
 यदि आपको **create Word document C#** चाहिए जिसमें चार्ट शामिल हो, तो यह गाइड आपको बिल्कुल बताता है कि इसे कैसे करें। आप सीखेंगे कि कॉलम चार्ट कैसे डालें, उसके डेटा लेबल को कैसे स्थित करें, और लेबल के मान कैसे दिखाएं—सब Aspose.Words for .NET के साथ।
@@ -204,8 +200,3 @@ label.Font.Color = System.Drawing.Color.DarkBlue;
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

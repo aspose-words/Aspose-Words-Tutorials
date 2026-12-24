@@ -49,10 +49,6 @@ title: Maak een leeg Word‑document en voeg een ActiveX‑knop toe in C#
 url: /nl/java/document-manipulation/create-a-blank-word-document-and-add-an-activex-button-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word‑document en voeg een ActiveX‑knop toe in C#
 
 Als je **een leeg Word‑document** programmatisch moet maken, laat deze gids je precies zien hoe. Je ziet een volledig, uitvoerbaar voorbeeld dat een nieuw document maakt, een ActiveX CommandButton invoegt en het bestand opslaat — allemaal met Aspose.Words voor .NET.
@@ -218,8 +214,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe een ActiveX‑knop toe te voegen in een Word‑document met Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Word‑document maken met ActiveX‑knop – C#‑gids](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

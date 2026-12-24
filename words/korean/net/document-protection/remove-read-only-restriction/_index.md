@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 읽기 전용 제한 제거
 
 ## 소개
@@ -122,14 +116,3 @@ doc.Save(dataDir + "DocumentProtection.RemoveReadOnlyRestriction.docx");
 ### 문서가 암호로 보호되어 있고 암호를 모르는 경우는 어떻게 되나요?
 
 안타깝게도 제한을 해제하려면 비밀번호를 알아야 합니다. 비밀번호가 없으면 보호 설정을 수정할 수 없습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

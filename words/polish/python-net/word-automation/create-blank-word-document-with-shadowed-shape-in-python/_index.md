@@ -37,10 +37,6 @@ title: Utwórz pusty dokument Word z cieniowanym kształtem w Pythonie
 url: /pl/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument Word z kształtem z cieniem w Pythonie
 
 Jeśli potrzebujesz **utworzyć pusty dokument Word** i dodać własną grafikę, ten przewodnik Cię poprowadzi. Przejdziemy krok po kroku, jak **wstawić kształt w Wordzie**, zastosować **cień zewnętrzny** oraz **zapisz jako PDF przy użyciu Pythona**.
@@ -195,8 +191,3 @@ Happy coding!
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

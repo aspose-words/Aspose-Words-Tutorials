@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή αντικειμένου Ole ως εικονιδίου χρησιμοποιώντας τη ροή
 
 ## Εισαγωγή
@@ -105,14 +99,3 @@ doc.Save(dataDir + "WorkingWithOleObjectsAndActiveX.InsertOleObjectAsIconUsingSt
 
 ### Είναι δυνατόν να συνδέσω το ενσωματωμένο αντικείμενο αντί να το ενσωματώσω;
 Ναι, το Aspose.Words σάς επιτρέπει να εισάγετε συνδεδεμένα αντικείμενα OLE, τα οποία αναφέρονται στο αρχείο χωρίς να ενσωματώνουν το περιεχόμενό του.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

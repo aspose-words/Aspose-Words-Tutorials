@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 접미사 없이 대체 가져오기
 
 ## 소개
@@ -129,14 +123,3 @@ public class DocumentSubstitutionWarnings : IWarningCallback
 ### 임시 면허를 구매할 수 있나요?
 
 네, 임시면허를 받을 수 있습니다. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

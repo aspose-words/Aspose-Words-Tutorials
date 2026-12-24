@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj pozycję w tabeli
 
 ## Wstęp
@@ -110,14 +104,3 @@ Aby uzyskać dostęp do zagnieżdżonych tabel, należy przejść przez drzewo w
 ### Czy jest dostępna wersja próbna?
 
 Tak, możesz dostać [bezpłatny okres próbny](https://releases.aspose.com/) lub [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) aby wypróbować Aspose.Words dla .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Rentang Halaman Jpeg
 
 ## Perkenalan
@@ -92,14 +86,3 @@ Anda perlu menerapkan mekanisme pratinjau secara terpisah, karena Aspose.Words t
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Words?
 Anda dapat meminta [lisensi sementara di sini](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

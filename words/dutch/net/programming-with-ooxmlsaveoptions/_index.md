@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met Ooxmlsaveoptions
 
 De Aspose.Words voor .NET-tutorials over tekstverwerking met OOXMLSaveOptions bieden stapsgewijze instructies voor het aanpassen van OOXML-opslagopties in uw documenten. Deze tutorials begeleiden u door de stappen voor het aanpassen van back-upinstellingen, zoals achterwaartse compatibiliteit, beeldcompressie en verwerking van ingesloten lettertypen. U leert hoe u deze opties kunt gebruiken om nauwkeurige back-upresultaten te behalen die zijn geoptimaliseerd voor uw specifieke behoeften.
@@ -29,13 +23,3 @@ Of u nu documenten wilt maken die compatibel zijn met oudere versies van Word, d
 | [Laatst opgeslagen tijd eigenschap bijwerken](./update-last-saved-time-property/) | Leer hoe u de eigenschap 'Laatst opgeslagen tijd' in Word-documenten kunt bijwerken met Aspose.Words voor .NET. Volg onze gedetailleerde, stapsgewijze handleiding. |
 | [Behoud oude controletekens](./keep-legacy-control-chars/) | Leer hoe u oude controlecodes in Word-documenten kunt behouden met Aspose.Words voor .NET met deze stapsgewijze handleiding. |
 | [Compressieniveau instellen](./set-compression-level/) | Leer hoe u het compressieniveau in Word-documenten instelt met Aspose.Words voor .NET. Volg onze stapsgewijze handleiding om uw documentopslag en -prestaties te optimaliseren. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

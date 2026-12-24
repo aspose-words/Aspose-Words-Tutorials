@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-sdt/multi-section/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Multi Section
 
 ## Introduction
@@ -110,8 +103,6 @@ You can filter and retrieve different types of SDTs by adjusting the `NodeType` 
 ### Where can I get more help with Aspose.Words for .NET?
 For additional support, you can visit the [Aspose.Words Support Forum](https://forum.aspose.com/c/words/8).
 
-
-
 ### Example source code for Multi Section using Aspose.Words for .NET 
 
 ```csharp
@@ -125,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 That's it! You have successfully retrieved and processed multi-section structured document tags in your Word document using Aspose.Words for .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

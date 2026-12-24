@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Automation
 
 ## Word automatizálási oktatóanyagok Aspose.Words Pythonhoz használatával
@@ -40,13 +34,3 @@ Tanulja meg, hogyan cserélhet szöveget docx fájlokban Python kóddal, részle
 Ismerje meg, hogyan automatizálhatja a nyelvtani hibák javítását Aspose segítségével Pythonban, példákkal és részletes útmutatóval.
 ### [Üres Word dokumentum létrehozása árnyékolt alakzattal Pythonban](./create-blank-word-document-with-shadowed-shape-in-python/)
 Üres Word dokumentumot hoz létre árnyékolt alakzattal Python és Aspose.Words segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: 將 docx 另存為 markdown – 完整指南（含圖片提取）
 url: /zh-hant/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 儲存為 markdown – 完整指南與圖片提取
 
 有沒有想過如何 **save docx as markdown** 而不遺失藏在 Word 檔案中的圖片？你並不是唯一有此疑問的人。許多開發者在嘗試將富文字文件轉換成純淨的 markdown 時，常會碰到斷裂的圖片連結。  
@@ -294,8 +290,3 @@ namespace DocxToMarkdownDemo
 
 - [如何在轉換 DOCX 時於 Markdown 中嵌入圖片](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [儲存 Word 圖片 – 使用 Aspose 將 Word 轉換為 Markdown](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

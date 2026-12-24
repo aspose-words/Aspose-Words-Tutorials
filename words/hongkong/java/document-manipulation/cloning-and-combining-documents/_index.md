@@ -8,12 +8,6 @@ url: /zh-hant/java/document-manipulation/cloning-and-combining-documents/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 合併多個 Word 檔案
 
 ## Aspose.Words for Java 中文件克隆與合併簡介
@@ -142,11 +136,3 @@ A: 為每個文件建立獨立的 `Document` 實例，使用 `Document.appendDoc
 **最後更新：** 2026-01-01  
 **測試環境：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

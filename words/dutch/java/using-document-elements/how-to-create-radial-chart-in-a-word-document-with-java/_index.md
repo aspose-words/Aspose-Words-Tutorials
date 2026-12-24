@@ -34,10 +34,6 @@ title: Hoe maak je een radiale grafiek in een Word‑document met Java
 url: /nl/java/using-document-elements/how-to-create-radial-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een radiaal diagram in een Word‑document met Java
 
 Als u een radiaal diagram in een Word‑document moet maken, laat deze gids u de exacte stappen zien. U leert ook hoe u diagramdatatags toevoegt en seriedata invoegt zodat het diagram klaar is voor presentatie.
@@ -188,8 +184,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een kolomdiagram met Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word‑document maken met Java – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Standaardopties instellen voor datatags in een diagram](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: 명령 버튼으로 빈 워드 문서 만들기 – 단계별 가이드
 url: /ko/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 명령 버튼이 포함된 빈 워드 문서 만들기 – 단계별 가이드
 
 If you need to **create blank word document** that contains an interactive button, this tutorial shows you exactly how to do it with Aspose.Words for .NET. You’ll learn to **insert command button**, adjust its appearance, and make it clickable—all in a few lines of C#.
@@ -261,8 +257,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Aspose.Words for .NET을 사용하여 워드 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET을 사용하여 워드 문서 만들기](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

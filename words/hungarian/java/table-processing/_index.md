@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatfeldolgozás egyszerűen
-
 
 Az Aspose.Words for Java átfogó API-készletet biztosít a táblázatok feldolgozásához, lehetővé téve a fejlesztők számára, hogy hatékonyan hozzanak létre, manipuláljanak és formázzanak táblázatokat a Word dokumentumokban. Az Aspose.Words segítségével a fejlesztők könnyen hozzáadhatnak vagy eltávolíthatnak sorokat és oszlopokat, egyesíthetnek és feloszthatnak cellákat, beállíthatják a cellatulajdonságokat, és dinamikusan feltölthetik a táblázatokat adatokkal körlevél segítségével.
 
@@ -29,7 +22,6 @@ Táblafeldolgozási oktatóanyagok lépésenkénti utasításait és kódpéldá
 * Könnyen használható API-k
 * Széles körű dokumentumformátumok támogatása
 * Nagy teljesítmény és skálázhatóság
-
 
 ## Táblázatfeldolgozási oktatóanyagok
 
@@ -47,13 +39,3 @@ Tanuld meg, hogyan hozhatsz létre táblázatokat és sorokat dokumentumokban az
 Sajátítsd el a táblázatok formázásának művészetét a dokumentumokban az Aspose.Words for Java segítségével. Fedezz fel lépésről lépésre útmutatást és forráskód példákat a precíz táblázatformázáshoz.
 ### [Tartalomjegyzék generálása](./table-contents-generation/)
 Tanuld meg, hogyan hozhatsz létre dinamikus tartalomjegyzéket az Aspose.Words for Java segítségével. Sajátítsd el a tartalomjegyzék generálását lépésről lépésre útmutatóval és forráskód példákkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

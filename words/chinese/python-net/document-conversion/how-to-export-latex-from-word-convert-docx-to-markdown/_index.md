@@ -20,10 +20,6 @@ title: 如何从 Word 导出 LaTeX – 将 DOCX 转换为 Markdown
 url: /zh/python/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 导出 LaTeX – 将 DOCX 转换为 Markdown
 
 是否曾经好奇 **如何导出 LaTeX** 从一个充满公式的 Word 文件？你并不是唯一有这种疑问的人。在许多研究工作流中，源文件是 `.docx`，但下游工具期望的是 LaTeX、Markdown 或纯文本文件。好消息是？只需几行 Python 代码，你就可以把 Word 文档转换为 Markdown 文件、TXT 文件，并且保持每个数学公式以干净的 LaTeX 形式呈现。
@@ -190,8 +186,3 @@ doc = aw.Document("protected.docx", load_opts)
 - **自动化文档：** 将此脚本挂到 CI 流水线，每当团队成员更新 `.docx` 规范时，LaTeX‑ready 的 Markdown 自动落库。
 
 对 Aspose.Words、LaTeX 渲染或文档自动化还有其他疑问？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: cmake 建置 x64 – 生成與建置 VS 2022 專案的完整指南
 url: /zh-hant/python/integration-interoperability/cmake-build-x64-complete-guide-to-generating-and-building-vs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cmake build x64 – 完整指南：產生與建置 VS 2022 專案
 
 有沒有想過 **how to use CMake** 來產生 64 位元的 Visual Studio 解決方案，而不至於抓狂？你並不孤單。在本教學中，我們將逐步說明一個 **cmake build x64** 工作流程，設定來源目錄、為 Visual Studio 2022 執行產生器，最後建置 VS 專案——全部只需幾條簡潔的 Bash 指令。
@@ -215,8 +211,3 @@ cmake -G "Visual Studio 17 2022" -Thost=x64 -Ax64 \
 - [建立表格](/words/hindi/net/add-content-using-documentbuilder/build-table/)
 - [建立帶樣式的表格](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
 - [建立帶邊框的表格](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

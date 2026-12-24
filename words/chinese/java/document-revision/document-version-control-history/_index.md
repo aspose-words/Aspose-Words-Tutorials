@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档版本控制和历史记录
-
 
 ## 介绍
 
@@ -103,14 +96,3 @@ doc.save("sample_v2.docx");
 ### 在哪里可以找到更多资源和文档？
 
 您可以在以下位置访问 Aspose.Words for Java 的综合文档和其他资源 [这里](https://reference。aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

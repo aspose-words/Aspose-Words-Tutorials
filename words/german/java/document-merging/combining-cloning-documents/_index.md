@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinieren und Klonen von Dokumenten
-
 
 ## Einführung
 
@@ -157,14 +150,3 @@ Absolut! Mit Aspose.Words können Sie geklonten Dokumenten benutzerdefinierte St
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.Words für Java?
 
 Eine umfassende Dokumentation und weitere Ressourcen zu Aspose.Words für Java finden Sie unter [Hier](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

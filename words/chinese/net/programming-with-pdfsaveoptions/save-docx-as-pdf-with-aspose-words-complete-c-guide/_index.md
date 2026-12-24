@@ -22,10 +22,6 @@ title: 使用 Aspose.Words 将 docx 保存为 PDF – 完整 C# 指南
 url: /zh/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 将 docx 保存为 pdf – 完整 C# 指南
 
 是否曾经需要 **save docx as pdf**，却一直被漂浮形状或缺失字体卡住？你并不是唯一遇到这种情况的人。在许多办公自动化项目中，将 Word 文档转换为 PDF 是日常必做的工作，正确完成此操作对于合规、品牌形象以及用户体验都至关重要。
@@ -268,8 +264,3 @@ A: 将转换代码放入 `foreach (var file in Directory.GetFiles(folder, "*.doc
 ---
 
 ![Save docx as pdf example](/images/save-docx-as-pdf.png "使用 Aspose.Words 将 DOCX 转换为 PDF 的示意图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

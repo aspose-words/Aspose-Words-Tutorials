@@ -26,10 +26,6 @@ title: Папка пользовательских изображений – К
 url: /ru/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # пользовательская папка изображений – Конвертация Word в Markdown с Aspose.Words
 
 Задумывались ли вы когда‑нибудь, как **custom image folder** вашу конвертацию Word‑to‑Markdown, чтобы изображения оказались точно там, где вы хотите их? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда поведение по умолчанию Aspose.Words разбросывает изображения в той же папке, что и файл Markdown, делая очистку проекта кошмаром.  
@@ -265,8 +261,3 @@ Here is an image:
 ---
 
 *Готовы к следующему вызову?* Попробуйте связать эту конвертацию со статическим генератором сайтов, таким как Hugo или MkDocs, чтобы автоматизировать процесс создания документации. Или изучите экспортеры **HTML** и **PDF** от Aspose.Words для многоформатной публикации. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

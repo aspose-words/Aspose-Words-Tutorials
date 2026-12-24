@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatação de lista multinível em documento do Word
 
 ## Introdução
@@ -137,15 +131,3 @@ Você pode alterar dinamicamente o nível de recuo usando `ListIndent` e `ListOu
 
 ### Posso criar listas multinível em outros formatos de documento, como PDF?
 Sim, o Aspose.Words suporta salvar documentos em vários formatos, incluindo PDF, mantendo a formatação.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

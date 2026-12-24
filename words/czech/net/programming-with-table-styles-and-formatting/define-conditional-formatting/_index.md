@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definování podmíněného formátování
 
 ## Zavedení
@@ -128,14 +122,3 @@ I když se tento tutoriál zaměřuje na tabulky, Aspose.Words pro .NET nabízí
 
 ### Mohu automatizovat podmíněné formátování pro velké dokumenty?
 Ano, proces můžete automatizovat pomocí smyček a podmínek ve vašem kódu, což jej zefektivní pro velké dokumenty.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

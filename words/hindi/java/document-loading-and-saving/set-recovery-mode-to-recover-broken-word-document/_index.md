@@ -23,10 +23,6 @@ title: टूटे हुए वर्ड दस्तावेज़ को �
 url: /hi/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – Aspose.Words के साथ टूटे हुए Word दस्तावेज़ को कैसे पुनर्प्राप्त करें
 
 क्या आपने कभी ऐसा Word फ़ाइल खोलने की कोशिश की है जो अचानक लोड नहीं हो रही है? आप एक भ्रष्ट *.docx* को देख रहे हो सकते हैं और सोच रहे हैं कि क्या आपको शुरू से शुरू करना पड़ेगा। अच्छी खबर? Aspose.Words में **set recovery mode** आपको *load document with recovery* का एक सहज तरीका देता है और अधिकांश सामग्री को बरकरार रखता है।  
@@ -169,8 +165,3 @@ public class RecoverWordDocument {
 अगली चुनौती के लिए तैयार हैं? **set recovery mode** को Aspose.Words के **document cleaning** API के साथ मिलाकर देखें—छिपे पैराग्राफ हटाना, टूटे हुए हाइपरलिंक ठीक करना, या यहाँ तक कि पुनर्प्राप्त फ़ाइल को एक ही बार में PDF में बदलना। संभावनाएँ अनंत हैं, और अब आपके पास भ्रष्ट Word फ़ाइलों से निपटने के लिए एक ठोस आधार है।
 
 कोडिंग का आनंद लें, और आपके दस्तावेज़ स्वस्थ रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

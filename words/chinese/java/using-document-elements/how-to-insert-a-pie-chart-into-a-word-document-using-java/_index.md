@@ -49,10 +49,6 @@ title: 如何使用 Java 将饼图插入 Word 文档
 url: /zh/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 在 Word 文档中插入饼图
 
 如果您需要 **how to insert pie chart** 到 Word 文件中，本指南将带您完整了解整个过程。您将看到如何 **create pie chart in Word**，在每个切片上显示百分比，并添加引线以获得精致的外观。
@@ -256,8 +252,3 @@ public class PieChartExample {
 - [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
 - [在 Word 文档中隐藏图表坐标轴](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [使用 Aspose.Words for .NET 在 Word 中创建折线图](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: บันทึกเอกสาร Word หลังจากแก้�
 url: /th/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสาร Word หลังจากแก้ไขแผนภูมิ doughnut ใน Java
 
 หากคุณต้องการ **บันทึกเอกสาร Word** ที่มีแผนภูมิ doughnut ที่ปรับแต่งแล้ว คู่มือนี้จะแสดงวิธีทำอย่างละเอียด เพียงไม่กี่บรรทัดของ Java คุณสามารถเปลี่ยนขนาดรูของ doughnut, หมุนแผนภูมิ doughnut, และเขียนผลลัพธ์กลับไปยังดิสก์ได้
@@ -183,8 +179,3 @@ public class DoughnutChartEditor {
 - [วิธีสร้างแผนภูมิคอลัมน์โดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [บันทึก Word ด้วยรหัสผ่านโดยใช้ Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

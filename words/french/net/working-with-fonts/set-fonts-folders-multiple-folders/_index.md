@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les dossiers de polices Plusieurs dossiers
 
 ## Introduction
@@ -109,14 +103,3 @@ Il n'y a pas de limite stricte au nombre de dossiers de polices. Cependant, soye
 
 ### Comment puis-je vérifier quelles polices sont utilisées dans mon document ?
 Vous pouvez utiliser le `FontSettings.GetFontsSources` méthode pour récupérer et inspecter les sources de polices actuellement définies pour votre document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

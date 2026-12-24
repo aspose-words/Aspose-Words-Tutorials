@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komplexní průvodce - Vytváření dokumentů Word pomocí Pythonu
 
 ## Zavedení
@@ -172,14 +166,3 @@ Ano, Aspose.Words pro Python podporuje funkci hromadné korespondence. Tato funk
 ### 8. Je Aspose.Words pro Python vhodný pro generování složitých dokumentů s více sekcemi a záhlavími?
 
 Ano, Aspose.Words pro Python je navržen pro práci se složitými dokumenty s více sekcemi, záhlavími, zápatími a nastavením stránky. Strukturu dokumentu můžete programově vytvářet a upravovat podle potřeby.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,23 +70,11 @@ og_description: Rimuovi il bordo dell'area di tracciamento mantenendo visibili l
 og_image_alt: Guida che mostra un documento Word con un grafico a colonne in cui il bordo dell'area di tracciamento è nascosto ma le linee degli assi rimangono visibili, usando Aspose.Words per .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nascondi il bordo dell'area di tracciamento in un grafico a colonne con Aspose.Words per .NET
 In questo tutorial imparerai a generare un documento Word, inserire un grafico a colonne, riempirlo con dati di esempio e poi nascondere il bordo dell'area di tracciamento del grafico mantenendo visibili le linee degli assi. Il codice passo‑passo dimostra ogni operazione e termina con il salvataggio del documento, così potrai vedere subito il risultato.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: Sì, la proprietà `Stroke` è indipendente da `ChartType`, quindi impostare 
 
 **Q: Dopo aver chiamato `columnChart.Series.Clear()`, è necessario aggiornare il grafico prima di salvare il documento?**  
 A: Non è necessario alcun aggiornamento aggiuntivo; cancellare le serie e aggiungerne una nuova aggiorna il grafico internamente, e `wordDoc.Save(...)` scrive lo stato attuale nel file .docx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

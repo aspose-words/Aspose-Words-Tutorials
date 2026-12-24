@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # オープンAIモデルの使用
 
 ## 導入
@@ -152,14 +146,3 @@ Visual Studio の NuGet パッケージ マネージャーで「Aspose.Words」�
 
 ### Aspose.Words の無料トライアルはありますか?  
 はい、Aspose.Wordsの無料トライアルは、 [Webサイト](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

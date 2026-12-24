@@ -7,15 +7,7 @@ weight: 14
 url: /python-net/document-options-and-settings/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Options and Settings
-
 
 ## Introduction to Document Options and Settings in Aspose.Words Tutorials
 
@@ -75,13 +67,3 @@ Learn how to enable recovery mode in Aspose.Words for Python to restore corrupte
 
 ### [How to recover corrupted docx files in Python with Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Learn how to recover corrupted docx files in Python using Aspose.Words. This guide also shows how to recover corrupted word file and load word document with recovery options.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

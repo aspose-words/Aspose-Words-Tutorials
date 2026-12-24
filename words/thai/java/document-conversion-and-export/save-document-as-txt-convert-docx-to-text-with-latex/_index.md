@@ -22,10 +22,6 @@ title: บันทึกเอกสารเป็น TXT – แปลง DOC
 url: /th/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น TXT – แปลง DOCX เป็นข้อความด้วย LaTeX
 
 เคยต้องการ **save document as txt** แต่ไม่แน่ใจว่าจะรักษาสมการไว้ได้อย่างไรไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น pipeline ด้าน data‑science หรือ static‑site generator—คุณอาจต้องการเวอร์ชัน plain‑text ของไฟล์ Word และต้องการให้สมการยังคงอยู่หลังการแปลง  
@@ -221,8 +217,3 @@ namespace DocxToTxtConverter
 ## สรุป
 
 เราได้สาธิตวิธี **save document as txt**, **convert docx to txt**, และ ** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение фигур в Aspose.Words для Java
-
 
 В мире обработки и обработки документов Aspose.Words for Java выделяется как мощный инструмент. Он позволяет разработчикам с легкостью создавать, изменять и конвертировать документы. Одной из его ключевых особенностей является возможность рендеринга фигур, что может быть чрезвычайно полезно при работе со сложными документами. В этом руководстве мы проведем вас через процесс рендеринга фигур в Aspose.Words for Java, шаг за шагом.
 
@@ -108,15 +101,3 @@ render.save(outPath + "RenderShape.RenderShapeAsEmf.emf", imageOptions);
 Если у вас есть вопросы или вам нужна поддержка, посетите [Форум Aspose.Words для Java](https://forum.aspose.com/).
 
 Теперь, когда вы освоили рендеринг фигур с помощью Aspose.Words для Java, вы готовы раскрыть весь потенциал этого универсального API в своих проектах по обработке документов. Удачного кодирования!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

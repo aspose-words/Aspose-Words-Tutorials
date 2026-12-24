@@ -25,10 +25,6 @@ title: वर्ड को लैटेक्स में बदलें – �
 url: /hi/net/programming-with-officemath/convert-word-to-latex-complete-c-guide-to-export-office-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को LaTeX में बदलें – पूर्ण C# walkthrough
 
 क्या आपको कभी **Word को LaTeX में बदलने** की ज़रूरत पड़ी है लेकिन “Office Math” भाग में अटक गए? आप अकेले नहीं हैं। कई डेवलपर्स को .docx फ़ाइल से LaTeX स्रोत में समीकरणों को संरक्षित करने की कोशिश में दिक्कत होती है। अच्छी खबर? कुछ ही पंक्तियों के C# और Aspose.Words के साथ आप पूरे प्रक्रिया को स्वचालित कर सकते हैं—कोई मैनुअल कॉपी‑पेस्ट की जरूरत नहीं।
@@ -205,8 +201,3 @@ Aspose.Words लेगेसी `.doc` फ़ॉर्मेट को सपो
 अगले कदम के लिए तैयार हैं? जेनरेटेड `.txt` को LaTeX टेम्प्लेट में फीड करें, `pdflatex` से PDF कंपाइलेशन को ऑटोमेट करें, या `SaveFormat.Pdf` जैसे अन्य Aspose फ़ॉर्मेट्स को एक्सप्लोर करें ताकि एक‑क्लिक PDF एक्सपोर्ट मिल सके। जब आप एक मजबूत लाइब्रेरी को स्पष्ट रूपांतरण रणनीति के साथ मिलाते हैं, तो आसमान ही सीमा है।
 
 कोडिंग का आनंद लें, और आपके समीकरण हमेशा परिपूर्ण रूप से रेंडर हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

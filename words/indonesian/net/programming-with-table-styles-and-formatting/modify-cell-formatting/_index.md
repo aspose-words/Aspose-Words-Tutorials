@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Pemformatan Sel
 
 ## Perkenalan
@@ -123,14 +117,3 @@ Aspose.Words untuk .NET dirancang untuk bahasa .NET seperti C#, tetapi ada juga 
 
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?
 Anda dapat menemukan dokumentasi lengkapnya [Di Sini](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: تلخيص مستند Word باستخدام نموذج لغة محلي �
 url: /ar/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تلخيص مستند Word باستخدام نموذج لغة كبير محلي – دليل C# كامل
 
 هل احتجت يومًا إلى **تلخيص مستند Word** تلقائيًا لكن مؤسستك ترفض إرسال البيانات إلى السحابة؟ لست وحدك. في العديد من البيئات الخاضعة للرقابة، الطريقة الآمنة الوحيدة هي **تشغيل نموذج لغة كبير محليًا** والسماح له بالقيام بالمعالجة داخل الموقع. يوضح هذا الدليل بالضبط كيفية **الاتصال بنموذج لغة كبير محلي**، وإدخال ملف Word إلى Aspose.Words، و**إنشاء ملخص للمستند** ببضع أسطر من C#.
@@ -221,8 +217,3 @@ doc.Save("output_with_summary.docx");
 ما الخطوة التالية؟ جرّب استبدال استدعاء `Summarize` بـ `ExtractKeyPhrases` أو `TranslateDocument`—كلاهما متاح في `DocumentAI`. يمكنك أيضًا تجربة نماذج مختلفة (مثل `phi‑3`، `gemma‑2b`) لمقارنة الجودة والكمون. النمط يبقى نفسه: تحميل، اتصال، استدعاء، واستهلاك.
 
 برمجة سعيدة، ولا تتردد في مشاركة تجاربك أو طرح أسئلة متابعة في التعليقات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

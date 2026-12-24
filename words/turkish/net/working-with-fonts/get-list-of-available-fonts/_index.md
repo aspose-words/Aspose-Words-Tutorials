@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mevcut Yazı Tiplerinin Listesini Alın
 
 ## giriiş
@@ -120,14 +114,3 @@ Evet, font kaynağının dizinini belirterek herhangi bir font kaynağından fon
 
 ### Aspose.Words for .NET yazı tipi değiştirmeyi destekliyor mu?
 Evet, orijinal yazı tipi mevcut olmasa bile metnin doğru şekilde işlenmesini sağlamak için yazı tipi değiştirmeyi destekler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

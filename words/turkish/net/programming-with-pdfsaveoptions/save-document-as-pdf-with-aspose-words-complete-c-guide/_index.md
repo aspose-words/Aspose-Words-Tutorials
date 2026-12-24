@@ -22,10 +22,6 @@ title: Aspose.Words ile Belgeyi PDF Olarak Kaydet – Tam C# Rehberi
 url: /tr/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as PDF with Aspose.Words – Complete C# Guide
 
 Ever needed to **save document as PDF** but weren’t sure how to keep every font intact? You’re not alone. In many enterprise projects the Word files we receive reference fonts that simply aren’t installed on the server, and the conversion silently swaps them out.  
@@ -228,8 +224,3 @@ We’ve just walked through a **save document as PDF** workflow that not only co
 To recap in one sentence: *Load the Word file, attach a warning collection, save as PDF, then iterate the warnings to log any font substitutions.*  
 
 If you’re looking to **convert Word to PDF** in other contexts, consider exploring Aspose.Words’ advanced options like `PdfSaveOptions` for image compression, PDF/A compliance, or digital signatures
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

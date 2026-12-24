@@ -22,10 +22,6 @@ title: C#에서 Word를 PDF로 저장하기 – 도형 내보내기를 포함한
 url: /ko/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Word를 PDF로 저장하기 – 완전 가이드
 
 .NET 앱에서 **Word를 PDF로 저장**해야 하는데 떠다니는 그림이 제자리에 유지되지 않아 고민한 적 있나요? 혼자가 아닙니다. 이미지, 텍스트 상자, 차트가 포함된 DOCX를 변환할 때 해당 요소가 사라지거나 새 페이지로 이동하는 문제를 겪는 개발자가 많습니다.  
@@ -206,8 +202,3 @@ A: 위 로직을 디렉터리의 파일들을 순회하는 `foreach` 루프로 �
 다음 단계로는 **convert word pdf c#**를 활용해 HTML, XPS 등 다른 출력 형식으로 변환하거나, 디지털 서명 같은 고급 PDF 기능을 탐구해 보세요. 가능성은 무한하며 핵심 흐름은 동일합니다: 로드 → 구성 → 저장.
 
 궁금한 점이나 팁이 있으면 댓글을 남기거나 아래 GitHub gist에 Pull Request를 보내 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

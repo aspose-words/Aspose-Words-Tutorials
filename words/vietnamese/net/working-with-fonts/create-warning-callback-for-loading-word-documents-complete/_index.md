@@ -21,10 +21,6 @@ title: Tạo callback cảnh báo khi tải tài liệu Word – Hướng dẫn 
 url: /vi/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo callback cảnh báo – Tải tài liệu Word & phát hiện phông chữ thiếu
 
 Bạn đã bao giờ **tạo callback cảnh báo** khi tải một tài liệu Word và tự hỏi tại sao một số phông chữ lại biến mất không? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, phông chữ thiếu gây ra thảm họa bố cục, và nếu không có một callback thích hợp, bạn có thể không bao giờ nhận ra vấn đề.  
@@ -260,8 +256,3 @@ Có câu hỏi về trường hợp đặc biệt nào—như xử lý tính nă
 ---
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

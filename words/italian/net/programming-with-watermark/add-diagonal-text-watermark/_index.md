@@ -61,23 +61,11 @@ og_description: Impara a inserire una filigrana di testo inclinata con il tuo fo
 og_image_alt: Guida che mostra come aggiungere una filigrana di testo diagonale con font personalizzato a un documento Word utilizzando Aspose.Words per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una filigrana di testo diagonale con font personalizzato in un documento Word utilizzando Aspose.Words per .NET
 Questo tutorial ti guida nella creazione di un nuovo documento Word, nella configurazione di una filigrana di testo diagonale con le impostazioni di font scelte, nella sua applicazione tramite l'API Document.Watermark.SetText e nel salvataggio del risultato come file .docx. Alla fine avrai un documento professionalmente filigranato che mostra il tuo marchio o la tua proprietà. Il codice passo‑passo è pronto per essere copiato in qualsiasi progetto .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Word tornerà al suo font predefinito per la filigrana, quindi il testo appar
 
 **Q: È possibile aggiungere una filigrana a un file `.docx` esistente invece di crearne uno nuovo?**  
 A: Carica il file esistente con `Document document = new Document("Existing.docx");` quindi configura `TextWatermarkOptions` e chiama `document.Watermark.SetText` come mostrato.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh nhãn dữ liệu biểu đồ
 
 ## Giới thiệu
@@ -141,15 +135,3 @@ Có, Aspose.Words cho .NET tương thích với .NET Core, .NET Standard và .NE
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Words dành cho .NET ở đâu?
 Bạn có thể ghé thăm [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8) để được cộng đồng và các chuyên gia Aspose giúp đỡ và hỗ trợ.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

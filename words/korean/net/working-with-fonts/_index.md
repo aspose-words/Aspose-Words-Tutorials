@@ -7,14 +7,7 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴을 활용한 단어 처리
-
 
 글꼴을 활용한 단어 처리 튜토리얼은 글꼴을 활용한 단어 처리의 다양한 측면을 안내하여 글꼴 서식 변경, 특정 디렉토리에서 글꼴 불러오기, 대체 글꼴 관리 등의 작업을 수행할 수 있도록 해줍니다.
 
@@ -71,13 +64,3 @@
 | [IWarningCallback 사용 방법 – Aspose.Words로 누락된 글꼴 감지](./how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/) | Aspose.Words for .NET에서 IWarningCallback을 구현하여 누락된 글꼴을 감지하고 알림을 받는 방법을 단계별로 안내합니다. |
 | [.NET에서 글꼴 로드 – 글꼴 설정 및 경고](./how-to-load-fonts-in-net-set-font-settings-warnings/) | Aspose.Words for .NET을 사용하여 글꼴을 로드하고, 글꼴 설정과 경고를 관리하는 방법을 단계별로 안내합니다. |
 | [Aspose.Words를 사용하여 docx를 pdf로 저장하고 누락된 글꼴 감지](./save-docx-as-pdf-detect-missing-fonts-using-aspose-words/) | Aspose.Words for .NET을 사용해 DOCX 파일을 PDF로 변환하고 누락된 글꼴을 감지하는 방법을 단계별로 안내합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Officemath
 
 Tutorial Aspose.Words untuk .NET tentang Pemrosesan Kata dengan OfficeMath akan memandu Anda menggunakan fungsionalitas OfficeMath untuk memanipulasi dan memformat persamaan matematika dalam dokumen Word Anda. Anda akan mempelajari cara membuat, memodifikasi, dan menghapus persamaan matematika, serta cara menerapkan gaya dan format tertentu. Tutorial ini akan memberi Anda pemahaman mendalam tentang cara memanipulasi persamaan matematika dalam dokumen Word Anda.
@@ -35,13 +29,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Simpan docx sebagai txt – Ekspor Persamaan Word ke MathML](./save-docx-as-txt-export-word-equations-to-mathml/) | Pelajari cara menyimpan dokumen .docx sebagai file .txt dan mengekspor persamaan Word ke format MathML menggunakan C#. |
 
 | [Cara Menyimpan DOCX sebagai TXT dengan Ekspor Matematika LaTeX](./how-to-save-docx-as-txt-with-latex-math-export/) | Pelajari cara menyimpan file DOCX menjadi TXT sambil mengekspor persamaan LaTeX menggunakan Aspose.Words untuk .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

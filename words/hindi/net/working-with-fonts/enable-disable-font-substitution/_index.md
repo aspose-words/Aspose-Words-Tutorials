@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट प्रतिस्थापन सक्षम करें अक्षम करें
 
 ## परिचय
@@ -122,14 +116,3 @@ doc.Save(dataDir + "WorkingWithFonts.EnableDisableFontSubstitution.pdf");
 ### क्या मैं DOCX के अलावा अन्य दस्तावेज़ प्रारूपों के लिए भी इस विधि का उपयोग कर सकता हूँ?
 
 निश्चित रूप से! Aspose.Words विभिन्न प्रारूपों का समर्थन करता है, और आप इन फ़ॉन्ट सेटिंग्स को किसी भी समर्थित प्रारूप पर लागू कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -83,10 +83,6 @@ title: Create word document programmatically and group shapes in C#
 url: /net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create word document programmatically and group shapes in C#
 
 If you need to **create word document programmatically**, this tutorial shows you how to build a DOCX file with Aspose.Words and **group multiple shapes word** together. We'll also cover **add rectangle to word** and **how to create group shape** that contains both a rectangle and an ellipse, plus a plain‑text StructuredDocumentTag for user input.
@@ -241,15 +237,8 @@ All grouped shapes and the SDT (rendered as a text field) will appear in the PDF
 | Symptom | Cause | Fix |
 |---------|-------|
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

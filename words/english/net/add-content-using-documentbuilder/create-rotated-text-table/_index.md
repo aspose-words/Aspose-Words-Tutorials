@@ -75,23 +75,11 @@ og_description: Step‑by‑step code to build a fixed‑width table with vertic
 og_image_alt: Screenshot showing a Word document with a table that has fixed column widths, rotated text in cells, and defined row heights, created using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Rotated Text Table in Word Document Using Aspose.Words
 This tutorial shows how to generate a Word document and add a table whose columns have fixed widths, rows have exact heights, and cell text is rotated vertically. You’ll learn to set vertical alignment, apply text orientation, fill each cell with content, and finally save the document—all with Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -129,12 +117,3 @@ A: Yes—set `builder.RowFormat.Height` and `builder.RowFormat.HeightRule = Heig
 
 **Q: How do I revert the text orientation back to the default after using `TextOrientation.Upward` or `Downward`?**  
 A: Reset the orientation by assigning `builder.CellFormat.Orientation = TextOrientation.Horizontal;` before writing to the next cell.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

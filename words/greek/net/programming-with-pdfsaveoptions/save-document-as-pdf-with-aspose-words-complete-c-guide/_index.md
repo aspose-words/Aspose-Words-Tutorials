@@ -24,10 +24,6 @@ title: Αποθήκευση εγγράφου ως PDF με το Aspose.Words –
 url: /el/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εγγράφου ως PDF με Aspose.Words – Πλήρης οδηγός C# 
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε έγγραφο ως PDF** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε κάθε γραμματοσειρά αμετάβλητη; Δεν είστε μόνοι. Σε πολλά εταιρικά έργα τα αρχεία Word που λαμβάνουμε αναφέρονται σε γραμματοσειρές που απλώς δεν είναι εγκατεστημένες στον διακομιστή, και η μετατροπή τις αντικαθιστά σιωπηρά.  
@@ -230,8 +226,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 Για να το συνοψίσουμε σε μία πρόταση: *Φορτώστε το αρχείο Word, συνδέστε μια συλλογή προειδοποιήσεων, αποθηκεύστε ως PDF, και στη συνέχεια επαναλάβετε τις προειδοποιήσεις για να καταγράψετε τυχόν αντικαταστάσεις γραμματοσειρών.*  
 
 Αν ψάχνετε να **convert Word to PDF** σε άλλα πλαίσια, εξετάστε τις προχωρημένες επιλογές του Aspose.Words όπως `PdfSaveOptions` για συμπίεση εικόνων, συμμόρφωση PDF/A ή ψηφιακές υπογραφές
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

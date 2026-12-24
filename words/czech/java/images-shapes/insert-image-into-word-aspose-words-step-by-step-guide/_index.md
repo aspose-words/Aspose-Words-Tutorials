@@ -52,10 +52,6 @@ title: Vložení obrázku do Wordu – krok za krokem průvodce Aspose.Words
 url: /cs/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení obrázku do Word – Aspose.Words krok za krokem
 
 Už jste se někdy zamýšleli **jak vložit obrázek do Wordu** a zároveň udržet soubor přehledný? Možná potřebujete logo, které má zůstat skryté, dokud jej někdo výslovně neodhalí. V tomto tutoriálu vám přesně ukážeme—jak vložit obrázek do dokumentu Word a poté skrýt tvar, aby neznečišťoval rozvržení.  
@@ -204,8 +200,6 @@ Jednoduše nastavte `picture.setHidden(false)` a uložte znovu. Pokud přepíná
 
 Níže je kompletní, samostatná třída Java, kterou můžete zkopírovat a vložit do libovolného IDE. Obsahuje všechny importy, ošetření chyb a ověřovací krok.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
@@ -213,8 +207,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vložení inline obrázku do dokumentu Word](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Vložení plovoucího obrázku do dokumentu Word](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Vkládání tvarů do dokumentů Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

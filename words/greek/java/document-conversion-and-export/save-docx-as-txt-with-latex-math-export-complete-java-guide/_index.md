@@ -57,10 +57,6 @@ title: Αποθήκευση docx ως txt με εξαγωγή μαθηματικ
 url: /el/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως txt με εξαγωγή μαθηματικών LaTeX – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε ένα docx ως txt** διατηρώντας εκείνες τις επίμονες εξισώσεις; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν ένα αρχείο Word περιέχει αντικείμενα Office Math και η εξαγωγή σε απλό κείμενο εμφανίζει ακατανόητο κείμενο.  
@@ -234,8 +230,3 @@ public class DocxToTxtConverter {
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

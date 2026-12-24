@@ -36,10 +36,6 @@ title: ตั้งค่าข้อความตัวอย่างใน�
 url: /th/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าข้อความตัวอย่างใน Word content control ด้วย C#
 
 หากคุณต้องการ **ตั้งค่าข้อความตัวอย่าง** ในเอกสาร Word ด้วยโปรแกรมมิ่ง คู่มือนี้จะแสดงวิธีทำอย่างละเอียด โดยใช้ Aspose.Words for .NET คุณสามารถสร้างแท็กแบบกำหนดเอง แทรก plain‑text control และเพิ่ม placeholder ให้กับแท็กเพื่อให้เอกสารพร้อมสำหรับการป้อนข้อมูลของผู้ใช้
@@ -230,8 +226,3 @@ namespace WordPlaceholderDemo
 - [สร้างเอกสาร Word ด้วยโปรแกรม – เพิ่ม content control และ placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [ตั้งค่าข้อความ Placeholder ใน Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [สร้างเอกสาร Word ใหม่และแทรก content control ด้วย C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

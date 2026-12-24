@@ -54,10 +54,6 @@ title: Hoe werk je met aangepaste vormen in Word in C#
 url: /nl/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe werk je met aangepaste vormen in Word in C#
 
 Als je met aangepaste vormen in een .docx‑bestand moet werken, laat deze gids je het volledige proces zien. Je leert hoe je een rechthoekvorm invoegt, meerdere vormen groepeert en een Word‑vorm verbergt met Aspose.Words voor .NET.
@@ -272,8 +268,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een vorm in te voegen en meerdere vormen te groeperen met Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Rechthoekvorm maken en meerdere vormen groeperen in C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [Hoe vormen te groeperen in Word met C# en Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

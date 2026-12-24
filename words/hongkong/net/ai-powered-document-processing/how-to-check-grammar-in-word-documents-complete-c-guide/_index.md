@@ -21,10 +21,6 @@ title: 如何在 Word 文件中檢查語法 – 完整 C# 指南
 url: /zh-hant/net/ai-powered-document-processing/how-to-check-grammar-in-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文件中檢查文法 – 完整 C# 指南
 
 有沒有想過 **如何在不手動開啟檔案的情況下檢查 Word 文件的文法**？你並不是唯一遇到這個問題的人——開發報告工具、電子學習平台或任何內容密集型應用程式的開發者常常會碰到這個障礙。好消息是？使用 Aspose.Words AI，你可以讓雲端模型負責繁重的工作，並自動插入追蹤修訂，讓最終使用者看到的建議就像 Word 原生的「Track Changes」一樣。
@@ -161,8 +157,3 @@ namespace GrammarCheckDemo
 
 - **授權方面怎麼處理？**  
   你需要一個有效的 Aspose.Words 授權檔案（`Aspose.Words.lic
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

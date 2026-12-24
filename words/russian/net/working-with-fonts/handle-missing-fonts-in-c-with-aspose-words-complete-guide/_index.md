@@ -25,10 +25,6 @@ title: Обработка отсутствующих шрифтов в C# с Asp
 url: /ru/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка отсутствующих шрифтов в C# с Aspose.Words – Полное руководство
 
 Когда‑нибудь вам нужно было **обрабатывать отсутствующие шрифты** при загрузке Word‑документа в C# и вы задавались вопросом, почему результат выглядит странно? Вы не одиноки. Когда исходный файл ссылается на шрифт, который не установлен на машине, Aspose.Words тихо заменяет его другим, что может нарушить макет или фирменный стиль.  
@@ -225,8 +221,3 @@ static void Main()
 Отсюда вы можете изучить **встраивание отсутствующих шрифтов** (`FontSettings.SubstitutionSettings`) или **автоматическую загрузку их с корпоративного сервера шрифтов** — оба естественных продолжения построенного нами шаблона.
 
 Есть дополнительные вопросы о **предупреждениях шрифтов Aspose.Words**, **C# LoadOptions** или **загрузке документов с отсутствующими шрифтами**? Оставьте комментарий, и приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

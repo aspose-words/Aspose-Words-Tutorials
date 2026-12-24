@@ -36,10 +36,6 @@ title: Buat dokumen Word secara programatis dan tambahkan bentuk di Java
 url: /id/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Word secara programatis dan tambahkan bentuk di Java
 
 Jika Anda perlu **membuat dokumen Word secara programatis**, tutorial ini menunjukkan secara tepat cara melakukannya, menambahkan bentuk, dan kemudian menyembunyikan objek di Word. Baik Anda sedang membangun generator laporan atau sistem kontrak otomatis, Anda akan mendapatkan solusi lengkap yang siap‑jalankan dalam hanya beberapa menit.
@@ -210,8 +206,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Cara membuat dokumen word kosong dengan Aspose.Words untuk Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [Cara menyembunyikan bentuk dalam dokumen Word menggunakan Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

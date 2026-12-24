@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener el interlineado de fuentes en un documento de Word
 Aspose.Words para .NET simplifica la creación y manipulación de documentos de Word. Este ejemplo muestra cómo inicializar un documento de Word, configurar una fuente personalizada y recuperar el interlineado de una fuente específica. Tanto si automatiza la generación de documentos como si analiza estilos de texto, esta guía proporciona instrucciones claras y fragmentos de código prácticos para lograr sus objetivos de forma eficiente. Aspose.Words para .NET es una potente biblioteca para desarrolladores que trabajan con documentos de Word en C# o VB.NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 Para utilizar este ejemplo, siga estos pasos:  
 1. Descargue e instale Aspose.Words para .NET  
@@ -45,12 +33,3 @@ Para utilizar este ejemplo, siga estos pasos:
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Aspose docx 轉 markdown – 完整指南：轉換與提取圖像
 url: /zh-hant/net/programming-with-markdownsaveoptions/aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose docx to markdown – 完整指南：轉換與提取圖片
 
 有沒有想過如何 **aspose docx to markdown** 而不遺失任何內嵌圖片？你並不是唯一有此疑問的人。許多開發者在需要將 Word 報告轉換為輕量的 markdown 檔案時會卡關，尤其是報告中包含圖表或螢幕截圖時。本教學將逐步示範一個實用的端對端解決方案，**extracts images from docx**，儲存 markdown 檔案，並說明每個設定的原因。
@@ -267,9 +263,3 @@ class Program
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

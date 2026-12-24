@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 不使用文档生成器插入 ASKField
 
 ## 介绍
@@ -129,14 +123,3 @@ Aspose.Words 中的 ASK 字段是在打开文档时提示用户进行特定输�
 
 ### 我可以自定义提示文本和默认响应吗？
 当然！您可以设置自定义提示文本和默认响应，以根据您的特定需求定制 ASK 字段。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

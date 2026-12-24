@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir opções de estrutura de tópicos em um documento PDF
 
 ## Introdução
@@ -109,14 +103,3 @@ Sim, você pode remover contornos usando um software de edição de PDF, mas iss
 ### Que outras opções de salvamento de PDF posso configurar com o Aspose.Words?
 
 O Aspose.Words oferece várias opções, como definir o nível de conformidade do PDF, incorporar fontes e ajustar a qualidade da imagem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

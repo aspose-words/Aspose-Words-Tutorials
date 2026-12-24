@@ -22,10 +22,6 @@ title: Salva Word come PDF con Aspose.Words – Guida completa Java
 url: /it/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # salva word come pdf – Tutorial Java completo con Aspose.Words
 
 Hai mai avuto bisogno di **save word as pdf** ma il risultato era confuso per ogni immagine fluttuante o casella di testo? Non sei l'unico. In molti progetti, soprattutto quando si generano report automaticamente, il layout delle forme è il fattore decisivo.  
@@ -193,8 +189,3 @@ Da qui potresti esplorare scenari avanzati di **aspose convert word pdf**—come
 Provalo, modifica l'impostazione `ExportFloatingShapesAsInlineTag` e osserva come cambia l'output. Se incontri casi particolari, i forum della community Aspose e il riferimento API sono ottimi posti dove porre domande di approfondimento.
 
 Buon coding e divertiti a trasformare i documenti Word in PDF impeccabili!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

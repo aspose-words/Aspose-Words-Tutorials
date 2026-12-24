@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 인증서 보유자를 사용하여 PDF에 디지털 서명 추가
 
 ## 소개
@@ -103,14 +97,3 @@ Aspose.Words for .NET은 상용 제품이지만 무료 평가판을 다운로드
 
 ### Aspose.Words for .NET을 사용하여 다른 유형의 문서에 서명할 수 있나요?
 네, Aspose.Words for .NET은 PDF뿐만 아니라 다양한 유형의 문서에 서명하는 데 사용할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

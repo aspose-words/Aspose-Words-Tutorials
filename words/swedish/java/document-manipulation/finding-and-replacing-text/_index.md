@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitta och ersätta text i Aspose.Words för Java
-
 
 ## Introduktion till att hitta och ersätta text i Aspose.Words för Java
 
@@ -364,14 +357,3 @@ Ja, du kan ersätta text i sidhuvuden och sidfoten i ditt Word-dokument. Gå bar
 ### Vad är alternativet UseLegacyOrder till för?
 
 De `UseLegacyOrder` alternativ i `FindReplaceOptions` låter dig använda äldre ordning när du utför sök- och ersättningsåtgärder. Detta kan vara användbart i vissa scenarier där äldre ordningsföljder önskas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

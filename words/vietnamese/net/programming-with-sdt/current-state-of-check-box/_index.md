@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trạng thái hiện tại của hộp kiểm
 
 ## Giới thiệu
@@ -110,14 +104,3 @@ Chắc chắn rồi. Bạn có thể đọc trạng thái của hộp kiểm b�
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Words dành cho .NET?
 Bạn có thể xin giấy phép tạm thời từ [Trang mua hàng Aspose](https://purchase.aspose.com/temporary-license/), cho phép bạn đánh giá đầy đủ chức năng của thư viện.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Jak obnovit DOCX – Kompletní průvodce s Aspose.Words
 url: /cs/python/document-options-and-settings/how-to-recover-docx-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit DOCX – Kompletní průvodce s Aspose.Words
 
 Už jste se někdy zamýšleli **jak obnovit docx** soubory, které se odmítají otevřít po náhlém výpadku proudu nebo po chybovém editoru třetí strany? Nejste v tom sami. V mnoha reálných projektech může poškozený DOCX zastavit celý pracovní proces, ale Aspose.Words vám poskytuje bezpečnostní síť, kterou můžete řídit programově.
@@ -236,8 +232,3 @@ Vyzkoušejte to na několika poškozených souborech—většinou získáte pou�
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [jak obnovit docx – nastavit režim obnovy a otevřít poškozené Word soubory](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java में महारत हासिल करना: कस्टम ज़ूम और दृश्य विकल्पों के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -243,13 +236,3 @@ public class FeatureDisplayPageBoundaries {
 
 ## निष्कर्ष
 इस गाइड में, आपने सीखा है कि ज़ूम कारकों को अनुकूलित करने, विभिन्न ज़ूम प्रकारों को सेट करने और पृष्ठभूमि आकृतियों और पृष्ठ सीमाओं जैसे दृश्य तत्वों को प्रबंधित करने के लिए जावा के लिए Aspose.Words का उपयोग कैसे करें। ये सुविधाएँ आपको प्रोग्रामेटिक रूप से अपने दस्तावेज़ों की प्रस्तुति को बढ़ाने की अनुमति देती हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

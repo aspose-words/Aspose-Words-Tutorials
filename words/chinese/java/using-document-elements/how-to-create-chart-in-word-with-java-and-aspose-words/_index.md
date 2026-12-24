@@ -44,10 +44,6 @@ title: 如何使用 Java 和 Aspose.Words 在 Word 中创建图表
 url: /zh/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 和 Aspose.Words 在 Word 中创建图表
 
 如果您需要从 Java 应用程序 **在 Word 中创建图表**，本指南将带您完整了解整个过程。您将看到如何添加径向图表，可选地填充其系列，最后使用 Aspose.Words for Java 库 **将文档保存为 docx**。
@@ -204,8 +200,3 @@ Aspose.Words 支持多种图表类型。要 **insert radial chart**，请使用 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

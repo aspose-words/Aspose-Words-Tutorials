@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recursos de tipo aberto
 
 ## Introdução
@@ -118,14 +112,3 @@ O Aspose.Words oferece suporte a várias versões do .NET, incluindo .NET Framew
 
 ### Como posso testar o Aspose.Words antes de comprar?
 Você pode baixar uma versão de teste gratuita em [Site Aspose](https://releases.aspose.com/) e solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

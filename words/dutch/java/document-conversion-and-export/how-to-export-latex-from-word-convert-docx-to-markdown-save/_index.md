@@ -78,10 +78,6 @@ title: 'Hoe LaTeX exporteren vanuit Word: DOCX naar Markdown converteren & opsla
 url: /nl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe LaTeX exporteren vanuit Word: DOCX converteren naar markdown & opslaan als PDF
 
 Heb je je ooit afgevraagd **hoe je LaTeX** uit een Word‑bestand kunt exporteren zonder die mooie vergelijkingen te verliezen? Je bent niet de enige. In veel projecten—academische papers, technische blogs of interne documenten—moeten mensen LaTeX uit een `.docx` halen, het geheel omzetten naar markdown, en toch een nette PDF‑versie voor distributie behouden.  
@@ -318,9 +314,3 @@ A: Niet natively; PDF’s begrijpen LaTeX niet. Je zou de vergelijkingen eerst a
 - [Hoe LaTeX exporteren vanuit Docx Complete Java‑gids](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [Docx naar Markdown converteren Complete gids met Math‑export](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [Docx opslaan als Txt met LaTeX‑Math‑export Complete Java‑gids](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

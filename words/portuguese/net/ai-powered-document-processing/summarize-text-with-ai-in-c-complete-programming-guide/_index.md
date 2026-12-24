@@ -35,10 +35,6 @@ title: Resumir Texto com IA em C# – Guia Completo de Programação
 url: /pt/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resumir Texto com IA em C# – Guia Completo de Programação
 
 Já se perguntou como **resumir texto com IA** sem sair do seu IDE? Talvez você tenha uma pilha de relatórios em *.docx* e precise de um resumo executivo rápido. A boa notícia é que você pode fazer tudo em C# — carregar o documento Word, chamar um resumidor de IA e imprimir uma visão geral de cinco frases.
@@ -298,8 +294,3 @@ Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as té
 - [Documento Word - Encontrar e Substituir Texto](/words/english/net/find-and-replace-text/)
 - [Intervalos - Obter Texto em Documento Word](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copiar Texto Marcado em Documento Word](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

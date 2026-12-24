@@ -22,10 +22,6 @@ title: บันทึก Word เป็น Markdown พร้อมรูปภ
 url: /th/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น markdown – ตัวอย่าง C# เต็มรูปแบบ
 
 เคยต้องการ **save word as markdown** แต่ไม่แน่ใจว่าจะทำให้รูปภาพที่ฝังอยู่คงอยู่ได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอเรื่องนี้ ในหลายโครงการการแปลงแบบเร็วและหยาบทำให้รูปภาพหายไป ทำให้คุณเหลือไฟล์ markdown ที่ว่างเปล่า  
@@ -225,8 +221,3 @@ Callback จะไม่ถูกเรียกเลย และคุณจ�
 ต่อไปคุณอาจสำรวจ **markdown export with images** สำหรับรูปแบบอื่น (HTML, PDF) หรือผสาน converter เข้าใน ASP.NET Core API ที่ให้บริการ markdown ตามต้องการ รูปแบบ callback เดียวกันยังใช้ได้กับการสกัดฟอนต์, สไตล์ชีต, หรือส่วน XML แบบกำหนดเอง—เพียงตรวจสอบ `args.ResourceType` แล้วจัดการตามนั้น
 
 ขอให้เขียนโค้ดสนุกและ markdown ของคุณเต็มไปด้วยรูปภาพเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitale handtekening toevoegen aan PDF met certificaathouder
 
 ## Invoering
@@ -103,14 +97,3 @@ Aspose.Words voor .NET is een commercieel product, maar u kunt een gratis proefv
 
 ### Kan ik Aspose.Words voor .NET gebruiken om andere soorten documenten te ondertekenen?
 Ja, Aspose.Words voor .NET kan worden gebruikt om verschillende soorten documenten te ondertekenen, niet alleen PDF's.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat PDF Aksesibel dari Word – Panduan Langkah demi Langkah
 url: /id/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF Aksesibel dari Word – Panduan Langkah‑per‑Langkah
 
 Pernah perlu **membuat PDF yang aksesibel** langsung dari dokumen Word tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika regulasi aksesibilitas muncul dalam daftar periksa proyek. Kabar baik? Dengan beberapa baris C# dan Aspose.Words Anda dapat mengonversi *.docx* menjadi PDF yang memenuhi standar PDF/UA‑1, dan Anda juga akan belajar **cara membuat PDF dapat diakses** untuk pengguna pembaca layar.
@@ -214,8 +210,3 @@ Anda sekarang tahu cara **membuat PDF yang aksesibel** dari Word menggunakan Asp
 Siap untuk tantangan berikutnya? Coba tambahkan kepatuhan PDF/A‑2b untuk tujuan arsip, atau bereksperimen dengan melindungi PDF dengan password sambil mempertahankan tag. Pola yang sama berlaku—hanya ganti properti `PdfSaveOptions` yang sesuai.
 
 Jika Anda menemukan panduan ini berguna, beri bintang, bagikan dengan rekan tim, atau tinggalkan komentar dengan tip Anda sendiri. Selamat coding, dan terus membuat web lebih aksesibel—satu PDF pada satu waktu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

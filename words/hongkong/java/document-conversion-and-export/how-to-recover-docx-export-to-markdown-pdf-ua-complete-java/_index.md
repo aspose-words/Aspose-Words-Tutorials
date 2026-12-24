@@ -21,16 +21,6 @@ title: 如何恢復 DOCX、匯出為 Markdown 與 PDF/UA – 完整 Java 指南
 url: /zh-hant/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何恢復 DOCX、匯出為 Markdown 與 PDF/UA – 完整 Java 教學
 
 Ever wondered **如何恢復 docx** files that might be corrupted? Maybe you’ve tried opening a Word document only to get that dreaded “file is damaged” message. In my experience, the pain of a broken DOCX can be avoided with a few lines of Java code—especially when you’re using a library that supports recovery mode.  
@@ -211,8 +201,3 @@ public class LatestFeaturesDemo {
 | **我可以匯出成其他 markdown 風格嗎？** | 可以——`MarkdownSaveOptions` 也支援透過 `setSaveFormat(SaveFormat.MARKDOWN)` 產生 GitHub‑flavored markdown。LaTeX 匯出方式保持不變。 |
 | **要符合 PDF/UA，是否必須為圖片設定 alt 文字？** | 必須。載入後，遍歷所有 `Shape` 類型為 `IMAGE` 的節點，呼叫 `setAlternativeText("Description")`，才能通過 *alternative text* 檢查。 |
 | **如何處理大型文件而不會耗盡記憶體？** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

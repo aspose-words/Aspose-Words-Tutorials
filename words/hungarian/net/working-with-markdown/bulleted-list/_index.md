@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Felsorolásjeles lista
 
 ## Bevezetés
@@ -105,14 +99,3 @@ Nyugodtan kísérletezz különböző listastílusokkal és formátumokkal az ig
 
 ### Hogyan hozhatok létre egy több oszlopból álló felsorolásjeles listát?
    Táblázatformázás segítségével több oszlopos listákat hozhat létre, ahol minden cella külön felsorolást tartalmaz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

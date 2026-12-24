@@ -7,15 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum nyomtatása a PrintDialog segítségével
-
-
 
 ## Bevezetés
 
@@ -113,14 +105,3 @@ Igen, az Aspose.Words for Java kompatibilis számos operációs rendszerrel, bel
 ### Hol találok további dokumentációt és példákat?
 
 Az Aspose.Words for Java átfogó dokumentációját és példáit a következő weboldalon találja: [Aspose.Words Java dokumentációhoz](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

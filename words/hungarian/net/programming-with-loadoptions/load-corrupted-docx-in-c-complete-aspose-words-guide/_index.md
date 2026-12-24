@@ -24,10 +24,6 @@ title: Sérült DOCX betöltése C#‑ban – Teljes Aspose.Words útmutató
 url: /hu/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Corrupted DOCX – Complete Aspose.Words Guide
 
 Próbált már **betölteni egy sérült docx** fájlt, és látta, ahogy az alkalmazása azonnal összeomlik? Ez igen frusztráló – különösen, ha a fájl többi része tökéletesen rendben van. A jó hír? Az Aspose.Words finomhangolt vezérlést biztosít a sérült részek kezeléséhez, így még a felhasználható adatokat is ki tudja nyerni.
@@ -297,11 +293,4 @@ Ezzel a tudással egy potenciálisan végzetes hibát elegáns visszalépéssé 
 
 Van kérdése, vagy egy makacs fájl, ami nem működik? Hagyjon megjegyzést alább, és közösen megoldjuk. Boldog kódolást!  
 
-
-
 ![Diagram showing the load corrupted docx workflow](/images/load-corrupted-docx-workflow.png "load corrupted docx workflow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

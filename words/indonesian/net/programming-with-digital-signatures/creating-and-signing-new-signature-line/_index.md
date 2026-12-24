@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dan Menandatangani Baris Tanda Tangan Baru
 
 ## Perkenalan
@@ -123,14 +117,3 @@ Anda perlu memperoleh sertifikat digital dari otoritas sertifikat tepercaya atau
 
 ### Bagaimana cara memverifikasi tanda tangan digital dalam dokumen?
 Anda dapat membuka dokumen yang ditandatangani di Word dan masuk ke detail tanda tangan untuk memverifikasi keaslian dan integritas tanda tangan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

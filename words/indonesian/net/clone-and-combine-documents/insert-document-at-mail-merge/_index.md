@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Dokumen di Mail Merge
 
 ## Perkenalan
@@ -160,14 +154,3 @@ Ya, Aspose.Words mendukung berbagai format file termasuk DOCX, PDF, dan banyak l
 
 ### Bagaimana cara menangani kesalahan selama proses penyisipan dokumen?
 Terapkan penanganan kesalahan dalam penangan panggilan balik Anda untuk mengelola pengecualian apa pun yang mungkin terjadi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

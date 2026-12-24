@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel invoegen vanuit HTML
 
 ## Invoering
@@ -107,14 +101,3 @@ Aspose.Words voor .NET verwerkt automatisch grote tabellen en zorgt ervoor dat d
 
 ### Kan ik Aspose.Words voor .NET gebruiken in een webapplicatie?
 Ja, Aspose.Words voor .NET kan worden gebruikt in zowel desktop- als webapplicaties, waardoor het een veelzijdige tool is voor het bewerken van documenten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

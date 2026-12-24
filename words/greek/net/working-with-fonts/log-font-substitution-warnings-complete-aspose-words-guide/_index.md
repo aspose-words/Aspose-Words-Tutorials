@@ -23,10 +23,6 @@ title: Καταγραφή Προειδοποιήσεων Αντικατάστα�
 url: /el/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καταγραφή Προειδοποιήσεων Αντικατάστασης Γραμματοσειράς – Πλήρης Οδηγός Aspose.Words
 
 Η καταγραφή προειδοποιήσεων αντικατάστασης γραμματοσειρών είναι απαραίτητη όταν πρέπει να διασφαλίσετε ότι ένα έγγραφο Word φαίνεται ακριβώς το ίδιο μετά τη φόρτωσή του από το Aspose.Words. Αν ποτέ αναρωτηθήκατε πώς να **ανιχνεύσετε ελλιπείς γραμματοσειρές** ή θέλετε να μάθετε **πώς να καταγράψετε ελλιπείς γραμματοσειρές**, βρίσκεστε στο σωστό μέρος.  
@@ -192,8 +188,3 @@ foreach ($font in $fonts) {
 - Εξερεύνηση του API `FontSettings` του Aspose.Words για παροχή προσαρμοσμένων εναλλακτικών γραμματοσειρών.
 
 Έχετε ερωτήσεις ή ένα δύσκολο σενάριο; Αφήστε ένα σχόλιο και ας το λύσουμε μαζί. Καλό coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

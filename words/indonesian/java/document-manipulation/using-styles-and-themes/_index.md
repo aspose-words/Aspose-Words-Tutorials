@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Gaya dan Tema di Aspose.Words untuk Java
-
 
 ## Pengantar Penggunaan Gaya dan Tema di Aspose.Words untuk Java
 
@@ -121,7 +114,6 @@ Dalam kode ini, kita membuat gaya paragraf khusus dan menyisipkan pemisah gaya u
 
 Panduan ini telah membahas dasar-dasar bekerja dengan gaya dan tema di Aspose.Words untuk Java. Anda telah mempelajari cara mengambil dan menyalin gaya, mengelola tema, dan menyisipkan pemisah gaya untuk membuat dokumen yang menarik secara visual dan berformat baik. Bereksperimenlah dengan teknik-teknik ini untuk menyesuaikan dokumen Anda sesuai dengan kebutuhan Anda.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Bagaimana cara mengambil properti tema di Aspose.Words untuk Java?
@@ -135,14 +127,3 @@ Anda dapat mengatur properti tema dengan memodifikasi properti objek tema.
 ### Bagaimana cara menggunakan pemisah gaya untuk mengganti gaya dalam paragraf yang sama?
 
 Anda dapat memasukkan pemisah gaya menggunakan `insertStyleSeparator` metode dari `DocumentBuilder` kelas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

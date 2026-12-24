@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Docx إلى Mhtml وإرسال البريد الإلكتروني
 
 ## مقدمة
@@ -107,15 +101,3 @@ client.Send(message);
 
 ### أين يمكنني العثور على مزيد من الوثائق؟
 يمكنك العثور على وثائق مفصلة لـ Aspose.Words [هنا](https://reference.aspose.com/words/net/) وللبريد الإلكتروني Aspose.Email [هنا](https://reference.aspose.com/email/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

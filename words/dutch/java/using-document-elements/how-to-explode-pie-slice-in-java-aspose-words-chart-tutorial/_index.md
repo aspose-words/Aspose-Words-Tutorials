@@ -36,10 +36,6 @@ title: Hoe een taartpunt te exploderen in Java – Aspose.Words grafiektutorial
 url: /nl/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een pie slice te exploderen in Java – Aspose.Words grafiektutorial
 
 Als je wilt weten **how to explode pie slice** in een Word‑document met Java, dan dekt deze tutorial je behoeften. We laten je ook zien **how to add leader lines to pie** diagrammen, **java create word chart** objecten, en **customize pie chart slices** voor een gepolijst resultaat. Aan het einde van deze gids heb je een compleet, uitvoerbaar voorbeeld dat je in elk Java‑project kunt gebruiken.
@@ -243,8 +239,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een kolomdiagram te maken met Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hoe Word‑documenten te laden met Aspose.Words Java: uitgebreide gids](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

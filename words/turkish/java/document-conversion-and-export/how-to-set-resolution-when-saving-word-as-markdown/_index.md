@@ -25,10 +25,6 @@ title: Word'ü Markdown Olarak Kaydederken Çözünürlüğü Nasıl Ayarlarsın
 url: /tr/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydederken Çözünürlüğü Nasıl Ayarlarsınız
 
 Word belgesinden oluşturulan bir Markdown dosyasında görünen görüntüler için **çözünürlüğün nasıl ayarlanacağını** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, varsayılan rasterleştirilmiş matematik görüntülerinin özellikle yüksek‑DPI ekranlarda bulanık göründüğünde sorun yaşıyor.  
@@ -181,8 +177,3 @@ Bir sonraki adıma hazır mısınız? Bu yaklaşımı Aspose.PDF ile birleştire
 Bu kılavuzu faydalı bulduysanız, GitHub'da yıldız verin, ekip arkadaşlarınızla paylaşın veya aşağıya kendi ipuçlarınızı ekleyin. İyi kodlamalar!  
 
 ![How to set resolution example](resolution.png "How to set resolution when saving Word as Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

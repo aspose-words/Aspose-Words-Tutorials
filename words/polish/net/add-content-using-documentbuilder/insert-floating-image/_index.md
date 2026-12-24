@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw obraz pływający do dokumentu Word
 
 ## Wstęp
@@ -151,14 +145,3 @@ Tak, Aspose.Words obsługuje szeroką gamę formatów obrazów, w tym JPEG, PNG,
 ### Jak mogę uzyskać bezpłatną wersję próbną Aspose.Words dla .NET?
 
 Możesz otrzymać bezpłatną wersję próbną [Strona z bezpłatną wersją próbną](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

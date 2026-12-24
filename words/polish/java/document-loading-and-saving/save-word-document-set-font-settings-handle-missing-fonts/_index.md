@@ -24,10 +24,6 @@ title: Zapisz dokument Word – ustawienia czcionki, obsługa brakujących czcio
 url: /pl/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument Word – ustawienia czcionek, obsługa brakujących czcionek
 
 Czy kiedykolwiek potrzebowałeś **zapisz dokument Word**, ale plik źródłowy używa czcionek, których Twój serwer nie ma? To powszechny problem, który może zamienić płynną automatyzację w ból głowy.  
@@ -208,8 +204,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Run the program, watch the console for any **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

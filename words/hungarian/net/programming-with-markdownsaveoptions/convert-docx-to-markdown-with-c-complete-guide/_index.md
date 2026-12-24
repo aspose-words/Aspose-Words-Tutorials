@@ -66,10 +66,6 @@ title: DOCX konvertálása markdownra C#‑val – Teljes útmutató
 url: /hu/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to markdown with C# – Complete Guide
 
 Valaha is elgondolkodtál, hogyan **convert docx to markdown** anélkül, hogy a hajadba ragadnál? Nem vagy egyedül. Sok projektben – gondolj csak a statikus weboldal-generátorokra, dokumentációs pipeline-okra vagy gyors előnézetekre – szükség lesz arra, hogy egy Word fájlt tiszta Markdown‑ra alakíts, miközben minden képet a megfelelő helyen tartasz.
@@ -265,8 +261,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

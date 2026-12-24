@@ -44,10 +44,6 @@ title: Zapisz Worda jako PDF – Kompletny przewodnik z dostępnością
 url: /pl/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Word jako PDF – Kompletny przewodnik z dostępnością  
 
 Czy kiedykolwiek potrzebowałeś **save Word as PDF**, ale także upewnić się, że powstały plik jest użyteczny dla czytników ekranu? Nie jesteś sam. W wielu projektach korporacyjnych i sektora publicznego musimy **convert docx to PDF** i zapewnić, że wynik spełnia wymagania PDF/UA (PDF for Universal Accessibility).  
@@ -178,8 +174,3 @@ Give it a try, tweak the options, and let your PDFs speak to everyone—screen r
 ## Powiązane samouczki
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

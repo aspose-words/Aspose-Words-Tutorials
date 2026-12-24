@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 양식 필드 양식 필드 컬렉션 가져오기
 
 ## 소개
@@ -105,14 +99,3 @@ Aspose.Words for .NET은 무료 평가판을 제공하지만, 모든 기능을 �
 
 ### Aspose.Words for .NET에 대한 지원은 어떻게 받을 수 있나요?
 Aspose.Words for .NET에 대한 지원은 지원 포럼을 통해 받을 수 있습니다. [여기](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

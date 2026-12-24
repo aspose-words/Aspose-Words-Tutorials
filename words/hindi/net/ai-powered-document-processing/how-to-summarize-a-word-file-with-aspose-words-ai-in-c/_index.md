@@ -73,10 +73,6 @@ title: C# में Aspose.Words.AI के साथ Word फ़ाइल का
 url: /hi/net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words.AI के साथ C# में Word फ़ाइल का सारांश कैसे बनाएं
 
 यदि आपको **summarize word file** जल्दी और विश्वसनीय रूप से बनाना है, तो यह गाइड आपको बिल्कुल बताता है कि कैसे करना है। Aspose.Words.AI को OpenAI सारांश इंजन के साथ उपयोग करके, आप बिना कोई कस्टम NLP कोड लिखे **summarize large document AI** वर्कलोड्स का भी सारांश बना सकते हैं।
@@ -324,8 +320,3 @@ A: `options.PreserveNumberedLists = true` सक्षम करें। सा
 - [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [How to check grammar and summarize Word document with Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
 - [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

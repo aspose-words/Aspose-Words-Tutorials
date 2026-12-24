@@ -33,10 +33,6 @@ title: كيفية تحميل ماركداون مع التنسيق في جافا
 url: /ar/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل markdown مع التنسيق في Java
 
 إذا كنت بحاجة إلى **كيفية تحميل markdown** مع الحفاظ على أنماطه البصرية، فإن هذا الدليل يقدم لك حلاً جاهزًا للتنفيذ. ستشاهد بالضبط كيف **تقرا markdown مع التنسيق** مثل النص المسطر، بحيث يتطابق المستند المعروض مع المصدر الأصلي.
@@ -236,8 +232,3 @@ Rendered HTML snippet:
 - [كيفية تحميل مستند markdown في Java مع خيارات استيراد مخصصة](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [كيفية قراءة وتحميل ملف Markdown في Java باستخدام Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [كيفية تحميل Markdown في Java – دليل كامل](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

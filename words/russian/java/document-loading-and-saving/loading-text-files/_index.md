@@ -10,12 +10,6 @@ url: /ru/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как задать направление и загружать текстовые файлы с помощью Aspose.Words для Java
 
 ## Введение в загрузку текстовых файлов с помощью Aspose.Words для Java
@@ -225,11 +219,3 @@ A: Да. Библиотека предлагает варианты лиценз
 **Последнее обновление:** 2025-12-27  
 **Тестировано с:** Aspose.Words для Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

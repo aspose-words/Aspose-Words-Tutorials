@@ -25,10 +25,6 @@ title: Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρ�
 url: /el/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρης Οδηγός Aspose
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε προσβάσιμο PDF** από ένα έγγραφο Word αλλά δεν ήσασταν σίγουροι ποιες ρυθμίσεις να ενεργοποιήσετε; Δεν είστε οι μόνοι. Η προσβασιμότητα δεν είναι απλώς μια λέξη‑κλειδί· είναι νομική και ηθική απαίτηση για πολλές βιομηχανίες. Τα καλά νέα; Με το Aspose.Words μπορείτε να μετατρέψετε ένα `.docx` σε αρχείο συμβατό με PDF/UA‑2 με λίγες μόνο γραμμές C#.
@@ -226,8 +222,3 @@ foreach (var file in docxFiles)
 ![Create accessible PDF example showing the PDF/UA‑2 tag tree in Adobe Acrobat](accessible-pdf-example.png){: .align-center alt="παράδειγμα δημιουργίας προσβάσιμου pdf"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

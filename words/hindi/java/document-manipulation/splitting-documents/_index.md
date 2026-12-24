@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Words में दस्तावेज़ों को विभाजित करना
-
 
 ## जावा के लिए Aspose.Words में दस्तावेज़ों को विभाजित करने का परिचय
 
@@ -121,14 +114,3 @@ Aspose.Words for Java में कई तरह की सुविधाएँ
 ### मैं Aspose.Words for Java तक कहां पहुंच सकता हूं और इसका उपयोग कहां से शुरू कर सकता हूं?
 
 आप Aspose.Words for Java को Aspose वेबसाइट से एक्सेस और डाउनलोड कर सकते हैं। आज ही यहाँ जाकर शुरुआत करें [Aspose.Words for Java डाउनलोड](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

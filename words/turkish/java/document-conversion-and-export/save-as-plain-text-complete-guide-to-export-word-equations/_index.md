@@ -48,10 +48,6 @@ title: Düz metin olarak kaydet – Word denklemlerini dışa aktarma tam rehber
 url: /tr/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # düz metin olarak kaydet – Denklemlerle DOCX Dönüştürme için Full‑Stack Eğitimi
 
 Hiç **düz metin olarak kaydet**meniz gerekti ama Word dosyanızda bozulmuş matematik formülleri var mı? Tek başınıza değilsiniz. Araştırma makalelerini arşivliyor, bir arama indeksine besliyor ya da sadece bir sözleşmenin hafif bir sürümüne ihtiyacınız olsun, zorluk, bu OfficeMath nesnelerinin dönüşüm sonrası okunabilir kalmasını sağlamaktır.
@@ -218,8 +214,3 @@ Sırada ne var? Kullanıcıların aracı herhangi bir klasöre yönlendirebilece
 - [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

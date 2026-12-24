@@ -25,10 +25,6 @@ title: Cách đặt độ phân giải khi lưu Word dưới dạng Markdown
 url: /vi/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Độ Phân Giải Khi Lưu Word thành Markdown
 
 Bạn đã bao giờ tự hỏi **cách đặt độ phân giải** cho các hình ảnh xuất hiện trong tệp Markdown được tạo từ tài liệu Word chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi các hình ảnh toán học được raster hoá mặc định trông mờ, đặc biệt trên màn hình có DPI cao.  
@@ -179,8 +175,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử kết hợp cách này với Asp
 Nếu bạn thấy hướng dẫn này hữu ích, hãy đánh dấu sao trên GitHub, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới với các mẹo của bạn. Chúc lập trình vui vẻ!  
 
 ![Ví dụ cách đặt độ phân giải](resolution.png "Cách đặt độ phân giải khi lưu Word thành Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

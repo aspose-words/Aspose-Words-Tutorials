@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot en verificatie van handtekening in Word-document
 
 ## Invoering
@@ -98,7 +92,6 @@ Deze code doorloopt elke digitale handtekening in het document en print verschil
 
 Zodra alles is ingesteld, is het tijd om uw code uit te voeren en de resultaten te bekijken.
 
-
 1. Druk op F5 of klik op de Startknop in Visual Studio om uw programma uit te voeren.
 2. Als uw document digitaal is ondertekend, worden de handtekeninggegevens in de console afgedrukt.
 
@@ -157,14 +150,3 @@ U kunt een tijdelijke licentie voor Aspose.Words voor .NET verkrijgen via [hier]
 ### Waar kan ik meer documentatie vinden over Aspose.Words voor .NET?
 
 Gedetailleerde documentatie voor Aspose.Words voor .NET vindt u hier [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer le texte dans le pied de page
 
 ## Introduction
@@ -114,14 +108,3 @@ Oui, Aspose.Words prend en charge l'utilisation d'expressions régulières pour 
 
 ### Comment gérer plusieurs pieds de page dans un document ?
 Si votre document comporte plusieurs sections avec des pieds de page différents, parcourez chaque section et appliquez le remplacement de texte pour chaque pied de page individuellement.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

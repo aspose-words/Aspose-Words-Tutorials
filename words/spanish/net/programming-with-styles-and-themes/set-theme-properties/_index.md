@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer propiedades de tema en un documento de Word
 
 ## Introducción
@@ -98,14 +92,3 @@ Puedes consultar el [Documentación de Aspose.Words](https://reference.aspose.co
 
 ### ¿Qué opciones de soporte están disponibles si encuentro problemas?  
 Aspose proporciona una [foro de soporte](https://forum.aspose.com/c/words/8) donde puede obtener ayuda de la comunidad y del equipo de Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

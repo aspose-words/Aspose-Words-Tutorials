@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa sekcí a rozvržení dokumentu
 
 V oblasti manipulace s dokumenty představuje Aspose.Words pro Python výkonný nástroj pro snadnou správu sekcí a rozvržení dokumentů. Tento tutoriál vás provede základními kroky používání rozhraní Aspose.Words Python API k manipulaci s sekcemi dokumentů, změně rozvržení a vylepšení pracovního postupu zpracování dokumentů.
@@ -108,14 +102,3 @@ Můžete použít `Shape` třída pro přidání obrázků do záhlaví nebo zá
 
 ### Kde si mohu stáhnout nejnovější verzi Aspose.Words pro Python?
 Nejnovější verzi Aspose.Words pro Python si můžete stáhnout z [Stránka s vydáním Aspose.Words](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

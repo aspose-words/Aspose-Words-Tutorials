@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกแผนภูมิกระจายในเอกสาร Word
 
 ## การแนะนำ
@@ -94,14 +88,3 @@ Aspose.Words รองรับ Microsoft Word หลายเวอร์ชั
 
 ### ฉันจะได้รับความช่วยเหลือหรือการสนับสนุนเพิ่มเติมสำหรับ Aspose.Words ได้จากที่ใด
 หากต้องการความช่วยเหลือเพิ่มเติม โปรดไปที่ [ฟอรั่มสนับสนุน Aspose.Words](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

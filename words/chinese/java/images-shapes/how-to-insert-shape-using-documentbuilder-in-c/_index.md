@@ -49,10 +49,6 @@ title: 如何在 C# 中使用 DocumentBuilder 插入形状
 url: /zh/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 DocumentBuilder 在 C# 中插入形状
 
 如果您需要在 .docx 文件中 **使用 DocumentBuilder 插入形状**，本教程将向您展示如何使用 Aspose.Words for .NET 完成此操作。无论是生成合同、报告还是自定义图表，您都将学习创建组形状、添加矩形并保存结果——只需几行简洁的 C# 代码。
@@ -252,8 +248,3 @@ Aspose.Words 支持多种 `ShapeType` 值，例如 `ShapeType.Line`、`ShapeType
 - [如何使用 Aspose.Words DocumentBuilder 在 C# 中插入形状并分组多个形状](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [在 Word 文档中使用 Aspose.Words for .NET 创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
 - [在 Aspose.Words for .NET 中使用 DocumentBuilder 插入内容](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

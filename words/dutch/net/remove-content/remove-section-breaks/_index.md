@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sectie-einden verwijderen in een Word-document
 
 ## Invoering
@@ -115,14 +109,3 @@ Absoluut! Je kunt een script maken om over meerdere documenten te itereren en de
 Over het algemeen is dat niet het geval. Controleer uw document echter altijd na wijzigingen om er zeker van te zijn dat de opmaak intact blijft.
 
 ### Voorbeeldbroncode voor het verwijderen van sectie-einden met Aspose.Words voor .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

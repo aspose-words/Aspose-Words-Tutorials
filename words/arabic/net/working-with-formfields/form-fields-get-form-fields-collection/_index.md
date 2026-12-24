@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حقول النموذج الحصول على مجموعة حقول النموذج
 
 ## مقدمة
@@ -105,14 +99,3 @@ Aspose.Words for .NET هي مكتبة شاملة للعمل مع مستندات 
 
 ### كيف أحصل على الدعم لـ Aspose.Words لـ .NET؟
 يمكنك الحصول على الدعم لـ Aspose.Words لـ .NET من خلال منتدى الدعم الخاص بهم [هنا](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

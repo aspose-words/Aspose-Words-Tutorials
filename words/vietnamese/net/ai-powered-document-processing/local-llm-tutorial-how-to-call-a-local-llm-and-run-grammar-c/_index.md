@@ -53,10 +53,6 @@ title: Hướng dẫn LLM cục bộ – Cách gọi LLM cục bộ và thực h
 url: /vi/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn LLM cục bộ – Gọi LLM cục bộ và thực hiện kiểm tra ngữ pháp
 
 Bạn đã bao giờ tự hỏi làm thế nào để **kiểm tra ngữ pháp** trên một tệp Word mà không gửi bất cứ thứ gì lên đám mây? Trong **hướng dẫn llm cục bộ** này, chúng ta sẽ kết nối một mô hình ngôn ngữ lớn tự‑host, tải một tệp `.docx`, và để AI dọn dẹp văn bản. Không cần API keys, không có lưu lượng bên ngoài—chỉ máy của bạn thực hiện công việc nặng.
@@ -261,8 +257,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

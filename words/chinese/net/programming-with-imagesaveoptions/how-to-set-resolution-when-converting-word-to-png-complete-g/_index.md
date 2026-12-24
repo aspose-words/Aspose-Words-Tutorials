@@ -21,10 +21,6 @@ title: 将 Word 转换为 PNG 时如何设置分辨率 – 完整指南
 url: /zh/net/programming-with-imagesaveoptions/how-to-set-resolution-when-converting-word-to-png-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在将 Word 转换为 PNG 时设置分辨率 – 完整指南
 
 是否曾经想过 **如何设置分辨率** 来导出 PNG，却得到模糊的图像？你并不孤单。在本教程中，我们将逐步演示使用 Aspose.Words for .NET **将 word 转换为 png** 并获得水晶般清晰的质量。
@@ -245,8 +241,3 @@ dotnet run
 本指南解答了 **如何设置分辨率** 以导出 PNG，展示了完整的 **将 word 转换为 png** 工作流，并通过 **网格** 布局实现了 **将 word 导出为图像**。无论你是在构建文档预览服务、自动化报表管道，还是仅需快速截取 Word 文件的截图，上述步骤都能让你全面掌控 DPI、布局和格式。
 
 准备好迎接下一个挑战了吗？尝试在并行线程中 **批量将 docx 转换为图像**，或实验不同的 `PageLayout` 选项，如 `SinglePage` 与 `Flow`。你甚至可以将其集成到 ASP.NET Core API 中，让用户上传 DOCX 并即时
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

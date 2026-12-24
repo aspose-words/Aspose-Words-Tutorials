@@ -51,10 +51,6 @@ title: Tạo PDF có khả năng truy cập từ DOCX – hướng dẫn lập t
 url: /vi/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể truy cập từ DOCX – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **tạo PDF có thể truy cập** từ tài liệu Microsoft Word, bạn đã đến đúng nơi. Cho dù bạn đang xây dựng một cổng thông tin yêu cầu tuân thủ nghiêm ngặt hoặc chỉ muốn mọi người đọc—bao gồm cả những người dùng trình đọc màn hình—có thể truy cập nội dung của bạn, hướng dẫn này sẽ chỉ cho bạn cách chuyển đổi DOCX sang PDF đáp ứng tiêu chuẩn gắn thẻ PDF/UA‑1.
@@ -210,11 +206,6 @@ Bây giờ bạn đã biết cách **convert docx to pdf**, **export word to pdf
 **Kiểm tra với:** Aspose.Words 23.12 for .NET  
 **Tác giả:** Aspose  
 
-
-
-
-
-
 ## Câu hỏi thường gặp
 
 **Q: Có thể sử dụng cách tiếp cận này trong ứng dụng web không?**  
@@ -270,11 +261,3 @@ Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-comp
 - [Hướng dẫn chi tiết chuyển Docx sang Pdf trong Java](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 - [Hướng dẫn chi tiết lưu tài liệu dưới dạng Pdf bằng Java](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
 - [Hướng dẫn chi tiết tạo Pdf từ Word cho nhà phát triển Java](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

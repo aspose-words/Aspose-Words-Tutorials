@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中为表格列添加书签
 
 ## 介绍
@@ -133,15 +127,3 @@ Aspose.Words for .NET 是一个功能强大的库，可用于以编程方式处�
 
 ### 是否有 Aspose.Words for .NET 的试用版？
 是的，你可以从 [这里](https://releases。aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

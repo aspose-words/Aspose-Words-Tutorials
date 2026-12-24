@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení formátování buněk tabulky
 
 ## Zavedení
@@ -132,14 +126,3 @@ Ano, zarovnání textu můžete změnit pomocí `ParagraphFormat` majetek `Docum
 
 ### Existuje způsob, jak přidat ohraničení do buněk tabulky?
 Ano, ohraničení buněk tabulky můžete přidat nastavením `Borders` majetek `CellFormat` třída.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 置換時にドキュメントを挿入
 
 ## 導入
@@ -177,14 +171,3 @@ Aspose.Words for .NET は、Word 文書をプログラムで操作するため�
 
 ### 挿入したドキュメントの書式を維持できますか?
 はい、 `NodeImporter` クラスを使用すると、あるドキュメントから別のドキュメントにノードをインポートするときに書式設定をどのように処理するかを指定できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

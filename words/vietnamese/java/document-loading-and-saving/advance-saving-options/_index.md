@@ -9,12 +9,6 @@ url: /vi/java/document-loading-and-saving/advance-saving-options/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word có Mật khẩu và Các Tùy chọn Nâng cao – Aspose.Words cho Java
 
 Trong các ứng dụng Java hiện đại, **lưu Word có mật khẩu** là một yêu cầu phổ biến để bảo vệ nội dung nhạy cảm. Aspose.Words cho Java không chỉ cho phép bạn mã hoá tài liệu, mà còn cung cấp khả năng kiểm soát chi tiết các tùy chọn nén metafile, bullet ảnh, và nhiều tính năng lưu khác. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá các *tùy chọn lưu nâng cao* hữu ích nhất mà bạn có thể áp dụng với API Aspose.Words Java.
@@ -165,11 +159,3 @@ public void doNotSavePictureBullet() throws Exception {
 **Cập nhật lần cuối:** 2026-02-22  
 **Đã kiểm tra với:** Aspose.Words cho Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

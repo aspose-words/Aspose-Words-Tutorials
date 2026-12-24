@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra hiệu ứng văn bản DrawingML
 
 ## Giới thiệu
@@ -90,7 +84,6 @@ Những dòng mã này sẽ in ra `true` hoặc `false` tùy thuộc vào việc
 
 Xin chúc mừng! Bạn vừa học cách kiểm tra hiệu ứng văn bản DrawingML trong tài liệu Word bằng Aspose.Words cho .NET. Tính năng mạnh mẽ này cho phép bạn phát hiện và xử lý định dạng văn bản phức tạp theo chương trình, giúp bạn kiểm soát tốt hơn các tác vụ xử lý tài liệu của mình.
 
-
 ## Câu hỏi thường gặp
 
 ### Hiệu ứng văn bản DrawingML là gì?
@@ -107,14 +100,3 @@ Có, bạn có thể tải xuống [dùng thử miễn phí](https://releases.as
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.Words cho .NET ở đâu?
 Bạn có thể tìm thấy tài liệu chi tiết về [Trang tài liệu Aspose.Words cho .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

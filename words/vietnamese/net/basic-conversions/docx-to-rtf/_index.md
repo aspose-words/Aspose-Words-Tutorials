@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Docx sang Rtf
 
 ## Giới thiệu
@@ -112,15 +106,3 @@ Hoàn toàn có thể! Tích hợp mã này vào ứng dụng hoặc tập lện
 
 ### Tôi có thể tìm thêm trợ giúp ở đâu nếu gặp vấn đề?
 Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/words/8) để được cộng đồng trợ giúp và hỗ trợ liên quan đến Aspose.Words.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

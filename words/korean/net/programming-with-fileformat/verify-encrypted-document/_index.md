@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 암호화된 Word 문서 확인
 
 ## Aspose.Words for .NET을 사용하여 암호화된 Word 문서 확인
@@ -82,14 +76,3 @@ Aspose.Words for .NET은 .NET 애플리케이션 내에서 Word 문서를 만들
 
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 포괄적인 문서와 예제는 다음에서 찾을 수 있습니다. [.NET 문서 페이지용 Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

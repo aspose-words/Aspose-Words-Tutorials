@@ -48,10 +48,6 @@ title: Vložení koláčového grafu do Wordu s Aspose.Words – kompletní prů
 url: /cs/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení koláčového grafu do Wordu pomocí Aspose.Words – Kompletní průvodce
 
 Už jste někdy potřebovali **vložit koláčový graf** do Wordového reportu, ale nebyli jste si jisti, kde začít? Nejste v tom sami. V mnoha obchodních aplikacích vizuální úder koláčového grafu učiní data okamžitě stravitelnými a Aspose.Words to umožňuje pomocí jen několika řádků kódu.
@@ -227,8 +223,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vložení sloupcového grafu do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Vložení plošného grafu do Word dokumentu | Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Vytvoření rozptylového grafu ve Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -78,23 +78,11 @@ og_description: Tanulja meg, hogyan ágyazzon be egy kattintható linket egy Wor
 og_image_alt: Útmutató, amely bemutatja, hogyan adjon hozzá egy megjegyzést kattintható hyperlinkkel egy Word dokumentumhoz, és exportálja PDF‑annotációként az Aspose.Words for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlink megjegyzés hozzáadása és PDF‑annotációként exportálás az Aspose.Words for .NET használatával
 Ebben a bemutatóban láthatja, hogyan lehet Word dokumentumot létrehozni, egy megjegyzést beszúrni, amely egy kattintható hyperlinket tartalmaz egy külső weboldalra, beállítani, hogy a megjegyzés PDF‑annotációként jelenjen meg, exportálni a dokumentumot PDF‑be, és ellenőrizni a kapott PDF fájlt. A lépésről‑lépésre bemutatott kód lehetővé teszi gazdag, linkkel ellátott megjegyzések hozzáadását és azok megőrzését a PDF‑konvertálás során, így könnyen megoszthat interaktív jegyzeteket az olvasókkal.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -134,12 +122,3 @@ A: Igen — minden `Comment`, amelyet egy bekezdéshez hozzáad, tartalmazhat 
 
 **Q: Hogyan ellenőrizhetem, hogy a megjegyzésen belüli hyperlink valóban működik‑e a PDF generálása után?**  
 A: Nyissa meg a generált PDF‑et, keresse meg a megjegyzés‑annotációt (általában egy jegyzet ikonként jelenik meg), kattintson rá a megjegyzés szövegének megjelenítéséhez, majd kattintson a kék aláhúzott linkre; ennek meg kell nyitnia a cél URL‑t egy webböngészőben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista ordenada
 
 ## Introdução
@@ -103,14 +97,3 @@ Sim, você pode continuar numerando usando o mesmo formato de lista. O Aspose.Wo
 
 ### Como posso remover o formato de lista?  
 Você pode remover o formato de lista chamando `ListFormat.RemoveNumbers()`. Isso transformará os itens da lista novamente em parágrafos normais.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

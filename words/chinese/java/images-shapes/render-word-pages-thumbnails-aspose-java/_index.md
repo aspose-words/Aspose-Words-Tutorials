@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Words for Java 将文档页面渲染为缩略图
 
 ## 介绍
@@ -215,13 +208,3 @@ A3：是的，通过设置渲染提示（如文本抗锯齿）和使用高分辨
 
 **Q4：呈现文档时有哪些常见问题？**
 A4：常见问题包括文档路径不正确、权限不足或内存限制。请确保您的环境已正确配置，以获得最佳性能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất thông tin khứ hồi
 
 ## Giới thiệu
@@ -91,14 +85,3 @@ Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose [đâ
 
 ### Có thể giữ nguyên định dạng khi chuyển đổi tài liệu Word sang HTML không?
 Có, bằng cách sử dụng thuộc tính ExportRoundtripInformation trong HtmlSaveOptions, bạn có thể giữ nguyên mọi định dạng trong quá trình chuyển đổi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

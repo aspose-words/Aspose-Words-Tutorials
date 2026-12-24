@@ -68,10 +68,6 @@ title: Buat markdown dari Word – Panduan Lengkap C#
 url: /id/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat markdown dari word – Panduan lengkap C# 
 
 Pernah membutuhkan untuk **membuat markdown dari word** tetapi tidak yakin harus mulai dari mana? Dalam tutorial ini kami akan memandu Anda melalui langkah‑langkah tepat untuk mengonversi file DOCX ke Markdown, mempertahankan persamaan dan semua keanehan format kecil yang biasanya hilang.  
@@ -283,10 +279,3 @@ Langkah selanjutnya? Coba rangkaikan konversi ini dengan generator situs statis 
 - [Panduan Lengkap Convert Docx To Markdown Dengan Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Convert Docx To Markdown Ekspor Persamaan Matematika Ke Latex Dengan](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Panduan Java Langkah demi Langkah Cara Mengekspor Markdown Dari Word](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

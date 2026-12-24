@@ -25,10 +25,6 @@ title: Wie man Markdown aus Word speichert – Vollständiger Leitfaden
 url: /de/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Markdown aus Word speichert – Komplettanleitung
 
 Haben Sie sich schon einmal gefragt, **wie man Markdown** direkt aus einer Word‑Datei speichert, ohne dabei Gleichungen oder Bilder zu verlieren? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie reichhaltige Word‑Inhalte in einen leichtgewichtigen Markdown‑Workflow überführen wollen. Die gute Nachricht? Mit ein paar Zeilen Java und der Aspose.Words‑Bibliothek können Sie eine `.docx`‑Datei nach `.md` exportieren, jedes Office‑Math‑Objekt in sauberes LaTeX umwandeln und sogar die Bildauflösung für eingebettete Bilder festlegen.
@@ -187,8 +183,3 @@ Wir haben gezeigt, **wie man Markdown** aus einem Word‑Dokument mit Java und A
 Nächste Schritte? Integrieren Sie diesen Code‑Snippet in einen CI/CD‑Job, der Dokumentation, die als Word‑Dateien vorliegt, automatisch in die Markdown‑Quelle Ihrer Website umwandelt. Oder experimentieren Sie mit anderen Exportformaten – HTML, PDF oder sogar Klartext – indem Sie `MarkdownSaveOptions` durch die passende Klasse ersetzen. Die Flexibilität von Aspose.Words ermöglicht es Ihnen, eine einzige Quelle der Wahrheit (die Word‑Datei) zu behalten und gleichzeitig auf mehreren Plattformen zu veröffentlichen.
 
 Haben Sie Fragen zu Randfällen oder möchten teilen, wie Sie die Bildauflösung angepasst haben? Hinterlassen Sie einen Kommentar unten, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

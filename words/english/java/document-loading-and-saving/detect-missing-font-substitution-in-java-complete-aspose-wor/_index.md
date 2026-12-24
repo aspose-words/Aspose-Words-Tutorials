@@ -49,10 +49,6 @@ title: detect missing font substitution in Java – Complete Aspose.Words Guide
 url: /java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # detect missing font substitution in Java – Complete Aspose.Words Guide
 
 Ever wondered how to **detect missing font substitution** when loading a Word document in Java? You're not the only one. Missing fonts can silently mess up your PDFs or rendered pages, and spotting them early saves hours of debugging. In this tutorial we’ll walk through a practical solution that not only loads a document but also tells you exactly when a font substitution occurs.
@@ -263,16 +259,9 @@ From here you can:
 
 Give it a try, tweak the logger, and let your applications speak up when a font goes missing. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

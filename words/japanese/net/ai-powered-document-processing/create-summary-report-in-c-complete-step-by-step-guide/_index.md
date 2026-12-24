@@ -42,10 +42,6 @@ title: C#でサマリーレポートを作成する – 完全ステップバイ
 url: /ja/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でサマリー レポートを作成する – 完全ステップバイステップ ガイド
 
 手作業で段落をコピー＆ペーストせずに **Word** ドキュメントを自動で要約する方法を考えたことはありませんか？ あなただけではありません。長大なレポートの要点をすばやくまとめたいときや、ダッシュボードに簡潔なインサイトを供給したいとき、プログラムで **summary report** を作成できることは、手作業の時間を何時間も節約できます。
@@ -324,8 +320,3 @@ namespace SummaryReportDemo
 
 - [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

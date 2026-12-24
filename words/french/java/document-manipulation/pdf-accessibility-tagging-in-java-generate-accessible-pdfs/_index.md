@@ -54,10 +54,6 @@ title: Étiquetage d'accessibilité PDF en Java – Générer des PDF accessible
 url: /fr/java/document-manipulation/pdf-accessibility-tagging-in-java-generate-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Étiquetage d'accessibilité PDF en Java – Générer des PDF accessibles
 
 Vous avez déjà eu besoin d'**étiquetage d'accessibilité PDF** en Java sans savoir par où commencer ? Vous n'êtes pas seul. Que vous construisiez une plateforme d'e‑learning ou un portail gouvernemental, fournir des PDF conformes aux normes PDF/UA‑1 est indispensable pour un design inclusif. Dans ce guide, nous parcourrons un exemple complet, prêt à l’emploi, qui montre comment **générer des PDF accessibles**, **exporter des PDF accessibles** et **ajouter des balises d'accessibilité** à l'aide de la bibliothèque Aspose.PDF for Java.
@@ -263,17 +259,10 @@ Nous venons de parcourir tout ce qu’il faut maîtriser pour **pdf accessibilit
 
 Ensuite, vous pourriez
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: C#'de Belgeyi PDF Olarak Kaydet – Satır İçi Şekilleri Dışa Aktar
 url: /tr/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Belgeyi PDF Olarak Kaydet – Satır İçi Şekilleri Dışa Aktar
 
 C#'tan doğrudan **save document as PDF** yaparken kayan görüntülerin düzenini kaybetmeden nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz. Bir Word dosyasında metnin üzerinde yüzen resimler veya metin kutuları olduğunda birçok geliştirici sorun yaşar—bu öğeler genellikle `doc.Save("output.pdf")` sadece çağrıldığında kaybolur veya yer değiştirir.  
@@ -248,8 +244,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [Aspose.Words ile docx'i pdf olarak kaydet – Tam C# Kılavuzu](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Word'ü PDF Olarak Kaydet – Aspose.Words ile Tam C# Kılavuzu](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

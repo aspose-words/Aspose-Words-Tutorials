@@ -57,10 +57,6 @@ title: Cách lưu tài liệu dưới dạng PDF với hình chữ nhật tùy c
 url: /vi/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu tài liệu dưới dạng PDF với hình chữ nhật tùy chỉnh trong Python
 
 Nếu bạn cần **save document as PDF** trong khi thêm đồ họa tùy chỉnh, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Chúng tôi sẽ hướng dẫn tạo một tệp Word trống, **drawing a rectangle shape**, thiết lập kích thước, áp dụng bóng đổ có thể nhìn thấy, và cuối cùng **export Word to PDF** bằng thư viện Aspose.Words for Python.
@@ -219,8 +215,3 @@ Các mở rộng này tuân theo cùng mẫu: tạo một hình, cấu hình cá
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Lưu tài liệu dưới dạng PDF với Aspose.Words – Hướng dẫn C# đầy đủ](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

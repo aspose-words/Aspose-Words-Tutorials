@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rich Text Box tartalomvezérlő
 
 ## Bevezetés
@@ -129,15 +123,3 @@ Többet is létrehozhatsz `StructuredDocumentTag` példányokat, és sorban hozz
 
 ### Használhatom az Aspose.Words-öt meglévő dokumentumok módosítására?
 Igen, az Aspose.Words lehetővé teszi a meglévő Word-dokumentumok megnyitását, módosítását és mentését, beleértve az SDT-k hozzáadását vagy frissítését is.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: 使用 C# 创建文档摘要 – 完整的 OpenAI 指南
 url: /zh/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 创建文档摘要 – 完整 OpenAI 指南
 
 是否曾想过 **从大型 Word 文件创建文档摘要**，却不想整夜加班？你并不孤单。无论是为客户快速准备简报，还是为报告流水线自动生成摘要，将 `.docx` 转换为简洁的文本片段都是常见的痛点。
@@ -302,8 +298,3 @@ class Program
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: docx を txt に保存し、Word の数式を LaTeX にエクスポート
 url: /ja/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt and export Word equations to LaTeX
 
 docx を **txt に保存** したいけど、Word の数式はそのまま残したい、ということはありませんか？ 同じ悩みを抱えている方は多いです。多くの自動化パイプラインでは、下流処理のためにプレーンテキストのダンプが必要ですが、数式は残っていてほしい――できれば LaTeX 形式で、後からレンダリングできるように。
@@ -183,8 +179,3 @@ Got the basics down? Next you might:
 * Automate batch conversions across a folder of documents.  
 
 Feel free to experiment with the optional settings shown above, and drop a comment if you hit a snag. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

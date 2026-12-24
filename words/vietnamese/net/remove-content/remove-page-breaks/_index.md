@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Ngắt Trang Trong Tài Liệu Word
 
 ## Giới thiệu
@@ -125,14 +119,3 @@ Bạn có thể nhận được sự hỗ trợ từ cộng đồng và diễn �
 
 ### Aspose.Words hỗ trợ những định dạng tệp nào?
 Aspose.Words hỗ trợ nhiều định dạng tệp, bao gồm DOCX, DOC, PDF, HTML và nhiều định dạng khác. Bạn có thể tìm thấy danh sách đầy đủ trong [Tài liệu Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

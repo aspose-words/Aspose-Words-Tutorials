@@ -67,10 +67,6 @@ title: Menyisipkan kata diagram lingkaran di Java – panduan lengkap
 url: /id/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan pie chart ke dalam Word – panduan lengkap
 
 Jika Anda perlu **menyisipkan pie chart** ke dalam file DOCX, tutorial ini menunjukkan secara tepat cara melakukannya dengan Aspose.Words for Java. Anda akan melihat alur kerja lengkap mulai dari membuat dokumen hingga menyesuaikan diagram sehingga irisan meletus, ukuran lubang diatur menjadi nol, dan irisan tersebut disorot.
@@ -219,8 +215,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Using Word Chart API](/words/english/net/programming-with-charts/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

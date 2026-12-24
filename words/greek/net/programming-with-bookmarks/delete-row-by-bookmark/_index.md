@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή γραμμής με σελιδοδείκτη σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -98,14 +92,3 @@ doc.Save("output-document.docx");
 
 ### Λειτουργεί αυτή η μέθοδος για όλους τους τύπους εγγράφων του Word;
 Αυτή η μέθοδος λειτουργεί για έγγραφα συμβατά με το Aspose.Words για .NET. Βεβαιωθείτε ότι υποστηρίζεται η μορφή του εγγράφου σας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

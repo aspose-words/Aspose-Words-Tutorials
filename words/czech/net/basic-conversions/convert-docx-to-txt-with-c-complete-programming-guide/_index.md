@@ -55,10 +55,6 @@ title: Převod docx na txt pomocí C# – Kompletní programovací průvodce
 url: /cs/net/basic-conversions/convert-docx-to-txt-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na txt pomocí C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **convert docx to txt**, ale nebyli jste si jisti, jak zachovat rovnice? Nejste sami – většina vývojářů narazí na problém, když dokument obsahuje objekty OfficeMath a ty se v souboru prostého textu objeví jako poškozené znaky.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit docx jako txt – Export Word Math to LaTeX s C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Uložit dokument jako Txt – Export Word Math to LaTeX v C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Uložit dokument jako TXT – Kompletní C# průvodce převodem DOCX na prostý text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

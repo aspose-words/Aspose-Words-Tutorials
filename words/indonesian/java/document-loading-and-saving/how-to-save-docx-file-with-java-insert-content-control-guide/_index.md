@@ -54,10 +54,6 @@ title: Cara Menyimpan File DOCX dengan Java – Panduan Menyisipkan Kontrol Kont
 url: /id/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan File DOCX dengan Java – Panduan Menyisipkan Kontrol Konten
 
 Menyimpan file docx merupakan tantangan umum bagi pengembang Java yang perlu menghasilkan dokumen Word secara dinamis. Jika Anda juga bertanya-tanya **how to add content control**, Anda berada di tempat yang tepat—tutorial ini akan memandu Anda melalui kedua tugas dalam satu contoh yang dapat dijalankan.
@@ -245,8 +241,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

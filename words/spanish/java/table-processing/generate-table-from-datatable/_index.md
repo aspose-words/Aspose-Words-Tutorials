@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar tabla a partir de Datatable
 
 ## Introducción
@@ -215,14 +209,3 @@ Puede insertar varios tipos de datos, incluidos texto, números y fechas, que pu
 
 ### ¿Dónde puedo obtener soporte para Aspose.Words?
 Puede encontrar ayuda y hacer preguntas en el [Foro de Aspose](https://forum.aspose.com/c/words/8/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

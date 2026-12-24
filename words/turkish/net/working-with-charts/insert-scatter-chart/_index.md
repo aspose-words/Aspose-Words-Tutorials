@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Kullanarak Kelime Dağılım Grafiği Oluşturun
 
 Aspose.Words for .NET, Word belgelerini programatik olarak oluşturmayı ve düzenlemeyi basitleştirir. Bu örnek, bir Word belgesine dağılım grafiğinin nasıl ekleneceğini gösterir. Bir belgeyi başlatarak, `DocumentBuilder` içerik oluşturma ve grafik verilerini programatik olarak ekleme için, belgelerinize profesyonel düzeyde dağılım grafiklerini verimli bir şekilde ekleyebilirsiniz. Sezgisel API'siyle Aspose.Words, .NET geliştiricileri için belge otomasyonunu kolaylaştırır, zamandan ve emekten tasarruf sağlar.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 Bu örneği çalıştırmak için şu adımları izleyin:  
 
@@ -49,12 +37,3 @@ Bu örneği çalıştırmak için şu adımları izleyin:
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

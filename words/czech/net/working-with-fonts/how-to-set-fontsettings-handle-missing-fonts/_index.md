@@ -27,10 +27,6 @@ title: Jak nastavit FontSettings – řešení chybějících fontů
 url: /cs/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit FontSettings – Řešení chybějících fontů
 
 Už jste se někdy zamysleli **jak nastavit FontSettings**, když pracujete s Aspose.Words a najednou narazíte na dokument, který odkazuje na font, který nemáte nainstalovaný? Je to častý problém, zejména při zpracování souborů dodaných klientem na serveru, který má jen minimální sadu fontů. Dobrá zpráva? Můžete tyto mezery zachytit a **zpracovat chybějící fonty** bez toho, aby se vaše aplikace zhroutila nebo vytvářela ošklivé PDF.
@@ -204,8 +200,3 @@ Máte otázky ohledně okrajových případů, jako je zpracování skriptů zpr
 ## Co byste se měli naučit dál?
 
 - [Jak detekovat fonty v Aspose.Words – Zpracování varování a nastavení](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

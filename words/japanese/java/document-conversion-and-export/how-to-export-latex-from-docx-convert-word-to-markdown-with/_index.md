@@ -21,10 +21,6 @@ title: DOCXからLaTeXをエクスポートする方法 – C#でWordをMarkdown
 url: /ja/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-markdown-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX から LaTeX をエクスポートする方法 – C# で Word を Markdown に変換
 
 Word 文書から **LaTeX をエクスポート** したいとき、きれいな Markdown ファイルが必要になることはありませんか？ あなただけではありません。多くの開発者が、変換中に数式が消えてしまったり、文字化けした画像になってしまう壁にぶつかります。朗報です！数行の C# と適切な保存オプションさえあれば、すべての数式を正しい LaTeX として保持しつつ、美しく整形された Markdown ファイルを取得できます。
@@ -215,8 +211,3 @@ Aspose.Words for .NET を使用して、Word 文書から **LaTeX をエクス�
 変換中に数式が欠落したり画像サイズが予期せぬものになった場合は、上記のヒントセクションを再確認するか、下にコメントを残してください。変換を楽しんでください！
 
 ![LaTeX エクスポート付きで DOCX から Markdown への変換フローを示す図 – how to export latex](https://example.com/convert-flow.png "DOCX から Markdown に変換しながら LaTeX をエクスポートする方法を示す図")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

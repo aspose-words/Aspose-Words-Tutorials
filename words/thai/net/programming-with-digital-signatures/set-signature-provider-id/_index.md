@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ารหัสผู้ให้บริการลายเซ็นในเอกสาร Word
 
 ## การแนะนำ
@@ -124,15 +118,3 @@ DigitalSignatureUtil.Sign(dataDir + "Digitally signed.docx",
 ### จะเกิดอะไรขึ้นหากฉันไม่มีบรรทัดลายเซ็นในเอกสารของฉัน?
 
 คุณจะต้องแทรกบรรทัดลายเซ็นก่อน Aspose.Words มีวิธีการเพิ่มบรรทัดลายเซ็นโดยโปรแกรม
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

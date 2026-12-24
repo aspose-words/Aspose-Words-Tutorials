@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontroll av innehåll i kombinationsrutan
 
 ## Introduktion
@@ -122,14 +116,3 @@ Förutom kombinationsrutor kan du skapa textinmatningskontroller, kryssrutor, da
 
 ### Var kan jag hitta mer detaljerad dokumentation om Aspose.Words för .NET?
 För detaljerad dokumentation, besök [Aspose.Words för .NET-dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

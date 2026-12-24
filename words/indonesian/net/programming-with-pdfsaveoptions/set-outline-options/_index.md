@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Opsi Kerangka dalam Dokumen PDF
 
 ## Perkenalan
@@ -109,14 +103,3 @@ Ya, Anda dapat menghapus garis luar menggunakan perangkat lunak penyuntingan PDF
 ### Pilihan penyimpanan PDF apa lagi yang dapat saya konfigurasikan dengan Aspose.Words?
 
 Aspose.Words menyediakan berbagai opsi seperti mengatur tingkat kepatuhan PDF, menyematkan font, dan menyesuaikan kualitas gambar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

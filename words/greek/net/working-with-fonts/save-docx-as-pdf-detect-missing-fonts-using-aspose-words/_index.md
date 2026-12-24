@@ -31,10 +31,6 @@ title: Αποθήκευση docx ως pdf & ανίχνευση ελλιπών γ
 url: /el/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως pdf & ανίχνευση ελλιπών γραμματοσειρών με Aspose.Words
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε docx ως pdf** αλλά να ανησυχείτε ότι το παραγόμενο PDF μπορεί σιωπηρά να αντικαταστήσει γραμματοσειρές που δεν έχετε; Δεν είστε μόνοι. Σε πολλά επιχειρησιακά pipelines, μια προειδοποίηση για ελλιπής γραμματοσειρά είναι η διαφορά μεταξύ ενός επαγγελματικού αναφοράς και ενός ακατάστατου κειμένου.  
@@ -207,8 +203,3 @@ namespace WordToPdfWithFontTracking
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας projects.
 
 - [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

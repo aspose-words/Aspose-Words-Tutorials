@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire Docx in Epub
 
 ## Introduzione
@@ -71,15 +65,3 @@ Visita il [Documentazione di Aspose.Words per .NET](https://reference.aspose.com
 
 ### Come posso ottenere supporto per i problemi relativi ad Aspose.Words?
 Per supporto, visita il [Forum di Aspose.Words](https://forum.aspose.com/c/words/8) dove potrai porre domande e interagire con la community.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

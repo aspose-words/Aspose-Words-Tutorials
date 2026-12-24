@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chia nhỏ tài liệu dễ dàng và hiệu quả
-
 
 Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách chia nhỏ tài liệu dễ dàng và hiệu quả bằng Aspose.Words for Java. Aspose.Words for Java là một thư viện xử lý văn bản và xử lý tài liệu mạnh mẽ cho phép các nhà phát triển làm việc với các tài liệu Word theo chương trình, cung cấp nhiều tính năng để thao tác và quản lý tài liệu một cách liền mạch.
 
@@ -140,15 +133,3 @@ Bạn có thể bắt đầu bằng cách khám phá [Tài liệu tham khảo AP
 ### Aspose.Words for Java có phù hợp để xử lý tài liệu cấp doanh nghiệp không?
 
 Chắc chắn rồi! Aspose.Words for Java được sử dụng rộng rãi trong các ứng dụng cấp doanh nghiệp cho nhiều tác vụ xử lý tài liệu khác nhau do tính mạnh mẽ và bộ tính năng mở rộng của nó.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

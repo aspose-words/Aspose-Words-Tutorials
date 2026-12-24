@@ -23,10 +23,6 @@ title: Crea una griglia PNG da documento Word – Guida passo‑passo
 url: /it/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una griglia PNG da documento Word – Tutorial completo C#
 
 Hai mai avuto bisogno di **create png grid** da un file Word multipagina e ti sei chiesto come farlo senza unire manualmente le immagini? Non sei l'unico. In molti scenari di reporting o archiviazione hai un .docx lungo e vuoi un'unica immagine che mostri più pagine contemporaneamente — pensa a un foglio di miniature o a un'anteprima rapida.  
@@ -193,8 +189,3 @@ Tutte queste si basano sugli stessi concetti fondamentali di **convert word to i
 Ora disponi di un metodo completo e pronto per la produzione per **create png grid** da qualsiasi documento Word multipagina. Caricando il documento, configurando `ImageSaveOptions` per un layout a griglia e salvando con una singola chiamata, hai coperto tutto, da **convert word to png** a **set image resolution** e **save docx as png**.  
 
 Provalo, modifica il conteggio delle colonne, gioca con i DPI e osserva quanto rapidamente puoi generare fogli di anteprima dall'aspetto professionale. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

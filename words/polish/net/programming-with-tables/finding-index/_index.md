@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Znajdowanie indeksu
 
 ## Wstęp
@@ -105,14 +99,3 @@ Aspose.Words może obsługiwać dużą liczbę tabel, ale wydajność może się
 
 ### Czy mogę modyfikować właściwości konkretnej komórki, korzystając z jej indeksu?
 Tak, po uzyskaniu indeksu komórki możesz łatwo modyfikować jej właściwości, takie jak tekst, formatowanie i inne.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

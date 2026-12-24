@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Változók lekérése
 
 ## Bevezetés
@@ -101,7 +95,6 @@ Most pedig vonjuk ki a változókat a dokumentumunkból.
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 Gondolj erre a lépésre úgy, mintha lapozgatnád a könyvet, és lejegyeznéd az összes fontos megjegyzést. Átnézzük a dokumentumot, kinyerjük a kulcs-érték párokat, és egy karakterláncban tároljuk őket későbbi megjelenítéshez.
 
 ## Következtetés
@@ -124,15 +117,3 @@ Igen, az Aspose.Words integrálható webes alkalmazásokba, asztali alkalmazáso
 
 ### Hol találok további példákat és dokumentációt?
 Nézd meg a [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/) további példákért és részletes útmutatókért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

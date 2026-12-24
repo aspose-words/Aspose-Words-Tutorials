@@ -55,10 +55,6 @@ title: تجميع الأشكال في Word باستخدام C# – دليل بر
 url: /ar/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجميع الأشكال في Word باستخدام C# – دليل برمجة كامل
 
 إذا كنت بحاجة إلى **تجميع الأشكال في Word** برمجيًا، يوضح لك هذا الدليل الطريقة بالضبط. بحلول نهاية الجملتين الأوليين ستعرف الكود المطلوب، السبب وراء كل خطوة، وكيفية **إضافة الأشكال إلى المجموعة** دون مفاجآت.
@@ -248,8 +244,3 @@ class Program
 
 - [إدراج أشكال في مستندات Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tecniche avanzate per unire e aggiungere documenti
-
 
 ## Introduzione
 
@@ -125,14 +118,3 @@ Certamente, puoi incapsulare la logica di unione in funzioni o classi per automa
 ### Dove posso trovare maggiori informazioni su Aspose.Words per Python?
 
 Per informazioni più dettagliate, documentazione ed esempi, visitare il [Riferimenti API di Aspose.Words per Python](https://reference.aspose.com/words/python-net/) pagina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 存取並驗證 Word 文件中的簽名
 
 ## 介紹
@@ -98,7 +92,6 @@ foreach (DigitalSignature signature in doc.DigitalSignatures)
 
 一切設定完成後，就可以執行程式碼並查看結果了。
 
-
 1. 按 F5 或按一下 Visual Studio 中的「開始」按鈕來執行您的程式。
 2. 如果您的文件經過數位簽名，您將在控制台中看到列印的簽名詳細資訊。
 
@@ -157,14 +150,3 @@ Aspose.Words for .NET 支援所有版本的 Microsoft Word 文檔，包括 DOC�
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更多文件？
 
 您可以找到有關 Aspose.Words for .NET 的詳細文檔 [這裡](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

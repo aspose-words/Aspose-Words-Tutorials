@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ขอบและแรเงาให้กับย่อหน้าใน Aspose.Words
 Aspose.Words สำหรับ .NET ช่วยให้นักพัฒนาสามารถสร้างเอกสาร Word ที่มีรูปแบบสมบูรณ์ด้วยโปรแกรม ตัวอย่างนี้แสดงวิธีการใช้เส้นขอบและการแรเงาให้กับย่อหน้าในเอกสาร Word โดยใช้ Aspose.Words คุณจะได้เรียนรู้วิธีตั้งค่าเส้นขอบแบบเส้นคู่และการแรเงาแบบทแยงมุมด้วยสีที่กำหนดเองเพื่อให้ดูสง่างามและเป็นมืออาชีพ โค้ด C# ที่ให้มาช่วยลดความซับซ้อนของกระบวนการใช้งาน ทำให้เป็นโซลูชันที่เหมาะสำหรับนักพัฒนาที่ต้องการปรับปรุงความสวยงามของเอกสารด้วยโปรแกรม  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 
 1. ดาวน์โหลด Aspose.Words สำหรับ .NET  
@@ -39,16 +27,6 @@ Aspose.Words สำหรับ .NET ช่วยให้นักพัฒน�
    using Aspose.Words.Drawing;
    ```  
 
-
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

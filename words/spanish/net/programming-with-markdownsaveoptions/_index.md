@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con Markdownsaveoptions
-
 
 Procesamiento de textos con MarkdownSaveOptions es un recurso detallado que te guía a través del procesamiento de textos con MarkdownSaveOptions usando la biblioteca Aspose.Words para .NET. Los tutoriales ofrecen explicaciones paso a paso, código fuente completo y ejemplos prácticos para comprender y usar MarkdownSaveOptions para exportar documentos de Word a formato Markdown. Aprenderás a personalizar las opciones de exportación, como la gestión de imágenes, la alineación del contenido de tablas, la conversión de estilos y más. Este recurso es esencial para los desarrolladores que buscan integrar la funcionalidad de exportación de Markdown en sus aplicaciones usando Aspose.Words para .NET.
 
@@ -36,11 +29,3 @@ Procesamiento de textos con MarkdownSaveOptions es un recurso detallado que te g
 
 ### [Determinar la extensión de archivo al convertir DOCX a Markdown – Guía completa](./determine-file-extension-while-converting-docx-to-markdown-c/) Aprenda a identificar y establecer la extensión correcta al convertir documentos DOCX a Markdown usando Aspose.Words para .NET.
 ### [Convertir Word a Markdown y extraer imágenes de DOCX (C#)](./convert-word-to-markdown-extract-images-from-docx-c/) Aprenda a convertir documentos Word a Markdown y extraer imágenes usando Aspose.Words para .NET en C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

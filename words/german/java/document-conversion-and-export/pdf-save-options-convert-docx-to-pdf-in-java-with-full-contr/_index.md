@@ -23,10 +23,6 @@ title: PDF‑Speicheroptionen – DOCX in PDF in Java mit voller Kontrolle konve
 url: /de/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – DOCX nach PDF in Java konvertieren
 
 Haben Sie jemals **pdf save options** benötigt, wenn Sie eine Word‑Datei in ein PDF konvertieren? Vielleicht haben Sie einen schnellen Export ausprobiert und bemerkt, dass Formularfelder verschwunden sind oder Transparenz verschwunden ist. Das ist frustrierend, besonders wenn Sie ein kundenfertiges Dokument liefern.  
@@ -195,8 +191,3 @@ Fühlen Sie sich frei zu experimentieren – tauschen Sie `setPreserveGraphicsSt
 ---
 
 *Viel Spaß beim Coden! Wenn Ihnen diese Anleitung geholfen hat, geben Sie dem Repository einen Stern, teilen Sie es mit einem Teamkollegen oder hinterlassen Sie unten einen Kommentar.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

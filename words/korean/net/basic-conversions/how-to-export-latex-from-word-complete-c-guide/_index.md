@@ -23,10 +23,6 @@ title: Word에서 LaTeX 내보내는 방법 – 완전한 C# 가이드
 url: /ko/net/basic-conversions/how-to-export-latex-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 LaTeX 내보내기 – 완전 C# 가이드
 
 Microsoft Word 파일에서 각 수식을 수동으로 복사하지 않고 **LaTeX 내보내기** 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 수식이 많은 문서를 LaTeX 친화적인 워크플로우로 옮겨야 합니다—예를 들어 연구 논문, 과제 풀이, 혹은 자동 보고서 파이프라인 등.
@@ -204,8 +200,3 @@ foreach (string filePath in Directory.GetFiles(sourceFolder, "*.docx"))
 * 이 접근 방식을 Markdown 생성기와 결합해 완전한 문서 사이트를 제작하세요.
 
 직접 프로젝트에 적용해 보세요—예를 들어 현재 Word에만 있던 논문을 LaTeX으로 옮겨 수작업 없이 모든 수식을 유지할 수 있습니다. 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

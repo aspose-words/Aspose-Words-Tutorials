@@ -34,10 +34,6 @@ title: Hoe een grafiek opmaken in een Word‑document met Python
 url: /nl/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een grafiek opmaken in een Word‑document met Python
 
 Als je **een grafiek wilt opmaken** in een Word‑bestand, laat deze tutorial je de exacte stappen zien. Na de eerste twee zinnen weet je hoe je een Word‑document laadt met Python, een grafiek ophaalt en een vooraf gedefinieerde grafiekstijl toepast. Deze oplossing werkt met de Aspose.Words for Python‑bibliotheek en vereist geen handmatige bewerking van het document.
@@ -212,8 +208,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

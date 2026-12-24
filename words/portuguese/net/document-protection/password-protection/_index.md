@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteção por senha em documento do Word
 
 ## Introdução
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 Por fim, vamos salvar nosso documento protegido em um diretório especificado.
 
-
 Use o `Save` Método para salvar seu documento. Informe o caminho onde deseja salvar o documento, juntamente com o nome do arquivo.
 
 ```csharp
@@ -119,15 +112,3 @@ Com certeza! Você pode carregar um documento existente usando o `Document` clas
 ### Onde posso encontrar mais documentação sobre o Aspose.Words?
 
 Você pode encontrar mais documentação em [Página de documentação do Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

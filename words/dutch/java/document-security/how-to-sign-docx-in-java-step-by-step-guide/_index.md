@@ -51,10 +51,6 @@ title: Hoe een docx te ondertekenen in Java – stapsgewijze handleiding
 url: /nl/java/document-security/how-to-sign-docx-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe docx te ondertekenen in Java – stapsgewijze handleiding
 
 Als je **hoe docx te ondertekenen** bestanden vanuit een Java‑applicatie nodig hebt, leidt deze gids je door het volledige proces. Je leert hoe je Word‑documenten programmatically kunt ondertekenen met een PFX‑certificaat en het XAdES EPES‑handtekeningniveau.
@@ -214,8 +210,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
 - [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: แปลง DOCX เป็น PDF ด้วย C# – คู่มือ
 url: /th/net/basic-conversions/convert-docx-to-pdf-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง DOCX เป็น PDF C# – คู่มือขั้นตอนเต็ม
 
 เคยสงสัยไหมว่า **convert docx to pdf c#** อย่างไรโดยไม่ต้องเปิด Microsoft Word? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากต้องการแปลงไฟล์ Word เป็น PDF บนเซิร์ฟเวอร์, ในงานเบื้องหลัง, หรือใน pipeline ของ CI, และพวกเขาไม่ต้องการภาระของการติดตั้ง Office ที่มี UI
@@ -300,8 +296,3 @@ A: มี ใช้ `Converter.Convert(Stream source, Stream destination, PdfSav
 
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

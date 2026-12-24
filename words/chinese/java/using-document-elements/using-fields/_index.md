@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用字段
-
 
 在本分步教程中，我们将指导您如何使用 Aspose.Words for Java 中的字段轻松操作文档。Aspose.Words for Java 是一个功能强大的 API，允许您以编程方式处理 Word 文档，并完全控制其内容和格式。
 
@@ -386,16 +379,3 @@ HandleMergeField类的源代码
 Aspose.Words for Java 是一款商业产品，但您可以通过免费试用版探索其功能 [这里](https://releases。aspose.com/).
 
 立即开始使用 Aspose.Words for Java，以前所未有的方式控制您的 Word 文档！
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

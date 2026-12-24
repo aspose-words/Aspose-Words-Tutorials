@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přesunout do buňky tabulky v dokumentu Word
 
 ## Zavedení
@@ -103,16 +97,3 @@ Ano, `DocumentBuilder` umožňuje vkládat obrázky, tabulky a další prvky na 
 
 ### Jak uložím upravený dokument?
 Použijte `Save` metoda `Document` třída pro uložení změn. Například: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

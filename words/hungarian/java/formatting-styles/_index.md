@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázási és stílusok oktatóanyagok Aspose.Words Java-hoz
 
 Fedezz fel átfogó, lépésről lépésre haladó útmutatókat a formázási és stíluskezelési műveletekhez az Aspose.Words for Java használatával. Ezek az oktatóanyagok teljes kódpéldákat és részletes magyarázatokat tartalmaznak.
@@ -64,13 +58,3 @@ Tanuld meg, hogyan állíthatod be a bekezdés sortávolságát Word dokumentumo
 - [Aspose.Words Fórum](https://forum.aspose.com/c/words)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

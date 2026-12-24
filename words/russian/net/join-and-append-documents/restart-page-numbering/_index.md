@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Начать нумерацию страниц заново
 
 ## Введение
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 Этот фрагмент кода импортирует `Aspose.Words` Пространство имен, которое обеспечивает доступ к основным классам обработки документов. Кроме того, мы импортируем `Aspose.Words.Settings` пространство имен, предлагающее возможности настройки поведения документа.
-
 
 Теперь давайте рассмотрим практические шаги по возобновлению нумерации страниц в ваших документах:
 
@@ -118,14 +111,3 @@ dstDoc.Save(dataDir + "final_document.docx");
 ### Где я могу найти дополнительные ресурсы или помощь?
 
 Aspose предоставляет комплексный портал документации [Ссылка на документацию](https://reference.aspose.com/words/net/) который глубже погружается в функциональность нумерации страниц и другие возможности Aspose.Words. Кроме того, их активный форум [Ссылка на поддержку](https://forum.aspose.com/c/words/8) отличная платформа для общения с сообществом разработчиков и поиска помощи в решении конкретных проблем.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

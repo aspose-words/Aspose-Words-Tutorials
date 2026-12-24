@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الجدول والخلايا باستخدام حدود مختلفة
 
 ## مقدمة
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 أضف تظليلًا إلى الخلايا لجعلها مميزة بصريًا. في هذا المثال، سنضبط لون خلفية الخلية الأولى إلى الأحمر.
 
-
 ```csharp
 // تعيين تظليل الخلية لهذه الخلية.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## الخطوة 6: مسح تنسيق الخلايا
 
 قم بمسح تنسيق الخلية من العمليات السابقة للتأكد من أن الخلايا التالية لا ترث نفس الأنماط.
-
 
 ```csharp
 // مسح تنسيق الخلية من العمليات السابقة.
@@ -153,14 +145,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.FormatTableAndCellWithDi
 
 ### كيف أقوم بدمج الخلايا في جدول؟
 يمكنك دمج الخلايا باستخدام `CellFormat.HorizontalMerge` و `CellFormat.VerticalMerge` ملكيات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

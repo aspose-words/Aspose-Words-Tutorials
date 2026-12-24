@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Watermerken maken en opmaken voor een esthetische documentweergave
-
 
 Watermerken vormen een subtiel maar krachtig element in documenten en voegen een vleugje professionaliteit en esthetiek toe. Met Aspose.Words voor Python kunt u eenvoudig watermerken maken en opmaken om de visuele aantrekkingskracht van uw documenten te vergroten. Deze tutorial begeleidt u stapsgewijs door het toevoegen van watermerken aan uw documenten met behulp van de Aspose.Words voor Python API.
 
@@ -154,14 +147,3 @@ Watermerken kunnen niet volledig worden beschermd, maar u kunt ze wel beter best
 Ja, Aspose.Words voor Python is compatibel met zowel Windows- als Linux-omgevingen.
 
 Voor meer informatie en uitgebreide API-referenties kunt u de Aspose.Words-documentatie bezoeken: [Aspose.Words voor Python API-referenties](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

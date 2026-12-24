@@ -58,23 +58,11 @@ og_description: Step‑by‑step code to add live page numbers to a Word footer 
 og_image_alt: Guide showing how to add automatic page numbers to a Word document footer using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Page Numbers to the Footer of a Word Document Using Aspose.Words
 This tutorial shows how to use Aspose.Words Document and DocumentBuilder to insert automatically updating page numbers into the primary footer of a Word document. By adding page numbers programmatically, you ensure consistent pagination across the entire file without manual editing. The example code is ready to run in a .NET environment.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -113,12 +101,3 @@ A: `InsertField` takes the field code and an optional field result; passing `nul
 
 **Q: Can I place the same "Page X of Y" fields in the header instead of the footer?**  
 A: Yes—replace `HeaderFooterType.FooterPrimary` with `HeaderFooterType.HeaderPrimary` (or another header type) before inserting the fields.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartományok törlése szövegből a Word dokumentumban
 
 ## Bevezetés
@@ -110,14 +104,3 @@ Ha a szöveg törlése után nem mentette a dokumentumot, akkor újratöltheti a
 ### Törölhetek szöveget egyszerre több szakaszból?
 
 Igen, több szakaszon keresztül is végigmehetsz, és használhatod a `Range.Delete` módszer szöveg törlésére az egyes szakaszokból.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opções de espaços de manipulação
 
 ## Introdução
@@ -120,14 +114,3 @@ O Aspose.Words foca principalmente em espaços à esquerda e à direita. Para um
 
 ### Onde posso encontrar mais informações sobre o Aspose.Words para .NET?  
 Você pode visitar o [Documentação do Aspose.Words](https://reference.aspose.com/words/net/) para obter informações e recursos mais detalhados.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

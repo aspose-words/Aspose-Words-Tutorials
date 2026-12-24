@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med tabeller
 
 Aspose.Words för .NET-handledningar om ordbehandling med tabeller guidar dig genom de olika funktionerna och teknikerna för att manipulera tabeller i dina Word-dokument. Du lär dig hur du skapar, ändrar och formaterar tabeller, samt hur du lägger till celler, rader och kolumner dynamiskt. Dessa handledningar ger dig detaljerade steg-för-steg-instruktioner, tydliga kodexempel och förklaringar som hjälper dig att bemästra tabellmanipulation i Aspose.Words för .NET.
@@ -48,13 +42,3 @@ Genom att följa dessa handledningar kommer du att kunna utnyttja tabellhanterin
 | [Flytande tabellposition](./floating-table-position/) | Lär dig hur du styr den flytande positionen för tabeller i Word-dokument med hjälp av Aspose.Words för .NET med vår detaljerade steg-för-steg-guide. |
 | [Ställ in relativ horisontell eller vertikal position](./set-relative-horizontal-or-vertical-position/) Lär dig hur du anger relativa horisontella och vertikala positioner för tabeller i Word-dokument med Aspose.Words för .NET med den här steg-för-steg-guiden. |
 | [Dölj rad i tabell med C# – En enkel guide för att ta bort tabellrader](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | Lär dig hur du döljer eller tar bort rader i en Word‑tabell med Aspose.Words för .NET och C# i denna enkla guide. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

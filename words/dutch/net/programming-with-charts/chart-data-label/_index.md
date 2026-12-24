@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas het gegevenslabel van de grafiek aan
 
 ## Invoering
@@ -141,15 +135,3 @@ Ja, Aspose.Words voor .NET is compatibel met .NET Core, .NET Standard en .NET Fr
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Words voor .NET?
 U kunt de [ondersteuningsforum](https://forum.aspose.com/c/words/8) voor hulp en ondersteuning van de Aspose-community en experts.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

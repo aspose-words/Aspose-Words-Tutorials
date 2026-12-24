@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วย Webextension
 
 บทช่วยสอน Aspose.Words สำหรับ .NET เกี่ยวกับการประมวลผลคำด้วยส่วนขยายเว็บจะแนะนำคุณเกี่ยวกับฟีเจอร์ขั้นสูงของการประมวลผลคำด้วยส่วนขยายเว็บในเอกสาร Word ของคุณ บทช่วยสอนจะอธิบายรายละเอียดเกี่ยวกับวิธีใช้ Aspose.Words API เพื่อสร้าง แก้ไข และลบส่วนขยายเว็บ รวมถึงโต้ตอบกับโค้ด JavaScript ที่ฝังอยู่ในเอกสาร Word
@@ -25,14 +19,3 @@
 | ชื่อเรื่อง | คำอธิบาย |
 -
 - [การใช้บานหน้าต่างงานส่วนขยายเว็บ](./using-web-extension-task-panes/) | เรียนรู้วิธีการเพิ่มและกำหนดค่าบานหน้าต่างงานส่วนขยายเว็บในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ในบทช่วยสอนทีละขั้นตอนโดยละเอียดนี้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

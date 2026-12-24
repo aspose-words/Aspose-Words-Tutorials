@@ -25,10 +25,6 @@ title: DOCX'ten Erişilebilir PDF Oluşturma – Tam Aspose Rehberi
 url: /tr/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten Erişilebilir PDF Oluşturma – Tam Aspose Rehberi
 
 Word belgesinden **erişilebilir PDF** oluşturmanız gerektiğinde ama hangi ayarları değiştirmeniz gerektiğinden emin olmadığınız oldu mu? Tek başınıza değilsiniz. Erişilebilirlik sadece bir moda sözcük değil; birçok sektör için yasal ve etik bir gerekliliktir. İyi haber? Aspose.Words ile bir `.docx` dosyasını sadece birkaç C# satırıyla PDF/UA‑2 uyumlu bir dosyaya dönüştürebilirsiniz.
@@ -204,8 +200,3 @@ Bunu üretime almaya hazır mısınız? Giriş yolunu kullanıcı‑yüklediği 
 Kenar durumlarıyla ilgili sorularınız mı var ya da belirli bir belgeyi debug etmekte yardıma mı ihtiyacınız var? Aşağıya bir yorum bırakın, iyi kodlamalar!
 
 ![Adobe Acrobat'ta PDF/UA‑2 etiket ağacını gösteren erişilebilir PDF örneği](accessible-pdf-example.png){: .align-center alt="Adobe Acrobat'ta PDF/UA‑2 etiket ağacını gösteren erişilebilir PDF örneği"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Hoe een markdown‑document te laden in Java met aangepaste importopties
 url: /nl/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een markdown‑document te laden in Java met aangepaste importopties
 
 Als je een **markdown‑document wilt laden** terwijl je specifieke opmaak behoudt, laat deze gids je een beknopte, productie‑klare oplossing zien. Door een `LoadOptions`‑instantie te configureren kun je bepalen hoe onderstrepingsopmaak en andere functies uit het bronbestand worden geïmporteerd.
@@ -200,17 +196,10 @@ Vanaf hier kun je extra vlaggen verkennen, zoals `setImportTables`, het geladen 
 * Verken de volledige lijst met `LoadOptions`‑eigenschappen om markdown‑parsing fijn af te stemmen.  
 * Integreer foutafhandeling en logging voor productie‑klare toepassingen.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Load markdown underline in Java – complete programming guide](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

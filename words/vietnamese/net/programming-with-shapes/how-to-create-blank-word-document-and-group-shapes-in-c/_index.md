@@ -35,10 +35,6 @@ title: Cách tạo tài liệu Word trống và nhóm các hình dạng trong C#
 url: /vi/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word trống và nhóm các hình dạng trong C#
 
 Nếu bạn cần **tạo tài liệu Word trống** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy cách **thêm hình chữ nhật**, **chèn hình ảnh**, và **nhóm nhiều hình dạng** để chúng hoạt động như một đối tượng duy nhất khi bạn **thêm hình ảnh vào Word** sau này.
@@ -228,8 +224,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

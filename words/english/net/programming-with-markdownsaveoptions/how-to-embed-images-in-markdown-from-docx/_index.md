@@ -22,10 +22,6 @@ title: How to embed images in Markdown from DOCX
 url: /net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed images in Markdown from DOCX
 
 Ever wondered **how to embed images** while turning a Word file into a clean Markdown document? You’re not the only one—developers constantly hit the wall when images get lost or look fuzzy after conversion. The good news? With a few lines of C# you can keep every picture crisp, export math as LaTeX, and end up with a ready‑to‑publish `.md` file.
@@ -226,8 +222,3 @@ If you’re ready to go further, consider:
 Give it a try, tweak the options, and let your Markdown docs look as polished as the original Word files. Got questions or a quirky edge case? Drop a comment—happy coding!  
 
 ![how to embed images example](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit vnořená pole
 
 ## Zavedení
@@ -124,14 +118,3 @@ Ano, Aspose.Words podporuje všechny jazyky .NET, včetně VB.NET a F#.
 
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 Podrobnou dokumentaci naleznete [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

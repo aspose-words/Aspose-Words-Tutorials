@@ -24,10 +24,6 @@ title: Comment gérer les polices dans Java avec Aspose.Words – Guide complet
 url: /fr/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment gérer les polices en Java – Guide complet
 
 Vous êtes-vous déjà demandé **comment gérer les polices** lorsqu’un document Word fait référence à une police qui n’est pas installée sur votre serveur ? C’est un scénario qui bloque de nombreux développeurs, surtout lorsque vous automatisez la génération ou la conversion de documents avec Aspose.Words. Bonne nouvelle : vous pouvez intercepter chaque événement de substitution de police et y réagir—sans aucune supposition.
@@ -231,8 +227,3 @@ En suivant ces étapes, vous obtenez une visibilité totale sur les polices manq
 Prêt pour le prochain défi ? Essayez de faire logger *tous* les avertissements, expérimentez avec `FontSettings` pour des règles de substitution personnalisées, ou intégrez cette logique dans un micro‑service Spring‑Boot qui traite les documents à la volée.
 
 Bon codage, et que vos documents s’affichent toujours avec la bonne police !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

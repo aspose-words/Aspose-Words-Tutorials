@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes en un documento PDF
 
 ## Introducción
@@ -102,14 +96,3 @@ Aspose.Words para .NET ofrece una prueba gratuita, pero para obtener todas las f
 
 ### ¿Puedo incrustar fuentes en otros formatos de documentos usando Aspose.Words para .NET?
 Sí, Aspose.Words para .NET admite varios formatos de documentos y puedes incrustar fuentes en muchos de ellos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

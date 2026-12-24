@@ -35,10 +35,6 @@ title: Comment convertir un docx en txt en Python avec Aspose.Words
 url: /fr/python/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir docx en txt en Python avec Aspose.Words
 
 Si vous avez besoin de **convertir docx en txt** rapidement, ce guide vous montre une solution complète en Python. Vous apprendrez comment **load word document python**, configurer l’encodage UTF‑8, et **export word document txt** avec seulement quelques lignes de code.
@@ -185,8 +181,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Convertir docx en txt – Guide complet pour enregistrer Word en texte brut](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Tutoriel Word vers PDF : Convertir DOCX en PDF avec Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: สร้างเอกสาร Word หลายไฟล์ด้ว�
 url: /th/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word หลายไฟล์ด้วย Aspose.Words
 
 หากคุณต้องการ **สร้างเอกสาร Word หลายไฟล์** ใน C# Aspose.Words มี API ที่กระชับซึ่งลบความซับซ้อนของการจัดการไฟล์ออก ไม่ว่าคุณจะกำลังสร้างระบบออกใบแจ้งหนี้หรือจำเป็นต้องผลิตชุดจดหมายส่วนบุคคล คู่มือฉบับนี้จะแสดงวิธี **สร้างใบแจ้งหนี้จากเทมเพลต** และ **สร้างไฟล์ Word เป็นชุด** เพียงไม่กี่บรรทัดของโค้ด
@@ -245,8 +241,3 @@ Parallel.ForEach(mergedDocument.Split(), (singleInvoice, state, index) =>
 - [เพิ่มและต่อท้ายเนื้อหาในเอกสาร Word ด้วย Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [รวมไฟล์ Word หลายไฟล์ด้วย Aspose.Words สำหรับ Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [ใช้การจัดรูปแบบแถวในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendern von Dokumentseiten als Bilder
-
 
 ## Einführung in Aspose.Words für Java
 
@@ -101,14 +94,3 @@ Ja, Aspose.Words eignet sich gut für die Stapelverarbeitung von Dokumenten. Mit
 ### Wo finde ich weitere Dokumentation und Beispiele?
 
 Eine umfassende Dokumentation und Beispiele finden Sie in der Aspose.Words für Java API-Referenz unter [Hier](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een Word-document met kop- en voettekst met Aspose.Words
 
 Dit voorbeeld laat zien hoe u Aspose.Words voor .NET gebruikt om een Word-document met een primaire kop- en voettekst te maken. De handleiding begeleidt u bij het initialiseren van een nieuw document, het navigeren naar de kop- en voettekstsecties, het toevoegen van aangepaste tekst en het opslaan van het document in DOCX-formaat. Dankzij de krachtige DocumentBuilder-klasse maakt Aspose.Words het bewerken van Word-documenten naadloos en efficiënt. Of u nu merkelementen of paginanummers toevoegt, dit voorbeeld biedt de basis voor het programmatisch aanpassen van Word-documenten.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/create-header-footer" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 1. Download Aspose.Words voor .NET: Download de nieuwste versie van de [Aspose releases pagina](https://releases.aspose.com/words/net/).  
 2. Aspose.Words installeren:  
@@ -40,12 +28,3 @@ Dit voorbeeld laat zien hoe u Aspose.Words voor .NET gebruikt om een Word-docume
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

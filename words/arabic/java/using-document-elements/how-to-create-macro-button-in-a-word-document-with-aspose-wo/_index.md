@@ -57,10 +57,6 @@ title: كيفية إنشاء زر ماكرو في مستند Word باستخدا
 url: /ar/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء زر ماكرو في مستند Word باستخدام Aspose.Words للغة Java
 
 إذا كنت بحاجة إلى **إنشاء زر ماكرو** في ملف Word، فإن هذا الدليل يوضح لك الخطوات الدقيقة المطلوبة. ستتعلم كيفية **إدراج زر أمر**، **تعيين نص الزر**، و**ربط الماكرو بالزر** بحيث يصبح المستند تفاعليًا بالكامل.
@@ -248,8 +244,3 @@ public class MacroButtonDemo {
 - [How to insert command button in a Word document using Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

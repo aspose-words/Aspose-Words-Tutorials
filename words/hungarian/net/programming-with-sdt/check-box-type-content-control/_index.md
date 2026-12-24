@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelölőnégyzet típusú tartalomvezérlő
 
 ## Bevezetés
@@ -108,15 +102,3 @@ Igen, letölthetsz egy ingyenes próbaverziót innen: [Aspose weboldal](https://
 
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 Meglátogathatod a [Aspose Támogatási Fórum](https://forum.aspose.com/c/words/8) segítségért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Chuyển đổi docx sang markdown – Hướng dẫn Python toàn diện
 url: /vi/python/document-conversion/convert-docx-to-markdown-complete-python-guide-with-image-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang markdown – Hướng dẫn Python đầy đủ với việc trích xuất hình ảnh
 
 Bạn đã bao giờ tự hỏi làm thế nào để **convert docx to markdown** mà không mất các hình ảnh được nhúng trong tệp Word của mình? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi quá trình chuyển đổi bỏ qua hình ảnh, khiến markdown có các liên kết bị hỏng hoặc tệ hơn, không có hình ảnh nào cả.  
@@ -236,8 +232,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách lưu Markdown từ Word – Hướng dẫn Python đầy đủ](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Chuyển đổi tệp Docx sang Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,12 +11,6 @@ url: /vi/java/document-manipulation/splitting-documents-into-html-pages/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang HTML và Tách tài liệu thành các trang HTML với Aspose.Words cho Java
 
 ## Giới thiệu về việc Tách tài liệu thành các trang HTML trong Aspose.Words cho Java
@@ -191,11 +185,3 @@ Trong hướng dẫn toàn diện này, chúng tôi đã trình bày cách **chu
 **Cập nhật lần cuối:** 2026-01-06  
 **Được kiểm tra với:** Aspose.Words cho Java 24.12 (mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

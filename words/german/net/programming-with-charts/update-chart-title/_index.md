@@ -71,23 +71,11 @@ og_description: Erfahren Sie, wie Sie einen benutzerdefinierten Diagrammtitel fe
 og_image_alt: Anleitung, die Code zeigt, der den Diagrammtitel aktualisiert und die Legende in einem Word‑Dokument mit Aspose.Words für .NET umschaltet
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammtitel aktualisieren und Legenden‑Sichtbarkeit in Word mit Aspose.Words für .NET umschalten
 Dieses Tutorial zeigt, wie man ein Diagramm in einem Word‑Dokument programmgesteuert mit Aspose.Words für .NET ändert. Sie lernen, ein column chart einzufügen, dessen Titel durch vom Benutzer bereitgestellten Text zu ersetzen und die Sichtbarkeit sowie das Overlay der Legende basierend auf den Benutzereinstellungen zu steuern. Diese Schritte ermöglichen es Ihnen, die Diagramm‑Darstellung dynamisch anzupassen, ohne manuell zu editieren.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: Ja – `InsertChart` gibt ein `Shape` zurück, das ein Diagramm enthalten sol
 
 **Q: Kann ich die Legende an einer anderen Stelle als rechts platzieren?**  
 A: Auf jeden Fall; weisen Sie `chartLegend.Position` einen beliebigen Wert aus dem `LegendPosition`‑Enum zu (z. B. `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`), um die Legende nach Bedarf neu zu positionieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

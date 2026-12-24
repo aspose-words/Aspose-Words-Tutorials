@@ -22,10 +22,6 @@ title: วิธีส่งออก LaTeX จาก Word – แปลง Word
 url: /th/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก LaTeX จาก Word – แปลง Word เป็น TXT
 
 เคยสงสัย **วิธีส่งออก LaTeX จาก Word** โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียวที่เป็นเช่นนั้น นักพัฒนาหลายคนต้องดึงสมการออกจากไฟล์ `.docx` แล้วใส่เข้าไปใน pipeline ของ LaTeX และวิธีที่ง่ายที่สุดคือ **แปลง Word เป็น TXT** พร้อมบอกไลบรารีให้ส่งออก LaTeX สำหรับวัตถุ OfficeMath
@@ -207,8 +203,3 @@ A: ใช้ `HtmlSaveOptions` แล้วตั้ง `OfficeMathExportMode = 
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองต่อเชื่อมยูทิลิตี้นี้กับตัวสร้าง PDF, หรือประมวลผลโฟลเดอร์ของเอกสารวิชาการทั้งหมดเป็นชุด คุณยังสามารถทดลองค่า `OfficeMathExportMode` อื่น ๆ (`MathML`, `Image`) เพื่อดูรูปแบบที่เหมาะกับ pipeline ของคุณที่สุด
 
 หากคุณพบว่าบทแนะนำนี้มีประโยชน์ อย่าลืมให้ดาวน์โหลดบน GitHub, แชร์กับทีมงาน, หรือแสดงความคิดเห็นด้านล่างพร้อมเคล็ดลับของคุณเอง โค้ดดิ้งให้สนุกและขอให้สมการของคุณคอมไพล์สำเร็จตั้งแต่ครั้งแรก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

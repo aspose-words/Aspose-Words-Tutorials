@@ -34,10 +34,6 @@ title: 그룹화된 도형이 있는 빈 Word 문서 만들기
 url: /ko/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그룹화된 도형을 사용하여 빈 Word 문서 만들기
 
 맞춤 그래픽이 포함된 **빈 Word 문서**를 만들어야 한다면, 이 가이드가 정확히 어떻게 하는지 보여줍니다. Aspose.Words for .NET을 사용하여 **사각형 도형 삽입**, **여러 도형 그룹화**, 그리고 **그룹에 도형 추가**하는 방법을 배울 수 있습니다.
@@ -215,8 +211,3 @@ namespace GroupShapeDemo
 
 - [Aspose.Words for .NET을 사용하여 Word 문서에 도형 삽입](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words for .NET을 사용하여 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

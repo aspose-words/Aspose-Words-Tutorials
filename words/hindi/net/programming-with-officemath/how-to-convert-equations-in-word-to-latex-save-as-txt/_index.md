@@ -25,10 +25,6 @@ title: वर्ड में समीकरणों को लैटेक्
 url: /hi/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में समीकरणों को LaTeX में कैसे बदलें – TXT के रूप में सहेजें
 
 Word दस्तावेज़ से समीकरणों को LaTeX मार्कअप में बदलना वैज्ञानिक पेपर, ई‑लर्निंग सामग्री, या किसी भी वर्कफ़्लो के लिए एक सामान्य आवश्यकता है जो Microsoft Office और LaTeX को जोड़ता है। क्या आप कभी जटिल Office Math ब्लॉक को कॉपी करने पर गड़बड़ प्रतीकों से जूझते रहे हैं? आप अकेले नहीं हैं।  
@@ -202,8 +198,3 @@ class EquationConverter
 अब आप **गणित निर्यात** को अन्य फ़ॉर्मेट (HTML, Markdown) में खोज सकते हैं या बड़े वैज्ञानिक पेपर कॉर्पोरा के लिए **docx को txt के रूप में सहेजें** को स्वचालित कर सकते हैं। वही पैटर्न—लोड, कॉन्फ़िगर, सहेजें—सभी जगह लागू होता है, इसलिए प्रयोग करने में संकोच न करें।  
 
 क्या आपके पास और परिदृश्य हैं जिनमें आप रुचि रखते हैं? टिप्पणी छोड़ें या GitHub पर मुझे ping करें। खुशहाल रूपांतरण!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

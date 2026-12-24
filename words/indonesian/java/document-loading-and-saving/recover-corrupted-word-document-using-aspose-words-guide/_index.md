@@ -22,10 +22,6 @@ title: Pulihkan Dokumen Word yang Rusak Menggunakan Aspose.Words – Panduan
 url: /id/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan Dokumen Word yang Rusak – Tutorial Java Lengkap
 
 Pernahkah Anda perlu **memulihkan dokumen Word yang rusak** dan bertanya-tanya apakah ada cara yang dapat diandalkan untuk membuka file .docx yang rusak tanpa kehilangan semuanya? Anda tidak sendirian. Dalam banyak proyek dunia nyata, seorang pengguna mungkin mengunggah file yang rusak selama transfer, atau proses otomatis dapat menghasilkan dokumen yang hanya sebagian tertulis. Kabar baiknya? Aspose.Words menyediakan mode pemulihan bawaan yang dapat **membuka file docx yang rusak** dan mempertahankan sebanyak mungkin konten.
@@ -189,8 +185,3 @@ Dari sini Anda dapat:
 - Memperluas logika untuk memproses batch banyak file rusak dalam sebuah direktori.
 
 Eksperimen dengan nilai `RecoveryMode` yang berbeda, catat diagnostik secara detail, dan Anda akan menemukan bahwa bahkan file Word yang paling berantakan sekalipun sering dapat diselamatkan. Selamat coding, semoga dokumen Anda tetap tidak rusak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

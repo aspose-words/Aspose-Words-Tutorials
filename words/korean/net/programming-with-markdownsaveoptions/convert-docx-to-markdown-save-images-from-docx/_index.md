@@ -48,10 +48,6 @@ title: docx를 markdown으로 변환하고 docx에서 이미지 저장
 url: /ko/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-save-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 변환하고 docx에서 이미지 저장하기
 
 Word 파일에 삽입된 그림을 잃지 않고 **convert docx to markdown** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—개발자들은 종종 보고서의 깔끔한 Markdown 버전이 필요하면서도 모든 다이어그램, 로고, 스크린샷을 그대로 유지하고 싶어합니다.
@@ -214,8 +210,3 @@ Happy coding, and may your documentation always stay both beautiful **and** mach
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [Word 이미지 저장 – Aspose로 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

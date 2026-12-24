@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera antalet dataetiketter i ett diagram
 
 ## Introduktion
@@ -140,15 +134,3 @@ Ja, du kan länka dataetiketter till källceller, vilket gör att talformatet ka
 
 ### Var kan jag hitta mer detaljerad dokumentation för Aspose.Words för .NET?
 Du kan hitta omfattande dokumentation [här](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

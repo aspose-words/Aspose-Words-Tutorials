@@ -55,10 +55,6 @@ title: Markdown konvertálása DOCX formátumba az Aspose.Words segítségével 
 url: /hu/net/basic-conversions/convert-markdown-to-docx-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown konvertálása DOCX‑be Aspose.Words‑szal – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **konvertálj markdown‑t docx‑be** anélkül, hogy harmadik fél konverterekkel vagy parancssori eszközökkel vesződnél? Nem vagy egyedül. Sok projektben szükség van arra, hogy a könnyű markdown jegyzeteket kifinomult Word dokumentumokká alakítsuk – gondolj szerződésekre, jelentésekre vagy akár e‑könyvekre.
@@ -244,8 +240,3 @@ Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a könyvtár végez
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén felfedezhess és alternatív megvalósítási módokat próbálhass ki.
 
 - [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

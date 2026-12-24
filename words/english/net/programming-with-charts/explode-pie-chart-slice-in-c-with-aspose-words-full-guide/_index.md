@@ -65,10 +65,6 @@ title: Explode Pie Chart Slice in C# with Aspose.Words – Full Guide
 url: /net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Explode Pie Chart Slice in C# with Aspose.Words – Full Guide
 
 Ever wondered how to **explode pie chart slice** in a Word document using C#? You're not the only one. Whether you're prepping a sales deck or visualizing survey results, an exploded slice can draw eyes exactly where you want them. In this tutorial we’ll walk through the whole process—loading a document, pulling the chart, exploding the first slice, tweaking a doughnut hole, and even changing chart data points.
@@ -257,17 +253,10 @@ Feel free to experiment: try exploding a different slice, tweak the hole size to
 
 Got more questions about chart manipulation, or want to dive deeper into other chart types? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

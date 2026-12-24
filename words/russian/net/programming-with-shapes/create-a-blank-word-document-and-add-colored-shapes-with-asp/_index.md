@@ -35,10 +35,6 @@ title: Создайте пустой документ Word и добавьте �
 url: /ru/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать пустой документ Word и добавить цветные фигуры с помощью Aspose.Words
 
 Если вам нужно **создать пустой документ Word** программно, это руководство покажет, как сделать это с помощью Aspose.Words. Вы узнаете, как **установить размер фигуры**, **установить позицию фигуры**, **установить цвет фигуры**, и наконец **сохранить файл docx** не выходя из вашей IDE.
@@ -250,8 +246,3 @@ class Program
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Создать групповую фигуру в документе Word с помощью Aspose.Words для .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

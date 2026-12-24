@@ -34,10 +34,6 @@ title: Python kullanarak bir Word belgesindeki grafiği nasıl biçimlendirilir
 url: /tr/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python kullanarak Word belgesinde grafik nasıl biçimlendirilir
 
 Bir Word dosyasında **grafiği nasıl biçimlendireceğinizi** öğrenmeniz gerekiyorsa, bu öğretici size tam adımları gösterir. İlk iki cümlenin sonunda Python ile bir Word belgesi nasıl yükleneceğini, bir grafiğin nasıl alınacağını ve önceden tanımlı bir grafik stilinin nasıl uygulanacağını öğreneceksiniz. Bu çözüm Aspose.Words for Python kütüphanesiyle çalışır ve belgeyi manuel olarak düzenlemenizi gerektirmez.
@@ -212,8 +208,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Word Belgesine Sütun Grafiği Ekle](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Word Belgesine Basit Sütun Grafiği Ekle](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Word Belgesine Alan Grafiği Ekle](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

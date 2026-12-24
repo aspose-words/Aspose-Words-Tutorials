@@ -67,10 +67,6 @@ title: Inserir palavra de gráfico de pizza em Java – guia completo
 url: /pt/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir gráfico de pizza em Word – guia completo
 
 Se você precisa **inserir gráfico de pizza** em um arquivo DOCX, este tutorial mostra exatamente como fazer isso com Aspose.Words for Java. Você verá todo o fluxo de trabalho, desde a criação do documento até a personalização do gráfico, de modo que a fatia seja destacada, o tamanho do buraco seja definido como zero e a fatia seja realçada.
@@ -219,8 +215,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Using Word Chart API](/words/english/net/programming-with-charts/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

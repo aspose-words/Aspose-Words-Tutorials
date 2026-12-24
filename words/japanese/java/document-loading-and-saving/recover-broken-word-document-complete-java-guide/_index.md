@@ -20,10 +20,6 @@ title: 壊れたWord文書の復元 – 完全なJavaガイド
 url: /ja/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損したWord文書の復元 – 完全なJavaガイド
 
 **破損したWord文書の復元**を見て、すべてを再入力しなければならないかと考えたことはありませんか？あなただけではありません。書き込み操作が中断されたり、ハードドライブが不調になったり、メールの添付ファイルが壊れたりすると、*.docx* ファイルが破損します。良いニュースは、ファイルを捨てる必要はないということです。このチュートリアルでは、Aspose.Words for Java を使用して **破損したdocxを開く** 方法と **損傷したWordを復元** する実用的な手順をご紹介します。
@@ -178,8 +174,3 @@ Microsoft Word にも組み込みのリカバリーモードがありますが�
 ![破損したWord文書の復旧フローを示す図](/images/recover-broken-word-document.png "破損したWord文書の復旧")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

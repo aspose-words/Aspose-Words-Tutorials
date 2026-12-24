@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spojování a připojování dokumentů
 
 Výukové programy Aspose.Words pro .NET vás provedou různými funkcemi a technikami pro zpracování textu s dokumenty Word ve vašich aplikacích. Jedním z takových výukových programů je „Spojení a sloučení dokumentů“, který vám ukáže, jak sloučit více dokumentů Word do jednoho. Naučíte se, jak používat `Document` třída pro otevírání a manipulaci s dokumenty, stejně jako `AppendDocument` metoda pro připojení obsahu jednoho dokumentu k jinému. Tento tutoriál vám poskytne podrobné pokyny, jak tuto operaci snadno provést.
@@ -48,14 +42,3 @@ Tyto tutoriály k Aspose.Words pro .NET vám poskytnou cenné zdroje pro zvládn
 | [Záhlaví a zápatí odkazů](./link-headers-footers/) | Naučte se, jak propojit záhlaví a zápatí mezi dokumenty v Aspose.Words pro .NET. Zajistěte si konzistenci a integritu formátování bez námahy. |
 | [Odebrat záhlaví a zápatí zdroje](./remove-source-headers-footers/) | Naučte se, jak odstranit záhlaví a zápatí v dokumentech Wordu pomocí Aspose.Words pro .NET. Zjednodušte si správu dokumentů s naším podrobným návodem. |
 | [Odpojit záhlaví a zápatí](./unlink-headers-footers/) Naučte se, jak odpojit záhlaví a zápatí v dokumentech Word pomocí Aspose.Words pro .NET. Postupujte podle našeho podrobného návodu krok za krokem, abyste zvládli manipulaci s dokumenty. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

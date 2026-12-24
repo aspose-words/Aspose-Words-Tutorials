@@ -25,10 +25,6 @@ title: Πώς να εξάγετε Markdown από το Word – Οδηγός Jav
 url: /el/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Markdown από το Word – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε markdown** από ένα αρχείο Word χωρίς να χάσετε καμία από τις ενσωματωμένες εικόνες; Δεν είστε ο μόνος. Σε πολλά έργα—σκεφτείτε γεννήτριες στατικών ιστοσελίδων ή αγωγούς τεκμηρίωσης—οι προγραμματιστές χρειάζονται έναν αξιόπιστο τρόπο να μετατρέψουν το `.docx` σε καθαρό markdown διατηρώντας τις εικόνες ανέπαφες.  
@@ -214,8 +210,3 @@ img/
 Έχετε περισσότερες ερωτήσεις σχετικά με **convert word to markdown** ή χρειάζεστε βοήθεια για την προσαρμογή της διαχείρισης εικόνων; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!  
 
 ![Διάγραμμα που απεικονίζει πώς να εξάγετε markdown από το Word](/assets/how-to-export-markdown-diagram.png "παράδειγμα εξαγωγής markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

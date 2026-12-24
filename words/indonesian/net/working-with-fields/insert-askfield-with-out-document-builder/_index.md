@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan ASKField Tanpa Pembuat Dokumen
 
 ## Perkenalan
@@ -129,14 +123,3 @@ Ya, memperbarui bidang ASK memastikan bahwa semua properti diterapkan dengan ben
 
 ### Bisakah saya menyesuaikan teks perintah dan respons default?
 Tentu saja! Anda dapat mengatur teks permintaan khusus dan respons default untuk menyesuaikan kolom ASK dengan kebutuhan spesifik Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

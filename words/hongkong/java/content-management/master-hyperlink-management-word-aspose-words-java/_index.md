@@ -59,10 +59,6 @@ url: /zh-hant/java/content-management/master-hyperlink-management-word-aspose-wo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words Maven（Java）管理 Word 超連結
 
 ## 介紹
@@ -253,11 +249,3 @@ class InitializeAsposeWords {
 - [Aspose Words Java 管理書籤](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Word 建構區塊 - 使用 Aspose.Words Java 的區塊](/words/java/content-management/create-custom-building-blocks-aspose-words-java/)
 - [使用 Java 建立空白 Word 文件完整指南](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

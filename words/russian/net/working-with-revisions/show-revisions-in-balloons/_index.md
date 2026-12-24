@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Показать изменения в воздушных шарах
 
 ## Введение
@@ -97,14 +91,3 @@ Aspose.Words в первую очередь разработан для .NET, н
 
 ### Поддерживает ли Aspose.Words другие форматы документов, помимо Word?
 Да, Aspose.Words поддерживает различные форматы документов, включая PDF, HTML, EPUB и другие.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

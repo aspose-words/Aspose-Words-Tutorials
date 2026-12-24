@@ -49,10 +49,6 @@ title: دليل Aspose.Words ActiveX – إدراج زر CommandButton باست�
 url: /ar/java/images-shapes/aspose-words-activex-tutorial-insert-a-commandbutton-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ActiveX tutorial – إدراج زر CommandButton باستخدام Java
 
 إذا كنت بحاجة إلى تضمين عنصر تحكم ActiveX في ملف Word، فإن **دروس Aspose.Words ActiveX** هذه ستقودك خلال العملية بالكامل. سترى كيفية إنشاء مستند فارغ، وإدراج زر CommandButton، وتعيين خصائصه، وحفظ النتيجة—كل ذلك باستخدام كود Java بسيط.
@@ -225,8 +221,3 @@ public class ActiveXDemo {
 - [استخدام كائنات OLE وعناصر تحكم ActiveX في Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [تحويل Word إلى RTF مع دليل Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

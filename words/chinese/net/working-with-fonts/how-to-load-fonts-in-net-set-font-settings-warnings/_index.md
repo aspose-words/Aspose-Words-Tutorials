@@ -44,10 +44,6 @@ title: 如何在 .NET 中加载字体 – 设置字体选项与警告
 url: /zh/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中加载字体 – 设置字体设置与警告
 
 是否曾经想过 **如何在 .NET 文档中加载字体** 而不让自己抓狂？你并非唯一遇到此问题的人。缺失的字形、静默的回退以及晦涩的警告都可能把一个简单的报表生成器变成噩梦。  
@@ -245,8 +241,3 @@ Loaded font sources:
 
 - [设置系统和自定义字体文件夹](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [如何在 Aspose.Words 中检测字体 – 处理警告与设置](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

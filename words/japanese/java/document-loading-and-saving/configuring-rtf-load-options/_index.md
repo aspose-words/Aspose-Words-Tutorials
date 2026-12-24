@@ -9,12 +9,6 @@ url: /ja/java/document-loading-and-saving/configuring-rtf-load-options/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java における RTF ロード オプションの構成
 
 ## Aspose.Words for Java における RTF ロード オプションの構成の概要
@@ -116,11 +110,3 @@ UTF‑8 テキスト認識を無効にするには、`RtfLoadOptions` の設定�
 **最終更新日:** 2025-12-20  
 **テスト環境:** Aspose.Words for Java 24.12 (執筆時点での最新バージョン)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

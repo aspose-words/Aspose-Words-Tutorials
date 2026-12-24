@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceptera revisioner
 
 ## Introduktion
@@ -155,14 +149,3 @@ Ja, du kan avvisa specifika ändringar genom att navigera till dem och använda 
 ### Var kan jag ladda ner Aspose.Words för .NET?
 
 Du kan ladda ner Aspose.Words för .NET från [nedladdningslänk](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela upp dokument i HTML-sidor
-
 
 I den här omfattande guiden utforskar vi hur man delar upp dokument i HTML-sidor med hjälp av Aspose.Words för Java. Aspose.Words är ett kraftfullt Java API som låter utvecklare arbeta med Word-dokument programmatiskt. Vi guidar dig genom processen steg för steg och ger exempel på källkod längs vägen.
 
@@ -24,7 +17,6 @@ Innan vi går in i koden, se till att du har följande förutsättningar på pla
 
 - Java Development Kit (JDK) installerat på ditt system.
 - Aspose.Words för Java-biblioteket. Du kan ladda ner det från [här](https://releases.aspose.com/words/java/).
-
 
 ## Introduktion
 
@@ -97,15 +89,4 @@ Ja, du kan konvertera HTML-sidor tillbaka till Word-dokument med hjälp av Aspos
 
 Du hittar detaljerad dokumentation och kodexempel på dokumentationssidan för Aspose.Words för Java. [här](https://reference.aspose.com/words/java/).
 
-
 Nu när du har en gedigen förståelse för hur man delar upp Word-dokument till HTML-sidor med Aspose.Words för Java kan du börja implementera den här funktionen i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

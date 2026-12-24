@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轻松进行表处理
-
 
 Aspose.Words for Java 提供了一套全面的表格处理 API，使开发人员能够高效地在 Word 文档中创建、操作和格式化表格。借助 Aspose.Words，开发人员可以轻松添加或删除行和列、合并和拆分单元格、设置单元格属性，以及使用邮件合并功能动态地向表格中填充数据。
 
@@ -29,7 +22,6 @@ Aspose.Words for Java 表处理教程提供了从基础到高级的表处理各�
 * 易于使用的 API
 * 支持多种文档格式
 * 高性能和可扩展性
-
 
 ## 表处理教程
 
@@ -47,13 +39,3 @@ Aspose.Words for Java 表处理教程提供了从基础到高级的表处理各�
 掌握使用 Aspose.Words for Java 格式化文档表格的技巧。探索精确表格格式化的分步指南和源代码示例。
 ### [目录生成](./table-contents-generation/)
 学习如何使用 Aspose.Words for Java 创建动态目录。通过分步指导和源代码示例掌握目录生成。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

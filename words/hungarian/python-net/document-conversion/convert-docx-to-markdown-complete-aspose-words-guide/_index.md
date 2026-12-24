@@ -52,10 +52,6 @@ title: DOCX konvertálása markdownra – Teljes Aspose.Words útmutató
 url: /hu/python/document-conversion/convert-docx-to-markdown-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx konvertálása markdownra – Teljes Aspose.Words útmutató
 
 Gondolkodtál már azon, hogyan **convert docx to markdown** anélkül, hogy a képminőség romlana? Nem vagy egyedül. Akár egy tudásbázist migrálsz, akár jelentéseket exportálsz, a Word fájlból tiszta markdownot kapni gyakori fájdalompont. A jó hír? Néhány Python sorral és az Aspose.Words segítségével **save Word as markdown** és még a kép DPI-ját is szabályozhatod – igen, **set image resolution 300 dpi**-t is beállíthatsz a tiszta beágyazott képekhez.
@@ -227,8 +223,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [save docx as markdown – Teljes C# útmutató kékkivonattal](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Word konvertálása Markdownra C#‑ban – Teljes útmutató kékkivonattal](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Word képek mentése – Word konvertálása Markdownra Aspose‑szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

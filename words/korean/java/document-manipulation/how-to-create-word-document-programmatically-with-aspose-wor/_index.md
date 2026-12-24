@@ -48,10 +48,6 @@ title: Aspose.Words를 사용하여 프로그래밍 방식으로 워드 문서 �
 url: /ko/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 프로그래밍 방식으로 워드 문서 만들기
 
 워드 문서를 **프로그래밍 방식으로 만들**어야 할 경우, 이 튜토리얼에서는 완전하고 바로 실행 가능한 솔루션을 보여줍니다. 빈 Word 파일에서 시작해 콘텐츠 컨트롤(구조화 문서 태그라고도 함)을 삽입하고, 마지막으로 Aspose.Words 라이브러리를 사용해 **docx로 문서 저장**하는 방법을 확인할 수 있습니다.
@@ -242,7 +238,6 @@ A: 문서를 저장하고 다시 열은 뒤 `doc.GetChildNodes(NodeType.Structur
 
 `SdtType` 값, 사용자 정의 XML 매핑, 조건부 서식 등을 자유롭게 실험해 보세요. Aspose.Words는 모든 시나리오를 가능하게 합니다. 즐거운 코딩 되세요!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -250,8 +245,3 @@ A: 문서를 저장하고 다시 열은 뒤 `doc.GetChildNodes(NodeType.Structur
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

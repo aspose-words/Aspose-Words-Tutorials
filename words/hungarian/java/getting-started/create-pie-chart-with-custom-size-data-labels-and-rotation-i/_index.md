@@ -67,10 +67,6 @@ title: Kördiagram létrehozása egyedi mérettel, adatcímkékkel és forgatás
 url: /hu/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Készíts kördiagramot egyedi mérettel, adatcímkékkel és forgatással Java-ban
 
 Ha Java-ban **create pie chart**-t szeretnél készíteni, ez az útmutató végigvezet a teljes folyamaton. Megtanulod, hogyan **set chart size**, engedélyezd a **show percentages pie chart**-ot, adj hozzá **data labels pie chart**-ot, és **rotate pie chart slice**-t, hogy az első szelet 45‑fokos szögben kezdődjön.
@@ -246,8 +242,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [hogyan illessz be kördiagramot Word-be – adatcímke százalék hozzáadása](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Hogyan robbants ki kördiagram szeletet Java-ban – Aspose.Words diagram oktató](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Kördiagram beillesztése Java-ban – Robbantás, forgatás és szeletek kiemelése](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

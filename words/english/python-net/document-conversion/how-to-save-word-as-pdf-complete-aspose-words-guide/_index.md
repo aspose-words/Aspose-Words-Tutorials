@@ -59,10 +59,6 @@ title: How to Save Word as PDF – Complete Aspose.Words Guide
 url: /python/document-conversion/how-to-save-word-as-pdf-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save Word as PDF – Complete Aspose.Words Guide
 
 Ever wondered **how to save Word as PDF** without wrestling with messy third‑party tools? You’re not alone. Many developers hit a wall when they need a reliable, programmatic way to turn a `.docx` file into a polished PDF, especially when the source document contains floating shapes or complex layouts.
@@ -266,17 +262,10 @@ Ready for the next step? Try experimenting with PDF/A compliance, embed custom f
 
 If you hit a snag or have a clever optimisation to share, drop a comment below. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

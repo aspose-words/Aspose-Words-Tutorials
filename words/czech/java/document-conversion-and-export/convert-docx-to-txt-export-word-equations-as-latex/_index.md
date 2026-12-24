@@ -58,10 +58,6 @@ title: Jak použít Aspose k převodu docx na txt s LaTeX rovnicemi
 url: /cs/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose k převodu docx na txt s rovnicemi LaTeX
 
 Pokud hledáte **jak používat Aspose** k převodu souboru Word .docx na prostý text při zachování každé rovnice jako čistého LaTeXu, jste na správném místě. Tento tutoriál vás provede přesné kroky v C#, vysvětlí, proč každé nastavení má význam, a poskytne praktické tipy pro reálné projekty, jako jsou datové analytické pipeline nebo generátory statických stránek.
@@ -257,11 +253,3 @@ Feel free to experiment and share your results. If you hit a snag, drop a commen
 - [Převod Docx na Markdown s Aspose Words Kompletní průvodce](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Uložení dokumentu jako Docx, převod Markdownu do Wordu s Java](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Export Wordu do Markdownu Java průvodce pomocí Aspose Words](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

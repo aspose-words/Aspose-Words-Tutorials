@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger la plage de pages du PDF
 
 ## Introduction
@@ -112,17 +106,3 @@ Absolument ! Une fois chargées, vous pouvez manipuler les pages comme n'import
 
 ### Où puis-je trouver une documentation plus détaillée ?
 Vous trouverez une documentation complète sur Aspose.Words pour .NET [ici](https://reference.aspose.com/words/net/).
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลิงค์
 
 ## การแนะนำ
@@ -89,14 +83,3 @@ builder.InsertHyperlink("Aspose", "https://www.aspose.com", เท็จ);
 
 ### จะเกิดอะไรขึ้นหากฉันต้องการเชื่อมโยงกับเอกสารที่เก็บไว้ในบริการคลาวด์?
 คุณสามารถลิงก์ไปยัง URL ใด ๆ รวมถึง URL ที่ชี้ไปยังเอกสารที่จัดเก็บในบริการคลาวด์ ตราบเท่าที่สามารถเข้าถึง URL นั้นได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

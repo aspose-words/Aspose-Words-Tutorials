@@ -72,10 +72,6 @@ title: Utwórz plik zgodny z PDF/UA w Javie – Kompletny przewodnik Aspose.Word
 url: /pl/java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik zgodny z PDF/UA w Javie – Pełny przewodnik Aspose.Words
 
 Czy kiedykolwiek potrzebowałeś **create pdf/ua compliant file**, ale nie byłeś pewien, która biblioteka zapewni zarówno szybkość, jak i pełne wsparcie dostępności? Nie jesteś sam. Wielu programistów Java napotyka problem, gdy odkrywają, że zwykły eksport PDF często pomija tagi dostępności wymagane przez PDF/UA 1.0.  
@@ -291,7 +287,6 @@ Właśnie pokazaliśmy, jak **create pdf/ua compliant file** w Javie przy użyci
 
 Gotowy na kolejny krok? Spróbuj dodać własne tagi językowe, eksperymentuj z wstrzykiwaniem tekstu alternatywnego dla obrazów lub zintegrować tę konwersję z usługą webową przetwarzającą przesłane przez użytkowników pliki Word
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -299,8 +294,3 @@ Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają 
 - [Jak zapisać dokument jako pdf przy użyciu Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Jak konwertować Word na PDF przy użyciu Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Jak tworzyć dokumenty PDF przy użyciu Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

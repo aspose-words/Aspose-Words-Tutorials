@@ -52,10 +52,6 @@ title: Πώς να φορτώσετε έγγραφο markdown σε Java με π�
 url: /el/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε έγγραφο markdown σε Java με προσαρμοσμένες επιλογές εισαγωγής
 
 Αν χρειάζεται να **φορτώσετε έγγραφο markdown** διατηρώντας συγκεκριμένη μορφοποίηση, αυτός ο οδηγός σας παρουσιάζει μια σύντομη, έτοιμη για παραγωγή λύση. Με τη διαμόρφωση ενός αντικειμένου `LoadOptions` μπορείτε να ελέγξετε πώς εισάγεται η υπογράμμιση και άλλα χαρακτηριστικά από το αρχείο προέλευσης.
@@ -208,8 +204,3 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 - [Load markdown underline in Java – complete programming guide](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

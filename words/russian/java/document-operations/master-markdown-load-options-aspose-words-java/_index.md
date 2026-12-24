@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение параметров загрузки Markdown в Aspose.Words для Java
 
 Узнайте, как использовать возможности Aspose.Words для Java для эффективного управления документами markdown. Это руководство покажет вам, как сохранять пустые строки и распознавать подчеркивание в ваших проектах.
@@ -187,13 +180,3 @@ A5: Убедитесь, что ваш файл лицензии правильн
 - **Поддерживать**: [Форумы Aspose для помощи](https://forum.aspose.com/c/words/10)
 
 С этими идеями и ресурсами вы хорошо подготовлены к использованию Aspose.Words для Java в ваших проектах markdown-to-Word. Счастливого кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

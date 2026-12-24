@@ -23,10 +23,6 @@ title: Créer un document Word avec un rectangle ombré – Guide étape par ét
 url: /fr/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word avec un rectangle ombré – Guide étape par étape
 
 Vous avez déjà eu besoin de **créer un document Word** contenant un rectangle joliment ombré, mais vous ne saviez pas par où commencer ? Vous n'êtes pas le seul—de nombreux développeurs rencontrent le même obstacle lorsqu'ils commencent à utiliser Aspose.Words.  
@@ -215,8 +211,3 @@ N'hésitez pas à expérimenter—modifier la couleur, le flou ou la taille de l
 ---
 
 *Prêt à mettre cela en production ? Prenez le code, ajustez les paramètres, et voyez vos fichiers Word gagner un fini professionnel en quelques secondes.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Ein leeres Word‑Dokument erstellen und eine Rechteckform hinzufügen
 url: /de/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein leeres Word-Dokument und fügen Sie eine Rechteckform hinzu
 
 Wenn Sie **ein leeres Word-Dokument erstellen** müssen, zeigt Ihnen dieses Handbuch, wie Sie dies mit Aspose.Words für .NET tun. Sie lernen außerdem **wie man eine Form einfügt** – speziell ein Rechteck – und **wie man die Form im Word ausblendet**, sodass sie das Layout nicht beeinflusst.
@@ -199,8 +195,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Ha
 - [Word-Dokument erstellen – Wie man eine Rechteckform und einen Schatten hinzufügt](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Gruppenform in Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
 - [Ein leeres Word-Dokument mit einer versteckten Ellipsenform erstellen – Vollständiger C#‑Leitfaden](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

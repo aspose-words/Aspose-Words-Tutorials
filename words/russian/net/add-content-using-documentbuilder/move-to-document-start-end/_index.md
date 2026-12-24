@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Перейти к началу документа Конец в документе Word
 
 ## Введение
@@ -93,15 +87,3 @@ Aspose.Words для .NET — мощная библиотека для прогр
 
 ### Где я могу найти больше руководств по Aspose.Words для .NET?  
 Вы можете проверить [документация](https://reference.aspose.com/words/net/) или посетите их [форум поддержки](https://forum.aspose.com/c/words/8) для получения дополнительной помощи.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

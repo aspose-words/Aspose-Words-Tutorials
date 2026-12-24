@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ तैयार करें
 
 ## परिचय
@@ -206,13 +200,3 @@ Aspose.Words for Java एक जावा लाइब्रेरी है ज
 ### 5. Aspose.Words for Java को कितनी बार अपडेट किया जाता है?
 
 Aspose नियमित रूप से अपने पुस्तकालयों में अद्यतन और सुधार जारी करता है, जिससे इष्टतम प्रदर्शन सुनिश्चित होता है और उत्पन्न होने वाली किसी भी समस्या का समाधान होता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatok és elrendezések kezelése dokumentumokban
-
 
 ## Bevezetés
 
@@ -129,14 +122,3 @@ Részletes dokumentációért és további forrásokért látogassa meg az Aspos
 ## Következtetés
 
 Ebben az átfogó útmutatóban az Aspose.Words for Java segítségével a dokumentumokban található táblázatok és elrendezések kezelésének minden csínját-bínját feltártuk. Az alapvető táblázatkészítéstől a haladó elrendezés-manipulációig most már rendelkezel azzal a tudással és forráskód-példákkal, amelyekkel fejlesztheted dokumentumfeldolgozási képességeidet. Ne feledd, hogy a hatékony dokumentumelrendezés elengedhetetlen a professzionális megjelenésű dokumentumok létrehozásához, és az Aspose.Words biztosítja az ehhez szükséges eszközöket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文档拆分为多个文件
 
 ## 介绍
@@ -93,14 +87,3 @@ Aspose.Words 支持多种格式，例如 DOCX、PDF、HTML 等。查看 [文档]
 
 ### 我可以在 Web 应用程序中使用此代码吗？
 当然！只需确保配置文件 I/O 操作所需的权限即可。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

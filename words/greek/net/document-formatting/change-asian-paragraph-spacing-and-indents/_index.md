@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή απόστασης και εσοχών παραγράφων στην Ασία σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -115,15 +109,3 @@ doc.Save(dataDir + "DocumentFormatting.ChangeAsianParagraphSpacingAndIndents.doc
 
 ### Τι γίνεται αν αντιμετωπίσω προβλήματα ή έχω ερωτήσεις;
 Εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα ή έχετε περαιτέρω ερωτήσεις, το [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8) είναι ένα εξαιρετικό μέρος για να ζητήσετε βοήθεια.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

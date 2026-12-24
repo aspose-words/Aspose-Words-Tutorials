@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilenformatierung ändern
 
 ## Einführung
@@ -121,14 +115,3 @@ Ja, Sie können eine feste Höhe einstellen, indem Sie die `HeightRule` Eigensch
 
 ### Ist es möglich, auf verschiedene Teile des Dokuments unterschiedliche Formatierungen anzuwenden?
 Absolut! Aspose.Words für .NET bietet umfassende Unterstützung für die Formatierung einzelner Abschnitte, Absätze und Elemente innerhalb eines Dokuments.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

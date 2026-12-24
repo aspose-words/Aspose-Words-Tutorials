@@ -30,10 +30,6 @@ title: Hoe IWarningCallback te gebruiken – Detecteer ontbrekende lettertypen m
 url: /nl/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe IWarningCallback te gebruiken – Ontbrekende lettertypen detecteren met Aspose.Words
 
 Het gebruik van **IWarningCallback** is essentieel wanneer je werkt met Aspose.Words en **ontbrekende lettertypen** in een DOCX‑bestand moet **detecteren**. In deze gids lopen we een volledig, copy‑and‑paste‑voorbeeld door dat precies laat zien hoe je IWarningCallback gebruikt om waarschuwingen voor lettertype‑substitutie op te vangen, waarom dit belangrijk is, en wat je moet doen zodra je ze hebt vastgelegd.
@@ -204,8 +200,3 @@ Probeer het in je eigen project—geen mysterieuze onleesbare tekst meer, alleen
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe lettertypen te detecteren in Aspose.Words – Waarschuwingen & instellingen afhandelen](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

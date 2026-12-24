@@ -35,10 +35,6 @@ title: Cómo generar una plantilla de documento y rellenarla con datos en C#
 url: /es/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar una plantilla de documento y completarla con datos en C#
 
 Si necesitas **generar plantillas de documento** que puedan reutilizarse para facturas, contratos o informes, esta guía te muestra exactamente cómo hacerlo. Aprenderás a **poblar plantillas de Word** sustituyendo los marcadores de posición por valores reales y, finalmente, **rellenar plantillas docx** de forma programática.
@@ -220,17 +216,10 @@ Experimenta con estas variantes para construir un motor de generación de docume
 
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Generate Word Document](/words/english/java/word-processing/generate-word-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

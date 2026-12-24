@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de Basit Metin Bul ve Değiştir
 
 ## giriiş
@@ -123,14 +117,3 @@ Birden fazla belge arasında geçiş yapabilir ve her birine programlı olarak b
 
 ### Aspose.Words diğer metin düzenleme özelliklerini destekliyor mu?
 Evet, Aspose.Words çeşitli metin düzenleme ve belge işleme özelliklerini destekleyen güçlü bir kütüphanedir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

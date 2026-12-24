@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porovnávání dokumentů a hledání rozdílů
 
 ## Zavedení
@@ -39,9 +33,7 @@ import java.util.Date;
 
 Ujistěte se, že jsou tyto balíčky správně přidány do závislostí vašeho projektu.
 
-
 V této části si celý proces rozdělíme na jednoduché kroky.
-
 
 ## Krok 1: Nastavení dokumentů
 
@@ -59,7 +51,6 @@ builder.writeln("This is the edited document.");
 
 Tím se v paměti vytvoří dva dokumenty se základním obsahem. Existující dokumenty Wordu můžete také načíst pomocí `new Document("path/to/document.docx")`.
 
-
 ## Krok 2: Kontrola existujících revizí
 
 Revize v dokumentech Word představují sledované změny. Před porovnáním se ujistěte, že žádný z dokumentů neobsahuje již existující revize:
@@ -72,7 +63,6 @@ if (doc1.getRevisions().getCount() == 0 && doc2.getRevisions().getCount() == 0) 
 
 Pokud existují revize, můžete je před pokračováním přijmout nebo odmítnout.
 
-
 ## Krok 3: Porovnejte dokumenty
 
 Použijte `compare` metoda pro nalezení rozdílů. Tato metoda porovnává cílový dokument (`doc2`) se zdrojovým dokumentem (`doc1`):
@@ -84,7 +74,6 @@ doc1.compare(doc2, "AuthorName", new Date());
 Zde:
 - Jméno autora je jméno osoby, která provádí změny.
 - Datum je časové razítko porovnání.
-
 
 ## Krok 4: Revize procesu
 
@@ -100,7 +89,6 @@ for (Revision r : doc1.getRevisions()) {
 
 Tato smyčka poskytuje podrobné informace o každé revizi, například typ změny a ovlivněný text.
 
-
 ## Krok 5: Přijmout všechny revize
 
 Pokud chcete zdrojový dokument (`doc1`) pro shodu s cílovým dokumentem (`doc2`), přijmout všechny revize:
@@ -110,7 +98,6 @@ doc1.getRevisions().acceptAll();
 ```
 
 Tato aktualizace `doc1` aby se odrážely všechny provedené změny `doc2`.
-
 
 ## Krok 6: Uložte aktualizovaný dokument
 
@@ -129,7 +116,6 @@ if (doc1.getRevisions().getCount() == 0) {
 }
 ```
 
-
 ## Krok 7: Ověření rovnosti dokumentů
 
 Abyste se ujistili, že jsou dokumenty identické, porovnejte jejich text:
@@ -141,7 +127,6 @@ if (doc1.getText().trim().equals(doc2.getText().trim())) {
 ```
 
 Pokud se texty shodují, gratulujeme – dokumenty se vám úspěšně porovnaly a synchronizovaly!
-
 
 ## Závěr
 
@@ -163,14 +148,3 @@ Ano, Aspose.Words umožňuje přizpůsobit způsob zobrazení revizí, napříkl
 
 ### Je tato funkce dostupná i v jiných programovacích jazycích?  
 Ano, Aspose.Words podporuje více jazyků, včetně .NET a Pythonu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

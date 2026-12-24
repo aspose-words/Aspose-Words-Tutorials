@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε έγγραφο Word με προσ�
 url: /el/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έγγραφο Word με προσαρμοσμένο γράφημα πίτας σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε έγγραφο Word** προγραμματιστικά, αυτό το tutorial σας δείχνει πώς να **εισάγετε γράφημα πίτας** και να προσαρμόσετε τις ετικέτες δεδομένων του χρησιμοποιώντας το Aspose.Words for .NET. Θα μάθετε επίσης πώς να **δημιουργήσετε αρχείο Word** που περιέχει ένα πλήρως μορφοποιημένο γράφημα, καλύπτοντας όλα από τη ρύθμιση του έργου μέχρι την αποθήκευση του τελικού εγγράφου.
@@ -172,8 +168,3 @@ class Program
 - [Εισαγωγή Γραφήματος Στήλης Σε Έγγραφο Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Εισαγωγή Γραφήματος Περιοχής Σε Έγγραφο Word](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Εισαγωγή Γραφήματος Διασποράς Σε Έγγραφο Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

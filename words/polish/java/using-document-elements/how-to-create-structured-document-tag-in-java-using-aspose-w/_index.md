@@ -37,10 +37,6 @@ title: Jak utworzyć znacznik strukturalny dokumentu w Javie przy użyciu Aspose
 url: /pl/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć znacznik strukturalny dokumentu w Javie przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **utworzyć znacznik strukturalny dokumentu** w pliku Word, ten przewodnik pokaże Ci dokładnie, jak to zrobić w Javie. Nauczysz się **dodać kontrolkę treści w formie zwykłego tekstu**, nadać jej przyjazny tytuł oraz **zapisać dokument Word w określonym folderze** — wszystko w kilku zwięzłych krokach.
@@ -216,8 +212,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz nowy dokument Word – przewodnik krok po kroku dodawania znacznika strukturalnego](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [Utwórz dokument Word z kontrolką treści w formie zwykłego tekstu](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [Dodaj kontrolkę treści w dokumencie Word przy użyciu Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

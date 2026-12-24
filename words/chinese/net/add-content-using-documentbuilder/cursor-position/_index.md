@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文档中的光标位置
 
 ## 介绍
@@ -145,15 +139,3 @@ Aspose.Words 提供免费试用，但如需完整功能和商业用途，则需�
 ### 在哪里可以找到 Aspose.Words 的文档？
 
 您可以找到有关 Aspose.Words for .NET 的全面文档 [这里](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

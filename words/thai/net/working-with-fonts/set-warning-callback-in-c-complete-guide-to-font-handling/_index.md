@@ -21,10 +21,6 @@ title: ตั้งค่าการเรียกกลับคำเตื�
 url: /th/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set warning callback in C# – คู่มือฉบับสมบูรณ์การจัดการฟอนต์
 
 เคยต้องการ **set warning callback** ขณะโหลดเอกสาร Word และสงสัยว่าจะ *configure default font* พร้อมกันได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น ตัวสร้างรายงานอัตโนมัติหรือ pipeline การแปลงเอกสาร—ฟอนต์ที่หายไปอาจทำให้เลย์เอาต์พังโดยไม่แจ้ง และวิธีเดียวที่จะจับปัญหานี้คือ **monitor font changes** ผ่าน warning callback.
@@ -237,8 +233,3 @@ PDF saved to C:\MyProject\output.pdf
 - **Parallel document processing** ที่แต่ละเธรดใช้ `LoadOptions` ของตนเองเพื่อหลีกเลี่ยงการสื่อสารข้ามเธรด  
 
 อย่าลังเลที่จะทดลอง, ปรับโค้ดให้เข้ากับสถาปัตยกรรมของคุณ, และแชร์การค้นพบในคอมเมนต์. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

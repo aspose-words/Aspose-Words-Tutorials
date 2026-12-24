@@ -61,10 +61,6 @@ title: Java에서 DOCX를 Markdown으로 변환할 때 이미지를 base64로 �
 url: /ko/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 Markdown으로 변환할 때 이미지를 base64로 삽입 (Java)
 
 Word DOCX 파일을 Markdown으로 변환하면서 **이미지를 base64로 삽입**해야 할 때가 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 생성된 Markdown이 외부 이미지 파일을 참조해 정적 사이트 생성기나 문서 파이프라인의 이식성을 깨뜨리는 문제에 부딪히곤 합니다.  
@@ -288,11 +284,3 @@ A: JVM 힙을 늘리세요(`-Xmx4g`) 또는 소스 문서를 섹션별로 나누
 - [Docx 변환 시 Markdown에 이미지를 삽입하는 방법](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Docx를 Markdown으로 변환하면서 이미지를 CDN에 업로드하기 (전체)](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Docx를 Markdown으로 변환하고 수식을 LaTeX로 내보내기](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

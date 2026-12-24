@@ -60,10 +60,6 @@ title: C#'ta Belge Özeti Oluşturma – Tam OpenAI Rehberi
 url: /tr/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Belge Özeti Oluşturma – Tam OpenAI Kılavuzu
 
 Hiç, devasa bir Word dosyasından **belge özeti** oluşturmayı bir bütün gece hackathonu yapmadan hayal ettiniz mi? Tek başınıza değilsiniz. İster bir müşteri için hızlı bir brifing, ister raporlama hattı için otomatik bir özet ihtiyacınız olsun, bir `.docx` dosyasını özlü bir metin parçasına dönüştürmek yaygın bir sıkıntı.
@@ -301,14 +297,8 @@ Programı çalıştırdığınızda aşağıdakine benzer bir çıktı alırsın
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

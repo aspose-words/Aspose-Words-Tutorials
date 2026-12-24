@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des champs et des données dans les documents Word
-
 
 La manipulation des champs et des données dans les documents Word peut grandement améliorer l'automatisation des documents et la représentation des données. Dans ce guide, nous explorerons comment utiliser les champs et les données à l'aide de l'API Aspose.Words pour Python. De l'insertion de contenu dynamique à l'extraction de données, nous aborderons les étapes essentielles et vous donnerons des exemples de code.
 
@@ -135,14 +128,3 @@ Oui, les champs peuvent être imbriqués les uns dans les autres pour créer un 
 ## Accéder à plus de ressources
 
 Pour des informations plus détaillées et des exemples de code, visitez le [Référence de l'API Aspose.Words pour Python](https://reference.aspose.com/words/python-net/)Pour télécharger la dernière version de la bibliothèque, visitez le [Page de téléchargement d'Aspose.Words pour Python](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

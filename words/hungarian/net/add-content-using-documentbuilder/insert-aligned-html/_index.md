@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Igazított HTML beszúrása Word dokumentumba az Aspose.Words for .NET használatával
 Ez a bemutató azt mutatja be, hogyan használható az Aspose.Words for .NET DocumentBuilder-je HTML jelölőnyelv beágyazására egy Word dokumentumba, és annak igazításának szabályozására. Megtanulja, hogyan szúrja be a HTML‑t, hogyan állítsa be a bekezdés igazítását (balra, középre vagy jobbra), majd hogyan mentse el a kapott dokumentumot. A példa ideális fejlesztők számára, akiknek web‑stílusú formázást kell megőrizniük Word fájlok programozott generálása során.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: A nem támogatott címkéket figyelmen kívül hagyja, és azok belső szöve
 
 **Q: Szükséges bezárni a DocumentBuilder‑t a dokumentum mentése előtt?**  
 A: Nem szükséges kifejezett bezárás; a HTML beszúrása után közvetlenül meghívhatja a doc.Save‑t a kívánt fájlnévvel és formátummal, a builder erőforrásai automatikusan felszabadulnak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

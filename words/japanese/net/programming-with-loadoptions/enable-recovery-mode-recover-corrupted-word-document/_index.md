@@ -43,10 +43,6 @@ title: 回復モードを有効にする – 破損した Word 文書を復元�
 url: /ja/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リカバリモードを有効化 – 破損した Word ドキュメントを復元
 
 **corrupted docx** を開こうとしてエラーダイアログが表示されたことはありませんか？数週間分の作業が含まれているファイルの場合、特に苛立ちます。幸い、Aspose.Words は *enable recovery mode* する方法を提供しているので、手動でコピー＆ペーストすることなくコンテンツの復旧を試みることができます。
@@ -242,8 +238,3 @@ Recovered document saved to: C:\Temp\recovered.docx
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [docx を復元する方法 – リカバリモードの設定と破損した Word ファイルの開き方](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

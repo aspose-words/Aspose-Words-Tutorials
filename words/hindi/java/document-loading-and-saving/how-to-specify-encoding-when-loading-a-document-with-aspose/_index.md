@@ -56,10 +56,6 @@ title: Aspose.Words for Java के साथ दस्तावेज़ लो
 url: /hi/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java के साथ दस्तावेज़ लोड करते समय एन्कोडिंग कैसे निर्दिष्ट करें
 
 यदि आपको जावा में स्रोत फ़ाइल के लिए **how to specify encoding** की आवश्यकता है, तो यह ट्यूटोरियल आपको सटीक चरण दिखाता है। चाहे दस्तावेज़ Big5, UTF‑8, या किसी अन्य कैरेक्टर सेट का उपयोग करता हो, आप `LoadOptions` के साथ पढ़ने की प्रक्रिया को नियंत्रित कर सकते हैं। गाइड के अंत तक आप समझेंगे कि कैरेक्टर एन्कोडिंग क्यों महत्वपूर्ण है, `setEncoding` मेथड को कैसे लागू करें, और यह कैसे सत्यापित करें कि दस्तावेज़ सही ढंग से लोड हुआ है।
@@ -270,8 +266,3 @@ Apache POI पुराने बाइनरी फ़ॉर्मेट्स 
 - [How to Convert RTF Text with UTF-8 Encoding in Java Using Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Recover Corrupted DOCX Word Document Using Aspose.Words LoadOptions – Java Guide](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

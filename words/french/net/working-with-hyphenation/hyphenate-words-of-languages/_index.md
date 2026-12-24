@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mots avec trait d'union dans les langues
 
 ## Introduction
@@ -83,14 +77,3 @@ Oui, Aspose.Words pour .NET prend en charge .NET Framework et .NET Core.
 
 ### Comment gérer plusieurs langues dans un seul document ?
 Vous pouvez enregistrer plusieurs dictionnaires de césure comme indiqué dans l'exemple, et Aspose.Words les gérera en conséquence.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

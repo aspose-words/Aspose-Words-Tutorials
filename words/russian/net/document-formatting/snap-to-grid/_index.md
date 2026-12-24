@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Привязать к сетке в документе Word
 
 ## Введение
@@ -146,14 +140,3 @@ doc.Save(dataDir + "Paragraph.SnapToGrid.docx");
 
 ### Где я могу найти более подробную информацию об Aspose.Words для .NET?
 Посетите [документация](https://reference.aspose.com/words/net/) для получения подробной информации и примеров.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

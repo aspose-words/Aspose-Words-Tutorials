@@ -35,10 +35,6 @@ title: DOCX에서 각주 간격을 변경하는 완전 가이드
 url: /ko/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에서 각주 간격 변경 – 완전 가이드
 
 Word 문서에서 **각주 간격을 변경**해야 하는데 어디서 시작해야 할지 몰랐던 적이 있나요? 혼자가 아닙니다. 논문을 다듬거나 계약서를 수정할 때, 각주 구분자를 정확히 맞추는 것이 큰 차이를 만들 수 있습니다.  
@@ -221,8 +217,3 @@ Java를 사용해 DOCX 파일에서 **각주 간격을 변경**하는 방법을 
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Change Asian Paragraph Spacing And Indents](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Change Asian Paragraph Spacing And Indents](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

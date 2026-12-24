@@ -52,10 +52,6 @@ title: Save docx as markdown – Complete Guide with LaTeX Equations
 url: /net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as markdown – Complete Guide with LaTeX Equations
 
 Ever wondered how to **save docx as markdown** without losing your math formulas? You're not the only one. Many developers hit a wall when they need a clean Markdown file that still respects OfficeMath equations. In this tutorial we'll walk through a straight‑forward solution that **converts docx to markdown**, keeps equations as LaTeX, and works with any .NET project.
@@ -185,16 +181,9 @@ You now have a solid, production‑ready recipe to **save docx as markdown**, ke
 
 Give it a spin, tweak the options to fit your workflow, and let the Markdown flow. If you run into quirks—maybe a table that looks odd or an image that won’t embed—drop a comment below. Happy converting!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

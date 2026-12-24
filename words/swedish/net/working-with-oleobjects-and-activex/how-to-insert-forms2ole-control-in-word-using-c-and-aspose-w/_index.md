@@ -34,10 +34,6 @@ title: Hur man infogar Forms2Ole‑kontrollen i Word med C# och Aspose.Words
 url: /sv/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar Forms2Ole‑kontroll i Word med C# och Aspose.Words
 
 Om du behöver **infoga Forms2Ole‑kontroll i Word**, visar den här handledningen exakt hur du gör det med C#. Oavsett om du bygger en ifyllbar mall eller automatiserar formulärskapande, låter lösningen nedan dig lägga till en kommandoknapp programmässigt.
@@ -208,8 +204,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [How to insert OLE command button in a Word document using C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [how to add activex control in Word with Aspose.Words – step‑by‑step guide](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Add Command Button to Word Document with Aspose.Words – Complete Guide](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

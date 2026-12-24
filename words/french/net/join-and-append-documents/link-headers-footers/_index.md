@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liens En-têtes Pieds de page
 
 ## Introduction
@@ -101,14 +95,3 @@ Oui, vous pouvez dissocier les en-têtes et les pieds de page à l’aide des m�
 
 ### Où puis-je trouver une documentation plus détaillée sur Aspose.Words pour .NET ?
 Visite [Documentation Aspose.Words pour .NET](https://reference.aspose.com/words/net/) pour des guides complets et des références API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

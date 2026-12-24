@@ -52,10 +52,6 @@ title: Üres dokumentum létrehozása interaktív parancsgombbal a Wordben Java�
 url: /hu/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres dokumentum létrehozása interaktív parancsgombbal a Wordben Java használatával
 
 Ha **üres dokumentumot** kell létrehoznod, amely egy kattintható gombot tartalmaz, ez az útmutató pontosan megmutatja, hogyan teheted meg az Aspose.Words for Java segítségével. Megtanulod, hogyan építs interaktív űrlapot, hogyan adj hozzá egy ActiveX gombot, és végül hogyan mentsd el a Word fájlt – mindezt néhány tömör lépésben.
@@ -227,8 +223,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create Vba Project in Word Document](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

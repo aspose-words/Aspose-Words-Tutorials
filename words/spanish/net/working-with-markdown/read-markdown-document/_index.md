@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer documento Markdown
 
 ## Introducción
@@ -99,14 +93,3 @@ La documentación está disponible [aquí](https://reference.aspose.com/words/ne
 ### ¿Cómo puedo obtener soporte si encuentro problemas con Aspose.Words para .NET?
 
 Puede obtener ayuda en los foros de la comunidad de Aspose [aquí](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

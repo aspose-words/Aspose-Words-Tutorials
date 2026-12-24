@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen Word dengan Header dan Footer Menggunakan Aspose.Words
 
 Contoh ini menunjukkan cara menggunakan Aspose.Words untuk .NET guna membuat dokumen Word dengan header dan footer utama. Panduan ini memandu Anda dalam menginisialisasi dokumen baru, berpindah ke bagian header dan footer, menambahkan teks kustom, dan menyimpan dokumen dalam format DOCX. Dengan kelas DocumentBuilder yang canggih, Aspose.Words membuat manipulasi dokumen Word menjadi lancar dan efisien. Baik Anda menambahkan elemen merek atau nomor halaman, contoh ini menyediakan dasar untuk menyesuaikan dokumen Word secara terprogram.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/create-header-footer" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 1. Unduh Aspose.Words untuk .NET: Dapatkan versi terbaru dari [Aspose merilis halaman](https://releases.aspose.com/words/net/).  
 2. Instal Aspose.Words:  
@@ -40,12 +28,3 @@ Contoh ini menunjukkan cara menggunakan Aspose.Words untuk .NET guna membuat dok
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

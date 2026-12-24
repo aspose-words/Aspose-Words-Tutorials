@@ -23,10 +23,6 @@ title: Δημιουργία PNG από το Word – Πλήρης Οδηγός �
 url: /el/java/document-conversion-and-export/create-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PNG από Word – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε ποτέ χρειαστεί να **create png from word** αλλά δεν ήσασταν σίγουροι ποιο API να χρησιμοποιήσετε; Δεν είστε μόνοι. Είτε δημιουργείτε έναν γεννήτρια μικρογραφιών για μια πύλη διαχείρισης εγγράφων είτε χρειάζεστε μια γρήγορη λήψη ενός συμβολαίου για ένα email, η μετατροπή ενός DOCX σε εικόνα PNG είναι μια συνηθισμένη, μερικές φορές επίπονη εργασία.  
@@ -234,8 +230,3 @@ namespace WordToPngDemo
 Πειραματιστείτε με DPI, διατάξεις και streaming ώστε να ταιριάζουν στις συγκεκριμένες ανάγκες σας—είτε δημιουργείτε μια web υπηρεσία που επιστρέφει μικρογραφίες άμεσα είτε έναν επιτραπέζιο batch‑converter για αρχειοθέτηση.  
 
 Έχετε ερωτήσεις σχετικά με τη διαχείριση μεγάλων
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

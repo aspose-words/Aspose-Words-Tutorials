@@ -23,10 +23,6 @@ title: docx を markdown として保存 – Aspose.Words を使用した完全�
 url: /ja/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown に保存 – Aspose.Words を使用した完全な C# ガイド
 
 Word のレポートを軽量な Markdown ファイルに変換したい **save docx as markdown** が必要だったけど、手作業が多くなるライブラリはどれか分からない…という経験はありませんか？ あなただけではありません。多くのプロジェクトで、Word のレポートを画像を保持したまま軽量な Markdown に変換し、元のレイアウトもできるだけ残す必要があります。良いニュースは、Aspose.Words を使えば **convert word to markdown** が可能で、ドキュメント内のすべての画像を抽出し、**export docx as markdown** を一度の操作で実行できることです。
@@ -246,8 +242,3 @@ class Program
 これで **save docx as markdown** を Aspose.Words で実装するための実戦パターンが手に入りました。コールバックで **extract images from word** し、クリーンな `assets` ディレクトリに保存する手順が含まれています。ドキュメント生成ツール、静的サイトパイプライン、あるいはレポートを軽量な Markdown でアーカイブしたい場合でも、このアプローチはスケーラブルに機能します。
 
 フォルダ全体を **convert word to markdown** したり、コールバックでファイル名を自由にリネームしたり、さらには別の保存先に切り替えることも簡単です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Comment créer un document Word en C# avec un bouton de commande ActiveX
 url: /fr/net/working-with-oleobjects-and-activex/how-to-create-word-document-c-with-an-activex-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document Word C# avec un bouton de commande ActiveX
 
 Si vous devez **créer un document Word C#** contenant un bouton interactif, ce guide vous montre exactement comment faire. À la fin des deux premières phrases, vous connaîtrez l'approche globale, et les étapes suivantes vous guideront à travers chaque ligne de code que vous devez écrire.
@@ -198,8 +194,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Comment ajouter un bouton ActiveX dans un document Word avec Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Créer un document Word avec bouton ActiveX – Guide C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

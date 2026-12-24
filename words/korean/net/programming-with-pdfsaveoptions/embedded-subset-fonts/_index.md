@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서에 하위 집합 글꼴 포함
 
 ## 소개
@@ -91,15 +85,3 @@ Aspose.Words for .NET은 문서에 사용된 모든 TrueType 글꼴에 대한 �
 
 ### 내 PDF에 어떤 글꼴이 포함되어 있는지 어떻게 확인할 수 있나요?
 Adobe Acrobat Reader에서 PDF를 열고 글꼴 탭의 속성을 확인하여 포함된 글꼴을 확인할 수 있습니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

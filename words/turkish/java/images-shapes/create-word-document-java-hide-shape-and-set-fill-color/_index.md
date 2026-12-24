@@ -36,10 +36,6 @@ title: Java ile Word belgesi oluştur – şekli gizle ve dolgu rengini ayarla
 url: /tr/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Word belgesi oluştur – şekli gizle ve dolgu rengini ayarla
 
 If you need to **create word document java** with programmatic shape handling, this tutorial shows you how. You will learn to insert a shape, set its fill color, and hide the shape in Word using Aspose.Words for Java.
@@ -150,8 +146,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Java ile Word Belgesi Oluştur – Gölge Efektiyle Dikdörtgen Şekil Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluştur](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

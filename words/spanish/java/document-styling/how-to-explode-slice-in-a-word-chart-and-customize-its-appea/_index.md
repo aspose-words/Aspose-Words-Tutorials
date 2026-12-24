@@ -35,10 +35,6 @@ title: Cómo separar una porción en un gráfico de Word y personalizar su apari
 url: /es/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo explotar una porción en un gráfico de Word y personalizar su apariencia
 
 Si necesitas **cómo explotar una porción** en un gráfico de Word, esta guía te muestra exactamente cómo hacerlo. Ya sea que estés preparando una presentación de ventas o un informe financiero, explotar una porción de un gráfico circular o ajustar el agujero de un gráfico de rosquilla puede hacer que los datos más importantes destaquen. En las siguientes secciones también aprenderás a **modificar gráficos en Word**, **explotar una porción de gráfico circular**, **cambiar el tamaño del agujero de la rosquilla** y **personalizar documentos de Word con gráficos** usando Aspose.Words for Java.
@@ -221,8 +217,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Insert Bubble Chart In Word Document](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

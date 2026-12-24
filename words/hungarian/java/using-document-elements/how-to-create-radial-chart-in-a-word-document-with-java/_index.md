@@ -35,10 +35,6 @@ title: Hogyan hozhatunk létre radiális diagramot egy Word dokumentumban Java s
 url: /hu/java/using-document-elements/how-to-create-radial-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk radiális diagramot Word dokumentumban Java-val
 
 Ha Word dokumentumban kell radiális diagramot létrehoznod, ez az útmutató pontos lépéseket mutat. Emellett megtanulod, hogyan adj hozzá diagram adatcímkéket és hogyan szúrj be sorozat adatokat, hogy a diagram készen álljon a bemutatásra.
@@ -189,8 +185,3 @@ Fedezd fel a kapcsolódó témákat, például **hogyan szúrj be diagramot** k�
 - [Hogyan készítsünk oszlopdiagramot Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word dokumentum létrehozása Java‑val – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Alapértelmezett beállítások megadása adatcímkékhez egy diagramon](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

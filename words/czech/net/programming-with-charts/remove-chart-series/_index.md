@@ -55,23 +55,11 @@ og_description: Krok‑za‑krokem průvodce, jak odstranit datovou řadu z graf
 og_image_alt: Průvodce ukazující, jak smazat konkrétní datovou řadu ze sloupcového grafu ve Word dokumentu pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odeberte řadu grafu z Word Documentu pomocí Aspose.Words pro .NET
 Tento tutoriál ukazuje, jak vytvořit Word dokument, přidat sloupcový graf pomocí DocumentBuilder a poté smazat konkrétní datovou řadu z tohoto grafu pomocí metody ChartSeriesCollection.RemoveAt. Na konci budete mít uložený dokument s odstraněnou nechtěnou řadou, což vám poskytne přesnou kontrolu nad obsahem grafu přímo z .NET kódu.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -111,12 +99,3 @@ A: Kód funguje pro jakýkoli typ grafu, který podporuje kolekci `Series`; sta�
 
 **Q: Pokud odstraním jedinou řadu v grafu, bude graf stále správně uložen?**  
 A: Graf s nulovým počtem řad je stále platný `Shape` a bude uložen, ale v výsledném dokumentu se zobrazí prázdný.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

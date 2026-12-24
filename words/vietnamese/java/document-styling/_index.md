@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểu dáng tài liệu
-
 
 Aspose.Words for Java cung cấp các công cụ mạnh mẽ để định dạng tài liệu, cho phép các nhà phát triển cải thiện giao diện và bố cục của tài liệu một cách dễ dàng. Trong các hướng dẫn toàn diện này, chúng ta sẽ đi sâu vào nghệ thuật định dạng tài liệu bằng Aspose.Words for Java, tập trung vào các tùy chọn định dạng khác nhau để tạo ra các tài liệu hấp dẫn về mặt thị giác và chuyên nghiệp. Từ việc điều chỉnh kiểu phông chữ, màu sắc và kích thước đến tùy chỉnh khoảng cách và căn chỉnh đoạn văn, các hướng dẫn này bao gồm toàn bộ các khả năng định dạng tài liệu. Cho dù bạn là người mới bắt đầu hay là nhà phát triển có kinh nghiệm, các hướng dẫn từng bước này sẽ giúp bạn thành thạo định dạng tài liệu và đưa kỹ năng xử lý tài liệu của bạn lên một tầm cao mới.
 
@@ -62,13 +55,3 @@ Tìm hiểu cách tạo kiểu cho chú thích trong tài liệu Word bằng Asp
 Tìm hiểu cách điều chỉnh khoảng cách chú thích trong tài liệu DOCX bằng Aspose.Words cho Java. Hướng dẫn chi tiết kèm mã nguồn.
 ### [Cách chỉnh sửa chú thích trong Java với Aspose.Words](./how-to-edit-footnote-in-java-with-aspose-words/)
 Tìm hiểu cách chỉnh sửa chú thích trong tài liệu Java bằng Aspose.Words. Hướng dẫn chi tiết với mã nguồn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

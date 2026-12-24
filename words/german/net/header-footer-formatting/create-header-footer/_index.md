@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein Word-Dokument mit Kopf- und Fußzeile mit Aspose.Words
 
 Dieses Beispiel zeigt, wie Sie mit Aspose.Words für .NET ein Word-Dokument mit primärer Kopf- und Fußzeile erstellen. Die Anleitung führt Sie durch die Initialisierung eines neuen Dokuments, den Wechsel zu den Kopf- und Fußzeilenbereichen, das Hinzufügen von benutzerdefiniertem Text und das Speichern des Dokuments im DOCX-Format. Dank der leistungsstarken DocumentBuilder-Klasse ermöglicht Aspose.Words die nahtlose und effiziente Bearbeitung von Word-Dokumenten. Ob Sie Branding-Elemente oder Seitenzahlen hinzufügen – dieses Beispiel bietet die Grundlage für die programmgesteuerte Anpassung von Word-Dokumenten.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/create-header-footer" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 1. Download Aspose.Words für .NET: Holen Sie sich die neueste Version von der [Aspose-Veröffentlichungsseite](https://releases.aspose.com/words/net/).  
 2. Installieren Sie Aspose.Words:  
@@ -40,12 +28,3 @@ Dieses Beispiel zeigt, wie Sie mit Aspose.Words für .NET ein Word-Dokument mit 
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

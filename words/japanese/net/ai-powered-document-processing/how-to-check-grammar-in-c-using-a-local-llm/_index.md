@@ -21,10 +21,6 @@ title: ローカルLLMを使用してC#で文法をチェックする方法
 url: /ja/net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でローカルLLMを使って文法をチェックする方法
 
 C#プロジェクトを離れずにWord文書の**文法チェック**をしたことがありますか？ あなただけではありません—開発者は常に「チャットボットを動かすのと同じコードで校正を自動化できるか？」と尋ねます。短い答えは「はい」です。DOCXを読み込み、テキストを抽出し、ローカルでホストされた大規模言語モデル（LLM）に渡すことで、即座に文法修正が得られ、洗練された結果をそのままファイルに書き戻すことができます。
@@ -259,8 +255,3 @@ Writing corrected text to new document...
 ## プロのコツとベストプラクティス
 
 - **クライアントをキャッシュ**: 同じ `HttpClient` インスタンスを再利用することで、 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Jak vytvořit ActiveX tlačítko příkazu ve Wordu pomocí C#
 url: /cs/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit tlačítko příkazu ActiveX ve Wordu pomocí C#
 
 Pokud potřebujete **vytvořit tlačítko příkazu ActiveX** uvnitř souboru Word, tento průvodce vám ukáže přesné kroky. Pomocí Aspose.Words pro .NET můžete tlačítko přidat, umístit a nakonfigurovat kompletně z C# kódu.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Word dokument pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Vytvořit obdélníkový tvar ve Wordu s Aspose.Words – krok za krokem průvodce](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Vytvořit Word dokument s tabulkou pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 如何在 Java 中執行 Markdown 到 DOCX 的轉換
 url: /zh-hant/java/document-conversion-and-export/how-to-perform-markdown-to-docx-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中執行 markdown 轉換為 docx
 
 如果您需要在 Java 中可靠的 **markdown 轉換為 docx**，本指南會一步步教您完成。您還會學習 **如何在轉換時保留文字格式**，包括底線文字。
@@ -298,7 +294,6 @@ Conversion succeeded: /path/to/YOUR_DIRECTORY/result.docx
 
 您現在已具備一套穩固、可投入生產環境的解決方案
 
-
 ## 接下來應該學什麼？
 
 以下教學與本指南所示技術密切相關，能進一步擴展您的能力。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -306,8 +301,3 @@ Conversion succeeded: /path/to/YOUR_DIRECTORY/result.docx
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

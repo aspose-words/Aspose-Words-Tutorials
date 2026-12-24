@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flera sektioner
 
 ## Introduktion
@@ -109,8 +103,6 @@ Du kan filtrera och hämta olika typer av SDT:er genom att justera `NodeType` pa
 ### Var kan jag få mer hjälp med Aspose.Words för .NET?
 För ytterligare stöd kan du besöka [Aspose.Words supportforum](https://forum.aspose.com/c/words/8).
 
-
-
 ### Exempel på källkod för Multi Section med Aspose.Words för .NET 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 Det var allt! Du har framgångsrikt hämtat och bearbetat taggar för strukturerade dokument med flera sektioner i ditt Word-dokument med hjälp av Aspose.Words för .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

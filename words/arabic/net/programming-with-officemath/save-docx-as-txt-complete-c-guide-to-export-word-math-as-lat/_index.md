@@ -22,10 +22,6 @@ title: حفظ ملف docx كملف txt – دليل C# الكامل ل
 url: /ar/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كملف txt – دليل C# الكامل لتصدير معادلات Word كـ LaTeX
 
 هل احتجت يومًا إلى **حفظ docx كملف txt** مع الحفاظ على تلك المعادلات المزعجة؟ لست وحدك. في العديد من المشاريع—سواء كنت تبني أرشيفًا قابلاً للبحث، أو تغذي خط أنابيب تعلم الآلة، أو تحتاج فقط إلى تفريغ نصي سريع—فقدان رموز الرياضيات أمر مؤلم حقًا.  
@@ -181,8 +177,3 @@ using (FileStream fs = new FileStream("output.txt", FileMode.Create, FileAccess.
 لا تتردد في التجربة: جرّب التصدير إلى Markdown (`.md`) بتغيير امتداد الملف وتعديل `TxtSaveOptions`، أو اجمع هذا النهج مع توليد PDF للحصول على تدفق عمل مزدوج الإخراج. الاحتمالات لا حصر لها، وAspose.Words يتولى الجزء الصعب لتتمكن من التركيز على منطق تطبيقك.
 
 هل لديك أسئلة حول التعامل مع الجداول، الصور، أو ترقيم المعادلات المخصص؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

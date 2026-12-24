@@ -53,10 +53,6 @@ title: 将 docx 转换为 txt 并将 Word 中的公式导出为 LaTeX – 完整
 url: /zh/python/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 txt – 导出 Word 方程为 LaTeX
 
 是否曾经需要 **convert docx to txt**，但担心精美的公式会消失？你并不孤单。许多开发者在尝试从包含 Office Math 的 Word 文件中提取纯文本时都会遇到这个问题。好消息是？只需几行 Python 代码和 Aspose.Words，你就可以 **export equations from word** 为干净的 LaTeX，然后 **save word as txt** 而不丢失任何符号。
@@ -222,8 +218,3 @@ for filename in os.listdir(input_dir):
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程演示的技巧之上。每个资源都包含完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
 - [将文档保存为 Txt – 在 C# 中导出 Word Math 为 LaTeX](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pindahkan Ke Sel Tabel Di Dokumen Word
 
 ## Perkenalan
@@ -103,16 +97,3 @@ Ya, `DocumentBuilder` memungkinkan Anda menyisipkan gambar, tabel, dan elemen la
 
 ### Bagaimana cara menyimpan dokumen yang sudah dimodifikasi?
 Gunakan `Save` metode dari `Document` kelas untuk menyimpan perubahan Anda. Misalnya: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

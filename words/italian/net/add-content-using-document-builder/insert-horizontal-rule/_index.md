@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un documento Word con la regola orizzontale
 Questo esempio illustra l'utilizzo di Aspose.Words per .NET per creare un documento Word e aggiungere una riga orizzontale utilizzando DocumentBuilder. Seguite i passaggi seguenti per imparare a formattare i vostri documenti in modo efficace.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 1. Installa Aspose.Words: usa NuGet Package Manager in Visual Studio.
    - Apri il progetto in Visual Studio.
@@ -35,17 +23,6 @@ Questo esempio illustra l'utilizzo di Aspose.Words per .NET per creare un docume
    using Aspose.Words.Drawing;
    ```
 
-
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

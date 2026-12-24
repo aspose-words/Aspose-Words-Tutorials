@@ -63,10 +63,6 @@ title: Créer un document Word vierge avec une forme d'ellipse cachée
 url: /fr/java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge avec une forme d'ellipse masquée
 
 Si vous devez **créer un document Word vierge** contenant une forme que vous ne voulez pas voir apparaître dans la mise en page, ce guide vous montre exactement comment procéder. En utilisant Aspose.Words pour .NET, vous pouvez insérer programmétiquement une ellipse puis masquer la forme afin que le document reste visuellement vide tout en conservant les données de la forme.
@@ -236,8 +232,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Créer une forme rectangulaire dans Word avec Aspose.Words – Guide étape par étape](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

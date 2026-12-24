@@ -53,10 +53,6 @@ title: Mengonversi docx ke markdown – Panduan Lengkap untuk Pengembang Java
 url: /id/java/document-converting/convert-docx-to-markdown-complete-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to markdown – Panduan Lengkap untuk Pengembang Java
 
 Pernahkah Anda perlu **convert docx to markdown** tetapi tidak yakin perpustakaan mana yang dapat menangani tabel tanpa kehilangan format? Menurut pengalaman saya, jawabannya seringkali “gunakan SDK komersial yang melakukan pekerjaan berat,” dan Aspose.Words for Java sangat cocok. Tutorial ini menunjukkan secara tepat cara **save word as markdown**, menjaga tabel Anda tetap utuh, dan menyesuaikan perilaku **markdown conversion tables**.
@@ -282,8 +278,3 @@ Cobalah, sesuaikan opsi, dan biarkan pipeline dokumentasi Anda berjalan lebih la
 - [Convert docx to markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Simpan Gambar Word – Convert Word ke Markdown dengan Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Cara Mengekspor LaTeX dari Word: Convert DOCX ke Markdown & Simpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

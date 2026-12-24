@@ -36,10 +36,6 @@ title: Δημιουργήστε κενό έγγραφο Word και προσθέ
 url: /el/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής εγγράφου Word και προσθήκη σκιάς σε σχήμα με Python
 
 Αν χρειάζεστε **να δημιουργήσετε κενό έγγραφο Word** με το Aspose.Words for Python, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα ανακαλύψετε επίσης **πώς να προσθέσετε σκιά** σε ένα σχήμα, **να εφαρμόσετε το εφέ σκιάς**, και **να αλλάξετε τη διαφάνεια της σκιάς** για επαγγελματική εμφάνιση.
@@ -206,8 +202,3 @@ if __name__ == "__main__":
 - [Δημιουργία κενής εγγράφου Word και προσθήκη σκιάς σε σχήμα – Πλήρης Οδηγός Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [Πώς να προσθέσετε σκιά σε σχήμα Word χρησιμοποιώντας Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Προσθήκη σκιάς σε σχήμα στο Word με Python – Πλήρης Οδηγός](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

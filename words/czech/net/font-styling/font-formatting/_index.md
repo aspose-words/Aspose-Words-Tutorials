@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte formátování písma ve Wordu pomocí Aspose.Words
 
 Tato příručka poskytuje jednoduchý příklad vytvoření a formátování dokumentu Word pomocí Aspose.Words pro .NET. Naučíte se přizpůsobit vlastnosti písma, jako je velikost, styl a barva, a poté do dokumentu napsat text. Podrobné pokyny usnadňují začátečníkům i zkušeným vývojářům začlenění Aspose.Words do jejich aplikací.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/font-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci 
 1. Předpoklady: Ujistěte se, že máte na svém počítači nainstalováno rozhraní .NET.
 2. Nainstalujte Aspose.Slova: 
@@ -37,13 +25,3 @@ Tato příručka poskytuje jednoduchý příklad vytvoření a formátování do
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

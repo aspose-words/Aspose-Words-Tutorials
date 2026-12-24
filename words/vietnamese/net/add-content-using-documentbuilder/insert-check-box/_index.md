@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Trường Biểu Mẫu Hộp Kiểm vào Tài liệu Word bằng Aspose.Words
 Hướng dẫn này chỉ cách tạo một tài liệu Word mới và sử dụng DocumentBuilder của Aspose.Words for .NET để chèn một trường biểu mẫu hộp kiểm. Bằng cách làm theo các bước, bạn sẽ thấy mã chính xác cần thiết để thêm yếu tố tương tác và sau đó lưu tài liệu vào tệp. Đây là cách nhanh chóng để tạo các tệp Word có biểu mẫu đơn giản một cách lập trình.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Đầu tiên tải tài liệu (ví dụ, `Document doc = new Document("Exist
 
 **Q: Làm sao tôi có thể đọc trạng thái của hộp kiểm đã chèn sau khi tài liệu được lưu?**
 A: Lấy trường biểu mẫu bằng `doc.Range.FormFields["CheckBox"]` và kiểm tra thuộc tính `Checked` của nó để xem nó có được chọn hay không.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

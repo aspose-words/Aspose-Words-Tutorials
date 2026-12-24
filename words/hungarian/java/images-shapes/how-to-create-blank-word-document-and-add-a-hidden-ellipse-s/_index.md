@@ -52,10 +52,6 @@ title: Hogyan hozzunk létre üres Word-dokumentumot, és adjunk hozzá egy rejt
 url: /hu/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre üres Word dokumentumot és adjunk hozzá egy rejtett ellipszis alakzatot C#‑ban
 
 Ha **üres Word dokumentumot** kell létrehoznod, amely egy láthatatlan grafikát tartalmaz, ez az útmutató pontosan megmutatja, hogyan. A tutorial végére egy .docx fájlt kapsz, amely látszólag üres, de valójában egy ellipszis alakzatot tárol, amely rejtve van a megjelenítésben.
@@ -232,8 +228,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
 - [Word dokumentum létrehozása árnyékolt téglalappal – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

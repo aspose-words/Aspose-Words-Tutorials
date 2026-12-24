@@ -21,10 +21,6 @@ title: 如何從 DOCX 匯出 LaTeX – 使用 C# 將 Word 轉換為 Markdown
 url: /zh-hant/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-markdown-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 DOCX 匯出 LaTeX – 使用 C# 將 Word 轉換為 Markdown
 
 有沒有想過 **how to export LaTeX** 從 Word 文件時需要乾淨的 Markdown 檔案？你並不是唯一遇到這個問題的人。許多開發者在轉換過程中會遇到方程式消失或變成亂碼圖片的情況。好消息是？只要幾行 C# 程式碼加上正確的儲存選項，就能把每個數學公式保留為正確的 LaTeX，並且仍然得到格式優美的 Markdown 檔案。
@@ -215,8 +211,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 如果您遇到任何問題——例如方程式遺失或圖片尺寸異常——請回顧技巧部分或在下方留言。祝轉換愉快！ 
 
 ![顯示從 DOCX 轉換為 Markdown 並匯出 LaTeX 流程的圖示 – how to export latex](https://example.com/convert-flow.png "說明在將 DOCX 轉換為 Markdown 時如何匯出 latex 的圖示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

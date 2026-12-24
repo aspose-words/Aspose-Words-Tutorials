@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Игнорировать текст внутри Вставить изменения
 
 ## Введение
@@ -101,14 +95,3 @@ doc.Range.Replace(regex, "*", options);
 
 ### Существует ли форум сообщества для обсуждения вопросов, связанных с Aspose.Words for .NET?
 Да, вы можете посетить [Форум Aspose.Words](https://forum.aspose.com/c/words/8) для поддержки сообщества и обсуждений.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

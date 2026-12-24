@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat File Chm Dalam Dokumen Word
 
 ## Perkenalan
@@ -130,15 +124,3 @@ Ya, Anda dapat membuat skrip atau fungsi untuk mengotomatiskan proses pemuatan d
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words untuk .NET?
 
 Anda dapat mengunjungi [dokumentasi](https://reference.aspose.com/words/net/) untuk informasi dan contoh yang lebih rinci.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

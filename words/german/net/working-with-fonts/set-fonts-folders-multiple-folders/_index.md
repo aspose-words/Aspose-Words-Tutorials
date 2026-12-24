@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftartenordner festlegen Mehrere Ordner
 
 ## Einführung
@@ -109,14 +103,3 @@ Es gibt keine strikte Begrenzung für die Anzahl der Schriftartenordner. Achten 
 
 ### Wie kann ich überprüfen, welche Schriftarten in meinem Dokument verwendet werden?
 Sie können die `FontSettings.GetFontsSources` Methode zum Abrufen und Überprüfen der aktuell für Ihr Dokument festgelegten Schriftartquellen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

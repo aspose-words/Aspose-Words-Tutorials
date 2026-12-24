@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với bản sửa đổi
 
 Hướng dẫn Xử lý từ với Bản sửa đổi hướng dẫn bạn qua các tính năng của Xử lý từ với bản sửa đổi trong Aspose.Words cho .NET. Các hướng dẫn này chỉ cho bạn cách thêm, chấp nhận, từ chối và xem bản sửa đổi trong tài liệu Word. Bạn cũng sẽ học cách duyệt bản sửa đổi, truy xuất thông tin chi tiết về từng bản sửa đổi và thực hiện các thao tác nâng cao như hợp nhất bản sửa đổi.
@@ -33,14 +27,3 @@ Cho dù bạn là người mới bắt đầu hay là nhà phát triển có kin
 | [Truy cập Phiên bản sửa đổi](./access-revised-version/) Tìm hiểu cách truy cập và hiển thị phiên bản đã sửa đổi của tài liệu bằng Aspose.Words cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để quản lý tài liệu liền mạch. |
 | [Di chuyển nút trong tài liệu được theo dõi](./move-node-in-tracked-document/) | Tìm hiểu cách di chuyển các nút trong tài liệu Word được theo dõi bằng Aspose.Words cho .NET với hướng dẫn chi tiết từng bước của chúng tôi. Hoàn hảo cho các nhà phát triển. |
 | [Sửa đổi hình dạng](./shape-revision/) | Tìm hiểu cách xử lý các bản sửa đổi hình dạng trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn toàn diện này. Làm chủ việc theo dõi các thay đổi, chèn hình dạng và nhiều hơn nữa. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

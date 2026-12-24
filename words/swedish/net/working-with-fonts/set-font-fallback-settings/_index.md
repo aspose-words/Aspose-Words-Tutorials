@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange alternativa teckensnittsinställningar
 
 ## Introduktion
@@ -124,14 +118,3 @@ XML-filen kan skapas med valfri textredigerare. Den bör följa strukturen som v
 ### F5: Finns det stöd för Aspose.Words?
 
 Ja, du kan hitta stöd på [Aspose.Words supportforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

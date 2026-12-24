@@ -55,10 +55,6 @@ title: Créer un document Word vierge avec Java – Guide complet d'Aspose.Words
 url: /fr/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge avec Java – Guide complet Aspose.Words
 
 Vous vous êtes déjà demandé **comment créer un document Word vierge** de façon programmatique tout en contrôlant la visibilité des formes ? Vous n'êtes pas seul. Que vous ayez besoin d’une toile blanche pour un modèle de rapport ou que vous construisiez un moteur de publipostage, démarrer avec un document vierge est la première étape de tout projet d’automatisation Word.
@@ -251,13 +247,7 @@ N’hésitez pas à modifier les dimensions, les couleurs ou même à masquer pl
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

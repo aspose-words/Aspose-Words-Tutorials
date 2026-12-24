@@ -52,10 +52,6 @@ title: Hur du lägger till en form i Word‑dokument med Aspose.Words för Java
 url: /sv/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till form i Word‑dokument med Aspose.Words för Java
 
 Om du behöver **lägga till form i Word**‑dokument programatiskt, gör Aspose.Words för Java det enkelt. I den här guiden kommer du att lära dig **hur man infogar en form**, kontrollera dess synlighet och **hur man döljer en form** så att den slutliga filen ser exakt ut som du förväntar dig.
@@ -225,8 +221,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 - [Skapa ett Word‑dokument programatiskt, lägg till och dölj en form i Java med Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Hur man döljer en form i ett Word‑dokument med Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Skapa ett tomt .docx‑Word‑dokument och lägg till en dold rektangulär form med Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الالتقاط بالشبكة في مستند Word
 
 ## مقدمة
@@ -146,14 +140,3 @@ doc.Save(dataDir + "Paragraph.SnapToGrid.docx");
 
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Words لـ .NET؟
 قم بزيارة [التوثيق](https://reference.aspose.com/words/net/) لمزيد من المعلومات والأمثلة التفصيلية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

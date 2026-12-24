@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear encabezado y pie de página
 
 ## Introducción
@@ -196,15 +190,3 @@ Puede encontrar documentación completa en el [Página de documentación de la A
 ### ¿Hay soporte disponible para Aspose.Words?
 
 Sí, Aspose ofrece soporte a través de su [foro de soporte](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: 將 Word 另存為 Markdown – 使用 Aspose.Words 的完整指南
 url: /zh-hant/java/document-conversion-and-export/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 儲存為 Markdown – 使用 Aspose.Words 的完整指南
 
 如果您需要 **save Word as Markdown**，本指南將為您展示一個可直接執行的解決方案。您將看到如何 **convert docx to markdown**，將表格匯出為 HTML，並透過單一 API 呼叫產生乾淨的 Markdown 檔案。
@@ -301,8 +297,3 @@ saveOpts.setExportAsHtml(MarkdownExportAsHtml.TABLES_AS_MARKDOWN);
 
 - [儲存 Word 圖片 – 使用 Aspose 轉換 Word 為 Markdown](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [將 docx 轉換為 markdown – 使用 Aspose.Words 匯出數學方程式為 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

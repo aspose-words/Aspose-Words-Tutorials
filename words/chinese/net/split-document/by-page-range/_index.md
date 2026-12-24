@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按页面范围拆分 Word 文档
 
 ## 介绍
@@ -98,15 +92,3 @@ Aspose.Words 提供了多种方法来操作文档的节。您可以通过识别�
 ### Aspose.Words for .NET 除了支持 DOCX 之外还支持其他格式吗？
 
 当然！Aspose.Words for .NET 支持多种格式，包括 DOC、PDF、HTML 等。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

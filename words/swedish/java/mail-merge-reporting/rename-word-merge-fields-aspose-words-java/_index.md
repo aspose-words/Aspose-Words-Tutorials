@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här byter du namn på sammanslagningsfält i Word med Aspose.Words för Java: En utvecklarguide
 
 ## Introduktion
@@ -221,13 +214,3 @@ Att byta namn på kopplingsfält i Word-dokument med Aspose.Words för Java är 
 - **Stöd**: [Få hjälp](https://forum.aspose.com/c/words/10)
 
 Genom att följa den här handledningen kommer du att vara väl rustad för att byta namn på kopplingsfält i Word-dokument med hjälp av Aspose.Words för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przenieś do nagłówków i stopek w dokumencie Word
 
 ## Wstęp
@@ -125,15 +119,3 @@ Za pomocą tabel, obrazów i różnych opcji formatowania udostępnianych przez 
 
 ### Gdzie mogę znaleźć więcej przykładów i poradników?
 Sprawdź [dokumentacja](https://reference.aspose.com/words/net/) i [forum wsparcia](https://forum.aspose.com/c/words/8) aby zobaczyć więcej przykładów i uzyskać wsparcie społeczności.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

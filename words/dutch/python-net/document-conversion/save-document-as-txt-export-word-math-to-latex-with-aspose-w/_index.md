@@ -22,10 +22,6 @@ title: Document opslaan als TXT – Word‑wiskunde exporteren naar LaTeX met As
 url: /nl/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als TXT – Word-wiskunde exporteren naar LaTeX met Aspose.Words
 
 Heb je ooit **document opslaan als txt** moeten doen, maar was je bang dat je Office Math‑vergelijkingen in een rommelig geheel zouden veranderen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze proberen *Word naar txt* te *converteren* en de vergelijkingen leesbaar te houden. Het goede nieuws? Met Aspose.Words voor Python kun je die vergelijkingen exporteren als nette LaTeX, waardoor het resulterende tekstbestand zowel mens‑vriendelijk als klaar voor verdere verwerking is.
@@ -172,8 +168,3 @@ Vanaf hier kun je **Word naar txt** in bulk **converteren**, het script integrer
 Heb je meer vragen over *hoe je wiskunde exporteert* vanuit andere formaten, of heb je hulp nodig bij het aanpassen van het script voor jouw specifieke workflow? Laat een reactie achter, en happy coding! 
 
 ![Een Word‑document opslaan als een TXT‑bestand met LaTeX‑wiskunde‑export](https://example.com/images/save-doc-txt-latex.png "Afbeelding die het output.txt‑bestand toont met LaTeX‑vergelijkingen na conversie – document opslaan als txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

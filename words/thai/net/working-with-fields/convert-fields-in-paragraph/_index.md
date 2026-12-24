@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงฟิลด์ในย่อหน้า
 
 ## การแนะนำ
@@ -99,14 +93,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
 
 ### ฉันสามารถย้อนกลับการเปลี่ยนแปลงหลังจากยกเลิกการเชื่อมโยงฟิลด์ได้ไหม
 ไม่ เมื่อยกเลิกการเชื่อมโยงฟิลด์และแปลงเป็นข้อความธรรมดาแล้ว คุณไม่สามารถเปลี่ยนกลับเป็นฟิลด์ได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

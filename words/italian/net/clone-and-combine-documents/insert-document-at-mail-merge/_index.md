@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci documento durante la stampa unione
 
 ## Introduzione
@@ -160,14 +154,3 @@ Sì, Aspose.Words supporta vari formati di file, tra cui DOCX, PDF e altri.
 
 ### Come gestisco gli errori durante il processo di inserimento dei documenti?
 Implementare la gestione degli errori nel gestore di callback per gestire eventuali eccezioni che potrebbero verificarsi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

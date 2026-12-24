@@ -54,10 +54,6 @@ title: Word dokumentum konvertálása hozzáférhető PDF-be az Aspose.Words seg
 url: /hu/net/programming-with-pdfsaveoptions/convert-word-to-accessible-pdf-with-aspose-words-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word konvertálása hozzáférhető PDF‑be – Teljes Aspose.Words útmutató
 
 Szükséged van **Word konvertálására hozzáférhető PDF‑be**? Nem vagy egyedül. Sok fejlesztő küzd azzal, hogy egy `.docx`‑et PDF/UA‑2 hozzáférhetőségi szabványoknak megfelelő PDF‑vé alakítson, különösen akkor, amikor a kimenetnek automatikus auditokon is át kell mennie. Ebben az útmutatóban egy tiszta, vég‑től‑végig megoldást mutatunk be, amely pontosan ezt teszi – az Aspose.Words for .NET használatával, egy bevált könyvtárral, amely a nehéz feladatokat helyetted elvégzi.
@@ -240,15 +236,8 @@ Ezek a tippek biztosítják, hogy **dokumentum hozzáférhetőségi** pipeline�
 
 Néha szükség van arra, hogy egy adott bekezdést *jegyzet*‑ként jelöljük a segítő technológiák számára. Íme egy gyors mód arra, hogy egyedi címkét injektálj a mentés előtt:
 
-
-
 ## Mit tanulj meg legközelebb?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tovább építik a jelen útmutatóban bemutatott technikákat. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy mesteri szinten saját projektjeidben is alkalmazhasd az API funkciókat és alternatív megvalósítási megközelítéseket.
 
 - [Convert Word Document To PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

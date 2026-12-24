@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πεδίου χρησιμοποιώντας το Field Builder
 
 ## Εισαγωγή
@@ -125,14 +119,3 @@ doc.Save(dataDir + "InsertFieldWithFieldBuilder.docx");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Words;
 Για οποιεσδήποτε ερωτήσεις ή υποστήριξη, επισκεφθείτε το φόρουμ υποστήριξης του Aspose.Words [εδώ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

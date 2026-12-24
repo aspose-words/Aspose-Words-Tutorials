@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวเลือกการจัดการช่องว่าง
 
 ## การแนะนำ
@@ -120,14 +114,3 @@ Aspose.Words มุ่งเน้นที่ช่องว่างนำห�
 
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ .NET ได้จากที่ไหน  
 คุณสามารถเยี่ยมชม [เอกสารประกอบ Aspose.Words](https://reference.aspose.com/words/net/) สำหรับข้อมูลและทรัพยากรโดยละเอียดเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

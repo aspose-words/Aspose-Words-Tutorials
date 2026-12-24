@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter arquivo de texto em documento do Word
 
 ## Introdução
@@ -74,14 +68,3 @@ Sim, você pode processar em lote vários arquivos de texto usando as APIs do As
 
 ### Onde posso encontrar mais recursos e suporte para o Aspose.Words?
 Visite o [Documentação do Aspose.Words](https://reference.aspose.com/words/net/) e [fórum de suporte](https://forum.aspose.com/c/words/8) para mais informações e assistência.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

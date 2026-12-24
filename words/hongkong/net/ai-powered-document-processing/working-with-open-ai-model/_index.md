@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用開放的人工智慧模型
 
 ## 介紹
@@ -152,14 +146,3 @@ Aspose.Words for .NET 是一個強大的程式庫，使開發人員能夠以程�
 
 ### Aspose.Words 有免費試用版嗎？  
 是的，您可以透過他們的 [網站](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एमएस वर्ड संस्करण सेट करें
 
 ## परिचय
@@ -94,15 +88,3 @@ Aspose.Words for .NET में MS Word संस्करण सेट कर�
 
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/words/net/) अधिक उदाहरण और विस्तृत जानकारी के लिए.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

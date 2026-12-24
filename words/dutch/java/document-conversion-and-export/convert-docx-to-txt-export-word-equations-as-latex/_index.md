@@ -58,10 +58,6 @@ title: Hoe je Aspose gebruikt om docx naar txt te converteren met LaTeX‑vergel
 url: /nl/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe gebruik je Aspose om docx naar txt te converteren met LaTeX‑vergelijkingen
 
 Als je **hoe je Aspose gebruikt** zoekt om een Word .docx‑bestand om te zetten naar platte tekst terwijl elke vergelijking behouden blijft als nette LaTeX, ben je hier aan het juiste adres. Deze tutorial leidt je stap‑voor‑stap door de exacte C#‑stappen, legt uit waarom elke instelling belangrijk is, en geeft praktische tips voor real‑world projecten zoals data‑analyse‑pipelines of static‑site generators.
@@ -259,10 +255,3 @@ Voel je vrij om te experimenteren en je resultaten te delen. Als je tegen een pr
 - [Convert Docx naar Markdown met Aspose Words volledige gids](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Document opslaan als Docx, Markdown naar Word converteren met Java](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Word exporteren naar Markdown Java‑gids met gebruik van Aspose Words](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

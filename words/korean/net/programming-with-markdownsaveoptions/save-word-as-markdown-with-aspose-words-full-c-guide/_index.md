@@ -23,10 +23,6 @@ title: Aspose.Words를 사용하여 Word를 Markdown으로 저장하기 – 전�
 url: /ko/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 저장 – 완전한 C# 워크스루
 
 Word를 **Markdown으로 저장**해야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 풍부한 .docx 파일을 깔끔한 .md 로 변환하면서 이미지까지 유지하려고 할 때 벽에 부딪히곤 합니다. 좋은 소식은? Aspose.Words를 사용하면 몇 줄의 코드로 Word를 Markdown으로 변환하고, Word에서 이미지를 추출하며, 그 이미지를 CDN에 푸시하여 빠르게 제공할 수 있습니다.
@@ -188,8 +184,3 @@ Markdown 참조가 상대 경로가 아니라 전체 URL이라는 점에 주목�
 - 콜백을 확장해 썸네일 생성이나 이미지 메타데이터 추가
 
 코드를 직접 실행해보고, 콜백을 인프라에 맞게 조정한 뒤, 정적 사이트나 문서 파이프라인에서 Markdown 출력이 무거운 작업을 대신하도록 해보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

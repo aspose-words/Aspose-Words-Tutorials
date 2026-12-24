@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Yer İşareti Sonuna Taşı
 
 ## giriiş
@@ -110,7 +104,6 @@ builder.MoveToBookmark("MyBookmark1", false, true);
 
 ## Adım 5: Yer İşareti Sonuna Metin Ekle
 
-
 Yer iminin sonuna geldiğinizde, metin veya başka herhangi bir içerik ekleyebilirsiniz. Basit bir metin satırı ekleyelim:
 
 ```csharp
@@ -120,7 +113,6 @@ builder.Writeln("This is a bookmark.");
 Ve işte bu kadar! Bir yer iminin sonuna başarıyla taşındınız ve oraya metin eklediniz.
 
 ## Adım 6: Belgeyi Kaydedin
-
 
 Son olarak değişikliklerinizi kaydetmeyi unutmayın:
 
@@ -155,15 +147,3 @@ Geçici bir lisansı şuradan alabilirsiniz: [Aspose web sitesi](https://purchas
 ### 5. Aspose.Words for .NET ücretsiz mi?
 
 Aspose.Words for .NET ticari bir üründür, ancak ücretsiz deneme sürümünü şu adresten edinebilirsiniz: [Aspose web sitesi](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

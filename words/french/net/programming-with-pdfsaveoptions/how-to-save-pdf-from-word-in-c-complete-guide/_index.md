@@ -24,10 +24,6 @@ title: Comment enregistrer un PDF depuis Word en C# – Guide complet
 url: /fr/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un PDF depuis Word en C# – Guide complet
 
 Vous êtes-vous déjà demandé **comment enregistrer un PDF** directement à partir d’un document Word sans ouvrir Microsoft Word au préalable ? Vous n’êtes pas seul — les développeurs posent constamment cette question lorsqu’ils doivent automatiser la génération de rapports, la création de factures ou toute tâche de traitement par lots. Dans ce tutoriel, nous allons parcourir une solution pratique qui non seulement vous montre **comment enregistrer un PDF**, mais couvre également **convert word to pdf**, **save docx as pdf**, **create accessible pdf**, et **add tags to pdf** en utilisant la bibliothèque Aspose.Words.
@@ -189,8 +185,3 @@ Vous disposez maintenant d’une réponse solide, de bout en bout, à **how to s
 Prêt pour l’étape suivante ? Essayez d’intégrer cet extrait dans une API ASP.NET Core afin que les utilisateurs puissent télécharger des fichiers DOCX et recevoir des PDFs balisés instantanément. Ou explorez les autres fonctionnalités d’Aspose.Words — comme les filigranes, les signatures numériques ou l’OCR—pour enrichir davantage votre pipeline documentaire.
 
 Bon codage, et que vos PDFs soient toujours à la fois beaux *et* accessibles !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

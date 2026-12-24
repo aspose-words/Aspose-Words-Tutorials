@@ -62,10 +62,6 @@ title: Bädda in bilder som base64 när du konverterar DOCX till Markdown i Java
 url: /sv/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in bilder som base64 när du konverterar DOCX till Markdown i Java
 
 Har du någonsin behövt **embed images as base64** när du konverterar en Word DOCX‑fil till Markdown? Du är inte ensam. Många utvecklare stöter på problem när den genererade Markdownen refererar till externa bildfiler, vilket bryter portabiliteten för statiska‑sidsgeneratorer eller dokumentations‑pipelines.  
@@ -295,10 +291,3 @@ Lycklig kodning, och må din dokumentation alltid förbli portabel och vackert r
 - [Hur man bäddar in bilder i Markdown när man konverterar Docx](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Ladda upp bilder till CDN medan du konverterar Docx till Markdown Full](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Konvertera Docx till Markdown Exportera matematikekvationer till LaTeX med](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

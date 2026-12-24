@@ -52,10 +52,6 @@ title: Cách tạo tài liệu với hình chữ nhật và bóng trong Python
 url: /vi/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu với hình chữ nhật và bóng trong Python
 
 Nếu bạn cần **how to create document** chứa một hình chữ nhật được định dạng, hướng dẫn này cung cấp giải pháp hoàn chỉnh. Bạn sẽ thấy cách **add shadow to shape**, đặt màu cho bóng, và kiểm soát độ dịch chuyển và độ mờ—tất cả bằng Aspose.Words for Python. Khi kết thúc tutorial, bạn có thể tạo một tệp `.docx` trông chuyên nghiệp và sẵn sàng phân phối.
@@ -255,8 +251,3 @@ Sẵn sàng tự động hoá nhiều tài liệu Word hơn? Hãy thử thêm b�
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: LaTeX Matematik Dışa Aktarma ile docx'i txt olarak kaydet – Tam Java 
 url: /tr/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i TXT olarak kaydet – LaTeX Matematik Dışa Aktarma – Tam Java Rehberi
 
 Hiç **docx'i txt olarak nasıl kaydedeceğinizi** merak ettiniz mi ve o sinir bozucu denklemlerin bozulmamasını istediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, Word dosyasında Office Math nesneleri olduğunda ve düz‑metin dışa aktarımı anlamsız karakterler döndürdüğünde bir çıkmaza giriyor.  
@@ -230,13 +226,7 @@ Word denklemlerini LaTeX'e dönüştürmek ya da diğer dosya formatlarıyla ilg
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

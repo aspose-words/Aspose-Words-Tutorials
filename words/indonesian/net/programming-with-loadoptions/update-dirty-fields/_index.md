@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memperbarui Bidang Kotor di Dokumen Word
-
 
 ## Perkenalan
 
@@ -101,15 +94,3 @@ Ya, Aspose.Words adalah pustaka hebat yang menyederhanakan proses manipulasi dok
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words?
 Lihat di sini [dokumentasi](https://reference.aspose.com/words/net/) untuk panduan dan contoh terperinci.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

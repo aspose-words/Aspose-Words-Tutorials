@@ -59,10 +59,6 @@ title: Δημιουργία Προσβάσιμου PDF από το Word – Πλ
 url: /el/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF από Word – Πλήρης Οδηγός Προγραμματισμού
 
 Κάποτε χρειάστηκε να **δημιουργήσετε προσβάσιμα PDF** απευθείας από ένα έγγραφο Word αλλά δεν ήξερες ποιες ρυθμίσεις να ενεργοποιήσεις; Δεν είσαι μόνος σου—πολλοί προγραμματιστές συναντούν πρόβλημα όταν διαπιστώνουν ότι μια απλή κλήση `doc.Save()` δεν ενσωματώνει αυτόματα τις πληροφορίες προσβασιμότητας που απαιτούνται για συμμόρφωση PDF/UA‑2.  
@@ -300,13 +296,7 @@ namespace AccessiblePdfDemo
 
 ![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
 
-
 ## Τι Θα Μάθεις Στη Σειρά;
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

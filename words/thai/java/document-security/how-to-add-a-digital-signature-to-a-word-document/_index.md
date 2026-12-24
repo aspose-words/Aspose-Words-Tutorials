@@ -57,10 +57,6 @@ title: วิธีเพิ่มลายเซ็นดิจิทัลใ�
 url: /th/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มลายเซ็นดิจิทัลในเอกสาร Word
 
 หากคุณต้องการลายเซ็นดิจิทัลสำหรับสัญญา รายงาน หรือเอกสารทางการใด ๆ คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เรียนรู้วิธีลงลายเซ็นไฟล์ Word ด้วยใบรับรอง การกำหนดค่าตัวเลือก XAdES‑EPES และการบันทึกเอกสารที่ลงลายเซ็นโดยไม่ต้องออกจากโครงการ Java ของคุณ  
@@ -205,8 +201,3 @@ signatureOptions.setXmlDsigLevel(XmlDsigLevel.XADES_T);
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Verify Digital Signature with Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

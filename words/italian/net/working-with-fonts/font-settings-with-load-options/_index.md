@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazioni del carattere con opzioni di caricamento
 
 ## Introduzione
@@ -101,14 +95,3 @@ Sì, Aspose.Words per .NET supporta un'ampia gamma di formati di documenti Word,
 
 ### Posso applicare queste impostazioni del carattere a più documenti contemporaneamente?
 Assolutamente! Puoi scorrere più documenti e applicare le stesse impostazioni di font a ciascuno.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

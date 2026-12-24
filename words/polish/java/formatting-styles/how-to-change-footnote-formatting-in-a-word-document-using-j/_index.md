@@ -36,10 +36,6 @@ title: Jak zmienić formatowanie przypisów w dokumencie Word przy użyciu Javy
 url: /pl/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić formatowanie przypisu w dokumencie Word przy użyciu Javy
 
 Jeśli potrzebujesz **zmienić formatowanie przypisu** w dokumencie Word, ten samouczek przeprowadzi Cię krok po kroku przy użyciu Aspose.Words for Java. Niezależnie od tego, czy budujesz pipeline publikacji, czy po prostu potrzebujesz **jak edytować wygląd przypisu** programowo, poniższe rozwiązanie obejmuje wszystko, od wczytania pliku po zapisanie zaktualizowanej wersji.
@@ -199,8 +195,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Przetwarzanie tekstu z przypisami i przypisami końcowymi](/words/english/net/working-with-footnote-and-endnote/)
 - [Ustaw pozycję przypisu i przypisu końcowego](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Jak wyświetlić informacje o wersji Aspose.Words w Javie: Kompletny przewodnik](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu pomocí fontů
-
 
 Výukové programy pro práci s písmy ve Wordu vás provedou různými aspekty práce s písmy ve Wordu a umožní vám provádět operace, jako je změna formátování písma, načítání písem z konkrétních adresářů, správa nahrazujících písem a další.
 
@@ -72,12 +65,3 @@ Ať už chcete formátovat text pomocí různých fontů, nastavit pravidla pro 
 | [Jak provést substituci písma v dokumentu pomocí C#](./how-to-perform-font-substitution-in-document-with-c/) | Naučte se, jak provést substituci písma v dokumentu Word pomocí Aspose.Words pro .NET v C#. |
 
 | [Jak použít IWarningCallback – Detekce chybějících písem s Aspose.Words](./how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/) | Naučte se, jak pomocí IWarningCallback detekovat chybějící písma v Aspose.Words pro .NET. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

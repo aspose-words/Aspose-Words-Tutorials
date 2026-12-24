@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok felosztása több fájlra
 
 ## Bevezetés
@@ -93,14 +87,3 @@ Töltsd le a könyvtárat innen [itt](https://releases.aspose.com/words/java/) �
 
 ### Használhatom ezt a kódot egy webes alkalmazásban?
 Feltétlenül! Csak győződjön meg arról, hogy a fájl I/O műveletekhez szükséges engedélyek konfigurálva vannak.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

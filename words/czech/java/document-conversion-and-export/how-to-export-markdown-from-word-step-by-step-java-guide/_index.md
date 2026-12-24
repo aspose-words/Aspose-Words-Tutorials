@@ -25,10 +25,6 @@ title: Jak exportovat Markdown z Wordu – krok za krokem průvodce v Javě
 url: /cs/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Markdown z Wordu – Kompletní Java průvodce
 
 Už jste se někdy zamýšleli **jak exportovat markdown** ze souboru Word, aniž byste přišli o vložené obrázky? Nejste v tom sami. V mnoha projektech — ať už jde o generátory statických stránek nebo dokumentační pipeline — potřebují vývojáři spolehlivý způsob, jak převést `.docx` na čistý markdown a přitom zachovat obrázky.  
@@ -214,8 +210,3 @@ Další kroky? Vyzkoušejte přepnutí markdown možností na HTML, experimentuj
 Máte další otázky ohledně **convert word to markdown** nebo potřebujete pomoc s úpravou zpracování obrázků? Zanechte komentář a šťastné kódování!  
 
 ![Diagram illustrating how to export markdown from Word](/assets/how-to-export-markdown-diagram.png "příklad exportu markdownu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

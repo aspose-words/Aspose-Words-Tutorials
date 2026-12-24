@@ -24,10 +24,6 @@ title: Cara Menyimpan DOCX sebagai TXT – Panduan Lengkap
 url: /id/java/document-conversion-and-export/how-to-save-docx-as-txt-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan DOCX sebagai TXT – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menyimpan docx** menjadi teks biasa tanpa kehilangan persamaan matematika yang Anda ketik dengan susah payah? Anda tidak sendirian. Banyak pengembang perlu mengalirkan dokumen Word ke dalam pipeline hilir yang hanya menerima `.txt`, namun tetap ingin persamaan matematika tetap ada—mungkin sebagai LaTeX, MathML, atau bahkan teks sederhana.  
@@ -256,8 +252,3 @@ Siap untuk langkah berikutnya? Coba rangkaian rutin ini dengan layanan file‑wa
 ![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
 
 *Teks alternatif gambar:* **Diagram yang menunjukkan cara menyimpan docx sebagai txt menggunakan Aspose.Words, menyoroti setiap langkah mulai dari memuat dokumen hingga mengekspor matematika sebagai MathML.**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

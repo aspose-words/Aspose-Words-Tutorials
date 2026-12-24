@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 關聯
 
 ## 介紹
@@ -89,14 +83,3 @@ builder.InsertHyperlink("Aspose", "https://www.aspose.com", 假);
 
 ### 如果我需要連結到儲存在雲端服務中的文件怎麼辦？
 您可以連結到任何 URL，包括指向儲存在雲端服務中的文件的 URL，只要該 URL 可存取。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

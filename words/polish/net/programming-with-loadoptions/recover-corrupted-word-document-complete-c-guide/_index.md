@@ -24,11 +24,6 @@ title: Odzyskaj uszkodzony dokument Word – Kompletny przewodnik C#
 url: /pl/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odzyskaj uszkodzony dokument Word – Kompletny przewodnik C#
 
 Czy kiedykolwiek próbowałeś **odzyskać uszkodzony dokument Word** i napotkałeś błąd, który wygląda jak mur cegieł? Nie jesteś sam. W wielu projektach uszkodzony .docx pojawia się w najmniej odpowiednim momencie, a typowy komunikat „plik jest nieczytelny” przypomina ślepy zaułek. Dobra wiadomość? Aspose.Words oferuje wbudowany sposób na **otwieranie uszkodzonych docx** bez wywoływania awarii.
@@ -243,8 +238,3 @@ Właśnie omówiliśmy wszystko, co potrzebne do **odzyskania uszkodzonych dokum
 Masz więcej pytań dotyczących obsługi konkretnych wzorców uszkodzeń? Dodaj komentarz poniżej i powodzenia w kodowaniu! 
 
 ![Recover corrupted Word document process](/images/recover-corrupted-word-document.png "Diagram showing the recover corrupted word document flow from loading to saving a repaired file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

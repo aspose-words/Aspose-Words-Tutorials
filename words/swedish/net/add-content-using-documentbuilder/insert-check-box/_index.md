@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till ett kryssruteformulärfält i ett Word-dokument med Aspose.Words
 Denna handledning visar hur man skapar ett nytt Word-dokument och använder Aspose.Words for .NET:s DocumentBuilder för att infoga ett kryssruteformulärfält. Genom att följa stegen ser du den exakta koden som behövs för att lägga till det interaktiva elementet och sedan spara dokumentet till en fil. Det är ett snabbt sätt att programatiskt bygga enkla formuläraktiverade Word-filer.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Läs in dokumentet först (t.ex. `Document doc = new Document("Existing.docx"
 
 **Q: Hur kan jag läsa av tillståndet för den infogade kryssrutan efter att dokumentet har sparats?**
 A: Hämta formulärfältet via `doc.Range.FormFields["CheckBox"]` och inspektera dess `Checked`-egenskap för att se om det var ikryssat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

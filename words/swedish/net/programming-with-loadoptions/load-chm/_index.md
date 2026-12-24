@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda CHM-filer i Word-dokument
 
 ## Introduktion
@@ -130,15 +124,3 @@ Ja, du kan skapa ett skript eller en funktion för att automatisera laddnings- o
 ### Var kan jag hitta mer information om Aspose.Words för .NET?
 
 Du kan besöka [dokumentation](https://reference.aspose.com/words/net/) för mer detaljerad information och exempel.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

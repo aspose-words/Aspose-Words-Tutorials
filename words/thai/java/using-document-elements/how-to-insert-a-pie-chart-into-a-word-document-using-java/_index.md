@@ -51,10 +51,6 @@ title: วิธีแทรกแผนภูมิวงกลมลงใน�
 url: /th/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกแผนภูมิวงกลมลงในเอกสาร Word ด้วย Java
 
 หากคุณต้องการ **how to insert pie chart** ลงในไฟล์ Word คำแนะนำนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เห็นวิธี **create pie chart in Word**, แสดงเปอร์เซ็นต์บนแต่ละชิ้น และเพิ่มเส้นนำสำหรับรูปลักษณ์ที่เรียบหรู.
@@ -256,8 +252,3 @@ public class PieChartExample {
 - [วิธีสร้าง column chart ด้วย Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [ซ่อนแกน Chart ในเอกสาร Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [สร้าง Line Chart ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

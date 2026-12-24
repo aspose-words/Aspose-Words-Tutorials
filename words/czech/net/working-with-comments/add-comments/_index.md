@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat komentáře
 
 ## Zavedení
@@ -121,14 +115,3 @@ Ano, komentáře můžete programově odstranit iterací komentářů v dokument
 ### Mohu přidávat odpovědi do komentářů?
 
 Aspose.Words umožňuje pracovat s komentáři ve vláknech, což vám umožňuje přidávat odpovědi k existujícím komentářům pro podrobnější diskuse.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

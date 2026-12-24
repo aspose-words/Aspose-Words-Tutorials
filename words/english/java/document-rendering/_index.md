@@ -7,12 +7,6 @@ weight: 16
 url: /java/document-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Rendering
 
 Unlock the power of document rendering in your Java applications with Aspose.Words! Our comprehensive tutorials cover everything you need to know about document rendering, from basic concepts to advanced techniques. Learn how to render Word documents to various formats such as PDF, XPS, and images with ease. These tutorials also explore rendering options like high-quality images, thumbnails, and different page ranges. With Aspose.Words for Java, you can seamlessly integrate word processing and document processing functionalities and achieve efficient and precise document rendering.
@@ -34,17 +28,17 @@ doc.save("output.pdf", SaveFormat.PDF);
 Render documents effortlessly with Aspose.Words for Java's tutorials on document rendering. These guides offer a comprehensive exploration of rendering options, allowing you to convert Word documents into different formats while preserving their layout and design. Learn how to render documents in batches, customize output settings, and optimize rendering performance. Aspose.Words for Java empowers you to create visually stunning outputs and efficiently manage word processing and document processing tasks. Elevate your document rendering skills and unlock new possibilities with Aspose.Words for Java.
 
 ## Document rendering tutorials
-### [Master document rendering]({{< relref "master-document-rendering/_index.md" >}})
+### [Master document rendering](master-document-rendering/)
 Learn document rendering with Aspose.Words for Java! Step-by-step tutorial, source code included. Enhance apps with seamless document processing.
-### [Rendering document pages as images]({{< relref "rendering-document-pages-images/_index.md" >}})
+### [Rendering document pages as images](rendering-document-pages-images/)
 Learn how to render document pages as images using Aspose.Words for Java. Step-by-step guide with code examples for efficient document conversion.
-### [Document thumbnail generation]({{< relref "document-thumbnail-generation/_index.md" >}})
+### [Document thumbnail generation](document-thumbnail-generation/)
 Learn how to generate document thumbnails using Aspose.Words for Java. Enhance user experiences with visual previews.
-### [Rendering shapes and graphics in documents]({{< relref "rendering-shapes-graphics/_index.md" >}})
+### [Rendering shapes and graphics in documents](rendering-shapes-graphics/)
 Learn how to enhance your documents with shapes and graphics using Aspose.Words for Java. Create visually stunning content effortlessly.
-### [Document printing and rendering]({{< relref "document-printing-rendering/_index.md" >}})
+### [Document printing and rendering](document-printing-rendering/)
 Discover efficient document printing and rendering using Aspose.Words for Java. Learn step-by-step with source code examples.
-### [Rendering documents to HTML]({{< relref "rendering-documents-html/_index.md" >}})
+### [Rendering documents to HTML](rendering-documents-html/)
 Learn how to render documents to HTML effortlessly with Aspose.Words for Java. Step-by-step guide for efficient document conversion.
 ### [How to Handle Fonts in Java with Aspose.Words – Complete Guide](./how-to-handle-fonts-in-java-with-aspose-words-complete-guide/)
 Learn how to manage fonts in Java using Aspose.Words. Step-by-step guide with code examples for font substitution, embedding, and licensing.
@@ -54,13 +48,5 @@ Learn how to detect and track missing fonts using Aspose.Words warning callback 
 Learn to capture warnings and detect missing fonts with Aspose.Words for Java. Step-by-step guide with code examples.
 ### [Find Missing Fonts in Java with Aspose.Words – Complete Guide](./find-missing-fonts-in-java-with-aspose-words-complete-guide/)
 Learn how to detect and resolve missing fonts in Java using Aspose.Words. Step-by-step guide with code samples for reliable document rendering.
-### [Register warning callback in Java – complete programming guide]({{< relref "register-warning-callback-in-java-complete-programming-guide/_index.md" >}})
+### [Register warning callback in Java – complete programming guide](register-warning-callback-in-java-complete-programming-guide/)
 Learn how to register a warning callback in Java using Aspose.Words. Step-by-step guide with code examples for handling warnings.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Boş Word Belgesi Oluştur ve Şekle Gölge Ekle – Tam Öğretici
 url: /tr/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş Word Belgesi Oluşturma ve Şekle Gölge Ekleme – Tam Kılavuz
 
 Hiç **boş Word belgesi oluşturma** ihtiyacı duydunuz ve ardından bir şekli ince bir gölgeyle öne çıkarmak istediniz mi? Tek başınıza değilsiniz. Birçok rapor, broşür veya iç panoda biraz derinlik, düz bir dikdörtgeni gözü çeken bir görsel ipucu haline getirebilir.  
@@ -247,8 +243,3 @@ Denediğiniz bir farklılık var mı? Aşağıya yorum bırakın—gerçek düny
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

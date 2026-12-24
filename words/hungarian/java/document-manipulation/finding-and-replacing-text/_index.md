@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg keresése és cseréje az Aspose.Words programban Java-ban
-
 
 ## Bevezetés a szöveg kereséséhez és cseréjéhez az Aspose.Words for Java programban
 
@@ -364,14 +357,3 @@ Igen, lecserélheti a Word-dokumentum fejlécében és láblécében található
 ### Mire való a UseLegacyOrder opció?
 
 A `UseLegacyOrder` opció `FindReplaceOptions` lehetővé teszi a korábbi sorrend használatát a keresés és csere műveletek végrehajtásakor. Ez bizonyos esetekben lehet hasznos, amikor a korábbi sorrend érvényesülésére van szükség.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

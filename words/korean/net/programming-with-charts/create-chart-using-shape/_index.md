@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모양을 사용하여 차트 만들기 및 사용자 지정
 
 ## 소개
@@ -111,15 +105,3 @@ Aspose 웹사이트에서 직접 라이센스를 구매할 수 있습니다. [�
 ### 단기 프로젝트를 위해 임시 라이센스가 필요한 경우에는 어떻게 해야 하나요?
 
 Aspose에서는 귀하가 요청할 수 있는 임시 라이센스를 제공합니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

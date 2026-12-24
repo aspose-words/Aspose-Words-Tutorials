@@ -66,10 +66,6 @@ title: Jak edytować przypis w Javie z Aspose.Words
 url: /pl/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak edytować przypis w Javie z Aspose.Words
 
 Jeśli potrzebujesz **jak edytować przypis** w dokumencie Word przy użyciu Javy, ten przewodnik pokazuje kompletny przepływ pracy. Nauczysz się dodać własny myślnik, zmienić linię przypisu oraz ustawić wyrównanie akapitu, aby separator przypisu wyglądał profesjonalnie.
@@ -217,8 +213,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które budują na tech
 - [Ustaw pozycję przypisu i przypisu końcowego](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Jak ustawić LoadOptions w Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

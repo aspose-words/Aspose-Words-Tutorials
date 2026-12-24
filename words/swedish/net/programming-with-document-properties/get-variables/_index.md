@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta variabler
 
 ## Introduktion
@@ -101,7 +95,6 @@ Nu ska vi extrahera variablerna från vårt dokument.
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 Tänk på det här steget som att bläddra igenom boken och anteckna alla viktiga anteckningar. Vi går igenom dokumentet, extraherar nyckel-värde-paren och lagrar dem i en sträng för att visa dem senare.
 
 ## Slutsats
@@ -124,15 +117,3 @@ Ja, du kan integrera Aspose.Words i webbapplikationer, skrivbordsapplikationer o
 
 ### Var kan jag hitta fler exempel och dokumentation?
 Kolla in [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/) för fler exempel och detaljerade guider.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

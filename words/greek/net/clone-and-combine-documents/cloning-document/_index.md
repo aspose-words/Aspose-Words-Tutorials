@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλωνοποίηση εγγράφου του Word
 
 ## Εισαγωγή
@@ -124,14 +118,3 @@ using Aspose.Words;
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο για το Aspose.Words για .NET;
 
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) και το [Φόρουμ κοινότητας Aspose](https://forum.aspose.com/c/words/8) για περισσότερους πόρους και υποστήριξη.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Lưu docx thành markdown – Hướng dẫn toàn diện với các côn
 url: /vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành markdown – Hướng dẫn đầy đủ với công thức LaTeX
 
 Bạn đã bao giờ tự hỏi làm sao **save docx as markdown** mà không mất các công thức toán học chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một file Markdown sạch sẽ mà vẫn giữ được các phương trình OfficeMath. Trong tutorial này, chúng ta sẽ đi qua một giải pháp đơn giản giúp **convert docx to markdown**, giữ lại các công thức dưới dạng LaTeX, và hoạt động với bất kỳ dự án .NET nào.
@@ -193,8 +189,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

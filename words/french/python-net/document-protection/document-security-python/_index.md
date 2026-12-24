@@ -7,12 +7,7 @@ weight: 10
 url: /fr/python-net/document-protection/document-security-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sécurité des documents avec Python – Un guide étape par étape
-
 
 ## Introduction
 
@@ -208,9 +203,3 @@ Oui, Aspose.Words pour Python vous permet de protéger des sections spécifiques
 ### Existe-t-il des bonnes pratiques pour implémenter la sécurité des documents avec Aspose.Words pour Python ?
 
 Oui, lors de la mise en œuvre de la sécurité des documents avec Aspose.Words pour Python, pensez à utiliser des mots de passe forts, à choisir des algorithmes de cryptage appropriés, à limiter l'accès aux utilisateurs autorisés et à mettre à jour régulièrement la bibliothèque Aspose.Words pour les derniers correctifs de sécurité.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

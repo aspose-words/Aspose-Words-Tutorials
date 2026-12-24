@@ -7,12 +7,6 @@
 "weight": 1430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentumvédelem
 
 Az Aspose.Words .NET dokumentumvédelmi oktatóanyagok lépésről lépésre bemutatják, hogyan teheti biztonságossá Word-dokumentumait robusztus védelmi funkciókkal. Ezek az oktatóanyagok megtanítják, hogyan adhat hozzá jelszavakat a dokumentumokhoz, hogyan védheti meg a tartalmat meghatározott engedélyekkel, hogyan korlátozhatja a szerkesztést és módosítást, valamint hogyan adhat hozzá digitális aláírásokat a dokumentumok integritásának biztosítása érdekében.
@@ -32,14 +26,3 @@ Az Aspose.Words for .NET dokumentumvédelmi oktatóanyagok gyakorlati példákon
 | [Védelem típusának beszerzése Word dokumentumban](./get-protection-type/) | Ismerje meg, hogyan ellenőrizheti a Word-dokumentumok védelmi típusát az Aspose.Words for .NET segítségével. Lépésről lépésre útmutató, kódpéldák és GYIK tartalmazzák. |
 | [Csak olvasható védelem Word-dokumentumban](./read-only-protection/) | Ismerje meg, hogyan védheti Word-dokumentumait írásvédett védelemmel az Aspose.Words for .NET segítségével. Kövesse lépésről lépésre szóló útmutatónkat. |
 | [Csak olvasható korlátozás eltávolítása](./remove-read-only-restriction/) Az Aspose.Words for .NET segítségével könnyedén eltávolíthatja az írásvédett korlátozásokat a Word-dokumentumokból részletes, lépésről lépésre szóló útmutatónkkal. Tökéletes fejlesztők számára. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

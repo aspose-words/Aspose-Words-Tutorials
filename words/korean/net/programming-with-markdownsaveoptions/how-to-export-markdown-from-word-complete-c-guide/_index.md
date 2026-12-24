@@ -21,10 +21,6 @@ title: Word에서 마크다운 내보내는 방법 – 완전한 C# 가이드
 url: /ko/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word에서 마크다운으로 내보내는 방법
 
 Word 문서에서 소중한 이미지를 잃지 않고 **마크다운을 내보내는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 끊임없이 *“Word를 마크다운으로 변환하면서 이미지를 안전한 곳에 호스팅할 수 있을까?”* 라는 질문을 합니다. 짧은 답은 **예**이며, 긴 답은 여러분을 위해 무거운 작업을 대신해 주는 깔끔한 C# 스니펫입니다.
@@ -192,8 +188,3 @@ WordToMarkdownConverter.Convert(
 다음 단계가 준비되셨나요? 플레이스홀더 `UploadToCloud`를 실제 Azure Blob 호출로 교체하거나, 대량 배치를 위해 비동기 업로드를 실험해 보세요. 패턴은 동일하고, 스토리지 세부 사항만 바꾸면 됩니다.
 
 문제에 부딪히셨다면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

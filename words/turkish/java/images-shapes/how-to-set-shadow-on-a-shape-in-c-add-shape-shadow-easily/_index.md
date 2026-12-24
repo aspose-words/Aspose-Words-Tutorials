@@ -22,10 +22,6 @@ title: C#'ta Bir Şekle Gölge Nasıl Ayarlanır – Şekil Gölgesini Kolayca E
 url: /tr/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Bir Şekle Gölge Nasıl Eklenir – Şekil Gölgesini Kolayca Ekleyin
 
 Hiç **bir şekle gölge eklemenin** nasıl yapılacağını, sonsuz API belgeleri arasında kaybolmadan merak ettiniz mi? Yalnız değilsiniz. Bir diyagramı öne çıkarmak için ince bir gölgeye ihtiyaç duyan birçok geliştirici, hem “ne”yi hem de “neden”i gösteren temiz bir örnek bulmakta zorlanıyor.
@@ -259,8 +255,3 @@ C# kullanarak bir şekle **gölge eklemenin** temellerini ele aldık. Yukarıdak
 Bir sonraki meydan okumaya hazır mısınız? Bu tekniği **şekil döndürme** ile birleştirin ya da her grafiğin kendi markalı gölgesi olduğu bir rapor oluşturun. Olasılıklar sınırsızdır ve yeni öğrendiğiniz kod, mükemmel bir başlangıç noktasıdır.
 
 Bu rehberi faydalı bulduysanız, depoyu yıldızlayabilir, yorum bırakabilir ya da kendi gölge‑ayar ipuçlarınızı aşağıda paylaşabilirsiniz. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

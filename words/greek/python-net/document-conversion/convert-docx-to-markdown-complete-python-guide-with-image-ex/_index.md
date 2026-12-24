@@ -46,10 +46,6 @@ title: Μετατροπή docx σε markdown – Πλήρης οδηγός Pytho
 url: /el/python/document-conversion/convert-docx-to-markdown-complete-python-guide-with-image-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή docx σε markdown – Πλήρης Οδηγός Python με Εξαγωγή Εικόνων
 
 Έχετε αναρωτηθεί ποτέ πώς να **μετατρέψετε docx σε markdown** χωρίς να χάσετε τις εικόνες που είναι ενσωματωμένες στο αρχείο Word; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν η μετατροπή αφαιρεί τις εικόνες, αφήνοντας το markdown με σπασμένους συνδέσμους ή, χειρότερα, χωρίς εικόνες καθόλου.  
@@ -236,8 +232,3 @@ for doc_path in glob.glob("YOUR_DIRECTORY/*.docx"):
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

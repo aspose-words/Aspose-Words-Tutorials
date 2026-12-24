@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kullanılmayan Stilleri ve Listeleri Temizle
 
 ## giriiş
@@ -108,15 +102,3 @@ Evet, Aspose.Words for .NET tam işlevsellik için bir lisans gerektirir. Bir ta
 
 ### Daha fazla bilgi ve desteği nereden bulabilirim?
 Ayrıntılı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/words/net/) ve destek alın [Aspose forumu](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -4,9 +4,7 @@
 "url": "/ar/python-net/images-shapes/"
 "weight": 6
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # دروس الصور والأشكال لـ Aspose.Words في Python-net
 
 استكشف أدلةً شاملةً خطوة بخطوة لعمليات الصور والأشكال باستخدام Aspose.Words لـ Python-net. تتضمن هذه الدروس أمثلةً برمجيةً كاملةً وشروحاتٍ مفصلة.
@@ -101,7 +99,3 @@
 
 ### [إنشاء مستند Word فارغ وإضافة ظل إلى الشكل في Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
 إنشاء مستند Word فارغ في بايثون، ثم تعلم كيفية إضافة ظل إلى شكل، وتطبيق تأثير الظل، وتغيير شفافية الظل للحصول على مستندات مصقولة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

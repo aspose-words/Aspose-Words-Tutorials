@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書に改行を挿入する
 
 ## 導入
@@ -136,14 +130,3 @@ Aspose.Words for .NET は、Word 文書をプログラムで操作するため�
 
 ### Aspose.Words を使用して複雑なドキュメント タスクを自動化できますか?
 もちろんです！Aspose.Words は複雑なドキュメント自動化タスクを処理できるように設計されており、開発者にとって強力なツールとなります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

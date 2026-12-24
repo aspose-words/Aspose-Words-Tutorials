@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terepi frissítési kultúra
 
 ## Bevezetés
@@ -164,14 +158,3 @@ Meghosszabbíthatod a `FieldUpdateCultureProvider` osztály, hogy egyedi igénye
 ### Hol találok további információt, vagy hol kaphatok segítséget, ha problémákba ütközöm?
 
 Részletes dokumentációért és támogatásért látogassa meg a következőt: [Aspose dokumentáció](https://reference.aspose.com/words/net/) és a [Aspose Támogatási Fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

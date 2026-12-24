@@ -21,10 +21,6 @@ title: DOCX を Markdown にエクスポート – 完全 C# ガイド
 url: /ja/java/document-conversion-and-export/export-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を Markdown にエクスポート – 完全 C# ガイド
 
 DOCX を **markdown にエクスポート** したいと思ったことはありませんか？どの API 呼び出しを使えば良いか分からないこともあるでしょう。あなた一人ではありません—Word ファイルをクリーンでバージョン管理に適した形で表現したい開発者は多くいます。  
@@ -224,8 +220,3 @@ A: Aspose.Words offers fine‑grained control via `MarkdownSaveOptions`, native 
 レベルアップする準備はできましたか？複雑なテーブルを含む DOCX を変換してみて、`ExportTableAsHtml` の違いを体感したり、生成した markdown を Hugo などの静的サイトジェネレーターに流し込んでみましょう。可能性は無限大です。作業フローは繰り返すたびにスムーズになります。  
 
 Happy coding, and may your markdown always be as clean as your code!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

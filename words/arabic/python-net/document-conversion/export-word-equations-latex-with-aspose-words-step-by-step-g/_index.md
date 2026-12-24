@@ -58,10 +58,6 @@ title: تصدير معادلات Word إلى LaTeX باستخدام Aspose.Words
 url: /ar/python/document-conversion/export-word-equations-latex-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير معادلات Word بصيغة LaTeX باستخدام Aspose.Words – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **تصدير معادلات Word بصيغة LaTeX**، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعلم أيضًا كيفية **تحويل معادلات Word إلى LaTeX** واستخراج تمثيل LaTeX الأساسي لكل معادلة في ملف Word.
@@ -213,8 +209,3 @@ for filename in os.listdir(source_dir):
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: जावा में DOCX को PDF में बदलें – च�
 url: /hi/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में DOCX को PDF में बदलें – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी Java एप्लिकेशन के भीतर **DOCX को PDF में बदलने** की ज़रूरत पड़ी है और आश्चर्य हुआ कि उदाहरण हमेशा फ़्लोटिंग शेप्स के जटिल हिस्से को क्यों छोड़ देते हैं? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में, सिर्फ `doc.save("out.pdf")` कॉल करने से इमेजेज़, टेक्स्ट बॉक्स या चार्ट्स फ्लो से बाहर हो जाते हैं, जिससे PDF टूटा‑फ़ूटा दिखता है।  
@@ -158,8 +154,3 @@ $ ls -l YOUR_DIRECTORY/output.pdf
 यहाँ से आप आगे **प्रोग्रामेटिक PDF जेनरेशन** का अन्वेषण कर सकते हैं—वॉटरमार्क जोड़ें, PDF को एन्क्रिप्ट करें, या कई दस्तावेज़ों को एक में मर्ज करें। वही पैटर्न किसी भी Java‑आधारित दस्तावेज़ कन्वर्ज़न पाइपलाइन पर काम करता है।
 
 यदि आपके पास **Word को PDF के रूप में सहेजने** के बारे में और प्रश्न हैं या किसी विशिष्ट उपयोग‑केस के लिए कन्वर्ज़न को ट्यून करने में मदद चाहिए, तो नीचे टिप्पणी छोड़ें या गहरी जानकारी के लिए Aspose.Words Java API दस्तावेज़ देखें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

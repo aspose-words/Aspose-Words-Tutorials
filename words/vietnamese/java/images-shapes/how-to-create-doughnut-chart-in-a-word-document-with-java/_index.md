@@ -36,10 +36,6 @@ title: Cách tạo biểu đồ vòng donut trong tài liệu Word bằng Java
 url: /vi/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ bánh donut trong tài liệu Word bằng Java
 
 Nếu bạn cần **create doughnut chart** trong một tệp Word, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách **insert pie chart**, chuyển nó thành donut, **rotate pie chart** để cân bằng tốt hơn, và **format pie chart** để phù hợp với thương hiệu của bạn. Khi kết thúc, bạn sẽ có một tài liệu Word chuyên nghiệp có thể dùng trong báo cáo, bảng điều khiển, hoặc đính kèm email tự động.
@@ -209,8 +205,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Hur man signerar docx‑filer med ett PFX‑certifikat – steg‑för‑
 url: /sv/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man signerar docx‑filer med ett PFX‑certifikat – steg‑för‑steg‑guide
 
 Om du behöver **how to sign docx** filer programatiskt, visar den här guiden de exakta stegen. Du kommer att lära dig hur du **sign document pfx** filer, konfigurerar XAdES‑EPES och producerar en verifierbar DOCX‑utdata — allt i ren Java.
@@ -250,8 +246,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Sign Document](/words/hindi/net/programming-with-digital-signatures/sign-document/)
 - [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

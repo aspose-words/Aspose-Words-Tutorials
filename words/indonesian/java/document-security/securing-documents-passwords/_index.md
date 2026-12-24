@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengamankan Dokumen dengan Kata Sandi
 
-
 Manfaatkan kekuatan Aspose.Words untuk Java untuk mengamankan dokumen Anda dengan kata sandi. Dalam panduan lengkap ini, kami akan memandu Anda melalui setiap langkah, menyediakan kode sumber dan wawasan ahli. Lindungi data sensitif Anda dengan mudah dengan Aspose.Words untuk Java.
-
 
 ## Perkenalan
 
@@ -94,14 +86,3 @@ Ya, Anda dapat mengotomatiskan proses aplikasi kata sandi menggunakan skrip atau
 Mengamankan dokumen Anda dengan kata sandi merupakan langkah mendasar dalam perlindungan data. Aspose.Words untuk Java menyederhanakan proses ini, sehingga dapat diakses oleh pengembang. Dengan mengikuti panduan langkah demi langkah ini dan menggunakan kode sumber yang disediakan, Anda dapat mengamankan dokumen berharga Anda dengan yakin.
 
 Jaga keamanan data Anda dengan Aspose.Words untuk Java, dan tingkatkan keamanan dokumen Anda hari ini.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

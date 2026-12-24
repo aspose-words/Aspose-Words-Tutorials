@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipi Biçimlendirmesini Ayarla
 
 ## giriiş
@@ -110,14 +104,3 @@ Aspose topluluğundan ve destek ekibinden destek alabilirsiniz [Burada](https://
 
 ### Metnin belirli bölümlerini farklı şekilde biçimlendirebilir miyim?
 Evet, metnin belirli bölümlerine farklı biçimlendirmeler uygulayabilirsiniz. `Font` özellikleri `DocumentBuilder` ihtiyaç duyulduğu takdirde.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

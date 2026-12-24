@@ -38,10 +38,6 @@ title: Hogyan menthetünk lefordított Word-dokumentumot C#-ban a Google AI seg�
 url: /hu/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk lefordított Word-dokumentumot C#‑ban a Google AI‑val
 
 Ha **lefordított Word-dokumentumot** szeretnél programozottan menteni, ez az útmutató pontosan megmutatja, hogyan. Betöltöd a meglévő .docx‑et, elküldöd a bekezdés szövegét a Google AI fordítási szolgáltatásának, lecseréled az eredeti tartalmat, majd végül **elmented a lefordított Word-dokumentumot** a lemezen.
@@ -281,8 +277,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to save Word document with SDT using Aspose.Words in C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

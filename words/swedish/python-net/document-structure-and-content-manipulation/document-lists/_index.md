@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa och hantera listor i Word-dokument
-
 
 Listor är en grundläggande del av många dokument och ger ett strukturerat och organiserat sätt att presentera information. Med Aspose.Words för Python kan du smidigt skapa och hantera listor i dina Word-dokument. I den här handledningen guidar vi dig genom processen att arbeta med listor med hjälp av Aspose.Words Python API.
 
@@ -131,14 +124,3 @@ Ja, Aspose.Words Python tillhandahåller metoder för att analysera och formater
 
 ### Hur kan jag spara mitt dokument efter att jag har skapat listor?
 Du kan spara ditt dokument med hjälp av `doc.save()` metod och ange önskat utdataformat, till exempel DOCX eller PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

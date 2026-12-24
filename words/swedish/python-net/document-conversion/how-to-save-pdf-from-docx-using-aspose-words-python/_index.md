@@ -37,10 +37,6 @@ title: Hur man sparar PDF från DOCX med Aspose.Words (Python)
 url: /sv/python/document-conversion/how-to-save-pdf-from-docx-using-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar PDF från DOCX med Aspose.Words (Python)
 
 Om du behöver **how to save pdf** från en DOCX‑fil, ger den här guiden dig en komplett, färdig‑att‑köra lösning. Oavsett om du bygger en dokument‑genereringstjänst eller automatiserar rapportexport, kommer du att lära dig hur du **save docx as pdf**, styr hantering av former och avslutar med en ren PDF‑utdata.
@@ -215,8 +211,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Konvertera DOCX till PDF i Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Hur man laddar HTML och sparar som DOCX med Aspose.Words för Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

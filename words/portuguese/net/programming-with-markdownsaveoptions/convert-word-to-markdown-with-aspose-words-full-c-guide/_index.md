@@ -23,10 +23,6 @@ title: converter Word para Markdown com Aspose.Words – Guia Completo em C#
 url: /pt/net/programming-with-markdownsaveoptions/convert-word-to-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # converter word para markdown – Tutorial completo em C#
 
 Já precisou **converter word para markdown** mas não tinha certeza de como manter as imagens intactas? Neste tutorial vamos guiá‑lo através de uma solução completa em C# que também permite **extrair imagens do word** enquanto você **exporta word como markdown**.  
@@ -265,8 +261,3 @@ Execute o programa (`dotnet run`) e você verá as mensagens no console confirma
 
 1. **Imagens ausentes** – Se um documento referencia uma imagem que foi excluída, o callback não será acionado. O markdown gerado conterá um link quebrado. Você pode se proteger disso verificando `args.Stream.Length` antes de gravar.  
 2. **Comprimento do Nome do Arquivo**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

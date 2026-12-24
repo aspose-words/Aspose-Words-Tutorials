@@ -21,10 +21,6 @@ title: Salvar Word como Markdown – Guia Completo em C# para Exportar Imagens d
 url: /pt/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide-to-export-word-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Word como Markdown – Guia Completo em C#
 
 Já precisou **salvar Word como markdown** mas não sabia como manter as imagens intactas? Você não está sozinho. Muitos desenvolvedores esbarram ao tentar converter um arquivo DOCX para markdown e ainda querer que as imagens originais apareçam corretamente.  
@@ -262,8 +258,3 @@ Acabamos de cobrir como **salvar Word como markdown** preservando cada imagem, e
 A partir daqui você pode expandir — talvez gerar um blog estático, alimentar o markdown em um gerador de documentação, ou integrar a conversão em um pipeline de CI. Se precisar **converter docx para markdown** em lote para dezenas de arquivos, basta envolver o código em um loop e pronto.
 
 Tem mais perguntas sobre Aspose.Words, tratamento de tabelas ou personalização da sintaxe markdown? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

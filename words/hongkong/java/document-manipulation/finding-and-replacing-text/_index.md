@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中尋找和取代文本
-
 
 ## Aspose.Words for Java 中文字尋找與取代簡介
 
@@ -364,14 +357,3 @@ Aspose.Words for Java 提供了在 Word 文件中尋找和取代文字的全面�
 ### UseLegacyOrder 選項有什麼用處？
 
 這 `UseLegacyOrder` 選擇 `FindReplaceOptions` 允許您在執行尋找和取代操作時使用舊順序。這在需要傳統訂單行為的某些場景中很有用。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

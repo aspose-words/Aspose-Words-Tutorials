@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw podział strony w dokumencie Word przy użyciu Aspose.Words
 W tym interaktywnym samouczku dowiesz się, jak programowo dodawać podziały stron do dokumentu Word przy użyciu Aspose.Words for .NET. Tworząc obiekt Document i używając DocumentBuilder, możesz kontrolować, gdzie zaczynają się nowe strony, co jest niezbędne przy formatowaniu raportów, faktur lub dowolnego dokumentu wielosekcyjnego. Postępuj zgodnie z przykładem krok po kroku, aby zobaczyć kod w działaniu i podglądnąć powstały plik.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Jeśli dataDir nie ma końcowego ukośnika, nazwa pliku zostanie połączona 
 
 **Q: Czy mogę ponownie używać tego samego obiektu DocumentBuilder do wstawiania wielu podziałów w całym dokumencie?**
 A: Tak, ten sam DocumentBuilder może być używany wielokrotnie; każde wywołanie InsertBreak wstawia podział w bieżącej pozycji kursora buildera.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

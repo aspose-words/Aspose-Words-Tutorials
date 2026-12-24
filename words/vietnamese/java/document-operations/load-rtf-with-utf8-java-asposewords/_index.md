@@ -12,12 +12,6 @@ url: /vi/java/document-operations/load-rtf-with-utf8-java-asposewords/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi Văn Bản RTF với Mã Hoá UTF-8 trong Java Sử Dụng Aspose.Words
 
 ## Giới thiệu
@@ -188,11 +182,3 @@ A6: Truy cập [diễn đàn Aspose](https://forum.aspose.com/c/words/10) để 
 **Cập nhật lần cuối:** 2026-02-11  
 **Kiểm tra với:** Aspose.Words 25.3 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

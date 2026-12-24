@@ -9,12 +9,6 @@ url: /pt/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como remover rodapés de documentos Word usando Aspose.Words para Java
 
 ## Introdução ao Aspose.Words para Java
@@ -141,11 +135,3 @@ Cobriramos tudo o que você precisa para **remover rodapés de documentos Word**
 **Última atualização:** 2026-01-06  
 **Testado com:** Aspose.Words para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

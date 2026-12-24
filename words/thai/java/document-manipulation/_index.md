@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการเอกสาร
-
-
 
 คุณกำลังมองหาการเรียนรู้ศิลปะการจัดการเอกสารใน Java อยู่ใช่หรือไม่? ไม่ต้องมองหาที่อื่นอีกแล้ว! ในบทความนี้ เราจะแนะนำคุณเกี่ยวกับโลกแห่งบทช่วยสอน Aspose.Words สำหรับ Java เพื่อให้คุณมีความรู้และทักษะที่จำเป็นต่อความเป็นเลิศในการประมวลผลเอกสาร
 
@@ -146,13 +138,3 @@ Aspose.Words สำหรับ Java เป็น API ที่มีประ�
 
 ### [แทรกปุ่มคำสั่งลงในเอกสารด้วยคอนโทรล ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 แทรกปุ่มคำสั่งลงในเอกสารด้วย ActiveX. เรียนรู้วิธีเพิ่มปุ่มโต้ตอบ ตั้งข้อความบนปุ่ม และเพิ่มคอนโทรล ActiveX ในไม่กี่ขั้นตอน.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

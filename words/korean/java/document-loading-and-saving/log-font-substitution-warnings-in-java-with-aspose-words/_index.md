@@ -46,10 +46,6 @@ title: Aspose.Words와 Java에서 글꼴 대체 경고 로그
 url: /ko/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 글꼴 대체 경고 로그 기록 – 완전 가이드
 
 서버에 설치되지 않은 글꼴을 Word 문서가 가져올 때 **글꼴 대체 경고를 로그**하는 방법이 궁금하셨나요? 조용히 교체되는 누락된 글꼴 때문에 머리를 싸매는 분은 당신뿐만이 아닙니다. 좋은 소식은? Aspose.Words for Java를 사용하면 문서가 로드되는 순간 바로 그 대체를 포착할 수 있는 깔끔한 방법을 제공합니다.
@@ -277,8 +273,3 @@ Document has 3 sections.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

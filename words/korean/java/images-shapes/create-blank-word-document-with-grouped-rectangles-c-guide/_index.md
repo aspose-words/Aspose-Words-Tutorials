@@ -53,10 +53,6 @@ title: 그룹화된 사각형이 포함된 빈 워드 문서 만들기 – C# �
 url: /ko/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그룹화된 사각형이 포함된 빈 워드 문서 만들기 – C# 가이드
 
 이미 도형 세트가 포함된 **빈 워드 문서 만들기**가 필요했지만, 도형을 깔끔하게 그룹화하는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고서나 템플릿 생성 시나리오에서 몇 개의 사각형을 플레이스홀더로 사용하고 싶으며, 이들을 하나의 단위로 함께 이동시키고 싶을 때가 있습니다.
@@ -254,8 +250,3 @@ Aspose.Words는 파일 형식을 추상화하므로 동일한 코드가 `.doc`�
 
 - [Aspose.Words for .NET을 사용하여 워드 문서에 도형 삽입](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words for .NET을 사용하여 워드 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: เปิดใช้งานโหมดการกู้คืนเ�
 url: /th/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดโหมดการกู้คืนเพื่อกู้คืนเอกสาร Word ที่เสียหาย
 
 หากคุณต้องการ **เปิดโหมดการกู้คืน** ขณะโหลดไฟล์ Word คำแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะทำอย่างไรด้วย Aspose.Words for Python โดยการเปิดโหมดการกู้คืนคุณสามารถ **กู้คืนเอกสาร Word ที่เสียหาย** ที่โดยปกติจะทำให้เกิดข้อยกเว้น
@@ -205,7 +201,6 @@ if __name__ == "__main__":
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโครงการของคุณเอง
@@ -213,8 +208,3 @@ if __name__ == "__main__":
 - [กู้คืน DOCX ที่เสียหาย – คู่มือฉบับสมบูรณ์เพื่อเปิดโหมดการกู้คืนและรับจำนวนหน้า](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [กู้คืน DOCX ที่เสียหาย – เปิดและโหลดเอกสาร Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [กู้คืน docx ที่เสียหายด้วย Aspose.Words – ตั้งค่าโหมดการกู้คืนและ LoadOptions](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ Docx เป็น Markdown
 
 ## การแนะนำ
@@ -74,15 +68,3 @@ Aspose.Words รองรับรูปแบบเอกสารหลาก�
 
 ### ฉันจะได้รับการสนับสนุนจากชุมชนสำหรับ Aspose.Words สำหรับ .NET ได้จากที่ไหน
 คุณสามารถค้นหาการสนับสนุนจากชุมชนและมีส่วนร่วมกับผู้ใช้รายอื่นได้ [ที่นี่](https://forum-aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

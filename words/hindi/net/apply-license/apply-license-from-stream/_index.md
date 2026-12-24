@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्ट्रीम से लाइसेंस लागू करें
 
 ## परिचय
@@ -106,15 +100,3 @@ catch (Exception e)
 
 ###5. क्या मैं वेब स्ट्रीम जैसे अन्य स्रोतों से लाइसेंस लागू कर सकता हूं?
 हां, यही सिद्धांत लागू होता है। बस सुनिश्चित करें कि स्ट्रीम में लाइसेंस फ़ाइल डेटा शामिल है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

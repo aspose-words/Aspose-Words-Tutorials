@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление разрешениями на доступ к документам
-
 
 ## Введение
 
@@ -102,13 +95,3 @@ doc.save("unprotected_document.docx");
 Теперь, когда у вас есть четкое понимание управления разрешениями документов с помощью Aspose.Words для Java, пришло время применить эти знания на практике. Улучшите свои процессы управления документами и защитите свои данные с легкостью.
 
 Помните, что обеспечение безопасности документов — это непрерывный процесс, поэтому будьте бдительны и используйте мощные функции, предлагаемые Aspose.Words для Java, для защиты ваших ценных документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

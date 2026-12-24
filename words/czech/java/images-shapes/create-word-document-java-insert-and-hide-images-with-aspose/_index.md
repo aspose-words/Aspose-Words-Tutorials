@@ -70,10 +70,6 @@ title: Vytvořte Word dokument v Javě – Vkládejte a skrývejte obrázky pomo
 url: /cs/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu v Javě – Vložení a skrytí obrázků pomocí Aspose.Words
 
 Už jste se někdy zamýšleli, jak **create Word document java** projekty, které potřebují vložit logo, ale zachovat jej neviditelným pro čtenáře? Nejste v tom sami. Ať už generujete smlouvy, zprávy nebo dopisy pomocí hromadné korespondence, schopnost **insert image into docx** a následně **hide image in word** může být skutečným záchranářem.
@@ -277,14 +273,8 @@ Neváhejte experimentovat, přizpůsobit úryvek svému vlastnímu případu a n
 
 ![Diagram znázorňující tok vytváření Word dokumentu, vložení obrázku, jeho skrytí a uložení souboru](image.png)
 
-
 ## Co byste se měli naučit dál?
 
 - [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Komplexní průvodce zpracováním Word dokumentů](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Jak převést Word do PDF pomocí Aspose.Words pro Javu](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

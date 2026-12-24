@@ -46,10 +46,6 @@ title: インライン図形付きWordからPDFを保存する方法 – 完全�
 url: /ja/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word のインライン シェイプから PDF を保存する方法 – 完全ガイド
 
 Word ファイルから **PDF の保存方法** を、浮動画像のレイアウトを失わずに行う方法を考えたことはありますか？ あなただけではありません。多くのレポートや請求書アプリでは、テキストボックスやコールアウト、装飾アイコンなどの浮動シェイプが、単に「PDF として保存」をクリックしただけで位置ずれしてしまうことがよくあります。
@@ -254,8 +250,3 @@ public class InlineShapePdfExporter {
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

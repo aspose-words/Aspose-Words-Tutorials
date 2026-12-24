@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een handleiding voor het afdrukken van documenten
-
 
 ## Invoering
 
@@ -181,8 +174,6 @@ Documenten afdrukken met Aspose.Words voor Java vindt toepassing in verschillend
 
 ### Integratie van documentafdrukken in Java-applicaties
 
-
-
 Ontwikkelaars kunnen het afdrukken van documenten integreren in hun Java-toepassingen, waardoor gebruikers eenvoudiger afdrukken kunnen maken van belangrijke documenten.
 
 ### Geautomatiseerd document printen
@@ -214,13 +205,3 @@ Met Aspose.Words voor Java kunt u opgeven welke pagina's of paginabereiken u wil
 ### Ondersteunt Aspose.Words voor Java duplexafdrukken?
 
 Ja, Aspose.Words voor Java biedt opties voor dubbelzijdig afdrukken, zodat u op beide zijden van het papier kunt afdrukken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

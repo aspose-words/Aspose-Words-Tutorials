@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CID-URLs für MHTML-Ressourcen exportieren
 
 ## Einführung
@@ -114,14 +108,3 @@ Absolut! Sie können ein Skript erstellen, um den Prozess für mehrere Dokumente
 
 ### Wo erhalte ich Unterstützung, wenn Probleme auftreten?
 Wenn Sie Unterstützung benötigen, besuchen Sie das Aspose-Supportforum [Hier](https://forum.aspose.com/c/words/8) für Unterstützung durch die Community und die Aspose-Entwickler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

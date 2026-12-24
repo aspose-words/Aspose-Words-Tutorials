@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi các trường trong tài liệu
 
 ## Giới thiệu
@@ -98,14 +92,3 @@ Chắc chắn rồi! Aspose.Words for .NET cung cấp một bộ tính năng pho
 
 ### Tôi có thể tìm thêm hướng dẫn và ví dụ về Aspose.Words cho .NET ở đâu?
 Bạn có thể tìm thêm hướng dẫn và ví dụ trong [Aspose.Words cho tài liệu .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

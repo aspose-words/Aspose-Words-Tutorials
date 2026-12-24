@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แสดงซ่อนเนื้อหาที่คั่นหน้าในเอกสาร Word
 
 ## การแนะนำ
@@ -140,14 +134,3 @@ Aspose.Words เสนอให้ทดลองใช้งานฟรี [�
 
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากประสบปัญหา?
 คุณสามารถรับการสนับสนุนจากชุมชน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

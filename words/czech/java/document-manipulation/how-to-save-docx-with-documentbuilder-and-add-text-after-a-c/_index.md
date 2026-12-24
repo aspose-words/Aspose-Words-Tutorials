@@ -50,10 +50,6 @@ title: Jak uložit docx pomocí DocumentBuilder a přidat text po ovládacím pr
 url: /cs/java/document-manipulation/how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit docx pomocí DocumentBuilder a přidat text po ovládacím prvku
 
 Pokud potřebujete **uložit docx pomocí DocumentBuilder**, tento tutoriál vám přesně ukáže, jak na to. Uvidíte, jak **vložit plain text control**, nastavit jeho název a placeholder, a pak **přidat text po ovládacím prvku**, aby finální dokument četl přirozeně.
@@ -273,8 +269,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Uložit docx jako pdf pomocí Java – Kompletní krok‑za‑krokem průvodce](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Uložit docx jako markdown v Java – Kompletní krok‑za‑krokem průvodce](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

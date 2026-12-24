@@ -48,10 +48,6 @@ title: Jak programowo utworzyć dokument Word przy użyciu Aspose.Words
 url: /pl/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak programowo tworzyć dokument Word przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **tworzyć dokument Word programowo**, ten tutorial pokazuje kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak rozpocząć od pustego pliku Word, wstawić kontrolkę treści (znaną również jako Structured Document Tag), i w końcu **zapisz dokument jako docx** przy użyciu biblioteki Aspose.Words.
@@ -247,8 +243,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Dodaj pole formularza Combo Box do dokumentu Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Dodaj pole formularza Check Box do dokumentu Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Utwórz dokument Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

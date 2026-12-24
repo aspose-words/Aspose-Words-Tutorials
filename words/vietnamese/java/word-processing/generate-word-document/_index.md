@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word
 
 ## Giới thiệu
@@ -206,13 +200,3 @@ Có, ngoài các tài liệu Word, Aspose.Words for Java còn có thể chuyển
 ### 5. Aspose.Words for Java được cập nhật thường xuyên như thế nào?
 
 Aspose thường xuyên phát hành các bản cập nhật và cải tiến cho thư viện, đảm bảo hiệu suất tối ưu và giải quyết mọi vấn đề phát sinh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

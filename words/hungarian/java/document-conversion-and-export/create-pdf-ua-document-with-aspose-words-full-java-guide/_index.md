@@ -24,10 +24,6 @@ title: PDF UA dokumentum létrehozása az Aspose.Words segítségével – Telje
 url: /hu/java/document-conversion-and-export/create-pdf-ua-document-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/UA dokumentum létrehozása – Teljes Java útmutató
 
 Szükséged van **PDF UA dokumentum** létrehozására egy Word fájlból, miközben a sérült tartalmat is kezeli? Ebben az útmutatóban végigvezetünk a DOCX helyreállítással történő betöltésen, az egyenletek LaTeX‑be exportálásán, a Wordből Markdown mentésén, és a hiányzó betűtípusok lekérdezésén – mindezt az Aspose.Words for Java segítségével.  
@@ -233,8 +229,3 @@ A: A `setExportFloatingShapesAsInlineTag(true)` használatával az Aspose.Words 
 ## Összegzés  
 
 Most bemutattuk, hogyan **hozzunk létre PDF UA dokumentumot** egy Word forrásból, miközben **docx‑et helyreállítással töltünk be**, **egyenleteket exportálunk LaTeX‑be**, **markdown‑ot mentünk a Word‑ből**, és **lekérdezzük a hiányzó betűtípusokat**. A kód teljesen önálló, bármely Java 17+ környezetben fut, és olyan eszközöket állít elő, amelyek készen állnak a hozzáférhetőségi auditokra és a fejlesztők számára
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

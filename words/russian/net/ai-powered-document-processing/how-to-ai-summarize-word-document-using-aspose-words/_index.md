@@ -45,10 +45,6 @@ title: Как с помощью ИИ суммировать документ Wor
 url: /ru/net/ai-powered-document-processing/how-to-ai-summarize-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как AI суммировать документ Word с помощью Aspose.Words
 
 Если вам нужно **быстро AI суммировать документ Word**, это руководство проведёт вас через полное решение на C#. Независимо от того, создаёте ли вы извлекатель базы знаний или функцию предварительного просмотра контента, вы научитесь **автоматически суммировать файл docx** с минимальным объёмом кода.
@@ -237,8 +233,3 @@ AI summarization quickly condenses Word files into concise overviews, helping re
 - [Суммировать документ Word с помощью Aspose.Words AI – Полное руководство](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [Как суммировать документ Word с OpenAI на C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
 - [Как суммировать документ Word с AI‑провайдерами на C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

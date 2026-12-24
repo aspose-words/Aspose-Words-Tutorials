@@ -25,10 +25,6 @@ title: Maak een waarschuwingscallback voor het laden van Word‑documenten – C
 url: /nl/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Waarschuwingscallback maken – Word-document laden & ontbrekende lettertypen detecteren
 
 Heb je ooit een **create warning callback** moeten maken bij het laden van een Word-document en je afgevraagd waarom sommige lettertypen gewoon verdwijnen? Je bent niet de enige. In veel bedrijfsapplicaties veroorzaken ontbrekende lettertypen catastrofale lay‑outproblemen, en zonder een juiste callback merk je het probleem misschien nooit.
@@ -250,8 +246,3 @@ Heb je vragen over een specifiek randgeval—zoals het omgaan met OpenType‑fea
 ---
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

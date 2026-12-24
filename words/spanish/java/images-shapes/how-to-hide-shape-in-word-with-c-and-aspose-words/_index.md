@@ -66,10 +66,6 @@ title: Cómo ocultar una forma en Word con C# y Aspose.Words
 url: /es/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo ocultar una forma en Word con C# y Aspose.Words
 
 Si necesitas ocultar una forma en Word manteniendo la forma en la estructura del documento, este tutorial te muestra exactamente cómo. Usando Aspose.Words para .NET puedes insertar una forma rectangular, ocultarla y conservar su posición para procesamiento posterior.
@@ -262,8 +258,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Insertar formas en documentos Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Crear forma de grupo en documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

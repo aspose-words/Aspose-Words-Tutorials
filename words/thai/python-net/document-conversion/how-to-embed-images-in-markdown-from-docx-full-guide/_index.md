@@ -23,10 +23,6 @@ title: วิธีฝังรูปภาพใน Markdown จาก DOCX –
 url: /th/python/document-conversion/how-to-embed-images-in-markdown-from-docx-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังรูปภาพใน Markdown จาก DOCX – คู่มือเต็ม
 
 เคยสงสัย **วิธีฝังรูปภาพ** ใน Markdown ขณะแปลงไฟล์ DOCX หรือไม่? คู่มือนี้จะแสดงให้คุณเห็น **วิธีฝังรูปภาพ** อย่างละเอียดโดยใช้ Python และ Aspose.Words และทำงานได้แม้เอกสารต้นทางจะเสียหายบางส่วน เราจะครอบคลุม **convert docx to markdown**, อธิบาย **how to convert docx**, สาธิต **embed images as base64**, และแสดงวิธี **recover corrupted docx** โดยไม่ต้องกังวลใด ๆ
@@ -184,8 +180,3 @@ print("✅ Conversion complete! Find your Markdown at YOUR_DIRECTORY/output.md")
 | **DOCX ที่เสียยังคงเกิดข้อผิดพลาด** | ตั้งค่า `load_options.password` หากไฟล์ถูกป้องกันด้วยรหัสผ่าน หรือลองเปิดไฟล์ใน Word แล้วบันทึกใหม่ |
 | **รูปภาพขนาดใหญ่มากทำให้ไฟล์ Markdown ใหญ่เกินไป** | ปรับขนาดรูปก่อนแปลงหรือแก้คอลแบ็กให้ย่อขนาดด้วย Pillow (`PIL.Image`) |
 | **คุณต้องการไฟล์รูปภาพภายนอกแทน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

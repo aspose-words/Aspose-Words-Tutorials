@@ -32,10 +32,6 @@ title: Guardar documento PDF con sustitución de fuentes en C# – Guía complet
 url: /es/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar documento PDF con sustitución de fuentes en C# – Guía completa
 
 ¿Alguna vez necesitaste **save document PDF** desde un archivo Word pero las fuentes se ven incorrectas en el PDF final? No eres el único—las incompatibilidades de fuentes son un dolor de cabeza común, especialmente cuando la máquina de destino no tiene instaladas las tipografías originales.  
@@ -233,7 +229,6 @@ class Program
 
 Ejecuta el programa, abre `vf.pdf` y verás la nueva fuente aplicada en todas partes donde aparecía el *MyFont* original
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -241,8 +236,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Guardar Word como PDF con Aspose.Words – Guía completa de C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Incrustar fuentes subconjunto en documento PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Incrustar fuentes en documento PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

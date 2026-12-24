@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة التعليقات في ملف PDF
 
 ## مقدمة
@@ -45,7 +39,6 @@ using Aspose.Words.Layout;
 
 لنبدأ بتحميل المستند الذي يحتوي على التعليقات. يجب حفظ هذا المستند في مجلد يمكنك الوصول إليه.
 
-
 ```csharp
 // المسار إلى دليل المستندات.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ doc.LayoutOptions.CommentDisplayMode = CommentDisplayMode.Hide;
 ## الخطوة 3: حفظ المستند بتنسيق PDF
 
 أخيرًا، نحفظ المستند المُعدَّل بصيغة PDF. تضمن هذه الخطوة إزالة تعليقاتنا من الملف الناتج.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
 
 ### كيف يمكنني شراء ترخيص لـ Aspose.Words؟
 يمكنك شراء ترخيص من [هنا](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,23 +53,11 @@ og_description: 了解如何使用 Aspose.Words 在批量处理中自动为每�
 og_image_alt: 指南：展示如何使用 Aspose.Words for .NET 为 Word 文档添加红色对角线文字水印
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 为 Word 文档添加红色对角线文字水印
 本教程演示了如何在批量报告生成过程中，自动将红色对角线文字水印嵌入每个创建的 Word 文档。通过使用 Aspose.Words for .NET 的 Document 和 DocumentBuilder 类，水印在文件生成时以编程方式应用，确保每个文档都携带相同的品牌或保密声明，无需人工操作。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -109,12 +97,3 @@ A: 该代码片段创建了一个全新的 **Document** 实例，但你可以打
 
 **Q: 如何使用自定义 RGB 颜色而不是预定义的 **Color.Red** 来设置水印？**  
 A: 使用 **Color.FromArgb(red, green, blue)** 为 **TextWatermarkOptions** 的 **Color** 属性分配自定义颜色，例如 `Color = Color.FromArgb(128, 0, 128)` 可得到紫色。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

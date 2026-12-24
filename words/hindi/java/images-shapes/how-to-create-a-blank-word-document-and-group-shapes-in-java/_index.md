@@ -35,10 +35,6 @@ title: जावा में एक खाली वर्ड दस्ता�
 url: /hi/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में एक खाली Word दस्तावेज़ कैसे बनाएं और आकृतियों को समूहित करें
 
 यदि आपको **एक खाली Word दस्तावेज़ बनाना** है और फिर कई ड्रॉइंग ऑब्जेक्ट्स को व्यवस्थित करना है, तो यह गाइड आपको ठीक-ठीक बताता है कि कैसे। Aspose.Words for Java का उपयोग करके आप एक समूह आकृति सम्मिलित कर सकते हैं, एक आयत आकृति जोड़ सकते हैं, एक रेखा खींच सकते हैं, और प्रत्येक आकृति का आकार और स्थिति नियंत्रित कर सकते हैं—सभी एक ही चलाने योग्य प्रोग्राम में।
@@ -200,8 +196,3 @@ public class GroupShapeDemo {
 - [Java के साथ Word में आयत आकृति बनाएं – पूर्ण गाइड](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Java में Word दस्तावेज़ बनाएं – छाया प्रभाव के साथ आयत आकृति जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [.NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ में समूह आकृति बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

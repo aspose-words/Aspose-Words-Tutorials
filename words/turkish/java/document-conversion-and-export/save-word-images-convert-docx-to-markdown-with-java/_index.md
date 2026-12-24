@@ -25,10 +25,6 @@ title: Word Görsellerini Kaydet – DOCX'i Java ile Markdown'a Dönüştür
 url: /tr/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Görsellerini Kaydet – DOCX'i Java ile Markdown'a Dönüştür
 
 DOCX dosyasını Markdown'a dönüştürürken **Word görsellerini kaydetmeniz** mi gerekiyor? Bu sorunu yalnızca siz yaşamıyorsunuz. Birçok geliştirici, *“Word'den görselleri nasıl çıkarırım ve yine temiz bir markdown dosyası elde ederim?”* diye sorar. Bu rehberde size tam süreci adım adım göstereceğiz—DOCX'i yüklemek, Aspose.Words'ı her resmin `assets/` klasörüne konulacak şekilde yapılandırmak ve sonunda bu görsellere referans veren bir markdown belgesi oluşturmak. Sonunda sadece birkaç Java satırıyla **docx'i markdown'a dönüştürmeyi**, **docx görsellerini dışa aktarmayı** ve **docx'ten markdown oluşturmayı** yapabileceksiniz.
@@ -230,8 +226,3 @@ public class MarkdownResourceDemo {
 ## Sonuç
 
 Artık Aspose.Words for Java kullanarak **docx'i markdown'a dönüştürürken Word görsellerini nasıl kaydedeceğinizi** biliyorsunuz. Temel adımlar belgeyi yüklemek, bir `Markdown
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ord som ersätter text som innehåller metatecken
 
 ## Introduktion
@@ -131,14 +125,3 @@ Ja, du kan anpassa teckensnitt och andra formateringsalternativ med hjälp av `D
 
 ### Var kan jag hitta mer information om Aspose.Words för .NET?
 Du kan besöka [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/) för mer information och exempel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /zh/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存文档为 PDF 并将文档转换为不同格式
 
 ## 文档转换为不同格式的简介
@@ -123,14 +117,6 @@ A: Both use the same `save` method; the distinction is only semantic. The API au
 
 **Q: Is there a way to convert Word to HTML while preserving CSS styling?**  
 A: Set `HtmlSaveOptions` with `ExportCssClassNames = true` before calling `save`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

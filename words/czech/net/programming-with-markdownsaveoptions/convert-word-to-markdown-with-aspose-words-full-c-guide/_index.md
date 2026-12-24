@@ -23,10 +23,6 @@ title: Převod Wordu na Markdown pomocí Aspose.Words – Kompletní C# průvodc
 url: /cs/net/programming-with-markdownsaveoptions/convert-word-to-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # převod Word na markdown – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **převést Word na markdown**, ale nebyli jste si jisti, jak zachovat obrázky? V tomto tutoriálu vás provedeme kompletním řešením v C#, které vám také umožní **extrahovat obrázky z Wordu**, zatímco **exportujete Word jako markdown**.  
@@ -265,8 +261,3 @@ Spusťte program (`dotnet run`) a uvidíte zprávy v konzoli, které potvrzují,
 
 1. **Chybějící obrázky** – Pokud dokument odkazuje na obrázek, který byl smazán, callback se nespustí. Vygenerovaný markdown bude obsahovat nefunkční odkaz. Můžete se tomu vyhnout kontrolou `args.Stream.Length` před zápisem.  
 2. **Délka názvu souboru** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

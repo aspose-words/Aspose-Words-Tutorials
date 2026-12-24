@@ -51,10 +51,6 @@ url: /hu/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töröljük a Word megjegyzéseket és kezeljük a jelöléseket Java-ban
 
 A modern dokumentum‑központú alkalmazásokban a **delete word comments** gyakori követelmény a Java fejlesztők számára. Akár együttműködő felülvizsgálati eszközt, automatizált visszajelző motorot építesz, vagy egyszerűen csak programozottan szeretnéd rendbe tenni a Word fájlt, a megjegyzések és annotációk kezelése időt takarít meg és csökkenti a hibákat. Ez az oktatóanyag végigvezet a legfontosabb technikákon – annotáció hozzáadása, megjegyzés beszúrása, annotáció eltávolítása, Word megjegyzések törlése és megjegyzés késznek jelölése – a hatékony Aspose.Words for Java könyvtár segítségével.
@@ -216,11 +212,3 @@ A: Dolgozz megjegyzésekkel kötegekben, kerüld a dokumentum többszöri teljes
 - [Hogyan adjunk hozzá megjegyzést Java-val az Aspose.Words segítségével](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [Hogyan töltsünk be Word dokumentumokat az Aspose.Words Java-val: Átfogó útmutató](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Word mentése PDF-ként az Aspose Words lépésről lépésre Java útmutatóval](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

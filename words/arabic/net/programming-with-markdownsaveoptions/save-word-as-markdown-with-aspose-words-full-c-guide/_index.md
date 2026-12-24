@@ -23,10 +23,6 @@ title: حفظ مستند Word كملف Markdown باستخدام Aspose.Words �
 url: /ar/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Word كملف Markdown – دليل كامل بلغة C#
 
 هل احتجت يوماً إلى **حفظ Word كملف markdown** ولم تعرف من أين تبدأ؟ لست وحدك. يواجه الكثير من المطورين صعوبة عندما يحاولون تحويل ملف .docx غني إلى ملف .md نظيف مع الحفاظ على الصور. الخبر السار؟ باستخدام Aspose.Words يمكنك تحويل Word إلى markdown في بضع أسطر فقط، استخراج الصور من المستند، وحتى رفع تلك الصور إلى CDN لتسليم سريع.
@@ -188,8 +184,3 @@ sourceDoc.Save(@"C:\MyProjects\Docs\output.md", markdownOptions);
 - توسيع رد النداء لإنشاء صور مصغرة أو إضافة بيانات تعريفية للصور.
 
 جرّبه، عدّل رد النداء ليتناسب مع بنية تحتيتك، ودع ناتج markdown يقوم بالعمل الشاق لمواقعك الثابتة أو خطوط توثيقك. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

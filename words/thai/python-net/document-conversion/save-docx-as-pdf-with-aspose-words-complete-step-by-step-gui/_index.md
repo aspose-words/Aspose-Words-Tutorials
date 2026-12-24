@@ -60,10 +60,6 @@ title: บันทึก DOCX เป็น PDF ด้วย Aspose.Words – �
 url: /th/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก DOCX เป็น PDF ด้วย Aspose.Words – คู่มือขั้นตอนเต็ม
 
 เคยสงสัยไหมว่า **บันทึก DOCX เป็น PDF** อย่างไรโดยไม่ทำให้รูปแบบของรูปทรงลอยหายไป? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องต่อสู้กับกราฟิกที่ตำแหน่งผิดพลาดเมื่อเรียกใช้ตัวแปลงทั่วไป ข่าวดีคือ Aspose.Words ให้คุณควบคุมได้อย่างละเอียดเพื่อให้ PDF ของคุณดูเหมือนไฟล์ Word ดั้งเดิมอย่างแม่นยำ
@@ -235,8 +231,3 @@ A: `docx2pdf` ต้องอาศัย Microsoft Word ที่ติดต�
 - [วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown & บันทึกเป็น PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [วิธีโหลด HTML และบันทึกเป็น DOCX ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

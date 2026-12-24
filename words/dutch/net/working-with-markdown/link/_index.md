@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link
 
 ## Invoering
@@ -89,14 +83,3 @@ Ja, u kunt e-mailhyperlinks maken met behulp van de `mailto:` protocol in de hyp
 
 ### Wat als ik een koppeling nodig heb naar een document dat is opgeslagen in een cloudservice?
 U kunt naar elke URL linken, ook naar URL's die verwijzen naar documenten die zijn opgeslagen in cloudservices, zolang de URL toegankelijk is.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

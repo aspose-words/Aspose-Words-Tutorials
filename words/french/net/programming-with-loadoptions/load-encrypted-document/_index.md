@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger le document crypté dans Word
 
 ## Introduction
@@ -78,15 +72,3 @@ Oui, Aspose.Words propose diverses options pour crypter les documents, notamment
 
 ### Existe-t-il une limite à la taille du document qui peut être crypté ?
 Non, Aspose.Words peut gérer des documents de toute taille, sous réserve des limitations de la mémoire de votre système.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

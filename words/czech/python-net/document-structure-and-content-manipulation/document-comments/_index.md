@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Využití funkcí komentářů v dokumentech Word
-
 
 Komentáře hrají klíčovou roli ve spolupráci a revizi dokumentů, což umožňuje více lidem sdílet své myšlenky a návrhy v rámci dokumentu Word. Aspose.Words pro Python poskytuje výkonné API, které umožňuje vývojářům snadno pracovat s komentáři v dokumentech Word. V tomto článku se podíváme na to, jak využít funkce komentářů v dokumentech Word pomocí Aspose.Words pro Python.
 
@@ -155,13 +148,3 @@ Ano, viditelnost komentářů můžete ovládat pomocí `comment.visible` vlastn
 ### Podporuje Aspose.Words pro Python přidávání komentářů do konkrétních oblastí textu?
 
 Rozhodně můžete přidávat komentáře k určitým oblastem textu v dokumentu pomocí bohatého API Aspose.Words pro Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

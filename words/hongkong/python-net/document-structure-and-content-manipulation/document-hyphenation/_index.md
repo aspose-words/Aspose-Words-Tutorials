@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理 Word 文件中的連字符和文字流
 
 在創建具有專業外觀和結構良好的 Word 文件時，連字符和文字流是至關重要的方面。無論您準備的是報告、簡報或任何其他類型的文檔，確保文字流暢且連字符處理得當都可以顯著提高內容的可讀性和美感。在本文中，我們將探討如何使用 Aspose.Words for Python API 有效管理連字符和文字流。我們將涵蓋從理解連字符到在文件中以編程方式實現連字符的所有內容。
@@ -135,15 +129,3 @@ Aspose.Words 可讓您根據設計需求調整或排列文字。這確保了外�
 ### 在哪裡可以存取 Aspose.Words for Python 文件？
 
 您可以存取以下 API 文件： [https://reference.aspose.com/words/python-net/](https://reference。aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

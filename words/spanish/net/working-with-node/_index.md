@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con Node
 
 Los nodos en Aspose.Words para .NET representan los distintos elementos de un documento de Word, como párrafos, tablas, imágenes, etc. Al manipularlos, los desarrolladores pueden modificar programáticamente el contenido y el formato de un documento de Word. Los nodos proporcionan una estructura jerárquica al documento, lo que facilita la navegación y la manipulación de elementos específicos.
@@ -28,14 +22,3 @@ Para trabajar con nodos en Aspose.Words para .NET, los desarrolladores pueden ut
 | [Enumerar nodos secundarios](./enumerate-child-nodes/) | Aprenda a enumerar nodos secundarios en un documento de Word usando Aspose.Words para .NET con este tutorial paso a paso.
 | [Acceso tipificado](./typed-access/) Aprenda a usar el acceso tipificado en Aspose.Words para .NET para manipular fácilmente elementos del documento, como tablas y filas. Esta guía paso a paso simplifica su flujo de trabajo.
 | [Crear y agregar nodo de párrafo](./create-and-add-paragraph-node/) | Aprenda a crear y agregar un nodo de párrafo en un documento usando Aspose.Words para .NET con este tutorial detallado paso a paso. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

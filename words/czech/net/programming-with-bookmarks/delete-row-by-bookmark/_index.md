@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazat řádek podle záložky v dokumentu Word
 
 ## Zavedení
@@ -98,14 +92,3 @@ Ano, Aspose.Words pro .NET nabízí různé metody pro navigaci a manipulaci s p
 
 ### Funguje tato metoda pro všechny typy dokumentů Wordu?
 Tato metoda funguje pro dokumenty kompatibilní s Aspose.Words pro .NET. Ujistěte se, že je formát vašeho dokumentu podporován.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

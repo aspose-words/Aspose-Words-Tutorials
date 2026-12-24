@@ -32,10 +32,6 @@ title: Python을 사용하여 Word 수식을 LaTeX로 내보내기
 url: /ko/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용하여 Word 방정식을 LaTeX로 내보내기
 
 Word 방정식을 **LaTeX로 내보내야** 한다면, 이 Python 튜토리얼은 세 단계만으로 수행하는 방법을 보여줍니다. 또한 **Word를 txt로 저장**하고 **Word 수학을 LaTeX로 변환**하는 방법도 개발 환경을 떠나지 않고 배울 수 있습니다.
@@ -178,8 +174,3 @@ if __name__ == "__main__":
 - [docx를 txt로 저장 – Python으로 Word Math을 LaTeX로 내보내기](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [docx를 txt로 변환하고 Word 방정식을 LaTeX로 내보내기](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [문서를 TXT로 저장 – Aspose.Words로 Word Math을 LaTeX로 내보내기](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

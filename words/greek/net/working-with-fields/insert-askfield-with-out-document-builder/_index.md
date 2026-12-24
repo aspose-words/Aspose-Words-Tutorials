@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή ASKField χωρίς εργαλείο δημιουργίας εγγράφων
 
 ## Εισαγωγή
@@ -129,14 +123,3 @@ doc.Save(dataDir + "InsertionChampASKSansDocumentBuilder.docx");
 
 ### Μπορώ να προσαρμόσω το κείμενο προτροπής και την προεπιλεγμένη απάντηση;
 Απολύτως! Μπορείτε να ορίσετε προσαρμοσμένο κείμενο προτροπής και προεπιλεγμένες απαντήσεις για να προσαρμόσετε το πεδίο ASK στις συγκεκριμένες ανάγκες σας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

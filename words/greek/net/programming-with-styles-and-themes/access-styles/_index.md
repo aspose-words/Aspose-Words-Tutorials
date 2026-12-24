@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη στυλ εγγράφων στο Word
 
 ## Εισαγωγή
@@ -124,14 +118,3 @@ foreach (Style style in styles)
 
 ### Πού μπορώ να βρω περισσότερους πόρους για το Aspose.Words για .NET;
 Μπορείτε να εξερευνήσετε περισσότερα [εδώ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

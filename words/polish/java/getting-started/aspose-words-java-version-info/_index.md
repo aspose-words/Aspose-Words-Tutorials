@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyświetlić informacje o wersji Aspose.Words w Javie: przewodnik programisty
 
 ## Wstęp
@@ -164,14 +157,3 @@ A5: Upewnij się, że `build.gradle` plik zawiera prawidłową linię implementa
 - **Bezpłatna wersja próbna**: [Zacznij teraz](https://releases.aspose.com/words/java/)
 - **Licencja tymczasowa**: [Dotrzyj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

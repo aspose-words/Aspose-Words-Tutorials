@@ -55,10 +55,6 @@ title: Yerel LLM Eğitimi – Yerel bir LLM'yi Çağırma ve Dilbilgisi Kontrol�
 url: /tr/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yerel LLM Öğreticisi – Yerel LLM'yi Çağır ve Dilbilgisi Kontrolü Yap
 
 Hiç bir Word dosyasını buluta göndermeden **dilbilgisi kontrolü** yapmayı düşündünüz mü? Bu **yerel llm öğreticisi**nde kendiniz barındırdığınız büyük dil modelini bağlayacak, bir `.docx` dosyasını yükleyecek ve yapay zekanın metni düzenlemesine izin vereceğiz. API anahtarı yok, dış trafiği yok—sadece kendi makineniz işi yapıyor.
@@ -256,17 +252,10 @@ Bu fikirlerin her biri, bu **local llm tutorial**da ele alınan temel kavramlar 
 
 *Kodlamanın tadını çıkarın! Bir sorunla karşılaşırsanız, aşağıya yorum bırakın, birlikte çözüm bulalım.*
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

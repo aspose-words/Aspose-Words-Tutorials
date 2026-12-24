@@ -23,10 +23,6 @@ title: Skrytí řádku v tabulce pomocí C# – Jednoduchý návod na odstraňov
 url: /cs/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrytí řádku v tabulce – Kompletní tutoriál C#
 
 Už jste někdy potřebovali **hide row in table** při programovém generování dokumentu Word? Nejste jediní — vývojáři se neustále ptají, *how to hide row* bez narušení rozvržení. Dobrá zpráva? S několika řádky C# a výkonnou knihovnou Aspose.Words můžete řádek skrýt, čímž jej efektivně odstraníte z finálního výstupu, a udržet kód přehledný.
@@ -202,8 +198,3 @@ Právě jsme pokryli **how to hide row** v tabulce Word pomocí C#. Načtením d
 Jste připraveni na další výzvu? Zkuste kombinovat tuto techniku s podmíněnou logikou — skrývejte řádky na základě vstupu uživatele nebo generujte dynamické reporty, kde některé sekce zmizí automaticky. Můžete také prozkoumat **hide row in word** pro záhlaví, zápatí nebo dokonce celé sekce.
 
 Máte otázky ohledně *hide row c#* nebo potřebujete pomoc s integrací do většího workflow? Zanechte komentář níže nebo si prohlédněte naše související tutoriály o **manipulating tables in Word with Aspose.Words**. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,23 +63,11 @@ og_description: Научитесь за считанные минуты внед
 og_image_alt: Руководство, показывающее, как добавить диагональный текстовый водяной знак с пользовательским шрифтом в документ Word с помощью Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание диагонального текстового водяного знака с пользовательским шрифтом в документе Word с помощью Aspose.Words
 В этом учебном материале пошагово показано, как создать новый документ Word, настроить диагональный текстовый водяной знак с выбранными параметрами шрифта, применить его через API Document.Watermark.SetText и сохранить результат в виде файла .docx. В итоге вы получите профессионально оформленный документ с водяным знаком, демонстрирующим ваш бренд или право собственности. Код шаг за шагом готов к копированию в любой проект .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: Word переключится на шрифт по умолчанию для 
 
 **Q: Можно ли добавить водяной знак в существующий файл `.docx`, а не создавать новый?**  
 A: Загрузите существующий файл с помощью `Document document = new Document("Existing.docx");`, затем настройте `TextWatermarkOptions` и вызовите `document.Watermark.SetText`, как показано.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

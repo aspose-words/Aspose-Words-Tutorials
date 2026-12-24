@@ -10,12 +10,6 @@ url: /cs/java/document-loading-and-saving/using-load-options/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit LoadOptions v Aspose.Words pro Java
 
 V tomto tutoriálu projdeme **jak nastavit LoadOptions** pro různé reálné scénáře při práci s Aspose.Words pro Java. LoadOptions vám poskytují jemnou kontrolu nad tím, jak je dokument otevřen – ať už potřebujete aktualizovat špinavá pole, pracovat s šifrovanými soubory, převádět tvary na Office Math, nebo říct knihovně, kde má ukládat dočasná data. Na konci budete schopni přizpůsobit chování načítání tak, aby přesně vyhovovalo požadavkům vaší aplikace.
@@ -248,11 +242,3 @@ Probrali jsme základní techniky **jak nastavit LoadOptions** v Aspose.Words pr
 **Poslední aktualizace:** 2025-12-27  
 **Testováno s:** Aspose.Words for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

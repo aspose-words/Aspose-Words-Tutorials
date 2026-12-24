@@ -31,10 +31,6 @@ title: 如何在 Java 中使用 Aspose.Words 讀取 Markdown 檔案
 url: /zh-hant/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 讀取 markdown 檔案 (Java)
 
 如果您需要 **read markdown file java**，本指南將示範如何使用 Aspose.Words **load markdown document**。您將獲得可直接執行的範例、每個選項的說明，以及實務專案的技巧。
@@ -235,8 +231,3 @@ loadOptions.setEncoding(java.nio.charset.StandardCharsets.ISO_8859_1);
 - [掌握 Aspose.Words for Java 的 Markdown 載入選項](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [使用 Aspose.Words for Java 將 markdown 轉換為 docx – 步驟指南](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
 - [掌握 Aspose Words Java 的 Markdown 載入選項](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

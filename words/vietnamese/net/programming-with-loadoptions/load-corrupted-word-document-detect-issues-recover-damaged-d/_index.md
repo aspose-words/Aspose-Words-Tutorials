@@ -25,10 +25,6 @@ title: Tải tài liệu Word bị hỏng – Phát hiện vấn đề & Khôi p
 url: /vi/net/programming-with-loadoptions/load-corrupted-word-document-detect-issues-recover-damaged-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải tài liệu Word bị hỏng – Phát hiện vấn đề & Khôi phục docx bị hư
 
 Bạn đã bao giờ cố gắng mở một tệp Word đột nhiên từ chối tải, đưa ra các lỗi mơ hồ chưa? Bạn không phải là người duy nhất. **Load corrupted word document** là một kịch bản mà nhiều nhà phát triển gặp phải khi xử lý tải lên của người dùng, các pipeline tự động, hoặc các kho lưu trữ cũ. Tin tốt? Với Aspose.Words bạn có thể vừa **detect corrupted word file** ngay lập tức và quyết định có nên hủy bỏ hoặc cố gắng sửa chữa. Trong hướng dẫn này chúng tôi sẽ hướng dẫn *how to recover damaged docx* bằng cách sử dụng `LoadOptions` của thư viện — không cần công cụ bên ngoài.
@@ -255,8 +251,3 @@ Tiếp theo, bạn có thể khám phá:
 - **Advanced recovery** – sử dụng `DocumentVisitor` để duyệt tài liệu đã sửa và thu thập chỉ các yếu tố bạn quan tâm (bảng, hình ảnh, v.v.).
 
 Hãy thử, điều chỉnh các tùy chọn khôi phục cho kịch bản của bạn, và để thư viện thực hiện công việc nặng. Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận hoặc kiểm tra tài liệu tham khảo API Aspose.Words để tùy chỉnh sâu hơn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

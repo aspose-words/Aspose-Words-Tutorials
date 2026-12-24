@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekspos Kontrol Ambang Batas Untuk Binarisasi Tiff
 
 ## Perkenalan
@@ -107,15 +101,3 @@ Aspose.Words untuk .NET adalah pustaka komersial, tetapi Anda bisa mendapatkan u
 
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut?
 Anda dapat menemukan dokumentasi lengkap untuk Aspose.Words untuk .NET di [Situs web Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

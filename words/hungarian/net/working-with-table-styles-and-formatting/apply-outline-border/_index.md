@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vázlatszegély alkalmazása egy táblázatra Wordben az Aspose.Words használatával
 
 Az Aspose.Words for .NET egy hatékony függvénytár Word dokumentumszerkesztéshez. Ez a példa bemutatja, hogyan formázhat egy táblázatot körvonalas szegély alkalmazásával, a táblázat középre igazításával és világoszöld háttér hozzáadásával a táblázat celláihoz. Akár összetett Word dokumentumokkal dolgozik, akár precíz formázási vezérlésre van szüksége, az Aspose.Words leegyszerűsíti a folyamatot. Javítsa Word dokumentumait programozottan a függvénytár által biztosított robusztus és testreszabható funkciókkal.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 ### Előfeltételek  
@@ -48,12 +35,3 @@ Az Aspose.Words for .NET egy hatékony függvénytár Word dokumentumszerkeszté
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

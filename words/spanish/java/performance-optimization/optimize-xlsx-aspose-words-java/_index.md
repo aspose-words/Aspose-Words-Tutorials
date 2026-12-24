@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo optimizar archivos de Excel con Aspose.Words para Java: comprimir y dividir libros de trabajo de forma eficiente
 
 ## Introducción
@@ -185,13 +178,3 @@ Siguiendo esta guía, ha aprendido a comprimir y dividir documentos de Word usan
 - **Foro de soporte:** [Foro de la comunidad de Aspose](https://forum.aspose.com/c/words/10)
 
 Al aprovechar estos recursos, podrá comprender mejor y utilizar mejor Aspose.Words para Java. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

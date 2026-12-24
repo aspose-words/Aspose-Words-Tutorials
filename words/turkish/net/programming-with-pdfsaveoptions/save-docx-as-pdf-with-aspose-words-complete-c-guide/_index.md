@@ -24,10 +24,6 @@ title: Aspose.Words ile docx dosyasını pdf olarak kaydet – Tam C# Kılavuzu
 url: /tr/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile docx dosyasını pdf olarak kaydet – Tam C# Rehberi
 
 Docx dosyasını **pdf olarak kaydetmek** istediğinizde, yüzen şekiller veya eksik yazı tipleri nedeniyle engellerle karşılaştınız mı? Tek başınıza değilsiniz. Birçok ofis‑otomasyon projesinde, Word belgelerini PDF'ye dönüştürmek günlük bir ritüeldir ve bunu doğru yapmak, uyumluluk, marka ve kullanıcı deneyimi açısından önemlidir.
@@ -244,8 +240,3 @@ Denemekten çekinmeyin—kaynak DOCX'i değiştirin, kaydetme seçeneklerini aya
 Bir sorunla karşılaşırsanız veya bu eğitimi genişletmek için fikirleriniz varsa, aşağıya yorum bırakın. Kodlamanın tadını çıkarın!  
 
 ![Docx'i pdf olarak kaydetme örneği](/images/save-docx-as-pdf.png "Aspose.Words kullanarak DOCX'in PDF'ye dönüştürülmesinin illüstrasyonu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

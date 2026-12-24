@@ -23,10 +23,6 @@ title: Tworzenie PDF z Worda – Przewodnik krok po kroku dla programistów Java
 url: /pl/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF z Word – Kompletny przewodnik konwersji w Javie
 
 Czy kiedykolwiek potrzebowałeś **create PDF from Word**, ale nie byłeś pewien, które wywołanie API zachowa układ dokumentu? Nie jesteś sam. Wielu programistów napotyka problem, gdy ich dokumenty Word zawierają pływające obrazy lub pola tekstowe, a domyślna konwersja albo je usuwa, albo przesuwa na bok.  
@@ -185,8 +181,3 @@ Właśnie pokazaliśmy Ci, jak **create PDF from Word** przy użyciu Aspose.Word
 Teraz możesz pewnie **convert docx to pdf**, **save document as pdf** lub **save docx as pdf** w dowolnym projekcie Java — niezależnie od tego, czy jest to narzędzie wsadowe na pulpicie, czy usługa internetowa. Śmiało eksperymentuj z dodatkowymi opcjami wymienionymi w FAQ i niech konwersja PDF stanie się bułką z masłem w Twoim procesie pracy.
 
 Masz więcej pytań? Dodaj komentarz lub zapoznaj się z dokumentacją Aspose.Words Java, aby zgłębić zaawansowane funkcje. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

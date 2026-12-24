@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Woordvervangtekst met meta-tekens
 
 ## Invoering
@@ -131,14 +125,3 @@ Ja, u kunt lettertypen en andere opmaakopties aanpassen met behulp van de `Docum
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 U kunt de [Aspose.Words-documentatie](https://reference.aspose.com/words/net/) voor meer details en voorbeelden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

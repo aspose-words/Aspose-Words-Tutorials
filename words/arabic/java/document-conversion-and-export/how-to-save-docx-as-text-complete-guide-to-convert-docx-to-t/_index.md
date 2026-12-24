@@ -22,10 +22,6 @@ title: كيفية حفظ ملف DOCX كنص – دليل كامل لتحويل D
 url: /ar/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ DOCX – دليل كامل لتحويل DOCX إلى TXT وتصدير Math
 
 هل تساءلت يومًا **how to save docx** كملف نصي نظيف وقابل للبحث دون فقدان المعادلات المدمجة؟ ربما تحتاج إلى إدخال المحتوى في فهرس بحث، أو خط أنابيب تعلم آلي، أو فقط تريد طريقة سريعة للحصول على النص العادي من مستند Word. في تجربتي، أسهل طريقة هي استخدام مكتبة مخصصة تعرف كيفية التعامل مع كائنات Office Math وتمنحك خيار تصديرها كـ LaTeX.  
@@ -223,8 +219,3 @@ class DocxToTxtConverter
 3. اطلع على تعداد `SaveFormat` في Aspose.Words إذا احتجت يومًا إلى **convert docx to txt** بترميزات أخرى (UTF‑8، UTF‑16).
 
 هل لديك أسئلة أو ملف DOCX صعب لا تستطيع فك شفرته؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

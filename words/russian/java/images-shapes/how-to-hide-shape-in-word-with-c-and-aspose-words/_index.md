@@ -66,10 +66,6 @@ title: Как скрыть форму в Word с помощью C# и Aspose.Wor
 url: /ru/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скрыть форму в Word с помощью C# и Aspose.Words
 
 Если вам нужно скрыть форму в Word, оставив её в структуре документа, этот учебник покажет, как это сделать. С помощью Aspose.Words for .NET вы можете вставить прямоугольную форму, скрыть её и при этом сохранить её позицию для последующей обработки.
@@ -262,8 +258,3 @@ foreach (Shape s in doc.GetChildNodes(NodeType.Shape, true))
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

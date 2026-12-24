@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan bidang formulir Kotak Centang ke Dokumen Word dengan Aspose.Words
 Tutorial ini menunjukkan cara membuat dokumen Word baru dan menggunakan DocumentBuilder dari Aspose.Words for .NET untuk menyisipkan bidang formulir kotak centang. Dengan mengikuti langkah-langkah, Anda akan melihat kode tepat yang diperlukan untuk menambahkan elemen interaktif tersebut dan kemudian menyimpan dokumen ke sebuah file. Ini adalah cara cepat untuk membuat file Word yang mendukung formulir secara programatis.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Muat dokumen terlebih dahulu (misalnya, `Document doc = new Document("Existin
 
 **Q: Bagaimana saya dapat membaca status kotak centang yang disisipkan setelah dokumen disimpan?**
 A: Ambil bidang formulir melalui `doc.Range.FormFields["CheckBox"]` dan periksa properti `Checked`-nya untuk melihat apakah kotak tersebut tercentang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

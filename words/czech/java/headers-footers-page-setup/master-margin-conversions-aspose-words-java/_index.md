@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konverze hlavních okrajů v Aspose.Words pro Javu: Kompletní průvodce nastavením stránky
 
 ## Zavedení
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Tato příručka poskytla komplexní přehled o převodu okrajů stránek pomocí Aspose.Words pro Javu. Dodržováním strukturovaného přístupu a příkladů můžete efektivně spravovat rozvržení dokumentů ve vašich aplikacích.
 
 **Další kroky:** Prozkoumejte další funkce Aspose.Words, které vám pomohou dále vylepšit vaše možnosti zpracování dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

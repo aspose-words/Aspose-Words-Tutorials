@@ -22,10 +22,6 @@ title: Jak przechwycić ostrzeżenia w Aspose.Words – Kompletny przewodnik
 url: /pl/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przechwycić ostrzeżenia w Aspose.Words – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak przechwycić ostrzeżenia**, które pojawiają się, gdy Aspose.Words ładuje dokument? W wielu rzeczywistych projektach zobaczysz alerty o podstawianiu czcionek, notatki o przestarzałych funkcjach czy nawet komunikaty związane z bezpieczeństwem. Ignorowanie ich jest jak jazda z pękniętą szybą – możesz dotrzeć do celu, ale nigdy nie wiesz, kiedy coś się zepsuje.
@@ -268,8 +264,3 @@ Omówiliśmy **jak przechwycić ostrzeżenia** w Aspose.Words, przedstawiliśmy 
 Następne kroki? Spróbuj zamienić wywołania `Console.WriteLine` na strukturalny logger, np. Serilog, lub przesłać ostrzeżenia do Application Insights w celu monitorowania w czasie rzeczywistym. Możesz także zbadać wzorzec `DocumentVisitor`, jeśli potrzebujesz przeglądać zawartość dokumentu po jego załadowaniu.
 
 Masz pytania o inne typy ostrzeżeń lub strategie osadzania czcionek? zostaw komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

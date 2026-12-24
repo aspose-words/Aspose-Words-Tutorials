@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Föredragna breddinställningar
 
 ## Introduktion
@@ -137,14 +131,3 @@ Ja, du kan använda olika stilar och formateringar på celler oavsett deras bred
 
 ### Vad händer om tabellens totala bredd är mindre än summan av alla cellbredder?
 Tabellen justerar automatiskt cellernas bredd så att den passar inom det tillgängliga utrymmet, vilket kan göra att vissa celler krymper.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

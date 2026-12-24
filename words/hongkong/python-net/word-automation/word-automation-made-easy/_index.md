@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 輕鬆將 Word 自動化
 
 ## 介紹
@@ -185,14 +179,3 @@ A6：是的，您可以使用 Aspose.Words for Python 輕鬆地將圖像插入 W
 
 ### Aspose.Words 是否支援基於雲端的文件操作？
 是的，Aspose.Words 可以與雲端平台無縫集成，使其成為基於雲端的應用程式的絕佳選擇。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

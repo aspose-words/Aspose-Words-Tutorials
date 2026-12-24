@@ -49,10 +49,6 @@ title: Jak nastavit stín v Aspose.Words – příklad v Pythonu
 url: /cs/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit stín v Aspose.Words – příklad v Pythonu
 
 Už jste se někdy zamýšleli **jak nastavit stín** na tvar ve Wordu, aniž byste dokument otevírali ručně? Nejste jediní — mnoho vývojářů narazí na tento problém při automatizaci reportů nebo tvorbě šablon s jednotným brandem. Dobrá zpráva? S Aspose.Words pro Python můžete upravit stín tvaru, jeho neprůhlednost, rozostření a vzdálenost během několika řádků kódu.
@@ -262,8 +258,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak implementovat komentáře a odpovědi v dokumentech Word pomocí Aspose.Words pro Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [Jak spravovat proměnné dokumentu s Aspose.Words v Pythonu: Kompletní průvodce](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

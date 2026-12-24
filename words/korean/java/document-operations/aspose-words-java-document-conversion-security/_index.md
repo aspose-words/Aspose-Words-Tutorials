@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java를 활용한 문서 변환 및 보안 마스터하기
 
 ## 소개
@@ -206,13 +199,3 @@ A: 다음을 사용하여 비밀번호를 설정했는지 확인하세요. `save
 
 **질문: 암호화된 문서의 로딩 문제는 어떻게 해결하나요?**
 A: 문서를 로드할 때 올바른 비밀번호를 사용했는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

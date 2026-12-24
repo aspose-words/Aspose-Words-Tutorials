@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomjegyzék generálása az Aspose.Words programban Java-hoz
-
 
 ## Bevezetés a tartalomjegyzék létrehozásába az Aspose.Words Java-ban
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 Most már van egy testreszabott tartalomjegyzéke a dokumentumban, amelyben az oldalszámok igazításához igazított tabulátorhelyek vannak.
 
-
 ## Következtetés
 
 Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhatunk létre tartalomjegyzéket (TOC) az Aspose.Words for Java segítségével, amely egy hatékony könyvtár a Word dokumentumokkal való munkához. Egy jól strukturált TOC elengedhetetlen a hosszú dokumentumok rendszerezéséhez és navigálásához, az Aspose.Words pedig eszközöket biztosít a TOC-ok egyszerű létrehozásához és testreszabásához.
@@ -108,14 +100,3 @@ Ha több szintet szeretne a tartalomjegyzékbe foglalni, módosíthatja a tartal
 ### Módosíthatom a tabulátorpozíciókat bizonyos tartalomjegyzék-bejegyzésekhez?
 
 Igen, ahogy a fenti kódpéldában is látható, a tabulátorpozíciókat a bekezdéseken végighaladva, ennek megfelelően módosíthatod.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Words for Java 在唯讀文件中建立可編輯範圍
 
 在唯讀文件中建立可編輯範圍是一項強大的功能，它允許您保護敏感訊息，同時允許特定使用者或群組進行更改。本教學將指導您使用 Aspose.Words for Java 實作和管理這些可編輯範圍，涵蓋建立、巢狀、限制編輯權限和處理例外狀況。
@@ -189,13 +182,3 @@ builder.startEditableRange();
 - 支持： [Aspose 論壇](https://forum.aspose.com/c/words/10)
 
 立即開始在您的文件中實現可編輯範圍，以簡化特定使用者或群組的編輯流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie i zarządzanie listami w dokumentach programu Word
-
 
 Listy są podstawowym składnikiem wielu dokumentów, zapewniając uporządkowany i ustrukturyzowany sposób prezentacji informacji. Dzięki Aspose.Words for Python możesz bezproblemowo tworzyć i zarządzać listami w dokumentach Word. W tym samouczku przeprowadzimy Cię przez proces pracy z listami przy użyciu interfejsu API Aspose.Words Python.
 
@@ -131,14 +124,3 @@ Tak, Aspose.Words Python udostępnia metody umożliwiające parsowanie i formato
 
 ### Jak mogę zapisać dokument po utworzeniu list?
 Możesz zapisać swój dokument za pomocą `doc.save()` metodę i określając pożądany format wyjściowy, np. DOCX lub PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pozycja kursora w dokumencie Word
 
 ## Wstęp
@@ -145,15 +139,3 @@ Tak, Aspose.Words jest w pełni kompatybilny z platformą .NET Core, co pozwala 
 ### Gdzie mogę znaleźć dokumentację Aspose.Words?
 
 Można znaleźć kompleksową dokumentację Aspose.Words dla .NET [Tutaj](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

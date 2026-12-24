@@ -54,10 +54,6 @@ title: Şekilleri dışa aktarırken Aspose.Words ile docx'i PDF olarak nasıl k
 url: /tr/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile Şekilleri Dışa Aktarırken docx'i pdf olarak kaydetme
 
 Eğer **docx'i pdf olarak kaydetmek** ve her yüzen şekli tam olarak bulunduğu yerde tutmak istiyorsanız, bu kılavuz size tam süreci gösterir. Eğitim sonunda bir Word belgesini PDF dosyasına dönüştürebilecek, şekilleri doğru şekilde dışa aktarabilecek ve her ayarın neden önemli olduğunu anlayacaksınız.
@@ -201,8 +197,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından il
 - [Aspose.Words ile Python'da docx'i pdf olarak kaydetme](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [C#'ta Word'ü PDF olarak kaydetme – Şekil Dışa Aktarımlı DOCX'ten PDF'e Tam Rehber](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Aspose.Words kullanarak docx'i pdf olarak kaydetme ve eksik fontları tespit etme](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 在 Aspose.Words 中啟用字型警告 – 完整 C# 指南
 url: /zh-hant/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words 中啟用字型警告 – 完整 C# 指南
 
 有沒有想過為什麼在程式化載入 Word 文件後，文件的外觀會突然變得不同？**啟用字型警告** 後，你會立即知道 Aspose.Words 何時將缺失的字型替換為備用字型。在本教學中，我們將逐步示範一個實作範例，不僅捕捉這些替換，還會說明*為什麼*會發生。
@@ -161,8 +157,3 @@ loadOptions.FontSettings.SubstitutionSettings.FontSubstitutes.AddSubstitutes(
 - **嘗試不同的文件格式**（`.doc`、`.rtf`、`.html`），觀察各自如何處理缺失字型。
 
 有任何問題或特殊情境嗎？在下方留言，我們一起討論，祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

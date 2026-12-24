@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 바닥글 제거
 
 ## 소개
@@ -113,14 +107,3 @@ Aspose.Words는 .NET Core를 포함한 다양한 버전의 .NET 프레임워크�
 
 ### 더 자세한 문서와 지원은 어디에서 찾을 수 있나요?
 자세한 내용을 볼 수 있습니다 [선적 서류 비치](https://reference.aspose.com/words/net/) 그리고 지원을 받으세요 [Aspose.Words 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

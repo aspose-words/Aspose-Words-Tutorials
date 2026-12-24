@@ -32,10 +32,6 @@ title: Crear un documento de Word en blanco y añadir una forma de rectángulo
 url: /es/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un documento Word en blanco y agregar una forma rectangular
 
 Si necesitas **crear un documento Word en blanco**, esta guía te muestra cómo hacerlo con Aspose.Words for .NET. También aprenderás **cómo insertar una forma**—específicamente un rectángulo—y **ocultar la forma en Word** para que no afecte el diseño.
@@ -196,8 +192,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear documento Word – Cómo agregar forma rectangular y sombra](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Crear forma de grupo en documento Word usando Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Crear un documento Word en blanco con una forma elíptica oculta – Guía completa en C#](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

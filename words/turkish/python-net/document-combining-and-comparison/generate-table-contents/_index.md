@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgeleri İçin Kapsamlı İçindekiler Tablosu Oluşturma
-
 
 ## İçindekiler Tablosuna Giriş
 
@@ -104,14 +97,3 @@ Evet, mevcut belgeler için bir içerik tablosu oluşturabilirsiniz. Sadece Aspo
 ### İçindekiler tablosunu belgemden nasıl kaldırabilirim?
 
 İçindekiler tablosunu kaldırmaya karar verirseniz, içindekiler tablosunu içeren bölümü silmeniz yeterlidir. Kalan sayfa numaralarını değişiklikleri yansıtacak şekilde güncellemeyi unutmayın.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

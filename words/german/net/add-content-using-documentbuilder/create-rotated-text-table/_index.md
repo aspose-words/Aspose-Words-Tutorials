@@ -83,23 +83,11 @@ og_description: Schritt‑für‑Schritt‑Code zum Erstellen einer Tabelle mit 
 og_image_alt: Screenshot, der ein Word‑Dokument mit einer Tabelle zeigt, die feste Spaltenbreiten, rotierten Text in den Zellen und definierte Zeilenhöhen hat, erstellt mit Aspose.Words für .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotierte‑Text‑Tabelle in Word‑Dokument mit Aspose.Words für .NET erstellen
 Dieses Tutorial zeigt, wie man ein Word‑Dokument erzeugt und eine Tabelle hinzufügt, deren Spalten feste Breiten haben, Zeilen exakte Höhen besitzen und der Zellentext vertikal rotiert ist. Sie lernen, vertikale Ausrichtung zu setzen, Textorientierung anzuwenden, jede Zelle mit Inhalt zu füllen und das Dokument schließlich zu speichern – alles mit Aspose.Words für .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -137,12 +125,3 @@ A: Ja – setzen Sie `builder.RowFormat.Height` und `builder.RowFormat.HeightRul
 
 **Q: Wie setze ich die Textorientierung nach der Verwendung von `TextOrientation.Upward` oder `Downward` wieder auf den Standard zurück?**  
 A: Setzen Sie die Orientierung zurück, indem Sie `builder.CellFormat.Orientation = TextOrientation.Horizontal;` zuweisen, bevor Sie die nächste Zelle schreiben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Jak explodovat výseč koláčového grafu v Javě – tutoriál grafu As
 url: /cs/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozdělit výseč koláče v Java – tutoriál k diagramům Aspose.Words
 
 Pokud potřebujete vědět **jak rozdělit výseč koláče** v dokumentu Word pomocí Javy, tento tutoriál vás provede. Také vám ukážeme **jak přidat vodící čáry k výsečovým** grafům, **java create word chart** objekty a **přizpůsobit výseče koláčového grafu** pro profesionální výsledek. Na konci tohoto průvodce budete mít kompletní, spustitelný příklad, který můžete vložit do libovolného Java projektu.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Jak načíst Word dokumenty s Aspose.Words Java: komplexní průvodce](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

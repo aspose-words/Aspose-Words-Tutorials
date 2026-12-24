@@ -43,10 +43,6 @@ title: 将 Word 保存为 PDF – 完整指南（含可访问性）
 url: /zh/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 PDF – 完整指南（含可访问性）
 
 是否曾经需要 **将 Word 保存为 PDF**，同时确保生成的文件能够被屏幕阅读器使用？你并不孤单。在许多企业和公共部门项目中，我们必须 **将 docx 转换为 PDF**，并保证输出符合 PDF/UA（通用可访问性 PDF）要求。
@@ -177,8 +173,3 @@ Console.WriteLine($"Success! PDF saved to {outputPath}");
 ## 相关教程
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

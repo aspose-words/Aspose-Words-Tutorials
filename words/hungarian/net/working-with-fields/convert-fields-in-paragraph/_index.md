@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mezők konvertálása a bekezdésben
 
 ## Bevezetés
@@ -99,14 +93,3 @@ A metódus egyszerűen nem fog változtatásokat végrehajtani, mivel nincsenek 
 
 ### Visszavonhatom a módosításokat a mezők leválasztása után?
 Nem, miután a mezőket leválasztotta és egyszerű szöveggé alakította, nem lehet őket visszaállítani mezővé.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

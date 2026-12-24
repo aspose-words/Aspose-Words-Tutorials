@@ -50,10 +50,6 @@ title: Java kullanarak bir Word belgesine komut düğmesi nasıl eklenir
 url: /tr/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak bir Word belgesine komut düğmesi ekleme
 
 Bir Word dosyasına **komut düğmesi eklemeniz** gerektiğinde, bu öğretici Aspose.Words for Java ile eksiksiz bir çözüm sunar. Form denetimi eklemeyi, başlığını yapılandırmayı ve düğme adını IDE'nizden çıkmadan ayarlamayı göreceksiniz.
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word Belgesine Combo Box Form Alanı Ekleme](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Word Belgesine Check Box Form Alanı Ekleme](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

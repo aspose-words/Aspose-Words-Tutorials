@@ -9,12 +9,6 @@ url: /vi/java/document-manipulation/extracting-content-from-documents/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất Văn Bản Sử Dụng Aspose.Words cho Java
 
 ## Cách Trích Xuất Văn Bản Sử Dụng Aspose.Words cho Java
@@ -267,11 +261,3 @@ A: Có, nhưng nên sử dụng `LoadOptions` với `LoadFormat` và `MemoryOpti
 **Last Updated:** 2026-01-01  
 **Tested With:** Aspose.Words cho Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

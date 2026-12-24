@@ -24,10 +24,6 @@ title: niestandardowy folder obrazów – konwertuj Word na Markdown za pomocą 
 url: /pl/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # własny folder obrazów – Konwersja Word do Markdown przy użyciu Aspose.Words
 
 Zastanawiałeś się kiedyś, jak **własny folder obrazów** w konwersji Word‑do‑Markdown, aby obrazy trafiły dokładnie tam, gdzie chcesz? Nie jesteś sam. Wielu programistów napotyka problem, gdy domyślne zachowanie Aspose.Words rozrzuca obrazy w tym samym folderze co plik Markdown, co utrudnia porządkowanie projektu.  
@@ -265,8 +261,3 @@ Właśnie zbudowaliśmy solidny pipeline, który **convert word to markdown**, *
 ---
 
 *Gotowy na kolejne wyzwanie?* Spróbuj połączyć tę konwersję ze statycznym generatorem stron, takim jak Hugo lub MkDocs, aby zautomatyzować przepływ dokumentacji. Albo odkryj eksportery **HTML** i **PDF** w Aspose.Words dla publikacji wieloformatowych. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

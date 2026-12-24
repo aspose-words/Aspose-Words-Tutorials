@@ -22,10 +22,6 @@ title: c# Word-Dokument laden – fehlende Schriftarten erkennen und behandeln
 url: /de/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Detect & Handle Missing Fonts
 
 Haben Sie schon einmal **c# load word document** versucht und sich gefragt, ob jede Schriftart korrekt dargestellt wird? Sie sind nicht allein. Fehlende Schriftarten sind ein stiller Übeltäter, der einen perfekt formatierten Bericht in ein wirres Durcheinander verwandeln kann.  
@@ -204,8 +200,3 @@ Mögliche nächste Schritte:
 - **Integration mit ASP.NET Core:** Stellen Sie einen API‑Endpunkt bereit, der eine Word‑Datei entgegennimmt, die Erkennungsroutine ausführt und einen JSON‑Report zurückgibt.
 
 Probieren Sie diese Ideen aus, und Sie werden zur Ansprechperson für zuverlässiges Dokument‑Rendering in Ihrem Team. Viel Spaß beim Coden, und mögen Ihre Schriftarten immer gefunden werden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

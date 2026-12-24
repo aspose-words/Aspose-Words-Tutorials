@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Tabel Dari Html
 
 ## Perkenalan
@@ -107,14 +101,3 @@ Aspose.Words untuk .NET secara otomatis menangani tabel besar, memastikan tabel 
 
 ### Dapatkah saya menggunakan Aspose.Words untuk .NET dalam aplikasi web?
 Ya, Aspose.Words untuk .NET dapat digunakan di aplikasi desktop dan web, menjadikannya alat serbaguna untuk manipulasi dokumen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

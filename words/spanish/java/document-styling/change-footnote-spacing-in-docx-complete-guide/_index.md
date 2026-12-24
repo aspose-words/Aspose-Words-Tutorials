@@ -37,10 +37,6 @@ title: Cambiar el espaciado de notas al pie en DOCX – Guía completa
 url: /es/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar el espaciado de notas al pie en DOCX – Guía completa
 
 ¿Alguna vez necesitaste **cambiar el espaciado de notas al pie** en un documento de Word pero no sabías por dónde empezar? No estás solo. Ya sea que estés puliendo una tesis o ajustando un contrato, conseguir que el separador de notas al pie quede justo como deseas puede marcar una gran diferencia.  
@@ -223,8 +219,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Change Asian Paragraph Spacing And Indents](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Change Asian Paragraph Spacing And Indents](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

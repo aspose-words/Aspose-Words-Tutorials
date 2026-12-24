@@ -7,12 +7,7 @@ weight: 11
 url: /zh/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 利用富媒体图像增强文档影响力
-
 
 ## 介绍
 
@@ -168,9 +163,3 @@ Aspose.Words 支持将文档导出为各种格式，包括 PDF、DOCX、HTML 等
 ### 我如何确保我的文档的文件大小不会变得太大？
 
 要管理文件大小，请考虑优化网络图像并在保存文档时使用适当的压缩设置。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

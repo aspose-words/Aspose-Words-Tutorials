@@ -51,10 +51,6 @@ title: Buat dokumen Word dengan kontrol teks biasa di C# menggunakan Aspose.Word
 url: /id/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dokumen Word dengan kontrol teks biasa di C# menggunakan Aspose.Words
 
 Jika Anda perlu **membuat dokumen Word** yang berisi bidang interaktif, panduan ini menunjukkan cara **menyisipkan kontrol teks biasa** (Structured Document Tag, atau SDT) menggunakan pustaka Aspose.Words. Pada akhir tutorial Anda akan memiliki file `.docx` yang berfungsi penuh dengan kontrol konten teks biasa yang memiliki judul dan siap untuk input pengguna.
@@ -266,8 +262,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat dokumen Word kosong dan sisipkan kontrol konten teks biasa dengan Aspose.Words untuk .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [Cara menyisipkan kontrol konten teks biasa dalam dokumen Word menggunakan API Aspose.Words untuk .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [Cara Menambahkan Kontrol Konten dan Membuat Dokumen Word dengan Aspose – Lengkap](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

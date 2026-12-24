@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修改Word文档的VBA宏
 
 ## 介绍
@@ -138,14 +132,3 @@ Aspose.Words for .NET 是一个功能全面的库，允许开发人员在 .NET �
 
 ### 在哪里可以买到 Aspose.Words for .NET？  
 您可以从 [购买页面](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

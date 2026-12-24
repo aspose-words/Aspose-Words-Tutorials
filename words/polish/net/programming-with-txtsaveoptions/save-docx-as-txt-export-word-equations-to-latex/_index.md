@@ -24,10 +24,6 @@ title: Zapisz DOCX jako TXT – Eksportuj równania Worda do LaTeX
 url: /pl/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz DOCX jako TXT – Eksportuj równania Word do LaTeX
 
 Czy kiedykolwiek potrzebowałeś **save docx as txt**, ale obawiałeś się, że twoje skomplikowane równania znikną? Nie jesteś sam. Wielu programistów napotyka ten problem, gdy próbują wyciągnąć zwykły tekst z pliku Word i nadal potrzebują matematyki w formacie zrozumiałym dla narzędzi downstream.  
@@ -210,8 +206,3 @@ Teraz masz kolekcję fragmentów `.tex` gotowych do włączenia w większy dokum
 ## Pełny przykład end‑to‑end (bez brakujących elementów)
 
 Below is the **entire
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

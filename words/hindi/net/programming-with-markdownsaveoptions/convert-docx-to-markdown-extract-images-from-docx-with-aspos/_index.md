@@ -24,10 +24,6 @@ title: DOCX को Markdown में बदलें – Aspose.Words के �
 url: /hi/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-extract-images-from-docx-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को Markdown में बदलें – C# में DOCX से इमेज निकालें
 
 क्या आपको **DOCX को Markdown में बदलने** की ज़रूरत रही है लेकिन आउटपुट में इमेज गायब हो गईं? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में Markdown संस्करण वर्ज़न‑कंट्रोल या स्टैटिक‑साइट जेनरेटर्स के लिए परफ़ेक्ट होता है, फिर भी चित्र पीछे छूट जाते हैं, जिससे एक रिच डॉक्यूमेंट एक बंजर टेक्स्ट फ़ाइल में बदल जाता है।  
@@ -308,8 +304,3 @@ class Program
 अब आप आगे कर सकते हैं:
 
 - प्लग
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

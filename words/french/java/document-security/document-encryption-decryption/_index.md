@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cryptage et décryptage de documents
 
 Bien sûr ! Voici un guide étape par étape pour chiffrer et déchiffrer des documents avec Aspose.Words pour Java.
@@ -110,13 +104,3 @@ Il est important de rappeler que le chiffrement des documents est une mesure de 
 En suivant les étapes décrites dans ce didacticiel, vous pouvez améliorer la sécurité de vos applications Java et protéger efficacement les informations sensibles contenues dans vos documents.
 
 Aspose.Words pour Java simplifie le processus de manipulation et de sécurité des documents, permettant aux développeurs de créer des applications robustes qui répondent à leurs besoins de traitement de documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

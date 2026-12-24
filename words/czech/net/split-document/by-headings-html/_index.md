@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělit dokument Wordu podle nadpisů v HTML
 
 ## Zavedení
@@ -104,14 +98,3 @@ K dispozici je komplexní dokumentace [zde](https://reference.aspose.com/words/n
 
 ### Jak získám podporu?
 Pro podporu navštivte Aspose.Words [forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

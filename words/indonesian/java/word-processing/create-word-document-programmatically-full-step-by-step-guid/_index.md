@@ -62,10 +62,6 @@ title: Buat Dokumen Word Secara Programatis – Panduan Langkah demi Langkah Len
 url: /id/java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Word Secara Programatis – Panduan Langkah‑ demi‑ Langkah Lengkap
 
 Pernah perlu **membuat dokumen Word secara programatis** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hal yang sama saat pertama kali mencoba mengotomatisasi file Office. Kabar baiknya? Dengan beberapa baris C# dan pustaka yang tepat, Anda dapat membuat file .docx, menambahkan kontrol konten, dan menyimpannya ke folder mana pun di disk.
@@ -273,8 +269,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

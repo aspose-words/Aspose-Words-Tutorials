@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เค้าโครงในเซลล์
 
 ## การแนะนำ
@@ -153,14 +147,3 @@ doc.Save(dataDir + "WorkingWithShapes.LayoutInCell.docx");
 
 ### ฉันจะลบลายน้ำออกจากเอกสารได้อย่างไร?
 คุณสามารถลบลายน้ำได้โดยค้นหาในคอลเล็กชันรูปร่างของเอกสารและเรียกใช้ `Remove` วิธี.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

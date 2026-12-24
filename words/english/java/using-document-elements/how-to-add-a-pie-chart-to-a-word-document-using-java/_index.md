@@ -57,10 +57,6 @@ title: How to add a pie chart to a Word document using Java
 url: /java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add a pie chart to a Word document – complete Java guide
 
 If you need to **add a pie chart to a Word document** programmatically, this tutorial shows you exactly how to do it with Aspose.Words for Java. You’ll see the full workflow: loading a DOCX, creating a pie chart, exploding the first slice, and converting the chart into a doughnut by setting a hole size.
@@ -311,16 +307,9 @@ You now know how to **add a pie chart to a Word document** using Java and Aspose
 
 Feel free to experiment with different chart types, data sources, and styling options. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

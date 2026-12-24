@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione di documenti basata sull'intelligenza artificiale con Aspose.Words
 
 ## Introduzione
@@ -77,10 +71,3 @@ Infine, non dimenticare di dare un'occhiata al nostro [Lavorare con le opzioni d
 | [Come caricare un file DOCX e tradurlo in francese in C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Scopri come caricare un file DOCX e tradurlo automaticamente in francese usando C# e Aspose.Words. |
 | [Come riassumere un documento Word con AI usando Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Scopri come utilizzare l'intelligenza artificiale per riassumere automaticamente documenti Word con Aspose.Words in C#. |
 | [Come tradurre docx in francese con Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Scopri come tradurre file DOCX in francese usando l'AI di Aspose.Words per .NET. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

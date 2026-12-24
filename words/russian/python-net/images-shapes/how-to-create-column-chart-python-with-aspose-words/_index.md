@@ -46,10 +46,6 @@ title: Как создать столбчатую диаграмму в Python �
 url: /ru/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать столбчатую диаграмму в Python с помощью Aspose.Words
 
 Если вам нужно создать столбчатую диаграмму в Python, это руководство покажет точный код и логику, необходимые для этого. С помощью API диаграмм Aspose.Words вы можете задать точные размеры, применить встроенный стиль и экспортировать результат, не покидая Python.
@@ -184,8 +180,3 @@ print(f"Chart saved to {output_path}")
 - [Как создать столбчатую диаграмму с помощью Aspose.Words для Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Вставить столбчатую диаграмму в Word, используя Aspose.Words для .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Вставить простую столбчатую диаграмму в Word, используя Aspose.Words для .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

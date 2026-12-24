@@ -55,23 +55,11 @@ og_description: Přidejte hotový sloupcový graf do dokumentu Word během něko
 og_image_alt: Snímek obrazovky ukazující dokument Word s vloženým ukázkovým sloupcovým grafem pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložte ukázkový sloupcový graf do dokumentu Word pomocí Aspose.Words pro .NET
 Tento tutoriál vás provede vytvořením nového dokumentu Word a vložením výchozího sloupcového grafu pomocí DocumentBuilder.InsertChart. Také uvidíte, jak získat vložený objekt Chart pro další manipulaci. Nakonec průvodce ukazuje, jak uložit dokument jako soubor .docx.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -111,12 +99,3 @@ A: Jednoduše nahraďte `ChartType.Column` jinou hodnotou výčtu, například `
 
 **Q: Musím před uložením dokumentu zavolat nějakou další metodu pro vložení grafu?**  
 A: Ne—`docBuilder.InsertChart` automaticky vloží graf do `Shape`; volání `wordDoc.Save` zapíše graf spolu s dokumentem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

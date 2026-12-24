@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フィールドレベルでロケールを指定する
 
 ## 導入
@@ -108,14 +102,3 @@ Aspose.Words for .NETはライセンスなしで評価モードで使用でき�
 ### Aspose.Words ライブラリを最新バージョンに更新するにはどうすればよいですか?
 
 Aspose.Words for .NETの最新バージョンは、以下からダウンロードできます。 [ダウンロードページ](https://releases。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

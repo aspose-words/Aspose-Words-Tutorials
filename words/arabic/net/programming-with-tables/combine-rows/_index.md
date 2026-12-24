@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج الصفوف
 
 ## مقدمة
@@ -121,14 +115,3 @@ doc.Save(dataDir + "WorkingWithTables.CombineRows.docx");
 ### أين يمكنني الحصول على المساعدة إذا واجهت مشاكل؟
 
 ال [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8) يعد هذا مكانًا رائعًا للحصول على المساعدة والعثور على حلول للمشاكل الشائعة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

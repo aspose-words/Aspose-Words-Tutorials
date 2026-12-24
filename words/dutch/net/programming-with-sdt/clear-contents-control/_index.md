@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controle over de inhoud wissen
 
 ## Invoering
@@ -117,15 +111,3 @@ Gestructureerde documenttags (SDT's) zijn inhoudselementen in Word-documenten di
 ### Waar kan ik de documentatie voor Aspose.Words vinden?
 
 De documentatie is beschikbaar [hier](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

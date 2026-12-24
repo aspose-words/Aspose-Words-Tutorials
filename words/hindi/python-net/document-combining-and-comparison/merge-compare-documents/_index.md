@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड में दस्तावेजों को मर्ज करना और तुलना करना
-
 
 ## पायथन के लिए Aspose.Words का परिचय
 
@@ -116,14 +109,3 @@ pip install aspose-words
 ### मैं पुस्तकालय और संसाधनों तक कहां पहुंच सकता हूं?
 
 लाइब्रेरी तक पहुंचें और अधिक जानकारी प्राप्त करें [यहाँ](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

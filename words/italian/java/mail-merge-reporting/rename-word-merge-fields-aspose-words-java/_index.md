@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come rinominare i campi unione di Word con Aspose.Words per Java: guida per sviluppatori
 
 ## Introduzione
@@ -221,13 +214,3 @@ Rinominare i campi unione nei documenti Word utilizzando Aspose.Words per Java Ã
 - **Supporto**: [Ottieni aiuto](https://forum.aspose.com/c/words/10)
 
 Seguendo questo tutorial, sarai pronto a rinominare i campi unione nei documenti Word utilizzando Aspose.Words per Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

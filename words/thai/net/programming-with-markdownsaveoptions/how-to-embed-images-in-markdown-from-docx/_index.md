@@ -21,10 +21,6 @@ title: วิธีฝังรูปภาพใน Markdown จาก DOCX
 url: /th/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังรูปภาพใน Markdown จาก DOCX
 
 เคยสงสัย **วิธีฝังรูปภาพ** ขณะแปลงไฟล์ Word ให้เป็นเอกสาร Markdown ที่สะอาดไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอปัญหารูปภาพหายหรือดูเบลอหลังการแปลง ข่าวดีคือ ด้วยไม่กี่บรรทัดของ C# คุณสามารถรักษาภาพให้คมชัด ส่งออกคณิตศาสตร์เป็น LaTeX และได้ไฟล์ `.md` พร้อมเผยแพร่
@@ -225,8 +221,3 @@ $$
 ลองใช้ ปรับแต่งตัวเลือก แล้วทำให้เอกสาร Markdown ของคุณดูเทียบเท่ากับไฟล์ Word ดั้งเดิม มีคำถามหรือกรณีขอบแปลก ๆ? แสดงความคิดเห็นได้เลย — Happy coding!  
 
 ![วิธีฝังรูปภาพ ตัวอย่าง](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

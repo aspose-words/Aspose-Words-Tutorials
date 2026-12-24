@@ -10,12 +10,6 @@ url: /ru/java/document-manipulation/cloning-and-combining-documents/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединение нескольких файлов Word с помощью Aspose.Words for Java
 
 ## Введение в клонирование и объединение документов в Aspose.Words for Java
@@ -144,11 +138,3 @@ mainDoc.save("Your Directory Path" + "MergedDocument.docx");
 **Последнее обновление:** 2026-01-01  
 **Тестировано с:** Aspose.Words for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: تحويل DOCX إلى Markdown – استخراج الصور من DOCX �
 url: /ar/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-extract-images-from-docx-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل DOCX إلى Markdown – استخراج الصور من DOCX باستخدام C#
 
 هل احتجت يومًا إلى **تحويل DOCX إلى Markdown** لكنك واجهت صعوبة في اختفاء الصور في الناتج؟ لست وحدك. في العديد من المشاريع تكون نسخة الـ markdown مثالية للتحكم في الإصدارات أو مولدات المواقع الثابتة، لكن الصور تُترك خلفها، مما يحول مستندًا غنيًا إلى ملف نصي جاف.  
@@ -308,8 +304,3 @@ class Program
 من هنا يمكنك:
 
 - Plug
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

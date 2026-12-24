@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voetnoten en eindnoten gebruiken in Aspose.Words voor Java
-
 
 In deze tutorial leiden we je door het proces van het gebruik van voetnoten en eindnoten in Aspose.Words voor Java. Voetnoten en eindnoten zijn essentiële elementen in documentopmaak en worden vaak gebruikt voor citaten, referenties en aanvullende informatie. Aspose.Words voor Java biedt robuuste functionaliteit om naadloos met voetnoten en eindnoten te werken.
 
@@ -134,14 +127,3 @@ Ja, u kunt de opmaak van voetnoten en eindnoten aanpassen met Aspose.Words voor 
 Ja, voetnoten en eindnoten zijn essentieel voor het verstrekken van referenties en aanvullende informatie in documenten.
 
 Ontdek gerust meer functies van Aspose.Words voor Java en verbeter uw mogelijkheden voor het maken van documenten. Veel plezier met programmeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

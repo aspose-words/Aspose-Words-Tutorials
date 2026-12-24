@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unidade de intervalo entre rótulos no eixo de um gráfico
 
 ## Introdução
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Parabéns! Você aprendeu a integrar e manipular gráficos usando o Aspose.Words para .NET. Esta poderosa biblioteca permite que desenvolvedores criem documentos dinâmicos e visualmente atraentes sem esforço.
 
-
 ## Perguntas frequentes
 
 ### O que é Aspose.Words para .NET?
@@ -101,15 +94,3 @@ Para obter suporte e discussões na comunidade, visite o [Fórum Aspose.Words](h
 
 ### Onde posso comprar uma licença para o Aspose.Words para .NET?
 Você pode comprar uma licença [aqui](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

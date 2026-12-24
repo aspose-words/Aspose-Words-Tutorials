@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل حدود الجدول في Word باستخدام Aspose.Words
  
 Aspose.Words لـ .NET هي مكتبة فعّالة لإنشاء مستندات Word وتحريرها ومعالجتها برمجيًا. في هذا المثال، ستتعلم كيفية استرداد مستند Word موجود، وتعديل حدود الجدول الأول، وتطبيق تنسيق مخصص باستخدام Aspose.Words. يرشدك هذا الدليل إلى خطوات مسح الحدود الحالية، وتطبيق حدود خضراء حول الجدول وداخله، وحفظ المستند المُحدّث. باستخدام هذه الوظيفة، يمكنك تحسين عرض الجداول في مستندات Word بكفاءة.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 للبدء في استخدام Aspose.Words لـ .NET، اتبع الخطوات التالية:  
 
@@ -42,12 +30,3 @@ Aspose.Words لـ .NET هي مكتبة فعّالة لإنشاء مستندات 
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

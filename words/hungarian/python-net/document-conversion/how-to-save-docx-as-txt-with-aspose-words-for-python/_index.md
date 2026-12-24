@@ -38,10 +38,6 @@ title: Hogyan menthetünk docx-et txt formátumba az Aspose.Words for Python seg
 url: /hu/python/document-conversion/how-to-save-docx-as-txt-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a docx fájlt txt formátumban az Aspose.Words for Python segítségével
 
 Ha **docx fájlt txt formátumban** szeretne menteni, ez az útmutató megmutatja, hogyan teheti ezt meg az Aspose.Words for Python segítségével. A Word konvertálása egyszerű szöveggé egyenletek megőrzése mellett egyszerű, ha követi ezeket a lépéseket.
@@ -175,8 +171,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Save docx as txt – Export Equations to LaTeX with Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Convert docx to txt – Export Word Equations as LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gọi lại dấu gạch nối
-
 
 ## Giới thiệu
 
@@ -155,14 +148,3 @@ Bạn có thể tải xuống từ điển ngắt dòng từ nhiều nguồn tr�
 
 ### Sẽ thế nào nếu thiếu từ điển ngắt dòng?
 Nếu thiếu một cuốn từ điển, `RequestDictionary` phương pháp này đưa ra một ngoại lệ, bạn có thể xử lý để thông báo cho người dùng hoặc cung cấp giải pháp dự phòng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

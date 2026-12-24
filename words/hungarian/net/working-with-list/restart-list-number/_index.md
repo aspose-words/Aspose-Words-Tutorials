@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Újraindítási lista száma
 
 ## Bevezetés
@@ -129,17 +123,3 @@ Valóban! Minden listaszinthez tartozhatnak saját formázási beállítások, p
 ### Mi van, ha egy korábbi listából szeretném folytatni a számozást az újrakezdés helyett?
 
 Ha folytatni szeretné a számozást, nem kell másolatot készítenie a listáról. Egyszerűen folytassa az elemek hozzáadását az eredeti listához.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

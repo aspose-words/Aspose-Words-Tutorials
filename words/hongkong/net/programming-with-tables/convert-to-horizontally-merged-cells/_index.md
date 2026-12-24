@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換為水平合併儲存格
 
 ## 介紹
@@ -89,14 +83,3 @@ Aspose.Words for .NET 主要針對 C# 等 .NET 語言而設計。但是，您可
 
 ### Aspose.Words for .NET 還提供哪些其他功能？  
 Aspose.Words for .NET 提供廣泛的功能，包括文件產生、操作、轉換和渲染。查看 [文件](https://reference.aspose.com/words/net/) 了解更多詳情。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

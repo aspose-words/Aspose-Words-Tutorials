@@ -56,10 +56,6 @@ title: Nastavte velikost tlačítka ve Wordu pomocí Javy – Kompletní průvod
 url: /cs/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení velikosti tlačítka ve Wordu pomocí Javy – Kompletní průvodce Aspose.Words
 
 Už jste se někdy zamysleli, jak **set button size** uvnitř souboru Word bez otevření uživatelského rozhraní? Nejste v tom sami. Když potřebujete za běhu vygenerovat dokument s vyplněným formulářem – například uvítací balíček s tlačítkem „Submit“ – provedení toho programově ušetří hodiny ruční práce.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit LoadOptions v Aspose.Words pro Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Jak odstranit zápatí z Word dokumentů pomocí Aspose.Words pro Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java: Kompletní průvodce zpracováním Word dokumentů](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

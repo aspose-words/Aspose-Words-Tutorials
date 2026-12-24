@@ -37,10 +37,6 @@ title: Wie man ein Donut‑Diagramm in einem Word‑Dokument mit Java erstellt
 url: /de/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Donut‑Diagramm in einem Word‑Dokument mit Java erstellt
 
 Wenn Sie ein **create doughnut chart** in einer Word‑Datei benötigen, zeigt Ihnen dieses Tutorial eine vollständige, sofort ausführbare Lösung. Sie sehen, wie Sie **insert pie chart** einfügen, es in ein Donut verwandeln, **rotate pie chart** für bessere Balance und **format pie chart** an Ihr Branding anpassen. Am Ende haben Sie ein professionelles Word‑Dokument, das in Berichten, Dashboards oder automatisierten E‑Mail‑Anhängen verwendet werden kann.
@@ -212,8 +208,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Spaltendiagramm in ein Word‑Dokument einfügen](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Scatter‑Diagramm in ein Word‑Dokument einfügen](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

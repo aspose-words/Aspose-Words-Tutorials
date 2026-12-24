@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Mục Lục Vào Tài Liệu Word
 
 ## Giới thiệu
@@ -136,14 +130,3 @@ Có, Aspose.Words đảm bảo khả năng tương thích với nhiều phiên b
 
 ### Tôi có thể tìm thêm trợ giúp và hỗ trợ cho Aspose.Words ở đâu?
 Để được hỗ trợ thêm, hãy truy cập [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words/8) hoặc kiểm tra [tài liệu chính thức](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

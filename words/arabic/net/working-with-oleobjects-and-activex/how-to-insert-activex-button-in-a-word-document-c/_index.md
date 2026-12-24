@@ -55,10 +55,6 @@ title: كيفية إدراج زر ActiveX في مستند Word (C#)
 url: /ar/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج زر ActiveX في مستند Word (C#)
 
 إذا كنت بحاجة إلى معرفة **how to insert ActiveX** controls في ملف Word، يوضح لك هذا الدليل الخطوات الدقيقة باستخدام Aspose.Words for .NET. ستقوم **add command button**، **set button caption**، و**generate interactive button** التي تعمل عند فتح المستند.
@@ -244,8 +240,3 @@ namespace WordActiveXDemo
 
 - [كيفية إضافة زر ActiveX في مستند Word باستخدام Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [إنشاء مستند Word مع زر ActiveX – دليل C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

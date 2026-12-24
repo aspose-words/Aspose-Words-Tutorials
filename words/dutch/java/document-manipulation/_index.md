@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentmanipulatie
-
-
 
 Wil je de kunst van documentverwerking in Java onder de knie krijgen? Zoek niet verder! In dit artikel nemen we je mee door de wereld van Aspose.Words voor Java-tutorials en geven we je de kennis en vaardigheden die je nodig hebt om te excelleren in documentverwerking.
 
@@ -148,13 +140,3 @@ Leer hoe u ActiveX‑besturingselementen toevoegt in C#—voeg een ActiveX‑bes
 
 ### [Opdrachtknop invoegen in een document met ActiveX‑besturingselementen](./insert-command-button-into-a-document-using-activex-controls/)
 Voeg een opdrachtknop toe aan een document met ActiveX. Leer hoe je een interactieve knop toevoegt, de knoptekst instelt en een ActiveX‑besturingselement toevoegt in enkele stappen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

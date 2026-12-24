@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga fält med hjälp av fältbyggaren
 
 ## Introduktion
@@ -125,14 +119,3 @@ Du kan uppdatera ett fält med hjälp av `Update` metod, som visas i handledning
 
 ### Var kan jag få support för Aspose.Words?
 För frågor eller support, besök Aspose.Words supportforum. [här](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文書で等しいかどうかを比較する
 
 ## 導入
@@ -99,15 +93,3 @@ Aspose.Words for .NET では、比較プロセスに追跡された変更が組�
 
 ### Aspose.Words for .NET は英語以外の言語での比較をサポートしていますか?
 はい、Aspose.Words for .NET は複数の言語でのドキュメントの比較をサポートしています。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

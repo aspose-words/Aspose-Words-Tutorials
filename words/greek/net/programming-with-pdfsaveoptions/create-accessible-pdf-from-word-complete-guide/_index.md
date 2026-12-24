@@ -23,10 +23,6 @@ title: Δημιουργία Προσβάσιμου PDF από το Word – Πλ
 url: /el/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF από το Word – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε προσβάσιμο PDF** από ένα έγγραφο Word αλλά δεν ήσασταν σίγουροι ποιες ρυθμίσεις να προσαρμόσετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν ανακαλύπτουν ότι μια απλή εξαγωγή PDF συχνά αφήνει τους χρήστες αναγνώστης οθόνης στο σκοτάδι.  
@@ -197,8 +193,3 @@ namespace AccessiblePdfDemo
 Θυμηθείτε, ένα προσβάσιμο PDF δεν είναι μόνο ένα ευχάριστο χαρακτηριστικό — είναι απαίτηση για λογισμικό χωρίς αποκλεισμούς. Δοκιμάστε το, προσαρμόστε τις επιλογές ώστε να ταιριάζουν στο έργο σας, και επιτρέψτε στους χρήστες σας να απολαμβάνουν περιεχόμενο που λειτουργεί για όλους.
 
 Καλό κώδικα, και εύχομαι τα PDF σας να είναι πάντα αναγνώσιμα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

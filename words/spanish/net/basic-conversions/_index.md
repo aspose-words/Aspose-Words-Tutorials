@@ -7,14 +7,7 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversiones básicas
-
 
 Conversiones Básicas te guía a través de las conversiones básicas de documentos usando la biblioteca Aspose.Words para .NET. Los tutoriales ofrecen explicaciones paso a paso, código fuente detallado y ejemplos prácticos para convertir documentos de Word a diferentes formatos como PDF, HTML, EPUB, imágenes y más. También aprenderás a especificar opciones de conversión, administrar fuentes, imágenes y diseños. Este recurso es esencial para desarrolladores que desean automatizar las conversiones de documentos usando Aspose.Words para .NET, ya que proporciona total flexibilidad y control sobre el proceso de conversión.
 
@@ -71,13 +64,3 @@ Conversiones Básicas te guía a través de las conversiones básicas de documen
 | [Convertir Markdown a DOCX con Aspose.Words – Guía completa en C#](./convert-markdown-to-docx-with-aspose-words-complete-c-guide/) Aprenda a convertir archivos Markdown a DOCX usando Aspose.Words para .NET con esta guía paso a paso en C#. Ideal para desarrolladores. |
 | [Convertir docx a PDF en C# – Guía completa paso a paso](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) Aprenda a convertir documentos DOCX a PDF en C# con Aspose.Words. Guía paso a paso con ejemplos de código y mejores prácticas. |
 | [Convertir docx a txt con C# – Guía completa de programación](./convert-docx-to-txt-with-c-complete-programming-guide/) Aprenda a convertir archivos DOCX a TXT usando C# con Aspose.Words. Guía paso a paso con ejemplos de código. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: วิธีบันทึก Markdown เป็น DOCX ด้วย Ja
 url: /th/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Markdown เป็น DOCX ด้วย Java – คู่มือครบถ้วน
 
 หากคุณต้องการ **save Markdown as DOCX** ในแอปพลิเคชัน Java, Aspose.Words for Java มี API ที่ใช้งานง่ายซึ่งทำการแปลง Markdown และเขียนเป็นเอกสาร Word ในขั้นตอนเดียว ในบทเรียนนี้คุณจะได้เห็นวิธี **convert markdown to docx** และ **convert markdown file to Word** พร้อมคงรูปแบบการขีดเส้นใต้ไว้
@@ -197,8 +193,3 @@ Conversion complete. DOCX saved to: YOUR_DIRECTORY/MarkdownWithUnderline.docx
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [แปลง DOCX เป็น Markdown พร้อมส่งออกสมการคณิตศาสตร์ – คู่มือ Java ฉบับเต็ม](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [บันทึก docx เป็น markdown ด้วย Aspose.Words – คู่มือครบถ้วน](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

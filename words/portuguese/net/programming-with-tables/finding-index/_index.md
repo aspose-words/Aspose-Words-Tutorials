@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encontrando Índice
 
 ## Introdução
@@ -105,14 +99,3 @@ O Aspose.Words pode manipular um grande número de tabelas, mas o desempenho pod
 
 ### Posso modificar as propriedades de uma célula específica usando seu índice?
 Sim, depois de ter o índice da célula, você pode modificar facilmente suas propriedades, como texto, formatação e muito mais.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

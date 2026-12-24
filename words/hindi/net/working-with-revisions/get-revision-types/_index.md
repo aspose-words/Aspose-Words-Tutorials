@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शब्दों के प्रकार का पुनरीक्षण प्राप्त करें
 
 ## परिचय
@@ -109,14 +103,3 @@ for (int i = 0; i < paragraphs.Count; i++)
 ### क्या मैं गैर-व्यावसायिक परियोजना में .NET के लिए Aspose.Words का उपयोग कर सकता हूं?
 
 हां, .NET के लिए Aspose.Words का उपयोग वाणिज्यिक और गैर-वाणिज्यिक दोनों परियोजनाओं में किया जा सकता है, लेकिन लाइसेंसिंग शर्तों की जांच करना सुनिश्चित करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

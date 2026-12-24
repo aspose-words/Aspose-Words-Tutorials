@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सूची इंडेंटेशन के लिए प्रति स्तर स्पेस वर्ण का उपयोग करें
 
 ## परिचय
@@ -113,14 +107,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseSpaceCharacterPerLevelForListIn
 
 ### कौन से अन्य दस्तावेज़ प्रारूप सूची इंडेंटेशन सेटिंग्स का समर्थन करते हैं?
 टेक्स्ट फ़ाइलों के अलावा, Aspose.Words का उपयोग करते समय सूची इंडेंटेशन सेटिंग्स को अन्य प्रारूपों जैसे DOCX, PDF और HTML पर भी लागू किया जा सकता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中按書籤刪除行
 
 ## 介紹
@@ -98,14 +92,3 @@ doc.Save("output-document.docx");
 
 ### 此方法適用於所有類型的 Word 文件嗎？
 此方法適用於與 Aspose.Words for .NET 相容的文件。確保您的文件格式受到支援。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

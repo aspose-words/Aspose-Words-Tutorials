@@ -52,10 +52,6 @@ title: Grupowanie kształtów w Wordzie i dodawanie prostokąta przy użyciu Asp
 url: /pl/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grupowanie kształtów w Wordzie i dodawanie prostokąta za pomocą Aspose.Words
 
 Jeśli potrzebujesz **grupować kształty w Wordzie** podczas programowego dodawania prostokąta, ten przewodnik zapewnia kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz dokładnie, jak wstawić grupowy kształt, dodać kształt prostokąta, ustawić rozmiar kształtu i w końcu zapisać dokument, aby od razu móc zobaczyć wynik.
@@ -202,8 +198,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

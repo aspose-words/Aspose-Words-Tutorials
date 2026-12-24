@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Repetir linhas nas páginas subsequentes
 
 ## Introdução
@@ -127,14 +121,3 @@ Sim, você pode modificar tabelas existentes acessando-as através do `Document`
 
 ### Quais outras opções de formatação de tabela estão disponíveis no Aspose.Words para .NET?
 O Aspose.Words para .NET oferece uma ampla gama de opções de formatação de tabelas, incluindo mesclagem de células, configurações de bordas e alinhamento de tabelas. Confira o [documentação](https://reference.aspose.com/words/net/) para mais detalhes.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Nhóm hình dạng trong Word với Aspose.Words – Hướng dẫn C# đ
 url: /vi/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhóm Các Hình Dạng trong Word – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **group shapes in Word** mà không cần bận tâm giao diện người dùng? Bạn không phải là người duy nhất. Dù bạn đang tạo hợp đồng, tờ rơi, hay sơ đồ một cách tự động, khả năng **add rectangle shape**, **define ellipse shape**, và sau đó **group shapes in Word** có thể tiết kiệm cho bạn hàng giờ công việc thủ công.
@@ -311,8 +307,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Chèn Các Hình Vào Tài Liệu Word Sử Dụng Aspose.Words cho .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Tạo Hình Chữ Nhật trong Word với Aspose.Words – Hướng Dẫn Từng Bước](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

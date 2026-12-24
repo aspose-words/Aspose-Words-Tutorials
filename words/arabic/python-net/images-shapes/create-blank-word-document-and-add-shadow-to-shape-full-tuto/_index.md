@@ -56,10 +56,6 @@ title: إنشاء مستند Word فارغ وإضافة ظل إلى الشكل �
 url: /ar/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ وإضافة ظل إلى الشكل – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء مستند Word فارغ** ثم جعل شكل يبرز بظل خفيف؟ لست وحدك. في العديد من التقارير، النشرات، أو لوحات التحكم الداخلية يمكن للعمق البسيط أن يحول مستطيلًا مسطحًا إلى إشارة بصرية تجذب الانتباه.  
@@ -247,8 +243,3 @@ print(f"💾 Document saved as '{output_path}'. Open it in Word to see the effec
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

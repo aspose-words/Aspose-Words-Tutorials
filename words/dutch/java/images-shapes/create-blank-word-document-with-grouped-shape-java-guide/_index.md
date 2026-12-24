@@ -52,10 +52,6 @@ title: Maak een leeg Word‑document met gegroepeerde vorm – Java‑gids
 url: /nl/java/images-shapes/create-blank-word-document-with-grouped-shape-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word‑document met gegroepeerde vorm – Java‑gids
 
 Heb je je ooit afgevraagd hoe je **een leeg Word‑document kunt maken** dat al een mooi gegroepeerde vorm bevat? Misschien bouw je een rapport‑sjabloon, of heb je een tijdelijke aanduiding nodig voor een logo en een bijschrift. Hoe dan ook, het probleem is algemeen: je begint met een leeg bestand, moet vervolgens een groep toevoegen, een rechthoek erin plaatsen en tenslotte een afbeelding insluiten – allemaal programmatically.
@@ -186,8 +182,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak Word‑document Java – Voeg rechthoek‑vorm toe met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Hoe PDF‑documenten te maken met Aspose.Words voor Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

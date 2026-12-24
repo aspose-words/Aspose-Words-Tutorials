@@ -24,10 +24,6 @@ title: पीडीएफ सहेजने के विकल्प – ज�
 url: /hi/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Java में DOCX को PDF में बदलें
 
 क्या आपको कभी **pdf save options** की जरूरत पड़ी है जब आप Word फ़ाइल को PDF में बदल रहे हों? शायद आपने जल्दी में एक्सपोर्ट किया और देखा कि फ़ॉर्म फ़ील्ड गायब हो गए या ट्रांसपेरेंसी हट गई। यह निराशाजनक है, खासकर जब आप क्लाइंट‑रेडी दस्तावेज़ दे रहे हों।  
@@ -195,8 +191,3 @@ public class DocxToPdfConverter {
 ---
 
 *Happy coding! यदि यह गाइड आपकी मदद करता है, तो रेपो को स्टार दें, इसे अपने टीममेट के साथ साझा करें, या नीचे टिप्पणी छोड़ें।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

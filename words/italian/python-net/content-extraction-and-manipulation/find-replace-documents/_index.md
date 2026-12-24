@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tecniche avanzate di ricerca e sostituzione nei documenti Word
-
 
 ## Introduzione alle tecniche avanzate di ricerca e sostituzione nei documenti Word
 
@@ -127,14 +120,3 @@ Sì, è possibile utilizzare caratteri jolly ed espressioni regolari per eseguir
 ### Posso sostituire il testo tenendo traccia delle modifiche apportate?
 
 Sì, puoi tenere traccia delle modifiche utilizzando `revision` Funzionalità di Aspose.Words. Permette di tenere traccia di tutte le modifiche apportate al documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

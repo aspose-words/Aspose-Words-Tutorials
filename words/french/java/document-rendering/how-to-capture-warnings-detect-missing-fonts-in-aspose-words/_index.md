@@ -25,10 +25,6 @@ title: Comment capturer les avertissements – détecter les polices manquantes 
 url: /fr/java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment capturer les avertissements – détecter les polices manquantes dans Aspose.Words
 
 Vous vous êtes déjà demandé **comment capturer les avertissements** lorsqu'un document Word se charge et que certaines polices ne sont pas disponibles sur la machine ? Vous n'êtes pas seul. Dans de nombreux projets réels, les polices manquantes provoquent des changements de mise en page silencieux, et la seule façon de savoir ce qui s'est passé est d'écouter le flux d'avertissements émis par Aspose.Words.  
@@ -207,8 +203,3 @@ Vous savez maintenant **comment capturer les avertissements** dans Aspose.Words 
 Prêt pour l’étape suivante ? Essayez d’étendre ce modèle pour **détecter les images manquantes**, **suivre les fonctionnalités non prises en charge**, ou même **intégrer automatiquement les polices manquantes** dans le fichier de sortie. La même approche de capture d’avertissements fonctionne pour de nombreux autres scénarios de traitement de documents, rendant votre code robuste et pérenne.
 
 Bonne programmation, et que vos documents s'affichent toujours magnifiquement !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

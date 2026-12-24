@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dołącz dokument do pustego miejsca
 
 ## Wstęp
@@ -143,14 +137,3 @@ Tak, Aspose.Words obsługuje różne formaty dokumentów i umożliwia łączenie
 ### Jak mogę rozwiązać problem, jeśli załączony dokument wygląda nieprawidłowo?
 
 Sprawdź, czy dokument docelowy jest całkowicie pusty przed dołączeniem. Wszelkie pozostałości treści mogą powodować problemy z formatowaniem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Aspose.Wordsで文書をDOCXとして保存 – 完全なJavaガイド
 url: /ja/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で DOCX に文書を保存 – 完全な Java ガイド
 
 形状に少しだけビジュアルな装飾を加えながら **save document as docx** したいと思ったことはありませんか？ あなたは一人ではありません。カスタムの塗りつぶし色と微妙な影を持つ矩形をすばやく生成する方法が必要な開発者は多く、壁にぶつかります。このチュートリアルでは、矩形形状の挿入、塗りつぶし色の設定、透明度の調整、そして最終的に **save document as docx** を1行のコードで実行する方法を順を追って説明します。
@@ -260,8 +256,3 @@ public class ShadowEffectDemo {
 - [Word ドキュメント作成 Java – 影効果付き矩形形状の追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java を使用して HTML をロードし DOCX に保存する方法](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [Aspose.Words for Java で PDF に文書を保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

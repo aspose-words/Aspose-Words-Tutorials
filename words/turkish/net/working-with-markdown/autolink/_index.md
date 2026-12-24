@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otomatik bağlantı
 
 ## giriiş
@@ -102,14 +96,3 @@ Evet, köprü metinlerini farklı şekilde biçimlendirebilirsiniz. `Font` Her k
 
 ### Mevcut bir köprü metnini nasıl güncelleyebilir veya değiştirebilirim?
 Mevcut bir köprü metnini, belge düğümleri üzerinden erişerek ve özelliklerini değiştirerek güncelleyebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Word Belgesinin Vba Makrolarını Değiştirme
 
 ## giriiş
@@ -138,14 +132,3 @@ VBA makrolarını etkinleştirmeden bir Word belgesini kaydederseniz, makrolar �
 
 ### Aspose.Words for .NET'i nereden satın alabilirim?  
 Aspose.Words for .NET'i şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

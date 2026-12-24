@@ -24,10 +24,6 @@ title: C# में Word से सुलभ PDF बनाएं – चरण�
 url: /hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से C# में Accessible PDF बनाएं – पूर्ण गाइड
 
 क्या आपको **accessible pdf** Word फ़ाइल से बनाना है? इस ट्यूटोरियल में हम आपको दिखाएंगे कि **Word को pdf में कैसे बदलें** Aspose.Words का उपयोग करके, जबकि सख्त PDF/UA‑1 एक्सेसिबिलिटी मानक को पूरा किया जाए। चाहे आप एक compliance‑focused पोर्टल बना रहे हों या सिर्फ चाहते हों कि हर उपयोगकर्ता आपके दस्तावेज़ पढ़ सके, नीचे दिए गए चरण आपको .docx से पूरी‑टैग्ड PDF तक कुछ ही C# लाइनों में ले जाएंगे।
@@ -200,8 +196,3 @@ PDF जनरेट करने के बाद:
 यदि यह गाइड आपके लिए उपयोगी रहा, तो इसे शेयर करें, अपने टिप्स के साथ कमेंट डालें, या **saving Word as PDF**, **PDF/UA validation**, और **document automation** पर अन्य Aspose.Words ट्यूटोरियल्स देखें। Happy coding, और वास्तव में एक्सेसिबल दस्तावेज़ बनाते रहें!  
 
 ![Create accessible pdf example](image-placeholder.png "Create accessible pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

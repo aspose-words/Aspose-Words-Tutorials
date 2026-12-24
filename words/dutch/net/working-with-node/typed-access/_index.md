@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Getypte toegang
 
 ## Invoering
@@ -118,14 +112,3 @@ Absoluut! Typed Access is ontworpen om documenten van alle formaten efficiënt t
 
 ### Waar kan ik meer gedetailleerde documentatie vinden?
 U kunt de gedetailleerde documentatie raadplegen [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

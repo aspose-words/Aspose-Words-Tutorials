@@ -10,12 +10,6 @@ url: /ru/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание документа с водяным знаком с помощью Aspose.Words for Java
 
 В этом руководстве вы **создадите документ с водяным знаком** с помощью API Aspose.Words for Java. Водяные знаки — будь то текст или изображения — помогают пометить файл как конфиденциальный, черновик или одобренный, и их можно программно применять к любому документу Word. Мы пройдем настройку библиотеки, добавление как текстовых, так и графических водяных знаков, настройку их внешнего вида и даже их удаление, когда они больше не нужны.
@@ -150,14 +144,6 @@ doc.save("DocumentWithoutWatermark.docx");
 
 **В: Можно ли добавить водяные знаки только в определённые секции документа?**  
 О: Да. Пройдитесь по `doc.getSections()` и добавьте водяной знак только в нужные секции.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

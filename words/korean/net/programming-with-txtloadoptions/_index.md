@@ -7,12 +7,6 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Txtloadoptions를 사용한 단어 처리
 
 Aspose.Words for .NET 튜토리얼은 Word 문서 처리를 위한 강력한 라이브러리인 Aspose.Words를 활용한 Words Processing의 다양한 기능과 측면을 안내합니다. "TxtLoadOptions를 활용한 Words Processing" 튜토리얼은 Aspose.Words에서 텍스트 파일을 로드하고 조작하는 방법을 보여줍니다. 로딩 옵션을 지정하고, 텍스트 파일에서 텍스트를 추출하여 Word 문서에 삽입하는 방법, 그리고 기타 워드 프로세싱 작업을 배우게 됩니다.
@@ -27,14 +21,3 @@ Aspose.Words를 사용하면 Word 문서 처리 작업을 효과적으로 자동
 | [공백이 있는 번호 매기기 감지](./detect-numbering-with-whitespaces/) | Aspose.Words for .NET을 사용하여 일반 텍스트 문서에서 공백이 포함된 번호 매기기를 감지하고 목록이 올바르게 인식되는지 확인하는 방법을 알아보세요. |
 | [핸들 공간 옵션](./handle-spaces-options/) | Aspose.Words for .NET을 사용하여 텍스트 문서의 앞뒤 공백을 처리하는 방법을 알아보세요. 이 튜토리얼에서는 텍스트 서식을 정리하는 방법을 안내합니다. |
 | [문서 텍스트 방향](./document-text-direction/) | Aspose.Words for .NET을 사용하여 Word에서 문서의 텍스트 방향을 설정하는 방법을 단계별 가이드를 통해 알아보세요. 오른쪽에서 왼쪽으로 쓰는 언어 처리에 적합합니다. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megtekintési beállítások
 
 ## Bevezetés
@@ -107,14 +101,3 @@ Az egységesség biztosítása érdekében mentse el a dokumentumot a kívánt n
 ### Hol találok részletesebb dokumentációt az Aspose.Words for .NET-ről?
 
 Részletesebb dokumentációt és példákat talál a következő címen: [Aspose.Words .NET dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

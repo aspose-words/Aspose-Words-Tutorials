@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cifrar Docx con contraseña
 
 ## Introducción
@@ -100,15 +94,3 @@ Si olvida la contraseña, no podrá recuperar el documento cifrado con Aspose.Wo
 ### ¿Aspose.Words para .NET admite el cifrado por lotes de varios documentos?
 
 Sí, puedes escribir un script para recorrer varios documentos y aplicar cifrado a cada uno utilizando los mismos pasos descritos en este tutorial.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

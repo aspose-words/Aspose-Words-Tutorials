@@ -52,10 +52,6 @@ title: วิธีระบุการเข้ารหัสเมื่อ�
 url: /th/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีระบุการเข้ารหัสเมื่อโหลดเอกสารด้วย Aspose.Words for Java
 
 หากคุณต้องการ **วิธีระบุการเข้ารหัส** สำหรับไฟล์ต้นทางใน Java บทแนะนำนี้จะแสดงขั้นตอนที่ชัดเจน ไม่ว่ากรณีเอกสารจะใช้ Big5, UTF‑8 หรือชุดอักขระอื่น ๆ คุณก็สามารถควบคุมกระบวนการอ่านด้วย `LoadOptions` ได้ เมื่อจบคู่มือคุณจะเข้าใจว่าการเข้ารหัสอักขระสำคัญอย่างไร วิธีใช้เมธอด `setEncoding` และวิธีตรวจสอบว่าเอกสารถูกโหลดอย่างถูกต้องหรือไม่
@@ -268,8 +264,3 @@ Happy coding!
 - [How to Convert RTF Text with UTF-8 Encoding in Java Using Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Recover Corrupted DOCX Word Document Using Aspose.Words LoadOptions – Java Guide](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

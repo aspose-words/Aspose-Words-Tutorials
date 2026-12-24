@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετακίνηση σε κεφαλίδες, υποσέλιδα και σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -125,15 +119,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.MoveToHeadersFooters.docx");
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και οδηγίες;
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) και το [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8) για περισσότερα παραδείγματα και υποστήριξη από την κοινότητα.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

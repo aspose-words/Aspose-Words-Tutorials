@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文件中的段落格式
 
 ## 介紹
@@ -116,14 +110,3 @@ Aspose.Words for .NET 是一個強大的文件操作 API，使開發人員能夠
 
 ### 在哪裡可以找到更詳細的文件和支援？
 您可以存取詳細文檔 [這裡](https://reference.aspose.com/words/net/) 並尋求支持 [這裡](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

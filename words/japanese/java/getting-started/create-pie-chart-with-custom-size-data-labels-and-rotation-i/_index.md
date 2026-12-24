@@ -63,10 +63,6 @@ title: Javaでカスタムサイズ、データラベル、回転を設定した
 url: /ja/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでカスタムサイズ、データラベル、回転を持つ円グラフを作成する
 
 Javaで **create pie chart** が必要な場合、このガイドでは全工程を案内します。**set chart size** の方法、**show percentages pie chart** の有効化、**data labels pie chart** の追加、そして **rotate pie chart slice** により最初のスライスが45度の角度から開始する方法を学びます。
@@ -242,8 +238,3 @@ chart.setFirstSliceAngle(45);
 - [Word に円グラフを挿入する方法 – データラベルパーセンテージの追加](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Java で円グラフのスライスを分離する方法 – Aspose.Words チャートチュートリアル](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Java で円グラフを挿入 – 分離、回転、ハイライトスライス](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Spara docx som markdown – Komplett C#-guide med bildextraktion
 url: /sv/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara docx som markdown – Komplett C#-guide med bildextraktion
 
 Har du någonsin undrat hur man **sparar docx som markdown** utan att förlora de inbäddade bilderna? Du är inte ensam. Många utvecklare behöver hämta Word-innehåll till statiska webbplatser, dokumentationspipeline eller headless CMS:er, och de vanliga copy‑paste‑knepen räcker helt enkelt inte.  
@@ -236,8 +232,3 @@ Du har nu en robust, end‑to‑end‑lösning för att **spara docx som markdow
 Redo för nästa steg? Prova att konvertera en batch av DOCX‑filer i en loop, eller experimentera med flaggan `ExportImagesAsBase64` för att bädda in bilder direkt i Markdown – båda är bara några rader bort. Om du fann den här guiden hjälpsam, dela gärna den, ge stjärna till repot där du förvarar dina snippets, eller lämna en kommentar med dina egna justeringar. Lycka till med kodandet!
 
 ![Arbetsflödesdiagram som visar processen för att spara docx som markdown](https://example.com/placeholder.png "arbetsflöde för att spara docx som markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

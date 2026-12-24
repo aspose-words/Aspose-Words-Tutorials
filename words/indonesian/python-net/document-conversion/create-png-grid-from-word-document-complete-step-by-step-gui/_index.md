@@ -30,10 +30,6 @@ title: Buat Grid PNG dari Dokumen Word – Panduan Lengkap Langkah demi Langkah
 url: /id/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Grid PNG dari Dokumen Word – Panduan Langkah‑per‑Langkah Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create PNG grid** dari file Word multi‑halaman tanpa harus mengambil screenshot secara manual? Anda bukan satu-satunya. Dalam banyak proyek pelaporan atau arsip, kami perlu mengubah DOCX menjadi satu gambar yang menampilkan beberapa halaman berdampingan—bayangkan preview cepat yang dapat Anda kirimkan ke klien melalui email. Kabar baiknya, Aspose.Words untuk Python membuat ini sangat mudah.
@@ -226,8 +222,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

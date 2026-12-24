@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablo ve Hücreyi Farklı Kenarlıklarla Biçimlendir
 
 ## giriiş
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Hücrelere görsel olarak belirgin hale getirmek için gölgelendirme uygulayın. Bu örnekte, ilk hücrenin arka plan rengini kırmızıya ayarlayacağız.
 
-
 ```csharp
 // Bu hücre için hücre gölgelendirmesini ayarlayın.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Adım 6: Hücre Biçimlendirmesini Temizle
 
 Bir sonraki hücrelerin aynı stilleri devralmamasını sağlamak için önceki işlemlerden kalan hücre biçimlendirmesini temizleyin.
-
 
 ```csharp
 // Önceki işlemlerden kalan hücre biçimlendirmesini temizle.
@@ -153,14 +145,3 @@ Aspose.Words hücre arka planı olarak doğrudan resimleri desteklemese de, bir 
 
 ### Bir tablodaki hücreleri nasıl birleştiririm?
 Hücreleri birleştirmek için şunu kullanabilirsiniz: `CellFormat.HorizontalMerge` Ve `CellFormat.VerticalMerge` özellikler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

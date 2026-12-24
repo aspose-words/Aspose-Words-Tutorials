@@ -10,12 +10,6 @@ url: /hi/java/document-conversion-and-export/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वॉटरमार्क कैसे जोड़ें – दस्तावेज़ रूपांतरण और निर्यात
 
 यदि आप Aspose.Words for Java की पूरी क्षमता का उपयोग करते हुए दस्तावेज़ रूपांतरण और निर्यात के लिए **how to add watermark** खोज रहे हैं, तो आप सही जगह पर आए हैं। इस लेख में, हम आपको ट्यूटोरियल की विस्तृत सूची प्रदान करेंगे जिससे आप इस शक्तिशाली API में निपुण हो सकें, साथ ही DOCX को PDF में बदलने, बारकोड लेबल बनाने और तालिकाओं को फ़ॉर्मेट करने के टिप्स भी देंगे।
@@ -67,9 +61,7 @@ Aspose.Words for Java की मुख्य विशेषताओं मे�
 ## दस्तावेज़ रूपांतरण और निर्यात ट्यूटोरियल
 ### [How to convert docx to markdown with table support in Java](./how-to-convert-docx-to-markdown-with-table-support-in-java/)
 
-
 ### [जावा में टेबल सपोर्ट के साथ docx को markdown में कैसे बदलें](./how-to-convert-docx-to-markdown-in-java-with-table-support/)
-
 
 ### [Aspose.Words for Java में बारकोड जेनरेशन का उपयोग करना](./using-barcode-generation/)
 Aspose.Words for Java का उपयोग करके जावा में कस्टम बारकोड कैसे जेनरेट करें, सीखें। स्रोत कोड के साथ चरण‑दर‑स्टेप गाइड। Aspose.Words के साथ दस्तावेज़ ऑटोमेशन को बढ़ाएँ।
@@ -135,7 +127,6 @@ Aspose.Words for Java का उपयोग करके docx फ़ाइल �
 
 ### [DOCX को markdown के रूप में सहेजें: Aspose.Words का उपयोग करके DOCX को markdown में बदलें](./save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
 Aspose.Words for Java का उपयोग करके DOCX फ़ाइल को markdown फ़ॉर्मेट में बदलने की प्रक्रिया सीखें।
-
 
 ### [docx को txt के रूप में सहेजें LaTeX गणित निर्यात के साथ – पूर्ण जावा गाइड](./save-docx-as-txt-with-latex-math-export-complete-java-guide/)
 Aspose.Words for Java का उपयोग करके docx फ़ाइल को txt में बदलें और LaTeX फ़ॉर्मेट में गणितीय समीकरण निर्यात करें।
@@ -580,11 +571,3 @@ Aspose.Words for Java का उपयोग करके docx फ़ाइल �
 
 ### [जावा का उपयोग करके मार्कडाउन को DOCX के रूप में कैसे सहेजें](./how-to-save-markdown-as-docx-using-java/)
 जावा के साथ मार्कडाउन को DOCX के रूप में सहेजना सीखें। यह चरण‑दर‑चरण गाइड आपको दिखाता है कि मार्कडाउन को वर्ड में कैसे बदलें, मार्कडाउन को DOCX में निर्यात करें, और फ़ॉर्मेटिंग को बरकरार रखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

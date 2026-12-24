@@ -54,10 +54,6 @@ title: PDF/UA-2 szabványnak megfelelő dokumentum létrehozása – Teljes Java
 url: /hu/java/document-conversion-and-export/create-pdf-ua-2-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/UA-2 kompatibilis dokumentum létrehozása – Teljes Java útmutató
 
 Valaha is szükséged volt **PDF/UA-2 kompatibilis dokumentum** létrehozására egy Word‑fájlból, de nem tudtad, melyik API‑hívás végzi a nehéz munkát? Nem vagy egyedül. Az olyan hozzáférhetőségi szabványok, mint a PDF/UA‑2, könnyen labirintussá válhatnak, különösen, ha egy Java‑projektben kell dokumentumkonverziót végezni.
@@ -250,8 +246,3 @@ Mindez a már bemutatott alapmintára épül: betöltés → konfigurálás → 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

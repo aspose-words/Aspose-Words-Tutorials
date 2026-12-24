@@ -7,12 +7,7 @@ weight: 10
 url: /ko/python-net/document-protection/document-security-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용한 문서 보안 - 단계별 가이드
-
 
 ## 소개
 
@@ -208,9 +203,3 @@ Aspose.Words for Python은 개발자가 Microsoft Word 문서를 프로그래밍
 ### Python용 Aspose.Words를 사용하여 문서 보안을 구현하는 모범 사례가 있나요?
 
 네, Python용 Aspose.Words를 사용하여 문서 보안을 구현할 때 강력한 암호를 사용하고, 적절한 암호화 알고리즘을 선택하고, 권한이 있는 사용자로만 액세스를 제한하고, 최신 보안 패치로 Aspose.Words 라이브러리를 정기적으로 업데이트하는 것을 고려하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

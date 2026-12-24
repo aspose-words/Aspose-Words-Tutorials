@@ -23,10 +23,6 @@ title: Definir callback de aviso em C# – Guia completo de manipulação de fon
 url: /pt/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir callback de aviso em C# – Guia Completo de Manipulação de Fontes
 
 Já precisou **definir callback de aviso** ao carregar um documento Word e se perguntou como *configurar a fonte padrão* ao mesmo tempo? Você não está sozinho. Em muitos projetos reais—como geradores automáticos de relatórios ou pipelines de conversão de documentos—fontes ausentes podem quebrar o layout silenciosamente, e a única maneira de detectar esses problemas é **monitorar alterações de fontes** via um callback de aviso.
@@ -239,8 +235,3 @@ Pronto para o próximo nível? Experimente combinar esta abordagem com:
 - **Processamento paralelo de documentos** onde cada thread recebe seu próprio `LoadOptions` para evitar interferências.
 
 Sinta-se à vontade para experimentar, adaptar o código à sua arquitetura e compartilhar descobertas nos comentários. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

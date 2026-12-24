@@ -23,10 +23,6 @@ title: Cách Khôi Phục DOCX, Xuất Sang Markdown & PDF/UA – Hướng Dẫn
 url: /vi/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Khôi Phục DOCX, Xuất ra Markdown & PDF/UA – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách khôi phục docx** bị hỏng chưa? Có thể bạn đã cố mở một tài liệu Word chỉ để nhận được thông báo “tệp bị hỏng” đáng sợ. Theo kinh nghiệm của tôi, nỗi đau khi DOCX bị hỏng có thể tránh được chỉ với vài dòng mã Java—đặc biệt khi bạn sử dụng một thư viện hỗ trợ chế độ khôi phục.
@@ -208,8 +204,3 @@ Chạy lớp này từ IDE hoặc dòng lệnh—đảm bảo các placeholder `
 | **Tôi có thể xuất ra các dạng markdown khác không?** | Có—`MarkdownSaveOptions` cũng hỗ trợ markdown kiểu GitHub thông qua `setSaveFormat(SaveFormat.MARKDOWN)`. Việc xuất LaTeX vẫn giữ nguyên. |
 | **Có cần đặt văn bản thay thế cho hình ảnh để đáp ứng PDF/UA không?** | Chắc chắn. Sau khi tải, lặp qua các nút `Shape` loại `IMAGE` và gọi `setAlternativeText("Description")`. Điều này đảm bảo PDF vượt qua kiểm tra *văn bản thay thế*. |
 | **Làm sao xử lý tài liệu lớn mà không tiêu tốn quá nhiều bộ nhớ?** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

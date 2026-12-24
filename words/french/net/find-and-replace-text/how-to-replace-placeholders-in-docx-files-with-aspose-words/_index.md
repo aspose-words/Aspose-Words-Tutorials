@@ -33,10 +33,6 @@ title: Comment remplacer les espaces réservés dans les fichiers docx avec Aspo
 url: /fr/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment remplacer les espaces réservés dans les fichiers docx avec Aspose.Words
 
 Si vous devez **remplacer les espaces réservés dans les fichiers docx**, ce guide vous montre comment le faire avec Aspose.Words pour .NET. Vous apprendrez également à **remplir un modèle Word avec des données** afin de générer automatiquement des documents personnalisés.
@@ -277,8 +273,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insérer une date d’en-tête dynamique dans un document Word avec Aspose.Words pour .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Créer un document Word vierge avec Aspose.Words – Guide étape par étape](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

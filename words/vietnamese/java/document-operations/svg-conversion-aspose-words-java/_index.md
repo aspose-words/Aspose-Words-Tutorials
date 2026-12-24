@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn toàn diện về chuyển đổi SVG với Aspose.Words cho Java: Quản lý tài nguyên và các tùy chọn nâng cao
 
 ## Giới thiệu
@@ -212,13 +205,3 @@ Bằng cách thiết lập độ phân giải hình ảnh tối đa, bạn có t
 
 ## Phần kết luận
 Hướng dẫn này cung cấp tổng quan toàn diện về cách chuyển đổi tài liệu Word sang SVG bằng Aspose.Words for Java. Bằng cách hiểu và áp dụng các tùy chọn nâng cao này, bạn có thể đảm bảo đầu ra SVG chất lượng cao phù hợp với nhu cầu của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

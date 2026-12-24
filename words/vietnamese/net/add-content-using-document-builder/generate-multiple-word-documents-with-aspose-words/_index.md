@@ -54,10 +54,6 @@ title: Tạo nhiều tài liệu Word bằng Aspose.Words
 url: /vi/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo nhiều tài liệu Word bằng Aspose.Words
 
 Nếu bạn cần **tạo nhiều tài liệu Word** trong C#, Aspose.Words cung cấp một API ngắn gọn giúp loại bỏ phần xử lý tệp rườm rà. Dù bạn đang xây dựng hệ thống lập hoá đơn hay cần tạo một loạt thư cá nhân hoá, hướng dẫn này sẽ chỉ cho bạn cách **tạo hoá đơn từ mẫu** và **tạo hàng loạt tệp Word** chỉ với vài dòng mã.
@@ -245,8 +241,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Thêm và Đặt trước nội dung trong tài liệu Word bằng Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Kết hợp nhiều tệp Word bằng Aspose.Words for Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [Áp dụng định dạng hàng trong tài liệu Word bằng Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

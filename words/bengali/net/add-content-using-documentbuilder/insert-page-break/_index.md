@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET ব্যবহার করে একটি Word ডকুমেন্টে পেজ ব্রেক সন্নিবেশ করুন।
 এই ইন্টারেক্টিভ টিউটোরিয়ালে আপনি Aspose.Words for .NET ব্যবহার করে একটি Word ডকুমেন্টে প্রোগ্রাম্যাটিকভাবে পেজ ব্রেক কীভাবে যোগ করবেন তা শিখবেন। একটি Document অবজেক্ট তৈরি করে এবং DocumentBuilder ব্যবহার করে আপনি নতুন পৃষ্ঠা কোথায় শুরু হবে তা নিয়ন্ত্রণ করতে পারবেন, যা রিপোর্ট, ইনভয়েস বা যেকোনো বহু‑সেকশন ডকুমেন্টের ফরম্যাটিংয়ের জন্য অপরিহার্য। ধাপে ধাপে উদাহরণটি অনুসরণ করুন যাতে কোডটি কার্যকর অবস্থায় দেখতে এবং ফলস্বরূপ ফাইলটি প্রিভিউ করতে পারেন।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: যদি dataDir-এ ট্রেইলিং স্ল্যাশ না �
 
 **Q: আমি কি একই DocumentBuilder ইনস্ট্যান্স ব্যবহার করে ডকুমেন্ট জুড়ে একাধিক ব্রেক সন্নিবেশ করতে পারি?**
 A: হ্যাঁ, একই DocumentBuilder বারবার ব্যবহার করা যায়; InsertBreak‑এর প্রতিটি কল builder-এর বর্তমান কার্সার অবস্থানে একটি ব্রেক সন্নিবেশ করে।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

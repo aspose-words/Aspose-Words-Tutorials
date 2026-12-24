@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramtengely elrejtése egy Word dokumentumban
 
 ## Bevezetés
@@ -127,15 +121,3 @@ Részletes dokumentációt az Aspose.Words for .NET oldalon talál. [itt](https:
 
 ### Hogyan kaphatok támogatást az Aspose.Words for .NET-hez?
 Támogatást kaphatsz az Aspose közösségtől [itt](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

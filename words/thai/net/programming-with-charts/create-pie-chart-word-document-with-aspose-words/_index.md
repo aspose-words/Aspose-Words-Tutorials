@@ -51,10 +51,6 @@ title: สร้างเอกสาร Word พร้อมแผนภูม�
 url: /th/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word แผนภูมิวงกลมด้วย Aspose.Words
 
 หากคุณต้องการ **สร้างเอกสาร Word แผนภูมิวงกลม** อย่างอัตโนมัติ บทแนะนำนี้จะแสดงวิธีทำอย่างละเอียด เราจะพาคุณผ่านการแทรกแผนภูมิ, **การปรับแต่งสีแผนภูมิวงกลม**, และ **การเปลี่ยนสีชิ้นส่วนวงกลม** ด้วย Aspose.Words for .NET.
@@ -232,8 +228,3 @@ namespace PieChartWordDemo
 - [แทรกแผนภูมิคอลัมน์ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [แทรกแผนภูมิพื้นที่ในเอกสาร Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [สร้างแผนภูมิกระจายใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

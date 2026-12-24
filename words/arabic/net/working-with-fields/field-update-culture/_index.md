@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ثقافة التحديث الميداني
 
 ## مقدمة
@@ -164,14 +158,3 @@ doc.Save(dataDir + "UpdateCultureChamps.pdf");
 ### أين يمكنني العثور على مزيد من المعلومات أو الحصول على المساعدة إذا واجهت مشاكل؟
 
 للحصول على توثيقات ودعم مفصل، قم بزيارة [وثائق Aspose](https://reference.aspose.com/words/net/) و ال [منتدى دعم Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

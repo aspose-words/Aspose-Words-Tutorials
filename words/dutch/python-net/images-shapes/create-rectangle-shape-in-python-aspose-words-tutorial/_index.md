@@ -31,10 +31,6 @@ title: Maak een rechthoekvorm in Python – Aspose.Words‑tutorial
 url: /nl/python/images-shapes/create-rectangle-shape-in-python-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekvorm maken in Python – Aspose.Words tutorial
 
 Heb je je ooit afgevraagd **hoe je een rechthoekvorm** in een Word‑document kunt maken terwijl je in Python code schrijft? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een snel visueel element nodig hebben — zoals een gekleurde doos met een subtiele schaduw — en vervolgens het geheel als PDF exporteren.  
@@ -228,8 +224,3 @@ We hebben elke stap doorlopen die nodig is om **een rechthoekvorm te maken** in 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Maak Word‑document Java – Voeg rechthoekvorm toe met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

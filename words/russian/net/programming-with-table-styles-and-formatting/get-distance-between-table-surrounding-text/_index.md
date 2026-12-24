@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить расстояние между текстом, окружающим таблицу
 
 ## Введение
@@ -104,14 +98,3 @@ Console.WriteLine("Distance from Left: " + table.DistanceLeft);
 
 ### Существуют ли ограничения по типам документов, поддерживаемым Aspose.Words?
 Aspose.Words поддерживает широкий спектр форматов документов, включая DOCX, DOC, PDF, HTML и другие. Проверьте [документация](https://reference.aspose.com/words/net/) для полного списка поддерживаемых форматов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

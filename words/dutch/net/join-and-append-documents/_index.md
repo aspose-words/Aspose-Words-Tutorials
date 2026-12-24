@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten samenvoegen en toevoegen
 
 De tutorials van Aspose.Words voor .NET leiden u door verschillende functies en technieken voor tekstverwerking met Word-documenten in uw applicaties. Een voorbeeld van zo'n tutorial is "Documenten samenvoegen en samenvoegen", waarin u leert hoe u meerdere Word-documenten tot één document kunt combineren. U leert hoe u de `Document` klasse om documenten te openen en te bewerken, evenals de `AppendDocument` Methode om de inhoud van het ene document aan het andere toe te voegen. Deze tutorial geeft je stapsgewijze instructies om deze bewerking eenvoudig uit te voeren.
@@ -48,14 +42,3 @@ Deze tutorials over Aspose.Words voor .NET bieden u waardevolle hulpmiddelen om 
 | [Linkkopteksten Voetteksten](./link-headers-footers/) | Leer hoe u kop- en voetteksten tussen documenten koppelt in Aspose.Words voor .NET. Zorg moeiteloos voor consistentie en integriteit van de opmaak. |
 | [Bronteksten en voetteksten verwijderen](./remove-source-headers-footers/) | Leer hoe u kop- en voetteksten uit Word-documenten verwijdert met Aspose.Words voor .NET. Vereenvoudig uw documentbeheer met onze stapsgewijze handleiding. |
 | [Kopteksten en voetteksten ontkoppelen](./unlink-headers-footers/) Leer hoe u kop- en voetteksten in Word-documenten kunt loskoppelen met Aspose.Words voor .NET. Volg onze gedetailleerde, stapsgewijze handleiding om documentmanipulatie onder de knie te krijgen. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

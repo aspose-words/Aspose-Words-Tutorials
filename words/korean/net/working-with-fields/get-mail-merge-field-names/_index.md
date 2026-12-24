@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메일 병합 필드 이름 가져오기
 
 ## 소개
@@ -118,14 +112,3 @@ Aspose.Words for .NET은 개발자가 .NET 애플리케이션에서 Word 문서�
 
 ### Aspose.Words에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
 임시면허는 다음을 통해 신청할 수 있습니다. [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

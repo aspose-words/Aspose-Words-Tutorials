@@ -53,10 +53,6 @@ title: Jak edytować wykres w dokumencie Word przy użyciu Javy
 url: /pl/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak edytować wykres w dokumencie Word przy użyciu Javy
 
 Jeśli potrzebujesz **jak edytować wykres** w pliku Word, ten przewodnik pokaże Ci dokładne kroki. Dowiesz się, jak zaktualizować ustawienia wykresu, włączyć linie siatki wykresu, zmienić opcje wykresu oraz w końcu **zapisać zaktualizowany dokument** bez utraty formatowania.
@@ -274,8 +270,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

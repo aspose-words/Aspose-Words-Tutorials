@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormen en afbeeldingen in documenten weergeven
 
 ## Invoering
@@ -173,14 +167,3 @@ Ja, je kunt tekst in een vorm toevoegen. Gebruik de `getTextPath` Eigenschap van
 ### Hoe kan ik vormen in een bepaalde volgorde rangschikken?
 
 U kunt de volgorde van vormen bepalen met de eigenschap Z-volgorde. Stel de `ZOrder` Eigenschap van een vorm om de positie ervan in de stapel vormen te bepalen. Lagere waarden worden naar achteren gestuurd, terwijl hogere waarden naar voren worden gebracht.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

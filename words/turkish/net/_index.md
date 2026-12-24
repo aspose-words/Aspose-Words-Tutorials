@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET Görsel Eğitimleri
  
 Aspose.Words for .NET, geliştiricilerin .NET uygulamalarında belge düzenlemeden en iyi şekilde yararlanmalarına yardımcı olmak için tasarlanmış kapsamlı bir görsel eğitim kütüphanesi sunar. Aspose'a yeni başlıyor olun veya becerilerinizi geliştirmek istiyor olun, bu adım adım eğitimler Word belgeleri oluşturma ve düzenlemeden bunları diğer formatlara dönüştürmeye kadar çeşitli konuları kapsar. Görsel kılavuzlar, karmaşık süreçleri basit ve takip etmesi kolay adımlara bölerek daha kolay anlaşılmasını sağlar. Her eğitimle, projelerinizde belge yönetimini etkili bir şekilde uygulamak için gereken bilgiyi edineceksiniz.
  
 Aspose.Words for .NET görsel eğitimleri, resim, tablo, form alanı ekleme ve farklı kaynaklardan lisans uygulama gibi çok çeşitli kullanım durumlarını kapsar. Bu eğitimleri takip ederek, Word belge görevlerini nasıl otomatikleştireceğinizi ve bunları sorunsuz bir şekilde uygulamalarınıza nasıl entegre edeceğinizi hızla öğreneceksiniz. Her eğitim, yalnızca teoriyi anlamanızı değil, aynı zamanda pratik deneyim kazanmanızı da sağlayarak uygulamalı öğrenme sağlamak üzere tasarlanmıştır. Net talimatlar ve görsel gösterimlerle, bu eğitimler belge işleme yeteneklerini geliştirmek isteyen geliştiriciler için paha biçilmez bir kaynaktır.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET'te Belge Oluşturucuyu Kullanarak İçerik Ekleme ](./add-content-using-document-builder/)
 Belge Oluşturucu sınıfını kullanarak Word belgelerine programlı olarak metin, tablo, resim ve diğer öğelerin nasıl ekleneceğini öğrenin.
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="Aspose.Words Kullanarak Tablolu Bir Word Belgesi Oluşturun" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="Aspose.Words ile Çok Sayfalı Bir Word Belgesi Oluşturun" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title=".NET'te Yüzen Görüntülü Word Belgesi Oluşturma" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title=".NET'te Yatay Çizgili Word Belgesi Oluşturma" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="Word Belgesine Satır İçi Resim Ekleme" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title="Aspose.Words for .NET ile Word Belgesi Oluşturun" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title=".NET'te İçindekiler Tablosu Olan Bir Word Belgesi Oluşturma" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET'te Tablo Stilleri ve Biçimlendirmeyle Çalışma](./working-with-table-styles-and-formatting/)
 Word belgelerinde tabloların nasıl oluşturulacağını, biçimlendirileceğini ve özelleştirileceğini, kenarlıkların, stillerin ve hücre dolgusunun nasıl ayarlanacağını öğrenin.
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="Word'de Tabloya Anahat Kenarlığı Uygulama" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="Word Belgelerinde Satır Biçimlendirmesini Uygula" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title="Word for .NET'te Tablo Kenarlıklarını Değiştirme" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="Aspose.Words ile Word'de Biçimlendirilmiş Tablolar Oluşturun" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="Aspose.Words'de Dolgulu Word Tablo Hücresi Oluşturma" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title=".NET için Word Belgesinde Biçimlendirilmiş Tablo Oluşturma" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="Tablo Kenarlıkları ve Gölgelendirme ile Word Belgesi Oluşturun" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="Word Belgesinde Tablo Oluşturma ve Biçimlendirme" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="Aspose.Words ile Word'de Biçimlendirilmiş Bir Tablo Oluşturun" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="Word'de Tabloya Başlık ve Açıklama Ekleme" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET ile Belge Biçimlendirme](./document-styling/)
 Word dosyalarınızın görsel çekiciliğini artırmak için paragraflara, listeler ve belge öğelerine çeşitli biçimlendirme seçeneklerinin nasıl uygulanacağını öğrenin.
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="Aspose.Words'de Paragraflara Kenarlıklar ve Gölgelendirme Uygula" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="Aspose.Words'de bir Word Belgesi Oluşturun ve Biçimlendirin" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="Aspose.Words ile Word'de Çok Düzeyli Listeler Oluşturun" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="Paragrafları Biçimlendir" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET'te Grafiklerle Çalışma](./working-with-charts/)
 Word belgelerine çubuk, çizgi ve dağılım grafikleri gibi farklı grafik türlerini eklemeyi ve özelleştirmeyi öğrenin.
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="Grafiklerle Bir Belge Oluşturun" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="Word'de Çizgi Grafiği Oluşturma" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="Word Belgesine Alan Grafiği Ekleme" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="Word'de Bir Balon Grafiği Ekleme" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="Word'de Sütun Grafiği Ekle" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="Kelime Dağılım Grafiği Oluştur" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="Word'de Basit Bir Sütun Grafiği Ekleme" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET'te Yazı Tipleriyle Çalışma](./font-styling/)
 Word belgelerinde yazı tipi stilleri, satır aralığı, vurgu işaretleri ve diğer tipografi ayarları gibi yazı tipiyle ilgili özellikleri keşfedin.
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="Word'de Yazı Tipi Biçimlendirmesi Oluşturma" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="Word Belgesinde Yazı Tipi Satır Aralığını Alın" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="Word Belgesinde Vurgu İşaretini Ayarla" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET'te Form Alanlarıyla Çalışma](./working-with-form-fields/)
 Word belgelerinde metin girişi, açılır listeler ve onay kutuları gibi form alanlarının nasıl ekleneceğini ve yönetileceğini öğrenin.
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="Word Belgesine Combo Box Form Alanı Ekleme" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET'te Başlıklar ve Altbilgilerle Çalışma](./header-footer-formatting/)
 Resim, sayfa numarası ve metin ekleme dahil olmak üzere üstbilgi ve altbilgilerin nasıl oluşturulacağını ve düzenleneceğini öğrenin.
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="Üstbilgi ve Altbilgi ile Word Belgesi Oluşturun" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="Word Belgesi Başlığına Bir Resim Ekleme" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET'te Bölümlerle Çalışma](./document-sections/)
 Belgeleri bölümlere ayırmayı, farklı başlıklar, altbilgiler ve biçimlendirme stilleri kullanmayı öğrenin.
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="Word Belgesine Yeni Bir Bölüm Ekleme" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="Word Belgelerinde İçerik Ekleme ve Öne Ekleme" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET'te Şekillerle Çalışma](./working-with-shapes/)
 Word belgelerine gruplanmış şekiller ve önceden tanımlanmış çizimler de dahil olmak üzere çeşitli şekillerin nasıl ekleneceğini ve düzenleneceğini öğrenin.
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="Word Belgesinde Grup Şekli Oluşturma" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="Word Belgelerine Şekil Ekleme" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET'te Filigranla Çalışma](./working-with-watermark)
 Markalama veya güvenlik amacıyla Word belgelerine metin ve resim filigranı eklemeyi öğrenin.
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="Word Belgesine Metin Filigranı Ekleme" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Eğitimler
 | Başlık | Açıklama |
@@ -233,13 +104,3 @@ Markalama veya güvenlik amacıyla Word belgelerine metin ve resim filigranı ek
 | [Txtsaveoptions ile Kelime İşleme](./programming-with-txtsaveoptions/) | Aspose.Words for .NET'te metin dosyası kaydetme seçenekleriyle programlamayı öğrenin. Adım adım eğitimler ve C#'ta örnek kodlarla kodlamayı nasıl belirleyeceğinizi, metni nasıl biçimlendireceğinizi, satır sonlarını nasıl yöneteceğinizi ve daha fazlasını öğrenin.  
 | [Temel Dönüşümler](./basic-conversions/) | Aspose.Words for .NET ile temel dönüşümleri öğrenin. Word belgelerini PDF, HTML, RTF ve daha fazlası gibi diğer formatlara kolayca dönüştürün. |  
 | [Dosya biçimiyle kelime işleme](./programming-with-fileformat/) | Aspose.Words for .NET'te dosya biçimleriyle nasıl çalışacağınızı öğrenin. Eğitimler, dosya biçimini algılama, biçimler arasında dönüştürme gibi çeşitli özelliklerde size yol gösterir. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

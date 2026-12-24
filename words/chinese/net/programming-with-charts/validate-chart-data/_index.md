@@ -59,23 +59,11 @@ og_description: 一步一步的指南，添加 column chart，检查其系列和
 og_image_alt: 指南展示如何使用 Aspose.Words for .NET 在 Word 文档中验证图表系列和数据点。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 验证 Word 文档中的图表系列和数据点
 在本教程中，您将学习如何生成包含 column chart 的 Word 文档，使用编程方式添加所需的数据系列，并在保存之前验证图表是否拥有预期的系列数和数据点数。这可确保生成的图表完整且准确。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: 将常量 `requiredPointsPerSeries` 替换为每个系列的检查（例如�
 
 **Q: 如果我加载的文档已经包含预先填充系列的图表，我仍然需要清除它们吗？**  
 A: 仅当现有系列会导致 `chartObj.Series.Count` 超过预期的 `requiredSeriesCount` 时才需要清除；否则可以保留它们，并将 `requiredSeriesCount` 调整为您要验证的实际系列数。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

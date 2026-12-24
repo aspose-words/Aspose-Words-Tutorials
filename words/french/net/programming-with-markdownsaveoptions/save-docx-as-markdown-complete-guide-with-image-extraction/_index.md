@@ -49,10 +49,6 @@ title: Enregistrer un docx en markdown – Guide complet avec extraction d’ima
 url: /fr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer docx en markdown – Guide complet avec extraction d'images
 
 Vous êtes-vous déjà demandé comment **enregistrer docx en markdown** sans perdre les images intégrées dans votre fichier Word ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils essaient de transformer un document enrichi en markdown propre et se retrouvent avec des liens d'images cassés.  
@@ -297,8 +293,3 @@ Vous disposez maintenant d'une méthode solide, de bout en bout, pour **enregist
 
 - [Comment intégrer des images en Markdown lors de la conversion DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Enregistrer les images Word – Convertir Word en Markdown avec Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Menyimpan PDF dari DOCX dengan Aspose.Words – Panduan Langkah demi
 url: /id/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-docx-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan PDF dari DOCX dengan Aspose.Words – Tutorial Lengkap
 
 Pernah bertanya-tanya **cara menyimpan PDF** dari dokumen Word tanpa kehilangan tata letak bentuk mengambang? Anda bukan satu-satunya. Dalam banyak proyek—generator faktur, pengekspor laporan, atau pengarsip dokumen sederhana—para pengembang membutuhkan cara yang andal untuk mengonversi DOCX ke PDF sambil mempertahankan tampilan persis seperti di Word.
@@ -192,8 +188,3 @@ Siap untuk tantangan berikutnya? Cobalah mengekspor ke format lain (mis., HTML, 
 Selamat coding, dan semoga PDF Anda selalu terlihat persis seperti yang Anda inginkan!
 
 ![Diagram yang menggambarkan bagaimana file DOCX dimuat, opsi diterapkan, dan PDF dihasilkan – cara menyimpan pdf](https://example.com/images/how-to-save-pdf-diagram.png "diagram cara menyimpan pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

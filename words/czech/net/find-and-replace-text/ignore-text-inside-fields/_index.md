@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorovat text uvnitř polí
 
 ## Zavedení
@@ -102,14 +96,3 @@ Návštěva [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/
 
 ### Jak mohu získat technickou podporu pro Aspose.Words?
 Pro technickou pomoc navštivte [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8) kde můžete zveřejňovat své dotazy a komunikovat s komunitou.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

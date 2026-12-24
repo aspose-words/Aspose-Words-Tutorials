@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahradit text v tabulce
 
 ## Zavedení
@@ -111,14 +105,3 @@ Aspose.Words pro .NET umožňuje nahradit text různými objekty, včetně obrá
 
 ### Co když text, který má být nahrazen, obsahuje speciální znaky?
 Speciální znaky je třeba escapovat nebo správně zpracovat pomocí vhodných metod poskytovaných Aspose.Words pro .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

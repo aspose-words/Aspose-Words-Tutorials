@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση αντικειμένων OLE και στοιχείων ελέγχου ActiveX στο Aspose.Words για Java
 
 Σε αυτό το σεμινάριο, θα εξερευνήσουμε τον τρόπο εργασίας με αντικείμενα OLE (Σύνδεση και Ενσωμάτωση Αντικειμένων) και στοιχεία ελέγχου ActiveX στο Aspose.Words για Java. Τα αντικείμενα OLE και τα στοιχεία ελέγχου ActiveX είναι ισχυρά εργαλεία που σας επιτρέπουν να βελτιώσετε τα έγγραφά σας ενσωματώνοντας ή συνδέοντας εξωτερικό περιεχόμενο, όπως υπολογιστικά φύλλα, αρχεία πολυμέσων ή διαδραστικά στοιχεία ελέγχου. Ακολουθήστε μας καθώς εμβαθύνουμε στα παραδείγματα κώδικα και μάθετε πώς να χρησιμοποιείτε αυτές τις λειτουργίες αποτελεσματικά.
@@ -140,15 +134,3 @@ public void readActiveXControlProperties() throws Exception
    - Μπορείτε να κατεβάσετε το Aspose.Words για Java από [εδώ](https://releases.aspose.com/words/java/).
 
 Ξεκινήστε με το Aspose.Words για Java σήμερα και ξεκλειδώστε όλες τις δυνατότητες της αυτοματοποίησης και της προσαρμογής εγγράφων!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

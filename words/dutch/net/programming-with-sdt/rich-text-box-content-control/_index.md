@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoudsbeheer voor Rich Text-vakken
 
 ## Invoering
@@ -129,15 +123,3 @@ Je kunt meerdere maken `StructuredDocumentTag` instanties en voeg ze sequentieel
 
 ### Kan ik Aspose.Words gebruiken om bestaande documenten te wijzigen?
 Ja, met Aspose.Words kunt u bestaande Word-documenten openen, wijzigen en opslaan. U kunt ook SDT's toevoegen of bijwerken.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

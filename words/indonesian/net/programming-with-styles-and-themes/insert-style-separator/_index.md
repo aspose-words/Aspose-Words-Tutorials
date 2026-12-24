@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Pemisah Gaya Dokumen di Word
 
 ## Perkenalan
@@ -147,14 +141,3 @@ Pastikan jalur berkas sudah benar dan Anda memiliki izin menulis ke direktori ya
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Words?
 Anda dapat menemukan dukungan dan mengajukan pertanyaan di [Forum Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

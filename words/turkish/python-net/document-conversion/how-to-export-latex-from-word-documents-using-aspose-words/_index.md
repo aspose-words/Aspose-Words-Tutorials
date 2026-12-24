@@ -54,10 +54,6 @@ title: Aspose.Words kullanarak Word belgelerinden LaTeX nasıl dışa aktarılı
 url: /tr/python/document-conversion/how-to-export-latex-from-word-documents-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words kullanarak Word belgelerinden LaTeX dışa aktarma
 
 Word belgesinden LaTeX dışa aktarmak, bilimsel makalelerde matematiksel içeriği yeniden kullanmak istediğinizde yaygın bir ihtiyaçtır. Office Math nesnelerini koruyarak DOCX'i LaTeX'e dönüştürmeniz gerekiyorsa, bu öğretici Aspose.Words for Python kullanarak tam adımları gösterir.
@@ -225,8 +221,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [DOCX'i TXT olarak kaydet – Word Denklemlerini LaTeX'e Dışa Aktar](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
 - [docx'i txt'ye dönüştür – Word Denklemlerini LaTeX Olarak Dışa Aktar](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
 - [Word'deki Denklemleri LaTeX'e Dönüştürme – TXT Olarak Kaydet](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

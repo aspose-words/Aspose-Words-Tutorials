@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт структуры документа Word в документ PDF
 
 ## Введение
@@ -93,14 +87,3 @@ Aspose.Words для .NET — это мощная библиотека, кото�
 
 ### Что делать, если у меня возникнут проблемы?
 Вы можете обратиться за помощью к [Форум поддержки Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

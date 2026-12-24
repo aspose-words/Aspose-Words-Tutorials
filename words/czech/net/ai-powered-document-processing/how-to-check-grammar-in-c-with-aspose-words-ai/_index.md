@@ -22,10 +22,6 @@ title: Jak zkontrolovat gramatiku v C# pomocí Aspose.Words AI
 url: /cs/net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kontrolovat gramatiku v C# pomocí Aspose.Words AI
 
 Už jste se někdy zamysleli **jak kontrolovat gramatiku** v dokumentu Word přímo z vaší C# aplikace? Nejste sami — mnoho vývojářů narazí na problém, když potřebují automatizovat korekturu bez ručního otevírání Wordu. Dobrá zpráva? S Aspose.Words AI můžete načíst .docx, odeslat požadavek na kontrolu gramatiky proti lokálnímu LLM a okamžitě získat návrhy.
@@ -271,8 +267,3 @@ Pokrývali jsme **jak kontrolovat gramatiku** v souboru Word pomocí Aspose.Word
 - Prozkoumejte Aspose.Words AI hlouběji, např. kontrolu stylu, pravopisu nebo integraci vlastního jazykového modelu.
 
 Neváhejte kód upravit, přidat logování nebo jej integrovat do 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Hogyan készítsünk kördiagramot egy Word dokumentumban az Aspose.Words
 url: /hu/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre kördiagramot egy Word dokumentumban az Aspose.Words segítségével
 
 Ha programozott módon **create pie chart**-t kell létrehoznod, az Aspose.Words egyszerűvé teszi. Ebben az oktatóanyagban megmutatjuk, hogyan **insert chart into Word**, hogyan konfiguráljuk a sorozatot, **add data labels to pie chart**, és végül **show percentages on pie chart**, hogy a vizualizáció pontos értékeket közvetítsen. A végére egy teljes, futtatható példát kapsz, amelyet bármely .NET projektbe beilleszthetsz.
@@ -287,8 +283,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

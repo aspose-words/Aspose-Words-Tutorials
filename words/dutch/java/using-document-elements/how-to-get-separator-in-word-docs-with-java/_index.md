@@ -54,10 +54,6 @@ title: hoe een scheidingsteken te krijgen in Word‑documenten met Java
 url: /nl/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe separator te krijgen in Word-docs met Java
 
 Als je **hoe separator te krijgen** uit een Word‑bestand nodig hebt, laat deze gids je de exacte stappen zien in Java. Je leert hoe je een **Word‑document laadt**, de eerste voetnoot vindt, het scheidingsteken ophaalt, en **voetnoot‑separator weergeeft** in de console.
@@ -297,8 +293,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Word‑documenten te laden met Aspose.Words Java: Uitgebreide gids](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Hoe voetteksten te verwijderen uit Word‑documenten met Aspose.Words voor Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

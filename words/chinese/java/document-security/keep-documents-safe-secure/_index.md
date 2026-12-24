@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何保障文件安全
-
 
 在这个信息至上的数字时代，保障文档安全至关重要。无论是个人文件、商业文档还是机密数据，保护它们免受未经授权的访问和潜在威胁都至关重要。在本指南中，我们将引导您使用功能强大的文字处理和文档操作库 Aspose.Words for Java 保护文档安全。
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. 将安全文档转换为其他格式
 
 Aspose.Words for Java 还允许您将安全文档转换为各种格式，例如 PDF 或 HTML：
@@ -200,13 +192,3 @@ doc.save("path/to/converted/document.html");
 
 ### 我可以自定义水印的外观吗？
 是的，您可以完全自定义水印的外观，包括文本、字体、颜色、大小和旋转。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

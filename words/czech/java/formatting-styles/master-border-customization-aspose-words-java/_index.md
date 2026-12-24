@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí úpravy okrajů v dokumentech Java pomocí Aspose.Words
 
 ## Zavedení
@@ -170,13 +163,3 @@ Pro komerční použití je nutné získat plnou licenci, aby se zabránilo omez
 - [Fórum podpory](https://forum.aspose.com/c/words/10)
 
 Přeji vám příjemné programování a užijte si tvorbu krásně ohraničených dokumentů s Aspose.Words pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

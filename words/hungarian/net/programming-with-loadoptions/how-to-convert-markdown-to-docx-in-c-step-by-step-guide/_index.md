@@ -36,10 +36,6 @@ title: Hogyan konvertáljuk a markdownot docx formátumba C#‑ban – lépésr�
 url: /hu/net/programming-with-loadoptions/how-to-convert-markdown-to-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown konvertálása docx formátumba C#‑ban – teljes programozási útmutató
 
 Ha gyorsan **markdown‑t docx‑be** szeretnél konvertálni, ez az útmutató pontosan megmutatja, hogyan teheted ezt C#‑ban. A `LoadOptions` beállításával, hogy megőrizze az aláhúzott formázást, majd a betöltött tartalom mentésével, **markdown‑t .docx‑ként** menthetsz mindössze három sor kóddal.
@@ -216,8 +212,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Dokumentum mentése DOCX‑ként – Markdown konvertálása Word‑re Java‑val](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Hogyan konvertálj docx‑et markdown‑ra Aspose.Words for Java használatával](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Hogyan mentsd a Word‑ot PDF‑ként és konvertáld a DOCX‑et markdown‑ra](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

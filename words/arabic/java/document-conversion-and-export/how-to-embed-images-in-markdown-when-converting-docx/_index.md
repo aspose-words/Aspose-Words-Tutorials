@@ -54,10 +54,6 @@ title: كيفية تضمين الصور في markdown عند تحويل ملف d
 url: /ar/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الصور في ماركداون عند تحويل docx
 
 هل تساءلت يومًا **how to embed images** في ملف ماركداون ناتج عن مستند Word؟ لست وحدك. يواجه معظم المطورين مشكلة عندما تُفقد الصور أثناء التحويل أو تُخزن بطريقة تُفسد التخطيط النهائي.  
@@ -288,11 +284,3 @@ args.setUri("data:" + mime + ";base64," + base64);
 - [Save Word Images Convert Docx To Markdown With Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Upload Images To CDN While Converting Docx To Markdown Full](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Convert Docx To Markdown Complete Java Guide](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

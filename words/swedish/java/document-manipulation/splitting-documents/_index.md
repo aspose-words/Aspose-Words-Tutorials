@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela dokument i Aspose.Words för Java
-
 
 ## Introduktion till att dela dokument i Aspose.Words för Java
 
@@ -121,14 +114,3 @@ Absolut. Aspose.Words för Java låter dig sammanfoga delade dokument sömlöst,
 ### Var kan jag komma åt Aspose.Words för Java och börja använda det?
 
 Du kan komma åt och ladda ner Aspose.Words för Java från Asposes webbplats. Kom igång idag genom att besöka [Aspose.Words för Java-nedladdning](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

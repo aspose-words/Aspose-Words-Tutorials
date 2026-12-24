@@ -45,10 +45,6 @@ title: บันทึกคำเตือนการแทนที่ฟอ�
 url: /th/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกคำเตือนการแทนที่ฟอนต์ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะแสดง **คำเตือนการแทนที่ฟอนต์** อย่างไรเมื่อเอกสาร Word ดึงฟอนต์ที่คุณไม่มีบนเซิร์ฟเวอร์? คุณไม่ได้เป็นคนเดียวที่สับสนกับฟอนต์ที่หายไปแล้วถูกแทนที่โดยเงียบ ๆ ข่าวดีคือ Aspose.Words for Java มีวิธีที่สะอาดตาในการดักจับการแทนที่เหล่านั้นในทันทีที่เอกสารถูกโหลด
@@ -276,8 +272,3 @@ Document has 3 sections.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

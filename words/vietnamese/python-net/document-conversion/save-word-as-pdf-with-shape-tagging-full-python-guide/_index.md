@@ -49,10 +49,6 @@ title: Lưu Word thành PDF với Gắn Thẻ Hình – Hướng Dẫn Python Đ
 url: /vi/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word thành PDF với Gắn Thẻ Hình – Hướng Dẫn Python Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **lưu Word thành PDF** trong khi vẫn giữ các hình dạng nổi có thể truy cập được chưa? Bạn không phải là người duy nhất. Trong nhiều môi trường có yêu cầu tuân thủ cao, một PDF thông thường không đủ—các trình đọc màn hình cần các thẻ phù hợp, đặc biệt là đối với các hình dạng nổi trên văn bản.  
@@ -234,8 +230,3 @@ Chúng tôi vừa mới trình bày cách **lưu Word thành PDF** đồng thờ
 
 - [Tạo PDF Truy Cập Được từ Word – Chuyển Đổi sang PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Lưu Word thành PDF với Aspose.Words – Hướng Dẫn C# Đầy Đủ](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

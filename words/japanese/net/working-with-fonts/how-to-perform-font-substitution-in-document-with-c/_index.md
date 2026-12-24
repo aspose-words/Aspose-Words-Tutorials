@@ -34,10 +34,6 @@ title: C#で文書のフォント置換を実行する方法
 url: /ja/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントにおけるフォント置換 – 完全な C# チュートリアル
 
 レガシーな中国語ファイルを正しく表示するために **font substitution in document** が必要な場合、本ガイドではその手順を正確に示します。適切なテキストエンコーディングを設定し、古いフォントを最新のフォントに置き換えることで、最終的な DOCX が意図した通りに表示されることを保証します。
@@ -231,8 +227,3 @@ Happy coding!
 
 - [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

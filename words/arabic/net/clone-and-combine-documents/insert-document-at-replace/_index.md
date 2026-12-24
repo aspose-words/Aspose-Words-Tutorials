@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مستند عند الاستبدال
 
 ## مقدمة
@@ -177,14 +171,3 @@ Aspose.Words for .NET هي مكتبة فعّالة لمعالجة مستندات
 
 ### هل يمكنني الاحتفاظ بتنسيق المستند المدرج؟
 نعم، `NodeImporter` تسمح لك الفئة بتحديد كيفية التعامل مع التنسيق عند استيراد العقد من مستند إلى آخر.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

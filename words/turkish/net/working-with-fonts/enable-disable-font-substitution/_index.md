@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipi Değiştirmeyi Etkinleştir Devre Dışı Bırak
 
 ## giriiş
@@ -122,14 +116,3 @@ Evet, Aspose.Words, yazı tipi değişimlerini günlüğe kaydetme ve izleme yö
 ### Bu yöntemi DOCX dışındaki diğer belge formatları için de kullanabilir miyim?
 
 Kesinlikle! Aspose.Words çeşitli formatları destekler ve bu yazı tipi ayarlarını desteklenen tüm formatlara uygulayabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

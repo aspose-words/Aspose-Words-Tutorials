@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx konvertálása Mhtml-be és e-mail küldése
 
 ## Bevezetés
@@ -107,15 +101,3 @@ Igen, mindkét könyvtárhoz licenc szükséges. Ideiglenes licencet szerezhet b
 
 ### Hol találok további dokumentációt?
 Az Aspose.Words részletes dokumentációját itt találod. [itt](https://reference.aspose.com/words/net/) és az Aspose.Email számára [itt](https://reference.aspose.com/email/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

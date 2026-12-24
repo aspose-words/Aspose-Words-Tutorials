@@ -23,10 +23,6 @@ title: docx to pdf 튜토리얼 – LowCode로 Word를 PDF로 변환
 url: /ko/java/document-conversion-and-export/docx-to-pdf-tutorial-convert-word-to-pdf-with-lowcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx to pdf 튜토리얼 – LowCode로 Word를 PDF로 변환
 
 실제로 작동하는 **docx to pdf 튜토리얼**을 찾고 계신가요? 이 가이드는 LowCode의 간단한 JavaScript API를 사용하여 **convert Word to PDF**하는 방법을 보여줍니다. 배치 프로세서를 만들든 일회성 내보내기 도구를 만들든, 아래 단계는 `.docx` 파일을 몇 초 만에 깔끔한 PDF로 변환해 줍니다.
@@ -158,8 +154,3 @@ fs.readdirSync(inputFolder)
 - 이벤트 기반 트리거를 실험해 보세요—폴더를 감시하고 새 DOCX가 들어오면 자동으로 변환합니다.
 
 매크로나 암호화된 DOCX 파일 처리와 같은 엣지 케이스에 대한 질문이 있나요? 아래에 댓글을 남겨 주세요, 기꺼이 더 자세히 설명하겠습니다. 코딩을 즐기시고, 몇 줄의 JavaScript만으로 Word 문서를 세련된 PDF로 변환하는 즐거움을 누리세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

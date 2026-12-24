@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bevorzugte Breiteneinstellungen
 
 ## Einführung
@@ -137,14 +131,3 @@ Ja, Sie können den Zellen unabhängig von ihren Breiteneinstellungen verschiede
 
 ### Was passiert, wenn die Gesamtbreite der Tabelle kleiner ist als die Summe aller Zellenbreiten?
 Die Tabelle passt die Breite der Zellen automatisch an den verfügbaren Platz an, was dazu führen kann, dass einige Zellen kleiner werden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

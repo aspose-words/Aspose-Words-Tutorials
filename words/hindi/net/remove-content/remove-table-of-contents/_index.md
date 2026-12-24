@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में विषय-सूची हटाएँ
 
 ## परिचय
@@ -110,14 +104,3 @@ Aspose.Words for .NET दस्तावेज़ हेरफेर के ल�
 ### मैं Aspose.Words पर अधिक जानकारी कहां पा सकता हूं?
 
 अधिक विस्तृत दस्तावेज़ीकरण के लिए, यहां जाएं [.NET API के लिए Aspose.Words दस्तावेज़](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ domyślną czcionkę podczas renderowania
 
 ## Wstęp
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 Wykonując te kroki, możesz zapewnić, że Twoje dokumenty Word będą renderowane z określoną domyślną czcionką, zachowując spójność na różnych platformach. Może to być szczególnie przydatne w przypadku dokumentów udostępnianych szeroko lub wyświetlanych w systemach o różnej dostępności czcionek.
 
-
 ## Najczęściej zadawane pytania
 
 ### Dlaczego warto określić domyślną czcionkę w Aspose.Words?
@@ -101,14 +94,3 @@ Tak, Aspose.Words dla .NET obsługuje szeroką gamę formatów dokumentów Word,
 
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 Możesz uzyskać wsparcie od społeczności i deweloperów Aspose na stronie [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

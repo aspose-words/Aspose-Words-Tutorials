@@ -22,10 +22,6 @@ title: حفظ ملف docx كـ markdown – دليل C# الكامل
 url: /ar/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ markdown – دليل C# الكامل
 
 هل احتجت يوماً إلى **save docx as markdown** لكن لم تكن متأكدًا أي مكتبة يمكنها إنجاز المهمة دون فقدان المعادلات المتقدمة؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عند نقل الوثائق من Word إلى مولد مواقع ثابتة، ليكتشفوا أن صيغ الرياضيات تختفي أو تتحول إلى رموز غير مفهومة.  
@@ -232,8 +228,3 @@ class Program
 تحويل سعيد، ولا تتردد في ترك تعليق إذا واجهت أي صعوبات! 🚀
 
 ![مثال حفظ docx كـ markdown](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie dostosowywania obramowań w dokumentach Java za pomocą Aspose.Words
 
 ## Wstęp
@@ -170,13 +163,3 @@ W przypadku zastosowań komercyjnych konieczne jest nabycie pełnej licencji, ab
 - [Forum wsparcia](https://forum.aspose.com/c/words/10)
 
 Miłego kodowania i ciesz się tworzeniem dokumentów z pięknymi obramowaniami dzięki Aspose.Words dla Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

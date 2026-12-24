@@ -57,10 +57,6 @@ title: Cara membuat diagram lingkaran di dokumen Word dengan Aspose.Words
 url: /id/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat diagram pai dalam dokumen Word dengan Aspose.Words
 
 Jika Anda perlu **membuat diagram pai** secara programatis, Aspose.Words mempermudahnya. Pada tutorial ini Anda akan melihat cara **menyisipkan diagram ke dalam Word**, mengonfigurasi seri, **menambahkan label data ke diagram pai**, dan akhirnya **menampilkan persentase pada diagram pai** sehingga visual menampilkan nilai yang tepat. Pada akhir tutorial Anda akan memiliki contoh lengkap yang dapat dijalankan dan dapat langsung dimasukkan ke proyek .NET mana pun.
@@ -282,17 +278,10 @@ Selanjutnya, jelajahi topik terkait seperti **cara menampilkan persentase di leg
 
 Selamat membuat diagram!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

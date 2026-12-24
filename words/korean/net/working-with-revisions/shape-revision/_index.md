@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모양 수정
 
 ## 소개
@@ -135,14 +129,3 @@ Aspose.Words for .NET의 무료 평가판을 받아보세요. [여기](https://r
 
 ### C# 외의 다른 .NET 언어와 함께 Aspose.Words for .NET을 사용할 수 있나요?
 물론입니다! Aspose.Words for .NET은 VB.NET과 F#을 포함한 모든 .NET 언어에서 사용할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

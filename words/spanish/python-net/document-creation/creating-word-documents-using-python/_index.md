@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guía completa: creación de documentos de Word con Python
 
 ## Introducción
@@ -172,14 +166,3 @@ Sí, Aspose.Words para Python admite la función de combinación de corresponden
 ### 8. ¿Aspose.Words para Python es adecuado para generar documentos complejos con múltiples secciones y encabezados?
 
 Sí, Aspose.Words para Python está diseñado para gestionar documentos complejos con múltiples secciones, encabezados, pies de página y configuraciones de página. Puedes crear y modificar la estructura del documento programáticamente según sea necesario.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

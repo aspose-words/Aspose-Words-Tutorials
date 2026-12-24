@@ -66,10 +66,6 @@ url: /vi/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo dấu trang trong PDF với Aspose.Words cho Java
 
 ## Giới thiệu
@@ -260,11 +256,3 @@ A: Có, bạn có thể sử dụng Aspose.PDF cho Java để chỉnh sửa, th�
 - [Thêm Dấu trang Word với Aspose.Words cho Java – Chèn, Cập nhật, Xóa](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Lưu Word dưới dạng PDF với Aspose Words – Hướng dẫn từng bước cho Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Chuyển đổi Word sang PDF với Aspose.Words cho Java](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

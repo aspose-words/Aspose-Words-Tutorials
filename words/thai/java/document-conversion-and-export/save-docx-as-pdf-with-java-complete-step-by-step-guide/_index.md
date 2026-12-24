@@ -21,10 +21,6 @@ title: บันทึก docx เป็น pdf ด้วย Java – คู่�
 url: /th/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น pdf ด้วย Java – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **บันทึก docx เป็น pdf** แต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่เจออุปสรรคนี้เมื่อลองอัตโนมัติขั้นตอน Word‑to‑PDF ครั้งแรก  
@@ -188,8 +184,3 @@ public class DocxToPdfConverter {
 ![ภาพตัวอย่างผลลัพธ์การบันทึก docx เป็น pdf](https://example.com/images/save-docx-as-pdf.png "บันทึก docx เป็น pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

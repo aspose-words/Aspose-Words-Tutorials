@@ -48,10 +48,6 @@ title: تجميع الأشكال في Word – دليل برمجي كامل
 url: /ar/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجميع الأشكال في Word – دليل برمجة كامل
 
 إذا كنت بحاجة إلى **تجميع الأشكال في Word**، فإن هذا الدرس يشرح لك العملية بالكامل باستخدام Java و Aspose.Words. ستتعلم كيفية **إنشاء مستند Word فارغ**، **إنشاء شكل مستطيل**، **تحديد أبعاد الشكل**، وأخيرًا **تجميع عدة أشكال** بحيث تتصرف ككائن واحد.
@@ -228,8 +224,3 @@ public class GroupShapesDemo {
 - [استخدام أشكال المستند في Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [إنشاء مستند Word باستخدام Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

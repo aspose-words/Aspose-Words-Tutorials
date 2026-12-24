@@ -22,10 +22,6 @@ title: WordからアクセシブルPDFを作成する – ステップバイス�
 url: /ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word からアクセシブルな PDF を作成 – ステップバイステップガイド
 
 Word ドキュメントから直接 **アクセシブルな PDF** を作成する必要があったことはありませんか？しかし、どこから始めればよいか分からないことも多いでしょう。あなた一人ではありません—アクセシビリティ規制がプロジェクトのチェックリストに現れると、多くの開発者が同じ壁にぶつかります。良いニュースは、C# と Aspose.Words の数行のコードで *.docx* を PDF/UA‑1 標準に準拠した PDF に変換でき、さらに **PDF をアクセシブルにする方法** をスクリーンリーダーユーザー向けに学べます。
@@ -228,8 +224,3 @@ A: Change `Compliance = PdfCompliance.PdfUAX2` and run the same Acrobat full‑c
 次のチャレンジに挑戦しますか？アーカイブ目的で PDF/A‑2b 準拠を追加したり、タグを保持したまま PDF にパスワード保護を施す実験をしてみてください。同じパターンで、適切な `PdfSaveOptions` プロパティを差し替えるだけです。
 
 このガイドが役立ったら、スターを付けたり、チームと共有したり、独自のヒントをコメントで残してください。コーディングを楽しみながら、Web をもっとアクセシブルに—PDF を一つずつ作っていきましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

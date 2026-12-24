@@ -9,12 +9,6 @@ url: /vi/java/document-merging/using-document-merging/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết Hợp Nhiều Tệp DOCX Sử Dụng Aspose.Words cho Java
 
 Kết hợp nhiều tệp DOCX là một nhu cầu thường gặp khi bạn cần tổng hợp báo cáo, hợp đồng, hoặc các thư được tạo hàng loạt thành một tài liệu duy nhất, hoàn chỉnh. Trong hướng dẫn này, bạn sẽ học **cách kết hợp nhiều tệp DOCX** một cách nhanh chóng và đáng tin cậy với Aspose.Words cho Java, đồng thời giữ nguyên định dạng và xử lý các thách thức phổ biến như xung đột kiểu dáng và chèn ngắt trang.
@@ -217,11 +211,3 @@ Aspose.Words cho Java cung cấp cho các nhà phát triển Java khả năng **
 **Cập nhật lần cuối:** 2026-02-11  
 **Đã kiểm tra với:** Aspose.Words 24.12 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

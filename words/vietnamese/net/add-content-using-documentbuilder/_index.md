@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Nội dung Sử dụng DocumentBuilder
-
 
 Thêm nội dung bằng DocumentBuilder là một nguồn tài nguyên toàn diện hướng dẫn bạn quy trình thêm nội dung vào tài liệu Word của mình bằng lớp DocumentBuilder từ thư viện Aspose.Words dành cho .NET. Các hướng dẫn từng bước cung cấp cho bạn hướng dẫn từng bước, ví dụ mã toàn diện và giải thích từng bước về cách tạo đoạn văn, chèn văn bản, định dạng văn bản, thêm hình ảnh, bảng, v.v. Hơn nữa. Nguồn tài nguyên này rất cần thiết cho các nhà phát triển muốn tự động tạo tài liệu Word bằng Aspose.Words dành cho .NET và dễ dàng thêm nội dung tùy chỉnh để đáp ứng nhu cầu cụ thể của họ.
 
  ## Hướng dẫn
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Chèn hình dạng đường kẻ ngang trong tài liệu Word bằng Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Chèn HTML căn chỉnh vào tài liệu Word bằng Aspose.Words for .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | Tiêu đề | Mô tả |
 | --- | --- |
@@ -52,14 +39,3 @@ Thêm nội dung bằng DocumentBuilder là một nguồn tài nguyên toàn di�
 | [Di chuyển đến ô bảng trong tài liệu Word](./move-to-table-cell/) | Tìm hiểu cách di chuyển đến ô bảng trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước toàn diện này. Hoàn hảo cho các nhà phát triển. |
 | [Di chuyển đến dấu trang cuối trong tài liệu Word](./move-to-bookmark-end/) | Tìm hiểu cách di chuyển đến cuối dấu trang trong tài liệu Word bằng Aspose.Words cho .NET. Làm theo hướng dẫn chi tiết, từng bước của chúng tôi để thao tác tài liệu chính xác. |
 | [Di chuyển đến trường hợp nhập trong tài liệu Word](./move-to-merge-field/) Tìm hiểu cách di chuyển đến trường hợp nhập trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước toàn diện của chúng tôi. Hoàn hảo cho các nhà phát triển .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

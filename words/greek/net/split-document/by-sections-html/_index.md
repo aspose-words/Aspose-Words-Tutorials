@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαίρεση εγγράφου Word ανά ενότητες HTML
 
 ## Εισαγωγή
@@ -107,14 +101,3 @@ doc.Save(dataDir + "SplitDocument.BySectionsHtml.html", options);
 ### Σε ποιες άλλες μορφές μπορώ να μετατρέψω έγγραφα του Word;
 
 Το Aspose.Words για .NET υποστηρίζει διάφορες μορφές, όπως PDF, DOCX, TXT και πολλές άλλες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

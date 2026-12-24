@@ -51,10 +51,6 @@ title: Récupérer un document Word corrompu avec Aspose.Words – guide Python 
 url: /fr/python/document-options-and-settings/recover-corrupted-word-document-with-aspose-words-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupérer un document Word corrompu avec Aspose.Words – guide Python étape par étape
 
 Si vous devez **récupérer un document Word corrompu** rapidement, ce tutoriel vous montre exactement comment le faire avec Aspose.Words for Python. En configurant les bonnes options de chargement et en sélectionnant un mode de récupération approprié, vous pouvez ouvrir un fichier .docx endommagé et continuer à le traiter.
@@ -203,8 +199,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

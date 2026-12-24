@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-dokumentum felosztása oldaltartomány szerint
 
 ## Bevezetés
@@ -98,15 +92,3 @@ Igen, de minden oldalhoz vagy tartományhoz több kinyerési műveletet kell vé
 ### Az Aspose.Words for .NET támogat más formátumokat is a DOCX-en kívül?
 
 Abszolút! Az Aspose.Words for .NET számos formátumot támogat, beleértve a DOC-ot, PDF-et, HTML-t és egyebeket.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

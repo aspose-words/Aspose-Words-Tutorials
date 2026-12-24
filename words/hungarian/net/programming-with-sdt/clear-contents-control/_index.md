@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiszta tartalomvezérlés
 
 ## Bevezetés
@@ -117,15 +111,3 @@ A strukturált dokumentumcímkék (SDT-k) olyan tartalomvezérlők a Word-dokume
 ### Hol találom az Aspose.Words dokumentációját?
 
 A dokumentáció elérhető [itt](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

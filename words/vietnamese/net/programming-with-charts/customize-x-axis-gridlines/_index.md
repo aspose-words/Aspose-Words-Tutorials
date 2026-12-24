@@ -63,23 +63,11 @@ og_description: Bật và tùy chỉnh màu cho các đường lưới trục X 
 og_image_alt: Hướng dẫn hiển thị tài liệu Word có biểu đồ cột, trong đó các đường lưới chính của trục X chính được làm nổi bật bằng màu tùy chỉnh bằng Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh các đường lưới trục X trong biểu đồ cột bằng Aspose.Words
 Trong hướng dẫn này, bạn sẽ học cách tạo tài liệu Word, chèn biểu đồ cột, thay thế dữ liệu mặc định của nó, và sau đó bật các đường lưới chính trên trục X chính. Bạn cũng sẽ thấy cách thay đổi màu đường của các đường lưới để phù hợp với thiết kế của mình. Hãy làm theo mã từng bước để kiểm soát chính xác việc hiển thị và tạo kiểu cho các đường lưới trục X.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: Sử dụng `horizontalAxis.Format.Stroke.Weight` và gán một giá trị k
 
 **Q: Tôi có thể thay đổi mẫu gạch ngang của các đường lưới chính trục X không?**  
 A: Có, đặt `horizontalAxis.Format.Stroke.DashStyle` thành một giá trị enum `DashStyle` như `DashStyle.Dash` hoặc `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

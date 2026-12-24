@@ -53,10 +53,6 @@ title: Δημιουργία προτύπου συγχώνευσης αλληλο
 url: /el/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προτύπου Συγχώνευσης Αλληλογραφίας & Μετατροπή DOCX σε PDF με C#
 
 Σας έχει τύχει ποτέ να αναρωτιέστε πώς να **create mail merge template** χωρίς να ξοδεύετε ώρες παίζοντας με μακροεντολές του Word; Δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε από τη δημιουργία ενός επαναχρησιμοποιήσιμου προτύπου mail‑merge, τη μετατροπή ενός αρχείου DOCX σε PDF, και ακόμη την επεξεργασία ολόκληρου φακέλου εγγράφων με μία εντολή — όλα με τη βιβλιοθήκη LowCode σε C#.
@@ -226,14 +222,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 Συνδυάζοντας όλα τα παραπάνω, εδώ είναι ένα ελάχιστο `Program.cs` που δείχνει ολόκληρη τη ροή από τη δημιουργία προτύπου μέχρι τη μαζική παραγωγή PDF:
 
-
-
-
 ## Related Tutorials
 
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

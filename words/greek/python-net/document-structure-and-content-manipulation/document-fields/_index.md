@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός πεδίων και δεδομένων σε έγγραφα του Word
-
 
 Ο χειρισμός πεδίων και δεδομένων σε έγγραφα Word μπορεί να βελτιώσει σημαντικά την αυτοματοποίηση εγγράφων και την αναπαράσταση δεδομένων. Σε αυτόν τον οδηγό, θα εξερευνήσουμε πώς να εργαζόμαστε με πεδία και δεδομένα χρησιμοποιώντας το Aspose.Words για Python API. Από την εισαγωγή δυναμικού περιεχομένου έως την εξαγωγή δεδομένων, θα καλύψουμε τα βασικά βήματα μαζί με παραδείγματα κώδικα.
 
@@ -135,14 +128,3 @@ doc.update_fields()
 ## Πρόσβαση σε περισσότερους πόρους
 
 Για πιο λεπτομερείς πληροφορίες και παραδείγματα κώδικα, επισκεφθείτε τη διεύθυνση [Aspose.Words για αναφορά API Python](https://reference.aspose.com/words/python-net/)Για να κατεβάσετε την τελευταία έκδοση της βιβλιοθήκης, επισκεφθείτε την ιστοσελίδα [Σελίδα λήψης Aspose.Words για Python](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

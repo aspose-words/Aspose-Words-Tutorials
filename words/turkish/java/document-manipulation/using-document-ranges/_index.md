@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Belge Aralıklarını Kullanma
-
 
 ## Java için Aspose.Words'de Belge Aralıklarını Kullanmaya Giriş
 
@@ -82,14 +75,3 @@ Kesinlikle! Belge aralıkları, bir belgenin belirli bölümlerinden metin çık
 ### Aspose.Words for Java kütüphanesini nerede bulabilirim?
 
 Aspose.Words for Java kütüphanesini Aspose web sitesinden indirebilirsiniz [Burada](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

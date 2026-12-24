@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档分割和提取技术
-
 
 在文档操作和提取领域，Aspose.Words for Java 是一款功能强大的工具。本指南将带您了解使用 Aspose.Words for Java 拆分和提取文档的基本步骤。无论您是经验丰富的开发人员，还是刚刚开始使用这个库，这份包含源代码示例的分步指南都将帮助您掌握文档操作的艺术。
 
@@ -138,14 +131,3 @@ Aspose.Words for Java 提供强大的文档拆分和内容提取功能。通过�
 ### 在哪里可以获得更多 Aspose.Words for Java 教程和资源？
 
 如需更多教程和资源，请访问 Aspose 文档： [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

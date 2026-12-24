@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการตารางและเค้าโครงในเอกสาร
-
 
 ## การแนะนำ
 
@@ -129,14 +122,3 @@ table.getRows().get(0).getCells().get(0).getParagraphs().get(0).getRuns().get(0)
 ## บทสรุป
 
 ในคู่มือฉบับสมบูรณ์นี้ เราได้อธิบายรายละเอียดต่างๆ ของการจัดการตารางและเค้าโครงในเอกสารโดยใช้ Aspose.Words สำหรับ Java ตั้งแต่การสร้างตารางขั้นพื้นฐานไปจนถึงการจัดการเค้าโครงขั้นสูง ตอนนี้คุณมีความรู้และตัวอย่างโค้ดต้นฉบับเพื่อเพิ่มประสิทธิภาพในการประมวลผลเอกสารของคุณแล้ว โปรดจำไว้ว่าเค้าโครงเอกสารที่มีประสิทธิภาพเป็นสิ่งสำคัญสำหรับการสร้างเอกสารที่ดูเป็นมืออาชีพ และ Aspose.Words มอบเครื่องมือที่ช่วยให้คุณบรรลุเป้าหมายดังกล่าวได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

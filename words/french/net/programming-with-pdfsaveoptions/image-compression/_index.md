@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compression d'image dans un document PDF
 
 ## Introduction
@@ -119,7 +113,6 @@ Ici, le PDF de sortie est nommé `"WorkingWithPdfSaveOptions.PdfImageCompression
 
 Réduire la taille des documents PDF en compressant les images est essentiel pour optimiser les performances et le stockage des documents. Avec Aspose.Words pour .NET, vous disposez d'outils puissants pour contrôler efficacement la compression des images. En suivant les étapes décrites dans ce tutoriel, vous garantirez des documents PDF de haute qualité et compacts. Que vous ayez besoin d'une compression basique ou avancée, Aspose.Words offre la flexibilité nécessaire pour répondre à vos besoins.
 
-
 ## FAQ
 
 ### Qu'est-ce que la compression d'image dans les PDF ?
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

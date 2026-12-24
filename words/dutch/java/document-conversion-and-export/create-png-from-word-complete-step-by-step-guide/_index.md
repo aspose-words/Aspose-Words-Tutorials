@@ -21,10 +21,6 @@ title: PNG maken vanuit Word – Complete stapsgewijze handleiding
 url: /nl/java/document-conversion-and-export/create-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG maken vanuit Word – Complete Stapsgewijze Gids
 
 Heb je ooit **png maken vanuit word** moeten doen maar wist je niet welke API je uit je gereedschapskist moest halen? Je bent niet de enige. Of je nu een miniatuurgenerator bouwt voor een document‑managementportaal of een snelle snapshot van een contract voor een e‑mail nodig hebt, het omzetten van een DOCX naar een PNG‑afbeelding is een veelvoorkomende, soms pijnlijke taak.  
@@ -232,8 +228,3 @@ Je hebt nu een solide, end‑to‑end oplossing voor **png maken vanuit word** m
 Experimenteer met DPI, layouts en streaming om aan je specifieke behoeften te voldoen — of je nu een webservice bouwt die thumbnails on‑the‑fly levert of een desktop batch‑converter voor archiveringsdoeleinden.  
 
 Heb je vragen over het verwerken van grote
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

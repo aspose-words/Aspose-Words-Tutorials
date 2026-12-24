@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام الحقول
 
 هذا مورد شامل لتعلم كيفية التعامل مع الحقول في مستندات Word باستخدام مكتبة Aspose.Words لـ .NET. توفر الدروس التعليمية شرحًا تفصيليًا، وشفرة مصدرية مفصلة، وأمثلة عملية للتعامل مع الحقول وإدارتها بفعالية، مثل رموز الحقول، والتحديثات، وعرض النتائج، وشروط IF، ودمج المراسلات، وغيرها الكثير. يُعد هذا المورد ضروريًا للمطورين الراغبين في أتمتة إنشاء مستندات Word ومعالجتها باستخدام Aspose.Words لـ .NET.
@@ -45,13 +39,3 @@
 | [تحويل الحقول في المستند](./convert-fields-in-document/) تعرّف على كيفية تحويل الحقول في مستندات Word باستخدام Aspose.Words لـ .NET من خلال هذا الدليل. اتبع برنامجنا التعليمي لإدارة الحقول وتحويلها بكفاءة في مستنداتك.
 | [تحويل الحقول في النص](./convert-fields-in-body/) |تعرف على كيفية استخدام Aspose.Words for .NET لتحويل حقول الصفحة إلى نص في نص مستند Word. |
 | [تغيير الموقع](./change-locale/) تعرّف على كيفية تغيير الإعدادات المحلية في مستندات Word باستخدام Aspose.Words لـ .NET مع هذا الدليل. مثالي للتعامل مع العملاء والمشاريع الدولية. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

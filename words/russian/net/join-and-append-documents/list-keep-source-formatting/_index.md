@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Список Сохранить Исходное Форматирование
 
 ## Введение
@@ -94,14 +88,3 @@ Aspose.Words предоставляет эффективные API для раб
 
 ### Где я могу найти больше примеров и документации?
 Вы можете изучить больше примеров и подробную документацию по адресу [Документация Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

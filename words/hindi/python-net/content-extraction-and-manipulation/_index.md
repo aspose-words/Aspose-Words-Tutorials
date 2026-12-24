@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सामग्री निष्कर्षण और हेरफेर
 
 ## Aspose.Words ट्यूटोरियल में सामग्री निष्कर्षण और हेरफेर का परिचय
@@ -48,13 +42,3 @@ Python के लिए Aspose.Words का उपयोग करके Word �
 Python के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ों में सामग्री को कुशलतापूर्वक हटाने और परिष्कृत करने का तरीका जानें। स्रोत कोड उदाहरणों के साथ चरण-दर-चरण मार्गदर्शिका।
 ### [DOCX से छवियों को निर्यात करने के लिए कॉलबैक सेट करना कैसे करें](./how-to-set-callback-for-exporting-images-from-docx/)
 Python के लिए Aspose.Words का उपयोग करके DOCX से छवियों को निर्यात करने के लिए कॉलबैक सेट करने का तरीका जानें। चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z funkcji komentarzy w dokumentach programu Word
-
 
 Komentarze odgrywają kluczową rolę we współpracy i przeglądaniu dokumentów, umożliwiając wielu osobom dzielenie się swoimi przemyśleniami i sugestiami w dokumencie Word. Aspose.Words for Python zapewnia potężne API, które umożliwia programistom bezproblemową pracę z komentarzami w dokumentach Word. W tym artykule przyjrzymy się, jak wykorzystać funkcje komentarzy w dokumentach Word przy użyciu Aspose.Words for Python.
 
@@ -155,13 +148,3 @@ Tak, widoczność komentarzy można kontrolować za pomocą `comment.visible` w�
 ### Czy Aspose.Words dla języka Python obsługuje dodawanie komentarzy do określonych zakresów tekstu?
 
 Oczywiście, możesz dodawać komentarze do określonych fragmentów tekstu w dokumencie, korzystając z rozbudowanego interfejsu API Aspose.Words for Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

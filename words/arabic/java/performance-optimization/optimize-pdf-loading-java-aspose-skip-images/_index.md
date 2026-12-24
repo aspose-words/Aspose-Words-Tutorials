@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحسين تحميل ملفات PDF في جافا باستخدام Aspose.Words: برنامج تعليمي لتخطي الصور
 
 ## مقدمة
@@ -162,14 +155,3 @@ public void skipPdfImages(boolean isSkipPdfImages) throws Exception {
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/words/10)
 
 باستخدام Aspose.Words لجافا، يمكنك تحسين مهام معالجة ملفات PDF وتحسين أداء التطبيق. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

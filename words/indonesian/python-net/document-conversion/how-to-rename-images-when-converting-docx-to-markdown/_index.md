@@ -58,10 +58,6 @@ title: Cara Mengganti Nama Gambar Saat Mengonversi DOCX ke Markdown
 url: /id/python/document-conversion/how-to-rename-images-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengganti Nama Gambar Saat Mengonversi DOCX ke Markdown
 
 Pernah bertanya-tanya **bagaimana cara mengganti nama gambar** secara otomatis ketika Anda mengonversi file DOCX ke Markdown? Anda bukan satu-satunya. Dalam banyak alur kerja dokumentasi, nama gambar default (seperti `image1.png`) menjadi mimpi buruk untuk dilacak, terutama ketika markdown yang sama dikontrol versi di antara tim.  
@@ -228,15 +224,8 @@ Ini menghasilkan nama file yang sama setiap kali Anda menjalankan skrip pada gam
 
 ## Skrip Lengkap yang Berfungsi – Salin, Tempel, Jalankan  
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

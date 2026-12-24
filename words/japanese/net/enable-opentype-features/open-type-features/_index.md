@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # オープンタイプの機能
 
 ## 導入
@@ -118,14 +112,3 @@ Aspose.Wordsは、.NET Framework、.NET Core、.NET Standardなど、さまざ�
 
 ### 購入前に Aspose.Words を試すにはどうすればいいですか?
 無料トライアルは以下からダウンロードできます。 [Aspose ウェブサイト](https://releases.aspose.com/) 一時ライセンスを申請する [ここ](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

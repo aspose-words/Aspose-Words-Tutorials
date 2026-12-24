@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolaborasi dan Tinjauan Dokumen
-
 
 ## Pengantar Aspose.Words untuk Java
 
@@ -91,14 +84,3 @@ Ya, Aspose.Words untuk Java merupakan pilihan yang sangat baik untuk manajemen d
 ### Di mana saya dapat menemukan informasi dan dokumentasi lebih lanjut untuk Aspose.Words untuk Java?
 
 Anda dapat menemukan dokumentasi lengkap untuk Aspose.Words untuk Java di [Di Sini](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

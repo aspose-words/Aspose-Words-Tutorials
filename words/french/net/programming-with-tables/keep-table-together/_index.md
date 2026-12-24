@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gardez la table ensemble
 
 ## Introduction
@@ -101,14 +95,3 @@ Vous pouvez commencer avec un essai gratuit à partir de [ici](https://releases.
 
 ### Puis-je appliquer une autre mise en forme au tableau tout en le gardant ensemble ?  
 Absolument ! Vous pouvez formater votre tableau selon vos besoins tout en veillant à ce qu'il reste cohérent sur une seule page.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

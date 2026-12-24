@@ -7,12 +7,7 @@ weight: 11
 url: /fr/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exploiter la puissance des signets de documents
-
 
 ## Introduction
 
@@ -158,9 +153,3 @@ Absolument ! Vous pouvez extraire du texte et d'autres contenus à partir de sig
 ### Où puis-je accéder à la documentation de l'API Aspose.Words pour Python ?
 
  Vous pouvez trouver la documentation de l'API Aspose.Words pour Python à l'adresse[ici](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

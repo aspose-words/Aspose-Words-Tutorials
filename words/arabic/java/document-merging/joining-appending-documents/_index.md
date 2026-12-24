@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ربط المستندات وإضافتها
-
 
 ## مقدمة
 
@@ -104,14 +97,3 @@ doc1.save("joined_document.docx");
 ### هل أحتاج إلى دفع ثمن ترخيص لاستخدام Aspose.Words لـ Java؟
 
 نعم، يتطلب Aspose.Words for Java ترخيصًا صالحًا للاستخدام التجاري. يمكنك الحصول على الترخيص من موقع Aspose الإلكتروني. [توثيق Aspose.Words لـ Java](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

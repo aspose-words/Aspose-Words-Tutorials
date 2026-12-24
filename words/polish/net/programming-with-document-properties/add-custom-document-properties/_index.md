@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj niestandardowe właściwości dokumentu
 
 ## Wstęp
@@ -141,15 +135,3 @@ Tak, możesz łatwo edytować lub usuwać niestandardowe właściwości, korzyst
 
 ### Czy właściwości niestandardowe można stosować do filtrowania dokumentów?
 Oczywiście! Właściwości niestandardowe są doskonałe do kategoryzowania i filtrowania dokumentów na podstawie określonych metadanych.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

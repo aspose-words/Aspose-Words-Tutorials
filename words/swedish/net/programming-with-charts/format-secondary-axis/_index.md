@@ -79,23 +79,11 @@ og_description: Lägg till en sekundär X‑axel i ett Word‑linjediagram och f
 og_image_alt: Guide som visar hur man lägger till en sekundär X‑axel i ett Word‑linjediagram och formaterar dess etiketter så att enheterna visas i tusental med Aspose.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera sekundär X‑axel och sätt displayenheter till tusental i Word‑linjediagram med Aspose.Words för .NET
 Den här handledningen guidar dig genom att skapa ett Word‑dokument som innehåller ett linjediagram, lägga till en sekundär X‑axel och konfigurera den axeln så att den visar värden i tusental. Du får även lära dig hur du applicerar ett anpassat numeriskt format på den sekundära axelns etiketter, vilket ger dig exakt kontroll över hur data presenteras. Följ stegen för att förbättra läsbarheten i diagram med flera axlar i dina Word‑rapporter.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -135,12 +123,3 @@ A: Nej – formatkoden appliceras endast på den axel du modifierar (`secondaryG
 
 **Q: Vad händer om jag glömmer att rensa demoserien med `lineChart.Series.Clear();`?**  
 A: Diagrammet kommer att innehålla den förinställda demoserien utöver de du lägger till, vilket kan leda till extra linjer och felaktiga kategorier; att rensa samlingen säkerställer att endast den avsedda datan visas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

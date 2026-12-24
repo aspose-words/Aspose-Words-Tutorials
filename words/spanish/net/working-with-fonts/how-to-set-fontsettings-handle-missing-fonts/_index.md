@@ -27,10 +27,6 @@ title: Cómo configurar FontSettings – Manejar fuentes faltantes
 url: /es/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo configurar FontSettings – Manejar fuentes faltantes
 
 ¿Alguna vez te has preguntado **cómo configurar FontSettings** al trabajar con Aspose.Words y de repente te encuentras con un documento que hace referencia a una fuente que no tienes instalada? Es un problema frecuente, especialmente al procesar archivos suministrados por el cliente en un servidor que solo tiene un conjunto mínimo de fuentes. ¿La buena noticia? Puedes detectar esas ausencias y **manejar fuentes faltantes** sin que tu aplicación se bloquee o genere PDFs feos.
@@ -204,8 +200,3 @@ Ahora tienes un patrón sólido y listo para producción para **cómo configurar
 ## ¿Qué deberías aprender a continuación?
 
 - [Cómo detectar fuentes en Aspose.Words – Manejar advertencias y configuraciones](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

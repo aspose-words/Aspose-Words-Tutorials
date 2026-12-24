@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jämföra dokumentversioner
 
 ## Introduktion
@@ -27,7 +21,6 @@ Innan vi går in i koden, låt oss se till att du har allt du behöver:
 2. Aspose.Words för Java: Ladda ner [senaste versionen här](https://releases.aspose.com/words/java/).  
 3. Integrerad utvecklingsmiljö (IDE): Använd vilken Java IDE du föredrar, till exempel IntelliJ IDEA eller Eclipse.
 4. Aspose-licens: Du kan få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för alla funktioner, eller utforska med den kostnadsfria provperioden.
-
 
 ## Importera paket
 
@@ -56,7 +49,6 @@ Först och främst måste du konfigurera ditt Java-projekt med Aspose.Words. Fö
 
 2. Öppna ditt projekt i din IDE och se till att Aspose.Words-biblioteket är korrekt lagt till i klassvägen.
 
-
 ## Steg 2: Ladda Word-dokumenten
 
 För att jämföra två Word-dokument måste du ladda dem i ditt program med hjälp av `Document` klass.
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`Den här variabeln innehåller sökvägen till mappen som innehåller dina Word-dokument.
 - `DocumentA.doc` och `DocumentB.doc`Ersätt dessa med namnen på dina faktiska filer.
-
 
 ## Steg 3: Jämför dokumenten
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`Räknar antalet revisioner (skillnader) mellan dokumenten.
 - Beroende på antalet kommer konsolen att skriva ut oavsett om dokumenten är identiska eller inte.
 
-
 ## Steg 5: Spara det jämförda dokumentet (valfritt)
 
 Om du vill spara det jämförda dokumentet med revisionerna kan du enkelt göra det.
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - De `save` Metoden skriver ändringarna till en ny fil och bevarar revisionerna.
-
 
 ## Slutsats
 
@@ -129,14 +118,3 @@ Nej, men du kan utforska det med en [gratis provperiod](https://releases.aspose.
 
 ### Vad händer med formateringsskillnader vid jämförelse?  
 Aspose.Words kan upptäcka och markera formateringsändringar som revisioner, beroende på dina inställningar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

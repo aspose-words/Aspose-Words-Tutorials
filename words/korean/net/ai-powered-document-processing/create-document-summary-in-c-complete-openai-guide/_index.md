@@ -58,10 +58,6 @@ title: C#에서 문서 요약 만들기 – 완전한 OpenAI 가이드
 url: /ko/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 문서 요약 만들기 – 완전한 OpenAI 가이드
 
 거대한 Word 파일에서 **문서 요약 만들기**를 밤새 해커톤 없이 할 수 있는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 클라이언트를 위한 빠른 브리핑이 필요하든, 보고 파이프라인을 위한 자동 요약이 필요하든, `.docx`를 간결한 텍스트 조각으로 변환하는 것은 흔한 어려움입니다.
@@ -304,8 +300,3 @@ class Program
 - [문서를 TXT로 저장 – DOCX를 일반 텍스트로 변환하는 완전한 C# 가이드](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [문서를 Txt로 저장 – Word 수식을 C#에서 LaTeX로 내보내기](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

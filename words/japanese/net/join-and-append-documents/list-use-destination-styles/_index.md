@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 宛先スタイルの使用リスト
 
 ## 導入
@@ -100,15 +94,3 @@ ImportFormatOptionsを使用すると、ある文書から別の文書にコン�
 
 ### Aspose.Words のサポートはどこで受けられますか?
 サポートを受けるには [Aspose.Words フォーラム](https://forum.aspose.com/c/words/8)ここでは、質問したり、コミュニティや Aspose 開発者からサポートを受けることができます。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

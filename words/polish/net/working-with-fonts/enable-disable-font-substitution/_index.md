@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Włącz Wyłącz podstawianie czcionek
 
 ## Wstęp
@@ -122,14 +116,3 @@ Tak, Aspose.Words udostępnia metody rejestrowania i śledzenia zastępowania cz
 ### Czy mogę użyć tej metody do innych formatów dokumentów niż DOCX?
 
 Zdecydowanie! Aspose.Words obsługuje różne formaty i możesz zastosować te ustawienia czcionek do dowolnego obsługiwanego formatu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cảnh báo gọi lại trong tài liệu Word
 
 ## Giới thiệu
@@ -112,14 +106,3 @@ Cảnh báo có thể bao gồm các vấn đề liên quan đến tính năng k
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho .NET ở đâu?
 Bạn có thể tham khảo [tài liệu](https://reference.aspose.com/words/net/) để biết thông tin chi tiết và ví dụ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

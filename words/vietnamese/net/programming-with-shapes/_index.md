@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ bằng hình dạng
 
 Hướng dẫn Aspose.Words for .NET về Xử lý Words với hình dạng cung cấp hướng dẫn toàn diện về cách thao tác và quản lý hình dạng trong tài liệu Word. Các hướng dẫn này giải thích từng bước cách tạo, sửa đổi và xóa hình dạng, cũng như cách tùy chỉnh chúng về màu sắc, kích thước, vị trí và các thuộc tính khác. Hướng dẫn bao gồm các ví dụ mã rõ ràng và giải thích từng bước để dễ hiểu và triển khai.
@@ -59,11 +53,3 @@ Bằng cách sử dụng Aspose.Words cho .NET và làm theo các hướng dẫn
 | [Chèn hình chữ nhật trong Word bằng C# – hướng dẫn đầy đủ](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Hướng dẫn chi tiết cách chèn hình chữ nhật vào tài liệu Word bằng C# sử dụng Aspose.Words. |
 | [Tạo tài liệu Word trống và thêm hình chữ nhật](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Hướng dẫn tạo tài liệu Word mới và chèn hình chữ nhật vào đó bằng Aspose.Words cho .NET. |
 | [Tạo tài liệu Word bằng lập trình với các hình dạng trong C#](./programmatically-create-word-document-with-shapes-in-c/) | Hướng dẫn tạo tài liệu Word và chèn các hình dạng bằng C# sử dụng Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

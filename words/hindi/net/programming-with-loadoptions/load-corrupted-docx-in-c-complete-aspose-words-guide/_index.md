@@ -24,10 +24,6 @@ title: C# में भ्रष्ट DOCX लोड करें – Aspose.Wo
 url: /hi/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Corrupted DOCX – Complete Aspose.Words Guide
 
 क्या आपने कभी **corrupted docx** लोड करने की कोशिश की है और आपका ऐप तुरंत क्रैश हो गया? यह निराशाजनक होता है—विशेषकर जब फ़ाइल का बाकी हिस्सा बिल्कुल ठीक हो। अच्छी खबर? Aspose.Words आपको क्षतिग्रस्त हिस्सों को संभालने के लिए सूक्ष्म नियंत्रण देता है, ताकि आप फिर भी उपयोगी डेटा निकाल सकें।
@@ -297,11 +293,4 @@ class LoadCorruptedDocxDemo
 
 कोई सवाल या जटिल फ़ाइल है जो cooperate नहीं कर रही? नीचे कमेंट करें, हम साथ में ट्रबलशूट करेंगे। Happy coding!  
 
-
-
 ![Diagram showing the load corrupted docx workflow](/images/load-corrupted-docx-workflow.png "load corrupted docx workflow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hur man arbetar med anpassade former i Word i C#
 url: /sv/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så arbetar du med anpassade former i Word i C#
 
 Om du behöver arbeta med anpassade former i ett .docx‑fil, visar den här guiden hela processen. Du kommer att lära dig hur du infogar en rektangel, grupperar flera former och döljer en Word‑form med hjälp av Aspose.Words för .NET.
@@ -271,8 +267,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man infogar form och grupperar flera former med Aspose.Words DocumentBuilder i C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Skapa rektangel och gruppera flera former i C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [Hur man grupperar former i Word med C# och Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

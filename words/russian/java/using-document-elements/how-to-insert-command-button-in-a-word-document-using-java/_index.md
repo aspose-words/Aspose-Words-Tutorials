@@ -50,10 +50,6 @@ title: Как вставить кнопку управления в докуме
 url: /ru/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставить кнопку команды в документ Word с помощью Java
 
 Если вам нужно **insert command button** в файл Word, этот учебник покажет полное решение с Aspose.Words for Java. Вы увидите, как добавить элемент управления формы, настроить его подпись и установить имя кнопки, не выходя из вашей IDE.
@@ -219,8 +215,3 @@ public class InsertCommandButtonDemo {
 - [Как создавать поля формы и добавлять содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Вставить поле формы Combo Box в документ Word](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Вставить поле формы Check Box в документ Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

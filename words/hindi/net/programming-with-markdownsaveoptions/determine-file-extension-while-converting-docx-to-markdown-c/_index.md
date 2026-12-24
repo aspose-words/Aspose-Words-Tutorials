@@ -25,10 +25,6 @@ title: DOCX को Markdown में परिवर्तित करते �
 url: /hi/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को Markdown में बदलते समय फ़ाइल एक्सटेंशन निर्धारित करना – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि जब आप DOCX को Markdown में बदलते हैं तो हर संसाधन के लिए **determine file extension** कैसे किया जाए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के प्रोजेक्ट्स में हमें **convert docx to markdown** करना पड़ता है, हर चित्र निकालना होता है, और चार्ट को स्पष्ट SVG फ़ाइलों के रूप में रखना होता है—बिना किसी रहस्यमय “resource_3.bin” के।
@@ -249,8 +245,3 @@ namespace DocxToMarkdownDemo
 एज केसों के बारे में प्रश्न हैं या अपने स्वयं के ट्यूनिंग साझा करना चाहते हैं? नीचे टिप्पणी छोड़ें, और हैप्पी कोडिंग!  
 
 ![determine file extension diagram](determine_file_extension.png){: .align-center alt="फ़ाइल एक्सटेंशन निर्धारित करने का उदाहरण"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

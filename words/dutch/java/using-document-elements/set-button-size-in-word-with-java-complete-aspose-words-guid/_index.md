@@ -56,10 +56,6 @@ title: Knopgrootte instellen in Word met Java – Complete Aspose.Words‑gids
 url: /nl/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel knopgrootte in Word met Java – Complete Aspose.Words-gids
 
 Heb je je ooit afgevraagd hoe je **knopgrootte instelt** in een Word‑bestand zonder de UI te openen? Je bent niet de enige. Wanneer je een formulier‑gevuld document on‑the‑fly moet genereren — bijvoorbeeld een onboarding‑pakket met een “Submit”-knop — bespaar je uren handmatig werk door dit programmatisch te doen.
@@ -233,8 +229,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe LoadOptions in te stellen in Aspose.Words voor Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Hoe voetteksten uit Word‑documenten te verwijderen met Aspose.Words voor Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java: Uitgebreide gids voor Word‑documentverwerking](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

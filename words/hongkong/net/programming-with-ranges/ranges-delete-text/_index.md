@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中按範圍刪除文本
 
 ## 介紹
@@ -110,14 +104,3 @@ Aspose.Words for .NET 是一個用來處理 Word 文件的類別庫。它允許�
 ### 我可以一次刪除多個部分的文字嗎？
 
 是的，您可以循環遍歷多個部分並使用 `Range.Delete` 方法從每個部分刪除文字。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

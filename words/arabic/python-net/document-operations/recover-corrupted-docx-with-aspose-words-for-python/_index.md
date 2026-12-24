@@ -37,10 +37,6 @@ title: استعادة ملف docx التالف باستخدام Aspose.Words
 url: /ar/python/document-operations/recover-corrupted-docx-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة ملف docx التالف باستخدام Aspose.Words للبايثون
 
 إذا كنت بحاجة إلى **استعادة ملفات docx التالفة**، يوضح لك هذا الدليل طريقة موثوقة للقيام بذلك في بايثون. من خلال تكوين Aspose.Words for Python يمكنك *فتح ملف word التالف* بأمان، تمكين وضع الاستعادة، و**إصلاح مستند word تلقائيًا** دون تدخل يدوي.
@@ -216,8 +212,6 @@ if __name__ == "__main__":
 
 **الناتج المتوقع** (عند نجاح الاستعادة):
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -225,8 +219,3 @@ if __name__ == "__main__":
 - [استعادة DOCX التالف – دليل كامل باستخدام Aspose.Words للبايثون](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
 - [استعادة DOCX التالف – دليل كامل لتمكين وضع الاستعادة والحصول على الصفحة](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [استعادة DOCX التالف وتحويله إلى PDF باستخدام Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

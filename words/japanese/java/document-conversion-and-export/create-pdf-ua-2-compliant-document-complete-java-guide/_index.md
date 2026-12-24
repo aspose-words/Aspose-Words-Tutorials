@@ -52,10 +52,6 @@ title: PDF/UA-2 に準拠したドキュメントの作成 – 完全な Java �
 url: /ja/java/document-conversion-and-export/create-pdf-ua-2-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/UA-2 準拠ドキュメントの作成 – 完全な Java ガイド
 
 Word ファイルから **PDF/UA-2 準拠ドキュメントを作成** したいと思ったことはありませんか？どの API 呼び出しがその重い作業を行うのか分からないこともあるでしょう。あなたは一人ではありません。PDF/UA‑2 のようなアクセシビリティ標準は、特に Java プロジェクトで文書変換を扱うときには迷路のように感じられます。
@@ -243,14 +239,8 @@ PDF を生成したら、検証ツールでチェックすることを推奨し�
 
 *すべての PDF をアクセシブルにしたいですか？コードを取得して実行し、障がいを持つユーザーにも同じコンテンツを提供しましょう。問題が発生したらコメントで教えてください—ハッピーコーディング！*
 
-
 ## 次に学ぶべきこと
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

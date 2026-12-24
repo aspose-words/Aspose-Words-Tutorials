@@ -33,10 +33,6 @@ title: 如何在 C# 中使用翻譯器自動化文件翻譯
 url: /zh-hant/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 translator 來自動化文件翻譯
 
 如果你需要 **how to use translator** 以快速、可靠的語言轉換，本指南將為你完整說明。你將會看到如何使用 Google 的生成模型將 DOCX 檔案翻譯成西班牙文，將手動的複製貼上工作流程轉變為全自動的文件翻譯管線。
@@ -195,8 +191,3 @@ Translation complete. Output saved to output.docx
 以下教學涵蓋與本指南技術密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
 - [Word 文件 - 如何移除內容](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

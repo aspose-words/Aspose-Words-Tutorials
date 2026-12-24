@@ -35,10 +35,6 @@ title: C#でのチャート用カスタムデータラベル配置
 url: /ja/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# におけるチャートのカスタム データ ラベル配置
 
 **Custom Data‑Label Placement for Charts** は、Word 文書内のチャート上で各ラベルの表示位置を正確に制御できるようにします。このチュートリアルでは、C# と Aspose.Words のチャート API を使用して、各スライスのデータ ラベルをすべて中央に配置する方法を学びます。
@@ -216,8 +212,3 @@ class Program
 - [チャート データ ラベルのカスタマイズ](/words/english/net/programming-with-charts/chart-data-label/)
 - [チャート内データ ラベルの数値書式設定](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

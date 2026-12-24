@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 VBA 매크로 읽기
 
 ## 소개
@@ -145,14 +139,3 @@ Aspose.Words for .NET은 다양한 Word 버전과 호환되므로 여러 플랫�
 
 ### Aspose.Words for .NET은 어디에서 구매할 수 있나요?  
 Aspose.Words for .NET을 다음에서 구매할 수 있습니다. [공식 구매 페이지](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

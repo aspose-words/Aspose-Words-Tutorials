@@ -52,10 +52,6 @@ title: C# の DocumentBuilder を使用してシェイプを挿入し、複数�
 url: /ja/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocumentBuilder を使用してシェイプを挿入し、複数のシェイプをグループ化する方法（C#）
 
 Aspose.Words を使用して Word 文書に **シェイプを挿入する方法** を知りたい場合、このガイドでは正確な手順を示します。また、**複数のシェイプをグループ化**して単一のオブジェクトとして動作させる方法や、**矩形シェイプを挿入**する方法も学べます。
@@ -212,8 +208,3 @@ doc.Save("GroupedShapesDemo.docx");
 - [Aspose.Words for .NET を使用した Word 文書へのシェイプ挿入](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words を使用して Word 文書のグループシェイプ内に楕円と矩形シェイプを作成・挿入する方法](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Aspose.Words を使用した Word 文書でのシェイプのグループ化方法](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,23 +69,11 @@ og_description: Lär dig att ange en anpassad diagramtitel och kontrollera legen
 og_image_alt: Guide som visar kod som uppdaterar en diagramtitel och växlar legenden i ett Word‑dokument med Aspose.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera diagramtitel och växla legendens synlighet i Word med Aspose.Words för .NET
 Denna handledning visar hur man programatiskt modifierar ett diagram i ett Word‑dokument med Aspose.Words för .NET. Du kommer att lära dig att infoga ett stapeldiagram, ersätta dess titel med text som användaren har angett, samt kontrollera legendens synlighet och överlagring baserat på användarens preferenser. Dessa steg låter dig anpassa diagrampresentationen dynamiskt utan manuell redigering.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: Ja—`InsertChart` returnerar en `Shape` som bör innehålla ett diagram, men
 
 **Q: Kan jag placera legenden någon annanstans än på högra sidan?**  
 A: Absolut; tilldela ett valfritt värde från `LegendPosition`‑enumet (t.ex. `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) till `chartLegend.Position` för att omplacera legenden efter behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

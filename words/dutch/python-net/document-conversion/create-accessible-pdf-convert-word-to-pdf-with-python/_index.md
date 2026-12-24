@@ -50,10 +50,6 @@ title: Maak Toegankelijke PDF – Converteer Word naar PDF met Python
 url: /nl/python/document-conversion/create-accessible-pdf-convert-word-to-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegankelijke PDF maken – Word naar PDF converteren met Python
 
 Heb je je ooit afgevraagd hoe je **toegankelijke PDF**‑bestanden rechtstreeks uit een Word‑document kunt maken zonder te worstelen met obscure instellingen? Je bent niet de enige. Of je nu moet voldoen aan de PDF/UA‑2‑normen voor een overheidscontract of gewoon wilt dat elke gebruiker je rapporten zonder problemen kan lezen, het proces kan verrassend eenvoudig zijn.
@@ -236,8 +232,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

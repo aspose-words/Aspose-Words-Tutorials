@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में छवि संपीड़न
 
 ## परिचय
@@ -119,7 +113,6 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", save
 
 छवियों को संपीड़ित करके PDF दस्तावेज़ों के आकार को कम करना दस्तावेज़ प्रदर्शन और भंडारण को अनुकूलित करने में एक महत्वपूर्ण कदम है। .NET के लिए Aspose.Words के साथ, आपके पास छवि संपीड़न को प्रभावी ढंग से नियंत्रित करने के लिए शक्तिशाली उपकरण हैं। इस ट्यूटोरियल में बताए गए चरणों का पालन करके, आप यह सुनिश्चित कर सकते हैं कि आपके PDF दस्तावेज़ उच्च-गुणवत्ता वाले और कॉम्पैक्ट दोनों हैं। चाहे आपको बुनियादी या उन्नत संपीड़न की आवश्यकता हो, Aspose.Words आपकी आवश्यकताओं को पूरा करने के लिए लचीलापन प्रदान करता है।
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### पीडीएफ में छवि संपीड़न क्या है?
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

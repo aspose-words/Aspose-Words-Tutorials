@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنظيف الأنماط والقوائم غير المستخدمة
 
 ## مقدمة
@@ -108,15 +102,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح لك بإنشاء وتع
 
 ### أين يمكنني العثور على مزيد من المعلومات والدعم؟
 يمكنك العثور على وثائق مفصلة [هنا](https://reference.aspose.com/words/net/) والحصول على الدعم من [منتدى Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

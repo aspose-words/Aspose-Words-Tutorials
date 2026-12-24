@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で Word にスタイル付き表を作成する
 
 この例では、Aspose.Words for .NETを使用して、スタイル設定された表を含むWord文書を作成する方法を説明します。 `DocumentBuilder` 文書構造を管理し、ヘッダーとデータ行を使用して表をフォーマットして読みやすさを向上させます。作成された文書は、表に適用できる適切なスタイルとフォーマット手法を示しており、コンテンツをより明確で見栄えの良いものにします。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 1. Aspose.Wordsをダウンロードするには、 [Aspose.Words の .NET 版](https://www.nuget.org/packages/Aspose.Words/) NuGet のページにアクセスして最新バージョンをダウンロードしてください。
 
@@ -39,16 +27,6 @@
    using Aspose.Words.Tables;
    ```
 
-
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

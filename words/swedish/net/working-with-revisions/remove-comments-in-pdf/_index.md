@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort kommentarer i PDF-filen
 
 ## Introduktion
@@ -45,7 +39,6 @@ Dessa namnrymder ger oss tillgång till de dokumenthanterings- och layoutalterna
 
 Låt oss börja med att ladda dokumentet som innehåller kommentarerna. Detta dokument bör lagras i en katalog som du har åtkomst till.
 
-
 ```csharp
 // Sökvägen till dokumentkatalogen.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ Den här kodraden anger att Aspose.Words ska dölja kommentarer när dokumentet 
 ## Steg 3: Spara dokumentet som PDF
 
 Slutligen sparar vi det modifierade dokumentet som en PDF. Detta steg säkerställer att våra kommentarer tas bort i utdatafilen.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ Du kan besöka [supportforum](https://forum.aspose.com/c/words/8) för hjälp me
 
 ### Hur kan jag köpa en licens för Aspose.Words?
 Du kan köpa en licens från [här](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

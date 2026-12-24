@@ -21,10 +21,6 @@ title: Vytvořte varovný callback pro načítání Word dokumentů – kompletn
 url: /cs/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření varovného callbacku – Načtení Word dokumentu a detekce chybějících fontů
 
 Už jste někdy potřebovali **vytvořit varovný callback** při načítání Word dokumentu a přemýšleli, proč některé fonty prostě zmizí? Nejste v tom sami. V mnoha podnikových aplikacích způsobují chybějící fonty katastrofy v rozvržení a bez správného callbacku si problém možná vůbec neuvědomíte.  
@@ -260,8 +256,3 @@ Máte otázky k určitému okrajovému případu — například jak zacház
 ---
 
 ![Diagram vytvoření varovného callbacku](https://example.com/images/create-warning-callback.png "Diagram vytvoření varovného callbacku")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

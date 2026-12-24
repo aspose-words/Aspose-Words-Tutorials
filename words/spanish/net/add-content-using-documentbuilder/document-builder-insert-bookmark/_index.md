@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar marcador en un documento de Word
 
 ## Introducción
@@ -121,14 +115,3 @@ Puedes utilizar el `Document.Range.Bookmarks` colección para navegar o manipula
 
 ### ¿Aspose.Words para .NET es de uso gratuito?
 Aspose.Words para .NET es un producto comercial, pero puedes descargar una versión de prueba gratuita desde [aquí](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

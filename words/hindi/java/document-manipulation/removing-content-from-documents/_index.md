@@ -9,12 +9,6 @@ url: /hi/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java का इस्तेमाल करके Word डॉक्यूमेंट्स से फुटर कैसे हटाएँ
 
 ## Aspose.Words for Java का इंट्रोडक्शन
@@ -142,11 +136,3 @@ A: फुटर हटाने से पेज नंबर नहीं ब�
 **अंतिम अद्यतन:** 2026-01-06  
 **परीक्षित संस्करण:** Aspose.Words for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

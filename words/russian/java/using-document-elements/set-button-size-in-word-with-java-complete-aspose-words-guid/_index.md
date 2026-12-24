@@ -57,10 +57,6 @@ title: Установка размера кнопки в Word с помощью 
 url: /ru/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить размер кнопки в Word с помощью Java – Полное руководство Aspose.Words
 
 Задумывались ли вы когда‑нибудь, как **установить размер кнопки** внутри файла Word без открытия пользовательского интерфейса? Вы не одиноки. Когда нужно быстро сгенерировать документ с заполненной формой — например, пакет приветствия с кнопкой «Submit» — выполнение этого программно экономит часы ручной работы.
@@ -235,8 +231,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Как установить LoadOptions в Aspose.Words для Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Как удалить нижние колонтитулы из документов Word с помощью Aspose.Words для Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java&#58; Полное руководство по обработке документов Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Установить межстрочный интервал абзаца
 url: /ru/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить межстрочный интервал абзаца в документе Word с помощью Java
 
 Если вам нужно **установить межстрочный интервал абзаца** в документе Word, этот учебник покажет, как сделать это с помощью Java и Aspose.Words. Вы также узнаете, **как установить межстрочный интервал** для разделителей сносок — распространённое требование при форматировании профессиональных документов.
@@ -215,8 +211,3 @@ public static void updateSpacing(Path inputPath, Path outputPath) throws Excepti
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

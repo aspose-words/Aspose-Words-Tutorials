@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorformázás alkalmazása Word dokumentumokban az Aspose.Words segítségével
 
 Az Aspose.Words for .NET hatékony eszközöket kínál Word-dokumentumok programozott létrehozásához és módosításához. Ebben a példában bemutatjuk, hogyan alkalmazhat sorformázást egy Word-dokumentumban az Aspose.Words segítségével. Megtanulod beállítani a sormagasságokat, konfigurálni a kitöltést, és precíz formázást alkalmazni jól strukturált táblázatok létrehozásához. Ez a lépésenkénti útmutató kódrészleteket és utasításokat tartalmaz, amelyek segítenek gyorsan megvalósítani ezeket a funkciókat a .NET-alkalmazásokban.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 Az Aspose.Words for .NET használatához a projektben kövesse az alábbi lépéseket:  
 
@@ -53,12 +40,3 @@ Az Aspose.Words for .NET használatához a projektben kövesse az alábbi lépé
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

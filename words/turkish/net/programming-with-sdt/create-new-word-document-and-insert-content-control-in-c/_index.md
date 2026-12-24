@@ -51,10 +51,6 @@ title: Yeni bir Word belgesi oluştur ve C#'ta içerik denetimi ekle
 url: /tr/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Word belgesi oluşturma ve C#'ta içerik denetimi ekleme
 
 Programlı olarak **create new Word document** oluşturmanız gerekiyorsa, bu kılavuz Aspose.Words for .NET ile bunu nasıl yapacağınızı gösterir. **insert content control** eklemeyi, **placeholder text** atamayı ve sonunda **save Word document C#** kodunu öğrenerek projenize kopyalayabileceksiniz.
@@ -231,8 +227,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Yeni Word Belgesi Oluştur](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Word Belgesine Metin Girişi Form Alanı Ekle](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

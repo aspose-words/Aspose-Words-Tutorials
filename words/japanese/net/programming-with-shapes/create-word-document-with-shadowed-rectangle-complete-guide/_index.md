@@ -20,10 +20,6 @@ title: 影付き長方形でWord文書を作成する – 完全ガイド
 url: /ja/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 影付き長方形でWord文書を作成 – 完全ガイド
 
 普通のテキストページよりも少し洗練された **Word文書** を作りたくありませんか？レポートのテンプレートやチラシを作成していて、さりげない影付きの長方形があれば十分ということもあるでしょう。このチュートリアルでは、長方形シェイプの挿入、影の有効化、色・ぼかし・オフセットのカスタマイズを C# と Aspose.Words で行う手順を詳しく解説します。
@@ -160,8 +156,3 @@ A: 挿入後に `rectangle.FillColor = Color.Transparent;` と設定してくだ
 - ファイルを保存し、配布可能な状態にしました。
 
 これで、Word 自動化プロジェクトに視覚的なアクセントを加えるための確固たる基盤ができました。さらにアイデアがあればコメントで教えてください。会話を続けましょう。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

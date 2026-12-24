@@ -36,10 +36,6 @@ title: Come far esplodere una fetta di torta in Java – tutorial sul grafico As
 url: /it/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come far esplodere una fetta di torta in Java – tutorial sui grafici Aspose.Words
 
 Se hai bisogno di sapere **come far esplodere una fetta di torta** in un documento Word usando Java, questo tutorial ti copre. Ti mostreremo anche **come aggiungere linee guida alle torte** nei grafici, **java create word chart** objects, e **customize pie chart slices** per un risultato rifinito. Alla fine di questa guida avrai un esempio completo e eseguibile che potrai inserire in qualsiasi progetto Java.
@@ -243,8 +239,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Come caricare documenti Word con Aspose.Words Java: Guida completa](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: C# में खाली Word दस्तावेज़ कैसे �
 url: /hi/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ब्लैंक Word डॉक्यूमेंट कैसे बनाएं और C# में एक हिडन एलिप्स शेप जोड़ें
 
 यदि आपको **ब्लैंक Word डॉक्यूमेंट** बनाना है जिसमें एक अदृश्य ग्राफिक हो, तो यह गाइड आपको बिल्कुल वही दिखाता है। ट्यूटोरियल के अंत तक आपके पास एक .docx फ़ाइल होगी जो खाली दिखती है लेकिन वास्तव में एक एलिप्स शेप को हिडन रखती है।
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

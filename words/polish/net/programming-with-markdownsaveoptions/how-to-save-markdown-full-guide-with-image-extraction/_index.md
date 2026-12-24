@@ -22,10 +22,6 @@ title: Jak zapisać Markdown – pełny przewodnik z wyodrębnianiem obrazów
 url: /pl/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Markdown – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak zapisać markdown**, zachowując wszystkie osadzone obrazy? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy ich biblioteka zapisuje obrazy w losowym folderze lub, co gorsza, w ogóle ich nie zapisuje. Dobra wiadomość? Kilkoma wierszami C# i Aspose.Words możesz wyeksportować dokument do markdown, wyodrębnić każdy obraz i dokładnie kontrolować, gdzie każdy plik zostanie zapisany.
@@ -243,8 +239,3 @@ Wypróbuj, dostosuj logikę folderów do potrzeb projektu i pozwól, aby wynikow
 --- 
 
 ![przykład zapisywania markdown](/assets/how-to-save-markdown.png "przykład zapisywania markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Word文書からPNGグリッドを作成する – 完全ステップバ�
 url: /ja/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメントから PNG グリッドを作成 – 完全ステップバイステップ ガイド
 
 マルチページの Word ファイルから **PNG グリッドを作成** する方法を、手動でスクリーンショットを撮らずに知りたくありませんか？ あなただけではありません。多くのレポートやアーカイブプロジェクトでは、DOCX を数ページが横に並んだ単一画像に変換する必要があります—クライアントにメールで送る簡単なプレビューを想像してみてください。良いニュースは、Aspose.Words for Python がこれを簡単にしてくれることです。
@@ -243,8 +239,3 @@ Word ドキュメントから **PNG グリッドを作成** するために必�
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

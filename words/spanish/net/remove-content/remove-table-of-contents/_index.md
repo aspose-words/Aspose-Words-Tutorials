@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar la tabla de contenido en un documento de Word
 
 ## Introducción
@@ -110,14 +104,3 @@ Si bien se recomienda Visual Studio por su facilidad de desarrollo, puedes utili
 ### ¿Dónde puedo encontrar más información sobre Aspose.Words?
 
 Para obtener documentación más detallada, visite el sitio [Documentación de la API de Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

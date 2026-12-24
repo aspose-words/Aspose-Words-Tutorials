@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सारांश विकल्पों के साथ कार्य करना
 
 ## परिचय
@@ -124,14 +118,3 @@ Aspose.Words मुख्य रूप से Word दस्तावेज़�
 
 ### यदि मुझे कोई समस्या आए तो क्या करना चाहिए?
 यदि आपको कोई समस्या आ रही है या आपके कोई प्रश्न हैं, तो कृपया यहां जाएं [सहयता मंच](https://forum.aspose.com/c/words/8/) दिशा - निर्देश के लिए।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

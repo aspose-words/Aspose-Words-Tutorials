@@ -56,10 +56,6 @@ title: Word를 Markdown으로 내보내기 – 파이썬을 이용한 이미지 
 url: /ko/python/document-conversion/export-word-to-markdown-full-guide-with-image-extraction-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 내보내기 – 이미지 추출까지 포함한 파이썬 전체 가이드
 
 Word 문서에 삽입된 그림을 잃지 않고 **Word를 markdown으로 내보내는** 방법이 궁금하신가요? 여러분만 그런 것이 아닙니다—개발자들은 `.docx`를 깔끔한 markdown으로 변환하면서 모든 이미지를 그대로 유지할 수 있는 간편한 방법을 지속적으로 찾고 있습니다.  
@@ -286,14 +282,8 @@ if __name__ == "__main__":
 
 ## 다음에 배울 내용은?
 
-
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하여 추가 API 기능을 마스터하고, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다. 각각 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

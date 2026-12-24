@@ -35,10 +35,6 @@ title: Jak utworzyć pusty dokument Word z grupowanymi kształtami
 url: /pl/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć pusty dokument Word z grupowanymi kształtami
 
 Jeśli potrzebujesz **utworzyć pusty dokument Word**, który zawiera własne grafiki, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się **wstawiać kształt prostokąta**, **grupować wiele kształtów** oraz **dodawać kształty do grupy** przy użyciu Aspose.Words for .NET.
@@ -212,8 +208,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Wstawianie kształtów w dokumentach Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

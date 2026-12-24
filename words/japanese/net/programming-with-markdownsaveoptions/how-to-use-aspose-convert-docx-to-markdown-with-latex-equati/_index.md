@@ -21,12 +21,6 @@ title: Asposeの使い方 – DOCXをMarkdownに変換し、LaTeX数式を含め
 url: /ja/net/programming-with-markdownsaveoptions/how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose の使い方 – LaTeX 方程式付きで DOCX を Markdown に変換する
 
 Word ファイルをきれいな Markdown に変換する **Aspose の使い方** を考えたことはありませんか？ .docx にたくさんの数式が入っていて、唯一のエクスポートオプションが派手な PNG だけ、ということはありませんか。バージョン管理や静的サイトジェネレータに入力する必要があるときに、よくある障壁です。
@@ -228,8 +222,3 @@ class Program
 Happy coding, and may your Markdown always render beautifully!  
 
 ![Aspose を使って docx を markdown に変換する方法](/images/aspose-markdown-conversion.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

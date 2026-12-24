@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Asya Tipografi Satır Sonu Grubu
 
 ## giriiş
@@ -109,15 +103,3 @@ Visual Studio önerilmekle birlikte, C# ve .NET'i destekleyen herhangi bir geli�
 
 ### Aspose.Words for .NET hakkında daha fazla kaynağı nerede bulabilirim?
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/words/net/)ve herhangi bir sorunuz varsa, destek forumu çok yardımcı oluyor [Burada](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

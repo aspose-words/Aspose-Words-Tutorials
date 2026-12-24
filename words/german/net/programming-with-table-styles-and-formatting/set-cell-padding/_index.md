@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zellenauffüllung festlegen
 
 ## Einführung
@@ -109,14 +103,3 @@ Es gibt keine bestimmte Begrenzung, aber übermäßige Polsterung kann das Layou
 
 ### Kann ich die Zellenauffüllung mit Microsoft Word festlegen?
 Ja, Sie können die Zellenauffüllung in Microsoft Word festlegen, aber die Verwendung von Aspose.Words für .NET ermöglicht eine automatisierte und programmierbare Dokumentbearbeitung.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

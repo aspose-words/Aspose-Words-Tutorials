@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování čísla popisku dat v grafu
 
 ## Zavedení
@@ -140,15 +134,3 @@ Ano, můžete propojit popisky dat se zdrojovými buňkami, což umožňuje děd
 
 ### Kde najdu podrobnější dokumentaci k Aspose.Words pro .NET?
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

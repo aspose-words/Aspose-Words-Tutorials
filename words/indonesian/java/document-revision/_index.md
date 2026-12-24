@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revisi Dokumen
-
 
 Revisi dokumen merupakan aspek penting dari pemrosesan kata dan pemrosesan dokumen, yang memastikan bahwa dokumen menjalani tinjauan dan pembaruan menyeluruh. Aspose.Words untuk Java menawarkan tutorial komprehensif tentang revisi dokumen, yang memberdayakan pengembang untuk mengelola revisi secara efisien dan mempertahankan kontrol versi.
 
@@ -45,13 +38,3 @@ Pelajari cara mengelola perubahan dokumen dengan mudah menggunakan Aspose.Words 
 Pelajari cara mengontrol versi dokumen secara efisien menggunakan Aspose.Words untuk Java. Kelola perubahan, berkolaborasi dengan lancar, dan lacak revisi dengan mudah.
 ### [Kolaborasi dan Tinjauan Dokumen](./document-collaboration-review/)
 Buka Kolaborasi dan Tinjauan Dokumen yang Efisien dengan Aspose.Words untuk Java. Pelajari Cara Melacak Perubahan, Membagikan Dokumen, dan Menyederhanakan Alur Kerja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Dokumentzusammenfassung in C# erstellen – Vollständiger OpenAI-Leitfad
 url: /de/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentzusammenfassung in C# erstellen – Vollständiger OpenAI‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, wie man **eine Dokumentzusammenfassung** aus einer riesigen Word‑Datei erstellt, ohne ein nächtliches Hackathon‑Projekt zu starten? Sie sind nicht allein. Egal, ob Sie eine schnelle Briefing‑Zusammenfassung für einen Kunden benötigen oder ein automatisiertes Digest für eine Reporting‑Pipeline, ein `.docx` in einen prägnanten Text‑Snippet zu verwandeln, ist ein häufiges Problem.
@@ -306,8 +302,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Dokument als TXT speichern – Vollständiger C#‑Leitfaden zum Konvertieren von DOCX in Klartext](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Dokument als Txt speichern – Word‑Mathe nach LaTeX exportieren in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Neues Word‑Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج المحتوى والتلاعب به
 
 ## مقدمة لاستخراج المحتوى ومعالجته في دروس Aspose.Words
@@ -48,13 +42,3 @@
 تعلّم كيفية إزالة المحتوى وتحسينه بكفاءة في مستندات Word باستخدام Aspose.Words لـ Python. دليل خطوة بخطوة مع أمثلة على الكود المصدري.
 ### [كيفية تعيين رد نداء لتصدير الصور من DOCX](./how-to-set-callback-for-exporting-images-from-docx/)
 تعلم كيفية تعيين رد نداء لتصدير الصور من ملفات DOCX باستخدام Aspose.Words للغة بايثون.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

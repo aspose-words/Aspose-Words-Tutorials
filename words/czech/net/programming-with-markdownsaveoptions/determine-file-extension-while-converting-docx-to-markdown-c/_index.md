@@ -22,10 +22,6 @@ title: Určete příponu souboru při převodu DOCX na Markdown – kompletní p
 url: /cs/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # určování přípony souboru při převodu DOCX na Markdown – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **určit příponu souboru** pro každý zdroj, který se objeví z DOCX při jeho převodu na Markdown? Nejste v tom sami. V mnoha reálných projektech potřebujeme **převést docx na markdown**, vytáhnout každou obrázek a zachovat grafy jako ostré SVG soubory—bez toho, aby se objevil tajemný „resource_3.bin“.  
@@ -246,8 +242,3 @@ Klidně experimentujte — vyměňte `.png` za `.jpg`, pokud záleží na ve
 Máte otázky ohledně okrajových případů nebo chcete sdílet vlastní úpravy? Zanechte komentář níže a šťastné programování!  
 
 ![determine file extension diagram](determine_file_extension.png){: .align-center alt="příklad určení přípony souboru"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: C#에서 그룹 도형 DOCX를 만들고 인터랙티브 컨트롤을 추
 url: /ko/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 그룹 도형 docx 만들기 및 인터랙티브 컨트롤 추가 방법
 
 프로그래밍 방식으로 **create group shape docx** 파일을 만들어야 한다면, 이 가이드가 정확히 방법을 보여줍니다. 또한 **insert ActiveX command button** 컨트롤과 **load Markdown into a Word document** 를 언더라인 서식을 잃지 않고 삽입하는 방법도 확인할 수 있습니다. 튜토리얼을 마치면 벡터 그래픽, 인터랙티브 UI 요소, 마크다운 기반 콘텐츠를 결합한 완전한 `.docx` 파일을 얻게 됩니다.
@@ -296,8 +292,3 @@ Running the program generates `CompleteGroupShape.docx` containing:
 
 - [Aspose.Words for .NET을 사용하여 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
 - [Word에서 마크다운 만들기 – 완전한 C# 가이드](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

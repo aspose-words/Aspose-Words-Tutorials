@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obegränsade redigerbara regioner i Word-dokument
 
 ## Introduktion
@@ -140,15 +134,3 @@ Nej, skyddet på dokumentnivå tillämpar ett enda lösenord för hela dokumente
 
 ### Hur ansöker jag om en licens för Aspose.Words?
 Du kan tillämpa en licens genom att ladda den från en fil eller ström. Se dokumentationen för detaljerade steg.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

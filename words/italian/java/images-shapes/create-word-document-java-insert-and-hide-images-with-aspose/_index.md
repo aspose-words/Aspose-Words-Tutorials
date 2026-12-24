@@ -70,10 +70,6 @@ title: Crea documento Word in Java – Inserisci e nascondi immagini con Aspose.
 url: /it/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento Word Java – Inserisci e nascondi immagini con Aspose.Words
 
 Ti sei mai chiesto come **create Word document java** progetti che devono incorporare un logo ma mantenerlo invisibile al lettore? Non sei solo. Che tu stia generando contratti, report o lettere di stampa unione, la capacità di **insert image into docx** e poi **hide image in word** può essere davvero salvavita.
@@ -273,7 +269,6 @@ Sentiti libero di sperimentare, adattare lo snippet al tuo caso d'uso e lasciare
 
 ![Diagram illustrating the flow of creating a Word document, inserting an image, hiding it, and saving the file](image.png)
 
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -281,8 +276,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Guida completa alla gestione dei documenti Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Come convertire Word in PDF usando Aspose.Words per Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

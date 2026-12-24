@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Txtsaveoptions 進行文字處理
 
 Aspose.Words for .NET 教學課程將引導您了解在操作 Word 文件的過程中該程式庫的各種功能和用途。其中一個教學重點在於使用 TXT 儲存選項的文字處理，向您展示如何從 Word 文件產生文字文件，同時保持內容格式和結構。您將學習如何使用各種可用選項來自訂文件到文字檔案的轉換，例如指定列分隔符號和管理空格。
@@ -42,13 +36,3 @@ Aspose.Words for .NET 教學課程將引導您了解在操作 Word 文件的過�
 | [從 Word 匯出 LaTeX – 完整的 LaTeX 匯出指南](./how-to-export-latex-from-word-complete-guide-to-export-latex/) |本完整指南說明如何使用 Aspose.Words for .NET 將 Word 文件匯出為 LaTeX 格式，包含步驟與範例程式碼。 |
 | [將 docx 另存為 txt – 匯出 Word 方程式至 LaTeX 完整指南](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) |本指南說明如何將 Word 文件（含方程式）另存為 txt，並將方程式匯出為 LaTeX 格式。 |
 | [將 docx 儲存為 txt – 使用 Aspose.Words 匯出數學為 LaTeX](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) |說明如何將 docx 轉換為 txt，並將文件中的數學公式匯出為 LaTeX 代碼。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

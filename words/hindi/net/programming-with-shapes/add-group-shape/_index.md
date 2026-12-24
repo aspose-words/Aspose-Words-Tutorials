@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # समूह आकार जोड़ें
 
 ## परिचय
@@ -143,14 +137,3 @@ doc.Save(dataDir + "WorkingWithShapes.AddGroupShape.docx");
 
 ### क्या उपयोगकर्ता इनपुट के आधार पर आकृतियों को गतिशील रूप से समूहीकृत करना संभव है?
 हां, आप गुणों और विधियों को तदनुसार समायोजित करके उपयोगकर्ता इनपुट के आधार पर गतिशील रूप से आकृतियाँ बना और समूहीकृत कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

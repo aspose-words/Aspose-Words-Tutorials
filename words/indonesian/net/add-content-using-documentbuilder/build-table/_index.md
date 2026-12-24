@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Tabel Dalam Dokumen Word
 
 ## Perkenalan
@@ -143,14 +137,3 @@ Selain membuat tabel, Aspose.Words memungkinkan Anda bekerja dengan teks, gambar
 
 ### Di mana saya bisa mendapatkan bantuan jika saya mengalami masalah?
 Jika Anda memerlukan dukungan, lihat [Forum Aspose.Words](https://forum.aspose.com/c/words/8) tempat Anda dapat mengajukan pertanyaan dan mendapatkan bantuan dari komunitas dan pengembang Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

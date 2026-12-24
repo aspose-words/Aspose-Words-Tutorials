@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İşleme Sırasında Varsayılan Yazı Tipini Belirle
 
 ## giriiş
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 Bu adımları izleyerek, Word belgelerinizin farklı platformlarda tutarlılığı koruyarak belirtilen varsayılan bir yazı tipiyle işlenmesini sağlayabilirsiniz. Bu, özellikle yaygın olarak paylaşılan veya farklı yazı tipi kullanılabilirliğine sahip sistemlerde görüntülenen belgeler için yararlı olabilir.
 
-
 ## SSS
 
 ### Aspose.Words'de neden varsayılan bir yazı tipi belirtmeliyiz?
@@ -101,14 +94,3 @@ Evet, Aspose.Words for .NET, DOC, DOCX, RTF ve daha fazlası dahil olmak üzere 
 
 ### Sorun yaşarsam nereden destek alabilirim?
 Aspose topluluğundan ve geliştiricilerden destek alabilirsiniz. [Aspose.Words Destek Forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

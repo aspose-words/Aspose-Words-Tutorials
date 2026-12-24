@@ -61,10 +61,6 @@ title: Aspose.Words를 사용하여 docx를 txt LaTeX 수식으로 저장하는 
 url: /ko/python/document-conversion/how-to-save-docx-as-txt-latex-math-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 docx를 txt LaTeX 수식으로 저장하는 방법
 
 수식을 읽을 수 있는 상태로 **docx를 txt로 저장**해야 한다면, 이 가이드가 정확한 방법을 알려줍니다. Python용 Aspose.Words를 설정하면 LaTeX 형식으로 *수식을 내보내는 방법*도 알 수 있어, 후속 처리나 출판에 이상적입니다.
@@ -176,8 +172,3 @@ LaTeX 블록이 예시와 정확히 일치하면 변환이 성공한 것입니�
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명이 포함된 완전한 코드 예제가 제공되어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Save docx as txt – C#로 Word 수식을 LaTeX로 내보내기](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

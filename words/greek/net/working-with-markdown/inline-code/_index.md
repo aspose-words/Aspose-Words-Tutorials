@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωματωμένος κώδικας
 
 ## Εισαγωγή
@@ -121,14 +115,3 @@ builder.Writeln("Text with InlineCode style with 3 backticks");
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Words για άλλες μορφές εγγράφων;
 Το Aspose.Words έχει σχεδιαστεί ειδικά για έγγραφα Word. Για άλλες μορφές, ίσως χρειαστεί να χρησιμοποιήσετε διαφορετικές βιβλιοθήκες ή να μετατρέψετε τα έγγραφα σε συμβατή μορφή.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

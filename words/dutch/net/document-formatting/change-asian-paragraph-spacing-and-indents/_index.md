@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wijzig de Aziatische alinea-afstand en inspringingen in een Word-document
 
 ## Invoering
@@ -115,15 +109,3 @@ Absoluut! Je kunt door een verzameling documenten heen loopen en deze instelling
 
 ### Wat als ik problemen tegenkom of vragen heb?
 Als u problemen ondervindt of nog vragen heeft, kunt u contact met ons opnemen. [Aspose.Words ondersteuningsforum](https://forum.aspose.com/c/words/8) is een geweldige plek om hulp te zoeken.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

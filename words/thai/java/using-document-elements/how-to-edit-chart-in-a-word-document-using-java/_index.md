@@ -51,10 +51,6 @@ title: วิธีแก้ไขแผนภูมิในเอกสาร 
 url: /th/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขแผนภูมิในเอกสาร Word ด้วย Java
 
 หากคุณต้องการ **วิธีแก้ไขแผนภูมิ** ในไฟล์ Word คำแนะนำนี้จะแสดงขั้นตอนที่ชัดเจน คุณจะได้เรียนรู้วิธีอัปเดตการตั้งค่าแผนภูมิ, เปิดใช้งานเส้นกริดของแผนภูมิ, เปลี่ยนตัวเลือกของแผนภูมิ, และสุดท้าย **บันทึกเอกสารที่อัปเดต** โดยไม่สูญเสียการจัดรูปแบบใด ๆ  
@@ -272,8 +268,3 @@ Aspose.Words แยกความแตกต่างของรูปแบ�
 - [วิธีสร้างแผนภูมิคอลัมน์โดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [ตั้งค่าตัวเลือกเริ่มต้นสำหรับป้ายข้อมูลในแผนภูมิ](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

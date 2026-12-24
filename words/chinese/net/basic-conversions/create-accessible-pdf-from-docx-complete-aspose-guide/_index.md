@@ -23,13 +23,6 @@ title: 从 DOCX 创建可访问的 PDF——完整的 Aspose 指南
 url: /zh/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 DOCX 创建可访问 PDF – 完整 Aspose 指南
 
 是否曾经需要**从 Word 文档创建可访问 PDF**，却不确定该开启哪些设置？你并不是唯一遇到这种情况的人。可访问性不仅是流行词汇；对许多行业而言，它是法律和伦理的要求。好消息是？使用 Aspose.Words，你只需几行 C# 代码，就能将 `.docx` 转换为符合 PDF/UA‑2 标准的文件。
@@ -227,8 +220,3 @@ foreach (var file in docxFiles)
 ![创建可访问 PDF 示例，展示 Adobe Acrobat 中的 PDF/UA‑2 标记树](accessible-pdf-example.png){: .align-center alt="创建可访问 PDF 示例"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

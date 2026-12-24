@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان دمج الخلايا الرأسية والأفقية في الجداول باستخدام Aspose.Words Java
 
 ## مقدمة
@@ -197,13 +190,3 @@ A2: يُعالج Aspose.Words التنسيق بشكل مُتسق عبر جميع
 
 **س3: هل هناك قيود على دمج الخلايا مع الصور أو المحتوى المعقد؟**
 A3: يعمل النص الأساسي بسلاسة، ولكن تأكد من أن أي عناصر معقدة تحافظ على تنسيقها أثناء عملية الدمج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

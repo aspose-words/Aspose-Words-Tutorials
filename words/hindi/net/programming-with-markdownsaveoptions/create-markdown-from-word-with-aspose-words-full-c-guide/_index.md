@@ -24,10 +24,6 @@ title: Aspose.Words के साथ Word से मार्कडाउन ब
 url: /hi/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड से मार्कडाउन बनाएं – पूर्ण C# ट्यूटोरियल  
 
 क्या आपको कभी **create markdown from word** करने की ज़रूरत पड़ी, लेकिन शुरू करने का तरीका नहीं पता चला? आप अकेले नहीं हैं; कई डेवलपर्स इसी समस्या का सामना करते हैं जब किसी प्रोजेक्ट को .docx फ़ाइल का साफ़ Markdown संस्करण चाहिए, जिसमें चित्र सही फ़ोल्डर में हों।  
@@ -208,8 +204,3 @@ Aspose.Words डिफ़ॉल्ट रूप से Markdown में सह
 कोडिंग का आनंद लें!  
 
 ![Diagram showing the conversion pipeline from DOCX to Markdown with images stored in an img folder – create markdown from word](/images/conversion-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

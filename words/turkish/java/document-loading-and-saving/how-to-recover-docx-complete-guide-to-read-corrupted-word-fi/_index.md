@@ -25,10 +25,6 @@ title: Docx Nasıl Kurtarılır – Bozuk Word Dosyalarını Okuma Tam Rehberi
 url: /tr/java/document-loading-and-saving/how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx nasıl kurtarılır – Bozuk Word Dosyalarını Okuma Rehberi
 
 Hiç **docx nasıl kurtarılır** diye merak ettiniz mi? Açılmayı reddeden dosyalarla karşılaşmak herkesin başına gelebilir—belki bir güç kesintisi sırasında kaydetme yarıda kalır ya da bir ağ hatası Word belgenizi bozar. İyi haber şu ki dosyayı atmanız gerekmiyor; bozuk Word dosyasını programlı olarak okuyabilir ve hâlâ kurtarılabilir olanları çıkarabilirsiniz.
@@ -184,8 +180,3 @@ Artık Aspose.Words for Java kullanarak **docx nasıl kurtarılır** sorusuna ta
 Sırada ne var? Yüksek hacimli toplu işlerde `RecoveryMode.RECOVER_WITH_WARNINGS` yerine `RECOVER_SILENTLY`’i deneyin ya da sadece düz metni `doc.getText()` ile çıkartın. Ayrıca kurtarılan belgeyi PDF ya da HTML’ye dönüştürmeyi de keşfedebilirsiniz—her ikisi de Aspose.Words ile tek satır kodla mümkün.
 
 Word belge kurtarma hakkında daha fazla sorunuz mu var, yoksa şifreli dosyalarla nasıl başa çıkılacağını mı merak ediyorsunuz? Yorum bırakın, mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

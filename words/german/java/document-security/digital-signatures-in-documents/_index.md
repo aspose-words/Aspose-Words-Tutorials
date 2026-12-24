@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitale Signaturen in Dokumenten
 
 ## Einführung
@@ -157,14 +151,3 @@ Ja, digitale Signaturen bieten eine zusätzliche Sicherheitsebene und stellen si
 
 ### Wo kann ich mehr über Aspose.Words erfahren?
 Sie können die [Aspose.Words-Dokumentation](https://reference.aspose.com/words/java/) für weitere Details und erweiterte Funktionen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

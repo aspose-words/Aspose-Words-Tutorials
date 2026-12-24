@@ -41,10 +41,6 @@ title: Сохранить docx как txt – Полное руководст�
 url: /ru/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Полное руководство по экспорту уравнений Word
 
 Ever wondered how to **save docx as txt** while keeping those pesky math formulas intact? You're not the only one. Many developers hit a wall when they need plain‑text output but still want the equations rendered in a usable format.  
@@ -244,8 +240,3 @@ if __name__ == "__main__":
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Сохранить документ как TXT – Полное руководство C# по конвертации DOCX в простой текст](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

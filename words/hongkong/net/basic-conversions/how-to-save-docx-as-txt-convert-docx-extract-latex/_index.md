@@ -22,10 +22,6 @@ title: 將 docx 另存為 txt – 轉換 docx，提取 LaTeX
 url: /zh-hant/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 docx 另存為 txt – 完整的 C# 教學
 
 有沒有想過 **如何將 docx** 檔案另存為純文字，同時保留其中以 LaTeX 形式嵌入的方程式？你並不是唯一有此疑問的人。許多開發者在需要快速、程式化的方式將 Word 文件轉換為 `.txt` 檔案 **且** 保留數學標記以便後續處理時，常常卡住。
@@ -131,8 +127,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 Place this
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

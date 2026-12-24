@@ -55,10 +55,6 @@ title: как получить разделитель в документах Wo
 url: /ru/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить разделитель в документах Word с помощью Java
 
 Если вам нужно **получить разделитель** из файла Word, это руководство покажет вам точные шаги на Java. Вы узнаете, как **загрузить документ Word**, найти первую сноску, получить её символ разделителя и **отобразить разделитель сноски** в консоли.
@@ -298,8 +294,3 @@ Footnote ID 3 separator: -
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

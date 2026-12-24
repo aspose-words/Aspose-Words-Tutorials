@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스마트 아트 모양 감지
-
 
 ## 소개
 
@@ -111,14 +104,3 @@ LINQ 쿼리를 수정하여 다른 속성이나 도형 유형을 확인할 수 �
 ### 5. SmartArt 모양을 프로그래밍 방식으로 조작할 수 있나요?
 
 네, Aspose.Words를 사용하면 SmartArt 도형을 프로그래밍 방식으로 조작할 수 있습니다. [선적 서류 비치](https://reference.aspose.com/words/net/) 자세한 지침은 여기를 참조하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

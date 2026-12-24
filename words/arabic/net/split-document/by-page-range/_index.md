@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم مستند Word حسب نطاق الصفحات
 
 ## مقدمة
@@ -98,15 +92,3 @@ extractedPages.Save(dataDir + "SplitDocument.ByPageRange.docx");
 ### هل يدعم Aspose.Words for .NET تنسيقات أخرى إلى جانب DOCX؟
 
 بالتأكيد! يدعم Aspose.Words for .NET مجموعة واسعة من التنسيقات، بما في ذلك DOC وPDF وHTML وغيرها.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

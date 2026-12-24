@@ -61,10 +61,6 @@ title: Πώς να δημιουργήσετε έλεγχο ActiveX σε έγγρ
 url: /el/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έλεγχο ActiveX σε έγγραφο Word χρησιμοποιώντας C#
 
 Αν χρειάζεστε **να δημιουργήσετε έλεγχο ActiveX** μέσα σε αρχείο Microsoft Word, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε πώς να **προσθέσετε κουμπί στο Word**, να ορίσετε τις διαστάσεις του κουμπιού και να κάνετε τον έλεγχο κλικ‑δυνατό—όλα με ένα σύντομο, αυτόνομο πρόγραμμα C#.
@@ -252,7 +248,6 @@ for (int i = 0; i < 3; i++)
 
 Αισθανθείτε ελεύθεροι να πειραματιστείτε με διαφορετικά μεγέθη
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -260,8 +255,3 @@ for (int i = 0; i < 3; i++)
 - [Δημιουργία εγγράφου Word με αιωρούμενη εικόνα σε .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Δημιουργία εγγράφου Word με κεφαλίδα και υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Δημιουργία προσβάσιμου PDF από Word – Πλήρης οδηγός](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

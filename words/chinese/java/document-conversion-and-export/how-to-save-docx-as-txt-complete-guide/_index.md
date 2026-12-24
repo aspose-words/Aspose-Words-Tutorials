@@ -21,10 +21,6 @@ title: 如何将 DOCX 保存为 TXT – 完整指南
 url: /zh/java/document-conversion-and-export/how-to-save-docx-as-txt-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 DOCX 保存为 TXT – 完整指南
 
 是否曾经好奇 **如何将 docx** 文件保存为纯文本而不丢失你辛苦输入的数学公式？你并不是唯一的遇到这种情况的人。许多开发者需要将 Word 文档传入只接受 `.txt` 的下游流水线，但仍希望数学公式能够保留下来——可能是 LaTeX、MathML，甚至是简单的文本形式。
@@ -253,8 +249,3 @@ class Program
 ![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
 
 *图片替代文字：* **展示如何使用 Aspose.Words 将 docx 保存为 txt 的流程图，突出从加载文档到将数学公式导出为 MathML 的每一步。**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

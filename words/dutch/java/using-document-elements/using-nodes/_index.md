@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nodes gebruiken in Aspose.Words voor Java
 
 In deze uitgebreide tutorial duiken we in de wereld van het werken met knooppunten in Aspose.Words voor Java. Knooppunten zijn fundamentele elementen van de structuur van een document en het begrijpen hoe je ze kunt manipuleren is cruciaal voor documentverwerking. We zullen verschillende aspecten verkennen, waaronder het verkrijgen van bovenliggende knooppunten, het opsommen van onderliggende knooppunten en het maken en toevoegen van alineaknooppunten.
@@ -129,15 +123,3 @@ U kunt een tijdelijke licentie voor Aspose.Words voor Java verkrijgen [hier](htt
 Voor ondersteuning en discussies kunt u terecht op de [Aspose.Words voor Java-forum](https://forum.aspose.com/).
 
 Ga nu aan de slag met Aspose.Words voor Java en ontgrendel het volledige potentieel van documentverwerking!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

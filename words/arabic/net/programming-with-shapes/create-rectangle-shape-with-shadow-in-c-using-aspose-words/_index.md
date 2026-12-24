@@ -22,10 +22,6 @@ title: إنشاء شكل مستطيل بظل في C# باستخدام Aspose.Wor
 url: /ar/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل مستطيل مع ظل في C# باستخدام Aspose.Words
 
 هل احتجت يومًا إلى **create rectangle shape** في مستند Word لكنك لم تكن متأكدًا من كيفية إعطائه ظلًا خفيفًا؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يبدأون في التعامل مع أتمتة المستندات. في هذا الدليل سنستعرض بالضبط كيفية **add shadow to shape** باستخدام Aspose.Words، وسنجيب أيضًا على “**how to add shadow**”، “**how to create rectangle**”، و “**how to set shadow**” على طول الطريق.
@@ -174,8 +170,3 @@ rounded.Shadow.Enabled = true; // shadow works the same way
 ---
 
 برمجة سعيدة! إذا واجهت أي مشاكل، اترك تعليقًا أدناه أو تحقق من منتديات Aspose.Words – المجتمع سيساعد بسرعة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

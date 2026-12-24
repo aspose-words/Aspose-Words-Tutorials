@@ -24,10 +24,6 @@ title: DOCX converteren naar Markdown – Afbeeldingen uit DOCX extraheren met A
 url: /nl/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-extract-images-from-docx-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX naar Markdown converteren – Afbeeldingen uit DOCX extraheren in C#
 
 Heb je ooit **DOCX naar Markdown moeten converteren** maar worstelde je met het verdwijnen van afbeeldingen in de output? Je bent niet de enige. In veel projecten is de markdown‑versie perfect voor versie‑controle of static‑site generators, maar de afbeeldingen blijven achter, waardoor een rijk document verandert in een kale tekstbestand.  
@@ -308,8 +304,3 @@ In één enkele stap doet de code:
 From here you can:
 
 - Plug
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Convertir docx en markdown – Guide complet Java
 url: /fr/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir docx en markdown – Guide complet Java
 
 Vous avez déjà eu besoin de **convertir docx en markdown** sans savoir par où commencer ? Vous n'êtes pas seul — de nombreux développeurs rencontrent le même obstacle lorsqu'ils souhaitent transformer du contenu Word riche en un flux de travail markdown léger. La bonne nouvelle ? En quelques lignes de Java et Aspose.Words, vous pouvez **exporter Word en markdown** et même définir exactement comment les ressources intégrées comme les images sont stockées.
@@ -209,8 +205,3 @@ Des questions sur la gestion des tableaux, des notes de bas de page ou des polic
 - [How to Export Markdown with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

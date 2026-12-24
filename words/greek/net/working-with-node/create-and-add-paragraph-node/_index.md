@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και προσθήκη κόμβου παραγράφου
 
 ## Εισαγωγή
@@ -90,14 +84,3 @@ section.Body.AppendChild(para);
 
 ### Μπορεί το Aspose.Words για .NET να χειριστεί μεγάλα έγγραφα;
 Απολύτως! Το Aspose.Words για .NET έχει σχεδιαστεί για να χειρίζεται αποτελεσματικά μεγάλα έγγραφα, καθιστώντας το ιδανικό για εφαρμογές εταιρικού επιπέδου.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

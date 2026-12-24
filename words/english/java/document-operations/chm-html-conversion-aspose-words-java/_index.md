@@ -10,12 +10,6 @@ keywords:
 - internal links in CHM
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert CHM to HTML Using Aspose.Words for Java
 
 ## Introduction
@@ -170,11 +164,3 @@ Ready to convert? Implement this solution in your next project and streamline yo
 **Last Updated:** 2026-02-09  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

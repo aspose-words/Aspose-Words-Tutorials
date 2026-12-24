@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizovat vlastnost Čas posledního uloženého záznamu
 
 ## Zavedení
@@ -101,15 +95,3 @@ Aspose.Words pro .NET nabízí bezplatnou zkušební verzi, ale pro plnou funkč
 
 ### Kde najdu další tutoriály o Aspose.Words pro .NET?
 Další návody a dokumentaci naleznete [zde](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

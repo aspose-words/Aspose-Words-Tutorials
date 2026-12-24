@@ -54,10 +54,6 @@ title: Cách sử dụng công cụ tóm tắt tài liệu AI trong C#
 url: /vi/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng ai document summarizer trong C#
 
 Nếu bạn cần một **ai document summarizer** cho các tệp .docx, hướng dẫn này sẽ chỉ cho bạn cách tạo bản tóm tắt từ Word bằng C#. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, hoạt động với cả OpenAI hoặc Google, cung cấp cho bạn giải pháp **ai powered summarization** trong vài phút.
@@ -323,8 +319,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Tạo tài liệu Word mới](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Tạo và định dạng tài liệu Word trong Aspose.Words cho .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

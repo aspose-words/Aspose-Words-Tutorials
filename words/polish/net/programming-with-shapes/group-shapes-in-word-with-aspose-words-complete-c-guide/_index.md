@@ -72,10 +72,6 @@ title: Grupowanie kształtów w Wordzie z Aspose.Words – Kompletny przewodnik 
 url: /pl/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grupowanie kształtów w Word – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś, jak **group shapes in Word** bez kombinowania w interfejsie? Nie jesteś sam. Niezależnie od tego, czy generujesz kontrakty, ulotki, czy diagramy programowo, możliwość **add rectangle shape**, **define ellipse shape**, a następnie **group shapes in Word** może zaoszczędzić godziny ręcznej pracy.
@@ -303,8 +299,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Wstawianie kształtów w dokumentach Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Tworzenie prostokątnego kształtu w Word przy użyciu Aspose.Words – Przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

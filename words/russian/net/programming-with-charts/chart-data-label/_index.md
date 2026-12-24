@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настроить метку данных диаграммы
 
 ## Введение
@@ -141,15 +135,3 @@ Aspose.Words для .NET — это мощная библиотека обраб
 
 ### Где я могу получить поддержку по Aspose.Words для .NET?
 Вы можете посетить [форум поддержки](https://forum.aspose.com/c/words/8) за помощь и содействие со стороны сообщества и экспертов Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

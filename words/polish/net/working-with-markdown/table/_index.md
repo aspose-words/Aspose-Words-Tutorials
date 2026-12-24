@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabela
 
 ## Wstęp
@@ -100,13 +94,3 @@ Tak, możesz stosować różne style do poszczególnych komórek, uzyskując do 
 
 ### Jak usunąć obramowania z tabeli?
 Możesz usunąć obramowania, ustawiając styl obramowania na `LineStyle.None` dla każdego rodzaju obramowania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

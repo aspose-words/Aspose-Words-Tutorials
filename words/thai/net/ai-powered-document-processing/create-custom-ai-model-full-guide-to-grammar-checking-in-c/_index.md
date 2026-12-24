@@ -52,10 +52,6 @@ title: สร้างโมเดล AI แบบกำหนดเอง – �
 url: /th/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างโมเดล AI กำหนดเอง – คู่มือเต็มสำหรับการตรวจสอบไวยากรณ์ใน C#
 
 เคยสงสัยไหมว่าจะแบบ **create custom AI model** ที่สามารถตรวจจับข้อผิดพลาดทางไวยากรณ์ในเอกสาร Word ของคุณได้อย่างไร? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น ในหลายโครงการความต้องการ **check grammar with AI** ปรากฏขึ้น แต่บริการคลาวด์ทั่วไปมักรู้สึกหนักหรือมีค่าใช้จ่ายสูงเกินไป  
@@ -292,8 +288,3 @@ Console.WriteLine("Corrected document saved as output_corrected.docx");
 
 - [Aspose Load Options – โหลด DOCX ด้วยการตั้งค่าแบบอักษรกำหนดเอง](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [แปลงไฟล์ Docx เป็น Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

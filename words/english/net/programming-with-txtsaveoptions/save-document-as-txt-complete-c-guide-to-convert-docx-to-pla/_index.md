@@ -22,10 +22,6 @@ title: Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text
 url: /net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text
 
 Ever needed to **save document as txt** but weren’t sure how to keep those pesky equations intact? You’re not alone. Many developers hit a wall when they try to **convert docx to txt** because Word’s built‑in “Save As” either mangles math or drops it entirely.  
@@ -182,8 +178,3 @@ Next, you might explore feeding the generated `.txt` files into a static‑site 
 Got more questions about document conversion, licensing, or batch processing? Drop a comment below, and happy coding! 
 
 ![Screenshot of the C# code saving a DOCX as TXT](/images/save-document-as-txt.png "save document as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

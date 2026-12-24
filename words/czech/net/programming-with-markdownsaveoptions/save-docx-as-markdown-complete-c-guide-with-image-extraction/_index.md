@@ -24,10 +24,6 @@ title: Uložte docx jako markdown – Kompletní C# průvodce s extrakcí obráz
 url: /cs/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako markdown – Kompletní C# průvodce s extrakcí obrázků
 
 Už jste se někdy zamýšleli, jak **uložit docx jako markdown** bez ztráty vložených obrázků? Nejste v tom jediní. Mnoho vývojářů potřebuje přenést obsah Wordu do statických webů, dokumentačních pipeline nebo headless CMS a běžné copy‑paste triky prostě nefungují.  
@@ -237,8 +233,3 @@ Připraveni na další krok? Zkuste převést dávku DOCX souborů ve smyčce, n
 Pokud vám tento průvodce přišel užitečný, neváhejte ho sdílet, dát hvězdičku repozitáři, kde uchováváte své ukázky, nebo zanechat komentář s vlastními úpravami. Šťastné kódování!
 
 ![Diagram pracovního postupu ukazující proces uložení docx jako markdown](https://example.com/placeholder.png "workflow ukládání docx jako markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

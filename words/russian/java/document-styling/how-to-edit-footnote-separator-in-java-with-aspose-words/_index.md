@@ -52,10 +52,6 @@ title: Как изменить разделитель сносок в Java с п
 url: /ru/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как редактировать разделитель сносок в Java с помощью Aspose.Words
 
 Если вам нужно **редактировать разделитель сносок** в документе Word, это руководство покажет, как сделать это в Java. Независимо от того, хотите ли вы **изменить разделитель сносок** на тире, звёздочку или любое **пользовательское слово‑разделитель**, нижеописанные шаги покрывают всё необходимое.
@@ -259,8 +255,3 @@ public class EditFootnoteSeparator {
 - [Вставка разделителя стилей документа в Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Получение разделителя стиля абзаца в документе Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Как загрузить документы Word с Aspose.Words Java: Полное руководство](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

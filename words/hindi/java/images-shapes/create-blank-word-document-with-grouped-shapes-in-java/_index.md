@@ -37,10 +37,6 @@ title: जावा में समूहित आकृतियों के
 url: /hi/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में समूहित आकारों के साथ खाली Word दस्तावेज़ बनाएं
 
 यदि आपको **create blank Word document** चाहिए जो कई आकारों को एक इकाई के रूप में व्यवस्थित करता है, तो यह ट्यूटोरियल आपको बिल्कुल दिखाएगा कि कैसे। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो **how to group shape** ऑब्जेक्ट्स को प्रदर्शित करता है, उनके आयाम समायोजित करता है, और Aspose.Words for Java का उपयोग करके **add shapes to Word** करता है।
@@ -195,8 +191,3 @@ public class GroupShapeDemo {
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Officemath के साथ शब्द प्रसंस्करण
 
 OfficeMath के साथ वर्ड प्रोसेसिंग पर Aspose.Words for .NET ट्यूटोरियल आपको अपने Word दस्तावेज़ों में गणितीय समीकरणों में हेरफेर करने और उन्हें फ़ॉर्मेट करने के लिए OfficeMath कार्यक्षमता का उपयोग करने के माध्यम से मार्गदर्शन करेंगे। आप सीखेंगे कि गणितीय समीकरण कैसे बनाएँ, संशोधित करें और हटाएँ, साथ ही विशिष्ट शैलियों और फ़ॉर्मेटिंग को कैसे लागू करें। ये ट्यूटोरियल आपको अपने Word दस्तावेज़ों में गणितीय समीकरणों में हेरफेर करने की गहन समझ प्रदान करेंगे।
@@ -35,13 +29,3 @@ OfficeMath के साथ वर्ड प्रोसेसिंग पर A
 | [Word से LaTeX निर्यात कैसे करें – पूर्ण प्रोग्रामिंग गाइड](./how-to-export-latex-from-word-complete-programming-guide/) | Word दस्तावेज़ से LaTeX निर्यात करने के लिए चरण-दर-चरण पूर्ण गाइड। |
 | [Word समीकरणों को LaTeX में परिवर्तित करें – पूर्ण C# गाइड](./convert-word-equations-to-latex-complete-c-guide/) | C# का उपयोग करके Word दस्तावेज़ में समीकरणों को LaTeX कोड में बदलने की पूरी प्रक्रिया सीखें। |
 | [docx को txt के रूप में सहेजें – Word समीकरणों को MathML में निर्यात करें](./save-docx-as-txt-export-word-equations-to-mathml/) | C# का उपयोग करके docx फ़ाइल को txt में सहेजें और Word समीकरणों को MathML फ़ॉर्मेट में निर्यात करना सीखें। |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

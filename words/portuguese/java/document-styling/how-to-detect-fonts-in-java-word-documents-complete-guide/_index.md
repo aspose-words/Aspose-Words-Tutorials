@@ -24,10 +24,6 @@ title: Como Detectar Fontes em Documentos Word Java – Guia Completo
 url: /pt/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Detectar Fontes em Documentos Word Java – Guia Completo
 
 Já se perguntou **como detectar fontes** em um arquivo Word enquanto escreve código Java? Você não está sozinho—fontes ausentes podem transformar um relatório perfeitamente formatado em uma bagunça ilegível, e a maioria dos desenvolvedores só descobre o problema depois que o documento já está em produção.  
@@ -226,8 +222,3 @@ Agora você sabe **como detectar fontes** em documentos Word Java, como **check 
 Em seguida, experimente estender o método auxiliar para incorporar fontes de fallback automaticamente ou gerar um relatório para sua equipe de QA. Você também pode explorar as **font substitution tables** do Aspose.Words para um controle mais granular.  
 
 Feliz codificação, e que todos os seus documentos sejam renderizados exatamente como você planejou!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

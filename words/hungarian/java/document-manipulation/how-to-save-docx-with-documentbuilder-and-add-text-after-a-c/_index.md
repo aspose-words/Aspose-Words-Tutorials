@@ -51,10 +51,6 @@ title: Hogyan mentse el a docx-et a DocumentBuilder-rel, és adjon szöveget egy
 url: /hu/java/document-manipulation/how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentsünk docx-et a DocumentBuilder-rel és adjunk szöveget egy vezérlő után
 
 Ha **docx-et kell menteni a DocumentBuilder-rel**, ez a bemutató pontosan megmutatja, hogyan teheted meg. Megmutatjuk, hogyan **illessz be egyszerű szöveg vezérlőt**, állítsd be a címét és a helyőrzőt, majd **adj szöveget a vezérlő után**, hogy a végső dokumentum természetesen olvasható legyen.
@@ -274,8 +270,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódnak a jelen cikkben bemutatott tech
 - [Hogyan hozzunk létre űrlapmezőket és adjunk tartalmat a DocumentBuilder-rel az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Docx mentése PDF‑ként Java‑val – Teljes lépésről‑lépésre útmutató](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Docx mentése markdown formátumban Java‑val – Teljes lépésről‑lépésre útmutató](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

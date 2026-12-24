@@ -51,10 +51,6 @@ title: Cách thực hiện mail merge tài liệu với Aspose.Words
 url: /vi/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện mail merge tài liệu với Aspose.Words
 
 Nếu bạn cần **cách thực hiện mail merge** dữ liệu vào mẫu Word, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh từ đầu đến cuối. Bạn sẽ học cách tạo các tệp tài liệu đã hợp nhất, thay thế hàng loạt các placeholder, và tách một tệp DOCX lớn theo tiêu đề — tất cả đều bằng Aspose.Words LowCode API.
@@ -257,8 +253,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách thay thế placeholder trong tệp docx bằng Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [Cách Mail Merge và Chuyển đổi DOCX sang PDF trong C# – Hướng dẫn Aspose đầy đủ](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Cách hợp nhất nhiều tệp DOCX bằng Aspose.Words cho Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

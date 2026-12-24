@@ -67,10 +67,6 @@ title: 使用 Aspose.Words Java 將文件另存為 PDF – 完整的無障礙指
 url: /zh-hant/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將文件另存為 PDF（使用 Aspose.Words Java）– 完整無障礙指南
 
 有沒有想過如何 **save document as PDF** 同時保持對螢幕閱讀器的可及性？你並不孤單。許多開發者需要 *convert docx to pdf*，且仍須符合 PDF/UA‑2 標準，特別是當來源文件包含必須正確標記的水平線時。在本教學中，我們將逐步說明如何使用 Aspose.Words for Java **save document as PDF**，自動 **add accessibility to PDF**，並確保每條水平線都 **tagged** 為 artifact。
@@ -268,8 +264,3 @@ public class PdfUaHorizontalRule {
 - [如何使用 Aspose.Words for Java 儲存文件為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – 在 Java 中將 DOCX 轉換為 PDF](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

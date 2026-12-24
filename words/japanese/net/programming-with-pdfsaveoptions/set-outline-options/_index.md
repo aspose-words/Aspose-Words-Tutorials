@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文書のアウトラインオプションを設定する
 
 ## 導入
@@ -109,14 +103,3 @@ PDFドキュメントにアウトラインオプションを設定すると、�
 ### Aspose.Words では他にどのような PDF 保存オプションを設定できますか?
 
 Aspose.Words には、PDF 準拠レベルの設定、フォントの埋め込み、画像品質の調整など、さまざまなオプションが用意されています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

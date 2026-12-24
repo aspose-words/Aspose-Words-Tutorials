@@ -75,10 +75,6 @@ title: Word opslaan als Markdown – Tabellen exporteren naar HTML met Aspose.Wo
 url: /nl/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als Markdown – Tabellen exporteren naar HTML met Aspose.Words
 
 Heb je je ooit afgevraagd hoe je **Word als markdown kunt opslaan** terwijl je tabellen er precies zo uitzien als in de originele `.docx`? Je bent niet de enige. In veel rapportage‑pijplijnen is het markdown‑formaat een ideale keuze voor versiebeheer, maar de ingebouwde markdown‑converters verwijderen tabellen of zetten ze om in platte tekst.  
@@ -274,8 +270,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe Markdown exporteren vanuit Word – Complete C#‑gids](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Word‑afbeeldingen opslaan – Word naar Markdown converteren met Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

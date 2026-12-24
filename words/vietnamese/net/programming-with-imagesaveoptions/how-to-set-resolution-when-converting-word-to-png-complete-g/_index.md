@@ -23,10 +23,6 @@ title: Cách đặt độ phân giải khi chuyển đổi Word sang PNG – Hư
 url: /vi/net/programming-with-imagesaveoptions/how-to-set-resolution-when-converting-word-to-png-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách đặt độ phân giải khi chuyển đổi Word sang PNG – Hướng dẫn đầy đủ
 
 Bạn có bao giờ tự hỏi **cách đặt độ phân giải** cho việc xuất PNG mà lại nhận được hình ảnh mờ? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn chi tiết các bước để **chuyển đổi word sang png** với chất lượng trong suốt, sử dụng Aspose.Words cho .NET.  
@@ -235,8 +231,3 @@ Bạn sẽ thấy đầu ra console xác nhận số lượng trang và vị tr�
 Trong hướng dẫn này, chúng tôi đã trả lời **cách đặt độ phân giải** cho việc xuất PNG, trình bày quy trình **convert word to png** hoàn chỉnh, và cho bạn thấy cách **export word as image** bằng bố cục **Grid**. Dù bạn đang xây dựng dịch vụ xem trước tài liệu, một pipeline báo cáo tự động, hay chỉ cần một ảnh chụp nhanh của tệp Word, các bước trên sẽ cho bạn kiểm soát đầy đủ DPI, bố cục và định dạng.
 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử **convert docx to image** trong các luồng song song cho các công việc batch lớn, hoặc thử nghiệm các tùy chọn `PageLayout` khác như `SinglePage` và `Flow`. Bạn cũng có thể tích hợp điều này vào một API ASP.NET Core để người dùng có thể tải lên DOCX và ngay lập tức
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

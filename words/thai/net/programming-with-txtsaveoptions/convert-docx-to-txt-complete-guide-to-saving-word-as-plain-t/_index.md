@@ -22,10 +22,6 @@ title: แปลง docx เป็น txt – คู่มือครบวง�
 url: /th/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น txt – คู่มือฉบับสมบูรณ์สำหรับการบันทึก Word เป็นข้อความธรรมดา
 
 เคยต้องการ **convert docx to txt** แต่ไม่แน่ใจว่าจะรักษาสมการคณิตศาสตร์ไว้ได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาจำนวนมากเจออุปสรรคเมื่อพบว่าการส่งออกเป็นข้อความธรรมดาจะลบ Office Math ออก ทำให้เอกสารวิทยาศาสตร์ของพวกเขาใช้ไม่ได้  
@@ -249,8 +245,3 @@ namespace DocxToTxtConverter
 ![แผนภาพแสดงกระบวนการแปลงจาก DOCX → Aspose.Words → ไฟล์ TXT ที่เสริมด้วย LaTeX](convert-docx-to-txt-flow.png "แผนภาพการไหลของการแปลง docx เป็น txt")
 
 *หากคุณเจออุปสรรคใด ๆ หรืออยากแบ่งปันวิธีที่คุณขยายสคริปต์สำหรับโครงการของคุณเอง อย่าลังเลที่จะคอมเมนต์ไว้ด้านล่างนะครับ/ค่ะ Happy coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

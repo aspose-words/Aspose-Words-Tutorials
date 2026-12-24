@@ -50,10 +50,6 @@ title: Konversi docx ke markdown & simpan gambar dari docx
 url: /id/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-save-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi docx ke markdown & menyimpan gambar dari docx
 
 Pernah bertanya-tanya bagaimana cara **convert docx to markdown** tanpa kehilangan gambar yang tertanam dalam file Word Anda? Anda tidak sendirian—para pengembang sering membutuhkan versi Markdown yang bersih dari sebuah laporan sambil tetap mempertahankan setiap diagram, logo, atau tangkapan layar.
@@ -216,8 +212,3 @@ Selamat coding, dan semoga dokumentasi Anda selalu tetap indah **dan** dapat dib
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

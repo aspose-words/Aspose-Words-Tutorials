@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con Officemath
 
 Los tutoriales de Aspose.Words para .NET sobre procesamiento de textos con OfficeMath le guiarán en el uso de las funciones de OfficeMath para manipular y dar formato a ecuaciones matemáticas en sus documentos de Word. Aprenderá a crear, modificar y eliminar ecuaciones matemáticas, así como a aplicar estilos y formatos específicos. Estos tutoriales le proporcionarán una comprensión profunda de la manipulación de ecuaciones matemáticas en sus documentos de Word.
@@ -34,13 +28,3 @@ Los tutoriales de Aspose.Words para .NET sobre procesamiento de textos con Offic
 | [Cómo exportar LaTeX desde Word – Guía completa de programación](./how-to-export-latex-from-word-complete-programming-guide/) Aprenda a exportar LaTeX desde documentos Word con Aspose.Words para .NET. Guía paso a paso con ejemplos.
 | [Convertir ecuaciones de Word a LaTeX – Guía completa en C#](./convert-word-equations-to-latex-complete-c-guide/) Aprenda a convertir ecuaciones de Word a LaTeX usando C#, con ejemplos paso a paso y código listo para usar.
 | [Guardar docx como txt – Exportar ecuaciones de Word a MathML](./save-docx-as-txt-export-word-equations-to-mathml/) Exporta ecuaciones de Word a MathML guardando el documento como .txt. Guía paso a paso con ejemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

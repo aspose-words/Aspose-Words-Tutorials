@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le formatage des polices
 
 ## Introduction
@@ -110,14 +104,3 @@ Vous pouvez obtenir du soutien de la communauté et de l'équipe d'assistance As
 
 ### Puis-je formater différemment certaines parties spécifiques du texte ?
 Oui, vous pouvez appliquer une mise en forme différente à des parties spécifiques du texte en ajustant le `Font` propriétés du `DocumentBuilder` selon les besoins.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

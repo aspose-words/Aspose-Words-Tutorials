@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Theo dõi và quản lý việc sửa đổi tài liệu
-
 
 ## Giới thiệu
 
@@ -132,14 +125,3 @@ Bạn có thể tải xuống Aspose.Words cho Java từ trang web tại [https:
 ## Phần kết luận
 
 Trong hướng dẫn toàn diện này, chúng tôi đã khám phá cách theo dõi và quản lý các bản sửa đổi tài liệu bằng Aspose.Words for Java. Từ việc hiểu những điều cơ bản của Aspose.Words for Java đến việc bật theo dõi bản sửa đổi và quản lý các phiên bản tài liệu, giờ đây bạn đã có kiến thức để xử lý hiệu quả việc quản lý bản sửa đổi tài liệu trong các dự án của mình. Aspose.Words for Java là một công cụ mạnh mẽ giúp đơn giản hóa quy trình, cho dù bạn là người mới bắt đầu hay là nhà phát triển có kinh nghiệm. Hãy bắt đầu sử dụng ngay hôm nay và hợp lý hóa các tác vụ quản lý tài liệu của bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

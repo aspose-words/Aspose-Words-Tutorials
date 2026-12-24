@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép phần trong tài liệu Word
-
 
 ## Giới thiệu
 
@@ -169,14 +162,3 @@ Có, Aspose.Words hỗ trợ nhiều định dạng Word, bao gồm DOC, DOCX, R
 ### Tôi có thể tìm thêm tài nguyên về Aspose.Words ở đâu?
 
 Để biết thêm thông tin, bạn có thể truy cập [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) hoặc [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8) để được trợ giúp và thảo luận.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Aspose betűtípus‑figyelmeztetés-kezelő – Hiányzó betűtípusok 
 url: /hu/python/document-options-and-settings/aspose-font-warning-handler-detect-missing-fonts-customize-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Warning Handler – Hiányzó betűkészletek észlelése és a dokumentum betöltés testreszabása
 
 Gondolkodtál már azon, hogyan lehetne használni az **Aspose Font Warning Handler**‑t, hogy **észleld a hiányzó betűkészleteket**, mielőtt azok tönkretennék a dokumentum elrendezését? Ebben a bemutatóban megmutatjuk, hogyan lehet **testreszabni a dokumentum betöltését** az Aspose.Words‑ben egy egyszerű, Python‑ban írt figyelmeztető kezelő segítségével.  
@@ -250,8 +246,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tov
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Master Document Loading with Aspose.Words for Python](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

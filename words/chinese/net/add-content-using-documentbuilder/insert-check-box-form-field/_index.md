@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中插入复选框表单域
 
 ## 介绍
@@ -119,15 +113,3 @@ Aspose.Words for .NET 是一个功能强大的库，允许开发人员使用 .NE
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多教程？
 
 您可以在 [Aspose.Words 文档页面](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

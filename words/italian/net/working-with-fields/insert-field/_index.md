@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci campo
 
 ## Introduzione
@@ -110,14 +104,3 @@ Sì, è possibile automatizzare l'inserimento di campi in blocco eseguendo un ci
 
 ### Dove posso trovare una documentazione più dettagliata su Aspose.Words per .NET?  
 Puoi trovare una documentazione completa [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

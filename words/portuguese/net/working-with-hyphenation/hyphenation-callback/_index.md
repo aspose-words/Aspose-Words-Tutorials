@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hifenização de retorno de chamada
-
 
 ## Introdução
 
@@ -155,14 +148,3 @@ Você pode baixar dicionários de hifenização de vários recursos online ou cr
 
 ### que acontece se um dicionário de hifenização estiver faltando?
 Se faltar um dicionário, o `RequestDictionary` O método lança uma exceção, que você pode manipular para informar o usuário ou fornecer um fallback.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

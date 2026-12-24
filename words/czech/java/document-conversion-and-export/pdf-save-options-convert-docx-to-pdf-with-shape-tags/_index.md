@@ -23,10 +23,6 @@ title: 'Možnosti uložení PDF: Převést DOCX do PDF se značkami tvarů'
 url: /cs/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Převod DOCX na PDF a export tvarů jako inline značky
 
 Už jste se někdy zamýšleli, jak vám **pdf save options** mohou pomoci **convert docx to pdf**, zatímco udržují plovoucí tvary úhledné? Nejste jediní. Mnoho vývojářů narazí na problém, když jejich dokumenty Word obsahují obrázky, textová pole nebo kreslené objekty, které po konverzi skáčou.
@@ -185,8 +181,3 @@ Vyzkoušejte to, upravte možnosti podle svého projektu a nechte knihovnu uděl
 ---
 
 ![Diagram illustrating pdf save options in action](image.png "pdf save options diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

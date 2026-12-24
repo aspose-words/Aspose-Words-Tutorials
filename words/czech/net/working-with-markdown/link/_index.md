@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odkaz
 
 ## Zavedení
@@ -89,14 +83,3 @@ Ano, hypertextové odkazy e-mailů můžete vytvářet pomocí `mailto:` protoko
 
 ### Co když potřebuji propojit dokument uložený v cloudové službě?
 Můžete odkazovat na libovolnou URL adresu, včetně těch, které odkazují na dokumenty uložené v cloudových službách, pokud je tato URL adresa přístupná.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

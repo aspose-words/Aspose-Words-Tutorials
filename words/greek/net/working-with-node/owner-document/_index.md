@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έγγραφο Κατόχου
 
 ## Εισαγωγή
@@ -122,14 +116,3 @@ Console.WriteLine("Paragraph has a parent node: " + (para.ParentNode != null));
 
 ### Τι συμβαίνει εάν προσθέσω έναν κόμβο σε διαφορετικό έγγραφο;  
 Ένας κόμβος μπορεί να ανήκει μόνο σε ένα έγγραφο. Εάν προσπαθήσετε να τον προσθέσετε σε άλλο έγγραφο, θα χρειαστεί να δημιουργήσετε έναν νέο κόμβο στο νέο έγγραφο.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل تنسيق الصف
 
 ## مقدمة
@@ -121,14 +115,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح للمطورين بإن�
 
 ### هل من الممكن تطبيق تنسيقات مختلفة على أجزاء مختلفة من المستند؟
 بالتأكيد! يوفر Aspose.Words for .NET دعمًا شاملاً لتنسيق الأقسام والفقرات والعناصر الفردية داخل المستند.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

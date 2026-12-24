@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 문서 병합 및 비교
-
 
 ## Python용 Aspose.Words 소개
 
@@ -116,14 +109,3 @@ pip install aspose-words
 ### 도서관과 자료는 어디에서 이용할 수 있나요?
 
 도서관에 접속하여 자세한 내용을 알아보세요. [여기](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

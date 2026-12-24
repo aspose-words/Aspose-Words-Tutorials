@@ -63,10 +63,6 @@ title: استعادة مستند Word تالف باستخدام Aspose.Words –
 url: /ar/python/document-operations/recover-corrupted-word-document-with-aspose-words-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة مستند Word تالف – دليل كامل Aspose.Words
 
 هل حاولت يومًا **استعادة مستند Word تالف** وواجهت صعوبة؟ لست وحدك. سواءً كان انقطاع التيار الكهربائي قد أفسد الملف أو تحميل غير صحيح تركك بملف .docx معطوب، فأنت بحاجة إلى طريقة موثوقة لفتحه دون فقدان كل شيء. الخبر السار؟ Aspose.Words يقدم **استعادة المستند تلقائيًا** التي تتيح لك تحميل ملف تالف بأمان، وهذا الدليل يوضح لك بالضبط **كيفية فتح ملفات docx التالفة** باستخدام Python.
@@ -253,8 +249,3 @@ This is the first paragraph of the recovered document...
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

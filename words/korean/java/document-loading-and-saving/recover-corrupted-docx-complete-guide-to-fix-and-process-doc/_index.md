@@ -23,10 +23,6 @@ title: 손상된 docx 복구 – 문서 수정 및 처리 완전 가이드
 url: /ko/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 docx 복구 – 문서 수정 및 처리 완전 가이드
 
 DOCX 파일을 열었는데 갑자기 로드가 안 되는 경험을 해본 적 있나요? **recover corrupted docx** 파일을 몇 시간씩 작업한 내용을 잃지 않고 복구하는 방법이 궁금할 수 있습니다. 실제 프로젝트에서는 손상된 문서 하나가 전체 워크플로우를 멈추게 할 수 있지만, 좋은 소식은 Aspose.Words가 **enable recovery mode** 를 제공하여 파일을 정상 궤도로 되돌릴 수 있다는 점입니다.
@@ -226,8 +222,3 @@ PDF version created at: YOUR_DIRECTORY/Recovered.pdf
 질문이 있나요? 댓글을 남기거나 Aspose 공식 포럼에서 커뮤니티 예제를 확인해 보세요. 즐거운 코딩 되시고, DOCX 파일이 언제나 건강하길 바랍니다!  
 
 ![손상된 docx 복구](/images/recover-corrupted-docx.png "손상된 docx 복구 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

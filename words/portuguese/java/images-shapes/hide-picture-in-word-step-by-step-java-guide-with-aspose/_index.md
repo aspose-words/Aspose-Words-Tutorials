@@ -34,10 +34,6 @@ title: Ocultar imagem no Word – guia passo a passo em Java com Aspose
 url: /pt/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar imagem no Word – guia passo a passo em Java com Aspose
 
 Se você precisar **ocultar imagem no Word** programaticamente, este guia mostra a solução completa. Você verá como localizar uma imagem, aplicar a marcação de oculto e gravar o arquivo atualizado de volta ao disco.
@@ -174,8 +170,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Ocultar eixo de gráfico em um documento Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Mostrar/Ocultar conteúdo marcado em documento Word](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Inserir imagem embutida em documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

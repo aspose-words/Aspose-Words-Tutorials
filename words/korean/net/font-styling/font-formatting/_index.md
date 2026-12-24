@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word에서 글꼴 서식 만들기
 
 이 가이드에서는 Aspose.Words for .NET을 사용하여 Word 문서를 만들고 서식을 지정하는 간단한 예를 제공합니다. 크기, 스타일, 색상과 같은 글꼴 속성을 사용자 지정하고 문서에 텍스트를 입력하는 방법을 배우게 됩니다. 단계별 지침을 통해 초보자와 숙련된 개발자 모두 Aspose.Words를 애플리케이션에 쉽게 통합할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/font-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침 
 1. 필수 조건: 컴퓨터에 .NET이 설치되어 있는지 확인하세요.
 2. Aspose.Words를 설치하세요: 
@@ -37,13 +25,3 @@
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

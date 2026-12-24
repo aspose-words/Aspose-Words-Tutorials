@@ -9,12 +9,6 @@ url: /ko/java/document-loading-and-saving/advance-html-documents-saving-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java를 사용하여 HTML 내보내기: 고급 옵션
 
 이 튜토리얼에서는 Aspose.Words for Java를 사용하여 Word 문서에서 **HTML을 내보내는 방법**을 알아봅니다. 웹 게시를 위해 **Word를 HTML로 저장**하거나 하위 처리용 **Word를 HTML로 변환**해야 할 경우, 고급 저장 옵션을 통해 출력에 대한 세밀한 제어가 가능합니다. 각 옵션을 단계별로 살펴보고, 사용 시점을 설명하며, 이러한 설정이 차이를 만드는 실제 시나리오를 보여드립니다.
@@ -246,11 +240,3 @@ A: `SaveFormat.MHTML`과 `exportCidUrlsForMhtmlResources`를 사용하여 모든
 **마지막 업데이트:** 2025-12-19  
 **테스트 환경:** Aspose.Words for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C#에서 X509 인증서를 사용하여 워드 문서에 서명하는 방
 url: /ko/java/document-security/how-to-sign-word-document-in-c-using-an-x509-certificate/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 X509 인증서를 사용하여 워드 문서에 서명하는 방법
 
 프로그램matically **워드 문서에 서명**해야 하는 경우, 이 튜토리얼에서는 완전하고 바로 실행 가능한 솔루션을 보여줍니다. **x509 인증서 로드**를 *.pfx* 파일에서 수행하고, 서명 레벨을 구성하며, 계약에 첨부할 수 있는 표준을 준수하는 XML 서명을 생성하는 방법을 배웁니다.  
@@ -218,8 +214,3 @@ class Program
 - [워드 문서에서 디지털 서명 감지](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [워드 문서에서 서명 접근 및 검증](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [워드 문서에서 기존 서명 라인 서명](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

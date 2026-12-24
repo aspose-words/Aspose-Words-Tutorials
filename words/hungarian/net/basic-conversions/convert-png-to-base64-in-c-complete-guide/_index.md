@@ -24,12 +24,6 @@ title: PNG átalakítása Base64-re C#-ban – Teljes útmutató
 url: /hu/net/basic-conversions/convert-png-to-base64-in-c-complete-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG átalakítása Base64-re C#‑ban – Teljes útmutató
 
 Valaha is szükséged volt **PNG‑t Base64‑re konvertálni**, de nem tudtad, hol kezdjed? Nem vagy egyedül; sok fejlesztő ütközik ebbe a falba, amikor közvetlenül szeretne képeket beágyazni HTML‑be vagy CSS‑be. A jó hír, hogy a megoldás meglehetősen egyszerű, ha ismered a helyes lépéseket.
@@ -207,8 +201,3 @@ Most már tudod, hogyan **convert PNG to Base64** C#‑ban a teljes folyamat sor
 Innen tovább felfedezheted a képek futás közbeni átméretezését, a generált data‑URI‑k gyorsítótárazását, vagy akár SVG‑helyettesítők létrehozását. Bármelyik irányt is választod, a fenti minta szilárd alapot nyújt minden olyan szituációhoz, ahol **image stream to base64** átalakításra és közvetlen beágyazásra van szükség.
 
 Van valami saját csavard a munkafolyamatban? Lehet, hogy WebAssembly‑vel vagy Blazor‑ral dolgozol – oszd meg kísérleteidet a kommentekben. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

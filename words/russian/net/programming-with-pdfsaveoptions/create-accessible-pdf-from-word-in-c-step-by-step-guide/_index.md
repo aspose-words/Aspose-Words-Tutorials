@@ -24,10 +24,6 @@ title: Создание доступного PDF из Word в C# – поша�
 url: /ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание доступного PDF из Word на C# – Полное руководство
 
 Нужно **создать доступный pdf** из файла Word? В этом руководстве мы покажем, как **конвертировать Word в pdf** с помощью Aspose.Words, соблюдая строгий стандарт доступности PDF/UA‑1. Независимо от того, создаёте ли вы портал, ориентированный на соответствие требованиям, или просто хотите, чтобы каждый пользователь мог читать ваши документы, нижеуказанные шаги преобразуют .docx в полностью размеченный PDF за несколько строк кода C#.
@@ -200,8 +196,3 @@ pdfSaveOptions.FontEmbeddingMode = FontEmbeddingMode.EmbedAll;
 Если этот гид оказался полезным, поделитесь им, оставьте комментарий со своими советами или изучите другие руководства Aspose.Words по **saving Word as PDF**, **PDF/UA validation** и **document automation**. Приятного кодинга и наслаждайтесь созданием действительно доступных документов!  
 
 ![Пример создания доступного pdf](image-placeholder.png "Пример создания доступного pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

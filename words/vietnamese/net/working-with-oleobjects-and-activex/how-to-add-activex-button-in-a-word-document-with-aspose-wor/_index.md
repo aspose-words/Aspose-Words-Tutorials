@@ -57,10 +57,6 @@ title: Cách thêm nút ActiveX vào tài liệu Word bằng Aspose.Words
 url: /vi/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm nút ActiveX vào tài liệu Word bằng Aspose.Words
 
 Nếu bạn cần **cách thêm ActiveX** vào các điều khiển trong một tệp Word được tạo, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn sẽ học cách **chèn nút ActiveX** một cách lập trình, bắt đầu từ **tạo tài liệu Word trống** và kết thúc bằng một tệp đã lưu có thể mở trong Microsoft Word.
@@ -217,8 +213,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Tạo tài liệu Word với Header và Footer bằng Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Tạo tài liệu Word với Table bằng Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

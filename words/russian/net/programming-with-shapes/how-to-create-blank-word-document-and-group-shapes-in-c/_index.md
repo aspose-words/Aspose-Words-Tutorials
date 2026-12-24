@@ -35,10 +35,6 @@ title: Как создать пустой документ Word и сгрупп�
 url: /ru/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пустой документ Word и сгруппировать фигуры в C#
 
 Если вам нужно **create blank Word document** программно, это руководство покажет, как это сделать. Вы увидите, как **add rectangle shape**, **insert image shape**, и **group multiple shapes**, чтобы они вели себя как один объект, когда вы позже **add image to Word**.
@@ -226,8 +222,3 @@ class Program
 
 - [Создание групповой фигуры в документе Word с помощью Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Вставка встроенного изображения в документ Word с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

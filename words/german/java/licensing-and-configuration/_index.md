@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lizenzierung und Konfiguration
 
 Im Bereich der Java-Dokumentenverarbeitung ist Aspose.Words ein hervorragendes Toolkit. Egal, ob Sie ein erfahrener Entwickler sind oder gerade erst in die Welt der Java-Programmierung einsteigen, das Verständnis der Nuancen der Lizenzierung und Konfiguration von Aspose.Words ist entscheidend. Dieser Artikel bietet Ihnen einen umfassenden Leitfaden zur Lizenzierung und Konfiguration von Aspose.Words für Java, damit Sie dessen volles Potenzial optimal nutzen können.
@@ -51,13 +45,3 @@ Erfahren Sie Schritt für Schritt, wie Sie die Lizenzierung für Aspose.Words f�
 
 ### [DocumentConfig in Java erstellen – Fehlende Schriftarten mit Aspose.Words nachverfolgen](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 Erfahren Sie, wie Sie mit DocumentConfig fehlende Schriftarten erkennen und verwalten, um Dokumente korrekt zu rendern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

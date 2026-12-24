@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usa il carattere spazio per livello per l'indentazione dell'elenco
 
 ## Introduzione
@@ -113,14 +107,3 @@ Sì, puoi modificare le impostazioni di formattazione e rientro dell'elenco in q
 
 ### Quali altri formati di documento supportano le impostazioni di rientro degli elenchi?
 Oltre ai file di testo, le impostazioni di rientro degli elenchi possono essere applicate anche ad altri formati, quali DOCX, PDF e HTML, quando si utilizza Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

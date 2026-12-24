@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med Pdfloadoptions
 
 Aspose.Words för .NET-handledningarna om ordbehandling med PDFLoadOptions är en värdefull resurs för utvecklare som arbetar med ordbehandling med PDF-filer i sina applikationer. Dessa handledningar ger en detaljerad översikt över hur man använder PDFLoadOptions-klassen för att anpassa inläsningen av PDF-filer.
@@ -26,14 +20,3 @@ Med dessa handledningar kommer du att kunna optimera processen att ladda PDF-fil
 | --- | --- |
 | [Ladda krypterad PDF](./load-encrypted-pdf/) Lär dig hur du laddar krypterade PDF-filer med Aspose.Words för .NET med vår steg-för-steg-handledning. Bemästra PDF-kryptering och dekryptering på nolltid. |
 | [Ladda sidintervall för PDF](./load-page-range-of-pdf/) | Lär dig hur du laddar specifika sidintervall från en PDF med Aspose.Words för .NET i den här omfattande steg-för-steg-handledningen. Perfekt för .NET-utvecklare. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

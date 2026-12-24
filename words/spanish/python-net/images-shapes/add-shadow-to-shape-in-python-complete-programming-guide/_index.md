@@ -50,10 +50,6 @@ title: Añadir sombra a una forma en Python – Guía completa de programación
 url: /es/python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar sombra a una forma en Python – Guía completa de programación
 
 ¿Alguna vez te has preguntado **cómo agregar sombra a una forma** en un documento de Word cuando automatizas informes? No eres el único. Añadir una sombra sutil puede hacer que un rectángulo destaque, convirtiendo un bloque de texto aburrido en una pista visual que atrae la mirada del lector.  
@@ -205,8 +201,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Crear forma rectangular en Word con Aspose.Words – Guía paso a paso](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Crear documento Word Java – Agregar forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

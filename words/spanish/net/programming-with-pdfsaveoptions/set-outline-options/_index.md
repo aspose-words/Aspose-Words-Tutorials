@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer opciones de esquema en un documento PDF
 
 ## Introducción
@@ -109,14 +103,3 @@ Sí, puedes eliminar los contornos usando un software de edición de PDF, pero e
 ### ¿Qué otras opciones de guardado de PDF puedo configurar con Aspose.Words?
 
 Aspose.Words ofrece varias opciones, como configurar el nivel de conformidad con PDF, incrustar fuentes y ajustar la calidad de la imagen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

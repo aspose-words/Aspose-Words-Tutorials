@@ -7,14 +7,7 @@
 "weight": 810
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met Markdown
-
 
 Tekstverwerking met Markdown biedt een uitgebreide bron om te leren werken met het Markdown-formaat met behulp van de Aspose.Words voor .NET-bibliotheek. Tutorials bieden gedetailleerde uitleg, volledige broncode en praktische voorbeelden voor het bewerken en genereren van Markdown-documenten, inclusief het importeren van Markdown-bestanden, het converteren van Word-documenten naar Markdown, het aanpassen van de Markdown-stijl, het exporteren naar PDF, andere formaten en nog veel meer. Deze bron is essentieel voor ontwikkelaars die Markdown met Aspose.Words voor .NET onder de knie willen krijgen en de geavanceerde functies voor het genereren van tekstgebaseerde content volledig willen benutten.
 
@@ -40,13 +33,3 @@ Tekstverwerking met Markdown biedt een uitgebreide bron om te leren werken met h
 | [Markdown-document lezen](./read-markdown-document/) Leer hoe u Markdown-documenten kunt lezen en bewerken met Aspose.Words voor .NET met deze gedetailleerde, stapsgewijze tutorial. Perfect voor ontwikkelaars van alle niveaus. |
 | [Nadruk](./emphases/) | Leer hoe je benadrukte tekst in Markdown maakt met Aspose.Words voor .NET. Deze handleiding behandelt de stijlen vet, cursief en gecombineerd, met stapsgewijze instructies. |
 | [Gebruik waarschuwingsbron](./use-warning-source/) | Leer Aspose.Words voor .NET met deze stapsgewijze handleiding over het gebruik van de klasse WarningSource voor het verwerken van Markdown-waarschuwingen. Perfect voor C#-ontwikkelaars. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

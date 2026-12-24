@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jaga Meja Tetap Bersama
 
 ## Perkenalan
@@ -101,14 +95,3 @@ Anda dapat memulai dengan uji coba gratis dari [Di Sini](https://releases.aspose
 
 ### Bisakah saya menerapkan format lain ke tabel sembari tetap menyatukannya?  
 Tentu saja! Anda dapat memformat tabel sesuai kebutuhan sambil memastikannya tetap menyatu dalam satu halaman.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

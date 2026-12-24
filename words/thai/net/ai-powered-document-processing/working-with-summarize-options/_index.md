@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับตัวเลือกการสรุป
 
 ## การแนะนำ
@@ -124,14 +118,3 @@ Aspose.Words เน้นจัดการเอกสาร Word เป็น�
 
 ### หากฉันประสบปัญหาต้องทำอย่างไร?
 หากคุณประสบปัญหาหรือมีคำถาม โปรดไปที่ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/words/8/) เพื่อเป็นแนวทาง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

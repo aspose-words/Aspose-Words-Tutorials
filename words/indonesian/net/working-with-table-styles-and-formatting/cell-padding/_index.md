@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Sel Tabel Kata dengan Padding di Aspose.Words
 
 Aspose.Words untuk .NET membuat bekerja dengan dokumen Word menjadi mudah! Tutorial ini menunjukkan cara membuat tabel Word dengan sel berformat yang menyertakan padding khusus. Dengan menggunakan `DocumentBuilder` kelas, Anda dapat dengan mudah menentukan padding untuk sel tabel dan menambahkan konten yang diformat secara profesional. Baik Anda mengotomatiskan pembuatan laporan, membuat tabel yang rumit, atau membuat templat Word, Aspose.Words untuk .NET memastikan tugas Anda efisien dan mudah.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 Untuk menjalankan contoh dan menggunakan Aspose.Words untuk .NET, ikuti langkah-langkah berikut:  
 
@@ -46,12 +34,3 @@ Untuk menjalankan contoh dan menggunakan Aspose.Words untuk .NET, ikuti langkah-
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

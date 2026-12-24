@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoud in Word-documenten verwijderen en verfijnen
-
 
 ## Inleiding tot het verwijderen en verfijnen van inhoud in Word-documenten
 
@@ -150,14 +143,3 @@ Gebruik de `save` methode op het documentobject, waarbij het pad naar het uitvoe
 ### Waar kan ik de Aspose.Words voor Python-documentatie vinden?
 
 Gedetailleerde documentatie en API-referenties vindt u op [Aspose.Words voor Python-documentatie](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

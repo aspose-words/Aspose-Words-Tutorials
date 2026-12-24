@@ -24,10 +24,6 @@ title: Δημιουργία εγγράφου Word με σκιασμένο ορθ
 url: /el/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου Word με Ορθογώνιο με Σκιά – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **δημιουργήσετε έγγραφο word** που να φαίνεται λίγο πιο επαγγελματικό από μια απλή σελίδα κειμένου; Ίσως να φτιάχνετε ένα πρότυπο αναφοράς ή ένα φυλλάδιο και ένα απλό ορθογώνιο με ήπια σκιά να κάνει τη δουλειά. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από το πώς να εισάγετε ένα σχήμα ορθογωνίου, να ενεργοποιήσετε τη σκιά και να προσαρμόσετε το χρώμα, το θολό και τις μετατοπίσεις — όλα με C# και Aspose.Words.
@@ -164,8 +160,3 @@ class ShadowRectangleDemo
 - **Αποθηκεύσαμε το αρχείο**, έτοιμο για διανομή.
 
 Τώρα έχετε μια σταθερή βάση για να προσθέτετε οπτικό στυλ σε οποιοδήποτε έργο αυτοματοποίησης του Word. Έχετε περισσότερες ιδέες; Αφήστε ένα σχόλιο και ας συνεχίσουμε τη συζήτηση. Καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

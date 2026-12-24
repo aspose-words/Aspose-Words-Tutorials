@@ -38,10 +38,6 @@ title: Set placeholder text in a Word content control with C#
 url: /java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set placeholder text in a Word content control with C#
 
 If you need to **set placeholder text** in a Word document programmatically, this guide shows you exactly how to do it. Using Aspose.Words for .NET you can create a custom tag, insert a plain‑text control, and add placeholder to tag so the document is ready for user input.
@@ -227,17 +223,10 @@ Run the program with `dotnet run`. After execution, open `output.docx` to verify
 * **Customize appearance** – Use `sdt.Font` to change font size, color, or style inside the control.  
 * **Bind to XML data** – Explore `sdt.XmlMapping` if you need the control to map
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

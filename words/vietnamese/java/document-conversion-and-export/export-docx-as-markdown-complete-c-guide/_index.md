@@ -24,10 +24,6 @@ title: Xuất DOCX sang Markdown – Hướng dẫn C# toàn diện
 url: /vi/java/document-conversion-and-export/export-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất DOCX thành Markdown – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **export DOCX as markdown** nhưng không chắc nên gọi API nào? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi họ muốn có một bản biểu diễn sạch sẽ, thân thiện với hệ thống kiểm soát phiên bản của tệp Word.  
@@ -227,8 +223,3 @@ Từ đây bạn có thể khám phá các kịch bản nâng cao hơn—như t�
 Sẵn sàng nâng cấp? Hãy thử chuyển đổi một DOCX có bảng phức tạp, sau đó thử nghiệm `ExportTableAsHtml` để thấy sự khác biệt, hoặc đưa markdown đã tạo vào một trình tạo site tĩnh như Hugo. Các khả năng là vô hạn, và quy trình làm việc của bạn sẽ mượt mà hơn qua mỗi lần lặp.
 
 Chúc lập trình vui vẻ, và hy vọng markdown của bạn luôn sạch sẽ như code của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

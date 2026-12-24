@@ -67,23 +67,11 @@ og_description: Удалите границу области построени�
 og_image_alt: Руководство, показывающее документ Word со столбчатой диаграммой, у которой скрыта граница области построения, но линии осей остаются видимыми, с использованием Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрыть границу области построения в столбчатой диаграмме с помощью Aspose.Words
 В этом руководстве вы узнаете, как создать документ Word, вставить столбчатую диаграмму, заполнить её примерными данными, а затем скрыть границу области построения диаграммы, оставив линии осей видимыми. Пошаговый код демонстрирует каждую операцию и заканчивается сохранением документа, чтобы вы могли сразу увидеть результат.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -123,12 +111,3 @@ A: Да, свойство `Stroke` независимо от `ChartType`, поэ
 
 **Q: После вызова `columnChart.Series.Clear()` нужно ли обновлять диаграмму перед сохранением документа?**  
 A: Дополнительное обновление не требуется; очистка серий и добавление новой автоматически обновляют диаграмму внутри, а `wordDoc.Save(...)` записывает текущее состояние в файл .docx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec les propriétés du document
 
 Les tutoriels Aspose.Words pour .NET sur le traitement de texte avec les propriétés de document offrent un aperçu détaillé de la gestion des propriétés de document dans vos projets. Dans ces tutoriels, vous apprendrez à accéder, modifier et supprimer des propriétés telles que le titre, l'auteur, les mots-clés, etc., pour personnaliser vos documents Word. Vous apprendrez également à ajouter des propriétés personnalisées pour répondre à vos besoins spécifiques.
@@ -33,13 +27,3 @@ Que vous soyez un développeur débutant ou expérimenté, les didacticiels Aspo
 | [Convertir entre les unités de mesure](./convert-between-measurement-units/) | Apprenez à convertir les unités de mesure dans Aspose.Words pour .NET. Suivez notre guide étape par étape pour définir les marges, les en-têtes et les pieds de page de vos documents en pouces et en points. |
 | [Utiliser des caractères de contrôle](./use-control-characters/) | Découvrez comment automatiser les tâches de vos documents Word avec Aspose.Words pour .NET. Ce guide couvre la configuration, le remplacement de texte et bien plus encore, pour un flux de travail efficace. |
 | [Comment compter les pages d'un document Word – Récupérer et compter](./how-to-count-pages-in-a-word-document-recover-count/) | Apprenez à compter le nombre de pages d'un document Word avec Aspose.Words pour .NET, étape par étape. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

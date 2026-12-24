@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Figyelmeztetés forrásának használata
 
 ## Bevezetés
@@ -114,14 +108,3 @@ Igen, testreszabhatja a figyelmeztetések kezelését a következő megvalósít
 
 ### Hogyan menthetek el egy dokumentumot különböző formátumokban az Aspose.Words használatával?
 A dokumentumokat különféle formátumokban (például DOCX, PDF, Markdown) mentheti a `Save` a módszer `Document` osztály, paraméterként megadva a kívánt formátumot.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

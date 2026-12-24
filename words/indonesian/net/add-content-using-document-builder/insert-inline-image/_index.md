@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Gambar Sebaris dalam Dokumen Word menggunakan Aspose.Words
 Contoh ini menunjukkan cara memasukkan gambar sebaris ke dalam dokumen Word menggunakan pustaka Aspose.Words untuk .NET. Dengan memanfaatkan `DocumentBuilder` kelas, Anda dapat dengan mudah memposisikan dan menyisipkan gambar di lokasi kursor saat ini dalam dokumen Anda. Panduan ini menyediakan implementasi langsung untuk membantu Anda memulai penanganan gambar dalam dokumen Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-inline-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 1. Instal Aspose.Words untuk .NET:
    - Gunakan NuGet Package Manager di Visual Studio.
@@ -38,17 +26,6 @@ Contoh ini menunjukkan cara memasukkan gambar sebaris ke dalam dokumen Word meng
      using Aspose.Words.Drawing;
      ```
 
-
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

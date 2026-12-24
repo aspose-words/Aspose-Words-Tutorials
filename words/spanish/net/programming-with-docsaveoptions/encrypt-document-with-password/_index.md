@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cifrar documento con contraseña
 
 ## Introducción
@@ -112,14 +106,3 @@ Sí, al guardar el documento sin especificar una contraseña, puede eliminar la 
 
 ### ¿Qué tan seguro es el cifrado proporcionado por Aspose.Words para .NET?
 Aspose.Words para .NET utiliza estándares de cifrado sólidos, lo que garantiza que sus documentos estén bien protegidos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: إنشاء ملف PDF قابل للوصول – تحويل Word إلى PD
 url: /ar/python/document-conversion/create-accessible-pdf-convert-word-to-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول – تحويل Word إلى PDF باستخدام Python
 
 هل تساءلت يومًا كيف يمكنك **إنشاء PDF قابل للوصول** مباشرةً من مستند Word دون التعامل مع إعدادات غامضة؟ لست وحدك. سواء كنت بحاجة إلى تلبية معايير PDF/UA‑2 لعقد حكومي أو ترغب فقط في أن يتمكن كل مستخدم من قراءة تقاريرك دون أي عوائق، فإن العملية قد تكون بسيطة بشكل مدهش.
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 - [إنشاء PDF قابل للوصول من Word – التحويل إلى PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [إنشاء PDF قابل للوصول – دليل خطوة بخطوة للامتثال PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

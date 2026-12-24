@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng cấp phép cho Aspose.Words cho Java
-
 
 Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình áp dụng cấp phép cho Aspose.Words for Java. Cấp phép là điều cần thiết để mở khóa toàn bộ tiềm năng của Aspose.Words và đảm bảo rằng ứng dụng của bạn có thể sử dụng mà không có bất kỳ hạn chế nào. Chúng tôi sẽ cung cấp cho bạn mã nguồn cần thiết và hướng dẫn bạn cách thiết lập cấp phép hiệu quả.
 
@@ -111,7 +104,6 @@ Sau khi áp dụng giấy phép, hãy kiểm tra kỹ ứng dụng Aspose.Words 
 
 Trong hướng dẫn này, chúng tôi đã đề cập đến các bước thiết yếu để áp dụng cấp phép cho Aspose.Words for Java. Cấp phép là điều cần thiết để mở khóa toàn bộ tiềm năng của thư viện mạnh mẽ này. Bây giờ, bạn có thể tạo, chỉnh sửa và thao tác các tài liệu Word trong các ứng dụng Java của mình một cách liền mạch.
 
-
 ## Câu hỏi thường gặp
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Words dành cho Java?
@@ -130,15 +122,3 @@ Aspose.Words for Java được cập nhật thường xuyên để đảm bảo 
 Có, bạn có thể tìm thấy các dự án mẫu và ví dụ mã trong tài liệu Aspose.Words for Java.
 
 Bây giờ bạn đã hiểu toàn diện về việc áp dụng cấp phép cho Aspose.Words for Java, bạn có thể bắt đầu tận dụng các tính năng mạnh mẽ của nó để xử lý tài liệu trong các ứng dụng Java của mình.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

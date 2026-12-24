@@ -37,10 +37,6 @@ title: Voetnootafstand wijzigen in DOCX – Complete gids
 url: /nl/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voetnootafstand wijzigen in DOCX – Complete gids
 
 Heb je ooit moeten **voetnootafstand wijzigen** in een Word‑document, maar wist je niet waar je moest beginnen? Je bent niet de enige. Of je nu een scriptie perfectioneert of een contract aanpast, het precies goed krijgen van die voetnootseparator kan een groot verschil maken.  
@@ -221,8 +217,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Asian alinea‑spatiëring en inspringingen wijzigen in Word‑document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Asian alinea‑spatiëring en inspringingen wijzigen](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Asian alinea‑spatiëring en inspringingen wijzigen](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

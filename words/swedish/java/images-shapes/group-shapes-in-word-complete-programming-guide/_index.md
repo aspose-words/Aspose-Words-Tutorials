@@ -50,10 +50,6 @@ title: Gruppera former i Word – komplett programmeringsguide
 url: /sv/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppera former i Word – komplett programmeringsguide
 
 Om du behöver **gruppera former i Word**, går den här handledningen dig igenom hela processen med Java och Aspose.Words. Du kommer att lära dig hur du **skapar ett tomt Word-dokument**, **skapar en rektangelform**, **sätter formens dimensioner**, och slutligen **grupperar flera former** så att de beter sig som ett enda objekt.
@@ -230,8 +226,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Använda dokumentformer i Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Skapa Word‑dokument Java – Lägg till rektangelform med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

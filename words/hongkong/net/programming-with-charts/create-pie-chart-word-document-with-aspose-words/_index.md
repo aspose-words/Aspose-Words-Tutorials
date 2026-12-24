@@ -49,10 +49,6 @@ title: 使用 Aspose.Words 建立含圓餅圖的 Word 文件
 url: /zh-hant/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 建立餅圖 Word 文件
 
 如果您需要以程式方式 **create pie chart Word document**，本教學將會一步步示範。我們會說明如何插入圖表、**customize pie chart colors**，以及使用 Aspose.Words for .NET **change pie slice color**。
@@ -232,8 +228,3 @@ namespace PieChartWordDemo
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

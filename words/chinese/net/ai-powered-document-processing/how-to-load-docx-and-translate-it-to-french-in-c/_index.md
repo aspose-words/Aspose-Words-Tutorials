@@ -32,10 +32,6 @@ title: 如何在 C# 中加载 docx 并将其翻译成法语
 url: /zh/net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中加载 docx 并将其翻译成法语
 
 如果您需要 **how to load docx** 文件并将其翻译成其他语言，本指南展示了完整的工作流程。您将看到一个实用的 *translate word document* 示例，该示例通过单个 C# 程序运行，使您能够在不离开 IDE 的情况下自动化多语言内容。
@@ -264,8 +260,3 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 - [如何在 C# 中使用 AI 将 docx 翻译成法语](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [如何在 C# 中加载 DOCX – 完整指南](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [如何在 C# 中重写文档 – 加载、提取和编辑 DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

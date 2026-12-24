@@ -52,10 +52,6 @@ title: Aspose.Words for Java を使用して Word のチャートに影を設定
 url: /ja/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java を使用して Word チャートに影を設定する方法
 
 Word チャートに影を設定する方法をすぐに知りたい場合は、このガイドが Aspose.Words for Java を使用した正確な手順を示します。**Word ドキュメントの読み込み**方法、最初のチャートの取得方法、そして影効果とカスタム枠線の両方を適用する方法を学びます。
@@ -227,8 +223,3 @@ for (Shape shape : charts) {
 - [Aspose.Words for Java を使用して縦棒グラフを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [Java で Word ドキュメントを作成 – 影効果付き長方形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java の LoadOptions の設定方法](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

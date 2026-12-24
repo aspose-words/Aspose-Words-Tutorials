@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테이블 처리가 더욱 간편해졌습니다
-
 
 Aspose.Words for Java는 표 처리를 위한 포괄적인 API 세트를 제공하여 개발자가 Word 문서에서 표를 효율적으로 생성, 조작 및 서식 지정할 수 있도록 지원합니다. Aspose.Words를 사용하면 개발자는 행과 열을 쉽게 추가 또는 제거하고, 셀을 병합 및 분할하고, 셀 속성을 설정하고, 메일 병합을 사용하여 표에 데이터를 동적으로 채울 수 있습니다.
 
@@ -29,7 +22,6 @@ Java용 Aspose.Words를 사용하여 테이블을 처리하면 다음과 같은 
 * 사용하기 쉬운 API
 * 다양한 문서 형식 지원
 * 고성능 및 확장성
-
 
 ## 테이블 처리 튜토리얼
 
@@ -47,13 +39,3 @@ Aspose.Words for Java를 사용하여 문서에 표와 행을 만드는 방법�
 Aspose.Words for Java를 사용하여 문서의 표 서식을 지정하는 기술을 익혀 보세요. 정확한 표 서식 지정을 위한 단계별 지침과 소스 코드 예제를 살펴보세요.
 ### [목차 세대](./table-contents-generation/)
 Aspose.Words for Java를 사용하여 동적 목차를 만드는 방법을 알아보세요. 단계별 안내와 소스 코드 예제를 통해 목차 생성을 마스터하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

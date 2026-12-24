@@ -9,12 +9,6 @@ url: /de/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So entfernen Sie Fußzeilen aus Word‑Dokumenten mit Aspose.Words für Java
 
 ## Einführung in Aspose.Words für Java
@@ -141,11 +135,3 @@ Wir haben alles behandelt, was Sie benötigen, um **Fußzeilen aus Word**‑Doku
 **Zuletzt aktualisiert:** 2026-01-06  
 **Getestet mit:** Aspose.Words für Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

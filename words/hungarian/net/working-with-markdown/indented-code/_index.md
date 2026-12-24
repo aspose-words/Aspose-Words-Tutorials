@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behúzott kód
 
 ## Bevezetés
@@ -104,14 +98,3 @@ Igen, testreszabhatja a stílust különféle formázási beállításokkal, bel
 
 ### Hogyan tudom megnyitni a mentett dokumentumot a létrehozása után?  
 A dokumentumot bármilyen szövegszerkesztővel, például a Microsoft Worddel vagy kompatibilis szoftverrel megnyithatja a formázott tartalom megtekintéséhez.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

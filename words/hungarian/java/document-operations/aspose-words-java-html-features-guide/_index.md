@@ -12,12 +12,6 @@ url: /hu/java/document-operations/aspose-words-java-html-features-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átfogó HTML funkciók az Aspose.Words for Java-val: Fejlesztői útmutató
 
 ## Bevezetés
@@ -309,11 +303,3 @@ A: A visszahívás implementációjának szálbiztosnak kell lennie, ha párhuza
 **Utolsó frissítés:** 2026-02-06  
 **Tesztelve:** Aspose.Words for Java 25.3  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

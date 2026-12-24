@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตำแหน่งเคอร์เซอร์ในเอกสาร Word
 
 ## การแนะนำ
@@ -145,15 +139,3 @@ Aspose.Words เสนอให้ทดลองใช้งานฟรี แ
 ### ฉันสามารถค้นหาเอกสารสำหรับ Aspose.Words ได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมสำหรับ Aspose.Words สำหรับ .NET ได้ [ที่นี่](https://reference-aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

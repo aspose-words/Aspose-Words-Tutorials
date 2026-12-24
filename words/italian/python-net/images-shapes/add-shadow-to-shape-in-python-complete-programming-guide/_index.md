@@ -49,10 +49,6 @@ title: Aggiungi ombra a una forma in Python – Guida completa alla programmazio
 url: /it/python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere Ombra a Forma in Python – Guida Completa alla Programmazione
 
 Ti sei mai chiesto **come aggiungere l'ombra a una forma** a un documento Word quando automatizzi i report? Non sei l'unico. Aggiungere un'ombra leggera può far risaltare un rettangolo, trasformando un blocco di testo noioso in un'indicazione visiva che attira l'occhio del lettore.  
@@ -204,8 +200,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Crea forma rettangolare in Word con Aspose.Words – Guida passo‑passo](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Crea Documento Word Java – Aggiungi Forma Rettangolare con Effetto Ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

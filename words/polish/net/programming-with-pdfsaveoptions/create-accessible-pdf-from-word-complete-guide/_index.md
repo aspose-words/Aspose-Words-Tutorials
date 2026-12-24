@@ -22,10 +22,6 @@ title: Utwórz dostępny PDF z Worda – kompletny przewodnik
 url: /pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dostępny PDF z Word – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **create accessible PDF** z dokumentu Word, ale nie byłeś pewien, które ustawienia zmienić? Nie jesteś sam. Wielu programistów napotyka problem, gdy odkrywają, że zwykły eksport PDF często pozostawia użytkowników czytników ekranu w ciemności.  
@@ -196,8 +192,3 @@ Jeśli jesteś gotowy na dalsze kroki, spróbuj eksperymentować z:
 Pamiętaj, że dostępny PDF to nie tylko miły dodatek — to wymóg dla inkluzywnego oprogramowania. Spróbuj, dostosuj opcje do swojego projektu i pozwól użytkownikom cieszyć się treścią, która działa dla wszystkich.
 
 Miłego kodowania i niech Twoje PDF-y zawsze będą czytelne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

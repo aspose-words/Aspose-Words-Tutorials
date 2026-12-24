@@ -37,10 +37,6 @@ title: Cómo agregar SDT en C# – guía completa para marcadores de posición d
 url: /es/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar SDT en C# – guía completa para marcadores de posición en Word
 
 Si necesitas **how to add sdt** en un archivo Word, este tutorial te muestra los pasos exactos usando Aspose.Words para .NET. Al final de la guía podrás **create word placeholder** etiquetas que permiten a los usuarios finales escribir directamente en un documento, y comprenderás cómo **insert plain text control** de manera fiable.
@@ -226,8 +222,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cómo crear rangos editables en documentos de solo lectura usando Aspose.Words para Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Agregar marcadores en Word con Aspose.Words para Java – Insertar, actualizar, eliminar](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

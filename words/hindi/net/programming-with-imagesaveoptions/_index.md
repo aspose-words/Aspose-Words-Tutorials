@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज के साथ शब्द प्रसंस्करण saveoptions
 
 इमेजसेवऑप्शन के साथ वर्ड प्रोसेसिंग पर .NET ट्यूटोरियल के लिए Aspose.Words आपको अपने वर्ड डॉक्यूमेंट में एडवांस्ड इमेज मैनिपुलेशन फीचर को मास्टर करने में मदद करेगा। ये स्टेप-बाय-स्टेप ट्यूटोरियल आपको इमेज सेविंग ऑप्शन का उपयोग करने में मार्गदर्शन करेंगे, जिसमें कंप्रेस करना, इमेज फॉर्मेट चुनना, इमेज क्वालिटी सेट करना और बहुत कुछ शामिल है। आप सीखेंगे कि डॉक्यूमेंट बनाते या कन्वर्ट करते समय इमेज प्रोसेसिंग को कैसे कस्टमाइज़ किया जाए, जिससे आपको अपनी वर्ड फाइलों में इमेज के दिखने और आकार पर सटीक नियंत्रण मिलेगा।
@@ -32,13 +26,3 @@
 | [docx को PNG में बदलें – पूर्ण चरण‑दर‑चरण गाइड](./convert-docx-to-png-complete-step-by-step-guide/) | .NET के लिए Aspose.Words का उपयोग करके docx फ़ाइल को PNG छवि में बदलने की पूरी चरण‑दर‑चरण गाइड। |
 
 | [Word को PNG में बदलते समय रिज़ॉल्यूशन सेट करना – पूर्ण गाइड](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | C# में Aspose.Words का उपयोग करके Word दस्तावेज़ को PNG में बदलते समय रिज़ॉल्यूशन कैसे सेट करें, इस पूर्ण गाइड में सीखें। |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

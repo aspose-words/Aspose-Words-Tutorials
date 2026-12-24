@@ -34,10 +34,6 @@ title: كيفية إنشاء مستند Word مع عناصر التحكم في �
 url: /ar/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word مع عناصر تحكم المحتوى في C#
 
 إذا كنت بحاجة إلى **إنشاء مستند Word** يتضمن عناصر تحكم محتوى منظمة، يوضح لك هذا الدليل كيفية إضافة علامة نصية عادية، **تعيين نص العنصر النائب**، و**حفظ المستند كملف docx** باستخدام Aspose.Words for .NET. المثال قابل للتنفيذ بالكامل ويظهر النهج الموصى به لإنشاء مستندات Word برمجيًا.
@@ -240,8 +236,3 @@ class Program
 - [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [إنشاء مستند Word مع الترويسة والتذييل باستخدام Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

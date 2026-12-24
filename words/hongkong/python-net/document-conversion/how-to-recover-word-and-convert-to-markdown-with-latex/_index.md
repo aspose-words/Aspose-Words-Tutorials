@@ -33,10 +33,6 @@ title: 如何恢復 Word 並以 LaTeX 轉換為 Markdown
 url: /zh-hant/python/document-conversion/how-to-recover-word-and-convert-to-markdown-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何恢復 Word 並轉換為帶 LaTeX 的 Markdown
 
 如果您需要 **how to recover Word** 無法開啟的檔案，本教學提供單一檔案解決方案，同時將文件轉換為 Markdown，並將每個公式匯出為 LaTeX。無論來源的 `.docx` 部分損毀或只是需要變更格式，以下步驟都能讓您在幾分鐘內取得乾淨的 `.md` 檔案。
@@ -179,8 +175,3 @@ $$
 以下教學涵蓋與本指南密切相關的主題，建立在所示技術之上。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
 - [將 Word 轉換為 Markdown（C#） – 匯出公式為 LaTeX](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

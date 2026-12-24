@@ -21,10 +21,6 @@ title: DOCXファイルの復元方法 – ステップバイステップ Java �
 url: /ja/java/document-loading-and-saving/how-to-recover-docx-files-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX ファイルの復元方法 – 完全 Java ガイド
 
 開けない **docx の復元方法** について考えたことはありませんか？同僚が送ってきた Word 文書がエクスプローラでは正常に見えるのに、Word を開くとすぐにクラッシュすることがあります。特に内容が時間に追われている場合は苛立ちますよね。朗報です。Aspose.Words for Java を使えば、**リカバリーモードを設定**し、**破損した Word ファイルを修復**し、**復元されたドキュメントを保存**することが簡単にできます。
@@ -183,8 +179,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".docx"))) {
 *コーディングを楽しんで、すべての DOCX ファイルが健全でありますように！*
 
 ![docx の復元方法](/images/how-to-recover-docx.png "Aspose.Words を使用した docx の復元方法のイラスト")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

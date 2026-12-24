@@ -35,10 +35,6 @@ title: Python으로 그림자 모양이 있는 빈 Word 문서 만들기
 url: /ko/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 그림자 효과가 있는 도형으로 빈 Word 문서 만들기
 
 빈 Word 문서를 **생성**하고 사용자 지정 그래픽을 추가해야 하는 경우, 이 가이드가 해결책을 제공합니다. **Word에 도형 삽입**, **외부 그림자 도형 적용**, 그리고 마지막으로 **Python을 사용해 PDF로 저장**하는 과정을 단계별로 안내합니다.
@@ -193,8 +189,3 @@ Happy coding!
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 심도 있게 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Aspose.Wordsでドキュメントをメールマージする方法
 url: /ja/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用したドキュメントのメールマージ方法
 
 Word テンプレートにデータを **メールマージの方法** で挿入する必要がある場合、このガイドではエンドツーエンドの完全なソリューションを示します。マージされたドキュメントファイルの作成、バルクプレースホルダーの置換、見出し単位での大きな DOCX の分割を、すべて Aspose.Words LowCode API で実現できます。
@@ -248,7 +244,6 @@ All operations completed successfully.
 
 サンプルはご自身のテンプレート、データモデル、フォルダー構成に合わせて自由にカスタマイズしてください。自動化を楽しんでください！
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
@@ -256,8 +251,3 @@ All operations completed successfully.
 - [Aspose.Words で docx ファイルのプレースホルダーを置換する方法](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [C# で Mail Merge と DOCX の PDF 変換を行う完全ガイド](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Aspose.Words for Java を使用して複数の DOCX ファイルをマージする方法](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

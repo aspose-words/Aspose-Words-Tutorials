@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Selectievakje invoegen in Word-document
 
 ## Invoering
@@ -119,15 +113,3 @@ Absoluut! Aspose.Words voor .NET biedt diverse parameters om het selectievakje i
 ### Waar kan ik meer tutorials vinden over Aspose.Words voor .NET?
 
 Uitgebreide handleidingen en documentatie vindt u op de [Aspose.Words documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

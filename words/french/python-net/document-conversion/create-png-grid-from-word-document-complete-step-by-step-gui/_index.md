@@ -32,10 +32,6 @@ title: Créer une grille PNG à partir d'un document Word – Guide complet éta
 url: /fr/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une grille PNG à partir d’un document Word – Guide complet étape par étape
 
 Vous êtes-vous déjà demandé comment **créer une grille PNG** à partir d’un fichier Word multi‑pages sans prendre de captures d’écran manuellement ? Vous n’êtes pas le seul. Dans de nombreux projets de reporting ou d’archivage, nous devons transformer un DOCX en une seule image affichant plusieurs pages côte à côte — pensez à un aperçu rapide que vous pouvez envoyer par e‑mail à un client. La bonne nouvelle, c’est qu’Aspose.Words pour Python rend cela très simple.
@@ -246,8 +242,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie prostego wykresu kolumnowego w programie Word za pomocą Aspose.Words
 
 Aspose.Words dla .NET ułatwia tworzenie profesjonalnych dokumentów Word z bogatą zawartością. W tym samouczku dowiesz się, jak programowo wstawiać prosty wykres kolumnowy do dokumentu Word. Omówimy każdy krok, od inicjalizacji dokumentu po dostosowywanie serii wykresów i zapisywanie pliku. Niezależnie od tego, czy generujesz raporty, czy wizualizujesz dane, ten przewodnik zawiera wszystkie szczegóły potrzebne do opanowania wstawiania wykresów za pomocą Aspose.Words dla .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-simple-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 Aby użyć tego przykładu, upewnij się, że masz zainstalowany Aspose.Words dla .NET. Wykonaj następujące kroki:  
 
@@ -49,12 +37,3 @@ Aby użyć tego przykładu, upewnij się, że masz zainstalowany Aspose.Words dl
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

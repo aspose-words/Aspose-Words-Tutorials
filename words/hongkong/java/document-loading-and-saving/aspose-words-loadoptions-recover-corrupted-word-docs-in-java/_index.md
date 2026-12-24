@@ -20,10 +20,6 @@ title: Aspose.Words 載入選項 – 使用 Java 復原損毀的 Word 文件
 url: /zh-hant/java/document-loading-and-saving/aspose-words-loadoptions-recover-corrupted-word-docs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose words loadoptions – 復原損毀的 Word 文件（Java）
 
 有沒有試過打開一個突然無法載入的 Word 檔案？ 當客戶傳來一個 **corrupted docx**，而你不確定能否挽救時，那種感覺真是讓人心裡一沉。好消息是？ 使用 **aspose words loadoptions**，你可以告訴 Aspose.Words 在文件受損時該如何行事，是拋出例外還是嘗試靜默修復。  
@@ -170,8 +166,3 @@ Aspose.Words 並未提供細粒度的復原開關，但載入後你可以遍歷 
 準備好更進一步了嗎？可以在批次作業中將 `RecoveryMode.STRICT` 換成 `REPAIR`，或擴充範例自動將修復後的檔案儲存至安全資料夾。可能性無窮，使用 Aspose.Words 你就能應對最棘手的 Word 檔案問題。
 
 祝程式開發順利，願你的文件永遠能乾淨載入！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

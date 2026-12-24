@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elenco puntato
 
 ## Introduzione
@@ -105,14 +99,3 @@ Sentiti libero di sperimentare diversi stili e formati di elenco per soddisfare 
 
 ### Come posso creare un elenco puntato a più colonne?
    È possibile utilizzare la formattazione della tabella per creare elenchi multicolonna, in cui ogni cella contiene un elenco puntato separato.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

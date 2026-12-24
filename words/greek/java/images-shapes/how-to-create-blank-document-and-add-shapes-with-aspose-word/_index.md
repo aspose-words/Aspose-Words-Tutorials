@@ -39,10 +39,6 @@ title: Πώς να δημιουργήσετε κενό έγγραφο και ν�
 url: /el/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κενό έγγραφο και να προσθέσετε σχήματα με το Aspose.Words σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε κενό έγγραφο** και να το γεμίσετε με γραφικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε πώς να **εισάγετε σχήμα ορθογωνίου**, να προσθέσετε άλλα αντικείμενα σχεδίασης και, στη συνέχεια, **ομαδοποιήσετε πολλαπλά σχήματα** ώστε να λειτουργούν ως μία ενιαία μονάδα.
@@ -188,8 +184,3 @@ class Program
 - [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Εισαγωγή σχημάτων σε έγγραφα Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Δημιουργία κενού εγγράφου Word με Aspose.Words – Οδηγός βήμα‑βήμα](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

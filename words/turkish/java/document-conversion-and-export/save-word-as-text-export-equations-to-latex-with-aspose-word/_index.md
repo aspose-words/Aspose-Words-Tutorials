@@ -22,10 +22,6 @@ title: Word'ü Metin Olarak Kaydet – Aspose.Words ile Denklemleri LaTeX'e Dı�
 url: /tr/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Metin Olarak Kaydet – Denklemleri LaTeX'e Aktar Aspose.Words ile
 
 Bu **Word'ü metin olarak kaydet** ve o sinir bozucu matematik formüllerini bozulmadan tutmanız mı gerekiyor? Tek başınıza değilsiniz. Birçok bilimsel iş akışında nihai teslimat, hâlâ LaTeX'e hazır denklemler içeren düz metin dosyasıdır. Neyse ki, Aspose.Words for Java bunu çocuk oyuncağı hâline getiriyor—doğru seçenekleri ayarlayın ve kütüphanenin iş yükünü üstlenmesine izin verin.
@@ -144,8 +140,3 @@ Aspose.Words for Java kullanarak **Word'ü metin olarak kaydet** ve **denklemler
 Sonraki adımda, **export word equations latex**'i HTML veya Markdown gibi diğer formatlar için keşfetmek ya da özel denklem işleme için `OMathXml` modunu denemek isteyebilirsiniz. Her iki durumda da, zengin Word belgelerini hafif, LaTeX‑hazır metin dosyalarına dönüştürmek için güvenilir bir temele sahipsiniz.
 
 Sorularınız mı var ya da render olmayan tuhaf bir denklemle mi karşılaştınız? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

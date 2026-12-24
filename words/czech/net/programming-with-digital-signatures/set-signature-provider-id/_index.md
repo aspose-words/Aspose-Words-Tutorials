@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení ID poskytovatele podpisu v dokumentu Word
 
 ## Zavedení
@@ -124,15 +118,3 @@ Ano, můžete procházet více dokumentů a na každý z nich použít stejný p
 ### Co když v dokumentu nemám řádek pro podpis?
 
 Nejprve budete muset vložit řádek pro podpis. Aspose.Words poskytuje metody pro programové přidání řádků pro podpis.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

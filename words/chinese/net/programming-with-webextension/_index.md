@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Webextension 进行文字处理
 
 Aspose.Words for .NET 教程“使用 WebExtensions 进行文字处理”将引导您了解 Word 文档中 Web 扩展文字处理的高级功能。本教程详细介绍了如何使用 Aspose.Words API 创建、编辑和删除 Web 扩展，以及如何与 Word 文档中嵌入的 JavaScript 代码进行交互。
@@ -25,14 +19,3 @@ Aspose.Words for .NET 教程“使用 WebExtensions 进行文字处理”将引�
 标题 | 描述 |
 | --- | --- |
 | [使用 Web 扩展任务窗格](./using-web-extension-task-panes/) 通过这个详细的分步教程了解如何使用 Aspose.Words for .NET 在 Word 文档中添加和配置 Web 扩展任务窗格。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

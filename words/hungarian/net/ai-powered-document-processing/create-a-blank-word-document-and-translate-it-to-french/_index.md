@@ -35,10 +35,6 @@ title: Készítsen egy üres Word-dokumentumot, és fordítsa le franciára
 url: /hu/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre egy üres Word dokumentumot, és fordítsa le franciára
 
 Ha **üres Word dokumentumot** kell létrehoznia, majd **szöveget franciára** fordítani, ez az útmutató megmutatja, hogyan teheti mindkettőt az Aspose.Words AI segítségével néhány C# sorban. Egy olyan Word fájlt kap, amely Rich‑Text StructuredDocumentTag-et és a bemeneti szöveg francia fordítását tartalmazza.
@@ -223,7 +219,6 @@ A program futtatása létrehozza a `BlankDocument_WithFrenchText.docx` Word fáj
 | **Mi van, ha a fordítás üres karakterláncot ad vissza?** | Ellenőrizze, hogy a forrásszöveg nem null vagy üres, és hogy a nyelvi modell sikeresen le lett-e töltve. |
 |
 
-
 ## What Should You Learn Next?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -231,8 +226,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Word dokumentum létrehozása Aspose.Words segítségével .NET-hez](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Többoldalas Word dokumentum létrehozása Aspose.Words-szal](/words/english/net/add-content-using-document-builder/insert-break/)
 - [Word dokumentum létrehozása és stílusozása Aspose.Words .NET-ben](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,23 +71,11 @@ og_description: Se hur du automatiskt applicerar ett rött diagonalt vattenmärk
 og_image_alt: Guide som visar hur du lägger till ett rött diagonalt textvattenmärke i Word-dokument med Aspise.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till rött diagonalt textvattenmärke i Word-dokument med Aspose.Words för .NET
 Den här handledningen visar hur du automatiskt inbäddar ett rött diagonalt textvattenmärke i varje Word-dokument som skapas under en batchrapportgenerering. Med hjälp av Aspose.Words för .NETs Document- och DocumentBuilder-klasser appliceras vattenmärket programatiskt när filerna produceras, vilket säkerställer att varje dokument bär samma varumärke eller konfidentialitetsmeddelande utan manuellt arbete.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: Kodsnutten skapar en ny **Document**-instans, men du kan öppna vilken befint
 
 **Q: Hur kan jag använda en anpassad RGB-färg för vattenmärket istället för den fördefinierade **Color.Red**?**  
 A: Tilldela en anpassad färg med **Color.FromArgb(red, green, blue)** till **Color**-egenskapen i **TextWatermarkOptions**, t.ex. `Color = Color.FromArgb(128, 0, 128)` för lila.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

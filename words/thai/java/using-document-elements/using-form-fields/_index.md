@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ฟิลด์ฟอร์มใน Aspose.Words สำหรับ Java
-
 
 ในยุคดิจิทัลทุกวันนี้ การจัดการและจัดการเอกสารถือเป็นส่วนสำคัญของการพัฒนาซอฟต์แวร์ Aspose.Words for Java มอบโซลูชันที่มีประสิทธิภาพสำหรับการทำงานกับเอกสาร Word ด้วยโปรแกรม ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการใช้ฟิลด์ฟอร์มใน Aspose.Words for Java ฟิลด์ฟอร์มมีความจำเป็นสำหรับการสร้างเอกสารแบบโต้ตอบซึ่งผู้ใช้สามารถป้อนข้อมูลหรือเลือกได้
 
@@ -106,15 +99,3 @@ Aspose.Words สำหรับ Java ช่วยลดความซับซ�
    สำหรับการสนับสนุนและความช่วยเหลือ โปรดไปที่ [ฟอรั่ม Aspose.Words](https://forum-aspose.com/).
 
 เริ่มต้นใช้งาน Aspose.Words สำหรับ Java และปลดล็อกศักยภาพในการสร้างเอกสาร Word แบบไดนามิกและโต้ตอบได้ ขอให้สนุกกับการเขียนโค้ด!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

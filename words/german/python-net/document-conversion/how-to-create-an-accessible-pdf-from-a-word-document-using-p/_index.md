@@ -57,10 +57,6 @@ title: Wie man mit Python ein barrierefreies PDF aus einem Word‑Dokument erste
 url: /de/python/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein barrierefreies PDF aus einem Word-Dokument mit Python erstellt
 
 Wenn Sie **barrierefreie PDF**-Dateien aus Microsoft Word erstellen müssen, zeigt Ihnen diese Anleitung die genauen Schritte. Sie lernen, wie man **docx in pdf konvertiert**, **Word als pdf speichert** und **Zugänglichkeit zu pdf hinzufügt** mit einem einzigen Bibliotheksaufruf.
@@ -211,8 +207,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Barrierefreies PDF aus DOCX erstellen – Vollständiger Aspose‑Leitfaden](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
 - [Barrierefreies PDF aus DOCX erstellen – Vollständiger Leitfaden](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Barrierefreies PDF – Schritt‑für‑Schritt‑Leitfaden für PDF/UA‑Konformität](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

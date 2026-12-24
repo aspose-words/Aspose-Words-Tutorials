@@ -20,10 +20,6 @@ title: Javaで文書をPDFに保存する – 完全ステップバイステッ�
 url: /ja/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで文書をPDFとして保存 – 完全ステップバイステップガイド
 
 Ever needed to **save document as PDF** from a Java application but weren't sure which API call to use? You're not alone; many developers hit that wall when automating reports, invoices, or any Word‑based workflow. The good news? With a few lines of code you can **convert Word to PDF** instantly, and you’ll also get control over how floating shapes are rendered.
@@ -207,8 +203,3 @@ You now have a clear, end‑to‑end recipe to **save document as PDF** using Ja
 ![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

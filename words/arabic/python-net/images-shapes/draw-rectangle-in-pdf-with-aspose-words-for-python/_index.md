@@ -36,10 +36,6 @@ title: رسم مستطيل في PDF باستخدام Aspose.Words للبايثو
 url: /ar/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسم مستطيل في PDF باستخدام Aspose.Words للـ Python
 
 إذا كنت بحاجة إلى **رسم مستطيل في PDF** أثناء العمل بلغة Python، فإن هذا الدليل يقدم لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعرف بالضبط على كيفية **إضافة ظل إلى الشكل**، وتكوين ذلك الظل، وأخيرًا **حفظ المستند كملف PDF** للتوزيع أو الأرشفة.
@@ -205,8 +201,3 @@ print(f"PDF successfully created at: {output_path}")
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

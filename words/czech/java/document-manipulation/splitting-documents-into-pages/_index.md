@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení dokumentů na stránky v Aspose.Words pro Javu
-
 
 Pokud pracujete se zpracováním dokumentů v Javě, Aspose.Words pro Javu je výkonné API, které vám pomůže efektivně rozdělit dokumenty na samostatné stránky. V tomto podrobném tutoriálu vás provedeme procesem rozdělení dokumentů pomocí poskytnutého zdrojového kódu. Po jeho skončení budete schopni snadno rozdělovat dokumenty a zlepšit tak své schopnosti správy dokumentů.
 
@@ -702,14 +695,3 @@ Aspose.Words pro Javu nestanovuje žádná specifická omezení ohledně počtu 
 ### Jak mohu při dělení dokumentů pracovat se záhlavími a zápatími?
 
 Záhlaví a zápatí lze při dělení dokumentů zpracovat pomocí knihovny Aspose.Words pro Javu. Obsah záhlaví a zápatí můžete kopírovat z původního dokumentu do rozdělených dokumentů a zajistit tak jeho správné zachování. Tento proces může být nutné přizpůsobit vašim specifickým požadavkům na záhlaví a zápatí.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

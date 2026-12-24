@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till hörnklippta
 
 ## Introduktion
@@ -106,14 +100,3 @@ Du kan använda ytterligare egenskaper och metoder som tillhandahålls av Aspose
 
 ### Är Aspose.Words kompatibelt med andra format?
 Ja, Aspose.Words stöder flera dokumentformat, inklusive DOCX, PDF, HTML och mer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

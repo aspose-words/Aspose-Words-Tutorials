@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impression de documents
-
 
 Si vous souhaitez exploiter la puissance d'Aspose.Words pour Java afin d'imprimer vos documents en toute fluidité, vous êtes au bon endroit. Ce guide complet vous présente divers tutoriels qui vous permettront de créer, formater et personnaliser vos solutions d'impression de documents Java. 
 
@@ -39,13 +32,3 @@ N'oubliez pas, si vous avez des questions ou avez besoin d'aide supplémentaire,
 ## Tutoriels sur l'impression de documents
 ### [Impression de documents dans Aspose.Words pour Java](./printing-documents/)
 Apprenez à imprimer des documents avec Aspose.Words pour Java. Guide étape par étape pour une impression fluide dans vos applications Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: إنشاء نموذج ذكاء اصطناعي مخصص – تحرير ف�
 url: /ar/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نموذج AI مخصص – تعديل فقرات Word في Java
 
 هل احتجت يوماً إلى **create custom AI model** يمكنه تحسين فقرة داخل ملف Word؟ ربما لديك مجموعة من العقود التي تبدو غير رسمية قليلاً، وتود جعل النص أكثر رسمية بسطر واحد من الشيفرة. الخبر السار هو أنك تستطيع فعل ذلك بالضبط—بدون خدمات خارجية، بدون SDK ثقيل، فقط Aspose.Words for Java ونقطة نهاية متوافقة مع OpenAI.
@@ -221,8 +217,3 @@ public class LlmDemo {
 ## Conclusion
 
 لقد أظهرنا لك كيفية **create custom AI model** باستخدام Aspose.Words، ربطه بنقطة نهاية متوافقة مع OpenAI، ثم **edit paragraph with AI** لجعل النص أكثر رسمية. باتباع الخطوات الستة—تحديد نقطة النهاية، تحميل المستند، تهيئة النموذج,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

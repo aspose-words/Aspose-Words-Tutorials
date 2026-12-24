@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word 文書にテキスト透かしを追加する
 Aspose.Words for .NETを使えば、Word文書にテキスト透かしを簡単に追加できます。このチュートリアルでは、カスタマイズ可能なテキスト透かしを文書に適用する方法を説明します。フォントファミリー、サイズ、色、レイアウト、透明度などの機能を使って、ニーズに合わせて透かしをカスタマイズできます。ブランディング、機密性、美観など、Aspose.Wordsを使えば、プロフェッショナルな透かしで文書を簡単に美しく仕上げることができます。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 1. Aspose.Words for .NET をダウンロード:  
    最新バージョンを入手するには、 [Aspose ダウンロードページ](https://releases。aspose.com/words/net/).  
@@ -45,12 +33,3 @@ Aspose.Words for .NETを使えば、Word文書にテキスト透かしを簡単�
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

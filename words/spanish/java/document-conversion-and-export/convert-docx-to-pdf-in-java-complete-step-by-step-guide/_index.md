@@ -30,10 +30,6 @@ title: Convertir docx a pdf en Java – Guía completa paso a paso
 url: /es/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir docx a pdf en Java – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado cómo **convertir docx a pdf** sin pagar por un costoso servicio de terceros? No estás solo. Muchos desarrolladores necesitan **guardar word como pdf** al instante—piensa en generadores automáticos de informes, motores de facturación o simples visores de documentos. En este tutorial recorreremos un enfoque limpio y sin complicaciones que no solo convierte, sino que también asegura que tus formas flotantes mantengan su diseño.
@@ -206,14 +202,8 @@ Pruébalo, ajusta `PdfSaveOptions` según tus necesidades, y pronto estarás con
 
 ![Diagrama que muestra el flujo de convertir docx a pdf: cargar DOCX → establecer opciones PDF (exportar formas) → guardar como PDF](convert-docx-to-pdf-flow.png "flujo de convertir docx a pdf")
 
-
 ## Tutoriales relacionados
 
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

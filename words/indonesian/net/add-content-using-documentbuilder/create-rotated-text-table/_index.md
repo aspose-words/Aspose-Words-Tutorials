@@ -78,23 +78,11 @@ og_description: Kode langkah demi langkah untuk membangun tabel berlebar tetap d
 og_image_alt: Tangkapan layar yang menampilkan dokumen Word dengan tabel yang memiliki lebar kolom tetap, teks berputar di dalam sel, dan tinggi baris yang ditentukan, dibuat menggunakan Aspose.Words untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Tabel Teks Berputar di Dokumen Word Menggunakan Aspose.Words untuk .NET
 Tutorial ini menunjukkan cara menghasilkan dokumen Word dan menambahkan tabel dengan kolom berlebar tetap, baris dengan tinggi tepat, dan teks sel diputar secara vertikal. Anda akan belajar mengatur perataan vertikal, menerapkan orientasi teks, mengisi setiap sel dengan konten, dan akhirnya menyimpan dokumen—semua dengan Aspose.Words untuk .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -132,12 +120,3 @@ A: Ya—atur `builder.RowFormat.Height` dan `builder.RowFormat.HeightRule = Heig
 
 **Q: Bagaimana cara mengembalikan orientasi teks ke default setelah menggunakan `TextOrientation.Upward` atau `Downward`?**  
 A: Setel kembali orientasi dengan menetapkan `builder.CellFormat.Orientation = TextOrientation.Horizontal;` sebelum menulis ke sel berikutnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

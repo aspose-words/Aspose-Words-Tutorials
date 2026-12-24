@@ -25,10 +25,6 @@ title: Skapa tillgänglig PDF – Steg‑för‑steg guide för PDF/UA‑efterle
 url: /sv/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Tillgänglig PDF – Komplett Handledning
 
 Har du någonsin undrat hur man **create accessible PDF** direkt från ett Word‑dokument utan att kämpa med tredjepartsverktyg? Du är inte ensam. Många utvecklare behöver producera PDF‑filer som uppfyller PDF/UA‑standarder (Universal Accessibility), särskilt för myndighetskontrakt eller inkluderande webbportaler. I den här guiden går vi igenom de exakta stegen för att **generate accessible PDF**, visar **how to set compliance**, och täcker även **how to create PDF/UA** med Aspose.Words för .NET.
@@ -176,8 +172,3 @@ Du vet nu exakt **how to create accessible PDF** filer från Word med Aspose.Wor
 Vad blir nästa steg? Prova att lägga till anpassad metadata, bädda in ett PDF/UA‑kompatibelt teckensnitt, eller batch‑processa en hel mapp med dokument. Samma principer gäller, och dina användare kommer att tacka dig för att du levererar verkligt inkluderande innehåll.
 
 Känn dig fri att lämna en kommentar om du stöter på problem, eller dela hur du har utökat detta arbetsflöde i dina projekt. Lycka till med kodandet, och håll PDF‑filerna tillgängliga!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузить словарь переносов для языка
 
 ## Введение
@@ -117,14 +111,3 @@ Aspose.Words поддерживает сохранение документов 
 ### Нужна ли мне лицензия для использования Aspose.Words?
 
 Да, Aspose.Words требует лицензию для полной функциональности. Вы можете приобрести лицензию [здесь](https://purchase.aspose.com/buy) или получите временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

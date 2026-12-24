@@ -24,10 +24,6 @@ title: Αποθήκευση docx ως txt – Εξαγωγή εξισώσεων 
 url: /el/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως txt – Εξαγωγή Εξισώσεων Word σε LaTeX
 
 Έχετε αναρωτηθεί ποτέ πώς να **save docx as txt** χωρίς να χάσετε τα μαθηματικά που πληκτρολόγησατε με κόπο στο Word; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να μετατρέψουν ένα αρχείο Word σε απλό‑κείμενο ενώ διατηρούν τις εξισώσεις αναγνώσιμες, και η συνηθισμένη τεχνική αντιγραφής‑επικόλλησης απλώς παραμορφώνει τα σύμβολα.  
@@ -211,8 +207,3 @@ mvn compile exec:java -Dexec.mainClass=TxtMathExport
 Αν αντιμετωπίσετε πρόβλημα, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε τα επίσημα docs της Aspose—είναι εκπληκτικά λεπτομερή και περιλαμβάνουν δεκάδες πραγματικά σενάρια.
 
 Καλή προγραμματιστική, και απολαύστε την απλότητα του να μετατρέπετε πλούσια αρχεία Word σε ελαφρύ, έτοιμο για LaTeX κείμενο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

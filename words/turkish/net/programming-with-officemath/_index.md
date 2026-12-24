@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Officemath ile Kelime İşleme
 
 OfficeMath ile Word İşleme konusunda Aspose.Words for .NET eğitimleri, Word belgelerinizdeki matematiksel denklemleri işlemek ve biçimlendirmek için OfficeMath işlevselliğini kullanmanızda size rehberlik edecektir. Matematiksel denklemleri nasıl oluşturacağınızı, değiştireceğinizi ve sileceğinizi ve ayrıca belirli stilleri ve biçimlendirmeyi nasıl uygulayacağınızı öğreneceksiniz. Bu eğitimler, Word belgelerinizdeki matematiksel denklemleri işleme konusunda size derinlemesine bir anlayış sağlayacaktır.
@@ -35,13 +29,3 @@ OfficeMath ile Word İşleme konusunda Aspose.Words for .NET eğitimleri, Word b
 | [Word'den LaTeX'e Nasıl Dışa Aktarılır – Tam Programlama Kılavuzu](./how-to-export-latex-from-word-complete-programming-guide/) | C# ile Word belgelerinden LaTeX formatına tam bir programlama rehberi. |
 | [Word denklemlerini LaTeX'e dönüştür – Tam C# Kılavuzu](./convert-word-equations-to-latex-complete-c-guide/) | C# ile Word denklemlerini LaTeX formatına dönüştürmek için eksiksiz bir rehber. |
 | [docx'i txt olarak kaydet – Word Denklemlerini MathML'e Dışa Aktar](./save-docx-as-txt-export-word-equations-to-mathml/) | C# kullanarak docx dosyasını txt olarak kaydedin ve Word denklemlerini MathML formatına dönüştürün. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

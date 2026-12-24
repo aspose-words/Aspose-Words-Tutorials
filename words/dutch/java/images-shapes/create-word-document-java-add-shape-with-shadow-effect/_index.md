@@ -43,10 +43,6 @@ title: Word-document maken in Java – Vorm toevoegen met schaduweffect
 url: /nl/java/images-shapes/create-word-document-java-add-shape-with-shadow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑document maken met Java – Vorm toevoegen met schaduweffect
 
 Heb je ooit **word document java** code nodig gehad die een rechthoek tekent en er een subtiele schaduw aan geeft? Je bent niet de enige. Of je nu rapporten, facturen of een eenvoudige flyer genereert, het programmatic matig **add shape to word document** kan uren handmatig gedoe besparen.  
@@ -232,7 +228,6 @@ De aanpak is bewust eenvoudig gehouden zodat je hem kunt aanpassen aan complexer
 
 Heb je een eigen twist geprobeerd? Misschien heb je een afbeelding achter de rechthoek geplaatst of een tabel in de vorm gezet. Laat een reactie achter; ik hoor graag hoe ontwikkelaars deze voorbeelden verder uitbreiden. Veel programmeerplezier
 
-
 ## What Should You Learn Next?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -240,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

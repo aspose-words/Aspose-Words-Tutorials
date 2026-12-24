@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 언어의 단어에 하이픈을 사용하세요
 
 ## 소개
@@ -83,14 +77,3 @@ doc.Save(dataDir + "TreatmentByCesure.pdf");
 
 ### 하나의 문서에서 여러 언어를 처리하려면 어떻게 해야 하나요?
 예시에 표시된 대로 여러 개의 하이픈 사전을 등록할 수 있으며 Aspose.Words가 이에 따라 처리합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

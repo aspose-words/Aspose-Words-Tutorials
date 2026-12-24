@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη μεταβλητών
 
 ## Εισαγωγή
@@ -101,7 +95,6 @@ using Aspose.Words;
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 Σκεφτείτε αυτό το βήμα σαν να ξεφυλλίζετε το βιβλίο και να σημειώνετε όλες τις σημαντικές σημειώσεις. Εξετάζουμε το έγγραφο, εξάγουμε τα ζεύγη κλειδιού-τιμής και τα αποθηκεύουμε σε μια συμβολοσειρά για προβολή αργότερα.
 
 ## Σύναψη
@@ -124,15 +117,3 @@ using Aspose.Words;
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 Δείτε το [Τεκμηρίωση Aspose.Words](https://reference.aspose.com/words/net/) για περισσότερα παραδείγματα και λεπτομερείς οδηγούς.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

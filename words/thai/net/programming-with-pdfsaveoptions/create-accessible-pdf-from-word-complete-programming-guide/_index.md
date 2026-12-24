@@ -57,10 +57,6 @@ title: สร้าง PDF ที่เข้าถึงได้จาก Word
 url: /th/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้จาก Word – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยต้องการ **สร้าง PDF ที่เข้าถึงได้** โดยตรงจากเอกสาร Word แต่ไม่แน่ใจว่าต้องปรับตั้งค่าอะไรบ้างหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อพบว่าการเรียก `doc.Save()` อย่างง่ายไม่ได้ฝังข้อมูลการเข้าถึงที่จำเป็นสำหรับการปฏิบัติตาม PDF/UA‑2 โดยอัตโนมัติ  
@@ -286,8 +282,3 @@ namespace AccessiblePdfDemo
 
 - [สร้าง PDF ที่เข้าถึงได้จาก Word – คู่มือเต็ม](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [สร้าง PDF ที่เข้าถึงได้ – คู่มือขั้นตอนสำหรับการปฏิบัติตาม PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

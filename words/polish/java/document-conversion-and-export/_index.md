@@ -11,12 +11,6 @@ url: /pl/java/document-conversion-and-export/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać znak wodny – konwersja i eksport dokumentów
 
 Jeśli szukasz **how to add watermark**, wykorzystując pełny potencjał Aspose.Words for Java do konwersji i eksportu dokumentów, trafiłeś we właściwe miejsce. W tym artykule przedstawimy szczegółową listę samouczków, które pomogą Ci opanować to potężne API, a także wskazówki dotyczące konwersji DOCX do PDF, generowania etykiet kodów kreskowych i formatowania tabel.
@@ -486,11 +480,3 @@ A: Tak, licencja komercyjna jest wymagana do wdrożeń produkcyjnych; dostępna 
 **Ostatnia aktualizacja:** 2025-12-10  
 **Testowano z:** Aspose.Words for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

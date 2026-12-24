@@ -54,10 +54,6 @@ title: Word opslaan als Markdown, vergelijkingen exporteren naar LaTeX (Python)
 url: /nl/python/document-conversion/save-word-as-markdown-export-equations-to-latex-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als Markdown, vergelijkingen exporteren naar LaTeX (Python)
 
 Als je **Word als Markdown wilt opslaan** terwijl je complexe vergelijkingen intact houdt, laat deze gids je precies zien hoe. Je leert **docx naar markdown converteren** en elke Office Math‑object exporteren als LaTeX, zodat het resulterende `.md`‑bestand kan worden gerenderd door elke Markdown‑engine die LaTeX‑wiskunde ondersteunt.
@@ -174,8 +170,3 @@ Voel je vrij om te experimenteren met verschillende LaTeX‑pakketten of Markdow
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe Markdown vanuit Word opslaan – Complete Python‑gids](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: How to Convert Equations in Word to LaTeX – Save as TXT
 url: /net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Convert Equations in Word to LaTeX – Save as TXT
 
 How to convert equations from a Word document into LaTeX markup is a common need for developers handling scientific papers, e‑learning content, or any workflow that bridges Microsoft Office and LaTeX. Ever struggled with copying a complex Office Math block and ending up with garbled symbols? You're not alone.  
@@ -201,8 +197,3 @@ You now have a solid, end‑to‑end recipe for **how to convert equations** fro
 From here you might want to explore **how to export math** into other formats (HTML, Markdown) or automate **save docx as txt** for large corpora of scientific papers. The same pattern—load, configure, save—applies across the board, so feel free to experiment.
 
 Got more scenarios you’re curious about? Drop a comment or ping me on GitHub. Happy converting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

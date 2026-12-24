@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αγνόηση κειμένου εντός πεδίων
 
 ## Εισαγωγή
@@ -102,14 +96,3 @@ doc.Range.Replace(regex, "*", options);
 
 ### Πώς μπορώ να λάβω τεχνική υποστήριξη για το Aspose.Words;
 Για τεχνική βοήθεια, επισκεφθείτε την [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8) όπου μπορείτε να δημοσιεύσετε τα ερωτήματά σας και να αλληλεπιδράσετε με την κοινότητα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

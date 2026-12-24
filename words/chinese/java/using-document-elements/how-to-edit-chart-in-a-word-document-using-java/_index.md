@@ -49,10 +49,6 @@ title: 如何使用 Java 编辑 Word 文档中的图表
 url: /zh/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 编辑 Word 文档中的图表
 
 如果您需要 **编辑图表** 在 Word 文件中，本指南将向您展示具体步骤。您将学习如何更新图表设置、启用图表网格线、修改图表选项，并最终 **保存更新后的文档** 而不丢失任何格式。
@@ -270,8 +266,3 @@ Aspose.Words 抽象了文件格式，因此相同代码同样适用于 `.doc` �
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

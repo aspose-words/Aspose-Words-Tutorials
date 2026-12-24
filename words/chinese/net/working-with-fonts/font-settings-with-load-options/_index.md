@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 带有加载选项的字体设置
 
 ## 介绍
@@ -101,14 +95,3 @@ Aspose.Words 将使用系统上可用的类似字体替换丢失的字体，但�
 
 ### 我可以一次将这些字体设置应用于多个文档吗？
 当然！您可以循环遍历多个文档，并对每个文档应用相同的字体设置。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

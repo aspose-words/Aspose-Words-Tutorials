@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट में पंक्ति बुकमार्क्स को सुलझाएँ
 
 ## परिचय
@@ -142,9 +138,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.UntangleRowBookmarks.docx");
 ### क्या इस दृष्टिकोण का उपयोग करने में कोई सीमाएं हैं?
 
 यह दृष्टिकोण मानता है कि बुकमार्क तालिका कक्षों के भीतर अच्छी तरह से परिभाषित हैं। यदि बुकमार्क कक्षों के बाहर या अप्रत्याशित स्थानों पर रखे जाते हैं, तो अनटैंगलिंग प्रक्रिया इच्छित तरीके से काम नहीं कर सकती है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

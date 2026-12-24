@@ -31,10 +31,6 @@ title: Java ile Word Belgesi Oluşturma – Şekle Gölge Ekleme Rehberi
 url: /tr/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesi Java Oluştur – Şekle Gölge Ekleme Rehberi
 
 Hiç **create word document java** kodu yazarak Microsoft Word'ü açmadan şık bir DOCX dosyası üretmek istediniz mi? Yalnız değilsiniz. Birçok kurumsal uygulamada rapor, fatura ya da sertifika gibi belgeleri anlık olarak oluşturmak zorundayız ve bunu doğrudan Java'dan yapmak zaman ve lisans tasarrufu sağlıyor.  
@@ -194,7 +190,6 @@ Lisanslama, büyük belgeler için performans ipuçları ya da yüzlerce dosyay�
 
 ![Create word document java with shadow shape](/images/create-word-document-java-shadow.png "create word document java example")
 
-
 ## What Should You Learn Next?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım kod örnekleri içerir.
@@ -202,8 +197,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

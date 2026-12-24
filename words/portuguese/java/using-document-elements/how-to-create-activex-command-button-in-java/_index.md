@@ -58,10 +58,6 @@ title: Como criar um botão de comando ActiveX em Java
 url: /pt/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar um botão de comando ActiveX em Java
 
 Se você precisa **criar um botão de comando ActiveX** em um documento Word usando Java, este guia mostra exatamente como fazer. Você verá um exemplo completo e executável que **adiciona programaticamente um botão de comando**, posiciona-o com `setLeft` e `setTop`, e salva o resultado como um arquivo `.docx`.
@@ -232,8 +228,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Incorporando objetos OLE e controles ActiveX em documentos Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Criar forma retangular no Word com Java – Guia completo](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

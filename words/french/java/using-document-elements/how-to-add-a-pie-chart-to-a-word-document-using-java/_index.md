@@ -60,10 +60,6 @@ title: Comment ajouter un diagramme circulaire à un document Word avec Java
 url: /fr/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un diagramme circulaire à un document Word – guide complet Java
 
 Si vous devez **ajouter un diagramme circulaire à un document Word** de façon programmatique, ce tutoriel vous montre exactement comment le faire avec Aspose.Words for Java. Vous verrez le flux complet : chargement d’un DOCX, création d’un diagramme circulaire, éclatement de la première tranche et conversion du diagramme en anneau en définissant une taille de trou.
@@ -320,8 +316,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

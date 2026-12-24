@@ -54,10 +54,6 @@ title: Tutorial LLM Lokal – Cara Memanggil LLM Lokal dan Menjalankan Pemeriksa
 url: /id/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial LLM Lokal – Memanggil LLM Lokal dan Menjalankan Pemeriksaan Tata Bahasa
 
 Pernah bertanya-tanya bagaimana cara **menjalankan pemeriksaan tata bahasa** pada file Word tanpa mengirim apa pun ke cloud? Dalam **tutorial llm lokal** ini kami akan menghubungkan model bahasa besar yang di‑host sendiri, memuat file `.docx`, dan membiarkan AI merapikan prosa. Tanpa kunci API, tanpa lalu lintas eksternal—hanya mesin Anda sendiri yang melakukan pekerjaan berat.
@@ -260,8 +256,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Muat dengan Encoding di Dokumen Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Muat Enkripsi di Dokumen Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Pulihkan DOCX Rusak – Buka & Muat Dokumen Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

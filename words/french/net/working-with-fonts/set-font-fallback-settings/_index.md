@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les paramètres de secours des polices
 
 ## Introduction
@@ -124,14 +118,3 @@ Le fichier XML peut être créé avec n'importe quel éditeur de texte. Il doit 
 ### Q5 : Un support est-il disponible pour Aspose.Words ?
 
 Oui, vous pouvez trouver du soutien sur le [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Crea un documento Word vuoto e aggiungi l'ombra a una forma – Guida com
 url: /it/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento Word vuoto e aggiungi ombra alla forma – Guida completa Python
 
 Ti è mai capitato di dover **creare un documento Word vuoto** da zero e poi far risaltare una forma con una leggera ombra? Non sei l’unico. Che tu stia costruendo un motore di templating o semplicemente prototipando un report, padroneggiare come aggiungere ombra a una forma può dare ai tuoi file Word quel tocco professionale.
@@ -267,8 +263,3 @@ Ognuno di questi approfondimenti si basa sui concetti chiave trattati qui, quind
 I tutorial seguenti trattano argomenti strettamente correlati che ampliano le tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑a‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
 - [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

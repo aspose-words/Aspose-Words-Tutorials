@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الفقرات باستخدام Aspose.Words
 يقدم هذا الدليل مثالاً لكيفية تنسيق الفقرات في مستند وورد باستخدام Aspose.Words لـ .NET. ستتعلم كيفية ضبط خيارات تنسيق الفقرات المختلفة، مثل المحاذاة والمسافة البادئة والمسافة بين الفقرات. يوضح المثال استخدام فئتي Document وDocumentBuilder، مما يتيح إنشاء مستندات منظمة برمجيًا.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 1. تنزيل Aspose.Words لـ .NET: قم بزيارة [موقع Aspose](https://www.aspose.com/downloads/words/net) لتنزيل الإصدار الأحدث من Aspose.Words لـ .NET.
 
@@ -41,13 +29,6 @@
 5. تطبيق الترخيص (اختياري):  
    لاستخدام النسخة الكاملة، [التقدم بطلب للحصول على ترخيص](https://purchase.aspose.com/temporary-license/) أو استخدم [نسخة تجريبية مجانية](https://releases.aspose.com/words/net/).  
 
-
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

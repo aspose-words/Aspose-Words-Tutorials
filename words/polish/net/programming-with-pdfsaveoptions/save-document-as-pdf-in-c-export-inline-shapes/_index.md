@@ -43,10 +43,6 @@ title: Zapisz dokument jako PDF w C# – eksportuj kształty wbudowane
 url: /pl/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument jako PDF w C# – Eksportowanie kształtów w linii
 
 Zastanawiałeś się kiedyś, jak **zapisz dokument jako PDF** bezpośrednio z C# nie tracąc układu pływających obrazów? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy plik Word zawiera obrazy lub pola tekstowe, które unoszą się nad tekstem — te elementy często znikają lub przesuwają się, gdy po prostu wywołasz `doc.Save("output.pdf")`.  
@@ -242,16 +238,9 @@ Wypróbuj to: spróbuj przekonwertować złożony raport z wieloma pływającymi
 
 Śmiało zostaw komentarz, jeśli napotkasz problemy lub odkryjesz sprytny skrót. Szczęśliwego kodowania!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

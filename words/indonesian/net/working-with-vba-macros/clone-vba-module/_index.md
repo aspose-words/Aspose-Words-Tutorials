@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengkloning Modul Vba dari Dokumen Word
-
 
 ## Perkenalan
 
@@ -135,14 +128,3 @@ VBA dalam dokumen Word umumnya digunakan untuk mengotomatisasi tugas-tugas berul
 
 ### Di mana saya dapat membeli Aspose.Words untuk .NET?  
 Anda dapat membeli Aspose.Words untuk .NET dari [Aspose.Pembelian](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

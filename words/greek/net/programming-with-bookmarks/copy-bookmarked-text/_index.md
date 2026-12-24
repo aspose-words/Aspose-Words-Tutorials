@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή κειμένου με σελιδοδείκτη σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -130,14 +124,3 @@ dstDoc.Save(dataDir + "WorkingWithBookmarks.CopyBookmarkedText.docx");
 
 ### Μπορώ να αντιγράψω κείμενο μεταξύ διαφορετικών μορφών εγγράφων του Word;
 Ναι, το Aspose.Words υποστηρίζει διάφορες μορφές Word και η μέθοδος λειτουργεί σε όλες αυτές τις μορφές.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

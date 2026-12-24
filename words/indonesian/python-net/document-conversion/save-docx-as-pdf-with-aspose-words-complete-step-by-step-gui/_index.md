@@ -63,10 +63,6 @@ title: Simpan DOCX sebagai PDF dengan Aspose.Words – Panduan Lengkap Langkah d
 url: /id/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan DOCX sebagai PDF dengan Aspose.Words – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya bagaimana cara **menyimpan DOCX sebagai PDF** tanpa kehilangan tata letak bentuk mengambang Anda? Anda bukan satu‑satunya—para pengembang terus‑menerus berjuang dengan grafik yang salah tempat ketika mereka hanya memanggil konverter generik. Kabar baiknya, Aspose.Words memberi Anda kontrol yang halus sehingga PDF Anda terlihat persis seperti file Word asli.
@@ -238,8 +234,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Mengekspor LaTeX dari Word: Mengonversi DOCX ke Markdown & Menyimpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
 - [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

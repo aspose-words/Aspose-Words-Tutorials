@@ -54,10 +54,6 @@ title: how to get separator in Word docs with Java
 url: /java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to get separator in Word docs with Java
 
 If you need to **how to get separator** from a Word file, this guide shows you the exact steps in Java. You’ll learn how to **load a Word document**, locate the first footnote, retrieve its separator character, and **display footnote separator** in the console.
@@ -290,17 +286,10 @@ You now know **how to get separator** from a Word document using Java, how to **
 
 Next, consider exploring related topics such as **updating footnote numbering**, **exporting footnotes to PDF**, or **
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

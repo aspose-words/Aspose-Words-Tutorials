@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte dokument Wordu s vodorovnou linií
 Tento příklad demonstruje použití Aspose.Words pro .NET k vytvoření dokumentu Word a přidání vodorovné čáry pomocí nástroje DocumentBuilder. Postupujte podle níže uvedených kroků a naučte se efektivně formátovat dokumenty.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 1. Instalace Aspose.Words: Použijte Správce balíčků NuGet ve Visual Studiu.
    - Otevřete svůj projekt ve Visual Studiu.
@@ -35,17 +23,6 @@ Tento příklad demonstruje použití Aspose.Words pro .NET k vytvoření dokume
    using Aspose.Words.Drawing;
    ```
 
-
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

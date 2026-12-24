@@ -5,9 +5,7 @@
 "url": "/th/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # การนำ AI Summarization และ Translation มาใช้กับ Aspose.Words และ OpenAI ใน Python
 
 ในโลกยุคปัจจุบันที่ทุกอย่างดำเนินไปอย่างรวดเร็ว การประมวลผลข้อความจำนวนมากอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะสรุปรายงานยาวๆ หรือแปลเอกสารเป็นภาษาต่างๆ การทำงานอัตโนมัติจะช่วยประหยัดเวลาและความพยายามได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Words สำหรับ Python ร่วมกับโมเดล AI จาก OpenAI เพื่อดำเนินการสรุปและแปลด้วย AI
@@ -214,7 +212,3 @@ Aspose.Words สำหรับ Python ช่วยให้คุณสาม�
 - "การสรุป AI ด้วย Python"
 - "Aspose.คำแปล"
 - “การประมวลผลเอกสาร OpenAI”
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

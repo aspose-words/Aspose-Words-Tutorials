@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání polí v Aspose.Words pro Javu
 
- 
 ## Úvod do používání polí v Aspose.Words pro Javu
 
 V tomto podrobném návodu se podíváme na to, jak používat pole v Aspose.Words pro Javu. Pole jsou výkonné zástupné symboly, které mohou dynamicky vkládat data do vašich dokumentů. Probereme různé scénáře, včetně základního slučování polí, podmíněných polí, práce s obrázky a střídavého formátování řádků. Pro každý scénář poskytneme úryvky kódu Java a vysvětlení.
@@ -128,14 +121,3 @@ Pokud potřebujete pomoc, máte dotazy nebo se při používání Aspose.Words p
 ### Je Aspose.Words pro Javu kompatibilní s různými Java IDE?
 
 Ano, Aspose.Words pro Javu je kompatibilní s různými integrovanými vývojovými prostředími (IDE) pro Javu, jako jsou Eclipse, IntelliJ IDEA a NetBeans. Můžete jej integrovat do svého preferovaného IDE a zefektivnit tak úlohy zpracování dokumentů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

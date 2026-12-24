@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Txtsaveoptions के साथ शब्द प्रसंस्करण
 
 Aspose.Words for .NET ट्यूटोरियल आपको Word दस्तावेज़ों में हेरफेर करने के संदर्भ में लाइब्रेरी की विभिन्न विशेषताओं और उपयोगों से परिचित कराते हैं। एक ट्यूटोरियल TXT सेव विकल्पों के साथ वर्ड प्रोसेसिंग पर केंद्रित है, जो आपको दिखाता है कि सामग्री स्वरूपण और संरचना को बनाए रखते हुए Word दस्तावेज़ों से टेक्स्ट फ़ाइलें कैसे उत्पन्न करें। आप सीखेंगे कि दस्तावेज़ों को टेक्स्ट फ़ाइलों में बदलने के लिए उपलब्ध विभिन्न विकल्पों का उपयोग कैसे करें, जैसे कि कॉलम डिलीमीटर निर्दिष्ट करना और रिक्त स्थान प्रबंधित करना।
@@ -41,13 +35,3 @@ Aspose.Words for .NET ट्यूटोरियल आपको Word दस्
 | [Word से LaTeX निर्यात कैसे करें – LaTeX निर्यात के लिए पूर्ण गाइड](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | Word दस्तावेज़ को LaTeX फ़ॉर्मेट में बदलने की पूरी प्रक्रिया सीखें, सेटिंग्स और कोड उदाहरण सहित। |
 | [docx को txt के रूप में सहेजें – Word समीकरणों को LaTeX में निर्यात करने के लिए पूर्ण गाइड](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | Word दस्तावेज़ को txt में बदलें और समीकरणों को LaTeX फ़ॉर्मेट में निर्यात करने की पूरी प्रक्रिया सीखें। |
 | [docx को txt के रूप में सहेजें – Aspose.Words के साथ गणित को LaTeX में निर्यात करें](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | Aspose.Words का उपयोग करके docx फ़ाइल को txt में बदलें और गणितीय समीकरणों को LaTeX स्वरूप में निर्यात करना सीखें। |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

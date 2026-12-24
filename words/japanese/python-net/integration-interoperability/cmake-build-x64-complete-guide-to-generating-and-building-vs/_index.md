@@ -36,10 +36,6 @@ title: CMake ビルド x64 – VS 2022 プロジェクトの生成とビルド
 url: /ja/python/integration-interoperability/cmake-build-x64-complete-guide-to-generating-and-building-vs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cmake build x64 – VS 2022 プロジェクトの生成とビルド 完全ガイド
 
 64 ビットの Visual Studio ソリューションを **CMake** で作成する方法で、髪の毛をむしりたくなることはありませんか？ あなたは一人ではありません。このチュートリアルでは、ソースディレクトリを設定し、Visual Studio 2022 用のジェネレータを実行し、最後に VS プロジェクトをビルドする **cmake build x64** ワークフローを、数行のシンプルな Bash コマンドで解説します。
@@ -215,8 +211,3 @@ cmake -G "Visual Studio 17 2022" -Thost=x64 -Ax64 \
 - [Build Table](/words/hindi/net/add-content-using-documentbuilder/build-table/)
 - [Build Table With Style](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
 - [Build Table With Borders](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق حدود المخطط التفصيلي على جدول في Word باستخدام Aspose.Words
 
 Aspose.Words لـ .NET هي مكتبة فعّالة لمعالجة مستندات Word. يوضح هذا المثال كيفية تنسيق جدول من خلال وضع إطار خارجي، وتوسيط الجدول، وإضافة خلفية خضراء فاتحة لخلاياه. سواء كنت تعمل على مستندات Word معقدة أو تحتاج إلى تحكم دقيق في التنسيق، فإن Aspose.Words تُبسّط العملية. حسّن مستندات Word برمجيًا باستخدام الميزات القوية والقابلة للتخصيص التي توفرها هذه المكتبة.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 
 ### المتطلبات الأساسية  
@@ -48,12 +35,3 @@ Aspose.Words لـ .NET هي مكتبة فعّالة لمعالجة مستندا�
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

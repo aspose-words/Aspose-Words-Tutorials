@@ -23,10 +23,6 @@ title: DOCX को PDF में बदलें – सुलभ PDF बना�
 url: /hi/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को PDF में बदलें – सुलभ PDF (PDF/UA) बनाएं
 
 क्या आपको कभी **convert DOCX to PDF** की ज़रूरत पड़ी है लेकिन साथ ही एक्सेसिबिलिटी मानकों को भी पूरा करना पड़ा है? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब वे पाते हैं कि साधारण PDF स्क्रीन रीडर पर निर्भर उपयोगकर्ताओं के लिए पर्याप्त नहीं है।  
@@ -200,8 +196,3 @@ namespace DocxToPdfDemo
 - `PdfSignatureOptions` के साथ डिजिटल सिग्नेचर जोड़ना।  
 - कई DOCX फ़ाइलों को एकल PDF/UA दस्तावेज़ में मर्ज करना।  
 - `verap` का उपयोग करके वैलिडेशन स्टेप को ऑटोमेट करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

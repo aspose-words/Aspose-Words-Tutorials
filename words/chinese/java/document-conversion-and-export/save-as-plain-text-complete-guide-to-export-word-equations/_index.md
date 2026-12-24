@@ -46,10 +46,6 @@ title: 另存为纯文本 – 导出 Word 方程的完整指南
 url: /zh/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为纯文本 – 带公式的 DOCX 完整堆栈教程
 
 是否曾经需要**将文档保存为纯文本**，但你的 Word 文件中包含的数学公式在转换后被弄乱？你并不是唯一遇到这种情况的人。无论是归档研究论文、为搜索索引提供内容，还是仅仅需要一个轻量级的合同版本，挑战在于如何在转换后保持这些 OfficeMath 对象可读。
@@ -216,8 +212,3 @@ txtSaveOptions.setOfficeMathExportMode(OfficeMathExportMode.TEXT);
 - [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak exportovat LaTeX z Wordu – převést DOCX na TXT s rovnicemi
 url: /cs/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat LaTeX z Wordu – Převést DOCX na TXT s rovnicemi
 
 Už jste se někdy zamýšleli **jak exportovat LaTeX** z dokumentu Word, aniž byste museli ručně kopírovat každou rovnici? Nejste v tom sami. Většina vývojářů narazí na problém, když potřebují vytáhnout rovnice z *.docx* a vložit je do pipeline, která rozumí LaTeXu.  
@@ -216,8 +212,3 @@ Jste připraveni na další výzvu? Vyzkoušejte **save docx as txt** pro vícej
 ---
 
 ![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

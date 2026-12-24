@@ -9,12 +9,6 @@ url: /th/java/document-loading-and-saving/advance-saving-options/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word ด้วยรหัสผ่านและตัวเลือกขั้นสูง – Aspose.Words for Java
 
 ในแอปพลิเคชัน Java สมัยใหม่ การ **บันทึก Word ด้วยรหัสผ่าน** เป็นความต้องการทั่วไปสำหรับการปกป้องเนื้อหาที่สำคัญ Aspose.Words for Java ไม่เพียงแต่ให้คุณเข้ารหัสเอกสารเท่านั้น แต่ยังให้การควบคุมอย่างละเอียดเกี่ยวกับการบีบอัด metafile, picture bullets และคุณลักษณะการบันทึกอื่น ๆ อีกมากมาย ในบทแนะนำขั้นตอนนี้ เราจะพาคุณผ่าน *ตัวเลือกการบันทึกขั้นสูง* ที่เป็นประโยชน์ที่สุดที่คุณสามารถใช้กับ Aspose.Words Java API
@@ -163,11 +157,3 @@ A: ใช่, `DocSaveOptions` ทำงานกับทุกรูปแบ�
 **อัปเดตล่าสุด:** 2026-02-22  
 **ทดสอบด้วย:** Aspose.Words for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

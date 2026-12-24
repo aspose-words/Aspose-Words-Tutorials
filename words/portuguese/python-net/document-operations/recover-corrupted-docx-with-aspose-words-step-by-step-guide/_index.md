@@ -36,10 +36,6 @@ title: Recupere docx corrompido com Aspose.Words – guia passo a passo
 url: /pt/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar docx corrompido com Aspose.Words – guia passo a passo
 
 Se você precisa **recuperar docx corrompido**, este tutorial mostra exatamente como fazer isso com Aspose.Words para .NET. Seja o documento danificado durante uma transferência, salvo a partir de um editor instável ou truncado por uma falha, você pode abrir o arquivo com segurança e deixar a biblioteca tentar reparos automáticos.
@@ -269,8 +265,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

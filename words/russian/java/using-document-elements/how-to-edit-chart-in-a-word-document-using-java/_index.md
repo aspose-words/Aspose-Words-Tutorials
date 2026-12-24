@@ -53,10 +53,6 @@ title: Как редактировать диаграмму в документ�
 url: /ru/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как редактировать диаграмму в документе Word с помощью Java
 
 Если вам нужно **как редактировать диаграмму** в файле Word, это руководство покажет точные шаги. Вы узнаете, как обновлять настройки диаграммы, включать сетку диаграммы, менять параметры диаграммы и, наконец, **сохранить обновлённый документ** без потери форматирования.
@@ -274,8 +270,3 @@ Aspose.Words абстрагирует формат файла, поэтому т
 - [Как создать столбчатую диаграмму с помощью Aspose.Words для Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Как сохранить документ как PDF с помощью Aspose.Words для Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Установить параметры по умолчанию для подписей данных в диаграмме](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

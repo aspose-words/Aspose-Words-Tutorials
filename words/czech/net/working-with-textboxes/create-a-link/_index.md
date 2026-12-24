@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propojení textových polí ve Wordu pomocí Aspose.Words
 
 ## Zavedení
@@ -144,14 +138,3 @@ Ano, propojení textových polí můžete zrušit nastavením `Next` majetek `Te
 
 ### Kde najdu další tutoriály o Aspose.Words pro .NET?
 Další návody a zdroje najdete na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

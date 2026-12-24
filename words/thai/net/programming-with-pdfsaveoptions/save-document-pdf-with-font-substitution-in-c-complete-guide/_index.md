@@ -30,10 +30,6 @@ title: บันทึกเอกสาร PDF ด้วยการแทน�
 url: /th/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสาร PDF ด้วยการแทนที่ฟอนต์ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **บันทึกเอกสาร PDF** จากไฟล์ Word แต่ฟอนต์แสดงผลผิดพลาดใน PDF สุดท้ายหรือไม่? คุณไม่ได้เป็นคนเดียว—ปัญหาการไม่ตรงกันของฟอนต์เป็นเรื่องที่พบบ่อย โดยเฉพาะเมื่อเครื่องปลายทางไม่มีฟอนต์ต้นฉบับติดตั้งอยู่  
@@ -238,8 +234,3 @@ class Program
 - [บันทึก Word เป็น PDF ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [ฝังฟอนต์ย่อยในเอกสาร PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [ฝังฟอนต์ทั้งหมดในเอกสาร PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

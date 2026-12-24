@@ -65,23 +65,11 @@ og_description: Guida passo‑passo per incorporare un campo data in tempo reale
 og_image_alt: Screenshot che mostra come inserire un campo DATE dinamico nell'intestazione di un documento Word usando Aspose.Words per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci una Data Dinamica nell'Intestazione di un Documento Word usando Aspose.Words per .NET
 Questo tutorial dimostra come utilizzare le classi Document e DocumentBuilder in Aspose.Words per .NET per inserire un campo DATE dinamico nell'intestazione primaria di un documento Word. Il campo aggiunto si aggiorna automaticamente alla data corrente ogni volta che il documento viene aperto, garantendo che l'intestazione rifletta sempre la data più recente. Segui il codice passo‑passo per aggiungere il campo e salvare il file aggiornato.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -120,12 +108,3 @@ A: Sostituisci `HeaderFooterType.HeaderPrimary` con `HeaderFooterType.HeaderFirs
 
 **Q: Il campo DATE si aggiorna automaticamente quando il documento viene aperto in seguito?**  
 A: Il campo è inserito solo con lo switch `\\@`, che indica a Word di visualizzare la data corrente ogni volta che il campo viene aggiornato (ad es., all'apertura del file o quando premi Ctrl+Alt+F9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

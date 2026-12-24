@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codice di campo
 
 ## Introduzione
@@ -124,14 +118,3 @@ Aspose.Words supporta vari tipi di campo, come segnalibri, unione di messaggi e 
 ### Dove posso trovare maggiori informazioni su Aspose.Words?
 
 Per documentazione dettagliata, tutorial e supporto, visitare il [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/), [Pagina di download](https://releases.aspose.com/words/net/), O [Forum di supporto](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

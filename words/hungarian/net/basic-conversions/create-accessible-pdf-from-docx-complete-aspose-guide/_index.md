@@ -25,10 +25,6 @@ title: Akadálymentes PDF létrehozása DOCX-ből – Teljes Aspose útmutató
 url: /hu/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre hozzáférhető PDF-et DOCX-ből – Teljes Aspose útmutató
 
 Valaha szükséged volt **hozzáférhető PDF** létrehozására egy Word dokumentumból, de nem tudtad, mely beállításokat kell módosítani? Nem vagy egyedül. A hozzáférhetőség nem csak egy divatkifejezés; sok iparág számára jogi és etikai követelmény. A jó hír? Az Aspose.Words segítségével néhány C# sorral `.docx`-et PDF/UA‑2‑kompatibilis fájlra alakíthatsz.
@@ -204,8 +200,3 @@ Készen állsz a termelésbe? Próbáld meg a bemeneti útvonalat felhasználó 
 Van kérdésed a széljegyekkel kapcsolatban, vagy segítségre van szükséged egy konkrét dokumentum hibakeresésében? Írj egy megjegyzést alább, és jó kódolást!
 
 ![Hozzáférhető PDF példa, amely a PDF/UA‑2 címkefa struktúrát mutatja az Adobe Acrobatban](accessible-pdf-example.png){: .align-center alt="hozzáférhető pdf példa"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

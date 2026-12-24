@@ -24,10 +24,6 @@ title: Ekspor docx ke markdown di C# – Panduan Lengkap
 url: /id/net/programming-with-markdownsaveoptions/export-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor docx ke markdown di C# – Panduan Lengkap
 
 Pernah perlu **mengekspor docx ke markdown** tetapi tidak yakin pustaka mana yang dapat melakukannya tanpa kehilangan format? Anda tidak sendirian. Banyak pengembang menemui kendala saat mereka mencoba *mengonversi Word ke markdown* karena alat bawaan biasanya menghilangkan spasi penting atau merusak tabel.
@@ -227,8 +223,3 @@ Punya pertanyaan tentang **mengekspor dokumen Word ke markdown** atau butuh bant
 ---
 
 ![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

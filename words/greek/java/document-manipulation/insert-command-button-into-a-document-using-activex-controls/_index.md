@@ -36,10 +36,6 @@ title: Εισαγωγή κουμπιού εντολής σε έγγραφο χρ
 url: /el/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή κουμπιού εντολής σε έγγραφο χρησιμοποιώντας ελέγχους ActiveX
 
 Αν χρειάζεστε **insert command button** σε ένα έγγραφο, αυτό το σεμινάριο δείχνει τη πλήρη διαδικασία. Θα δείτε πώς να προσθέσετε ένα διαδραστικό κουμπί, να ορίσετε τη λεζάντα του και να ενσωματώσετε τον έλεγχο ActiveX με λίγες μόνο γραμμές κώδικα.
@@ -198,8 +194,3 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 - [Πώς να εισαγάγετε κουμπί ActiveX στο Word – Ορισμός λεζάντας κουμπιού](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [Πώς να ορίσετε τη θέση του κουμπιού σε έγγραφο Word με Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Δημιουργία κενό έγγραφο Word και προσθήκη κουμπιού ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /nl/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een factuursjabloon maken met Aspose.Words voor Java
 
 In deze tutorial zult u **een factuursjabloon maken** en leren hoe u **documentvariabelen kunt manipuleren** met Aspose.Words voor Java. Of u nu een factureringssysteem bouwt, dynamische rapporten genereert, of contractcreatie automatiseert, het beheersen van variabelecollecties stelt u in staat om gepersonaliseerde gegevens snel en betrouwbaar in Word-documenten te injecteren.
@@ -249,12 +245,3 @@ A: Ja – combineer variabele‑manipulatie met batchverwerking en juist geheuge
 - [Hoe formuliervelden maken en inhoud toevoegen met DocumentBuilder in Aspose.Words voor Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Meesterlijke tabelmanipulatie in Word‑documenten met Aspose.Words voor Java: Een uitgebreide gids](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Documentondertekening automatiseren in Java met Aspose.Words: Een uitgebreide gids](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

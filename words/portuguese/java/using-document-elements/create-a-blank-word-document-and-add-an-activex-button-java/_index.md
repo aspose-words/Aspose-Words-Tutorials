@@ -32,10 +32,6 @@ title: Crie um documento Word em branco e adicione um botão ActiveX (Java)
 url: /pt/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie um documento Word em branco e adicione um botão ActiveX (Java)
 
 Se você precisa **criar um documento Word em branco** programaticamente, este guia mostra como fazer isso com Java e Aspose.Words. Você também aprenderá como **adicionar um botão ActiveX**, **definir a legenda do botão** e **definir as dimensões do botão** para que o controle tenha exatamente a aparência esperada.
@@ -195,8 +191,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Criar documento Word Java – Adicionar forma retangular com efeito de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Adicionar marca d'água a um documento usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

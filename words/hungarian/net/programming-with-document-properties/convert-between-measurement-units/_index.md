@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mértékegységek közötti átváltás
 
 ## Bevezetés
@@ -108,14 +102,3 @@ Igen, testreszabhatja a margókat és egyéb beállításokat a különböző sz
 
 ### Milyen egyéb funkciókat kínál az Aspose.Words?
 Az Aspose.Words számos funkciót támogat, beleértve a dokumentumkonvertálást, a körlevelezést és a kiterjedt formázási lehetőségeket. Ellenőrizze a [dokumentáció](https://reference.aspose.com/words/net/) további részletekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

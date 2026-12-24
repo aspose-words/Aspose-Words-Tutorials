@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải mã hóa trong tài liệu Word
 
 ## Giới thiệu
@@ -78,15 +72,3 @@ Có, Aspose.Words cung cấp nhiều tùy chọn khác nhau để mã hóa tài 
 
 ### Có giới hạn về kích thước của tài liệu có thể được mã hóa không?
 Không, Aspose.Words có thể xử lý các tài liệu có bất kỳ kích thước nào, tùy thuộc vào giới hạn bộ nhớ của hệ thống bạn.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

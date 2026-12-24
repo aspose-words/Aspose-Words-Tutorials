@@ -21,10 +21,6 @@ title: استعادة ملف Word التالف – دليل C# للفتح بأم
 url: /ar/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة ملف Word تالف – دليل C# كامل
 
 هل حاولت يومًا **استعادة ملف Word تالف** وانتهى بك الأمر بالنظر إلى رسالة خطأ غامضة؟ لست وحدك. في العديد من المكاتب يمكن لملف *.docx* واحد تالف أن يوقف موعدًا نهائيًا، وغالبًا ما يفشل الأسلوب المعتاد “فقط افتحه”.  
@@ -288,8 +284,3 @@ Executive Summary
 <img src="recover-word.png" alt="رسم توضيحي لاستعادة ملف Word تالف">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

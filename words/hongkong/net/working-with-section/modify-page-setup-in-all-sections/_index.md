@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修改所有部分的 Word 頁面設置
 
 ## 介紹
@@ -120,14 +114,3 @@ Aspose.Words 可讓您修改各種頁面設定屬性，如方向、邊距和紙�
 ### 5. 我可以使用 Aspose.Words for .NET 處理其他文件格式嗎？
 
 是的，Aspose.Words 支援多種文件格式，包括 DOCX、DOC、RTF、HTML 和 PDF。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

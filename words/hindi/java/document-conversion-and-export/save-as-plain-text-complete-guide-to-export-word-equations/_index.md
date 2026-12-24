@@ -49,10 +49,6 @@ title: सादा पाठ के रूप में सहेजें – 
 url: /hi/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सादे टेक्स्ट के रूप में सहेजें – समीकरणों के साथ DOCX को बदलने के लिए फुल‑स्टैक ट्यूटोरियल
 
 क्या आपको कभी **सादे टेक्स्ट के रूप में सहेजने** की ज़रूरत पड़ी, लेकिन आपका Word फ़ाइल गणितीय फ़ॉर्मूले रखता है जो बिगड़ जाते हैं? आप अकेले नहीं हैं। चाहे आप शोध पत्रों को संग्रहित कर रहे हों, सर्च इंडेक्स को फ़ीड कर रहे हों, या सिर्फ़ एक अनुबंध का हल्का संस्करण चाहिए, चुनौती यह है कि OfficeMath ऑब्जेक्ट्स को रूपांतरण के बाद भी पढ़ने योग्य रखा जाए।
@@ -219,8 +215,3 @@ txtSaveOptions.setOfficeMathExportMode(OfficeMathExportMode.TEXT);
 - [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

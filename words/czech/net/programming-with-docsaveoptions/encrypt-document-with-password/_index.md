@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zašifrovat dokument heslem
 
 ## Zavedení
@@ -112,14 +106,3 @@ Ano, uložením dokumentu bez zadání hesla můžete odstranit stávající och
 
 ### Jak bezpečné je šifrování poskytované službou Aspose.Words pro .NET?
 Aspose.Words pro .NET používá silné šifrovací standardy, které zajišťují dobrou ochranu vašich dokumentů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

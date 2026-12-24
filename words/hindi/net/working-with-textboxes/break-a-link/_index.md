@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट में लिंक को आगे की ओर तोड़ें
-
 
 ## परिचय
 
@@ -137,14 +130,3 @@ The `?.` ऑपरेटर यह सुनिश्चित करता ह�
 ### मैं Aspose.Words के साथ काम करने के लिए और अधिक संसाधन कहां पा सकता हूं?
 
 अधिक जानकारी और संसाधनों के लिए, आप यहां जा सकते हैं [Aspose.Words दस्तावेज़ीकरण](https://reference.aspose.com/words/net/) और [सहयता मंच](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

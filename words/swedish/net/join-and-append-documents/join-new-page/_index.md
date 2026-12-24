@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gå med i ny sida
 
 ## Introduktion
@@ -103,14 +97,3 @@ Aspose.Words stöder tillägg av dokument med makron och formulärfält, och bib
 
 ### Kan jag automatisera dokumenttillägg i en batchprocess med Aspose.Words?
 Med Aspose.Words för .NET kan du automatisera dokumenttillägg i batchprocesser, vilket ökar produktiviteten i dokumenthanteringen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

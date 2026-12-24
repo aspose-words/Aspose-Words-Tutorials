@@ -10,12 +10,6 @@ keywords:
 - managing comments with Aspose.Words
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Comment Java with Aspose.Words
 
 Managing comments programmatically in a Word document can feel like navigating a maze, especially when you need to **how to add comment java** in a clean, repeatable way. In this tutorial we’ll walk through the complete process of adding comments, replying, printing, removing, marking as done, and even extracting UTC timestamps—all with Aspose.Words for Java. By the end you’ll also know **how to delete comment replies** when you need to tidy up a document.
@@ -210,11 +204,3 @@ A: Iterate through the comment collection, extract properties (author, text, dat
 **Last Updated:** 2025-11-25  
 **Tested With:** Aspose.Words for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

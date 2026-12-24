@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مسح التحكم في المحتويات
 
 ## مقدمة
@@ -117,15 +111,3 @@ Aspose.Words for .NET هي مكتبة قوية للعمل مع مستندات Wo
 ### أين يمكنني العثور على الوثائق الخاصة بـ Aspose.Words؟
 
 الوثائق متاحة [هنا](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

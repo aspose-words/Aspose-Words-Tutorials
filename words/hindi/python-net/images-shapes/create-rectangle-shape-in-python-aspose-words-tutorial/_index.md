@@ -31,10 +31,6 @@ title: Python में आयताकार आकार बनाएं – A
 url: /hi/python/images-shapes/create-rectangle-shape-in-python-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में आयताकार आकार बनाएं – Aspose.Words ट्यूटोरियल
 
 क्या आपने कभी **Word दस्तावेज़ में आयताकार आकार** बनाने के बारे में सोचा है जबकि आप Python में कोड लिख रहे हैं? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें एक तेज़ विज़ुअल एलिमेंट चाहिए—जैसे कि हल्के रंग का बॉक्स जिसमें हल्की छाया हो—और फिर उसे पूरी तरह PDF के रूप में एक्सपोर्ट करना होता है।  
@@ -230,8 +226,3 @@ print(f"Document saved to {output_path}")
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर सीख सकते हैं और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकते हैं।
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

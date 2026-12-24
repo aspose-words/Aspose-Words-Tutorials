@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với mô hình AI của Google
 
 ## Giới thiệu
@@ -134,15 +128,3 @@ Bạn có thể chọn tóm tắt ngắn, trung bình và dài tùy theo nhu c�
 
 ### Tôi có thể tìm thêm tài nguyên Aspose.Words ở đâu?
 Kiểm tra các [tài liệu](https://reference.aspose.com/words/net/) để biết thêm ví dụ và hướng dẫn.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χαρακτηριστικά ανοιχτού τύπου
 
 ## Εισαγωγή
@@ -118,14 +112,3 @@ doc.Save(dataDir + "WorkingWithHarfBuzz.OpenTypeFeatures.pdf");
 
 ### Πώς μπορώ να δοκιμάσω το Aspose.Words πριν το αγοράσω;
 Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από το [Ιστότοπος Aspose](https://releases.aspose.com/) και να ζητήσουν προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

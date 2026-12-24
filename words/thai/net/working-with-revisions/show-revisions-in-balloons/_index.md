@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แสดงการแก้ไขในลูกโป่ง
 
 ## การแนะนำ
@@ -97,14 +91,3 @@ Aspose.Words ได้รับการออกแบบมาโดยเฉ�
 
 ### Aspose.Words รองรับรูปแบบเอกสารอื่นนอกเหนือจาก Word หรือไม่
 ใช่ Aspose.Words รองรับรูปแบบเอกสารต่างๆ รวมถึง PDF, HTML, EPUB และอื่นๆ อีกมากมาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

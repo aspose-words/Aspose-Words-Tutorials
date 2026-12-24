@@ -47,10 +47,6 @@ title: Hogyan készítsünk oszlopdiagramot Pythonban az Aspose.Words segítség
 url: /hu/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk oszlopdiagramot Pythonban az Aspose.Words segítségével
 
 Ha oszlopdiagramot kell létrehoznod Pythonban, ez az útmutató bemutatja a pontos kódot és a szükséges gondolatmenetet. Az Aspose.Words diagram API-jával meghatározhatod a pontos méreteket, alkalmazhatsz egy beépített stílust, és exportálhatod az eredményt anélkül, hogy elhagynád a Pythont.
@@ -178,17 +174,10 @@ Most már tudod, hogyan hozhatsz létre oszlopdiagramot Pythonban az Aspose.Word
 
 Ezután fedezd fel az **Aspose.Words diagram** API-t, hogy jelmagyarázatokat, tengelycímeket és adatcímkéket adj hozzá, vagy kombináld a diagramot más dokumentumelemekkel, például táblázatokkal és fejlécekkel. Kísérletezz különböző **oszlopdiagram stílus** opciókkal, hogy megfeleljenek a márka irányelveidnek, és egy robusztus, termelés‑kész diagrammegoldást kapsz Pythonban.
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Markdown fájl létrehozása Wordből – Teljes útmutató az egyenletek
 url: /hu/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown fájl létrehozása Wordből – Teljes útmutató
 
 Valaha szükséged volt **markdown fájl létrehozására** egy Word dokumentumból, de nem tudtad, hogyan tartsd meg a képleteket érintetlenül? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja **word markdown konvertálását**, és megőrizni a matematikai tartalmat, különösen, ha a célplatform LaTeX-et vagy MathML-t vár.
@@ -214,8 +210,3 @@ Boldog kódolást, és legyen a markdownod mindig gyönyörűen megjelenítve!
 ![Markdown fájl létrehozása példa](/images/create-markdown-file.png "A generált markdown fájl képernyőképe, LaTeX egyenletekkel")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

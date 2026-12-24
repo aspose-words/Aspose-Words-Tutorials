@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení výchozích možností pro popisky dat v grafu
 
 ## Zavedení
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## Krok 1: Vytvořte nový dokument
-
 
 Cesta začíná vytvořením nového dokumentu a inicializací `DocumentBuilder`Ten/Ta/To `DocumentBuilder` třída poskytuje sadu metod pro snadnou manipulaci s obsahem dokumentu.
 
@@ -150,16 +143,3 @@ Ano, Aspose.Words je kompatibilní s .NET Core. Více informací naleznete v [do
 
 ### Jak si mohu zakoupit licenci pro Aspose.Words?
 Licenci si můžete zakoupit od [Obchod Aspose](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

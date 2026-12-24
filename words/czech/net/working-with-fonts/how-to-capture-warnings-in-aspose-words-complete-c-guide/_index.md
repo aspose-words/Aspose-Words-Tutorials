@@ -23,10 +23,6 @@ title: Jak zachytit varování v Aspose.Words – kompletní průvodce C#
 url: /cs/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zachytit varování v Aspose.Words – Kompletní průvodce pro C#
 
 Už jste se někdy zamýšleli **jak zachytit varování**, která se objeví při načítání Word dokumentu pomocí Aspose.Words? Možná vidíte podivné změny fontů a potřebujete přesně vědět proč. Zkrátka můžete napojit se na varovný systém knihovny, **získat varovné zprávy** a dokonce **zpracovat chybějící fonty**, než zničí vaše rozložení.  
@@ -250,8 +246,3 @@ Dále můžete zkoumat:
 - Rozšíření callbacku pro automatické nahrazení chybějících fontů typografiemi specifickými pro značku.
 
 Klidně experimentujte – vyměňte náhradní font, přidejte více dokumentů do dávky nebo integrujte sběrač varování do CI pipeline, která označí regresi související s fonty. Šťastné programování a ať se vaše dokumenty vždy vykreslí přesně tak, jak očekáváte!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir campo de formulário de caixa de seleção em documento do Word
 
 ## Introdução
@@ -119,15 +113,3 @@ Com certeza! O Aspose.Words para .NET fornece vários parâmetros para personali
 ### Onde posso encontrar mais tutoriais sobre Aspose.Words para .NET?
 
 Você pode encontrar tutoriais e documentação abrangentes sobre o [Página de documentação do Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

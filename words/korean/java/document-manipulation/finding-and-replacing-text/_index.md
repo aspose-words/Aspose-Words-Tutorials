@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 텍스트 찾기 및 바꾸기
-
 
 ## Java용 Aspose.Words에서 텍스트 찾기 및 바꾸기 소개
 
@@ -364,14 +357,3 @@ Aspose.Words for Java는 Word 문서에서 텍스트를 찾고 바꾸는 포괄�
 ### UseLegacyOrder 옵션은 무엇을 위한 것인가요?
 
 그만큼 `UseLegacyOrder` 옵션 `FindReplaceOptions` 찾기 및 바꾸기 작업을 수행할 때 이전 순서를 사용할 수 있습니다. 이는 이전 순서 동작이 필요한 특정 상황에서 유용할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj kształt grupy
 
 ## Wstęp
@@ -143,14 +137,3 @@ Tak, możesz dodawać tekst do kształtów za pomocą `AppendChild` metoda dodaw
 
 ### Czy możliwe jest dynamiczne grupowanie kształtów na podstawie danych wprowadzonych przez użytkownika?
 Tak, możesz dynamicznie tworzyć i grupować kształty na podstawie danych wprowadzonych przez użytkownika, odpowiednio dostosowując właściwości i metody.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

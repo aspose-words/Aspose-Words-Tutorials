@@ -36,10 +36,6 @@ title: Vložení obdélníkového tvaru ve Wordu pomocí C# – kompletní prův
 url: /cs/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení obdélníkového tvaru ve Wordu pomocí C# – kompletní průvodce
 
 Pokud potřebujete **vložit obdélníkový tvar** do dokumentu Word pomocí C#, tento tutoriál vám ukáže přesně jak. Také se naučíte **jak seskupit tvary** ve Wordu, **uložit dokument jako docx** a **jak použít Builder** pro čistý a udržovatelný kód.
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

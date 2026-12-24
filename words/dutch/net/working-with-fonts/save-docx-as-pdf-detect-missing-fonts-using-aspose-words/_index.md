@@ -31,10 +31,6 @@ title: Docx opslaan als PDF & ontbrekende lettertypen detecteren met Aspose.Word
 url: /nl/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als pdf & ontbrekende lettertypen detecteren met Aspose.Words
 
 Heb je ooit **docx opslaan als pdf** moeten doen, maar maak je je zorgen dat de resulterende PDF stilletjes lettertypen vervangt die je niet hebt? Je bent niet de enige. In veel enterprise‑pipelines is een ontbrekende‑lettertype‑waarschuwing het verschil tussen een professioneel ogend rapport en een rommelige puinhoop.  
@@ -207,8 +203,3 @@ Happy coding, and may your PDFs always render with the fonts you intended!
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [PDF opslaan naar Word‑formaat (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

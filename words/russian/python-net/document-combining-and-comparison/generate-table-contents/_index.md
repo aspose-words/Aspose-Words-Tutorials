@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание комплексного оглавления для документов Word
-
 
 ## Введение в содержание
 
@@ -104,14 +97,3 @@ def generate_table_of_contents(document_path):
 ### Как удалить оглавление из документа?
 
 Если вы решили удалить оглавление, просто удалите раздел, содержащий оглавление. Не забудьте обновить оставшиеся номера страниц, чтобы отразить изменения.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

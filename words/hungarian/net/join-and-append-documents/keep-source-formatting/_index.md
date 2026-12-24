@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forrásformázás megtartása
 
 ## Bevezetés
@@ -103,14 +97,3 @@ Az Aspose.Words hatékony API-kat biztosít a nagyméretű dokumentumokkal való
 
 ### Hol találok további forrásokat és támogatást az Aspose.Words-höz?
 Látogassa meg a [Aspose.Words .NET dokumentációhoz](https://reference.aspose.com/words/net/) részletes API-referenciákért, példákért és útmutatókért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

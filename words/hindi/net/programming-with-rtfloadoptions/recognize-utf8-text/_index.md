@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utf8 टेक्स्ट पहचानें
 
 ## परिचय
@@ -106,14 +100,3 @@ UTF-8 एक कैरेक्टर एनकोडिंग मानक ह�
 ### मुझे अधिक दस्तावेज और सहायता कहां मिल सकती है?
 
 अधिक दस्तावेज़ीकरण के लिए, यहां जाएं [.NET दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/net/)यदि आपको सहायता की आवश्यकता है, तो देखें [Aspose.Words समर्थन मंच](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

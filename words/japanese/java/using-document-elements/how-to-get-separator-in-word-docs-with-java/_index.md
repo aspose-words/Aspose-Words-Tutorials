@@ -51,10 +51,6 @@ title: JavaでWord文書の区切り線を取得する方法
 url: /ja/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWord文書のセパレーターを取得する方法
 
 If you need to **how to get separator** from a Word file, this guide shows you the exact steps in Java. You’ll learn how to **load a Word document**, locate the first footnote, retrieve its separator character, and **display footnote separator** in the console.
@@ -294,8 +290,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

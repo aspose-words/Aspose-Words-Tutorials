@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachowanie w stylu Smart
 
 ## Wstęp
@@ -138,15 +132,3 @@ Ten samouczek dotyczy dokumentów Word (.docx). W przypadku innych formatów mog
 
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 W przypadku jakichkolwiek problemów odwiedź stronę [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Как восстановить файлы DOCX – Полное руко
 url: /ru/python/document-operations/how-to-recover-docx-files-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как восстановить файлы DOCX – Полное руководство с Aspose.Words
 
 Восстановление docx‑файлов – это головная боль, с которой многие из нас сталкивались хотя бы раз, особенно когда важный отчёт отказывается открываться. Если вы когда‑нибудь задавались вопросом, как восстановить повреждённый документ Word без потери вложенной в него работы, вы попали по адресу. В этом руководстве мы пройдёмся по **как восстановить docx** файлы, покажем, как **обрабатывать повреждённые файлы**, и даже продемонстрируем, как **отобразить количество страниц в Word** после восстановления файла.
@@ -204,17 +200,10 @@ if __name__ == "__main__":
 
 ![Diagram showing recovery flow for a corrupted DOCX file](recovery_flow.png "Recovery flow for how to
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

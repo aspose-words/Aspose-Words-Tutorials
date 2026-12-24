@@ -22,10 +22,6 @@ title: c# โหลดเอกสาร Word – ตรวจจับและ
 url: /th/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – ตรวจจับและจัดการฟอนต์ที่หายไป
 
 เคยต้องการ **c# load word document** และสงสัยว่าฟอนต์ทุกตัวจะถูกแสดงผลอย่างถูกต้องหรือไม่? คุณไม่ได้เป็นคนเดียว ฟอนต์ที่หายไปเป็นสาเหตุเงียบที่สามารถทำให้รายงานที่จัดรูปแบบอย่างสมบูรณ์กลายเป็นข้อความที่อ่านไม่ออก  
@@ -204,8 +200,3 @@ class Program
 - **Integration with ASP.NET Core:** สร้าง API endpoint ที่รับไฟล์ Word, รันขั้นตอนตรวจจับ, แล้วคืนรายงานเป็น JSON
 
 ลองทำตามไอเดียเหล่านี้และคุณจะกลายเป็นผู้เชี่ยวชาญด้านการแสดงผลเอกสารที่เชื่อถือได้ในทีมของคุณ ขอให้เขียนโค้ดสนุกและฟอนต์ของคุณพบเจอได้เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

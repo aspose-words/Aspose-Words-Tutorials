@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de Belgeleri Birleştirme ve Karşılaştırma
-
 
 ## Python için Aspose.Words'e Giriş
 
@@ -116,14 +109,3 @@ Evet, kullanarak istediğiniz sayıda belgeyi birleştirebilirsiniz. `append_doc
 ### Kütüphaneye ve kaynaklara nereden ulaşabilirim?
 
 Kütüphaneye erişin ve daha fazla bilgi edinin [Burada](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: كيفية تلخيص ملف Word باستخدام Aspose.Words.AI في C
 url: /ar/net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تلخيص ملف Word باستخدام Aspose.Words.AI في C#
 
 إذا كنت بحاجة إلى **تلخيص ملف Word** بسرعة وبشكل موثوق، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. باستخدام Aspose.Words.AI مع محرك التلخيص OpenAI، يمكنك أيضًا **تلخيص مستندات كبيرة باستخدام الذكاء الاصطناعي** دون كتابة أي كود مخصص لمعالجة اللغة الطبيعية.
@@ -322,8 +318,3 @@ dotnet run
 - [تلخيص مستند Word باستخدام Aspose.Words AI – الدليل الكامل](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [كيفية فحص القواعد وتلخيص مستند Word باستخدام Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
 - [كيفية تلخيص مستند Word باستخدام OpenAI في C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come mantenere i tuoi documenti al sicuro e protetti
-
 
 In quest'era digitale, dove le informazioni sono fondamentali, proteggere i propri documenti è di fondamentale importanza. Che si tratti di file personali, documenti aziendali o dati riservati, proteggerli da accessi non autorizzati e potenziali minacce è fondamentale. In questa guida completa, vi guideremo attraverso il processo di protezione dei vostri documenti utilizzando Aspose.Words per Java, una potente libreria di elaborazione testi e manipolazione di documenti.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. Conversione di documenti protetti in altri formati
 
 Aspose.Words per Java consente inoltre di convertire i documenti protetti in vari formati, come PDF o HTML:
@@ -200,13 +192,3 @@ No, Aspose.Words non offre funzionalità di recupero password. Assicurati di con
 
 ### Posso personalizzare l'aspetto delle filigrane?
 Sì, puoi personalizzare completamente l'aspetto delle filigrane, inclusi testo, carattere, colore, dimensione e rotazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

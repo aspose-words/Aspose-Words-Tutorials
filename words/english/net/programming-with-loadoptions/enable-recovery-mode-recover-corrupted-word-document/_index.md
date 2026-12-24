@@ -43,10 +43,6 @@ title: Enable recovery mode – Recover corrupted Word document
 url: /net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enable recovery mode – Recover corrupted Word document
 
 Ever tried to open a **corrupted docx** and watched the error dialog stare back at you? It's frustrating, especially when the file contains weeks of work. Luckily, Aspose.Words gives you a way to *enable recovery mode* so you can attempt to salvage the content without manual copy‑pasting.
@@ -237,15 +233,8 @@ If the file is beyond help, you’ll see an error message instead of the paragra
 
 We’ve just shown how to **enable recovery mode** in Aspose.Words, load a broken `docx`, and **recover corrupted Word document** data into a fresh file. The same pattern lets you *recover damaged docx file* in batch jobs, automated email attachments, or
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

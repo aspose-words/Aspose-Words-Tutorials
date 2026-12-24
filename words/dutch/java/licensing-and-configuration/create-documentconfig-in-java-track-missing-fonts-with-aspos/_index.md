@@ -42,10 +42,6 @@ title: Maak DocumentConfig in Java – Volg ontbrekende lettertypen met Aspose.W
 url: /nl/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocumentConfig maken in Java – Ontbrekende lettertypen bijhouden met Aspose.Words
 
 **DocumentConfig maken in Java** om waarschuwingen voor lettertype‑substitutie te monitoren bij het laden van een Word‑document. Heb je je ooit afgevraagd waarom sommige tekens er vreemd uitzien nadat je een DOCX hebt geopend? De kans is groot dat het oorspronkelijke lettertype niet op de machine aanwezig is en Aspose.Words dit stilletjes vervangt. In deze tutorial laten we je precies zien hoe je **ontbrekende lettertypen kunt bijhouden** zodat je nooit meer verrast wordt door een vreemde glyph.
@@ -227,8 +223,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Lettertypen gebruiken in Aspose.Words voor Java](/words/english/java/using-document-elements/using-fonts/)
 - [Thema‑kleuren & lettertypen aanpassen in Aspose.Words Java: Een uitgebreide gids](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Hoe PDF‑documenten maken met Aspose.Words voor Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

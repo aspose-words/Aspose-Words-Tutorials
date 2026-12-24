@@ -24,10 +24,6 @@ title: Chuyển đổi docx sang txt – Hướng dẫn đầy đủ về cách 
 url: /vi/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang txt – Hướng dẫn đầy đủ để lưu Word dưới dạng Văn bản thuần
 
 Bạn đã bao giờ cần **convert docx to txt** nhưng không chắc làm sao để giữ lại các công thức toán học? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi phát hiện rằng việc xuất ra văn bản đơn giản sẽ loại bỏ Office Math, khiến các tài liệu khoa học trở nên vô dụng.  
@@ -251,8 +247,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử kết hợp bộ chuyển đổi
 ![Diagram showing the conversion flow from DOCX → Aspose.Words → LaTeX‑enhanced TXT file](convert-docx-to-txt-flow.png "convert docx to txt flow diagram")
 
 *Hãy để lại bình luận nếu bạn gặp bất kỳ khó khăn nào, hoặc chia sẻ cách bạn mở rộng script cho dự án của mình. Chúc lập trình vui vẻ!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

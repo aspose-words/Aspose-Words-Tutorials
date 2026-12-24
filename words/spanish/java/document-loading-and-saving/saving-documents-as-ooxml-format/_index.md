@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar documentos en formato OOXML en Aspose.Words para Java
-
 
 ## Introducción al guardado de documentos en formato OOXML en Aspose.Words para Java
 
@@ -185,14 +178,3 @@ Sí, puedes configurar propiedades personalizadas para un documento antes de gua
 ### ¿Cuál es el nivel de compresión predeterminado al guardar un documento en formato OOXML?
 
 El nivel de compresión predeterminado al guardar un documento en formato OOXML usando Aspose.Words para Java es `NORMAL`Puede cambiar el nivel de compresión a `SUPER_FAST` o `MAXIMUM` según sea necesario.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

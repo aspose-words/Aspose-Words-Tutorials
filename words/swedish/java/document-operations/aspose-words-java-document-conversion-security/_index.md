@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra dokumentkonvertering och säkerhet med Aspose.Words Java
 
 ## Introduktion
@@ -206,13 +199,3 @@ A: Se till att du har angett ett lösenord med `saveOptions.setPassword()`Verifi
 
 **F: Hur felsöker jag inläsningsproblem för krypterade dokument?**
 A: Se till att rätt lösenord används när du laddar dokumentet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

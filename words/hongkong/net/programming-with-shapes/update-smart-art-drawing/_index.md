@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新智慧藝術繪圖
 
 ## 介紹
@@ -136,14 +130,3 @@ Smart Art 是 Microsoft Word 中的一項功能，可讓您建立視覺上吸引
 
 ### 在哪裡可以找到有關 Aspose.Words 的更多文件？
 您可以存取文檔 [這裡](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

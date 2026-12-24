@@ -63,23 +63,11 @@ og_description: Xóa viền vùng vẽ trong khi giữ các đường trục hi�
 og_image_alt: Hướng dẫn hiển thị tài liệu Word có biểu đồ cột, trong đó viền vùng vẽ bị ẩn nhưng các đường trục vẫn hiển thị, sử dụng Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn viền vùng vẽ trong biểu đồ cột bằng Aspose.Words
 Trong hướng dẫn này, bạn sẽ học cách tạo tài liệu Word, chèn biểu đồ cột, điền dữ liệu mẫu, và sau đó ẩn viền vùng vẽ của biểu đồ trong khi giữ các đường trục hiển thị. Mã lệnh từng bước minh họa mỗi thao tác và kết thúc bằng việc lưu tài liệu, để bạn có thể xem kết quả ngay lập tức.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: Có, thuộc tính `Stroke` độc lập với `ChartType`, vì vậy việc 
 
 **Q: Sau khi gọi `columnChart.Series.Clear()`, tôi có cần làm mới biểu đồ trước khi lưu tài liệu không?**  
 A: Không cần làm mới thêm; việc xóa series và thêm series mới sẽ cập nhật biểu đồ nội bộ, và `wordDoc.Save(...)` sẽ ghi trạng thái hiện tại vào tệp .docx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

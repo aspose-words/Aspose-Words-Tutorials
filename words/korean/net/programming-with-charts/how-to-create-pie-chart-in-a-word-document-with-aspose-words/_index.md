@@ -54,10 +54,6 @@ title: Aspose.Words를 사용하여 Word 문서에 파이 차트 만들기
 url: /ko/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word 문서에 파이 차트 만들기
 
 프로그래밍 방식으로 **파이 차트 만들기**가 필요하다면 Aspose.Words가 간단하게 처리해 줍니다. 이 튜토리얼에서는 **Word에 차트 삽입**, 시리즈 구성, **파이 차트에 데이터 레이블 추가**, 그리고 **파이 차트에 백분율 표시**하는 방법을 보여줍니다. 마지막에는 .NET 프로젝트에 바로 넣어 실행할 수 있는 완전한 예제가 제공됩니다.
@@ -279,7 +275,6 @@ class Program
 
 Happy charting!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제들을 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
@@ -287,8 +282,3 @@ Happy charting!
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

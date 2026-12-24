@@ -53,10 +53,6 @@ title: Vytvořte Word dokument s koláčovým grafem pomocí Aspose.Words
 url: /cs/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu s koláčovým grafem pomocí Aspose.Words
 
 Pokud potřebujete **programově vytvořit Word dokument s koláčovým grafem**, tento tutoriál vám ukáže přesně jak na to. Provedeme vás vložením grafu, **přizpůsobením barev koláčového grafu** a **změnou barvy výseče koláče** pomocí Aspose.Words pro .NET.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

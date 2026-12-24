@@ -33,10 +33,6 @@ title: Tạo thư mục Assets để chuyển Word sang Markdown
 url: /vi/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Thư Mục Assets cho Chuyển Đổi Word sang Markdown
 
 Bạn đã bao giờ cần **tạo thư mục assets** khi **chuyển đổi Word sang Markdown**? Nếu bạn đang trích xuất hình ảnh từ một DOCX, việc thiết lập thư mục đó một cách đúng đắn là bước đầu tiên để có một quá trình chuyển đổi suôn sẻ.  
@@ -233,8 +229,3 @@ Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng cải tiến
 
 - [Lưu Hình Ảnh Word – Chuyển Đổi Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Chuyển Đổi Word sang Markdown trong C# – Hướng Dẫn Đầy Đủ với Việc Trích Xuất Hình Ảnh](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

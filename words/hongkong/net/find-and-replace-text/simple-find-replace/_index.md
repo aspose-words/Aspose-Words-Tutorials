@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中簡單尋找並取代文本
 
 ## 介紹
@@ -123,14 +117,3 @@ Aspose.Words for .NET 提供免費試用，但要獲得完整功能，您需要�
 
 ### Aspose.Words 是否支援其他文字處理功能？
 是的，Aspose.Words 是一個強大的函式庫，支援各種文字操作和文件處理功能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

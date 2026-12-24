@@ -7,25 +7,12 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 DocumentBuilder 添加内容
-
 
 使用 DocumentBuilder 添加内容是一份全面的资源，它将指导您如何使用 Aspose.Words for .NET 库中的 DocumentBuilder 类向 Word 文档添加内容。分步教程为您提供分步说明、全面的代码示例以及创建段落、插入文本、设置文本格式、添加图像和表格等操作的分步说明。此外，对于希望使用 Aspose.Words for .NET 自动生成 Word 文档并轻松添加自定义内容以满足特定需求的开发人员来说，这份资源至关重要。
 
  ## 教程
 标题 | 描述 |
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="使用 Aspose.Words for .NET 在 Word 文档中插入水平线形状" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="使用 Aspose.Words for .NET 将对齐的 HTML 插入 Word 文档" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | --- | --- |
 | [创建新的 Word 文档](./create-new-document/) 学习如何使用 Aspose.Words for .NET 创建 Word 文档。本分步指南将引导您完成整个过程，轻松实现文档自动化。|
@@ -52,14 +39,3 @@
 | [移动到 Word 文档中的表格单元格](./move-to-table-cell/) 学习如何使用 Aspose.Words for .NET 移动 Word 文档中的表格单元格，本指南内容详尽，非常适合开发人员。|
 | [移动到 Word 文档中的书签结尾](./move-to-bookmark-end/) 了解如何使用 Aspose.Words for .NET 在 Word 文档中移动到书签末尾。遵循我们详细的分步指南，实现精准的文档操作。|
 | [移动到 Word 文档中的合并字段](./move-to-merge-field/) 学习如何使用 Aspose.Words for .NET 移动 Word 文档中的合并字段，并遵循我们全面的分步指南。非常适合 .NET 开发人员。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

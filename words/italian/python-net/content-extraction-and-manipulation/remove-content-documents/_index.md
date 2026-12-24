@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimozione e perfezionamento del contenuto nei documenti Word
-
 
 ## Introduzione alla rimozione e alla rifinitura dei contenuti nei documenti Word
 
@@ -150,14 +143,3 @@ Utilizzare il `save` metodo sull'oggetto documento, specificando il percorso del
 ### Dove posso accedere alla documentazione di Aspose.Words per Python?
 
 Puoi trovare documentazione dettagliata e riferimenti API su [Documentazione di Aspose.Words per Python](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

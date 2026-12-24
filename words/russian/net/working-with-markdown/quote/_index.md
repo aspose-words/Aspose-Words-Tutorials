@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Цитировать
 
 ## Введение
@@ -105,14 +99,3 @@ Aspose.Words for .NET — мощная библиотека для работы 
 ### Где можно скачать Aspose.Words для .NET?
 
 Вы можете загрузить Aspose.Words для .NET с сайта [здесь](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

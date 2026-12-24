@@ -48,10 +48,6 @@ title: Ställ in radavstånd för stycke i ett Word‑dokument med Java
 url: /sv/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in radavstånd för stycken i ett Word-dokument med Java
 
 Om du behöver **ställa in radavstånd för stycken** i ett Word-dokument, visar den här handledningen hur du gör det med Java och Aspose.Words. Du kommer också att lära dig **hur du ställer in radavstånd** för fotnotseparatorer – ett vanligt krav när du formaterar professionella dokument.
@@ -214,8 +210,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur du ställer in alternativ i Aspose.Words för Java – komplett guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Hur du ställer in LoadOptions i Aspose.Words för Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Ändra asiatisk styckeavstånd och indrag i Word‑dokument](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een Word-document met aangepaste tabelranden en arcering
 
 Dit voorbeeld laat zien hoe u Aspose.Words voor .NET kunt gebruiken om een Word-document te maken met een tabel met aangepaste rand- en arceringsstijlen voor de cellen. U leert hoe u een document initialiseert, tabelranden instelt, achtergrondkleuren op afzonderlijke cellen toepast en het document opslaat in DOCX-formaat.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 1. Download Aspose.Words voor .NET: Bezoek de [Aspose-website](https://www.aspose.com) en download de nieuwste versie van Aspose.Words voor .NET.
 2. Referentie toevoegen: voeg in uw .NET-project een referentie toe naar het DLL-bestand Aspose.Words.
@@ -43,12 +31,3 @@ Dit voorbeeld laat zien hoe u Aspose.Words voor .NET kunt gebruiken om een Word-
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

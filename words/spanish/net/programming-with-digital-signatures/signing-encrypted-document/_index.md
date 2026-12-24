@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Firmar un documento de Word cifrado
 
 ## Introducción
@@ -117,14 +111,3 @@ Sí, Aspose.Words también te permite agregar firmas digitales visibles.
 
 ### ¿Hay alguna forma de verificar la firma?
 Sí, puedes utilizar el `DigitalSignatureUtil.Verify` Método para verificar firmas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

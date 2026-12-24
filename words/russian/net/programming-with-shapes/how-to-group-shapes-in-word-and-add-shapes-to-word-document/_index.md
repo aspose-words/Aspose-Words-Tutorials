@@ -63,10 +63,6 @@ title: Как группировать фигуры в Word и добавлят�
 url: /ru/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как группировать фигуры в Word и добавлять фигуры в документ Word
 
 Если вам нужно **how to group shapes in Word**, это руководство проведет вас через весь процесс с использованием Aspose.Words for .NET. Вы также узнаете, как **add shapes to Word document** с помощью нескольких строк кода C#, так что результат готов для любых сценариев отчетности или шаблонизации.
@@ -253,8 +249,3 @@ namespace WordShapeGrouping
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

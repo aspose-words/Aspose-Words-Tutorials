@@ -26,10 +26,6 @@ title: Membuat bentuk persegi panjang di Python – Panduan Lengkap Menambahkan 
 url: /id/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bentuk Persegi Panjang – Tutorial Lengkap untuk Pengembang Python
 
 Pernahkah Anda perlu **membuat bentuk persegi panjang** dalam dokumen Word dan bertanya‑tanya bagaimana memberi bayangan yang halus? Mungkin Anda sedang membangun generator laporan dan tampilan visual sangat penting—terutama ketika output akhir berupa PDF. Kabar baiknya? Dengan Aspose.Words untuk Python Anda tidak hanya dapat **menambahkan bentuk**, tetapi juga menyesuaikan setiap properti bayangan, mulai dari warna hingga jarak, dan kemudian **menyimpan dokumen sebagai pdf** dalam satu alur yang mulus.
@@ -206,8 +202,3 @@ Jalankan skrip, buka `ShadowedShape.pdf` yang dihasilkan, dan Anda akan melihat 
 Silakan bereksperimen—ubah `blur_radius`, mainkan `direction`, atau ganti `gray` dengan warna khas merek Anda. API cukup fleksibel sehingga beberapa penyesuaian dapat mengubah dampak visual secara signifikan.
 
 Punya pertanyaan atau skenario rumit? Tinggalkan komentar di bawah atau sapa forum komunitas Aspose. Selamat coding, dan nikmati persegi panjang dengan bayangan yang indah!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

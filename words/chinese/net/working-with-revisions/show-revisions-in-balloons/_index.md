@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在气球中显示修订
 
 ## 介绍
@@ -97,14 +91,3 @@ Aspose.Words 主要为 .NET 设计，但您可以将它与任何 .NET 支持的�
 
 ### Aspose.Words 除了 Word 之外还支持其他文档格式吗？
 是的，Aspose.Words 支持各种文档格式，包括 PDF、HTML、EPUB 等。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

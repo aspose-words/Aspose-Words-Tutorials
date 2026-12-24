@@ -24,10 +24,6 @@ title: Vytvořit přístupný PDF – převést Word do PDF
 url: /cs/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření přístupného PDF – převod Wordu do PDF pomocí Aspose.Words
 
 Už jste někdy potřebovali **vytvořit přístupné PDF** ze souboru Word, ale nebyli jste si jisti, která nastavení zaručují soulad? Nejste v tom sami. Mnoho vývojářů narazí na problém, když zjistí, že běžný export do PDF často postrádá metadata o přístupnosti, na která se spoléhají čtečky obrazovky.  
@@ -223,8 +219,3 @@ Spusťte jej, otevřete vygenerované PDF a uvidíte plně označený, přístup
 ## Závěr
 
 Právě jsme **vytvořili přístupné PDF** ze zdroje Word, pokrývající vše od načtení `.docx` (tj. **convert docx to pdf**) po nastavení souladu s PDF/UA‑2 a nakonec **saving document as pdf**. Stejný vzor funguje pro jakýkoli .NET projekt, který potřebuje **convert word to pdf**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

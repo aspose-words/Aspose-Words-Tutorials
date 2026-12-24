@@ -22,10 +22,6 @@ title: إخفاء صف في جدول باستخدام C# – دليل بسيط �
 url: /ar/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء صف في جدول – دليل C# كامل
 
 هل احتجت يوماً إلى **إخفاء صف في جدول** أثناء إنشاء مستند Word برمجياً؟ لست وحدك—المطورون يسألون باستمرار *كيف يمكن إخفاء صف* دون كسر التخطيط. الخبر السار؟ ببضع أسطر من C# ومكتبة Aspose.Words القوية، يمكنك إخفاء صف، مما يجعله غير ظاهر في النتيجة النهائية، مع الحفاظ على نظافة الكود.
@@ -201,8 +197,3 @@ class HideRowInTableDemo
 هل أنت مستعد للتحدي التالي؟ جرّب دمج هذه التقنية مع منطق شرطي—إخفاء الصفوف بناءً على مدخلات المستخدم، أو إنشاء تقارير ديناميكية حيث تختفي أقسام معينة تلقائيًا. يمكنك أيضًا استكشاف **إخفاء صف في Word** للرؤوس، التذييلات، أو حتى الأقسام الكاملة.
 
 هل لديك أسئلة حول *إخفاء صف C#* أو تحتاج مساعدة في دمجه في سير عمل أكبر؟ اترك تعليقًا أدناه أو اطلع على دروسنا المرتبطة حول **معالجة الجداول في Word باستخدام Aspose.Words**. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

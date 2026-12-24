@@ -63,23 +63,11 @@ og_description: Průvodce krok za krokem, jak vložit živé datumové pole do z
 og_image_alt: Snímek obrazovky ukazující, jak vložit dynamické pole DATE do záhlaví dokumentu Word pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení dynamického data do záhlaví v dokumentu Word pomocí Aspose.Words pro .NET
 Cílem tohoto tutoriálu je ukázat, jak použít třídy Document a DocumentBuilder v Aspose.Words pro .NET k vložení dynamického pole DATE do primárního záhlaví dokumentu Word. Přidané pole se automaticky aktualizuje na aktuální datum při každém otevření dokumentu, což zajišťuje, že záhlaví vždy zobrazuje nejnovější datum. Postupujte podle krok‑za‑krokem kódu a přidejte pole a uložte aktualizovaný soubor.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: Nahraďte `HeaderFooterType.HeaderPrimary` za `HeaderFooterType.HeaderFirst` 
 
 **Q: Automaticky se pole DATE aktualizuje, když je dokument později otevřen?**  
 A: Pole je vloženo pouze s přepínačem `\\@`, který říká Wordu, aby při každém obnovení pole (např. při otevření souboru nebo po stisknutí Ctrl+Alt+F9) zobrazil aktuální datum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

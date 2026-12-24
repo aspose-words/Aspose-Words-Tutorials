@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ligação automática
 
 ## Introdução
@@ -102,14 +96,3 @@ Sim, você pode estilizar hiperlinks de forma diferente, definindo o `Font` prop
 
 ### Como posso atualizar ou alterar um hiperlink existente?
 Você pode atualizar um hiperlink existente acessando-o por meio dos nós do documento e modificando suas propriedades.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

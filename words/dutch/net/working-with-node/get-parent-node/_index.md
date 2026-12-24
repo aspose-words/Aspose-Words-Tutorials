@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bovenliggende node ophalen
 
 ## Invoering
@@ -87,14 +81,3 @@ Ja, voor volledige functionaliteit heb je een licentie nodig. Je kunt beginnen m
 
 ### Waar kan ik meer gedetailleerde documentatie vinden?
 U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: jak zapisać docx jako txt – konwertuj docx, wyodrębnij LaTeX
 url: /pl/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak zapisać docx jako txt – kompletny przewodnik C# 
 
 Ever wondered **how to save docx** files as plain‑text while keeping any embedded equations in LaTeX form? You’re not the only one. A lot of developers hit a wall when they need a quick, programmatic way to turn a Word document into a `.txt` file **and** preserve the math markup for further processing.  
@@ -169,8 +165,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 Place this  
 
 Place this  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

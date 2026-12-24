@@ -25,10 +25,6 @@ title: Cómo establecer la resolución al guardar Word como Markdown
 url: /es/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer la resolución al guardar Word como Markdown
 
 ¿Alguna vez te has preguntado **cómo establecer la resolución** de las imágenes que aparecen en un archivo Markdown generado a partir de un documento Word? No eres el único. Muchos desarrolladores se topan con que las imágenes matemáticas rasterizadas por defecto se ven borrosas, especialmente en pantallas de alta DPI.  
@@ -179,8 +175,3 @@ Hemos cubierto **cómo establecer la resolución** de las imágenes al **guardar
 Si este guía te resultó útil, ponle una estrella en GitHub, compártela con tus compañeros o deja un comentario abajo con tus propios consejos. ¡Feliz codificación!  
 
 ![Ejemplo de cómo establecer la resolución](resolution.png "Cómo establecer la resolución al guardar Word como Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /tr/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java kullanarak Sabit Düzenli HTML Nasıl Kaydedilir
 
 Bu öğreticide **html** belgelerini sabit bir düzenle kaydetmenin **nasıl yapılacağını** keşfedecek ve orijinal Word biçimlendirmesini koruyacaksınız. **Word'ü HTML'ye dönüştürmek**, **web görüntüleme için Word HTML dışa aktarmak** ya da sadece **belgeyi html olarak kaydetmek** istiyorsanız, aşağıdaki adımlar Aspose.Words for Java kullanarak tüm süreci adım adım anlatıyor.
@@ -114,11 +108,3 @@ Artık Aspose.Words for Java kullanarak **html** belgelerini sabit bir düzenle 
 **Son Güncelleme:** 2025-12-27  
 **Test Edilen Versiyon:** Aspose.Words for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiểu về Phông chữ và Kiểu chữ trong Tài liệu Word
 
 Trong lĩnh vực xử lý văn bản, phông chữ và kiểu chữ đóng vai trò quan trọng trong việc truyền tải thông tin hiệu quả. Cho dù bạn đang tạo một tài liệu chính thức, một tác phẩm sáng tạo hay một bài thuyết trình, việc hiểu cách thao tác phông chữ và kiểu chữ có thể cải thiện đáng kể sức hấp dẫn trực quan và khả năng đọc của nội dung của bạn. Trong bài viết này, chúng ta sẽ đi sâu vào thế giới phông chữ, khám phá nhiều tùy chọn kiểu chữ khác nhau và cung cấp các ví dụ thực tế bằng cách sử dụng Aspose.Words cho API Python.
@@ -174,15 +168,3 @@ Có, Aspose.Words hỗ trợ nhúng phông chữ từ các nguồn bên ngoài �
 ### Tôi có thể truy cập tài liệu và tải xuống Aspose.Words for Python ở đâu?
 
 Để biết tài liệu về Aspose.Words dành cho Python, hãy truy cập [đây](https://reference.aspose.com/words/python-net/). Để tải xuống thư viện, hãy truy cập [đây](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

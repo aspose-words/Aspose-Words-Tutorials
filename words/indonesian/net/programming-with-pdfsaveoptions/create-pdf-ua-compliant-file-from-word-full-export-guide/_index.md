@@ -53,10 +53,6 @@ title: Buat File PDF/UA yang Mematuhi Standar dari Word – Panduan Ekspor Lengk
 url: /id/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat File yang Mematuhi PDF/UA – Tutorial Ekspor Lengkap
 
 Pernahkah Anda perlu **membuat file yang mematuhi PDF/UA** tetapi tidak yakin pengaturan mana yang harus diubah? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan saat mengubah dokumen Word menjadi PDF *yang dapat diakses*, terutama ketika kepatuhan terhadap PDF/UA (Universal Accessibility) menjadi keharusan.  
@@ -269,16 +265,9 @@ Ada pertanyaan lebih lanjut tentang pembuatan PDF yang dapat diakses? Tinggalkan
 
 ![Diagram yang menunjukkan alur dari dokumen Word ke file PDF/UA yang mematuhi](/images/create-pdf-ua-compliant-file-diagram.png "diagram alur pembuatan file pdf/ua yang mematuhi")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Buat PDF yang Dapat Diakses dari Word – Panduan Lengkap](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Buat PDF yang Dapat Diakses di C# – Tutorial Aksesibilitas PDF](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

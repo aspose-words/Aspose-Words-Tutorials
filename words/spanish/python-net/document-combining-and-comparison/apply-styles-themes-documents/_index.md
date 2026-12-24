@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicación de estilos y temas para transformar documentos
-
 
 ## Introducción a estilos y temas
 
@@ -118,14 +111,3 @@ Los temas proporcionan una apariencia cohesiva al agrupar estilos, lo que da com
 ### ¿Es posible borrar el formato de mi documento?
 
 Sí, puedes eliminar fácilmente el formato y los estilos usando el `clear_formatting()` método proporcionado por Aspose.Words para Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

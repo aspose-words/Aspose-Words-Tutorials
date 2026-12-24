@@ -45,10 +45,6 @@ title: Crea PDF accessibile da DOCX – Guida completa alla programmazione
 url: /it/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF accessibile da DOCX – Guida completa di programmazione
 
 Ti è mai capitato di dover **creare PDF accessibile** da un file Word ma non eri sicuro quali impostazioni modificare? Non sei l’unico—molti sviluppatori si trovano in difficoltà quando l’accessibilità diventa un requisito. La buona notizia? Con poche righe di codice puoi convertire un DOCX in un documento PDF/UA‑2 completamente conforme, e imparerai anche come **salvare Word come PDF** e **rendere PDF accessibile** senza complicazioni di terze parti.
@@ -271,8 +267,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea PDF accessibile – Guida passo‑passo per la conformità PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Crea PDF accessibile da Word – Guida completa](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Salva Word come PDF con Aspose.Words – Guida completa C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

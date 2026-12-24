@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java'da Şekillerin İşlenmesi
-
 
 Belge işleme ve düzenleme dünyasında, Aspose.Words for Java güçlü bir araç olarak öne çıkıyor. Geliştiricilerin belgeleri kolaylıkla oluşturmasını, değiştirmesini ve dönüştürmesini sağlıyor. Temel özelliklerinden biri, karmaşık belgelerle uğraşırken son derece yararlı olabilen şekilleri işleme yeteneğidir. Bu eğitimde, Aspose.Words for Java'da şekilleri işleme sürecini adım adım anlatacağız.
 
@@ -108,15 +101,3 @@ Elbette! Aspose.Words for Java'nın ücretsiz deneme sürümüne şu adresten er
 Herhangi bir soru veya destek için şu adresi ziyaret edin: [Aspose.Words for Java forumu](https://forum.aspose.com/).
 
 Artık Aspose.Words for Java ile şekillerin işlenmesinde ustalaştığınıza göre, belge işleme projelerinizde bu çok yönlü API'nin tüm potansiyelini ortaya çıkarmaya hazırsınız. İyi kodlamalar!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /nl/java/content-management/aspose-words-java-manage-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg bladwijzers toe in Word met Aspose.Words voor Java: invoegen, bijwerken en verwijderen
 
 ## Inleiding
@@ -327,11 +323,3 @@ A: Aspose.Words for Java ondersteunt Java 8 tot en met Java 17, inclusief al
 - [Inhoudsbesturingselement toevoegen in Word‑document met Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [hyperlinks extraheren word java – Hyperlinkbeheer beheersen met Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Formuliervelden maken en inhoud toevoegen met DocumentBuilder in Aspose.Words voor Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

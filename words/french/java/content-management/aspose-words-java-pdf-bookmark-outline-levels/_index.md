@@ -66,10 +66,6 @@ url: /fr/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer des signets dans un PDF avec Aspose.Words pour Java
 
 ## Introduction
@@ -258,11 +254,3 @@ R : Oui, vous pouvez utiliser Aspose.PDF pour Java afin de modifier, ajouter ou 
 - [Ajouter des signets Word avec Aspose.Words pour Java – Insertion, mise à jour, suppression](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Enregistrer Word en PDF avec Aspose Words – Guide étape par étape Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Convertir Word en PDF avec Aspose.Words pour Java](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

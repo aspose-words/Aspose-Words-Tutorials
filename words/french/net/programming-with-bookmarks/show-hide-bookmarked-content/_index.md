@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher/Masquer le contenu marqué d'un signet dans un document Word
 
 ## Introduction
@@ -140,14 +134,3 @@ Aspose.Words propose un essai gratuit [ici](https://releases.aspose.com/), mais 
 
 ### Comment puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez obtenir du soutien de la communauté Aspose [ici](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

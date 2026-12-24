@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med former
 
 Aspose.Words för .NET-handledningarna om ordbehandling med former erbjuder en omfattande guide till att manipulera och hantera former i Word-dokument. Dessa handledningar förklarar steg för steg hur man skapar, ändrar och tar bort former, samt hur man anpassar dem vad gäller färg, storlek, position och andra attribut. Handledningarna innehåller tydliga kodexempel och steg-för-steg-förklaringar för enkel förståelse och implementering.
@@ -59,11 +53,3 @@ Genom att använda Aspose.Words för .NET och följa dessa handledningar kommer 
 | [Gruppformer i Word med C# – komplett programmeringsguide](./group-shapes-in-word-using-c-complete-programming-guide/) | Lär dig hur du grupperar former i Word-dokument med C# i en komplett programmeringsguide. |
 | [Skapa tomt Word-dokument och lägg till en rektangelform](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Lär dig hur du skapar ett tomt Word-dokument och lägger till en rektangelform med Aspose.Words för .NET. |
 | [Programmera ett Word-dokument med former i C#](./programmatically-create-word-document-with-shapes-in-c/) | Lär dig hur du programatiskt skapar ett Word-dokument med former i C# med Aspose.Words för .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

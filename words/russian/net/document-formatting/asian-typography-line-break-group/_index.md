@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Группа разрывов строк азиатской типографии в документе Word
 
 ## Введение
@@ -109,15 +103,3 @@ doc.Save(dataDir + "DocumentFormatting.AsianTypographyLineBreakGroup.docx");
 
 ### Где я могу найти больше ресурсов по Aspose.Words для .NET?
 Вы можете найти полную документацию [здесь](https://reference.aspose.com/words/net/), а для любых вопросов форум поддержки очень полезен [здесь](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

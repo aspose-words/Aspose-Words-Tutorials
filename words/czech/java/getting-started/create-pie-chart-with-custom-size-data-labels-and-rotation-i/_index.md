@@ -65,10 +65,6 @@ title: Vytvořte koláčový graf s vlastní velikostí, popisky dat a rotací v
 url: /cs/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření koláčového grafu s vlastní velikostí, popisky dat a rotací v Javě
 
 Pokud potřebujete **create pie chart** v Javě, tento návod vás provede celým procesem. Naučíte se, jak **set chart size**, povolit **show percentages pie chart**, přidat **data labels pie chart** a **rotate pie chart slice**, aby první výsek začínal pod úhlem 45 stupňů.
@@ -244,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [jak vložit koláčový graf do Wordu – přidat procentuální popisek dat](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Jak rozdělit výsek koláčového grafu v Javě – tutoriál Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Vložení koláčového grafu v Javě – rozdělení, rotace a zvýraznění výseků](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

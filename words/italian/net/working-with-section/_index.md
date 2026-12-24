@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione di testi con sezione
 
 L'elaborazione testi con sezioni offre una risorsa preziosa per gli sviluppatori che desiderano padroneggiare l'elaborazione testi con sezioni nei documenti Word. Questi tutorial forniscono istruzioni dettagliate, codice di esempio e spiegazioni dettagliate per aiutarvi a comprendere e utilizzare efficacemente le funzionalità relative alle sezioni in Aspose.Words.
@@ -36,14 +30,3 @@ Seguendo questi tutorial, sarai in grado di gestire le sezioni dei tuoi document
 | [Elimina contenuto sezione](./delete-section-content/) | Scopri come eliminare il contenuto delle sezioni nei documenti Word utilizzando Aspose.Words per .NET. Questa guida passo passo garantisce una gestione efficiente dei documenti. |
 | [Modificare l'impostazione di pagina di Word in tutte le sezioni](./modify-page-setup-in-all-sections/) In questo tutorial imparerai come modificare l'impostazione di pagina di Word in tutte le sezioni di un documento Word con Aspose.Words per .NET. |
 | [Sezioni Accesso tramite indice](./sections-access-by-index/) | Scopri come accedere e manipolare le sezioni nei documenti Word utilizzando Aspose.Words per .NET. Questa guida passo passo garantisce una gestione efficiente dei documenti. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

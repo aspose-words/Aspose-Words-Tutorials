@@ -68,10 +68,6 @@ url: /ja/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java を使用した請求書テンプレートの作成方法
 
 このチュートリアルでは **請求書テンプレートを作成** し、Aspose.Words for Java を使用して **ドキュメント変数を操作** する方法を学びます。請求システムの構築、動的レポートの生成、契約書の自動作成など、変数コレクションをマスターすれば、Word ドキュメントに個別データを迅速かつ確実に埋め込むことができます。
@@ -244,12 +240,3 @@ A: はい – 変数操作とバッチ処理、適切なメモリ管理を組み
 - [Aspose.Words for Java の DocumentBuilder を使用したフォームフィールドの作成とコンテンツ追加方法](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java を使用した Word 文書のテーブル操作マスターガイド](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Aspose.Words を使用した Java の文書署名自動化ガイド](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

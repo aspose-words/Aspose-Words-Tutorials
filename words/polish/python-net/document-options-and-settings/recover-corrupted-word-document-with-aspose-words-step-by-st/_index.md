@@ -51,10 +51,6 @@ title: Odzyskaj uszkodzony dokument Word przy użyciu Aspose.Words – krok po k
 url: /pl/python/document-options-and-settings/recover-corrupted-word-document-with-aspose-words-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odzyskaj uszkodzony dokument Word przy użyciu Aspose.Words – krok po kroku przewodnik w Pythonie
 
 Jeśli potrzebujesz **odzyskać uszkodzony dokument Word** szybko, ten samouczek pokazuje dokładnie, jak to zrobić przy użyciu Aspose.Words dla Pythona. Konfigurując odpowiednie opcje ładowania i wybierając odpowiedni tryb odzyskiwania, możesz otworzyć uszkodzony plik .docx i kontynuować jego przetwarzanie.
@@ -204,8 +200,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

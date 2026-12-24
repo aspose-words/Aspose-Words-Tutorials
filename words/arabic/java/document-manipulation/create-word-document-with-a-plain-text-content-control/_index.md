@@ -65,10 +65,6 @@ title: إنشاء مستند Word مع عنصر تحكم نص عادي
 url: /ar/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word مع عنصر تحكم نص عادي
 
 إذا كنت بحاجة إلى **إنشاء مستند Word** يحتوي على منطقة يمكن للمستخدم تحريرها، فإن عنصر تحكم النص العادي هو النهج الأكثر موثوقية. يوضح هذا الدرس بالضبط كيفية إدراج Structured Document Tag (SDT)، وتعيين عنصر نائب، وحفظ النتيجة كـ **docx مع عنصر نائب**. سترى مثال Java كامل قابل للتنفيذ يعمل مع Aspose.Words for Java 23.8.
@@ -228,8 +224,3 @@ public class SdtDemo {
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [كيفية إنشاء مستندات PDF باستخدام Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Hoe pagina's tellen in een Word‑document – Herstellen & tellen
 url: /nl/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe het aantal pagina's in een Word‑document te tellen – Herstellen & Tellen
 
 Heb je je ooit afgevraagd **hoe je pagina's kunt tellen** in een Word‑bestand dat niet wil openen? Misschien is het document beschadigd, of heb je gewoon het totaal aantal pagina's nodig zonder Microsoft Word te starten. Je bent niet de enige—ontwikkelaars lopen hier voortdurend tegenaan bij het bouwen van rapportage‑engines of migratietools.  
@@ -240,8 +236,3 @@ Die duidelijke feedback is precies de reden waarom we strikte herstel benadrukte
 ---
 
 ## Afsluiting
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

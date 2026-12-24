@@ -48,10 +48,6 @@ title: إنشاء PDF من DOCX باستخدام C# – دليل برمجي كا
 url: /ar/java/document-conversion-and-export/create-pdf-from-docx-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من DOCX في C# – دليل برمجة كامل
 
 في هذا الدليل ستتعلم كيفية **إنشاء PDF من DOCX** باستخدام Aspose.Words for .NET، مع تغطية كل شيء من تحميل ملف Word إلى تصدير الأشكال العائمة بحيث يبقى التخطيط مثالياً. سواءً كنت تبني خدمة توليد مستندات أو تضيف زر تصدير بنقرة واحدة إلى أداة داخلية، فإن الخطوات أدناه توفر لك حلاً جاهزاً للإنتاج.
@@ -164,8 +160,6 @@ doc.Save("output.pdf", options);
 **تم الاختبار مع:** Aspose.Words 24.11 for .NET  
 **المؤلف:** Aspose  
 
-
-
 ```csharp
 using Aspose.Words;
 
@@ -256,11 +250,3 @@ pdfSaveOptions.Metadata.Title = "Converted Document";
 - [تحويل DOCX إلى PDF في Java باستخدام Aspose.Words – استخدام تحويل المستند](/words/java/document-converting/using-document-converting/)
 - [كيفية حفظ المستند كـ pdf باستخدام Aspose.Words for Java](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [إنشاء PDF من Word مع توليد الباركود – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

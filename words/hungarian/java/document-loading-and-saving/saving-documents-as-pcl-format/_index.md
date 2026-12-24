@@ -11,12 +11,6 @@ url: /hu/java/document-loading-and-saving/saving-documents-as-pcl-format/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok mentése PCL formátumban az Aspose.Words for Java segítségével
 
 ## Bevezetés a dokumentumok PCL formátumba mentésébe az Aspose.Words for Java segítségével
@@ -131,11 +125,3 @@ Ebben az útmutatóban bemutattuk, hogyan **save word as pcl** az Aspose.Words f
 **Utolsó frissítés:** 2025-12-22  
 **Tesztelve:** Aspose.Words for Java 24.12 (legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

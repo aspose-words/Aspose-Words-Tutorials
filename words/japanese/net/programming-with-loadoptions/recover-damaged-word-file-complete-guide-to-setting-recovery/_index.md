@@ -40,10 +40,6 @@ title: 破損したWordファイルの復元 – 復旧モード設定の完全�
 url: /ja/net/programming-with-loadoptions/recover-damaged-word-file-complete-guide-to-setting-recovery/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損した Word ファイルの復元 – リカバリモード設定完全ガイド
 
 破損していて読み込めない **Word** ファイルを開いたことはありませんか？ あなただけではありません。 **Recover damaged word file** のシナリオは常に発生します—クラッシュやネットワーク同期の失敗、いたずらなマクロなどが原因です。 良いニュースは、適切なリカバリモードを使用すれば、手動で修復しなくてもそのドキュメントを復活させられることが多いということです。
@@ -261,8 +257,3 @@ A: `RecoveryMode.Fast` を使用し、ロード後に `NodeType.Shape` タイプ
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [docx の復元方法 – リカバリモード設定と破損した Word ファイルのオープン](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort rad via bokmärke i Word-dokument
 
 ## Introduktion
@@ -98,14 +92,3 @@ Ja, Aspose.Words för .NET erbjuder olika metoder för att navigera och manipule
 
 ### Fungerar den här metoden för alla typer av Word-dokument?
 Den här metoden fungerar för dokument som är kompatibla med Aspose.Words för .NET. Se till att ditt dokumentformat stöds.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

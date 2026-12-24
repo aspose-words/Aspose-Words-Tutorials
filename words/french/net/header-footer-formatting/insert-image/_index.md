@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une image dans l'en-tête d'un document Word
 
 Aspose.Words pour .NET simplifie le traitement des documents Word en permettant aux développeurs d'automatiser des tâches telles que l'insertion d'images dans les en-têtes. Ce tutoriel montre comment utiliser les classes Document et DocumentBuilder pour ajouter une image avec un alignement, des dimensions et des options d'habillage précis à l'en-tête principal d'un document Word. Ce processus simple est idéal pour les développeurs souhaitant améliorer dynamiquement leurs modèles de documents. Grâce à des étapes détaillées et à des exemples de code, vous pourrez intégrer facilement cette fonctionnalité à vos applications .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 
 Pour démarrer avec Aspose.Words pour .NET, suivez ces étapes simples :  
@@ -51,12 +39,3 @@ Pour démarrer avec Aspose.Words pour .NET, suivez ces étapes simples :
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

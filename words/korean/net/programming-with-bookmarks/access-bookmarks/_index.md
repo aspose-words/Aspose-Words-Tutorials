@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 북마크에 액세스
 
 ## 소개
@@ -139,15 +133,3 @@ Word 문서의 책갈피는 빠른 접근이나 참조를 위해 문서의 특�
 
 ### Aspose.Words for .NET은 .NET Core와 호환됩니까?
 네, Aspose.Words for .NET은 .NET Core와 호환됩니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

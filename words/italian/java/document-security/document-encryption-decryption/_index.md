@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crittografia e decrittografia dei documenti
 
 Certamente! Ecco una guida passo passo su come eseguire la crittografia e la decrittografia dei documenti utilizzando Aspose.Words per Java.
@@ -110,13 +104,3 @@ Abbiamo iniziato configurando il nostro progetto Java e assicurandoci di disporr
 Seguendo i passaggi descritti in questo tutorial, puoi aumentare la sicurezza delle tue applicazioni Java e proteggere in modo efficace le informazioni sensibili presenti nei tuoi documenti.
 
 Aspose.Words per Java semplifica il processo di manipolazione e sicurezza dei documenti, consentendo agli sviluppatori di creare applicazioni robuste che soddisfano le loro esigenze di elaborazione dei documenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Wstawianie obrazu do Word – Przewodnik krok po kroku Aspose.Words
 url: /pl/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie obrazu do Word – przewodnik krok po kroku Aspose.Words
 
 Zastanawiałeś się kiedyś **jak wstawić obraz do Worda**, zachowując porządek w pliku? Być może potrzebujesz logo, które ma pozostać ukryte, dopóki ktoś go wyraźnie nie ujawni. W tym samouczku pokażemy dokładnie to — jak wstawić obraz do dokumentu Word i następnie ukryć kształt, aby nie zaśmiecał układu.  
@@ -206,8 +202,6 @@ Simply set `picture.setHidden(false)` and resave. If you’re toggling visibilit
 
 Below is the complete, self‑contained Java class you can copy‑paste into any IDE. It includes all imports, error handling, and the verification step.
 
-
-
 ## Co warto nauczyć się dalej?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -215,8 +209,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

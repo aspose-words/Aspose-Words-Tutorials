@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Temp Klasörünü Kullanın
 
 ## giriiş
@@ -86,14 +80,3 @@ Evet, bellek kullanımının bir kısmını diske aktararak performansı önemli
 
 ### Aspose.Words for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 Şuraya başvurabilirsiniz: [belgeleme](https://reference.aspose.com/words/net/) Daha fazla ayrıntı ve örnek için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

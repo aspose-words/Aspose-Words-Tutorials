@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con Txtsaveoptions
 
 Los tutoriales de Aspose.Words para .NET le guiarán a través de las diversas funciones y usos de la biblioteca al manipular documentos de Word. Uno de los tutoriales se centra en el procesamiento de textos con opciones de guardado TXT, mostrando cómo generar archivos de texto a partir de documentos de Word, manteniendo el formato y la estructura del contenido. Aprenderá a usar las distintas opciones disponibles para personalizar la conversión de documentos a archivos de texto, como especificar el delimitador de columnas y gestionar los espacios en blanco.
@@ -42,13 +36,3 @@ Gracias a estos tutoriales, podrá aprovechar al máximo las funcionalidades de 
 | [Cómo exportar LaTeX desde Word – Guía completa para exportar LaTeX](./how-to-export-latex-from-word-complete-guide-to-export-latex/) Aprenda a exportar documentos Word a formato LaTeX con Aspose.Words para .NET mediante una guía paso a paso en C#.
 | [Guardar docx como txt – Guía completa para exportar ecuaciones de Word a LaTeX](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) Aprenda a guardar documentos DOCX como archivos TXT y exportar ecuaciones de Word a LaTeX usando Aspose.Words para .NET.
 | [Guardar docx como txt – Exportar matemáticas a LaTeX con Aspose.Words](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) Aprenda a guardar documentos DOCX como archivos TXT y exportar ecuaciones a LaTeX usando Aspose.Words para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Data XML di Aspose.Words untuk Java
-
 
 ## Pengantar Penggunaan Data XML di Aspose.Words untuk Java
 
@@ -84,14 +77,3 @@ Ya, Anda dapat mengontrol apakah spasi awal dan akhir akan dipangkas selama peng
 ### Apa sintaksis Mustache, dan kapan saya harus menggunakannya?
 
 Sintaks Mustache memungkinkan Anda memformat bidang gabungan surat dengan cara yang lebih fleksibel. Gunakan `doc.getMailMerge().setUseNonMergeFields(true)` untuk mengaktifkan sintaks Mustache.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

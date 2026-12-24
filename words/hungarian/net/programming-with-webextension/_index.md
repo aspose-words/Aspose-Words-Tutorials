@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés Webextensionnel
 
 Az Aspose.Words for .NET oktatóanyagok a WebExtensions segítségével történő szövegszerkesztésről végigvezetik a Word-dokumentumokban használható WebExtensions szövegszerkesztés speciális funkcióin. Az oktatóanyagok részletesen bemutatják, hogyan használhatók az Aspose.Words API-k webbővítmények létrehozásához, szerkesztéséhez és törléséhez, valamint a Word-dokumentumokba ágyazott JavaScript-kóddal való interakcióhoz.
@@ -25,14 +19,3 @@ Ezeket az oktatóanyagokat követve teljes mértékben kiaknázhatja a webbőví
 | Cím | Leírás |
 | --- | --- |
 | [Webbővítmény feladatpanelek használata](./using-web-extension-task-panes/) | Ebben a részletes, lépésről lépésre szóló útmutatóban megtudhatja, hogyan adhat hozzá és konfigurálhat webbővítmény-feladatpaneleket Word-dokumentumokban az Aspose.Words for .NET használatával. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

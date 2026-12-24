@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập định dạng hàng bảng
 
 ## Giới thiệu
@@ -118,15 +112,3 @@ Có, bạn có thể hợp nhất các ô bằng cách sử dụng `CellFormat.H
 
 ### Có cách nào để định dạng bảng theo các kiểu được xác định trước không?
 Có, Aspose.Words cho .NET cho phép bạn áp dụng các kiểu bảng được xác định trước bằng cách sử dụng `Table.Style` tài sản.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

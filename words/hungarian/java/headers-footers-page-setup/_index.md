@@ -5,12 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejlécek, láblécek és oldalbeállítási útmutatók Aspose.Words Java-hoz
 
 Fedezz fel átfogó, lépésről lépésre haladó útmutatókat a fejlécek, láblécek és oldalbeállítási műveletekhez az Aspose.Words for Java használatával. Ezek az oktatóanyagok teljes kódpéldákat és részletes magyarázatokat tartalmaznak.
@@ -46,13 +40,3 @@ Tanuld meg, hogyan konvertálhatod zökkenőmentesen az oldalmargókat pontok, h
 - [Aspose.Words Fórum](https://forum.aspose.com/c/words/8)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

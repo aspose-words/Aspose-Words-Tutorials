@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट के अक्ष पर लेबल के बीच अंतराल इकाई
 
 ## परिचय
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 बधाई हो! आपने .NET के लिए Aspose.Words का उपयोग करके चार्ट को एकीकृत और हेरफेर करना सीख लिया है। यह शक्तिशाली लाइब्रेरी डेवलपर्स को आसानी से गतिशील और आकर्षक दस्तावेज़ बनाने में सक्षम बनाती है।
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### .NET के लिए Aspose.Words क्या है?
@@ -101,15 +94,3 @@ Aspose.Words for .NET एक दस्तावेज़ प्रसंस्�
 
 ### मैं .NET के लिए Aspose.Words का लाइसेंस कहां से खरीद सकता हूं?
 आप लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

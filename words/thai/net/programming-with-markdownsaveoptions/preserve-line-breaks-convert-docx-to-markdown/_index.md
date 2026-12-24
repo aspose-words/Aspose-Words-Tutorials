@@ -22,10 +22,6 @@ title: 'คงการขึ้นบรรทัดใหม่: แปลง 
 url: /th/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รักษาการขึ้นบรรทัดใหม่: แปลง DOCX เป็น Markdown
 
 เคยต้อง **รักษาการขึ้นบรรทัดใหม่** เมื่อต้องแปลงไฟล์ DOCX เป็น Markdown หรือไม่? เป็นปัญหาที่พบบ่อย—เอกสาร Word ที่สวยงามของคุณกลายเป็นก้อนข้อความยาว ๆ และบรรทัดว่างที่ตั้งใจไว้หายไป ข่าวดีคือ คุณสามารถเก็บการขึ้นบรรทัดใหม่ทุกบรรทัด รวมถึงย่อหน้าว่าง ๆ ได้ด้วยการตั้งค่าไม่กี่อย่างที่ง่ายดาย
@@ -221,8 +217,3 @@ Console.WriteLine($"Document contains {emptyCount} empty paragraph(s).");
 ## ข้อผิดพลาดทั่วไป & เคล็ดลับระดับมืออาชีพ
 
 - **ข้อผิดพลาด:** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

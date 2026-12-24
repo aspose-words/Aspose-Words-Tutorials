@@ -57,10 +57,6 @@ title: 将 Word 保存为 PDF – 使用 Aspose.Words 将形状转换为内联
 url: /zh/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 PDF – 使用 Aspose.Words 将形状转换为内联
 
 是否曾想过在 **将 Word 保存为 PDF** 时，能够让那些恼人的漂浮形状恰好保持在你想要的位置？你并不孤单——许多开发者在将包含图片、文本框或图表的 DOCX 转换为 PDF 时，常会遇到内容错位的问题。  
@@ -219,8 +215,3 @@ doc = aw.Document(source_path, load_opts)
 
 - [使用 Aspose.Words 将 Word 保存为 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

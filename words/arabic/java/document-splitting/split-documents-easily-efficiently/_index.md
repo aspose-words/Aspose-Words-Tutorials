@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم المستندات بسهولة وكفاءة
-
 
 في هذا الدليل التفصيلي، سنستكشف كيفية تقسيم المستندات بسهولة وفعالية باستخدام Aspose.Words for Java. Aspose.Words for Java هي مكتبة قوية لمعالجة النصوص والمستندات، تُمكّن المطورين من العمل مع مستندات Word برمجيًا، مُوفرةً مجموعة واسعة من الميزات لإدارة المستندات بسلاسة.
 
@@ -140,15 +133,3 @@ for (int i = 0; i < doc.getSections().getCount(); i++) {
 ### هل Aspose.Words for Java مناسب لمعالجة المستندات على مستوى المؤسسة؟
 
 بالتأكيد! يُستخدم Aspose.Words for Java على نطاق واسع في تطبيقات المؤسسات لمهام معالجة المستندات المختلفة بفضل قوته ومجموعة ميزاته الشاملة.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

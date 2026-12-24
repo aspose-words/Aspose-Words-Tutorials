@@ -30,10 +30,6 @@ title: Как использовать IWarningCallback – обнаружени
 url: /ru/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать IWarningCallback – Обнаружение отсутствующих шрифтов с помощью Aspose.Words
 
 Использование **IWarningCallback** необходимо, когда вы работаете с Aspose.Words и нужно **обнаружить отсутствующие шрифты** в файле DOCX. В этом руководстве мы пройдем полный пример, который можно скопировать и вставить, показывающий, как использовать IWarningCallback для перехвата предупреждений о замене шрифтов, почему это важно и что делать после их получения.
@@ -206,8 +202,3 @@ File.AppendAllText("font-warnings.log", $"{DateTime.Now}: {info.Description}{Env
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Как обнаружить шрифты в Aspose.Words – Обработка предупреждений и настроек](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

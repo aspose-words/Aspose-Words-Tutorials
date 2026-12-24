@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Rahmenanpassung in Java-Dokumenten mit Aspose.Words
 
 ## Einführung
@@ -170,13 +163,3 @@ Für die kommerzielle Nutzung ist der Erwerb einer Volllizenz erforderlich, um T
 - [Support-Forum](https://forum.aspose.com/c/words/10)
 
 Viel Spaß beim Programmieren und beim Erstellen schön umrandeter Dokumente mit Aspose.Words für Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

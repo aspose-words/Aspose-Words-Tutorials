@@ -48,10 +48,6 @@ title: Hogyan szúrjunk be képet a docx-be, és hogyan rejtsük el a képet a W
 url: /hu/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be képet a docx-be és rejtsük el a képet a Wordben Java-val
 
 Ha **insert image into docx**-re van szükséged, miközben biztosítani szeretnéd, hogy a kép soha ne jelenjen meg a dokumentum nyomtatásakor vagy megtekintésekor, ez az útmutató teljes megoldást nyújt. Megtanulod, hogyan **hide image in Word**-t úgy, hogy a képet egy rejtett alakzattá alakítod, mindezzel néhány Java kódsorral.
@@ -235,8 +231,3 @@ Boldog kódolást!
 - [Inline kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Téglalap alakzat létrehozása Wordben Java-val – Teljes útmutató](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Word dokumentum létrehozása Java-val – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

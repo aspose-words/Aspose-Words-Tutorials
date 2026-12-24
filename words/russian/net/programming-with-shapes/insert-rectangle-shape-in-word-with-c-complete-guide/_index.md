@@ -56,10 +56,6 @@ title: Вставка прямоугольной формы в Word с помо�
 url: /ru/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка прямоугольной фигуры в Word с помощью C# – полное руководство
 
 Если вам нужно **вставить прямоугольную фигуру** в документ Word с помощью C#, это руководство покажет точные шаги. Вы также узнаете, **как скрыть фигуру**, чтобы она не отображалась в конечном файле, что отвечает на часто задаваемый вопрос **hide shape in Word** и демонстрирует, как **create hidden shape** программно.
@@ -218,8 +214,3 @@ foreach (Shape shp in document.GetChildNodes(NodeType.Shape, true))
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

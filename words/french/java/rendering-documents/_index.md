@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu de documents avec Aspose.Words Java
-
 
 À l'ère du numérique, le rendu de documents joue un rôle crucial dans de nombreuses applications, de la génération de rapports à la création d'interfaces conviviales. Si vous êtes développeur Java et souhaitez exploiter la puissance du rendu de documents, vous êtes au bon endroit. Dans cet article, nous approfondirons le rendu de documents avec Aspose.Words pour Java, en vous fournissant toutes les informations et les conseils nécessaires.
 
@@ -41,13 +34,3 @@ Pour toute question, assistance ou support, vous pouvez toujours contacter la co
 ## Tutoriels sur le rendu de documents
 ### [Rendu de formes dans Aspose.Words pour Java](./rendering-shapes/)
 Apprenez à restituer des formes dans Aspose.Words pour Java grâce à ce tutoriel pas à pas. Créez des images EMF par programmation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

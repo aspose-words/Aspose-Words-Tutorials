@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Table divisée
 
 ## Introduction
@@ -128,14 +122,3 @@ Oui, Aspose.Words pour .NET prend également en charge les opérations sur les t
 
 ### Puis-je automatiser ce processus pour plusieurs documents ?
 Absolument ! Vous pouvez créer un script ou une application pour automatiser le fractionnement de tableaux pour plusieurs documents.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

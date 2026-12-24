@@ -53,10 +53,6 @@ title: Aspose.Words के साथ जावा में आयताका�
 url: /hi/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Words के साथ आयताकार आकार बनाएं – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **create rectangle shape** को Java में बिना लो‑लेवल ड्रॉइंग API के साथ झगड़े कैसे बनाएं? आप अकेले नहीं हैं। कई डेवलपर्स को जल्दी, भरोसेमंद तरीका चाहिए होता है कि एक आयत को Word दस्तावेज़ में डालें, उसे हल्का शैडो दें, उसकी ट्रांसपेरेंसी को समायोजित करें, और फिर परिणाम को PDF के रूप में वितरित करें।  
@@ -242,8 +238,3 @@ PDF में सेव करते समय, Aspose स्वचालित 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

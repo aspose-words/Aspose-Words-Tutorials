@@ -36,10 +36,6 @@ title: DOCX를 프랑스어로 번역하고 문서 번역을 자동화하는 방
 url: /ko/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX 파일을 프랑스어로 번역하고 문서 번역 자동화하기
 
 DOCX 파일을 **프랑스어로 번역**해야 하는 경우, 이 가이드는 Aspose.Words를 사용한 완전한 엔드‑투‑엔드 솔루션을 보여줍니다. 또한 OpenAI를 이용해 **요약을 파일에 기록**하는 방법도 소개하여, 번역과 요약을 자동으로 수행하는 단일 스크립트를 제공합니다.
@@ -253,8 +249,3 @@ Summary written to YOUR_DIRECTORY/summary_20230817_143200.txt
 - [Java Text Summarization & Translation with Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
 - [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

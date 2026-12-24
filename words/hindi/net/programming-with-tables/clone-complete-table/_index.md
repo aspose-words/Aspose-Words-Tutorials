@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पूर्ण तालिका क्लोन करें
 
 ## परिचय
@@ -133,14 +127,3 @@ The `Clone` विधि मर्ज किए गए कक्षों सह
 
 ### क्या अन्य दस्तावेज़ प्रारूपों से तालिकाओं को क्लोन करना संभव है?
 Aspose.Words विभिन्न प्रारूपों का समर्थन करता है, इसलिए आप DOC, DOCX और RTF जैसे प्रारूपों से तालिकाओं को क्लोन कर सकते हैं, बशर्ते कि वे Aspose.Words द्वारा समर्थित हों।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

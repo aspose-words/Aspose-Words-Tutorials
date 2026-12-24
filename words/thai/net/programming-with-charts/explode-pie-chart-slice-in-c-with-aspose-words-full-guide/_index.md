@@ -64,10 +64,6 @@ title: แยกชิ้นกราฟวงกลมใน C# ด้วย As
 url: /th/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกชิ้นส่วนแผนภูมิวงกลมใน C# ด้วย Aspose.Words – คู่มือเต็ม
 
 เคยสงสัยไหมว่า **การแยกชิ้นส่วนแผนภูมิวงกลม** ในเอกสาร Word ด้วย C# ทำอย่างไร? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังเตรียมสไลด์การขายหรือแสดงผลสำรวจ การแยกชิ้นส่วนจะดึงความสนใจไปยังจุดที่คุณต้องการ ในบทแนะนำนี้เราจะพาคุณผ่านกระบวนการทั้งหมด—โหลดเอกสาร, ดึงแผนภูมิ, แยกชิ้นส่วนแรก, ปรับขนาดรูโดนัท, และแม้แต่เปลี่ยนค่าข้อมูลของแผนภูมิ
@@ -252,8 +248,3 @@ Aspose.Words เก็บค่าตัวเลขเป็น double โด�
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

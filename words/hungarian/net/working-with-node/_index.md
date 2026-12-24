@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegfeldolgozás Node-dal
 
 Az Aspose.Words for .NET csomópontjai a Word-dokumentumok különböző elemeit, például bekezdéseket, táblázatokat, képeket és egyebeket képviselik. Ezen csomópontok manipulálásával a fejlesztők programozottan módosíthatják a Word-dokumentumok tartalmát és formázását. A csomópontok hierarchikus struktúrát biztosítanak a dokumentumnak, lehetővé téve a könnyű navigációt és az egyes elemek kezelését.
@@ -28,14 +22,3 @@ Az Aspose.Words for .NET csomópontjainak kezeléséhez a fejlesztők a könyvt�
 | [Gyermekcsomópontok felsorolása](./enumerate-child-nodes/) | Tanulja meg, hogyan sorolhatja fel a gyermekcsomópontokat egy Word-dokumentumban az Aspose.Words for .NET használatával ezzel a lépésenkénti oktatóanyaggal. |
 | [Gépelt hozzáférés](./typed-access/) | Ismerje meg, hogyan használhatja a Typed Access-et az Aspose.Words for .NET-ben a dokumentumelemek, például a táblázatok és a sorok egyszerű kezeléséhez. Ez a lépésről lépésre szóló útmutató leegyszerűsíti a munkafolyamatot. |
 | [Bekezdéscsomópont létrehozása és hozzáadása](./create-and-add-paragraph-node/) | Tanulja meg, hogyan hozhat létre és adhat hozzá bekezdéscsomópontot egy dokumentumban az Aspose.Words for .NET használatával ezzel a részletes, lépésről lépésre szóló oktatóanyaggal. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

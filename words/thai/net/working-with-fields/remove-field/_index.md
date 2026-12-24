@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบฟิลด์
 
 ## การแนะนำ
@@ -96,14 +90,3 @@ Aspose.Words สำหรับ .NET นำเสนอรุ่นทดลอ�
 
 ### วิธีนี้ใช้ได้กับรูปแบบเอกสาร Word ทั้งหมดหรือไม่?
 ใช่ มันทำงานกับ DOCX, DOC และรูปแบบ Word อื่นๆ ที่รองรับโดย Aspose.Words
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

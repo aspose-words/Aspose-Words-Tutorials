@@ -23,10 +23,6 @@ title: Wczytywanie uszkodzonego pliku DOCX w C# – Kompletny przewodnik Aspose.
 url: /pl/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie uszkodzonego DOCX – Kompletny przewodnik Aspose.Words
 
 Czy kiedykolwiek próbowałeś **załadować uszkodzony docx** i zobaczyłeś, jak twoja aplikacja natychmiast się zawiesza? To frustrujące—szczególnie gdy reszta pliku jest w pełni poprawna. Dobra wiadomość? Aspose.Words daje ci precyzyjną kontrolę nad tym, jak radzić sobie z uszkodzonymi częściami, więc nadal możesz wydobyć to, co jest użyteczne.
@@ -296,11 +292,4 @@ Dzięki tej wiedzy możesz zamienić potencjalnie krytyczny błąd w elegancki f
 
 Masz pytania lub trudny plik, który nie współpracuje? zostaw komentarz poniżej, a wspólnie znajdziemy rozwiązanie. Szczęśliwego kodowania!  
 
-
-
 ![Diagram showing the load corrupted docx workflow](/images/load-corrupted-docx-workflow.png "load corrupted docx workflow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

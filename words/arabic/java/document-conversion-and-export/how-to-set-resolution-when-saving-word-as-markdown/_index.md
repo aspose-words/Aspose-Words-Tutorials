@@ -23,10 +23,6 @@ title: كيفية تعيين الدقة عند حفظ ملف Word كـ Markdown
 url: /ar/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط الدقة عند حفظ Word كملف Markdown
 
 هل تساءلت يومًا **كيف يتم ضبط الدقة** للصور التي تظهر في ملف Markdown تم إنشاؤه من مستند Word؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما تبدو صور الرياضيات المرسومة بشكل نقطي غير واضحة، خاصةً على الشاشات ذات الـ DPI العالي.  
@@ -177,8 +173,3 @@ Aspose.Words يطبق DPI عالميًا عبر `setImageResolution`. للتعا
 إذا وجدت هذا الدليل مفيدًا، أعطه نجمة على GitHub، شاركه مع زملائك، أو اترك تعليقًا أدناه بأفكارك ونصائحك. Happy coding!  
 
 ![مثال على ضبط الدقة](resolution.png "كيفية ضبط الدقة عند حفظ Word كملف Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

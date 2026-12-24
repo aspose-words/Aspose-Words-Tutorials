@@ -22,10 +22,6 @@ title: How to Load DOCX in C# – Complete Guide
 url: /net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Load DOCX in C# – Complete Guide
 
 Ever wondered **how to load docx** files in a .NET application without pulling your hair out over missing fonts? You're not the only one. In many real‑world projects, a Word document arrives with a handful of custom fonts that aren’t installed on the server, and the whole thing breaks or looks awful.  
@@ -254,8 +250,3 @@ Feel free to experiment, share your findings, or ask questions in the comments. 
 ---
 
 ![Diagram showing how to load docx with custom font settings](/images/how-to-load-docx.png "how to load docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Word naar Markdown converteren in C# – Vergelijkingen exporteren als La
 url: /nl/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word naar Markdown converteren – Volledige stap‑voor‑stap gids
 
 Heb je je ooit afgevraagd hoe je **Word naar Markdown** kunt **converteren** zonder de ingewikkelde wiskunde die je uren hebt getypt te verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een schoon Markdown‑bestand **en** een platte‑tekst versie nodig hebben die nog steeds vergelijkingen als LaTeX behoudt.  
@@ -123,8 +119,3 @@ E = mc^2
 ```
 
 Alle vergelijkingen zijn nu LaTeX, klaar voor opname in een Jupyter‑notebook of elke LaTeX‑bewuste pipeline.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

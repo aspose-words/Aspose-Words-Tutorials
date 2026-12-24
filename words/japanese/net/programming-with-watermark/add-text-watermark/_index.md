@@ -53,23 +53,11 @@ og_description: Aspose.Words を使用して、バッチ内の各 Word ドキュ
 og_image_alt: Aspose.Words for .NET を使用して Word ドキュメントに赤い斜めテキスト透かしを追加する方法を示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word ドキュメントに赤い斜めテキスト透かしを追加する
 このチュートリアルでは、バッチレポート生成中に作成される各 Word ドキュメントに赤い斜めテキスト透かしを自動的に埋め込む方法を示します。Aspose.Words for .NET の Document と DocumentBuilder クラスを使用し、ファイルが生成されるたびにプログラムで透かしを適用することで、手作業なしで全てのドキュメントに同じブランドや機密性の通知を付与できます。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -109,12 +97,3 @@ A: このスニペットは新しい **Document** インスタンスを作成し
 
 **Q: 事前定義の **Color.Red** の代わりに、カスタム RGB 色を透かしに使用するにはどうすればよいですか？**  
 A: **TextWatermarkOptions** の **Color** プロパティに **Color.FromArgb(red, green, blue)** でカスタムカラーを割り当てます。例: 紫色の場合は `Color = Color.FromArgb(128, 0, 128)` とします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

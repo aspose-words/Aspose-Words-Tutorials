@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Bölümü Klonla
-
 
 ## giriiş
 
@@ -169,14 +162,3 @@ Evet, Aspose.Words DOC, DOCX, RTF ve daha fazlası dahil olmak üzere çeşitli 
 ### Aspose.Words hakkında daha fazla kaynağı nerede bulabilirim?
 
 Daha fazla bilgi için şu adresi ziyaret edebilirsiniz: [Aspose.Words belgeleri](https://reference.aspose.com/words/net/) veya [destek forumu](https://forum.aspose.com/c/words/8) yardım ve tartışmalar için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

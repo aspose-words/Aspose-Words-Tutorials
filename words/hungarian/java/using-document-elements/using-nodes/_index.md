@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csomópontok használata az Aspose.Words-ben Java-ban
 
 Ebben az átfogó oktatóanyagban elmerülünk az Aspose.Words for Java csomópontokkal való munka világában. A csomópontok a dokumentumszerkezet alapvető elemei, és a manipulálásuk megértése kulcsfontosságú a dokumentumfeldolgozási feladatokhoz. Különböző szempontokat fogunk megvizsgálni, beleértve a szülőcsomópontok beszerzését, a gyermekcsomópontok felsorolását, valamint a bekezdéscsomópontok létrehozását és hozzáadását.
@@ -129,15 +123,3 @@ Ideiglenes licencet szerezhet az Aspose.Words for Java programhoz. [itt](https:/
 Támogatásért és beszélgetésekért látogassa meg a [Aspose.Words Java fórumhoz](https://forum.aspose.com/).
 
 Kezdje el az Aspose.Words for Java használatát most, és aknázza ki a dokumentumfeldolgozásban rejlő összes lehetőséget!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

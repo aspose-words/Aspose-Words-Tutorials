@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-charts/insert-column-chart/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Column Chart In A Word Document
 
 ## Introduction
@@ -95,16 +88,3 @@ Yes, Aspose.Words for .NET allows you to save documents with charts in various f
 
 ### Where can I get further support or assistance for Aspose.Words for .NET?
 For further assistance, visit the [Aspose.Words for .NET forum](https://forum.aspose.com/c/words/8) or contact Aspose support.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

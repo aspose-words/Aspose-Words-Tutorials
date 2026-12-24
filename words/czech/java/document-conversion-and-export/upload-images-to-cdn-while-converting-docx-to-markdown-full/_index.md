@@ -25,10 +25,6 @@ title: Nahrávání obrázků na CDN při převodu DOCX na Markdown – Kompletn
 url: /cs/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahrávání obrázků na CDN při převodu DOCX na Markdown
 
 Už jste někdy potřebovali **nahrát obrázky na CDN** jako součást převodu DOCX‑na‑Markdown? Nejste v tom sami. Mnoho vývojářů narazí na problém, když vygenerovaný markdown odkazuje na lokální soubory obrázků, které se nikdy nedostanou do produkce. Dobrá zpráva? S Aspose.Words pro Java můžete přesně určit, kam se každý obrázek uloží — zda zůstane v lokální složce „imgs“, nebo bude odeslán na CDN dle vašeho výběru.
@@ -209,8 +205,3 @@ Pokud jste narazili na problém nebo objevili chytrý trik, neváhejte zanechat 
 ---
 
 ![Diagram znázorňující workflow nahrávání obrázků na CDN během převodu DOCX na Markdown conversion](upload-images-to-cdn-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

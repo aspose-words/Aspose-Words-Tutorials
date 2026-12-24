@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum konvertálása docx-ba
 
 ## Bevezetés
@@ -82,15 +76,3 @@ Vásárolhatsz licencet [itt](https://purchase.aspose.com/buy).
 
 ### Hol kaphatok támogatást az Aspose.Words-höz?
 Támogatásért látogassa meg az Aspose.Words oldalt. [fórum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

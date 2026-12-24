@@ -26,10 +26,6 @@ title: Hur man exporterar LaTeX från Word – Konvertera DOCX till TXT med ekva
 url: /sv/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar LaTeX från Word – Konvertera DOCX till TXT med ekvationer
 
 Har du någonsin undrat **hur man exporterar LaTeX** från ett Word-dokument utan att manuellt kopiera varje formel? Du är inte ensam. De flesta utvecklare stöter på problem när de behöver hämta ekvationer från en *.docx* och mata in dem i en LaTeX‑medveten pipeline.  
@@ -218,8 +214,3 @@ Redo för nästa utmaning? Prova **spara docx som txt** för flerspråkiga dokum
 ---
 
 ![Diagram som visar flödet: DOCX → Aspose.Words → TXT med LaTeX‑ekvationer](https://example.com/flow-diagram.png "hur man exporterar latex flödesdiagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

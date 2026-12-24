@@ -48,23 +48,11 @@ og_description: Aspose.Words for .NET を使用して、Word ファイル内の�
 og_image_alt: Aspose.Words for .NET を使用してシリーズ データを更新する前後の、列グラフを含む Word ドキュメントを示すガイドです。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word ドキュメントのチャートシリーズ データを更新する
 このチュートリアルでは、列グラフを含む Word ドキュメントの作成方法、ファイルの再オープン、既存のチャートシリーズの取得、データポイントの変更、そしてチャートに新しい値が表示されるようにドキュメントを保存する手順を示します。ステップバイステップのコードに従って、Aspose.Words for .NET でプログラム的にチャート データを調整するのがいかに簡単かをご確認ください。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -107,12 +95,3 @@ A: 存在しないシリーズにアクセスしようとすると `ArgumentOutO
 
 **Q: チャートを変更した後、元の `document` を再保存する必要がありますか？それとも `openedDoc` を保存すれば十分ですか？**  
 A: `openedDoc` を保存すれば十分です。なぜなら、変更されたチャートを含むドキュメント インスタンスは `openedDoc` であり、元の `document` は初期ファイルを作成するためだけに使用されたからです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

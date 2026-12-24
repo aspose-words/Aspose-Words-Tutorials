@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejlécek és láblécek leválasztása
 
 ## Bevezetés
@@ -109,15 +103,3 @@ Abszolút! Az Aspose.Words for .NET bármilyen .NET nyelvvel használható, bele
 
 ### Hol találok további dokumentációt és támogatást az Aspose.Words for .NET-hez?  
 Átfogó dokumentációt találhat a [Aspose.Words .NET dokumentációs oldal](https://reference.aspose.com/words/net/), és a támogatás elérhető a következő címen: [Aspose fórum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

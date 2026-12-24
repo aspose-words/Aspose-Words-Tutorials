@@ -35,10 +35,6 @@ title: Java에서 파이 차트 삽입 – 조각 분리, 회전 및 강조
 url: /ko/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 파이 차트 삽입 – 슬라이스 폭발, 회전 및 강조
 
 Java 보고서에 **파이 차트 삽입**이 필요했지만 단일 슬라이스를 어떻게 튀어나오게 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 대시보드를 만들든, 인보이스를 생성하든, 설문 결과를 시각화하든, 잘 디자인된 파이 차트는 원시 데이터를 즉시 이해할 수 있는 인사이트로 바꿔줍니다.
@@ -221,8 +217,3 @@ public class PieChartDemo {
 - [Aspose.Words for Java를 사용하여 컬럼 차트 만들기](/words/english/java/document-conversion-and-export/using-charts/)
 - [산점도 삽입](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [면 차트 삽입](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

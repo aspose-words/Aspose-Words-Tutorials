@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa diagramdataetikett
 
 ## Introduktion
@@ -141,15 +135,3 @@ Ja, Aspose.Words för .NET är kompatibelt med .NET Core, .NET Standard och .NET
 
 ### Var kan jag få support för Aspose.Words för .NET?
 Du kan besöka [supportforum](https://forum.aspose.com/c/words/8) för hjälp och stöd från Aspose-communityn och experter.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

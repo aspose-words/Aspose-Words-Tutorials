@@ -38,10 +38,6 @@ title: Cómo aplicar efecto de sombra a una forma de Word con Aspose.Words
 url: /es/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aplicar un efecto de sombra a una forma de Word con Aspose.Words
 
 Si necesitas **aplicar un efecto de sombra** a una forma en un documento Word, este tutorial te muestra exactamente cómo hacerlo. Con Aspose.Words para Python puedes **añadir sombra a una forma**, controlar el **color de la sombra** y **guardar el documento editado** sin abrir Word manualmente.
@@ -191,8 +187,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

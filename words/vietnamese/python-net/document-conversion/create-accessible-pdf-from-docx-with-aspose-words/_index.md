@@ -56,10 +56,6 @@ title: Tạo PDF có khả năng truy cập từ DOCX bằng Aspose.Words
 url: /vi/python/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có khả năng truy cập từ DOCX với Aspose.Words
 
 Nếu bạn cần **tạo PDF có khả năng truy cập** từ tài liệu Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bằng cách làm theo các bước, bạn sẽ có thể **chuyển đổi docx sang pdf** với tuân thủ PDF/UA, đảm bảo người dùng trình đọc màn hình có thể duyệt tài liệu mà không gặp vấn đề.
@@ -219,8 +215,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo PDF có khả năng truy cập từ DOCX – Hướng dẫn đầy đủ](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Tạo PDF có khả năng truy cập từ Word – Chuyển đổi sang PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Cách chuyển đổi Word sang PDF bằng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

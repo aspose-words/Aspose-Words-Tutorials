@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de lista multinivel en un documento de Word
 
 ## Introducción
@@ -137,15 +131,3 @@ Puede cambiar dinámicamente el nivel de sangría utilizando `ListIndent` y `Lis
 
 ### ¿Puedo crear listas multinivel en otros formatos de documentos como PDF?
 Sí, Aspose.Words permite guardar documentos en varios formatos, incluido PDF, manteniendo el formato.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

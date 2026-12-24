@@ -23,10 +23,6 @@ title: C# में DOCX से PDF बनाएं – आकार निर�
 url: /hi/net/basic-conversions/create-pdf-from-docx-in-c-full-guide-with-shape-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में DOCX से PDF बनाएं – आकार निर्यात के साथ पूर्ण गाइड
 
 क्या आपको कभी **DOCX से PDF बनाना** पड़ा है लेकिन शुरुआत नहीं पता थी? आप इसे कुछ ही लाइनों में शक्तिशाली Aspose.Words लाइब्रेरी का उपयोग करके कर सकते हैं। इस ट्यूटोरियल में हम एक Word दस्तावेज़ को PDF में बदलने, फ़्लोटिंग शैप्स को हैंडल करने, और यह सुनिश्चित करने के बारे में बताएँगे कि आउटपुट स्रोत जैसा ही दिखे।
@@ -249,8 +245,3 @@ namespace DocxToPdfDemo
 - **इस लॉजिक को ASP.NET Core API में इंटीग्रेट करना** ताकि उपयोगकर्ता DOCX फ़ाइलें अपलोड कर सकें और तुरंत PDF प्राप्त कर सकें।
 
 इनको आज़माएँ, और आपके पास प्रोडक्शन‑रेडी डॉक्यूमेंट‑प्रोसेसिंग पाइपलाइन होगी। हैप्पी कोडिंग, और यदि कोई समस्या आती है तो टिप्पणी करके बताएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

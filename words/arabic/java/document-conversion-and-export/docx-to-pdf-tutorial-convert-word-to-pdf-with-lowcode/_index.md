@@ -23,10 +23,6 @@ title: دليل تحويل docx إلى pdf – تحويل Word إلى PDF باس
 url: /ar/java/document-conversion-and-export/docx-to-pdf-tutorial-convert-word-to-pdf-with-lowcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تحويل docx إلى pdf – تحويل Word إلى PDF باستخدام LowCode
 
 هل تبحث عن **دليل docx إلى pdf** يعمل فعلاً؟ يوضح لك هذا الدليل كيفية **تحويل Word إلى PDF** باستخدام واجهة برمجة التطبيقات البسيطة لـ LowCode المكتوبة بجافاسكريبت. سواءً كنت تبني معالج دفعات أو أداة تصدير لمرة واحدة، فإن الخطوات أدناه ستحول ملف `.docx` إلى PDF مصقول في ثوانٍ.
@@ -158,8 +154,3 @@ fs.readdirSync(inputFolder)
 - جرّب المشغلات القائمة على الأحداث—راقب مجلدًا وقم بالتحويل التلقائي لأي DOCX جديد يُضاف إليه.
 
 هل لديك أسئلة حول حالات خاصة، مثل التعامل مع الماكرو أو ملفات DOCX المشفرة؟ اترك تعليقًا أدناه، وسأغوص أكثر في التفاصيل. برمجة سعيدة، واستمتع بتحويل مستندات Word إلى PDFs أنيقة ببضع أسطر من جافاسكريبت!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

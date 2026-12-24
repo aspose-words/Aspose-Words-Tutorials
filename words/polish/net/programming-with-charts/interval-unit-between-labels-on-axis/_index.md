@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jednostka interwału między etykietami na osi wykresu
 
 ## Wstęp
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Gratulacje! Nauczyłeś się integrować i manipulować wykresami za pomocą Aspose.Words dla .NET. Ta potężna biblioteka umożliwia programistom łatwe tworzenie dynamicznych i atrakcyjnych wizualnie dokumentów.
 
-
 ## Najczęściej zadawane pytania
 
 ### Czym jest Aspose.Words dla .NET?
@@ -101,15 +94,3 @@ Aby uzyskać wsparcie i wziąć udział w dyskusjach społecznościowych, odwied
 
 ### Gdzie mogę nabyć licencję na Aspose.Words dla .NET?
 Możesz kupić licencję [Tutaj](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Aspose.Words के साथ जावा में खाली वर�
 url: /hi/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.Words के साथ खाली Word दस्तावेज़ बनाएं
 
 यदि आपको प्रोग्रामेटिक रूप से **खाली Word दस्तावेज़ बनाना** है, तो Aspose.Words for Java इसे सरल बनाता है। यह गाइड आपको एक खाली Word दस्तावेज़ बनाने, एक plain‑text कंट्रोल जोड़ने, **placeholder टेक्स्ट सेट करने**, और अंत में **दस्तावेज़ को docx के रूप में सहेजने** की प्रक्रिया में मार्गदर्शन करता है।
@@ -201,15 +197,9 @@ public class SDTDemo {
         // Step 5
 ```
 
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
 - [Word दस्तावेज़ जावा बनाएं – शैडो इफ़ेक्ट के साथ आयताकार आकार जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java के साथ plain text फ़ाइल कैसे बनाएं](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

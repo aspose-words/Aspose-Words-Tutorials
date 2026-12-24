@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Docx do Mhtml a odesílání e-mailů
 
 ## Zavedení
@@ -107,15 +101,3 @@ Ano, obě knihovny vyžadují licence. Dočasnou licenci můžete získat od [N�
 
 ### Kde najdu další dokumentaci?
 Podrobnou dokumentaci k Aspose.Words naleznete zde. [zde](https://reference.aspose.com/words/net/) a pro Aspose.Email [zde](https://reference.aspose.com/email/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

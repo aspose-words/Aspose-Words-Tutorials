@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memisahkan Dokumen Word Berdasarkan Rentang Halaman
 
 ## Perkenalan
@@ -98,15 +92,3 @@ Ya, tetapi Anda perlu melakukan beberapa operasi ekstraksi untuk setiap halaman 
 ### Apakah Aspose.Words untuk .NET mendukung format lain selain DOCX?
 
 Tentu saja! Aspose.Words untuk .NET mendukung berbagai format termasuk DOC, PDF, HTML, dan banyak lagi.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

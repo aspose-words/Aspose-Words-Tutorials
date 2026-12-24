@@ -23,10 +23,6 @@ title: C# ile Word'den PDF Oluşturma – Tam Rehber
 url: /tr/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Word'ten PDF Oluşturma – Tam Kılavuz
 
 Hiç **Word'ten PDF oluşturma** ihtiyacı duydunuz ama hangi API çağrısının işe yaradığından emin değildiniz? Tek başınıza değilsiniz—geliştiriciler, özellikle yüzen şekiller söz konusu olduğunda, bir `.docx` dosyasını düzeni bozmadan temiz bir PDF'ye nasıl dönüştüreceklerini soruyorlar.  
@@ -181,8 +177,3 @@ Bu adımlar, ele aldığımız temel kavramlar üzerine kurulu olduğundan çöz
 **Özet**: Sadece üç satır kod—yükle, yapılandır, kaydet—ile C# içinde güvenilir bir şekilde **Word'ten PDF oluşturabilirsiniz**. Raporlama motoru, belge yönetim sistemi ya da basit bir masaüstü aracı geliştiriyor olun, bu desen sağlam, üretim‑hazır bir temel sunar. Deneyin, ihtiyaçlarınıza göre seçenekleri ayarlayın ve PDF dönüşümünün bir çocuk oyunu olmasına izin verin.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

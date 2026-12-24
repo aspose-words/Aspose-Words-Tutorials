@@ -7,12 +7,6 @@
 "weight": 1610
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosya biçimiyle kelime işleme
 
 Aspose.Words for .NET öğreticileri, Words Processing with the file format (Dosya biçimiyle Word İşleme) konusunda, uygulamalarında farklı dosya biçimlerini işlemek ve bunlarla çalışmak isteyen geliştiriciler için kapsamlı bir kaynak sunar. Öğreticiler, Word belgelerini okuma, yazma, dönüştürme ve işleme dahil olmak üzere Words Processing with file format'ın çeşitli yönlerini kapsar.
@@ -27,13 +21,3 @@ Raporlar oluşturmanız, özel belgeler oluşturmanız, Word belge görevlerini 
 | [Belge Dosya Biçimini Algıla](./detect-file-format/) | Bu kapsamlı, adım adım kılavuzla Aspose.Words for .NET'i kullanarak belge dosya biçimlerini nasıl algılayacağınızı öğrenin. |
 | [Word Belgesinde Dijital İmzayı Algıla](./detect-document-signatures/) | Aspose.Words for .NET'i kullanarak Word belgelerindeki dijital imzaların nasıl tespit edileceğini adım adım kılavuzumuzla öğrenin. |
 | [Şifrelenmiş Word Belgesini Doğrula](./verify-encrypted-document/) | Bu adım adım kılavuzla Aspose.Words for .NET kullanarak bir Word belgesinin şifreleme durumunu nasıl doğrulayacağınızı öğrenin. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

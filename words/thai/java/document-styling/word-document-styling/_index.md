@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบเอกสาร Word
-
 
 หากคุณต้องการปรับปรุงรูปลักษณ์ของเอกสารและสร้างผลลัพธ์ที่ดูมีสไตล์และเป็นมืออาชีพโดยใช้ Aspose.Words สำหรับ Java คุณมาถูกที่แล้ว ในคู่มือทีละขั้นตอนนี้ เราจะอธิบายกระบวนการจัดรูปแบบเอกสารและการประมวลผลเอกสารโดยใช้ Aspose.Words สำหรับ Java ไม่ว่าคุณจะเป็นนักพัฒนา Java ที่มีประสบการณ์หรือเพิ่งเริ่มต้น คุณจะพบว่าคู่มือนี้มีประโยชน์ในการแปลงเอกสารของคุณให้กลายเป็นงานศิลปะที่มีรูปแบบที่ดีและสวยงาม
 
@@ -179,8 +172,6 @@ builder.writeln("Item 2");
 ### 2. การออกแบบและการจัดรูปแบบตาราง
 
 Aspose.Words สำหรับ Java ช่วยให้คุณสามารถสร้างและจัดรูปแบบตารางโดยการใช้โปรแกรม
-
-
 
 ```java
 import com.aspose.words.Table;
@@ -383,15 +374,3 @@ Aspose.Words for Java เป็นเครื่องมืออันทร�
    ใช่ Aspose นำเสนอเวอร์ชันทดลองใช้งานฟรีของไลบรารีเพื่อให้ผู้ใช้ประเมินคุณสมบัติต่างๆ ก่อนตัดสินใจซื้อ
 
 ---
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

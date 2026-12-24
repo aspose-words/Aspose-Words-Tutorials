@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bilder als WMF speichern
 
 ## Einführung
@@ -90,14 +84,3 @@ Auf jeden Fall! Aspose bietet umfassenden Support über seine Foren. Sie können
 
 ### Gibt es spezielle Systemanforderungen für Aspose.Words für .NET?
 Aspose.Words für .NET ist kompatibel mit .NET Framework, .NET Core und .NET Standard. Stellen Sie sicher, dass Ihre Entwicklungsumgebung diese Anforderungen erfüllt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

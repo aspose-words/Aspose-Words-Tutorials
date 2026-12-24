@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 Word 文档中的保护类型
 
 ## 介绍
@@ -93,14 +87,3 @@ Aspose.Words 可以检测各种保护类型，例如 NoProtection、ReadOnly、A
 
 ### Aspose.Words 与 .NET Core 兼容吗？
 是的，Aspose.Words 与 .NET Framework 和 .NET Core 兼容。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebiedsdiagram invoegen in Word-document 
 
 Met Aspose.Words voor .NET kunt u eenvoudig dynamische en visueel aantrekkelijke grafieken toevoegen aan Word-documenten. Deze tutorial laat zien hoe u programmatisch een vlakdiagram in een Word-document invoegt. De meegeleverde stapsgewijze handleiding omvat het initialiseren van het document, het invoegen van een vlakdiagram, het toevoegen van gegevensreeksen met aangepaste datapunten en het opslaan van het definitieve document. Perfect voor ontwikkelaars die hun documentautomatiseringsworkflows willen uitbreiden met diagramfunctionaliteit.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 
 Om dit voorbeeld te volgen, moet u ervoor zorgen dat u Aspose.Words voor .NET hebt geïnstalleerd. Zo gaat u aan de slag:  
@@ -50,12 +38,3 @@ Om dit voorbeeld te volgen, moet u ervoor zorgen dat u Aspose.Words voor .NET he
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

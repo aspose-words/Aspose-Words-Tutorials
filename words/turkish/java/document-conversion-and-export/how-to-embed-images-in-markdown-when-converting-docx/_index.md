@@ -54,10 +54,6 @@ title: DOCX dönüştürürken markdown içinde resimleri nasıl gömmek gerekir
 url: /tr/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx dönüştürürken markdown içinde resimleri nasıl gömmek gerekir
 
 Bir Word belgesinden gelen bir Markdown dosyasında **resimleri nasıl gömmek** gerektiğini hiç merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, dönüşüm sırasında resimleri kaybettiğinde ya da son düzeni bozan bir şekilde depolandığında sorun yaşar.  
@@ -284,10 +280,3 @@ C: Evet. Aspose.Words for Java platform‑bağımsızdır ve uyumlu bir JDK bulu
 - [Word Görsellerini Kaydet - Docx'i Java ile Markdown'a Dönüştür](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Docx'i Markdown'a Dönüştürürken Görselleri CDN'ye Yükle (Tam)](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Docx'i Markdown'a Dönüştürme - Tam Java Rehberi](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

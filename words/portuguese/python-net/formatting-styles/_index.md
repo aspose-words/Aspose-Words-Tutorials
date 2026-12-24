@@ -4,9 +4,7 @@
 "url": "/pt/python-net/formatting-styles/"
 "weight": 4
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Tutoriais de formatação e estilos para Aspose.Words Python-net
 
 Explore guias passo a passo abrangentes para operações de formatação e estilos usando o Aspose.Words para Python-net. Esses tutoriais incluem exemplos de código completos e explicações detalhadas.
@@ -66,7 +64,3 @@ Aprenda a aplicar estilos personalizados a gráficos em documentos Word usando A
 - [Fórum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

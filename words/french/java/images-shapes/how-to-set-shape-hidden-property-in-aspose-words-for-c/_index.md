@@ -39,10 +39,6 @@ title: Comment définir la propriété cachée d’une forme dans Aspose.Words p
 url: /fr/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la propriété « hidden » d’une forme dans Aspose.Words pour C#
 
 Si vous devez **définir la propriété hidden d’une forme** dans un document Word, ce tutoriel vous montre les étapes exactes à l’aide d’Aspose.Words pour .NET. Que vous construisiez un moteur de modèles, génériez des rapports ou intégriez un logo qui doit rester invisible, vous apprendrez comment insérer une image et masquer la forme afin qu’elle n’apparaisse jamais dans l’interface utilisateur ni dans la sortie imprimée.
@@ -195,17 +191,10 @@ Vous savez maintenant comment **définir la propriété hidden d’une forme** d
 
 N’hésitez pas à expérimenter avec différents formats d’image, mises en page de document et cibles d’exportation. Masquer les formes vous donne un contrôle granulaire sur ce que vos lecteurs voient réellement — et ce qui reste en arrière‑plan. Bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Igenkänn och substitutioner inom ersättningsmönster
 
 ## Introduktion
@@ -120,15 +114,3 @@ Substitutionsmönster, som `$1` och `$2`, hänvisar till fångade grupper i rege
 
 ### Hur får jag support för Aspose.Words för .NET?
 Du kan få stöd från Aspose communityforum [här](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

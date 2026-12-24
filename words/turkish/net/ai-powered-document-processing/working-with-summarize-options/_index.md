@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özetleme Seçenekleriyle Çalışma
 
 ## giriiş
@@ -124,14 +118,3 @@ Kesinlikle! Ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Burada](ht
 
 ### Sorunla karşılaşırsam ne yapmalıyım?
 Herhangi bir sorunla karşı karşıyaysanız veya sorularınız varsa, şu adresi ziyaret edin: [destek forumu](https://forum.aspose.com/c/words/8/) rehberlik için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

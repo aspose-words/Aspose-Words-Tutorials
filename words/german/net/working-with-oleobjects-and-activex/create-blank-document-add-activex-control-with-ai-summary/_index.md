@@ -38,10 +38,6 @@ title: Leeres Dokument erstellen, ActiveX‑Steuerelement mit KI‑Zusammenfassu
 url: /de/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle ein leeres Dokument, füge ein ActiveX‑Steuerelement mit KI‑Zusammenfassung hinzu
 
 Wenn Sie ein **leeres Dokument erstellen** und interaktive Elemente einbetten müssen, zeigt Ihnen diese Anleitung, wie Sie ein **ActiveX control hinzufügen**, einen **AI summarizer** ausführen, **Text ins Spanische übersetzen** und schließlich das **Word‑Dokument speichern**. Sie sehen ein vollständiges, ausführbares C#‑Programm, das Aspose.Words, Aspose.Words.AI und die erforderlichen Cloud‑Schlüssel verwendet.
@@ -86,8 +82,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Neues Word‑Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Ein Word‑Dokument mit Tabelle mit Aspose.Words erstellen](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

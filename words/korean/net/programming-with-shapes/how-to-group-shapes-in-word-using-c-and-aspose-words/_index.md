@@ -34,10 +34,6 @@ title: C#와 Aspose.Words를 사용하여 Word에서 도형을 그룹화하는 �
 url: /ko/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Words를 사용하여 Word에서 도형을 그룹화하는 방법
 
 프로그램matically **group shapes in Word** 해야 한다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 사각형을 추가하고, 타원을 추가한 다음, .NET용 Aspose.Words 라이브러리를 사용하여 단일 그룹 도형으로 결합하는 방법을 확인할 수 있습니다.
@@ -207,8 +203,3 @@ class Program
 
 - [Aspose.Words for .NET을 사용하여 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET을 사용하여 Word 문서에 도형 삽입](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

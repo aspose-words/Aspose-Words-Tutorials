@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Tabel Dan Sel Dengan Batas Yang Berbeda
 
 ## Perkenalan
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Terapkan bayangan pada sel untuk membuatnya tampak berbeda secara visual. Dalam contoh ini, kita akan menetapkan warna latar belakang sel pertama menjadi merah.
 
-
 ```csharp
 // Atur bayangan sel untuk sel ini.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Langkah 6: Hapus Pemformatan Sel
 
 Hapus pemformatan sel dari operasi sebelumnya untuk memastikan sel berikutnya tidak mewarisi gaya yang sama.
-
 
 ```csharp
 // Hapus pemformatan sel dari operasi sebelumnya.
@@ -153,14 +145,3 @@ Meskipun Aspose.Words tidak secara langsung mendukung gambar sebagai latar belak
 
 ### Bagaimana cara menggabungkan sel dalam tabel?
 Anda dapat menggabungkan sel menggunakan `CellFormat.HorizontalMerge` Dan `CellFormat.VerticalMerge` properti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

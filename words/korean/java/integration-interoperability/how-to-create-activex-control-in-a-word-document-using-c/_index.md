@@ -59,10 +59,6 @@ title: C#를 사용하여 Word 문서에 ActiveX 컨트롤을 만드는 방법
 url: /ko/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Word 문서에 ActiveX 컨트롤 만들기
 
 Microsoft Word 파일 안에 **ActiveX 컨트롤을 만들** 필요가 있다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. **Word에 버튼을 추가**하고, 버튼의 크기를 설정하며, 컨트롤을 클릭 가능하게 만드는 방법을 짧고 독립적인 C# 프로그램으로 확인할 수 있습니다.
@@ -257,8 +253,3 @@ for (int i = 0; i < 3; i++)
 - [.NET에서 플로팅 이미지가 포함된 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Aspose.Words를 사용하여 머리글 및 바닥글이 있는 Word 문서 만들기](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Word에서 접근성 PDF 만들기 – 완전 가이드](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

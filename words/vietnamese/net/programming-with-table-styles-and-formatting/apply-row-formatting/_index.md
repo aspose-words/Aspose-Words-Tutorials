@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng định dạng hàng
 
 ## Giới thiệu
@@ -117,14 +111,3 @@ Chắc chắn rồi! Bạn có thể thêm đường viền vào các hàng bằ
 
 ### Làm thế nào để áp dụng định dạng có điều kiện cho các hàng?  
 Bạn có thể sử dụng logic có điều kiện trong mã của mình để áp dụng định dạng khác nhau dựa trên các điều kiện cụ thể.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

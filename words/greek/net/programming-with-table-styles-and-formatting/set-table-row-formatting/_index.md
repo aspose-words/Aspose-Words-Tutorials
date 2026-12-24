@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μορφοποίησης γραμμής πίνακα
 
 ## Εισαγωγή
@@ -118,15 +112,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DocumentBuilderSetTableR
 
 ### Υπάρχει τρόπος να διαμορφώσω τον πίνακα με προκαθορισμένα στυλ;
 Ναι, το Aspose.Words για .NET σάς επιτρέπει να εφαρμόσετε προκαθορισμένα στυλ πίνακα χρησιμοποιώντας το `Table.Style` ιδιοκτησία.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

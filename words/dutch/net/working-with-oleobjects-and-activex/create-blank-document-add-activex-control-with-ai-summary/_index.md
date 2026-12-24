@@ -38,10 +38,6 @@ title: Maak een leeg document, voeg een ActiveX‑besturingselement toe met AI�
 url: /nl/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg document, voeg ActiveX‑besturingselement toe met AI‑samenvatting
 
 Als je een **leeg document moet maken** en interactieve elementen wilt insluiten, laat deze gids je zien hoe je een **ActiveX‑besturingselement toevoegt**, een **AI‑samenvatter** uitvoert, **tekst naar Spaans vertaalt**, en uiteindelijk het **Word‑document opslaat**. Je ziet een compleet, uitvoerbaar C#‑programma dat Aspose.Words, Aspose.Words.AI en de benodigde cloud‑sleutels gebruikt.
@@ -80,15 +76,9 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 ```
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoudsopgave verwijderen uit Word-document
 
 ## Invoering
@@ -110,14 +104,3 @@ Hoewel Visual Studio sterk wordt aanbevolen vanwege het gebruiksgemak bij de ont
 ### Waar kan ik meer informatie vinden over Aspose.Words?
 
 Voor meer gedetailleerde documentatie, bezoek de [Aspose.Words voor .NET API-documentatie](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

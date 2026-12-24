@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントのセクションとレイアウトの管理
 
 ドキュメント操作の分野において、Aspose.Words for Pythonは、ドキュメントのセクションとレイアウトを手軽に管理できる強力なツールです。このチュートリアルでは、Aspose.Words Python APIを活用してドキュメントのセクションを操作し、レイアウトを変更し、ドキュメント処理ワークフローを強化するための基本的な手順を解説します。
@@ -108,14 +102,3 @@ Aspose.Words for Pythonはpipを使ってインストールできます。 `pip 
 
 ### Aspose.Words for Python の最新バージョンはどこからダウンロードできますか?
 Aspose.Words for Pythonの最新バージョンは、以下からダウンロードできます。 [Aspose.Words リリースページ](https://releases。aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

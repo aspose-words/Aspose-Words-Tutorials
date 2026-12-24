@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stílusok és témák használata az Aspose.Words for Java-ban
-
 
 ## Bevezetés a stílusok és témák használatába az Aspose.Words for Java-ban
 
@@ -121,7 +114,6 @@ Ebben a kódban létrehozunk egy egyéni bekezdésstílust, és beszúrunk egy s
 
 Ez az útmutató az Aspose.Words for Java stílusokkal és témákkal való munka alapjait ismertette. Megtanultad, hogyan kérhetsz le és másolhatsz stílusokat, hogyan kezelhetsz témákat, és hogyan szúrhatsz be stíluselválasztókat vizuálisan vonzó és jól formázott dokumentumok létrehozásához. Kísérletezz ezekkel a technikákkal, hogy a dokumentumaidat az igényeidnek megfelelően testre szabd.
 
-
 ## GYIK
 
 ### Hogyan tudom lekérni a téma tulajdonságait az Aspose.Words for Java fájlban?
@@ -135,14 +127,3 @@ A téma tulajdonságait a témaobjektum tulajdonságainak módosításával áll
 ### Hogyan használhatok stíluselválasztókat stílusváltásra ugyanazon a bekezdésen belül?
 
 Stíluselválasztókat a következővel szúrhat be: `insertStyleSeparator` a módszer `DocumentBuilder` osztály.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

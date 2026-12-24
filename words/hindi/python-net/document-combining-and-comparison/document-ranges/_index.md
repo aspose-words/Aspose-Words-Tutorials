@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सटीक संपादन के लिए दस्तावेज़ श्रेणियों को नेविगेट करना
-
 
 ## परिचय
 
@@ -159,14 +152,3 @@ pip install aspose-words
 ### मैं पायथन दस्तावेज़ के लिए Aspose.Words का उपयोग कहां कर सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण और संदर्भ के लिए, यहां जाएं [यहाँ](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

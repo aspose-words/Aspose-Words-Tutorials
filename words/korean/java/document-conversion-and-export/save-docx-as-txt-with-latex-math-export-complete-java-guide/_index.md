@@ -55,10 +55,6 @@ title: LaTeX 수식 내보내기로 docx를 txt로 저장 – 완전한 Java 가
 url: /ko/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장하고 LaTeX 수식 내보내기 – 완전한 Java 가이드
 
 docx를 txt로 저장하면서 까다로운 수식을 그대로 유지하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 Word 파일에 Office Math 객체가 포함되어 있을 때 평문 텍스트로 내보내면 의미 없는 문자열이 출력되는 문제에 부딪히곤 합니다.  
@@ -232,8 +228,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

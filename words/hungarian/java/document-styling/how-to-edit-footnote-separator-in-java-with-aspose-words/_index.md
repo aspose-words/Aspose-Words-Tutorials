@@ -52,10 +52,6 @@ title: Hogyan szerkeszthető a lábjegyzet elválasztó Java-ban az Aspose.Words
 url: /hu/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszük a lábjegyzet elválasztót Java-ban az Aspose.Words segítségével
 
 Ha **szerkeszteni szeretnéd a lábjegyzet elválasztót** egy Word dokumentumban, ez az útmutató pontosan megmutatja, hogyan teheted ezt Java-ban. Akár **a lábjegyzet elválasztót** egy kötőjelre, csillagra vagy bármilyen **egyedi elválasztó szóra** szeretnéd módosítani, az alábbi lépések mindent lefednek, amire szükséged van.
@@ -261,8 +257,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Dokumentum Stílus Elválasztó beszúrása Wordben](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Bekezdés Stílus Elválasztó lekérése Word dokumentumban](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Hogyan töltsünk be Word dokumentumokat Aspose.Words Java-val: Átfogó útmutató](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

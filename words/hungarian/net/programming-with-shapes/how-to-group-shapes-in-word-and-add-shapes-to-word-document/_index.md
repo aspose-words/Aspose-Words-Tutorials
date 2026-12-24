@@ -64,10 +64,6 @@ title: Hogyan csoportosítsunk alakzatokat a Wordben, és hogyan adjunk hozzá a
 url: /hu/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csoportosítsuk az alakzatokat a Wordben, és hogyan adjunk hozzá alakzatokat egy Word dokumentumhoz
 
 Ha **hogyan csoportosítsuk az alakzatokat a Wordben** keresed, ez az útmutató végigvezeti a teljes folyamaton az Aspose.Words for .NET használatával. Megtanulod, hogyan **adjunk hozzá alakzatokat egy Word dokumentumhoz** néhány C# sorral, így az eredmény készen áll bármilyen jelentéskészítési vagy sablonosítási forgatókönyvhöz.
@@ -248,15 +244,9 @@ Innen tovább kísérletezhetsz:
 
 Ezek a kiterjesztések lehetővé teszik, hogy programozottan építs kifinomult Word sablonokat, miközben a kód tiszta és karbantartható marad. Jó kódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

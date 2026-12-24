@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regex ile Değiştir
 
 ## giriiş
@@ -111,14 +105,3 @@ Aspose.Words doğrudan bir önizleme özelliği sağlamasa da, değişiklik yapm
 
 ### Aspose.Words for .NET'i web uygulamalarında kullanabilir miyim?  
 Evet, Aspose.Words for .NET çok yönlüdür ve web, masaüstü ve bulut tabanlı uygulamalar dahil olmak üzere çeşitli uygulama türlerinde kullanılabilir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

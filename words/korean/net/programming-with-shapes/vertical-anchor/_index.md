@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 수직 앵커
 
 ## 소개
@@ -111,14 +105,3 @@ doc.Save(dataDir + "WorkingWithShapes.VerticalAnchor.docx");
 
 ### Aspose.Words for .NET에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 확인해 보세요 [Aspose.Words 문서](https://reference.aspose.com/words/net/) 자세한 내용과 가이드는 여기에서 확인하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

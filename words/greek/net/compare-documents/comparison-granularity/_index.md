@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύγκριση λεπτομερειών σε έγγραφο του Word
 
 Ακολουθεί ένας αναλυτικός οδηγός για την επεξήγηση του πηγαίου κώδικα C# παρακάτω, ο οποίος χρησιμοποιεί τη λειτουργία Σύγκρισης Γκρανουλαρότητας σε έγγραφο Word του Aspose.Words για .NET.
@@ -115,14 +109,3 @@ builderA.Document.Compare(builderB.Document, "author", DateTime.Now, compareOpti
 #### Ε: Πώς μπορώ να ερμηνεύσω τα αποτελέσματα σύγκρισης με λεπτομέρεια σε επίπεδο χαρακτήρα;
 
 Α: Με την ανάλυση σε επίπεδο χαρακτήρων, κάθε χαρακτήρας στα συγκρινόμενα έγγραφα αναλύεται για διαφορές. Τα αποτελέσματα σύγκρισης θα εμφανίζουν αλλαγές σε επίπεδο μεμονωμένων χαρακτήρων, συμπεριλαμβανομένων προσθηκών, διαγραφών και τροποποιήσεων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

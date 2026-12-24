@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Umbruch in Word-Dokument einfügen
 
 ## Einführung
@@ -136,14 +130,3 @@ Ja, Aspose.Words ist sowohl mit .NET Core als auch mit dem .NET Framework kompat
 
 ### Kann ich komplexe Dokumentaufgaben mit Aspose.Words automatisieren?
 Absolut! Aspose.Words ist für die Bewältigung komplexer Aufgaben der Dokumentautomatisierung konzipiert und somit ein leistungsstarkes Tool für Entwickler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

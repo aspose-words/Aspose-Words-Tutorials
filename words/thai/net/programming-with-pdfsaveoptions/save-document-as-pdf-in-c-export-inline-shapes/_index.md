@@ -42,10 +42,6 @@ title: บันทึกเอกสารเป็น PDF ใน C# – ส่
 url: /th/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น PDF ใน C# – ส่งออกรูปแบบ Inline
 
 เคยสงสัยไหมว่า **save document as PDF** โดยตรงจาก C# โดยไม่สูญเสียการจัดวางของรูปภาพที่ลอยอยู่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อไฟล์ Word มีรูปภาพหรือกล่องข้อความที่ลอยเหนือข้อความ—องค์ประกอบเหล่านั้นมักหายไปหรือเลื่อนตำแหน่งเมื่อคุณเรียก `doc.Save("output.pdf")` อย่างเดียว  
@@ -247,8 +243,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [บันทึก docx เป็น pdf ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [บันทึก Word เป็น PDF ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

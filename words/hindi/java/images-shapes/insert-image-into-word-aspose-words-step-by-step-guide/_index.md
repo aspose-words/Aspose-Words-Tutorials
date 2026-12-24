@@ -52,10 +52,6 @@ title: Word में चित्र सम्मिलित करें – 
 url: /hi/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में इमेज डालें – Aspose.Words चरण-दर-चरण गाइड
 
 क्या आप कभी सोचते रहे हैं **Word में इमेज कैसे डालें** जबकि फ़ाइल को व्यवस्थित रखें? शायद आपको एक लोगो चाहिए जो तब तक छिपा रहे जब तक कोई स्पष्ट रूप से उसे दिखाए नहीं। इस ट्यूटोरियल में हम आपको ठीक यही दिखाएंगे—Word दस्तावेज़ में इमेज कैसे डालें और फिर शेप को छिपाएँ ताकि लेआउट गंदा न हो।  
@@ -204,8 +200,6 @@ shape.setHidden(true);
 
 नीचे पूर्ण, स्व-निहित Java क्लास है जिसे आप किसी भी IDE में कॉपी‑पेस्ट कर सकते हैं। इसमें सभी इम्पोर्ट्स, एरर हैंडलिंग और सत्यापन चरण शामिल हैं।
 
-
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
@@ -213,8 +207,3 @@ shape.setHidden(true);
 - [Word दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Word दस्तावेज़ में फ़्लोटिंग इमेज डालें](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में शेप्स डालें](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

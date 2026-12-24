@@ -59,10 +59,6 @@ title: วิธีบันทึก Word เป็น PDF – คู่มื�
 url: /th/python/document-conversion/how-to-save-word-as-pdf-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Word เป็น PDF – คู่มือ Aspose.Words ฉบับสมบูรณ์
 
 เคยสงสัย **how to save Word as PDF** ว่าไม่มีการต่อสู้กับเครื่องมือของบุคคลที่สามที่ยุ่งยากหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อพวกเขาต้องการวิธีที่เชื่อถือได้และโปรแกรมเมติกเพื่อแปลงไฟล์ `.docx` ให้เป็น PDF ที่เรียบร้อย โดยเฉพาะเมื่อเอกสารต้นทางมีรูปแบบลอยหรือการจัดวางที่ซับซ้อน.
@@ -253,8 +249,3 @@ for filename in os.listdir(source_folder):
 - [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words สำหรับ Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [บันทึก Word เป็น PDF ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [บันทึก docx เป็น pdf ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesclagem horizontal
 
 ## Introdução
@@ -124,14 +118,3 @@ Você pode explorar a documentação detalhada [aqui](https://reference.aspose.c
 
 ### Onde posso obter suporte para o Aspose.Words para .NET?
 Para qualquer dúvida ou problema, você pode visitar o fórum de suporte do Aspose [aqui](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

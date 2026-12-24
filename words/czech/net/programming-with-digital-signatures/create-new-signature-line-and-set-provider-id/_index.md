@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit nový řádek podpisu a nastavit ID poskytovatele
 
 ## Zavedení
@@ -151,14 +145,3 @@ Ano, Aspose.Words pro .NET podporuje .NET Core, takže je všestranný pro různ
 
 ### Jak bezpečné jsou digitální podpisy?
 Digitální podpisy vytvořené pomocí Aspose.Words jsou vysoce bezpečné, pokud používáte platný a důvěryhodný certifikát.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

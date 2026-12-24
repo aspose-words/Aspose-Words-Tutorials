@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu pomocí Webextension
 
 Výukové programy Aspose.Words pro .NET o zpracování textu pomocí webových rozšíření vás provedou pokročilými funkcemi zpracování textu pomocí webových rozšíření ve vašich dokumentech Word. Výukové programy podrobně popisují, jak používat rozhraní API Aspose.Words k vytváření, úpravě a mazání webových rozšíření a také k interakci s kódem JavaScript vloženým do dokumentů Word.
@@ -25,14 +19,3 @@ Dodržováním těchto tutoriálů budete moci plně využít možnosti webovýc
 | Název | Popis |
 | --- | --- |
 | [Používání podoken úloh webového rozšíření](./using-web-extension-task-panes/) | V tomto podrobném návodu se naučte, jak přidávat a konfigurovat panely úloh webového rozšíření v dokumentech Word pomocí Aspose.Words pro .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Αποθήκευση docx ως txt – Πλήρης οδηγός για �
 url: /el/net/programming-with-txtsaveoptions/save-docx-as-txt-complete-guide-to-exporting-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως txt – Εξαγωγή Εξισώσεων Word σε LaTeX
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε docx ως txt** αλλά ανησυχείτε ότι θα χάσετε τα εκλεπτυσμένα μαθηματικά που κρύβονται μέσα στο αρχείο Word; Δεν είστε μόνοι. Σε πολλές επιστημονικές ροές εργασίας η έκδοση απλού κειμένου ενός εγγράφου είναι απαραίτητη, όμως θέλετε οι εξισώσεις να παραμείνουν ως καθαρό markup LaTeX.  
@@ -240,8 +236,3 @@ class Program
 Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω. Καλό coding, και απολαύστε την απλότητα της μετατροπής εξισώσεων Word σε καθαρό LaTeX! 
 
 ![Εικονογράφηση αποθήκευσης DOCX ως TXT με εξισώσεις LaTeX](placeholder-image.png "παράδειγμα αποθήκευσης docx ως txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

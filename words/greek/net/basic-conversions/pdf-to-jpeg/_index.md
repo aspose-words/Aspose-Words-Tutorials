@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PDF ως Jpeg
 
 ## Εισαγωγή
@@ -100,15 +94,3 @@ Install-Package Aspose.Words
 
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο για το Aspose.Words;
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για μια πληθώρα εκπαιδευτικών βοηθημάτων και οδηγών.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

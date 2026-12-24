@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec section
 
 Le traitement de texte avec sections est une ressource précieuse pour les développeurs souhaitant maîtriser le traitement de texte avec sections dans les documents Word. Ces tutoriels fournissent des instructions étape par étape, des exemples de code et des explications détaillées pour vous aider à comprendre et à utiliser efficacement les fonctionnalités liées aux sections dans Aspose.Words.
@@ -36,14 +30,3 @@ En suivant ces tutoriels, vous pourrez gérer facilement les sections de vos doc
 | [Supprimer le contenu de la section](./delete-section-content/) | Apprenez à supprimer le contenu d'une section dans vos documents Word avec Aspose.Words pour .NET. Ce guide étape par étape garantit une gestion efficace de vos documents. |
 | [Modifier la mise en page de Word dans toutes les sections](./modify-page-setup-in-all-sections/) Dans ce tutoriel, apprenez à modifier la mise en page de Word dans toutes les sections d'un document Word avec Aspose.Words pour .NET. |
 | [Accès aux sections par index](./sections-access-by-index/) | Apprenez à accéder aux sections et à les manipuler dans vos documents Word avec Aspose.Words pour .NET. Ce guide étape par étape garantit une gestion efficace de vos documents. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

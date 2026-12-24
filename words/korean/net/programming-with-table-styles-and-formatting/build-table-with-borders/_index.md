@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테두리가 있는 테이블 만들기
 
 ## 소개
@@ -117,14 +111,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.BuildTableWithBorders.do
 
 ### 새로운 국경을 설정하기 전에 기존 국경을 정리하는 것이 필요한가요?
 필수는 아니지만, 새 테두리를 설정하기 전에 기존 테두리를 지우면 이전 스타일의 간섭 없이 새 테두리 설정이 적용됩니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

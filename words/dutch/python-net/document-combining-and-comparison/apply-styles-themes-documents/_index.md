@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijlen en thema's toepassen om documenten te transformeren
-
 
 ## Inleiding tot stijlen en thema's
 
@@ -118,14 +111,3 @@ Thema's zorgen voor een samenhangend uiterlijk door stijlen te groeperen. Het re
 ### Kan ik de opmaak uit mijn document verwijderen?
 
 Ja, u kunt opmaak en stijlen eenvoudig verwijderen met behulp van de `clear_formatting()` methode geleverd door Aspose.Words voor Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

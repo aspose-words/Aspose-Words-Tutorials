@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words로 Word 문서 만들기
 이 예제는 Aspose.Words for .NET 라이브러리를 사용하여 프로그래밍 방식으로 Word 문서를 만드는 방법을 보여줍니다. DocumentBuilder 클래스를 사용하면 사용자 정의된 글꼴 설정으로 스타일이 적용된 단락을 문서에 삽입할 수 있습니다. 이 가이드에서는 각 단계를 안내하여 애플리케이션용 Word 문서를 효과적으로 생성할 수 있도록 도와드립니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-paragraph" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침
 1. Aspose.Words 라이브러리를 설치하세요:
    - Visual Studio의 NuGet 패키지 관리자를 통해 Aspose.Words for .NET을 설치할 수 있습니다.
@@ -46,13 +34,3 @@
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,23 +57,11 @@ og_description: 逐步指南：加入直條圖、檢查其系列與資料點，�
 og_image_alt: 說明如何使用 Aspose.Words for .NET 在 Word 文件中驗證圖表系列與資料點的指南
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 驗證 Word 文件中的圖表系列與資料點
 在本教學中，您將學習如何產生包含直條圖的 Word 文件、以程式方式加入所需的資料系列，並在儲存前驗證圖表是否擁有預期的系列與資料點數，確保產生的圖表完整且正確。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: 將常數 `requiredPointsPerSeries` 改為每個系列的檢查（例如將�
 
 **Q: 如果載入的文件已包含預先填入系列的圖表，我仍需要清除它們嗎？**  
 A: 只有在現有系列會使 `chartObj.Series.Count` 超過預期的 `requiredSeriesCount` 時才需要清除；否則可保留它們，並將 `requiredSeriesCount` 調整為您欲驗證的實際系列數量。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

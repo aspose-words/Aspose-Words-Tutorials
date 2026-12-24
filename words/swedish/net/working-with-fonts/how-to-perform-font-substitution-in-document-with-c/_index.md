@@ -36,10 +36,6 @@ title: Hur man utför teckensnittssubstitution i ett dokument med C#
 url: /sv/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teckensnittsbyte i dokument – komplett C#-handledning
 
 Om du behöver **font substitution in document** för att rendera äldre kinesiska filer korrekt, visar den här guiden exakt hur du gör det. Genom att konfigurera rätt textkodning och byta ut ett föråldrat teckensnitt mot ett modernt, garanterar du att den slutgiltiga DOCX-filen visas som avsett.
@@ -233,8 +229,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Logga varningar för teckensnittsbyte – komplett Aspose.Words‑guide](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Läs in med kodning i Word‑dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

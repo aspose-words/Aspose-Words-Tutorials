@@ -7,12 +7,6 @@ url: /zh-hant/java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 建立 PDF 文件
 
 Aspose.Words for Java 讓從 Word 文件建立 **如何建立 PDF** 檔案變得簡單，亦能執行各種文件處理工作，例如合併 Word 檔案、加入浮水印、擷取文字、保護文件，以及執行合併列印（mail‑merge）作業。無論您是建立報表引擎、自動合約產生器，或文件歸檔系統，這些教學都會提供逐步指引，快速實作穩健的解決方案。
@@ -32,9 +26,6 @@ Aspose.Words for Java 提供功能強大且完整的 API，用於文件自動化
 - **平台獨立性** – 可在任何支援 Java 的環境執行，包括桌面、網頁與行動應用程式。
 
 ## 可用的教學類別
-
-
-
 
 ### [AI 與機器學習整合](./ai-machine-learning-integration/)
 ### [入門指南](./getting-started/)
@@ -113,14 +104,6 @@ Aspose.Words for Java 提供功能強大且完整的 API，用於文件自動化
 Aspose.Words for Java 讓開發人員能以最小的努力建立複雜的文件管理解決方案。這些教學提供您所需的知識與實作範例，讓您在應用程式中實作企業級文件自動化。
 
 立即開始探索我們完整的教學合集，並以 Aspose.Words for Java 轉變您對文件處理的方式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

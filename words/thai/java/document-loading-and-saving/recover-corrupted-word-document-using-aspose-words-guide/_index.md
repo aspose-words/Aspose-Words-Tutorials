@@ -21,10 +21,6 @@ title: กู้คืนเอกสาร Word ที่เสียหาย�
 url: /th/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กู้คืนเอกสาร Word ที่เสีย – คำแนะนำ Java ฉบับเต็ม
 
 เคยต้อง **กู้คืนเอกสาร Word ที่เสีย** และสงสัยว่ามีวิธีที่เชื่อถือได้ในการเปิดไฟล์ .docx ที่เสียโดยไม่ต้องเสียข้อมูลทั้งหมดหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง ๆ ผู้ใช้อาจอัปโหลดไฟล์ที่เสียหายระหว่างการถ่ายโอน หรือกระบวนการอัตโนมัติอาจสร้างเอกสารที่เขียนไม่ครบส่วน ข่าวดีคือ Aspose.Words มีโหมดกู้คืนในตัวที่สามารถ **เปิดไฟล์ docx ที่เสีย** และเก็บเนื้อหาที่เป็นไปได้มากที่สุด
@@ -188,8 +184,3 @@ Recovered document saved to YOUR_DIRECTORY/recovered-output.docx
 - ขยายโลจิกเพื่อประมวลผลหลายไฟล์ที่เสียในโฟลเดอร์เดียวกัน
 
 ลองใช้ค่า `RecoveryMode` ต่าง ๆ, บันทึกการวินิจฉัยอย่างละเอียด, แล้วคุณจะพบว่าแม้ไฟล์ Word ที่ยุ่งเหยิงที่สุดก็สามารถกู้คืนได้บ้าง ขอให้เขียนโค้ดสนุกและเอกสารของคุณปลอดภัยจากความเสียหาย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

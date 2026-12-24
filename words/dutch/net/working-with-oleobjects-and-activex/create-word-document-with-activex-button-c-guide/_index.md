@@ -66,10 +66,6 @@ title: Maak Word-document met ActiveX-knop – C#-gids
 url: /nl/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Word-document met ActiveX-knop – Complete C#-gids
 
 Heb je je ooit afgevraagd hoe je een **create word document** maakt dat een functionele ActiveX-knop bevat? Misschien automatiseer je een rapport en heb je een klikbare “Approve”-besturingselement nodig direct in het bestand. In deze tutorial lopen we precies dat stap voor stap door—met Aspose.Words voor .NET om een ActiveX-opdrachtknop toe te voegen, de grootte in te stellen en deze op de gewenste plaats in te voegen.  
@@ -254,8 +250,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak Word-document met Aspose.Words voor .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Maak groepsvorm in Word-document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Voeg inline afbeelding in Word-document in met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

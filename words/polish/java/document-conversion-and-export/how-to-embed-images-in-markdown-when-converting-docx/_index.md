@@ -54,10 +54,6 @@ title: Jak osadzać obrazy w markdown podczas konwertowania pliku docx
 url: /pl/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzać obrazy w markdown podczas konwertowania docx
 
 Zastanawiałeś się kiedyś **jak osadzać obrazy** w pliku Markdown, który pochodzi z dokumentu Word? Nie jesteś sam. Większość programistów napotyka problem, gdy konwersja usuwa obrazy lub zapisuje je w sposób, który psuje ostateczny układ.  
@@ -281,11 +277,3 @@ A: Tak. Aspose.Words for Java jest niezależny od platformy i działa wszędzie 
 - [Zapisz obrazy Worda Konwertuj Docx do Markdown w Javie](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Prześlij obrazy do CDN podczas pełnej konwersji Docx do Markdown](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Konwertuj Docx do Markdown – kompletny przewodnik Java](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

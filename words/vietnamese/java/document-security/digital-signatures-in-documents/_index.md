@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chữ ký số trong tài liệu
 
 ## Giới thiệu
@@ -157,14 +151,3 @@ Có, chữ ký số cung cấp một lớp bảo mật, đảm bảo rằng tài
 
 ### Tôi có thể tìm hiểu thêm về Aspose.Words ở đâu?
 Bạn có thể khám phá [Tài liệu Aspose.Words](https://reference.aspose.com/words/java/) để biết thêm chi tiết và các tính năng nâng cao.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

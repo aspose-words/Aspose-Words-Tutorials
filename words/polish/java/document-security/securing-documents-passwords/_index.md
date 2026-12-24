@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpieczanie dokumentów za pomocą haseł
 
-
 Odblokuj moc Aspose.Words for Java, aby zabezpieczyć swoje dokumenty hasłami. W tym kompleksowym przewodniku przeprowadzimy Cię przez każdy krok, zapewniając Ci kod źródłowy i eksperckie spostrzeżenia. Chroń swoje poufne dane bez wysiłku dzięki Aspose.Words for Java.
-
 
 ## Wstęp
 
@@ -94,14 +86,3 @@ Tak, możesz zautomatyzować proces wnioskowania o hasło, korzystając ze skryp
 Zabezpieczanie dokumentów hasłami jest podstawowym krokiem w ochronie danych. Aspose.Words for Java upraszcza ten proces, czyniąc go dostępnym dla programistów. Postępując zgodnie z tym przewodnikiem krok po kroku i korzystając z dostarczonego kodu źródłowego, możesz pewnie zabezpieczyć swoje cenne dokumenty.
 
 Zadbaj o bezpieczeństwo swoich danych dzięki Aspose.Words for Java i zwiększ bezpieczeństwo swoich dokumentów już dziś.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

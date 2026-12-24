@@ -32,10 +32,6 @@ title: Jak zapisać dokument z prostokątem z cieniem – pełny przewodnik Pyth
 url: /pl/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać dokument z cieniowanym prostokątem – pełny przewodnik w Pythonie
 
 Zastanawiałeś się kiedyś, **jak zapisać dokument**, który zawiera ładnie cieniowany prostokąt? Może tworzysz generator raportów i potrzebujesz tego dodatkowego wizualnego akcentu — nie jesteś sam. W tym tutorialu przejdziemy krok po kroku przez **dodawanie cienia** do kształtu, **tworzenie prostokąta**, **stosowanie cienia** oraz w końcu **ustawianie przezroczystości**, zanim faktycznie **zapiszemy dokument**.
@@ -209,8 +205,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

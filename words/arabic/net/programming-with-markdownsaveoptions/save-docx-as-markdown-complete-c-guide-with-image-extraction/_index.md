@@ -24,10 +24,6 @@ title: حفظ ملف docx كـ markdown – دليل C# الكامل �
 url: /ar/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ markdown – دليل C# كامل مع استخراج الصور
 
 هل تساءلت يومًا كيف **تحفظ docx كـ markdown** دون فقدان الصور المدمجة؟ أنت لست الوحيد. يحتاج العديد من المطورين إلى سحب محتوى Word إلى المواقع الثابتة، خطوط توثيق، أو أنظمة إدارة محتوى بدون رأس (headless CMSs)، والحيل التقليدية للنسخ‑اللصق لا تُجدي نفعًا.  
@@ -239,8 +235,3 @@ class MyMarkdownResourceCallback : IResourceSavingCallback
 إذا وجدت هذا الدليل مفيدًا، لا تتردد في مشاركته، وضع نجمة على المستودع حيث تحتفظ بمقتطفاتك، أو اترك تعليقًا بتعديلاتك الخاصة. ترميز سعيد!
 
 ![مخطط تدفق يوضح عملية حفظ docx كـ markdown](https://example.com/placeholder.png "مخطط عمل حفظ docx كـ markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İçerik Kontrol Rengini Ayarla
 
 ## giriiş
@@ -102,14 +96,3 @@ Aspose.Words, SDT'ler için doğrudan olay işlemeyi desteklemez. Ancak, form al
 ### Bir SDT'yi belgeden kaldırmak mümkün müdür?
 
 Evet, bir SDT'yi şu numarayı arayarak kaldırabilirsiniz: `Remove()` SDT'nin ana düğümündeki yöntem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

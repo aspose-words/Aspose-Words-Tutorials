@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Lisensi Dari Aliran
 
 ## Perkenalan
@@ -106,15 +100,3 @@ Simpan di lokasi yang aman dalam direktori proyek Anda dan pastikan dapat diakse
 
 ###5. Dapatkah saya menerapkan lisensi dari sumber lain seperti aliran web?
 Ya, prinsip yang sama berlaku. Pastikan aliran tersebut berisi data berkas lisensi.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

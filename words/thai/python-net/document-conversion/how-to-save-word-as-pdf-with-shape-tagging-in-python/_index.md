@@ -34,10 +34,6 @@ title: วิธีบันทึก Word เป็น PDF พร้อมก�
 url: /th/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Word เป็น PDF พร้อมการแท็กรูปทรงใน Python
 
 หากคุณต้องการ **บันทึก Word เป็น PDF** และรักษาการวาดทั้งหมดให้คงที่ตามตำแหน่งที่ควรอยู่ คู่มือนี้จะแสดงวิธีที่เชื่อถือได้ในการทำเช่นนั้นด้วย Aspose.Words for Python คุณจะได้เรียนรู้ **วิธีส่งออกรูปทรง** และ **วิธีแท็กรูปทรง** เพื่อให้วัตถุที่ลอยอยู่กลายเป็นองค์ประกอบแบบอินไลน์ระหว่างการแปลง
@@ -212,8 +208,3 @@ if __name__ == "__main__":
 - [บันทึก Word เป็น PDF – แปลงรูปทรงเป็นอินไลน์ด้วย Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [วิธีบันทึก Word เป็น PDF ด้วย Aspose.Words สำหรับ Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [วิธีแปลง DOCX เป็น PDF ใน Python ด้วย Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

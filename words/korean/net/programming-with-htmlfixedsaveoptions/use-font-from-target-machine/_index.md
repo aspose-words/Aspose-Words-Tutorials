@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 대상 컴퓨터의 글꼴 사용
 
 ## 소개
@@ -119,15 +113,3 @@ System.Diagnostics.Process.Start(dataDir + "WorkingWithHtmlFixedSaveOptions.UseF
 
 ### HTML 출력을 더욱 세부적으로 사용자 정의할 수 있나요?
 물론입니다! `HtmlFixedSaveOptions` 클래스는 HTML 출력을 사용자 정의하기 위한 다양한 속성을 제공합니다. [선적 서류 비치](https://reference.aspose.com/words/net/) 사용 가능한 모든 옵션에 대해.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

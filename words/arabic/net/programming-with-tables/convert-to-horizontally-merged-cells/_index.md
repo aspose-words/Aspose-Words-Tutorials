@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل إلى خلايا مدمجة أفقيًا
 
 ## مقدمة
@@ -89,14 +83,3 @@ table.ConvertToHorizontallyMergedCells();
 
 ### ما هي الميزات الأخرى التي يقدمها Aspose.Words لـ .NET؟  
 يوفر Aspose.Words لـ .NET مجموعة واسعة من الميزات، بما في ذلك إنشاء المستندات ومعالجتها وتحويلها وعرضها. اطلع على [التوثيق](https://reference.aspose.com/words/net/) لمزيد من التفاصيل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

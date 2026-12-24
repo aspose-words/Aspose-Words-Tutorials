@@ -25,10 +25,6 @@ title: Cómo guardar Markdown desde Word – Guía completa de Python
 url: /es/python/document-conversion/how-to-save-markdown-from-word-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar Markdown desde Word – Guía completa en Python
 
 ¿Alguna vez te has preguntado **cómo guardar markdown** desde un documento Word sin volverte loco? No eres el único. Muchos desarrolladores se topan con un muro cuando necesitan **convertir Word a markdown** para generadores de sitios estáticos, pipelines de documentación o simplemente para mantener todo ligero.  
@@ -272,10 +268,5 @@ $$E = mc^2$$
 Observa cómo la ecuación está envuelta en `$$`—perfecto para MathJax. La tabla usa sintaxis de tubería y la imagen apunta a un archivo separado gracias a `export_images_as_base64 = False`.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 Provide ONLY the translated content, no explanations.

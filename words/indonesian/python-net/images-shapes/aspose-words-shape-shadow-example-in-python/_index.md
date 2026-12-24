@@ -61,10 +61,6 @@ title: Contoh bayangan bentuk Aspose.Words dalam Python
 url: /id/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh bayangan shape Aspose.Words di Python
 
 Contoh bayangan shape Aspose.Words memperlihatkan cara menambahkan efek bayangan ke sebuah shape dalam dokumen Word menggunakan Python. Pada tutorial ini Anda akan mendapatkan skrip lengkap yang dapat dijalankan, yang memuat dokumen, mengonfigurasi bayangan, dan menyimpan hasilnya.
@@ -227,17 +223,10 @@ Selanjutnya, Anda dapat menjelajahi:
 
 Silakan bereksperimen dengan tingkat blur, offset, dan warna yang berbeda untuk menyesuaikan pedoman merek Anda. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [How to set shadow on a shape in Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [How to save PNG and add shadow to shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

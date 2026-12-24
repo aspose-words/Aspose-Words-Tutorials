@@ -62,10 +62,6 @@ title: WordをMarkdownとして保存 – DOCXをMarkdownに変換する完全�
 url: /ja/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown として保存 – DOCX を Markdown に変換する完全ガイド
 
 Word を **Markdown に保存** したいのに、どうすればいいか悩んだことはありませんか？ あなただけではありません。多くの開発者が .docx ファイル（技術仕様書やマーケティングブリーフなど）を静的サイト、ドキュメントパイプライン、あるいはバージョン管理されたブログ向けのクリーンな Markdown に変換する必要があります。朗報です！数行の Java と Aspose.Words を使えば **docx を markdown に変換** でき、画像品質を制御し、数式も鮮明に保てます。
@@ -276,8 +272,3 @@ A: はい。ライブラリはプラットフォーム非依存です。正し�
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

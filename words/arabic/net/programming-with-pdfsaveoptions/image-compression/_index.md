@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضغط الصور في مستند PDF
 
 ## مقدمة
@@ -119,7 +113,6 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", save
 
 يُعدّ تقليل حجم مستندات PDF عن طريق ضغط الصور خطوةً أساسيةً لتحسين أداء المستندات وتخزينها. مع Aspose.Words لـ .NET، تتوفر لك أدوات فعّالة للتحكم في ضغط الصور بفعالية. باتباع الخطوات الموضحة في هذا البرنامج التعليمي، يمكنك ضمان جودة عالية وضغط مُحكم لمستندات PDF الخاصة بك. سواءً كنت تحتاج إلى ضغط أساسي أو متقدم، يوفر Aspose.Words المرونة اللازمة لتلبية احتياجاتك.
 
-
 ## الأسئلة الشائعة
 
 ### ما هو ضغط الصور في ملفات PDF؟
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

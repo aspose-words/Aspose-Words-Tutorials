@@ -10,12 +10,6 @@ url: /id/java/document-loading-and-saving/saving-documents-as-text-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat file teks biasa dengan Aspose.Words untuk Java
 
 ## Pendahuluan tentang Menyimpan Dokumen sebagai File Teks di Aspose.Words untuk Java
@@ -187,11 +181,3 @@ Ya, Anda dapat melewatkan `OutputStream` ke `doc.save(outputStream, saveOptions)
 **Terakhir Diperbarui:** 2025-12-24  
 **Diuji Dengan:** Aspose.Words for Java 24.12 (latest)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

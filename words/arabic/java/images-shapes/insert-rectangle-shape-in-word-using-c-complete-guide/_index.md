@@ -34,10 +34,6 @@ title: إدراج شكل مستطيل في Word باستخدام C# – دليل
 url: /ar/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج شكل مستطيل في Word باستخدام C# – دليل كامل
 
 إذا كنت بحاجة إلى **إدراج شكل مستطيل** في مستند Word باستخدام C#، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. ستتعلم أيضًا **كيفية تجميع الأشكال** في Word، **حفظ المستند كملف docx**، و**كيفية استخدام Builder** لكتابة كود نظيف وسهل الصيانة.
@@ -222,8 +218,3 @@ class Program
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إدراج أشكال في مستندات Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

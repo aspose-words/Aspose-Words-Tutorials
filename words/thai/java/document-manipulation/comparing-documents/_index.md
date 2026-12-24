@@ -9,12 +9,6 @@ url: /th/java/document-manipulation/comparing-documents/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปรียบเทียบไฟล์ Word สองไฟล์ด้วย Aspose.Words for Java
 
 ## บทนำการเปรียบเทียบเอกสาร
@@ -151,11 +145,3 @@ builderA.getDocument().compare(builderB.getDocument(), "author", new Date(), com
 **อัปเดตล่าสุด:** 2026-01-01  
 **ทดสอบด้วย:** Aspose.Words for Java รุ่นเสถียรล่าสุด  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

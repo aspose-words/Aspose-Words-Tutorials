@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ميزات النوع المفتوح
 
 ## مقدمة
@@ -118,14 +112,3 @@ HarfBuzz هو محرك تشكيل نصوص مفتوح المصدر يوفر دع
 
 ### كيف يمكنني تجربة Aspose.Words قبل الشراء؟
 يمكنك تنزيل نسخة تجريبية مجانية من [موقع Aspose](https://releases.aspose.com/) وطلب ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

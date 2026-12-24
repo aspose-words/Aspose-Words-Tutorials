@@ -24,10 +24,6 @@ title: दस्तावेज़ को TXT के रूप में सह�
 url: /hi/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ को TXT के रूप में सहेजें – DOCX को टेक्स्ट में LaTeX के साथ परिवर्तित करें
 
 क्या आपको कभी **save document as txt** करने की ज़रूरत पड़ी है लेकिन गणित को बरकरार रखने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे डेटा‑साइंस पाइपलाइन या स्टैटिक‑साइट जेनरेटर—आपको Word फ़ाइल का प्लेन‑टेक्स्ट संस्करण चाहिए, और साथ ही समीकरणों को भी रूपांतरण में बचाना है।  
@@ -225,8 +221,3 @@ namespace DocxToTxtConverter
 ## निष्कर्ष
 
 हमने अभी-अभी दिखाया है कि कैसे **save document as txt**, **convert docx to txt**, और **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

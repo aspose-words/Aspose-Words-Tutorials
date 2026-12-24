@@ -23,10 +23,6 @@ title: Docx opslaan als txt – Wiskunde exporteren naar LaTeX met Aspose.Words
 url: /nl/net/programming-with-txtsaveoptions/save-docx-as-txt-export-math-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als txt – Wiskunde exporteren naar LaTeX met Aspose.Words
 
 Heb je ooit **docx als txt moeten opslaan** en was je bang dat je mooie vergelijkingen zouden verdwijnen? Je bent niet de enige—ontwikkelaars vragen constant: “Hoe converteer ik docx naar txt zonder de wiskunde te verliezen?” Het goede nieuws is dat Aspose.Words het kinderspel maakt. Met slechts een paar regels C# kun je **docx naar txt converteren** en elke Office‑Math‑object laten renderen als LaTeX.
@@ -183,8 +179,3 @@ Je weet nu hoe je **docx als txt kunt opslaan** terwijl je elke vergelijking beh
 Wat nu? Probeer `OfficeMathExportMode` te wijzigen naar `Unicode` als je platte‑tekst wiskunde nodig hebt, of pipe de gegenereerde `.txt` naar een static‑site generator voor documentatie‑builds. Je kunt ook een hele map Word‑bestanden batch‑verwerken met een eenvoudige `foreach`‑lus—perfect voor geautomatiseerde rapportage‑pipelines.
 
 Heb je vragen over **hoe je wiskunde exporteert** in andere formaten, of heb je hulp nodig bij integratie in een ASP.NET Core‑service? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

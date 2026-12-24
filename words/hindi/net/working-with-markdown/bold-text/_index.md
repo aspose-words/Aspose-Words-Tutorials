@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मोटा पाठ्यांश
 
 ## परिचय
@@ -78,14 +72,3 @@ Aspose.Words टेक्स्ट फ़ॉर्मेटिंग विक�
 
 ### क्या मुझे Aspose.Words का उपयोग करने के लिए लाइसेंस की आवश्यकता है?
 आप Aspose.Words का उपयोग निःशुल्क परीक्षण या अस्थायी लाइसेंस के साथ कर सकते हैं, लेकिन पूर्ण कार्यक्षमता के लिए, खरीदा गया लाइसेंस अनुशंसित है। [खरीदना](https://purchase.aspose.com/buy) अधिक जानकारी के लिए पेज देखें.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

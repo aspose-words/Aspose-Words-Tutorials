@@ -22,10 +22,6 @@ title: Jak podsumować dokumenty Word – Kompletny przewodnik C#
 url: /pl/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podsumować dokumenty Word – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak podsumować word** bez kopiowania i wklejania akapitów do aplikacji notatek? Nie jesteś sam. W wielu projektach — przeglądy prawne, streszczenia badań czy szybkie raporty statusowe — uzyskanie zwięzłego przeglądu dużego pliku `.docx` jest codziennym problemem.  
@@ -208,8 +204,3 @@ Wypróbuj, dostosuj temperaturę i zobacz, jak Twoje pliki Word stają się naty
 --- 
 
 *Chcesz odkrywać dalej? Sprawdź nasze tutoriale „**generate PDF with Aspose.Words**” oraz „**integrate Azure OpenAI with C#**” dla głębszych zanurzeń w automatyzacji dokumentów.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

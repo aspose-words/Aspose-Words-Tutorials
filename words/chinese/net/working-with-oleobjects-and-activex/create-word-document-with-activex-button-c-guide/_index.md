@@ -63,10 +63,6 @@ title: 使用 ActiveX 按钮创建 Word 文档 – C# 指南
 url: /zh/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建带 ActiveX 按钮的 Word 文档 – 完整 C# 指南
 
 是否曾想过如何 **create word document** 并在其中包含一个可工作的 ActiveX 按钮？也许你正在自动生成报告，需要在文件内部放置一个可点击的 “Approve” 控件。在本教程中，我们将一步步演示——使用 Aspose.Words for .NET 添加 ActiveX 命令按钮、设置其大小，并将其插入到所需位置。
@@ -255,8 +251,3 @@ class Program
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

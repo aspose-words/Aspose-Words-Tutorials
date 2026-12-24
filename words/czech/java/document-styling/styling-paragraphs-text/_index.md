@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stylizace odstavců a textu v dokumentech
 
 ## Zavedení
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // Dolní okraj v bodech
 této komplexní příručce jsme prozkoumali výkonné možnosti Aspose.Words pro Javu pro stylování odstavců a textu v dokumentech. Naučili jste se, jak programově vytvářet, formátovat a vylepšovat dokumenty, od základní manipulace s textem až po pokročilé funkce. Aspose.Words pro Javu umožňuje vývojářům efektivně automatizovat úlohy formátování dokumentů. Neustále procvičujte a experimentujte s různými funkcemi, abyste se stali zdatnými ve stylování dokumentů s Aspose.Words pro Javu.
 
 Nyní, když máte důkladné znalosti o tom, jak stylovat odstavce a text v dokumentech pomocí Aspose.Words pro Javu, jste připraveni vytvářet krásně formátované dokumenty přizpůsobené vašim specifickým potřebám. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

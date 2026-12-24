@@ -10,12 +10,6 @@ url: /tr/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java ile sütun grafik nasıl oluşturulur
 
 Bu öğreticide **sütun grafik** görselleştirmelerini doğrudan Word belgelerinde Aspose.Words for Java kullanarak oluşturacaksınız. Farklı grafik tipleri oluşturma, birden fazla seri ekleme, grafik veri etiketlerini biçimlendirme, eksen tipini değiştirme ve daha temiz bir görünüm için bir ekseni gizleme konularını adım adım inceleyeceğiz. Sonunda belgelerinize zengin grafikler yerleştirmek için üretim‑hazır bir yaklaşıma sahip olacaksınız.
@@ -179,11 +173,3 @@ Aspose.Words for Java ile **sütun grafik** görselleştirmeleri oluşturmak iç
 **Son Güncelleme:** 2025-12-13  
 **Test Edilen:** Aspose.Words for Java 24.12 (en son)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrona hasłem w dokumencie Word
 
 ## Wstęp
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 Na koniec zapiszemy nasz chroniony dokument w określonym katalogu.
 
-
 Użyj `Save` metoda zapisywania dokumentu. Podaj ścieżkę, w której chcesz zapisać dokument, wraz z nazwą pliku.
 
 ```csharp
@@ -119,15 +112,3 @@ Oczywiście! Możesz załadować istniejący dokument za pomocą `Document` klas
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Words?
 
 Więcej dokumentacji znajdziesz na stronie [Strona dokumentacji Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

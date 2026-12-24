@@ -23,10 +23,6 @@ title: Document opslaan als TXT – DOCX naar tekst converteren met LaTeX
 url: /nl/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als TXT – DOCX naar Tekst converteren met LaTeX
 
 Heb je ooit **document opslaan als txt** nodig gehad, maar wist je niet hoe je de wiskunde intact kon houden? Je bent niet de enige. In veel projecten—denk aan data‑science pipelines of static‑site generators—wil je een platte‑tekst versie van een Word‑bestand, en wil je ook dat de vergelijkingen de conversie overleven.  
@@ -224,8 +220,3 @@ Voer het programma uit, open `output.txt`, en je ziet je oorspronkelijke inhoud 
 ## Conclusie
 
 We hebben zojuist laten zien hoe je **document opslaan als txt**, **docx naar txt converteren**, en **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

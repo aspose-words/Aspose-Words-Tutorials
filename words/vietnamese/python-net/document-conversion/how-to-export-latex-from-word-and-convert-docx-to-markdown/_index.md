@@ -48,10 +48,6 @@ title: Cách xuất LaTeX từ Word và chuyển đổi DOCX sang Markdown
 url: /vi/python/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất LaTeX từ Word và chuyển DOCX sang Markdown
 
 Nếu bạn cần **cách xuất latex** từ một tệp Microsoft Word, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ học cách chuyển đổi một DOCX chứa công thức thành một tệp Markdown sạch, trong đó mọi công thức đều được hiển thị dưới dạng LaTeX. Giải pháp hoạt động với Aspose.Words for Python qua `pip`.
@@ -197,15 +193,8 @@ Bằng cách nắm vững **cách xuất latex**, bạn sẽ có một phương 
 
 *Bạn đã biết cách xuất LaTeX từ một tài liệu Word, chuyển DOCX có công thức sang Markdown sạch, và tự động hoá quá trình này cho nhiều tệp. Hãy thử các tùy chọn bổ sung ở trên để phù hợp với quy trình làm việc của bạn.*
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách xuất LaTeX từ Word – Chuyển Word sang TXT](/words/english/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

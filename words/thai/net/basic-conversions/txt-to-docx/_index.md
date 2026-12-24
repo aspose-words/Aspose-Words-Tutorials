@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ข้อความเป็นเอกสาร Word
 
 ## การแนะนำ
@@ -74,14 +68,3 @@ Aspose.Words ได้รับการปรับปรุงประสิ�
 
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Words ได้จากที่ใด
 เยี่ยมชม [เอกสารประกอบ Aspose.Words](https://reference.aspose.com/words/net/) และ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/words/8) สำหรับข้อมูลเพิ่มเติมและความช่วยเหลือ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

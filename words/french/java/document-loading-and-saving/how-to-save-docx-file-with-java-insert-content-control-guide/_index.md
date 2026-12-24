@@ -56,10 +56,6 @@ title: Comment enregistrer un fichier DOCX avec Java – Guide d’insertion de 
 url: /fr/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un fichier DOCX avec Java – Guide d’insertion de contrôle de contenu
 
 Enregistrer un fichier docx est un obstacle courant pour les développeurs Java qui doivent générer des documents Word à la volée. Si vous vous demandez également **comment ajouter un contrôle de contenu**, vous êtes au bon endroit — ce tutoriel vous guide à travers les deux tâches dans un seul exemple exécutable.
@@ -247,8 +243,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Comment enregistrer un document au format PDF avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Comment charger du HTML et enregistrer en DOCX avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

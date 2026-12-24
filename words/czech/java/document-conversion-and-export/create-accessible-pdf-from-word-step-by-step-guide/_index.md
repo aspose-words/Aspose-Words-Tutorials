@@ -49,10 +49,6 @@ title: Vytvořte přístupný PDF z Wordu – průvodce krok po kroku
 url: /cs/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření přístupného PDF z Wordu – krok za krokem
 
 Už jste někdy potřebovali **vytvořit přístupné PDF** z dokumentu Word, ale nebyli jste si jisti, jaká nastavení změnit? Nejste v tom sami. V mnoha projektech musí PDF projít kontrolou PDF/UA (PDF/Universal Accessibility) a chybějící příznak může dokonalý formátovaný report proměnit v překážku pro uživatele čteček obrazovky.
@@ -248,10 +244,3 @@ Máte otázky ohledně okrajových případů, licencování nebo integrace do s
 - [Převést Word na PDF a vygenerovat přístupné PDF](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [Vytvořit PDF UA v Javě – převod DOCX na PDF](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word na PDF – převod DOCX na PDF v Javě](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

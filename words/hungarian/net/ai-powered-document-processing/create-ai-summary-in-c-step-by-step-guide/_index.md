@@ -37,10 +37,6 @@ title: AI összefoglaló készítése C#-ban – lépésről lépésre útmutat�
 url: /hu/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI összefoglaló létrehozása C#‑ban – lépésről‑lépésre útmutató
 
 Ha nagy Word fájl **AI összefoglalóját** szeretnéd létrehozni, ez a bemutató pontosan megmutatja, hogyan teheted meg C#‑ban és a GroupDocs AI SDK‑val. Megtanulod, hogyan **összefoglalod a Word dokumentum** tartalmát, **beállítsd az OpenAI API kulcsot**, és **automatizáld a dokumentum összefoglalását** ismételhető munkafolyamatokhoz.
@@ -255,8 +251,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

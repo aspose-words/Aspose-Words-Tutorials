@@ -22,10 +22,6 @@ title: Hoe LLM aanroepen in C# – Complete gids met lokaal model
 url: /nl/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe LLM aanroepen in C# – Complete gids met lokaal model
 
 Heb je je ooit afgevraagd **hoe je LLM** kunt aanroepen vanuit een .NET‑applicatie zonder gegevens naar de cloud te sturen? Je bent niet de enige. Veel ontwikkelaars willen hun prompts en documenten on‑premises houden, vooral bij gevoelige tekst. In deze tutorial lopen we een real‑world scenario door: een zelf‑gehoste LLM‑endpoint gebruiken om een Word‑document te herschrijven, alle inhoud te verwijderen, het bestand te bewerken en uiteindelijk **hoe je docx** opslaat op schijf.  
@@ -181,8 +177,3 @@ Al deze uitbreidingen bouwen voort op het kernpatroon dat we hebben behandeld, z
 In deze gids hebben we **hoe je llm aanroept** vanuit C# met een zelf‑gehost endpoint behandeld, **lokale llm gebruiken** gedemonstreerd, de juiste manier getoond om **alle inhoud te verwijderen** uit een Word‑bestand, uitgelegd **hoe je word bewerkt** programmatic, en alles samengebracht met een duidelijk voorbeeld van **hoe je docx opslaat**. Het complete, uitvoerbare voorbeeld staat klaar om in elk .NET‑project te worden geplakt, en de toelichtingen geven je het “waarom” achter elke stap—zodat je kunt tweaken, uitbreiden of debuggen met vertrouwen.
 
 Probeer het, experimenteer met verschillende prompts, en laat het lokale LLM het zware werk doen voor je document‑automatiserings‑pipelines. Als je tegen problemen aanloopt, wijst de probleemoplossingssectie je in de juiste richting. Veel programmeerplezier, en geniet van de kracht van on‑prem LLM’s!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

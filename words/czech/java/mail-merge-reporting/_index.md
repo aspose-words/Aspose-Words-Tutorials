@@ -5,12 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukové programy pro hromadnou korespondenci a tvorbu sestav pro Aspose.Words v Javě
 
 Prozkoumejte komplexní podrobné návody pro operace hromadné korespondence a vytváření sestav pomocí Aspose.Words pro Javu. Tyto návody obsahují kompletní příklady kódu a podrobná vysvětlení.
@@ -52,13 +46,3 @@ Naučte se vytvořit šablonu hromadné korespondence a převést soubor DOCX do
 - [Fórum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

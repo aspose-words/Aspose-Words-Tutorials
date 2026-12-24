@@ -21,10 +21,6 @@ title: Java에서 그림자와 함께 빈 단어 만들기 – 전체 가이드
 url: /ko/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 그림자와 함께 빈 Word 만들기 – 전체 가이드
 
 코드에서 **빈 Word** 파일을 만들고 조금 더 멋지게 보이게 해야 할 때가 있나요? 당신만 그런 것이 아닙니다. 많은 보고서나 템플릿 생성 프로젝트에서 가장 먼저 하는 일은 빈 Word 문서를 생성한 다음, 그림자가 있는 도형을 추가해 세련된 느낌을 주는 것입니다.  
@@ -181,8 +177,3 @@ private static void applyShadow(Shape shape, java.awt.Color color,
 - 선 스타일, 채우기 색상, 그라디언트 채우기 등 다른 서식 옵션도 탐색해 보세요—Aspose.Words는 이러한 모든 기능을 위한 풍부한 API를 제공합니다.
 
 블러 반경, 오프셋, 색상을 자유롭게 조정해 문서 디자인에 딱 맞는 그림자를 만들어 보세요. 즐거운 코딩 되시고, 생성된 Word 파일이 언제나 조금 더 세련되게 보이길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

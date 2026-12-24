@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Struktura dokumentu i manipulacja treścią
-
 
 ## Wprowadzenie do struktury dokumentu i manipulacji treścią w samouczkach Aspose.Words
 
@@ -70,13 +63,3 @@ Dowiedz się, jak zarządzać sekcjami i układami dokumentów za pomocą Aspose
 Ulepsz wizualizacje dokumentów za pomocą Aspose.Words Python! Dowiedz się krok po kroku, jak tworzyć i dostosowywać pola tekstowe w dokumentach Word. Podnieś układ treści, formatowanie i stylizację, aby uzyskać angażujące dokumenty.
 ### [Odblokowywanie zaawansowanej automatyzacji za pomocą makr VBA w dokumentach Word](./document-vba-macros/)
 Odblokuj zaawansowaną automatyzację w dokumentach Word za pomocą Aspose.Words Python API i makr VBA. Ucz się krok po kroku z kodem źródłowym i FAQ. Zwiększ produktywność już teraz. Dostęp pod adresem [Link].
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

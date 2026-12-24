@@ -12,12 +12,6 @@ keywords:
 - extract images from documents
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verify Digital Signature and Handle Exceptions & Formats with Aspose.Words for Java
 
 ## Introduction
@@ -254,11 +248,3 @@ A: Yes, each Aspose library (Words, PDF, Cells, etc.) requires its own license f
 **Last Updated:** 2026-02-06  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

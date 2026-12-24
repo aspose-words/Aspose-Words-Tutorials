@@ -37,10 +37,6 @@ title: खाली दस्तावेज़ बनाएं, AI सारा
 url: /hi/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ब्लैंक डॉक्यूमेंट बनाएं, AI सारांश के साथ ActiveX कंट्रोल जोड़ें
 
 यदि आपको **create blank document** करना है और इंटरैक्टिव एलिमेंट्स एम्बेड करने हैं, तो यह गाइड आपको दिखाता है कि कैसे **add ActiveX control** किया जाए, **AI summarizer** चलाया जाए, **text को Spanish में translate** किया जाए, और अंत में **Word document को save** किया जाए। आप एक पूर्ण, चलाने योग्य C# प्रोग्राम देखेंगे जो Aspose.Words, Aspose.Words.AI, और आवश्यक क्लाउड कीज़ का उपयोग करता है।
@@ -85,8 +81,3 @@ class Program
 
 - [नया Word डॉक्यूमेंट बनाएं](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words का उपयोग करके टेबल के साथ Word डॉक्यूमेंट बनाएं](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

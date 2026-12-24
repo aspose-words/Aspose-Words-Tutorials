@@ -35,10 +35,6 @@ title: Java로 워드 문서 만들기 – 도형 숨기기 및 채우기 색상
 url: /ko/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create word document java – hide shape and set fill color
 
 프로그램으로 도형을 처리해야 하는 **create word document java**가 필요하다면, 이 튜토리얼이 방법을 보여줍니다. 도형을 삽입하고, 채우기 색을 지정하며, Word에서 도형을 숨기는 방법을 Aspose.Words for Java를 사용해 배울 수 있습니다.
@@ -143,15 +139,9 @@ Aspose.Words는 다양한 기하학적 도형을 지원합니다. 여기서는 �
 
 더 많은 Word 기능을 자동화하고 싶나요? Aspose.Words for Java 문서의 [모양 작업하기](https://docs.aspose.com/words/java/working-with-shapes/)를 확인하고 오늘 바로 풍부한 프로그래밍 문서를 만들어 보세요.
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 제공합니다.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,23 +54,11 @@ og_description: Word のコメントにクリック可能なリンクを埋め�
 og_image_alt: Aspose.Words for .NET を使用して、Word ドキュメントにクリック可能なハイパーリンク付きコメントを追加し、PDF アノテーションとしてエクスポートする手順を示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用してハイパーリンク付きコメントを追加し、PDF アノテーションとしてエクスポートする
 このチュートリアルでは、Word ドキュメントの作成、外部ウェブサイトへのクリック可能なハイパーリンクを含むコメントの挿入、コメントを PDF アノテーションとして表示する設定、ドキュメントの PDF へのエクスポート、そして生成された PDF ファイルの検証方法を紹介します。ステップバイステップのコードにより、リッチでリンク機能付きのコメントを追加し、PDF 変換時にそれらを保持できるため、読者とインタラクティブなメモを簡単に共有できます。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -110,12 +98,3 @@ A: はい。段落に追加する各 `Comment` はそれぞれ独自の `InsertH
 
 **Q: PDF が生成された後、コメント内のハイパーリンクが実際に機能するかどうかを確認する方法は？**  
 A: 生成された PDF を開き、コメントアノテーション（通常はメモアイコンで表示）を見つけてクリックし、コメントテキストを表示させた後、青色で下線付きのリンクをクリックします。リンク先の URL がウェブブラウザで開くはずです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

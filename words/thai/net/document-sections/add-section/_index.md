@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มส่วนใหม่ลงในเอกสาร Word
 
 Aspose.Words สำหรับ .NET ช่วยให้ทำงานกับเอกสาร Word ได้อย่างง่ายดายโดยจัดเตรียม API ที่มีประสิทธิภาพเพื่อจัดการโครงสร้างเอกสารที่ซับซ้อน บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเพิ่มส่วนใหม่ลงในเอกสาร Word โดยใช้โปรแกรม `Document` และ `DocumentBuilder` ชั้นเรียนนี้จะช่วยให้คุณเรียนรู้การเริ่มต้นเอกสาร การเพิ่มข้อความ และการผนวกส่วนใหม่ เหมาะอย่างยิ่งสำหรับนักพัฒนาที่ต้องการทำให้การสร้างและจัดการเอกสาร Word เป็นแบบอัตโนมัติด้วยความแม่นยำ  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/add-section" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำการติดตั้ง Aspose.Words สำหรับ .NET  
 
 1. ดาวน์โหลด Aspose.Words สำหรับ .NET:  
@@ -48,12 +36,3 @@ Aspose.Words สำหรับ .NET ช่วยให้ทำงานกั�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

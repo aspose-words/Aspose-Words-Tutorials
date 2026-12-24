@@ -36,10 +36,6 @@ title: Comment convertir un DOCX en PDF en Python avec Aspose.Words
 url: /fr/python/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir un DOCX en PDF avec Python en utilisant Aspose.Words
 
 Lorsque vous vous demandez **comment convertir docx en pdf python**, la réponse est d’utiliser Aspose.Words for Python via .NET. Ce tutoriel vous fournit une solution prête à l’emploi, explique pourquoi chaque étape est importante et montre comment éviter les pièges courants. À la fin, vous disposerez d’un PDF qui reproduit la mise en page du document Word original, prêt à être distribué ou archivé.
@@ -238,17 +234,10 @@ L’exécution du script produit `large.pdf` dans le même dossier, complétant 
 
 Vous savez maintenant **comment convertir docx en pdf python** en utilisant Aspose.Words. Le guide
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Convertir DOCX en XAML à forme fixe en Python avec Aspose.Words : Guide complet](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [Skapa PDF från Word – Komplett Python‑guide med Aspose.Words](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Tutoriel Word vers PDF : Convertir DOCX en PDF avec Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

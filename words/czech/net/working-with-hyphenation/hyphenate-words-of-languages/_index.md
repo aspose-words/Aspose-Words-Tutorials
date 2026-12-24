@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spojování slov v jazycích
 
 ## Zavedení
@@ -83,14 +77,3 @@ Ano, Aspose.Words pro .NET podporuje .NET Framework i .NET Core.
 
 ### Jak mohu v jednom dokumentu pracovat s více jazyky?
 Můžete zaregistrovat více slovníků pro dělení slov, jak je znázorněno v příkladu, a Aspose.Words je podle toho zpracuje.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

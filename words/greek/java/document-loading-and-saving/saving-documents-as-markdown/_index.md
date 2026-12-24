@@ -10,12 +10,6 @@ url: /el/java/document-loading-and-saving/saving-documents-as-markdown/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Markdown με το Aspose.Words για Java
 
 ## Εισαγωγή στην Εξαγωγή Markdown με το Aspose.Words για Java
@@ -180,11 +174,3 @@ public void setImagesFolder() throws Exception
 **Τελευταία ενημέρωση:** 2025-12-22  
 **Δοκιμάστηκε με:** Aspose.Words για Java 24.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

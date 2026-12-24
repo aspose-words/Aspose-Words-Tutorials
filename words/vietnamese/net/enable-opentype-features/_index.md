@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bật tính năng OpenType
 
 Tìm hiểu cách bật các tính năng OpenType trong tài liệu Word của bạn với Aspose.Words cho .NET. Hướng dẫn chi tiết này sẽ hướng dẫn bạn từng bước sử dụng các tính năng OpenType như chữ ghép, thay thế theo phong cách, thay thế theo ngữ cảnh, v.v. Tìm hiểu cách bật các tính năng này để cải thiện kiểu chữ và giao diện của tài liệu Word.
@@ -21,14 +15,3 @@ Tìm hiểu cách bật các tính năng OpenType trong tài liệu Word của b
 | Tiêu đề | Mô tả |
 | --- | --- |
 | [Tính năng loại mở](./open-type-features/) | Tìm hiểu cách bật tính năng OpenType trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn chi tiết từng bước này. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

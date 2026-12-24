@@ -24,10 +24,6 @@ title: C#'ta docx'i markdown'a Dışa Aktarma – Tam Rehber
 url: /tr/net/programming-with-markdownsaveoptions/export-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile docx'i markdown'a Dışa Aktarma – Tam Kılavuz
 
 Hiç **docx'i markdown'a dışa aktarmak** istediğinizde, formatı kaybetmeden bunu yapabilecek bir kütüphane bulamadınız mı? Yalnız değilsiniz. Birçok geliştirici, *Word'ü markdown'a dönüştürürken* yerleşik araçların ya önemli boşlukları kaldırması ya da tabloları bozması nedeniyle takılıp kalıyor.
@@ -227,8 +223,3 @@ Denemekten çekinmeyin: farklı `EmptyParagraphExportMode` değerlerini deneyin,
 ---
 
 ![docx'i markdown'a dışa aktarma illüstrasyonu](https://example.com/placeholder.png "docx'i markdown'a dışa aktarma örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

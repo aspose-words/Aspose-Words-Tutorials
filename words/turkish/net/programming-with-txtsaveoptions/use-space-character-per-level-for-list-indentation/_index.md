@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liste Girintisi İçin Seviye Başına Boşluk Karakteri Kullan
 
 ## giriiş
@@ -113,14 +107,3 @@ Evet, belgeyi kaydetmeden önce liste biçimlendirme ve girinti ayarlarını ist
 
 ### Başka hangi belge biçimleri liste girinti ayarlarını destekler?
 Aspose.Words kullanıldığında liste girinti ayarları metin dosyalarının yanı sıra DOCX, PDF ve HTML gibi diğer formatlara da uygulanabilir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

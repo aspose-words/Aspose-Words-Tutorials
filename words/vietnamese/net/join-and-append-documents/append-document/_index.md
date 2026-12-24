@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tài liệu
-
 
 ## Giới thiệu
 
@@ -108,14 +101,3 @@ Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn
 ### 5. Tôi có thể thêm các tài liệu có định dạng khác nhau không?
 
 Có, Aspose.Words hỗ trợ nhiều định dạng khác nhau và bạn có thể thêm các tài liệu có định dạng khác nhau, chẳng hạn như DOCX, DOC, RTF, v.v.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: 建立含純文字內容控制項的 Word 文件
 url: /zh-hant/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立含純文字內容控制項的 Word 文件
 
 如果您需要 **建立 Word 文件** 且其中包含使用者可編輯的區域，純文字內容控制項是最可靠的做法。本教學會完整說明如何插入 Structured Document Tag（SDT）、設定 placeholder，並將結果儲存為 **docx with placeholder**。您將看到一個完整、可執行的 Java 範例，適用於 Aspose.Words for Java 23.8。
@@ -228,8 +224,3 @@ public class SdtDemo {
 - [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create Word Document Java – 新增帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [如何使用 Aspose.Words for Java 建立 PDF 文件 | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

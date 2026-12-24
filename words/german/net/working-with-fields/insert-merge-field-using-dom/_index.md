@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seriendruckfeld mit DOM einfügen
 
 ## Einführung
@@ -129,14 +123,3 @@ Aspose.Words unterstützt mehrere Versionen von .NET, darunter .NET Framework, .
 
 ###  Wo finde ich die API-Dokumentation für Aspose.Words?
 Die API-Dokumentation ist verfügbar [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

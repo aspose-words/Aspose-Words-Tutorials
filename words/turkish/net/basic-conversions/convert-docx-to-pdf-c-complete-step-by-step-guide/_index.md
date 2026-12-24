@@ -59,10 +59,6 @@ title: DOCX'i PDF'ye C# ile Dönüştür – Tam Adım Adım Rehber
 url: /tr/net/basic-conversions/convert-docx-to-pdf-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i PDF'e C# ile Dönüştür – Tam Adım Adım Kılavuz
 
 Hiç Microsoft Word'ü başlatmadan **convert docx to pdf c#** yapmayı merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici bir Word dosyasını bir sunucuda, arka plan işinde veya bir CI boru hattı içinde PDF'e dönüştürmek zorunda ve UI tabanlı bir Office kurulumunun getirdiği ek yükü istemiyor.
@@ -301,8 +297,3 @@ Kendi projenizde deneyin, `PdfSaveOptions`'ı kalite/boyut ihtiyaçlarınıza g�
 
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

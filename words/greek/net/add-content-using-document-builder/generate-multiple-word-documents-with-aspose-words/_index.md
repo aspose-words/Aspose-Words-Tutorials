@@ -55,10 +55,6 @@ title: Δημιουργία πολλαπλών εγγράφων Word με το A
 url: /el/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πολλαπλών εγγράφων Word με Aspose.Words
 
 Αν χρειάζεστε **να δημιουργήσετε πολλαπλά έγγραφα Word** σε C#, το Aspose.Words παρέχει μια συνοπτική API που αφαιρεί το boilerplate της διαχείρισης αρχείων. Είτε χτίζετε ένα σύστημα τιμολόγησης είτε χρειάζεστε να παραγάγετε ένα σύνολο εξατομικευμένων επιστολών, αυτός ο οδηγός σας δείχνει πώς να **δημιουργήσετε τιμολόγια από πρότυπο** και **να δημιουργήσετε μαζικά αρχεία Word** με μερικές μόνο γραμμές κώδικα.
@@ -246,8 +242,3 @@ Parallel.ForEach(mergedDocument.Split(), (singleInvoice, state, index) =>
 - [Προσθήκη και Προσάρτηση Περιεχομένου σε Έγγραφα Word χρησιμοποιώντας Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Συνδυασμός Πολλαπλών Αρχείων Word με Aspose.Words για Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [Εφαρμογή Μορφοποίησης Γραμμής σε Έγγραφα Word με Aspose.Words για .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversions de base
-
 
 Conversions de base vous guide dans les conversions de documents de base avec la bibliothèque Aspose.Words pour .NET. Les tutoriels fournissent des explications étape par étape, un code source détaillé et des exemples pratiques pour convertir des documents Word en différents formats tels que PDF, HTML, EPUB, images, etc. Vous apprendrez également à spécifier les options de conversion et à gérer les polices, les images et les mises en page. Cette ressource est essentielle pour les développeurs souhaitant automatiser les conversions de documents avec Aspose.Words pour .NET, offrant une flexibilité et un contrôle complets sur le processus de conversion.
 
@@ -73,13 +66,3 @@ Conversions de base vous guide dans les conversions de documents de base avec la
 | [Créer un PDF à partir de Word en C# – Guide complet](./create-pdf-from-word-in-c-full-guide/) | Apprenez à créer un PDF à partir d'un document Word en C# avec Aspose.Words, guide complet étape par étape. |
 | [Convertir DOCX en PDF C# – Guide complet étape par étape](./convert-docx-to-pdf-c-complete-step-by-step-guide/) | Apprenez à convertir des fichiers DOCX en PDF avec Aspose.Words en C#, guide complet pas à pas. |
 | [Convertir docx en txt avec C# – Guide complet de programmation](./convert-docx-to-txt-with-c-complete-programming-guide/) | Apprenez à convertir des fichiers DOCX en TXT en C# avec Aspose.Words, guide complet pas à pas. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

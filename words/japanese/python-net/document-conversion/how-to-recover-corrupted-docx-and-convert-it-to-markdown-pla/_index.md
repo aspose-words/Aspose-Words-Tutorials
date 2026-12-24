@@ -36,10 +36,6 @@ title: 破損したdocxを復元し、Aspose.Wordsでmarkdown、プレーンテ�
 url: /ja/python/document-conversion/how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 壊れた docx を復元し、Aspose.Words で markdown、プレーンテキスト、PDF に変換する方法
 
 壊れた **docx** ファイルを **復元** する必要がある場合、このガイドでは信頼できるプログラム的な方法を示します。Python 用 Aspose.Words を使用すると、破損した Word ドキュメントを読み込み、内容を抽出し、**docx を markdown に変換**、**docx をプレーンテキストに変換**、あるいは結果を PDF として保存することができます。
@@ -242,8 +238,3 @@ Aspose.Words が提供するオプションを試して、画像処理、フォ�
 
 - [Word から LaTeX をエクスポート – DOCX を Markdown に変換する方法](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [docx を復元する – リカバリーモード設定と破損 Word ファイルの開き方](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

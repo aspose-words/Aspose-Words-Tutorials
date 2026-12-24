@@ -41,10 +41,6 @@ title: docx'i txt olarak kaydet – Word denklemlerini dışa aktarma için tam 
 url: /tr/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Word Denklemlerini Dışa Aktarmak İçin Tam Kılavuz
 
 Birçok kişi, **save docx as txt** yaparken o sinir bozucu matematik formüllerini bozulmadan tutmanın nasıl olduğunu merak etti mi? Tek başınıza değilsiniz. Birçok geliştirici, düz metin çıktısına ihtiyaç duyduklarında ama denklemlerin kullanılabilir bir formatta kalmasını istediklerinde bir engelle karşılaşıyor.  
@@ -244,8 +240,3 @@ Got questions about edge cases or need help integrating this into a larger pipel
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [TXT Olarak Belge Kaydet – DOCX'i Düz Metne Dönüştürmek İçin Tam C# Kılavuzu](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

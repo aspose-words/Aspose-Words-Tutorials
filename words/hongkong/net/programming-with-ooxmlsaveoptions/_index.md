@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Ooxmlsaveoptions 進行文字處理
 
 Aspose.Words for .NET 教學中有關使用 OOXMLSaveOptions 進行文字處理的內容提供了有關如何在文件中操作 OOXML 保存選項的分步說明。這些教學將引導您完成自訂備份設定的步驟，例如向後相容性、映像壓縮和嵌入字體處理。您將了解如何使用這些選項來實現針對您的特定需求而最佳化的準確備份結果。
@@ -29,14 +23,3 @@ Aspose.Words for .NET 教學中有關使用 OOXMLSaveOptions 進行文字處理�
 | [更新上次儲存時間屬性](./update-last-saved-time-property/) |了解如何使用 Aspose.Words for .NET 更新 Word 文件中的最後儲存時間屬性。請按照我們詳細的逐步指南進行操作。 |
 | [保留舊版控製字符](./keep-legacy-control-chars/) |透過本逐步指南了解如何使用 Aspose.Words for .NET 在 Word 文件中保留舊式控製字元。 |
 | [設定壓縮等級](./set-compression-level/) |了解如何使用 Aspose.Words for .NET 設定 Word 文件中的壓縮等級。請按照我們的逐步指南優化您的文件儲存和效能。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

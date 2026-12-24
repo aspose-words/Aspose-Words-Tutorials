@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít licenci ze streamu
 
 ## Zavedení
@@ -106,15 +100,3 @@ Uložte jej na bezpečné místo v adresáři projektu a zajistěte, aby byl př
 
 ###5. Mohu licenci použít z jiných zdrojů, jako je například webový stream?
 Ano, platí stejný princip. Jen se ujistěte, že stream obsahuje data licenčního souboru.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

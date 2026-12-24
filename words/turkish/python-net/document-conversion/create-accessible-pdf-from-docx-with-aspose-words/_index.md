@@ -56,10 +56,6 @@ title: Aspose.Words ile DOCX'ten erişilebilir PDF oluştur
 url: /tr/python/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten Erişilebilir PDF Oluşturma – Aspose.Words
 
 Bir Word belgesinden **erişilebilir PDF** oluşturmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Adımları izleyerek **docx to pdf** dönüşümünü PDF/UA uyumluluğu ile gerçekleştirebilir, ekran okuyucu kullanıcılarının dosyada sorunsuz gezinmesini sağlayabilirsiniz.
@@ -212,17 +208,10 @@ Artık Aspose.Words for Python kullanarak bir DOCX dosyasından **erişilebilir 
 
 `PdfSaveOptions` içinde belge güvenliği veya görüntü sıkıştırması gibi ek seçenekleri deneyerek çıktıyı projenizin ihtiyaçlarına göre özelleştirebilirsiniz. İyi kodlamalar!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

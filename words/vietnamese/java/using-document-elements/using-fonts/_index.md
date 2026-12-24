@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Phông chữ trong Aspose.Words cho Java
-
 
 Trong thế giới xử lý tài liệu, Aspose.Words for Java nổi bật như một công cụ mạnh mẽ cho phép các nhà phát triển tạo và thao tác các tài liệu Word một cách dễ dàng. Một trong những khía cạnh thiết yếu của định dạng tài liệu là làm việc với phông chữ và trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách sử dụng phông chữ hiệu quả trong Aspose.Words for Java.
 
@@ -99,14 +92,3 @@ A: Bạn có thể sử dụng `Font.setColor()` phương pháp thiết lập m�
 
 ### H: Có giới hạn nào về số lượng phông chữ tôi có thể sử dụng trong một tài liệu không?
 A: Aspose.Words for Java hỗ trợ nhiều loại phông chữ và thường không có giới hạn nghiêm ngặt nào về số lượng phông chữ bạn có thể sử dụng trong một tài liệu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

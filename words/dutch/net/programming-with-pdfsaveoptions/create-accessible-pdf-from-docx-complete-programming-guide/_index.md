@@ -46,10 +46,6 @@ title: Maak een toegankelijke PDF van DOCX – Complete programmeergids
 url: /nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Toegankelijke PDF van DOCX – Complete Programmeergids
 
 Heb je ooit moeten **toegankelijke PDF maken** van een Word‑bestand, maar wist je niet welke instellingen je moet aanpassen? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer toegankelijkheid een vereiste wordt. Het goede nieuws? Met een paar regels code kun je een DOCX omzetten naar een volledig‑conform PDF/UA‑2‑document, en leer je ook hoe je **Word als PDF opslaat** en **PDF toegankelijk maakt** zonder gedoe met derden.
@@ -274,8 +270,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak Toegankelijke PDF – Stapsgewijze gids voor PDF/UA‑compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Maak Toegankelijke PDF van Word – Complete gids](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Sla Word op als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

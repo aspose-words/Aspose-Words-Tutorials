@@ -24,10 +24,6 @@ title: Skapa ett tomt Word‑dokument med Aspose.Words – Steg‑för‑steg‑
 url: /sv/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tomt Word-dokument – Fullständig C#-handledning
 
 Har du någonsin undrat hur man **create blank word document** programatiskt utan att öppna Microsoft Word? Du är inte ensam. I många automationsprojekt behöver vi en ny .docx‑fil, placera en form på den, ge den formen ett snyggt skuggeffekt, och sedan **save word with shape** för senare bruk.  
@@ -213,8 +209,3 @@ Härifrån kan du experimentera—prova olika formtyper, lek med färger eller s
 Har du fler frågor? Lämna en kommentar, och lycka till med kodningen!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

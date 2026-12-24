@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Abschnitten in Aspose.Words für Java
 
-
 Wenn Sie Abschnitte in Ihren Java-Anwendungen mit Aspose.Words bearbeiten und verwalten möchten, sind Sie hier genau richtig. In dieser umfassenden Anleitung führen wir Sie anhand des bereitgestellten Quellcodes Schritt für Schritt durch den Prozess.
-
 
 ## Einführung
 
@@ -127,15 +119,3 @@ Für Support und Hilfe können Sie das Aspose.Words für Java-Forum besuchen [Hi
 Sie können eine Lizenz für Aspose.Words für Java erwerben [Hier](https://purchase.aspose.com/buy).
 
 Beginnen Sie noch heute mit Aspose.Words für Java und verbessern Sie Ihre Dokumentverarbeitungsfunktionen!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

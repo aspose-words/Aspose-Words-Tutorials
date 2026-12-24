@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία κειμένου με Odtsaveoptions
 
 Τα εκπαιδευτικά σεμινάρια Aspose.Words για .NET αποτελούν έναν πολύτιμο πόρο για να μάθετε πώς να χειρίζεστε και να αξιοποιείτε πλήρως τις δυνατότητες του λογισμικού στα έργα ανάπτυξής σας. Το εκπαιδευτικό σεμινάριο "Επεξεργασία Κειμένου με OdtSaveOptions" σας καθοδηγεί βήμα προς βήμα στη χρήση της κλάσης OdtSaveOptions για την αποθήκευση και μετατροπή εγγράφων Word σε μορφή ODT (Open Document Text). Θα μάθετε πώς να καθορίζετε διάφορες επιλογές δημιουργίας αντιγράφων ασφαλείας, όπως συμπίεση εικόνας, διαχείριση γραμματοσειρών, επιλογές μορφοποίησης κειμένου και πολλά άλλα.
@@ -25,14 +19,3 @@
 | Τίτλος | Περιγραφή |
 | --- | --- |
 | [Μονάδα μέτρησης](./measure-unit/) | Μάθετε πώς να ρυθμίσετε τη λειτουργία μονάδας μέτρησης στο Aspose.Words για .NET για να διατηρήσετε τη μορφοποίηση του εγγράφου κατά τη μετατροπή ODT. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

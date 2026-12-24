@@ -50,10 +50,6 @@ url: /ar/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حذف تعليقات Word وإدارة الملاحظات في Java
 
 في التطبيقات الحديثة التي تركز على المستندات، تُعد **delete word comments** متطلبًا شائعًا لمطوري Java. سواءً كنت تبني أداة مراجعة تعاونية، أو محرك ملاحظات آلي، أو تحتاج ببساطة إلى تنظيم ملف Word برمجيًا، فإن إتقان التعامل مع التعليقات والملاحظات يوفر الوقت ويقلل الأخطاء. يشرح هذا الدرس التقنيات الأساسية — إضافة ملاحظة، إدراج تعليق، إزالة ملاحظة، حذف تعليقات Word، وتحديد التعليق كمنجز — باستخدام مكتبة Aspose.Words for Java القوية.
@@ -212,10 +208,3 @@ doc.save("resolved.docx");
 - [كيفية إضافة تعليق Java باستخدام Aspose.Words](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [كيفية تحميل مستندات Word باستخدام Aspose.Words Java: دليل شامل](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [حفظ Word كـ PDF باستخدام Aspose Words خطوة بخطوة دليل Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

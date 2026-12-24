@@ -53,10 +53,6 @@ title: บทเรียน LLM ท้องถิ่น – วิธีเร
 url: /th/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Local LLM Tutorial – Call a Local LLM and Run Grammar Check
 
 เคยสงสัยไหมว่า **วิธีตรวจสอบไวยากรณ์** ในไฟล์ Word โดยไม่ต้องส่งข้อมูลไปคลาวด์? ใน **local llm tutorial** นี้เราจะเชื่อมต่อโมเดลภาษาใหญ่แบบ self‑hosted, โหลดไฟล์ `.docx` และให้ AI ทำความสะอาดข้อความของคุณ ไม่ต้องใช้ API key, ไม่ต้องส่งข้อมูลออกไป—เพียงเครื่องของคุณเองทำงานหนักทั้งหมด
@@ -261,8 +257,3 @@ doc.Save(@"C:\Projects\GrammarDemo\output_corrected.docx", result.CorrectedText)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

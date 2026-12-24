@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mise en forme des paragraphes et du texte dans les documents
 
 ## Introduction
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // Marge inférieure en points
 Dans ce guide complet, nous avons exploré les puissantes fonctionnalités d'Aspose.Words pour Java pour la mise en forme des paragraphes et du texte dans les documents. Vous avez appris à créer, formater et améliorer vos documents par programmation, de la manipulation de texte de base aux fonctionnalités avancées. Aspose.Words pour Java permet aux développeurs d'automatiser efficacement les tâches de mise en forme des documents. Continuez à vous entraîner et à expérimenter différentes fonctionnalités pour maîtriser la mise en forme des documents avec Aspose.Words pour Java.
 
 Maintenant que vous maîtrisez parfaitement le style des paragraphes et du texte dans vos documents avec Aspose.Words pour Java, vous êtes prêt à créer des documents parfaitement formatés et adaptés à vos besoins. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表内のテキストを置換
 
 ## 導入
@@ -111,14 +105,3 @@ Aspose.Words for .NET では、高度な方法を使用して、テキストを�
 
 ### 置換するテキストに特殊文字が含まれている場合はどうなりますか?
 特殊文字は、Aspose.Words for .NET が提供する適切なメソッドを使用してエスケープするか、正しく処理する必要があります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

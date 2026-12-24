@@ -43,10 +43,6 @@ title: إنشاء PDF ميسّر في جافا – دليل كامل للوسم
 url: /ar/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF يمكن الوصول إليه في Java – دليل كامل للوسم
 
 هل تساءلت يومًا كيف يمكنك **إنشاء PDF يمكن الوصول إليه** مباشرةً من كود Java؟ لست وحدك. يحتاج العديد من المطورين إلى خدمة المستخدمين الذين يعتمدون على قارئات الشاشة، والفارق بين PDF عادي وPDF يمكن الوصول إليه يمكن أن يكون هائلًا. في هذا الدرس سنستعرض **كيفية وسم PDF لتسهيل الوصول**, ونظهر لك **كيفية إنشاء PDF موسوم** باستخدام Aspose PDF for Java، ونكشف الخطوات الدقيقة **لإضافة وسوم الوصول إلى PDF** حتى يحصل كل قارئ على نفس المعلومات.
@@ -213,15 +209,8 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## مثال كامل جاهز للتنفيذ (انسخه‑الصق)
 
-
-
 ## دروس ذات صلة
 
 - [إنشاء PDF يمكن الوصول إليه من Word – التحويل إلى PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [إنشاء PDF يمكن الوصول إليه من DOCX – دليل كامل](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [كيفية حفظ المستند كـ PDF باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

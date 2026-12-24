@@ -66,10 +66,6 @@ title: 將 docx 另存為 markdown 並匯出公式為 LaTeX
 url: /zh-hant/python/document-conversion/save-docx-as-markdown-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 儲存為 markdown 並匯出方程式為 LaTeX
 
 如果您需要 **save docx as markdown** 並保留複雜的 Office Math 方程式，本指南將一步步說明如何操作。透過正確的匯出模式設定，您可以 **convert word equations to latex**，產生可在任何靜態網站產生器或文件流程中使用的乾淨 Markdown 檔案。
@@ -241,9 +237,3 @@ if __name__ == "__main__":
 ## 您接下來應該學習什麼？
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索在專案中實作的其他方式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

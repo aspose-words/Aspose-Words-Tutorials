@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบคุณสมบัติเอกสารที่กำหนดเอง
 
 ## การแนะนำ
@@ -116,14 +110,3 @@ Aspose.Words สำหรับ .NET ได้รับการออกแบ�
 
 ### 5. ฉันสามารถซื้อใบอนุญาตสำหรับ Aspose.Words สำหรับ .NET ได้อย่างไร
 คุณสามารถทำได้ [ซื้อใบอนุญาต](https://purchase.aspose.com/buy) โดยตรงจากเว็บไซต์ Aspose
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

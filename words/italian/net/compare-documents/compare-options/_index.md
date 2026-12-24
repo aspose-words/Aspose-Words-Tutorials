@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Confronta le opzioni nel documento Word
 
 ## Introduzione
@@ -138,14 +132,3 @@ Sì, ma prima è necessario sbloccare i documenti utilizzando la password approp
 
 ### Dove posso trovare altri esempi e documentazione?  
 Puoi trovare altri esempi e documentazione dettagliata su [Documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak exportovat LaTeX z DOCX – průvodce krok za krokem
 url: /cs/net/programming-with-txtsaveoptions/how-to-export-latex-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat LaTeX z DOCX – Kompletní průvodce v C# 
 
 Už jste se někdy zamysleli **jak exportovat LaTeX** z dokumentu Word, aniž byste si trhali vlasy? Nejste v tom sami. Mnoho vývojářů potřebuje vytáhnout rovnice ze souborů *.docx* a vložit je do textových pipeline, a běžná metoda copy‑paste se rychle změní v noční můru.
@@ -171,8 +167,3 @@ Probrali jsme **jak exportovat latex** z DOCX souboru pomocí Aspose.Words, uká
 - Podívejte se na funkci **MailMerge** v Aspose.Words, která umožňuje programově generovat mnoho DOCX souborů, a poté je hromadně převést pomocí zde ukázaného přístupu.
 
 Máte další otázky? Zanechte komentář, experimentujte a nechte LaTeX proudit! Šťastné programování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

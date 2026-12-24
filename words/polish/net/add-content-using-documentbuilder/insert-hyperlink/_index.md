@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw hiperłącze w dokumencie Word
 
 ## Wstęp
@@ -131,14 +125,3 @@ Ten `InsertHyperlink` Metoda ta nie weryfikuje adresów URL, dlatego ważne jest
 ### Czy można usunąć hiperłącze po jego wstawieniu?
 
 Tak, możesz usunąć hiperłącze, uzyskując dostęp do `FieldHyperlink` i dzwoniąc `Remove` metoda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

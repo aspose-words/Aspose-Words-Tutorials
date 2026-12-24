@@ -33,10 +33,6 @@ title: วิธีสร้างเอกสาร Word ว่างด้ว�
 url: /th/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร Word เปล่าด้วย Aspose.Words for Java
 
 หากคุณต้องการ **สร้างเอกสาร Word เปล่า** แบบโปรแกรมมิ่ง คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์พร้อมใช้งาน คุณจะได้เห็นวิธีเพิ่ม **plain text content control** ให้กับเอกสาร ตั้งชื่อที่มีความหมาย จัดเตรียมข้อความตัวอย่าง และสุดท้าย **บันทึก docx** ลงดิสก์—ทั้งหมดด้วยไลบรารี Aspose.Words for Java
@@ -209,8 +205,3 @@ public class SDTDemo {
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [วิธีสร้างไฟล์ข้อความธรรมดาด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [วิธีเพิ่มลายน้ำ – การแปลงและส่งออกเอกสารด้วย Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: كيفية تحديد الترميز عند تحميل مستند باس�
 url: /ar/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحديد الترميز عند تحميل مستند باستخدام Aspose.Words للـ Java
 
 إذا كنت بحاجة إلى **كيفية تحديد الترميز** لملف مصدر في Java، فإن هذا الدليل يوضح لك الخطوات الدقيقة. سواء كان المستند يستخدم Big5 أو UTF‑8 أو أي مجموعة أحرف أخرى، يمكنك التحكم في عملية القراءة باستخدام `LoadOptions`. في نهاية الدليل ستفهم لماذا الترميز مهم، وكيفية تطبيق طريقة `setEncoding`، وكيفية التحقق من أن المستند تم تحميله بشكل صحيح.
@@ -269,8 +265,3 @@ Apache POI يتعامل مع كشف مجموعة الأحرف الخاصة به 
 - [كيفية تحويل نص RTF بترميز UTF-8 في Java باستخدام Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [كيفية ضبط الخيارات في Aspose.Words للـ Java – دليل كامل](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [استعادة مستند Word DOCX تالف باستخدام Aspose.Words LoadOptions – دليل Java](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

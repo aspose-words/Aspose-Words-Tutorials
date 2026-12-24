@@ -37,10 +37,6 @@ title: How to convert a Markdown file to DOCX in Java using GroupDocs.Conversion
 url: /java/document-conversion-and-export/how-to-save-document-as-docx-from-a-markdown-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save a document as DOCX from a Markdown file in Java using GroupDocs.Conversion
 
 If you need to **save document as docx** from a Markdown source, this guide shows you a reliable way to perform the conversion in Java. You’ll see how to convert markdown to docx, understand the required settings, and get a ready‑to‑run code sample.
@@ -208,13 +204,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to save Markdown as DOCX using Java – complete guide]({{< relref "java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/_index.md" >}})
-- [How to save Markdown as DOCX using Aspose.Words for Java]({{< relref "java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/_index.md" >}})
-- [How to convert docx to markdown using Aspose.Words for Java]({{< relref "java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [How to save Markdown as DOCX using Java – complete guide](../../document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [How to save Markdown as DOCX using Aspose.Words for Java](../how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [How to convert docx to markdown using Aspose.Words for Java](../../document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)

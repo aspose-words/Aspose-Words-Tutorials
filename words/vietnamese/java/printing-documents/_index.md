@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In ấn tài liệu
-
 
 Nếu bạn đang muốn khai thác sức mạnh của Aspose.Words for Java để in tài liệu một cách liền mạch, bạn đã đến đúng nơi rồi. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn qua nhiều hướng dẫn khác nhau giúp bạn tạo, định dạng và tùy chỉnh các giải pháp in tài liệu Java của mình. 
 
@@ -39,13 +32,3 @@ Hãy nhớ rằng, nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ 
 ## Hướng dẫn in tài liệu
 ### [In tài liệu trong Aspose.Words cho Java](./printing-documents/)
 Tìm hiểu cách in tài liệu bằng Aspose.Words cho Java. Hướng dẫn từng bước để in liền mạch trong các ứng dụng Java của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

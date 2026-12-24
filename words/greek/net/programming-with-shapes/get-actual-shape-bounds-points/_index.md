@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη πραγματικών σημείων ορίων σχήματος
 
 ## Εισαγωγή
@@ -99,14 +93,3 @@ Console.WriteLine(shape.GetShapeRenderer().BoundsInPoints);
 
 ### Είναι δυνατόν να βρω όρια σε μονάδες εκτός από σημεία;
 Ναι, μπορείτε να μετατρέψετε σημεία σε άλλες μονάδες, όπως ίντσες ή εκατοστά, χρησιμοποιώντας τους κατάλληλους συντελεστές μετατροπής.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

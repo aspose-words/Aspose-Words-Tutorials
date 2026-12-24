@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar URLs CID para recursos Mhtml
 
 ## Introdução
@@ -114,14 +108,3 @@ Com certeza! Você pode criar um script para automatizar o processo para vários
 
 ### Onde posso obter suporte se tiver problemas?
 Se precisar de suporte, visite o fórum de suporte do Aspose [aqui](https://forum.aspose.com/c/words/8) para obter assistência da comunidade e dos desenvolvedores do Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

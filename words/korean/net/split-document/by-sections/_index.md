@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서를 섹션별로 분할
 
 ## 소개
@@ -116,14 +110,3 @@ Aspose.Words for .NET은 Word 문서를 프로그래밍 방식으로 작업할 �
 
 ### Aspose.Words for .NET에 대한 추가 문서와 지원은 어디에서 찾을 수 있나요?
 포괄적인 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/words/net/)지원을 받으려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

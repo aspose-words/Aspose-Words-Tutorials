@@ -54,10 +54,6 @@ title: Java’da PDF erişilebilirlik etiketleme – Erişilebilir PDF’ler olu
 url: /tr/java/document-manipulation/pdf-accessibility-tagging-in-java-generate-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da PDF erişilebilirlik etiketleme – Erişilebilir PDF’ler Oluşturma
 
 Java’da **pdf accessibility tagging**’e hiç ihtiyaç duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. İster bir e‑öğrenme platformu, ister bir devlet portalı oluşturuyor olun, PDF/UA‑1 standartlarına uygun PDF’ler sunmak kapsayıcı tasarım için bir zorunluluktur. Bu rehberde, **generate accessible pdf** dosyaları nasıl **export accessible pdf** belgeleri oluşturulur ve **add accessibility tags** Aspose.PDF for Java kütüphanesi ile nasıl eklenir gösteren, tamamen çalıştırılabilir bir örnek üzerinden ilerleyeceğiz.
@@ -263,17 +259,10 @@ Java’da **pdf accessibility tagging** konusunda ihtiyacınız olan her şeyi a
 
 Sonraki adımda şunları öğrenebilirsiniz
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki eğitimler, bu rehberde gösterilen teknikleri temel alarak yakın konularda derinleşmenizi sağlar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

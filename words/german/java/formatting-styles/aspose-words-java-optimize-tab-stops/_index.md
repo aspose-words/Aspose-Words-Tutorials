@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tabstopps in Word-Dokumenten mit Aspose.Words für Java beherrschen
 
 ## Einführung
@@ -203,13 +196,3 @@ Besuchen Sie die offizielle Dokumentation unter [Aspose.Words Java-Referenz](htt
 - **Kaufen**: [Aspose.Words kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Antrag auf eine temporäre Lizenz](https://releases.aspose.com/words/java/)
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

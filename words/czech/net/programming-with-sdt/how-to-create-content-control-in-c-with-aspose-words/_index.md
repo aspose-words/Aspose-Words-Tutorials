@@ -57,10 +57,6 @@ title: Jak vytvořit ovládací prvek obsahu v C# pomocí Aspose.Words
 url: /cs/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obsahovou kontrolu v C# pomocí Aspose.Words
 
 Pokud potřebujete **jak vytvořit obsahovou kontrolu** v dokumentu Word programově, tento průvodce vám přesně ukáže, jak na to. Uvidíte, jak přidat SDT, nastavit placeholder, zapsat výchozí text a vložit prostý textový kontrol – vše pomocí Aspose.Words pro .NET.
@@ -223,8 +219,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

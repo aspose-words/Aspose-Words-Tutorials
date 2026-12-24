@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat közvetlen beszúrása
 
 ## Bevezetés
@@ -155,14 +149,3 @@ A dokumentáció elérhető [itt](https://reference.aspose.com/words/net/).
 
 ### Mi a teendő, ha támogatásra van szükségem az Aspose.Words for .NET használata során?
 Támogatásért látogassa meg a következőt: [Aspose.Words fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

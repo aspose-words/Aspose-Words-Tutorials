@@ -56,10 +56,6 @@ title: Jak uložit Word jako PDF pomocí Aspose.Words v Pythonu
 url: /cs/python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Word jako PDF pomocí Aspose.Words v Pythonu
 
 Pokud potřebujete **uložit Word jako PDF** pomocí Aspose.Words pro Python, tento průvodce vám ukáže, jak na to. Také se naučíte, jak **převést docx na PDF**, řídit **export tvarů** a vyhnout se běžným úskalím, se kterými se vývojáři setkávají při automatizaci pracovních toků dokumentů.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Tutoriál Word do PDF: Převod DOCX na PDF pomocí Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [Jak exportovat LaTeX z Wordu: Převod DOCX na Markdown a uložení jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

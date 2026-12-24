@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eigenaarsdocument
 
 ## Invoering
@@ -122,14 +116,3 @@ Ja, zolang het knooppunt bij een document hoort, kunt u de eigenschappen ervan w
 
 ### Wat gebeurt er als ik een knooppunt aan een ander document toevoeg?  
 Een knooppunt kan slechts bij één document horen. Als u het aan een ander document wilt toevoegen, moet u een nieuw knooppunt in het nieuwe document maken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

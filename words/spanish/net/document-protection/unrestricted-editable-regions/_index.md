@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regiones editables sin restricciones en un documento de Word
 
 ## Introducción
@@ -140,15 +134,3 @@ No, la protección a nivel de documento aplica una única contraseña para todo 
 
 ### ¿Cómo solicito una licencia para Aspose.Words?
 Puedes aplicar una licencia cargándola desde un archivo o flujo. Consulta la documentación para obtener información detallada.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

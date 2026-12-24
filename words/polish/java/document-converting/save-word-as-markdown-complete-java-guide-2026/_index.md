@@ -24,10 +24,6 @@ title: Zapisz Word jako Markdown – Kompletny przewodnik Java (2026)
 url: /pl/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Word jako Markdown – Kompletny przewodnik Java
 
 Kiedykolwiek potrzebowałeś **zapisz Word jako markdown**, ale nie wiedziałeś, której biblioteki zaufać? Nie jesteś sam — wielu programistów napotyka ten problem, gdy muszą przenieść dokumentację z .docx do lekkiego formatu dla stron statycznych lub wiki.  
@@ -233,8 +229,3 @@ Wypróbuj, dostosuj tryb obsługi pustych akapitów do swojego stylu, a następn
 ![Zrzut ekranu output.md po zapisaniu word jako markdown](/images/save-word-as-markdown-example.png "przykład zapisu word jako markdown")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Jak vytvořit souhrn Word souboru pomocí Aspose.Words.AI v C#
 url: /cs/net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak shrnout Word soubor pomocí Aspose.Words.AI v C#
 
 Pokud potřebujete **shrnutí Word souboru** rychle a spolehlivě, tento průvodce vám ukáže přesně jak. Pomocí Aspose.Words.AI spolu s OpenAI summarizer engine můžete také **shrnovat velké dokumenty AI** bez psaní vlastního NLP kódu.
@@ -326,8 +322,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Shrnutí Word dokumentu s Aspose.Words AI – Kompletní průvodce](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [Jak zkontrolovat gramatiku a shrnout Word dokument s Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
 - [Jak shrnout Word dokument s OpenAI v C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

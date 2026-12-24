@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemeriksaan Urutan TextBox di Word
 
 ## Perkenalan
@@ -160,14 +154,3 @@ Ya, Anda dapat mengatur gaya teks dalam setiap kotak teks secara independen, mem
 
 ### Di mana saya dapat menemukan lebih banyak sumber daya tentang bekerja dengan kotak teks di Aspose.Words?
 Untuk informasi lebih lanjut, silakan lihat [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/) Dan [forum dukungan](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

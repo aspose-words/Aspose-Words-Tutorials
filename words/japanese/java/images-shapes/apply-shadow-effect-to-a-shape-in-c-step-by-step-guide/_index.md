@@ -21,10 +21,6 @@ title: C#でシェイプに影効果を適用する – ステップバイステ
 url: /ja/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でシェイプに影効果を適用する – ステップバイステップガイド
 
 **C# でシェイプに影効果を適用したい**場合は、ここが最適です。*シェイプに影を追加*する方法をドキュメントをひたすら探さずに知りたくありませんか？このチュートリアルでは、すぐに実行できるソリューションを提供し、各行がなぜ重要なのかを解説し、透明度や色の調整方法を示します。これにより、影を思い通りに見せることができます。
@@ -239,8 +235,3 @@ class ShadowDemo
 ## 結論
 
 Aspose.Words を使って C# でシェイプに **apply shadow effect** する方法を学びました。また、**add shadow to shape**、**change shadow transparency**、**how to change shadow color** のやり方も習得しました。完全なサンプルは実用的なワークフローを示し、各ステップの背後にある理由を解説しています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

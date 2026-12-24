@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekleme Revizyonlarındaki Metni Yoksay
 
 ## giriiş
@@ -101,14 +95,3 @@ Ziyaret edin [Aspose.Words for .NET belgeleri](https://reference.aspose.com/word
 
 ### Aspose.Words for .NET ile ilgili sorguları tartışmak için bir topluluk forumu var mı?
 Evet, ziyaret edebilirsiniz [Aspose.Words forumu](https://forum.aspose.com/c/words/8) Topluluk desteği ve tartışmaları için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

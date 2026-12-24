@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera dokumentavsnitt och layout
 
 Inom dokumenthantering är Aspose.Words för Python ett kraftfullt verktyg för att enkelt hantera dokumentavsnitt och layout. Den här handledningen guidar dig genom de viktigaste stegen i att använda Aspose.Words Python API för att manipulera dokumentavsnitt, ändra layouter och förbättra ditt dokumentbehandlingsarbetsflöde.
@@ -108,14 +102,3 @@ Du kan använda `Shape` klassen för att lägga till bilder i sidhuvuden eller s
 
 ### Var kan jag ladda ner den senaste versionen av Aspose.Words för Python?
 Du kan ladda ner den senaste versionen av Aspose.Words för Python från [Aspose.Words utgivningssida](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

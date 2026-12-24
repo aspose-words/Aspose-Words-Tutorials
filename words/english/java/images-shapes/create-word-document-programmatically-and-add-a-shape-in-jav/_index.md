@@ -33,10 +33,6 @@ title: Create a Word document programmatically, add and hide a shape in Java usi
 url: /java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Word document programmatically and add a shape in Java
 
 If you need to **create Word document programmatically**, this tutorial shows you exactly how to do it, add a shape, and then hide the object in Word. Whether you are building a report generator or an automated contract system, you’ll get a complete, ready‑to‑run solution in just a few minutes.
@@ -200,17 +196,10 @@ From here you can:
 
 Happy coding, and enjoy automating your Word documents!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create blank word document with Aspose.Words for Java]({{< relref "java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/_index.md" >}})
-- [How to hide shape in a Word document using Java]({{< relref "java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/_index.md" >}})
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect]({{< relref "java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [How to create blank word document with Aspose.Words for Java](../../document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [How to hide shape in a Word document using Java](../how-to-hide-shape-in-a-word-document-using-java/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](../create-word-document-java-add-rectangle-shape-with-shadow-ef/)

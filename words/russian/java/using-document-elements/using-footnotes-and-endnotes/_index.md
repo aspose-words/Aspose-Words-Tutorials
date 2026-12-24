@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование сносок и концевых сносок в Aspose.Words для Java
-
 
 В этом руководстве мы проведем вас через процесс использования сносок и концевых сносок в Aspose.Words для Java. Сноски и концевые сноски являются важными элементами форматирования документов, часто используемыми для цитат, ссылок и дополнительной информации. Aspose.Words для Java предоставляет надежную функциональность для бесперебойной работы со сносками и концевыми сносками.
 
@@ -134,14 +127,3 @@ public void setEndnoteOptions() throws Exception {
 Да, сноски и примечания необходимы для предоставления ссылок и дополнительной информации в документах.
 
 Не стесняйтесь изучать больше возможностей Aspose.Words для Java и расширять свои возможности создания документов. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

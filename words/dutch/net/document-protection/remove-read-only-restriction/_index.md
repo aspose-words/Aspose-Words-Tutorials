@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder de beperking Alleen-lezen
 
 ## Invoering
@@ -122,14 +116,3 @@ Ja, u kunt door meerdere documenten heen lussen en dezelfde methode op elk docum
 ### Wat als het document met een wachtwoord is beveiligd en ik het wachtwoord niet weet?
 
 Helaas moet u het wachtwoord weten om beperkingen op te heffen. Zonder het wachtwoord kunt u de beveiligingsinstellingen niet wijzigen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

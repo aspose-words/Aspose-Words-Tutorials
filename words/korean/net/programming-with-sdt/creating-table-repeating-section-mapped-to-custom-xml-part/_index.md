@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 XML 부분에 매핑된 테이블 반복 섹션 만들기
 
 ## 소개
@@ -128,14 +122,3 @@ SDT는 콘텐츠 컨트롤이라고도 하며, 문서 내에서 구조화된 데
 
 ### 반복 섹션에 행을 더 추가하려면 어떻게 해야 하나요?
 반복 섹션은 매핑된 XML 경로의 각 항목에 대한 행 구조를 자동으로 복제합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

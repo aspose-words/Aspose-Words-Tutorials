@@ -11,12 +11,6 @@ url: /ar/java/document-loading-and-saving/saving-images-from-documents/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الصفحة كـ JPEG واستخراج الصور من المستندات في Aspose.Words for Java
 
 في هذا البرنامج التعليمي ستكتشف كيفية **حفظ الصفحة كـ jpeg** من مستند Word وكيفية **استخراج الصور من ملفات Word** باستخدام Aspose.Words for Java. سنستعرض سيناريوهات واقعية مثل ضبط سطوع الصورة، تعديل دقة الصورة في Java، وإنشاء ملف TIFF متعدد الصفحات. كل خطوة تتضمن مقتطفات شفرة جاهزة للتنفيذ لتتمكن من النسخ واللصق ورؤية النتائج فورًا.
@@ -242,11 +236,3 @@ private static class HandlePageSavingCallback implements IPageSavingCallback {
 **آخر تحديث:** 2025-12-27  
 **تم الاختبار مع:** Aspose.Words for Java 24.12 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la liste des polices disponibles
 
 ## Introduction
@@ -120,14 +114,3 @@ Oui, vous pouvez récupérer les détails de la police à partir de n'importe qu
 
 ### Aspose.Words pour .NET prend-il en charge la substitution de polices ?
 Oui, il prend en charge la substitution de police pour garantir que le texte est rendu correctement même si la police d'origine n'est pas disponible.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

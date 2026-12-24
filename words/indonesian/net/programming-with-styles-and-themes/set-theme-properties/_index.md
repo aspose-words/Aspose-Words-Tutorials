@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Properti Tema di Dokumen Word
 
 ## Perkenalan
@@ -98,14 +92,3 @@ Anda dapat merujuk ke [Dokumentasi Aspose.Words](https://reference.aspose.com/wo
 
 ### Pilihan dukungan apa yang tersedia jika saya mengalami masalah?  
 Aspose menyediakan [forum dukungan](https://forum.aspose.com/c/words/8) di mana Anda bisa mendapatkan bantuan dari komunitas dan tim Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

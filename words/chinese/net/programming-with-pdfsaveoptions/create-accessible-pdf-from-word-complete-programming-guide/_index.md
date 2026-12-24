@@ -57,10 +57,6 @@ title: 从 Word 创建可访问的 PDF – 完整编程指南
 url: /zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建可访问的 PDF – 完整编程指南
 
 是否曾需要直接从 Word 文档**创建可访问的 PDF**文件，却不确定该开启哪些设置？你并不孤单——许多开发者在发现简单的 `doc.Save()` 调用并不会自动嵌入满足 PDF/UA‑2 合规所需的可访问性信息时，都会卡住。
@@ -298,13 +294,7 @@ namespace AccessiblePdfDemo
 
 ![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
 
-
 ## 接下来该学习什么？
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

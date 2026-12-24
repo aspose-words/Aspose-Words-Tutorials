@@ -21,10 +21,6 @@ title: docx を txt に保存 – 数学エクスポート付き完全 C# ガイ
 url: /ja/java/document-conversion-and-export/save-docx-as-txt-complete-c-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Complete C# Guide with Math Export
 
 Word ファイルを **save docx as txt** したいけど、数式をそのまま残す方法が分からない、という経験はありませんか？同じ壁にぶつかる開発者は多いです。プレーンテキストに変換すると数式が削除されたり、特殊文字が乱れたりすることがよくあります。
@@ -201,8 +197,3 @@ Another line of plain text.
 コードを試して、3 つのエクスポートモードを実験し、次は **save word as text** を使ったバルク変換パイプラインや検索インデックスへの投入などに挑戦してみてください。
 
 もし NuGet パッケージの欠如や予期しない Unicode 文字などで詰まったら、下のコメント欄に書き込んでください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

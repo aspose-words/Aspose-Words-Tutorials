@@ -52,10 +52,6 @@ title: Gruppera former i Word och lägg till en rektangel med Aspose.Words
 url: /sv/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppera former i Word och lägg till en rektangel med Aspose.Words
 
 Om du behöver **gruppera former i Word** samtidigt som du programatiskt lägger till en rektangel, ger den här guiden dig en komplett, färdig‑att‑köra lösning. Du kommer att se exakt hur du infogar en gruppform, lägger till en rektangel, anger formens storlek och slutligen sparar dokumentet så att du kan se resultatet omedelbart.
@@ -202,8 +198,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Word-dokument Java – Lägg till rektangel med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

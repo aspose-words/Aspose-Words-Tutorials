@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összes szakasz törlése
 
 ## Bevezetés
@@ -81,14 +75,3 @@ Igen, kaphatsz támogatást az Aspose közösségtől [itt](https://forum.aspose
 
 ### Mi van, ha ideiglenes jogosítványra van szükségem?
 Ideiglenes jogosítványt igényelhetsz [itt](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

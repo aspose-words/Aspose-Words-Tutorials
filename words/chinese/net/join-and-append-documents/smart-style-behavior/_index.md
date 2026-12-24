@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 智能风格行为
 
 ## 介绍
@@ -138,15 +132,3 @@ Aspose.Words for .NET 是一款付费产品，但您可以免费试用 [临时�
 
 ### 如果遇到问题，我可以在哪里获得支持？
 如有任何问题，请访问 [Aspose.Words 支持论坛](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

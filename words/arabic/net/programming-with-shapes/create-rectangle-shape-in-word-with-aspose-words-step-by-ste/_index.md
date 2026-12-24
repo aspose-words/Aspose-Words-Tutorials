@@ -22,10 +22,6 @@ title: إنشاء شكل مستطيل في Word باستخدام Aspose.Words �
 url: /ar/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة
 
 هل احتجت يومًا إلى **إنشاء شكل مستطيل** في ملف Word لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—غالبًا ما يسأل المطورون: “كيف أضيف ظلًا إلى الشكل وأظل أحتفظ بإمكانية تحرير المستند؟” في هذا الدرس سنجيب على ذلك وسنوضح لك أيضًا **كيفية إضافة الظل**، **تحديد حجم الشكل**، و**حفظ مستند Word** في تدفق واحد سلس.
@@ -207,8 +203,3 @@ class Program
 هل أنت مستعد للتحدي التالي؟ جرّب استبدال المستطيل بشكل ذو زوايا مستديرة، جرب ألوان ظلال مختلفة، أو أدخل الشكل داخل خلية جدول. كل تعديل يعزز المفاهيم الأساسية التي غطيناها هنا.
 
 إذا وجدت هذا الدليل مفيدًا، شاركه، اترك تعليقًا بتنوعاتك الخاصة، أو استكشف دروسنا الأخرى حول أتمتة Word، مثل إدراج الصور أو إنشاء الجداول باستخدام Aspose.Words. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

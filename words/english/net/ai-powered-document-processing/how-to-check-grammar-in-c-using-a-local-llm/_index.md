@@ -23,10 +23,6 @@ title: How to Check Grammar in C# Using a Local LLM
 url: /net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Check Grammar in C# Using a Local LLM
 
 Ever wondered **how to check grammar** in a Word document without leaving your C# project? You're not the only one—developers constantly ask, “Can I automate proofreading with the same code that powers chatbots?” The short answer is yes. By loading a DOCX, extracting its text, and feeding it to a locally‑hosted large language model (LLM), you can get instant grammar fixes and write the polished result straight back into the file.
@@ -275,8 +271,3 @@ Absolutely. Just replace the endpoint URL and payload format in `LocalLargeLangu
 ## Pro Tips & Best Practices
 
 - **Cache the client**: Re‑using the same `HttpClient` instance avoids
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

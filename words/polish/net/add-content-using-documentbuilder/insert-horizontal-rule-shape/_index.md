@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw kształt poziomej linii w dokumencie Word przy użyciu Aspose.Words
 W tym tutorialu dowiesz się, jak programowo wstawić kształt poziomej linii do dokumentu Word przy użyciu Aspose.Words for .NET. Korzystając z klas Document i DocumentBuilder tworzymy nowy dokument, dodajemy akapit tekstu, a następnie umieszczamy kształt poziomej linii w wybranym miejscu. Pozioma linia zapewnia wizualny separator, który może być przydatny przy podziałach sekcji lub podkreślaniu.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Zdecydowanie; linia jest zapisywana jako kształt w pliku .docx, więc Word w
 
 **Q: Co się stanie, jeśli folder `dataDir` nie istnieje przed wywołaniem `doc.Save(...)`?**  
 A: `doc.Save` zgłosi `DirectoryNotFoundException`; upewnij się, że docelowy katalog istnieje lub utwórz go programowo przed zapisem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

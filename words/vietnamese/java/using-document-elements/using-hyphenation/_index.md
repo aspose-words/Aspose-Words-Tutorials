@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng dấu gạch nối trong Aspose.Words cho Java
-
 
 Trong thế giới xử lý tài liệu, độ chính xác và tính thẩm mỹ đóng vai trò quan trọng. Khi tạo tài liệu bằng nhiều ngôn ngữ khác nhau, việc ngắt dòng trở thành một khía cạnh quan trọng. Việc ngắt dòng đảm bảo các từ được tách chính xác ở cuối dòng, duy trì khả năng đọc và giao diện của tài liệu. Trong hướng dẫn này, chúng ta sẽ khám phá cách sử dụng ngắt dòng trong Aspose.Words for Java để nâng cao chất lượng tài liệu của bạn.
 
@@ -85,14 +78,3 @@ Bạn có thể ghé thăm [Tài liệu API Aspose.Words](https://reference.aspo
 ### 5. Làm thế nào tôi có thể truy cập vào Aspose.Words cho Java?
 
 Để có quyền truy cập vào Aspose.Words cho Java, [nhấp vào đây](https://purchase.aspose.com/buy). Trải nghiệm sức mạnh của xử lý tài liệu trong ứng dụng Java của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

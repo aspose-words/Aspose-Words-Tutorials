@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szóköz karakter használata szintenként a lista behúzásához
 
 ## Bevezetés
@@ -113,14 +107,3 @@ Igen, a lista formázási és behúzási beállításait bármikor módosíthatj
 
 ### Milyen más dokumentumformátumok támogatják a lista behúzási beállításait?
 A szöveges fájlokon kívül a lista behúzási beállításai más formátumokra, például DOCX, PDF és HTML fájlokra is alkalmazhatók az Aspose.Words használatakor.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

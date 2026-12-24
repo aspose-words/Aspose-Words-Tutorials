@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga enkelt kolumndiagram i ett Word-dokument
 
 ## Introduktion
@@ -103,14 +97,3 @@ Ja, Aspose.Words för .NET låter dig dynamiskt fylla i diagram med data från e
 
 ### Var kan jag hitta fler resurser och support för Aspose.Words för .NET?
 Besök [Aspose.Words för .NET-dokumentation](https://reference.aspose.com/words/net/) för detaljerade API-referenser och exempel. För support kan du också besöka [Aspose.Words Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Jak uložit Word jako PDF pomocí Aspose Words – krok za krokem
 url: /cs/python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Word jako PDF pomocí Aspose Words – krok za krokem průvodce
 
 Pokud potřebujete **uložit Word jako PDF** programově, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose Words pro Python. Ať už vytváříte službu pro dávkové zpracování nebo tlačítko pro export jedním kliknutím, níže uvedené řešení vám umožní převést docx na pdf v několika řádcích kódu.
@@ -211,8 +207,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Uložit Word jako PDF s Aspose.Words – Kompletní průvodce pro C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Uložit Word jako PDF s Aspose Words – Kompletní průvodce pro C#](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

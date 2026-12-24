@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Törés beszúrása Word dokumentumba
 
 ## Bevezetés
@@ -136,14 +130,3 @@ Igen, az Aspose.Words kompatibilis a .NET Core-ral és a .NET keretrendszerrel i
 
 ### Automatizálhatok összetett dokumentumfeladatokat az Aspose.Words segítségével?
 Abszolút! Az Aspose.Words-öt összetett dokumentumautomatizálási feladatok kezelésére tervezték, így hatékony eszköz a fejlesztők számára.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

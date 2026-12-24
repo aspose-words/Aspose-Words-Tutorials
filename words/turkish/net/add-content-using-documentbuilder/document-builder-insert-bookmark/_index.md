@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Oluşturucu Word Belgesine Yer İşareti Ekle
 
 ## giriiş
@@ -121,14 +115,3 @@ Kesinlikle! Bir yer imine metin, tablo, resim veya başka herhangi bir öğe ekl
 
 ### Aspose.Words for .NET'i kullanmak ücretsiz mi?
 Aspose.Words for .NET ticari bir üründür, ancak ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

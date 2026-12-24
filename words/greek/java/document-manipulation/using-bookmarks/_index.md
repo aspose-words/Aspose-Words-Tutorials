@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση σελιδοδεικτών στο Aspose.Words για Java
-
 
 ## Εισαγωγή στη χρήση σελιδοδεικτών στο Aspose.Words για Java
 
@@ -122,14 +115,3 @@ doc.save("Your Directory Path" + "WorkingWithBookmarks.UntangleRowBookmarks.docx
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Words για Java;
 
 Για λεπτομερή τεκμηρίωση και λήψεις, επισκεφθείτε την ιστοσελίδα [Aspose.Words για τεκμηρίωση Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

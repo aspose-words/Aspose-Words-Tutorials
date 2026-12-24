@@ -35,10 +35,6 @@ title: Comment résumer un document Word avec OpenAI en C#
 url: /fr/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment résumer un document Word avec OpenAI en C#
 
 Si vous devez **résumer un document Word** rapidement et avec précision, ce guide vous montre comment le faire avec OpenAI en C#. Nous parcourrons le chargement d'un gros document, **générer un résumé OpenAI** à l'aide d'un résumeur intégré, et **écrire le fichier de résumé** sur le disque afin que le processus puisse être entièrement automatisé.
@@ -236,15 +232,8 @@ class Program
 
 Lorsque vous exécutez le programme (par ex., `dotnet run`), vous devriez voir quelque chose de similaire à :
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
 - [Résumer un document Word en C# – guide étape par étape utilisant l'IA](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

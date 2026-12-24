@@ -59,10 +59,6 @@ title: Leeres Word‑Dokument erstellen und ein Nur‑Text‑Steuerelement einf�
 url: /de/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leeres Word‑Dokument erstellen und ein Nur‑Text‑Steuerelement einfügen
 
 Wenn Sie programmgesteuert **ein leeres Word‑Dokument erstellen** möchten, zeigt Ihnen diese Anleitung, wie Sie das mit C# erledigen. Sie lernen, **ein Nur‑Text‑Steuerelement einzufügen**, **Platzhaltertext zu setzen**, **einen Platzhalternamen hinzuzufügen** und schließlich **das Dokument als docx zu speichern**. Die Schritte sind vollständig eigenständig, sodass Sie den Code in jedes .NET‑Projekt kopieren und sofort ausführen können.
@@ -239,8 +235,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

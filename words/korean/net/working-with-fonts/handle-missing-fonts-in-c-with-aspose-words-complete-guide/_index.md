@@ -23,10 +23,6 @@ title: C#에서 Aspose.Words로 누락된 글꼴 처리 – 완전 가이드
 url: /ko/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.Words로 누락된 글꼴 처리하기 – 완전 가이드
 
 Word 문서를 C#에서 로드할 때 **누락된 글꼴을 처리**해야 했던 적이 있나요? 출력 결과가 이상하게 보이는 이유가 궁금했나요? 당신만 그런 것이 아닙니다. 소스 파일이 머신에 설치되지 않은 글꼴을 참조하면 Aspose.Words는 조용히 다른 글꼴로 대체하고, 이 때문에 레이아웃이나 브랜드 이미지가 깨질 수 있습니다.  
@@ -223,8 +219,3 @@ static void Main()
 앞으로는 **누락된 글꼴 포함**(`FontSettings.SubstitutionSettings`)이나 **기업 글꼴 서버에서 자동 다운로드**와 같은 확장 기능을 탐색해 볼 수 있습니다—방금 만든 패턴의 자연스러운 확장입니다.
 
 **Aspose.Words 글꼴 경고**, **C# LoadOptions**, 혹은 **누락된 글꼴이 있는 문서 로드**에 대해 더 궁금한 점이 있으면 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

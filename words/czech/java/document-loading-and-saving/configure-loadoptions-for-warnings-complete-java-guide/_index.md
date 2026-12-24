@@ -30,10 +30,6 @@ title: Konfigurace LoadOptions pro varování – kompletní průvodce Java
 url: /cs/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace LoadOptions pro varování – Kompletní průvodce pro Javu
 
 Už jste někdy potřebovali **konfigurovat LoadOptions pro varování** při otevírání dokumentu Word pomocí Aspose.Words for Java? Nejste sami. Mnoho vývojářů narazí na problém, když chybějící font tiše nahradí jiný, což způsobí, že finální PDF vypadá mimo značku. Dobrá zpráva? Připojením **Java warning callback** do vašich `LoadOptions` můžete zachytit každé upozornění na substituci fontu v okamžiku, kdy nastane.
@@ -258,8 +254,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Zachycení varování o substituci fontů v Javě s Aspose.Words – Kompletní průvodce](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Jak nastavit LoadOptions v Aspose.Words pro Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Jak načíst RTF dokumenty s konfigurací RTF Load Options v Aspose.Words pro Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

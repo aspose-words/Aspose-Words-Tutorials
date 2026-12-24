@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generieren eines Inhaltsverzeichnisses in Aspose.Words für Java
-
 
 ## Einführung in die Generierung eines Inhaltsverzeichnisses in Aspose.Words für Java
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 Jetzt haben Sie in Ihrem Dokument ein benutzerdefiniertes Inhaltsverzeichnis mit angepassten Tabstopps zur Seitenzahlausrichtung.
 
-
 ## Abschluss
 
 In diesem Tutorial haben wir gezeigt, wie man mit Aspose.Words für Java, einer leistungsstarken Bibliothek für die Arbeit mit Word-Dokumenten, ein Inhaltsverzeichnis (TOC) erstellt. Ein gut strukturiertes Inhaltsverzeichnis ist für die Organisation und Navigation umfangreicher Dokumente unerlässlich. Aspose.Words bietet die Tools zum mühelosen Erstellen und Anpassen von Inhaltsverzeichnissen.
@@ -108,14 +100,3 @@ Um mehr Ebenen in Ihr Inhaltsverzeichnis aufzunehmen, können Sie das Inhaltsver
 ### Kann ich die Tabstopppositionen für bestimmte Inhaltsverzeichniseinträge ändern?
 
 Ja, wie im obigen Codebeispiel gezeigt, können Sie die Tabstopppositionen für bestimmte Inhaltsverzeichniseinträge ändern, indem Sie die Absätze durchlaufen und die Tabstopps entsprechend ändern.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

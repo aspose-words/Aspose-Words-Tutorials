@@ -34,10 +34,6 @@ title: Πώς να προσθέσετε σκιά σε σχήμα σε έγγρα
 url: /el/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε σκιά σε σχήμα σε έγγραφο Word χρησιμοποιώντας Python
 
 Εάν χρειάζεται να **προσθέσετε σκιά σε σχήμα** σε έγγραφο Word, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, εκτελέσιμη λύση. Θα δείτε πώς να δημιουργήσετε ένα αρχείο Word, να εισάγετε ένα σχήμα ορθογωνίου και να εφαρμόσετε σκιά με διαφάνεια 30 % — όλα με τη βιβλιοθήκη Aspose.Words for Python.
@@ -197,8 +193,3 @@ if __name__ == "__main__":
 - [How to create rectangle shape in a Word document using Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

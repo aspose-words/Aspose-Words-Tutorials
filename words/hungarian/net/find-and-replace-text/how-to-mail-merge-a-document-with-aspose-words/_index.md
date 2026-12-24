@@ -54,10 +54,6 @@ title: Hogyan végezzünk levélösszevonást egy dokumentumban az Aspose.Words 
 url: /hu/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk levélösszevonást egy dokumentumban az Aspose.Words segítségével
 
 Ha **levélösszevonásra** van szükséged adatok Word sablonba való beillesztéséhez, ez az útmutató egy teljes, vég‑től‑végig megoldást mutat be. Megtanulod, hogyan hozz létre összeolvasztott dokumentumfájlokat, cseréld ki a tömeges helyőrzőket, és oszd fel egy nagy DOCX-et fejezetek szerint – mindezt az Aspose.Words LowCode API-val.
@@ -260,8 +256,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to replace placeholders in docx files with Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [How to Merge Multiple DOCX Files Using Aspose.Words for Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

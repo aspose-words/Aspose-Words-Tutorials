@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar documento con el constructor
 
 ## Introducción
@@ -130,14 +124,3 @@ Sí, Aspose.Words para .NET requiere una licencia para su funcionalidad completa
 
 ### ¿Dónde puedo encontrar más recursos y apoyo?  
 Para más información, puede consultar la [documentación](https://reference.aspose.com/words/net/), o visite el [foro de soporte](https://forum.aspose.com/c/words/8) para obtener ayuda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

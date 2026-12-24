@@ -22,10 +22,6 @@ title: 製作可存取 PDF – PDF/UA 合規逐步指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可存取的 PDF – 完整教學
 
 有沒有想過如何直接從 Word 文件 **建立可存取的 PDF**，而不必與第三方工具糾纏？你並不孤單。許多開發者需要產生符合 PDF/UA（通用可存取性）標準的 PDF，尤其是政府合約或包容性網站入口。於本指南中，我們將逐步說明 **產生可存取的 PDF** 的確切步驟，展示 **如何設定合規性**，甚至涵蓋使用 Aspose.Words for .NET **如何建立 PDF/UA**。
@@ -173,8 +169,3 @@ namespace AccessiblePdfDemo
 接下來可以嘗試加入自訂中繼資料、嵌入相容 PDF/UA 的字型，或批次處理整個資料夾的文件。原則相同，使用者會感謝你提供真正包容的內容。
 
 如果遇到任何問題，歡迎留言，或分享你在專案中如何擴充此工作流程。祝開發順利，並持續讓 PDF 保持可存取！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra chuỗi TextBox trong Word
 
 ## Giới thiệu
@@ -160,14 +154,3 @@ Có, bạn có thể định dạng văn bản trong mỗi hộp văn bản mộ
 
 ### Tôi có thể tìm thêm tài nguyên về cách sử dụng hộp văn bản trong Aspose.Words ở đâu?
 Để biết thêm thông tin, hãy xem [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) Và [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

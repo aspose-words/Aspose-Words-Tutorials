@@ -64,10 +64,6 @@ title: Uložte DOCX jako Markdown – Kompletní Java průvodce
 url: /cs/java/document-conversion-and-export/save-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení DOCX jako Markdown – Kompletní Java průvodce
 
 Už jste se někdy zamýšleli, jak **uložit docx jako markdown** bez ztráty struktury vašich tabulek? Nejste jediní, kdo se nad tím trápí. Ať už vytváříte generátor statických stránek, dokumentační pipeline, nebo jen potřebujete rychlý způsob, jak převést Word report do souboru Markdown, správný přístup vám může ušetřit hodiny ručního ladění.
@@ -233,8 +229,3 @@ Vyzkoušejte to, upravte možnosti a nechte své Markdown soubory zachovat plnou
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [uložit docx jako markdown – Kompletní C# průvodce s extrakcí obrázků](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

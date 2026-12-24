@@ -22,10 +22,6 @@ title: 將 docx 另存為 markdown – 完整 C# 指南
 url: /zh-hant/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 儲存為 markdown – 完整 C# 指南
 
 有沒有曾經需要 **save docx as markdown**，卻不確定哪個函式庫能在不遺失精美公式的情況下完成任務？你並不孤單。許多開發者在將文件從 Word 移轉至靜態網站產生器時，都會遇到公式消失或變成亂碼的問題。
@@ -234,8 +230,3 @@ A: 使用 `LoadOptions` 並提供密碼，例如 `new LoadOptions { Password = "
 ---
 
 ![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: กำหนดนามสกุลไฟล์ขณะแปลง DOC
 url: /th/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดส่วนขยายไฟล์ขณะแปลง DOCX เป็น Markdown – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **การกำหนดส่วนขยายไฟล์** สำหรับแต่ละทรัพยากรที่ออกมาจาก DOCX เมื่อคุณแปลงเป็น Markdown ทำอย่างไร? คุณไม่ได้เป็นคนเดียวที่สงสัย ในหลายโครงการจริง ๆ เราต้อง **convert docx to markdown**, ดึงรูปภาพทุกภาพออกมา และเก็บแผนภูมิเป็นไฟล์ SVG ที่คมชัด—ทั้งหมดนี้โดยไม่ให้ไฟล์สุดท้ายกลายเป็น “resource_3.bin” ที่ลึกลับ  
@@ -244,8 +240,3 @@ namespace DocxToMarkdownDemo
 มีคำถามเกี่ยวกับกรณีขอบหรืออยากแชร์เทคนิคของคุณ? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!  
 
 ![แผนภาพการกำหนดส่วนขยายไฟล์](determine_file_extension.png){: .align-center alt="ตัวอย่างการกำหนดส่วนขยายไฟล์"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

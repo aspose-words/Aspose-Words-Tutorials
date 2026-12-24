@@ -31,10 +31,6 @@ title: Uložit docx jako PDF pomocí Pythonu – převést docx na PDF a exporto
 url: /cs/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit docx jako pdf – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamýšleli **jak uložit docx jako pdf** bez ztráty těch nešikovných plovoucích tvarů? Možná jste zkusili rychlé kopírování‑vkládání a skončili s poškozeným PDF, nebo vám kontrola přístupnosti začala křičet. Nejste v tom sami.  
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit dokument jako pdf pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Vytvořit přístupné PDF z DOCX – Kompletní průvodce](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

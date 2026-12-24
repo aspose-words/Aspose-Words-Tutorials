@@ -22,10 +22,6 @@ title: Hoe docx te herstellen – Herstelmodus inschakelen & waarschuwingen leze
 url: /nl/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe docx te herstellen – Complete Java-gids
 
 Hoe docx‑bestanden herstellen is een veelvoorkomend obstakel wanneer je kantoor‑workflows automatiseert. In deze gids lopen we precies **uit hoe je herstelmodus inschakelt**, elke waarschuwing die de API geeft vastlegt, en uiteindelijk een beschadigd docx‑bestand weer tot leven brengt.
@@ -200,8 +196,3 @@ Volgende stappen die je kunt verkennen:
 Probeer het met een opzettelijk beschadigd `.docx`‑bestand en zie hoe de waarschuwingen verschijnen. Hoe meer je experimenteert, hoe beter je de grenzen van automatische herstel begrijpt en wanneer je moet terugvallen op handmatige oplossingen.
 
 Happy coding, en moge je documenten intact blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

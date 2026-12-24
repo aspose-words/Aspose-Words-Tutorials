@@ -41,10 +41,6 @@ title: PDF/UA uyumlu belge oluşturma – Tam Java Rehberi
 url: /tr/java/document-conversion-and-export/create-pdf-ua-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf/ua uyumlu belge oluşturma – Tam Java Rehberi
 
 Sonsuz API belgelerini karıştırmadan **pdf/ua uyumlu belge oluşturma** yolunu hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, sadece doğru görünmekle kalmayıp aynı zamanda katı PDF/UA‑1 erişilebilirlik standartlarını da karşılayan bir PDF'e ihtiyaç duyduklarında bir duvara çarpar.  
@@ -219,8 +215,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Words for Java ile PDF Belgeleri Oluşturma | Document Processing API](/words/english/java/)
 - [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java kullanarak Word'ü PDF'e dönüştürme](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hogyan mentse el a PDF-et a Wordből C#-ban – Teljes útmutató
 url: /hu/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthet PDF-et Wordből C#-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan menthet PDF-et** közvetlenül egy Word dokumentumból anélkül, hogy megnyitnád a Microsoft Word‑et? Nem vagy egyedül – a fejlesztők gyakran kérdezik ezt, amikor jelentéskészítést, számlakészítést vagy bármilyen kötegelt feldolgozási feladatot kell automatizálniuk. Ebben az útmutatóban egy gyakorlati megoldáson vezetünk végig, amely nem csak **hogyan menthet PDF-et** mutatja be, hanem lefedi a **convert word to pdf**, **save docx as pdf**, **create accessible pdf**, és **add tags to pdf** témákat az Aspose.Words könyvtár segítségével.
@@ -188,8 +184,3 @@ Most már egy szilárd, vég‑től‑végig terjedő megoldásod van a **how to
 Készen állsz a következő lépésre? Próbáld meg beépíteni ezt a kódrészletet egy ASP.NET Core API-ba, hogy a felhasználók feltölthessék a DOCX fájlokat, és helyben kapjanak címkézett PDF-eket. Vagy fedezd fel az Aspose.Words további funkcióit – például vízjeleket, digitális aláírásokat vagy OCR‑t – hogy tovább gazdagítsd a dokumentumfolyamot.
 
 Boldog kódolást, és legyenek a PDF-jeid mindig gyönyörűek *és* hozzáférhetőek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

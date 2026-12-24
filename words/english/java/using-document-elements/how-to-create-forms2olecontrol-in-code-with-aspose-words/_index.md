@@ -62,10 +62,6 @@ title: How to create forms2olecontrol in code with Aspose.Words
 url: /java/using-document-elements/how-to-create-forms2olecontrol-in-code-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create forms2olecontrol in code with Aspose.Words
 
 If you need to **create forms2olecontrol in code**, this guide shows you exactly how to do it using the Aspose.Words .NET API. Whether you are automating a template that requires an ActiveX command button or you simply want to enrich a Word document programmatically, the steps below cover everything from inserting the control to configuring its appearance.
@@ -278,17 +274,10 @@ Run the program (`dotnet run`) and open `ActiveXButton.docx`. You should see a b
 
 You now know how to **create forms2olecontrol in code** using Aspose.Words, from initializing the `DocumentBuilder` to configuring the **ActiveX command button** with `setOleClassName` and controlling its **Forms2OleControl size**. This approach lets you automate complex Word documents, embed interactive UI elements, and keep all logic inside
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

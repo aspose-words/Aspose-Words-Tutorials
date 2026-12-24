@@ -53,10 +53,6 @@ title: Maak een taartdiagram Word-document met Aspose.Words
 url: /nl/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een taartdiagram Word-document met Aspose.Words
 
 Als je programmatically een **pie chart Word document** moet **maken**, laat deze tutorial je precies zien hoe. We lopen door het invoegen van een diagram, **het aanpassen van taartdiagramkleuren**, en **het wijzigen van de kleur van een taartpunt** met Aspose.Words voor .NET.
@@ -234,8 +230,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Kolomdiagram invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Gebieddiagram invoegen in Word‑document | Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Word‑spreidingsdiagram maken met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

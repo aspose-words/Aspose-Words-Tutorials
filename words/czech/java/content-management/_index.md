@@ -49,10 +49,6 @@ url: /cs/java/content-management/
 weight: 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Words tutoriál: správa obsahu pro Javu
 
 V tomto **Aspose.Words tutoriálu** se naučíte, jak **vytvořit vlastní šablonu Word** v Javě a zvládnout každý aspekt správy obsahu s Aspose.Words pro Java. Ať už potřebujete **upravit dokumenty Word**, vytvořit **vlastní šablony Word**, nebo **automatizovat formátování dokumentů**, tento průvodce vás provede reálnými scénáři krok za krokem. Na konci budete schopni generovat PDF záložky, aktualizovat záložky Word a zefektivnit své pracovní postupy s dokumenty s jistotou.
@@ -178,11 +174,3 @@ A: Dočasná licence stačí pro hodnocení, ale pro produkční nasazení je vy
 - [Aspose Words Java PDF úrovně obrysů záložek](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
 - [Vytvořit prázdný dokument Word v Javě s Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
 - [extrahovat hypertextové odkazy word java – Mistrovství správy hypertextových odkazů s Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

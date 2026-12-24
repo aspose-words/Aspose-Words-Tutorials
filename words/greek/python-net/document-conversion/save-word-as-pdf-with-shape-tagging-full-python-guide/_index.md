@@ -49,10 +49,6 @@ title: Αποθήκευση Word ως PDF με Επισήμανση Σχημάτ
 url: /el/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως PDF με Επισήμανση Σχημάτων – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε Word ως PDF** διατηρώντας τα αιωρούμενα σχήματα προσβάσιμα; Δεν είστε μόνοι. Σε πολλά περιβάλλοντα με αυστηρές απαιτήσεις συμμόρφωσης, ένα απλό PDF δεν αρκεί—οι αναγνώστες οθόνης χρειάζονται σωστές ετικέτες, ειδικά για σχήματα που αιωρούνται πάνω από το κείμενο.  
@@ -236,8 +232,3 @@ python convert_to_accessible_pdf.py
 
 - [Δημιουργία Προσβάσιμου PDF από Word – Μετατροπή σε PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

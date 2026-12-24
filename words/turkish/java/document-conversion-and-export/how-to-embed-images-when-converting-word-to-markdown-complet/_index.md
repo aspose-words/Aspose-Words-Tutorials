@@ -25,10 +25,6 @@ title: Word'ü Markdown'a Dönüştürürken Görselleri Nasıl Gömeli – Tam 
 url: /tr/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den Markdown'e Görüntü Gömme – Tam Kılavuz
 
 Bir Word belgesinden oluşturduğunuz bir Markdown dosyasına **görselleri nasıl gömeceğinizi** hiç merak ettiniz mi? Belki hızlı bir dışa aktarma denediniz, ancak bir sürü asılı görüntü dosyası ve kırık bağlantı ile karşılaştınız. Bu, özellikle tek bir taşınabilir `.md` dosyasına ihtiyacınız olduğunda – bir static‑site jeneratörüne ya da GitHub README'ye bırakmak istediğinizde – yaygın bir sıkıntıdır.
@@ -262,8 +258,3 @@ Kesinlikle. Aynı `ResourceSavingCallback` `HtmlSaveOptions` için de çalışı
 ---
 
 ##
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج حقول النموذج
 
 ## مقدمة
@@ -41,7 +35,6 @@ using Aspose.Words.Tables;
 ## الخطوة 1: إنشاء مستند جديد
 
 أولاً، عليك إنشاء مستند Word جديد. سيُستخدم هذا المستند كلوحة لإضافة حقول النموذج.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ doc.Save("OutputDocument.docx");
 ### كيف يمكنني تجربة Aspose.Words لـ .NET قبل الشراء؟
 
 يمكنك تنزيل نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/) وطلب ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

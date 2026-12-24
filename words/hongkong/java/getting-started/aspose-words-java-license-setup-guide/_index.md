@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java 許可證設定：檔案和流方法
 
 ## 介紹
@@ -167,13 +160,3 @@ try (FileInputStream myStream = new FileInputStream("YOUR_DOCUMENT_DIRECTORY/Asp
 - [社群支援論壇](https://forum.aspose.com/c/words/10)
 
 立即踏上 Aspose.Words Java 之旅，解鎖強大的文件處理功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

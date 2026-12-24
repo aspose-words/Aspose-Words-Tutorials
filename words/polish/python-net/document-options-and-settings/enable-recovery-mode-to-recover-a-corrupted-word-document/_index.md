@@ -49,10 +49,6 @@ title: Włącz tryb odzyskiwania, aby przywrócić uszkodzony dokument Word
 url: /pl/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Włącz tryb odzyskiwania, aby naprawić uszkodzony dokument Word
 
 Jeśli potrzebujesz **włączyć tryb odzyskiwania** podczas ładowania pliku Word, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Words for Python. Włączając tryb odzyskiwania, możesz **odtworzyć uszkodzony dokument Word**, który w przeciwnym razie spowodowałby wyjątek.
@@ -208,7 +204,6 @@ Stąd możesz zgłębiać dalsze tematy, takie jak **wyodrębnianie tekstu z odz
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -216,8 +211,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

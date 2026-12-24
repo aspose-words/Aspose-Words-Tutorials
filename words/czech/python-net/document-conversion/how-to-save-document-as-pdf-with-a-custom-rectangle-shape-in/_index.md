@@ -57,10 +57,6 @@ title: Jak uložit dokument jako PDF s vlastním obdélníkovým tvarem v Python
 url: /cs/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit dokument jako PDF s vlastním obdélníkovým tvarem v Pythonu
 
 Pokud potřebujete **save document as PDF** při přidávání vlastních grafik, tento návod vám ukáže, jak na to. Provedeme vás vytvořením prázdného souboru Word, **drawing a rectangle shape**, nastavením jeho velikosti, aplikací viditelného stínu a nakonec **export Word to PDF** pomocí knihovny Aspose.Words for Python.
@@ -219,8 +215,3 @@ Tyto rozšíření následují stejný vzor: vytvořte tvar, nakonfigurujte jeho
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Uložit dokument jako PDF s Aspose.Words – kompletní C# průvodce](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

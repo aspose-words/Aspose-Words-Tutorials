@@ -49,10 +49,6 @@ title: C#でMarkdownをdocxとして保存する – ステップバイステッ
 url: /ja/net/programming-with-markdownsaveoptions/save-markdown-as-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で markdown を docx として保存 – ステップバイステップ ガイド
 
 Markdown を .NET アプリケーションで **docx として保存** したい場合、このガイドでは必要なコードと設定をすべて示します。GroupDocs.Viewer を使用して **markdown を docx (Word) に変換** する方法、下線書式の取り扱い、そしてさらに処理できるクリーンな DOCX ファイルの生成方法を確認できます。
@@ -221,15 +217,9 @@ namespace MarkdownToDocxDemo
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

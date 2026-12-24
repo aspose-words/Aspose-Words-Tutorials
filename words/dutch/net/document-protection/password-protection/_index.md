@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wachtwoordbeveiliging in Word-document
 
 ## Invoering
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 Ten slotte slaan we ons beveiligde document op in een opgegeven map.
 
-
 Gebruik de `Save` Methode om uw document op te slaan. Geef het pad op waar u het document wilt opslaan, samen met de bestandsnaam.
 
 ```csharp
@@ -119,15 +112,3 @@ Absoluut! U kunt een bestaand document laden met behulp van de `Document` klasse
 ### Waar kan ik meer documentatie over Aspose.Words vinden?
 
 Meer documentatie vindt u op de [Aspose.Words documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

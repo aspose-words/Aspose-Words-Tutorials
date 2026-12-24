@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-tables/nested-table/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nested Table
 
 ## Introduction
@@ -148,14 +141,3 @@ Aspose.Words for .NET is compatible with a wide range of Word document formats, 
 ### How can I get support for Aspose.Words for .NET?
 
 You can get support from the [Aspose.Words Support Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cara Menyimpan Markdown – Panduan Lengkap dengan Ekstraksi Gambar
 url: /id/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan Markdown – Panduan Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara menyimpan markdown** sambil menjaga semua gambar tersemat tetap utuh? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika perpustakaan mereka menaruh gambar ke folder acak atau, lebih buruk lagi, tidak menyertakannya sama sekali. Kabar baik? Dengan beberapa baris C# dan Aspose.Words Anda dapat mengekspor dokumen ke markdown, mengekstrak setiap gambar, dan mengontrol tepat di mana setiap file disimpan.
@@ -243,8 +239,3 @@ Cobalah, sesuaikan logika folder agar cocok dengan proyek Anda, dan biarkan outp
 --- 
 
 ![how to save markdown example](/assets/how-to-save-markdown.png "how to save markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

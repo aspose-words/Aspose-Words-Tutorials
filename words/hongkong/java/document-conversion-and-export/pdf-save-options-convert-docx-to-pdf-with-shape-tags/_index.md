@@ -22,10 +22,6 @@ title: PDF 儲存選項：將 DOCX 轉換為帶有形狀標籤的 PDF
 url: /zh-hant/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – 將 DOCX 轉換為 PDF 並將圖形匯出為 Inline 標籤
 
 你有沒有想過 **pdf save options** 如何幫助你 **convert docx to pdf** 同時保持浮動圖形整齊？你並非唯一遇到此問題的人。許多開發者在 Word 文件中包含圖片、文字方塊或繪圖物件，轉換後會四處跳動，陷入困境。  
@@ -184,8 +180,3 @@ A: 有。於呼叫 `save` 前使用 `pdfSaveOptions.setImageDpi(300)`（或任�
 ---
 
 ![說明 pdf save options 運作方式的圖示](image.png "pdf save options 圖示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

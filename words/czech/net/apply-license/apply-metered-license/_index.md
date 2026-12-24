@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít měřenou licenci
 
 ## Zavedení
@@ -116,13 +110,3 @@ Pokud jsou klíče nesprávné, licence se nepoužije a vaše aplikace vyvolá v
 
 ### Jak ověřím, že je měřená licence správně použita?
 Měřenou licenci můžete ověřit provedením jakékoli operace v dokumentu Word (například vytištěním počtu stránek) a zajištěním jejího spuštění bez chyb licencování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

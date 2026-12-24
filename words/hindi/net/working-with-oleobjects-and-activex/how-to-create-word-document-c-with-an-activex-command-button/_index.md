@@ -37,10 +37,6 @@ title: ActiveX कमांड बटन के साथ C# में Word द�
 url: /hi/net/working-with-oleobjects-and-activex/how-to-create-word-document-c-with-an-activex-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ ActiveX कमांड बटन वाला Word दस्तावेज़ कैसे बनाएं
 
 यदि आपको **create Word document C#** की आवश्यकता है जिसमें एक इंटरैक्टिव बटन हो, तो यह गाइड आपको बिल्कुल वही दिखाता है। पहले दो वाक्यों के अंत तक आप समग्र दृष्टिकोण समझ जाएंगे, और अगले चरण आपको कोड की प्रत्येक पंक्ति के माध्यम से ले जाएंगे जो आपको लिखनी होगी।
@@ -199,8 +195,3 @@ class Program
 
 - [How to add ActiveX button in a Word document with Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

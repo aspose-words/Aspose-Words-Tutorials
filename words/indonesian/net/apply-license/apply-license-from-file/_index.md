@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Lisensi Dari File
 
 ## Perkenalan
@@ -106,14 +100,3 @@ Anda dapat memperoleh lisensi sementara dari [Situs web Aspose](https://purchase
 
 ### Apakah berkas lisensi bersifat khusus untuk suatu mesin?  
 Tidak, berkas lisensi tidak terikat pada komputer tertentu. Anda dapat menggunakannya pada komputer mana pun asalkan masih dalam ketentuan perjanjian lisensi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

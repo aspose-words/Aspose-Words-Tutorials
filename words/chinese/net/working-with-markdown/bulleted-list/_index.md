@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 项目符号列表
 
 ## 介绍
@@ -105,14 +99,3 @@ builder.ListFormat.ListOutdent(); // 返回主列表层级
 
 ### 如何创建多列项目符号列表？
    您可以使用表格格式来创建多列列表，其中每个单元格包含单独的项目符号列表。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

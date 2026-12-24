@@ -13,12 +13,6 @@ url: /tr/java/content-management/aspose-words-java-document-manipulation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java ile Sayfa Arka Plan Rengini Ayarlama
 
 Bu öğreticide Aspose.Words for Java kullanarak **sayfa arka plan rengini nasıl ayarlayacağınızı** keşfedecek ve **Word belgelerinin sayfa rengini değiştirme**, **belge bölümlerini birleştirme**, **belge arka plan görüntüleri oluşturma** ve **bir belgeden bölüm içe aktarma** gibi ilgili görevleri inceleyeceksiniz. Sonunda, Word dosyalarının görünümünü ve yapısını programlı olarak özelleştirmek için sağlam, üretim‑hazır bir iş akışına sahip olacaksınız.
@@ -271,11 +265,3 @@ C: Belgeyi `new Document("file.doc")` ile yükleyin, `setPageColor` çağırın 
 **Son Güncelleme:** 2025-11-26  
 **Test Edilen Sürüm:** Aspose.Words for Java 25.3  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

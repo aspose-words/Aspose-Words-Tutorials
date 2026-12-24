@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onay Kutusunun Mevcut Durumu
 
 ## giriiş
@@ -110,14 +104,3 @@ Kesinlikle. Bir onay kutusunun durumunu şuraya erişerek okuyabilirsiniz: `Chec
 
 ### Aspose.Words for .NET için geçici lisansı nasıl alabilirim?
 Geçici bir lisansı şuradan alabilirsiniz: [Aspose satın alma sayfası](https://purchase.aspose.com/temporary-license/), kütüphanenin tüm işlevlerini değerlendirmenize olanak tanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

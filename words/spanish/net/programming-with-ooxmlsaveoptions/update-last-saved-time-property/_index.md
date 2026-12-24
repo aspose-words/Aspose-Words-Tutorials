@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualizar la última propiedad guardada
 
 ## Introducción
@@ -101,15 +95,3 @@ Aspose.Words para .NET ofrece una prueba gratuita, pero para disfrutar de todas 
 
 ### ¿Dónde puedo encontrar más tutoriales sobre Aspose.Words para .NET?
 Puede encontrar más tutoriales y documentación [aquí](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

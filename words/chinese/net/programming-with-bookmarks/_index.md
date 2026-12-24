@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用书签进行文字处理
-
 
 Aspose.Words for .NET 教程将引导您了解在 Word 文档中使用书签进行文字处理的各种功能和编程技巧。在这些教程中，您将学习如何创建、重命名、删除和浏览书签。您还将学习如何提取和替换书签内容，以及如何添加动态书签并使用它们生成自定义报告。
 
@@ -34,14 +27,3 @@ Aspose.Words for .NET 教程将引导您了解在 Word 文档中使用书签进�
 | [在 Word 文档中显示隐藏书签内容](./show-hide-bookmarked-content/) 通过本详细的分步指南了解如何使用 Aspose.Words for .NET 显示和隐藏 Word 文档中的书签内容。|
 | [在 Word 文档中解开](./untangle/) 掌握如何使用 Aspose.Words for .NET 整理 Word 文档中的书签，并遵循我们详细的分步指南。非常适合 .NET 开发人员。|
 | [在 Word 文档中按书签删除行](./delete-row-by-bookmark/) 了解如何使用 Aspose.Words for .NET 在 Word 文档中通过书签删除行。按照我们的分步指南，实现高效的文档管理。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

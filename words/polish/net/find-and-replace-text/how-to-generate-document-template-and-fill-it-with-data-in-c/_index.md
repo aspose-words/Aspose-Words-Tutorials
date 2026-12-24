@@ -34,10 +34,6 @@ title: Jak wygenerować szablon dokumentu i wypełnić go danymi w C#
 url: /pl/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować szablon dokumentu i wypełniać go danymi w C#
 
 Jeśli potrzebujesz **generować szablony dokumentów**, które można ponownie wykorzystać do faktur, umów lub raportów, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się **wypełniać szablon Worda** (word template) placeholderami, zamieniać je na rzeczywiste wartości i w końcu **wypełniać pliki docx** programowo.
@@ -219,7 +215,6 @@ Eksperymentuj z tymi wariantami, aby zbudować w pełni funkcjonalny silnik gene
 
 ---
 
-
 ## What Should You Learn Next?
 
 Następujące samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
@@ -227,8 +222,3 @@ Następujące samouczki obejmują tematy ściśle powiązane, które rozwijają 
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Generate Word Document](/words/english/java/word-processing/generate-word-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

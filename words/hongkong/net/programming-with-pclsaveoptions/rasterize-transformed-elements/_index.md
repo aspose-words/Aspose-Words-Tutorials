@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 柵格化變換元素
 
 ## 介紹
@@ -105,15 +99,3 @@ Aspose.Words 支援多種格式，包括 PDF、HTML、EPUB 等。檢查 [文件]
 
 ### Aspose.Words for .NET 試用版有限制嗎？  
 試用版有一些限制，例如評估浮水印。為了獲得完整的功能體驗，請考慮購買 [臨時執照](https://purchase。aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

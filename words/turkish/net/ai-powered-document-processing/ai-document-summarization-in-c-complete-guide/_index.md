@@ -57,10 +57,6 @@ title: C#'ta AI belge özetleme – tam kılavuz
 url: /tr/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'de AI belge özetleme – tam kılavuz
 
 Bir Word dosyası için **ai document summarization**'e ihtiyacınız varsa, bu öğretici size C#'de baştan sona nasıl yapılacağını gösterir. **docx dosyasını yüklemeyi**, özetleme seçeneklerini yapılandırmayı ve OpenAI ya da Google'ı **summarize text openai**‑stilinde veya **summarize docx google**‑stilinde çağırmayı öğreneceksiniz.
@@ -254,8 +250,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Word Belgesinde Metin Almak İçin Aralıklar](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Belgeyi TXT Olarak Kaydet – DOCX'i Düz Metne Dönüştürmek İçin Tam C# Kılavuzu](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Word Belgesinde Kodlama ile Yükleme](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

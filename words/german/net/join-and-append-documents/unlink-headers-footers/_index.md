@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verknüpfung von Kopf- und Fußzeilen aufheben
 
 ## Einführung
@@ -109,15 +103,3 @@ Absolut! Aspose.Words für .NET kann mit jeder .NET-Sprache verwendet werden, ei
 
 ### Wo finde ich weitere Dokumentation und Support für Aspose.Words für .NET?  
 Eine umfassende Dokumentation finden Sie auf der [Aspose.Words für .NET-Dokumentationsseite](https://reference.aspose.com/words/net/)und Support ist verfügbar auf der [Aspose-Forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

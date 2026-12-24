@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controle de versão e histórico de documentos
-
 
 ## Introdução
 
@@ -103,14 +96,3 @@ Com certeza, o Aspose.Words para Java pode ser facilmente integrado com outras b
 ### Onde posso encontrar mais recursos e documentação?
 
 Você pode acessar documentação abrangente e recursos adicionais para Aspose.Words para Java em [aqui](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

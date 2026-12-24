@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ील्ड बदलें संस्कृति स्रोत अपडेट करें
 
 ## परिचय
@@ -104,14 +98,3 @@ The `LocaleId` पाठ के लिए संस्कृति सेटि�
 
 ### मैं तिथियों को भिन्न पैटर्न में कैसे प्रारूपित करूं?
 आप दिनांक प्रारूप पैटर्न को बदल सकते हैं `InsertField` विधि को संशोधित करके `\\@` स्विच मूल्य.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

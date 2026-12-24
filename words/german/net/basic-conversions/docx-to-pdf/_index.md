@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Datei in PDF konvertieren
 
 ## Einführung
@@ -112,14 +106,3 @@ Ja, Aspose.Words für .NET ist sowohl mit .NET Framework als auch mit .NET Core 
 
 ### Kann ich eine temporäre Lizenz für Aspose.Words für .NET beantragen?
 Ja, Sie können eine temporäre Lizenz anfordern [Hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

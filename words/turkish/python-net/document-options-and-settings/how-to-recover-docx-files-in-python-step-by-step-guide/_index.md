@@ -57,10 +57,6 @@ title: Python'da docx dosyalarını kurtarma – adım adım rehber
 url: /tr/python/document-options-and-settings/how-to-recover-docx-files-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da docx dosyalarını kurtarma – adım adım rehber
 
 If you need to **how to recover docx** files that were damaged during transfer or editing, this guide shows you exactly how to do it in Python. By enabling recovery mode and configuring the appropriate LoadOptions, you can open a corrupted document without crashing your application.
@@ -254,8 +250,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından il
 - [Bozuk DOCX'i Kurtarma – Word Belgesini Aç ve Yükle](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Bozuk DOCX'i Kurtar ve Word'ü Markdown'a Dönüştür](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Aspose.Words ile hasarlı docx'i kurtar – kurtarma modunu ayarla ve yükleme seçeneklerini belirle](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

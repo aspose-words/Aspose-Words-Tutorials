@@ -57,10 +57,6 @@ title: Java ile Word’de Düğme Boyutunu Ayarlama – Tam Aspose.Words Rehberi
 url: /tr/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Word'de Düğme Boyutunu Ayarlama – Tam Aspose.Words Rehberi
 
 Word dosyası içinde UI'yi açmadan **set button size** nasıl yapılır diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Anlık olarak form doldurulmuş bir belge oluşturmanız gerektiğinde—örneğin “Submit” düğmesi içeren bir işe alım paketi—bunu programlı olarak yapmak saatlerce manuel işi tasarruf ettirir.
@@ -235,8 +231,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Words for Java'da LoadOptions Nasıl Ayarlanır](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Aspose.Words for Java kullanarak Word belgelerinden altbilgileri nasıl kaldırılır](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java: Word Belge İşleme İçin Kapsamlı Rehber](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

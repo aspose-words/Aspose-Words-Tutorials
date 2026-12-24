@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word 文書に配置された HTML を挿入する
 このチュートリアルでは、Aspose.Words for .NET の DocumentBuilder を使用して HTML マークアップを Word 文書に埋め込み、配置を制御する方法を示します。HTML の挿入方法、段落の配置（左、中央、右）の設定方法、そして結果の文書の保存方法がわかります。この例は、Web スタイルの書式設定を保持しながらプログラムで Word ファイルを生成する必要がある開発者に最適です。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: サポートされていないタグは無視され、その内部テキス�
 
 **Q: 文書を保存する前に DocumentBuilder を閉じる必要がありますか？**  
 A: 明示的に閉じる必要はありません。HTML を挿入した後は、目的のファイル名と形式で直接 doc.Save を呼び出せばよく、Builder のリソースは自動的に解放されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

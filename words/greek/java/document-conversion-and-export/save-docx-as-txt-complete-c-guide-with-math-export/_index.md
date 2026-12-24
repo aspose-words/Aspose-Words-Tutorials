@@ -23,10 +23,6 @@ title: Αποθήκευση docx ως txt – Πλήρης οδηγός C# με 
 url: /el/java/document-conversion-and-export/save-docx-as-txt-complete-c-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση docx ως txt – Πλήρης Οδηγός C# με Εξαγωγή Μαθηματικών
 
 Ποτέ δεν χρειάστηκε να **αποθηκεύσετε docx ως txt** αλλά δεν ήξερες πώς να διατηρήσεις τις εξισώσεις; Δεν είσαι μόνος. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν η έξοδος απλού κειμένου αφαιρεί τα μαθηματικά ή αλλοιώνει ειδικούς χαρακτήρες.  
@@ -203,8 +199,3 @@ Another line of plain text.
 Δοκίμασε τον κώδικα, πειραματίσου με τις τρεις λειτουργίες εξαγωγής, και μετά προχώρα σε συναφή καθήκοντα όπως **αποθήκευση word ως κείμενο** για παρτίδες μετατροπής ή τροφοδοσία του αποτελέσματος σε ευρετήριο αναζήτησης.  
 
 Αν αντιμετωπίσεις δυσκολίες—π.χ. λείπει κάποιο πακέτο NuGet ή εμφανίζεται απρόσμενος χαρακτήρας Unicode—άφησε ένα σχόλιο παρακάτω. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

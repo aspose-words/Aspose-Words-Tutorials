@@ -47,10 +47,6 @@ title: كيفية إخفاء الشكل في Word باستخدام C# – دلي
 url: /ar/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إخفاء الشكل في Word – دليل C# كامل
 
 هل تساءلت يومًا **عن كيفية إخفاء الشكل** في ملف Word دون حذفه يدويًا؟ لست وحدك. في العديد من سيناريوهات التقارير الآلية قد ترغب في الاحتفاظ بصورة عنصر نائب لأغراض التخطيط ولكن منع ظهورها في ملف PDF أو DOCX النهائي الذي ترسله إلى العملاء.  
@@ -222,8 +218,3 @@ shape.Hidden = userWantsShape ? false : true;
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

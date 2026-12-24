@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление содержимым текстового поля
 
 ## Введение
@@ -129,15 +123,3 @@ doc.Save(dataDir + "WorkingWithSdt.RichTextBoxContentControl.docx");
 
 ### Могу ли я использовать Aspose.Words для изменения существующих документов?
 Да, Aspose.Words позволяет открывать, изменять и сохранять существующие документы Word, включая добавление или обновление SDT.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

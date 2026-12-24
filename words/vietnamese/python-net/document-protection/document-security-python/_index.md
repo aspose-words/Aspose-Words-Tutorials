@@ -7,12 +7,7 @@ weight: 10
 url: /vi/python-net/document-protection/document-security-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo mật tài liệu bằng Python - Hướng dẫn từng bước
-
 
 ## Giới thiệu
 
@@ -208,9 +203,3 @@ Có, Aspose.Words for Python cho phép bạn bảo vệ các phần cụ thể c
 ### Có biện pháp tốt nhất nào để triển khai bảo mật tài liệu với Aspose.Words cho Python không?
 
 Có, khi triển khai bảo mật tài liệu bằng Aspose.Words cho Python, hãy cân nhắc sử dụng mật khẩu mạnh, chọn thuật toán mã hóa phù hợp, giới hạn quyền truy cập cho người dùng được ủy quyền và thường xuyên cập nhật thư viện Aspose.Words để có bản vá bảo mật mới nhất.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

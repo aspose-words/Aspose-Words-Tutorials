@@ -38,10 +38,6 @@ title: Hoe maak je een leeg Word‑document met een platte‑tekst inhoudsbestur
 url: /nl/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een leeg Word-document met een platte-tekst content control maken in C#
 
 Als je programmatically **een leeg Word-document** moet maken, laat deze gids je precies zien hoe. Met Aspose.Words voor .NET kun je beginnen met een leeg bestand, een platte‑tekst StructuredDocumentTag (SDT) invoegen, er een titel aan geven en een handige placeholder toevoegen — alles in een paar regels C#.
@@ -192,8 +188,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Nieuw Word-document maken en content control invoegen in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Word-document programmatically maken – content control en placeholder toevoegen](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Hoe content control toevoegen en Word-document maken met Aspose – Volledig](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

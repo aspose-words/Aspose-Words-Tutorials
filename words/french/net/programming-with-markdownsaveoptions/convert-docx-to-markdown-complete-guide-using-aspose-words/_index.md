@@ -24,10 +24,6 @@ title: Convertir DOCX en Markdown – Guide complet avec Aspose.Words
 url: /fr/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir DOCX en Markdown – Guide complet avec Aspose.Words
 
 Vous avez déjà eu besoin de **convertir DOCX en markdown** mais vous n'étiez pas sûr de quelle bibliothèque vous fournirait des équations prêtes pour LaTeX dès le départ ? Vous n'êtes pas seul. Dans de nombreux pipelines de documentation, les fichiers Word sont la source de vérité, mais le résultat final vit sur GitHub au format markdown.  
@@ -223,8 +219,3 @@ Vous disposez maintenant d'une recette solide, de bout en bout, pour **convertir
 Et après ? Essayez d'automatiser cela dans une GitHub Action pour garder votre documentation synchronisée, expérimentez avec différents `MarkdownSaveOptions` (comme `ExportHeadersAsHtml`), ou explorez l'exportation PDF d'Aspose.Words pour créer un pipeline multi‑format. Le ciel est la limite, et vous venez d'acquérir un nouvel outil dans votre boîte à outils de développeur.
 
 Bon codage ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ title: Jak grupować kształty w Wordzie za pomocą C# i DocumentBuilder
 url: /pl/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak grupować kształty w Wordzie przy użyciu C# i DocumentBuilder
 
 Jeśli potrzebujesz **grupować kształty w Wordzie** z aplikacji C#, ten tutorial pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak *wstawić kształt prostokąta*, połączyć kilka rysunków w jedną grupę oraz w końcu **utworzyć pusty plik Word**, który zawiera pogrupowane obiekty.
@@ -290,8 +286,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Wstaw kształty w dokumentach Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

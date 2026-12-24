@@ -22,10 +22,6 @@ title: docx を txt に保存 – C# で Word の数式を LaTeX にエクスポ
 url: /ja/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt として保存 – C# で Word の数式を LaTeX にエクスポート
 
 Ever needed to **save docx as txt** but also keep those fancy Office Math equations intact? You're not the only one. In many projects—academic papers, automated report pipelines, or quick‑look previews—you’ll want a plain‑text version of a Word file while preserving the math in a format that LaTeX understands.
@@ -194,8 +190,3 @@ Each of these scenarios re‑uses the same core idea: configure the appropriate 
 We’ve shown how to **save docx as txt** while **convert word to latex** for every Office Math object, effectively answering **how to export math** and **export equations to latex** in C#. The complete, runnable example lives in the code snippets above, and with the optional verification step you can be confident the conversion succeeded. Feel free to tweak the options for your specific workflow, and happy coding!
 
 ここでは、すべての Office Math オブジェクトに対して **docx を txt として保存** しつつ **Word を LaTeX に変換** する方法を示しました。これにより、C# で **数式をエクスポートする方法** と **数式を LaTeX にエクスポートする方法** の疑問に答えられます。完全な実行可能サンプルは上記のコードスニペットにあり、オプションの検証ステップを入れることで変換が成功したことを確信できます。ワークフローに合わせてオプションを調整し、コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

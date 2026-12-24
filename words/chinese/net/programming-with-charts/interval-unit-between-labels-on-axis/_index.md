@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图表轴上标签之间的间隔单位
 
 ## 介绍
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 恭喜！您已经学会了如何使用 Aspose.Words for .NET 集成和操作图表。这个强大的库能够帮助开发人员轻松创建动态且视觉上引人入胜的文档。
 
-
 ## 常见问题解答
 
 ### 什么是 Aspose.Words for .NET？
@@ -101,15 +94,3 @@ Aspose.Words for .NET 是一个文档处理库，允许开发人员在 .NET 应�
 
 ### 我可以在哪里购买 Aspose.Words for .NET 的许可证？
 您可以购买许可证 [这里](https://purchase。aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Python에서 LaTeX용 MarkdownSaveOptions 구성 – Aspose.Words 가이�
 url: /ko/python/document-options-and-settings/configure-markdownsaveoptions-for-latex-in-python-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 LaTeX용 MarkdownSaveOptions 구성 – Aspose.Words 가이드
 
 Word 문서를 변환할 때 **LaTeX용 MarkdownSaveOptions를 구성**해야 한다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. Word 수식을 LaTeX로 내보내고, 내용을 Markdown과 일반 텍스트 파일 모두로 저장하며, 가장 일반적인 엣지 케이스들을 처리하는 방법을 배울 수 있습니다.
@@ -215,8 +211,3 @@ print("Conversion completed: Markdown and TXT files contain LaTeX equations.")
 이제 Aspose.Words for Python을 사용해 **LaTeX용 MarkdownSaveOptions를 구성**하고 **Word 수식을 LaTeX로 내보내는** 방법을 알게 되었습니다. 튜토리얼에서는 문서 로드, Markdown 및 일반 텍스트 출력 모두에 대한 LaTeX 내보내기 모드 설정, 그리고 일반적인 함정 처리 방법을 다루었습니다. 이러한 패턴을 적용해 문서 파이프라인을 자동화하고, LaTeX 준비된 콘텐츠를 생성하거나, Markdown이나 TXT 파일을 소비하는 어떤 시스템과도 통합해 보세요.
 
 행복한 코딩 되시길 바라며, 이미지 처리나 커스텀 헤딩 스타일 등 추가 저장 옵션을 실험해 프로젝트 요구에 정확히 맞는 출력을 만들어 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

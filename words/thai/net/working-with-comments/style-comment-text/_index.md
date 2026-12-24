@@ -69,23 +69,11 @@ og_description: ดูวิธีเพิ่มคอมเมนต์อย�
 og_image_alt: ภาพหน้าจอแสดงเอกสาร Word ที่มีข้อความคอมเมนต์ที่จัดรูปแบบโดยใช้ Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้สไตล์กำหนดเองกับข้อความคอมเมนต์ในเอกสาร Word ด้วย Aspose.Words
 บทเรียนนี้แสดงวิธีใช้ Aspose.Words for .NET เพื่อเพิ่มคอมเมนต์ในไฟล์ Word อย่างอัตโนมัติและจากนั้นใช้สไตล์ย่อหน้าที่กำหนดเองกับย่อหน้าคอมเมนต์ทุกอัน การจัดรูปแบบข้อความคอมเมนต์ช่วยให้คุณมั่นใจว่าข้อคิดเห็นทั้งหมดสอดคล้องกับแบรนด์ขององค์กรโดยไม่ต้องทำการจัดรูปแบบด้วยตนเอง ตัวอย่างนี้ครอบคลุมการสร้างคอมเมนต์ การกำหนดสไตล์ และการกำหนดสไตล์นั้นให้กับบล็อกคอมเมนต์แต่ละอัน
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: มันจะคืนค่าโหนด `Comment` ทุกอันใ
 
 **Q: หากฉันรันโค้ดหลายครั้งบนเอกสารเดียวกัน จะมีสไตล์ "BrandComment" ซ้ำกันถูกสร้างขึ้นหรือไม่?**  
 A: ไม่, `document.Styles.Add` จะสร้างสไตล์เฉพาะเมื่อไม่มีสไตล์ที่มีชื่อนั้นอยู่แล้ว; การรันครั้งต่อไปจะใช้สไตล์ "BrandComment" ที่มีอยู่แล้ว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

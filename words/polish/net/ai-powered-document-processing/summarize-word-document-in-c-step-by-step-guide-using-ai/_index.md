@@ -57,10 +57,6 @@ title: Podsumuj dokument Word w C# – przewodnik krok po kroku z użyciem AI
 url: /pl/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podsumowanie dokumentu Word w C# – przewodnik krok po kroku z użyciem AI
 
 Jeśli potrzebujesz programowo **podsumować dokument Word**, ten tutorial pokaże Ci dokładnie, jak to zrobić. Nauczysz się **wczytywać plik docx**, wywoływać **funkcję AI podsumowanie** i tworzyć **szybkie podsumowanie dokumentu Word**, które możesz wyświetlić lub zapisać.
@@ -289,8 +285,3 @@ Ponieważ następujące tutoriale obejmują ściśle powiązane tematy, które r
 - [Ładowanie z kodowaniem w dokumencie Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Ładowanie zaszyfrowanego dokumentu Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Użycie folderu tymczasowego w dokumencie Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

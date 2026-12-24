@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarten in PDF-Dokumente einbetten
 
 ## Einführung
@@ -102,14 +96,3 @@ Aspose.Words für .NET bietet eine kostenlose Testversion, für den vollen Funkt
 
 ### Kann ich mit Aspose.Words für .NET Schriftarten in andere Dokumentformate einbetten?
 Ja, Aspose.Words für .NET unterstützt verschiedene Dokumentformate und Sie können in viele davon Schriftarten einbetten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

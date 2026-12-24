@@ -24,10 +24,6 @@ title: Αποθήκευση Word ως PDF με το Aspose.Words – Οδηγό�
 url: /el/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης Java Tutorial
 
 Έχετε ποτέ χρειαστεί να **save word as pdf** αλλά δεν ήσασταν σίγουροι ποια κλήση API θα διατηρήσει το σχεδιασμό σας ανέπαφο; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το DOCX τους περιέχει αιωρούμενες εικόνες ή πλαίσια κειμένου, και η προεπιλεγμένη μετατροπή είτε αφαιρεί αυτά τα σχήματα είτε τα τοποθετεί λανθασμένα.  
@@ -200,8 +196,3 @@ public static void verifyPdf(String pdfPath) {
 Μη διστάσετε να πειραματιστείτε: αντικαταστήστε το `BLOCK` με `INLINE`, ενεργοποιήστε τη συμμόρφωση PDF/A, ή επεξεργαστείτε σε batch έναν φάκελο αρχείων Word. Το ίδιο μοτίβο κλιμακώνεται άψογα.
 
 Έχετε ερωτήσεις για άλλα χαρακτηριστικά του Aspose.Words—όπως η διατήρηση υπερσυνδέσμων ή η ενσωμάτωση γραμματοσειρών; Αφήστε ένα σχόλιο και θα εμβαθύνουμε μαζί. Καλός κώδικας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

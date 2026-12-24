@@ -25,10 +25,6 @@ title: वर्ड को टेक्स्ट के रूप में स�
 url: /hi/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को टेक्स्ट के रूप में सहेजें – Aspose.Words के साथ समीकरणों को LaTeX में निर्यात करें
 
 क्या आपको **Word को टेक्स्ट के रूप में सहेजने** की ज़रूरत है जबकि वे परेशान करने वाले गणितीय फ़ॉर्मूले बरकरार रहें? आप अकेले नहीं हैं। कई वैज्ञानिक कार्यप्रवाहों में अंतिम डिलीवरी एक साधारण‑टेक्स्ट फ़ाइल होती है जिसमें अभी भी LaTeX‑तैयार समीकरण होते हैं। सौभाग्य से, Aspose.Words for Java इसे बहुत आसान बना देता है—सिर्फ सही विकल्प सेट करें और लाइब्रेरी को बाकी काम करने दें।
@@ -151,8 +147,3 @@ Document largeDoc = new Document("big.docx", loadOpts);
 अगले चरण में, आप अन्य फ़ॉर्मैट्स जैसे HTML या Markdown के लिए **export word equations latex** का अन्वेषण कर सकते हैं, या कस्टम समीकरण प्रोसेसिंग के लिए `OMathXml` मोड के साथ प्रयोग कर सकते हैं। किसी भी तरह, अब आपके पास समृद्ध Word दस्तावेज़ों को हल्के, LaTeX‑तैयार टेक्स्ट फ़ाइलों में बदलने के लिए एक भरोसेमंद आधार है।
 
 क्या आपके पास प्रश्न हैं या कोई अजीब समीकरण है जो रेंडर नहीं हो रहा? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

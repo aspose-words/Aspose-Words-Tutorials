@@ -10,12 +10,6 @@ url: /tr/java/document-loading-and-saving/advance-html-documents-saving-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java ile HTML Dışa Aktarma: Gelişmiş Seçenekler
 
 Bu öğreticide Aspose.Words for Java kullanarak Word belgelerinden **HTML dışa aktarmayı** keşfedeceksiniz. Web yayıncılığı için **Word'ü HTML olarak kaydetmeniz** ya da **Word'ü HTML'ye dönüştürmeniz** gerektiğinde, gelişmiş kaydetme seçenekleri çıktıyı ince ayarlarla kontrol etmenizi sağlar. Her seçeneği adım adım inceleyecek, ne zaman kullanılacağını açıklayacak ve bu ayarların fark yarattığı gerçek dünya senaryolarını göstereceğiz.
@@ -247,11 +241,3 @@ C: Tüm kaynakları doğrudan e‑posta gövdesine gömmek için `SaveFormat.MHT
 **Last Updated:** 2025-12-19  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

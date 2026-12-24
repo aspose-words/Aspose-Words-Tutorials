@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word oldalbeállításainak módosítása az összes szakaszban
 
 ## Bevezetés
@@ -120,14 +114,3 @@ A támogatás elérhető a [Aspose támogatói fórum](https://forum.aspose.com/
 ### 5. Kezelhetek más dokumentumformátumokat az Aspose.Words for .NET segítségével?
 
 Igen, az Aspose.Words több dokumentumformátumot is támogat, beleértve a DOCX, DOC, RTF, HTML és PDF fájlokat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

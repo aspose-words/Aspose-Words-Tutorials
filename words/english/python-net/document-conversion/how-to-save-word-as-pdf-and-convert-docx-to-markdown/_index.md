@@ -36,10 +36,6 @@ title: How to save Word as PDF and convert DOCX to Markdown
 url: /python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save Word as PDF and convert DOCX to Markdown
 
 If you need to **save Word as PDF** while also converting the same DOCX file to Markdown, this tutorial shows you a single, repeatable workflow. You’ll see how Aspose.Words for Python can handle corrupted source files, export equations as LaTeX, and give you fine‑grained control over floating shapes in the PDF output.
@@ -200,17 +196,10 @@ Choose the mode that matches your downstream rendering pipeline.
 
 The `export_floating_shapes_as_inline_tag` flag determines whether shapes become part of the text flow (`True`) or remain separate (`False`). Inline tagging improves text extraction
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [How to export LaTeX from Word and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Menetapkan Bayangan pada Bentuk di Aspose.Words – Panduan Lengkap
 url: /id/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Bayangan pada Bentuk di Aspose.Words – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menambahkan bayangan** pada sebuah bentuk tanpa harus menyelam melalui dokumentasi API yang tak berujung? Anda tidak sendirian. Banyak pengembang menemui kesulitan ketika mereka membutuhkan bayangan halus untuk diagram, logo, atau call‑out dalam dokumen Word. Kabar baiknya? Ini sangat mudah dengan Aspose.Words for Java, dan Anda dapat melakukannya hanya dengan beberapa baris kode.
@@ -231,8 +227,3 @@ Siap untuk tantangan berikutnya? Coba gabungkan pengaturan bayangan ini dengan *
 Jika panduan ini membantu, tinggalkan komentar, bagikan variasi Anda, atau jelajahi tutorial lain kami tentang **shape formatting**, **text effects**, dan **document conversion**. Selamat coding! 
 
 ![contoh cara menambahkan bayangan pada bentuk](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

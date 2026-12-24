@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การผสานและเปรียบเทียบเอกสารใน Word
-
 
 ## การแนะนำ Aspose.Words สำหรับ Python
 
@@ -116,14 +109,3 @@ pip install aspose-words
 ### ฉันสามารถเข้าถึงห้องสมุดและทรัพยากรได้ที่ไหน
 
 เข้าถึงห้องสมุดและเรียนรู้เพิ่มเติมได้ที่ [ที่นี่](https://releases-aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

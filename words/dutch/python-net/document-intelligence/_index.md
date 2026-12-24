@@ -7,12 +7,7 @@ weight: 12
 url: /nl/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentintelligentie
-
 
 Document Intelligence is een geavanceerd veld dat AI en machine learning gebruikt om inzichten uit documenten te halen. Aspose.Words voor Python biedt uitgebreide tutorials over Document Intelligence, waarmee ontwikkelaars de verborgen waarde in hun documenten kunnen ontsluiten.
 
@@ -31,9 +26,3 @@ Door Document Intelligence onder de knie te krijgen met Aspose.Words voor Python
 ## Zelfstudies over Python Document Intelligence
 ### [Master Document Intelligentie](./master-document-intelligence/)
 Beheers documentintelligentie met Aspose.Words voor Python. Automatiseer workflows, analyseer data en verwerk documenten efficiënt. Ga nu aan de slag!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

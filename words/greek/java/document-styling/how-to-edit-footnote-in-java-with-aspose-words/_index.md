@@ -68,10 +68,6 @@ title: Πώς να επεξεργαστείτε το υποσημείωμα σε
 url: /el/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επεξεργαστείτε υποσημείωση σε Java με Aspose.Words
 
 Αν χρειάζεστε **πώς να επεξεργαστείτε υποσημείωση** σε ένα έγγραφο Word χρησιμοποιώντας Java, αυτός ο οδηγός δείχνει τη πλήρη ροή εργασίας. Θα μάθετε να προσθέτετε ένα προσαρμοσμένο παύλο, να αλλάζετε τη γραμμή της υποσημείωσης και να ορίζετε την ευθυγράμμιση παραγράφου ώστε ο διαχωριστής υποσημείωσης να φαίνεται επαγγελματικός.
@@ -217,8 +213,3 @@ public class FootnoteSeparatorDemo {
 - [Set Footnote And End Note Position](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

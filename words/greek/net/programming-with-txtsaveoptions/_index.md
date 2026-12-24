@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία κειμένου με Txtsaveoptions
 
 Τα σεμινάρια Aspose.Words για .NET σας καθοδηγούν στις διάφορες λειτουργίες και χρήσεις της βιβλιοθήκης στο πλαίσιο του χειρισμού εγγράφων Word. Ένα από τα σεμινάρια εστιάζει στην Επεξεργασία Κειμένου με επιλογές αποθήκευσης TXT, δείχνοντάς σας πώς να δημιουργείτε αρχεία κειμένου από έγγραφα Word διατηρώντας παράλληλα τη μορφοποίηση και τη δομή του περιεχομένου. Θα μάθετε πώς να χρησιμοποιείτε τις διάφορες διαθέσιμες επιλογές για να προσαρμόσετε τη μετατροπή εγγράφων σε αρχεία κειμένου, όπως τον καθορισμό του οριοθέτη στηλών και τη διαχείριση κενών χώρων.
@@ -41,13 +35,3 @@
 | [Πώς να εξάγετε LaTeX από το Word – Πλήρης οδηγός εξαγωγής LaTeX](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | Μάθετε πώς να εξάγετε LaTeX από έγγραφα Word χρησιμοποιώντας το Aspose.Words για .NET με πλήρη οδηγό βήμα-βήμα. |
 | [Αποθήκευση docx ως txt – Πλήρης οδηγός εξαγωγής εξισώσεων Word σε LaTeX](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | Μάθετε πώς να μετατρέπετε αρχεία docx σε txt και να εξάγετε εξισώσεις Word σε μορφή LaTeX με το Aspose.Words για .NET. |
 | [Αποθήκευση docx ως txt – Εξαγωγή μαθηματικών σε LaTeX με Aspose.Words](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | Μάθετε πώς να μετατρέψετε αρχεία docx σε txt και να εξάγετε μαθηματικά σε μορφή LaTeX χρησιμοποιώντας το Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

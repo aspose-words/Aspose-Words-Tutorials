@@ -31,10 +31,6 @@ title: วิธีแทนที่ตัวแปรในไฟล์ docx �
 url: /th/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทนที่ตัวแปรในไฟล์ docx ด้วย Aspose.Words
 
 หากคุณต้องการ **แทนที่ตัวแปรในไฟล์ docx** นี้ คู่มือนี้จะแสดงวิธีทำด้วย Aspose.Words สำหรับ .NET คุณยังจะได้เรียนรู้วิธี **เติมเทมเพลต Word ด้วยข้อมูล** เพื่อให้คุณสามารถสร้างเอกสารส่วนบุคคลโดยอัตโนมัติ
@@ -273,8 +269,3 @@ Aspose.Words ประมวลผลเอกสารแบบสตรีม�
 - [แทรกรูปภาพในบรรทัดในเอกสาร Word ด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [แทรกวันที่ไดนามิกในส่วนหัวของเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [สร้างเอกสาร Word เปล่าด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

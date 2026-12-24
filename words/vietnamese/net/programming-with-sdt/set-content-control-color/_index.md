@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt màu điều khiển nội dung
 
 ## Giới thiệu
@@ -102,14 +96,3 @@ Aspose.Words không hỗ trợ trực tiếp việc xử lý sự kiện cho SDT
 ### Có thể xóa SDT khỏi tài liệu không?
 
 Có, bạn có thể xóa SDT bằng cách gọi `Remove()` phương pháp trên nút cha của SDT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

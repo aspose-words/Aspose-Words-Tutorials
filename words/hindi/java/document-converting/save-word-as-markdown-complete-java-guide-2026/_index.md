@@ -24,10 +24,6 @@ title: वर्ड को मार्कडाउन में सहेजे
 url: /hi/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को Markdown के रूप में सहेजें – पूर्ण Java गाइड
 
 क्या आपको **Word को markdown के रूप में सहेजने** की ज़रूरत पड़ी है लेकिन सही लाइब्रेरी नहीं मिली? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है जब उन्हें .docx से हल्के फ़ॉर्मेट में दस्तावेज़ बदलने होते हैं, जैसे स्थैतिक साइट या विकी के लिए।  
@@ -233,8 +229,3 @@ A: Aspose.Words स्रोत फ़ाइल को स्ट्रीम क
 ![Screenshot of output.md after saving word as markdown](/images/save-word-as-markdown-example.png "save word as markdown example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

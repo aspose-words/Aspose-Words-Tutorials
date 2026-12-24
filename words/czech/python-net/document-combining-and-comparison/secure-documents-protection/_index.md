@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpečení dokumentů pomocí pokročilých ochranných technik
-
 
 ## Zavedení
 
@@ -45,7 +38,6 @@ K dokumentu můžete přidat heslo, abyste omezili přístup:
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Šifrování obsahu dokumentů
 
@@ -100,14 +92,3 @@ Digitální podpisy zajišťují pravost a integritu dokumentů, což ztěžuje 
 ### Jak mohu trvale odstranit citlivé informace z dokumentu?
 
 Pomocí funkce redigování můžete z dokumentu trvale odstranit citlivé informace.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

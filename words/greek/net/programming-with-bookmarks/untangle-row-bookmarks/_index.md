@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ξεμπερδέψτε τους σελιδοδείκτες σειράς στο έγγραφο του Word
 
 ## Εισαγωγή
@@ -142,9 +138,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.UntangleRowBookmarks.docx");
 ### Υπάρχουν περιορισμοί στη χρήση αυτής της προσέγγισης;
 
 Αυτή η προσέγγιση προϋποθέτει ότι οι σελιδοδείκτες είναι καλά καθορισμένοι μέσα στα κελιά του πίνακα. Εάν οι σελιδοδείκτες τοποθετηθούν εκτός κελιών ή σε μη αναμενόμενες τοποθεσίες, η διαδικασία ξεμπερδέματος ενδέχεται να μην λειτουργήσει όπως προβλέπεται.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

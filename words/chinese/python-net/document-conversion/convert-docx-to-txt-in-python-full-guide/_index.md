@@ -48,10 +48,6 @@ title: 在Python中将docx转换为txt – 完整指南
 url: /zh/python/document-conversion/convert-docx-to-txt-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 txt（Python 完整指南）
 
 如果你需要以编程方式 **convert docx to txt**，本指南将使用 Python 和 Aspose.Words 库带你完整完成整个过程。无论你是在构建文档处理流水线，还是仅仅需要从 docx 文件中提取文本进行分析，你都将学习如何 **save word as plain text**，甚至 **export word equations to LaTeX**。
@@ -204,8 +200,3 @@ A: Aspose.Words 支持 `SaveFormat.MARKDOWN`。将 `TxtSaveOptions` 替换为 `M
 
 - [将 docx 转换为 txt – 完整指南：将 Word 保存为纯文本](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [将 docx 保存为 txt – 使用 C# 导出 Word 数学公式为 LaTeX](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

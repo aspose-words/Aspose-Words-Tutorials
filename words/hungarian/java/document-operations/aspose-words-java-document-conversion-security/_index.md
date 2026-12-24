@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dokumentumkonverzió és biztonság elsajátítása Aspose.Words Java segítségével
 
 ## Bevezetés
@@ -206,13 +199,3 @@ A: Győződjön meg róla, hogy beállított jelszót a következővel: `saveOpt
 
 **K: Hogyan oldhatom meg a titkosított dokumentumok betöltésével kapcsolatos problémákat?**
 A: Győződjön meg róla, hogy a dokumentum betöltésekor a helyes jelszót használja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

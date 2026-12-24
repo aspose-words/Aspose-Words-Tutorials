@@ -36,10 +36,6 @@ title: Custom Data‑Label Placement for Charts in C#
 url: /net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Data‑Label Placement for Charts in C#
 
 **Custom Data‑Label Placement for Charts** lets you control exactly where each label appears on a chart inside a Word document. In this tutorial you’ll learn how to center all data labels on each slice using C# and the Aspose.Words chart API.
@@ -210,17 +206,10 @@ You now have a complete **Custom Data‑Label Placement for Charts** solution in
 
 Next, explore other **chart data label positioning** options such as `InsideEnd` or `OutsideEnd`, or experiment with **C# chart manipulation** to change colors, add legends, or generate charts from scratch. These extensions build directly on the techniques covered here and broaden your Word document chart automation skills. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

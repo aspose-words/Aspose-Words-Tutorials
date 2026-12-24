@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование объектов OLE и элементов управления ActiveX в Aspose.Words для Java
 
 В этом уроке мы рассмотрим, как работать с объектами OLE (Object Linking and Embedding) и элементами управления ActiveX в Aspose.Words для Java. Объекты OLE и элементы управления ActiveX — это мощные инструменты, которые позволяют вам улучшать ваши документы путем внедрения или связывания внешнего контента, например, электронных таблиц, файлов мультимедиа или интерактивных элементов управления. Следуйте за нами, пока мы углубляемся в примеры кода и узнаем, как эффективно использовать эти функции.
@@ -140,15 +134,3 @@ public void readActiveXControlProperties() throws Exception
    - Вы можете загрузить Aspose.Words для Java с сайта [здесь](https://releases.aspose.com/words/java/).
 
 Начните работу с Aspose.Words для Java уже сегодня и раскройте весь потенциал автоматизации и настройки документов!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

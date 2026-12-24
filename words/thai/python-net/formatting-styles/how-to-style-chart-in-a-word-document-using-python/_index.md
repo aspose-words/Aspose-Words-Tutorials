@@ -33,10 +33,6 @@ title: วิธีจัดรูปแบบแผนภูมิในเอ�
 url: /th/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดรูปแบบแผนภูมิในเอกสาร Word ด้วย Python
 
 หากคุณต้องการ **วิธีจัดรูปแบบแผนภูมิ** ในไฟล์ Word, บทเรียนนี้จะแสดงขั้นตอนที่แน่นอน ตั้งแต่คุณจะได้เรียนรู้วิธีโหลดเอกสาร Word ด้วย Python, ดึงแผนภูมิออกมา, และนำสไตล์แผนภูมิกำหนดล่วงหน้าไปใช้ วิธีนี้ทำงานร่วมกับไลบรารี Aspose.Words for Python และไม่ต้องแก้ไขเอกสารด้วยตนเอง
@@ -211,8 +207,3 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

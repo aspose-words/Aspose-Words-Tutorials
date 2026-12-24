@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u Word Merge-velden hernoemt met Aspose.Words voor Java: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -221,13 +214,3 @@ Het hernoemen van samenvoegvelden in Word-documenten met Aspose.Words voor Java 
 - **Steun**: [Hulp krijgen](https://forum.aspose.com/c/words/10)
 
 Na het volgen van deze tutorial bent u goed toegerust om samenvoegvelden in Word-documenten te hernoemen met Aspose.Words voor Java. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Maak een toegankelijke PDF – Stapsgewijze gids voor PDF/UA‑naleving
 url: /nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Toegankelijke PDF – Volledige Tutorial
 
 Heb je je ooit afgevraagd hoe je **toegankelijke PDF** direct vanuit een Word‑document kunt maken zonder te worstelen met tools van derden? Je bent niet de enige. Veel ontwikkelaars moeten PDF's produceren die voldoen aan de PDF/UA (Universal Accessibility) normen, vooral voor overheidscontracten of inclusieve webportalen. In deze gids lopen we de exacte stappen door om **toegankelijke PDF te genereren**, laten we **hoe je compliance instelt** zien, en behandelen zelfs **hoe je PDF/UA maakt** met Aspose.Words voor .NET.
@@ -175,8 +171,3 @@ Je weet nu precies **hoe je toegankelijke PDF**‑bestanden maakt vanuit Word me
 Wat is het volgende? Probeer aangepaste metadata toe te voegen, een PDF/UA‑compatibel lettertype in te sluiten, of een hele map documenten in batch te verwerken. Dezelfde principes gelden, en je gebruikers zullen je dankbaar zijn voor het leveren van echt inclusieve content.
 
 Voel je vrij om een reactie achter te laten als je ergens tegenaan loopt, of deel hoe je deze workflow in je projecten hebt uitgebreid. Veel plezier met coderen, en houd die PDF's toegankelijk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

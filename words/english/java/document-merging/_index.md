@@ -7,15 +7,7 @@ weight: 13
 url: /java/document-merging/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Merging
-
 
 Document merging is a crucial aspect of word processing and document processing that allows users to combine multiple documents into a single, unified file. Aspose.Words for Java is a powerful and versatile library that facilitates seamless document merging in Java applications. In this article, we will delve into the fundamentals of document merging and explore how Aspose.Words simplifies the process for Java developers.
 
@@ -43,13 +35,3 @@ Learn how to join and append documents using Aspose.Words for Java. Step-by-step
 Learn how to compare documents for differences using Aspose.Words in Java. Our step-by-step guide ensures accurate document management.
 ### [Merging Documents with DocumentBuilder](./merging-documents-documentbuilder/)
 Learn how to manipulate Word documents with Aspose.Words for Java. Create, edit, merge, and convert documents programmatically in Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

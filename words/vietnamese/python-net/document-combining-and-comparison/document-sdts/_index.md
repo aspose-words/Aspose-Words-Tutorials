@@ -7,12 +7,7 @@ weight: 13
 url: /vi/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Thẻ Tài liệu có Cấu trúc (SDT) cho Dữ liệu có Cấu trúc
-
 
 ## Giới thiệu về Thẻ tài liệu có cấu trúc (SDT)
 
@@ -160,9 +155,3 @@ Hiện tại, Microsoft Word hỗ trợ một bộ kiểu SDT được xác đ�
 ### Làm thế nào để xóa SDT khỏi tài liệu?
 
 Bạn có thể xóa SDT khỏi tài liệu bằng cách chọn SDT và nhấn phím "Xóa" hoặc sử dụng phương pháp thích hợp trong API Aspose.Words.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

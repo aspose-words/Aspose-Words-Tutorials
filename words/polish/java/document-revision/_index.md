@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rewizja dokumentu
-
 
 Rewizja dokumentów jest kluczowym aspektem przetwarzania tekstu i dokumentów, zapewniając, że dokumenty przechodzą gruntowne przeglądy i aktualizacje. Aspose.Words for Java oferuje kompleksowe samouczki dotyczące rewizji dokumentów, umożliwiając programistom efektywne zarządzanie rewizjami i utrzymywanie kontroli wersji.
 
@@ -45,13 +38,3 @@ Dowiedz się, jak bez wysiłku zarządzać zmianami w dokumentach dzięki Aspose
 Poznaj skuteczną kontrolę wersji dokumentów za pomocą Aspose.Words for Java. Zarządzaj zmianami, współpracuj bezproblemowo i śledź poprawki bez wysiłku.
 ### [Współpraca i przegląd dokumentów](./document-collaboration-review/)
 Odblokuj wydajną współpracę i przegląd dokumentów dzięki Aspose.Words dla Java. Dowiedz się, jak śledzić zmiany, udostępniać dokumenty i usprawniać przepływ pracy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

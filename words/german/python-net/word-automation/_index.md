@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Automatisierung
 
 ## Tutorials zur Wortautomatisierung mit Aspose.Words für Python
@@ -42,13 +36,3 @@ Erfahren Sie, wie Sie DOCX-Dateien programmgesteuert mit Python ersetzen und bea
 Erfahren Sie, wie Sie mit Aspose Grammatikfehler in Word-Dokumenten automatisch korrigieren und Ihre Python-Anwendungen verbessern.
 ### [Erstellen eines leeren Word-Dokuments mit schattierter Form in Python](./create-blank-word-document-with-shadowed-shape-in-python/)
 Erzeugen Sie ein leeres Word-Dokument und fügen Sie eine schattierte Form mit Aspose.Words für Python hinzu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

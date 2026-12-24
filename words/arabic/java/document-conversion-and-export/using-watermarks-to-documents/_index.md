@@ -9,12 +9,6 @@ url: /ar/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند بعلامة مائية باستخدام Aspose.Words for Java
 
 في هذا البرنامج التعليمي ستقوم **بإنشاء مستند بعلامة مائية** باستخدام واجهة برمجة تطبيقات Aspose.Words for Java. تساعد العلامات المائية—سواء كانت نصية أو صورًا—في تصنيف الملف على أنه سري، مسودة، أو معتمد، ويمكن تطبيقها برمجيًا على أي مستند Word. سنستعرض إعداد المكتبة، إضافة كل من العلامات المائية النصية والصورية، تخصيص مظهرها، وحتى إزالتها عندما لا تكون بحاجة إليها بعد الآن.
@@ -150,14 +144,6 @@ doc.save("DocumentWithoutWatermark.docx");
 
 **س: هل يمكنني إضافة علامات مائية إلى أقسام محددة من المستند؟**  
 ج: نعم. تنقّ عبر `doc.getSections()` وأضف العلامة المائية فقط إلى الأقسام المطلوبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

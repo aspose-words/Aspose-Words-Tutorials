@@ -50,10 +50,6 @@ title: Aspose.Words ActiveX-handledning – infoga en CommandButton med Java
 url: /sv/java/images-shapes/aspose-words-activex-tutorial-insert-a-commandbutton-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ActiveX‑handledning – infoga en CommandButton med Java
 
 Om du behöver bädda in en ActiveX‑kontroll i en Word‑fil, guidar dig den här **Aspose.Words ActiveX‑handledningen** genom hela processen. Du får se hur du skapar ett tomt dokument, infogar en CommandButton, ställer in dess egenskaper och sparar resultatet – allt med vanlig Java‑kod.
@@ -219,7 +215,6 @@ Härifrån kan du utforska ytterligare kontrolltyper, automatisera VBA‑makro�
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -227,8 +222,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Använda OLE‑objekt och ActiveX‑kontroller i Aspose.Words för Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Konvertera Word till RTF med Aspose.Words för Java‑handledning](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Vytvořte ActiveX tlačítko v docx v Javě – kompletní programovací 
 url: /cs/java/document-manipulation/create-docx-activex-button-in-java-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření ActiveX tlačítka v docx v Javě – kompletní programovací průvodce
 
 Pokud potřebujete **vytvořit ActiveX tlačítko v docx** v Javě, tento průvodce vás provede celým procesem. Uvidíte, jak přidat formulářové tlačítko ve Wordu, nakonfigurovat jeho vlastnosti a vytvořit připravený .docx soubor.
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [Jak vytvořit PDF dokumenty s Aspose.Words pro Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

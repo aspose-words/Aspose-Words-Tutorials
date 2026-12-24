@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich Revisionsarten von Wörtern
 
 ## Einführung
@@ -109,14 +103,3 @@ Eine ausführliche Dokumentation finden Sie auf der [Aspose-Website](https://ref
 ### Kann ich Aspose.Words für .NET in einem nicht kommerziellen Projekt verwenden?
 
 Ja, Aspose.Words für .NET kann sowohl in kommerziellen als auch in nicht-kommerziellen Projekten verwendet werden. Überprüfen Sie jedoch unbedingt die Lizenzbedingungen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

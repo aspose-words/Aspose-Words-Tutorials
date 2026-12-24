@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szórásdiagram beszúrása Word dokumentumba
 
 ## Bevezetés
@@ -94,14 +88,3 @@ Természetesen a diagram adatait dinamikusan frissítheted az Aspose.Words API h
 
 ### Hol kaphatok további segítséget vagy támogatást az Aspose.Words-höz?
 További segítségért látogassa meg a [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

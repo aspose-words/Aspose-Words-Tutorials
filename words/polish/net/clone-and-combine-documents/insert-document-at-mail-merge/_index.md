@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw dokument do korespondencji seryjnej
 
 ## Wstęp
@@ -160,14 +154,3 @@ Tak, Aspose.Words obsługuje różne formaty plików, w tym DOCX, PDF i inne.
 
 ### Jak postępować w przypadku błędów podczas wstawiania dokumentu?
 Zaimplementuj obsługę błędów w programie obsługi wywołań zwrotnych, aby zarządzać wszelkimi wyjątkami, które mogą wystąpić.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

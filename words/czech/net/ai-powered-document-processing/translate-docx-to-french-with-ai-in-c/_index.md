@@ -36,10 +36,6 @@ title: Přeložit docx do francouzštiny pomocí AI v C#
 url: /cs/net/ai-powered-document-processing/translate-docx-to-french-with-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Překlad docx do francouzštiny pomocí AI v C#
 
 Pokud potřebujete **překládat docx do francouzštiny** rychle, tento průvodce vám ukáže kompletní řešení v C#, které využívá AI překlad dokumentů. Uvidíte, jak nastavit cílový jazyk, přeložit Word dokument a dokonce hromadně překládat dokumenty, aniž byste opustili své IDE.
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit dokument jako TXT – Kompletní C# průvodce konverzí DOCX na prostý text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Používání motivů a stylů ve Word dokumentu](/words/english/net/programming-with-styles-and-themes/)
 - [Nastavení vlastností motivu ve Word dokumentu](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

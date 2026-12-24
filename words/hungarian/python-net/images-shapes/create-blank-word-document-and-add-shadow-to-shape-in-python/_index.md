@@ -37,10 +37,6 @@ title: Üres Word-dokumentum létrehozása és árnyék hozzáadása alakzathoz 
 url: /hu/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása és árnyék hozzáadása alakzathoz Pythonban
 
 Ha **üres Word dokumentumot** szeretnél létrehozni az Aspose.Words for Python segítségével, ez az útmutató pontos lépéseket mutat. Emellett megtudod, **hogyan adj árnyékot** egy alakzathoz, **alkalmazd az árnyékhatást**, és **módosítsd az árnyék átlátszóságát** a professzionális megjelenésért.
@@ -205,8 +201,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Üres Word dokumentum létrehozása és árnyék hozzáadása alakzathoz – Teljes Python útmutató](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [Hogyan adjunk árnyékot egy Word alakzathoz Python használatával](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Árnyék hozzáadása alakzathoz Wordben Python segítségével – Teljes útmutató](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

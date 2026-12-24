@@ -53,10 +53,6 @@ title: जावा के साथ DOCX फ़ाइल कैसे सहे
 url: /hi/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ DOCX फ़ाइल कैसे सहेजें – कंटेंट कंट्रोल डालने का गाइड
 
 DOCX फ़ाइल को सहेजना Java डेवलपर्स के लिए एक आम चुनौती है जिन्हें तुरंत Word दस्तावेज़ बनाना होता है। यदि आप भी **कंटेंट कंट्रोल कैसे जोड़ें** के बारे में सोच रहे हैं, तो आप सही जगह पर हैं—यह ट्यूटोरियल दोनों कार्यों को एक ही चलाने योग्य उदाहरण में दिखाता है।
@@ -262,8 +258,3 @@ public class InsertContentControlDemo {
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड कैसे बनाएं और कंटेंट जोड़ें](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में कैसे सहेजें](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java का उपयोग करके HTML लोड करें और DOCX के रूप में सहेजें](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

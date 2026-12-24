@@ -50,10 +50,6 @@ title: Javaを使ってWord文書に矩形シェイプを作成する
 url: /ja/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して Word ドキュメントに矩形シェイプを作成
 
 Word ファイル内に **矩形シェイプを作成** する必要がある場合、このガイドでは Java を使ってその手順を正確に示します。**Word にシェイプを追加** する方法、**シェイプのサイズを設定** する方法、そして IDE を離れることなく **Word ドキュメントを保存** する方法が分かります。
@@ -231,8 +227,3 @@ public class RectangleShapeDemo {
 - [Word ドキュメント Java 作成 – 影効果付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Java Word ドキュメントで矩形シェイプを作成 – 完全ステップバイステップガイド](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [Word ドキュメント Java 作成 – シェイプを非表示にして塗りつぶし色を設定](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

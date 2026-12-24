@@ -32,10 +32,6 @@ title: Gestionnaire d'avertissements de polices Aspose – Détecter les polices
 url: /fr/python/document-options-and-settings/aspose-font-warning-handler-detect-missing-fonts-customize-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestionnaire d’avertissement de police Aspose – Détecter les polices manquantes et personnaliser le chargement du document
 
 Vous êtes-vous déjà demandé comment exploiter le **Gestionnaire d’avertissement de police Aspose** afin de **détecter les polices manquantes** avant qu’elles ne perturbent la mise en page de votre document ? Dans ce tutoriel, nous vous montrons comment **personnaliser le chargement du document** dans Aspose.Words à l’aide d’un simple gestionnaire d’avertissement écrit en Python.  
@@ -246,13 +242,7 @@ Vous avez maintenant une maîtrise solide du **Gestionnaire d’avertissement de
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Master Document Loading with Aspose.Words for Python](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Wie man einen Callback zum Exportieren von Bildern aus DOCX festlegt
 url: /de/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Callback zum Exportieren von Bildern aus DOCX festlegt
 
 Hast du dich jemals gefragt, **wie man einen Callback setzt**, um **Bilder aus DOCX** zu **exportieren**, während du es in Markdown konvertierst? Du bist nicht der Einzige. Viele Entwickler stoßen an eine Grenze, wenn die Standardkonvertierung alle Bilder in einen generischen Ordner ablegt oder, schlimmer noch, SVG‑Grafiken vollständig verliert.  
@@ -261,9 +257,3 @@ Hast du weitere Fragen zum **Extrahieren von Bildern** aus anderen Office‑Form
 ## Was solltest du als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um dir zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in deinen eigenen Projekten zu erkunden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

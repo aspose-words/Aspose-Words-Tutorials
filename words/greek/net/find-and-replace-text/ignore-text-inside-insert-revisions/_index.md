@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράβλεψη κειμένου μέσα σε εισαγωγή αναθεωρήσεων
 
 ## Εισαγωγή
@@ -101,14 +95,3 @@ doc.Range.Replace(regex, "*", options);
 
 ### Υπάρχει κάποιο φόρουμ κοινότητας για συζήτηση του Aspose.Words για ερωτήματα που σχετίζονται με το .NET;
 Ναι, μπορείτε να επισκεφθείτε το [Φόρουμ Aspose.Words](https://forum.aspose.com/c/words/8) για υποστήριξη και συζήτηση από την κοινότητα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

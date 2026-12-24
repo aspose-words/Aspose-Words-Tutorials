@@ -68,10 +68,6 @@ title: Docx to pdf java – δημιουργία προσβάσιμου PDF απ
 url: /el/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx σε pdf java – δημιουργία προσβάσιμου PDF από DOCX
 
 Αν χρειάζεστε **να δημιουργήσετε ένα προσβάσιμο PDF** από ένα έγγραφο Word σε μια εφαρμογή Java, βρίσκεστε στο σωστό μέρος. Αυτός ο οδηγός σας καθοδηγεί βήμα προς βήμα για **να μετατρέψετε docx σε pdf java**, να προσθέσετε τις απαιτούμενες ετικέτες PDF/UA‑2 και να ρυθμίσετε λεπτομερώς την έξοδο με `PdfSaveOptions`. Στο τέλος θα έχετε ένα έτοιμο Java snippet που πληροί τα πρότυπα προσβασιμότητας και μπορεί να χρησιμοποιηθεί σε οποιοδήποτε έργο Maven ή Gradle.
@@ -231,11 +227,3 @@ Document securedDoc = new Document("protected.docx", loadOpts);
 - [Δημιουργία προσβάσιμου PDF από Word με Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
 - [Δημιουργία PDF από Word με δημιουργία Barcode – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Μετατροπή Word σε PDF στο SharePoint χρησιμοποιώντας Aspose.Words for Java](/words/java/document-operations/doc-to-pdf-sharepoint-aspose-words-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: บันทึกเป็น PDF ด้วย Aspose.Words – คู�
 url: /th/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเป็น PDF ด้วย Aspose.Words – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **save as PDF** จากเอกสาร Word แต่กังวลเรื่องการเข้าถึงหรือสูญเสียสมการที่ซับซ้อนหรือไม่? คุณไม่ได้เป็นคนเดียว ในบทเรียนนี้เราจะเดินผ่านสถานการณ์จริง: โหลดไฟล์ *.docx* ที่อาจเสียหาย, แปลงเป็น PDF ที่เข้าถึงได้, แปลงไฟล์เดียวกันเป็น Markdown พร้อม **export equations latex**, และแม้กระทั่งใส่รูปร่างที่มีเงาแบบกำหนดเองลงบน PDF สุดท้าย  
@@ -247,7 +243,6 @@ print("All tasks completed successfully.")
 | *ถ้า DOCX ต้นฉบับของฉันไม่มีสมการ?* | ตัวแปลง Markdown จะข้ามขั้นตอน LaTeX ไป; คุณยังจะได้ไฟล์ `.md` ที่สะอาด. |
 | *ฉันสามารถเปลี่ยนระดับการปฏิบัติตามเป็น PDF/A ได้หรือไม่?* | ได้ – ตั้งค่า `pdf_options.compliance = aw.saving.PdfCompliance.PDF_A_1B` สำหรับ PDF/A‑1b. |
 
-
 ## สิ่งที่คุณควรเรียนรู้ต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง.
@@ -255,8 +250,3 @@ print("All tasks completed successfully.")
 - [วิธีการส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown & บันทึกเป็น PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words สำหรับ Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [บันทึก docx เป็น pdf ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

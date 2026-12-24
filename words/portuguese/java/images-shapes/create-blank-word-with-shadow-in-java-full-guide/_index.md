@@ -23,10 +23,6 @@ title: Criar palavra em branco com sombra em Java – Guia completo
 url: /pt/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento Word em branco com sombra em Java – Guia completo
 
 Já precisou **criar documento Word em branco** a partir do código e deixá‑lo um pouco mais elegante? Você não está sozinho. Em muitos projetos de relatórios ou geração de modelos, a primeira coisa que se faz é criar um documento Word vazio e, em seguida, adicionar uma forma com sombra para dar aquele toque refinado.  
@@ -183,8 +179,3 @@ Começamos **criando documento Word em branco** usando `new Document()`, inserim
 - **Explore outras opções de formatação** como estilo de linha, cor de preenchimento ou preenchimentos em gradiente — Aspose.Words oferece uma API rica para tudo isso.
 
 Sinta‑se à vontade para ajustar o raio de desfoque, deslocamentos ou cores até que a sombra fique exatamente como deseja para a linguagem visual do seu documento. Boa codificação, e que seus arquivos Word gerados estejam sempre um pouco mais polidos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

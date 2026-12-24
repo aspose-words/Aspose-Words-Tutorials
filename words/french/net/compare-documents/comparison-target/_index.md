@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cible de comparaison dans un document Word
 
 ## Introduction
@@ -128,15 +122,3 @@ Absolument ! Aspose.Words propose diverses options pour adapter la comparaison 
 ### Où puis-je trouver une documentation plus détaillée ?
 
 Vous pouvez consulter la documentation complète [ici](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Cách tạo biểu đồ tròn trong Word và lưu dưới dạng PNG
 url: /vi/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ tròn trong Word và lưu dưới dạng PNG
 
 Nếu bạn cần **tạo biểu đồ tròn** trong một tệp Microsoft Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Java. Bạn cũng sẽ học cách **thêm chuỗi dữ liệu** vào biểu đồ và **lưu biểu đồ dưới dạng PNG** để hình ảnh có thể được sử dụng lại bên ngoài Word.
@@ -169,8 +165,6 @@ Sao chép lớp sau vào dự án của bạn, điều chỉnh đường dẫn t
 3. **Lưu biểu đồ dưới dạng PNG** (`radial.png`).
 4. Lưu tệp Word đã chỉnh sửa thành `output.docx`.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -178,8 +172,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo biểu đồ cột bằng Aspose.Words cho Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Tạo biểu đồ Scatter trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

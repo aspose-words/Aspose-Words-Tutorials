@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج محتوى المستند حسب الصفحات
-
 
 هل أنت مستعد لخوض رحلة إتقان فن استخراج محتوى المستندات حسب الصفحات باستخدام Aspose.Words لجافا؟ أنت في المكان المناسب! في هذا الدليل الشامل، سنتعمق في تفاصيل Aspose.Words لجافا، مع تعليمات خطوة بخطوة وأمثلة على أكواد المصدر لمساعدتك على الاستفادة القصوى من واجهة برمجة تطبيقات جافا القوية هذه.
 
@@ -165,14 +158,3 @@ Document doc = new Document("encrypted.docx", new LoadOptions("password"));
 ## خاتمة
 
 تهانينا! لقد أكملتَ الدليل التفصيلي لاستخراج محتوى المستندات حسب الصفحات باستخدام Aspose.Words لجافا. أصبحتَ تمتلك الآن مهارات قيّمة للتعامل مع مستندات Word برمجيًا. لا تتردد في استكشاف المزيد من ميزات Aspose.Words وإطلاق العنان لإبداعك في معالجة المستندات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-einden in een Word-document verwijderen
 
 ## Invoering
@@ -125,14 +119,3 @@ U kunt ondersteuning krijgen van de Aspose-community en forums op [Aspose-onders
 
 ### Welke bestandsformaten ondersteunt Aspose.Words?
 Aspose.Words ondersteunt talloze bestandsformaten, waaronder DOCX, DOC, PDF, HTML en meer. De volledige lijst vindt u in de [Aspose-documentatie](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดการตารางหลักในเอกสาร Word โดยใช้ Aspose.Words สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -206,14 +199,3 @@ System.out.println(columnText);
 
 ## ทรัพยากร
 - [เอกสารประกอบ Aspose](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

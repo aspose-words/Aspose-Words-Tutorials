@@ -53,10 +53,6 @@ title: كيفية تعيين الظل على مخطط Word باستخدام Aspo
 url: /ar/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ظل إلى مخطط Word باستخدام Aspose.Words for Java
 
 إذا كنت بحاجة إلى **كيفية إضافة ظل إلى مخطط Word** بسرعة، فإن هذا الدليل يوضح لك الخطوات الدقيقة باستخدام Aspose.Words for Java. ستتعلم كيفية **تحميل مستند Word**، استرجاع المخطط الأول، ثم تطبيق كل من تأثير الظل وإطار مخصص.
@@ -228,8 +224,3 @@ for (Shape shape : charts) {
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [كيفية تعيين LoadOptions في Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

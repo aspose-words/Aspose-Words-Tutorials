@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TC-veld invoegen in Word-document
 
 ## Invoering
@@ -110,15 +104,3 @@ Meer voorbeelden en gedetailleerde documentatie vindt u op de [Aspose.Words docu
 ### 5. Hoe kan ik ondersteuning krijgen als ik problemen ondervind?
 
 Als u problemen ondervindt, kunt u ondersteuning krijgen van de [Aspose.Words ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

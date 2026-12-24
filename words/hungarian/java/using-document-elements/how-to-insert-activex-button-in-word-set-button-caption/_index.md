@@ -35,10 +35,6 @@ title: Hogyan illesszünk be ActiveX gombot a Wordben – Állítsuk be a gomb f
 url: /hu/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be ActiveX gombot a Wordben – Gombfelirat beállítása
 
 Gondoltad már, **hogyan szúrjunk be ActiveX** vezérlőket egy Word fájlba anélkül, hogy megnyitnánk a felhasználói felületet? Nem vagy egyedül. Sok vállalati alkalmazásban szükség van egy kattintható gombra, amely makrót futtat, és a programozott megoldás órákat takarít meg. Ez az útmutató pontosan megmutatja, **hogyan szúrjunk be ActiveX** CommandButton-t az Aspose.Words for Java segítségével, és – igen – hogyan **állítsuk be a gombfeliratot**, hogy a felhasználó tudja, mire kell kattintani.
@@ -207,8 +203,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/insert-shape/)
 - [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words segítségével](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Kép beszúrása Word dokumentum fejlécébe | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

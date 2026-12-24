@@ -58,10 +58,6 @@ title: Cómo agregar un botón ActiveX en un documento Word con Aspose.Words
 url: /es/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar un botón ActiveX en un documento Word con Aspose.Words
 
 Si necesitas **cómo agregar controles ActiveX** a un archivo Word generado, esta guía te muestra los pasos exactos. Aprenderás a **insertar un botón ActiveX** programáticamente, comenzando desde un **crear documento Word vacío** y terminando con un archivo guardado que puede abrirse en Microsoft Word.
@@ -220,8 +216,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

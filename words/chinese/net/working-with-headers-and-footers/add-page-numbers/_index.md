@@ -48,23 +48,11 @@ og_description: 使用 Aspose.Words for .NET 的逐步代码，将实时页码�
 og_image_alt: 指南展示了如何使用 Aspose.Words for .NET 为 Word 文档页脚添加自动页码
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 为 Word 文档的页脚添加页码
 本教程展示了如何使用 Aspose.Words Document 和 DocumentBuilder 将自动更新的页码插入 Word 文档的主页脚。通过以编程方式添加页码，可确保整个文件的分页保持一致，而无需手动编辑。示例代码已准备好在 .NET 环境中运行。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -103,12 +91,3 @@ A: `InsertField` 接受字段代码和可选的字段结果；传入 `null` 表�
 
 **Q: 我可以将相同的 "Page X of Y" 字段放在页眉而不是页脚吗？**  
 A: 可以——在插入字段之前，将 `HeaderFooterType.FooterPrimary` 替换为 `HeaderFooterType.HeaderPrimary`（或其他页眉类型）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

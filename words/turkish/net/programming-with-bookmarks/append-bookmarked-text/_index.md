@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde İşaretli Metni Ekle
 
 ## giriiş
@@ -130,14 +124,3 @@ Evet, hedef belgedeki istediğiniz düğüme giderek metni herhangi bir konuma e
 
 ### Yer imlerinden yeni bir bölüme metin eklemem gerekirse ne olur?
 Hedef belgede yeni bir bölüm oluşturabilir ve metni oraya ekleyebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

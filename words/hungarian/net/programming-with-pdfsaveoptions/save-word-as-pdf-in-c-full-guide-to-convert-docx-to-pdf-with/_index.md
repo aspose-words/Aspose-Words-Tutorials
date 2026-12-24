@@ -25,10 +25,6 @@ title: Word mentése PDF‑ként C#‑ban – Teljes útmutató a DOCX PDF‑re 
 url: /hu/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése PDF-ként C#-ban – Teljes útmutató
 
 Valaha is szükséged volt **Word mentése PDF-ként** egy .NET alkalmazásból, de nem tudtad, hogyan tartsd a lebegő képeket a megfelelő helyen? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor olyan DOCX-et konvertál, amely képeket, szövegdobozokat vagy diagramokat tartalmaz – ezek az elemek vagy eltűnnek, vagy új oldalra kerülnek.  
@@ -211,8 +207,3 @@ Vedd ezt a kódrészletet, igazítsd a beállításokat az igényeidhez, és mag
 Ezután érdemes lehet **convert word pdf c#**-t felfedezni más kimeneti formátumok (HTML, XPS) esetén, vagy mélyebben belemerülni a fejlett PDF funkciókba, mint például a digitális aláírások. A lehetőségek végtelenek, és az alapminta változatlan: betöltés → konfigurálás → mentés.  
 
 Van egy saját megoldásod, amit meg szeretnél osztani? Írj egy megjegyzést, vagy nyiss egy Pull Request‑et az alább található GitHub gist‑en. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

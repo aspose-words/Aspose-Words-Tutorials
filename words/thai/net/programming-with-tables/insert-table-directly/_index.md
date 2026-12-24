@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกตารางโดยตรง
 
 ## การแนะนำ
@@ -155,14 +149,3 @@ doc.Save(dataDir + "WorkingWithTables.InsertTableDirectly.docx");
 
 ### จะเกิดอะไรขึ้นหากฉันต้องการการสนับสนุนในระหว่างที่ใช้ Aspose.Words สำหรับ .NET?
 หากต้องการความช่วยเหลือ สามารถเข้าไปเยี่ยมชมได้ที่ [ฟอรั่ม Aspose.Words](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

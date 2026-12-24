@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zobrazit informace o verzi Aspose.Words v Javě: Průvodce pro vývojáře
 
 ## Zavedení
@@ -164,14 +157,3 @@ A5: Zajistěte, aby vaše `build.gradle` Soubor obsahuje správný implementačn
 - **Bezplatná zkušební verze**: [Začít hned](https://releases.aspose.com/words/java/)
 - **Dočasná licence**: [Dostat se sem](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

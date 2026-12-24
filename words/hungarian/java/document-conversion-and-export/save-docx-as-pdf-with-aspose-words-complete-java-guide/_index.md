@@ -25,10 +25,6 @@ title: DOCX mentése PDF-be az Aspose.Words segítségével – Teljes Java útm
 url: /hu/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése PDF‑ként az Aspose.Words segítségével – Teljes Java útmutató
 
 Valaha is szükséged volt **docx mentése pdf**-re, de nem tudtad, melyik könyvtár adja a finomhangolt vezérlést? Nem vagy egyedül. A Java világban az Aspose.Words a leggyakrabban használt eszköz a Word dokumentumok PDF‑re konvertálásához, és még azt is lehetővé teszi, hogy meghatározd, hogyan jelenjenek meg a lebegő alakzatok.  
@@ -246,8 +242,3 @@ Ha a következő lépések érdekelnek, gondolj például a következőkre:
 - **java convert word pdf** kombinálva OCR‑rel, hogy kereshető szöveget nyerj ki.  
 
 Próbáld ki a kódot, kísérletezz különböző `PdfSaveOptions` beállításokkal, és hagyd, hogy a könyvtár végezze a nehéz munkát. Boldog kódolást, és legyenek a PDF‑eid mindig úgy renderelve, ahogy elvárod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

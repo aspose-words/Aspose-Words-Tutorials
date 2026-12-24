@@ -51,10 +51,6 @@ title: Maak een nieuw Word‑document en voeg een inhoudsbesturingselement toe i
 url: /nl/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak nieuw Word-document en voeg content control in C# toe
 
 Als je programmatically **een nieuw Word-document** moet maken, laat deze gids je zien hoe je dat doet met Aspose.Words for .NET. Je leert **content control in te voegen**, **placeholder-tekst** toe te wijzen, en uiteindelijk **Word-document opslaan C#** code die je kunt kopiëren naar je project.
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Nieuw Word-document maken](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Tekstinvoerveld invoegen in Word-document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Word-document maken met Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

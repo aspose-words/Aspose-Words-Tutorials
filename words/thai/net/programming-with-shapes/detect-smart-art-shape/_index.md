@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจจับรูปทรงศิลปะอัจฉริยะ
-
 
 ## การแนะนำ
 
@@ -111,14 +104,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีอัน�
 ### 5. ฉันสามารถจัดการรูปทรง SmartArt โดยโปรแกรมได้หรือไม่
 
 ใช่ Aspose.Words ช่วยให้คุณสามารถจัดการรูปร่าง SmartArt ได้ด้วยโปรแกรม ตรวจสอบ [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับคำแนะนำโดยละเอียด
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

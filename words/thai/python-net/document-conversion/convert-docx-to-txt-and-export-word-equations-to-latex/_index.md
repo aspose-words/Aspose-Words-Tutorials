@@ -44,10 +44,6 @@ title: แปลง docx เป็น txt และส่งออกสมก�
 url: /th/python/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น txt และส่งออกสมการ Word เป็น LaTeX
 
 หากคุณต้องการ **convert docx to txt** พร้อมกับการรักษาเนื้อหาทางคณิตศาสตร์ ไกด์นี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เรียนรู้ **how to convert word equations to LaTeX** และ **save word document as plain text** ในขั้นตอนเดียว เพื่อให้คุณสามารถนำผลลัพธ์ไปใช้ใน pipeline ทางวิทยาศาสตร์หรือ static‑site generators
@@ -186,8 +182,3 @@ A: แน่นอน. Aspose.Words for Python เป็นแบบ platform‑
 
 - [แปลง docx เป็น txt – คู่มือฉบับสมบูรณ์สำหรับบันทึก Word เป็น Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

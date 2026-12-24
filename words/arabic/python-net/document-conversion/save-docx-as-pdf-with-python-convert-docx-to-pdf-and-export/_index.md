@@ -30,10 +30,6 @@ title: حفظ ملف docx كـ pdf باستخدام Python – تحو�
 url: /ar/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ pdf – دليل Python الكامل
 
 هل تساءلت يومًا **كيف تحفظ docx كـ pdf** دون فقدان تلك الأشكال العائمة الصعبة؟ ربما جربت النسخ‑اللصق السريع وانتهى بك الأمر إلى PDF مشوش، أو بدأ فاحص إمكانية الوصول بالصراخ. أنت لست الوحيد الذي يواجه هذه المشكلة.  
@@ -204,8 +200,3 @@ if __name__ == "__main__":
 - [كيفية حفظ المستند كـ pdf باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [إنشاء PDF قابل للوصول من DOCX – دليل كامل](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

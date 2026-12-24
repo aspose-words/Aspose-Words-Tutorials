@@ -52,10 +52,6 @@ title: Crear PDF accesible desde DOCX – guía completa de programación
 url: /es/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF accesible desde DOCX – guía completa de programación
 
 Si necesitas **create accessible PDF** archivos de Microsoft Word, has llegado al lugar correcto. Ya sea que estés construyendo un portal con mucho cumplimiento o simplemente quieras que cada lector—incluidos los que usan lectores de pantalla—acceda a tu contenido, este tutorial te guía en la conversión de un DOCX a un PDF que cumple con los estándares de etiquetado PDF/UA‑1. Cubrirémos la carga del archivo Word, activar el modo de cumplimiento correcto y, finalmente, **save document as pdf**. Al final tendrás un PDF que no solo se ve idéntico al original, sino que también supera auditorías automáticas de accesibilidad sin herramientas de post‑procesamiento adicionales. (El mismo enfoque funciona para cualquier escenario de **export word to pdf**.)
@@ -208,11 +204,6 @@ Ahora sabes cómo **convert docx to pdf**, **export word to pdf**, y **save docu
 **Probado con:** Aspose.Words 23.12 for .NET  
 **Autor:** Aspose  
 
-
-
-
-
-
 ## Preguntas frecuentes
 
 **Q: ¿Puedo usar este enfoque en una aplicación web?**  
@@ -267,11 +258,3 @@ Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-comp
 - [Convertir Docx a Pdf en Java Guía completa paso a paso](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 - [Guardar documento como Pdf con Java Guía completa paso a paso](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
 - [Crear Pdf desde Word Guía paso a paso para desarrolladores Java](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

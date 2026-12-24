@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить пользовательские свойства документа
 
 ## Введение
@@ -141,15 +135,3 @@ customDocumentProperties.Add("Authorized Amount", 123.45);
 
 ### Можно ли использовать пользовательские свойства для фильтрации документов?
 Безусловно! Пользовательские свойства отлично подходят для категоризации и фильтрации документов на основе определенных метаданных.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

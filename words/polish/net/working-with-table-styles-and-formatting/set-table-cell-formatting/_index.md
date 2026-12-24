@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie i formatowanie tabeli w dokumencie Word za pomocą Aspose.Words
 
 Aspose.Words dla .NET upraszcza manipulację dokumentami Word, czyniąc zadania takie jak tworzenie i formatowanie tabel prostymi. Używając potężnego `DocumentBuilder` class, programiści mogą łatwo tworzyć tabele, dostosowywać formatowanie komórek i programowo wstawiać zawartość. Ten samouczek pokazuje krok po kroku, jak utworzyć tabelę, ustawić właściwości komórki, takie jak wypełnienie i szerokość, oraz dodać tekst do komórek. Niezależnie od tego, czy automatyzujesz raporty, czy generujesz dokumenty, ten przewodnik pomoże Ci odblokować pełny potencjał Aspose.Words w zakresie formatowania tabel w programie Word. Zanurz się i ulepsz swoje projekty automatyzacji programu Word już dziś!
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 Aby zainstalować i używać Aspose.Words dla .NET w swoim projekcie, wykonaj następujące kroki:  
 
@@ -57,12 +45,3 @@ Aby zainstalować i używać Aspose.Words dla .NET w swoim projekcie, wykonaj na
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

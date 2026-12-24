@@ -22,10 +22,6 @@ title: Aspose.Words로 Word를 PDF로 변환 – 완전 가이드
 url: /ko/net/basic-conversions/convert-word-to-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용한 Word → PDF 변환 – 완전 가이드
 
 서드파티 웹 도구를 사용하지 않고 **Word를 PDF로 변환**하는 방법이 궁금하셨나요? 자동 보고서 엔진을 구축하고 실시간으로 *save word as pdf*가 필요할 수도 있습니다. 좋은 소식은 Aspose.Words가 전체 과정을 손쉽게 처리해 주며, **PDF/UA‑2** 준수 파일도 손쉽게 만들 수 있다는 점입니다—접근성 요구 사항에 딱 맞습니다.
@@ -240,8 +236,3 @@ class Program
 
 **예상 결과:**  
 `C:\MyFiles` 폴더에 `output.pdf` 파일이 생성됩니다. Adobe Acrobat에서 열면 준수 패널에 “PDF/A‑2b, PDF/UA‑1”이 표시되어 *convert word to pdf*가 성공적으로 수행됐음을 확인할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

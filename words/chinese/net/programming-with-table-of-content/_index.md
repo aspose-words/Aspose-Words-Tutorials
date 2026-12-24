@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 带有目录的文字处理
 
 Aspose.Words for .NET 文字处理教程（包含目录）将指导您完成操作和自定义 Word 文档目录的步骤。您将学习如何创建、更新和自定义目录，从而有效地组织文档内容。
@@ -26,14 +20,3 @@ Aspose.Words for .NET 文字处理教程（包含目录）将指导您完成操�
 | --- | --- |
 | [在 Word 文档中更改目录样式](./change-style-of-toc-level/) 学习如何使用 Aspose.Words for .NET 更改 Word 文档中的目录样式，并遵循本分步指南。轻松自定义您的目录。|
 | [更改 Word 文档中的目录制表位](./change-toc-tab-stops/) 了解如何使用 Aspose.Words for .NET 更改 Word 文档中的目录制表位。本分步指南将帮助您创建专业的目录。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

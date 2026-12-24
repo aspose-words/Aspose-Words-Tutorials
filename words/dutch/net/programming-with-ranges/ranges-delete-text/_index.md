@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereiken Tekst verwijderen in Word-document
 
 ## Invoering
@@ -110,14 +104,3 @@ Als u het document niet hebt opgeslagen nadat u de tekst hebt verwijderd, kunt u
 ### Kan ik tekst uit meerdere secties tegelijk verwijderen?
 
 Ja, u kunt door meerdere secties heen lussen en de `Range.Delete` Methode om tekst uit elke sectie te verwijderen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

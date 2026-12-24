@@ -23,10 +23,6 @@ title: Convert docx to txt – Export Word Equations as LaTeX
 url: /net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to txt – Export Word Equations as LaTeX
 
 Ever needed to **convert docx to txt** but worried that your fancy equations would turn into a garbled mess? You're not the only one. Many developers hit a wall when Word's built‑in “Save As Plain Text” strips out Office Math, leaving you with nothing but placeholders.  
@@ -213,8 +209,3 @@ You’ve just learned **how to convert docx to txt** while preserving every equa
 Now that you can **export equations from Word**, consider the next steps: feed the resulting `.txt` into a static‑site generator, push it through Pandoc to create PDFs, or even import it into a Jupyter notebook for scientific reporting. The possibilities are endless, and the code you have here is a solid foundation.
 
 Got more questions about **convert word equations latex** or need help with a different file format? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

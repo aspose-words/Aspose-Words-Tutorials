@@ -24,10 +24,6 @@ title: herstel beschadigd docx met Aspose.Words – herstelmodus en laadopties i
 url: /nl/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # beschadigd docx herstellen – Complete gids voor Aspose.Words herstelmodus
 
 Ben je ooit een **beschadigd docx**‑bestand tegengekomen dat niet wil openen? Je bent niet de enige—beschadigde Word‑documenten komen vaker voor dan we zouden willen, vooral na een plotselinge afsluiting of netwerkfouten. Het goede nieuws? Met Aspose.Words kun je **beschadigd docx**‑bestanden herstellen met een paar regels C#‑code, en ben je in een mum van tijd weer aan het bewerken.
@@ -216,8 +212,3 @@ Happy coding, en moge je documenten altijd klaarstaan!
 ---
 
 ![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

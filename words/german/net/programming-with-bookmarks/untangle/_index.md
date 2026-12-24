@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entwirren im Word-Dokument
 
 ## Einführung
@@ -118,14 +112,3 @@ Besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/words/8) für 
 ### Benötige ich eine Lizenz, um Aspose.Words für .NET zu verwenden?
 
 Ja, Aspose.Words für .NET erfordert eine Lizenz für die volle Funktionalität. Sie können eine Lizenz erwerben [Hier](https://purchase.aspose.com/buy) oder fordern Sie eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license) zu Auswertungszwecken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

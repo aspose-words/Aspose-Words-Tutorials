@@ -58,10 +58,6 @@ title: สร้างเอกสาร Word ว่างและเพิ่�
 url: /th/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ว่างและเพิ่มเงาให้รูปทรง – คู่มือ Python ฉบับเต็ม
 
 เคยต้องการ **สร้างเอกสาร Word ว่าง** ตั้งแต่เริ่มต้นแล้วทำให้รูปทรงดูโดดเด่นด้วยเงาแบบอ่อนโยนหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างเครื่องมือเทมเพลตหรือแค่ทำต้นแบบรายงาน การเชี่ยวชาญวิธีเพิ่มเงาให้รูปทรงสามารถทำให้ไฟล์ Word ของคุณดูเป็นมืออาชีพมากขึ้น
@@ -261,8 +257,3 @@ print(f"Document saved to {output_path}")
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมผืนผ้าพร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

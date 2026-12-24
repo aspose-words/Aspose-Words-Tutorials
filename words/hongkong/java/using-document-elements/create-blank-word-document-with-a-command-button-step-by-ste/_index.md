@@ -43,10 +43,6 @@ title: 使用指令按鈕建立空白 Word 文件 – 逐步指南
 url: /zh-hant/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立空白 Word 文件並加入指令按鈕 – 步驟指南
 
 如果您需要 **建立空白 Word 文件** 並包含互動按鈕，本教學將向您展示如何使用 Aspose.Words for .NET 完成。您將學會 **插入指令按鈕**、調整外觀以及使其可點擊——只需幾行 C# 程式碼。
@@ -225,8 +221,3 @@ namespace WordButtonDemo
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

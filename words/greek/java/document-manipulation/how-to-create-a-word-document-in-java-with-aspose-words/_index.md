@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε ένα έγγραφο Word σε Ja
 url: /el/java/document-manipulation/how-to-create-a-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα έγγραφο Word σε Java με το Aspose.Words
 
 Αν χρειάζεστε **να δημιουργήσετε ένα έγγραφο Word σε Java**, αυτό το tutorial δείχνει τη πλήρη διαδικασία από την αρχή μέχρι το τέλος. Θα μάθετε πώς να εισάγετε έναν έλεγχο απλού κειμένου, να προσθέσετε ένα placeholder, να γράψετε κείμενο γύρω του, και τελικά **να αποθηκεύσετε το έγγραφο σε αρχείο**.
@@ -247,8 +243,3 @@ public class InsertSDTDemo {
 - [Δημιουργία εγγράφου Word σε Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Βελτιστοποίηση μετατροπής εγγράφου σε κείμενο με Aspose.Words Java: Αποδοτικότητα και Απόδοση](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
 - [Εισαγωγή πεδίου κειμένου φόρμας σε έγγραφο Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

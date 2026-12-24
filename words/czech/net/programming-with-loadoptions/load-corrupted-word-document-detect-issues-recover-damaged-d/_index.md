@@ -26,10 +26,6 @@ title: Načíst poškozený Word dokument – Detekovat problémy a obnovit poš
 url: /cs/net/programming-with-loadoptions/load-corrupted-word-document-detect-issues-recover-damaged-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst poškozený Word dokument – Detekce problémů a obnovení poškozeného docx
 
 Už jste někdy zkusili otevřít soubor Word, který najednou odmítá načíst a hází vágní chyby? Nejste v tom sami. **Load corrupted word document** je scénář, se kterým se setkává mnoho vývojářů při práci s nahrávkami od uživatelů, automatizovanými pipeline nebo starými archivy. Dobrá zpráva? S Aspose.Words můžete okamžitě **detect corrupted word file** a rozhodnout, zda proces ukončit nebo se pokusit o opravu. V tomto tutoriálu vás provedeme *how to recover damaged docx* pomocí `LoadOptions` — bez potřeby externích nástrojů.
@@ -256,8 +252,3 @@ Dále můžete zkoumat:
 - **Advanced recovery** – použít `DocumentVisitor` k procházení opraveného dokumentu a sbírat jen ty prvky, na kterých vám záleží (tabulky, obrázky atd.).
 
 Vyzkoušejte to, upravte možnosti obnovy podle svého scénáře a nechte knihovnu udělat těžkou práci. Pokud narazíte na problémy, zanechte komentář nebo si prohlédněte referenci Aspose.Words API pro podrobnější přizpůsobení. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

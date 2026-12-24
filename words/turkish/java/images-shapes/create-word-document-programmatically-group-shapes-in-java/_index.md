@@ -37,10 +37,6 @@ title: Programlı olarak Word belgesi oluştur, Java’da şekilleri grupla
 url: /tr/java/images-shapes/create-word-document-programmatically-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da programlı olarak Word belgesi oluşturma, şekilleri gruplama
 
 Programlı olarak **Word belgesi oluşturmanız** gerekiyorsa, bu kılavuz size eksiksiz bir çözüm sunar. **Word'de şekilleri gruplamayı**, bir dikdörtgen eklemeyi, boyutunu ayarlamayı ve diğer şekilleri eklemeyi—hepsini Java ve Aspose.Words for Java kütüphanesini kullanarak göreceksiniz.
@@ -188,8 +184,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Java ile Word Belgesi Oluşturma – Gölge Efektiyle Dikdörtgen Şekil Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Java ile Word'de Dikdörtgen Şekil Oluşturma – Tam Kılavuz](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [.NET için Aspose.Words Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat tvar skupiny
 
 ## Zavedení
@@ -143,14 +137,3 @@ Ano, text můžete do tvarů přidat pomocí `AppendChild` metoda pro přidání
 
 ### Je možné seskupovat tvary dynamicky na základě vstupu uživatele?
 Ano, tvary můžete dynamicky vytvářet a seskupovat na základě uživatelského vstupu úpravou vlastností a metod odpovídajícím způsobem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

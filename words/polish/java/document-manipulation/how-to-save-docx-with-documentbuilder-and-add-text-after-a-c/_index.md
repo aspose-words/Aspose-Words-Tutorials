@@ -50,10 +50,6 @@ title: Jak zapisać docx przy użyciu DocumentBuilder i dodać tekst po kontrolc
 url: /pl/java/document-manipulation/how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać docx przy użyciu DocumentBuilder i dodać tekst po kontrolce
 
 Jeśli potrzebujesz **zapisać docx przy użyciu DocumentBuilder**, ten tutorial pokazuje dokładnie, jak to zrobić. Zobaczysz, jak **wstawić kontrolkę tekstu zwykłego**, ustawić jej tytuł i placeholder, a następnie **dodać tekst po kontrolce**, aby końcowy dokument brzmiał naturalnie.
@@ -273,8 +269,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Zapisz docx jako pdf w Javie – Kompletny przewodnik krok po kroku](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Zapisz docx jako markdown w Javie – Kompletny przewodnik krok po kroku](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

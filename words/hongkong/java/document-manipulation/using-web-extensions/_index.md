@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用 Web 擴充
-
 
 ## Aspose.Words for Java 中的 Web 擴充功能使用簡介
 
@@ -112,14 +105,3 @@ Aspose.Words for Java 支援各種類型的 Web 擴展，包括具有不同儲�
 ### 如何找到有關在 Aspose.Words for Java 中使用 Web 擴充功能的更多資訊和資源？
 
 有關在 Aspose.Words for Java 中使用 Web 擴充功能的詳細文件和資源，您可以參考 Aspose 文件： [這裡](https://reference.aspose.com/words/java/)。它提供了使用 Web 擴充功能來增強文件功能的深入資訊、範例和指南。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

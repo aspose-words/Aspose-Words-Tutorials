@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich den Schriftzeilenabstand im Word-Dokument
 Aspose.Words für .NET vereinfacht die Erstellung und Bearbeitung von Word-Dokumenten. Dieses Beispiel zeigt, wie Sie ein Word-Dokument initialisieren, eine benutzerdefinierte Schriftart festlegen und den Zeilenabstand einer bestimmten Schriftart abrufen. Ob Sie die Dokumenterstellung automatisieren oder Textstile analysieren – diese Anleitung bietet klare Anweisungen und praktische Codeausschnitte, um Ihre Ziele effizient zu erreichen. Aspose.Words für .NET ist eine leistungsstarke Bibliothek für Entwickler, die mit Word-Dokumenten in C# oder VB.NET arbeiten.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 Um dieses Beispiel zu verwenden, führen Sie die folgenden Schritte aus:  
 1. Laden Sie Aspose.Words für .NET herunter und installieren Sie es  
@@ -45,12 +33,3 @@ Um dieses Beispiel zu verwenden, führen Sie die folgenden Schritte aus:
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

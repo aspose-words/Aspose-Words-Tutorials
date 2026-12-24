@@ -41,10 +41,6 @@ title: Αποθήκευση docx ως txt – Πλήρης Οδηγός για �
 url: /el/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Πλήρης Οδηγός για την Εξαγωγή Εξισώσεων Word
 
 Έχετε αναρωτηθεί ποτέ πώς να **save docx as txt** διατηρώντας εκείνους τους επίμονα μαθηματικούς τύπους ανέπαφους; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζονται έξοδο plain‑text αλλά εξακολουθούν να θέλουν τις εξισώσεις να αποδίδονται σε χρησιμοποιήσιμη μορφή.  
@@ -244,8 +240,3 @@ if __name__ == "__main__":
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να εξοικειωθείτε με επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας projects.
 
 - [Αποθήκευση Εγγράφου ως TXT – Πλήρης Οδηγός C# για τη Μετατροπή DOCX σε Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

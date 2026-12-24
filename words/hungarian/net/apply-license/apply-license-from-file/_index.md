@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licenc alkalmazása fájlból
 
 ## Bevezetés
@@ -106,14 +100,3 @@ Ideiglenes jogosítványt igényelhet a [Aspose weboldal](https://purchase.aspos
 
 ### A licencfájl gépspecifikus?  
 Nem, a licencfájl nincs egy adott géphez kötve. Bármelyik gépen használhatod, amíg az a licencszerződés feltételein belül marad.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

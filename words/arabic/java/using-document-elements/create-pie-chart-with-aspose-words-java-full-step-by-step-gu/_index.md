@@ -48,10 +48,6 @@ title: إنشاء مخطط دائري باستخدام Aspose.Words Java – د�
 url: /ar/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط دائري باستخدام Aspose.Words Java – دليل خطوة‑بخطوة كامل
 
 هل تساءلت يومًا كيف **إنشاء مخطط دائري** برمجيًا في Java دون التعامل مع واجهات برمجة التطبيقات منخفضة المستوى للرسم؟ لست الوحيد. يحتاج العديد من المطورين إلى تمثيل بصري سريع للتقارير أو لوحات المعلومات أو المستندات الآلية، ويتجهون إلى Aspose.Words لأنها تتولى الجزء الأكبر من العمل.  
@@ -197,8 +193,3 @@ Aspose.Words تجعل إدراج المخطط سطرًا واحدًا. هنا ن
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [كيفية إنشاء مستندات PDF باستخدام Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [كيفية إضافة علامة مائية إلى المستندات باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

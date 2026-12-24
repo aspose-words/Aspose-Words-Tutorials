@@ -47,10 +47,6 @@ title: วิธีบันทึกไฟล์ Word เป็น markdown แ
 url: /th/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Word เป็น markdown และรักษาสมการไว้ด้วย Aspose.Words สำหรับ Python
 
 หากคุณต้องการ **save Word as markdown** ขณะยังคงรักษาสมการทั้งหมดไว้ คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน ไม่ว่าคุณจะเผยแพร่บล็อกเทคนิค, สร้างเอกสาร static‑site, หรือย้ายรายงานเก่า คุณจะได้เรียนรู้วิธี **convert docx to markdown** และ **export Word equations to LaTeX** ภายในไม่กี่นาที
@@ -191,8 +187,3 @@ for filename in os.listdir(input_dir):
 
 - [วิธีบันทึก Markdown จาก Word – คู่มือ Python ฉบับสมบูรณ์](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [ส่งออกเอกสาร Word ไปยัง Markdown ด้วย Aspose.Words API สำหรับ .NET พร้อม MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

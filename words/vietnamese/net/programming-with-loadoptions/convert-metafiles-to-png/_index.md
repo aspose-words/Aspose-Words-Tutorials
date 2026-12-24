@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Metafiles sang PNG
 
 ## Giới thiệu
@@ -103,15 +97,3 @@ Có, cần có giấy phép để có đầy đủ chức năng. Bạn có thể
 
 ### Tôi có thể sử dụng phương pháp này cho các định dạng đồ họa khác như JPEG hoặc GIF không?
 Phương pháp cụ thể này dành cho các tệp siêu dữ liệu, nhưng Aspose.Words cho .NET hỗ trợ nhiều định dạng hình ảnh khác nhau. Tham khảo [tài liệu](https://reference.aspose.com/words/net/) để biết thêm thông tin.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

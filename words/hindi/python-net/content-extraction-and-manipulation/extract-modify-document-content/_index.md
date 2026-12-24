@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ों में सामग्री निकालना और संशोधित करना
-
 
 ## पायथन के लिए Aspose.Words का परिचय
 
@@ -150,14 +143,3 @@ Python के लिए Aspose.Words को स्थापित करने �
 ### मैं अपने वर्ड दस्तावेज़ों को अन्य किन प्रारूपों में परिवर्तित कर सकता हूँ?
 
 Aspose.Words विभिन्न प्रारूपों जैसे PDF, HTML, EPUB, आदि में रूपांतरण का समर्थन करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Spara Word som Markdown – Komplett guide med Aspose.Words
 url: /sv/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Word som Markdown – Komplett guide med Aspose.Words
 
 Har du någonsin behövt **spara Word som markdown** men varit osäker på vilken API‑anrop som gör jobbet? Du är inte ensam—utvecklare frågar ständigt hur man **konverterar docx till markdown** utan att förlora formateringsdetaljer som tomma stycken.  
@@ -291,13 +287,7 @@ Redo att lägga in detta i ditt eget projekt? Hämta koden, justera filsökväga
 
 ![Illustration av ett Word-dokument som omvandlas till en Markdown-fil – process för att spara Word som markdown](/images/save-word-as-markdown.png "save word as markdown illustration")
 
-
 ## Relaterade handledningar
 
 - [Konvertera Word till Markdown i C# – Full guide med bildextraktion](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

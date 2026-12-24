@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج صورة مضمنة في مستند Word
 
 ## مقدمة
@@ -91,14 +85,3 @@ doc.Save(dataDir + "InsertInlineImage.docx");
 
 ### هل يمكنني تضمين الصور من عناوين URL في مستند Word باستخدام Aspose.Words لـ .NET؟
 نعم، يمكنك تنزيل الصور من عناوين URL باستخدام مكتبات .NET ثم إدراجها في مستند Word باستخدام Aspose.Words لـ .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

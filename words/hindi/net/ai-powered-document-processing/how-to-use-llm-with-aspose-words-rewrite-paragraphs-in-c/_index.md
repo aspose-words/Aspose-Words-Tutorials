@@ -25,10 +25,6 @@ title: Aspose.Words के साथ LLM का उपयोग कैसे क
 url: /hi/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ LLM का उपयोग कैसे करें – C# में पैराग्राफ पुनर्लेखन
 
 क्या आपने कभी **LLM का उपयोग** करके Word दस्तावेज़ को बिना मैन्युअली खोले पॉलिश करने के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को प्रोग्रामेटिकली *पैराग्राफ टेक्स्ट बदलने* की ज़रूरत पड़ती है, लेकिन उनके पास एक साफ़ AI‑ड्रिवेन वर्कफ़्लो नहीं होता।  
@@ -269,8 +265,3 @@ Document saved as output.docx
 हमने **LLM का उपयोग** करके Aspose.Words के साथ पूरी प्रक्रिया को कवर किया: दस्तावेज़ लोड करना, **लोकल LLM से कनेक्ट** करना, पैराग्राफ निकालना, **AI का उपयोग करके टेक्स्ट पुनर्लेखन**, **पैराग्राफ टेक्स्ट बदलना**, और अंत में परिणाम सहेजना। कोड स्व-निहित है, तुरंत चलाने योग्य है, और AI को पारंपरिक दस्तावेज़ ऑटोमेशन के साथ मिलाने का एक व्यावहारिक तरीका दर्शाता है।
 
 इसे चलाएँ, प्रॉम्प्ट को ट्यून करें, और...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

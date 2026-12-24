@@ -64,10 +64,6 @@ title: Lưu DOCX thành Markdown – Hướng dẫn Java toàn diện
 url: /vi/java/document-conversion-and-export/save-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu DOCX dưới dạng Markdown – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save docx as markdown** mà không mất cấu trúc của các bảng? Bạn không phải là người duy nhất bối rối về vấn đề này. Dù bạn đang xây dựng một trình tạo trang tĩnh, một quy trình tài liệu, hay chỉ cần một cách nhanh chóng để chuyển một báo cáo Word thành tệp Markdown, cách tiếp cận đúng có thể tiết kiệm cho bạn hàng giờ chỉnh sửa thủ công.
@@ -233,8 +229,3 @@ Hãy thử nghiệm, điều chỉnh các tùy chọn, và để các tệp Mark
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [lưu docx dưới dạng markdown – Hướng dẫn C# đầy đủ với trích xuất hình ảnh](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

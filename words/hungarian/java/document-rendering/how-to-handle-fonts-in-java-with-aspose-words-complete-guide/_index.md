@@ -25,10 +25,6 @@ title: Hogyan kezeljünk betűtípusokat Java-ban az Aspose.Words segítségéve
 url: /hu/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kezeljük a betűtípusokat Java‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan kezeljük a betűtípusokat**, amikor egy Word‑dokumentum olyan betűkészletet hivatkozik, amely nincs telepítve a szerveren? Ez a helyzet sok fejlesztőt meglep, különösen, ha az Aspose.Words‑szal automatizálod a dokumentumgenerálást vagy -konvertálást. A jó hír? Minden betűtípus‑helyettesítési eseményt elkapunk, és reagálunk rá – találgatás nélkül.
@@ -232,8 +228,3 @@ Ezekkel a lépésekkel teljes láthatóságot nyersz a hiányzó betűtípusok f
 Készen állsz a következő kihívásra? Próbáld ki a visszahívást úgy, hogy **összes** figyelmeztetést naplózz, kísérletezz a `FontSettings`‑tel egyedi helyettesítési szabályokhoz, vagy integráld ezt a logikát egy Spring‑Boot mikro‑szolgáltatásba, amely dokumentumokat dolgoz fel „on‑the‑fly”.
 
 Boldog kódolást, és legyenek a dokumentumaid mindig a megfelelő betűtípussal renderelve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

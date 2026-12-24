@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sichern von Dokumenten mit fortschrittlichen Schutztechniken
-
 
 ## Einführung
 
@@ -45,7 +38,6 @@ Sie können Ihrem Dokument ein Kennwort hinzufügen, um den Zugriff einzuschrän
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Verschlüsseln von Dokumentinhalten
 
@@ -100,14 +92,3 @@ Digitale Signaturen gewährleisten die Authentizität und Integrität von Dokume
 ### Wie kann ich vertrauliche Informationen dauerhaft aus einem Dokument entfernen?
 
 Nutzen Sie die Schwärzungsfunktion, um vertrauliche Informationen dauerhaft aus einem Dokument zu entfernen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

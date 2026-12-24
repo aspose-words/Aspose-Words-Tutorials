@@ -47,10 +47,6 @@ title: Como converter markdown para docx com Aspose.Words em Python
 url: /pt/python/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter markdown para docx com Aspose.Words em Python
 
 Se você precisar **converter markdown para docx** programaticamente, este guia mostra uma solução pronta‑para‑usar. Ao configurar uma **quebra de espaço de largura zero** você mantém quebras de linha exatamente como aparecem no arquivo fonte, evitando a fusão indesejada de parágrafos. As etapas abaixo funcionam com Aspose.Words for Python via .NET (aw) v23.10 ou posterior.
@@ -238,8 +234,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 
 - [Converter arquivo Docx para Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
 - [Dominar Aspose.Words para Python: formatar tabelas e listas Markdown](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

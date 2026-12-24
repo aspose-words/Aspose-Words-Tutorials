@@ -25,10 +25,6 @@ title: Hogyan konvertáljuk a Word egyenleteket LaTeX-re – Mentés TXT formát
 url: /hu/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk egyenleteket Word-ben LaTeX-re – Mentés TXT-ként
 
 A Word-dokumentumból LaTeX jelölésre történő egyenletkonvertálás gyakori igény a tudományos cikkekkel, e‑learning tartalommal vagy bármely olyan munkafolyamattal foglalkozó fejlesztők számára, amely a Microsoft Office és a LaTeX között hidat képez. Volt már nehézsége a bonyolult Office Math blokk másolásával, és a végeredmény torz szimbólumok voltak? Nem vagy egyedül.  
@@ -200,8 +196,3 @@ Most már van egy szilárd, vég‑től‑végig tartó recepted arra, hogyan **
 Innen tovább felfedezheted, hogyan **exportálj matematikát** más formátumokba (HTML, Markdown), vagy automatizálhatod a **docx mentését txt‑ként** nagy tudományos cikkgyűjteményekhez. Ugyanaz a minta – betöltés, konfigurálás, mentés – mindenhol alkalmazható, szóval nyugodtan kísérletezz.
 
 Van még olyan forgatókönyv, ami érdekel? Hagyj egy megjegyzést vagy üzenj a GitHub‑on. Boldog konvertálást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

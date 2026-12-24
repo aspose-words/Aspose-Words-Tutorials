@@ -23,10 +23,6 @@ title: Aspose.Words के साथ Word को PDF के रूप में 
 url: /hi/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save word as pdf – Aspose.Words के साथ पूर्ण Java ट्यूटोरियल
 
 क्या आपको कभी **save word as pdf** करने की ज़रूरत पड़ी है लेकिन परिणाम में हर फ़्लोटिंग इमेज या टेक्स्ट बॉक्स गड़बड़ हो गया? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में, विशेष रूप से जब रिपोर्ट्स को स्वचालित रूप से जेनरेट किया जाता है, तो शैप लेआउट सफलता या विफलता का प्रमुख कारक होता है।  
@@ -196,8 +192,3 @@ A: Aspose.Words UI प्रीव्यू नहीं देता, लेक
 इसे आज़माएँ, `ExportFloatingShapesAsInlineTag` सेटिंग को बदलें, और देखें कि आउटपुट कैसे बदलता है। यदि आप किनारे के केसों का सामना करते हैं, तो Aspose कम्युनिटी फ़ोरम और API रेफ़रेंस फ़ॉलो‑अप प्रश्न पूछने के लिए बेहतरीन जगहें हैं।  
 
 कोडिंग का आनंद लें, और Word दस्तावेज़ों को बेदाग PDFs में बदलने का मज़ा उठाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Cách lưu Word thành PDF với gắn thẻ hình dạng trong Python
 url: /vi/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Word thành PDF với gắn thẻ hình dạng trong Python
 
 Nếu bạn cần **save Word as PDF** và giữ mọi hình vẽ chính xác ở vị trí của chúng, hướng dẫn này sẽ cho bạn một cách đáng tin cậy để thực hiện với Aspose.Words for Python. Bạn cũng sẽ học **how to export shapes** và **how to tag shapes** để các đối tượng nổi trở thành các phần tử nội tuyến trong quá trình chuyển đổi.
@@ -214,8 +210,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [How to save Word as PDF with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

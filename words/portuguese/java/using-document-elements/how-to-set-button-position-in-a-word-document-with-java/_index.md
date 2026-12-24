@@ -79,10 +79,6 @@ title: Como definir a posição do botão em um documento Word com Java
 url: /pt/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como definir a posição do botão em um documento Word com Java
 
 Se você precisar **definir a posição do botão** dentro de um arquivo Word, este guia mostra uma solução completa e executável. Seja construindo um modelo que requer interação do usuário ou automatizando um formulário, você aprenderá exatamente **como inserir botão** usando Aspose.Words for Java e controlar seu posicionamento.
@@ -292,8 +288,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Adicionar um campo de formulário Combo Box a um documento Word com Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Como carregar documentos Word com Aspose.Words Java: Guia abrangente](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

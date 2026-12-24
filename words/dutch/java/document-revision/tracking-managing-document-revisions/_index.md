@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentrevisies volgen en beheren
-
 
 ## Invoering
 
@@ -132,14 +125,3 @@ U kunt Aspose.Words voor Java downloaden van de website op [https://releases.asp
 ## Conclusie
 
 In deze uitgebreide handleiding hebben we besproken hoe u documentrevisies kunt bijhouden en beheren met Aspose.Words voor Java. Van het begrijpen van de basisprincipes van Aspose.Words voor Java tot het inschakelen van revisietracking en het beheren van documentversies: u beschikt nu over de kennis om documentrevisiebeheer in uw projecten effectief uit te voeren. Aspose.Words voor Java is een krachtige tool die het proces vereenvoudigt, of u nu een beginner of een ervaren ontwikkelaar bent. Begin er vandaag nog mee en stroomlijn uw documentbeheertaken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

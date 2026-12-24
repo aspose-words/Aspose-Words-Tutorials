@@ -55,23 +55,11 @@ og_description: Mã từng bước để thêm số trang động vào chân tra
 og_image_alt: Hướng dẫn cách thêm số trang tự động vào chân trang tài liệu Word bằng Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm số trang vào chân trang của tài liệu Word bằng Aspose.Words
 Hướng dẫn này cho thấy cách sử dụng Aspose.Words Document và DocumentBuilder để chèn số trang tự động cập nhật vào chân trang chính của tài liệu Word. Bằng cách thêm số trang bằng chương trình, bạn đảm bảo việc phân trang nhất quán trên toàn bộ tệp mà không cần chỉnh sửa thủ công. Mã ví dụ đã sẵn sàng để chạy trong môi trường .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -110,12 +98,3 @@ A: `InsertField` nhận mã trường và một kết quả trường tùy chọ
 
 **Q: Tôi có thể đặt các trường "Page X of Y" tương tự trong header thay vì footer không?**  
 A: Đúng—thay `HeaderFooterType.FooterPrimary` bằng `HeaderFooterType.HeaderPrimary` (hoặc một loại header khác) trước khi chèn các trường.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

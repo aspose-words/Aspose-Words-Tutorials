@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός αναγνωριστικού παρόχου υπογραφής σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -124,15 +118,3 @@ DigitalSignatureUtil.Sign(dataDir + "Digitally signed.docx",
 ### Τι γίνεται αν δεν έχω γραμμή υπογραφής στο έγγραφό μου;
 
 Θα χρειαστεί πρώτα να εισαγάγετε μια γραμμή υπογραφής. Το Aspose.Words παρέχει μεθόδους για την προσθήκη γραμμών υπογραφής μέσω προγραμματισμού.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

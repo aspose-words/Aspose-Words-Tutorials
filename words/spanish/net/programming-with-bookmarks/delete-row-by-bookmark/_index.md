@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar fila por marcador en un documento de Word
 
 ## Introducción
@@ -98,14 +92,3 @@ Sí, Aspose.Words para .NET proporciona varios métodos para navegar y manipular
 
 ### ¿Este método funciona para todos los tipos de documentos de Word?
 Este método funciona con documentos compatibles con Aspose.Words para .NET. Asegúrese de que el formato de su documento sea compatible.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

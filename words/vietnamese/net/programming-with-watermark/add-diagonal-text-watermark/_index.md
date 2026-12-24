@@ -59,23 +59,11 @@ og_description: Học cách nhúng watermark văn bản nghiêng với phông ch
 og_image_alt: Hướng dẫn cách thêm watermark văn bản chéo với phông tùy chỉnh vào tài liệu Word bằng Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Watermark Văn bản Chéo với Phông Tùy chỉnh trong Tài liệu Word bằng Aspose.Words
 Hướng dẫn này sẽ đưa bạn qua các bước tạo một tài liệu Word mới, cấu hình watermark văn bản chéo với các thiết lập phông chữ bạn chọn, áp dụng nó qua API Document.Watermark.SetText, và lưu kết quả dưới dạng tệp .docx. Khi hoàn thành, bạn sẽ có một tài liệu được gắn watermark chuyên nghiệp, thể hiện thương hiệu hoặc quyền sở hữu của bạn. Mã nguồn từng bước đã sẵn sàng để sao chép vào bất kỳ dự án .NET nào.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -115,12 +103,3 @@ A: Word sẽ chuyển sang phông mặc định cho watermark, vì vậy văn b�
 
 **Q: Có thể thêm watermark vào tệp `.docx` hiện có thay vì tạo tệp mới không?**  
 A: Tải tệp hiện có bằng `Document document = new Document("Existing.docx");` sau đó cấu hình `TextWatermarkOptions` và gọi `document.Watermark.SetText` như đã minh họa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

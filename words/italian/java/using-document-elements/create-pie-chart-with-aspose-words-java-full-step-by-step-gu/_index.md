@@ -50,10 +50,6 @@ title: Crea un grafico a torta con Aspose.Words Java – Guida completa passo pa
 url: /it/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un grafico a torta con Aspose.Words Java – Guida completa passo‑passo
 
 Ti sei mai chiesto come **creare un grafico a torta** programmaticamente in Java senza lottare con API di disegno a basso livello? Non sei l'unico. Molti sviluppatori hanno bisogno di una visualizzazione rapida per report, dashboard o documenti automatizzati, e ricorrono ad Aspose.Words perché gestisce il lavoro pesante.  
@@ -197,8 +193,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Come creare documenti PDF con Aspose.Words per Java | Document Processing API](/words/english/java/)
 - [Come aggiungere filigrana ai documenti usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση πεδίου
 
 ## Εισαγωγή
@@ -96,14 +90,3 @@ doc.Save(dataDir + "WorkingWithFields.RemoveField.docx");
 
 ### Λειτουργεί αυτή η μέθοδος με όλες τις μορφές εγγράφων του Word;
 Ναι, λειτουργεί με DOCX, DOC και άλλες μορφές Word που υποστηρίζονται από το Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 15
 url: /ja/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # データの視覚化とフォーマット
-
 
 ## Aspose.Words チュートリアルにおけるデータの視覚化と書式設定の概要
 
@@ -46,9 +41,3 @@ Aspose.Words for Python を使用して、リッチ メディア イメージで
 Aspose.Words for Python を使用して、Office Math を活用して高度な数式を作成する方法を学びます。方程式を段階的に作成、書式設定、挿入します。
 ### [視覚的に印象的なドキュメントの形状とレイアウトを作成する](./document-shape-handling-formatting/)
 Aspose.Words for Python を使用して、視覚的に魅力的なドキュメント レイアウトを作成します。図形の追加、スタイルのカスタマイズ、画像の挿入、テキスト フローの管理、魅力の向上の方法を学びます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

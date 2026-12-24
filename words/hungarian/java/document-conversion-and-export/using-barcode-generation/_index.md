@@ -10,12 +10,6 @@ url: /hu/java/document-conversion-and-export/using-barcode-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód generálás az Aspose.Words for Java-ban
 
 ## Bevezetés a vonalkód generálás használatába az Aspose.Words for Java-ban
@@ -116,11 +110,3 @@ A részletes dokumentációért és további kódrészletekért látogasd meg a 
 **Legutóbb frissítve:** 2025-12-11  
 **Tesztelve ezzel:** Aspose.Words for Java 24.12 (legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

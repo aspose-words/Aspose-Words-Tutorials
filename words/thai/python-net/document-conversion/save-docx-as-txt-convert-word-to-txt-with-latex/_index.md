@@ -29,10 +29,6 @@ title: บันทึก docx เป็น txt – แปลง Word เป็�
 url: /th/python/document-conversion/save-docx-as-txt-convert-word-to-txt-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น txt – แปลง Word เป็น TXT ด้วย LaTeX
 
 เคยต้องการ **save docx as txt** แต่กังวลว่าสมการของคุณจะหายไปในการแปลงหรือไม่? คุณไม่ได้เป็นคนเดียว หลายนักพัฒนาพบอุปสรรคเมื่อพยายาม **convert word to txt** และคงความสมบูรณ์ของคณิตศาสตร์ไว้  
@@ -205,8 +201,3 @@ if __name__ == "__main__":
 
 - [บันทึก docx เป็น txt – ส่งออก Word Math เป็น LaTeX ด้วย C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown และบันทึกเป็น PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

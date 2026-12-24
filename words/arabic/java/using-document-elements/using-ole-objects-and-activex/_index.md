@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام كائنات OLE وعناصر التحكم ActiveX في Aspose.Words لـ Java
 
 في هذا البرنامج التعليمي، سنستكشف كيفية العمل مع كائنات OLE (ربط الكائنات وتضمينها) وعناصر تحكم ActiveX في Aspose.Words لجافا. تُعد كائنات OLE وعناصر تحكم ActiveX أدوات فعّالة تُمكّنك من تحسين مستنداتك من خلال تضمين أو ربط محتوى خارجي، مثل جداول البيانات، وملفات الوسائط المتعددة، أو عناصر التحكم التفاعلية. تابع معنا لنتعمق في أمثلة التعليمات البرمجية ونتعلم كيفية استخدام هذه الميزات بفعالية.
@@ -140,15 +134,3 @@ public void readActiveXControlProperties() throws Exception
    - يمكنك تنزيل Aspose.Words for Java من [هنا](https://releases.aspose.com/words/java/).
 
 ابدأ باستخدام Aspose.Words for Java اليوم واكتشف الإمكانات الكاملة لأتمتة المستندات وتخصيصها!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

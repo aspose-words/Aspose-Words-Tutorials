@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 버전 관리 및 기록
-
 
 ## 소개
 
@@ -103,14 +96,3 @@ Aspose.Words for Java를 사용하여 문서 버전 관리 및 히스토리를 �
 ### 더 많은 자료와 문서는 어디에서 찾을 수 있나요?
 
 Aspose.Words for Java에 대한 포괄적인 설명서와 추가 리소스에 액세스할 수 있습니다. [여기](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

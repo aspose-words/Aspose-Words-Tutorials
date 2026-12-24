@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm thế nào để giữ tài liệu của bạn an toàn và bảo mật
-
 
 Trong thời đại kỹ thuật số này, nơi thông tin là chìa khóa, việc giữ cho tài liệu của bạn an toàn và bảo mật là vô cùng quan trọng. Cho dù đó là tệp cá nhân, tài liệu kinh doanh hay dữ liệu bí mật, việc bảo vệ chúng khỏi truy cập trái phép và các mối đe dọa tiềm ẩn là rất quan trọng. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình bảo mật tài liệu của mình bằng Aspose.Words for Java, một thư viện xử lý văn bản và thao tác tài liệu mạnh mẽ.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. Chuyển đổi các tài liệu an toàn sang các định dạng khác
 
 Aspose.Words for Java cũng cho phép bạn chuyển đổi các tài liệu được bảo mật sang nhiều định dạng khác nhau, chẳng hạn như PDF hoặc HTML:
@@ -200,13 +192,3 @@ Không, Aspose.Words không cung cấp tính năng khôi phục mật khẩu. H�
 
 ### Tôi có thể tùy chỉnh giao diện của hình mờ không?
 Có, bạn có thể tùy chỉnh hoàn toàn giao diện của hình mờ, bao gồm văn bản, phông chữ, màu sắc, kích thước và chế độ xoay.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

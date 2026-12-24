@@ -75,10 +75,6 @@ title: How to convert docx to markdown with images in a subfolder
 url: /java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert docx to markdown with images in a subfolder
 
 If you need to **convert docx to markdown** while keeping every embedded picture neatly organized, you’ve come to the right place. Many developers generate reports, manuals, or blog drafts programmatically and end up with a chaotic mix of image files scattered across the output directory. This tutorial shows you a clean, callback‑driven approach using Aspose.Words for .NET that exports a document to markdown, stores each image in a dedicated *md‑resources* folder, and saves the final markdown file ready for publishing.
@@ -317,9 +313,3 @@ Got more questions or discovered a corner case we didn’t cover? Drop a comment
 - [Create Markdown From Document Export And Save Images](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [Master Markdown Conversion with Aspose.Words: Tables & Images Guide](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [Convert Docx To Pdf With Inline Shape Export Step By Step Gu](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

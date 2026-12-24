@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 콘텐츠 추출을 위한 도우미 메서드
-
 
 ## Java용 Aspose.Words에서 콘텐츠 추출을 위한 도우미 메서드 소개
 
@@ -171,14 +164,3 @@ Aspose.Words for Java를 설치하려면 Aspose 웹사이트에서 다운로드�
 ### Aspose.Words for Java에 대한 추가 문서와 예제는 어디에서 찾을 수 있나요?
 
 Aspose.Words for Java에 대한 포괄적인 설명서와 예제는 Aspose 웹사이트에서 확인하실 수 있습니다. [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) 자세한 문서와 리소스를 확인하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

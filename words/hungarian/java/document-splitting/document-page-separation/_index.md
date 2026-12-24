@@ -7,18 +7,11 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumoldalak szétválasztása
 
 ## Bevezetés
 
 Elgondolkodtál már azon, hogyan lehet egy nagy Word-dokumentumot különálló oldalakra bontani anélkül, hogy izzadnod kellene? Képzeld el, hogy van egy vaskos jelentésed vagy kéziratod, és minden oldalra külön fájlban van szükséged. Ez macerásnak hangzik, ugye? Nos, már nem az! Az Aspose.Words for Java segítségével ezt a feladatot mindössze néhány lépésben automatizálhatod. Ez a cikk lépésről lépésre végigvezet a teljes folyamaton. Szóval, fogj egy csésze kávét, és vágjunk bele!
-
 
 ## Előfeltételek  
 
@@ -29,7 +22,6 @@ Mielőtt belekezdenénk, győződjünk meg róla, hogy minden a helyén van:
 3. Szétválasztandó dokumentum: A Word-dokumentumod (pl. `Big document.docx`) feldolgozásra kész.  
 4. Aspose licenc (opcionális): A teljes funkciók feloldásához licencre lehet szüksége. Szerezzen be egyet [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) ha szükséges.  
 
-
 ## Csomagok importálása  
 
 Először is importálnod kell a szükséges csomagokat a Java projektedbe. Íme a sablonkód:  
@@ -39,7 +31,6 @@ import com.aspose.words.Document;
 import java.text.MessageFormat;
 import java.io.IOException;
 ```  
-
 
 ## 1. lépés: A dokumentum betöltése  
 
@@ -53,7 +44,6 @@ Document doc = new Document(dataDir + "Big document.docx");
 - Csere `"Your/Document/Directory/"` a dokumentumkönyvtár elérési útjával.  
 - `"Big document.docx"` az a fájl, amelyet különálló oldalakra fogsz osztani.  
 
-
 ## 2. lépés: A teljes oldalszám lekérése  
 
 Most, hogy a dokumentum be van töltve, meg kell határoznia, hogy hány oldalt tartalmaz. Ezt a következővel teheti meg: `getPageCount` módszer.  
@@ -64,7 +54,6 @@ int pageCount = doc.getPageCount();
 
 - `getPageCount` lekéri a Word dokumentumban található oldalak teljes számát.  
 - Az eredményt a `pageCount` változó a további feldolgozáshoz.  
-
 
 ## 3. lépés: Végigmérés minden oldalon  
 
@@ -89,11 +78,9 @@ for (int page = 0; page < pageCount; page++) {
    - A `save` metódus a kibontott oldalt egy új fájlba írja.  
    - `MessageFormat.format` dinamikusan elnevezi az egyes fájlokat `SplitDocument.PageByPage_1.docx`, `SplitDocument.PageByPage_2.docx`, és így tovább.  
 
-
 ## Következtetés  
 
 Soha nem volt még ilyen egyszerű oldalakat szétválasztani egy nagyméretű Word-dokumentumból. Az Aspose.Words for Java segítségével ezt a feladatot perceken belül elvégezheti. Akár jelentéseket, szerződéseket vagy e-könyveket kezel, ez a megoldás a legjobb eszköz. Szóval miért várna? Kezdje el a dokumentumok szétválasztását, mint egy profi!  
-
 
 ## GYIK  
 
@@ -111,14 +98,3 @@ A `extractPages` A metódus megőrzi az összes tartalmat, beleértve a képeket
 
 ### Fel tudok bontani más fájltípusokat, például PDF-et?  
 Nem, ez az oktatóanyag Word dokumentumokra összpontosít. PDF felosztásához használd az Aspose.PDF fájlt.  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

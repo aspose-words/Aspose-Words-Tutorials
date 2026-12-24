@@ -39,10 +39,6 @@ title: Jak utworzyć przycisk polecenia ActiveX w programie Word przy użyciu C#
 url: /pl/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć przycisk polecenia ActiveX w Wordzie przy użyciu C#
 
 Jeśli potrzebujesz **utworzyć przycisk polecenia ActiveX** wewnątrz pliku Word, ten przewodnik pokaże Ci dokładne kroki. Korzystając z Aspose.Words for .NET możesz dodać, ustawić pozycję i skonfigurować przycisk w pełni z kodu C#.
@@ -207,8 +203,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz dokument Word przy użyciu Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Utwórz prostokątny kształt w Wordzie przy użyciu Aspose.Words – przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

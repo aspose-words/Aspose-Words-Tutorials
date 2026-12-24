@@ -54,10 +54,6 @@ title: Skapa en anpassad AI-modell – Fullständig guide till grammatikkontroll
 url: /sv/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa anpassad AI-modell – Fullständig guide till grammatikkontroll i C#
 
 Har du någonsin undrat hur man **create custom AI model** som kan upptäcka grammatikfel i dina Word-dokument? Du är inte ensam. I många projekt dyker behovet av att **check grammar with AI** upp, men de vanliga molntjänsterna känns tunga eller kostsamma.  
@@ -296,8 +292,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Aspose Load Options – Ladda DOCX med anpassade teckensnittsinställningar](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [Konvertera Docx‑fil till Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

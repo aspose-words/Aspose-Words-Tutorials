@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjaga Dokumen Anda Tetap Aman dan Terlindungi
-
 
 Di era digital ini, di mana informasi adalah kunci, menjaga dokumen Anda tetap aman dan terlindungi adalah hal yang sangat penting. Baik itu berkas pribadi, dokumen bisnis, atau data rahasia, menjaganya dari akses yang tidak sah dan potensi ancaman sangatlah penting. Dalam panduan lengkap ini, kami akan memandu Anda melalui proses pengamanan dokumen menggunakan Aspose.Words untuk Java, pustaka pengolah kata dan manipulasi dokumen yang canggih.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. Mengonversi Dokumen Aman ke Format Lain
 
 Aspose.Words untuk Java juga memungkinkan Anda mengonversi dokumen aman Anda ke berbagai format, seperti PDF atau HTML:
@@ -200,13 +192,3 @@ Tidak, Aspose.Words tidak menyediakan fitur pemulihan kata sandi. Pastikan Anda 
 
 ### Bisakah saya menyesuaikan tampilan tanda air?
 Ya, Anda dapat sepenuhnya menyesuaikan tampilan tanda air, termasuk teks, font, warna, ukuran, dan rotasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

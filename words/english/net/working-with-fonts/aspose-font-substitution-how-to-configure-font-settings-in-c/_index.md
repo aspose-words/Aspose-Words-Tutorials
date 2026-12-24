@@ -22,10 +22,6 @@ title: Aspose Font Substitution – How to Configure Font Settings in C#
 url: /net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Complete Guide to Configure Font Settings
 
 Ever run into a document that suddenly swaps your custom typeface for something generic? That’s **aspose font substitution** doing its job—replacing missing fonts with the closest match it can find. It’s handy, but if you need to know *exactly* which font got swapped, you have to tap into the library’s warning system and configure the font settings yourself.
@@ -242,8 +238,3 @@ Happy coding, and may your documents always render with the right typeface!
 ---  
 
 ![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

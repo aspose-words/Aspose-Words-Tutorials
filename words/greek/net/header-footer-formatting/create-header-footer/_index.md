@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word με κεφαλίδα και υποσέλιδο χρησιμοποιώντας το Aspose.Words
 
 Αυτό το παράδειγμα δείχνει πώς να χρησιμοποιήσετε το Aspose.Words για .NET για να δημιουργήσετε ένα έγγραφο Word με κύρια κεφαλίδα και υποσέλιδο. Ο οδηγός σας καθοδηγεί στην αρχικοποίηση ενός νέου εγγράφου, στη μετάβαση στις ενότητες κεφαλίδας και υποσέλιδου, στην προσθήκη προσαρμοσμένου κειμένου και στην αποθήκευση του εγγράφου σε μορφή DOCX. Με την ισχυρή κλάση DocumentBuilder, το Aspose.Words κάνει τον χειρισμό εγγράφων Word απρόσκοπτο και αποτελεσματικό. Είτε προσθέτετε στοιχεία επωνυμίας είτε αριθμούς σελίδων, αυτό το παράδειγμα παρέχει τη βάση για την προσαρμογή εγγράφων Word μέσω προγραμματισμού.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/create-header-footer" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 1. Λήψη του Aspose.Words για .NET: Αποκτήστε την τελευταία έκδοση από το [Σελίδα κυκλοφοριών Aspose](https://releases.aspose.com/words/net/).  
 2. Εγκατάσταση Aspose.Words:  
@@ -40,12 +28,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,23 +63,11 @@ og_description: Apprenez à intégrer un filigrane texte incliné avec votre pro
 og_image_alt: Guide montrant comment ajouter un filigrane texte diagonal avec police personnalisée à un document Word en utilisant Aspose.Words pour .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un filigrane texte diagonal avec police personnalisée dans un document Word à l'aide d'Aspose.Words pour .NET
 Ce tutoriel vous guide dans la création d’un nouveau document Word, la configuration d’un filigrane texte diagonal avec les paramètres de police de votre choix, son application via l’API Document.Watermark.SetText et l’enregistrement du résultat sous forme de fichier .docx. À la fin, vous disposerez d’un document filigrané professionnel qui met en avant votre image de marque ou votre propriété. Le code étape par étape est prêt à être copié dans n’importe quel projet .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: Word reviendra à sa police par défaut pour le filigrane, de sorte que le te
 
 **Q: Est‑il possible d’ajouter un filigrane à un fichier `.docx` existant au lieu d’en créer un nouveau ?**  
 A: Chargez le fichier existant avec `Document document = new Document(\"Existing.docx\");`, puis configurez `TextWatermarkOptions` et appelez `document.Watermark.SetText` comme indiqué.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

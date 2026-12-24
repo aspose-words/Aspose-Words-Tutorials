@@ -20,10 +20,6 @@ title: 如何在 C# 中为形状设置阴影 – 轻松添加形状阴影
 url: /zh/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中为形状设置阴影 – 轻松添加形状阴影
 
 有没有想过 **如何为形状设置阴影**，却不想在海量 API 文档中苦苦寻找？你并不孤单。许多开发者在需要一个细腻的投影来让图表更突出时，往往找不到既展示 “做什么” 又解释 “为什么” 的完整示例。
@@ -257,8 +253,3 @@ shadow.Color = Color.FromArgb(128, 255, 0, 0); // 50 % transparent red
 准备好迎接下一个挑战了吗？试着将此技巧与 **形状旋转** 结合，或为每个图表生成带品牌阴影的完整报告。可能性无限，而你刚学到的代码正是最佳跳板。
 
 如果本指南对你有帮助，欢迎给仓库加星、留下评论，或在下方分享你的阴影调优技巧。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

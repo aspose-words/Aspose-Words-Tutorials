@@ -23,10 +23,6 @@ title: cara menangkap peringatan – mengonfigurasi opsi pemuatan untuk font yan
 url: /id/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menangkap peringatan – mengonfigurasi opsi muat untuk font yang hilang
 
 Pernah bertanya‑tanya **bagaimana cara menangkap peringatan** yang muncul ketika sebuah dokumen mencoba menggunakan font yang tidak terpasang di sistem Anda? Ini adalah situasi yang sering membuat bingung banyak pengembang yang bekerja dengan pustaka pengolah kata, terutama ketika Anda perlu **mendeteksi font yang hilang** sebelum mereka merusak alur ekspor PDF Anda.  
@@ -229,8 +225,3 @@ Langkah selanjutnya adalah mengintegrasikan logika ini ke dalam alur konversi PD
 - **Otomatisasi pengujian** – tulis unit test yang memuat dokumen dengan font yang diketahui hilang dan pastikan daftar peringatan berisi pesan yang diharapkan.  
 
 Jika Anda menemukan kendala atau memiliki ide untuk perbaikan, silakan tinggalkan komentar. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Cách lưu PNG từ Word – Hướng dẫn chi tiết từng bước
 url: /vi/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu PNG Từ Word – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách lưu PNG** trực tiếp từ tài liệu Word mà không cần dùng các công cụ chuyển đổi bên thứ ba chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như tạo báo cáo tự động hoặc xử lý hàng loạt hợp đồng—bạn cần một cách đáng tin cậy để chuyển các tệp `.docx` thành hình ảnh PNG sắc nét. Tin tốt là gì? Chỉ với vài dòng Java và Aspose.Words, bạn có thể **convert Word to PNG**, chọn chính xác những trang muốn, và thậm chí sắp xếp đầu ra thành **horizontal strip layout**.
@@ -224,8 +220,3 @@ Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dư�
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [How to Set DPI When Converting Word to PNG – Complete C# Guide](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

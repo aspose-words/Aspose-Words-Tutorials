@@ -25,10 +25,6 @@ title: C# के साथ तालिका में पंक्ति छ�
 url: /hi/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide Row in Table – Complete C# Tutorial
 
 क्या आपको कभी **टेबल में पंक्ति को छिपाने** की ज़रूरत पड़ी है जबकि आप प्रोग्रामेटिकली Word दस्तावेज़ बना रहे हों? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं *पंक्ति को कैसे छिपाएँ* बिना लेआउट बिगड़े। अच्छी खबर? कुछ ही पंक्तियों के C# कोड और शक्तिशाली Aspose.Words लाइब्रेरी के साथ, आप पंक्ति को छिपा सकते हैं, प्रभावी रूप से उसे अंतिम आउटपुट से हटा सकते हैं, और अपना कोड साफ़ रख सकते हैं।
@@ -204,8 +200,3 @@ class HideRowInTableDemo
 अगली चुनौती के लिए तैयार हैं? इस तकनीक को कंडीशनल लॉजिक के साथ मिलाएँ—उपयोगकर्ता इनपुट के आधार पर पंक्तियों को छिपाएँ, या डायनामिक रिपोर्ट बनाएँ जहाँ कुछ सेक्शन स्वचालित रूप से गायब हो जाएँ। आप **Word में हेडर, फुटर या पूरी सेक्शन को छिपाने** के बारे में भी खोज सकते हैं।
 
 *hide row c#* के बारे में सवाल हैं या इसे बड़े वर्कफ़्लो में इंटीग्रेट करने में मदद चाहिए? नीचे कमेंट करें या हमारे संबंधित ट्यूटोरियल **Aspose.Words के साथ Word में टेबल्स को मैनीपुलेट करना** देखें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

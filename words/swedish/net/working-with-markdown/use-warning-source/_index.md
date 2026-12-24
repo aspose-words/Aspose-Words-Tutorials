@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd varningskälla
 
 ## Introduktion
@@ -114,14 +108,3 @@ Ja, du kan anpassa varningshanteringen genom att implementera `IWarningCallback`
 
 ### Hur sparar jag ett dokument i olika format med Aspose.Words?
 Du kan spara ett dokument i olika format (som DOCX, PDF, Markdown) med hjälp av `Save` metod för `Document` klassen och anger önskat format som en parameter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

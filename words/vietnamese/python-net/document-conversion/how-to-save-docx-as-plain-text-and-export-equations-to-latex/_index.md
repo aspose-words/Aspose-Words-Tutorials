@@ -57,10 +57,6 @@ title: Cách lưu file docx dưới dạng văn bản thuần và xuất các ph
 url: /vi/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu docx dưới dạng văn bản thuần và xuất các phương trình sang LaTeX
 
 Nếu bạn cần **how to save docx** các tệp dưới dạng văn bản thuần trong khi giữ nguyên mọi phương trình ở định dạng LaTeX, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Khi kết thúc tutorial, bạn sẽ có thể chuyển đổi một tài liệu Word sang tệp `.txt`, xuất tất cả các phương trình Office Math dưới dạng LaTeX và giữ nguyên bố cục văn bản gốc.
@@ -233,8 +229,3 @@ Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây
 - [Chuyển đổi và Lưu docx dưới dạng txt bằng Aspose.Words cho Java API – Xuất các Phương trình Word sang LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [lưu docx dưới dạng txt – Xuất các phương trình Word sang LaTeX với C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [Cách lưu docx dưới dạng txt với các phương trình LaTeX bằng Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

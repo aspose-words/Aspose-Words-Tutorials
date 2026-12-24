@@ -7,12 +7,7 @@ weight: 10
 url: /sv/python-net/data-visualization-and-formatting/visualize-data-document-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualisera data med dynamiska dokumentdiagram
-
 
 ## Introduktion
 
@@ -125,9 +120,3 @@ Du kan spara ditt dokument i olika format, inklusive DOCX och PDF, bland annat.
 
 ### Var kan jag komma åt Aspose.Words-resurser?
  Få tillgång till Aspose.Words resurser och dokumentation på:[här](https://reference.aspose.com/words/python-net/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

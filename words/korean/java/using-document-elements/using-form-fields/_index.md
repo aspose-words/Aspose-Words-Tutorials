@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 폼 필드 사용
-
 
 오늘날 디지털 시대에 문서 자동화 및 조작은 소프트웨어 개발의 핵심 요소입니다. Aspose.Words for Java는 Word 문서를 프로그래밍 방식으로 작업할 수 있는 강력한 솔루션을 제공합니다. 이 튜토리얼에서는 Aspose.Words for Java에서 양식 필드를 사용하는 방법을 안내합니다. 양식 필드는 사용자가 데이터를 입력하거나 선택할 수 있는 대화형 문서를 만드는 데 필수적입니다.
 
@@ -106,15 +99,3 @@ Aspose.Words for Java는 Word 문서의 양식 필드 작업을 간소화하여 
    지원 및 도움을 받으려면 다음을 방문하세요. [Aspose.Words 포럼](https://forum.aspose.com/).
 
 Aspose.Words for Java를 시작하고 역동적이고 인터랙티브한 Word 문서를 제작하는 잠재력을 펼쳐보세요. 즐거운 코딩 되세요!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

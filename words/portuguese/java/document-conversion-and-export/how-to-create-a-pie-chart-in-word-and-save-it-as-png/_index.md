@@ -51,10 +51,6 @@ title: Como criar um gráfico de pizza no Word e salvá‑lo como PNG
 url: /pt/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar um gráfico de pizza no Word e salvá‑lo como PNG
 
 Se você precisa **criar objetos de gráfico de pizza** dentro de um arquivo Microsoft Word, este guia mostra exatamente como fazer isso com Java. Você também aprenderá a **adicionar séries de dados** ao gráfico e a **salvar o gráfico como PNG** para que a visualização possa ser reutilizada fora do Word.
@@ -169,8 +165,6 @@ Copie a classe a seguir para o seu projeto, ajuste os caminhos dos arquivos e ex
 3. **Salvar o gráfico como PNG** (`radial.png`).  
 4. Persistir o arquivo Word modificado como `output.docx`.
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -178,8 +172,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Criar gráfico de dispersão no Word usando Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Inserir gráfico de colunas no Word usando Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

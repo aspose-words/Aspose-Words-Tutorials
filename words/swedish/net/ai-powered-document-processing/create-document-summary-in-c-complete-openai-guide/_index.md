@@ -59,10 +59,6 @@ title: Skapa dokumentsammanfattning i C# – Komplett OpenAI‑guide
 url: /sv/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa dokumentsammanfattning i C# – Komplett OpenAI-guide
 
 Har du någonsin funderat på hur man **skapar dokumentsammanfattning** från en massiv Word‑fil utan att dra ett helnattshackathon? Du är inte ensam. Oavsett om du behöver en snabb briefing för en kund eller ett automatiserat utdrag för en rapporteringspipeline, är det en vanlig smärta att omvandla en `.docx` till ett koncist textstycke.
@@ -303,8 +299,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Spara dokument som TXT – Komplett C#‑guide för att konvertera DOCX till ren text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Spara dokument som Txt – Exportera Word‑matematik till LaTeX i C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Skapa nytt Word‑dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

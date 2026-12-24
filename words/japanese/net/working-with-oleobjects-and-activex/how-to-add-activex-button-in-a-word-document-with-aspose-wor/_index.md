@@ -57,10 +57,6 @@ title: Aspose.Words を使用して Word 文書に ActiveX ボタンを追加す
 url: /ja/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WordドキュメントにActiveXボタンを追加する方法（Aspose.Words使用）
 
 生成されたWordファイルに **ActiveXの追加方法** コントロールを追加する必要がある場合、このガイドでは正確な手順を示します。**ActiveXボタンを挿入** する方法をプログラムで学び、**空のWordドキュメントを作成** するところから、Microsoft Wordで開ける保存済みファイルまでをカバーします。
@@ -219,8 +215,3 @@ cmdBtn.Top = 200;    // points from the top margin
 - [Aspose.Words を使用したヘッダーとフッター付き Word ドキュメントの作成](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Aspose.Words for .NET を使用した Word ドキュメントへのグループ シェイプの作成](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words を使用したテーブル付き Word ドキュメントの作成](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

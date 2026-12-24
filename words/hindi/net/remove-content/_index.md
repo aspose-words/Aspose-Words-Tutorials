@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट - सामग्री कैसे हटाएँ
 
 दस्तावेज़ से सामग्री निकालें आपको यह समझने के लिए चरण दर चरण मार्गदर्शन करता है कि Word दस्तावेज़ से विशिष्ट सामग्री, जैसे कि पाठ, चित्र या तालिकाएँ, निकालने के लिए Aspose.Words लाइब्रेरी का उपयोग कैसे करें। आप दस्तावेज़ हेरफेर प्रक्रिया को सरल बनाने और अपने कार्यों के स्वचालन में सुधार करने के लिए Aspose.Words की खोज और हटाने की सुविधाओं का उपयोग करना सीखेंगे।
@@ -29,13 +23,3 @@
 | [वर्ड दस्तावेज़ में फ़ुटर हटाएँ](./remove-footers/) इस व्यापक चरण-दर-चरण मार्गदर्शिका के साथ .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ों से फ़ुटर हटाने का तरीका जानें। |
 | [वर्ड दस्तावेज़ में विषय-सूची हटाएँ](./remove-table-of-contents/) | .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ में सामग्री की तालिका को हटाने का तरीका जानें। |
 | [C# में LLM को कॉल कैसे करें – स्थानीय मॉडल के साथ पूर्ण गाइड](./how-to-call-llm-in-c-complete-guide-with-local-model/) | स्थानीय मॉडल का उपयोग करके C# में LLM को कॉल करने के चरण-दर-चरण पूर्ण मार्गदर्शन। |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

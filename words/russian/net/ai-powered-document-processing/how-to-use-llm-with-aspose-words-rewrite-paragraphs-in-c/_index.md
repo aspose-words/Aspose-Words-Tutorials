@@ -25,10 +25,6 @@ title: Как использовать LLM с Aspose.Words — переписы�
 url: /ru/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать LLM с Aspose.Words – Переписать абзацы на C#
 
 Когда‑то задумывались **как использовать LLM**, чтобы полировать документ Word, не открывая его вручную? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно *заменить текст абзаца* программно, но нет чистого AI‑ориентированного рабочего процесса.  
@@ -269,8 +265,3 @@ Document saved as output.docx
 Мы прошли весь процесс **как использовать llm** с Aspose.Words: загрузка документа, **connect to local llm**, извлечение абзаца, **rewrite text using ai**, **replace paragraph text** и, наконец, сохранение результата. Код автономный, работает «из коробки» и демонстрирует практический способ объединения ИИ с традиционной автоматизацией документов.
 
 Попробуйте, поиграйте с подсказками, и дайте
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

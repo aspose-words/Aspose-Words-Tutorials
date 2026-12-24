@@ -45,10 +45,6 @@ title: Aggiungi ombra alla forma in Python con Aspose.Words – Guida completa
 url: /it/python/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere ombra a una forma in Python con Aspose.Words – Guida completa
 
 Aggiungere un'ombra a una forma in un documento Word usando Aspose.Words per Python è più semplice di quanto pensi. Se ti sei mai chiesto **come impostare la distanza dell'ombra** o **come aggiungere l'ombra a una forma** per un aspetto curato, questa guida è quello che fa per te.
@@ -234,8 +230,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

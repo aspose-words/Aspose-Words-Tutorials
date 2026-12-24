@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt tiêu đề và mô tả bảng
 
 ## Giới thiệu
@@ -102,14 +96,3 @@ Chắc chắn rồi! Bạn có thể tùy chỉnh hầu hết mọi khía cạnh
 
 ### Tôi phải làm sao nếu muốn lưu tài liệu ở định dạng khác?
 Aspose.Words hỗ trợ lưu ở nhiều định dạng khác nhau như PDF, HTML, v.v.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

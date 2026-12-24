@@ -33,10 +33,6 @@ title: Δημιουργία φακέλου assets για τη μετατροπή
 url: /el/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Φακέλου Assets για τη Μετατροπή Word σε Markdown
 
 Κάποτε χρειάστηκε **να δημιουργήσετε φάκελο assets** όταν **μετατρέπετε Word σε Markdown**; Αν εξάγετε εικόνες από ένα DOCX, η σωστή ρύθμιση αυτού του φακέλου είναι το πρώτο βήμα για μια ομαλή μετατροπή.  
@@ -229,13 +225,7 @@ Assets folder: C:\Temp\Output\assets
 
 Αν αντιμετωπίσετε προβλήματα ή έχετε ιδέες για βελτιώσεις, αφήστε ένα σχόλιο παρακάτω
 
-
 ## Σχετικά Tutorials
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

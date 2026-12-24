@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznávání a substituce v rámci substitučních vzorů
 
 ## Zavedení
@@ -120,15 +114,3 @@ Substituční vzory, jako například `$1` a `$2`, odkazují na zachycené skupi
 
 ### Jak získám podporu pro Aspose.Words pro .NET?
 Podporu můžete získat na komunitních fórech Aspose [zde](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

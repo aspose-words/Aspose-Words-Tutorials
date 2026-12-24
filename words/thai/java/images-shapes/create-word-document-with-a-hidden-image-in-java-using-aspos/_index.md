@@ -33,10 +33,6 @@ title: สร้างเอกสาร Word พร้อมภาพที่�
 url: /th/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word พร้อมรูปภาพที่ซ่อนใน Java ด้วย Aspose.Words
 
 หากคุณต้องการ **สร้างเอกสาร Word** อย่างอัตโนมัติ Aspose.Words for Java ทำให้ทำได้อย่างง่ายดาย บทแนะนำนี้แสดง **วิธีซ่อนรูปภาพ**, **เพิ่มรูปภาพใน Word**, และ **แทรกรูปภาพที่ซ่อน** ในเอกสารเดียวกันพร้อมคงความเรียบร้อยของการจัดวาง
@@ -179,8 +175,3 @@ public class HiddenShapeDemo {
 - [แทรกรูปภาพแบบ Inline ในเอกสาร Word ด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [แทรกรูปภาพแบบ Floating ในเอกสาร Word](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [สร้างเอกสาร Word ด้วย Java – เพิ่ม Rectangle Shape พร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

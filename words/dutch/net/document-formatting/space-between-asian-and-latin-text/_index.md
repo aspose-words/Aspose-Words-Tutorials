@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruimte tussen Aziatische en Latijnse tekst in Word-document
 
 ## Invoering
@@ -111,14 +105,3 @@ Absoluut! Aspose.Words voor .NET biedt een breed scala aan opmaakopties voor ali
 ### Waar kan ik ondersteuning krijgen als ik problemen ondervind?
 
 U kunt ondersteuning krijgen van de Aspose-community op hun [forums](https://forum.aspose.com/c/words/8)Ze hebben een behulpzame community en een toegewijd ondersteuningsteam om u te helpen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

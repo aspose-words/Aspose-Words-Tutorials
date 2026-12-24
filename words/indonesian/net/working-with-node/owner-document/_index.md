@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumen Pemilik
 
 ## Perkenalan
@@ -122,14 +116,3 @@ Ya, selama simpul tersebut milik suatu dokumen, Anda dapat mengubah propertinya 
 
 ### Apa yang terjadi jika saya menambahkan simpul ke dokumen lain?  
 Suatu simpul hanya dapat dimiliki oleh satu dokumen. Jika Anda mencoba menambahkannya ke dokumen lain, Anda perlu membuat simpul baru di dokumen baru tersebut.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyisipkan HTML Beralign ke Dokumen Word Menggunakan Aspose.Words untuk .NET
 Tutorial ini menunjukkan cara menggunakan DocumentBuilder dari Aspose.Words untuk .NET untuk menyematkan markup HTML ke dalam dokumen Word dan mengontrol perataannya. Anda akan melihat cara menyisipkan HTML, mengatur perataan paragraf (kiri, tengah, atau kanan), dan kemudian menyimpan dokumen yang dihasilkan. Contoh ini ideal bagi pengembang yang perlu mempertahankan format gaya web saat menghasilkan file Word secara programatis.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Tag yang tidak didukung akan diabaikan dan teks di dalamnya disisipkan sebaga
 
 **Q: Apakah saya perlu menutup DocumentBuilder sebelum menyimpan dokumen?**  
 A: Tidak diperlukan penutupan eksplisit; setelah menyisipkan HTML Anda dapat langsung memanggil doc.Save dengan nama file dan format yang diinginkan, dan sumber daya builder akan dilepaskan secara otomatis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

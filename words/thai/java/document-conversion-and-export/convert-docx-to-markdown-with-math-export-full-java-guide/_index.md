@@ -64,10 +64,6 @@ title: แปลง docx เป็น markdown – บทเรียน Java �
 url: /th/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น markdown – การสอน Java ฉบับสมบูรณ์
 
 หากคุณต้องการ **แปลง docx เป็น markdown** และต้องการให้สมการทุกสมการแสดงผลอย่างสมบูรณ์ คุณมาถูกที่แล้ว ไม่ว่าคุณจะย้ายเอกสารเทคนิคไปยัง static‑site generator, สร้าง knowledge‑base, หรือทำอัตโนมัติขั้นตอนการสร้างรายงาน การสูญเสีย markup ของคณิตศาสตร์เป็นปัญหาที่พบบ่อย การสอนนี้จะแสดงให้คุณเห็นขั้นตอนต่อขั้นตอนว่าจะโหลดไฟล์ DOCX, ส่งออก Office Math เป็น LaTeX, และบันทึก PDF/UA ที่เข้าถึงได้—ทั้งหมดด้วย Java ธรรมดาและ Aspose.Words
@@ -264,9 +260,3 @@ A: แน่นอน. `ResourceSavingCallback` ให้คุณควบค�
 - [How To Save Document As Docx From A Markdown File In Java](/words/java/document-conversion-and-export/how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 - [Save Docx As Pdf With Aspose Words Complete Java Guide](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [How To Export Latex From Word Convert Docx To Markdown Save](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

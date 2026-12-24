@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw przerwę w dokumencie Word
 
 ## Wstęp
@@ -136,14 +130,3 @@ Tak, Aspose.Words jest kompatybilny zarówno z .NET Core, jak i .NET Framework.
 
 ### Czy mogę zautomatyzować złożone zadania związane z dokumentami za pomocą Aspose.Words?
 Oczywiście! Aspose.Words jest zaprojektowany do obsługi złożonych zadań automatyzacji dokumentów, co czyni go potężnym narzędziem dla programistów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

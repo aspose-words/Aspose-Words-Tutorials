@@ -7,12 +7,7 @@ weight: 15
 url: /nl/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevensvisualisatie en -opmaak
-
 
 ## Inleiding tot datavisualisatie en -opmaak in Aspose.Words-zelfstudies
 
@@ -46,9 +41,3 @@ Verbeter de impact van uw document met rich media-afbeeldingen met Aspose.Words 
 Leer hoe u Office Math kunt gebruiken voor geavanceerde wiskundige expressies met Aspose.Words voor Python. Maak, formatteer en voeg stap voor stap vergelijkingen in.
 ### [Visueel indrukwekkende documentvormen en -lay-outs maken](./document-shape-handling-formatting/)
 Maak visueel verbluffende documentlay-outs met Aspose.Words voor Python. Leer hoe u vormen toevoegt, stijlen aanpast, afbeeldingen invoegt, tekststroom beheert en de aantrekkingskracht vergroot.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

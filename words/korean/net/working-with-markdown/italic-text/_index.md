@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이탤릭체 텍스트
 
 ## 소개
@@ -97,14 +91,3 @@ builder.Writeln("This text will be Italic");
 
 ### 특정 글꼴 크기나 색상으로 기울임꼴 텍스트를 만들려면 어떻게 해야 하나요?
 다음과 같은 추가 속성을 설정할 수 있습니다. `builder.Font.Size = 14;` 또는 `builder.Font.Color = Color.Red;` 텍스트 모양을 더욱 세부적으로 사용자 정의합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

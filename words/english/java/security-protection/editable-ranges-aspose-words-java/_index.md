@@ -11,14 +11,6 @@ keywords:
 
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create Editable Ranges in Read-Only Documents with Aspose.Words for Java
 
 Creating editable ranges within read-only documents is a powerful feature that allows you to protect sensitive information while permitting specific users or groups to make changes. This tutorial will guide you through implementing and managing these editable ranges using Aspose.Words for Java, covering creation, nesting, restriction of editing rights, and handling exceptions.
@@ -195,13 +187,3 @@ By following this guide, you've learned how to effectively manage editable range
 - Support: [Aspose Forum](https://forum.aspose.com/c/words/10)
 
 Start implementing editable ranges in your documents today to streamline the editing process for specific users or groups!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में टेक्स्ट हटाएँ
 
 ## परिचय
@@ -110,14 +104,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों को प्र�
 ### क्या मैं एक साथ कई अनुभागों से पाठ हटा सकता हूँ?
 
 हां, आप कई अनुभागों से होकर गुजर सकते हैं और इसका उपयोग कर सकते हैं `Range.Delete` प्रत्येक अनुभाग से पाठ हटाने की विधि।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

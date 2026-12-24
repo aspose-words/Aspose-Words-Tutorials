@@ -44,10 +44,6 @@ title: 복구 모드 활성화 – 손상된 Word 문서 복구
 url: /ko/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 복구 모드 활성화 – 손상된 Word 문서 복구
 
 손상된 **docx** 파일을 열어보고 오류 대화 상자가 계속 나타나는 상황을 겪어본 적 있나요? 파일에 몇 주간의 작업이 들어있다면 정말 답답합니다. 다행히 Aspose.Words는 *복구 모드 활성화* 기능을 제공하여 수동으로 복사‑붙여넣기 하지 않고도 내용을 살릴 수 있습니다.
@@ -243,8 +239,3 @@ Recovered document saved to: C:\Temp\recovered.docx
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
 - [docx 복구 방법 – 복구 모드 설정 및 손상된 Word 파일 열기](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

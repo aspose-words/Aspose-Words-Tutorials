@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shoda s Ooxml dle normy ISO 29500_2008_Strict
 
 ## Zavedení
@@ -110,15 +104,3 @@ když to není povinné, optimalizace pro konkrétní verzi Wordu může zlepši
 
 ### Kde najdu další zdroje o Aspose.Words pro .NET?
 Další zdroje a dokumentaci naleznete [zde](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

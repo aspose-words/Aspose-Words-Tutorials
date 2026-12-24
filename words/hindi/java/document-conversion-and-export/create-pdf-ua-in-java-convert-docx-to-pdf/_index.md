@@ -64,10 +64,6 @@ title: Java में docx को pdf में बदलें और PDF/UA �
 url: /hi/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में docx को pdf में परिवर्तित करें और PDF/UA बनाएं
 
 यदि आपको **docx को pdf में बदलना** है और यह सुनिश्चित करना है कि परिणामी फ़ाइल PDF/UA 1.0 एक्सेसिबिलिटी मानकों को पूरा करती है, तो आप सही जगह पर आए हैं। इस ट्यूटोरियल में हम एक पूर्ण, तुरंत चलने योग्य जावा उदाहरण के माध्यम से चलेंगे जो **एक एक्सेसिबल PDF उत्पन्न करता है**, **Word दस्तावेज़ को PDF के रूप में सहेजता है**, और दिखाता है कि कैसे **docx को pdf में निर्यात किया जाए** केवल कुछ लाइनों के कोड से। आप यह भी सीखेंगे कि प्रत्येक सेटिंग सहायक तकनीकों पर निर्भर उपयोगकर्ताओं के लिए क्यों महत्वपूर्ण है।
@@ -262,8 +258,3 @@ public class PdfUaDemo {
 - [Word को PDF में बदलने के लिए चरण-दर-चरण एक्सेसिबल PDF बनाना](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
 - [एक्सेसिबल PDF बनाने के लिए Docx को PDF में निर्यात करने की पूरी गाइड](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Aspose Java के साथ Word से एक्सेसिबल PDF उत्पन्न करें](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

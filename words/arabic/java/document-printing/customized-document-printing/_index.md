@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طباعة المستندات المخصصة
-
 
 ## مقدمة
 
@@ -93,14 +86,3 @@ doc.print("printerName");
 ### هل هناك نسخة تجريبية من Aspose.Words لـ Java متاحة؟
 
 نعم، يمكنك الوصول إلى النسخة التجريبية من Aspose.Words for Java من موقعه على الويب.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

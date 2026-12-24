@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quebrar link para frente em documento do Word
-
 
 ## Introdução
 
@@ -137,14 +130,3 @@ Quebrar links pode afetar o layout, especialmente se as caixas de texto foram pr
 ### Onde posso encontrar mais recursos sobre como trabalhar com o Aspose.Words?
 
 Para obter mais informações e recursos, você pode visitar o [Documentação do Aspose.Words](https://reference.aspose.com/words/net/) e [fórum de suporte](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

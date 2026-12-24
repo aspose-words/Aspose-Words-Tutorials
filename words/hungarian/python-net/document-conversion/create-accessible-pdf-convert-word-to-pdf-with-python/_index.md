@@ -51,10 +51,6 @@ title: Hozzon létre akadálymentes PDF-et – Konvertálja a Word dokumentumot 
 url: /hu/python/document-conversion/create-accessible-pdf-convert-word-to-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et – Word konvertálása PDF-be Python segítségével
 
 Gondolkodtál már azon, hogyan lehet **akadálymentes PDF** fájlokat közvetlenül egy Word dokumentumból létrehozni anélkül, hogy bonyolult beállításokkal kellene küzdeni? Nem vagy egyedül. Akár PDF/UA‑2 szabványoknak kell megfelelned egy kormányzati szerződéshez, akár csak azt szeretnéd, hogy minden felhasználó gond nélkül olvassa a jelentéseidet, a folyamat meglepően egyszerű lehet.
@@ -237,8 +233,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Akadálymentes PDF létrehozása Word‑ből – Konvertálás PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Akadálymentes PDF – Lépésről‑lépésre útmutató a PDF/UA megfeleléshez](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Hogyan konvertáljunk Word-et PDF-be az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

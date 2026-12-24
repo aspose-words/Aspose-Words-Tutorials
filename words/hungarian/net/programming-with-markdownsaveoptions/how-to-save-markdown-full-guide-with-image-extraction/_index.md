@@ -23,10 +23,6 @@ title: Hogyan mentse a Markdown-et – Teljes útmutató képek kinyerésével
 url: /hu/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a Markdown-t – Teljes C# útmutató
 
 Valaha is elgondolkodtál **hogyan mentse a markdown**-t úgy, hogy az összes beágyazott képet érintetlenül hagyja? Nem vagy egyedül. Sok fejlesztő akad el, amikor a könyvtára a képeket egy véletlenszerű mappába helyezi, vagy még rosszabb, egyáltalán nem menti őket. A jó hír? Néhány C# sorral és az Aspose.Words‑szal exportálhatod a dokumentumot markdown‑ba, kinyerheted minden képet, és pontosan meghatározhatod, hova kerül minden fájl.
@@ -244,8 +240,3 @@ Próbáld ki, finomítsd a mappalogikát a projektedhez, és hagyd, hogy a markd
 --- 
 
 ![markdown mentés példája](/assets/how-to-save-markdown.png "markdown mentés példája")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Python kullanarak bir Word belgesinde dikdörtgen şekli nasıl oluşturu
 url: /tr/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python kullanarak bir Word belgesinde dikdörtgen şekli oluşturma
 
 Bir Word dosyasında **dikdörtgen şekli oluşturmanız** gerekiyorsa, bu kılavuz size tam, çalıştırılabilir bir çözüm gösterir. Şekli nasıl ekleyeceğinizi, gölge etkisini nasıl uygulayacağınızı, bulanıklığı nasıl ayarlayacağınızı ve sonunda **şekilli Word belgesini kaydetmeyi** öğreneceksiniz; böylece sonuç Microsoft Word ya da uyumlu bir görüntüleyicide açılabilir.
@@ -196,12 +192,6 @@ Kodu kendi raporlama veya şablonlama ihtiyaçlarınıza göre uyarlamaktan çek
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

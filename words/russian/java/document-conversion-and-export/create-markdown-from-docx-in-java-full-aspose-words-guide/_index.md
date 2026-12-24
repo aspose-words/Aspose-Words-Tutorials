@@ -51,10 +51,6 @@ title: Создание markdown из docx в Java – полное руков�
 url: /ru/java/document-conversion-and-export/create-markdown-from-docx-in-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание markdown из docx в Java – полное руководство Aspose.Words
 
 Если вам нужно **создать markdown из docx** быстро, этот учебник покажет вам, как это сделать. Вы увидите полностью готовый, исполняемый пример, который преобразует документ Word в Markdown, сохраняя таблицы как HTML‑элементы `<table>`. К концу вы поймёте, как **конвертировать docx в markdown**, управлять экспортом таблиц и интегрировать решение в любой проект Java.
@@ -224,8 +220,3 @@ public class BatchMarkdownExport {
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Конвертировать docx в markdown – экспорт математических уравнений в LaTeX с Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

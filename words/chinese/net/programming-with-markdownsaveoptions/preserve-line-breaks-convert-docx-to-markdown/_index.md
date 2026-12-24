@@ -20,10 +20,6 @@ title: 保留换行：将 DOCX 转换为 Markdown
 url: /zh/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保持换行：将 DOCX 转换为 Markdown
 
 有没有在将 DOCX 文件转换为 Markdown 时需要 **保留换行**？这是一种常见的困扰——您精美的 Word 文档会变成一大段文字，原本有意留出的空行也会消失。好消息是，只需几个简单的设置，就可以保留每一个换行，甚至是空段落。
@@ -219,8 +215,3 @@ Console.WriteLine($"Document contains {emptyCount} empty paragraph(s).");
 ## 常见陷阱与专业技巧
 
 - **陷阱：**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

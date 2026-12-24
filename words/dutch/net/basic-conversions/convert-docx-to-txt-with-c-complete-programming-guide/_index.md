@@ -57,10 +57,6 @@ title: Docx naar txt converteren met C# – Complete programmeergids
 url: /nl/net/basic-conversions/convert-docx-to-txt-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx naar txt converteren met C# – Complete programmeergids
 
 Heb je ooit **docx naar txt moeten converteren** maar wist je niet hoe je de vergelijkingen intact kon houden? Je bent niet de enige—de meeste ontwikkelaars lopen tegen een muur aan wanneer het document OfficeMath‑objecten bevat en deze eindigen als onleesbare tekens in het platte‑tekstbestand.
@@ -245,8 +241,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Docx opslaan als txt – Word‑wiskunde exporteren naar LaTeX met C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Document opslaan als Txt – Word‑wiskunde exporteren naar LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Document opslaan als TXT – Complete C#‑gids om DOCX naar platte tekst te converteren](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

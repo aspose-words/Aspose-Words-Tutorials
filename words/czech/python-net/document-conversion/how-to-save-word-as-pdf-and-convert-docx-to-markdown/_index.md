@@ -37,10 +37,6 @@ title: Jak uložit Word jako PDF a převést DOCX na Markdown
 url: /cs/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Word jako PDF a převést DOCX na Markdown
 
 Pokud potřebujete **uložit Word jako PDF** a zároveň převést stejný soubor DOCX na Markdown, tento tutoriál vám ukáže jedinečný, opakovatelný pracovní postup. Uvidíte, jak Aspose.Words pro Python dokáže zpracovat poškozené zdrojové soubory, exportovat rovnice jako LaTeX a poskytnout vám detailní kontrolu nad plovoucími tvary ve výstupu PDF.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat LaTeX z Wordu: převést DOCX na Markdown a uložit jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Uložit Word jako PDF v C# – Kompletní průvodce převodem DOCX na PDF s exportem tvarů](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Jak exportovat LaTeX z Wordu a převést DOCX na Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

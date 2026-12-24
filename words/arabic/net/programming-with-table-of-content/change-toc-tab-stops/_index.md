@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير علامات التبويب في مستند Word
 
 ## مقدمة
@@ -129,14 +123,3 @@ doc.Save(dataDir + "WorkingWithTableOfContent.ChangeTocTabStops.docx");
 
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.Words لـ .NET؟
 نعم، تحتاج إلى ترخيص صالح لاستخدام Aspose.Words لـ .NET بعد انتهاء الفترة التجريبية. يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/tempأوary-license/) or [اشتري واحدة](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

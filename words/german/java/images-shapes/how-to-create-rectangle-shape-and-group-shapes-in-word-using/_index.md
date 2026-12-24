@@ -58,10 +58,6 @@ title: Wie man in Word mit C# ein Rechteck erstellt und Formen gruppiert
 url: /de/java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So erstellen Sie ein Rechteck‑Shape und gruppieren Shapes in Word mit C#
 
 Wenn Sie ein **rectangle shape** in einem Word‑Dokument erstellen müssen, zeigt Ihnen dieses Tutorial eine komplette, sofort ausführbare Lösung. Sie sehen, wie Sie die Größe eines Shapes festlegen, die Position eines Shapes setzen und Shapes in Word gruppieren, sodass sie sich wie ein einzelnes Objekt verhalten.
@@ -245,8 +241,3 @@ Experimentieren Sie gern mit verschiedenen Größen, Positionen und zusätzliche
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

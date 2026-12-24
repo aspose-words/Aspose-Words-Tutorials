@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 行の書式を変更する
 
 ## 導入
@@ -121,14 +115,3 @@ Aspose.Words for .NET は、開発者が C# を使用してプログラム的に
 
 ### ドキュメントのさまざまな部分に異なる書式を適用することは可能ですか?
 もちろんです! Aspose.Words for .NET は、ドキュメント内の個々のセクション、段落、要素の書式設定を幅広くサポートしています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

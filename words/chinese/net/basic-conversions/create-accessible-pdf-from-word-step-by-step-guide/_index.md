@@ -22,10 +22,6 @@ title: 从 Word 创建可访问的 PDF – 步骤指南
 url: /zh/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建可访问 PDF – 步骤指南
 
 是否曾需要从 Word 文档 **创建可访问 PDF**，但不确定该调整哪些设置？你并不孤单。在许多企业环境中，可访问性不是可有可无，而是必须的，尤其是当你必须满足 PDF/UA‑2 标准时。  
@@ -207,8 +203,3 @@ using (FileStream outStream = new FileStream(outputPath, FileMode.Create))
 准备好迎接下一个挑战了吗？尝试在 **export docx to pdf** 时添加水印，或在返回 PDF 字节数组的 Web API 中实验 **convert word to pdf**。无限可能，而你现在已经拥有构建可访问文档工作流的坚实基础。
 
 *祝编码愉快，愿你的 PDF 始终可读！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok HTML oldalakra bontása
-
 
 Ebben az átfogó útmutatóban azt vizsgáljuk meg, hogyan lehet dokumentumokat HTML oldalakra bontani az Aspose.Words for Java segítségével. Az Aspose.Words egy hatékony Java API, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Word dokumentumokkal. Lépésről lépésre végigvezetjük a folyamaton, forráskód példákat is bemutatva.
 
@@ -24,7 +17,6 @@ Mielőtt belemerülnénk a kódba, győződjünk meg arról, hogy a következő 
 
 - Java fejlesztőkészlet (JDK) telepítve van a rendszerére.
 - Aspose.Words Java könyvtárhoz. Letöltheted innen: [itt](https://releases.aspose.com/words/java/).
-
 
 ## Bevezetés
 
@@ -97,15 +89,4 @@ Igen, szükség esetén HTML oldalakat konvertálhatsz vissza Word dokumentumokk
 
 Részletes dokumentációt és kódpéldákat az Aspose.Words for Java dokumentációs oldalán talál. [itt](https://reference.aspose.com/words/java/).
 
-
 Most, hogy alaposan megértetted, hogyan bonthatod a Word dokumentumokat HTML oldalakra az Aspose.Words for Java használatával, elkezdheted implementálni ezt a funkciót a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: वर्ड से गणित को लैटेक्स में �
 url: /hi/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से LaTeX में गणित निर्यात कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **गणित निर्यात कैसे करें** Microsoft Word फ़ाइल से बिना हर समीकरण को मैन्युअल रूप से टाइप किए? आप अकेले नहीं हैं। कई वैज्ञानिक या शैक्षणिक प्रोजेक्ट्स में, Word समीकरणों को LaTeX कोड में बदलने की आवश्यकता अक्सर आती है। अच्छी खबर? कुछ ही C# लाइनों और सही लाइब्रेरी के साथ, आप पूरी प्रक्रिया को स्वचालित कर सकते हैं—कोई कॉपी‑पेस्ट जिम्नास्टिक नहीं चाहिए।
@@ -251,15 +247,8 @@ System.IO.File.WriteAllText(
 
 ![Word दस्तावेज़ → Aspose.Words → LaTeX निर्यात → प्लेन‑टेक्स्ट फ़ाइल का प्रवाह दर्शाने वाला आरेख](https://example.com/diagram-export-math.png "Word से LaTeX में गणित निर्यात कैसे करें")
 
-
 ## What Should You Learn Next?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

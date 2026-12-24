@@ -89,23 +89,11 @@ og_description: Adjon egy másodlagos X‑tengelyt egy Word vonaldiagramhoz, és
 og_image_alt: Útmutató, amely bemutatja, hogyan adjon hozzá egy másodlagos X‑tengelyt egy Word vonaldiagramhoz, és hogyan formázza a címkéket ezrekben megjelenő egységekkel az Aspose.Words for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Másodlagos X‑tengely formázása és a megjelenítési egységek ezrekre állítása Word vonaldiagramokban az Aspose.Words for .NET használatával
 Ez a bemutató végigvezet a Word dokumentum létrehozásán, amely vonaldiagramot tartalmaz, a másodlagos X‑tengely hozzáadásán és annak beállításán, hogy ezrekben jelenítse meg az értékeket. Megtanulja, hogyan alkalmazzon egy egyéni numerikus formátumot a másodlagos tengelycímkékre, így pontosan szabályozhatja az adatok megjelenítését. Kövesse a lépéseket a többtengelyes diagramok olvashatóságának javításához a Word jelentéseiben.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -145,12 +133,3 @@ A: Nem – a formátumkód csak arra a tengelyre kerül alkalmazásra, amelyet m
 
 **Q: Mi történik, ha elfelejtem törölni a demo sorozatot a `lineChart.Series.Clear();` paranccsal?**  
 A: A diagram a hozzáadott sorozatok mellett az alapértelmezett demo sorozatot is tartalmazni fogja, ami felesleges vonalakhoz és nem egyező kategóriákhoz vezethet; a gyűjtemény törlése biztosítja, hogy csak a kívánt adatok jelenjenek meg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

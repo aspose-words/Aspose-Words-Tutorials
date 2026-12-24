@@ -50,10 +50,6 @@ title: How to compare two Word documents and detect changes
 url: /net/compare-documents/how-to-compare-two-word-documents-and-detect-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to compare two Word documents and detect changes
 
 If you need to **compare two Word documents** programmatically, this guide shows you a complete solution in C#. You’ll learn how to **compare docx files**, **detect changes in Word**, and **save comparison result** as a new file that highlights the differences. Whether you’re tracking revisions or building a document‑review workflow, the steps below cover everything you need.
@@ -236,17 +232,10 @@ These extensions let you build full‑featured document‑review solutions that 
 
 You now know how to **compare two Word documents** with Aspose.Words, **detect changes in Word**, and **save comparison result** as a new file that clearly marks insertions and deletions. By following the steps above you can reliably **compare word document versions**, customize the diff to your needs, and integrate the process into larger applications. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Compare Options In Word Document](/words/english/net/compare-documents/compare-options/)
 - [Compare For Equal In Word Document](/words/english/net/compare-documents/compare-for-equal/)
 - [How to Load Word Documents Using Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

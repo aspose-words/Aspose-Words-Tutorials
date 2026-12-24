@@ -7,12 +7,7 @@ weight: 11
 url: /zh-hant/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用富媒體影像增強文件影響
-
 
 ## 介紹
 
@@ -168,9 +163,3 @@ Aspose.Words 支援將文件匯出為各種格式，包括 PDF、DOCX、HTML 等
 ### 如何確保文件的文件大小不會變得太大？
 
 若要管理檔案大小，請考慮優化 Web 映像並在儲存文件時使用適當的壓縮設定。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

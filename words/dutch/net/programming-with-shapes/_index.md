@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met vormen
 
 De Aspose.Words voor .NET-tutorials over tekstverwerking met vormen bieden een uitgebreide handleiding voor het bewerken en beheren van vormen in Word-documenten. Deze tutorials leggen stap voor stap uit hoe u vormen kunt maken, wijzigen en verwijderen, en hoe u ze kunt aanpassen met kleur, grootte, positie en andere kenmerken. De tutorials bevatten duidelijke codevoorbeelden en stapsgewijze uitleg voor eenvoudig begrip en implementatie.
@@ -59,11 +53,3 @@ Door Aspose.Words voor .NET te gebruiken en deze tutorials te volgen, krijgt u d
 | [Word-document programmatisch maken en vormen groeperen in C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Leer hoe u een Word‑document maakt en vormen groepeert met C#. |
 | [Leeg Word‑document maken en een rechthoekvorm toevoegen](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Maak een leeg Word‑document en voeg een rechthoekvorm toe. |
 | [Programmeer een Word-document met vormen in C#](./programmatically-create-word-document-with-shapes-in-c/) | Leer hoe u met Aspose.Words voor .NET een Word-document maakt en vormen toevoegt via C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

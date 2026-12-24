@@ -70,10 +70,6 @@ title: 如何將 docx 轉換為 markdown 並將圖片匯出至子資料夾
 url: /zh-hant/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 docx 轉換為 markdown 並將圖片存放於子資料夾
 
 如果你需要在**將 docx 轉換為 markdown**的同時，保持每張嵌入的圖片整齊有序，你來對地方了。許多開發者以程式方式產生報告、手冊或部落格草稿，結果會在輸出目錄中出現一堆雜亂的圖片檔案。本教學示範使用 Aspose.Words for .NET 的乾淨、回呼驅動方式，將文件匯出為 markdown，將每張圖片存入專屬的 *md‑resources* 資料夾，並儲存最終可直接發布的 markdown 檔案。
@@ -311,8 +307,3 @@ A: Aspose.Words 支援 .NET Framework 4.7+、.NET Core 3.1+、.NET 5�
 - [從文件匯出建立 Markdown 並儲存圖片](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [精通 Aspose.Words 的 Markdown 轉換：表格與圖片指南](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [將 Docx 轉換為 PDF 並匯出內嵌圖形的逐步指南](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

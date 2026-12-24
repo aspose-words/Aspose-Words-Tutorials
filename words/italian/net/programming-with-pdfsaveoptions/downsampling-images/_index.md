@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riduci le dimensioni del documento PDF con il downsampling delle immagini
 
 ## Introduzione
@@ -96,14 +90,3 @@ La risoluzione ideale dipende dalle tue esigenze specifiche. In genere, 72 DPI v
 
 ### Aspose.Words per .NET è gratuito?
 Aspose.Words per .NET è un prodotto commerciale, ma puoi scaricare una versione di prova gratuita [Qui](https://releases.aspose.com/) o richiedere un [licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

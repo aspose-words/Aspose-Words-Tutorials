@@ -55,10 +55,6 @@ title: تحديد حجم الزر في Word باستخدام Java – دليل A
 url: /ar/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين حجم الزر في Word باستخدام Java – دليل Aspose.Words الكامل
 
 هل تساءلت يومًا كيف **set button size** داخل ملف Word دون فتح الواجهة؟ لست وحدك. عندما تحتاج إلى إنشاء مستند نموذج مملوء في الوقت الفعلي — مثل حزمة الانضمام مع زر “Submit” — فإن القيام بذلك برمجيًا يوفر ساعات من العمل اليدوي.
@@ -233,8 +229,3 @@ public class InsertCommandButtonDemo {
 - [كيفية تعيين LoadOptions في Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [كيفية إزالة التذييلات من مستندات Word باستخدام Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java: دليل شامل لمعالجة مستندات Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

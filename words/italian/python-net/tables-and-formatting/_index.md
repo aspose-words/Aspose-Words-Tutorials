@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle e formattazione
-
-
 
 ## Introduzione alle tabelle e alla formattazione in Aspose.Words Tutorial
 
@@ -48,13 +40,3 @@ Scopri come creare e formattare filigrane nei documenti utilizzando Aspose.Words
 Scopri come ottimizzare le tabelle per la presentazione dei dati nei documenti Word utilizzando Aspose.Words per Python. Migliora la leggibilità e l'aspetto grafico con istruzioni dettagliate ed esempi di codice sorgente.
 ### [Stili e formattazione delle tabelle dei documenti](./document-table-styles-formatting/)
 Scopri come definire lo stile e la formattazione delle tabelle dei documenti utilizzando Aspose.Words per Python. Crea, personalizza ed esporta tabelle con guide dettagliate ed esempi di codice. Migliora le presentazioni dei tuoi documenti oggi stesso! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

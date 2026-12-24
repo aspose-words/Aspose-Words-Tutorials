@@ -47,10 +47,6 @@ title: Aspose docx do markdown – Kompletní průvodce konverzí a extrakcí ob
 url: /cs/net/programming-with-markdownsaveoptions/aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose docx to markdown – Kompletní průvodce konverzí a extrakcí obrázků
 
 Už jste se někdy zamýšleli, jak **aspose docx to markdown** provést bez ztráty vložených obrázků? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují převést Wordové zprávy do lehkých markdown souborů, zejména pokud tyto zprávy obsahují grafy nebo snímky obrazovky. V tomto tutoriálu vás provedeme praktickým, komplexním řešením, které **extrahuje obrázky z docx**, uloží markdown soubor a vysvětlí, proč je každé nastavení důležité.
@@ -268,9 +264,3 @@ Pokud narazíte na problémy, neváhejte zanechat komentář nebo otevřít issu
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

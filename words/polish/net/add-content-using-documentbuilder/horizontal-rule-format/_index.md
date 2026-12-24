@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format linii poziomej w dokumencie Word
 
 ## Wstęp
@@ -105,15 +99,3 @@ Tak, Aspose.Words jest powszechnie używany w środowiskach korporacyjnych ze wz
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Words dla .NET?
 Aby uzyskać wsparcie i zaangażować się w społeczność, odwiedź stronę [Forum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

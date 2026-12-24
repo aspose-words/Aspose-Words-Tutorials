@@ -20,10 +20,6 @@ title: 如何在 C# 中載入 DOCX – 完整指南
 url: /zh-hant/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中載入 DOCX – 完整指南
 
 有沒有想過在 .NET 應用程式中 **如何載入 docx** 檔案卻不會因為缺少字體而抓狂？你並不是唯一遇到這種情況的人。在許多實務專案中，Word 文件會帶有幾種自訂字體，但這些字體並未安裝在伺服器上，結果整個文件要麼崩潰，要麼顯示得很糟糕。  
@@ -235,8 +231,3 @@ Aspose.Words 會回退到第一個包含所需字形的字體。若全部都找�
 ---
 
 ![Diagram showing how to load docx with custom font settings](/images/how-to-load-docx.png "如何載入 docx 範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

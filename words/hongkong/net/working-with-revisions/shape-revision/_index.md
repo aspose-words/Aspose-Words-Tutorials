@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 形狀修改
 
 ## 介紹
@@ -135,14 +129,3 @@ Aspose.Words for .NET 是一個功能強大的程式庫，可讓開發人員使�
 
 ### 除了 C# 之外，我可以將 Aspose.Words for .NET 與其他 .NET 語言一起使用嗎？
 絕對地！ Aspose.Words for .NET 可與任何 .NET 語言一起使用，包括 VB.NET 和 F#。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

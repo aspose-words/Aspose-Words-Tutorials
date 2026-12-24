@@ -23,10 +23,6 @@ title: Tạo PDF từ Word – Hướng dẫn chi tiết từng bước cho các
 url: /vi/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ Word – Hướng dẫn chuyển đổi Java đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF từ Word** nhưng không chắc cuộc gọi API nào sẽ giữ nguyên bố cục? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi tài liệu Word của họ chứa hình ảnh nổi hoặc hộp văn bản, và việc chuyển đổi mặc định hoặc bỏ chúng hoặc đẩy chúng sang lề.  
@@ -185,8 +181,3 @@ Chúng tôi vừa cho bạn thấy cách **tạo PDF từ Word** bằng Aspose.W
 Bây giờ bạn có thể tự tin **chuyển đổi docx sang pdf**, **lưu tài liệu dưới dạng pdf**, hoặc **lưu docx thành pdf** trong bất kỳ dự án Java nào—dù là công cụ batch trên desktop hay dịch vụ web. Hãy thử nghiệm với các tùy chọn bổ sung trong FAQ, và để việc chuyển đổi PDF trở nên dễ dàng trong quy trình làm việc của bạn.
 
 Có câu hỏi thêm? Để lại bình luận, hoặc xem tài liệu Aspose.Words Java để khám phá sâu hơn các tính năng nâng cao. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

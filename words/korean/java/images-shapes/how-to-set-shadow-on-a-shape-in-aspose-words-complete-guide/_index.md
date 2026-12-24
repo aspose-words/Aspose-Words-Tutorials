@@ -22,10 +22,6 @@ title: Aspose.Words에서 도형에 그림자 설정하는 방법 – 완전 가
 url: /ko/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words에서 도형에 그림자 설정하기 – 완전 가이드
 
 도형에 **그림자를 설정하는 방법**을 무수히 많은 API 문서를 뒤져보지 않고도 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Word 문서에서 다이어그램, 로고, 혹은 강조 표시 등에 섬세한 드롭‑쉐도우가 필요할 때 난관에 부딪히곤 합니다. 좋은 소식은? Aspose.Words for Java를 사용하면 아주 간단하게 몇 줄만으로 해결할 수 있다는 것입니다.
@@ -227,8 +223,3 @@ shadowFormat.setColor(Color.fromArgb(0, 0, 255));
 이 가이드가 도움이 되었다면 댓글을 남기고, 여러분만의 변형을 공유하거나 **도형 서식**, **텍스트 효과**, **문서 변환**에 관한 다른 튜토리얼도 살펴보세요. 즐거운 코딩 되세요! 
 
 ![도형에 그림자 설정 예시](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Jak vytvořit prázdný dokument a přidat tvary pomocí Aspose.Words v C
 url: /cs/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit prázdný dokument a přidat tvary pomocí Aspose.Words v C#
 
 Pokud potřebujete **vytvořit prázdný dokument** a naplnit jej grafikou, tento průvodce vám ukáže přesně jak. Uvidíte, jak **vložit obdélníkový tvar**, přidat další kreslicí objekty a poté **seskupit více tvarů**, aby se chovaly jako jediná jednotka.
@@ -188,8 +184,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

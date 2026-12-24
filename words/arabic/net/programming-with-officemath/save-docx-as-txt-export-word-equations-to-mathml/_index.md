@@ -57,10 +57,6 @@ title: حفظ ملف docx كملف txt – تصدير معادلات Word 
 url: /ar/net/programming-with-officemath/save-docx-as-txt-export-word-equations-to-mathml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ txt – تصدير معادلات Word إلى MathML
 
 هل تساءلت يوماً كيف **تحفظ docx كـ txt** مع الحفاظ على تلك المعادلات المزعجة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون لاستخراج الرياضيات من ملف Word وإرسالها إلى معالج لاحق لا يتعامل إلا مع النص العادي.
@@ -290,14 +286,8 @@ Post‑processed file created.
 
 هل لديك سيناريوهات أخرى — مثل استخراج المعادلات فقط وتجاهل النص المحيط؟ لا تتردد في تجربة `Document.GetChildNodes(NodeType.Office`
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شرح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

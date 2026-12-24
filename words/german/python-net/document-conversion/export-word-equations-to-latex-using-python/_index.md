@@ -33,10 +33,6 @@ title: Word‑Gleichungen mit Python nach LaTeX exportieren
 url: /de/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑Gleichungen mit Python nach LaTeX exportieren
 
 Wenn Sie **Word‑Gleichungen nach LaTeX exportieren** müssen, zeigt Ihnen dieses Python‑Tutorial, wie Sie das in drei einfachen Schritten erledigen. Sie lernen außerdem, wie Sie **Word als txt speichern** und **Word‑Mathe nach LaTeX konvertieren**, ohne Ihre Entwicklungsumgebung zu verlassen.
@@ -179,8 +175,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [docx als txt speichern – Word‑Math nach LaTeX mit Python exportieren](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [docx zu txt konvertieren und Word‑Gleichungen nach LaTeX exportieren](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [Dokument als TXT speichern – Word‑Math nach LaTeX mit Aspose.Words exportieren](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

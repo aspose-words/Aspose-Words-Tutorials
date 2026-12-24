@@ -29,10 +29,6 @@ title: 'Sestavit CMake projekt: Konfigurace, sestavení a testování'
 url: /cs/python/getting-started/build-cmake-project-configure-build-test/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sestavení projektu CMake: konfigurace, sestavení a testování
 
 Už jste se někdy zamýšleli, jak **build CMake project** bez trávení hodin hledáním na StackOverflow? Nejste v tom sami. Většina vývojářů narazí na stejný problém, když se snaží přejít od jednoduchého `CMakeLists.txt` k reprodukovatelnému sestavovacímu pipeline. 
@@ -160,8 +156,3 @@ Klidně experimentujte s různými typy sestavení, přidávejte další testy n
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Jak zobrazit verzi Aspose.Words v Pythonu a .NET : krok za krokem](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

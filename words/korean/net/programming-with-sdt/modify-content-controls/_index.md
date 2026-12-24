@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 콘텐츠 컨트롤 수정
 
 ## 소개
@@ -148,7 +142,6 @@ SDT는 텍스트 상자, 드롭다운 목록, 그림 등 문서 콘텐츠를 관
 
 SDT가 숨겨지거나 보호되어 있지 않은지 확인하세요. 문서 설정을 확인하고 코드가 SDT 유형을 올바르게 타겟팅하고 있는지 확인하세요.
 
-
 ### .NET용 Aspose.Words를 사용하여 콘텐츠 컨트롤을 수정하기 위한 예제 소스 코드 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 이제 끝났습니다! Aspose.Words for .NET을 사용하여 Word 문서의 다양한 콘텐츠 컨트롤을 성공적으로 수정했습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

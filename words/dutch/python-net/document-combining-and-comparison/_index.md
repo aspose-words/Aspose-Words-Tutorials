@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten combineren en vergelijken
 
 ## Inleiding tot het combineren en vergelijken van documenten met Aspose.Words
@@ -48,13 +42,3 @@ Maak een leesvriendelijke inhoudsopgave met Aspose.Words voor Python. Leer hoe j
 Beveilig uw documenten met geavanceerde beveiliging met Aspose.Words voor Python. Leer hoe u wachtwoorden toevoegt, inhoud versleutelt, digitale handtekeningen toepast en meer.
 ### [Het beheren van digitale handtekeningen en authenticiteit](./manage-digital-signatures/)
 Leer hoe u digitale handtekeningen beheert en de authenticiteit van documenten waarborgt met Aspose.Words voor Python. Stapsgewijze handleiding met broncode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

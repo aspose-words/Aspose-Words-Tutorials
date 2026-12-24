@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã trường
 
 ## Giới thiệu
@@ -124,14 +118,3 @@ Aspose.Words hỗ trợ nhiều loại trường khác nhau, chẳng hạn như 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words ở đâu?
 
 Để biết tài liệu chi tiết, hướng dẫn và hỗ trợ, hãy truy cập [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/), [Tải xuống trang](https://releases.aspose.com/words/net/), hoặc [Diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

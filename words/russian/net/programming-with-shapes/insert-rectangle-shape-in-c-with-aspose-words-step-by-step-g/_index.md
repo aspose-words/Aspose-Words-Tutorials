@@ -65,10 +65,6 @@ title: Вставка прямоугольной формы в C# с Aspose.Word
 url: /ru/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка прямоугольной фигуры в C# с Aspose.Words – пошаговое руководство
 
 Если вам нужно **вставить прямоугольную фигуру** в документ Word из C#, это руководство покажет, как это сделать. Вы увидите, как задать цвет заливки, скрыть фигуру, чтобы она не отображалась в окончательном макете, и сохранить файл — всё это с помощью нескольких строк кода.
@@ -278,8 +274,3 @@ class InsertRectangleShapeDemo
 Следующие учебные материалы охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

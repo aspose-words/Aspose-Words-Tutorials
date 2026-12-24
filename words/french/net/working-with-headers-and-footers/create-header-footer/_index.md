@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un en-tête et un pied de page
 
 ## Introduction
@@ -196,15 +190,3 @@ Vous trouverez une documentation complète sur le [Page de documentation de l'AP
 ### Existe-t-il un support disponible pour Aspose.Words ?
 
 Oui, Aspose offre un support via son [forum d'assistance](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

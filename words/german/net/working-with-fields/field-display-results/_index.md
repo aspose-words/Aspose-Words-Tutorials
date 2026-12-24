@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feldanzeigeergebnisse
 
 ## Einführung
@@ -106,14 +100,3 @@ Felder, die Benutzereingaben erfordern (wie Formularfelder), müssen manuell ode
 
 ### Ist es möglich, Feldergebnisse in einem anderen Format anzuzeigen?  
 Der `DisplayResult` Die Eigenschaft liefert die formatierte Ausgabe. Wenn Sie ein anderes Format benötigen, sollten Sie je nach Ihren Anforderungen eine zusätzliche Verarbeitung in Betracht ziehen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

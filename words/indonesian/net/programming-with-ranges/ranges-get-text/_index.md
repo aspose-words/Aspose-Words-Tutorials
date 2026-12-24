@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rentang Mendapatkan Teks Dalam Dokumen Word
 
 ## Perkenalan
@@ -115,14 +109,3 @@ Anda dapat menemukan dokumentasi lengkapnya [Di Sini](https://reference.aspose.c
 ### Bagaimana cara mendapatkan dukungan untuk Aspose.Words untuk .NET?
 
 Untuk dukungan, Anda dapat mengunjungi forum Aspose.Words [Di Sini](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

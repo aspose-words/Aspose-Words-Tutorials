@@ -20,10 +20,6 @@ title: 警告を取得する方法 – 欠損フォントのロードオプシ�
 url: /ja/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 警告の取得方法 – 欠落フォントのためのロードオプション設定
 
 文書がインストールされていないフォントを使用しようとしたときに表示される **警告の取得方法** を考えたことはありますか？これは Word 処理ライブラリを使う多くの開発者が直面するシナリオで、特に **欠落フォントの検出** が PDF エクスポート パイプラインを壊す前に必要な場合に問題になります。
@@ -226,8 +222,3 @@ Document loaded – all fonts accounted for (or safely substituted).
 - **テスト自動化** – 欠落フォントが既知の文書をロードし、警告リストに期待通りのメッセージが含まれることをアサートするユニットテストを作成します。  
 
 問題が発生したり改善アイデアがあれば遠慮なくコメントしてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

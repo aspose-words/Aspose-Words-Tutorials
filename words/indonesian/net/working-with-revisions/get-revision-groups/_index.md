@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Grup Revisi
 
 ## Perkenalan
@@ -110,14 +104,3 @@ Ya, Anda bisa mendapatkan dukungan dari komunitas Aspose [Di Sini](https://forum
 ### Bagaimana cara membeli Aspose.Words untuk .NET?
 
 Anda dapat membeli Aspose.Words untuk .NET [Di Sini](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

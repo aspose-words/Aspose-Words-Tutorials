@@ -51,10 +51,6 @@ title: Hogyan menthetünk PNG-t és adhatunk árnyékot alakzathoz az Aspose.Wor
 url: /hu/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a PNG-t és adjon árnyékot az alakzathoz az Aspose.Words segítségével
 
 Ha **hogyan mentse el a PNG-t** egy Word fájlból, ez az útmutató egy teljes, futtatható megoldást nyújt. Emellett megmutatja, hogyan **adjunk árnyékot az alakzathoz**, **mentsük el a dokumentumot PDF‑ként**, és **exportáljuk a Word‑ot PNG‑be** anélkül, hogy elhagynánk az Aspose.Words környezetet.
@@ -247,8 +243,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Hogyan konvertáljunk DOCX‑t PNG‑be Java‑ban – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Word dokumentumok mentése PostScript‑ként Python‑ban az Aspose.Words használatával: Átfogó útmutató](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

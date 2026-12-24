@@ -21,10 +21,6 @@ title: Zbieraj ostrzeżenia o zamianie czcionek – wykrywaj brakujące czcionki
 url: /pl/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rejestrowanie ostrzeżeń o podstawianiu czcionek – Wykrywanie brakujących czcionek
 
 Czy kiedykolwiek potrzebowałeś **rejestrować ostrzeżenia o podstawianiu czcionek** przy otwieraniu pliku Word, tylko po to, by odkryć, że kluczowa czcionka jest brakująca? Nie jesteś sam. W wielu procesach korporacyjnych brakująca czcionka może zamienić perfekcyjnie sformatowany raport w zniekształcony bałagan, a jedyną wskazówką jest ciche ostrzeżenie, którego większość programistów nigdy nie widzi.
@@ -169,8 +165,3 @@ Chcesz iść dalej? Spróbuj:
 * **Skanowanie całego folderu** dokumentów w poszukiwaniu brakujących czcionek i tworzenie podsumowującego raportu.
 
 To wszystko na teraz — miłego kodowania i niech Twoje dokumenty zawsze renderują się z odpowiednią czcionką!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

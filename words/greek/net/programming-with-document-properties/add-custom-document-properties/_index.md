@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη προσαρμοσμένων ιδιοτήτων εγγράφου
 
 ## Εισαγωγή
@@ -141,15 +135,3 @@ customDocumentProperties.Add("Authorized Amount", 123.45);
 
 ### Μπορούν να χρησιμοποιηθούν προσαρμοσμένες ιδιότητες για φιλτράρισμα εγγράφων;
 Απολύτως! Οι προσαρμοσμένες ιδιότητες είναι εξαιρετικές για την κατηγοριοποίηση και το φιλτράρισμα εγγράφων με βάση συγκεκριμένα μεταδεδομένα.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

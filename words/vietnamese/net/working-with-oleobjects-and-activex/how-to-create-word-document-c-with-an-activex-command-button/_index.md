@@ -36,10 +36,6 @@ title: Cách tạo tài liệu Word bằng C# với nút lệnh ActiveX
 url: /vi/net/working-with-oleobjects-and-activex/how-to-create-word-document-c-with-an-activex-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word C# với nút lệnh ActiveX
 
 Nếu bạn cần **tạo tài liệu Word C#** có chứa một nút tương tác, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sau hai câu đầu tiên, bạn sẽ nắm được cách tiếp cận tổng thể, và các bước tiếp theo sẽ hướng dẫn chi tiết từng dòng mã bạn phải viết.
@@ -198,8 +194,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [How to add ActiveX button in a Word document with Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

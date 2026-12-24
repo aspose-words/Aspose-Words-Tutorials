@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Consenti spaziatura celle
 
 ## Introduzione
@@ -138,14 +132,3 @@ Sì, puoi scaricare una versione di prova gratuita da [Qui](https://releases.asp
 ### Dove posso trovare ulteriore documentazione su Aspose.Words per .NET?
 
 Puoi trovare una documentazione completa [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

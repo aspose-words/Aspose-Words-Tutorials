@@ -25,10 +25,6 @@ title: Bozuk Word belgesini yükle – Sorunları tespit et ve C#'ta hasarlı do
 url: /tr/net/programming-with-loadoptions/load-corrupted-word-document-detect-issues-recover-damaged-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk Word belgesi yükleme – Sorunları tespit et ve hasarlı docx'i kurtar
 
 Bir Word dosyasını açmaya çalıştığınızda aniden yüklenmeyi reddedip belirsiz hatalar alıyor musunuz? Yalnız değilsiniz. **Load corrupted word document** birçok geliştiricinin kullanıcı yüklemeleri, otomatik pipeline'lar veya eski arşivlerle uğraşırken karşılaştığı bir senaryodur. İyi haber? Aspose.Words ile **bozuk word dosyasını tespit et** anında yapabilir ve iptal edip etmeyeceğinize ya da bir düzeltme denemesi yapıp yapmayacağınıza karar verebilirsiniz. Bu öğreticide, kütüphanenin `LoadOptions` — harici araçlar gerektirmeden—*hasarlı docx'i nasıl kurtarılır* adım adım göstereceğiz.
@@ -257,8 +253,3 @@ Sonraki adımlarda şunları keşfedebilirsiniz:
 - **Advanced recovery** – `DocumentVisitor` ile onarılan belgeyi gezerek sadece ilgilendiğiniz öğeleri (tablolar, resimler vb.) toplayın.
 
 Deneyin, senaryonuza göre kurtarma seçeneklerini ayarlayın ve kütüphanenin ağır işi halletmesine izin verin. Herhangi bir sorunla karşılaşırsanız yorum bırakın veya daha derin özelleştirmeler için Aspose.Words API referansına göz atın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

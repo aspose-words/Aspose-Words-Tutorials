@@ -57,10 +57,6 @@ title: Cara menyisipkan persegi panjang dan menambahkan bayangan di Word menggun
 url: /id/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan persegi panjang dan menambahkan bayangan di Word menggunakan Aspose
 
 Pernah bertanya-tanya **cara menyisipkan persegi panjang** ke dalam file Word tanpa membuka UI? Anda tidak sendirian. Banyak pengembang perlu menghasilkan laporan, faktur, atau sertifikat secara dinamis, dan menggambar persegi panjang sederhana dengan bayangan yang bagus dapat membuat output terlihat lebih rapi. Dalam tutorial ini kami akan memandu Anda langkah demi langkah untuk membuat dokumen Word, menambahkan bentuk persegi panjang, dan menerapkan bayangan realistis menggunakan Aspose.Words untuk Python.
@@ -228,12 +224,6 @@ Menjalankan skrip ini menghasilkan dokumen yang persis sama dengan yang kami bah
 
 **Q: Apakah ini bekerja di Linux?**
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

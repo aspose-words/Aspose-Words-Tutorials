@@ -23,10 +23,6 @@ title: تحميل مستند Word تالف – اكتشاف المشكلات و�
 url: /ar/net/programming-with-loadoptions/load-corrupted-word-document-detect-issues-recover-damaged-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل مستند Word تالف – اكتشاف المشكلات واستعادة ملف docx التالف
 
 هل سبق لك أن حاولت فتح ملف Word يرفض التحميل فجأة، مُظهرًا أخطاء غامضة؟ لست وحدك. **Load corrupted word document** هو سيناريو يواجهه العديد من المطورين عند التعامل مع تحميلات المستخدمين، خطوط الأنابيب الآلية، أو الأرشيفات القديمة. الخبر السار؟ باستخدام Aspose.Words يمكنك **detect corrupted word file** فورًا وتقرر ما إذا كنت ستتوقف أم ستحاول الإصلاح. في هذا الدرس سنستعرض *how to recover damaged docx* باستخدام `LoadOptions` — دون الحاجة إلى أدوات خارجية.
@@ -255,8 +251,3 @@ class RecoverDocx
 - **الاستعادة المتقدمة** – استخدم `DocumentVisitor` لتجول المستند المُصلَح وجمع العناصر التي تهمك فقط (جداول، صور، إلخ).
 
 جرّبه، عدّل خيارات الاستعادة لتناسب سيناريوك، ودع المكتبة تتولى العبء الثقيل. إذا واجهت أي صعوبات، اترك تعليقًا أو راجع مرجع Aspose.Words API للمزيد من التخصيص. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

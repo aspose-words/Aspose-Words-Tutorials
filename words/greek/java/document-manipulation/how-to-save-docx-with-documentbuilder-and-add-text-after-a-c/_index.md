@@ -51,10 +51,6 @@ title: Πώς να αποθηκεύσετε ένα docx με το DocumentBuilde
 url: /el/java/document-manipulation/how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε docx με DocumentBuilder και να προσθέσετε κείμενο μετά από έναν έλεγχο
 
 Αν χρειάζεστε **να αποθηκεύσετε docx με DocumentBuilder**, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε πώς να **εισάγετε έλεγχο απλού κειμένου**, να ορίσετε τον τίτλο και το placeholder του, και στη συνέχεια **να προσθέσετε κείμενο μετά από τον έλεγχο** ώστε το τελικό έγγραφο να διαβάζεται φυσικά.
@@ -274,8 +270,3 @@ public class DocxBuilderDemo {
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Αποθήκευση docx ως pdf με Java – Πλήρης Οδηγός Βήμα‑βήμα](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Αποθήκευση docx ως markdown σε Java – Πλήρης Οδηγός Βήμα‑βήμα](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

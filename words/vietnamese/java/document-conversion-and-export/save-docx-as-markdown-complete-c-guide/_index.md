@@ -23,10 +23,6 @@ title: Lưu file docx thành markdown – Hướng dẫn C# đầy đủ
 url: /vi/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành markdown – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **lưu docx thành markdown** nhưng không chắc thư viện nào có thể thực hiện công việc mà không làm mất các công thức toán học phức tạp của bạn? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải vấn đề này khi chuyển tài liệu từ Word sang một trình tạo trang tĩnh, chỉ để phát hiện ra rằng các công thức toán học biến mất hoặc trở thành mớ hỗn độn.  
@@ -217,8 +213,3 @@ Bước tiếp theo? Hãy thử đưa markdown đã tạo vào một trình tạ
 Chúc bạn chuyển đổi thành công, và đừng ngại để lại bình luận nếu gặp bất kỳ khó khăn nào! 🚀
 
 ![ví dụ lưu docx thành markdown](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

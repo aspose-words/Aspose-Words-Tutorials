@@ -20,10 +20,6 @@ title: 如何捕捉警告 – 偵測 Aspose.Words 中缺失的字型
 url: /zh-hant/java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何捕獲警告 – 偵測 Aspose.Words 中缺失的字型
 
 有沒有想過 **如何捕獲警告**，當 Word 文件載入時機器上沒有某些字型？你並不孤單。在許多實務專案中，缺失的字型會導致靜默的版面移位，而唯一能得知發生了什麼的方式，就是監聽 Aspose.Words 所拋出的警告串流。
@@ -202,8 +198,3 @@ Requested: Comic Sans MS → Substituted: Arial
 準備好下一步了嗎？試著將此模式延伸至 **偵測缺失圖片**、**追蹤不支援的功能**，甚至 **自動將缺失字型嵌入輸出檔**。相同的警告捕獲機制適用於眾多文件處理情境，讓你的程式碼更健全、更具未來延展性。
 
 祝開發順利，願你的文件永遠渲染得美觀如初！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

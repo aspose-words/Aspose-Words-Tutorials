@@ -42,10 +42,6 @@ title: Cài đặt phông chữ mặc định trong Aspose.Words cho Java – H�
 url: /vi/java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Cài Đặt Phông Mặc Định trong Aspose.Words cho Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi cách **đặt cài đặt phông mặc định** khi tải một tài liệu Word bằng Aspose.Words cho Java chưa? Bạn không phải là người duy nhất. Các glyph bị thiếu có thể biến một báo cáo hoàn hảo thành một mớ hỗn độn, và việc bắt các cảnh báo thay thế phông sớm sẽ tiết kiệm hàng giờ gỡ lỗi.  
@@ -229,8 +225,3 @@ Có câu hỏi hoặc tình huống thay thế phông khó khăn? Hãy để l�
 - [Cài Đặt Phông Dự Phòng](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [Cài Đặt Phông Dự Phòng](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [Cài Đặt Phông Dự Phòng](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

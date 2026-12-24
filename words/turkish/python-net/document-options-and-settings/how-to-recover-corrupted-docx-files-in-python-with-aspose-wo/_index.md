@@ -36,10 +36,6 @@ title: Python'da Aspose.Words kullanarak bozuk docx dosyalarını nasıl kurtar�
 url: /tr/python/document-options-and-settings/how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Aspose.Words kullanarak bozuk docx dosyalarını kurtarma
 
 Bozuk **docx** dosyalarını **kurtarmanız** gerekiyorsa, bu kılavuz Aspose.Words for Python kullanarak bunu yapmanın güvenilir bir yolunu gösterir. Dosya kaydetme sırasında kesintiye uğramış, kararsız bir ağ üzerinden aktarılmış ya da sadece bir disk hatasıyla zarar görmüş olsun, belgeyi kurtarma modunda yükleyebilir ve içeriğin büyük bir kısmını kurtarabilirsiniz.
@@ -170,8 +166,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Bozuk Word belgesini kurtarma ve kurtarılan Word dosyasını Aspose.Words ile kaydetme](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
 - [Bozuk DOCX'i kurtar ve Aspose.Words (Python) ile PDF'ye dönüştür](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
 - [Bozuk DOCX'i Kurtarma – Aspose.Words for Python Kullanarak Tam Kılavuz](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

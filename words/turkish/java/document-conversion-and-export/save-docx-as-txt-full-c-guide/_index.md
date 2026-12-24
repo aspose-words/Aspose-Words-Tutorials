@@ -24,10 +24,6 @@ title: docx'i txt olarak kaydet – Tam C# Rehberi
 url: /tr/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx dosyasını txt olarak kaydet – Tam C# Öğreticisi
 
 Hiç **docx dosyasını txt olarak kaydetmek** istediğinizde denklemlerin bozulmadığından emin olamadınız mı? Tek başınıza değilsiniz. Birçok geliştirici, düz metin çıktısı matematiği silince bir sembol karmasıyla karşılaşır.  
@@ -241,8 +237,3 @@ Diğer dışa aktarım modlarını merak ediyorsanız, `OfficeMathExportMode.IMA
 - LaTeX renderlayıcı (ör. `MathJax`) ile web UI’da denklemleri ön izleme entegrasyonu.
 
 **export latex equations** hakkında sorularınız varsa veya süreci kendi iş akışınıza göre özelleştirme konusunda yardıma ihtiyacınız olursa, aşağıya yorum bırakın. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

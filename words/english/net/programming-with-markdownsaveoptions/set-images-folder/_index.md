@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-markdownsaveoptions/set-images-folder/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Images Folder
 
 ## Introduction
@@ -122,15 +115,3 @@ The trial version has some limitations such as watermarks in the output files. Y
 ### Where can I find more examples and documentation for Aspose.Words?
 
 You can find detailed documentation and examples on the [Aspose website](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

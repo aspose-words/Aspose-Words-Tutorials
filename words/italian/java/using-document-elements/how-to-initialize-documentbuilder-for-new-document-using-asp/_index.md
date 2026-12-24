@@ -37,10 +37,6 @@ title: Come inizializzare DocumentBuilder per un nuovo documento usando Aspose.W
 url: /it/java/using-document-elements/how-to-initialize-documentbuilder-for-new-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come inizializzare DocumentBuilder per un nuovo documento usando Aspose.Words
 
 Se hai bisogno di **inizializzare DocumentBuilder per un nuovo documento** in un progetto Java, questo tutorial ti mostra i passaggi esatti. Vedrai come creare un file Word vuoto, allegare un pulsante di comando ActiveX e salvare il risultato—tutto con un unico esempio di codice autonomo.
@@ -207,8 +203,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Come salvare un documento come PDF con Aspose.Words per Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aggiungere una filigrana a un documento usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

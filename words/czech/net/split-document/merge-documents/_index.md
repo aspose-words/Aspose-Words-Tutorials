@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sloučení dokumentů Wordu
 
 ## Zavedení
@@ -120,14 +114,3 @@ Podporu můžete získat návštěvou [Fórum podpory Aspose](https://forum.aspo
 ### Mohu s Aspose.Words pro .NET sloučit jiné formáty souborů?
 
 Ano, Aspose.Words podporuje slučování různých formátů souborů, včetně DOCX, PDF a HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

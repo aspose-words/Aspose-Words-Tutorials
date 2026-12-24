@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejléc és lábléc létrehozása
 
 ## Bevezetés
@@ -196,15 +190,3 @@ Az első oldalhoz különböző fejléceket és lábléceket állíthat be a `Di
 ### Van elérhető támogatás az Aspose.Words-höz?
 
 Igen, az Aspose támogatást nyújt a következőn keresztül: [támogatási fórum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

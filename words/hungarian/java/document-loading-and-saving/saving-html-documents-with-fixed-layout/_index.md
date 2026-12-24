@@ -10,12 +10,6 @@ url: /hu/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a HTML-t rögzített elrendezéssel az Aspose.Words for Java használatával
 
 Ebben az útmutatóban megtudja, hogyan **mentse el a html** dokumentumokat rögzített elrendezéssel, miközben megőrzi az eredeti Word formázást. Akár **Word‑t HTML‑re konvertálni**, **Word HTML‑t exportálni** szeretné webes megtekintéshez, vagy egyszerűen **dokumentumot html‑ként menteni** archiválás céljából, az alábbi lépések végigvezetik Önt a teljes folyamaton az Aspose.Words for Java használatával.
@@ -114,11 +108,3 @@ Most már tudja, **hogyan mentse el a html** dokumentumokat rögzített elrendez
 **Utolsó frissítés:** 2025-12-27  
 **Tesztelve ezzel:** Aspose.Words for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieer bladwijzertekst in Word-document
 
 ## Invoering
@@ -130,14 +124,3 @@ Er is geen specifieke limiet, maar de prestaties kunnen variëren bij extreem gr
 
 ### Kan ik tekst kopiëren tussen verschillende Word-documentformaten?
 Ja, Aspose.Words ondersteunt verschillende Word-formaten en de methode werkt met al deze formaten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

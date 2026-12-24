@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer un style de paragraphe dans un document Word
 
 ## Introduction
@@ -109,15 +103,3 @@ Oui, Aspose.Words pour .NET est compatible avec n'importe quel langage .NET comm
 ### Existe-t-il un essai gratuit disponible pour Aspose.Words pour .NET ?
 
 Oui, vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

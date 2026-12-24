@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图表中坐标轴的数字格式
 
 ## 介绍
@@ -128,15 +122,3 @@ Aspose.Words for .NET 是一个强大的库，允许开发人员以编程方式�
 
 ### 在哪里可以找到更详细的文档？
 详细文档可在 [Aspose.Words for .NET 文档页面](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

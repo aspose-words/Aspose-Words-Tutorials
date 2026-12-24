@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek mentése Wmf formátumban
 
 ## Bevezetés
@@ -90,14 +84,3 @@ Mindenképpen! Az Aspose átfogó támogatást kínál a fórumain keresztül. H
 
 ### Vannak-e speciális rendszerkövetelmények az Aspose.Words for .NET használatához?
 Az Aspose.Words for .NET kompatibilis a .NET Framework, a .NET Core és a .NET Standard rendszerekkel. Győződjön meg róla, hogy a fejlesztői környezete megfelel ezeknek a követelményeknek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

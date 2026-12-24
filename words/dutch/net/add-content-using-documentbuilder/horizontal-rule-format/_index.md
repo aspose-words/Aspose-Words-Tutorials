@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Horizontale regelopmaak in Word-document
 
 ## Invoering
@@ -105,15 +99,3 @@ Ja, Aspose.Words wordt veel gebruikt in zakelijke omgevingen vanwege de robuuste
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Words voor .NET?
 Voor ondersteuning en betrokkenheid van de gemeenschap, bezoek de [Aspose.Words forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

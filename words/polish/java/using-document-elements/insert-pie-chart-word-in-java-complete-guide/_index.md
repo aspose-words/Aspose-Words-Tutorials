@@ -67,10 +67,6 @@ title: Wstaw słowo wykres kołowy w Javie – kompletny przewodnik
 url: /pl/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw wykres kołowy w Java – kompletny przewodnik
 
 Jeśli potrzebujesz **wstawić wykres kołowy** w pliku DOCX, ten samouczek pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Words for Java. Zobaczysz pełny przepływ pracy od tworzenia dokumentu po dostosowanie wykresu, tak aby wycinek został wybuchnięty, rozmiar otworu ustawiony na zero i wycinek podświetlony.
@@ -219,8 +215,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak stworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Korzystanie z Word Chart API](/words/english/net/programming-with-charts/)
 - [Wstaw wykres bąbelkowy w Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

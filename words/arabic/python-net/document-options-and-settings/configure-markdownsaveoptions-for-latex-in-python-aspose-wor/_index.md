@@ -35,10 +35,6 @@ title: تكوين MarkdownSaveOptions لـ LaTeX في بايثون �
 url: /ar/python/document-options-and-settings/configure-markdownsaveoptions-for-latex-in-python-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين MarkdownSaveOptions لـ LaTeX في بايثون – دليل Aspose.Words
 
 إذا كنت بحاجة إلى **تكوين MarkdownSaveOptions لـ LaTeX** عند تحويل مستند Word، فإن هذا الدرس يقدم لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعلم كيفية تصدير معادلات Word إلى LaTeX، وحفظ المحتوى كملفات Markdown وملفات نصية عادية، ومعالجة أكثر الحالات شيوعًا.
@@ -217,8 +213,3 @@ print("Conversion completed: Markdown and TXT files contain LaTeX equations.")
 أنت الآن تعرف كيف **تُكوّن MarkdownSaveOptions لـ LaTeX** و**تُصدر معادلات Word إلى LaTeX** باستخدام Aspose.Words for Python. غطى الدرس تحميل المستند، ضبط وضع تصدير LaTeX لكل من مخرجات Markdown والنص العادي، ومعالجة المشكلات الشائعة. طبّق هذه الأنماط لأتمتة خط أنابيب التوثيق الخاص بك، أو لإنشاء محتوى جاهز لـ LaTeX، أو للدمج مع أي نظام يستهلك ملفات Markdown أو TXT.
 
 نتمنى لك برمجة سعيدة، ولا تتردد في تجربة خيارات حفظ إضافية — مثل معالجة الصور أو أنماط العناوين المخصصة — لتخصيص المخرجات بدقة وفق احتياجات مشروعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

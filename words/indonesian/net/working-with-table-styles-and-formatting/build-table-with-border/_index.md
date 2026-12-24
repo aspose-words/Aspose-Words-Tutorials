@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Batas Tabel di Word menggunakan Aspose.Words
  
 Aspose.Words untuk .NET adalah pustaka yang hebat untuk membuat, mengedit, dan memanipulasi dokumen Word secara terprogram. Dalam contoh ini, Anda akan mempelajari cara mengambil dokumen Word yang sudah ada, mengubah batas tabel pertama, dan menerapkan pemformatan kustom menggunakan Aspose.Words. Panduan ini memandu Anda untuk menghapus batas yang sudah ada, menerapkan batas hijau di sekitar dan di dalam tabel, dan menyimpan dokumen yang diperbarui. Dengan fungsionalitas ini, Anda dapat meningkatkan penyajian tabel dalam dokumen Word secara efisien.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 Untuk memulai Aspose.Words untuk .NET, ikuti langkah-langkah berikut:  
 
@@ -42,12 +30,3 @@ Untuk memulai Aspose.Words untuk .NET, ikuti langkah-langkah berikut:
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

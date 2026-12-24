@@ -63,23 +63,11 @@ og_description: Pelajari cara menyematkan watermark teks miring dengan font Anda
 og_image_alt: Panduan yang menunjukkan cara menambahkan watermark teks diagonal dengan font kustom ke dokumen Word menggunakan Aspose.Words untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Watermark Teks Diagonal dengan Font Kustom dalam Dokumen Word Menggunakan Aspose.Words untuk .NET
 Tutorial ini memandu Anda melalui pembuatan dokumen Word baru, mengonfigurasi watermark teks diagonal dengan pengaturan font pilihan Anda, menerapkannya melalui API Document.Watermark.SetText, dan menyimpan hasilnya sebagai file .docx. Pada akhir tutorial Anda akan memiliki dokumen berwatermark profesional yang menampilkan merek atau kepemilikan Anda. Kode langkah demi langkah siap disalin ke proyek .NET mana pun.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: Word akan kembali ke font defaultnya untuk watermark, sehingga teks tetap mun
 
 **Q: Apakah memungkinkan menambahkan watermark ke file `.docx` yang sudah ada alih-alih membuat yang baru?**  
 A: Muat file yang ada dengan `Document document = new Document("Existing.docx");` kemudian konfigurasikan `TextWatermarkOptions` dan panggil `document.Watermark.SetText` seperti yang ditunjukkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

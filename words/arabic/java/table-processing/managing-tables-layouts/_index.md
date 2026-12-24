@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة الجداول والتخطيطات في المستندات
-
 
 ## مقدمة
 
@@ -129,14 +122,3 @@ table.getRows().get(0).getCells().get(0).getParagraphs().get(0).getRuns().get(0)
 ## خاتمة
 
 في هذا الدليل الشامل، استكشفنا كل ما يتعلق بإدارة الجداول والتخطيطات في المستندات باستخدام Aspose.Words لجافا. من إنشاء الجداول الأساسية إلى التعامل مع التخطيطات المتقدمة، أصبحت لديك الآن المعرفة وأمثلة من أكواد المصدر لتحسين قدراتك في معالجة المستندات. تذكر أن تخطيط المستندات الفعال ضروري لإنشاء مستندات ذات مظهر احترافي، ويوفر لك Aspose.Words الأدوات اللازمة لتحقيق ذلك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

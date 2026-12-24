@@ -66,10 +66,6 @@ title: Создать документ Word с элементом управле
 url: /ru/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание документа Word с простым текстовым элементом управления
 
 Если вам нужно **создать документ Word**, содержащий редактируемую пользователем область, простой текстовый элемент управления — самый надёжный подход. В этом руководстве показано, как вставить Structured Document Tag (SDT), задать заполнитель и сохранить результат как **docx with placeholder**. Вы увидите полностью готовый, исполняемый пример на Java, работающий с Aspose.Words for Java 23.8.
@@ -229,8 +225,3 @@ public class SdtDemo {
 - [Как создавать поля формы и добавлять содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Создание документа Word на Java – Добавление прямоугольной фигуры с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Как создавать PDF‑документы с Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

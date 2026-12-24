@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta cartella immagini
 
 ## Introduzione
@@ -121,15 +115,3 @@ La versione di prova presenta alcune limitazioni, come la presenza di filigrane 
 ### Dove posso trovare altri esempi e documentazione per Aspose.Words?
 
 Puoi trovare documentazione dettagliata ed esempi su [Sito web di Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

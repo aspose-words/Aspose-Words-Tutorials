@@ -52,10 +52,6 @@ title: Salvar como PDF com Aspose.Words – Guia Completo de Programação
 url: /pt/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar como PDF com Aspose.Words – Guia de Programação Completo
 
 Já precisou **salvar como PDF** a partir de um documento Word, mas ficou preocupado com a acessibilidade ou em perder equações sofisticadas? Você não está sozinho. Neste tutorial vamos percorrer um cenário real: carregar um *.docx* possivelmente corrompido, convertê‑lo em um PDF acessível, transformar o mesmo arquivo em Markdown enquanto **exporta equações latex**, e ainda aplicar uma forma com sombra personalizada no PDF final.  
@@ -251,17 +247,10 @@ Executar o script gera três arquivos:
 | *E se o meu DOCX de origem não contiver equações?* | O **Markdown exporter** simplesmente ignora a etapa de LaTeX; você ainda obtém um arquivo `.md` limpo. |
 | *Posso mudar o nível de conformidade para PDF/A?* | Sim – defina `pdf_options.compliance = aw.saving.PdfCompliance.PDF_A_1B` para PDF/A‑1b. |
 
-
 ## O que Você Deve Aprender a Seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Como Exportar LaTeX do Word: Converter DOCX para Markdown & Salvar como PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Como salvar documento como pdf com Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [salvar docx como pdf com Aspose.Words – Guia Completo C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

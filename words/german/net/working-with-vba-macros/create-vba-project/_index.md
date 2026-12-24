@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein VBA-Projekt im Word-Dokument
-
 
 ## Einführung
 
@@ -146,14 +139,3 @@ VBA-Module gibt es in verschiedenen Typen, z. B. prozedurale Module (für Funkti
 
 ### Wo kann ich Aspose.Words für .NET kaufen?  
 Sie können Aspose.Words für .NET kaufen von der [Kaufseite](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

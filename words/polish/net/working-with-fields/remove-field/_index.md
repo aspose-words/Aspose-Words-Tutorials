@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń pole
 
 ## Wstęp
@@ -96,14 +90,3 @@ Po usunięciu i zapisaniu dokumentu nie można cofnąć tej czynności. Zawsze r
 
 ### Czy ta metoda działa ze wszystkimi formatami dokumentów Word?
 Tak, działa z formatami DOCX, DOC i innymi formatami Word obsługiwanymi przez Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

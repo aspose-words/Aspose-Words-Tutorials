@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In Word-Dokument zu Absatz verschieben
 
 ## Einführung
@@ -100,15 +94,3 @@ Ja, Aspose.Words für .NET benötigt eine Lizenz für die volle Funktionalität.
 
 ### Wo finde ich ausführlichere Dokumentation?
 Eine ausführliche Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

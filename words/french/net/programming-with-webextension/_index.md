@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec Webextension
 
 Les tutoriels Aspose.Words pour .NET sur le traitement de texte avec les extensions Web vous présentent les fonctionnalités avancées du traitement de texte avec les extensions Web dans vos documents Word. Ils expliquent comment utiliser les API Aspose.Words pour créer, modifier et supprimer des extensions Web, ainsi que pour interagir avec le code JavaScript intégré aux documents Word.
@@ -25,14 +19,3 @@ En suivant ces tutoriels, vous pourrez exploiter pleinement les fonctionnalités
 | Titre | Description |
 | --- | --- |
 | [Utilisation des volets de tâches d'extension Web](./using-web-extension-task-panes/) | Apprenez à ajouter et à configurer des volets de tâches d'extension Web dans des documents Word à l'aide d'Aspose.Words pour .NET dans ce didacticiel détaillé, étape par étape. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

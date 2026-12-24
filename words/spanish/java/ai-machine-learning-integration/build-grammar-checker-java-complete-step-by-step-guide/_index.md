@@ -32,10 +32,6 @@ title: Crear un Corrector Gramatical en Java – Guía Completa Paso a Paso
 url: /es/java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Construir Corrector Gramatical Java – Guía Completa Paso a Paso
 
 ¿Alguna vez te has preguntado cómo **construir un corrector gramatical java** que se ejecute localmente sin enviar tu texto a una API de terceros? No eres el único. En muchas empresas los datos no pueden salir de las instalaciones, por lo que un modelo de lenguaje auto‑alojado es la única ruta viable. Este tutorial te muestra exactamente cómo cargar un documento Word, conectar un proveedor de LLM personalizado y ejecutar una revisión gramatical impulsada por IA, todo en Java puro.
@@ -328,8 +324,3 @@ Deberías ver en la consola una salida similar al ejemplo mostrado anteriormente
 - [Cómo establecer la dirección y cargar archivos de texto con Aspose.Words para Java](/words/english/java/document-loading-and-saving/loading-text-files/)
 - [Cómo cargar documentos RTF con codificación UTF-8 en Java usando Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words Java&#58; Guía Completa para el Procesamiento de Documentos Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

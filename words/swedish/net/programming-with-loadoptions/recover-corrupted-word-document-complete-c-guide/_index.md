@@ -24,10 +24,6 @@ title: Återställ korrupt Word-dokument – Komplett C#-guide
 url: /sv/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Återställ korrupt Word-dokument – Komplett C#-guide
 
 Har du någonsin försökt **återställa ett korrupt Word-dokument** och hamnat med ett fel som ser ut som en tegelvägg? Du är inte ensam. I många projekt dyker en skadad .docx upp precis när du behöver den som mest, och det vanliga meddelandet “filen är oläsbar” känns som en återvändsgränd. De goda nyheterna? Aspose.Words ger dig ett inbyggt sätt att **öppna korrupta docx**‑filer utan att kasta ett raseri.
@@ -242,8 +238,3 @@ Vi har precis gått igenom allt du behöver för att **återställa korrupta Wor
 Har du fler frågor om hur du hanterar specifika korruptionsmönster? Lämna en kommentar nedan, och lycka till med kodandet!
 
 ![Recover corrupted Word document process](/images/recover-corrupted-word-document.png "Diagram showing the recover corrupted word document flow from loading to saving a repaired file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Πώς να αποθηκεύσετε το Word ως markdown και να 
 url: /el/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το Word ως markdown και να διατηρήσετε τις εξισώσεις με το Aspose.Words για Python
 
 Αν χρειάζεστε να **αποθηκεύσετε το Word ως markdown** διατηρώντας όλη τη μαθηματική σύνταξη αμετάβλητη, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Είτε δημοσιεύετε τεχνικά blogs, δημιουργείτε τεκμηρίωση static‑site, είτε μεταφέρετε παλαιές αναφορές, θα μάθετε να **μετατρέπετε docx σε markdown** και να **εξάγετε εξισώσεις Word σε LaTeX** σε λίγα λεπτά.
@@ -193,8 +189,3 @@ for filename in os.listdir(input_dir):
 
 - [Πώς να αποθηκεύσετε Markdown από Word – Πλήρης οδηγός Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Εξαγωγή εγγράφων Word σε Markdown χρησιμοποιώντας το Aspose.Words API για .NET με MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

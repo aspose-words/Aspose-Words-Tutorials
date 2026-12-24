@@ -61,10 +61,6 @@ title: 숨겨진 타원 도형이 있는 빈 Word 문서 만들기
 url: /ko/java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 숨겨진 타원 모양이 있는 빈 Word 문서 만들기
 
 레이아웃에 표시되지 않기를 원하는 모양이 포함된 **빈 Word 문서**를 만들어야 하는 경우, 이 가이드에서는 정확한 방법을 보여줍니다. Aspose.Words for .NET을 사용하면 프로그래밍 방식으로 타원을 삽입한 다음 모양을 숨겨 문서는 시각적으로 비어 있지만 모양 데이터는 유지됩니다.
@@ -234,8 +230,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

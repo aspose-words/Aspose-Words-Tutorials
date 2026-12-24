@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # すべてのセクションでWordのページ設定を変更する
 
 ## 導入
@@ -120,14 +114,3 @@ Aspose.Wordsでは、印刷の向き、余白、用紙サイズなど、さま�
 ### 5. Aspose.Words for .NET で他のドキュメント形式を操作できますか?
 
 はい、Aspose.Words は DOCX、DOC、RTF、HTML、PDF など、複数のドキュメント形式をサポートしています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Cara Menambahkan Kontrol Konten dan Membuat Dokumen Word dengan Aspose �
 url: /id/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Content Control – Membuat Dokumen Word dengan Aspose
 
 Pernah bertanya‑tanya **how to add content control** ke file Word tanpa membuka UI? Mungkin Anda perlu menghasilkan kontrak, faktur, atau templat secara dinamis dan lebih suka membiarkan kode melakukan pekerjaan berat. Kabar baiknya, Aspose.Words membuat ini sangat mudah. Dalam panduan ini kami akan menjelaskan langkah‑langkah tepat untuk **create word document aspose**‑style, menambahkan content control teks biasa, dan menyimpan hasilnya—semua dalam C#.
@@ -297,8 +293,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Add a New Section to Word Document | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

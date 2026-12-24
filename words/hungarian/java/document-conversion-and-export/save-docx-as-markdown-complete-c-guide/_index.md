@@ -24,10 +24,6 @@ title: Docx mentése markdownként – Teljes C# útmutató
 url: /hu/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése markdownként – Teljes C# útmutató
 
 Valaha is szükséged volt **docx mentése markdownként**, de nem tudtad, melyik könyvtár képes ezt megoldani anélkül, hogy elveszítené a bonyolult egyenleteket? Nem vagy egyedül. Sok fejlesztő ütközik ebbe a problémába, amikor a dokumentációt a Wordből egy statikus weboldalkészítőbe (static‑site generator) szeretné átkonvertálni, csak hogy a matematikai képletek eltűnnek vagy értelmetlen karakterek lesznek.
@@ -236,8 +232,3 @@ Sikeres konvertálást, és nyugodtan hagyj megjegyzést, ha elakadsz! 🚀
 ---
 
 ![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用字段
 
- 
 ## Aspose.Words for Java 中欄位使用簡介
 
 在本逐步指南中，我們將探討如何在 Aspose.Words for Java 中使用欄位。欄位是強大的佔位符，可以動態地將資料插入您的文件中。我們將介紹各種場景，包括基本欄位合併、條件欄位、處理影像和交替行格式。我們將為每個場景提供 Java 程式碼片段和解釋。
@@ -128,14 +121,3 @@ Aspose.Words for Java 中的條件欄位可讓您透過根據特定條件有條�
 ### Aspose.Words for Java 是否與不同的 Java IDE 相容？
 
 是的，Aspose.Words for Java 與各種 Java 整合開發環境 (IDE) 相容，例如 Eclipse、IntelliJ IDEA 和 NetBeans。您可以將其整合到您喜歡的 IDE 中，以簡化您的文件處理任務。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

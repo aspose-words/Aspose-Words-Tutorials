@@ -36,10 +36,6 @@ title: How to add SDT in C# – complete guide for Word placeholders
 url: /java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add SDT in C# – complete guide for Word placeholders
 
 If you need to **how to add sdt** in a Word file, this tutorial shows you the exact steps using Aspose.Words for .NET. By the end of the guide you’ll be able to **create word placeholder** tags that let end users type directly into a document, and you’ll understand how to **insert plain text control** reliably.
@@ -220,17 +216,10 @@ Next, explore related topics such as **insert rich text control**, **populate SD
 
 Happy coding, and feel free to experiment with different SDT types to suit your document automation needs!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

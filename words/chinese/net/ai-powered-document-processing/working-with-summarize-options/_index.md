@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用汇总选项
 
 ## 介绍
@@ -124,14 +118,3 @@ Aspose.Words 主要处理 Word 文档。如果您需要汇总 PDF 文件，不�
 
 ### 如果我遇到问题该怎么办？
 如果您遇到任何问题或有疑问，请访问 [支持论坛](https://forum.aspose.com/c/words/8/) 寻求指导。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

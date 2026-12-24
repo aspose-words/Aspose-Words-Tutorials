@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε ένα κενό έγγραφο Wor
 url: /el/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα κενό έγγραφο Word με έλεγχο κειμένου
 
 Αν χρειάζεστε να **δημιουργήσετε ένα κενό έγγραφο Word** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε πώς να προσθέσετε έναν έλεγχο απλού κειμένου, να ορίσετε κείμενο placeholder και τελικά να **αποθηκεύσετε το αρχείο docx** στο δίσκο.
@@ -203,8 +199,3 @@ class Program
 - [Δημιουργία εγγράφου Word με Aspose.Words για .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Δημιουργία εγγράφου Word με Πίνακα χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Δημιουργία εγγράφου Word με Κεφαλίδα και Υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

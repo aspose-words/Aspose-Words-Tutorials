@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نطاق علامات المستند المنظم - بدء تعيين XML
 
 ## مقدمة
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithSdt.StructuredDocumentTagRangeStartXmlMapping.doc
 
 ### كيف يمكنني إزالة جزء XML من مستند؟
 يمكنك إزالة جزء XML عن طريق استدعاء `Remove` الطريقة على `CustomXmlParts` جمع، تمرير `xmlPartId` من جزء XML الذي تريد إزالته.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

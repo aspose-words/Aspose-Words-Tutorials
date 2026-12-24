@@ -22,10 +22,6 @@ title: Registro de advertencias de sustitución de fuentes – Guía completa de
 url: /es/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registro de advertencias de sustitución de fuentes – Guía completa de Aspose.Words
 
 Registrar advertencias de sustitución de fuentes es esencial cuando necesitas garantizar que un documento Word se vea exactamente igual después de ser cargado por Aspose.Words. Si alguna vez te has preguntado cómo **detectar fuentes faltantes** o quieres saber **cómo capturar fuentes faltantes**, estás en el lugar correcto.  
@@ -191,8 +187,3 @@ Toma el código, ajusta el registrador para que se adapte a tu stack, y nunca vo
 - Explorar la API `FontSettings` de Aspose.Words para proporcionar fuentes alternativas personalizadas.
 
 ¿Tienes preguntas o un escenario complicado? Deja un comentario y solucionemos el problema juntos. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

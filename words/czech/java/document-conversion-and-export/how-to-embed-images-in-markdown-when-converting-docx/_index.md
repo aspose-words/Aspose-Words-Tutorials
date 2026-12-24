@@ -54,10 +54,6 @@ title: Jak vložit obrázky do markdown při konverzi docx
 url: /cs/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit obrázky do markdownu při převodu docx
 
 Ever wondered **how to embed images** in a Markdown file that originates from a Word document? You're not alone. Most developers hit a snag when the conversion drops pictures or stores them in a way that breaks the final layout.  
@@ -284,11 +280,3 @@ A: Ano. Aspose.Words for Java je platformově nezávislý a běží kdekoliv je 
 - [Uložit obrázky Wordu – převod Docx do Markdownu pomocí Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Nahrát obrázky na CDN při převodu Docx do Markdownu – kompletní](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Převod Docx do Markdownu – kompletní průvodce pro Java](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

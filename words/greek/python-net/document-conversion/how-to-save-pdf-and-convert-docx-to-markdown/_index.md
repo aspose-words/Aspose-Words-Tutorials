@@ -35,10 +35,6 @@ title: Πώς να αποθηκεύσετε PDF και να μετατρέψετ
 url: /el/python/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε PDF και να μετατρέψετε DOCX σε Markdown
 
 Αν χρειάζεστε **πώς να αποθηκεύσετε PDF** από ένα έγγραφο Word ενώ ταυτόχρονα μετατρέπετε το ίδιο αρχείο σε Markdown, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, ολοκληρωμένη λύση. Θα μάθετε πώς να ανακτήσετε ένα κατεστραμμένο DOCX, να εξάγετε ενσωματωμένα Office Math ως LaTeX, και να επισημάνετε τα αιωρούμενα σχήματα ως ενσωματωμένα στοιχεία—όλα με λίγες γραμμές κώδικα Python.
@@ -186,8 +182,3 @@ print(f"PDF size: {os.path.getsize(pdf_path)} bytes")
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Πώς να μετατρέψετε Word σε PDF χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

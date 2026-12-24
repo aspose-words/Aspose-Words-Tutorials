@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelző táblázat oszlopai Word dokumentumban
 
 ## Bevezetés
@@ -133,15 +127,3 @@ Az Aspose közösségétől és szakértőitől támogatást kaphatsz a követke
 
 ### Elérhető az Aspose.Words for .NET próbaverziója?
 Igen, ingyenes próbaverziót kaphatsz a következőtől: [itt](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

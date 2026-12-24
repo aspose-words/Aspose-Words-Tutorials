@@ -68,10 +68,6 @@ title: Word से मार्कडाउन बनाएँ – पूर्�
 url: /hi/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शब्द से मार्कडाउन बनाएं – पूर्ण C# गाइड
 
 क्या आपको **शब्द से मार्कडाउन बनाना** पड़ा है लेकिन शुरू करने का तरीका नहीं पता था? इस ट्यूटोरियल में हम आपको DOCX फ़ाइल को मार्कडाउन में बदलने के सटीक चरणों से परिचित कराएंगे, जिसमें समीकरण और सभी छोटे फ़ॉर्मेटिंग क्विर्क्स को संरक्षित किया जाएगा जो अक्सर खो जाते हैं।  
@@ -285,11 +281,3 @@ Aspose.Words तालिका पेजिनेशन को स्वचा�
 - [Aspose Words के साथ Docx को Markdown में बदलें पूर्ण गाइड](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Docx को Markdown में बदलें और गणितीय समीकरणों को LaTeX में निर्यात करें](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word से Markdown निर्यात करने की चरण‑दर‑चरण Java गाइड](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

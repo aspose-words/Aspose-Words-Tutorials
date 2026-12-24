@@ -7,12 +7,6 @@
 "weight": 1540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση του Word Chart API
 
 Τα εκπαιδευτικά σεμινάρια προγραμματισμού γραφικών Aspose.Words για .NET προσφέρουν έναν ολοκληρωμένο πόρο για να μάθετε πώς να δημιουργείτε και να χειρίζεστε γραφικά σε έγγραφα Word. Τα εκπαιδευτικά σεμινάρια σας καθοδηγούν στα βήματα για να προσθέσετε γραφήματα, να προσαρμόσετε την εμφάνισή τους, να επεξεργαστείτε δεδομένα και πολλά άλλα. Είτε είστε αρχάριος είτε έμπειρος προγραμματιστής, αυτά τα εκπαιδευτικά σεμινάρια θα σας βοηθήσουν να κατακτήσετε τις λειτουργίες γραφικών στο Aspose.Words.
@@ -22,33 +16,6 @@
 Με αυτά τα σεμινάρια, θα μπορείτε να βελτιώσετε τα έγγραφά σας στο Word προσθέτοντας οπτικά ελκυστικά και ενημερωτικά γραφικά. Θα μάθετε πώς να αξιοποιείτε τις προηγμένες λειτουργίες γραφικών στο Aspose.Words για .NET και να τις ενσωματώνετε αποτελεσματικά στις εφαρμογές σας. Εξερευνήστε αυτά τα σεμινάρια για να διευρύνετε τις δεξιότητές σας στα γραφικά στο Aspose.Words.
 
  ## Εκπαιδευτικά σεμινάρια
-
-{{< tutorial-card link="./uniform-data-labels/" title="Ορισμός ομοιόμορφων ετικετών δεδομένων σε γράφημα στήλης με χρήση του Aspose.Words for .NET" imgSrc="./uniform-data-labels/images/thumb.png" >}}
-
-{{< tutorial-card link="./resize-chart/" title="Αλλαγή μεγέθους Chart αναλογικά κατά την αλλαγή μεγέθους σελίδας στο Word χρησιμοποιώντας Aspose.Words for .NET" imgSrc="./resize-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-custom-chart/" title="Εισαγωγή προσαρμοσμένου γραφήματος στήλης σε έγγραφο Word χρησιμοποιώντας το Aspose.Words for .NET" imgSrc="./insert-custom-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./hide-plot-border/" title="Απόκρυψη περιγράμματος περιοχής σχεδίασης σε γράφημα στήλης με Aspose.Words for .NET" imgSrc="./hide-plot-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./remove-chart-series/" title="Αφαίρεση σειράς γραφήματος (Chart Series) από έγγραφο Word χρησιμοποιώντας το Aspose.Words για .NET" imgSrc="./remove-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-sample-column-chart/" title="Εισαγωγή δείγματος ραβδογράμματος σε έγγραφο Word χρησιμοποιώντας το Aspose.Words for .NET" imgSrc="./insert-sample-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-named-series/" title="Προσθήκη ονομαστικής σειράς δεδομένων σε διάγραμμα ιστογράμματος στο Word χρησιμοποιώντας το Aspose.Words for .NET" imgSrc="./add-named-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./validate-chart-data/" title="Επικύρωση σειρών γραφήματος και σημείων δεδομένων σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για .NET" imgSrc="./validate-chart-data/images/thumb.png" >}}
-
-{{< tutorial-card link="./customize-x-axis-gridlines/" title="Προσαρμόστε τις γραμμές πλέγματος του άξονα X σε γράφημα στήλης χρησιμοποιώντας το Aspose.Words for .NET" imgSrc="./customize-x-axis-gridlines/images/thumb.png" >}}
-
-{{< tutorial-card link="./format-secondary-axis/" title="Μορφοποίηση Δευτερεύοντος Άξονα X και Ορισμός Μονάδων Εμφάνισης σε Χιλιάδες σε Γραφήματα Γραμμής Word χρησιμοποιώντας το Aspose.Words for .NET" imgSrc="./format-secondary-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./update-chart-title/" title="Ενημέρωση του τίτλου του διαγράμματος και εναλλαγή της ορατότητας του υπομνήματος στο Word χρησιμοποιώντας το Aspose.Words for .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
-
-
-
-
-
 
 | Τίτλος | Περιγραφή |
 | --- | --- |
@@ -81,13 +48,3 @@
 | [Πώς να δημιουργήσετε έγγραφο Word C# με γράφημα στήλης και μορφοποιημένες ετικέτες](./how-to-create-word-document-c-with-a-column-chart-and-format/) | Μάθετε πώς να δημιουργήσετε έγγραφο Word με γράφημα στήλης και μορφοποιμένες ετικέτες χρησιμοποιώντας Aspose.Words για .NET. |
 | [Πώς να δημιουργήσετε έγγραφο Word με προσαρμοσμένο γράφημα πίτας σε C#](./how-to-create-word-document-with-a-customized-pie-chart-in-c/) | Μάθετε πώς να δημιουργήσετε ένα έγγραφο Word με προσαρμοσμένο γράφημα πίτας χρησιμοποιώντας C# και Aspose.Words. |
 | [Πώς να δημιουργήσετε γράφημα ραντάρ και να προσθέσετε το γράφημα στο Word με C#](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Μάθετε πώς να δημιουργήσετε γράφημα ραντάρ και να το ενσωματώσετε σε έγγραφο Word χρησιμοποιώντας C# και Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

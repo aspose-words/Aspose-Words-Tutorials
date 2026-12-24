@@ -23,10 +23,6 @@ title: Guardar Word como PDF con Aspose.Words – Guía completa
 url: /es/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Word como PDF con Aspose.Words – Guía Completa
 
 ¿Alguna vez necesitaste **guardar Word como PDF** al instante y te preguntaste si perderías alguna fuente en el proceso? No estás solo—los desarrolladores se enfrentan constantemente a dolores de cabeza por fuentes faltantes al convertir documentos. En esta guía recorreremos una solución práctica que no solo **convierte docx a pdf**, sino que también **detecta fuentes faltantes** usando las advertencias de sustitución de fuentes de Aspose.Words.
@@ -252,8 +248,3 @@ Si no aparecen advertencias, tu operación de **guardar word como pdf** utilizó
 Ahora tienes un patrón sólido y listo para producción para **guardar Word como PDF** mientras **detectas fuentes faltantes** y manejas escenarios de **sustitución de fuentes de Aspose.Words**. Al adjuntar un callback de advertencia, personalizar carpetas de fuentes y, opcionalmente, ajustar `PdfSaveOptions`, puedes **convertir docx a pdf** de forma fiable y mantener a tus usuarios informados sobre cualquier problema de fuentes que pueda afectar la fidelidad del diseño.
 
 ¿Listo para el siguiente paso? Intenta generar PDFs a partir de varios documentos en paralelo, o explora añadir marcas de agua y firmas digitales—ambas son extensiones sencillas del código que acabas de dominar. ¡Feliz codificación, y que tus PDFs siempre se vean exactamente como esperas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

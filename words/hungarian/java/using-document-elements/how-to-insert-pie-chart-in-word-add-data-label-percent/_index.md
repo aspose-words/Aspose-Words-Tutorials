@@ -36,10 +36,6 @@ title: Hogyan szúrjunk be kördiagramot a Wordben – adatcímke százalék hoz
 url: /hu/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan szúrjunk be kördiagramot Word-be – adatcímke százalék hozzáadása
 
 Gondoltad már valaha, **hogyan szúrjunk be kördiagramot** egy Word dokumentumba anélkül, hogy a felhasználói felülettel küzdenél? Nem vagy egyedül. Sok jelentéskészítési helyzetben szükség van a *kördiagram Word-be való hozzáadására*, és ami még fontosabb, **a százalék megjelenítésére a kördiagramon**, hogy az olvasók azonnal megértsék az adatmegoszlást.
@@ -186,8 +182,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Oszlopdiagram beszúrása Word-be az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-column-chart/)
 - [Területdiagram beszúrása Word dokumentumba | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Buborékdiagram beszúrása Word-be az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

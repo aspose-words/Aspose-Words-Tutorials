@@ -38,10 +38,6 @@ title: Cara menerapkan efek bayangan pada bentuk Word dengan Aspose.Words
 url: /id/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menerapkan efek bayangan pada bentuk Word dengan Aspose.Words
 
 Jika Anda perlu **menerapkan efek bayangan** pada sebuah bentuk dalam dokumen Word, tutorial ini menunjukkan secara tepat caranya. Dengan menggunakan Aspose.Words untuk Python Anda dapat **menambahkan bayangan ke bentuk**, mengontrol **mengatur warna bayangan**, dan **menyimpan dokumen yang telah diedit** tanpa harus membuka Word secara manual.
@@ -189,8 +185,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Tambahkan bayangan ke bentuk di Word – Panduan Lengkap Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Buat bentuk persegi panjang di Word dengan Aspose.Words – Panduan Langkah‑ demi‑ Langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

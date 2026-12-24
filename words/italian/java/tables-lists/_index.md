@@ -5,12 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial su tabelle ed elenchi per Aspose.Words Java
 
 Esplora guide complete e dettagliate per le operazioni su tabelle ed elenchi utilizzando Aspose.Words per Java. Questi tutorial includono esempi di codice completi e spiegazioni dettagliate.
@@ -52,13 +46,3 @@ Scopri come risolvere i conflitti di numerazione degli elenchi durante l'unione 
 - [Forum di Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-dokumentumok egyesítése
 
 ## Bevezetés
@@ -120,14 +114,3 @@ Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose támogató
 ### Egyesíthetek más fájlformátumokat az Aspose.Words for .NET programmal?
 
 Igen, az Aspose.Words támogatja a különféle fájlformátumok, többek között a DOCX, PDF és HTML egyesítését.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

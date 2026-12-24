@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डॉक्यूमेंटबिल्डर के साथ दस्तावेज़ों को मर्ज करना
-
 
 ## डॉक्यूमेंटबिल्डर के साथ दस्तावेज़ों को मर्ज करने का परिचय
 
@@ -102,14 +95,3 @@ doc.save("merged_document.docx");
 ### मैं अधिक दस्तावेज और संसाधन कहां पा सकता हूं?
 
 आप Aspose.Words for Java के लिए व्यापक दस्तावेज और संसाधन Aspose वेबसाइट पर पा सकते हैं: [जावा दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

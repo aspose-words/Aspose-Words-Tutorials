@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用表格進行文字處理
 
 Aspose.Words for .NET 教學中有關使用表格進行文字處理的教學課程將引導您了解在 Word 文件中操作表格的各種功能和技術。您將學習如何建立、修改和格式化表格，以及如何動態新增儲存格、行和列。這些教學課程將為您提供詳細的逐步說明、清晰的程式碼範例和解釋，以幫助您掌握 Aspose.Words for .NET 中的表格操作。
@@ -48,14 +42,3 @@ Aspose.Words for .NET 教學中有關使用表格進行文字處理的教學課�
 | [取得浮動表格位置](./get-floating-table-position/) |了解如何使用 Aspose.Words for .NET 在 Word 文件中取得浮動表格位置。這個詳細的逐步指南將引導您了解您需要知道的一切。 |
 | [浮動表格位置](./floating-table-position/) |透過我們詳細的逐步指南，了解如何使用 Aspose.Words for .NET 控制 Word 文件中表格的浮動位置。 |
 | [設定相對水平或垂直位置](./set-relative-horizontal-or-vertical-position/) |透過本逐步指南了解如何使用 Aspose.Words for .NET 設定 Word 文件中表格的相對水平和垂直位置。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

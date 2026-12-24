@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-document splitsen op paginabereik
 
 ## Invoering
@@ -98,15 +92,3 @@ Ja, maar u moet dan meerdere extractiebewerkingen voor elke pagina of elk bereik
 ### Ondersteunt Aspose.Words voor .NET andere formaten naast DOCX?
 
 Absoluut! Aspose.Words voor .NET ondersteunt een breed scala aan formaten, waaronder DOC, PDF, HTML en meer.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

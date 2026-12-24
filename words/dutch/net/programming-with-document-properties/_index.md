@@ -7,12 +7,6 @@
 "weight": 1520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met documenteigenschappen
 
 De Aspose.Words voor .NET-tutorials over tekstverwerking met documenteigenschappen bieden een diepgaand inzicht in het beheren van documenteigenschappen in uw projecten. In deze tutorials leert u hoe u eigenschappen zoals titel, auteur, trefwoorden, enz. kunt openen, wijzigen en verwijderen om uw Word-documenten te personaliseren. U leert ook hoe u aangepaste eigenschappen kunt toevoegen om aan uw specifieke behoeften te voldoen.
@@ -33,13 +27,3 @@ Of u nu een beginner of een ervaren ontwikkelaar bent, de Aspose.Words voor .NET
 | [Converteren tussen meeteenheden](./convert-between-measurement-units/) | Leer hoe u maateenheden converteert in Aspose.Words voor .NET. Volg onze stapsgewijze handleiding om documentmarges, kopteksten en voetteksten in inches en punten in te stellen. |
 | [Gebruik controlekarakters](./use-control-characters/) | Ontdek hoe u Word-documenttaken kunt automatiseren met Aspose.Words voor .NET. Deze handleiding behandelt de installatie, tekstvervanging en meer, waardoor uw workflow efficiënter wordt. |
 | [Hoe pagina's tellen in een Word-document – Herstellen & Tellen](./how-to-count-pages-in-a-word-document-recover-count/) | Leer hoe u het aantal pagina's in een Word-document kunt bepalen en herstellen met Aspose.Words voor .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

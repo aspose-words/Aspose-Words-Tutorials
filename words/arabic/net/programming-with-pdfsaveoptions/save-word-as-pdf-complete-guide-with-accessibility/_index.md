@@ -44,10 +44,6 @@ title: حفظ Word كـ PDF – دليل شامل مع إمكانية الوصو
 url: /ar/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Word كـ PDF – دليل كامل مع إمكانية الوصول  
 
 هل احتجت يوماً إلى **حفظ Word كـ PDF** مع التأكد من أن الملف الناتج قابل للاستخدام بواسطة قارئات الشاشة؟ لست وحدك. في العديد من المشاريع في القطاعين الخاص والعام علينا **تحويل docx إلى PDF** وضمان أن المخرجات تلتزم بمتطلبات PDF/UA (PDF من أجل إمكانية الوصول الشاملة).  
@@ -178,8 +174,3 @@ Console.WriteLine($"Success! PDF saved to {outputPath}");
 ## دروس ذات صلة
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

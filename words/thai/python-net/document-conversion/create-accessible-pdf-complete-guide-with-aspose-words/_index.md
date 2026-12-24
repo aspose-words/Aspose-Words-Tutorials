@@ -28,10 +28,6 @@ title: สร้าง PDF ที่เข้าถึงได้ – คู่
 url: /th/python/document-conversion/create-accessible-pdf-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้ – คู่มือฉบับเต็มกับ Aspose.Words
 
 เคยต้องการ **create accessible pdf** แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อ PDF ของพวกเขาต้องผ่านการตรวจสอบการเข้าถึง. โชคดีที่ด้วย Aspose.Words for Python คุณสามารถ **make pdf accessible** ได้ในไม่กี่บรรทัด และคุณยังจะได้เรียนรู้ **how to set pdf/ua** compliance อย่างถูกต้อง.
@@ -182,8 +178,3 @@ doc.save("YOUR_DIRECTORY/accessible.pdf", pdf_opts)
 - [เพิ่มประสิทธิภาพ PDF Bookmarks ด้วย Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [สร้าง PDF ที่เข้าถึงได้ – คู่มือขั้นตอนเต็มสำหรับ PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [สร้าง PDF ที่เข้าถึงได้จาก Word – คู่มือฉบับเต็ม](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

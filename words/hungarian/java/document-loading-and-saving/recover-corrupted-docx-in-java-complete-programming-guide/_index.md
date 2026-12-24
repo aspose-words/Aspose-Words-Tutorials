@@ -62,10 +62,6 @@ title: Sérült DOCX helyreállítása Java-ban – Teljes programozási útmuta
 url: /hu/java/document-loading-and-saving/recover-corrupted-docx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sérült DOCX helyreállítása Java-ban – Teljes programozási útmutató
 
 Próbált már megnyitni egy DOCX fájlt, amely hirtelen nem tölt be? Valószínűleg egy *sérült* fájlt néz, és azon tűnődik, van-e remény. **A sérült docx** fájlok helyreállítása Java-ban könnyebb, mint gondolná – az Aspose.Words beépített helyreállító motorral rendelkezik, amely a legtöbb problémát automatikusan kijavítja.
@@ -299,8 +295,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Sérült docx helyreállítása – Teljes útmutató a dokumentumok javításához és feldolgozásához](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [Hogyan konvertáljunk DOCX-et PNG-re Java-ban – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Hogyan egyesítsünk több DOCX fájlt az Aspose.Words for Java segítségével](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

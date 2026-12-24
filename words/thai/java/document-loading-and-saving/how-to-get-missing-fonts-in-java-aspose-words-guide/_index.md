@@ -22,10 +22,6 @@ title: วิธีรับฟอนต์ที่หายไปใน Java �
 url: /th/java/document-loading-and-saving/how-to-get-missing-fonts-in-java-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึงฟอนต์ที่หายไปใน Java – คู่มือ Aspose.Words
 
 เคยเปิดไฟล์ Word ใน Java แล้วเห็นการแทนที่ฟอนต์ที่แปลกประหลาดและสงสัย **วิธีการดึงฟอนต์ที่หายไป**หรือไม่? คุณไม่ใช่คนแรกที่เจอความประหลาดใจนี้ ในแอปพลิเคชันระดับองค์กรหลายแห่ง คำเตือนฟอนต์ที่หายไปอาจทำลายความแม่นยำของการแสดงผลในรายงาน สัญญา หรือสื่อการตลาด
@@ -253,8 +249,3 @@ public class MissingFontDetector {
 ขั้นตอนต่อไป? ลองฝังฟอนต์ที่แทนที่ลงในเอกสารโดยตรง (`doc.getFontInfos().add(...)`) เพื่อให้ไฟล์สุดท้ายเป็นอิสระจริง ๆ หรือผสานรายงานคำเตือนเข้ากับแดชบอร์ดการตรวจสอบ คุณอาจสนใจหัวข้อที่เกี่ยวข้องเช่น **document processing Java**, **Aspose.Words font substitution warning**, และ **Java LoadOptions warning callback** เพื่อเพิ่มพูนความเชี่ยวชาญของคุณ
 
 ขอให้เขียนโค้ดสนุกและเอกสารของคุณแสดงผลด้วยฟอนต์ที่คุณคาดหวังเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

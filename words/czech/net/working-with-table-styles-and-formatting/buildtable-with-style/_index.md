@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte stylizované tabulky ve Wordu pomocí Aspose.Words
 
 Tento příklad ukazuje, jak vytvořit dokument aplikace Word, který obsahuje stylizovanou tabulku, pomocí Aspose.Words pro .NET. Provede vás procesem nastavení nového dokumentu pomocí... `DocumentBuilder` spravovat strukturu dokumentu a formátovat tabulku pomocí záhlaví a datových řádků pro zlepšení čitelnosti. Výsledný dokument ukazuje správné stylistické a formátovací techniky, které lze použít na tabulky, díky čemuž je obsah přehlednější a prezentovatelnější.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 1. Stáhněte si Aspose.Words: Navštivte [Aspose.Words pro .NET](https://www.nuget.org/packages/Aspose.Words/) stránku na NuGetu a stáhněte si nejnovější verzi.
 
@@ -39,16 +27,6 @@ Tento příklad ukazuje, jak vytvořit dokument aplikace Word, který obsahuje s
    using Aspose.Words.Tables;
    ```
 
-
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить контент с помощью DocumentBuilder
-
 
 Добавление контента с помощью DocumentBuilder — это комплексный ресурс, который проведет вас через процесс добавления контента в документы Word с помощью класса DocumentBuilder из библиотеки Aspose.Words для .NET. Пошаговые руководства содержат пошаговые инструкции, подробные примеры кода и пошаговые объяснения по созданию абзацев, вставке текста, форматированию текста, добавлению изображений, таблиц и многого другого. Более того. Этот ресурс необходим разработчикам, которые хотят автоматизировать создание документов Word с помощью Aspose.Words для .NET и легко добавлять пользовательский контент для удовлетворения своих конкретных потребностей.
 
  ## Учебники
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Вставка формы горизонтального правила в документ Word с помощью Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Вставка выровненного HTML в документ Word с помощью Aspose.Words for .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | Название | Описание |
 | --- | --- |
@@ -52,14 +39,3 @@
 | [Переместить в ячейку таблицы в документе Word](./move-to-table-cell/) | Узнайте, как перейти к ячейке таблицы в документе Word с помощью Aspose.Words для .NET с помощью этого всеобъемлющего пошагового руководства. Идеально подходит для разработчиков. |
 | [Переместить в конец закладки в документе Word](./move-to-bookmark-end/) | Узнайте, как перейти к концу закладки в документе Word с помощью Aspose.Words для .NET. Следуйте нашему подробному пошаговому руководству для точной манипуляции документами. |
 | [Переместить в поле слияния в документе Word](./move-to-merge-field/) Узнайте, как перейти к полю слияния в документе Word с помощью Aspose.Words для .NET с помощью нашего комплексного пошагового руководства. Идеально подходит для разработчиков .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

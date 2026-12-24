@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-dokumentum létrehozása
 
 ## Bevezetés
@@ -206,13 +200,3 @@ Igen, a Word dokumentumokon kívül az Aspose.Words for Java képes fájlokat PD
 ### 5. Milyen gyakran frissül az Aspose.Words Java-ban?
 
 Az Aspose rendszeresen frissítéseket és fejlesztéseket ad ki a könyvtáraihoz, biztosítva az optimális teljesítményt és megoldva a felmerülő problémákat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

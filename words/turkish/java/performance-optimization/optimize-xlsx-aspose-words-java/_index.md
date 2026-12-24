@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java Kullanarak Excel Dosyaları Nasıl Optimize Edilir: Çalışma Kitaplarını Verimli Şekilde Sıkıştırın ve Bölme
 
 ## giriiş
@@ -185,13 +178,3 @@ Bu kılavuzu izleyerek Word belgelerini nasıl sıkıştıracağınızı ve böl
 - **Destek Forumu:** [Aspose Topluluk Forumu](https://forum.aspose.com/c/words/10)
 
 Bu kaynaklardan yararlanarak Aspose.Words for Java'yı daha iyi anlayabilir ve kullanabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

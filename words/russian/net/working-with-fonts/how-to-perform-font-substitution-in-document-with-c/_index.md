@@ -36,10 +36,6 @@ title: Как выполнить замену шрифта в документе
 url: /ru/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Замена шрифтов в документе – полный учебник C# 
 
 Если вам нужна **font substitution in document** для корректного отображения устаревших китайских файлов, это руководство покажет, как это сделать. Настроив правильную кодировку текста и заменив устаревший шрифт на современный, вы гарантируете, что итоговый DOCX будет отображаться как задумано.
@@ -233,8 +229,3 @@ namespace FontSubstitutionDemo
 
 - [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

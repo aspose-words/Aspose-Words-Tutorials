@@ -8,12 +8,6 @@ url: /zh/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 删除 Word 文档的页脚
 
 ## Aspose.Words for Java 简介
@@ -140,11 +134,3 @@ doc.save("Your Directory Path" + "RemoveContent.RemoveToc.doc");
 **最后更新：** 2026-01-06  
 **测试环境：** Aspose.Words for Java 24.12  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

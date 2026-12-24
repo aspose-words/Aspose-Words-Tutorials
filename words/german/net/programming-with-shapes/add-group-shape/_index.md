@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppenform hinzufügen
 
 ## Einführung
@@ -143,14 +137,3 @@ Ja, Sie können Text zu Formen hinzufügen, indem Sie `AppendChild` Methode zum 
 
 ### Ist es möglich, Formen dynamisch basierend auf Benutzereingaben zu gruppieren?
 Ja, Sie können Formen basierend auf Benutzereingaben dynamisch erstellen und gruppieren, indem Sie die Eigenschaften und Methoden entsprechend anpassen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

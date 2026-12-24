@@ -22,10 +22,6 @@ title: docx를 txt로 변환 – 워드를 일반 텍스트로 저장하는 완�
 url: /ko/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 변환 – Word를 일반 텍스트로 저장하는 완전 가이드
 
 Word 문서에서 **docx를 txt로 변환**해야 하는데 수식이 그대로 유지되는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 간단한 텍스트 내보내기에서 Office Math가 사라져 과학 문서가 쓸모 없게 되는 문제에 부딪히곤 합니다.  
@@ -249,8 +245,3 @@ Aspose.Words를 활용해 **docx를 txt로 변환**하는 전체 과정을 살�
 ![Diagram showing the conversion flow from DOCX → Aspose.Words → LaTeX‑enhanced TXT file](convert-docx-to-txt-flow.png "convert docx to txt flow diagram")
 
 *스크립트를 사용하다가 문제가 발생하면 댓글로 알려주시고, 여러분만의 확장 방법도 공유해 주세요. 즐거운 코딩 되세요!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

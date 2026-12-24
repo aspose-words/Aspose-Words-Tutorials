@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép beszúrása a Word dokumentum fejlécébe
 
 Az Aspose.Words for .NET leegyszerűsíti a Word dokumentumok feldolgozását azáltal, hogy lehetővé teszi a fejlesztők számára az olyan feladatok automatizálását, mint például a képek beszúrása a fejlécekbe. Ez az oktatóanyag bemutatja, hogyan használható a Document és a DocumentBuilder osztályok használata egy kép pontos igazítással, méretekkel és körbefuttatási beállításokkal történő hozzáadásához egy Word dokumentum elsődleges fejlécéhez. A folyamat egyszerű, így ideális azoknak a fejlesztőknek, akik dinamikusan szeretnék fejleszteni a dokumentumsablonokat. Részletes lépésekkel és mintakóddal könnyedén integrálhatja ezt a funkciót a .NET alkalmazásaiba.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 Az Aspose.Words for .NET használatának megkezdéséhez kövesse az alábbi egyszerű lépéseket:  
@@ -51,12 +39,3 @@ Az Aspose.Words for .NET használatának megkezdéséhez kövesse az alábbi egy
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

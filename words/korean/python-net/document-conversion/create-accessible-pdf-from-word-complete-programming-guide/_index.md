@@ -29,10 +29,6 @@ title: Word에서 접근 가능한 PDF 만들기 – 완전 프로그래밍 가�
 url: /ko/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 접근 가능한 PDF 만들기 – 완전 프로그래밍 가이드
 
 끝없는 설정을 찾아다니지 않고도 Word 문서에서 바로 **접근 가능한 PDF** 파일을 만드는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—법률, 교육, 기업 콘텐츠와 같이 PDF/UA‑1 표준을 충족해야 하는 경우 접근성은 필수입니다. 이 가이드에서는 `.docx` 파일을 완전하게 준수하는 PDF로 변환하는 과정을 단계별로 살펴보겠습니다.
@@ -167,8 +163,3 @@ if __name__ == "__main__":
 
 - [Word에서 접근 가능한 PDF 만들기 – 완전 가이드](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Word 파일을 PDF로 변환](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Håll ihop bordet
 
 ## Introduktion
@@ -101,14 +95,3 @@ Du kan börja med en gratis provperiod från [här](https://releases.aspose.com/
 
 ### Kan jag använda annan formatering på tabellen samtidigt som jag håller ihop den?  
 Absolut! Du kan formatera din tabell efter behov samtidigt som du ser till att den hålls samlad på en sida.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,23 +74,11 @@ og_description: Berikan setiap label diagram ukuran font dan warna yang sama sec
 og_image_alt: Panduan yang menampilkan dokumen Word dengan diagram kolom di mana semua label data berbagi ukuran font dan warna yang sama, dibuat menggunakan Aspose.Words untuk .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Label Data Seragam dalam Diagram Kolom Menggunakan Aspose.Words untuk .NET
 Tutorial ini menunjukkan cara menghasilkan dokumen Word, menyisipkan diagram kolom, dan menambahkan seri data khusus dengan Aspose.Words untuk .NET. Selanjutnya, tutorial ini mendemonstrasikan cara mendefinisikan ukuran font dan warna label data default sehingga setiap seri dalam diagram menampilkan label yang identik. Dengan menerapkan satu gaya, Anda memastikan tampilan visual yang konsisten di seluruh diagram.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -130,12 +118,3 @@ A: Label data akan disembunyikan, sehingga pengaturan font yang Anda terapkan me
 
 **Q: Apakah saya perlu melakukan loop melalui seri lagi jika saya menambahkan seri lain nanti dalam kode?**  
 A: Ya—setiap `ChartSeries` memiliki objek `DataLabels` masing-masing, sehingga setiap seri yang ditambahkan setelah loop awal juga harus memiliki `HasDataLabels`, `ShowValue`, dan properti font yang diatur, baik dengan melakukan loop lagi atau dengan mengekstrak gaya ke dalam metode bantu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

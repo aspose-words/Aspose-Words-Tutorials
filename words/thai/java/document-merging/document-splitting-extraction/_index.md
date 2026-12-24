@@ -7,12 +7,7 @@ weight: 14
 url: /th/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกและแยกเอกสาร
-
 
 ## การแนะนำ
 
@@ -117,9 +112,3 @@ Aspose.Words สำหรับ Java รองรับรูปแบบเอ�
 ### ฉันสามารถเข้าถึงเอกสารสำหรับ Aspose.Words สำหรับ Java ได้จากที่ใด
 
  คุณสามารถค้นหาเอกสารสำหรับ Aspose.Words สำหรับ Java ได้[ที่นี่](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

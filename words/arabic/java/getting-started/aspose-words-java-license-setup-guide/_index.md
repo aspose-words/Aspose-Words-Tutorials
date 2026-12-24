@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إعداد ترخيص Java لـ Aspose.Words: طرق الملفات والتدفق
 
 ## مقدمة
@@ -167,13 +160,3 @@ try (FileInputStream myStream = new FileInputStream("YOUR_DOCUMENT_DIRECTORY/Asp
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/words/10)
 
 ابدأ رحلتك مع Aspose.Words Java اليوم واكتشف إمكانيات معالجة المستندات القوية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

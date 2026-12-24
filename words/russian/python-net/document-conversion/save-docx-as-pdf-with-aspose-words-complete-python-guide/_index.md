@@ -23,10 +23,6 @@ title: Сохранить docx в pdf с помощью Aspose.Words – Пол
 url: /ru/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как pdf с Aspose.Words – Полное руководство на Python
 
 Когда‑то вам нужно **сохранить docx как pdf**, но вы не знали, какая библиотека сохранит макет без искажений? Вы не одиноки — многие разработчики сталкиваются с проблемами, когда их документы Word содержат плавающие изображения или текстовые блоки. Хорошая новость в том, что Aspose.Words for Python делает весь процесс простым, даже когда нужно **convert word to pdf** и сохранить каждую форму.
@@ -179,8 +175,3 @@ Aspose.Words по умолчанию игнорирует VBA‑макросы, 
 Готовы к следующему вызову? Попробуйте конвертировать DOCX в PDF с пользовательскими полями страницы, внедрять гиперссылки или даже генерировать PDF «на лету» в веб‑службе. Возможности безграничны — экспериментируйте, ломайте, а затем исправляйте, используя полученные знания.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

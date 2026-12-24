@@ -46,10 +46,6 @@ title: Buat PDF yang Aksesibel dari DOCX – Panduan Pemrograman Lengkap
 url: /id/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Diakses dari DOCX – Panduan Pemrograman Lengkap
 
 Pernah perlu **membuat PDF yang dapat diakses** dari file Word tetapi tidak yakin pengaturan mana yang harus diubah? Anda bukan satu‑satunya—banyak pengembang menemui kendala ketika aksesibilitas menjadi keharusan. Kabar baik? Dengan beberapa baris kode Anda dapat mengonversi DOCX menjadi dokumen PDF/UA‑2 yang sepenuhnya patuh, dan Anda juga akan belajar cara **menyimpan Word sebagai PDF** dan **membuat PDF dapat diakses** tanpa repot pihak ketiga.
@@ -269,14 +265,8 @@ Cobalah di proyek Anda sendiri, sesuaikan opsi sesuai kebutuhan, dan biarkan pen
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

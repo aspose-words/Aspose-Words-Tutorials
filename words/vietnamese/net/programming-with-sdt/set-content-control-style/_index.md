@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Kiểu Kiểm soát Nội dung
 
 ## Giới thiệu
@@ -112,14 +106,3 @@ Chắc chắn rồi! Phương pháp này có hiệu quả với nhiều thành p
 
 ### Aspose.Words có hỗ trợ các nền tảng khác ngoài .NET không?  
 Có, Aspose.Words có sẵn cho Java, C++ và các nền tảng khác. Kiểm tra [tài liệu](https://reference.aspose.com/words/net/) để biết thêm chi tiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

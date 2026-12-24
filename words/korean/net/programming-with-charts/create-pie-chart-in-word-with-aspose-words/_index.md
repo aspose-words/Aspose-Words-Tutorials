@@ -59,10 +59,6 @@ title: Aspose.Words를 사용하여 Word에서 원형 차트 만들기
 url: /ko/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word에서 원형 차트 만들기
 
 Word에서 **원형 차트를 만들** 필요가 있다면, 이 가이드는 C#에서 직접 전문적인 차트를 생성하는 정확한 단계들을 보여줍니다. 또한 **차트에 리더 라인을 추가**하는 방법을 배워 레이블 가독성을 향상시키고, 차트를 Word 문서에 삽입하는 방법을 확인할 수 있습니다.
@@ -265,8 +261,3 @@ lic.SetLicense("Aspose.Words.lic");
 - [Aspose.Words를 사용하여 Word 문서에 원형 차트 만드는 방법](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Aspose.Words로 원형 차트 Word 문서 만들기](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [Java를 사용하여 Word 문서에 원형 차트 추가하는 방법](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

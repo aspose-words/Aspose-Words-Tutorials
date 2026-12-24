@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 跟踪和管理文档修订
-
 
 ## 介绍
 
@@ -132,14 +125,3 @@ doc.save("MyDocument_v2.docx");
 ## 结论
 
 在本指南中，我们探索了如何使用 Aspose.Words for Java 跟踪和管理文档修订。从了解 Aspose.Words for Java 的基础知识到启用修订跟踪和管理文档版本，您现在掌握了在项目中有效处理文档修订管理的知识。Aspose.Words for Java 是一款功能强大的工具，无论您是初学者还是经验丰富的开发人员，它都能简化这一流程。立即开始使用它，简化您的文档管理任务。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

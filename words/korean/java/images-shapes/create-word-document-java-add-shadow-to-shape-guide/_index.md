@@ -30,10 +30,6 @@ title: Java로 워드 문서 만들기 – 도형에 그림자 추가 가이드
 url: /ko/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 Java 생성 – 도형에 그림자 추가 가이드
 
 Microsoft Word를 열지 않고도 깔끔한 DOCX 파일을 생성하는 **create word document java** 코드를 필요로 한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 기업 애플리케이션에서 실시간으로 보고서, 청구서 또는 증명서를 생성해야 하며, Java에서 직접 수행하면 시간과 라이선스를 절약할 수 있습니다.  
@@ -194,8 +190,3 @@ public class ShadowEffectDemo {
 - [Word 문서 Java 생성 – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java&#58; Word 문서 처리 종합 가이드](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose.Words Java를 사용한 Word 문서 변경 추적: 문서 개정에 대한 완전 가이드](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

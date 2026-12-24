@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # División de documentos en páginas en Aspose.Words para Java
-
 
 Si trabaja con el procesamiento de documentos en Java, Aspose.Words para Java es una potente API que le ayuda a dividir documentos en páginas independientes de forma eficiente. En este tutorial paso a paso, le guiaremos en el proceso de división de documentos utilizando el código fuente proporcionado. Al finalizar este tutorial, podrá dividir documentos fácilmente, mejorando así sus capacidades de gestión documental.
 
@@ -702,14 +695,3 @@ Aspose.Words para Java no impone límites específicos en el número de páginas
 ### ¿Cómo puedo manejar encabezados y pies de página al dividir documentos?
 
 Los encabezados y pies de página se pueden gestionar al dividir documentos mediante la biblioteca Aspose.Words para Java. Puede copiar el contenido del encabezado y pie de página del documento original a los documentos divididos, garantizando su correcta conservación. Es posible que deba personalizar este proceso según sus requisitos específicos de encabezado y pie de página.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

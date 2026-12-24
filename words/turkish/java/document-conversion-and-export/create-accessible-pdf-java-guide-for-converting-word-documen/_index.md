@@ -25,10 +25,6 @@ title: Erişilebilir PDF Oluşturma – Word Belgelerini Dönüştürmek İçin 
 url: /tr/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erişilebilir PDF Oluşturma – Word Belgelerini Dönüştürmek İçin Java Rehberi
 
 Bir Word dosyasından **erişilebilir PDF** oluşturmanız gerektiğinde ancak PDF/UA uyumluluğunu nasıl garanti edeceğinizden emin olmadığınızda yalnız değilsiniz. Birçok geliştirici “Word’u PDF’ye dönüştür” problemiyle mücadele ediyor, özellikle erişilebilirlik hükümet sözleşmeleri veya kapsayıcı tasarım standartları için bir gereklilik olduğunda.
@@ -206,8 +202,3 @@ C: **iText 7** veya **PDFBox** gibi kütüphaneler de PDF/UA’yı destekler, 
 C: Evet. `PdfSaveOptions.setEmbedStandardWindowsFonts(true)` kullanın ve fontu `FontSettings` ile kaydedin.
 
 Bu kadar! Artık Java’da Word belgelerinden **erişilebilir PDF** dosyaları oluşturmak için güvenilir, üretim‑hazır bir yönteme sahipsiniz. Sorunlarla karşılaşırsanız ya da genişletme fikirleriniz olursa aşağıya yorum bırakın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

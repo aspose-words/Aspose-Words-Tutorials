@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatta tabella e cella con bordi diversi
 
 ## Introduzione
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Applica l'ombreggiatura alle celle per renderle visivamente distinte. In questo esempio, imposteremo il colore di sfondo della prima cella sul rosso.
 
-
 ```csharp
 // Imposta l'ombreggiatura per questa cella.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Passaggio 6: Cancella la formattazione delle celle
 
 Cancella la formattazione delle celle dalle operazioni precedenti per garantire che le celle successive non ereditino gli stessi stili.
-
 
 ```csharp
 // Cancella la formattazione della cella dalle operazioni precedenti.
@@ -153,14 +145,3 @@ Sebbene Aspose.Words non supporti direttamente le immagini come sfondi delle cel
 
 ### Come faccio a unire le celle in una tabella?
 È possibile unire le celle utilizzando `CellFormat.HorizontalMerge` E `CellFormat.VerticalMerge` proprietà.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

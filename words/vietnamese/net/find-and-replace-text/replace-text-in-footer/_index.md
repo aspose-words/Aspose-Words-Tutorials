@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế văn bản trong chân trang
 
 ## Giới thiệu
@@ -114,14 +108,3 @@ Có, Aspose.Words hỗ trợ sử dụng biểu thức chính quy cho các hoạ
 
 ### Làm thế nào để xử lý nhiều chân trang trong một tài liệu?
 Nếu tài liệu của bạn có nhiều phần với nhiều chân trang khác nhau, hãy lặp lại từng phần và áp dụng văn bản thay thế cho từng chân trang riêng lẻ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cómo exportar LaTeX desde Word – Convertir Word a TXT
 url: /es/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar LaTeX desde Word – Convertir Word a TXT
 
 ¿Alguna vez te has preguntado **cómo exportar LaTeX desde Word** sin volverte loco? No eres el único. Muchos desarrolladores necesitan extraer ecuaciones de archivos `.docx` y alimentarlas a pipelines de LaTeX, y la forma más fácil es **convertir Word a TXT** mientras se indica a la biblioteca que genere LaTeX para los objetos OfficeMath.
@@ -207,8 +203,3 @@ Hemos cubierto **cómo exportar LaTeX desde Word** paso a paso, mostrándote có
 ¿Listo para el próximo desafío? Prueba encadenar esta utilidad con un generador de PDF, o procesa por lotes una carpeta completa de artículos académicos. También puedes experimentar con diferentes valores de `OfficeMathExportMode` (`MathML`, `Image`) para ver qué formato se adapta mejor a tu pipeline.
 
 Si encontraste este tutorial útil, dale una estrella en GitHub, compártelo con tus compañeros, o deja un comentario abajo con tus propios consejos. ¡Feliz codificación, y que tus ecuaciones siempre compilen a la primera!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

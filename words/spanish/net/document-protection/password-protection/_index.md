@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protección con contraseña en documentos de Word
 
 ## Introducción
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 Por último, guardemos nuestro documento protegido en un directorio específico.
 
-
 Utilice el `Save` Método para guardar el documento. Indica la ruta donde quieres guardarlo junto con el nombre del archivo.
 
 ```csharp
@@ -119,15 +112,3 @@ Sí, Aspose.Words es compatible con .NET Core, .NET Framework y otras plataforma
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Words?
 
 Puede encontrar más documentación en el [Página de documentación de Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Zapisz dokument jako PDF w C# – Kompletny przewodnik
 url: /pl/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument jako PDF w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **zapisz dokument jako pdf** bezpośrednio z pliku Word, omijając konwertery firm trzecich? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebny jest dostępny PDF spełniający wymóg PDF/UA‑1, szczególnie w branżach regulowanych. Dobra wiadomość? Kilka linii C# i biblioteka Aspose.Words pozwolą Ci **convert word to pdf**, **generate accessible pdf** i **export docx to pdf** w jednym, powtarzalnym procesie.
@@ -228,8 +224,3 @@ Omówiliśmy wszystko, co potrzebne, aby **save document as pdf** w C# przy jedn
 Gotowy na kolejny krok? Spróbuj dodać znaki wodne, ochronę hasłem lub połączyć kilka PDF‑ów – Aspose.Words umożliwia te rozszerzenia równie łatwo. Jeśli napotkasz problemy, wróć do tabeli „Typowe problemy” lub uruchom walidator PDF/UA, aby utrzymać zgodność swoich dokumentów.
 
 Miłego kodowania i niech Twoje PDF‑y zawsze będą zarówno piękne *
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

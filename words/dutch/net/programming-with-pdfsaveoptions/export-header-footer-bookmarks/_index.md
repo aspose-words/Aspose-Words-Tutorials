@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-documentkoptekst, voettekstbladwijzers exporteren naar PDF-document
 
 ## Invoering
@@ -97,14 +91,3 @@ Als uw document geen bladwijzers heeft, wordt de PDF gegenereerd zonder bladwijz
 ### Kan ik deze methode gebruiken voor andere documenttypen, zoals DOCX of RTF?
 
 Ja, Aspose.Words voor .NET ondersteunt verschillende documenttypen, waaronder DOCX, RTF en andere.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

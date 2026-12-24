@@ -53,10 +53,6 @@ title: Skupinové tvary ve Wordu s Javou – Kompletní průvodce krok za krokem
 url: /cs/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skupinování tvarů ve Wordu pomocí Javy – Kompletní průvodce krok za krokem
 
 Pokud potřebujete **skupinovat tvary ve Wordu** pomocí Javy, tento průvodce vám pomůže. Ať už vytváříte generátor zpráv nebo dynamický šablonový engine, skupinování tvarů dodá vašim dokumentům profesionální vzhled a udrží související grafiku pohromadě.
@@ -270,8 +266,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Používání tvarů dokumentu v Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Vykreslování tvarů v Aspose.Words pro Java](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

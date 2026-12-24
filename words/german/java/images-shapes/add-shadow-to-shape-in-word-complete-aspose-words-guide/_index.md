@@ -21,10 +21,6 @@ title: Schatten zu einer Form in Word hinzufügen – Vollständiger Aspose.Word
 url: /de/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schatten zu einer Form in Word hinzufügen – Vollständige Aspose.Words‑Anleitung
 
 Haben Sie schon einmal **Schatten zu einer Form** in einem Word‑Dokument hinzufügen wollen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – Entwickler fragen häufig *wie man die Schattenfarbe in Word ändert*, wenn sie den extra visuellen Kick wollen.  
@@ -247,8 +243,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, verschiedene Farben ein
 Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn mit Kolleg*innen, geben Sie dem Aspose.Words‑Repo einen Stern oder hinterlassen Sie einen Kommentar mit Ihren eigenen Experimenten. Viel Spaß beim Coden!  
 
 ![Word‑Form mit blauem Schatten – Beispiel für Schatten zu einer Form hinzufügen](https://example.com/images/shape-shadow.png "Beispiel für Schatten zu einer Form hinzufügen")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

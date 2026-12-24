@@ -23,10 +23,6 @@ title: احفظ Word كـ Markdown – دليل كامل مع تصدير PDF/A�
 url: /ar/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Word كـ markdown – دليل كامل مع تصدير PDF/A‑UA
 
 هل احتجت يوماً إلى **حفظ Word كـ markdown** لكنك لم تكن متأكدًا من كيفية الحفاظ على معادلات LaTeX والصور عالية الدقة؟ في هذا الدرس سنوضح لك كيفية **حفظ Word كـ markdown** باستخدام Aspose.Words for Python، وسنغطي أيضًا كيفية **تحويل docx إلى markdown**، **تعيين دقة صور markdown**، و**تحويل Word إلى PDF/A‑UA**.
@@ -204,8 +200,3 @@ if __name__ == "__main__":
 أصبحت الآن تعرف كيف **تحفظ Word كـ markdown** مع الحفاظ على المعادلات، الصور عالية الدقة، والفقرات الفارغة، وتعلمت أيضًا كيفية **تحويل Word إلى PDF** بصيغة PDF/A‑UA. يوضح السكريبت نفسه كيفية **تحميل docx بوضع الاسترداد**، **تعيين دقة صور markdown**، والتعامل مع الحالات الخاصة التي قد تواجهها في المشاريع الواقعية.
 
 هل أنت مستعد للخطوة التالية؟ جرّب ربط هذا السكريبت بعملية CI بحيث يُنتج كل مرة يُدفع فيها ملف `.docx` نسخة markdown وPDF جديدة. أو جرب `HtmlSaveOptions` لتوليد نسخة جاهزة للويب إلى جانب markdown. الاحتمالات لا حصر لها—فقط عدّل الخيارات وشاهد النتيجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

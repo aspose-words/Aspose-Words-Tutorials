@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unire e aggiungere documenti
-
 
 ## Introduzione
 
@@ -104,14 +97,3 @@ Sebbene Aspose.Words offra solide funzionalità di manipolazione dei documenti, 
 ### Devo pagare una licenza per utilizzare Aspose.Words per Java?
 
 Sì, Aspose.Words per Java richiede una licenza valida per uso commerciale. È possibile ottenere una licenza dal sito web di Aspose. [Documentazione di Aspose.Words per Java](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

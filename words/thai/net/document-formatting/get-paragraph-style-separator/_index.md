@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับตัวคั่นรูปแบบย่อหน้าในเอกสาร Word
-
 
 ## การแนะนำ
 
@@ -108,14 +101,3 @@ using System;
 
 ### ฉันสามารถใช้ Aspose.Words ได้ฟรีหรือไม่?
 Aspose.Words เสนอ [ทดลองใช้งานฟรี](https://releases.aspose.com/) และยังให้บริการ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อการประเมินผล
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

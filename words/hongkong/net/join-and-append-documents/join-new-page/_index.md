@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加入新頁面
 
 ## 介紹
@@ -103,14 +97,3 @@ Aspose.Words 支援在文件中附加巨集和表單字段，並在合併的文�
 
 ### 我可以使用 Aspose.Words 在批次中自動執行文件附加任務嗎？
 Aspose.Words for .NET 可讓您在批次中自動執行文件附加任務，從而提高文件管理的效率。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

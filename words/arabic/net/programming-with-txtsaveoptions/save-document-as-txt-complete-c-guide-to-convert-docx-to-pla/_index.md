@@ -22,10 +22,6 @@ title: حفظ المستند كملف TXT – دليل C# الكامل لتحو�
 url: /ar/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف TXT – دليل C# الكامل لتحويل DOCX إلى نص عادي
 
 هل احتجت يوماً إلى **حفظ المستند كملف txt** لكن لم تكن متأكدًا من كيفية الحفاظ على تلك المعادلات المزعجة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون **تحويل docx إلى txt** لأن خاصية “حفظ باسم” المدمجة في Word إما تشوه الرياضيات أو تحذفها تمامًا.  
@@ -182,8 +178,3 @@ Aspose.Words يحترم ترميز المستند. إذا كنت بحاجة إل
 هل لديك المزيد من الأسئلة حول تحويل المستندات، الترخيص، أو المعالجة الدفعية؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة! 
 
 ![لقطة شاشة لكود C# يحفظ DOCX كملف TXT](/images/save-document-as-txt.png "مثال حفظ المستند كملف txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

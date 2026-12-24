@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 客製化文件列印
-
 
 ## 介紹
 
@@ -93,14 +86,3 @@ Aspose.Words for Java 提供進階自訂選項，包括頁首、頁尾和頁面�
 ### 是否有適用於 Java 的 Aspose.Words 試用版？
 
 是的，您可以從他們的網站存取 Aspose.Words for Java 的試用版。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

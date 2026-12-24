@@ -21,10 +21,6 @@ title: WordからMarkdownファイルを作成する – 数式エクスポー�
 url: /ja/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から Markdown ファイルを作成する – 完全ガイド
 
 Word 文書から **create markdown file** を作成したいが、数式をそのまま保持できる方法が分からないことはありませんか？ あなただけではありません。多くの開発者が **convert word markdown** を試み、数式コンテンツを保持しようとして壁にぶつかります。特に、対象プラットフォームが LaTeX や MathML を期待している場合はなおさらです。
@@ -211,8 +207,3 @@ Happy coding, and may your markdown always render beautifully!
 ![Create markdown file example](/images/create-markdown-file.png "生成された Markdown ファイルのスクリーンショット（LaTeX 数式が表示されています）")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

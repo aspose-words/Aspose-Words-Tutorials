@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odtsaveoptions के साथ शब्द प्रसंस्करण
 
 Aspose.Words for .NET ट्यूटोरियल आपके विकास परियोजनाओं में सॉफ़्टवेयर की सुविधाओं में हेरफेर करने और उनका पूरी तरह से दोहन करने के तरीके सीखने के लिए एक मूल्यवान संसाधन हैं। "OdtSaveOptions के साथ Words प्रोसेसिंग" ट्यूटोरियल आपको OdtSaveOptions क्लास का उपयोग करके Word दस्तावेज़ों को ODT (ओपन डॉक्यूमेंट टेक्स्ट) प्रारूप में सहेजने और परिवर्तित करने के लिए चरण-दर-चरण ले जाता है। आप सीखेंगे कि विभिन्न बैकअप विकल्पों को कैसे निर्दिष्ट किया जाए, जैसे कि छवि संपीड़न, फ़ॉन्ट प्रबंधन, टेक्स्ट फ़ॉर्मेटिंग विकल्प, और बहुत कुछ।
@@ -25,14 +19,3 @@ Aspose.Words for .NET ट्यूटोरियल आपके विका�
 | शीर्षक | विवरण |
 | --- | --- |
 | [मापने की इकाई](./measure-unit/) | ODT रूपांतरण के दौरान दस्तावेज़ स्वरूपण को संरक्षित करने के लिए Aspose.Words for .NET में माप सुविधा की इकाई को कॉन्फ़िगर करने का तरीका जानें। |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

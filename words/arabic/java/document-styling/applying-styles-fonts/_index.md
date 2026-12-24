@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق الأنماط والخطوط في المستندات
 
 في عالم معالجة المستندات، يبرز Aspose.Words for Java كأداة فعّالة لمعالجة المستندات وتنسيقها. إذا كنت ترغب في إنشاء مستندات بأنماط وخطوط مخصصة، فأنت في المكان المناسب. سيرشدك هذا الدليل الشامل خلال العملية خطوة بخطوة، مع أمثلة من الكود المصدري. بنهاية هذه المقالة، ستكتسب الخبرة اللازمة لتطبيق الأنماط والخطوط على مستنداتك بسهولة.
@@ -123,14 +117,3 @@ builder.getFont().setBold(true);
 ## خاتمة
 
 في هذا الدليل الشامل، استكشفنا فن استخدام الأنماط والخطوط في المستندات باستخدام Aspose.Words لجافا. سواء كنت تُنشئ تقارير أعمال، أو تُصدر فواتير، أو تُصمم مستندات أنيقة، فإن إتقان تنسيق المستندات أمرٌ بالغ الأهمية. بفضل قوة Aspose.Words لجافا، لديك الأدوات اللازمة لجعل مستنداتك مُتميزة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

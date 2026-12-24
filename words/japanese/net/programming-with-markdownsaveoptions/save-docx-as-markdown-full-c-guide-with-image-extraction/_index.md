@@ -21,10 +21,6 @@ title: docx を markdown として保存 – 画像抽出付き完全 C# ガイ�
 url: /ja/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as markdown – 完全 C# チュートリアル
 
 Word 文書を **save docx as markdown** したいけど、埋め込み画像が失われてしまうことに悩んだことはありませんか？同じ問題に直面している開発者は多いです。変換時に画像が抜け落ち、Markdown ファイルが空っぽに見えてしまうことがあります。本ガイドでは、**convert word to markdown** だけでなく、**画像の抽出方法**、自動的に **resources フォルダーを作成**、そしてクリーンな出力のために **markdown の設定方法** を実演します。
@@ -227,8 +223,3 @@ SVG は別のリソースタイプとして扱われます。コールバック�
 - Aspose の他のエクスポート形式（HTML、PDF）にも同様のコールバックパターンが使えるか検証  
 
 他に知りたいシナリオがあれば、コメントや Aspose フォーラムで新規 Issue を立ててください。Happy converting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

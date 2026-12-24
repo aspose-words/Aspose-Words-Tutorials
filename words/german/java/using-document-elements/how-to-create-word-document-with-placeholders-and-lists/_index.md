@@ -62,10 +62,6 @@ title: Wie man ein Word‑Dokument mit Platzhaltern und Listen erstellt
 url: /de/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Word‑Dokument mit Platzhaltern und Listen erstellt
 
 Wenn Sie **ein Word‑Dokument** programmgesteuert **erstellen** müssen, zeigt Ihnen diese Anleitung genau, wie es geht. Wir gehen durch **Platzhalter‑Text setzen**, **Listeneinträge hinzufügen** und **wie man SDT** (Structured Document Tag)‑Steuerelemente mit Aspose.Words für .NET verwendet.
@@ -230,8 +226,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Styled Table in Word Document using Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Java에서 마크다운을 로드하는 방법 – 완전 가이드
 url: /ko/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Markdown 로드하기 – 완전 가이드
 
 머리카락이 빠질 정도로 어려워하지 않고 Java 애플리케이션에서 **markdown을 로드하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 정적 사이트 생성기, 문서 포털을 구축하거나, 혹은 실시간으로 Markdown을 PDF로 변환해야 할 때, 이 과정을 마스터하면 생산성이 크게 향상됩니다.
@@ -293,8 +289,3 @@ Text : Item 2
 - [Aspose.Words for Java로 마크다운 로드 옵션 마스터](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Aspose Words Java 마크다운 로드 옵션 마스터 (독일어)](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Aspose Words Java 마크다운 로드 옵션 마스터 (프랑스어)](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

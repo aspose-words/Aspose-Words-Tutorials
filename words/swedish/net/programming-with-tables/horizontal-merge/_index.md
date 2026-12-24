@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Horisontell sammanslagning
 
 ## Introduktion
@@ -124,14 +118,3 @@ Du kan utforska den detaljerade dokumentationen [här](https://reference.aspose.
 
 ### Var kan jag få support för Aspose.Words för .NET?
 För eventuella frågor eller problem kan du besöka Asposes supportforum [här](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

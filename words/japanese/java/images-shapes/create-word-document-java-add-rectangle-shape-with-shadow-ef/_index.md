@@ -20,10 +20,6 @@ title: JavaでWord文書を作成 – 影付き長方形シェイプを追加
 url: /ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Word Document Java – 四角形シェイプに影効果を追加
 
 **JavaでWord文書を作成する**際に、もう少し洗練された見た目にしたいと思ったことはありませんか？例えば、レポートジェネレーターを作成していて、シンプルなページでは物足りないと感じているかもしれません。そんな時に役立つのが、Aspose.Words for Javaです。たった数行のコードで、文書に長方形を配置し、色を付け、さらに微妙な影まで加えることができます。
@@ -201,8 +197,3 @@ public class ShadowEffectDemo {
 次は？複数の図形を重ねてみたり、`ShadowStyle.ETCHED`を使って異なる視覚効果を試してみたり、テーブル生成と組み合わせて本格的なレポートを作成したりしてみましょう。可能性はあなたの想像力（そしておそらくAsposeライセンスのティア）によってのみ制限されます。
 
 何か問題が発生したり、さらなる機能強化のアイデアがあれば、下のコメント欄にご記入ください。コーディングを楽しんで、Word文書を少しでも魅力的にしましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

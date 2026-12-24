@@ -35,10 +35,6 @@ title: Come inserire un pulsante ActiveX in Word – Impostare la didascalia del
 url: /it/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come inserire un pulsante ActiveX in Word – Impostare la didascalia del pulsante
 
 Ti sei mai chiesto **come inserire ActiveX** controlli in un file Word senza aprire l'interfaccia utente? Non sei l'unico. In molte applicazioni aziendali è necessario un pulsante cliccabile che esegue una macro, e farlo programmaticamente fa risparmiare ore. Questa guida ti mostra esattamente **come inserire ActiveX** CommandButton usando Aspose.Words per Java, e—sì—come **impostare la didascalia del pulsante** così l'utente sa cosa cliccare.
@@ -207,8 +203,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Inserire forme nei documenti Word usando Aspose.Words per .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Inserire immagine in linea in un documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Inserire un'immagine nell'intestazione del documento Word | Aspose.Words per .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

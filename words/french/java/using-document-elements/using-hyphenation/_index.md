@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation de la césure dans Aspose.Words pour Java
-
 
 Dans le monde du traitement de documents, la précision et l'esthétique jouent un rôle essentiel. Pour la création de documents en différentes langues, la césure est un aspect crucial. Elle garantit la séparation correcte des mots en fin de ligne, préservant ainsi la lisibilité et l'apparence du document. Dans ce tutoriel, nous découvrirons comment utiliser la césure dans Aspose.Words pour Java pour améliorer la qualité de vos documents.
 
@@ -85,14 +78,3 @@ Vous pouvez visiter le [Documentation de l'API Aspose.Words](https://reference.a
 ### 5. Comment puis-je accéder à Aspose.Words pour Java ?
 
 Pour accéder à Aspose.Words pour Java, [Cliquez ici](https://purchase.aspose.com/buy)Découvrez la puissance du traitement de documents dans vos applications Java !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Warnungs‑Callback in C# festlegen – Kompletter Leitfaden zur Schrifta
 url: /de/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Warnungs‑Callback in C# festlegen – Vollständiger Leitfaden zur Schriftartenverarbeitung
 
 Haben Sie jemals **Warnungs‑Callback festlegen** müssen, wenn Sie ein Word‑Dokument laden, und sich gleichzeitig gefragt, wie man *Standard‑Schriftart konfigurieren* kann? Sie sind nicht allein. In vielen realen Projekten – wie automatisierten Berichtsgeneratoren oder Dokumentkonvertierungspipelines – können fehlende Schriftarten stillschweigend das Layout zerstören, und der einzige Weg, diese Probleme zu erkennen, besteht darin, **Schriftartenänderungen zu überwachen** über einen Warnungs‑Callback.
@@ -239,8 +235,3 @@ Bereit für die nächste Stufe? Versuchen Sie, diesen Ansatz zu kombinieren mit:
 - **Parallele Dokumentenverarbeitung**, bei der jeder Thread seine eigenen `LoadOptions` erhält, um Überschneidungen zu vermeiden.  
 
 Fühlen Sie sich frei zu experimentieren, den Code an Ihre eigene Architektur anzupassen und Ihre Entdeckungen in den Kommentaren zu teilen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

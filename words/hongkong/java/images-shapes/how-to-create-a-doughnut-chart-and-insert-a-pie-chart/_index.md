@@ -31,10 +31,6 @@ title: 如何建立環形圖並插入圓餅圖
 url: /zh-hant/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立環形圖並插入圓餅圖
 
 如果您需要在 Java 中 **建立環形圖**，本教學將逐步說明確切的操作步驟。我們亦會示範如何使用相同的 builder API **插入圓餅圖**，讓您能輕鬆在兩種視覺樣式之間切換。完成本指南後，您將擁有一個完整、可執行的程式，能產生兩種圖表並展示常見的自訂設定。
@@ -188,8 +184,3 @@ public class DoughnutAndPieDemo {
 - [如何在 Word 文件中使用 Java 建立環形圖](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [在 Java 中編輯環形圖後儲存 Word 文件](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [在 Java 中插入圓餅圖 – 爆炸、旋轉與突顯切片](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

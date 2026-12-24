@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerima dan Menolak Perubahan Dokumen
-
 
 ## Pengantar Aspose.Words untuk Java
 
@@ -102,14 +95,3 @@ Sayangnya, perubahan yang telah diterima atau ditolak tidak dapat dengan mudah d
 ### Di mana saya dapat menemukan informasi dan dokumentasi lebih lanjut untuk Aspose.Words untuk Java?
 
 Untuk dokumentasi dan contoh terperinci, kunjungi [Referensi API Aspose.Words untuk Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

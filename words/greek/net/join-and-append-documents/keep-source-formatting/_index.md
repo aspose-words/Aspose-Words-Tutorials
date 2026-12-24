@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διατήρηση μορφοποίησης πηγής
 
 ## Εισαγωγή
@@ -103,14 +97,3 @@ dstDoc.Save(dataDir + "MergedDocument.docx");
 
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Words;
 Επισκεφθείτε το [Aspose.Words για τεκμηρίωση .NET](https://reference.aspose.com/words/net/) για λεπτομερείς αναφορές API, παραδείγματα και οδηγούς.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

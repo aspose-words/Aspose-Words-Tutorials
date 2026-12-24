@@ -22,10 +22,6 @@ title: حفظ ملف docx كـ markdown – دليل جافا خطوة ب�
 url: /ar/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف docx كـ markdown – دليل Java كامل
 
 هل احتجت يوماً إلى **حفظ ملف docx كـ markdown** لكن لم تعرف أي مكتبة تستطيع القيام بذلك دون عشرات الحلول البديلة؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما تحتوي مستندات Word على معادلات Office Math ويرغبون في الحصول على مخرجات LaTeX نظيفة لمولدات المواقع الثابتة.  
@@ -215,8 +211,3 @@ $$
 **الخطوات التالية** – استكشف مواضيع ذات صلة مثل *“تحويل docx إلى markdown مع تضمين الصور كـ Base64”*، *“تحويل مجموعة ملفات Word دفعةً”*، أو *“دمج التحويل في نقطة نهاية REST باستخدام Spring Boot”*. كل منها يبني على المفاهيم الأساسية التي غطيناها ويوسّع صندوق أدوات الأتمتة لديك.
 
 برمجة سعيدة، ولتظهر ملفات Markdown دائمًا بشكل مثالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

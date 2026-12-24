@@ -51,10 +51,6 @@ title: 如何在 C# 中使用 Word 的自定义形状
 url: /zh/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用自定义形状 Word 的方法
 
 如果您需要在 .docx 文件中处理自定义形状 Word，本指南将展示完整的流程。您将学习如何插入矩形形状、对多个形状进行分组，以及使用 Aspose.Words for .NET 隐藏 Word 形状。
@@ -271,8 +267,3 @@ The following tutorials cover closely related topics that build on the technique
 - [如何使用 Aspose.Words DocumentBuilder 在 C# 中插入形状并对多个形状进行分组](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [在 C# 中创建矩形形状并对多个形状进行分组](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [如何使用 C# 和 Aspose.Words 在 Word 中对形状进行分组](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

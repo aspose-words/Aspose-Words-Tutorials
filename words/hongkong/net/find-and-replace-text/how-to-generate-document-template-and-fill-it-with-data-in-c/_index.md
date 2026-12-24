@@ -31,10 +31,6 @@ title: 如何在 C# 中產生文件範本並填入資料
 url: /zh-hant/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中產生文件範本並填入資料
 
 如果您需要 **generate document template** 檔案，且這些檔案可在發票、合約或報告中重複使用，本指南會精確說明如何操作。您將學會 **populate word template** 中的佔位符，將其替換為真實值，最後以程式方式 **fill docx template** 檔案。
@@ -221,8 +217,3 @@ Verification – name found: True
 - [Word 文件 - 尋找與取代文字](/words/english/net/find-and-replace-text/)
 - [產生 Word 文件](/words/english/java/word-processing/generate-word-document/)
 - [修復損毀的 DOCX – 開啟與載入 Word 文件](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

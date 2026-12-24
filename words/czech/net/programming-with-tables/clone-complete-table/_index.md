@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonovat kompletní tabulku
 
 ## Zavedení
@@ -133,14 +127,3 @@ Ano, po klonování můžete upravit formátování klonované tabulky pomocí f
 
 ### Je možné klonovat tabulky z jiných formátů dokumentů?
 Aspose.Words podporuje různé formáty, takže můžete klonovat tabulky z formátů jako DOC, DOCX a RTF, pokud jsou Aspose.Words podporovány.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

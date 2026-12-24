@@ -54,10 +54,6 @@ title: Cách Lưu Tệp DOCX bằng Java – Hướng Dẫn Chèn Điều Khiể
 url: /vi/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Tệp DOCX bằng Java – Hướng Dẫn Chèn Content Control
 
 Cách lưu tệp docx là một rào cản phổ biến đối với các nhà phát triển Java cần tạo tài liệu Word một cách nhanh chóng. Nếu bạn cũng thắc mắc **cách thêm content control**, bạn đang ở đúng nơi—hướng dẫn này sẽ đưa bạn qua cả hai nhiệm vụ trong một ví dụ có thể chạy được.
@@ -265,8 +261,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cách tải HTML và lưu dưới dạng DOCX bằng Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

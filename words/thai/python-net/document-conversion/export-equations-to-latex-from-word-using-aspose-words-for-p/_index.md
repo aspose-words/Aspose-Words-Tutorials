@@ -37,10 +37,6 @@ title: ส่งออกสมการเป็น LaTeX จาก Word ด้
 url: /th/python/document-conversion/export-equations-to-latex-from-word-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกสมการเป็น LaTeX จาก Word ด้วย Aspose.Words for Python
 
 หากคุณต้องการ **ส่งออกสมการเป็น LaTeX** จากไฟล์ Microsoft Word คำแนะนำนี้จะแสดงวิธีทำด้วย Aspose.Words for Python อย่างละเอียด ไม่ว่าคุณจะกำลังเตรียมบทความวิจัย สร้าง static‑site generator หรืออัตโนมัติกระบวนการเอกสาร คุณก็สามารถ *แปลงสมการ Word เป็น LaTeX* ได้ด้วยเพียงไม่กี่บรรทัดโค้ด
@@ -191,8 +187,3 @@ for doc_file in source_dir.glob("*.docx"):
 บทเรียนต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

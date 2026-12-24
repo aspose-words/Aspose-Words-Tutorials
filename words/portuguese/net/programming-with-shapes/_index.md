@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de palavras com formas
 
 Os tutoriais do Aspose.Words para .NET sobre Processamento de Texto com Formas oferecem um guia completo para manipular e gerenciar formas em documentos do Word. Esses tutoriais explicam passo a passo como criar, modificar e excluir formas, bem como personalizá‑las em termos de cor, tamanho, posição e outros atributos. Os tutoriais incluem exemplos de código claros e explicações passo a passo para facilitar a compreensão e a implementação.
@@ -58,10 +52,3 @@ Usando o Aspose.Words para .NET e seguindo estes tutoriais, você dominará a ma
 | [Como ocultar forma no Word usando C# – guia passo a passo](./how-to-hide-shape-in-word-using-c-step-by-step-guide/) | Aprenda a ocultar formas em documentos do Word usando C# com este tutorial passo a passo. |
 | [Criar documento Word em branco e adicionar forma retangular](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Aprenda a criar um documento Word vazio e inserir uma forma retangular usando Aspose.Words para .NET. |
 | [Criar documento Word programaticamente com formas em C#](./programmatically-create-word-document-with-shapes-in-c/) | Aprenda a criar programaticamente um documento Word contendo formas usando C# e Aspose.Words para .NET. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

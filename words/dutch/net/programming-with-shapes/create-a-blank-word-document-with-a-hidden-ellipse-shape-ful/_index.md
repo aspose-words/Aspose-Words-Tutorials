@@ -55,10 +55,6 @@ title: Maak een leeg Word‑document met een verborgen ellipsvorm – Volledige 
 url: /nl/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word‑document met een verborgen ellipsvorm – Volledige C#‑gids
 
 Heb je ooit een **leeg Word‑document** moeten maken en vervolgens een vorm erin moeten verbergen? Misschien genereer je een sjabloon waarbij bepaalde markeringen onzichtbaar moeten blijven tot een latere stap. In deze tutorial lopen we precies door **hoe je een vorm verbergt**, hoe je een **verborgen object maakt**, en zelfs hoe je een **ellipsvorm maakt** met Aspose.Words voor .NET. Aan het einde heb je een kant‑klaar C#‑fragment dat een DOCX‑bestand produceert met een onzichtbare ellips.
@@ -226,8 +222,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Maak een groepsvorm in een Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Maak een rechthoekvorm in Word met Aspose.Words – Stapsgewijze gids](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

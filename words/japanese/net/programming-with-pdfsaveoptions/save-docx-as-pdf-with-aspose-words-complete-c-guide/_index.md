@@ -21,10 +21,6 @@ title: Aspose.WordsでdocxをPDFに保存 – 完全なC#ガイド
 url: /ja/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Wordsでdocxをpdfに保存 – 完全なC#ガイド
 
 **save docx as pdf** が必要だったのに、浮動形状やフォント欠損で壁にぶつかっていませんか？ あなただけではありません。多くのオフィス自動化プロジェクトで、Word 文書を PDF に変換することは日常的な作業であり、コンプライアンス、ブランディング、ユーザー体験の観点から正しく行うことが重要です。
@@ -267,8 +263,3 @@ A: `foreach (var file in Directory.GetFiles(folder, "*.docx"))` ループで変�
 ---
 
 ![Save docx as pdf example](/images/save-docx-as-pdf.png "Illustration of a DOCX converted to PDF using Aspose.Words")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

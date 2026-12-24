@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korlátlanul szerkeszthető régiók Word-dokumentumban
 
 ## Bevezetés
@@ -140,15 +134,3 @@ Nem, a dokumentumszintű védelem egyetlen jelszót alkalmaz a teljes dokumentum
 
 ### Hogyan igényelhetek licencet az Aspose.Words-höz?
 A licencet fájlból vagy adatfolyamból való betöltéssel alkalmazhatja. A részletes lépéseket a dokumentációban találja.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

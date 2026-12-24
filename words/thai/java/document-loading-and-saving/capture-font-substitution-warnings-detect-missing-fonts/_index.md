@@ -19,10 +19,6 @@ title: บันทึกคำเตือนการแทนที่ฟอ�
 url: /th/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกคำเตือนการแทนที่ฟอนต์ – ตรวจจับฟอนต์ที่หายไป
 
 เคยต้องการ **บันทึกคำเตือนการแทนที่ฟอนต์** ขณะเปิดไฟล์ Word แล้วพบว่าฟอนต์สำคัญหายไปหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายกระบวนการทำงานขององค์กร ฟอนต์ที่หายไปสามารถทำให้รายงานที่จัดรูปแบบอย่างสมบูรณ์กลายเป็นข้อความยุ่งเหยิง และสัญญาณเดียวที่คุณได้รับคือคำเตือนเงียบที่นักพัฒนาส่วนใหญ่ไม่เคยเห็น
@@ -177,8 +173,3 @@ if (info.getWarningType() == WarningType.SUBSTITUTED_FONT) {
 * **สแกนโฟลเดอร์ทั้งหมด** ของเอกสารเพื่อค้นหาฟอนต์ที่หายไปและสร้างรายงานสรุป
 
 เท่านี้ก็พอสำหรับตอนนี้—ขอให้เขียนโค้ดสนุกและเอกสารของคุณแสดงผลด้วยฟอนต์ที่ถูกต้องเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

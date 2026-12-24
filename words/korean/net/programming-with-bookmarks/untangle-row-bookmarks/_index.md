@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 행 책갈피 풀기
 
 ## 소개
@@ -142,9 +138,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.UntangleRowBookmarks.docx");
 ### 이 접근 방식을 사용하는 데 제한이 있나요?
 
 이 접근 방식에서는 책갈피가 테이블 셀 내에 잘 정의되어 있다고 가정합니다. 북마크가 셀 외부 또는 예상치 못한 위치에 배치된 경우 엉킴 풀기 프로세스가 의도한 대로 작동하지 않을 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: 使用 Aspose.Words 在 Word 中插入圓餅圖 – 完整指南
 url: /zh-hant/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中插入圓形圖表 – 完整指南
 
 有沒有曾經需要 **插入圓形圖表** 到 Word 報告中，但不知從何下手？你並不孤單。在許多商業應用程式中，圓形圖表的視覺衝擊能讓資料即時易於理解，而 Aspose.Words 只需幾行程式碼即可實現這一點。
@@ -224,8 +220,3 @@ namespace PieChartDemo
 - [在 Word 中插入直條圖（使用 Aspose.Words for .NET）](/words/english/net/working-with-charts/insert-column-chart/)
 - [在 Word 文件中插入區域圖表 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [使用 Aspose.Words for .NET 建立 Word 散佈圖](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

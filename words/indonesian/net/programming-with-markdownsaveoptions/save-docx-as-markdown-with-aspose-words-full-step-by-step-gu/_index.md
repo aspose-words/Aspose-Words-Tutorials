@@ -69,10 +69,6 @@ title: Simpan DOCX sebagai Markdown dengan Aspose.Words – Panduan Langkah-demi
 url: /id/net/programming-with-markdownsaveoptions/save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan DOCX sebagai Markdown – Tutorial Lengkap Aspose.Words
 
 Pernah bertanya-tanya bagaimana cara **menyimpan DOCX sebagai markdown** tanpa kehilangan matematika? Anda bukan satu-satunya. Banyak pengembang menemui kendala ketika harus mengirimkan dokumentasi yang menggabungkan teks kaya dengan persamaan, dan trik salin‑tempel biasa tidak cukup.  
@@ -259,8 +255,3 @@ Ada pertanyaan tentang tipe persamaan tertentu atau format output lain? Tinggalk
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Simpan Gambar Word – Konversi Word ke Markdown dengan Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

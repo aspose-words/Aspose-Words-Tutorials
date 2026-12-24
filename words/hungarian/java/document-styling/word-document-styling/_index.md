@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum formázása
-
 
 Ha szeretnéd javítani dokumentumaid vizuális megjelenését, és stílusos, professzionális megjelenésű kimeneteket létrehozni az Aspose.Words for Java segítségével, akkor jó helyen jársz. Ebben a lépésről lépésre bemutatjuk a dokumentumformázás és -feldolgozás folyamatát az Aspose.Words for Java segítségével. Akár tapasztalt Java fejlesztő vagy, akár most kezded, ez az útmutató hasznos lesz számodra, hogy dokumentumaidat jól formázott és esztétikus műalkotásokká alakítsd.
 
@@ -179,8 +172,6 @@ builder.writeln("Item 2");
 ### 2. Táblázatok tervezése és formázása
 
 Az Aspose.Words for Java lehetővé teszi táblázatok programozott létrehozását és formázását.
-
-
 
 ```java
 import com.aspose.words.Table;
@@ -383,15 +374,3 @@ Az Aspose.Words for Java egy hatékony eszköz, amely lehetővé teszi a Java fe
    Igen, az Aspose ingyenes próbaverziót kínál a könyvtárhoz, hogy a felhasználók a vásárlási döntés meghozatala előtt kiértékelhessék a funkcióit.
 
 ---
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

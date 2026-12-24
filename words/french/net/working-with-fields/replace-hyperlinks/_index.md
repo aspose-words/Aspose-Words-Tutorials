@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer les hyperliens
 
 ## Introduction
@@ -101,13 +95,3 @@ Des licences temporaires peuvent être obtenues [ici](https://purchase.aspose.co
 
 ### Quelles options de support sont disponibles pour Aspose.Words pour .NET ?
 Vous pouvez obtenir le soutien de la communauté ou soumettre des questions sur le [Forum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

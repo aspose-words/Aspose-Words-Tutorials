@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga brytning i Word-dokument
 
 ## Introduktion
@@ -136,14 +130,3 @@ Ja, Aspose.Words är kompatibelt med både .NET Core och .NET Framework.
 
 ### Kan jag automatisera komplexa dokumentuppgifter med Aspose.Words?
 Absolut! Aspose.Words är utformat för att hantera komplexa dokumentautomatiseringsuppgifter, vilket gör det till ett kraftfullt verktyg för utvecklare.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

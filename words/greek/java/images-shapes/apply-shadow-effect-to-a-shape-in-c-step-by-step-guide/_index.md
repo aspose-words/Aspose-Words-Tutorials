@@ -25,10 +25,6 @@ title: Εφαρμογή εφέ σκιάς σε σχήμα σε C# – Οδηγό
 url: /el/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή Σκιάς σε Σχήμα σε C# – Οδηγός Βήμα‑βήμα
 
 Αν χρειάζεστε **apply shadow effect to a shape in C#**, βρίσκεστε στο σωστό μέρος. Αναρωτηθήκατε ποτέ πώς να *add shadow to shape* αντικείμενα χωρίς να σκάβετε μέσα σε ατέλειωτες τεκμηριώσεις; Αυτό το tutorial σας παρέχει μια έτοιμη προς εκτέλεση λύση, εξηγεί γιατί κάθε γραμμή είναι σημαντική, και σας δείχνει πώς να ρυθμίσετε τη διαφάνεια και το χρώμα ώστε η σκιά να φαίνεται ακριβώς όπως το φαντάζεστε.
@@ -241,8 +237,3 @@ class ShadowDemo
 ## Συμπέρασμα
 
 Μόλις μάθατε πώς να **apply shadow effect** σε ένα σχήμα σε C# χρησιμοποιώντας το Aspose.Words, και τώρα ξέρετε πώς να **add shadow to shape**, **change shadow transparency**, και **how to change shadow color**. Το πλήρες παράδειγμα δείχνει μια πρακτική ροή εργασίας, εξηγεί τη λογική πίσω από κάθε
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

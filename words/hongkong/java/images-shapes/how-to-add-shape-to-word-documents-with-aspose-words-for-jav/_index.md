@@ -50,10 +50,6 @@ title: 如何使用 Aspose.Words for Java 為 Word 文件添加形狀
 url: /zh-hant/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文件中使用 Aspose.Words for Java 新增 shape
 
 如果您需要以程式方式 **add shape to Word** 文件，Aspose.Words for Java 讓這個過程變得簡單。於本指南中，您將學習 **how to insert shape**、控制其可見性，以及 **how to hide shape**，使最終檔案呈現如您所預期的樣子。
@@ -223,8 +219,3 @@ builder.write("Confidential");
 - [以程式方式建立 Word 文件，於 Java 中使用 Aspose.Words 新增與隱藏 shape](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [如何在 Word 文件中使用 Java 隱藏 shape](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [建立空白 .docx Word 文件，並使用 Aspose.Words 新增隱藏的矩形 shape](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

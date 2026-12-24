@@ -60,10 +60,6 @@ title: Vytvořte koláčový graf ve Wordu s Aspose.Words
 url: /cs/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření koláčového grafu ve Wordu s Aspose.Words
 
 Pokud potřebujete **create pie chart in Word**, tento průvodce vám ukáže přesné kroky k vygenerování profesionálně vypadajícího grafu přímo z C#. Také se naučíte, jak **add leader lines to chart**, což zlepšuje čitelnost popisků, a uvidíte, jak vložit graf do dokumentu Word.
@@ -264,8 +260,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit koláčový graf v dokumentu Word pomocí Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Vytvořit koláčový graf v dokumentu Word pomocí Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [Jak přidat koláčový graf do dokumentu Word pomocí Javy](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

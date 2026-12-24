@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java-licensinstallation: Fil- och strömningsmetoder
 
 ## Introduktion
@@ -167,13 +160,3 @@ Redo för mer? Utforska fler applikationer genom att integrera Aspose.Words med 
 - [Forum för samhällsstöd](https://forum.aspose.com/c/words/10)
 
 Ge dig ut på din resa med Aspose.Words Java idag och lås upp kraftfulla dokumentbehandlingsfunktioner!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

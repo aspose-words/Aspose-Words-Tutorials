@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη μετατροπή και την ασφάλεια εγγράφων με το Aspose.Words Java
 
 ## Εισαγωγή
@@ -206,13 +199,3 @@ assert loadedDoc.getText().trim() == "Hello world!";
 
 **Ε: Πώς μπορώ να αντιμετωπίσω προβλήματα φόρτωσης για κρυπτογραφημένα έγγραφα;**
 Α: Βεβαιωθείτε ότι χρησιμοποιείτε τον σωστό κωδικό πρόσβασης κατά την φόρτωση του εγγράφου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

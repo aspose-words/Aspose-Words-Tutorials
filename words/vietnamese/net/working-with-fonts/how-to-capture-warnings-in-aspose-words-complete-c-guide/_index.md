@@ -22,10 +22,6 @@ title: Cách bắt các cảnh báo trong Aspose.Words – Hướng dẫn C# đ�
 url: /vi/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thu Thập Cảnh Báo trong Aspose.Words – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ tự hỏi **cách thu thập các cảnh báo** xuất hiện khi tải một tài liệu Word bằng Aspose.Words chưa? Có thể bạn đang thấy các thay đổi phông chữ lạ và muốn biết chính xác nguyên nhân. Nói ngắn gọn, bạn có thể gắn vào hệ thống cảnh báo của thư viện, **lấy các thông điệp cảnh báo**, và thậm chí **xử lý các phông chữ thiếu** trước khi chúng làm hỏng bố cục của bạn.  
@@ -249,8 +245,3 @@ Tiếp theo, bạn có thể khám phá:
 - Mở rộng callback để tự động thay thế phông chữ thiếu bằng các kiểu chữ mang thương hiệu.
 
 Hãy thoải mái thử nghiệm—đổi phông chữ dự phòng, thêm nhiều tài liệu vào batch, hoặc tích hợp bộ thu thập cảnh báo vào pipeline CI để phát hiện các regression liên quan đến phông chữ. Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn hiển thị đúng như mong đợi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

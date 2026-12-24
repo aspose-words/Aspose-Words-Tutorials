@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Säkra dokument med avancerade skyddstekniker
-
 
 ## Introduktion
 
@@ -45,7 +38,6 @@ Du kan lägga till ett lösenord till ditt dokument för att begränsa åtkomste
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Kryptera dokumentinnehåll
 
@@ -100,14 +92,3 @@ Digitala signaturer säkerställer dokumentens äkthet och integritet, vilket g�
 ### Hur kan jag permanent ta bort känslig information från ett dokument?
 
 Använd borttagningsfunktionen för att permanent ta bort känslig information från ett dokument.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

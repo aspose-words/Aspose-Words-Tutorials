@@ -36,10 +36,6 @@ title: Radialdiagramm erstellen und Diagramm mit Java in Word einfügen
 url: /de/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein radial chart und fügen Sie das chart in Word mit Java ein
 
 Wenn Sie ein **radial chart** in einer Word‑Datei mit Java erstellen müssen, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie sehen, wie Sie **chart in Word einfügen**, die Abmessungen des charts festlegen und ein **blank Word document** von Grund auf erstellen.
@@ -236,8 +232,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Säulendiagramm mit Aspose.Words for Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word‑Dokument mit Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Flächendiagramm in ein Word‑Dokument einfügen](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

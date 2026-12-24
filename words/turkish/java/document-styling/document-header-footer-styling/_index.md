@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Başlığı ve Alt Bilgi Biçimlendirmesi
 
 Belge biçimlendirme becerilerinizi Java ile geliştirmeyi mi düşünüyorsunuz? Bu kapsamlı kılavuzda, Aspose.Words for Java kullanarak belge başlıklarını ve altbilgilerini biçimlendirme sürecinde size yol göstereceğiz. İster deneyimli bir geliştirici olun, ister yolculuğunuza yeni başlıyor olun, adım adım talimatlarımız ve kaynak kodu örneklerimiz belge işlemenin bu önemli noktasında ustalaşmanıza yardımcı olacak.
-
 
 ## giriiş
 
@@ -132,13 +125,3 @@ Bu kapsamlı kılavuzda, Java için Aspose.Words kullanarak belge başlıkların
 Bu becerilerinizi uygulamayı ve belgeleriniz için en uygun olanı bulmak için farklı stilleri denemeyi unutmayın. Aspose.Words for Java, belge biçimlendirmenizin tam kontrolünü ele geçirmenizi sağlayarak, çarpıcı içerikler oluşturmak için sonsuz olasılıklar sunar.
 
 Öyleyse devam edin ve kalıcı bir izlenim bırakan belgeler oluşturmaya başlayın. Belge başlığı ve altbilgisi stilindeki yeni kazandığınız uzmanlık, şüphesiz sizi belge mükemmelliğine giden yola sokacaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

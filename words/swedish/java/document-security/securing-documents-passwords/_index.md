@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Säkra dokument med lösenord
 
-
 Lås upp kraften i Aspose.Words för Java för att säkra dina dokument med lösenord. I den här omfattande guiden guidar vi dig genom varje steg och ger dig källkod och expertinsikter. Skydda dina känsliga data utan ansträngning med Aspose.Words för Java.
-
 
 ## Introduktion
 
@@ -94,14 +86,3 @@ Ja, du kan automatisera lösenordsansökningsprocessen med hjälp av skript elle
 Att säkra dina dokument med lösenord är ett grundläggande steg i dataskyddet. Aspose.Words för Java förenklar denna process och gör den tillgänglig för utvecklare. Genom att följa den här steg-för-steg-guiden och använda den medföljande källkoden kan du tryggt säkra dina värdefulla dokument.
 
 Skydda dina data med Aspose.Words för Java och stärk din dokumentsäkerhet idag.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

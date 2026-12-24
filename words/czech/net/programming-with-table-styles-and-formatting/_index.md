@@ -7,12 +7,6 @@
 "weight": 1580
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu pomocí stylů a formátování tabulek
 
 Výukové programy Aspose.Words pro .NET o zpracování textu pomocí stylů tabulek a formátování poskytují cenný zdroj pro vývojáře, kteří chtějí efektivně manipulovat s tabulkami ve svých dokumentech Word a formátovat je. Výukové programy pokrývají základní koncepty stylů tabulek, jako je vytváření, úprava a mazání stylů tabulek. Vysvětlují také, jak na tabulky aplikovat předdefinované a vlastní styly a jak formátovat buňky, ohraničení a další prvky tabulky.
@@ -40,14 +34,3 @@ Tyto návody pomohou vývojářům zvládnout základní techniky pro práci s t
 | [Definování podmíněného formátování](./define-conditional-formatting/) | Naučte se, jak definovat podmíněné formátování v dokumentech Wordu pomocí Aspose.Words pro .NET. Vylepšete vizuální atraktivitu a čitelnost svého dokumentu s naším průvodcem. |
 | [Nastavení formátování buněk tabulky](./set-table-cell-formatting/) | Vylepšete své dokumenty Word profesionálním formátováním buněk tabulky pomocí Aspose.Words pro .NET. Tento podrobný návod vám tento proces zjednoduší. |
 | [Nastavení formátování řádků tabulky](./set-table-row-formatting/) | Naučte se, jak nastavit formátování řádků tabulky v dokumentech Word pomocí Aspose.Words pro .NET s naším průvodcem. Ideální pro vytváření dobře formátovaných a profesionálních dokumentů. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

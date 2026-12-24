@@ -46,10 +46,6 @@ title: Word-dokumentum aláírása Java-ban az Aspose.Words segítségével – 
 url: /hu/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum aláírása Java‑val az Aspose.Words segítségével – Teljes útmutató
 
 Valaha is szükséged volt **Word dokumentum aláírására**, de nem tudtad, hogyan csináld Java‑ban? Nem vagy egyedül. Sok vállalati alkalmazásban igazolni kell egy dokumentum integritását, és a programozott megoldás órákat spórol meg a kézi munkával szemben. 
@@ -228,7 +224,6 @@ Mi a következő lépés? Próbálj meg időbélyeget hozzáadni, kísérletezz 
 
 Ha elakadsz, nyugodtan írj kommentet, vagy oszd meg, hogyan bővítetted ezt a példát a saját projektjeidben. Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak a bemutatóban bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási módok felfedezését segítik elő a saját projektjeidben.
@@ -236,8 +231,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódnak a bemutatóban bemutatott techn
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose Word 轉 PDF – 在 Java 中將 DOCX 轉換為 PDF](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

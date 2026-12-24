@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mapeamento XML de início de intervalo de tags de documento estruturado
 
 ## Introdução
@@ -128,14 +122,3 @@ Com certeza! Você pode mapear estruturas XML complexas para SDTs usando express
 
 ### Como posso remover uma parte XML de um documento?
 Você pode remover uma parte XML chamando o `Remove` método sobre o `CustomXmlParts` coleta, passando o `xmlPartId` da parte XML que você deseja remover.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

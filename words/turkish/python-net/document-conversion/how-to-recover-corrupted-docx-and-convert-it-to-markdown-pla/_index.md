@@ -39,10 +39,6 @@ title: Bozuk docx dosyasını nasıl kurtarır ve Aspose.Words ile markdown, dü
 url: /tr/python/document-conversion/how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk docx dosyalarını kurtarma ve Aspose.Words ile markdown, düz metin ve PDF'ye dönüştürme
 
 Eğer **bozuk docx** dosyalarını **kurtarmanız** gerekiyorsa, bu kılavuz size güvenilir, programatik bir yol gösterir. Python için Aspose.Words kullanarak hasar görmüş bir Word belgesini yükleyebilir, içeriğini çıkarabilir ve ardından **docx'i markdown'a dönüştürebilir**, **docx'i düz metne dönüştürebilir** veya sonucu PDF olarak kaydedebilirsiniz.
@@ -239,16 +235,9 @@ Aspose.Words tarafından sunulan seçeneklerle görüntü işleme, font gömme v
 
 ---
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Word'den LaTeX Dışa Aktarma – DOCX'i Markdown'a Dönüştürme](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [docx'i kurtarma – kurtarma modunu ayarla ve bozuk Word dosyalarını aç](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: C# と Aspose.Words で円グラフのスライスを分離する完全�
 url: /ja/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Words で円グラフのスライスを分離する – 完全ガイド
 
 C# を使って Word 文書内の **explode pie chart slice** を実現する方法を考えたことはありませんか？ あなただけではありません。営業資料を作成する場合でも、アンケート結果を可視化する場合でも、スライスを分離すると目を引く場所に注意を集められます。このチュートリアルでは、ドキュメントの読み込み、チャートの取得、最初のスライスの分離、ドーナツの穴の調整、さらにはチャートのデータポイントの変更まで、全工程を順に解説します。
@@ -236,8 +232,3 @@ Aspose.Words は数値を double として保存するため、ロケールに�
 - [Aspose.Words for .NET を使用して Word に縦棒グラフを挿入する](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET を使用して Word にシンプルな縦棒グラフを挿入する](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Aspose.Words for .NET で Word 文書にエリアチャートを挿入する](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

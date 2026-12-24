@@ -22,10 +22,6 @@ title: 破損したWord文書を読み込む – 問題を検出し、C#で損�
 url: /ja/net/programming-with-loadoptions/load-corrupted-word-document-detect-issues-recover-damaged-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損した Word ドキュメントの読み込み – 問題の検出と破損した docx の復元
 
 Word ファイルを開こうとして、突然読み込めず曖昧なエラーが出たことはありませんか？ あなただけではありません。**Load corrupted word document** は、ユーザーアップロードや自動パイプライン、レガシーアーカイブを扱う多くの開発者が直面するシナリオです。良いニュースは、Aspose.Words を使えば **detect corrupted word file** を瞬時に行い、処理を中止するか修復を試みるかを決められることです。このチュートリアルでは、ライブラリの `LoadOptions` を使用して *how to recover damaged docx* を実行する方法をステップバイステップで解説します — 外部ツールは不要です。
@@ -252,8 +248,3 @@ class RecoverDocx
 - **Advanced recovery** – `DocumentVisitor` を使用して修復されたドキュメントを走査し、関心のある要素（テーブル、画像など）だけを収集する。
 
 ぜひ試してみて、シナリオに合わせてリカバリオプションを調整し、ライブラリに重い処理を任せてください。問題が発生した場合はコメントを残すか、Aspose.Words API リファレンスで詳細なカスタマイズ方法を確認してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

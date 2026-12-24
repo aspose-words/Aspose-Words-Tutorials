@@ -35,10 +35,6 @@ title: Aspose.Words for Python'da bir şekle gölge nasıl ayarlanır
 url: /tr/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python'da bir şekle gölge ayarlama
 
 Bir çizim nesnesi için **gölge ayarlama** ihtiyacınız varsa, bu rehber tam süreci gösterir. Şekle nasıl gölge ekleyeceğinizi, gölgenin bulanıklığını, offset'ini ve rengini nasıl yapılandıracağınızı ve güncellenmiş belgeyi koddan çıkmadan nasıl kaydedeceğinizi göreceksiniz.
@@ -214,8 +210,3 @@ Artık Aspose.Words for Python kullanarak bir şekle **gölge ayarlama** için t
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve kendi projelerinizde ek API özelliklerini öğrenmenize ve alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
 - [Word'de şekle gölge ekleme – Tam Aspose.Words Kılavuzu](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

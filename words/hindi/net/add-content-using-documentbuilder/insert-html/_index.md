@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में HTML डालें
 
 ## परिचय
@@ -116,14 +110,3 @@ HTML को Word दस्तावेज़ में सम्मिलित 
 
 ### मैं और अधिक ट्यूटोरियल और उदाहरण कहां पा सकता हूं?  
 The [प्रलेखन](https://reference.aspose.com/words/net/) और [समर्थन मंच](https://forum.aspose.com/c/words/8) अधिक विस्तृत मार्गदर्शन और सामुदायिक सहायता के लिए ये बेहतरीन स्थान हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

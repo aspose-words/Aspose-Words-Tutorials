@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar campo de bloque de dirección de combinación de correspondencia mediante DOM
 
 ## Introducción
@@ -131,14 +125,3 @@ Puede obtener soporte de la comunidad y el equipo técnico de Aspose [aquí](htt
 
 ### ¿Puedo automatizar otros aspectos de los documentos de Word con Aspose.Words?
 ¡Por supuesto! Aspose.Words para .NET ofrece una amplia gama de funciones para automatizar la generación, edición, conversión y más de documentos. Descubre... [documentación](https://reference.aspose.com/words/net/) Para más detalles.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

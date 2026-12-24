@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le dossier des polices True Type
 
 ## Introduction
@@ -103,14 +97,3 @@ Oui, Aspose.Words vous permet d'intégrer des polices dans le document pour gara
 
 ### Dans quels formats puis-je enregistrer mon document ?
 Aspose.Words prend en charge une variété de formats, notamment PDF, DOCX, HTML, etc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

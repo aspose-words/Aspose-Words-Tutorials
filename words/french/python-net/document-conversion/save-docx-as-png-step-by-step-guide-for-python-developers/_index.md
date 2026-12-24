@@ -35,10 +35,6 @@ title: Enregistrer un docx en png – guide étape par étape pour les développ
 url: /fr/python/document-conversion/save-docx-as-png-step-by-step-guide-for-python-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un docx en png – tutoriel complet Python
 
 Si vous devez **enregistrer un docx en png**, ce guide vous accompagne tout au long du processus avec Aspose.Words for Python. Que vous construisiez une fonction d’aperçu de document ou que vous génériez des miniatures pour un système de gestion de contenu, vous verrez comment **convertir word en png**, contrôler la taille de sortie, et **exporter toutes les pages png** en un seul appel.
@@ -214,17 +210,10 @@ Vous savez maintenant comment **enregistrer un docx en png** avec Aspose.Words f
 
 Bon codage, et profitez de la flexibilité qu’Aspose.Words vous offre lorsque vous devez **enregistrer un docx en png** !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Set DPI When Converting Word to PNG – Complete C# Guide](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

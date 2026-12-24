@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스트림에서 라이센스 적용
 
 ## 소개
@@ -106,15 +100,3 @@ catch (Exception e)
 
 ###5. 웹 스트림 등 다른 소스의 라이선스를 적용할 수 있나요?
 네, 같은 원칙이 적용됩니다. 스트림에 라이선스 파일 데이터가 포함되어 있는지 확인하기만 하면 됩니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

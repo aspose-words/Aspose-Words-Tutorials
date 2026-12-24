@@ -25,10 +25,6 @@ title: Jak osadzać obrazy przy konwertowaniu DOCX na Markdown – Kompletny prz
 url: /pl/python/document-conversion/how-to-embed-images-when-converting-docx-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzać obrazy przy konwertowaniu DOCX na Markdown – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak osadzać obrazy** w pliku Markdown, który powstał z dokumentu Word? Nie jesteś sam. Wielu programistów napotyka problem przy konwertowaniu DOCX na Markdown i kończy z zepsutymi odnośnikami do obrazów. Dobra wiadomość? Kilka linijek Pythona i Aspose.Words pozwoli zachować każdy obraz, nawet jako Base64 data‑URI.
@@ -252,8 +248,3 @@ Chcesz pójść dalej? Wypróbuj następujące kroki:
 Śmiało eksperymentuj — może zastąpisz osadzanie Base64 odnośnikiem CDN dla dużych plików, albo dodasz OCR dla zeskanowanych obrazów. Granice nie istnieją, a Ty masz solidne podstawy.
 
 If you hit any sn
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

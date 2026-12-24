@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hủy liên kết Header Footer
 
 ## Giới thiệu
@@ -109,15 +103,3 @@ Hoàn toàn có thể! Aspose.Words cho .NET có thể được sử dụng vớ
 
 ### Tôi có thể tìm thêm tài liệu và hỗ trợ cho Aspose.Words dành cho .NET ở đâu?  
 Bạn có thể tìm thấy tài liệu toàn diện về [Trang tài liệu Aspose.Words cho .NET](https://reference.aspose.com/words/net/)và hỗ trợ có sẵn trên [Diễn đàn Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

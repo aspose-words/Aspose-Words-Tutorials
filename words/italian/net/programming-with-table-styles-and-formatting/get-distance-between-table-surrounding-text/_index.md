@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni la distanza tra il testo circostante la tabella
 
 ## Introduzione
@@ -104,14 +98,3 @@ Assolutamente! Aspose.Words supporta .NET Core e puoi usare lo stesso codice con
 
 ### Esistono limitazioni sui tipi di documento supportati da Aspose.Words?
 Aspose.Words supporta un'ampia gamma di formati di documento, tra cui DOCX, DOC, PDF, HTML e altri. Controlla il [documentazione](https://reference.aspose.com/words/net/) per un elenco completo dei formati supportati.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

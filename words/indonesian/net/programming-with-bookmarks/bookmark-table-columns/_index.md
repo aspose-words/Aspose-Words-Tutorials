@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tandai Kolom Tabel Dalam Dokumen Word
 
 ## Perkenalan
@@ -133,15 +127,3 @@ Anda bisa mendapatkan dukungan dari komunitas dan pakar Aspose dengan mengunjung
 
 ### Apakah ada versi uji coba Aspose.Words untuk .NET yang tersedia?
 Ya, Anda bisa mendapatkan uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

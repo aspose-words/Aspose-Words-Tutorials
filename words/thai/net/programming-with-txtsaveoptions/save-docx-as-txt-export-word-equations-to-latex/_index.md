@@ -22,10 +22,6 @@ title: บันทึก DOCX เป็น TXT – ส่งออกสมก�
 url: /th/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก DOCX เป็น TXT – ส่งออกสมการ Word เป็น LaTeX
 
 เคยต้องการ **save docx as txt** แต่กังวลว่าสมการที่ซับซ้อนของคุณจะหายไปหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหานี้เมื่อต้องดึง plain‑text จากไฟล์ Word และยังต้องการคณิตศาสตร์ในรูปแบบที่เครื่องมือ downstream เข้าใจ  
@@ -210,8 +206,3 @@ foreach (OfficeMath math in doc.GetChildNodes(NodeType.OfficeMath, true))
 ## ตัวอย่างเต็มรูปแบบ End‑to‑End (ไม่มีส่วนหาย)
 
 Below is the **entire
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

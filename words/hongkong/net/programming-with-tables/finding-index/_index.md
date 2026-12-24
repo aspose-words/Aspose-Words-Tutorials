@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 尋找索引
 
 ## 介紹
@@ -105,14 +99,3 @@ Aspose.Words 可以處理大量表格，但效能可能會根據文件複雜性�
 
 ### 我可以使用索引修改特定單元格的屬性嗎？
 是的，一旦您有了儲存格索引，您就可以輕鬆修改其屬性，例如文字、格式等。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

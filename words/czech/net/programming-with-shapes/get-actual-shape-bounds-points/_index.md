@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat body skutečných hranic tvaru
 
 ## Zavedení
@@ -99,14 +93,3 @@ Soubor `shape.AspectRatioLocked = true;` aby se při změně velikosti zachovaly
 
 ### Je možné získat hranice v jiných jednotkách než v bodech?
 Ano, body můžete převést na jiné jednotky, jako jsou palce nebo centimetry, pomocí příslušných převodních faktorů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

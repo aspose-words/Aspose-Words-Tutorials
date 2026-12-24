@@ -22,10 +22,6 @@ title: '줄 바꿈 유지: DOCX를 마크다운으로 변환'
 url: /ko/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 줄 바꿈 보존: DOCX를 Markdown으로 변환
 
 DOCX 파일을 Markdown으로 변환할 때 **줄 바꿈을 보존**해야 했던 적이 있나요? 흔히 겪는 문제—아름다운 Word 문서가 텍스트 벽으로 변하고, 의도된 빈 줄이 사라집니다. 좋은 소식은 몇 가지 간단한 설정만으로 모든 줄 바꿈, 심지어 빈 단락까지도 유지할 수 있다는 것입니다.
@@ -221,8 +217,3 @@ Console.WriteLine($"Document contains {emptyCount} empty paragraph(s).");
 ## 흔히 겪는 실수와 전문가 팁
 
 - **실수:** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

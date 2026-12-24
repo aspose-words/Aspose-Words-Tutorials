@@ -33,10 +33,6 @@ title: 如何在 C# 中将 Markdown 转换为 DOCX – 逐步指南
 url: /zh/net/programming-with-loadoptions/how-to-convert-markdown-to-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 markdown 转换为 docx – 完整编程指南
 
 如果您需要快速 **convert markdown to docx**，本指南将准确展示如何在 C# 中实现。通过配置 `LoadOptions` 以保留下划线格式，然后保存加载的内容，您只需三行代码即可 **save markdown as .docx**。
@@ -215,8 +211,3 @@ foreach (var mdFile in Directory.GetFiles(@"C:\Docs\MarkdownBatch", "*.md"))
 - [将文档保存为 DOCX – 使用 Java 将 Markdown 转换为 Word](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [如何使用 Aspose.Words for Java 将 docx 转换为 markdown](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [如何将 Word 保存为 PDF 并将 DOCX 转换为 Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

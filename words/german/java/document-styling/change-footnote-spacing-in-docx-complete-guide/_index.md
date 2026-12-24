@@ -37,10 +37,6 @@ title: Fußnotenabstand in DOCX ändern – Komplettanleitung
 url: /de/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fußnotenabstand in DOCX ändern – Vollständige Anleitung
 
 Haben Sie jemals **Fußnotenabstand ändern** in einem Word-Dokument nötig gehabt, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. Ob Sie eine Abschlussarbeit verfeinern oder einen Vertrag anpassen, den Fußnotentrennstrich genau richtig zu setzen, kann einen großen Unterschied machen.  
@@ -221,8 +217,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Ändern des asiatischen Absatzabstands und Einzügen in Word-Dokument](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Ändern des asiatischen Absatzabstands und Einzügen](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Ändern des asiatischen Absatzabstands und Einzügen](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

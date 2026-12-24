@@ -51,10 +51,6 @@ title: Aspose.Words를 사용하여 C#에서 일반 텍스트 컨트롤이 포�
 url: /ko/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Words를 사용하여 평문 텍스트 컨트롤이 포함된 Word 문서 만들기
 
 인터랙티브 필드가 포함된 **Word 문서 만들기**가 필요하다면, 이 가이드는 Aspose.Words 라이브러리를 사용해 **평문 텍스트 컨트롤**(구조화 문서 태그, SDT)을 삽입하는 방법을 보여줍니다. 튜토리얼을 마치면 사용자가 입력할 수 있는 제목이 있는 평문 텍스트 콘텐츠 컨트롤이 포함된 완전한 `.docx` 파일을 얻을 수 있습니다.
@@ -261,14 +257,8 @@ Document doc = new Document("Template.docx");
 
 ## 다음에 배워야 할 내용
 
-
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 한 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

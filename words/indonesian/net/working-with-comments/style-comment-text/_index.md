@@ -80,23 +80,11 @@ og_description: Lihat cara menambahkan komentar secara programatis dan memberi m
 og_image_alt: Tangkapan layar yang menampilkan dokumen Word dengan teks komentar yang bergaya yang dibuat menggunakan Aspose.Words untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Gaya Kustom pada Teks Komentar dalam Dokumen Word Menggunakan Aspose.Words untuk .NET
 Tutorial ini menunjukkan cara menggunakan Aspose.Words untuk .NET untuk secara programatis menambahkan komentar ke file Word dan kemudian menerapkan gaya paragraf khusus pada setiap paragraf komentar. Dengan menata teks komentar, Anda dapat memastikan semua catatan mengikuti merek perusahaan Anda tanpa pemformatan manual. Contoh ini mencakup pembuatan komentar, mendefinisikan gaya, dan menetapkan gaya tersebut ke setiap blok komentar.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -139,12 +127,3 @@ A: Mengembalikan setiap node `Comment` dalam pohon dokumen, termasuk balasan ber
 
 **Q: Jika saya menjalankan kode beberapa kali pada dokumen yang sama, apakah gaya "BrandComment" duplikat akan dibuat?**  
 A: Tidak, `document.Styles.Add` membuat gaya hanya jika gaya dengan nama tersebut belum ada; eksekusi selanjutnya akan menggunakan kembali gaya "BrandComment" yang sudah ada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

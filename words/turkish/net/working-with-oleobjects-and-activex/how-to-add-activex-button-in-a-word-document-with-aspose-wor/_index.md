@@ -58,10 +58,6 @@ title: Aspose.Words ile bir Word belgesine ActiveX düğmesi ekleme
 url: /tr/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile bir Word belgesine ActiveX düğmesi ekleme
 
 Oluşturulan bir Word dosyasına **ActiveX ekleme** denetimlerini eklemeniz gerekiyorsa, bu kılavuz size tam adımları gösterir. **ActiveX düğmesi eklemeyi** programlı olarak öğreneceksiniz, **boş Word belgesi oluşturma** ile başlayıp Microsoft Word'de açılabilecek bir dosya kaydetme ile sonlanacak.
@@ -218,8 +214,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Aspose.Words Kullanarak Başlık ve Altbilgi ile Word Belgesi Oluşturma](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words Kullanarak Tablo ile Word Belgesi Oluşturma](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: C# ile docx'i markdown'a dönüştürme – Tam Kılavuz
 url: /tr/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i markdown'e C# ile dönüştürme – Tam Kılavuz
 
 Hiç **docx'i markdown'e dönüştürmek** isterken saçınızı çekmek zorunda kaldınız mı? Tek başınıza değilsiniz. Birçok projede—statik site jeneratörleri, dokümantasyon boru hatları veya hızlı ön izlemeler gibi—bir Word dosyasını temiz Markdown'a dönüştürmeniz ve tüm resimleri doğru konumda tutmanız gerekir.
@@ -265,8 +261,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [docx'i markdown olarak kaydet – Görüntü Çıkarma ile Tam C# Kılavuzu](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [docx'i markdown'e Dönüştür – Adım Adım C# Kılavuzu](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

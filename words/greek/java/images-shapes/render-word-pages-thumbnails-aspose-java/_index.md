@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αποδώσετε σελίδες εγγράφων ως μικρογραφίες χρησιμοποιώντας το Aspose.Words για Java
 
 ## Εισαγωγή
@@ -215,13 +208,3 @@ A3: Ναι, ορίζοντας υποδείξεις απόδοσης όπως η
 
 **Ε4: Ποια είναι ορισμένα συνηθισμένα προβλήματα κατά την απόδοση εγγράφων;**
 A4: Συνήθη προβλήματα περιλαμβάνουν λανθασμένες διαδρομές εγγράφων, ανεπαρκή δικαιώματα ή περιορισμούς μνήμης. Βεβαιωθείτε ότι το περιβάλλον σας έχει ρυθμιστεί σωστά για βέλτιστη απόδοση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

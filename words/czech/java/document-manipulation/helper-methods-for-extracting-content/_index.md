@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pomocné metody pro extrakci obsahu v Aspose.Words pro Javu
-
 
 ## Úvod do pomocných metod pro extrakci obsahu v Aspose.Words pro Javu
 
@@ -171,14 +164,3 @@ Ano, formátování extrahovaného obsahu můžete přizpůsobit úpravou import
 ### Kde najdu další dokumentaci a příklady pro Aspose.Words pro Javu?
 
 Komplexní dokumentaci a příklady pro Aspose.Words pro Javu naleznete na webových stránkách Aspose. Navštivte [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) pro podrobnou dokumentaci a zdroje.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

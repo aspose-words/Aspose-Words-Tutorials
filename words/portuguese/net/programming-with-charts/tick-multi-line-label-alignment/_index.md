@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marque a opção Alinhamento de rótulos de várias linhas em um gráfico
 
 ## Introdução
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Etapa 1: configure seu diretório de documentos
 
 Antes de mais nada, precisamos especificar o caminho para o diretório do seu documento. É lá que seu documento do Word será salvo.
-
 
 Vamos definir o caminho para o diretório do seu documento. Substituir `"YOUR DOCUMENT DIRECTORY"` com o caminho real onde você deseja salvar seu documento.
 
@@ -133,14 +126,3 @@ Você pode obter suporte do [Fórum da comunidade Aspose](https://forum.aspose.c
 ### Quais são os requisitos de sistema para o Aspose.Words para .NET?
 
 O Aspose.Words para .NET requer um ambiente .NET. Os requisitos específicos do sistema podem ser encontrados em [documentação](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

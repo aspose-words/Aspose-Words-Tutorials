@@ -22,10 +22,6 @@ title: Πώς να ενσωματώσετε εικόνες σε Markdown από 
 url: /el/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε εικόνες σε Markdown από DOCX
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε εικόνες** ενώ μετατρέπετε ένα αρχείο Word σε ένα καθαρό έγγραφο Markdown; Δεν είστε μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν προβλήματα όταν οι εικόνες χάνονται ή φαίνονται θολές μετά τη μετατροπή. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε να διατηρήσετε κάθε εικόνα καθαρή, να εξάγετε μαθηματικά ως LaTeX και να καταλήξετε με ένα έτοιμο‑για‑δημοσίευση αρχείο `.md`.
@@ -218,8 +214,3 @@ $$
 Δοκιμάστε το, προσαρμόστε τις επιλογές, και αφήστε τα έγγραφα Markdown σας να φαίνονται τόσο επαγγελματικά όσο τα αρχικά αρχεία Word. Έχετε ερωτήσεις ή μια ιδιόρρυθμη περίπτωση; Αφήστε ένα σχόλιο—καλή κωδικοποίηση!
 
 ![παράδειγμα ενσωμάτωσης εικόνων](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Sisipkan Bentuk Persegi Panjang di Java – Kelompokkan dan Atur Posisi B
 url: /id/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Bentuk Persegi Panjang di Java – Mengelompokkan dan Menentukan Posisi Bentuk
 
 Pernah butuh **insert rectangle shape** ke dalam dokumen Word saat menulis kode Java? Anda bukan satu-satunya—pengembang yang membuat laporan, faktur, atau templat khusus sering menemui hal ini. Kabar baiknya, dengan beberapa baris Aspose.Words for Java Anda dapat **insert rectangle shape**, **set shape size**, **position shape**, dan bahkan **how to group shapes** sehingga mereka bergerak sebagai satu unit.
@@ -184,8 +180,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

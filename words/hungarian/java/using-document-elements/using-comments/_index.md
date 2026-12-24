@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megjegyzések használata az Aspose.Words Java-ban
-
 
 A dokumentumfeldolgozás világában a dokumentumokhoz fűzött megjegyzések alapvető funkció lehet. Lehetővé teszi az együttműködést, a visszajelzést és a tartalommal kapcsolatos megjegyzéseket. Az Aspose.Words for Java egy robusztus és sokoldalú API-t biztosít a dokumentumokkal való munkához, és ebben a lépésről lépésre bemutató útmutatóban megvizsgáljuk, hogyan használhatók a megjegyzések az Aspose.Words for Java-ban.
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. Következtetés
 Ebben az oktatóanyagban megtanultuk, hogyan használhatunk megjegyzéseket az Aspose.Words for Java programban. Mostantól dinamikus dokumentumokat hozhatunk létre magyarázatokkal és megjegyzésekkel, ami javítja az együttműködést és a dokumentumok érthetőségét.
 
@@ -96,15 +88,3 @@ Az Aspose.Words for Java lehetővé teszi különböző hosszúságú megjegyzé
 ### 5. Hol férhetek hozzá az Aspose.Words for Java-hoz?
 
 Most, hogy átfogó ismeretekkel rendelkezel a megjegyzésekkel való munkáról az Aspose.Words for Java programban, könnyedén elkezdhetsz dinamikus és informatív dokumentumokat létrehozni. Jó kódolást!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

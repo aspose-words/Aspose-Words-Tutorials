@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tipo de controle preferido em documento do Word
 
 ## Introdução
@@ -119,15 +113,3 @@ Você pode encontrar documentação detalhada e exemplos em [Página de document
 
 ### Existe uma avaliação gratuita disponível do Aspose.Words para .NET?
 Sim, você pode baixar uma versão de teste gratuita do [Site Aspose](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

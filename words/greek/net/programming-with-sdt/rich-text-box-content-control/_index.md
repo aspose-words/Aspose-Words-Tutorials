@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος περιεχομένου πλαισίου εμπλουτισμένου κειμένου
 
 ## Εισαγωγή
@@ -129,15 +123,3 @@ doc.Save(dataDir + "WorkingWithSdt.RichTextBoxContentControl.docx");
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Words για να τροποποιήσω υπάρχοντα έγγραφα;
 Ναι, το Aspose.Words σάς επιτρέπει να ανοίγετε, να τροποποιείτε και να αποθηκεύετε υπάρχοντα έγγραφα του Word, συμπεριλαμβανομένης της προσθήκης ή ενημέρωσης SDT.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

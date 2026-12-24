@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置压缩级别
 
 ## 介绍
@@ -132,15 +126,3 @@ Aspose.Words for .NET 提供多种压缩级别，包括“普通”、“最大�
 ### 如果遇到问题，我可以在哪里获得支持？
 
 您可以通过访问 Aspose 社区获得支持 [支持论坛](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

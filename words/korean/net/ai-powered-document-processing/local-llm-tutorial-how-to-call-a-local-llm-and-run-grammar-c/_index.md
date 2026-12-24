@@ -53,10 +53,6 @@ title: 로컬 LLM 튜토리얼 – 로컬 LLM을 호출하고 문법 검사를 �
 url: /ko/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Local LLM 튜토리얼 – 로컬 LLM 호출 및 문법 검사 실행
 
 클라우드에 아무것도 보내지 않고 Word 파일에서 **문법 검사 실행**을 수행하는 방법이 궁금하셨나요? 이 **local llm tutorial**에서는 자체 호스팅된 대형 언어 모델을 연결하고, `.docx` 파일을 로드한 뒤 AI가 문장을 정리하도록 합니다. API 키도 없고 외부 트래픽도 없으며—오직 여러분의 머신이 모든 작업을 수행합니다.
@@ -261,8 +257,3 @@ The following tutorials cover closely related topics that build on the technique
 - [인코딩으로 Word 문서 로드](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Word 문서에서 암호화된 파일 로드](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [손상된 DOCX 복구 – Word 문서 열기 및 로드](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

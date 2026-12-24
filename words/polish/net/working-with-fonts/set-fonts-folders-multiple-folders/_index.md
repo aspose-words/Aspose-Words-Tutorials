@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw foldery czcionek Wiele folderów
 
 ## Wstęp
@@ -109,14 +103,3 @@ Nie ma ścisłego limitu liczby folderów czcionek. Należy jednak pamiętać o 
 
 ### Jak mogę sprawdzić, jakie czcionki są używane w moim dokumencie?
 Możesz użyć `FontSettings.GetFontsSources` metoda pobierania i sprawdzania źródeł czcionek aktualnie ustawionych w dokumencie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

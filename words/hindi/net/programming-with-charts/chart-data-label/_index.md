@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट डेटा लेबल अनुकूलित करें
 
 ## परिचय
@@ -141,15 +135,3 @@ Aspose.Words for .NET एक शक्तिशाली दस्तावे�
 
 ### मुझे .NET के लिए Aspose.Words का समर्थन कहां मिल सकता है?
 आप यहां जा सकते हैं [सहयता मंच](https://forum.aspose.com/c/words/8) Aspose समुदाय और विशेषज्ञों से सहायता और सहयोग के लिए।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

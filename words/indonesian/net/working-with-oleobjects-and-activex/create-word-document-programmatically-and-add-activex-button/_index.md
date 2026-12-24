@@ -50,10 +50,6 @@ title: Buat dokumen Word secara programatis dan tambahkan tombol ActiveX
 url: /id/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word secara programatis dan tambahkan tombol ActiveX
 
 Jika Anda perlu **membuat dokumen Word secara programatis**, panduan ini akan memandu Anda melalui seluruh proses dengan Aspose.Words untuk .NET. Anda juga akan belajar cara **menambahkan elemen kontrol activex word** dan **menyisipkan objek tombol perintah activex** dalam satu contoh yang berdiri sendiri.
@@ -223,8 +219,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Buat Dokumen Word dengan Header dan Footer Menggunakan Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Sisipkan Gambar Inline dalam Dokumen Word menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

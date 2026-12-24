@@ -46,10 +46,6 @@ title: Cómo crear un gráfico de columnas en Python con Aspose.Words
 url: /es/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un gráfico de columnas en Python con Aspose.Words
 
 Si necesitas crear un gráfico de columnas en Python, esta guía muestra el código exacto y el razonamiento que necesitas. Usando la API de gráficos de Aspose.Words, puedes definir dimensiones precisas, aplicar un estilo incorporado y exportar el resultado sin salir de Python.
@@ -184,8 +180,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

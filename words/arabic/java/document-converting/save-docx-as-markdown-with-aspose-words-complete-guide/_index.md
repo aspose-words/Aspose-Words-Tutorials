@@ -22,10 +22,6 @@ title: حفظ ملف docx كملف markdown باستخدام Aspose.Wo
 url: /ar/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ markdown – دليل البرمجة الكامل
 
 هل احتجت يومًا إلى **حفظ docx كـ markdown** لكنك لم تكن متأكدًا أي مكتبة ستحافظ على المعادلات الخاصة بك؟ لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عند نقل المحتوى المستند إلى Word إلى مولدات المواقع الثابتة أو بوابات الوثائق.  
@@ -204,8 +200,3 @@ public class DocxToMarkdown {
 برمجة سعيدة، ولتظل وثائقك دائمًا متزامنة!  
 
 ![مثال على حفظ docx كـ markdown](https://example.com/images/save-docx-as-markdown.png "توضيح تحويل ملف Word إلى markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

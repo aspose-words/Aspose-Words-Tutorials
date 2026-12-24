@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Di chuyển đến Header Footers trong tài liệu Word
 
 ## Giới thiệu
@@ -125,15 +119,3 @@ Bạn có thể sử dụng bảng, hình ảnh và nhiều tùy chọn định 
 
 ### Tôi có thể tìm thêm ví dụ và hướng dẫn ở đâu?
 Kiểm tra các [tài liệu](https://reference.aspose.com/words/net/) và [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8) để biết thêm ví dụ và nhận được sự hỗ trợ của cộng đồng.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

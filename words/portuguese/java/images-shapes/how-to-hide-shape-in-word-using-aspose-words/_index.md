@@ -72,10 +72,6 @@ title: Como ocultar forma no Word usando Aspose.Words
 url: /pt/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como ocultar forma no Word usando Aspose.Words
 
 Se você precisar **ocultar forma no Word** ao gerar documentos programaticamente, o Aspose.Words torna isso simples. Neste guia você verá exatamente como criar um documento Word aspose, inserir forma retangular word, e então ocultar essa forma para que não apareça no layout. O exemplo completo e executável é fornecido para que você possa copiar‑colar no seu IDE e ver o resultado imediatamente.
@@ -287,8 +283,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Criar um documento Word programaticamente, adicionar e ocultar uma forma em Java usando Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Como ocultar forma em um documento Word usando Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Criar um documento Word .docx em branco e adicionar uma forma retangular oculta com Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

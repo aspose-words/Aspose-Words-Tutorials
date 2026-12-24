@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế bằng Regex
 
 ## Giới thiệu
@@ -111,14 +105,3 @@ Mặc dù Aspose.Words không cung cấp tính năng xem trước trực tiếp,
 
 ### Tôi có thể sử dụng Aspose.Words cho .NET trong các ứng dụng web không?  
 Có, Aspose.Words for .NET rất linh hoạt và có thể được sử dụng trong nhiều loại ứng dụng khác nhau, bao gồm ứng dụng web, máy tính để bàn và ứng dụng đám mây.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,23 +62,11 @@ og_description: Aspose.Words for .NET을 사용하여 프로그래밍 방식으�
 og_image_alt: Aspose.Words for .NET을 사용해 만든 스타일이 적용된 주석 텍스트가 포함된 Word 문서의 스크린샷
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서의 주석 텍스트에 사용자 정의 스타일 적용
 이 튜토리얼은 Aspose.Words for .NET을 사용하여 Word 파일에 프로그래밍 방식으로 주석을 추가하고 각 주석 단락에 사용자 정의 단락 스타일을 적용하는 방법을 보여줍니다. 주석 텍스트에 스타일을 적용하면 모든 의견이 수동 서식 없이도 기업 브랜드에 맞게 표시됩니다. 예제에서는 주석 만들기, 스타일 정의, 그리고 해당 스타일을 각 주석 블록에 할당하는 과정을 다룹니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: `true` 인자를 사용해 재귀적으로 검색하기 때문에 문서 트�
 
 **Q: 같은 문서에 코드를 여러 번 실행하면 중복된 \"BrandComment\" 스타일이 생성되나요?**  
 A: 아니요, `document.Styles.Add`는 해당 이름의 스타일이 이미 존재하지 않을 때만 새 스타일을 만들며, 이후 실행에서는 기존 \"BrandComment\" 스타일을 재사용합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

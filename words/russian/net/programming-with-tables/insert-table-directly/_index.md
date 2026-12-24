@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить таблицу напрямую
 
 ## Введение
@@ -155,14 +149,3 @@ doc.Save(dataDir + "WorkingWithTables.InsertTableDirectly.docx");
 
 ### Что делать, если мне нужна поддержка при использовании Aspose.Words для .NET?
 Для получения поддержки вы можете посетить [Форум Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

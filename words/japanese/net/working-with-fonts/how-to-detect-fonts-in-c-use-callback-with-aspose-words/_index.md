@@ -20,10 +20,6 @@ title: C#でフォントを検出する方法 – Aspose.Wordsでコールバッ
 url: /ja/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でフォントを検出する方法 – Aspose.Words のコールバックを使用
 
 Word 文書内のフォントをプログラムで **検出する方法** が必要で、変換後に文字が変に見えることに悩んだことはありませんか？ 同じ悩みを抱える方は多いです。請求書ジェネレータ、レポートエクスポーター、バッチ処理パイプラインなど、実務の多くのプロジェクトでフォントが欠如していると、デバッグが困難なレイアウトの不具合が静かに発生します。  
@@ -314,8 +310,3 @@ No missing fonts detected.
 ## まとめ
 
 本稿では、Aspose.Words にカスタム警告コールバックを組み込むことで **Word 文書内のフォントを検出** する方法を解説しました。この手法は軽量で、以下の要件を満たします
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

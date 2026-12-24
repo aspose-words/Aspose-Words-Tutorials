@@ -35,10 +35,6 @@ title: C#でAspose.Wordsを使用して非表示シェイプのdocxを作成す�
 url: /ja/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用した C# で非表示シェイプ DOCX の作成方法
 
 プログラムで **create hidden shape docx** ファイルを作成する必要がある場合、このチュートリアルでは Aspose.Words for .NET を使用した正確な手順を示します。**set shape fill color** を使用して編集時にシェイプを表示させ、次に **hide shape in Word document** でエンドユーザーが非表示オブジェクトを表示しない限りシェイプが見えないようにする方法を紹介します。
@@ -166,8 +162,3 @@ Word を開かずにシェイプが確実に非表示であることを確認し
 
 - [Aspose.Words を使用した Word の矩形シェイプ作成 – ステップバイステップガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Aspose.Words for .NET を使用した Word 文書へのグループシェイプ作成](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

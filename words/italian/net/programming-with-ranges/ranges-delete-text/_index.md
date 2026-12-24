@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intervalli Elimina testo nel documento Word
 
 ## Introduzione
@@ -110,14 +104,3 @@ Se non hai salvato il documento dopo aver eliminato il testo, puoi ricaricarlo p
 ### Posso eliminare il testo da più sezioni contemporaneamente?
 
 Sì, puoi scorrere più sezioni e utilizzare il `Range.Delete` metodo per eliminare il testo da ogni sezione.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

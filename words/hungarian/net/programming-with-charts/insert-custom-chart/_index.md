@@ -77,23 +77,11 @@ og_description: Cserélje le a diagram alapértelmezett adatait a saját tömbj�
 og_image_alt: Képernyőkép, amely egy Aspose.Words for .NET használatával létrehozott egyéni oszlopdiagramot tartalmazó Word dokumentumot mutat
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni oszlopdiagram beszúrása Word dokumentumba az Aspose.Words for .NET használatával
 Ez a bemutató végigvezet a Word dokumentum létrehozásán, egy oszlopdiagram beszúrásán, az alapértelmezett adatok törlésén, és a diagram testreszabott értékekkel való feltöltésén egy kétdimenziós tömbből – minden sort egy sorozathoz, minden oszlopot egy kategóriához rendelve. Megmutatja továbbá, hogyan adhat hozzá diagramcímet a fájl mentése előtt. Kövesse a lépéseket, hogy teljesen testreszabott diagramot hozzon létre közvetlenül a Word fájljában.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: Állítsa be az `InsertChart` által visszaadott `Shape` `Width` és `Height`
 
 **Q: Van gyors módja annak, hogy adatcímkéket jelenítsen meg a diagram minden oszlopán?**  
 A: Állítsa be minden sorozatnál a `chartObj.Series[i].HasDataLabel = true;` értéket a hozzáadás után, vagy iteráljon a `chartObj.Series` elemein, és engedélyezze a `HasDataLabel` tulajdonságot az értékek megjelenítéséhez a diagramon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Word als Markdown speichern – Mathematik nach LaTeX exportieren mit Jav
 url: /de/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word als Markdown speichern – Mathematik nach LaTeX exportieren mit Java
 
 Haben Sie jemals **Word als Markdown speichern** müssen, aber befürchtet, dass Ihre Gleichungen zu einem wirren Durcheinander werden? Sie sind nicht allein. In diesem Leitfaden zeigen wir Ihnen **wie man Mathematik exportiert** aus einer `.docx`‑Datei direkt nach LaTeX, während der Rest des Dokuments zu sauberem Markdown wird.
@@ -213,8 +209,3 @@ Haben Sie Fragen oder eine knifflige Gleichung, die nicht wie erwartet gerendert
 - [Wie man LaTeX aus Word exportiert: DOCX zu Markdown konvertieren & als PDF speichern](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [DOCX zu Markdown konvertieren – Mathematische Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Wie man Word zu PDF konvertiert mit Aspose.Words für Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

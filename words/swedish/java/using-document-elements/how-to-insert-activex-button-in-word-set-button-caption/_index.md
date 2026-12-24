@@ -34,10 +34,6 @@ title: Hur man infogar en ActiveX‑knapp i Word – Ställ in knapptext
 url: /sv/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar en ActiveX‑knapp i Word – Ange knapptext
 
 Har du någonsin undrat **hur man infogar ActiveX**‑kontroller i en Word‑fil utan att öppna UI‑gränssnittet? Du är inte ensam. I många företagsapplikationer behöver du en klickbar knapp som kör ett makro, och att göra det programatiskt sparar timmar. Den här guiden visar dig exakt **hur man infogar ActiveX** CommandButton med Aspose.Words för Java, och—ja—hur man **ställer in knapptext** så att användaren vet vad som ska klickas på.
@@ -224,8 +220,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Infoga inbäddad bild i Word‑dokument med Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Infoga en bild i Word‑dokumentets sidhuvud | Aspose.Words för .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

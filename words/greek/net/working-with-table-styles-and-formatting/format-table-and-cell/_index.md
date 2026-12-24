@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word με προσαρμοσμένα περιγράμματα πίνακα και σκίαση
 
 Αυτό το παράδειγμα δείχνει πώς να χρησιμοποιήσετε το Aspose.Words για .NET για να δημιουργήσετε ένα έγγραφο του Word που περιλαμβάνει έναν πίνακα με προσαρμοσμένα στυλ περιγράμματος και σκίασης για τα κελιά του. Θα μάθετε να αρχικοποιείτε ένα έγγραφο, να ορίζετε περιγράμματα πίνακα, να εφαρμόζετε χρώματα φόντου σε μεμονωμένα κελιά και να αποθηκεύετε το έγγραφο σε μορφή DOCX.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 1. Λήψη του Aspose.Words για .NET: Επισκεφθείτε το [Ιστότοπος Aspose](https://www.aspose.com) και κατεβάστε την τελευταία έκδοση του Aspose.Words για .NET.
 2. Προσθήκη αναφοράς: Στο έργο .NET, προσθέστε μια αναφορά στο αρχείο DLL Aspose.Words.
@@ -43,12 +31,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

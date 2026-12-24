@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formulärfält Hämta formulärfältsamling
 
 ## Introduktion
@@ -105,14 +99,3 @@ Dokumentationen för Aspose.Words för .NET finns här [här](https://reference.
 
 ### Hur får jag support för Aspose.Words för .NET?
 Du kan få support för Aspose.Words för .NET via deras supportforum. [här](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

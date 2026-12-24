@@ -37,10 +37,6 @@ title: Agregar control de contenido en un documento de Word con Aspose.Words
 url: /es/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir control de contenido en documento Word con Aspose.Words
 
 Si necesitas **añadir control de contenido en documento Word** de forma programática, este tutorial te muestra exactamente cómo hacerlo con Aspose.Words para .NET. Ya sea que estés creando un servicio de generación de documentos o automatizando la creación de formularios, aprenderás a insertar una Etiqueta de Documento Estructurado (SDT) de texto plano y a darle un título significativo.
@@ -222,17 +218,10 @@ Ahora sabes cómo **añadir control de contenido en documento Word** con Aspose.
 
 Experimenta con el código, adáptalo a tu propio flujo de generación de formularios y disfruta del poder de la automatización programática de Word.
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

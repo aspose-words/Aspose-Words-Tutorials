@@ -7,15 +7,7 @@ weight: 12
 url: /java/document-styling/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Styling
-
 
 Aspose.Words for Java provides powerful tools for document styling, allowing developers to enhance the appearance and layout of their documents with ease. In these comprehensive tutorials, we will delve into the art of document styling using Aspose.Words for Java, focusing on various formatting options to create visually appealing and professional documents. From adjusting font styles, colors, and sizes to customizing paragraph spacing and alignment, these tutorials cover the full spectrum of document styling possibilities. Whether you are a beginner or an experienced developer, these step-by-step guides will empower you to master document styling and take your document processing skills to the next level.
 
@@ -60,13 +52,3 @@ Learn how to style footnotes in Java Word documents using Aspose.Words. Step-by-
 Learn how to change footnote spacing in DOCX using Aspose.Words for Java. Step-by-step guide with source code examples.
 ### [How to edit footnote in Java with Aspose.Words](./how-to-edit-footnote-in-java-with-aspose-words/)
 Learn how to edit footnotes in Word documents using Aspose.Words for Java with code examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

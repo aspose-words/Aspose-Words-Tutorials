@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elenco Mantieni Formattazione Origine
 
 ## Introduzione
@@ -94,14 +88,3 @@ Aspose.Words fornisce API efficienti per la manipolazione dei documenti, ottimiz
 
 ### Dove posso trovare altri esempi e documentazione?
 Puoi esplorare altri esempi e documentazione dettagliata su [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

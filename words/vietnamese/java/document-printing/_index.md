@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In tài liệu
-
 
 In tài liệu là một khía cạnh thiết yếu của xử lý văn bản và xử lý tài liệu, và Aspose.Words for Java cung cấp các tính năng mạnh mẽ để tạo điều kiện in tài liệu hiệu quả. Các hướng dẫn in tài liệu này sử dụng Aspose.Words for Java cung cấp hướng dẫn toàn diện về cách in tài liệu theo chương trình, cho phép các nhà phát triển tự động hóa và hợp lý hóa quy trình in. Với trọng tâm là in tài liệu, xử lý văn bản và xử lý tài liệu, các hướng dẫn này trang bị cho các nhà phát triển kiến thức và kỹ năng để nâng cao quy trình quản lý tài liệu của họ.
 
@@ -42,13 +35,3 @@ Tìm hiểu cách in tài liệu tùy chỉnh dễ dàng với Aspose.Words for 
 Tìm hiểu cách in các trang cụ thể từ tài liệu Word bằng Aspose.Words cho Java. Hướng dẫn từng bước dành cho nhà phát triển Java.
 ### [In tài liệu với PrintDialog](./print-document-printdialog/)
 Tìm hiểu cách in tài liệu bằng Aspose.Words for Java với PrintDialog. Tùy chỉnh cài đặt, in các trang cụ thể và nhiều hơn nữa trong hướng dẫn từng bước này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

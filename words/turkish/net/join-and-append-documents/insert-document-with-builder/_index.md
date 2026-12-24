@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oluşturucu ile Belge Ekle
 
 ## giriiş
@@ -130,14 +124,3 @@ Kesinlikle! Açıklanan yöntem, belge işleme görevlerini otomatikleştirmek i
 
 ### Daha fazla kaynak ve desteği nerede bulabilirim?  
 Daha fazla bilgi için şuraya bakabilirsiniz: [belgeleme](https://reference.aspose.com/words/net/)veya ziyaret edin [destek forumu](https://forum.aspose.com/c/words/8) yardım için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

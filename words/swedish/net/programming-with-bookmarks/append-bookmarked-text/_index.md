@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bokmärkt text i Word-dokument
 
 ## Introduktion
@@ -130,14 +124,3 @@ Ja, du kan lägga till texten på valfri position genom att navigera till önska
 
 ### Vad händer om jag behöver lägga till text från ett bokmärke i ett nytt avsnitt?
 Du kan skapa ett nytt avsnitt i måldokumentet och lägga till texten där.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

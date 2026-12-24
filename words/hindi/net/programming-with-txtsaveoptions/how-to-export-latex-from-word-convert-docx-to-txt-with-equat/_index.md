@@ -25,10 +25,6 @@ title: Word से LaTeX निर्यात कैसे करें – स
 url: /hi/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से LaTeX निर्यात कैसे करें – समीकरणों के साथ DOCX को TXT में बदलें
 
 क्या आपने कभी सोचा है **LaTeX को कैसे निर्यात करें** को Word दस्तावेज़ से बिना प्रत्येक फ़ॉर्मूला को मैन्युअली कॉपी किए निर्यात करने के बारे में? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को तब रुकावट आती है जब उन्हें *.docx* से समीकरण निकालकर LaTeX‑aware पाइपलाइन में फीड करना पड़ता है।  
@@ -217,8 +213,3 @@ Aspose मूल रूप से `.tex` राइटर प्रदान न�
 ---
 
 ![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

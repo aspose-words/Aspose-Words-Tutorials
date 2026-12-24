@@ -34,10 +34,6 @@ title: Скрыть изображение в Word – пошаговое ру�
 url: /ru/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрыть изображение в Word – пошаговое руководство на Java с Aspose
 
 Если вам нужно **скрыть изображение в Word** программно, это руководство покажет полное решение. Вы увидите, как найти картинку, установить флаг скрытия и записать обновлённый файл обратно на диск.
@@ -176,8 +172,3 @@ public class HidePictureExample {
 - [Скрыть ось диаграммы в документе Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Показать/скрыть содержимое закладки в документе Word](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Вставить встроенное изображение в документ Word с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

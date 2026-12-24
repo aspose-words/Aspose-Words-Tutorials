@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить раздел Word Content
 
 ## Введение
@@ -133,13 +127,3 @@ Aspose.Words for .NET предлагает широкий спектр функ�
 ## 5. Могу ли я работать с другими типами документов с помощью Aspose.Words для .NET?
 
 Да, Aspose.Words для .NET поддерживает различные форматы документов, включая DOCX, DOC, RTF, HTML, PDF и другие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

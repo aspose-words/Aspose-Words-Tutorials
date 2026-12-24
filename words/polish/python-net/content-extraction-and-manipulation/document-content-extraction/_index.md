@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektywne wyodrębnianie treści z dokumentów Word
-
 
 ## Wstęp
 
@@ -122,14 +115,3 @@ Tak, możesz wyodrębnić treść zarówno z nagłówka, jak i stopki, używają
 ### Gdzie mogę znaleźć więcej informacji o Aspose.Words dla języka Python?
 
 Aby uzyskać pełną dokumentację i odniesienia, odwiedź stronę [Tutaj](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

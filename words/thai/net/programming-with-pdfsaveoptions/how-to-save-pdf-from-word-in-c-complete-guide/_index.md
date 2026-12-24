@@ -22,10 +22,6 @@ title: วิธีบันทึก PDF จาก Word ใน C# – คู่
 url: /th/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก PDF จาก Word ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **how to save PDF** โดยตรงจากเอกสาร Word โดยไม่ต้องเปิด Microsoft Word ก่อนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามเรื่องนี้เมื่อจำเป็นต้องทำการสร้างรายงานอัตโนมัติ, การสร้างใบแจ้งหนี้, หรืองานประมวลผลเป็นชุดใด ๆ ในบทแนะนำนี้ เราจะพาคุณผ่านโซลูชันที่ใช้งานได้จริงซึ่งไม่เพียงแสดงให้คุณเห็น **how to save PDF** แต่ยังครอบคลุม **convert word to pdf**, **save docx as pdf**, **create accessible pdf**, และ **add tags to pdf** ด้วยไลบรารี Aspose.Words
@@ -187,8 +183,3 @@ options.Compliance = PdfCompliance.PdfA1b;
 พร้อมก้าวต่อไปหรือยัง? ลองนำสคริปต์นี้ไปผสานใน ASP.NET Core API เพื่อให้ผู้ใช้สามารถอัปโหลดไฟล์ DOCX และรับ PDF ที่มีแท็กได้ทันที. หรือสำรวจฟีเจอร์อื่นของ Aspose.Words—เช่น watermark, digital signature, หรือ OCR—to further enrich your document pipeline.
 
 Happy coding, and may your PDFs always be both beautiful *and* accessible!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

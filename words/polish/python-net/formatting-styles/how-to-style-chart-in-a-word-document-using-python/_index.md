@@ -35,10 +35,6 @@ title: Jak stylizować wykres w dokumencie Word przy użyciu Pythona
 url: /pl/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stylizować wykres w dokumencie Word przy użyciu Pythona
 
 Jeśli potrzebujesz **jak stylizować wykres** w pliku Word, ten samouczek pokaże Ci dokładne kroki. Po przeczytaniu pierwszych dwóch zdań będziesz wiedział, jak wczytać dokument Word przy użyciu Pythona, pobrać wykres i zastosować predefiniowany styl wykresu. To rozwiązanie działa z biblioteką Aspose.Words for Python i nie wymaga ręcznej edycji dokumentu.
@@ -211,8 +207,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

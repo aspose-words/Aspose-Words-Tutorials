@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام علامات الوصل في Aspose.Words لـ Java
-
 
 في عالم معالجة المستندات، تلعب الدقة والجماليات دورًا حيويًا. عند إنشاء مستندات بلغات مختلفة، تُصبح إضافة الواصلة أمرًا بالغ الأهمية. تضمن إضافة الواصلة فصل الكلمات بشكل صحيح في نهاية الأسطر، مما يحافظ على سهولة قراءة المستند ومظهره. في هذا البرنامج التعليمي، سنستكشف كيفية استخدام إضافة الواصلة في Aspose.Words لجافا لتحسين جودة مستنداتك.
 
@@ -85,14 +78,3 @@ doc.save(outPath + "WorkingWithHyphenation.LoadHyphenationDictionaryForLanguage.
 ### 5. كيف يمكنني الوصول إلى Aspose.Words لـ Java؟
 
 للحصول على إمكانية الوصول إلى Aspose.Words لـ Java، [انقر هنا](https://purchase.aspose.com/buy). استمتع بقوة معالجة المستندات في تطبيقات Java الخاصة بك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

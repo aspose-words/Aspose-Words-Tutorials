@@ -22,15 +22,6 @@ title: Jak osadzać obrazy w Markdown z DOCX
 url: /pl/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawiać obrazy w Markdown z DOCX
 
 Zastanawiałeś się kiedyś **jak wstawiać obrazy** podczas konwersji pliku Word na czysty dokument Markdown? Nie jesteś jedyny — programiści często napotykają problem, gdy obrazy znikają lub są rozmyte po konwersji. Dobra wiadomość? Kilka linijek C# pozwoli zachować każdy obraz w wysokiej jakości, wyeksportować równania jako LaTeX i otrzymać gotowy do publikacji plik `.md`.
@@ -231,8 +222,3 @@ Jeśli chcesz iść dalej, rozważ:
 Wypróbuj, dostosuj opcje i spraw, by Twoje dokumenty Markdown wyglądały tak samo dopracowanie jak oryginalne pliki Word. Masz pytania lub nietypowy przypadek? zostaw komentarz — miłego kodowania!  
 
 ![przykład wstawiania obrazów](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

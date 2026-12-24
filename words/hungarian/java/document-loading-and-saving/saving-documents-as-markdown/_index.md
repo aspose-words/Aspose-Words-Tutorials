@@ -10,12 +10,6 @@ url: /hu/java/document-loading-and-saving/saving-documents-as-markdown/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Markdown-t az Aspose.Words for Java-val
 
 ## Bevezetés a Markdown exportálásába az Aspose.Words for Java-ban
@@ -180,11 +174,3 @@ V: További példákért, dokumentációért és részletes információkért az
 **Utolsó frissítés:** 2025-12-22  
 **Tesztelve ezzel:** Aspose.Words for Java 24.12 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

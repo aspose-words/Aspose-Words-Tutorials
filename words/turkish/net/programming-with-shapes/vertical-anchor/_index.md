@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dikey Çapa
 
 ## giriiş
@@ -111,14 +105,3 @@ Kesinlikle! Sadece kullan `TextBoxAnchor.Center` metni metin kutusu içinde dike
 
 ### Aspose.Words for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 Şuna bir göz atın: [Aspose.Words Belgeleri](https://reference.aspose.com/words/net/) Daha detaylı bilgi ve rehberler için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

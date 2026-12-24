@@ -26,10 +26,6 @@ title: spara docx som markdown – Snabb Python‑guide för att exportera ekvat
 url: /sv/python/document-conversion/save-docx-as-markdown-quick-python-guide-to-export-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # spara docx som markdown – Konvertera Word till Markdown med LaTeX‑ekvationer
 
 Har du någonsin behövt **spara docx som markdown** men fastnat på matte‑delen? Du är inte ensam—utvecklare kämpar ofta med att bevara ekvationer när de går från Word till rena textformat. Den goda nyheten? Med Aspose.Words för Python kan du **konvertera word till markdown** och få varje Office Math‑objekt renderat som LaTeX i ett smidigt körning.
@@ -207,8 +203,3 @@ Har du frågor om licensiering, hantering av inbäddade bilder, eller hur du int
 ![exempel på spara docx som markdown](image.png){: .img-fluid alt="illustration av arbetsflöde för spara docx som markdown"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

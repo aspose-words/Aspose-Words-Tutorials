@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopteksten en voetteksten kopiëren van vorige sectie
 
 ## Invoering
@@ -115,14 +109,3 @@ Uitgebreide documentatie vindt u op de [Aspose.Words API-documentatiepagina](htt
 ### Is er een gratis proefversie beschikbaar voor Aspose.Words voor .NET?
 
 Ja, u kunt een gratis proefversie downloaden van de [downloadpagina](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

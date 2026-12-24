@@ -24,10 +24,6 @@ title: Enregistrer un fichier Word en PDF avec Aspose.Words – Guide complet Ja
 url: /fr/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # enregistrer word en pdf – Tutoriel complet Java avec Aspose.Words
 
 Vous avez déjà eu besoin de **enregistrer word en pdf** mais le résultat déformait chaque image flottante ou zone de texte ? Vous n'êtes pas seul. Dans de nombreux projets, surtout lors de la génération automatique de rapports, la disposition des formes est le facteur décisif.  
@@ -199,8 +195,3 @@ Vous disposez maintenant d’une recette solide, de bout en bout, pour **enregis
 Essayez, modifiez le paramètre `ExportFloatingShapesAsInlineTag`, et observez comment la sortie change. En cas de cas particuliers, les forums de la communauté Aspose et la référence API sont d’excellents endroits pour poser vos questions de suivi.
 
 Bon codage, et profitez de la conversion de documents Word en PDFs impeccables !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

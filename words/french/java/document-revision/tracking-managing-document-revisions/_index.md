@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suivi et gestion des révisions de documents
-
 
 ## Introduction
 
@@ -132,14 +125,3 @@ Vous pouvez télécharger Aspose.Words pour Java à partir du site Web à l'adre
 ## Conclusion
 
 Dans ce guide complet, nous avons exploré comment suivre et gérer les révisions de documents avec Aspose.Words pour Java. De la compréhension des bases d'Aspose.Words pour Java à l'activation du suivi des révisions et à la gestion des versions de documents, vous disposez désormais des connaissances nécessaires pour gérer efficacement les révisions de documents dans vos projets. Aspose.Words pour Java est un outil puissant qui simplifie le processus, que vous soyez débutant ou développeur expérimenté. Commencez à l'utiliser dès aujourd'hui et simplifiez vos tâches de gestion documentaire.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

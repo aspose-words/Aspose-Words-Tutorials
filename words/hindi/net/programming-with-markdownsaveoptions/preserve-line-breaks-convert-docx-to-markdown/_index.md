@@ -24,10 +24,6 @@ title: 'लाइन ब्रेक को संरक्षित रखे�
 url: /hi/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लाइन ब्रेक्स को संरक्षित करें: DOCX को Markdown में बदलें
 
 क्या आपको कभी **लाइन ब्रेक्स को संरक्षित** करने की ज़रूरत पड़ी है जब आप DOCX फ़ाइल को Markdown में बदलते हैं? यह एक आम समस्या है—आपका सुंदर Word दस्तावेज़ टेक्स्ट की दीवार बन जाता है, और वे इरादतन खाली लाइनें गायब हो जाती हैं। अच्छी खबर? आप कुछ सरल सेटिंग्स के साथ हर लाइन ब्रेक, यहाँ तक कि खाली पैराग्राफ़ भी, रख सकते हैं।
@@ -223,8 +219,3 @@ Console.WriteLine($"Document contains {emptyCount} empty paragraph(s).");
 ## सामान्य समस्याएँ & प्रो टिप्स
 
 - **समस्या:** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

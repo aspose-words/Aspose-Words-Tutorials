@@ -7,12 +7,6 @@
 "weight": 1540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Chart API gebruiken
 
 De tutorials voor Aspose.Words voor .NET Grafisch Programmeren bieden een uitgebreide bron om te leren hoe u afbeeldingen in uw Word-documenten kunt maken en bewerken. De tutorials begeleiden u door de stappen om grafieken toe te voegen, de weergave ervan aan te passen, gegevens te bewerken en meer. Of u nu een beginner of een ervaren ontwikkelaar bent, deze tutorials helpen u de grafische functies in Aspose.Words onder de knie te krijgen.
@@ -22,28 +16,6 @@ In deze tutorials leert u hoe u verschillende soorten diagrammen maakt, zoals st
 Met deze tutorials kunt u uw Word-documenten verbeteren door visueel aantrekkelijke en informatieve afbeeldingen toe te voegen. U leert hoe u de geavanceerde grafische functies in Aspose.Words voor .NET kunt benutten en deze effectief in uw applicaties kunt integreren. Bekijk deze tutorials om uw grafische vaardigheden in Aspose.Words te vergroten.
 
  ## Zelfstudies
-
-{{< tutorial-card link="./uniform-data-labels/" title="Uniforme data‑labels instellen in een kolomgrafiek met Aspose.Words for .NET" imgSrc="./uniform-data-labels/images/thumb.png" >}}
-
-{{< tutorial-card link="./resize-chart/" title="Grafiek proportioneel schalen bij het wijzigen van de paginagrootte in Word met Aspose.Words for .NET" imgSrc="./resize-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-custom-chart/" title="Aangepaste kolomgrafiek invoegen in Word‑document met Aspose.Words for .NET" imgSrc="./insert-custom-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./hide-plot-border/" title="Plot Area Border verbergen in een column chart met Aspose.Words for .NET" imgSrc="./hide-plot-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./remove-chart-series/" title="Verwijder een Chart Series uit een Word Document met Aspose.Words for .NET" imgSrc="./remove-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-sample-column-chart/" title="Voeg een voorbeeld kolomgrafiek toe aan een Word‑document met Aspose.Words for .NET" imgSrc="./insert-sample-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-named-series/" title="Voeg een benoemde gegevensreeks toe aan een histogram‑grafiek in Word met Aspose.Words for .NET" imgSrc="./add-named-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./validate-chart-data/" title="Grafiekreeksen en gegevenspunten valideren in een Word Document met Aspose.Words voor .NET" imgSrc="./validate-chart-data/images/thumb.png" >}}
-
-{{< tutorial-card link="./customize-x-axis-gridlines/" title="Aanpassen van X‑as‑roosterlijnen in een kolomgrafiek met Aspose.Words for .NET" imgSrc="./customize-x-axis-gridlines/images/thumb.png" >}}
-
-{{< tutorial-card link="./format-secondary-axis/" title="Formatteer de secundaire X‑as en stel weergave‑eenheden in op duizenden in Word‑lijndiagrammen met Aspose.Words voor .NET" imgSrc="./format-secondary-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./update-chart-title/" title="Grafiektitel bijwerken en legenda‑zichtbaarheid schakelen in Word met Aspose.Words voor .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
 
 | Titel | Beschrijving |
 | --- | --- |
@@ -76,11 +48,3 @@ Met deze tutorials kunt u uw Word-documenten verbeteren door visueel aantrekkeli
 | [Maak een taartdiagram in een Word-document met Aspose.Words](./create-pie-chart-word-document-with-aspose-words/) | Leer hoe u een taartdiagram in een Word-document maakt met Aspose.Words voor .NET in deze stapsgewijze handleiding. |
 | [Maak een taartdiagram in Word met Aspose.Words](./create-pie-chart-in-word-with-aspose-words/) | Leer hoe u een taartdiagram in een Word-document maakt met Aspose.Words voor .NET. |
 | [Hoe een radardiagram te maken en een diagram toe te voegen aan Word met C#](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Leer hoe u een radardiagram maakt en toevoegt aan een Word-document met Aspose.Words voor .NET en C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

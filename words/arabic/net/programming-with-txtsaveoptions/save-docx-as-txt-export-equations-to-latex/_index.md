@@ -22,10 +22,6 @@ title: حفظ ملف docx كملف txt – تصدير المعادلات �
 url: /ar/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كملف txt – تصدير المعادلات إلى LaTeX
 
 هل احتجت يومًا إلى **حفظ docx كملف txt** لكنك كنت قلقًا من أن تتحول المعادلات الموجودة داخله إلى رموز غير مفهومة؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عندما يحاولون استخراج النص العادي من ملفات Word التي تحتوي على كائنات Office Math. الخبر السار؟ ببضع أسطر من C# والإعدادات الصحيحة، يمكنك **تحويل المعادلات إلى LaTeX** بينما يتحول باقي المستند إلى نص عادي.
@@ -216,8 +212,3 @@ class Program
 ما التالي؟ جرّب تمرير ملف `.txt` المُولد إلى معالج Markdown يدعم LaTeX، أو أدخل مقتطفات LaTeX في خط أنابيب النشر العلمي. يمكنك أيضًا تجربة صيغ تصدير أخرى (HTML، PDF) باستخدام كائنات خيارات مماثلة—Aspose يجعل ذلك سهلًا.
 
 إذا واجهت أي صعوبات، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع ببساطة تحويل Word إلى نص عادي نظيف وقابل للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

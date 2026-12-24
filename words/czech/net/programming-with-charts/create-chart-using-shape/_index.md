@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte a upravte graf pomocí tvaru
 
 ## Zavedení
@@ -111,15 +105,3 @@ Licenci si můžete zakoupit přímo na webových stránkách Aspose. [zde](http
 ### Co když potřebuji dočasnou licenci pro krátkodobý projekt?
 
 Aspose nabízí dočasné licence, o které si můžete požádat [zde](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

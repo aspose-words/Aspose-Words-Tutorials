@@ -51,10 +51,6 @@ title: 'Αποθήκευση εγγράφου ως εικόνα: μετατρο�
 url: /el/python/document-conversion/save-document-as-image-convert-docx-to-png-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εγγράφου ως εικόνα: μετατροπή DOCX σε PNG με Python
 
 Αν χρειάζεστε να **αποθηκεύσετε το έγγραφο ως εικόνα** και να δημιουργήσετε μια ενιαία προεπισκόπηση για ένα πολυσέλιδο αρχείο Word, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με το Aspose.Words for Python. Θα μάθετε επίσης πώς να **μετατρέψετε DOCX σε PNG** με μια απλή ενέργεια.
@@ -211,8 +207,3 @@ print(f"Document successfully saved as image: {output_path}")
 - [Βελτιστοποίηση διαχείρισης εικόνων RTF σε Python χρησιμοποιώντας το Aspose.Words API: Αποθήκευση ως WMF και διασφάλιση συμβατότητας](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
 - [Μετατροπή DOCX σε XAML σταθερής μορφής σε Python χρησιμοποιώντας το Aspose.Words: Ένας ολοκληρωμένος οδηγός](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο Word χρησιμοποιώντας το Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

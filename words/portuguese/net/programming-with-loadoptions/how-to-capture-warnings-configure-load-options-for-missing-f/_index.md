@@ -23,10 +23,6 @@ title: como capturar avisos – configurar opções de carregamento para fontes 
 url: /pt/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como capturar avisos – configurar opções de carregamento para fontes ausentes
 
 Já se perguntou **como capturar avisos** que aparecem quando um documento tenta usar uma fonte que você não tem instalada? É um cenário que confunde muitos desenvolvedores que trabalham com bibliotecas de processamento de texto, especialmente quando você precisa **detectar fontes ausentes** antes que elas quebrem seu pipeline de exportação de PDF.  
@@ -227,8 +223,3 @@ Dê o próximo passo integrando essa lógica ao seu pipeline de conversão PDF, 
 - **Automatize testes** – escreva testes unitários que carreguem documentos com fontes ausentes conhecidas e verifiquem se a lista de avisos contém as mensagens esperadas.  
 
 Se você encontrar algum problema ou tiver ideias de melhoria, sinta‑se à vontade para deixar um comentário. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

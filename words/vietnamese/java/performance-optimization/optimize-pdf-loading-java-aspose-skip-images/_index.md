@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tối ưu hóa việc tải PDF trong Java với Aspose.Words: Hướng dẫn bỏ qua hình ảnh
 
 ## Giới thiệu
@@ -162,14 +155,3 @@ Hãy cân nhắc khám phá các tính năng khác của Aspose.Words để có 
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/words/10)
 
 Bằng cách tận dụng Aspose.Words for Java, bạn có thể tối ưu hóa các tác vụ xử lý PDF và nâng cao hiệu suất ứng dụng. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

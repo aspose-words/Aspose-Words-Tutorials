@@ -60,23 +60,11 @@ og_description: เรียนรู้การตั้งชื่อแผ�
 og_image_alt: คู่มือที่แสดงโค้ดสำหรับอัปเดตชื่อแผนภูมิและสลับการแสดงผลของคำอธิบายในเอกสาร Word ด้วย Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตชื่อแผนภูมิและสลับการแสดงผลของคำอธิบายใน Word ด้วย Aspose.Words
 บทเรียนนี้แสดงวิธีการแก้ไขแผนภูมิภายในเอกสาร Word อย่างโปรแกรมมิ่งด้วย Aspose.Words for .NET คุณจะได้เรียนรู้การแทรกแผนภูมิคอลัมน์, แทนที่ชื่อของมันด้วยข้อความที่ผู้ใช้ให้, และควบคุมการแสดงผลและการซ้อนทับของคำอธิบายตามการตั้งค่าของผู้ใช้ ขั้นตอนเหล่านี้ช่วยให้คุณปรับแต่งการนำเสนอแผนภูมิได้แบบไดนามิกโดยไม่ต้องแก้ไขด้วยมือ
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: ใช่ — `InsertChart` จะคืนค่าเป็น `Shape` ท�
 
 **Q: ฉันสามารถวางคำอธิบายในตำแหน่งอื่นที่ไม่ใช่ด้านขวาได้หรือไม่?**  
 A: แน่นอน; สามารถกำหนดค่าใด ๆ จาก enum `LegendPosition` (เช่น `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) ให้กับ `chartLegend.Position` เพื่อย้ายตำแหน่งคำอธิบายตามต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

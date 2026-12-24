@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดตำแหน่งป้ายกำกับหลายบรรทัดในแผนภูมิ
 
 ## การแนะนำ
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## ขั้นตอนที่ 1: ตั้งค่าไดเรกทอรีเอกสารของคุณ
 
 ขั้นแรก เราต้องระบุเส้นทางไปยังไดเร็กทอรีเอกสารของคุณ นี่คือที่ที่เอกสาร Word ของคุณจะถูกบันทึก
-
 
 ให้เรากำหนดเส้นทางไปยังไดเรกทอรีเอกสารของคุณ แทนที่ `"YOUR DOCUMENT DIRECTORY"` ด้วยเส้นทางจริงที่คุณต้องการบันทึกเอกสารของคุณ
 
@@ -133,14 +126,3 @@ Aspose นำเสนอ [ทดลองใช้งานฟรี](https://r
 ### ข้อกำหนดของระบบสำหรับ Aspose.Words สำหรับ .NET คืออะไร
 
 Aspose.Words สำหรับ .NET ต้องใช้สภาพแวดล้อม .NET สามารถดูข้อกำหนดระบบเฉพาะได้ใน [เอกสารประกอบ](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

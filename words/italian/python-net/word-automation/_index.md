@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automazione delle parole
 
 ## Tutorial sull'automazione delle parole con Aspose.Words per Python
@@ -42,13 +36,3 @@ Impara a sostituire il testo nei file DOCX usando Python con esempi chiari e pas
 Scopri come usare Aspose per correggere automaticamente la grammatica nei documenti con Python, migliorando la qualità del testo.
 ### [Crea documento Word vuoto con forma ombreggiata in Python](./create-blank-word-document-with-shadowed-shape-in-python/)
 Crea un documento Word vuoto e aggiungi una forma con ombra usando Aspose.Words per Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

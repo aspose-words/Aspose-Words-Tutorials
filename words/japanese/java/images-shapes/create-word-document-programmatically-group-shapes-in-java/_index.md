@@ -34,10 +34,6 @@ title: Javaでプログラム的にWord文書を作成し、シェイプをグ�
 url: /ja/java/images-shapes/create-word-document-programmatically-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでプログラム的にWord文書を作成し、シェイプをグループ化する
 
 プログラムでWord文書を**作成**する必要がある場合、このガイドでは完全なソリューションを順を追って説明します。**Wordでシェイプをグループ化**し、矩形を挿入し、サイズを設定し、他のシェイプを追加する方法を、Java と Aspose.Words for Java ライブラリを使用して学びます。
@@ -185,8 +181,3 @@ public class GroupShapeExample {
 - [Word ドキュメント作成 Java – 影効果付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Java で Word に矩形シェイプを作成 – 完全ガイド](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Aspose.Words for .NET を使用した Word 文書でのグループシェイプ作成](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencjonowanie i konfiguracja
 
 W dziedzinie przetwarzania dokumentów Java Aspose.Words jest imponującym zestawem narzędzi. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz swoją przygodę w świecie programowania Java, zrozumienie niuansów licencjonowania i konfiguracji Aspose.Words jest kluczowe. Ten artykuł zapewni Ci kompleksowy przewodnik po licencjonowaniu i konfigurowaniu Aspose.Words dla Java, zapewniając, że wykorzystasz jego pełny potencjał bezproblemowo.
@@ -51,13 +45,3 @@ Dowiedz się, jak krok po kroku zastosować licencję do Aspose.Words for Java. 
 
 ### [Utwórz DocumentConfig w Javie – Śledź brakujące czcionki w Aspose.Words](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 Dowiedz się, jak skonfigurować DocumentConfig w Javie, aby wykrywać brakujące czcionki podczas przetwarzania dokumentów w Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

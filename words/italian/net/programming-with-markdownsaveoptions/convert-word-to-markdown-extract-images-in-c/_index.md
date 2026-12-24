@@ -23,15 +23,6 @@ title: Converti Word in Markdown – Estrai immagini in C#
 url: /it/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-in-c/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti Word in Markdown – Estrai Immagini in C#
 
 Ti sei mai chiesto come **convertire Word in Markdown** estraendo ogni immagine da un file `.docx`? Non sei l’unico. Molti sviluppatori si trovano in difficoltà quando hanno bisogno di una versione markdown pulita di un contratto, di un post del blog o di una specifica tecnica originariamente scritta in Word. La buona notizia? Con Aspose.Words per .NET puoi farlo in poche righe di codice, ottenendo un file markdown *più* una cartella piena delle immagini originali.
@@ -215,8 +206,3 @@ Se sei pronto a fare di più, considera:
 Sperimenta pure—sostituisci la logica della callback, modifica le opzioni di salvataggio o integra questo codice in una pipeline documentale più ampia. Il cielo è il limite, e ora hai una solida base per qualsiasi progetto **genera markdown da word**.
 
 Buon coding, e che il tuo markdown sia sempre pulito e le tue immagini sempre reperibili!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

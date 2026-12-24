@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word 文書にスタイル付きテーブルを作成する
 
 このチュートリアルでは、Aspose.Words for .NET を使用して、カスタマイズされた表を含むWord文書を作成する手順を詳しく説明します。新規文書の初期化、表の行と列の挿入、そして罫線とパディングを指定したカスタム表スタイルの適用方法を学習します。チュートリアルを修了すると、ニーズに合ったスタイルが適用された表を含む、完全に書式設定されたWord文書を保存できるようになります。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順:
 Aspose.Words for .NET を使い始めるには、次の手順に従います。
 
@@ -43,12 +31,3 @@ Aspose.Words for .NET を使い始めるには、次の手順に従います。
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

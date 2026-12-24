@@ -55,10 +55,6 @@ title: C#로 docx를 txt로 변환 – 완전 프로그래밍 가이드
 url: /ko/net/basic-conversions/convert-docx-to-txt-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 docx를 txt로 변환 – 완전 프로그래밍 가이드
 
 문서의 수식을 그대로 유지하면서 **convert docx to txt**가 필요했지만 방법을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—대부분의 개발자는 문서에 OfficeMath 객체가 포함될 때 벽에 부딪히며, 이 객체들은 일반 텍스트 파일에서 깨진 문자로 나타납니다.
@@ -243,8 +239,3 @@ Another line of text follows the math.
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

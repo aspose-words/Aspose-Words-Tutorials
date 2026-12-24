@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verificar documento do Word criptografado
 
 ## Verificar documento do Word criptografado usando Aspose.Words para .NET
@@ -82,14 +76,3 @@ Sim, você pode baixar uma versão de teste gratuita em [aqui](https://releases.
 
 ### Onde posso encontrar mais exemplos e documentação?
 Você pode encontrar documentação e exemplos abrangentes no [Página de documentação do Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

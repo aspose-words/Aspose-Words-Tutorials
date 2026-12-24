@@ -21,10 +21,6 @@ title: กู้ไฟล์ Word ที่เสียหาย – คู่�
 url: /th/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กู้ไฟล์ Word ที่เสีย – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยลอง **กู้ไฟล์ Word ที่เสีย** แล้วเจอข้อความแสดงข้อผิดพลาดที่อ่านไม่ออกไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลายสำนักงานไฟล์ *.docx* ที่เสียเพียงไฟล์เดียวก็อาจทำให้เสียกำหนดส่งได้ และวิธี “ลองเปิดดู” แบบธรรมดามักจะล้มเหลว  
@@ -288,8 +284,3 @@ Executive Summary
 <img src="recover-word.png" alt="Recover corrupted word file illustration">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

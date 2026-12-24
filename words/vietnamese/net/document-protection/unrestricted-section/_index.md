@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phần không giới hạn trong tài liệu Word
 
 ## Giới thiệu
@@ -150,14 +144,3 @@ Có, bạn có thể bảo vệ tài liệu mà không cần chỉ định mật
 
 ### Làm sao tôi có thể kiểm tra xem một phần có được bảo vệ hay không?
 Bạn có thể kiểm tra `ProtectedForForms` thuộc tính của một phần để xác định xem nó có được bảo vệ hay không.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

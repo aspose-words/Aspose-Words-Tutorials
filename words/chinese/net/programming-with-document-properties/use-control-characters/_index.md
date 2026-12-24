@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用控制字符
 
 ## 介绍
@@ -125,15 +119,3 @@ C# 的基本知识很有帮助，但该库的设计对各个级别的开发人�
 
 ### 我可以在哪里找到更多信息或获得支持？
 查看 [Aspose.Words 文档](https://reference.aspose.com/words/net/) 或访问 [支持论坛](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

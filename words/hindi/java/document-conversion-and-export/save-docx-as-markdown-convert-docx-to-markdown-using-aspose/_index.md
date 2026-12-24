@@ -31,10 +31,6 @@ title: 'docx को markdown के रूप में सहेजें: Aspo
 url: /hi/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को markdown के रूप में सहेजें – पूर्ण Java गाइड
 
 क्या आपको कभी **save docx as markdown** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी इसे खाली पैराग्राफ़ हटाए बिना कर सकती है? आप अकेले नहीं हैं। कई दस्तावेज़ीकरण पाइपलाइन में, Word फ़ाइलों को Markdown में बदलते समय दृश्य स्पेसिंग को बरकरार रखना एक दैनिक समस्या है। सौभाग्य से, कुछ ही Java कोड की लाइनों से आप **convert docx to markdown** कर सकते हैं, खाली लाइनों को संरक्षित रख सकते हैं, और Word को Markdown में एक ही साफ़ ऑपरेशन में निर्यात कर सकते हैं।
@@ -213,8 +209,3 @@ java -cp "path/to/aspose-words.jar;." com.example.docx2md.DocxToMarkdown input.d
 
 - [Word से LaTeX निर्यात करने का तरीका: DOCX को Markdown में बदलें और PDF के रूप में सहेजें](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [docx को markdown में बदलें – Aspose.Words के साथ गणितीय समीकरणों को LaTeX में निर्यात करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

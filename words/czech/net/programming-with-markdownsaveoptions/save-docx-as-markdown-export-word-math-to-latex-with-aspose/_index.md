@@ -25,10 +25,6 @@ title: Uložit docx jako markdown – Exportovat Word Math do LaTeXu pomocí Asp
 url: /cs/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit docx jako markdown – Export Word Math do LaTeXu s Aspose.Words
 
 Už jste někdy potřebovali **save docx as markdown**, ale uvízli jste v tom, jak zachovat rovnice Office Math ostré? Nejste v tom sami. Většina vývojářů narazí na problém, když výchozí konverze převádí rovnice na rozmazané obrázky, což nutí je ručně přepsat do LaTeXu.  
@@ -211,8 +207,3 @@ Co dál? Zkuste vložit vygenerovaný `.md` do static‑site generátoru jako Hu
 Máte v pracovním postupu nějaký twist, například načítání Word souborů z Azure Blob storage nebo streamování z API? Stejný vzor platí; jen nahraďte konstruktor `Document` pracující se souborovým systémem verzí založenou na streamu.  
 
 Klidně experimentujte a dejte nám vědět v komentářích, jak vám tento přístup pomohl vyřešit problémy s konverzí. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

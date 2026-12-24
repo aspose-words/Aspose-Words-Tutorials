@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير عناوين URL الخاصة بـ CID لموارد MHTML
 
 ## مقدمة
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.ExportCidUrlsForMhtmlResources.mh
 
 ### أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 إذا كنت بحاجة إلى الدعم، قم بزيارة منتدى دعم Aspose [هنا](https://forum.aspose.com/c/words/8) للحصول على المساعدة من المجتمع ومطوري Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

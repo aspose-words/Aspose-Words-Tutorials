@@ -64,10 +64,6 @@ title: Árnyék hozzáadása alakzathoz Java-ban – Teljes programozási útmut
 url: /hu/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Árnyék hozzáadása alakzathoz Java‑ban – Teljes programozási útmutató
 
 Szükséged volt már **add shadow to shape** egy Word‑dokumentumban, de nem tudtad, hol kezdjed? Ebben az útmutatóban végigvezetünk a Word‑dokumentum betöltésén, az árnyék elmosódásának, szögének finomhangolásán, sőt az árnyék színének cseréjén – mindezt tiszta Java‑kóddal.
@@ -253,14 +249,8 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 ![Add shadow to shape example in Java](add-shadow-to-shape-java.png)
 
-
 ## Related Tutorials
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

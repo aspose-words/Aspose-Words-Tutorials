@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォントをBase64としてエクスポート
 
 ## 導入
@@ -86,7 +80,6 @@ Document doc = new Document(dataDir + "Rendering.docx");
 
 フォントをBase64でエクスポートするには、 `HtmlSaveOptions`。
 
-
 インスタンスを作成する `HtmlSaveOptions` そして設定する `ExportFontsAsBase64` 財産に `true`：
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## ステップ4: ドキュメントをHTMLとして保存する
 
 最後に、設定したオプションでドキュメントを保存しましょう。
-
 
 使用 `Save` の方法 `Document` ドキュメントを保存するクラス:
 
@@ -126,15 +118,3 @@ Base64 を使用すると、フォントが HTML に直接埋め込まれるた�
 
 ### Aspose.Words for .NET は無料で使用できますか?
 Aspose.Words for .NETは商用ライブラリです。ただし、無料トライアル版は以下からダウンロードできます。 [Aspose リリース](https://releases.aspose.com/) ページ。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

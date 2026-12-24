@@ -10,12 +10,6 @@ url: /zh-hant/java/annotations-comments/aspose-words-java-comment-management-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 在 Java 中新增評論
 
 在 Word 文件中以程式方式管理評論有時彷彿在迷宮中穿梭，尤其當你需要以乾淨、可重複的方式 **how to add comment java**。在本教學中，我們將逐步說明如何新增評論、回覆、列印、移除、標記為完成，甚至提取 UTC 時間戳——全部使用 Aspose.Words for Java。最後，你也會了解 **how to delete comment replies**，以便在需要時整理文件。
@@ -210,11 +204,3 @@ A: 迭代評論集合，提取屬性（作者、文字、日期），並使用�
 **最後更新：** 2025-11-25  
 **測試環境：** Aspose.Words for Java 25.3  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

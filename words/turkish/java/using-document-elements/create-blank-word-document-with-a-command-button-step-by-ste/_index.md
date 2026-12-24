@@ -46,10 +46,6 @@ title: Komut düğmesiyle boş Word belgesi oluşturma – adım adım rehber
 url: /tr/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komut düğmesiyle boş Word belgesi oluşturma – adım adım rehber
 
 Eğer etkileşimli bir düğme içeren **create blank word document** oluşturmanız gerekiyorsa, bu öğretici Aspose.Words for .NET ile bunu tam olarak nasıl yapacağınızı gösterir. **insert command button** öğrenecek, görünümünü ayarlayacak ve tıklanabilir hâle getireceksiniz—hepsi birkaç C# satırıyla.
@@ -228,8 +224,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

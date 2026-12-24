@@ -56,23 +56,11 @@ og_description: Aspose.Words for .NET के साथ Word फुटर मे�
 og_image_alt: Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ के फुटर में स्वचालित पेज नंबर कैसे जोड़ें, यह दर्शाने वाला गाइड।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ के फुटर में पेज नंबर जोड़ें।
 यह ट्यूटोरियल दिखाता है कि Aspose.Words Document और DocumentBuilder का उपयोग करके Word दस्तावेज़ के प्राइमरी फुटर में स्वचालित रूप से अपडेट होने वाले पेज नंबर कैसे डालें। पेज नंबर प्रोग्रामेटिकली जोड़ने से आप पूरी फ़ाइल में मैन्युअल एडिट के बिना सुसंगत पेजिंग सुनिश्चित कर सकते हैं। उदाहरण कोड .NET वातावरण में चलाने के लिए तैयार है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -111,12 +99,3 @@ A: `InsertField` फ़ील्ड कोड और एक वैकल्प�
 
 **Q: क्या मैं वही "Page X of Y" फ़ील्ड फुटर की बजाय हेडर में रख सकता हूँ?**  
 A: हाँ—फ़ील्ड डालने से पहले `HeaderFooterType.FooterPrimary` को `HeaderFooterType.HeaderPrimary` (या किसी अन्य हेडर टाइप) से बदलें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

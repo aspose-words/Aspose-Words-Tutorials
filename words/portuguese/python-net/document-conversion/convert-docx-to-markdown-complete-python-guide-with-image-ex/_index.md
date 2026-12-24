@@ -45,10 +45,6 @@ title: Converter docx para markdown – Guia completo de Python com extração d
 url: /pt/python/document-conversion/convert-docx-to-markdown-complete-python-guide-with-image-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter docx para markdown – Guia completo em Python com extração de imagens
 
 Já se perguntou como **converter docx para markdown** sem perder as imagens incorporadas no seu arquivo Word? Você não está sozinho. Muitos desenvolvedores esbarram quando a conversão elimina as imagens, deixando o markdown com links quebrados ou, pior, sem imagens.  
@@ -229,16 +225,9 @@ A partir daqui, experimente extensões adicionais de markdown (tabelas, notas de
 
 Tem dúvidas sobre casos especiais ou licenciamento? Deixe um comentário abaixo e feliz codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

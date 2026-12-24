@@ -55,10 +55,6 @@ title: Word in Markdown mit Java konvertieren – Vollständige Anleitung
 url: /de/java/document-conversion-and-export/convert-word-to-markdown-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word in Markdown mit Java konvertieren – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, wie man **convert word to markdown** ohne Verlust eingebetteter Bilder durchführt? Sie sind nicht der Einzige. Die meisten Entwickler stoßen auf Probleme, wenn ihre DOCX‑Dateien Bilder, Tabellen oder benutzerdefinierte Stile enthalten, und der naive Export führt zu kaputten Links oder doppelten Dateinamen.  
@@ -233,8 +229,3 @@ Haben Sie eine Variante ausprobiert? Teilen Sie sie in den Kommentaren, und viel
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Word‑Bilder speichern – Word in Markdown mit Aspose konvertieren](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

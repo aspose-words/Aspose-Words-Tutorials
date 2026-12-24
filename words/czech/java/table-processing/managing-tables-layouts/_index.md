@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa tabulek a rozvržení v dokumentech
-
 
 ## Zavedení
 
@@ -129,14 +122,3 @@ Podrobnou dokumentaci a další zdroje naleznete v dokumentaci k Aspose.Words pr
 ## Závěr
 
 této komplexní příručce jsme prozkoumali všechny aspekty správy tabulek a rozvržení v dokumentech pomocí Aspose.Words pro Javu. Od základního vytváření tabulek až po pokročilou manipulaci s rozvržením – nyní máte znalosti a příklady zdrojového kódu, které vám pomohou vylepšit vaše schopnosti zpracování dokumentů. Nezapomeňte, že efektivní rozvržení dokumentů je nezbytné pro vytváření profesionálně vypadajících dokumentů a Aspose.Words vám poskytuje nástroje, které vám k tomu pomohou.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

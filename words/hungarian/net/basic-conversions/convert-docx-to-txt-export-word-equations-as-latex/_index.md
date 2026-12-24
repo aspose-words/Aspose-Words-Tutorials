@@ -24,10 +24,6 @@ title: docx konvertálása txt-re – Word egyenletek exportálása LaTeX‑kén
 url: /hu/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx konvertálása txt‑re – Word egyenletek exportálása LaTeX‑ként
 
 Valaha szükséged volt **docx konvertálása txt‑re**, de aggódtál, hogy a bonyolult egyenletek összezavart szöveggé válnak? Nem vagy egyedül. Sok fejlesztő szembesül a problémával, amikor a Word beépített „Mentés egyszerű szövegként” funkciója eltávolítja az Office Math‑ot, és csak helyőrzőket hagy hátra.  
@@ -214,8 +210,3 @@ Most már tudod, **hogyan konvertálj docx‑et txt‑re**, miközben minden egy
 Miután **exportáltad a Word egyenleteket**, gondolkodhatsz a következő lépéseken: a kapott `.txt` fájlt átadhatod egy statikus weboldalkészítőnek, Pandoc‑bal PDF‑et generálhatsz, vagy Jupyter notebookba importálhatod tudományos jelentésekhez. A lehetőségek végtelenek, és a most bemutatott kód egy szilárd alapot nyújt.
 
 Van még kérdésed a **convert word equations latex** témában, vagy más fájlformátummal kapcsolatban? Írj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

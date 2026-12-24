@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 比較 Word 文件中的選項
 
 ## 介紹
@@ -138,14 +132,3 @@ Aspose.Words for .NET 一次比較兩份文件。要比較多個文檔，您可�
 
 ### 在哪裡可以找到更多範例和文件？  
 您可以在 [Aspose.Words for .NET 文檔](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

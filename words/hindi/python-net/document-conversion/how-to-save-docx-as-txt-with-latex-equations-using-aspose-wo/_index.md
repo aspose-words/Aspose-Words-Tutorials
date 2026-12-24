@@ -64,10 +64,6 @@ title: Aspose.Words का उपयोग करके LaTeX समीकरण
 url: /hi/python/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके LaTeX समीकरणों के साथ docx को txt के रूप में सहेजना कैसे करें
 
 यदि आपको **save docx as txt** करने की आवश्यकता है जबकि गणितीय सूत्रों को LaTeX के रूप में संरक्षित रखना है, तो यह गाइड आपको Python में इसे कैसे करना है दिखाता है। आप एक पूर्ण, चलाने योग्य स्क्रिप्ट देखेंगे जो Word दस्तावेज़ को लोड करती है, निर्यात विकल्पों को कॉन्फ़िगर करती है, और एक plain‑text फ़ाइल लिखती है जिसमें समीकरण LaTeX सिंटैक्स में रेंडर होते हैं।
@@ -237,8 +233,3 @@ A: Plain‑text फ़ॉर्मेट स्टाइलिंग को न�
 
 - [LaTeX समीकरणों के साथ docx को txt में बदलें – Aspose.Words गाइड](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
 - [Word में समीकरणों को LaTeX में कैसे बदलें – TXT के रूप में सहेजें](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

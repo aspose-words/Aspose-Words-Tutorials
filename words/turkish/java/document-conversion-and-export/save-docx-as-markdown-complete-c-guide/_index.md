@@ -24,10 +24,6 @@ title: docx'i markdown olarak kaydet – Tam C# Rehberi
 url: /tr/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i markdown olarak kaydet – Tam C# Rehberi
 
 Hiç **docx'i markdown olarak kaydetmek** istediğinizde, bu işi karmaşık denklemlerinizi kaybetmeden yapabilecek bir kütüphanenin olup olmadığından emin olmadınız mı? Yalnız değilsiniz. Birçok geliştirici, belgeleri Word'den bir static‑site jeneratörüne taşırken bu soruna takılıyor ve matematik formüllerinin kaybolduğunu ya da anlamsız karakterlere dönüştüğünü görüyor.
@@ -236,8 +232,3 @@ Sonraki adımlar? Oluşturulan markdown'u Hugo veya MkDocs gibi bir static‑sit
 ---
 
 ![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione delle tabelle semplificata
-
 
 Aspose.Words per Java offre un set completo di API per l'elaborazione delle tabelle, consentendo agli sviluppatori di creare, manipolare e formattare in modo efficiente le tabelle nei documenti Word. Con Aspose.Words, gli sviluppatori possono facilmente aggiungere o rimuovere righe e colonne, unire e dividere celle, impostare le proprietà delle celle e popolare dinamicamente le tabelle con i dati tramite la stampa unione.
 
@@ -29,7 +22,6 @@ Ecco alcuni dei vantaggi dell'utilizzo di Aspose.Words per Java per l'elaborazio
 * API facili da usare
 * Supporto per un'ampia gamma di formati di documenti
 * Alte prestazioni e scalabilità
-
 
 ## Tutorial sull'elaborazione delle tabelle
 
@@ -47,13 +39,3 @@ Scopri come creare tabelle e righe nei documenti utilizzando Aspose.Words per Ja
 Padroneggia l'arte della formattazione delle tabelle nei documenti utilizzando Aspose.Words per Java. Esplora la guida dettagliata e gli esempi di codice sorgente per una formattazione precisa delle tabelle.
 ### [Generazione del sommario](./table-contents-generation/)
 Scopri come creare un indice dinamico utilizzando Aspose.Words per Java. Padroneggia la generazione di indice con istruzioni dettagliate ed esempi di codice sorgente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /zh-hant/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 建立帶浮水印的文件
 
 在本教學中，您將 **create document with watermark**，使用 Aspose.Words for Java API。浮水印（文字或圖片）可協助您將檔案標示為機密、草稿或已核准，且可以程式方式套用至任何 Word 文件。我們將逐步說明如何設定函式庫、加入文字與圖片浮水印、客製化外觀，甚至在不需要時將其移除。
@@ -149,14 +143,6 @@ A: 在 `TextWatermarkOptions` 中設定 `options.setSemitransparent(true)`。圖
 
 **Q: 能只在文件的特定節點加入浮水印嗎？**  
 A: 能。遍歷 `doc.getSections()`，僅在需要的節點加入浮水印。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

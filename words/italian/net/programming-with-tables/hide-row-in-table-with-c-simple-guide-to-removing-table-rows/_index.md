@@ -25,10 +25,6 @@ title: Nascondi riga in una tabella con C# – Guida semplice per rimuovere le r
 url: /it/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nascondi Riga in Tabella – Tutorial Completo C#
 
 Ti è mai capitato di dover **nascondere una riga in una tabella** mentre generi un documento Word in modo programmatico? Non sei l'unico: gli sviluppatori chiedono continuamente *come nascondere una riga* senza rompere il layout. La buona notizia? Con poche righe di C# e la potente libreria Aspose.Words, puoi nascondere una riga, rimuovendola effettivamente dall'output finale, mantenendo il codice pulito.
@@ -204,8 +200,3 @@ Abbiamo appena coperto **come nascondere una riga** in una tabella Word usando C
 Pronto per la prossima sfida? Prova a combinare questa tecnica con logica condizionale—nascondi righe in base all'input dell'utente, o genera report dinamici dove certe sezioni scompaiono automaticamente. Potresti anche esplorare **nascondi riga in Word** per intestazioni, piè di pagina o intere sezioni.
 
 Hai domande su *nascondere riga c#* o ti serve aiuto per integrare questo in un flusso di lavoro più ampio? Lascia un commento qui sotto o consulta i nostri tutorial correlati su **manipolazione di tabelle in Word con Aspose.Words**. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

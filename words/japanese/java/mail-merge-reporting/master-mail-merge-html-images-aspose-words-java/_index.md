@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java を使用した HTML と画像による差し込み印刷の習得
 
 ## 導入
@@ -235,13 +228,3 @@ Aspose.Words for Java を活用して、URL からの HTML や画像の挿入な
 - **サポート**： [Aspose フォーラム サポート](https://forum.aspose.com/c/words/10)
 
 このガイドに従うことで、メール マージ プロジェクトで Aspose.Words for Java を活用できるようになり、リッチでダイナミックなドキュメントを簡単に作成できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

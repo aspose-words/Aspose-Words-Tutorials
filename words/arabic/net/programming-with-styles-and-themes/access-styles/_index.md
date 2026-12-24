@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على أنماط المستندات في Word
 
 ## مقدمة
@@ -124,14 +118,3 @@ Aspose.Words for .NET هي مكتبة تسمح لك بإنشاء مستندات 
 
 ### أين يمكنني العثور على المزيد من الموارد حول Aspose.Words لـ .NET؟
 يمكنك استكشاف المزيد [هنا](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

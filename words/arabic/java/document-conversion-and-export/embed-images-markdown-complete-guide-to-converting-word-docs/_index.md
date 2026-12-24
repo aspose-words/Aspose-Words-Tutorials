@@ -63,10 +63,6 @@ title: كيفية تضمين الصور في Markdown – دليل كامل لت
 url: /ar/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الصور في Markdown – دليل كامل لتحويل مستندات Word
 
 هل تساءلت يومًا كيف **تضمين الصور في Markdown** عندما تحتاج إلى تحويل ملف Word إلى مستند Markdown نظيف؟ لست وحدك. يواجه العديد من المطورين مشكلة اختفاء الصور أو تحولها إلى روابط مكسورة بعد عملية بسيطة لتحويل docx إلى markdown. الخبر السار؟ باستخدام بضع أسطر من C# و Aspose.Words يمكنك تضمين كل صورة مباشرةً في ملف Markdown كسلسلة Base64 — دون الحاجة إلى موارد خارجية. في هذا الدليل ستتعلم **كيفية تضمين الصور** بحيث يبقى ملف Markdown مستقلًا ومحمولًا.
@@ -273,8 +269,3 @@ foreach (var file in files)
 - [Convert Docx To Markdown Full Java Guide With Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [Embed Images As Base64 When Converting Docx To Markdown In J](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [How to Save Page as JPEG and Extract Images from Documents with Aspose.Words for Java](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

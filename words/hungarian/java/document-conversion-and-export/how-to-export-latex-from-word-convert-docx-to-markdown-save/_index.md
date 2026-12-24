@@ -78,10 +78,6 @@ title: 'Hogyan exportáljuk a LaTeX-et a Wordből: DOCX konvertálása Markdown-
 url: /hu/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX-et Word-ből: DOCX konvertálása markdownba és PDF mentése
 
 Valaha is elgondolkodtál **hogyan exportáljunk LaTeX-et** egy Word fájlból anélkül, hogy elveszítenénk a bonyolult egyenleteket? Nem vagy egyedül. Sok projektben—tudományos dolgozatokban, technikai blogokban vagy belső dokumentációkban—szükség van arra, hogy a LaTeX-et kinyerjük egy `.docx`-ből, az egészet markdownba konvertáljuk, és még mindig megőrizzük a rendezett PDF változatot a terjesztéshez.  
@@ -316,8 +312,3 @@ A: Nem natívan; a PDF-ek nem értik a LaTeX‑et. Először képként kellene r
 - [Hogyan exportáljunk LaTeX-et Docx‑ből – Teljes Java útmutató](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [Docx konvertálása markdownba – Teljes útmutató matematikai exporttal](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [Docx mentése txt‑ként LaTeX matematikai exporttal – Teljes Java útmutató](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

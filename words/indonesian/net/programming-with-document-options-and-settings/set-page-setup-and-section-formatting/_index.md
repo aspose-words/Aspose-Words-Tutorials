@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Pengaturan Halaman dan Pemformatan Bagian
 
 ## Perkenalan
@@ -107,15 +101,3 @@ Anda bisa mendapatkan uji coba gratis dari [Aspose merilis halaman](https://rele
 ### Di mana saya dapat menemukan dukungan untuk Aspose.Words untuk .NET?
 
 Untuk dukungan, Anda dapat mengunjungi [Forum dukungan Aspose.Words](https://forum.aspose.com/c/words/8) tempat Anda dapat mengajukan pertanyaan dan mendapatkan bantuan dari komunitas dan pengembang Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

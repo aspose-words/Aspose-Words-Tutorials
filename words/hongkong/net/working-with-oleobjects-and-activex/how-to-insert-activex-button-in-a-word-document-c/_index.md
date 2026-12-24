@@ -54,10 +54,6 @@ title: 如何在 Word 文件中插入 ActiveX 按鈕 (C#)
 url: /zh-hant/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文件中插入 ActiveX 按鈕 (C#)
 
 如果你想了解 **如何在 Word 檔案中插入 ActiveX** 控制項，本指南將示範使用 Aspose.Words for .NET 的完整步驟。你將 **新增指令按鈕**、**設定按鈕標題**，並 **產生可互動的按鈕**，讓文件開啟時即可使用。
@@ -243,8 +239,3 @@ namespace WordActiveXDemo
 
 - [How to add ActiveX button in a Word document with Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

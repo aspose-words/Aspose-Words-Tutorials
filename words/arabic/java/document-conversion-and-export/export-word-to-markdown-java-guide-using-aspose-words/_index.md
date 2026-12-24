@@ -51,10 +51,6 @@ title: كيفية تصدير markdown من Word باستخدام Java و Aspose.
 url: /ar/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير markdown من Word باستخدام Java و Aspose.Words
 
 هل احتجت يومًا إلى **تصدير Word إلى markdown** لكنك واجهت مشاكل مع الصور أو ملفات تالفة؟ لست وحدك. في العديد من المشاريع، يحتاج المطورون إلى تحويل ملف `.docx` إلى markdown نظيف لتوليد المواقع الثابتة، أو خطوط أنابيب الوثائق، أو حتى قواعد معرفة الروبوتات الدردشة.  
@@ -293,11 +289,3 @@ Aspose.Words يدمج الخطوط تلقائيًا في PDF عند استخدا
 - [How To Recover Docx Files With Aspose Words Step By Step Gui](/words/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/)
 - [Convert Docx To Markdown Java Guide With Image Extraction](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
 - [How To Export Latex From Word Convert Docx To Markdown Save](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

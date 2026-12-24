@@ -36,10 +36,6 @@ title: วิธีตั้งค่าคุณสมบัติซ่อน�
 url: /th/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า hidden property ของ shape ใน Aspose.Words สำหรับ C#
 
 หากคุณต้องการ **ตั้งค่า hidden property ของ shape** ในเอกสาร Word, บทแนะนำนี้จะแสดงขั้นตอนที่แน่นอนโดยใช้ Aspose.Words สำหรับ .NET ไม่ว่าคุณจะกำลังสร้างเครื่องมือเทมเพลต, สร้างรายงาน, หรือฝังโลโก้ที่ต้องคงเป็นแบบมองไม่เห็น, คุณจะได้เรียนรู้วิธีแทรกรูปภาพและซ่อน shape เพื่อให้ไม่ปรากฏใน UI หรือผลลัพธ์การพิมพ์
@@ -195,8 +191,3 @@ Console.WriteLine($"Shape hidden? {isHidden}");
 - [สร้างรูปสี่เหลี่ยมใน Word ด้วย Aspose.Words – คู่มือขั้นตอน](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [แทรกรูปภาพ Inline ในเอกสาร Word ด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

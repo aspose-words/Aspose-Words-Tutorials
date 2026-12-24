@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中将文档拆分为页面
-
 
 如果您使用 Java 进行文档处理，Aspose.Words for Java 是一款功能强大的 API，可以帮助您高效地将文档拆分成单独的页面。在本分步教程中，我们将指导您使用提供的源代码完成文档拆分的过程。完成本教程后，您将能够轻松地拆分文档，从而提升您的文档管理能力。
 
@@ -702,14 +695,3 @@ Aspose.Words for Java 对可拆分的页面数量没有具体限制。但是，�
 ### 拆分文档时如何处理页眉和页脚？
 
 使用 Aspose.Words for Java 库拆分文档时，可以处理页眉和页脚。您可以将页眉和页脚内容从原始文档复制到拆分后的文档，以确保它们正确保存。您可能需要根据特定的页眉和页脚需求自定义此过程。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

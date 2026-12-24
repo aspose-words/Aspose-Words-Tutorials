@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereiken Tekst ophalen in Word-document
 
 ## Invoering
@@ -115,14 +109,3 @@ De uitgebreide documentatie vindt u hier [hier](https://reference.aspose.com/wor
 ### Hoe krijg ik ondersteuning voor Aspose.Words voor .NET?
 
 Voor ondersteuning kunt u terecht op het Aspose.Words forum [hier](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

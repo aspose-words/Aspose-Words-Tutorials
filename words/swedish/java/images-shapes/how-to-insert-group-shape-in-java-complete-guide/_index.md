@@ -62,10 +62,6 @@ title: hur man infogar gruppform i Java – Komplett guide
 url: /sv/java/images-shapes/how-to-insert-group-shape-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man infogar gruppform i Java – Komplett guide
 
 Har du någonsin funderat **hur man infogar gruppform** i ett Word‑dokument med Java? Du är inte ensam. Oavsett om du bygger en rapportgenerator eller en dynamisk flyer‑skapare, håller gruppering av former din layout prydlig och din kod hanterbar.
@@ -229,8 +225,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

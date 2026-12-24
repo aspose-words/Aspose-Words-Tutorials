@@ -32,10 +32,6 @@ title: Jak wyeksportować formuły matematyczne z Worda do LaTeXa – Kompletny 
 url: /pl/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować równania z Worda do LaTeX – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak wyeksportować równania** z pliku Microsoft Word bez ręcznego przepisywania każdej formuły? Nie jesteś jedyny. W wielu projektach naukowych lub akademickich potrzeba przekształcenia równań Worda w kod LaTeX pojawia się częściej, niż się wydaje. Dobra wiadomość? Dzięki kilku linijkom C# i odpowiedniej bibliotece możesz zautomatyzować cały proces — bez konieczności kopiowania i wklejania.
@@ -256,8 +252,3 @@ Wypróbuj, dostosuj opcje i pozwól kodowi wykonać ciężką pracę. Powodzenia
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkryć alternatywne podejścia w własnych projektach.
 
 - [Zapisz dokument jako Txt – Eksportuj równania Worda do LaTeX w C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

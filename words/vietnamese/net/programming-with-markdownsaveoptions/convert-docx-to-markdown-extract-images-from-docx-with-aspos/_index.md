@@ -25,10 +25,6 @@ title: Chuyển DOCX sang Markdown – Trích xuất hình ảnh từ DOCX bằn
 url: /vi/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-extract-images-from-docx-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển DOCX sang Markdown – Trích xuất hình ảnh từ DOCX trong C#
 
 Bạn đã bao giờ cần **chuyển DOCX sang Markdown** nhưng gặp khó khăn vì các hình ảnh biến mất trong kết quả chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, phiên bản markdown là hoàn hảo cho việc kiểm soát phiên bản hoặc các trình tạo trang tĩnh, nhưng các hình ảnh lại bị bỏ lại, biến một tài liệu phong phú thành một tệp văn bản trống rỗng.  
@@ -309,8 +305,3 @@ Trong một lần chạy duy nhất, mã thực hiện:
 Từ đây bạn có thể:
 
 - Plug
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

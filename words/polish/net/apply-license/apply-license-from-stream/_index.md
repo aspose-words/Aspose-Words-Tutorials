@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj licencję ze strumienia
 
 ## Wstęp
@@ -106,15 +100,3 @@ Zapisz go w bezpiecznym miejscu w katalogu projektu i upewnij się, że Twoja ap
 
 ###5. Czy mogę zastosować licencję z innych źródeł, np. transmisji internetowej?
 Tak, obowiązuje ta sama zasada. Upewnij się tylko, że strumień zawiera dane pliku licencji.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

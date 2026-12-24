@@ -43,10 +43,6 @@ title: Vytvořte souhrnnou zprávu v C# – Kompletní krok za krokem průvodce
 url: /cs/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte souhrnnou zprávu v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamysleli **jak automaticky shrnout Word** dokumenty bez ručního kopírování odstavců? Nejste v tom sami. Ať už potřebujete rychlé shrnutí pro rozsáhlou zprávu, nebo chcete napájet dashboard stručnými poznatky, schopnost **vytvořit souhrnnou zprávu** programově může ušetřit hodiny ruční práce.
@@ -311,8 +307,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvořte markdown z Wordu – Kompletní průvodce v C#](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Vytvořte Word dokument s tabulkou pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

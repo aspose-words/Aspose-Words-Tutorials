@@ -21,10 +21,6 @@ title: Cara Menambahkan Bayangan di C# – Panduan Pemrograman Lengkap
 url: /id/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Bayangan di C# – Panduan Pemrograman Lengkap
 
 Cara menambahkan bayangan di C# adalah kebutuhan umum ketika Anda ingin grafik Anda tampak menonjol dari halaman. Pada tutorial ini kami akan memandu Anda langkah demi langkah untuk mengatur bayangan sebuah bentuk, termasuk cara mengatur jarak bayangan, menyesuaikan blur, dan memilih warna yang tepat.  
@@ -249,8 +245,3 @@ Setelah menguasai dasar‑dasarnya, coba bereksperimen:
 Setiap variasi memperkuat konsep inti yang sama, sehingga Anda akan nyaman menyesuaikan bayangan untuk skenario apa pun.  
 
 Ada pertanyaan lebih lanjut? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

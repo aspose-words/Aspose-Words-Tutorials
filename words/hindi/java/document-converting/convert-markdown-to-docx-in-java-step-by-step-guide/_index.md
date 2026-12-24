@@ -51,10 +51,6 @@ title: जावा में मार्कडाउन को DOCX में 
 url: /hi/java/document-converting/convert-markdown-to-docx-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में मार्कडाउन को DOCX में बदलें – चरण‑दर‑चरण गाइड
 
 यदि आपको **मार्कडाउन को DOCX में बदलने** की आवश्यकता है, तो यह गाइड आपको Aspose.Words for Java के साथ यह करने का तरीका दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो *.md* फ़ाइल को लोड करता है, अंडरलाइन फ़ॉर्मेटिंग को बरकरार रखता है, और परिणाम को Word दस्तावेज़ के रूप में सहेजता है। यही तरीका आपको बैच जॉब्स, CI पाइपलाइन, या डेस्कटॉप यूटिलिटीज़ में **मार्कडाउन फ़ाइल को Word दस्तावेज़ में बदलने** की भी अनुमति देता है।
@@ -251,8 +247,3 @@ public class BatchMarkdownConverter {
 
 - [Docx फ़ाइल को Markdown में बदलें](/words/english/net/basic-conversions/docx-to-markdown/)
 - [docx को markdown में बदलें – Aspose.Words के साथ गणितीय समीकरणों को LaTeX में निर्यात करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

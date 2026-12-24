@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestructureerd document tagbereik start XML-toewijzing
 
 ## Invoering
@@ -128,14 +122,3 @@ Absoluut! Je kunt complexe XML-structuren toewijzen aan SDT's door gedetailleerd
 
 ### Hoe kan ik een XML-onderdeel uit een document verwijderen?
 U kunt een XML-onderdeel verwijderen door de `Remove` methode op de `CustomXmlParts` verzameling, het doorgeven van de `xmlPartId` van het XML-gedeelte dat u wilt verwijderen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Hogyan használjuk az Aspose-t kép beszúrására és elrejtésére egy 
 url: /hu/java/images-shapes/how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose-t kép beszúrására és elrejtésére egy Word dokumentumban
 
 Ha **aspose insert image**-t kell egy Word fájlba beszúrni úgy, hogy a kép láthatatlan maradjon, ez az útmutató pontosan megmutatja, hogyan. Egy teljes Java példát fogsz látni, amely beszúr egy képet, rejtettként jelöli, és a dokumentumot a elrendezést érintetlenül menti.
@@ -214,8 +210,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan szúrjunk be képet a docx-be és rejtsük el a képet Word-ben Java-val](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 - [Word dokumentum létrehozása rejtett képpel Java-ban az Aspose.Words használatával](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
 - [Kép elrejtése Word-ben – lépésről‑lépésre Java útmutató Aspose-szal](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Word opslaan als Markdown met Aspose.Words – Volledige C#‑gids
 url: /nl/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als Markdown – Complete C# Walkthrough
 
 Heb je ooit **Word als markdown moeten opslaan** maar wist je niet waar je moest beginnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een rijke .docx willen omzetten naar een schone .md terwijl de afbeeldingen behouden blijven. Het goede nieuws? Met Aspose.Words kun je Word naar markdown converteren in een handvol regels, afbeeldingen uit Word halen en die afbeeldingen zelfs naar een CDN pushen voor snelle levering.
@@ -189,8 +185,3 @@ Vanaf hier kun je:
 - De callback uitbreiden om thumbnails te genereren of metadata aan afbeeldingen toe te voegen.
 
 Probeer het, pas de callback aan op jouw infrastructuur, en laat de markdown‑output het zware werk doen voor je statische sites of documentatie‑pijplijnen. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

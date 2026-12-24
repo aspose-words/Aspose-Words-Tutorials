@@ -23,10 +23,6 @@ title: 如何在將 DOCX 轉換為 Markdown 時嵌入圖片 – 完整指南
 url: /zh-hant/python/document-conversion/how-to-embed-images-when-converting-docx-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在將 DOCX 轉換為 Markdown 時嵌入圖片 – 完整指南
 
 有沒有想過 **如何嵌入圖片** 到由 Word 文件產生的 Markdown 檔案中？你並不是唯一的遇到此問題的人。許多開發者在嘗試將 DOCX 轉換為 Markdown 時會卡關，結果得到破碎的圖片連結。好消息是？只要幾行 Python 程式碼加上 Aspose.Words，就能讓每張圖片完整保留，甚至以 Base64 data‑URI 形式嵌入。
@@ -250,8 +246,3 @@ print("   Images are now inline Base64 data‑URIs.")
 盡情實驗吧——或許你會改用 CDN URL 取代大型檔案的 Base64 內嵌，或加入 OCR 以處理掃描圖像。可能性無限，而你現在已具備堅實的基礎。
 
 如果你遇到任何 sn
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

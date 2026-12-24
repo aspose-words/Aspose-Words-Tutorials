@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obraz
 
 ## Wstęp
@@ -84,14 +78,3 @@ Tak, możesz dodać obrazy z adresu URL, podając adres URL w polu `InsertImage`
 
 ### Jak mogę uzyskać bezpłatną wersję próbną Aspose.Words dla .NET?  
 Możesz otrzymać bezpłatną wersję próbną [Strona internetowa Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

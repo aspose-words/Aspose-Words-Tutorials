@@ -45,10 +45,6 @@ title: إنشاء مستند Word فارغ مع زر أمر – دليل خطو�
 url: /ar/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ مع زر أمر – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** يحتوي على زر تفاعلي، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Words for .NET. ستتعلم **إدراج زر أمر**، تعديل مظهره، وجعله قابلًا للنقر—كل ذلك في بضع أسطر من C#.
@@ -227,8 +223,3 @@ namespace WordButtonDemo
 
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

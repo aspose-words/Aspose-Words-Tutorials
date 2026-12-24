@@ -24,10 +24,6 @@ title: Créer un dossier C# – Convertir Word en Markdown et extraire les image
 url: /fr/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un dossier C# – Convertir Word en Markdown & Extraire les images
 
 Vous avez déjà eu besoin de **create folder C#** tout en transformant un document Word en markdown et en extrayant chaque image ? Vous n'êtes pas le seul à vous gratter la tête à ce sujet. Dans de nombreux pipelines d'automatisation, vous vous retrouvez à jongler avec des tâches de système de fichiers, la conversion de formats et la gestion de données binaires—le tout en une seule fois.  
@@ -265,8 +261,3 @@ Ouvrez le markdown dans n'importe quel visualiseur (VS Code, GitHub ou un gén
 | Question | Réponse |
 |----------|--------|
 | **Et si le dossier cible contient déjà des fichiers ?** | `Directory.CreateDirectory` ne remplacera pas les fichiers. Si vous avez besoin d'une exécution propre, supprimez |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

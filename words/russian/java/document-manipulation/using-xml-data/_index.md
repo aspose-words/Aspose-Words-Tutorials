@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование XML-данных в Aspose.Words для Java
-
 
 ## Введение в использование XML-данных в Aspose.Words для Java
 
@@ -84,14 +77,3 @@ doc.save("Your Directory Path" + "MustacheSyntaxUsingDataSet.docx");
 ### Что такое синтаксис Mustache и когда его следует использовать?
 
 Синтаксис Mustache позволяет вам форматировать поля слияния почты более гибко. Используйте `doc.getMailMerge().setUseNonMergeFields(true)` для включения синтаксиса Mustache.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

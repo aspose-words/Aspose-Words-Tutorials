@@ -52,10 +52,6 @@ title: Hogyan exportáljunk markdownot a Wordből Java-ban az Aspose.Words haszn
 url: /hu/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk markdownot Wordből Java-ban az Aspose.Words segítségével
 
 Valaha szükséged volt **Word markdownba exportálására**, de képekkel vagy sérült fájlokkal akadtak akadályok? Nem vagy egyedül. Sok projektben a fejlesztőknek egy `.docx`-et kell tiszta markdownra konvertálniuk statikus weboldalak generátoraihoz, dokumentációs folyamatokhoz vagy akár chatbot tudásbázisokhoz.  
@@ -294,10 +290,3 @@ Ha bármilyen furcsaságba ütköztél, vagy van egy olyan felhasználási eset,
 - [Hogyan állítsuk helyre a Docx fájlokat az Aspose Words lépésről lépésre GUI-val](/words/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/)
 - [Docx konvertálása Markdown Java útmutató kékkivonattal](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
 - [Hogyan exportáljunk LaTeX-et Wordből, konvertáljunk Docx-et Markdownba, mentés](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

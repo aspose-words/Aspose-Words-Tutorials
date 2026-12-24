@@ -56,10 +56,6 @@ title: Cách tạo biểu đồ tròn trong tài liệu Word bằng Aspose.Words
 url: /vi/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo pie chart trong tài liệu Word bằng Aspose.Words
 
 Nếu bạn cần **tạo pie chart** một cách lập trình, Aspose.Words làm cho việc này trở nên đơn giản. Trong hướng dẫn này, bạn sẽ thấy cách **chèn chart vào Word**, cấu hình series, **thêm data labels vào pie chart**, và cuối cùng **hiển thị phần trăm trên pie chart** để hình ảnh truyền đạt giá trị chính xác. Khi kết thúc, bạn sẽ có một ví dụ hoàn chỉnh, có thể chạy được mà bạn có thể đưa vào bất kỳ dự án .NET nào.
@@ -286,8 +282,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chèn Column Chart trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Tạo Word Scatter Chart bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Chèn Area Chart trong tài liệu Word | Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

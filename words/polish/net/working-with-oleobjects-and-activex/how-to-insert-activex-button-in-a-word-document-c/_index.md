@@ -57,10 +57,6 @@ title: Jak wstawić przycisk ActiveX w dokumencie Word (C#)
 url: /pl/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić przycisk ActiveX w dokumencie Word (C#)
 
 Jeśli potrzebujesz wiedzieć **jak wstawić ActiveX** kontrolki do pliku Word, ten przewodnik pokazuje dokładne kroki z Aspose.Words dla .NET. **Dodasz przycisk polecenia**, **ustawisz podpis przycisku** i **wygenerujesz interaktywny przycisk**, który działa po otwarciu dokumentu.
@@ -244,8 +240,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [How to add ActiveX button in a Word document with Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

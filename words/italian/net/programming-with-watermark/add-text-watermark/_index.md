@@ -73,23 +73,11 @@ og_description: Scopri come auto‑applicare una filigrana rossa diagonale a cia
 og_image_alt: Guida che mostra come aggiungere una filigrana di testo rossa diagonale ai documenti Word usando Aspose.Words per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi una filigrana di testo rossa diagonale ai documenti Word usando Aspose.Words per .NET
 Questo tutorial dimostra come incorporare automaticamente una filigrana di testo rossa diagonale in ogni documento Word creato durante la generazione di report batch. Utilizzando le classi Document e DocumentBuilder di Aspose.Words per .NET, la filigrana viene applicata programmaticamente mentre i file vengono prodotti, garantendo che ogni documento riporti lo stesso branding o avviso di riservatezza senza sforzo manuale.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -129,12 +117,3 @@ A: Lo snippet crea una nuova istanza di **Document**, ma è possibile aprire qua
 
 **Q: Come posso usare un colore RGB personalizzato per la filigrana invece del **Color.Red** predefinito?**  
 A: Assegna un colore personalizzato con **Color.FromArgb(red, green, blue)** alla proprietà **Color** di **TextWatermarkOptions**, ad esempio `Color = Color.FromArgb(128, 0, 128)` per il viola.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,13 +26,6 @@ title: Hogyan exportáljunk LaTeX-et DOCX-ből – Lépésről lépésre útmuta
 url: /hu/net/programming-with-txtsaveoptions/how-to-export-latex-from-docx-step-by-step-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX-et DOCX-ből – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk LaTeX-et** egy Word dokumentumból anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok fejlesztőnek kell egyenleteket kinyernie *.docx* fájlokból, és egyszerű szöveges csővezetékekbe helyeznie őket, és a szokásos másolás‑beillesztés út gyorsan rémálommá válik.
@@ -176,8 +169,3 @@ Most az egyenletek Unicode karakterként jelennek meg (pl. „E = mc²”). Ez h
 - Nézd meg az Aspose.Words **MailMerge** funkcióját, hogy programozottan generálj sok DOCX fájlt, majd a bemutatott módszerrel tömegesen konvertáld őket.
 
 Van még kérdésed? Írj egy megjegyzést, kísérletezz, és engedd, hogy a LaTeX áramoljon! Boldog kódolást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda dokumentegenskaper i Aspose.Words för Java
-
 
 ## Introduktion till dokumentegenskaper
 
@@ -171,14 +164,3 @@ Genom att länka till innehåll i ett dokument kan du skapa dynamiska referenser
 ### Hur kan jag konvertera mellan olika måttenheter i Aspose.Words för Java?
 
 Du kan konvertera mellan olika måttenheter i Aspose.Words för Java genom att använda `ConvertUtil` klass. Den tillhandahåller metoder för att konvertera enheter som tum till punkter, punkter till centimeter och mer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

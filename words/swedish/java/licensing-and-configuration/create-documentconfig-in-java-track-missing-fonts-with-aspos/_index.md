@@ -41,10 +41,6 @@ title: Skapa DocumentConfig i Java – Spåra saknade teckensnitt med Aspose.Wor
 url: /sv/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa DocumentConfig i Java – Spåra saknade teckensnitt med Aspose.Words
 
 **Skapa DocumentConfig i Java** för att övervaka varningar om teckensnittssubstitution när ett Word‑dokument laddas. Har du någonsin undrat varför vissa tecken ser konstiga ut efter att du öppnat en DOCX? Oftast beror det på att originalteckensnittet saknas på maskinen, och Aspose.Words byter det tyst. I den här handledningen visar vi exakt hur du **spårar saknade teckensnitt** så att du aldrig blir överraskad av ett felaktigt tecken igen.
@@ -226,8 +222,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Använda teckensnitt i Aspose.Words för Java](/words/english/java/using-document-elements/using-fonts/)
 - [Anpassa temafärger och teckensnitt i Aspose.Words Java: En omfattande guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Hur man skapar PDF-dokument med Aspose.Words för Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

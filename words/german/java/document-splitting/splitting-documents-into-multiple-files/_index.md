@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aufteilen von Dokumenten in mehrere Dateien
 
 ## Einführung
@@ -93,14 +87,3 @@ Laden Sie die Bibliothek herunter von [Hier](https://releases.aspose.com/words/j
 
 ### Kann ich diesen Code in einer Webanwendung verwenden?
 Absolut! Stellen Sie einfach sicher, dass die erforderlichen Berechtigungen für Datei-E/A-Vorgänge konfiguriert sind.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

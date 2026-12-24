@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعادة تشغيل ترقيم الصفحات
 
 ## مقدمة
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 يستورد مقتطف التعليمات البرمجية هذا `Aspose.Words` مساحة الاسم، التي تتيح الوصول إلى فئات معالجة المستندات الأساسية. بالإضافة إلى ذلك، نستورد `Aspose.Words.Settings` مساحة اسم، تقدم خيارات لتخصيص سلوك المستند.
-
 
 الآن، دعنا نتعمق في الخطوات العملية المتضمنة في إعادة تشغيل ترقيم الصفحات داخل مستنداتك:
 
@@ -118,14 +111,3 @@ dstDoc.Save(dataDir + "final_document.docx");
 ### أين يمكنني العثور على المزيد من الموارد أو المساعدة؟
 
 توفر Aspose بوابة توثيق شاملة [رابط التوثيق](https://reference.aspose.com/words/net/) الذي يتعمق في وظائف ترقيم الصفحات وميزات Aspose.Words الأخرى. بالإضافة إلى ذلك، منتدى Aspose.Words النشط [رابط الدعم](https://forum.aspose.com/c/words/8) تعتبر منصة رائعة للتواصل مع مجتمع المطورين وطلب المساعدة بشأن التحديات المحددة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

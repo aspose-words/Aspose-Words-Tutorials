@@ -49,10 +49,6 @@ title: Cách lưu PDF từ Word với các hình dạng nội tuyến – Hướ
 url: /vi/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu PDF từ Word với Các Hình Inline – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách lưu PDF** từ một tệp Word mà không mất bố cục của các hình ảnh nổi chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng báo cáo hoặc lập hoá đơn, những hình dạng nổi—như hộp văn bản, chú thích, hoặc biểu tượng trang trí—thường bị dịch chuyển khi bạn chỉ nhấn “Save As PDF.”  
@@ -255,8 +251,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

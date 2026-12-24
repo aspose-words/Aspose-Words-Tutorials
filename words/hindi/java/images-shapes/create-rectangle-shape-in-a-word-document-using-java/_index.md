@@ -53,10 +53,6 @@ title: जावा का उपयोग करके वर्ड दस्�
 url: /hi/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके Word दस्तावेज़ में आयताकार आकार बनाएं
 
 यदि आपको Word फ़ाइल के अंदर **आयताकार आकार बनाना** है, तो यह गाइड आपको जावा के साथ इसे कैसे करें, बिल्कुल दिखाएगा। आप देखेंगे कि **Word में आकार जोड़ें**, **आकार के आयाम सेट करें**, और अंत में **Word दस्तावेज़ सहेजें** बिना अपने IDE को छोड़े।
@@ -234,8 +230,3 @@ public class RectangleShapeDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Rectangle Shape in Java Word Document – Full Step‑by‑Step Guide](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [Create word document java – hide shape and set fill color](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

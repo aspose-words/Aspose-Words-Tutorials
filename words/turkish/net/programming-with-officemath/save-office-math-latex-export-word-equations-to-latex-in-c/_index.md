@@ -24,10 +24,6 @@ title: save office math latex – Word denklemlerini C#'ta LaTeX'e aktar
 url: /tr/net/programming-with-officemath/save-office-math-latex-export-word-equations-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save office math latex – Export Word equations to LaTeX with Aspose.Words
 
 Hiç bir `.docx` dosyasından **save office math latex** almanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz ve iyi haber şu ki çözüm oldukça basit. Bu rehberde, Aspose.Words for .NET kullanarak Word denklemlerini LaTeX (ve hatta MathML) olarak dışa aktarmanın tam adımlarını gösterecek, aynı zamanda **save word plain text** işlemini de nasıl yapacağınızı anlatacağız.
@@ -216,8 +212,3 @@ class Program
 
 - **Performance concerns for huge documents?**  
   The library streams the output, so memory usage stays modest. However
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

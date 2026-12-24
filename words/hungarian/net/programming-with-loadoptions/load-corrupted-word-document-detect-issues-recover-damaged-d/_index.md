@@ -26,10 +26,6 @@ title: Sérült Word-dokumentum betöltése – Problémák felderítése és a 
 url: /hu/net/programming-with-loadoptions/load-corrupted-word-document-detect-issues-recover-damaged-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sérült Word dokumentum betöltése – Problémák észlelése és sérült docx helyreállítása
 
 Próbált már megnyitni egy Word fájlt, amely hirtelen megtagadja a betöltést, és homályos hibákat dob? Nem egyedül van. **Load corrupted word document** egy olyan helyzet, amellyel sok fejlesztő szembesül felhasználói feltöltések, automatizált folyamatok vagy régi archívumok kezelése során. A jó hír? Az Aspose.Words segítségével **detect corrupted word file** azonnal elvégezhető, és eldöntheti, hogy megszakítja-e a folyamatot vagy megpróbál javítást végrehajtani. Ebben az útmutatóban végigvezetjük, hogyan **recover damaged docx** a könyvtár `LoadOptions`‑ával — külső eszközök nélkül.
@@ -258,8 +254,3 @@ A következő lépések lehetnek:
 - **Advanced recovery** – használja a `DocumentVisitor`‑t, hogy végigjárja a javított dokumentumot, és csak a szükséges elemeket (táblázatok, képek stb.) gyűjtse össze.
 
 Próbálja ki, finomítsa a helyreállítási beállításokat a saját forgatókönyvéhez, és hagyja, hogy a könyvtár végezze a nehéz munkát. Ha bármilyen problémába ütközik, írjon kommentet vagy tekintse meg az Aspose.Words API referenciát a mélyebb testreszabáshoz. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

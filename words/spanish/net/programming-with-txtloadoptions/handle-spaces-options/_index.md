@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opciones de manejo de espacios
 
 ## Introducción
@@ -120,14 +114,3 @@ Aspose.Words se centra principalmente en los espacios iniciales y finales. Para 
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.Words para .NET?  
 Puedes visitar el [Documentación de Aspose.Words](https://reference.aspose.com/words/net/) Para obtener información y recursos más detallados.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

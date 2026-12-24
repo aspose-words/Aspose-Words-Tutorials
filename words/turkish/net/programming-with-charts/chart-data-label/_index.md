@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Veri Etiketini Özelleştir
 
 ## giriiş
@@ -141,15 +135,3 @@ Evet, Aspose.Words for .NET, .NET Core, .NET Standard ve .NET Framework ile uyum
 
 ### Aspose.Words for .NET için desteği nereden alabilirim?
 Ziyaret edebilirsiniz [destek forumu](https://forum.aspose.com/c/words/8) Aspose topluluğundan ve uzmanlardan yardım ve destek için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

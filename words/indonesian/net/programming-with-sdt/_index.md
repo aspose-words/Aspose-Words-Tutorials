@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan SDT
 
 Tutorial Aspose.Words untuk .NET memungkinkan Anda menjelajahi fitur-fitur pustaka secara mendalam dan mempelajari cara memprogram dengan konten terstruktur di Word menggunakan Kontrol Konten Terstruktur (SDT). Tutorial langkah demi langkah ini memandu Anda melalui langkah-langkah yang diperlukan untuk membuat, memanipulasi, dan mengekstrak data dari kontrol SDT di dokumen Word Anda.
@@ -44,13 +38,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Buat dokumen Word baru dan sisipkan kontrol konten dalam C#](./create-new-word-document-and-insert-content-control-in-c/) | Pelajari cara membuat dokumen Word baru dan menambahkan kontrol konten menggunakan C# dengan Aspose.Words untuk .NET. |
 | [Cara membuat dokumen Word dengan kontrol konten di C#](./how-to-create-word-document-with-content-controls-in-c/) | Pelajari cara membuat dokumen Word dengan kontrol konten menggunakan C# dan Aspose.Words untuk .NET. |
 | [Buat dokumen Word dengan kontrol teks biasa di C# menggunakan Aspose.Words](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Pelajari cara membuat dokumen Word dengan kontrol teks biasa menggunakan C# dan Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

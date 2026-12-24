@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java でテーブル内の垂直方向と水平方向のセル結合をマスターする
 
 ## 導入
@@ -197,13 +190,3 @@ A2: Aspose.Words は、どの形式でも一貫した書式設定を行います
 
 **Q3: 画像や複雑なコンテンツを含むセルを結合する場合、制限はありますか?**
 A3: 基本的なテキストはシームレスに機能しますが、マージ プロセス中に複雑な要素の形式が維持されることを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

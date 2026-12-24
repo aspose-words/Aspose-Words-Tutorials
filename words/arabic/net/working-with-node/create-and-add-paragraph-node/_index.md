@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء وإضافة عقدة فقرة
 
 ## مقدمة
@@ -90,14 +84,3 @@ Aspose.Words for .NET هي مكتبة فعّالة للتعامل مع مستن�
 
 ### هل يمكن لـ Aspose.Words for .NET التعامل مع المستندات الكبيرة؟
 بالتأكيد! صُمم Aspose.Words for .NET للتعامل بكفاءة مع المستندات الكبيرة، مما يجعله مثاليًا لتطبيقات المؤسسات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

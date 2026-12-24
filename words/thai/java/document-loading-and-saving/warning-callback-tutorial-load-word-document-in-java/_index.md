@@ -20,10 +20,6 @@ title: บทแนะนำการแจ้งเตือน callback – �
 url: /th/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # warning callback tutorial – โหลดเอกสาร Word ใน Java
 
 เคยลองโหลดไฟล์ **.docx** ใน Java แล้วเจอคำเตือนที่ไม่ชัดเจนเกี่ยวกับฟอนต์ที่หายไปหรือไม่? คุณไม่ได้เป็นคนเดียว ใน **warning callback tutorial** นี้ เราจะพาคุณผ่านตัวอย่างที่พร้อมใช้งานครบถ้วน ซึ่งไม่เพียงโหลดเอกสาร Word แต่ยังจับคำเตือนการแทนที่ฟอนต์เพื่อให้คุณสามารถตอบสนองต่อมันได้โดยโปรแกรม
@@ -241,8 +237,3 @@ public class WordLoader {
 ### มีคำถามไหม?
 
 อย่าลังเลที่จะฝากคอมเมนต์ด้านล่างหรือทักฉันบน GitHub ขอให้เขียนโค้ดอย่างสนุกสนานและขอให้เอกสารของคุณแสดงผลด้วยฟอนต์ที่คุณคาดหวังเสมอ!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

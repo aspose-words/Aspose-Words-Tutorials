@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pelacakan dan Pengelolaan Revisi Dokumen
-
 
 ## Perkenalan
 
@@ -132,14 +125,3 @@ Anda dapat mengunduh Aspose.Words untuk Java dari situs web di [https://releases
 ## Kesimpulan
 
 Dalam panduan lengkap ini, kami telah menjajaki cara melacak dan mengelola revisi dokumen menggunakan Aspose.Words untuk Java. Mulai dari memahami dasar-dasar Aspose.Words untuk Java hingga mengaktifkan pelacakan revisi dan mengelola versi dokumen, kini Anda memiliki pengetahuan untuk menangani manajemen revisi dokumen secara efektif dalam proyek Anda. Aspose.Words untuk Java adalah alat canggih yang menyederhanakan proses, baik Anda seorang pemula atau pengembang berpengalaman. Mulailah menggunakannya hari ini dan sederhanakan tugas manajemen dokumen Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 如何在 C# 中从 Word 创建 PDF – 完整指南
 url: /zh/net/programming-with-pdfsaveoptions/how-to-create-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 将 Word 转换为 PDF – 完整指南
 
 是否曾想过 **如何在不使用繁琐的 interop 库** 的情况下将 Word 文件转换为 PDF？你并不孤单。在许多项目中——比如自动化报表、发票生成或归档策略——将 `.docx` 转换为干净、可搜索的 PDF 是日常工作。好消息是？使用 Aspose.Words，你只需几行代码就能 **将 Word 转换为 PDF**，甚至还能让输出 **可供屏幕阅读器使用**。
@@ -227,8 +223,3 @@ pdfOptions.ImageQuality = 80; // 0‑100
 接下来可以尝试添加自定义页眉/页脚、嵌入公司徽标，或使用 Aspose.PDF 将多个 PDF 合并在一起。你也可以探索使用同一库将其他格式（如 HTML）转换为 PDF。
 
 如果你有任何问题——比如处理大文档或调节压缩参数——欢迎在下方留言。祝编码愉快，享受将 Word 转换为 PDF 的简便体验！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

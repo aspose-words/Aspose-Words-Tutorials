@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tvůrce dokumentů Vložit záložku do dokumentu Word
 
 ## Zavedení
@@ -121,14 +115,3 @@ Rozhodně! Do záložky můžete přidat text, tabulky, obrázky nebo jakékoli 
 
 ### Je Aspose.Words pro .NET zdarma k použití?
 Aspose.Words pro .NET je komerční produkt, ale bezplatnou zkušební verzi si můžete stáhnout z [zde](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les pieds de page dans un document Word
 
 ## Introduction
@@ -113,14 +107,3 @@ Aspose.Words prend en charge différentes versions du framework .NET, y compris 
 
 ### Où puis-je trouver une documentation et une assistance plus détaillées ?
 Vous pouvez accéder à des informations détaillées [documentation](https://reference.aspose.com/words/net/) et obtenez de l'aide sur le [Forum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書にフローティング画像を挿入する
 
 ## 導入
@@ -151,14 +145,3 @@ Aspose.Wordsは、次のようなさまざまな折り返しタイプをサポ�
 ### Aspose.Words for .NET の無料トライアルを入手するにはどうすればよいですか?
 
 無料トライアルは [Aspose無料トライアルページ](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

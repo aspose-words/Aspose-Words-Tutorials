@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum méretének csökkentése képek kicsinyítésével
 
 ## Bevezetés
@@ -96,14 +90,3 @@ Az ideális felbontás az Ön konkrét igényeitől függ. Általában a 72 DPI-
 
 ### Ingyenes az Aspose.Words .NET-hez?
 Az Aspose.Words for .NET egy kereskedelmi termék, de letölthet egy ingyenes próbaverziót. [itt](https://releases.aspose.com/) vagy jelentkezzen egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Técnicas avançadas de localização e substituição em documentos do Word
-
 
 ## Introdução às técnicas avançadas de localização e substituição em documentos do Word
 
@@ -127,14 +120,3 @@ Sim, você pode usar curingas e expressões regulares para executar operações 
 ### Posso substituir texto e ainda manter o controle das alterações feitas?
 
 Sim, você pode rastrear alterações usando o `revision` Recurso do Aspose.Words. Ele permite que você acompanhe todas as modificações feitas no documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

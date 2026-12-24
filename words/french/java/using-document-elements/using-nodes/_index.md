@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des nœuds dans Aspose.Words pour Java
 
 Dans ce tutoriel complet, nous explorerons l'utilisation des nœuds dans Aspose.Words pour Java. Les nœuds sont des éléments fondamentaux de la structure d'un document, et comprendre leur manipulation est crucial pour le traitement des documents. Nous explorerons divers aspects, notamment l'obtention de nœuds parents, l'énumération de nœuds enfants, ainsi que la création et l'ajout de nœuds de paragraphe.
@@ -129,15 +123,3 @@ Vous pouvez obtenir une licence temporaire pour Aspose.Words pour Java [ici](htt
 Pour obtenir de l'aide et des discussions, visitez le [Forum Aspose.Words pour Java](https://forum.aspose.com/).
 
 Commencez dès maintenant avec Aspose.Words pour Java et exploitez tout le potentiel du traitement de documents !
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

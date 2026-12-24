@@ -24,10 +24,6 @@ title: DOCX exportálása markdownba C#‑ban – Teljes útmutató
 url: /hu/net/programming-with-markdownsaveoptions/export-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx exportálása markdown formátumba C#‑ban – Teljes útmutató
 
 Valaha szükséged volt **docx exportálásra markdown formátumba**, de nem tudtad, melyik könyvtár tudja ezt megtenni a formázás megőrzésével? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja *convert word to markdown*-ot, mert a beépített eszközök vagy eltávolítják a fontos szóközöket, vagy összezavarják a táblázatokat.
@@ -211,8 +207,3 @@ Nyugodtan kísérletezz: próbálj ki különböző `EmptyParagraphExportMode` �
 Van kérdésed a **export word document markdown** témában, vagy segítségre van szükséged a kimenet finomhangolásához egy statikus weboldalkészítőhöz? Írj egy megjegyzést alább, és jó kódolást kívánok!
 
 ![docx exportálás markdown ábrázolás](https://example.com/placeholder.png "docx exportálás markdown példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

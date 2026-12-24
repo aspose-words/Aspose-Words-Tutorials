@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запишите все правила CSS в один файл
 
 ## Введение
@@ -98,15 +92,3 @@ Aspose.Words для .NET поддерживает различные форма�
 
 ### Где я могу найти больше ресурсов по Aspose.Words для .NET?
 Проверьте [документация](https://reference.aspose.com/words/net/) для получения подробных руководств и справок по API.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

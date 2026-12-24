@@ -26,10 +26,6 @@ title: Word konvertálása Markdown formátumba az Aspose.Words segítségével 
 url: /hu/net/programming-with-markdownsaveoptions/convert-word-to-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert word to markdown – Complete C# Tutorial
 
 Valaha is szükséged volt **convert word to markdown** megoldásra, de nem tudtad, hogyan tartsd meg a képeket? Ebben az útmutatóban végigvezetünk egy teljes C# megoldáson, amely lehetővé teszi, hogy **extract images from word** miközben **export word as markdown**.  
@@ -268,8 +264,3 @@ Futtasd a programot (`dotnet run`), és a konzol üzenetek megmutatják, hogy ho
 
 1. **Missing Images** – Ha egy dokumentum olyan képre hivatkozik, amely már törölve lett, a callback nem fog lefutni. A generált markdown törött hivatkozást tartalmaz majd. Ezt megelőzheted, ha a `args.Stream.Length`‑t ellenőrzöd a írás előtt.  
 2. **File Name Length
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

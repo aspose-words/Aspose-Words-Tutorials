@@ -7,12 +7,7 @@ weight: 11
 url: /ja/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リッチメディア画像でドキュメントのインパクトを高める
-
 
 ## 導入
 
@@ -168,9 +163,3 @@ Aspose.Words は、PDF、DOCX、HTML など、さまざまな形式へのドキ�
 ### ドキュメントのファイル サイズが大きくなりすぎないようにするにはどうすればよいですか?
 
 ファイル サイズを管理するには、Web 用に画像を最適化し、ドキュメントを保存するときに適切な圧縮設定を使用することを検討してください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

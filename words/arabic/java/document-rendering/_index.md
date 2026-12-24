@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض المستندات
-
 
 أطلق العنان لقوة عرض المستندات في تطبيقات جافا مع Aspose.Words! تغطي دروسنا التعليمية الشاملة كل ما تحتاج لمعرفته حول عرض المستندات، من المفاهيم الأساسية إلى التقنيات المتقدمة. تعلم كيفية عرض مستندات Word إلى صيغ مختلفة مثل PDF وXPS والصور بسهولة. كما تستكشف هذه الدروس خيارات العرض، مثل الصور عالية الجودة والصور المصغرة ونطاقات الصفحات المختلفة. مع Aspose.Words لجافا، يمكنك دمج وظائف معالجة النصوص والمستندات بسلاسة وتحقيق عرض مستندات فعال ودقيق.
 
@@ -48,13 +41,3 @@
 ### [العثور على الخطوط المفقودة في Java باستخدام Aspose.Words – دليل كامل](./find-missing-fonts-in-java-with-aspose-words-complete-guide/)
 ### [تسجيل رد نداء التحذير في جافا – دليل برمجة كامل](./register-warning-callback-in-java-complete-programming-guide/)
 تعلم كيفية تسجيل رد نداء التحذير في Aspose.Words لجافا لمعالجة التحذيرات أثناء التحويل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

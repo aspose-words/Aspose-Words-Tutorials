@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use o caractere de tabulação por nível para recuo de lista
 
 ## Introdução
@@ -133,14 +127,3 @@ Infelizmente, o tamanho da aba em `TxtSaveOptions` é fixo. Para ajustar o taman
 
 ### Posso usar essas configurações ao exportar para outros formatos, como PDF ou DOCX?
 As configurações específicas do caractere de tabulação se aplicam a arquivos de texto. Para formatos como PDF ou DOCX, você precisará ajustar as opções de formatação dentro desses formatos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

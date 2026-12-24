@@ -60,10 +60,6 @@ title: Simpan Word sebagai PDF – Konversi Bentuk menjadi Inline dengan Aspose.
 url: /id/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai PDF – Konversi Bentuk menjadi Inline dengan Aspose.Words
 
 Pernah bertanya-tanya bagaimana cara **save Word as PDF** sambil mempertahankan bentuk mengambang yang mengganggu tepat di tempat yang Anda inginkan? Anda tidak sendirian—banyak pengembang menemui kendala ketika sebuah DOCX dengan gambar, kotak teks, atau diagram menghasilkan konten yang tidak sejajar dalam PDF yang dihasilkan.  
@@ -210,8 +206,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 
 - [Simpan Word sebagai PDF dengan Aspose.Words – Panduan Lengkap C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

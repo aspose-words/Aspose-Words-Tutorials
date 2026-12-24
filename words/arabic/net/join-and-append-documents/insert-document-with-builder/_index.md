@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مستند باستخدام المنشئ
 
 ## مقدمة
@@ -130,14 +124,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح للمطورين بإن�
 
 ### أين يمكنني العثور على المزيد من الموارد والدعم؟  
 لمزيد من المعلومات، يمكنك التحقق من [التوثيق](https://reference.aspose.com/words/net/)أو قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/words/8) للحصول على المساعدة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

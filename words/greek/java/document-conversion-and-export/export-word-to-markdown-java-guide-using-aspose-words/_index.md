@@ -52,10 +52,6 @@ title: Πώς να εξάγετε markdown από το Word σε Java χρησι
 url: /el/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε markdown από το Word σε Java χρησιμοποιώντας το Aspose.Words
 
 Έχετε ποτέ χρειαστεί να **εξάγετε Word σε markdown** αλλά αντιμετωπίζετε εμπόδια με εικόνες ή κατεστραμμένα αρχεία; Δεν είστε οι μόνοι. Σε πολλά έργα, οι προγραμματιστές πρέπει να μετατρέψουν ένα `.docx` σε καθαρό markdown για γεννήτριες στατικών ιστοσελίδων, αγωγούς τεκμηρίωσης ή ακόμη και βάσεις γνώσης chatbot.  
@@ -294,11 +290,3 @@ public class CombinedExportTutorial {
 - [Πώς να ανακτήσετε αρχεία Docx με Aspose Words βήμα-βήμα GUI](/words/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/)
 - [Μετατροπή Docx σε Markdown Java Οδηγός με Εξαγωγή Εικόνων](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
 - [Πώς να εξάγετε LaTeX από Word, Μετατροπή Docx σε Markdown, Αποθήκευση](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak udržet své dokumenty v bezpečí
-
 
 tomto digitálním věku, kde jsou informace klíčové, je uchovávání vašich dokumentů v bezpečí nanejvýš důležité. Ať už se jedná o osobní soubory, obchodní dokumenty nebo důvěrná data, jejich ochrana před neoprávněným přístupem a potenciálními hrozbami je klíčová. V této komplexní příručce vás provedeme procesem zabezpečení vašich dokumentů pomocí Aspose.Words pro Javu, výkonné knihovny pro zpracování textu a manipulaci s dokumenty.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. Převod zabezpečených dokumentů do jiných formátů
 
 Aspose.Words pro Javu vám také umožňuje převádět zabezpečené dokumenty do různých formátů, jako je PDF nebo HTML:
@@ -200,13 +192,3 @@ Ne, Aspose.Words neposkytuje funkce pro obnovení hesla. Ujistěte se, že máte
 
 ### Mohu si přizpůsobit vzhled vodoznaků?
 Ano, vzhled vodoznaků si můžete plně přizpůsobit, včetně textu, písma, barvy, velikosti a rotace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

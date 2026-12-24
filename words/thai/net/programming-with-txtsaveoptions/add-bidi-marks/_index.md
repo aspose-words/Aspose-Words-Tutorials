@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเครื่องหมาย Bidi ในเอกสาร Word
 
 ## การแนะนำ
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.AddBidiMarks.txt", saveOptions);
 
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ .NET ได้จากที่ไหน
 คุณสามารถสำรวจเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ .NET ได้ผ่านทาง [เอกสารประกอบ Aspose](https://reference.aspose.com/words/net/) และเข้าถึง [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/words/8) เพื่อความช่วยเหลือเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Word képek mentése – Word átalakítása Markdown formátumba az Aspo
 url: /hu/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word képek mentése – Word konvertálása Markdownra az Aspose-szal
 
 Valaha szükséged volt **Word képek mentésére**, amikor egy `.docx`-et Markdownra konvertálsz? Nem vagy egyedül. Sok fejlesztő szembesül a problémával, amikor a konverzió a képeket egyetlen blobba helyezi, vagy még rosszabb, teljesen elveszíti őket.  
@@ -263,8 +259,3 @@ Innen tovább:
 Próbáld ki egy valódi projektben, igazítsd a névadási logikát a saját konvencióidhoz, és hagyd, hogy az automatizálás végezze a nehéz munkát. Boldog kódolást!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilenlesezeichen im Word-Dokument entwirren
 
 ## Einführung
@@ -142,9 +138,3 @@ Derzeit konzentriert sich der Code auf das Entwirren von Lesezeichen, die sich �
 ### Gibt es bei der Verwendung dieses Ansatzes irgendwelche Einschränkungen?
 
 Bei diesem Ansatz wird davon ausgegangen, dass Lesezeichen innerhalb der Tabellenzellen klar definiert sind. Wenn Lesezeichen außerhalb von Zellen oder an unerwarteten Stellen platziert werden, funktioniert der Entwirrungsprozess möglicherweise nicht wie beabsichtigt.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

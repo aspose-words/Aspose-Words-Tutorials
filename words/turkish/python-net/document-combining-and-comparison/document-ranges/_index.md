@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hassas Düzenleme için Belge Aralıklarında Gezinme
-
 
 ## giriiş
 
@@ -159,14 +152,3 @@ Aspose.Words for Python tarafından sağlanan uygun yöntemleri kullanarak her b
 ### Aspose.Words for Python dokümanlarına nereden ulaşabilirim?
 
 Ayrıntılı dokümantasyon ve referanslar için şu adresi ziyaret edin: [Burada](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

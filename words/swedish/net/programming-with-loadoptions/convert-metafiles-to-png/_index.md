@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera metafiler till png
 
 ## Introduktion
@@ -103,15 +97,3 @@ Ja, en licens krävs för full funktionalitet. Du kan få en [tillfällig licens
 
 ### Kan jag använda den här metoden för andra grafikformat som JPEG eller GIF?
 Den här specifika metoden är för metafiler, men Aspose.Words för .NET stöder olika bildformat. Se [dokumentation](https://reference.aspose.com/words/net/) för mer information.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

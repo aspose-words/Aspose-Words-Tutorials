@@ -9,12 +9,6 @@ url: /it/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento con filigrana usando Aspose.Words per Java
 
 In questo tutorial **creerai un documento con filigrana** usando l'API Aspose.Words per Java. Le filigrane—sia di testo che di immagine—ti aiutano a etichettare un file come confidenziale, bozza o approvato, e possono essere applicate programmaticamente a qualsiasi documento Word. Ti guideremo nella configurazione della libreria, nell'aggiunta di filigrane di testo e immagine, nella personalizzazione del loro aspetto e anche nella rimozione quando non sono più necessarie.
@@ -150,14 +144,6 @@ R: Imposta `options.setSemitransparent(true)` in `TextWatermarkOptions`. Per le 
 
 **D: Posso aggiungere filigrane a sezioni specifiche di un documento?**  
 R: Sì. Itera su `doc.getSections()` e aggiungi la filigrana solo alle sezioni desiderate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

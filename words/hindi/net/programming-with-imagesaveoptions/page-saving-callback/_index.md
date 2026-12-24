@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पेज सेविंग कॉलबैक
 
 ## परिचय
@@ -113,14 +107,3 @@ doc.Save(dataDir + "WorkingWithImageSaveOptions.PageSavingCallback.png", imageSa
 
 ### मैं .NET के लिए Aspose.Words पर अधिक जानकारी कहां पा सकता हूं?  
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/words/net/) विस्तृत मार्गदर्शिका और उदाहरण के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

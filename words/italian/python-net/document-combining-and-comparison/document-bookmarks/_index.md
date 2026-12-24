@@ -7,12 +7,7 @@ weight: 11
 url: /it/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sfruttare la potenza dei segnalibri dei documenti
-
 
 ## Introduzione
 
@@ -158,9 +153,3 @@ Assolutamente! Puoi estrarre testo e altri contenuti dai segnalibri, il che è p
 ### Dove posso accedere alla documentazione dell'API Aspose.Words per Python?
 
  Puoi trovare la documentazione per l'API Aspose.Words per Python su[Qui](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

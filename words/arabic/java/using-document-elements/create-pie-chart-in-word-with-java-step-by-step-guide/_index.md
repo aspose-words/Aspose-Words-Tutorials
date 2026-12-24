@@ -59,10 +59,6 @@ title: إنشاء مخطط دائري في Word باستخدام Java – دلي
 url: /ar/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط دائري في Word باستخدام Java – دليل خطوة‑بخطوة
 
 إذا كنت بحاجة إلى **إنشاء مخطط دائري في Word** برمجياً، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Java و Aspose.Words. ستتعلم سير العمل الكامل، من إدراج المخطط إلى إضافة نقاط البيانات وتدوير الشريحة الأولى.
@@ -198,8 +194,3 @@ public class PieChartInWord {
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Python으로 접근성 있는 PDF 생성 – 완전한 단계별 가이�
 url: /ko/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 접근 가능한 PDF 생성 – 완전 단계별 가이드
 
 Word 문서에서 **접근 가능한 PDF** 파일을 생성해야 했지만 PDF/UA 표준을 충족하는 방법을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 정부, 교육, 금융 등 많은 산업에서 진정으로 접근 가능한 PDF를 만드는 것은 선택 사항이 아니라 법적 요구사항입니다. 다행히도 Aspose.Words for Python을 사용하면 몇 줄의 코드만으로 **PDF를 접근 가능하게 만들** 수 있습니다.
@@ -275,8 +271,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Words for Python을 사용한 PDF 북마크 최적화](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Aspose.Words for Python을 활용한 고급 PDF 조작: 종합 가이드](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose Words Python PDF 조작](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

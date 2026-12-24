@@ -24,10 +24,6 @@ title: DOCX als Markdown speichern – Schritt‑für‑Schritt Java‑Anleitung
 url: /de/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx als Markdown speichern – Komplettes Java‑Tutorial
 
 Haben Sie schon einmal **docx als Markdown speichern** müssen, waren sich aber nicht sicher, welche Bibliothek das ohne ein Dutzend Work‑arounds schafft? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn ihre Word‑Dokumente Office‑Math‑Gleichungen enthalten und sie sauberen LaTeX‑Output für statische Site‑Generatoren benötigen.  
@@ -217,8 +213,3 @@ Probieren Sie es aus: Legen Sie eine Word‑Datei mit ein paar Gleichungen in `Y
 **Nächste Schritte** – erkunden Sie verwandte Themen wie *„docx nach Markdown mit als Base64 eingebetteten Bildern konvertieren“*, *„ein ganzes Verzeichnis von Word‑Dateien stapelweise konvertieren“* oder *„die Konvertierung in einen Spring Boot‑REST‑Endpoint integrieren“*. All diese bauen auf den hier behandelten Kernkonzepten auf und erweitern Ihr Automatisierungs‑Toolkit.
 
 Viel Spaß beim Coden, und möge Ihr Markdown immer perfekt rendern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία κειμένου με το Officemath
 
 Τα σεμινάρια Aspose.Words για .NET σχετικά με την Επεξεργασία Κειμένου με το OfficeMath θα σας καθοδηγήσουν στη χρήση της λειτουργικότητας του OfficeMath για τον χειρισμό και τη μορφοποίηση μαθηματικών εξισώσεων στα έγγραφά σας στο Word. Θα μάθετε πώς να δημιουργείτε, να τροποποιείτε και να διαγράφετε μαθηματικές εξισώσεις, καθώς και πώς να εφαρμόζετε συγκεκριμένα στυλ και μορφοποίηση. Αυτά τα σεμινάρια θα σας παρέχουν μια εις βάθος κατανόηση του χειρισμού μαθηματικών εξισώσεων στα έγγραφά σας στο Word.
@@ -35,13 +29,3 @@
 | [Αποθήκευση docx ως txt – Εξαγωγή Word Math σε LaTeX σε C#](./save-docx-as-txt-export-word-math-to-latex-in-c/) | Μάθετε πώς να αποθηκεύετε αρχεία docx ως txt και να εξάγετε μαθηματικά Word σε LaTeX με C#. |
 | [Πώς να Εξάγετε LaTeX από το Word – Πλήρης Οδηγός Προγραμματισμού](./how-to-export-latex-from-word-complete-programming-guide/) | Μάθετε πώς να εξάγετε LaTeX από έγγραφα Word χρησιμοποιώντας Aspose.Words για .NET σε πλήρη βήμα-βήμα οδηγό. |
 | [Μετατροπή εξισώσεων Word σε LaTeX – Πλήρης οδηγός C#](./convert-word-equations-to-latex-complete-c-guide/) | Μάθετε πώς να μετατρέπετε εξισώσεις Word σε LaTeX χρησιμοποιώντας C# με πλήρη οδηγό βήμα-βήμα. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

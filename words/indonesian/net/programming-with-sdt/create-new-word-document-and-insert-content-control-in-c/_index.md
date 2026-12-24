@@ -50,10 +50,6 @@ title: Buat dokumen Word baru dan sisipkan kontrol konten di C#
 url: /id/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dokumen Word baru dan menyisipkan kontrol konten di C#
 
 Jika Anda perlu **membuat dokumen Word baru** secara programatis, panduan ini menunjukkan cara melakukannya dengan Aspose.Words untuk .NET. Anda akan belajar cara **menyisipkan kontrol konten**, menetapkan **teks placeholder**, dan akhirnya **menyimpan dokumen Word C#** kode yang dapat Anda salin ke dalam proyek Anda.
@@ -228,8 +224,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Dokumen Word Baru](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Sisipkan Formulir Input Teks di Dokumen Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

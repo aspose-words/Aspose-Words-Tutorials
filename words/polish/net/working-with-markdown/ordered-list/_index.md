@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista uporządkowana
 
 ## Wstęp
@@ -103,14 +97,3 @@ Tak, możesz kontynuować numerowanie, używając tego samego formatu listy. Asp
 
 ### Jak mogę usunąć format listy?  
 Możesz usunąć format listy, dzwoniąc `ListFormat.RemoveNumbers()`. Spowoduje to, że elementy listy zostaną zamienione z powrotem w zwykłe akapity.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

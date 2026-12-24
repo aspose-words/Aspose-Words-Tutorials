@@ -50,10 +50,6 @@ title: Ustaw odstęp między wierszami akapitu w dokumencie Word przy użyciu Ja
 url: /pl/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawienie odstępu wiersza akapitu w dokumencie Word przy użyciu Javy
 
 Jeśli potrzebujesz **ustawić odstęp wiersza akapitu** w dokumencie Word, ten tutorial pokaże Ci, jak zrobić to w Javie i Aspose.Words. Dowiesz się także **jak ustawić odstęp wiersza** dla separatorów przypisów — powszechne wymaganie przy formatowaniu dokumentów profesjonalnych.
@@ -214,8 +210,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ustawić opcje w Aspose.Words for Java – kompletny przewodnik](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Jak ustawić LoadOptions w Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Zmiana odstępów i wcięć azjatyckich akapitów w dokumencie Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

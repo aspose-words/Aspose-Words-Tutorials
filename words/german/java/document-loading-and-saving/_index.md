@@ -10,12 +10,6 @@ url: /de/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bilder aus Word speichern – Dokument laden und speichern
 
 Aspose.Words for Java macht es einfach, **Bilder aus Word**‑Dokumenten zu speichern und bietet gleichzeitig leistungsstarke Lade‑ und Speicherfunktionen. In diesem Leitfaden erfahren Sie, wie Sie Bilder extrahieren, verschiedene Dokumenttypen laden und Ihre Arbeit in Formaten wie PDF, HTML und mehr speichern – alles mit klaren, schrittweisen Erklärungen.
@@ -192,11 +186,3 @@ Erfahren Sie, wie Sie alle Optionen von Aspose.Words für Java konfigurieren, um
 **Zuletzt aktualisiert:** 2025-12-19  
 **Getestet mit:** Aspose.Words for Java 24.12 (neueste)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

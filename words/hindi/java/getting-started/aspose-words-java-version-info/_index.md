@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Words संस्करण जानकारी कैसे प्रदर्शित करें: एक डेवलपर गाइड
 
 ## परिचय
@@ -164,14 +157,3 @@ A5: सुनिश्चित करें कि आपका `build.gradle` 
 - **मुफ्त परीक्षण**: [शुरू करें](https://releases.aspose.com/words/java/)
 - **अस्थायी लाइसेंस**: [यहां मिलता है](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

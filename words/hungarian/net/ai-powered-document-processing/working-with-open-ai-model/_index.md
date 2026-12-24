@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyílt mesterséges intelligencia modellel való munka
 
 ## Bevezetés
@@ -152,14 +146,3 @@ Telepítheted a NuGet csomagkezelőn keresztül a Visual Studio-ban az „Aspose
 
 ### Van ingyenes próbaverzió az Aspose.Words-höz?  
 Igen, hozzáférhetsz az Aspose.Words ingyenes próbaverziójához a következőn keresztül: [weboldal](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

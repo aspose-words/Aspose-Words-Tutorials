@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ जोड़ें और जोड़ें
 
 Aspose.Words for .NET ट्यूटोरियल आपको अपने अनुप्रयोगों में Word दस्तावेज़ों के साथ Words प्रोसेसिंग के लिए विभिन्न सुविधाओं और तकनीकों से परिचित कराते हैं। ऐसा ही एक ट्यूटोरियल है "Join and Merge Documents", जो आपको दिखाता है कि कई Word दस्तावेज़ों को एक में कैसे संयोजित किया जाए। आप सीखेंगे कि इसका उपयोग कैसे करें `Document` दस्तावेज़ों को खोलने और उनमें हेरफेर करने के लिए क्लास, साथ ही साथ `AppendDocument` एक दस्तावेज़ की सामग्री को दूसरे दस्तावेज़ में जोड़ने की विधि। यह ट्यूटोरियल आपको इस ऑपरेशन को आसानी से करने के लिए चरण-दर-चरण निर्देश देता है।
@@ -48,14 +42,3 @@ Aspose.Words for .NET ट्यूटोरियल आपको अपने �
 | [लिंक हेडर फ़ुटर](./link-headers-footers/) | Aspose.Words for .NET में दस्तावेज़ों के बीच हेडर और फ़ुटर लिंक करना सीखें। सहजता से एकरूपता और फ़ॉर्मेटिंग अखंडता सुनिश्चित करें। |
 | [स्रोत हेडर फ़ुटर हटाएँ](./remove-source-headers-footers/) | .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ों में हेडर और फ़ुटर हटाने का तरीका जानें। हमारे चरण-दर-चरण मार्गदर्शिका के साथ अपने दस्तावेज़ प्रबंधन को सरल बनाएँ। |
 | [हेडर फ़ुटर अनलिंक करें](./unlink-headers-footers/) .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ों में हेडर और फ़ुटर को अनलिंक करना सीखें। दस्तावेज़ हेरफेर में महारत हासिल करने के लिए हमारे विस्तृत, चरण-दर-चरण गाइड का पालन करें। |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

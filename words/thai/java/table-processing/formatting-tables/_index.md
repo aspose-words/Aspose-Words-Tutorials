@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบตารางในเอกสาร
 
 ## การแนะนำ
@@ -154,14 +148,3 @@ builder.insertHyperlink("Google website", "https://www.google.com", เท็จ
 
 ### ฉันสามารถหาทรัพยากรเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ Java ได้ที่ไหน  
 ตรวจสอบ [เอกสารประกอบ](https://reference.aspose.com/words/java/) หรือว่า [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/words/8/) เพื่อดูคำแนะนำโดยละเอียด
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

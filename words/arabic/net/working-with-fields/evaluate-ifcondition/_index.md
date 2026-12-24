@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقييم حالة IF
 
 ## مقدمة
@@ -108,14 +102,3 @@ Console.WriteLine(actualResult);
 
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Words لـ .NET؟
 لمزيد من المعلومات يمكنك زيارة [توثيق Aspose.Words](https://reference.aspose.com/words/net/)أو استكشف الموارد الإضافية وخيارات الدعم التي تقدمها Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

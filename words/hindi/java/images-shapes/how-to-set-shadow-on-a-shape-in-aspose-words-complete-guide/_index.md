@@ -24,10 +24,6 @@ title: Aspose.Words में एक आकार पर छाया कैस�
 url: /hi/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words में एक Shape पर Shadow सेट करने का पूरा गाइड
 
 क्या आपने कभी **shape पर shadow कैसे सेट करें** इस बारे में सोचा है, बिना अनगिनत API दस्तावेज़ों में घुसे? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें Word दस्तावेज़ में किसी डायग्राम, लोगो या कॉल‑आउट के लिए सूक्ष्म ड्रॉप‑शैडो चाहिए होती है। अच्छी खबर? Aspose.Words for Java के साथ यह बहुत आसान है, और आप इसे कुछ ही लाइनों में कर सकते हैं।
@@ -231,8 +227,3 @@ shadowFormat.setColor(Color.fromArgb(0, 0, 255));
 यदि यह गाइड आपके काम आया, तो कमेंट छोड़ें, अपनी खुद की वैरिएशन शेयर करें, या हमारे अन्य ट्यूटोरियल देखें **shape formatting**, **text effects**, और **document conversion** पर। Happy coding! 
 
 ![shape पर shadow सेट करने का उदाहरण](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

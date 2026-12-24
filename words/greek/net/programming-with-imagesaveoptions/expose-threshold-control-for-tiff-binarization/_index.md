@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος κατωφλίου έκθεσης για δυαδοποίηση Tiff
 
 ## Εισαγωγή
@@ -107,15 +101,3 @@ doc.Save(dataDir + "WorkingWithImageSaveOptions.ExposeThresholdControlForTiffBin
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση για το Aspose.Words για .NET στο [Ιστότοπος Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

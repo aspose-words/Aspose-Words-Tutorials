@@ -40,10 +40,6 @@ title: Aspose.Words for Java에서 기본 글꼴 설정하기 – 완전 가이�
 url: /ko/java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java에서 기본 글꼴 설정 지정 – 완전 가이드
 
 Aspose.Words for Java로 Word 문서를 로드할 때 **기본 글꼴 설정을 지정**하는 방법이 궁금하셨나요? 혼자만 그런 것이 아닙니다. 누락된 글리프는 깔끔한 보고서를 엉망진창으로 만들 수 있으며, 글꼴 대체 경고를 일찍 포착하면 디버깅 시간을 크게 절약할 수 있습니다.  
@@ -227,8 +223,3 @@ public class FontConfig {
 - [글꼴 폴백 설정](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [글꼴 폴백 설정](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [글꼴 폴백 설정](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

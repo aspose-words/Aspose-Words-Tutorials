@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định nghĩa định dạng có điều kiện
 
 ## Giới thiệu
@@ -128,14 +122,3 @@ Trong khi hướng dẫn này tập trung vào bảng, Aspose.Words cho .NET cun
 
 ### Tôi có thể tự động định dạng có điều kiện cho các tài liệu lớn không?
 Có, bạn có thể tự động hóa quy trình bằng cách sử dụng vòng lặp và điều kiện trong mã của mình, giúp xử lý hiệu quả các tài liệu lớn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

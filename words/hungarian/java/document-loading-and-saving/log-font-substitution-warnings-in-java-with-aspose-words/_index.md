@@ -49,10 +49,6 @@ title: Betűtípus-helyettesítési figyelmeztetések naplózása Java-ban az As
 url: /hu/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűkészlet helyettesítési figyelmeztetések naplózása Java‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **naplózhatod a betűkészlet helyettesítési figyelmeztetéseket**, amikor egy Word‑dokumentum olyan betűtípust tölt be, amely nincs a szerveren? Nem vagy egyedül, aki a csendben helyettesített hiányzó betűtípusok miatt vakargatja a fejét. A jó hír? Az Aspose.Words for Java tiszta módot biztosít arra, hogy a betöltés pillanatában elkapd ezeket a helyettesítéseket.
@@ -280,8 +276,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

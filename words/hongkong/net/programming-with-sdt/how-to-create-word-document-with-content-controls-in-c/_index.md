@@ -32,10 +32,6 @@ title: 如何在 C# 中建立帶有內容控制項的 Word 文件
 url: /zh-hant/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立含內容控制項的 Word 文件
 
 如果您需要 **建立 Word 文件**，其中包含結構化內容控制項，本指南將示範如何使用 Aspose.Words for .NET 新增純文字標籤、**設定佔位文字**，以及 **將文件儲存為 docx**。此範例可完整執行，展示程式化產生 Word 的建議做法。
@@ -238,8 +234,3 @@ class Program
 - [使用 Aspose.Words for .NET 建立 Word 文件](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [使用 Aspose.Words 建立含表格的 Word 文件](/words/english/net/add-content-using-document-builder/build-table/)
 - [使用 Aspose.Words 建立含頁首與頁尾的 Word 文件](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Word文書の読み込み時に警告コールバックを作成する �
 url: /ja/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 警告コールバックの作成 – Word 文書の読み込みと欠損フォントの検出
 
 Word 文書を読み込む際に **警告コールバックを作成** したことがありますか？ なぜフォントが消えてしまうのか疑問に思ったことはありませんか？ あなただけではありません。多くのエンタープライズアプリでは、欠損フォントがレイアウトの災害を引き起こし、適切なコールバックがなければ問題に気付かないことがあります。  
@@ -259,8 +255,3 @@ namespace FontWarningDemo
 ---
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

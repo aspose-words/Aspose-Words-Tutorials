@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion de la césure et du flux de texte dans les documents Word
 
 La césure et la fluidité du texte sont des aspects essentiels pour créer des documents Word professionnels et bien structurés. Que vous prépariez un rapport, une présentation ou tout autre type de document, une fluidité du texte et une gestion appropriée de la césure peuvent améliorer considérablement la lisibilité et l'esthétique de votre contenu. Dans cet article, nous explorerons comment gérer efficacement la césure et la fluidité du texte grâce à l'API Aspose.Words pour Python. Nous aborderons tous les aspects, de la compréhension de la césure à son implémentation programmatique dans vos documents.
@@ -135,15 +129,3 @@ Pour éviter les veuves et les orphelins, utilisez les options fournies par Aspo
 ### Où puis-je accéder à la documentation Aspose.Words pour Python ?
 
 Vous pouvez accéder à la documentation de l'API à l'adresse [https://reference.aspose.com/words/python-net/](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πολλαπλών Ενοτήτων
 
 ## Εισαγωγή
@@ -109,8 +103,6 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ### Πού μπορώ να βρω περισσότερη βοήθεια με το Aspose.Words για .NET;
 Για επιπλέον υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8).
 
-
-
 ### Παράδειγμα πηγαίου κώδικα για Πολλαπλών Ενοτήτων χρησιμοποιώντας Aspose.Words για .NET 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 Αυτό ήταν! Ανακτήσατε και επεξεργαστήκατε με επιτυχία ετικέτες δομημένων εγγράφων πολλαπλών ενοτήτων στο έγγραφο του Word σας χρησιμοποιώντας το Aspose.Words για .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

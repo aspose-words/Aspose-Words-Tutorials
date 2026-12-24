@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export informací o zpáteční cestě
 
 ## Zavedení
@@ -91,14 +85,3 @@ Podporu můžete získat od komunity Aspose [zde](https://forum.aspose.com/c/wor
 
 ### Je možné zachovat formátování při převodu dokumentů Word do HTML?
 Ano, použitím vlastnosti ExportRoundtripInformation v HtmlSaveOptions můžete během převodu zachovat veškeré formátování.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

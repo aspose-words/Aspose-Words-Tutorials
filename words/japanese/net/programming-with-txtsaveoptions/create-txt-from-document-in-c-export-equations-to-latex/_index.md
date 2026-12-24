@@ -43,10 +43,6 @@ title: C#で文書からtxtを作成 – 方程式をLaTeXへエクスポート
 url: /ja/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でドキュメントから txt を作成 – 数式を LaTeX にエクスポート
 
 何時間も入力した数式を失わずに **create txt from document** できるか、考えたことはありませんか？ あなただけではありません。多くのレポートパイプラインでは Word ファイルのプレーンテキスト版が必要ですが、下流ツールが処理できるように数式は LaTeX でレンダリングされたままにしたいものです。  
@@ -264,8 +260,3 @@ Found 3 equation(s).
 - [ドキュメントを Txt として保存 – C# で Word 数式を LaTeX にエクスポート](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [docx を txt に保存 – C# で Word 数式を LaTeX にエクスポート](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [ドキュメントを TXT として保存 – DOCX をプレーンテキストに変換する完全 C# ガイド](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

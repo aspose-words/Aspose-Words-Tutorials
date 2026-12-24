@@ -27,10 +27,6 @@ title: Aspose.Words for Javaで破損したDOCXを復元する – 完全ガイ�
 url: /ja/java/document-loading-and-saving/recover-corrupted-docx-with-aspose-words-for-java-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java を使用した破損した DOCX の復元 – 完全ガイド
 
 破損した **DOCX** ファイルを **復元** したいと思ったことはありませんか？でも、どこから始めればいいか分からない…という方は多いでしょう。システムクラッシュやアップロードの途中失敗などで、壊れた Word 文書は思った以上に頻繁に出くわします。朗報です！Aspose.Words for Java には、破損したファイルから使用可能な状態の文書を取り出す組み込み機能が用意されています。
@@ -234,8 +230,3 @@ Aspose.Words for Java を使って **破損した docx** を復元する、実�
 - [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

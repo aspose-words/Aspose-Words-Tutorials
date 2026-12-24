@@ -23,10 +23,6 @@ title: 如何从 Word 导出 LaTeX – 步骤详解 C# 指南
 url: /zh/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 导出 LaTeX – 完整 C# 教程
 
 是否曾经想过 **如何从 Word 导出 LaTeX**，而不必手动复制每个公式？你并不是唯一的遇到这个问题的人。许多开发者在需要获取 `.docx` 文件中嵌入的公式的底层 LaTeX 代码时会卡住。好消息是，只需几行 C# 代码和 Aspose.Words 库，就可以将 Word 转换为 TXT 并自动提取 LaTeX。
@@ -215,8 +211,3 @@ Aspose.Words 能读取旧的二进制格式，但 OfficeMath 功能是从 Word 2
 准备好迎接下一个挑战了吗？试着批量转换整套研究论文，或扩展代码生成包含文本和公式的完整 LaTeX 报告。天地无限，而你现在拥有了可靠的工具。
 
 祝编码愉快，愿你的 LaTeX 导出零错误！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

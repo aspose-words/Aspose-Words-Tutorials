@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange tabellradformatering
 
 ## Introduktion
@@ -118,15 +112,3 @@ Ja, du kan sammanfoga celler med hjälp av `CellFormat.HorizontalMerge` och `Cel
 
 ### Finns det något sätt att formatera tabellen med fördefinierade stilar?
 Ja, Aspose.Words för .NET låter dig tillämpa fördefinierade tabellformat med hjälp av `Table.Style` egendom.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

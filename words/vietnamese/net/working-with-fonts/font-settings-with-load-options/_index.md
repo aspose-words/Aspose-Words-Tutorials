@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cài đặt phông chữ với tùy chọn tải
 
 ## Giới thiệu
@@ -101,14 +95,3 @@ Có, Aspose.Words for .NET hỗ trợ nhiều định dạng tài liệu Word, b
 
 ### Tôi có thể áp dụng những cài đặt phông chữ này cho nhiều tài liệu cùng lúc không?
 Hoàn toàn có thể! Bạn có thể lặp qua nhiều tài liệu và áp dụng cùng một cài đặt phông chữ cho từng tài liệu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

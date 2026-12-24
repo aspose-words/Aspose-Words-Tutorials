@@ -72,23 +72,11 @@ og_description: Rychle nastavte stejnou velikost písma a barvu pro všechny pop
 og_image_alt: Průvodce ukazující dokument Word se sloupcovým grafem, kde všechny popisky dat sdílejí stejnou velikost písma a barvu, vytvořený pomocí Aspose.Words pro .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte jednotné popisky dat ve sloupcovém grafu pomocí Aspose.Words pro .NET
 Tento tutoriál ukazuje, jak vytvořit dokument Word, vložit sloupcový graf a přidat vlastní datové řady pomocí Aspose.Words pro .NET. Poté demonstruje definování výchozí velikosti písma a barvy popisků dat, aby každá řada v grafu zobrazovala identické popisky. Použitím jedné styly zajistíte konzistentní vizuální vzhled celého grafu.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: Popisky dat budou skryté, takže nastavené vlastnosti písma budou nevidite
 
 **Q: Musím projít řady znovu, pokud později v kódu přidám další řadu?**  
 A: Ano — každá `ChartSeries` má svůj vlastní objekt `DataLabels`, takže jakákoli řada přidaná po úvodní smyčce musí mít také nastavené `HasDataLabels`, `ShowValue` a vlastnosti písma, a to buď dalším průchodem smyčkou, nebo extrahováním stylování do pomocné metody.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

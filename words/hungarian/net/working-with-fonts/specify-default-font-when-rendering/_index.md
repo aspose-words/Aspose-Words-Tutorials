@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alapértelmezett betűtípus megadása rendereléshez
 
 ## Bevezetés
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 A következő lépések követésével biztosíthatja, hogy Word-dokumentumai a megadott alapértelmezett betűtípussal jelenjenek meg, így biztosítva az egységességet a különböző platformokon. Ez különösen hasznos lehet a széles körben megosztott vagy változó betűtípus-elérhetőségű rendszereken megtekintett dokumentumok esetében.
 
-
 ## GYIK
 
 ### Miért adjunk meg alapértelmezett betűtípust az Aspose.Words fájlban?
@@ -101,14 +94,3 @@ Igen, az Aspose.Words for .NET számos Word dokumentumformátumot támogat, bele
 
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 Az Aspose közösségétől és fejlesztőitől támogatást kaphatsz a következő címen: [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,15 +9,6 @@ url: /tr/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java kullanarak filigranlı belge oluşturma
 
 Bu öğreticide **filigranlı belge oluşturma** işlemini Aspose.Words for Java API'si ile yapacaksınız. Filigranlar—metin ya da resim olsun—belgeyi gizli, taslak veya onaylı olarak etiketlemenize yardımcı olur ve programlı olarak herhangi bir Word belgesine uygulanabilir. Kütüphaneyi kurma, hem metin hem de resim filigranları ekleme, görünümünü özelleştirme ve artık gerekmediğinde kaldırma adımlarını birlikte inceleyeceğiz.
@@ -153,14 +144,6 @@ C: `TextWatermarkOptions` içinde `options.setSemitransparent(true)` ayarlayın.
 
 **S: Belgenin belirli bölümlerine filigran ekleyebilir miyim?**  
 C: Evet. `doc.getSections()` üzerinden döngü kurarak istediğiniz bölümlere sadece filigran ekleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

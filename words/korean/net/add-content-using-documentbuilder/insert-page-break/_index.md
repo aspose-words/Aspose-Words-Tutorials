@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서에 페이지 나누기 삽입
 이 대화형 튜토리얼에서는 Aspose.Words for .NET을 사용하여 Word 문서에 프로그래밍 방식으로 페이지 나누기를 추가하는 방법을 배웁니다. Document 객체를 생성하고 DocumentBuilder를 사용하면 새 페이지가 시작되는 위치를 제어할 수 있으며, 이는 보고서, 청구서 또는 다중 섹션 문서의 서식 지정에 필수적입니다. 단계별 예제를 따라 코드를 실행해 보고 결과 파일을 미리 확인하세요.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: dataDir에 끝 슬래시가 없으면 파일 이름이 바로 연결되어 (�
 
 **Q: 문서 전체에 여러 나누기를 삽입하기 위해 동일한 DocumentBuilder 인스턴스를 재사용할 수 있나요?**
 A: 예, 동일한 DocumentBuilder를 반복해서 사용할 수 있습니다; InsertBreak를 호출할 때마다 빌더의 현재 커서 위치에 나누기가 삽입됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

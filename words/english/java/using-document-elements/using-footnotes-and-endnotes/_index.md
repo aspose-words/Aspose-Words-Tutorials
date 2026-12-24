@@ -7,15 +7,7 @@ weight: 13
 url: /java/using-document-elements/using-footnotes-and-endnotes/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Footnotes and Endnotes in Aspose.Words for Java
-
 
 In this tutorial, we will walk you through the process of using footnotes and endnotes in Aspose.Words for Java. Footnotes and endnotes are essential elements in document formatting, often used for citations, references, and additional information. Aspose.Words for Java provides robust functionality to work with footnotes and endnotes seamlessly.
 
@@ -135,14 +127,3 @@ Yes, you can customize the formatting of footnotes and endnotes using Aspose.Wor
 Yes, footnotes and endnotes are essential for providing references and additional information in documents.
 
 Feel free to explore more features of Aspose.Words for Java and enhance your document creation capabilities. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

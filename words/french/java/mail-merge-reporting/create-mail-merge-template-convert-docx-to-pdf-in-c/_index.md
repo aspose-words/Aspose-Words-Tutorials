@@ -52,10 +52,6 @@ title: Créer un modèle de publipostage et convertir DOCX en PDF en C#
 url: /fr/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un modèle de publipostage et convertir DOCX en PDF en C#
 
 Vous vous êtes déjà demandé comment **créer un modèle de publipostage** sans passer des heures à bidouiller des macros Word ? Vous n'êtes pas seul. Dans ce tutoriel, nous allons parcourir la création d'un modèle de publipostage réutilisable, la conversion d'un fichier DOCX en PDF, et même le traitement d'un dossier complet de documents en une seule fois — le tout avec la bibliothèque LowCode en C#.
@@ -250,12 +246,6 @@ class Program
         }
 ```
 
-
 ## Tutoriels associés
 
 - [Créer un PDF accessible – Guide étape par étape pour la conformité PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

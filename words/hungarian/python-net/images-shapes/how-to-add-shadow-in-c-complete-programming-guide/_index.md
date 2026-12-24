@@ -22,10 +22,6 @@ title: Hogyan adjunk hozzá árnyékot C#-ban – Teljes programozási útmutat�
 url: /hu/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk árnyékot C#‑ban – Teljes programozási útmutató
 
 Az, hogy hogyan adjunk árnyékot C#‑ban, gyakori igény, amikor a grafikákat ki szeretnénk emelni az oldalról. Ebben az útmutatóban lépésről lépésre végigvezetünk a forma árnyékának beállításán, beleértve az árnyék távolságának beállítását, az elmosódás szabályozását és a megfelelő szín kiválasztását.  
@@ -250,8 +246,3 @@ Miután elsajátítottad az alapokat, kísérletezz:
 Minden variáció megerősíti ugyanazt a magkonceptet, így magabiztosan testre szabhatod az árnyékokat bármilyen szituációban.  
 
 Van még kérdésed? Hagyj egy megjegyzést, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

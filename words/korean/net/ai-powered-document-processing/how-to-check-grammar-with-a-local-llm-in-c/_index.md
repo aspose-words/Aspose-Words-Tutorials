@@ -21,10 +21,6 @@ title: C#에서 로컬 LLM으로 문법을 확인하는 방법
 url: /ko/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 로컬 LLM으로 문법 검사하는 방법
 
 클라우드에 텍스트를 보내지 않고 Word 문서에서 **문법을 검사하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 AI 기반 제안을 받으면서도 자체 호스팅 모델의 프라이버시를 원합니다. 이 가이드에서는 커스텀 LLM을 등록하고, Aspose.Words를 해당 모델을 사용하도록 구성하며, 마지막으로 **수정된 파일을 저장하는 방법**을 순차적으로 살펴보겠습니다—모두 순수 C#으로.
@@ -188,8 +184,3 @@ Corrected file saved to: YOUR_DIRECTORY/checked.docx
 ---
 
 *코딩 즐겁게! 문제가 발생하면 아래에 댓글을 남겨 주세요—설정을 미세 조정하는 데 기꺼이 도와드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

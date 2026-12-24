@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencelés alkalmazása az Aspose.Words Java-hoz
-
 
 Ebben az oktatóanyagban végigvezetünk az Aspose.Words for Java licencelésének folyamatán. A licencelés elengedhetetlen az Aspose.Words teljes potenciáljának kiaknázásához és annak biztosításához, hogy az alkalmazásod korlátozások nélkül használhassa azt. Biztosítjuk a szükséges forráskódot, és útmutatást adunk a licencelés hatékony beállításához.
 
@@ -111,7 +104,6 @@ Mért licenc alkalmazása
 
 Ebben az oktatóanyagban áttekintettük az Aspose.Words for Java licencelésének alapvető lépéseit. A licencelés elengedhetetlen a hatékony könyvtár teljes potenciáljának kiaknázásához. Mostantól zökkenőmentesen hozhatsz létre, szerkeszthetsz és manipulálhatsz Word dokumentumokat Java alkalmazásaidban.
 
-
 ## GYIK
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Words for Java-hoz?
@@ -130,15 +122,3 @@ Az Aspose.Words for Java rendszeresen frissül, hogy biztosítsa a kompatibilit�
 Igen, mintaprojekteket és kódpéldákat találhatsz az Aspose.Words for Java dokumentációjában.
 
 Most, hogy átfogó ismeretekkel rendelkezel az Aspose.Words for Java licenceléséről, elkezdheted kihasználni a hatékony funkcióit a dokumentumfeldolgozáshoz Java-alkalmazásaidban.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koptekst-voettekstinhoud verwijderen
 
 ## Invoering
@@ -122,15 +116,3 @@ Ja, Aspose.Words ondersteunt verschillende Word-formaten, waaronder DOC, DOCX, R
 ### Kan ik Aspose.Words voor .NET gratis uitproberen?
 
 Ja, u kunt een gratis proefversie downloaden [hier](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

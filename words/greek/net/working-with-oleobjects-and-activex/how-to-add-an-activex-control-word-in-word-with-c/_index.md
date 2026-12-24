@@ -36,10 +36,6 @@ title: Πώς να προσθέσετε έναν έλεγχο ActiveX στο Wor
 url: /el/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε μια λέξη ελέγχου ActiveX στο Word με C#
 
 Αν χρειάζεστε να ενσωματώσετε μια **ActiveX control word** μέσα σε ένα αρχείο Microsoft Word, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που εισάγει ένα κουμπί με δυνατότητα κλικ, αποθηκεύει το έγγραφο και λειτουργεί με την τελευταία έκδοση του Aspose.Words for .NET.
@@ -206,8 +202,3 @@ namespace ActiveXControlWordDemo
 - [Ενσωμάτωση αντικειμένων OLE και ελέγχων ActiveX σε έγγραφα Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Προσθήκη πεδίου φόρμας Combo Box σε έγγραφο Word με Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Προσθήκη πεδίου φόρμας Check Box σε έγγραφο Word με Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

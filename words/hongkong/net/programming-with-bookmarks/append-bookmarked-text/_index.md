@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中附加書籤文本
 
 ## 介紹
@@ -130,14 +124,3 @@ dstDoc.Save("appended_document.docx");
 
 ### 如果我需要將書籤中的文字附加到新部分怎麼辦？
 您可以在目標文件中建立一個新的部分並將文字附加到那裡。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Sammanfatta text med AI i C# – Komplett programmeringsguide
 url: /sv/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfatta text med AI i C# – Komplett programmeringsguide
 
 Har du någonsin undrat hur man **sammanfattar text med AI** utan att lämna din IDE? Kanske har du en hög med rapporter i *.docx* och du behöver en snabb verkställande sammanfattning. Den goda nyheten är att du kan göra allt i C#—ladda Word‑dokumentet, anropa en AI‑sammanfattare och skriva ut en snygg fem‑menings‑översikt.
@@ -297,8 +293,3 @@ De följande tutorialerna täcker närbesläktade ämnen som bygger på tekniker
 - [Word-dokument – Sök och ersätt text](/words/english/net/find-and-replace-text/)
 - [Områden – Hämta text i Word-dokument](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Kopiera bokmärkt text i Word-dokument](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

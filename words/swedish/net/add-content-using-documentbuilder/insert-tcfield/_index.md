@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga TC-fält i Word-dokument
 
 ## Introduktion
@@ -110,15 +104,3 @@ Du hittar fler exempel och detaljerad dokumentation på [Aspose.Words dokumentat
 ### 5. Hur kan jag få support om jag stöter på problem?
 
 Om du stöter på några problem kan du få stöd från [Aspose.Words supportforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

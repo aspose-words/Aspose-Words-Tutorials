@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spåra och granska dokumentrevisioner
-
 
 Dokumentrevision och spårning är viktiga aspekter av samarbetsmiljöer. Aspose.Words för Python tillhandahåller kraftfulla verktyg för att underlätta effektiv spårning och granskning av dokumentrevisioner. I den här omfattande guiden utforskar vi hur man uppnår detta med Aspose.Words för Python steg för steg. I slutet av den här handledningen har du en gedigen förståelse för hur du integrerar funktioner för revisionsspårning i dina Python-applikationer.
 
@@ -131,14 +124,3 @@ Ja, revisionshistorik bevaras när du konverterar ditt dokument till olika forma
 ### Hur kan jag programmatiskt acceptera eller avvisa revisioner?
 
 Du kan iterera genom revisionssamlingen och programmatiskt acceptera eller avvisa varje revision med hjälp av Aspose.Words API-funktioner.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

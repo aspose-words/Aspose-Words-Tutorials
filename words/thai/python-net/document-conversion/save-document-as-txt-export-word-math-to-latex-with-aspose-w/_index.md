@@ -22,10 +22,6 @@ title: บันทึกเอกสารเป็น TXT – ส่งออ�
 url: /th/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น TXT – ส่งออก Math ของ Word เป็น LaTeX ด้วย Aspose.Words
 
 เคยต้องการ **บันทึกเอกสารเป็น txt** แต่กังวลว่า สมการ Office Math ของคุณจะกลายเป็นข้อความยุ่งเหยิงหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้อง *แปลง Word เป็น txt* และยังต้องการให้สมการอ่านได้ ข่าวดีคือ ด้วย Aspose.Words for Python คุณสามารถส่งออกสมการเหล่านั้นเป็น LaTeX ที่สะอาดตา ทำให้ไฟล์ข้อความที่ได้เป็นมิตรต่อมนุษย์และพร้อมสำหรับการประมวลผลต่อไป
@@ -196,8 +192,3 @@ if __name__ == "__main__":
 ![Saving a Word document as a TXT file with LaTeX math export](https://example.com/images/save-doc-txt-latex.png "Image showing the output.txt file with LaTeX equations after conversion – save document as txt")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

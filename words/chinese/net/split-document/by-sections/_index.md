@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按部分拆分 Word 文档
 
 ## 介绍
@@ -116,14 +110,3 @@ Aspose.Words for .NET 是一个功能强大的库，用于以编程方式处理 
 
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多文档和支持？
 您可以找到全面的文档 [这里](https://reference.aspose.com/words/net/)。如需支持，您可以访问 [Aspose 论坛](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

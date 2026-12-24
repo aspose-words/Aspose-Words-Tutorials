@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit pole pro zálohování bez nástroje pro tvorbu dokumentů
 
 ## Zavedení
@@ -157,14 +151,3 @@ Aspose.Words pro .NET nabízí bezplatnou zkušební verzi, kterou si můžete s
 ### Jak získám podporu pro Aspose.Words pro .NET?
 
 Pro podporu můžete navštívit [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

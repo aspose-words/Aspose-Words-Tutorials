@@ -24,10 +24,6 @@ title: Mappa létrehozása C# – Word átalakítása Markdownra és képek kiny
 url: /hu/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mappa létrehozása C# – Word konvertálása Markdown‑ra és képek kinyerése
 
 Valaha is szükséged volt **create folder C#** műveletre, miközben egy Word dokumentumot markdown‑ra konvertáltál, és minden képet ki is nyertél belőle? Nem vagy egyedül ezzel a fejtöréssel. Sok automatizálási folyamatban egyszerre kell foglalkozni a fájlrendszer feladataival, a formátumkonverzióval és a bináris adatok kezelésével – mindezt egy lépésben.
@@ -255,8 +251,3 @@ Nyisd meg a markdown‑t bármely nézőben (VS Code, GitHub vagy egy statikus
 | Kérdés | Válasz |
 |----------|--------|
 | **Mi van, ha a célmappa már tartalmaz fájlokat?** | `Directory.CreateDirectory` nem ír felül. Ha tiszta futtatásra van szükség, töröld |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

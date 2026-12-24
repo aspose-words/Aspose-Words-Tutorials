@@ -36,10 +36,6 @@ title: Tóm tắt Văn bản bằng AI trong C# – Hướng dẫn Lập trình 
 url: /vi/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tóm tắt Văn bản bằng AI trong C# – Hướng dẫn Lập trình Toàn diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tóm tắt văn bản bằng AI** mà không rời khỏi IDE chưa? Có thể bạn đang có một chồng báo cáo ở định dạng *.docx* và cần một bản tóm tắt nhanh cho cấp quản lý. Tin tốt là bạn có thể thực hiện tất cả trong C#—tải tài liệu Word, gọi trình tóm tắt AI, và in ra một bản tóm tắt gọn gàng năm câu.
@@ -292,14 +288,8 @@ Nếu bạn chuyển `options.Model` sang `SummarizationModel.Google`, bạn s�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

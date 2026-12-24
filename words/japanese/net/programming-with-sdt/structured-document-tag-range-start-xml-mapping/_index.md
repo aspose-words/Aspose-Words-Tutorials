@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 構造化ドキュメントのタグ範囲開始 XML マッピング
 
 ## 導入
@@ -128,14 +122,3 @@ XML部分の内容を更新するには、 `xmlPartContent` ドキュメント�
 
 ### ドキュメントから XML 部分を削除するにはどうすればよいですか?
 XML部分を削除するには、 `Remove` 方法 `CustomXmlParts` コレクションを渡す `xmlPartId` 削除する XML 部分の。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

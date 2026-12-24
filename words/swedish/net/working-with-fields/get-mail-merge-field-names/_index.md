@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta fältnamn för dokumentkoppling
 
 ## Introduktion
@@ -118,14 +112,3 @@ För stöd kan du besöka [Aspose-forumet](https://forum.aspose.com/c/words/8) d
 
 ### Hur kan jag få en tillfällig licens för Aspose.Words?
 Du kan ansöka om ett tillfälligt körkort via [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

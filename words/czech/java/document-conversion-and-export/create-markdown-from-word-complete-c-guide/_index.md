@@ -68,10 +68,6 @@ title: Vytvořte markdown ze Wordu – Kompletní průvodce C#
 url: /cs/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte markdown z Wordu – Kompletní průvodce C#
 
 Už jste někdy potřebovali **vytvořit markdown z Wordu**, ale nebyli jste si jisti, kde začít? V tomto tutoriálu vás provedeme přesné kroky převodu souboru DOCX do Markdownu, přičemž zachováme rovnice a všechny drobné formátovací zvláštnosti, které se obvykle ztratí.  
@@ -285,10 +281,3 @@ Další kroky? Zkuste propojit tuto konverzi s generátorem statických stránek
 - [Převod Docx do Markdown s kompletním průvodcem Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Převod Docx do Markdown, export rovnic do LaTeXu](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Jak exportovat Markdown z Wordu krok za krokem – Java průvodce](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

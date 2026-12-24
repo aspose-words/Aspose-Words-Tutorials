@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica licenza a consumo
 
 ## Introduzione
@@ -116,13 +110,3 @@ Se le chiavi sono errate, la licenza non verrà applicata e l'applicazione gener
 
 ### Come posso verificare che la licenza a consumo sia stata applicata correttamente?
 È possibile verificare la licenza a consumo eseguendo un'operazione qualsiasi su un documento Word (ad esempio stampando il numero di pagine) e assicurandosi che venga eseguita senza errori di licenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

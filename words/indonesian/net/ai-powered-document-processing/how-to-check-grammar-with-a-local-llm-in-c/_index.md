@@ -22,10 +22,6 @@ title: Cara memeriksa tata bahasa dengan LLM lokal di C#
 url: /id/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memeriksa tata bahasa dengan LLM lokal di C#
 
 Pernah bertanya‑tanya **cara memeriksa tata bahasa** dalam dokumen Word tanpa mengirim teks Anda ke cloud? Anda tidak sendirian. Banyak pengembang menginginkan privasi model yang di‑host sendiri sambil tetap mendapatkan saran berbasis AI. Dalam panduan ini kami akan menjelaskan cara mendaftarkan LLM khusus, mengonfigurasi Aspose.Words untuk menggunakannya, dan akhirnya **cara menyimpan file yang telah diperbaiki**—semua dalam C# biasa.
@@ -191,8 +187,3 @@ Ekstensi‑ekstensi ini memungkinkan Anda membangun platform “grammar‑as‑a
 ---
 
 *Selamat coding! Jika Anda menemui kendala, tinggalkan komentar di bawah—saya siap membantu menyempurnakan pengaturan Anda.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

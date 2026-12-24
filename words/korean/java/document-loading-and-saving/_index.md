@@ -9,12 +9,6 @@ url: /ko/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 이미지 저장 – 문서 로드 및 저장
 
 Aspose.Words for Java는 **Word에서 이미지 저장**을 간단하게 해주며 강력한 로드 및 저장 기능을 제공합니다. 이 가이드에서는 이미지를 추출하고, 다양한 문서 유형을 로드하며, PDF, HTML 등과 같은 형식으로 작업을 저장하는 방법을 단계별로 설명합니다.
@@ -157,11 +151,3 @@ Aspose.Words for Java의 다재다능함을 살펴보며 다양한 형식으로 
 **마지막 업데이트:** 2025-12-19  
 **테스트 환경:** Aspose.Words for Java 24.12 (latest)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Как создать пустой документ Word и сгрупп�
 url: /ru/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пустой документ Word и сгруппировать несколько фигур
 
 Если вам нужно **создать пустой документ Word** программно, этот учебник покажет, как это сделать. Вы увидите, как вставить групповую фигуру, а затем **добавить прямоугольник** в эту группу, охватывая весь процесс от пустого документа до сгруппированного рисунка.
@@ -153,16 +149,9 @@ class Program
 
 Не стесняйтесь адаптировать код под собственные задачи по отчётности или генерации диаграмм. Приятного кодинга!
 
-
 ## Что изучать дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to create blank Word document and group shapes in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [How to group shapes in Word and add shapes to Word document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

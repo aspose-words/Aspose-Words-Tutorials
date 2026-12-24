@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ tài liệu bằng các kỹ thuật bảo vệ tiên tiến
-
 
 ## Giới thiệu
 
@@ -45,7 +38,6 @@ Bạn có thể thêm mật khẩu vào tài liệu của mình để hạn ch�
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Mã hóa nội dung tài liệu
 
@@ -100,14 +92,3 @@ Chữ ký số đảm bảo tính xác thực và toàn vẹn của tài liệu,
 ### Làm thế nào để tôi có thể xóa vĩnh viễn thông tin nhạy cảm khỏi tài liệu?
 
 Sử dụng tính năng biên tập để xóa vĩnh viễn thông tin nhạy cảm khỏi tài liệu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

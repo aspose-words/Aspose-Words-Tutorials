@@ -47,10 +47,6 @@ title: Aspose.Words を使用して DOCX から TXT へ LaTeX をエクスポー
 url: /ja/java/document-conversion-and-export/how-to-export-latex-from-docx-to-txt-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で DOCX から LaTeX を TXT にエクスポートする方法
 
 Word 文書から **LaTeX をエクスポート** したいと考えたことはありませんか？美しい数式を失わずにテキスト化したい開発者は多いです。  
@@ -226,8 +222,3 @@ Aspose.Words はストリーミングで出力しますが、`txtOptions.setMemo
 - [Aspose.Words for Java でプレーンテキストファイルを作成する方法](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word から LaTeX をエクスポート: DOCX を Markdown に変換し PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

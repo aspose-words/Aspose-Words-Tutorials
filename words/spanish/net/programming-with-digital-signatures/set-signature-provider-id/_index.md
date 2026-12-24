@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el ID del proveedor de firma en un documento de Word
 
 ## Introducción
@@ -124,15 +118,3 @@ Sí, puede recorrer varios documentos y aplicar el mismo proceso de firma a cada
 ### ¿Qué pasa si no tengo una línea de firma en mi documento?
 
 Primero deberá insertar una línea de firma. Aspose.Words proporciona métodos para agregar líneas de firma programáticamente.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

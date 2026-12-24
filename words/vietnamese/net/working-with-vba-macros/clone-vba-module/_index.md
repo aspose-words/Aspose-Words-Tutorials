@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép mô-đun VBA từ một tài liệu Word
-
 
 ## Giới thiệu
 
@@ -135,14 +128,3 @@ VBA trong tài liệu Word thường được sử dụng để tự động hó
 
 ### Tôi có thể mua Aspose.Words cho .NET ở đâu?  
 Bạn có thể mua Aspose.Words cho .NET từ [Aspose.Mua hàng](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

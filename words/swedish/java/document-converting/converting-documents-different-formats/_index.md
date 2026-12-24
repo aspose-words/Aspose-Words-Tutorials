@@ -9,12 +9,6 @@ url: /sv/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara dokument som PDF och konvertera dokument till olika format
 
 ## Introduktion till konvertering av dokument till olika format
@@ -134,14 +128,6 @@ A: Both use the same `save` method; the distinction is only semantic. The API au
 A: Set `HtmlSaveOptions` with `ExportCssClassNames = true` before calling `save`.  
 **Fråga:** Finns det ett sätt att konvertera Word till HTML samtidigt som CSS‑stilar bevaras?  
 **Svar:** Ställ in `HtmlSaveOptions` med `ExportCssClassNames = true` innan du anropar `save`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

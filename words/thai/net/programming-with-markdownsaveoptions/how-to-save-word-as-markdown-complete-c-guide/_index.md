@@ -22,10 +22,6 @@ title: วิธีบันทึก Word เป็น Markdown – คู่�
 url: /th/net/programming-with-markdownsaveoptions/how-to-save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Word เป็น Markdown – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึก Word เป็น Markdown** โดยไม่สูญเสียรูปภาพ ฝังเสียง หรือทรัพยากรอื่น ๆ ไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอปัญหานี้เมื่อต้องการเวอร์ชันที่เบาและพร้อมใช้งานบนเว็บของไฟล์ Word  
@@ -251,8 +247,3 @@ namespace WordToMarkdownDemo
 
                 // Update the Markdown
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátovaná tabulka
 
 ## Zavedení
@@ -183,14 +177,3 @@ Podporu můžete získat od [Fóra komunity Aspose](https://forum.aspose.com/c/w
 
 ### Mohu s Aspose.Words pro .NET vytvářet i jiné typy dokumentů?
 Ano, Aspose.Words pro .NET podporuje různé formáty dokumentů, včetně PDF, HTML a TXT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Uložení Wordu jako PDF pomocí Aspose.Words – krok za krokem Java pr�
 url: /cs/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Wordu jako PDF pomocí Aspose.Words – Kompletní Java tutoriál
 
 Už jste někdy potřebovali **save word as pdf**, ale nebyli jste si jisti, která API volání zachová rozvržení? Nejste sami. Mnoho vývojářů narazí na problém, když jejich DOCX obsahuje plovoucí obrázky nebo textová pole, a výchozí konverze buď tyto tvary zahodí, nebo je špatně umístí.  
@@ -205,8 +201,3 @@ Ukázali jsme kompletní, připravený na produkci způsob, jak **save word as p
 Klidně experimentujte: zaměňte `BLOCK` za `INLINE`, povolte PDF/A kompatibilitu nebo hromadně zpracujte složku Word souborů. Stejný vzor se snadno škáluje.
 
 Máte otázky k dalším funkcím Aspose.Words — například zachování hypertextových odkazů nebo vkládání fontů? Zanechte komentář a ponoříme se do toho společně. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

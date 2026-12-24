@@ -7,12 +7,7 @@ weight: 10
 url: /de/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen Sie die Dokumentenintelligenz
-
 
 ## Dokumentintelligenz verstehen
 
@@ -308,10 +303,3 @@ Benutzer können Python-NLP-Bibliotheken wie spaCy in Kombination mit Aspose.Wor
 
 ### Können maschinelle Lernalgorithmen mit Aspose.Words zur Dokumentklassifizierung verwendet werden?
 Ja, Benutzer können maschinelle Lernalgorithmen, wie sie beispielsweise von scikit-learn bereitgestellt werden, in Verbindung mit Aspose.Words einsetzen, um Dokumente anhand ihres Inhalts zu klassifizieren und so große Dokumentspeicher zu organisieren und zu kategorisieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

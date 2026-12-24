@@ -67,10 +67,6 @@ title: Δημιουργία εγγράφου Word με έλεγχο περιεχ
 url: /el/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word με έλεγχο περιεχομένου απλού κειμένου
 
 Αν χρειάζεστε **δημιουργήσετε έγγραφο Word** που περιέχει μια περιοχή επεξεργάσιμη από τον χρήστη, ένας έλεγχος περιεχομένου απλού κειμένου είναι η πιο αξιόπιστη προσέγγιση. Αυτό το tutorial δείχνει ακριβώς πώς να εισάγετε ένα Structured Document Tag (SDT), να ορίσετε ένα placeholder και να αποθηκεύσετε το αποτέλεσμα ως **docx με placeholder**. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα Java που λειτουργεί με Aspose.Words for Java 23.8.
@@ -230,8 +226,3 @@ public class SdtDemo {
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Πώς να δημιουργήσετε έγγραφα PDF με Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

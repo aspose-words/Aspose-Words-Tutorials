@@ -22,10 +22,6 @@ title: Java에서 누락된 글꼴을 가져오는 방법 – Aspose.Words 가�
 url: /ko/java/document-loading-and-saving/how-to-get-missing-fonts-in-java-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 누락된 폰트 가져오기 – Aspose.Words 가이드
 
 Java에서 Word 문서를 열었을 때 이상한 폰트 대체가 표시되고 **누락된 폰트를 어떻게 가져올까** 하는 생각을 해본 적이 있나요? 여러분만 그런 상황을 겪는 것이 아닙니다. 많은 기업 애플리케이션에서 누락된 폰트 경고는 보고서, 계약서, 마케팅 자료 등의 시각적 완성도를 깨뜨릴 수 있습니다.
@@ -255,8 +251,3 @@ public class MissingFontDetector {
 다음 단계는? 대체 폰트를 문서에 직접 임베드(`doc.getFontInfos().add(...)`)하여 최종 파일을 완전히 자체 포함하도록 하거나, 경고 보고서를 모니터링 대시보드에 통합해 보세요. 또한 **document processing Java**, **Aspose.Words font substitution warning**, **Java LoadOptions warning callback**과 같은 관련 주제를 탐색하면 전문성을 더욱 높일 수 있습니다.
 
 코딩 즐겁게 하시고, 문서가 언제나 기대한 폰트로 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

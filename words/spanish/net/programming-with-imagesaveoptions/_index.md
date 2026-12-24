@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con opciones de guardado de imágenes
 
 Los tutoriales de Aspose.Words para .NET sobre procesamiento de texto con ImageSaveOptions te ayudarán a dominar las funciones avanzadas de manipulación de imágenes en tus documentos de Word. Estos tutoriales paso a paso te guiarán en el uso de las opciones para guardar imágenes, incluyendo la compresión, la selección del formato, la configuración de la calidad y más. Aprenderás a personalizar el procesamiento de imágenes al generar o convertir documentos, lo que te permitirá controlar con precisión la apariencia y el tamaño de las imágenes en tus archivos de Word.
@@ -31,13 +25,3 @@ Los tutoriales también abarcan los conceptos básicos de la manipulación de im
 | [Crear cuadrícula PNG desde documento Word – Guía paso a paso](./create-png-grid-from-word-document-step-by-step-guide/) | Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para .NET con esta guía paso a paso. |
 | [Cómo establecer la resolución al convertir Word a PNG – Guía completa](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Aprenda a establecer la resolución al convertir documentos Word a imágenes PNG usando Aspose.Words para .NET con esta guía paso a paso. |
 | [Convertir docx a png – Guía completa paso a paso](./convert-docx-to-png-complete-step-by-step-guide/) | Aprenda a convertir documentos DOCX a imágenes PNG con una guía paso a paso usando Aspose.Words para .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

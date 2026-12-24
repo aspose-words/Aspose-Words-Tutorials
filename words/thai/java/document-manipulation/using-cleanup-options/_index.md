@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ตัวเลือกการล้างข้อมูลใน Aspose.Words สำหรับ Java
-
 
 ## บทนำสู่การใช้ตัวเลือกการล้างข้อมูลใน Aspose.Words สำหรับ Java
 
@@ -183,14 +176,3 @@ doc.save("WorkingWithCleanupOptions.RemoveEmptyTableRows.docx");
 ### ฉันสามารถปรับแต่งตัวเลือกการล้างข้อมูลใน Aspose.Words สำหรับ Java ได้หรือไม่
 
 ใช่ คุณสามารถปรับแต่งตัวเลือกการล้างข้อมูลตามความต้องการเฉพาะของคุณได้ คุณสามารถเลือกตัวเลือกการล้างข้อมูลที่จะใช้และกำหนดค่าให้สอดคล้องกับข้อกำหนดการล้างข้อมูลเอกสารของคุณ เพื่อให้แน่ใจว่าเอกสารขั้นสุดท้ายของคุณตรงตามมาตรฐานที่คุณต้องการ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

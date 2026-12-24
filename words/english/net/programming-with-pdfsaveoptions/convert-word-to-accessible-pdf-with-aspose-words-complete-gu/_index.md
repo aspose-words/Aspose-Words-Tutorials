@@ -51,10 +51,6 @@ title: Convert Word to Accessible PDF with Aspose.Words – Complete Guide
 url: /net/programming-with-pdfsaveoptions/convert-word-to-accessible-pdf-with-aspose-words-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word to Accessible PDF – Full Aspose.Words Tutorial
 
 Need to **convert Word to accessible PDF**? You're not alone. Many developers wrestle with turning a `.docx` into a PDF that meets the strict PDF/UA‑2 accessibility standards, especially when the output must pass automated audits. In this guide, we’ll walk through a clean, end‑to‑end solution that does exactly that—using Aspose.Words for .NET, a battle‑tested library that handles the heavy lifting for you.
@@ -250,15 +246,8 @@ void AddCustomNoteTag(Document doc, string noteText)
     // Insert at
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert Word Document To PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

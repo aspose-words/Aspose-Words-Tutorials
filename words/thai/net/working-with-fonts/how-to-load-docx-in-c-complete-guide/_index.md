@@ -22,10 +22,6 @@ title: วิธีโหลด DOCX ใน C# – คู่มือฉบั�
 url: /th/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลด DOCX ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to load docx** ทำอย่างไรในแอปพลิเคชัน .NET โดยไม่ต้องบิดหัวให้เจ็บจากฟอนต์ที่หายไป? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ เอกสาร Word มาพร้อมกับฟอนต์แบบกำหนดเองหลายตัวที่ไม่ได้ติดตั้งบนเซิร์ฟเวอร์ ทำให้ทั้งระบบพังหรือแสดงผลแย่มาก  
@@ -237,8 +233,3 @@ Aspose.Words จะใช้ฟอนต์แรกที่มี glyph ที
 ---
 
 ![Diagram showing how to load docx with custom font settings](/images/how-to-load-docx.png "how to load docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controle de conteúdo da caixa de combinação
 
 ## Introdução
@@ -122,14 +116,3 @@ Além de caixas de combinação, você pode criar controles de entrada de texto,
 
 ### Onde posso encontrar documentação mais detalhada sobre o Aspose.Words para .NET?
 Para documentação detalhada, visite o [Documentação do Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

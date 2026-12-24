@@ -50,10 +50,6 @@ title: Cách tạo tài liệu Word có biểu đồ tròn trong Java
 url: /vi/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word với biểu đồ tròn trong Java
 
 Nếu bạn cần **tạo một tài liệu Word** để trực quan hoá dữ liệu, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Words for Java. Bạn sẽ học cách chèn biểu đồ tròn, tách một lát, xoay biểu đồ, và cuối cùng **tạo một tệp Word** mà bạn có thể mở trong Microsoft Word.
@@ -220,8 +216,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo biểu đồ cột bằng Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Theo dõi thay đổi trong tài liệu Word bằng Aspose.Words Java: Hướng dẫn đầy đủ về phiên bản tài liệu](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

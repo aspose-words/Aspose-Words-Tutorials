@@ -77,23 +77,11 @@ og_description: Assegna rapidamente a ogni etichetta del grafico la stessa dimen
 og_image_alt: Guida che mostra un documento Word con un grafico a colonne in cui tutte le etichette dei dati condividono la stessa dimensione e colore del carattere, creato usando Aspose.Words per .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta etichette dati uniformi in un grafico a colonne usando Aspose.Words per .NET
 Questo tutorial mostra come generare un documento Word, inserire un grafico a colonne e aggiungere serie di dati personalizzate con Aspose.Words per .NET. Successivamente dimostra come definire la dimensione e il colore predefiniti del carattere delle etichette dei dati affinché ogni serie del grafico visualizzi etichette identiche. Applicando uno stile unico si garantisce un aspetto visivo coerente in tutto il grafico.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: Le etichette dei dati verranno nascoste, quindi le impostazioni del carattere
 
 **Q: Devo iterare nuovamente le serie se aggiungo un'altra serie più tardi nel codice?**  
 A: Sì—ogni `ChartSeries` ha il proprio oggetto `DataLabels`, quindi qualsiasi serie aggiunta dopo il ciclo iniziale deve avere anche `HasDataLabels`, `ShowValue` e le proprietà del carattere impostate, sia iterando nuovamente sia estraendo lo stile in un metodo di supporto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

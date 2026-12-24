@@ -26,10 +26,6 @@ title: Pulihkan docx yang rusak – Panduan Lengkap untuk Memperbaiki dan Mempro
 url: /id/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan docx yang rusak – Panduan Lengkap untuk Memperbaiki dan Memproses Dokumen
 
 Pernah mencoba membuka sebuah DOCX yang tiba‑tiba menolak untuk dimuat? Anda mungkin bertanya‑tanya bagaimana cara **recover corrupted docx** tanpa kehilangan jam‑jam kerja. Dalam banyak proyek dunia nyata, dokumen yang rusak dapat menghentikan seluruh alur kerja, tetapi kabar baiknya adalah Aspose.Words menyediakan cara bawaan untuk **enable recovery mode** dan mengembalikan file Anda ke jalur yang benar.
@@ -229,8 +225,3 @@ Jangan ragu bereksperimen dengan opsi `RecoveryMode` yang berbeda (`STRICT`, `IG
 Ada pertanyaan? Tinggalkan komentar, atau periksa forum resmi Aspose untuk contoh‑contoh yang dibagikan komunitas. Selamat coding, semoga file DOCX Anda selalu sehat!  
 
 ![recover corrupted docx](/images/recover-corrupted-docx.png "recover corrupted docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

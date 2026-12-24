@@ -22,10 +22,6 @@ title: 從 Word 建立 Markdown 檔案 – 完整的方程式匯出指南
 url: /zh-hant/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 建立 Markdown 檔案 – 完整指南
 
 曾經需要 **建立 markdown 檔案** 從 Word 文件，但不確定如何保留公式嗎？你並不孤單。許多開發者在嘗試 **convert word markdown** 並保留數學內容時會卡關，尤其是目標平台需要 LaTeX 或 MathML 時。  
@@ -212,8 +208,3 @@ dotnet run mathml     # Produces MathML markdown
 ![建立 Markdown 檔案範例](/images/create-markdown-file.png "產生的 Markdown 檔案之螢幕截圖，顯示 LaTeX 方程式")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

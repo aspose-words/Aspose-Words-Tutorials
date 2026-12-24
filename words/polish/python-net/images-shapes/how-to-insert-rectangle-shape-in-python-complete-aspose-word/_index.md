@@ -46,10 +46,6 @@ title: Jak wstawić kształt prostokąta w Pythonie – Kompletny przewodnik Asp
 url: /pl/python/images-shapes/how-to-insert-rectangle-shape-in-python-complete-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić kształt prostokąta w Pythonie – Kompletny przewodnik Aspose.Words
 
 Zastanawiałeś się kiedyś **jak wstawić kształt prostokąta** do dokumentu Word przy użyciu Pythona? Nie jesteś jedyny — wielu programistów napotyka ten problem przy automatyzacji raportów lub tworzeniu szablonów. Dobrą wiadomością jest to, że Aspose.Words robi to w mig, a w tym tutorialu przeprowadzimy Cię przez cały proces, od narysowania prostokąta po nadanie mu eleganckiego cienia zewnętrznego.
@@ -205,15 +201,8 @@ Jeśli ten tutorial był pomocny, daj łapkę w górę, udostępnij go współpr
 
 ![Diagram pokazujący, jak wstawić kształt prostokąta z zastosowanym cieniem zewnętrznym w dokumencie Word](/images/rectangle-shadow.png)
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحكم في إصدارات المستندات والتاريخ
-
 
 ## مقدمة
 
@@ -103,14 +96,3 @@ doc.save("sample_v2.docx");
 ### أين يمكنني العثور على المزيد من الموارد والوثائق؟
 
 يمكنك الوصول إلى وثائق شاملة وموارد إضافية لـ Aspose.Words for Java على [هنا](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /fr/java/document-loading-and-saving/saving-documents-as-rtf-format/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Word en RTF avec Aspose.Words pour Java
 
 Dans ce tutoriel, vous apprendrez **comment convertir Word en RTF** rapidement et de manière fiable en utilisant Aspose.Words pour Java. Convertir un DOCX au format RTF riche est une exigence courante lorsque vous avez besoin d’une large compatibilité avec les traitements de texte hérités, les clients de messagerie ou les systèmes d’archivage de documents. Nous parcourrons le chargement d’un document Word en Java, l’ajustement des options d’enregistrement RTF (y compris l’enregistrement des images au format WMF), puis l’écriture du fichier de sortie.
@@ -117,11 +111,3 @@ Vous disposez maintenant d’une méthode complète, prête pour la production, 
 **Dernière mise à jour :** 2025-12-24  
 **Testé avec :** Aspose.Words for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

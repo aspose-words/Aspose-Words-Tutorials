@@ -52,10 +52,6 @@ title: Převod docx na png – Kompletní průvodce krok za krokem
 url: /cs/net/programming-with-imagesaveoptions/convert-docx-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na png – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **convert docx to png**, ale nebyli jste si jisti, kterou API volání použít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když musí generovat miniatury pro Wordové zprávy nebo vkládat obrázky po stránkách do webové galerie.  
@@ -217,8 +213,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit DPI při konverzi Wordu na PNG – Kompletní C# průvodce](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Uložení Word obrázků – Převod Wordu na Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

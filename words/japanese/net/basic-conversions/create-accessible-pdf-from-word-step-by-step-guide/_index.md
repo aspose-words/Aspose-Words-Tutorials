@@ -20,10 +20,6 @@ title: WordからアクセシブルPDFを作成する – ステップバイス�
 url: /ja/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word からアクセシブルな PDF を作成 – ステップバイステップガイド
 
 Word 文書から **アクセシブルな PDF を作成** したいと思ったことはありませんか？どの設定を調整すればよいか分からないこともあるでしょう。多くの企業環境では、アクセシビリティはオプションではなく必須であり、特に PDF/UA‑2 標準に準拠しなければならない場合はそうです。
@@ -203,8 +199,3 @@ Aspose.Words を使用して Word ファイルから **アクセシブルな PDF
 次のチャレンジはどうですか？**docx を pdf にエクスポート** しながら透かしを追加したり、PDF をバイト配列として返す Web API を作ってみたり。可能性は無限大です。しっかりとした基盤ができたので、アクセシブルな文書ワークフローを自由に構築してください。
 
 *Happy coding, and may your PDFs always be readable!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

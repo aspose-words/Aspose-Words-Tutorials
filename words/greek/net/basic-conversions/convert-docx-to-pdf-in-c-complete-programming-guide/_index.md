@@ -24,10 +24,6 @@ title: Μετατροπή DOCX σε PDF με C# – Πλήρης Οδηγός Π
 url: /el/net/basic-conversions/convert-docx-to-pdf-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή DOCX σε PDF σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Ποτέ χρειάστηκε να **convert DOCX to PDF** σε μια εφαρμογή C# αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν διαπιστώνουν ότι ένα απλό κουμπί “save as PDF” στο Word δεν μεταφράζεται σε κώδικα. Τα καλά νέα; Με λίγες γραμμές κώδικα Aspose.Words (ή οποιασδήποτε παρόμοιας βιβλιοθήκης) μπορείς να αυτοματοποιήσεις όλη τη διαδικασία, να διατηρήσεις τα αιωρούμενα σχήματα ενσωματωμένα και ακόμη να πετύχεις συμμόρφωση PDF/UA‑2 χωρίς κόπο.
@@ -213,8 +209,3 @@ Successfully converted to PDF: YOUR_DIRECTORY\output.pdf
 --- 
 
 ![Convert DOCX to PDF example output](convert-docx-to-pdf-output.png "Convert DOCX to PDF example output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

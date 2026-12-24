@@ -12,12 +12,6 @@ url: /nl/java/advanced-text-processing/aspose-words-java-layoutcollector-enumera
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herstart paginanummering met Aspose.Words Java – LayoutCollector & LayoutEnumerator
 
 ## Introductie
@@ -315,11 +309,3 @@ Door **herstart paginanummering**, `LayoutCollector` en `LayoutEnumerator` onder
 **Laatst bijgewerkt:** 2026-01-14  
 **Getest met:** Aspose.Words for Java 25.3  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

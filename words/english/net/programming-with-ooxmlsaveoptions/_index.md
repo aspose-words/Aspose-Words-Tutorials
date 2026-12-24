@@ -7,13 +7,6 @@ weight: 1660
 url: /net/programming-with-ooxmlsaveoptions/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Words Processing with Ooxmlsaveoptions
 
 The Aspose.Words for .NET tutorials on Words Processing with OOXMLSaveOptions provide step-by-step instructions for manipulating OOXML save options in your documents. These tutorials walk you through the steps to customize backup settings, such as backwards compatibility, image compression, and embedded font handling. You will learn how to use these options to achieve accurate backup results optimized for your specific needs.
@@ -30,14 +23,3 @@ Whether you want to create documents compatible with older versions of Word, red
 | [Update Last Saved Time Property](./update-last-saved-time-property/) | Learn how to update the last saved time property in Word documents using Aspose.Words for .NET. Follow our detailed, step-by-step guide. |
 | [Keep Legacy Control Chars](./keep-legacy-control-chars/) | Learn how to preserve legacy control characters in Word documents using Aspose.Words for .NET with this step-by-step guide. |
 | [Set Compression Level](./set-compression-level/) | Learn how to set the compression level in Word documents using Aspose.Words for .NET. Follow our step-by-step guide to optimize your document storage and performance. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

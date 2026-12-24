@@ -56,10 +56,6 @@ title: Aspose로 콘텐츠 컨트롤을 추가하고 워드 문서를 만드는 
 url: /ko/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 콘텐트 컨트롤 추가 방법 – Aspose로 Word 문서 만들기
 
 UI를 열지 않고 Word 파일에 **콘텐츠 컨트롤을 추가하는 방법**을 궁금해 본 적 있나요? 계약서, 청구서 또는 템플릿을 실시간으로 생성해야 하고, 코드를 통해 작업을 자동화하고 싶을 수도 있습니다. 좋은 소식은 Aspose.Words가 이를 아주 쉽게 만들어 준다는 것입니다. 이 가이드에서는 **create word document aspose**‑스타일로 정확한 단계를 안내하고, 일반 텍스트 콘텐츠 컨트롤을 삽입한 뒤 결과를 저장하는 방법을 C#으로 보여드립니다.
@@ -292,8 +288,3 @@ if (existing.Title == "CustomerName")
 - [Aspose.Words for .NET에서 Document Builder를 사용한 콘텐츠 추가](/words/english/net/add-content-using-document-builder/)
 - [Aspose.Words를 사용한 Word 문서에 콘텐츠 추가 및 앞에 삽입](/words/english/net/document-sections/append-section-content/)
 - [Word 문서에 새 섹션 추가 | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

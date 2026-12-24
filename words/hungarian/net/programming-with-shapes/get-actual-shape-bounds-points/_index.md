@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tényleges alakhatárok pontjainak lekérése
 
 ## Bevezetés
@@ -99,14 +93,3 @@ Készlet `shape.AspectRatioLocked = true;` hogy átméretezéskor megőrizzük a
 
 ### Lehetséges a határokat pontoktól eltérő egységekben megadni?
 Igen, a pontokat átválthatja más mértékegységekre, például hüvelykre vagy centiméterre a megfelelő átváltási tényezők használatával.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

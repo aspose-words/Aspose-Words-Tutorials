@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ผนวกด้วยตัวเลือกรูปแบบการนำเข้า
 
 ## การแนะนำ
@@ -112,14 +106,3 @@ Aspose.Words มีไว้สำหรับเอกสาร Word โดย�
 
 ###ment ก่อนบันทึก?
 คุณสามารถแสดงเอกสารเป็นสตรีมหรือใช้โปรแกรมดูในแอปพลิเคชันของคุณเพื่อดูตัวอย่างได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

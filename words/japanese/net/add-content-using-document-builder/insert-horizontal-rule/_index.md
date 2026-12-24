@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 水平線付きのWord文書を作成する
 この例では、Aspose.Words for .NET を使用してWord文書を作成し、DocumentBuilderを使用して水平罫線を追加する方法を説明します。以下の手順に従って、文書を効果的に書式設定する方法を学びましょう。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 1. Aspose.Words をインストールします。Visual Studio で NuGet パッケージ マネージャーを使用します。
    - Visual Studio でプロジェクトを開きます。
@@ -35,17 +23,6 @@
    using Aspose.Words.Drawing;
    ```
 
-
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

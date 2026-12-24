@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání poznámek pod čarou a koncových poznámek v Aspose.Words pro Javu
-
 
 tomto tutoriálu vás provedeme procesem používání poznámek pod čarou a koncových poznámek v Aspose.Words pro Javu. Poznámky pod čarou a koncové poznámky jsou základními prvky formátování dokumentů a často se používají pro citace, odkazy a další informace. Aspose.Words pro Javu poskytuje robustní funkce pro bezproblémovou práci s poznámkami pod čarou a koncovými poznámkami.
 
@@ -134,14 +127,3 @@ Ano, formátování poznámek pod čarou a vysvětlivek si můžete přizpůsobi
 Ano, poznámky pod čarou a koncové poznámky jsou nezbytné pro uvádění odkazů a dalších informací v dokumentech.
 
 Neváhejte a prozkoumejte další funkce Aspose.Words pro Javu a vylepšete si své možnosti tvorby dokumentů. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

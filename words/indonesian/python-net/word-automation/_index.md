@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otomatisasi Kata
 
 ## Tutorial Otomatisasi Kata Menggunakan Aspose.Words untuk Python
@@ -41,13 +35,3 @@ Pelajari cara menggunakan Aspose untuk secara otomatis memperbaiki tata bahasa d
 
 ### [Buat dokumen Word kosong dengan bentuk berbayang dalam Python](./create-blank-word-document-with-shadowed-shape-in-python/)
 Buat dokumen Word kosong dan tambahkan bentuk berbayang menggunakan Aspose.Words untuk Python. Pelajari cara mengimplementasikannya secara mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

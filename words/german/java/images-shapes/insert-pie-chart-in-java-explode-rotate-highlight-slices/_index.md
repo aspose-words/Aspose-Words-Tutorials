@@ -37,10 +37,6 @@ title: Kuchendiagramm in Java einfügen – Segmente explodieren, drehen und her
 url: /de/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreisdiagramm in Java einfügen – Slice explodieren, drehen & Slice hervorheben
 
 Haben Sie jemals **Kreisdiagramm einfügen** müssen in einem Java‑Bericht, waren sich aber nicht sicher, wie man ein einzelnes Segment hervorheben kann? Sie sind nicht allein. Egal, ob Sie ein Dashboard erstellen, eine Rechnung generieren oder einfach Umfrageergebnisse visualisieren, ein gut gestaltetes Kreisdiagramm kann Rohdaten in sofort verständliche Erkenntnisse verwandeln.
@@ -223,8 +219,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Scatter‑Diagramm einfügen](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Flächendiagramm einfügen](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

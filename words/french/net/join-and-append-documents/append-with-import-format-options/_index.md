@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter avec les options de format d'importation
 
 ## Introduction
@@ -112,14 +106,3 @@ Les images sont généralement gérées de manière transparente, mais assurez-v
 
 ###ment avant de sauvegarder ?
 Vous pouvez restituer le document dans un flux ou utiliser une visionneuse dans votre application pour le prévisualiser.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

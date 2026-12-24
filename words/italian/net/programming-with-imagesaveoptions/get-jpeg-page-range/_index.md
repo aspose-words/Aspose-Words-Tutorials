@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni intervallo di pagine JPEG
 
 ## Introduzione
@@ -92,14 +86,3 @@ Sarà necessario implementare separatamente un meccanismo di anteprima, poiché 
 
 ### Come posso ottenere una licenza temporanea per Aspose.Words?
 Puoi richiedere un [licenza temporanea qui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

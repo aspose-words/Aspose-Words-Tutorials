@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pindah Ke Header dan Footer Di Dokumen Word
 
 ## Perkenalan
@@ -125,15 +119,3 @@ Anda dapat menggunakan tabel, gambar, dan berbagai opsi pemformatan yang disedia
 
 ### Di mana saya dapat menemukan lebih banyak contoh dan tutorial?
 Lihat di sini [dokumentasi](https://reference.aspose.com/words/net/) dan [forum dukungan](https://forum.aspose.com/c/words/8) untuk lebih banyak contoh dan dukungan komunitas.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

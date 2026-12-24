@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение преобразования документов и безопасности с помощью Aspose.Words Java
 
 ## Введение
@@ -206,13 +199,3 @@ A: Убедитесь, что вы установили пароль, испол
 
 **В: Как устранить неполадки при загрузке зашифрованных документов?**
 A: Убедитесь, что при загрузке документа используется правильный пароль.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

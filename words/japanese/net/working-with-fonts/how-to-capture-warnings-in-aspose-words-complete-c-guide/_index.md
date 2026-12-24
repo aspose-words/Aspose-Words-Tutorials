@@ -20,10 +20,6 @@ title: Aspose.Wordsで警告を取得する方法 – 完全なC#ガイド
 url: /ja/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で警告を取得する方法 – 完全 C# ガイド
 
 Word 文書を Aspose.Words で読み込むときに **警告を取得する方法** が気になったことはありませんか？ フォントが奇妙に変わってしまい、正確な原因を知りたいときに役立ちます。簡単に言えば、ライブラリの警告システムにフックし、**警告メッセージを取得** し、レイアウトを壊す前に **欠落フォントを処理** できます。  
@@ -247,8 +243,3 @@ Aspose.Words から **警告を取得** する方法を学び、**警告メッ�
 - コールバックを拡張し、ブランド固有の書体で欠落フォントを自動置換する。
 
 ぜひ実験してみてください – フォールバックフォントを変えてみたり、バッチ処理に複数文書を追加したり、CI パイプラインに警告コレクターを組み込んでフォント関連のリグレッションを検出したり。楽しいコーディングを！ ドキュメントが常に期待通りにレンダリングされますように。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

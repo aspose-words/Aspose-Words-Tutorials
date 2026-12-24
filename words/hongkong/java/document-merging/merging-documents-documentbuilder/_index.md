@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 DocumentBuilder 合併文檔
-
 
 ## 使用 DocumentBuilder 合併文件簡介
 
@@ -102,14 +95,3 @@ doc.save("merged_document.docx");
 ### 在哪裡可以找到更多文件和資源？
 
 您可以在 Aspose 網站上找到有關 Aspose.Words for Java 的綜合文件和資源： [Aspose.Words for Java 文檔](https://reference。aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

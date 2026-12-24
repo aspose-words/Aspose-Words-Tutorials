@@ -24,24 +24,6 @@ title: Criar forma retangular no Word com Java – Guia Completo
 url: /pt/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar forma retangular no Word com Java – Guia Completo
 
 Já precisou **criar forma retangular** em um documento Word, mas não sabia por onde começar? Você não está sozinho — muitos desenvolvedores encontram essa barreira ao tentar desenhar gráficos programaticamente no Word. A boa notícia? Com Aspose.Words for Java você pode inserir um retângulo em uma página, aplicar uma sombra agradável e salvar o arquivo em segundos. Neste tutorial vamos percorrer exatamente **como adicionar sombra**, **definir a cor da sombra** e **criar documento Word** do zero.  
@@ -227,8 +209,3 @@ Agora que você sabe **como adicionar sombra**, considere explorar estes tópico
 * **Como definir a cor da sombra** para trechos de texto – dá aos títulos um leve relevo.
 * **Criar documento Word** com tabelas e imagens – combine formas com outros conteúdos.
 * **Como criar animações de forma** usando os recursos nativos do Word
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

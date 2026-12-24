@@ -69,10 +69,6 @@ title: Πώς να υπογράψετε αρχεία DOCX σε C# – Πλήρη
 url: /el/java/document-security/how-to-sign-docx-files-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Υπογράψετε Αρχεία DOCX σε C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να υπογράψετε docx** αρχεία προγραμματιστικά; Ίσως να δημιουργείτε μια υπηρεσία αυτοματοποίησης συμβάσεων ή χρειάζεστε να ενσωματώσετε ένα νομικό σφραγίδα σε αναφορές χωρίς χειροκίνητα κλικ. Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζεται για πρώτη φορά να **ψηφιακά υπογράψουν word document** αρχεία.
@@ -238,8 +234,3 @@ doc.LoadOptions.Password = "docPassword";
 - [Υπογραφή Εγγράφου Word](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Έγγραφο Word - Πώς να Αφαιρέσετε Περιεχόμενο](/words/english/net/remove-content/)
 - [Υπογραφή Εγγράφου](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

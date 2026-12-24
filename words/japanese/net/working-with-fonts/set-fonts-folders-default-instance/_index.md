@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォントフォルダのデフォルトインスタンスを設定する
 
 ## 導入
@@ -100,14 +94,3 @@ Aspose.Words は、DOCX、PDF、HTML、EPUB など、さまざまな形式をサ
 
 ### 指定されたフォルダーにフォントが見つからない場合はどうなりますか?
 指定されたフォントが見つからない場合、Aspose.Words はフォールバック フォントを使用します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

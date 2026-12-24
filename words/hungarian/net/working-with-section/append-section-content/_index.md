@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szakasz szótartalmának hozzáfűzése
 
 ## Bevezetés
@@ -133,13 +127,3 @@ Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose támogató
 ## 5. Kezelhetek más típusú dokumentumokat az Aspose.Words for .NET segítségével?
 
 Igen, az Aspose.Words for .NET számos dokumentumformátumot támogat, beleértve a DOCX, DOC, RTF, HTML, PDF és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

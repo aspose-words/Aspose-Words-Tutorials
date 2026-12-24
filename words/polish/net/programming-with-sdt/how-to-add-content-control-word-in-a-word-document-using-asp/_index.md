@@ -50,10 +50,6 @@ title: Jak dodać kontrolkę zawartości w dokumencie Word przy użyciu Aspose.W
 url: /pl/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać kontrolkę zawartości w dokumencie Word przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **add content control word** do pliku Word, ten tutorial pokazuje dokładnie, jak to zrobić przy użyciu biblioteki Aspose.Words for .NET. Niezależnie od tego, czy tworzysz dokument w stylu formularza, czy automatyzujesz wprowadzanie danych, dowiesz się **how to create content control**, które przechwytuje identyfikator pracownika w jednym kroku.
@@ -152,8 +148,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/)
 - [Dodaj pole formularza Combo Box do dokumentu Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Dodaj pole formularza Check Box do dokumentu Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

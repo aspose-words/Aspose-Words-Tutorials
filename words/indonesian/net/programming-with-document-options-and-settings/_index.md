@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan Kata dengan Opsi dan Pengaturan Dokumen
 
 Tutorial "Pengolahan Kata dengan Opsi dan Pengaturan Dokumen" Aspose.Words untuk .NET memandu Anda melalui berbagai fitur dan teknik untuk memanipulasi opsi dan pengaturan dokumen di Aspose.Words untuk .NET. Tutorial ini membantu Anda memahami cara menyesuaikan pengaturan unggahan, mengelola font, format dokumen, templat, dan banyak lagi.
@@ -31,14 +25,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Tambahkan Bahasa Jepang Sebagai Bahasa Penyuntingan](./add-japanese-as-editing-languages/) Pelajari cara menambahkan bahasa Jepang sebagai bahasa pengeditan dalam dokumen Anda menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah terperinci ini. Bahasa Indonesia:
 | [Tetapkan Bahasa Rusia Sebagai Bahasa Pengeditan Default](./set-russian-as-default-editing-language/) | Pelajari cara menetapkan bahasa Rusia sebagai bahasa penyuntingan default dalam dokumen Word menggunakan Aspose.Words untuk .NET. Ikuti panduan langkah demi langkah kami untuk petunjuk terperinci. Bahasa Indonesia:
 | [Atur Pengaturan Halaman dan Pemformatan Bagian](./set-page-setup-and-section-formatting/) | Pelajari cara mengatur pengaturan halaman dan pemformatan bagian dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah kami. Sempurnakan presentasi dokumen Anda dengan mudah. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

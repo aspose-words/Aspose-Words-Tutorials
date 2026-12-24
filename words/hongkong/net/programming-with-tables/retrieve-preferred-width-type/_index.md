@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 擷取首選寬度類型
 
 ## 介紹
@@ -127,14 +121,3 @@ Console.WriteLine("Preferred Width Value: " + value);
 ### 我需要許可證才能使用 Aspose.Words for .NET 嗎？
 
 是的，Aspose.Words for .NET 是授權產品。您可以免費試用 [這裡](https://releases.aspose.com/) 或臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

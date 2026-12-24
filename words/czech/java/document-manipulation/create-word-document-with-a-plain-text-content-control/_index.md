@@ -66,10 +66,6 @@ title: Vytvořit dokument Word s ovládacím prvkem prostého textu
 url: /cs/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte Word dokument s ovládacím prvkem prostého textu
 
 Pokud potřebujete **vytvořit Word dokument**, který obsahuje uživatelem editovatelnou oblast, nejspolehlivějším přístupem je ovládací prvek prostého textu. Tento tutoriál ukazuje přesně, jak vložit Structured Document Tag (SDT), nastavit placeholder a uložit výsledek jako **docx s placeholderem**. Uvidíte kompletní, spustitelný Java příklad, který funguje s Aspose.Words for Java 23.8.
@@ -229,8 +225,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak vytvořit PDF dokumenty s Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Docx เป็น Txt
 
 ## การแนะนำ
@@ -105,16 +99,3 @@ Aspose.Words สำหรับ .NET ช่วยให้คุณระบุ�
 ### ฉันสามารถหาบทช่วยสอนและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Words สำหรับ .NET ได้จากที่ไหน
 
 คุณสามารถค้นหาบทช่วยสอนเพิ่มเติมได้ที่ [เอกสารประกอบ Aspose](https://reference.aspose.com/words/net/)และสำหรับการสนับสนุน โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

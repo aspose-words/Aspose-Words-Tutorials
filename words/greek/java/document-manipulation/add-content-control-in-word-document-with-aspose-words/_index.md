@@ -37,10 +37,6 @@ title: Προσθήκη ελέγχου περιεχομένου σε έγγρα�
 url: /el/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ελέγχου περιεχομένου σε έγγραφο Word με Aspose.Words
 
 Αν χρειάζεστε να **add content control in Word document** προγραμματιστικά, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Words για .NET. Είτε δημιουργείτε μια υπηρεσία δημιουργίας εγγράφων είτε αυτοματοποιείτε τη δημιουργία φορμών, θα μάθετε πώς να εισάγετε ένα Structured Document Tag (SDT) απλού κειμένου και να του δώσετε έναν περιγραφικό τίτλο.
@@ -227,8 +223,3 @@ Document saved to ContentControlExample.docx
 - [Προσθήκη Περιεχομένου Χρησιμοποιώντας Document Builder στο Aspose.Words για .NET](/words/english/net/add-content-using-document-builder/)
 - [Εισαγωγή Ενσωματωμένης Εικόνας σε Έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

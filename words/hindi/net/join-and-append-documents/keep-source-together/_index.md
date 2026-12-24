@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेबल को एक साथ रखें
 
 ## परिचय
@@ -139,14 +133,3 @@ Aspose.Words की खूबी इसकी लचीलापन और उ�
 ### क्या Aspose.Words for .NET एक निःशुल्क लाइब्रेरी है?
 
 Aspose.Words for .NET एक निःशुल्क परीक्षण प्रदान करता है, लेकिन सभी सुविधाओं तक पूर्ण पहुँच के लिए, आपको लाइसेंस खरीदना होगा। आप लाइसेंसिंग विकल्पों को यहाँ देख सकते हैं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

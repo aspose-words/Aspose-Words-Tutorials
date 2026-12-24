@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z pól formularza w Aspose.Words dla Java
-
 
 W dzisiejszej erze cyfrowej automatyzacja i manipulacja dokumentami są kluczowymi aspektami rozwoju oprogramowania. Aspose.Words for Java zapewnia solidne rozwiązanie do pracy z dokumentami Word programowo. W tym samouczku przeprowadzimy Cię przez proces korzystania z pól formularzy w Aspose.Words for Java. Pola formularzy są niezbędne do tworzenia interaktywnych dokumentów, w których użytkownicy mogą wprowadzać dane lub dokonywać wyborów.
 
@@ -106,15 +99,3 @@ Aspose.Words for Java upraszcza pracę z polami formularzy w dokumentach Word, u
    Aby uzyskać wsparcie i pomoc, odwiedź stronę [Forum Aspose.Words](https://forum.aspose.com/).
 
 Zacznij korzystać z Aspose.Words for Java i odkryj potencjał tworzenia dynamicznych i interaktywnych dokumentów Word. Miłego kodowania!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

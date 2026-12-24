@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टिप्पणी करें
 
 ## परिचय
@@ -121,14 +115,3 @@ doc.Save(dataDir + "WorkingWithComments.AddComments.docx");
 ### क्या मैं टिप्पणियों में उत्तर जोड़ सकता हूँ?
 
 Aspose.Words आपको थ्रेडेड टिप्पणियों के साथ काम करने की अनुमति देता है, जिससे आप अधिक विस्तृत चर्चा के लिए मौजूदा टिप्पणियों में उत्तर जोड़ सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

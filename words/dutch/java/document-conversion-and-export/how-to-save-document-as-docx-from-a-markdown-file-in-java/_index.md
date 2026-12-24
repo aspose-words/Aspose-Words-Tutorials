@@ -37,10 +37,6 @@ title: Hoe een document opslaan als docx vanuit een Markdown‑bestand in Java
 url: /nl/java/document-conversion-and-export/how-to-save-document-as-docx-from-a-markdown-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als docx vanuit een Markdown‑bestand in Java
 
 Als je **document als docx wilt opslaan** vanuit een Markdown‑bron, laat deze gids je een betrouwbare manier zien om de conversie in Java uit te voeren. Je ziet hoe je markdown naar docx converteert, begrijpt de benodigde instellingen en krijgt een kant‑klaar code‑voorbeeld.
@@ -209,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Markdown als DOCX opslaan met Java – volledige gids](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
 - [Hoe Markdown als DOCX opslaan met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 - [Hoe docx naar markdown converteren met Aspose.Words voor Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

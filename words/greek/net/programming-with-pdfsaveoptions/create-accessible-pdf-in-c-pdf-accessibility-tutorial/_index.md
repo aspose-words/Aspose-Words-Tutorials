@@ -24,10 +24,6 @@ title: Δημιουργία Προσβάσιμου PDF σε C# – Εγχειρ�
 url: /el/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF σε C# – Εγχειρίδιο Προσβασιμότητας PDF
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε προσβάσιμα PDF** αρχεία απευθείας από την εφαρμογή σας σε C#; Δεν είστε μόνοι—προγραμματιστές σε όλο τον κόσμο αγωνίζονται να πληρούν τα πρότυπα PDF/UA‑2 χωρίς να τσαλακώνουν τα μαλλιά τους.  
@@ -205,8 +201,3 @@ class AccessiblePdfCreator
 ## Συμπέρασμα
 
 Τώρα έχετε μια στέρεη, ολοκληρωμένη συνταγή για **να δημιουργήσετε προσβάσιμα PDF** αρχεία σε C#. Εγκαθιστώντας το Aspose.PDF, διαμορφώνοντας το `PdfSaveOptions` με `PdfCompliance.PdfUa2`, και εξάγοντας το αποτέλεσμα, έχετε μάθει πώς να **ετικετοποιήσετε PDF για προσβασιμότητα **να εξάγετε
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

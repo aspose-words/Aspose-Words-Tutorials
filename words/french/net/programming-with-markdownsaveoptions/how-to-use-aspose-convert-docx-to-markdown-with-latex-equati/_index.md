@@ -23,10 +23,6 @@ title: Comment utiliser Aspose – Convertir DOCX en Markdown avec des équation
 url: /fr/net/programming-with-markdownsaveoptions/how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment utiliser aspose – Convertir DOCX en Markdown avec des équations LaTeX
 
 Vous vous êtes déjà demandé **comment utiliser aspose** pour transformer un fichier Word en Markdown propre ? Peut‑être avez‑vous regardé un .docx rempli d’équations, et la seule option d’exportation que vous voyez est un PNG criard. C’est un problème fréquent, surtout lorsque vous avez besoin que la sortie soit sous contrôle de version ou alimentée dans un générateur de site statique.
@@ -210,8 +206,3 @@ Si vous êtes curieux d’autres conversions, consultez les tutoriels sur **comm
 Bon codage, et que votre Markdown s’affiche toujours magnifiquement !  
 
 ![comment utiliser aspose pour convertir docx en markdown](/images/aspose-markdown-conversion.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Word에서 마크다운을 저장하는 방법 – 완전한 Java 가이�
 url: /ko/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 Markdown 저장하기 – 완전 Java 가이드
 
 Word 문서에서 **markdown을 저장**하면서 삽입된 그림을 하나도 놓치지 않는 방법이 궁금하신가요? 여러분만 그런 것이 아닙니다. 문서 사이트, 정적 블로그, 자동 파이프라인 등 많은 프로젝트에서 `.docx` 파일을 깔끔한 Markdown으로 변환하면서 시각 자산을 그대로 유지해야 합니다.  
@@ -170,8 +166,3 @@ Aspose.Words는 스트리밍 방식으로 데이터를 처리하지만, 기가�
 다음 단계가 궁금하신가요? 파일을 배치로 변환하거나 CI 파이프라인에 통합해 문서를 자동으로 생성해 보세요. HTML, PDF, plain text 등 다른 포맷도 Aspose.Words가 유사한 패턴으로 지원하니, 새로운 API를 배우지 않아도 워크플로를 확장할 수 있습니다.
 
 행복한 코딩 되시고, Markdown이 언제나 아름답게 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

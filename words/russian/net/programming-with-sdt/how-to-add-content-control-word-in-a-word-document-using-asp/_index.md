@@ -50,10 +50,6 @@ title: Как добавить элемент управления содерж�
 url: /ru/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить элемент управления содержимым (content control) в документ Word с помощью Aspose.Words
 
 Если вам нужно **добавить элемент управления содержимым** в файл Word, этот учебник покажет, как это сделать с помощью библиотеки Aspose.Words for .NET. Независимо от того, создаёте ли вы документ в виде формы или автоматизируете ввод данных, вы узнаете, **как создать элемент управления содержимым**, который захватывает идентификатор сотрудника в один шаг.
@@ -152,8 +148,3 @@ doc.Save(@"C:\Temp\EmployeeForm.docx");
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

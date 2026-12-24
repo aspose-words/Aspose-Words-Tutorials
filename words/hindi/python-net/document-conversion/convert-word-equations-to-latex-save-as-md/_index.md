@@ -60,10 +60,6 @@ title: Word समीकरणों को LaTeX में बदलें – 
 url: /hi/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word समीकरणों को LaTeX में बदलें – .md के रूप में सहेजें
 
 क्या आप कभी यह सोचते रहे हैं कि **Word समीकरणों को LaTeX में बदलें** बिना प्रत्येक फ़ॉर्मूला को मैन्युअली कॉपी किए? आप अकेले नहीं हैं। कई तकनीकी दस्तावेज़ों में, समीकरण *.docx* फ़ाइल के अंदर रहते हैं, लेकिन अंतिम आउटपुट को LaTeX स्निपेट्स वाले Markdown फ़ाइल के रूप में चाहिए। अच्छी खबर? कुछ ही पंक्तियों के Python और Aspose.Words के साथ आप **Word दस्तावेज़ को .md के रूप में सहेज** सकते हैं और लाइब्रेरी आपके लिए भारी काम कर देगी।
@@ -303,8 +299,3 @@ python convert_word_to_latex_md.py
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

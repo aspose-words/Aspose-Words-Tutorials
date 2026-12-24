@@ -64,10 +64,6 @@ title: Uložení docx jako pdf pomocí Aspose.Words – krok za krokem průvodce
 url: /cs/python/document-conversion/save-docx-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako pdf pomocí Aspose.Words – Kompletní průvodce
 
 Potřebujete **uložit docx jako pdf** bez otevření Microsoft Word? S Aspose.Words můžete **převést Word do PDF** pomocí pouhých dvou řádků Python kódu. Ať už vytváříte reportingový engine nebo automatizujete generování faktur, schopnost exportovat Word dokument do PDF je každodenní požadavek mnoha vývojářů.
@@ -303,8 +299,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak uložit dokument jako pdf pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Export struktury Word dokumentu do PDF dokumentu](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

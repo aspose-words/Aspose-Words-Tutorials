@@ -66,10 +66,6 @@ title: Separar porción de gráfico de pastel en C# con Aspose.Words – Guía c
 url: /es/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rebanada de Gráfico de Tarta Explosiva en C# con Aspose.Words – Guía Completa
 
 ¿Alguna vez te has preguntado cómo **explotar una rebanada de gráfico de tarta** en un documento Word usando C#? No eres el único. Ya sea que estés preparando una presentación de ventas o visualizando resultados de una encuesta, una rebanada explotada puede atraer la atención exactamente donde la necesitas. En este tutorial recorreremos todo el proceso: cargar un documento, obtener el gráfico, explotar la primera rebanada, ajustar el agujero de un gráfico de rosquilla y, incluso, cambiar los puntos de datos del gráfico.
@@ -254,8 +250,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

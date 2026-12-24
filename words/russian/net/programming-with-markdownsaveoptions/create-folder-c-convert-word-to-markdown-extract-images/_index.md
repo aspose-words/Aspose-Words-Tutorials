@@ -23,10 +23,6 @@ title: Создать папку C# – Конвертировать Word в Mar
 url: /ru/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать папку C# – Конвертировать Word в Markdown и извлечь изображения
 
 Когда‑нибудь вам нужно было **create folder C#** одновременно преобразовать документ Word в markdown и извлечь из него каждое изображение? Вы не одиноки в этом вопросе. Во многих автоматизационных конвейерах приходится одновременно заниматься задачами файловой системы, конвертацией форматов и обработкой бинарных данных — всё в одном процессе.  
@@ -254,8 +250,3 @@ public class ImageSavingCallback : IResourceSavingCallback
 | Вопрос | Ответ |
 |----------|--------|
 | **Что если целевая папка уже содержит файлы?** | `Directory.CreateDirectory` не перезапишет. Если нужен чистый запуск, удалите
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

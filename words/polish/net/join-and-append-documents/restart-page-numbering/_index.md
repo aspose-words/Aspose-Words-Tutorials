@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchom ponownie numerację stron
 
 ## Wstęp
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 Ten fragment kodu importuje `Aspose.Words` przestrzeń nazw, która zapewnia dostęp do podstawowych klas manipulacji dokumentami. Ponadto importujemy `Aspose.Words.Settings` przestrzeń nazw, oferująca opcje dostosowywania zachowania dokumentu.
-
 
 Przyjrzyjmy się teraz praktycznym krokom związanym z ponownym uruchomieniem numeracji stron w dokumentach:
 
@@ -118,14 +111,3 @@ Oczywiście! Aspose.Words oferuje rozległą kontrolę nad formatami numeracji s
 ### Gdzie mogę znaleźć dalsze zasoby lub pomoc?
 
 Aspose zapewnia kompleksowy portal dokumentacji [Link do dokumentacji](https://reference.aspose.com/words/net/) który zagłębia się w funkcjonalności numerowania stron i inne funkcje Aspose.Words. Ponadto ich aktywne forum [Link do pomocy technicznej](https://forum.aspose.com/c/words/8) jest doskonałą platformą do nawiązywania kontaktów ze społecznością programistów i szukania pomocy w rozwiązywaniu konkretnych problemów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

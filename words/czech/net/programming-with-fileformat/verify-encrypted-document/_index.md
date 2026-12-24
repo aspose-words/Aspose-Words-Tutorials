@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření šifrovaného dokumentu Word
 
 ## Ověření šifrovaného dokumentu Word pomocí Aspose.Words pro .NET
@@ -82,14 +76,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.
 
 ### Kde najdu další příklady a dokumentaci?
 Komplexní dokumentaci a příklady naleznete na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Aspose.Words Python을 사용하여 PDF/UA 준수 문서 만들기 – �
 url: /ko/python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Python으로 pdfua 준수 문서 만들기 – 전체 가이드
 
 접근성 태그 작업에 몇 시간을 들이지 않고 **pdfua 준수** 파일을 만드는 방법을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 법적 또는 정부 제출용 PDF/UA‑1‑준비 문서가 필요할 때 벽에 부딪히며, 일반적인 PDF 라이브러리는 적절한 지원이 부족하거나 수동 태그 처리를 위한 복잡한 절차를 요구합니다.
@@ -241,8 +237,3 @@ A: PDF/UA‑1 준수를 사용할 경우, Aspose는 소스 Word 파일에 대체
 - [Aspose.Words for Python을 사용한 고급 PDF 조작: 종합 가이드](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose.Words for Python을 사용한 PDF 북마크 최적화](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [PDF 로딩 최적화 (Python Aspose Words 이미지 건너뛰기)](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

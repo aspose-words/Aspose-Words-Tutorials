@@ -20,10 +20,6 @@ title: Shape ExportでdocxをPDFに保存する – 完全ガイド
 url: /ja/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を pdf に保存 – フルスタックチュートリアル (C#)
 
 Ever needed to **save docx as pdf** and keep those floating diagrams looking exactly the same? You’re not alone. Many developers hit a wall when Word’s shapes disappear or get mangled after conversion. The good news? With a few lines of C# you can tell the library to treat every shape as a block‑level element, and the result is a faithful PDF replica.
@@ -181,8 +177,3 @@ We’ve covered **how to save docx as pdf** while keeping every floating shape i
 - Explore other output formats (e.g., XPS, HTML) using the same `Document` object; the only change is the `Save` method’s format argument.
 
 Got more questions? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Pythonで長方形シェイプを作成 – Aspose.Wordsチュートリ�
 url: /ja/python/images-shapes/create-rectangle-shape-in-python-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで矩形シェイプを作成 – Aspose.Wordsチュートリアル
 
 Pythonでコードを書きながら、Word文書に**矩形シェイプ**を作成したいと思ったことはありませんか？ あなただけではありません。多くの開発者が、色付きの箱にさりげない影を付けて、PDFとしてエクスポートしたいという壁にぶつかります。
@@ -228,8 +224,3 @@ Python で **矩形シェイプを作成**し、カスタム塗りつぶしを�
 以下のチュートリアルは、本ガイドで扱ったテクニックを応用した関連トピックをカバーしています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

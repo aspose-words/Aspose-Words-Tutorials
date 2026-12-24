@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypevervanging inschakelen/uitschakelen
 
 ## Invoering
@@ -122,14 +116,3 @@ Ja, Aspose.Words biedt methoden om lettertypevervanging te registreren en te vol
 ### Kan ik deze methode gebruiken voor andere documentformaten dan DOCX?
 
 Zeker! Aspose.Words ondersteunt verschillende formaten en u kunt deze lettertype-instellingen toepassen op elk ondersteund formaat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

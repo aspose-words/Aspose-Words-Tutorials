@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompresi Gambar dalam Dokumen PDF
 
 ## Perkenalan
@@ -119,7 +113,6 @@ Di sini, output PDF diberi nama `"WorkingWithPdfSaveOptions.PdfImageCompression_
 
 Mengurangi ukuran dokumen PDF dengan mengompresi gambar merupakan langkah penting dalam mengoptimalkan kinerja dan penyimpanan dokumen. Dengan Aspose.Words untuk .NET, Anda memiliki alat yang hebat untuk mengendalikan kompresi gambar secara efektif. Dengan mengikuti langkah-langkah yang diuraikan dalam tutorial ini, Anda dapat memastikan bahwa dokumen PDF Anda berkualitas tinggi dan ringkas. Baik Anda memerlukan kompresi dasar atau lanjutan, Aspose.Words menyediakan fleksibilitas untuk memenuhi kebutuhan Anda.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Apa itu kompresi gambar dalam PDF?
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書のヘッダーに画像を挿入する
 
 Aspose.Words for .NET は、ヘッダーへの画像挿入などのタスクを自動化することで、Word 文書の処理を簡素化します。このチュートリアルでは、Document クラスと DocumentBuilder クラスを使用して、Word 文書のメインヘッダーに、正確な配置、サイズ、折り返しオプションを備えた画像を追加する方法を説明します。プロセスはシンプルで、ドキュメントテンプレートを動的に拡張したい開発者に最適です。詳細な手順とサンプルコードを使用すれば、この機能を .NET アプリケーションに簡単に統合できます。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 
 Aspose.Words for .NET を使い始めるには、次の簡単な手順に従ってください。  
@@ -51,12 +39,3 @@ Aspose.Words for .NET を使い始めるには、次の簡単な手順に従っ�
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

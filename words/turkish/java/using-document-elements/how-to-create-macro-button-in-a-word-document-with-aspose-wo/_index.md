@@ -59,10 +59,6 @@ title: Aspose.Words for Java ile bir Word belgesinde makro düğmesi nasıl olu�
 url: /tr/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java ile bir Word belgesinde macro button oluşturma
 
 Bir Word dosyasında **macro button** oluşturmanız gerekiyorsa, bu rehber size gereken adımları adım adım gösterir. **Insert command button**, **set button text** ve **link macro to button** nasıl yapılacağını öğrenecek ve belge tam anlamıyla etkileşimli hale gelecektir.
@@ -242,8 +238,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Java kullanarak bir Word belgesine command button ekleme](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Java ile bir Word belgesinde buton konumunu ayarlama](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Word'de ActiveX Button ekleme – Buton Başlığını Ayarlama](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

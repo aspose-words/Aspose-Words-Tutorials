@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中插入影像
 
 ## 介紹
@@ -109,14 +103,3 @@ Aspose.Words 主要支援 PDF 的影像內插。如需其他格式，請查看�
 ### 如果我遇到問題，我可以在哪裡獲得協助？
 
 如需協助，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/words/8) 您可以在這裡獲得社區和 Aspose 專家的協助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

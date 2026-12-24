@@ -22,10 +22,6 @@ title: استعادة مستند Word – دليل كامل لتعيين وضع 
 url: /ar/java/document-loading-and-saving/recover-word-document-complete-guide-to-set-recovery-mode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة مستند Word – دليل كامل لتعيين وضع الاسترداد في Java
 
 هل وجدت نفسك يومًا تحدق في ملف **corrupted .docx** وتتساءل إذا كان بإمكانك إنقاذ المحتوى؟ إنه كابوس شائع لأي شخص يعمل مع مستندات Word برمجيًا. الخبر السار؟ يمكنك **recover word document** عن طريق ضبط وضع الاسترداد المناسب. في هذا الدرس سنستعرض خطوة بخطوة كيفية **set recovery mode** باستخدام Aspose.Words for Java، التقاط أي تحذيرات، والحصول على مستند قابل للاستخدام.
@@ -256,8 +252,3 @@ try {
 هل أنت مستعد للخطوة التالية؟ جرّب دمج هذه التقنية مع معالج دفعي يفحص مجلدًا من ملفات DOCX، يسجل جميع التحذيرات في CSV، وينقل الملفات غير القابلة للاسترداد إلى دليل عزل. أو استكشف ميزات Aspose.Words المتقدمة—مثل استخراج النص، التحويل إلى PDF، أو إصلاح المشكلات الشائعة برمجيًا مثل الأنماط المفقودة.
 
 إذا كان لديك أسئلة، اترك تعليقًا أدناه أو راجع وثائق Aspose.Words Java لمزيد من التفاصيل حول `RecoveryMode` و`WarningInfo`. برمجة سعيدة، ولتظل مستنداتك دائمًا قابلة للاسترداد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OleObjects ve ActiveX ile Kelime İşleme
-
 
 Aspose.Words for .NET öğreticileri, OLE ve ActiveX nesneleriyle Word İşleme konusunda, Word belgelerinizdeki OLE ve ActiveX nesnelerini etkili bir şekilde işlemek için çeşitli özellikler ve teknikler konusunda size yol gösterir. Bu öğreticilerde, grafikler, elektronik tablolar ve ActiveX denetimleri gibi OLE ve ActiveX nesnelerini Word belgelerinize nasıl ekleyeceğinizi, teslim alacağınızı, güncelleyeceğinizi ve sileceğinizi öğreneceksiniz. Ayrıca, bu nesnelerin görünümünü ve davranışını nasıl özelleştireceğinizi ve OLE ve ActiveX nesneleriyle ilgili hataları ve istisnaları nasıl ele alacağınızı da öğreneceksiniz.
 
@@ -37,13 +30,3 @@ Bu eğitimler size Aspose.Words for .NET'te OLE ve ActiveX nesneleriyle Word İ�
 | [C# ile Word belgesine ActiveX düğmesi ekleme](./how-to-insert-activex-button-in-a-word-document-c/) | Aspose.Words for .NET kullanarak C# ile bir Word belgesine ActiveX düğmesi eklemeyi adım adım öğrenin. |
 | [Programlı olarak Word belgesi oluştur ve ActiveX düğmesi ekle](./create-word-document-programmatically-and-add-activex-button/) | Aspose.Words for .NET kullanarak programlı şekilde Word belgesi oluşturup ActiveX düğmesi ekleyin. |
 | [Boş belge oluştur, AI özetiyle ActiveX denetimi ekle](./create-blank-document-add-activex-control-with-ai-summary/) | Aspose.Words for .NET kullanarak boş bir Word belgesi oluşturup, AI özetine sahip bir ActiveX denetimi ekleyin. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování polí a dat v dokumentech Wordu
-
 
 Manipulace s poli a daty v dokumentech Wordu může výrazně vylepšit automatizaci dokumentů a reprezentaci dat. V této příručce se podíváme na to, jak pracovat s poli a daty pomocí rozhraní Aspose.Words pro Python API. Od vkládání dynamického obsahu až po extrakci dat se budeme zabývat základními kroky spolu s příklady kódu.
 
@@ -135,14 +128,3 @@ Ano, pole lze do sebe vnořovat a vytvářet tak komplexní dynamický obsah.
 ## Přístup k dalším zdrojům
 
 Pro podrobnější informace a příklady kódu navštivte [Referenční příručka k Aspose.Words pro Python API](https://reference.aspose.com/words/python-net/)Chcete-li si stáhnout nejnovější verzi knihovny, navštivte [Stránka ke stažení Aspose.Words pro Python](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

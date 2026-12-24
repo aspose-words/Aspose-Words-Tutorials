@@ -68,10 +68,6 @@ title: Come firmare file DOCX in C# – Guida completa passo‑passo
 url: /it/java/document-security/how-to-sign-docx-files-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come firmare file DOCX in C# – Guida completa passo‑passo
 
 Ti sei mai chiesto **come firmare docx** file programmaticamente? Forse stai costruendo un servizio di automazione dei contratti o hai bisogno di inserire un sigillo legale nei report senza clic manuali. Non sei solo—molti sviluppatori incontrano questo ostacolo quando per la prima volta devono **firmare digitalmente documenti Word**.
@@ -237,8 +233,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Firma documento Word](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Documento Word - Come rimuovere contenuto](/words/english/net/remove-content/)
 - [Firma documento](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

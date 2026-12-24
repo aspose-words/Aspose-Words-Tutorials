@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج فاصل في مستند Word
 
 ## مقدمة
@@ -136,14 +130,3 @@ Aspose.Words for .NET هي مكتبة فعّالة للعمل مع مستندا�
 
 ### هل يمكنني أتمتة مهام المستندات المعقدة باستخدام Aspose.Words؟
 بالتأكيد! صُمم Aspose.Words للتعامل مع مهام أتمتة المستندات المعقدة، مما يجعله أداة فعّالة للمطورين.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

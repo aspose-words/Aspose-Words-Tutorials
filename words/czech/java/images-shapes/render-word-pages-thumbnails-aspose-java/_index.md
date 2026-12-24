@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vykreslit stránky dokumentu jako miniatury pomocí Aspose.Words pro Javu
 
 ## Zavedení
@@ -215,13 +208,3 @@ A3: Ano, nastavením nápověd pro vykreslování, jako je vyhlazování textu a
 
 **Q4: Jaké jsou některé běžné problémy při vykreslování dokumentů?**
 A4: Mezi běžné problémy patří nesprávné cesty k dokumentům, nedostatečná oprávnění nebo omezení paměti. Ujistěte se, že je vaše prostředí správně nakonfigurováno pro optimální výkon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

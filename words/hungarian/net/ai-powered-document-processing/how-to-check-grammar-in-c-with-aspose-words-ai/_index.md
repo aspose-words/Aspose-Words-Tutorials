@@ -24,10 +24,6 @@ title: Hogyan ellenőrizhetjük a nyelvtant C#-ban az Aspose.Words AI segítség
 url: /hu/net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizzük a nyelvtant C#-ban az Aspose.Words AI segítségével
 
 Gondolkodtál már azon, **hogyan ellenőrizheted a nyelvtant** egy Word-dokumentumban közvetlenül a C# alkalmazásodból? Nem vagy egyedül – sok fejlesztő akad el, amikor automatizálni szeretné a lektorálást anélkül, hogy manuálisan megnyitná a Wordöt. A jó hír? Az Aspose.Words AI-val betölthetsz egy .docx‑et, elküldhetsz egy nyelvtani ellenőrzési kérést egy helyi LLM‑nek, és azonnal visszakapod a javaslatokat.
@@ -273,8 +269,3 @@ A jelenlegi `CheckGrammar` szinkron, de beburkolhatod `Task.Run`‑nal, ha nem b
 - Mélyedj el tovább az Aspose.Words AI‑ban, például stílus‑ellenőrzés, helyesírás‑ellenőrzés vagy egyedi nyelvi modell integráció révén.
 
 Nyugodtan módosítsd a kódot, adj hozzá naplózást, vagy integráld egy
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

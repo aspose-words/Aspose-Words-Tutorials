@@ -22,10 +22,6 @@ title: حفظ ملف docx كـ markdown باستخدام Java – دل
 url: /ar/java/document-conversion-and-export/save-docx-as-markdown-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ markdown – دليل Java كامل
 
 هل احتجت يوماً إلى **حفظ docx كـ markdown** لكن لم تعرف من أين تبدأ؟ ربما لديك تقرير Word يحتاج إلى التحكم في الإصدارات، أو أنك تريد إدخال الوثائق إلى مولّد مواقع ثابتة. في كلتا الحالتين، أنت في المكان الصحيح. في هذا الدليل سنستعرض تحويل ملف `.docx` إلى Markdown باستخدام مكتبة Aspose.Words للـ Java، وسنوضح لك أيضاً كيفية التحكم في معالجة الفقرات الفارغة.
@@ -199,8 +195,3 @@ public class DocxToMarkdown {
 من هنا، جرّب تعديل `MarkdownSaveOptions` لتناسب احتياجات مشروعك، أتمتة التحويلات الجماعية، أو دمج المخرجات مع مولّدات المواقع الثابتة. الاحتمالات لا حصر لها، وأنت الآن تمتلك أساسًا قويًا لأي مهمة **java convert docx to markdown**.
 
 هل لديك أسئلة إضافية حول **load word document java**، أو تريد نصائح حول معالجة الصور في Markdown؟ اترك تعليقًا، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

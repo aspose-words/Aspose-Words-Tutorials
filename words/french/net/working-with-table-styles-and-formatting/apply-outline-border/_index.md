@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer une bordure de contour à un tableau dans Word à l'aide d'Aspose.Words
 
 Aspose.Words pour .NET est une bibliothèque puissante pour le traitement de documents Word. Cet exemple montre comment mettre en forme un tableau en appliquant une bordure, en centrant le tableau et en ajoutant un arrière-plan vert clair aux cellules. Que vous travailliez sur des documents Word complexes ou que vous ayez besoin d'un contrôle précis de la mise en forme, Aspose.Words simplifie le processus. Améliorez vos documents Word par programmation grâce aux fonctionnalités robustes et personnalisables de cette bibliothèque.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 
 ### Prérequis  
@@ -48,12 +35,3 @@ Aspose.Words pour .NET est une bibliothèque puissante pour le traitement de doc
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till textvattenstämpel med specifika alternativ
 
 ## Introduktion
@@ -118,14 +112,3 @@ De `WatermarkLayout` Egenskapen bestämmer orienteringen, men exakta positioneri
 ### Vad händer om jag behöver ett halvtransparent vattenmärke?
 
 Ställ in `IsSemitrasparent` egendom till `true` för att göra ditt vattenmärke halvtransparent.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

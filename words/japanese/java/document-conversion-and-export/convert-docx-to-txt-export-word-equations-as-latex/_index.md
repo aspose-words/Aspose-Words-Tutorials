@@ -56,10 +56,6 @@ title: Aspose を使用して docx を txt に変換し、LaTeX 方程式を扱�
 url: /ja/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用して LaTeX 方程式付きの docx を txt に変換する方法
 
 If you’re looking for **Aspose の使い方** to turn a Word .docx file into plain text while preserving every equation as clean LaTeX, you’ve come to the right place. This tutorial walks you through the exact C# steps, explains why each setting matters, and gives practical tips for real‑world projects such as data‑analysis pipelines or static‑site generators.
@@ -257,10 +253,3 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 - [Aspose Words 完全ガイドで Docx を Markdown に変換](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Java で Markdown を Word に変換しながらドキュメントを Docx として保存](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Aspose Words を使用した Word から Markdown へのエクスポート Java ガイド](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

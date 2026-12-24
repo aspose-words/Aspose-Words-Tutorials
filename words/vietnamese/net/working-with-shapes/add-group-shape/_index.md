@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình nhóm trong tài liệu Word bằng Aspose.Words
 
 Hướng dẫn này trình bày cách tạo và quản lý các hình dạng nhóm trong tài liệu Word bằng Aspose.Words cho .NET. Với thư viện mạnh mẽ này, bạn có thể dễ dàng kết hợp nhiều hình dạng, chẳng hạn như chú thích đường viền nhấn mạnh và nút hành động, thành một hình dạng nhóm duy nhất. Hướng dẫn bao gồm mọi bước, từ khởi tạo tài liệu đến thêm hình dạng, tùy chỉnh kích thước và chèn hình dạng nhóm vào tệp Word của bạn. Cuối cùng, ví dụ lưu tài liệu, giới thiệu cách tích hợp liền mạch các hình dạng động vào tài liệu Word để có kết quả hấp dẫn về mặt trực quan.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/add-group-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 
 1. Tải xuống Aspose.Words cho .NET:  
@@ -41,12 +29,3 @@ Hướng dẫn này trình bày cách tạo và quản lý các hình dạng nh�
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

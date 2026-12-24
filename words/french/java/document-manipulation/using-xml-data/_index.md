@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation de données XML dans Aspose.Words pour Java
-
 
 ## Introduction à l'utilisation des données XML dans Aspose.Words pour Java
 
@@ -84,14 +77,3 @@ Oui, vous pouvez contrôler si les espaces de début et de fin sont supprimés l
 ### Quelle est la syntaxe Moustache et quand dois-je l'utiliser ?
 
 La syntaxe Moustache vous permet de formater les champs de publipostage de manière plus flexible. `doc.getMailMerge().setUseNonMergeFields(true)` pour activer la syntaxe Moustache.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

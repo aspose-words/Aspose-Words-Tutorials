@@ -5,9 +5,7 @@
 "url": "/de/python-net/document-operations/aspose-words-python-html-page-callbacks/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Implementieren von benutzerdefinierten Rückrufen zum Speichern von HTML-Seiten in Python mit Aspose.Words
 
 ## Einführung
@@ -151,7 +149,3 @@ A5: Treten Sie der [Aspose-Forum](https://forum.aspose.com/c/words/10) um Fragen
 - **Unterstützung**: Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/words/10) für Fragen und Community-Support.
 
 Tauchen Sie noch heute in Aspose.Words für Python ein und erschließen Sie sich neue Möglichkeiten der Dokumentenverarbeitung!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

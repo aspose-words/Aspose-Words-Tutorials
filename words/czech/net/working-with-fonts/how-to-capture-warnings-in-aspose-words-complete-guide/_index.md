@@ -21,10 +21,6 @@ title: Jak zachytit varování v Aspose.Words – kompletní průvodce
 url: /cs/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zachytit varování v Aspose.Words – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak zachytit varování**, která se objeví při načítání dokumentu v Aspose.Words? V mnoha reálných projektech uvidíte upozornění na nahrazení fontu, poznámky o zastaralých funkcích nebo dokonce zprávy související se zabezpečením. Ignorovat je jako jezdit s rozbitým čelním sklem – možná dorazíte do cíle, ale nikdy nebudete vědět, kdy se něco rozbije.
@@ -267,8 +263,3 @@ Probrali jsme **jak zachytit varování** v Aspose.Words, ukázali spolehlivý z
 Další kroky? Zkuste nahradit volání `Console.WriteLine` strukturovaným loggerem jako Serilog, nebo poslat varování do Application Insights pro monitorování v reálném čase. Můžete také prozkoumat vzor `DocumentVisitor`, pokud potřebujete po načtení prozkoumat obsah dokumentu.
 
 Máte otázky ohledně jiných typů varování nebo strategií vkládání fontů? Zanechte komentář níže – šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

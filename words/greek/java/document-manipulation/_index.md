@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός εγγράφων
-
-
 
 Θέλετε να κατακτήσετε την τέχνη του χειρισμού εγγράφων σε Java; Μην ψάχνετε άλλο! Σε αυτό το άρθρο, θα σας καθοδηγήσουμε στον κόσμο των εκπαιδευτικών σεμιναρίων Aspose.Words για Java, εξοπλίζοντάς σας με τις γνώσεις και τις δεξιότητες που απαιτούνται για να διαπρέψετε στην επεξεργασία εγγράφων.
 
@@ -148,13 +140,3 @@
 
 ### [Εισαγωγή κουμπιού εντολής σε έγγραφο χρησιμοποιώντας ελέγχους ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 Εισαγάγετε κουμπί εντολής σε ένα έγγραφο με ActiveX. Μάθετε πώς να προσθέσετε διαδραστικό κουμπί, να ορίσετε το κείμενο του κουμπιού και να προσθέσετε έλεγχο ActiveX σε λίγα βήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

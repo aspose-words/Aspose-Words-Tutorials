@@ -34,10 +34,6 @@ title: Hur man skapar ett tomt Word‑dokument med Aspose.Words för Java
 url: /sv/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett tomt Word-dokument med Aspose.Words för Java
 
 Om du behöver **create blank word document** programatiskt, visar den här guiden en komplett, färdig‑att‑köra lösning. Du kommer att se hur du lägger till en **plain text content control**, ger den en meningsfull titel, tillhandahåller platshållartext och slutligen **save docx** till disk — allt med Aspose.Words for Java‑biblioteket.
@@ -212,8 +208,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Hur man skapar en vanlig textfil med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Hur man lägger till vattenstämpel – Dokumentkonvertering och export med Aspose.Words för Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

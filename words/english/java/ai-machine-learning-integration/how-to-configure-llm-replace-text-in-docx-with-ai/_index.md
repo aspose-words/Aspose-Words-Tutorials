@@ -21,10 +21,6 @@ title: Configure LLM with Document AI Java SDK to Replace Text in DOCX
 url: /java/ai-machine-learning-integration/how-to-configure-llm-replace-text-in-docx-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Configure LLM – Replace Text in DOCX with AI
 
 Ever wondered **how to configure LLM** so it can edit a Word file for you? You're not the only one. Many developers hit a wall when they need to programmatically replace a phrase inside a `.docx` without opening Microsoft Word. The good news? With a local LLM and a tiny Document AI wrapper, you can swap out text in a DOCX file in just a few lines of Java.
@@ -222,8 +218,3 @@ Now that you know **how to replace text in DOCX** with AI, you might want to exp
 - **Batch processing**: loop over a directory of DOCX files and apply the same replacement.  
 
 Each of these builds on the same `AiModelConfig` and `DocumentAi` foundation, so you won’t have to start from scratch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

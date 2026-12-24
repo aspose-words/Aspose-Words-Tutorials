@@ -51,10 +51,6 @@ title: 建立一個空白的 Word 文件並加入矩形形狀
 url: /zh-hant/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立空白 Word 文件並加入矩形形狀
 
 如果您需要建立 **空白 Word 文件**，且其中還包含一個不想在版面上顯示的形狀，本指南將會示範如何使用 Aspose.Words for .NET 完成此操作。您將看到一個完整且可執行的範例，該範例會建立新文件、加入矩形形狀、隱藏該形狀，並儲存檔案——不需要額外工具。
@@ -226,9 +222,3 @@ rectangle.GetShapeRenderer().GetShapeXml()
 ## 接下來您可以學習什麼？
 
 以下教學與本指南示範的技術密切相關，並可作為進一步探索 API 功能與替代實作方式的資源。每篇文章皆提供完整可執行的程式碼範例與逐步說明，協助您在自己的專案中掌握更多技巧。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

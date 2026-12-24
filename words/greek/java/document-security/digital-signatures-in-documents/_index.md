@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ψηφιακές υπογραφές σε έγγραφα
 
 ## Εισαγωγή
@@ -157,14 +151,3 @@ DigitalSignatureUtil.sign(getArtifactsDir() + "SignDocuments.SignatureLineProvid
 
 ### Πού μπορώ να μάθω περισσότερα για το Aspose.Words;
 Μπορείτε να εξερευνήσετε το [Τεκμηρίωση Aspose.Words](https://reference.aspose.com/words/java/) για περισσότερες λεπτομέρειες και προηγμένες λειτουργίες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,23 +68,11 @@ og_description: Vyměňte výchozí data grafu za vlastní pole a během okamži
 og_image_alt: Snímek obrazovky ukazující dokument Word s vlastním sloupcovým grafem vytvořeným pomocí Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení vlastního sloupcového grafu do dokumentu Word pomocí Aspose.Words
 Tento tutoriál vás provede vytvořením dokumentu Word, vložením sloupcového grafu, vymazáním jeho výchozích dat a naplněním grafu vlastními hodnotami ze dvourozměrného pole — přiřazením každého řádku k sérii a každého sloupce ke kategorii. Také uvidíte, jak před uložením souboru přidat název grafu. Postupujte podle kroků a vytvořte plně přizpůsobený graf přímo ve vašem souboru Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -124,12 +112,3 @@ A: Upravte vlastnosti `Width` a `Height` objektu `Shape`, který vrací `InsertC
 
 **Q: Existuje rychlý způsob, jak zobrazit datové popisky u každého sloupce grafu?**  
 A: Nastavte `chartObj.Series[i].HasDataLabel = true;` pro každou sérii po jejím přidání, nebo projděte `chartObj.Series` a povolte `HasDataLabel`, aby se hodnoty v grafu zobrazily.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

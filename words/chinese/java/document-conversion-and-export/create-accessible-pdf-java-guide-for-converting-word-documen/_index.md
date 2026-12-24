@@ -23,10 +23,6 @@ title: 创建可访问的 PDF——用于转换 Word 文档的 Java 指南
 url: /zh/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可访问的 PDF – 将 Word 文档转换为 PDF 的 Java 指南
 
 是否曾经需要从 Word 文件**创建可访问的 PDF**，但不确定如何确保 PDF/UA 合规？你并不孤单。许多开发者在处理“将 Word 转换为 PDF”问题时都会遇到困难，尤其是当可访问性是政府合同或包容性设计标准的要求时。
@@ -192,8 +188,3 @@ A: 像 **iText 7** 或 **PDFBox** 这样的库也支持 PDF/UA，只是 API �
 A: 可以。使用 `PdfSaveOptions.setEmbedStandardWindowsFonts(true)` 并通过 `FontSettings` 注册字体。
 
 就这样！现在你拥有了一种可靠、可投入生产的方式，在 Java 中从 Word 文档 **创建可访问的 PDF**。如果遇到问题或有扩展想法，欢迎在下方留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

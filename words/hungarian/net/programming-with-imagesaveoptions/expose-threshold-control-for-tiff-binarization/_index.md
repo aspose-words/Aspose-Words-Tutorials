@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiff binarizáció küszöbértékének szabályozása
 
 ## Bevezetés
@@ -107,15 +101,3 @@ Az Aspose.Words for .NET egy kereskedelmi forgalomban kapható függvénykönyvt
 
 ### Hol találok további dokumentációt?
 Az Aspose.Words for .NET átfogó dokumentációját a következő címen találja: [Aspose weboldal](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

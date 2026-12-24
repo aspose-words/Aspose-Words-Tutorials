@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulera sidhuvuden och sidfot i Word-dokument
 
 Sidhuvuden och sidfötter i Word-dokument spelar en avgörande roll för att ge sammanhang, varumärkesbyggande och ytterligare information till ditt innehåll. Att manipulera dessa element med hjälp av Aspose.Words för Python API kan avsevärt förbättra utseendet och funktionaliteten hos dina dokument. I den här steg-för-steg-guiden kommer vi att utforska hur man arbetar med sidhuvuden och sidfötter med hjälp av Aspose.Words för Python.
-
 
 ## Komma igång med Aspose.Words för Python
 
@@ -137,15 +130,3 @@ Ja, du kan rensa innehållet i sidhuvuden och sidfoten för att effektivt ta bor
 ### Var kan jag lära mig mer om Aspose.Words för Python?
 
 För mer detaljerad dokumentation och exempel, besök [Aspose.Words för Python API-referens](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

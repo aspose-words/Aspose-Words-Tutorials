@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir Seção
 
 ## Introdução
@@ -55,7 +49,6 @@ Com a seção identificada, é hora de removê-la.
 doc.FirstSection.Remove();
 ```
 
-
 ## Conclusão
 
 Manipular documentos do Word programaticamente pode economizar muito tempo e esforço. Com o Aspose.Words para .NET, tarefas como excluir seções se tornam muito fáceis. Lembre-se de explorar a extensa [documentação](https://reference.aspose.com/words/net/) para desbloquear recursos ainda mais poderosos. Boa programação!
@@ -76,14 +69,3 @@ Com certeza! O Aspose.Words suporta uma variedade de formatos, incluindo DOCX, P
 
 ### Onde posso obter ajuda se tiver problemas?
 Você pode obter suporte da comunidade Aspose [aqui](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

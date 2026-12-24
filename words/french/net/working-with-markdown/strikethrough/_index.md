@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barré
 
 ## Introduction
@@ -85,14 +79,3 @@ Vous pouvez obtenir le soutien de la communauté Aspose et des experts sur le [f
 
 ### Puis-je appliquer d’autres options de formatage de texte à l’aide d’Aspose.Words pour .NET ?
 Absolument ! Aspose.Words pour .NET prend en charge un large éventail d'options de mise en forme de texte, notamment le gras, l'italique, le soulignement, etc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

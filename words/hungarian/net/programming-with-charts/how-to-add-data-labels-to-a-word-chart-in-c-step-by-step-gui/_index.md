@@ -62,10 +62,6 @@ title: Hogyan adjunk adatcímkéket egy Word-diagramhoz C#-ban – lépésről l
 url: /hu/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk adatcímkéket egy Word-diagramhoz C#‑ban – lépésről‑lépésre útmutató
 
 Ha **hogyan adjunk adatcímkéket** egy Word-dokumentumban lévő diagramhoz, ez az útmutató megmutatja a pontos kódot, amelyet futtatnia kell. Megtanulja, hogyan szerkessze a diagram tulajdonságait, középre helyezze a diagram adatcímkéket, jelenítse meg a százalékos értékeket a diagramon, és testreszabja a diagram adatcímkéket bármely szituációban.
@@ -246,8 +242,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

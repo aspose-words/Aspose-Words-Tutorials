@@ -55,10 +55,6 @@ title: Αποθήκευση docx ως markdown – Πλήρης οδηγός μ�
 url: /el/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως markdown – Πλήρης Οδηγός με Εξισώσεις LaTeX
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε docx ως markdown** χωρίς να χάσετε τις μαθηματικές σας εξισώσεις; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζονται ένα καθαρό αρχείο Markdown που εξακολουθεί να σέβεται τις εξισώσεις OfficeMath. Σε αυτόν τον οδηγό θα περάσουμε από μια απλή λύση που **μετατρέπει docx σε markdown**, διατηρεί τις εξισώσεις ως LaTeX και λειτουργεί με οποιοδήποτε έργο .NET.
@@ -194,8 +190,3 @@ foreach (var file in files)
 
 - [Μετατροπή docx σε markdown – Εξαγωγή Εξισώσεων Math σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Αποθήκευση Εικόνων Word – Μετατροπή Word σε Markdown με Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

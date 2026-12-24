@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Art alakzat észlelése
-
 
 ## Bevezetés
 
@@ -111,14 +104,3 @@ Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose támogató
 ### 5. Manipulálhatom a SmartArt alakzatokat programozottan?
 
 Igen, az Aspose.Words lehetővé teszi a SmartArt alakzatok programozott kezelését. Ellenőrizze a [dokumentáció](https://reference.aspose.com/words/net/) részletes utasításokért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

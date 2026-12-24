@@ -26,10 +26,6 @@ title: docx opslaan als markdown – Snelle Python‑gids voor het exporteren va
 url: /nl/python/document-conversion/save-docx-as-markdown-quick-python-guide-to-export-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx opslaan als markdown – Word omzetten naar Markdown met LaTeX‑vergelijkingen
 
 Heb je ooit **docx opslaan als markdown** moeten doen, maar liep je vast bij het wiskundegedeelte? Je bent niet de enige – ontwikkelaars worstelen vaak met het behouden van vergelijkingen bij het overzetten van Word naar platte‑tekstformaten. Het goede nieuws? Met Aspose.Words voor Python kun je **word omzetten naar markdown** en krijgt elk Office‑Math‑object één keer gerenderd als LaTeX.
@@ -227,8 +223,3 @@ Vragen over licenties, het verwerken van ingesloten afbeeldingen, of integratie 
 ![save docx as markdown example](image.png){: .img-fluid alt="save docx as markdown workflow illustration"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj licencję z pliku
 
 ## Wstęp
@@ -106,14 +100,3 @@ Możesz uzyskać tymczasową licencję od [Strona internetowa Aspose](https://pu
 
 ### Czy plik licencji jest specyficzny dla danego komputera?  
 Nie, plik licencji nie jest przypisany do konkretnej maszyny. Możesz go używać na dowolnej maszynie, o ile jest to zgodne z warunkami umowy licencyjnej.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

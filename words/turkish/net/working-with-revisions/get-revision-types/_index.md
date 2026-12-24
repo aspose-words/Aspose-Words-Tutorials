@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelime Türlerinin Gözden Geçirilmesini Alın
 
 ## giriiş
@@ -109,14 +103,3 @@ Ayrıntılı dokümantasyon şu adreste mevcuttur: [Aspose web sitesi](https://r
 ### Aspose.Words for .NET'i ticari olmayan bir projede kullanabilir miyim?
 
 Evet, Aspose.Words for .NET hem ticari hem de ticari olmayan projelerde kullanılabilir, ancak lisans koşullarını kontrol ettiğinizden emin olun.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

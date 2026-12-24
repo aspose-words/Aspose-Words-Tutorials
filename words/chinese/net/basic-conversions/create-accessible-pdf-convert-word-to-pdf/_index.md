@@ -24,10 +24,6 @@ title: Create Accessible PDF – Convert Word to PDF
 url: /zh/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可访问的 PDF – 使用 Aspose.Words 将 Word 转换为 PDF
 
 是否曾需要 **创建可访问的 PDF**，但不确定哪些设置能够保证合规性？你并不孤单。许多开发者在发现普通的 PDF 导出往往会遗漏屏幕阅读器依赖的可访问性元数据时，都会卡住。
@@ -231,8 +227,3 @@ class Program
 ## 结论
 
 我们已经 **创建可访问的 PDF**，从加载 `.docx`（即 **convert docx to pdf**）到配置 PDF/UA‑2 合规性，再到 **save document as pdf**，全流程覆盖。相同的模式适用于任何需要 **convert word to pdf** 的 .NET 项目。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

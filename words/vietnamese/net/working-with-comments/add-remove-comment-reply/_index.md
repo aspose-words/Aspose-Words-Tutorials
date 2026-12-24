@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Xóa Bình luận Trả lời
 
 ## Giới thiệu
@@ -102,14 +96,3 @@ Có, bạn có thể điều hướng qua các phần của tài liệu và truy
 ### Aspose.Words cho .NET có hỗ trợ các tính năng liên quan đến bình luận khác không?
 
 Có, Aspose.Words for .NET cung cấp hỗ trợ toàn diện cho nhiều tính năng liên quan đến chú thích, bao gồm thêm chú thích mới, thiết lập thuộc tính chú thích, v.v.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

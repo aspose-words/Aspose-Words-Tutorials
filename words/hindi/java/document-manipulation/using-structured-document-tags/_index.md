@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Words में संरचित दस्तावेज़ टैग (SDT) का उपयोग करना
-
 
 ## जावा के लिए Aspose.Words में संरचित दस्तावेज़ टैग (SDT) का उपयोग करने का परिचय
 
@@ -248,14 +241,3 @@ Aspose.Words for Java में संरचित दस्तावेज़ �
 ### एसडीटी में दोहराए जाने वाले अनुभाग क्या हैं?
 
 एसडीटी में दोहराए जाने वाले अनुभाग आपको गतिशील डेटा के साथ तालिकाएं बनाने की अनुमति देते हैं, जहां मैप किए गए XML डेटा के आधार पर पंक्तियों को दोहराया जा सकता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

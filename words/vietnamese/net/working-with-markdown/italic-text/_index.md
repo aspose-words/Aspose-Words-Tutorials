@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Văn bản in nghiêng
 
 ## Giới thiệu
@@ -97,14 +91,3 @@ Chắc chắn rồi! Sử dụng cùng một `DocumentBuilder` kỹ thuật đ�
 
 ### Tôi phải làm sao nếu muốn in nghiêng văn bản theo cỡ chữ hoặc màu sắc cụ thể?
 Bạn có thể thiết lập các thuộc tính bổ sung như `builder.Font.Size = 14;` hoặc `builder.Font.Color = Color.Red;` để tùy chỉnh thêm giao diện văn bản.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

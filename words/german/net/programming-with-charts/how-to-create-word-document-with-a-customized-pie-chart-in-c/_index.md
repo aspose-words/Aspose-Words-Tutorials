@@ -38,10 +38,6 @@ title: Wie man ein Word‑Dokument mit einem angepassten Kreisdiagramm in C# ers
 url: /de/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Word‑Dokument mit einem angepassten Kreisdiagramm in C# erstellt
 
 Wenn Sie **ein Word‑Dokument** programmgesteuert **erstellen** möchten, zeigt Ihnen dieses Tutorial, wie Sie ein **Kreisdiagramm einfügen** und dessen Datenbeschriftungen mit Aspose.Words für .NET anpassen. Sie lernen außerdem, wie Sie eine **Word‑Datei generieren**, die ein vollständig formatieres Diagramm enthält – von der Projekt‑Einrichtung bis zum Speichern des fertigen Dokuments.
@@ -168,14 +164,8 @@ Viel Spaß beim Coden und teilen Sie gern Ihre Ergebnisse oder stellen Sie Nachf
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

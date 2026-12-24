@@ -23,10 +23,6 @@ title: 製作無障礙 PDF – Java 轉換 Word 文件指南
 url: /zh-hant/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可存取的 PDF – Java 轉換 Word 文件指南
 
 是否曾需要從 Word 檔案 **建立可存取的 PDF**，卻不確定如何保證 PDF/UA 相容性？你並不孤單。許多開發者在處理「將 Word 轉換為 PDF」的問題時感到頭疼，尤其當可存取性是政府合約或包容性設計標準的要求時。
@@ -192,8 +188,3 @@ A: 如 **iText 7** 或 **PDFBox** 等函式庫同樣支援 PDF/UA，但 API �
 A: 可以。使用 `PdfSaveOptions.setEmbedStandardWindowsFonts(true)`，並透過 `FontSettings` 註冊字型。
 
 就這樣！現在你已擁有一套可靠、可投入生產的方式，使用 Java **建立可存取的 PDF** 檔案，從 Word 文件轉換而來。若遇到問題或有擴充想法，歡迎在下方留言。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

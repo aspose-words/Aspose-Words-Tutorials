@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verklein de PDF-grootte door ingesloten lettertypen uit te schakelen
 
 ## Invoering
@@ -94,15 +88,3 @@ Ja, Aspose.Words voor .NET biedt de functionaliteit die nodig is om opties voor 
 
 ### Hoe krijg ik ondersteuning als ik problemen ondervind?
 U kunt de [Ondersteuningsforum](https://forum.aspose.com/c/words/8) voor hulp bij eventuele problemen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

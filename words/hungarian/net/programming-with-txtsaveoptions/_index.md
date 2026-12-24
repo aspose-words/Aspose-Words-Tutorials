@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés Txtsaveoptions segítségével
 
 Az Aspose.Words for .NET oktatóanyagok végigvezetik a felhasználót a könyvtár különböző funkcióin és felhasználási módjain a Word-dokumentumok kezelésének kontextusában. Az egyik oktatóanyag a TXT mentési lehetőségekkel történő szövegszerkesztésre összpontosít, bemutatva, hogyan hozhat létre szövegfájlokat Word-dokumentumokból a tartalom formázásának és szerkezetének megőrzése mellett. Megtanulja, hogyan használhatja a dokumentumok szövegfájlokká konvertálásának testreszabásához rendelkezésre álló különféle lehetőségeket, például az oszlopelválasztó megadását és a szóközök kezelését.
@@ -41,13 +35,3 @@ Ezeknek az oktatóanyagoknak köszönhetően teljes mértékben kiaknázhatod az
 | [Word-ből LaTeX exportálása – Teljes útmutató a LaTeX exportáláshoz](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | Ismerje meg, hogyan exportálhat LaTeX-et Word-dokumentumból az Aspose.Words for .NET segítségével. |
 | [Docx mentése txt formátumba – Teljes útmutató a Word egyenletek LaTeX-be exportálásához](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | Ismerje meg, hogyan exportálhatja a Word egyenleteket LaTeX formátumba, miközben a dokumentumot txt fájlba menti. |
 | [DOCX mentése TXT-ként – Matematikai képletek exportálása LaTeX-be az Aspose.Words segítségével](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | Ismerje meg, hogyan exportálhatja a Word-dokumentumokban lévő matematikai képleteket LaTeX formátumba TXT mentéskor az Aspose.Words használatával. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

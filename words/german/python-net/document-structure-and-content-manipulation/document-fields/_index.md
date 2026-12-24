@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Umgang mit Feldern und Daten in Word-Dokumenten
-
 
 Felder und Datenmanipulation in Word-Dokumenten können die Dokumentenautomatisierung und Datendarstellung erheblich verbessern. In dieser Anleitung erfahren Sie, wie Sie mit Feldern und Daten mithilfe der Aspose.Words für Python-API arbeiten. Vom Einfügen dynamischer Inhalte bis zum Extrahieren von Daten werden wichtige Schritte anhand von Codebeispielen erläutert.
 
@@ -135,14 +128,3 @@ Ja, Felder können ineinander verschachtelt werden, um komplexe dynamische Inhal
 ## Zugriff auf weitere Ressourcen
 
 Ausführlichere Informationen und Codebeispiele finden Sie im [Aspose.Words für Python-API-Referenz](https://reference.aspose.com/words/python-net/). Um die neueste Version der Bibliothek herunterzuladen, besuchen Sie die [Downloadseite für Aspose.Words für Python](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

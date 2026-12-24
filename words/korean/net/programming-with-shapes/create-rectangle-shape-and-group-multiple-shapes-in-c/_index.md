@@ -33,10 +33,6 @@ title: C#에서 사각형 모양을 만들고 여러 모양을 그룹화하기
 url: /ko/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사각형 모양 만들기 및 여러 모양 그룹화
 
 Word 문서에 **사각형 모양 만들기**가 필요하다면, 이 튜토리얼은 완전한 솔루션을 보여줍니다. **여러 모양 추가**, **그룹에 모양 추가**, 그리고 **그룹 모양 삽입**을 Aspose.Words API for .NET을 사용하여 수행하는 방법을 확인할 수 있습니다.
@@ -228,8 +224,3 @@ namespace GroupShapeDemo
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Aspose.Words for .NET을 사용하여 Word 문서에 그룹 모양 만들기](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

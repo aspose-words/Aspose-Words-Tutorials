@@ -32,10 +32,6 @@ title: 啟用復原模式以開啟損毀的 Word 文件
 url: /zh-hant/python/document-options-and-settings/enable-recovery-mode-to-open-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 啟用復原模式以開啟受損的 Word 文件
 
 如果您需要在開啟受損的 Word 文件時 **啟用復原模式**，本教學將示範如何使用 Aspose.Words for Python 來完成。無論檔案是在傳輸過程中受損，或是被不相容的程式編輯，啟用復原模式都能讓函式庫嘗試修復文件，而不是直接拋出例外。
@@ -192,8 +188,3 @@ if __name__ == "__main__":
 
 - [如何復原 docx – 設定復原模式並開啟受損的 Word 檔案](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [使用 Aspose.Words 復原受損的 docx – 設定復原模式與載入選項](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

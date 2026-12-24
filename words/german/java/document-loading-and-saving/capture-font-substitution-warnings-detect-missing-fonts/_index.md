@@ -22,10 +22,6 @@ title: Erfasse Schriftart‑Ersetzungshinweise – Fehlende Schriften erkennen
 url: /de/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Font‑Substitutionswarnungen erfassen – Fehlende Schriften erkennen
 
 Haben Sie jemals **Font‑Substitutionswarnungen** erfassen müssen, wenn Sie eine Word‑Datei öffnen, nur um festzustellen, dass ein wichtiger Schriftschnitt fehlt? Sie sind nicht allein. In vielen Unternehmens‑Workflows kann eine fehlende Schriftart einen perfekt formatierten Bericht in ein wirres Durcheinander verwandeln, und das einzige Anzeichen ist eine stille Warnung, die die meisten Entwickler nie sehen.
@@ -180,8 +176,3 @@ Möchten Sie weitergehen? Probieren Sie:
 * **Einen gesamten Ordner** von Dokumenten auf fehlende Schriften scannen und einen Zusammenfassungsbericht erstellen.
 
 Das war's für jetzt – happy coding, und möge Ihr Dokument stets mit der richtigen Schriftart gerendert werden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

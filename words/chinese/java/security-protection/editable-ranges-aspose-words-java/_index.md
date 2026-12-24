@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Words for Java 在只读文档中创建可编辑范围
 
 在只读文档中创建可编辑范围是一项强大的功能，它允许您保护敏感信息，同时允许特定用户或组进行更改。本教程将指导您使用 Aspose.Words for Java 实现和管理这些可编辑范围，涵盖创建、嵌套、限制编辑权限以及处理异常。
@@ -189,13 +182,3 @@ builder.startEditableRange();
 - 支持： [Aspose 论坛](https://forum.aspose.com/c/words/10)
 
 立即开始在您的文档中实现可编辑范围，以简化特定用户或群组的编辑过程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

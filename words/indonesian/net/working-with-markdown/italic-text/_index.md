@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teks Miring
 
 ## Perkenalan
@@ -97,14 +91,3 @@ Tentu saja! Gunakan yang sama `DocumentBuilder` teknik untuk memformat teks dala
 
 ### Bagaimana jika saya ingin membuat teks miring dalam ukuran atau warna font tertentu?
 Anda dapat mengatur properti tambahan seperti `builder.Font.Size = 14;` atau `builder.Font.Color = Color.Red;` untuk menyesuaikan tampilan teks lebih lanjut.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

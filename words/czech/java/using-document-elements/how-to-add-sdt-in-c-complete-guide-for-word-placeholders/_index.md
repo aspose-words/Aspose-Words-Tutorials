@@ -37,10 +37,6 @@ title: Jak přidat SDT v C# – kompletní průvodce pro zástupné prvky Wordu
 url: /cs/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat SDT v C# – kompletní průvodce pro Word placeholdery
 
 Pokud potřebujete **how to add sdt** v souboru Word, tento tutoriál vám ukáže přesné kroky pomocí Aspose.Words pro .NET. Na konci průvodce budete schopni **create word placeholder** značky, které umožní koncovým uživatelům psát přímo do dokumentu, a pochopíte, jak **insert plain text control** spolehlivě.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Jak vytvořit editovatelné rozsahy v dokumentech jen pro čtení pomocí Aspose.Words pro Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Přidání záložek do Wordu pomocí Aspose.Words pro Java – Vložení, aktualizace, smazání](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

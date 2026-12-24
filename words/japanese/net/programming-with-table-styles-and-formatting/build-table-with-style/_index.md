@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スタイリッシュにテーブルを作る
 
 ## 導入
@@ -154,14 +148,3 @@ Aspose.Words for .NET は、開発者が C# を使用してプログラムで Wo
 
 ### さらに詳しい例やドキュメントはどこで見つかりますか?
 包括的なドキュメントと例については、 [Aspose.Words for .NET ドキュメント ページ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

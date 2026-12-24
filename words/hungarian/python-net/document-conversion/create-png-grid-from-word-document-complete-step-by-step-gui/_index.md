@@ -32,10 +32,6 @@ title: PNG rács létrehozása Word dokumentumból – Teljes lépésről lépé
 url: /hu/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG rács létrehozása Word dokumentumból – Teljes lépésről‑lépésre útmutató
 
 Elgondolkodtál már azon, hogyan **create PNG grid**-t készíthetsz egy többoldalas Word fájlból anélkül, hogy manuálisan képernyőképeket készítenél? Nem vagy egyedül. Sok jelentési vagy archiválási projektben szükség van arra, hogy egy DOCX-et egyetlen képpé alakítsunk, amely több oldalt mutat egymás mellett – gondolj egy gyors előnézetre, amelyet e‑mailben elküldhetsz az ügyfélnek. A jó hír, hogy az Aspose.Words for Python ezt gyerekjátékká teszi.
@@ -246,8 +242,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

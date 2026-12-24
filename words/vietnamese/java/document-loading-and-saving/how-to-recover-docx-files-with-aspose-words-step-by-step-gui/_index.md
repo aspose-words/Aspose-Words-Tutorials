@@ -23,10 +23,6 @@ title: Cách khôi phục tệp DOCX bằng Aspose.Words – Hướng dẫn chi 
 url: /vi/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Khôi Phục Tệp DOCX bằng Aspose.Words – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ mở một tài liệu Word mà chỉ nhận được một thông báo lỗi khó hiểu chưa? Nếu bạn cần **khôi phục một tệp DOCX** mà không tải được, việc học **cách khôi phục DOCX** với Aspose.Words là con đường nhanh nhất. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ thực tế để **khôi phục một tài liệu Word** đồng thời cho bạn toàn quyền kiểm soát chế độ khôi phục.
@@ -244,8 +240,3 @@ Bây giờ bạn đã biết **cách khôi phục DOCX** bằng Aspose.Words, c�
 Bước tiếp theo? Hãy thử đổi định dạng đầu ra sang PDF, HTML, hoặc thậm chí plain text để xem cách khôi phục hoạt động như thế nào qua các chuyển đổi. Bạn cũng có thể khám phá lớp `DocumentBuilder` để tự động sửa các vấn đề phổ biến (ví dụ: thêm tiêu đề thiếu) trước khi lưu.
 
 Hãy thoải mái thử nghiệm, chia sẻ kết quả, hoặc đặt câu hỏi tiếp theo trong phần bình luận. Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn khỏe mạnh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: كيفية استعادة ملفات docx – دليل C# للملفات 
 url: /ar/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملف docx – دليل C# الكامل
 
 هل تساءلت يومًا **كيف تستعيد ملفات docx** التي ترفض الفتح؟ ربما أرسل لك زميل مستند Word يتسبب في تعطل Visual Studio، أو تعثرت مهمة دفعة ليلية بتقرير نصف مكتوب. في تلك اللحظات، قد تشعر أن القدرة على إنقاذ ملف Word تالف برمجيًا كمنقذ.
@@ -179,8 +175,3 @@ Console.WriteLine($"Recovered document saved to {cleanPath}");
 هل أنت مستعد للخطوة التالية؟ جرّب تحويل المستند المستعاد إلى PDF، أو دمج المنطق في API ASP .NET Core يقبل التحميلات ويعيد نسخة نظيفة. النمط يتوسع بسهولة—تذكر النقاط الأساسية: ضبط `LoadOptions`، فحص `PageCount`، وحفظ دائمًا إلى ملف جديد.
 
 هل لديك أسئلة أو ملف معقد لا يزال لا يفتح؟ اترك تعليقًا أدناه، ولنحل المشكلة معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

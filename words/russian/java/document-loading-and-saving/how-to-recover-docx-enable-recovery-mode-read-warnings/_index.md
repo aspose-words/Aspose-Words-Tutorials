@@ -23,10 +23,6 @@ title: Как восстановить docx – включить режим во
 url: /ru/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как восстановить docx – Полное руководство по Java
 
 Восстановление файлов docx — распространённая проблема при автоматизации офисных рабочих процессов. В этом руководстве мы подробно рассмотрим **как включить режим восстановления**, как перехватывать все предупреждения, генерируемые API, и в конечном итоге вернуть повреждённый docx к жизни.
@@ -201,8 +197,3 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 Попробуйте на специально повреждённом `.docx` и посмотрите, как появляются предупреждения. Чем больше вы экспериментируете, тем лучше понимаете границы автоматического восстановления и когда необходимо прибегать к ручным исправлениям.
 
 Счастливого кодинга, и пусть ваши документы остаются целыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

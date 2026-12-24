@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jämföra dokument för att hitta skillnader
 
 ## Introduktion
@@ -39,9 +33,7 @@ import java.util.Date;
 
 Se till att dessa paket är korrekt tillagda till dina projektberoenden.
 
-
 I det här avsnittet kommer vi att dela upp processen i enkla steg.
-
 
 ## Steg 1: Konfigurera dina dokument
 
@@ -59,7 +51,6 @@ builder.writeln("This is the edited document.");
 
 Detta skapar två dokument i minnet med grundläggande innehåll. Du kan också ladda befintliga Word-dokument med hjälp av `new Document("path/to/document.docx")`.
 
-
 ## Steg 2: Kontrollera befintliga revisioner
 
 Revisioner i Word-dokument representerar spårade ändringar. Innan du jämför, se till att inget av dokumenten innehåller befintliga revisioner:
@@ -72,7 +63,6 @@ if (doc1.getRevisions().getCount() == 0 && doc2.getRevisions().getCount() == 0) 
 
 Om det finns ändringar kanske du vill acceptera eller avvisa dem innan du fortsätter.
 
-
 ## Steg 3: Jämför dokumenten
 
 Använd `compare` metod för att hitta skillnader. Denna metod jämför måldokumentet (`doc2`) med källdokumentet (`doc1`):
@@ -84,7 +74,6 @@ doc1.compare(doc2, "AuthorName", new Date());
 Här:
 - AuthorName är namnet på den person som gör ändringarna.
 - Datum är jämförelsens tidsstämpel.
-
 
 ## Steg 4: Processrevisioner
 
@@ -100,7 +89,6 @@ for (Revision r : doc1.getRevisions()) {
 
 Denna loop ger detaljerad information om varje revision, såsom typ av ändring och den berörda texten.
 
-
 ## Steg 5: Godkänn alla revisioner
 
 Om du vill ha källdokumentet (`doc1`) för att matcha måldokumentet (`doc2`), acceptera alla ändringar:
@@ -110,7 +98,6 @@ doc1.getRevisions().acceptAll();
 ```
 
 Denna uppdatering `doc1` för att återspegla alla förändringar som gjorts i `doc2`.
-
 
 ## Steg 6: Spara det uppdaterade dokumentet
 
@@ -129,7 +116,6 @@ if (doc1.getRevisions().getCount() == 0) {
 }
 ```
 
-
 ## Steg 7: Verifiera dokumentlikhet
 
 För att säkerställa att dokumenten är identiska, jämför deras text:
@@ -141,7 +127,6 @@ if (doc1.getText().trim().equals(doc2.getText().trim())) {
 ```
 
 Om texterna matchar, grattis – du har jämfört och synkroniserat dokumenten!
-
 
 ## Slutsats
 
@@ -163,14 +148,3 @@ Ja, Aspose.Words låter dig anpassa hur revisioner visas, till exempel markera �
 
 ### Finns den här funktionen i andra programmeringsspråk?  
 Ja, Aspose.Words stöder flera språk, inklusive .NET och Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

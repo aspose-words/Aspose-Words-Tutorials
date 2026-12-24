@@ -49,10 +49,6 @@ title: Создать доступный PDF из Word – пошаговое р
 url: /ru/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание доступного PDF из Word – пошаговое руководство
 
 Когда‑то вам нужно **создать доступный PDF** из документа Word, но вы не знали, какие настройки включить? Вы не одиноки. Во многих проектах PDF должен проходить проверки PDF/UA (PDF/Universal Accessibility), и отсутствие одного флага может превратить идеально оформленный отчёт в барьер для пользователей скрин‑ридеров.
@@ -250,11 +246,3 @@ doc.Save(outputPath, opt);
 - [Convert Word To Pdf Generate Accessible Pdf](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [Create Pdf Ua In Java Convert Docx To Pdf](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word To Pdf Convert Docx To Pdf In Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

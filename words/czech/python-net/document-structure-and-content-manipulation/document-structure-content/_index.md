@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa struktury a obsahu v dokumentech Wordu
-
 
 dnešní digitální době je vytváření a správa složitých dokumentů nezbytnou součástí různých odvětví. Ať už jde o generování zpráv, tvorbu právních dokumentů nebo přípravu marketingových materiálů, potřeba efektivních nástrojů pro správu dokumentů je naprosto zásadní. Tento článek se zabývá tím, jak můžete spravovat strukturu a obsah dokumentů Wordu pomocí rozhraní Aspose.Words Python API. Poskytneme vám podrobný návod krok za krokem včetně úryvků kódu, které vám pomohou využít sílu této všestranné knihovny.
 
@@ -205,14 +198,3 @@ Dokument Word můžete uložit ve formátu PDF pomocí následujícího kódu:
 ```python
 doc.save("output_document.pdf", SaveFormat.PDF)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

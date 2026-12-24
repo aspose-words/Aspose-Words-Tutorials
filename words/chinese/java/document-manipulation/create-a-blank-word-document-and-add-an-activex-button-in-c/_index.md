@@ -47,10 +47,6 @@ title: 在 C# 中创建空白 Word 文档并添加 ActiveX 按钮
 url: /zh/java/document-manipulation/create-a-blank-word-document-and-add-an-activex-button-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建空白 Word 文档并添加 ActiveX 按钮
 
 如果你需要 **以编程方式创建空白 Word 文档**，本指南将一步步演示。你将看到一个完整、可运行的示例，创建新文档、插入 ActiveX CommandButton，并保存文件——全部使用 Aspose.Words for .NET。
@@ -218,8 +214,3 @@ ActiveX 按钮的外观由宿主应用（Word）和底层 Windows 主题决定�
 
 - [How to add ActiveX button in a Word document with Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

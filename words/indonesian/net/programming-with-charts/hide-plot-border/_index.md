@@ -69,23 +69,11 @@ og_description: Hapus batas area plot sambil menjaga garis sumbu tetap terlihat 
 og_image_alt: Panduan yang menampilkan dokumen Word dengan diagram kolom di mana batas area plot disembunyikan tetapi garis sumbu tetap terlihat menggunakan Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sembunyikan Batas Area Plot pada Diagram Kolom dengan Aspose.Words
 Dalam tutorial ini Anda akan belajar cara membuat dokumen Word, menyisipkan diagram kolom, mengisinya dengan data contoh, dan kemudian menyembunyikan batas area plot diagram sambil mempertahankan garis sumbu tetap terlihat. Kode langkah demi langkah menunjukkan setiap operasi dan diakhiri dengan menyimpan dokumen, sehingga Anda dapat melihat hasilnya secara langsung.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: Ya, properti `Stroke` bersifat independen dari `ChartType`, sehingga mengatur
 
 **Q: Setelah memanggil `columnChart.Series.Clear()`, apakah saya perlu menyegarkan diagram sebelum menyimpan dokumen?**  
 A: Tidak diperlukan penyegaran tambahan; membersihkan seri dan menambahkan yang baru memperbarui diagram secara internal, dan `wordDoc.Save(...)` menulis keadaan saat ini ke file .docx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

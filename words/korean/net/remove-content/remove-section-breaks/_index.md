@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 구역 나누기 제거
 
 ## 소개
@@ -115,14 +109,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 일반적으로 그렇지 않습니다. 하지만 수정 후에는 항상 문서를 검토하여 서식이 그대로 유지되는지 확인하세요.
 
 ### .NET용 Aspose.Words를 사용하여 섹션 나누기 제거를 위한 샘플 소스 코드
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: DOCX mentése PDF-be Java-val – Teljes lépésről lépésre útmutató
 url: /hu/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése pdf‑ként Java‑val – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **docx mentése pdf‑ként**, de nem tudtad, melyik API‑hívást kell használni? Nem vagy egyedül – a legtöbb fejlesztő ugyanebbe a szituációba ütközik, amikor először próbál automatizálni Word‑to‑PDF munkafolyamatokat.  
@@ -206,8 +202,3 @@ Boldog kódolást, és nyugodtan írj kommentet, ha elakadsz!
 ![save docx as pdf output preview](https://example.com/images/save-docx-as-pdf.png "docx mentése pdf‑ként előnézet")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

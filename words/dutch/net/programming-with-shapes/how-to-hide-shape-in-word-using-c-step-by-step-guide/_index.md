@@ -35,10 +35,6 @@ title: Hoe een vorm verbergen in Word met C# – stapsgewijze handleiding
 url: /nl/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe vorm te verbergen in Word met C# – volledige programmeergids
 
 Als je **hoe een vorm te verbergen** in een Microsoft Word‑bestand moet, toont deze gids je de exacte stappen in C#. Je ziet hoe je een Word‑document laadt, de eerste vorm vindt, de eigenschap Hidden instelt en het bijgewerkte bestand opslaat — allemaal met één enkel, uitvoerbaar voorbeeld.
@@ -205,8 +201,3 @@ Veel programmeerplezier!
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Groepvorm maken in Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Cách thiết lập bóng cho hình dạng trong Aspose.Words cho Python
 url: /vi/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt bóng cho một hình dạng trong Aspose.Words cho Python
 
 Nếu bạn cần **cách đặt bóng** cho một đối tượng vẽ, hướng dẫn này sẽ trình bày toàn bộ quy trình. Bạn sẽ thấy cách thêm bóng vào shape, cấu hình độ mờ, độ dịch và màu của bóng, và lưu tài liệu đã cập nhật mà không rời khỏi mã.
@@ -215,8 +211,3 @@ Bạn đã có một giải pháp hoàn chỉnh, có thể chạy được cho *
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Thêm bóng vào shape trong Word – Hướng dẫn Aspose.Words đầy đủ](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

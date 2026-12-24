@@ -22,10 +22,6 @@ title: Word에서 LaTeX 내보내는 방법 – DOCX를 Markdown으로 변환
 url: /ko/python/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 LaTeX 내보내기 – DOCX를 Markdown으로 변환
 
 수식이 가득한 Word 파일에서 **LaTeX를 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 연구 파이프라인에서 소스는 `.docx`이지만, 하위 도구들은 LaTeX, Markdown, 혹은 일반 텍스트 파일을 기대합니다. 좋은 소식은? 몇 줄의 Python 코드만으로 Word 문서를 Markdown 파일, TXT 파일로 변환하고 모든 수학 수식을 깔끔한 LaTeX 형태로 유지할 수 있다는 것입니다.
@@ -192,8 +188,3 @@ doc = aw.Document("protected.docx", load_opts)
 - **Automate documentation:** 이 스크립트를 CI 파이프라인에 연결하면 팀원이 `.docx` 사양을 업데이트할 때마다 LaTeX‑준비된 Markdown이 자동으로 저장소에 반영됩니다.
 
 Aspose.Words, LaTeX 렌더링, 문서 자동화에 대해 더 궁금한 점이 있으면 아래 댓글로 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

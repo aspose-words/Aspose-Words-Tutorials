@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất hình dạng và đồ họa trong tài liệu
 
 ## Giới thiệu
@@ -173,14 +167,3 @@ Có, bạn có thể thêm văn bản vào bên trong một hình dạng. Sử d
 ### Làm thế nào tôi có thể sắp xếp các hình dạng theo thứ tự cụ thể?
 
 Bạn có thể kiểm soát thứ tự của các hình dạng bằng cách sử dụng thuộc tính Z-order. Đặt `ZOrder` tính chất của một hình dạng để xác định vị trí của nó trong chồng hình dạng. Các giá trị thấp hơn được đưa ra phía sau, trong khi các giá trị cao hơn được đưa ra phía trước.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

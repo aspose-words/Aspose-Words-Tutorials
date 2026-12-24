@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hücre Dolgusunu Ayarla
 
 ## giriiş
@@ -109,14 +103,3 @@ Belirli bir sınır yoktur ancak aşırı dolgu tablonuzun ve dokümanınızın 
 
 ### Microsoft Word kullanarak hücre dolgusunu ayarlayabilir miyim?
 Evet, Microsoft Word'de hücre dolgusunu ayarlayabilirsiniz, ancak .NET için Aspose.Words'ü kullanmak otomatik ve programlanabilir belge düzenleme olanağı sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

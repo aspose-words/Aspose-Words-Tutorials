@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktuální stav zaškrtávacího políčka
 
 ## Zavedení
@@ -110,14 +104,3 @@ Rozhodně. Stav zaškrtávacího políčka si můžete přečíst přístupem k 
 
 ### Jak získám dočasnou licenci pro Aspose.Words pro .NET?
 Dočasné povolení můžete získat od [Nákupní stránka Aspose](https://purchase.aspose.com/temporary-license/), což vám umožní vyhodnotit plnou funkčnost knihovny.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

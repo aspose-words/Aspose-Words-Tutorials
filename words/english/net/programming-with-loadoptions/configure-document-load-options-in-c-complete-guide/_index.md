@@ -71,10 +71,6 @@ title: Configure document load options in C# – Complete Guide
 url: /net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure document load options in C# – Complete Guide
 
 Ever needed to **configure document load options** in C# because the default loading behavior just wasn’t cutting it? Maybe you’re seeing unexpected font substitutions or you want to log every warning that pops up during a file import. In this tutorial we’ll walk through a practical, end‑to‑end solution that not only sets up those options but also demonstrates a **warning callback** for font substitution warnings.
@@ -261,17 +257,10 @@ Next steps? Try swapping out the console logging for a more robust telemetry sys
 
 Happy coding, and may your documents always render exactly as you intend!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Optimizing Document Loading with HTML, RTF, and TXT Options](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

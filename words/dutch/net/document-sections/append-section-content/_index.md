@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoud toevoegen en vooraf toevoegen in Word-documenten
 
 Aspose.Words voor .NET is een krachtige bibliotheek voor het maken, bewerken en transformeren van Word-documenten in .NET-applicaties. Dit voorbeeld laat zien hoe u inhoud van de ene sectie aan de andere kunt toevoegen en vooraf kunt toevoegen in een Word-document. Dankzij eenvoudige en intuïtieve API's kunt u secties bewerken, inhoud samenvoegen en geavanceerde documentbewerkingstaken naadloos uitvoeren. Of u nu automatiseringsworkflows of aangepaste documenteditors bouwt, Aspose.Words vereenvoudigt uw ontwikkelingsproces.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 
 Volg deze stappen om Aspose.Words voor .NET te gebruiken:  
@@ -51,16 +39,6 @@ Volg deze stappen om Aspose.Words voor .NET te gebruiken:
      ```  
    - Voor evaluatie of testen kunt u een aanvraag indienen [gratis tijdelijke licentie](https://purchase.aspose.com/temporary-license/).  
 
-
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

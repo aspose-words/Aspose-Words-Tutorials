@@ -80,12 +80,6 @@ url: /java/advanced-text-processing/aspose-words-java-control-characters-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # non breaking space java: Master Control Characters with Aspose.Words for Java
 
 ## Introduction
@@ -317,11 +311,3 @@ A: Visit the Aspose.Words documentation and the official API reference for addit
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

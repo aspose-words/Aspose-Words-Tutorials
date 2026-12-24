@@ -53,23 +53,11 @@ og_description: คู่มือขั้นตอนต่อขั้นต�
 og_image_alt: ภาพหน้าจอแสดงวิธีแทรกฟิลด์ DATE แบบไดนามิกลงในส่วนหัวของเอกสาร Word ด้วย Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกวันที่ไดนามิกในส่วนหัวของเอกสาร Word ด้วย Aspose.Words
 บทเรียนนี้แสดงวิธีใช้คลาส Document และ DocumentBuilder ใน Aspose.Words for .NET เพื่อแทรกฟิลด์ DATE แบบไดนามิกลงในส่วนหัวหลักของเอกสาร Word ฟิลด์ที่เพิ่มจะอัปเดตโดยอัตโนมัติเพื่อแสดงวันที่ปัจจุบันทุกครั้งที่เปิดเอกสาร ทำให้ส่วนหัวของคุณแสดงวันที่ล่าสุดเสมอ ให้ทำตามโค้ดขั้นตอนต่อขั้นตอนเพื่อเพิ่มฟิลด์และบันทึกไฟล์ที่อัปเดต
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -108,12 +96,3 @@ A: เปลี่ยน `HeaderFooterType.HeaderPrimary` เป็น `HeaderFo
 
 **Q: ฟิลด์ DATE จะอัปเดตโดยอัตโนมัติเมื่อเปิดเอกสารในภายหลังหรือไม่?**  
 A: ฟิลด์ถูกแทรกด้วยสวิตช์ `\@` เท่านั้น ซึ่งบอก Word ให้แสดงวันที่ปัจจุบันทุกครั้งที่ฟิลด์ถูกรีเฟรช (เช่น เมื่อเปิดไฟล์หรือเมื่อกด Ctrl+Alt+F9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

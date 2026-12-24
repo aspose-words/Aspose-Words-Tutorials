@@ -56,10 +56,6 @@ title: Como carregar Markdown no Java – Guia completo
 url: /pt/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Carregar Markdown em Java – Guia Completo
 
 Já se perguntou **como carregar markdown** em uma aplicação Java sem perder a cabeça? Você não está sozinho. Seja construindo um gerador de sites estáticos, um portal de documentação ou apenas precisando converter Markdown para PDF em tempo real, dominar esse processo realmente aumenta a produtividade.
@@ -295,8 +291,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

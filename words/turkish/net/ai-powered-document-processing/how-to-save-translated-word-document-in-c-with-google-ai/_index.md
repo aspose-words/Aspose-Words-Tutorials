@@ -36,10 +36,6 @@ title: Google AI ile C#'ta çevrilen Word belgesini nasıl kaydedilir
 url: /tr/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Google AI kullanarak çevrilmiş Word belgesini nasıl kaydedilir
 
 Programatik olarak **çevrilmiş Word belgesi** kaydetmeniz gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Mevcut bir .docx dosyasını yükleyecek, paragraf metnini Google’ın AI çeviri hizmetine gönderecek, orijinal içeriği değiştirecek ve sonunda **çevrilmiş Word belgesini** diske **kaydedeceksiniz**.
@@ -272,17 +268,10 @@ Artık bir `.docx` dosyasını yükleyerek, **Google AI translation C#** ile par
 
 İyi kodlamalar ve çok dilli Word işleme çözümlerinin keyfini çıkarın!
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to save Word document with SDT using Aspose.Words in C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

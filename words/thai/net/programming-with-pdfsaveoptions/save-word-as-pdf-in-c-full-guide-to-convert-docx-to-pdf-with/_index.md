@@ -22,10 +22,6 @@ title: บันทึก Word เป็น PDF ใน C# – คู่มือ
 url: /th/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น PDF ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **บันทึก Word เป็น PDF** จากแอป .NET แต่ไม่แน่ใจว่าจะทำให้รูปภาพลอยอยู่ในตำแหน่งที่ถูกต้องได้อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อต้องแปลง DOCX ที่มีรูปภาพ, กล่องข้อความ หรือแผนภูมิ—องค์ประกอบเหล่านั้นมักหายไปหรือเลื่อนไปยังหน้าใหม่  
@@ -208,8 +204,3 @@ namespace WordToPdfDemo
 ต่อไปคุณอาจสำรวจ **convert word pdf c#** สำหรับรูปแบบผลลัพธ์อื่น (HTML, XPS) หรือเจาะลึกฟีเจอร์ PDF ขั้นสูงเช่นลายเซ็นดิจิทัล ความเป็นไปได้ไม่มีที่สิ้นสุด, และรูปแบบหลักยังคงเหมือนเดิม: โหลด → กำหนดค่า → บันทึก  
 
 มีเทคนิคหรือเคล็ดลับที่อยากแบ่งปัน? แสดงความคิดเห็น, หรือสร้าง Pull Request บน GitHub gist ที่ลิงก์ด้านล่าง. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

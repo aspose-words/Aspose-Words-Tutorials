@@ -52,10 +52,6 @@ title: Create Rectangle Shape in Python – Complete Aspose.Words Guide
 url: /python/images-shapes/create-rectangle-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Rectangle Shape in Python – Complete Aspose.Words Guide
 
 Ever wondered how to **create rectangle shape** in a Word document using Python? Maybe you need a bold call‑out box, a visual cue for a diagram, or just a fancy rectangle for a report. Whatever the case, you’ve landed in the right spot. In this tutorial we’ll walk through the entire process—from inserting the rectangle, to adding a subtle shadow, tweaking the shadow angle, and finally **save document as PDF** so you can share it with anyone.
@@ -256,15 +252,8 @@ Got a twist you tried? Share it in the comments, or fire away with any lingering
 
 ![Rectangle shape with shadow – example of create rectangle shape in Python](/images/rectangle-shadow.png)
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

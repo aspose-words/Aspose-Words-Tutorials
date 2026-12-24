@@ -22,10 +22,6 @@ title: Docx opslaan als txt – Vergelijkingen exporteren naar LaTeX
 url: /nl/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als txt – Vergelijkingen exporteren naar LaTeX
 
 Heb je ooit moeten **docx opslaan als txt** maar was je bang dat de wiskunde erin in onzin zou veranderen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit probleem aan wanneer ze platte tekst uit Word‑bestanden proberen te halen die Office Math‑objecten bevatten. Het goede nieuws? Met een paar regels C# en de juiste opties kun je **vergelijkingen naar LaTeX converteren** terwijl de rest van het document gewone tekst wordt.
@@ -200,8 +196,3 @@ We hebben alles behandeld wat je nodig hebt om **docx op te slaan als txt** terw
 Wat nu? Probeer het gegenereerde `.txt` door te sturen naar een Markdown‑processor die LaTeX begrijpt, of voer de LaTeX‑fragmenten in een wetenschappelijke publicatie‑pipeline. Je kunt ook experimenteren met andere exportformaten (HTML, PDF) met vergelijkbare optie‑objecten—Aspose maakt het moeiteloos.
 
 Als je ergens tegenaan loopt, laat dan een reactie achter. Veel plezier met coderen, en geniet van de eenvoud om Word om te zetten in schone, doorzoekbare platte tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

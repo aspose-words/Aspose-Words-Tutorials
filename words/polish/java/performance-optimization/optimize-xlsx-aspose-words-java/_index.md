@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak optymalizować pliki Excela za pomocą Aspose.Words dla Java: wydajne kompresowanie i dzielenie skoroszytów
 
 ## Wstęp
@@ -185,13 +178,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak kompresować i dzielić dokumen
 - **Forum wsparcia:** [Forum społeczności Aspose](https://forum.aspose.com/c/words/10)
 
 Wykorzystując te zasoby, możesz jeszcze bardziej zwiększyć swoje zrozumienie i wykorzystanie Aspose.Words dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

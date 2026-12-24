@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ázsiai tipográfiai sortörés-csoport Word-dokumentumban
 
 ## Bevezetés
@@ -109,15 +103,3 @@ Bár a Visual Studio ajánlott, bármilyen fejlesztői környezetet használhats
 
 ### Hol találok további forrásokat az Aspose.Words for .NET-hez?
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/words/net/), és bármilyen kérdés esetén a támogatói fórum nagyon hasznos [itt](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

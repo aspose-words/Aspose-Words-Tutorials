@@ -23,10 +23,6 @@ title: حفظ المستند كملف ماركداون باستخدام C# – �
 url: /ar/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف Markdown – دليل برمجة كامل
 
 هل احتجت يوماً إلى **حفظ المستند كملف markdown** لكنك لم تكن متأكدًا من كيفية إبقاء الصور، ملفات CSS، وغيرها من الأصول الخارجية في المكان الصحيح؟ لست وحدك. في العديد من المشاريع، يصدر المطورون محتوى Word أو HTML إلى Markdown ثم يواجهون روابط مكسورة لأن الموارد لم تُحفظ أو لم تُعاد كتابة عناوين URI الخاصة بها.
@@ -243,8 +239,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 برمجة سعيدة، ولتظل ملفات Markdown دائمًا مرتبة! 
 
 ![مخطط يوضح تدفق التحويل من المستند المصدر إلى Markdown مع مجلد الموارد – حفظ المستند كملف Markdown](https://example.com/placeholder-diagram.png "مخطط تدفق حفظ المستند كملف Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: JavaでMarkdownの下線を読み込む – 完全プログラミング�
 url: /ja/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでMarkdownの下線をロードする – 完全プログラミングガイド
 
 Markdownファイルを `Document` オブジェクトに変換する際に **load markdown underline** が必要な場合、本ガイドではその手順を正確に示します。また、**load markdown into document** を行う際に下線スタイルを失わず、元のMarkdownフォーマットが完全に保持される方法も学べます。
@@ -204,8 +200,3 @@ public class LoadMarkdownUnderlineDemo {
 
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

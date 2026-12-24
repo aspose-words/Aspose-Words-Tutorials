@@ -63,10 +63,6 @@ title: Crea un documento Word programmaticamente – Guida completa passo passo
 url: /it/java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento Word programmaticamente – Guida completa passo‑passo
 
 Hai mai avuto bisogno di **creare un documento Word programmaticamente** ma non sapevi da dove cominciare? Non sei solo: la maggior parte degli sviluppatori si imbatte nello stesso ostacolo quando tenta per la prima volta di automatizzare i file Office. La buona notizia? Con poche righe di C# e la libreria giusta puoi generare un .docx, inserire un content control e salvarlo in qualsiasi cartella sul disco.
@@ -256,8 +252,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea nuovo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Crea un documento Word con tabella usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Crea un documento Word con indice in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

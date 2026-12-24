@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrol Konten Jenis Kotak Centang
 
 ## Perkenalan
@@ -108,15 +102,3 @@ Ya, Anda dapat mengunduh uji coba gratis dari [Situs web Aspose](https://release
 
 ### Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?
 Anda dapat mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/words/8) untuk bantuan.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Từ điển ngắt dòng cho ngôn ngữ
 
 ## Giới thiệu
@@ -117,14 +111,3 @@ Aspose.Words hỗ trợ lưu tài liệu ở nhiều định dạng khác nhau, 
 ### Tôi có cần giấy phép để sử dụng Aspose.Words không?
 
 Có, Aspose.Words yêu cầu giấy phép để có đầy đủ chức năng. Bạn có thể mua giấy phép [đây](https://purchase.aspose.com/buy) hoặc xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

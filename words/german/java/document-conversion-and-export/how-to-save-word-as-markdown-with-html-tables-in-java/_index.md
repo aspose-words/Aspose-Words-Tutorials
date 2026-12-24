@@ -38,10 +38,6 @@ title: Wie man Word als Markdown mit HTML-Tabellen in Java speichert
 url: /de/java/document-conversion-and-export/how-to-save-word-as-markdown-with-html-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word als Markdown speichern mit HTML‑Tabellen in Java
 
 Wenn Sie **Word als Markdown speichern** müssen, während Sie komplexe Tabellen erhalten, zeigt Ihnen dieses Tutorial genau, wie das geht. Mit Aspose.Words für Java können Sie **docx zu markdown konvertieren** und **word tables html exportieren**, sodass die Tabellen im erzeugten Markdown‑File korrekt dargestellt werden.
@@ -193,8 +189,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man LaTeX aus Word exportiert: DOCX zu Markdown konvertieren & als PDF speichern](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Word zu HTML konvertieren und Dokumente in HTML‑Seiten aufteilen mit Aspose.Words für Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
 - [HTML laden und als DOCX speichern mit Aspose.Words für Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /id/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghapus footer dari dokumen Word menggunakan Aspose.Words untuk Java
 
 ## Pengenalan Aspose.Words untuk Java
@@ -141,11 +135,3 @@ Kami telah membahas semua yang Anda perlukan untuk **menghapus footer dari Word*
 **Last Updated:** 2026-01-06  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

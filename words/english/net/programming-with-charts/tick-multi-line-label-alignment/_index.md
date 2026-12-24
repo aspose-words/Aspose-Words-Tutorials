@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-charts/tick-multi-line-label-alignment/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tick Multi Line Label Alignment In A Chart
 
 ## Introduction
@@ -41,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Step 1: Set Up Your Document Directory
 
 First things first, we need to specify the path to your document directory. This is where your Word document will be saved.
-
 
 Let's define the path to your document directory. Replace `"YOUR DOCUMENT DIRECTORY"` with the actual path where you want to save your document.
 
@@ -134,14 +126,3 @@ You can get support from the [Aspose community forum](https://forum.aspose.com/c
 ### What are the system requirements for Aspose.Words for .NET?
 
 Aspose.Words for .NET requires a .NET environment. Specific system requirements can be found in the [documentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

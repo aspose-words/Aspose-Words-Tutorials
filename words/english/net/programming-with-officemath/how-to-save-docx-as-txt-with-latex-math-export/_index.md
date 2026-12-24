@@ -22,10 +22,6 @@ title: How to Save DOCX as TXT with LaTeX Math Export
 url: /net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save DOCX as TXT with LaTeX Math Export
 
 Ever wondered **how to save docx** files as plain‑text while keeping the math equations readable? You're not the only one—many developers hit this wall when they need a lightweight `.txt` version of a Word document for version control or search indexing.  
@@ -189,8 +185,3 @@ Next steps?
 - Explore other Aspose.Words export formats (HTML, PDF) to see how they handle images and styling.  
 
 Feel free to tweak the code, share your own tips in the comments, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

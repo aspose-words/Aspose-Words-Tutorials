@@ -22,10 +22,6 @@ title: Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem c
 url: /pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dokumentu Word w Javie – Dodawanie prostokątnego kształtu z efektem cienia
 
 Kiedykolwiek potrzebowałeś **create word document java** i chciałeś, aby wyglądał nieco bardziej dopracowanie? Może tworzysz generator raportów i zwykła strona po prostu nie wystarczy. Dobra wiadomość? Dzięki Aspose.Words for Java możesz wstawić prostokątny kształt do dokumentu, nadać mu kolor i dodać subtelny cień – wszystko w kilku linijkach kodu.
@@ -203,8 +199,3 @@ Masz teraz kompletny przepis od początku do końca na **create word document ja
 Co dalej? Spróbuj warstwować kilka kształtów, poeksperymentuj ze `ShadowStyle.ETCHED` dla innego efektu wizualnego lub połącz to z generowaniem tabel, aby tworzyć w pełni rozbudowane raporty. Możliwości ogranicza tylko Twoja wyobraźnia (i ewentualnie poziom licencji Aspose).
 
 Jeśli napotkasz problemy lub masz pomysły na dalsze ulepszenia, zostaw komentarz poniżej. Szczęśliwego kodowania i ciesz się tworzeniem dokumentów Word, które nie są już nijakie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

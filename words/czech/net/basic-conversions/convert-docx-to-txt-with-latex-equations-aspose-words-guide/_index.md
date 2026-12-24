@@ -22,10 +22,6 @@ title: Převod docx na txt s LaTeX rovnicemi – průvodce Aspose.Words
 url: /cs/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na txt – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **convert docx to txt**, ale obávali jste se, že se matematika uvnitř ztratí? Nejste v tom sami. Mnoho vývojářů narazí na problém, když jejich soubory Word obsahují objekty Office Math a chtějí jen čistou textovou verzi, která stále zachová rovnice.  
@@ -217,8 +213,3 @@ Jste připraveni na další výzvu? Zkuste předat vygenerovaný `.txt` do stati
 Pokud narazíte na problém nebo máte nápady na další vylepšení, zanechte komentář níže. Šťastné programování! 
 
 ![převod docx na txt příklad](https://example.com/images/convert-docx-to-txt.png "převod docx na txt příklad")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ย้ายไปยังส่วนในเอกสาร Word
 
 ## การแนะนำ
@@ -103,15 +97,3 @@ Aspose.Words สำหรับ .NET ช่วยให้การจัดก�
 
 ### ฉันสามารถใช้ Aspose.Words สำหรับ .NET ในโครงการเชิงพาณิชย์ได้หรือไม่
 ใช่ แต่คุณต้องซื้อใบอนุญาตจาก [ลิงค์ซื้อ](https://purchase-aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

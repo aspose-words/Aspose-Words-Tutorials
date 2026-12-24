@@ -20,10 +20,6 @@ title: 使用矩形形状创建 PDF 文档 – 完整 C# 指南
 url: /zh/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用矩形形状创建 PDF 文档 – 完整 C# 指南
 
 是否曾需要**创建 PDF 文档**并包含自定义样式的形状，但不知从何入手？你并不孤单。无论是构建报告生成器还是营销传单，能够以编程方式绘制矩形、设置填充颜色、调整尺寸，甚至调节透明度，都能让你的 PDF 看起来更专业。
@@ -215,8 +211,3 @@ A: 只需对每个形状重复步骤 2‑4，必要时将它们插入不同的�
 如果你觉得本指南有帮助，请在 GitHub 上给它加星，分享给同事，或留下评论分享你的实现方式。祝编码愉快！
 
 ![使用矩形形状创建 PDF 文档示例](/images/rectangle-shadow.png "显示创建的 PDF，包含黄色矩形和灰色外部阴影的截图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

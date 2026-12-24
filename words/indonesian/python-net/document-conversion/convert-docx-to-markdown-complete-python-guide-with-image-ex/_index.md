@@ -45,10 +45,6 @@ title: Konversi docx ke markdown – Panduan Python Lengkap dengan Ekstraksi Gam
 url: /id/python/document-conversion/convert-docx-to-markdown-complete-python-guide-with-image-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi docx ke markdown – Panduan Python Lengkap dengan Ekstraksi Gambar
 
 Pernah bertanya-tanya bagaimana cara **convert docx to markdown** tanpa kehilangan gambar yang tertanam dalam file Word Anda? Anda bukan satu-satunya. Banyak pengembang mengalami kendala ketika konversi menghilangkan gambar, meninggalkan markdown dengan tautan rusak atau, lebih buruk lagi, tanpa gambar sama sekali.  
@@ -235,8 +231,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 
 - [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Mengonversi File Docx ke Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

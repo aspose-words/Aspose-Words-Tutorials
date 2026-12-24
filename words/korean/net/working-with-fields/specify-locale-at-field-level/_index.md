@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 필드 수준에서 로캘 지정
 
 ## 소개
@@ -108,14 +102,3 @@ Aspose.Words의 로캘 ID는 특정 문화나 지역을 나타내는 숫자 식�
 ### Aspose.Words 라이브러리를 최신 버전으로 업데이트하려면 어떻게 해야 하나요?
 
 Aspose.Words for .NET의 최신 버전을 다음에서 다운로드할 수 있습니다. [다운로드 페이지](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

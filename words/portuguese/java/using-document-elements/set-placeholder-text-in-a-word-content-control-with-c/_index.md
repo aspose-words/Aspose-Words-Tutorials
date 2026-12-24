@@ -40,10 +40,6 @@ title: Definir texto de espaço reservado em um controle de conteúdo do Word co
 url: /pt/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir texto de espaço reservado em um controle de conteúdo do Word com C#
 
 Se você precisar **definir texto de espaço reservado** em um documento Word programaticamente, este guia mostra exatamente como fazer isso. Usando Aspose.Words for .NET, você pode criar uma tag personalizada, inserir um controle de texto simples e adicionar espaço reservado à tag para que o documento esteja pronto para a entrada do usuário.
@@ -234,8 +230,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar documento Word programaticamente – adicionar controle de conteúdo e espaço reservado](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Definir Texto de Espaço Reservado no Aspose.Words – Guia Completo em C#](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Criar novo documento Word e inserir controle de conteúdo em C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

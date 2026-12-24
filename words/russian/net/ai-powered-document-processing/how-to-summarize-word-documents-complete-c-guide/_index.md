@@ -22,10 +22,6 @@ title: Как суммировать документы Word – Полное �
 url: /ru/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как суммировать документы Word – Полное руководство на C#  
 
 Когда‑нибудь задавались вопросом, **как суммировать word** файлы без копирования и вставки абзацев в приложение заметок? Вы не одиноки. Во многих проектах — юридические обзоры, исследовательские дайджесты или быстрые отчёты о статусе — получение краткого обзора большого `.docx` является ежедневной проблемой.  
@@ -198,8 +194,3 @@ class Program
 --- 
 
 *Готовы узнать больше? Ознакомьтесь с нашими руководствами «**generate PDF with Aspose.Words**» и «**integrate Azure OpenAI with C#**» для более глубокого погружения в автоматизацию документов.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

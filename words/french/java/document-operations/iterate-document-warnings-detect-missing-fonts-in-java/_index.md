@@ -26,10 +26,6 @@ title: 'Parcourir les avertissements de document : détecter les polices manqua
 url: /fr/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Itérer les avertissements de document – Détecter les polices manquantes en Java
 
 Vous avez déjà eu besoin d'**itérer les avertissements de document** en ouvrant un fichier Word et vous vous êtes demandé quelles polices manquaient ? Vous n'êtes pas seul. Les polices manquantes peuvent altérer l’apparence d’un rapport, et sans moyen de les repérer vous pourriez livrer un document qui ne ressemble en rien à l’original.  
@@ -152,8 +148,3 @@ Vous venez d’apprendre comment **itérer les avertissements de document** avec
 Ensuite, vous voudrez peut‑être explorer comment **load word document** avec des sources de polices personnalisées (par ex., en ajoutant un dossier de polices d’entreprise) ou comment incorporer directement les polices manquantes dans le fichier afin de préserver la mise en page sur toutes les machines. Ces deux sujets s’appuient naturellement sur ce que nous venons de couvrir.
 
 Bon codage, et que vos PDF conservent toujours exactement l’apparence que vous avez prévue !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

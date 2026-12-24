@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Yer İşaretlerini Kullanma
-
 
 ## Aspose.Words for Java'da Yer İşaretlerini Kullanmaya Giriş
 
@@ -122,14 +115,3 @@ Yer imleri genellikle içerik tablosu oluşturmak, belirli içerikleri çıkarma
 ### Aspose.Words for Java hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Ayrıntılı dokümantasyon ve indirmeler için şu adresi ziyaret edin: [Java Belgeleri için Aspose.Words](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

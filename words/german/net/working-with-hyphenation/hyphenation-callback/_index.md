@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Silbentrennungs-Rückruf
-
 
 ## Einführung
 
@@ -155,14 +148,3 @@ Sie können Silbentrennungswörterbücher aus verschiedenen Online-Ressourcen he
 
 ### Was passiert, wenn ein Silbentrennungswörterbuch fehlt?
 Wenn ein Wörterbuch fehlt, `RequestDictionary` -Methode löst eine Ausnahme aus, die Sie verarbeiten können, um den Benutzer zu informieren oder einen Fallback bereitzustellen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

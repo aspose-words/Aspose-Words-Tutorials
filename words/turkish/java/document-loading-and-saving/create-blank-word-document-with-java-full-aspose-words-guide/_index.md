@@ -54,10 +54,6 @@ title: Java ile Boş Word Belgesi Oluşturma – Tam Aspose.Words Rehberi
 url: /tr/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Boş Word Belgesi Oluşturma – Tam Aspose.Words Rehberi
 
 Hiç **boş bir Word belgesini** programlı olarak nasıl oluşturacağınızı ve şekillerin görünürlüğünü nasıl kontrol edeceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Rapor şablonu için temiz bir tuval ihtiyacınız olsun ya da bir posta birleştirme motoru oluşturuyor olun, boş bir belgeyle başlamak, herhangi bir Word otomasyon projesinin ilk adımıdır.
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

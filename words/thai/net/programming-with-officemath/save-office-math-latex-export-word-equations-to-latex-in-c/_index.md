@@ -22,10 +22,6 @@ title: บันทึก Office Math LaTeX – ส่งออกสมกา�
 url: /th/net/programming-with-officemath/save-office-math-latex-export-word-equations-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Office Math LaTeX – ส่งออกสมการ Word ไปเป็น LaTeX ด้วย Aspose.Words
 
 เคยต้องการ **save office math latex** จากไฟล์ `.docx` แต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว และข่าวดีคือวิธีแก้ง่ายมาก ในคู่มือนี้เราจะอธิบายขั้นตอนที่แน่นอนเพื่อส่งออกสมการ Word เป็น latex (และแม้กระทั่ง MathML) โดยใช้ Aspose.Words สำหรับ .NET พร้อมกับแสดงวิธี **save word plain text** ควบคู่กับสมการ
@@ -214,8 +210,3 @@ class Program
 
 - **Performance concerns for huge documents?**  
   The library streams the output, so memory usage stays modest. However
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

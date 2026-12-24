@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้เส้นขอบโครงร่าง
 
 ## การแนะนำ
@@ -138,14 +132,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.ApplyOutlineBorder.docx"
 
 ### ฉันจะจัดตำแหน่งตารางให้กึ่งกลางในแนวนอนได้อย่างไร?  
 การ `table.Alignment = TableAlignment.Center;` บรรทัดในโค้ดจะจัดตารางให้อยู่กึ่งกลางแนวนอนบนหน้า
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

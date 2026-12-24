@@ -9,12 +9,6 @@ url: /ar/java/document-loading-and-saving/saving-documents-as-pcl-format/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستندات بصيغة PCL في Aspose.Words للـ Java
 
 ## مقدمة حول حفظ المستندات بصيغة PCL في Aspose.Words للـ Java
@@ -129,11 +123,3 @@ Aspose.Words للـ Java يركز أساسًا على مستندات Word. لت�
 **آخر تحديث:** 2025-12-22  
 **تم الاختبار مع:** Aspose.Words للـ Java 24.12 (أحدث نسخة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

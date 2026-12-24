@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentfunctionaliteit uitbreiden met webextensies
-
 
 ## Invoering
 
@@ -122,14 +115,3 @@ Aspose.Words ondersteunt verschillende formaten voor het opslaan van documenten,
 ### Is er een manier om de prestaties van webextensies te optimaliseren?
 
 Om de prestaties van webextensies te optimaliseren, externe verzoeken te minimaliseren, asynchroon laden te gebruiken en grondige tests uit te voeren op verschillende browsers en apparaten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

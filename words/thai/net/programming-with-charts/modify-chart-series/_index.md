@@ -53,23 +53,11 @@ og_description: คู่มือขั้นตอนต่อขั้นต�
 og_image_alt: คู่มือแสดงเอกสาร Word ที่มีแผนภูมิคอลัมน์ก่อนและหลังการอัปเดตข้อมูลซีรีส์ด้วย Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตข้อมูลซีรีส์ของแผนภูมิในเอกสาร Word ด้วย Aspose.Words
 บทแนะนำนี้แสดงวิธีสร้างเอกสาร Word ที่มีแผนภูมิคอลัมน์, จากนั้นเปิดไฟล์ใหม่อีกครั้ง, ดึงซีรีส์ของแผนภูมิที่มีอยู่, แก้ไขจุดข้อมูลของมัน, และบันทึกเอกสารเพื่อให้แผนภูมิแสดงค่าที่ใหม่. ทำตามโค้ดขั้นตอนต่อขั้นตอนเพื่อดูว่าการปรับข้อมูลแผนภูมิด้วยโปรแกรมเป็นเรื่องง่ายแค่ไหนด้วย Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -112,12 +100,3 @@ A: การพยายามเข้าถึงซีรีส์ที่�
 
 **Q: ฉันต้องบันทึก `document` ดั้งเดิมใหม่หลังจากแก้ไขแผนภูมิหรือไม่, หรือการบันทึก `openedDoc` เพียงพอแล้ว?**  
 A: การบันทึก `openedDoc` เพียงพอแล้ว เพราะมันเป็นอินสแตนซ์ของเอกสารที่มีแผนภูมิที่แก้ไขแล้ว; `document` ดั้งเดิมใช้เพียงเพื่อสร้างไฟล์เริ่มต้นเท่านั้น.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

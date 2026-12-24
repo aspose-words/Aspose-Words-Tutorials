@@ -35,10 +35,6 @@ title: Tạo tài liệu Word bằng lập trình và chèn một nút
 url: /vi/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word bằng chương trình và chèn nút
 
 Nếu bạn cần **tạo tài liệu Word bằng chương trình**, Aspose.Words cung cấp một API linh hoạt cho phép bạn thêm các điều khiển tương tác như CommandButton. Hướng dẫn này cũng giải thích **cách sử dụng DocumentBuilder**, cách **lưu nút tài liệu Word**, và cách **đặt chú thích cho nút lệnh** để nút hiển thị chính xác như bạn mong muốn trong tệp .docx.
@@ -227,8 +223,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Tạo Tài liệu Word Mới](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Tạo Tài liệu Word với Aspose.Words cho .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Chèn Hình ảnh Inline trong Tài liệu Word bằng Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

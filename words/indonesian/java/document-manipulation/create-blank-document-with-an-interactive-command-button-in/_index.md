@@ -52,10 +52,6 @@ title: Buat dokumen kosong dengan tombol perintah interaktif di Word menggunakan
 url: /id/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen kosong dengan tombol perintah interaktif di Word menggunakan Java
 
 Jika Anda perlu **membuat dokumen kosong** yang berisi tombol yang dapat diklik, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose.Words for Java. Anda akan belajar membuat formulir interaktif, menambahkan tombol ActiveX, dan akhirnya menyimpan file Word—semua dalam beberapa langkah singkat.
@@ -227,8 +223,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Buat Proyek VBA di Dokumen Word](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Buat Dokumen Word Baru](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

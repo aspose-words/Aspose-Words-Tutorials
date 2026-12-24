@@ -23,10 +23,6 @@ title: Skapa tillgänglig PDF från Word med Python – Steg‑för‑steg‑gui
 url: /sv/python/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tillgänglig PDF från Word med Python – steg‑för‑steg guide
 
 Har du någonsin behövt **create accessible pdf** från en Word‑fil men varit osäker på vilket bibliotek som håller ditt dokument redo för efterlevnad? Du är inte ensam. I den här handledningen går vi igenom hur du konverterar en `.docx` till ett **PDF/UA‑1**‑dokument med Aspose.Words för Python, så att du kan **convert word to pdf**, **save docx as pdf**, och **export docx to pdf** utan att bryta tillgängligheten.
@@ -188,8 +184,3 @@ Du bör se en grön bock som bekräftar att filen har skrivits.
 ## Slutsats
 
 Vi har just **skapat tillgängliga PDF**‑filer från Word‑dokument med Python, och täckt allt från installation till verifiering. Skriptet visar ett rent sätt att **convert word to pdf**, **save docx as pdf**, och **export docx to pdf** samtidigt som PDF‑standarden uppfylls.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

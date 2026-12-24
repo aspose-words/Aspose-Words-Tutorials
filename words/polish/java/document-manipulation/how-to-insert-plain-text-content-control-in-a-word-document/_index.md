@@ -63,10 +63,6 @@ title: Jak wstawić kontrolkę zawartości zwykłego tekstu w dokumencie Word pr
 url: /pl/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw kontrolkę zawartości tekstu zwykłego w dokumencie Word przy użyciu C#
 
 Jeśli potrzebujesz **wstawić kontrolkę zawartości tekstu zwykłego** do pliku Word, ten samouczek pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Words dla .NET. Niezależnie od tego, czy tworzysz usługę generowania dokumentów, czy automatyzujesz tworzenie formularzy, poniższe kroki pozwolą Ci dodać wielokrotnego użytku, edytowalny obszar, który użytkownicy końcowi mogą wypełniać.
@@ -254,8 +250,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć kontrolkę zawartości w C# przy użyciu Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Utwórz nowy dokument Word i wstaw kontrolkę zawartości w C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

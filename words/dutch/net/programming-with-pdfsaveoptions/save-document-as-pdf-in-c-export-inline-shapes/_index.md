@@ -43,10 +43,6 @@ title: Document opslaan als PDF in C# – Inline‑vormen exporteren
 url: /nl/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als PDF in C# – Inline Shapes exporteren
 
 Heb je je ooit afgevraagd hoe je **document opslaan als PDF** direct vanuit C# kunt doen zonder de lay-out van zwevende afbeeldingen te verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer een Word‑bestand afbeeldingen of tekstvakken bevat die boven de tekst zweven—die elementen verdwijnen vaak of verschuiven wanneer je simpelweg `doc.Save("output.pdf")` aanroept.
@@ -248,8 +244,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [docx opslaan als pdf met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

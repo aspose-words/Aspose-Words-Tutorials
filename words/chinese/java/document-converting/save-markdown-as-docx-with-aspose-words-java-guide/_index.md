@@ -53,10 +53,6 @@ title: 使用 Aspose.Words 将 Markdown 保存为 DOCX – Java 指南
 url: /zh/java/document-converting/save-markdown-as-docx-with-aspose-words-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words – Java 将 Markdown 保存为 DOCX 指南
 
 是否曾想过如何 **将 markdown 保存为 docx** 而不失去任何原始样式？你并不是唯一有此困惑的人。许多开发者在尝试将 Markdown 内容转移到 Word 文档时会遇到障碍——尤其是下划线或其他细微格式会消失。
@@ -233,8 +229,3 @@ public class MarkdownToDocxConverter {
 
 - [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [如何使用 Aspose.Words for Java 加载 HTML 并保存为 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

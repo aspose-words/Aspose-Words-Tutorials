@@ -35,10 +35,6 @@ title: C# के साथ रडार चार्ट कैसे बना�
 url: /hi/net/programming-with-charts/how-to-create-radar-chart-and-add-chart-to-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ रडार चार्ट कैसे बनाएं और Word में चार्ट जोड़ें
 
 यदि आपको Word फ़ाइल के अंदर **रडार चार्ट बनाना** है, तो यह गाइड आपको पूरी प्रक्रिया के माध्यम से ले जाएगा। आप सीखेंगे कैसे **खाली Word दस्तावेज़ उत्पन्न करें**, रडार चार्ट डालें, **Word में चार्ट का आकार सेट करें**, और अक्ष ग्रेजुएशन सक्षम करें—सभी कुछ C# कोड की पंक्तियों के साथ।
@@ -204,8 +200,3 @@ namespace RadarChartDemo
 - [Word दस्तावेज़ में स्कैटर चार्ट डालें](/words/english/net/programming-with-charts/insert-scatter-chart/)
 - [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट डालें](/words/english/net/working-with-charts/insert-column-chart/)
 - [Word दस्तावेज़ में चार्ट एक्सिस छुपाएँ](/words/english/net/programming-with-charts/hide-chart-axis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

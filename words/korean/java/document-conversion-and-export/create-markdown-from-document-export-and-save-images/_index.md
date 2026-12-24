@@ -72,10 +72,6 @@ title: docx를 markdown으로 변환하고 이미지를 하위 폴더에 저장�
 url: /ko/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 마크다운으로 변환하고 이미지가 하위 폴더에 저장되도록 하는 방법
 
 docx를 마크다운으로 변환하면서 모든 삽입된 그림을 깔끔하게 정리하고 싶다면, 바로 여기가 정답입니다. 많은 개발자들이 보고서, 매뉴얼, 블로그 초안을 프로그래밍으로 생성하고 결과 디렉터리에 이미지 파일이 뒤섞인 혼란스러운 상황에 직면합니다. 이 튜토리얼에서는 Aspose.Words for .NET을 사용한 깔끔한 콜백 기반 접근 방식을 보여줍니다. 문서를 마크다운으로 내보내고 각 이미지를 전용 *md‑resources* 폴더에 저장하며, 최종 마크다운 파일을 게시 준비 상태로 저장합니다.
@@ -304,8 +300,3 @@ A: Aspose.Words는 .NET Framework 4.7+, .NET Core 3.1+, .NET 5, .NET�
 - [문서 내보내기에서 마크다운 생성 및 이미지 저장](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [Aspose.Words와 함께 마크다운 변환 마스터하기: 표 및 이미지 가이드](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [Inline Shape 내보내기로 Docx를 PDF로 변환하기 단계별 가이드](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

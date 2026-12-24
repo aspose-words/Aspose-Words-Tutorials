@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Docx sang Mhtml và gửi Email
 
 ## Giới thiệu
@@ -107,15 +101,3 @@ Có, cả hai thư viện đều yêu cầu giấy phép. Bạn có thể nhận
 
 ### Tôi có thể tìm thêm tài liệu ở đâu?
 Bạn có thể tìm thấy tài liệu chi tiết về Aspose.Words [đây](https://reference.aspose.com/words/net/) và cho Aspose.Email [đây](https://reference.aspose.com/email/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

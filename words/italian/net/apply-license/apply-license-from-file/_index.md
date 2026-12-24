@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica licenza da file
 
 ## Introduzione
@@ -106,14 +100,3 @@ Puoi posizionare il file di licenza nella stessa directory dell'eseguibile o in 
 
 ### Il file di licenza è specifico della macchina?  
 No, il file di licenza non è vincolato a un computer specifico. Puoi utilizzarlo su qualsiasi computer, purché rispetti i termini del contratto di licenza.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

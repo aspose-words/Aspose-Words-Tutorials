@@ -50,10 +50,6 @@ title: C#で列チャートと書式設定されたラベルを含むWord文書�
 url: /ja/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で列グラフと書式設定されたラベルを持つ Word 文書を作成する方法
 
 **C# で Word 文書を作成**し、グラフを含めたい場合は、このガイドで手順をすべて解説します。列グラフの挿入方法、データラベルの位置設定、ラベルの値表示を Aspose.Words for .NET を使って行う方法を学べます。
@@ -204,8 +200,3 @@ label.Font.Color = System.Drawing.Color.DarkBlue;
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

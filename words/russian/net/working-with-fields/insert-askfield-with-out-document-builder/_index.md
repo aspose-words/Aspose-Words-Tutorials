@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить ASKField без конструктора документов
 
 ## Введение
@@ -129,14 +123,3 @@ The `PromptOnceOnMailMerge` Свойство определяет, будет л
 
 ### Могу ли я настроить текст подсказки и ответ по умолчанию?
 Конечно! Вы можете задать собственный текст подсказки и ответы по умолчанию, чтобы настроить поле ASK под свои конкретные потребности.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

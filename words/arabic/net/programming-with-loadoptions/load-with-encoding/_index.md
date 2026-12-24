@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل مع الترميز في مستند Word
 
 ## مقدمة
@@ -96,15 +90,3 @@ UTF-7 (تنسيق تحويل Unicode 7 بت) هو ترميز تم تصميمه �
 
 ### أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 يمكنك زيارة [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8) للحصول على المساعدة من المجتمع وفريق دعم Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

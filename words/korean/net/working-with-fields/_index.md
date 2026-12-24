@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 필드를 사용한 단어 처리
 
 이 자료는 Aspose.Words for .NET 라이브러리를 사용하여 Word 문서의 필드 작업 방법을 학습하는 데 유용한 종합적인 자료입니다. 이 자료는 필드 코드, 업데이트, 결과 표시, IF 조건, 편지 병합 등 필드를 효과적으로 조작하고 관리하는 방법을 단계별 설명, 상세한 소스 코드, 그리고 실제 예제를 통해 제공합니다. Aspose.Words for .NET을 사용하여 Word 문서의 생성 및 조작을 자동화하려는 개발자에게 필수적인 자료입니다.
@@ -46,13 +40,3 @@
 | [문서의 필드 변환](./convert-fields-in-document/) | 이 가이드를 통해 Aspose.Words for .NET을 사용하여 Word 문서의 필드를 변환하는 방법을 알아보세요. 튜토리얼을 따라 문서의 필드를 효율적으로 관리하고 변환해 보세요. |
 | [본문의 필드 변환](./convert-fields-in-body/) | Aspose.Words for .NET을 사용하여 페이지 필드를 Word 문서 본문의 텍스트로 변환하는 방법을 알아보세요. |
 | [로케일 변경](./change-locale/) 이 가이드를 통해 Aspose.Words for .NET을 사용하여 Word 문서의 로캘을 변경하는 방법을 알아보세요. 해외 고객 및 프로젝트 관리에 적합합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

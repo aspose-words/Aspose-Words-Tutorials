@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda konturkant till en tabell i Word med Aspose.Words
 
 Aspose.Words för .NET är ett kraftfullt bibliotek för Word-dokumentbehandling. Det här exemplet visar hur man formaterar en tabell genom att använda en konturkant, centrera tabellen och lägga till en ljusgrön bakgrund i tabellcellerna. Oavsett om du arbetar med komplexa Word-dokument eller behöver exakt kontroll över formateringen, förenklar Aspose.Words processen. Förbättra dina Word-dokument programmatiskt med robusta och anpassningsbara funktioner som tillhandahålls av det här biblioteket.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 
 ### Förkunskapskrav  
@@ -48,12 +35,3 @@ Aspose.Words för .NET är ett kraftfullt bibliotek för Word-dokumentbehandling
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger les paramètres de secours de Noto
 
 ## Introduction
@@ -111,14 +105,3 @@ Vous pouvez installer Aspose.Words pour .NET via le gestionnaire de packages NuG
 
 ### Existe-t-il un essai gratuit pour Aspose.Words pour .NET ?
 Oui, vous pouvez télécharger un essai gratuit [ici](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

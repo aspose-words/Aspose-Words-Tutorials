@@ -51,10 +51,6 @@ url: /vi/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa bình luận Word và quản lý chú thích trong Java
 
 Trong các ứng dụng hiện đại tập trung vào tài liệu, **delete word comments** là một yêu cầu thường gặp đối với các nhà phát triển Java. Cho dù bạn đang xây dựng công cụ đánh giá cộng tác, một engine phản hồi tự động, hoặc chỉ cần dọn dẹp một tệp Word một cách lập trình, việc thành thạo xử lý bình luận và chú thích giúp tiết kiệm thời gian và giảm lỗi. Hướng dẫn này sẽ đưa bạn qua các kỹ thuật thiết yếu—thêm chú thích, chèn bình luận, xóa chú thích, xóa bình luận Word, và đánh dấu bình luận là đã hoàn thành—sử dụng thư viện mạnh mẽ Aspose.Words for Java.
@@ -204,10 +200,3 @@ A: Xử lý bình luận theo lô, tránh tải toàn bộ tài liệu liên t�
 - [Cách thêm bình luận Java với Aspose.Words](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [Cách tải tài liệu Word với Aspose.Words Java: Hướng dẫn toàn diện](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Lưu Word dưới dạng PDF với Aspose Words: Hướng dẫn từng bước Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

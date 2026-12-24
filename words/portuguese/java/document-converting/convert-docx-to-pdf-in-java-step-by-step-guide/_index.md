@@ -21,10 +21,6 @@ title: Converter DOCX para PDF em Java – Guia passo a passo
 url: /pt/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter DOCX para PDF em Java – Tutorial Completo
 
 Já precisou **converter DOCX para PDF** dentro de uma aplicação Java e se perguntou por que os exemplos sempre deixam de fora a parte complicada das formas flutuantes? Você não está sozinho. Em muitos projetos reais, simplesmente chamar `doc.save("out.pdf")` remove imagens, caixas de texto ou gráficos do fluxo, fazendo o PDF parecer quebrado.  
@@ -156,8 +152,3 @@ Acabamos de demonstrar uma **solução completa e de ponta a ponta para converte
 A partir daqui, você pode explorar mais **geração programática de PDF** — adicionar marcas d'água, criptografar o PDF ou mesclar vários documentos em um só. O mesmo padrão funciona para qualquer pipeline de conversão de documentos baseado em Java.
 
 Tem mais perguntas sobre **salvar word como pdf** ou precisa de ajuda para ajustar a conversão para um caso de uso específico? Deixe um comentário abaixo ou consulte a documentação da API Aspose.Words Java para aprofundamentos. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

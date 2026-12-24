@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Versleuteld laden in Word-document
 
 ## Invoering
@@ -78,15 +72,3 @@ Ja, Aspose.Words biedt verschillende opties voor het versleutelen van documenten
 
 ### Is er een limiet aan de grootte van het document dat versleuteld kan worden?
 Nee, Aspose.Words kan documenten van elke grootte verwerken, afhankelijk van de beperkingen van het geheugen van uw systeem.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

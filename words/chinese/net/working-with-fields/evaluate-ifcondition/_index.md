@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 评估 IF 条件
 
 ## 介绍
@@ -108,14 +102,3 @@ IF 字段是一种 Word 字段，可用于在文档中插入条件逻辑。它�
 
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多信息？
 欲了解更多信息，请访问 [Aspose.Words 文档](https://reference.aspose.com/words/net/)，或探索 Aspose 提供的其他资源和支持选项。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

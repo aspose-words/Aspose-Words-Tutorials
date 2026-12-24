@@ -57,10 +57,6 @@ title: Создание диаграммы‑радар в документе Wo
 url: /ru/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # создать радарную диаграмму в документе Word – полное руководство C# guide
 
 Если вам нужно **создать радарную диаграмму** в файле Word, этот учебник покажет вам точные шаги. Вы увидите, как **вставить диаграмму в документ Word** с помощью Aspose.Words, настроить деления осей и добавить серии данных, чтобы диаграмма была готова к представлению.
@@ -220,8 +216,3 @@ document.Save("RadialChartGraduations.docx");
 - [Вставить диаграмму области в документ Word | Aspose.Words для .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Вставить столбчатую диаграмму в Word с помощью Aspose.Words для .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Создать точечную диаграмму Word с использованием Aspose.Words для .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hoe je een schaduw op een vorm instelt in C# – Voeg eenvoudig een vorms
 url: /nl/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe je een schaduw aan een vorm toevoegt in C# – Voeg eenvoudig vormschaduw toe
 
 Heb je je ooit afgevraagd **hoe je een schaduw** aan een vorm kunt toevoegen zonder eindeloos door API‑documentatie te speuren? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een subtiele slagschaduw nodig hebben om een diagram te laten opvallen, maar ze vinden geen helder voorbeeld dat zowel het “wat” als het “waarom” laat zien.  
@@ -262,8 +258,3 @@ We hebben net behandeld **hoe je een schaduw aan een vorm toevoegt** met C#. Doo
 Klaar voor de volgende uitdaging? Probeer deze techniek te combineren met **vormrotatie**, of genereer een volledig rapport waarin elk diagram zijn eigen merk‑schaduw krijgt. De mogelijkheden zijn eindeloos, en de code die je nu kent is een perfect springplank.
 
 Als je deze gids nuttig vond, geef dan een ster aan de repository, laat een reactie achter, of deel je eigen schaduw‑tweaktips hieronder. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

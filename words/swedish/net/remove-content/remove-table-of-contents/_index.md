@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort innehållsförteckning i Word-dokument
 
 ## Introduktion
@@ -110,14 +104,3 @@ Absolut! Du kan ta bort vilket fält som helst genom att ange dess typ i filterv
 ### Var kan jag hitta mer information om Aspose.Words?
 
 För mer detaljerad dokumentation, besök [Aspose.Words för .NET API-dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

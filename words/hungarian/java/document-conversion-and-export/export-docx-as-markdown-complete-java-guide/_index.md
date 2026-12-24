@@ -62,10 +62,6 @@ title: DOCX exportálása Markdown formátumba – Teljes Java útmutató
 url: /hu/java/document-conversion-and-export/export-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX exportálása markdown formátumba – Teljes Java útmutató
 
 Gondolkodtál már azon, hogyan **exportálhatod a DOCX-et markdown formátumba** anélkül, hogy elveszítenéd a beágyazott képeket? Nem vagy egyedül. Akár statikus weboldalkészítőt építesz, akár csak egy olvasható egyszerű szöveges változatra van szükséged egy jelentésből, a Word dokumentum markdown‑ra konvertálása rengeteg kézi másolást takaríthat meg.
@@ -233,8 +229,3 @@ Boldog kódolást, és legyen a markdownod mindig tiszta és képgazdag!
 ## Mit érdemes legközelebb megtanulni?
 
 - [Hogyan ágyazz be képeket a markdownba DOCX konvertálásakor](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalizujte velikost PDF pomocí funkce Přeskočit vložená písma Arial a Times Roman
 
 ## Zavedení
@@ -93,14 +87,3 @@ Aspose.Words pro .NET nabízí bezplatnou zkušební verzi, kterou si můžete s
 
 ### Kde najdu další tutoriály o Aspose.Words pro .NET?
 Najdete zde komplexní dokumentaci a návody [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

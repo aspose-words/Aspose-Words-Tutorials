@@ -38,10 +38,6 @@ title: Comment créer un document Word avec un graphique circulaire personnalis�
 url: /fr/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document Word avec un graphique circulaire personnalisé en C#
 
 Si vous devez **créer un document Word** de façon programmatique, ce tutoriel vous montre comment **insérer un graphique circulaire** et personnaliser ses étiquettes de données à l’aide d’Aspose.Words pour .NET. Vous apprendrez également à **générer un fichier Word** contenant un graphique entièrement stylisé, depuis la configuration du projet jusqu’à l’enregistrement du document final.
@@ -168,14 +164,8 @@ Bon codage, et n’hésitez pas à partager vos résultats ou à poser des quest
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

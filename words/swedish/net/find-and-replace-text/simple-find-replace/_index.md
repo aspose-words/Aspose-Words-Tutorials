@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkel textsökning och ersättning i Word
 
 ## Introduktion
@@ -123,14 +117,3 @@ Du kan loopa igenom flera dokument och tillämpa sök- och ersättningsfunktione
 
 ### Har Aspose.Words stöd för andra textmanipuleringsfunktioner?
 Ja, Aspose.Words är ett kraftfullt bibliotek som stöder olika textmanipulations- och dokumentbehandlingsfunktioner.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In Kopf- und Fußzeilen im Word-Dokument verschieben
 
 ## Einführung
@@ -125,15 +119,3 @@ Sie können Tabellen, Bilder und verschiedene Formatierungsoptionen von Aspose.W
 
 ### Wo finde ich weitere Beispiele und Tutorials?
 Schauen Sie sich die [Dokumentation](https://reference.aspose.com/words/net/) und die [Support-Forum](https://forum.aspose.com/c/words/8) für weitere Beispiele und Community-Support.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

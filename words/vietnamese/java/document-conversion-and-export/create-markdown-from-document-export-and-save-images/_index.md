@@ -72,10 +72,6 @@ title: Cách chuyển đổi docx sang markdown với hình ảnh trong sub‑fo
 url: /vi/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi docx sang markdown với hình ảnh trong một thư mục con
 
 Nếu bạn cần **convert docx to markdown** trong khi giữ mọi hình ảnh nhúng được sắp xếp gọn gàng, bạn đã đến đúng nơi. Nhiều nhà phát triển tạo báo cáo, hướng dẫn, hoặc bản nháp blog một cách tự động và kết thúc với một hỗn hợp hỗn loạn các tệp hình ảnh rải rác trong thư mục đầu ra. Hướng dẫn này cho bạn một cách tiếp cận sạch sẽ, dựa trên callback sử dụng Aspose.Words cho .NET, xuất tài liệu sang markdown, lưu mỗi hình ảnh vào thư mục *md‑resources* riêng biệt, và lưu tệp markdown cuối cùng sẵn sàng để xuất bản.
@@ -309,8 +305,3 @@ Có thêm câu hỏi hoặc phát hiện trường hợp đặc biệt mà chún
 - [Tạo Markdown từ xuất tài liệu và lưu hình ảnh](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [Thành thạo chuyển đổi Markdown với Aspose.Words: Hướng dẫn Bảng & Hình ảnh](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [Chuyển đổi Docx sang PDF với xuất hình dạng nội tuyến Bước từng bước Gu](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

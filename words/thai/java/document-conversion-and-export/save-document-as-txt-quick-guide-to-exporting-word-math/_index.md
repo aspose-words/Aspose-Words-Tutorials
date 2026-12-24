@@ -22,10 +22,6 @@ title: บันทึกเอกสารเป็น TXT – คู่มื�
 url: /th/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น TXT – คู่มือด่วนสำหรับการส่งออก Math ของ Word
 
 เคยต้องการ **save document as txt** แต่ไม่แน่ใจว่าจะรักษาสมการคณิตศาสตร์ให้คงเดิมได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเมื่อพยายามแปลงไฟล์ Word ที่มีความซับซ้อนให้เป็นข้อความธรรมดา โดยเฉพาะเมื่อไฟล์เหล่านั้นมี Office Math  
@@ -223,8 +219,3 @@ A: ตรวจสอบคอนโซลสำหรับข้อยกเ�
 * **How to save txt** ด้วยการกำหนดรูปแบบการจบบรรทัดแบบกำหนดเองสำหรับ Windows vs. Unix  
 
 หากมีข้อสงสัยหรืออยากแชร์เคล็ดลับการจัดการสมการที่ซับซ้อน อย่าลังเลที่จะคอมเมนต์ไว้ Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Как использовать Aspose для автоматизации 
 url: /ru/python/word-automation/how-to-use-aspose-to-automate-grammar-correction-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose для автоматизации исправления грамматики в Python
 
 Когда‑нибудь задумывались **как использовать aspose** для очистки документа без ручного открытия Word? Вы не одиноки — разработчики постоянно спрашивают: «Можно ли запустить проверку грамматики программно и позволить ИИ исправить ошибки?» Хорошая новость в том, что Aspose.Words для Python в паре с моделью OpenAI может сделать именно это.  
@@ -232,8 +228,3 @@ Corrected document saved to YOUR_DIRECTORY/GrammarFixed.docx
 
 - [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

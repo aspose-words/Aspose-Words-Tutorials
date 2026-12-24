@@ -51,10 +51,6 @@ title: 'Dokumentum mentése képként: DOCX konvertálása PNG-re Pythonban'
 url: /hu/python/document-conversion/save-document-as-image-convert-docx-to-png-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése képként: DOCX konvertálása PNG-re Pythonban
 
 Ha **save document as image** funkcióra van szükséged, és egyetlen előnézetet szeretnél készíteni egy többoldalas Word fájlhoz, ez az útmutató megmutatja, hogyan teheted meg az Aspose.Words for Python segítségével. Emellett megtanulod, hogyan **convert DOCX to PNG** egy egyszerű műveletben.
@@ -209,8 +205,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [RTF képek kezelése optimalizálása Pythonban az Aspose.Words API-val: mentés WMF-ként és kompatibilitás biztosítása](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
 - [DOCX konvertálása fix-formátumú XAML-re Pythonban az Aspose.Words segítségével: átfogó útmutató](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti file di testo in documento Word
 
 ## Introduzione
@@ -74,14 +68,3 @@ Sì, puoi elaborare in batch più file di testo utilizzando le API di Aspose.Wor
 
 ### Dove posso trovare ulteriori risorse e supporto per Aspose.Words?
 Visita il [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/) E [forum di supporto](https://forum.aspose.com/c/words/8) per ulteriori informazioni e assistenza.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

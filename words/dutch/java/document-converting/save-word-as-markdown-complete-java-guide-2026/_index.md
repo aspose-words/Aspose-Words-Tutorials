@@ -22,10 +22,6 @@ title: Word opslaan als Markdown – Complete Java‑gids (2026)
 url: /nl/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als Markdown – Complete Java-gids
 
 Heb je ooit **Word opslaan als markdown** moeten doen, maar wist je niet welke bibliotheek je kon vertrouwen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze documentatie moeten verplaatsen van .docx naar een lichtgewicht formaat voor statische sites of wiki's.  
@@ -231,8 +227,3 @@ Probeer het, pas de lege‑alinea‑modus aan volgens je stijlgids, en voeg verv
 ![Screenshot of output.md after saving word as markdown](/images/save-word-as-markdown-example.png "save word as markdown example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

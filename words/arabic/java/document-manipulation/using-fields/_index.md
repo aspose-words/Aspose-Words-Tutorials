@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام الحقول في Aspose.Words لـ Java
 
- 
 ## مقدمة حول استخدام الحقول في Aspose.Words للغة Java
 
 في هذا الدليل التفصيلي، سنستكشف كيفية استخدام الحقول في Aspose.Words لجافا. الحقول هي عناصر نائبة فعّالة تُمكّنك من إدراج البيانات ديناميكيًا في مستنداتك. سنغطي سيناريوهات مختلفة، بما في ذلك دمج الحقول الأساسي، والحقول الشرطية، والعمل مع الصور، وتنسيق الصفوف بالتناوب. سنقدم مقتطفات من أكواد جافا وشروحات لكل سيناريو.
@@ -128,14 +121,3 @@ doc.save("FormattedDocument.doc");
 ### هل Aspose.Words for Java متوافق مع بيئات التطوير المتكاملة Java IDE المختلفة؟
 
 نعم، Aspose.Words for Java متوافق مع مختلف بيئات تطوير Java المتكاملة (IDEs) مثل Eclipse وIntelliJ IDEA وNetBeans. يمكنك دمجه في بيئات التطوير المتكاملة المفضلة لديك لتبسيط مهام معالجة مستنداتك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eenvoudig tekst zoeken en vervangen in Word
 
 ## Invoering
@@ -123,14 +117,3 @@ U kunt door meerdere documenten heen loopen en de zoek- en vervangfunctie progra
 
 ### Ondersteunt Aspose.Words andere tekstmanipulatiefuncties?
 Ja, Aspose.Words is een krachtige bibliotheek die verschillende functies voor tekstmanipulatie en documentverwerking ondersteunt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

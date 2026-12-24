@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคำนำหน้าชื่อคลาส CSS
 
 ## การแนะนำ
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 สุดท้ายเรามาบันทึกเอกสารเป็นไฟล์ HTML ด้วยตัวเลือกที่เราได้กำหนดค่าไว้
 
-
 ระบุเส้นทางไฟล์ HTML ผลลัพธ์และบันทึกเอกสาร
 
 ```csharp
@@ -135,14 +128,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.AddCssClassNamePrefix.html", save
 
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากประสบปัญหา?
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่ม Aspose](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

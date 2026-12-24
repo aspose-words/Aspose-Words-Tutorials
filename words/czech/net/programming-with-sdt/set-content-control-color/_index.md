@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení barvy ovládacího prvku obsahu
 
 ## Zavedení
@@ -102,14 +96,3 @@ Aspose.Words přímo nepodporuje zpracování událostí pro SDT. Interakce SDT 
 ### Je možné z dokumentu odstranit SDT?
 
 Ano, SDT můžete odstranit voláním `Remove()` metoda na nadřazeném uzlu SDT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

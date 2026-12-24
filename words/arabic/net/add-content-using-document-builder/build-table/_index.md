@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word مع جدول باستخدام Aspose.Words
   
 يوضح هذا المثال كيفية إنشاء مستند Word يحتوي على جدول باستخدام مكتبة Aspose.Words لـ .NET. يقوم الكود بتهيئة مستند جديد، وإنشاء جدول من صفين، وتنسيق الخلايا بأنماط واتجاهات مختلفة. ستتعلم كيفية التعامل مع محتوى الخلايا، والمحاذاة، وبناء مستند منظم برمجيًا.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/build-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت:  
 1. تثبيت Aspose.Words لـ .NET:
    - استخدام مدير حزمة NuGet:
@@ -38,13 +26,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

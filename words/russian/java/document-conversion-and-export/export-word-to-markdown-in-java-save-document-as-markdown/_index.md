@@ -44,10 +44,6 @@ title: Экспорт Word в Markdown на Java – Сохранить док�
 url: /ru/java/document-conversion-and-export/export-word-to-markdown-in-java-save-document-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт Word в Markdown на Java – Сохранить документ как Markdown
 
 Когда‑нибудь вам нужно было **экспортировать Word в markdown**, но вы не знали, как аккуратно разместить изображения? Вы не одиноки. Во многих проектах — генераторах статических сайтов, конвейерах документации или быстрых прототипах — получение чистого файла *.md* из *.docx* экономит реальное время.  
@@ -265,17 +261,10 @@ public class WordToMarkdown {
 
 Отсюда вы можете продолжить — добавить front‑matter для генераторов статических сайтов, настроить рендеринг таблиц или интегрировать конвертацию в CI‑конвейер, который автоматически генерирует документацию из *.docx*‑источников. Возможности безграничны.
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этой статье. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Export Markdown with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [embed images markdown – Complete Guide to Converting Word Docs](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

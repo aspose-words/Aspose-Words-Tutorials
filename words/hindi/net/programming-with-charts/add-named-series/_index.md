@@ -69,23 +69,11 @@ og_description: Aspose.Words के साथ Word में चार्ट स
 og_image_alt: स्क्रीनशॉट जिसमें Aspose.Words for .NET का उपयोग करके बनाई गई लेबल वाली डेटा सीरीज़ सहित एक हिस्टोग्राम चार्ट वाला Word दस्तावेज़ दिखाया गया है।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word में एक हिस्टोग्राम चार्ट में नेम्ड डेटा सीरीज़ जोड़ें।
 यह ट्यूटोरियल दर्शाता है कि Aspose.Words for .NET के साथ Word दस्तावेज़ कैसे बनाया जाए, एक हिस्टोग्राम चार्ट डाला जाए, और ChartSeriesCollection.Add ओवरलोड का उपयोग करके नाम और मान स्वीकार करने वाली लेबल वाली डेटा सीरीज़ कैसे जोड़ी जाए। सीरीज़ को नाम देकर आप चार्ट में प्रत्येक डेटा सेट को स्पष्ट रूप से पहचान सकते हैं, जिससे विज़ुअल आउटपुट को पढ़ना और समझना आसान हो जाता है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: ओवरलोड `double[]` की अपेक्षा करता ह�
 
 **Q: क्या मैं जो सीरीज़ नाम प्रदान करता हूँ, वह स्वचालित रूप से चार्ट में दिखाई देगा?**  
 A: पहले आर्ग्यूमेंट के रूप में पास किया गया स्ट्रिंग (उदाहरण के लिए "Demo Series") सीरीज़ शीर्षक के रूप में उपयोग होता है और डिफ़ॉल्ट रूप से चार्ट लेजेंड में प्रदर्शित होता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

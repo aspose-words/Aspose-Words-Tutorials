@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # コンテンツビルダーで文書を正確に分割する
-
 
 Aspose.Words for Pythonは、Word文書を操作するための堅牢なAPIを提供し、様々なタスクを効率的に実行できます。重要な機能の一つは、Content Builderを使用した文書の分割です。Content Builderは、文書の正確性と整理に役立ちます。このチュートリアルでは、Aspose.Words for PythonのContent Builderモジュールを使用して文書を分割する方法を説明します。
 
@@ -110,15 +103,3 @@ Aspose.Words for Python は、新しいページ、連続、さらにはペー�
 
 ### ドキュメントやダウンロードにはどこからアクセスできますか?
 訪問 [Aspose.Words for Python ドキュメント](https://reference.aspose.com/words/python-net/) ライブラリをダウンロードするには [Aspose.Words Python リリース](https://releases。aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

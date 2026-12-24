@@ -52,10 +52,6 @@ title: Ringkas dokumen Word dengan API OpenAI menggunakan C#
 url: /id/net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ringkas dokumen Word dengan OpenAI API menggunakan C#
 
 Jika Anda perlu **meringkas konten dokumen Word** secara programatis, panduan ini menunjukkan cara melakukannya. Dengan memuat file Word di C# dan memanggil layanan OpenAI, Anda dapat menghasilkan ringkasan singkat dalam hitungan detik. Solusi ini bekerja dengan OpenAI API resmi dan GroupDocs Viewer SDK yang populer, sehingga Anda mendapatkan hasil yang dapat diandalkan tanpa harus membangun model bahasa khusus.
@@ -264,8 +260,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
 - [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

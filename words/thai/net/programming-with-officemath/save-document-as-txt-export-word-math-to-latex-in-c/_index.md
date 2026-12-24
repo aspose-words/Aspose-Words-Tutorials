@@ -20,10 +20,6 @@ title: บันทึกเอกสารเป็น TXT – ส่งออ�
 url: /th/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น TXT – ส่งออกสมการ Word เป็น LaTeX ใน C#
 
 เคยต้อง **save document as txt** พร้อมกับรักษาสมการสวย ๆ ของคุณไว้หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ คำสั่ง “Save as plain text” ของ Word จะทิ้ง Office Math ไปเลย ทำให้เหลือแค่ข้อความที่อ่านไม่ออก ถ้าคุณสามารถเก็บสมการเหล่านั้นไว้ได้ แต่ในรูปแบบ LaTeX ที่สะอาดตา จะเป็นอย่างไร?
@@ -224,8 +220,3 @@ A: โดยค่าเริ่มต้น `TxtSaveOptions` จะเขี�
 ตอนนี้คุณรู้วิธี **save document as txt** พร้อมรักษาสมการทุกสมการเป็น LaTeX ที่สะอาดตา วิธีนี้ทำให้คุณ **convert Word to LaTeX** ได้โดยไม่ต้องพึ่งเครื่องมือของบุคคลที่สาม และสามารถขยายจากไฟล์เดียวไปจนถึงโฟลเดอร์ทั้งหมดได้ ต่อไปคุณอาจสำรวจ **convert word equations to LaTeX** สำหรับการประมวลผลเป็นชุด, หรือเจาะลึก **export word math latex** สำหรับ pipeline HTML หรือ Markdown
 
 ลองทดลองเปลี่ยน `OfficeMathExportMode` เป็น MathML, ปรับการจัดการ line‑break, หรือรวมสคริปต์นี้เข้าใน workflow การสร้างเอกสารที่ใหญ่ขึ้นได้เลย Happy coding, และขอให้สมการของคุณแสดงผลอย่างสมบูรณ์เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

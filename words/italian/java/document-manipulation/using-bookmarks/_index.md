@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo dei segnalibri in Aspose.Words per Java
-
 
 ## Introduzione all'uso dei segnalibri in Aspose.Words per Java
 
@@ -122,14 +115,3 @@ I segnalibri vengono comunemente utilizzati per generare indici, estrarre conten
 ### Dove posso trovare maggiori informazioni su Aspose.Words per Java?
 
 Per documentazione dettagliata e download, visitare [Documentazione di Aspose.Words per Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

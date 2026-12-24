@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit pole formuláře se seznamem v dokumentu Word
 
 ## Zavedení
@@ -127,14 +121,3 @@ Ano, Aspose.Words podporuje různá pole formuláře, jako jsou textová pole, z
 
 ### Kde najdu další dokumentaci?  
 Podrobnou dokumentaci naleznete na [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

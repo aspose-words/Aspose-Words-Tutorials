@@ -46,10 +46,6 @@ title: Log Font Substitution Warnings in Java with Aspose.Words
 url: /java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Log Font Substitution Warnings in Java – Complete Guide
 
 Ever wondered how to **log font substitution warnings** when a Word document pulls in a font you don’t have on the server? You’re not the only one scratching their head over missing fonts that silently get swapped. The good news? Aspose.Words for Java gives you a clean way to catch those substitutions the moment a document is loaded.
@@ -271,16 +267,9 @@ Feel free to experiment—swap the console logger for SLF4J, add timestamps, or 
 
 Got a twist you’d like to share? Maybe you’ve integrated this with Spring Boot or a cloud function. Drop a comment below, and let’s keep the conversation going. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

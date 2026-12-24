@@ -30,10 +30,6 @@ title: 将 Word 保存为 Markdown —— 完整的 Python 指南
 url: /zh/python/document-conversion/save-word-as-markdown-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 Markdown – 完整 Python 指南
 
 是否曾经需要**将 Word 保存为 markdown**，却不确定哪个库能够胜任这项繁重的工作？你并不孤单；开发者们经常会问：“如何在保留公式的前提下将 docx 转换为 markdown？”在本教程中，我们将通过 Aspose.Words for Python 演示一个实用的端到端解决方案。完成后，你将能够**将 docx 转换为 markdown**，为公式选择合适的导出模式，并将整个流程集成到你的 Python 工作流中。
@@ -281,8 +277,3 @@ $$
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

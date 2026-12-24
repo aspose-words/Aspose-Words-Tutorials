@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للوصول من DOCX – دليل Aspose
 url: /ar/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للوصول من DOCX – دليل Aspose الكامل
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للوصول** من مستند Word لكنك لم تكن متأكدًا من الإعدادات التي يجب تعديلها؟ لست وحدك. الوصولية ليست مجرد كلمة رنانة؛ إنها متطلب قانوني وأخلاقي للعديد من الصناعات. الخبر السار؟ باستخدام Aspose.Words يمكنك تحويل ملف `.docx` إلى ملف متوافق مع PDF/UA‑2 ببضع أسطر من C# فقط.
@@ -224,8 +220,3 @@ foreach (var file in docxFiles)
 ![مثال على إنشاء PDF قابل للوصول يظهر شجرة وسوم PDF/UA‑2 في Adobe Acrobat](accessible-pdf-example.png){: .align-center alt="مثال على إنشاء PDF قابل للوصول"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

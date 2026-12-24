@@ -55,10 +55,6 @@ title: สร้างเอกสาร Word ว่างและเพิ่�
 url: /th/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word เปล่าและเพิ่มเงาให้รูปทรง – คู่มือเต็ม
 
 เคยต้องการ **สร้างเอกสาร Word เปล่า** แล้วทำให้รูปทรงดูโดดเด่นด้วยเงาแบบอ่อนโยนหรือไม่? คุณไม่ได้เป็นคนเดียวที่ต้องการเช่นนั้น ในหลาย ๆ รายงาน ใบปลิว หรือแดชบอร์ดภายใน การเพิ่มความลึกเล็กน้อยสามารถเปลี่ยนสี่เหลี่ยมแบนให้กลายเป็นสัญญาณภาพที่ดึงดูดสายตาได้  
@@ -246,8 +242,3 @@ print(f"💾 Document saved as '{output_path}'. Open it in Word to see the effec
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
 - [สร้างสี่เหลี่ยมใน Word ด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

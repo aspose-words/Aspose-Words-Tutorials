@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschlüsselt in Word-Dokument laden
 
 ## Einführung
@@ -78,15 +72,3 @@ Ja, Aspose.Words bietet verschiedene Optionen zum Verschlüsseln von Dokumenten,
 
 ### Gibt es eine Begrenzung für die Größe des Dokuments, das verschlüsselt werden kann?
 Nein, Aspose.Words kann Dokumente jeder Größe verarbeiten, vorbehaltlich der Speicherbeschränkungen Ihres Systems.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

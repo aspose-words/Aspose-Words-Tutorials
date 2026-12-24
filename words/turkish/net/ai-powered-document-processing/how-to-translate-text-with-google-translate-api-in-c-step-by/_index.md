@@ -68,10 +68,6 @@ title: C# ile Google Translate API kullanarak metni nasıl çevirirsiniz – ad�
 url: /tr/net/ai-powered-document-processing/how-to-translate-text-with-google-translate-api-in-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Google Translate API kullanarak metin nasıl çevrilir – adım adım rehber
 
 Bir .NET uygulamasında **metni nasıl çevireceğinizi** öğrenmeniz gerekiyorsa, Google Cloud Translation API güvenilir, dil bağımsız bir çözüm sunar. Bu öğreticide, basit bir dizeyi çeviren bir **Google Translate örneği** görecek, **birden çok dili çevir** genişletecek ve API anahtarları ve hata yönetimi için en iyi uygulamaları izleyeceksiniz.
@@ -308,8 +304,3 @@ Kodlamaktan keyif alın ve küresel erişilebilir uygulamalar geliştirmenin tad
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [C# ile Google AI kullanarak çevrilmiş Word belgesini kaydetme](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

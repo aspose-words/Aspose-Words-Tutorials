@@ -58,10 +58,6 @@ title: Jak przekonwertować plik docx na txt przy użyciu Aspose.Words dla Pytho
 url: /pl/python/document-conversion/how-to-convert-docx-to-txt-using-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak konwertować docx na txt przy użyciu Aspose.Words dla Pythona
 
 Jeśli potrzebujesz **jak konwertować docx na txt**, ten przewodnik pokazuje kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak wczytać plik Word, skonfigurować opcje tekstu zwykłego i wyeksportować osadzone równania jako znacznik LaTeX. To samo podejście pozwala również **konwertować dokument Word na tekst zwykły** w jednym wywołaniu, dzięki czemu możesz zintegrować je z zadaniami wsadowymi lub usługami sieciowymi.
@@ -222,8 +218,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak konwertować docx na txt w Pythonie z Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
 - [konwertuj docx na txt i eksportuj równania z Worda jako LaTeX – Kompletny przewodnik](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [Konwertuj docx na txt – Kompletny przewodnik po zapisywaniu Worda jako tekst zwykły](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

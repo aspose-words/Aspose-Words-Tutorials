@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء وتنسيق العلامات المائية لتحسين جمالية المستندات
-
 
 تُعدّ العلامات المائية عنصرًا دقيقًا وفعّالًا في المستندات، إذ تُضفي عليها لمسةً من الاحترافية والجمال. مع Aspose.Words لبايثون، يُمكنك بسهولة إنشاء وتنسيق العلامات المائية لتحسين المظهر البصري لمستنداتك. سيُرشدك هذا البرنامج التعليمي خطوة بخطوة خلال عملية إضافة العلامات المائية إلى مستنداتك باستخدام واجهة برمجة تطبيقات Aspose.Words لبايثون.
 
@@ -154,14 +147,3 @@ doc.save(output_path)
 نعم، Aspose.Words for Python متوافق مع بيئات Windows وLinux.
 
 لمزيد من التفاصيل والمراجع الشاملة لواجهة برمجة التطبيقات، تفضل بزيارة وثائق Aspose.Words: [مراجع واجهة برمجة تطبيقات Aspose.Words للغة Python](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

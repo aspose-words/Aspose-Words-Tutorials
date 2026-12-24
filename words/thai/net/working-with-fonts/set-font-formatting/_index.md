@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ารูปแบบฟอนต์
 
 ## การแนะนำ
@@ -110,14 +104,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีอัน�
 
 ### ฉันสามารถจัดรูปแบบส่วนเฉพาะของข้อความแตกต่างกันได้หรือไม่
 ใช่ คุณสามารถจัดรูปแบบที่แตกต่างกันกับส่วนเฉพาะของข้อความได้โดยการปรับ `Font` คุณสมบัติของ `DocumentBuilder` ตามความจำเป็น.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

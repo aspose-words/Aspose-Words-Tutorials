@@ -38,10 +38,6 @@ title: Cara menyimpan Word sebagai PDF dan mengonversi DOCX ke Markdown
 url: /id/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan Word sebagai PDF dan mengonversi DOCX ke Markdown
 
 Jika Anda perlu **menyimpan Word sebagai PDF** sekaligus mengonversi file DOCX yang sama ke Markdown, tutorial ini menunjukkan alur kerja tunggal yang dapat diulang. Anda akan melihat bagaimana Aspose.Words untuk Python dapat menangani file sumber yang rusak, mengekspor persamaan sebagai LaTeX, dan memberi Anda kontrol detail atas bentuk mengambang dalam output PDF.
@@ -209,8 +205,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengekspor LaTeX dari Word: Mengonversi DOCX ke Markdown & Menyimpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Simpan Word sebagai PDF di C# – Panduan Lengkap untuk Mengonversi DOCX ke PDF dengan Ekspor Bentuk](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Cara mengekspor LaTeX dari Word dan mengonversi DOCX ke Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

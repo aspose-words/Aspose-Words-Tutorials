@@ -53,10 +53,6 @@ title: วิธีแทรกสี่เหลี่ยมและเพิ�
 url: /th/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกสี่เหลี่ยมผืนผ้าและเพิ่มเงาใน Word ด้วย Aspose
 
 เคยสงสัยไหมว่า **วิธีแทรกสี่เหลี่ยมผืนผ้า** ลงในไฟล์ Word โดยไม่ต้องเปิด UI? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากต้องการสร้างรายงาน ใบแจ้งหนี้ หรือใบรับรองแบบเรียลไทม์ และการวาดสี่เหลี่ยมง่าย ๆ พร้อมเงาที่สวยงามสามารถทำให้ผลลัพธ์ดูเป็นมืออาชีพ ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนที่แม่นยำเพื่อสร้างเอกสาร Word แทรกรูปทรงสี่เหลี่ยม และใส่เงาที่สมจริงโดยใช้ Aspose.Words สำหรับ Python.
@@ -225,8 +221,3 @@ print(f"Document saved to {output_path}")
 ## สิ่งที่คุณควรเรียนต่อไป
 
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมพร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

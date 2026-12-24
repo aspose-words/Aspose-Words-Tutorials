@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วย SDT
 
 บทช่วยสอน Aspose.Words สำหรับ .NET ช่วยให้คุณสำรวจคุณลักษณะต่างๆ ของไลบรารีอย่างเจาะลึก และเรียนรู้วิธีการเขียนโปรแกรมด้วยเนื้อหาที่มีโครงสร้างใน Word โดยใช้ Structured Content Controls (SDT) บทช่วยสอนทีละขั้นตอนเหล่านี้จะแนะนำคุณเกี่ยวกับขั้นตอนที่จำเป็นในการสร้าง จัดการ และแยกข้อมูลจากตัวควบคุม SDT ในเอกสาร Word ของคุณ
@@ -39,13 +33,3 @@
 - [วิธีสร้างการควบคุมเนื้อหาใน C# ด้วย Aspose.Words](./how-to-create-content-control-in-c-with-aspose-words/) | เรียนรู้วิธีสร้างและกำหนดค่าการควบคุมเนื้อหาในเอกสาร Word ด้วย C# และ Aspose.Words อย่างละเอียด
 | [สร้างเอกสาร Word ใหม่และแทรกการควบคุมเนื้อหาใน C#](./create-new-word-document-and-insert-content-control-in-c/) | เรียนรู้วิธีสร้างเอกสาร Word ใหม่และเพิ่มการควบคุมเนื้อหาโดยใช้ C# กับ Aspose.Words |
 - [สร้างเอกสาร Word ด้วยการควบคุมข้อความธรรมดาใน C# โดยใช้ Aspose.Words](./create-word-document-with-a-plain-text-control-in-c-using-as/) | เรียนรู้วิธีสร้างเอกสาร Word พร้อมการควบคุมข้อความธรรมดาใน C# ด้วย Aspose.Words อย่างละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

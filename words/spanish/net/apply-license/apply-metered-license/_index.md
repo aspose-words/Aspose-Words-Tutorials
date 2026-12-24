@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Solicitar licencia medida
 
 ## Introducción
@@ -116,13 +110,3 @@ Si las claves son incorrectas, la licencia no se aplicará y la aplicación gene
 
 ### ¿Cómo verifico que la licencia medida se aplica correctamente?
 Puede verificar la licencia medida realizando cualquier operación en un documento de Word (como imprimir el recuento de páginas) y asegurándose de que se ejecute sin errores de licencia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

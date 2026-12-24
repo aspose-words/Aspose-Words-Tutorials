@@ -74,23 +74,11 @@ og_description: Pelajari cara menyematkan tautan yang dapat diklik dalam komenta
 og_image_alt: Panduan yang menunjukkan cara menambahkan komentar dengan hyperlink yang dapat diklik ke dokumen Word dan mengekspornya sebagai anotasi PDF menggunakan Aspose.Words untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Hyperlink Comment dan Ekspor sebagai PDF Annotation Menggunakan Aspose.Words untuk .NET
 Di tutorial ini Anda akan melihat cara membuat dokumen Word, menyisipkan komentar yang berisi hyperlink yang dapat diklik ke situs web eksternal, mengonfigurasi komentar tersebut agar muncul sebagai anotasi PDF, mengekspor dokumen ke PDF, dan memverifikasi file PDF yang dihasilkan. Kode langkah demi langkah memungkinkan Anda menambahkan komentar kaya dengan tautan dan mempertahankannya saat mengonversi ke PDF, sehingga mudah berbagi catatan interaktif dengan pembaca.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -130,12 +118,3 @@ A: Ya—setiap `Comment` yang Anda tambahkan ke paragraf dapat berisi panggilan 
 
 **Q: Bagaimana saya memverifikasi bahwa hyperlink di dalam komentar benar‑benar berfungsi setelah PDF dihasilkan?**  
 A: Buka PDF yang dihasilkan, temukan anotasi komentar (biasanya ditampilkan sebagai ikon catatan), klik untuk menampilkan teks komentar, lalu klik tautan berwarna biru bergaris bawah; tautan tersebut harus membuka URL target di peramban web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

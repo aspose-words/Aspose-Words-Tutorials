@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met Google AI Model
 
 ## Invoering
@@ -134,15 +128,3 @@ U kunt kiezen uit korte, middellange en lange samenvattingen, afhankelijk van uw
 
 ### Waar kan ik meer Aspose.Words-bronnen vinden?
 Bekijk de [documentatie](https://reference.aspose.com/words/net/) voor meer voorbeelden en richtlijnen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

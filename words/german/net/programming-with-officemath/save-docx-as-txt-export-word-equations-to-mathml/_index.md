@@ -59,10 +59,6 @@ title: docx als txt speichern – Word‑Gleichungen nach MathML exportieren
 url: /de/net/programming-with-officemath/save-docx-as-txt-export-word-equations-to-mathml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx als txt speichern – Word‑Gleichungen nach MathML exportieren
 
 Haben Sie sich jemals gefragt, wie man **docx als txt** speichert, während die lästigen Gleichungen intakt bleiben? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie Mathematik aus einer Word‑Datei extrahieren und an einen nachgelagerten Prozessor weitergeben müssen, der nur Klartext versteht.
@@ -297,8 +293,3 @@ Haben Sie weitere Szenarien im Kopf – zum Beispiel nur die Gleichungen extrahi
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [docx nach Markdown konvertieren – Math‑Gleichungen nach LaTeX mit Aspose.Words exportieren](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

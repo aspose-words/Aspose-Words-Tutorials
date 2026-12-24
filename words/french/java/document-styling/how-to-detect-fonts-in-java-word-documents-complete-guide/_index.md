@@ -24,10 +24,6 @@ title: Comment détecter les polices dans les documents Word Java – Guide comp
 url: /fr/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment détecter les polices dans les documents Word Java – Guide complet
 
 Vous vous êtes déjà demandé **comment détecter les polices** dans un fichier Word pendant que vous écrivez du code Java ? Vous n'êtes pas le seul—des polices manquantes peuvent transformer un rapport parfaitement formaté en un fouillis illisible, et la plupart des développeurs ne découvrent le problème qu'après que le document a déjà été diffusé.  
@@ -224,8 +220,3 @@ Vous savez maintenant **comment détecter les polices** dans les documents Word 
 Ensuite, essayez d’étendre la méthode d’assistance pour intégrer automatiquement des polices de secours ou générer un rapport pour votre équipe QA. Vous pouvez également explorer les **font substitution tables** d’Aspose.Words pour un contrôle plus granulaire.  
 
 Bon codage, et que tous vos documents s’affichent exactement comme vous le souhaitez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

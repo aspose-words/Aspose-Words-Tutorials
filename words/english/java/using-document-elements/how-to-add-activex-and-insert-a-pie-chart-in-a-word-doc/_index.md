@@ -35,10 +35,6 @@ title: How to add ActiveX and insert a pie chart in a Word doc
 url: /java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add ActiveX and insert a pie chart in a Word doc
 
 If you need to **how to add ActiveX** controls and embed a chart in a Word document, this tutorial shows you a complete, runnable solution. Using Aspose.Words you can place an ActiveX CommandButton, create a pie chart, explode a slice for emphasis, and finally **save as DOCX** in just a few lines of C#.
@@ -204,17 +200,10 @@ Next, you might explore:
 
 Feel free to experiment with the code, replace the sample data, and integrate the solution into your own document‑generation pipelines. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

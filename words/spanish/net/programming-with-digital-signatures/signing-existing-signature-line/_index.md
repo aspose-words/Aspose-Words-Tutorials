@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Firmar una línea de firma existente en un documento de Word
 
 ## Introducción
@@ -115,14 +109,3 @@ Puede comprar certificados digitales de varios proveedores en línea. Asegúrese
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Words para .NET?
 
 Puede encontrar documentación extensa [aquí](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

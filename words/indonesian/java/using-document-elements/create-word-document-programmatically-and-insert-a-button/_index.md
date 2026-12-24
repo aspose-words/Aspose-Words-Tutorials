@@ -36,10 +36,6 @@ title: Buat dokumen Word secara programatis dan sisipkan tombol
 url: /id/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dokumen Word secara programatis dan menyisipkan tombol
 
 Jika Anda perlu **membuat dokumen Word secara programatis**, Aspose.Words menyediakan API yang fluida yang memungkinkan Anda menambahkan kontrol interaktif seperti CommandButton. Tutorial ini juga menjelaskan **cara menggunakan DocumentBuilder**, cara **menyimpan tombol dokumen Word**, dan cara **mengatur caption tombol perintah** sehingga tombol muncul persis seperti yang Anda harapkan di dalam file .docx.
@@ -223,14 +219,8 @@ Sekarang Anda sudah tahu cara **membuat dokumen Word secara programatis**, **men
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

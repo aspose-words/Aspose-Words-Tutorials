@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herstartlijst bij elke sectie
 
 ## Invoering
@@ -118,14 +112,3 @@ Ja, u kunt Aspose.Words gebruiken om Word-documenten te converteren naar andere 
 
 ### Hoe kan ik een gratis proefversie van Aspose.Words voor .NET krijgen?
 U kunt een gratis proefperiode krijgen van de [Aspose-releases](https://releases.aspose.com/) pagina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

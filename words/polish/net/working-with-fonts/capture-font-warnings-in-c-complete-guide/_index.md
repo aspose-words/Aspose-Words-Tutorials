@@ -24,10 +24,6 @@ title: Przechwytywanie ostrzeżeń dotyczących czcionek w C# – Kompletny prze
 url: /pl/net/working-with-fonts/capture-font-warnings-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przechwytywanie ostrzeżeń czcionek w C# – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **przechwycić ostrzeżenia czcionek** podczas przetwarzania dokumentu Word? Przechwytywanie ostrzeżeń czcionek jest niezbędne, aby **wykrywać brakujące czcionki** i mieć pewność, że ostateczny wynik wygląda dokładnie tak, jak zamierzałeś.  
@@ -253,8 +249,3 @@ Mając ten wzorzec, możesz zintegrować walidację czcionek z dowolnym potokiem
 - Użyj tego samego podejścia, aby przechwytywać inne typy ostrzeżeń, np. rozdzielczość obrazów lub nieobsługiwane funkcje.
 
 Masz więcej pytań dotyczących obsługi czcionek lub Aspose.Words? Zostaw komentarz lub odwiedź fora społeczności Aspose. Szczęśliwego kodowania i niech Twoje dokumenty zawsze renderują się z oczekiwanymi czcionkami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoppa över PDF-bilder
 
 ## Introduktion
@@ -108,15 +102,3 @@ Du kan öppna utdatadokumentet i ett ordbehandlingsprogram för att visuellt bek
 ### Vad händer om PDF-filen inte innehåller några bilder?
 
 Dokumentet laddas som vanligt, utan att processen påverkas. `SkipPdfImages` Alternativet har helt enkelt ingen effekt i det här fallet.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

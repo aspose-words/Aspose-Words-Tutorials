@@ -38,10 +38,6 @@ title: Jak ustawić właściwość ukrycia kształtu w Aspose.Words dla C#
 url: /pl/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić właściwość ukrycia kształtu w Aspose.Words dla C#
 
 Jeśli potrzebujesz **ustawić właściwość ukrycia kształtu** w dokumencie Word, ten samouczek pokaże Ci dokładne kroki przy użyciu Aspose.Words dla .NET. Niezależnie od tego, czy tworzysz silnik szablonów, generujesz raporty, czy osadzasz logo, które musi pozostać niewidoczne, nauczysz się wstawiać obraz i ukrywać kształt, aby nigdy nie pojawił się w interfejsie użytkownika ani w wydruku.
@@ -199,8 +195,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz prostokątny kształt w Word przy użyciu Aspose.Words – Przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Wstaw obraz inline w dokumencie Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

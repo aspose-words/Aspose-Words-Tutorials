@@ -22,10 +22,6 @@ title: 在 C# 中将 Word 保存为 PDF – 完整指南：将 DOCX 转换为 PD
 url: /zh/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 Word 保存为 PDF – 完整指南
 
 是否曾经需要在 .NET 应用中 **将 Word 保存为 PDF**，但不确定如何保持漂浮图片的位置？你并不孤单。许多开发者在转换包含图片、文本框或图表的 DOCX 时会遇到问题——这些元素要么消失，要么被移到新页面。
@@ -208,8 +204,3 @@ namespace WordToPdfDemo
 接下来，你可以探索 **convert word pdf c#** 的其他输出格式（HTML、XPS），或深入 PDF 的高级功能，如数字签名。可能性无限，而核心模式始终不变：加载 → 配置 → 保存。
 
 有想法想分享吗？留下评论，或在下面链接的 GitHub gist 上提交 Pull Request。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

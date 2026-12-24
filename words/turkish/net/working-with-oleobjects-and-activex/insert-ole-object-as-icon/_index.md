@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ole Nesnesini Word Belgesine Simge Olarak Ekle
 
 ## giriiş
@@ -98,14 +92,3 @@ Evet, Aspose.Words for .NET bir lisans gerektirir. Bunu şu adresten satın alab
 ### Aspose.Words for .NET hakkında daha fazla öğreticiyi nerede bulabilirim?
 
 Daha fazla öğretici ve belgeyi şu adreste bulabilirsiniz: [Aspose dokümantasyon sayfası](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

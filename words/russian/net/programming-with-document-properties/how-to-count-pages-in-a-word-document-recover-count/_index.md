@@ -22,10 +22,6 @@ title: Как подсчитать страницы в документе Word 
 url: /ru/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как подсчитать количество страниц в документе Word – Восстановление и подсчёт
 
 Когда‑нибудь задумывались **как подсчитать страницы** в файле Word, который отказывается открываться? Возможно, документ повреждён, или вам просто нужен общий счёт страниц без запуска Microsoft Word. Вы не одиноки — разработчики постоянно сталкиваются с этой проблемой при создании систем отчётности или инструментов миграции.  
@@ -241,8 +237,3 @@ class Program
 ---
 
 ## Итоги
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

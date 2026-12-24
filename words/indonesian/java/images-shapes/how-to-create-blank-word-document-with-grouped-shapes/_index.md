@@ -35,10 +35,6 @@ title: Cara membuat dokumen Word kosong dengan bentuk yang dikelompokkan
 url: /id/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word kosong dengan bentuk yang dikelompokkan
 
 Jika Anda perlu **membuat dokumen Word kosong** yang berisi grafik khusus, panduan ini menunjukkan cara melakukannya secara tepat. Anda akan belajar **menyisipkan bentuk persegi panjang**, **mengelompokkan beberapa bentuk**, dan **menambahkan bentuk ke dalam grup** menggunakan Aspose.Words untuk .NET.
@@ -210,16 +206,9 @@ Bereksperimenlah dengan properti bentuk yang berbeda, hierarki grup, dan format 
 
 *Ingat*: mengelompokkan bentuk adalah cara yang kuat untuk menjaga dokumen Word Anda tetap rapi dan kode Anda dapat dipelihara. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

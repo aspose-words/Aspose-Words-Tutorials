@@ -36,10 +36,6 @@ title: Odzyskaj uszkodzony plik docx za pomocą Aspose.Words – przewodnik krok
 url: /pl/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odzyskiwanie uszkodzonych plików docx przy użyciu Aspose.Words – przewodnik krok po kroku
 
 Jeśli potrzebujesz **odtworzyć uszkodzone docx** pliki, ten samouczek pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Words dla .NET. Niezależnie od tego, czy dokument został uszkodzony podczas transferu, zapisany w niestabilnym edytorze, czy obcięty w wyniku awarii, możesz bezpiecznie otworzyć plik i pozwolić bibliotece na automatyczną naprawę.
@@ -269,8 +265,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

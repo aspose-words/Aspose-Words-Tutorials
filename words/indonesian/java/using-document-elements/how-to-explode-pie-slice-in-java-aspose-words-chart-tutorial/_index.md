@@ -36,10 +36,6 @@ title: Cara memisahkan irisan pai di Java – Tutorial diagram Aspose.Words
 url: /id/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara meledakkan irisan pai di Java – Tutorial diagram Aspose.Words
 
 Jika Anda perlu mengetahui **cara meledakkan irisan pai** dalam dokumen Word menggunakan Java, tutorial ini akan membantu Anda. Kami juga akan menunjukkan **cara menambahkan garis pemimpin ke diagram pai**, **java create word chart** objects, dan **menyesuaikan irisan diagram pai** untuk hasil yang halus. Pada akhir panduan ini Anda akan memiliki contoh lengkap yang dapat dijalankan dan dapat langsung dimasukkan ke proyek Java mana pun.
@@ -245,8 +241,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie i porównywanie dokumentów
 
 ## Wprowadzenie do łączenia i porównywania dokumentów za pomocą Aspose.Words
@@ -48,13 +42,3 @@ Stwórz czytelny spis treści za pomocą Aspose.Words dla Pythona. Naucz się be
 Zabezpiecz swoje dokumenty za pomocą zaawansowanej ochrony za pomocą Aspose.Words for Python. Dowiedz się, jak dodawać hasła, szyfrować zawartość, stosować podpisy cyfrowe i nie tylko.
 ### [Zarządzanie podpisami cyfrowymi i autentycznością](./manage-digital-signatures/)
 Dowiedz się, jak zarządzać podpisami cyfrowymi i zapewnić autentyczność dokumentów za pomocą Aspose.Words dla Pythona. Przewodnik krok po kroku z kodem źródłowym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

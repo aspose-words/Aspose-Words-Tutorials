@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับจุดขอบเขตรูปร่างที่แท้จริง
 
 ## การแนะนำ
@@ -99,14 +93,3 @@ Console.WriteLine(shape.GetShapeRenderer().BoundsInPoints);
 
 ### สามารถได้ขอบเขตเป็นหน่วยอื่นนอกจากจุดได้หรือไม่?
 ใช่ คุณสามารถแปลงคะแนนเป็นหน่วยอื่น เช่น นิ้ว หรือ เซนติเมตร โดยใช้ปัจจัยการแปลงที่เหมาะสม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

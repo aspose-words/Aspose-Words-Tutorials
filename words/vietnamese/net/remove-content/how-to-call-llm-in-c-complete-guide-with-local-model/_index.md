@@ -22,10 +22,6 @@ title: Cách gọi LLM trong C# – Hướng dẫn đầy đủ với mô hình 
 url: /vi/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Gọi LLM trong C# – Hướng Dẫn Đầy Đủ với Mô Hình Cục Bộ
 
 Bạn đã bao giờ tự hỏi **how to call LLM** từ một ứng dụng .NET mà không gửi dữ liệu lên đám mây chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển muốn giữ các prompt và tài liệu trên máy chủ nội bộ, đặc biệt khi xử lý văn bản nhạy cảm. Trong hướng dẫn này, chúng ta sẽ đi qua một kịch bản thực tế: sử dụng một endpoint LLM tự lưu trữ để viết lại tài liệu Word, xóa toàn bộ nội dung, chỉnh sửa tệp, và cuối cùng **how to save docx** trở lại đĩa.  
@@ -178,8 +174,3 @@ Mỗi phần mở rộng này dựa trên mẫu cốt lõi mà chúng ta đã đ
 Trong hướng dẫn này, chúng tôi đã đề cập **how to call llm** từ C# bằng một endpoint tự lưu trữ, trình bày **use local llm**, chỉ ra cách đúng để **remove all content** khỏi một tệp Word, giải thích **how to edit word** bằng chương trình, và kết thúc bằng một ví dụ rõ ràng về **how to save docx**. Mẫu hoàn chỉnh, có thể chạy ngay đã sẵn sàng để đưa vào bất kỳ dự án .NET nào, và các giải thích cung cấp “tại sao” cho mỗi bước—giúp bạn tùy chỉnh, mở rộng hoặc gỡ lỗi một cách tự tin.
 
 Hãy thử nghiệm, chơi với các prompt khác nhau, và để LLM cục bộ thực hiện phần công việc nặng cho các quy trình tự động hoá tài liệu của bạn. Nếu gặp bất kỳ trục trặc nào, phần khắc phục sự cố sẽ chỉ dẫn bạn đúng hướng. Chúc lập trình vui vẻ, và tận hưởng sức mạnh của LLM on‑prem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

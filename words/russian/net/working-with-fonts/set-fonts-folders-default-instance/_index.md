@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить экземпляр по умолчанию для папок со шрифтами
 
 ## Введение
@@ -100,14 +94,3 @@ Aspose.Words поддерживает различные форматы, вкл�
 
 ### Что произойдет, если шрифт не будет найден в указанной папке?
 Aspose.Words будет использовать резервный шрифт, если указанный шрифт не найден.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

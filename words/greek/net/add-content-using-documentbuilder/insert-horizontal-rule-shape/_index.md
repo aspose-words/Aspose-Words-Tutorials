@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή σχήματος οριζόντιας γραμμής σε έγγραφο Word χρησιμοποιώντας το Aspose.Words
 Σε αυτό το σεμινάριο θα μάθετε πώς να εισάγετε προγραμματιστικά ένα σχήμα οριζόντιας γραμμής σε έγγραφο Word με το Aspose.Words for .NET. Χρησιμοποιώντας τις κλάσεις Document και DocumentBuilder δημιουργούμε ένα νέο έγγραφο, προσθέτουμε μια παράγραφο κειμένου και, στη συνέχεια, τοποθετούμε ένα σχήμα οριζόντιας γραμμής στην επιθυμητή θέση. Η οριζόντια γραμμή παρέχει έναν οπτικό διαχωριστή που μπορεί να είναι χρήσιμος για διακοπές ενότητας ή οπτική έμφαση.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Απόλυτα· η γραμμή αποθηκεύεται ως σχήμα μ�
 
 **Q: Τι συμβαίνει αν ο φάκελος `dataDir` δεν υπάρχει πριν κληθεί η μέθοδος `doc.Save(...)`;**  
 A: `doc.Save` θα ρίξει μια `DirectoryNotFoundException`; βεβαιωθείτε ότι ο προορισμός υπάρχει ή δημιουργήστε τον προγραμματιστικά πριν από την αποθήκευση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

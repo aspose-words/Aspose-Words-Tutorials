@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書にブックマークされたテキストを追加する
 
 ## 導入
@@ -130,14 +124,3 @@ dstDoc.Save("appended_document.docx");
 
 ### ブックマークのテキストを新しいセクションに追加する必要がある場合はどうすればよいですか?
 宛先ドキュメントに新しいセクションを作成し、そこにテキストを追加できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

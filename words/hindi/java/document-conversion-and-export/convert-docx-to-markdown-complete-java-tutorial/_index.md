@@ -84,10 +84,6 @@ title: DOCX को Markdown में बदलें – पूर्ण जा
 url: /hi/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को Markdown में बदलें – पूर्ण Java ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **DOCX को Markdown में बदलें** बिना उन चित्रों को खोए जो आपके Word फ़ाइलों में एम्बेडेड होते हैं? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—डॉक्यूमेंटेशन जेनरेटर, स्टैटिक‑साइट पाइपलाइन, या सिर्फ रिपोर्ट्स का बैकअप—में डेवलपर्स को एक भरोसेमंद तरीका चाहिए जिससे `.docx` को साफ़ Markdown में बदला जा सके और सभी एम्बेडेड इमेजेज़ बरकरार रहें।
@@ -256,8 +252,3 @@ DPI, फ़ोल्डर लेआउट, या Base64 एम्बेडि�
 - [DOCX को Markdown में बदलें – Aspose.Words के साथ Math Equations को LaTeX में एक्सपोर्ट करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [DOCX को Markdown में बदलते समय इमेजेज़ को एम्बेड कैसे करें](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Word से LaTeX एक्सपोर्ट करना: DOCX को Markdown में बदलें और PDF के रूप में सेव करें](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

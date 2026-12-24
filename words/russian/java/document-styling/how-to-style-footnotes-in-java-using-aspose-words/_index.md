@@ -49,10 +49,6 @@ title: Как стилизовать сноски в Java с помощью Aspo
 url: /ru/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как стилизовать сноски в Java с помощью Aspose.Words
 
 Если вам нужно стилизовать сноски в документе Word, используя Java, это руководство покажет, **как стилизовать сноски** с помощью Aspose.Words. Вы узнаете, как изменить разделитель сносок, отредактировать форматирование разделителя сносок и сохранить изменённый документ в несколько простых шагов.
@@ -238,14 +234,8 @@ public class FootnoteStyler {
 
 ## Что изучать дальше?
 
-
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Change Cell Borders in Tables – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

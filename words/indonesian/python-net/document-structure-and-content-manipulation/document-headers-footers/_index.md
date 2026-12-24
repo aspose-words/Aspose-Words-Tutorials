@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memanipulasi Header dan Footer dalam Dokumen Word
 
 Header dan footer dalam dokumen Word berperan penting dalam menyediakan konteks, pencitraan merek, dan informasi tambahan pada konten Anda. Memanipulasi elemen-elemen ini menggunakan API Aspose.Words for Python dapat meningkatkan tampilan dan fungsionalitas dokumen Anda secara signifikan. Dalam panduan langkah demi langkah ini, kita akan mempelajari cara bekerja dengan header dan footer menggunakan Aspose.Words for Python.
-
 
 ## Memulai dengan Aspose.Words untuk Python
 
@@ -137,15 +130,3 @@ Ya, Anda dapat menghapus konten header dan footer untuk menghapusnya secara efek
 ### Di mana saya dapat mempelajari lebih lanjut tentang Aspose.Words untuk Python?
 
 Untuk dokumentasi dan contoh yang lebih rinci, kunjungi [Referensi API Aspose.Words untuk Python](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

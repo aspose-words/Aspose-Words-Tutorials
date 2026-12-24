@@ -40,10 +40,6 @@ title: Hogyan menthetünk Word-dokumentumot markdown formátumba HTML táblázat
 url: /hu/java/document-conversion-and-export/how-to-save-word-as-markdown-with-html-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a Word dokumentumot markdown formátumba HTML táblázatokkal Java-ban
 
 Ha **Word dokumentumot markdown formátumba** szeretne menteni, miközben a bonyolult táblázatokat megőrzi, ez a bemutató pontosan megmutatja, hogyan kell. Az Aspose.Words for Java segítségével **docx‑t konvertálhat markdown‑ra** és **exportálhatja a Word táblázatokat html‑ként**, így a táblázatok helyesen jelennek meg a generált markdown fájlban.
@@ -195,8 +191,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Convert Word to HTML and Split Documents into HTML Pages with Aspose.Words for Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

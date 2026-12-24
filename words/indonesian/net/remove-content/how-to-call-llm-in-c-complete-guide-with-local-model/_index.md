@@ -22,10 +22,6 @@ title: Cara Memanggil LLM di C# – Panduan Lengkap dengan Model Lokal
 url: /id/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memanggil LLM di C# – Panduan Lengkap dengan Model Lokal
 
 Pernah bertanya-tanya **how to call LLM** dari aplikasi .NET tanpa mengirim data ke cloud? Anda tidak sendirian. Banyak pengembang ingin menyimpan prompt dan dokumen mereka secara on‑premises, terutama ketika menangani teks sensitif. Dalam tutorial ini kita akan menelusuri skenario dunia nyata: menggunakan endpoint LLM yang di‑host sendiri untuk menulis ulang dokumen Word, menghapus semua konten, mengedit file, dan akhirnya **how to save docx** kembali ke disk.  
@@ -182,8 +178,3 @@ Setiap ekstensi ini dibangun di atas pola inti yang telah kami bahas, sehingga A
 Dalam panduan ini kami membahas **how to call llm** dari C# menggunakan endpoint yang di‑host sendiri, mendemonstrasikan **use local llm**, menunjukkan cara yang tepat untuk **remove all content** dari file Word, menjelaskan **how to edit word** secara programatis, dan menutup semuanya dengan contoh jelas **how to save docx**. Contoh lengkap yang dapat dijalankan siap disisipkan ke proyek .NET apa pun, dan penjelasan memberikan “mengapa” di balik setiap langkah—sehingga Anda dapat menyesuaikan, memperluas, atau debug dengan percaya diri.
 
 Cobalah, eksperimen dengan berbagai prompt, dan biarkan LLM lokal melakukan pekerjaan berat untuk pipeline otomatisasi dokumen Anda. Jika Anda menemui kendala, bagian pemecahan masalah akan mengarahkan Anda ke solusi yang tepat. Selamat coding, dan nikmati kekuatan LLM on‑prem!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

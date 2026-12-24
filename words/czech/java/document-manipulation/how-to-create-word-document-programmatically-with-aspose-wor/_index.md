@@ -48,10 +48,6 @@ title: Jak programově vytvořit dokument Word pomocí Aspose.Words
 url: /cs/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak programově vytvořit Word dokument pomocí Aspose.Words
 
 Pokud potřebujete **programově vytvořit Word dokument**, tento tutoriál vám ukáže kompletní, připravené řešení. Uvidíte, jak začít s prázdným souborem Word, vložit ovládací prvek obsahu (také nazývaný Structured Document Tag) a nakonec **uložit dokument jako docx** pomocí knihovny Aspose.Words.
@@ -247,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidat rozbalovací seznam (Combo Box) do Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Přidat zaškrtávací políčko (Check Box) do Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Vytvořit Word dokument pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

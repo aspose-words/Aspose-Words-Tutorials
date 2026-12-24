@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zones modifiables sans restriction dans un document Word
 
 ## Introduction
@@ -140,15 +134,3 @@ Non, la protection au niveau du document applique un mot de passe unique pour l'
 
 ### Comment appliquer une licence pour Aspose.Words ?
 Vous pouvez appliquer une licence en la chargeant depuis un fichier ou un flux. Consultez la documentation pour connaître la procédure détaillée.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

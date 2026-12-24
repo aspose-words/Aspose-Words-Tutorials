@@ -48,23 +48,11 @@ og_description: Aspose.Words for .NET을 사용하여 몇 분 안에 Word 문서
 og_image_alt: Aspose.Words for .NET을 사용해 삽입된 샘플 열 차트가 포함된 Word 문서를 보여주는 스크린샷
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서에 샘플 열 차트를 삽입합니다.
 이 튜토리얼은 새 Word 문서를 만들고 DocumentBuilder.InsertChart를 사용하여 기본 열 차트를 삽입하는 과정을 단계별로 안내합니다. 또한 포함된 Chart 객체를 가져와 추가로 조작하는 방법을 확인할 수 있습니다. 마지막으로 문서를 .docx 파일로 저장하는 방법을 보여줍니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -104,12 +92,3 @@ A: `InsertChart` 호출에서 `ChartType.Column`을 `ChartType.Line`과 같은 �
 
 **Q: 문서를 저장하기 전에 차트를 삽입하기 위해 추가 메서드를 호출해야 하나요?**  
 A: 아니요—`docBuilder.InsertChart`가 차트를 자동으로 `Shape`에 삽입합니다; `wordDoc.Save`를 호출하면 차트가 문서와 함께 저장됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

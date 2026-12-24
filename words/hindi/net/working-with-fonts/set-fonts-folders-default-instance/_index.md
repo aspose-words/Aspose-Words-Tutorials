@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट फ़ोल्डर डिफ़ॉल्ट इंस्टेंस सेट करें
 
 ## परिचय
@@ -100,14 +94,3 @@ Aspose.Words DOCX, PDF, HTML, EPUB, आदि सहित विभिन्न
 
 ### यदि कोई फ़ॉन्ट निर्दिष्ट फ़ोल्डर में नहीं मिलता है तो क्या होगा?
 यदि निर्दिष्ट फ़ॉन्ट नहीं मिलता है तो Aspose.Words फ़ॉलबैक फ़ॉन्ट का उपयोग करेगा।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

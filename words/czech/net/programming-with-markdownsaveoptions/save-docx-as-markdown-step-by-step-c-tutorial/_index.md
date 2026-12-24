@@ -22,10 +22,6 @@ title: Uložte docx jako markdown – krok za krokem C# tutoriál
 url: /cs/net/programming-with-markdownsaveoptions/save-docx-as-markdown-step-by-step-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako markdown – krok za krokem C# tutoriál
 
 Už jste se někdy ptali, jak **uložit docx jako markdown** bez toho, aby vám to vytrhlo vlasy? Nejste sami — vývojáři neustále potřebují spolehlivý způsob, jak **převést word na markdown** pro statické weby, dokumentační pipeline nebo headless CMS. Dobrá zpráva? S Aspose.Words pro .NET to zvládnete ve třech úhledných řádcích kódu a navíc máte kontrolu nad tím, zda prázdné odstavce zůstanou ve výstupu.
@@ -178,8 +174,3 @@ Nyní máte pevný základ pro **convert docx to markdown** v jakémkoli .NET pr
 ---
 
 **Šťastné programování!** Pokud narazíte na problém nebo máte nápady na pokročilejší scénáře (např. zpracování poznámek pod čarou nebo vložených grafů), neváhejte zanechat komentář níže. Pojďme dál rozvíjet konverzi do Markdownu a učinit ji ještě plynulejší.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

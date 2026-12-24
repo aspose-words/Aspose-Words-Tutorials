@@ -21,10 +21,6 @@ title: Aspose.Words를 사용하여 Word를 PDF로 저장하기 – 단계별 �
 url: /ko/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용한 Word를 PDF로 저장 – 전체 튜토리얼
 
 워드 문서를 **PDF로 저장**하면서 떠다니는 이미지나 차트 레이아웃이 깨지는 일이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 DOCX에 포함된 도형이 변환된 PDF에서 갑자기 위치가 바뀌는 문제에 부딪히곤 합니다.  
@@ -181,8 +177,3 @@ foreach (string docxPath in Directory.GetFiles(sourceFolder, "*.docx"))
 ### Happy Coding!
 
 **save Word as PDF**를 시도하면서 이상 현상이 발생했다면 아래에 댓글을 남겨 주세요. 기꺼이 문제 해결을 도와드리겠습니다. 그리고 이 스니펫을 마스터하면 수십 개의 DOCX 파일을 완벽한 PDF로 변환하는 것이 식은 죽 먹기라는 점, 기억해 두세요. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

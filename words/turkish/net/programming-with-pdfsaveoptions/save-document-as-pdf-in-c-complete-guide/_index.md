@@ -23,10 +23,6 @@ title: C#'de Belgeyi PDF Olarak Kaydet – Tam Rehber
 url: /tr/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Belgeyi PDF Olarak Kaydet – Tam Kılavuz
 
 Hiç **save document as pdf**'yi doğrudan bir Word dosyasından üçüncü‑taraf dönüştürücülerle uğraşmadan yapmayı düşündünüz mü? Yalnız değilsiniz. Birçok geliştirici, özellikle düzenlenmiş sektörlerde PDF/UA‑1 uyumlu erişilebilir bir PDF gerektiğinde bir engelle karşılaşıyor. İyi haber? Birkaç satır C# ve Aspose.Words kütüphanesiyle **convert word to pdf**, **generate accessible pdf**, ve **export docx to pdf** işlemlerini tek, tekrarlanabilir bir iş akışında yapabilirsiniz.
@@ -210,8 +206,3 @@ C#’ta **save document as pdf** yaparken çıktının **accessible PDF** olmas�
 Bir sonraki adıma hazır mısınız? Su işaretleri eklemeyi, parola koruması koymayı ya da birden fazla PDF’i birleştirmeyi deneyin—Aspose.Words bu uzantıları da aynı kolaylıkla sunar. Sorunlarla karşılaşırsanız “Yaygın Tuzaklar” tablosuna geri dönün veya PDF/UA doğrulayıcısını çalıştırarak PDF’lerinizin uyumlu kalmasını sağlayın.
 
 Kodlamaktan keyif alın, ve PDF’leriniz her zaman güzel olsun *
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

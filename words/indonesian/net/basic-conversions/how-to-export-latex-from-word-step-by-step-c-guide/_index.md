@@ -25,10 +25,6 @@ title: Cara Mengekspor LaTeX dari Word – Panduan C# Langkah demi Langkah
 url: /id/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor LaTeX dari Word – Tutorial C# Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengekspor LaTeX dari Word** tanpa menyalin setiap persamaan secara manual? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan kode LaTeX yang mendasari persamaan yang tertanam dalam file `.docx`. Kabar baiknya? Dengan beberapa baris C# dan pustaka Aspose.Words, Anda dapat mengonversi Word ke TXT dan secara otomatis mengambil LaTeX.
@@ -217,8 +213,3 @@ Kami telah membahas **cara mengekspor latex** dari dokumen Word menggunakan Aspo
 Siap untuk tantangan berikutnya? Cobalah mengonversi seluruh folder makalah penelitian, atau kembangkan kode untuk menghasilkan laporan LaTeX lengkap yang mencakup teks dan persamaan. Langit adalah batasnya, dan kini Anda memiliki alat yang dapat diandalkan dalam kotak peralatan Anda.
 
 Selamat coding, semoga ekspor LaTeX Anda bebas error!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

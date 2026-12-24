@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Words Java：自定义缩放和视图选项综合指南
 
 ## 介绍
@@ -243,13 +236,3 @@ public class FeatureDisplayPageBoundaries {
 
 ## 结论
 在本指南中，您学习了如何使用 Aspose.Words for Java 自定义缩放比例、设置不同的缩放类型以及管理背景形状和页面边界等视觉元素。这些功能可让您以编程方式增强文档的呈现效果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

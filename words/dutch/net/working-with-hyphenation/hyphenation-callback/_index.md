@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbreking Callback
-
 
 ## Invoering
 
@@ -155,14 +148,3 @@ U kunt afbrekingswoordenboeken van verschillende onlinebronnen downloaden of ind
 
 ### Wat gebeurt er als een afbrekingswoordenboek ontbreekt?
 Als er een woordenboek ontbreekt, `RequestDictionary` methode genereert een uitzondering, die u kunt afhandelen om de gebruiker te informeren of een terugvaloptie te bieden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

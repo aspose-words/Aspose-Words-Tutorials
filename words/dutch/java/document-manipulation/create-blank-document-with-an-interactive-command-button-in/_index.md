@@ -52,10 +52,6 @@ title: Maak een leeg document met een interactieve opdrachtknop in Word met Java
 url: /nl/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg document met een interactieve opdrachtknop in Word met Java
 
 Als je een **leeg document** moet maken die een klikbare knop bevat, laat deze gids je precies zien hoe je dat doet met Aspose.Words for Java. Je leert een interactieve vorm te bouwen, een ActiveX‑knop toe te voegen, en uiteindelijk het Word‑bestand op te slaan — in een paar beknopte stappen.
@@ -227,8 +223,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe formuliervelden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [VBA‑project maken in Word‑document](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Nieuw Word‑document maken](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

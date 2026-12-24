@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bidang Formulir Bekerja Dengan Properti
 
 ## Perkenalan
@@ -130,14 +124,3 @@ Untuk dukungan, Anda dapat mengunjungi forum Aspose.Words [Di Sini](https://foru
 
 ### Di mana saya dapat menemukan dokumentasi untuk Aspose.Words untuk .NET?
 Anda dapat menemukan dokumentasi lengkapnya [Di Sini](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

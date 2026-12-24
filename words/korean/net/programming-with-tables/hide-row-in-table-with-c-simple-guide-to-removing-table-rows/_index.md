@@ -22,10 +22,6 @@ title: C#로 테이블 행 숨기기 – 테이블 행 제거를 위한 간단 �
 url: /ko/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테이블 행 숨기기 – 완전 C# 튜토리얼
 
 프로그래밍으로 Word 문서를 생성하면서 **테이블 행을 숨겨야** 할 때가 있나요? 여러분만 그런 것이 아닙니다—개발자들은 레이아웃을 깨뜨리지 않고 *행을 숨기는 방법*을 지속적으로 묻습니다. 좋은 소식은? 몇 줄의 C# 코드와 강력한 Aspose.Words 라이브러리만 있으면 행을 숨겨 최종 출력에서 사실상 제거하고, 코드를 깔끔하게 유지할 수 있습니다.
@@ -201,8 +197,3 @@ class HideRowInTableDemo
 다음 도전 과제에 준비가 되셨나요? 이 기술을 조건부 로직과 결합해 사용자 입력에 따라 행을 숨기거나, 특정 섹션이 자동으로 사라지는 동적 보고서를 생성해 보세요. 헤더, 푸터, 혹은 전체 섹션에서도 **Word에서 행 숨기기**를 탐구해 볼 수 있습니다.
 
 *hide row c#*에 대한 질문이 있거나 더 큰 워크플로에 통합하는 데 도움이 필요하면 아래 댓글을 남기거나 **Aspose.Words를 활용한 Word 테이블 조작** 관련 튜토리얼을 확인하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Java'da Aspose.Words kullanarak Word'den markdown dışa aktarma
 url: /tr/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten Markdown'ı Java ile Aspose.Words kullanarak nasıl dışa aktarılır
 
 Word'ü markdown olarak **dışa aktarmak** gerektiğinde ama görüntüler ya da bozuk dosyalarla ilgili engellerle karşılaştınız mı? Tek başınıza değilsiniz. Birçok projede geliştiriciler, bir `.docx` dosyasını statik site jeneratörleri, dokümantasyon akışları veya hatta sohbet botu bilgi tabanları için temiz markdown'a dönüştürmek zorundadır.  
@@ -292,10 +288,3 @@ Herhangi bir tuhaflıkla karşılaştıysanız veya ele almadığımız bir kull
 - [Aspose Words ile Docx Dosyalarını Adım Adım GUI ile Kurtarma](/words/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/)
 - [Docx'i Markdown'a Dönüştürme Java Rehberi ve Görüntü Çıkarma](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
 - [Word'den LaTeX Dışa Aktarma ve Docx'i Markdown'a Dönüştürme](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

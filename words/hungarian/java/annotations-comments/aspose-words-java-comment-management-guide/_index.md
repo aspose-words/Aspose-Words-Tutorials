@@ -12,12 +12,6 @@ url: /hu/java/annotations-comments/aspose-words-java-comment-management-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk megjegyzést Java-val az Aspose.Words segítségével
 
 A megjegyzések programozott kezelése egy Word‑dokumentumban olyan, mint egy labirintusban való navigálás, különösen, ha **hogyan adjunk megjegyzést java**‑ban tiszta, újrahasználható módon szeretnénk. Ebben az útmutatóban végigvezetünk a megjegyzések hozzáadásának, válaszolásnak, kiíratásnak, eltávolításnak, megjelölésnek „készként”, valamint az UTC időbélyegek kinyerésének teljes folyamatán – mindezt az Aspose.Words for Java segítségével. A végére már tudni fogod, **hogyan töröljük a megjegyzés‑válaszokat**, amikor rendet akarsz tenni a dokumentumban.
@@ -212,11 +206,3 @@ A: Iterálj a megjegyzésgyűjteményen, nyerd ki a tulajdonságokat (author, te
 **Utoljára frissítve:** 2025-11-25  
 **Tesztelve:** Aspose.Words for Java 25.3  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

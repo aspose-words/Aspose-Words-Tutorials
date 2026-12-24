@@ -54,10 +54,6 @@ title: แปลง docx เป็น txt และส่งออกสมก�
 url: /th/python/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX
 
 เคยต้องการ **convert docx to txt** แต่กังวลว่าสมการที่ซับซ้อนของคุณจะหายไปหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจอปัญหานี้เมื่อพยายามดึงข้อความธรรมดาจากไฟล์ Word ที่มี Office Math ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Python และ Aspose.Words คุณสามารถ **export equations from word** เป็น LaTeX ที่สะอาด แล้ว **save word as txt** โดยไม่สูญเสียสัญลักษณ์ใด ๆ
@@ -223,8 +219,3 @@ for filename in os.listdir(input_dir):
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
 - [บันทึกเอกสารเป็น Txt – ส่งออก Word Math เป็น LaTeX ใน C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

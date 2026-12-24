@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة علامة مائية نصية باستخدام خيارات محددة
 
 ## مقدمة
@@ -118,14 +112,3 @@ doc.Save(dataDir + "WorkWithWatermark.AddTextWatermarkWithSpecificOptions.docx")
 ### ماذا لو كنت بحاجة إلى علامة مائية شبه شفافة؟
 
 اضبط `IsSemitrasparent` الممتلكات إلى `true` لجعل العلامة المائية الخاصة بك شفافة إلى حد ما.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok nyomtatása oldalbeállítással
-
 
 ## Bevezetés
 
@@ -100,14 +93,3 @@ Természetesen! Megadhat egy adott nyomtatót a következő használatával: `se
 ### Hogyan menthetem el a kinyomtatott dokumentumot PDF formátumban?
 
 A kinyomtatott dokumentum PDF formátumban történő mentéséhez az Aspose.Words for Java segítségével mentheti el a dokumentumot PDF fájlként nyomtatás után.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

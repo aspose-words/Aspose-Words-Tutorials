@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde İşaretlenmiş Metni Kopyala
 
 ## giriiş
@@ -130,14 +124,3 @@ Belirli bir sınır yoktur, ancak çok büyük belgelerde performans değişebil
 
 ### Farklı Word belge biçimleri arasında metin kopyalayabilir miyim?
 Evet, Aspose.Words çeşitli Word formatlarını destekler ve yöntem bu formatlarda çalışır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

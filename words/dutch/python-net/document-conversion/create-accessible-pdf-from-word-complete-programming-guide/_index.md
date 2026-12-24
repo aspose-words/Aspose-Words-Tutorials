@@ -31,10 +31,6 @@ title: Maak een toegankelijke PDF vanuit Word – Complete programmeergids
 url: /nl/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegankelijke PDF maken vanuit Word – Complete Programmeergids
 
 Heb je je ooit afgevraagd hoe je **toegankelijke PDF**‑bestanden rechtstreeks uit een Word‑document kunt maken zonder eindeloos door instellingen te moeten zoeken? Je bent niet de enige—toegankelijkheid is een must, vooral voor juridische, educatieve of zakelijke content die moet voldoen aan de PDF/UA‑1‑normen. In deze gids lopen we stap voor stap door het converteren van een `.docx` naar een volledig conforme PDF.
@@ -171,8 +167,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

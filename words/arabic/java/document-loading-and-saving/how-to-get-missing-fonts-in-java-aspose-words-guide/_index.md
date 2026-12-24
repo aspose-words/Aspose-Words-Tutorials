@@ -22,12 +22,6 @@ title: كيفية الحصول على الخطوط المفقودة في جاف�
 url: /ar/java/document-loading-and-saving/how-to-get-missing-fonts-in-java-aspose-words-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تحصل على الخطوط المفقودة في جافا – دليل Aspose.Words
 
 هل فتحت مستند Word في جافا ورأيت استبدالات خطوط غريبة وتساءلت **كيف تحصل على الخطوط المفقودة**؟ لست الأول الذي يواجه هذه المفاجأة. في العديد من تطبيقات المؤسسات، يمكن لتحذيرات الخطوط المفقودة أن تفسد الدقة البصرية للتقارير أو العقود أو المواد التسويقية.
@@ -241,8 +235,3 @@ public class MissingFontDetector {
 الخطوات التالية؟ حاول تضمين الخطوط المستبدلة مباشرةً في المستند (`doc.getFontInfos().add(...)`) بحيث يكون الملف النهائي مستقلًا تمامًا، أو دمج تقرير التحذير في لوحة مراقبة. يمكنك أيضًا استكشاف مواضيع ذات صلة مثل **document processing Java**، **Aspose.Words font substitution warning**، و **Java LoadOptions warning callback** لتعميق خبرتك.
 
 برمجة سعيدة، ولتظهر مستنداتك دائمًا بالخطوط التي تتوقعها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

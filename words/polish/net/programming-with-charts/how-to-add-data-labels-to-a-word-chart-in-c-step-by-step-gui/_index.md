@@ -61,10 +61,6 @@ title: Jak dodać etykiety danych do wykresu w Wordzie w C# – przewodnik krok 
 url: /pl/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać etykiety danych do wykresu Word w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **jak dodać etykiety danych** do wykresu znajdującego się w dokumencie Word, ten przewodnik pokaże Ci dokładny kod, który musisz uruchomić. Zobaczysz, jak edytować właściwości wykresu, wyśrodkować etykiety danych, wyświetlić procenty w wykresie oraz dostosować etykiety danych do dowolnego scenariusza.
@@ -245,8 +241,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

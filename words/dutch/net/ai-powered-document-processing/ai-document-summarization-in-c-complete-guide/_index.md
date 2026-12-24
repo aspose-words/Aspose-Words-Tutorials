@@ -57,10 +57,6 @@ title: AI-documentensamenvatting in C# – volledige gids
 url: /nl/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI-documentensamenvatting in C# – volledige gids
 
 Als je **ai document summarization** nodig hebt voor een Word‑bestand, laat deze tutorial je zien hoe je dat in C# van begin tot eind doet. Je leert hoe je een **docx‑bestand laadt**, samenvattingsopties configureert en vervolgens OpenAI of Google aanroept om **summarize text openai**‑stijl of **summarize docx google**‑stijl te gebruiken.
@@ -254,8 +250,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

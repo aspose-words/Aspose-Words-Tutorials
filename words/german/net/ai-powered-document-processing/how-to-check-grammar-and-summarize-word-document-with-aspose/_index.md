@@ -24,10 +24,6 @@ title: Wie man Grammatik prüft und ein Word‑Dokument mit Aspose.Words KI zusa
 url: /de/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Grammatik prüft und ein Word‑Dokument mit Aspose.Words AI zusammenfasst
 
 Haben Sie sich schon einmal gefragt, **wie man Grammatik** in einem Word‑Dokument prüft, ohne die Datei an einen Drittanbieter zu senden? Vielleicht benötigen Sie außerdem schnell eine Zusammenfassung für einen Bericht — ein klassisches Entwickler‑Dilemma, oder? In diesem Tutorial lösen wir beide Probleme gleichzeitig: Wir verwenden Aspose.Words AI, um **Grammatik zu prüfen**, und anschließend **das Word‑Dokument zusammenzufassen**, alles aus einer einfachen C#‑Konsolen‑App.
@@ -252,8 +248,3 @@ Sie haben nun ein solides End‑to‑End‑Beispiel, wie **how to check grammar*
 Bereit für den nächsten Schritt? Tauschen Sie den lokalen Endpunkt gegen ein cloud‑basiertes Modell aus, experimentieren Sie mit benutzerdefinierten Prompts für detailliertere Zusammenfassungen oder verketten Sie die Grammatikprüfung mit einer automatischen Korrekturroutine. Der Himmel ist die Grenze, wenn Sie Aspose.Words mit moderner KI kombinieren.
 
 Viel Spaß beim Coden und vergessen Sie nicht, Ihre Ergebnisse in den Kommentaren zu teilen! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

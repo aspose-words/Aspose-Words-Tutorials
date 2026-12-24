@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件浮水印和頁面設置
 
 ## 介紹
@@ -149,14 +143,3 @@ doc.getFirstSection().getPageSetup().setPageStartingNumber(5);
 在本詳盡的指南中，我們探索了使用 Aspose.Words for Java 進行文件浮水印和頁面設定的藝術。借助所提供的原始程式碼片段和見解，您現在擁有了巧妙地操作和格式化文件的工具。 Aspose.Words for Java 可讓您建立符合您特定要求的專業品牌文件。
 
 掌握文件操作對於開發人員來說是一項寶貴的技能，而 Aspose.Words for Java 是您在此旅程中值得信賴的伙伴。立即開始建立令人驚嘆的文檔！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

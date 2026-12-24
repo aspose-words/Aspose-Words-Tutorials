@@ -13,12 +13,6 @@ url: /ar/java/document-operations/aspose-words-java-handling-exceptions-formats/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من التوقيع الرقمي ومعالجة الاستثناءات والصيغ باستخدام Aspose.Words for Java
 
 ## مقدمة
@@ -255,11 +249,3 @@ for (Shape shape : (Iterable<Shape>) shapes) {
 **آخر تحديث:** 2026-02-06  
 **تم الاختبار مع:** Aspose.Words 25.3 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

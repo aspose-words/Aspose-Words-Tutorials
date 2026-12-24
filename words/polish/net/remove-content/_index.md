@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument Word - Jak usunąć zawartość
 
 Usuń zawartość z dokumentu poprowadzi Cię krok po kroku, aby zrozumieć, jak używać biblioteki Aspose.Words do usuwania określonej zawartości, takiej jak tekst, obrazy lub tabele, z dokumentu Word. Dowiesz się, jak używać funkcji wyszukiwania i usuwania Aspose.Words, aby uprościć proces manipulacji dokumentem i poprawić automatyzację zadań.
@@ -29,13 +23,3 @@ Niezależnie od tego, czy musisz manipulować, tworzyć, konwertować lub genero
 | [Usuń stopki w dokumencie Word](./remove-footers/) Dowiedz się, jak usuwać stopki z dokumentów Word za pomocą Aspose.Words dla platformy .NET dzięki temu kompleksowemu przewodnikowi krok po kroku. |
 | [Usuń spis treści w dokumencie Word](./remove-table-of-contents/) | Dowiedz się, jak usunąć spis treści z dokumentu programu Word za pomocą Aspose.Words dla platformy .NET. |
 | [Jak wywołać LLM w C# – Kompletny przewodnik z modelem lokalnym](./how-to-call-llm-in-c-complete-guide-with-local-model/) | Dowiedz się, jak wywołać modele językowe w C# przy użyciu lokalnego modelu, krok po kroku. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 아시아 문자 단락 간격 및 들여쓰기 변경
 
 ## 소개
@@ -115,15 +109,3 @@ doc.Save(dataDir + "DocumentFormatting.ChangeAsianParagraphSpacingAndIndents.doc
 
 ### 문제가 발생하거나 궁금한 점이 있으면 어떻게 해야 하나요?
 문제가 발생하거나 추가 질문이 있는 경우 [Aspose.Words 지원 포럼](https://forum.aspose.com/c/words/8) 도움을 구할 수 있는 좋은 곳입니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

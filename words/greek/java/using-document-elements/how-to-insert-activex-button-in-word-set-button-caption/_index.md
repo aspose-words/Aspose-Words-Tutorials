@@ -35,10 +35,6 @@ title: Πώς να εισαγάγετε κουμπί ActiveX στο Word – Ο�
 url: /el/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εισάγετε Κουμπί ActiveX στο Word – Ορισμός Ετικέτας Κουμπιού
 
 Έχετε αναρωτηθεί ποτέ **πώς να εισάγετε ActiveX** ελέγχους σε ένα αρχείο Word χωρίς να ανοίξετε το UI; Δεν είστε ο μόνος. Σε πολλές επιχειρησιακές εφαρμογές χρειάζεστε ένα κλικ‑κουμπί που εκτελεί μια μακροεντολή, και η προγραμματιστική προσθήκη του εξοικονομεί ώρες. Αυτός ο οδηγός σας δείχνει ακριβώς **πώς να εισάγετε ActiveX** CommandButton χρησιμοποιώντας το Aspose.Words for Java, και—ναι—πώς να **ορίσετε την ετικέτα του κουμπιού** ώστε ο χρήστης να ξέρει τι να κάνει κλικ.
@@ -225,8 +221,3 @@ public class ActiveXButtonDemo {
 - [Εισαγωγή Σχημάτων σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Εισαγωγή Ενσωματωμένης Εικόνας σε Έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Εισαγωγή Εικόνας στην Κεφαλίδα Εγγράφου Word | Aspose.Words για .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

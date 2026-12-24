@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java によるドキュメントのセキュリティと最適化の習得
 
 ## 導入
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## 実用的な応用
 1. **機密レポートの安全な共有:** パスワード保護を使用して、機密性の高いビジネス レポートに許可された担当者のみがアクセスできるようにします。
 2. **共同編集ワークフロー:** チーム設定でシームレスなドキュメントのレビューと承認を行うために、ルーティング スリップ データを保存します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

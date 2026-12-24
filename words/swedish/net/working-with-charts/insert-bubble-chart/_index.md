@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga ett bubbeldiagram i Word med hjälp av Aspose.Words
 
 Lägg enkelt till ett bubbeldiagram i ditt Word-dokument med Aspose.Words för .NET! Den här guiden guidar dig genom hur du skapar ett nytt dokument, infogar ett bubbeldiagram, lägger till dataserier med X-, Y- och storleksvärden och sparar dokumentet. Med Aspose.Words har det aldrig varit enklare att hantera Word-dokument programmatiskt.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 
 1. Ladda ner Aspose.Words för .NET  
@@ -46,12 +34,3 @@ Lägg enkelt till ett bubbeldiagram i ditt Word-dokument med Aspose.Words för .
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

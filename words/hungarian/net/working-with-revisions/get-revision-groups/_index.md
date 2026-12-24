@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revíziós csoportok beszerzése
 
 ## Bevezetés
@@ -110,14 +104,3 @@ Igen, kaphatsz támogatást az Aspose közösségtől [itt](https://forum.aspose
 ### Hogyan vásárolhatom meg az Aspose.Words .NET-hez készült verziót?
 
 Az Aspose.Words .NET-hez is megvásárolható. [itt](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

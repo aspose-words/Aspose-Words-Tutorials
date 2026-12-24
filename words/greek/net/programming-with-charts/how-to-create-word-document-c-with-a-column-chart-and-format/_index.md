@@ -56,10 +56,6 @@ title: Πώς να δημιουργήσετε έγγραφο Word σε C# με �
 url: /el/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έγγραφο Word C# με ένα γράφημα στήλης και μορφοποιημένες ετικέτες
 
 Αν χρειάζεστε **create Word document C#** που περιλαμβάνει ένα γράφημα, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε πώς να εισάγετε ένα **column chart**, να τοποθετήσετε την ετικέτα δεδομένων του και να εμφανίσετε τις τιμές της ετικέτας—όλα με το Aspose.Words for .NET.
@@ -208,8 +204,3 @@ label.Font.Color = System.Drawing.Color.DarkBlue;
 - [Εισαγωγή γραφήματος στήλης στο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Εισαγωγή απλού γραφήματος στήλης στο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Εισαγωγή γραφήματος περιοχής σε έγγραφο Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

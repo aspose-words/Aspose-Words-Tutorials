@@ -38,10 +38,6 @@ title: 將 docx 另存為 txt – 完整的 Word 方程式匯出指南
 url: /zh-hant/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – 完整指南：匯出 Word 公式
 
 有沒有想過如何 **save docx as txt** 同時保留那些討厭的數學公式？你並非唯一遇到這個問題的人。許多開發者在需要純文字輸出卻仍想保留可用的公式時，常常卡住。
@@ -241,8 +237,3 @@ if __name__ == "__main__":
 以下教學與本指南緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

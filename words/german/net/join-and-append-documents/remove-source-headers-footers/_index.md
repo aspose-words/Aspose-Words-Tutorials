@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quellkopfzeilen und -fußzeilen entfernen
 
 ## Einführung
@@ -107,15 +101,3 @@ Ja, mit Aspose.Words für .NET können Sie Kopf- und Fußzeilen entfernen und gl
 
 ### Wo finde ich weitere Ressourcen und Support für Aspose.Words für .NET?
 Besuchen Sie die [Aspose.Words für .NET-Dokumentation](https://reference.aspose.com/words/net/) für detaillierte API-Referenzen und Beispiele.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

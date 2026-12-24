@@ -38,10 +38,6 @@ title: Hogyan hozhatunk létre strukturált dokumentum címkét Java-ban az Aspo
 url: /hu/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre strukturált dokumentum címkét Java‑ban az Aspose.Words segítségével
 
 Ha **strukturált dokumentum címkét** (structured document tag) szeretne létrehozni egy Word‑fájlban, ez az útmutató pontosan megmutatja, hogyan teheti meg Java‑val. Megtanulja, hogyan **adjon hozzá egyszerű szöveges tartalomvezérlőt**, hogyan adjon neki barátságos címet, és hogyan **mentse a Word‑dokumentumot egy meghatározott mappába** – mindezt néhány tömör lépésben.
@@ -212,7 +208,6 @@ Nyugodtan kísérletezzen különböző címketípusokkal, címekkel és fájlhe
 
 ---
 
-
 ## Mit érdemes még tanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden erőforrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
@@ -220,8 +215,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Create New Word Document – Step‑by‑Step Guide to Adding a Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [Create word document with a plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

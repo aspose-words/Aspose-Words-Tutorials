@@ -7,12 +7,7 @@ weight: 13
 url: /el/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση ετικετών δομημένων εγγράφων (SDT) για δομημένα δεδομένα
-
 
 ## Εισαγωγή στις ετικέτες δομημένων εγγράφων (SDT)
 
@@ -160,9 +155,3 @@ url: /el/python-net/document-combining-and-comparison/document-sdts/
 ### Πώς μπορώ να αφαιρέσω ένα SDT από ένα έγγραφο;
 
 Μπορείτε να αφαιρέσετε ένα SDT από ένα έγγραφο επιλέγοντας το SDT και πατώντας το πλήκτρο "Delete" ή χρησιμοποιώντας την κατάλληλη μέθοδο στο Aspose.Words API.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

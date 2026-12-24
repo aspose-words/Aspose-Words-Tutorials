@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feltételes formázás definiálása
 
 ## Bevezetés
@@ -128,14 +122,3 @@ Bár ez az oktatóanyag a táblázatokra összpontosít, az Aspose.Words for .NE
 
 ### Automatizálhatom a feltételes formázást nagy dokumentumokhoz?
 Igen, automatizálhatja a folyamatot ciklusok és feltételek használatával a kódjában, így hatékonnyá teheti a nagy dokumentumok kezelését.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

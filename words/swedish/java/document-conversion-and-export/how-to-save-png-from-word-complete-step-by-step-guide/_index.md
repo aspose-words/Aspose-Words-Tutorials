@@ -60,10 +60,6 @@ title: Hur man sparar PNG från Word – Komplett steg‑för‑steg‑guide
 url: /sv/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar PNG från Word – Komplett steg‑för‑steg‑guide
 
 Har du någonsin undrat **how to save PNG** direkt från ett Word‑dokument utan att krångla med tredjeparts‑konverterare? Du är inte ensam. I många projekt—tänk automatiserad rapportgenerering eller batch‑bearbetning av kontrakt—behöver du ett pålitligt sätt att omvandla `.docx`‑filer till skarpa PNG‑bilder. Den goda nyheten? Med några rader Java och Aspose.Words kan du **convert Word to PNG**, välja exakt vilka sidor du vill ha, och till och med ordna utdata i en **horizontal strip layout**.
@@ -223,8 +219,3 @@ Om du stöter på problem, lämna en kommentar nedan eller kolla Asposes officie
 - [Hur man konverterar DOCX till PNG i Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Hur man ställer in DPI vid konvertering av Word till PNG – Komplett C#‑guide](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

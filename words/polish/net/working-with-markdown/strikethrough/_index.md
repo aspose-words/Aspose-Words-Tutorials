@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przekreślenie
 
 ## Wstęp
@@ -85,14 +79,3 @@ Możesz uzyskać wsparcie od społeczności Aspose i ekspertów na [forum wsparc
 
 ### Czy mogę zastosować inne opcje formatowania tekstu, używając Aspose.Words dla .NET?
 Oczywiście! Aspose.Words dla .NET obsługuje szeroki zakres opcji formatowania tekstu, w tym pogrubienie, kursywę, podkreślenie i wiele innych.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

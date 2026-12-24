@@ -62,10 +62,6 @@ title: 如何使用 C# 與 Aspose.Words 隱藏 Word 中的圖形
 url: /zh-hant/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中使用 C# 和 Aspose.Words 隱藏圖形
 
 如果您需要在 Word 中隱藏圖形，同時保留圖形在文件結構中的存在，本教程將逐步說明如何操作。使用 Aspose.Words for .NET，您可以插入矩形圖形、將其隱藏，並仍保留其位置以供後續處理。
@@ -258,8 +254,3 @@ A: 轉換為 PDF 時，預設會省略隱藏的圖形，與 Word 的渲染行為
 
 - [在 Word 文件中使用 Aspose.Words for .NET 插入圖形](/words/english/net/working-with-shapes/insert-shape/)
 - [使用 Aspose.Words for .NET 在 Word 文件中建立群組圖形](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

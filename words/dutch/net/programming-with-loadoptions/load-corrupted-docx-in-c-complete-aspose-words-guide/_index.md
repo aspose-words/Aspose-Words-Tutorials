@@ -22,10 +22,6 @@ title: Beschadigd DOCX laden in C# – Complete Aspose.Words-gids
 url: /nl/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beschadigd DOCX laden – Complete Aspose.Words-gids
 
 Heb je ooit geprobeerd om **corrupt docx** te laden en zag je je app meteen crashen? Het is een frustrerende ervaring—vooral wanneer de rest van het bestand perfect in orde is. Het goede nieuws? Aspose.Words geeft je fijnmazige controle over hoe je met beschadigde delen omgaat, zodat je nog steeds kunt extraheren wat bruikbaar is.
@@ -296,8 +292,3 @@ Gewapend met deze kennis kun je een potentieel fatale fout omzetten in een elega
 Heb je vragen of een lastig bestand dat niet meewerkt? Laat een reactie achter hieronder, en we lossen het samen op. Veel programmeerplezier!
 
 ![Diagram van de workflow voor het laden van een beschadigd docx](/images/load-corrupted-docx-workflow.png "workflowdiagram voor het laden van een beschadigd docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

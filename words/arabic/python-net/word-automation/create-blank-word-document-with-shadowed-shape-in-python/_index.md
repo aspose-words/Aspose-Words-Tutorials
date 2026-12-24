@@ -36,10 +36,6 @@ title: إنشاء مستند Word فارغ مع شكل مظلَّل في باي�
 url: /ar/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ مع شكل مظلّل في Python
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** وإضافة رسم مخصص، فإن هذا الدليل يغطي ما تحتاجه. سنستعرض كيفية **إدراج شكل في Word**، وتطبيق **شكل ظل خارجي**، وأخيرًا **حفظه كملف PDF باستخدام Python**.
@@ -194,8 +190,3 @@ PDF generated at: output/shape_with_shadow.pdf
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

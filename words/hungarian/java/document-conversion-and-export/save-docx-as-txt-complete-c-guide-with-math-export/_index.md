@@ -24,10 +24,6 @@ title: docx mentése txt formátumba – Teljes C# útmutató matematikai export
 url: /hu/java/document-conversion-and-export/save-docx-as-txt-complete-c-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Complete C# Guide with Math Export
 
 Valaha is szükséged volt **save docx as txt** funkcióra, de nem tudtad, hogyan tartsd meg az egyenleteket? Nem vagy egyedül. Sok fejlesztő elakad, amikor a sima szöveg kimenet vagy eltávolítja a matematikát, vagy elrontja a speciális karaktereket.  
@@ -204,8 +200,3 @@ Most már pontosan tudod, hogyan **save docx as txt** úgy, hogy megőrzöd az e
 Futtasd a kódot, kísérletezz a három export móddal, majd lépj tovább olyan feladatokra, mint a **save word as text** tömeges konverziós csővezetékekhez vagy a kimenet keresőindexbe való betáplálásához.  
 
 Ha bármilyen akadályba ütközöl – legyen az hiányzó NuGet csomag vagy váratlan Unicode karakter – írj egy megjegyzést alul. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabajar con opciones de resumen
 
 ## Introducción
@@ -124,14 +118,3 @@ Sí, ya que el modelo de IA requiere una llamada API que depende de una conexió
 
 ### ¿Qué hacer si encuentro problemas?
 Si tiene algún problema o tiene preguntas, visite el [foro de soporte](https://forum.aspose.com/c/words/8/) para ayuda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

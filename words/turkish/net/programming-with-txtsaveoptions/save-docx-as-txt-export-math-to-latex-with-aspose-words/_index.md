@@ -24,10 +24,6 @@ title: docx'i txt olarak kaydet – Aspose.Words ile Matematiği LaTeX'e dışa 
 url: /tr/net/programming-with-txtsaveoptions/save-docx-as-txt-export-math-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx dosyasını txt olarak kaydet – Aspose.Words ile Matematiği LaTeX'e Dışa Aktar
 
 Hiç **docx dosyasını txt olarak kaydet**mek isterken şık denklemlerinizin kaybolacağından endişe duydunuz mu? Tek başınıza değilsiniz—geliştiriciler sürekli olarak “docx'i txt'ye dönüştürürken matematiği nasıl kaybetmem?” sorusunu soruyor. İyi haber şu ki Aspose.Words bu işi çocuk oyuncağı haline getiriyor. Sadece birkaç satır C# kodu ile **docx'i txt'ye dönüştürebilir** ve her Office Math nesnesini LaTeX olarak render edebilirsiniz.
@@ -184,8 +180,3 @@ Artık **docx dosyasını txt olarak kaydederken** her denklemi LaTeX olarak kor
 Sırada ne var? Eğer düz‑metin matematik (Unicode) istiyorsanız `OfficeMathExportMode` değerini değiştirin, ya da üretilen `.txt` dosyasını statik site jeneratörüne borulayarak dokümantasyon oluşturun. Bir `foreach` döngüsüyle bir klasördeki tüm Word dosyalarını toplu işleyebilir, otomatik raporlama pipeline'ları için mükemmel bir çözüm elde edebilirsiniz.
 
 **Matematiği başka formatlarda nasıl dışa aktaracağınız** hakkında sorularınız varsa ya da bu kodu bir ASP.NET Core servisine entegre etme konusunda yardıma ihtiyacınız varsa, aşağıya yorum bırakın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

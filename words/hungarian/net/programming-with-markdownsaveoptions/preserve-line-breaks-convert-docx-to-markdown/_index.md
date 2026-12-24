@@ -24,10 +24,6 @@ title: 'Sortörések megőrzése: DOCX konvertálása Markdownba'
 url: /hu/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok megtartása: DOCX konvertálása Markdownra
 
 Valaha is szükséged volt **sorok megtartására**, amikor DOCX fájlt konvertálsz Markdownra? Gyakori probléma—a gyönyörű Word dokumentumod egy szöveggé válik, és a szándékosan üres sorok eltűnnek. A jó hír? Néhány egyszerű beállítással megőrizheted minden sortörést, még az üres bekezdéseket is.
@@ -223,8 +219,3 @@ A mentés előtt futtatva ez a kód biztosítja, hogy a konverzió pontosan a v�
 ## Gyakori hibák és pro tippek
 
 - **Pitfall:** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

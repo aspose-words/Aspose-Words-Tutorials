@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengaturan Halaman Berbeda
 
 ## Perkenalan
@@ -145,15 +139,3 @@ Ya, itu `ImportFormatMode.KeepSourceFormatting` opsi memastikan bahwa gaya dari 
 
 ### Di mana saya bisa mendapatkan bantuan lebih lanjut dengan Aspose.Words?
 Lihat di sini [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/) atau kunjungi mereka [forum dukungan](https://forum.aspose.com/c/words/8) untuk bantuan lebih lanjut.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: การจัดกลุ่มรูปร่างใน Word – ค
 url: /th/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดกลุ่มรูปร่างใน Word – คู่มือการเขียนโปรแกรมอย่างครบถ้วน
 
 หากคุณต้องการ **จัดกลุ่มรูปร่างใน Word** คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมดด้วย Java และ Aspose.Words คุณจะได้เรียนรู้วิธี **สร้างเอกสาร Word เปล่า**, **สร้างรูปร่างสี่เหลี่ยม**, **กำหนดขนาดของรูปร่าง**, และสุดท้าย **จัดกลุ่มหลายรูปร่าง** ให้ทำงานเป็นอ็อบเจกต์เดียว
@@ -228,8 +224,3 @@ public class GroupShapesDemo {
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

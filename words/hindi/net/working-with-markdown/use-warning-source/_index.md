@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चेतावनी स्रोत का उपयोग करें
 
 ## परिचय
@@ -114,14 +108,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों के साथ �
 
 ### मैं Aspose.Words का उपयोग करके किसी दस्तावेज़ को विभिन्न प्रारूपों में कैसे सहेज सकता हूँ?
 आप किसी दस्तावेज़ को विभिन्न प्रारूपों (जैसे DOCX, PDF, Markdown) में सहेज सकते हैं `Save` की विधि `Document` क्लास में, वांछित प्रारूप को पैरामीटर के रूप में निर्दिष्ट करना।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Crear documento de Word en blanco y agregar sombra a la forma en Python
 url: /es/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento Word en blanco y agregar sombra a una forma en Python
 
 Si necesitas **crear un documento Word en blanco** con Aspose.Words para Python, esta guía te muestra los pasos exactos. También descubrirás **cómo agregar sombra** a una forma, **aplicar efecto de sombra**, y **cambiar la opacidad de la sombra** para un aspecto profesional.
@@ -207,8 +203,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear documento Word en blanco y agregar sombra a una forma – Guía completa en Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [Cómo agregar sombra a una forma de Word usando Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Agregar sombra a una forma en Word con Python – Guía completa](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

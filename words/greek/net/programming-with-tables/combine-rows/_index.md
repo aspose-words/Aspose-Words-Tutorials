@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συνδυασμός γραμμών
 
 ## Εισαγωγή
@@ -121,14 +115,3 @@ doc.Save(dataDir + "WorkingWithTables.CombineRows.docx");
 ### Πού μπορώ να βρω βοήθεια αν αντιμετωπίσω προβλήματα;
 
 Ο [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8) είναι ένα εξαιρετικό μέρος για να λάβετε βοήθεια και να βρείτε λύσεις σε συνηθισμένα προβλήματα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

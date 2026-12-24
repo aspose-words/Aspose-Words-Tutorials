@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書の包括的な目次を作成する
-
 
 ## 目次の紹介
 
@@ -104,14 +97,3 @@ Aspose.Words for Python を使用して包括的な目次を作成すると、�
 ### 文書から目次を削除するにはどうすればよいですか?
 
 目次を削除する場合は、目次を含むセクションを削除するだけです。変更を反映するために、残りのページ番号を更新することを忘れないでください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

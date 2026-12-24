@@ -24,10 +24,6 @@ title: How to Detect Fonts in Java Word Documents – Complete Guide
 url: /java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Detect Fonts in Java Word Documents – Complete Guide
 
 Ever wondered **how to detect fonts** in a Word file while you’re writing Java code? You’re not the only one—missing fonts can turn a perfectly formatted report into a garbled mess, and most developers only discover the problem after the document is already out in the wild.  
@@ -226,8 +222,3 @@ You now know **how to detect fonts** in Java Word documents, how to **check miss
 Next, try extending the helper method to automatically embed fallback fonts or generate a report for your QA team. You might also explore Aspose.Words’ **font substitution tables** for more granular control.  
 
 Happy coding, and may all your documents render exactly as you intended!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

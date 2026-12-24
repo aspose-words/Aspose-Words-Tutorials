@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni intervallo di pagine Tiff
 
 ## Introduzione
@@ -114,14 +108,3 @@ Sì, puoi usare Aspose.Words per aggiungere annotazioni o filigrane al tuo docum
 ### Quali altri formati di immagine sono supportati da Aspose.Words per .NET?
 
 Aspose.Words per .NET supporta un'ampia gamma di formati immagine, tra cui PNG, JPEG, BMP e GIF. È possibile specificare il formato desiderato nel `ImageSaveOptions`.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

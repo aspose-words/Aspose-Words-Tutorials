@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Печать и рендеринг документов
-
 
 ## Введение в Aspose.Words для Java
 
@@ -95,14 +88,3 @@ Aspose.Words for Java — мощный инструмент для печати 
 ### Где я могу найти больше примеров и документации?
 
 Для получения дополнительных примеров и подробной документации посетите [Документация Aspose.Words для Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

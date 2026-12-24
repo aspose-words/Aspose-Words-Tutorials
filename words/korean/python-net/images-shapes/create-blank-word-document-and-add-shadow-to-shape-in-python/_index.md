@@ -35,10 +35,6 @@ title: Python으로 빈 워드 문서를 만들고 도형에 그림자 추가
 url: /ko/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 빈 워드 문서를 만들고 도형에 그림자 추가하기
 
 If you need to **create blank word document** with Aspose.Words for Python, this guide shows you the exact steps. You’ll also discover **how to add shadow** to a shape, **apply shadow effect**, and **change shadow opacity** for a professional look.
@@ -205,8 +201,3 @@ The following tutorials cover closely related topics that build on the technique
 - [빈 워드 문서 만들기 및 도형에 그림자 추가 – 전체 Python 가이드](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [Python을 사용하여 Word 도형에 그림자 추가 방법](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Python으로 Word 도형에 그림자 추가 – 완전 가이드](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

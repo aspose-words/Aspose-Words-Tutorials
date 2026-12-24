@@ -37,10 +37,6 @@ title: Tartalomvezérlő hozzáadása Word-dokumentumhoz az Aspose.Words segíts
 url: /hu/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomvezérlő hozzáadása Word dokumentumban az Aspose.Words segítségével
 
 Ha programozott módon **tartalomvezérlő hozzáadása Word dokumentumban**-ot kell hozzáadnia egy Word dokumentumhoz, ez a bemutató pontosan megmutatja, hogyan teheti ezt meg az Aspose.Words for .NET segítségével. Akár dokumentum‑generálási szolgáltatást épít, akár űrlapkészítést automatizál, megtanulja, hogyan szúrjon be egy egyszerű szöveges Structured Document Tag (SDT) elemet, és adjon neki egy jelentős címet.
@@ -227,8 +223,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Tartalom hozzáadása Document Builder-rel az Aspose.Words for .NET-ben](/words/english/net/add-content-using-document-builder/)
 - [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Word dokumentum létrehozása táblázattal az Aspose.Words segítségével](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

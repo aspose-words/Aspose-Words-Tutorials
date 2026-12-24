@@ -9,12 +9,6 @@ url: /th/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิคอลัมน์โดยใช้ Aspose.Words สำหรับ Java
 
 ในบทเรียนนี้คุณจะ **สร้างแผนภูมิคอลัมน์** ภายในเอกสาร Word โดยตรงด้วย Aspose.Words สำหรับ Java เราจะอธิบายการสร้างประเภทแผนภูมิต่าง ๆ การเพิ่มหลายซีรีส์ การจัดรูปแบบป้ายข้อมูลของแผนภูมิ การเปลี่ยนประเภทแกน และแม้กระทั่งการซ่อนแกนของแผนภูมิเมื่อคุณต้องการรูปลักษณ์ที่เรียบง่าย สุดท้ายคุณจะได้วิธีการที่พร้อมใช้งานในระดับผลิตภัณฑ์สำหรับฝังแผนภูมิที่มีความสมบูรณ์ในเอกสารของคุณ
@@ -178,11 +172,3 @@ doc.save("Your Directory Path" + "WorkingWithCharts.NumberFormatForAxis.docx");
 **อัปเดตล่าสุด:** 2025-12-13  
 **ทดสอบกับ:** Aspose.Words สำหรับ Java 24.12 (ล่าสุด)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Uložte Word jako PDF s Aspose.Words – Kompletní Java průvodce
 url: /cs/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save word as pdf – Kompletní Java tutoriál s Aspose.Words
 
 Už jste někdy potřebovali **uložit word jako pdf**, ale výsledek byl rozmazaný u každého plovoucího obrázku nebo textového pole? Nejste v tom sami. V mnoha projektech, zejména při automatickém generování reportů, je rozvržení tvarů rozhodujícím faktorem.
@@ -197,8 +193,3 @@ Odtud můžete zkoumat pokročilejší scénáře **aspose convert word pdf** 
 Vyzkoušejte to, pohrávejte si s nastavením `ExportFloatingShapesAsInlineTag` a sledujte, jak se výstup mění. Pokud narazíte na okrajové případy, fóra komunity Aspose a API reference jsou skvělá místa, kde se zeptat na další otázky.
 
 Šťastné programování a užívejte si převod Word dokumentů do dokonalých PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

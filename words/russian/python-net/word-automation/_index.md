@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматизация слова
 
 ## Учебники по автоматизации Word с использованием Aspose.Words для Python
@@ -42,13 +36,3 @@
 Узнайте, как автоматизировать проверку и исправление грамматики в документах с помощью Aspose.Words для Python.
 ### [Создать пустой документ Word с теневой фигурой в Python](./create-blank-word-document-with-shadowed-shape-in-python/)
 Создайте пустой документ Word и добавьте в него форму с тенью, используя Aspose.Words для Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

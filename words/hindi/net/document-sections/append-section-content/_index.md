@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ों में सामग्री जोड़ें और जोड़ें
 
 .NET के लिए Aspose.Words .NET अनुप्रयोगों में Word दस्तावेज़ बनाने, हेरफेर करने और बदलने के लिए एक शक्तिशाली लाइब्रेरी है। यह उदाहरण दर्शाता है कि Word दस्तावेज़ में एक अनुभाग से दूसरे अनुभाग में सामग्री को कैसे जोड़ा और जोड़ा जाए। सरल और सहज API का उपयोग करके, आप अनुभागों में हेरफेर कर सकते हैं, सामग्री को मर्ज कर सकते हैं, और उन्नत दस्तावेज़ संपादन कार्य निर्बाध रूप से कर सकते हैं। चाहे आप स्वचालन वर्कफ़्लो बना रहे हों या कस्टम दस्तावेज़ संपादक, Aspose.Words आपकी विकास प्रक्रिया को सरल बनाता है।  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 
 .NET के लिए Aspose.Words का उपयोग करने के लिए, इन चरणों का पालन करें:  
@@ -51,16 +39,6 @@
      ```  
    - मूल्यांकन या परीक्षण के लिए, आप अनुरोध कर सकते हैं [निःशुल्क अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).  
 
-
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

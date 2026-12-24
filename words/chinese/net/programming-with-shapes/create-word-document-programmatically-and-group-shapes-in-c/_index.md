@@ -82,10 +82,6 @@ title: 在 C# 中以编程方式创建 Word 文档并对形状进行分组
 url: /zh/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 编程创建 Word 文档并对形状进行分组
 
 如果您需要 **以编程方式创建 Word 文档**，本教程将向您展示如何使用 Aspose.Words 构建 DOCX 文件并 **将多个形状在 Word 中分组**。我们还会介绍 **向 Word 中添加矩形** 以及 **如何创建包含矩形和椭圆的分组形状**，并加入一个用于用户输入的纯文本 StructuredDocumentTag（内容控件）。
@@ -248,8 +244,3 @@ doc.Save("GroupAndSDT.pdf", SaveFormat.Pdf);
 以下教程涵盖与本指南紧密相关的主题，帮助您在实际项目中进一步掌握 API 功能并探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
 - [使用 Aspose.Words for .NET 在 Word 文档中创建分组形状](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

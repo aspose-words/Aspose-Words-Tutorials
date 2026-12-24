@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 中建立樣式表
 
 此範例示範如何使用 Aspose.Words for .NET 建立包含樣式表的 Word 文件。它將引導您完成設定新文件的過程，使用 `DocumentBuilder` 管理文件結構，並使用標題和資料行格式化表格以增強可讀性。產生的文件展示了可應用於表格的適當樣式和格式技術，使內容更清晰、更美觀。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 1. 下載 Aspose.Words：訪問 [Aspose.Words for .NET](https://www.nuget.org/packages/Aspose.Words/) NuGet 頁面並下載最新版本。
 
@@ -39,16 +27,6 @@
    using Aspose.Words.Tables;
    ```
 
-
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

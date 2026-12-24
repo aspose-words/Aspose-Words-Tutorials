@@ -19,10 +19,6 @@ title: Word에서 도형에 그림자 추가 – 완전한 Aspose.Words 가이�
 url: /ko/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 도형에 그림자 추가 – 완전한 Aspose.Words 가이드
 
 Word 문서에서 **도형에 그림자 추가**가 필요했지만 어디서 시작해야 할지 몰랐던 적 있나요? 여러분만 그런 것이 아닙니다—개발자들은 종종 *Word에서 그림자 색을 변경하는 방법*을 물어봅니다.  
@@ -245,8 +241,3 @@ System.Console.WriteLine($"Blur: {s.BlurRadius}, OffsetX: {s.OffsetX}, OffsetY: 
 이 가이드가 도움이 되었다면 팀원과 공유하고, Aspose.Words 레포지토리에 ⭐를 남기거나 직접 실험한 내용을 댓글로 알려 주세요. 즐거운 코딩 되세요!  
 
 ![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

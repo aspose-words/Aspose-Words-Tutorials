@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Baris Tanda Tangan Baru dan Tetapkan ID Penyedia
 
 ## Perkenalan
@@ -151,14 +145,3 @@ Ya, Aspose.Words untuk .NET mendukung .NET Core, membuatnya serbaguna untuk berb
 
 ### Seberapa amankah tanda tangan digital?
 Tanda tangan digital yang dibuat dengan Aspose.Words sangat aman, asalkan Anda menggunakan sertifikat yang valid dan tepercaya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

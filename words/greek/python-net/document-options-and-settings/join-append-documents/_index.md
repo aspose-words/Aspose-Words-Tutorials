@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προηγμένες Τεχνικές για την Ένωση και την Προσάρτηση Εγγράφων
-
 
 ## Εισαγωγή
 
@@ -125,14 +118,3 @@ pip install aspose-words
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Words για Python;
 
 Για πιο λεπτομερείς πληροφορίες, τεκμηρίωση και παραδείγματα, επισκεφθείτε τη διεύθυνση [Aspose.Words για αναφορές Python API](https://reference.aspose.com/words/python-net/) σελίδα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

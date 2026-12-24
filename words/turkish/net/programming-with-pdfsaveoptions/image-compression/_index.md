@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesinde Görüntü Sıkıştırma
 
 ## giriiş
@@ -119,7 +113,6 @@ Burada çıktı PDF'i şu şekilde adlandırılır: `"WorkingWithPdfSaveOptions.
 
 PDF belgelerinin boyutunu görüntüleri sıkıştırarak küçültmek, belge performansını ve depolamayı optimize etmede hayati bir adımdır. Aspose.Words for .NET ile görüntü sıkıştırmayı etkili bir şekilde kontrol etmek için emrinizde güçlü araçlar bulunur. Bu eğitimde özetlenen adımları izleyerek PDF belgelerinizin hem yüksek kaliteli hem de kompakt olmasını sağlayabilirsiniz. Temel veya gelişmiş sıkıştırmaya ihtiyacınız olsun, Aspose.Words ihtiyaçlarınızı karşılamak için esneklik sağlar.
 
-
 ## SSS
 
 ### PDF'lerde görüntü sıkıştırma nedir?
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

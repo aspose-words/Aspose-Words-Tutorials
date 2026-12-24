@@ -22,10 +22,6 @@ title: Jak uložit DOCX jako TXT – kompletní průvodce
 url: /cs/java/document-conversion-and-export/how-to-save-docx-as-txt-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit DOCX jako TXT – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak uložit docx** soubory jako prostý text, aniž byste přišli o matematické rovnice, které jste tak pečlivě zadali? Nejste v tom sami. Mnoho vývojářů potřebuje předávat Word dokumenty do následných pipeline, které akceptují pouze `.txt`, a přitom chtějí, aby matematika přežila – třeba jako LaTeX, MathML nebo prostý text.  
@@ -254,8 +250,3 @@ Jste připraveni na další krok? Zkuste propojit tuto rutinu se službou sleduj
 ![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
 
 *Alt text obrázku:* **Diagram ukazující, jak uložit docx jako txt pomocí Aspose.Words, zvýrazňující každý krok od načtení dokumentu po export matematiky jako MathML.**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

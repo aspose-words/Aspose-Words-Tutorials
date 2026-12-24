@@ -47,10 +47,6 @@ title: 如何修復 DOCX – 使用 Aspose.Words 的完整指南
 url: /zh-hant/python/document-options-and-settings/how-to-recover-docx-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何復原 DOCX – 使用 Aspose.Words 的完整指南
 
 有沒有想過 **如何復原 docx** 檔案在突發斷電或不穩定的第三方編輯器後無法開啟？你並不孤單。在許多實務專案中，損壞的 DOCX 可能會讓整個工作流程陷入停頓，但 Aspose.Words 為你提供一個可程式化控制的安全網。
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 以下教學涵蓋與本指南緊密相關的主題，建立在本篇示範的技術之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
 - [如何復原 docx – 設定復原模式與開啟損壞的 Word 檔案](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

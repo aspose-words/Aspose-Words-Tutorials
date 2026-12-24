@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ tài liệu trong Aspose.Words cho Java
-
 
 ## Giới thiệu về Bảo vệ Tài liệu
 
@@ -53,7 +46,6 @@ int protectionType = doc.getProtectionType();
 
 Các `getProtectionType` phương thức trả về một số nguyên biểu thị loại bảo vệ được áp dụng cho tài liệu.
 
-
 ## Phần kết luận
 
 Trong bài viết này, chúng tôi đã khám phá cách bảo vệ tài liệu Word bằng Aspose.Words for Java. Chúng tôi đã học cách đặt mật khẩu để hạn chế quyền truy cập, xóa bảo vệ và kiểm tra loại bảo vệ. Bảo mật tài liệu là điều cần thiết và với Aspose.Words for Java, bạn có thể đảm bảo tính bảo mật của thông tin.
@@ -79,14 +71,3 @@ Có, bạn có thể bảo vệ các phần cụ thể của tài liệu bằng 
 ### Có thể bảo vệ tài liệu ở các định dạng khác như PDF hoặc HTML không?
 
 Aspose.Words for Java chủ yếu xử lý các tài liệu Word, nhưng bạn có thể chuyển đổi tài liệu sang các định dạng khác như PDF hoặc HTML, sau đó áp dụng tính năng bảo vệ nếu cần.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec des polices
-
 
 Les didacticiels sur le traitement de texte avec des polices vous guident à travers divers aspects du traitement de texte avec des polices, vous permettant d'effectuer des opérations telles que la modification du formatage des polices, le chargement de polices à partir de répertoires spécifiques, la gestion des polices de substitution et bien plus encore.
 
@@ -73,13 +66,3 @@ Que vous souhaitiez formater du texte avec différentes polices, définir des r�
 | [Activer les avertissements de police dans Aspose.Words – Guide complet C#](./enable-font-warnings-in-aspose-words-complete-c-guide/) | Apprenez à activer les avertissements de police dans Aspose.Words grâce à ce guide complet en C#. |
 | [Comment utiliser IWarningCallback – Détecter les polices manquantes avec Aspose.Words](./how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/) | Apprenez à implémenter IWarningCallback pour détecter les polices manquantes dans vos documents Word avec Aspose.Words pour .NET. |
 | [Enregistrer un DOCX en PDF et détecter les polices manquantes avec Aspose.Words](./save-docx-as-pdf-detect-missing-fonts-using-aspose-words/) | Apprenez à convertir un DOCX en PDF tout en détectant les polices manquantes avec Aspose.Words pour .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

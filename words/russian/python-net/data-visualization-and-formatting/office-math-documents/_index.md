@@ -7,12 +7,7 @@ weight: 12
 url: /ru/python-net/data-visualization-and-formatting/office-math-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование Office Math для сложных математических выражений
-
 
 ## Введение в офисную математику
 
@@ -163,9 +158,3 @@ download_link = "https://releases.aspose.com/words/python/" + save_response.save
 ### Где я могу найти дополнительные ресурсы по работе с Aspose.Words для Python?
 
 Для получения более подробной документации и примеров посетите[Ссылки на API Aspose.Words для Python](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

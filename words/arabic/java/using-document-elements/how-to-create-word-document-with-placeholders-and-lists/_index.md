@@ -60,10 +60,6 @@ title: كيفية إنشاء مستند Word مع العناصر النائبة 
 url: /ar/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word مع العناصر النائبة والقوائم
 
 إذا كنت بحاجة إلى **إنشاء مستند Word** برمجيًا، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. سنستعرض **تعيين نص العنصر النائب**، **إضافة عناصر القائمة**، و**كيفية استخدام SDT** (Structured Document Tag) مع Aspose.Words for .NET.
@@ -228,8 +224,3 @@ SDT نص عادي يعمل كعنصر تحكم يمكن للمستخدم ملؤ�
 - [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [إنشاء مستند Word مع رأس وتذييل باستخدام Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [إنشاء جدول منسق في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

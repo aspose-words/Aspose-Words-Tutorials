@@ -32,10 +32,6 @@ title: Настройка LoadOptions для предупреждений – �
 url: /ru/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка LoadOptions для предупреждений – Полное руководство по Java
 
 Когда‑то вам **нужно было настроить LoadOptions для предупреждений** при открытии Word‑документа с помощью Aspose.Words for Java? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда отсутствующий шрифт тихо заменяется, и итоговый PDF выглядит небрендированным. Хорошая новость? Подключив **Java‑callback предупреждений** к вашему `LoadOptions`, вы сможете отлавливать каждое сообщение о замене шрифта в момент его появления.
@@ -253,17 +249,10 @@ public class FontSubstitutionDemo {
 
 ![Diagram showing the flow of configuring LoadOptions for warnings, loading a document, capturing font substitution events, and saving the output](configure-loadoptions-for-warnings-diagram.png "Configure LoadOptions for warnings flow")
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

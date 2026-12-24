@@ -36,10 +36,6 @@ title: Infoga kommandoknapp i ett dokument med ActiveX‑kontroller
 url: /sv/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga kommandoknapp i ett dokument med ActiveX‑kontroller
 
 Om du behöver **infoga kommandoknapp** i ett dokument visar den här handledningen hela processen. Du får se hur du lägger till en interaktiv knapp, sätter dess rubrik och bäddar in ActiveX‑kontrollen med bara några rader kod.
@@ -200,8 +196,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man infogar ActiveX‑knapp i Word – Ställ in knappens rubrik](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [Hur man sätter knappens position i ett Word‑dokument med Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Skapa ett tomt Word‑dokument och lägg till en ActiveX‑knapp (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

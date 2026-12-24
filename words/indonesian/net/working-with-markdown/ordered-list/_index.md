@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daftar Berurutan
 
 ## Perkenalan
@@ -103,14 +97,3 @@ Ya, Anda dapat melanjutkan penomoran dengan menggunakan format daftar yang sama.
 
 ### Bagaimana cara menghapus format daftar?  
 Anda dapat menghapus format daftar dengan memanggil `ListFormat.RemoveNumbers()`Ini akan mengubah item daftar kembali menjadi paragraf biasa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

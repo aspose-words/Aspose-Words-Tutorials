@@ -50,10 +50,6 @@ title: Cara Memulihkan DOCX – Panduan Lengkap dengan Aspose.Words
 url: /id/python/document-options-and-settings/how-to-recover-docx-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memulihkan DOCX – Panduan Lengkap dengan Aspose.Words
 
 Pernah bertanya-tanya **bagaimana cara memulihkan docx** yang menolak dibuka setelah kehilangan daya secara tiba‑tiba atau editor pihak‑ketiga yang buggy? Anda tidak sendirian. Dalam banyak proyek dunia nyata, DOCX yang rusak dapat menghentikan seluruh alur kerja, tetapi Aspose.Words memberi Anda jaring pengaman yang dapat Anda kendalikan secara programatis.
@@ -237,8 +233,3 @@ Selamat coding, semoga file DOCX Anda tetap sehat!
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [cara memulihkan docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

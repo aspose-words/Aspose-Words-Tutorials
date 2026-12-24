@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書内のセクションへ移動
 
 ## 導入
@@ -103,15 +97,3 @@ Aspose.Words for .NETは以下からダウンロードしてインストール�
 
 ### Aspose.Words for .NET を商用プロジェクトで使用できますか?
 はい、ただしライセンスを購入する必要があります。 [購入リンク](https://purchase。aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

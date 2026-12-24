@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer la table des matières dans un document Word
 
 ## Introduction
@@ -110,14 +104,3 @@ Bien que Visual Studio soit fortement recommandé pour faciliter le développeme
 ### Où puis-je trouver plus d'informations sur Aspose.Words ?
 
 Pour une documentation plus détaillée, visitez le [Documentation de l'API Aspose.Words pour .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

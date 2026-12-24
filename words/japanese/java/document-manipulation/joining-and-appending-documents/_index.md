@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java でドキュメントを結合および追加する
-
 
 ## Aspose.Words for Java でのドキュメントの結合と追加の概要
 
@@ -149,14 +142,3 @@ Aspose.Words for Java は、書式設定の維持、異なるページ設定の�
 ### ドキュメント間でヘッダーとフッターをリンク/リンク解除したい場合はどうすればよいでしょうか?
 
 ヘッダーとフッターをリンクすることができます `linkToPrevious(true)` またはリンクを解除する `linkToPrevious(false)` 必要に応じて。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

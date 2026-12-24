@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định Thuộc tính Trục XY Trong Biểu đồ
 
 ## Giới thiệu
@@ -135,15 +129,3 @@ Có, bạn có thể dùng thử miễn phí [đây](https://releases.aspose.com
 
 ### Tôi có thể tìm thêm hướng dẫn và tài liệu ở đâu?
 Bạn có thể tìm thấy nhiều hướng dẫn và tài liệu chi tiết hơn trên [Trang tài liệu Aspose.Words cho .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: كيفية إدراج شكل باستخدام DocumentBuilder في C#
 url: /ar/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج شكل باستخدام DocumentBuilder في C#
 
 إذا كنت بحاجة إلى **إدراج شكل باستخدام DocumentBuilder** في ملف .docx، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك باستخدام Aspose.Words for .NET. سواءً كنت تُنشئ عقودًا أو تقارير أو مخططات مخصصة، ستتعلم كيفية إنشاء شكل مجموعة، إضافة مستطيل، وحفظ النتيجة—كل ذلك في بضع أسطر مختصرة من C#.
@@ -256,8 +252,3 @@ groupShape.Top = 200;    // points from the top margin
 - [كيفية إدراج شكل وتجميع أشكال متعددة باستخدام Aspose.Words DocumentBuilder في C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [إنشاء Group Shape في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إدراج محتوى باستخدام DocumentBuilder في Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

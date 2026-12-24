@@ -56,10 +56,6 @@ title: Word mentése Markdown formátumba az Aspose.Words for Python segítség�
 url: /hu/python/document-conversion/save-word-as-markdown-with-aspose-words-for-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése Markdown formátumba Aspose.Words for Python segítségével – teljes útmutató
 
 Ha **Word-et szeretnél Markdown formátumba menteni**, ez a tutorial egy azonnal futtatható megoldást mutat be. Megmutatjuk, hogyan konvertálj egy DOCX fájlt markdown (`.md`) fájlra, hogyan exportáld a Word-et markdownba, és hogyan kezeld az üres bekezdéseket úgy, ahogy a legtöbb dokumentációs eszköz elvárja. A útmutató végére egyetlen Python szkriptet futtathatsz, amely tiszta markdownot állít elő bármely Word dokumentumból.
@@ -264,8 +260,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Hogyan menthetünk Markdownot Word‑ből – Teljes Python útmutató](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Word képek mentése – Word konvertálása Markdownba Aspose‑szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

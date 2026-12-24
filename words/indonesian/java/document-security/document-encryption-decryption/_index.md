@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkripsi dan Dekripsi Dokumen
 
 Tentu saja! Berikut adalah panduan langkah demi langkah tentang cara melakukan enkripsi dan dekripsi dokumen menggunakan Aspose.Words untuk Java.
@@ -110,13 +104,3 @@ Penting untuk diingat bahwa enkripsi dokumen merupakan langkah pengamanan yang p
 Dengan mengikuti langkah-langkah yang diuraikan dalam tutorial ini, Anda dapat meningkatkan keamanan aplikasi Java Anda dan melindungi informasi sensitif dalam dokumen Anda secara efektif.
 
 Aspose.Words untuk Java menyederhanakan proses manipulasi dan keamanan dokumen, memberdayakan pengembang untuk membuat aplikasi tangguh yang memenuhi kebutuhan pemrosesan dokumen mereka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

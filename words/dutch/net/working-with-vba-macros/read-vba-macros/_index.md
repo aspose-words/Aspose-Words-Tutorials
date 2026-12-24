@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA-macro's lezen uit een Word-document
 
 ## Invoering
@@ -145,14 +139,3 @@ Aspose.Words voor .NET is compatibel met een groot aantal Word-versies, zodat uw
 
 ### Waar kan ik Aspose.Words voor .NET kopen?  
 U kunt Aspose.Words voor .NET kopen bij de [officiële aankooppagina](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

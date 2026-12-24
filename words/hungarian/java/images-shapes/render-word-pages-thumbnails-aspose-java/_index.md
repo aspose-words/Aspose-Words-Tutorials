@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan jelenítsünk meg dokumentumoldalakat bélyegképekként az Aspose.Words for Java használatával?
 
 ## Bevezetés
@@ -215,13 +208,3 @@ V3: Igen, olyan renderelési tippek beállításával, mint a szöveg élsimít�
 
 **4. kérdés: Milyen gyakori problémák merülnek fel a dokumentumok renderelésekor?**
 4. válasz: Gyakori problémák lehetnek a helytelen dokumentumútvonalak, a nem megfelelő jogosultságok vagy a memóriakorlátok. Győződjön meg arról, hogy a környezete megfelelően van konfigurálva az optimális teljesítmény érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,13 +7,6 @@ weight: 10
 url: /net/add-content-using-documentbuilder/insert-floating-image/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Floating Image In Word Document
 
 ## Introduction
@@ -152,14 +145,3 @@ Yes, Aspose.Words supports a wide range of image formats including JPEG, PNG, BM
 ### How do I get a free trial of Aspose.Words for .NET?
 
 You can get a free trial from the [Aspose free trial page](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

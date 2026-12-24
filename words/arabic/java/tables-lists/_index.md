@@ -5,12 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس الجداول والقوائم لـ Aspose.Words في Java
 
 استكشف أدلةً شاملةً خطوة بخطوة لعمليات الجداول والقوائم باستخدام Aspose.Words في جافا. تتضمن هذه الدروس أمثلةً برمجيةً كاملةً وشروحاتٍ مفصلة.
@@ -52,13 +46,3 @@
 - [منتدى Aspose.Words](https://forum.aspose.com/c/words/8)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

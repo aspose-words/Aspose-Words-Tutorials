@@ -35,10 +35,6 @@ title: Skapa ett tomt Word‑dokument och lägg till färgade former med Aspose.
 url: /sv/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett tomt Word‑dokument och lägg till färgade former med Aspose.Words
 
 Om du behöver **skapa ett tomt Word‑dokument** programatiskt visar den här guiden hur du gör det med Aspose.Words. Du kommer att lära dig hur du **anger formens storlek**, **anger formens position**, **anger formens färg** och slutligen **sparar docx‑filen** utan att lämna din IDE.
@@ -250,8 +246,3 @@ Känn dig fri att experimentera med olika färger, storlekar och layoutlogik fö
 De följande tutorialerna täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

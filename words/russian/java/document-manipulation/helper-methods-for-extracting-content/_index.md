@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вспомогательные методы для извлечения контента в Aspose.Words для Java
-
 
 ## Введение во вспомогательные методы извлечения контента в Aspose.Words для Java
 
@@ -171,14 +164,3 @@ public static Document generateDocument(Document srcDoc, ArrayList<Node> nodes) 
 ### Где я могу найти дополнительную документацию и примеры для Aspose.Words для Java?
 
 Подробную документацию и примеры для Aspose.Words for Java можно найти на веб-сайте Aspose. Посетите [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) для получения подробной документации и ресурсов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

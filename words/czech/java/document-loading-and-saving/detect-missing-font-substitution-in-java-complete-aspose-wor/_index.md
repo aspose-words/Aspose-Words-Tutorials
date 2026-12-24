@@ -49,10 +49,6 @@ title: Detekce chybějící substituce písma v Javě – Kompletní průvodce A
 url: /cs/java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detekce chybějící substituce fontu v Javě – Kompletní průvodce Aspose.Words
 
 Už jste se někdy zamysleli, jak **detekovat chybějící substituci fontu** při načítání Word dokumentu v Javě? Nejste v tom sami. Chybějící fonty mohou tiše zkazit vaše PDF nebo vykreslené stránky a jejich včasné odhalení ušetří hodiny ladění. V tomto tutoriálu projdeme praktické řešení, které nejen načte dokument, ale také vám přesně řekne, kdy dojde k substituci fontu.
@@ -269,8 +265,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Zachycení varování o substituci fontu v Javě s Aspose.Words – Kompletní průvodce](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Použití možností a nastavení dokumentu v Aspose.Words pro Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

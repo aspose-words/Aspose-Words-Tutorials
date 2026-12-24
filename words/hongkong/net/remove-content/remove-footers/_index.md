@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 Word 文件中的頁腳
 
 ## 介紹
@@ -113,14 +107,3 @@ Aspose.Words 支援各種版本的 .NET 框架，包括 .NET Core。
 
 ### 在哪裡可以找到更詳細的文件和支援？
 您可以訪問詳細信息 [文件](https://reference.aspose.com/words/net/) 並獲得支持 [Aspose.Words論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

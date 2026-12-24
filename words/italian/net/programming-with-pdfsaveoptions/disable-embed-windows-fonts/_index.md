@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riduci le dimensioni del PDF disabilitando i font incorporati
 
 ## Introduzione
@@ -94,15 +88,3 @@ Sì, Aspose.Words per .NET fornisce le funzionalità necessarie per configurare 
 
 ### Come posso ottenere supporto se riscontro problemi?
 Puoi visitare il [Forum di supporto](https://forum.aspose.com/c/words/8) per ricevere assistenza per qualsiasi problema tu riscontri.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

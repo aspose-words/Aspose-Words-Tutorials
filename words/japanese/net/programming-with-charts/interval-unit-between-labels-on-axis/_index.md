@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフの軸上のラベル間の間隔単位
 
 ## 導入
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 おめでとうございます！Aspose.Words for .NET を使ってチャートを統合し、操作する方法を学習しました。この強力なライブラリを使えば、開発者はダイナミックで視覚的に魅力的なドキュメントを簡単に作成できます。
 
-
 ## よくある質問
 
 ### Aspose.Words for .NET とは何ですか?
@@ -101,15 +94,3 @@ Aspose.Words for .NET は、開発者が .NET アプリケーション内で Wor
 
 ### Aspose.Words for .NET のライセンスはどこで購入できますか?
 ライセンスを購入することができます [ここ](https://purchase。aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

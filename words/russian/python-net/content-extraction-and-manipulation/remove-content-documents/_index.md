@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление и уточнение содержимого в документах Word
-
 
 ## Введение в удаление и уточнение содержимого в документах Word
 
@@ -150,14 +143,3 @@ pip install aspose-words
 ### Где я могу получить доступ к документации Aspose.Words для Python?
 
 Подробную документацию и ссылки на API можно найти по адресу [Документация Aspose.Words для Python](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

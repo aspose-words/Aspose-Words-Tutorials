@@ -54,10 +54,6 @@ title: كيفية إضافة عناصر تحكم ActiveX إلى مستند Word 
 url: /ar/java/document-manipulation/how-to-add-activex-controls-to-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة عناصر تحكم ActiveX إلى مستند Word باستخدام C#
 
 إذا كنت بحاجة إلى **how to add activex** إلى ملف Microsoft Word، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعرف على كيفية إدراج عنصر تحكم ActiveX، إضافة زر أمر، وأخيرًا **save document as docx** دون مغادرة بيئة التطوير المتكاملة.
@@ -238,8 +234,3 @@ Document created successfully: ActiveXExample.docx
 - [كيفية إضافة عنصر تحكم ActiveX إلى Word باستخدام C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [كيفية إضافة زر أمر برمجيًا في مستند Word](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [إنشاء مستند Word برمجيًا وإضافة زر ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

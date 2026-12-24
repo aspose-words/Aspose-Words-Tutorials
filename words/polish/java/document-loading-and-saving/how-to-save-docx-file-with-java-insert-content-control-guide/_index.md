@@ -54,10 +54,6 @@ title: Jak zapisać plik DOCX w Javie – Przewodnik wstawiania kontrolek treśc
 url: /pl/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać plik DOCX w Javie – Przewodnik po wstawianiu kontrolki treści
 
 Zapisywanie pliku docx jest powszechną przeszkodą dla programistów Java, którzy muszą generować dokumenty Word w locie. Jeśli także zastanawiasz się **jak dodać kontrolkę treści**, jesteś we właściwym miejscu — ten tutorial przeprowadzi Cię przez oba zadania w jednym, gotowym do uruchomienia przykładzie.
@@ -245,8 +241,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Jak zapisać dokument jako PDF przy użyciu Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Jak wczytać HTML i zapisać jako DOCX przy użyciu Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

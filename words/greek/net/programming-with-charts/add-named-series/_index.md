@@ -67,23 +67,11 @@ og_description: Επισημάνετε γρήγορα μια σειρά διαγ
 og_image_alt: Στιγμιότυπο οθόνης που δείχνει ένα έγγραφο Word με διάγραμμα ιστογράμματος που περιλαμβάνει μια επισημασμένη σειρά δεδομένων, δημιουργημένη με το Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ονομαστικής σειράς δεδομένων σε διάγραμμα ιστογράμματος στο Word χρησιμοποιώντας το Aspose.Words
 Αυτό το σεμινάριο δείχνει πώς να δημιουργήσετε ένα έγγραφο Word με το Aspose.Words for .NET, να εισάγετε ένα διάγραμμα ιστογράμματος και να προσθέσετε μια επισημασμένη σειρά δεδομένων χρησιμοποιώντας την υπερφόρτωση ChartSeriesCollection.Add που δέχεται ένα όνομα και τιμές. Ονομάζοντας τη σειρά, μπορείτε να αναγνωρίζετε σαφώς κάθε σύνολο δεδομένων μέσα στο διάγραμμα, καθιστώντας την οπτική έξοδο πιο εύκολη στην ανάγνωση και ερμηνεία.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -123,12 +111,3 @@ A: Η υπερφόρτωση αναμένει ένα `double[]`; εάν έχετ
 
 **Q: Θα εμφανιστεί αυτόματα στο διάγραμμα το όνομα της σειράς που παρέχω;**  
 A: Η συμβολοσειρά που περνιέται ως πρώτο όρισμα (π.χ., "Demo Series") χρησιμοποιείται ως τίτλος της σειράς και εμφανίζεται στην λεζάντα του διαγράμματος εξ ορισμού.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

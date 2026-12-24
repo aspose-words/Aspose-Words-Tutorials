@@ -59,10 +59,6 @@ title: 编程创建Word文档 – 完整逐步指南
 url: /zh/java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 程序化创建 Word 文档 – 完整分步指南
 
 是否曾经需要**create Word document programmatically**却不知从何入手？你并不孤单——大多数开发者在首次尝试自动化 Office 文件时都会遇到同样的难题。好消息是，只需几行 C# 代码和合适的库，你就可以生成一个 .docx，插入内容控件，并将其写入磁盘上的任意文件夹。
@@ -270,8 +266,3 @@ Document saved successfully to: C:\YourPath\WordAutomationDemo\Output\SDT.docx
 - [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [使用 Aspose.Words 创建带表格的 Word 文档](/words/english/net/add-content-using-document-builder/build-table/)
 - [在 .NET 中创建带目录的 Word 文档](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

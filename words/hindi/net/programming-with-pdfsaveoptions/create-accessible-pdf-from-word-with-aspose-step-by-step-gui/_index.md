@@ -24,10 +24,6 @@ title: Aspose के साथ Word से सुलभ PDF बनाएं – 
 url: /hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ Word से Accessible PDF बनाएं – पूर्ण मार्गदर्शिका
 
 क्या आपको कभी Word दस्तावेज़ से **accessible PDF** बनाने की ज़रूरत पड़ी है, लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी अनुपालन विवरणों को संभाल सकती है? आप अकेले नहीं हैं। कई डेवलपर्स स्क्रीन रीडर्स और अन्य सहायक तकनीकों के लिए फ़ाइल को उपयोगी रखते हुए *Word को PDF में बदलने* का भरोसेमंद तरीका खोजने में जुटे रहते हैं।  
@@ -257,8 +253,3 @@ pdfOptions.Metadata = new PdfMetadata
 - इस कन्वर्ज़न को एक वेब API के साथ मिलाएँ ताकि उपयोगकर्ता DOCX फ़ाइलें अपलोड कर सकें और तुरंत एक सुलभ PDF प्राप्त कर सकें।
 
 और प्रश्न हैं? टिप्पणी छोड़ें, या उन्नत परिदृश्यों के लिए Aspose की आधिकारिक दस्तावेज़ीकरण देखें। कोडिंग का आनंद लें, और आपके सभी PDF सुलभ हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

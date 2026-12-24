@@ -49,10 +49,6 @@ title: Hur du sparar PDF från Word med infogade former – Komplett guide
 url: /sv/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du sparar PDF från Word med inline‑former – Komplett guide
 
 Har du någonsin undrat **hur man sparar PDF** från en Word‑fil utan att förlora layouten för flytande bilder? Du är inte ensam. I många rapport‑ eller fakturerings‑appar hamnar de flytande formerna—tänk textrutor, anmärkningar eller dekorativa ikoner—ofta felplacerade när du bara klickar på “Save As PDF.”  
@@ -239,8 +235,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

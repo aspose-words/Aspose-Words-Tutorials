@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sdt ile Kelime İşleme
 
 Aspose.Words for .NET eğitimleri, kütüphanenin özelliklerini derinlemesine keşfetmenizi ve Yapılandırılmış İçerik Denetimleri (SDT'ler) kullanarak Word'de yapılandırılmış içerikle nasıl programlama yapacağınızı öğrenmenizi sağlar. Bu adım adım eğitimler, Word belgelerinizdeki SDT denetimlerinden veri oluşturmak, düzenlemek ve çıkarmak için gereken adımlarda size yol gösterir.
@@ -44,13 +38,3 @@ Eğitimlerde sunulan kod örnekleri, SDT kontrollerinin kavramlarını anlamanı
 | [Aspose.Words ile bir Word belgesine içerik kontrolü ekleme](./how-to-add-content-control-word-in-a-word-document-using-asp/) | Aspose.Words ile bir Word belgesine içerik kontrolü eklemenin adım adım rehberi. |
 | [C# ile içerik denetimlerine sahip Word belgesi oluşturma](./how-to-create-word-document-with-content-controls-in-c/) | Aspose.Words for .NET kullanarak C# ile içerik denetimlerine sahip bir Word belgesi oluşturmayı öğrenin. |
 | [C# ile Aspose.Words kullanarak düz metin denetimli bir Word belgesi oluşturma](./create-word-document-with-a-plain-text-control-in-c-using-as/) | C# ve Aspose.Words ile düz metin denetimi ekleyerek bir Word belgesi oluşturmayı öğrenin. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

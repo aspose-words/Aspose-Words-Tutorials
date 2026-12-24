@@ -28,10 +28,6 @@ title: Javaでコンテンツコントロールを挿入し、プレースホル
 url: /ja/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでコンテンツコントロールを挿入し、プレースホルダー テキストを設定する方法
 
 Word ファイルに **how to insert content control** が必要な場合、このチュートリアルでは、完全で実行可能なソリューションを示します。編集可能な StructuredDocumentTag を追加し、意味のあるタイトルを付け、タグが空の場合に表示される **set placeholder text word** を設定する方法を学びます。
@@ -180,8 +176,6 @@ Word の *コンテンツコントロール* は `StructuredDocumentTag`（SDT�
 
 ## 完全なソリューションのまとめ
 
-
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -189,8 +183,3 @@ Word の *コンテンツコントロール* は `StructuredDocumentTag`（SDT�
 - [Aspose.Words を使用した Word ドキュメントへのコンテンツコントロールの追加](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [空白の Word ドキュメントを作成し、プレーンテキスト コントロールを挿入する](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [Java で DOCX ファイルを保存する方法 – コンテンツコントロール挿入ガイド](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

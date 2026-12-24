@@ -78,10 +78,6 @@ title: Sérült docx helyreállítása az Aspose.Words segítségével – Telje
 url: /hu/java/document-loading-and-saving/recover-corrupted-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recover corrupted docx with Aspose.Words – Complete Java Guide
 
 Valaha szükséged volt **recover corrupted docx** fájlok helyreállítására, amelyek nem nyílnak meg? Java-ban az Aspose.Words egyszerűvé teszi a **recover corrupted docx** helyreállítását, és még figyelmeztető részleteket is ad, amelyekre reagálhatsz. Ha már valaha egy törött Word-dokumentumra bámultál, és azon tűnődtél, *how to recover corrupted docx* anélkül, hogy elveszítenéd a jó részeket, jó helyen vagy.
@@ -249,8 +245,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

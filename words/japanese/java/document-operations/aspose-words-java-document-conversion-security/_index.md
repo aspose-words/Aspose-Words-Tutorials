@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java でドキュメント変換とセキュリティをマスターする
 
 ## 導入
@@ -206,13 +199,3 @@ A: パスワードを設定してください。 `saveOptions.setPassword()`暗�
 
 **Q: 暗号化されたドキュメントの読み込みに関する問題をトラブルシューティングするにはどうすればよいですか?**
 A: ドキュメントを読み込むときに正しいパスワードが使用されていることを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

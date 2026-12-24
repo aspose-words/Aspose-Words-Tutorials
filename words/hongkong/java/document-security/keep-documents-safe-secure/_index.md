@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何保障文件安全
-
 
 在這個資訊至關重要的數位時代，保證文件的安全至關重要。無論是個人文件、商業文件或機密數據，保護它們免受未經授權的存取和潛在威脅都至關重要。在本綜合指南中，我們將引導您完成使用 Aspose.Words for Java（一個強大的文字處理和文件操作庫）保護文件的過程。
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. 將安全文件轉換為其他格式
 
 Aspose.Words for Java 還允許您將安全文件轉換為各種格式，例如 PDF 或 HTML：
@@ -200,13 +192,3 @@ doc.save("path/to/converted/document.html");
 
 ### 我可以自訂浮水印的外觀嗎？
 是的，您可以完全自訂浮水印的外觀，包括文字、字體、顏色、大小和旋轉。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

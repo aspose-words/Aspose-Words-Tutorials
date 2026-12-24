@@ -57,10 +57,6 @@ title: Πώς να αποθηκεύσετε το Word ως PDF και να το 
 url: /el/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το Word ως PDF και να το κάνετε προσβάσιμο με το Aspose
 
 Αν χρειάζεστε να **αποθηκεύσετε το Word ως PDF** εξασφαλίζοντας ότι το παραγόμενο αρχείο λειτουργεί με προγράμματα ανάγνωσης οθόνης, βρίσκεστε στο σωστό μέρος. Σε αυτό το tutorial θα μετατρέψουμε ένα DOCX σε PDF, θα επισημάνουμε τα αιωρούμενα σχήματα για προσβασιμότητα και θα παραγάγουμε ένα PDF που συμμορφώνεται με το WCAG 2.1 AA. Θα δείτε επίσης γιατί η σημαία `setExportFloatingShapesAsInlineTag(true)` είναι η βασική ρύθμιση για ένα προσβάσιμο αποτέλεσμα.
@@ -217,9 +213,3 @@ public class PdfShapeTagging {
 - [Μετατροπή Word σε PDF με το Aspose.Words for Java Document Conversion API](/words/java/document-converting/)
 - [Μετατροπή DOCX σε PDF σε Java με το Aspose.Words – Χρήση Document Converting](/words/java/document-converting/using-document-converting/)
 - [Προσθήκη Υδατογραφήματος σε Έγγραφα DOCX με το Aspose.Words for Java – Μετατροπή και Εξαγωγή](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

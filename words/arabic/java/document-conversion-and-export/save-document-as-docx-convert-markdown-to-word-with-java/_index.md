@@ -55,10 +55,6 @@ title: حفظ المستند كـ DOCX – تحويل Markdown إلى Word با�
 url: /ar/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كـ DOCX – تحويل Markdown إلى Word باستخدام Java
 
 هل تساءلت يومًا كيف **save document as DOCX** عندما يكون المصدر في ملف Markdown؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عندما يحتاجون إلى إنشاء تقارير Word من محتوى `.md` خفيف. في هذا الدليل سنستعرض حلًا نظيفًا من البداية إلى النهاية لا يقتصر فقط على **save document as docx** بل يُظهر أيضًا أفضل طريقة لـ **convert markdown to docx** باستخدام Java ومكتبة Aspose.Words.
@@ -219,8 +215,3 @@ for (File mdFile : folder.listFiles((dir, name) -> name.endsWith(".md"))) {
 - [كيفية تحميل HTML وحفظه كـ DOCX باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [تحويل docx إلى markdown – تصدير معادلات رياضية إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

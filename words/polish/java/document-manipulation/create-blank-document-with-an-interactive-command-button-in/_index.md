@@ -53,10 +53,6 @@ title: Utwórz pusty dokument z interaktywnym przyciskiem polecenia w Wordzie pr
 url: /pl/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument z interaktywnym przyciskiem polecenia w Word przy użyciu Javy
 
 Jeśli potrzebujesz **utworzyć pusty dokument**, który zawiera przycisk klikalny, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Words for Java. Nauczysz się budować interaktywny formularz, dodać przycisk ActiveX oraz ostatecznie zapisać plik Word — wszystko w kilku zwięzłych krokach.
@@ -230,8 +226,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Utwórz projekt VBA w dokumencie Word](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

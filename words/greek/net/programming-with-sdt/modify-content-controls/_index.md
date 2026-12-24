@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τροποποίηση στοιχείων ελέγχου περιεχομένου
 
 ## Εισαγωγή
@@ -148,7 +142,6 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 
 Βεβαιωθείτε ότι το SDT δεν είναι κρυφό ή προστατευμένο. Ελέγξτε τις ρυθμίσεις του εγγράφου και βεβαιωθείτε ότι ο κώδικάς σας στοχεύει σωστά τον τύπο SDT.
 
-
 ### Παράδειγμα πηγαίου κώδικα για την τροποποίηση στοιχείων ελέγχου περιεχομένου χρησιμοποιώντας το Aspose.Words για .NET 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 Αυτό ήταν! Τροποποιήσατε με επιτυχία διαφορετικούς τύπους στοιχείων ελέγχου περιεχομένου στο έγγραφο του Word χρησιμοποιώντας το Aspose.Words για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

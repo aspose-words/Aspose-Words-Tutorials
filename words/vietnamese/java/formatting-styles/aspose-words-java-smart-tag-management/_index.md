@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo Smart Tag trong Aspose.Words Java: Hướng dẫn đầy đủ
 
 Trong lĩnh vực tự động hóa tài liệu, việc tạo và quản lý thẻ thông minh có thể là một bước ngoặt. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách sử dụng Aspose.Words for Java để tạo, xóa và thao tác thẻ thông minh, nâng cao tài liệu của bạn bằng các thành phần động như ngày tháng hoặc mã chứng khoán.
@@ -219,13 +212,3 @@ A: Đảm bảo xử lý ngoại lệ phù hợp và xác thực rằng thẻ th
 
 **H: Một số tính năng nâng cao của Aspose.Words Java là gì?**
 A: Khám phá khả năng tùy chỉnh tài liệu, tích hợp với phần mềm khác và nhiều tính năng khác để nâng cao khả năng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 附加导入格式选项
 
 ## 介绍
@@ -112,14 +106,3 @@ Aspose.Words 专门用于 Word 文档。对于 PDF 文档，您可能需要 Aspo
 
 ###ment 后再保存？
 您可以将文档呈现为流或使用应用程序中的查看器进行预览。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

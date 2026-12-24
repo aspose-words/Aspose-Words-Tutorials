@@ -66,10 +66,6 @@ title: docx を markdown に保存し、数式を LaTeX にエクスポート
 url: /ja/python/document-conversion/save-docx-as-markdown-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown として保存し、数式を LaTeX にエクスポートする
 
 複雑な Office Math 数式を保持したまま **docx を markdown として保存** したい場合、このガイドで具体的な手順を示します。適切なエクスポートモードを設定することで **word の数式を latex に変換** でき、任意の静的サイトジェネレータやドキュメントパイプラインで使用できるクリーンな Markdown ファイルを生成できます。
@@ -239,9 +235,3 @@ if __name__ == "__main__":
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

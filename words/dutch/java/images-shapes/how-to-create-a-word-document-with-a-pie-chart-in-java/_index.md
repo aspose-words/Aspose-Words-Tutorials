@@ -52,10 +52,6 @@ title: Hoe maak je een Word‑document met een cirkeldiagram in Java
 url: /nl/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Word‑document met een cirkeldiagram maken in Java
 
 Als je een **Word‑document** wilt **maken** dat gegevens visualiseert, laat deze gids je zien hoe je dat doet met Aspose.Words for Java. Je leert een cirkeldiagram in te voegen, een segment te laten explodéren, het diagram te roteren en uiteindelijk een **Word‑bestand** te **genereren** dat je kunt openen in Microsoft Word.
@@ -215,17 +211,10 @@ Je weet nu hoe je **een Word‑document maakt**, **een cirkeldiagram invoegt**, 
 
 Ga vervolgens verder met gerelateerde onderwerpen zoals **hoe je cirkeldiagramgegevens uit een database haalt**, het toevoegen van gegevenslabels, of het exporteren van het diagram als afbeelding. Experimenteer met verschillende diagramtypen (balk, lijn, donut) om je Word‑automatiseringstoolkit uit te breiden.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

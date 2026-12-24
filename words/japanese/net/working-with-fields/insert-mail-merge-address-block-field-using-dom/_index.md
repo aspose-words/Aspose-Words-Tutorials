@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOM を使用して差し込み印刷アドレスブロックフィールドを挿入する
 
 ## 導入
@@ -131,14 +125,3 @@ Asposeコミュニティと技術チームからサポートを受けること�
 
 ### Aspose.Words を使用して Word 文書の他の側面を自動化できますか?
 もちろんです！Aspose.Words for .NETは、ドキュメントの生成、編集、変換などを自動化する幅広い機能を提供します。 [ドキュメント](https://reference.aspose.com/words/net/) 詳細についてはこちらをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

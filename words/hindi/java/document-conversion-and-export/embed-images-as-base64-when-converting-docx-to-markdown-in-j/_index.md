@@ -64,10 +64,6 @@ title: Java में DOCX को Markdown में बदलते समय �
 url: /hi/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को Markdown में Java के साथ परिवर्तित करते समय छवियों को Base64 के रूप में एम्बेड करें
 
 क्या आपको कभी Word DOCX फ़ाइल को Markdown में परिवर्तित करते समय **छवियों को Base64 के रूप में एम्बेड** करने की ज़रूरत पड़ी है? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उत्पन्न Markdown बाहरी छवि फ़ाइलों को संदर्भित करता है, जिससे स्थैतिक‑साइट जेनरेटर्स या दस्तावेज़ीकरण पाइपलाइन की पोर्टेबिलिटी टूट जाती है।  
@@ -298,10 +294,3 @@ A: JVM हीप (`-Xmx4g`) बढ़ाएँ या स्रोत दस्�
 - [DOCX को परिवर्तित करते समय Markdown में छवियों को एम्बेड करने का तरीका](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [DOCX को Markdown में परिवर्तित करते समय इमेज को CDN पर अपलोड करना (पूर्ण)](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [DOCX को Markdown में परिवर्तित करें और गणित समीकरणों को LaTeX में एक्सपोर्ट करें](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bevorzugten Breitentyp abrufen
 
 ## Einführung
@@ -127,14 +121,3 @@ Dieses Tutorial behandelt speziell Word-Dokumente. Für andere Dokumenttypen ben
 ### Benötige ich eine Lizenz, um Aspose.Words für .NET zu verwenden?
 
 Ja, Aspose.Words für .NET ist ein lizenziertes Produkt. Sie können eine kostenlose Testversion erhalten [Hier](https://releases.aspose.com/) oder eine vorläufige Lizenz [Hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

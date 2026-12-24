@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Words में कस्टम डेटा स्रोतों के साथ मेल मर्ज में महारत हासिल करना
 
 ## परिचय
@@ -260,13 +253,3 @@ class EmployeeMailMergeDataSource implements IMailMergeDataSource {
    - यह एक कार्यान्वयन है `IMailMergeDataSource` आपको Aspose.Words में मेल मर्ज के लिए कस्टम जावा ऑब्जेक्ट्स का उपयोग करने की अनुमति देता है।
 2. **मैं मेल मर्ज में नेस्टेड डेटा संरचनाओं को कैसे संभालूँ?**
    - उपयोग `getChildDataSource` पदानुक्रमिक संबंधों को प्रभावी ढंग से प्रबंधित करने के लिए अपने डेटा स्रोत वर्गों में विधि का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

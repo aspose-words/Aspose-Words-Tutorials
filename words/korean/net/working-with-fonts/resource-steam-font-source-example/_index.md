@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 리소스 Steam 글꼴 소스 예시
 
 ## 소개
@@ -117,15 +111,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFolders.pdf");
 ### Q5: Aspose.Words에 대한 임시 라이센스를 받을 수 있나요?
 
 네, 임시면허를 취득할 수 있습니다. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

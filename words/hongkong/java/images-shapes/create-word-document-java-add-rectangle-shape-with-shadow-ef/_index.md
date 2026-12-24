@@ -20,10 +20,6 @@ title: 使用 Java 建立 Word 文件 – 添加帶陰影效果的矩形形狀
 url: /zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Word 文件（Java） – 新增矩形形狀與陰影效果
 
 曾經需要 **create word document java**，但想讓它看起來更精緻嗎？也許你正在開發報表產生器，而單純的頁面根本不夠用。好消息是，使用 Aspose.Words for Java，你可以在文件中插入矩形形狀，為它添加顏色，甚至加上一個細緻的陰影——只需幾行程式碼。
@@ -201,8 +197,3 @@ public class ShadowEffectDemo {
 接下來可以做什麼？試著疊加多個形狀、使用 `ShadowStyle.ETCHED` 來獲得不同的視覺效果，或將此與表格產生結合，打造完整的報表。所有可能性僅受想像力（以及 Aspose 授權等級）的限制。
 
 如果在實作過程中遇到任何問題或有進一步的改進想法，歡迎在下方留言。祝開發順利，讓你的 Word 文件不再單調！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

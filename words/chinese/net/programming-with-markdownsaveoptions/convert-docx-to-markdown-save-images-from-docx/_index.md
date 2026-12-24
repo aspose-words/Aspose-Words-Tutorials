@@ -48,10 +48,6 @@ title: 将 docx 转换为 markdown 并从 docx 中保存图片
 url: /zh/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-save-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 markdown 并保存 docx 中的图片
 
 是否曾想过在 **将 docx 转换为 markdown** 时不丢失 Word 文件中嵌入的图片？你并不孤单——开发者常常需要一个干净的 Markdown 版报告，同时保留每个图表、徽标或截图。
@@ -214,8 +210,3 @@ More text follows...
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

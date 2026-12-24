@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 텍스트 방향
 
 ## 소개
@@ -114,14 +108,3 @@ Aspose.Words for .NET을 사용하면 Word 문서의 텍스트 방향을 간편�
 ### Aspose.Words for .NET에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 자세한 내용은 다음을 확인하세요. [.NET 문서용 Aspose.Words](https://reference.aspose.com/words/net/). 다음과 같은 추가 리소스를 탐색할 수도 있습니다. [다운로드 링크](https://releases.aspose.com/words/net/), [구입하다](https://purchase.aspose.com/buy), [무료 체험](https://releases.aspose.com/), [임시 면허](https://purchase.aspose.com/temporary-license/), 그리고 [지원하다](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

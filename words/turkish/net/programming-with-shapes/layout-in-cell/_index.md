@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hücredeki Düzen
 
 ## giriiş
@@ -153,14 +147,3 @@ Evet, her satır için farklı yükseklikler belirleyebilirsiniz. `RowFormat.Hei
 
 ### Belgeden filigranı nasıl kaldırabilirim?
 Filigranı, belgenin şekiller koleksiyonunda bulup çağırarak kaldırabilirsiniz. `Remove` yöntem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

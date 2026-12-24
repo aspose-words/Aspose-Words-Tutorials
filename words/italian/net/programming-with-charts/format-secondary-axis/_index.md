@@ -86,23 +86,11 @@ og_description: Aggiungi un asse X secondario a un grafico a linee Word e format
 og_image_alt: Guida che mostra come aggiungere un asse X secondario a un grafico a linee Word e formattare le sue etichette per visualizzare le unità in migliaia usando Aspose.Words per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatta l'asse X secondario e imposta le unità di visualizzazione su migliaia nei grafici a linee di Word utilizzando Aspose.Words per .NET
 Questo tutorial ti guida nella creazione di un documento Word che contiene un grafico a linee, nell'aggiunta di un asse X secondario e nella configurazione di tale asse per mostrare i valori in migliaia. Imparerai anche come applicare un formato numerico personalizzato alle etichette dell'asse secondario, offrendoti un controllo preciso su come i dati vengono presentati. Segui i passaggi per migliorare la leggibilità dei grafici multi‑asse nei tuoi report Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -142,12 +130,3 @@ A: No – il codice di formato viene applicato solo all'asse che modifichi (`sec
 
 **Q: Cosa succede se dimentico di cancellare la serie demo con `lineChart.Series.Clear();`?**  
 A: Il grafico conterrà la serie demo predefinita oltre a quelle che aggiungi, il che può portare a linee extra e categorie non corrispondenti; cancellare la collezione garantisce che compaiano solo i dati desiderati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

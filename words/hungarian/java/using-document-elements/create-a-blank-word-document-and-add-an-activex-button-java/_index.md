@@ -35,10 +35,6 @@ title: Hozzon létre egy üres Word-dokumentumot, és adjon hozzá egy ActiveX g
 url: /hu/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása és ActiveX gomb hozzáadása (Java)
 
 Ha **programozottan szeretne üres Word dokumentumot** létrehozni, ez az útmutató megmutatja, hogyan teheti meg Java és az Aspose.Words segítségével. Emellett megtanulja, hogyan **adjunk hozzá egy ActiveX gombot**, **állítsuk be a gomb feliratát**, és **állítsuk be a gomb méreteit**, hogy a vezérlő pontosan úgy nézzen ki, ahogy elvárja.
@@ -198,8 +194,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilder használatával az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Vízjel hozzáadása dokumentumhoz az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

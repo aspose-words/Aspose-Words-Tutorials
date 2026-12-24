@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從資料表產生表
 
 ## 介紹
@@ -215,14 +209,3 @@ Aspose.Words for Java 是一個功能強大的程式庫，用於以程式設計�
 
 ### 我可以在哪裡獲得 Aspose.Words 的支援？
 您可以在 [Aspose 論壇](https://forum。aspose.com/c/words/8/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

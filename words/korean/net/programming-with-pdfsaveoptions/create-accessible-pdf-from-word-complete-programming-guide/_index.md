@@ -57,10 +57,6 @@ title: Word에서 접근 가능한 PDF 만들기 – 완전 프로그래밍 가�
 url: /ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 접근성 PDF 만들기 – 완전 프로그래밍 가이드
 
 Word 문서에서 **접근성 PDF** 파일을 바로 만들고 싶지만 어떤 설정을 바꿔야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 `doc.Save()` 호출만으로는 PDF/UA‑2 준수를 위한 접근성 정보가 자동으로 포함되지 않는다는 사실에 부딪히곤 합니다.
@@ -298,13 +294,7 @@ PDF/UA‑2 를 지원하는 리더(예: Adobe Acrobat Pro) 로 생성 파일을 
 
 ![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
 
-
 ## 다음에 배울 내용은?
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

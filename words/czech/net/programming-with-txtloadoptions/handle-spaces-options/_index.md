@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Možnosti úchytů prostorů
 
 ## Zavedení
@@ -120,14 +114,3 @@ Aspose.Words se primárně zaměřuje na úvodní a koncové mezery. Pro složit
 
 ### Kde najdu více informací o Aspose.Words pro .NET?  
 Můžete navštívit [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/) pro podrobnější informace a zdroje.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

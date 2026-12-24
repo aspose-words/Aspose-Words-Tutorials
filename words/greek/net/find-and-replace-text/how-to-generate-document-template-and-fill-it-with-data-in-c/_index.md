@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε πρότυπο εγγράφου κ
 url: /el/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε πρότυπο εγγράφου και να το γεμίσετε με δεδομένα σε C#
 
 Αν χρειάζεστε να **δημιουργήσετε πρότυπο εγγράφου** αρχεία που μπορούν να επαναχρησιμοποιηθούν για τιμολόγια, συμβόλαια ή εκθέσεις, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε να **συμπληρώνετε πρότυπο Word** placeholders, να τα αντικαθιστάτε με πραγματικές τιμές, και τελικά να **γεμίζετε πρότυπα docx** αρχεία προγραμματιστικά.
@@ -226,8 +222,3 @@ Verification – name found: True
 - [Έγγραφο Word - Εύρεση και Αντικατάσταση Κειμένου](/words/english/net/find-and-replace-text/)
 - [Δημιουργία Εγγράφου Word](/words/english/java/word-processing/generate-word-document/)
 - [Ανάκτηση Κατεστραμμένου DOCX – Άνοιγμα & Φόρτωση Εγγράφου Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

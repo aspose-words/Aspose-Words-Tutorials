@@ -44,10 +44,6 @@ title: Crea un report di sintesi in C# – Guida completa passo passo
 url: /it/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un report di sintesi in C# – Guida completa passo‑passo
 
 Ti sei mai chiesto **come riassumere automaticamente i documenti Word** senza copiare e incollare i paragrafi a mano? Non sei l’unico. Che tu abbia bisogno di un briefing rapido per un lungo report o di alimentare una dashboard con informazioni concise, la capacità di **creare un report di sintesi** in modo programmatico può far risparmiare ore di lavoro manuale.
@@ -324,8 +320,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 - [Crea markdown da Word – Guida completa C#](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Crea un documento Word con tabella usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

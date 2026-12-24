@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # جدول المحتويات الجيل
 
 ## مقدمة
@@ -42,7 +36,6 @@ import com.aspose.words.*;
 
 الخطوة الأولى هي إنشاء مستند جديد واستخدامه `DocumentBuilder` فئة للتلاعب بها.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## الخطوة 2: إدراج جدول المحتويات
 
 الآن، دعونا نقوم بإدراج جدول المحتويات في بداية المستند.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## الخطوة 3: إضافة عناوين لملء جدول المحتويات
 
 لتعبئة جدول المحتويات، تحتاج إلى إضافة فقرات ذات أنماط عناوين.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 لإظهار مستويات جدول المحتويات، قم بتضمين العناوين المتداخلة.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 يجب تحديث حقل جدول المحتويات لعرض أحدث العناوين.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## الخطوة 6: حفظ المستند
 
 وأخيرًا، احفظ المستند بالتنسيق المطلوب.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
 
 ### أين يمكنني العثور على مزيد من الوثائق؟
 تحقق من [توثيق Aspose.Words لـ Java](https://reference.aspose.com/words/java/) لمزيد من الأمثلة والتفاصيل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

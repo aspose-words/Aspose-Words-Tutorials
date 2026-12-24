@@ -37,10 +37,6 @@ title: Come creare un grafico a torta, inserirlo e personalizzare l'orientamento
 url: /it/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un grafico a torta, inserirlo e personalizzare l'orientamento in Java
 
 Se hai bisogno di **creare un grafico a torta** all'interno di un documento Word, questa guida ti mostra esattamente come farlo. Vedrai come **inserire un grafico a torta**, far esplodere una fetta per enfatizzarla e **cambiare l'orientamento del grafico** con una semplice rotazione.
@@ -193,8 +189,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

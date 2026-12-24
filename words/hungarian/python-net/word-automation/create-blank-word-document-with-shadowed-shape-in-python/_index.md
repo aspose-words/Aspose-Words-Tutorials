@@ -37,10 +37,6 @@ title: Üres Word-dokumentum létrehozása árnyékolt alakzattal Pythonban
 url: /hu/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása árnyékolt alakzattal Pythonban
 
 Ha **üres Word dokumentumot** kell létrehoznod, és egy egyedi grafikát szeretnél hozzáadni, ez az útmutató mindezt lefedi. Lépésről lépésre bemutatjuk, hogyan **szúrj be alakzatot a Wordbe**, alkalmazz **külső árnyékot az alakzatra**, és végül **mentsd PDF‑ként Python segítségével**.
@@ -190,14 +186,8 @@ Innen tovább felfedezheted a fejlettebb stíluslehetőségeket, hozzáadhatsz s
 
 Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
 - [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

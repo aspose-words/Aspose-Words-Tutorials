@@ -33,10 +33,6 @@ title: كيفية تحويل ملف docx إلى txt في بايثون باستخ
 url: /ar/python/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل docx إلى txt في Python باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **convert docx to txt** بسرعة، يوضح لك هذا الدليل حلاً كاملاً في Python. ستتعلم كيفية **load word document python**، وتكوين ترميز UTF‑8، و**export word document txt** ببضع أسطر من الشيفرة فقط.
@@ -183,8 +179,3 @@ if __name__ == "__main__":
 
 - [تحويل docx إلى txt – دليل كامل لحفظ Word كنص عادي](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [دروس Word إلى PDF: تحويل DOCX إلى PDF باستخدام Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

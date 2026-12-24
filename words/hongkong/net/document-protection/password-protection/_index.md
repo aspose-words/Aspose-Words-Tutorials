@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文件中的密碼保護
 
 ## 介紹
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 最後，讓我們將受保護的文檔儲存到指定的目錄。
 
-
 使用 `Save` 方法來保存您的文件。提供您想要儲存文件的路徑以及檔案名稱。
 
 ```csharp
@@ -119,15 +112,3 @@ doc.Save(dataDir + "DocumentProtection.PasswordProtection.docx");
 ### 在哪裡可以找到有關 Aspose.Words 的更多文件？
 
 您可以在 [Aspose.Words 文件頁面](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

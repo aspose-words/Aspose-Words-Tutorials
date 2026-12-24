@@ -65,10 +65,6 @@ title: Δημιουργία εγγράφων συμβατών με PDF/UA με �
 url: /el/python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # δημιουργία εγγράφων συμβατών με pdfua με Aspose.Words Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε αρχεία pdfua συμβατά** χωρίς να περνάτε ώρες παλεύοντας με ετικέτες προσβασιμότητας; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν χρειάζονται ένα έγγραφο PDF/UA‑1‑ready για νομικές ή κυβερνητικές υποβολές, και οι συνήθεις βιβλιοθήκες PDF είτε δεν παρέχουν την κατάλληλη υποστήριξη είτε απαιτούν ένα λαβύρινθο χειροκίνητης διαχείρισης ετικετών.
@@ -259,8 +255,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

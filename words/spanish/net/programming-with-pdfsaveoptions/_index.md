@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con opciones de guardado de PDF
 
 Los tutoriales de Aspose.Words para .NET sobre procesamiento de textos con PdfSaveOptions le guían a través de las diversas funciones y técnicas para el procesamiento de textos con opciones de guardado de PDF. Estos tutoriales le ayudan a comprender cómo personalizar la conversión de Word a PDF modificando la configuración de diseño, las fuentes, las imágenes, los metadatos y más.
@@ -89,11 +83,3 @@ Si desea convertir documentos de Word a PDF para distribuirlos en línea, archiv
 | [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/) | Aprenda a crear PDFs accesibles desde Word con Aspose.Words para .NET siguiendo una guía completa de programación paso a paso. |
 | [Crear archivo PDF/UA compatible desde Word – Guía completa de exportación](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | Aprenda a generar archivos PDF/UA totalmente compatibles desde documentos Word con Aspose.Words para .NET en esta guía completa. |
 | [Guardar documento como PDF en C# – Exportar formas incrustadas](./save-document-as-pdf-in-c-export-inline-shapes/) | Aprenda a exportar formas incrustadas al guardar un documento Word como PDF usando Aspose.Words para .NET en C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

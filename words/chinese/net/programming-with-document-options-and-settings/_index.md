@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文档选项和设置进行文字处理
 
 Aspose.Words for .NET 的“使用文档选项和设置进行文字处理”教程将引导您了解 Aspose.Words for .NET 中操作文档选项和设置的各种功能和技巧。这些教程将帮助您了解如何自定义上传设置、管理字体、文档格式、模板等。
@@ -31,14 +25,3 @@ Aspose.Words for .NET 的“使用文档选项和设置进行文字处理”教�
 | [添加日语作为编辑语言](./add-japanese-as-editing-languages/) 通过这份详细的分步指南了解如何使用 Aspose.Words for .NET 在文档中添加日语作为编辑语言。|
 | [将俄语设置为默认编辑语言](./set-russian-as-default-editing-language/) 了解如何使用 Aspose.Words for .NET 将俄语设置为 Word 文档的默认编辑语言。请按照我们的分步指南获取详细说明。|
 | [设置页面设置和章节格式](./set-page-setup-and-section-formatting/) 学习如何使用 Aspose.Words for .NET 在 Word 文档中设置页面设置和章节格式，并遵循我们的分步指南。轻松提升文档的呈现效果。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

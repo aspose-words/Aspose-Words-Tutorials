@@ -32,10 +32,6 @@ title: 如何在 C# 中使用 X509 证书签署 Word 文档
 url: /zh/java/document-security/how-to-sign-word-document-in-c-using-an-x509-certificate/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 X509 证书对 Word 文档进行签名
 
 如果您需要以编程方式**签署 Word 文档**，本教程将向您展示一个完整、可直接运行的解决方案。您将学习如何从 *.pfx* 文件**加载 x509 证书**，配置签名级别，并生成符合标准的 XML 签名，可附加到合同中。
@@ -216,8 +212,3 @@ class Program
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

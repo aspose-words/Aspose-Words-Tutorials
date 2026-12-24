@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx をパスワードで暗号化する
 
 ## 導入
@@ -100,15 +94,3 @@ Aspose.Words for .NET は主に Word 文書を処理します。その他のフ�
 ### Aspose.Words for .NET は複数のドキュメントのバッチ暗号化をサポートしていますか?
 
 はい、このチュートリアルで説明したのと同じ手順を使用して、複数のドキュメントをループし、各ドキュメントに暗号化を適用するスクリプトを作成できます。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

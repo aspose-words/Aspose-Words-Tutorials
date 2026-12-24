@@ -49,10 +49,6 @@ title: Créer un document Word vierge avec un bouton de commande – guide étap
 url: /fr/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge avec un bouton de commande – guide étape par étape
 
 Si vous devez **créer un document Word vierge** contenant un bouton interactif, ce tutoriel vous montre exactement comment le faire avec Aspose.Words for .NET. Vous apprendrez à **insérer un bouton de commande**, à ajuster son apparence et à le rendre cliquable — le tout en quelques lignes de C#.
@@ -229,13 +225,7 @@ Bon codage, et profitez de la création de documents Word plus riches avec des c
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Créer une forme de groupe dans un document Word avec Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Créer un document Word avec Aspose.Words pour .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

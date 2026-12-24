@@ -33,10 +33,6 @@ title: 以程式方式建立 Word 文件並插入按鈕
 url: /zh-hant/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式方式建立 Word 文件並插入按鈕
 
 如果您需要**以程式方式建立 Word 文件**，Aspose.Words 提供了流暢的 API，讓您可以加入如 CommandButton 等互動控制項。本教學亦說明**如何使用 DocumentBuilder**、**如何儲存 Word 文件按鈕**，以及**如何設定指令按鈕標題**，使按鈕在 .docx 檔案中呈現如您所預期的樣子。
@@ -225,8 +221,3 @@ class Program
 - [建立新 Word 文件](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [使用 Aspose.Words for .NET 建立 Word 文件](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [在 Word 文件中插入內嵌影像](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

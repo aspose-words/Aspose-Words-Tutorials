@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trzymaj stół razem
 
 ## Wstęp
@@ -101,14 +95,3 @@ Możesz rozpocząć bezpłatny okres próbny od [Tutaj](https://releases.aspose.
 
 ### Czy mogę zastosować inne formatowanie w tabeli, nie naruszając jej spójności?  
 Oczywiście! Możesz sformatować swoją tabelę według potrzeb, zapewniając jednocześnie, że pozostanie na jednej stronie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

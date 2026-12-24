@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klare Inhaltssteuerung
 
 ## Einführung
@@ -117,15 +111,3 @@ Strukturierte Dokument-Tags (SDTs) sind Inhaltssteuerelemente in Word-Dokumenten
 ### Wo finde ich die Dokumentation für Aspose.Words?
 
 Die Dokumentation ist verfügbar [Hier](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

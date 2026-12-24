@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stil der Kopf- und Fußzeile des Dokuments
 
 Möchten Sie Ihre Kenntnisse zur Dokumentformatierung mit Java verbessern? In diesem umfassenden Leitfaden führen wir Sie durch die Gestaltung von Dokumentkopf- und -fußzeilen mit Aspose.Words für Java. Egal, ob Sie ein erfahrener Entwickler sind oder gerade erst anfangen – unsere Schritt-für-Schritt-Anleitungen und Quellcodebeispiele helfen Ihnen, diesen wichtigen Aspekt der Dokumentverarbeitung zu meistern.
-
 
 ## Einführung
 
@@ -132,13 +125,3 @@ In diesem ausführlichen Leitfaden haben wir die Kunst der Gestaltung von Dokume
 Denken Sie daran, diese Fähigkeiten zu üben und mit verschiedenen Stilen zu experimentieren, um die beste Lösung für Ihre Dokumente zu finden. Aspose.Words für Java ermöglicht Ihnen die volle Kontrolle über Ihre Dokumentformatierung und eröffnet Ihnen endlose Möglichkeiten zur Erstellung beeindruckender Inhalte.
 
 Erstellen Sie Dokumente, die einen bleibenden Eindruck hinterlassen. Ihre neu gewonnene Expertise im Gestalten von Kopf- und Fußzeilen wird Sie zweifellos auf den Weg zur Perfektion bringen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

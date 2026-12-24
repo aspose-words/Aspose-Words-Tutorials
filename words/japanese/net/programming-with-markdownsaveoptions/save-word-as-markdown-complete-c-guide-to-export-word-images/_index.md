@@ -21,10 +21,6 @@ title: Word を Markdown に保存 – Word 画像をエクスポートする完
 url: /ja/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide-to-export-word-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown として保存 – 完全 C# ガイド
 
 Word を **markdown として保存** したいと思ったことはありませんか？ しかし画像をそのまま保持する方法が分からない…という方は多いです。DOCX ファイルを markdown に変換しつつ、元の画像を正しく表示させたいと考える開発者は壁にぶつかりがちです。  
@@ -262,8 +258,3 @@ class Program
 ここからは、静的サイトブログの生成やドキュメントジェネレータへの入力、CI パイプラインへの統合など、さまざまな応用が可能です。多数のファイルを **docx から markdown に変換** したい場合は、コードをループでラップすればすぐに実装できます。
 
 Aspose.Words のテーブル処理や markdown 構文のカスタマイズについて質問があればコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

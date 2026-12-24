@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatação de parágrafos em documentos do Word
 
 ## Introdução
@@ -116,14 +110,3 @@ Com certeza! O Aspose.Words para .NET suporta uma ampla gama de opções de form
 
 ### Onde posso encontrar documentação e suporte mais detalhados?
 Você pode acessar a documentação detalhada [aqui](https://reference.aspose.com/words/net/) e buscar apoio [aqui](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z pól w Aspose.Words dla Java
-
 
 W tym samouczku krok po kroku pokażemy Ci, jak używać pól w Aspose.Words for Java, aby z łatwością manipulować dokumentami. Aspose.Words for Java to potężne API, które pozwala programowo pracować z dokumentami Word, dając Ci pełną kontrolę nad ich zawartością i formatowaniem.
 
@@ -386,16 +379,3 @@ Tak, Aspose.Words for Java zapewnia doskonałą obsługę treści HTML w dokumen
 Aspose.Words for Java to produkt komercyjny, ale możesz zapoznać się z jego funkcjami, korzystając z bezpłatnej wersji próbnej [Tutaj](https://releases.aspose.com/).
 
 Zacznij korzystać z Aspose.Words for Java już dziś i przejmij kontrolę nad swoimi dokumentami Word, jak nigdy dotąd!
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

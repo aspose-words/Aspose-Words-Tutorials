@@ -54,10 +54,6 @@ title: Hoe de codering specificeren bij het laden van een document met Aspose.Wo
 url: /nl/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de codering opgeven bij het laden van een document met Aspose.Words voor Java
 
 Als je **hoe je de codering opgeeft** voor een bronbestand in Java, laat deze tutorial je de exacte stappen zien. Of het document nu Big5, UTF‑8 of een andere tekenset gebruikt, je kunt het leesproces regelen met `LoadOptions`. Aan het einde van de gids begrijp je waarom tekencodering belangrijk is, hoe je de `setEncoding`‑methode toepast en hoe je kunt verifiëren dat het document correct wordt geladen.
@@ -270,8 +266,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe RTF-tekst te converteren met UTF-8-codering in Java met Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Hoe opties in te stellen in Aspose.Words voor Java – volledige gids](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Herstel beschadigd DOCX Word-document met Aspose.Words LoadOptions – Java-gids](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

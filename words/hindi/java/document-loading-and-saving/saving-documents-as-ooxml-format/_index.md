@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Words में OOXML प्रारूप में दस्तावेज़ों को सहेजना
-
 
 ## Java के लिए Aspose.Words में OOXML प्रारूप में दस्तावेज़ों को सहेजने का परिचय
 
@@ -185,14 +178,3 @@ public void setCompressionLevel() throws Exception
 ### किसी दस्तावेज़ को OOXML प्रारूप में सहेजते समय डिफ़ॉल्ट संपीड़न स्तर क्या है?
 
 Java के लिए Aspose.Words का उपयोग करके OOXML प्रारूप में दस्तावेज़ सहेजते समय डिफ़ॉल्ट संपीड़न स्तर है `NORMAL`. आप संपीड़न स्तर को बदल सकते हैं `SUPER_FAST` या `MAXIMUM` जरुरत के अनुसार।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

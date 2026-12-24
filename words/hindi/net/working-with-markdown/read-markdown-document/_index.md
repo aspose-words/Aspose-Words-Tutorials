@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मार्कडाउन दस्तावेज़ पढ़ें
 
 ## परिचय
@@ -99,14 +93,3 @@ doc.Save(dataDir + "WorkingWithMarkdown.ReadMarkdownDocument.md");
 ### यदि मुझे Aspose.Words for .NET में कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?
 
 आप Aspose समुदाय मंचों से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

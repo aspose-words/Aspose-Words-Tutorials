@@ -22,10 +22,6 @@ title: Create PNG Grid from Word Document – Step‑by‑Step Guide
 url: /net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PNG Grid from Word Document – Complete C# Tutorial
 
 Ever needed to **create png grid** from a multi‑page Word file and wondered how to do it without stitching images together manually? You're not the only one. In many reporting or archival scenarios you have a long .docx and you want a single image that shows several pages at once—think of a thumbnail sheet or a quick‑look preview.  
@@ -194,8 +190,3 @@ All of these build on the same core concepts of **convert word to image**, **set
 You now have a complete, production‑ready method to **create png grid** from any multi‑page Word document. By loading the document, configuring `ImageSaveOptions` for a grid layout, and saving with a single call, you’ve covered everything from **convert word to png** to **set image resolution** and **save docx as png**.  
 
 Give it a try, tweak the column count, play with DPI, and watch how quickly you can generate professional‑looking preview sheets. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

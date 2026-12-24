@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kötőkötés elsajátítása Aspose.Words segítségével Java-ban
 
 ## Bevezetés
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 Az Aspose.Words elválasztási funkcióinak használatakor a teljesítmény optimalizálása:
 - **Gyorsítótár szótárfájlok**: A szótárfájlokat a memóriában kell tárolni, ha gyakran használják őket.
 - **Patakkezelés**: Hatékonyan kezelje a streameket az erőforrások szükségtelen felhasználásának elkerülése érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

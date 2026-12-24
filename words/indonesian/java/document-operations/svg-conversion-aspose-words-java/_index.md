@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Panduan Lengkap Konversi SVG dengan Aspose.Words untuk Java: Manajemen Sumber Daya dan Opsi Lanjutan
 
 ## Perkenalan
@@ -212,13 +205,3 @@ Dengan menetapkan resolusi gambar maksimum, Anda dapat menyeimbangkan antara kes
 
 ## Kesimpulan
 Panduan ini memberikan gambaran menyeluruh tentang cara mengonversi dokumen Word ke SVG menggunakan Aspose.Words untuk Java. Dengan memahami dan menerapkan opsi lanjutan ini, Anda dapat memastikan keluaran SVG berkualitas tinggi yang disesuaikan dengan kebutuhan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

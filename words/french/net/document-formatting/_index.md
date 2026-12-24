@@ -7,14 +7,7 @@
 "weight": 1490
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatage de documents
-
 
 Ce tutoriel aborde divers aspects tels que la mise en forme de texte, de paragraphes, de tableaux, d'images et bien plus encore. Il propose des exemples de code clairs et des explications étape par étape pour vous guider dans la mise en forme de documents avec Aspose.Words. Que vous soyez débutant ou développeur expérimenté, ce tutoriel sera une ressource précieuse pour améliorer vos compétences en mise en forme de documents avec Aspose.Words pour .NET.
 
@@ -30,14 +23,3 @@ Ce tutoriel aborde divers aspects tels que la mise en forme de texte, de paragra
 | [Modifier l'espacement et le retrait des paragraphes asiatiques dans un document Word](./change-asian-paragraph-spacing-and-indents/) | Apprenez à modifier l'espacement et les retraits des paragraphes asiatiques dans les documents Word à l'aide d'Aspose.Words pour .NET avec ce guide complet, étape par étape. |
 | [Aligner sur la grille dans un document Word](./snap-to-grid/) | Découvrez comment activer l'alignement sur la grille dans vos documents Word avec Aspose.Words pour .NET. Ce tutoriel détaillé couvre les prérequis, un guide étape par étape et une FAQ. |
 | [Obtenir un séparateur de style de paragraphe dans un document Word](./get-paragraph-style-separator/) Apprenez à identifier et à gérer les séparateurs de style de paragraphe dans les documents Word à l'aide d'Aspose.Words pour .NET avec ce didacticiel complet, étape par étape. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

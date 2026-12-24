@@ -38,10 +38,6 @@ title: Πώς να προσθέσετε γραμμές σύνδεσης σε δ�
 url: /el/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε γραμμές οδηγού σε διάγραμμα πίτας σε Java με το Chart API
 
 Αν χρειάζεστε **να προσθέσετε γραμμές οδηγού σε διάγραμμα πίτας** σε Java, αυτός ο οδηγός σας καθοδηγεί μέσα από τη διαδικασία. Θα δείτε πώς να εισάγετε ένα διάγραμμα πίτας, να εκτοξεύσετε ένα τμήμα για έμφαση, να αλλάξετε το χρώμα του και, τέλος, να ενεργοποιήσετε τις γραμμές οδηγού που ετικετοφορούν το εκτοξευμένο τμήμα.
@@ -212,8 +208,3 @@ public class AddLeaderLinesDemo {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Add Date Time Values To Axis Of A Chart](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

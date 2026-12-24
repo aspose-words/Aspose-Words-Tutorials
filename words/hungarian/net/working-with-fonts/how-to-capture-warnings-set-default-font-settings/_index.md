@@ -25,10 +25,6 @@ title: Figyelmeztetések rögzítése – Alapértelmezett betűtípus beállít
 url: /hu/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rögzítsünk figyelmeztetéseket – Alapértelmezett betűtípus beállítások megadása
 
 **A figyelmeztetések rögzítése** gyakori igény, amikor az Aspose.Words-szal dolgozol, különösen ha a dokumentumaid olyan betűtípusokra támaszkodnak, amelyek a célgépen nem állnak rendelkezésre. Nyitottál már egy DOCX-et, és azon tűnődtél, miért néz ki a megjelenés hibásan? A válasz gyakran egy hiányzó betűtípusról szóló figyelmeztetésben rejlik.  
@@ -205,8 +201,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **Nem jelennek meg figyelmeztetések**, pedig a megjelenés hibás | A dokumentum *beágyazott* betűtípusokat használhat, amelyeket az Aspose.Words helyettesítés nélkül jelenít meg. | Ellenőrizd a `Document.HasEmbeddedFonts` értékét, és fontold meg a beágyazott betűtípusok kinyerését, ha más gépen is szükséged van rájuk. |
 | **Több figyelmeztetés a** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

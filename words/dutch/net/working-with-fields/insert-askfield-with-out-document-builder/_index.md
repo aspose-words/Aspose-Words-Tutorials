@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASKField invoegen zonder documentbuilder
 
 ## Invoering
@@ -129,14 +123,3 @@ Ja, door het ASK-veld bij te werken, wordt ervoor gezorgd dat alle eigenschappen
 
 ### Kan ik de prompttekst en het standaardantwoord aanpassen?
 Absoluut! U kunt aangepaste prompttekst en standaardantwoorden instellen om het ASK-veld aan te passen aan uw specifieke behoeften.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

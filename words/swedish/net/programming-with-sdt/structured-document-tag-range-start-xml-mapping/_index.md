@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taggintervall för strukturerat dokument Start XML-mappning
 
 ## Introduktion
@@ -128,14 +122,3 @@ Absolut! Du kan mappa komplexa XML-strukturer till SDT:er genom att använda det
 
 ### Hur kan jag ta bort en XML-del från ett dokument?
 Du kan ta bort en XML-del genom att anropa `Remove` metod på `CustomXmlParts` samling, passerar `xmlPartId` av den XML-del du vill ta bort.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

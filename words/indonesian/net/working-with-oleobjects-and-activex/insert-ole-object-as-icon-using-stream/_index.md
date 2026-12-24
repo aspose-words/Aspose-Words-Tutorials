@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Objek Ole Sebagai Ikon Menggunakan Stream
 
 ## Perkenalan
@@ -105,14 +99,3 @@ Metode ini akan memunculkan pengecualian. Pastikan jalur ke file Anda sudah bena
 
 ### Mungkinkah menautkan objek yang tertanam alih-alih menanamkannya?
 Ya, Aspose.Words memungkinkan Anda menyisipkan objek OLE yang tertaut, yang mereferensikan berkas tanpa menyematkan kontennya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

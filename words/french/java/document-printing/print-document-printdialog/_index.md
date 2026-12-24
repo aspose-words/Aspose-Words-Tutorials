@@ -7,15 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imprimer un document avec PrintDialog
-
-
 
 ## Introduction
 
@@ -113,14 +105,3 @@ Oui, Aspose.Words pour Java est compatible avec divers systèmes d’exploitatio
 ### Où puis-je trouver plus de documentation et d'exemples ?
 
 Vous pouvez trouver une documentation complète et des exemples pour Aspose.Words pour Java sur le site Web : [Documentation Aspose.Words pour Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

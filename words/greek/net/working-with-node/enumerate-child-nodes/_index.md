@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απαρίθμηση θυγατρικών κόμβων
 
 ## Εισαγωγή
@@ -111,15 +105,3 @@ foreach (Node child in children)
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 Επισκεφθείτε το [Aspose.Words για την τεκμηρίωση του .NET API](https://reference.aspose.com/words/net/) για περισσότερα παραδείγματα και λεπτομερή τεκμηρίωση.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Hoe Word opslaan als PDF en toegankelijk maken met Aspose
 url: /nl/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe je Word opslaat als pdf en toegankelijk maakt met Aspose
 
 Als je **save word as pdf** wilt uitvoeren terwijl je garandeert dat het resulterende bestand werkt met schermlezers, ben je op de juiste plek. In deze tutorial converteren we een DOCX naar PDF, taggen we zwevende vormen voor toegankelijkheid, en leveren we een PDF die voldoet aan WCAG 2.1 AA. Je ziet ook waarom de `setExportFloatingShapesAsInlineTag(true)`‑vlag de sleutelinstelling is voor een toegankelijk resultaat.
@@ -220,8 +216,3 @@ Je weet nu hoe je **save word as pdf** kunt uitvoeren terwijl je ervoor zorgt da
 - [Word naar PDF converteren met Aspose.Words for Java Document Conversion API](/words/java/document-converting/)
 - [DOCX naar PDF converteren in Java met Aspose.Words – Document Converting gebruiken](/words/java/document-converting/using-document-converting/)
 - [Watermerk toevoegen aan DOCX-documenten met Aspose.Words for Java – Converteren en exporteren](/words/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแต่งจุดข้อมูลแผนภูมิเดี่ยวในแผนภูมิ
 
 ## การแนะนำ
@@ -149,14 +143,3 @@ doc.Save(dataDir + "WorkingWithCharts.SingleChartDataPoint.docx");
 ### เป็นไปได้ไหมที่จะสร้างภาพเคลื่อนไหวจุดข้อมูลในแผนภูมิ?
 
 Aspose.Words สำหรับ .NET ไม่รองรับแอนิเมชันสำหรับจุดข้อมูลแผนภูมิ อย่างไรก็ตาม คุณสามารถสร้างแผนภูมิแอนิเมชันโดยใช้เครื่องมืออื่นและฝังลงในเอกสาร Word ของคุณได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มฟิลด์ฟอร์มแบบกล่องกาเครื่องหมายลงในเอกสาร Word ด้วย Aspose.Words
 บทแนะนำนี้แสดงวิธีการสร้างเอกสาร Word ใหม่และใช้ DocumentBuilder ของ Aspose.Words for .NET เพื่อแทรกฟิลด์ฟอร์มแบบกล่องกาเครื่องหมาย โดยการทำตามขั้นตอน คุณจะเห็นโค้ดที่ต้องใช้เพื่อเพิ่มองค์ประกอบเชิงโต้ตอบและจากนั้นบันทึกเอกสารเป็นไฟล์ วิธีนี้เป็นวิธีที่รวดเร็วในการสร้างไฟล์ Word ที่มีฟอร์มอย่างง่ายโดยอัตโนมัติ
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: โหลดเอกสารก่อน (เช่น `Document doc = new 
 
 **Q: ฉันจะอ่านสถานะของกล่องกาเครื่องหมายที่แทรกหลังจากบันทึกเอกสารได้อย่างไร?**
 A: ดึงฟิลด์ฟอร์มผ่าน `doc.Range.FormFields["CheckBox"]` และตรวจสอบคุณสมบัติ `Checked` เพื่อดูว่ามันถูกเลือกหรือไม่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

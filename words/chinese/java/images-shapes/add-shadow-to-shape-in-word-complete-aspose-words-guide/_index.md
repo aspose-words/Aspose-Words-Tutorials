@@ -17,10 +17,6 @@ title: 在 Word 中为形状添加阴影 – 完整的 Aspose.Words 指南
 url: /zh/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中为形状添加阴影 – 完整 Aspose.Words 指南
 
 是否曾经想要 **为 Word 文档中的形状添加阴影**，却不知从何入手？你并不孤单——开发者经常会问 *如何在 Word 中更改阴影颜色*，以获得更强的视觉冲击。  
@@ -243,8 +239,3 @@ System.Console.WriteLine($"Blur: {s.BlurRadius}, OffsetX: {s.OffsetX}, OffsetY: 
 如果你觉得本指南有帮助，请与团队分享，给 Aspose.Words 仓库加星，或在评论中留下你的实验心得。祝编码愉快！  
 
 ![Word 形状带蓝色阴影 – 添加阴影示例](https://example.com/images/shape-shadow.png "添加阴影示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: How to Set FontSettings – Handle Missing Fonts
 url: /net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set FontSettings – Handle Missing Fonts
 
 Ever wondered **how to set FontSettings** when working with Aspose.Words and suddenly run into a document that references a font you don’t have installed? It’s a common snag, especially when processing client‑supplied files on a server that only has a minimal font set. The good news? You can catch those gaps and **handle missing fonts** without your app crashing or producing ugly PDFs.
@@ -219,12 +215,6 @@ What’s next? Try adding a custom font collection for brand‑specific typeface
 
 Got questions about edge cases, such as handling right‑to‑left scripts or emoji fonts? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

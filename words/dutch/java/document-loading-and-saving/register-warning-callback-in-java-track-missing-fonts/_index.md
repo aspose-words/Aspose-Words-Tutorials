@@ -55,10 +55,6 @@ title: Waarschuwingscallback registreren in Java – Ontbrekende lettertypen bij
 url: /nl/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Waarschuwingscallback registreren in Java – Ontbrekende lettertypen bijhouden
 
 Heb je je ooit afgevraagd hoe je **ontbrekende lettertypen kunt bijhouden** bij het laden van een Word‑document met Aspose.Words for Java? Misschien heb je die stille lettertype‑vervangingen gezien en gedacht: “Wat is er met mijn lay‑out gebeurd?” Het goede nieuws is dat je niet hoeft te raden. Door **een waarschuwingscallback te registreren** kun je elk lettertype‑vervangings‑evenement vastleggen op het moment dat het document wordt gelezen, en kun je ook **documentladen aanpassen** zodat het in je pipeline past.
@@ -254,8 +250,3 @@ Happy coding, en moge je documenten altijd precies renderen zoals je bedoeld heb
 - [Waarschuwingscallback in Word‑document](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Thema‑kleuren & lettertypen aanpassen in Aspose.Words Java: Een uitgebreide gids](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Wijzigingen bijhouden in Word‑documenten met Aspose.Words Java: Een complete gids voor documentrevisies](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

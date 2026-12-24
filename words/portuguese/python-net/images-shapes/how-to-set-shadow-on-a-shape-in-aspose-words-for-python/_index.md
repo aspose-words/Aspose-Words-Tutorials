@@ -36,10 +36,6 @@ title: Como definir sombra em uma forma no Aspose.Words para Python
 url: /pt/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como definir sombra em uma forma no Aspose.Words for Python
 
 Se você precisa **definir sombra** para um objeto de desenho, este guia mostra o processo completo. Você verá como adicionar sombra a uma forma, configurar o desfoque, o deslocamento e a cor da sombra, e salvar o documento atualizado sem sair do código.
@@ -212,12 +208,6 @@ Agora você tem uma solução completa e executável para **definir sombra** em 
 
 ## O que você deve aprender a seguir?
 
-
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

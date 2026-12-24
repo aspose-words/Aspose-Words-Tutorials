@@ -25,10 +25,6 @@ title: Cách lưu DOCX thành văn bản – Hướng dẫn đầy đủ để c
 url: /vi/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu DOCX – Hướng Dẫn Toàn Diện Để Chuyển DOCX Sang TXT và Xuất Toán Học
 
 Bạn đã bao giờ tự hỏi **how to save docx** như một tệp văn bản sạch, có thể tìm kiếm được mà không mất các phương trình nhúng chưa? Có thể bạn cần đưa nội dung vào một chỉ mục tìm kiếm, một pipeline máy học, hoặc chỉ muốn một cách nhanh chóng để lấy văn bản thuần từ tài liệu Word. Theo kinh nghiệm của tôi, con đường dễ nhất là sử dụng một thư viện chuyên dụng biết cách xử lý các đối tượng Office Math và cho phép bạn xuất chúng dưới dạng LaTeX.  
@@ -226,8 +222,3 @@ Nếu bạn còn tò mò về các chủ đề liên quan, hãy thử khám phá
 3. Tìm hiểu enum `SaveFormat` của Aspose.Words nếu bạn cần **convert docx to txt** ở các mã hoá khác (UTF‑8, UTF‑16).
 
 Có câu hỏi hoặc tệp DOCX khó khăn mà bạn không thể giải quyết? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 處理空格選項
 
 ## 介紹
@@ -120,14 +114,3 @@ Aspose.Words 主要關注前導空格和尾隨空格。對於更複雜的空白�
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更多資訊？  
 您可以訪問 [Aspose.Words 文檔](https://reference.aspose.com/words/net/) 以獲取更多詳細資訊和資源。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: docx를 markdown으로 변환 – 단계별 C# 가이드
 url: /ko/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 변환 – 완전한 C# 튜토리얼
 
 **docx를 markdown으로 변환**해야 할 때가 있었지만 어떤 API를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다; 많은 개발자들이 Word의 콘텐츠를 가볍고 버전 관리에 친화적인 형식으로 옮기고자 할 때 같은 장벽에 부딪힙니다. 좋은 소식은? 몇 줄의 C# 코드만으로 **워드를 markdown으로 저장**할 수 있으며 이미지도 그대로 유지됩니다.
@@ -198,8 +194,3 @@ Aspose.Words는 markdown이 폰트를 지원하지 않기 때문에 변환 시 �
 ---
 
 *문서 파이프라인을 한 단계 끌어올릴 준비가 되셨나요? `.docx`를 잡고 코드를 실행하면 markdown이 생성됩니다. 문제가 발생하면 아래에 댓글을 남기거나 Aspose.Words API 문서를 살펴보며 더 깊은 커스터마이징을 탐색하세요.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

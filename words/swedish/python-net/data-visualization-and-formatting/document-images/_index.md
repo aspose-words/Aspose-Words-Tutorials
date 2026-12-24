@@ -7,12 +7,7 @@ weight: 11
 url: /sv/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbättra dokumenteffekten med multimediebilder
-
 
 ## Introduktion
 
@@ -168,9 +163,3 @@ Absolut! Aspose.Words kan sömlöst integreras i både webb- och skrivbordsappli
 ### Hur kan jag säkerställa att mitt dokuments filstorlek inte blir för stor?
 
 För att hantera filstorlek, överväg att optimera bilder för webben och använda lämpliga komprimeringsinställningar när du sparar dokumentet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Cách đặt độ phân giải khi chuyển đổi docx sang markdown
 url: /vi/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt độ phân giải khi chuyển đổi docx sang markdown
 
 Bạn đã bao giờ **convert docx to markdown** nhưng không chắc thư viện nào có thể xử lý phương trình, hình ảnh và định dạng mà không gặp rắc rối? Bạn không đơn độc. Trong nhiều dự án—trình tạo site tĩnh, quy trình tài liệu, hoặc chỉ đơn giản là chuyển nội dung sang định dạng thân thiện với hệ thống kiểm soát phiên bản—việc chuyển một tệp Word thành Markdown sạch sẽ là một yêu cầu thường gặp.
@@ -249,11 +245,3 @@ A: Xuất LaTeX cho Office Math đã được hỗ trợ từ phiên bản 22.9;
 - [Cách Chuyển Đổi Docx Sang Markdown Sử Dụng Aspose Words For Java](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Chuyển Đổi Docx Sang Markdown Xuất Phương Trình Toán Học Sang LaTeX Với](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hướng Dẫn Java Chuyển Đổi Docx Sang Markdown Với Trích Xuất Hình Ảnh](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

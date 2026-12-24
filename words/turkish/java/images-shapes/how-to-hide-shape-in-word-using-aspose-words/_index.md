@@ -71,10 +71,6 @@ title: Aspose.Words kullanarak Word'de şekli nasıl gizlersiniz
 url: /tr/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile Word'de Şekli Gizleme
 
 Programlı olarak belge oluştururken **Word'de şekli gizleme** gerekiyorsa, Aspose.Words bunu zahmetsiz kılar. Bu rehberde, bir Word belgesi aspose oluşturmayı, word içinde dikdörtgen şekil eklemeyi ve ardından bu şekli düzen içinde görünmeyecek şekilde gizlemeyi tam olarak göreceksiniz. Tam, çalıştırılabilir örnek sağlanmıştır, böylece IDE'nize kopyalayıp yapıştırabilir ve sonucu hemen görebilirsiniz.
@@ -286,8 +282,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: WordからアクセシブルなPDFを作成する – 完全ガイド
 url: /ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word からアクセシブル PDF を作成する – 完全ガイド
 
 Word ドキュメントから **アクセシブル PDF を作成** したいと思ったことはありますか？どの設定を調整すればよいか分からないことも多いでしょう。あなたは一人ではありません。多くの開発者が、単純な PDF エクスポートではスクリーンリーダー利用者が情報を得られないことに壁を感じています。  
@@ -196,8 +192,3 @@ If you’re ready to go further, try experimenting with:
 Remember, an accessible PDF isn’t just a nice‑to‑have—it’s a requirement for inclusive software. Give it a try, tweak the options to fit your project, and let your users enjoy content that works for everyone.
 
 コーディングを楽しんで、あなたの PDF が常に読みやすいものとなりますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

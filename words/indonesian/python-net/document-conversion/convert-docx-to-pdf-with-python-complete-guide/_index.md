@@ -62,10 +62,6 @@ title: Mengonversi docx ke pdf dengan Python – Panduan Lengkap
 url: /id/python/document-conversion/convert-docx-to-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi docx ke pdf dengan Python – Panduan Lengkap
 
 Pernah perlu **mengonversi docx ke pdf** secara langsung, tetapi tidak yakin pustaka mana yang dapat menangani prosesnya? Dalam beberapa baris kode saja Anda dapat mengubah file Word menjadi PDF yang rapi, siap untuk distribusi atau pengarsipan.  
@@ -274,14 +270,8 @@ Punya pertanyaan lebih lanjut tentang **mengonversi dokumen word ke pdf python**
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
 - [Konversi File Word ke PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Buat PDF Aksesibel dari Word – Konversi ke PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

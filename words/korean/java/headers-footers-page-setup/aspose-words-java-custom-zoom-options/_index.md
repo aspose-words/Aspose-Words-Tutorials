@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java 마스터하기: 사용자 정의 확대/축소 및 보기 옵션에 대한 포괄적인 가이드
 
 ## 소개
@@ -243,13 +236,3 @@ public class FeatureDisplayPageBoundaries {
 
 ## 결론
 이 가이드에서는 Aspose.Words for Java를 사용하여 확대/축소 비율을 사용자 지정하고, 다양한 확대/축소 유형을 설정하고, 배경 모양 및 페이지 경계와 같은 시각적 요소를 관리하는 방법을 알아보았습니다. 이러한 기능을 사용하면 프로그래밍 방식으로 문서의 표현 방식을 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

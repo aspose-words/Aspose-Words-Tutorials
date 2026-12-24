@@ -63,10 +63,6 @@ title: Cómo guardar un docx como txt con ecuaciones LaTeX usando Aspose.Words
 url: /es/python/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar docx como txt con ecuaciones LaTeX usando Aspose.Words
 
 Si necesitas **guardar docx como txt** mientras preservas las fórmulas matemáticas como LaTeX, esta guía te muestra exactamente cómo hacerlo en Python. Verás un script completo y ejecutable que carga un documento Word, configura las opciones de exportación y escribe un archivo de texto plano cuyas ecuaciones se renderizan en sintaxis LaTeX.
@@ -234,8 +230,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Convertir docx a txt con ecuaciones LaTeX – Guía Aspose.Words](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
 - [Cómo convertir ecuaciones en Word a LaTeX – Guardar como TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

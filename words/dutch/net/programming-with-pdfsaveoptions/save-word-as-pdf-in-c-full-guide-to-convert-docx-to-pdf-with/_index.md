@@ -25,10 +25,6 @@ title: Word opslaan als PDF in C# – Volledige gids voor het converteren van DO
 url: /nl/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als PDF in C# – Complete gids
 
 Heb je ooit **Word opslaan als PDF** moeten doen vanuit een .NET‑app, maar wist je niet hoe je die zwevende afbeeldingen op de juiste plek houdt? Je bent niet de enige. Veel ontwikkelaars lopen tegen problemen aan bij het converteren van een DOCX die afbeeldingen, tekstvakken of grafieken bevat—die elementen verdwijnen of verschuiven naar een nieuwe pagina.  
@@ -211,8 +207,3 @@ Neem deze snippet, pas de opties aan naar jouw behoeften, en je kunt **document 
 Vervolgens kun je **convert word pdf c#** verkennen voor andere output‑formaten (HTML, XPS) of duiken in geavanceerde PDF‑functies zoals digitale handtekeningen. De mogelijkheden zijn eindeloos, en het kernpatroon blijft hetzelfde: laden → configureren → opslaan.
 
 Heb je een twist die je wilt delen? Laat een reactie achter, of open een Pull Request op de GitHub‑gist die hieronder is gelinkt. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

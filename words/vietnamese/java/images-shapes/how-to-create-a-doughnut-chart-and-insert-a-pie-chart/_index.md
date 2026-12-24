@@ -33,10 +33,6 @@ title: Cách tạo biểu đồ donut và chèn biểu đồ tròn
 url: /vi/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ donut và chèn biểu đồ tròn
 
 Nếu bạn cần **tạo biểu đồ donut** trong Java, hướng dẫn này sẽ dẫn bạn qua các bước chính xác. Chúng tôi cũng sẽ chỉ cách **chèn biểu đồ tròn** bằng cùng một API builder, để bạn có thể chuyển đổi giữa các kiểu hiển thị một cách dễ dàng. Khi hoàn thành, bạn sẽ có một chương trình đầy đủ, có thể chạy được, tạo ra cả hai loại biểu đồ và minh họa các tùy chỉnh phổ biến.
@@ -185,17 +181,10 @@ Bây giờ bạn đã biết cách **tạo biểu đồ donut** và **chèn bi�
 
 Chúc bạn vẽ biểu đồ vui vẻ!
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ hoạt động cùng các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to create doughnut chart in a Word document with Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Save Word document after editing doughnut chart in Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

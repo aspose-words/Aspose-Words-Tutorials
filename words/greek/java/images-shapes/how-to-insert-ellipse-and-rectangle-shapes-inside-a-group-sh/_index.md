@@ -38,10 +38,6 @@ title: Πώς να εισάγετε σχήματα έλλειψης και ορ�
 url: /el/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εισαγάγετε σχήματα ellipse και rectangle μέσα σε ένα ομαδικό σχήμα με Aspose.Words
 
 Αν χρειάζεστε να μάθετε **πώς να εισαγάγετε ellipse** σε ένα έγγραφο Word προγραμματιστικά, αυτός ο οδηγός δείχνει τη πλήρη διαδικασία. Θα δείτε επίσης **πώς να προσθέσετε rectangle** σχήμα, θα μάθετε να **μετακινείτε τον κέρσορα στο σχήμα**, και θα ανακαλύψετε **πώς να δημιουργήσετε group shape** που περιέχει πολλαπλά αντικείμενα σχεδίασης.
@@ -173,8 +169,3 @@ class GroupShapeDemo
 
 - [Πώς να δημιουργήσετε κενό έγγραφο Word και να προσθέσετε κρυφό ellipse shape σε C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [Πώς να δημιουργήσετε group shape docx και να προσθέσετε διαδραστικούς ελέγχους σε C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

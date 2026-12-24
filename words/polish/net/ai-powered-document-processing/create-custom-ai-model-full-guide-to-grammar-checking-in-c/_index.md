@@ -54,10 +54,6 @@ title: Stwórz własny model AI – Kompletny przewodnik po sprawdzaniu gramatyk
 url: /pl/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie własnego modelu AI – Pełny przewodnik po sprawdzaniu gramatyki w C#
 
 Zastanawiałeś się kiedyś, jak **create custom AI model**, który potrafi wykrywać błędy gramatyczne w dokumentach Word? Nie jesteś sam. W wielu projektach pojawia się potrzeba **check grammar with AI**, ale typowe usługi w chmurze wydają się ciężkie lub kosztowne.  
@@ -282,8 +278,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Opcje ładowania Aspose – Ładowanie DOCX z niestandardowymi ustawieniami czcionek](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [Konwersja pliku Docx do Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

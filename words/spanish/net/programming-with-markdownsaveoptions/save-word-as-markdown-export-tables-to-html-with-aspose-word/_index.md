@@ -74,10 +74,6 @@ title: Guardar Word como Markdown – Exportar tablas a HTML con Aspose.Words
 url: /es/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Word como Markdown – Exportar tablas a HTML con Aspose.Words
 
 ¿Alguna vez te has preguntado cómo **guardar Word como markdown** manteniendo tus tablas exactamente como aparecen en el `.docx` original? No eres el único. En muchos flujos de informes, el formato markdown es una solución ideal para el control de versiones, pero los convertidores markdown incorporados o eliminan las tablas o las convierten en texto plano.  
@@ -273,8 +269,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Cómo exportar Markdown desde Word – Guía completa en C#](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Guardar imágenes de Word – Convertir Word a Markdown con Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

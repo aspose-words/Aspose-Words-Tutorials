@@ -10,12 +10,6 @@ url: /zh-hant/java/content-management/create-custom-building-blocks-aspose-words
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Microsoft Word 中使用 Aspose.Words for Java 建立自訂建構區塊
 
 您是否希望透過在 Microsoft Word 中加入可重複使用的內容區段，更有效率地 **manage word templates java**？本教學將示範如何使用 Aspose.Words for Java 建立自訂建構區塊，作為模組化、可重複使用的範本。無論您是自動化合約的開發人員，或是標準化報告的專案經理，都能獲得清晰、可投入生產的做法。
@@ -233,14 +227,6 @@ A: 將 Aspose.Words 的呼叫包在 try‑catch 區塊中，記錄例外資訊�
 
 ## 資源
 - **文件說明**： [Aspose.Words Java Documentation](https://reference.aspose.com/words/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

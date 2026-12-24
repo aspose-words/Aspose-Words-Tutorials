@@ -64,10 +64,6 @@ title: Schaduw toevoegen aan vorm in Java – Complete programmeergids
 url: /nl/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schaduw toevoegen aan vorm in Java – Complete programmeergids
 
 Heb je ooit **schaduw aan een vorm** in een Word‑document moeten toevoegen, maar wist je niet waar je moest beginnen? In deze gids lopen we door het laden van een Word‑document, het aanpassen van de vervaging, hoek en zelfs het verwisselen van de schaduwkleur—alles met nette Java‑code.
@@ -251,14 +247,8 @@ Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je 
 
 ![Add shadow to shape example in Java](add-shadow-to-shape-java.png)
 
-
 ## Gerelateerde tutorials
 
 - [Word‑document maken Java – Rechthoekvorm met schaduweffect toevoegen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Formuliervelden maken en inhoud toevoegen met DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Watermerk toevoegen aan documenten met Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

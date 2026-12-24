@@ -54,10 +54,6 @@ title: Создать документ Word с plain‑text элементом �
 url: /ru/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать документ Word с plain‑text управлением в C# с использованием Aspose.Words
 
 Если вам нужно **create word document**, содержащий интерактивные поля, это руководство покажет, как **insert plain text control** (Structured Document Tag, или SDT) с помощью библиотеки Aspose.Words. К концу урока у вас будет полностью рабочий файл `.docx` с названным plain‑text элементом управления, готовым к вводу пользователем.
@@ -269,8 +265,3 @@ Document doc = new Document("Template.docx");
 - [Создать пустой документ Word и вставить plain‑text элемент управления с Aspose.Words для .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [Как вставить plain‑text элемент управления в документ Word, используя Aspose.Words API для .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [Как добавить элемент управления и создать документ Word с Aspose – Полный пример](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

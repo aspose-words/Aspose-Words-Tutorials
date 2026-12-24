@@ -22,10 +22,6 @@ title: 從 Word 建立無障礙 PDF – 步驟指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 建立可存取 PDF – 步驟指南
 
 是否曾需要直接從 Word 文件**建立可存取的 PDF**檔案，但不知從何下手？您並不孤單——許多開發人員在專案清單上出現無障礙規範時會卡在同一個問題。好消息是？只要幾行 C# 以及 Aspose.Words，即可將 *.docx* 轉換為符合 PDF/UA‑1 標準的 PDF，並且您還會學到**如何讓 PDF 可存取**以供螢幕閱讀器使用。
@@ -230,8 +226,3 @@ A: 將 `Compliance = PdfCompliance.PdfUAX2`，再執行相同的 Acrobat 完整�
 準備好迎接下一個挑戰了嗎？可以嘗試加入 PDF/A‑2b 合規以供長期保存，或實驗在保持標記完整的前提下為 PDF 設定密碼保護。模式相同——只要替換相應的 `PdfSaveOptions` 屬性即可。
 
 如果您覺得本指南對您有幫助，歡迎給予星標、與同事分享，或在下方留言分享您的技巧。祝編程愉快，持續讓網路變得更友善——一次一個 PDF！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,12 +11,6 @@ url: /th/java/advanced-text-processing/aspose-words-java-layoutcollector-enumera
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รีสตาร์ทการนับหน้าใน Aspose.Words Java – LayoutCollector & LayoutEnumerator
 
 ## บทนำ
@@ -335,11 +329,3 @@ A: `LayoutCollector` มีให้ใช้ตั้งแต่รุ่น�
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Words for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ผนวกเอกสารลงในช่องว่าง
 
 ## การแนะนำ
@@ -143,14 +137,3 @@ using Aspose.Words;
 ### ฉันจะแก้ไขปัญหาได้อย่างไรหากเอกสารแนบดูไม่ถูกต้อง?
 
 ตรวจสอบว่าเอกสารปลายทางว่างเปล่าทั้งหมดก่อนผนวก เนื้อหาที่เหลืออยู่สามารถทำให้เกิดปัญหาด้านการจัดรูปแบบได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

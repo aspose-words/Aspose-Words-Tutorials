@@ -36,10 +36,6 @@ title: Cara mengekspor Word ke PDF dengan kepatuhan PDF/UA menggunakan Python
 url: /id/python/document-conversion/how-to-export-word-to-pdf-with-pdf-ua-compliance-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Word ke PDF dengan kepatuhan PDF/UA di Python
 
 Jika Anda perlu **mengekspor Word ke PDF** sambil memastikan file memenuhi standar PDF/UA, panduan ini menunjukkan cara melakukannya secara tepat. Kami akan membahas **cara mengatur kepatuhan**, cara **membuat PDF/UA yang mematuhi**, dan cara **membuat dokumen PDF/UA** dengan Aspose.Words untuk Python.
@@ -154,8 +150,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Buat PDF dari Word – Panduan Python Lengkap dengan Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Buat PDF yang Dapat Diakses dari Word dengan Python – Panduan Langkah‑per‑Langkah](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumfunkciók bővítése webbővítményekkel
-
 
 ## Bevezetés
 
@@ -122,14 +115,3 @@ Az Aspose.Words számos formátumot támogat a dokumentumok mentéséhez, beleé
 ### Van mód a webbővítmények teljesítményének optimalizálására?
 
 A webbővítmények teljesítményének optimalizálása érdekében minimalizálja a külső kéréseket, használjon aszinkron betöltést, és végezzen alapos tesztelést különböző böngészőkön és eszközökön.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

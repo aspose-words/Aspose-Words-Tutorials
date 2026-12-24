@@ -32,10 +32,6 @@ title: Bouw een grammatica‑checker in Java – Complete stap‑voor‑stap gid
 url: /nl/java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bouw Grammaticacontrole Java – Complete Stapsgewijze Gids
 
 Heb je je ooit afgevraagd hoe je **build grammar checker java** kunt maken die lokaal draait zonder je tekst naar een externe API te sturen? Je bent niet de enige. In veel bedrijven mag de data de locatie niet verlaten, dus een zelf‑gehost taalmodel is de enige haalbare optie. Deze tutorial laat je precies zien hoe je een Word‑document laadt, een aangepaste LLM‑provider aansluit, en een AI‑aangedreven grammaticacontrole uitvoert — allemaal in pure Java.
@@ -328,8 +324,3 @@ Je zou de console‑output moeten zien die vergelijkbaar is met het eerder getoo
 - [Hoe richt je de richting in en laad je tekstbestanden met Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-text-files/)
 - [Hoe RTF‑documenten te laden met UTF‑8‑codering in Java met Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words Java&#58; Uitgebreide gids voor Word‑documentverwerking](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

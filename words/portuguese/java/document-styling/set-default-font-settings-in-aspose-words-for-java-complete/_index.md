@@ -42,10 +42,6 @@ title: Definir Configurações de Fonte Padrão no Aspose.Words para Java – Gu
 url: /pt/java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Configurações de Fonte Padrão no Aspose.Words para Java – Guia Completo
 
 Já se perguntou como **definir configurações de fonte padrão** ao carregar um documento Word com Aspose.Words for Java? Você não está sozinho. Glifos ausentes podem transformar um relatório bem elaborado em uma bagunça ilegível, e detectar esses avisos de substituição de fonte cedo economiza horas de depuração.  
@@ -229,8 +225,3 @@ Tem perguntas ou um cenário complicado de substituição de fonte? Deixe um com
 - [Definir Configurações de Fallback de Fonte](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [Definir Configurações de Fallback de Fonte](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [Definir Configurações de Fallback de Fonte](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

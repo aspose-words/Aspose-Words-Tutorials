@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a mala direta com HTML e imagens usando Aspose.Words para Java
 
 ## Introdução
@@ -235,13 +228,3 @@ Agora você já explorou como utilizar o Aspose.Words para Java para realizar op
 - **Apoiar**: [Suporte do Fórum Aspose](https://forum.aspose.com/c/words/10)
 
 Seguindo este guia, você estará bem equipado para utilizar o Aspose.Words para Java em seus projetos de mala direta, permitindo que você crie documentos ricos e dinâmicos com facilidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

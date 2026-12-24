@@ -64,10 +64,6 @@ title: C#에서 docx를 프랑스어로 번역하는 방법 – 단계별 가이
 url: /ko/net/ai-powered-document-processing/how-to-translate-docx-to-french-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 docx를 프랑스어로 번역하기 – 단계별 가이드
 
 프로그래밍 방식으로 **docx를 프랑스어로 번역**해야 한다면, 이 튜토리얼에서 정확한 방법을 보여드립니다. Word 파일을 로드하고, **전체 문서**를 번역한 뒤, **번역된 문서를** 디스크에 저장하는 완전한 실행 예제를 확인할 수 있습니다.
@@ -241,8 +237,3 @@ GroupDocs.Translation은 보안상의 이유로 매크로를 제거합니다. �
 - [DOCX를 프랑스어로 번역하고 문서 번역 자동화하기](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [빈 Word 문서를 만들고 프랑스어로 번역하기](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [C#에서 AI를 활용해 docx를 프랑스어로 번역하기](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

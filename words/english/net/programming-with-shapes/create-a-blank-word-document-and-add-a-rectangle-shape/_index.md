@@ -53,10 +53,6 @@ title: Create a blank word document and add a rectangle shape
 url: /net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create a blank word document and add a rectangle shape
 
 If you need to **blank word document** creation that also contains a shape you don’t want to appear in the layout, this guide shows you exactly how to do it with Aspose.Words for .NET. You’ll see a complete, runnable example that creates a new document, adds a rectangle shape, hides that shape, and saves the file—no extra tooling required.
@@ -225,14 +221,6 @@ Use this only when you need print‑only visibility.
 
 A hidden shape adds the same XML payload as a visible one, so the file size increase is identical. However, because the shape
 
-
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

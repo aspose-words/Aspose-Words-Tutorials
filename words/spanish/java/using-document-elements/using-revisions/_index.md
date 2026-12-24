@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de revisiones en Aspose.Words para Java
-
 
 Si eres desarrollador Java y buscas trabajar con documentos y necesitas implementar controles de revisión, Aspose.Words para Java te ofrece un potente conjunto de herramientas para ayudarte a gestionar las revisiones eficazmente. En este tutorial, te guiaremos paso a paso en el uso de las revisiones en Aspose.Words para Java. 
 
@@ -150,15 +143,3 @@ Sí, necesitarás adquirir una licencia para usar Aspose.Words para Java en tus 
 Para cualquier duda o incidencia podéis visitar la [Foro de soporte de Aspose.Words para Java](https://forum.aspose.com/).
 
 Comience hoy mismo a utilizar Aspose.Words para Java y agilice sus procesos de gestión de documentos.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

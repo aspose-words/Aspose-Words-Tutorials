@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกสารบัญในเอกสาร Word
 
 ## การแนะนำ
@@ -136,14 +130,3 @@ Aspose.Words รองรับการสร้างสารบัญหล�
 
 ### ฉันสามารถหาความช่วยเหลือและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Words ได้จากที่ใด
 หากต้องการความช่วยเหลือเพิ่มเติม โปรดไปที่ [ฟอรั่ม Aspose.Words](https://forum.aspose.com/c/words/8) หรือตรวจสอบ [เอกสารอย่างเป็นทางการ](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

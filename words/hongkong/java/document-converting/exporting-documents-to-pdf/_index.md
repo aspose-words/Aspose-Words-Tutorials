@@ -9,12 +9,6 @@ url: /zh-hant/java/document-converting/exporting-documents-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 將 Word 轉換為 PDF
 
 ## 快速答案
@@ -108,11 +102,3 @@ A: 支援。設定 `saveOptions.setCompliance(PdfCompliance.PdfA1b)` 即可產�
 **最後更新：** 2025-12-18  
 **測試環境：** Aspose.Words for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

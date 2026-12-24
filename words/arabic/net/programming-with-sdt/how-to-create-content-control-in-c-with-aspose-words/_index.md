@@ -56,10 +56,6 @@ title: كيفية إنشاء عنصر تحكم المحتوى في C# باستخ
 url: /ar/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء عنصر تحكم محتوى في C# باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **كيفية إنشاء عنصر تحكم محتوى** في مستند Word برمجيًا، فإن هذا الدليل يوضح لك ذلك بالضبط. سترى كيفية إضافة SDT، تعيين عنصر نائب، كتابة نص افتراضي، وإدراج عنصر تحكم نص عادي — كل ذلك باستخدام Aspose.Words for .NET.
@@ -224,8 +220,3 @@ string placeholder = sdt.PlaceholderName; // returns "Enter name here"
 - [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

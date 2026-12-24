@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeleri Birleştirme ve Ekleme
-
 
 ## giriiş
 
@@ -104,14 +97,3 @@ Aspose.Words güçlü belge düzenleme yetenekleri sunsa da, optimum performans�
 ### Aspose.Words for Java'yı kullanmak için lisans ücreti ödemem gerekir mi?
 
 Evet, Aspose.Words for Java ticari kullanım için geçerli bir lisans gerektirir. Lisansı Aspose web sitesinden alabilirsiniz [Java için Aspose.Words belgeleri](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

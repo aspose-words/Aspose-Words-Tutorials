@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # तालिका सेल स्वरूपण सेट करें
 
 ## परिचय
@@ -132,14 +126,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DocumentBuilderSetTableC
 
 ### क्या तालिका कक्षों में बॉर्डर जोड़ने का कोई तरीका है?
 हां, आप सेटिंग करके तालिका कक्षों में बॉर्डर जोड़ सकते हैं `Borders` की संपत्ति `CellFormat` कक्षा।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

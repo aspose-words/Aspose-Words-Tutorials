@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filigrana del documento e impostazione della pagina
 
 ## Introduzione
@@ -149,14 +143,3 @@ doc.getFirstSection().getPageSetup().setPageStartingNumber(5);
 In questa guida completa, abbiamo esplorato l'arte della filigrana dei documenti e dell'impaginazione utilizzando Aspose.Words per Java. Grazie ai frammenti di codice sorgente e agli approfondimenti forniti, ora disponi degli strumenti per manipolare e formattare i tuoi documenti con precisione. Aspose.Words per Java ti consente di creare documenti professionali e personalizzati, personalizzati in base alle tue specifiche esigenze.
 
 Padroneggiare la manipolazione dei documenti è un'abilità preziosa per gli sviluppatori e Aspose.Words per Java è il tuo compagno fidato in questo percorso. Inizia subito a creare documenti straordinari!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

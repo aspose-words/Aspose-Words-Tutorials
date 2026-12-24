@@ -48,10 +48,6 @@ title: Java를 사용하여 Word 문서에 명령 버튼 삽입하는 방법
 url: /ko/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Word 문서에 명령 버튼 삽입하는 방법
 
 Word 파일에 **명령 버튼**을 삽입해야 하는 경우, 이 튜토리얼에서는 Aspose.Words for Java를 사용한 완전한 솔루션을 보여줍니다. IDE를 떠나지 않고도 폼 컨트롤을 추가하고, 캡션을 구성하며, 버튼 이름을 설정하는 방법을 확인할 수 있습니다.
@@ -219,8 +215,3 @@ These topics naturally extend the **add form control** technique you just master
 - [Aspose.Words for Java에서 DocumentBuilder를 사용하여 폼 필드를 만들고 콘텐츠를 추가하는 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word 문서에 콤보 박스 폼 필드 삽입](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Word 문서에 체크 박스 폼 필드 삽입](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

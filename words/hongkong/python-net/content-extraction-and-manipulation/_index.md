@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 內容提取和操作
 
 ## Aspose.Words教學中的內容擷取與操作簡介
@@ -48,13 +42,3 @@
 了解如何使用 Aspose.Words for Python 有效地刪除和優化 Word 文件中的內容。帶有原始程式碼範例的分步指南。
 ### [如何設定回呼函式以從 DOCX 匯出圖像](./how-to-set-callback-for-exporting-images-from-docx/)
 了解如何使用 Aspose.Words for Python 設定回呼函式，將 DOCX 中的圖像匯出。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

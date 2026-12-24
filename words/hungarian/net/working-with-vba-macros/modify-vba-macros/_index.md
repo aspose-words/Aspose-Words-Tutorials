@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum VBA-makrók módosítása
 
 ## Bevezetés
@@ -138,14 +132,3 @@ Ha VBA-makrókat tartalmazó Word-dokumentumot ment anélkül, hogy engedélyezn
 
 ### Hol tudom megvásárolni az Aspose.Words .NET-hez készült verzióját?  
 Az Aspose.Words for .NET programot a következő címről vásárolhatja meg: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

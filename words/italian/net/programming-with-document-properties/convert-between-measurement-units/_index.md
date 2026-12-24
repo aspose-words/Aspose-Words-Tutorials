@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire tra unità di misura
 
 ## Introduzione
@@ -108,14 +102,3 @@ Sì, puoi personalizzare i margini e altre impostazioni per diverse sezioni util
 
 ### Quali altre funzionalità offre Aspose.Words?
 Aspose.Words supporta un'ampia gamma di funzionalità, tra cui la conversione di documenti, la stampa unione e ampie opzioni di formattazione. Controlla [documentazione](https://reference.aspose.com/words/net/) per maggiori dettagli.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

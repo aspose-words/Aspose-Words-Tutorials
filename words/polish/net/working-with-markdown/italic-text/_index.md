@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst kursywą
 
 ## Wstęp
@@ -97,14 +91,3 @@ Absolutnie! Użyj tego samego `DocumentBuilder` techniki formatowania tekstu w t
 
 ### Co zrobić, jeśli chcę użyć kursywy w określonym rozmiarze lub kolorze czcionki?
 Możesz ustawić dodatkowe właściwości, takie jak `builder.Font.Size = 14;` Lub `builder.Font.Color = Color.Red;` aby jeszcze bardziej dostosować wygląd tekstu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

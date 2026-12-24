@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Axelgränser i ett diagram
 
 ## Introduktion
@@ -130,14 +124,3 @@ Detaljerad dokumentation finns tillgänglig [här](https://reference.aspose.com/
 
 ### Hur kan jag få support för Aspose.Words?
 Du kan besöka [supportforum](https://forum.aspose.com/c/words/8) för hjälp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

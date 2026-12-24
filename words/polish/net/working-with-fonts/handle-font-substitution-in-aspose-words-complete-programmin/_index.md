@@ -45,10 +45,6 @@ title: Obsługa podstawiania czcionek w Aspose.Words – Kompletny przewodnik pr
 url: /pl/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa podstawiania czcionek w Aspose.Words – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **obsługiwać podstawianie czcionek**, gdy dokument Word odwołuje się do czcionki, której nie ma zainstalowanej na serwerze? Nie jesteś sam. W wielu rzeczywistych aplikacjach — pomyśl o generatorach faktur czy usługach automatycznego generowania raportów — brakujące czcionki powodują ciche podstawienia, które psują układ.  
@@ -255,8 +251,3 @@ Masz trudny scenariusz podstawiania czcionek, z którym się mierzysz? Dodaj kom
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak wykrywać czcionki w Aspose.Words – Obsługa ostrzeżeń i ustawień](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

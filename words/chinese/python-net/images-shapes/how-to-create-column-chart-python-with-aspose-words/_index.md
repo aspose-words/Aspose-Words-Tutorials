@@ -44,10 +44,6 @@ title: 如何使用 Aspose.Words 在 Python 中创建柱状图
 url: /zh/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 在 Python 中创建柱形图
 
 如果您需要在 Python 中创建柱形图，本指南将展示您所需的完整代码和思路。使用 Aspose.Words 图表 API，您可以精确定义尺寸、应用内置样式，并在不离开 Python 的情况下导出结果。
@@ -182,8 +178,3 @@ print(f"Chart saved to {output_path}")
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

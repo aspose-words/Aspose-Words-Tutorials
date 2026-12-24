@@ -52,10 +52,6 @@ title: Ομαδοποίηση σχημάτων στο Word και προσθήκ
 url: /el/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ομαδοποίηση σχημάτων στο Word και προσθήκη ορθογωνίου με Aspose.Words
 
 Αν χρειάζεστε **ομαδοποίηση σχημάτων στο Word** ενώ προσθέτετε προγραμματιστικά ένα ορθογώνιο, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε ακριβώς πώς να εισάγετε ένα group shape, να προσθέσετε ένα rectangle shape, να ορίσετε το μέγεθος του σχήματος και, τέλος, να αποθηκεύσετε το έγγραφο ώστε να μπορείτε να δείτε το αποτέλεσμα αμέσως.
@@ -202,8 +198,3 @@ public class GroupShapesExample {
 - [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassen von Dokumentdesigns
-
 
 ## Einführung
 
@@ -131,14 +124,3 @@ Aspose.Words für Java bietet eine Reihe vordefinierter Designs, die Sie als Aus
 Durch die Anpassung von Dokumentdesigns mit Aspose.Words für Java können Sie optisch ansprechende und konsistente Dokumente in Ihren Java-Anwendungen erstellen. In diesem Handbuch haben wir die Grundlagen der Designanpassung behandelt, einschließlich der Änderung von Farben und Schriftarten. Mithilfe der bereitgestellten Beispiele und Best Practices meistern Sie die Kunst der Anpassung von Dokumentdesigns.
 
 Jetzt, da Sie über das Wissen und den Code verfügen, können Sie Ihre Java-Dokumentenverarbeitung mit Aspose.Words verbessern. Erstellen Sie beeindruckende Dokumente, die Ihre Benutzer beeindrucken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้วิธีการโหลดตัวเลือก Markdown ใน Aspose.Words สำหรับ Java
 
 เรียนรู้วิธีใช้พลังของ Aspose.Words สำหรับ Java เพื่อจัดการเอกสารมาร์กดาวน์อย่างมีประสิทธิภาพ คู่มือนี้จะแสดงวิธีการรักษาบรรทัดว่างและจดจำการจัดรูปแบบขีดเส้นใต้ในโปรเจ็กต์ของคุณ
@@ -187,13 +180,3 @@ A5: ตรวจสอบให้แน่ใจว่าไฟล์ใบอ�
 - **สนับสนุน**- [ฟอรัม Aspose เพื่อขอความช่วยเหลือ](https://forum.aspose.com/c/words/10)
 
 ด้วยข้อมูลเชิงลึกและทรัพยากรเหล่านี้ คุณก็พร้อมที่จะใช้ Aspose.Words สำหรับ Java ในโครงการมาร์กดาวน์เป็น Word ของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cara Memuat DOCX di C# – Panduan Lengkap
 url: /id/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat DOCX di C# – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara memuat docx** dalam aplikasi .NET tanpa membuat Anda stres karena font yang hilang? Anda bukan satu-satunya. Dalam banyak proyek dunia nyata, dokumen Word datang dengan beberapa font khusus yang tidak terpasang di server, dan semuanya menjadi rusak atau tampak jelek.  
@@ -237,8 +233,3 @@ Silakan bereksperimen, bagikan temuan Anda, atau ajukan pertanyaan di komentar. 
 ---
 
 ![Diagram showing how to load docx with custom font settings](/images/how-to-load-docx.png "how to load docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

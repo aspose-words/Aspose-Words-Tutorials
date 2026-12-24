@@ -24,10 +24,6 @@ title: Jak przechwytywać ostrzeżenia – Ustaw domyślne ustawienia czcionki
 url: /pl/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przechwytywać ostrzeżenia – Ustaw domyślne ustawienia czcionki
 
 **Jak przechwytywać ostrzeżenia** jest powszechną potrzebą podczas pracy z Aspose.Words, szczególnie jeśli Twoje dokumenty zależą od konkretnych czcionek, które mogą nie być dostępne na docelowym komputerze. Czy kiedykolwiek otworzyłeś plik DOCX i zastanawiałeś się, dlaczego układ wygląda nieprawidłowo? Odpowiedź często ukryta jest w ostrzeżeniu o brakującej czcionce.  
@@ -204,8 +200,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **Brak ostrzeżeń** mimo że układ wygląda nieprawidłowo | Dokument może używać czcionek *osadzonych*, które Aspose.Words renderuje bez substytucji. | Sprawdź `Document.HasEmbeddedFonts` i rozważ wyodrębnienie osadzonych czcionek, jeśli potrzebujesz ich na innym komputerze. |
 | **Wiele ostrzeżeń dla |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Üres Word-dokumentum létrehozása csoportosított alakzattal – Java �
 url: /hu/java/images-shapes/create-blank-word-document-with-grouped-shape-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása csoportos alakzattal – Java útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre üres Word dokumentumot**, amely már egy szépen csoportosított alakzatot tartalmaz? Lehet, hogy jelentés sablont építesz, vagy egy logó és felirat helyőrzőre van szükséged. Bármi is legyen az ok, a probléma gyakori: egy üres fájllal kezded, majd hozzá kell adnod egy csoportot, egy téglalapot helyezni bele, és végül beágyazni egy képet – mindezt programozottan.
@@ -201,8 +197,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

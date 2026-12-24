@@ -9,12 +9,6 @@ url: /cs/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu jako PDF a převod dokumentů do různých formátů
 
 ## Úvod do převodu dokumentů do různých formátů
@@ -124,14 +118,6 @@ A: Obě používají stejnou metodu `save`; rozdíl je jen sémantický. API aut
 
 **Q: Existuje způsob, jak převést Word na HTML při zachování CSS stylování?**  
 A: Nastavte `HtmlSaveOptions` s `ExportCssClassNames = true` před voláním `save`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

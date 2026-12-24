@@ -10,12 +10,6 @@ url: /hu/java/document-manipulation/cloning-and-combining-documents/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több Word fájl egyesítése az Aspose.Words for Java segítségével
 
 ## Bevezetés a dokumentumok klónozásához és egyesítéséhez az Aspose.Words for Java-ban
@@ -144,11 +138,3 @@ A több Word fájl egyesítése az Aspose.Words for Java segítségével egyszer
 **Utoljára frissítve:** 2026-01-01  
 **Tesztelve a következővel:** Aspose.Words for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

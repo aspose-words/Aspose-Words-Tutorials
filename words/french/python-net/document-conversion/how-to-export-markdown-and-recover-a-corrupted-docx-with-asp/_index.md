@@ -71,10 +71,6 @@ title: Comment exporter du markdown et récupérer un DOCX corrompu avec Aspose.
 url: /fr/python/document-conversion/how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter du markdown et récupérer un DOCX corrompu avec Aspose.Words
 
 Si vous avez besoin de **how to export markdown** depuis un fichier Word qui pourrait être endommagé, ce guide vous montre les étapes exactes. Il couvre également les problèmes de **how to recover document**, **export docx to txt**, et **save word as pdf** en utilisant l'API Aspose.Words for Python.
@@ -283,8 +279,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment récupérer un DOCX, exporter en Markdown & PDF/UA – Guide complet Java](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
 - [Comment exporter du markdown depuis un DOCX avec Aspose.Words pour Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Comment enregistrer Word en PDF et convertir DOCX en Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

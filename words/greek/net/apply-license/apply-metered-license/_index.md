@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή Άδειας Ογκοχρέωσης
 
 ## Εισαγωγή
@@ -116,13 +110,3 @@ catch (Exception e)
 
 ### Πώς μπορώ να επαληθεύσω ότι η άδεια χρήσης με μετρητή εφαρμόζεται σωστά;
 Μπορείτε να επαληθεύσετε την άδεια χρήσης με ογκοχρέωση εκτελώντας οποιαδήποτε λειτουργία σε ένα έγγραφο του Word (όπως εκτύπωση του αριθμού σελίδων) και διασφαλίζοντας ότι εκτελείται χωρίς σφάλματα αδειοδότησης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

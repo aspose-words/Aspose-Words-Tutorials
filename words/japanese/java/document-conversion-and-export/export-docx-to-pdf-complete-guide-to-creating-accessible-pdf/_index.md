@@ -22,10 +22,6 @@ title: DOCXからPDFへのエクスポート – アクセシブルなPDF作成�
 url: /ja/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を PDF にエクスポート – アクセシブル PDF 作成完全ガイド
 
 DOCX を PDF にエクスポートしたときに、結果がアクセシビリティチェックに合格するか気になったことはありませんか？ あなただけではありません。多くの企業では PDF が PDF/UA 2.0 に準拠していなければ、文書は法務レビューに通りません。このチュートリアルでは **Aspose.Words for .NET** を使用して **Word ファイルをアクセシブルな PDF に変換する正確な手順** と、各設定がなぜ重要かを解説します。
@@ -233,8 +229,3 @@ options.Compliance = PdfCompliance.PdfA1b; // or omit entirely
 - **PAC 3** コマンドラインツールで PDF バリデーションを自動化  
 
 ぜひ試してみて、環境に合わせてオプションを調整し、法的監査とユーザー期待の両方を満たす PDF を提供してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

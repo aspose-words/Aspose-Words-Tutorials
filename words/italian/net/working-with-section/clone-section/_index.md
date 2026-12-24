@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sezione clona nel documento Word
-
 
 ## Introduzione
 
@@ -169,14 +162,3 @@ Sì, Aspose.Words supporta vari formati Word, tra cui DOC, DOCX, RTF e altri. È
 ### Dove posso trovare altre risorse su Aspose.Words?
 
 Per maggiori informazioni, puoi visitare il sito [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/) o il [forum di supporto](https://forum.aspose.com/c/words/8) per aiuto e discussioni.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

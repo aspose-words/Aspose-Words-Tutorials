@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiorna i campi sporchi nel documento Word
-
 
 ## Introduzione
 
@@ -101,15 +94,3 @@ Sì, Aspose.Words è una potente libreria che semplifica il processo di manipola
 
 ### Dove posso trovare maggiori informazioni su Aspose.Words?
 Dai un'occhiata al [documentazione](https://reference.aspose.com/words/net/) per guide dettagliate ed esempi.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

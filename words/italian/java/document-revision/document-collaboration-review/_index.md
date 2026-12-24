@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collaborazione e revisione dei documenti
-
 
 ## Introduzione ad Aspose.Words per Java
 
@@ -91,14 +84,3 @@ Sì, Aspose.Words per Java è un'ottima scelta per la gestione collaborativa dei
 ### Dove posso trovare maggiori informazioni e documentazione su Aspose.Words per Java?
 
 Puoi trovare la documentazione completa per Aspose.Words per Java su [Qui](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

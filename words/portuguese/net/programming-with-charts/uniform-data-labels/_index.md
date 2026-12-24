@@ -72,23 +72,11 @@ og_description: Rapidamente dê a todos os rótulos do gráfico o mesmo tamanho 
 og_image_alt: Guia que mostra um documento Word com um gráfico de colunas onde todos os rótulos de dados compartilham o mesmo tamanho de fonte e cor, criado usando Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir rótulos de dados uniformes em um gráfico de colunas usando Aspose.Words
 Este tutorial mostra como gerar um documento Word, inserir um gráfico de colunas e adicionar séries de dados personalizadas com Aspose.Words for .NET. Em seguida, demonstra como definir o tamanho de fonte e a cor padrão dos rótulos de dados para que cada série no gráfico exiba rótulos idênticos. Ao aplicar um único estilo, você garante uma aparência visual consistente em todo o gráfico.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: Os rótulos de dados ficarão ocultos, portanto as configurações de fonte q
 
 **Q: Preciso percorrer as séries novamente se eu adicionar outra série mais tarde no código?**  
 A: Sim — cada `ChartSeries` tem seu próprio objeto `DataLabels`, portanto qualquer série adicionada após o loop inicial também deve ter `HasDataLabels`, `ShowValue` e as propriedades de fonte definidas, seja percorrendo novamente ou extraindo o estilo para um método auxiliar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

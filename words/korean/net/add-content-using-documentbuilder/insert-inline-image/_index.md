@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 인라인 이미지 삽입
 
 ## 소개
@@ -91,14 +85,3 @@ doc.Save(dataDir + "InsertInlineImage.docx");
 
 ### Aspose.Words for .NET을 사용하여 URL의 이미지를 Word 문서에 포함할 수 있나요?
 네, .NET 라이브러리를 사용하여 URL에서 이미지를 다운로드한 다음 Aspose.Words for .NET을 사용하여 Word 문서에 삽입할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

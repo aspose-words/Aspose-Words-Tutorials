@@ -59,10 +59,6 @@ title: Vytvořte prázdný dokument Word a vložte ovládací prvek prostého te
 url: /cs/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte prázdný dokument Word a vložte ovládací prvek plain‑text
 
 Pokud potřebujete **vytvořit prázdný dokument Word** programově, tento návod vám ukáže, jak to provést v C#. Naučíte se **vložit plain‑text control**, **nastavit zástupný text**, **přidat název zástupce** a nakonec **uložit dokument jako docx**. Kroky jsou zcela samostatné, takže můžete kód zkopírovat do libovolného .NET projektu a spustit ho okamžitě.
@@ -239,8 +235,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

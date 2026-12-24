@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parole con trattino nelle lingue
 
 ## Introduzione
@@ -83,14 +77,3 @@ Sì, Aspose.Words per .NET supporta sia .NET Framework che .NET Core.
 
 ### Come posso gestire più lingue in un unico documento?
 È possibile registrare più dizionari di sillabazione, come mostrato nell'esempio, e Aspose.Words li gestirà di conseguenza.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

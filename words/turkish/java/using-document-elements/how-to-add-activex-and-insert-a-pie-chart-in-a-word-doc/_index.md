@@ -35,10 +35,6 @@ title: ActiveX ekleme ve bir Word belgesine pasta grafiği ekleme
 url: /tr/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word belgesine ActiveX ekleme ve pasta grafiği ekleme
 
 Word belgesine **ActiveX ekleme** denetimlerini eklemeniz ve bir grafiği gömmek istiyorsanız, bu öğretici size eksiksiz, çalıştırılabilir bir çözüm gösterir. Aspose.Words kullanarak bir ActiveX CommandButton yerleştirebilir, bir pasta grafiği oluşturabilir, vurgulamak için bir dilimi patlatabilir ve sonunda sadece birkaç C# satırıyla **DOCX olarak kaydedebilirsiniz**.
@@ -211,8 +207,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Words for .NET Kullanarak Word'e Sütun Grafiği Ekleme](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET Kullanarak Word'e Basit Sütun Grafiği Ekleme](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Aspose.Words for .NET Kullanarak Word'e Balon Grafiği Ekleme](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

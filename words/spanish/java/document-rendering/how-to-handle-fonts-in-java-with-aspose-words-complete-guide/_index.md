@@ -24,10 +24,6 @@ title: Cómo manejar fuentes en Java con Aspose.Words – Guía completa
 url: /es/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo manejar fuentes en Java – Guía completa
 
 ¿Alguna vez te has preguntado **cómo manejar fuentes** cuando un documento de Word hace referencia a una tipografía que no está instalada en tu servidor? Es una situación que confunde a muchos desarrolladores, especialmente cuando automatizas la generación o conversión de documentos con Aspose.Words. ¿La buena noticia? Puedes capturar cada evento de sustitución de fuentes y reaccionar a él—sin conjeturas.
@@ -229,8 +225,3 @@ Al seguir estos pasos obtienes total visibilidad sobre fuentes faltantes, puedes
 ¿Listo para el siguiente desafío? Prueba cambiar el callback para registrar *todas* las advertencias, experimenta con `FontSettings` para reglas de sustitución personalizadas o integra esta lógica en un microservicio Spring‑Boot que procese documentos al vuelo.
 
 ¡Feliz codificación, y que tus documentos siempre se rendericen con la tipografía correcta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

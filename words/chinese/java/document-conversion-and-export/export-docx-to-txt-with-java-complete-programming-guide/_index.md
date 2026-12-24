@@ -48,10 +48,6 @@ title: 使用 Java 将 docx 导出为 txt – 完整编程指南
 url: /zh/java/document-conversion-and-export/export-docx-to-txt-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 将 docx 导出为 txt – 完整编程指南
 
 是否曾经需要 **export docx to txt** 但担心丢失特殊字符？你并不是唯一的。当你将 Word 文档转换为纯文本文件时，Unicode 符号、表格，甚至简单的格式都可能像魔法一样消失。  
@@ -211,8 +207,3 @@ public class BatchExport {
 - [将 Docx 转换为 Txt](/words/english/net/basic-conversions/docx-to-txt/)
 - [aspose word to pdf – 在 Java 中将 DOCX 转换为 PDF](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

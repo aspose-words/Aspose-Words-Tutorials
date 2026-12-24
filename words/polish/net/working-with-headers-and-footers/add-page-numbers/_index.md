@@ -57,23 +57,11 @@ og_description: Krok po kroku kod, który dodaje bieżące numery stron do stopk
 og_image_alt: Poradnik pokazujący, jak dodać automatyczne numery stron do stopki dokumentu Word przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj numery stron do stopki dokumentu Word przy użyciu Aspose.Words
 Ten samouczek pokazuje, jak używać Aspose.Words Document i DocumentBuilder do wstawiania automatycznie aktualizujących się numerów stron do primary footer dokumentu Word. Dodając numery stron programowo, zapewniasz spójną paginację w całym pliku bez ręcznej edycji. Przykładowy kod jest gotowy do uruchomienia w środowisku .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -112,12 +100,3 @@ A: `InsertField` przyjmuje kod pola i opcjonalny wynik pola; przekazanie `null` 
 
 **Q: Czy mogę umieścić te same pola "Page X of Y" w nagłówku zamiast w stopce?**  
 A: Tak — zamień `HeaderFooterType.FooterPrimary` na `HeaderFooterType.HeaderPrimary` (lub inny typ nagłówka) przed wstawieniem pól.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

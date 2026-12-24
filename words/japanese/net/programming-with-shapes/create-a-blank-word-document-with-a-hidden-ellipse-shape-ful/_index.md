@@ -52,10 +52,6 @@ title: 隠し楕円形付きの空白Word文書を作成する – 完全C#ガ�
 url: /ja/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 隠し楕円シェイプ付きの空白 Word ドキュメントを作成する – 完全 C# ガイド
 
 空白の **Word ドキュメント** を作成し、その中にシェイプを非表示にしたいことはありませんか？たとえば、テンプレートを生成する際に、特定のマーカーを後のステップまで見えないようにしておく必要があるかもしれません。このチュートリアルでは、**シェイプの非表示方法**、**非表示オブジェクトの作成方法**、そして **楕円シェイプの作成方法** を Aspose.Words for .NET を使って詳しく解説します。最後まで読めば、非表示の楕円を含む DOCX ファイルを生成する C# スニペットが手に入ります。
@@ -223,8 +219,3 @@ class HiddenEllipseDemo
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

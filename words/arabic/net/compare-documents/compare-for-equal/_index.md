@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مقارنة للمساواة في مستند Word
 
 ## مقدمة
@@ -99,15 +93,3 @@ Console.WriteLine(docA.Revisions.Count == 0 ? "Documents are equal" : "Documents
 
 ### هل يدعم Aspose.Words for .NET المقارنة باللغات الأخرى غير الإنجليزية؟
 نعم، يدعم Aspose.Words for .NET مقارنة المستندات بالعديد من اللغات.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用目标样式
 
 ## 介绍
@@ -97,14 +91,3 @@ Aspose.Words 允许您附加不同格式的文档，但最终文档必须以单�
 
 ### 如何免费试用 Aspose.Words for .NET？
 您可以免费试用 [这里](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

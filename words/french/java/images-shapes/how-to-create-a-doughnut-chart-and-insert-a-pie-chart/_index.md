@@ -35,10 +35,6 @@ title: Comment créer un graphique en anneau et insérer un graphique circulaire
 url: /fr/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un doughnut chart et insérer un pie chart
 
 Si vous avez besoin de **create doughnut chart** en Java, ce tutoriel vous guide à travers les étapes exactes. Nous montrerons également comment **insert pie chart** en utilisant la même API de constructeur, afin que vous puissiez passer d'un style visuel à l'autre sans effort. À la fin du guide, vous disposerez d'un programme complet et exécutable qui génère les deux types de graphiques et démontre les personnalisations courantes.
@@ -194,8 +190,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un doughnut chart dans un document Word avec Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Enregistrer le document Word après avoir modifié le doughnut chart en Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Insérer un Pie Chart en Java – Explosion, Rotation & Mise en évidence des tranches](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

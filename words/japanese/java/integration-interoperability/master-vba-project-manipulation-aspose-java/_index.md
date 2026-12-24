@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java で VBA プロジェクト操作をマスターする
 
 ## 導入
@@ -224,13 +217,3 @@ Aspose.Words Java APIを活用して、Word文書内でVBAプロジェクトを�
 
 5. **Aspose.Words for Java に関するその他のリソースはどこで入手できますか?**
    - 訪問 [Aspose ドキュメント](https://docs.aspose.com/words/java/) 追加のサポートについてはコミュニティ フォーラムを参照してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

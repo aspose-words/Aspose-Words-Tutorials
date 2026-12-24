@@ -31,10 +31,6 @@ title: Word のチャートでスライスを分離し、外観をカスタマ�
 url: /ja/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wordチャートでスライスを爆発させて外観をカスタマイズする方法
 
 If you need to **how to explode slice** in a Word chart, this guide shows you exactly how. Whether you’re preparing a sales presentation or a financial report, exploding a pie‑chart slice or adjusting a doughnut hole can make the most important data stand out. In the following sections you’ll also learn how to **modify chart in Word**, **explode pie chart slice**, **change doughnut chart size**, and **customize pie chart word** documents using Aspose.Words for Java.
@@ -234,8 +230,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Words for Java を使用した縦棒チャートの作成方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word 文書でチャート軸を非表示にする方法](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Word 文書にバブルチャートを挿入する方法](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

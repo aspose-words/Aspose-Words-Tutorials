@@ -70,10 +70,6 @@ title: Skupinové tvary ve Wordu s Aspose.Words – Kompletní průvodce C#
 url: /cs/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skupinování tvarů ve Wordu – Kompletní průvodce C#
 
 Už jste se někdy zamysleli, jak **skupinovat tvary ve Wordu** bez zbytečného mačkání UI? Nejste v tom sami. Ať už generujete smlouvy, letáky nebo diagramy programově, schopnost **přidat obdélníkový tvar**, **definovat eliptický tvar** a pak **skupinovat tvary ve Wordu** vám může ušetřit hodiny ruční práce.
@@ -311,8 +307,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vkládání tvarů do dokumentů Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Vytvoření obdélníkového tvaru ve Wordu s Aspose.Words – krok za krokem](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

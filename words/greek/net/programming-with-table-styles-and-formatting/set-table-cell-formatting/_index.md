@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μορφοποίησης κελιών πίνακα
 
 ## Εισαγωγή
@@ -132,14 +126,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DocumentBuilderSetTableC
 
 ### Υπάρχει τρόπος να προσθέσω περιγράμματα στα κελιά του πίνακα;
 Ναι, μπορείτε να προσθέσετε περιγράμματα στα κελιά του πίνακα ορίζοντας το `Borders` ιδιοκτησία του `CellFormat` τάξη.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

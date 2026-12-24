@@ -52,10 +52,6 @@ title: Aspose.Words for Javaでドキュメントを読み込む際にエンコ�
 url: /ja/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Javaでドキュメントを読み込む際のエンコーディング指定方法
 
 Javaでソースファイルの**エンコーディング指定方法**が必要な場合、本チュートリアルでは具体的な手順を示します。ドキュメントがBig5、UTF‑8、または他の文字セットを使用しているかにかかわらず、`LoadOptions` を使って読み込みプロセスを制御できます。ガイドの最後までに、文字エンコーディングが重要な理由、`setEncoding` メソッドの適用方法、そしてドキュメントが正しく読み込まれたかを確認する方法が理解できるようになります。
@@ -268,8 +264,3 @@ Apache POI は古いバイナリ形式に対して独自の charset 検出を行
 - [Aspose.Words を使用した Java での UTF-8 エンコーディングによる RTF テキスト変換方法](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words for Java のオプション設定方法 – 完全ガイド](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Aspose.Words LoadOptions を使用した破損した DOCX Word ドキュメントの復元 – Java ガイド](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

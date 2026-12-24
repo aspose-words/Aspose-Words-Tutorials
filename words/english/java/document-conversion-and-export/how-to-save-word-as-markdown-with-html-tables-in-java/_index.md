@@ -37,10 +37,6 @@ title: How to save Word as markdown with HTML tables in Java
 url: /java/document-conversion-and-export/how-to-save-word-as-markdown-with-html-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save Word as markdown with HTML tables in Java
 
 If you need to **save Word as markdown** while preserving complex tables, this tutorial shows you exactly how to do it. Using Aspose.Words for Java you can **convert docx to markdown** and **export word tables html** so the tables render correctly in the generated markdown file.
@@ -185,17 +181,10 @@ Then call `doc.save(outputPath, getMarkdownOptions());` for each file.
 
 You now know how to **save Word as markdown** in Java while **exporting tables as html**. By configuring `MarkdownSaveOptions` with `MarkdownExportAsHtml.TABLES`, you can reliably **convert docx to markdown**, keep complex tables intact, and embed them directly in the markdown output. Apply the tips above to handle edge cases, and you’ll have a robust pipeline for publishing Word‑based content on any markdown‑friendly platform.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Convert Word to HTML and Split Documents into HTML Pages with Aspose.Words for Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

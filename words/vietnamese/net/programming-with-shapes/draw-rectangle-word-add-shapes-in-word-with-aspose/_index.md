@@ -35,10 +35,6 @@ title: vẽ hình chữ nhật trong Word – Thêm hình dạng trong Word vớ
 url: /vi/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Hướng Dẫn Toàn Diện Thêm Hình Dạng trong Word
 
 Bạn đã bao giờ tự hỏi làm thế nào để **draw rectangle word** tài liệu mà không cần mở giao diện người dùng mỗi lần không? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tạo các tệp Word một cách nhanh chóng, và cách dễ nhất là để một thư viện thực hiện công việc nặng. Trong hướng dẫn này, chúng tôi sẽ cho bạn thấy chính xác **cách thêm các hình dạng**—cụ thể là một hình chữ nhật và một đường thẳng—bằng cách sử dụng Aspose.Words cho .NET, và chúng tôi sẽ tập trung vào cụm từ *draw rectangle word* để bạn không bao giờ bị lạc.
@@ -209,8 +205,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Tạo hình chữ nhật trong Word với Aspose.Words – Hướng Dẫn Từng Bước](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Chèn Hình Dạng vào Tài liệu Word Sử dụng Aspose.Words cho .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Aspose.Words를 사용한 파이썬 컬럼 차트 만들기
 url: /ko/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Python에서 컬럼 차트 만들기
 
 Python에서 컬럼 차트를 만들어야 한다면, 이 가이드는 필요한 정확한 코드와 이유를 보여줍니다. Aspose.Words 차트 API를 사용하면 정확한 크기를 정의하고, 내장 스타일을 적용하며, Python을 떠나지 않고 결과를 내보낼 수 있습니다.
@@ -184,8 +180,3 @@ print(f"Chart saved to {output_path}")
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide
 url: /net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide
 
 Ever needed to **create word document** that contains a nicely shaded rectangle, but weren’t sure where to start? You’re not the only one—many developers hit the same wall when they first play with Aspose.Words.  
@@ -200,8 +196,3 @@ Feel free to experiment—changing the shadow’s colour, preset, or transparenc
 ---
 
 *Ready to put this into production? Grab the code, tweak the parameters, and watch your Word files gain a professional polish in seconds.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

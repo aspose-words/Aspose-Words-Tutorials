@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dar estilo a párrafos y textos en documentos
 
 ## Introducción
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // Margen inferior en puntos
 En esta guía completa, hemos explorado las potentes funciones de Aspose.Words para Java para aplicar estilo a párrafos y texto en documentos. Ha aprendido a crear, formatear y mejorar sus documentos mediante programación, desde la manipulación básica de texto hasta funciones avanzadas. Aspose.Words para Java permite a los desarrolladores automatizar las tareas de formato de documentos de forma eficiente. Siga practicando y experimentando con diferentes funciones para dominar el estilo de documentos con Aspose.Words para Java.
 
 Ahora que ya comprendes cómo aplicar estilo a párrafos y texto en documentos con Aspose.Words para Java, estás listo para crear documentos con un formato atractivo y adaptados a tus necesidades. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

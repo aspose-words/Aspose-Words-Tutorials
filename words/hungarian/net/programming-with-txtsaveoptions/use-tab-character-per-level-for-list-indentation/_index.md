@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabulátor karakter használata szintenként a lista behúzásához
 
 ## Bevezetés
@@ -133,14 +127,3 @@ Sajnos a fül mérete a `TxtSaveOptions` javítva van. A behúzás méretének m
 
 ### Használhatom ezeket a beállításokat más formátumokba, például PDF-be vagy DOCX-be exportáláskor?
 A tabulátor karakterekre vonatkozó beállítások szövegfájlokra vonatkoznak. PDF vagy DOCX formátumok esetén a formázási beállításokat ezeken a formátumokon belül kell módosítani.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

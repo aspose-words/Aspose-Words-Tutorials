@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gọi lại lưu trang
 
 ## Giới thiệu
@@ -113,14 +107,3 @@ Chắc chắn rồi! Bạn có thể thiết lập các thuộc tính như `Imag
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho .NET ở đâu?  
 Kiểm tra các [tài liệu](https://reference.aspose.com/words/net/) để có hướng dẫn và ví dụ toàn diện.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

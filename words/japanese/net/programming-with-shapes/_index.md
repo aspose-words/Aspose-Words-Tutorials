@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 図形を使った単語処理
 
 Aspose.Words for .NET の図形を使ったワード処理チュートリアルは、Word 文書内の図形の操作と管理に関する包括的なガイドです。これらのチュートリアルでは、図形の作成、変更、削除、そして色、サイズ、位置などの属性をカスタマイズする方法を段階的に解説します。チュートリアルには、わかりやすいコード例と段階的な説明が含まれており、理解と実装を容易にします。
@@ -59,12 +53,3 @@ Aspose.Words for .NET を使い、これらのチュートリアルに従うこ�
 | [影付き長方形シェイプで空白の Word 文書を作成 – ステップバイステップ ガイド](./create-blank-word-document-with-shadowed-rectangle-step-by-step/) Aspose.Words for .NET を使用して、影付き長方形シェイプを持つ空白の Word 文書を作成する手順を解説します。 |
 | [空白の Word 文書に長方形シェイプを追加](./create-a-blank-word-document-and-add-a-rectangle-shape/) Aspose.Words for .NET を使用して、空白の Word 文書に長方形シェイプを追加する手順を解説します。 |
 | [C# でプログラム的に図形付き Word 文書を作成](./programmatically-create-word-document-with-shapes-in-c/)  |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

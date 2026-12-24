@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 조작
-
-
 
 Java로 문서 조작 기술을 익히고 싶으신가요? 더 이상 고민하지 마세요! 이 글에서는 Aspose.Words for Java 튜토리얼을 통해 문서 처리에 필요한 지식과 기술을 익힐 수 있도록 안내해 드립니다.
 
@@ -59,7 +51,6 @@ Aspose.Words for Java를 활용한 문서 관리는 개발자와 기업 모두�
 ### [Aspose.Words를 사용하여 프로그래밍 방식으로 워드 문서 만들기](./how-to-create-word-document-programmatically-with-aspose-wor/)
 ### [Create word document with a plain text content control](./create-word-document-with-a-plain-text-content-control/)
 ### [C#를 사용하여 Word 문서에 일반 텍스트 콘텐츠 컨트롤 삽입하기](./how-to-insert-plain-text-content-control-in-a-word-document/)
-
 
 ### [Java용 Aspose.Words에서 정리 옵션 사용](./using-cleanup-options/)
 Aspose.Words for Java 정리 옵션을 사용하여 문서의 명확성을 향상하세요. 빈 단락, 사용하지 않는 영역 등을 제거하는 방법을 알아보세요.
@@ -141,13 +132,3 @@ C#에서 ActiveX 컨트롤을 추가하는 방법을 배우세요—ActiveX 컨�
 
 ### [ActiveX 컨트롤을 사용하여 문서에 명령 버튼 삽입](./insert-command-button-into-a-document-using-activex-controls/)
 ActiveX를 사용하여 문서에 명령 버튼을 삽입합니다. 몇 단계만에 인터랙티브 버튼을 추가하고, 버튼 텍스트를 설정하며, ActiveX 컨트롤을 추가하는 방법을 배워보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

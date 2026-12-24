@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Многосекционный
 
 ## Введение
@@ -109,8 +103,6 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ### Где я могу получить дополнительную помощь по Aspose.Words для .NET?
 Для получения дополнительной поддержки вы можете посетить [Форум поддержки Aspose.Words](https://forum.aspose.com/c/words/8).
 
-
-
 ### Пример исходного кода для Multi Section с использованием Aspose.Words для .NET 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 Вот и все! Вы успешно извлекли и обработали многосекционные структурированные теги документа в документе Word с помощью Aspose.Words для .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hasar Görmüş Word Belgesini Kurtar – Tam C# Rehberi
 url: /tr/net/programming-with-loadoptions/recover-damaged-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasar Görmüş Word Belgesini Kurtarma – Tam C# Kılavuzu
 
 Hiç **hasar görmüş bir word belgesini kurtarmaya** çalışıp bir duvara çarptınız mı? Bu, özellikle dosya kritik bilgiler içeriyorsa kaybetmeyi göze alamayacağınız bir an. İyi haber? Birkaç C# satırı ve doğru kurtarma ayarlarıyla bozuk bir .docx dosyasını açabilir, okunabilir metni çıkarabilir ve hatta gelecekte kullanmak üzere temiz bir kopya kaydedebilirsiniz.
@@ -180,8 +176,3 @@ Sonra, **bozuk docx dosyalarını toplu olarak nasıl açabileceğinizi** keşfe
 - **UI entegrasyonu:** Kullanıcıların dosyaları sürükleyip bırakarak anında onarmasını sağlayan basit bir WinForms veya WPF ön yüzü oluşturun.
 
 Daha fazla sorunuz mu var? Aşağıya bir yorum bırakın veya daha ileri kurtarma seçenekleri için Aspose.Words belgelerine göz atın. Kodlamanız keyifli olsun ve belgeleriniz bozulmasın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

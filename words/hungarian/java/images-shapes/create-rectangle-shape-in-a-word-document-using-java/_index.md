@@ -54,10 +54,6 @@ title: Téglalap alakzat létrehozása egy Word-dokumentumban Java-val
 url: /hu/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakzat létrehozása Word dokumentumban Java segítségével
 
 Ha szükséged van **create rectangle shape** létrehozására egy Word fájlban, ez az útmutató pontosan megmutatja, hogyan teheted ezt Java-val. Meg fogod látni, hogyan **add shapes to Word**, a **set shape dimensions** szabályozását, és végül hogyan **save Word document** anélkül, hogy elhagynád az IDE-det.
@@ -235,8 +231,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Téglalap alakzat létrehozása Java Word dokumentumban – Teljes lépésről‑lépésre útmutató](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [Word dokumentum létrehozása Java – alakzat elrejtése és kitöltőszín beállítása](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

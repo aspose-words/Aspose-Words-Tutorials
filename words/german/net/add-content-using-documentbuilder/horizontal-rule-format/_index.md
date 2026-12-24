@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Horizontales Linienformat im Word-Dokument
 
 ## Einführung
@@ -105,15 +99,3 @@ Ja, Aspose.Words wird aufgrund seiner robusten Funktionen zur Dokumentbearbeitun
 
 ### Wo erhalte ich Support für Aspose.Words für .NET?
 Für Unterstützung und Community-Engagement besuchen Sie die [Aspose.Words-Forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

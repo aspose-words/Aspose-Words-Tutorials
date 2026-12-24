@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo di dati XML in Aspose.Words per Java
-
 
 ## Introduzione all'utilizzo dei dati XML in Aspose.Words per Java
 
@@ -84,14 +77,3 @@ Sì, puoi controllare se gli spazi iniziali e finali vengono tagliati durante la
 ### Cos'è la sintassi di Mustache e quando dovrei usarla?
 
 La sintassi Mustache consente di formattare i campi di unione di posta in modo più flessibile. Utilizzare `doc.getMailMerge().setUseNonMergeFields(true)` per abilitare la sintassi Mustache.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

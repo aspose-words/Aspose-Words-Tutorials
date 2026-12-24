@@ -64,10 +64,6 @@ title: Создание формы текстового поля в Java — П�
 url: /ru/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание формы текстового поля в Java – Полное руководство по добавлению теней
 
 Когда‑то задавались вопросом, как **create text box shape** в Java и придать ему стильную падающую тень? Вы не одиноки. Будь то генерация отчетов, создание рекламных листовок или просто эксперименты со стилизацией документов, текстовое поле с тенью может сделать ваш вывод гораздо более профессиональным.
@@ -281,8 +277,3 @@ API идентично; различие лишь в типе формы. Тек
 ## Что следует изучить дальше?
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

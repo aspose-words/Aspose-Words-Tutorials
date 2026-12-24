@@ -71,10 +71,6 @@ title: Alakzatcsoportok a Wordben az Aspose.Words segítségével – Teljes C# 
 url: /hu/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csoportosítsa a formákat a Wordben – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **csoportosíthatod a formákat a Wordben** anélkül, hogy a felhasználói felülettel babrálnál? Nem vagy egyedül. Akár szerződéseket, szórólapokat vagy diagramokat generálsz programozottan, a **add rectangle shape**, a **define ellipse shape**, és végül a **group shapes in Word** lehetővé tétele órákat takaríthat meg a kézi munkából.
@@ -310,8 +306,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [Formák beszúrása Word dokumentumokba Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/insert-shape/)
 - [Rectangle shape létrehozása Wordben Aspose.Words‑szel – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

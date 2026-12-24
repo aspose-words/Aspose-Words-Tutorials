@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bagian Pengulangan Tabel yang Dipetakan ke Bagian XML Kustom
 
 ## Perkenalan
@@ -128,14 +122,3 @@ Ya, Anda dapat menyusun bagian XML khusus Anda dengan tipe data apa pun dan meme
 
 ### Bagaimana cara menambahkan lebih banyak baris ke bagian yang berulang?
 Bagian yang berulang secara otomatis mereplikasi struktur baris untuk setiap item di jalur XML yang dipetakan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

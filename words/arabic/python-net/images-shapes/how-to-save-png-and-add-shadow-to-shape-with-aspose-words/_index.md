@@ -49,10 +49,6 @@ title: كيفية حفظ PNG وإضافة ظل إلى الشكل باستخدا�
 url: /ar/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ PNG وإضافة ظل إلى الشكل باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **كيفية حفظ PNG** من ملف Word، فإن هذا الدليل يقدم لك حلاً كاملاً قابلاً للتنفيذ. ستتعرف أيضًا على كيفية **إضافة ظل إلى الشكل**، **حفظ المستند كملف PDF**، و**تصدير Word إلى PNG** دون مغادرة بيئة Aspose.Words.
@@ -247,8 +243,3 @@ print(f"Files written to {os.path.abspath(output_dir)}")
 
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

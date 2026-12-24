@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words for Java 掌握 HTML 和图像的邮件合并
 
 ## 介绍
@@ -235,13 +228,3 @@ doc.getMailMerge().execute(new String[]{"Logo"}, new Object[]{/* 从流中提供
 - **支持**： [Aspose 论坛支持](https://forum.aspose.com/c/words/10)
 
 通过遵循本指南，您将能够在邮件合并项目中充分利用 Aspose.Words for Java，从而轻松创建丰富而动态的文档。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

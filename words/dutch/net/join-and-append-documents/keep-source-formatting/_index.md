@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bronopmaak behouden
 
 ## Invoering
@@ -103,14 +97,3 @@ Aspose.Words biedt efficiënte API's voor het werken met grote documenten, inclu
 
 ### Waar kan ik meer bronnen en ondersteuning voor Aspose.Words vinden?
 Bezoek de [Aspose.Words voor .NET-documentatie](https://reference.aspose.com/words/net/) voor gedetailleerde API-referenties, voorbeelden en handleidingen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

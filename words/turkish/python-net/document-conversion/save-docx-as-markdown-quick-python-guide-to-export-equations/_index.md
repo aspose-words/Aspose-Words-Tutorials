@@ -26,10 +26,6 @@ title: docx'i markdown olarak kaydet – Denklemleri LaTeX'e Aktarmak için Hız
 url: /tr/python/document-conversion/save-docx-as-markdown-quick-python-guide-to-export-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as markdown – Convert Word to Markdown with LaTeX Equations
 
 Hiç **save docx as markdown** yapmanız gerektiğinde matematik kısmında takıldınız mı? Tek başınıza değilsiniz—geliştiriciler Word’den düz‑metin formatlarına geçerken denklemleri korumakla sık sık mücadele ediyor. İyi haber? Aspose.Words for Python ile **convert word to markdown** yapabilir ve her Office Math nesnesini tek bir akışta LaTeX olarak oluşturabilirsiniz.
@@ -227,8 +223,3 @@ Lisanslama, gömülü resimlerin işlenmesi veya bunu bir Flask API’ye entegre
 ![save docx as markdown example](image.png){: .img-fluid alt="save docx as markdown iş akışı illüstrasyonu"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

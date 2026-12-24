@@ -52,10 +52,6 @@ title: 创建符合 PDF/UA-2 标准的文档 – 完整 Java 指南
 url: /zh/java/document-conversion-and-export/create-pdf-ua-2-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建符合 PDF/UA-2 标准的文档 – 完整 Java 指南
 
 是否曾经需要 **从 Word 文件创建符合 PDF/UA-2 标准的文档**，但不确定哪个 API 调用可以完成繁重的工作？你并不孤单。像 PDF/UA‑2 这样的可访问性标准可能会让人感到迷茫，尤其是在 Java 项目中处理文档转换时。
@@ -248,8 +244,3 @@ saveOptions.setUserPassword("userSecret");
 - [从 Word 创建可访问 PDF – 转换为 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /zh-hant/java/document-loading-and-saving/saving-documents-as-rtf-format/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 將 Word 轉換為 RTF
 
 在本教學中，您將學會 **如何快速且可靠地將 Word 轉換為 RTF**，使用 Aspose.Words for Java。將 DOCX 轉換為富文字 RTF 格式是當您需要與舊版文字處理器、電子郵件客戶端或文件歸檔系統保持廣泛相容性時的常見需求。我們將示範在 Java 中載入 Word 文件、調整 RTF 儲存選項（包括將圖片儲存為 WMF），最後寫入輸出檔案。
@@ -116,11 +110,3 @@ A: 能。使用包含密碼的 `LoadOptions` 物件載入文件，之後即可�
 **Last Updated:** 2025-12-24  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

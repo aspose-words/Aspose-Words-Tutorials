@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda dokumentalternativ och inställningar i Aspose.Words för Java
-
 
 ## Introduktion till att använda dokumentalternativ och inställningar i Aspose.Words för Java
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 Redigeringsspråk spelar en viktig roll i dokumentbehandling. Med Aspose.Words för Java kan du ställa in och anpassa redigeringsspråk efter dokumentets språkliga behov.
 
-
 ## Slutsats
 
 den här guiden har vi fördjupat oss i de olika dokumentalternativen och inställningarna som finns tillgängliga i Aspose.Words för Java. Från optimering och felvisning till stilrensning och visningsalternativ erbjuder detta kraftfulla bibliotek omfattande funktioner för att hantera och anpassa dina dokument.
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

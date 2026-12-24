@@ -64,10 +64,6 @@ title: Převod docx na markdown pomocí C# – Kompletní průvodce
 url: /cs/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na markdown pomocí C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **convert docx to markdown** bez toho, abyste si trhali vlasy? Nejste v tom sami. V mnoha projektech—například generátorech statických stránek, dokumentačních pipelinech nebo rychlých náhledech—budete potřebovat převést soubor Word na čistý Markdown a zároveň zachovat každou obrázek na správném místě.
@@ -263,8 +259,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [uložit docx jako markdown – Kompletní C# průvodce s extrakcí obrázků](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert docx to markdown – Krok za krokem C# průvodce](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: Word dokumentum létrehozása Java‑ban – Képek beszúrása és elrej
 url: /hu/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása Java‑ban – Képek beszúrása és elrejtése az Aspose.Words segítségével
 
 Valaha is elgondolkodtál, hogyan lehet **create Word document java** projekteket, amelyeknek logót kell beágyazni, de a olvasó számára láthatatlanul marad? Nem vagy egyedül. Legyen szó szerződések, jelentések vagy levélösszevonás (mail‑merge) levelek generálásáról, a **insert image into docx** és a **hide image in word** képesség igazi életmentő lehet.
@@ -276,7 +272,6 @@ Nyugodtan kísérletezz, igazítsd a kódrészletet a saját felhasználási ese
 
 ![Diagram, amely bemutatja a Word dokumentum létrehozásának, kép beszúrásának, elrejtésének és mentésének folyamatát](image.png)
 
-
 ## Mit tanulj meg legközelebb?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -284,8 +279,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Átfogó útmutató a Word dokumentum feldolgozásához](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

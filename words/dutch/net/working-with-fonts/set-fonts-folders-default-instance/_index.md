@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standaardinstantie voor lettertypemappen instellen
 
 ## Invoering
@@ -100,14 +94,3 @@ Door het instellen van de `FontSettings` Als de lettertypen correct zijn vertaal
 
 ### Wat gebeurt er als een lettertype niet in de opgegeven map wordt gevonden?
 Aspose.Words gebruikt een terugvallettertype als het opgegeven lettertype niet wordt gevonden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar localidade no nível do campo
 
 ## Introdução
@@ -108,14 +102,3 @@ Embora você possa usar o Aspose.Words para .NET sem uma licença no modo de ava
 ### Como atualizo a biblioteca Aspose.Words para a versão mais recente?
 
 Você pode baixar a versão mais recente do Aspose.Words para .NET em [página de download](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

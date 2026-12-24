@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In tài liệu theo yêu cầu
-
 
 ## Giới thiệu
 
@@ -93,14 +86,3 @@ Nếu bạn gặp sự cố khi in tài liệu, hãy tham khảo tài liệu Asp
 ### Có phiên bản dùng thử của Aspose.Words cho Java không?
 
 Có, bạn có thể truy cập phiên bản dùng thử của Aspose.Words cho Java từ trang web của họ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

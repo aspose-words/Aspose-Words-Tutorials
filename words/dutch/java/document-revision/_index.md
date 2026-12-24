@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentrevisie
-
 
 Documentrevisie is een cruciaal aspect van tekstverwerking en documentverwerking. Het zorgt ervoor dat documenten grondig worden gecontroleerd en bijgewerkt. Aspose.Words voor Java biedt uitgebreide tutorials over documentrevisie, waarmee ontwikkelaars revisies efficiënt kunnen beheren en versiebeheer kunnen behouden.
 
@@ -45,13 +38,3 @@ Leer hoe u moeiteloos documentwijzigingen beheert met Aspose.Words voor Java. Ac
 Leer efficiënt versiebeheer voor documenten met Aspose.Words voor Java. Beheer wijzigingen, werk naadloos samen en volg revisies moeiteloos.
 ### [Documentsamenwerking en -beoordeling](./document-collaboration-review/)
 Ontgrendel efficiënte documentsamenwerking en -revisie met Aspose.Words voor Java. Leer hoe u wijzigingen kunt bijhouden, documenten kunt delen en de workflow kunt stroomlijnen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

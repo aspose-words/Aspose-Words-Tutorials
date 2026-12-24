@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar marca d'água de texto com opções específicas
 
 ## Introdução
@@ -118,14 +112,3 @@ O `WatermarkLayout` A propriedade determina a orientação, mas ajustes precisos
 ### E se eu precisar de uma marca d'água semitransparente?
 
 Defina o `IsSemitrasparent` propriedade para `true` para tornar sua marca d'água semitransparente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

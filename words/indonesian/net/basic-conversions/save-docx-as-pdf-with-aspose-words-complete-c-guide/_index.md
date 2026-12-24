@@ -25,10 +25,6 @@ title: Simpan docx sebagai pdf dengan Aspose.Words – Panduan Lengkap C#
 url: /id/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan docx sebagai pdf – Tutorial C# Lengkap
 
 Pernah perlu **menyimpan docx sebagai pdf** tetapi tidak yakin pustaka mana yang akan memberikan hasil yang bersih dan dapat diakses? Anda tidak sendirian. Banyak pengembang mengatasi kendala ketika ingin **convert word to pdf** sambil tetap mematuhi standar PDF/UA.
@@ -256,8 +252,3 @@ Langkah selanjutnya? Coba tambahkan gambar, tabel, atau bahkan watermark ke PDF 
 Selamat coding, semoga PDF Anda selalu dapat diakses! 🚀
 
 ![save docx as pdf example](/images/save-docx-as-pdf.png){alt="save docx as pdf using Aspose.Words"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

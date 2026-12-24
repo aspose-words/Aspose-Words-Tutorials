@@ -35,10 +35,6 @@ title: Pythonで影付きシェイプを持つ空白のWord文書を作成する
 url: /ja/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで影付きシェイプの空白Word文書を作成
 
 もし **create blank Word document** を作成し、カスタムグラフィックを追加したい場合は、このガイドが役立ちます。**insert shape in Word** の方法、**outer shadow shape** の適用、そして最終的に **save as PDF using Python** の手順を順に説明します。
@@ -193,8 +189,3 @@ Happy coding!
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
 - [Word から PDF を作成 – Aspose.Words を使用した完全な Python ガイド](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Hogyan szúrjunk be parancsgombot egy Word-dokumentumba Java-val
 url: /hu/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be parancsgombot egy Word dokumentumba Java segítségével
 
 Ha **parancsgombot** kell beillesztenie egy Word fájlba, ez a bemutató egy teljes megoldást mutat be az Aspose.Words for Java segítségével. Megmutatjuk, hogyan adjon hozzá űrlapvezérlőt, állítsa be a feliratát, és állítsa be a gomb nevét anélkül, hogy elhagyná a fejlesztői környezetet.
@@ -221,8 +217,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre űrlapmezőket és adjunk hozzá tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Combo Box űrlapmező beszúrása Word dokumentumba](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Check Box űrlapmező beszúrása Word dokumentumba](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

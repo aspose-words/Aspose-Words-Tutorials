@@ -50,10 +50,6 @@ title: Utwórz dokument Word programowo i dodaj przycisk ActiveX
 url: /pl/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word programowo i dodaj przycisk ActiveX
 
 Jeśli potrzebujesz **utworzyć dokument Word programowo**, ten przewodnik przeprowadzi Cię przez cały proces z Aspose.Words for .NET. Dowiesz się także, jak **dodać elementy kontrolki ActiveX w Word** oraz **wstawić obiekty przycisku polecenia ActiveX** w jednym, samodzielnym przykładzie.
@@ -221,8 +217,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz kształt grupowy w dokumencie Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Wstaw obraz w linii w dokumencie Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

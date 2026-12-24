@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ägardokument
 
 ## Introduktion
@@ -122,14 +116,3 @@ Ja, så länge noden tillhör ett dokument kan du ändra dess egenskaper även o
 
 ### Vad händer om jag lägger till en nod i ett annat dokument?  
 En nod kan bara tillhöra ett dokument. Om du försöker lägga till den i ett annat dokument måste du skapa en ny nod i det nya dokumentet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

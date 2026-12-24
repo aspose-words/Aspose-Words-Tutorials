@@ -20,10 +20,6 @@ title: Aspose 載入選項 – 使用自訂字型設定載入 DOCX
 url: /zh-hant/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Load Options – Load DOCX with Custom Font Settings
 
 有沒有想過如何在 C# 中載入 DOCX 檔案而不會因缺少字型而出錯？你並不孤單。**Aspose Load Options** 讓你能精確控制 Word 文件的開啟方式，設定自訂字型設定，甚至在字型缺失成為問題之前就偵測到它們。
@@ -260,8 +256,3 @@ First paragraph text: This is the first line of my DOCX file.
 接下來你可以探索相關主題，例如 **load word document** 轉 PDF、加入浮水印，或在資料夾中批次理數十個檔案。相同的模式——建立 `LoadOptions`、附加回呼，然後呼叫 `new Document(...)`——適用於整個 Aspose.Words API。
 
 對於特定邊緣案例有疑問，例如處理從右至左語言或加密的 DOCX 檔案？歡迎留言或查閱 Aspose.Words 文件以深入了解。祝程式開發順利，願你的文件始終如預期般正確呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

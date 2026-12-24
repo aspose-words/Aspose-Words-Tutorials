@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener sustitución sin sufijos
 
 ## Introducción
@@ -129,14 +123,3 @@ Para obtener ayuda, visite el sitio [Foro de soporte de Aspose.Words](https://fo
 ### ¿Es posible comprar una licencia temporal?
 
 Sí, puede obtener una licencia temporal de la [página de licencia temporal](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

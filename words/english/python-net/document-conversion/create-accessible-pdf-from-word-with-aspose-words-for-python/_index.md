@@ -55,10 +55,6 @@ title: Create accessible PDF from Word with Aspose.Words for Python
 url: /python/document-conversion/create-accessible-pdf-from-word-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create accessible PDF from Word with Aspose.Words for Python
 
 If you need to **create accessible PDF** from a Word document, this guide shows you exactly how. By the end you’ll know how to *make PDF accessible* and generate a PDF/UA‑compliant file in just a few lines of Python code.
@@ -243,17 +239,10 @@ Next, consider exploring related topics like **how to create PDF/UA with Java**,
 
 Ready to put your new knowledge into practice? Run the script, open the resulting `output_ua.pdf`, and experience the difference an accessible PDF makes for all users.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create accessible PDF from DOCX with Aspose.Words](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
 - [How to create an accessible PDF from a Word document using Python](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
 - [Make PDF Accessible with Aspose.Words – Complete Step‑by‑Step Guide](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

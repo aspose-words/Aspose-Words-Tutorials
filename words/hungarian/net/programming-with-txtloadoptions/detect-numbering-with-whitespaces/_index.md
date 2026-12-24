@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számozás észlelése szóközökkel
 
 ## Bevezetés
@@ -116,16 +110,3 @@ Ez a funkció kifejezetten az Aspose.Words for .NET-hez készült, amelyet Word 
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Words for .NET-hez?
 Ideiglenes jogosítványt igényelhet a [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldal.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer et ajouter un nœud de paragraphe
 
 ## Introduction
@@ -90,14 +84,3 @@ Vous pouvez obtenir du soutien de la communauté Aspose et de leur équipe de su
 
 ### Aspose.Words pour .NET peut-il gérer des documents volumineux ?
 Absolument ! Aspose.Words pour .NET est conçu pour gérer efficacement les documents volumineux, ce qui le rend idéal pour les applications d'entreprise.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

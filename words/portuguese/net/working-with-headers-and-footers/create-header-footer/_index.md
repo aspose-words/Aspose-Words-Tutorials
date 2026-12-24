@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Cabeçalho Rodapé
 
 ## Introdução
@@ -196,15 +190,3 @@ Você pode encontrar documentação completa sobre o [Página de documentação 
 ### Há suporte disponível para o Aspose.Words?
 
 Sim, a Aspose oferece suporte por meio de seu [fórum de suporte](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

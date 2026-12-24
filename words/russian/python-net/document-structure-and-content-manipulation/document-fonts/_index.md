@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Понимание шрифтов и стилей текста в документах Word
 
 В сфере обработки текста шрифты и стили текста играют решающую роль в эффективной передаче информации. Независимо от того, создаете ли вы официальный документ, творческую работу или презентацию, понимание того, как манипулировать шрифтами и стилями текста, может значительно улучшить визуальную привлекательность и читабельность вашего контента. В этой статье мы углубимся в мир шрифтов, рассмотрим различные варианты стилизации текста и предоставим практические примеры с использованием API Aspose.Words for Python.
@@ -174,15 +168,3 @@ Aspose.Words для Python предоставляет широкий спект�
 ### Где я могу получить доступ к документации и загрузкам Aspose.Words для Python?
 
 Документацию по Aspose.Words для Python можно найти на сайте [здесь](https://reference.aspose.com/words/python-net/). Чтобы загрузить библиотеку, посетите [здесь](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

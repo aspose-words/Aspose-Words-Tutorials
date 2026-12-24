@@ -53,10 +53,6 @@ title: Java docx sang PDF – Tạo PDF có thể truy cập được với Aspo
 url: /vi/java/document-conversion-and-export/java-docx-to-pdf-generate-accessible-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java docx sang PDF – Tạo PDF Truy cập được với Aspose.Words
 
 Bạn đã bao giờ tự hỏi làm thế nào để **java docx to pdf** trong khi vẫn giữ kết quả hoàn toàn truy cập được chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần chuyển đổi các tệp Word sang PDF đáp ứng các kiểm tra khả năng truy cập — như trình đọc màn hình, điều hướng bằng bàn phím và tuân thủ PDF/UA.  
@@ -231,8 +227,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Chuyển Đổi Word sang PDF Sử Dụng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Tạo PDF Truy cập được từ DOCX – Hướng Dẫn Đầy Đủ](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

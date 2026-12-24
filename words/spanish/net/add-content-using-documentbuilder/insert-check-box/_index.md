@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar un campo de formulario de casilla de verificación a un documento Word con Aspose.Words
 Este tutorial muestra cómo crear un documento Word nuevo y usar DocumentBuilder de Aspose.Words for .NET para insertar un campo de formulario de casilla de verificación. Al seguir los pasos, verá el código exacto necesario para agregar el elemento interactivo y luego guardar el documento en un archivo. Es una forma rápida de crear archivos Word con formularios habilitados de manera programática.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Cargue el documento primero (p. ej., `Document doc = new Document("Existing
 
 **Q: ¿Cómo puedo leer el estado de la casilla de verificación insertada después de que el documento se haya guardado?**
 A: Recupere el campo de formulario mediante `doc.Range.FormFields["CheckBox"]` y examine su propiedad `Checked` para ver si estaba marcado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

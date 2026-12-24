@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การผสานแนวตั้ง
 
 ## การแนะนำ
@@ -124,14 +118,3 @@ doc.Save(dataDir + "WorkingWithTables.VerticalMerge.docx");
 
 ### ฉันสามารถใช้ Aspose.Words สำหรับ .NET เพื่อจัดการเอกสาร Word ที่มีอยู่ได้หรือไม่
 แน่นอน! Aspose.Words สำหรับ .NET ช่วยให้คุณสามารถสร้าง แก้ไข และจัดการเอกสาร Word ที่มีอยู่ได้อย่างง่ายดาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

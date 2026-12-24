@@ -21,10 +21,6 @@ title: Khôi phục tài liệu Word bị hỏng bằng Aspose.Words – Hướn
 url: /vi/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khôi phục tài liệu Word bị hỏng – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **khôi phục một tài liệu Word bị hỏng** và tự hỏi liệu có cách nào đáng tin cậy để mở một file .docx bị hỏng mà không mất toàn bộ nội dung không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, người dùng có thể tải lên một file bị biến dạng trong quá trình truyền, hoặc một quy trình tự động có thể tạo ra một tài liệu chỉ được ghi một phần. Tin tốt là gì? Aspose.Words cung cấp cho bạn chế độ khôi phục tích hợp có thể **mở file docx bị hỏng** và giữ lại càng nhiều nội dung càng tốt.
@@ -188,8 +184,3 @@ Từ đây bạn có thể:
 - Mở rộng logic để xử lý hàng loạt các file bị hỏng trong một thư mục.
 
 Thử nghiệm các giá trị `RecoveryMode` khác nhau, ghi log chi tiết, và bạn sẽ thấy ngay cả những file Word lộn xộn nhất cũng có thể được cứu. Chúc lập trình vui vẻ, và hy vọng tài liệu của bạn luôn không bị hỏng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

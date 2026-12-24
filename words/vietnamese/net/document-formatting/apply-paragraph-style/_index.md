@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng kiểu đoạn văn trong tài liệu Word
 
 ## Giới thiệu
@@ -109,15 +103,3 @@ Có, Aspose.Words cho .NET tương thích với bất kỳ ngôn ngữ .NET nào
 ### Có bản dùng thử miễn phí Aspose.Words dành cho .NET không?
 
 Có, bạn có thể dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

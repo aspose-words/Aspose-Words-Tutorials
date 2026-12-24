@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取り消し線
 
 ## 導入
@@ -85,14 +79,3 @@ Asposeコミュニティと専門家からのサポートを受けることが�
 
 ### Aspose.Words for .NET を使用して他のテキスト書式設定オプションを適用できますか?
 もちろんです! Aspose.Words for .NET は、太字、斜体、下線など、幅広いテキスト書式設定オプションをサポートしています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

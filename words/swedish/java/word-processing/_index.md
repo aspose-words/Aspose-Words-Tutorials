@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling
-
 
 Aspose.Words för Java är ett kraftfullt och mångsidigt bibliotek som gör det möjligt för Java-utvecklare att skapa, redigera, manipulera och hantera Microsoft Word-dokument programmatiskt. Med Aspose.Words kan utvecklare enkelt utföra en mängd olika ordbehandlingsuppgifter, som att generera rapporter, automatisera dokumentskapande och extrahera data från filer.
 
@@ -54,13 +47,3 @@ Lär dig att programmera ett Word-dokument från början med Aspose.Words för J
 ### [Skapa radialdiagram och infoga diagram i Word med Java](./create-radial-chart-and-insert-chart-into-word-with-java/)
 
 Lär dig att skapa ett radialdiagram i Java och infoga det i ett Word-dokument med Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

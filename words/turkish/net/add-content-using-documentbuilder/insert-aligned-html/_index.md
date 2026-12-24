@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Word Belgesine Hizalanmış HTML ekleyin
 Bu öğreticide, Aspose.Words for .NET'in DocumentBuilder'ını kullanarak HTML işaretlemesini bir Word belgesine gömmek ve hizalamasını kontrol etmek gösterilmektedir. HTML'i nasıl ekleyeceğinizi, paragraf hizalamasını (sol, orta veya sağ) nasıl ayarlayacağınızı ve ardından ortaya çıkan belgeyi nasıl kaydedeceğinizi göreceksiniz. Örnek, web‑stili biçimlendirmeyi koruyarak Word dosyalarını programlı olarak oluşturması gereken geliştiriciler için idealdir.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Desteklenmeyen etiketler yok sayılır ve iç metinleri düz metin olarak ekl
 
 **Q: Belgeyi kaydetmeden önce DocumentBuilder'ı kapatmam gerekir mi?**  
 A: Açık bir kapatma işlemi gerekmez; HTML'i ekledikten sonra istediğiniz dosya adı ve formatıyla doğrudan doc.Save'i çağırabilirsiniz ve builder'ın kaynakları otomatik olarak serbest bırakılır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

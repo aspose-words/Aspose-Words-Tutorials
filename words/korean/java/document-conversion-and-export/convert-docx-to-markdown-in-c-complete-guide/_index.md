@@ -51,10 +51,6 @@ title: Docx to markdown c# – 개발자를 위한 완전 가이드
 url: /ko/java/document-conversion-and-export/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx를 markdown c#으로 변환 – 개발자를 위한 완전 가이드
 
 ## 빠른 답변
@@ -234,8 +230,3 @@ A: The example was tested with Aspose.Words 22.12 and later. The API has been 
 - [Java로 Word 이미지 저장 및 Docx를 Markdown으로 변환]( /words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/ )
 - [Docx를 Markdown으로 변환하고 수식(수학 방정식)을 LaTeX로 내보내기]( /words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/ )
 - [Docx를 Markdown으로 변환하면서 이미지를 CDN에 업로드하기 전체]( /words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/ )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

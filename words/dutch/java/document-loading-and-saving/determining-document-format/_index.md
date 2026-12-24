@@ -10,12 +10,6 @@ url: /nl/java/document-loading-and-saving/determining-document-format/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # detect document format java met Aspose.Words voor Java
 
 Wanneer u **detect document format java** moet uitvoeren in een batch bestanden, kan de mogelijkheid om ze automatisch in de juiste mappen te sorteren uren handmatig werk besparen. In deze tutorial laten we zien hoe Aspose.Words voor Java het eenvoudig maakt om Word, RTF, HTML, ODT en vele andere formaten te identificeren, en vervolgens **bestanden per formaat** te verplaatsen naar georganiseerde directories.
@@ -242,11 +236,3 @@ Door **detect document format java** te gebruiken met Aspose.Words, krijgt u een
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

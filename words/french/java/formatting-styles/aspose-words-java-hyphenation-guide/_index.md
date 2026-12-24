@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la césure avec Aspose.Words pour Java
 
 ## Introduction
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 Pour optimiser les performances lors de l'utilisation des fonctionnalités de césure d'Aspose.Words :
 - **Fichiers de dictionnaire de cache**:Conservez les fichiers de dictionnaire en mémoire s'ils sont utilisés fréquemment.
 - **Gestion des flux**: Gérez efficacement les flux pour éviter une utilisation inutile des ressources.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

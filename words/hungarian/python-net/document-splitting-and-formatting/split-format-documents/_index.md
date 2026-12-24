@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékony dokumentumfelosztási és formázási stratégiák
 
 mai gyorsan változó digitális világban a dokumentumok hatékony kezelése és formázása kulcsfontosságú mind a vállalkozások, mind a magánszemélyek számára. Az Aspose.Words for Python egy hatékony és sokoldalú API-t biztosít, amely lehetővé teszi a dokumentumok egyszerű kezelését és formázását. Ebben az oktatóanyagban lépésről lépésre végigvezetjük Önt azon, hogyan oszthatja fel és formázhatja hatékonyan a dokumentumokat az Aspose.Words for Python segítségével. Minden lépéshez forráskód-példákat is biztosítunk, biztosítva, hogy gyakorlatiasan megértse a folyamatot.
@@ -107,14 +101,3 @@ Igen, eltávolíthat egy adott részt a dokumentumból a következő használat�
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

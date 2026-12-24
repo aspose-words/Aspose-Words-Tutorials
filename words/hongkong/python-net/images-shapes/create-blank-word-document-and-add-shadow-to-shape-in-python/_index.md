@@ -33,10 +33,6 @@ title: 在 Python 中建立空白 Word 文件並為形狀添加陰影
 url: /zh-hant/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中建立空白 Word 文件並為形狀添加陰影
 
 如果您需要 **建立空白 Word 文件**（使用 Aspose.Words for Python），本指南將一步步示範確切的操作流程。您還會學會 **如何為形狀添加陰影**、**套用陰影效果**，以及 **變更陰影不透明度**，讓文件看起來更專業。
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 - [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [How to add shadow to a Word shape using Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Add Shadow to Shape in Word with Python – Complete Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

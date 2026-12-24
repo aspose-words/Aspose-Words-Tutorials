@@ -53,10 +53,6 @@ title: Hoe docx naar markdown te converteren met Aspose.Words
 url: /nl/java/document-conversion-and-export/how-to-convert-docx-to-markdown-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe docx naar markdown te converteren met Aspose.Words
 
 Als je **docx naar markdown** moet converteren, laat deze tutorial je een betrouwbare manier zien om dit te doen met Aspose.Words voor Java. Je ziet hoe je een Word‑document laadt, de Markdown‑opslaoptopties configureert zodat tabellen worden geëxporteerd als HTML, en het resultaat naar een .md‑bestand schrijft. Aan het einde heb je een kant‑klaar Markdown‑bestand dat complexe tabelindelingen behoudt.
@@ -236,8 +232,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
 - [Convert Word to Markdown – Complete Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

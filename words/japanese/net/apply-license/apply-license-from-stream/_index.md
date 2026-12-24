@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ストリームからライセンスを適用する
 
 ## 導入
@@ -106,15 +100,3 @@ catch (Exception e)
 
 ###5. Web ストリームなどの他のソースからライセンスを適用できますか?
 はい、同じ原則が適用されます。ストリームにライセンスファイルのデータが含まれていることを確認してください。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός σημαδιού έμφασης γραμματοσειράς
 
 ## Εισαγωγή
@@ -112,14 +106,3 @@ document.Save(dataDir + "WorkingWithFonts.SetFontEmphasisMark.docx");
 ### Μπορώ να χρησιμοποιήσω το Aspose.Words για .NET με άλλα .NET frameworks;
 
 Ναι, το Aspose.Words για .NET είναι συμβατό με διάφορα .NET frameworks, συμπεριλαμβανομένων των .NET Core και .NET 5/6.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

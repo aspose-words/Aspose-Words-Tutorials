@@ -37,10 +37,6 @@ title: Word dokumentum programozott létrehozása és gomb beszúrása
 url: /hu/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum programozott létrehozása és gomb beszúrása
 
 Ha **programozott módon szeretnél Word dokumentumot létrehozni**, az Aspose.Words egy folyékony API-t biztosít, amely lehetővé teszi interaktív vezérlők, például egy CommandButton hozzáadását. Ez a bemutató elmagyarázza, **hogyan kell használni a DocumentBuilder‑t**, hogyan **menteni a Word dokumentum gombot**, és hogyan **állítsd be a parancsgomb feliratát**, hogy a gomb pontosan úgy jelenjen meg, ahogy elvárod a .docx fájlban.
@@ -229,8 +225,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Új Word dokumentum létrehozása](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Word dokumentum létrehozása Aspose.Words for .NET‑tel](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Beágyazott kép beszúrása Word dokumentumba Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

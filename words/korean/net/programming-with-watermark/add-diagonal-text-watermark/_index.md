@@ -49,23 +49,11 @@ og_description: 몇 분 만에 자신만의 글꼴로 기울어진 텍스트 워
 og_image_alt: Aspose.Words for .NET을 사용하여 Word 문서에 사용자 정의 글꼴로 대각선 텍스트 워터마크를 추가하는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서에 사용자 정의 글꼴로 대각선 텍스트 워터마크 만들기
 이 튜토리얼은 새 Word 문서를 만들고, 선택한 글꼴 설정으로 대각선 텍스트 워터마크를 구성한 뒤, Document.Watermark.SetText API를 통해 적용하고, 결과를 .docx 파일로 저장하는 과정을 단계별로 안내합니다. 완료하면 브랜드나 소유권을 강조하는 전문적인 워터마크가 적용된 문서를 얻게 됩니다. 단계별 코드는 .NET 프로젝트에 바로 복사해 사용할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -105,12 +93,3 @@ A: Word는 워터마크에 기본 글꼴을 사용하게 되므로 텍스트는 
 
 **Q: 새 파일을 만드는 대신 기존 `.docx` 파일에 워터마크를 추가할 수 있나요?**  
 A: `Document document = new Document(\"Existing.docx\");` 로 기존 파일을 로드한 뒤, `TextWatermarkOptions`를 구성하고 예시와 같이 `document.Watermark.SetText`를 호출합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

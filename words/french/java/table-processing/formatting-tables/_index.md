@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatage des tableaux dans les documents
 
 ## Introduction
@@ -154,14 +148,3 @@ Oui, vous pouvez utiliser le `DocumentBuilder` pour insérer des images dans les
 
 ### Où puis-je trouver plus de ressources sur Aspose.Words pour Java ?  
 Vérifiez le [documentation](https://reference.aspose.com/words/java/) ou le [forum d'assistance](https://forum.aspose.com/c/words/8/) pour des guides détaillés.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

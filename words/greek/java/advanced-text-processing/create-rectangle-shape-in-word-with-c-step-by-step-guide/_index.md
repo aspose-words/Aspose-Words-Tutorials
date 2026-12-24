@@ -23,10 +23,6 @@ title: Δημιουργία σχήματος ορθογωνίου στο Word μ
 url: /el/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σχήματος ορθογωνίου στο Word με C# – Πλήρης Προγραμματιστικός Οδηγός
 
 Έχετε ποτέ χρειαστεί να **create rectangle shape** σε ένα αρχείο Word αλλά δεν ήξερτε από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν βυθίζονται για πρώτη φορά στη δημιουργία εγγράφων προγραμματιστικά. Τα καλά νέα είναι ότι με λίγες γραμμές C# μπορείτε να εισάγετε ένα ορθογώνιο, **add shadow to shape**, και **apply shadow effect** χωρίς καν να ανοίξετε το Word. Σε αυτόν τον οδηγό θα περάσουμε από όλη τη διαδικασία, από ένα φρέσκο **create blank document** μέχρι την αποθήκευση του τελικού **save word document** στο δίσκο.
@@ -198,8 +194,3 @@ namespace ShapeShadowDemo
 Μόλις **create rectangle shape**, **add shadow to shape**, και **apply shadow effect** σε ένα αρχείο Word χρησιμοποιώντας C#. Ακολουθώντας τα πέντε σύντομα βήματα, έχετε τώρα ένα επαναχρησιμοποιήσιμο πρότυπο για οποιοδήποτε σενάριο αυτοματοποίησης εγγράφων, και ξέρετε πώς να **save word document** αξιόπιστα. Μη διστάσετε να προσαρμόσετε διαστάσεις, χρώματα ή ακόμη και να αντικαταστήσετε το ορθογώνιο με άλλη γεωμετρία—το Aspose.Words κάνει τα πάντα απλά.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του ένα αστέρι στο GitHub ή μοιραστείτε τις δικές σας παραλλαγές στα σχόλια. Καλή προγραμματιστική, και τα έγγραφά σας να είναι πάντα τόσο γυαλισμένα όσο αυτό το σκιώδες ορθογώνιο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Crear PDF accesible – Guía completa con Aspose.Words
 url: /es/python/document-conversion/create-accessible-pdf-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # crear pdf accesible – Guía completa con Aspose.Words
 
 ¿Alguna vez necesitaste **crear pdf accesible** pero no sabías por dónde empezar? No eres el único—muchos desarrolladores se topan con el mismo obstáculo cuando sus PDFs deben pasar auditorías de accesibilidad. Afortunadamente, con Aspose.Words para Python puedes **hacer pdf accesible** en solo unas pocas líneas, y también aprenderás **cómo establecer pdf/ua** correctamente.
@@ -186,8 +182,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

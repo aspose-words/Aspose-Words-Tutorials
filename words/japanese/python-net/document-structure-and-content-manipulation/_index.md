@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメント構造とコンテンツ操作
-
 
 ## Aspose.Words チュートリアルにおけるドキュメント構造とコンテンツ操作の概要
 
@@ -70,13 +63,3 @@ Aspose.Words for Python を使って、ドキュメントのセクションと�
 Aspose.Words Python を使って、ドキュメントのビジュアルを強化しましょう！Word 文書でテキストボックスを作成およびカスタマイズする方法をステップバイステップで学びましょう。コンテンツのレイアウト、書式設定、スタイル設定を洗練させ、魅力的なドキュメントを作りましょう。
 ### [Word文書のVBAマクロで高度な自動化を実現する](./document-vba-macros/)
 Aspose.Words Python APIとVBAマクロを使って、Word文書の高度な自動化を実現しましょう。ソースコードとFAQでステップバイステップで学習できます。今すぐ生産性を向上しましょう。[リンク]からアクセスしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

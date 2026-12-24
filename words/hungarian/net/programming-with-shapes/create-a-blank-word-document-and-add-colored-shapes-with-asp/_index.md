@@ -39,10 +39,6 @@ title: Hozzon létre egy üres Word-dokumentumot, és adjon hozzá színes alakz
 url: /hu/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása és színes alakzatok hozzáadása Aspose.Words segítségével
 
 Ha programozott módon **üres Word dokumentumot kell létrehoznod**, ez az útmutató megmutatja, hogyan teheted meg az Aspose.Words használatával. Megtanulod, hogyan **állítsd be az alakzat méretét**, **állítsd be az alakzat pozícióját**, **állítsd be az alakzat színét**, és végül **mentse el a docx fájlt** anélkül, hogy elhagynád az IDE‑det.
@@ -251,12 +247,6 @@ Kísérletezz bátran különböző színekkel, méretekkel és elrendezési log
 
 ## Mit érdemes legközelebb megtanulni?
 
-
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

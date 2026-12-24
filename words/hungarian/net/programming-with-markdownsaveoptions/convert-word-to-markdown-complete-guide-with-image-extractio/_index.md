@@ -25,10 +25,6 @@ title: Word átalakítása Markdownra – Teljes útmutató képek kinyeréséve
 url: /hu/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word konvertálása Markdown formátumba – Teljes útmutató képek kinyerésével
 
 Szükséged volt már **Word konvertálásra markdownra**, de aggódtál, hogy a képek elvesznek? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával dokumentáció vagy statikus weboldalak migrálásakor, és a hiányzó képek teljes káoszhoz vezetnek.  
@@ -249,8 +245,3 @@ Mindent átbeszéltünk, ami ahhoz kell, hogy **Word‑t markdownra konvertálj*
 - **Egyedi markdown stílus:** A `MarkdownSaveOptions` (pl. `ExportHeadersAsHtml`) testreszabása, hogy megfeleljen a statikus weboldal‑generátorod elvárásainak.  
 
 Kísérletezz nyugodtan, és ha elakadsz, írj egy megjegyzést alul. Boldog kódolást, és élvezd a zökkenőmentes átmenetet a Word‑től a markdownig!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

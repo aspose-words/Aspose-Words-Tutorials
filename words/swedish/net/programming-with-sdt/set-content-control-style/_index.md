@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange stil för innehållskontroll
 
 ## Introduktion
@@ -112,14 +106,3 @@ Absolut! Den här metoden fungerar för olika dokumentelement. Justera bara kode
 
 ### Stöder Aspose.Words andra plattformar förutom .NET?  
 Ja, Aspose.Words är tillgängligt för Java, C++ och andra plattformar. Kontrollera deras [dokumentation](https://reference.aspose.com/words/net/) för mer information.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

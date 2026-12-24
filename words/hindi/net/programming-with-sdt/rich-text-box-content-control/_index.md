@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रिच टेक्स्ट बॉक्स सामग्री नियंत्रण
 
 ## परिचय
@@ -129,15 +123,3 @@ doc.Save(dataDir + "WorkingWithSdt.RichTextBoxContentControl.docx");
 
 ### क्या मैं मौजूदा दस्तावेज़ों को संशोधित करने के लिए Aspose.Words का उपयोग कर सकता हूँ?
 हां, Aspose.Words आपको मौजूदा Word दस्तावेज़ों को खोलने, संशोधित करने और सहेजने की अनुमति देता है, जिसमें SDTs को जोड़ना या अपडेट करना भी शामिल है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

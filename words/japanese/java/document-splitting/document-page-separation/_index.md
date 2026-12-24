@@ -7,18 +7,11 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントページ分割
 
 ## 導入
 
 大きなWord文書を簡単に個別のページに分割したいと思ったことはありませんか？ 膨大なレポートや原稿があり、各ページを個別のファイルとして保存する必要があると想像してみてください。面倒に思えませんか？ もうそんな心配は無用です！ Aspose.Words for Javaを使えば、この作業をわずか数ステップで自動化できます。この記事では、プロセス全体をステップごとに解説します。さあ、コーヒーでも飲みながら、早速始めましょう！
-
 
 ## 前提条件  
 
@@ -29,7 +22,6 @@
 3. 分割する文書: Word文書(例: `Big document.docx`）処理の準備が整いました。  
 4. Asposeライセンス（オプション）：すべての機能を利用するにはライセンスが必要な場合があります。 [一時ライセンス](https://purchase.aspose.com/temporary-license/) 必要であれば。  
 
-
 ## パッケージのインポート  
 
 まず、Javaプロジェクトに必要なパッケージをインポートする必要があります。定型コードは次のとおりです。  
@@ -39,7 +31,6 @@ import com.aspose.words.Document;
 import java.text.MessageFormat;
 import java.io.IOException;
 ```  
-
 
 ## ステップ1：ドキュメントを読み込む  
 
@@ -53,7 +44,6 @@ Document doc = new Document(dataDir + "Big document.docx");
 - 交換する `"Your/Document/Directory/"` ドキュメント ディレクトリへのパスを入力します。  
 - `"Big document.docx"` 個別のページに分割するファイルです。  
 
-
 ## ステップ2: 総ページ数を取得する  
 
 ドキュメントが読み込まれたら、ページ数を確認する必要があります。これは、 `getPageCount` 方法。  
@@ -64,7 +54,6 @@ int pageCount = doc.getPageCount();
 
 - `getPageCount` Word 文書の合計ページ数を取得します。  
 - 結果は `pageCount` さらに処理するための変数。  
-
 
 ## ステップ3: 各ページをループする  
 
@@ -89,11 +78,9 @@ for (int page = 0; page < pageCount; page++) {
    - その `save` このメソッドは、抽出されたページを新しいファイルに書き込みます。  
    - `MessageFormat.format` 各ファイルに動的に名前を付ける `SplitDocument.PageByPage_1.docx`、 `SplitDocument.PageByPage_2.docx`、 等々。  
 
-
 ## 結論  
 
 大きなWord文書のページ分割が、これまでになく簡単になりました。Aspose.Words for Javaを使えば、この作業を数分で完了できます。レポート、契約書、電子書籍など、どんなファイル管理でも、このソリューションは頼りになるツールです。さあ、今すぐ始めましょう！プロのように文書を分割しましょう！  
-
 
 ## よくある質問  
 
@@ -111,14 +98,3 @@ Aspose.Wordsは、DOCX、DOC、PDF、HTMLなど、さまざまな形式をサポ
 
 ### PDF などの他のファイルタイプを分割できますか?  
 いいえ、このチュートリアルはWord文書に焦点を当てています。PDFを分割するには、Aspose.PDFをご利用ください。  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

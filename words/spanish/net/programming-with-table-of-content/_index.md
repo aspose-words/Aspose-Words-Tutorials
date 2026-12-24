@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con tabla de contenido
 
 Los tutoriales de Aspose.Words para .NET sobre procesamiento de textos con la tabla de contenido le guiarán paso a paso para manipular y personalizar las tablas de contenido en sus documentos de Word. Aprenderá a crear, actualizar y personalizar tablas de contenido para organizar eficazmente el contenido de sus documentos.
@@ -26,14 +20,3 @@ Tanto si eres principiante como desarrollador experimentado, estos tutoriales te
 | --- | --- |
 | [Cambiar el estilo de la tabla de contenidos en un documento de Word](./change-style-of-toc-level/) Aprenda a cambiar el estilo de la tabla de contenidos en documentos de Word con Aspose.Words para .NET con esta guía paso a paso. Personalice su tabla de contenidos fácilmente.
 | [Cambiar las tabulaciones de la tabla de contenidos en un documento de Word](./change-toc-tab-stops/) Aprenda a cambiar las tabulaciones de la tabla de contenidos en documentos de Word con Aspose.Words para .NET. Esta guía paso a paso le ayudará a crear una tabla de contenidos de aspecto profesional.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

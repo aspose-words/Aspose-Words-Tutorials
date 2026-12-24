@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word جديد
 
 ## مقدمة
@@ -112,15 +106,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.CreateNewDocument.docx");
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة؟
 
 تحقق من [توثيق Aspose.Words لـ .NET](https://reference.aspose.com/words/net/) لمزيد من الأمثلة والأدلة التفصيلية.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

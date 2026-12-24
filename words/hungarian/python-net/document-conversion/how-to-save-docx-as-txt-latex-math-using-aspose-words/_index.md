@@ -63,10 +63,6 @@ title: Hogyan mentse a docx-et txt LaTeX matematikaként az Aspose.Words segíts
 url: /hu/python/document-conversion/how-to-save-docx-as-txt-latex-math-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a docx fájlt txt LaTeX matematikával az Aspose.Words segítségével
 
 Ha **docx fájlt txt‑ként** kell mentenie, miközben egyenletei olvashatóak maradnak, ez az útmutató pontosan megmutatja, hogyan. Az Aspose.Words for Python beállításával megválaszolhatja azt is, hogy *hogyan exportáljon matematikát* LaTeX‑ként, ami ideális az utófeldolgozáshoz vagy a publikáláshoz.
@@ -180,8 +176,3 @@ Készen áll a dokumentációs munkafolyamat automatizálására? Próbálja meg
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [DOCX mentése txt‑ként – Word Math exportálása LaTeX‑be C#‑val](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

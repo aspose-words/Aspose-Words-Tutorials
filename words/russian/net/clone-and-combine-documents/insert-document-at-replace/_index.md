@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить документ при замене
 
 ## Введение
@@ -177,14 +171,3 @@ Aspose.Words for .NET — мощная библиотека для програ�
 
 ### Могу ли я сохранить форматирование вставленного документа?
 Да, `NodeImporter` класс позволяет указать, как обрабатывается форматирование при импорте узлов из одного документа в другой.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

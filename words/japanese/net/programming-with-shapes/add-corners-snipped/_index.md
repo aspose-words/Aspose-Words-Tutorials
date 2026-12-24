@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 切り取った角を追加
 
 ## 導入
@@ -106,14 +100,3 @@ Aspose.Words が提供する追加のプロパティとメソッドを使用し�
 
 ### Aspose.Words は他の形式と互換性がありますか?
 はい、Aspose.Words は DOCX、PDF、HTML など複数のドキュメント形式をサポートしています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

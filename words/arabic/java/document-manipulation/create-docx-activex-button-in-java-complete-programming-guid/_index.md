@@ -55,10 +55,6 @@ title: إنشاء زر ActiveX لملف docx في جافا – دليل بر
 url: /ar/java/document-manipulation/create-docx-activex-button-in-java-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء زر ActiveX في ملف docx باستخدام Java – دليل برمجة كامل
 
 إذا كنت بحاجة إلى **إنشاء زر ActiveX في ملف docx** باستخدام Java، فإن هذا الدليل سيرشدك خلال العملية بالكامل. ستتعرف على كيفية إضافة زر نموذج في Word، وتكوين خصائصه، وإنتاج ملف .docx جاهز للاستخدام.
@@ -244,8 +240,3 @@ public class ActiveXButtonDemo {
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [كيفية تحميل HTML وحفظه كـ DOCX باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [كيفية إنشاء مستندات PDF باستخدام Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

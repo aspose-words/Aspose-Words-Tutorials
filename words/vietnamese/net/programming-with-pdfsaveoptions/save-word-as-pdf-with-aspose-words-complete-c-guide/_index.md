@@ -25,10 +25,6 @@ title: Lưu Word thành PDF với Aspose Words – Hướng dẫn C# đầy đ
 url: /vi/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng PDF với Aspose Words – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi làm sao **lưu Word dưới dạng PDF** mà không làm mất độ chính xác của bố cục? Có thể bạn đã thử một vài công cụ chuyển đổi miễn phí và gặp phải hình ảnh bị lệch hoặc bảng bị hỏng. Sự bực bội này rất phổ biến, đặc biệt khi làm việc với các hình dạng nổi (floating shapes) luôn muốn “nhảy” quanh.
@@ -199,8 +195,3 @@ Chỉ trong vài dòng C#, bạn đã biết cách **lưu Word dưới dạng PD
 Hãy thoải mái tùy chỉnh code, thêm logging của riêng bạn, hoặc tích hợp vào một Web API. Khi đã có nền tảng vững chắc cho các tác vụ *convert word document pdf*, bầu trời là giới hạn.
 
 Chúc lập trình vui vẻ, và hy vọng PDF của bạn luôn hiển thị đúng như mong đợi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

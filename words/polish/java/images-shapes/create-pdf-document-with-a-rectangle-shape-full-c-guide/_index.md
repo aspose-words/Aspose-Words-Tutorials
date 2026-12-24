@@ -23,10 +23,6 @@ title: Utwórz dokument PDF z prostokątnym kształtem – Kompletny przewodnik 
 url: /pl/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dokumentu PDF z kształtem prostokąta – Pełny przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **utworzyć dokument PDF**, który zawiera niestandardowy kształt, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. Niezależnie od tego, czy tworzysz generator raportów, czy ulotkę marketingową, możliwość programowego rysowania prostokąta, ustawiania jego koloru wypełnienia, modyfikowania rozmiaru i nawet regulacji przezroczystości może sprawić, że Twoje PDF‑y będą wyglądały znacznie bardziej profesjonalnie.
@@ -226,8 +222,3 @@ Jeśli ten przewodnik okazał się przydatny, daj mu gwiazdkę na GitHubie, podz
 ---
 
 ![create pdf document with rectangle shape example](/images/rectangle-shadow.png "Screenshot showing the created PDF with a yellow rectangle and gray outer shadow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,12 +22,6 @@ title: Aspose.Words를 사용하여 문서를 PDF로 저장하기 – 완전한 
 url: /ko/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 문서를 PDF로 저장하기 – 완전한 C# 가이드
 
 Ever needed to **save document as PDF** but weren’t sure how to keep every font intact? You’re not alone. In many enterprise projects the Word files we receive reference fonts that simply aren’t installed on the server, and the conversion silently swaps them out.  
@@ -228,8 +222,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 한 문장으로 요약하면: *Word 파일을 로드하고, 경고 컬렉션을 연결한 뒤, PDF로 저장하고, 경고를 반복하여 모든 글꼴 대체를 기록합니다.*  
 
 다른 상황에서 **convert Word to PDF**를 원한다면, 이미지 압축, PDF/A 준수, 디지털 서명 등을 위한 `PdfSaveOptions`와 같은 Aspose.Words의 고급 옵션을 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

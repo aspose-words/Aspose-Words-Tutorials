@@ -22,10 +22,6 @@ title: Salvar Word como PDF com Aspose.Words – Guia Completo em C#
 url: /pt/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Word como PDF com Aspose.Words – Guia Completo em C#
 
 Já precisou **salvar Word como PDF** mas não tinha certeza de qual biblioteca ofereceria a conformidade de acessibilidade correta? Você não está sozinho. Seja construindo um portal de gerenciamento de documentos ou um motor de relatórios automatizado, converter um arquivo DOCX para um PDF que atenda aos padrões PDF/UA‑1 é uma necessidade frequente.
@@ -234,8 +230,3 @@ Experimente, brinque com as configurações opcionais e em breve você estará c
 Boa codificação, e que seus PDFs sejam sempre acessíveis! 🚀
 
 ![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otimize a conversão de documentos em texto com Aspose.Words Java: dominando eficiência e desempenho
 
 ## Introdução
@@ -163,13 +156,3 @@ Explore mais recursos oferecidos pelo Aspose.Words ou tente integrar esta soluç
 - [Opções de compra](https://purchase.aspose.com/buy)
 - [Teste grátis](https://releases.aspose.com/words/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

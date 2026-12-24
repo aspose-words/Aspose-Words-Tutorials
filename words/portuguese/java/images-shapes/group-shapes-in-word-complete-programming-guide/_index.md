@@ -50,10 +50,6 @@ title: Agrupar formas no Word – guia completo de programação
 url: /pt/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agrupar formas no Word – guia completo de programação
 
 Se você precisa **agrupar formas no Word**, este tutorial o guiará por todo o processo com Java e Aspose.Words. Você aprenderá como **criar um documento Word em branco**, **criar forma retangular**, **definir dimensões da forma** e, finalmente, **agrupar várias formas** para que se comportem como um único objeto.
@@ -230,8 +226,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Usando formas de documento no Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Criar documento Word Java – Adicionar forma retangular com efeito de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Criar forma de grupo em documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: दस्तावेज़ को TXT के रूप में सह�
 url: /hi/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ को TXT के रूप में सहेजें – C# में Word Math को LaTeX में निर्यात करें
 
 क्या आपको कभी **save document as txt** करने की ज़रूरत पड़ी है जबकि आपके जटिल समीकरण बरकरार रहें? आप अकेले नहीं हैं। Word की बिल्ट‑इन “Save as plain text” Office Math को हटा देती है, जिससे आपको अपठनीय गड़बड़ी मिलती है। क्या होगा अगर आप उन समीकरणों को रख सकें, लेकिन साफ़ LaTeX में?  
@@ -223,8 +219,3 @@ A: डिफ़ॉल्ट रूप से, `TxtSaveOptions` UTF‑8 लिख
 अब आप जानते हैं कि **save document as txt** कैसे करें जबकि हर समीकरण को साफ़ LaTeX मार्कअप के रूप में संरक्षित रखें। यह तरीका आपको **convert Word to LaTeX** बिना किसी थर्ड‑पार्टी टूल के करने देता है, और यह एक फ़ाइल से लेकर पूरे फ़ोल्डरों तक स्केल करता है। अगला, आप **convert word equations to LaTeX** को बैच प्रोसेसिंग के लिए खोज सकते हैं, या **export word math latex** को HTML या Markdown पाइपलाइन के लिए देख सकते हैं।
 
 बिना झिझक प्रयोग करें—`OfficeMathExportMode` को MathML में बदलें, लाइन‑ब्रेक हैंडलिंग को समायोजित करें, या इस स्निपेट को बड़े दस्तावेज़‑जनरेशन वर्कफ़्लो में इंटीग्रेट करें। कोडिंग का आनंद लें, और आपके समीकरण हमेशा पूरी तरह रेंडर हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

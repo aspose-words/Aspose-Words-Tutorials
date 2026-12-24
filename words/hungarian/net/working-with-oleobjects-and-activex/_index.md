@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés OleObjects és ActiveX használatával
-
 
 Az Aspose.Words for .NET OLE és ActiveX objektumokkal történő szövegszerkesztéssel foglalkozó oktatóanyagai végigvezetik a Word-dokumentumokban található OLE és ActiveX objektumok hatékony kezelésének különféle funkcióin és technikáin. Ezekben az oktatóanyagokban megtanulhatja, hogyan szúrhat be, vehet ki, frissíthet és törölhet OLE és ActiveX objektumokat, például diagramokat, táblázatokat és ActiveX vezérlőket a Word-dokumentumokban. Azt is megtanulja, hogyan szabhatja testre ezen objektumok megjelenését és viselkedését, valamint hogyan kezelheti az OLE és ActiveX objektumokkal kapcsolatos hibákat és kivételeket.
 
@@ -37,12 +30,3 @@ Ezek az oktatóanyagok gyakorlatias, lépésről lépésre bemutatják a szöveg
 | [Üres dokumentum létrehozása, ActiveX vezérlő hozzáadása AI összefoglalóval](./create-blank-document-add-activex-control-with-ai-summary/) | Tanulja meg, hogyan hozhat létre üres Word-dokumentumot, és adhat hozzá ActiveX vezérlőt AI összefoglalóval az Aspose.Words for .NET segítségével. |
 | [ActiveX gomb hozzáadása Word dokumentumba az Aspose.Words segítségével](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | Tanulja meg, hogyan adhat hozzá ActiveX gombot egy Word dokumentumhoz az Aspose.Words for .NET használatával. |
 | [ActiveX gomb beszúrása Word dokumentumba (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Tanulja meg, hogyan szúrhat be ActiveX gombot egy Word dokumentumba C#-ban az Aspose.Words for .NET segítségével. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

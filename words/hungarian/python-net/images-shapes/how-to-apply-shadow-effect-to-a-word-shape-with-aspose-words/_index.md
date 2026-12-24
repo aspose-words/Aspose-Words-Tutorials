@@ -38,10 +38,6 @@ title: Hogyan alkalmazz árnyékhatást egy Word alakzatra az Aspose.Words segí
 url: /hu/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazzunk árnyékhatást egy Word alakzatra az Aspose.Words segítségével
 
 Ha **árnyékhatást kell alkalmazni** egy alakzatra egy Word dokumentumban, ez a bemutató pontosan megmutatja, hogyan. Az Aspose.Words for Python használatával **árnyékot adhat hozzá az alakzathoz**, beállíthatja a **árnyék színét**, és **elmentheti a szerkesztett dokumentumot** anélkül, hogy manuálisan megnyitná a Wordöt.
@@ -189,8 +185,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Árnyék hozzáadása alakzathoz Word‑ben – Teljes Aspose.Words útmutató](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Téglalap alakzat létrehozása Word‑ben az Aspose.Words‑szal – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

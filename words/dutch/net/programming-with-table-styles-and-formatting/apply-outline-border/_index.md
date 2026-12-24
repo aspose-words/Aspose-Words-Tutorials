@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omtrekrand toepassen
 
 ## Invoering
@@ -138,14 +132,3 @@ Absoluut! Je kunt elke beschikbare kleur gebruiken. `System.Drawing.Color` klas.
 
 ### Hoe kan ik de tabel horizontaal centreren?  
 De `table.Alignment = TableAlignment.Center;` regel in de code centreert de tabel horizontaal op de pagina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

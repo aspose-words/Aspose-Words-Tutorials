@@ -33,10 +33,6 @@ title: docx mentése pdf-ként Python segítségével – docx konvertálása pd
 url: /hu/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése pdf‑ként – Teljes Python útmutató
 
 Gondolkodtál már azon, **hogyan lehet a docx‑t pdf‑ként menteni** anélkül, hogy elveszítenéd a nehézkes lebegő alakzatokat? Lehet, hogy egy gyors másolás‑beillesztés után egy összekuszálódott PDF-et kaptál, vagy a hozzáférhetőségi ellenőrző elkezdett kiabálni. Nem vagy egyedül ezzel a problémával.
@@ -191,8 +187,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan menthetünk dokumentumot pdf‑ként Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Hozzáférhető PDF létrehozása DOCX‑ből – Teljes útmutató](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Hogyan konvertáljunk Word‑et PDF‑re Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

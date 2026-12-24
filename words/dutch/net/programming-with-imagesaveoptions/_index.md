@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met Imagesaveoptions
 
 De Aspose.Words voor .NET-tutorials over tekstverwerking met ImageSaveOptions helpen je geavanceerde beeldbewerkingsfuncties in je Word-documenten onder de knie te krijgen. Deze stapsgewijze tutorials begeleiden je bij het gebruik van opties voor het opslaan van afbeeldingen, zoals comprimeren, het kiezen van een afbeeldingsindeling, het instellen van de beeldkwaliteit en meer. Je leert hoe je beeldverwerking kunt aanpassen bij het genereren of converteren van documenten, zodat je de weergave en grootte van afbeeldingen in je Word-bestanden nauwkeurig kunt bepalen.
@@ -31,13 +25,3 @@ De tutorials behandelen ook de basisprincipes van beeldmanipulatie, waaronder he
 | [Maak PNG‑raster van Word-document – Stapsgewijze handleiding](./create-png-grid-from-word-document-step-by-step-guide/) | Leer hoe u een raster van PNG-afbeeldingen maakt vanuit een Word-document met Aspose.Words voor .NET in een stapsgewijze handleiding. |
 | [Hoe resolutie in te stellen bij het converteren van Word naar PNG – Complete gids](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Leer hoe u de resolutie kunt aanpassen bij het omzetten van Word-documenten naar PNG met Aspose.Words voor .NET in C#. |
 | [Docx naar png converteren – Complete stapsgewijze gids](./convert-docx-to-png-complete-step-by-step-guide/) | Leer hoe u een DOCX-bestand naar PNG converteert met een volledige stap‑voor‑stap handleiding. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Create Accessible PDF – Step‑by‑Step Guide to Convert Word to PDF
 url: /java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Accessible PDF – Complete Guide
 
 Ever needed to **create accessible PDF** from a Word document but weren’t sure which API settings actually guarantee PDF/UA compliance? You’re not alone. In many enterprises, the legal team will reject a PDF that isn’t tagged for accessibility, even if the visual layout looks perfect.  
@@ -201,8 +197,3 @@ Got a twist you’d like to share? Maybe you need to embed a digital signature o
 ![Screenshot of an accessible PDF opened in Adobe Acrobat showing the PDF/UA tag in the document properties](/images/accessible-pdf-properties.png){: .center-image alt="create accessible pdf example in Acrobat"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

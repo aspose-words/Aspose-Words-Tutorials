@@ -10,12 +10,6 @@ url: /hi/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से इमेज सेव करें – दस्तावेज़ लोडिंग और सेविंग
 
 Aspose.Words for Java Word दस्तावेज़ों से **इमेज सेव करने** को सरल बनाता है और साथ ही शक्तिशाली लोडिंग और सेविंग क्षमताएँ प्रदान करता है। इस गाइड में आप सीखेंगे कि इमेज कैसे निकालें, विभिन्न दस्तावेज़ प्रकार कैसे लोड करें, और अपना काम PDF, HTML आदि जैसे फ़ॉर्मैट में कैसे सेव करें—सभी स्पष्ट, चरण‑दर‑चरण व्याख्याओं के साथ।
@@ -82,7 +76,6 @@ Aspose.Words for Java की बहुमुखी प्रतिभा का 
 
 ## Related Tutorials – Load, Save, and Convert
 ### [How to read markdown file java with Aspose.Words](./how-to-read-markdown-file-java-with-aspose-words/)
-
 
 ### [Java में कस्टम इम्पोर्ट विकल्पों के साथ मार्कडाउन दस्तावेज़ कैसे लोड करें](./how-to-load-markdown-document-in-java-with-custom-import-opt/)
 
@@ -224,11 +217,3 @@ Aspose.Words for Java में विभिन्न लोड और सेव
 Aspose.Words for Java में फ़ॉन्ट प्रतिस्थापन चेतावनियों को कैप्चर करके लापता फ़ॉन्ट्स की पहचान करें।
 
 ### [टूटा हुआ Word दस्तावेज़ पुनर्प्राप्त करें – पूर्ण Java गाइड](./recover-broken-word-document-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

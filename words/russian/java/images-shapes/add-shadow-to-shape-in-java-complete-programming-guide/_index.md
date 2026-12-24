@@ -62,10 +62,6 @@ title: Добавить тень к фигуре в Java – Полное ру�
 url: /ru/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление тени к фигуре в Java – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **add shadow to shape** в документе Word, но вы не знали, с чего начать? В этом руководстве мы пройдем процесс загрузки документа Word, настройки размытия тени, угла и даже замены цвета тени — всё с чистым кодом Java.
@@ -251,14 +247,8 @@ public class ShadowDemo {
 
 ![Add shadow to shape example in Java](add-shadow-to-shape-java.png)
 
-
 ## Похожие руководства
 
 - [Создать документ Word Java – Добавить прямоугольную фигуру с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Как добавить водяной знак в документы с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

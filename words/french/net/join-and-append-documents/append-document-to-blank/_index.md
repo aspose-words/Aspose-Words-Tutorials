@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Joindre un document à un blanc
 
 ## Introduction
@@ -143,14 +137,3 @@ Oui, Aspose.Words prend en charge différents formats de documents et vous pouve
 ### Comment puis-je résoudre le problème si le document joint ne semble pas correct ?
 
 Vérifiez que le document de destination est entièrement vide avant de l'ajouter. Tout contenu restant peut entraîner des problèmes de formatage.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

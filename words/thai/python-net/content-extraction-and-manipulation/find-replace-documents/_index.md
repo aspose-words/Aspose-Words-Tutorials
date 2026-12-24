@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เทคนิคการค้นหาและแทนที่ขั้นสูงในเอกสาร Word
-
 
 ## การแนะนำเทคนิคการค้นหาและแทนที่ขั้นสูงในเอกสาร Word
 
@@ -127,14 +120,3 @@ doc.save("path/to/save/document.docx")
 ### ฉันสามารถแทนที่ข้อความในขณะที่ติดตามการเปลี่ยนแปลงที่เกิดขึ้นได้หรือไม่
 
 ใช่ คุณสามารถติดตามการเปลี่ยนแปลงได้โดยใช้ `revision` คุณสมบัติของ Aspose.Words ช่วยให้คุณสามารถติดตามการเปลี่ยนแปลงทั้งหมดที่เกิดขึ้นกับเอกสารได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

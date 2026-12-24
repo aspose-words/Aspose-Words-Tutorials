@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia il testo aggiunto ai segnalibri nel documento Word
 
 ## Introduzione
@@ -130,14 +124,3 @@ Non esiste un limite specifico, ma le prestazioni possono variare con documenti 
 
 ### Posso copiare testo tra diversi formati di documenti Word?
 Sì, Aspose.Words supporta vari formati Word e il metodo funziona con tutti questi formati.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

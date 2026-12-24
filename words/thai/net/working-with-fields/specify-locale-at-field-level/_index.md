@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุตำแหน่งที่ระดับฟิลด์
 
 ## การแนะนำ
@@ -108,14 +102,3 @@ ID ตำแหน่งใน Aspose.Words คือตัวระบุตั
 ### ฉันจะอัปเดตไลบรารี Aspose.Words เป็นเวอร์ชันล่าสุดได้อย่างไร
 
 คุณสามารถดาวน์โหลด Aspose.Words เวอร์ชันล่าสุดสำหรับ .NET ได้จาก [หน้าดาวน์โหลด](https://releases-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

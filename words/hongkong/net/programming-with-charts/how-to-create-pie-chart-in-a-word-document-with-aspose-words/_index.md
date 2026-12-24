@@ -52,10 +52,6 @@ title: 如何使用 Aspose.Words 在 Word 文件中建立圓餅圖
 url: /zh-hant/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文件中使用 Aspose.Words 建立餅圖
 
 如果您需要 **程式化建立餅圖**，Aspose.Words 讓這個過程變得簡單。在本教學中，您將會看到如何 **在 Word 中插入圖表**、設定系列、**為餅圖新增資料標籤**，以及最後 **在餅圖上顯示百分比**，讓視覺效果能傳達精確數值。完成後，您將擁有一個完整、可執行的範例，能直接放入任何 .NET 專案中使用。
@@ -277,7 +273,6 @@ class Program
 
 祝您圖表製作愉快！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能在此基礎上進一步深化技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索不同的實作方式。
@@ -285,8 +280,3 @@ class Program
 - [在 Word 中使用 Aspose.Words for .NET 插入直條圖](/words/english/net/working-with-charts/insert-column-chart/)
 - [使用 Aspose.Words for .NET 建立 Word 散點圖](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [在 Word 文件中插入區域圖 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
